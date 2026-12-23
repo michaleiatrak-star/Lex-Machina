@@ -331,13 +331,12 @@ WYŁĄCZENIE STOSOWANIA (art. 32 ust. 5): przepis NIE MA zastosowania,
   KAŻDY na SWOIM gruncie prawnym
 
 ⭐ ORZECZNICTWO: NSA w wyroku z 31.08.2021 r. (sygn. I FSK 230/18)
-  potwierdził, że mimo iż przepis GRAMATYCZNIE adresowany jest DO
-  organów PODATKOWYCH (nie WPROST do podatników), PODATNICY SĄ
-  obowiązani STOSOWAĆ tę regułę SAMODZIELNIE przy USTALANIU podstawy
-  opodatkowania DLA częściowo ODPŁATNYCH świadczeń NA rzecz
-  PRACOWNIKÓW — potwierdzone wtórnie: inforlex.pl i cytat w EUREKA
-  (0111-KDIB3-1.4012.325.2022.1.KO), 2026-12-23; CBOSA niedostępna,
-  PRZED powołaniem W piśmie procesowym odczytaj pełny tekst
+  orzekł, że podstawą opodatkowania częściowo ODPŁATNYCH świadczeń
+  NA rzecz PRACOWNIKÓW jest ich WARTOŚĆ RYNKOWA pomniejszona o podatek
+  (art. 32 ust. 1 pkt 1; związek ze stosunku pracy — ust. 2), a nie kwota
+  zapłacona przez pracownika [pełny tekst: anylawyer.com, 2026-12-23].
+  Wniosek komentarza INFORLEX, nie teza NSA: PODATNICY mają stosować tę
+  regułę SAMODZIELNIE, mimo że przepis adresowany jest DO organu
 ```
 
 ### 6.6. Art. 101–102 — korekta informacji podsumowującej VAT-UE

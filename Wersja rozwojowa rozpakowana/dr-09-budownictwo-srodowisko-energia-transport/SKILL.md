@@ -116,7 +116,7 @@ BUDOWNICTWO:
               (funkcje techniczne, roboty, EDB/c-KOB, katastrofa, e-Budownictwo, organy i odpowiedzialność zawodowa;
                § 9a: WT po 19.09.2026 — art. 102a–102c PrBud, Dz.U. 2026 poz. 1161)
               (samowola, PINB/WINB, pozwolenie, zgłoszenie, WZ/MPZP, umowa z wykonawcą,
-               uchwała NSA 7 sędziów luty 2026 — art. 49f i wcześniejszy nakaz rozbiórki)
+               wyrok NSA z 13.01.2026, II OSK 1860/23 — art. 49f i nakaz rozbiórki sprzed 19.09.2020 r.)
   [✓] OK    mod-UGN-gospodarka-nieruchomosciami
               (deweloper, MRP, DFG, WM, najem, zasiedzenie, KW, służebności)
   [✓] OK    mod-PrGeodezyjne-kartografia-wywlaszczenia

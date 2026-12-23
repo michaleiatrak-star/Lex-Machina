@@ -100,6 +100,14 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
   = warunek PODSTAWOWY (musi być spełniony NAJPIERW); zabezpieczenie
   akcyzowe, ewidencja, dokument dostawy = warunki POMOCNICZE
   (formalne), NASTĘPUJĄCE PO warunku podstawowym
+  → NSA 20.03.2025, I FSK 1934/21: skarga kasacyjna od tego wyroku ODDALONA
+    (tak samo I FSK 618/22) [pełny tekst: anylawyer.com, 2026-12-23]
+  → ⚠️ ODMIENNIE TSUE 13.03.2025, C-137/23 (art. 15 ust. 1 lit. f dyrektywy
+    2003/96 — handlowa żegluga ŚRÓDLĄDOWA): nie wolno odmówić zwolnienia
+    z powodu wadliwego oznakowania, gdy USTALONO użycie oleju do żeglugi
+    i BRAK przesłanek oszustwa, nadużycia lub unikania opodatkowania.
+    Oba wyroki NSA nie odnoszą się do C-137/23 (oceniały art. 14 ust. 1
+    lit. c) — w obronie podatnika powołaj wyrok TSUE
 
 ⭐ TRYBUNAŁ KONSTYTUCYJNY — DAWNE WYMOGI FORMALNE:
   P 24/12 (11.02.2014): stawka z art. 89 ust. 4 pkt 1 za brak terminowego MIESIĘCZNEGO ZESTAWIENIA

@@ -53,8 +53,7 @@ DECYDUJE, CZY polski PIT W OGÓLE ma zastosowanie)
   jest z tym sprzeczny — nie powołuj go jako tezy NSA.
   NSA 28.09.2018, II FSK 2653/16 dotyczy czego innego: majątek, rachunki i
   ubezpieczenie pozostawione w Polsce nie przesądzają same o ośrodku
-  interesów [potwierdzone wtórnie: pit.pl, EUREKA, 2026-12-23; CBOSA
-  niedostępna]. Gdy dwa państwa uznają osobę za rezydenta, konflikt
+  interesów [pełny tekst: anylawyer.com, 2026-12-23]. Gdy dwa państwa uznają osobę za rezydenta, konflikt
   rozstrzyga umowa o unikaniu podwójnego opodatkowania (art. 4a ustawy PIT)
 
 ⭐ PRAKTYCZNA KONSEKWENCJA: OSOBA, która spędza za granicą ponad 183 DNI w

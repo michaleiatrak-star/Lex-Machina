@@ -64,15 +64,14 @@ systemowy mechanizm sankcyjny VAT)
   rozstrzyga WPROST o sprzeczności takiego automatyzmu z prawem UE;
   ocenę WYSOKOŚCI sankcji w sprawie TSUE pozostawił sądowi krajowemu
   (pkt 28 wyroku)
-  → ⭐ LINIA orzecznicza POLSKICH sądów PRZED formalną nowelizacją
-    (np. WSA w Białymstoku, 24.02.2023, I SA/Bk 1/23 — potwierdzone
-    wtórnie: rp.pl, 2026-12-23; CBOSA niedostępna, prawomocność
-    nieustalona): SANKCJA z art. 112b
-    możliwa WYŁĄCZNIE, gdy DZIAŁANIE podatnika ŚWIADOMIE zmierza DO
-    nadużyć/uszczuplenia — ZWYKŁE zaniedbanie (BEZ cech oszustwa,
-    BEZ realnego USZCZUPLENIA budżetu — np. GDY podatnik ZAPŁACIŁ
-    odsetki, generując DODATKOWY dochód budżetowy) NIE uzasadnia
-    sankcji, NAWET przed formalną korektą PRZEPISÓW
+  → ⛔ NIE POWOŁUJ wyroku WSA w Białymstoku z 24.02.2023, I SA/Bk 1/23
+    (sankcja z art. 112b wyłącznie przy świadomym działaniu podatnika):
+    UCHYLONY przez NSA 15.04.2026, I FSK 855/23, sprawa wróciła do WSA.
+    NSA: art. 112b ust. 1 nie wymaga oszustwa podatkowego; teza, że
+    ZWYKŁE zaniedbanie nie upoważnia do instrumentalnego stosowania
+    sankcji, jest „co do zasady trafna”, ale nie przy dużej skali
+    i powtarzalności nieprawidłowości — badaj skalę, uszczuplenie
+    i proporcjonalność [pełny tekst: anylawyer.com, 2026-12-23]
 
 ⭐⭐ PRÓG ZAWYŻENIA/ZANIŻENIA I POZIOMY SANKCJI (art. 112b ust. 1-2a):
   □ DO 30% — PODSTAWOWY próg, GDY podatnik NIE koryguje deklaracji
@@ -119,8 +118,8 @@ systemowy mechanizm sankcyjny VAT)
     odliczenia Z wadliwych faktur ZWIĄZANE Z brakiem NALEŻYTEJ
     staranności (BEZ świadomości udziału W oszustwie) NIE SĄ objęte
     100% sankcją PO tej zmianie
-  □ ⭐ ORZECZNICTWO (WSA w Bydgoszczy, 15.05.2019, I SA/Bd 165/19 — potwierdzone
-    wtórnie: szymalazaremba.pl, 2026-12-23; CBOSA niedostępna): PRZY
+  □ ⭐ ORZECZNICTWO (WSA w Bydgoszczy, 15.05.2019, I SA/Bd 165/19, prawomocny —
+    pełny tekst: anylawyer.com, 2026-12-23): PRZY
     przyjęciu do rozliczenia FAKTUR z art. 112c — sankcja WYNOSI
     100%, NIEZALEŻNIE od tego, CZY podatnik SAM koryguje deklarację,
     CZY robi TO organ — BRAK uzasadnienia dla "PREMIOWANIA"

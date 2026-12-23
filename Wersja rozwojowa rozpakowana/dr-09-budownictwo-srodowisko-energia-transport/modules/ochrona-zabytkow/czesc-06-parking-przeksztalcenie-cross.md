@@ -130,10 +130,10 @@ DWA ODRĘBNE MECHANIZMY PRAWNE, ZALEŻNIE OD ETAPU INWESTYCJI:
 
 ⭐ KLUCZOWE ORZECZNICTWO (NSA): SAMA zmiana funkcji (bez JAKICHKOLWIEK
   robót budowlanych/przeróbek) WYSTARCZY, by uznać to za zmianę
-  sposobu użytkowania wymagającą zgłoszenia — "Do zmiany sposobu
-  użytkowania dochodzi nie tylko na skutek robót budowlanych, lecz
-  także na skutek FAKTYCZNEJ zmiany sposobu użytkowania" (NSA, II OSK
-  3220/17, 15.02.2018) — deweloper/właściciel NIE MOŻE argumentować
+  sposobu użytkowania wymagającą zgłoszenia — do zastosowania art. 71
+  ust. 1 pkt 2 „dochodzi nie tylko na skutek przeprowadzenia robót
+  budowlanych w budynku, lecz także na skutek faktycznej zmiany sposobu
+  użytkowania budynku” (NSA, II OSK 3220/17, 15.02.2018) — deweloper/właściciel NIE MOŻE argumentować
   "nic fizycznie nie zmieniłem, więc nie musiałem zgłaszać"
 
 ⭐ RYZYKO DLA MIESZKAŃCÓW GÓRNYCH PIĘTER (potwierdzone orzecznictwem):
@@ -143,7 +143,7 @@ DWA ODRĘBNE MECHANIZMY PRAWNE, ZALEŻNIE OD ETAPU INWESTYCJI:
   rozumieniu art. 71 — NSA (II OSK 606/16, 7.12.2017, sprawa
   dyskoteki w lokalu restauracyjnym) uznał, że organizowanie dyskotek
   jest ZMIANĄ SPOSOBU UŻYTKOWANIA wymagającą zgłoszenia (hałas,
-  drgania, warunki higieniczno-sanitarne; potwierdzone wtórnie: rp.pl, 2026-12-23; CBOSA niedostępna).
+  drgania, warunki higieniczno-sanitarne; pełny tekst: anylawyer.com, 2026-12-23).
   Wniosek modułu, nie teza NSA: DAJE to sąsiadom PODSTAWĘ do
   zasygnalizowania sprawy ORGANOWI, bo SPRZECIW od zgłoszenia wnosi
   WYŁĄCZNIE organ administracji architektoniczno-budowlanej (art. 71

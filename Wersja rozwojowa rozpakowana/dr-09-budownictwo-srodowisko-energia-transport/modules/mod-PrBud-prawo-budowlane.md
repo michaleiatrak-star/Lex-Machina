@@ -37,7 +37,8 @@ służebności gruntowe związane z zabudową; rękojmia za wady obiektu budowla
      z urzędu; dla obiektów z art. 103 ust. 2 — tylko na żądanie właściciela lub
      zarządcy (ust. 2). Wyłączone, jeżeli 20 lat upłynęło dopiero PO wydaniu
      postanowienia o wstrzymaniu budowy (ust. 5).
-     ⚠️ **Wyrok NSA (uchwała 7 sędziów, luty 2026 r.):** Jeżeli wobec obiektu przed
+     ⚠️ **Wyrok NSA z 13.01.2026, II OSK 1860/23** (na tle art. 32 ustawy z 13.02.2020,
+     Dz.U. 2020 poz. 471; pełny tekst: anylawyer.com, 2026-12-23): Jeżeli wobec obiektu przed
      19.09.2020 r. wydano decyzję o nakazie rozbiórki — uproszczone postępowanie
      legalizacyjne (art. 49f) **nie może być wszczęte**, niezależnie od tego, czy ta
      decyzja była ostateczna. Weryfikuj stan przed złożeniem wniosku.
@@ -655,8 +656,9 @@ STWIERDZENIE SAMOWOLI przez PINB
                   → decyzja o legalizacji
 ```
 
-⚠️ Orzecznictwo NSA (uchwała 7 sędziów, luty 2026 r.) przesądziło, że wcześniejszy
-nakaz rozbiórki (nawet nieostateczny) wyłącza możliwość art. 49f.
+⚠️ NSA w wyroku z 13.01.2026 (II OSK 1860/23) przyjął, że nakaz rozbiórki wydany
+przed 19.09.2020 r. (nawet nieostateczny) wyłącza możliwość art. 49f
+(art. 32 ustawy z 13.02.2020, Dz.U. 2020 poz. 471).
 Sprawdź stan postępowań PRZED złożeniem wniosku o uproszczoną legalizację.
 
 ### Wady robót budowlanych (umowa z wykonawcą)

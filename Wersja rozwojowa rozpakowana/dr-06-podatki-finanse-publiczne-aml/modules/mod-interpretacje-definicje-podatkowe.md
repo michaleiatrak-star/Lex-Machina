@@ -112,7 +112,7 @@ WIĄŻĄCA INFORMACJA AKCYZOWA (WIA):
    Dz.U. 2025 poz. 896; szczegóły i przepisy przejściowe w
    mod-VAT-podatek-od-towarow-i-uslug.md), ryczałt
 
-UCHWAŁA NSA II FPS 1/21 z 24.05.2021 r. (weryfikuj: orzeczenia.nsa.gov.pl):
+UCHWAŁA NSA II FPS 1/21 z 24.05.2021 r. (pełny tekst: anylawyer.com, 2026-12-23):
   Teza: "Przychody z najmu, podnajmu, dzierżawy, poddzierżawy oraz innych umów
          o podobnym charakterze są zaliczane bez ograniczeń do źródła przychodów
          wymienionego w art. 10 ust. 1 pkt 6 [ustawy o PIT], chyba że stanowią składnik

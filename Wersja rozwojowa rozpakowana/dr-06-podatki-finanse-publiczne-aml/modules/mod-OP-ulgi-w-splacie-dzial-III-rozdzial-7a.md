@@ -172,21 +172,24 @@ REŻIMY POMOCOWE
   I SA/Sz 395/18 — uchylenie decyzji obu instancji odmawiających
   przedsiębiorcy umorzenia; sąd wytknął m.in. naruszenie art. 120, 121,
   124, 127, 187, 191 i 210 Op. obok błędu kwalifikacji pomocowej
-  [potwierdzone wtórnie: pit.pl, infor.pl, 2026-12-23; CBOSA niedostępna].
+  [prawomocny; pełny tekst: anylawyer.com, 2026-12-23].
 
 ⭐⭐⭐ RELACJA 67a ↔ 67b — PODSTAWA MATERIALNOPRAWNA DECYZJI:
   gdy ulga dla przedsiębiorcy stanowi pomoc de minimis, podstawą
   materialnoprawną rozpoznania wniosku jest **art. 67b § 1 pkt 2**, a
   art. 67a znajduje zastosowanie JEDYNIE w zakresie katalogu RODZAJÓW
   ulg [NSA, wyrok z 5.03.2024, **III FSK 4790/21** — RZĄD 2,
-  inforlex.pl; teza redakcyjna, skarga kasacyjna oddalona]. Wniosek
+  anylawyer.com, pełny tekst, pkt 3.6; skarga kasacyjna oddalona]. Wniosek
   własny modułu, nie teza wyroku: wskazanie w decyzji samego art. 67a
   jako podstawy jest wadą decyzji [sprawa o umorzenie podatku od nieruchomości,
   organ I instancji: burmistrz].
   ⛔ ODWROTNIE TEŻ: powołanie art. 67b § 1 pkt 2 NIE ZWALNIA organu z
   obowiązku zbadania przesłanek „ważnego interesu podatnika" i „interesu
   publicznego" — reżim pomocowy dokłada warunek, nie zastępuje przesłanek
-  z art. 67a [RZĄD 2 — lex.pl].
+  z art. 67a [RZĄD 2 — lex.pl; tak też WSA w Szczecinie, I SA/Sz 395/18].
+  ⚠️ Orzecznictwo NIEJEDNOLITE: III FSK 4790/21 w pkt 3.5 powtarza ten
+  pogląd za II FSK 297/19, ale w pkt 3.6 stwierdza, że z art. 67b nie wynika
+  obowiązek analizowania przesłanek z art. 67a.
 
 ⭐⭐ POMOC DE MINIMIS — STAN PRAWNY AKTUALNY (⚠️ zmieniony 1.01.2024):
   - podstawa: **rozporządzenie Komisji (UE) 2023/2831 z 13.12.2023**
@@ -501,9 +504,9 @@ ROZDZIAŁU)
 | Brzmienie art. 57 (opłata prolongacyjna; stawka = obniżona stawka odsetek za zwłokę) | **RZĄD 1** | ELI / API Sejmu, Dz.U. 2026 poz. 622, art. 57; re-ver 2026-08-28 |
 | Rozp. 2023/2831, limit 300 000 EUR, **kroczący okres poprzednich 3 lat** (nie „rok bieżący + 2 poprzednie lata podatkowe”), zastąpienie 1407/2013 | **RZĄD 1** | EUR-Lex 2023/2831 (motyw 11, art. 3 ust. 2) + UOKiK „Zasady pomocy de minimis”; re-ver 2026-08-28 |
 | Uznanie administracyjne — spełnienie przesłanek nie gwarantuje ulgi | **RZĄD 1** | mazowieckie.kas.gov.pl (Drugi Mazowiecki US, sekcja „Pomoc publiczna") |
-| NSA III FSK 4790/21 — podstawa materialnoprawna art. 67b § 1 pkt 2 | RZĄD 2 | inforlex.pl (treść uzasadnienia) |
+| NSA III FSK 4790/21 — podstawa materialnoprawna art. 67b § 1 pkt 2 | RZĄD 2 | anylawyer.com (pełny tekst, pkt 3.6), 2026-12-23 |
 | Art. 67b § 1 pkt 2 nie zwalnia z badania przesłanek z art. 67a | RZĄD 2A | lex.pl |
-| WSA Szczecin I SA/Sz 395/18 — zakaz automatycznego szufladkowania | RZĄD 3 | potwierdzone wtórnie: pit.pl, infor.pl, 2026-12-23; CBOSA niedostępna |
+| WSA Szczecin I SA/Sz 395/18 — zakaz automatycznego szufladkowania | RZĄD 2 | anylawyer.com (pełny tekst, prawomocny), 2026-12-23 |
 | Metryka rozporządzenia o właściwości organów w sprawach ulg | **RZĄD 1** | ELI, t.j. Dz.U. 2026 poz. 152 (rozp. MF z 22.08.2005), zm. 2026/1247; § 15 |
 
 ⚠️ **MONITORING:** Dz.U. 2026 poz. 846 (nowelizacja Op., wejście 1.10.2026)
