@@ -20,10 +20,14 @@
 Obowiązek weryfikacji rachunku kontrahenta, gdy wartość TRANSAKCJI między
 przedsiębiorcami PRZEKRACZA 15 000 zł (niezależnie od liczby płatności):
   → baza: https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
-  → Zapłata na niezarejestrowany rachunek → odpowiedzialność solidarna za VAT!
+  → Przelew na rachunek spoza wykazu (stan na dzień ZLECENIA) za fakturę od
+    podatnika VAT CZYNNEGO → DWA skutki: odpowiedzialność solidarna za VAT
+    (art. 117ba § 1 OP) ORAZ wyłączenie wydatku z KUP (art. 22p ust. 1 pkt 2
+    PIT, art. 15d ust. 1 pkt 2 CIT)
   → Zgłoszenie (ZAW-NR) do naczelnika US właściwego dla PŁACĄCEGO w 7 dni od
-    ZLECENIA przelewu — wyłącza odpowiedzialność; wyłącza ją też zapłata w MPP
-    (art. 117ba § 3 OP)
+    ZLECENIA przelewu, przy PIERWSZEJ zapłacie na ten rachunek — wyłącza oba
+    skutki; wyłącza je też zapłata w MPP; nie dotyczą WNT, importu
+    towarów i usług oraz dostaw rozliczanych przez nabywcę (art. 117ba § 3 OP, art. 22p ust. 4 PIT)
 ```
 
 ### ⭐⭐⭐ WNT I IMPORT USŁUG — ODWROTNE OBCIĄŻENIE — dodane
@@ -37,7 +41,8 @@ VAT — dotąd CAŁKOWICIE nieobecne)
   ODLICZA go (jako NALICZONY) — CO DO ZASADY neutralne PODATKOWO —
   W 2026 R. mechanizm obowiązuje GŁÓWNIE przy IMPORCIE usług, WNT
   oraz CZASOWO przy giełdowych transakcjach GAZEM/energią/
-  uprawnieniami CO2 — W obrocie KRAJOWYM większość dawnych
+  uprawnieniami CO2 (art. 145e — do 31.12.2026; [OD 2026-12-31:
+  2026/1745] do 30.06.2030) — W obrocie KRAJOWYM większość dawnych
   PRZYPADKÓW reverse charge ZASTĄPIŁ split payment (OD 2019)
 
 ⭐⭐⭐ WNT (WEWNĄTRZWSPÓLNOTOWE NABYCIE TOWARÓW):
@@ -46,7 +51,9 @@ VAT — dotąd CAŁKOWICIE nieobecne)
     przewóz WŁASNYCH towarów PODATNIKA z UE do PL)
   → OBOWIĄZEK PODATKOWY: Z CHWILĄ wystawienia FAKTURY przez
     sprzedawcę UE, NIE PÓŹNIEJ niż **15. DNIA** miesiąca
-    NASTĘPUJĄCEGO PO miesiącu DOSTAWY (art. 20 ust. 5)
+    NASTĘPUJĄCEGO PO miesiącu DOSTAWY (art. 20 ust. 5); WYJĄTEK — nowe
+    środki transportu: z chwilą OTRZYMANIA towaru, nie później niż
+    z chwilą wystawienia faktury (ust. 9)
   → ⭐⭐⭐ WAŻNA ZMIANA (PO uchyleniu art. 86 ust. 10g): odliczenie
     VAT naliczonego NIE JEST już UZALEŻNIONE od POSIADANIA
     faktury — transakcja W PEŁNI neutralna, JEDNA deklaracja
@@ -79,7 +86,12 @@ VAT — dotąd CAŁKOWICIE nieobecne)
 ⭐⭐⭐ IMPORT USŁUG:
   → DEFINICJA: nabycie USŁUG od ZAGRANICZNEGO dostawcy,
     NIEZALEŻNIE OD tego, czy dostawca MA siedzibę W UE, czy POZA
-    nią
+    nią (warunek: brak siedziby i stałego miejsca prowadzenia działalności
+    w Polsce, chyba że to miejsce nie uczestniczy w transakcji — art. 17
+    ust. 1 pkt 4 lit. a, ust. 1a)
+  → ⛔ WYJĄTEK — usługi związane z NIERUCHOMOŚCIAMI (art. 28e): gdy
+    dostawca jest zarejestrowany do VAT w Polsce (art. 96 ust. 4), podatek
+    rozlicza ON, nie nabywca
   → MECHANIZM analogiczny DO WNT — nabywca WYKAZUJE VAT należny I
     (jeśli PRZYSŁUGUJE) naliczony — zagraniczny DOSTAWCA NIE
     uczestniczy W polskim systemie PODATKOWYM
@@ -120,8 +132,9 @@ VAT OSS (One Stop Shop, od 1.07.2021) — uproszczona procedura dla
   SPRZEDAŻY NA ODLEGŁOŚĆ towarów/wybranych usług B2C w UE:
   □ Zamiast rejestracji VAT w KAŻDYM kraju konsumpcji — JEDNA
     kwartalna deklaracja (VIU-DO) w kraju identyfikacji
-  □ PRÓG 10 000 EUR NETTO rocznie łącznej sprzedaży B2C do innych
-    krajów UE — PO przekroczeniu: obowiązek stosowania stawek VAT
+  □ PRÓG 10 000 EUR NETTO (42 000 zł) łącznie: WSTO + usługi
+    telekomunikacyjne, nadawcze i elektroniczne B2C do innych krajów UE,
+    liczone za rok bieżący i poprzedni (inne usługi B2C się nie liczą) — PO przekroczeniu: obowiązek stosowania stawek VAT
     KRAJU NABYWCY (nie polskich) (art. 22a ust. 1, art. 28k ust. 2)
     [OD 2027-01-01: 2026/1509] art. 22a ust. 1 i art. 28k ust. 2 —
     siedziba „na terytorium państwa członkowskiego” (skreślone „tylko
@@ -154,7 +167,12 @@ VAT IOSS (Import One Stop Shop) — dla SPRZEDAŻY IMPORTOWANEJ:
     nabywcy) — przesyłka korzysta ze ZWOLNIENIA z VAT przy imporcie
   □ FAKULTATYWNY — ale po przystąpieniu, WSZYSTKIE kwalifikujące się
     transakcje MUSZĄ być w nim rozliczane (brak wyboru "na sztuki")
-  □ Dostępny dla sprzedawców SPOZA UE i Z UE, w tym PLATFORM handlowych
+  □ Dostępny dla sprzedawców SPOZA UE i Z UE, w tym PLATFORM handlowych;
+    ⛔ sprzedawca bez siedziby/stałego miejsca w UE — tylko przez
+    POŚREDNIKA, chyba że ma siedzibę w państwie z porozumieniem o wzajemnej
+    pomocy i stamtąd wysyła towar (art. 138b ust. 1 i 3)
+  □ DEKLARACJA i zapłata w EUR: MIESIĘCZNIE, do końca następnego miesiąca,
+    także zerowa (art. 138g) — NIE kwartalnie jak w OSS; ewidencja 10 lat
 
 Checklist praktyczny:
 □ Czy sprzedaż B2C do innych krajów UE PRZEKROCZYŁA próg 10 000 EUR
@@ -173,7 +191,7 @@ Checklist praktyczny:
 ```
 Wniosek: do Dyrektora KIS — wyłącznie przez konto w e-Urzędzie Skarbowym (art. 42g ust. 4)
 Termin na wydanie: 3 miesiące od otrzymania wniosku (art. 42g ust. 1 VAT, ELI 2026-12-22; art. 42b — kto i jak składa wniosek)
-Wiążąca: dla organu i podatnika (przez 5 lat od dnia po doręczeniu; wcześniej wygasa przy zmianie przepisów — art. 42ha)
+Wiążąca: dla organu i podatnika (przez 5 lat od dnia po doręczeniu; wcześniej wygasa przy zmianie przepisów albo traci ważność po doręczeniu decyzji o jej zmianie lub uchyleniu — art. 42h, 42ha)
 ```
 
 ### ⭐⭐⭐ GRUPA VAT (art. 8c–8e, art. 15a, art. 2 pkt 47 ustawy VAT) —
@@ -236,13 +254,12 @@ DR-06 (dotąd CAŁKOWICIE nieobecna — instytucja funkcjonująca w Polsce od
     dokonane NA rzecz grupy VAT (art. 8c ust. 4–5 — analiza analogiczna
     DO orzecznictwa TSUE ws. Skandia)
 
-⭐⭐⭐ ODPOWIEDZIALNOŚĆ SOLIDARNA (art. 8e): za ZALEGŁOŚCI podatkowe
-  grupy VAT Z tytułu VAT ODPOWIADA SOLIDARNIE CAŁYM swoim MAJĄTKIEM
-  KAŻDY Z członków grupy — RÓWNIEŻ PO utracie PRZEZ grupę statusu
-  podatnika, ZA okres, W KTÓRYM BYŁ jej członkiem — TO KLUCZOWE
-  ryzyko PRZY doradztwie transakcyjnym (np. NABYCIE udziałów W spółce
-  będącej CZŁONKIEM grupy VAT — nabywca PRZEJMUJE ryzyko solidarnej
-  odpowiedzialności ZA zaległości CAŁEJ grupy z okresu członkostwa)
+⭐⭐⭐ ODPOWIEDZIALNOŚĆ SOLIDARNA (art. 8e): za ZOBOWIĄZANIA grupy
+  Z tytułu VAT ODPOWIADAJĄ SOLIDARNIE CZŁONKOWIE grupy — w okresie
+  statusu podatnika I PO jego utracie PRZEZ grupę — TO KLUCZOWE
+  ryzyko PRZY doradztwie transakcyjnym: przy NABYCIU udziałów W spółce
+  będącej CZŁONKIEM grupy VAT dłużnikiem solidarnym pozostaje SPÓŁKA
+  (obciąża to jej wartość), NIE nabywca udziałów z art. 8e
 
 ⭐⭐ PRZEDSTAWICIEL GRUPY VAT (art. 15a ust. 11 i n.):
   □ Członkowie WYZNACZAJĄ spośród siebie PRZEDSTAWICIELA —
@@ -271,7 +288,7 @@ DR-06 (dotąd CAŁKOWICIE nieobecna — instytucja funkcjonująca w Polsce od
 ⭐⭐⭐ UTRATA STATUSU PODATNIKA — DWIE ODRĘBNE sytuacje:
   1) Z DNIEM POPRZEDZAJĄCYM dzień WYSTĄPIENIA zmian W stanie
      faktycznym/prawnym SKUTKUJĄCYCH naruszeniem WARUNKÓW (np. spadek
-     udziału PONIŻEJ 50%, ZERWANIE powiązania ekonomicznego lub
+     udziału DO 50% LUB PONIŻEJ — wymagane jest PONAD 50%, ZERWANIE powiązania ekonomicznego lub
      organizacyjnego) — ⚠️ SKUTEK działa WSTECZ do dnia
      POPRZEDZAJĄCEGO naruszenie, NIE od dnia JEGO stwierdzenia PRZEZ
      organ
@@ -333,8 +350,8 @@ Checklist praktyczny:
 □ Czy MONITOROWANE są zmiany STRUKTURALNE/własnościowe u członków POD
   kątem ZACHOWANIA warunku powiązania — RYZYKO wstecznej utraty statusu
 □ PRZY transakcjach M&A dotyczących spółki będącej CZŁONKIEM grupy VAT
-  — czy UWZGLĘDNIONO ryzyko SOLIDARNEJ odpowiedzialności nabywcy ZA
-  zaległości CAŁEJ grupy z okresu członkostwa zbywanej spółki
+  — czy UWZGLĘDNIONO w cenie i gwarancjach SOLIDARNĄ odpowiedzialność
+  zbywanej SPÓŁKI (nie nabywcy udziałów) ZA zobowiązania grupy VAT
 □ Czy termin 30 DNI przed wygaśnięciem umowy NA jej PRZEDŁUŻENIE jest
   PILNOWANY w kalendarzu sprawy
 
