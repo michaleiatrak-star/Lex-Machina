@@ -38,8 +38,8 @@ Nowelizacja z 6.12.2024 — Dz.U. 2024 poz. 1863, w życie 1.01.2025
 Nowelizacja z lipca 2025 — odroczenie sprawozdawczości ESG
   ✅ VER: 2026-06-14 (KPMG, podsumowanie tygodnia 14-21.07.2025) — odracza
   o 2 lata obowiązek sporządzania sprawozdawczości ESG dla dużych jednostek
-  (druga tura) oraz MŚP (trzecia tura); nowe przepisy wchodzą w życie dzień
-  po ogłoszeniu w Dz.U. — WERYFIKUJ dokładną metrykę przed powołaniem
+  (druga tura) oraz MŚP (trzecia tura); ustawa z 9.07.2025, Dz.U. 2025 poz. 1020,
+  w życie po upływie 14 dni od ogłoszenia (12.08.2025)
 
 Rozp. MF i Gospodarki z 25.09.2025 — postępowanie kwalifikacyjne na biegłych
 rewidentów oraz "atestacja sprawozdawczości zrównoważonego rozwoju"
@@ -55,9 +55,10 @@ rewidentów oraz "atestacja sprawozdawczości zrównoważonego rozwoju"
 
 ```
 1. Samorząd: Polska Izba Biegłych Rewidentów (PIBR) — Krajowa Rada Biegłych
-   Rewidentów. Lista biegłych rewidentów i firm audytorskich prowadzona przez
-   nadzór publiczny: Polska Agencja Nadzoru Audytowego (PANA), od 2020 r. w miejsce KNA.
-   Prowadzącego listę i zakres nadzoru odczytaj z aktualnego t.j.
+   Rewidentów prowadzi REJESTR biegłych rewidentów (art. 17); LISTĘ firm audytorskich prowadzi
+   Polska Agencja Nadzoru Audytowego (PANA, od 2020 r. w miejsce KNA; art. 57). Wpis do rejestru
+   jest dokonany, jeżeli PANA w 45 dni nie wyrazi sprzeciwu (decyzja; skarga do sądu
+   administracyjnego w 30 dni — art. 17 ust. 7–8). Nadzór publiczny PANA — art. 88.
 
 2. Zakres czynności biegłego rewidenta (art. 3 ustawy — weryfikuj aktualne
    brzmienie):
@@ -68,12 +69,17 @@ rewidentów oraz "atestacja sprawozdawczości zrównoważonego rozwoju"
      uzyskania odrębnego uprawnienia wg rozp. MF i Gospodarki z 25.09.2025
 
 3. Firma audytorska: forma prowadzenia działalności — weryfikuj aktualne
-   wymogi co do struktury własnościowej (większość kapitału/głosów biegłych
-   rewidentów) w aktualnym t.j.
+   wymogi z art. 46 (zależne od formy): większość GŁOSÓW i większość członków zarządu (nie większość
+   kapitału), w spółce komandytowej — wszyscy komplementariusze to biegli lub firmy audytorskie
 
-4. Odpowiedzialność dyscyplinarna: sąd dyscyplinarny PIBR — kary od upomnienia
-   do zakazu wykonywania zawodu / wykreślenia z listy. Weryfikuj aktualną
-   procedurę i tryb odwoławczy (sąd powszechny/administracyjny) w ISAP.
+4. Odpowiedzialność dyscyplinarna — DWA TRYBY:
+   → przewinienia przy usługach atestacyjnych (w tym badaniu) i pokrewnych: dochodzenie i oskarżenie
+     PANA, I instancja SĄD OKRĘGOWY miejsca zamieszkania obwinionego (art. 172–178);
+   → pozostałe: Krajowy Rzecznik Dyscyplinarny, I instancja Krajowy Sąd Dyscyplinarny (art. 152–153).
+   W obu: odwołanie w 30 dni od doręczenia orzeczenia z uzasadnieniem do sądu apelacyjnego, bez
+   kasacji (art. 164 ust. 3–5). Kary (art. 159): od upomnienia, przez karę pieniężną do 250 000 zł
+   (500 000 zł w przypadkach z ust. 5a) i zakazy, do skreślenia z rejestru.
+   Firma audytorska: kary administracyjne (art. 182–183), nie dyscyplinarne.
 
 5. ⚠️ HARMONOGRAM ESG/CSRD — KRYTYCZNE DLA DORADZTWA:
    Obowiązki sprawozdawczości ESG dla różnych kategorii podmiotów (duże
@@ -95,13 +101,17 @@ NAKŁADAJĄCE SIĘ reformy UE (⚠️ NIE MYLIĆ):
 ⭐⭐ FALE RAPORTOWANIA (STAN PO OBU reformach):
   → FALA 1 (JUŻ raportuje OD 2025 r. za 2024 r.): NAJWIĘKSZE
     jednostki zainteresowania PUBLICZNEGO (>500 pracowników,
-    notowane na GPW) — BEZ ZMIAN, RAPORTUJĄ nadal
+    notowane na GPW) — obowiązek unijny w tej postaci tylko za lata obrotowe rozpoczęte do
+    31.12.2026 (z opcją zwolnienia za 2025–2026, niżej); od 2027 r. progi Omnibus I
   → FALA 2 (duże jednostki, WCZEŚNIEJ NIEOBJĘTE NFRD):
     PIERWOTNIE 2026 r. (za 2025) → PRZESUNIĘTA na **2028 R. (ZA
-    2027 R.)** — ok. 3,5 TYS. jednostek
+    2027 R.)** — ok. 3,5 TYS. jednostek; ⚠️ w prawie UE po Omnibus I już TYLKO
+    powyżej progów niżej (>450 mln EUR i >1000 osób)
   → FALA 3 (MŚP NOTOWANE na rynku regulowanym, Z WYŁĄCZENIEM
     mikroprzedsiębiorstw): PIERWOTNIE 2027 r. (za 2026) →
-    PRZESUNIĘTA na **2029 R. (ZA 2028 R.)** — ok. 100 jednostek
+    PRZESUNIĘTA na **2029 R. (ZA 2028 R.)** — ok. 100 jednostek; ⚠️ Omnibus I UCHYLIŁ tę
+    falę w prawie UE (art. 3 dyrektywy 2026/470), ale ustawa krajowa (art. 14 ust. 5 pkt 3
+    Dz.U. 2024 poz. 1863, art. 63r ustawy o rachunkowości) jeszcze ją zawiera — sprawdź transpozycję
 
 ⭐⭐⭐ ZAWĘŻENIE ZAKRESU (Omnibus I, dyrektywa (UE) 2026/470, motyw 7) — ŁĄCZNIE: przychody netto
   ze sprzedaży PONAD 450 000 000 EUR ORAZ średnio PONAD 1000 pracowników w roku obrotowym.
@@ -111,7 +121,9 @@ NAKŁADAJĄCE SIĘ reformy UE (⚠️ NIE MYLIĆ):
   ZAWĘŻONEGO zakresu: jednostki, KTÓRE wcześniej SPEŁNIAŁY stare
   kryteria, ALE NIE SPEŁNIAJĄ nowych (zawężonych) — MOGĄ (decyzja
   KIEROWNIKA jednostki, NIE automatyzm) ODSTĄPIĆ OD raportowania ZA
-  lata obrotowe **2025 I 2026**
+  lata obrotowe rozpoczęte w **2025 I 2026** — art. 84a ustawy o rachunkowości: w tym roku i w roku
+  poprzednim nie przekroczono 1000 osób LUB 1 900 000 000 zł przychodów (grupa: 1,9 mld zł po /
+  2,28 mld zł przed wyłączeniami konsolidacyjnymi)
 
 ⭐ POLSKA — ETAPY WDROŻENIA: ustawa z 6.12.2024 (PIERWOTNE wdrożenie
   CSRD) → zmodyfikowana ustawą z 9.07.2025 (implementacja
@@ -157,10 +169,10 @@ Kwalifikacja: postępowanie dyscyplinarne PIBR / nadzór PANA / spór cywilny
   (odpowiedzialność kontraktowa lub deliktowa) / postępowanie administracyjne
   (np. wpis na listę)
   ↓
-Właściwy organ: sąd dyscyplinarny PIBR / PANA / sąd cywilny / WSA (jeśli decyzja
-  administracyjna)
+Właściwy organ: Krajowy Sąd Dyscyplinarny albo sąd okręgowy z oskarżenia PANA (zasada 4) / PANA /
+  sąd cywilny / WSA (jeśli decyzja administracyjna)
   ↓
-Środek: odwołanie dyscyplinarne / skarga do WSA / pozew cywilny
+Środek: odwołanie dyscyplinarne do sądu apelacyjnego (30 dni) / skarga do WSA / pozew cywilny
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
 ```

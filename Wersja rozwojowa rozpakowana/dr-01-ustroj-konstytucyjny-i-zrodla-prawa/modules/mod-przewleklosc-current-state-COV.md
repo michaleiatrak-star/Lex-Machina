@@ -15,7 +15,7 @@ Ustawa z 17 czerwca 2004 r. reguluje skargę na naruszenie prawa strony do rozpo
 ## Runtime
 
 Przed analizą ustal:
-1. rodzaj i stadium postępowania;
+1. rodzaj i stadium postępowania (skargę wnosi się w toku postępowania — art. 5 ust. 1);
 2. organ prowadzący/nadzorujący;
 3. kto jest uprawniony do wniesienia skargi;
 4. sąd właściwy do jej rozpoznania;
@@ -29,7 +29,7 @@ Ocena przewlekłości nie jest mechanicznym liczeniem czasu. Zawsze odczytaj akt
 - postępowanie cywilne → KPC;
 - karne/przygotowawcze → KPK;
 - sądowoadministracyjne → PPSA;
-- egzekucja → właściwy reżim KPC/KKW lub inny;
+- egzekucja → właściwy reżim KPC lub inny; w sprawach wykonawczych z art. 1 § 1 KKW skarga nie przysługuje, chyba że dotyczą naprawienia szkody, zadośćuczynienia lub nawiązki dla pokrzywdzonego (art. 2 ust. 1b);
 - standard konwencyjny → EKPC i aktualne orzecznictwo ETPC w źródle urzędowym.
 
 ## Fresh gate

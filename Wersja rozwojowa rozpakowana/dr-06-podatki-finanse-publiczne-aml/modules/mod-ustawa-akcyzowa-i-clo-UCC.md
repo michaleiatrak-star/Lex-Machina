@@ -46,7 +46,8 @@ ale miał poważne luki w rdzeniu proceduralnym ustawy.
 | Akt | Oznaczenie | Przedmiot |
 |-----|-----------|-----------|
 | Ustawa akcyzowa | Dz.U. 2026 poz. 412 t.j. (⚠️ POPRAWIONE 2026-08-11: było przestarzałe "2025 poz. 126" — nowy t.j. obowiązuje od 27.03.2026, potwierdzone w 3+ zgodnych źródłach, w tym inforlex.pl z dosłownym cytatem "Wersja obowiązująca od 2026.03.27") | Podatek akcyzowy PL |
-| Dyrektywa akcyzowa | 2020/262/UE (Energy Tax Dir.) | Harmonizacja UE — wyroby energet. |
+| Dyrektywa akcyzowa | (UE) 2020/262 | Harmonizacja UE — ogólne zasady akcyzy (wszystkie wyroby akcyzowe) |
+| Dyrektywa energetyczna | 2003/96/WE (Energy Tax Dir.) | Harmonizacja UE — produkty energetyczne i energia elektryczna |
 | Dyrektywa 92/83/EWG | zmieniona 2020/1151/UE | Harmonizacja — alkohol |
 | KKS | Dz.U. 2025 poz. 633 t.j. | Kodeks karny skarbowy |
 

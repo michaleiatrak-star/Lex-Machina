@@ -65,7 +65,7 @@ Rozdziały 4–5 mają charakter ustrojowy. Konkretne rozporządzenie mieniem, z
 
 ## 7. Współpraca zagraniczna
 
-Rozdział 6 dotyczy współpracy zagranicznej województwa. Przed zawarciem porozumienia lub przystąpieniem do organizacji sprawdź ustawową kompetencję, wymagane uchwały oraz ewentualne obowiązki wobec organów państwa i prawa UE/międzynarodowego.
+Rozdział 6 dotyczy współpracy zagranicznej województwa. Przed zawarciem porozumienia lub przystąpieniem do organizacji sprawdź ustawową kompetencję oraz uzyskaj wymaganą zgodę ministra właściwego do spraw zagranicznych (art. 77 ust. 1) i uchwałę sejmiku podjętą bezwzględną większością ustawowego składu (art. 77 ust. 2); marszałek przesyła uchwałę i umowę temu ministrowi oraz ministrowi właściwemu do spraw administracji publicznej (ust. 3). Sprawdź też prawo UE/międzynarodowe.
 
 ## 8. Nadzór i prawo miejscowe
 
