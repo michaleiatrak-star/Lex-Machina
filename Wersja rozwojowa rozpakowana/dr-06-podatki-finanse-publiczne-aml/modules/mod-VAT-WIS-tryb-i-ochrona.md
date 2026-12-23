@@ -60,7 +60,8 @@
   ⭐ Do WIS stosuje się ODPOWIEDNIO przepisy Ordynacji podatkowej;
   wydanie poprzedza postępowanie podatkowe.
   ⛔ WIS ≠ WIA (akcyza) ≠ WIT (taryfa celna) ≠ WIP (pochodzenie) —
-  cztery odrębne instytucje, cztery odrębne tryby.
+  cztery odrębne instytucje, cztery odrębne tryby. Wyjątek: adresat ważnej WIA, który na potrzeby
+  VAT zastosuje określoną w niej klasyfikację CN, ma ochronę z art. 14k–14m OP (art. 42c ust. 3 pkt 2).
 ```
 
 ---
@@ -90,7 +91,10 @@
 ⭐ ELEMENTY: szczegółowy opis towaru/usługi, wskazanie celu wniosku
   (przy art. 42b ust. 4 także przepisów), oświadczenie pod rygorem
   odpowiedzialności karnej o braku postępowania, kontroli i decyzji w tym
-  zakresie (art. 42b ust. 3; fałszywe = brak ochrony z art. 42c ust. 1).
+  zakresie (art. 42b ust. 3 — tylko wnioskodawcy z ust. 1 pkt 1 i 2; fałszywe = brak ochrony z art. 42c
+  ust. 1).
+WIS NIE WYDAJE SIĘ (postanowienie, zażalenie), gdy w dniu wniosku ten zakres jest przedmiotem
+  postępowania podatkowego, kontroli, rozstrzygnięcia albo porozumienia inwestycyjnego (art. 42b ust. 8a–8b).
 ⭐ MOŻLIWOŚĆ ŻĄDANIA PRÓBEK/DOKUMENTÓW: organ może wezwać do
   dostarczenia próbki towaru; koszty badań/analiz obciążają
   wnioskodawcę — ⛔ to jest realny, czasem znaczący koszt, którego
@@ -100,7 +104,8 @@
   pozostawienie wniosku bez rozpatrzenia (postanowienie, zażalenie).
 ⛔ OPŁATA: opłaty od samego wniosku ustawa nie przewiduje (art. 42d
   uchylony); pozostaje opłata za badania lub analizy w wysokości
-  rzeczywistych wydatków (art. 42e). ⛔ NIE podawaj kwoty z pamięci
+  rzeczywistych wydatków, a w laboratoriach KAS według stawek ryczałtowych, jeżeli je określono
+  (art. 42e ust. 6). ⛔ NIE podawaj kwoty z pamięci
   ani z tego modułu — sprawdź aktualny stan na podatki.gov.pl
   i w art. 42e (opłata za badania/analizy; art. 42d uchylony) w ELI.
 ```
@@ -157,8 +162,8 @@
   RYZYKOWNY DLA PODATNIKA:
   WIS wygasa z mocy prawa w przypadku ZMIANY PRZEPISÓW prawa
   podatkowego w zakresie podatku odnoszących się do towaru albo usługi
-  będących jej przedmiotem, w wyniku której WIS staje się NIEZGODNA
-  z tymi przepisami. Wygaśnięcie następuje **Z DNIEM WEJŚCIA W ŻYCIE**
+  będących jej przedmiotem, w wyniku której klasyfikacja, stawka LUB sama PODSTAWA PRAWNA stawki
+  wskazana w WIS staje się NIEZGODNA z tymi przepisami. Wygaśnięcie następuje **Z DNIEM WEJŚCIA W ŻYCIE**
   przepisów, z którymi WIS stała się niezgodna.
   ⛔⛔ NIE MA ZAWIADOMIENIA. Podatnik może przez wiele miesięcy stosować
   wygasłą WIS w dobrej wierze — i nie być chroniony.
@@ -180,10 +185,12 @@
   NIEWŁAŚCIWĄ OCENĄ co do zastosowania przepisu prawa materialnego,
   a także w trybie odwoławczym.
   ⭐ Adresat, który stosował WIS przed zmianą albo uchyleniem, korzysta
-  z ochrony z art. 14k–14m OP (art. 42c ust. 2).
+  z ochrony z art. 14k–14m OP (art. 42c ust. 2). GRANICE: zwolnienie z podatku tylko dla zdarzeń PO
+  doręczeniu WIS (art. 14l) i, odpowiednio, do końca miesiąca (kwartału) doręczenia zmiany oraz przez
+  następny miesiąc (kwartał) przy rozliczeniu miesięcznym (kwartalnym) — art. 14m § 2 OP.
 
 ⭐ ŚRODKI ZASKARŻENIA: WIS jest decyzją → odwołanie w trybie Ordynacji
-  (14 dni), następnie skarga do WSA → `dr-05` / `mod-OP-ordynacja-podatkowa`.
+  (14 dni; rozpatruje ten sam organ, Dyrektor KIS — art. 221 § 2), następnie skarga do WSA → `dr-05` / `mod-OP-ordynacja-podatkowa`.
 ⭐ art. 42i — PUBLIKACJA WIS (bez danych identyfikujących) w BIP
   → operacyjnie: baza **EUREKA** (`podatki.gov.pl/narzedzia/eureka/`),
   opisana w `mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md`,

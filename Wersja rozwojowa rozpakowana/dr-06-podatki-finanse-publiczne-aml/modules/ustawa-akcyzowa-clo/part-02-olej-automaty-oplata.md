@@ -29,7 +29,8 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
   sprawdź zmiany po t.j. i obniżki czasowe):
   → Olej napędowy (cel napędowy): 1160 zł/1000 l akcyzy, do tego OPŁATA PALIWOWA
   → Olej napędowy PRZEZNACZONY do celów OPAŁOWYCH (zabarwiony na CZERWONO i oznaczony
-    znacznikiem): 232 zł/1000 l; oleje opałowe o gęstości ≥ 890 kg/m³: 69 zł/1000 kg
+    znacznikiem): 232 zł/1000 l; tak samo oleje opałowe destylujące w ≥ 30% przy 350°C LUB o gęstości
+    < 890 kg/m³; pozostałe oleje opałowe (niebarwione): 69 zł/1000 kg
   → sama akcyza jest 5 RAZY NIŻSZA — STĄD silna pokusa nadużycia
 
 ⭐⭐ MECHANIZM ZNAKOWANIA I BARWIENIA (art. 90 ustawy akcyzowej) —
@@ -46,8 +47,8 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
     wcześniejszy znacznik Solvent Yellow 124 (okres przejściowy
     zakończył się 18.01.2024) — WYKRYWALNY specjalnymi testami
     laboratoryjnymi
-  → WIZUALNIE: dodatkowo barwienie na CZERWONO dla łatwej
-    identyfikacji "na oko" (obok NIEWIDOCZNEGO znacznika chemicznego)
+  → WIZUALNIE: barwienie oleju opałowego na CZERWONO (Solvent Red 19), a oleju do celów
+    ŻEGLUGI na NIEBIESKO (Solvent Blue 35) — § 2 ust. 2 rozporządzenia (Dz.U. 2022 poz. 2633)
 
 ⭐⭐ DRUGI FILAR — OŚWIADCZENIE W ZGŁOSZENIU SENT (art. 89 ust. 5–5d):
   → preferencyjna stawka zależy łącznie od tego, że: (1) nabywca jest pośredniczącym albo
@@ -67,14 +68,14 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
       → **1822,00 zł/1000 litrów**, a gdy gęstość w 15°C jest równa lub wyższa od 890 kg/m³ —
         **2047,00 zł/1000 kilogramów** (art. 89 ust. 4 pkt 1) — TA sankcyjna stawka jest
         WYŻSZA nawet niż zwykła, PEŁNA stawka na olej napędowy!
-      → ZASTOSOWANIE: (a) gdy olej NIE SPEŁNIA wymogów znakowania/
-        barwienia, LUB (b) gdy SPRZEDAWCA nie posiada PRAWIDŁOWYCH
-        oświadczeń, A JEDNOCZEŚNIE okazało się, że nabywca zużył
-        olej NIEZGODNIE z przeznaczeniem — ⭐ REALNY PRZYKŁAD z
-        praktyki (rp.pl): spółka sprzedała lekki olej opałowy BEZ
-        uzyskania oświadczenia — nabywca (firma przewozowa BEZ
-        żadnego urządzenia grzewczego) wykorzystał go JAKO paliwo
-        silnikowe — sankcyjna stawka 1822 zł/1000 l ZASTOSOWANA
+      → ZASTOSOWANIE (art. 89 ust. 4 pkt 1 i ust. 16): (a) użycie do napędu silników, (b) użycie oleju wadliwie
+        oznaczonego lub zabarwionego, (c) posiadanie w zbiorniku podłączonym do odmierzacza paliw albo sprzedaż
+        z niego, (d) niespełnienie warunków z ust. 5–5f lub ust. 10 pkt 3 — już SAMO uchybienie formalne
+      → OBRONA przy (d), gdy olej zużyto do celów OPAŁOWYCH (ust. 20): podmiot, który zapłacił — wniosek
+        o ZWROT w rok od końca roku, w którym upłynął termin płatności; brak deklaracji ze stawką
+        sankcyjną — postępowania się nie wszczyna, a wszczęte UMARZA
+      → Spóźnione uzupełnienie zgłoszenia SENT przez nabywcę, lecz przed terminem z art. 11 ust. 1 ustawy
+        z 9.03.2017: zobowiązanie nie powstaje (ust. 17; przy WNT — zachowana stawka, ust. 18)
 
   (B) ODPOWIEDZIALNOŚĆ KARNA SKARBOWA (**art. 73a KKS** — zmiana przeznaczenia wyrobu; dla
       NABYWCY, GDY sprzedawca dopełnił WSZYSTKICH formalności):
@@ -84,8 +85,10 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
         prawidłowo uzyskał oświadczenie (dopełnił formalności), a
         TO NABYWCA następnie użył oleju niezgodnie z deklarowanym
         przeznaczeniem — ODPOWIEDZIALNOŚĆ KARNA spada na NABYWCĘ,
-        NIE na sprzedawcę — sprzedawca, który dochował należytej
-        staranności formalnej, jest CHRONIONY
+        NIE na sprzedawcę
+      → Podatek: obciążenie sprzedawcy, który NIEŚWIADOMIE przyjął oświadczenie z nieprawdziwymi danymi,
+        TK uznał za niekonstytucyjne (SK 14/12, 12.02.2015; dotyczy § 6 ust. 5 rozporządzenia z 22.03.2002 —
+        przy obecnym art. 89 ust. 16 argument, nie skutek wprost)
 
 ⭐ ORZECZNICTWO — ZNAKOWANIE JAKO WARUNEK PODSTAWOWY, NIE POMOCNICZY:
   WSA Szczecin (I SA/Sz 348/21, 17.06.2021): uchybienie WYMOGOM
@@ -98,14 +101,13 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
   akcyzowe, ewidencja, dokument dostawy = warunki POMOCNICZE
   (formalne), NASTĘPUJĄCE PO warunku podstawowym
 
-⭐ TRYBUNAŁ KONSTYTUCYJNY — RYGORYZM UZNANY ZA ZGODNY Z KONSTYTUCJĄ:
-  TK potwierdził, że USTAWODAWCA MA PRAWO stawiać RYGORYSTYCZNE
-  warunki korzystania z preferencyjnej stawki (w tym wymóg
-  IDENTYFIKUJĄCEGO oświadczenia, wymóg TERMINOWEGO miesięcznego
-  zestawienia) — CEL: ograniczenie oszustw podatkowych i
-  uszczuplania budżetu państwa — SUROWOŚĆ regulacji NIE JEST
-  nadmierną ingerencją w prawa podatnika (art. 20, 22, 64 ust. 1 i 3
-  w zw. z art. 31 ust. 3, art. 2 i art. 84 Konstytucji)
+⭐ TRYBUNAŁ KONSTYTUCYJNY — DAWNE WYMOGI FORMALNE:
+  P 24/12 (11.02.2014): stawka z art. 89 ust. 4 pkt 1 za brak terminowego MIESIĘCZNEGO ZESTAWIENIA
+  oświadczeń (dawny ust. 14) zgodna z wywodzonym z art. 2 Konstytucji zakazem nadmiernej ingerencji;
+  P 94/08 (7.09.2010): stawka jak dla oleju napędowego przy braku oświadczenia zgodna z art. 2,
+  a przepis rozporządzenia z 2002 r. także z art. 217 w zw. z art. 84.
+  WYJĄTEK: SK 14/12 (wyżej) — nieświadomie przyjęte fałszywe oświadczenie.
+  Ust. 14 jest dziś uchylony; obecnie działa ust. 20 (zwrot, umorzenie)
 
 Potwierdzone w 6+ zgodnych źródłach (infor.pl [×3, w tym
 bezpośrednio wyjaśnienia MF], rp.pl/PRO, isp-modzelewski.pl [z
@@ -156,9 +158,8 @@ zamknij lukę", przydatny do rozpoznawania PODOBNYCH schematów)
   mechanizmy):
   1) NOWA DEFINICJA "produkcji": ZA produkcję papierosów NIE UZNAJE
      SIĘ WYŁĄCZNIE wytwarzania RĘCZNIE, "domowym sposobem", w
-     GOSPODARSTWACH DOMOWYCH — a contrario: WYTWARZANIE PRZY UŻYCIU
-     MASZYNY, ZWŁASZCZA W PUNKCIE HANDLOWYM (NIE w prywatnym domu),
-     JEST TRAKTOWANE jak produkcja papierosów, PODLEGAJĄCA akcyzie
+     GOSPODARSTWACH DOMOWYCH (art. 99 ust. 1b) — wytwarzanie PRZY UŻYCIU MASZYNY, także przez
+     konsumenta i także w domu, JEST produkcją papierosów (art. 99 ust. 1a), PODLEGAJĄCĄ akcyzie
      NA ZASADACH OGÓLNYCH
   2) LEGALNE wytwarzanie PRZY UŻYCIU maszyn TYLKO w punktach
      ZAREJESTROWANYCH jako "SKŁAD PODATKOWY", z PODANYM imieniem i
@@ -169,9 +170,11 @@ zamknij lukę", przydatny do rozpoznawania PODOBNYCH schematów)
      SPÓJNY, POWTARZALNY wzorzec legislacyjny w tej
      dziedzinie prawa
 
-⭐ SANKCJE za NIELEGALNE (POZA składem podatkowym) użycie maszyn:
-  KONFISKATA urządzeń + akcyza ok. **16 zł OD PACZKI** (20 szt.) +
-  grzywna **175 zł — 35 000 zł**
+⭐ SANKCJE za NIELEGALNE (POZA składem podatkowym) użycie maszyn (stan obecny):
+  → grzywna do 720 stawek dziennych albo pozbawienie wolności, albo obie kary; wypadek mniejszej wagi —
+    wykroczenie skarbowe (art. 69a KKS); przepadek przedmiotów możliwy (art. 30 § 2 KKS)
+  → akcyza wg art. 99 ust. 9 pkt 2 (za cenę maksymalną: TRZYKROTNOŚĆ średniej ważonej ceny detalicznej)
+  → podatnikiem jest każdy uczestnik produkcji, odpowiedzialność SOLIDARNA (art. 13 ust. 1a–1b)
 
 ⭐ DODATKOWA, RÓWNOLEGŁA korekta definicyjna: "susz tytoniowy"
   przedefiniowano jako obejmujący tytoń "BEZ WZGLĘDU NA WILGOTNOŚĆ"
@@ -218,28 +221,30 @@ tematu akcyzy paliwowej)
     akcyzowym — TEN SAM moment (produkcja, WNT, import paliw/gazu,
     a TAKŻE inne czynności prowadzące do naliczenia akcyzy, np.
     przekroczenie dopuszczalnych norm UBYTKÓW)
-  → PODMIOT ZOBOWIĄZANY: WPROWADZAJĄCY na rynek (importer/
-    wyprowadzający ze składu podatkowego) — ⭐ opłata NIE PRZECHODZI
+  → PODMIOT ZOBOWIĄZANY (art. 37j ust. 1): producent, importer, dokonujący WNT (także uprawniony
+    odbiorca) i każdy inny podatnik akcyzy od tych paliw — ⭐ opłata NIE PRZECHODZI
     formalnie na KOLEJNYCH uczestników łańcucha dostaw (analogicznie
     do konstrukcji NCW — Narodowego Celu Wskaźnikowego — i rezerw
     obowiązkowych)
-  → STAWKI NA 2026 R. (obwieszczenie Ministerstwa Infrastruktury z
-    8.12.2025, WALORYZOWANE corocznie wg wskaźnika CPI — art. 37m
+  → STAWKI NA 2026 R. (obwieszczenie Ministra Infrastruktury z
+    4.12.2025, M.P. poz. 1238, WALORYZOWANE corocznie wg wskaźnika CPI — art. 37m
     ust. 2 ustawy o autostradach płatnych): **210,29 zł/1000 l**
     benzyn silnikowych (+8,09 zł r/r), **453,52 zł/1000 l** olejów
     napędowych (+17,45 zł r/r), **256,75 zł/1000 kg** gazów (+9,88
     zł r/r)
+  → STAWKI OD 1.01.2027 (obwieszczenie z 5.11.2026, M.P. poz. 1132): **216,39 zł/1000 l** benzyn,
+    **466,68 zł/1000 l** olejów napędowych, **264,20 zł/1000 kg** gazów
   → MECHANIZM WALORYZACJI: stawki ROSNĄ CO ROKU AUTOMATYCZNIE, wg
     wskaźnika wzrostu cen towarów/usług konsumpcyjnych za PIERWSZE
     TRZY KWARTAŁY roku poprzedniego — NIE wymaga NOWEJ ustawy, TYLKO
     obwieszczenia
 
 ⭐ OPŁATA EMISYJNA (odrębna, TRZECIA danina — od 1.01.2019):
-  → STAWKA: **80,00 zł/m³** (jednolita, NIEZRÓŻNICOWANA wg rodzaju
-    paliwa w dostępnych źródłach — ⚠️ zweryfikuj, czy NIE była
-    zmieniana od wprowadzenia)
-  → OBOWIĄZEK: przedsiębiorcy WPROWADZAJĄCY na rynek krajowy paliwa
-    silnikowe
+  → STAWKA (art. 321f Prawa ochrony środowiska, t.j. Dz.U. 2026 poz. 1453): **80 zł/1000 l**
+    benzyn silnikowych i olejów napędowych; GAZ nie podlega tej opłacie (art. 321a ust. 3)
+  → OBOWIĄZEK: producent, importer, dokonujący WNT i inny podatnik akcyzy od tych paliw (art. 321c);
+    informacja i wpłata do 25. dnia następnego miesiąca, przy imporcie — w terminie dla
+    należności celnych (art. 321h ust. 1)
 
 ⭐ PRAKTYCZNA KONSEKWENCJA dla obliczeń: PEŁNY, ŁĄCZNY koszt
   fiskalny litra paliwa = AKCYZA + OPŁATA PALIWOWA + OPŁATA
@@ -247,14 +252,12 @@ tematu akcyzy paliwowej)
   NIE tylko sama akcyza — PRZY cytowaniu "łącznego obciążenia
   paliwa" ZAWSZE PRECYZUJ, KTÓRE elementy są uwzględnione
 
-⭐ ⚡ AKTUALNY STATUS PAKIETU "CENY PALIWA NIŻEJ" (CPN) — WYSOKO
-  ZMIENNY: potwierdzone WIELOKROTNE, KOLEJNE przedłużenia obniżonej
-  stawki VAT+akcyzy w 2026 r. (np. przedłużenie do 31.05.2026,
-  KOLEJNE przedłużenie do 15.06.2026 — publikowane W ROZPORZĄDZENIACH
-  wchodzących w życie Z DNIEM OGŁOSZENIA) — ⚠️ TEN PAKIET wymaga
-  WERYFIKACJI NA BIEŻĄCO, z uwagi na WZORZEC krótkoterminowych,
-  POWTARZAJĄCYCH SIĘ przedłużeń — NIE zakładaj z góry ANI że pakiet
-  WYGASŁ, ANI że nadal obowiązuje, BEZ świeżego sprawdzenia
+⭐ ⚡ AKTUALNY STATUS PAKIETU "CENY PALIWA NIŻEJ" (CPN) — sprawdzony w ELI 2026-12-23:
+  → VAT: 8% na benzyny, oleje napędowe i biokomponenty stanowiące samoistne paliwa od 3.10.2026 do
+    31.12.2026 (§ 11c rozporządzenia o obniżonych stawkach, dodany Dz.U. 2026 poz. 1288); wcześniejsze
+    okresy nie są ciągłe (np. § 11b: 17–31.08.2026) — ustal stawkę na datę WYKONANIA dostawy (art. 41 ust. 14a VAT)
+  → AKCYZA: upoważnienie do obniżek (art. 164c) wygasło 30.06.2026 — potem stawki z art. 89 ust. 1
+  → Od 1.01.2027 — sprawdź w ELI, czy ogłoszono kolejne przedłużenie
 
 Potwierdzone w 6+ zgodnych źródłach, w tym e-petrol.pl [×2, portal
 branżowy z aktualnymi notowaniami], forsal.pl [marzec 2026, z

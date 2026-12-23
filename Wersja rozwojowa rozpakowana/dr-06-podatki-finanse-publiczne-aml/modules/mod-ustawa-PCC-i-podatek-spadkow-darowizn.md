@@ -27,11 +27,14 @@
 ### Stawki PCC (art. 7 ustawy o PCC — weryfikuj w ELI (RZĄD 1))
 
 ```
-1%:    Umowy sprzedaży ruchomości
-2%:    Umowy sprzedaży nieruchomości, praw spółdzielczych, użytkowania wieczystego
-0,5%:  Umowy spółki, podwyższenie kapitału, zmiana umowy
-0,5%:  Pożyczka osoby fizycznej dla osoby fizycznej
-0,1%:  Hipoteka na sumie wierzytelności; 19 zł na kwotę nieokreśloną
+2%:    Sprzedaż nieruchomości i RZECZY RUCHOMYCH (np. auto), użytkowania wieczystego,
+       własnościowego prawa do lokalu; tak samo zamiana, dożywocie, dział spadku,
+       zniesienie współwłasności, darowizna (art. 7 ust. 1 pkt 1 lit. a, pkt 2 lit. a)
+1%:    Sprzedaż innych praw majątkowych (np. udziałów, akcji, wierzytelności);
+       odpłatne użytkowanie i służebność
+0,5%:  Umowa spółki i jej zmiana (podwyższenie kapitału, dopłaty)
+0,5%:  Pożyczka — niezależnie od tego, kim są strony (zwolnienia: art. 9 pkt 10)
+0,1%:  Hipoteka na wierzytelność istniejącą; 19 zł na wierzytelność o wysokości nieustalonej
 ```
 
 ### ⭐⭐⭐ PCC OD POŻYCZEK — SZCZEGÓŁY (dodano 2026-08-12, na żądanie
@@ -62,10 +65,12 @@ sankcji)
     deklaracji PCC-3, BEZ wymogu przekazania środków NA rachunek —
     MOŻE być NAWET pożyczka W gotówce
 
-⭐⭐⭐ POWYŻEJ 36 120 ZŁ od najbliższej rodziny — zwolnienie NADAL
-  MOŻLIWE, ALE pod DWOMA warunkami ŁĄCZNIE:
+⭐⭐⭐ POWYŻEJ 36 120 ZŁ — zwolnienie NADAL MOŻLIWE (art. 9 pkt 10 lit. b),
+  ALE tylko dla WĘŻSZEGO kręgu z art. 4a ustawy SD (małżonek, zstępni,
+  wstępni, pasierb, rodzeństwo, ojczym, macocha — BEZ zięcia, synowej
+  i teściów) i pod DWOMA warunkami ŁĄCZNIE:
   1) złożenie deklaracji PCC-3 W TERMINIE **14 DNI** od DATY
-     dokonania CZYNNOŚCI — ⭐⭐⭐ TERMIN NIEPRZYWRACALNY (potwierdzone
+     dokonania CZYNNOŚCI (nie dotyczy umowy w formie aktu notarialnego) — ⭐⭐⭐ TERMIN NIEPRZYWRACALNY (potwierdzone
      wprost W oficjalnym Q&A podatki.gov.pl: "Termin TEN NIE
      PODLEGA przywróceniu")
   2) UDOKUMENTOWANIE otrzymania środków PRZELEWEM NA rachunek
@@ -84,10 +89,10 @@ sankcji)
 
 ⭐ KRĘGI OSÓB — RÓŻNICE PRAKTYCZNE:
   → ciotka/wujek/BRATANEK (II grupa PODATKOWA): NIGDY nie korzystają
-    ze zwolnienia RODZINNEGO Z PCC, NIEZALEŻNIE od kwoty — ZAWSZE
-    0,5%
-  → konkubent/PARTNER w związku NIEFORMALNYM (III grupa): TAK SAMO,
-    ZAWSZE 0,5%, BEZ zwolnienia
+    ze zwolnienia RODZINNEGO Z PCC — 0,5%, chyba że pożyczka nie
+    przekracza 1000 zł (art. 9 pkt 10 lit. d)
+  → konkubent/PARTNER w związku NIEFORMALNYM (III grupa): TAK SAMO
+    (0,5%, zwolnienie tylko do 1000 zł)
 
 Potwierdzone w 7+ zgodnych, BARDZO aktualnych źródeł (gazetaprawna.pl
 [×2, kwiecień-maj 2026], infor.pl [×2, kwiecień 2026], BEZPOŚREDNIO
@@ -95,23 +100,29 @@ podatki.gov.pl [Rząd 1, maj 2026, z oficjalnym Q&A], eksprespozyczka.pl
 [maj 2026], pitax.pl [grudzień 2025]).
 ```
 
-### PCC 6% — ZAKUP 2. I KOLEJNYCH MIESZKAŃ (od 31.08.2023!)
+### PCC przy zakupie mieszkania — zwolnienie „pierwsze mieszkanie” i stawka 6%
 
 ```
-Przy zakupie 2. i więcej nieruchomości mieszkalnych przez osobę fizyczną:
-  → 6% PCC od wartości rynkowej
-  → ZWOLNIENIE: zakup 1. mieszkania (art. 9 pkt 17 ustawy o PCC)
-  → Warunek zwolnienia: podatnik nie posiada żadnego innego lokalu/domu
-  ⚠️ Weryfikuj aktualne warunki i wyjątki w ELI (RZĄD 1)
-web_search: "PCC 6% mieszkanie 2025 warunki 2 lokal zwolnienie"
+PIERWSZE mieszkanie / dom jednorodzinny (rynek wtórny, bez VAT): ZWOLNIENIE (art. 9 pkt 17)
+  → każdy kupujący to osoba fizyczna, której w dniu sprzedaży I PRZED tym dniem nie
+    przysługiwało żadne z tych praw ani udział w nich
+  → wyjątek: udział do 50% nabyty w drodze DZIEDZICZENIA nie przeszkadza
+DRUGIE i kolejne mieszkanie z rynku wtórnego: zwykła stawka 2% (NIE 6%)
+6% (art. 7a): SZÓSTY i każdy następny lokal mieszkalny w budynku/budynkach na jednej
+  nieruchomości gruntowej, OPODATKOWANY VAT, kupowany przez tego samego nabywcę
+  (także udziały; dotyczy również firm) — PCC pobiera się tu mimo VAT
+  → przy współwłasności wystarczy, że próg spełnia jeden z kupujących (ust. 2)
 ```
 
 ### Wyłączenia (nie podlega PCC)
 
 ```
 □ Czynności podlegające VAT (zasada konkurencji VAT/PCC)
-  WYJĄTEK: Sprzedaż nieruchomości zwolnionych z VAT → podlega PCC
-□ Notariusz pobiera PCC przy aktach notarialnych (brak obowiązku deklaracji)
+  Poza PCC także czynność, w której choć jedna strona jest ZWOLNIONA z VAT z tytułu jej
+  dokonania; WYJĄTKI (podlegają PCC): nieruchomości, użytkowanie wieczyste, prawa do lokali
+  i miejsc postojowych oraz udziały i akcje (art. 2 pkt 4 lit. b); lokale z art. 7a (6%)
+□ Notariusz pobiera PCC przy aktach notarialnych (brak obowiązku deklaracji) — to pobór
+  przez płatnika, nie wyłączenie z podatku
 ```
 
 ### ⚡ Sprzedaż rzeczy ruchomych — próg zwolnienia (art. 9 pkt 6) — ZMIANA OD 3.11.2026
@@ -132,7 +143,10 @@ INTERTEMPORALNIE: do czynności dokonanych przed 3.11.2026 — przepisy
 ### Termin i deklaracja
 
 ```
-PCC-3: W terminie 14 dni od zawarcia umowy (gdy bez notariusza)
+PCC-3: W terminie 14 dni od powstania obowiązku podatkowego — zwykle od zawarcia umowy (gdy bez
+       notariusza); przy co najmniej 3 czynnościach w miesiącu możliwa zbiorcza PCC-4 do 7. dnia
+       następnego miesiąca (art. 10 ust. 1a). Powołanie się na niezgłoszoną czynność po 5 latach od
+       końca roku upływu terminu płatności rodzi obowiązek NA NOWO (art. 3 ust. 1 pkt 4)
 Opłata: samoobliczenie i zapłata równocześnie ze złożeniem deklaracji
 Notariusz: pobiera PCC i odprowadza za podatnika
 ```
@@ -152,8 +166,9 @@ GRUPA I:
   Małżonek, zstępni, wstępni, pasierb, zięć, synowa, rodzeństwo, ojczym, macocha, teściowie
 
 GRUPA II:
-  Zstępni rodzeństwa, rodzeństwo rodziców, małżonkowie rodzeństwa,
-  małżonkowie innych wstępnych
+  Zstępni rodzeństwa, rodzeństwo rodziców, zstępni i małżonkowie pasierbów,
+  małżonkowie rodzeństwa, rodzeństwo małżonków, małżonkowie rodzeństwa małżonków,
+  małżonkowie innych zstępnych
 
 GRUPA III:
   Inni nabywcy (niespokrewnieni)
@@ -162,20 +177,27 @@ GRUPA III:
 ### ZWOLNIENIE GRUPY 0 — WARUNKI
 
 ```
-⚠️ KRYTYCZNE: Zwolnienie wymaga ZGŁOSZENIA SD-Z2 w TERMINIE 6 MIESIĘCY od nabycia
-  → Nabycie tytułem darowizny: 6 miesięcy od daty darowizny
-  → Nabycie tytułem dziedziczenia: 6 miesięcy od uprawomocnienia stwierdzenia nabycia
-  → Niezgłoszenie w terminie = UTRATA ZWOLNIENIA i obowiązek zapłaty podatku!
+⚠️ KRYTYCZNE: Zwolnienie wymaga ZGŁOSZENIA SD-Z2 w TERMINIE 6 MIESIĘCY od powstania obowiązku podatkowego
+  → Darowizna bez aktu notarialnego: od spełnienia świadczenia (otrzymania)
+  → Dziedziczenie: od uprawomocnienia postanowienia sądu albo od ZAREJESTROWANIA aktu poświadczenia
+    dziedziczenia / wydania europejskiego poświadczenia spadkowego (art. 4a ust. 1a)
+  → Późniejsza wiedza o nabyciu: 6 miesięcy od dowiedzenia się + uprawdopodobnienie (ust. 2)
+  → BEZ zgłoszenia: umowa w formie aktu notarialnego albo łączna wartość od tej samej osoby
+    do 36 120 zł w ciągu 5 lat (ust. 4)
+  → Niezgłoszenie = podatek jak dla I grupy; RATUNEK: wniosek o PRZYWRÓCENIE TERMINU (art. 4c, od
+    7.01.2026) — brak winy, 7 dni od ustania przyczyny, wraz ze zgłoszeniem
 
 Przy darowiźnie środków pieniężnych:
-  → Wymóg udokumentowania otrzymania na konto (przelew lub przekaz pocztowy)
+  → Gdy łącznie od tej samej osoby ponad 36 120 zł w ciągu 5 lat: udokumentowanie przekazania
+    na rachunek nabywcy lub przekazem pocztowym (art. 4a ust. 1 pkt 2)
 ```
 
 ### Kwoty wolne — ✅ ZWERYFIKOWANE 2026-07-27 (FAZA 3E/ZASADA 14)
 
 ```
-Obowiązujące od 1.07.2023 r. (rozporządzenie MF z 28.06.2023, Dz.U.
-2023 poz. 1226), NIEZMIENIONE do dnia weryfikacji (potwierdzone w 8+
+Kwoty wolne: art. 9 ust. 1 ustawy (t.j. Dz.U. 2026 poz. 478); skale:
+rozporządzenie MF z 28.06.2023 (Dz.U. 2023 poz. 1226, § 2; jego kwoty
+z § 1 są niższe od ustawowych, ich nie stosuj), NIEZMIENIONE do dnia weryfikacji (potwierdzone w 8+
 zgodnych źródłach 2026 r.: rankomat.pl, ifirma.pl, infor.pl,
 poradnikprzedsiebiorcy.pl, adwokatkaczorowska.pl, kancelaria-praga.pl,
 jplegal.pl — łączna wartość nabyć od JEDNEJ OSOBY z ostatnich 5 lat):
@@ -190,8 +212,9 @@ Stawki: I grupa 3-7% | II grupa 7-12% | III grupa 12-20%
 
 ⚠️ Nowelizacja z 21.11.2025 r. (Dz.U. 2025 poz. 1854, w życie
 7.01.2026 r.) — NIE zmieniła kwot ani stawek, tylko doprecyzowała
-moment powstania obowiązku podatkowego przy dziedziczeniu i
-ograniczyła ryzyko formalnej utraty zwolnień.
+moment powstania obowiązku podatkowego przy dziedziczeniu i dodała
+art. 4c: przywrócenie terminu zgłoszenia (SD-Z2) przy braku winy; także
+dla nabyć wcześniejszych, jeżeli termin nie upłynął przed 7.01.2026.
 
 ⚠️ MIMO POWYŻSZEGO — te kwoty bywały zmieniane rozporządzeniem MF w
 przeszłości (poprzednio: 10 434 zł dla grupy I do 2023 r.) — WERYFIKUJ
@@ -201,8 +224,15 @@ ponownie, jeśli używasz tego po dłuższym czasie od daty weryfikacji.
 ### Terminy SD
 
 ```
-SD-Z2 (zwolnienie gr. 0):  6 miesięcy od daty nabycia — ZAWITY
-SD-3 (deklaracja):         1 miesiąc od powstania obowiązku
+SD-Z2 (zwolnienie gr. 0):  6 miesięcy od powstania obowiązku podatkowego — PRZYWRACALNY przy braku winy
+                           (art. 4c)
+SD-3 (zeznanie):           1 miesiąc od powstania obowiązku; po niezgłoszeniu SD-Z2 — miesiąc od upływu
+                           tamtego terminu albo od ostatecznej odmowy przywrócenia (art. 17a ust. 1a)
+STAWKA 20%:                darowizna, na którą podatnik powołał się dopiero w toku czynności sprawdzających,
+                           kontroli lub postępowania, gdy podatku nie zapłacono (art. 15 ust. 4)
+POWÓDŹ 2024 (art. 19a–19b): darowizna wydana w 2026 r. na usunięcie skutków powodzi z września 2024 r.
+                           w gminach z wykazu — zwolniona; od części niewydanej do 31.12.2026 zeznanie
+                           do 31.01.2027
 ```
 
 ### ⭐⭐⭐ ULGA MIESZKANIOWA (art. 16 ustawy SD) — dodano 2026-08-11,
@@ -219,13 +249,14 @@ PODSTAWA: art. 16 ustawy SD (aktualny t.j. Dz.U. 2026 poz. 478,
   — NADWYŻKA ponad TEN limit ORAZ GRUNT pod budynkiem — PODLEGAJĄ
   opodatkowaniu NA zasadach OGÓLNYCH
 
-⭐⭐ KLUCZOWA WARTOŚĆ PRAKTYCZNA — DOSTĘPNA RÓWNIEŻ DLA DALSZYCH
-  GRUP: ulga NIE JEST zarezerwowana WYŁĄCZNIE dla NAJBLIŻSZEJ
-  rodziny (Grupa 0/I) — DOSTĘPNA RÓWNIEŻ dla Grupy II i III (np.
-  siostrzeńcy, wujkowie, A NAWET osoby NIESPOKREWNIONE) — TO
-  NAJSKUTECZNIEJSZY sposób NA UNIKNIĘCIE wysokiego podatku DLA
-  osób z TYCH dalszych grup, KTÓRE NORMALNIE zapłaciłyby PEŁNĄ
-  stawkę progresywną (7-20%)
+⭐⭐ KTO KORZYSTA (art. 16 ust. 1):
+  → I grupa: spadek, zapisy, polecenie ORAZ DAROWIZNA
+  → II grupa: tylko nabycie po śmierci (dziedziczenie, zapisy, polecenie
+    testamentowe) — NIE darowizna
+  → III grupa: tylko nabycie po śmierci I TYLKO opiekun spadkodawcy na
+    podstawie pisemnej umowy z podpisem notarialnie poświadczonym, przez
+    co najmniej 2 lata od poświadczenia — inne osoby niespokrewnione
+    ulgi NIE mają
 
 ⭐⭐⭐ WARUNKI (art. 16 ust. 2, WSZYSTKIE łącznie):
   1) nabywca NIE MOŻE BYĆ właścicielem ŻADNEGO innego budynku/
@@ -233,11 +264,14 @@ PODSTAWA: art. 16 ustawy SD (aktualny t.j. Dz.U. 2026 poz. 478,
      nieruchomości NIE WYŁĄCZA prawa DO ulgi — POTWIERDZONE
      konsekwentnym stanowiskiem organów PODATKOWYCH, m.in.
      interpretacja z 20.06.2022 [0111-KDIB2-2.4015.46.2022.2.DR]
-     ORAZ broszurą informacyjną MF)
+     ORAZ broszurą informacyjną MF) — albo przeniesie własność na
+     zstępnych, Skarb Państwa lub gminę w 6 MIESIĘCY od zeznania; tak
+     samo: brak spółdzielczego prawa do lokalu i brak NAJMU lokalu
+     (rozwiązanie w 6 miesięcy; ust. 2 pkt 3–4)
   2) ZAMIESZKIWANIE (Z jednoczesnym zameldowaniem NA pobyt stały) W
      nabytym lokalu/budynku PRZEZ **5 LAT**, BEZ zbycia
-  3) zgłoszenie NABYCIA w TERMINIE ustawowym (analogicznie do
-     terminów SD wyżej)
+  3) obywatelstwo polskie, UE lub EOG albo miejsce zamieszkania w RP lub
+     takim państwie w chwili nabycia (ust. 2 pkt 1, art. 4 ust. 4)
 
 ⭐⭐ MOMENT ROZPOCZĘCIA 5-LETNIEGO OKRESU: OD DNIA złożenia
   zeznania SD-3 (JEŚLI nabywca JUŻ mieszka w LOKALU W TYM dniu) —
@@ -252,7 +286,7 @@ PODSTAWA: art. 16 ustawy SD (aktualny t.j. Dz.U. 2026 poz. 478,
   MA CHARAKTER JEDYNIE deklaratoryjny, NIE wyznacza MOMENTU oceny
 
 ⭐ ZACHOWANIE ULGI PRZY SPRZEDAŻY i ZAKUPIE INNEJ nieruchomości
-  (art. 16 ust. 3/7/8) — ulga NIE PRZEPADA automatycznie PRZY
+  (art. 16 ust. 7 pkt 2, ust. 8) — ulga NIE PRZEPADA automatycznie PRZY
   zbyciu odziedziczonej nieruchomości, JEŚLI ŁĄCZNIE: (a) sprzedaż
   BYŁA uzasadniona KONIECZNOŚCIĄ zmiany WARUNKÓW/miejsca
   zamieszkania, (b) środki UZYSKANE ze sprzedaży PRZEZNACZONO na
@@ -262,12 +296,8 @@ PODSTAWA: art. 16 ustawy SD (aktualny t.j. Dz.U. 2026 poz. 478,
 
 ⚠️ NIESPEŁNIENIE KTÓREGOKOLWIEK z warunków ART. 16 ust. 2 SKUTKUJE
   UTRATĄ ulgi — WARUNKI SĄ liczne I MUSZĄ być SPEŁNIONE łącznie —
-  ⭐ CIEKAWY, DODATKOWY przypadek USTAWOWY: III grupa PODATKOWA —
-  osoby, KTÓRE sprawowały OPIEKĘ nad WYMAGAJĄCYM takiej opieki
-  spadkodawcą NA PODSTAWIE pisemnej UMOWY z podpisem NOTARIALNIE
-  poświadczonym, PRZEZ CO NAJMNIEJ 2 LATA od DNIA poświadczenia
-  podpisów — RÓWNIEŻ MOGĄ kwalifikować SIĘ do TEGO mechanizmu przy
-  nabyciu W DRODZE dziedziczenia/zapisu
+  lokal ZAJĘTY przez osoby trzecie: warunki można spełnić w ciągu 5 lat
+  od nabycia (ust. 3)
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO OpenLEX
 (dosłowny tekst art. 16, aktualny t.j. Dz.U. 2026 poz. 478) oraz
@@ -281,12 +311,12 @@ prawo-spadkowe-poznan.pl [styczeń 2026], kancelaria-praga.pl
 
 ## 4. STRATEGIA, QUALITY GATE, OUTPUT
 
-**Strategia:** SD: sprawdź czy nabycie mieści się w grupie 0 i złóż SD-Z2 PRZED upływem 6 miesięcy. PCC: przy zakupie nieruchomości sprawdź czy jest to 1. czy 2.+ mieszkanie. Przy sporze z organem: termin 14 dni na odwołanie (Op).
+**Strategia:** SD: sprawdź czy nabycie mieści się w grupie 0 i złóż SD-Z2 PRZED upływem 6 miesięcy. PCC: przy zakupie nieruchomości sprawdź zwolnienie pierwszego mieszkania (art. 9 pkt 17); stawka 6% dopiero od 6. lokalu z VAT w tej samej inwestycji (art. 7a). Przy sporze z organem: termin 14 dni na odwołanie (Op).
 
-**Quality gate:** Kwoty wolne SD — zweryfikowane (nie z pamięci)? SD-Z2 złożone w terminie 6 miesięcy? PCC 6% — sprawdzono czy jest to 2.+ nieruchomość?
+**Quality gate:** Kwoty wolne SD — zweryfikowane (nie z pamięci)? SD-Z2 złożone w terminie 6 miesięcy? PCC 6% — tylko 6. i następny lokal z VAT w tej samej inwestycji (art. 7a)?
 
 **Output:** Kwalifikacja (PCC/SD) → stawka/kwota wolna → deklaracja → spór (termin 14 dni).
 
 **Powiązania:** `mod-OP-ordynacja-podatkowa` | `dr-02` → `mod-KC-spadki` (nabycie majątku) | `dr-05` → `mod-ustawa-SKO` (odwołanie) | `pisma-procesowe-v3`
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000191 (PCC) | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241837 (SD)
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000191 (PCC) | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000478 (SD)

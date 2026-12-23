@@ -19,9 +19,10 @@
 Ustawa z 19.11.2024 r. (Dz.U. 2024 poz. 1757) — wejście w życie 01.01.2025
   → Nowe definicje legalne: "budynek" i "budowla" BEZPOŚREDNIO w ustawie podatkowej
     (poprzednio odesłanie do Prawa budowlanego — zakwestionowane przez TK SK 14/21 z 4.07.2023)
-  → Nowa definicja "budowli": obiekt budowlany niebędący budynkiem
-    (wyłączenia: obiekty małej architektury, wyrobiska górnicze)
-  → Nowa definicja "budynku": trwale z gruntem, wydzielony z przestrzeni przegrodami budowlanymi
+  → Nowa definicja "budowli" (art. 1a ust. 1 pkt 2): katalog ZAMKNIĘTY — obiekty z załącznika nr 4
+    i kategorie z lit. b–e; obiekt niewymieniony nie jest budowlą
+  → Nowa definicja "budynku": trwale z gruntem, przegrody, fundamenty i dach; BEZ silosów i zbiorników,
+    których parametrem wyznaczającym przeznaczenie jest pojemność (to budowle, zał. nr 4 poz. 6)
   → SKUTEK: konieczność weryfikacji opodatkowania wszystkich obiektów infrastrukturalnych!
   → Tekst jednolity: Dz.U. 2025 poz. 707 (t.j. z 02.06.2025)
 
@@ -64,14 +65,17 @@ Podatek od nieruchomości (budynki, budowle, grunty), podatek rolny, podatek le�
 ```
 Organ I instancji:   Wójt / Burmistrz / Prezydent (urząd gminy właściwej dla nieruchomości)
 Organ II instancji:  SKO (Samorządowe Kolegium Odwoławcze)
-Skarga do WSA:       30 dni od decyzji SKO
+Skarga do WSA:       30 dni od DORĘCZENIA decyzji SKO (art. 53 § 1 PPSA), za pośrednictwem SKO
 
-Dla osób fizycznych: Decyzja organu (nie deklaracja)
-Dla osób prawnych: Deklaracja DN-1 do 31 stycznia każdego roku + samodzielna zapłata
+Dla osób fizycznych: INFORMACJA o nieruchomościach w 14 DNI od powstania/wygaśnięcia obowiązku lub zmiany
+  (art. 6 ust. 6; także przy zwolnieniu — ust. 10), potem decyzja organu
+  Współwłasność z osobą prawną lub spółką: osoba fizyczna składa DEKLARACJĘ i płaci jak osoba prawna (ust. 11)
+Dla osób prawnych i jednostek organizacyjnych: Deklaracja DN-1 do 31 stycznia (obowiązek powstały później
+  lub zmiana: 14 dni) + zapłata bez wezwania: do 15. dnia każdego miesiąca, za styczeń do 31 stycznia (ust. 9)
 
 TERMINY PŁATNOŚCI (osoby fizyczne):
   → 4 raty: do 15 marca, 15 maja, 15 września, 15 listopada
-  (weryfikuj aktualne terminy w ustawie w ELI (RZĄD 1))
+  → kwota do 100 zł: jednorazowo w terminie pierwszej raty (art. 6 ust. 11a)
 
 TERMIN NA ODWOŁANIE OD DECYZJI: 14 dni (art. 223 § 2 Op) — wnoszone za pośrednictwem organu, który wydał decyzję (art. 223 § 1)
 ```
@@ -97,9 +101,11 @@ komunikatu Prezesa GUS z 15.07.2025, M.P. z 17.07.2025 poz. 652):
   Budowle:                         2% wartości (bez zmian)
 ⚠️ To stawki MAKSYMALNE — rzeczywista stawka w konkretnej gminie może
 być NIŻSZA (uchwała rady gminy), sprawdź zawsze lokalną uchwałę.
-Wzrasta CO ROKU o wskaźnik inflacji GUS — sprawdź ponownie po
-1.01.2027 (nowe obwieszczenie MF, zwykle publikowane latem/jesienią
-roku poprzedniego).
+Wzrasta CO ROKU o wskaźnik inflacji GUS (art. 20).
+Stawki maksymalne na 2027 r. (obwieszczenie z 23.07.2026, M.P. poz. 741):
+  Grunty związane z dz. gosp. 1,49 zł/m²; pozostałe 0,80 zł/m²
+  Budynki mieszkalne 1,29 zł/m²; związane z dz. gosp. 36,49 zł/m²; pozostałe 12,33 zł/m²
+Brak nowej uchwały gminy: stosuje się stawki z roku poprzedniego (art. 20a ust. 1).
 
 ⚠️ ZAWSZE weryfikuj stawki dla konkretnej gminy i roku:
 web_search: "stawki maksymalne podatek nieruchomości 2025 2026 MF obwieszczenie"
@@ -135,11 +141,10 @@ AKTYWNIE sporny temat)
      NAJWYŻSZA stawka, JAK dla budynków ZWIĄZANYCH z działalnością
      gospodarczą — 2026: **35,53 ZŁ/m²**
 
-⭐⭐ WARUNEK zastosowania NIŻSZEJ (mieszkaniowej) stawki: garaż
-  MUSI FAKTYCZNIE PEŁNIĆ funkcję POMOCNICZĄ dla mieszkania ORAZ być
-  ZBUDOWANY W bryle budynku MIESZKALNEGO (NIE jako odrębny obiekt)
-  ORAZ NIE być wykorzystywany DO działalności GOSPODARCZEJ —
-  SPEŁNIENIE WSZYSTKICH trzech przesłanek ŁĄCZNIE
+⭐⭐ WARUNEK zastosowania NIŻSZEJ (mieszkaniowej) stawki (art. 1a ust. 2c): pomieszczenie
+  przeznaczone do przechowywania pojazdów W budynku MIESZKALNYM (NIE odrębny obiekt),
+  NIEzajęte na prowadzenie działalności gospodarczej (art. 5 ust. 1 pkt 2 lit. b) — ustawa NIE wymaga
+  funkcji pomocniczej ani posiadania mieszkania w tym budynku
 
 ⭐ PRZED reformą (STAN historyczny, DLA porównania/spraw za lata
   2023-2024): wyodrębniony PRAWNIE garaż wielostanowiskowy W
@@ -147,7 +152,8 @@ AKTYWNIE sporny temat)
   PODCZAS gdy NIEWYODRĘBNIONE miejsce W tej samej HALI garażowej
   (część nieruchomości WSPÓLNEJ) — stawką MIESZKANIOWĄ — TA
   RÓŻNICA (dziesięciokrotna) BYŁA właśnie PRZEDMIOTEM skargi
-  konstytucyjnej — OBECNIE zniesiona
+  konstytucyjnej — OBECNIE zniesiona. TK odroczył utratę mocy do 31.12.2024: za lata wcześniejsze
+  odroczenie nie wyklucza wzruszenia orzeczeń tylko w sprawie SKARŻĄCYCH (cz. II sentencji)
 
 Potwierdzone w 6+ zgodnych źródeł, w tym wyrok TK SK 23/19 (cytowany
 dosłownie), podatnik.info [styczeń 2025], wynajmistrz.pl,
@@ -163,14 +169,19 @@ BUDYNEK (Dz.U. 2025 poz. 707 — weryfikuj aktualne brzmienie w ELI (RZĄD 1)):
   → Obiekt budowlany trwale związany z gruntem
   → Wydzielony z przestrzeni za pomocą przegród budowlanych
   → Posiada fundamenty i dach
+  → WYŁĄCZENIE: obiekt na materiały sypkie, w kawałkach, ciekłe lub gazowe, którego podstawowym
+    parametrem wyznaczającym przeznaczenie jest pojemność (silos, zbiornik) → budowla
 
 BUDOWLA (Dz.U. 2025 poz. 707 — weryfikuj aktualne brzmienie w ELI (RZĄD 1)):
-  → Obiekt budowlany NIEBĘDĄCY budynkiem
-  → Z wyłączeniami (obiekty małej architektury, wyrobiska górnicze)
-  → Obejmuje: sieci uzbrojenia, drogi, mosty, rurociągi, maszty, panele PV (uwaga!)
+  → Tylko obiekty z art. 1a ust. 1 pkt 2: (a) wymienione w ZAŁĄCZNIKU NR 4 (m.in. drogi, mosty, rurociągi,
+    linie, maszty, parkingi, ogrodzenia, wiaty), (b) elektrownie wiatrowe, jądrowe, fotowoltaiczne,
+    biogazownie, magazyny energii, kotły, piece — WYŁĄCZNIE CZĘŚCI BUDOWLANE, (c) przyłącza i urządzenia
+    niezbędne do użytkowania budynku lub obiektu z lit. a, (d) inne urządzenia techniczne — tylko części
+    budowlane, (e) fundamenty pod maszyny i urządzenia
+  → Podatek tylko od budowli ZWIĄZANYCH z działalnością gospodarczą (art. 2 ust. 1 pkt 3)
 
 ⚠️ Klasyfikacja specyficznych obiektów po reformie budzi spory:
-  → Panele fotowoltaiczne: budowla czy część budynku?
+  → Fotowoltaika: co jest „częścią budowlaną” (np. fundament, konstrukcja), a co urządzeniem?
   → Infrastruktura telekomunikacyjna: nowe przepisy
   → Obiekty hybrydowe (częściowo budynek, częściowo budowla)
   → Weryfikuj aktualną linię orzeczniczą WSA:
@@ -186,7 +197,8 @@ użytkownika — dotąd CAŁKOWICIE nieobecny temat)
 ⭐⭐ KATALOG GŁÓWNYCH ZWOLNIEŃ USTAWOWYCH (art. 7 ust. 1 ustawy o
   podatkach i opłatach lokalnych, Dz.U. 2025 poz. 707 t.j.):
   → infrastruktura KOLEJOWA (w rozumieniu ustawy o TRANSPORCIE
-    kolejowym) — ⚠️ patrz WAŻNY WYJĄTEK 2025 poniżej
+    kolejowym) — tylko udostępniana przewoźnikom, używana do przewozu osób, szerokotorowa
+    albo nieczynna (pkt 1 lit. a–b) — ⚠️ patrz WAŻNY WYJĄTEK 2025 poniżej
   → grunty/budynki/budowle POZOSTAŁE po LIKWIDACJI linii kolejowych
     — CZASOWO, max **3 LATA** od decyzji/rozporządzenia o likwidacji
   → infrastruktura PORTOWA (portów morskich/przystani morskich) +
@@ -194,8 +206,7 @@ użytkownika — dotąd CAŁKOWICIE nieobecny temat)
   → grunty W POSIADANIU podmiotu ZARZĄDZAJĄCEGO portem, pozyskane NA
     rozwój portu — max **5 LAT** od objęcia W posiadanie
   → budynki/budowle/grunty NA terenie CZĘŚCI LOTNICZYCH lotnisk
-    użytku PUBLICZNEGO — O ILE służą WYŁĄCZNIE działalności
-    przewozowej LUB ochronie środowiska
+    użytku PUBLICZNEGO (pkt 3 — bez dalszych warunków w ustawie)
   → wały OCHRONNE, grunty POD wałami/w MIĘDZYWALACH — Z WYJĄTKIEM
     zajętych NA działalność gospodarczą PRZEZ podmioty INNE niż
     spółki WODNE/ich związki
@@ -203,22 +214,22 @@ użytkownika — dotąd CAŁKOWICIE nieobecny temat)
     Z WYJĄTKIEM zajętych NA działalność gospodarczą
   → działki PRZYZAGRODOWE członków rolniczych SPÓŁDZIELNI
     produkcyjnych (WARUNKOWO)
-  → budynki NA terenie rodzinnych OGRODÓW działkowych (altany, W
-    granicach norm powierzchni Z Prawa budowlanego)
-  → budynki GOSPODARCZE na gruntach ROLNYCH, służące WYŁĄCZNIE
-    działalności rolniczej/LEŚNEJ/rybackiej
-  → ZABYTKI wpisane do REJESTRU — WARUNEK: utrzymanie ZGODNIE z
-    przepisami O ochronie zabytków ORAZ BRAK działalności
-    gospodarczej
-  → szkoły, UCZELNIE, instytuty BADAWCZE — grunty/budynki NA cele
-    EDUKACYJNE (o ile NIE prowadzi SIĘ tam działalności ZAROBKOWEJ)
+  → rodzinne OGRODY działkowe: grunty, altany i obiekty gospodarcze o powierzchni zabudowy do 35 m²,
+    budynki infrastruktury ogrodowej — Z WYJĄTKIEM zajętych NA działalność gospodarczą (pkt 12)
+  → budynki GOSPODARCZE: służące działalności leśnej lub rybackiej; położone na gruntach gospodarstw
+    ROLNYCH i służące WYŁĄCZNIE działalności rolniczej; zajęte na działy specjalne (pkt 4)
+  → ZABYTKI wpisane INDYWIDUALNIE do REJESTRU — WARUNEK: utrzymanie i konserwacja ZGODNIE z
+    przepisami O ochronie zabytków; działalność gospodarcza wyłącza TYLKO ZAJĘTĄ część (pkt 6)
+  → UCZELNIE i instytuty BADAWCZE — poza przedmiotami zajętymi NA działalność GOSPODARCZĄ (ust. 2 pkt 1, 5);
+    szkoły i przedszkola, publiczne i NIEPUBLICZNE — nieruchomości zajęte NA działalność OŚWIATOWĄ (pkt 2);
+    żłobki i kluby dziecięce (pkt 2a)
 
 ⭐⭐ WAŻNE ROZRÓŻNIENIE POJĘCIOWE: grunty ROLNE (klasy R, Ł, Ps) i
   LASY (Ls) SAME W SOBIE NIE PODLEGAJĄ W OGÓLE podatkowi od
   nieruchomości — TO NIE JEST formalnie "zwolnienie", TYLKO
-  WYŁĄCZENIE Z ZAKRESU przedmiotowego — TE grunty PODLEGAJĄ innemu
-  podatkowi — PODATKOWI ROLNEMU (patrz sekcja 6 NIŻEJ, w TYM samym
-  module) — ⭐ ROZRÓŻNIENIE to MA znaczenie PRAKTYCZNE, bo
+  WYŁĄCZENIE Z ZAKRESU przedmiotowego (art. 2 ust. 2), O ILE nie są zajęte NA działalność
+  gospodarczą — użytki rolne PODLEGAJĄ PODATKOWI ROLNEMU (patrz sekcja 6 NIŻEJ),
+  a lasy PODATKOWI LEŚNEMU (t.j. Dz.U. 2025 poz. 176) — ⭐ ROZRÓŻNIENIE to MA znaczenie PRAKTYCZNE, bo
   "zwolnienie" i "wyłączenie z zakresu" TO różne KONSTRUKCJE prawne
 
 ⭐⭐⭐ ŚWIEŻY, NIEROZSTRZYGNIĘTY SPÓR SĄDOWY (2026) — dot. WYJĄTKU dla
@@ -320,13 +331,18 @@ INTERTEMPORALNIE (ustawa 1354):
 Akt: Dz.U. 2025 poz. 1344 t.j.
 
 Podstawa opodatkowania: ha przeliczeniowy × cena skupu żyta z 11 kwartałów (GUS)
-Stawka: 2,5 q żyta (dla gruntów rolnych gospodarstw powyżej 1 ha)
+Stawka (art. 6 ust. 1): 2,5 q żyta od 1 ha PRZELICZENIOWEGO gospodarstwa rolnego (ponad 1 ha lub 1 ha przel.);
+  5 q żyta od 1 ha (fizycznego) pozostałych użytków rolnych
+Cena żyta: 66,42 zł/dt na 2026 r. (M.P. 2025 poz. 1085); 62,00 zł/dt na 2027 r. (M.P. 2026 poz. 1020);
+  rada gminy może ją obniżyć (art. 6 ust. 3)
+Osoby fizyczne: informacja w 14 dni, decyzja, 4 raty; osoby prawne: deklaracja do 15 STYCZNIA (art. 6a ust. 5–8)
 
 ⚠️ Cena skupu żyta zmienia się co rok:
 web_search: "cena skupu żyta GUS podatek rolny 2025 2026 podstawa opodatkowania"
 
-Zwolnienia: niektóre użytki zielone, grunty rolne zajęte na działalność ekologiczną
-  → weryfikuj aktualny katalog zwolnień w ustawie w ELI (RZĄD 1)
+Zwolnienia (art. 12), m.in.: użytki rolne klasy V, VI i VIz, użytki ekologiczne, grunty nabyte na utworzenie
+  lub powiększenie gospodarstwa do 100 ha (5 lat; nie przy zakupie od najbliższej rodziny — ust. 5),
+  grunty z zaprzestaną produkcją (do 20% i 10 ha, 3 lata); samo rolnictwo ekologiczne NIE zwalnia
 ```
 
 ---
@@ -341,4 +357,4 @@ Zwolnienia: niektóre użytki zielone, grunty rolne zajęte na działalność ek
 
 **Powiązania:** `mod-OP-ordynacja-podatkowa` | `dr-05` → `mod-ustawa-SKO` | `pisma-procesowe-v3`
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000707 | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251344
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000707 | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001344
