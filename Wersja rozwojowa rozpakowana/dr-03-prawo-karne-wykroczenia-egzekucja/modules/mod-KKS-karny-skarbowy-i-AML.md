@@ -49,8 +49,8 @@ Tabela kanoniczna: `prawo-polskie-v2/krajowe/shared/terminy.md`, sekcja KKS.
 | **rok** od popełnienia; **+2 lata** po wszczęciu postępowania | karalność **wykroczenia** skarbowego | art. 51 § 1–2 KKS |
 | **3 lata** od uprawomocnienia | niewykonanie kary za wykroczenie skarbowe | art. 51 § 3 KKS |
 | niezwłocznie, **najpóźniej w terminie wyznaczonym** przez finansowy organ postępowania przygotowawczego | zapłata należności przy **korekcie** (art. 16a); przy **czynnym żalu** (art. 16) — w terminie wyznaczonym przez uprawniony organ | art. 16 § 2, art. 16a § 2 KKS |
-| ⛔ do **wniesienia aktu oskarżenia** | wniosek o **dobrowolne poddanie się odpowiedzialności** (w postępowaniu finansowego organu) | art. 142 § 1 KKS |
-| ⛔ **nie przed upływem miesiąca** od złożenia; ponowny wniosek — niedopuszczalny | cofnięcie wniosku o dobrowolne poddanie się | art. 144 § 1–2 KKS |
+| ⛔ do **wniesienia aktu oskarżenia** | wniosek o **dobrowolne poddanie się odpowiedzialności** (w postępowaniu finansowego organu); **niedopuszczalne**, gdy przestępstwo skarbowe zagrożone jest ograniczeniem albo pozbawieniem wolności, przy warunkach z art. 37 § 1 lub art. 38 § 2 oraz przy niecofniętej interwencji | art. 142 § 1, art. 17 § 2 KKS |
+| ⛔ **nie przed upływem miesiąca** od złożenia ani po wniesieniu przez organ do sądu wniosku o zezwolenie; ponowny wniosek — niedopuszczalny | cofnięcie wniosku o dobrowolne poddanie się | art. 144 § 1–2 KKS |
 | ≥ **1/3** minimalnego wynagrodzenia (wykroczenie: ≥ **1/10**) | kwota tytułem grzywny przy wniosku o dobrowolne poddanie się | art. 143 § 1 pkt 2 KKS |
 | od **1/10** do **20-krotności** minimalnego wynagrodzenia; mandat ≤ **5-krotności**; wyrok nakazowy ≤ **10-krotności** | kara grzywny za wykroczenie skarbowe | art. 48 § 1–3 KKS |
 | ≤ **5-krotność** minimalnego wynagrodzenia | **ustawowy próg** — granica wykroczenia skarbowego | art. 53 § 3, § 6 KKS |
@@ -60,7 +60,9 @@ Tabela kanoniczna: `prawo-polskie-v2/krajowe/shared/terminy.md`, sekcja KKS.
 
 ⛔ **Kwoty „krotności" liczy się według minimalnego wynagrodzenia z CZASU CZYNU**
 (art. 53 § 3, § 14–16) — nie z dnia orzekania. Kotwica kwotowa: `prawo-polskie-v2/krajowe/shared/oplaty/04-wartosci-powtarzalne-kotwice.md`.
-⛔ **Art. 16 § 5:** czynny żal jest bezskuteczny po rozpoczęciu przeszukania, **czynności
+⛔ **Art. 16 § 5–6:** czynny żal jest bezskuteczny, gdy organ ścigania miał już **wyraźnie
+udokumentowaną wiadomość** o czynie (pkt 1), i nie chroni m.in. kierującego wykonaniem czynu
+ani polecającego go osobie zależnej (§ 6); bezskuteczny jest też po rozpoczęciu przeszukania, **czynności
 sprawdzającej** lub kontroli zmierzającej do ujawnienia czynu (chyba że nie dała podstaw do
 wszczęcia postępowania). **Art. 16a § 3:** korekta nie działa po wszczęciu postępowania
 przygotowawczego albo ujawnieniu czynu w jego toku.

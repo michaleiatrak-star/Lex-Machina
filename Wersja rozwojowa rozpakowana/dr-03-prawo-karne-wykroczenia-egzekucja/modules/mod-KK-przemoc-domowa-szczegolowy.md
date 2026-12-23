@@ -74,13 +74,14 @@ NUMERY ALARMOWE — PODAJ NATYCHMIAST GDY SYTUACJA NAGŁA:
 | art. 3 ust. 1 | bezpłatna pomoc: poradnictwo, interwencja kryzysowa, schronienie, zaświadczenie lekarskie, pomoc w uzyskaniu mieszkania |
 | art. 11a ust. 1–2 | **sąd (nieproces)**: zobowiązanie sprawcy do opuszczenia mieszkania lub zakaz zbliżania się — gdy przemoc czyni wspólne zamieszkiwanie szczególnie uciążliwym; także gdy ofiara lub sprawca już się wyprowadzili |
 | art. 11a ust. 3 | osoba pozostająca w mieszkaniu ponosi opłaty (media, czynsz), chyba że sprawca jest wobec niej zobowiązany alimentacyjnie |
-| art. 11a ust. 5–8 | wykonanie jak opróżnienie lokalu; zabranie rzeczy tylko przy Policji, maks. 2 razy |
+| art. 11a ust. 5–8 | wykonanie jak opróżnienie lokalu; zabranie rzeczy tylko za zgodą osoby doznającej przemocy i przy Policji albo ŻW, maks. 2 razy |
 | art. 12 | obowiązek zawiadomienia Policji / prokuratora przez osoby, które w pracy powzięły podejrzenie przestępstwa ściganego z urzędu |
 
 ### POSTĘPOWANIE KARNE
 ```
 PODSTAWOWE PRZEPISY:
-  Art. 207 KK — znęcanie fizyczne lub psychiczne nad osobą bliską
+  Art. 207 KK — znęcanie fizyczne lub psychiczne nad osobą najbliższą albo inną osobą
+    w stałym lub przemijającym stosunku zależności
     §1:    kara pozbawienia wolności od 3 miesięcy do 5 lat
     §1a:   wobec osoby nieporadnej ze względu na wiek/stan — **6 miesięcy do 8 lat**
     §2:    ze szczególnym okrucieństwem — 1–10 lat
@@ -88,7 +89,9 @@ PODSTAWOWE PRZEPISY:
   TRYB ŚCIGANIA: z urzędu (Policja działa bez wniosku)
 
   Art. 190 KK — groźba karalna (np. groźby SMS, poczta głosowa)
-    §1: do 3 lat | TRYB: na wniosek (§2) — ZŁÓŻ WNIOSEK PISEMNIE
+    §1: do 3 lat | TRYB: na wniosek (§2) — ZŁÓŻ WNIOSEK PISEMNIE; bez wniosku można
+    ścigać, gdy brak wniosku wynika z obawy przed odwetem albo wymaga tego interes
+    społeczny (art. 12 § 4 KPK)
 
   Art. 190a KK — stalking / cyberstalking (często łącznie z art. 207)
     §1/§2: **6 miesięcy – 8 lat** (Dz.U. 2026 poz. 1342)
@@ -111,7 +114,9 @@ PODSTAWOWE PRZEPISY:
 ZAWIADOMIENIE O PRZESTĘPSTWIE:
   → Pisemne lub ustne do protokołu na Policji / w prokuraturze
   → Brak formularza — wystarczy opis zdarzenia
-  → Policja ma obowiązek przyjąć i nadać bieg (art. 304 §2 KPK)
+  → Organ musi niezwłocznie wydać postanowienie o wszczęciu albo odmowie (art. 305 § 1
+    KPK); art. 304 § 2 KPK nakłada na instytucje państwowe i samorządowe obowiązek
+    zawiadomienia
   → Brak zawiadomienia o wszczęciu albo odmowie w 6 tygodni → zażalenie do prokuratora
     nadrzędnego albo nadzorującego (art. 306 § 3 KPK)
 ```
@@ -120,19 +125,23 @@ ZAWIADOMIENIE O PRZESTĘPSTWIE:
 ```
 NAKAZ OPUSZCZENIA LOKALU — SĄDOWY (art. 11a ustawy o przeciwdziałaniu przemocy):
   → Wniosek do sądu rejonowego (wydział cywilny)
-  → Możliwy nakaz kontaktu z małoletnimi dziećmi / zakaz zbliżania
+  → Możliwy zakaz zbliżania się do osoby i zakaz kontaktowania się z nią oraz zakaz
+    wstępu do szkoły / pracy (art. 11aa) — gdy zagrożone jest życie lub zdrowie;
+    zakaz kontaktowania także przy nękaniu środkami komunikacji elektronicznej
   → Niezależny od postępowania karnego
 
 ROZDZIELNOŚĆ MAJĄTKOWA (przemoc ekonomiczna):
-  → Wniosek do SR — z ważnych powodów (art. 52 KRO)
-  → Skutek od daty pozwu (co do zasady) — możliwe wstecz
+  → Pozew do SR — z ważnych powodów (art. 52 KRO)
+  → Skutek od dnia oznaczonego w wyroku; dzień wcześniejszy niż wytoczenie
+    powództwa tylko w wyjątkowych wypadkach, zwłaszcza przy życiu w rozłączeniu (§ 2)
 
 ALIMENTY ZABEZPIECZAJĄCE (art. 753 KPC — wystarczy uprawdopodobnić istnienie roszczenia):
   → Wniosek łącznie z pozwem o alimenty
   → SR w trybie natychmiastowym — bez rozprawy jeśli pilne
 
 WŁADZA RODZICIELSKA / KONTAKTY:
-  → Sąd może zakazać kontaktów sprawcy z dziećmi (art. 113⁶ KRO)
+  → Sąd zakaże kontaktów, gdy poważnie zagrażają dobru dziecka lub je naruszają
+    (art. 113³ KRO); może je ograniczyć (art. 113² KRO)
   → Wniosek o ograniczenie władzy rodzicielskiej — art. 109 KRO
   → Tryb zabezpieczający — możliwy przed złożeniem pozwu
 ```
@@ -174,7 +183,8 @@ IN MINUS: brak dokumentacji, odwołanie zeznań przez ofiarę (możliwe — ale
 BENCHMARKING:
   → Wywołaj orzeczenia-sadowe-v2 z frazą:
     "art. 207 KK znęcanie znamiona SN wyrok"
-    "nakaz opuszczenia lokalu naruszenie art. 244 KK"
+    "nakaz opuszczenia lokalu naruszenie art. 66b KW" (art. 244 KK tylko przy zakazach
+     orzeczonych przez sąd karny)
   ⚠️ NIEZWERYFIKOWANE — wyszukaj URL przed powołaniem: sn.pl / orzeczenia.ms.gov.pl
 
 REKOMENDACJA: □ Nakaz natychmiastowy  □ Zawiadomienie karne  □ Nakaz sądowy  □ Alimenty

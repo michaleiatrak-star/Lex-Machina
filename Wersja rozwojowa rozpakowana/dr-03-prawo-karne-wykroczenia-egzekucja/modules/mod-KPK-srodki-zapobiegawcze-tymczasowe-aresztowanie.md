@@ -33,7 +33,8 @@ zapobieżenia nowemu ciężkiemu przestępstwu.
   najmniej 8 lat pozbawienia wolności albo nieprawomocne skazanie przez
   sąd I instancji na co najmniej 3 lata; grożąca surowa kara może
   uzasadniać obawę utrudniania, ale nie zwalnia z indywidualnej oceny;
-- § 3: wyjątkowa podstawa prewencyjna dotycząca obawy nowego przestępstwa
+- § 3: wyjątkowa podstawa prewencyjna (tylko przy zarzucie zbrodni lub
+  umyślnego występku) dotycząca obawy nowego przestępstwa
   przeciwko życiu, zdrowiu lub bezpieczeństwu powszechnemu;
 - § 4: sąd uwzględnia rodzaj, charakter i nasilenie konkretnych obaw.
 
@@ -116,8 +117,10 @@ zastosowaniu TA”, jeżeli sąd w rzeczywistości odmówił zastosowania środk
   w którego okręgu prowadzi się postępowanie.
 - Droga zażalenia na postanowienie sądu wynika z zasad ogólnych; nie wolno
   z art. 252 wyprowadzać uniwersalnej reguły „ten sam sąd w składzie trzech
-  sędziów”. Art. 426 § 2 przewiduje zażalenia poziome tylko w wymienionych
-  tam sytuacjach.
+  sędziów” (wyjątek: art. 254 § 3). Art. 426 § 2 przewiduje zażalenia poziome
+  tylko w wymienionych tam sytuacjach, m.in. gdy sąd odwoławczy zastosuje TA
+  dopiero na skutek zażalenia prokuratora: zażalenie do innego równorzędnego
+  składu tego sądu.
 - Art. 460: termin wniesienia zażalenia wynosi 7 dni od ogłoszenia
   postanowienia, a gdy doręczenie jest wymagane — od doręczenia.
 - Art. 463 § 2: zażalenie dotyczące TA przekazuje się do rozpoznania w
@@ -125,7 +128,11 @@ zastosowaniu TA”, jeżeli sąd w rzeczywistości odmówił zastosowania środk
 - Art. 252 § 3: sąd rozpoznaje zażalenie dotyczące TA nie później niż w
   ciągu 7 dni od przekazania go wraz z niezbędnymi aktami.
 - Art. 254: oskarżony może w każdym czasie żądać uchylenia lub zmiany
-  środka; nowe okoliczności należy udokumentować.
+  środka; rozstrzygnięcie w ciągu 3 dni (§ 1); nowe okoliczności należy
+  udokumentować. Zażalenie na rozstrzygnięcie wniosku TYLKO, gdy wniosek
+  złożono po co najmniej 3 miesiącach od postanowienia w przedmiocie środka
+  (§ 2); na postanowienie sądu rozpoznaje je ten sam sąd w składzie trzech
+  sędziów (§ 3).
 
 ---
 

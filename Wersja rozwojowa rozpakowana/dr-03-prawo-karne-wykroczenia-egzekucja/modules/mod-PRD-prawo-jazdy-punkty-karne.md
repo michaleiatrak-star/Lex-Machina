@@ -16,7 +16,7 @@
 |---|---|---|---|
 | Prawo o ruchu drogowym (PRD) | Dz.U. 2024 poz. 1251 t.j. ze zm. | ze zm. po t.j. (ELI 2026-10-09): Dz.U. 2025 poz. 820, 1006, 1676, 1734, 1843, 1872, Dz.U. 2026 poz. 180, 982; zapowiedź Dz.U. 2026 poz. 875 (01.01.2027), 1073 (11.05.2027) | Weryfikuj aktualny t.j. i brzmienie art. — ELI (RZĄD 1) |
 | Ustawa o kierujących pojazdami (u.k.p.) | Dz.U. 2025 poz. 1226 t.j. ze zm. | ze zm. po t.j. (ELI 2026-10-09): Dz.U. 2025 poz. 1676, 1872, Dz.U. 2026 poz. 180, 982; zapowiedź Dz.U. 2026 poz. 187 (19.05.2028) | Aktualny t.j. i brzmienie art. — weryfikuj ELI |
-| Ustawa o zmianie PRD (BRD I) | Dz.U. 2025 poz. 1676 | Ogł. 2.12.2025; zasadniczo od 3.03.2026 (w tym okres próbny art. 91–92 u.k.p.); część od 3.12.2025, 17.12.2025, 3.06.2026 i 3.09.2026 (art. 22) ✅ [VER: ELI DU/2025/1676 text.pdf, RZĄD 1, 2026-10-20] | Prawo jazdy od 17 lat, cofnięcie za jazdę po zatrzymaniu |
+| Ustawa o zmianie PRD (BRD I) | Dz.U. 2025 poz. 1676 | Ogł. 2.12.2025; zasadniczo od 3.03.2026 (okres próbny, art. 91–92 u.k.p., oraz art. 103 ust. 1 pkt 3 i 6 u.k.p. stosowane dopiero od 4.09.2026: art. 9 ust. 1, zm. 2026/180); część od 3.12.2025, 17.12.2025, 3.06.2026 i 3.09.2026 (art. 22) ✅ [VER: ELI DU/2025/1676 text.pdf, RZĄD 1, 2026-10-20] | Prawo jazdy od 17 lat, cofnięcie za jazdę po zatrzymaniu |
 | Ustawa o poprawie BRD (BRD II) | Dz.U. 2025 poz. 1872 | W życie 29.01.2026; PRD art. 60 ust. 5, 135, 135a i u.k.p. art. 102 od 30.03.2026 (art. 9) ✅ [VER: ELI DU/2025/1872 text.pdf, RZĄD 1, 2026-10-20] | Nielegalne wyścigi, drift, brawurowa jazda — KK i KW |
 | Rozp. MSWiA ws. ewidencji kierujących | Dz.U. 2026 poz. 724 (nowe) | W życie 03.06.2026 | **ZASTĄPIONE**: Dz.U. 2023 poz. 1897 ze zm. Dz.U. 2026 poz. 144 → nowe rozporządzenie 29.05.2026 |
 | KK (art. 178a, 180a, 115 §26) | Dz.U. 2026 poz. 1342 t.j. | t.j. obejmuje Dz.U. 2025 poz. 1872; po t.j. tych jednostek nie zmieniono (2026/1466 od 2026-11-21 zmienia art. 42 i 84 — sekcja zakazów) | Nowe przestępstwa drogowe od 29.01.2026; szczegóły: `mod-PRD-nowe-przestepstwa-drogowe-BRD` |
@@ -37,23 +37,25 @@ Przed każdym powołaniem:
 ### A. Ustawa BRD I (Dz.U. 2025 poz. 1676) — wejście w życie etapami
 
 ```
-OD 2026-01-XX (weryfikuj konkretną datę w ELI (RZĄD 1)):
-  → Cofnięcie uprawnień za jazdę mimo zatrzymania prawa jazdy
-    (nowa przesłanka cofnięcia — art. 103 u.k.p. zmieniony)
-  → Zmiany art. 135 PRD — nowe podstawy zatrzymania pj
+OD 2026-09-04 (w mocy od 3.03.2026, stosowane po 6 miesiącach — art. 9 ust. 1):
+  → Cofnięcie uprawnień początkującym kierowcom (art. 103 ust. 1 pkt 3 u.k.p.)
+  → Nowe zasady okresu próbnego (rozdział 14 u.k.p.): 2 lata (standardowy) /
+    3 lata, najdłużej do ukończenia 20 lat (od 17 lat)
 
 OD 2026-03-03:
   → Prawo jazdy kat. B od 17. roku życia (z ograniczeniami — osoba towarzysząca)
-  → Nowe zasady okresu próbnego: 2 lata (standardowy) / 3 lata lub do 20 r.ż. (od 17 lat)
-  → Cyfrowe prawo jazdy (mObywatel) = pełnoprawny odpowiednik dokumentu fizycznego PL
-    (przy wyjazdach zagranicznych nadal wymagany dokument plastikowy)
+  → Cofnięcie uprawnień na 5 lat za jazdę mimo zatrzymania prawa jazdy (art. 103
+    ust. 1 pkt 5 u.k.p.; bez odroczenia — art. 4 pkt 2 ustawy 2026/180)
+  → Zmiany art. 135 PRD — podstawy zatrzymania pj
+  → [Nie jest to zmiana z tej ustawy] W Polsce kierowca nie musi mieć przy sobie
+    krajowego pj (art. 38 ust. 1 pkt 1 PRD); za granicą dokument plastikowy
   → Nowe zasady zatrzymania PJ za >50 km/h poza obszarem zabudowanym
     (drogi jednojezdniowe dwukierunkowe — NIE autostrady i drogi ekspresowe)
   → Nowe zasady UTO (urządzenia transportu osobistego)
 
 OD 2026-06-03:
   → Obowiązek kaszków dla dzieci do 16 lat na rowerach i hulajnogach
-  → Podniesienie min. wieku na hulajnogę elektryczną: z 10 do 13 lat
+  → (już od 2026-03-03) min. wiek na hulajnogę elektryczną: 13 lat
 
 WERYFIKUJ: web_search "ustawa BRD Dz.U. 2025 poz. 1676 daty wejścia w życie szczegółowe"
 ```
@@ -74,19 +76,16 @@ KLUCZOWA ZMIANA: OGRANICZENIE REDUKCJI PUNKTÓW PO SZKOLENIU
   → Redukcja po szkoleniu TYLKO dla naruszeń oznaczonych wybranymi kodami z załącznika nr 1
   → Wykluczono m.in.:
     • Przestępstwa w ruchu drogowym (wypadek, jazda po alkoholu itp.)
-    • Przekroczenie prędkości o ponad 30 km/h (kody grupy E — weryfikuj dokładne kody)
+    • Przekroczenie prędkości o ponad 30 km/h (kody E 01–E 05)
     • Spowodowanie zagrożenia bezpieczeństwa w ruchu drogowym
     • Nieprawidłowe zachowanie wobec pieszych
-  → Doprecyzowanie (przed podpisaniem): DODANO możliwość redukcji za przekroczenie
-    prędkości o 21–30 km/h (kody E 06–E 10) — weryfikuj przez web_search
+  → Przekroczenie prędkości DO 30 km/h włącznie (kody E 06–E 10) PODLEGA redukcji;
+    pełna lista kodów: § 11 rozporządzenia
 
-  UWAGA: Przekroczenie >20 km/h → w wielu kategoriach brak możliwości redukcji szkoleniem
-  Jedyna opcja: poczekać 1 rok od opłacenia mandatu
-
-  AUTOMATYCZNE USUWANIE PUNKTÓW (1 rok) — NOWE OGRANICZENIE:
-  → Automatyczne kasowanie po roku RÓWNIEŻ ograniczone nową listą wyłączeń
-  → Za najpoważniejsze naruszenia: punkty NIE kasują się automatycznie po roku
-  → Weryfikuj aktualną listę: web_search "automatyczne kasowanie punktów 2026 nowe zasady"
+  AUTOMATYCZNE USUWANIE PUNKTÓW (1 rok) — BEZ wyłączeń dla poważnych naruszeń:
+  → Po roku od uprawomocnienia rozstrzygnięcia (§ 6 ust. 1 pkt 5); przy mandacie
+    z art. 17 ust. 3 ustawy Dz.U. 2021 poz. 2328 — od uiszczenia grzywny (§ 6 ust. 2)
+  → Lista kodów z § 11 dotyczy TYLKO szkolenia, nie kasowania po roku
 
 WERYFIKUJ AKTUALNE KODY: ELI (RZĄD 1) → Dz.U. 2026 poz. 724 → załącznik nr 1
 ```
@@ -101,11 +100,13 @@ WERYFIKUJ AKTUALNE KODY: ELI (RZĄD 1) → Dz.U. 2026 poz. 724 → załącznik n
 □ Ile punktów karnych aktualnie na koncie? → SPRAWDŹ: mObywatel lub CEPIK
 □ Czy pj mniej niż 12 miesięcy (limit 20 pkt) czy powyżej (limit 24 pkt)?
 □ Czy kierowca jest w OKRESIE PRÓBNYM? (2 lata lub 3 lata dla pj od 17 r.ż. — weryfikuj)
-  → W okresie próbnym: limit 20 pkt, bezwzględne 0,0‰ alkoholu
+  → Limit 20 pkt dotyczy TYLKO pierwszego roku od wydania pierwszego pj; w okresie
+    próbnym: po przekroczeniu 12 pkt obowiązkowe szkolenie, bezwzględne 0,0‰ alkoholu
 □ Czy przekroczono limit punktów (24/20)?
 □ Czy starosta wydał decyzję o zatrzymaniu (art. 102 u.k.p.) lub cofnięciu (art. 103 u.k.p.)?
 □ Czy sąd orzekł zakaz prowadzenia pojazdów (art. 42 KK / art. 29 KW)?
-□ Czy kierowca dalej prowadził po zatrzymaniu PJ? → art. 180a KK (przestępstwo)
+□ Czy kierowca dalej prowadził? Po ZATRZYMANIU PJ → art. 94 § 1 KW (wykroczenie, art. 104a
+  ust. 5 u.k.p.) i cofnięcie uprawnień; po COFNIĘCIU → art. 180a KK (przestępstwo)
 □ Czy chodzi o drift / wyścig / brawurową jazdę? → Dz.U. 2025 poz. 1872 (od 29.01.2026)
 □ Jaka podstawa zatrzymania przez policję (art. 135 PRD — weryfikuj aktualne brzmienie)?
 □ Czy mandat przyjęto czy odmówiono? Kiedy wpłynął wyrok nakazowy?
@@ -118,40 +119,44 @@ WERYFIKUJ AKTUALNE KODY: ELI (RZĄD 1) → Dz.U. 2026 poz. 724 → załącznik n
 
 ### Podstawy prawne
 ```
-Art. 98a u.k.p. (Dz.U. 2025 poz. 1226 ze zm.) — ewidencja i limity punktów
+Art. 17–18 ustawy z 2.12.2021 (Dz.U. 2021 poz. 2328) — ewidencja, limity i ich skutki
+  (stosowane do wdrożenia rozwiązań technicznych; art. 98a u.k.p. dotyczy badań i kursów)
 Rozp. MSWiA z 29.05.2026 r. (Dz.U. 2026 poz. 724) — taryfikator, kody naruszeń, szkolenia
 
 WERYFIKACJA AKTUALNYCH PUNKTÓW:
-  → mObywatel (aplikacja) — bezpłatnie, natychmiast; od 03.03.2026 = pełnoprawne pj w PL
+  → mObywatel (aplikacja) — bezpłatnie, natychmiast
   → https://historiapojazdu.gov.pl → dane pojazdu + dane OC
   → https://moj.gov.pl → e-usługi rządowe
   → Komenda Powiatowa / Miejska Policji — wniosek pisemny
   → web_search: "sprawdzenie punktów karnych mObywatel CEPIK 2026"
 ```
 
-### Limity punktów (weryfikuj w u.k.p. art. 98a)
+### Limity punktów (art. 18 ustawy Dz.U. 2021 poz. 2328; art. 103 ust. 1 pkt 3 u.k.p.)
 ```
-Kierowca z pj POWYŻEJ 12 miesięcy poza okresem próbnym: LIMIT = 24 pkt
-Kierowca z pj DO 12 MIESIĘCY (nowicjusz/nowy okres próbny): LIMIT = 20 pkt
-Kierowca w OKRESIE PRÓBNYM (2–3 lata): LIMIT = 20 pkt + bezwzględne 0,0‰
+Kierowca z pj POWYŻEJ roku od pierwszego wydania: LIMIT = 24 pkt (kontrolne sprawdzenie)
+Kierowca w PIERWSZYM ROKU od wydania pierwszego pj: LIMIT = 20 pkt → COFNIĘCIE uprawnień
+Kierowca w OKRESIE PRÓBNYM (2–3 lata): próg 12 pkt (szkolenie) + bezwzględne 0,0‰
 
-NOWY OKRES PRÓBNY od 03.03.2026 (pj od 17 lat — Dz.U. 2025 poz. 1676):
-  → Czas: 3 lata lub do ukończenia 20. roku życia (co nastąpi później)
+NOWY OKRES PRÓBNY stosowany od 04.09.2026 (pj od 17 lat — Dz.U. 2025 poz. 1676):
+  → Czas: 3 lata, najdłużej do ukończenia 20 lat (co nastąpi WCZEŚNIEJ)
   → Obowiązki przez pierwsze 6 mies. lub do 18 r.ż.: jazda TYLKO z osobą towarzyszącą
     (ukończone 25 lat, ≥5 lat pj, brak zakazu, trzeźwość)
-  → Każde poważne naruszenie → możliwość wydłużenia okresu próbnego lub cofnięcia
+  → Dwa wykroczenia z katalogu → przedłużenie okresu próbnego; trzy wykroczenia albo
+    przestępstwo drogowe → cofnięcie (art. 92 ust. 1, art. 103 ust. 1 pkt 3 u.k.p.)
 
 ⛔ KOREKTA 2026-10-20: poprzednia wersja tego fragmentu przypisywała okres
-próbny ustawie Dz.U. 2025 poz. 1872 i datowała go na 3.09.2026 — OBA BŁĘDNE.
+próbny ustawie Dz.U. 2025 poz. 1872 (błędnie) i datowała go na 3.09.2026.
 Źródło: ustawa z 17.10.2025 (BRD I), Dz.U. 2025 poz. 1676, art. 4 pkt 20
 (nowe art. 91–92 u.k.p.), w życie po 3 miesiącach od ogłoszenia (ogł. 2.12.2025)
-→ od 3.03.2026 (art. 22 ustawy 1676).
+→ w mocy od 3.03.2026 (art. 22), ale STOSOWANE dopiero po 6 miesiącach, od 4.09.2026
+(art. 9 ust. 1 ustawy 1676).
 ✅ [VER: ELI DU/2025/1676 text.pdf, RZĄD 1, 2026-10-20]
 
-OKRES PRÓBNY — art. 91–92 u.k.p. (od 3.03.2026):
+OKRES PRÓBNY — art. 91–92 u.k.p. (stosowane od 4.09.2026):
   → Pierwsze prawo jazdy kat. B: 2 lata (osoba 18+) albo 3 lata (prawo jazdy
     z art. 8a — 17-latek), ale nie dłużej niż do ukończenia 20 lat; liczony od
-    wydania dokumentu, przy tymczasowym e-PJ — od zdanego egzaminu (art. 91 ust. 1–2)
+    wydania dokumentu, przy tymczasowym e-PJ — od uzyskania uprawnienia według art. 5b
+    ust. 5 (art. 91 ust. 1–2)
   → W okresie próbnym: 0,0 ‰ alkoholu / środka działającego podobnie (ust. 4);
     kierujący <18 lat: bez przewozu osób <18 lat bez pasażera z art. 8a ust. 2, bez
     transportu drogowego rzeczy, taksówki i przewozu okazjonalnego (ust. 5)
@@ -163,8 +168,8 @@ OKRES PRÓBNY — art. 91–92 u.k.p. (od 3.03.2026):
     stwierdzone prawomocnie → decyzja starosty: przedłużenie okresu próbnego o 2 lata
     albo uzupełniający okres próbny 2 lata (art. 92 ust. 1)
   → Cofnięcie uprawnień kat. B w okresie próbnym kończy okres próbny (art. 91 ust. 3a)
-  → Intertemporalnie: do osób, które uzyskały uprawnienia przed 3.03.2026 —
-    przepisy dotychczasowe (art. 16 ustawy 1676); postępowania w sprawie zatrzymania
+  → Intertemporalnie: do osób, które uzyskały prawo jazdy kat. B przed 4.09.2026 —
+    rozdział 14 w brzmieniu dotychczasowym (art. 16a ustawy 1676, dodany przez 2026/982); postępowania w sprawie zatrzymania
     PJ/cofnięcia uprawnień wszczęte przed tą datą — przepisy dotychczasowe (art. 14)
   → [NIEWERYFIKOWANE] wcześniejsze twierdzenia o „1 godzinie / 300 zł” i o
     zatrudnianiu kierowców 18+ kat. D od 3.09.2026 — nie wynikają z art. 91–92 u.k.p.;
@@ -176,10 +181,9 @@ Weryfikuj aktualne limity: web_search "limit punktów karnych 2026 art 98a ukp"
 ### Kasowanie punktów — NOWE ZASADY OD 03.06.2026
 ```
 AUTOMATYCZNE (po 1 roku) — ZMODYFIKOWANE od 03.06.2026:
-  → Kasowanie po 1 roku od uiszczenia grzywny mandatowej (gdy mandat stanowi dochód SP
-    lub wystawiła go ITD) — TYLKO dla naruszeń z listy dopuszczonej
-  → Za najpoważniejsze naruszenia: automatyczne kasowanie WYŁĄCZONE
-  → Weryfikuj: web_search "automatyczne usuwanie punktów 2026 rozporządzenie 724 wyłączenia"
+  → Kasowanie po roku od uprawomocnienia rozstrzygnięcia (§ 6 ust. 1 pkt 5 rozp. 724);
+    przy grzywnie mandatowej (dochód SP lub ITD) — po roku od jej uiszczenia (§ 6 ust. 2)
+  → Dotyczy WSZYSTKICH naruszeń; wyłączeń brak
 
 SZKOLENIE REDUKUJĄCE (WORD) — ZMODYFIKOWANE od 03.06.2026:
   → Raz na 6 miesięcy, TYLKO kierowcy z pj od >12 miesięcy
@@ -187,16 +191,19 @@ SZKOLENIE REDUKUJĄCE (WORD) — ZMODYFIKOWANE od 03.06.2026:
     rozporządzenia Dz.U. 2026 poz. 724
   → WYŁĄCZENIA (brak redukcji po szkoleniu):
     • Przestępstwa drogowe (wypadek, jazda po alkoholu, brawurowa jazda)
-    • Przekroczenie prędkości o >30 km/h (weryfikuj dokładny próg)
+    • Przekroczenie prędkości o >30 km/h (kody E 01–E 05)
     • Nieprawidłowe zachowanie wobec pieszych
     • Spowodowanie zagrożenia bezpieczeństwa w ruchu
   → Koszt szkolenia: ok. 950–1 100 zł
   → web_search: "szkolenie redukujące punkty karne WORD 2026 nowe zasady co można redukować"
 
 PO PRZEKROCZENIU LIMITU:
-  → Skierowanie na kontrolne sprawdzenie kwalifikacji + badanie psychologiczne
-  → Zdanie egzaminu → przywrócenie uprawnień + zerowanie punktów
-  → Niezdanie / niestawienie się → konieczność nowego kursu i pełnego egzaminu
+  → >24 pkt: skierowanie na kontrolne sprawdzenie kwalifikacji + badanie psychologiczne;
+    wynik pozytywny → usunięcie punktów i zwrot pj
+  → Niezdanie / niepoddanie się → COFNIĘCIE uprawnień; przywrócenie po egzaminie
+    państwowym (art. 49 ust. 1 pkt 3 u.k.p.), bez obowiązkowego nowego kursu
+  → >20 pkt w pierwszym roku od wydania pj: COFNIĘCIE i uzyskiwanie uprawnień od nowa
+    (art. 104 u.k.p.)
 ```
 
 ### Taryfikator punktów — WERYFIKUJ w rozp. Dz.U. 2026 poz. 724
@@ -205,25 +212,24 @@ PO PRZEKROCZENIU LIMITU:
 ⚠️ WYMAGANA weryfikacja online przed powołaniem konkretnych wartości:
    web_search: "taryfikator punktów karnych 2026 rozporządzenie Dz.U. 724 tabela kody"
 
-Przekroczenie prędkości (wartości ORIENTACYJNE — weryfikuj):
-  do 10 km/h: 1–2 pkt
-  11–20 km/h: 3–4 pkt
-  21–30 km/h: 5–7 pkt
-  31–40 km/h: 8–9 pkt
-  41–50 km/h: 10–13 pkt
-  >50 km/h (teren zabudowany): 15 pkt + NATYCHMIASTOWE ZATRZYMANIE PJ (3 mies.)
-  >50 km/h (poza zab., jednojezdniowe dwukier.): 15 pkt + zatrzymanie PJ (od 03.03.2026)
+Przekroczenie prędkości (załącznik nr 1, kody E 01–E 10):
+  do 10 km/h: 1 pkt | 11–15: 2 pkt | 16–20: 3 pkt
+  21–25 km/h: 5 pkt | 26–30: 7 pkt
+  31–40 km/h: 9 pkt | 41–50: 11 pkt
+  51–60 km/h: 13 pkt | 61–70: 14 pkt | >70: 15 pkt
+  >50 km/h (teren zabudowany): + ZATRZYMANIE PJ (3 mies.)
+  >50 km/h (poza zab., jednojezdniowe dwukier.): + zatrzymanie PJ (od 03.03.2026)
     → NIE dotyczy autostrad i dróg ekspresowych
 
 Alkohol / środki podobne:
-  0,2–0,5‰ (art. 87 KW): 10 pkt + możliwy zakaz
-  >0,5‰ (art. 178a KK): przestępstwo + zakaz prowadzenia
+  0,2–0,5‰ (art. 87 § 1 KW): 15 pkt (A 03) + zakaz OBOWIĄZKOWY (art. 87 § 3 KW)
+  >0,5‰ (art. 178a KK): 15 pkt (A 05), przestępstwo + zakaz prowadzenia
   ≥1,5‰: przepadek pojazdu OBLIGATORYJNY (art. 44b §1a KK, chyba że wyjątkowy wypadek);
          pojazd nie wyłącznie sprawcy → nawiązka 5 000–500 000 zł (art. 44b §5–§6)
 
-Wyprzedzanie na przejściu dla pieszych: 15 pkt (weryfikuj)
-Nieustąpienie pierwszeństwa pieszemu: 15 pkt (weryfikuj)
-Celowy drift (art. 86c KW — od 29.01.2026): ??? pkt + grzywna min. 1 500 zł
+Wyprzedzanie na przejściu dla pieszych: 15 pkt (B 02)
+Nieustąpienie pierwszeństwa pieszemu na przejściu: 15 pkt (B 03); przy skręcie 12 (B 05), przy cofaniu 10 (B 06)
+Celowy drift (art. 86c KW — od 29.01.2026): 10 pkt (A 10), z zagrożeniem 12 pkt (A 11) + grzywna min. 1 500 zł
   + od 30.03.2026: zatrzymanie PJ na 3 mies.
 ```
 
@@ -237,10 +243,14 @@ Celowy drift (art. 86c KW — od 29.01.2026): ??? pkt + grzywna min. 1 500 zł
 PODSTAWY ZATRZYMANIA — najważniejsze (weryfikuj aktualną listę w ELI (RZĄD 1)):
   □ Stan po alkoholu lub w stanie nietrzeźwości / narkotyki
   □ Uzasadnione podejrzenie przestępstwa/wykroczenia zagrożonego zakazem prowadzenia pj
+    (policjant MOŻE zatrzymać, pkt 3; w pozostałych przypadkach zatrzymuje obowiązkowo)
   □ Przekroczenie prędkości o >50 km/h w terenie zabudowanym
   □ Przekroczenie prędkości o >50 km/h poza terenem zabudowanym (jednojezdniowe,
     dwukierunkowe — od 03.03.2026, NIE autostrady/ekspresowe)
-  □ Przekroczenie limitu 24 punktów karnych
+  □ Przekroczenie limitu 24 punktów karnych (art. 16a ustawy Dz.U. 2018 poz. 957), a w pierwszym
+    roku od wydania pierwszego pj — 20 punktów (art. 135 ust. 1 pkt 1 lit. d PRD)
+  □ Przewóz osób ponad liczbę miejsc (ponad 2 osoby, w autobusie ponad 5); naruszenia
+    dotyczące tachografu (art. 135 ust. 1 pkt 2 lit. b, pkt 2a, ust. 2 PRD)
   □ Kierowanie w sposób z art. 60 ust. 5 PRD (celowy poślizg kół — drift; celowa utrata
     styczności koła z nawierzchnią; nie dot. osi podnoszonych N2, N3, M3) — art. 135 ust. 1
     pkt 2 lit. c PRD, od 30.03.2026 (Dz.U. 2025 poz. 1872); ⛔ sam „wyścig” nie jest tu podstawą
@@ -249,10 +259,13 @@ PODSTAWY ZATRZYMANIA — najważniejsze (weryfikuj aktualną listę w ELI (RZĄD
     opuszczaniu lub niezakończonym podnoszeniu zapór, wjazd za sygnalizator przy sygnale czerwonym,
     czerwonym migającym lub dwóch na przemian migających czerwonych; (e) wjazd na przejazd bez miejsca
     do kontynuowania jazdy po drugiej stronie ✅ [VER: ELI DU/2026/1466 text.pdf, RZĄD 1, 2026-12-16]
-  □ Brak dokumentu (pj) — ale od 03.03.2026 mObywatel = ważne pj w PL
+  ⛔ Brak krajowego pj przy sobie NIE jest podstawą zatrzymania (art. 38 ust. 1 pkt 1 PRD)
 
-SKUTEK: pokwitowanie → zakaz prowadzenia
-  Prowadzenie mimo zatrzymania → art. 103 u.k.p. → cofnięcie uprawnień (nowa przesłanka)
+SKUTEK: pokwitowanie UPRAWNIA jeszcze do jazdy: 7 dni (upływ ważności pj; podstawa
+  fakultatywna z pkt 3) albo 24 godziny (pkt 1 lit. c i f, pkt 2 i 2a); przy alkoholu,
+  lit. d i e — od razu brak uprawnienia (art. 135 ust. 4–5 PRD)
+  Prowadzenie mimo zatrzymania → art. 94 § 1 KW oraz cofnięcie uprawnień na 5 lat (art. 103
+    ust. 1 pkt 5 u.k.p., od 3.03.2026; tylko podstawy tam wymienione)
   Prowadzenie mimo cofnięcia → art. 180a KK (do 2 lat poz. wolności)
 
 Weryfikuj: ELI (RZĄD 1) → PRD → art. 135 (aktualne brzmienie)
@@ -262,7 +275,10 @@ Weryfikuj: ELI (RZĄD 1) → PRD → art. 135 (aktualne brzmienie)
 
 ```
 PODSTAWY (art. 102 ust. 1 u.k.p. — weryfikuj w ELI (RZĄD 1)):
-  → Niezdolność medyczna (lekarz lub psycholog)
+  → Nieprzedstawienie w terminie orzeczenia lekarskiego lub psychologicznego (pkt 3);
+    stwierdzone przeciwwskazania to podstawa COFNIĘCIA (art. 103 ust. 1 pkt 1)
+  → Przekroczenie prędkości o >50 km/h (pkt 4), przewóz ponad liczbę miejsc (pkt 5),
+    tachograf (pkt 7) → 3 miesiące; brak wymaganego szkolenia lub kursu (pkt 1a i 2)
   → pkt 9 (od 30.03.2026, Dz.U. 2025 poz. 1872 art. 6): kierujący celowo kierował
     pojazdem silnikowym lub motorowerem w sposób powodujący poślizg kół (drift) lub
     utratę styczności z nawierzchnią chociażby jednego koła (bez osi podnoszonych N2,
@@ -270,17 +286,18 @@ PODSTAWY (art. 102 ust. 1 u.k.p. — weryfikuj w ELI (RZĄD 1)):
   → pkt 10 i 11 (od 2026-11-21, Dz.U. 2026 poz. 1466 art. 3): przejazd kolejowy — zachowania jak
     w art. 135 ust. 1 pkt 2 lit. d i e PRD; odesłania w ust. 1b, 1c, 1e, 2b, 3 („7, 9, 10 i 11” /
     „7, 9, 10 lub 11”) oraz w art. 103 ust. 1 pkt 5, ust. 1a i art. 104a ust. 1 pkt 2 u.k.p. rozszerzone
-  → ⚠️ Przekroczenie limitu punktów — sprawdź podstawę w ELI: art. 102 ust. 1 u.k.p.
-    (t.j. 2025/1226) nie wymienia punktów jako przesłanki; skutki punktów reguluje
-    odrębny przepis u.k.p. — nie powołuj art. 102 bez odczytu
+  → ⚠️ Przekroczenie 24 punktów — podstawą NIE jest art. 102 u.k.p., lecz art. 7 ust. 1
+    pkt 5 ustawy z 20.03.2015 (Dz.U. 2015 poz. 541); skierowanie na sprawdzenie
+    i cofnięcie — art. 18 ustawy Dz.U. 2021 poz. 2328
   → Inne — weryfikuj aktualną listę w ELI (RZĄD 1)
 
 TRYB i ODWOŁANIE:
   → Policja/CEPiK → starosta → postępowanie KPA → decyzja
   → Odwołanie: Samorządowe Kolegium Odwoławcze (SKO) — 14 dni od doręczenia
-  → Skarga do WSA — 30 dni od decyzji SKO
-  ⚠️ Złożenie odwołania NIE wstrzymuje decyzji → KONIECZNIE: wniosek o wstrzymanie!
-    (art. 130 KPA lub art. 61 §3 PPSA)
+  → Skarga do WSA — 30 dni od doręczenia decyzji SKO
+  ⚠️ ZASADA: odwołanie w terminie WSTRZYMUJE decyzję (art. 130 § 2 KPA). WYJĄTEK: rygor
+    natychmiastowej wykonalności, obowiązkowy przy art. 102 ust. 1 pkt 1a, 4, 5, 7, 9, 10
+    i 11 u.k.p. → wniosek do SKO z art. 135 KPA; po skardze — art. 61 § 2–3 PPSA
 ```
 
 ---
@@ -289,8 +306,10 @@ TRYB i ODWOŁANIE:
 
 ```
 NOWE PRZESŁANKI OD 2026 (Dz.U. 2025 poz. 1676 — weryfikuj daty wejścia w życie):
-  → Kierowanie pojazdem mimo decyzji o zatrzymaniu pj (nowa przesłanka)
-  → Kierowanie bez uprawnień
+  → Kierowanie pojazdem mimo decyzji o zatrzymaniu pj → cofnięcie na 5 lat (pkt 5,
+    od 3.03.2026)
+  → Pierwszy rok: >20 pkt; okres próbny: przestępstwo drogowe, trzy wykroczenia albo
+    naruszenie zakazu z art. 91 ust. 4 lub 5 (pkt 3, stosowany od 4.09.2026)
   + Dotychczasowe: zakaz sądowy, orzeczenie lekarskie/psychologiczne, brak egzaminu
 
 SKUTKI COFNIĘCIA:
@@ -298,7 +317,8 @@ SKUTKI COFNIĘCIA:
   → Prowadzenie = ujawnione w mObywatel / centralnej ewidencji kierowców natychmiast
 
 PRZYWRÓCENIE (art. 103 ust. 3 u.k.p.):
-  → Po ustaniu przyczyn → decyzja starosty
+  → Po ustaniu przyczyn → decyzja starosty; NIE dotyczy cofnięcia z ust. 1 pkt 2, 3 i 5
+    (ust. 4) — wtedy uprawnienia uzyskuje się od nowa (art. 104)
   → Jeśli od cofnięcia >1 rok i cofnięcie z zakazu >1 roku → kontrolne sprawdzenie kwalifikacji
 ```
 
@@ -326,10 +346,12 @@ Wyrok nakazowy                      Sprzeciw                SR             7 dni
 Decyzja starosty (art. 102/103)     Odwołanie               SKO            14 dni od doręczenia
 Decyzja SKO                         Skarga                  WSA            30 dni od doręczenia
 Sądowy zakaz prow. poj.             Apelacja/kasacja        SO/SN          KPK/KPW terminy
+  (w sprawach o wykroczenia kasację wnosi tylko PG lub RPO — art. 110 § 1 KPW)
 ──────────────────────────────────────────────────────────────────────────────────
 
-⚠️ PRZY DECYZJI STAROSTY: złożenie odwołania NIE wstrzymuje decyzji!
-   → NATYCHMIAST złóż wniosek o wstrzymanie wykonania (art. 130 KPA lub art. 61 §3 PPSA)
+⚠️ PRZY DECYZJI STAROSTY: sprawdź, czy nadano rygor natychmiastowej wykonalności.
+   Bez rygoru odwołanie wstrzymuje decyzję (art. 130 § 2 KPA); przy rygorze
+   → NATYCHMIAST złóż wniosek z art. 135 KPA (po skardze: art. 61 § 2–3 PPSA)
 
 Drift/wyścig/brawurowa jazda → ścieżki i linie obrony:
   `mod-PRD-nowe-przestepstwa-drogowe-BRD.md` sekcja "STRATEGIA I LINIE OBRONY"
@@ -352,7 +374,8 @@ OD DECYZJI STAROSTY (zatrzymanie/cofnięcie uprawnień):
      zmieniających po t.j.; odczyt 2026-10-04]. Czy dany przyrząd podlega prawnej
      kontroli metrologicznej — przepisy wykonawcze do ustawy; odczytaj w ELI przed
      powołaniem w piśmie.
-  5. Zastosowanie nowych wyłączeń automatycznego kasowania → weryfikuj datę i kod naruszenia
+  5. Punkty podlegające usunięciu po roku (§ 6 rozp. 724) → sprawdź datę uprawomocnienia
+     albo uiszczenia grzywny
 
 Strategie dla: drift/wyścig/zakaz sądowy/brawurowa jazda →
   `mod-PRD-nowe-przestepstwa-drogowe-BRD.md` sekcja "STRATEGIA I LINIE OBRONY"
@@ -420,7 +443,7 @@ Nie myl z rozporządzeniem o szczegółowych warunkach technicznych znaków: to 
 | Czy znak dotyczył tego pasa ruchu (po prawej: wszystkie pasy; nad pasem: tylko ten pas) | § 2 ust. 1 |
 | Czy tabliczka ograniczała czas, rodzaj pojazdu lub część drogi (jest częścią znaku) | § 2 ust. 4–4a |
 | Skąd obowiązuje zakaz i czy obejmuje całą miejscowość | § 15 ust. 2–4 |
-| Do kiedy trwa ograniczenie prędkości (B-33): odwołanie znakiem, nowa prędkość, strefa zamieszkania, granica obszaru zabudowanego; bez odwołania do najbliższego skrzyżowania | § 27 ust. 1 i 4, § 32 ust. 2 |
+| Do kiedy trwa ograniczenie prędkości (B-33): odwołanie znakiem, nowa prędkość, strefa zamieszkania, granica obszaru zabudowanego; bez odwołania do najbliższego skrzyżowania (nie dotyczy drogi dwujezdniowej z wlotem tylko z lewej strony, bez połączenia z prawą jezdnią) | § 27 ust. 1 i 4, § 32 ust. 2 |
 | Zakaz postoju i zatrzymywania się (B-35, B-36), odholowanie tylko przy tabliczce T-24 | § 28 ust. 1–5 |
 | Żółte światło: wjazd dozwolony, gdy zatrzymanie wymagałoby gwałtownego hamowania | § 95 ust. 1 pkt 2 |
 | Gdzie się zatrzymać: linia zatrzymania, a gdy jej brak, przed sygnalizatorem | § 99 |
