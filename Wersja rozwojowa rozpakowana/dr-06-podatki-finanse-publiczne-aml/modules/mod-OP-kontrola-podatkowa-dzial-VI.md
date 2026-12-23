@@ -24,11 +24,11 @@ PORÓWNAWCZA
 ```
 | Cecha | KONTROLA PODATKOWA | Kontrola celno-skarbowa |
 |---|---|---|
-| Organ | Naczelnik URZĘDU skarbowego | Naczelnik urzędu CELNO-skarbowego |
+| Organ | Organ podatkowy I instancji: naczelnik URZĘDU skarbowego albo wójt, burmistrz (prezydent miasta), starosta, marszałek województwa (art. 281 § 1, art. 283 § 1 OP) | Naczelnik urzędu CELNO-skarbowego |
 | Właściwość MIEJSCOWA | LOKALNA (wg siedziby firmy) | CAŁE terytorium KRAJU |
 | Zawiadomienie WCZEŚNIEJSZE | WYMAGANE (formularz ZAW-K) | BRAK wymogu |
 | Wszczęcie | PO 7 dniach, PRZED 30 dniem OD doręczenia zawiadomienia | Z CHWILĄ doręczenia UPOWAŻNIENIA |
-| SPRZECIW przedsiębiorcy | ⭐⭐⭐ MOŻLIWY (3 dni ROBOCZE) | BRAK tego mechanizmu |
+| SPRZECIW przedsiębiorcy | ⭐⭐⭐ MOŻLIWY (3 dni ROBOCZE; art. 59 Prawa przedsiębiorców) | BRAK tego mechanizmu (art. 65 pkt 2 Prawa przedsiębiorców) |
 | Cel (W ZAŁOŻENIU) | STANDARDOWA weryfikacja | WYKRYWANIE poważnych uchybień (karuzele VAT) |
 | Zakończenie | PROTOKÓŁ kontroli | WYNIK kontroli |
 
@@ -69,9 +69,13 @@ PORÓWNAWCZA
   ZGODĄ podatnika (⚠️ RÓŻNICA względem kontroli celno-skarbowej,
   gdzie TAKA zgoda NIE jest wymagana)
 
-⭐ WYJĄTEK — kontrola BEZ uprzedniego zawiadomienia: MOŻLIWA W
-  określonych, WĄSKICH przypadkach (⚠️ szczegółowy katalog NIE
-  zbadany W tej transzy — PUNKT startowy DO dalszego badania)
+⭐ WYJĄTEK — kontrola BEZ uprzedniego zawiadomienia: katalog w
+  art. 282c § 1 OP (m.in. zasadność zwrotu VAT, żądanie organu
+  postępowania przygotowawczego, niezgłoszona działalność, kasa
+  rejestrująca, zobowiązany w egzekucji administracyjnej); o przyczynie
+  braku zawiadomienia informuje się po wszczęciu kontroli (§ 3)
+⭐ Wszczęcie PRZED upływem 7 dni — tylko za zgodą albo na wniosek
+  kontrolowanego (art. 282b § 3 OP)
 ```
 
 ---
@@ -82,8 +86,13 @@ PORÓWNAWCZA
 ⭐⭐⭐ TO KLUCZOWA, GENUINE RÓŻNICA względem kontroli celno-skarbowej —
   TEGO mechanizmu TAM NIE MA
 
-⭐⭐ TERMIN: przedsiębiorca MOŻE wnieść SPRZECIW DO naczelnika urzędu
-  SKARBOWEGO W ciągu **3 DNI ROBOCZYCH** OD dnia WSZCZĘCIA kontroli
+⭐⭐ TERMIN: przedsiębiorca MOŻE wnieść SPRZECIW na piśmie DO organu
+  kontroli, którego czynności dotyczy, W ciągu **3 DNI ROBOCZYCH** OD dnia
+  WSZCZĘCIA kontroli lub wystąpienia przesłanki do wniesienia sprzeciwu
+  (art. 59 ust. 3–4 Prawa przedsiębiorców)
+⭐⭐ PODSTAWA: tylko naruszenie przepisów wymienionych w art. 59 ust. 1
+  (art. 48 ust. 1–11, art. 49, 50 ust. 1 i 5, 51 ust. 1, 54 ust. 1,
+  55 ust. 1 i 2, 55a, 58), nie sama niezgoda na kontrolę
 
 ⭐ WYMOGI FORMALNE: sprzeciw MUSI zawierać STOSOWNE uzasadnienie —
   PRZEDSIĘBIORCA MUSI RÓWNIEŻ ZAWIADOMIĆ NA PIŚMIE kontrolujących O
@@ -92,13 +101,18 @@ PORÓWNAWCZA
 ⭐⭐⭐ SKUTEK: wniesienie SPRZECIWU POWODUJE WSTRZYMANIE czynności
   kontrolnych ORAZ WSTRZYMANIE biegu CZASU trwania kontroli — ⭐ TO
   BARDZO SILNE narzędzie — praktycznie ZATRZYMUJE kontrolę DO czasu
-  ROZSTRZYGNIĘCIA sprzeciwu
+  ROZSTRZYGNIĘCIA sprzeciwu (3 dni robocze; brak rozpatrzenia w terminie =
+  odstąpienie od czynności, art. 59 ust. 7–8; zażalenie w 3 dni, ust. 9)
+⛔ WYJĄTEK (ust. 5a): czynności NIE są wstrzymane, gdy organ powołuje się
+  na art. 48 ust. 11 pkt 2, art. 50 ust. 2 pkt 2, art. 54 ust. 1 pkt 2,
+  art. 55 ust. 2 pkt 2 (m.in. przeciwdziałanie przestępstwu skarbowemu)
+  albo art. 62
 
 ⚠️ PODSTAWA HISTORYCZNA/kontekst przepisu: cytowana W źródłach
   podstawa TO "art. 84c ustawy O swobodzie działalności gospodarczej"
   — ⚠️ TA ustawa ZOSTAŁA zastąpiona PRZEZ Prawo przedsiębiorców (od
-  2018) — SPRAWDŹ AKTUALNY odpowiednik przepisu W obecnie
-  obowiązującej ustawie PRZED cytowaniem W konkretnej sprawie
+  2018); obecna podstawa sprzeciwu: art. 59 Prawa przedsiębiorców
+  (t.j. Dz.U. 2026 poz. 1484), stosowany przez art. 291c OP
 ```
 
 ---
@@ -116,7 +130,8 @@ DEREGULACYJNY (BRZOSKI)
   1) ⭐⭐⭐ OGRANICZENIE naliczania ODSETEK za ZWŁOKĘ: JEŻELI kontrola
      PODATKOWA LUB celno-skarbowa TRWA dłużej niż **6 MIESIĘCY** —
      ODSETKI NIE SĄ naliczane ZA okres PO przekroczeniu tego
-     terminu (Z uwzględnieniem USTAWOWYCH wyłączeń) — ⭐ ISTOTNA
+     terminu do dnia zakończenia kontroli (art. 54 § 1 pkt 7c; wyłączenia
+     z terminu: art. 54 § 2a OP) — ⭐ ISTOTNA
      OCHRONA podatnika PRZED przewlekłością POSTĘPOWANIA
      kontrolnego — DOTYCZY OBU typów kontroli
   2) ZASADA rozstrzygania NIEDAJĄCYCH się usunąć WĄTPLIWOŚCI co DO

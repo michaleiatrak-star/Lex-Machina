@@ -218,8 +218,9 @@ ok. 220 linii, miejsce dostawy TOWARÓW — zero)
   pkt 5 — dostawa GAZU w systemie gazowym, ENERGII ELEKTRYCZNEJ w
     systemie elektroenergetycznym, energii CIEPLNEJ/CHŁODNICZEJ przez
     sieci dystrybucji — do podmiotu będącego podatnikiem
-□ ust. 3 — dostawa NASTĘPUJĄCA PO wysyłce/transporcie uznana za dokonaną
-  w miejscu ZAKOŃCZENIA wysyłki lub transportu
+□ ust. 3 — w łańcuchu: dostawa POPRZEDZAJĄCA wysyłkę/transport → miejsce
+  ROZPOCZĘCIA transportu (pkt 1); dostawa NASTĘPUJĄCA PO → miejsce
+  ZAKOŃCZENIA wysyłki lub transportu (pkt 2)
 □ ust. 4 — gdy miejscem rozpoczęcia wysyłki jest terytorium PAŃSTWA
   TRZECIEGO, dostawę dokonaną przez podatnika będącego również podatnikiem
   z tytułu IMPORTU uważa się za dokonaną w państwie członkowskim importu
@@ -233,10 +234,9 @@ ok. 220 linii, miejsce dostawy TOWARÓW — zero)
   miejscu rozpoczęcia albo zakończenia transportu (ust. 3)
 
 ⭐⭐ REGUŁY PRZYPORZĄDKOWANIA:
-  □ ust. 2 — REGUŁA OGÓLNA: gdy transport organizuje NABYWCA, który
-    dokonuje również dalszej dostawy — przyjmuje się, że transport jest
-    przyporządkowany dostawie DOKONANEJ DO TEGO NABYWCY, CHYBA ŻE z
-    WARUNKÓW DOSTAWY wynika co innego
+  □ ust. 2 — REGUŁA OGÓLNA: wysyłkę lub transport przyporządkowuje się
+    WYŁĄCZNIE JEDNEJ dostawie; której — rozstrzygają ust. 2a–2e (domniemanie
+    z zastrzeżeniem „warunków dostawy" zawiera tylko ust. 2a — eksport)
     ⚠️ pojęcie „warunków dostawy" NIE JEST zdefiniowane ustawowo — w
     praktyce bada się INCOTERMS, moment przejścia ryzyka, kto zawiera
     umowę przewozu i ponosi jej koszt; TO GŁÓWNE POLE SPORU
@@ -259,7 +259,8 @@ ok. 220 linii, miejsce dostawy TOWARÓW — zero)
     SAMODZIELNIE albo za pośrednictwem osoby trzeciej działającej NA JEGO
     RZECZ
   ⚠️ ust. 2b–2c NIE MAJĄ ZASTOSOWANIA, gdy transport organizuje PIERWSZY
-    albo OSTATNI podmiot w łańcuchu — wtedy wraca reguła ogólna z ust. 2
+    albo OSTATNI podmiot w łańcuchu — wtedy ust. 2e: transport pierwszego
+    dostawcy → JEGO dostawa; transport ostatniego nabywcy → dostawa DO NIEGO
 
 □ POWIĄZANIE — TRANSAKCJE TRÓJSTRONNE, PROCEDURA UPROSZCZONA: Dział XII
   rozdział 8, **art. 135–138** ustawy VAT ⚠️ [DOTĄD NIEOPRACOWANE — nie
@@ -350,7 +351,8 @@ istnienia DR-08)
     z adnotacją „odwrotne obciążenie" dla towarów, które DZIŚ podlegają
     MPP. Otrzymanie takiej faktury NIE zwalnia nabywcy z zapłaty w
     mechanizmie podzielonej płatności — a wystawca naraża się na sankcję
-    z art. 108a ust. 7
+    30% z art. 106e ust. 12 (brak oznaczenia z ust. 1 pkt 18a); płacącego
+    poza MPP dotyczy art. 108a ust. 7
   → ⚠️ SPRAWY HISTORYCZNE: dla okresów sprzed uchylenia stosuje się stan
     prawny z daty czynności — NIE przenoś obecnej kwalifikacji wstecz
     (zasada z shared/TEMPORAL-LAW-CHECK.md)
@@ -368,11 +370,12 @@ istnienia DR-08)
       przeznaczenia — dodatkowo NIE JEST zarejestrowany zgodnie z art. 96
       ust. 4
     lit. b) NABYWCĄ jest — przy nabyciu gazu/energii — podmiot
-      zarejestrowany zgodnie z art. 96 ust. 4 (⚠️ pełne brzmienie lit. b
-      dla pozostałych przypadków: podatnik z siedzibą lub stałym miejscem
-      prowadzenia działalności w kraju albo osoba prawna niebędąca
-      podatnikiem z siedzibą w kraju zarejestrowana jako podatnik VAT UE
-      — ZWERYFIKUJ w ISAP przed powołaniem)
+      zarejestrowany zgodnie z art. 96 ust. 4 lub art. 97 ust. 4; przy
+      transferze bonu jednego przeznaczenia — podatnik z art. 15 lub osoba
+      prawna niebędąca podatnikiem; w pozostałych przypadkach — podatnik z
+      siedzibą lub stałym miejscem prowadzenia działalności w kraju albo
+      osoba prawna niebędąca podatnikiem z siedzibą w kraju, zarejestrowana
+      zgodnie z art. 97 ust. 4
   □ ⭐ ust. 1a — jeżeli dostawca/usługodawca POSIADA stałe miejsce
     prowadzenia działalności w Polsce, to miejsce to NIE MOŻE brać
     udziału w tej konkretnej transakcji, aby odwrotne obciążenie
@@ -391,9 +394,11 @@ istnienia DR-08)
     GDY czynności dokonywane są BEZPOŚREDNIO LUB ZA POŚREDNICTWEM
     UPRAWNIONEGO PODMIOTU na: GIEŁDZIE TOWAROWEJ, RYNKU REGULOWANYM albo
     ZORGANIZOWANEJ PLATFORMIE OBROTU (OTF)
-    → warunki po stronie nabywcy m.in.: rejestracja zgodnie z art. 96
-      ust. 4; w części przypadków KONCESJA Prezesa URE albo RACHUNEK w
-      rejestrze Unii (system handlu uprawnieniami do emisji)
+    → warunki po stronie nabywcy: VAT CZYNNY (art. 96 ust. 4), a przy
+      gazie/energii także główna działalność = ODPRZEDAŻ i NIEZNACZNE własne
+      zużycie; m.in. posiadacz KONCESJI Prezesa URE albo RACHUNKU w
+      rejestrze Unii (ust. 2); dostawca/usługodawca — zarejestrowany,
+      niekorzystający ze zwolnienia z art. 113 ust. 1 i 9 (ust. 1 pkt 4)
   □ art. 145f — dostawca/usługodawca NIE ROZLICZA podatku należnego
   □ ⭐ art. 145g — FAKTURA dokumentująca te czynności: NIE ZAWIERA danych
     z art. 106e ust. 1 pkt 12–14 (stawka, wartość netto wg stawek, kwota
@@ -442,7 +447,8 @@ i korekty w kontekście art. 29a, bez podstaw fakturowania jako takich
   □ ⭐ ust. 1a — NIE MA obowiązku wystawienia faktury zaliczkowej, jeżeli
     całość lub część zapłaty otrzymano W TYM SAMYM MIESIĄCU, w którym
     dokonano czynności, na poczet której zapłatę otrzymano
-    (jedna faktura zamiast dwóch)
+    (jedna faktura zamiast dwóch); nie dotyczy przypadków z terminami z
+    art. 106i ust. 3–8 (ust. 1b)
 
 ⭐⭐ FAKTURA NA ŻĄDANIE (art. 106b ust. 3) — TERMIN ZAWITY 3 MIESIĘCY:
   na żądanie nabywcy podatnik ma obowiązek wystawić fakturę
@@ -467,10 +473,12 @@ i korekty w kontekście art. 29a, bez podstaw fakturowania jako takich
   NIP nabywcy
   → ⭐ SPRZĘŻENIE SANKCYJNE: ujęcie w ewidencji faktury wystawionej
     wbrew tej regule → dodatkowe zobowiązanie **100%** kwoty podatku z
-    art. 109a (sekcja 5). Sankcja obciąża NABYWCĘ; wystawcę — odrębnie
+    art. 109a (sekcja 5). Sankcja obciąża NABYWCĘ; wystawcę — także 100% (art. 106b ust. 6)
   → ⭐ FAKTURA UPROSZCZONA: paragon z NIP do **450 zł** (lub 100 euro)
-    jest UZNAWANY ZA FAKTURĘ na podstawie art. 106e ust. 5 pkt 3 — wtedy
-    NIE wystawia się do niego odrębnej faktury (art. 106h ust. 4)
+    jest UZNAWANY ZA FAKTURĘ na podstawie art. 106e ust. 5 pkt 3 (art.
+    106h ust. 4 uchylony); obowiązani do faktur ustrukturyzowanych mogą
+    wystawiać takie paragony tylko od 1.02.2026 do 31.12.2026 (art. 145n
+    ust. 1 pkt 2)
 
 ⭐⭐ ELEMENTY FAKTURY (art. 106e ust. 1) — katalog obligatoryjny, m.in.:
   data wystawienia (pkt 1); kolejny numer w ramach serii jednoznacznie
@@ -505,15 +513,15 @@ i korekty w kontekście art. 29a, bez podstaw fakturowania jako takich
     — **120. dnia** od pierwszego dnia wydania towarów
     ⚠️ [pozostałe pozycje ust. 3–5 — ZWERYFIKUJ W ISAP]
   □ ⛔ ust. 7 — GRANICA „W PRZÓD": faktury NIE MOGĄ być wystawione
-    WCZEŚNIEJ NIŻ **30. DNIA PRZED** dokonaniem dostawy/wykonaniem usługi
+    WCZEŚNIEJ NIŻ **60. DNIA PRZED** dokonaniem dostawy/wykonaniem usługi
     albo otrzymaniem zapłaty; ust. 8 — ograniczenie z ust. 7 pkt 1 nie
-    dotyczy m.in. dostaw i usług z art. 19a ust. 3, 4 (świadczenia
-    ciągłe/okresowe)
+    dotyczy dostaw i usług z art. 19a ust. 3, 4 i ust. 5 pkt 4, jeżeli
+    faktura zawiera informację, jakiego okresu rozliczeniowego dotyczy
     → ⭐ „PRZEDWCZESNA FAKTURA" to samodzielne pole sporu — powiązać z
       art. 108 (sekcja 4g) oraz z momentem powstania obowiązku
       podatkowego (sekcja 4a)
 
-⭐⭐ KOREKTA DOKUMENTU — DWA RÓŻNE INSTRUMENTY, NIE MYLIĆ:
+⭐⭐ KOREKTA DOKUMENTU — FAKTURA KORYGUJĄCA (nota korygująca uchylona):
   □ **FAKTURA KORYGUJĄCA (art. 106j)** — wystawia **SPRZEDAWCA**, gdy po
     wystawieniu faktury: zmieniła się podstawa opodatkowania lub kwota
     podatku (ust. 1 pkt 1), dokonano zwrotu zapłaty z art. 106b ust. 1
@@ -523,19 +531,15 @@ i korekty w kontekście art. 29a, bez podstaw fakturowania jako takich
       IDENTYFIKUJĄCY W KSeF fakturę korygowaną — z wyjątkiem korekt do
       faktur, którym numeru KSeF nie nadano (powiązać z alertem KSeF na
       początku modułu i wymogiem schematu FA(3))
-    → ust. 3 — KOREKTA ZBIORCZA (opust/obniżka do WSZYSTKICH dostaw dla
-      jednego odbiorcy w okresie): musi wskazywać OKRES, może pominąć
-      dane z art. 106e ust. 1 pkt 5 i 6 oraz nazwę towaru/usługi
+    → ust. 3 — KOREKTA ZBIORCZA (opust/obniżka dla jednego odbiorcy w
+      okresie): musi wskazywać OKRES; nazwę towaru/usługi może pominąć
+      tylko, gdy korekta dotyczy WSZYSTKICH dostaw i usług
     → SKUTKI ROZLICZENIOWE korekt in minus/in plus: sekcja 4b (art. 29a)
-  □ **NOTA KORYGUJĄCA (art. 106k)** — wystawia **NABYWCA**, gdy otrzymał
-    fakturę z pomyłkami — ⛔ Z WYŁĄCZENIEM pomyłek w danych z art. 106e
-    ust. 1 **pkt 8–15** (miara, ilość, cena, opusty, wartość netto,
-    stawka, kwota podatku, należność ogółem)
-    → ⭐ WYMAGA AKCEPTACJI WYSTAWCY faktury (ust. 2)
-    → zawiera m.in. dane stron, dane faktury korygowanej z art. 106e ust.
-      1 pkt 1–6 oraz wskazanie treści korygowanej i treści prawidłowej
-    → ⭐ TEST PRAKTYCZNY: pomyłka w KWOCIE/STAWCE → tylko faktura
-      korygująca sprzedawcy; pomyłka w NAZWIE/ADRESIE/NIP/dacie → nota
+  □ ⛔ **NOTA KORYGUJĄCA (art. 106k)** — UCHYLONA od 2026-02-01 (2023/1598
+    art. 1 pkt 15). Każdą pomyłkę, także w NAZWIE/ADRESIE/NIP, koryguje
+    SPRZEDAWCA fakturą korygującą (art. 106j ust. 1 pkt 5)
+    → przejściowo: noty wystawione i niezaakceptowane przed tą datą —
+      dotychczasowy art. 106k ust. 2 (2023/1598 art. 15 ust. 1)
 
 □ POZOSTAŁE JEDNOSTKI ROZDZIAŁU 1 DZIAŁU XI ⚠️ [NIEOPRACOWANE — art. 106a
   (zakres stosowania), 106c (faktury organów egzekucyjnych), 106d
@@ -547,7 +551,7 @@ i korekty w kontekście art. 29a, bez podstaw fakturowania jako takich
 
 ✅ [VER: art. 106b ust. 1, 1a, 3, 5; art. 106e ust. 1 pkt 1-15, 18, 18a,
    ust. 3, ust. 5 pkt 3; art. 106i ust. 1-3, 6-8; art. 106j ust. 1-3;
-   art. 106k ust. 1-3 — zgodnie w 4 źródłach (przepisy.gofin.pl,
+   art. 106k (uchylony) — zgodnie w 4 źródłach (przepisy.gofin.pl,
    ksiegowosc.infor.pl, sip.lex.pl, poradnikprzedsiebiorcy.pl),
    Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263) t.j., 2026-08-12]
 ⚠️ [ZALECANA WERYFIKACJA w ELI (RZĄD 1) — część źródeł to wersje archiwalne
@@ -583,7 +587,7 @@ RYCZAŁTOWY (art. 115–118) — dodane 2026-08-12 (iteracja III)
        usług poza UE) — NIEOPRACOWANE, zweryfikuj w ISAP]
   □ POWIĄZANIA: art. 28n — miejsce świadczenia usług turystyki w
     procedurze marży (sekcja o miejscu świadczenia usług); art. 106e ust.
-    3 — oznaczenia na fakturze marżowej (sekcja 4o); art. 120 — marża
+    2 — wyrazy „procedura marży dla biur podróży" (sekcja 4o); art. 120 — marża
     towary używane (odrębna procedura, sekcja wyżej); art. 88 ust. 1 pkt
     4 — wyłączenie odliczenia od noclegów i gastronomii (sekcja 4h)
 
@@ -620,9 +624,12 @@ RYCZAŁTOWY (art. 115–118) — dodane 2026-08-12 (iteracja III)
     podatku od towarów i usług"
   □ ⭐ art. 116 ust. 3a — faktura VAT RR MOŻE, ZA ZGODĄ DOSTAWCY, być
     wystawiana, podpisywana i przesyłana W FORMIE ELEKTRONICZNEJ
-  □ art. 117 — obowiązki rolnika ryczałtowego ⚠️ [treść NIEZWERYFIKOWANA
-    — sprawdź w ELI (RZĄD 1)]
-  □ art. 118 — przepisy art. 115, art. 116 ust. 1–3a i 5–10 oraz art. 117
+  □ art. 117 — rolnik ryczałtowy jest ZWOLNIONY z: wystawiania faktur,
+    ewidencji dostaw i nabyć, deklaracji (art. 99 ust. 1) i zgłoszenia
+    rejestracyjnego (art. 96); [OD 2027-01-01: 2026/1270] ust. 2–4:
+    ewidencja przy wspólnym gospodarstwie z podatnikiem, który zrezygnował
+    ze zwolnienia
+  □ art. 118 — przepisy art. 115, art. 116 ust. 1–3k i 5–14 oraz art. 117
     stosuje się ODPOWIEDNIO do wykonywania przez rolnika ryczałtowego
     USŁUG ROLNICZYCH na rzecz podatników rozliczających podatek
   □ POWIĄZANIE: zwolnienie rolnika ryczałtowego wynika z art. 43 ust. 1

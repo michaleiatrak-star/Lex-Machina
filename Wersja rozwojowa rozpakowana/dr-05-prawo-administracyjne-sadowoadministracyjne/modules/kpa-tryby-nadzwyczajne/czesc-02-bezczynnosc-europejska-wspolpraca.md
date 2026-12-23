@@ -44,8 +44,10 @@ starym mechanizmem "zażalenia do organu wyższego stopnia")
 ⭐⭐⭐ ART. 37 — PONAGLENIE (⚠️ instytucja Z nowelizacji 2017 r. —
   ZASTĄPIŁA dawne "zażalenie DO organu wyższego stopnia"; NIE
   MYLIĆ z zażaleniem NA postanowienie, art. 141-144 KPA):
-  §1: SŁUŻY, gdy: 1) NIE załatwiono sprawy W terminie z art. 35 LUB
-    wskazanym zgodnie Z art. 36 §1 (⭐ BEZCZYNNOŚĆ), 2) postępowanie
+  §1: SŁUŻY, gdy: 1) NIE załatwiono sprawy W terminie z art. 35 (LUB
+    przepisów szczególnych) ANI W terminie wskazanym zgodnie Z art. 36
+    §1 (⭐ BEZCZYNNOŚĆ — upłynąć muszą OBA terminy, jeżeli organ
+    wyznaczył nowy), 2) postępowanie
     PROWADZONE dłużej niż NIEZBĘDNE do załatwienia SPRAWY (⭐
     PRZEWLEKŁOŚĆ — DWIE odrębnie zdefiniowane PODSTAWY, różne OD
     siebie)
@@ -53,7 +55,8 @@ starym mechanizmem "zażalenia do organu wyższego stopnia")
   §3: WNOSI się: 1) DO organu wyższego stopnia ZA pośrednictwem
     organu prowadzącego POSTĘPOWANIE, 2) DO organu prowadzącego
     postępowanie — GDY brak organu wyższego STOPNIA
-  ⭐⭐⭐ §3a: ponaglenie wniesione PRZED upływem terminu Z art. 35 —
+  ⭐⭐⭐ §3a: ponaglenie wniesione PRZED upływem terminu Z art. 35 albo
+    przepisów szczególnych —
     organ POZOSTAWIA je BEZ ROZPOZNANIA, przepisów §4-8 NIE stosuje
     się (⭐ zabezpieczenie PRZED przedwczesnym ponagleniem)
   §4: organ MUSI przekazać ponaglenie organowi WYŻSZEGO stopnia BEZ
@@ -89,7 +92,8 @@ starym mechanizmem "zażalenia do organu wyższego stopnia")
     czekać NA rozpatrzenie ponaglenia — wystarczy je WNIEŚĆ)
   → WSA MOŻE: zobowiązać organ DO działania + stwierdzić
     bezczynność/przewlekłość (Z oceną RAŻĄCEGO naruszenia prawa) +
-    wymierzyć GRZYWNĘ + przyznać SUMĘ pieniężną stronie
+    wymierzyć GRZYWNĘ LUB przyznać skarżącemu SUMĘ pieniężną (do
+    połowy kwoty z art. 154 § 6 PPSA) — art. 149 § 2 PPSA
 
 Potwierdzone bezpośrednio w Rządzie 1 (isap.sejm.gov.pl —
 D20250001691, tekst jednolity Dz.U. 2025 poz. 1691) dla art. 35 i

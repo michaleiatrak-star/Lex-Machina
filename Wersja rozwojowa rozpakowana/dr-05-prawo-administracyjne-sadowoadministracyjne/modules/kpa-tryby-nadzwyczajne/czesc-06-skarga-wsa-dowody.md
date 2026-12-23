@@ -15,11 +15,14 @@
 ## 7. SKARGA DO WSA — WYMOGI FORMALNE
 
 ```
-□ Wyczerpanie toku instancji administracyjnych (warunek bezwzględny)
+□ Wyczerpanie toku instancji administracyjnych (art. 52 PPSA; NIE dotyczy prokuratora, RPO i
+  RPD; wniosek o ponowne rozpatrzenie sprawy nie jest konieczny — § 3,
+  poza sprawami cudzoziemców u ministra ds. zagranicznych i konsula)
 □ Składana ZA POŚREDNICTWEM organu II instancji (NIE bezpośrednio do WSA)
 □ Termin: 30 dni od doręczenia decyzji II inst. (art. 53 §1 PPSA)
 □ WSA bada WYŁĄCZNIE zgodność z prawem — nie zastępuje organu merytoryczne
-□ Wpis sądowy: zależny od rodzaju sprawy — weryfikuj PPSA / KSCU w ELI (RZĄD 1)
+□ Wpis sądowy: zależny od rodzaju sprawy — art. 230–233 PPSA i rozp. RM wydane na
+  podstawie art. 233 (KSCU nie ma tu zastosowania) — weryfikuj w ELI
 □ Odpis skargi dla organu
 
 Zarzuty:
@@ -93,8 +96,8 @@ generalnym
 ⭐⭐⭐ ART. 152 PPSA — MOC obowiązująca aktu DO czasu uprawomocnienia
   wyroku (⭐ ISTOTNA, praktyczna RÓŻNICA między aktem indywidualnym
   a AKTEM prawa miejscowego):
-  §1: W przypadku, o KTÓRYM mowa W art. 145 §1 pkt 1 (uchylenie
-    decyzji/postanowienia) — akt LUB czynność NIE wywołują skutków
+  §1: W razie uwzględnienia skargi NA akt lub czynność (KAŻDY sposób
+    uwzględnienia, nie tylko uchylenie z art. 145 §1 pkt 1) — akt LUB czynność NIE wywołują skutków
     prawnych DO chwili uprawomocnienia SIĘ wyroku, chyba że SĄD
     postanowi INACZEJ
   ⭐⭐⭐ §2: przepisu §1 NIE stosuje się DO aktów prawa MIEJSCOWEGO
@@ -114,7 +117,9 @@ generalnym
     akt NADZORU nad JST (pkt 7) — RÓŻNE skutki uwzględnienia
     (147 vs 148 PPSA)
   □ Czy USTAWA przewiduje ODRĘBNY środek zaskarżenia — jeśli NIE,
-    skarga w każdym czasie (art. 53 § 2a PPSA), bez wezwania
+    skarga w każdym czasie (art. 53 § 2a PPSA), bez wezwania; NIE
+    dotyczy to aktu NADZORU — gmina ma 30 DNI od doręczenia (art. 98
+    ust. 1 ustawy o samorządzie gminnym)
   □ Dla aktu PRAWA miejscowego — pamiętaj o art. 152 §2: WYROK nie
     eliminuje skutków NATYCHMIAST, dopiero PO uprawomocnieniu
 

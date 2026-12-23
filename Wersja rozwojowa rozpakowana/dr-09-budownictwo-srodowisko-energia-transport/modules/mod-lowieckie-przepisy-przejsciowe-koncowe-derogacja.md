@@ -72,7 +72,7 @@ figuruje formuła „(zmiany pominięto)". Ustawy zmieniane:
 
 | Przepis | Ustawa zmieniana | Status ustawy zmienianej |
 |---|---|---|
-| art. 55 | ustawa z 23.12.1988 r. o działalności gospodarczej (Dz. U. poz. 324, z późn. zm.) | ⛔ **już nie obowiązuje** — kolejne pokolenia regulacji: Prawo działalności gospodarczej → SDG → Prawo przedsiębiorców (aktualny t.j. Dz.U. 2025 poz. 1480) |
+| art. 55 | ustawa z 23.12.1988 r. o działalności gospodarczej (Dz. U. poz. 324, z późn. zm.) | ⛔ **już nie obowiązuje** — kolejne pokolenia regulacji: Prawo działalności gospodarczej → SDG → Prawo przedsiębiorców (aktualny t.j. Dz.U. 2026 poz. 1484) |
 | art. 56 | ustawa z 28.09.1991 r. o lasach (Dz. U. poz. 444, z 1992 r. poz. 85 i poz. 254 oraz z 1994 r. poz. 3 i poz. 627) | ✅ obowiązuje w kolejnym t.j. — patrz `mod-ustawa-lesna-lowiecka-ochrona-przyrody.md` |
 | art. 57 | ustawa z 16.10.1991 r. o ochronie przyrody (Dz. U. poz. 492, z późn. zm.) | ⛔ **uchylona** i zastąpiona ustawą z 16.04.2004 r. o ochronie przyrody |
 
@@ -246,21 +246,15 @@ status wg art. 59-60.
 
 | Zdarzenie | Termin | Podstawa | Status |
 |---|---|---|---|
-| Wejście ustawy w życie | 17.02.1996 | art. 63 (nie 64 — poprawka numeracji, patrz niżej) | ✅ dana źródłowa |
+| Wejście ustawy w życie | 17.02.1996 | art. 64 | ✅ dana źródłowa |
 | Realizacja dawnych umów przedsiębiorstw | **6 miesięcy** od cezury → 17.08.1996 | art. 58 ust. 1 | ✅ **ZWERYFIKOWANE 2026-08-18** wprost z tekstu (gov.pl, dokument źródłowy Sejmu): "Przedsiębiorstwa... mogą realizować umowy zawarte przed dniem wejścia w życie ustawy przez okres 6 miesięcy od dnia jej wejścia w życie." Po 6 miesiącach — działalność wymaga koncesji (ust. 2, dziś martwy/zastąpiony reżimem zezwoleń). |
-| Status obwodów wyłączonych z wydzierżawienia | **BEZ TERMINU — konwersja statusu, nie termin** | art. 60 ust. 2 | ✅ **SKORYGOWANE 2026-08-18** — wcześniejsze "1 rok od cezury" było BŁĘDNYM zgadywaniem. Rzeczywista treść: "Obwody wyłączone z wydzierżawienia na podstawie dotychczasowych przepisów **stają się** ośrodkami hodowli zwierzyny w rozumieniu niniejszej ustawy" — to przepis o automatycznej konwersji statusu prawnego z dniem wejścia w życie, **nie ma w nim żadnego terminu dostosowawczego do wyliczenia**. |
-| Moc przepisów wykonawczych z 1959 r. | **BEZ TERMINU — bezterminowo, warunkowo** | art. 62 | ✅ **SKORYGOWANE 2026-08-18** — wcześniejsze "1 rok od cezury" było BŁĘDNYM zgadywaniem. Rzeczywista treść: "Przepisy wydane na podstawie ustawy [z 1959 r.] zachowują swoją moc, **o ile nie są sprzeczne** z niniejszą ustawą" — to nie jest przepis terminowy, tylko warunkowy (moc trwa dopóki brak sprzeczności, bez konkretnej daty wygaśnięcia). |
+| Status obwodów wyłączonych z wydzierżawienia | **1 rok** od cezury → luty 1997 | art. 60 ust. 2 | ✅ stają się ośrodkami hodowli zwierzyny pod warunkiem dostosowania celów do art. 28 ust. 2 w ciągu 1 roku |
+| Moc przepisów wykonawczych z 1959 r. | najdłużej **1 rok** od cezury → luty 1997 | art. 62 (treść w Dz.U. 1995 nr 147 poz. 713) | ✅ warunek niesprzeczności i termin maksymalny 1 roku |
 | Wygaśnięcie dawnych umów dzierżawy obwodów | **31.03.1997** | art. 61 | ✅ data wpisana w ustawie |
 
-⭐ **Odkrycie sesji 2026-08-18 (F-91 pkt 16):** premisa tego modułu, że art. 60
-ust. 2 i art. 62 zawierają terminy roczne do wyliczenia, była **błędna u
-źródła** — oba przepisy to klauzule bezterminowe (konwersja statusu /
-warunkowe zachowanie mocy), nie przepisy z konkretną datą. Jedyny
-rzeczywisty termin liczbowy w tej grupie to **6 miesięcy z art. 58 ust. 1**
-(17.02.1996 → 17.08.1996), teraz potwierdzony wprost z tekstu źródłowego
-(nie wyliczony przez analogię). To dobra ilustracja, dlaczego Reguła 13
-HARDGATE zakazuje "wyliczeń własnych" bez odczytu źródła — hipoteza o
-symetrii (6 mies. / rok / rok) okazała się nietrafiona dla 2 z 3 pozycji.
+⭐ Terminy roczne z art. 60 ust. 2 i art. 62 wynikają wprost z tekstu ustawy
+(tekst ogłoszony Dz.U. 1995 nr 147 poz. 713 w ELI; art. 60 także w t.j. Dz.U.
+2025 poz. 539). Trzeci termin to **6 miesięcy z art. 58 ust. 1**.
 
 ⚠️ Terminy oznaczone jako wyliczenie własne **nie były weryfikowane
 w źródle** co do dokładnego dnia upływu — przy sprawie, w której dzień
@@ -327,31 +321,19 @@ Sprawa dotyczy zdarzenia lub statusu SPRZED 17.02.1996?
      łowieckich" zastąpiono wyrazami "Państwowej Straży Łowieckiej".
    Oba przepisy (56-57) miały charakter czysto terminologiczny —
    dostosowanie nazewnictwa do nowo utworzonej PSŁ (Rozdz. 7 nowej
-   ustawy), nie wprowadzały zmian merytorycznych. Dziś oba akty macierzyste
-   (ustawa o lasach z 1991, ustawa o ochronie przyrody z 1991) są już same
-   nieaktualne/uchylone (ochrona przyrody ma nową ustawę z 2004 r.) —
-   praktyczne znaczenie art. 56-57 jest już wyłącznie historyczne.
-2. ✅ **ROZSTRZYGNIĘTE — PREMISA BYŁA BŁĘDNA (2026-08-18, F-91 pkt 16):**
-   tylko **art. 58 ust. 1 zawiera rzeczywisty termin liczbowy** — 6
-   miesięcy od wejścia w życie ustawy (17.02.1996 → **17.08.1996**),
-   potwierdzone wprost z tekstu źródłowego. **Art. 60 ust. 2 i art. 62 NIE
-   zawierają żadnego terminu** — to klauzule bezterminowe (konwersja
-   statusu prawnego / warunkowe zachowanie mocy "o ile nie sprzeczne"),
-   nie przepisy z datą graniczną. Wcześniejsze "wyliczenie własne 1 rok"
-   dla obu tych przepisów było nieuprawnioną ekstrapolacją bez podstawy
-   źródłowej — poprawione w tabeli wyżej. To konkretny przykład
-   materializacji ryzyka, przed którym ostrzega Reguła 13 HARDGATE.
+   ustawy), nie wprowadzały zmian merytorycznych. Ustawa o lasach z 1991 r.
+   nadal obowiązuje (t.j. Dz.U. 2026 poz. 663), ustawę o ochronie przyrody
+   z 1991 r. zastąpiła ustawa z 16.04.2004 r.
+2. ✅ Terminy: art. 58 ust. 1 — 6 miesięcy, art. 60 ust. 2 — 1 rok, art. 62 —
+   najdłużej 1 rok, wszystkie od wejścia ustawy w życie (17.02.1996). Potwierdzone
+   w ELI 2026-12-23 (Dz.U. 1995 nr 147 poz. 713 i t.j. Dz.U. 2025 poz. 539).
 3. **Orzecznictwo do art. 59 ust. 3** — czy istnieje linia orzecznicza co
    do zakresu „uprawnień nabytych" (np. czy obejmuje uprawnienia
    zawieszone/odebrane przed cezurą i później przywrócone). Nie badane
    w tej sesji — przy sprawie uruchomić `orzeczenia-sadowe-v2`.
-4. **Data i metryka nowelizacji uchylającej dawny art. 17** (reżim
-   zezwoleń/koncesji, do którego odsyła art. 58 ust. 2) — punkt
-   odziedziczony jako otwarty z modułu Rozdz. 4; w tej sesji ustalono
-   jedynie historyczne brzmienie art. 17 ust. 1 („uzyskania zezwolenia
-   wymaga wykonywanie działalności gospodarczej w zakresie: 1) obrotu
-   zwierzyną żywą…") ze źródeł archiwalnych, bez metryki aktu
-   uchylającego.
+4. ✅ Dawny art. 17 uchylił art. 14 pkt 1 ustawy z 25.03.2011 r. o ograniczaniu
+   barier administracyjnych dla obywateli i przedsiębiorców (Dz.U. 2011 nr 106
+   poz. 622), od 1.07.2011.
 
 ---
 

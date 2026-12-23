@@ -130,7 +130,7 @@ opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
     Dz.U. 2025 poz. 769; KOREKTA 2026-12-16: było „UCHYLI lub
     ZMIENI”) — BEZ przekazywania SPRAWY organowi wyższej INSTANCJI
   → TA SAMA zasada, GDY odwołanie WNIOSŁA tylko JEDNA ze stron,
-    ale POZOSTAŁE strony WYRAZIŁY zgodę na UCHYLENIE/zmianę
+    ale POZOSTAŁE strony WYRAZIŁY zgodę na WYDANIE NOWEJ decyzji (§ 2)
   → ⭐⭐⭐ WAŻNE ograniczenie: uprawnienie TO NIE przysługuje
     organowi ODWOŁAWCZEMU — WYŁĄCZNIE organowi I instancji
     (potwierdzone WYROKIEM WSA Bydgoszcz Z 18.12.2007, sygn.
@@ -163,10 +163,13 @@ opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
   ALBO zlecić TO organowi I instancji
 
 ⭐ ART. 137: strona MOŻE cofnąć ODWOŁANIE do CZASU wydania decyzji
-  przez organ ODWOŁAWCZY — cofnięcie POWODUJE, że decyzja I
-  instancji STAJE się ostateczna
+  przez organ ODWOŁAWCZY — cofnięcie co do zasady POWODUJE, że decyzja I
+  instancji STAJE się ostateczna; organ NIE UWZGLĘDNI jednak cofnięcia,
+  jeżeli prowadziłoby to do utrzymania w mocy decyzji naruszającej prawo
+  lub interes społeczny (zd. 2)
 
 ⭐⭐⭐ ART. 138 — RODZAJE decyzji organu ODWOŁAWCZEGO:
+  → UTRZYMANIE W MOCY zaskarżonej decyzji (§ 1 pkt 1)
   → decyzja REFORMATORYJNA — organ ORZEKA co do ISTOTY sprawy
     (zmienia ZASKARŻONĄ decyzję)
   → decyzja KASATORYJNA — uchylenie I przekazanie SPRAWY do

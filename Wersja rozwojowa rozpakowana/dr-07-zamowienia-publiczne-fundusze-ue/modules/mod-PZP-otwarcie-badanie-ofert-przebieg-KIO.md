@@ -70,7 +70,7 @@ Rozdział 5 — Ocena ofert (223-226)
   przedmiotowych środków dowodowych, LUB innych składanych dokumentów/
   oświadczeń. ⭐⭐⭐ ZAKAZ BEZWZGLĘDNY: NIEDOPUSZCZALNE jest prowadzenie
   między zamawiającym a wykonawcą NEGOCJACJI dotyczących złożonej
-  oferty ORAZ (z uwzględnieniem wyjątku poprawiania omyłek) dokonywanie
+  oferty ORAZ (z wyjątkiem poprawiania omyłek z ust. 2 i art. 187) dokonywanie
   JAKIEJKOLWIEK zmiany w jej treści (⭐⭐⭐ fundamentalna gwarancja
   równego traktowania — "wyjaśnienia" to NIE negocjacje; orzecznictwo
   cytowane: SO Warszawa XXIII Zs 6/23 — wyjaśnienia to "ustalenie
@@ -104,7 +104,8 @@ istniejącej treści w `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 7
   pkt 11 — wykonawca w wyznaczonym terminie ZAKWESTIONOWAŁ poprawienie
     omyłki z art. 223 ust. 2 pkt 3 (⭐⭐ mechanizm: sprzeciw wykonawcy
     wobec poprawki JEGO WŁASNEJ oferty prowadzi do jej odrzucenia —
-    "kara" za brak akceptacji poprawki)
+    "kara" za brak akceptacji poprawki; brak odpowiedzi w terminie = zgoda,
+    art. 223 ust. 3)
   pkt 15 — oferta wariantowa NIE ZŁOŻONA lub NIE SPEŁNIA minimalnych
     wymagań, gdy zamawiający jej wymagał
   pkt 16 — przyjęcie oferty NARUSZAŁOBY bezpieczeństwo publiczne lub
@@ -131,11 +132,11 @@ istniejącej treści w `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 7
 ### 5. STRUKTURA (oddziały istotne dla mechaniki rozprawy)
 
 ```
-Oddział 6 — Dowody (534-541 orientacyjnie, w tym prekluzja dowodowa)
-Oddział 7 — [pominięty w tej sesji — wyłączenie członków składu,
-  numeracja niepotwierdzona wprost]
-Oddział 8 — Rozprawa i posiedzenie (do art. 551)
-Oddział 9 — Orzeczenia Izby (552-568)
+Oddział 6 — Dowody (531-543, w tym prekluzja dowodowa)
+Oddział 7 — Rozpoznanie odwołania (544-547; termin 15 dni od doręczenia
+  odwołania Prezesowi Izby — art. 544 ust. 1)
+Oddział 8 — Rozprawa i posiedzenie (548-551)
+Oddział 9 — Orzeczenia Izby (552-568a)
 Oddział 10 — Protokół (569-572)
 Oddział 11 — Koszty postępowania odwoławczego (573-576)
 Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
@@ -162,8 +163,7 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
   rozpoznawanie tego, co strony same przedstawią)
 
 ⭐⭐ ART. 539 — DOWÓD Z OPINII BIEGŁEGO: może być przeprowadzony na
-  wniosek [strony/uczestnika — katalog uprawnionych NIE w pełni
-  zbadany]. WYŁĄCZENIE BIEGŁEGO (ust. 7) — z tych samych przyczyn co
+  wniosek strony lub uczestnika albo z urzędu (art. 534 ust. 2). WYŁĄCZENIE BIEGŁEGO (ust. 7) — z tych samych przyczyn co
   wyłączenie członka składu orzekającego (odesłanie do przesłanek
   analogicznych do art. 491 — okoliczności faktyczne/prawne budzące
   uzasadnione wątpliwości co do bezstronności) — o wyłączeniu
@@ -201,8 +201,8 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
   NIEOBECNE na rozprawie zawiadamia się o nowym terminie odrębnie)
 
 ⭐⭐⭐ ART. 551 — jeżeli PO ZAMKNIĘCIU rozprawy wyszły na jaw
-  okoliczności ISTOTNE dla rozstrzygnięcia o odwołaniu, Izba POWINNA
-  otworzyć rozprawę NA NOWO (⭐⭐⭐ mechanizm korygujący — z komentarza:
+  okoliczności ISTOTNE dla rozstrzygnięcia o odwołaniu, Izba OTWIERA
+  rozprawę NA NOWO (ust. 2 — obowiązek) (⭐⭐⭐ mechanizm korygujący — z komentarza:
   uznanie sprawy za "dostatecznie wyjaśnioną" jest KOMPETENCJĄ Izby,
   przewodniczący NIE MOŻE samowładnie zamknąć rozprawy; "dostateczne
   wyjaśnienie" = ustalenie prawdy o zarzucanych czynnościach/
@@ -236,8 +236,8 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
 
 ⭐⭐ ART. 554 — KATALOG dopuszczalnych orzeczeń KIO wg stanu
   faktycznego (⭐ podstawa uwzględnienia: stwierdzenie NARUSZENIA
-  przepisów ustawy, KTÓRE MIAŁO LUB MOŻE MIEĆ wpływ na wynik
-  postępowania/konkursu/systemu kwalifikacji, LUB stwierdzenie
+  przepisów ustawy, które MIAŁO wpływ lub MOŻE MIEĆ ISTOTNY wpływ na wynik
+  postępowania/konkursu/systemu kwalifikowania wykonawców, LUB stwierdzenie
   niezgodności projektowanego postanowienia umowy z wymaganiami)
   ⭐⭐ ZASADA EKONOMII ORZEKANIA: jeśli Izba uwzględniła zarzut
   NAJDALEJ IDĄCY (prowadzący do UNIEWAŻNIENIA postępowania) —
@@ -255,9 +255,10 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
   NIEDOPUSZCZALNE — ⭐⭐⭐ kluczowe dla redakcji odwołania: WSZYSTKIE
   zarzuty muszą być wyartykułowane i uzasadnione OD RAZU w odwołaniu)
 
-⚠️ ART. 553, 556, 557 — dokładna treść nie zbadana szczegółowo w tej
-  sesji poza ogólnym rozróżnieniem wyrok/postanowienie z pkt wyżej —
-  punkt startowy.
+⭐ ART. 553 — oddalenie lub uwzględnienie odwołania: wyrok; w pozostałych
+  przypadkach: postanowienie. ART. 556 — przy łącznym rozpoznaniu (art. 544
+  ust. 2) możliwe łączne orzeczenie. ART. 557 — o kosztach Izba rozstrzyga
+  w wyroku i w postanowieniu kończącym postępowanie.
 ```
 
 ### 9. POWAGA RZECZY OSĄDZONEJ — UCZESTNICTWO W POSTĘPOWANIU (uwaga

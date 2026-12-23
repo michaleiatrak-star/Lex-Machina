@@ -19,40 +19,44 @@ typu obiektu z odrębnymi, szczegółowymi wymogami)
 ⭐ OFICJALNA BAZA: rozporządzenie ws. wymagań lokalowych i sanitarnych
   dotyczących żłobków i klubów dziecięcych (wykonawcze do ustawy z
   4.02.2011 o opiece nad dziećmi w wieku do lat 3) — t.j. Dz.U. 2019
-  poz. 72, dostępny na isap.sejm.gov.pl; DLA PRZEDSZKOLI: Prawo
+  poz. 72 ([OD 2027-06-01: 2026/1726] § 2a–2d: temperatura w salach), dostępny na isap.sejm.gov.pl; DLA PRZEDSZKOLI: Prawo
   budowlane + rozp. ws. warunków technicznych budynków + rozp. MEN
-  ws. bezpieczeństwa i higieny w szkołach/placówkach (31.12.2022)
+  ws. bezpieczeństwa i higieny w szkołach/placówkach (31.12.2002)
   (rozp. WT budynków — stan od 20.09.2026: patrz alert w sekcji 7
   niżej)
 
 POTRÓJNA KONTROLA PRZED OTWARCIEM (silniejsza niż zwykły obiekt
-  użyteczności publicznej): lokal MUSI uzyskać OPINIE od:
-  1) Komendanta Państwowej Straży Pożarnej (właściwego terytorialnie)
-  2) Państwowego Inspektora Sanitarnego (sanepid)
+  użyteczności publicznej): żłobek/klub dziecięcy MUSI uzyskać
+  (art. 25 ust. 2–2b ustawy, t.j. Dz.U. 2025 poz. 798):
+  1) DECYZJĘ komendanta powiatowego (miejskiego) Państwowej Straży
+     Pożarnej
+  2) żłobek — DECYZJĘ państwowego inspektora sanitarnego (sanepid);
+     klub dziecięcy — pozytywną OPINIĘ wójta/burmistrza/prezydenta
+     miasta; obie określają maksymalną liczbę miejsc
   3) Wpis do REJESTRU ŻŁOBKÓW prowadzonego przez wójta/burmistrza/
-     prezydenta miasta — DOPIERO po uzyskaniu obu powyższych opinii
-  ⚠️ Kontrola odbywa się PRZED faktycznym otwarciem — brak
-  którejkolwiek z opinii = brak możliwości rozpoczęcia działalności
+     prezydenta miasta — DOPIERO po uzyskaniu dokumentów z pkt 1–2
+  ⚠️ Decyzje/opinię wydaje się po zakończeniu robót i uzyskaniu
+  pozwolenia na użytkowanie (zawiadomieniu bez sprzeciwu); brak
+  któregokolwiek dokumentu = brak wpisu i możliwości działania
 
 POWIERZCHNIA: minimalna zależna od LICZBY DZIECI:
   → Dla 3-5 dzieci: min. **16 M²**
-  → Powyżej: powierzchnia WZRASTA proporcjonalnie wg wzoru z
-    rozporządzenia (dokładny przelicznik na dziecko ponad 5 — WYMAGA
-    weryfikacji dokładnej wartości w ELI (RZĄD 1) przed cytowaniem, nie
-    ustalono precyzyjnie w tej sesji)
+  → Powyżej: na KAŻDE kolejne dziecko min. **2 M²** przy pobycie do
+    5 godzin dziennie, min. **2,5 M²** przy pobycie dłuższym (§ 2 pkt 1)
 
 WYMOGI PRZECIWPOŻAROWE (szczegółowe, WYŻSZE niż przeciętny lokal
   usługowy):
-  → Lokal musi stanowić strefę pożarową klasy **ZL** (budynki
-    użyteczności publicznej wg klasyfikacji stref pożarowych)
-  → Jeśli w TEJ SAMEJ strefie pożarowej znajduje się INNY lokal
-    (np. inny żłobek/przedszkole) — MUSI być oddzielony elementami o
-    klasie odporności ogniowej MIN. **EI 30**, z NIEZALEŻNYMI drogami
-    ewakuacji
-  → OBOWIĄZKOWA gaśnica o skuteczności gaśniczej min. **21 A**
-    (NIEZALEŻNIE od gaśnic wymaganych ogólnie dla całej strefy
-    pożarowej budynku) — podwyższony, DODATKOWY wymóg specyficzny
-    dla tego typu placówki
+  → ZASADA (§ 1 ust. 1): budynek/część spełnia WT i wymagania ppoż.
+    dla kategorii **ZL II**
+  → UPROSZCZENIE (§ 1 ust. 2–8) — lokal NIESPEŁNIAJĄCY tej zasady
+    może działać, jeżeli ŁĄCZNIE: max **25 DZIECI**, pierwsza
+    kondygnacja nadziemna, strefa pożarowa ZL nierozprzestrzeniająca
+    ognia, co najmniej DWA wyjścia na zewnątrz, dodatkowa gaśnica min.
+    **21 A** (niezależnie od gaśnic strefy), dochowane warunki
+    przejść, wykończenia i dróg ewakuacyjnych
+  → W uproszczeniu INNY żłobek/klub/przedszkole w TEJ SAMEJ strefie:
+    wydzielenie elementami min. **EI 30** i NIEZALEŻNE warunki
+    ewakuacji (§ 1 ust. 6)
 
 PRZEDSZKOLE W BUDYNKU MIESZKALNYM: dopuszczalne w WYDZIELONEJ części
   budynku mieszkalnego — pod warunkiem spełnienia odrębnych wymogów
@@ -65,10 +69,11 @@ PRZEDSZKOLE W BUDYNKU MIESZKALNYM: dopuszczalne w WYDZIELONEJ części
   przedszkolnego" (rozp. MEN z 28.08.2017) z NIŻSZYMI wymogami
   lokalowymi — NIE myl tych dwóch reżimów przy doradzaniu klientowi
 
-PRZEPISY PRZEJŚCIOWE: placówki UTWORZONE PRZED wejściem w życie
-  aktualnego rozporządzenia stosują PRZEPISY DOTYCHCZASOWE (ochrona
-  praw nabytych) — WAŻNE przy doradzaniu istniejącej, starszej
-  placówce, żeby nie żądać dostosowania do nowszych norm
+PRZEPISY PRZEJŚCIOWE (§ 2 rozp. Dz.U. 2017 poz. 2379): żłobki/kluby
+  UTWORZONE PRZED 1.01.2018 mogą działać na PRZEPISACH DOTYCHCZASOWYCH,
+  ALE do 1.01.2019 musiały dostosować się do § 1 ust. 2 pkt 5 (gaśnica
+  21 A), ust. 4 (wykończenie wnętrz) i ust. 8 (drogi ewakuacyjne EI 15)
+  — tych wymagań żąda się także od starszej placówki
 
 Potwierdzone w 6+ zgodnych źródłach 2024-2026 (infor.pl, auxilia-
 oswiata.pl, przedszkolezlobek.pl [marzec 2026], mod21.com,
@@ -81,7 +86,8 @@ prawo.pl — dosłowny tekst rozporządzenia).
 ```
 ⭐ OFICJALNA BAZA: § 96 i § 182 Rozporządzenia Ministra Infrastruktury
   z 12.04.2002 ws. warunków technicznych, jakim powinny odpowiadać
-  budynki i ich usytuowanie — TEN SAM akt co dla dostępności
+  budynki i ich usytuowanie (nowe WT: § 93 i § 186, odległość 2,8 m
+  bez zmian) — TEN SAM akt co dla dostępności
   niepełnosprawnych (sekcja 2) i wymogów apteki (sekcja 4)
   ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 20.09.2026
   (art. 66 ustawy o dostępności, 84 mies.; ELI DU/2002/690 NOT_IN_FORCE);
@@ -141,11 +147,11 @@ niepoparte konkretnym przepisem.
 2026-07-30, na żądanie użytkownika)
 
 ```
-⭐ OFICJALNA BAZA: Rozporządzenie Ministra Gospodarki z 21.11.2005 ws.
-  warunków technicznych, jakim powinny odpowiadać bazy i stacje
-  paliw płynnych — t.j. Dz.U. 2014 poz. 1853 — ⚠️ SPRAWDŹ NOWSZY
-  t.j. na ISAP przed cytowaniem (ten akt bywa nowelizowany, weryfikacja
-  w tej sesji NIE potwierdziła najnowszego stanu)
+⭐ OFICJALNA BAZA: Rozporządzenie Ministra Klimatu i Środowiska z
+  24.07.2023 ws. warunków technicznych, jakim powinny odpowiadać bazy
+  i stacje paliw płynnych oraz gazu płynnego i rurociągi przesyłowe —
+  **Dz.U. 2023 poz. 1707** (w mocy od 9.09.2023; zastąpiło rozp. MG z
+  21.11.2005, t.j. Dz.U. 2014 poz. 1853)
 
 DEFINICJA: stacja paliw płynnych = obiekt budowlany OBEJMUJĄCY:
   budynek/pawilon, podziemne zbiorniki magazynowe, podziemne/
@@ -163,7 +169,8 @@ WYMOGI DOTYCZĄCE ZBIORNIKÓW PALIW PŁYNNYCH:
   → Odległość od kanalizacji/kabli/wodociągów/innych gazociągów:
     min. **2 M**
   → Odległość MIĘDZY zbiornikami: min. **0,5 M**
-  → Przykrycie warstwą ziemi: min. **1 M**
+  → Zbiornik podziemny: przykrycie/obsypanie warstwą ziemi min.
+    **0,5 M** (§ 1 pkt 15)
 
 ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy) — § 98 rozp.:
   → Pawilon stacji do 50 osób, bez usług hotelarskich: o metr więcej
@@ -185,20 +192,19 @@ ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy) — § 98 rozp.:
   → Od innych budynków (niewymienionych wyżej): **20 M**
   → Od budynku samej stacji paliw: **10 M**
   → Od miejsc postojowych/granicy działki: **10 M**
-  → WYJĄTEK zwalniający z powyższych, WYŻSZYCH progów LPG: stacje o
-    rocznej sprzedaży ≤1500 m³ ORAZ usytuowane poza obszarem
-    zabudowanym w odległości min. 50 m od budynków — WTEDY rygor
-    złagodzony
+  → ZMNIEJSZENIE O POŁOWĘ (§ 124 ust. 2): ściana REI 120 zasłaniająca
+    zbiornik (NIE dotyczy progów 30 m i 60 m), butle do 440 kg w
+    kontenerach ażurowych LUB zbiorniki podziemne
   ⭐ WNIOSEK: gaz płynny (LPG) ma ZNACZĄCO SUROWSZE wymogi
   odległościowe niż zwykłe paliwo płynne — logiczne z uwagi na wyższe
   ryzyko wybuchowe LPG. Rozbieżność WCZEŚNIEJ odnotowana w tej sesji
   jako "nierozstrzygnięta" wynikała z NIEPOROZUMIENIA które źródło
   opisywało który rodzaj paliwa — TERAZ jednoznacznie wyjaśnione.
 
-✅ ZAKTUALIZOWANY t.j.: aktualny tekst jednolity rozporządzenia to
-  **Dz.U. 2023 poz. 1707** (nowszy niż poprzednio wskazany 2014.1853,
-  poprawiono przy tej weryfikacji) — sprawdź w ELI (RZĄD 1), czy nie ma
-  jeszcze nowszego przed cytowaniem w piśmie
+✅ AKT OBOWIĄZUJĄCY: **Dz.U. 2023 poz. 1707** to NOWE rozporządzenie z
+  24.07.2023, a nie tekst jednolity poprzedniego (2005 r., t.j.
+  2014/1853) — sprawdź w ELI (RZĄD 1), czy nie było zmian, przed
+  cytowaniem w piśmie
 
 DODATKOWE WYMOGI OPERACYJNE:
   → Podczas napełniania zbiornika ze stacji: wydawanie paliwa

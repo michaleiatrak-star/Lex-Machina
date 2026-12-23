@@ -20,12 +20,17 @@ PODSTAWA: ustawa z 23.07.2003 o ochronie zabytków i opiece nad
   zabytkami (u.o.z.o.z.). ORGAN: Wojewódzki Konserwator Zabytków (WKZ)
 
 KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
-  ZAMKNIĘTY katalog):
+  ZAMKNIĘTY katalog, po zmianie od 3.06.2026, Dz.U. 2025 poz. 1673):
   1) prace konserwatorskie/restauratorskie/roboty budowlane PRZY
      zabytku wpisanym do rejestru (W TYM usunięcie drzewa/krzewu z
      wpisanego do rejestru parku/ogrodu/zaprojektowanej zieleni)
-  2) roboty budowlane W OTOCZENIU zabytku (nie tylko przy samym
-     zabytku)
+  2) (uchylony) — roboty budowlane W OTOCZENIU zabytku, zmiana
+     przeznaczenia LUB sposobu korzystania, reklamy/urządzenia
+     techniczne i inne działania mogące zmienić wygląd wymagają od
+     3.06.2026 ZGŁOSZENIA do WKZ (art. 36aa): sprzeciw w 60 dni od
+     doręczenia, przed upływem terminu bez zaświadczenia NIE wolno
+     zaczynać; zamiast zgłoszenia można wnosić o pozwolenie (ust. 13);
+     roboty w otoczeniu bez zgłoszenia — kara 500–50 000 zł (art. 107da)
   3) badania konserwatorskie zabytku wpisanego do rejestru
   4) badania architektoniczne zabytku wpisanego do rejestru
   ...oraz dalsze pozycje katalogu (badania archeologiczne,
@@ -66,19 +71,26 @@ SANKCJE ZA NARUSZENIE (dwustopniowa procedura):
 
   KROK 1 — WSTRZYMANIE (art. 43): jeśli prace/roboty/badania
     wykonywane BEZ pozwolenia LUB niezgodnie z jego zakresem — WKZ
-    WYDAJE decyzję o WSTRZYMANIU. ⚠️ TERMIN: decyzja o wstrzymaniu
+    WYDAJE decyzję o WSTRZYMANIU; tak samo przy działaniach z art. 36aa
+    bez zgłoszenia, mimo sprzeciwu LUB niezgodnie ze zgłoszeniem
+    (art. 43 ust. 1a). ⚠️ TERMIN (art. 44 ust. 1): decyzja o wstrzymaniu
     WYGASA po upływie **2 MIESIĘCY** od doręczenia, JEŻELI w tym
-    czasie WKZ NIE wyda kolejnej decyzji (nakaz przywrócenia stanu
-    LUB zobowiązanie do uzyskania pozwolenia na kontynuację)
+    czasie WKZ NIE wyda kolejnej decyzji (przywrócenie stanu,
+    obowiązek uzyskania pozwolenia — wniosek w **7 DNI** od doręczenia,
+    dostosowanie do pozwolenia, zakaz dalszych działań LUB
+    doprowadzenie do jak najlepszego stanu)
 
   KROK 2 — NAKAZ KOŃCOWY (art. 45): gdy prace WYKONANO już bez
     pozwolenia lub odbiegając od jego warunków — WKZ wydaje jedną z
-    dwóch decyzji:
+    decyzji:
     a) NAKAZ PRZYWRÓCENIA zabytku do poprzedniego stanu LUB
        uporządkowania terenu — z określonym terminem wykonania
     b) ZOBOWIĄZANIE do doprowadzenia zabytku do JAK NAJLEPSZEGO
        możliwego stanu we wskazany sposób i terminie (gdy pełne
        przywrócenie stanu pierwotnego niemożliwe/niecelowe)
+    c) ODSTĄPIENIE od tych obowiązków, gdy działania nie spowodowały
+       uszczerbku dla zabytku (art. 45 ust. 1a); ust. 1 i 1a stosuje
+       się też do działań bez wymaganego zgłoszenia (ust. 4)
 
 UDOSTĘPNIENIE zabytku do badań: przy ODMOWIE właściciela/posiadacza
   udostępnienia nieruchomości do badań konserwatorskich/architekto-
@@ -112,15 +124,19 @@ PODSTAWA: art. 5 ust. 1 pkt 4 + art. 9 ust. 1 Prawa budowlanego +
   w całym Prawie budowlanym, bez wyjątków
 
 KONKRETNE PARAMETRY TECHNICZNE (przykładowe, z rozporządzenia):
-  □ Utwardzone dojście do wejść: min. **150 CM** szerokości (co
-    najmniej JEDNO dojście musi zapewniać pełny dostęp)
+  □ Utwardzone dojście do wejść: WT 2002 — min. **150 CM**; nowe WT
+    (§ 14) — min. **1,8 M**, z dopuszczalnym zmniejszeniem do 1,2 m przy
+    miejscach do wymijania (co najmniej JEDNO dojście musi zapewniać
+    dostęp osobom ze szczególnymi potrzebami)
   □ Dźwig osobowy dostępny dla niepełnosprawnych: kabina min.
     **1,1 m × 1,4 m**; poręcze na wysokości **0,9 m**; tablica
     przyzywowa na wysokości **0,8-1,2 m**, w odległości min. **0,5 m**
-    od naroża kabiny, z DODATKOWYM oznakowaniem dla niewidomych
+    (nowe WT, § 204 ust. 3: **0,4 m**) od naroża kabiny, z DODATKOWYM oznakowaniem dla niewidomych
     (Braille) I informacją głosową
-  □ Budynek BEZ dźwigu: obowiązek wykonania pochylni LUB innego
-    urządzenia zapewniającego dostęp na wyższe kondygnacje
+  □ Nowe WT (§ 49): dźwig OBOWIĄZKOWY w budynku użyteczności publicznej
+    i zamieszkania zbiorowego od 2 kondygnacji, w wielorodzinnym od 3;
+    wielorodzinny BEZ dźwigu — pochylnia LUB trwale zainstalowane
+    urządzenie podnoszące (§ 50)
 
 EGZEKWOWANIE — DWA MECHANIZMY:
   1) KONTROLA PRZED OBIOREM: organ NADZORU BUDOWLANEGO odmówi
@@ -128,8 +144,9 @@ EGZEKWOWANIE — DWA MECHANIZMY:
      PrBud) wykaże, że NIE zapewniono niezbędnych warunków dla osób
      niepełnosprawnych — obiekt NIE MOŻE zacząć funkcjonować
   2) MINIMALNY UDZIAŁ lokali dostępnych w budynkach wielorodzinnych —
-     odrębny wymóg proporcjonalny (nie 100% lokali, ale określony
-     minimalny procent)
+     nowe WT, § 91: **6%** lokali, nie mniej niż 1, w budynkach
+     mających WIĘCEJ niż 4 lokale mieszkalne (nie dotyczy budynków z
+     pozwoleniem/zgłoszeniem sprzed 1.12.2026, § 393)
 
 ⚠️ REALNA SKALA NIEZGODNOŚCI (raport NIK, kontrola pokontrolna):
   → **33,1%** skontrolowanych obiektów użyteczności publicznej BYŁO

@@ -17,8 +17,10 @@
 WYJĄTEK CZASOWY (dodano 2026-07-30, na żądanie użytkownika)
 
 ```
-PODSTAWA: § 18 rozp. MI z 12.04.2002 ws. warunków technicznych
-  budynków (Dz.U. 2002 nr 75 poz. 690, rozdział 3) + ustawa Prawo o
+PODSTAWA: § 18 i § 20 rozp. MI z 12.04.2002 ws. warunków technicznych
+  budynków (Dz.U. 2002 nr 75 poz. 690, rozdział 3), w nowych WT
+  § 15–18 (Dz.U. 2026 poz. 1579), + art. 12a ustawy o drogach
+  publicznych + ustawa Prawo o
   ruchu drogowym (oznakowanie) + rozp. ws. znaków drogowych (D-18,
   D-18a, D-18b + T-29)
   ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 20.09.2026
@@ -28,19 +30,21 @@ PODSTAWA: § 18 rozp. MI z 12.04.2002 ws. warunków technicznych
   inwestora) → `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a. Numery §
   niżej dotyczą rozp. z 2002 r.
 
-⚠️ DWIE RÓŻNE SKALE — STARA vs NOWA (nowelizacja 2024), NIE MYLIĆ:
+⚠️ DWIE RÓŻNE REGUŁY, OBIE OBOWIĄZUJĄ — NIE MYLIĆ:
 
-STARA SKALA (progresywna, wg liczby WSZYSTKICH miejsc na parkingu):
+LICZBA MINIMALNA (art. 12a ust. 2 ustawy o drogach publicznych, t.j.
+  Dz.U. 2025 poz. 889) — drogi publiczne, strefy zamieszkania, strefy
+  ruchu; wg liczby WSZYSTKICH miejsc postojowych:
   → 6-15 miejsc ogółem: **1** miejsce dla niepełnosprawnych
   → 16-40 miejsc: **2** miejsca
   → 41-100 miejsc: **3** miejsca
   → powyżej 100: **4%** ogólnej liczby stanowisk
-  ⚠️ Poniżej 6 miejsc ogółem — skala W OGÓLE się nie zaczyna (brak
-  jednoznacznie potwierdzonego w tej sesji przepisu wymuszającego
-  dedykowane miejsce na bardzo małych parkingach — SPRAWDŹ dokładnie
-  przy parkingach poniżej tego progu)
+  ⚠️ Poniżej 6 miejsc ogółem — art. 12a nie wymaga stanowiska; na
+  działce budowlanej liczbę miejsc określa MPZP/decyzja WZ (nowe WT,
+  § 15 ust. 2)
 
-NOWA ZASADA (od nowelizacji 2024 r.): MAKSYMALNA liczba miejsc
+UŁATWIENIE LOKALIZACYJNE (§ 20 WT 2002 od 1.08.2024, obecnie § 17
+  nowych WT): MAKSYMALNA liczba miejsc
   MOGĄCYCH korzystać z UŁATWIENIA lokalizacyjnego (patrz niżej) —
   **6%** ogólnej liczby wymaganych stanowisk, ALE NIE MNIEJ niż **1**
   — przy niepełnym wyniku obliczeń: ZAOKRĄGLENIE W GÓRĘ
@@ -81,10 +85,12 @@ UPRAWNIENIE DO KORZYSTANIA: WYŁĄCZNIE osoba posiadająca WAŻNĄ KARTĘ
   PRZEWOŻĄCEGO osobę niepełnosprawną, nie tylko samego kierowcy
   niepełnosprawnego
 
-SANKCJE za nieuprawnione zajęcie "koperty" (taryfikator 2024):
-  → Zwykłe zajęcie bez uprawnienia: **500 zł** + **5 punktów karnych**
-  → Podszywanie się pod osobę uprawnioną (cudza karta): **800 zł** +
-    **8 punktów karnych**, często z ODHOLOWANIEM na koszt właściciela
+SANKCJE za nieuprawnione zajęcie "koperty" (rozp. PRM ws. mandatów,
+  zm. Dz.U. 2021 poz. 2484; punkty — rozp. MSWiA, Dz.U. 2026 poz. 724):
+  → Zwykłe zajęcie bez uprawnienia: **800 zł** + **6 punktów karnych**
+  → Posługiwanie się kartą bez uprawnienia (art. 96b KW): **400 zł**, a
+    łącznie z zajęciem miejsca: **1200 zł**; często z ODHOLOWANIEM na
+    koszt właściciela
 
 Potwierdzone w 8+ zgodnych źródłach 2023-2025 (nieruchomosci-online.pl
 [grudzień 2024 — nowelizacja], infor.pl [kwiecień 2025 — wyjątek
@@ -133,8 +139,11 @@ DWA ODRĘBNE MECHANIZMY PRAWNE, ZALEŻNIE OD ETAPU INWESTYCJI:
   rozumieniu art. 71 — NSA (II OSK 606/16, 7.12.2017, sprawa
   dyskoteki w lokalu restauracyjnym) uznał, że TAKIE użytkowanie MOŻE
   NARUSZAĆ prawnie chronione interesy WŁAŚCICIELI SĄSIEDNICH
-  nieruchomości — DAJE PODSTAWĘ do SPRZECIWU w postępowaniu
-  zgłoszeniowym, a przy braku zgłoszenia — do WSTRZYMANIA użytkowania
+  nieruchomości — DAJE sąsiadom PODSTAWĘ do
+  zasygnalizowania sprawy ORGANOWI, bo SPRZECIW od zgłoszenia wnosi
+  WYŁĄCZNIE organ administracji architektoniczno-budowlanej (art. 71
+  ust. 4–5), a przy braku zgłoszenia — do wniosku o WSTRZYMANIE
+  użytkowania przez PINB (art. 71a)
 
 ⚡ NAJŚWIEŻSZA REFORMA (money.pl, 2026 r., status: PROJEKT, jeszcze
   NIE finalna ustawa na dzień tej weryfikacji): planowana zmiana ma
@@ -159,14 +168,17 @@ MECHANIZM RYZYKA DLA KUPUJĄCEGO MIESZKANIE NA WYŻSZYM PIĘTRZE:
     na tę decyzję dot. INNEGO, odrębnego lokalu
   □ ROSZCZENIA cywilnoprawne: rękojmia za wady fizyczne (art. 556 KC)
     LUB nienależyte wykonanie umowy (art. 471 KC, przedawnienie
-    10 LAT — dłuższe niż rękojmia, standardowo 5 LAT) — ALE dotyczą
+    6 LAT, koniec na ostatni dzień roku, art. 118 KC — dłuższe niż
+    rękojmia, przy nieruchomości 5 LAT, art. 568 § 1 KC) — ALE dotyczą
     WAD FIZYCZNYCH samego mieszkania (np. hałas z zewnętrznej drogi
     uznany za wadę ukrytą w praktyce), NIE automatycznie "zmiany
     sąsiedniego lokalu na sklep po fakcie" — TO ODRĘBNE zagadnienie
     prawne, wymagające INDYWIDUALNEJ analizy czy naruszono KONKRETNE
     zapewnienia z umowy deweloperskiej
-  □ PRAKTYCZNA obrona: SPRZECIW w postępowaniu zgłoszeniowym (jeśli
-    sąsiad/wspólnota dowie się O ZGŁOSZENIU w porę — 30-dniowe okno);
+  □ PRAKTYCZNA obrona: PISMO do organu administracji architektoniczno-
+    -budowlanej z argumentami za wniesieniem przez NIEGO sprzeciwu
+    (jeśli sąsiad/wspólnota dowie się O ZGŁOSZENIU w porę — 30 dni od
+    doręczenia zgłoszenia organowi; sąsiad sam sprzeciwu NIE wnosi);
     PO fakcie — wniosek do PINB o KONTROLĘ zgodności faktycznego
     użytkowania ze zgłoszeniem/pozwoleniem
 

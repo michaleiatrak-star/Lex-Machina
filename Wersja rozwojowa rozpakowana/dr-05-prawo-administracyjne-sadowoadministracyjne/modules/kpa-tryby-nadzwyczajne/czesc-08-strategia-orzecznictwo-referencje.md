@@ -17,19 +17,19 @@
 ### Perspektywa strony skarżącej
 
 1. Sprawdź termin — odwołanie 14 dni, skarga do WSA 30 dni — PRIORYTET ABSOLUTNY.
-2. Skarga do WSA przez organ (nie bezpośrednio) — błąd formalny = odrzucenie.
+2. Skarga do WSA przez organ (nie bezpośrednio) — skarga złożona wprost do sądu przed upływem terminu i tak zachowuje termin, sąd przesyła ją organowi (art. 53 § 4 PPSA).
 3. Dla trybu nadzwyczajnego oceń którą podstawę (wznowienie / nieważność) zastosować.
-4. Przy nieważności sprawdź 10-letni limit — po nim wyłącznie odszkodowanie.
+4. Przy nieważności sprawdź 10-letni limit — po nim organ stwierdza wydanie decyzji z naruszeniem prawa (art. 158 § 2 KPA), co otwiera drogę do odszkodowania; po 30 latach postępowania się nie wszczyna (art. 158 § 3).
 5. Przy bezczynności najpierw ponaglenie, potem WSA.
 
 ### Kontrargumenty organu / ryzyka
 
 | Ryzyko | Opis | Działanie zaradcze |
 |---|---|---|
-| Przekroczenie terminu zaskarżenia | Decyzja prawomocna | Priorytet: oblicz termin natychmiast |
-| Brak wyczerpania instancji | WSA odrzuci skargę | Zawsze odwołanie przed skargą do WSA |
+| Przekroczenie terminu zaskarżenia | Decyzja ostateczna, a po upływie terminu skargi prawomocna | Priorytet: oblicz termin natychmiast |
+| Brak wyczerpania instancji | WSA odrzuci skargę | Odwołanie przed skargą do WSA (wniosek o ponowne rozpatrzenie sprawy nieobowiązkowy, art. 52 § 3 PPSA) |
 | Uznaniowość organu | Sąd nie zastąpi organu merytoryczne | Zarzut naruszenia procedury / proporcjonalności |
-| 10-letni limit nieważności | Niemożność stwierdzenia nieważności | Wniosek o odszkodowanie z art. 4171 KC |
+| 10-letni limit nieważności | Niemożność stwierdzenia nieważności | Wniosek o decyzję z art. 158 § 2 KPA, potem roszczenie z art. 417¹ § 2 KC |
 
 ---
 

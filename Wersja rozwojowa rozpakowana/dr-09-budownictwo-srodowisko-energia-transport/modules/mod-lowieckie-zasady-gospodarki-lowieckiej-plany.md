@@ -96,8 +96,8 @@ uregulowane w art. 8a–8c niżej.
   z rozporządzenia wydanego na podstawie art. 43 ust. 3 (odesłanie do
   Rozdz. 8 — styk z modułem wykonywanie-polowania).
 
-**⚠️ Rozróżnienie praktyczne:** odstrzał redukcyjny (ust. 3-7) dotyczy
-WYŁĄCZNIE obszarów chronionych (parki narodowe, rezerwaty) i celu
+**⚠️ Rozróżnienie praktyczne:** odstrzał redukcyjny z art. 8 ust. 3-7 dotyczy
+WYŁĄCZNIE parków narodowych i rezerwatów (w obwodach: art. 45 ust. 1 i 3) i celu
 regulacji populacji w zgodzie z ochroną przyrody; odstrzał sanitarny
 (ust. 8-10) dotyczy zwalczania chorób zakaźnych i może być nakazany
 GDZIEKOLWIEK. Mylenie tych dwóch reżimów jest częstym błędem w pismach
@@ -213,8 +213,8 @@ celów" WŁPH.
 - sporządza **dyrektor RDLP**, w uzgodnieniu z marszałkami województw
   i PZŁ, po zaopiniowaniu przez izby rolnicze;
 - **zatwierdza Dyrektor Generalny PGL LP**;
-- odmowa — z tych samych 2 przesłanek analogicznie do RPŁ (art. 8a
-  ust. 14 odpowiednio);
+- odmowa — gdy plan nie spełnia wymogów prawa lub zawiera dane, które nie
+  gwarantują osiągnięcia celów łowiectwa z art. 3 (ust. 7);
 - **odwołanie do ministra właściwego do spraw środowiska** (jedyny
   przypadek w Rozdz. 3 odwołania bezpośrednio do ministra).
 
@@ -244,14 +244,8 @@ dyrektor RDLP, Dyrektor Generalny PGL LP, minister). Oznacza to:
   w rozumieniu art. 3 § 2 pkt 4 PPSA — **do zweryfikowania w sesji
   dedykowanej orzecznictwu (F-13 lub odrębna flaga), styk z dr-05 (PPSA)**.
   Nie zgadywać w piśmie procesowym bez tej weryfikacji.
-- ⚠️ metryka Dz.U. cytowana w treści przepisu przez lexlege/arslege to
-  "Dz. U. z 2017 r. poz. 1257 oraz z 2018 r. poz. 149" — to ARCHIWALNE
-  oznaczenie tekstu jednolitego KPA cytowane wewnątrz przepisu w chwili
-  jego uchwalenia/ostatniej nowelizacji tego konkretnego artykułu, NIE
-  aktualny t.j. KPA. Nie mylić z aktualnym t.j. KPA (Dz.U. 2024 poz. 572,
-  jak w art. 8a ust. 4 tegoż aktu, cytowany gdzie indziej w tej samej
-  ustawie) — ⚠️ NIEWERYFIKOWANE, czy oznaczenie w art. 8d było
-  nowelizowane od czasu ostatniej zmiany brzmienia tego artykułu.
+- metryka KPA w treści art. 8d (t.j. Dz.U. 2025 poz. 539) to Dz.U. 2024 poz. 572;
+  aktualny t.j. KPA to Dz.U. 2025 poz. 1691 — jego powoływać w piśmie.
 
 ---
 
@@ -406,10 +400,8 @@ a dla samców zwierzyny płowej — także wartości trofealnej.
 Dz.U. Nr 30 poz. 170, uchylone na podstawie art. 2 ustawy z 17.06.2004 o
 zmianie ustawy — Prawo łowieckie, Dz.U. Nr 172 poz. 1802) — źródło zbieżne:
 faolex.fao.org (pełny tekst), prawo.pl, strazlowiecka.poznan.uw.gov.pl.
-Przykładowe stawki z 2005 r. (⚠️ mogły ulec zmianie nowelizacją
-niepotwierdzoną w tej sesji — brak dostępu ISAP): 14 000 zł/łoś, 5 800 zł/
-jeleń szlachetny, 2 300 zł/dzik, 2 000 zł/sarna. **Aktualność stawek na
-2026 r. NIE potwierdzona.**
+Przykładowe stawki z 2005 r. (rozporządzenie bez zmian, ELI 2026-12-23): 14 000 zł/łoś, 5 800 zł/
+jeleń szlachetny, 2 300 zł/dzik, 2 000 zł/sarna.
 
 ---
 
@@ -457,7 +449,7 @@ zezwolenie:**
    (drugie odesłanie do tego samego trybu kontrolnego z Rozdz. 8, po
    art. 9a ust. 4 — wzorzec powtarzalny w tej ustawie);
 9. **4 przesłanki zakazu** wprowadzenia (ust. 12): brak zgłoszenia, przed
-   upływem terminu 45 dni, niezgodnie ze zgłoszeniem, mimo sprzeciwu.
+   upływem terminu z ust. 5 (na usunięcie braków zgłoszenia), niezgodnie ze zgłoszeniem, mimo sprzeciwu.
 
 **⚠️ Odróżnić od reżimu IGO (gatunki obce inwazyjne):** przepis odsyła do
 definicji "wprowadzenia do środowiska" z art. 2 pkt 23 ustawy z 11.08.2021
@@ -507,15 +499,15 @@ Sprawa dotyczy planu łowieckiego (rocznego)?
 2. ✅ **ZWERYFIKOWANE (2026-08-18, F-91 pkt 13):** oznaczenie Dz.U. KPA w
    art. 8d — **AKTUALNE, było nowelizowane**: źródło aktualnej t.j. ustawy
    (prawo.pl, treść Dz.U. 2025 poz. 539 t.j.) cytuje wewnątrz art. 8d oznaczenie
-   "**Dz. U. z 2024 r. poz. 572**" (aktualny t.j. KPA), NIE archiwalne
+   "**Dz. U. z 2024 r. poz. 572**" (obecnie t.j. KPA: Dz.U. 2025 poz. 1691), NIE archiwalne
    "z 2017 r. poz. 1257 oraz z 2018 r. poz. 149" widoczne w źródle z 2018
    r. (projekt nowelizacji). Oznacza to, że odesłanie w art. 8d jest
    aktywnie utrzymywane w zgodzie z kolejnymi tekstami jednolitymi KPA —
    **nie jest to zapis "zamrożony"/archiwalny**. ⚠️ Nie potwierdzono
    bezpośrednio w ISAP (ograniczenie strukturalne), ale źródło jest
    spójne z resztą aktualnego t.j. 2025.539 odczytanego w tej sesji.
-3. Aktualna metryka rozporządzenia wykonawczego z art. 15 ust. 4
-   (ekwiwalent za zwierzynę bezprawnie pozyskaną) oraz aktualne stawki.
+3. ✅ Rozporządzenie z art. 15 ust. 4 — Dz.U. 2005 nr 116 poz. 981, stawki bez
+   zmian (§ 12).
 4. ✅ **ZWERYFIKOWANE (2026-08-18, F-91 pkt 13):** kwalifikacja "zwierząt
    uznanych za zwierzęta gospodarskie" z art. 16 ust. 1 — źródło: art. 2
    ustawy z 29.06.2007 r. (a obecnie z 10.12.2020 r.) o organizacji
@@ -527,9 +519,8 @@ Sprawa dotyczy planu łowieckiego (rocznego)?
    łowieckiego** — to dokładne domknięcie odesłania z art. 16 ust. 1.
    Poza jeleniowatymi wyjątek dotyczy również bażanta (wprost w treści
    art. 16 ust. 1). Źródło zbieżne: prawo-pl.com (art. 2), orka.sejm.gov.pl
-   (dokumentacja procesu legislacyjnego). ⚠️ Dokładna aktualna metryka
-   Dz.U. tej ustawy (wersja 2020 vs. t.j. z uwzględnieniem nowelizacji)
-   NIE potwierdzona bezpośrednio w ISAP.
+   (dokumentacja procesu legislacyjnego). Metryka: ustawa z 10.12.2020 r.,
+   Dz.U. 2021 poz. 36, art. 2 pkt 2.
 5. Orzecznictwo do art. 8a (spory o odmowę zatwierdzenia RPŁ) — brak
    przeglądu w tej sesji, zalecane osobne zapytanie do
    `orzeczenia-sadowe-v2` przy konkretnej sprawie.

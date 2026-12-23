@@ -70,8 +70,10 @@ macierzyńskim instytucja, WYMAGA precyzji
   work-life balance 2019/1158 — ⭐ AKTUALNY stan, wcześniej było 32
   tygodnie): 41 TYGODNI przy jednym dziecku, 43 TYGODNIE przy ciąży
   mnogiej — PRZYSŁUGUJE ŁĄCZNIE OBOJGU rodzicom, niezależnie od
-  urlopu macierzyńskiego (⭐ czyli matka dysponuje ŁĄCZNIE 20+41=61
-  tygodniami płatnej nieobecności przy jednym dziecku)
+  urlopu macierzyńskiego (matka dysponuje łącznie co najwyżej 20+32=52
+  tygodniami przy jednym dziecku; 9 z 41 tygodni jest zastrzeżone
+  wyłącznie dla drugiego rodzica — art. 182¹ᵃ § 4). Dziecko z
+  zaświadczeniem „Za życiem”: 65 albo 67 tygodni (§ 2)
 
 ⭐⭐⭐ 9 TYGODNI NIEPRZENOSZALNYCH per rodzic (⭐ KLUCZOWA zmiana 2023 —
   WYŁĄCZNE, indywidualne prawo KAŻDEGO z rodziców do 9 z 41/43 tygodni
@@ -86,26 +88,31 @@ macierzyńskim instytucja, WYMAGA precyzji
   samozatrudnionych — otrzymują wtedy zasiłek macierzyński za okres
   odpowiadający urlopowi rodzicielskiemu, nie sam "urlop" sensu stricto)
 
-⭐⭐ ART. 183 §4 — urlop rodzicielski PRZYSŁUGUJE RÓWNIEŻ przy
+⭐⭐ ART. 183 § 4 i 4¹ — urlop rodzicielski PRZYSŁUGUJE RÓWNIEŻ przy
   przyjęciu dziecka na wychowanie jako RODZINA ZASTĘPCZA (z wyjątkiem
-  rodziny zastępczej zawodowej) LUB przy wystąpieniu do sądu
-  opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie
-  przysposobienia dziecka
+  rodziny zastępczej zawodowej; § 4) oraz przy przyjęciu dziecka na
+  wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie
+  postępowania w sprawie przysposobienia dziecka (§ 4¹)
 
 ⭐⭐⭐ WYSOKOŚĆ ZASIŁKU MACIERZYŃSKIEGO za okres rodzicielskiego (⭐
   praktyczna decyzja przy składaniu wniosku — WYBÓR wpływa na całą
   kwotę wypłaty za OBA urlopy łącznie):
-  — 81,5% podstawy wymiaru ZA CAŁY OKRES (macierzyński+rodzicielski),
-    JEŚLI wniosek o CAŁY urlop rodzicielski złożony w ciągu 21 DNI
-    od porodu
+  — 81,5% podstawy wymiaru ZA OKRES macierzyński+rodzicielski, JEŚLI
+    matka złoży wniosek w ciągu 21 DNI po porodzie (UZas art. 30a ust. 1,
+    art. 31 ust. 3); wniosek nie obejmuje 9 tygodni drugiego rodzica —
+    te zawsze 70% (art. 31 ust. 3f). Gdy w pierwszym roku życia dziecka
+    nie wykorzystano ani dnia zasiłku za rodzicielski: później 70%
+    (ust. 3g), a za macierzyński na wniosek wyrównanie do 100% (ust. 4)
   — 100% za okres macierzyńskiego + 70% za okres rodzicielskiego,
-    jeśli wnioski składane ODDZIELNIE (bez zachowania terminu 21 dni)
+    jeśli wniosku z art. 30a nie złożono w terminie 21 dni
 
-⭐ ELASTYCZNOŚĆ: część nieprzenoszalną (9 tygodni) można łączyć z
-  PRACĄ u dotychczasowego pracodawcy w WYMIARZE NIE WYŻSZYM niż
-  połowa etatu — za zgodą pracodawcy (⭐ szczegółowy mechanizm i
-  wpływ na wysokość zasiłku — PUNKT STARTOWY, wymaga pogłębienia przy
-  konkretnej sprawie)
+⭐ ELASTYCZNOŚĆ (art. 182¹ᵉ–182¹ᶠ): cały urlop rodzicielski (nie tylko
+  9 tygodni) można łączyć z PRACĄ u pracodawcy udzielającego urlopu w
+  WYMIARZE NIE WYŻSZYM niż połowa pełnego wymiaru — na wniosek złożony
+  co najmniej 21 dni wcześniej; pracodawca musi go uwzględnić, chyba że
+  uniemożliwia to organizacja lub rodzaj pracy (przyczyna odmowy w 7
+  dni). Urlop wydłuża się proporcjonalnie, do 82 albo 86 tygodni;
+  zasiłek zmniejsza się proporcjonalnie (UZas art. 31 ust. 4a)
 ```
 
 ---
@@ -150,7 +157,7 @@ do macierzyńskiego/rodzicielskiego/ojcowskiego
   warunek: stan zdrowia POTWIERDZONY orzeczeniem o niepełnosprawności/
   stopniu niepełnosprawności, dziecko WYMAGA osobistej opieki
 
-⭐⭐⭐ ART. 186 §7 (numeracja: "7") — WYMIARY z §2/§3 PRZYSŁUGUJĄ
+⭐⭐⭐ ART. 186 § 3¹ i 4 — WYMIARY z § 2/§ 3 PRZYSŁUGUJĄ
   ŁĄCZNIE obojgu rodzicom/opiekunom (analogicznie do rodzicielskiego)
   — Z JEDNYM WYJĄTKIEM: każdemu z rodziców/opiekunów przysługuje
   WYŁĄCZNE, NIEPRZENOSZALNE prawo do JEDNEGO MIESIĄCA z tego wymiaru
@@ -168,7 +175,7 @@ do macierzyńskiego/rodzicielskiego/ojcowskiego
   (liczbę części ustala się wg liczby ZŁOŻONYCH wniosków)
 
 ⭐ ALTERNATYWA: zamiast urlopu wychowawczego — WNIOSEK O OBNIŻENIE
-  WYMIARU CZASU PRACY (nie więcej niż o połowę) w okresie, w którym
+  WYMIARU CZASU PRACY (do nie mniej niż połowy PEŁNEGO wymiaru) w okresie, w którym
   pracownik MÓGŁBY korzystać z takiego urlopu — może być składany
   WIELOKROTNIE
 
@@ -226,8 +233,8 @@ do macierzyńskiego/rodzicielskiego/ojcowskiego
 ---
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
-- Mechanizm łączenia nieprzenoszalnej części urlopu rodzicielskiego z
-  pracą u dotychczasowego pracodawcy — wpływ na wysokość zasiłku.
+- Mechanizm łączenia urlopu rodzicielskiego z pracą u pracodawcy
+  udzielającego urlopu — szczegółowe wyliczenia wydłużenia (art. 182¹ᶠ).
 - Dokładny podział urlopu ojcowskiego na części.
 - Procedura wniosku o elastyczną organizację pracy (art. 188¹) —
   terminy, przesłanki odmowy.

@@ -41,10 +41,9 @@ tę lukę dla dwóch najpilniejszych tematów.
 ⭐⭐⭐ ART. 364 — TRYB STWIERDZENIA prawomocności (⭐ praktyczne: KIEDY i
   JAK uzyskać formalne potwierdzenie):
   §1: prawomocność orzeczenia STWIERDZA — NA WNIOSEK strony — SĄD I
-    INSTANCJI na POSIEDZENIU NIEJAWNYM, A DOPÓKI akta znajdują się w
-    sądzie II instancji — TEN sąd. Stwierdzenia dokonuje sąd
-    JEDNOOSOBOWO (⭐ nie skład kolegialny, nawet jeśli orzeczenie
-    merytoryczne było wydane w składzie 3-osobowym)
+    INSTANCJI, A DOPÓKI akta znajdują się w sądzie II instancji — TEN
+    sąd. Posiedzenie niejawne i skład JEDNEGO sędziego wynikają z reguł
+    ogólnych (art. 148 § 3, art. 47 § 3), nie z art. 364
   §2: postanowienie w tej sprawie MOŻE wydać TAKŻE REFERENDARZ sądowy
     (⭐ nie tylko sędzia — czynność techniczna, nie merytoryczna)
 
@@ -99,7 +98,9 @@ tę lukę dla dwóch najpilniejszych tematów.
   CZĘŚĆ wyroku NIEWSKAZANA jako zaskarżona STAJE SIĘ prawomocna I NIE
   MOŻE być objęta kontrolą sądu odwoławczego (⭐ powiązanie z sekcją 1
   wyżej — częściowe zaskarżenie = częściowa prawomocność pozostałej
-  części, NATYCHMIAST po upływie terminu apelacji dla tej części)
+  części, NATYCHMIAST po upływie terminu apelacji dla tej części),
+  CHYBA ŻE sąd II instancji może z urzędu rozpoznać sprawę także w tej
+  części (art. 363 § 3; współuczestnicy — art. 378 § 2)
   §1 zd. 2 — w granicach ZASKARŻENIA sąd II instancji BIERZE z urzędu pod
     uwagę NIEWAŻNOŚĆ postępowania (art. 379) — niezależnie od zarzutów
     apelacji, ale tylko w części zaskarżonej
@@ -108,7 +109,7 @@ tę lukę dla dwóch najpilniejszych tematów.
     obowiązki są dla nich wspólne (wymaga zawiadomienia ich o terminie)
 
 ⭐⭐ ART. 380 — ROZSZERZENIE ZAKRESU ROZPOZNANIA: sąd II instancji NA
-  WNIOSEK strony — MOŻE rozpoznać RÓWNIEŻ postanowienia sądu I
+  WNIOSEK strony — ROZPOZNAJE RÓWNIEŻ postanowienia sądu I
   instancji, które nie podlegały ZASKARŻENIU w drodze ZAŻALENIA, a
   MIAŁY WPŁYW na rozstrzygnięcie sprawy (⭐ mechanizm "wciągnięcia" do
   kontroli apelacyjnej postanowień WPADKOWYCH, np. dowodowych, które
@@ -224,7 +225,7 @@ tę lukę dla dwóch najpilniejszych tematów.
 |---|---|---|---|---|
 | wyrok sądu I instancji (cywilny) | apelacja | sąd II instancji, wnoszona do sądu, który wydał wyrok | 2 tygodnie od doręczenia wyroku z uzasadnieniem; 3 tygodnie przy przedłużonym terminie uzasadnienia | KPC art. 367 § 1–2, art. 369 § 1–1¹; art. 369 § 3 — termin zachowany także przy wniesieniu wprost do sądu II instancji |
 | postanowienie kończące postępowanie i katalog art. 394 § 1 | zażalenie (pionowe) | sąd II instancji | tydzień od doręczenia postanowienia z uzasadnieniem | KPC art. 394 § 1–3 |
-| postanowienia z katalogu art. 394¹a § 1 (m.in. koszty, zwolnienie od kosztów, grzywna, wyłączenie sędziego, rygor natychmiastowej wykonalności) | zażalenie poziome | inny skład sądu I instancji (3 sędziów) | jak art. 394 § 2 (odesłanie w art. 394¹a § 2) | KPC art. 394¹a § 1, § 1², § 2, § 3 |
+| postanowienia z katalogu art. 394¹a § 1 (m.in.: zwolnienie od kosztów, koszty pomocy prawnej z urzędu, wynagrodzenie biegłego, grzywna, wyłączenie sędziego, rygor natychmiastowej wykonalności; koszty procesu między stronami — zażalenie pionowe, art. 394 § 1 pkt 6) | zażalenie poziome | inny skład sądu I instancji (3 sędziów) | jak art. 394 § 2 (odesłanie w art. 394¹a § 2) | KPC art. 394¹a § 1, § 1², § 2, § 3 |
 | przepis szczególny daje zażalenie, nie wskazując sądu | zażalenie | sąd II instancji | art. 394 § 2 | KPC art. 394 § 4 |
 
 ### SO-1 — Apelacja cywilna
@@ -262,7 +263,7 @@ tę lukę dla dwóch najpilniejszych tematów.
 - **Skład i odrzucenie:** zażalenie poziome — 3 sędziów (art. 394¹a § 1²); odrzucenie spóźnionego/niedopuszczalnego — 1 sędzia sądu, który wydał postanowienie (§ 1¹). Wątpliwości składu przy rozstrzygnięciach niemerytorycznych mogą prowadzić do nieważności (P6) — w zażaleniu na odrzucenie sprawdź skład.
 - **Autokontrola:** zarzut nieważności albo oczywista zasadność — sąd, który wydał postanowienie, może sam je uchylić (art. 395 § 2); formułuj taki zarzut wprost na początku.
 - **Treść (art. 394 § 3):** wskazanie postanowienia, wniosek o zmianę albo uchylenie, zwięzłe uzasadnienie, w miarę potrzeby nowe fakty i dowody. Do postępowania zażaleniowego odpowiednio przepisy o apelacji (art. 397 § 3).
-- **Odpowiedź na zażalenie:** tydzień od doręczenia (art. 395 § 1¹).
+- **Odpowiedź na zażalenie:** tydzień od doręczenia zażalenia, a gdy postanowienie doręcza się tylko jednej stronie oraz przy art. 394¹a § 1 pkt 6 — od wniesienia zażalenia (art. 395 § 1¹).
 
 #### Źródła praktyki (odczyt 2026-11-19)
 

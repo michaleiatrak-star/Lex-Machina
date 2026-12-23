@@ -104,7 +104,8 @@ systemowy mechanizm sankcyjny VAT)
     które NIE zostały dokonane (tzw. PUSTE faktury), (3) PODAJĄ
     kwoty NIEZGODNE z rzeczywistością (W części dotyczącej TYCH
     pozycji), (4) POTWIERDZAJĄ czynności OBJĘTE przepisami o
-    POZORNOŚCI/obejściu prawa (art. 58, 83 KC)
+    POZORNOŚCI/obejściu prawa (art. 58, 83 KC); [OD 2027-01-01: 2026/1270]
+    pkt 4 — czynności dokonane w warunkach nadużycia prawa (art. 5 ust. 5)
   □ ⭐⭐ ZMIANA OD 6.06.2023 co DO ZAKRESU zastosowania art. 112c
     (RÓWNIEŻ objęta NOWELIZACJĄ, mimo że wyrok TSUE dotyczył
     BEZPOŚREDNIO art. 112b): sankcja 100% MA zastosowanie WYŁĄCZNIE,
@@ -127,14 +128,13 @@ systemowy mechanizm sankcyjny VAT)
   □ pkt 1 lit. b — podatnik ZŁOŻYŁ brakującą DEKLARACJĘ (uprzednio
     niezłożoną), wykazał W niej podatek WE właściwej wysokości I
     zapłacił GO wraz Z odsetkami — PRZED wszczęciem KONTROLI
-  □ pkt 2 lit. a — nieprawidłowość WYNIKA z OCZYWISTYCH błędów
-    RACHUNKOWYCH lub OCZYWISTYCH omyłek POPEŁNIONYCH w DEKLARACJI
-    podatkowej — ⚠️ ⭐ ISTOTNE ograniczenie zakresu: przepis DOTYCZY
-    wyłącznie BŁĘDÓW w SAMEJ deklaracji — NIE obejmuje BŁĘDÓW
-    popełnionych W EWIDENCJI (JPK), mimo że W praktyce TO WŁAŚNIE W
-    ewidencji NAJCZĘŚCIEJ powstają POMYŁKI (deklaracje ELEKTRONICZNE
-    zwykle SAME sumują pozycje) — LUKA w OCHRONIE podatnika,
-    sygnalizowana W piśmiennictwie
+  □ pkt 2 lit. a — nieprawidłowość wiąże się z popełnionymi w DEKLARACJI
+    błędami RACHUNKOWYMI lub OCZYWISTYMI omyłkami (oczywistość dotyczy
+    omyłek, nie błędów rachunkowych) — ⚠️ błędy popełnione wyłącznie W
+    EWIDENCJI (JPK) nie są tu wymienione
+  □ pkt 2 lit. b — podatku należnego lub naliczonego NIE UJĘTO w danym
+    okresie, ale ujęto go w okresie poprzednim albo następnym, jeżeli
+    nastąpiło to PRZED dniem wszczęcia kontroli podatkowej/celno-skarbowej
   □ ⭐ RÓWNIEŻ: zaniżenie/zawyżenie ZWIĄZANE z BŁĘDNYM zastosowaniem
     przepisów PRAWA podatkowego, KTÓRE NIE miało NA celu wyłudzenia
     nienależnego ZWROTU ani świadomego ZANIŻENIA zobowiązania — NIE
@@ -143,7 +143,7 @@ systemowy mechanizm sankcyjny VAT)
     działania)
 
 ⭐⭐ WYŁĄCZENIE PODMIOTOWE — ZBIEG z ODPOWIEDZIALNOŚCIĄ KARNĄ
-  SKARBOWĄ (art. 112b ust. 4, ⭐ POWIĄZANIE z pisma-procesowe-v3/
+  SKARBOWĄ (art. 112b ust. 3 pkt 3, a dla 100% art. 112c ust. 2, ⭐ POWIĄZANIE z pisma-procesowe-v3/
   reprezentacją W postępowaniach KARNOSKARBOWYCH): dodatkowego
   zobowiązania PODATKOWEGO (15/20/30%/100%) NIE stosuje SIĘ wobec
   OSÓB FIZYCZNYCH, które ZA TEN SAM czyn PONOSZĄ odpowiedzialność ZA
@@ -165,7 +165,12 @@ systemowy mechanizm sankcyjny VAT)
   skarbowego NIE stosuje przepisów O sankcji (112b ust. 1 pkt 1 —
   30%, ust. 2 pkt 1 — 20%, ust. 2a — 15%, ORAZ 112c — 100%) — ⭐
   DODATKOWY argument PRZEMAWIAJĄCY za STOSOWANIEM MPP przy
-  transakcjach Z załącznika 15
+  transakcjach Z załącznika 15. WYJĄTEK (art. 108c ust. 3): ochrona
+  NIE działa, gdy podatnik WIEDZIAŁ, że faktura pochodzi od podmiotu
+  nieistniejącego, stwierdza czynności niedokonane, podaje kwoty niezgodne
+  z rzeczywistością albo potwierdza czynności z art. 58 i 83 KC
+  ([OD 2027-01-01: 2026/1270] pkt 4 — czynności w warunkach nadużycia
+  prawa, art. 5 ust. 5)
 
 Checklist praktyczny:
 □ ZWERYFIKUJ, którego OKRESU rozliczeniowego dotyczy sprawa — PRZED/
@@ -310,14 +315,13 @@ sprzedawane ODPŁATNIE)
     się ODPOWIEDNIEJ CZĘŚCI powyższych KWOT (proporcjonalnie DO
     wykorzystanej CZĘŚCI bonu)
   □ ⭐ PRZYKŁAD PRAKTYCZNY: karta PODARUNKOWA o wartości 100 ZŁ (MPV)
-    wymieniona NA spodnie — PODSTAWĄ opodatkowania JEST wartość
-    NOMINALNA bonu W momencie REALIZACJI (100 zł POMNIEJSZONE o VAT
-    zawarty W tej kwocie), NIE cena NABYCIA samej karty PRZEZ
-    konsumenta (JEŚLI była INNA, np. przy PROMOCYJNEJ sprzedaży
-    karty)
+    sprzedana ZA 80 zł i wymieniona NA spodnie — PODSTAWĄ opodatkowania
+    JEST WYNAGRODZENIE zapłacone za bon (80 zł POMNIEJSZONE o VAT), NIE
+    wartość nominalna; wartość 100 zł (pomniejszoną o VAT) przyjmuje się
+    TYLKO wtedy, gdy brak informacji o wynagrodzeniu (ust. 1a pkt 2)
   □ ODPOWIEDNIE STOSOWANIE (ust. 1c): DO powyższych przypadków
-    stosuje SIĘ odpowiednio ust. 2 i 5 art. 29a (koszt WYTWORZENIA
-    przy nieodpłatnym PRZEKAZANIU towarów, koszt świadczenia PRZY
+    stosuje SIĘ odpowiednio ust. 2 i 5 art. 29a (cena NABYCIA, a gdy jej
+    brak — koszt WYTWORZENIA towarów, koszt świadczenia PRZY
     nieodpłatnych usługach — POWIĄZANIE z sekcją 4b wyżej w TYM
     module)
 
@@ -535,7 +539,8 @@ występował w całym DR-06)
        obejmuje całej faktury — organ często stosuje je zbyt szeroko
     c) potwierdzają czynności, do których mają zastosowanie **art. 58 i
        art. 83 Kodeksu cywilnego** (nieważność bezwzględna, pozorność) —
-       w części dotyczącej tych czynności
+       w części dotyczącej tych czynności; [OD 2027-01-01: 2026/1270]
+       lit. c — czynności dokonane w warunkach nadużycia prawa (art. 5 ust. 5)
   pkt 5 — faktury/faktury korygujące wystawione PRZEZ NABYWCĘ
     (samofakturowanie) NIE ZOSTAŁY ZAAKCEPTOWANE przez sprzedającego
   pkt 6 — (uchylony)

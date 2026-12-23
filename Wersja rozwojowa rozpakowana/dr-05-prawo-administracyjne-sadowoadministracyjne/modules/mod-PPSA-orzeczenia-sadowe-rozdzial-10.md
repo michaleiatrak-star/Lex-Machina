@@ -209,19 +209,23 @@ INTERPRETACJE PODATKOWE I POKREWNE
     KOMPENSACYJNA (zadośćuczynienie skarżącemu), nie tylko
     represyjno-prewencyjna jak grzywna.
 
-⭐⭐⭐ PUŁAPKA ORZECZNICZA — TK, wyrok z 26.02.2025 (skarga
-  konstytucyjna dot. art. 149 §1 pkt 3): WCZEŚNIEJSZA, ugruntowana
-  wykładnia (uchwała 7 sędziów NSA z 22.06.2020, II OPS 5/19)
-  UNIEMOŻLIWIAŁA merytoryczne rozpoznanie skargi na bezczynność, gdy
-  organ zakończył postępowanie (wydał decyzję) PRZED rozpoznaniem
-  skargi — NAWET jeśli skarga wpłynęła PRZED doręczeniem decyzji
-  stronie. TK uznał tę wykładnię za NIEZGODNĄ z art. 45 ust. 1 i
-  art. 77 ust. 2 w zw. z ust. 1 Konstytucji (prawo do sądu). ⭐⭐⭐
-  PRAKTYCZNA KONSEKWENCJA: skargi na bezczynność wniesione po
-  wydaniu, ale przed doręczeniem decyzji stronie, POWINNY być dziś
-  rozpoznawane merytorycznie — linia orzecznicza w trakcie
-  dostosowywania do wyroku TK, WARTO monitorować przy każdej sprawie
-  tego typu.
+⭐⭐⭐ PUŁAPKA ORZECZNICZA — TK, wyrok z 26.02.2025, SK 100/22 (OTK ZU
+  A/2025, poz. 65; większością głosów, umorzenie w pozostałym zakresie):
+  → UCHWAŁA 7 sędziów NSA z 22.06.2020, II OPS 5/19: skarga na
+    bezczynność WNIESIONA PO zakończeniu postępowania decyzją
+    ostateczną nie może być rozpoznana merytorycznie na podstawie
+    art. 149 §1 pkt 3. Sądy odrzucały tak również skargi wniesione po
+    WYDANIU, a przed DORĘCZENIEM decyzji.
+  → TK: art. 149 §1 pkt 3 rozumiany tak, że wyklucza rozpoznanie skargi
+    wniesionej ZANIM stronie DORĘCZONO decyzję lub inne rozstrzygnięcie,
+    jest NIEZGODNY z art. 45 ust. 1 i art. 77 ust. 2 w zw. z art. 77
+    ust. 1 Konstytucji.
+  ⭐⭐⭐ KONSEKWENCJA: decyduje chwila DORĘCZENIA — skarga wniesiona po
+  wydaniu, a przed doręczeniem decyzji POWINNA być rozpoznana
+  merytorycznie; wyrok nie obejmuje skargi wniesionej PO doręczeniu.
+  Sprawdź w CBOSA, jak sądy stosują wyrok.
+  ✅ [VER] RZĄD 1 2026-12-23 — sentencja w IPO TK; uchwała zacytowana
+  w uzasadnieniu tego wyroku.
 ```
 
 ## 6. ⭐⭐⭐ ZWIĄZANIE OCENĄ PRAWNĄ SĄDU (art. 153) — PRZEPIS O DONIOSŁYCH
@@ -303,11 +307,10 @@ SKUTKACH PRAKTYCZNYCH, DOTĄD NIEOBECNY W SYSTEMIE
    skardze, gdy organ przy ponownym rozpoznaniu ignoruje wcześniejszą
    ocenę prawną sądu — to często silniejszy zarzut niż powtórzenie
    pierwotnych argumentów merytorycznych.
-4. Nieuwzględnienie zmiany linii orzeczniczej po wyroku TK z
-   26.02.2025 dot. art. 149 §1 pkt 3 — starsze materiały (sprzed tej
+4. Nieuwzględnienie wyroku TK z 26.02.2025, SK 100/22, dot. art. 149 §1 pkt 3 — starsze materiały (sprzed tej
    daty) mogą powielać nieaktualną już wykładnię o niedopuszczalności
-   merytorycznego rozpoznania skargi na bezczynność po wydaniu
-   decyzji.
+   merytorycznego rozpoznania skargi na bezczynność wniesionej po
+   wydaniu, a przed doręczeniem decyzji.
 5. Mylenie zasady niezwiązania granicami skargi (art. 134 §1 — reguła
    ogólna) z wyjątkiem związania zarzutami przy skargach na
    interpretacje podatkowe (art. 57a — zastrzeżenie w samym art. 134

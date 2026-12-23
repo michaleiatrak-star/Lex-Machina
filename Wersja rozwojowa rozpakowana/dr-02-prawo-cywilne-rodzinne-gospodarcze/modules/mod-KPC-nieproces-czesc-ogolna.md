@@ -126,7 +126,7 @@ OBOWIĄZEK SĄDU [art. 510 § 2 ✓]
   uczestników jest kompletny wobec kryterium z art. 510 § 1.
   ⚠️ Kwalifikacja skutku (nieważność vs zwykłe uchybienie) zależy
   od okoliczności i linii orzeczniczej — przed postawieniem zarzutu
-  potwierdź aktualną linię przez `orzecznictwo-sadowe-v2`.
+  potwierdź aktualną linię przez `orzeczenia-sadowe-v2`.
   ⭐ Bogate orzecznictwo do tego przepisu jest skatalogowane m.in.
   w serwisie standardyprawa.pl (kategoria: uczestnik/zainteresowany
   w postępowaniu nieprocesowym) — punkt startowy do kwerendy,
@@ -189,16 +189,20 @@ SKŁAD SĄDU — PRZYSPOSOBIENIE [art. 509 ✓]
 
 REFERENDARZ SĄDOWY [art. 509¹ § 1–3 ✓; skarga — art. 518¹ § 1¹ ✓]
   □ Czynności w postępowaniu WIECZYSTOKSIĘGOWYM może wykonywać
-    referendarz sądowy
-  □ Analogicznie w postępowaniach dotyczących rejestrów i ewidencji
+    referendarz sądowy (§ 1)
+  □ Rejestry i ewidencje (§ 2) — z wyjątkiem m.in. rozprawy i odmowy
+    wpisu partii politycznej
+  □ Sprawy SPADKOWE (§ 3) — z wyłączeniem rozprawy, zabezpieczenia
+    spadku i przesłuchania świadków testamentu ustnego; sprawy
+    DEPOZYTOWE (§ 4) — z wyłączeniem stwierdzenia likwidacji depozytu
   □ ⚡ Na orzeczenie referendarza służy SKARGA — także w przypadkach,
     w których na postanowienie sądu służyłaby APELACJA
     ⭐ To odrębność wobec ogólnej reguły: skarga na referendarza
     „zastępuje" apelację, nie jest środkiem niższego rzędu.
-    Termin i tryb — patrz `pisma-proste-v2` (sprzeciw/skarga
-    od orzeczenia referendarza).
+    Termin: TYDZIEŃ, liczony wg art. 518¹ § 4 (od czynności, od
+    doręczenia albo od dowiedzenia się); tryb — `pisma-proste-v2`.
 
-WYŁĄCZENIE ART. 48¹ KPC [art. 48¹ ✓ jako przepis wyłączany]
+WYŁĄCZENIE ART. 48¹ KPC [art. 508 § 4 ✓]
   □ Przepisu o wyznaczeniu innego sądu w przypadku wyłączenia
     sędziego NIE STOSUJE SIĘ w postępowaniu wieczystoksięgowym
     i rejestrowym oraz w sprawach z zakresu prawa spadkowego
@@ -224,7 +228,10 @@ PREKLUZJA DOWODOWA (art. 205¹-205¹²) A NIEPROCES — ✅ ZWERYFIKOWANE
         sporządzenia planu rozprawy. Późniejsze — CO DO ZASADY
         POMIJANE.
     (b) JEŚLI NIE wyznaczono — strona może przytaczać twierdzenia i
-        dowody AŻ DO ZAMKNIĘCIA ROZPRAWY — znacznie SZERSZE możliwości.
+        dowody AŻ DO ZAMKNIĘCIA ROZPRAWY, ale z zastrzeżeniem
+        niekorzystnych skutków działania NA ZWŁOKĘ lub
+        niezastosowania się do zarządzeń przewodniczącego i
+        postanowień sądu (§ 2).
   □ WENTYL BEZPIECZEŃSTWA: nawet przy wariancie (a), spóźnione dowody
     NIE są pomijane, jeśli strona UPRAWDOPODOBNI, że ich wcześniejsze
     powołanie NIE BYŁO MOŻLIWE, albo że POTRZEBA ich powołania
@@ -247,9 +254,11 @@ PREKLUZJA DOWODOWA (art. 205¹-205¹²) A NIEPROCES — ✅ ZWERYFIKOWANE
     kontradyktoryjnego dwustronnego), więc wariant (b) — BEZ
     ograniczenia do zamknięcia rozprawy — będzie w nieprocesie
     NORMĄ, nie wyjątkiem. **Praktyczny wniosek: w typowej sprawie
-    nieprocesowej ryzyko "przekluzji" dowodu jest NISKIE** — twierdzenia
+    nieprocesowej ryzyko "przekluzji" dowodu jest MNIEJSZE** — twierdzenia
     i dowody można zwykle zgłaszać aż do zamknięcia rozprawy, chyba że
-    sąd sam zdecydował się na tryb z posiedzeniem przygotowawczym.
+    sąd wyznaczył posiedzenie przygotowawcze ALBO przewodniczący
+    zakreślił termin zarządzeniem — uchybienie mu grozi pominięciem
+    (art. 205¹² § 2 in fine).
 ```
 
 ---
@@ -298,7 +307,7 @@ SKARGA KASACYJNA W NIEPROCESIE [art. 519¹ ✓ — t.j. 2026/468]
 ## 7. MAPA NAWIGACYJNA TYTUŁU II — GDZIE SZUKAĆ SPRAWY
 
 ```
-Struktura potwierdzona w źródłach Rzędu 2 (5 serwisów zgodnych):
+Struktura wg t.j. KPC Dz.U. 2026 poz. 468 (ELI):
 
 KSIĘGA DRUGA. POSTĘPOWANIE NIEPROCESOWE
 ├─ TYTUŁ I. Przepisy ogólne .................... 506–525  ← TEN MODUŁ
@@ -308,34 +317,29 @@ KSIĘGA DRUGA. POSTĘPOWANIE NIEPROCESOWE
    │  │  ├─ Oddz. 1. O uznanie za zmarłego ............ 526–534
    │  │  ├─ Oddz. 2. O stwierdzenie zgonu ............. 535–538
    │  │  └─ Oddz. 3. Uchylenie postanowień ............ 539–543
-   │  └─ Rozdz. 2. Ubezwłasnowolnienie ......... 544–560¹²
+   │  └─ Rozdz. 2. Ubezwłasnowolnienie ......... 544–560¹
    │     ├─ Oddz. 1. Przepisy ogólne .................. 544–547
    │     ├─ Oddz. 2. DORADCA TYMCZASOWY ............... 548–551
-   │     └─ Oddz. 3. Postępowanie ..................... 552–567⁵
-   ├─ Dział Ia. Przeciwdziałanie przemocy domowej (zakres art. ?)
+   │     └─ Oddz. 3. Postępowanie ..................... 552–560¹
+   ├─ Dział Ia. Przeciwdziałanie przemocy domowej ..... 560²–560¹²
    ├─ Dział II. Prawo rodzinne, opiekuńcze, kuratela .. 561–605
+   ├─ Dział III. Prawo rzeczowe ................ 606–626¹³
+   │     zasiedzenie 609–610, przepadek rzeczy 610¹–610⁷, zarząd
+   │     611–616, zniesienie współwłasności 617–625, droga konieczna i
+   │     służebność przesyłu 626, wieczystoksięgowe 626¹–626¹³
+   ├─ Dział IV. Prawo spadkowe ................. od 627
+   │     stwierdzenie nabycia spadku od 669, DZIAŁ SPADKU 680–689,
+   │     inne sprawy spadkowe 690–691
    ├─ Dział IVa. Przedsiębiorstwa państwowe i samorząd załogi
-   ├─ (…) sprawy spadkowe:
-   │     Rozdz. 9. DZIAŁ SPADKU ...................... 680–689
-   │     Rozdz. 10. Inne sprawy spadkowe .............. 690–691
-   └─ DEPOZYT SĄDOWY:
-         Rozdz. 1. Złożenie przedmiotu świadczenia ... 692–693¹⁰
-         Rozdz. 2. Zwrot składającemu / wydanie
-                   uprawnionemu .................... 693¹¹–693¹⁷
-         Rozdz. 3. Likwidacja niepodjętego depozytu ... (art. ?)
+   ├─ Dział IVb. Prawo pracy ................... od 691¹⁰
+   ├─ Dział V. DEPOZYT SĄDOWY .................. 692–693²²
+   │     złożenie 692–693¹⁰, zwrot/wydanie 693¹¹–693¹⁷, likwidacja
+   │     niepodjętego depozytu 693¹⁸–693²²
+   └─ Dział VI. Postępowanie rejestrowe ........ 694¹–694⁸
 
-⚠️ ROZBIEŻNOŚĆ ŹRÓDŁOWA, NIEROZSTRZYGNIĘTA: te same serwisy podają
-zakres Księgi II jako 506–694⁸, a jednocześnie zakres Tytułu II
-jako 526–729. Wartości te są ze sobą niezgodne. Prawdopodobnie
-jedna z nich obejmuje także postępowanie rejestrowe/wieczystoksięgowe
-umieszczone dalej, ale to HIPOTEZA. ⛔ Jeżeli granica Księgi II ma
-znaczenie w sprawie — ustal ją w ISAP, nie na podstawie tego modułu.
-
-⚠️ Powyższa mapa jest NIEPEŁNA — źródła nie wyliczyły Działów III,
-IV, V i dalszych (m.in. sprawy z zakresu prawa rzeczowego:
-zasiedzenie, zniesienie współwłasności, rozgraniczenie; postępowanie
-wieczystoksięgowe; postępowanie rejestrowe). To NIE oznacza, że
-ich nie ma — oznacza, że nie zostały odczytane.
+Granica Księgi II: art. 506–694⁸. Księga trzecia (art. 695–715) jest
+uchylona, a art. 716–729 to Księga czwarta (odtworzenie zaginionych lub
+zniszczonych akt).
 ```
 
 ---
@@ -360,7 +364,7 @@ w praktyce kancelaryjnej):
      Działy nieodczytane w tej sesji.
   3) ⭐ POSTĘPOWANIE WIECZYSTOKSIĘGOWE — odrębny reżim, kognicja
      sądu wieczystoksięgowego, rola referendarza
-  4) UBEZWŁASNOWOLNIENIE (544–560¹²) — w tym instytucja DORADCY
+  4) UBEZWŁASNOWOLNIENIE (544–560¹) — w tym instytucja DORADCY
      TYMCZASOWEGO (548–551), rzadko opisywana, a praktycznie ważna
   5) Dział II — prawo rodzinne, opiekuńcze, kuratela (561–605);
      ⚠️ sprawdź nakładanie się z istniejącymi modułami DR-02 o KRO

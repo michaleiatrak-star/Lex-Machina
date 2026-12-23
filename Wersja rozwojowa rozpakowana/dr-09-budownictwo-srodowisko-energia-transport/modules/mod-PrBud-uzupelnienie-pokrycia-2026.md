@@ -169,6 +169,9 @@ Sprawy wszczęte przed 1.12.2026 (§ 394): WT 2002 w brzmieniu z 20.09.2026,
 chyba że inwestor wnioskuje o nowe WT. Okna czasowe:
 do 19.09.2026 – WT 2002; 20.09–30.11.2026 – tylko art. 102a–102c PrBud;
 od 1.12.2026 – WT 2026 (z § 394).
+Rozbieżność w źródłach: art. 102a PrBud mówi o przepisach „obowiązujących do
+dnia 19 września 2026 r.”, a odnośnik w rozp. 2026/1579 podaje utratę mocy WT 2002
+z dniem 21.09.2026 (§ 394: brzmienie z 20.09.2026) — sprawdź przy dacie granicznej.
 
 Reżim przejściowy (18 miesięcy od 20.09.2026, tj. do 19.03.2028 —
 ⚠️ koniec okresu obliczony, weryfikuj wg reguł obliczania terminów):

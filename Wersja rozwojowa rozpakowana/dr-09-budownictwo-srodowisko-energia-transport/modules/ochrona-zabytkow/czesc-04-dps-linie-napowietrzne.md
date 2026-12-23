@@ -21,16 +21,16 @@
   2025 poz. 51** (na podstawie art. 57 ust. 8 ustawy o pomocy
   społecznej) — dostępny na sip.lex.pl/isap.sejm.gov.pl
 
-WYMOGI LOKALOWE (art. 6 rozporządzenia):
+WYMOGI LOKALOWE (§ 6 ust. 1 rozporządzenia):
   → Pokój JEDNOOSOBOWY: min. **9 M²**
   → Pokój WIELOOSOBOWY: min. **6 M²/OSOBĘ**, przy czym:
     • dla osób poruszających się SAMODZIELNIE: max **3 OSOBY** w pokoju
     • dla osób LEŻĄCYCH: max **4 OSOBY** w pokoju
   → Wyposażenie KAŻDEGO mieszkańca: łóżko/tapczan, szafa, stół,
     krzesła, szafka nocna + odpowiednia liczba wyprowadzeń
-    elektrycznych (w domach dla osób UZALEŻNIONYCH — wyprowadzenia
-    MUSZĄ być zabezpieczone przed dostępem dzieci — nietypowy,
-    specyficzny wymóg dla tej podkategorii)
+    elektrycznych (w domach dla DZIECI I MŁODZIEŻY niepełnosprawnych
+    intelektualnie, art. 56 pkt 5 ustawy, wyprowadzenia MUSZĄ być
+    zabezpieczone przed dostępem dzieci)
   → TOLERANCJA: pokój nadal SPEŁNIA normy, jeśli odstępstwo poniżej
     wymaganej wartości NIE przekracza **5%**
 
@@ -41,8 +41,9 @@ INDYWIDUALNY PLAN WSPARCIA MIESZKAŃCA — OBOWIĄZKOWY TERMIN:
     uznana za konieczną dla tej specyficznej grupy)
   → Koordynacja: "pracownik pierwszego kontaktu" wskazany przez
     mieszkańca (jeśli stan zdrowia na to pozwala); w domach dla osób
-    uzależnionych — koordynuje WYŁĄCZNIE specjalista/instruktor
-    terapii uzależnień
+    uzależnionych — koordynuje specjalista psychoterapii/instruktor
+    terapii uzależnień LUB osoba przeszkolona w oddziaływaniach
+    terapeutyczno-rehabilitacyjnych
 
 USŁUGI OBOWIĄZKOWE (katalog minimalny): praca socjalna, terapia
   zajęciowa, dostęp do biblioteki/prasy, organizacja świąt/uroczystości,

@@ -42,8 +42,7 @@ OBOWIĄZKI DOSTAWCY USŁUG PŁATNICZYCH:
   □ prowadzenie EWIDENCJI odbiorców płatności ORAZ płatności
     transgranicznych (art. 110b ust. 1), Z określonym ZAKRESEM danych
     (m.in. IBAN/BIC odbiorcy, KWOTY, daty, informacja O ewentualnych
-    zwrotach, PAŃSTWO pochodzenia/przeznaczenia płatności — art. 110b
-    ust. 3 wg PRZYWOŁANIA w materiałach branżowych)
+    zwrotach, PAŃSTWO pochodzenia/przeznaczenia płatności — art. 110c)
   □ RAPORTOWANIE kwartalne W formacie XML — termin DO KOŃCA miesiąca
     NASTĘPUJĄCEGO po ZAKOŃCZENIU kwartału
   □ PRZECHOWYWANIE ewidencji W postaci ELEKTRONICZNEJ przez OKRES 3
@@ -54,13 +53,10 @@ OBOWIĄZKI DOSTAWCY USŁUG PŁATNICZYCH:
     PRZEKAZUJE dane DO unijnego systemu CENTRALNEGO CESOP
 
 ⭐ ADRESAT OBOWIĄZKU (właściwość PAŃSTWA): ewidencja UDOSTĘPNIANA jest
-  Szefowi KAS, GDY Polska JEST "przyjmującym PAŃSTWEM członkowskim"
-  dla DANEGO dostawcy usług płatniczych LUB GDY Polska jest jego
-  PAŃSTWEM macierzystym — ⚠️ [NIEWERYFIKOWANE W PEŁNI] dokładne
-  kryteria rozgraniczenia OBU tych sytuacji NIE były przedmiotem
-  odrębnej, POGŁĘBIONEJ weryfikacji w tej SESJI — przy konkretnej
-  sprawie Z udziałem dostawcy USŁUG płatniczych działającego
-  transgranicznie, SPRAWDŹ wprost właściwe PRZEPISY wykonawcze.
+  państwu członkowskiemu POCHODZENIA dostawcy usług płatniczych, a GDY
+  świadczy on usługi W innym państwie członkowskim — państwu
+  PRZYJMUJĄCEMU (art. 110e pkt 1); Szefowi KAS — GDY państwem
+  pochodzenia LUB przyjmującym jest Polska (art. 110e pkt 2).
 
 ⭐⭐ ZNACZENIE PRAKTYCZNE: CESOP dotyczy WPROST dostawców usług
   płatniczych (BANKI, instytucje płatnicze), NIE samych SPRZEDAWCÓW
@@ -75,35 +71,29 @@ OBOWIĄZKI DOSTAWCY USŁUG PŁATNICZYCH:
 ### 7.2. Dział XIII rozdz. 1b — wyroby medyczne (art. 145c–145d)
 
 ```
-⛔⛔ PRZEPIS W ZNACZNEJ MIERZE HISTORYCZNY NA DZIEŃ WERYFIKACJI
-  (12.08.2026) — WAŻNE ODKRYCIE tej sesji: przepisy PRZEJŚCIOWE Z art.
-  145c i 145d, POZWALAJĄCE na STOSOWANIE obniżonej STAWKI 8% dla
-  wyrobów MEDYCZNYCH dopuszczonych DO obrotu NA podstawie UCHYLONEJ
-  już ustawy Z 2010 r. o WYROBACH medycznych, OBOWIĄZYWAŁY WYŁĄCZNIE
-  DO 27 MAJA 2025 R. — TERMIN ten JUŻ MINĄŁ na DZIEŃ sporządzania tej
-  sekcji.
+⛔⛔ PRZEPIS OBOWIĄZUJĄCY, NIE HISTORYCZNY: art. 145c i 145d pozwalają
+  STOSOWAĆ obniżoną STAWKĘ 8% dla wyrobów MEDYCZNYCH Z poz. 13
+  załącznika NR 3 W BRZMIENIU sprzed ustawy Z 7.04.2022 r., JEŻELI
+  zgodnie Z art. 120 ust. 4 MDR albo art. 110 ust. 4 IVDR zostały
+  wprowadzone DO obrotu i są W dalszym ciągu udostępniane NA rynku
+  LUB wprowadzane do używania. Data 27.05.2025 r. NIE wynika Z ustawy,
+  a obecne brzmienie OBU przepisów UE nie zawiera daty KOŃCOWEJ.
 
 GENEZA: ustawa Z 7.04.2022 r. o WYROBACH medycznych ZASTĄPIŁA ustawę Z
   2010 r., IMPLEMENTUJĄC unijne rozporządzenia MDR (2017/745) i IVDR
   (2017/746) — ABY UMOŻLIWIĆ podmiotom PŁYNNE przejście, wprowadzono
   OKRES przejściowy, W KTÓRYM wyroby DOPUSZCZONE do obrotu WEDŁUG
-  STAREJ ustawy MOGŁY nadal KORZYSTAĆ z obniżonej stawki 8% (poz. 13
+  STAREJ ustawy MOGĄ nadal KORZYSTAĆ z obniżonej stawki 8% (poz. 13
   załącznika NR 3 do ustawy O VAT W BRZMIENIU sprzed zmiany) — art.
   145c dotyczy DOSTAWY takich wyrobów, art. 145d — USŁUG napraw i
   konserwacji.
 
-⚠️ ZNACZENIE PRAKTYCZNE DZIŚ: PO 27.05.2025 r. klasyfikacja stawki
-  VAT DLA wyrobów medycznych ODBYWA SIĘ już WYŁĄCZNIE na PODSTAWIE
-  AKTUALNIE obowiązującej ustawy Z 2022 r. i ZGODNOŚCI Z rozporządzeniami
-  MDR/IVDR (certyfikaty CE) — art. 145c/145d POZOSTAJĄ w USTAWIE jako
-  przepis EPIZODYCZNY dot. OKRESU już ZAKOŃCZONEGO, RELEWANTNY
-  WYŁĄCZNIE przy analizie STANU prawnego DLA transakcji SPRZED tej
-  daty (np. SPORY podatkowe/kontrole DOTYCZĄCE okresów rozliczeniowych
-  do maja 2025 r.) — ⭐ PRZY BIEŻĄCYM doradztwie DLA klienta Z branży
-  medycznej, SKIERUJ analizę NA aktualne przepisy O wyrobach medycznych
-  (2022) i OGÓLNĄ systematykę stawek VAT (poz. 13 załącznika NR 3 W
-  aktualnym brzmieniu), NIE na TĘ historyczną już regulację
-  przejściową.
+⚠️ ZNACZENIE PRAKTYCZNE DZIŚ: przy KAŻDYM wyrobie medycznym sprawdź
+  DWIE ścieżki stawki 8%: (1) poz. 13 załącznika NR 3 W aktualnym
+  brzmieniu (wyroby wg MDR/IVDR i ustawy Z 2022 r.), (2) art. 145c —
+  wyroby wprowadzone DO obrotu wg DAWNYCH przepisów, NADAL legalnie
+  udostępniane LUB wprowadzane do używania. Art. 145d obejmuje stawką
+  8% usługi napraw i konserwacji wyrobów Z art. 145c.
 ```
 
 ### 7.3. Centralizacja rozliczeń VAT jednostek samorządu terytorialnego
@@ -114,8 +104,7 @@ GENEZA: ustawa Z 7.04.2022 r. o WYROBACH medycznych ZASTĄPIŁA ustawę Z
   5.09.2016 r. O szczególnych zasadach ROZLICZEŃ podatku od TOWARÓW i
   usług ORAZ dokonywania zwrotu ŚRODKÓW publicznych przeznaczonych NA
   realizację projektów FINANSOWANYCH z udziałem środków POCHODZĄCYCH
-  z budżetu UE — TZW. "ustawa CENTRALIZACYJNA" (Dz.U. 2016 poz. 1454,
-  ⚠️ [NIEWERYFIKOWANE] zweryfikuj AKTUALNY t.j. na ISAP). TEMAT był
+  z budżetu UE — TZW. "ustawa CENTRALIZACYJNA" (t.j. Dz.U. 2018 poz. 280). TEMAT był
   wcześniej BŁĘDNIE traktowany jako "luka W ustawie o VAT" — W
   RZECZYWISTOŚCI to ODRĘBNY akt, jedynie ŚCIŚLE powiązany Z VAT
   tematycznie.

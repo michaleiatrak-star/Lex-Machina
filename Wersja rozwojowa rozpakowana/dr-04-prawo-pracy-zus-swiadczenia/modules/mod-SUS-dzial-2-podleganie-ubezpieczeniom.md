@@ -49,7 +49,8 @@ Z JAKIEGO tytułu. Zamyka F-72.
     DOBROWOLNE (art. 9 ust. 8)
   - ⭐ osobami sprawującymi OSOBISTĄ OPIEKĘ nad dzieckiem (art. 6a —
     po co najmniej 6 miesiącach nieprzerwanej działalności, zlecenia,
-    współpracy albo stanu duchownego i ich zaprzestaniu; emerytalne
+    współpracy albo stanu duchownego i ich zaprzestaniu (działalność
+    gospodarcza — także po zawieszeniu, art. 36aa ust. 1); emerytalne
     i rentowe) — prawo przysługuje JEDNEMU z rodziców (ust. 3);
     w CAŁOŚCI lub NIE WIĘCEJ niż w 4 CZĘŚCIACH (ust. 5); kto nie
     spełnia warunków art. 6a — tylko ubezpieczenie emerytalne (art. 6b)
@@ -118,12 +119,14 @@ pytanie w tej materii
      etatu (⭐ status ucznia/studenta wpływa TYLKO na samo zlecenie —
      patrz zwolnienie z ubezpieczeń dla zleceniobiorców-studentów <26
      lat, art. 6 ust. 4; wyjątek: umowa uaktywniająca, ust. 4a)
-  5) WIELE umów zlecenia jednocześnie (z różnymi podmiotami, ⭐ w tym
-     zbieg z działalnością gospodarczą, rolnictwem, duchowieństwem,
-     stosunkiem służby) → obowiązkowe składki ze WSZYSTKICH tytułów
-     (również ze zlecenia), JEŻELI łączna podstawa wymiaru składek
-     emerytalno-rentowych w danym miesiącu jest NIŻSZA od płacy
-     minimalnej
+  5) WIELE umów zlecenia jednocześnie (z różnymi podmiotami) →
+     obowiązkowe składki z kolejnych tytułów, dopóki łączna podstawa
+     wymiaru składek emerytalno-rentowych w danym miesiącu jest NIŻSZA
+     od płacy minimalnej (art. 9 ust. 2 i 2c). Zlecenie + pozarolnicza
+     działalność: działalność obowiązkowa, jeżeli podstawa ze zlecenia
+     jest niższa od najniższej podstawy dla działalności z art. 18
+     ust. 8 (przy art. 18a albo 18c — oba tytuły; ust. 2a). Stosunek
+     służby + zlecenie: zlecenie dobrowolne (ust. 8)
 
 ⭐ PRAKTYCZNA WSKAZÓWKA: mechanizm zbiegu jest ZMIENNY (próg płacy
   minimalnej zmienia się co roku) — ZAWSZE weryfikować AKTUALNĄ kwotę

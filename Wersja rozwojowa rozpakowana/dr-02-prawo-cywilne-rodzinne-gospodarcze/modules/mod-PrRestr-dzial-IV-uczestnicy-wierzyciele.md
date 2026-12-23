@@ -88,7 +88,7 @@
 - **Art. 99:** **wykreślenie z urzędu** wierzytelności nieistniejącej lub przysługującej innej osobie; doręczenie, zażalenie, obwieszczenie.
 - **Art. 100:** wierzytelność ujawniona po złożeniu spisu → **uzupełnienie spisu** (art. 84–91 odpowiednio) (ust. 1); zmiana nazwy lub osoby wierzyciela po złożeniu spisu — bez zmiany spisu i bez utraty udziału (ust. 2).
 - **Art. 101:** nieuwzględnienie w spisie **nie zamyka drogi** dochodzenia (ust. 1); zmiana spisu według **prawomocnych orzeczeń** z obwieszczeniem; art. 89 ust. 2, 90, 91 odpowiednio (ust. 2); **sprostowanie** oczywistych omyłek (art. 350, 353 KPC) przez sędziego-komisarza lub referendarza; skarga na postanowienie referendarza — sąd jednoosobowo jak zażalenie (ust. 3).
-- **Art. 102:** po prawomocnej **odmowie zatwierdzenia** układu lub **umorzeniu** — wyciąg ze spisu = **tytuł egzekucyjny** przeciw dłużnikowi (ust. 1); po prawomocnym **zatwierdzeniu** — wyciąg z wypisem postanowienia = tytuł przeciw dłużnikowi, **poręczycielowi wykonania układu** (przy dokumencie w aktach) i **zobowiązanemu do dopłat**; po uchyleniu układu — ust. 1 (ust. 2); powództwo dłużnika o ustalenie nieistnienia, jeżeli złożył sprzeciw i brak prawomocnego orzeczenia (ust. 3); po klauzuli — zarzut nieistnienia tylko w **powództwie przeciwegzekucyjnym** (ust. 4).
+- **Art. 102:** po prawomocnej **odmowie zatwierdzenia** układu lub **umorzeniu** — wyciąg ze spisu = **tytuł egzekucyjny** przeciw dłużnikowi (ust. 1); po prawomocnym **zatwierdzeniu** — wyciąg z wypisem postanowienia = tytuł przeciw dłużnikowi, **temu, kto udzielił zabezpieczenia wykonania układu** (przy dokumencie w aktach) i **zobowiązanemu do dopłat**; po uchyleniu układu — ust. 1 (ust. 2); powództwo dłużnika o ustalenie nieistnienia, jeżeli złożył sprzeciw i brak prawomocnego orzeczenia (ust. 3); po klauzuli — zarzut nieistnienia tylko w **powództwie przeciwegzekucyjnym** (ust. 4).
 - **Art. 103:** zwrot dokumentów z adnotacją o sumie umieszczonej w spisie.
 
 ## D. Zgromadzenie wierzycieli — przepisy ogólne (art. 104–112)
@@ -167,12 +167,12 @@
 ## PUŁAPKI
 
 - Wierzytelność „sporna” w rozumieniu art. 65 ust. 5 wymaga konkretyzacji (wezwanie, pozew, arbitraż, zarzut potrącenia) — samo zaprzeczenie dłużnika bez tego nie wystarcza, poza zastrzeżeniem z art. 90 w PPU.
-- Wierzytelność zabezpieczona rzeczowo wchodzi do spisu tylko w wartości przedmiotu zabezpieczenia według hipotetycznej upadłości (86 ust. 3, 86a).
+- Przy wierzytelności zabezpieczonej rzeczowo spis wskazuje sumę odpowiadającą wartości przedmiotu zabezpieczenia według hipotetycznej upadłości (86 ust. 3, 86a); tylko w tej części uznaje się ją za zabezpieczoną (150 ust. 3), a nadwyżka pozostaje w układzie jako niezabezpieczona.
 - Okres rozliczeniowy obejmujący otwarcie — podział proporcjonalny z mocy prawa (77); osobne deklaracje podatkowe.
 - Waluta: przeliczenie służy tylko spisowi i głosowaniu; wykonanie układu w walucie (83 ust. 2).
 - PPU: brak sprzeciwów — zastrzeżenia dłużnika (90) i zatwierdzenie spisu na zgromadzeniu (97); PU/sanacja: sprzeciw (91–96) i zatwierdzenie po jego rozpoznaniu (98).
 - Prekluzja dowodowa sprzeciwu (92 ust. 5) i ograniczenie do dokumentów i opinii biegłego (93).
-- Wyciąg ze spisu staje się tytułem egzekucyjnym także po odmowie zatwierdzenia lub umorzeniu (102 ust. 1) — dłużnik broni się tylko, jeżeli złożył sprzeciw (102 ust. 3).
+- Wyciąg ze spisu staje się tytułem egzekucyjnym także po odmowie zatwierdzenia lub umorzeniu (102 ust. 1) — powództwo o ustalenie nieistnienia tylko, jeżeli złożył sprzeciw (102 ust. 3); po nadaniu klauzuli — powództwo przeciwegzekucyjne (102 ust. 4).
 - Wstrzymujący się nie liczy się do głosujących (110 ust. 5) — wpływa na większości z art. 111 i 119.
 - Wierzytelności nabyte po otwarciu nie dają głosu (109) — poza PZU.
 - Sędzia-komisarz nie może uchylić uchwały o przyjęciu układu (120 ust. 3) — kontrola następuje przy zatwierdzeniu układu przez sąd.

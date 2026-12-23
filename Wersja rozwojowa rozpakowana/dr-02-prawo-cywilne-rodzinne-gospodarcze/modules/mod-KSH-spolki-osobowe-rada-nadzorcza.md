@@ -80,7 +80,7 @@ Zakres: Tytuł II Działy I–III (spółka jawna art. 22–85, partnerska art. 
 |---|---|
 | art. 58 § 1 pkt 1–6 | przyczyny rozwiązania: umowa; jednomyślna uchwała; upadłość spółki; śmierć lub upadłość wspólnika; wypowiedzenie przez wspólnika lub wierzyciela wspólnika; prawomocne orzeczenie |
 | art. 59 | dalsze prowadzenie mimo umownej przyczyny za zgodą wszystkich → przedłużenie na czas nieoznaczony |
-| art. 60 | spadkobiercy zmarłego wspólnika wskazują jedną osobę; przeciwne postanowienia nieważne |
+| art. 60 | gdy umowa stanowi, że prawa zmarłego wspólnika służą wszystkim spadkobiercom wspólnie — wskazują jedną osobę; przeciwne postanowienia nieważne |
 | art. 61 § 1–3 | wypowiedzenie (czas nieoznaczony) na **6 miesięcy przed końcem roku obrotowego**; na czas życia = nieoznaczony; forma pisemna, adresat — pozostali wspólnicy albo wspólnik reprezentujący |
 | art. 62 § 1–2 | wierzyciel wspólnika: zajęcie tylko praw zbywalnych; wypowiedzenie umowy przez wierzyciela po bezskutecznej egzekucji z ruchomości w ostatnich 6 miesiącach i zajęciu roszczeń |
 | art. 63 § 1 | każdy wspólnik — rozwiązanie spółki przez sąd z ważnych powodów |
@@ -186,7 +186,7 @@ Zakres: Tytuł II Działy I–III (spółka jawna art. 22–85, partnerska art. 
 
 - [ ] Brzmienie każdego powołanego przepisu pobrane z ELI (nie z kwalifikatora)?
 - [ ] Stan prawny na dzień zdarzenia (art. 88 [OD 2028-05-19: 2026/187])?
-- [ ] Umowa spółki sprawdzona pod kątem odstępstw (art. 37 § 1) i przepisów bezwzględnych (art. 38, 60, 63 § 3, 71, 73, 108 § 2, 120 § 3)?
+- [ ] Umowa spółki sprawdzona pod kątem odstępstw (art. 37 § 1) i przepisów bezwzględnych (art. 38, 60, 62 § 3, 63 § 3, 71, 73, 108 § 2, 120 § 3)?
 - [ ] Odpowiedzialność: data wpisu spółki, data przystąpienia, suma komandytowa i wartość wniesionego wkładu?
 - [ ] Rozliczenie z występującym: dzień bilansowy wg art. 65 § 2?
 

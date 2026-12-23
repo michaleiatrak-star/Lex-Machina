@@ -6,7 +6,7 @@
 
 ## Akt prawny / źródło
 - Karta Praw Podstawowych Unii Europejskiej
-  Dz.Urz. UE C 326 z 26.10.2012, s. 391 (wersja skonsolidowana)
+  Dz.Urz. UE C 202 z 7.06.2016, s. 389 (wcześniejsza wersja: C 326 z 26.10.2012, s. 391)
   Wiążąca od wejścia w życie Traktatu Lizbońskiego (1.12.2009)
   ✅ VER: eur-lex.europa.eu 2026-06-07
 

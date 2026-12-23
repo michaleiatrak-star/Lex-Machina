@@ -282,7 +282,8 @@ nie przysługuje.**
 
 **Charakter prawny odwołania — ustalenia orzecznicze (§ 11):**
 - sąd okręgowy działa jako **sąd II instancji**, stosując **odpowiednio
-  przepisy o apelacji**; postępowanie sądowe jest **jednoinstancyjne**;
+  przepisy o apelacji** — w sprawach dyscyplinarnych z KPK, w sprawach
+  członkostwa rozstrzygniętych uchwałą z KPC (I KZP 22/15); postępowanie sądowe jest **jednoinstancyjne**;
 - wyraźne wyłączenie skargi kasacyjnej — skarga kasacyjna wniesiona mimo to
   podlega odrzuceniu;
 - wprowadzenie instytucji „odwołania" **wyłączyło** dopuszczalność powództw
@@ -319,9 +320,9 @@ członka PZŁ, wobec którego zastosowano sankcję dyscyplinarną INNĄ niż utr
 członkostwa w Związku lub w kole, gdy przewinienie i orzeczona sankcja nie
 mają wyłącznie charakteru wewnątrzorganizacyjnego, do wniesienia odwołania
 do sądu** — jest **niezgodny z art. 45 ust. 1 i art. 77 ust. 2 Konstytucji**.
-Zakwestionowano również art. 34 pkt 6 (zadanie PZŁ: prowadzenie
-dyscyplinarnego sądownictwa łowieckiego) wobec braku ustawowej regulacji
-elementów postępowania.
+TK orzekł też, że art. 34 pkt 6 w zw. z art. 32 ust. 4 pkt 2, 3 i 11, w zakresie
+dyscyplinarnego sądownictwa łowieckiego, jest zgodny z zasadą poprawnej
+legislacji (art. 2), ale **niezgodny z art. 42 ust. 1 Konstytucji**.
 
 ⭐ **Test wyprowadzony z K 21/11, przydatny do dziś:** wyłączenie kontroli
 sądowej jest dopuszczalne **tylko** wobec sankcji o charakterze **wyłącznie
@@ -351,8 +352,8 @@ orzeczenia.ms.gov.pl). Poniższe pozycje pochodzą z wyszukiwania w tej sesji.
 | **I CSK 7058/22** | SN | Postępowanie z odwołania z art. 33 ust. 6 jest jednoinstancyjne; SO orzeka jak sąd II instancji; skarga kasacyjna niedopuszczalna (odrzucenie) | **1** — sn.pl |
 | **IV CZ 102/16** | SN, post. 9.02.2017 | SO działa jako sąd II instancji, stosując odpowiednio przepisy o apelacji | **2** — cytowane w uzasadnieniach SN i SO |
 | **III CZP 46/16** | SN, uchwała 28.09.2016 | Odwołanie z art. 33 ust. 6 wyłącza powództwa o uchylenie/ustalenie nieważności uchwał | **2** — cytowane w orzeczeniu SR (SAOS) |
-| **I KZP 22/15** | SN, post. 30.03.2016 | j.w. — powoływane w tej samej linii | **2** — j.w. |
-| **II CSK 170/12** | SN | Sąd państwowy rozpoznający odwołanie bada także **dolegliwość kary**, nie tylko legalność | ✅ **POTWIERDZONE 2026-08-18** — rp.pl, art. "Sąd cywilny skontroluje łowieckie dyscyplinarki" (25.01.2013), cytat wprost: "To sedno wczorajszego wyroku Sądu Najwyższego (sygnatura akt: II CSK 170/12)" — teza zgodna, data zgodna (wyrok "wczorajszy" względem publikacji 25.01.2013), kontekst zgodny z równoległym wyrokiem TK K 21/11 z tego samego okresu. Sygnatura ZAMKNIĘTA jako zweryfikowana. |
+| **I KZP 22/15** | SN, post. 30.03.2016 (odmowa podjęcia uchwały) | Do odwołania od orzeczenia lub postanowienia kończącego postępowanie **dyscyplinarne** sąd okręgowy stosuje **KPK**, a w sprawach członkostwa rozstrzygniętych uchwałą — **KPC** | **2** — SAOS |
+| **II CSK 170/12** | SN, wyrok 24.01.2013 | Sąd państwowy rozpoznający odwołanie bada także **dolegliwość kary**, nie tylko legalność | ✅ **POTWIERDZONE 2026-08-18** — rp.pl, art. "Sąd cywilny skontroluje łowieckie dyscyplinarki" (25.01.2013), cytat wprost: "To sedno wczorajszego wyroku Sądu Najwyższego (sygnatura akt: II CSK 170/12)" — teza zgodna, data zgodna (wyrok "wczorajszy" względem publikacji 25.01.2013), kontekst zgodny z równoległym wyrokiem TK K 21/11 z tego samego okresu. Sygnatura ZAMKNIĘTA jako zweryfikowana. |
 | **III CSK 155/16** | SN | Rozgraniczenie: sankcje wyłącznie wewnątrzorganizacyjne pozostają poza kontrolą sądu (na tle stanu sprzed Rozdz. 6a) | **1** — sn.pl |
 
 ⚠️ Sygnatury sądów powszechnych (III C 1245/18 SO Warszawa, II C 399/15 SO
@@ -422,7 +423,7 @@ ilustracyjny** — nie powoływać jako linii orzeczniczej.
   KPK (aktualny t.j. wyłącznie z `dr-03/MAPA-AKTOW.md`); art. 35i ust. 2 —
   przedawnienie karalności (art. 101 i n. KK).
 - **Punkt styku dr-02 (KPC):** postępowanie odwoławcze przed sądem okręgowym
-  — odpowiednie stosowanie przepisów o apelacji, wyłączenie skargi
+  w sprawach członkostwa (w dyscyplinarnych KPK — I KZP 22/15) — odpowiednie stosowanie przepisów o apelacji, wyłączenie skargi
   kasacyjnej.
 - **Punkt styku dr-01 (Konstytucja):** art. 45 ust. 1 i art. 77 ust. 2 —
   prawo do sądu jako podstawa testu z K 21/11.

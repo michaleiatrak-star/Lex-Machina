@@ -27,7 +27,7 @@ Przy sprawie ustal, czy dotyczy immunitetu, wykonywania mandatu, praw informacyj
 Immunitet materialny i formalny wymagają odrębnej kwalifikacji; nie traktuj ich jako jednego mechanizmu.
 
 ## Fresh gate
-ELI wskazuje późniejsze akty zmieniające. Przed zastosowaniem konkretnego uprawnienia, obowiązku lub procedury wyrażenia zgody sprawdź aktualne brzmienie ustawy i regulamin Sejmu/Senatu.
+ELI nie wykazuje zmian po tym t.j. (stan na 23.12.2026). Przed zastosowaniem konkretnego uprawnienia, obowiązku lub procedury wyrażenia zgody sprawdź aktualne brzmienie ustawy i regulamin Sejmu/Senatu.
 
 ## Quality gate
 - [ ] ustalono Sejm/Senat i status osoby;

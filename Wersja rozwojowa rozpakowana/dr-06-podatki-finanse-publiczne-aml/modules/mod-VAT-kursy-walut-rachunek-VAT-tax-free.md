@@ -63,7 +63,10 @@
   o podatku dochodowym, obowiązującymi go dla danej transakcji.
   ⭐ KORZYŚĆ: jeden kurs dla PIT/CIT i VAT — mniej pracy, mniej błędów.
   ⛔ WARUNEK ZWIĄZANIA: raz wybrana metoda musi być stosowana przez
-  co najmniej **12 KOLEJNYCH MIESIĘCY**, licząc od miesiąca wyboru.
+  co najmniej **12 KOLEJNYCH MIESIĘCY**, licząc od miesiąca wyboru
+  (ust. 2b); po REZYGNACJI — co najmniej 12 miesięcy zasad z ust. 1–2,
+  licząc od następnego miesiąca (ust. 2c).
+⭐ IMPORT TOWARÓW — przeliczenie wg przepisów CELNYCH (art. 31a ust. 3).
   ⭐ To jest decyzja, nie ustawienie w programie — udokumentuj wybór.
 ```
 
@@ -130,26 +133,31 @@
 ⛔⛔ ODMOWA — W DRODZE **DECYZJI** (art. 108b ust. 5), m.in. gdy:
   □ podatnik posiada ZALEGŁOŚCI z tytułu podatków i należności,
     o których mowa w art. 62b ust. 2 pkt 2 lit. a Prawa bankowego
-    (VAT, CIT, PIT, akcyza, należności celne) — w wysokości
+    (VAT, CIT, PIT, akcyza, należności celne, podatek od sprzedaży
+    detalicznej, tonażowy, od wydobycia kopalin i in.) — w wysokości
     odpowiadającej zaległości wraz z odsetkami, wg stanu na dzień
     wydania decyzji,
   □ zachodzi UZASADNIONA OBAWA, że zobowiązanie podatkowe nie zostanie
-    wykonane (m.in. sytuacje wskazujące na ryzyko niewykonania).
-  ⛔ Zweryfikuj pełny katalog ust. 5 w ISAP — był nowelizowany.
+    wykonane (trwałe nieuiszczanie, wyzbywanie się majątku) albo że
+    wystąpi zaległość lub zostanie ustalone dodatkowe zobowiązanie
+    podatkowe (ust. 5 pkt 2 lit. a–b).
+  ⭐ WYJĄTEK (ust. 5a): zaległość odroczona lub rozłożona na raty decyzją
+  z art. 67a § 1 pkt 2 OP NIE uzasadnia odmowy z pkt 1.
 
   ✅ POTWIERDZONE 2026-08-20 (F-19 punkt d) — praktyka odmowy wobec
   WNIOSKU SYNDYKA masy upadłości (chcącego przekazać środki z rachunku
-  VAT upadłego na rachunek masy upadłości) jest ZGODNA z prawem UE:
-  TSUE, wyrok C-709/22 z 21.11.2024 — organy podatkowe MAJĄ
-  pierwszeństwo do środków na rachunku VAT przed roszczeniami masy
-  upadłości, o ile zaległości podatkowe pokrywają wnioskowaną kwotę.
-  ⭐ ISTOTNE dla strategii: argument syndyka o naruszeniu zasady
-  proporcjonalności (uderzenie w pracowników jako wierzycieli
-  uprzywilejowanych w prawie upadłościowym) NIE ZOSTAŁ uwzględniony
-  przez TSUE — nie warto go podnosić jako głównej linii obrony.
+  VAT upadłego na rachunek masy upadłości): TSUE, wyrok C-709/22
+  z 12.09.2024 — art. 273 i 395 dyrektywy VAT i decyzja wykonawcza
+  2019/310 NIE stoją na przeszkodzie przepisom, które ograniczają cele
+  użycia środków z rachunku VAT; zasada proporcjonalności nienaruszona
+  (pkt 55–58). ⛔ TSUE NIE orzekł o pierwszeństwie organów podatkowych
+  przed masą upadłości: pytania o prawo własności (art. 17 Karty)
+  i o państwo prawa uznał za NIEDOPUSZCZALNE (pkt 67, 76) — te
+  argumenty można podnosić na gruncie prawa krajowego.
 
 ⭐⭐ ŚRODKI ZASKARŻENIA — ⚠️ DWA RÓŻNE, ZALEŻNIE OD FORMY:
   □ ZGODA/określenie niższej kwoty = POSTANOWIENIE → **ZAŻALENIE**
+    (ust. 1a; 7 dni od doręczenia — art. 236 § 2 pkt 1 OP)
   □ ODMOWA = DECYZJA → **ODWOŁANIE**
   ⛔⛔ To jest dokładnie ten typ rozróżnienia, który jest przedmiotem
   bramki `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md` — przy redagowaniu pisma
@@ -174,11 +182,7 @@
     sekcja 6d.
   ⭐ Termin 60 dni i przesłanki odmowy z ust. 5 — stosuje się odpowiednio.
 
-⭐ ⚠️ DO MONITOROWANIA: kwestia przekazania środków z rachunku VAT
-  na wniosek SYNDYKA MASY UPADŁOŚCI była przedmiotem postępowania
-  przed TSUE. ⛔ SYGNATURA I SENTENCJA NIEUSTALONE W TEJ SESJI —
-  przy sprawie upadłościowej zweryfikuj przez `orzeczenia-sadowe-v2`
-  przed powołaniem.
+⭐ Wniosek SYNDYKA MASY UPADŁOŚCI — zob. wyżej C-709/22 (12.09.2024).
 ```
 
 ---
@@ -196,9 +200,10 @@
 ⭐⭐ WARUNKI PO STRONIE PODRÓŻNEGO:
   □ zakup u JEDNEGO sprzedawcy na kwotę co najmniej **200 ZŁ**,
     potwierdzoną pojedynczym, odrębnym dokumentem
-  □ wywóz towaru w stanie nienaruszonym poza UE
+  □ wywóz towaru w stanie nienaruszonym poza UE — ⛔ najpóźniej
+    w OSTATNIM DNIU TRZECIEGO MIESIĄCA po miesiącu zakupu (art. 128 ust. 1)
   □ potwierdzenie wywozu przez funkcjonariusza Służby Celno-Skarbowej
-    w systemie TAX FREE (weryfikacja tożsamości wg paszportu)
+    w systemie TAX FREE (tożsamość wg paszportu lub innego dokumentu)
   □ ⭐ gdy podróżny opuszcza UE z terytorium innego państwa
     członkowskiego — przedstawia sprzedawcy POTWIERDZONY WYDRUK
     elektronicznego dokumentu TAX FREE
@@ -206,7 +211,7 @@
 
 ⭐⭐⭐ WARUNKI PO STRONIE SPRZEDAWCY — to jest część istotna doradczo:
   □ ⛔ sprzedawcą NIE MOŻE być podatnik korzystający ze ZWOLNIENIA
-    PODMIOTOWEGO (art. 113) — ⭐ próg: do 31.12.2025 — 200 000 zł,
+    PODMIOTOWEGO (art. 113 ust. 1 i 9, art. 113a ust. 1) — ⭐ próg: do 31.12.2025 — 200 000 zł,
     **od 1.01.2026 — 240 000 zł** (zgodne z nowelizacją Dz.U. 2025
     poz. 896; → `mod-VAT-miejsce-swiadczenia-zwolnienia.md`)
   □ obowiązek stosowania **KASY FISKALNEJ ONLINE**
@@ -216,9 +221,9 @@
   □ ewidencja TAX FREE — ⭐ pole w JPK_V7
     → `mod-VAT-ewidencja-deklaracje.md`
 
-⭐⭐ STAWKA 0% U SPRZEDAWCY (art. 129): sprzedawca może zastosować
+⭐⭐ STAWKA 0% U SPRZEDAWCY (art. 129): sprzedawca stosuje
   stawkę 0% do dostawy, od której dokonano zwrotu podatku podróżnemu,
-  pod warunkiem posiadania:
+  pod warunkiem rejestracji na PUESC (ust. 1 pkt 1) i posiadania:
   □ dokumentów potwierdzających WYWÓZ towarów poza UE — przed upływem
     terminu do złożenia JPK_V7 za dany okres,
   □ dokumentów potwierdzających OTRZYMANIE ZWROTU przez podróżnego
@@ -233,8 +238,9 @@
 
 ⭐ PODMIOT ZWRACAJĄCY: sprzedawca albo podmiot, którego działalność
   polega na dokonywaniu takich zwrotów, związany ze sprzedawcą umową
-  (art. 127 ust. 5 i n. — ⛔ zweryfikuj warunki, jakie musi spełniać
-  taki podmiot). Zwrot w PLN, gotówkowo lub bezgotówkowo; podmiot
+  (art. 127 ust. 5; warunki podmiotu — ust. 8–11a: sp. z o.o. albo S.A.,
+  rejestracja VAT od 12 miesięcy, kaucja 5 mln zł, zaświadczenie Szefa
+  KAS na okres do 2 lat). Zwrot w PLN, gotówkowo lub bezgotówkowo; podmiot
   zwracający może pobrać PROWIZJĘ.
 ⛔ Zweryfikuj w ISAP aktualne brzmienie art. 127 (warunki dla
   sprzedawcy), art. 128 (zasady zwrotu, terminy), art. 130 (delegacje).
@@ -304,15 +310,12 @@ RZĄD 2 — kursy walut: symfonia.pl (02.2026), poradnikprzedsiebiorcy.pl
   (04.2026), gofin.pl (01.2026), fakturaxl.pl, wzajaczkowski.pl (art. 31b)
 RZĄD 2 — TAX FREE: ifirma.pl, infor.pl, poradypodatkowe.pl (2026)
 ⛔ Sygnatury TSUE (syndyk/rachunek VAT) — ✅ ZWERYFIKOWANE 2026-08-20
-  (F-19 punkt d): **TSUE, wyrok z 21.11.2024, sygn. C-709/22** (polska
+  (F-19 punkt d): **TSUE, wyrok z 12.09.2024, sygn. C-709/22** (polska
   sprawa prejudycjalna, pytanie WSA we Wrocławiu I SA/Wr 73/22) —
-  Trybunał orzekł, że polski mechanizm split payment (art. 108b VAT) i
-  praktyka ODMOWY przekazania syndykowi masy upadłości środków z
-  rachunku VAT (gdy podatnik ma zaległości podatkowe przekraczające
-  wnioskowaną kwotę) SĄ ZGODNE z zasadą neutralności i proporcjonalności
-  dyrektywy VAT — organy podatkowe MAJĄ pierwszeństwo przed syndykiem
-  do środków na rachunku VAT. Wyrok POPRZEDZONY opinią Rzecznik
-  Generalnej z 11.04.2024, o tej samej treści. Potwierdzone 5+ źródłami
-  (rp.pl, akademialtca.pl, sendero.pl, EY, gazetaprawna.pl) — BEZPIECZNE
-  do powołania, w tym jako argument PRZECIWKO wnioskowi syndyka.
+  Trybunał orzekł, że dyrektywa VAT i decyzja wykonawcza 2019/310 nie
+  stoją na przeszkodzie ograniczeniu celów użycia środków z rachunku VAT;
+  pytania drugie i trzecie (Karta, państwo prawa) — niedopuszczalne.
+  O pierwszeństwie organów przed syndykiem NIE rozstrzygał. Opinia
+  Rzecznik Generalnej: 11.04.2024. Sentencja i pkt 55–76 odczytane
+  w EUR-Lex 2026-12-23.
 ```
