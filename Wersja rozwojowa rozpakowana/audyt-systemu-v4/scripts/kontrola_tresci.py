@@ -447,7 +447,7 @@ def main() -> int:
             otwarte += 1
             print(f"{kod}\t{rel}:{no}\tDU/{act[0]}/{act[1]}\t{co}\t{k}\t{czysty(line)[:260]}")
         n += otwarte
-        if r["artykuly"] or p.is_relative_to(a.root):
+        if r["artykuly"] or p.resolve().is_relative_to(a.root.resolve()):  # także ścieżka względna
             stary = rej["moduly"].get(rel, {})
             wpis = {"sha": sha(p.read_text(encoding="utf-8")), "data": dt.date.today().isoformat(), "otwarte": otwarte,
                                   "wartosci": r["wartosci"], "porownane": r["porownane"],

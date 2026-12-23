@@ -14,7 +14,7 @@ genetyczne i wsparcie państwa — dotąd CAŁKOWITA LUKA w całym systemie.
 > ⛔ HARDGATE — zweryfikuj aktualny stan wdrożenia Planu dla Chorób
 > Rzadkich i listy refundacyjnej na ISAP/gov.pl przed użyciem — to
 > obszar w CIĄGŁEJ rozbudowie (kolejne edycje planu, kolejne listy
-> refundacyjne co 2 miesiące).
+> refundacyjne co 3 miesiące, art. 37 ust. 6 ustawy refundacyjnej).
 
 ---
 
@@ -158,7 +158,7 @@ POSTĘP (stan na 2024-2025):
 
 Checklist praktyczny (refundacja):
 □ Sprawdź, czy KONKRETNY lek dla danej choroby rzadkiej figuruje na
-  AKTUALNEJ liście refundacyjnej (aktualizowanej co 2 miesiące) —
+  AKTUALNEJ liście refundacyjnej (aktualizowanej co 3 miesiące) —
   gov.pl/web/zdrowie → wykazy refundacyjne
 □ Jeśli lek NIE jest refundowany — rozważ ścieżkę WNIOSKU o objęcie
   refundacją (procedura AOTMiT) lub RATUNKOWY DOSTĘP DO TECHNOLOGII

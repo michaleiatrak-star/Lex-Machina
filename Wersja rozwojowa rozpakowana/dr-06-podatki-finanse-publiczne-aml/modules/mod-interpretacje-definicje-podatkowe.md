@@ -23,13 +23,13 @@ ulgi innowacyjne, estoński CIT — definicje precyzowane przez KIS/MF/NSA.
 |---|---|---|
 | Ordynacja podatkowa (Op) | Dz.U. 2026 poz. 622 t.j. ze zm. | art. 14a–14p (interpretacje), art. 86a–86o (MDR) |
 | KPA | Dz.U. 2025 poz. 1691 t.j. | tryb posiłkowy w interpretacjach (ograniczony) |
-| Baza EUREKA | podatki.gov.pl/eureka | wyszukiwarka interpretacji od 04.10.2021 |
+| Baza EUREKA | eureka.mf.gov.pl | wyszukiwarka interpretacji od 04.10.2021 |
 | Baza interpretacji MF | interpretacje.podatki.gov.pl | dodatkowe szukanie |
 
 ```
 ⛔ HARD GATE: Sygnatury interpretacji KIS (0111-xxx, 0112-xxx, 0113-xxx, 0114-xxx, 0115-xxx)
   ZAKAZ cytowania z pamięci — każda sygnatura wymaga weryfikacji w:
-  → podatki.gov.pl/eureka → wyszukaj sygn. lub tematykę
+  → eureka.mf.gov.pl → wyszukaj sygn. lub tematykę
   → web_search: "[sygn.] interpretacja KIS"
   → interpretacje.podatki.gov.pl
 ```
@@ -413,7 +413,7 @@ AKTUALNE SZUKANIA (generuj web_search gdy sprawdzasz konkretny temat):
 ## ŹRÓDŁA ONLINE
 
 ```
-podatki.gov.pl/eureka          → Baza EUREKA (interpretacje od 10.2021)
+eureka.mf.gov.pl               → Baza EUREKA (interpretacje od 10.2021)
 interpretacje.podatki.gov.pl   → alternatywna wyszukiwarka
 mf.gov.pl → Interpretacje ogólne
 mf.gov.pl → Objaśnienia podatkowe
@@ -441,4 +441,4 @@ PKWiU:
 ---
 *mod-interpretacje-definicje-podatkowe.md · DR-06 · 2026-06-09*
 *Podstawa: Op (Dz.U. 2026 poz. 622 t.j.) + EUREKA (podatki.gov.pl) + Uchwały NSA + Interpretacje ogólne MF*
-*Weryfikuj sygnatury ZAWSZE przed powołaniem: podatki.gov.pl/eureka lub web_search*
+*Weryfikuj sygnatury ZAWSZE przed powołaniem: eureka.mf.gov.pl lub web_search*

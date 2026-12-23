@@ -12099,7 +12099,7 @@
    "wartosci": 0
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-CIT-podatek-dochodowy-prawne.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2023/2151": [
      "17",
@@ -12183,7 +12183,7 @@
    },
    "otwarte": 0,
    "porownane": 22,
-   "sha": "9dd6481f0409",
+   "sha": "a326cd6b043e",
    "wartosci": 63
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md": {
@@ -12498,6 +12498,8 @@
      "119a",
      "119f",
      "119w",
+     "119zb",
+     "119zc",
      "12",
      "13",
      "143",
@@ -12552,9 +12554,9 @@
     ]
    },
    "otwarte": 0,
-   "porownane": 12,
-   "sha": "e48e76d21487",
-   "wartosci": 59
+   "porownane": 16,
+   "sha": "c848ef97ee04",
+   "wartosci": 61
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ulgi-w-splacie-dzial-III-rozdzial-7a.md": {
    "data": "2026-12-22",
@@ -13687,7 +13689,7 @@
    },
    "otwarte": 0,
    "porownane": 14,
-   "sha": "6d03048641d9",
+   "sha": "b3f9b64e56f1",
    "wartosci": 27
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-kasy-rejestrujace-fiskalizacja.md": {
@@ -20811,11 +20813,27 @@
    "wartosci": 55
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-PrFarm-refundacja-nadzor-sankcje.md": {
-   "data": "2026-12-22",
-   "mechaniczna": {},
+   "data": "2026-12-23",
+   "mechaniczna": {
+    "DU/2024/1620": [
+     "37"
+    ],
+    "DU/2024/581": [
+     "37"
+    ],
+    "DU/2025/1461": [
+     "37"
+    ],
+    "DU/2026/253": [
+     "37"
+    ],
+    "DU/2026/612": [
+     "37"
+    ]
+   },
    "otwarte": 0,
-   "porownane": 0,
-   "sha": "2202963b6621",
+   "porownane": 1,
+   "sha": "ab01db4fab76",
    "wartosci": 20
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-PrFarm-szczegolowy.md": {
@@ -21045,11 +21063,11 @@
    "wartosci": 2
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-rzadkie-choroby-genetyczne-plan-leki-sieroce.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {},
    "otwarte": 0,
    "porownane": 0,
-   "sha": "e82327834467",
+   "sha": "32b262b4794e",
    "wartosci": 12
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-rzecznik-praw-pacjenta-RPP.md": {
@@ -22184,11 +22202,11 @@
    "wartosci": 9
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-zawody-prawnicze-pokrewne.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {},
    "otwarte": 0,
    "porownane": 0,
-   "sha": "56759f776dc0",
+   "sha": "271d6f3b4619",
    "wartosci": 0
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-zdrowie-psychiczne.md": {
@@ -22219,15 +22237,15 @@
    "wartosci": 2
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-wyroby-medyczne.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {},
    "otwarte": 0,
    "porownane": 0,
-   "sha": "18d4a00b4588",
-   "wartosci": 2
+   "sha": "ed887524a474",
+   "wartosci": 6
   },
   "dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-AI-Act-framework.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2019/1781": [
      "10",
@@ -22378,7 +22396,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "131e6b7057d1",
+   "sha": "da2fbc2d8c4a",
    "wartosci": 12
   },
   "dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-DMA-digital-markets-act.md": {

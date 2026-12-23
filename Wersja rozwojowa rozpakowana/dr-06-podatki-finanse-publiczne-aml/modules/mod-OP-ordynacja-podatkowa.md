@@ -410,7 +410,7 @@ INTERPRETACJA INDYWIDUALNA (art. 14b–14p Op):
   Zaskarżenie: skarga do WSA — **30 DNI** od doręczenia interpretacji (art. 53 § 1 PPSA, który obejmuje wprost akty z art. 3 § 2 pkt 4a — interpretacje indywidualne; od 26.06.2026 także opinie z art. 3 § 2 pkt 4b — `Dz.U. 2026 poz. 846`) — ✅ [VER] RZĄD 1 2026-09-16m
   ⛔ KOREKTA: poprzednio „14 DNI (art. 53 § 3 PPSA — NIE 30 dni!)" — art. 53 § 3 to 6 miesięcy <!-- T28-OK: cytat opisowy — dokumentacja korekty -->
   dla prokuratora/RPO/RPD; Ordynacja nie przewiduje terminu szczególnego
-  Baza: podatki.gov.pl/eureka (EUREKA — od 04.10.2021) + interpretacje.podatki.gov.pl
+  Baza: eureka.mf.gov.pl (EUREKA — od 04.10.2021) + interpretacje.podatki.gov.pl
 
 INTERPRETACJA OGÓLNA (art. 14a Op):
   Wydaje: Minister Finansów / Szef KAS
@@ -426,8 +426,8 @@ INTERPRETACJA OGÓLNA (art. 14a Op):
 OPINIA ZABEZPIECZAJĄCA (art. 119w Op):
   Wniosek do Szefa KAS
   Chroni przed zastosowaniem GAAR do opisanej transakcji
-  Termin: 6 miesięcy od złożenia wniosku
-  Opłata: 25 000 zł (weryfikuj — może być wyższa przy złożonych transakcjach)
+  Termin: 6 miesięcy od otrzymania wniosku (art. 119zb § 1)
+  Opłata: 20 000 zł, w 7 dni; przy wspólnym wniosku +5000 zł od piątego zainteresowanego (art. 119zc § 1)
 ```
 
 > Pełna mapa systemu interpretacji, definicji i kluczowych uchwał NSA:

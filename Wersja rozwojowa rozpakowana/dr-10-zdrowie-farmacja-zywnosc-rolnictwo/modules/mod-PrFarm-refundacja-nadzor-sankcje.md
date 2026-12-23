@@ -46,7 +46,7 @@ i ustawy refundacyjnej:
 
 ```
 LISTA LEKÓW REFUNDOWANYCH:
-  → ogłaszana obwieszczeniem Ministra Zdrowia co 2 miesiące
+  → ogłaszana obwieszczeniem Ministra Zdrowia co 3 miesiące (art. 37 ust. 6)
   → weryfikuj aktualną listę na stronie MZ: mz.gov.pl → refundacja
   → trzy grupy limitowe: lek podstawowy, lek uzupełniający, lek o wskazaniu do stosowania
 
