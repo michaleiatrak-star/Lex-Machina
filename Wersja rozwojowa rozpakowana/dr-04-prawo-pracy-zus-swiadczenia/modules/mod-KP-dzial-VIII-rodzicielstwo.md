@@ -42,12 +42,15 @@ pracowniczych. Zamyka F-27.
     jednak niż 7 DNI od dnia zgonu; przy ciąży mnogiej — wymiar
     stosowny do liczby dzieci POZOSTAŁYCH przy życiu
   §2 — zgon dziecka PO upływie 8 tygodni życia → urlop macierzyński
-    TYLKO 7 DNI od dnia zgonu
+    TYLKO 7 DNI od dnia zgonu (przy porodzie mnogim — wymiar stosowny do
+    liczby dzieci pozostałych przy życiu, nie krócej niż 7 dni od zgonu)
 
 ⭐ MOŻLIWOŚĆ REZYGNACJI NA RZECZ OJCA ("urlop tacierzyński" — nazwa
   POTOCZNA, KP jej NIE UŻYWA): matka może zrzec się CZĘŚCI urlopu
-  macierzyńskiego (po wykorzystaniu co najmniej 14 tygodni) na rzecz
-  ojca dziecka — wymaga wniosku matki złożonego odpowiednio wcześnie
+  macierzyńskiego po wykorzystaniu co najmniej 14 tygodni PO PORODZIE
+  (art. 180 § 4; tygodni sprzed porodu nie wlicza się) na rzecz ojca —
+  wniosek matki co najmniej 7 dni przed powrotem do pracy (§ 8), wniosek
+  ojca-pracownika co najmniej 14 dni przed rozpoczęciem jego części (§ 9)
 
 ⭐⭐ ART. 180² — UZUPEŁNIAJĄCY URLOP MACIERZYŃSKI (od 19.03.2025, Dz.U.
   2024 poz. 1871): bezpośrednio po macierzyńskim, tydzień za każdy
@@ -79,9 +82,13 @@ macierzyńskim instytucja, WYMAGA precyzji
   WYŁĄCZNE, indywidualne prawo KAŻDEGO z rodziców do 9 z 41/43 tygodni
   — NIE MOŻNA przenieść tej części na drugiego rodzica): jeśli ojciec
   (lub drugi rodzic) NIE WYKORZYSTA swoich 9 tygodni — PRZEPADAJĄ, NIE
-  przechodzą automatycznie na matkę. Pozostałe 32 (lub 34 przy ciąży
-  mnogiej) tygodnie rodzice mogą dzielić między sobą DOWOLNIE, w tym
-  wykorzystywać RÓWNOCZEŚNIE
+  przechodzą automatycznie na matkę. Wyłączne 9 tygodni ma KAŻDE z
+  rodziców, więc dowolnie dzielą między siebie 23 tygodnie (25 przy
+  porodzie mnogim), a jedno z nich weźmie najwyżej 32 (34). Mogą korzystać
+  RÓWNOCZEŚNIE, w granicach łącznego wymiaru (§ 6). Urlop: jednorazowo
+  albo w najwyżej 5 częściach, do końca roku kalendarzowego, w którym
+  dziecko kończy 6 lat (art. 182¹ᶜ); wniosek co najmniej 21 dni wcześniej
+  (art. 182¹ᵈ § 1)
 
 ⭐⭐ WARUNEK KORZYSTANIA: zatrudnienie na umowę o pracę LUB dobrowolne
   opłacanie składki chorobowej do ZUS (dot. zleceniobiorców/
@@ -111,7 +118,8 @@ macierzyńskim instytucja, WYMAGA precyzji
   WYMIARZE NIE WYŻSZYM niż połowa pełnego wymiaru — na wniosek złożony
   co najmniej 21 dni wcześniej; pracodawca musi go uwzględnić, chyba że
   uniemożliwia to organizacja lub rodzaj pracy (przyczyna odmowy w 7
-  dni). Urlop wydłuża się proporcjonalnie, do 82 albo 86 tygodni;
+  dni). Urlop wydłuża się proporcjonalnie, do 82 albo 86 tygodni
+  („Za życiem”: 130 albo 134, art. 182¹ᶠ § 1¹);
   zasiłek zmniejsza się proporcjonalnie (UZas art. 31 ust. 4a)
 ```
 
@@ -123,13 +131,14 @@ macierzyńskim instytucja, WYMAGA precyzji
 ⭐⭐⭐ WYMIAR: 2 TYGODNIE (⭐ ODRĘBNY od "tacierzyńskiego" — to jest
   SAMODZIELNE prawo OJCA, nie część urlopu macierzyńskiego matki)
 
-⭐⭐⭐ TERMIN WYKORZYSTANIA: do ukończenia przez dziecko 12 MIESIĘCY
-  życia (⭐ termin PREKLUZYJNY — po jego upływie prawo WYGASA, nie
+⭐⭐⭐ TERMIN WYKORZYSTANIA: do ukończenia przez dziecko 12. MIESIĄCA
+  życia; przy przysposobieniu — do upływu 12 miesięcy od uprawomocnienia
+  się postanowienia, nie dłużej niż do 14. roku życia (art. 182³ § 1) (⭐ termin PREKLUZYJNY — po jego upływie prawo WYGASA, nie
   podlega przywróceniu na zasadach ogólnych)
 
 ⭐ MOŻE być wykorzystany JEDNORAZOWO lub W DWÓCH CZĘŚCIACH, każda NIE
-  KRÓTSZA niż tydzień (⚠️ szczegóły podziału — punkt startowy do
-  weryfikacji przy konkretnej sprawie)
+  KRÓTSZA niż tydzień (art. 182³ § 1¹); wniosek co najmniej 7 dni przed
+  rozpoczęciem, pracodawca musi go uwzględnić (§ 2)
 
 ⭐ PRZYSŁUGUJE NIEZALEŻNIE od urlopu rodzicielskiego — ojciec może
   wykorzystać NAJPIERW 2 tygodnie ojcowskiego, a POTEM część
@@ -176,8 +185,9 @@ do macierzyńskiego/rodzicielskiego/ojcowskiego
 
 ⭐ ALTERNATYWA: zamiast urlopu wychowawczego — WNIOSEK O OBNIŻENIE
   WYMIARU CZASU PRACY (do nie mniej niż połowy PEŁNEGO wymiaru) w okresie, w którym
-  pracownik MÓGŁBY korzystać z takiego urlopu — może być składany
-  WIELOKROTNIE
+  pracownik MÓGŁBY korzystać z takiego urlopu (art. 186⁷); nie obniża
+  wymiaru urlopu wychowawczego (§ 4). Gdy zatrudnieni są OBOJE rodzice
+  lub opiekunowie, może z tego korzystać tylko JEDNO z nich (art. 189¹)
 
 ⭐⭐⭐ ART. 186⁸ — OCHRONA PRZED ZWOLNIENIEM (⭐ już częściowo
   wzmiankowana w mod-KP-prawo-pracy.md, TU pełna treść): pracodawca
@@ -189,7 +199,10 @@ do macierzyńskiego/rodzicielskiego/ojcowskiego
   likwidacji pracodawcy LUB przyczynach uzasadniających zwolnienie
   DYSCYPLINARNE (bez wypowiedzenia z winy pracownika). Jeśli wniosek
   złożony WCZEŚNIEJ niż 21 dni przed rozpoczęciem urlopu/obniżenia —
-  zakaz zaczyna obowiązywać już 21 dni PRZED rozpoczęciem
+  zakaz zaczyna obowiązywać dopiero 21 dni PRZED rozpoczęciem (§ 3).
+  Wniosek złożony PO wypowiedzeniu (czynności zmierzającej do rozwiązania
+  umowy) NIE chroni: umowa rozwiązuje się w terminie wynikającym z tej
+  czynności (§ 4)
 ```
 
 ---
@@ -202,13 +215,15 @@ do macierzyńskiego/rodzicielskiego/ojcowskiego
   urlop wychowawczy — do 6 lat), WYŁĄCZNIE pracownicy na umowę o pracę
 
 ⭐⭐ ISTOTA: prawo do ZŁOŻENIA WNIOSKU o elastyczną organizację pracy —
-  różne formy pracy (np. praca zdalna, przerywany/skrócony/
-  ruchomy czas pracy, indywidualny rozkład czasu pracy) dostosowane do
-  potrzeb opieki nad dzieckiem
+  praca zdalna, przerywany czas pracy, skrócony tydzień pracy, praca
+  weekendowa, ruchomy albo indywidualny rozkład czasu pracy, obniżenie
+  wymiaru czasu pracy (§ 2 — katalog zamknięty)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: dokładna procedura wniosku, termin
-  odpowiedzi pracodawcy, przesłanki odmowy — punkt startowy, sprawdź
-  przy konkretnej sprawie
+⭐⭐ PROCEDURA: wniosek co najmniej 21 dni wcześniej (§ 1; treść: § 3).
+  Pracodawca NIE jest związany wnioskiem: waży potrzeby obu stron (§ 4) i w
+  7 dni zawiadamia o uwzględnieniu, przyczynie odmowy albo innym terminie
+  (§ 5). Złożenie wniosku nie może uzasadniać wypowiedzenia ani rozwiązania
+  bez wypowiedzenia; inny powód udowadnia pracodawca (§ 7–8)
 ```
 
 ---
@@ -221,7 +236,7 @@ do macierzyńskiego/rodzicielskiego/ojcowskiego
 | Świadczenie pieniężne "Aktywny Rodzic" (dopłata ZUS/gminna, NIEZALEŻNA od urlopu) | `mod-ustawa-aktywny-rodzic.md` — ⚠️ TO NIE JEST to samo co urlopy z Działu VIII; poprzednie odesłanie w mod-KP-dzial-VII było BŁĘDNE |
 | Zasiłek macierzyński jako świadczenie z ubezpieczenia społecznego (ustawa zasiłkowa) | `mod-SUS-ZUS-ubezpieczenia-spoleczne.md`, `mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc.md` |
 | Urlopy WYPOCZYNKOWE (Dział VII) | `mod-KP-dzial-VII-urlopy-pracownicze.md` — NIE duplikować |
-| Ochrona przed zwolnieniem w CZASIE SAMEJ CIĄŻY (art. 177) | poza zakresem tego modułu — sprawdź `mod-KP-prawo-pracy.md` |
+| Ochrona przed zwolnieniem w ciąży i w związku z urlopem macierzyńskim, uzupełniającym, ojcowskim, rodzicielskim (art. 177) | poza zakresem tego modułu — sprawdź `mod-KP-prawo-pracy.md` |
 
 ## ŁĄCZ Z
 
@@ -235,9 +250,5 @@ do macierzyńskiego/rodzicielskiego/ojcowskiego
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
 - Mechanizm łączenia urlopu rodzicielskiego z pracą u pracodawcy
   udzielającego urlopu — szczegółowe wyliczenia wydłużenia (art. 182¹ᶠ).
-- Dokładny podział urlopu ojcowskiego na części.
-- Procedura wniosku o elastyczną organizację pracy (art. 188¹) —
-  terminy, przesłanki odmowy.
-- Poprawić odesłanie w `mod-KP-dzial-VII-urlopy-pracownicze.md` i
-  `mod-KP-prawo-pracy.md`, które błędnie wskazywały na
-  `mod-ustawa-aktywny-rodzic.md` jako pokrycie Działu VIII.
+- (Odesłania w `mod-KP-dzial-VII-urlopy-pracownicze.md` i
+  `mod-KP-prawo-pracy.md` do tego modułu są już poprawione.)
