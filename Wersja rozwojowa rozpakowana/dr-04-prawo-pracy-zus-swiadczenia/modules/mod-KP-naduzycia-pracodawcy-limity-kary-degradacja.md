@@ -76,8 +76,11 @@ przez SN, przenoszona przez doktrynę na kontekst limitu umów terminowych):**
   zlecenia, praca nadliczbowa w jednym stosunku pracy ze spółką dominującą.
 - Postanowienie SN z 20.03.2019, sygn. I PK 60/18 — dot. bezpośrednio
   długoterminowych umów na czas określony.
-- Orzeczenie SO w Łodzi, VII Pa 174/15 — nieważność umowy zawartej w celu
-  obejścia przepisów o czasie pracy (analogiczna konstrukcja).
+- Wyrok SO w Łodzi z 20.10.2015, VII Pa 174/15 (SAOS 188196) — zlecenie z
+  podmiotem trzecim zawarte dla obejścia przepisów o czasie pracy: pracownik
+  może żądać zapłaty od faktycznego pracodawcy. Sąd II instancji zastrzegł, że
+  umowy nie da się jednoznacznie uznać za bezwzględnie nieważną; była
+  pozbawiona realnej treści.
 
 **Odpowiedź Ministerstwa na interpelację poselską:** doktryna i
 orzecznictwo SN podkreślają, że ZBYT DŁUGI okres trwania umowy na czas

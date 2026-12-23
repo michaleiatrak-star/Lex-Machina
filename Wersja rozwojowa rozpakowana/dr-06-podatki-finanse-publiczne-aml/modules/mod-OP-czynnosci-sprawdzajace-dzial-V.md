@@ -168,7 +168,8 @@ KWOTOWY
   PRAWIDŁOWOŚCI i RZETELNOŚCI
 
 ⭐⭐⭐ KLUCZOWA PUŁAPKA PRAKTYCZNA (⭐⭐⭐ potwierdzona wprost orzecznictwem
-  — WSA Warszawa III SA/Wa 1251/18): mimo że art. 274c formalnie
+  — WSA Warszawa 20.11.2018, III SA/Wa 1251/18 [potwierdzone wtórnie:
+  poradnikprzedsiebiorcy.pl, 2026-12-23; CBOSA niedostępna]): mimo że art. 274c formalnie
   MIEŚCI SIĘ w Dziale V ("Czynności sprawdzające"), sama kontrola
   krzyżowa NIE JEST DOPUSZCZALNA, jeżeli u podatnika A prowadzone są
   WYŁĄCZNIE czynności sprawdzające (bez równoległej kontroli podatkowej
@@ -250,4 +251,4 @@ KWOTOWY
 
 **RZĄD 1:** ELI / API Sejmu — Dz.U. 2026 poz. 622, re-ver 2026-08-28 (art. 274: 14 dni; próg 10 000 zł od 1.10.2026 — Dz.U. 2026 poz. 846, wcześniej 5000 zł).  
 **Pomocniczo:** lexlege.pl, przepisy.gofin.pl (historia wersji artykułów).  
-**Orzecznictwo:** orzeczenia.nsa.gov.pl — sygnatury I SA/Po 500/08, II FSK 985/15, I SA/Wr 268/15, III SA/Wa 1251/18 wymagają osobnego fresh gate przed powołaniem.
+**Orzecznictwo:** orzeczenia.nsa.gov.pl — sygnatury I SA/Po 500/08 (25.07.2008), II FSK 985/15 (11.05.2017), I SA/Wr 268/15 (26.05.2015), III SA/Wa 1251/18 (20.11.2018) potwierdzone wtórnie: szymalazaremba.pl, poradnikprzedsiebiorcy.pl, 2026-12-23; CBOSA niedostępna.

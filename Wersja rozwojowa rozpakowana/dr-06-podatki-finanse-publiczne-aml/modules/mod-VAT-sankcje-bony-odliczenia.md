@@ -62,7 +62,9 @@ systemowy mechanizm sankcyjny VAT)
   oceny w świetle KRYTERIÓW) — orzeczenie WPROST rozstrzygnęło o
   niezgodności
   → ⭐ LINIA orzecznicza POLSKICH sądów PRZED formalną nowelizacją
-    (np. WSA w Białymstoku, I SA/Bk 1/23): SANKCJA z art. 112b
+    (np. WSA w Białymstoku, 24.02.2023, I SA/Bk 1/23 — potwierdzone
+    wtórnie: rp.pl, 2026-12-23; CBOSA niedostępna, prawomocność
+    nieustalona): SANKCJA z art. 112b
     możliwa WYŁĄCZNIE, gdy DZIAŁANIE podatnika ŚWIADOMIE zmierza DO
     nadużyć/uszczuplenia — ZWYKŁE zaniedbanie (BEZ cech oszustwa,
     BEZ realnego USZCZUPLENIA budżetu — np. GDY podatnik ZAPŁACIŁ
@@ -114,7 +116,8 @@ systemowy mechanizm sankcyjny VAT)
     odliczenia Z wadliwych faktur ZWIĄZANE Z brakiem NALEŻYTEJ
     staranności (BEZ świadomości udziału W oszustwie) NIE SĄ objęte
     100% sankcją PO tej zmianie
-  □ ⭐ ORZECZNICTWO (WSA w Bydgoszczy, I SA/Bd 165/19): PRZY
+  □ ⭐ ORZECZNICTWO (WSA w Bydgoszczy, 15.05.2019, I SA/Bd 165/19 — potwierdzone
+    wtórnie: szymalazaremba.pl, 2026-12-23; CBOSA niedostępna): PRZY
     przyjęciu do rozliczenia FAKTUR z art. 112c — sankcja WYNOSI
     100%, NIEZALEŻNIE od tego, CZY podatnik SAM koryguje deklarację,
     CZY robi TO organ — BRAK uzasadnienia dla "PREMIOWANIA"

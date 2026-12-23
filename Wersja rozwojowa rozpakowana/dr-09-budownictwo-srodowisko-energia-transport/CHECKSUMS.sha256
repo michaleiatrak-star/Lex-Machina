@@ -2,7 +2,7 @@
 66947d1effd4f213e6b19f89bbc9bcc5aeb6732936622f087ffb15225645fa95  ./MAPA-AKTOW.md
 3cb09f58ce76e2470dd5efdebe725c27337628a02e62807100c66a7226f6ea14  ./MAPA-POKRYCIA.md
 b98cd207fee28b302956c1019e3235e74c558cdb35e87764a20020e630672fdb  ./PORTABILITY-MANIFEST.md
-424ecbf99fee134130490a98951732f8a1c01c9e0a9fb21ed636d63f4bab0e16  ./SKILL.md
+ac3767ced086b880ff220082f021e9c0057033b69e97971beb279c0b0debf6cb  ./SKILL.md
 9ee1966319ea2b350010b74b2639a562fe192ee02e70df78c503dc5b3b8dabf2  ./WZORY-URZEDOWE.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -27,7 +27,7 @@ b07dcaaba2c0328a0e0cb1c5435df94057df188326672f6ae6a0c41e3119e7ad  ./modules/mod-
 3985cd7e85450fe04e545d0ab2ce3bf425f63dee6e4029e6e1e1a1f189a9b0ec  ./modules/mod-lowieckie-przepisy-ogolne-organy-administracji.md
 c60bc341d7a5a7e78d86ea332b4645e61e243270b38bcd80a6f2a75ffab99595  ./modules/mod-lowieckie-przepisy-przejsciowe-koncowe-derogacja.md
 8753cbaeb3ae5f6972dcc1d795364f7dce8d14650d3e569a59221d146043a5ea  ./modules/mod-lowieckie-straz-lowiecka-PSL-uprawnienia.md
-6a330762ffd91cb0875ba5459060f91d6493a34221513088715269460bb85270  ./modules/mod-lowieckie-wykonywanie-polowania-uprawnienia.md
+f051339277fbb086f9ec03bcee8b1a91eaec8223abd0e5005d9ddf8f00684aa4  ./modules/mod-lowieckie-wykonywanie-polowania-uprawnienia.md
 fdb3806c68b16a287c585e28a9859fc190f1785aa24b51e0ca9a1e8f95f9a8ba  ./modules/mod-lowieckie-zasady-gospodarki-lowieckiej-plany.md
 a7407976915ddbade7c5a214ca4e7f68f4ec1185a5b51ff589edcf1bcdcae09a  ./modules/mod-lowiectwo-klusownictwo.md
 ff89272854adac26e750175e99e069ec4631f8cdadddc3d89a2857c91474964f  ./modules/mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej.md
@@ -54,11 +54,11 @@ fca46ab86853c9e0bb84727c3859ed198fd179156d0ab4a02202cbfb988f8bb0  ./modules/mod-
 800f0247ffa26cd3cd9e2c8aa348475208d5fb1f394554bc9d2ab5e9a626b418  ./modules/mod-ustawa-wielkoobszarowe-tereny-zdegradowane.md
 57d2226786518ee7d64ba9c59a54381b3ee5de73ac6781941e81507c45de1068  ./modules/mod-ustawa-wsparcie-energochlonnych-2027.md
 53f47b68e0d10914dd8dde4c4659c33fe0ebe9a902e231257ef7f99002fb6a0c  ./modules/mod-ustawy-homologacja-pojazdy-silniki.md
-93fe64b6fedf22c7729258d0ce0d5993c3fa7122f154b4f27719432f33831d6e  ./modules/ochrona-zabytkow/czesc-01-zabytki-dostepnosc.md
+e9792047d5e4b55f38e6cfa931a35b7865383a4caa67029f7bc3b68540dc5fb9  ./modules/ochrona-zabytkow/czesc-01-zabytki-dostepnosc.md
 8f5d3620f4ff703b80a0a67a558116c41c6b485c82c7bb901b0eee2d1e140231  ./modules/ochrona-zabytkow/czesc-02-kategorie-apteka-zaklady.md
 8fa4acd609b825692ada40097fd8f4e6efcc6fc293185ab548c4a86154f47e20  ./modules/ochrona-zabytkow/czesc-03-zlobki-transformatory-paliwa.md
 f6f02803715731a8074912f66d216cbc09c65b95c0a8633724e5a1f69697b445  ./modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md
 57a5c38ecc3435ce832ea333037f7af263dd79973ac50368f63e923092cbd577  ./modules/ochrona-zabytkow/czesc-05-plac-zabaw-mikrokawalerki.md
-b1d64115a4242741d26014f03dbe2749ad7d498d247f7b873ca4a0da259d67b2  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
-bea71c7aa5693928a765a9125336a811b2af17c33a784d6c92510c0669a3c37e  ./references/CHANGELOG.md
+8368735a4028fa8aa4d5f4e279e1080fec70f9e1497d24024b67265c736f2976  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
+48258400cb859fbd0ddea92d7b3b757db479ac92f039f75db4a54f6d11d36574  ./references/CHANGELOG.md
 abe6aa1f0c7be329d8f30b4e26b575581c1ed0421413f61d72d7af313e414223  ./references/HISTORIA-ZMIAN-PLIKOW.md

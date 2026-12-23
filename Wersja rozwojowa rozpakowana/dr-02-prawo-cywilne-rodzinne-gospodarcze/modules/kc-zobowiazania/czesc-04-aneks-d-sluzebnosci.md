@@ -192,7 +192,8 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
   wciąż daje przedsiębiorcy prawo dostępu do bieżącej naprawy, co NIE
   jest tym samym co legalizacja stanu prawnego samego urządzenia).
   Źródła zbieżne: rp.pl, doradcatransakcyjny.pl, energia.edu.pl (z
-  cytowanym orzeczeniem NSA I OSK 3219/15 — kontrola sądowa NIE bada
+  cytowanym orzeczeniem NSA z 7.09.2016, I OSK 3219/15, do art. 124 UGN;
+  potwierdzone wtórnie: energia.edu.pl, 2026-12-23; CBOSA niedostępna — kontrola sądowa NIE bada
   SPOSOBU prowadzenia negocjacji, tylko sam FAKT ich podjęcia).
 
 □ **PEŁNY KATALOG mediów objętych służebnością przesyłu — ✅

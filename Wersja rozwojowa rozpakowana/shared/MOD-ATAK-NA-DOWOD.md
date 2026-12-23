@@ -10,7 +10,7 @@
 > **Źródła:**
 >   - KPC art. 227, 232, 233, 235², 243-257, 278-291 (Dz.U. 2026 poz. 468 t.j.)
 >   - KPK art. 168a, 170, 174, 393a (Dz.U. 2026 poz. 490 t.j.)
->   - SN III CSK 253/13 — nagrania bez wiedzy (art. 267 KK vs KPC)
+>   - SN II CSK 478/15 (22.04.2016) i I CSK 2855/24 (26.06.2025) — nagrania bez wiedzy rozmówcy w KPC, [VER] SN 2026-12-23
 >   - FRE 401-403, 801-807, 901-903 (US — porównawcze)
 >   - Literatura: FindLaw Documentary Evidence 2024; Garner/Scalia "Making Your Case";
 >     MP5-atak.md (system); inwestum.pl art. 170 KPK 2025; adwokat-sechman.pl 2023
@@ -187,9 +187,9 @@ OBRONA:
   → Złóż oryginał niezwłocznie po żądaniu (art. 129 §1 KPC)
   → Jeśli oryginał niedostępny: poświadcz odpis notarialnie lub złóż
     oświadczenie o przyczynach niemożności złożenia oryginału
-  → Powołaj SA Warszawa V ACa 690/19 — weryfikuj — kopia ma moc dowodową
-    gdy jej treść nie była kwestionowana i nie złożono wniosku o oryginał
-    (zasada: brak żądania oryginału = akceptacja kopii)
+  → Powołaj SA Warszawa V ACa 690/19 (23.06.2020): niepoświadczona kserokopia
+    nie jest dokumentem z art. 244–245 KPC, ale może mieć moc dowodową (art. 232 w zw.
+    z art. 308 KPC), zwłaszcza gdy nie zażądano oryginału
   → Kontrdowód przez triangulację: D-001 [kopia] potwierdzona D-007 [oryginał
     od innej strony] = eliminuje atak AD-4
 ```
@@ -205,7 +205,7 @@ KATALOG ZAKAZÓW DOWODOWYCH ZD-1..ZD-6 (nagrania i dowody uzyskane bezprawnie,
   tajemnica adwokacka/radcowska, lekarska/bankowa, zastępowanie zeznań pismami,
   dane osobowe, korespondencja uzyskana bezprawnie):
   → `view JUR:shared-atak-dowod-podstawy` (sekcja „Katalog zakazów i ograniczeń dowodowych (AD-5)”)
-  Nagrania w KPC: SN III CSK 253/13 — weryfikuj; MD3b §LEG-CONTRA-N już to obejmuje;
+  Nagrania w KPC: SN II CSK 478/15 (brak dyskwalifikacji a priori; ocena art. 47 i 45 Konstytucji); MD3b §LEG-CONTRA-N już to obejmuje;
   tu procedura ataku przeciwnika.
 
 MECHANIZM ATAKU:
@@ -217,7 +217,7 @@ MECHANIZM ATAKU:
 OBRONA:
   → Zidentyfikuj czy zakaz jest bezwzględny czy warunkowy
   → Jeśli warunkowy: wykaż spełnienie wyjątku
-  → Dla nagrań w KPC: powołaj SN III CSK 253/13 — weryfikuj
+  → Dla nagrań w KPC: powołaj SN II CSK 478/15 (22.04.2016) i I CSK 2855/24 (26.06.2025)
   → Dla tajemnicy zawodowej: złóż wniosek o uchylenie tajemnicy przez sąd
   → Rozważ złożenie dowodu alternatywnego klasy A (bez zakazu)
 ```

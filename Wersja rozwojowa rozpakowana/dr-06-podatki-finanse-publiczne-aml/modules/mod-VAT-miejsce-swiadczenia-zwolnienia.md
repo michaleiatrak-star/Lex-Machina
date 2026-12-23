@@ -436,8 +436,9 @@ WARUNKI stawki 0% dla WDT (art. 42 ustawy VAT) — WSZYSTKIE łącznie:
     brak dowodów (ust. 12 pkt 2); do tego czasu dostawy NIE wykazuje się
   □ Dowody otrzymane później → 0% wstecz, w okresie powstania obowiązku,
     z korektą deklaracji i informacji podsumowującej (ust. 12a)
-  □ NSA (uchwała I FPS 1/10): WYSTARCZY posiadanie TYLKO NIEKTÓRYCH z
-    dowodów wymienionych w ustawie — nie wszystkich naraz, jeśli łącznie
+  □ NSA (uchwała 7 sędziów z 11.10.2010, I FPS 1/10): WYSTARCZY posiadanie
+    TYLKO NIEKTÓRYCH dowodów z art. 42 ust. 3, uzupełnionych dokumentami z
+    art. 42 ust. 11 lub innymi dowodami (art. 180 § 1 Op.), jeśli łącznie
     potwierdzają fakt wywozu/dostarczenia
 
 DOMNIEMANIE z art. 45a Rozporządzenia UE 282/2011: w OKREŚLONYCH

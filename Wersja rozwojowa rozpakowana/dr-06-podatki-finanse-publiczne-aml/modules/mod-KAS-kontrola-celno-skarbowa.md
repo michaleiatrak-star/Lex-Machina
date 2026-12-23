@@ -102,9 +102,11 @@ nieobecny, kluczowy element proceduralny)
   → dokumenty zgromadzone po upływie terminu (bez wskazania nowego terminu)
     nie stanowią dowodu, z wyjątkiem tych, o które wystąpiono wcześniej
     (art. 63 ust. 4)
-  → obowiązek DOTRZYMANIA terminu JEST NIEZALEŻNY od tego, CZY
-    opóźnienie WYNIKA z przyczyn LEŻĄCYCH po stronie ORGANU, CZY
-    przyczyn OBIEKTYWNYCH (potwierdzone wyrokiem NSA I FSK 1087/20)
+  → obowiązek ZAWIADOMIENIA o przyczynach i nowym terminie JEST
+    NIEZALEŻNY od tego, CZY opóźnienie WYNIKA z przyczyn LEŻĄCYCH po
+    stronie ORGANU, CZY przyczyn OBIEKTYWNYCH (NSA 5.11.2020,
+    I FSK 1087/20 [potwierdzone wtórnie: ordynacjapodatkowa.pl,
+    2026-12-23; CBOSA niedostępna])
 
 ⭐⭐⭐ ZAKOŃCZENIE i PRZEKSZTAŁCENIE (art. 83 ustawy o KAS):
   1) Kontrola KOŃCZY SIĘ doręczeniem WYNIKU kontroli LUB
@@ -119,9 +121,11 @@ nieobecny, kluczowy element proceduralny)
      dodatkowego zobowiązania w VAT albo art. 108 ustawy o VAT
      (KOREKTA 2026-12-23: brak pkt 2a i 3; t.j. 2026/1492)
   4) TERMIN przekształcenia: art. 83 UKAS (t.j. 2026/1492) NIE
-     zawiera terminu 6 miesięcy. Teza o takim terminie z wyroku NSA
-     I FSK 1264/21 ⚠️ [NIEWERYFIKOWANE] — przed powołaniem sprawdź w
-     CBOSA; nie stosuj jako reguły ustawowej
+     zawiera terminu 6 miesięcy, ale termin wynika z odesłania: art. 94
+     ust. 1 pkt 1 UKAS nakazuje odpowiednio stosować art. 165b Ordynacji
+     podatkowej. NSA 3.03.2022, I FSK 1264/21: przekształcenie najpóźniej
+     6 miesięcy od zakończenia kontroli celno-skarbowej [potwierdzone
+     wtórnie: rachunkowosc.com.pl, 2026-12-23; CBOSA niedostępna]
   5) PRZEKSZTAŁCENIE NASTĘPUJE Z DNIEM doręczenia POSTANOWIENIA o
      przekształceniu — NA TO postanowienie RÓWNIEŻ NIE SŁUŻY
      zażalenie

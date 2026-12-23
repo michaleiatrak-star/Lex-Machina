@@ -131,8 +131,9 @@ russellbedford.pl.
 
 ### ⭐ Kluczowy mechanizm dowodowy — "obrót pustymi fakturami = pranie pieniędzy"
 
-**Utrwalone orzecznictwo (SA Katowice, wyroki: II AKa 148/18 z 22.06.2018;
-II AKa 216/16 z 21.07.2016; II AKa 327/19 z 6.08.2020):** PRZELANIE
+**Orzecznictwo (SA Katowice, wyroki: II AKa 148/18 z 22.06.2018, SAOS 361456,
+cytujący II AKa 216/16 z 21.07.2016; wyroku II AKa 327/19 z 6.08.2020 nie
+znaleziono poza modułem 2026-12-23 — nie powołuj bez sprawdzenia):** PRZELANIE
 środków jako ZAPŁATA za FIKCYJNĄ fakturę, a NASTĘPNIE BEZZWŁOCZNE
 odebranie tej sumy w GOTÓWCE — REALIZUJE WPROST znamiona PRZYJĘCIA i
 PRZEKAZANIA środków pieniężnych pochodzących z przestępstwa (art. 299

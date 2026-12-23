@@ -27,7 +27,8 @@ DEFINICJA USTAWOWA (art. 28 KPA):
   postępowanie albo kto żąda czynności organu ze względu na swój interes
   prawny lub obowiązek."
 
-INTERES PRAWNY (definicja orzecznicza, NSA II GSK 163/06):
+INTERES PRAWNY (definicja orzecznicza, NSA II GSK 163/06; sygnatura i data za SN III SK 26/12,
+  cechy potwierdzone wtórnie: lexspace.com, 2026-12-23; CBOSA niedostępna):
   Musi być: OSOBISTY, WŁASNY, INDYWIDUALNY, KONKRETNY, AKTUALNY i dający
   się OBIEKTYWNIE STWIERDZIĆ.
   Wymaga wskazania KONKRETNEGO PRZEPISU PRAWA MATERIALNEGO, z którego

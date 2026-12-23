@@ -251,7 +251,10 @@ checklistem, BEZ samej materialnej TREŚCI przepisów
   względem PRAWA cywilnego: organ MA obowiązek W sposób
   WYCZERPUJĄCY zebrać CAŁY materiał DOWODOWY — ⭐⭐⭐ CIĘŻAR dowodu
   SPOCZYWA na ORGANIE administracyjnym, NIE na STRONIE —
-  POTWIERDZONE wyrokiem NSA (7.06.2000, sygn. I SA/Kr 638/98):
+  POTWIERDZONE wyrokiem NSA (7.06.2000, sygn. I SA/Kr 638/98: "Ciężar
+  dowodu na mocy art. 77 § 1 KPA obciąża organ administracyjny") oraz
+  wyrokiem WSA w Warszawie (21.06.2007, sygn. I SA/Wa 34/07) [oba
+  potwierdzone wtórnie: i-kancelaria.pl, 2026-12-23; CBOSA niedostępna]:
   "W postępowaniu ADMINISTRACYJNYM NIE znajduje ZASTOSOWANIA
   zasada, iż ciężar DOWODU spoczywa NA osobie, KTÓRA z określonego
   FAKTU wywodzi SKUTKI prawne (art. 6 KC)" — ⭐ FUNDAMENTALNA
@@ -383,7 +386,8 @@ zasygnalizowanych luk W tym module, dotąd CAŁKOWICIE nieobecna
   ISTOTNE znaczenie — MUSI wynikać KTO/kiedy/gdzie/JAKICH
   czynności DOKONAŁ — protokół ODCZYTUJE się WSZYSTKIM obecnym,
   KTÓRZY powinni GO podpisać — ⭐ POTWIERDZONE wyrokiem WSA
-  Gorzów Wlkp. (27.02.2019, sygn. II SA/Go 755/18): ODMOWA lub
+  Gorzów Wlkp. (27.02.2019, sygn. II SA/Go 755/18; potwierdzone wtórnie:
+  adwokat-sobolewski.pl, 2026-12-23; CBOSA niedostępna): ODMOWA lub
   BRAK podpisu JAKIEJKOLWIEK osoby — NALEŻY omówić W protokole
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
@@ -535,7 +539,8 @@ postepowanie-administracyjne.md zawierał TYLKO terminy KONKRETNYCH
     jest DNIEM wolnym ani SOBOTĄ (⭐ SOBOTA traktowana RÓWNORZĘDNIE
     z dniem wolnym — ROZSTRZYGNIĘTE ostatecznie nowelizacją PO
     wcześniejszych rozbieżnościach ORZECZNICZYCH, uchwała NSA
-    7 sędziów z 15.06.2011, I OPS 1/11)
+    7 sędziów z 15.06.2011, I OPS 1/11, ONSAiWSA 2011 nr 5 poz. 95;
+    treść za orzeczeniami SN III PZ 1/12 i III KK 289/11, SAOS 2026-12-23)
   ⭐⭐ §5: termin UWAŻA się za ZACHOWANY, gdy PRZED jego upływem
     pismo ZOSTAŁO: 1) wysłane NA adres do doręczeń ELEKTRONICZNYCH
     organu Z potwierdzonym dowodem OTRZYMANIA, 2) NADANE w POLSKIEJ
@@ -596,7 +601,8 @@ Potwierdzone w 7+ zgodnych źródeł, w tym KRZYŻOWO w Rządzie 2
 zastrzeżeniem TK Dz.U. 2019 poz. 2196 co DO art. 57 §5 pkt 2],
 e-prawnik.pl [×2], dlajurysty.pl) oraz dodatkowo doktryną i
 orzecznictwem (uchwała NSA I OPS 1/11, NSA 21.09.2017, WSA Kielce
-I SA/Ke 670/17, lublinadwokaci.pl).
+I SA/Ke 670/17 [⚠️ nie znaleziono poza modułem 2026-12-23 (CBOSA
+niedostępna) — sprawdź przed powołaniem], lublinadwokaci.pl).
 ```
 
 ---

@@ -373,13 +373,15 @@ Uchwała SN I KZP 7/25 z 19.03.2026:
   → wyklucza objęcie czynu czynem ciągłym art. 12 §2 KK
   → zweryfikowano w pełnym tekście (API SN) 2026-12-23
 
-NSA II GSK 1206/23:
-  Kara pieniężna za błędne dane kategorii pojazdu — weryfikuj orzeczenia.nsa.gov.pl
+NSA II GSK 1206/23 z 5.03.2024:
+  Kara pieniężna za błędne dane kategorii pojazdu (art. 13i ust. 4a UDP) — wielokrotne,
+  powtarzalne naruszenia nie mają znikomej wagi (art. 189f § 1 pkt 1 KPA); skarga oddalona
+  → zweryfikowano w pełnym tekście (dlajurysty.pl) 2026-12-23; CBOSA niedostępna
 
 WSA Białystok II SA/Bk 159/24 z 28.05.2024:
   Opłata dodatkowa parkingowa NIE jest zaskarżalna wezwaniem do WSA
   → Można kwestionować TYLKO w postępowaniu egzekucyjnym (zarzuty do TW)
-  → Weryfikuj: orzeczenia.nsa.gov.pl / orzeczenia.ms.gov.pl
+  → potwierdzone wtórnie: infor.pl, 2026-12-23; CBOSA niedostępna
 
 NSA (linia):
   Obowiązek opłaty parkingowej i opłaty dodatkowej wynika BEZPOŚREDNIO Z PRAWA

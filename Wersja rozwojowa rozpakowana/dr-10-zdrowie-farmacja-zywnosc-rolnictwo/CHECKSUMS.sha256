@@ -2,7 +2,7 @@
 35e6b9f262bcff1135292fc0dcdcac4176baece46735a760d07e0f61d0f9c7ac  ./MAPA-AKTOW.md
 3f9cf7cd239729f3105feb60e002df6239a889656d7d1752de5d6ff60bd14d63  ./MAPA-POKRYCIA.md
 93c70aa27ded8dd55a23051bde455f08453fa3d966b2b0d6bfde845a27df6de1  ./PORTABILITY-MANIFEST.md
-9bcc0b2b6e71f3100f965ea7deea26bead97221c8a9da8c2ad97ba16799fa92b  ./SKILL.md
+707ace0cb4a3a55b5fbf817c72c178bff55ed9398893a9d0418fe5e94b1e88ea  ./SKILL.md
 a382d8462c2c8582cc67f736e5750f5cd6e641f3cd25e5b907e9d1b93e7609d9  ./WZORY-URZEDOWE.md
 ee2f304c7b47b9ae45e7c4a708348f6be9a5d29f60faa1b3f15124ea502375ea  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -18,7 +18,7 @@ afbebd385913382ccf5637e9a04c92bc96266f43e76577ec720e443b0e969a7c  ./modules/mod-
 5e1e1eeadfad9c09b4e602ebc8156c6012e15aa23268a837fc4cb71e253b42e9  ./modules/mod-ustawa-Krajowa-Siec-Kardiologiczna.md
 7ef87485b5b7ea49fa2967e88b1c098c69373d37a72695dc81aa30f17a5f158f  ./modules/mod-ustawa-NFZ-swiadczenia.md
 9d25ebf5c8d4c0f79a2237ff20ccca1b44de0017f54e662ccc6e688eacc0ecbd  ./modules/mod-ustawa-aptekarz-zawod.md
-df2473b1f780cba511e449d7b041bc601648e9e0a2ecbbe28b2f4fa5ccfaef32  ./modules/mod-ustawa-bezpieczenstwo-zywnosci.md
+049bc35dd5d7fab223adcdedfd1947bd8c867221c69a630867dfed6c271ae301  ./modules/mod-ustawa-bezpieczenstwo-zywnosci.md
 d5b1098cf318096d17b373e8d31e8e4ac8b04eb30f0ea88207b48b006ce94284  ./modules/mod-ustawa-diagnostyka-laboratoryjna.md
 7f5664ae24c0825dbd203e7b29e93e1784fd632c994cc98ad8894636644ab733  ./modules/mod-ustawa-dzialalnosc-lecznicza-pacjent.md
 7d7ee3ffdbd4c075eb1d52ca159938727aaa3f726aae210933c9a538d907f9d0  ./modules/mod-ustawa-edukacja-specjalna-dostepnosc.md
@@ -42,5 +42,5 @@ a36fc18f2a065bc46077c5077074feac58a60f817e7042ea0dc88d95563eb613  ./modules/mod-
 271d6f3b461927ac736debd4306cf7fa9071eb37b3df74096a44541e0fcd86de  ./modules/mod-ustawa-zawody-prawnicze-pokrewne.md
 e4e063b99d984ec510dc398cd1fefa0690b23266a1bb6e2a77aa823f07c45847  ./modules/mod-ustawa-zdrowie-psychiczne.md
 ed887524a474b7537b0efd4765ed855482968adeb821c97567ef13663b51c6ea  ./modules/mod-wyroby-medyczne.md
-06e85bb6d95528cc1f783dbcef493de5432bf0b7576ec53e9d7fd31bfa584afa  ./references/CHANGELOG.md
+7922d3e55a72dd80152a080cdb2d91855ca94936015705168b4e7ac8c4aa753d  ./references/CHANGELOG.md
 855248345d0da0b0116e7414a8819b5e9c8ce4113495cb3b8388e40ac593d670  ./references/HISTORIA-ZMIAN-PLIKOW.md

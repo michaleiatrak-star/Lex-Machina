@@ -70,9 +70,11 @@ DEFINICJA USTROJU ROLNEGO (art. 2 u.k.u.r.):
   "gospodarstwo rolne" inaczej! Zawsze wskaż która ustawa ma zastosowanie.
   Podatek rolny ≠ KC ≠ u.k.u.r.
 
-  DOCHÓD Z GOSPODARSTWA ROLNEGO dla pomocy społecznej (NSA I OSK 1103/11):
-  "Każdy właściciel nieruchomości rolnej uzyskuje dochód miesięczny w wysokości
-  [kwota za 1 ha przel.] niezależnie od tego, czy rzeczywiście ją uprawia."
+  DOCHÓD Z GOSPODARSTWA ROLNEGO dla pomocy społecznej :
+  przyjmuje się, że każdy właściciel nieruchomości rolnej uzyskuje dochód miesięczny
+  w wysokości [kwota za 1 ha przel.] niezależnie od sposobu korzystania z niej
+  (NSA 4.01.2011, I OSK 1327/10); bez znaczenia, czy i dlaczego gospodarstwo nie jest
+  uprawiane ani czy przynosi dochód (NSA 17.11.2011, I OSK 1103/11)
   → Kwota: corocznie rozporządzenie RM — weryfikuj aktualne przez web_search
 ```
 
@@ -105,7 +107,8 @@ ZAMKNIĘTY KATALOG (art. 21 ust. 25 PIT) — wydatki uprawniające:
   Uściśliła m.in. kiedy spłata kredytu jest kosztem kwalifikowanym
 
   NSA II FSK 1324/20 (12.05.2023):
-  Ulga mieszkaniowa = prawo majątkowe → podlega dziedziczeniu
+  Ulga mieszkaniowa = prawo majątkowe → podlega dziedziczeniu;
+  spadkobierca wydatkuje środki w terminie na WŁASNE cele mieszkaniowe
 
 REGUŁA: Zawsze sprawdź aktualną linię KIS przez:
   web_search "własne cele mieszkaniowe interpretacja KIS 2025 2026 wynajem"
@@ -163,10 +166,12 @@ STRONA W POSTĘPOWANIU WZ (sporna wykładnia NSA):
 
   Właściciel działki w OBSZARZE ANALIZOWANYM:
   → NSA II OSK 1163/07: zakres obszaru analizowanego = wyznacznik kręgu stron
+    ⚠️ tezy o kręgu stron nie znaleziono poza modułem 2026-12-23 (CBOSA
+    niedostępna; źródła wiążą wyrok z dostępem do drogi) — sprawdź przed powołaniem
   → Organ musi powiadomić właścicieli w obszarze analizowanym
 
-  NSA II OSK 2857/21 (2023): zmiana orzecznictwa w kierunku SZEROKIEGO kręgu stron;
-  organ ma obowiązek czynnie ustalać strony i informować
+  (II OSK 2857/21 usunięto 2026-12-23: wyrok dotyczy legalizacji samowoli
+  budowlanej, art. 49f PrBud, nie kręgu stron w sprawie WZ)
 
 SKUTEK PROCESOWY BŁĘDU:
   Pominięcie strony = podstawa WZNOWIENIA postępowania (KPA art. 145 §1 pkt 4 —

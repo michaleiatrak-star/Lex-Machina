@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.73"
+version: "5.74"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -874,7 +874,7 @@ view shared/STRATEGIA-PROCESOWA.md                (⛔ OBOWIĄZKOWE — zawsze p
 > ⛔ Każdy ⚠️On (orzeczenie powołane w piśmie — CYTAT LUB GOŁE POWOŁANIE NA
 >   POPARCIE TEZY) musi mieć **status GRAD z shared/WERYFIKACJA-SLAD.md
 >   (GRAD-1..4), nie samą sygnaturę + URL.** Naprawa po NSA I FZ 104/26
->   (zażalenie z fabrykowanymi datami/sygnaturami niedotyczącymi w ogóle
+>   (zażalenie z błędnymi datami i zmyślonymi tezami postanowień niedotyczących w ogóle
 >   powoływanej instytucji procesowej) — sam URL potwierdza tylko ISTNIENIE,
 >   nie potwierdza, że orzeczenie faktycznie popiera tezę pisma.
 >   → view shared/WERYFIKACJA-SLAD.md → wykonaj GRAD-1..4

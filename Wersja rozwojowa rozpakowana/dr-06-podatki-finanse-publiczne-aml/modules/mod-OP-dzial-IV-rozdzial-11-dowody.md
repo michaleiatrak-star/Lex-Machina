@@ -125,7 +125,9 @@ przepis tego modułu
   PROWADZONE RZETELNIE i W SPOSÓB NIEWADLIWY STANOWIĄ DOWÓD tego, co
   WYNIKA z zawartych w nich zapisów (⭐⭐⭐ SZCZEGÓLNY WALOR — mimo że
   art. 181 formalnie nadaje RÓWNĄ moc dowodową wszystkim wymienionym
-  środkom, doktryna i orzecznictwo — np. NSA I FSK 863/09 — potwierdzają,
+  środkom, doktryna i orzecznictwo — np. NSA I FSK 863/09
+  [potwierdzone wtórnie: kancelaria-skarbiec.pl, 2026-12-23; CBOSA
+  niedostępna; rozbieżna data: 21 albo 28.05.2010] — potwierdzają,
   że §3 niżej daje księgom praktycznie WYŻSZĄ rangę: to podstawowy
   dowód, bo księgi PROWADZI SIĘ WŁAŚNIE "dla celów podatkowych")
 

@@ -117,8 +117,9 @@ JEDYNA PRZESŁANKA MATERIALNA: TRWAŁE i DOBROWOLNE opuszczenie lokalu
   orzecznictwie/praktyce urzędów. RÓWNOWAŻNE z dobrowolnym
   opuszczeniem: sytuacje, gdy osoba NIE MOŻE zgodnie z prawem dalej
   zamieszkiwać (nakaz eksmisji, kara pozbawienia wolności, zakaz
-  zbliżania się) — POTWIERDZONE orzecznictwem: WSA Bydgoszcz II
-  SA/Bd 244/23 i NSA II OSK 387/22 — przymusowe opuszczenie PRZEZ
+  zbliżania się) — POTWIERDZONE orzecznictwem: WSA Bydgoszcz
+  29.05.2023 II SA/Bd 244/23 i NSA 16.05.2023 II OSK 387/22
+  (potwierdzone wtórnie: gierusradca.pl, 2026-12-23; CBOSA niedostępna) — przymusowe opuszczenie PRZEZ
   ORGANY PAŃSTWA TEŻ liczy się jako "opuszczenie" dla celów
   wymeldowania
 

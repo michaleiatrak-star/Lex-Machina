@@ -51,7 +51,8 @@ SKUTEK: działanie naruszające art. 5 KC → nie korzysta z ochrony prawnej
 ZASADA "CZYSTYCH RĄK" (SN — utrwalona):
   Na nadużycie prawa może się powoływać WYŁĄCZNIE ten, kto sam swego prawa
   nie nadużywa. → Naruszyciel porządku prawnego nie może powoływać się na art. 5 KC.
-  (SN: wielokrotnie, m.in. I CSK 182/08, II CKN 1207/00)
+  (SN: wyrok z 19.11.2015, V CSK 147/15; wyrok z 23.11.2012, IV CSK 598/12; na gruncie
+  art. 8 KP wyrok z 20.01.2011, I PK 135/10 — [VER] SAOS 243848, 99737, 93926, 2026-12-23)
 
 ZASTOSOWANIA W PRAKTYCE (SN — katalog):
   ✅ Zachowek (obniżenie lub odmowa) — gdy uprawniony rażąco się zachował wobec spadkodawcy

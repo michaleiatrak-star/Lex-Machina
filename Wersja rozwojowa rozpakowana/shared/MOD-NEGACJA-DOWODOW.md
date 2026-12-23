@@ -35,18 +35,17 @@ PROCEDURA PRZED POWOŁANIEM SYGNATURY W PIŚMIE:
 
 SYGNATURY CYTOWANE W TYM MODULE (status punktów startowych):
   IV CSK 669/15  → dot. art. 230 KPC, milczące przyznanie — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
-  I BP 6/14      → dot. art. 6 KC i art. 229-230 KPC — weryfikuj sn.pl
+  I BP 6/14 (17.02.2015) → art. 6 KC, przyznanie wyraźne (art. 229) i milczące (art. 230 KPC) — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
   II CSK 621/13  → dot. art. 230 KPC, bierność pozwanego — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
   II PK 173/10   → dot. art. 233 §2 KPC i ciężaru dowodu — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
-  II CKN 410/00  → dot. art. 231 KPC, domniemanie faktyczne — weryfikuj sn.pl
+  II CKN 410/00 (12.04.2001) → dot. art. 231 KPC, domniemanie faktyczne — tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: m.in. I ACa 960/12 (SAOS), 2026-12-23
   IV CSK 486/11  → dot. art. 231 KPC, domniemanie faktyczne — zweryfikowano w pełnym tekście (API SN) 2026-12-23
-  SA Kat I ACa 677/14 → ogólnikowe zaprzeczenie — weryfikuj orzeczenia.ms.gov.pl
-  SA Szcz VIII Ga 147/15 → art. 233 §2 KPC, odmowa — weryfikuj orzeczenia.ms.gov.pl
-  SA W-wa V ACa 690/19   → kopia dokumentu, art. 129 §1 — weryfikuj orzeczenia.ms.gov.pl
+  SA Kat I ACa 677/14 (27.11.2014) → fakty istotne wymagają dowodu, chyba że przyznane (art. 229) albo niezaprzeczone (art. 230 KPC); NIE dotyczy zaprzeczeń ogólnikowych — [VER] SAOS 125743, 2026-12-23
+  SO Szczecin VIII Ga 147/15 (23.06.2015) → art. 233 §2 KPC, odmowa przedstawienia dokumentacji mimo zobowiązania sądu — [VER] SAOS 170382, 2026-12-23
+  SA W-wa V ACa 690/19 (23.06.2020) → kopia dokumentu, art. 129 §1 i art. 248 KPC — [VER] SAOS 425894, 2026-12-23
 
 Nowe sygnatury (sesja 2026-06-24c, źródło online):
-  SN I CR 140/69  → def. opinii biegłego — weryfikuj sn.pl (historyczne)
-  SA Gd. V ACa nieznana → opinia biegłego, wnioski o oddalenie — weryfikuj
+  SN I CR 140/69 (11.07.1969, OSNCP 1970/5/85) → def. opinii biegłego — tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: SN V CSK 63/19, 2026-12-23
   SN I UK 235/11  → sąd nie może rozstrzygnąć kwestii medycznej wbrew opinii biegłego
                     bez opinii innego biegłego — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
   SN IV CSK 275/14 → biegły, art. 278 i 233 § 1 KPC: sąd nie zastąpi poglądów biegłego własnymi bez kolejnej
@@ -200,12 +199,16 @@ KLASA G (ekspertyza biegłego):
 ### N2.2 — Zasada "ogólnikowe zaprzeczenie jest bezskuteczne"
 
 ```
-REGUŁA (linia orzecznicza, weryfikuj sygnatury ISAP):
+REGUŁA (linia sądów powszechnych):
   "Jako zaprzeczenie twierdzeniom strony przeciwnej o faktach nie może
    być traktowane ogólnikowe zaprzeczenie wszelkim okolicznościom
    podanym przez stronę przeciwną — skuteczne zaprzeczenie wymaga
    wyraźnego wskazania, z którymi faktami strona się nie zgadza."
-  → SA Katowice I ACa 677/14; SAOS IX GC 292/20
+  → SO Poznań, 20.03.2014, X Ga 71/14 [VER] SAOS 43842, 2026-12-23 (pierwsza część zdania dosłownie);
+    podobnie SO Szczecin, 30.05.2014, VIII Ga 128/14 (SAOS 50226)
+  ⚠️ Granica: strona, która nie ma wiedzy o danej okoliczności, może poprzestać na zaprzeczeniu
+    (pogląd sądu okręgowego przytoczony w SN II CSK 22/07; nie cytuj go jako stanowiska SN).
+    SA Katowice I ACa 677/14 tej tezy NIE zawiera
 
 KONSEKWENCJA DLA PISMA:
   Gdy przeciwnik zastosował ogólnikowe zaprzeczenie ("zaprzeczamy
@@ -297,9 +300,10 @@ Podstawa prawna: art. 210 §2 KPC + art. 127 §1 KPC (obowiązek
 Riposta:
   "Pozwana zastosowała formułę ogólnego zaprzeczenia. Nie wskazała
    jednak, którym konkretnym twierdzeniom i faktom zaprzecza
-   (art. 210 §2 i art. 127 §1 KPC). Sąd Apelacyjny w [SA Katowice
-   I ACa 677/14 — weryfikuj] wskazał, że takie ogólne zaprzeczenie
-   jest procesowo nieskuteczne. Wobec braku konkretyzacji zaprzeczenia,
+   (art. 210 §2 i art. 127 §1 KPC). Sąd Okręgowy w Poznaniu
+   w wyroku z 20.03.2014 r., X Ga 71/14, wskazał, że ogólnikowe zaprzeczenie
+   wszelkim okolicznościom nie może być traktowane jako zaprzeczenie
+   twierdzeniom o faktach. Wobec braku konkretyzacji zaprzeczenia,
    twierdzenia powoda co do [lista kluczowych faktów] pozostają
    niezaprzeczone."
 ```
@@ -316,9 +320,10 @@ Podstawa prawna: art. 129 §1 KPC (strona może żądać oryginału);
                  art. 233 §1 KPC (sąd ocenia moc dowodową kopii)
 Riposta minimalna:
   1. Złóż oryginał (jeśli jeszcze nie) — art. 129 §1 KPC.
-  2. Jeśli kopia: "SA w Warszawie V ACa 690/19 — weryfikuj —
-     wskazał, że kopia dokumentu stanowi dowód, jeśli jej treść
-     nie była kwestionowana. Pozwana nie żądała oryginału w terminie."
+  2. Jeśli kopia: "SA w Warszawie w wyroku z 23.06.2020 r., V ACa 690/19,
+     przyjął, że niepoświadczona kserokopia nie jest dokumentem z art. 244–245 KPC,
+     lecz może mieć moc dowodową (art. 232 w zw. z art. 308 KPC). Pozwana nie
+     żądała złożenia oryginału (art. 129 §1 KPC)."
   3. MOD-PROWENIENCJA [AUT]: powołaj metadane / fingerprint lingwistyczny.
   4. Jeśli kwestionowanie persystuje: wniosek o biegłego IT / grafologa
      (art. 278 KPC) — RYZYKO: może działać w obie strony.
@@ -350,7 +355,7 @@ Jak to wykorzystać (AKTYWNIE):
            na niekorzyść odmawiającej strony. Odmowa uzasadnia
            wniosek, że dokument potwierdzałby twierdzenia powoda
            o [fakt X] — albowiem inaczej pozwana nie miałaby motywu
-           do ukrywania go." [Powołaj: SA Szczecin VIII Ga 147/15 — weryfikuj]
+           do ukrywania go." [Powołaj: SO Szczecin, 23.06.2015, VIII Ga 147/15]
   KROK 3: Wnioskuj o zastosowanie art. 233 §2 KPC explicite.
 Jak odpowiedzieć gdy stosują wobec nas:
   Złóż dokument ALBO wyjaśnij powód niemożności (tajemnica zawodowa,
@@ -368,9 +373,9 @@ Sygnał: "dokument nie spełnia wymogów art. X", "kopia niepoświadczona",
 Siła: 4/10 przy kopii kl. B; 7/10 gdy chodzi o pismo urzędowe.
 Podstawa prawna: art. 245 KPC (dokument prywatny), art. 244 KPC (urzędowy)
 Riposta:
-  1. Dla kopii: "SA w Warszawie V ACa 690/19 — weryfikuj — potwierdził,
-     że kopia dokumentu ma moc dowodową jeśli jej treść nie była
-     kwestionowana i nie złożono wniosku o przedłożenie oryginału."
+  1. Dla kopii: "SA w Warszawie w wyroku z 23.06.2020 r., V ACa 690/19,
+     potwierdził, że niepoświadczona kserokopia nie jest całkowicie pozbawiona
+     mocy dowodowej (art. 232 w zw. z art. 308 KPC)."
   2. Dla braku podpisu: "Dokument bez podpisu pozostaje dokumentem, jeżeli
      zawiera tekst umożliwiający ustalenie wystawcy (art. 243¹ KPC)." —
      NIE powołuj art. 245 KPC: dotyczy oświadczenia osoby, która

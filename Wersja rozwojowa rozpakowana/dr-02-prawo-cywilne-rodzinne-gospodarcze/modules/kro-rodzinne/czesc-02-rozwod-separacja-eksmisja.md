@@ -100,9 +100,10 @@ brak TRZECIEJ, ODRĘBNEJ przesłanki sprzeczności Z ZWS)
 
 ⚠️ POJĘCIE "dobra DZIECKA" NIE MA legalnej DEFINICJI — NA jego treść
   SKŁADAJĄ się liczne UREGULOWANIA z Konwencji, KONSTYTUCJI i KRO —
-  ISTOTNĄ rolę W określeniu ODGRYWA doktryna I orzecznictwo SĄDÓW —
-  PRZYWOŁANE orzecznictwo: wyrok SA W Poznaniu z 12.02.2020, sygn.
-  I ACa 230/19
+  ISTOTNĄ rolę W określeniu ODGRYWA doktryna I orzecznictwo SĄDÓW.
+  Przesłanka dotyczy tylko MAŁOLETNICH dzieci: gdy dzieci są pełnoletnie,
+  nie zachodzi (SA w Poznaniu z 12.02.2020, I ACa 230/19, tekst w API
+  Portalu Orzeczeń)
 
 Potwierdzone w 8+ zgodnych źródeł, w tym CYTOWANA uchwała pełnego składu
 Izby Cywilnej SN III CZP 70/66, wyrok SA w Poznaniu I ACa 230/19,

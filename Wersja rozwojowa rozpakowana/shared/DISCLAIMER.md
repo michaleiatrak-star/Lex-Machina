@@ -93,7 +93,7 @@ pod kątem aktualnego stanu prawnego i okoliczności konkretnej sprawy.
 
 > Dodano po: postanowienie NSA z 23.06.2026, sygn. I FZ 104/26 — NSA ocenił
 > "nader krytycznie" bezrefleksyjne korzystanie z AI przez profesjonalnego
-> pełnomocnika (pismo zawierało zmyślone sygnatury/daty orzeczeń, których
+> pełnomocnika (pismo zawierało błędne daty i zmyślone tezy orzeczeń, których
 > pełnomocnik najwyraźniej nie zweryfikował ani nie przeczytał przed
 > podpisaniem). Ten wariant czyni ten obowiązek WIDOCZNYM w każdej odpowiedzi
 > kończącej się projektem pisma procesowego, nie tylko domyślnym.

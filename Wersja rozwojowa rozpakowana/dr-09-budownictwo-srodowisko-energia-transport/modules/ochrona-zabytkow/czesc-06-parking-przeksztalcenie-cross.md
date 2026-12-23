@@ -137,9 +137,10 @@ DWA ODRĘBNE MECHANIZMY PRAWNE, ZALEŻNIE OD ETAPU INWESTYCJI:
   (sklep spożywczy, dyskoteka, punkt gastronomiczny) WPROST zmienia
   "warunki bezpieczeństwa... zdrowotne, higieniczno-sanitarne" w
   rozumieniu art. 71 — NSA (II OSK 606/16, 7.12.2017, sprawa
-  dyskoteki w lokalu restauracyjnym) uznał, że TAKIE użytkowanie MOŻE
-  NARUSZAĆ prawnie chronione interesy WŁAŚCICIELI SĄSIEDNICH
-  nieruchomości — DAJE sąsiadom PODSTAWĘ do
+  dyskoteki w lokalu restauracyjnym) uznał, że organizowanie dyskotek
+  jest ZMIANĄ SPOSOBU UŻYTKOWANIA wymagającą zgłoszenia (hałas,
+  drgania, warunki higieniczno-sanitarne; potwierdzone wtórnie: rp.pl, 2026-12-23; CBOSA niedostępna).
+  Wniosek modułu, nie teza NSA: DAJE to sąsiadom PODSTAWĘ do
   zasygnalizowania sprawy ORGANOWI, bo SPRZECIW od zgłoszenia wnosi
   WYŁĄCZNIE organ administracji architektoniczno-budowlanej (art. 71
   ust. 4–5), a przy braku zgłoszenia — do wniosku o WSTRZYMANIE

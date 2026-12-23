@@ -198,7 +198,8 @@ Skutki prawne:
   → Przecięcie z drogą publiczną NIE jest skrzyżowaniem w rozumieniu PRD!
     → Wjazd z drogi wewnętrznej na publiczną = włączanie się do ruchu (pierwszeństwo!)
   → Dostęp do drogi publicznej przez drogę wewnętrzną: wystarczający dla celów
-    budowlanych wg NSA (II OSK 1163/07 z 08.10.2008) — weryfikuj orzeczenia.nsa.gov.pl
+    budowlanych wg NSA (II OSK 1163/07 z 08.10.2008; tak samo powołany w orzeczeniu I Ns 106/21,
+    SAOS, 2026-12-23) — orzecznictwo niejednolite, CBOSA niedostępna
 Reguła ORKA-REG-07: przepisy BRD stosuje się na drogach wewnętrznych inaczej niż
 na publicznych — brak automatycznego mandatowania.
 ```

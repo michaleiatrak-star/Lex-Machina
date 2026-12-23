@@ -2,7 +2,7 @@
 
 ```
 □ NAGRANIA bez wiedzy nagrywanej + miejsce prywatne
-  → ryzyko art. 267 §3 KK; sąd cywilny może dopuścić (SN III CSK 253/13)
+  → ryzyko art. 267 §3 KK; sąd cywilny może dopuścić (SN II CSK 478/15, 22.04.2016)
   → sąd karny: art. 168a KPK — zakaz dowodowy
   → aktualizuj M2: nielegalne=-4.0 / wątpliwe=-1.5
 

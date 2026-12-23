@@ -85,7 +85,7 @@ mylić z energią!)
 ```
 ⭐⭐ KLUCZOWA, WAŻNA RÓŻNICA WZGLĘDEM PRĄDU: WODA NIE JEST TRAKTOWANA
 JAK ENERGIA w rozumieniu art. 278 § 5 KK — tak
-SN (postanowienie I KZP 15/06, 9.06.2006; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem): "zabór wody z urządzeń
+SN (postanowienie I KZP 15/06; tekstu brak w bazie SN i SAOS, potwierdzone wtórnie: Z. Kukuła, Prokuratura i Prawo, gov.pl, 2026-12-23; ⚠️ data rozbieżna: 9.06.2006 w publikacjach OSNwSK 2006/1/1217, 6.06.2006 u Kukuły — ustal przed powołaniem): "zabór wody z urządzeń
 wodociągowych NIE MOŻE być traktowany jako zabór energii (wodnej)"
 w rozumieniu przepisu o kradzieży energii
 

@@ -29,7 +29,7 @@ Art. 62 u.p.n.:  Posiadanie środków — do 3 lat (ust. 1); ⚠️ UZUPEŁNIONE
                  zapisano) — potwierdzone dosłownym cytatem w 5+
                  źródłach (lexlege.pl, infor.pl). "Znaczna ilość" NIE
                  ma ustawowej definicji gramowej — orzecznictwo SN
-                 (III KK 257/06): ilość wystarczająca do jednorazowego
+                 (post. z 1.02.2007, III KK 257/06; tekstu brak w bazie SN, potwierdza III KK 25/13): ilość wystarczająca do jednorazowego
                  odurzenia kilkudziesięciu osób; praktyczny, POMOCNICZY
                  próg orzeczniczy ok. 40-50g (marihuana/amfetamina),
                  BEZ mocy wiążącej — zawsze ocena indywidualna

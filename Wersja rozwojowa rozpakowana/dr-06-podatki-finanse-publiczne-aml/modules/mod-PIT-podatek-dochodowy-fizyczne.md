@@ -45,24 +45,23 @@ DECYDUJE, CZY polski PIT W OGÓLE ma zastosowanie)
   "LUB" TWORZY dwie AUTONOMICZNE, RÓWNOWAŻNE i ROZŁĄCZNE
   przesłanki — TO NIE JEST konstrukcja KUMULATYWNA
 
-⭐⭐⭐ HIERARCHIA KRYTERIÓW — PIERWSZEŃSTWO JAKOŚCIOWEGO nad
-  ILOŚCIOWYM: mimo POZORNEJ równorzędności PRZESŁANEK w tekście
-  przepisu, ORZECZNICTWO i OBJAŚNIENIA podatkowe WYPRACOWAŁY
-  HIERARCHIĘ — NSA W WYROKU II FSK 2653/16: "Przy OCENIE, gdzie
-  ZNAJDUJE się OŚRODEK interesów życiowych PODATNIKA, NALEŻY wziąć
-  POD uwagę WSZYSTKIE powiązania OSOBISTE i GOSPODARCZE, A NIE
-  tylko DŁUGOŚĆ pobytu" — KRYTERIUM 183 DNI ma CHARAKTER
-  POMOCNICZY — STOSUJE SIĘ je, GDY NIE MOŻNA jednoznacznie OKREŚLIĆ
-  ośrodka INTERESÓW życiowych INNYMI środkami
+⭐⭐⭐ BRAK HIERARCHII KRYTERIÓW (SPROSTOWANIE 2026-12-23): przepis łączy
+  przesłanki spójnikiem "lub". Według objaśnień MF z 29.04.2021 (gov.pl)
+  wystarcza jedno kryterium, a każde bada się „samodzielnie i niezależnie":
+  pobyt w Polsce ponad 183 dni daje rezydencję bez badania ośrodka
+  interesów. ⚠️ Pogląd o pierwszeństwie ośrodka nad liczbą dni (pit.pl)
+  jest z tym sprzeczny — nie powołuj go jako tezy NSA.
+  NSA 28.09.2018, II FSK 2653/16 dotyczy czego innego: majątek, rachunki i
+  ubezpieczenie pozostawione w Polsce nie przesądzają same o ośrodku
+  interesów [potwierdzone wtórnie: pit.pl, EUREKA, 2026-12-23; CBOSA
+  niedostępna]. Gdy dwa państwa uznają osobę za rezydenta, konflikt
+  rozstrzyga umowa o unikaniu podwójnego opodatkowania (art. 4a ustawy PIT)
 
-⭐ PRAKTYCZNA KONSEKWENCJA (ILUSTRACJA Z PRAKTYKI): OSOBA pracująca
-  ZAROBKOWO za GRANICĄ i SPĘDZAJĄCA tam WIĘCEJ niż 183 DNI w roku
-  NIE zawsze AUTOMATYCZNIE PRZESTAJE być polskim REZYDENTEM — JEŚLI
-  na TERENIE Polski POZOSTAWIŁA rodzinę, KTÓRĄ regularnie
-  ODWIEDZA i KTÓREJ przekazuje ŚRODKI na życie/SPŁATĘ kredytu
-  hipotecznego — WCIĄŻ zachowuje STATUS polskiego REZYDENTA
-  podatkowego (bo OŚRODEK interesów ŻYCIOWYCH ma PIERWSZEŃSTWO nad
-  samą LICZBĄ dni)
+⭐ PRAKTYCZNA KONSEKWENCJA: OSOBA, która spędza za granicą ponad 183 DNI w
+  roku, NIE przestaje przez to automatycznie być polskim REZYDENTEM — jeśli
+  w Polsce ma ośrodek interesów życiowych (np. rodzinę, którą odwiedza i
+  utrzymuje, spłacany kredyt hipoteczny), spełnia przesłankę z pkt 1, a ta
+  wystarcza samodzielnie
 
 ⭐⭐ SKUTEK (art. 3 ust. 1) — NIEOGRANICZONY vs OGRANICZONY obowiązek
   podatkowy:

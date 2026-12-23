@@ -53,7 +53,7 @@ w zależności od ETAPU postępowania:
   do winy jako WARUNKU literalnego przepisu:
   □ Formalne NIEPRZYZNANIE się oskarżonego do winy NIE JEST określone w
     art. 387 KPK jako PRZESŁANKA NEGATYWNA (potwierdzone: postanowienie
-    SN z 22.05.2006 r., II KK 355/05; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem)
+    SN z 22.05.2006 r., II KK 355/05; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: VI Ka 181/13 (SAOS), 2026-12-23. ⚠️ Sąd cytujący zaznacza, że w tamtej sprawie oskarżony złożył obszerne wyjaśnienia — nie uogólniaj na oskarżonego, który neguje sprawstwo)
   □ COFNIĘCIE wcześniejszego przyznania się do winy (oskarżony
     przyznał się NA ROZPRAWIE w I instancji, a PO wyroku cofnął) NIE MUSI
     stanowić przeszkody do zastosowania art. 387 (potwierdzone:

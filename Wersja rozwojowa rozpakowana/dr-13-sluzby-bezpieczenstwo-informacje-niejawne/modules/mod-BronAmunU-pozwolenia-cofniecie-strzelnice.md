@@ -204,8 +204,7 @@ naruszyła:
 ### ⭐⭐⭐ ORZECZNICTWO — linia dot. "ważnej przyczyny"/zagrożenia bezpieczeństwa
 publicznego przy zatarciu skazania — dodano 2026-08-19, naprawa F-92
 (zgodnie z PLAN MINIMUM: orzeczenia wspierające restrykcyjną linię NSA;
-BRAK zidentyfikowanej linii przeciwnej w tej sesji — ⚠️ nie oznacza,
-że nie istnieje, tylko że nie znaleziono jej przy tym wyszukiwaniu)
+orzeczenie przeciwne: II GSK 1952/22 — ustalono 2026-12-23)
 
 ```
 ⭐⭐⭐ NSA, wyrok z 9.09.2025 r., sygn. akt II GSK 491/22 — ✅ VER: 2026-08-19
@@ -215,13 +214,16 @@ BRAK zidentyfikowanej linii przeciwnej w tej sesji — ⚠️ nie oznacza,
   DOTYCHCZASOWE ŻYCIE i sposób postępowania — popełnione wcześniej
   przestępstwo "nie pozostaje faktem obojętnym" dla oceny zagrożenia
   porządku/bezpieczeństwa publicznego. UCHYLIŁ korzystny dla żołnierza
-  wyrok WSA w Warszawie z 16.11.2021 r. (VI SA/Wa 805/21) i ODDALIŁ
+  wyrok WSA w Warszawie z 16.11.2021 r. (VI SA/Wa 805/21; sentencja sprawdzona w dlajurysty.pl
+  2026-12-23, CBOSA niedostępna) i ODDALIŁ
   jego skargę — decyzja PRAWOMOCNA.
 
 ⭐⭐ NSA, wyrok z 11.10.2023 r., sygn. akt II GSK 1952/22 — ✅ VER:
   legeartis.org. Podobny stan faktyczny (żołnierz, broń kolekcjonerska).
-  TEZA: sama codzienna służba z bronią maszynową NIE daje automatycznego
-  prawa do pozwolenia cywilnego — przesłanki ocenia się indywidualnie.
+  Rozstrzygnięcie KORZYSTNE dla żołnierza (orzeczenie PRZECIWNE do linii
+  restrykcyjnej). TEZA: arbitralna odmowa żołnierzowi, który służy z bronią
+  palną, narusza zasadę zaufania i przekracza granice uznania; obok faktu
+  skazania trzeba ocenić upływ czasu i zachowanie po skazaniu.
 
 ⭐⭐ NSA, wyrok z 20.02.2015 r., sygn. akt II OSK 1683/13 — ✅ VER:
   prawo.pl. TEZA: odstąpienie sądu karnego od wymierzenia kary NIE daje
@@ -229,33 +231,40 @@ BRAK zidentyfikowanej linii przeciwnej w tej sesji — ⚠️ nie oznacza,
   sprzecznym z interesem społecznym.
 
 ⭐ WSA w Warszawie, wyrok z 5.11.2021 r., sygn. akt VI SA/Wa 2117/21 —
-  ✅ VER: prawo.pl (przywołany jako spójny z linią II OSK 1683/13).
+  potwierdzone wtórnie: legeartis.org, 2026-12-23; CBOSA niedostępna.
+  TEZA: zatarcie skazania nie wyklucza cofnięcia pozwolenia na broń
+  (w module przywołany jako spójny z linią II OSK 1683/13 za prawo.pl).
 
-⭐⭐ NSA, wyrok z 29.09.2019 r., sygn. akt II OSK 3223/14 — ⚠️ [POŚREDNIO
-  ZWERYFIKOWANE — cytat z artykułu branżowego legeartis.org, nie z
-  bezpośredniego źródła orzeczniczego]. TEZA: art. 10 ust. 5 pkt 1
+⭐⭐ NSA, wyrok z 29.09.2016 r., sygn. akt II OSK 3223/14 — potwierdzone
+  wtórnie: omówiony w uzasadnieniu wyroku NSA z 25.09.2018, II OSK 21/18
+  (tekst: trybun.org.pl), 2026-12-23; CBOSA niedostępna. TEZA: art. 10 ust. 5 pkt 1
   ustawy wprowadza WYJĄTEK od zasady ogólnej (art. 10 ust. 4) —
   zakaz udzielania pozwolenia na broń SZCZEGÓLNIE NIEBEZPIECZNĄ
-  (w tym samoczynną broń palną) w celach kolekcjonerskich; prawo do
-  broni jest prawem REGLAMENTOWANYM, nie konstytucyjnym — brak podstaw
-  do wykładni rozszerzającej.
+  (w tym samoczynną broń palną) w celach kolekcjonerskich. Z omówienia II OSK 21/18
+  (legeartis.org), nie wprost z 3223/14: prawo do broni jest prawem
+  REGLAMENTOWANYM, nie konstytucyjnym — brak podstaw do wykładni
+  rozszerzającej.
 
-⚠️ [NIEWERYFIKOWANE — USZKODZONA SYGNATURA] NSA, wyrok z 2.12.2015 r. —
-  dotyczy niedopuszczalności odmowy pozwolenia kolekcjonerskiego
-  WYŁĄCZNIE z powodu żądanej DUŻEJ LICZBY sztuk broni; sygnatura
-  w źródle wyświetliła się USZKODZONA ("II OSK 847?14" — prawdopodobnie
-  II OSK 847/14, ale ZNAK ZAPYTANIA w miejscu ukośnika wskazuje na błąd
-  kodowania źródła). NIE cytować tej sygnatury w piśmie bez odrębnej
-  weryfikacji dokładnego numeru.
+⭐⭐ NSA, wyrok z 2.12.2015 r., sygn. akt II OSK 847/14 — pełny tekst na
+  trybun.org.pl, sygnatura i sentencja także na inforfk.pl (2026-12-23;
+  CBOSA niedostępna). TEZA: gdy wnioskodawca spełnia ustawowe kryteria,
+  NIE wolno odmówić pozwolenia kolekcjonerskiego WYŁĄCZNIE z powodu
+  żądanej DUŻEJ LICZBY sztuk broni; organ może natomiast określić
+  odpowiednią liczbę egzemplarzy. NSA uchylił wyrok WSA i obie decyzje.
 
 ⚠️ ZASYGNALIZOWANE, NIE ZWERYFIKOWANE TREŚCIOWO w tej sesji (tylko tytuły
   z OpenLEX, bez dostępu do treści):
-  □ NSA, II OSK 1097/11 — "zatarcie skazania jako okoliczność uzasadniająca
+  □ NSA, 16.10.2012, II OSK 1097/11 — "zatarcie skazania jako okoliczność uzasadniająca
     COFNIĘCIE pozwolenia na broń" (inny stan faktyczny niż wyżej — dot.
     COFNIĘCIA, nie ODMOWY wydania)
-  □ NSA, II OSK 497/20 — "zatarcie skazania a wydanie pozwolenia na broń"
+  □ NSA, 21.02.2023, II OSK 497/20 — "zatarcie skazania a wydanie pozwolenia
+    na broń": zatarcie nie zabrania organowi uwzględnić dawnego skazania przy
+    ocenie wnioskodawcy (art. 7, 77 § 1, 80 KPA);
+    potwierdzone wtórnie: kamildraga.pl, 2026-12-23; CBOSA niedostępna
 
-WNIOSEK PRAKTYCZNY: linia orzecznicza NSA jest SPÓJNA i RESTRYKCYJNA —
+WNIOSEK PRAKTYCZNY: w orzecznictwie NSA przeważa ujęcie RESTRYKCYJNE, ale
+nie jest ono jednolite (odmiennie II GSK 1952/22: odmowa musi uwzględniać
+upływ czasu i zachowanie po skazaniu) —
 zatarcie skazania NIE eliminuje możliwości odmowy/cofnięcia pozwolenia
 na broń, jeśli organ wykaże związek między przeszłym zachowaniem
 a oceną ryzyka na przyszłość. Dotyczy to RÓWNIEŻ żołnierzy zawodowych —
