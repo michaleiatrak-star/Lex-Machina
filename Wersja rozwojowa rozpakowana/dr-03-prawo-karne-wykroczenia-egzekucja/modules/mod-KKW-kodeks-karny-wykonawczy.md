@@ -35,7 +35,7 @@ radcaslask.pl, palestra.pl)
 
 ### 0.1. WARUNKOWE PRZEDTERMINOWE ZWOLNIENIE (Oddział 11, art. 159-163)
 — ⭐⭐⭐ najwyższy priorytet praktyczny, kancelaria ma już doświadczenie
-z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
+z tą instytucją (sprawa klienta — art. 161 § 4, ryzyko
 6-miesięcznego okresu przed ponownym wnioskiem)
 
 ```
@@ -64,7 +64,7 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
   §4: kara/suma kar PRZEKRACZA 5 LAT — wniosek złożony przed upływem
     ROKU od wydania postanowienia o odmowie NIE JEST rozpoznawany aż
     do upływu tego okresu
-  ⚠️ UWAGA HISTORYCZNA — sprawa Marka Petelskiego: jeśli ta sprawa była
+  ⚠️ UWAGA HISTORYCZNA — sprawa klienta: jeśli ta sprawa była
     prowadzona PRZED 1.10.2023 (wejście w życie Dz.U. 2022 poz. 2600;
     7.07.2022 to tylko data uchwalenia), stosowano WCZEŚNIEJSZĄ wersję
     przepisu: kara do 3 lat → 3 miesiące, kara ponad 3 lata → 6 miesięcy

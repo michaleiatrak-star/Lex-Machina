@@ -45,7 +45,7 @@ Jeśli potrzebne jest jedno zestawienie priorytetów niezależnie od kodeksu:
 
 1. **KKW — dedykowany moduł istnieje, ale nie zawiera ani jednego artykułu KKW** — najniższy wynik pokrycia spośród wszystkich trzynastu zbadanych aktów; moduł to czysto generyczny szablon proceduralny, wymaga przepisania od podstaw
 2. **PPSA — brak dedykowanego modułu w ogóle** — strukturalny priorytet zerowy; cała ustawa istnieje w systemie wyłącznie jako rozproszone cytaty w 11 różnych plikach opisujących coś innego
-3. **KKW Oddz. 11 — warunkowe przedterminowe zwolnienie, pełna treść z art. 161 § 4** — kancelaria ma już udokumentowane doświadczenie z tą instytucją (sprawa Marka Petelskiego, ryzyko 6-miesięcznego okresu przed ponownym wnioskiem), ale ta wiedza nie trafiła do żadnego modułu jako trwała treść
+3. **KKW Oddz. 11 — warunkowe przedterminowe zwolnienie, pełna treść z art. 161 § 4** — kancelaria ma już udokumentowane doświadczenie z tą instytucją (sprawa klienta, ryzyko 6-miesięcznego okresu przed ponownym wnioskiem), ale ta wiedza nie trafiła do żadnego modułu jako trwała treść
 4. **SUS Rozdział 2 — zasady podlegania ubezpieczeniom społecznym (art. 6–14)** — fundamentalne pytanie kwalifikacyjne w większości spraw z pogranicza prawa pracy i ubezpieczeń, obecnie zero treści
 5. **PrRestr Dział VI — Układ (art. 150–179)** — jedyna centralna instytucja całej ustawy restrukturyzacyjnej, obecnie zero treści z podstawą prawną
 6. **PPSA Dział III, Rozdz. 6 — uchybienie i przywrócenie terminu (art. 85–89)** — kluczowy temat obrończy przy przekroczonym terminie skargi, zero treści

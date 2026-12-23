@@ -307,8 +307,7 @@ AUDIT-JOURNAL.md`.
                zewnętrznym. Dodano sekcję 0: warunkowe przedterminowe
                zwolnienie [159-163, w tym kluczowy art. 161 §3-4 —
                karencja 3/6 mies. wg wymiaru kary, bezpośrednio
-               wykorzystuje doświadczenie kancelaryjne sprawy Marek
-               Petelski], odroczenie/przerwa wykonania kary [150-158a,
+               wykorzystuje doświadczenie kancelaryjne sprawy klienta], odroczenie/przerwa wykonania kary [150-158a,
                rozróżnienie odroczenie vs przerwa, obligatoryjne vs
                fakultatywne], dozór elektroniczny [43a-43zf, 3 formy,
                struktura 5 oddziałów]. Naprawiono też niezgodność
