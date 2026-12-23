@@ -12254,7 +12254,7 @@
    "wartosci": 7
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ordynacja-podatkowa.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2025/633": [
      "105",
@@ -12485,7 +12485,7 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "6f6036ebf31c",
+   "sha": "e48e76d21487",
    "wartosci": 59
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ulgi-w-splacie-dzial-III-rozdzial-7a.md": {

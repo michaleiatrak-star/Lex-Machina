@@ -2,7 +2,7 @@
 963c0fb229e8432784266543797c913f1a763ca7b3c2e70218f5d0652ea1f92d  ./MAPA-AKTOW.md
 c51e0247bbfb3b9377a8c8018bf6a3917f020a47b1579f1cc36ddf6b0e2782da  ./MAPA-POKRYCIA.md
 7c457e1307ad99afea550a549ede21895435a27f83e9063245575b7342edcca4  ./PORTABILITY-MANIFEST.md
-0f2336a2289f5b45cf9f6daef7063150511dfe6aa6a7587cbeef572c21ed2f82  ./SKILL.md
+e69bf9ad0213a9c0302d4392d9a1713b5ccadcdf43c96ba58e5315bacf8c2f44  ./SKILL.md
 eb63533a1bcbaacf53015c7383a52b4cd8ed67d6c8b96b1f99a35fcecfdbc6a6  ./WZORY-URZEDOWE.md
 0723118e130945c731bd069a055c853011fcada42c7815680bd87b474239c8c5  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -12,7 +12,7 @@ e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.
 15e8ad8599a4310410e35b00f91c954965b349f58f8841758b1b5bc6cb11662c  ./modules/mod-OP-czynnosci-sprawdzajace-dzial-V.md
 66f78b3a398655b4dc49fb1cc426e80b52d0018cf1f6f64df046cbe8ecb15847  ./modules/mod-OP-dzial-IV-rozdzial-11-dowody.md
 b1452f001944ddf55475faf5ecb9bb5f3cd39f3528557b1ec2dd763fb90f0b2a  ./modules/mod-OP-kontrola-podatkowa-dzial-VI.md
-6f6036ebf31c9f56979c3bd29c1a6ff2df4b8ca84eaab8e258240b6203d03440  ./modules/mod-OP-ordynacja-podatkowa.md
+e48e76d21487113eae78177629201029640a1a587805aa5f68a14084134bea9b  ./modules/mod-OP-ordynacja-podatkowa.md
 692a3975f7ae342c6e4884f8d7944534127e17869d6312bdb33558f866e864d2  ./modules/mod-OP-ulgi-w-splacie-dzial-III-rozdzial-7a.md
 64005cd109e26986ef8c819ad5a58ed6e4203da42b1cdef054d19c9b440f6e43  ./modules/mod-OP-uzupelnienie-pokrycia-2026.md
 e36fd8f046ba96102c44200ea6d7c94a81527e83bd51a64df6c1f513fd38f253  ./modules/mod-PIT-podatek-dochodowy-fizyczne.md
@@ -80,5 +80,5 @@ a5b29f73b46ab265ae6ba5c44d0a97d9a32d26ede6dd85305c39bb293516e556  ./modules/vat-
 a25b754600c6d5240a0fcb8c6eba165739c9c87e346044666d70b098c4d65120  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
 96b0b7e6d97ec2eee1d0e3790763ad44fad0ec2d2a0aafb6404e60617d203450  ./references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md
 917e190c5b7f72f753c2ca739edef6ca06b29e6a8e410d70bf7f7d605703c839  ./references/BAZA-AKTOW-OKOLOPODATKOWYCH.md
-7900e2a7dc4dfbc4e77488602e75701bdeb9cfd1d3d90e041a8ecf0232d3ebbe  ./references/CHANGELOG.md
+925b4ec306496585555d238b45bd05a1dc0990d68b908ea2598bc6cb1e13b885  ./references/CHANGELOG.md
 0f04d7c347f094d44d41df4e026937cf23482a7e4ce7e3393ee611dad0c8e05a  ./references/HISTORIA-ZMIAN-PLIKOW.md

@@ -117,7 +117,8 @@ ZAWIESZENIE (termin nie biegnie) — art. 70 §6:
     o którym podatnik został zawiadomiony (art. 70 § 6 pkt 1 — ⛔ W MOCY,
     ✅ [VER] RZĄD 1 2026-09-16, `Dz.U. 2026 poz. 622`; twierdzenie o jego
     uchyleniu — patrz zastrzeżenie w sekcji 6)
-  → Inne przesłanki — art. 70 § 6 pkt 2–4 (odczyt treści przed użyciem);
+  → Inne przesłanki — art. 70 § 6 pkt 3, 4–6: spór przed sądem powszechnym o stosunek
+    prawny, zabezpieczenie (pkt 4–5), opinia Rady ds. GAAR (pkt 6); § 2 — odroczenie / raty;
     od 8.07.2026 także pkt 3a–3b: przekazanie do sądu odwołania od decyzji
     PIP stwierdzającej stosunek pracy / powództwo PIP o ustalenie stosunku
     pracy (Dz.U. 2026 poz. 473; t.j. Dz.U. 2026 poz. 622)
@@ -126,7 +127,9 @@ ZAWIESZENIE (termin nie biegnie) — art. 70 §6:
     orzeczenia sądu adm. ze stwierdzeniem prawomocności (art. 70 § 7 pkt 2) (KOREKTA 2026-12-16: wyżej wymieniono „wniesienie
     skargi kasacyjnej” jako osobną przesłankę; t.j. Dz.U. 2026 poz. 622)
 
-PRZERWANIE (termin biegnie od nowa) — art. 70 §4:
+PRZERWANIE (termin biegnie od nowa) — art. 70 § 3 i 4:
+  → Ogłoszenie upadłości (§ 3) — bieg na nowo po uprawomocnieniu się postanowienia
+    o zakończeniu lub umorzeniu postępowania upadłościowego
   → Zastosowanie środka egzekucyjnego o którym podatnik był zawiadomiony
   ⚠️ WYROK TK SK 40/12 (2013): zawiadomienie podatnika = warunek skuteczności przerwania
   → Weryfikuj aktualną linię NSA: orzeczenia-sadowe-v2 / orzeczenia.nsa.gov.pl
@@ -846,7 +849,7 @@ Organ podatkowy może wydać decyzję o zabezpieczeniu przed wydaniem decyzji us
 | Ryzyko | Opis | Działanie zaradcze |
 |---|---|---|
 | Utrata terminu 14 dni | Decyzja prawomocna — brak możliwości odwołania | Bezwzględny priorytet — sprawdź termin od razu |
-| Korekta po wszczęciu kontroli | Nieskuteczna (art. 81b Op) | Złóż PRZED wszczęciem |
+| Korekta w toku kontroli / postępowania | Nieskuteczna w zakresie nimi objętym (art. 81b § 1 pkt 1, § 2 Op) | Złóż PRZED wszczęciem albo po zakończeniu kontroli (§ 1 pkt 2 lit. a) |
 | Czynny żal po wszczęciu | Nieskuteczny | Złóż ZANIM organ dowie się o naruszeniu |
 | GAAR zastosowany do właściwej transakcji | Kwestionowanie przez organ | Opinia zabezpieczająca Szefa KAS |
 
