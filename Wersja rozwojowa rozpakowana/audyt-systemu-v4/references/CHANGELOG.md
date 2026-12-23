@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.319 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 - 6.318 (2026-12-23): Zakończenie przeglądu modułów DR: emerytury pomostowe (art. 5-11, 49), milczące umorzenie, nieważność decyzji, CRA, EES, TSUE C-396/24, sąd okręgowy w sprawach RODO, dostępność, PANA
 - 6.317 (2026-12-23): automatyczna aktualizacja numerów t.j. z ELI 2026-12-23: Ministra Spraw Wewnętrznych i Administracji w sprawie powołania Komisji Heraldyc 2022/1400 → 2026/1767; Prawo łowieckie 2023/1082 → 2025/539; o Służbie Ochrony Państwa 2025/34 → 2026/1761 (sam numer t.j.; treść przepisów nie porównywana)
 - 6.316 (2026-12-23): W-6: 2026/1646 (USGr, PRD, UBiA, UCudz) w mocy od 2026-12-23; inspekcja dzienna jako podgląd w otwartych PR

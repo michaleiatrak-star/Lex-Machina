@@ -161,9 +161,10 @@ za wynagrodzeniem" jest ryzykiem wielowarstwowym, nie tylko jednym.
 ```
 
 **Potwierdzenie może być DOROZUMIANE** (np. przez wykonywanie umowy),
-ale orzecznictwo (SA Warszawa, VII AGa 196/19) nakazuje NIE interpretować
-takich zachowań rozszerzająco — wymaga wykazania, że mocodawca WIEDZIAŁ
-o zawarciu umowy w jego imieniu.
+ale mocodawca musi WIEDZIEĆ o zawarciu umowy w jego imieniu (SA w Szczecinie
+z 26.01.2016, I ACa 1037/15, SAOS 226239). Kto powołuje się na potwierdzenie, musi je
+wykazać; odmowa nie wymaga formy szczególnej i może nią być sam pozew oparty
+na nieważności umowy (SA Warszawa z 7.11.2022, VII AGa 196/19, SAOS 482197).
 
 ### 9. Fałszywy organ osoby prawnej (art. 39 KC) — zastosowanie per analogiam art. 103 KC
 

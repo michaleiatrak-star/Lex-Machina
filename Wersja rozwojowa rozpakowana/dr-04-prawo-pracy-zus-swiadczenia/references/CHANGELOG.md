@@ -1,5 +1,6 @@
 # CHANGELOG — dr-04-prawo-pracy-zus-swiadczenia
 
+- 3.102 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 - 3.101 (2026-12-23): Zakończenie przeglądu modułów DR: emerytury pomostowe (art. 5-11, 49), milczące umorzenie, nieważność decyzji, CRA, EES, TSUE C-396/24, sąd okręgowy w sprawach RODO, dostępność, PANA
 - 3.100 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
 - 3.99 (2026-12-23): Zmiany po t.j. odnotowane w nagłówkach: 2026/1077, 2026/1605, 2026/1728 (ELI 2026-12-23)

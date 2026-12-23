@@ -346,7 +346,7 @@ USTALANIE WARTOŚCI SZKODY (⛔ kluczowe dla kwalifikacji przestępstwo/wykrocze
     rzeczoznawcę (mechanik, konserwator, inżynier budownictwa — zależnie
     od rodzaju rzeczy)
   Kryterium to WYSOKOŚĆ SZKODY, nie WARTOŚĆ RZECZY jako takiej (SN,
-    22.10.1998, III KKN 146/97; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem) — zniszczenie drogiej rzeczy w niewielkim
+    22.10.1998, III KKN 146/97; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: IV Ka 671/13 (SAOS), 2026-12-23) — zniszczenie drogiej rzeczy w niewielkim
     stopniu może dać niską szkodę i pozostać wykroczeniem
   JEDEN CZYN, WIELE PRZEDMIOTÓW: liczy się ŁĄCZNA wartość szkody z
     jednego zdarzenia (np. porysowanie 3 samochodów jednej nocy — suma

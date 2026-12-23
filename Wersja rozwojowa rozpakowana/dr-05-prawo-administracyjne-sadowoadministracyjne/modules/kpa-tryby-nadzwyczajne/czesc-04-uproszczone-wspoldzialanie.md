@@ -113,7 +113,8 @@ ponaglenia (art. 106 §6, powiązanie Z sekcją 5 wyżej)
   współdziałania MUSI mieć źródło W przepisach prawa MATERIALNEGO,
   np. ustawie BUDOWLANEJ, o wychowaniu w TRZEŹWOŚCI itd. — art. 106
   reguluje WYŁĄCZNIE PROCEDURĘ tego współdziałania, potwierdzone
-  wyrokiem NSA z 13.06.2017, sygn. II GSK 843/16)
+  wyrokiem NSA z 13.06.2017, sygn. II GSK 843/16;
+  potwierdzone wtórnie: rp.pl, 2026-12-23; CBOSA niedostępna)
 
 ⭐ ART. 106 §2 — ZAWIADOMIENIE strony: organ ZAŁATWIAJĄCY sprawę,
   zwracając SIĘ do innego ORGANU o zajęcie STANOWISKA, ZAWIADAMIA

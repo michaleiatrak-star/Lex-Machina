@@ -160,8 +160,9 @@ schematu, który budujesz.*
   sądowego z art. 78 (bez terminu w tym przepisie — termin trzech miesięcy wynika z art. 78 ust. 2).
 - 🟨 **NSA, wyrok z 29.11.2023, III OSK 1959/22** (skarga kasacyjna Prezesa UODO od wyroku
   WSA w Warszawie II SAB/Wa 678/21, sprawa bezczynności — oddalona). Status V-SYG-0
-  (2026-09-17): **OUT_OF_SCOPE** — brak trafienia na hoście orzeczenia.nsa.gov.pl; istnienie
-  widoczne wyłącznie w serwisie wtórnym. **Snapshot bez awansu:** nie traktuj go jako
+  (2026-09-17): **OUT_OF_SCOPE** — brak trafienia na hoście orzeczenia.nsa.gov.pl; sentencja
+  potwierdzona wtórnie: inforlex.pl, 2026-12-23; według wartowiedziec.pl NSA uznał termin
+  z art. 78 ust. 2 RODO za szczególny w rozumieniu art. 35 § 4 KPA. **Snapshot bez awansu:** nie traktuj go jako
   „autorytatywnego" źródła terminu i nie przypisuj mu treści (w szczególności relacji
   3 miesięcy do art. 35 KPA) bez odczytu uzasadnienia z bazy NSA.
   (⛔ poprzednia wersja nakazywała traktować ten wyrok jako „bardziej wiarygodny,

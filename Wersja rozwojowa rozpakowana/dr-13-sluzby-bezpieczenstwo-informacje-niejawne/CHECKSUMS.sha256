@@ -1,12 +1,12 @@
-651960eb04fe73653953c4fd79e3067176f481b67dd75cf269682ef70759f760  ./KATALOG-TJ.md
+f26716876175aaef959a316c98fa9ea445581836a1de1d4c109e92a6af4bec9b  ./KATALOG-TJ.md
 a01f4ab3c6a29b1ac15acaaf700275e9616ffcb9fe9297c64c8e87b645e3c90d  ./MAPA-AKTOW.md
 e78b75fad5fb2c8e6a6cb566bc92ed44a934d406f1d80085680ec416992c4949  ./MAPA-POKRYCIA.md
 9cccae89f1335a356a3968945c139ce433612ef313651baf2636ce3e57732531  ./PORTABILITY-MANIFEST.md
-520fac0e84c68e230b3aa3b882491d956b2ff3ca6afc2375ad6c1d0caae94467  ./SKILL.md
+8fbdc70b081cfd49281d7d5cfd003ccc760a75f125519cd0737dbed6ca0b10cb  ./SKILL.md
 88c529f84a92b2608265f13288b33c8dea85ae8e3e2b3f2d25788be451df90f0  ./WZORY-URZEDOWE.md
 d0fac2eae45c9f05968b785676ea2fd86fecc6beef64e367327343bdb0f4301c  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
-69fee463dc178bc9d8cf77a407394f8e6e7c996b59058e4220295b078e89beb5  ./modules/mod-BronAmunU-pozwolenia-cofniecie-strzelnice.md
+374ac87d921dc78fc4af792f865f1c75a4b4ef61091c7468ed002acb90667e21  ./modules/mod-BronAmunU-pozwolenia-cofniecie-strzelnice.md
 58c00c7d2d464e3bdc18937e7a0d5f0d47cb1e30034efe03785183a0d760996e  ./modules/mod-przepisy-wprowadzajace-DR13.md
 3c06c6377bce27df0f8268dcca2cafc712fd9205fd79c38ef8382b65824261ff  ./modules/mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md
 c4833ed3950cff306f241db957a5c818d635320849e42dc87dfc596f800e9a6a  ./modules/mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa.md
@@ -19,5 +19,5 @@ ea441bd26be67e03b2545d0d823e82ae8099302d434199fd13755e0bbe7a84ca  ./modules/mod-
 68808987c9f7cfdb385661be605e215dbfd421257279fab87fa2d437d257fcb8  ./modules/mod-ustawa-szczegolne-srodki-zabezpieczajace.md
 6618dced13b6f541d8a1eeced326e8e514448602795d016c80c6bd3c3305c04e  ./modules/mod-ustawa-zandarmeria-wojskowa.md
 617c5180e9d540d08ad587bc92de5613d14020fc69483d862c90c8667d1463a3  ./modules/mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna.md
-9b6fdcb383e2ce53a9126cfaee5d74ec965e81b1c6d63006b93fdf2f97e623fe  ./references/CHANGELOG.md
+ba5bfbc9d1f586d22a7f548b41b5712935337805a2f827ec87f4a1bf1699499d  ./references/CHANGELOG.md
 16b107867e63968318ef1c3db2b7593e5c96f63f824b8d3eb6c78775759d34b3  ./references/HISTORIA-ZMIAN-PLIKOW.md

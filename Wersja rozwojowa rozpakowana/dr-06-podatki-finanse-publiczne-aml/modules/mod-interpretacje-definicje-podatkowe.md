@@ -108,9 +108,12 @@ WIĄŻĄCA INFORMACJA AKCYZOWA (WIA):
    mod-VAT-podatek-od-towarow-i-uslug.md), ryczałt
 
 UCHWAŁA NSA II FPS 1/21 z 24.05.2021 r. (weryfikuj: orzeczenia.nsa.gov.pl):
-  Teza: "Przychody z najmu, podnajmu, dzierżawy (…) są zaliczane do źródła przychodów
-         (najem), CHYBA ŻE stanowią składnik majątkowy mienia osoby fizycznej, który
-         został przez nią wprowadzony do majątku związanego z działalnością gospodarczą."
+  Teza: "Przychody z najmu, podnajmu, dzierżawy, poddzierżawy oraz innych umów
+         o podobnym charakterze są zaliczane bez ograniczeń do źródła przychodów
+         wymienionego w art. 10 ust. 1 pkt 6 [ustawy o PIT], chyba że stanowią składnik
+         majątkowy mienia osoby fizycznej, który został przez nią wprowadzony do majątku
+         związanego z wykonywaniem działalności gospodarczej"
+         [cytat za KIS 0115-KDWT.4011.473.2026.1.AK, EUREKA, 2026-12-23]
   Konsekwencja:
   → Brak formalnej rejestracji działalności + brak wprowadzenia do majątku firmowego
     = najem prywatny (ryczałt) niezależnie od LICZBY nieruchomości
@@ -126,7 +129,11 @@ UCHWAŁA NSA III FPS 2/24 z 21.10.2024 r. — PODATEK OD NIERUCHOMOŚCI:
         (wyższa stawka PON) — zależy od faktycznego sposobu korzystania przez najemcę
   Konsekwencja: Wynajem mieszkań przez spółkę/przedsiębiorcę = stawka MIESZKALNA
         jeśli faktycznie służy potrzebom mieszkaniowym najemców
-  Weryfikuj: orzeczenia.nsa.gov.pl → sygn. III FPS 2/24
+  Granica (z uzasadnienia): najem krótkotrwały na doby i trwałe pustostany
+        inwestycyjne = zajęcie na działalność gospodarczą (stawka wyższa)
+  Tekst uchwały: bip.brpo.gov.pl (odczyt 2026-12-23); uchwała nie podzieliła linii
+  II FSK 1252/19 i II FSK 2064/19
+
 ```
 
 ### 2B. Definicja rezydenta podatkowego / miejsce zamieszkania

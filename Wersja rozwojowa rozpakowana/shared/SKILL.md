@@ -1,6 +1,6 @@
 ---
 name: shared
-version: "3.99.95"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+version: "3.99.96"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
                   # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
                   # dla każdego narzędzia porównującego liczbowo. Wykryte
                   # testem T12 (check_wersje_changelog.py), 2026-08-20z.
@@ -49,7 +49,8 @@ limitations:
 required_modules: []
   # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
 changelog: |
-  Wersja bieżąca: 3.99.95 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
+  Wersja bieżąca: 3.99.96 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
+  3.99.95 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
   3.99.94 (2026-12-23): walidator_odczytu.py: jeden wątek na proces OCR (strony idą równolegle), krótszy odczyt skanów przy obciążeniu, tekst bez zmian
   3.99.93 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony
   3.99.92 (2026-12-22): shared: widget weryfikacji zrodla w oknie czatu (strony z ochrona przed botami)
@@ -62,7 +63,6 @@ changelog: |
   3.99.85 (2026-12-19): F-247: recenzenci wg metod europejskich (Relationstechnik, CCJE nr 11, CCBE 4.4, ELI-UNIDROIT, DCDC Red Teaming Handbook), rejestr atrybucji we wszystkich rolach, R-9…R-15, dossier sprawy (wejście 5), test mutacyjny §7
   3.99.84 (2026-12-19): F-246 MOD-PEER-REVIEW 2.1.0: trzecia rola przeciwnik-procesowy (pełnomocnik drugiej strony; PP-1 rejestr atrybucji, PP-2..PP-6); reguła R-8 - twierdzenie przypisane przeciwnikowi bez źródła w jego pismach = KRYTYCZNA; rejestr_twierdzen.py: flaga ATRYBUCJA łapie formy rzeczownikowe (Zastrzeżenie, że / stanowisko, iż), test
   3.99.83 (2026-12-19): F-245 MOD-PEER-REVIEW 2.0.0: recenzent-niezalezny zastąpiony dwiema izolowanymi rolami - sedzia-referent (organ i procedura właściwe dla sprawy, SR-1..SR-7) i red-team-strony (pre-mortem Klein 2007, steelman, RT-1..RT-6); reguły R-1..R-7 z testu na sprawie pracy; PEER-APPLY PA-6, PA-7
-  3.99.82 (2026-12-18): F-244: RT-9 weryfikacja rozlozona twierdzen ryzykownych (rejestr_twierdzen.py lista/werdykty, kontrola dowodu weryfikatora w aktach, aktualnosc werdyktow); inicjaly nie dziela zdan; pomiar na historii pisma i czystej probie
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

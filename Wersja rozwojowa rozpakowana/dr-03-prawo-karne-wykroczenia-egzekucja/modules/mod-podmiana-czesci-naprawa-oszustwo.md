@@ -17,15 +17,15 @@ oszustwach, portale motoryzacyjne/odszkodowawcze.
 WARSZTAT MONTUJE INNĄ (TANIĄ PODRÓBKĘ/UŻYWANĄ) — Z REALNYM WYROKIEM
 
 ```
-⭐⭐ REALNY, UDOKUMENTOWANY PRZYPADEK SĄDOWY (SAOS, sygn. II K 282/16) —
-DOKŁADNIE ODPOWIADAJĄCY scenariuszowi z pytania:
+⭐⭐ REALNY, UDOKUMENTOWANY PRZYPADEK SĄDOWY (SR w Toruniu, wyrok z
+6.06.2016, II K 282/16, SAOS 228791) — ZBLIŻONY do scenariusza:
 
-  STAN FAKTYCZNY: mechanik podjął się remontu silnika. Klienci (dwie
-  osoby) ZAKUPILI NA WŁASNY KOSZT konkretne, NOWE części zamienne:
+  STAN FAKTYCZNY: mechanik podjął się remontu silnika. Mechanik
+  kupił W HURTOWNI NA KOSZT klientów (dwie osoby) NOWE części zamienne:
   4 zawory wydechowe (128 zł), uszczelka pod głowicę (115 zł), 6
   popychaczy hydraulicznych (252 zł), zestaw rozrządu (200 zł), koło
-  zębate (270 zł) — ŁĄCZNA wartość części: 965 zł. ZAMIAST
-  zamontować DOSTARCZONE, nowe części, mechanik ZAMONTOWAŁ CZĘŚCI
+  zębate (270 zł) — ŁĄCZNA wartość części: 965 zł (szkodę sąd ustalił na 1500 zł). ZAMIAST
+  zamontować OPŁACONE, nowe części, mechanik ZAMONTOWAŁ CZĘŚCI
   UŻYWANE.
 
   KWALIFIKACJA PRAWNA: art. 286 §1 KK — OSZUSTWO. Sąd uznał, że
@@ -37,7 +37,8 @@ DOKŁADNIE ODPOWIADAJĄCY scenariuszowi z pytania:
   umowy
 
   WYROK: kara GRZYWNY — **1500 ZŁ** (50 stawek dziennych po 30 zł
-  każda) — sąd wskazał na PREWENCYJNY i REPRESYJNY cel kary,
+  każda) — sąd zastosował też art. 37a KK i orzekł obowiązek częściowego
+  naprawienia szkody (art. 46 §1 KK) — sąd wskazał na PREWENCYJNY i REPRESYJNY cel kary,
   proporcjonalny do STOPNIA SPOŁECZNEJ SZKODLIWOŚCI czynu
 
 ⭐ WNIOSEK PRAWNY OGÓLNY (na podstawie tego precedensu, z ogólną

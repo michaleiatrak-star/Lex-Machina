@@ -84,7 +84,7 @@ STRONA PODMIOTOWA: przestępstwo UMYŚLNE — możliwe w zamiarze
 
 ```
 ✅ BROŃ GAZOWA — JEST bronią palną w rozumieniu ustawy (uchwała 7
-   sędziów SN z 29.01.2004, sygn. I KZP 39/03; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem) — posiadanie bez
+   sędziów SN z 29.01.2004, sygn. I KZP 39/03, OSNKW 2004/2/13; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: m.in. VIII Ka 1059/12 (SAOS), 2026-12-23) — posiadanie bez
    zezwolenia = przestępstwo. Stanowisko jednolicie akceptowane w
    orzecznictwie.
 ✅ BROŃ ALARMOWA — wprost wymieniona w art. 4 ust. 1 pkt 1 BrońAmunU

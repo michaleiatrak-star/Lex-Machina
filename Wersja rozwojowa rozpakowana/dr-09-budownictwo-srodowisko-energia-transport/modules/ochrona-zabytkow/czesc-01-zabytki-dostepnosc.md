@@ -59,7 +59,8 @@ DECYZJA WKZ JEST UZNANIOWA: organ opiera się na WŁASNEJ ocenie
   jednoznaczne kryteria) — ALE musi uwzględnić ustalenia MPZP, jeśli
   ten SZCZEGÓŁOWO reguluje zakres/sposoby ochrony konkretnego zabytku
   (wtedy zakres ingerencji WKZ zawężony do minimum — potwierdzone
-  orzeczeniem NSA, II OSK 2736/12)
+  wyrokiem NSA z 26.06.2013, II OSK 2736/12; orzecznictwo niejednolite,
+  odmiennie WSA w Warszawie z 27.02.2015, VII SA/Wa 1655/14)
 
 OCHRONA TYMCZASOWA W TRAKCIE POSTĘPOWANIA O WPIS: od dnia WSZCZĘCIA
   postępowania w sprawie wpisu do rejestru DO DNIA, gdy decyzja

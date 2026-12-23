@@ -300,7 +300,8 @@ Trzy odrębne podstawy i trzy różne organy — częsty punkt pomyłki:
 - **Kwalifikacja jako zadanie zlecone:** potwierdzone postanowieniem
   **NSA z 24.11.2015 r., sygn. II OW 131/15** — kompetencja starosty z
   art. 45 ust. 3 to **zadanie zlecone z zakresu administracji rządowej**
-  (na podstawie art. 7 ustawy), nie zadanie własne powiatu — istotne dla
+  (na podstawie art. 7 ustawy), nie zadanie własne powiatu (odmiennie
+  Ministerstwo Klimatu i Środowiska, pismo z 12.08.2022) — istotne dla
   sporów o pokrycie kosztów wykonania decyzji między powiatem a
   Skarbem Państwa.
 - **Praktyczny problem sygnalizowany w doktrynie (Rząd 3, do

@@ -58,9 +58,9 @@ JEDYNA LEGALNA DROGA: POSTĘPOWANIE SĄDOWE o EKSMISJĘ — podstawa
   okolicznościach NIE STANOWI NADUŻYCIA PRAWA (art. 5 KC) z
   uwzględnieniem art. 8 EKPC (prawo do poszanowania życia
   prywatnego/rodzinnego/MIESZKANIA) — POTWIERDZONE wyrokiem SO
-  Warszawa-Praga (IV Ca 2244/16, 23.07.2019): "eksmisja jest najdalej idącym, często NIEODWRACALNYM
-  ograniczeniem prawa do mieszkania; już samo ZAGROŻENIE eksmisją
-  jest ingerencją" w to prawo — NIE wystarczy stwierdzić "brak
+  Warszawa-Praga (IV Ca 2244/16, 23.07.2019): "eksmisja stanowi najdalej idące – bo
+  nieodwracalne ograniczenie prawa do domu (mieszkania)", a ograniczeniem
+  jest już samo ZAGROŻENIE eksmisją — NIE wystarczy stwierdzić "brak
   tytułu prawnego = eksmisja zasądzona" bez dalszej analizy
 
 WYŁĄCZENIA Z OCHRONY PRZYSŁUGUJĄCEJ "ZWYKŁYM" LOKATOROM (dziki
@@ -101,7 +101,8 @@ KTÓRY próbuje wyeliminować NIECHCIANEGO lokatora POZA drogą sądową):
   DO 3 LAT
 
 ⭐⭐ PRZYKŁADOWE ZACHOWANIA obejmowane przepisem (potwierdzone W
-  praktyce ORZECZNICZEJ, sygn. II K 292/18, IV Ka 332/20):
+  praktyce ORZECZNICZEJ: SR w Nowym Dworze Maz. z 22.11.2018, II K 292/18, SAOS 372751;
+  SO w Piotrkowie Tryb. z 28.08.2020, IV Ka 332/20, SAOS 424038):
   WYŁĄCZANIE prądu LUB ogrzewania, ODCINANIE dostępu DO wody,
   DEMONTAŻ okien, ZAMUROWYWANIE wejścia, ⭐⭐⭐ WYMIANA ZAMKÓW BEZ
   ZGODY lokatora — ⭐ WŁADZTWO faktyczne NAD mieszkaniem NALEŻY DO

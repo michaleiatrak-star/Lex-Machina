@@ -128,13 +128,14 @@ Kolizja obowiązków (art. 26 §5) — gdy z ciążących na sprawcy obowiązkó
 konieczności (dodano 2026-07-27, na pytanie użytkownika, potwierdzone
 w orzecznictwie cytowanym w doktrynie): subiektywny strach/pośpiech
 BEZ faktycznego, bezpośredniego zagrożenia NIE WYSTARCZA:
-  ⚠️ Niepotwierdzone u źródła (2026-12-23): cztery orzeczenia niżej znane tylko z doktryny,
-  przed powołaniem w piśmie sprawdź w bazie sądu.
+  ⚠️ Tekstów czterech orzeczeń niżej brak w bazach; sygnatury, daty i tezy potwierdza
+  tylko omówienie (infor.pl, „Stan wyższej konieczności”, 2026-12-23) — przed powołaniem
+  w piśmie sięgnij do zbioru.
   → Kradzież popełniona z powodu nędzy/biedy (SN, 26.11.1935, OSP
     1935/339) — brak "bezpośredniości" niebezpieczeństwa w rozumieniu
     przepisu
   → Przekroczenie przepisów o ruchu drogowym, by szybciej dostarczyć
-    towar i uniknąć strat gospodarczych (SN, 15.01.1958, II KK 372/57; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem)
+    towar i uniknąć strat gospodarczych (SN, 15.01.1958, II KK 372/57, OSNPG 1958/10/4)
     — interes ekonomiczny/pośpiech to NIE bezpośrednie niebezpieczeństwo
   → Nielegalna okupacja pomieszczeń w ramach strajku, ze stosowaniem
     środków przymusu, gdy uczestnikom nie groziło żadne bezpośrednie,
