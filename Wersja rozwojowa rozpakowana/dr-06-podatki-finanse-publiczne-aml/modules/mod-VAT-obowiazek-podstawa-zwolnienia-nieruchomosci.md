@@ -64,7 +64,10 @@ okresie rozliczeniowym wykazać podatek NALEŻNY)
     poszczególnych CZYNNOŚCI usługodawcy NIE sposób WYODRĘBNIĆ jako
     osobnych ŚWIADCZEŃ — ROZRÓŻNIENIE "usługa ciągła" vs "usługa
     powtarzalna, ale WYODRĘBNIALNA" jest ŹRÓDŁEM licznych sporów Z
-    organami
+    organami [wyrok z 14.03.2017, potwierdzone wtórnie: rp.pl, 2026-12-23;
+    CBOSA niedostępna]. ODMIENNIE NSA 11.04.2017, I FSK 1104/15 i
+    12.07.2017, I FSK 1714/15 (za rp.pl): art. 19a ust. 3 i 4 obejmuje też
+    odrębne dostawy rozliczane w umówionych okresach
   □ ⭐ TERMIN faktury PRZY usługach ciągłych: art. 106i ust. 1 —
     NIE później NIŻ 15. dnia MIESIĄCA następującego PO upływie
     okresu rozliczeniowego (LUB po otrzymaniu ZALICZKI w trakcie
@@ -87,7 +90,7 @@ okresie rozliczeniowym wykazać podatek NALEŻNY)
     świadczeń obowiązek PODATKOWY powstaje DOPIERO Z chwilą
     WYSTAWIENIA faktury (NIE z chwilą otrzymania zaliczki) —
     ⚠️ POTWIERDZONE liniami ORZECZNICZYMI WSA Kraków (I SA/Kr
-    528/16) i NSA (I FSK 1842/16): SAMO ustalenie W umowie terminu
+    528/16) i NSA (3.08.2018, I FSK 1842/16, najem): SAMO ustalenie W umowie terminu
     zapłaty ZALICZKI ANI jej FAKTYCZNA zapłata NIE powoduje
     powstania obowiązku — TYLKO wystawienie FAKTURY
     → ⭐ PRAKTYCZNA DONIOSŁOŚĆ dla PRAKTYKI kancelaryjnej: umowy O
@@ -545,13 +548,17 @@ są NAJWAŻNIEJSZYM praktycznie podzbiorem zwolnień przedmiotowych)
       (potwierdzone interpretacją KIS Z 31.01.2020, aktualność
       SPRAWDŹ przy konkretnej sprawie)
     → ⭐⭐⭐ ROZBIEŻNOŚĆ ORZECZNICZA co do FORMY oświadczenia: WSA w
-      Bydgoszczy (I SA/Bd 419/24, październik 2024) — brak
+      Bydgoszczy (I SA/Bd 419/24, 9.10.2024, NIEPRAWOMOCNY —
+      zaskarżony do NSA wg KIS z 1.12.2026) — brak
       FORMALNEGO oświadczenia z ust. 11 NIE dyskwalifikuje wyboru,
       JEŻELI z TREŚCI aktu notarialnego I okoliczności wynika ZGODNA
-      wola stron CO do opodatkowania; NSA (I FSK 540/22, czerwiec
-      2025) — PRZECIWNE stanowisko: BEZ oświadczenia spełniającego
-      WSZYSTKIE ustawowe wymogi NIE MA skutecznej rezygnacji ze
-      zwolnienia — ⚠️ ROZBIEŻNOŚĆ istnieje, NIE jest rozstrzygnięta
+      wola stron CO do opodatkowania; NSA (I FSK 540/22, 24.06.2025) —
+      SUROWSZE stanowisko, ale w INNYM stanie faktycznym (ZALICZKA po
+      umowie przedwstępnej, oświadczenia w ogóle NIE złożono): sam
+      ZAMIAR rezygnacji NIE wystarcza, do złożenia oświadczenia
+      zaliczka jest ZWOLNIONA, a nabywca NIE odlicza VAT (odliczenie
+      po rezygnacji i korekcie faktury) — wyrok NIE dotyczył treści
+      oświadczenia w akcie; ⚠️ ROZBIEŻNOŚĆ NIE jest rozstrzygnięta
       jednolicie — PRZY REDAGOWANIU umowy/aktu notarialnego BEZPIECZNIEJ
       jest zawsze SPEŁNIĆ WSZYSTKIE formalne wymogi ust. 11 wprost,
       NIEZALEŻNIE od korzystniejszej linii WSA Bydgoszcz

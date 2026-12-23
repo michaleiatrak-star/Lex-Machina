@@ -2,7 +2,7 @@
 41e1fbf58d1691d074cfc8b12eec8a4d80796567383ff865570cc97baba19ea5  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-4c96b61aa0f3a588cbf980987ad69cdb595e0a9a11e59239bd78a3f64c679efe  ./SKILL.md
+ed5ffe9a46927d00644ca53c333cc5c79df02f6c9b48b3161f899ba2f9487e5e  ./SKILL.md
 0baa594d1d7b9e3a7ebfd6215e04a074f84a227c71d02a1abe051e5e107a8341  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -14,15 +14,15 @@ efe16898e59358897449ec7de10c7e34da8acc158402494182603267a4e8fe89  ./modules/kc-u
 00f5e6f9f23777795649bfaf608609458187defbb49e7331850a2d417ea0409b  ./modules/kc-zobowiazania/czesc-01-przedawnienie-kara-umowna-wady-wzbogacenie-odsetki.md
 b75a6a8c0bd0a172d4ad9f62b41eb30480d61f6e30d274d0af28bd8a573d1535  ./modules/kc-zobowiazania/czesc-02-skarga-paulianska.md
 da5eca54c61f9162c1dbc3559118d5ea567b16510f6c165fe957228474653cfc  ./modules/kc-zobowiazania/czesc-03-dowody-strategia-referencje.md
-210c7e1d0d7afde6d685480d4e0bbad10e018fadf95dd6b0742ee1430e73305e  ./modules/kc-zobowiazania/czesc-04-aneks-d-sluzebnosci.md
+ac0664d10f85fa54bf835c1f2c41f52a84173cbb3470971ff975b8190c6e13c9  ./modules/kc-zobowiazania/czesc-04-aneks-d-sluzebnosci.md
 b14198d35be26190c292473e28f10e9c4e251b99ee461c2735cc60d42f047b30  ./modules/kc-zobowiazania/czesc-05-aneks-e-wywlaszczenie.md
 27f6572ee77a3a300acdbd923d03db19d58886e401a123cc4b322202cdb8f11a  ./modules/kc-zobowiazania/czesc-06-bezumowne-korzystanie.md
-0b958018d749df135cfa3739764c7cef6797e867c9a609d47a78d4e2499fc57c  ./modules/kc-zobowiazania/czesc-07-zameldowanie-wymeldowanie.md
-ba7aea473b8441c8c6d27abbdc817842e69b2c55c0f1f1abe5f19f556bd45573  ./modules/kc-zobowiazania/czesc-08-dzikie-mieszkanie-powiazania.md
+d3cdc888110b036418ed91dc79aeb2ce0fea34ff2d38e2cd0642d30bbac59389  ./modules/kc-zobowiazania/czesc-07-zameldowanie-wymeldowanie.md
+14bf1375fbb43a778298ba93c50f31fd32b2168cecdc52435b27369a2c1f35f2  ./modules/kc-zobowiazania/czesc-08-dzikie-mieszkanie-powiazania.md
 7670187b4ec3149f4b1fe771b2b7e08bd6dd6d9b66a6ca3f83cc226dc05eb948  ./modules/kro-rodzinne/czesc-01-malzenstwo-ustroj-konkubinat.md
-0ac4ef7b5e4746c30b37fb85db0f4040a2550b539d10276af314572395a2af5b  ./modules/kro-rodzinne/czesc-02-rozwod-separacja-eksmisja.md
+1def19908b03aff815f69a49d0c5f43b33c688300c3bc0683cd8e15d945764d3  ./modules/kro-rodzinne/czesc-02-rozwod-separacja-eksmisja.md
 f85badb26aec1f69db6e6dce053ae0fe5eedbabaf71e9ce40202ed870f599165  ./modules/kro-rodzinne/czesc-03-podzial-majatku.md
-1168f1d0823e39984a6cbcef81ee6ac259a7b31d71921a0eb0e1eea413a00f1a  ./modules/kro-rodzinne/czesc-04-alimenty.md
+e82ad77ca835b5032308fb66ca61074e54f8738f45bd70d3c5255066aa40160c  ./modules/kro-rodzinne/czesc-04-alimenty.md
 447ba8d111d64f717bd910e248ce60a553e878a349d7b78416090d16f774febb  ./modules/kro-rodzinne/czesc-05-pochodzenie-dziecka.md
 7f27c68bde44818067f23dc0a63f1845c527ec5ceac2486306602c5127ed95ff  ./modules/kro-rodzinne/czesc-06-rodzice-dzieci-wladza-ozss.md
 2af3f98f99746db9ba623f9dc35d28a3b27f54fd08bb19ebe9b9342067bc2c98  ./modules/kro-rodzinne/czesc-07-procedura-dowody-zmiana-danych.md
@@ -42,7 +42,7 @@ a84d5391605afee3923a8d25c952049bf40e91111f11b98963d3a721affcce97  ./modules/mod-
 5bf4d5f2b9978a6fd10c255518f9fb6038c1207cda78d1f2f4860140b405f29a  ./modules/mod-KPC-current-state-COV.md
 dca175db36e4bdb650e1de2ca7325f6ea8d2f32f25600118031005b51acd515d  ./modules/mod-KPC-egzekucja-windykacja.md
 b1f13d6f7a4d93c586fa6ddb890f176abf0f77abee5d0b7220d176077ddf8d33  ./modules/mod-KPC-nieproces-czesc-ogolna.md
-cc5957263381c069874148be9f668041412fba29d00fa5a810d411e6b1b615ba  ./modules/mod-KPC-prawomocnosc-granice-apelacji.md
+56d89dadf9ea559494f23749ff35e299c2cef71fc2e65a5d1d8d115e9a72af0c  ./modules/mod-KPC-prawomocnosc-granice-apelacji.md
 1b5a175be808de1a65172c09c237105dc2bc23650631b1026bd40b53bd95316d  ./modules/mod-KPC-uzupelnienie-pokrycia-2026.md
 7cb3087a8568bfe5034288550214d116e86c79b77777a7ca887136322f29581f  ./modules/mod-KRO-opieka-i-kuratela.md
 cf7676ac656c7fc0968e8f4a826036d57f4191db028898890c1b5bb373a55a1c  ./modules/mod-KRO-przysposobienie-adopcja-miedzynarodowa.md
@@ -124,7 +124,7 @@ bb30c8bebb82e54e73ded34b9cfc455f71fe60c854ae62b50b2336caa9731004  ./modules/mod-
 c88f4aa3f84f25eaf7d5648622abbc39a42e8a10fc649673794c08bdf97ec12b  ./modules/mod-ustawa-zastaw-rejestrowy.md
 c2ceadccfb6e358ec20768e9b941a08ceba1fb8b9c66d6947191afb2ec25f1db  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 ce5239152adb77bb66ef816bfe36bfff3e7761b98fbad4c1a19db0eb92531717  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-60b95edd7f1385a7fdcf27c13f09b925cfec2124a342e6378bc37b45e1fc696b  ./references/CHANGELOG.md
+4ba847df788b74132544f53d0169202af214e415fa5ca46e08f575f60aaebe12  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

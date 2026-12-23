@@ -13,8 +13,8 @@
 **"UPORCZYWE"** = wielokrotność + długotrwałość + nieustępliwość mimo sprzeciwu.
 → Orzecznictwo dotyczące "uporczywości mimo sprzeciwu": wywołaj `orzeczenia-sadowe-v2`
   z frazą: "uporczywość mimo sprzeciwu art. 190a KK stalking"
-  (punkt startowy do weryfikacji: SA Wrocław II AKa 18/14 — ⚠️ NIEZWERYFIKOWANE —
-  wyszukaj URL przed powołaniem w orzeczenia.ms.gov.pl)
+  (punkt startowy: SA Wrocław II AKa 18/14, SAOS 144449 — uporczywość to m.in.
+  trwanie w uporze mimo próśb i upomnień pokrzywdzonego lub innych osób)
 Brak dolnej granicy liczbowej — ważna intensywność i kontekst relacji.
 
 **FORMY NĘKANIA:**

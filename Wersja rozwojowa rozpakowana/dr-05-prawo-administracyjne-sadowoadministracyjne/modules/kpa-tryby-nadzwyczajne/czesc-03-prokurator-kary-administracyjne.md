@@ -46,7 +46,7 @@ nieobecne
     własnej WINY nie brała udziału W postępowaniu (art. 145 §1
     pkt 4) — wniesienie SPRZECIWU wymaga ZGODY strony
   → ⭐⭐⭐ WAŻNE orzecznictwo (wyrok NSA Z 23.05.2017, sygn. I OSK
-    2133/15): prokurator NIE jest UPRAWNIONY do wniesienia
+    2133/15; potwierdzone wtórnie: rp.pl, 2026-12-23; CBOSA niedostępna): prokurator NIE jest UPRAWNIONY do wniesienia
     sprzeciwu OD postanowienia — sprzeciw PROKURATORA może
     DOTYCZYĆ TYLKO decyzji (⭐ powiązanie Z rozróżnieniem decyzja
     vs postanowienie, mod-KPA-decyzja-i-odwolanie.md)

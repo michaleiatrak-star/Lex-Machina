@@ -1,11 +1,11 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-923d8cc137e9ab24918ff3a82ce5388581b83e11007aefdf72d27270621469dc  ./SKILL.md
+769a1d462fb696171abddcbc7124893fb709f3e4cf30df3e1a8820b22b8a5eb7  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 9b201bdee10ad476a9f11e86b9eec2b6c074e8dc7bc0f7dad6fedc976a3d61e8  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
 c07fe8367fe79ca5c5e2b5338523373f221a16a7a6f88eea95cda4bd7a825653  ./krajowe/analiza-sadowa-v6/references/koszty-terminy.md
 03387966091f8971957704fd7ff5ff7b4d2c7b445780603f74aa397b50b9abc6  ./krajowe/analizator-dowodow-v3/PRAWO-PL.md
-acdfd2bcbbd2d2e5d58b1768117d4c6db4d4616d466b5b3ff7beb6a1c261f65f  ./krajowe/analizator-dowodow-v3/modules/MD3b-walidacja-prawna.md
+00cfd02db45b2068193ea5c59274b637ed42d023c9bc534ab9872861e4b30387  ./krajowe/analizator-dowodow-v3/modules/MD3b-walidacja-prawna.md
 d179ce260f39aa23ac54b88e32e1edde494b16c7dc2d19ff284ab93279d97a19  ./krajowe/analizator-dowodow-v3/modules/MP10-koszty.md
 ffffd5a6493012dad6d2c6c77616492d2b121a3ac2ae709f06e86d984c9caba0  ./krajowe/analizator-dowodow-v3/modules/MP11-rodo-cyber.md
 d7147c91e7aa00a0dcdb3e193e46ed7c33e7de8ef3e82aa8d1b074383195ce26  ./krajowe/analizator-dowodow-v3/modules/MP12-terminy.md
@@ -33,7 +33,7 @@ e3bb31ad4722ffa34ce46abf3576caeabd6da79d570fbd0e7ba65de434e3225d  ./krajowe/pism
 d971bc80ac9378712767e50acd479da92249351e9980642c20b740f30d948d7f  ./krajowe/pisma-procesowe-v3/references/W3-PODMIOT-GATE.md
 9186aad0ab89018b43573c5ec4be46c1d57af0ff439ef87c26604e413e4b5e04  ./krajowe/pisma-proste-v2/PRAWO-PL.md
 21a0fcdd44231787535689ef7850a675d1ee3a5c9f5f5279239461467d9a7398  ./krajowe/pisma-proste-v2/references/M6-oplaty.md
-e0c049508845e49793b35bbfa34cf49b1c7906b48054657f56d0574bd6b45f0a  ./krajowe/pisma-proste-v2/references/PODSTAWY-PISM-PROSTYCH.md
+f1320e649403bdae971556db3e09e4f8d3fa0d6606d13194be235a4eefcab09d  ./krajowe/pisma-proste-v2/references/PODSTAWY-PISM-PROSTYCH.md
 e07cc667d67e7e8f20779423a360a4d248c5dd77a6ba1bd0e0ce17cfa660ad6a  ./krajowe/pisma-proste-v2/references/SPA-sprzeciw.md
 d4ebe88ae828c795301dd559965d2ba0299a9d1500b804693f0a4e12558a61a2  ./krajowe/pisma-proste-v2/references/SPB-zarzuty.md
 2b13c22ad236d74381cbc5d55acdcbd454bcd18d2ae8ae952b160c16935aabc1  ./krajowe/pisma-proste-v2/references/SPF-SPG.md
@@ -60,4 +60,4 @@ a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-96825eaaebae78c869005961e45c65c50947d3b4e5a3c1cb4c122c331ebbc72a  ./references/CHANGELOG.md
+a0a95cd31de1e524e603ed63d4d635185851defcd376b372e1dbd159bd14b7d7  ./references/CHANGELOG.md

@@ -2,13 +2,13 @@
 a052073321863b4fdcd31f7689e1f89f51a749e042b225b6da3670931664aadb  ./MAPA-AKTOW.md
 687e3e36469ed053dad761ac32adaaf36eec02dfa06025f7fa1c1e7077d4bf94  ./MAPA-POKRYCIA.md
 5bb12ce059b79b514a3d11ba63efd201748c8e3a064a8f97bf576eace6a83782  ./PORTABILITY-MANIFEST.md
-5dcc264092a1e594bb4e66e82b5678ba46a919a291598c2054d329de055b95cc  ./SKILL.md
+737773f41015f772e7e2a169f734fb49be29ba03ce910e65283bdc3267d0385f  ./SKILL.md
 dfbd82b2f3718b3eba676744377bc605b44deb9cbe2e613da76bba1e41606489  ./WZORY-URZEDOWE.md
 5681f9c71bd5ec9f182f0618b4a75d9711a50f1d57cb6788f5a98b5b4603e99b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
 8cdde8fbc5dbbeaa0283c13c1499b968ec812dd790faec97e4b184d174865dd2  ./modules/mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa.md
 41ffcab6e1689eb969eb66ff7fc8c5d8dca1b0de42d61a09b46987b677399768  ./modules/mod-MPZP-WZ-planowanie-przestrzenne.md
-e6f681c68966a472d1088ca98fdc3efefcaf4a33c14408e62cdc106f491d07a7  ./modules/mod-UDP-strefy-platnego-parkowania.md
+082a7a6b4758e45bcdadfc16557dd22c7874224dbe84a5f51af07dd81221d419  ./modules/mod-UDP-strefy-platnego-parkowania.md
 973d2bd0b4ca917584b2541b827b208e5ab981804f3f2dd104176e792ec4a8ac  ./modules/mod-akty-porzadkowe-bezpieczenstwo-lokalne.md
 7d24c6696e28b2e9078f6094942667ddb0631b90ee0806b3fb7ce9264b00cfc6  ./modules/mod-dzienniki-urzedowe-BIP-publikacja.md
 9c807857d649914eca6205eb1c1525a268702d7b304080dffc14a886a24dd473  ./modules/mod-kontrola-administracji-inspekcje.md
@@ -28,4 +28,4 @@ ce06fa19b4359bc60a65de8a552a39e2380acf49be2305f454ac9fe3a61678f3  ./modules/mod-
 3fd68b3e52b42c8f8b85bca989fc0373c94d316cf9f9baa4281126058a0f9f2f  ./modules/mod-ustawa-zarzadzanie-kryzysowe.md
 83dcb93286a7e38822992025adf37941630f38867bc400af7fb98027651f78c3  ./modules/mod-wojewoda-administracja-rzadowa-current-state-COV.md
 edca8a063df1eae4f6d90af8187afac49d80432108006c69bcfac494137306e7  ./modules/mod-zwiazki-metropolitalne.md
-72c49b75f51b7fb577edd7d3c0aa727183f349d7029e2513f898dae4c05dc278  ./references/CHANGELOG.md
+1ba167dc94d1d0f838802dcb9a9b78233339b9ff93f8276320286431769e8ec1  ./references/CHANGELOG.md

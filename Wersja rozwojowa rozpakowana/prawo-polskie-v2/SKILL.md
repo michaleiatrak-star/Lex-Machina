@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.201"
+version: "6.202"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.201 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
+  Wersja bieżąca: 6.202 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
+  6.201 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
   6.200 (2026-12-23): Zmiany po t.j. odnotowane w nagłówkach: 2026/1077, 2026/1605, 2026/1728 (ELI 2026-12-23)
   6.199 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23
   6.198 (2026-12-23): inspekcja 155 modułów i map z ELI 2026-12-23: poprawki terminów, kar, właściwości, organów, numerów t.j.
@@ -24,7 +25,6 @@ changelog: |
   6.191 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
   6.190 (2026-12-22): Porządki licencyjne: NOTICE (własna adaptacja commercial-legal-pl, ustalenia o API z prawo-pl-eli), teksty licencji Apache-2.0 i MIT, uzupełniona atrybucja
   6.189 (2026-12-22): Jedna odpowiedź użytkownika zamyka zatrzymanie: PRE-W2 GATE-STOP i CHECKPOINT-W2 nie zadają tego samego pytania drugi raz
-  6.188 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

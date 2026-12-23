@@ -71,8 +71,10 @@ Art. 54 ust. 5 — dodatek wiejski 10% wynagrodzenia zasadniczego (wieś lub
 
 ⚠️ Składniki wynagrodzenia wymienia art. 30 ust. 1; JST może podwyższać stawki
   (art. 30 ust. 10), ale ust. 6 nie daje podstawy do tworzenia nowych
-  składników. Orzeczenie SA Warszawa III APa 89/05 (zamknięty katalog) —
-  🟨 NIEZWERYFIKOWANE, przed powołaniem sprawdź w orzeczenia-sadowe-v2.
+  składników. Wyrok SA Warszawa z 12.07.2005, III APa 89/05 dotyczy wynagrodzenia
+  zasadniczego jako jedynego obowiązkowego składnika płacy (tak cytują go SN
+  II PK 273/11 i VII Pa 313/15), nie zamkniętego katalogu z KN — nie powołuj
+  na tę tezę.
   Minimalne stawki: rozporządzenie ministra ds. oświaty w porozumieniu z
   ministrem ds. pracy (art. 30 ust. 5 pkt 1).
 ```

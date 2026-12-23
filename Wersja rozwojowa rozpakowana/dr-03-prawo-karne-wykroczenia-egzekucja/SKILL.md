@@ -1,6 +1,6 @@
 ---
 name: dr-03-prawo-karne-wykroczenia-egzekucja
-version: "3.115"
+version: "3.116"
 description: "Prawo karne, wykroczenia i egzekucja: KK, KPK, KKW, KW, KPW, KKS, kwalifikacja karnomaterialna, tryby ścigania i wykonanie orzeczeń."
 dependencies:
   requires:
@@ -149,7 +149,7 @@ AUDIT-JOURNAL.md`.
 > ⚡ NOWY 2026-08-04: mod-podmiana-czesci-naprawa-oszustwo — na
 > żądanie użytkownika: art. 286 KK (oszustwo — z realnym wyrokiem
 > SAOS II K 282/16, mechanik zamontował używane części zamiast
-> nowych dostarczonych przez klienta), art. 284 KK (przywłaszczenie
+> nowych kupionych na koszt klienta), art. 284 KK (przywłaszczenie
 > oryginalnej części), ścieżka karna/cywilna
 > ⚡ NOWY 2026-08-04: mod-przerobki-modyfikacje-pojazdow — na żądanie
 > użytkownika: odblokowanie hulajnóg elektrycznych (projekt ustawy

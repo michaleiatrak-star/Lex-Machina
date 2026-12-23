@@ -196,10 +196,11 @@ DEFINICJE USTAWOWE (art. 115 §5–6 KK):
   "Definicje mienia znacznej wartości (powyżej 200 tys. zł) i mienia
   wielkiej wartości (powyżej 1 mln zł) pozostają zamrożone od 2010 roku."
   → Brak nowelizacji art. 115 §5-6 KK w toku (stan 06.2026).
-  → Spór doktrynalny o waloryzację wg "najniższego wynagrodzenia" (art. 115
-    §8 KK odsyła do KP) NIE jest stosowany w praktyce — sądy stosują
-    sztywne kwoty 200 000 zł / 1 000 000 zł (orzecznictwo SN, m.in. V KK 33/05
-    interpretowane RESTRYKTYWNIE — kwota nominalna, nie krotność płacy minimalnej)
+  → Progi są kwotowe wprost z ustawy (art. 115 §5 i §6 KK: „przekracza
+    200 000 złotych” / „1 000 000 złotych”), nie jako krotność płacy
+    minimalnej; art. 115 §8 KK jest uchylony (t.j. Dz.U. 2026 poz. 1342,
+    ELI 2026-12-23). ⚠️ Powoływanego tu wcześniej V KK 33/05 nie
+    znaleziono w bazie SN, SAOS ani w sieci — nie powołuj
   web_search: "mienie znacznej wartości art 115 KK nowelizacja 2026" (re-check rocznie)
 
 Skutki kwalifikacji:

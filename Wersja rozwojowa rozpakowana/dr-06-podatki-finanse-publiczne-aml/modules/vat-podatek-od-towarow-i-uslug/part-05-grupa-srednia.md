@@ -316,9 +316,9 @@ WYŁĄCZENIE STOSOWANIA (art. 32 ust. 5): przepis NIE MA zastosowania,
   organów PODATKOWYCH (nie WPROST do podatników), PODATNICY SĄ
   obowiązani STOSOWAĆ tę regułę SAMODZIELNIE przy USTALANIU podstawy
   opodatkowania DLA częściowo ODPŁATNYCH świadczeń NA rzecz
-  PRACOWNIKÓW — ⚠️ [NIEWERYFIKOWANE BEZPOŚREDNIO] sygnatura WYMAGA
-  potwierdzenia W orzeczenia.nsa.gov.pl PRZED powołaniem W piśmie
-  procesowym, ZGODNIE z regułami PRAWO-HARDGATE
+  PRACOWNIKÓW — potwierdzone wtórnie: inforlex.pl i cytat w EUREKA
+  (0111-KDIB3-1.4012.325.2022.1.KO), 2026-12-23; CBOSA niedostępna,
+  PRZED powołaniem W piśmie procesowym odczytaj pełny tekst
 ```
 
 ### 6.6. Art. 101–102 — korekta informacji podsumowującej VAT-UE

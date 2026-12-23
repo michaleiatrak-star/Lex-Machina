@@ -142,7 +142,7 @@ ręcznie — nie ma testu, który by tego pilnował.
 >   wyłączenie sędziego**, zwrot zaliczki, wynagrodzenie biegłego.
 > - **Wyjątek bez zażalenia:** oddalenie żądania wyłączenia zgłoszonego
 >   przez samego sędziego (a nie przez stronę) — niezaskarżalne
->   (uchwała SN III CZP 33/69, podtrzymana w późniejszym orzecznictwie).
+>   (uchwała SN z 20.06.1969, III CZP 33/69; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: I ACa 522/24 (SAOS), 2026-12-23).
 > Przed sporządzeniem zażalenia **zawsze ustal, którego postanowienia
 > dotyczy** i sprawdź właściwy przepis (art. 394 §1 / 394¹ᵃ §1 / 394² §1
 > KPC) zamiast zakładać domyślnie sąd wyższej instancji.

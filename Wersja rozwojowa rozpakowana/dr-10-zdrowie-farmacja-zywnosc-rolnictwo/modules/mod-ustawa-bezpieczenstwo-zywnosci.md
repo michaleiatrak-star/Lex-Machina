@@ -116,7 +116,7 @@ UPRAWNIENIA INSPEKTORA:
   □ Żądanie dokumentacji HACCP/GHP/GMP, rejestrów, ksiąg
   □ Przesłuchiwanie pracowników — MOŻE odbywać się BEZ OBECNOŚCI
     pracodawcy, jeśli inspektor uzna to za konieczne
-  □ ⚠️ POTWIERDZONE ORZECZNICTWEM (NSA, II GSK 26/22, 2026): żądanie
+  □ ⚠️ POTWIERDZONE ORZECZNICTWEM (NSA, 12.06.2025, II GSK 26/22; potwierdzone wtórnie: mgr.farm, 2026-12-23; CBOSA niedostępna): żądanie
     znacznej ilości próbki (np. 2 litry płynu, po 1000 ml na produkt)
     NIE JEST "konfiskatą towaru" tylko uzasadnionym poborem próbek —
     argument przedsiębiorcy o "konfiskacie" ODRZUCONY przez sąd,

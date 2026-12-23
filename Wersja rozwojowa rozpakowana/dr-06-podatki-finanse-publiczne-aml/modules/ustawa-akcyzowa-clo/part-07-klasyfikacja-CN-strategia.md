@@ -62,7 +62,11 @@ ART. 87 KKS — OSZUSTWO CELNE: towar ZOSTAŁ ZGŁOSZONY, ale ma INNE CECHY
       — wystarczy samo naruszenie reguł obrotu (np. ominięcie kontyngentu)
   §3: mała wartość (5-200-krotność minimalnego wynagrodzenia) — łagodniej
   §4: poniżej progu ustawowego — wykroczenie skarbowe
-  "Wprowadzenie w błąd" (SN, V KK 377/04): umyślne wywołanie u organu
+  "Narażenie na uszczuplenie" (SN, 28.01.2005, V KK 377/04): stworzenie wysokiego
+    stopnia prawdopodobieństwa, że należność nie zostanie pobrana albo zostanie
+    uiszczona w kwocie niższej; skutek nie musi nastąpić (tekstu brak w bazie SN;
+    potwierdza II K 525/12, SAOS, 2026-12-23)
+  "Wprowadzenie w błąd" (wykładnia doktrynalna, bez orzeczenia): umyślne wywołanie u organu
     celnego nieadekwatnej oceny okoliczności istotnych dla wymiaru
     należności — obejmuje też PODANIE NIEZGODNYCH danych lub ZATAJENIE
     stanu rzeczywistego (analogia do art. 92 KKS)

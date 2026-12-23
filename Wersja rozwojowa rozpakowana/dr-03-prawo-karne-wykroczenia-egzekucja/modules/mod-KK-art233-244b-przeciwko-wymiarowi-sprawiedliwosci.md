@@ -124,7 +124,8 @@ ODPOWIEDZIALNOŚĆ KARNĄ — nie jest to kontratyp ani okoliczność
   uniknięciu tej odpowiedzialności) — NIE jest wymagany zamiar
   BEZPOŚREDNI ani PEWNOŚĆ (orzecznictwo SN: wyrok z 5.02.1973 r., I KR
   340/72; wyrok z 4.12.2007 r., IV KK 276/07;
-   oba: ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem)
+   oba: teksty poza bazą SN; daty i tezy potwierdzone cytowaniem:
+   IV K 465/10 i II AKa 168/15 (SAOS), 2026-12-23)
 □ ⭐ Świadomość NIE MUSI mieć charakteru DOKŁADNEJ wiedzy o RODZAJU i
   OKOLICZNOŚCIACH popełnionego przestępstwa — WYSTARCZY samo
   PRZEWIDYWANIE, że KONKRETNA osoba dopuściła się JAKIEGOŚ czynu
@@ -489,4 +490,6 @@ TERYTORIALNYM:
 > ta sama ucieczka jako przesłanka zaostrzenia kary za przestępstwo
 > drogowe), ale mają różną podstawę prawną i różny reżim odpowiedzialności.
 > Źródła zbieżne: arslege.pl, lexlege.pl, dlajurysty.pl, standardyprawa.pl,
-> orzeczenie VI Ka 526/16 (Portal Orzeczeń SO Warszawa-Praga).
+> SO Warszawa-Praga, wyrok z 22.07.2016, VI Ka 526/16 (SAOS 237752):
+> art. 44 ust. 1 pkt 4 PRD nie karze samego odjechania z miejsca zdarzenia,
+> lecz odjechanie bez podania danych NA ŻĄDANIE osoby uczestniczącej.

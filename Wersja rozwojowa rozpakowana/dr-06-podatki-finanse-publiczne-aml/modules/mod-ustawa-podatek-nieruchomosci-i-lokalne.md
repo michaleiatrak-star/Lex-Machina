@@ -227,7 +227,8 @@ użytkownika — dotąd CAŁKOWICIE nieobecny temat)
   budowle wchodzące W SKŁAD obiektu infrastruktury USŁUGOWEJ
   będącego TERMINALEM TOWAROWYM — ⚠️ WSA WE WROCŁAWIU (wyrok z
   27.05.2026, sygn. I SA/Wr 167/26, NA dzień weryfikacji
-  NIEPRAWOMOCNY) PRZYJĄŁ WĄSKĄ interpretację — infrastruktura
+  NIEPRAWOMOCNY) PRZYJĄŁ WĄSKĄ interpretację (skutek wg omówienia Deloitte,
+  22.07.2026; CBOSA niedostępna 2026-12-23) — infrastruktura
   kolejowa ZNAJDUJĄCA SIĘ na TERENIE terminali towarowych NIGDY nie
   BĘDZIE mogła korzystać ZE zwolnienia, MIMO spełnienia WSZYSTKICH
   innych przesłanek USTAWOWYCH — ⭐ KOMENTATORZY (Deloitte) OCENIAJĄ

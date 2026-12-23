@@ -1,6 +1,6 @@
 ---
 name: orzeczenia-sadowe-v2
-version: "2.44"
+version: "2.45"
 type: executive-analiza
 status: production
 compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_code_execution, optional_document_and_interactive_ui"
@@ -981,8 +981,10 @@ kierunki, kategoryzuj wyłącznie wg Fazy 2 (Kat. 3A/3B linia większościowa/mn
 
 ⛔ Klasa błędu (2026-10-13, aplikacja 0.1.27): prawdziwa sygnatura WSA
 (II SAB/Po 175/26, bezczynność w udostępnieniu informacji publicznej) podana
-jako orzeczenie o halucynacjach AI pełnomocnika — treść dopisana z pytania,
-nie z pobranego dokumentu.
+jako orzeczenie o halucynacjach AI pełnomocnika — rola pełnomocnika dopisana
+z pytania, nie z pobranego dokumentu (wyrok wspomina o AI ubocznie i w odniesieniu
+do pism samej skarżącej; potwierdzone wtórnie: pawelkowalski.ai, 2026-12-23;
+CBOSA niedostępna).
 
 Przed przedstawieniem każdego orzeczenia jako trafienia:
 

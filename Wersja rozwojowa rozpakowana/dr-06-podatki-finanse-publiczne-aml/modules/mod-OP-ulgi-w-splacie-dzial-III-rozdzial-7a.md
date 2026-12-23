@@ -168,16 +168,16 @@ REŻIMY POMOCOWE
   I SA/Sz 395/18 — uchylenie decyzji obu instancji odmawiających
   przedsiębiorcy umorzenia; sąd wytknął m.in. naruszenie art. 120, 121,
   124, 127, 187, 191 i 210 Op. obok błędu kwalifikacji pomocowej
-  [⚠️ RZĄD 3 — pit.pl; teza spójna z pozostałymi źródłami, przed
-  powołaniem w piśmie zweryfikuj sygnaturę w CBOSA].
+  [potwierdzone wtórnie: pit.pl, infor.pl, 2026-12-23; CBOSA niedostępna].
 
 ⭐⭐⭐ RELACJA 67a ↔ 67b — PODSTAWA MATERIALNOPRAWNA DECYZJI:
   gdy ulga dla przedsiębiorcy stanowi pomoc de minimis, podstawą
   materialnoprawną rozpoznania wniosku jest **art. 67b § 1 pkt 2**, a
   art. 67a znajduje zastosowanie JEDYNIE w zakresie katalogu RODZAJÓW
-  ulg. Wskazanie w decyzji samego art. 67a jako podstawy jest wadą
-  konstrukcyjną decyzji [NSA, wyrok z 5.03.2024, **III FSK 4790/21** —
-  RZĄD 2, inforlex.pl; sprawa o umorzenie podatku od nieruchomości,
+  ulg [NSA, wyrok z 5.03.2024, **III FSK 4790/21** — RZĄD 2,
+  inforlex.pl; teza redakcyjna, skarga kasacyjna oddalona]. Wniosek
+  własny modułu, nie teza wyroku: wskazanie w decyzji samego art. 67a
+  jako podstawy jest wadą decyzji [sprawa o umorzenie podatku od nieruchomości,
   organ I instancji: burmistrz].
   ⛔ ODWROTNIE TEŻ: powołanie art. 67b § 1 pkt 2 NIE ZWALNIA organu z
   obowiązku zbadania przesłanek „ważnego interesu podatnika" i „interesu
@@ -488,7 +488,7 @@ ROZDZIAŁU)
 | Uznanie administracyjne — spełnienie przesłanek nie gwarantuje ulgi | **RZĄD 1** | mazowieckie.kas.gov.pl (Drugi Mazowiecki US, sekcja „Pomoc publiczna") |
 | NSA III FSK 4790/21 — podstawa materialnoprawna art. 67b § 1 pkt 2 | RZĄD 2 | inforlex.pl (treść uzasadnienia) |
 | Art. 67b § 1 pkt 2 nie zwalnia z badania przesłanek z art. 67a | RZĄD 2A | lex.pl |
-| WSA Szczecin I SA/Sz 395/18 — zakaz automatycznego szufladkowania | ⚠️ RZĄD 3 | pit.pl — **przed powołaniem w piśmie zweryfikuj sygnaturę w CBOSA** |
+| WSA Szczecin I SA/Sz 395/18 — zakaz automatycznego szufladkowania | RZĄD 3 | potwierdzone wtórnie: pit.pl, infor.pl, 2026-12-23; CBOSA niedostępna |
 | Metryka rozporządzenia o właściwości organów w sprawach ulg | **RZĄD 1** | ELI, t.j. Dz.U. 2026 poz. 152 (rozp. MF z 22.08.2005), zm. 2026/1247; § 15 |
 
 ⚠️ **MONITORING:** Dz.U. 2026 poz. 846 (nowelizacja Op., wejście 1.10.2026)

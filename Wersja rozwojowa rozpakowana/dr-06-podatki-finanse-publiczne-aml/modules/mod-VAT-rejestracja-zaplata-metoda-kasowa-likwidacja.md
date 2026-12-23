@@ -144,8 +144,11 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   oraz I SA/Łd 417/20 z 27.11.2020 (przywrócenie do rejestru na
   podstawie art. 96 ust. 9j). Linia zgodna też z wcześniejszym
   wyrokiem NSA z 25.06.2012, I FSK 1370/11, oraz szeregiem wyroków WSA
-  z 2019-2020 (Gdańsk I SA/Gd 558/19 i 392/19, Wrocław I SA/Wr 1164/19,
-  Gliwice I SA/Gl 592/19, Olsztyn I SA/Ol 744/19).
+  z 2019 (Gdańsk I SA/Gd 392/19 — czynność materialno-techniczna, ale
+  z obowiązkiem pisemnego zawiadomienia; Gliwice 1.08.2019,
+  I SA/Gl 592/19). I SA/Gd 558/19, I SA/Wr 1164/19, I SA/Ol 744/19:
+  ⚠️ nie znaleziono poza modułem 2026-12-23 (CBOSA niedostępna) —
+  sprawdź przed powołaniem.
 
 ⛔ KONSEKWENCJA PROCESOWA — TO JEST PUŁAPKA:
   skoro to nie decyzja, to ŚRODKIEM nie jest odwołanie w trybie Ordynacji,

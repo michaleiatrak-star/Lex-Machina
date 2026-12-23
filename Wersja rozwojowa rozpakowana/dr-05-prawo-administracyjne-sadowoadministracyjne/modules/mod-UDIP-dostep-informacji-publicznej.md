@@ -61,7 +61,7 @@ Odwołanie od decyzji odmownej:   do organu wyższego stopnia (np. SKO) — KPA,
 Wniosek o ponowne rozpatrzenie:  TYLKO gdy brak organu wyższego stopnia (art. 127 § 3 KPA)
 Skarga do WSA na decyzję:        30 dni od doręczenia decyzji ostatecznej (art. 53 § 1 PPSA)
 Skarga do WSA na bezczynność:    BEZ ponaglenia — UDIP go nie przewiduje, a KPA stosuje się tylko do
-                                  decyzji (NSA III OSK 2753/24, 19.03.2025; 🟨 snapshot); (nie ma sztywnego terminu
+                                  decyzji (NSA III OSK 2753/24, 19.03.2025; potwierdzone wtórnie: inforlex.pl, 2026-12-23; CBOSA niedostępna); (nie ma sztywnego terminu
                                   — składaj gdy organ nie odpowiada po rozsądnym czasie)
 ```
 
