@@ -91,7 +91,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-22 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-22 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-23 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-23 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -127,7 +127,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/465 | — | — | 1 |
 | DU/2026/524 | DU/2026/605 (od 2026-05-21), DU/2026/646 (od 2026-05-29), DU/2026/1161 (od 2026-10-02), DU/2026/1347 (od 2026-10-17), DU/2026/1709 (od 2026-12-31) | — | 19 |
 | DU/2026/538 | DU/2026/781 (od 2026-07-01), DU/2026/912 (od 2026-07-31), DU/2026/864 (od 2026-10-01) | — | 12 |
-| DU/2026/619 | DU/2026/1605 (od 2028-01-01) | — | 2 |
+| DU/2026/619 | DU/2026/1754 (od 2027-01-01), DU/2026/1605 (od 2028-01-01) | — | 2 |
 | DU/2026/663 | — | — | 9 |
 | DU/2026/670 | DU/2026/1097 (od 2026-09-02), DU/2026/1157 (od 2026-09-16), DU/2026/875 (od 2027-01-01) | — | 9 |
 | DU/2026/795 | — | — | 10 |
@@ -137,7 +137,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/1305 | — | — | 1 |
 | DU/2026/1315 | DU/2026/1556 (od 2026-12-10), DU/2026/1686 (od 2028-01-01) | — | 18 |
 | DU/2026/1324 | DU/2026/1604 (od 2027-01-01) | — | 2 |
-| DU/2026/1328 | DU/2026/1605 (od 2028-01-01) | — | 5 |
+| DU/2026/1328 | DU/2026/1754 (od 2027-01-01), DU/2026/1605 (od 2028-01-01) | — | 5 |
 | DU/2026/1335 | DU/2026/1358 (od 2026-11-03), DU/2026/1632 (od 2026-12-22) | — | 6 |
 | DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 11 |
 | DU/2026/1389 | — | — | 8 |

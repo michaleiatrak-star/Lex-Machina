@@ -1,8 +1,8 @@
 1cfcbb1675d9d29c5a7e399b728132be59b8ba6b26eb66d3e10909e428718630  ./KATALOG-TJ.md
-8cd970061c55571a9b356a0b3efa59df8460007425c6ac307b70960cd7019ae7  ./MAPA-AKTOW.md
+9c50678aa0c8e21cd480fe39dc1d3ace2b8c7afcbedac272c8ffb6a6834629c2  ./MAPA-AKTOW.md
 95f14c1525e87df46e74336bef9c072d7bcab6f3402ce19fac9afa63a168f60f  ./MAPA-POKRYCIA.md
 c1cccf7db6d09928c5aff063b7fc990028daab838a0ccdc59172a89cf87697ae  ./PORTABILITY-MANIFEST.md
-b9f728426f63985733e4f8352b17e2e98a9dd78eb7b5ba2475f449e53a5268cd  ./SKILL.md
+35cec92305160bb59de2559b288e4a8d6fae5779c7beeb5f80d157c2f403f1ae  ./SKILL.md
 140fda3fa68efee42319e985a34679933da878d0cc982baf1a14723cb321b8a5  ./WZORY-URZEDOWE.md
 dadfd03f05260f342babd23ca2b3d81f948c1568f131cd5e8a8637cfeb7bab5c  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -17,4 +17,4 @@ fae50afef3cf0bc2759c9f1c8ae0f42dba4a5fbed5f15e7de2d1735057c662f3  ./modules/mod-
 7849dc5b7e73ff838acd236b5cd66b08d96bb93b498a1e9f06b91eae22e6601e  ./modules/mod-ustawa-dostepnosc-produktow-uslug-EAA.md
 5d6c216d5914a37af75b4633abbf877c9d41ca27347555c65c53eb3f8a4e4f0d  ./modules/mod-ustawa-nauczyciele-uczelnie.md
 afcb4291e6f0106c7f592cd7d42913315ef064323176a3b4cace2efea60522ac  ./modules/mod-ustawa-sygnalisci.md
-27fbb1855f700d2a81318b727d83008a7f44a8fc623256d950beb1dc31916a9e  ./references/CHANGELOG.md
+8b975409fbdb3bb1dcb3698bbfdffbdcc57195d7eb9357d009b8165356d32729  ./references/CHANGELOG.md

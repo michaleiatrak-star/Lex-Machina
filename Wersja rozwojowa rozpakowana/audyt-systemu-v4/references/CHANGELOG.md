@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.313 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23
 - 6.312 (2026-12-23): T15: przy niedostępnym ELI kończy po serii nieudanych połączeń (kod 2, ELI_NIEDOSTEPNE) zamiast czekać na każdy rocznik osobno; chwilowe 404/5xx dalej ponawiane
 - 6.311 (2026-12-23): przegląd modułów, partia 12: rachunkowość, akcyza, KRO, meldunek, służebności, KPA, PZP
 - 6.310 (2026-12-23): Przegląd modułów 105-137 z ELI: spadki, przysposobienie, opieka, broń, DPSK, PIP, KPA nieważność, płatności gotówkowe, PZP, ZRID, kaucje, zwierzęta
