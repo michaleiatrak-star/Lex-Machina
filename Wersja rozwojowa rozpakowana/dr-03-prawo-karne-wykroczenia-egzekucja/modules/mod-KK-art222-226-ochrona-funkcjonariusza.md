@@ -19,18 +19,22 @@ służbowych?
 ├─ TAK → art. 226 §1 KK → grzywna, ograniczenie wolności lub do roku
 │  — ⚠️ ŚCIGANIE Z URZĘDU (różnica kluczowa od art. 216 — zniewaga
 │  "zwykła" jest prywatnoskargowa, TU ściganie z urzędu ze względu na
-│  ochronę autorytetu instytucji publicznych, nie tylko czci osoby)
+│  ochronę autorytetu instytucji publicznych, nie tylko czci osoby);
+│  czyn wywołany niewłaściwym zachowaniem funkcjonariusza → sąd MOŻE
+│  nadzwyczajnie złagodzić karę lub odstąpić od niej (§2 w zw. z art. 222 §2)
 │
 └─ Znieważenie konstytucyjnego organu RP (Sejm, Senat, Prezydent, Rada
    Ministrów, Trybunał Konstytucyjny, Sąd Najwyższy, Naczelny Sąd
-   Administracyjny, sądy, Trybunał Stanu) w związku z jego działalnością
+   Administracyjny, sądy, Trybunał Stanu) lub jego poniżenie — PUBLICZNIE
    → art. 226 §3 KK → grzywna, ograniczenie wolności lub do 2 lat
    (surowsze niż §1 — ochrona godności URZĘDU jako instytucji, nie
    konkretnej osoby piastującej stanowisko)
 ```
 
 ⚠️ **Znieważenie POZA pełnieniem obowiązków** (np. funkcjonariusz
-prywatnie, nie w mundurze/na służbie) → wraca do reżimu ogólnego z
+prywatnie, nie w mundurze/na służbie) → najpierw art. 231a KK: ochrona
+funkcjonariusza działa także, gdy zamach podjęto z powodu wykonywanego
+zawodu lub zajmowanego stanowiska; dopiero bez tego związku — reżim ogólny z
 art. 216 KK (prywatnoskargowy) — patrz `mod-KK-art212-216-przeciwko-czci.md`.
 
 ---

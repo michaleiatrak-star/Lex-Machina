@@ -30,8 +30,9 @@ START: Czy działanie sprawcy było odpowiedzią na BEZPOŚREDNI, BEZPRAWNY
 ZAMACH na jakiekolwiek dobro chronione prawem (własne lub cudze)?
 │
 ├─ NIE — zamach już się zakończył (napastnik uciekał) LUB jeszcze się nie
-│  rozpoczął (uderzenie "na wszelki wypadek") → obrona konieczna NIE
-│  przysługuje w ogóle — to zwykłe przestępstwo (naruszenie nietykalności/
+│  rozpoczął (uderzenie "na wszelki wypadek") → brak PEŁNEGO kontratypu
+│  z §1; sprawdź najpierw eksces ekstensywny (niżej, §2–§3), a gdy nie
+│  zachodzi (odwet, brak związku z zamachem) — to zwykłe przestępstwo (naruszenie nietykalności/
 │  uszkodzenie ciała/zabójstwo, wg skutku)
 │  ⚠️ Częsty błąd: "obrona" po ustaniu zamachu (odwet) ≠ obrona konieczna
 │

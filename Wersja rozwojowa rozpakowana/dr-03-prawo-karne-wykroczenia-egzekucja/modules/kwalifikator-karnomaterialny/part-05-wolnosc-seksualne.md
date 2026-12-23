@@ -188,12 +188,17 @@ INNE PRZESTĘPSTWA W ROZDZIALE XXV:
         odpowiada za JEDNO przestępstwo, nie zbieg kumulatywny
     GRANICA z art. 189a KK (handel ludźmi): jeśli sprawca stosuje
         PRZEMOC, GROŹBĘ, PODSTĘP lub wykorzystuje KRYTYCZNE POŁOŻENIE
-        ofiary przy werbowaniu → wykracza poza art. 204, kwalifikacja
-        jako handel ludźmi (zbrodnia, od 3 lat) — sprawdź ZAWSZE ten
-        próg, to częsty błąd niedoszacowania wagi czynu
-    CECHA CIĄGŁOŚCI: proceder musi mieć charakter POWTARZALNY, nie
-        jednorazowy/incydentalny — jednorazowe podwiezienie kogoś do
-        klienta NIE wypełnia znamion kuplerstwa
+        ofiary i doprowadza ją do prostytucji → art. 203 KK (§1 zależność/
+        krytyczne położenie: 1–10 lat; §2 przemoc/groźba/podstęp: 2–15 lat);
+        handel ludźmi (zbrodnia, od 3 lat) wymaga ponadto werbowania,
+        transportu, przekazywania, przyjmowania itp. w celu wykorzystania
+        (art. 115 §22) — sprawdź ZAWSZE oba progi
+    POWTARZALNOŚĆ nie jest znamieniem §1 — wystarcza jedno ułatwienie
+        lub nakłonienie w celu osiągnięcia korzyści majątkowej; incydentalność
+        ma znaczenie dla oceny społecznej szkodliwości (art. 1 §2 KK)
+        → inaczej §2 (czerpanie korzyści): to „proceder, a nie akt
+        jednorazowy” (SA Wrocław, 14.11.2013, II AKa 346/13); §2 pochłania
+        wcześniejsze ułatwianie lub nakłanianie z §1
     TRYB ŚCIGANIA: Z URZĘDU (§1-3)
     UWAGA: sama PROSTYTUCJA nie jest w Polsce przestępstwem — karalne
         jest WYŁĄCZNIE organizowanie/ułatwianie/czerpanie korzyści
@@ -212,7 +217,8 @@ Opinia biegłych obowiązkowa (art. 22a ustawy o RSPTS — patrz niżej): w
   To samo dotyczy art. 148 KK (zabójstwo) na szkodę małoletniego, jeśli
   w zbiegu z przestępstwem seksualnym na jego szkodę.
 Przesłuchanie małoletniego pokrzywdzonego/świadka: tryb szczególny (nagranie,
-  udział psychologa, jednorazowość przesłuchania) — patrz shared/PRZESLUCHANIE-
+  udział psychologa, jednorazowość przesłuchania) — podstawa karna: art. 185a–185b
+  KPK (przesłuchuje sąd, w 14 dni od wpływu wniosku); pomocniczo shared/PRZESLUCHANIE-
   SWIADKOW-KPC.md i moduły dot. ochrony małoletnich w postępowaniu.
 Osoba niepełnosprawna intelektualnie jako ofiara: patrz
   prawo-polskie-v2/krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md — ocena zdolności

@@ -133,7 +133,7 @@ START: Czy sprawca umyślnie (zamiar bezpośredni LUB ewentualny) pozbawił
     │       zastosować nadzwyczajne złagodzenie lub odstąpić od wymierzenia kary
     │
     └─ PRZYGOTOWANIE do zabójstwa (§1-3) → ART. 148 §5 KK — karalne
-        odrębnie od usiłowania (wprowadzone nowelizacją 2023)
+        odrębnie od usiłowania, od 2 do 15 lat (wprowadzone nowelizacją 2023)
 
 ⚠️ Sprawę o zabójstwo rozpoznaje SĄD OKRĘGOWY, w składzie z ławnikami przy
 zagrożeniu dożywociem (art. 28 §4 KPK) — nie ma w Polsce ławy przysięgłych.
@@ -153,8 +153,9 @@ osoby wzajemnie się atakowały bez podziału na ofiarę/napastnika?
 │  spowodowanie uszczerbku (art. 156/157) lub naruszenie nietykalności
 │  (art. 217)
 │
-├─ Narażenie na niebezpieczeństwo utraty życia LUB skutek z art. 156 §1
-│  (ciężki uszczerbek) lub art. 157 §1 (średni uszczerbek)
+├─ Narażenie człowieka na bezpośrednie niebezpieczeństwo utraty życia albo
+│  nastąpienia skutku z art. 156 §1 (ciężki uszczerbek) lub art. 157 §1
+│  (średni uszczerbek) — skutek NIE musi nastąpić, wystarcza narażenie
 │   → ART. 158 §1 KK — od 3 miesięcy do 5 lat
 │   ⚠️ Karalny jest sam UDZIAŁ w zdarzeniu — NIE trzeba dowieść, kto
 │   zadał decydujący cios; wystarczy świadomy, czynny udział, jeśli

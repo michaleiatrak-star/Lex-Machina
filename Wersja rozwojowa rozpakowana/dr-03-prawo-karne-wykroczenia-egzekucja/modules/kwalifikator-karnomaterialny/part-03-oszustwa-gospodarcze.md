@@ -78,7 +78,9 @@ POSZLAKI ZAMIARU PIERWOTNEGO (art. 286):
 START: Czy czyn dotyczył systemów informatycznych lub danych?
 │
 ├─ NIEUPRAWNIONY DOSTĘP do systemu / sieci
-│   └─ → ART. 267 §1 KK — HACKING
+│   └─ → ART. 267 §1 KK — HACKING (przełamanie ALBO ominięcie zabezpieczenia,
+│       otwarcie zamkniętego pisma, podłączenie do sieci); sam dostęp do systemu
+│       bez uprawnienia → §2
 │       Kara: do 2 lat PW
 │       ⚠️ Tryb: na WNIOSEK pokrzywdzonego (art. 267 § 5)
 │       ⚠️ Dostęp osoby uprawnionej (np. pracownik) — może nie być 267

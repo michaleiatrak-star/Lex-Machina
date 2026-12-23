@@ -25,11 +25,13 @@ CO ROBIŁ SPRAWCA?
 ├─ POSIADAŁ (dla siebie, nie na sprzedaż)
 │   └─ Jaka ilość?
 │       ├─ Nieznaczna + własny użytek
-│       │   → ART. 62a ustawy PN — UMORZENIE MOŻLIWE
+│       │   → ART. 62a ustawy PN — UMORZENIE MOŻLIWE (łącznie: kara niecelowa ze
+│       │     względu na okoliczności czynu i stopień społecznej szkodliwości)
 │       │   ⚠️ „Nieznaczna" = brak definicji ustawowej — weryfikuj linię SN/SA
 │       │   Wniosek do prokuratora o umorzenie — złóż jak najwcześniej
 │       ├─ Powyżej nieznacznej
-│       │   → ART. 62 ust. 1 ustawy PN — posiadanie (do 3 lat PW)
+│       │   → ART. 62 ust. 1 ustawy PN — posiadanie (do 3 lat PW); wypadek
+│       │     mniejszej wagi → ust. 3: grzywna, ograniczenie wolności albo PW do roku
 │       └─ Znaczna ilość
 │           → ART. 62 ust. 2 ustawy PN — 1–10 lat PW
 │           ⚠️ „Znaczna" = kilkadziesiąt–kilkaset porcji — weryfikuj orzecznictwo SA
@@ -48,8 +50,11 @@ CO ROBIŁ SPRAWCA?
     └─ → ART. 63 ust. 1 ustawy PN (do 3 lat PW)
          Uprawa mogąca dostarczyć znacznej ilości → 6 miesięcy–8 lat PW
 
-STRATEGIA: „Typ uprzywilejowany" art. 62a — złóż wniosek do prokuratora
-  o umorzenie przed zarzutem + skierowanie na leczenie (art. 72 ustawy PN)
+STRATEGIA: art. 62a (fakultatywne umorzenie, nie typ uprzywilejowany) — wniosek
+  do prokuratora możliwy także przed wszczęciem śledztwa lub dochodzenia.
+  Odrębnie art. 72 ustawy PN: osobie uzależnionej lub używającej szkodliwie,
+  której zarzucono czyn zagrożony karą do 5 lat i która podda się leczeniu,
+  rehabilitacji lub programowi, prokurator MOŻE zawiesić postępowanie
 ```
 
 ---
@@ -86,7 +91,8 @@ CZY KIEROWCA BYŁ POD WPŁYWEM SUBSTANCJI?
 │       ⛔ W sankcji art. 178a §1 NIE MA już grzywny ani ograniczenia
 │          wolności jako kar samoistnych (stan po nowelizacji obowiązującej
 │          od 1.10.2023, która podniosła też górną granicę z 2 na 3 lata).
-│          Kara wolnościowa jest osiągalna przez art. 37a/58 KK albo przez
+│          Kara wolnościowa jest osiągalna przez art. 37a KK (nie przy art. 178a
+│          §4 — art. 37a §2) albo przez
 │          warunkowe zawieszenie — to inna podstawa niż sankcja przepisu
 │          i tak należy ją opisywać.
 │       ✅ [VER: ELI, Dz.U. 2025 poz. 383 (obecny t.j. Dz.U. 2026 poz. 1342), art. 178a §1,
@@ -127,7 +133,7 @@ CZY KIEROWCA BYŁ POD WPŁYWEM SUBSTANCJI?
 │             trzykrotnie w latach 2023–2026
 │       + CZYN SPRZED 29.01.2026 — art. 4 § 1 KK (ustawa względniejsza jako
 │         całość, in concreto): dawniej przepadek obligatoryjny przy art. 178a
-│         §1/§4 chyba że <1,5‰ (dawny art. 178a §5) i przy art. 178 §1/1a
+│         §1/§4, z wyjątkiem §1 przy <1,5‰ (dawny art. 178a §5) i przy art. 178 §1/1a
 │         gdy >1‰ (dawny art. 178 §3); przepadek równowartości (dawny 44b §2–4)
 │         ✅ [VER: ELI DU/2025/383 (t.j. KK sprzed zmiany), RZĄD 1, 2026-10-20]
 │       + TYMCZASOWE ZAJĘCIE POJAZDU — art. 295 § 1a KPK (od 29.01.2026):
