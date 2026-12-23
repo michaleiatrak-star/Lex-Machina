@@ -79,7 +79,8 @@ Przeciw dopuszczalności (orzecznictwo na tle działu VIII KPA i większość po
     ani obowiązkach, więc bezczynność nie mieści się w art. 3 § 2 pkt 8 PPSA
   → sądy odrzucały skargi na bezczynność w sprawach skarg i wniosków z działu VIII KPA
     (postanowienie NSA z 17.09.2001, II SAB/Wr 17/01: sąd „nie jest właściwy do rozpoznawania skarg
-    na bezczynność w zakresie skargi powszechnej”; dalej m.in. II OSK 2019/10, I OSK 318/13)
+    na bezczynność w zakresie skargi powszechnej”; dalej m.in. postanowienia NSA
+    z 14.10.2010, II OSK 2019/10, i z 12.03.2013, I OSK 318/13)
 
 Za dopuszczalnością:
   → art. 13 ust. 2 obejmuje treść odpowiedzi, a nie milczenie; bez drogi sądowej art. 63 Konstytucji

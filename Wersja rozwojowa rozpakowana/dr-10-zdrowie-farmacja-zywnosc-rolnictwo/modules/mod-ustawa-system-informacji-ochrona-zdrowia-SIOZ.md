@@ -32,7 +32,7 @@
 
 ✅ [VER: ELI DU/2026/1304 text.pdf, RZĄD 1, 2026-10-20]
 
-✅ [VER: ELI DU/2011/657 `references` — „Akty zmieniające", RZĄD 1, 2026-10-20] — **brak** aktów zmieniających ogłoszonych po t.j. 1304; jedyna zmiana oczekująca: **Dz.U. 2025 poz. 1705** (ustawa z 7.11.2025, w mocy **1.01.2027**) — już ujęta w t.j. jako odnośniki 10, 14, 16, 66 (art. 3 ust. 3 pkt 11, art. 5 ust. 1 pkt 2 lit. c, art. 5 ust. 3a, art. 24 → EPS).
+✅ [VER: ELI DU/2011/657 `references` — „Akty zmieniające", RZĄD 1, 2026-10-20] — stan na 2026-10-20: brak aktów zmieniających ogłoszonych po t.j. 1304; później ogłoszono **Dz.U. 2026 poz. 1607** (art. 7 ust. 1 pkt 20, od 2027-01-04 — sekcja 2); zmiana oczekująca ujęta w t.j.: **Dz.U. 2025 poz. 1705** (ustawa z 7.11.2025, w mocy **1.01.2027**) — już ujęta w t.j. jako odnośniki 10, 14, 16, 66 (art. 3 ust. 3 pkt 11, art. 5 ust. 1 pkt 2 lit. c, art. 5 ust. 3a, art. 24 → EPS).
 
 T.j. 1304 uwzględnia nowele: Dz.U. 2026 poz. 252 (KSC, w mocy 3.04.2026), poz. 791 (e-zdrowie, w mocy 1.07.2026), poz. 1007 (KSO, w mocy 11.08.2026).
 

@@ -127,8 +127,9 @@ przepis tego modułu
   WYNIKA z zawartych w nich zapisów (⭐⭐⭐ SZCZEGÓLNY WALOR — mimo że
   art. 181 formalnie nadaje RÓWNĄ moc dowodową wszystkim wymienionym
   środkom, doktryna i orzecznictwo — np. NSA I FSK 863/09
-  [potwierdzone wtórnie: kancelaria-skarbiec.pl, 2026-12-23; CBOSA
-  niedostępna; rozbieżna data: 21 albo 28.05.2010] — potwierdzają,
+  [fragment uzasadnienia cytują kancelaria-skarbiec.pl i infor.pl, 2026-12-23;
+  CBOSA niedostępna; data 21.05.2010 wg tych stron, 28.05.2010 wg interpretacji
+  0112-KDIL1-1.4012.138.2020.1.JKU — sprawdź przed powołaniem] — potwierdzają,
   że § 1 niżej daje księgom praktycznie WYŻSZĄ rangę: to podstawowy
   dowód, bo księgi PROWADZI SIĘ WŁAŚNIE "dla celów podatkowych")
 

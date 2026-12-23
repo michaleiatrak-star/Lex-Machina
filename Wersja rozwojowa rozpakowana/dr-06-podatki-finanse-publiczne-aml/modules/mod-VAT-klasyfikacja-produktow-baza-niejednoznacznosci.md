@@ -267,12 +267,14 @@ w Polsce, dotąd CAŁKOWICIE nieobecny w tej bazie przypadków)
     sztucznie na osobne stawki W ramach jednego, ZŁOŻONEGO
     świadczenia)
 
-⭐⭐⭐ ŚWIEŻY, KONKRETNY PRZYPADEK — "DIETA PUDEŁKOWA" (wyrok NSA, ok.
-  lipca 2026): SPÓR o TO, czy CATERING dietetyczny (gotowe posiłki
+⭐⭐⭐ ŚWIEŻY, KONKRETNY PRZYPADEK — "DIETA PUDEŁKOWA" (wyrok NSA z
+  12.06.2026, I FSK 1561/25; fragment uzasadnienia cytuje WIS
+  0111-KDSB1-1.440.117.2026.7.JJ, EUREKA, 2026-12-23): SPÓR o TO, czy CATERING dietetyczny (gotowe posiłki
   dostarczane CODZIENNIE, dostosowane DO indywidualnego
   zapotrzebowania) to USŁUGA (8%) czy DOSTAWA towaru (5%,
   potencjalnie KORZYSTNIEJSZA dla podatnika) — ⭐⭐ NSA POTWIERDZIŁ:
-  TO USŁUGA (PKWiU 56), NIE zwykła dostawa towaru — mimo że danie
+  8% (PKWiU 56), NIE 5% — WIS powołująca ten wyrok traktuje zestaw nadal
+  jako TOWAR sklasyfikowany w PKWiU 56, co stawki nie zmienia — mimo że danie
   JEST już PRAKTYCZNIE gotowe DO spożycia (WYMAGA tylko podgrzania
   LUB wymieszania) — UZASADNIENIE: dostawie TOWARZYSZY usługa
   polegająca NA opracowaniu ZBILANSOWANEJ diety, przygotowaniu

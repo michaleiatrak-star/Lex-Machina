@@ -124,9 +124,11 @@ PROCEDURA (art. 10): wniosek do WÓJTA/BURMISTRZA/PREZYDENTA MIASTA właściwego
   miejsca utrzymywania wymaga zmiany zezwolenia (ust. 2b). Brak zezwolenia = WYKROCZENIE
   (areszt lub grzywna, w razie ukarania można orzec PRZEPADEK psa — art. 37a)
 ⚠️ SPÓR PRAKTYCZNY (nieprawomocny wyrok WSA w Łodzi, 19.02.2026,
-  II SAB/Łd 188/25): czy urząd MOŻE żądać sprecyzowania danych psa
-  (np. imienia) na etapie, gdy wnioskodawca DOPIERO ZAMIERZA go
-  nabyć — kwestia NIEROZSTRZYGNIĘTA ostatecznie na dzień weryfikacji
+  II SAB/Łd 188/25): czy urząd MOŻE żądać danych psa (np. imienia,
+  metryki) na etapie, gdy wnioskodawca DOPIERO ZAMIERZA go nabyć — sąd uznał,
+  że NIE: wniosek bez tych danych spełnia wymogi, a pozostawienie go bez
+  rozpoznania to BEZCZYNNOŚĆ (wg omówienia: czasopismo.legeartis.org, 2026-12-23;
+  tekstu wyroku nie odczytano, prawomocności nie ustalono)
 
 (B) GATUNKI CHRONIONE/EGZOTYCZNE — KONWENCJA WASZYNGTOŃSKA (CITES):
 

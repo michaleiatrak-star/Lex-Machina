@@ -64,7 +64,7 @@ Wniosek o ponowne rozpatrzenie:  do tego samego podmiotu — gdy odmówił podmi
                                   w I instancji wydał minister lub SKO (art. 127 § 3 KPA)
 Skarga do WSA na decyzję:        30 dni od doręczenia decyzji ostatecznej (art. 53 § 1 PPSA)
 Skarga do WSA na bezczynność:    BEZ ponaglenia — UDIP go nie przewiduje, a KPA stosuje się tylko do
-                                  decyzji (NSA III OSK 2753/24, 19.03.2025; potwierdzone wtórnie: inforlex.pl, 2026-12-23; CBOSA niedostępna); (bez terminu końcowego;
+                                  decyzji (NSA III OSK 2753/24, 19.03.2025; pełny tekst: dlajurysty.pl, 2026-12-23); (bez terminu końcowego;
                                   dopuszczalna po upływie 14 dni albo terminu wskazanego według art. 13 ust. 2)
 ```
 

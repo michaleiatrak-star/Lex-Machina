@@ -398,7 +398,8 @@ NSA II GSK 1206/23 z 5.03.2024:
   → zweryfikowano w pełnym tekście (dlajurysty.pl) 2026-12-23; CBOSA niedostępna
 
 WSA Białystok II SA/Bk 159/24 z 28.05.2024:
-  Opłata dodatkowa parkingowa NIE jest zaskarżalna wezwaniem do WSA
+  Wezwanie do zapłaty opłaty dodatkowej za parkowanie NIE jest zaskarżalne (zażalenie do SKO
+  niedopuszczalne, skarga do WSA oddalona)
   → Można kwestionować TYLKO w postępowaniu egzekucyjnym (zarzuty do TW)
   → potwierdzone wtórnie: infor.pl, 2026-12-23; CBOSA niedostępna
 

@@ -250,7 +250,8 @@ SKUTKACH PRAKTYCZNYCH, DOTĄD NIEOBECNY W SYSTEMIE
 
 ⭐⭐⭐ CO OBEJMUJE "OCENA PRAWNA" (utrwalone orzecznictwo, m.in. wyrok
   NSA I GSK 1873/22 — ⚠️ nie znaleziono poza modułem 2026-12-23
-  (CBOSA niedostępna) — sprawdź przed powołaniem): wyjaśnienie istotnej treści przepisów prawnych
+  (SAOS, EUREKA, dlajurysty.pl i wyszukiwarka bez trafień, CBOSA niedostępna)
+  — sprawdź przed powołaniem): wyjaśnienie istotnej treści przepisów prawnych
   i sposobu ich stosowania w rozpoznawanej sprawie — obejmuje ZARÓWNO
   prawo materialne, jak i procesowe. Wskazania co do dalszego
   postępowania to Z REGUŁY konsekwencja oceny prawnej — dotyczą

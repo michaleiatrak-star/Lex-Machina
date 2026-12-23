@@ -159,7 +159,8 @@ Checklist praktyczny:
   bronić proporcjonalnego obniżenia
 
 ⭐⭐ KLUCZOWE, UTRWALONE ORZECZNICTWO NSA (m.in. II FSK 2034/19,
-2020-10-01; II FSK 1653/18, 2020-11-03; II FSK 2012/19, 2022-04-20):
+2020-10-01; II FSK 1653/18, 2020-11-03; II FSK 2012/19, 2022-04-20;
+potwierdzone w interpretacjach KIS wydanych po tych wyrokach, EUREKA, 2026-12-23):
 RYCZAŁT OBEJMUJE WSZYSTKIE KOSZTY EKSPLOATACYJNE, W TYM PALIWO —
 świadczeniem pracodawcy NIE JEST samo udostępnienie pojazdu, lecz
 ZAPEWNIENIE MOŻLIWOŚCI JEGO PRAWIDŁOWEGO UŻYWANIA (w tym paliwo,

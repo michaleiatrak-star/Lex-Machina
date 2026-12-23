@@ -49,7 +49,7 @@ Rozdz. 1  Przepisy ogólne (art. 1–2a)        → definicje, zakres
 Rozdz. 2  Dopuszczanie do obrotu (art. 3–36aa) → pozwolenie, UPL, import docelowy
 Rozdz. 2¹ Nadzór nad bezpieczeństwem (art. 36b–37) → farmakovigilancja
 Rozdz. 2b Przepisy ogólne o zezwoleniach (art. 37am–37au)
-Rozdz. 2c Monitorowanie przewozu (art. 37av–37z) → braki dostępności
+Rozdz. 2c Monitorowanie przewozu (art. 37av–37azg) → braki dostępności
 Rozdz. 3  Wytwarzanie i import (art. 38–51a) → GMP, zezwolenia wytwórcze
 Rozdz. 3a Substancje czynne (art. 51b–51m)   → API, GMP substancji
 Rozdz. 4  Reklama (art. 52–64)               → zakazy i wymogi
@@ -104,12 +104,12 @@ roszczenia procesowe → `prawo-polskie-v2/krajowe/shared/TERM-CALC.md`, `shared
 
 ## ⚠️ WAŻNE ZMIANY 2025–2026 — WERYFIKUJ PRZED SPRAWĄ
 
-### Nowelizacje PF po t.j. Dz.U. 2026 poz. 612 (weryfikuj w ISAP)
+### Nowelizacje z 2025 r. (sprzed t.j. Dz.U. 2026 poz. 612; nowelizacje PO t.j. — nagłówek modułu)
 | Nowelizacja | Zakres |
 |---|---|
 | Dz.U. 2025 poz. 924 | Zm. art. 36z ust. 2 pkt 4 — brak wymogu wskazania miejsca dostawy |
 | Dz.U. 2025 poz. 1416 | Zmiany PF — weryfikuj pełny zakres w ELI (RZĄD 1) |
-| Dz.U. 2025 poz. 1537 | Zmiany podstawowych warunków prowadzenia apteki (rozp. MZ) |
+| Dz.U. 2025 poz. 1537 | Ustawa z 26.09.2025 zmieniająca ustawę o świadczeniach i inne; to nie rozporządzenie o aptekach |
 
 ### Reklama aptek (art. 94a PF) — w brzmieniu od 2026-12-03 (2026/1518)
 - Całkowity zakaz reklamy aptek i punktów aptecznych obowiązywał do 2026-12-02. Od 2026-12-03 art. 94a ust. 1 definiuje reklamę apteki, ust. 1b–1d wyznaczają jej zakazane formy, ust. 1a utrzymuje zakaz reklamy placówek obrotu pozaaptecznego tylko co do produktów leczniczych; kara z art. 129b — do 1 000 000 zł. Szczegóły i przepisy przejściowe (art. 2 ustawy 2026/1518): sekcja „REKLAMA APTEK” niżej.
@@ -244,13 +244,18 @@ Przed końcową odpowiedzią sprawdź:
 
 ## TERMINY — SPRAWDŹ JAKO PIERWSZE
 ```
-Odwołanie od decyzji GIF / WIF:                    14 dni (art. 129 §2 KPA)
-Skarga do WSA:                                     30 dni od decyzji II inst.
+Odwołanie od decyzji WIF do GIF:                   14 dni (art. 112 ust. 3 PF, art. 129 § 2 KPA)
+Decyzja GIF lub MZ wydana w I instancji:           wniosek o ponowne rozpatrzenie, 14 dni (art. 127 § 3 KPA)
+                                                   ALBO od razu skarga do WSA (art. 52 § 3 PPSA)
+Skarga do WSA:                                     30 dni od doręczenia rozstrzygnięcia (art. 53 § 1 PPSA)
 Cofnięcie zezwolenia na prowadzenie apteki:        postępowanie KPA — 14 dni na odwołanie
-Sprzeciw WIF wobec uruchomienia apteki:            30 dni od zgłoszenia
+Sprzeciw WIF wobec zmiany kierownika apteki:       30 dni od złożenia wniosku (art. 88 ust. 2d PF);
+                                                   uruchomienie apteki wymaga zezwolenia (art. 99 ust. 1 PF)
 Pozwolenie na dopuszczenie do obrotu (rejestracja): URPL — weryfikuj aktualny termin
 Termin na uzupełnienie braków formalnych:          wyznaczony przez organ
-Odpowiedzialność zawodowa farmaceuty:              brak terminu zawitego na skargę
+Odpowiedzialność zawodowa farmaceuty:              wszczęcie w 3 lata od czynu; karalność ustaje po 5 latach;
+                                                   przestępstwo: nie wcześniej niż przedawnienie karne
+                                                   (art. 56 ustawy o izbach aptekarskich)
 ```
 
 ## FAZA 0 — INTAKE
@@ -267,15 +272,15 @@ Odpowiedzialność zawodowa farmaceuty:              brak terminu zawitego na sk
   → kwestia refundacji / cenowa
   → sprawa dyscyplinarna farmaceuty
 □ Jaka data decyzji / zdarzenia? (termin odwołania)
-□ Czy sprawa dotyczy obrotu produktami z art. 37j–37n PF (hurtownie)?
+□ Czy sprawa dotyczy obrotu hurtowego (art. 72–85a PF)?
 ```
 
 ## MAPA ORGANÓW I KOMPETENCJI
 ```
 GIF (Główny Inspektor Farmaceutyczny):
   → Organ II inst. od decyzji WIF
-  → Nadzór nad hurtowniami ogólnopolskimi i wytwórcami
-  → Rejestr aptek szpitalnych / zakładowych
+  → Nadzór nad hurtowniami farmaceutycznymi i wytwórcami
+  → (rejestr aptek, w tym szpitalnych i zakładowych, prowadzi WIF — art. 107 ust. 1)
   → Postępowanie w sprawie wycofania produktu z obrotu
 
 WIF (Wojewódzki Inspektor Farmaceutyczny):
@@ -306,7 +311,7 @@ NIA (Naczelna Izba Aptekarska):
   → "Apteka dla aptekarza": zasada z nowelizacji 2017 r. — weryfikuj aktualne wyjątki
 □ Lokal: spełnia wymagania architektoniczne i sanitarne (rozporządzenie MZ)
 □ Kierownik apteki (art. 88 ust. 2 PF): 5 lat stażu w aptece ogólnodostępnej albo specjalizacja + 2 lata stażu
-□ Godziny otwarcia: min. 8h/dobę, w woj. i powiatach wg rozporządzenia
+□ Godziny otwarcia: dostosowane do potrzeb ludności powiatu, w tym dyżury nocne i świąteczne (art. 94 PF); brak ustawowego minimum 8 h
 □ Przynależność do izby aptekarskiej
 □ Brak przesłanek odmowy z art. 99 ust. 3 i 3a PF (niżej)
 
@@ -394,7 +399,7 @@ OBWIESZCZENIE MZ: aktualizacja co 3 miesiące (1 styczeń, kwiecień, lipiec, pa
 DECYZJA REFUNDACYJNA:
   → Podmiot odpowiedzialny składa wniosek refundacyjny do MZ
   → Negocjacje z Komisją Ekonomiczną MZ
-  → Decyzja MZ → odwołanie do MZ (III KPA) → skarga do WSA
+  → Decyzja MZ → wniosek o ponowne rozpatrzenie (14 dni, art. 127 § 3 KPA) albo od razu skarga do WSA (30 dni)
 
 CENY LEKÓW REFUNDOWANYCH:
   → Urzędowe ceny zbytu dla refundowanych — ustalane decyzją MZ
@@ -552,7 +557,7 @@ Organ właściwy: minister zdrowia, NIE Prezes URPL; tryb elektroniczny (SOID) �
 Wytwarzanie i import produktów leczniczych wymaga zezwolenia GŁÓWNEGO INSPEKTORA
 FARMACEUTYCZNEGO (art. 38 ust. 1–2 PF).
 
-WYJĄTKI (art. 38 ust. 1 pkt 1 PF — weryfikuj):
+WYJĄTKI (nie w art. 38 ust. 1, który nie ma punktów; terapia zaawansowana — wyjątek szpitalny: zgoda GIF, art. 38a):
   → apteki sporządzające leki recepturowe i apteczne
   → podmioty lecznicze wytwarzające produkty radiofarmaceutyczne na własne potrzeby
 
@@ -562,11 +567,11 @@ Wymogi dla wytwórcy:
   → system zarządzania jakością (QMS)
   → dokumentacja techniczna i rejestracyjna
 
-GMP = Dobra Praktyka Wytwarzania (art. 2 pkt 13 PF)
+GMP = Dobra Praktyka Wytwarzania (art. 2 pkt 7 PF)
   → gwarantuje że produkt wytwarzany i kontrolowany zgodnie z wymaganiami
   → weryfikacja przez GIF w toku inspekcji
 
-Zwolnienie serii = poświadczenie przez Osobę Wykwalifikowaną (art. 2 pkt 47a PF)
+Zwolnienie serii = poświadczenie przez Osobę Wykwalifikowaną (art. 2 pkt 44 PF)
 ```
 
 ### Substancje czynne (API) — rozdział 3a PF
@@ -604,10 +609,11 @@ NIE JEST REKLAMĄ (art. 52 ust. 3 PF):
 ```
 DOPUSZCZALNA TYLKO DLA: produktów leczniczych wydawanych bez recepty (OTC)
 
-OBLIGATORYJNE ELEMENTY reklamy (art. 53 PF — weryfikuj aktualne brzmienie):
-  → nazwa produktu leczniczego
-  → wskazania terapeutyczne (ogólne)
-  → wymagane ostrzeżenie: "Przed użyciem zapoznaj się z ulotką..." (dokładne brzmienie weryfikuj)
+OBLIGATORYJNE ELEMENTY reklamy (§ 6–9 rozp. o reklamie produktów leczniczych, Dz.U. 2023 poz. 1648 ze zm. 2026/910):
+  → nazwa produktu i nazwa powszechnie stosowana substancji czynnej, dawka lub stężenie, postać farmaceutyczna,
+    wskazania, podmiot odpowiedzialny — w brzmieniu zgodnym z ChPL (§ 6)
+  → ostrzeżenie "To jest lek. Dla bezpieczeństwa stosuj go zgodnie z ulotką dołączoną do opakowania. …" w jednym
+    z trzech wariantów, zmienianym przy każdej nowej reklamie (§ 7–9); dawna formuła "Przed użyciem…" nieaktualna
 
 BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
   → sugerowanie że produkt jest suplementem diety lub kosmetykiem
@@ -622,9 +628,9 @@ BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
 ### Reklama kierowana do profesjonalistów (HCP)
 
 ```
-DOPUSZCZALNA DLA: leków Rx i OTC, kierowana do lekarzy, farmaceutów, ratowników
+DOPUSZCZALNA DLA: leków Rx i OTC, kierowana do osób uprawnionych do wystawiania recept i prowadzących obrót lekami
 
-WYMOGI (art. 56–58 PF — weryfikuj):
+WYMOGI (art. 54 i 56–58 PF — weryfikuj):
   → informacja zgodna z ChPL (Charakterystyką Produktu Leczniczego)
   → nazwa produktu, ChPL, data zatwierdzenia, data reklamy
   → zakaz korzyści, prezentów i wycieczek; wyjątek: przedmioty do 100 zł związane z praktyką,
@@ -643,8 +649,8 @@ ZAKAZ: reklamy produktów w trakcie badań klinicznych (bez zatwierdzonego pozwo
 Organ nadzoru: Główny Inspektor Farmaceutyczny (GIF) — art. 62 PF
 Decyzje (art. 62 ust. 2): zaprzestanie reklamy, publikacja decyzji i sprostowania, usunięcie
   naruszeń; pkt 1 i 3 z rygorem natychmiastowej wykonalności (ust. 3)
-Sankcje: GRZYWNA KARNA — art. 128 (korzyści wbrew art. 58) i art. 129 (reklama nieuprawniona,
-  leku niedopuszczonego, Rx, niewykonanie decyzji). Kara pieniężna do 1 000 000 zł
+Sankcje: GRZYWNA KARNA — art. 128 (korzyści wbrew art. 58), art. 129 (reklama nieuprawniona,
+  leku niedopuszczonego, niewykonanie decyzji) i art. 129a (do publiczności: Rx, odurzające, refundowane; próbki). Kara pieniężna do 1 000 000 zł
   (od 2026-12-03, 2026/1518; wcześniej do 50 000 zł) dotyczy
   reklamy APTEKI (art. 94a, 129b — nakłada WIF); art. 127 nie dotyczy reklamy.
 ```
@@ -678,7 +684,8 @@ OGRANICZENIA ANTYKONCENTRACYJNE (art. 99 ust. 3 PF — weryfikuj aktualne brzmie
 KRYTERIA GEOGRAFICZNO-DEMOGRAFICZNE (art. 99 ust. 3b i 3d PF):
   → zezwolenie wydaje się, gdy ŁĄCZNIE: co najmniej 3000 mieszkańców gminy na aptekę I co najmniej
     500 m do najbliższej apteki (niespełnienie JEDNEGO warunku = odmowa)
-  → nie stosuje się m.in. przy odległości co najmniej 1000 m i przy nabyciu całej apteki (ust. 3d)
+  → nie stosuje się przy odległości co najmniej 1000 m, przy nabyciu całej apteki od SPADKOBIERCY podmiotu z zezwoleniem
+    i dla apteki uczelni (ust. 3d); zwykły zakup apteki od żyjącego właściciela nie zwalnia
 
 PRZENIESIENIE ZEZWOLENIA (art. 104a PF):
   → możliwe przy sprzedaży całej apteki (zorganizowana część przedsiębiorstwa)
@@ -730,8 +737,8 @@ Obrót pozaapteczny: sklepy zielarsko-medyczne, specjalistyczne zaopatrzenia
 ### Zezwolenie i wymogi GDP (art. 74–85a PF)
 
 ```
-Obrót hurtowy: WYŁĄCZNIE przez hurtownie farmaceutyczne (art. 65 ust. 1 PF)
-Organ: Główny Inspektor Farmaceutyczny (GIF)
+Obrót hurtowy: WYŁĄCZNIE przez hurtownie farmaceutyczne (art. 72 ust. 1 PF)
+Organ: Główny Inspektor Farmaceutyczny (GIF); produkty weterynaryjne: Główny Lekarz Weterynarii (art. 74 ust. 3)
 
 Wymogi dla hurtowni:
   → pomieszczenia i wyposażenie zgodne z GDP (Dobra Praktyka Dystrybucji)
@@ -756,23 +763,23 @@ Inwentaryzacja i zwrot do wytwórcy: obowiązki przy wycofaniu z rynku (recall)
 LISTA LEKÓW REFUNDOWANYCH:
   → ogłaszana obwieszczeniem Ministra Zdrowia co 3 miesiące (art. 37 ustawy refundacyjnej)
   → weryfikuj aktualną listę na stronie MZ: mz.gov.pl → refundacja
-  → trzy grupy limitowe: lek podstawowy, lek uzupełniający, lek o wskazaniu do stosowania
+  → grupy limitowe: ta sama nazwa międzynarodowa albo podobne działanie terapeutyczne i zbliżony mechanizm (art. 15 ust. 2)
 
 POZIOMY ODPŁATNOŚCI PACJENTA:
-  → bezpłatny (0 zł) — seniorzy 75+, ciężarne, dzieci do 18. roku życia (weryfikuj warunki)
+  → bezpłatny (0 zł) — do ukończenia 18. roku życia i po ukończeniu 65. roku życia (art. 43a USOZ), w ciąży
+    i połogu (art. 43b USOZ); tylko pozycje z wykazu refundacyjnego i recepta osoby uprawnionej
   → ryczałtowy (3,20 zł / weryfikuj aktualną kwotę)
   → 50% limitu finansowania
   → 30% limitu finansowania
   → pełna odpłatność poza limitem
 
 RECEPTA NA LEK REFUNDOWANY:
-  → wystawiana przez lekarza posiadającego umowę z NFZ
+  → wystawiana przez osobę uprawnioną (art. 48 ust. 1, art. 2 pkt 14); umowa z NFZ nie jest warunkiem
   → oznaczenie: "Rp" + poziom refundacji + PESEL pacjenta
   → recepta wystawiona niezgodnie z przepisami → apteka odmawia realizacji po refundowanej cenie
 
 ZMIANY USTAWĄ Z 25.07.2025 (Dz.U. 2025 poz. 1192):
-  → weryfikuj zakres zmian przed podaniem szczegółów — nowelizacja weszła w życie
-    w II połowie 2025 r. / 2026 r. (sprawdź datę wejścia w życie online)
+  → w życie 12.09.2025; zmiany ujęte w t.j. Dz.U. 2026 poz. 253 — czytaj t.j.
 ```
 
 ### Decyzja refundacyjna — tryb administracyjny
@@ -818,7 +825,7 @@ WIF (Wojewódzki Inspektor Farmaceutyczny):
 Uprawnienia kontrolne (art. 119 PF — weryfikuj):
   → prawo wstępu do pomieszczeń
   → żądanie dokumentów i próbek
-  → nakazy natychmiastowego zaprzestania działalności (rygor natychmiastowej wykonalności)
+  → przy zagrożeniu życia lub zdrowia: unieruchomienie miejsca działalności (art. 120 ust. 2 i n. PF)
   → zawiadomienie organów ścigania o przestępstwach farmaceutycznych
 ```
 
@@ -832,11 +839,14 @@ GIF (II instancja) → skarga do WSA w Warszawie
   → termin: 30 dni od doręczenia decyzji GIF
 
 WSA → skarga kasacyjna do NSA
-  → termin: 30 dni od doręczenia wyroku WSA
+  → termin: 30 dni od doręczenia odpisu wyroku Z UZASADNIENIEM (art. 177 § 1 PPSA); gdy skargę oddalono,
+    najpierw wniosek o uzasadnienie w 7 dni (art. 141 § 2 PPSA)
 
 Wniosek o zawieszenie wykonania decyzji (art. 135 KPA):
-  → ważne przy cofnięciu zezwolenia — apteka może działać do rozstrzygnięcia
-  → organ rozpatruje niezwłocznie; w razie odmowy — wniosek do WSA
+  → potrzebny tylko przy decyzji natychmiast wykonalnej (rygor art. 108 KPA albo art. 108 ust. 4 PF); w innym
+    wypadku samo odwołanie w terminie wstrzymuje wykonanie (art. 130 § 2 KPA)
+  → po skardze: wniosek do WSA z art. 61 § 3 PPSA; ⛔ WYŁĄCZONY m.in. przy natychmiast wykonalnym cofnięciu
+    zezwolenia z art. 103 ust. 1 pkt 2 i ust. 2 pkt 3 oraz art. 81 ust. 1 pkt 2 i ust. 2 pkt 4a (art. 108 ust. 4a PF)
 ```
 
 ---
@@ -883,7 +893,7 @@ Podstawy (t.j. 2026/612):
   → reklama apteki z naruszeniem art. 94a ust. 1a lub 1b → do 1 000 000 zł (art. 129b, od 2026-12-03)
 
 Organ nakładający: GIF lub WIF (zależnie od rodzaju naruszenia)
-Odwołanie: do GIF / wniosek o uchylenie → skarga do WSA
+Kara WIF: odwołanie do GIF; kara GIF w I instancji: wniosek o ponowne rozpatrzenie albo od razu skarga do WSA
 ```
 
 ---

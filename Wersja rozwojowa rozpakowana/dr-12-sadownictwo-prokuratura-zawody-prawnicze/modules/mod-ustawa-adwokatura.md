@@ -108,9 +108,9 @@ TOR 2 — odpowiedzialność pełnomocnika (gdy przywrócenie nieudane lub wyklu
   skarga dyscyplinarna (sekcja 5) — nie daje odszkodowania.
 ```
 
-## 8. Zmiana przyszła — 1.10.2026
+## 8. Tajemnica po zmianie z 1.10.2026
 
-Ustawa z 29.05.2026 r., Dz.U. 2026 poz. 846, zmienia m.in. Prawo o adwokaturze w obszarze relacji tajemnicy do obowiązków raportowych. Zasadnicza data wejścia tej ustawy to **1.10.2026**.
+Ustawa z 29.05.2026 r., Dz.U. 2026 poz. 846 (art. 2, w mocy od **1.10.2026**), nadała nowe brzmienie art. 6 ust. 4: tajemnicy nie narusza już tylko przekazanie informacji na podstawie przepisów AML. ⛔ Wyjątek dla schematów podatkowych (MDR, dawny ust. 4 pkt 2 w t.j. 2024/1564) usunięto.
 
 **Od 17.10.2026 obowiązuje brzmienie nadane przez Dz.U. 2026 poz. 1290 (poza art. 1 pkt 16, 41, 42 — od 1.01.2027).** Tekst jednolity 2024/1564 go nie zawiera: brzmienie zmienionej jednostki czytaj z ustawy zmieniającej (ELI text.pdf), przy zdarzeniu sprzed 17.10.2026 — z t.j.
 
@@ -142,8 +142,8 @@ Ustawa z 4.09.2026 r. o zmianie ustawy – Prawo o adwokaturze oraz ustawy o św
 - **art. 10 ust. 2, art. 12 ust. 3–10** — dokumentowanie czynności organów w postaci elektronicznej; zasady podejmowania uchwał.
 - **art. 49, 49a** — listy prowadzone przez ORA; **Krajowy Rejestr Adwokatów i Aplikantów Adwokackich** prowadzony przez NRA, jawny, dostępny przez stronę internetową.
 - **art. 77 ust. 3, 5, 6** — aplikant radcowski może zastępować adwokata na takich samych zasadach jak aplikant adwokacki; zakres podpisywania pism przez aplikanta (bez apelacji i pism do SN, NSA, TK, TS).
-- **dział VIIIa, art. 95o–95q** — przepisy karne: nieuprawnione posługiwanie się tytułem „adwokat”, oznaczeniem „kancelaria adwokacka”/„kancelaria adwokatów”, godłem lub strojem urzędowym (art. 95o) oraz nieuprawnione gromadzenie i publiczne udostępnianie danych z list (art. 95p) — grzywna od 5000 do 200 000 zł albo ograniczenie wolności albo obie kary łącznie; tryb KPK (art. 95q).
-- **art. 85** — uchylony; zmiany w postępowaniu dyscyplinarnym (art. 91, 91a, 93, 93a–93c, 95a–95ła).
+- **dział VIIIa, art. 95o–95q** — przepisy karne: nieuprawnione posługiwanie się tytułem „adwokat”, oznaczeniem „kancelaria adwokacka”/„kancelaria adwokatów”, godłem lub strojem urzędowym (art. 95o) oraz nieuprawnione gromadzenie i publiczne udostępnianie danych z list, a także prowadzenie rejestru lub zestawienia takich danych (art. 95p) — grzywna od 5000 do 200 000 zł albo ograniczenie wolności albo obie kary łącznie; tryb KPK (art. 95q).
+- **art. 85** — uchylony (brak upomnienia dziekańskiego); zmiany w postępowaniu dyscyplinarnym (art. 91, 91a, 93, 93a–93c, 95a–95ła). ⛔ Orzeczenie WSD w II instancji jest prawomocne i wykonalne z chwilą ogłoszenia (art. 91a ust. 2), a kasacja nie wstrzymuje już wykonania (art. 91d ust. 2 uchylony).
 
 ### Przepisy przejściowe (art. 3–6 ustawy zmieniającej)
 

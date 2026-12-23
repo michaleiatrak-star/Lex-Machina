@@ -71,7 +71,10 @@ nieobecne
 
 Potwierdzone w 8+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 182-189 (e-prawnik.pl [×2], lexlege.pl, arslege.pl,
-przepisy.gofin.pl), rp.pl [Z cytowanym wyrokiem NSA I OSK 2133/15],
+przepisy.gofin.pl), rp.pl [Z cytowanym wyrokiem NSA
+z 23.05.2017, I OSK 2133/15: sprzeciw prokuratora dotyczy tylko decyzji,
+nie postanowień; tak też artykuł w Repozytorium UWr, który wskazuje
+odmienne wyroki WSA; tekstu wyroku nie odczytano 2026-12-23],
 infor.pl [Z omówieniem statusu "podmiotu na prawach strony"],
 edukacjaprawnicza.pl, adwokat-sewielski.pl, gov.pl [Rząd 1,
 materiał szkoleniowy].

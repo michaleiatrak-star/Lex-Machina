@@ -314,7 +314,8 @@ minimum Rząd 1 + Rząd 2B zgodne przed oznaczeniem jako zweryfikowane.
   NIEWŁAŚCIWYM postępowaniem — niezależnie od tego, kto sprawę
   wygrał (art. 200, 203, 204, 207 nie stosuje się jako ograniczenie).
   Ocena "niesumienności" należy do UZNANIA sądu (postanowienie NSA
-  FZ 286/04) i dotyczy wyłącznie aktywności STRON, nie ich
+  z 14.09.2004, FZ 286/04 — data wg LEX, tezy nie potwierdzono 2026-12-23:
+  SAOS, EUREKA i wyszukiwarka bez tekstu, CBOSA niedostępna) i dotyczy wyłącznie aktywności STRON, nie ich
   pełnomocników jako takich.
 
 ⭐⭐⭐ ART. 210 — PUŁAPKA PREKLUZYJNA: strona TRACI uprawnienie do
@@ -536,7 +537,8 @@ GRUPA 3 — INNE PRZYCZYNY (art. 273):
       dowodowych, które MOGŁYBY mieć wpływ na wynik sprawy, a z których
       strona NIE MOGŁA skorzystać w poprzednim postępowaniu — ⭐⭐
       POTWIERDZONE ORZECZNICTWEM (WSA Lublin, 30.01.2024, II SA/Lu 1150/23;
-      strona wyroku w inforlex.pl 2026-12-23; CBOSA niedostępna):
+      teza redakcyjna i początek wyroku w inforlex.pl, 2026-12-23; całości
+      uzasadnienia nie odczytano, CBOSA niedostępna):
       okoliczności/dowody MUSZĄ być RZECZYWISTE w chwili wydania
       zaskarżonego orzeczenia — skarżący musi wykazać, że ISTNIAŁY W
       DNIU WYDANIA orzeczenia (nie powstały PÓŹNIEJ) i miały WPŁYW na

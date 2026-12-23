@@ -9,13 +9,13 @@
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
-**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.MD`.
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 ---
 WSPÓLNE ZASADY DLA MODUŁU:
 - przed cytowaniem przepisu zastosuj `shared/ISAP-AUDIT-PROTOCOL.md`;
 - metryki aktów sprawdzaj w `prawo-polskie-v2/krajowe/shared/ISAP-METRYKI-AKTOW.md`;
 - jeżeli sprawa jest procesowa, uruchom `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md`, `shared/WARUNKI-SKUTECZNOSCI.md`, `prawo-polskie-v2/krajowe/shared/TERM-CALC.md`, `shared/RISK-ASSESSMENT.md`;
-- ⚠️ ZAKAZ podawania opłat egzekucyjnych z pamięci — weryfikuj w aktualnym rozp. MS.
+- ⚠️ ZAKAZ podawania opłat egzekucyjnych z pamięci — weryfikuj w ustawie o kosztach komorniczych (Dz.U. 2024 poz. 377).
 - Uwaga: ten moduł obejmuje komornika jako ZAWÓD i organ (status, odpowiedzialność,
   wybór, OC, skarga 767 KPC). Egzekucja jako TRYB proceduralny (KPC, UPEA) →
   DR-02/`mod-KPC-egzekucja-windykacja`. (2026-06-14: usunięto duplikat
@@ -73,10 +73,16 @@ KPC — skarga na czynności komornika:
    § 1 pkt 4 KPC: 5% pozostałej kwoty od wierzyciela; dłużnika obciąża opłata, gdy spełnił
    świadczenie lub zawarł porozumienie w miesiąc od zawiadomienia (5%) albo później (10%)
    (art. 29 ust. 1); wniosek przed doręczeniem zawiadomienia — 100 zł (ust. 2).
-   Suma opłat stosunkowych w sprawie: 150–50 000 zł (art. 25 ust. 1).
-5. OC: obowiązkowe; suma gwarancyjna: weryfikuj aktualne rozp. MS.
-6. Skarga na czynności komornika: art. 767 KPC — termin 1 tydzień od czynności
-   (lub powzięcia wiadomości) — WERYFIKUJ aktualne brzmienie KPC.
+   Suma opłat stosunkowych w sprawie: 150–50 000 zł (art. 25 ust. 1); opłata minimalna przy świadczeniach
+   pieniężnych: 150, 200 albo 300 zł zależnie od sposobu i terminu wyegzekwowania (art. 28). Umorzenie z innych
+   przyczyn (np. bezskuteczność): 150 zł od wierzyciela, z wyjątkami (art. 29 ust. 4–5).
+5. OC: obowiązkowe (art. 37 UKS); minimalna suma gwarancyjna: równowartość 100 000 euro na zdarzenie
+   (§ 4 rozp. Ministra Finansów z 25.06.2019, Dz.U. 2019 poz. 1321).
+6. Skarga na czynności komornika: art. 767 KPC — wnosi się ją DO KOMORNIKA, który dokonał czynności lub jej
+   zaniechał (§ 5); rozpoznaje sąd rejonowy wg siedziby kancelarii (§ 1). Termin tygodniowy (§ 4): od czynności,
+   gdy skarżący był obecny lub zawiadomiony o jej terminie; inaczej od zawiadomienia o dokonaniu, a bez niego
+   od powzięcia wiadomości. Nie przysługuje m.in. na wezwanie do usunięcia braków i zawiadomienie o terminie (§ 1¹).
+   Wniesienie nie wstrzymuje egzekucji, chyba że sąd postanowi inaczej (art. 767² § 2).
 
 ## WALIDACJA INTAKE
 
@@ -107,7 +113,7 @@ Czynność komornika / zaniechanie / szkoda
   ↓
 Kwalifikacja: skarga art. 767 KPC / powództwo / skarga dyscyplinarna / zawiadomienie karne
   ↓
-Właściwy organ: sąd rejonowy / KRK / MS / sąd cywilny
+Właściwy organ: sąd rejonowy (skarga wnoszona przez komornika) / prezes sądu rejonowego (nadzór, art. 175 UKS) / KRK / MS / sąd cywilny
   ↓
 Środek zaskarżenia: skarga / zażalenie / pozew / zawiadomienie
   ↓
@@ -170,7 +176,9 @@ Minimalizuje ryzyko formalne. Priorytet: termin skargi 767 KPC, kompletność, d
 Eksponuje naruszenia procedury egzekucyjnej, bezprawność zajęcia, nieproporcjonalność.
 
 ### Wariant eskalacyjny
-Skarga 767 KPC → zażalenie → skarga dyscyplinarna do MS/KRK → powództwo o odszkodowanie z OC.
+Skarga 767 KPC → zażalenie (tylko w wypadkach wskazanych w ustawie, art. 767⁴ § 1 KPC) → zawiadomienie prezesa sądu
+rejonowego / MS / KRK (sama strona nie wszczyna dyscyplinarki — wniosek składają podmioty z art. 228 ust. 1 UKS)
+→ powództwo o odszkodowanie (komornik i Skarb Państwa solidarnie, art. 36 UKS).
 
 ## 7. Orzecznictwo
 
@@ -189,8 +197,8 @@ Dla każdego orzeczenia wskaż:
 Przed końcową odpowiedzią sprawdź:
 
 ```text
-□ Czy odróżniono komornika jako zawód (ten moduł) od trybu egzekucji (DR-03)?
-□ Czy opłat egzekucyjnych NIE podano z pamięci — tylko z aktualnego rozp. MS?
+□ Czy odróżniono komornika jako zawód (ten moduł) od trybu egzekucji (DR-02)?
+□ Czy opłat egzekucyjnych NIE podano z pamięci — tylko z ustawy o kosztach komorniczych?
 □ Czy sprawdzono termin skargi art. 767 KPC w ISAP?
 □ Czy wskazano prawidłowy organ nadzorczy?
 □ Czy każda przesłanka ma dowód?
@@ -216,8 +224,8 @@ Przed końcową odpowiedzią sprawdź:
 ## Weryfikacja online
 
 ```
-web_search: "ustawa komornikach sądowych Dz.U. 2024 poz. 1458 isap"
-web_search: "opłaty komornicze rozporządzenie 2025 2026 egzekucja stawki"
+web_search: "ustawa komornikach sądowych Dz.U. 2026 poz. 881 isap"
+web_search: "ustawa o kosztach komorniczych Dz.U. 2024 poz. 377 isap"
 web_search: "skarga art 767 KPC komornik termin orzecznictwo 2025"
 web_search: "odpowiedzialność odszkodowawcza komornika 2025 orzecznictwo"
 ```
