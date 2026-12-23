@@ -23,7 +23,7 @@ WSPÓLNE ZASADY DLA MODUŁU:
 
 ## ZASADY ABSOLUTNE
 
-1. Oddziel roszczenie administracyjne przed UODO od roszczenia cywilnego o odszkodowanie.
+1. Oddziel roszczenie administracyjne przed UODO od roszczenia cywilnego o odszkodowanie; sprawa przed UODO zawiesza proces o to samo naruszenie (art. 95 u.o.d.o.), a prawomocna decyzja o naruszeniu wiąże sąd (art. 97).
 2. RODO jest bezpośrednio stosowane, ale postępowanie krajowe wymaga ustawy o ochronie danych osobowych i KPA w zakresie nieuregulowanym.
 3. W skardze do UODO kluczowe są: administrator, dane, czynność przetwarzania, naruszone prawo, dowód żądania do administratora.
 4. Kara dla administratora nie jest automatycznie odszkodowaniem dla osoby fizycznej.
@@ -206,15 +206,20 @@ Przed końcową odpowiedzią sprawdź:
 ### 9.1 Zasada subsydiarności — kiedy skarga jest właściwa
 
 ```
-□ Skargę do Prezesa UODO składa się CO DO ZASADY DOPIERO, gdy
+□ Przepis NIE WYMAGA wcześniejszego żądania do administratora: skargę
+  może wnieść każdy, kto sądzi, że przetwarzanie jego danych narusza
+  RODO (art. 77 ust. 1). Bez żądania skarż np. wyciek lub bezprawne
+  udostępnienie danych
+□ Gdy skarga dotyczy niewykonania prawa z art. 15–22, najpierw złóż
+  żądanie — naruszeniem jest dopiero to, że
   administrator danych NIE ODPOWIEDZIAŁ na żądanie osoby (np. dostęp/
   sprostowanie/usunięcie danych — patrz `mod-RODO-DSAR-zadania-osob.md`),
   ODMÓWIŁ jego spełnienia, LUB udzielona odpowiedź jest
   NIEZADOWALAJĄCA
 □ Administrator ma NA ODPOWIEDŹ zwykle 1 MIESIĄC, z możliwością
   PRZEDŁUŻENIA o KOLEJNE 2 MIESIĄCE (z obowiązkiem POINFORMOWANIA
-  osoby o przyczynach opóźnienia) — DOPIERO po wyczerpaniu tej ścieżki
-  skarga do UODO jest właściwym środkiem
+  osoby o przyczynach opóźnienia) — przy żądaniach z art. 15–22 odczekaj
+  ten termin przed skargą
 ```
 
 ### 9.2 Elementy skargi
@@ -256,8 +261,9 @@ Przed końcową odpowiedzią sprawdź:
   zainteresowanego (⚠️ PRZED wejściem RODO w 2018 r. obowiązywała
   opłata — dziś JUŻ NIE)
 □ ⭐ WYJĄTEK: jeśli skargę składa PEŁNOMOCNIK — WYMAGANA opłata
-  SKARBOWA za pełnomocnictwo, obecnie 17 zł, PLUS dołączenie KOPII
-  pełnomocnictwa do skargi
+  SKARBOWA za pełnomocnictwo, obecnie 17 zł, PLUS dołączenie ORYGINAŁU
+  albo urzędowo poświadczonego odpisu pełnomocnictwa (art. 33 § 3 KPA;
+  adwokat i radca uwierzytelniają odpis sami)
 □ WŁAŚCIWOŚĆ MIĘDZYNARODOWA (sprawy transgraniczne w UE): skargę można
   złożyć do organu nadzorczego PAŃSTWA zamieszkania, miejsca pracy, LUB
   miejsca POPEŁNIENIA domniemanego naruszenia — WYBÓR należy do osoby
@@ -276,7 +282,10 @@ KPA `Dz.U. 2025 poz. 1691`; PPSA `Dz.U. 2026 poz. 143`.
   nieuregulowanych w ustawie stosuje się KPA (art. 7 ust. 1 u.o.d.o.)
 □ TERMIN załatwienia: sprawa wymagająca postępowania wyjaśniającego —
   MIESIĄC, sprawa szczególnie skomplikowana — DWA MIESIĄCE od wszczęcia
-  (art. 35 § 3 KPA); bezczynność / przewlekłość — art. 36–37 KPA
+  (art. 35 § 3 KPA); bez okresu postępowania kontrolnego (art. 68 ust. 2
+  u.o.d.o.); bezczynność / przewlekłość — ponaglenie do Prezesa UODO
+  (art. 36–37 KPA), potem skarga do sądu administracyjnego; także gdy brak
+  informacji o postępach w 3 MIESIĄCE (art. 78 ust. 2 RODO)
   ⛔ KOREKTA: poprzednio „art. 237 § 2 KPA … do 60 dni" — art. 237 dotyczy
   skarg i wniosków z działu VIII KPA, a § 2 — zawiadamiania posłów,
   senatorów i radnych
@@ -292,7 +301,8 @@ KPA `Dz.U. 2025 poz. 1691`; PPSA `Dz.U. 2026 poz. 143`.
   RODO — art. 75 ust. 1–2) (KOREKTA 2026-12-16: było „Środek tymczasowy (art. 70)
   — na czas nie dłuższy niż 3 MIESIĄCE (art. 75 ust. 2)”; t.j. 2019/1781)
 □ Kara pieniężna — płatna w 14 DNI od upływu terminu na skargę albo od
-  uprawomocnienia się orzeczenia sądu (art. 105 ust. 1); odroczenie / raty
+  uprawomocnienia się orzeczenia sądu (art. 105 ust. 1); skarga wstrzymuje
+  wykonanie kary z mocy prawa (art. 74); odroczenie / raty
   na wniosek (ust. 2); dane do wymiaru kary — 30 DNI od żądania (art. 101a)
 □ Sektor publiczny — kara do 100 000 zł (jednostki z art. 9 pkt 1–12 i 14
   u.f.p., instytut badawczy, NBP) albo do 10 000 zł (art. 9 pkt 13 u.f.p.)
@@ -303,21 +313,23 @@ KPA `Dz.U. 2025 poz. 1691`; PPSA `Dz.U. 2026 poz. 143`.
 □ CZAS TRWANIA całości: BARDZO ZMIENNY — zależny od tempa odpowiedzi
   administratora — od KILKU TYGODNI do KILKU LAT w spornych sprawach
 □ KTO MOŻE ZŁOŻYĆ: osoba fizyczna, której dotyczy naruszenie, LUB jej
-  pełnomocnik (z PEŁNĄ zdolnością do czynności prawnych, wg KPA)
+  pełnomocnik (osoba fizyczna ze zdolnością do czynności prawnych, art. 33
+  § 1 KPA), a za jej zgodą także organizacja społeczna (art. 61 u.o.d.o.)
 ```
 
 ### 9.5 Checklist praktyczny
 
 ```
-□ Czy klient WYCZERPAŁ ścieżkę bezpośrednią z administratorem (żądanie
-  + upływ terminu 1/3 miesięcy) — jeśli NIE, doradź NAJPIERW ten krok
+□ Skarga na niewykonanie prawa z art. 15–22: czy było żądanie i minął
+  termin 1/3 miesięcy — jeśli NIE, doradź NAJPIERW ten krok; przy innych
+  naruszeniach żądanie nie jest warunkiem (9.1)
 □ Czy opis naruszenia w SKARDZE jest KONKRETNY i powołuje WŁAŚCIWY
   przepis RODO — niekompletny opis = organ NIE zbada pominiętych wątków
 □ Czy klient OCZEKUJE nałożenia kary na administratora — WYJAŚNIJ, że
   NIE JEST to możliwe żądanie w treści skargi (ale samo złożenie może
   przyczynić się do kontroli/kar z URZĘDU)
-□ Czy skargę składa PEŁNOMOCNIK — pamiętaj o opłacie 17 zł i kopii
-  pełnomocnictwa
+□ Czy skargę składa PEŁNOMOCNIK — pamiętaj o opłacie 17 zł i oryginale
+  lub uwierzytelnionym odpisie pełnomocnictwa
 □ Czy klient MYLI GIODO z UODO — WYJAŚNIJ różnicę WPROST (patrz 9.0)
 □ Czy dołączono DOWODY (korespondencja z administratorem, zrzuty
   ekranu, inne dokumenty)

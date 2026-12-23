@@ -197,14 +197,17 @@ Ustawa z 23.01.2026 r. o zmianie ustawy o krajowym systemie cyberbezpieczeństwa
 
 Kluczowe zmiany wdrażające NIS2 (Dyrektywa 2022/2555):
   → Podmioty KLUCZOWE (art. 5 ust. 1 KSC): duże firmy z sektorów kluczowych
-  → Podmioty WAŻNE (art. 5 ust. 2 KSC): średnie firmy z sektorów kluczowych i ważnych
+  → Podmioty WAŻNE (art. 5 ust. 2 KSC): średnie firmy z sektorów kluczowych (zał. nr 1)
+    oraz średnie i DUŻE z sektorów ważnych (zał. nr 2)
     Wyjątek MSSP (zarządzane usługi cyberbezpieczeństwa): próg już od małego przedsiębiorcy
     — i wtedy jest to podmiot KLUCZOWY (art. 5 ust. 1 pkt 3); przedsiębiorca komunikacji
     elektronicznej: od średniego — kluczowy (art. 5 ust. 1 pkt 2), mikro/mały — ważny
     (art. 5 ust. 2 pkt 4); niezależnie od wielkości — m.in. DNS, kwalifikowany dostawca usług
-    zaufania, podmiot krytyczny (art. 5 ust. 1 pkt 4) (KOREKTA 2026-12-16: było bez wskazania
+    zaufania, podmiot krytyczny, podmiot publiczny z zał. nr 1 (art. 5 ust. 1 pkt 4) (KOREKTA 2026-12-16: było bez wskazania
     kategorii; 2026/252 art. 1 pkt 10)
-  → Mechanizm SAMOIDENTYFIKACJI: podmioty rejestrują się samodzielnie (nie decyzja)
+  → Mechanizm SAMOIDENTYFIKACJI: wniosek o wpis do wykazu w 6 MIESIĘCY od spełnienia przesłanek
+    (art. 7c ust. 1); wyjątki: wpis z urzędu (art. 7a ust. 2 — m.in. przedsiębiorcy telekomunikacyjni,
+    podmioty publiczne i krytyczne; art. 7j — brak wniosku w terminie) i uznanie decyzją (art. 7l, 7m)
   → CSIRT sektorowe: dla każdego sektora/podsektora
   
 ✅ [VER] RZĄD 1 2026-09-16k — odczyt treści `Dz.U. 2026 poz. 252` (ogłoszona 2.03.2026,
@@ -231,6 +234,8 @@ w życie 3.04.2026) na tle t.j. `Dz.U. 2026 poz. 20`.
 ZGŁASZANIE INCYDENTU POWAŻNEGO (art. 11 ust. 1 pkt 4–4c KSC w brzmieniu od 3.04.2026):
   → WCZESNE OSTRZEŻENIE — niezwłocznie, nie później niż w ciągu 24 GODZIN od wykrycia
     (pkt 4), do właściwego CSIRT sektorowego
+    UWAGA: do komunikatu o zdolności operacyjnej CSIRT sektorowego — do CSIRT MON / NASK / GOV
+    (art. 44 ustawy zmieniającej 2026/252; nie dotyczy sektorów, których zespół powołano przed 2025 r.)
   → ZGŁOSZENIE incydentu poważnego — niezwłocznie, nie później niż w ciągu 72 GODZIN od
     wykrycia (pkt 4a)
   → sprawozdanie OKRESOWE — na wniosek CSIRT sektorowego (pkt 4b)
@@ -241,8 +246,8 @@ ZGŁASZANIE INCYDENTU POWAŻNEGO (art. 11 ust. 1 pkt 4–4c KSC w brzmieniu od 3
   ⚠️ Terminy godzinowe biegną od WYKRYCIA — liczyć z godziną (jak zegar 72 h w RODO),
      równoległe zgłoszenie do UODO przy danych osobowych — odrębny reżim (art. 33 RODO)
 
-TERMINY PRZEJŚCIOWE (⛔ art. 33 USTAWY ZMIENIAJĄCEJ 2026/252 — nie „art. 16 KSC",
-jak podawała poprzednia wersja):
+TERMINY PRZEJŚCIOWE (⛔ art. 33 USTAWY ZMIENIAJĄCEJ 2026/252 — dla podmiotów, które spełniały
+przesłanki 3.04.2026; spełniający je PÓŹNIEJ: 12 i 24 miesiące od ich spełnienia, art. 16 KSC):
   → obowiązki z rozdziału 3 KSC — 12 miesięcy: do 3.04.2027 (art. 33 ust. 1)
   → pierwszy audyt podmiotu KLUCZOWEGO (art. 15 ust. 1 KSC) — 24 miesiące: do 3.04.2028
     (art. 33 ust. 2)
@@ -274,9 +279,9 @@ KARY PIENIĘŻNE (art. 73 KSC w brzmieniu od 3.04.2026):
   (⛔ poprzednio: „2 % / 1,4 % rocznego OBROTU, wyższe" dla obu kategorii)
 
 Nowa ustawa o certyfikacji cyberbezpieczeństwa: Dz.U. 2025 poz. 1017
-  → Weszła w życie 28.08.2025 (✅ ELI 2026-09-16k — data ogólna; przepisy z odrębnymi
-    terminami — odczyt przy sprawie)
-  → Krajowy system certyfikacji (EUCS — European Cybersecurity Certification Scheme)
+  → Weszła w życie 28.08.2025 w całości (art. 41 — bez odrębnych terminów)
+  → Krajowy system certyfikacji cyberbezpieczeństwa: certyfikacja w europejskich programach
+    albo krajowych schematach (art. 3); EUCS to projekt programu UNIJNEGO dla chmury, nie system krajowy
 
 web_search: "nowelizacja KSC NIS2 Dz.U. 2026 poz. 252 obowiązki 2026 2027"
 ```

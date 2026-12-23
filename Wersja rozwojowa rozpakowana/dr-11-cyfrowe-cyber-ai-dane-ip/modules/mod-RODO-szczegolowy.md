@@ -18,7 +18,8 @@
    Podmiot przetwarzający zgłasza administratorowi bez zbędnej zwłoki (ust. 2), bez terminu
    godzinowego. ✅ [VER] RZĄD 1 2026-09-17q — EUR-Lex, tekst skonsolidowany 02016R0679
 3. Skarga do UODO → decyzja adm. → skarga do WSA (NIE do SO!)
-4. Pozew cywilny (art. 82 RODO) niezależny od skargi do UODO — można łączyć
+4. Pozew cywilny (art. 82 RODO) niezależny od skargi do UODO — można wnieść oba, ale sąd zawiesza
+   sprawę, gdy o to samo naruszenie wszczęto sprawę przed Prezesem UODO (art. 95 u.o.d.o.)
 5. Zakaz cytowania przepisów z pamięci — weryfikuj w EUR-LEX i ELI (RZĄD 1)
 ```
 
@@ -47,35 +48,37 @@ B. POZEW CYWILNY O ODSZKODOWANIE (art. 82 RODO)
    ↓ ZAWSZE sąd okręgowy, bez względu na wartość (art. 17 pkt 4^5 KPC: roszczenia z naruszenia praw
      z przepisów o ochronie danych osobowych); w zakresie nieuregulowanym RODO — KC (art. 92 u.o.d.o.)
      (ELI 2026-12-03; wcześniej „SR do 100 000 zł” — zgł. #168)
-   Niezależny od postępowania A — można prowadzić równolegle
+   Można wnieść obok A, ale sprawa przed Prezesem UODO o to samo naruszenie zawiesza proces (art. 95 u.o.d.o.)
    Ciężar dowodu: na administratorze (art. 82 ust. 3 RODO — egzoneracja)
 
 C. OBA JEDNOCZEŚNIE (A + B)
    → Dozwolone; różne tryby, różne organy
-   → Wynik w UODO nie wiąże sądu cywilnego, ale ma walor dowodowy
+   → Sąd cywilny zawiesza postępowanie do czasu zakończenia sprawy przed Prezesem UODO (art. 95 u.o.d.o.)
+   → Prawomocna decyzja Prezesa UODO stwierdzająca naruszenie WIĄŻE sąd co do samego naruszenia (art. 97);
+     szkodę i związek przyczynowy nadal trzeba udowodnić
 ```
 
 ## PODSTAWY PRZETWARZANIA (art. 6 RODO) — QUICK CHECK
 | Podstawa | Kiedy dopuszczalna | Ryzyko |
 |---|---|---|
-| Zgoda (art. 6 ust. 1 lit. a) | Dobrowolna, konkretna, świadoma, wycofalna | Cofnięcie = obowiązek usunięcia |
+| Zgoda (art. 6 ust. 1 lit. a) | Dobrowolna, konkretna, świadoma, wycofalna | Cofnięcie = obowiązek usunięcia, gdy brak innej podstawy (art. 17 ust. 1 lit. b) |
 | Umowa (lit. b) | Niezbędność do wykonania umowy | Zakres musi być proporcjonalny |
 | Obowiązek prawny (lit. c) | Przepis prawa nakazuje | Musi istnieć konkretna norma |
 | Żywotne interesy (lit. d) | Stan zagrożenia życia | Wąskie zastosowanie |
-| Interes publiczny (lit. e) | Zadania organu publicznego | Nie dotyczy podmiotów prywatnych |
-| Uzasadniony interes (lit. f) | Ważenie interesów | Niedopuszczalne dla organów pub. wobec obyw. |
+| Interes publiczny (lit. e) | Zadanie w interesie publicznym lub władza publiczna | Musi wynikać z prawa UE lub krajowego (ust. 3); może dotyczyć podmiotu prywatnego |
+| Uzasadniony interes (lit. f) | Ważenie interesów | Niedopuszczalne dla organów publicznych w ramach realizacji ich zadań |
 
 ⚠️ Dane szczególne (art. 9 RODO — zdrowie, orientacja seksualna, poglądy) wymagają podstawy z art. 9 ust. 2 + podstawy z art. 6 łącznie.
 
 ## PRAWA OSÓB — KATALOG I TERMINY (weryfikuj przed każdym pismem)
 | Prawo | Podstawa | Termin odpowiedzi | Wyjątki |
 |---|---|---|---|
-| Dostęp do danych | art. 15 | 1 miesiąc (przedł. do 3 m.) | — |
+| Dostęp do danych | art. 15 | 1 miesiąc (przedł. do 3 m.) | prawa innych osób przy kopii (ust. 4); zadania publiczne: art. 5 i 5a u.o.d.o. |
 | Sprostowanie | art. 16 | 1 miesiąc | — |
 | Usunięcie (bycie zapomnianym) | art. 17 | 1 miesiąc | obowiązek prawny, roszczenia, interes publiczny |
 | Ograniczenie przetwarzania | art. 18 | 1 miesiąc | — |
 | Przenoszalność | art. 20 | 1 miesiąc | Tylko: zgoda lub umowa + autom. przetwarzanie |
-| Sprzeciw | art. 21 | Niezwłocznie | Prawnie uzasadnione nadrzędne interesy |
+| Sprzeciw | art. 21 | 1 miesiąc na odpowiedź (art. 12 ust. 3); przetwarzanie do marketingu zakończ od razu | Ważne nadrzędne podstawy lub roszczenia (ust. 1); przy marketingu bezpośrednim brak wyjątków (ust. 3) |
 
 ## NARUSZENIE OCHRONY DANYCH — PROCEDURA
 
@@ -154,13 +157,16 @@ MONITORING POCZTY E-MAIL (art. 22³ KP, t.j. Dz.U. 2026 poz. 1245):
 CIĘŻAR DOWODU:
   → Osoba poszkodowana: udowodnienie naruszenia i szkody
   → Administrator: egzoneracja = udowodnienie, że NIE ponosi winy
-     (art. 82 ust. 3 — bardzo wysoki próg: pełna staranność nie zapobiegła)
+     (art. 82 ust. 3 — bardzo wysoki próg: „w żaden sposób”); odpowiedniość zabezpieczeń
+     wykazuje administrator (C-340/21); procesor odpowiada tylko w granicach art. 82 ust. 2
 
 SZKODA:
   → Materialna: mierzalna strata majątkowa
   → Niematerialna: stres, utrata kontroli nad danymi, uszczerbek na reputacji
   Orzecznictwo TSUE: szkoda niematerialna nie może być czysto hipotetyczna
-  (C-300/21, Österreichische Post — maj 2023): sam fakt naruszenia ≠ automatyczna szkoda
+  (C-300/21, Österreichische Post — maj 2023): sam fakt naruszenia ≠ automatyczna szkoda,
+  ale nie wolno wymagać, by szkoda osiągnęła określony stopień wagi; uzasadniona obawa przed
+  nadużyciem danych może być szkodą niemajątkową (C-340/21, pkt 85–86)
 
 BENCHMARKING KWOTOWY (orientacyjny — weryfikuj aktualnie):
   → Wycieki danych medycznych: UODO nakłada kary na ADM od 50 000 zł wzwyż
@@ -179,7 +185,7 @@ BENCHMARKING:
   → Wywołaj orzeczenia-sadowe-v2 z frazą: "RODO art. 82 odszkodowanie szkoda niematerialna"
   → Wytyczne EROD (edpb.europa.eu) — guidelines dot. danego zagadnienia
   → Wyroki TSUE: C-300/21 (Österreichische Post), C-340/21 (Natsionalna agentsia)
-    ⚠️ NIEZWERYFIKOWANE — wyszukaj URL przed powołaniem: curia.europa.eu
+    (sentencje odczytane w EUR-Lex: CELEX 62021CJ0300, 62021CJ0340)
 REKOMENDACJA: □ Skarga UODO  □ Pozew cywilny  □ Oba  □ Wezwanie przedsądowe
 ```
 
@@ -188,7 +194,9 @@ REKOMENDACJA: □ Skarga UODO  □ Pozew cywilny  □ Oba  □ Wezwanie przedsą
 |---|---|
 | Naruszenie zasad, podstaw, praw osób (art. 83 ust. 5) | 20 mln EUR lub 4% global. obrotu |
 | Naruszenia techniczne/org., IOD, certyfikacja (art. 83 ust. 4) | 10 mln EUR lub 2% |
-| Podmioty publiczne w Polsce | Ograniczone — weryfikuj ustawę o ODO |
+| Podmioty publiczne w Polsce (art. 102 u.o.d.o.) | 100 000 zł; jednostki z art. 9 pkt 13 u.f.p. — 10 000 zł |
+
+W przedsiębiorstwie z dwóch progów (kwota / % obrotu) stosuje się kwotę wyższą (art. 83 ust. 4–5).
 
 ⚠️ Kara UODO ≠ odszkodowanie dla osoby fizycznej — to dwa odrębne postępowania.
 

@@ -62,7 +62,9 @@ Krajowy certyfikat:
 - może zostać przedłużony na wniosek złożony najpóźniej miesiąc przed
   końcem ważności;
 - wymaga utrzymywania zgodności przez cały okres (art. 11) i przekazywania
-  istotnych informacji jednostce oceniającej (art. 12).
+  istotnych informacji jednostce oceniającej (art. 12);
+- przy niezgodności: propozycja działań zaradczych w 14 dni od informacji jednostki,
+  usunięcie w 2 miesiące od jej akceptacji; inaczej jednostka cofa certyfikat (art. 14).
 
 Oceny dokonuje jednostka posiadająca akredytację w odpowiednim zakresie;
 akredytacji udziela Polskie Centrum Akredytacji (art. 16–17).
@@ -78,7 +80,8 @@ akredytacji udziela Polskie Centrum Akredytacji (art. 16–17).
   przez osobę, której interes prawny lub uprawnienie naruszono (art. 26);
 - podmioty przekazują informacje nadzorcze w 21 dni od wezwania (art. 27);
 - minister może kontrolować i badać certyfikowany przedmiot, publikować
-  stwierdzoną niezgodność oraz zawiesić lub cofnąć europejski certyfikat
+  stwierdzoną niezgodność oraz zawiesić (najwyżej na 6 miesięcy) lub cofnąć
+  europejski certyfikat o poziomie „wysoki”
   w przypadkach określonych w art. 31.
 
 ## Kary pieniężne (art. 33–34)

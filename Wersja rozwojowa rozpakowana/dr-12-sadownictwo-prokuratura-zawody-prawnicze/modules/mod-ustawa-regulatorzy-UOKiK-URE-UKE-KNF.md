@@ -22,7 +22,7 @@ WSPÓLNE ZASADY DLA MODUŁU:
 
 ## ZASADY ABSOLUTNE
 
-1. Najpierw ustal organ regulacyjny i ustawę sektorową. KPA działa subsydiarnie albo w zakresie nieuregulowanym.
+1. Najpierw ustal organ regulacyjny i ustawę sektorową. KPA działa subsydiarnie albo w zakresie nieuregulowanym. Wyjątki UOKiK: nie ma wznowienia, uchylenia, zmiany ani stwierdzenia nieważności decyzji według KPA (art. 82), a do dowodów stosuje się odpowiednio KPC (art. 84).
 2. Kara administracyjna wymaga osobnej analizy: podstawa, przesłanki, miarkowanie, proporcjonalność, uzasadnienie.
 3. W decyzjach regulatorów kluczowe są: właściwość, wszczęcie, prawa strony, dowody, przesłanki materialne, termin przedawnienia kary.
 4. Nie przenoś automatycznie terminów KPA, jeśli ustawa sektorowa ma termin szczególny.
@@ -35,7 +35,7 @@ WSPÓLNE ZASADY DLA MODUŁU:
 | URE | Prawo energetyczne — Dz.U. 2026 poz. 43 według rejestru |
 | UKE | Prawo komunikacji elektronicznej — Dz.U. 2024 poz. 1221 (brak t.j.; ⏳ zm.: Dz.U. 2025 poz. 637, 820, Dz.U. 2026 poz. 252, 815 (od 4.07.2026 — art. 26: „uchyla się art. 42”), 1296); ustawa o wspieraniu rozwoju usług i sieci telekomunikacyjnych — Dz.U. 2026 poz. 562 t.j. (było: Dz.U. 2025 poz. 311 — nieaktualny t.j.; ELI 2026-10-12); ⏳ Po t.j.: Dz.U. 2026 poz. 815 (od 4.07.2026 — art. 13: nowe brzmienie art. 29d ust. 6a) |
 | KNF | ustawy sektorowe rynku finansowego — każdorazowo sprawdzić ISAP |
-| Sądowa kontrola | ⛔ **Nie WSA, lecz SO w Warszawie — sąd ochrony konkurencji i konsumentów (SOKiK):** UOKiK — miesiąc od doręczenia (art. 81 ust. 1); URE — 14 dni, zażalenie 7 dni (art. 30 ust. 2 i 4 PrEn); UKE — decyzje z wykazu ustawowego, w tym kary (Prawo komunikacji elektronicznej). **WSA/PPSA** (Dz.U. 2026 poz. 143): KNF i decyzje UKE spoza tego wykazu |
+| Sądowa kontrola | ⛔ **Nie WSA, lecz SO w Warszawie — sąd ochrony konkurencji i konsumentów (SOKiK):** odwołanie wnosi się za pośrednictwem Prezesa urzędu; UOKiK — miesiąc od doręczenia (art. 81 ust. 1), zażalenie tydzień (art. 479³² § 1 KPC); URE — 14 dni, zażalenie 7 dni (art. 30 ust. 2 i 4 PrEn); UKE — miesiąc, zażalenie tydzień (art. 479⁵⁸ § 1 i 479⁶⁶ KPC), tylko decyzje z wykazu art. 440 ust. 2 PKE, w tym kary; poza karami są natychmiast wykonalne (art. 440 ust. 4), wstrzymanie na wniosek (art. 479⁶³ KPC). **WSA/PPSA** (Dz.U. 2026 poz. 143): KNF i decyzje UKE spoza tego wykazu. KNF: wniosek o ponowne rozpatrzenie w 14 dni (art. 11 ust. 6 UNRF, art. 127 § 3 i 129 § 2 KPA, chyba że ustawa sektorowa stanowi inaczej) albo od razu skarga w 30 dni (art. 52 § 3 i 53 § 1 PPSA) |
 
 ## WALIDACJA
 

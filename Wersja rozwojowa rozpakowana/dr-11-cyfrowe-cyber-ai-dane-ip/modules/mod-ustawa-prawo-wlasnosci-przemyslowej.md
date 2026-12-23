@@ -30,7 +30,9 @@ Rejestracja UPRP (Polska) lub EUIPO (UE). Czas: 10 lat (odnawialny).
 ## Zasady absolutne
 ```
 Patent:     Pierwszeństwo od daty zgłoszenia (not first-to-invent)
-Znak:       Nieużywanie przez 5 lat → wygaśnięcie na wniosek (art. 169 p.w.p.)
+Znak:       Brak rzeczywistego używania przez 5 lat po decyzji o udzieleniu prawa → wygaśnięcie na wniosek (art. 169 p.w.p.);
+            nie, gdy są ważne powody nieużywania albo używanie wznowiono przed wnioskiem (art. 170);
+            używania dowodzi uprawniony (art. 169 ust. 6)
 Know-how:   Ochrona przez UZNK (tajemnica przedsiębiorstwa) — bez rejestracji
 Domena:     Nie jest prawem IP — spór: sąd polubowny ds. domen albo sąd powszechny (właściwość sprawdź w regulaminie rejestru)
 ```

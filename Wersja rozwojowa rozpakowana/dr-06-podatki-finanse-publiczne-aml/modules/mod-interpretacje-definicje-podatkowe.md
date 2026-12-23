@@ -40,14 +40,19 @@ ulgi innowacyjne, estoński CIT — definicje precyzowane przez KIS/MF/NSA.
 
 ```
 INTERPRETACJA INDYWIDUALNA (art. 14b–14p Op):
-  Organ: Dyrektor Krajowej Informacji Skarbowej (Dyrektor KIS)
+  Organ: Dyrektor Krajowej Informacji Skarbowej (Dyrektor KIS); podatki samorządowe
+    (m.in. od nieruchomości) — wójt, burmistrz (prezydent miasta), starosta lub marszałek (art. 14j § 1)
   Wniosek: ORD-IN — papierowo lub elektronicznie (kanały sprawdź na stronie KIS)
   Opłata: 40 zł za każdy stan faktyczny / zdarzenie przyszłe, w 7 dni od złożenia (art. 14f)
-  Termin na wydanie: 3 miesiące od złożenia (art. 14d Op)
+  Termin na wydanie: 3 miesiące od otrzymania wniosku przez organ (art. 14d § 1 Op)
     → Milczenie organu w terminie = interpretacja zgodna z wnioskiem podatnika
-    → Uwaga: organ może żądać uzupełnienia — termin biegnie od uzupełnienia
+    → Uwaga: czasu na uzupełnienie wniosku nie wlicza się do terminu (art. 14d § 1 w zw. z art. 139 § 4);
+      termin nie biegnie wtedy od nowa
   Skutek ochronny: wiąże organ podatkowy jeśli:
-    → Podatnik ZASTOSOWAŁ SIĘ do niej przed wszczęciem kontroli / postępowania
+    → Podatnik ZASTOSOWAŁ SIĘ do niej przed jej zmianą, wygaśnięciem albo doręczeniem organowi odpisu
+      prawomocnego wyroku uchylającego (art. 14k § 1)
+    → Zwolnienie z podatku (nie tylko z odsetek i sankcji) — gdy skutki zdarzenia nastąpiły po doręczeniu
+      interpretacji (art. 14m § 1 pkt 2); wyłączenia ochrony: art. 14na (m.in. GAAR, nadużycie prawa w VAT)
     → Interpretacja była wydana dla wnioskodawcy
     → Nie zmieniono przepisów / stanu faktycznego
   Zaskarżenie: skarga do WSA — **30 DNI** od doręczenia interpretacji (art. 53 § 1 PPSA, który obejmuje wprost akty z art. 3 § 2 pkt 4a — interpretacje indywidualne; od 26.06.2026 także opinie z art. 3 § 2 pkt 4b — `Dz.U. 2026 poz. 846`) — ✅ [VER] RZĄD 1 2026-09-16m
@@ -60,13 +65,13 @@ INTERPRETACJA INDYWIDUALNA (art. 14b–14p Op):
     → Zmiana przepisów będących przedmiotem interpretacji: ochrona tylko dla stanu sprzed zmiany
 
 INTERPRETACJA OGÓLNA (art. 14a Op):
-  Organ: Minister Finansów / Szef KAS
+  Organ: minister właściwy do spraw finansów publicznych (art. 14a § 1)
   Kiedy: niejednolite stosowanie przepisów lub potrzeba wyjaśnienia
   Wiąże: organy podatkowe (w sprawach tego rodzaju)
   Podatnik: nie może jej zaskarżyć, ale może się na nią powołać
   Baza: mf.gov.pl + podatki.gov.pl → Interpretacje ogólne
 
-OBJAŚNIENIA PODATKOWE (art. 14la Op — od 2019):
+OBJAŚNIENIA PODATKOWE (art. 14a § 1 pkt 2, ochrona: art. 14n § 4 Op):
   Organ: Minister Finansów
   Charakter: wyjaśnienia praktyczne sposobu stosowania przepisów
   Skutek ochronny: jak interpretacja ogólna + element "dobrej wiary" podatnika
@@ -77,7 +82,7 @@ OPINIA ZABEZPIECZAJĄCA (art. 119w Op):
   Cel: ochrona przed zastosowaniem GAAR do opisanej transakcji
   Termin: 6 miesięcy od otrzymania wniosku (art. 119zb § 1)
   Opłata: 20 000 zł, w 7 dni; przy wspólnym wniosku +5000 zł od piątego zainteresowanego (art. 119zc § 1)
-  Warunek: czynność jeszcze nie dokonana LUB w toku
+  Warunek: czynność planowana, rozpoczęta lub dokonana (art. 119w § 3)
   Odmowa opinii: gdy GAAR zastosuje się (ryzyko podatkowe)
 
 WIĄŻĄCA INFORMACJA STAWKOWA (WIS) — VAT:
@@ -205,15 +210,16 @@ OBJAŚNIENIA IP BOX z 15.07.2019:
 ```
 DEFINICJA DZIAŁALNOŚCI B+R (art. 4a pkt 26 CIT = art. 5a pkt 38 PIT — weryfikuj ISAP):
   Działalność twórcza + systematyczna = JEDEN z rodzajów:
-  (a) Badania naukowe (podstawowe / stosowane / przemysłowe)
+  (a) Badania naukowe (podstawowe / aplikacyjne — art. 4a pkt 27 CIT)
   (b) Prace rozwojowe
 
 KOSZTY KWALIFIKOWANE (art. 26e ust. 2 PIT — weryfikuj aktualne brzmienie):
   → Wynagrodzenia pracownicze (w części dotyczącej B+R)
   → Nabycie materiałów i surowców bezpośrednio używanych w B+R
-  → Nabycie sprzętu specjalistycznego
+  → Nabycie sprzętu specjalistycznego niebędącego środkiem trwałym (ust. 2 pkt 2a)
   → Odpisy amortyzacyjne od ŚT i WNiP (w części B+R)
-  → Usługi badawczo-rozwojowe od podmiotów zewnętrznych
+  → Ekspertyzy, opinie, usługi doradcze i równorzędne oraz nabycie wyników badań — od podmiotów
+    systemu szkolnictwa wyższego i nauki (ust. 2 pkt 3); od innych wykonawców — tylko CBR (ust. 3a pkt 2)
   → Koszty uzyskania patentów, praw ochronnych
 
 ODLICZENIE:
@@ -233,8 +239,9 @@ ODLICZENIE:
 INTERPRETACJA OGÓLNA MF DD8.8203.1.2023 z 25.01.2024:
   Przedmiot: przejście na estoński CIT w trakcie roku podatkowego
   Teza: Możliwe jest przejście na estoński CIT w każdym momencie roku podatkowego
-        (art. 28j ust. 5 CIT) — po zamknięciu ksiąg, złożeniu zawiadomienia
-        i sporządzeniu sprawozdania finansowego w ciągu 3 miesięcy.
+        (art. 28j ust. 5 CIT) — zawiadomienie ZAW-RD do końca pierwszego miesiąca ryczałtu;
+        zamknięcie ksiąg i sprawozdanie na ostatni dzień miesiąca poprzedzającego ryczałt
+        można wykonać po zawiadomieniu, w ciągu 3 miesięcy.
   [OD 2027-01-01: 2026/1585] art. 28j ust. 5 CIT UCHYLONY (art. 2 pkt 15 lit. b
         noweli) — od roku podatkowego rozpoczynającego się po 2026-12-31 interpretacja
         traci podstawę; wybory sprzed 2027-01-01 — art. 5 noweli (SF do 2027-01-31).
@@ -252,9 +259,11 @@ DEFINICJA UKRYTEGO ZYSKU (art. 28m ust. 3 CIT — weryfikuj ISAP;
   [OD 2027-01-01: 2026/1585] wprowadzenie do wyliczenia — także świadczenia
   pokrywane z zysków sprzed ryczałtu; nowy ust. 3a — wydatki niezwiązane
   z działalnością: inny cel niż przychód oraz sankcyjne należności publiczne):
-  → "Transakcja z podmiotem powiązanym, której warunki nie są rynkowe" = dystrybucja zysku
-  → Linia KIS: kara umowna płacona przez spółkę gdy pracownik pojawia się pijany
-    u kontrahenta = ukryty zysk (estoński CIT) — wyrok KIS (weryfikuj)
+  → Świadczenie wykonane w związku z prawem do udziału w zysku, inne niż podzielony zysk, którego
+    beneficjentem (też pośrednio) jest wspólnik lub podmiot z nim powiązany — m.in. pożyczka dla
+    wspólnika (także na warunkach rynkowych), nadwyżka ponad cenę rynkową, darowizny
+  → Świadczenie dla podmiotu niepowiązanego (np. kara umowna dla kontrahenta) nie jest ukrytym
+    zyskiem; oceń je jako wydatek niezwiązany z działalnością gospodarczą (art. 28m ust. 1 pkt 3)
   → Weryfikuj: web_search "ukryty zysk estoński CIT definicja interpretacja KIS 2024 2025"
 ```
 
@@ -265,8 +274,9 @@ DEFINICJA UKRYTEGO ZYSKU (art. 28m ust. 3 CIT — weryfikuj ISAP;
 ```
 PODSTAWA: art. 86a–86o Op (Dz.U. 2026 poz. 622 t.j.) + dyrektywa DAC6
 
-DEFINICJA SCHEMATU PODATKOWEGO (art. 86a §1 Op — weryfikuj):
-  Uzgodnienie spełniające kryterium głównej korzyści LUB inny szczególny wyróżnik
+DEFINICJA SCHEMATU PODATKOWEGO (od 1.10.2026: art. 86a § 2 pkt 13 Op):
+  Uzgodnienie transgraniczne z ogólną cechą rozpoznawczą (wymaga kryterium głównej korzyści)
+  LUB ze szczególną cechą rozpoznawczą (bez tego kryterium)
   → Kryterium głównej korzyści: główna lub jedna z głównych korzyści = korzyść podatkowa
 
 ZAKRES OD 1.10.2026 (2026/846): WYŁĄCZNIE schematy TRANSGRANICZNE, bez VAT i akcyzy;
@@ -280,7 +290,9 @@ INTERPRETACJA OGÓLNA MF DTS5.8092.2.2025 z 05.03.2025 — TAJEMNICA ZAWODOWA:
   Teza: Tajemnica zawodowa doradcy podatkowego ORAZ rzecznika patentowego = ochrona
         równa adwokatowi i radcy prawnemu w zakresie MDR.
   Konsekwencja: Doradca podatkowy/rzecznik patentowy mogą powołać się na tajemnicę
-    zawodową → obowiązek raportowania zastępują POWIADOMIENIEM innych uczestników.
+    zawodową → obowiązek raportowania zastępują POWIADOMIENIEM.
+  Od 1.10.2026 (art. 86b § 4–4a Op): pisemnie, w 7 dni, informują zlecającego im czynności promotora,
+    a gdy go nie ma — zlecającego korzystającego.
   Weryfikuj: web_search "DTS5.8092.2.2025 tajemnica zawodowa MDR doradca podatkowy"
 
 INTERPRETACJA OGÓLNA MF DTS5.8092.3.2025 z 29.07.2025 — PODWYŻSZENIE KAPITAŁU:
@@ -290,10 +302,12 @@ INTERPRETACJA OGÓLNA MF DTS5.8092.3.2025 z 29.07.2025 — PODWYŻSZENIE KAPITA�
   Weryfikuj: web_search "DTS5.8092.3.2025 podwyższenie kapitału MDR schemat podatkowy"
 
 INTERPRETACJA OGÓLNA MF DTS5.8092.4.2024 z 24.12.2024 — LEASING:
-  Teza: Klasyczna umowa leasingu operacyjnego NIE jest schematem podatkowym.
+  Teza: Klasyczna umowa leasingu operacyjnego co do zasady NIE jest schematem podatkowym;
+        może nim być, gdy spełnia przesłanki schematu (interpretacja tego nie wyklucza).
   Weryfikuj: web_search "DTS5.8092.4.2024 leasing operacyjny schemat podatkowy"
 
 ⚡ ZMIANY MDR — W MOCY OD 1.10.2026 (Dz.U. 2026 poz. 846): patrz zakres powyżej i mod-OP 6a;
+  przepisy o MDR nie mogą być przedmiotem interpretacji indywidualnej (art. 14b § 2a pkt 4);
   interpretacje ogólne z 2024–2025 dotyczą stanu sprzed zmiany — sprawdź ich aktualność.
 ```
 
@@ -317,16 +331,20 @@ INTERPRETACJA OGÓLNA MF DTS5.8092.4.2024 z 24.12.2024 — LEASING:
 ```
 MAŁY PODATNIK CIT/PIT (weryfikuj aktualne progi — ZMIENIAJĄ SIĘ):
   → Przychody za rok poprzedni ≤ 2 mln EUR z VAT, średni kurs NBP z pierwszego dnia roboczego października roku poprzedniego
-  → Skutki: niższe zaliczki kwartalne, możliwość kasy jednorazowej, niższe stawki
-  → Stawka CIT: 9% (mały podatnik) vs 19% (standardowy) — weryfikuj art. 19 CIT
+  → Skutki: zaliczki kwartalne (nie niższe), jednorazowa amortyzacja (art. 16k ust. 7 CIT), stawka 9% CIT
+  → Stawka CIT: 9% — mały podatnik (lub rozpoczynający działalność), gdy także przychody roku bieżącego
+    ≤ 2 mln EUR; nie dotyczy zysków kapitałowych; wyłączenia po przekształceniach i podziałach
+    (art. 19 ust. 1a–1d CIT); w pozostałych wypadkach 19%
 
 PODMIOT POWIĄZANY (art. 11a CIT — weryfikuj):
   → Udział ≥ 25% w kapitale, prawach głosu, udziale w zysku LUB
-  → Faktyczny wpływ na decyzje / kierownictwo wspólne
+  → Faktyczny wpływ na kluczowe decyzje LUB
+  → Małżeństwo, pokrewieństwo lub powinowactwo do drugiego stopnia z osobą wywierającą znaczący wpływ
   → Istotne przy: cenach transferowych (TP), GAAR, estońskim CIT (ukryty zysk)
 
 STAŁY ZAKŁAD (permanent establishment) dla potrzeb CIT/UPO:
-  → Brak definicji w ustawie CIT → stosuje się Komentarz OECD do modelu konwencji
+  → Definicja „zagranicznego zakładu” w art. 4a pkt 11 CIT, chyba że właściwa UPO stanowi inaczej
+    → UPO ma pierwszeństwo; pomocniczo Komentarz OECD do modelu konwencji
   → Linia KIS/NSA: praca zdalna zagranicznego pracownika w Polsce może tworzyć StZ
   → Weryfikuj: web_search "stały zakład praca zdalna nierezydent Polska 2024 2025 NSA KIS"
 
@@ -410,7 +428,7 @@ AKTUALNE SZUKANIA (generuj web_search gdy sprawdzasz konkretny temat):
 | MDR — schematy podatkowe | `mod-OP-ordynacja-podatkowa` |
 | Estoński CIT | `mod-CIT-podatek-dochodowy-prawne` |
 | Opinia zabezpieczająca (GAAR) | `mod-OP-ordynacja-podatkowa` |
-| Najem prywatny vs działalność | `mod-PIT-podatek-dochodowy-fizyczne` + `dr-02/mod-J1-najem` |
+| Najem prywatny vs działalność | `mod-PIT-podatek-dochodowy-fizyczne` + `analizator-umow-v1/references/mod-J1-najem.md` |
 | Ceny transferowe / podmiot powiązany | `mod-CIT-podatek-dochodowy-prawne` |
 | Prawa autorskie / IP (kwalifikowane) | `dr-11/mod-PrAut-wlasnosc-intelektualna-IP` |
 | Definicje kanoniczne: przychód, KUP, rezydent, działalność gospodarcza | `prawo-polskie-v2/krajowe/shared/definicje/DEF-PODATKOWE.md` (BLOK G) |

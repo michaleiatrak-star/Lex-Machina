@@ -25,7 +25,7 @@
 
 | Krok | Działanie |
 |---|---|
-| WMS-1 | Ustal, czyj adres wyznacza właściwość: pozwany — art. 27 § 1 KPC; umowa — miejsce wykonania, art. 34 § 1 KPC; czyn niedozwolony — miejsce zdarzenia, art. 35 KPC; najem/dzierżawa nieruchomości — art. 37 KPC; prawa rzeczowe na nieruchomości — art. 38 § 1 KPC (położenie nieruchomości) |
+| WMS-1 | Ustal, czyj adres wyznacza właściwość: pozwany — art. 27 § 1 KPC (osoba prawna: siedziba, art. 30; Skarb Państwa: siedziba jednostki, z której działalnością wiąże się roszczenie, art. 29); art. 34, 35 i 37 to wybór powoda obok sądu pozwanego i **nie działają przeciwko konsumentowi** (art. 31 § 2); art. 38 jest wyłączny; umowa — miejsce wykonania, art. 34 § 1 KPC; czyn niedozwolony — miejsce zdarzenia, art. 35 KPC; najem/dzierżawa nieruchomości — art. 37 KPC; prawa rzeczowe na nieruchomości — art. 38 § 1 KPC (położenie nieruchomości) |
 | WMS-2 | Wywołaj `court_for_address` z aliasem adresu z materiału (`[PII:ADDRESS:…]`, `[LMPII:D01:ADDRESS:…]`) i `basis` (np. „pozwany, art. 27 § 1 KPC”); `kind` dla sprawy innej niż cywilna (gospodarcze, pracy, ksiegi_wieczyste…) |
 | WMS-3 | `FOUND` → sąd, siedziba i adres dokładnie z wyniku; `NEAR_BOUNDARY` / `ADDRESS_*` → `[Sąd do ustalenia: …]` z kandydatami i brakiem (istniejący numer budynku); nie wybieraj |
 | WMS-4 | `kind.heard = false` → sąd rejonowy nie rozpoznaje tej kategorii (§ 3); wskaż sąd okręgu z listy `alternatives` i zaznacz, że wydział trzeba potwierdzić |

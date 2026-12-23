@@ -34,7 +34,8 @@ Stosuje rozporządzenie (UE) 2022/868 (DGA). Nie myl z ustawą o otwartych danyc
 ## 3. Pośrednictwo danych i altruizm danych
 
 - Prezes UODO: oświadczenie o zgłoszeniu (art. 20), środki nadzorcze (art. 21, 26), informacje dla skarżącego (art. 22, 27), postępowanie w sprawie naruszeń (art. 28), odmowa rejestracji organizacji altruizmu (art. 25).
-- Kary: dostawca usług pośrednictwa (art. 29), uznana organizacja altruizmu do 20 000 zł (art. 30), ponowny użytkownik, pośrednik lub organizacja za naruszenie art. 5 ust. 14 albo art. 31 rozporządzenia — do 2 000 000 zł (art. 31); dyrektywy wymiaru (art. 32); skarga do WSA wstrzymuje wykonanie (art. 34); zapłata w 14 dni (art. 36).
+- Postępowanie przed Prezesem UODO jest jednoinstancyjne: od decyzji i postanowień — skarga do sądu administracyjnego, bez odwołania i zażalenia (art. 2 ust. 2–4).
+- Kary: dostawca usług pośrednictwa — do 200 000 zł za naruszenie obowiązku zgłoszenia, do 2 000 000 zł za naruszenie warunków świadczenia usług (art. 29), uznana organizacja altruizmu do 20 000 zł (art. 30), ponowny użytkownik, pośrednik lub organizacja za naruszenie art. 5 ust. 14 albo art. 31 rozporządzenia — do 2 000 000 zł (art. 31); dyrektywy wymiaru (art. 32); skarga do WSA wstrzymuje wykonanie (art. 34); zapłata w 14 dni (art. 36).
 
 ## 4. Zmiany
 
