@@ -805,17 +805,12 @@ kancelaryjnej przy WINDYKACJI należności handlowych)
     korektę STANOWI akceptowane POTWIERDZENIE statusu VAT dłużnika/
     wierzyciela — WARTO archiwizować JAKO dowód spełnienia warunków
 
-⭐ PRZESUNIĘCIE terminu PŁATNOŚCI: jeśli STRONY (za zgodą OBU) chcą
-  USTALIĆ nowy termin PŁATNOŚCI — MUSI to nastąpić W okresie, GDY
-  NIE minęło jeszcze 90 dni OD pierwotnego terminu — NIEDOCHOWANIE
-  tego (wg STANOWISKA organów) SKUTKUJE obowiązkiem rozliczenia ulgi
-  MIMO późniejszej zmiany terminu
-
-⭐ UMORZENIE zobowiązania: NIE stanowi "UREGULOWANIA należności" w
-  rozumieniu USTAWY — umorzenie PRZEZ wierzyciela NIE zwalnia go z
-  obowiązku WYKAZANIA podatku należnego (wg ulgi), a DŁUŻNIK traci
-  PRAWO do odliczenia — SKUTKI SYMETRYCZNE do braku ZAPŁATY, nie
-  identyczne Z "uregulowaniem"
+⚠️ PRZESUNIĘCIE terminu płatności i UMORZENIE wierzytelności: art. 89a
+  i 89b nie regulują tych sytuacji wprost (mówią o wierzytelności, która
+  „nie została uregulowana lub zbyta w jakiejkolwiek formie” w 90 dni od
+  terminu płatności określonego w umowie lub na fakturze). Skutek aneksu
+  zawartego po upływie 90 dni oraz umorzenia ustal w interpretacji KIS
+  odczytanej w EUREKA; moduł nie podaje dla nich źródła.
 
 Checklist praktyczny (WIERZYCIEL — dochodzenie ulgi):
 □ Czy MINĘŁO 90 dni OD terminu płatności OKREŚLONEGO w umowie/na
