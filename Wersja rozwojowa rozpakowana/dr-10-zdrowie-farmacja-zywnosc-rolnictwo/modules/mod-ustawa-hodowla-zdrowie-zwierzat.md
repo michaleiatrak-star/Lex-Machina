@@ -233,7 +233,7 @@ KONTEKST/PRZYCZYNY (dane potwierdzające zasadność regulacji):
     lisom, jenotom, szynszylom — poprawa warunków w PRAKTYCE
     NIEMOŻLIWA
   → Norka amerykańska: wpisana na unijną LISTĘ GATUNKÓW INWAZYJNYCH
-    w sierpniu 2025 r. — dodatkowy argument środowiskowy (nie tylko
+    (rozp. wykonawcze 2025/1422) ze skutkiem od 7.08.2027 — dodatkowy argument środowiskowy (nie tylko
     dobrostanowy)
   → Skala BRANŻY przed zakazem: ok. 200-318 aktywnych ferm (dane się
     różnią zależnie od źródła/roku), ok. 2-3 mln zwierząt rocznie
@@ -489,8 +489,9 @@ SZCZEPIENIE PRZECIWKO WŚCIEKLIŹNIE (psy) — OBOWIĄZEK NIEZMIENIONY co
   1) CZIPOWANIE — ustawa o zdrowiu zwierząt (art. 44) NIE nakazuje oznakowania psa przed
      szczepieniem krajowym; reguluje jedynie wpis numeru, gdy oznakowanie nastąpiło. Powszechny
      obowiązek wprowadza dopiero ustawa o KROPiK, od 11.06.2028 (sekcja niżej)
-  2) OBOWIĄZKOWA REJESTRACJA hodowli psów/kotów RASOWYCH w
-     Powiatowym Inspektoracie Weterynarii (PIW) — NOWY wymóg
+  2) OBOWIĄZKOWA REJESTRACJA KAŻDEJ hodowli psów, kotów lub fretek (nie tylko
+     rasowych) u powiatowego lekarza weterynarii przed rozpoczęciem — art. 84 rozp. 2016/429, art. 55
+     i 57 ustawy, bez zwolnienia w Dz.U. 2026 poz. 292 — NOWY wymóg
      administracyjny, wprowadzony W ODPOWIEDZI na głośne przypadki
      nieprawidłowości w hodowlach (szeroko relacjonowane w mediach
      na początku 2026 r.)

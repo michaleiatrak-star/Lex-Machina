@@ -8,27 +8,32 @@
 
 ## Akt prawny
 **Ustawa z 16.06.2023 r. o jakosci w opiece zdrowotnej i bezpieczenstwie pacjenta**
-- **Dz.U. 2023 poz. 1692** (ze zm., weszla w life 08.08.2023)
+- **Dz.U. 2023 poz. 1692** (ze zm., weszla w zycie 08.09.2023; art. 26 ust. 1-3 i 5, 28-41 i in. od 1.01.2024 - art. 67)
   VER: isap.sejm.gov.pl [2026-05-31]
 
 **Weryfikacja w ELI (RZĄD 1) przed kazdy cytowaniem.**
 
 ## Zakres
-Nowa ustawa wprowadzila system akredytacji i zdarzen niepozadanych.
+System jakosci: autoryzacja (warunek umowy z NFZ w sieci szpitali - art. 6), wewnetrzny system
+zarzadzania jakoscia i bezpieczenstwem, akredytacja, rejestry medyczne (art. 3).
 
-## Rejestr zdarzen niepozadanych
+## Zdarzenia niepozadane - wewnetrzny system
 ```
-Obowiazkowy:  Podmiot leczniczy prowadzi wewnetrzny rejestr
-Zdarzenie:    Kazde niechciane zdarzenie w opiece (bez wzgledu na skutek)
-Analiza:      Przyczyny + plan naprawczy
-Zewnetrzny:   Raportowanie do Centrum Monitorowania Jakosci (CMJ) - dobrowolne
-Cel: Uczenie sie z bledow bez karania
+Obowiazek:    Podmiot z umowa z NFZ prowadzi wewnetrzny system i w jego ramach monitoruje zdarzenia
+              niepozadane (art. 18 ust. 1, ust. 3 pkt 5); ustawa nie tworzy odrebnego rejestru zdarzen
+              ani obowiazku zglaszania ich do CMJ
+Zdarzenie:    Powodujace lub mogace spowodowac negatywny skutek dla zdrowia lub zycia pacjenta; nie jest
+              nim przewidywany skutek prawidlowo udzielonego swiadczenia (art. 2 pkt 8)
+Analiza:      Przyczyny zrodlowe - odpowiada kierownik podmiotu (art. 19)
+Odpowiedzialnosc: ustawa nie wylacza odpowiedzialnosci za zdarzenie
 ```
 
 ## Akredytacja podmiotow leczniczych
 ```
-Organ:        Centrum Monitorowania Jakosci w Ochronie Zdrowia (CMJ)
-Dobrowolna:   Podmiot leczniczy skladaswniosek
+Organ:        Udziela i cofa minister wlasciwy do spraw zdrowia (art. 21 ust. 2, 37, 38) po rekomendacji Rady
+              Akredytacyjnej; procedure prowadzi osrodek akredytacyjny - jednostka podlegla ministrowi (CMJ).
+              Odmowa: sprzeciw do ministra w 14 dni (art. 37 ust. 4)
+Dobrowolna:   Podmiot sklada wniosek do ministra za posrednictwem osrodka akredytacyjnego (art. 26 ust. 1)
 Certyfikat:   ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — było
               błędnie "3 lata". To STARA wartość SPRZED reformy z
               16.06.2023 r. Aktualnie: **4 LATA** (art. 21 ust. 2
@@ -43,7 +48,7 @@ Certyfikat:   ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — było
               wydane na podstawie POPRZEDNICH przepisów zachowują
               ważność przez okres, na jaki zostały wydane (nie są
               automatycznie skracane/wydłużane).
-Standardy:    Opracowywane przez CMJ, zatwierdzane przez ministra zdrowia
+Standardy:    Projekty opracowuje Rada Akredytacyjna, zatwierdza i oglasza minister (art. 22)
 Uplecenie akredytacji: Mozliwe dodatkowe pozarynkowe ulatwienia w kontraktowaniu z NFZ
 ```
 

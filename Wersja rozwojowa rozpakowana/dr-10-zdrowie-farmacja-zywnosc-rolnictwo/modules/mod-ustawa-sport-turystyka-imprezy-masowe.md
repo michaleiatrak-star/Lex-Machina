@@ -37,14 +37,14 @@ Sprawdź: umowę, program, zmianę świadczeń, reklamację, termin, dowody zdj�
 
 | Przepis | Kwalifikator |
 |---|---|
-| art. 47 ust. 1–3 | odstąpienie przez podróżnego **w każdym czasie przed rozpoczęciem**; opłata odpowiednia i uzasadniona (w braku stawek w umowie: cena minus zaoszczędzone koszty); na żądanie organizator uzasadnia wysokość |
+| art. 47 ust. 1–3 | odstąpienie przez podróżnego **w każdym czasie przed rozpoczęciem**; opłata odpowiednia i uzasadniona (w braku stawek w umowie: cena minus zaoszczędzone koszty lub wpływy z alternatywnego wykorzystania usług); na żądanie organizator uzasadnia wysokość |
 | art. 47 ust. 4 | nieuniknione i nadzwyczajne okoliczności w miejscu docelowym → odstąpienie **bez opłaty**, zwrot wpłat bez odszkodowania |
 | art. 47 ust. 5–6 | organizator rozwiązuje umowę (za mało zgłoszeń — terminy 20 dni / 7 dni / 48 h; siła wyższa) → pełny zwrot; **zwrot w 14 dni** |
 | art. 47 ust. 7 | umowa zawarta poza lokalem przedsiębiorstwa → konsument odstępuje w 14 dni bez przyczyny i kosztów (wyjątek: wcześniejsze zamówienie konsumenta) |
 | art. 47a–47b (od 2026-08-11) | po komunikacie ministra (art. 15kc ust. 14 ustawy COVID-19) i niezrealizowaniu imprezy z powodu nadzwyczajnych okoliczności — **voucher za zgodą podróżnego** (wartość ≥ wpłaty, ważny rok, przedłużalny o rok); przyjęcie vouchera = bezskuteczność odstąpienia / rozwiązania; niewykorzystany → zwrot w 14 dni |
 | art. 48 ust. 1 | organizator odpowiada za wszystkie usługi z umowy, także wykonywane przez innych dostawców |
 | art. 48 ust. 2 | podróżny zawiadamia o niezgodności **niezwłocznie**, w miarę możliwości w trakcie imprezy |
-| art. 48 ust. 3–4 | organizator usuwa niezgodność (wyjątek: niemożliwe / niewspółmierne koszty); bezczynność w terminie wyznaczonym → podróżny usuwa sam na koszt organizatora |
+| art. 48 ust. 3–4 | organizator usuwa niezgodność (wyjątek: niemożliwe / niewspółmierne koszty); bezczynność w rozsądnym terminie wyznaczonym → podróżny usuwa sam na koszt organizatora (termin zbędny przy odmowie lub potrzebie niezwłocznego usunięcia) |
 | art. 48 ust. 5–7, 10 | świadczenia zastępcze bez dopłat; niższa jakość → obniżka ceny; odrzucenie tylko gdy nieporównywalne lub obniżka nieodpowiednia |
 | art. 48 ust. 8 | niezgodność istotna, nieusunięta w terminie → **rozwiązanie umowy bez opłaty** |
 | art. 48 ust. 9, 11–13 | powrót do kraju bez dodatkowych kosztów; przy nadzwyczajnych okolicznościach — zakwaterowanie do 3 nocy (art. 49 — bez limitu dla osób szczególnie chronionych, zawiadomienie 48 h przed) |
@@ -60,9 +60,9 @@ Kolejność analizy sporu: kwalifikacja (impreza vs powiązane usługi vs sam pr
 
 ## IMPREZA MASOWA — CHECKLISTA
 
-- kwalifikacja imprezy,
-- zezwolenie,
-- opinie policji/PSP/sanepidu,
+- kwalifikacja imprezy (art. 3 UBIM: progi 1000 miejsc na stadionie lub terenie; w hali lub budynku 500 — artystyczno-rozrywkowa, 300 — sportowa; wyłączenia w pkt 1, m.in. teatry, kina, szkoły),
+- zezwolenie wójta/burmistrza/prezydenta miasta — wniosek najpóźniej 30 dni przed imprezą (wyjątkowo 14 — art. 25 ust. 1a); odwołanie nie wstrzymuje wykonania (art. 24, 25, 29),
+- opinie policji/PSP/dysponenta zespołów ratownictwa medycznego/sanepidu — wnioski w tym samym terminie 30 dni; od 2027-01-01 sprawdź art. 25a dla imprez artystyczno-rozrywkowych (2026/875),
 - regulamin,
 - zabezpieczenie medyczne,
 - odpowiedzialność organizatora.

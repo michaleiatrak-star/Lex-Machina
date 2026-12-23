@@ -141,16 +141,22 @@ ZAJĘTYM stanowisku
   jednak odpowiedzieć w 30 dni; Rzecznik może żądać wszczęcia postępowania dyscyplinarnego
 □ ⭐ DECYZJE ADMINISTRACYJNE Rzecznika — ma realne środki władcze:
   □ praktyki naruszające ZBIOROWE prawa pacjentów: uznanie praktyki i nakaz zaniechania
-    (art. 59, 64); decyzja ostateczna, skarga do WSA
+    (art. 59, 64); decyzja ostateczna i natychmiast wykonalna (art. 64 ust. 1, 65), skarga do WSA (art. 66)
   □ KARA do 500 000 zł za niewykonanie działań nakazanych decyzją (art. 68)
-  □ KARA do 50 000 zł za nieprzekazanie żądanych dokumentów i informacji (art. 69)
-  □ ŚWIADCZENIE KOMPENSACYJNE z Funduszu Kompensacyjnego Zdarzeń Medycznych (art. 67z i n.)
+  □ KARA do 50 000 zł za nieprzekazanie dokumentów i informacji żądanych w sprawie praktyk zbiorowych (art. 61)
+    albo świadczenia kompensacyjnego (art. 67z ust. 1 pkt 2) — art. 69; nie obejmuje żądania z art. 52
+  □ ŚWIADCZENIE KOMPENSACYJNE z Funduszu Kompensacyjnego Zdarzeń Medycznych (art. 67q–67zf): tylko szpital
+    i świadczenia finansowane ze środków publicznych; wniosek w ROK od dowiedzenia się, najdalej 3 LATA od
+    zdarzenia, opłata 300 zł (waloryzowana; art. 67t); odwołanie do Komisji Odwoławczej (art. 67ze)
 □ W sprawach CYWILNYCH o naruszenie praw pacjenta działa na prawach prokuratora (art. 55)
 □ Postępowanie przed Rzecznikiem jest NIEZALEŻNE i RÓWNOLEGŁE wobec:
   postępowania CYWILNEGO (odszkodowanie/zadośćuczynienie za błąd
   medyczny), postępowania KARNEGO, postępowania DYSCYPLINARNEGO
   zawodowego, oraz kontroli NFZ/GIS/GIF — Rzecznik MOŻE, ale NIE MUSI,
   przekazać sprawę do TYCH organów zamiast/obok własnego postępowania
+⛔ WYJĄTEK — świadczenie kompensacyjne: nie przysługuje, gdy toczy się lub zakończył proces cywilny o odszkodowanie,
+  rentę lub zadośćuczynienie albo wypłacono je z OC (art. 67v); przyjęcie świadczenia = zrzeczenie się tych
+  roszczeń co do szkód ujawnionych do dnia złożenia wniosku (art. 67zc ust. 2)
 ```
 
 ---
@@ -165,10 +171,12 @@ ZAJĘTYM stanowisku
   druga sytuacja, sprawdź czy KWALIFIKUJE się jako praktyka
   naruszająca ZBIOROWE prawa pacjentów (odrębny reżim)
 □ Czy klient OCZEKUJE, że Rzecznik "UKARZE" placówkę — w sprawie indywidualnej tylko wystąpienie i żądanie
-  postępowania dyscyplinarnego; kary pieniężne dotyczą praktyk zbiorowych i odmowy dokumentów
+  postępowania dyscyplinarnego; kary pieniężne dotyczą praktyk zbiorowych oraz nieprzekazania dokumentów
+  w sprawie praktyk zbiorowych lub świadczenia kompensacyjnego (art. 68–69)
 □ Czy WARTO równolegle rozważyć INNE ścieżki (pozew cywilny o
   odszkodowanie, zawiadomienie o przestępstwie, skarga do NFZ) —
-  postępowanie przed Rzecznikiem NIE WYKLUCZA tych ścieżek
+  postępowanie wyjaśniające NIE WYKLUCZA tych ścieżek (inaczej świadczenie kompensacyjne — sekcja 5, przed pozwem
+  sprawdź art. 67v; na czas tego postępowania przedawnienie roszczeń nie biegnie — art. 67w ust. 2)
 □ Jeśli KLIENT jest PODMIOTEM udzielającym świadczeń zdrowotnych, który
   OTRZYMAŁ wystąpienie Rzecznika — PRZYPOMNIJ o TERMINIE 30 DNI na
   odpowiedź (podjęte działania/zajęte stanowisko)
@@ -187,7 +195,8 @@ ZAJĘTYM stanowisku
 - **`mod-ustawa-dzialalnosc-lecznicza-pacjent.md`** (DR-10) — kontekst
   podmiotów leczniczych.
 - **DR-05 (Prawo Administracyjne)** — art. 127 §3 KPA stosowany
-  ODPOWIEDNIO do odwołania od decyzji Rzecznika ws. wniosku.
+  ODPOWIEDNIO do wniosku o ponowne rozpatrzenie po niestwierdzeniu naruszenia (art. 53 ust. 3 UPP), potem skarga
+  do WSA; decyzje o praktykach zbiorowych są ostateczne — od razu skarga do WSA (art. 65–66).
 
 ---
 
