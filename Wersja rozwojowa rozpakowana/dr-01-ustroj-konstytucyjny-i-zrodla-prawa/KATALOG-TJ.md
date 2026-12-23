@@ -75,7 +75,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UKRS — o Krajowej Radzie Sądownictwa | Dz.U. 2024 poz. 1186 t.j. | mod-KRS-current-state-COV, mod-ustawa-KRS-i-ustroj-wladzy | nagłówek modułu |
 | UMPS — o wykonywaniu mandatu posła i senatora | Dz.U. 2026 poz. 1282 t.j. | mod-mandat-posla-senatora-current-state-COV, mod-ustawa-KRS-i-ustroj-wladzy | nagłówek modułu |
 | UPP — o partiach politycznych | Dz.U. 2023 poz. 1215 t.j. | mod-partie-polityczne-current-state-COV, mod-ustawa-partie-polityczne-referendum | nagłówek modułu |
-| UPrzew — o skardze na naruszenie prawa strony do rozpoznania sprawy w postępowaniu przygotowawczym prowadzonym lub nadzorowanym przez prokuratora i postępowaniu sądowym bez nieuzasadnionej zwłoki | Dz.U. 2023 poz. 1725 t.j. | mod-przewleklosc-current-state-COV | nagłówek modułu |
+| UPrzew — o skardze na naruszenie prawa strony do rozpoznania sprawy w postępowaniu przygotowawczym prowadzonym lub nadzorowanym przez prokuratora i postępowaniu sądowym bez nieuzasadnionej zwłoki | Dz.U. 2023 poz. 1725 t.j. | mod-przewleklosc-current-state-COV, mod-ustawa-skargi-przewleklosc-dostep-sadu | nagłówek modułu |
 | URef — o referendum ogólnokrajowym | Dz.U. 2025 poz. 300 t.j. | mod-ustawa-partie-polityczne-referendum | nagłówek modułu |
 | URefLok — o referendum lokalnym | Dz.U. 2025 poz. 472 t.j. | mod-ustawa-partie-polityczne-referendum, mod-ustawa-referendum-lokalne | nagłówek modułu |
 | URM — o Radzie Ministrów | Dz.U. 2025 poz. 780 t.j.; zm. po t.j.: 2026/160 od 2026-02-27 | mod-Rada-Ministrow-current-state-COV, mod-ustawa-KRS-i-ustroj-wladzy | nagłówek modułu |

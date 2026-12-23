@@ -22,7 +22,7 @@ DOTYCZY WIĘKSZOŚCI małych spółek z o.o. w Polsce)
   stosuje się PIERWSZY RAZ do sprawozdań za rok obrotowy ROZPOCZYNAJĄCY SIĘ PO 31.12.2023 R.;
   progi obowiązkowego BADANIA (sekcja 4d) — dopiero do roku rozpoczynającego się PO 31.12.2024 R.
 
-⭐⭐ JEDNOSTKA MIKRO (art. 3 ust. 1a): jednostka, KTÓRA W ROKU
+⭐⭐ JEDNOSTKA MIKRO (art. 3 ust. 1 pkt 1a): jednostka, KTÓRA W ROKU
   OBROTOWYM (za KTÓRY sporządza sprawozdanie) ORAZ W ROKU
   POPRZEDZAJĄCYM ten rok (a DLA jednostki ROZPOCZYNAJĄCEJ
   działalność — W ROKU rozpoczęcia) NIE PRZEKROCZYŁA CO NAJMNIEJ 2
@@ -34,7 +34,7 @@ DOTYCZY WIĘKSZOŚCI małych spółek z o.o. w Polsce)
   → **10 OSÓB** — średnioroczne ZATRUDNIENIE w przeliczeniu na
     PEŁNE ETATY
 
-⭐⭐ JEDNOSTKA MAŁA (art. 3 ust. 1b, dla podmiotu NIEBĘDĄCEGO
+⭐⭐ JEDNOSTKA MAŁA (art. 3 ust. 1 pkt 1b, dla podmiotu NIEBĘDĄCEGO
   jednostką MIKRO): analogiczna KONSTRUKCJA czasowa (bieżący +
   poprzedni rok), NIE PRZEKRACZAJĄCA CO NAJMNIEJ 2 Z 3:
   → **33 000 000 ZŁ** — suma aktywów bilansu
@@ -47,12 +47,8 @@ DOTYCZY WIĘKSZOŚCI małych spółek z o.o. w Polsce)
   DWÓCH kolejnych lat przekroczenia, NIE WYSTARCZY JEDNORAZOWE
   przekroczenie progu w JEDNYM roku
 
-⭐ DODATKOWA KWALIFIKACJA "PRZEJŚCIOWA" (art. 3 ust. 1d dla jednostki
-  małej): jednostka MAŁA to TAKŻE jednostka, KTÓRA (1) ZA POPRZEDNI
-  rok obrotowy SPORZĄDZIŁA sprawozdanie Z ZASTOSOWANIEM uproszczeń
-  DLA jednostek małych ORAZ (2) W ROKU obrotowym, za KTÓRY sporządza
-  sprawozdanie, PRZEKROCZYŁA progi — ALE JEDNORAZOWO — MECHANIZM
-  "ROCZNEGO BUFORA" utrzymania statusu
+⛔ Dawna „kwalifikacja przejściowa” z art. 3 ust. 1c–1d jest UCHYLONA —
+  utrzymanie statusu wynika już tylko z reguły dwóch lat (wyżej)
 
 ⭐⭐⭐ KATALOG DOSTĘPNYCH UPROSZCZEŃ:
   1) SPORZĄDZANIE UPROSZCZONEGO sprawozdania finansowego — WEDŁUG
@@ -66,36 +62,38 @@ DOTYCZY WIĘKSZOŚCI małych spółek z o.o. w Polsce)
      MIKRO) — POD WARUNKIEM, że PRZEDSTAWI informacje UZUPEŁNIAJĄCE
      do BILANSU (określone w załączniku)
   3) ZWOLNIENIE ZE SPORZĄDZANIA sprawozdania Z DZIAŁALNOŚCI (art. 49
-     ust. 4/49c) — DLA jednostek MIKRO i MAŁYCH, JEŻELI DECYZJĘ w
-     TEJ sprawie PODEJMIE ORGAN ZATWIERDZAJĄCY
+     ust. 4 — mikro, ust. 5 — mała) — POD WARUNKIEM podania informacji
+     o nabyciu UDZIAŁÓW (AKCJI) WŁASNYCH w informacji dodatkowej (mikro:
+     uzupełniająco do bilansu); decyzję PODEJMUJE ORGAN ZATWIERDZAJĄCY
+     (art. 49c)
   4) UPROSZCZENIA W EWIDENCJI środków TRWAŁYCH oraz wartości
      NIEMATERIALNYCH i PRAWNYCH O NISKIEJ wartości POCZĄTKOWEJ
   5) PRZYJĘCIE ZASAD AMORTYZACJI PODATKOWEJ RÓWNIEŻ dla CELÓW
-     BILANSOWYCH — POD WARUNKIEM, że ZAPEWNIAJĄ odpisanie W KOSZTY
-     środków trwałych/WNiP W OKRESIE ich ekonomicznej UŻYTECZNOŚCI
-     — ⭐ ELIMINUJE konieczność PROWADZENIA DWÓCH, ODRĘBNYCH
-     ewidencji amortyzacyjnych (podatkowej I bilansowej)
+     BILANSOWYCH (art. 32 ust. 7) — ⛔ NIE dla SPÓŁEK KAPITAŁOWYCH (w tym
+     z o.o.), S.K.A., spółek jawnych i komandytowych, których wszystkimi
+     wspólnikami z nieograniczoną odpowiedzialnością są takie spółki, ani
+     co do zasady jednostek sektora finansów publicznych (art. 32 ust. 8)
   6) KLASYFIKOWANIE UMÓW LEASINGU ZGODNIE Z przepisami PODATKOWYMI
      (NIE wg odrębnych, bilansowych zasad klasyfikacji leasingu
-     finansowego/operacyjnego) — POD warunkiem spełnienia
-     dodatkowych wymogów art. 3 ust. 6 ustawy
+     finansowego/operacyjnego) — art. 3 ust. 6, bez dodatkowych
+     warunków poza statusem i brakiem wyłączenia z ust. 1h
 
 ⭐ PROCEDURA DECYZYJNA — TO NIE JEST AUTOMATYZM: JEDNOSTKA uzyskuje
   status MIKRO/MAŁEJ WYŁĄCZNIE NA PODSTAWIE kryteriów WARTOŚCIOWYCH
-  (art. 3 ust. 1a/1b) — ALE O SAMYM FAKTYCZNYM STOSOWANIU
-  wymienionych UPROSZCZEŃ DECYDUJE ODRĘBNIE KIEROWNIK jednostki LUB
-  organ ZATWIERDZAJĄCY, W FORMIE UCHWAŁY — SPEŁNIENIE kryteriów
+  (art. 3 ust. 1 pkt 1a/1b) — ALE O FAKTYCZNYM STOSOWANIU UPROSZCZEŃ
+  DECYDUJE: uproszczone sprawozdanie i brak sprawozdania z działalności —
+  ORGAN ZATWIERDZAJĄCY (art. 49c); pozostałe — KIEROWNIK jednostki w
+  polityce rachunkowości (art. 10 ust. 2) — SPEŁNIENIE kryteriów
   WARTOŚCIOWYCH TWORZY jedynie MOŻLIWOŚĆ, NIE OBOWIĄZEK ani
   AUTOMATYCZNE zastosowanie uproszczeń
 
 ⭐⭐ WYŁĄCZENIA — KTO NIE MOŻE korzystać z uproszczeń MIMO spełnienia
-  kryteriów WARTOŚCIOWYCH (art. 3 ust. 1h): m.in. KRAJOWE
-  INSTYTUCJE PŁATNICZE, EMITENCI papierów wartościowych
-  DOPUSZCZONYCH DO obrotu (LUB ZAMIERZAJĄCY się UBIEGAĆ/UBIEGAJĄCY
-  się O DOPUSZCZENIE) NA RYNKU regulowanym EOG (Europejskiego
-  Obszaru Gospodarczego) — ⚠️ PEŁNY katalog wyłączeń art. 3 ust. 1h
-  WYMAGA weryfikacji w ELI (RZĄD 1) PRZY KONKRETNEJ sprawie, TU podane
-  TYLKO przykłady
+  kryteriów WARTOŚCIOWYCH (art. 3 ust. 1h, katalog ZAMKNIĘTY, traktowane jak
+  jednostki DUŻE): jednostki z art. 2 ust. 1 pkt 3; alternatywne spółki
+  inwestycyjne i ubiegający się o zezwolenie lub wpis; EMITENCI rynku
+  regulowanego EOG i ubiegający się o dopuszczenie; emitenci w alternatywnym
+  systemie obrotu; krajowe INSTYTUCJE PŁATNICZE; instytucje pieniądza
+  elektronicznego
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 3 ust. 1a-1d/1h (poradnikprzedsiebiorcy.pl [×2],
@@ -133,7 +131,9 @@ BEZPOŚREDNIO POWIĄZANE z progiem z sekcji 4a, art. 45 ust. 3)
   ubezpieczeń i reasekuracji, SKOK, jednostki działające na podstawie przepisów o obrocie
   papierami wartościowymi, finansowaniu społecznościowym i funduszach inwestycyjnych, fundusze
   emerytalne, krajowe instytucje płatnicze i instytucje pieniądza elektronicznego oraz
-  **SPÓŁKI AKCYJNE** (poza spółkami w organizacji na dzień bilansowy) — ⭐ CIEKAWY, MNIEJ
+  **SPÓŁKI AKCYJNE** (poza spółkami w organizacji na dzień bilansowy); także
+  spółki PRZEJMUJĄCE i NOWO ZAWIĄZANE za rok połączenia oraz sprawozdania
+  roczne według MSR (art. 64 ust. 3) — ⭐ CIEKAWY, MNIEJ
   OCZYWISTY PRZYPADEK: RÓWNIEŻ jednostki, KTÓRE DLA CELÓW
   PODATKOWYCH WYBRAŁY BILANSOWĄ METODĘ ustalania RÓŻNIC KURSOWYCH
   (na podstawie art. 14b ust. 2 ustawy o PIT LUB art. 9b ust. 1 pkt
@@ -146,12 +146,12 @@ BEZPOŚREDNIO POWIĄZANE z progiem z sekcji 4a, art. 45 ust. 3)
     prowadzonego PRZEZ Krajową Radę Biegłych Rewidentów (KRBR) —
     DZIAŁAJĄCY W IMIENIU firmy audytorskiej WPISANEJ na LISTĘ
     prowadzoną PRZEZ Polską Agencję Nadzoru Audytowego (PANA)
-  → WYBORU biegłego REWIDENTA dokonuje ORGAN ZATWIERDZAJĄCY
-    sprawozdania FINANSOWE jednostki (zgromadzenie WSPÓLNIKÓW, rada
-    NADZORCZA, LUB organ ZAŁOŻYCIELSKI, zależnie od formy prawnej)
-  → ⭐ MINIMALNY OKRES UMOWY: PIERWSZĄ umowę Z FIRMĄ audytorską
-    TRZEBA podpisać NA CZAS NIE KRÓTSZY niż **2 LATA**, z
-    MOŻLIWOŚCIĄ przedłużenia NA kolejne lata
+  → WYBORU FIRMY AUDYTORSKIEJ dokonuje ORGAN ZATWIERDZAJĄCY sprawozdanie,
+    chyba że statut, umowa lub inne wiążące przepisy stanowią inaczej;
+    ⛔ KIEROWNIK jednostki (zarząd) NIE MOŻE dokonać wyboru (art. 66 ust. 4)
+  → ⭐ MINIMALNY OKRES UMOWY: PIERWSZĄ umowę zawiera się NA CZAS NIE
+    KRÓTSZY niż **2 LATA**, przedłużenie — na kolejne CO NAJMNIEJ
+    DWULETNIE okresy (art. 66 ust. 5)
 
 ⭐⭐⭐ SANKCJE — ODRĘBNY PRZEPIS OD ART. 77 (sekcja 5 w pliku
 `part-05-sankcje-skonsolidowane.md`):
@@ -161,20 +161,20 @@ BEZPOŚREDNIO POWIĄZANE z progiem z sekcji 4a, art. 45 ust. 3)
   rewidenta — TO ODRĘBNA, SPECYFICZNA sankcja WYŁĄCZNIE za NARUSZENIE
   OBOWIĄZKU audytu, ODMIENNA od SZERSZEGO katalogu z art. 77
 
-⭐ PRAKTYCZNA KONSEKWENCJA REPUTACYJNA: sprawozdanie FINANSOWE WRAZ
-  Z OPINIĄ biegłego rewidenta JEST jednym Z dokumentów OBOWIĄZKOWO
-  PRZESYŁANYCH DO Krajowego Rejestru SĄDOWEGO (KRS) PRZEZ podmioty,
-  KTÓRYCH TO DOTYCZY — BRAK w KRS SPRAWOZDANIA/opinii Z badania
+⭐ PRAKTYCZNA KONSEKWENCJA REPUTACYJNA: SPRAWOZDANIE Z BADANIA JEST
+  jednym Z dokumentów OBOWIĄZKOWO składanych DO Krajowego Rejestru
+  SĄDOWEGO (KRS, art. 69 ust. 1 pkt 2) PRZEZ podmioty,
+  KTÓRYCH TO DOTYCZY — BRAK w KRS SPRAWOZDANIA Z badania
   MOŻE ŚWIADCZYĆ NEGATYWNIE O danej firmie I MIEĆ negatywny WPŁYW
   NA JEJ reputację (widoczne dla KONTRAHENTÓW, banków, potencjalnych
   inwestorów przeglądających PUBLICZNY rejestr KRS)
 
-⭐ POWIĄZANIE Z sekcją 4a (struktura sprawozdania): jednostki
-  PODLEGAJĄCE obowiązkowi BADANIA (opisanemu W TEJ sekcji) SĄ
-  RÓWNOCZEŚNIE zobowiązane DO sporządzania ROZSZERZONEGO sprawozdania
-  finansowego (art. 45 ust. 3 — dodatkowo zestawienie ZMIAN w
-  kapitale + rachunek PRZEPŁYWÓW pieniężnych) — TE DWA obowiązki SĄ
-  ZE SOBĄ ŚCIŚLE powiązane STRUKTURALNIE
+⭐ ROZSZERZONE sprawozdanie (zestawienie ZMIAN w kapitale + rachunek
+  PRZEPŁYWÓW): od roku obrotowego rozpoczynającego się PO 31.12.2023 r. NIE
+  jest już powiązane z badaniem — sporządza je jednostka INNA niż mikro i
+  mała (oraz jednostki sektora finansów publicznych z progami art. 64 i
+  alternatywne spółki inwestycyjne; art. 45 ust. 3). Mała spółka podlegająca
+  badaniu nie musi ich sporządzać
 
 Potwierdzone w 7+ zgodnych, AKTUALNYCH źródłach z 2026 r. (montevero.pl
 [×3, z JASNYM wyjaśnieniem zmiany progów i konkretnymi przykładami
@@ -210,11 +210,16 @@ Dz.U. 2026 poz. 522], ecovispoland.pl).
     postępowaniu CYWILNYM LUB objętych postępowaniem KARNYM albo
     PODATKOWYM: PRZEZ **5 LAT** OD początku ROKU następującego PO
     roku obrotowym, W KTÓRYM operacje/transakcje/POSTĘPOWANIE
-    ZOSTAŁY OSTATECZNIE ZAKOŃCZONE — ⭐⭐⭐ WAŻNA SPECYFIKA: DLA TEJ
+    ZOSTAŁY OSTATECZNIE ZAKOŃCZONE, spłacone, rozliczone lub
+    przedawnione — ⭐⭐⭐ WAŻNA SPECYFIKA: DLA TEJ
     kategorii TERMIN liczy się DOPIERO OD ZAKOŃCZENIA postępowania/
     transakcji, NIE OD pierwotnej OPERACJI/wystawienia dokumentu —
     PRZY DŁUGOTRWAŁYCH sporach SĄDOWYCH okres FAKTYCZNEGO
     przechowywania MOŻE być ZNACZNIE dłuższy niż standardowe 5 lat
+  → DOKUMENTACJA zasad (polityki) rachunkowości: **5 LAT** od upływu jej
+    WAŻNOŚCI; RĘKOJMIA i REKLAMACJE: **1 ROK** od upływu rękojmi lub
+    rozliczenia reklamacji; dokumenty INWENTARYZACYJNE i POZOSTAŁE dowody:
+    **5 LAT** (art. 74 ust. 2 pkt 5–8)
 
 ⭐⭐ MIEJSCE PRZECHOWYWANIA — MOŻLIWOŚĆ ARCHIWIZACJI ZEWNĘTRZNEJ:
   dokumentacja MOŻE być przechowywana POZA siedzibą jednostki,

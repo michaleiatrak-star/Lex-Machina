@@ -22,10 +22,13 @@ Postępowanie, konkurs, umowa albo spór związany z zamówieniem wszczętym lub
 |---|---|---|
 | Uchylenie | PZP z 29.01.2004 | art. 89 |
 | Postępowania i konkursy wszczęte przed 1.01.2021 | przepisy dotychczasowe | art. 90 |
-| Umowy i umowy ramowe zawarte przed 1.01.2021 albo po tej dacie w następstwie postępowań wszczętych wcześniej | przepisy dotychczasowe (także zamówienia z dawnej umowy ramowej) | art. 91 |
-| Odwołania do KIO i skargi do sądu wszczęte przed 1.01.2021; właściwość sądów dla skarg wniesionych przed tą datą | przepisy dotychczasowe | art. 92, 98 |
+| Umowy i umowy ramowe zawarte przed 1.01.2021 albo po tej dacie w następstwie postępowań wszczętych wcześniej | przepisy dotychczasowe (także zamówienia z dawnej umowy ramowej i dynamiczny system zakupów ustanowiony przed tą datą) | art. 91 ust. 1–3 |
+| Odwołania do KIO i skargi do sądu wszczęte przed 1.01.2021; właściwość sądów dla skarg wniesionych przed tą datą | przepisy dotychczasowe | art. 92 ust. 1, 98 ust. 1 |
+| Odwołania i skargi wszczęte PO 31.12.2020, choć dotyczą postępowań wszczętych wcześniej | środki ochrony prawnej według NOWEGO PZP | art. 92 ust. 2, 98 ust. 2 |
+| Mediacja i polubowne rozwiązanie sporu (art. 591 PZP) o zamówienie udzielone przed 1.01.2021 albo z dawnego postępowania | dostępne, jeżeli do dnia wniosku nie wniesiono powództwa | art. 93 |
 | Kontrole udzielania zamówień | wszczęte przed 1.01.2021 — przepisy dotychczasowe | art. 94 |
-| Koncesje i inne postępowania z ustaw zmienianych | reguły szczególne | art. 95–96 |
+| Postępowania z ustawy zmienianej w art. 34 i umowy po nich | nie stosuje się nowego PZP | art. 95 |
+| Koncesje: postępowania i umowy sprzed 1.01.2021 albo umowy z dawnych postępowań | ustawa koncesyjna w brzmieniu dotychczasowym | art. 96 |
 | Prezes UZP, UZP, KIO, Rada Zamówień Publicznych | kontynuacja od 1.01.2021 | art. 99–104 |
 | Komitet do spraw Kontroli w Zamówieniach Publicznych | utworzenie | art. 105 |
 

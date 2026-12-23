@@ -51,31 +51,31 @@ CEL USTAWY (art. 1): określa ZASADY rachunkowości ORAZ zasady
 
 ```
 ⭐⭐ KLUCZOWY PRÓG (art. 2 ust. 1 pkt 2): obowiązek prowadzenia PEŁNEJ
-  księgowości (ksiąg rachunkowych) DOTYCZY podmiotów, KTÓRYCH
-  przychody NETTO ze sprzedaży towarów i produktów za POPRZEDNI rok
-  obrotowy WYNIOSŁY co najmniej równowartość w walucie polskiej
-  **2 500 000 EURO** — ⭐ TEN PRÓG ZOSTAŁ ISTOTNIE PODWYŻSZONY
-  (potwierdzone crowe.com, maj 2026: "istotne podwyższenie
-  dotychczasowego limitu") — ⚠️ SPRAWDŹ POPRZEDNI próg PRZED
-  cytowaniem "starej" wartości — CZĘŚĆ przedsiębiorców MOŻE, DZIĘKI
-  podwyższeniu, DALEJ korzystać z UPROSZCZONEJ formy ewidencji
-  (podatkowa księga przychodów i rozchodów, KPiR)
+  księgowości (ksiąg rachunkowych) DOTYCZY OSÓB FIZYCZNYCH, spółek CYWILNYCH
+  osób fizycznych, spółek JAWNYCH osób fizycznych, spółek PARTNERSKICH i
+  przedsiębiorstw W SPADKU, KTÓRYCH przychody NETTO ze sprzedaży towarów i
+  produktów za POPRZEDNI rok obrotowy WYNIOSŁY co najmniej równowartość
+  **2 500 000 EURO** (pozostałe podmioty — bez progu, niżej)
+  — ⭐ próg obowiązuje od roku obrotowego rozpoczynającego się PO 31.12.2024 r.
+  (Dz.U. 2024 poz. 1863, art. 14 ust. 1); wcześniej **2 000 000 EURO**, z
+  przychodami z operacji finansowych (Dz.U. 2023 poz. 120). Poniżej progu —
+  podatkowa księga przychodów i rozchodów albo ryczałt
 
 ⭐ SZCZEGÓLNY PRZYPADEK (art. 2 ust. 2a): SPÓŁKI JAWNE osób
   fizycznych oraz SPÓŁKI PARTNERSKIE, KTÓRYCH przychody netto za
   POPRZEDNI rok obrotowy wyniosły MNIEJ niż RÓWNOWARTOŚĆ 2 500 000
   EURO i KTÓRE NIE STOSUJĄ dobrowolnie zasad rachunkowości z ustawy
-  — MOGĄ prowadzić UPROSZCZONĄ ewidencję — TEN SAM próg 2,5 mln EUR
-  jako GRANICZNA wartość
+  — MOGĄ prowadzić UPROSZCZONĄ ewidencję, ALE kierownik spółki MUSI złożyć
+  do KRS w **6 MIESIĘCY** od końca roku obrotowego OŚWIADCZENIE o braku
+  obowiązku sporządzenia i złożenia sprawozdania (art. 70a)
 
 ⭐ PODMIOTY OBOWIĄZANE NIEZALEŻNIE OD PRZYCHODÓW (art. 2 ust. 1 pkt
-  1 i nast., ⚠️ KATALOG WYMAGA pełnej weryfikacji w ELI (RZĄD 1) przed
-  cytowaniem w konkretnej sprawie — poniżej ORIENTACYJNE, NAJCZĘŚCIEJ
-  spotykane kategorie): SPÓŁKI KAPITAŁOWE (z o.o., akcyjne, PROSTA
-  spółka akcyjna) — NIEZALEŻNIE od skali przychodów, BANKI, ZAKŁADY
-  UBEZPIECZEŃ, JEDNOSTKI SEKTORA FINANSÓW PUBLICZNYCH — te podmioty
-  MAJĄ obowiązek PEŁNEJ księgowości OD SAMEGO POWSTANIA,
-  NIEZALEŻNIE od wielkości przychodów
+  1 i 3–7): SPÓŁKI KAPITAŁOWE (z o.o., akcyjne, PROSTA spółka akcyjna), ale
+  też spółki KOMANDYTOWE, KOMANDYTOWO-AKCYJNE oraz jawne i cywilne inne niż z
+  pkt 2; inne OSOBY PRAWNE (poza Skarbem Państwa i NBP); BANKI, ZAKŁADY
+  UBEZPIECZEŃ i inne podmioty rynku finansowego (pkt 3); JEDNOSTKI
+  SAMORZĄDU i jednostki budżetowe (pkt 4); jednostki bez osobowości prawnej
+  (pkt 5) — brzmienie pkt 6–7 i wyjątki sprawdź w ustawie
 
 ⭐ MOŻLIWOŚĆ STOSOWANIA STANDARDÓW W SPRAWACH NIEUREGULOWANYCH: w
   sprawach NIEUREGULOWANYCH przepisami ustawy, jednostki MOGĄ
@@ -120,8 +120,8 @@ CEL USTAWY (art. 1): określa ZASADY rachunkowości ORAZ zasady
 ⚠️ ODPOWIEDŹ WPROST: NIE, dziedzina NIE JEST jeszcze w pełni pokryta.
   TEN moduł (v1.0.0) obejmuje TYLKO fundamenty — ZAKRES PODMIOTOWY,
   DWIE z KILKUNASTU zasad rachunkowości, TERMINY sprawozdawcze i
-  SANKCJE. Ustawa o rachunkowości ma **165 artykułów** w **12
-  rozdziałach** — TO OBSZERNY akt, PODOBNY skalą do Ordynacji
+  SANKCJE. Ustawa o rachunkowości ma ponad 150 artykułów w **16
+  rozdziałach** (z literowanymi) — TO OBSZERNY akt, PODOBNY skalą do Ordynacji
   podatkowej czy KSH.
 
 OZNACZENIA: 🟢 PEŁNE pokrycie | 🟡 CZĘŚCIOWE (wzmianka/fragment) |
@@ -142,14 +142,14 @@ OZNACZENIA: 🟢 PEŁNE pokrycie | 🟡 CZĘŚCIOWE (wzmianka/fragment) |
 | 21 | Podpis, odmowa podpisu, zatwierdzenie; zdarzenia po dniu bilansowym, błędy lat ubiegłych | Art. 52-54 | 🟢 PEŁNE (2026-12-19) | Sekcje 4f, 4g (part-03) — z t.j. 2026/522 w ELI |
 | 11 | ⭐⭐ SKONSOLIDOWANE sprawozdania finansowe, grupy kapitałowe | Rozdz. 6 (art. 55-63) | 🟢 PEŁNE (2026-08-13) | Sekcja 5b — obowiązek, progi zwolnienia (⚠️ progi wymagają weryfikacji w ELI (RZĄD 1) — rozbieżność między źródłami), metody konsolidacji (pełna/praw własności/proporcjonalna), wyłączenia, MSR |
 | 12 | Badanie i ogłaszanie sprawozdań — KTO musi poddać się badaniu przez biegłego rewidenta | Rozdz. 7 (art. 64-65) | 🟢 PEŁNE (2026-08-11) | Sekcja 4d — progi 3,125/6,25 mln EUR/50 osób (art. 64 ust. 1 pkt 4), przeliczanie walutowe, sankcje art. 79, powiązanie z sekcją 4a |
-| 13 | Rachunkowość jednostek MIKRO i MAŁYCH — uproszczenia | Art. 3 ust. 1a-1b i powiązane | 🟢 PEŁNE (2026-08-11) | Sekcja 4c — progi, utrata statusu, katalog uproszczeń, procedura decyzyjna, wyłączenia |
+| 13 | Rachunkowość jednostek MIKRO i MAŁYCH — uproszczenia | Art. 3 ust. 1 pkt 1a-1b i powiązane | 🟢 PEŁNE (2026-08-11) | Sekcja 4c — progi, utrata statusu, katalog uproszczeń, procedura decyzyjna, wyłączenia |
 | 14 | Usługowe prowadzenie ksiąg — wymogi dla biur rachunkowych | Rozdz. 8a (art. 76a-76i) | 🟢 PEŁNE (2026-08-13) | Sekcja 5f — ⭐ istotna korekta: brak wymogu certyfikatu od 10.08.2014 r. (liberalizacja), wymogi osobowe art. 76a ust. 3, obowiązkowe OC art. 76h, powiązanie z AML |
 | 15 | Przechowywanie dokumentacji księgowej — terminy archiwizacji | Rozdz. 8 (art. 71-74) | 🟢 PEŁNE (2026-08-11) | Sekcja 4e — zróżnicowane okresy, archiwizacja zewnętrzna, interakcja z Ordynacją podatkową/ZUS |
 | 16 | Elektroniczna forma ksiąg, e-sprawozdania (XML/XBRL), KSeF jako powiązanie | Rozdz. 2, przepisy szczególne | 🟡 CZĘŚCIOWE | Wzmianka o formie komputerowej (sekcja 3) — BRAK szczegółów e-sprawozdań — NIE objęte tą sesją, pozostaje priorytetem na przyszłość |
 | 17 | Odpowiedzialność CYWILNA (odszkodowawcza) za błędy księgowe | Poza samą u.o.r. — KC/KSH | 🟢 PEŁNE (2026-08-13) | Sekcja 5e — art. 293/483 KSH, krąg podmiotów, charakter odpowiedzialności, business judgment rule (art. 293 § 3), relacja do trzech równoległych reżimów odpowiedzialności (u.o.r./KKS/KSH) |
-| 18 | ESG/CSRD — obowiązki sprawozdawcze zrównoważonego rozwoju | Nowy Rozdział 6c u.o.r. (art. 49b i n.) | 🟢 PEŁNE (2026-08-13) | Sekcja 5c — ⭐⭐⭐ WAŻNE ODKRYCIE: temat był podwójną luką (brak i tu, i w DR-15 dokąd był odesłany — sprawdzono, DR-15 też nie zawiera ESG/CSRD). Pełna chronologia trzech nowelizacji (12.2024/07.2025/02.2026), harmonogram raportowania, atestacja |
-| 19 | Waluta sprawozdań, przeliczanie walut obcych | Art. 30 i powiązane | 🟢 PEŁNE (2026-08-13) | Sekcja 5d — dwa momenty przeliczania, różnice kursowe, powiązanie z metodą podatkową CIT/PIT art. 15a |
-| 20 | Historia nowelizacji progu 2,5 mln EUR — POPRZEDNIA wartość, DATA zmiany | — | 🔴 BRAK | Sam fakt "podwyższono" jest w module, ALE BEZ konkretnej poprzedniej kwoty i daty wejścia w życie zmiany — NIE objęte tą sesją |
+| 18 | ESG/CSRD — obowiązki sprawozdawcze zrównoważonego rozwoju | Rozdział 6c u.o.r. (art. 63p i n.; art. 49b uchylony) | 🟢 PEŁNE (2026-08-13) | Sekcja 5c — ⭐⭐⭐ WAŻNE ODKRYCIE: temat był podwójną luką (brak i tu, i w DR-15 dokąd był odesłany — sprawdzono, DR-15 też nie zawiera ESG/CSRD). Pełna chronologia trzech nowelizacji (12.2024/07.2025/02.2026), harmonogram raportowania, atestacja |
+| 19 | Waluta sprawozdań, przeliczanie walut obcych | Art. 30 i powiązane | 🟢 PEŁNE (2026-08-13) | Sekcja 5d — dwa momenty przeliczania, różnice kursowe, powiązanie z metodą podatkową (art. 15a CIT, art. 24c PIT) |
+| 20 | Historia nowelizacji progu 2,5 mln EUR — POPRZEDNIA wartość, DATA zmiany | — | 🟢 PEŁNE (2026-12-23) | Sekcja 2 — poprzednio 2 000 000 EUR; 2 500 000 EUR od roku obrotowego rozpoczynającego się po 31.12.2024 (Dz.U. 2024 poz. 1863) |
 
 ⭐ PODSUMOWANIE LICZBOWE (zaktualizowane 2026-08-13, po domknięciu
   pięciu głównych luk na żądanie użytkownika: konsolidacja, ESG/CSRD,
@@ -165,16 +165,10 @@ OZNACZENIA: 🟢 PEŁNE pokrycie | 🟡 CZĘŚCIOWE (wzmianka/fragment) |
   usługowego prowadzenia ksiąg rachunkowych (z istotną korektą:
   liberalizacja od 2014 r., brak wymogu certyfikatu).
 
-⭐ REKOMENDACJA PRIORYTETÓW NA PRZYSZŁOŚĆ (zaktualizowane
-  2026-08-13): pozostałe trzy luki 🔴 BRAK to: #10 (sprawozdanie z
-  działalności — odrębne od finansowego, art. 49), #20 (historia
-  nowelizacji progu 2,5 mln EUR — kwota/data poprzedniej wersji).
-  Dwie pozycje 🟡 CZĘŚCIOWE: #8 (wynik finansowy art. 42-44 —
-  sygnalizowany w sekcji 5g, nieopracowany szczegółowo) i #16
-  (elektroniczna forma ksiąg/e-sprawozdania XML/XBRL — wzmiankowana,
-  bez szczegółów). Wszystkie cztery mają niższy priorytet praktyczny
-  niż tematy domknięte w tej sesji — do opracowania reaktywnie przy
-  konkretnej sprawie tego wymagającej.
+⭐ REKOMENDACJA PRIORYTETÓW NA PRZYSZŁOŚĆ (zaktualizowane 2026-12-23):
+  luki 🔴 BRAK domknięte (#10, #20). Pozostają 🟡 CZĘŚCIOWE: #8 (wynik
+  finansowy art. 42-44) i #16 (elektroniczna forma ksiąg i e-sprawozdania)
+  — do opracowania reaktywnie przy konkretnej sprawie.
 ```
 
 ---

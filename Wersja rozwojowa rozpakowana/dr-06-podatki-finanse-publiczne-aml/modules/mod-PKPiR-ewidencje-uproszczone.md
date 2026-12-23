@@ -35,20 +35,23 @@ pismem procesowym potwierdź brzmienie wprost na ISAP.
 
 ```
 USTAWA: art. 24a ustawy z 26.07.1991 r. o podatku dochodowym od osób
-  fizycznych (delegacja ustawowa dla rozporządzenia wykonawczego —
-  ust. 8)
+  fizycznych (delegacja ustawowa dla rozporządzenia w sprawie księgi —
+  ust. 7; ust. 8 — dodatkowe dane i zwolnienia z formy elektronicznej)
   ⚠️ NOWELIZACJA ART. 24a — DOPRECYZOWANA METRYKA (dopisane 2026-08-15x,
     audyt TRYB DZU / F-85): ustawa z 15.05.2026 r. o zmianie ustawy o PIT,
     ustawy o CIT oraz ustawy o zryczałtowanym podatku dochodowym —
     **Dz.U. 2026 poz. 779**, publikacja 15.06.2026, w życie **1.07.2026**
     (wyjątki: art. 1 pkt 7, art. 2 pkt 1 lit. c i art. 3 — dzień po
-    ogłoszeniu). Zmiana ma charakter TERMINOLOGICZNY, nie konstrukcyjny:
-    w ust. 1 skreślono skrót „zwaną dalej »księgą«", a w ust. 1a-1c wyrazy
-    „w prowadzonej księdze albo w prowadzonych księgach rachunkowych,
-    o których mowa w ust. 1" zastąpiono wyrazami „w podatkowej księdze
-    przychodów i rozchodów albo księgach rachunkowych". Przepisy
-    wykonawcze wydane na podstawie art. 24a ust. 8 ZACHOWUJĄ MOC — czyli
-    rozporządzenie z 6.09.2025 r. (niżej) pozostaje aktualne.
+    ogłoszeniu). Zmiana jest głównie terminologiczna (skreślony skrót
+    „zwaną dalej »księgą«", pełna nazwa „podatkowa księga przychodów
+    i rozchodów" w ust. 1a-1c), ale dwie zmiany są MERYTORYCZNE:
+    • ust. 1e — PKPiR i ewidencję środków trwałych przesyła się do upływu
+      terminu zeznania rocznego, a KSIĘGI RACHUNKOWE do 31 lipca;
+    • ust. 1g (dodany) — pełnomocnictwo do podpisywania e-deklaracji
+      obejmuje podpisywanie przesyłanych ksiąg i ewidencji.
+    Przepisy wykonawcze z art. 24a ust. 8 (Dz.U. 2025 poz. 1311) ZACHOWUJĄ
+    MOC (art. 4 noweli); ust. 7, podstawa rozporządzenia z 6.09.2025 r.
+    o księdze (niżej), nie był zmieniany.
     ⛔ SKUTEK PRAKTYCZNY DLA PISM: w powołaniach na art. 24a ust. 1a-1c
     NIE używać skrótu „księga" jako terminu ustawowego — od 1.07.2026
     ustawa posługuje się pełną nazwą „podatkowa księga przychodów
@@ -65,14 +68,13 @@ ROZPORZĄDZENIE WYKONAWCZE — ZMIANA OD 1.01.2026 R.:
     6.09.2025 r. w sprawie prowadzenia podatkowej księgi przychodów
     i rozchodów (Dz.U. 2025 poz. 1299) — ✅ POTWIERDZONE bezpośrednio
     na isap.sejm.gov.pl (WDU20250001299) i gov.pl/web/finanse
-  ⭐ PRZEPIS PRZEJŚCIOWY: do wniosków złożonych na podstawie starego
-    rozporządzenia (do 31.12.2025 r.) stosuje się przepisy
-    DOTYCHCZASOWE — sprawdź, czy sprawa nie dotyczy okresu przed
-    zmianą, zanim zastosujesz nowe rozporządzenie
+  ⭐ PRZEPIS PRZEJŚCIOWY (§ 23–24): do wniosków o zwolnienie z prowadzenia
+    księgi złożonych do 31.12.2025 r. stosuje się przepisy DOTYCHCZASOWE,
+    a zwolnienia już przyznane działają przez okres, na jaki je przyznano
 
 GENEZA NOWELIZACJI: dostosowanie do NOWEGO obowiązku (wprowadzanego
-  do ustawy o PIT) PROWADZENIA księgi WYŁĄCZNIE w postaci
-  ELEKTRONICZNEJ, przy użyciu PROGRAMÓW komputerowych, oraz
+  do ustawy o PIT ETAPAMI, patrz sekcja 3 i 6) PROWADZENIA księgi przy
+  użyciu PROGRAMÓW komputerowych oraz
   PRZESYŁANIA jej po ZAKOŃCZENIU roku podatkowego naczelnikowi
   urzędu skarbowego w formie USTRUKTURYZOWANEJ (JPK_PKPIR) — w
   terminie DO upływu terminu ZŁOŻENIA zeznania rocznego
@@ -108,9 +110,9 @@ PODMIOTY OBOWIĄZANE (art. 24a ust. 1-2 ustawy o PIT) — ŁĄCZNIE trzy
      i przedsiębiorstwo W SPADKU, spółka JAWNA osób fizycznych,
      spółka PARTNERSKA, przedsiębiorstwo W SPADKU
   3) PRÓG PRZYCHODÓW: przychody NETTO (bez VAT) z działalności
-     gospodarczej (LUB przychody spółki) NIE PRZEKROCZYŁY w
-     POPRZEDNIM roku 2,5 MLN EUR — ⭐ POTWIERDZONE bezpośrednio na
-     biznes.gov.pl (portal RZĄDOWY)
+     gospodarczej (LUB przychody spółki) były w POPRZEDNIM roku
+     podatkowym NIŻSZE niż równowartość 2,5 MLN EUR (równe progowi —
+     już księgi rachunkowe, art. 24a ust. 4)
 
 PODMIOTY DODATKOWE (poza katalogiem GŁÓWNYM z art. 24a):
   □ osoby PROWADZĄCE działy SPECJALNE produkcji ROLNEJ — JEŚLI
@@ -121,8 +123,8 @@ PODMIOTY DODATKOWE (poza katalogiem GŁÓWNYM z art. 24a):
     umów-ZLECEŃ zawartych na PODSTAWIE odrębnych przepisów
 
 ⭐⭐⭐ PRZEKROCZENIE PROGU 2,5 MLN EUR — OBOWIĄZEK PEŁNYCH KSIĄG:
-  jeżeli PRZYCHODY netto ze SPRZEDAŻY towarów, produktów I operacji
-  FINANSOWYCH za POPRZEDNI rok obrotowy OSIĄGNĘŁY LUB przekroczyły
+  jeżeli PRZYCHODY w rozumieniu art. 14 ustawy o PIT za POPRZEDNI rok
+  podatkowy WYNIOSŁY co najmniej (art. 24a ust. 4)
   RÓWNOWARTOŚĆ w walucie POLSKIEJ progu Z art. 2 ust. 1 pkt 2 ustawy
   o rachunkowości (2,5 mln EUR — patrz mod-ustawa-rachunkowosci.md,
   sekcja 2) — PODATNIK MUSI w KOLEJNYM roku prowadzić PEŁNĄ księgowość
@@ -134,17 +136,13 @@ PODMIOTY DODATKOWE (poza katalogiem GŁÓWNYM z art. 24a):
   roku POPRZEDZAJĄCEGO — patrz mechanizm szczegółowo omówiony w
   mod-ustawa-rachunkowosci.md sekcja 2, ta SAMA metodologia dotyczy
   progu Z ustawy o rachunkowości, DO którego odsyła art. 24a ust. 4
-  ustawy o PIT) — jeden z PRZESZUKANYCH przykładów wskazuje limit
-  10 646 500 zł ORIENTACYJNIE dla przeliczenia na 2026 r. (⚠️
-  [NIEWERYFIKOWANE BEZPOŚREDNIO] — POTWIERDŹ aktualny przelicznik
-  na dany rok PRZED zastosowaniem w konkretnej sprawie)
+  ustawy o PIT) — na 2026 r. limit wynosi 10 646 500 zł, na 2027 r.
+  (kurs NBP z 1.10.2026: 4,3770) 10 942 500 zł
 
-ZWOLNIENIE Z OBOWIĄZKU PKPiR (na WNIOSEK, wyjątkowe): MOŻLIWE ze
-  względu na SZCZEGÓLNE okoliczności (rodzaj DZIAŁALNOŚCI, stan
-  ZDROWIA, wiek podatnika) — WNIOSEK składa się DO właściwego
-  naczelnika URZĘDU skarbowego — ⚠️ [NIEWERYFIKOWANE W PEŁNI]
-  dokładna PODSTAWA prawna i PRZESŁANKI tego zwolnienia wymagają
-  POGŁĘBIENIA przy konkretnej sprawie
+ZWOLNIENIE Z OBOWIĄZKU PKPiR NA WNIOSEK (rodzaj działalności, stan
+  zdrowia, wiek): ⛔ rozporządzenie z 6.09.2025 r. już go NIE PRZEWIDUJE.
+  Rozpoznaje się tylko wnioski złożone do 31.12.2025 r. (§ 23), a dawne
+  zwolnienia działają do końca okresu, na jaki je przyznano (§ 24)
 ```
 
 ---
@@ -157,30 +155,27 @@ ZAŁOŻENIE KSIĘGI: na dzień 1 STYCZNIA każdego roku podatkowego (DLA
   W ciągu roku podatkowego (DLA nowych podmiotów) — KSIĘGA obejmuje
   DANY rok podatkowy, NIE MIESZA SIĘ zapisów Z różnych lat
 
-FORMA KSIĘGI — ZMIANA OD 1.01.2026 R.: ⭐⭐⭐ obowiązek PROWADZENIA
-  WYŁĄCZNIE w postaci ELEKTRONICZNEJ przy UŻYCIU programów
-  komputerowych — DOTYCHCZASOWA możliwość prowadzenia W formie
-  PAPIEROWEJ (zbroszurowanej, KOLEJNO ponumerowanej) BYŁA regułą
-  DO 31.12.2025 r., OD 1.01.2026 r. FORMA elektroniczna JEST
-  obowiązkowa — powiązanie Z Krajowym Systemem e-FAKTUR (KSeF)
+FORMA KSIĘGI — ZMIANA OD 1.01.2026 R. ETAPAMI: ⭐⭐⭐ obowiązek
+  prowadzenia przy UŻYCIU programów komputerowych dotyczy za 2026 r. tylko
+  podatników obowiązanych przesyłać JPK_VAT (art. 109 ust. 3b VAT),
+  pozostałych od roku podatkowego 2027 (art. 66 ust. 1 ustawy Dz.U. 2021
+  poz. 2105). Księga PAPIEROWA nadal możliwa, dopóki obowiązek nie objął
+  podatnika — zbroszurowana, z ponumerowanymi kartami (§ 5 rozporządzenia).
+  ⭐ Ewidencja środków trwałych i WNiP: zwolnienie z programów
+  komputerowych i z przesyłania za lata 2026–2028 (Dz.U. 2026 poz. 1695)
 
-⭐⭐⭐ TERMINY DOKONYWANIA ZAPISÓW — DWA WARIANTY:
-  □ GDY podatnik prowadzi KSIĘGĘ samodzielnie: zapisy NA bieżąco,
-    RAZ dziennie PO zakończeniu dnia, NIE później niż PRZED
-    rozpoczęciem działalności W dniu NASTĘPNYM (⭐ WYJĄTEK: podatnicy
-    prowadzący sprzedaż NA kasach fiskalnych LUB prowadzący
-    ewidencję sprzedaży MAJĄ prawo DOKONYWANIA wpisów NA koniec
-    KAŻDEGO miesiąca — odpowiednio NA podstawie raportów MIESIĘCZNYCH
-    lub miesięcznego ZESTAWIENIA sprzedaży)
-  □ GDY KSIĘGĘ prowadzi BIURO rachunkowe: zapisów DOKONUJE się
-    CHRONOLOGICZNIE, na PODSTAWIE dokumentów DOSTARCZONYCH przez
-    klienta, W TERMINIE do 20. DNIA każdego miesiąca ZA miesiąc
-    poprzedni (⭐ TERMIN powiązany Z obowiązkiem obliczenia I wpłaty
-    zaliczki NA podatek dochodowy DO tego SAMEGO dnia — dane Z
-    księgi SĄ niezbędne DO tego wyliczenia) — GDY księgę prowadzi
-    biuro RACHUNKOWE, przedsiębiorca NIE dokonuje zapisów SAMODZIELNIE,
-    ale JEST zobowiązany DO prowadzenia EWIDENCJI dodatkowych
-    wskazanych W rozporządzeniu (np. ewidencji ŚRODKÓW trwałych)
+⭐⭐⭐ TERMINY DOKONYWANIA ZAPISÓW PRZYCHODÓW (od 1.01.2026 bez
+  rozróżnienia, czy księgę prowadzi podatnik, czy BIURO rachunkowe):
+  □ faktury sprzedaży i raporty fiskalne — do 20. DNIA następnego
+    miesiąca (§ 11 ust. 2); przy kasie zapis z raportów dobowych albo na
+    koniec miesiąca z raportu miesięcznego (§ 12)
+  □ sprzedaż bez faktury i kasy: DOWÓD WEWNĘTRZNY — raz dziennie po
+    zakończeniu dnia, najpóźniej przed rozpoczęciem działalności w dniu
+    następnym; albo ZESTAWIENIE SPRZEDAŻY — wpis do księgi do 20. dnia
+    następnego miesiąca (§ 11 ust. 3), ale samo zestawienie uzupełnia się
+    codziennie (§ 18)
+  □ pozostałe przychody — do 20. dnia następnego miesiąca (§ 14)
+  Termin 20. dnia zbiega się z terminem wpłaty zaliczki na podatek
 
 JĘZYK I WALUTA: zapisy DOKONYWANE w JĘZYKU polskim I walucie
   POLSKIEJ, w SPOSÓB staranny, CZYTELNY i trwały, NA podstawie
@@ -225,12 +220,11 @@ DOWODY KSIĘGOWE STANOWIĄCE PODSTAWĘ ZAPISÓW: faktury VAT (W TYM
   opisy/specyfikacje otrzymanych MATERIAŁÓW lub towarów HANDLOWYCH
   połączone Z późniejszą FAKTURĄ)
 
-WYMOGI FORMALNE DOWODU: wiarygodne OKREŚLENIE wystawcy LUB wskazanie
-  stron (NAZWĘ i adresy) UCZESTNICZĄCYCH w operacji GOSPODARCZEJ —
-  ⚠️ [NIEWERYFIKOWANE W PEŁNI] pełny katalog WYMOGÓW formalnych
-  analogiczny DO dowodów księgowych z USTAWY o rachunkowości (patrz
-  mod-ustawa-rachunkowosci.md sekcja 3a) — SPRAWDŹ tamtą sekcję DLA
-  pełnego obrazu wymogów dowodowych wspólnych DLA obu reżimów
+WYMOGI FORMALNE DOWODU (§ 6 ust. 3 pkt 3 rozporządzenia, innego niż
+  faktura): wiarygodne OKREŚLENIE wystawcy LUB wskazanie stron (NAZWĘ
+  i adresy); data wystawienia i data lub okres zdarzenia; przedmiot,
+  wartość i ilość; podpisy i dalsze elementy — sprawdź w § 6. Dowodów PKPiR
+  nie ocenia się według art. 21 ustawy o rachunkowości
 
 WYŁĄCZENIE Z ZAKRESU (nowelizacja 2026): dzienne ZESTAWIENIA dowodów
   (faktur DOTYCZĄCYCH sprzedaży) SPORZĄDZANYCH do ZAKSIĘGOWANIA ich
@@ -250,11 +244,12 @@ VAT JAKO SKŁADNIK ZAPISU: JEŻELI VAT jest DLA podatnika KOSZTEM
     I surowce podstawowe/POMOCNICZE, półwyroby, BRAKI i odpady
     użytkowe — ⛔ NIE obejmuje SKŁADNIKÓW majątku FIRMY, środków
     trwałych CZY wyposażenia (komputery, MEBLE, samochody)
-  □ NA koniec KAŻDEGO roku podatkowego (remanent ROCZNY, patrz też
-    mod-ustawa-rachunkowosci.md sekcja 3b DLA metodyki inwentaryzacji
-    ogólnie stosowanej TAKŻE analogicznie W praktyce PKPiR)
-  □ W RAZIE utraty W ciągu roku PODATKOWEGO prawa DO zryczałtowanego
-    opodatkowania podatkiem DOCHODOWYM
+  □ NA koniec KAŻDEGO roku podatkowego oraz na 1 STYCZNIA (chyba że
+    sporządzono spis na 31 grudnia — wtedy wpisuje się ten spis)
+  □ W RAZIE utraty W ciągu roku PODATKOWEGO prawa DO ryczałtu
+  □ W RAZIE zmiany WSPÓLNIKA, zmiany PROPORCJI UDZIAŁÓW wspólników LUB
+    LIKWIDACJI działalności (§ 20 ust. 1); spis obejmuje też wyroby
+    gotowe i produkcję w toku
   ⭐ ZEROWY spis Z natury: JEŻELI podatnik NIE posiada ŻADNYCH
   składników PODLEGAJĄCYCH ujęciu na DZIEŃ rozpoczęcia działalności
   — MUSI mimo TO przygotować spis Z natury o WARTOŚCI zerowej (NIE
@@ -266,15 +261,9 @@ VAT JAKO SKŁADNIK ZAPISU: JEŻELI VAT jest DLA podatnika KOSZTEM
 ## 5. STRUKTURA KSIĘGI — LICZBA KOLUMN (ZMIANA 2026)
 
 ```
-⭐⭐⭐ ZMIANA LICZBY KOLUMN OD 1.01.2026 R.: DO końca 2025 r. — 17
-  kolumn (WCZEŚNIEJ, historycznie, 16 kolumn — ⚠️ [NIEJEDNOZNACZNOŚĆ
-  MIĘDZY ŹRÓDŁAMI] część ŹRÓDEŁ podaje 16, część 17 kolumn DLA STANU
-  przed 2026 r. — RÓŻNICA prawdopodobnie WYNIKA z różnych momentów W
-  czasie, GDY poszczególne źródła BYŁY pisane — SPRAWDŹ dokładną
-  liczbę KOLUMN dla KONKRETNEGO roku podatkowego przy sprawie
-  dotyczącej OKRESU sprzed 2026 r.); OD 1.01.2026 r. — 19 KOLUMN,
-  zgodnych z WYMOGAMI struktury JPK_PKPIR (ustrukturyzowanego pliku
-  przesyłanego DO urzędu skarbowego)
+⭐⭐⭐ LICZBA KOLUMN: do 31.12.2025 r. — 17 (wzór z rozporządzenia Dz.U.
+  2019 poz. 2544); od 1.01.2026 r. — 19 KOLUMN, m.in. numer KSeF (3) i
+  identyfikator podatkowy kontrahenta (5)
 
 ⭐ CEL ZWIĘKSZENIA LICZBY KOLUMN: dostosowanie DO wymogów
   ustrukturyzowanego RAPORTOWANIA JPK_PKPIR — WIĘKSZA granularność
@@ -341,21 +330,19 @@ USUNIĘTE OBOWIĄZKI (nowelizacja 2026, § 8 ust. 3-5 STAREGO
 ```
 ⭐⭐ DWIE METODY ROZLICZANIA KOSZTÓW (WYBÓR podatnika, art. 22 ustawy
   o PIT — POWIĄZANIE z mod-PIT-podatek-dochodowy-fizyczne.md):
-  □ METODA KASOWA (UPROSZCZONA): za DZIEŃ poniesienia KOSZTU
-    PRZYJMUJE się dzień WYSTAWIENIA faktury (LUB innego dowodu
-    stanowiącego PODSTAWĘ zaksięgowania) — PROSTSZA, WIĘKSZOŚĆ
-    małych przedsiębiorców JĄ stosuje
-  □ METODA MEMORIAŁOWA: WYMAGA rozróżniania KOSZTÓW bezpośrednio i
-    pośrednio ZWIĄZANYCH z osiąganym PRZYCHODEM —
+  □ METODA UPROSZCZONA (nie mylić z „metodą kasową” z art. 14c ustawy
+    o PIT — tam przychód i koszt rozlicza się w dacie ZAPŁATY): koszt
+    potrąca się w roku PONIESIENIA, a za DZIEŃ poniesienia uważa się dzień
+    WYSTAWIENIA faktury lub innego dowodu (art. 22 ust. 4 i 6b)
+  □ METODA MEMORIAŁOWA (art. 22 ust. 5–5c i 6): tylko gdy księga STALE,
+    w każdym roku, pozwala wyodrębnić koszty tego roku. WYMAGA rozróżniania:
     • koszty BEZPOŚREDNIE (m.in. towary HANDLOWE, materiały do
       PRODUKCJI) — ujmowane W okresie, W KTÓRYM powstają ODPOWIADAJĄCE
       im przychody
-    • koszty POŚREDNIE (np. NAJEM, opłaty, PALIWO, wynagrodzenia) —
-      W dacie ich PONIESIENIA (dacie wystawienia DOKUMENTU księgowego
-      stanowiącego PODSTAWĘ zapisu) — ⭐ koszty POŚREDNIE przypadające
-      NA okres PRZEKRACZAJĄCY dany rok PODATKOWY podlegają
-      PROPORCJONALNEMU podziałowi na LATA (lub miesiące), KTÓRYCH
-      dotyczą
+    • koszty POŚREDNIE (np. NAJEM, opłaty, PALIWO) — W dacie ich
+      PONIESIENIA; ⭐ gdy dotyczą okresu PRZEKRACZAJĄCEGO rok, a nie da się
+      określić, jaka część przypada na dany rok — PROPORCJONALNIE do
+      długości okresu
 
 ⭐ MOMENT POWSTANIA PRZYCHODU: określony W samej ustawie O PIT (art.
   14), NIE w rozporządzeniu WYKONAWCZYM — zasada OGÓLNA: dzień
@@ -406,8 +393,8 @@ ZIDENTYFIKOWANE LUKI DO DALSZEGO POGŁĘBIENIA:
 □ Dokładna treść 19 kolumn PKPiR (numeracja, nazwy, przeznaczenie)
 □ [zamknięte 2026-12-23] próg błędów przy ocenie rzetelności: 0,5% przychodu
   (§ 4 ust. 4 pkt 1 rozp. Dz.U. 2025 poz. 1299)
-□ Dokładna podstawa prawna i przesłanki zwolnienia z obowiązku
-  PKPiR ze względu na szczególne okoliczności
+□ [zamknięte 2026-12-23] zwolnienie z obowiązku PKPiR na wniosek — brak
+  w rozporządzeniu Dz.U. 2025 poz. 1299 (§ 23–24: tylko przejściowo)
 □ Pełny katalog wymogów formalnych dowodu księgowego
 □ Przeliczenie progu 2,5 mln EUR na PLN dla konkretnych lat
   (mechanizm znany, konkretne kwoty wymagają weryfikacji rocznej)
