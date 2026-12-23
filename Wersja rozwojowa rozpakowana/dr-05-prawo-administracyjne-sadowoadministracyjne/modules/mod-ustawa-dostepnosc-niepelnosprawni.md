@@ -51,10 +51,12 @@ obowiązkowy etap skargi do Prezesa PFRON przed WSA. Zweryfikowane 10+
 06.2026) — pełne odesłanie i cytaty w dr-10/mod-ustawa-edukacja-specjalna-
 dostepnosc.md, sekcja B.
 
-WNIOSEK O ZAPEWNIENIE DOSTĘPNOŚCI (art. 29-30 ustawy):
+INFORMACJA o braku dostępności (art. 29): każdy, bez interesu prawnego i faktycznego
+WNIOSEK O ZAPEWNIENIE DOSTĘPNOŚCI (art. 30–31) — architektonicznej lub informacyjno-komunikacyjnej;
+  dostępność CYFROWA ma odrębny tryb w ustawie z 4.04.2019 r.:
   → Do podmiotu publicznego, przez osobę ze szczególnymi potrzebami LUB
     przedstawiciela ustawowego, po wykazaniu interesu FAKTYCZNEGO
-  → Termin rozpatrzenia: **14 DNI** (nie 30!), przedłużalny do **2 MIESIĘCY**
+  → Termin realizacji: 14 DNI od złożenia, najdłużej 2 MIESIĄCE od złożenia
     z powiadomieniem wnioskodawcy o nowym terminie i przyczynach
 
 SKARGA DO PREZESA ZARZĄDU PFRON (art. 32-33 ustawy) — ⭐ OBOWIĄZKOWY
@@ -87,4 +89,4 @@ OBOWIĄZKI PODMIOTÓW PUBLICZNYCH (weryfikuj aktualne przepisy w ELI (RZĄD 1)):
 
 **Powiązania:** `dr-04` → `mod-ustawa-rehabilitacja-PFRON` | `mod-ustawa-RPO` | `pisma-procesowe-v3` | `dr-10/mod-ustawa-edukacja-specjalna-dostepnosc` (pełne omówienie trybu + styk z edukacją specjalną)
 
-**Źródła:** https://ELI (RZĄD 1)/isap.nsf/DocDetails.xsp?id=WDU20190001696 (akt pierwotny) — zweryfikuj aktualny t.j. w ISAP przed cytowaniem
+**Źródła:** https://eli.gov.pl/eli/DU/2024/1411/ogl

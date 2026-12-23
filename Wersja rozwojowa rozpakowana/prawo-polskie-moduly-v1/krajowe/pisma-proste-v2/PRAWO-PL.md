@@ -99,8 +99,8 @@ tylko art. 5 ust. 2, nie art. 14–15); KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j
 - Kurs przeliczenia: średni kurs euro NBP z ostatniego dnia roboczego miesiąca poprzedzającego miesiąc, w którym świadczenie stało się
   wymagalne (art. 10 ust. 1a u.p.n.o.).
   (KOREKTA 2026-12-16: źródło podawało „kurs NBP z dnia wymagalności” — t.j. 2023/1790, art. 10 ust. 1a.)
-- Rekompensata przy wielu fakturach: źródło powołuje uchwałę SN III CZP 6/19 — nie zweryfikowano; przed powołaniem tylko przez
-  `orzeczenia-sadowe-v2`.
+- Rekompensata przy wielu fakturach: podstawy orzeczniczej nie ustalono — szukaj przez `orzeczenia-sadowe-v2`. Nie powołuj
+  uchwały SN III CZP 6/19 ze źródła: dotyczy sprzedaży nieruchomości parkowi narodowemu.
 - BIG/KRD: warunki przekazania danych (konsument — art. 14 ust. 1, niekonsument — art. 15 ust. 1 u.u.i.g.) —
   `JUR:pisma-proste-spe-ostateczne-podstawy`. Zgoda dłużnika nie należy do tych warunków; podstawy z RODO nie ustalono z tekstu
   aktów — przed powołaniem sprawdź (DR-11).

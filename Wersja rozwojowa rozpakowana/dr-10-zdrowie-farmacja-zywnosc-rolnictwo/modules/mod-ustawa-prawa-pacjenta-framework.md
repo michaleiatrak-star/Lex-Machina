@@ -40,12 +40,12 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
 
 ## ZASADY ABSOLUTNE
 
-1. **CZTERY RÓWNOLEGŁE ŚCIEŻKI — mogą być prowadzone jednocześnie (z wyjątkiem pkt 4):**
+1. **CZTERY ŚCIEŻKI — skarga do RPP i odpowiedzialność zawodowa równolegle; pozew cywilny i FKZM NIE jednocześnie (art. 67v pkt 2):**
    - Cywilna (odszkodowanie / zadośćuczynienie — sąd powszechny)
    - FKZM — pozasądowa, bez udowodnienia winy (wniosek do RPP)
    - Skarga do RPP — bezpłatna
    - Zawodowa (izba lekarska) — niezależna od cywilnej
-   ⚠️ Przyjęcie świadczenia z FKZM **zamyka drogę do dalszych roszczeń cywilnych** wobec tej samej placówki z tego samego zdarzenia.
+   ⚠️ Przyjęcie świadczenia z FKZM = **zrzeczenie się roszczeń** z tego zdarzenia w zakresie szkód ujawnionych do dnia złożenia wniosku (art. 67zc ust. 2); oświadczenie w 30 dni od prawomocności decyzji.
 
 2. **FKZM — KLUCZOWE PARAMETRY (stan na 22.05.2026):**
    - Wniosek: do RPP (nie do sądu, nie do szpitala)
@@ -54,12 +54,13 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
    - Tylko zdarzenia w ramach **świadczeń finansowanych przez NFZ w szpitalu**
    - Nie wymaga udowodnienia winy — wystarczy wykazanie, że zdarzenia można było uniknąć
    - Kwoty (waloryzowane co roku w dniu 6 września — ZAWSZE weryfikuj na rpp.gov.pl):
-     - Stan od **06.09.2025** (waloryzacja +3,6%):
-       - Uszczerbek na zdrowiu pacjenta: do **230 821 zł**
-       - Śmierć pacjenta: do **115 411 zł** dla każdej uprawnionej osoby
-       - Opłata od wniosku: **348 zł**
-     - (Poprzednie: 06.09.2024–05.09.2025: 222 800 zł / 111 400 zł / 335 zł)
-   ⚠️ Kolejna waloryzacja: 06.09.2026 — weryfikuj aktualne kwoty w rpp.gov.pl przed każdą sprawą
+     - Stan od **06.09.2026** (waloryzacja +3,6%; kwoty z publikacji branżowych — potwierdź na stronie RPP):
+     - Zakażenie, uszkodzenie ciała, rozstrój zdrowia: **2 393–239 131 zł**
+     - Śmierć pacjenta: **23 914–119 566 zł** dla każdej uprawnionej osoby
+     - Opłata od wniosku: **361 zł** (zwrot przy przyznaniu świadczenia, art. 67t ust. 5)
+     - (06.09.2025–05.09.2026: do 230 821 zł / 115 411 zł / 348 zł; wcześniej 222 800 / 111 400 / 335 zł)
+   - Postępowania nie wszczyna się (umarza), gdy toczy się lub zakończyła sprawa cywilna o to samo
+     zdarzenie albo wypłacono odszkodowanie (art. 67v); bieg przedawnienia jest zawieszony (art. 67w ust. 2)
    - Czas postępowania: max **3 miesiące** od złożenia kompletnego wniosku
    - Odwołanie: do Komisji Odwoławczej RPP, następnie skarga do sądu administracyjnego
 
@@ -71,11 +72,11 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
 
 4. **ZGODA NA LECZENIE** → musi być świadoma i udzielona przed zabiegiem.
    Brak zgody = naruszenie praw pacjenta nawet przy prawidłowo wykonanym zabiegu.
-   Małoletni 13–18 lat: **od 25.06.2025 (ustawa z 25.06.2025) — prawo do psychiatrycznej opieki ambulatoryjnej bez zgody przedstawiciela ustawowego** (art. 7a ustawy o prawach pacjenta — weryfikuj aktualny status, TK zakwestionował fragment przepisu).
+   Małoletni od 16 lat: zgoda własna obok zgody przedstawiciela ustawowego; sprzeciw małoletniego — zezwolenie sądu opiekuńczego (art. 17 ust. 1–3). ⛔ KOREKTA 2026-12-23: było „13–18 lat, art. 7a, ustawa z 25.06.2025” — w t.j. nie ma art. 7a, a w ELI brak takiej nowelizacji.
 
 5. **DOKUMENTACJA MEDYCZNA** → prawo dostępu na żądanie (art. 26 ustawy o prawach pacjenta).
    Odmowa lub zwłoka → skarga do RPP lub sąd.
-   Dokumentacja przechowywana min. 20 lat (art. 29 ustawy).
+   Przechowywanie: 20 lat od końca roku ostatniego wpisu; zgon wskutek uszkodzenia ciała lub zatrucia i dane o krwi 30 lat; zdjęcia RTG poza dokumentacją 10 lat (art. 29 ust. 1).
 
 ---
 
@@ -115,7 +116,7 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
         Odmowa / zbyt niska kwota → odwołanie do Komisji Odwoławczej RPP
         Po wyczerpaniu → skarga do sądu administracyjnego (WSA)
     ⚠️ Tylko zdarzenia w szpitalu w ramach NFZ, od 06.09.2023 r.
-    ⚠️ Przyjęcie świadczenia = zrzeczenie się roszczeń cywilnych wobec tej placówki
+    ⚠️ Przyjęcie świadczenia = zrzeczenie się roszczeń ze zdarzenia (szkody ujawnione do dnia wniosku, art. 67zc ust. 2)
 
 ŚCIEŻKA C — RZECZNIK PRAW PACJENTA (skarga na naruszenie praw)
     Skarga do RPP: bezpłatna, online (gov.pl/web/rpp)
@@ -127,8 +128,9 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
     Skarga do Okręgowej Rady Lekarskiej → Rzecznik Odpowiedzialności Zawodowej
         ↓ postępowanie wyjaśniające
     Okręgowy Sąd Lekarski:
-        Kary: upomnienie / nagana / zakaz pełnienia funkcji / zawieszenie prawa do wykonywania
-              zawodu (od 6 m-cy do 3 lat) / pozbawienie prawa wykonywania zawodu
+        Kary (art. 83 UIL): upomnienie / nagana / kara pieniężna / zakaz funkcji kierowniczych (1–5 lat) /
+  ograniczenie czynności (6 mies.–2 lata) / zawieszenie prawa wykonywania
+              zawodu (1–5 lat) / pozbawienie prawa wykonywania zawodu
     [Niezależna od ścieżki A — wyniki nie wiążą sądu cywilnego]
 ```
 
@@ -164,7 +166,7 @@ ODPOWIEDZIALNOŚĆ SOLIDARNA: szpital + lekarz (art. 441 KC)
 | Roszczenia z przestępstwa | **20 lat** od popełnienia przestępstwa | art. 442¹ §2 KC |
 | Szkoda na osobie małoletniego | Nie wcześniej niż **2 lata** po pełnoletności | art. 442¹ §4 KC |
 | Dostęp do dokumentacji medycznej | Na żądanie — bez zbędnej zwłoki | art. 26 ustawy o pr. pac. |
-| Przechowywanie dokumentacji | Min. **20 lat** od ostatniego wpisu | art. 29 ustawy o pr. pac. |
+| Przechowywanie dokumentacji | **20 lat** od końca roku ostatniego wpisu (wyjątki: 30, 10, 5 lat) | art. 29 ustawy o pr. pac. |
 
 ---
 
@@ -193,7 +195,7 @@ ODPOWIEDZIALNOŚĆ SOLIDARNA: szpital + lekarz (art. 441 KC)
 FKZM LEPSZY gdy:
   □ Zdarzenie w szpitalu w ramach NFZ po 06.09.2023
   □ Trudne do udowodnienia zawinienie (zakażenie szpitalne, błąd diagnostyczny)
-  □ Roszczenia do 222 800 zł
+  □ Roszczenia do 239 131 zł (stan od 06.09.2026)
   □ Potrzeba szybkiej wypłaty
   □ Brak środków na adwokata i biegłego
 
@@ -204,7 +206,7 @@ SĄD CYWILNY LEPSZY gdy:
   □ Roszczenia po śmierci pacjenta (art. 446 KC — zakres szerszy niż FKZM)
   □ Sprawca: lekarz prywatny (FKZM nie obejmuje)
 
-OBIE ŚCIEŻKI JEDNOCZEŚNIE: NIE — przyjęcie świadczenia z FKZM = zamknięcie ścieżki A
+OBIE ŚCIEŻKI JEDNOCZEŚNIE: NIE — tocząca się sprawa cywilna blokuje FKZM (art. 67v); przyjęcie świadczenia z FKZM = zamknięcie ścieżki A
 ```
 
 ---

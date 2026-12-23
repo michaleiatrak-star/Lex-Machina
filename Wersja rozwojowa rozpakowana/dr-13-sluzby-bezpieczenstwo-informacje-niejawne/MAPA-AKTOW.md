@@ -11,7 +11,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o Żandarmerii Wojskowej | Dz.U. 2026 poz. 159 t.j.; po t.j. (ELI 2026-10-12): 2026/815 (w mocy 4.07.2026), 2026/1281 (w mocy 31.10.2026 — art. 31) | `mod-ustawa-zandarmeria-wojskowa` | ✅ aktywny |
 | Ustawa o ABW oraz AW | Dz.U. 2026 poz. 937 t.j. ze zm. (⚡ art. 27 — kontrola operacyjna: zm. 2026/1281 art. 5, w mocy 31.10.2026) | `mod-ustawa-ABW-AW-CBA-sluzby-specjalne` | ✅ aktywny; fresh gate |
 | Ustawa o CBA | Dz.U. 2025 poz. 712 t.j. ze zm. (⚡ art. 17 — kontrola operacyjna: zm. 2026/1281 art. 6, w mocy 31.10.2026) | `mod-ustawa-ABW-AW-CBA-sluzby-specjalne` | ✅ aktywny |
-| Ustawa o SOP | Dz.U. 2025 poz. 34 t.j. z późn. zm. (po t.j. (ELI 2026-10-12) 9 zmian, m.in. 2026/646, 2026/815 w mocy 4.07.2026, 2026/1281 w mocy 31.10.2026 — art. 42–54) | `mod-ustawa-ABW-AW-CBA-sluzby-specjalne` | ✅ aktywny |
+| Ustawa o SOP | **Dz.U. 2026 poz. 1761 t.j.** (obwieszczenie 19.11.2026, ogł. 22.12.2026, stan na 8.11.2026; [VER] RZĄD 1 2026-12-23 — metadane; treść w ELI 2026-12-23 jeszcze niedostępna, moduły porównano z poprzednim t.j. 2025/34 i zmianami 2025/179–2026/1281; 2026/1123 od 1.01.2028) | `mod-ustawa-ABW-AW-CBA-sluzby-specjalne` | ✅ aktywny |
 | Ustawa o SKW oraz SWW | Dz.U. 2026 poz. 157 t.j. ze zm. (⚡ art. 31 — kontrola operacyjna: zm. 2026/1281 art. 7, w mocy 31.10.2026) | `mod-ustawa-SKW-SWW` | ✅ aktywny; fresh gate |
 | Kontrola operacyjna — nadzór sądu i prokuratora (Policja, SG, ŻW, ABW, CBA, SKW/SWW, KAS, SOP) | Dz.U. 2026 poz. 1281 (ustawa z 4.09.2026; w mocy 31.10.2026; art. 11 — kontrola zarządzona wcześniej) | `mod-ustawa-sluzby-operacyjne-retencja-danych` | ✅ aktywny; fresh gate |
 | Ustawa o ochronie informacji niejawnych | Dz.U. 2025 poz. 1209 t.j. ze zm. | `mod-ustawa-informacje-niejawne` | ✅ aktywny |
@@ -44,7 +44,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-22 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-22 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-23 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-23 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|

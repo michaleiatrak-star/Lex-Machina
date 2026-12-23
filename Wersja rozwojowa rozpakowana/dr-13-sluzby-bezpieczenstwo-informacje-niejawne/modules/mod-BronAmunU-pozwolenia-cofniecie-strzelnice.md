@@ -8,7 +8,7 @@
 **Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
 **Akt:** USGr (ustawa o Straży Granicznej) — t.j. Dz.U. 2026 poz. 367 (zm. po t.j.: 2026/646 od 2026-06-01 — art. 41i; 2026/821 od 2026-06-23 — art. 37b, 37c, 55, 90a; 2026/815 od 2026-07-04 — art. 10e, 23; 2026/864 od 2026-10-01 — art. 20a–20n (dodane), 30, 30a, 30b (dodane), 34a, 76; 2026/1281 od 2026-10-31 — art. 9e; 2026/1646 [OD 2026-12-23: 2026/1646] — art. 1, 3a, 5b, 10a, 20a, 40, 89d, 117a, 147o, 147p, 147pa–147pb (dodane), 147r; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 125b, 125e; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 31 ust. 20a i 20b (dodane), art. 39b ust. 3a (dodany)).
 **Akt:** UZW (ustawa o Żandarmerii Wojskowej i wojskowych organach porządkowych) — t.j. Dz.U. 2026 poz. 159 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 42, 51; 2026/1281 od 2026-10-31 — art. 31).
-**Akt:** USOP (ustawa o Służbie Ochrony Państwa) — t.j. Dz.U. 2025 poz. 34 (zm. po t.j.: 2025/179 od 2025-02-27 — art. 37; 2024/1871 od 2025-03-19 — art. 112, 174, 193; 2025/1366 od 2025-07-01 — art. 178 (uchylony), 178a–178h (dodane), 179–181 (uchylone), 182, 183 (uchylony), 184, 185 (uchylony), 186 (uchylony); 2025/1366 od 2025-10-14 — art. 152a (dodany), 152b (dodany), 172, 184a (dodany); 2025/1823 od 2025-07-01 — art. 178g; 2025/718 od 2026-01-01 — art. 189; 2026/646 od 2026-06-01 — art. 98; 2026/821 od 2026-06-23 — art. 81, 119, 120, 157a (dodany); 2026/815 od 2026-07-04 — art. 37, 39; 2026/1281 od 2026-10-31 — art. 42, 46, 49, 49a, 50, 53, 54; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 194, 198).
+**Akt:** USOP (ustawa o Służbie Ochrony Państwa) — t.j. Dz.U. 2025 poz. 34 (22.12.2026 ogłoszono nowy t.j. Dz.U. 2026 poz. 1761 — 23.12.2026 jego tekstu w ELI jeszcze nie było; zm. po t.j.: 2025/179 od 2025-02-27 — art. 37; 2024/1871 od 2025-03-19 — art. 112, 174, 193; 2025/1366 od 2025-07-01 — art. 178 (uchylony), 178a–178h (dodane), 179–181 (uchylone), 182, 183 (uchylony), 184, 185 (uchylony), 186 (uchylony); 2025/1366 od 2025-10-14 — art. 152a (dodany), 152b (dodany), 172, 184a (dodany); 2025/1823 od 2025-07-01 — art. 178g; 2025/718 od 2026-01-01 — art. 189; 2026/646 od 2026-06-01 — art. 98; 2026/821 od 2026-06-23 — art. 81, 119, 120, 157a (dodany); 2026/815 od 2026-07-04 — art. 37, 39; 2026/1281 od 2026-10-31 — art. 42, 46, 49, 49a, 50, 53, 54; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 194, 198).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
@@ -46,14 +46,12 @@ trafiało na moduł KARNY i było obsługiwane niewłaściwym materiałem.
 >    psychologa. Potwierdzone bezpośrednio w tekście ustawy nowelizującej
 >    (przepisy.gofin.pl, cytujący dosłownie numerację "Art. 137. W ustawie
 >    (...) o broni i amunicji (...) w art. 15c w ust. 1 pkt 1 otrzymuje
->    brzmienie: (...)"). ⚠️ Dokładna NOWA treść pkt 1 (po podstawieniu)
->    NIE odczytana w tej sesji — do ustalenia przy sprawie dotyczącej
->    kwalifikacji psychologa upoważnionego. Ustawa nowelizująca wchodzi
->    w życie zasadniczo dopiero 19.05.2028 (co do zasady), ale zawiera
->    wyjątki dla części przepisów wchodzących wcześniej — **czy art. 137
->    jest objęty którymś z wcześniejszych terminów, NIE ustalone w tej
->    sesji**, wymaga sprawdzenia przy sprawie (ryzyko: przepis może jeszcze
->    nie obowiązywać pomimo publikacji).
+>    brzmienie: (...)"). Nowa treść pkt 1: „prawo wykonywania zawodu
+>    psychologa, o którym mowa w art. 5 ust. 1 ustawy z dnia 23 stycznia
+>    2026 r. o zawodzie psychologa oraz samorządzie zawodowym psychologów”. Ustawa nowelizująca wchodzi
+>    w życie zasadniczo dopiero 19.05.2028 (co do zasady), a wyjątki
+>    z art. 161 nie obejmują art. 137 — do 18.05.2028 obowiązuje
+>    dotychczasowe brzmienie art. 15c ust. 1 pkt 1.
 > **Przed użyciem w piśmie nadal potwierdź ręcznie w ISAP aktualny stan
 > art. 15c oraz czy w międzyczasie nie doszło do kolejnej nowelizacji.**
 
@@ -400,26 +398,29 @@ EWIDENCJONOWANIE (art. 32 ust. 2) — dodano 2026-08-19, naprawa F-92
 
 ⭐⭐⭐ WYMÓG SEJFU/SZAFY (§5 ust. 1) — KLUCZOWY praktycznie:
   → urządzenie do przechowywania musi spełniać wymagania CO NAJMNIEJ
-    klasy S1 wg normy PN-EN 14450 (certyfikat Instytutu Mechaniki
-    Precyzyjnej + tabliczka znamionowa/hologram)
+    klasy S1 wg normy PN-EN 14450 (§ 7: deklaracja zgodności
+    z PN albo certyfikat jednostki akredytowanej przez PCA)
   → ZWYKŁE meble (szafa, komoda, szuflada) NIE SPEŁNIAJĄ wymogu —
     konieczny specjalistyczny sejf/szafa na broń
   → broń MUSI być przechowywana ROZŁADOWANA, z ROZŁĄCZONYM magazynkiem
   → amunicja — w pojemnikach/pudełkach UNIEMOŻLIWIAJĄCYCH uderzenie
     w spłonkę naboju; MOŻE być przechowywana W TYM SAMYM urządzeniu
     co broń, JEŚLI jest fizycznie WYDZIELONA (osobna skrytka/pojemnik)
-  → dokumentacja (kopie dokumentów zakupu broni/amunicji) —
-    przechowywana W TYM SAMYM urządzeniu
+  → ewidencja z kopiami dokumentów zakupu — obowiązek PODMIOTÓW
+    posiadających broń, w magazynie broni (§ 9 ust. 1-2); osób fizycznych
+    nie dotyczy
+  → powyżej 50 egzemplarzy broni — dodatkowe zabezpieczenia (§ 5 ust. 2)
 
 ⭐ PRZEPIS PRZEJŚCIOWY (nadal aktualny mechanizm, choć z 2014 r.):
-  → posiadacze pozwolenia WYDANEGO PO 26.08.2014 — obowiązek stosowania
+  → posiadacze pozwolenia WYDANEGO PO WEJŚCIU ROZPORZĄDZENIA W ŻYCIE (1.10.2014) — obowiązek stosowania
     wymogów OD RAZU
-  → posiadacze pozwolenia WYDANEGO PRZED 26.08.2014 — mieli 5 LAT na
-    dostosowanie (termin 26.08.2019, już upłynął — obecnie WSZYSCY
+  → posiadacze pozwolenia WYDANEGO PRZED 1.10.2014 — mieli 5 LAT na
+    dostosowanie (do 1.10.2019, już upłynął — obecnie WSZYSCY
     posiadacze podlegają wymogom bez wyjątku)
 
 ⚠️ SANKCJA za niedostosowanie: możliwe COFNIĘCIE pozwolenia + fakultatywny
-  PRZEPADEK broni (art. 18 ust. 5 pkt 4 ustawy — patrz sekcja 6) oraz
+  PRZEPADEK broni (cofnięcie — art. 18 ust. 5 pkt 4, przepadek — art. 51
+  ust. 4 ustawy; patrz sekcje 6 i 9) oraz
   kara ARESZTU lub GRZYWNY w trybie wykroczeniowym (art. 51 — patrz
   sekcja 9, ⭐ NOSZENIE/przechowywanie umożliwiające dostęp osób
   nieuprawnionych jest tam wprost wymienione jako wykroczenie)
@@ -481,7 +482,7 @@ Pozwolenia NIE WYMAGA m.in.:
   → art. 41 §1: wymaga UPRZEDNIEGO zaświadczenia KONSULA RP —
     zaświadczenie ZASTĘPUJE pozwolenie na broń na okres DO 30 DNI
     od dnia przywozu
-  → §1a: po upływie terminu ważności — broń i amunicja podlegają
+  → ust. 2: po upływie terminu ważności — broń i amunicja podlegają
     NIEZWŁOCZNEMU złożeniu do DEPOZYTU organu Policji właściwego
     ze względu na miejsce pobytu cudzoziemca
   → §3: w SZCZEGÓLNIE UZASADNIONYCH przypadkach właściwy organ
@@ -492,16 +493,19 @@ Pozwolenia NIE WYMAGA m.in.:
 
 ⭐⭐ PRZYWÓZ/WYWÓZ PRZEZ CUDZOZIEMCÓW W CELACH ŁOWIECKICH/SPORTOWYCH
   (art. 42):
-  → §1-2: cudzoziemcy mogą przywozić/wywozić broń ODPOWIADAJĄCĄ
-    celom ŁOWIECKIM oraz amunicję
-  → §3: dla cudzoziemców SPOZA art. 39/40 — na podstawie ZAŚWIADCZENIA
+  → ust. 1-2: cudzoziemcy mogą przywozić/wywozić broń ODPOWIADAJĄCĄ
+    celom ŁOWIECKIM (amunicja łącznie do 100 sztuk) oraz SPORTOWYM lub
+    rekonstrukcji historycznej (amunicja w ilości z zaproszenia organizatora)
+  → ust. 3: dla cudzoziemców z ust. 1, 2 i 2a — na podstawie ZAŚWIADCZENIA
     konsula RP, zastępującego pozwolenie na DO 30 DNI od przywozu
-  → §5: OBYWATELE UE mogą pominąć tryb konsularny — wystarczy
+  → ust. 3a: OBYWATELE UE (cele z ust. 1-2) mogą pominąć tryb konsularny — wystarczy
     Europejska Karta Broni Palnej, JEŚLI broń jest w niej wpisana
     I cudzoziemiec uzasadni cel podróży z bronią
-  → §6: przywóz/wywóz broni w INNYCH celach niż łowieckie/sportowe
+  → ust. 3b: przywóz/wywóz broni w INNYCH celach niż łowieckie/sportowe
     przez obywateli UE — na podstawie WPISU w EKB dokonanego przez
-    właściwe władze
+    właściwego KONSULA RP (wpis zastępuje zaświadczenie z ust. 3)
+  → ust. 5: po upływie ważności zaświadczenia — niezwłocznie do DEPOZYTU
+    Policji; ust. 6: zaświadczenie zastępcze Policji, najwyżej 30 DNI
 
 ⭐⭐ NABYWANIE I WYWÓZ PRZEZ CUDZOZIEMCÓW SPOZA UE (art. 43) —
   cudzoziemcy NIEBĘDĄCY obywatelami UE i NIEWYMIENIENI w art. 39
@@ -512,10 +516,11 @@ Pozwolenia NIE WYMAGA m.in.:
      KOMENDANTA WOJEWÓDZKIEGO POLICJI właściwego ze względu na
      miejsce nabycia broni
 
-⭐ REJESTR DANYCH OSOBOWYCH CUDZOZIEMCÓW (art. 43 §6, dot. osób
-  z art. 39, 40, 42 §1-2, 43 §1) — obejmuje: nazwisko, imię, miejsce
-  i datę urodzenia, adres — ⚠️ pełny katalog danych NIEUSTALONY
-  w tej sesji, wymaga odczytu przy sprawie
+⭐ REJESTR DANYCH OSOBOWYCH CUDZOZIEMCÓW (art. 43 ust. 13, prowadzi
+  Komendant Główny Policji; dot. osób z art. 39 ust. 1, 40, 42 ust. 1-2,
+  43 ust. 1 i 6) — obejmuje: nazwisko i imię, miejsce i datę urodzenia,
+  adres miejsca stałego pobytu, obywatelstwo oraz informacje o pozwoleniach,
+  zaświadczeniach, zatrzymaniu, depozycie i dokumencie granicznym
 
 ⭐ WZORY DOKUMENTÓW (art. 44) — ✅ ROZPORZĄDZENIE ZIDENTYFIKOWANE
   2026-08-19n (F-92): rozporządzenie Ministra Spraw Wewnętrznych
@@ -543,8 +548,10 @@ Pozwolenia NIE WYMAGA m.in.:
   użytku cywilnego (poza zakresem tego modułu)
 
 ⚠️ NIEOPRACOWANE w tej sesji, do rozwinięcia przy sprawie:
-  □ art. 36-38 (przywóz z państw UE / spoza UE — tryb dla OSÓB
-    FIZYCZNYCH niebędących cudzoziemcami uprzywilejowanymi wyżej)
+  □ art. 36 (przesyłanie broni przez operatorów pocztowych), art. 37 (przywóz
+    spoza UE przez OBYWATELI POLSKICH: uprzednie zaświadczenie konsula,
+    pisemne zgłoszenie celne, przy braku pozwolenia depozyt i wniosek w 14 dni),
+    art. 38 (wywóz przez obywateli polskich)
   □ art. 39-40 pełna treść definicyjna (kto dokładnie należy do
     kategorii misji dyplomatycznych/ochrony delegacji)
   □ art. 35 §2 i n. (szczegóły przewozu środkami transportu publicznego)
@@ -673,12 +680,11 @@ oba wątki równolegle — wynik sprawy wykroczeniowej nie wyczerpuje ryzyka.
 ```
 □ ✅ CZĘŚCIOWO ZAMKNIĘTE (F-92, 2026-08-19): kontrola nowelizacji po t.j.
   2024.485 wykonana — DWIE nowelizacje potwierdzone (Dz.U. 2025 poz. 1795,
-  Dz.U. 2026 poz. 187 art. 137 zmieniający art. 15c ust. 1 pkt 1). Pozostaje:
-  dokładna nowa treść art. 15c ust. 1 pkt 1 po podstawieniu; czy art. 137
-  ustawy 2026.187 wszedł już w życie (ustawa co do zasady wchodzi w życie
-  19.05.2028 z wyjątkami — objęcie art. 137 wyjątkiem NIE sprawdzone);
-  zakres zmian wniesionych przez Dz.U. 2025 poz. 1795 w treść samej ustawy
-  o broni i amunicji (tylko fakt objęcia potwierdzony, nie artykuły)
+  Dz.U. 2026 poz. 187 art. 137 zmieniający art. 15c ust. 1 pkt 1). Art. 137
+  ustawy 2026.187 wchodzi w życie 19.05.2028 (treść wyżej);
+  Dz.U. 2025 poz. 1795 art. 109 zmienił tylko nazwę przywołanej ustawy
+  (teraz „o zdrowiu zwierząt”) w art. 10 ust. 5a oraz art. 29 ust. 1 pkt 8
+  i ust. 2 pkt 2
 □ Rozporządzenia wykonawcze: przechowywanie/noszenie/ewidencja (art. 32 ust. 2),
   wzory dokumentów (art. 31), tryb egzaminu (art. 16 ust. 3), wykaz stanów
   chorobowych (art. 15 ust. 9), wzorcowy regulamin strzelnic (art. 46 ust. 3)
@@ -687,7 +693,7 @@ oba wątki równolegle — wynik sprawy wykroczeniowej nie wyczerpuje ryzyka.
   art. 39-40 pełna treść, art. 35 §2+ (transport publiczny), pełna procedura EKB
 □ Rozdz. 6 (art. 52-56) — nieopracowany
 □ Orzecznictwo: art. 15 ma 295, art. 18 — 290, art. 10 — 76 odnotowanych
-  orzeczeń (lexlege). ⛔ ŻADNEJ sygnatury nie wpisano do tego modułu —
-  przed powołaniem linii orzeczniczej uruchom `orzeczenia-sadowe-v2`
+  orzeczeń (lexlege). Sygnatury podane w tym module pochodzą ze źródeł
+  wtórnych (stan przy każdej z nich) — przed powołaniem linii orzeczniczej uruchom `orzeczenia-sadowe-v2`
   (CBOSA/NSA — sprawy pozwoleń na broń to niemal wyłącznie WSA/NSA)
 ```

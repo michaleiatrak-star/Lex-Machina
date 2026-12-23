@@ -10,7 +10,7 @@
 **Zakres:** odpowiedzialność za długi spadkowe (art. 1030-1034³ KC), umowy dotyczące spadku
 i zrzeczenie się dziedziczenia (art. 1047-1057), dziedziczenie przez gminę i Skarb Państwa
 (art. 935), spadki transgraniczne i europejskie poświadczenie spadkowe (rozp. UE 650/2012),
-dziedziczenie gospodarstw rolnych (Tytuł X KC), spis inwentarza (art. 637-641 KPC).
+dziedziczenie gospodarstw rolnych (Tytuł X KC), spis inwentarza (art. 637–638¹² KPC).
 
 **Źródło weryfikacji:** KC — Księga IV (Spadki), art. 922-1088; KPC — postępowanie spadkowe.
 **ZASADA:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl (PRAWO-HARDGATE).
@@ -59,12 +59,13 @@ OKRES 2 — PO PRZYJĘCIU spadku:
 
 ### Wyjątek — informacje ujawnione PO złożeniu wykazu/spisie inwentarza
 
-Jeżeli spadkobierca DOPIERO PO złożeniu wykazu inwentarza lub
-sporządzeniu spisu inwentarza POWZIĄŁ WIADOMOŚĆ o istnieniu
-NIEWSKAZANYCH TAM przedmiotów albo o NIEISTNIENIU wskazanych tam
-długów — odpowiedzialność w tym zakresie ocenia się na podstawie
-ODRĘBNYCH przesłanek z art. 1032 §2 KC (⚠️ dokładna treść niepotwierdzona
-w pełni w tej sesji, zweryfikuj na ISAP).
+Przyjęcie z dobrodziejstwem inwentarza (art. 1031 § 2, 1032 KC):
+□ NIE wiedział o innych długach mimo należytej staranności → za niespłacone odpowiada tylko do
+  RÓŻNICY między stanem czynnym spadku a wartością spłaconych długów (art. 1032 § 1)
+□ WIEDZIAŁ lub mógł się dowiedzieć → odpowiada PONAD wartość stanu czynnego, do wysokości, w
+  jakiej byłby zobowiązany przy prawidłowym spłacaniu (art. 1032 § 2)
+□ PODSTĘPNE pominięcie przedmiotów spadku lub uwzględnienie nieistniejących długów w wykazie
+  albo spisie → ograniczenie odpowiedzialności ODPADA (art. 1031 § 2 zd. 2)
 
 ### Checklist praktyczny
 
@@ -103,9 +104,11 @@ być stronami takiej umowy — praktyczna konsekwencja: nie da się
 "wyeliminować" gminy/SP z łańcucha ewentualnego dziedziczenia w drodze
 umownej.
 
-⚠️ Dokładna treść pozostałych przepisów Tytułu IX (np. umowa o zbycie
-spadku już otwartego, umowa o dział spadku przed jego otwarciem —
-CO DO ZASADY zakazana) NIE zweryfikowana w pełni w tej sesji.
+□ Umowa o spadek po osobie ŻYJĄCEJ jest NIEWAŻNA (art. 1047), z wyjątkiem zrzeczenia się
+  dziedziczenia (art. 1048–1050, akt notarialny)
+□ Spadek JUŻ OTWARTY można zbyć po przyjęciu (art. 1051), w akcie notarialnym (art. 1052 § 3);
+  nabywca wstępuje w prawa i obowiązki spadkobiercy (art. 1053), a za długi odpowiada
+  solidarnie ze zbywcą (art. 1055)
 ```
 
 ---
@@ -223,7 +226,7 @@ WYJĄTEK — SKARB PAŃSTWA zamiast gminy, gdy:
   potwierdzający status spadkobiercy/zapisobiercy/wykonawcy testamentu,
   UZNAWANY we WSZYSTKICH państwach członkowskich UE BEZ dodatkowej
   procedury — WYDAWANY przez organ właściwy wg prawa krajowego (w
-  Polsce: NOTARIUSZ)
+  Polsce: SĄD SPADKU albo NOTARIUSZ)
 □ ZASTOSOWANIE PRAKTYCZNE: gdy spadkodawca miał majątek w kilku krajach
   UE (np. nieruchomość w Polsce i we Francji), EPS pozwala uniknąć
   odrębnych postępowań spadkowych w każdym kraju
@@ -242,18 +245,18 @@ Rząd 2B/3:
      POŚWIADCZENIA DZIEDZICZENIA (czynności notarialne podlegają
      instancyjnej kontroli sądowej)
 
-□ WŁAŚCIWOŚĆ MIĘDZYNARODOWA: organ polski (w tym notariusz) może wydać
-  EPS, JEŻELI spadkodawca w chwili śmierci był OBYWATELEM polskim LUB
-  miał miejsce zamieszkania/zwykłego pobytu w RP
+□ WŁAŚCIWOŚĆ MIĘDZYNARODOWA (art. 64 rozp. 650/2012): EPS wydaje państwo, którego sądy mają
+  jurysdykcję wg art. 4, 7, 10 lub 11 — zasadą jest OSTATNI ZWYKŁY POBYT zmarłego w Polsce
+  (art. 4). Samo obywatelstwo polskie NIE wystarcza: przy pobycie poza UE potrzebny jest
+  jeszcze majątek w Polsce (art. 10 ust. 1 lit. a); przy pobycie w innym państwie
+  związanym rozporządzeniem — wybór prawa polskiego i sądu (art. 7)
 
 □ KOSZTY (⭐ rozbieżność między trybami — WARTO poinformować klienta
   PRZED wyborem drogi):
-  - u NOTARIUSZA: maksymalna stawka taksy notarialnej za czynność EPS
-    to 400 zł + VAT + koszty wypisów (ok. 6 zł netto/strona + VAT) —
-    do tego DOLICZYĆ koszt protokołu przeszukania rejestru testamentów
-    NORT (ok. 200 zł netto + VAT) oraz opłatę 5 zł za wpis do Rejestru
-    Spadkowego
-  - w SĄDZIE: opłata sądowa od wniosku o wydanie EPS wynosi 300 zł
+  - u NOTARIUSZA: maksymalna stawka za czynności dotyczące EPS to 600 zł (§ 10a ust. 4 rozp. o
+    taksie, zm. Dz.U. 2026 poz. 1370, od 2026-11-05; wcześniej 400 zł) + VAT, projekt protokołu
+    dziedziczenia do 200 zł, wypisy, koszt przeszukania rejestru testamentów
+  - w SĄDZIE: opłata od wniosku o wydanie EPS — 300 zł (art. 24 ust. 1 UKSC)
   ⭐ PRAKTYCZNA WSKAZÓWKA (zgodna z rekomendacją 2+ źródeł): NIE
   wyrabiać dwóch odrębnych dokumentów "na zapas" — jeśli w skład
   spadku wchodzi COKOLWIEK za granicą (nawet drobny składnik), od razu
@@ -264,7 +267,7 @@ Rząd 2B/3:
 □ TERMINY: u notariusza — zazwyczaj tego samego dnia co czynność, PRZY
   KOMPLETNEJ dokumentacji (akty stanu cywilnego, testament, PESEL
   zmarłego); w SĄDZIE — od kilku do KILKUNASTU MIESIĘCY (sądy w Polsce
-  są mocno obciążone, wydanie poprzedza ROZPRAWA)
+  są mocno obciążone; sąd może orzekać na posiedzeniu niejawnym — art. 1142² KPC)
 
 □ WAŻNOŚĆ: poświadczone odpisy EPS są ważne przez **6 MIESIĘCY**; okres ten
   organ wydający wskazuje w odpisie przez **datę ważności**. W wyjątkowych,
@@ -275,8 +278,8 @@ Rząd 2B/3:
 
 □ RELACJA do dokumentów krajowych: EPS NIE ZASTĘPUJE krajowego
   postanowienia o stwierdzeniu nabycia spadku ani aktu poświadczenia
-  dziedziczenia — UZUPEŁNIA je, służy wyłącznie do wykazywania praw
-  za granicą
+  dziedziczenia; wydaje się je w celu użycia w innym państwie członkowskim,
+  ale wydane rodzi skutki z art. 69 także w państwie wydania (art. 62 ust. 3)
 
 ⚠️ POZOSTAJE OTWARTE (drobna, niski priorytet): szczegółowe zasady
 jurysdykcji przy RZECZYWISTYM zbiegu elementów z kilku krajów UE (np.
@@ -326,18 +329,19 @@ pojedynczych, przetrwałych przepisów — PUNKT startowy do dalszego
 badania, JEŚLI aktywna sprawa tego wymaga; art. 1058 samodzielnie ma
 już znaczenie ograniczone niemal wyłącznie do zakresu stosowania).
 
-⭐ POWIĄZANE OGRANICZENIE (⚠️ NIE dotyczy samego DZIEDZICZENIA, tylko
-PÓŹNIEJSZEGO rozporządzania): ustawa o kształtowaniu ustroju rolnego
+⭐ POWIĄZANE OGRANICZENIE (⚠️ dotyczy PÓŹNIEJSZEGO rozporządzania, a poza dziedziczeniem ustawowym,
+przez osobę bliską lub rolnika indywidualnego — także DZIEDZICZENIA: KOWR może
+złożyć oświadczenie o nabyciu nieruchomości, art. 4 ust. 1 pkt 4 i ust. 4 pkt 2 UKUR): ustawa o kształtowaniu ustroju rolnego
 nadal reguluje OBRÓT ziemią rolną (prawo pierwokupu KOWR przy sprzedaży
 nabywcy niebędącemu rolnikiem, ograniczenia przy zniesieniu
 współwłasności/dziale spadku dot. "szachownicy gruntów") — spadkobierca
-NABYWA własność bez przeszkód, ale przy PODZIALE fizycznym gospodarstwa
+NABYWA własność z chwilą otwarcia spadku (z zastrzeżeniem prawa nabycia KOWR), ale przy PODZIALE fizycznym gospodarstwa
 lub jego SPRZEDAŻY może napotkać te odrębne ograniczenia.
 □ Powiązanie z ustawą o kształtowaniu ustroju rolnego (ograniczenia
   obrotu ziemią rolną, patrz `mod-ustawa-lesna-lowiecka-ochrona-
   przyrody.md` sekcja o zasiedzeniu nieruchomości rolnych, DR-09/DR-02)
-  — dotyczy jednak OBROTU, nie samego DZIEDZICZENIA, które rządzi się
-  Tytułem X KC
+  — samo powołanie do spadku ocenia się wg KC, ale prawo nabycia KOWR
+  może objąć także nieruchomość odziedziczoną (art. 4 UKUR)
 
 **Rekomendacja dla przyszłego audytu:** ten temat wymaga ODRĘBNEJ,
 dogłębnej weryfikacji aktualnego brzmienia Tytułu X KC — oznaczony
@@ -346,11 +350,11 @@ WPROST jako niedokończony.
 
 ---
 
-## ⭐ SPIS INWENTARZA — PROCEDURA (art. 637-641 KPC, dodane 2026-07-19, ⚠️ punkt startowy)
+## ⭐ SPIS INWENTARZA — PROCEDURA (art. 637–638¹² KPC, dodane 2026-07-19, ⚠️ punkt startowy)
 
 ```
 □ ODRÓŻNIJ: WYKAZ INWENTARZA (dokument sporządzany SAMODZIELNIE przez
-  spadkobiercę, bez udziału sądu/komornika — szybszy, tańszy, ale
+  spadkobiercę i składany w sądzie albo przed notariuszem, bez udziału komornika — szybszy, tańszy, ale
   mniej "pewny" dowodowo) OD SPISU INWENTARZA (sporządzany przez
   KOMORNIKA na zlecenie sądu — formalna procedura z większą mocą
   dowodową, ale bardziej czasochłonna/kosztowna)
@@ -381,9 +385,8 @@ SZERSZY niż tylko spadkobierca (⭐ kluczowe dla wierzyciela spadkodawcy):
      spisu; sąd niezwłocznie zarządza OGŁOSZENIE o wydaniu postanowienia
      (na stronie internetowej i tablicy ogłoszeń sądu spadku — inne
      osoby uprawnione mogą wówczas ZGŁASZAĆ przedmioty spadkowe/długi)
-  2) WNIOSEK BEZPOŚREDNIO DO KOMORNIKA (art. 637¹, ⭐ szybsza ścieżka,
-     analogiczna do bezpośredniego zgłoszenia u komornika przy wykazie
-     inwentarza) — komornik przystępuje NIEZWŁOCZNIE do sporządzenia
+  2) WNIOSEK BEZPOŚREDNIO DO KOMORNIKA (art. 637¹, ⭐ szybsza ścieżka;
+     wykazu inwentarza nie składa się u komornika — art. 1031¹ § 1 KC) — komornik przystępuje NIEZWŁOCZNIE do sporządzenia
      spisu i ZAWIADAMIA o tym sąd spadku, który następczo wydaje
      postanowienie w przedmiocie spisu; JEŻELI sąd ODDALI/ODRZUCI
      wniosek albo UMORZY postępowanie — spis już sporządzony przez

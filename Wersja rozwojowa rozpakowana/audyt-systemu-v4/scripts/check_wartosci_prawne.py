@@ -198,6 +198,21 @@ REJESTR = [
      "ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK (Dz.U. 2026 poz. 783) — "
      "tytuł „…lekarzy” nie istnieje",
      "2026-09-16b"),
+    ("W1-NL116123",
+     r"116 ?123\b[^\n|]{0,20}[Nn]iebiesk\w+ [Ll]ini|[Nn]iebiesk\w+ [Ll]ini\w*[^\n|;]{0,15}\b116 ?123",
+     "Niebieska Linia dla osob doznajacych przemocy: 800 120 002 (calodobowo); "
+     "116 123 to ogolny telefon kryzysowy dla doroslych", "2026-12-23"),
+    ("W1-OMNIBUS4A",
+     r"art\. 4a (?:ust\. \d+ )?ustawy o (?:prawach konsumenta|PK\b)",
+     "najnizsza cena z 30 dni: art. 4 ust. 2 ustawy o informowaniu o cenach "
+     "towarow i uslug (Dz.U. 2023 poz. 168)", "2026-12-23"),
+    ("W1-UPEA-ZARZUT7",
+     r"(?i)zarzut\w*[^\n|]{0,60}(?:termin|zawit)\w*[^\n|]{0,10}7 dni od dor\w+ (?:TW|tytu\w+ wykonawcz\w+)",
+     "7 dni od doreczenia odpisu TW daje tylko zawieszenie egzekucji (art. 35 § 1 UPEA); "
+     "terminy koncowe zarzutu: art. 33 § 5 UPEA", "2026-12-23"),
+    ("W1-KPC1208",
+     r"art\. 1208[^\n|]{0,60}\b(?:3|trzy|trzech) miesi",
+     "skarga o uchylenie wyroku sadu polubownego: 2 miesiace (art. 1208 § 1 KPC)", "2026-12-23"),
 ]
 
 # ---------------------------------------------------------------------------
@@ -264,8 +279,11 @@ WYJATEK = re.compile(r"T28-OK:")
 OPIS_BLEDU = (
     "uchylon", "nie istnieje", "nieistniej", "było błędnie", "bylo blednie",
     "naprawion", "naprawa", "obalone", "nieaktualn", "błędn", "blednie",
-    "zamiast", "-> art", "→ art", "znany błędny cytat", "t28",
+    "zamiast", "znany błędny cytat", "t28",
 )
+# Strzałka opisuje poprawkę tylko PO błędnym cytacie („art. X → art. Y”); przed nim jest
+# zwykłym punktorem („→ art. 4a …”) i nie może wyciszać (2026-12-23).
+OPIS_PO_CYTACIE = ("-> art", "→ art")
 
 
 # 2026-10-10 (audyt mutacyjny): słowo z OPIS_BLEDU wyciszało CAŁĄ linię, więc błędny
@@ -326,7 +344,10 @@ CYFRA = re.compile(r"[0-9]")
 
 def opisuje_blad_przy(linia_nisko, start, koniec):
     okno = linia_nisko[max(0, start - OKNO_OPISU):koniec + OKNO_OPISU]
-    return any(m in okno for m in OPIS_BLEDU)
+    if any(m in okno for m in OPIS_BLEDU):
+        return True
+    po = linia_nisko[koniec:koniec + OKNO_OPISU]
+    return any(m in po for m in OPIS_PO_CYTACIE)
 
 
 def pliki(katalog):
@@ -498,6 +519,22 @@ PRZYPADKI = [
     ("marker T28-OK wyłącza kontrolę w tej jednej linii",
      "art. 503 \u00a71 KPC  <!-- T28-OK: cytat historyczny w opisie naprawy -->",
      0, 0),
+    ("W1 łapie 116 123 podany jako Niebieska Linia",
+     "116 123            — Niebieska Linia (całodobowa, bezpłatna)", 1, 0),
+    ("W1 nie rusza rozróżnienia 800 120 002 i 116 123",
+     "Niebieska Linia 800 120 002; 116 123 to ogólny telefon kryzysowy", 0, 0),
+    ("W1 łapie cenę z 30 dni przypisaną ustawie o prawach konsumenta",
+     "najniższa cena z 30 dni → art. 4a ustawy o prawach konsumenta", 1, 0),
+    ("W1 nie rusza ustawy o informowaniu o cenach",
+     "art. 4 ust. 2 ustawy o informowaniu o cenach towarów i usług", 0, 0),
+    ("W1 łapie zawity termin 7 dni na zarzut z UPEA",
+     "Obrona: ZARZUTY do tytułu wykonawczego (art. 33 UPEA) — TERMIN 7 DNI od doręczenia TW", 1, 0),
+    ("W1 nie rusza zawieszenia egzekucji po 7 dniach",
+     "Zarzut wniesiony w 7 dni od doręczenia odpisu TW zawiesza egzekucję (art. 35 § 1 UPEA)", 0, 0),
+    ("W1 łapie 3 miesiące w art. 1208 KPC",
+     "Skarga: art. 1208 KPC — w terminie 3 miesięcy od doręczenia wyroku", 1, 0),
+    ("W1 nie rusza 2 miesięcy w art. 1208 KPC",
+     "Skarga: art. 1208 § 1 KPC — 2 miesiące od doręczenia wyroku", 0, 0),
 ]
 
 

@@ -57,7 +57,8 @@ DZIAŁ III: Kuratela (178-184)
 
 ⭐ ART. 148 — NEGATYWNE przesłanki: NIE MOŻE być USTANOWIONA
   opiekunem OSOBA, KTÓRA nie MA pełnej ZDOLNOŚCI do czynności
-  prawnych ALBO została POZBAWIONA praw PUBLICZNYCH
+  prawnych ALBO została POZBAWIONA praw PUBLICZNYCH; dalsze wyłączenia — § 1a (m.in. skazani za
+  wskazane tam przestępstwa) i § 2
 
 ⭐⭐⭐ ART. 149 — HIERARCHIA wyboru OPIEKUNA (⭐ WAŻNA, PRAKTYCZNA
   kolejność):
@@ -111,8 +112,8 @@ DZIAŁ III: Kuratela (178-184)
 
 ⭐ ART. 158: OBOWIĄZEK informacyjny OPIEKUNA wobec RODZICÓW: O
   decyzjach W ważniejszych SPRAWACH dotyczących OSOBY/majątku
-  małoletniego — opiekun POWINIEN informować RODZICÓW (JEŚLI
-  władza rodzicielska NIE została im W CAŁOŚCI odebrana)
+  małoletniego — opiekun POWINIEN informować tych RODZICÓW, którzy uczestniczą w sprawowaniu
+  bieżącej pieczy nad osobą dziecka i w jego wychowaniu
 
 ⭐ ART. 159 — WYŁĄCZENIE reprezentacji: opiekun NIE MOŻE
   reprezentować OSÓB pozostających POD jego OPIEKĄ PRZY czynnościach
@@ -263,8 +264,8 @@ lexlege.pl, infor.pl, prawo-porady.pl), Rząd 2B:
 
 ⭐ ART. 179: WYNAGRODZENIE za sprawowanie KURATELI — organ
   PAŃSTWOWY, KTÓRY ustanowił KURATORA, PRZYZNA mu NA żądanie
-  stosowne WYNAGRODZENIE (⭐ RÓŻNICA względem "zwykłej" opieki, GDZIE
-  wynagrodzenie NIE jest TAK jednoznacznie zagwarantowane)
+  stosowne WYNAGRODZENIE (z możliwością odmowy na zasadach § 2). Opiekun też może żądać
+  wynagrodzenia — art. 162 KRO, więc nie jest to różnica między opieką a kuratelą
 
 ⭐⭐ ART. 180 — USTANIE kurateli:
   §1: organ, KTÓRY ustanowił KURATORA, UCHYLI kuratelę, GDY
@@ -288,15 +289,16 @@ lexlege.pl, infor.pl, prawo-porady.pl), Rząd 2B:
   NASCITURUSA)
 
 ⭐⭐ ART. 183 — kurator DLA OSOBY niepełnosprawnej:
-  §1: USTANAWIA się, JEŻELI osoba TA potrzebuje POMOCY do
-    PROWADZENIA wszelkich spraw ALBO spraw OKREŚLONEGO rodzaju,
-    lub DO załatwienia POSZCZEGÓLNEJ sprawy
+  §1: USTANAWIA się, JEŻELI pełnoletnia osoba TA potrzebuje WSPARCIA
+    w PROWADZENIU wszelkich spraw, spraw OKREŚLONEGO rodzaju ALBO
+    w załatwieniu OKREŚLONEJ sprawy
   → reprezentacja: TYLKO gdy sąd TAK postanowi (JAK przy art. 181)
     — sąd MOŻE OKREŚLIĆ konkretną sprawę/ZAKRES spraw W postanowieniu
   → §12: kuratorem MOŻE zostać OSOBA pełnoletnia, KTÓRA WYRAZIŁA
     zgodę I której KWALIFIKACJE osobiste UZASADNIAJĄ przekonanie, że
     BĘDZIE należycie WYWIĄZYWAĆ się z obowiązków — ⭐⭐ osoba
-    niepełnosprawna SAMA MOŻE wskazać KANDYDATA na kuratora — §13
+    niepełnosprawna SAMA MOŻE wskazać KANDYDATA na kuratora — § 1²; kuratelę uchyla się na jej
+    żądanie (§ 2)
     (⭐ PODMIOTOWOŚĆ osoby niepełnosprawnej W wyborze WŁASNEGO
     kuratora)
 

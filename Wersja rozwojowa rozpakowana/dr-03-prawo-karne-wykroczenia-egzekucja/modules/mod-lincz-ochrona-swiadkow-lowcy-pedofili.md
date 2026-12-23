@@ -180,8 +180,10 @@ DRABINA KAR (art. 233 KK):
 
 ⭐ WAŻNE OGRANICZENIE (uchwała SN z 9.11.2021, I KZP 5/21): świadek
   BRONIĄCY SAMEGO SIEBIE (uchylający się od samooskarżenia) MOŻE
-  nawet KŁAMAĆ bez odpowiedzialności z §1a — POD WARUNKIEM, że NIE
-  POMAWIA innych osób. Prawo do obrony (w tym prawo do milczenia,
+  nawet KŁAMAĆ bez odpowiedzialności z §1a — POD WARUNKIEM, że nie
+  wyczerpuje przy tym znamion INNEGO czynu (np. NIE POMAWIA innych osób)
+  i że nieprawda dotyczy jego własnej odpowiedzialności, a nie
+  okoliczności z nią niezwiązanych. Prawo do obrony (w tym prawo do milczenia,
   zakaz samooskarżenia) NIE OZNACZA jednak ogólnego "prawa do
   kłamstwa" wobec innych — TO WCIĄŻ jest przestępstwo, jeśli
   fałszywe zeznanie OBCIĄŻA kogoś innego

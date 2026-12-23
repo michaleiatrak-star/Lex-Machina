@@ -128,8 +128,8 @@ web_search: "rejestr klauzul niedozwolonych UOKiK rejestr.uokik.gov.pl"
 ## ŹRÓDŁA ONLINE
 
 - KC: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001071
-- Ustawa o prawach konsumenta: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230002759
-- Ustawa o kredycie konsumenckim: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001567
+- Ustawa o prawach konsumenta: https://eli.gov.pl/eli/DU/2026/1244/ogl
+- Ustawa o kredycie konsumenckim: https://eli.gov.pl/eli/DU/2025/1362/ogl
 - Rejestr klauzul UOKiK: https://rejestr.uokik.gov.pl
 
 ---
@@ -192,6 +192,10 @@ Wyjątek: nadzwyczajne okoliczności (burza, strajk ATC, COVID)
   — awaria techniczna NIE jest nadzwyczajną okolicznością!
 
 Termin roszczenia: 1 rok od dnia lotu (art. 205c PrLot) — zawieszony na czas reklamacji
+ZMIANA PRZYSZŁA — rozp. (UE) 2026/2202 (Dz.Urz. UE L z 2.10.2026) stosuje się od 23.10.2027:
+kwoty 250/400/600 EUR i próg opóźnienia ponad 3 h wpisane wprost, wykaz nadzwyczajnych
+okoliczności w załączniku, wniosek do przewoźnika w 9 MIESIĘCY od odlotu, odpowiedź w 30 dni.
+Do lotów przed tą datą — rozp. 261/2004 w dotychczasowym brzmieniu.
 ```
 
 ---
@@ -201,10 +205,10 @@ Termin roszczenia: 1 rok od dnia lotu (art. 205c PrLot) — zawieszony na czas r
 | Organ | Zakres | URL |
 |---|---|---|
 | UOKiK | Naruszenia zbiorowe, klauzule niedozwolone | uokik.gov.pl |
-| Inspekcja Handlowa | Konkretny sklep/usługodawca | gios.gov.pl |
+| Inspekcja Handlowa | Konkretny sklep/usługodawca | wojewódzki inspektorat IH (wykaz: uokik.gov.pl) |
 | Rzecznik Konsumentów (powiatowy) | BEZPŁATNA pomoc indywidualna | — |
 | Rzecznik Finansowy | Banki, ubezpieczenia, finanse | rf.gov.pl |
-| ODR (platforma UE) | Spory z zagranicznymi sprzedawcami online | ec.europa.eu/consumers/odr |
+| Europejskie Centrum Konsumenckie | Spory z zagranicznymi sprzedawcami (platforma ODR zlikwidowana 20.07.2025, rozp. (UE) 2024/3228) | konsument.gov.pl |
 
 
 ---

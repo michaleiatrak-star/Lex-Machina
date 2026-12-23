@@ -182,7 +182,7 @@ Rozporządzenia UE — egzekucja i procedury transgraniczne:
   ENZ 1896/2006 — europejski nakaz zapłaty
   ESCP 861/2007 — europejskie postępowanie w sprawie drobnych roszczeń
     (do 5 000 EUR bez kosztów i odsetek; formularz online)
-  Rozp. 1393/2007 (zmienione 2020/1784) — doręczenia zagraniczne
+  Rozp. 2020/1784 — doręczenia zagraniczne (od 01.07.2022 zastąpiło 1393/2007)
   ✅ VER: eur-lex.europa.eu 2026-06-07
 
 Prawo prywatne międzynarodowe (ustawa):
@@ -191,8 +191,9 @@ Prawo prywatne międzynarodowe (ustawa):
 
 Kluczowe procedury:
   Uznanie orzeczenia zagranicznego: art. 1145–1149 KPC
-  Stwierdzenie wykonalności (exequatur): art. 1150–1153 KPC — zbędne dla Bruksela Ia
-  Europejski nakaz zapłaty (ENZ): wniosek do SR, formularz A, sprzeciw → umorzenie ENZ
+  Stwierdzenie wykonalności (exequatur): art. 1150–1153 KPC, sąd okręgowy (art. 1151¹ § 1)
+    — zbędne dla Bruksela Ia (tytuł wykonawczy z mocy art. 1153¹⁴ pkt 1 KPC)
+  Europejski nakaz zapłaty (ENZ): wniosek do SR albo SO wg właściwości rzeczowej (art. 505¹⁶ § 1 KPC), formularz A, sprzeciw → umorzenie ENZ
   Doręczenie za granicą: Rozp. 2020/1784 (e-doręczenia od 01.07.2022)
   Apostille / legalizacja: Konwencja haska 1961 — weryfikuj przy każdym dokumencie
 

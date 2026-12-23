@@ -30,8 +30,8 @@ source_policy: "RZĄD 1 only"
 
 ## 4. Pożyczki i windykacja
 
-- Na wniosek; umowa pożyczki w formie pisemnej (art. 35); wypłata na rachunek (art. 36).
-- Skreślenie dłużnika: potrącenie z wkładu, reszta w ratach (art. 38).
+- Na wniosek; umowa pożyczki w formie pisemnej, dokumentowej lub elektronicznej (art. 35 ust. 2); wypłata na rachunek (art. 36).
+- Skreślenie dłużnika: potrącenie z wkładu, reszta w ratach; przy skreśleniu na własny wniosek albo za niedopełnienie obowiązków z art. 12 ust. 1 pkt 2 lub 3 zadłużenie jest natychmiast wymagalne (art. 38).
 - Opóźnienie: pisemne wezwanie z terminem, kopia poręczycielom; potem pokrycie z wkładów poręczycieli albo potrącenie z ich wynagrodzenia lub zasiłku (art. 39). Śmierć członka — poręczyciele nie spłacają (art. 40). Umorzenie nieściągalnego zadłużenia z funduszu rezerwowego (art. 41). Reprezentacja KZP w sporze (art. 42).
 - Zapomogi z KZP nie podlegają egzekucji (art. 54: art. 833 § 9 KPC).
 

@@ -1,6 +1,6 @@
 ---
 name: dr-02-prawo-cywilne-rodzinne-gospodarcze
-version: "3.161"
+version: "3.170"
 description: "Prawo cywilne, rodzinne i gospodarcze: KC, KPC, spadki, rodzina, spółki, upadłość, restrukturyzacja, windykacja i odpowiedzialność kontraktowa/deliktowa."
 dependencies:
   requires:
@@ -303,10 +303,9 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
                sentencji], III CZP 32/22 [osłabienie pozycji wobec
                wierzycieli hipotecznych osoby trzeciej], III CZP 84/22
                [legitymacja wierzyciela mimo upadłości dłużnika —
-               konkurencja z syndykiem]. ⚠️ 3 pozycje z materiału
-               źródłowego jawnie NIE dopisane — niezweryfikowane
-               niezależnie w tej sesji [I CSK 1119/23, V CSK 13/18, V
-               CSK 321/15] — plus art. 13f KSCU potwierdzony, ale nie
+               konkurencja z syndykiem]. I CSK 1119/23, V CSK 13/18 i V CSK
+               321/15 potwierdzone w bazie SN 2026-12-23 —
+               plus art. 13f KSCU potwierdzony, ale nie
                zintegrowany z regułami kosztów w tym module)
   [✓] OK    mod-KC-spadki
               (⭐ PODZIELONY 2026-08-21, ZASADA 13 / F-105 — 1036 l. przekraczało

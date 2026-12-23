@@ -28,7 +28,7 @@ Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źr
 >   obejmuje nowelizację Dz.U. 2025 poz. 1882)
 > - DR-02/`mod-ustawa-doradca-restrukturyzacyjny-zawod` (licencja syndyka/
 >   nadzorcy/zarządcy — Dz.U. 2022 poz. 1007 + Pr. restrukturyzacyjne
->   2026/533 + Pr. upadłościowe 2025/614)
+>   2026/533 + Pr. upadłościowe 2026/913)
 > Dla tych zawodów PREFERUJ moduły dedykowane.
 >
 > MEDIATOR: status (mediator "zwykły" vs stały mediator, KRM, obowiązek

@@ -76,16 +76,14 @@ zwykle NIE są podobne (różny rodzaj, brak wspólnego kryterium z art. 115 §3
 START: Czy sprawca spełnia przesłanki recydywy z §1 (patrz DRZEWO R.1)
        ORAZ dodatkowo:
 │
-├─ Był już WCZEŚNIEJ skazany w warunkach recydywy z §1 (tj. to już
-│  DRUGI powrót do podobnego przestępstwa w warunkach art. 64)
+├─ Był już WCZEŚNIEJ skazany w warunkach §1 lub art. 64a
 │
-├─ Odbył ŁĄCZNIE co najmniej 1 ROK kary pozbawienia wolności
-│  (sumarycznie z poprzednich skazań objętych recydywą)
+├─ Odbył ŁĄCZNIE co najmniej 1 ROK kary pozbawienia wolności, a nowy czyn
+│  popełnił w ciągu 5 LAT po odbyciu (w całości lub części) OSTATNIEJ kary
 │
-└─ Nowy czyn: umyślne przestępstwo przeciwko życiu/zdrowiu, wolności,
-   wolności seksualnej, mieniu, obrotowi gospodarczemu, bezpieczeństwu
-   powszechnemu, przy użyciu przemocy lub groźby jej użycia (katalog
-   zamknięty rodzajowo — węższy niż w §1)
+└─ Nowy czyn: umyślne przestępstwo przeciwko ŻYCIU LUB ZDROWIU, ZGWAŁCENIE,
+   ROZBÓJ, KRADZIEŻ Z WŁAMANIEM lub inne przestępstwo przeciwko MIENIU z użyciem
+   przemocy albo groźby jej użycia (katalog zamknięty)
 
    → Jeśli spełnione → art. 64 §2 KK: sąd WYMIERZA karę W CAŁYM
      PRZEDZIALE OD dolnej granicy ustawowego zagrożenia ZWIĘKSZONEJ O
@@ -118,20 +116,18 @@ i dostępność innych instytucji w tym samym KK:
 
 | Instytucja | Wpływ recydywy | Moduł |
 |---|---|---|
-| Warunkowe zawieszenie wykonania kary | art. 64 §1 → zawieszenie WYŁĄCZONE (art. 69 §4), poza wyjątkiem szczególnie uzasadnionym | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md` DRZEWO Z.1 |
-| Warunkowe przedterminowe zwolnienie | próg z 1/2 → 2/3 kary (§1) lub 3/4 kary (§2) | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md` DRZEWO Z.2 |
-| Okres próby (zawieszenie/zwolnienie) | wydłużony do 2-5 lat zamiast standardowego | j.w. |
+| Warunkowe zawieszenie wykonania kary | wyłączone nie przez recydywę, lecz przez art. 69 §1: sprawca nie może być w chwili czynu skazany na karę pozbawienia wolności, a kara nie może przekraczać roku | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md` DRZEWO Z.1 |
+| Warunkowe przedterminowe zwolnienie | próg z 1/2 → 2/3 kary (§1) lub 3/4 kary (§2 i art. 64a) — art. 78 §2 | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md` DRZEWO Z.2 |
+| Okres próby przy warunkowym zwolnieniu | co najmniej 3 lata dla §2 i art. 64a (art. 80 §2) | j.w. |
 | Dozór kuratora | obligatoryjny wobec recydywisty z §2 | `mod-KKW-kodeks-karny-wykonawczy.md` |
 
 ---
 
-## 4. TERMIN PRZEDAWNIENIA SKAZANIA DLA POTRZEB RECYDYWY (art. 64 §3 KK)
+## 4. ZBRODNIE I TERMIN 5 LAT (art. 64 §3 KK)
 
-Nie można powoływać się na poprzednie skazanie w ramach recydywy, jeśli
-od uprzedniego odbycia kary (w całości lub części, albo od
-darowania/przedawnienia jej wykonania) upłynęło **10 lat**. Praktyczna
-konsekwencja: recydywa "wygasa" jako przesłanka po dekadzie od odbycia
-poprzedniej kary, niezależnie od liczby wcześniejszych skazań.
+§ 3: podwyższenie GÓRNEJ granicy zagrożenia z §1 lub §2 nie dotyczy ZBRODNI. Kodeks nie
+zna 10-letniego terminu wygaśnięcia recydywy — czas wyznacza wymóg popełnienia nowego czynu
+w ciągu 5 lat po odbyciu kary (§1, §2) oraz zatarcie skazania (art. 106 KK).
 
 ---
 

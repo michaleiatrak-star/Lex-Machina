@@ -12,7 +12,7 @@ Pierwszeństwo przepisów szczególnych: przewóz drogowy krajowy — Prawo prze
 | art. 766 | wydanie komitentowi wszystkiego, co uzyskał, przelew wierzytelności — skuteczne także wobec wierzycieli komisanta |
 | art. 767–768 | korzyść z lepszych warunków — dla komitenta; sprzedaż poniżej ceny — komisant dopłaca różnicę; kupno powyżej — komitent może nie uznać czynności |
 | art. 769 | rzecz narażona na zepsucie — prawo (obowiązek) sprzedaży |
-| art. 770 | wyłączenie odpowiedzialności za ukryte wady, jeśli podane kupującemu przed zawarciem (nie dla wad znanych komisantowi) |
+| art. 770 | wyłączenie odpowiedzialności za ukryte wady, jeśli podane kupującemu przed zawarciem (nie dla wad, o których komisant wiedział lub z łatwością mógł się dowiedzieć; nie wobec konsumenta — § 2) |
 | art. 771 | kredyt/zaliczka dla osoby trzeciej bez upoważnienia — na ryzyko komisanta |
 | art. 772 | prowizja z chwilą otrzymania przez komitenta rzeczy albo ceny |
 | art. 773 | ustawowe prawo zastawu komisanta |
@@ -51,7 +51,7 @@ Pierwszeństwo przepisów szczególnych: przewóz drogowy krajowy — Prawo prze
 | art. 835–836 | zachowanie rzeczy ruchomej w stanie niepogorszonym; wynagrodzenie zwyczajowe, chyba że bezpłatnie |
 | art. 837–841 | sposób przechowania; zakaz używania i oddania innej osobie; naruszenie → odpowiedzialność także za przypadek |
 | art. 842–843 | zwrot wydatków z odsetkami ustawowymi; solidarność |
-| art. 844 | składający żąda zwrotu w każdym czasie; przechowawca wcześniej tylko z okoliczności nieprzewidzianych |
+| art. 844 | składający żąda zwrotu w każdym czasie; przechowawca przed umówionym terminem — z okoliczności nieprzewidzianych, a przy braku terminu lub przechowaniu bezpłatnym — w każdym czasie (nie w chwili nieodpowiedniej) |
 | art. 845 | depozyt nieprawidłowy (pieniądze, rzeczy oznaczone co do gatunku) → przepisy o pożyczce |
 | art. 846 | hotel: odpowiedzialność za rzeczy wniesione (egzoneracja: właściwość rzeczy, siła wyższa, wyłączna wina gościa); pojazdy i zwierzęta nie są rzeczami wniesionymi; **wyłączenie umową lub ogłoszeniem bezskuteczne** |
 | art. 847 | wygaśnięcie roszczenia bez niezwłocznego zawiadomienia (nie, gdy szkodę wyrządził hotel lub przyjął rzecz na przechowanie) |

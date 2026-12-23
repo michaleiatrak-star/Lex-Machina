@@ -264,7 +264,8 @@ OBOWIĄZKOWE ELEMENTY OWU / REGULAMINU (art. 12 PK + przepisy szczególne):
   □ Prawo odstąpienia: procedura, termin, formularz (Załącznik nr 2 PK)
   □ Koszty zwrotu przy odstąpieniu (jeśli konsument ponosi — jawnie)
   □ Polityka reklamacyjna: tryb, termin 14 dni na odpowiedź, formularz
-  □ Pozasądowe sposoby rozwiązywania sporów (ODR: ec.europa.eu/consumers/odr)
+  □ Pozasądowe sposoby rozwiązywania sporów (podmiot ADR z rejestru UOKiK; platforma ODR
+    zlikwidowana 20.07.2025, rozp. (UE) 2024/3228 — usuń link z regulaminu)
   □ Polityka prywatności / RODO (art. 13 RODO przy zbieraniu danych)
 
 KLAUZULE KTÓRYCH ABSOLUTNIE NIE WOLNO UMIESZCZAĆ:

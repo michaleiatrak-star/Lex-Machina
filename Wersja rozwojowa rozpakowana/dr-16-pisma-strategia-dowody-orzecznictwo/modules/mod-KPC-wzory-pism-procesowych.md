@@ -61,6 +61,6 @@ Odpisy:             Tyle egzemplarzy ile stron + 1 dla sądu (art. 128 KPC)
 
 ## Weryfikacja online
 ```
-web_search: "KPC art. 126 wymogi pisma procesowego 2025"
+ELI: DU/2026/468 (t.j. KPC) — art. 126 + akty zmieniające po t.j.
 web_search: "wzory pism procesowych KPC ministerstwo sprawiedliwości formularze"
 ```

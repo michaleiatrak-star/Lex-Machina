@@ -50,8 +50,8 @@ SKO właściwe (sprawy JST):
   □ Decyzje organów samorządowych w sprawach indywidualnych z zakresu adm. publ.
 
 NIE jest właściwe SKO:
-  □ Decyzje organów rządowej administracji specjalnej (US, WUW, ZUS itd.)
-    → właściwy organ wyższy stopnia (Dyrektor IAS, Wojewoda, Dyrektor ZUS itd.)
+  □ Decyzje organów rządowej administracji specjalnej (US itd.; ZUS — odwołanie do sądu pracy i ubezpieczeń społecznych, nie do SKO)
+    → właściwy organ wyższy stopnia (Dyrektor IAS, wojewoda, właściwy minister itd.)
   □ Decyzje Prezydenta RP, ministrów — właściwy: ponowne rozpatrzenie przez ten sam organ
 ```
 
@@ -60,9 +60,10 @@ NIE jest właściwe SKO:
 ```
 Termin na odwołanie:    14 dni od doręczenia decyzji I instancji (art. 129 §2 KPA)
 Wniesienie:            Za pośrednictwem organu I instancji (ten przekazuje do SKO)
-SKO orzeka:            W terminie 30 dni od wpływu odwołania (w praktyce dłużej)
-Bezczynność SKO:       Skarga do WSA (art. 37 KPA + art. 3 §2 pkt 8 PPSA)
-Skarga na decyzję SKO: 30 dni od doręczenia decyzji SKO (art. 53 §1 PPSA)
+SKO orzeka:            W ciągu miesiąca od otrzymania odwołania (art. 35 § 3 KPA)
+Bezczynność SKO:       Ponaglenie, potem skarga do WSA (art. 37 KPA, art. 52–53 PPSA + art. 3 §2 pkt 8 PPSA)
+Decyzja kasacyjna (art. 138 § 2 KPA): SPRZECIW w 14 dni, skarga NIE przysługuje (art. 64a, 64c § 1 PPSA)
+Skarga na inną decyzję SKO: 30 dni od doręczenia decyzji SKO (art. 53 §1 PPSA)
   → bezpośrednio do WSA (bez ponownego rozpatrzenia — SKO = organ II instancji)
 ```
 
@@ -70,7 +71,7 @@ Skarga na decyzję SKO: 30 dni od doręczenia decyzji SKO (art. 53 §1 PPSA)
 
 ```
 SKO NIE może orzec na niekorzyść strony odwołującej się
-  WYJĄTEK: rażące naruszenie prawa LUB interes społeczny wymaga pogorszenia
+  WYJĄTEK: zaskarżona decyzja RAŻĄCO narusza prawo lub RAŻĄCO narusza interes społeczny (art. 139 KPA)
   ⚠️ Weryfikuj aktualne brzmienie art. 139 KPA w ELI (RZĄD 1).
 ```
 
@@ -80,7 +81,7 @@ SKO NIE może orzec na niekorzyść strony odwołującej się
 □ Utrzymanie decyzji w mocy (oddalenie odwołania)
 □ Uchylenie decyzji i orzeczenie co do istoty (SKO rozstrzyga merytorycznie)
 □ Uchylenie decyzji i przekazanie do ponownego rozpatrzenia
-  → Gdy sprawa wymaga przeprowadzenia postępowania wyjaśniającego w całości lub znacznej części
+  → Naruszenie przepisów postępowania + konieczny do wyjaśnienia zakres sprawy istotny dla rozstrzygnięcia (art. 138 § 2 KPA)
 □ Stwierdzenie nieważności
 □ Umorzenie postępowania odwoławczego
 ```
@@ -93,7 +94,7 @@ SKO NIE może orzec na niekorzyść strony odwołującej się
 
 **Dowody:** Decyzja I instancji + pełne uzasadnienie + dokumenty z akt postępowania I instancji.
 
-**Ryzyka:** Termin 14 dni zawity. Skarga do WSA możliwa dopiero po decyzji SKO (nie wcześniej).
+**Ryzyka:** Termin 14 dni zawity. Skarga do WSA dopiero po decyzji SKO; na decyzję kasacyjną — sprzeciw w 14 dni, nie skarga.
 
 **Quality gate:** Właściwość SKO ustalona (organ JST)? Termin 14 dni nie upłynął? Zarzuty konkretne?
 
@@ -101,7 +102,7 @@ SKO NIE może orzec na niekorzyść strony odwołującej się
 
 **Powiązania:** `dr-05` → `mod-KPA-postepowanie-administracyjne` | `dr-08` (samorząd terytorialny) | `pisma-procesowe-v3`
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000825
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000570
 
 ---
 
@@ -111,11 +112,11 @@ SKO NIE może orzec na niekorzyść strony odwołującej się
 
 ```
 Orzekanie: 3-osobowy skład
-  → 1 etatowy członek SKO (jako przewodniczący składu)
-  → 2 pozaetatowi członkowie kolegium
+  → przewodniczy prezes lub etatowy członek kolegium (art. 18 ust. 1 ustawy o SKO)
+  → pozostali: członkowie etatowi albo pozaetatowi
 
 Wyłączenie członka: art. 24 KPA — te same zasady co dla pracownika organu
-Prezes SKO: nadzór organizacyjny; etatowy; powoływany przez Prezesa RM
+Prezes SKO: nadzór organizacyjny; etatowy; powoływany przez Prezesa RM na wniosek zgromadzenia ogólnego spośród 2 kandydatów; kadencja 6 lat (art. 5)
 ```
 
 ### Dz.U. — weryfikacja
@@ -123,8 +124,8 @@ Prezes SKO: nadzór organizacyjny; etatowy; powoływany przez Prezesa RM
 ```
 Ustawa o SKO: Dz.U. 2018 poz. 570 t.j.
   ✅ VER: isap.sejm.gov.pl 2026-06-05
-  Nowszy t.j. NIE ogłoszony — Dz.U. 2023 poz. 825 jest aktualnym t.j.
-  → Weryfikuj zmiany po t.j. w ELI (RZĄD 1): isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000825
+  Nowszy t.j. NIE ogłoszony — aktualny jest Dz.U. 2018 poz. 570 (ELI 2026-12-23)
+  → Weryfikuj zmiany po t.j. w ELI (RZĄD 1): isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000570
 ```
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000825
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000570

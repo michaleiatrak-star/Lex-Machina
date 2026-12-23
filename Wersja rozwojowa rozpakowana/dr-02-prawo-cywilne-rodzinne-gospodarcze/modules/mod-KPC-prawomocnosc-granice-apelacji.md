@@ -41,10 +41,9 @@ tę lukę dla dwóch najpilniejszych tematów.
 ⭐⭐⭐ ART. 364 — TRYB STWIERDZENIA prawomocności (⭐ praktyczne: KIEDY i
   JAK uzyskać formalne potwierdzenie):
   §1: prawomocność orzeczenia STWIERDZA — NA WNIOSEK strony — SĄD I
-    INSTANCJI na POSIEDZENIU NIEJAWNYM, A DOPÓKI akta znajdują się w
-    sądzie II instancji — TEN sąd. Stwierdzenia dokonuje sąd
-    JEDNOOSOBOWO (⭐ nie skład kolegialny, nawet jeśli orzeczenie
-    merytoryczne było wydane w składzie 3-osobowym)
+    INSTANCJI, A DOPÓKI akta znajdują się w sądzie II instancji — TEN
+    sąd. Posiedzenie niejawne i skład JEDNEGO sędziego wynikają z reguł
+    ogólnych (art. 148 § 3, art. 47 § 3), nie z art. 364
   §2: postanowienie w tej sprawie MOŻE wydać TAKŻE REFERENDARZ sądowy
     (⭐ nie tylko sędzia — czynność techniczna, nie merytoryczna)
 
@@ -99,7 +98,9 @@ tę lukę dla dwóch najpilniejszych tematów.
   CZĘŚĆ wyroku NIEWSKAZANA jako zaskarżona STAJE SIĘ prawomocna I NIE
   MOŻE być objęta kontrolą sądu odwoławczego (⭐ powiązanie z sekcją 1
   wyżej — częściowe zaskarżenie = częściowa prawomocność pozostałej
-  części, NATYCHMIAST po upływie terminu apelacji dla tej części)
+  części, NATYCHMIAST po upływie terminu apelacji dla tej części),
+  CHYBA ŻE sąd II instancji może z urzędu rozpoznać sprawę także w tej
+  części (art. 363 § 3; współuczestnicy — art. 378 § 2)
   §1 zd. 2 — w granicach ZASKARŻENIA sąd II instancji BIERZE z urzędu pod
     uwagę NIEWAŻNOŚĆ postępowania (art. 379) — niezależnie od zarzutów
     apelacji, ale tylko w części zaskarżonej
@@ -108,7 +109,7 @@ tę lukę dla dwóch najpilniejszych tematów.
     obowiązki są dla nich wspólne (wymaga zawiadomienia ich o terminie)
 
 ⭐⭐ ART. 380 — ROZSZERZENIE ZAKRESU ROZPOZNANIA: sąd II instancji NA
-  WNIOSEK strony — MOŻE rozpoznać RÓWNIEŻ postanowienia sądu I
+  WNIOSEK strony — ROZPOZNAJE RÓWNIEŻ postanowienia sądu I
   instancji, które nie podlegały ZASKARŻENIU w drodze ZAŻALENIA, a
   MIAŁY WPŁYW na rozstrzygnięcie sprawy (⭐ mechanizm "wciągnięcia" do
   kontroli apelacyjnej postanowień WPADKOWYCH, np. dowodowych, które
@@ -172,8 +173,8 @@ tę lukę dla dwóch najpilniejszych tematów.
     SN: WYJŚCIE przez sąd II instancji, W TOKU formułowania sentencji
     na podstawie art. 386 §4, POZA granice apelacji I granice
     zaskarżenia (np. uchylenie CAŁOŚCI wyroku, gdy zaskarżono TYLKO
-    część) — STANOWI NARUSZENIE zasad z art. 378 (przykład z praktyki
-    orzeczniczej SN, III PZ 2/18)
+    część) — STANOWI NARUSZENIE art. 378 § 1 (post. SN z 22.08.2018,
+    III PZ 2/18; [VER] SN (repozytorium2.sn.pl) 2026-12-23)
 
 ⚠️ ART. 387 (Uzasadnienie) — poza zakresem tej naprawy, punkt startowy.
 ```
@@ -224,7 +225,7 @@ tę lukę dla dwóch najpilniejszych tematów.
 |---|---|---|---|---|
 | wyrok sądu I instancji (cywilny) | apelacja | sąd II instancji, wnoszona do sądu, który wydał wyrok | 2 tygodnie od doręczenia wyroku z uzasadnieniem; 3 tygodnie przy przedłużonym terminie uzasadnienia | KPC art. 367 § 1–2, art. 369 § 1–1¹; art. 369 § 3 — termin zachowany także przy wniesieniu wprost do sądu II instancji |
 | postanowienie kończące postępowanie i katalog art. 394 § 1 | zażalenie (pionowe) | sąd II instancji | tydzień od doręczenia postanowienia z uzasadnieniem | KPC art. 394 § 1–3 |
-| postanowienia z katalogu art. 394¹a § 1 (m.in. koszty, zwolnienie od kosztów, grzywna, wyłączenie sędziego, rygor natychmiastowej wykonalności) | zażalenie poziome | inny skład sądu I instancji (3 sędziów) | jak art. 394 § 2 (odesłanie w art. 394¹a § 2) | KPC art. 394¹a § 1, § 1², § 2, § 3 |
+| postanowienia z katalogu art. 394¹a § 1 (m.in.: zwolnienie od kosztów, koszty pomocy prawnej z urzędu, wynagrodzenie biegłego, grzywna, wyłączenie sędziego, rygor natychmiastowej wykonalności; koszty procesu między stronami — zażalenie pionowe, art. 394 § 1 pkt 6) | zażalenie poziome | inny skład sądu I instancji (3 sędziów) | jak art. 394 § 2 (odesłanie w art. 394¹a § 2) | KPC art. 394¹a § 1, § 1², § 2, § 3 |
 | przepis szczególny daje zażalenie, nie wskazując sądu | zażalenie | sąd II instancji | art. 394 § 2 | KPC art. 394 § 4 |
 
 ### SO-1 — Apelacja cywilna
@@ -251,7 +252,7 @@ tę lukę dla dwóch najpilniejszych tematów.
 4. **Rozdziel błąd subsumcji od błędu ustaleń.** Przed zarzutem prawa materialnego sprawdź, czy sąd nie zastosował prawa poprawnie do błędnie ustalonych faktów — wtedy właściwy jest zarzut ustaleń (art. 368 § 1¹), a zarzut materialny jest wtórny (P1, P3).
 5. **Zarzut prawa materialnego wskazuje skutek dla rozstrzygnięcia** (jaki wynik przy prawidłowej wykładni/zastosowaniu) (P1).
 6. **Typowe błędy (P1):** nieważność bez podstaw (np. powaga rzeczy osądzonej bez wskazania sprawy i sygnatury); zarzut pominięcia dowodu bez wykazania jego istotności; błędne przypisanie przyznania faktu (art. 229); błędne przytoczenie treści zeznań lub dokumentu; zarzut wobec opinii biegłego bez wskazania wewnętrznej sprzeczności i bez wniosku o opinię uzupełniającą.
-7. **Nowe dowody w apelacji (P2):** apelacja nie służy powtórzeniu postępowania; dopuszczenie nowego dowodu zależy od uznania sądu `[ORZ-DO-WERYFIKACJI: SN I PKN 28/00, 12.09.2000]`; brak adwokata w I instancji nie jest samodzielną podstawą powołania nowych faktów `[ORZ-DO-WERYFIKACJI: SN V CKN 1269/00, 16.05.2002]`. Uprawdopodobnienie z art. 368 § 1² w samej apelacji, z dowodem na brak winy.
+7. **Nowe dowody w apelacji (P2):** apelacja nie służy powtórzeniu postępowania; art. 381 KPC „nie wyklucza uwzględnienia przez sąd drugiej instancji nowych faktów, choćby strona mogła je powołać” wcześniej (wyrok SN z 12.09.2000, I PKN 28/00; [VER] SAOS 79910, 2026-12-23); brak adwokata w I instancji nie jest samodzielną podstawą powołania nowych faktów `[ORZ-DO-WERYFIKACJI: SN V CKN 1269/00, 16.05.2002]`. Uprawdopodobnienie z art. 368 § 1² w samej apelacji, z dowodem na brak winy.
 8. **Postanowienia niezaskarżalne:** gdy wpływały na wynik (np. oddalenie wniosku dowodowego), wniosek z art. 380 w apelacji; bez niego sąd ich nie bada.
 
 ### SO-2 — Zażalenie cywilne (pionowe i poziome)
@@ -262,7 +263,7 @@ tę lukę dla dwóch najpilniejszych tematów.
 - **Skład i odrzucenie:** zażalenie poziome — 3 sędziów (art. 394¹a § 1²); odrzucenie spóźnionego/niedopuszczalnego — 1 sędzia sądu, który wydał postanowienie (§ 1¹). Wątpliwości składu przy rozstrzygnięciach niemerytorycznych mogą prowadzić do nieważności (P6) — w zażaleniu na odrzucenie sprawdź skład.
 - **Autokontrola:** zarzut nieważności albo oczywista zasadność — sąd, który wydał postanowienie, może sam je uchylić (art. 395 § 2); formułuj taki zarzut wprost na początku.
 - **Treść (art. 394 § 3):** wskazanie postanowienia, wniosek o zmianę albo uchylenie, zwięzłe uzasadnienie, w miarę potrzeby nowe fakty i dowody. Do postępowania zażaleniowego odpowiednio przepisy o apelacji (art. 397 § 3).
-- **Odpowiedź na zażalenie:** tydzień od doręczenia (art. 395 § 1¹).
+- **Odpowiedź na zażalenie:** tydzień od doręczenia zażalenia, a gdy postanowienie doręcza się tylko jednej stronie oraz przy art. 394¹a § 1 pkt 6 — od wniesienia zażalenia (art. 395 § 1¹).
 
 #### Źródła praktyki (odczyt 2026-11-19)
 

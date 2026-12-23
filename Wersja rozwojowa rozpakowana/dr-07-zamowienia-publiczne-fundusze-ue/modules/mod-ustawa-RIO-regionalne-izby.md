@@ -30,9 +30,10 @@ Funkcje:
 
 ## Zasady absolutne
 ```
-Budżet JST:    Uchwała budżetowa na rok następny — do 31.01 jeśli nie uchwalono
-               RIO może ustalić budżet zastępczy
-Deficyt:       Uchwała z przekroczeniem limitu zadłużenia → nieważność (art. 90 u.s.g.)
+Budżet JST:    Brak uchwały budżetowej do 31 stycznia → RIO ustala budżet do końca lutego
+               (art. 11 ust. 2 u.r.i.o.)
+Zadłużenie:    Naruszenie art. 242–244 u.f.p. → RIO także ustala budżet (art. 11 ust. 2a)
+Nieistotne naruszenie prawa: bez stwierdzenia nieważności, tylko wskazanie (art. 11 ust. 3)
 Dyscyplina fin. publicznych: Odpowiedzialność członków zarządu JST (ustawa o DFP)
 Opinia RIO:    Obowiązkowa przy emisji obligacji komunalnych i pożyczkach z BP
 ```

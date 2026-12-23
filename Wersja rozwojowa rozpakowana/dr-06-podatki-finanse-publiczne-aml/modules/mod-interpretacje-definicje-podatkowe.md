@@ -23,13 +23,13 @@ ulgi innowacyjne, estoński CIT — definicje precyzowane przez KIS/MF/NSA.
 |---|---|---|
 | Ordynacja podatkowa (Op) | Dz.U. 2026 poz. 622 t.j. ze zm. | art. 14a–14p (interpretacje), art. 86a–86o (MDR) |
 | KPA | Dz.U. 2025 poz. 1691 t.j. | tryb posiłkowy w interpretacjach (ograniczony) |
-| Baza EUREKA | podatki.gov.pl/eureka | wyszukiwarka interpretacji od 04.10.2021 |
+| Baza EUREKA | eureka.mf.gov.pl | wyszukiwarka interpretacji od 04.10.2021 |
 | Baza interpretacji MF | interpretacje.podatki.gov.pl | dodatkowe szukanie |
 
 ```
 ⛔ HARD GATE: Sygnatury interpretacji KIS (0111-xxx, 0112-xxx, 0113-xxx, 0114-xxx, 0115-xxx)
   ZAKAZ cytowania z pamięci — każda sygnatura wymaga weryfikacji w:
-  → podatki.gov.pl/eureka → wyszukaj sygn. lub tematykę
+  → eureka.mf.gov.pl → wyszukaj sygn. lub tematykę
   → web_search: "[sygn.] interpretacja KIS"
   → interpretacje.podatki.gov.pl
 ```
@@ -41,8 +41,8 @@ ulgi innowacyjne, estoński CIT — definicje precyzowane przez KIS/MF/NSA.
 ```
 INTERPRETACJA INDYWIDUALNA (art. 14b–14p Op):
   Organ: Dyrektor Krajowej Informacji Skarbowej (Dyrektor KIS)
-  Wniosek: przez ePUAP lub podatki.gov.pl
-  Opłata: 40 zł za każdy stan faktyczny / zdarzenie przyszłe
+  Wniosek: ORD-IN — papierowo lub elektronicznie (kanały sprawdź na stronie KIS)
+  Opłata: 40 zł za każdy stan faktyczny / zdarzenie przyszłe, w 7 dni od złożenia (art. 14f)
   Termin na wydanie: 3 miesiące od złożenia (art. 14d Op)
     → Milczenie organu w terminie = interpretacja zgodna z wnioskiem podatnika
     → Uwaga: organ może żądać uzupełnienia — termin biegnie od uzupełnienia
@@ -54,9 +54,10 @@ INTERPRETACJA INDYWIDUALNA (art. 14b–14p Op):
     ⛔ KOREKTA: poprzednio „14 dni (nie 30!) — art. 53 § 3 PPSA" — błędne (§ 3 dotyczy
     prokuratora, RPO i RPD — 6 miesięcy)
   Zmiana / wygaśnięcie:
-    → Organ zmienia z urzędu lub na wniosek (art. 14e Op)
-    → Wygasa gdy zmieniona / uchylona przez WSA/NSA
-    → NIE wygasa gdy zmiana przepisów (chroni do wejścia w życie zmian)
+    → Z URZĘDU: Szef KAS zmienia lub uchyla (art. 14e § 1), Dyrektor KIS w wypadkach z § 1a
+      (m.in. autokontrola po skardze, wygaśnięcie przy sprzeczności z interpretacją ogólną)
+    → Uchylenie przez WSA/NSA eliminuje interpretację z obrotu
+    → Zmiana przepisów będących przedmiotem interpretacji: ochrona tylko dla stanu sprzed zmiany
 
 INTERPRETACJA OGÓLNA (art. 14a Op):
   Organ: Minister Finansów / Szef KAS
@@ -74,8 +75,8 @@ OBJAŚNIENIA PODATKOWE (art. 14la Op — od 2019):
 OPINIA ZABEZPIECZAJĄCA (art. 119w Op):
   Organ: Szef KAS
   Cel: ochrona przed zastosowaniem GAAR do opisanej transakcji
-  Termin: 6 miesięcy od złożenia wniosku
-  Opłata: 25 000 zł (i więcej dla złożonych transakcji — weryfikuj)
+  Termin: 6 miesięcy od otrzymania wniosku (art. 119zb § 1)
+  Opłata: 20 000 zł, w 7 dni; przy wspólnym wniosku +5000 zł od piątego zainteresowanego (art. 119zc § 1)
   Warunek: czynność jeszcze nie dokonana LUB w toku
   Odmowa opinii: gdy GAAR zastosuje się (ryzyko podatkowe)
 
@@ -84,7 +85,8 @@ WIĄŻĄCA INFORMACJA STAWKOWA (WIS) — VAT:
   Przedmiot: klasyfikacja towaru/usługi na potrzeby VAT + stawka
   Termin: 3 miesiące
   Skutek: wiąże organy podatkowe i celno-skarbowe
-  Ważność: bezterminowa (aż do zmiany przepisów lub wycofania)
+  Ważność: 5 LAT (art. 42ha ust. 1 ustawy o VAT); wygasa wcześniej przy zmianie przepisów —
+    szczegóły: mod-VAT-WIS-tryb-i-ochrona
   Zmiana PKWiU: WIS wydane pod PKWiU 2015 zachowują ważność do 31.12.2027
     (VAT: PKWiU 2015 stosowane do końca 2027 r.) — weryfikuj
 
@@ -171,15 +173,15 @@ WARUNKI (linia interpretacyjna KIS 2024–2026):
     → Odrębna od PKPiR ewidencja per kwalifikowane IP
     → Wyodrębnienie przychodów, kosztów, dochodu per kwalifikowane IP
     → Śledzenie kosztów (wskaźnik Nexus)
-  □ Wskaźnik Nexus (art. 30ca ust. 4 PIT) = a/(a+b+c+d) gdzie:
-    a = koszty własnej działalności B+R
-    b = koszty B+R nabyte od powiązanych
-    c = koszty nabycia wyników B+R od podmiotów niepowiązanych
-    d = koszty nabycia kwalifikowanego IP
+  □ Wskaźnik Nexus (art. 30ca ust. 4 PIT) = (a + b) × 1,3 / (a + b + c + d), najwyżej 1 (ust. 6):
+      a = własna działalność B+R
+      b = wyniki B+R nabyte od podmiotów NIEPOWIĄZANYCH
+      c = wyniki B+R nabyte od podmiotów POWIĄZANYCH
+      d = nabycie kwalifikowanego IP
 
 LINIA KIS 2024–2026 — KLUCZOWE USTALENIA:
   → Brak wyodrębnionego wynagrodzenia za prawa autorskie na fakturze NIE dyskwalifikuje
-    IP Box, jeśli umowa stanowi o przeniesieniu praw (KIS sygn. 0115-KDWT.4011.252.2025)
+    IP Box, jeśli umowa stanowi o przeniesieniu praw (KIS sygn. 0115-KDWT.4011.252.2025.2.AK — tezę odczytaj w EUREKA)
   → Kluczowe: charakter twórczy i systematyczny pracy, NIE forma kontraktu
   → Działalność B+R programisty B2B: TAK, gdy innowacja w skali przedsiębiorcy
   → Podwykonawstwo dla zagranicznego klienta: TAK, gdy własna twórczość
@@ -208,8 +210,8 @@ KOSZTY KWALIFIKOWANE (art. 26e ust. 2 PIT — weryfikuj aktualne brzmienie):
   → Koszty uzyskania patentów, praw ochronnych
 
 ODLICZENIE:
-  → Zasada: do 200% kosztów kwalifikowanych (w 2025/2026 — weryfikuj!)
-  → Małe/średnie: do 150% (weryfikuj)
+  → Każdy podatnik: 200% kosztów pracowniczych (art. 26e ust. 2 pkt 1 i 1a), 100% pozostałych (ust. 7 pkt 3)
+  → Status CBR (ust. 3a): mikro/mały/średni 200% całości; pozostali 200%, a koszty z ust. 2 pkt 5 — 100%
   → INTERPRETACJA OGÓLNA MF dot. ulgi B+R:
     → web_search: "interpretacja ogólna MF ulga B+R objaśnienia 2024 2025 sygn"
     → Wynagrodzenia: KIS potwierdziło przychody pracownika B+R (KIS 2025)
@@ -231,7 +233,7 @@ INTERPRETACJA OGÓLNA MF DD8.8203.1.2023 z 25.01.2024:
         traci podstawę; wybory sprzed 2027-01-01 — art. 5 noweli (SF do 2027-01-31).
   Weryfikuj: mf.gov.pl → Interpretacje ogólne lub web_search "DD8.8203.1.2023 MF"
 
-INTERPRETACJA KIS 0111-KDIB2-1.4010.342.2021 z 09.06.2025:
+INTERPRETACJA KIS 0111-KDIB2-1.4010.342.2021.2.MK z 18.11.2021:
   Przedmiot: zysk zgromadzony na kapitale zapasowym a rezygnacja z estońskiego CIT
   Teza: Rezygnacja z estońskiego CIT powoduje obowiązek zapłaty podatku CIT od dochodu
         z tytułu zysku netto, w tym zysku zgromadzonego na kapitale zapasowym
@@ -260,11 +262,12 @@ DEFINICJA SCHEMATU PODATKOWEGO (art. 86a §1 Op — weryfikuj):
   Uzgodnienie spełniające kryterium głównej korzyści LUB inny szczególny wyróżnik
   → Kryterium głównej korzyści: główna lub jedna z głównych korzyści = korzyść podatkowa
 
+ZAKRES OD 1.10.2026 (2026/846): WYŁĄCZNIE schematy TRANSGRANICZNE, bez VAT i akcyzy;
+  schematy krajowe — tylko gdy obowiązek powstał przed 1.10.2026. Szczegóły: mod-OP, sekcja 6a.
 KTO MA OBOWIĄZEK RAPORTOWANIA:
-  → Promotor (kancelaria, doradca, bank — organizuje schemat)
+  → Promotor (od 1.10.2026 obejmuje też dawną rolę wspomagającego)
   → Korzystający (podatnik stosujący schemat)
-  → Wspomagający (notariusz, biegły rewident wspierający schemat)
-  → Organ: Szef KAS (numer NSP po raportowaniu)
+→ Organ: Szef KAS (numer NSP po raportowaniu)
 
 INTERPRETACJA OGÓLNA MF DTS5.8092.2.2025 z 05.03.2025 — TAJEMNICA ZAWODOWA:
   Teza: Tajemnica zawodowa doradcy podatkowego ORAZ rzecznika patentowego = ochrona
@@ -283,10 +286,8 @@ INTERPRETACJA OGÓLNA MF DTS5.8092.4.2024 z 24.12.2024 — LEASING:
   Teza: Klasyczna umowa leasingu operacyjnego NIE jest schematem podatkowym.
   Weryfikuj: web_search "DTS5.8092.4.2024 leasing operacyjny schemat podatkowy"
 
-⚡ PLANOWANE ZMIANY MDR (od 01.07.2026 — weryfikuj!):
-  → Projekt ustawy z 28.03.2025 / 04.08.2025
-  → Zmiany w zakresie raportowania, rozszerzenie definicji
-  → web_search: "MDR zmiana przepisów 2026 projekt ustawy Ordynacja podatkowa"
+⚡ ZMIANY MDR — W MOCY OD 1.10.2026 (Dz.U. 2026 poz. 846): patrz zakres powyżej i mod-OP 6a;
+  interpretacje ogólne z 2024–2025 dotyczą stanu sprzed zmiany — sprawdź ich aktualność.
 ```
 
 ---
@@ -308,7 +309,7 @@ INTERPRETACJA OGÓLNA MF DTS5.8092.4.2024 z 24.12.2024 — LEASING:
 
 ```
 MAŁY PODATNIK CIT/PIT (weryfikuj aktualne progi — ZMIENIAJĄ SIĘ):
-  → Przychody za rok poprzedni ≤ 2 mln EUR (po kursie NBP z 01.10.)
+  → Przychody za rok poprzedni ≤ 2 mln EUR z VAT, średni kurs NBP z pierwszego dnia roboczego października roku poprzedniego
   → Skutki: niższe zaliczki kwartalne, możliwość kasy jednorazowej, niższe stawki
   → Stawka CIT: 9% (mały podatnik) vs 19% (standardowy) — weryfikuj art. 19 CIT
 
@@ -353,11 +354,11 @@ JAK WYSZUKIWAĆ:
   → Filtry: typ dokumentu (indywidualna / ogólna / WIS), data, organ
 
 SKRÓTY SYGNATUR KIS (format 0XXX-KDXX):
-  → 0111-KD... : Bydgoszcz
-  → 0112-KD... : Gdańsk (KDSL — Środkowy Lwów)
-  → 0113-KD... : Katowice
-  → 0114-KD... : Warszawa
-  → 0115-KD... : Wrocław
+  → 0111 : Bielsko-Biała
+  → 0112 : Leszno
+  → 0113 : Piotrków Trybunalski
+  → 0114 : Płock
+  → 0115 : Toruń  (delegatury KIS — zarządzenie MF z 13.03.2025, Dz.Urz. MF poz. 19)
   Nota: sygnatura zaczyna się od numeru urzędu i zawiera typ podatku
 
 INTERPRETACJE OGÓLNE MF:
@@ -412,7 +413,7 @@ AKTUALNE SZUKANIA (generuj web_search gdy sprawdzasz konkretny temat):
 ## ŹRÓDŁA ONLINE
 
 ```
-podatki.gov.pl/eureka          → Baza EUREKA (interpretacje od 10.2021)
+eureka.mf.gov.pl               → Baza EUREKA (interpretacje od 10.2021)
 interpretacje.podatki.gov.pl   → alternatywna wyszukiwarka
 mf.gov.pl → Interpretacje ogólne
 mf.gov.pl → Objaśnienia podatkowe
@@ -440,4 +441,4 @@ PKWiU:
 ---
 *mod-interpretacje-definicje-podatkowe.md · DR-06 · 2026-06-09*
 *Podstawa: Op (Dz.U. 2026 poz. 622 t.j.) + EUREKA (podatki.gov.pl) + Uchwały NSA + Interpretacje ogólne MF*
-*Weryfikuj sygnatury ZAWSZE przed powołaniem: podatki.gov.pl/eureka lub web_search*
+*Weryfikuj sygnatury ZAWSZE przed powołaniem: eureka.mf.gov.pl lub web_search*

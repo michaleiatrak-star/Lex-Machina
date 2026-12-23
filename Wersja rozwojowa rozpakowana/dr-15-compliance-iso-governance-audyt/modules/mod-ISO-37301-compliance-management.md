@@ -22,7 +22,7 @@ na iso.org lub PKN (Polski Komitet Normalizacyjny). Powiązane akty prawne weryf
   [WYMAGA WERYFIKACJI RZĄD 1: ELI (RZĄD 1) — sprawdź aktualny tekst jednolity]
 - Kodeks karny art. 296 (niedopełnienie obowiązków) — Dz.U. 2026 poz. 1342 ze zm.
   [WYMAGA WERYFIKACJI RZĄD 1]
-- Ustawa AML — Dz.U. 2023 poz. 1124 ze zm.
+- Ustawa AML — t.j. Dz.U. 2025 poz. 644 ze zm.
   [WYMAGA WERYFIKACJI RZĄD 1]
 
 **Uwaga:** ISO 37301 zastąpiła ISO 19600 — nie powoływać się na ISO 19600 w nowych dokumentach.

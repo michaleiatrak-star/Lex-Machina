@@ -204,7 +204,7 @@ SKUTKI NIEDOCHOWANIA WYMOGÓW:
   → Wyrok SN z 11.09.2013 r., sygn. III CSK 5/13:
     Nieważność czynności prawnej objętej aktem notarialnym tylko gdy uchybienie
     powoduje wątpliwości co do prawdziwości zdarzeń lub zapewnienia zrozumiałości czynności
-  → Weryfikuj: sn.pl → III CSK 5/13 (przed powołaniem)
+  → zweryfikowano w pełnym tekście (API SN) 2026-12-23; sprawa osoby nieumiejącej pisać, nie niewidomej
 ```
 
 ---

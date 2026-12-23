@@ -20,10 +20,12 @@ medycyny laboratoryjnej. Zasady dzialania laboratoriow diagnostycznych.
 
 ## Diagnostyka laboratoryjna - kluczowe pojecia
 ```
-Diagnosta laboratoryjny:  Osoba z tytul magistra analityki medycznej/biologii
-Zaswiadczenie KDL:        Krajowa Izba Diagnostow Laboratoryjnych
-Laboratorium diagnostyczne: Musi spelniasrodkami standardy akredytacji
-                             (PCA lub ISO 15189)
+Uprawnieni do czynnosci:   Diagnosta laboratoryjny; takze technik analityki medycznej, licencjat
+                           analityki medycznej oraz magister biologii, mikrobiologii lub
+                           biotechnologii — w zakresie i pod nadzorem z art. 5
+Samorzad:                  Krajowa Izba Diagnostow Laboratoryjnych
+Laboratorium:              Wymagania i standardy jakosci odczytaj z ustawy i rozporzadzen; ISO 15189
+                           to norma dobrowolna, nie zakladaj obowiazku akredytacji
 Badania POCT:              Point of Care Testing - poza laboratoriami szpitalnymi
 ```
 

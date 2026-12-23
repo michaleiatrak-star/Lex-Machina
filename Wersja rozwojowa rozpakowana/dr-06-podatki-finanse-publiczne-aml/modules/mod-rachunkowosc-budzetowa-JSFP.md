@@ -195,12 +195,11 @@ PODPISYWANIE SPRAWOZDAŃ (§ 33) — RÓŻNI sygnatariusze W ZALEŻNOŚCI
     jednostki SPORZĄDZAJĄCEJ to sprawozdanie
 
 ⭐⭐ TERMINY PRZEKAZYWANIA SPRAWOZDAŃ (§ 34 i przepisy powiązane):
-  □ kierownicy JEDNOSTEK (W TYM jednostek obsługujących) PRZEKAZUJĄ
-    sprawozdania finansowe ODPOWIEDNIO jednostkom NADRZĘDNYM — do
-    15 KWIETNIA roku następnego
-  □ kierownicy jednostek NADRZĘDNYCH przekazują ŁĄCZNE sprawozdania
-    finansowe DO Ministerstwa Finansów — W terminie do 30 KWIETNIA
-    roku NASTĘPNEGO
+  □ kierownicy JEDNOSTEK → jednostce nadrzędnej, dysponentowi II stopnia albo zarządowi JST:
+    do **31 MARCA** roku następnego
+  □ dysponenci II stopnia (sprawozdania łączne): do **15 KWIETNIA**
+  □ ŁĄCZNE sprawozdania do Ministerstwa Finansów: do **30 KWIETNIA**
+    (§ 34 rozporządzenia, t.j. Dz.U. 2026 poz. 909)
   ⭐ TA dwuetapowa STRUKTURA (jednostka → jednostka NADRZĘDNA →
   Ministerstwo Finansów) ODZWIERCIEDLA hierarchiczną strukturę
   sektora finansów PUBLICZNYCH — RÓŻNI się OD prostego mechanizmu
@@ -223,16 +222,9 @@ PODPISYWANIE SPRAWOZDAŃ (§ 33) — RÓŻNI sygnatariusze W ZALEŻNOŚCI
 
 ```
 ⭐⭐ JEDNOSTKI SEKTORA FINANSÓW PUBLICZNYCH (JSFP, W rozumieniu art.
-  2 ust. 1 pkt 4 u.o.r.) NIE STOSUJĄ PRZEPISÓW ROZDZIAŁÓW 5, 6 [I,
-  wg jednego ze ŹRÓDEŁ, prawdopodobnie DALSZYCH] ustawy O
-  rachunkowości — ⚠️ [WYMAGA POTWIERDZENIA PRZY KONKRETNEJ SPRAWIE]
-  DOKŁADNY zakres tego WYŁĄCZENIA (KTÓRE dokładnie rozdziały, CZY
-  Rozdział 5 = struktura SPRAWOZDANIA finansowego wg mod-ustawa-
-  rachunkowosci.md sekcja 4a, CZY Rozdział 6 = KONSOLIDACJA wg
-  sekcji 5b TAMTEGO modułu) — ŹRÓDŁO wskazujące TĘ informację (gov.pl,
-  materiał "Polityka rachunkowości W JSFP") NIE zostało w tej SESJI
-  potwierdzone KRZYŻOWO drugim, NIEZALEŻNYM źródłem — TRAKTUJ jako
-  WSKAZÓWKĘ wymagającą dalszej WERYFIKACJI, nie jako PEWNIK
+  2 ust. 1 pkt 4 u.o.r.) NIE STOSUJĄ przepisów **ROZDZIAŁÓW 5, 6 i 7** ustawy o
+  rachunkowości (art. 80 ust. 1 u.o.r.), tj. o sprawozdaniach finansowych jednostki, o
+  konsolidacji oraz o badaniu i ogłaszaniu sprawozdań
 
 KSIĘGI RACHUNKOWE — SKŁADNIKI (art. 13 u.o.r., analogicznie DO
   sektora PRYWATNEGO): dziennik, KSIĘGA główna, KSIĘGI pomocnicze,
@@ -315,8 +307,7 @@ ZIDENTYFIKOWANE LUKI DO DALSZEGO POGŁĘBIENIA:
 □ Dokładna treść i przeznaczenie załączników nr 4, 8, 9, 10, 11, 12
   (poza już wymienionymi 1, 2, 3, 5, 6, 7) — pełna lista załączników
   nie była przedmiotem weryfikacji
-□ Dokładny zakres wyłączenia stosowania rozdziałów 5/6 u.o.r. dla
-  JSFP — wskazówka niepotwierdzona krzyżowo
+□ [zamknięte 2026-12-23] wyłączenie rozdziałów 5, 6 i 7 u.o.r. dla JSFP — art. 80 ust. 1 u.o.r.
 □ Pełny katalog "nadrzędnych zasad rachunkowości budżetowej"
 □ Wycena aktywów trwałych Skarbu Państwa/JST — szczegółowy mechanizm
   (sygnalizowany w art. 40 ust. 3 pkt 3-4 UFP, nieopracowany

@@ -12,14 +12,14 @@ source_policy: "RZĄD 1 only"
 **Moduł wskazuje przepis i jego funkcję, nie zastępuje brzmienia.** Tekst odczytany z ELI DU/1990/255 (HTML aktu pierwotnego); brzmienie po zmianach potwierdź w aktach zmieniających.
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
-**Uwaga:** **Termin z art. 2 upłynął:** żądania można było wnieść w ciągu roku od wejścia ustawy w życie (do 23.07.1991). Ustawa ma dziś znaczenie historyczne (ocena dawnych rozliczeń, ciąg prawny tytułów własności z okresu 1987–1990), nie jest podstawą nowego powództwa.
+**Uwaga:** **Termin z art. 2 został zniesiony:** pierwotny roczny termin przedłużano do 31.12.1992 (1991/331) i 31.12.1993 (1993/67), a od 1.01.1994 r. ustawa nie określa terminu wystąpienia do sądu (1993/647). Ustawa obowiązuje i może być podstawą powództwa; art. 1 ust. 1 zgodny z art. 2 Konstytucji (TK P 36/07, Dz.U. 2008 poz. 804).
 
 ## Treść
 
 - Art. 1 ust. 1: czynność prawna albo decyzja przenosząca własność lub inne prawo majątkowe z majątku Skarbu Państwa lub państwowej osoby prawnej na podmiot niepaństwowy, z niesłuszną korzyścią — sąd mógł oznaczyć wyrównanie strat albo rozwiązać umowę.
 - Art. 1 ust. 2: obowiązek wydania przechodzi na osobę trzecią, której korzyść rozporządzono nieodpłatnie.
-- Art. 1 ust. 3: czynności między wejściem w życie ustawy z 23.10.1987 r. (Dz.U. Nr 33, poz. 181) a 23.07.1990 r.
-- Art. 2: legitymacja (pokrzywdzona osoba prawna, organ założycielski, rada pracownicza, organ samorządu) i roczny termin.
+- Art. 1 ust. 3: czynności i decyzje po wejściu w życie ustawy z 23.10.1987 r. (Dz.U. Nr 33, poz. 181), bez daty końcowej (granicę 23.07.1990 r. skreśliła 1991/331).
+- Art. 2 ust. 1: legitymacja — pokrzywdzona osoba prawna lub jej organ założycielski, rada pracownicza, związek zawodowy, organ samorządu terytorialnego, prokurator, Szef CBA (pkt 5a), a przy sprzedaży budynków i lokali mieszkalnych także najemca i reprezentująca go organizacja społeczna (pkt 6); bez terminu. Art. 2a: wniosek do prokuratora o wystąpienie z żądaniem.
 - Art. 3: właściwość sądu (w tekście pierwotnym: sąd wojewódzki).
 
 ## Powiązania

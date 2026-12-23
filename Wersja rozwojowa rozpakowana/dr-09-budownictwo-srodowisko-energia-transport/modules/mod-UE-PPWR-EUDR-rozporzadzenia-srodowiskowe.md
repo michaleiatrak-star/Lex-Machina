@@ -54,17 +54,19 @@ tego modułu (13.09.2026) jest to stan **od miesiąca aktualny**, nie
 perspektywa. Opracowania pisane przed sierpniem 2026 opisują go w czasie
 przyszłym; to nie znaczy, że są „prawie aktualne".
 
-### Uchylenie dyrektywy 94/62/WE — z trzema wyjątkami
+### Uchylenie dyrektywy 94/62/WE — z czterema wyjątkami
 
 > Dyrektywa 94/62/WE **traci moc ze skutkiem od dnia 12 sierpnia 2026 r.**,
 > z wyjątkiem:
 > a) **art. 8 ust. 2** — stosuje się nadal przez **30 miesięcy** od wejścia
 >    w życie aktu wykonawczego przyjętego na podstawie **art. 12 ust. 6** PPWR;
 > b) **art. 9 ust. 1 i 2** — stosuje się nadal w odniesieniu do wymogów
->    zasadniczych (zakres szczegółowy — odczytać przepis w całości).
+>    zasadniczych z pkt 1 tiret pierwsze załącznika II — do **31 grudnia 2029 r.**;
+> c) **art. 5 ust. 2 i 3, art. 6 ust. 1 lit. d i e, art. 6a** — do **31 grudnia 2028 r.**;
+> d) **art. 12 ust. 3a, 3b, 3c i 4** — do **31 grudnia 2028 r.** (przekazywanie danych Komisji — do 31 grudnia 2029 r.).
 
 ⛔ **Powołanie dyrektywy 94/62/WE jako podstawy po 12.08.2026 jest błędem**
-poza dwoma wyjątkami wyżej. ⚠️ Wyjątek z lit. a jest **ruchomy** — jego koniec zależy od daty aktu
+poza wyjątkami wyżej. ⚠️ Wyjątek z lit. a jest **ruchomy** — jego koniec zależy od daty aktu
 wykonawczego z art. 12 ust. 6.
 
 ⛔ **PRÓBA WERYFIKACJI 2026-09-13 — NIEROZSTRZYGNIĘTA.** Wyszukiwarka EUR-Lex
@@ -135,6 +137,10 @@ Odczyt art. 38 z **wersji skonsolidowanej na 26.12.2025**:
 ⛔ **Wyjątek dla małych podmiotów NIE obejmuje produktów objętych załącznikiem
 do rozporządzenia (UE) nr 995/2010** — dla nich obowiązuje data podstawowa.
 
+⚠️ Rozporządzenie 995/2010 traci moc 30.12.2026 r., ale do **31 grudnia 2029 r.** stosuje się
+do drewna i produktów z drewna wyprodukowanych przed 29.06.2023 r. i wprowadzonych do
+obrotu od 30.12.2026 r. (art. 37 ust. 2 EUDR).
+
 ⛔⛔ **Powszechnie powtarzane daty 30.12.2025 i 30.06.2026 są NIEAKTUALNE.**
 Pierwotny tekst przewidywał 30.12.2024, rozporządzenie zmieniające z 2024 r.
 przesunęło go o rok, a kolejna zmiana — widoczna w wersji skonsolidowanej
@@ -157,12 +163,15 @@ skonsolidowanych.
 
 Rozporządzenie obejmuje **odnośne towary i produkty** wymienione w **załączniku I**,
 sklasyfikowane wg Nomenklatury scalonej (rozporządzenie EWG nr 2658/87).
+Załącznik I zmieniony rozporządzeniem delegowanym (UE) 2026/2102 (konsolidacja 18.09.2026);
+część nowych pozycji stosuje się dopiero od 30.12.2027 r.
 ⛔ Kwalifikacja idzie po **kodzie CN**, nie po nazwie handlowej — przy sprawie
 ustalić kod, a nie opis produktu.
 
-⚠️ Wyłączenie z załącznika I: produkty uboczne procesu wytwarzania, w którym
-użyto materiału **niebędącego odpadem** w rozumieniu art. 3 pkt 1 dyrektywy
-2008/98/WE.
+⚠️ Wyłączenie z załącznika I: towary wyprodukowane **w całości** z materiału, który
+zakończył cykl życia i w innym przypadku zostałby odpadem w rozumieniu art. 3 pkt 1
+dyrektywy 2008/98/WE. Wyłączenie **nie obejmuje** produktów ubocznych procesu
+wytwarzania, w którym użyto materiału niebędącego odpadem — te podlegają EUDR.
 
 ### Styk z prawem polskim
 

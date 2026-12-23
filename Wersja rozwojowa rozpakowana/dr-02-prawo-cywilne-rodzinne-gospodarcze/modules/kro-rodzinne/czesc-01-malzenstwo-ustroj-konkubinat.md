@@ -150,11 +150,12 @@ USTROJE UMOWNE (art. 47-51¹ KRO) — wymagają UMOWY MAJĄTKOWEJ MAŁŻEŃSKIEJ
 
 PRZYMUSOWA ROZDZIELNOŚĆ MAJĄTKOWA (z mocy prawa LUB orzeczenia sądu,
   BEZ potrzeby umowy):
-  □ Z MOCY PRAWA — np. przy OGŁOSZENIU UPADŁOŚCI KONSUMENCKIEJ przez
-    jednego z małżonków (automatyczne powstanie rozdzielności)
-  □ Z ORZECZENIA SĄDU — na żądanie JEDNEGO z małżonków z WAŻNYCH powodów
-    (np. drugi małżonek trwoni majątek wspólny) — ⚠️ dokładne przesłanki
-    NIE zweryfikowane w pełni w tej sesji
+  □ Z MOCY PRAWA (art. 53 § 1 KRO) — UBEZWŁASNOWOLNIENIE lub OGŁOSZENIE UPADŁOŚCI jednego z
+    małżonków
+  □ Z ORZECZENIA SĄDU (art. 52 KRO) — z WAŻNYCH POWODÓW na żądanie małżonka albo na żądanie
+    WIERZYCIELA małżonka, który uprawdopodobni, że zaspokojenie wierzytelności z tytułu
+    wykonawczego wymaga podziału majątku wspólnego (§ 1a). Powstaje z dniem oznaczonym w
+    wyroku, WYJĄTKOWO wcześniejszym niż dzień pozwu, zwłaszcza przy rozłączeniu (§ 2)
 
 ROZWIĄZANIE/ZMIANA UMOWY MAJĄTKOWEJ: MOŻLIWA w każdym czasie (ta sama
   forma — akt notarialny) — w razie ROZWIĄZANIA W TRAKCIE małżeństwa,

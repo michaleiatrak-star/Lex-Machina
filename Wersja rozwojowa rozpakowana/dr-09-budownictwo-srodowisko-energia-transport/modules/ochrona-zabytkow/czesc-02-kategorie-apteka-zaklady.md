@@ -25,8 +25,8 @@
 
 STRUKTURA: **30 KATEGORII** (I-XXX), każda z przypisanym
   współczynnikiem k (kategorii) i w (wielkości) — używanych do
-  WYLICZENIA opłaty legalizacyjnej za samowolę budowlaną (wzór
-  W=50×n×k×u, patrz sekcja o samowoli w innym module tej dziedziny)
+  WYLICZENIA kar i opłat wg art. 59f PrBud (stawka × k × w). Opłata legalizacyjna (art. 49d):
+  stawka 500 zł podwyższona 50-KROTNIE × k × w; w wybranych przypadkach kwoty stałe 5000/2500 zł
 
 PRZYKŁADOWE KATEGORIE NAJBARDZIEJ ISTOTNE DLA TEGO TEMATU:
   □ Kategoria I — budynki mieszkalne jednorodzinne
@@ -46,17 +46,15 @@ PRZYKŁADOWE KATEGORIE NAJBARDZIEJ ISTOTNE DLA TEGO TEMATU:
     stacja radaru bywa kwalifikowana jako VIII "inne budowle", nie IX)
 
 ZNACZENIE PRAKTYCZNE kategorii — DWA kluczowe skutki:
-  1) OBOWIĄZEK POZWOLENIA NA UŻYTKOWANIE — dotyczy m.in. kategorii
-     XVII (Z WYJĄTKIEM: warsztatów rzemieślniczych, stacji obsługi
-     pojazdów, myjni, garaży do 5 stanowisk włącznie) oraz kategorii
-     XVIII (magazyny — Z WYJĄTKIEM budynków składowych, chłodni,
-     hangarów, wiat)
+  1) OBOWIĄZEK POZWOLENIA NA UŻYTKOWANIE (art. 55 ust. 1) — kategorie V, IX–XVI, XVII (Z WYJĄTKIEM
+     warsztatów rzemieślniczych, stacji obsługi pojazdów, myjni, garaży do 5 stanowisk), XVIII
+     (Z WYJĄTKIEM obiektów magazynowych: budynki składowe, chłodnie, hangary, wiaty), XX, XXII,
+     XXIV, XXVII–XXX
   2) WYSOKOŚĆ opłaty za samowolę budowlaną (przez współczynnik k)
 
-KARA za UŻYTKOWANIE bez wymaganego pozwolenia/zgłoszenia: **5 000 ZŁ**
-  (stawka bazowa, nakładana przez nadzór budowlany ODRĘBNIE za KAŻDĄ
-  stwierdzoną nieprawidłowość, kwoty SUMOWANE — nie jedna zbiorcza
-  kara)
+KARA za UŻYTKOWANIE bez pozwolenia/zgłoszenia (art. 59i): najpierw POUCZENIE, po 60 dniach
+  sprawdzenie, a przy dalszym użytkowaniu kara = 500 zł × 10 × k × w; ponowna kara po kolejnych
+  30 dniach (stawka × 5). Sumowanie kar za każdą nieprawidłowość dotyczy kontroli z art. 59a
 
 ⚠️ SPORY KWALIFIKACYJNE W PRAKTYCE (potwierdzone realnymi pytaniami z
   forów branżowych i opinii projektantów): granice między kategoriami
@@ -134,8 +132,8 @@ i api.sejm.gov.pl (Rząd 1, aktualny tekst jednolity z 2025 r.).
 produkcyjnego" jako takiego — wymogi SKUMULOWANE z KILKU niezależnych
 reżimów, każdy z WŁASNĄ bazą/rejestrem:
 
-□ KATEGORIA BUDOWLANA — zwykle XVII (produkcja lekka/rzemieślnicza)
-  LUB kategorie przemysłowe wyższe — patrz sekcja 3 wyżej (Załącznik
+□ KATEGORIA BUDOWLANA — zakłady produkcyjne to kategoria XVIII (obiekty przemysłowe i
+  magazynowe); XVII tylko dla warsztatów rzemieślniczych — patrz sekcja 3 wyżej (Załącznik
   do PrBud)
 □ OCHRONA PRZECIWPOŻAROWA — ekspertyza/uzgodnienie z rzeczoznawcą ds.
   zabezpieczeń przeciwpożarowych (obowiązkowe dla większych zakładów)

@@ -66,11 +66,11 @@ CAŁKOWITE (art. 124¹-125¹ KRO) — NAJDALEJ IDĄCA forma:
 
 ```
 □ RÓŻNICA WIEKU między przysposabiającym a przysposobionym — musi być
-  ODPOWIEDNIA (art. 114¹ §2 KRO, ⚠️ dokładna minimalna różnica NIE
-  zweryfikowana precyzyjnie w tej sesji — bogate orzecznictwo SN
-  potwierdza, że to zagadnienie SPORNE, oceniane KAZUISTYCZNIE)
-□ KWALIFIKACJE OSOBISTE przysposabiającego (art. 114¹ §1 KRO) —
-  ocena indywidualna, bogate orzecznictwo
+  ODPOWIEDNIA (art. 114¹ § 2 KRO) — ustawa NIE określa minimalnej liczby
+  lat; ocena kazuistyczna
+□ KWALIFIKACJE OSOBISTE (art. 114¹ § 1 KRO), pełna zdolność do czynności prawnych oraz OPINIA
+  KWALIFIKACYJNA i ŚWIADECTWO UKOŃCZENIA SZKOLENIA ośrodka adopcyjnego (chyba że obowiązek nie
+  dotyczy tej osoby)
 □ PRZYSPOSOBIENIE WSPÓLNE — WYŁĄCZNIE przez MAŁŻONKÓW (art. 115 KRO)
   — ⭐ POTWIERDZONE WPROST W ŹRÓDŁACH: prawo polskie NIE ZEZWALA na
   wspólne przysposobienie przez ZWIĄZKI OSÓB TEJ SAMEJ PŁCI (spójne z
@@ -84,20 +84,18 @@ CAŁKOWITE (art. 124¹-125¹ KRO) — NAJDALEJ IDĄCA forma:
   praktyce przypadek: małżonek przysposabia dziecko SWOJEGO małżonka —
   odrębne zasady co do zakresu skutków wobec zmarłego/żyjącego drugiego
   rodzica biologicznego
-□ ZGODA SAMEGO DZIECKA — wymagana, gdy dziecko ukończyło OKREŚLONY WIEK
-  (⚠️ w Polsce zwykle wskazuje się 13 LAT jako próg — zweryfikuj dokładne
-  brzmienie na ISAP)
-□ ZGODA RODZICÓW BIOLOGICZNYCH — CO DO ZASADY wymagana (chyba że są
-  pozbawieni władzy rodzicielskiej lub nieznani/nieosiągalni z przyczyn
-  określonych w ustawie)
+□ ZGODA DZIECKA, które ukończyło 13 LAT (art. 118 § 1); młodsze sąd wysłuchuje, jeżeli może pojąć
+  znaczenie przysposobienia (§ 2)
+□ ZGODA RODZICÓW — wymagana, chyba że są pozbawieni władzy rodzicielskiej, nieznani albo
+  porozumienie z nimi napotyka trudne do przezwyciężenia przeszkody (art. 119 § 1); NIE
+  WCZEŚNIEJ niż po 6 TYGODNIACH od urodzenia dziecka (art. 119²)
 ```
 
 ### 4. Skutki prawne (art. 121-123 KRO)
 
 ```
-□ NAZWISKO — przysposobiony PRZYJMUJE nazwisko przysposabiającego
-  (z możliwością zachowania dotychczasowego jako drugiego członu —
-  ⚠️ dokładne zasady niepotwierdzone w pełni w tej sesji)
+□ NAZWISKO (art. 122) — przysposobiony OTRZYMUJE nazwisko przysposabiającego; na żądanie
+  przysposabianego i za zgodą przysposabiającego — nazwisko złożone z obu
 □ WŁADZA RODZICIELSKA przechodzi na przysposabiającego
 □ USTANIE praw i obowiązków wynikających z POKREWIEŃSTWA z rodziną
   biologiczną (przy przysposobieniu PEŁNYM/CAŁKOWITYM — przy NIEPEŁNYM
@@ -116,8 +114,8 @@ CAŁKOWITE (art. 124¹-125¹ KRO) — NAJDALEJ IDĄCA forma:
 □ ORZECZENIE o przysposobieniu ma charakter KONSTYTUTYWNY — stosunek
   przysposobienia powstaje DOPIERO z chwilą UPRAWOMOCNIENIA orzeczenia,
   skuteczny ERGA OMNES (wobec wszystkich)
-□ WNIOSEK o przysposobienie — WOLNY OD OPŁATY SĄDOWEJ (art. 111 ust. 1
-  pkt 6 ustawy o kosztach sądowych w sprawach cywilnych)
+□ WNIOSEK o przysposobienie dziecka — opłaty SIĘ NIE POBIERA (art. 95 ust. 1 pkt 2 ustawy o
+  kosztach sądowych w sprawach cywilnych)
 □ ROZWIĄZANIE przysposobienia (art. 125-126 KRO, dotyczy PEŁNEGO/
   NIEPEŁNEGO, NIE całkowitego — patrz sekcja 2): z WAŻNYCH POWODÓW,
   na żądanie PRZYSPOSABIAJĄCEGO LUB przysposobionego — NIEDOPUSZCZALNE,
@@ -165,6 +163,8 @@ art. 21 lit. b Konwencji o prawach dziecka ONZ) — INNYMI SŁOWY:
   □ NAJPIERW poszukuje się rodziny ZASTĘPCZEJ/adopcyjnej W KRAJU
   □ DOPIERO gdy nie uda się znaleźć takiej rodziny W POLSCE — dziecko
     KWALIFIKUJE SIĘ do przysposobienia międzynarodowego
+□ WYJĄTEK (art. 114² § 2): zasada nie dotyczy przysposabiającego spokrewnionego lub
+  spowinowaconego z dzieckiem ani tego, kto już przysposobił jego brata lub siostrę
 □ CEL tej zasady: zapobieżenie NIELEGALNEMU TRANSFEROWI dzieci i ich
   "SPRZEDAŻY" za granicę — Konwencja haska ma temu PRZECIWDZIAŁAĆ jako
   jeden z głównych celów

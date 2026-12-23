@@ -30,7 +30,7 @@ PODSTAWA (weryfikuj ISAP przed cytowaniem):
   art. 445² KPC    — zakres przedmiotowy: potrzeby rodziny, alimenty,
                      władza rodzicielska, kontakty, kwestie majątkowe
                      podlegające rozstrzygnięciu w wyroku rozwodowym.
-  art. 1833–1834 KPC — bezstronność mediatora + NIEJAWNOŚĆ (poufność)
+  art. 183³–183⁴ KPC — bezstronność mediatora + NIEJAWNOŚĆ (poufność)
                      postępowania mediacyjnego.
   art. 183⁸ § 2 KPC — mediacji się nie prowadzi, jeżeli strona SPRZECIWI SIĘ
                      jej w terminie TYGODNIA od ogłoszenia lub doręczenia postanowienia,
@@ -40,8 +40,8 @@ PODSTAWA (weryfikuj ISAP przed cytowaniem):
                      nie wyrazi na to zgody
 
 PRZEBIEG:
-  □ Skierowanie: na każdym etapie — z urzędu lub na wniosek — do zamknięcia
-    1. posiedzenia na rozprawę; za zgodnym wnioskiem stron także później.
+  □ Skierowanie: na KAŻDYM etapie postępowania, bez cezury 1. posiedzenia
+    (art. 183⁸ § 1 KPC).
   □ Czas trwania: do 3 miesięcy (art. 183¹⁰ § 1 KPC; przedłużenie — na zgodny wniosek lub z innych ważnych powodów); NIE wlicza się
     do czasu trwania postępowania sądowego.
   □ Protokół + ewentualna ugoda → sąd zatwierdza, chyba że sprzeczna z prawem/
@@ -116,8 +116,8 @@ S3 — ART. 233 KK (FAŁSZYWE ZEZNANIA) — GRANICE ODPOWIEDZIALNOŚCI:
   i prawidłowego pouczenia (art. 233 §1 KK w zw. z art. 266 §1 KPC — weryfikuj
   ISAP). Świadek mylący się w dobrej wierze NIE popełnia przestępstwa.
   "Nie pamiętam" jest dopuszczalne, jeśli prawdziwe. Bezpodstawna ODMOWA
-  zeznań ≠ "zatajenie prawdy" w rozumieniu art. 233 §1 KK (uchwała SN
-  z 22.01.2003 r., I KZP 39/02 — weryfikuj sn.pl).
+  zeznań ≠ "zatajenie prawdy" w rozumieniu art. 233 §1 KK (uchwała
+  7 sędziów SN z 22.01.2003 r., I KZP 39/02).
   ⚠️ WSKAZÓWKA STRATEGICZNA: zawiadomienie o podejrzeniu popełnienia
   przestępstwa z art. 233 KK bywa procesowo SŁABSZE niż metodyczne
   podważenie wiarygodności zeznania w toku samej sprawy rozwodowej
@@ -142,7 +142,9 @@ S4 — INTEGRACJA Z FAZĄ 0 (SW-DETECT) shared/MOD-ATAK-NA-SWIADKA.md:
 ```
 Pozew o rozwód: 600 zł
   → Zwrot 300 zł przy orzeczeniu bez orzekania o winie (na zgodny wniosek)
-  → Zwrot 600 zł przy cofnięciu pozwu przed doręczeniem odpisu pozwanemu
+  → Cofnięcie pozwu przed WYSŁANIEM odpisu pozwanemu: zwrot opłaty
+    pomniejszonej o opłatę minimalną 30 zł (art. 79 ust. 1 pkt 1 i ust. 3 KSCU);
+    cofnięcie wskutek POJEDNANIA w I instancji: zwrot CAŁEJ opłaty (ust. 2)
 
 Podział majątku:
   Sporny: 1 000 zł
@@ -190,7 +192,7 @@ pliku part-07, więc lokalizacja pliku była zawsze poprawna]) — dotyczy
 zmiany z INNYCH powodów, w KAŻDYM
 życia.
 
-ORGAN: kierownik USC właściwy dla miejsca zamieszkania — DECYZJA
+ORGAN: dowolnie WYBRANY kierownik USC (art. 10 ust. 1) — DECYZJA
 administracyjna.
 
 WAŻNE POWODY (katalog przykładowy): imię/nazwisko śmieszne/nielicujące
@@ -209,11 +211,11 @@ w 5+ zgodnych źródłach (portale gov.pl gmin/BIP, adwokatpazdan.pl,
 fundacja.togatus.pl), Rząd 1/2B — akt: Dz.U. 2008 nr 220 poz. 1414,
 t.j. Dz.U. 2021 poz. 1988 ze zm.:
 
-⭐⭐ ORGAN WŁAŚCIWY: kierownik URZĘDU STANU CYWILNEGO właściwy dla
-  miejsca ZAMIESZKANIA (pobytu stałego) wnioskodawcy — osoby za granicą
+⭐⭐ ORGAN WŁAŚCIWY: dowolnie WYBRANY przez wnioskodawcę kierownik
+  URZĘDU STANU CYWILNEGO (art. 10 ust. 1) — osoby za granicą
   mogą złożyć wniosek za pośrednictwem KONSULA, wskazując właściwy USC
 
-⭐⭐ PRZESŁANKI (katalog ZAMKNIĘTY "ważnych powodów", przykładowo):
+⭐⭐ PRZESŁANKI ("ważne powody", katalog OTWARTY — art. 4 ust. 1), przykładowo:
   imię/nazwisko OŚMIESZAJĄCE lub nielicujące z GODNOŚCIĄ człowieka,
   posługiwanie się od DAWNA innym imieniem/nazwiskiem niż w akcie stanu
   cywilnego, powrót do nazwiska UŻYWANEGO przed błędną czynnością stanu
@@ -223,7 +225,7 @@ t.j. Dz.U. 2021 poz. 1988 ze zm.:
 ⭐⭐ OPŁATA: opłata SKARBOWA za wydanie decyzji — **37 zł** (załącznik do
   ustawy o opłacie skarbowej, cz. I pkt 7 — ✅ RZĄD 1 2026-09-17n, t.j. Dz.U. 2026 poz. 1395 (od 23.10.2026; poprzednio 2025 poz. 1154);
   nie podlega opłacie m.in. sprawa o zmianę imienia lub nazwiska BEZPRAWNIE zmienionego
-  (wyłączenie z art. 2 ust. 1 u.o.s. — dokładny punkt: odczyt przy sprawie))
+  (wyłączenie z art. 2 ust. 1 pkt 6 u.o.s.))
 
 ⭐⭐ TERMIN wydania decyzji: ustawa (t.j. Dz.U. 2021 poz. 1988) nie przewiduje
   terminu szczególnego — stosuje się art. 35 § 3 KPA: MIESIĄC, sprawa szczególnie

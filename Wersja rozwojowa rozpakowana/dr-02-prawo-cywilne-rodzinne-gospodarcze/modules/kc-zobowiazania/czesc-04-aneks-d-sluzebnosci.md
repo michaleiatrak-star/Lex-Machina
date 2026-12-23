@@ -42,8 +42,8 @@ SZCZEGÓLNY PRZYPADEK: jeśli potrzeba drogi wynika ZE SPRZEDAŻY
       NIE JEST konieczna
       ⚠️ PUŁAPKA PRAKTYCZNA: jeśli służebność jest WPISANA do
       księgi wieczystej — SAMO wygaśnięcie NIE WYSTARCZY —
-      KONIECZNE jest OSOBNE powództwo o USZCZEGÓŁOWIENIE (uzgodnienie
-      treści KW z rzeczywistym stanem prawnym) — inaczej NOWY
+      KONIECZNE jest OSOBNE powództwo o UZGODNIENIE treści KW z
+      rzeczywistym stanem prawnym (art. 10 ukwh) — inaczej NOWY
       nabywca nieruchomości władnącej MOŻE, dzięki rękojmi wiary
       publicznej ksiąg wieczystych, NABYĆ służebność mimo że
       faktycznie już wygasła
@@ -131,8 +131,8 @@ odesłanie bez treści art. 305²-3054):
     analogiczny mechanizm opisany wyżej dla służebności drogi koniecznej).
   □ ⚠️ **Termin przedawnienia roszczenia o wynagrodzenie za bezumowne
     korzystanie (art. 224-225 KC w zw. z art. 3054)** — ogólny termin z
-    art. 118 KC (**6 lat**, z końcem roku kalendarzowego dla roszczeń
-    okresowych/związanych z działalnością gospodarczą) — ⚠️ NIE
+    art. 118 KC: **6 lat**, a dla świadczeń okresowych i roszczeń związanych z
+    działalnością gospodarczą **3 lata** — koniec na ostatni dzień roku kalendarzowego — ⚠️ NIE
     zweryfikowane źródłowo w tej sesji, czy orzecznictwo SN kwalifikuje
     to roszczenie jako jednorazowe czy okresowe (różnica wpływa na
     sposób liczenia biegu terminu przy wieloletnim, ciągłym bezumownym
@@ -152,24 +152,18 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
      z wynagrodzeniem) — telekomunikacja formalnie MIEŚCI SIĘ w katalogu
      "urządzeń" z art. 49 §1 KC ("inne podobne urządzenia"), więc TA
      ścieżka jest dostępna.
-  2) **✅ ZWERYFIKOWANE — "MEGAUSTAWA":** ustawa z 7.05.2010 o
-     wspieraniu rozwoju usług i sieci telekomunikacyjnych — **art. 30**
-     ("umowa o dostęp telekomunikacyjny") oraz **art. 33** ("umowa o
-     korzystanie z nieruchomości") — dają przedsiębiorcy telekomunikacyjnemu
-     ALTERNATYWNY, ODRĘBNY tryb dostępu do nieruchomości, **BEZ
-     obowiązku płacenia za służebność przesyłu w ogóle**, gdy spełnione
-     są ustawowe przesłanki. **Art. 30 wprost: właściciel/użytkownik
-     wieczysty NIE MOŻE uzależniać dostępu od ustanowienia za
-     wynagrodzeniem służebności przesyłu**, jeżeli zachodzą przesłanki
-     zapewnienia dostępu telekomunikacyjnego. ⭐⭐ **To fundamentalnie
-     odwraca sytuację względem energetyki/gazu/wody:** tam wynagrodzenie
-     jest STANDARDEM (art. 305² KC), tu w wielu przypadkach właściciel
-     NIE MA prawa go żądać, jeśli operator działa w reżimie Megaustawy.
-  ⚠️ **Praktyczna pułapka opisana w źródłach:** zdarza się, że
-  zarządca/właściciel próbuje wymusić DODATKOWĄ umowę o służebność
-  przesyłu OBOK umowy dostępowej z Megaustawy, licząc na podwójne
-  wynagrodzenie — to nieuprawnione: jeśli operator korzysta z trybu
-  Megaustawy, druga, równoległa "opłata za służebność" nie ma podstawy.
+  2) **"MEGAUSTAWA"** — ustawa z 7.05.2010 o wspieraniu rozwoju usług i sieci
+     telekomunikacyjnych (t.j. Dz.U. 2026 poz. 562) — odrębny tryb dostępu, dwa reżimy:
+     - **art. 30** — obowiązek zapewnienia dostępu do nieruchomości, w tym budynku i punktu
+       styku, w celu doprowadzenia lub wykonania szybkiej sieci i zapewnienia telekomunikacji
+       w tym budynku; warunki, koszty i zakaz uzależniania dostępu — odczytaj ust. 3 i n.
+     - **art. 33** — pozostałe przypadki (umieszczenie elementów sieci na nieruchomości):
+       dostęp jest co do zasady **ODPŁATNY** (ust. 2), chyba że umowa stanowi inaczej (wyjątek
+       ustawowy: punkty dostępu bliskiego zasięgu na obszarze kolejowym). Termin zawarcia
+       umowy: 30 dni od wniosku operatora (ust. 3); umowa jest podstawą wpisu w KW (ust. 3a)
+  ⛔ Nie twierdź, że operator w trybie megaustawy nigdy nie płaci — brak odpłatności nie
+  wynika z art. 33. Najpierw ustal, czy chodzi o sieć w budynku (art. 30), czy o kabel lub
+  słup na gruncie (art. 33).
 □ **Ustawa Prawo telekomunikacyjne — ⛔ UCHYLONA, ZASTĄPIONA 10.11.2024
   r.** przez **ustawę z 12.07.2024 — Prawo komunikacji elektronicznej**
   (Dz.U. 2024 poz. 1221; brak t.j.; zm.: Dz.U. 2025 poz. 637, 820, Dz.U. 2026 poz. 252, 815 (od 4.07.2026), 1296). Stary art. 140 Prawa telekomunikacyjnego
@@ -210,8 +204,9 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
   (6) kanalizacja sanitarna i deszczowa; (7) **infrastruktura
   telekomunikacyjna/światłowody** — kanalizacja kablowa, linie kablowe
   nad- i podziemne, szafy/słupki telekomunikacyjne, studzienki
-  teletechniczne (opłata sądowa/notarialna za ustanowienie: **100 zł**,
-  wg pit.uke.gov.pl). ⭐ **Światłowód formalnie MIEŚCI SIĘ w tym samym
+  teletechniczne (opłata od wniosku o wpis służebności przesyłu na rzecz przedsiębiorcy
+  telekomunikacyjnego: **40 zł**; o wpis z art. 30 ust. 5a i art. 33 ust. 3a megaustawy:
+  **30 zł** — art. 43 UKSC, t.j. Dz.U. 2025 poz. 1228). ⭐ **Światłowód formalnie MIEŚCI SIĘ w tym samym
   katalogu art. 49 §1 KC** ("inne podobne urządzenia") — podlega
   identycznemu reżimowi wynagrodzenia jak inne media, NIEZALEŻNIE od
   dodatkowej, równoległej ścieżki z Megaustawy opisanej wyżej (operator

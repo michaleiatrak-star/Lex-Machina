@@ -305,7 +305,9 @@ OBLIGATORYJNA TREŚĆ ODWOŁANIA (art. 516 PZP):
   □ Zarzuty — konkretne, z powołaniem PRZEPISÓW (nie ogólnie „naruszenie PZP")
   □ Żądanie — precyzyjne: uchylenie / nakazanie czynności / unieważnienie
   □ Uzasadnienie faktyczne i prawne
-  □ Dowody — złożone ŁĄCZNIE Z ODWOŁANIEM lub wskazane z wnioskiem
+  □ Dowody — wskazane w odwołaniu (art. 516 ust. 1 pkt 10) i DOŁĄCZONE do niego
+    (ust. 2 pkt 4); wniosek dowodowy: oznaczyć dowód i fakty (art. 534 ust. 1a)
+  □ Załączniki (ust. 2): dowód wpisu, dowód przekazania odwołania zamawiającemu, umocowanie
 
 PLATFORMA: e-Zamówienia (ezamowienia.gov.pl)
   → Wymagany kwalifikowany podpis elektroniczny lub ePUAP

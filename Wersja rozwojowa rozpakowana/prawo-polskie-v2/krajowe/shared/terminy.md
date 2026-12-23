@@ -4,7 +4,7 @@
 > KPK `Dz.U. 2026 poz. 490`, KPW `Dz.U. 2026 poz. 1336` (2026-10-17);
 > **KPA `Dz.U. 2025 poz. 1691` i PPSA `Dz.U. 2026 poz. 143` (2026-09-12g);
 > UPEA `Dz.U. 2026 poz. 1311` t.j. (ELI 2026-10-12; art. 17 § 1a w nowym brzmieniu od 28.10.2026); Ordynacja podatkowa
-> `Dz.U. 2026 poz. 622` (2026-09-12i); KKW `Dz.U. 2025 poz. 911` (2026-09-12j);
+> `Dz.U. 2026 poz. 622` (2026-09-12i); KKW `Dz.U. 2026 poz. 1307` (2026-12-23);
 > KRO `Dz.U. 2026 poz. 236` (2026-09-12k); Prawo upadłościowe
 > `Dz.U. 2026 poz. 913` i Prawo restrukturyzacyjne `Dz.U. 2026 poz. 533`
 > (2026-09-12l); KSH `Dz.U. 2024 poz. 18` (2026-09-12m);
@@ -358,9 +358,8 @@ do składek ZUS** (art. 23 ust. 1 SUS).
 
 ## Postępowanie wykonawcze karne (KKW) — z odczytu treści
 
-✅ [VER] RZĄD 1 2026-09-12j — `Dz.U. 2025 poz. 911`. KROK 2C: po tekście
-jednolitym ogłoszono `Dz.U. 2025 poz. 1423` (w życie 1.01.2026) — **nie dotyka
-art. 6, 7, 49, 151, 153, 161 ani 162**.
+✅ [VER] RZĄD 1 2026-12-23 — t.j. `Dz.U. 2026 poz. 1307`; brzmienie art. 6, 7, 49,
+151–153, 161 i 162 porównane z poprzednim t.j. (2025/911): bez zmian.
 
 | Termin | Czynność | Podstawa |
 |---|---|---|

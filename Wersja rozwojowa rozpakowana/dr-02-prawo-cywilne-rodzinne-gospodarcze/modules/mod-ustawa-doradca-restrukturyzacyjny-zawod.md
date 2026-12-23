@@ -38,12 +38,9 @@ Ustawa o licencji doradcy restrukturyzacyjnego (z 15.06.2007 — pierwotnie
   Ostatni POTWIERDZONY t.j.: Dz.U. 2022 poz. 1007 (obwieszczenie Marszałka
   Sejmu z 28.04.2022) ✅ VER: isap.sejm.gov.pl 2026-06-15
   → https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001007
-  ⚠️ MOŻLIWY NOWSZY T.J. — sprawdź, czy nowelizacja Dz.U. 2025 poz. 1085
-     (poniżej) spowodowała wydanie nowego obwieszczenia o t.j.
 
 Prawo upadłościowe (z 28.02.2003):
   t.j. Dz.U. 2026 poz. 913 ✅ VER: isap.sejm.gov.pl 2026-06-15
-  → obwieszczenie Marszałka Sejmu z 24.03.2025
   → art. 157 i n. — wymogi dla osoby/spółki pełniącej funkcję syndyka
 
 Prawo restrukturyzacyjne (z 15.05.2015):
@@ -87,7 +84,7 @@ oraz wysokość i sposób wnoszenia opłaty za jego wydanie
    2022 poz. 1007 (treść potwierdzona: isap.sejm.gov.pl/.../D20221007.pdf)
 
 2. KTO MOŻE PEŁNIĆ FUNKCJĘ SYNDYKA (art. 157 Prawa upadłościowego, t.j.
-   2025/614 — ✅ VER online 2026-06-15):
+   2026/913):
    → osoba fizyczna z pełną zdolnością do czynności prawnych + licencja
      doradcy restrukturyzacyjnego + konto doradcy restrukturyzacyjnego
      w systemie teleinformatycznym obsługującym postępowanie sądowe
@@ -106,27 +103,29 @@ oraz wysokość i sposób wnoszenia opłaty za jego wydanie
    → obywatelstwo państwa UE/Szwajcaria/EFTA-EOG
    → znajomość języka polskiego w zakresie niezbędnym do wykonywania
      czynności syndyka/nadzorcy/zarządcy
-   → wyższe studia + tytuł magistra lub równoważny (wyjątek przejściowy
-     dla osób z 5-letnią praktyką sprzed wejścia ustawy w życie +
-     dyplom inżyniera sprzed 1990 — przepis historyczny, prawdopodobnie
-     już bez praktycznego znaczenia w 2026, ale sprawdź jeśli sprawa
-     dotyczy "starych" uprawnień)
-   → niekaralność / brak statusu podejrzanego-oskarżonego o przestępstwo
-     z oskarżenia publicznego lub przestępstwo skarbowe
+   → wyższe studia + tytuł magistra lub równorzędny; pełna zdolność do czynności prawnych;
+     nieposzlakowana opinia
+   → w okresie 15 lat przed wnioskiem co najmniej 3 lata zarządzania majątkiem upadłego,
+     przedsiębiorstwem lub jego wyodrębnioną częścią (pkt 6)
+   → niekaralność; brak statusu podejrzanego lub oskarżonego o przestępstwo z oskarżenia
+     publicznego lub skarbowe (pkt 7–8)
+   → pozytywny wynik egzaminu przed Komisją Egzaminacyjną (pkt 10)
    → brak wpisu w rejestrze dłużników niewypłacalnych KRS i braku
      ujawnienia w Krajowym Rejestrze Zadłużonych (art. 2 ust. 1 ustawy
      o KRZ — **Dz.U. 2025 poz. 1584 t.j.** ✅ [VER] RZĄD 1 2026-09-10o, zero nowelizacji po nim; poprzedni zapis `2021 poz. 1909` — wygaśnięcie aktu)
 
 4. NADZÓR: Minister Sprawiedliwości nadzoruje działalność osób
-   posiadających licencję — może cofnąć lub zawieszyć licencję (przesłanki
-   → weryfikuj aktualny rozdział ustawy o licencji w t.j. 2022/1007 lub
-   nowszym).
+   posiadających licencję (art. 20b), bez wkraczania w czynności polecone lub
+   zatwierdzone przez sąd / sędziego-komisarza.
+   Cofnięcie obligatoryjne (art. 18 ust. 1): utrata wymogów z art. 3 ust. 1 pkt 1, 3, 9;
+   dwukrotne odwołanie za nienależyte pełnienie obowiązków (jednokrotne — przy rażącym
+   uchybieniu); wniosek; skazanie za przestępstwo umyślne; uporczywe lub rażące naruszenie prawa
+   stwierdzone w nadzorze. Cofnięcie fakultatywne — ust. 2. Zawieszenie — art. 20.
 
 5. ⚠️ BRAK SAMORZĄDU: w odróżnieniu od adwokata/radcy/notariusza/komornika,
    doradca restrukturyzacyjny NIE MA własnej izby/samorządu zawodowego —
-   nadzór sprawuje organ państwowy (MS), nie korporacja. Postępowanie
-   dyscyplinarne → przed organami MS / sądem, nie przed sądem
-   dyscyplinarnym samorządu.
+   nadzór sprawuje organ państwowy (MS), nie korporacja. Nie ma
+   postępowania dyscyplinarnego: są decyzje MS → skarga do WSA (PPSA).
 
 6. ⚡ NOWELIZACJA 2025/1085 — KRZ/portal informacyjny: doradcy
    restrukturyzacyjni mają obowiązek posiadania adresu do doręczeń
@@ -190,9 +189,8 @@ Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUT
 ```
 □ prawidłowy organ (MS / sąd upadłościowy-restrukturyzacyjny / sąd cywilny /
   WSA)
-□ termin na środek — weryfikuj aktualny t.j. (Prawo upadłościowe 2025/614,
-  ustawa o licencji 2022/1007 lub nowszy, Prawo restrukturyzacyjne 2022/2309
-  lub nowszy — wszystkie potencjalnie zmienione przez 2025/1085)
+□ termin na środek — weryfikuj aktualny t.j. (Prawo upadłościowe 2026/913,
+  ustawa o licencji 2022/1007, Prawo restrukturyzacyjne 2026/533 — wszystkie potencjalnie zmienione przez 2025/1085)
 □ legitymacja: doradca restrukturyzacyjny / wierzyciel / dłużnik / MS
 □ kontrola ISAP na dzień zdarzenia i na dzień orzekania — TRZY akty
   (licencja, Pr. upadłościowe, Pr. restrukturyzacyjne) zmieniane jedną
@@ -224,7 +222,7 @@ web_search: "cofnięcie licencji doradcy restrukturyzacyjnego Minister Sprawiedl
   od PRZEBIEGU POSTĘPOWANIA upadłościowego/restrukturyzacyjnego
   (mod-PrUpad-upadlosc-restrukturyzacja)?
 □ Czy zastosowano aktualne t.j. WSZYSTKICH TRZECH aktów (licencja, Pr.
-  upadłościowe 2025/614, Pr. restrukturyzacyjne) — sprawdzono wpływ
+  upadłościowe 2026/913, Pr. restrukturyzacyjne 2026/533) — sprawdzono wpływ
   nowelizacji 2025/1085 na każdy z nich?
 □ Czy rozróżniono osobę fizyczną (art. 157 ust. 1) od spółki handlowej
   (art. 157 ust. 2) jako podmiotu pełniącego funkcję syndyka?
@@ -253,7 +251,7 @@ web_search: "cofnięcie licencji doradcy restrukturyzacyjnego Minister Sprawiedl
 
 | Źródło | URL | Zakres |
 |---|---|---|
-| ISAP — tekst jednolity | isap.sejm.gov.pl | Dz.U. 2022 poz. 1007 (licencja), 2025 poz. 614 (Pr. upadłościowe), 2022 poz. 2309 (Pr. restrukturyzacyjne), 2025 poz. 1085 (nowelizacja) |
+| ISAP — tekst jednolity | isap.sejm.gov.pl | Dz.U. 2022 poz. 1007 (licencja), 2026 poz. 913 (Pr. upadłościowe), 2026 poz. 533 (Pr. restrukturyzacyjne), 2025 poz. 1085 (nowelizacja) |
 | Ministerstwo Sprawiedliwości | gov.pl/web/sprawiedliwosc | Nadzór nad licencjami, listy doradców |
 | Krajowy Rejestr Zadłużonych | krz.ms.gov.pl | Rejestr, obwieszczenia |
 | Orzecznictwo NSA/SN | orzeczenia.nsa.gov.pl / sn.pl | Kontrola decyzji MS, odpowiedzialność cywilna |

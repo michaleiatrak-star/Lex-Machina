@@ -32,7 +32,9 @@ SOFA: jurysdykcja nad żołnierzami obcych państw na terytorium RP.
 Art. 5:     "Atak zbrojny" — definicja hybrydowa po aktualizacji doktryny (cyber, dezinfo)
 SOFA:       Jurysdykcja karna nad obcym żołnierzem — państwo wysyłające ma pierwszeństwo
             przy przestępstwach w służbie; przyjmujące przy innych
-Ustawa:     Zgoda Sejmu na wejście obcych wojsk na terytorium RP (art. 117 Konstytucji)
+Ustawa:     Zgodę na pobyt wojsk obcych wydaje MON, a w wypadkach ustawowych inny organ (art. 3), na
+            wzmocnienie i operacje w czasie pokoju — PREZYDENT na wniosek MON za zgodą PRM (art. 3a).
+            Art. 117 Konstytucji wymaga umowy ratyfikowanej lub ustawy, nie zgody Sejmu
 ```
 
 ## Połącz z

@@ -182,7 +182,7 @@ Brak rady albo bezczynność w terminie s.-k. lub z art. 308 ust. 2 → czynnoś
 | 221 | obwieszczenia w KRZ (z informacją o zaskarżeniu, gdy termin biegnie od obwieszczenia); także inny sposób (s.-k.), na żądanie i koszt upadłego/wierzyciela; każdy ma dostęp do obwieszczonych danych |
 | 222 | zażalenie tylko w przypadkach ustawowych; na postanowienia s.-k. — sąd upadłościowy jako II instancja; na postanowienia sądu upadłościowego — inny skład tego sądu, **wyjątek**: art. 163 ust. 4, 166 ust. 6, 172 ust. 1, 362 ust. 1, 365 ust. 3, 366 ust. 3, 368, 370a ust. 10, 370d ust. 1–2, 370e ust. 1, 370f ust. 3, 371 ust. 3, 491¹ ust. 2, 491⁵ ust. 2, 491¹²ᵃ ust. 8, 491¹⁴ ust. 7, 491¹⁹ ust. 1–3, 491²⁰ ust. 1, 491²¹ ust. 1, 491²² ust. 1–2 → sąd II instancji w składzie 3 sędziów; doręczenia odpisów zażalenia; rozpoznanie w **30 dni** od przedstawienia akt |
 | 223 | **brak skargi kasacyjnej** (chyba że ustawa inaczej) i **brak skargi o stwierdzenie niezgodności z prawem** |
-| 224 | **zażalenie — tydzień**; bieg: od **zamieszczenia** w systemie (niejawne); od **obwieszczenia** (gdy podlega); od **doręczenia** (dla adresatów obowiązkowego doręczenia); postanowienie ogłoszone na jawnym — wniosek o uzasadnienie w tydzień (od posiedzenia / zamieszczenia / obwieszczenia), termin od doręczenia z uzasadnieniem; czynności rady, syndyka i innych organów — od zamieszczenia pouczenia w systemie |
+| 224 | **zażalenie — tydzień** (wyjątek: art. 56d ust. 2 — dwa tygodnie); bieg: od **zamieszczenia** w systemie (niejawne); od **obwieszczenia** (gdy podlega); od **doręczenia** (dla adresatów obowiązkowego doręczenia); postanowienie ogłoszone na jawnym — wniosek o uzasadnienie w tydzień (od posiedzenia / zamieszczenia / obwieszczenia), termin od doręczenia z uzasadnieniem; czynności rady, syndyka i innych organów — od zamieszczenia pouczenia w systemie |
 | 225 | skarga na czynności komornika do s.-k. w **tydzień** od zakończenia czynności |
 | 226 | zabezpieczenie przez depozyt sądowy; wydanie — s.-k. po wysłuchaniu; zażalenie (ust. 3 uchylony) |
 | 227 | sumy masy i ze zbycia obciążonych składników (jeżeli nie do natychmiastowego wydania) — na **oprocentowany rachunek bankowy** lub rachunek depozytowy Ministra Finansów |
@@ -228,6 +228,7 @@ Od wierzyciela nie żąda się zwrotu do masy kosztów jego czynności; po zako�
 | 2 tyg. | uchylenie uchwały rady / najwcześniejsze wykonanie uchwały (od przekazania s.-k.) | art. 210 ust. 4–5 |
 | 3 dni | złożenie oryginału przy kopii elektronicznej dokumentu | art. 216a ust. 1e |
 | tydzień | zażalenie (zamieszczenie / obwieszczenie / doręczenie) | art. 224 ust. 1–3 |
+| 2 tyg. | wyjątek: zażalenie na postanowienie o zatwierdzeniu warunków sprzedaży (od obwieszczenia w Rejestrze) | art. 56d ust. 2 |
 | tydzień | wniosek o uzasadnienie postanowienia z posiedzenia jawnego | art. 224 ust. 4 |
 | 30 dni | rozpoznanie zażalenia (od przedstawienia akt) | art. 222 ust. 5 |
 | tydzień | skarga na czynności komornika (od zakończenia czynności) | art. 225 |
@@ -243,7 +244,7 @@ Od wierzyciela nie żąda się zwrotu do masy kosztów jego czynności; po zako�
 - Pismo papierowe uczestnika spoza 216aa/216ab nie wywołuje skutków (216a ust. 1) — sprawdź wyjątek przed uznaniem pisma za bezskuteczne.
 - Brak konta w systemie = doręczenie przez pozostawienie w aktach (220 ust. 6).
 - Termin zażalenia biegnie od różnych zdarzeń (224) — wskaż właściwe.
-- Brak skargi kasacyjnej i skargi o niezgodność z prawem (223).
+- Brak skargi kasacyjnej, chyba że ustawa stanowi inaczej (np. 491¹⁷ ust. 1), i skargi o niezgodność z prawem (223).
 
 ## POWIĄZANIA
 

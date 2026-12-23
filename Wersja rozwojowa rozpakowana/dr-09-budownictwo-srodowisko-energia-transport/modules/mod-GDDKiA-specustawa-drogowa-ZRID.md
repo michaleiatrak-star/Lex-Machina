@@ -63,10 +63,10 @@ KLUCZOWYM mechanizmie ZRID.
   □ POZWOLENIE na budowę
   □ ZATWIERDZENIE PODZIAŁU nieruchomości pod inwestycję
   □ decyzję o WYWŁASZCZENIU nieruchomości objętych inwestycją
-□ HISTORYCZNA REFORMA (nowelizacja z 2018 r., w życie 10.09.2018):
-  POŁĄCZENIE dwóch WCZEŚNIEJ odrębnych decyzji (o ustaleniu lokalizacji
-  drogi + o pozwoleniu na budowę) w JEDNĄ decyzję ZRID — skróciło to
-  czas oczekiwania z ok. 5 do 3 MIESIĘCY
+□ HISTORYCZNA REFORMA (ustawa z 25.07.2008, Dz.U. 2008 nr 154 poz. 958, od 10.09.2008): POŁĄCZENIE
+  decyzji o lokalizacji drogi i pozwolenia na budowę w JEDNĄ decyzję ZRID. Organ: WOJEWODA dla
+  dróg krajowych i wojewódzkich, STAROSTA dla powiatowych i gminnych (art. 11a ust. 1);
+  termin 90 dni
 □ ⭐ SKUTEK PRAWNY z chwilą, gdy decyzja ZRID stanie się OSTATECZNA:
   działki OBJĘTE decyzją PRZECHODZĄ Z MOCY PRAWA na WŁASNOŚĆ Skarbu
   Państwa (drogi krajowe) lub odpowiedniej jednostki samorządu
@@ -74,16 +74,16 @@ KLUCZOWYM mechanizmie ZRID.
   wywłaszczeniowego wg zasad OGÓLNYCH (ustawa o gospodarce
   nieruchomościami) — to WŁAŚNIE czyni ZRID SZYBSZYM niż zwykłe
   wywłaszczenie
-□ DECYZJA ZRID RÓWNIEŻ wygasza OGRANICZONE PRAWA RZECZOWE na
-  nieruchomości (np. służebności, hipoteki) — nie tylko własność
+□ Z dniem ostateczności WYGASAJĄ ograniczone prawa rzeczowe, w tym hipoteki (art. 12 ust. 4c), oraz
+  użytkowanie wieczyste (ust. 4d) — uprawnieni mają prawo do odszkodowania
 ```
 
 ### Rygor natychmiastowej wykonalności — dwa warianty terminów odszkodowania
 
 ```
 ⭐ ROZRÓŻNIENIE kluczowe dla terminu wypłaty odszkodowania:
-  1) ZRID BEZ rygoru natychmiastowej wykonalności — organ (wojewoda
-     dla dróg krajowych, w postępowaniu administracyjnym) wydaje
+  1) ZRID BEZ rygoru natychmiastowej wykonalności — organ, który wydał ZRID
+     (wojewoda albo starosta, art. 12 ust. 4a), wydaje
      decyzję USTALAJĄCĄ wysokość odszkodowania w terminie 30 DNI od
      dnia, w którym decyzja ZRID stała się OSTATECZNA
   2) ZRID Z rygorem natychmiastowej wykonalności — termin na decyzję
@@ -104,31 +104,23 @@ ZNACZNIE DŁUŻEJ niż te terminy sugerują
   odszkodowanie POWIĘKSZA SIĘ o KWOTĘ 10 000 ZŁ w odniesieniu do
   NIERUCHOMOŚCI (⚠️ kwota DZIELONA między WSZYSTKICH współwłaścicieli,
   jeśli jest ich więcej niż jeden — NIE przysługuje każdemu z osobna)
-□ ⭐ MOŻLIWE PODWYŻSZENIE odszkodowania przy SZYBKIM WYDANIU
-  nieruchomości przez dotychczasowego właściciela (dobrowolne,
-  przyspieszone opuszczenie NIERUCHOMOŚCI) — ⚠️ dokładny mechanizm i
-  wysokość tego podwyższenia (bywa określany jako dodatkowy procent)
-  NIE zweryfikowany w pełni w tej sesji — sprawdź aktualne przepisy
-  wykonawcze na ISAP przy konkretnej sprawie
+□ ⭐ +5% wartości nieruchomości lub prawa użytkowania wieczystego za wydanie w ciągu 30 DNI od
+  zdarzenia wskazanego w art. 18 ust. 1e (m.in. doręczenia zawiadomienia o ZRID)
+□ ZALICZKA 70% odszkodowania na wniosek (art. 12 ust. 5a); lokal zamienny przy rygorze
+  natychmiastowej wykonalności (art. 17 ust. 4)
+□ Wartość wg STANU z dnia wydania ZRID i CEN z dnia ustalenia odszkodowania (art. 18 ust. 1)
 □ NIERUCHOMOŚĆ ZAMIENNA: za ZGODĄ byłego właściciela, ZAMIAST (lub
   obok) odszkodowania pieniężnego MOŻE zostać przyznana nieruchomość
   zamienna — RÓŻNICĘ między wartością odszkodowania a wartością
   nieruchomości zamiennej WYRÓWNUJE SIĘ dopłatą pieniężną
-□ ORGAN WYPŁACAJĄCY: dla dróg KRAJOWYCH — GDDKiA (jednostka faktycznie
-  dokonująca wypłaty, mimo że DECYZJĘ o wysokości wydaje wojewoda)
+□ ORGAN WYPŁACAJĄCY: dla dróg KRAJOWYCH — GDDKiA; dla samorządowych — zarządca drogi
 ```
 
 ### Kto ustala wysokość odszkodowania
 
 ```
-□ Dla dróg KRAJOWYCH — WŁAŚCIWY WOJEWODA, w postępowaniu
-  administracyjnym (NIE sam GDDKiA — rozdzielenie: GDDKiA REALIZUJE
-  inwestycję i WYPŁACA, wojewoda USTALA wysokość odszkodowania w
-  formie decyzji)
-□ Dla dróg SAMORZĄDOWYCH (wojewódzkich/powiatowych/gminnych) —
-  analogicznie właściwy STAROSTA (⚠️ dokładne rozgraniczenie kompetencji
-  wg kategorii drogi niepotwierdzone w pełni w tej sesji — sprawdź
-  przy konkretnej sprawie)
+□ Organ, który wydał ZRID (art. 12 ust. 4a): WOJEWODA dla dróg KRAJOWYCH i WOJEWÓDZKICH, STAROSTA dla
+  POWIATOWYCH i GMINNYCH. GDDKiA realizuje inwestycję i wypłaca, nie ustala wysokości
 ```
 
 ---
@@ -147,8 +139,7 @@ ZNACZNIE DŁUŻEJ niż te terminy sugerują
 □ Czy nieruchomość jest ZABUDOWANA budynkiem MIESZKALNYM, w którym
   KLIENT FAKTYCZNIE ZAMIESZKIWAŁ — sprawdź dodatek 10 000 zł (dzielony
   między współwłaścicieli)
-□ Czy klient ROZWAŻA szybkie, dobrowolne wydanie nieruchomości — sprawdź
-  aktualne przepisy o możliwym PODWYŻSZENIU odszkodowania z tego tytułu
+□ Czy klient wyda nieruchomość w 30 dni — dodatek 5% (art. 18 ust. 1e)
 □ Czy operat szacunkowy WŁAŚCIWIE odzwierciedla wartość nieruchomości —
   rozważ zakwestionowanie w odwołaniu od decyzji odszkodowawczej
 □ Czy klient PREFERUJE nieruchomość zamienną zamiast/obok pieniędzy —

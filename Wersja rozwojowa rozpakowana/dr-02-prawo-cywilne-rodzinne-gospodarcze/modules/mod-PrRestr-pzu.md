@@ -81,7 +81,7 @@
 - **Art. 226e:** w tym okresie odpowiednio **art. 256** (zakaz wypowiedzenia najmu i umów kluczowych bez zezwolenia rady) i **art. 312** (zawieszenie i zakaz egzekucji do majątku, wyjątki alimentacyjne, wstrzymanie przedawnienia).
 - **Art. 226f:** sąd na wniosek wierzyciela, dłużnika lub nadzorcy **uchyla skutki obwieszczenia**, gdy prowadzą do **pokrzywdzenia wierzycieli** lub ujawniono przeszkody z 226a ust. 2; możliwe przesłuchanie; zażalenie; obwieszczenie prawomocnego uchylenia.
 - **Art. 226g:** brak wniosku o zatwierdzenie w **4 miesiące** od obwieszczenia → skutki **wygasają z mocy prawa** (równolegle umorzenie z art. 218a ust. 2).
-- **Art. 226h:** w terminie na **zażalenie na odmowę zatwierdzenia** albo w **7 dni od umorzenia** — **uproszczony wniosek sanacyjny** (art. 328) albo **upadłościowy** (art. 334).
+- **Art. 226h:** w terminie na **zażalenie na odmowę zatwierdzenia** albo w **7 dni od umorzenia postępowania w przedmiocie rozpoznania wniosku o zatwierdzenie układu** — **uproszczony wniosek sanacyjny** (art. 328) albo **upadłościowy** (art. 334).
 - **Art. 226i:** dla art. **131a PrUp** dzień złożenia wniosku o upadłość i dzień zakończenia restrukturyzacji obejmują odpowiednio **dzień obwieszczenia** i **dzień umorzenia** z art. 218a.
 
 ---
@@ -104,7 +104,7 @@
 | 30 dni od obwieszczenia | zażalenie wierzyciela zagranicznego co do jurysdykcji | art. 223 ust. 4 |
 | 10 lat | przeszkoda do obwieszczenia | art. 226a ust. 2 |
 | tydzień / 3 dni / tydzień | skarga na odmowę; przekazanie; rozpoznanie | art. 226b |
-| 7 dni od umorzenia | uproszczony wniosek sanacyjny / upadłościowy | art. 226h |
+| 7 dni od umorzenia postępowania o rozpoznanie wniosku o zatwierdzenie układu | uproszczony wniosek sanacyjny / upadłościowy | art. 226h |
 
 ## PUŁAPKI
 

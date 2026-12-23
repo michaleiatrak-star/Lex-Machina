@@ -105,13 +105,10 @@ HISTORIA POLSKA (kluczowe dla oceny AKTUALNEGO stanu):
     NIEZGODNE z ustawą (a przez to z Konstytucją) — minister
     PRZEKROCZYŁ kompetencje, próbując rozporządzeniem uchylić
     wymóg ustawowy. Przepis STRACIŁ MOC z końcem 2012 r.
-  2014 — nowelizacja USTAWY (nie tylko rozporządzenia): PRZYWRÓCIŁA
-    wyjątek dla uboju rytualnego, ALE tym razem NA POZIOMIE USTAWY —
-    WYŁĄCZNIE na potrzeby CZŁONKÓW polskich gmin i związków
-    wyznaniowych (spór o ograniczenie WYŁĄCZNIE do celów krajowych,
-    z wykluczeniem komercyjnego eksportu, NIE przeszedł ostatecznie —
-    ograniczenie eksportowe zostało USUNIĘTE w toku prac
-    legislacyjnych, wg jednego źródła)
+  2014 — wyrok TK z 10.12.2014, K 52/13 (Dz.U. 2014 poz. 1794): art. 34 ust. 1 ustawy o ochronie
+    zwierząt NIEZGODNY z Konstytucją w zakresie, w jakim nie zezwala na ubój w ubojni wg
+    szczególnych metod wymaganych przez obrzędy religijne. To WYROK, nie nowelizacja, przywrócił
+    legalność; nie zawiera ograniczenia do potrzeb krajowych ani zakazu eksportu
 
 STAN OBECNY: ubój rytualny BEZ OGŁUSZENIA jest LEGALNY w Polsce —
   wymaga: (1) noża specjalnego, jednego cięcia, BEZ uszkodzenia
@@ -223,17 +220,12 @@ ZAKRES ZAKAZU: zakaz DOTYCZY konkretnych gatunków z art. 2 pkt 4
   jest jedynie DODATKOWĄ aktywnością producentów mięsa (uzasadnienie
   ustawodawcy, potwierdzone przez radcaprawny.kirp.pl)
 
-OKRES PRZEJŚCIOWY: istniejące fermy mają WYGASZAĆ działalność DO
-  2033 R. (8-letni okres przejściowy) — zakaz zakładania NOWYCH ferm
-  obowiązuje NATYCHMIAST od wejścia w życie ustawy
+OKRES PRZEJŚCIOWY (ustawa z 7.11.2025, Dz.U. 2025 poz. 1696, od 19.12.2025): istniejące fermy do
+  31.12.2033; zakładanie NOWYCH zakazane od wejścia w życie (art. 12 ust. 4c–4d)
 
-MECHANIZM ODSZKODOWAWCZY — MALEJĄCY W CZASIE (zachęta do
-  wcześniejszego zamknięcia):
-  → Zamknięcie do stycznia 2027 r.: **25%** średniego rocznego
-    przychodu ze sprzedaży zwierząt futerkowych z lat 2020-2024
-  → Do końca 2027 r.: **20%**
-  → W kolejnych latach: -5 punktów procentowych ROCZNIE, aż do
-    **5%** w 2030 r.
+MECHANIZM ODSZKODOWAWCZY — % średniego rocznego przychodu z lat 2020–2024, zależnie od dnia
+  zakończenia działalności: do 1.01.2027 — **25%**; do 1.01.2028 — **20%**; do 1.01.2029 — **15%**;
+  do 1.01.2030 — **10%**; do 1.01.2031 — **5%**. Decyduje Prezes ARiMR
 
 KONTEKST/PRZYCZYNY (dane potwierdzające zasadność regulacji):
   → EFSA (raport z lipca 2025 r.): jednoznacznie stwierdziła, że
@@ -493,13 +485,10 @@ SZCZEPIENIE PRZECIWKO WŚCIEKLIŹNIE (psy) — OBOWIĄZEK NIEZMIENIONY co
   → WWÓZ na terytorium Polski MŁODYCH psów/kotów/fretek BEZ ważnego
     szczepienia przeciw wściekliźnie — ZABRONIONY
 
-⭐ DWIE ISTOTNE NOWOŚCI wprowadzone przez ustawę z 2025 r. (NIE
-  ISTNIAŁY w poprzednim stanie prawnym):
-  1) OBOWIĄZKOWE CZIPOWANIE PRZED szczepieniem — szczepienie MUSI być
-     poprzedzone wszczepieniem transpondera (mikroczipa) LUB
-     odczytem/weryfikacją już istniejącego czipa/tatuażu — LEKARZ
-     weterynarii NIE MOŻE zaszczepić psa bez wcześniejszego
-     wszczepienia mikroczipa
+⭐ ISTOTNE KWESTIE na tle ustawy z 2025 r.:
+  1) CZIPOWANIE — ustawa o zdrowiu zwierząt (art. 44) NIE nakazuje oznakowania psa przed
+     szczepieniem krajowym; reguluje jedynie wpis numeru, gdy oznakowanie nastąpiło. Powszechny
+     obowiązek wprowadza dopiero ustawa o KROPiK, od 11.06.2028 (sekcja niżej)
   2) OBOWIĄZKOWA REJESTRACJA hodowli psów/kotów RASOWYCH w
      Powiatowym Inspektoracie Weterynarii (PIW) — NOWY wymóg
      administracyjny, wprowadzony W ODPOWIEDZI na głośne przypadki
@@ -538,30 +527,20 @@ weterynaryjne.
 ```
 
 ## ⭐⭐ KRAJOWY REJESTR OZNAKOWANYCH PSÓW I KOTÓW (KROPiK) — NOWA,
-ODRĘBNA USTAWA (dodano 2026-08-08, na żądanie użytkownika,
-zamknięcie flagi F-18 — ROZRÓŻNIĆ od "obowiązkowego czipowania PRZED
-szczepieniem" opisanego wyżej, TO INNA, znacznie SZERSZA regulacja)
+ODRĘBNA USTAWA (stan ELI 2026-12-23)
 
 ```
-PODSTAWA: Ustawa z 15.05.2026 o Krajowym Rejestrze Oznakowanych
-  Psów i Kotów (druk sejmowy nieustalony w tej sesji z pewnością —
-  sprawdź w ELI (RZĄD 1)) — Sejm 245 za/22 przeciw/171 wstrzymało się —
-  PODPISANA przez Prezydenta Karola Nawrockiego **2.06.2026**
-
-⭐⭐ KLUCZOWA RÓŻNICA względem sekcji wyżej: TA ustawa tworzy
-  CENTRALNY, OGÓLNOKRAJOWY rejestr (zamiast rozproszonych baz
-  lokalnych) — TO SZERSZA, SYSTEMOWA reforma, NIE tylko "czipowanie
-  przed szczepieniem psa" — obejmuje RÓWNIEŻ KOTY (częściowo) i
-  WIĄŻE się z odrębnym, WŁASNYM reżimem kar
+PODSTAWA: ustawa o Krajowym Rejestrze Oznakowanych Psów i Kotów — Dz.U. 2026 poz. 755
+⭐⭐ WEJŚCIE W ŻYCIE: po 2 latach od ogłoszenia, tj. 11.06.2028 (art. 28; wybrane przepisy po
+  14 dniach, 6 i 18 miesiącach). Do tego czasu obowiązku NIE MA
 
 ZAKRES OBOWIĄZKU — ASYMETRIA PIES/KOT:
-  → PSY: obowiązek czipowania i rejestracji DOTYCZY WSZYSTKICH psów
-    MAJĄCYCH właściciela — BEZ WYJĄTKU
-  → KOTY: obowiązek OGRANICZONY — DOTYCZY kotów w OBROCIE
-    (sprzedaż/adopcja) oraz w SCHRONISKACH/domach tymczasowych
-    prowadzonych przez organizacje prozwierzęce — czipowanie KOTÓW
-    WOLNO ŻYJĄCYCH jest DOBROWOLNE, decyzja NALEŻY do GMINY (nie ma
-    ogólnokrajowego obowiązku dla tej kategorii)
+  → PSY: do dnia PIERWSZEGO szczepienia przeciw wściekliźnie albo do dnia przed przeniesieniem
+    własności (art. 3 ust. 1 pkt 1)
+  → KOTY: do ukończenia 3. MIESIĄCA ŻYCIA albo do dnia przed przeniesieniem własności (pkt 2) —
+    obowiązek dotyczy WSZYSTKICH kotów właścicielskich, nie tylko w obrocie
+  → Zwierzęta w schronisku/domu tymczasowym: do dnia po przyjęciu
+  → ZAKAZ zbycia, nabycia i wydania zwierzęcia nieoznakowanego lub niezarejestrowanego (art. 18)
 
 ORGAN PROWADZĄCY: Agencja Restrukturyzacji i Modernizacji Rolnictwa
   (ARiMR) — NIE Inspekcja Weterynaryjna (jak w sekcji o szczepieniach
@@ -573,42 +552,25 @@ PROCEDURA: właściciel zgłasza się do LEKARZA WETERYNARII →
   zwierzęciu ORAZ pełne dane właściciela (imię, nazwisko, PESEL,
   numer telefonu)
 
-TERMIN WYKONANIA OBOWIĄZKU: NAJPÓŹNIEJ do dnia PIERWSZEGO szczepienia
-  psa przeciwko wściekliźnie — POWIĄZANIE z terminem 30 dni od
-  ukończenia 3. miesiąca życia (patrz sekcja wyżej) — W PRAKTYCE
-  oznacza to, że OBA obowiązki (czipowanie przed szczepieniem +
-  rejestracja w KROPiK) ZBIEGAJĄ SIĘ W CZASIE dla większości
-  właścicieli
+ZWIERZĘTA JUŻ POSIADANE w dniu wejścia w życie: 3 LATA na oznakowanie i rejestrację, nie później
+  niż dzień przed przeniesieniem własności (art. 26 ust. 1)
 
-KOSZTY: MAKSYMALNIE **50 zł** za oznakowanie (czip) + MAKSYMALNIE
-  **50 zł** za rejestrację — POBIERANE przez lekarzy weterynarii za
-  wykonane czynności — ⚠️ USTAWOWY MECHANIZM WALORYZACJI: maksymalna
+KOSZTY (art. 10): osobno za oznakowanie, rejestrację i zmianę danych — ⚠️ maksymalna
   opłata WYRAŻONA jest jako 0,56% przeciętnego wynagrodzenia w
-  gospodarce narodowej (W 2026 R.: **49,86 ZŁ** za KAŻDĄ z dwóch
-  usług) — kwota BĘDZIE się zmieniać co roku wraz ze wzrostem
+  gospodarce narodowej z poprzedniego roku za KAŻDĄ z usług — kwota BĘDZIE się zmieniać co roku wraz ze wzrostem
   przeciętnego wynagrodzenia
 
-⭐⭐ SANKCJE — DWA POZIOMY:
-  → GRZYWNA za brak rejestracji/oznakowania: **OD 20 ZŁ DO 5000 ZŁ**
-  → ⚠️ SUROWSZA odpowiedzialność KARNA w SKRAJNYCH przypadkach —
-    NP. odmowa odbioru zwierzęcia ze schroniska (mimo obowiązku) —
-    do **3 LAT POZBAWIENIA WOLNOŚCI** — ⚠️ dokładna podstawa
-    prawna/kwalifikacja tego surowszego przepisu NIE w pełni
-    zweryfikowana w tej sesji, punkt startowy do dalszego badania
+⭐⭐ SANKCJE — DWA REŻIMY:
+  → OSOBY FIZYCZNE: GRZYWNA w trybie wykroczeniowym (art. 20)
+  → OSOBY PRAWNE i jednostki organizacyjne: administracyjna KARA PIENIĘŻNA od 0,56% do 200%
+    przeciętnego wynagrodzenia (art. 19)
 
 KONTROLA WYKONANIA: Inspekcja Weterynaryjna, POLICJA, oraz STRAŻ
   MIEJSKA — SZEROKI krąg organów uprawnionych do kontroli, nie tylko
   wyspecjalizowana inspekcja
 
-⭐⭐⭐ NAJWAŻNIEJSZY NIUANS PRAKTYCZNY — BARDZO DŁUGIE VACATIO LEGIS:
-  ustawa PRZEWIDUJE **SZEŚCIOLETNI** okres przejściowy — 3 LATA na
-  ZBUDOWANIE i URUCHOMIENIE samego systemu informatycznego, oraz
-  KOLEJNE 3 LATA na PEŁNE oznakowanie/zarejestrowanie WSZYSTKICH
-  objętych ustawą zwierząt — WNIOSEK PRAKTYCZNY: mimo że ustawa JEST
-  już PODPISANA i PRAWNIE ISTNIEJE, PEŁNE, POWSZECHNE obowiązywanie
-  w PRAKTYCE NASTĄPI dopiero za WIELE LAT (orientacyjnie: ok.
-  2032 r.) — NIE TRAKTUJ tego jako natychmiast, w pełni
-  egzekwowalnego obowiązku na dzień weryfikacji
+⭐⭐⭐ NIUANS PRAKTYCZNY: 2 lata vacatio legis (do 11.06.2028) + 3 lata dla zwierząt już posiadanych —
+  pełne objęcie populacji około połowy 2031 r.
 
 ⚠️ SAM PREZYDENT, PODPISUJĄC ustawę, PUBLICZNIE zwrócił uwagę na
   DWA problemy WYMAGAJĄCE poprawy W TRAKCIE vacatio legis: (1)

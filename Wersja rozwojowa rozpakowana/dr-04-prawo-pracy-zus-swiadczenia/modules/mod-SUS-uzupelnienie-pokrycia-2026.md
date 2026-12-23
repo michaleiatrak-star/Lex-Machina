@@ -40,7 +40,7 @@ Mapa:
 Dla wyłączeń z podstawy wymiaru uruchom także aktualne rozporządzenie
 składkowe; nie zastępuje ono jednak ustawowych zasad art. 15–32.
 
-## 4. Rozdział 4 — zgłoszenia, konta i rozliczenia, art. 33–50a
+## 4. Rozdział 4 — zgłoszenia, konta i rozliczenia, art. 33–50f
 
 Przy błędzie na koncie:
 1. ustal płatnika i ubezpieczonego;

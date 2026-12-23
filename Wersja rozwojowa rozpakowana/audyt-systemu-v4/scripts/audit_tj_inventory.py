@@ -15,8 +15,9 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import time
+import threading
 import unicodedata
+import urllib.error
 import urllib.request
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -142,6 +143,45 @@ def expected_act_title(cell: str) -> str:
 
 PROB_ROCZNIKA = 7
 
+# Awaria łącza (ELI w ogóle nie odpowiada) to co innego niż chwilowe 404/5xx: bez bezpiecznika każdy
+# rocznik czekał osobno 7 × 90 s i T15 trwał 51 min (CI 2026-12-22). Tyle nieudanych połączeń z rzędu,
+# bez żadnej odpowiedzi serwera pomiędzy, kończy próby wszystkich wątków; wynik to nadal kod 2.
+WATKI = 8
+PROG_AWARII = WATKI
+
+
+class EliNiedostepne(RuntimeError):
+    """ELI nie odpowiada na połączenia; dalsze próby wstrzymane."""
+
+
+class Bezpiecznik:
+    def __init__(self, prog: int = PROG_AWARII):
+        self.prog = prog
+        self.z_rzedu = 0
+        self.awaria = threading.Event()
+        self._lock = threading.Lock()
+
+    def sprawdz(self) -> None:
+        if self.awaria.is_set():
+            raise EliNiedostepne("ELI niedostępne, próby wstrzymane")
+
+    def odpowiedz(self) -> None:
+        with self._lock:
+            self.z_rzedu = 0
+
+    def blad(self, exc: Exception) -> None:
+        # Odpowiedź HTTP (404, 5xx) albo błędna treść: serwer jest osiągalny.
+        if isinstance(exc, urllib.error.HTTPError) or not isinstance(exc, OSError):
+            self.odpowiedz()
+            return
+        with self._lock:
+            self.z_rzedu += 1
+            if self.z_rzedu >= self.prog:
+                self.awaria.set()
+
+
+BEZPIECZNIK = Bezpiecznik()
+
 
 def fetch_year(year: int) -> dict[int, dict]:
     # Indeks roczny bez parametrów zwraca 404 (API Sejmu, od 2026-12-20); z offset=0 pełna lista.
@@ -150,17 +190,20 @@ def fetch_year(year: int) -> dict[int, dict]:
     # co 2 s): to błąd przejściowy, więc więcej prób z rosnącym odstępem (łącznie ok. 2 min).
     last_error = None
     for attempt in range(PROB_ROCZNIKA):
+        BEZPIECZNIK.sprawdz()
         try:
             request = urllib.request.Request(
                 url, headers={"User-Agent": "lex-machina-tj-audit/1.0"}
             )
             with urllib.request.urlopen(request, timeout=90) as response:
                 payload = json.load(response)
+            BEZPIECZNIK.odpowiedz()
             return {int(item["pos"]): item for item in payload.get("items", [])}
         except Exception as exc:
             last_error = exc
+            BEZPIECZNIK.blad(exc)
             if attempt < PROB_ROCZNIKA - 1:
-                time.sleep(min(30, 2 * 2 ** attempt))
+                BEZPIECZNIK.awaria.wait(min(30, 2 * 2 ** attempt))
     raise RuntimeError(f"ELI {year}: {last_error}")
 
 
@@ -169,14 +212,18 @@ def fetch_item(year: int, pos: int) -> dict | None:
     url = f"https://api.sejm.gov.pl/eli/acts/DU/{year}/{pos}"
     last_error = None
     for attempt in range(PROB_ROCZNIKA):
+        BEZPIECZNIK.sprawdz()
         try:
             request = urllib.request.Request(url, headers={"User-Agent": "lex-machina-tj-audit/1.0"})
             with urllib.request.urlopen(request, timeout=60) as response:
-                return json.load(response)
+                item = json.load(response)
+            BEZPIECZNIK.odpowiedz()
+            return item
         except Exception as exc:
             last_error = exc
+            BEZPIECZNIK.blad(exc)
             if attempt < PROB_ROCZNIKA - 1:
-                time.sleep(min(30, 2 * 2 ** attempt))
+                BEZPIECZNIK.awaria.wait(min(30, 2 * 2 ** attempt))
     raise RuntimeError(f"ELI {year}/{pos}: {last_error}")
 
 
@@ -415,7 +462,7 @@ def main() -> int:
              else list(range(args.year_from, args.year_to + 1)))
     metadata: dict[int, dict[int, dict]] = defaultdict(dict)
     api_errors = []
-    with ThreadPoolExecutor(max_workers=8) as pool:
+    with ThreadPoolExecutor(max_workers=WATKI) as pool:
         futures = {pool.submit(fetch_year, year): year for year in years}
         for future in as_completed(futures):
             year = futures[future]
@@ -427,7 +474,7 @@ def main() -> int:
     if przyrostowy and not api_errors:
         brak = sorted({(y, p) for *_, y, p, _e, _z in claims
                        if p not in metadata[y] and f"{y}/{p}" not in tytuly})
-        with ThreadPoolExecutor(max_workers=8) as pool:
+        with ThreadPoolExecutor(max_workers=WATKI) as pool:
             futures = {pool.submit(fetch_item, y, p): (y, p) for y, p in brak}
             for future in as_completed(futures):
                 y, p = futures[future]
@@ -444,6 +491,8 @@ def main() -> int:
     if api_errors:
         for year, exc in sorted(api_errors, key=lambda e: str(e[0])):
             print(f"API_ERROR\t{year}\t{exc}")
+        if BEZPIECZNIK.awaria.is_set():
+            print("ELI_NIEDOSTEPNE\taktualność t.j. NIE została sprawdzona; powtórz, gdy ELI odpowiada")
         return 2
     for *_, y, p, _e, _z in claims:
         if p in metadata[y]:

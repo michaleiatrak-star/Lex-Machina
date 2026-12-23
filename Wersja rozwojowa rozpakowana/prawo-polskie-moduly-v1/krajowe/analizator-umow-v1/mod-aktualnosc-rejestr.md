@@ -49,7 +49,7 @@ Użytkownik może pisać starym lub potocznym terminem. Przetłumacz go na obecn
 | „JDG jest zawsze przedsiębiorcą” / przedsiębiorca na prawach konsumenta | oświadczenie o zawodowym (lub nie) charakterze umowy, bez warunku zawarcia | 2025-11-27 | art. 385^5 § 1^1 KC, Dz.U. 2025 poz. 1172 |
 | umowa śmieciowa, „B2B zamiast etatu” | umowa zlecenia / o dzieło / o świadczenie usług; test art. 22 § 1^1 KP; decyzja inspektora PIP stwierdzająca stosunek pracy | 2026-07-08 (PIP) | Dz.U. 2026 poz. 473 |
 | układ zbiorowy z działu XI KP | ustawa o układach zbiorowych pracy i porozumieniach zbiorowych | 2025-12-13 | Dz.U. 2025 poz. 1661 |
-| ustawa o promocji zatrudnienia, urząd pracy | ustawa o rynku pracy i służbach zatrudnienia | 2025 | Dz.U. 2025 poz. 620 |
+| ustawa o promocji zatrudnienia, urząd pracy | ustawa o rynku pracy i służbach zatrudnienia | 2025 | Dz.U. 2025 poz. 620; t.j. Dz.U. 2026 poz. 1575 |
 | Prawo telekomunikacyjne | Prawo komunikacji elektronicznej | 2024-11-10 | Dz.U. 2024 poz. 1221 |
 | studium uwarunkowań, WZ zawsze | plan ogólny gminy; studia straciły moc | 2026-08-31 / 2026-09-01 | Dz.U. 2026 poz. 781 (wpis b2c) |
 | rejestr klauzul niedozwolonych UOKiK | skutki wpisów do rejestru wygasły | 2026-04-17 | art. 9 ustawy Dz.U. 2015 poz. 1634 |

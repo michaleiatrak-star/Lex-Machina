@@ -137,7 +137,9 @@ przez ten punkt przepuścić**.
 ### 🔑 USTALENIE KLUCZOWE MODUŁU
 
 > W całym katalogu istnieje **dokładnie jedna** pozycja bez pułapu
-> kwotowego: **pkt 26**. Każda oferta obiecująca obniżkę rzędu
+> kwotowego dająca się zastosować do bieżącego wynagradzania całej załogi:
+> **pkt 26** (inne pozycje bez kwoty, np. pkt 1a, 2, 3, 22, 29, wiąże
+> konkretne zdarzenie, cel albo krąg osób). Każda oferta obiecująca obniżkę rzędu
 > kilkunastu–kilkudziesięciu procent — niezależnie od nazwy produktu
 > (tokeny, kafeteria, „program benefitowy", „system motywacyjny",
 > „pracowniczy program oszczędnościowy") — **musi** przechodzić przez
@@ -165,8 +167,10 @@ w pierwszej kolejności.
 
 - § 5 ust. 1 → praca nakładcza, funkcjonariusze SCS, osoby pracujące
   odpłatnie w czasie pozbawienia wolności.
-- § 5 ust. 2 → **zleceniobiorcy i umowy o świadczenie usług** oraz
-  **członkowie rad nadzorczych** wynagradzani z tytułu funkcji.
+- § 5 ust. 2 → **zleceniobiorcy i umowy o świadczenie usług** (także
+  agencja), członkowie rolniczych spółdzielni produkcyjnych i spółdzielni
+  kółek rolniczych oraz **członkowie rad nadzorczych** wynagradzani z
+  tytułu funkcji (stosuje się § 2–4, bez § 1).
 
 ⚠️ Rozszerza to zasięg schematu, ale **w identycznym stopniu rozszerza
 podstawę ewentualnej decyzji wymiarowej**.
@@ -245,7 +249,7 @@ i z podstawy jego przyszłych świadczeń. Innego źródła nie ma.
 
 ---
 
-## 5. PKT 26 — CZTERY PRZESŁANKI KUMULATYWNE
+## 5. PKT 26 — PIĘĆ PRZESŁANEK KUMULATYWNYCH
 
 Brzmienie: *korzyści materialne wynikające z układów zbiorowych pracy,
 regulaminów wynagradzania lub przepisów o wynagradzaniu, a polegające na
@@ -258,7 +262,9 @@ częściowo odpłatnych przejazdów środkami lokomocji.*
        ⛔ przelew na konto nigdy nie spełni tej przesłanki
 □ P2 — ŹRÓDŁO W AKCIE PRAWA PRACY (UZP / regulamin wynagradzania /
        przepisy o wynagradzaniu — art. 9 KP)
-       ⛔ nie decyzja zarządu; ⛔ nie sama DELEGACJA do jej podjęcia
+       ⛔ nie decyzja zarządu niebędąca aktem z art. 9 KP (por. SN I PK 194/07:
+          system premii przyjęty uchwałą zarządu JEST źródłem prawa pracy);
+       ⛔ nie sama DELEGACJA do jej podjęcia
        ✅ dopuszczalna forma: uchwała wspólników (SN II UK 337/09)
 □ P3 — UPRAWNIENIE DO ZAKUPU PO CENIE NIŻSZEJ NIŻ DETALICZNA
        → musi istnieć realna cena detaliczna I realny zakup przez pracownika
@@ -331,7 +337,10 @@ składkowy:
                    → „uporczywość" = wielokrotność/długotrwałość;
                      schemat stosowany co miesiąc przez lata = definicja
     zbieg: art. 218 § 1a w zb. z art. 219 w zw. z art. 11 § 2 KK
-    ⚠️ ZUS ma status POKRZYWDZONEGO w takim postępowaniu (art. 49 § 3 KPK)
+    ⚠️ status ZUS jako POKRZYWDZONEGO oceniaj z art. 49 § 1–2 KPK
+       (bezpośrednie naruszenie dobra); § 3 dotyczy zakładu ubezpieczeń
+       tylko w zakresie, w jakim pokrył szkodę lub ma ją pokryć; prawa
+       pokrzywdzonego przy art. 218–221 KK może wykonywać PIP (§ 3a)
 
 [5] PRACOWNICZA (najczęściej pomijana w ofertach)
     obniżona podstawa ⇒ niższy zasiłek chorobowy, macierzyński,

@@ -55,16 +55,14 @@ brak ekwiwalentu:
   kasacyjną, utrzymał karę umowną za naruszenie nieodpłatnego zakazu konkurencji
   po ustaniu umowy o świadczenie usług (art. 750 KC). Kluczowa teza: strony mogą
   dowolnie kształtować kwestię odpłatności zakazu, a nawet całkowicie ją wyłączyć —
-  brak regulacji ustawowej analogicznej do art. 101² KP świadczy o woli ustawodawcy
-  dopuszczenia szerokiej swobody kontraktowej w tym zakresie.
-- SN, wyrok z 23.05.2013, IV CSK 658/12 — zweryfikowano istnienie na SAOS (sygn.,
-  data, skład orzekający potwierdzone). Cytowany zgodnie w wielu niezależnych
-  źródłach (kancelarie, portale prawnicze) jako współźródło nurtu liberalnego:
-  wola stron może uzasadniać nieekwiwalentność ich sytuacji prawnej — jeśli strony
-  umówiły się na brak odszkodowania, a nie ma rażącej dysproporcji, taka umowa
-  jest skuteczna. Pełna treść uzasadnienia DO SAMODZIELNEJ WERYFIKACJI przed
-  cytowaniem dosłownej tezy w piśmie procesowym (zweryfikowano na tym etapie
-  metadane orzeczenia, nie pełny tekst uzasadnienia).
+  brak w KC szczegółowej regulacji tego stosunku świadczy o woli ustawodawcy
+  dopuszczenia szerokiej swobody kontraktowej. SN wziął pod uwagę, że obie strony były
+  przedsiębiorcami, a zleceniobiorca nie był słabszą stroną.
+- SN, wyrok z 23.05.2013, IV CSK 658/12 — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23.
+  NIE dotyczy zakazu konkurencji (zwrot dofinansowania ARiMR). Tylko pomocniczo,
+  do art. 353¹ KC: nieekwiwalentność sytuacji stron co do zasady nie wymaga
+  usprawiedliwienia, skoro wyraża ich wolę; umowa widocznie krzywdząca, narzucona
+  przez wykorzystanie silniejszej pozycji, może naruszać zasady współżycia społecznego.
 - SA Białystok, wyrok z 13.09.2017, I ACa 219/17 — zweryfikowano na
   orzeczenia.bialystok.sa.gov.pl. Wprost określa pogląd liberalny jako "przeważający
   obecnie w judykaturze"; utrzymał nieodpłatny zakaz konkurencji (w trakcie i po
@@ -373,11 +371,11 @@ ROZRÓŻNIENIE KLUCZOWE (dwa różne skutki prawne):
     — silniejszy, pewniejszy argument obrony niż przy zwykłym "zbyt długim"
     zakazie
 
-PODSTAWA — KONKRETNE ORZECZENIE (zweryfikuj przed cytowaniem w piśmie):
+PODSTAWA — KONKRETNE ORZECZENIE (✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23):
   SN, wyrok z 2.10.2003, sygn. I PK 453/02 (MoP 2004, Nr 10, s. 1):
-  "nie dochodzi do ustanowienia zakazu konkurencji po ustaniu stosunku
-  pracy w razie pominięcia w umowie postanowienia określającego czas
-  trwania tego zakazu" — czyli brak wskazania okresu = zakaz W OGÓLE
+  "Nie dochodzi do ustanowienia zakazu działalności konkurencyjnej po
+  ustaniu stosunku pracy w razie pominięcia w umowie postanowienia
+  określającego czas trwania tego zakazu" — czyli brak wskazania okresu = zakaz W OGÓLE
   NIE POWSTAŁ, a nie tylko "jest wadliwy".
 
 ZASTOSOWANIE DO UoP (art. 101² KP):

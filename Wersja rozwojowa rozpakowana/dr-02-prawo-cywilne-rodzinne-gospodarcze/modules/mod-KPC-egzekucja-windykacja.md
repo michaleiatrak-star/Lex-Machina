@@ -145,7 +145,7 @@ Wniosek o klauzulę (art. 781 KPC):
       • Odpis tytułu egzekucyjnego (jeśli potrzebny) → 6 zł/strona
   → Zażalenie na postanowienie o klauzuli: tydzień (art. 394 § 2); dla dłużnika biegnie od doręczenia zawiadomienia o wszczęciu egzekucji (art. 795 § 2)
     ⛔ ADRESAT — PUŁAPKA: mimo literalnego brzmienia "sąd drugiej instancji"
-    w art. 795 §2, zażalenie jest w rzeczywistości POZIOME (SN, uchwała
+    w art. 795 §2¹, zażalenie jest w rzeczywistości POZIOME (SN, uchwała
     III CZP 58/20 z 20.08.2021) — rozpoznaje INNY SKŁAD TEGO SAMEGO sądu
     rejonowego, za pośrednictwem sądu, który wydał postanowienie. Pełny
     wzorzec: `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md` (dodano 2026-08-20, F-13)
@@ -284,14 +284,20 @@ Wniosek o obniżenie opłaty (art. 48 u.k.k.):
 ### Skarga na czynności komornika (art. 767 KPC)
 
 ```
-Uprawniony: dłużnik, wierzyciel, osoba trzecia której prawa naruszono
+Uprawniony: strona lub inna osoba, której prawa naruszono bądź zagrożono (§ 2)
 Przedmiot: czynność komornika naruszająca przepisy postępowania
            ALBO zaniechanie dokonania czynności
 
-Termin: 7 dni od dowiedzenia się o czynności
-        Zaniechanie: brak terminu zawitego
+Termin (§ 4): tydzień od dokonania czynności (obecny albo zawiadomiony o jej
+        terminie); inaczej od zawiadomienia o dokonaniu, a bez zawiadomienia
+        od powzięcia wiadomości
+        Zaniechanie: tydzień od dnia, w którym skarżący dowiedział się,
+        że czynność miała być dokonana
+        (KOREKTA 2026-12-23: było „zaniechanie: brak terminu zawitego”;
+        t.j. 2026/468, art. 767 § 4)
+Wnosi się do komornika, który dokonał czynności lub jej zaniechał (§ 5)
 
-Sąd: SR przy którym działa komornik
+Sąd: SR właściwy ze względu na siedzibę kancelarii komornika (§ 1)
 Opłata: 50 zł (weryfikuj aktualny art. 25 KSCU)
 
 ⚠️ Skarga NIE służy do kwestionowania zasadności egzekucji

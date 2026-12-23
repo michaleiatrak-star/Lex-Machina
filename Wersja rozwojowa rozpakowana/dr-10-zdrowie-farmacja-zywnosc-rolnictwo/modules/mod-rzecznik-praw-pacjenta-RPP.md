@@ -27,9 +27,8 @@ merytorycznej treści o jego kompetencjach i procedurze.
 
 ```
 □ Rzecznik Praw Pacjenta — centralny organ administracji rządowej
-□ RZECZNIK i JEGO ZASTĘPCY NIE MOGĄ prowadzić działalności NIEDAJĄCEJ
-  SIĘ POGODZIĆ ze sprawowanym urzędem (gwarancja niezależności/
-  bezstronności)
+□ Powołuje, odwołuje i nadzoruje go PREZES RADY MINISTRÓW — to NIE organ niezależny jak RPO
+□ RZECZNIK i JEGO ZASTĘPCY NIE MOGĄ prowadzić działalności NIEDAJĄCEJ SIĘ POGODZIĆ z urzędem
 □ RZECZNIK MOŻE zwrócić się do RZECZNIKA PRAW OBYWATELSKICH lub
   RZECZNIKA PRAW DZIECKA o podjęcie działań z zakresu ICH kompetencji
   — MECHANIZM współpracy między rzecznikami przy zbiegu kompetencji
@@ -54,9 +53,8 @@ merytorycznej treści o jego kompetencjach i procedurze.
      im ŚRODKÓW PRAWNYCH (bez własnego postępowania)
   3) PRZEKAZAĆ sprawę WEDŁUG WŁAŚCIWOŚCI (innemu organowi)
   4) NIE PODJĄĆ sprawy (zawiadamiając o tym wnioskodawcę)
-□ ⭐ ODWOŁANIE od odmowy podjęcia sprawy: WNIOSEK o PONOWNE
-  ROZPATRZENIE — art. 127 §3 KPA STOSUJE SIĘ ODPOWIEDNIO; PRZY
-  UTRZYMANIU w mocy — SKARGA do SĄDU ADMINISTRACYJNEGO
+□ ⭐ Wniosek o PONOWNE ROZPATRZENIE i SKARGA do WSA przysługują od rozstrzygnięcia o NIESTWIERDZENIU
+  naruszenia praw pacjenta (art. 53 ust. 3–3a) — nie od samego niepodjęcia sprawy
 ```
 
 ### Z URZĘDU (bez wniosku)
@@ -139,15 +137,15 @@ ZAJĘTYM stanowisku
 ## 5. CHARAKTER PRAWNY — CO RZECZNIK MOŻE, A CZEGO NIE MOŻE
 
 ```
-□ Rzecznik NIE WYDAJE decyzji ADMINISTRACYJNEJ sensu stricto (poza
-  decyzją w sprawie WNIOSKU o wszczęcie postępowania) — jego
-  "wystąpienie" po stwierdzeniu naruszenia to INSTRUMENT PERSWAZYJNY/
-  OPINIODAWCZY, NIE władczy nakaz
-□ ⭐ Rzecznik NIE MOŻE SAMODZIELNIE ukarać placówki/lekarza — MOŻE
-  jedynie ŻĄDAĆ wszczęcia postępowania DYSCYPLINARNEGO (przed IZBĄ
-  LEKARSKĄ/PIELĘGNIAREK, patrz `mod-ustawa-medyczne-szczegolowy.md`
-  DR-10 dla ODPOWIEDZIALNOŚCI zawodowej) lub zwrócić się do organu
-  NADRZĘDNEGO
+□ SPRAWA INDYWIDUALNA: "wystąpienie" po stwierdzeniu naruszenia NIE jest władczym nakazem; adresat musi
+  jednak odpowiedzieć w 30 dni; Rzecznik może żądać wszczęcia postępowania dyscyplinarnego
+□ ⭐ DECYZJE ADMINISTRACYJNE Rzecznika — ma realne środki władcze:
+  □ praktyki naruszające ZBIOROWE prawa pacjentów: uznanie praktyki i nakaz zaniechania
+    (art. 59, 64); decyzja ostateczna, skarga do WSA
+  □ KARA do 500 000 zł za niewykonanie działań nakazanych decyzją (art. 68)
+  □ KARA do 50 000 zł za nieprzekazanie żądanych dokumentów i informacji (art. 69)
+  □ ŚWIADCZENIE KOMPENSACYJNE z Funduszu Kompensacyjnego Zdarzeń Medycznych (art. 67z i n.)
+□ W sprawach CYWILNYCH o naruszenie praw pacjenta działa na prawach prokuratora (art. 55)
 □ Postępowanie przed Rzecznikiem jest NIEZALEŻNE i RÓWNOLEGŁE wobec:
   postępowania CYWILNEGO (odszkodowanie/zadośćuczynienie za błąd
   medyczny), postępowania KARNEGO, postępowania DYSCYPLINARNEGO
@@ -166,9 +164,8 @@ ZAJĘTYM stanowisku
 □ Czy sprawa dotyczy JEDNEGO pacjenta czy WIĘKSZEJ LICZBY — jeśli
   druga sytuacja, sprawdź czy KWALIFIKUJE się jako praktyka
   naruszająca ZBIOROWE prawa pacjentów (odrębny reżim)
-□ Czy klient OCZEKUJE, że Rzecznik "UKARZE" placówkę — WYJAŚNIJ, że
-  Rzecznik może jedynie WYSTĄPIĆ/ŻĄDAĆ wszczęcia postępowania
-  dyscyplinarnego, NIE orzeka sam kar
+□ Czy klient OCZEKUJE, że Rzecznik "UKARZE" placówkę — w sprawie indywidualnej tylko wystąpienie i żądanie
+  postępowania dyscyplinarnego; kary pieniężne dotyczą praktyk zbiorowych i odmowy dokumentów
 □ Czy WARTO równolegle rozważyć INNE ścieżki (pozew cywilny o
   odszkodowanie, zawiadomienie o przestępstwie, skarga do NFZ) —
   postępowanie przed Rzecznikiem NIE WYKLUCZA tych ścieżek

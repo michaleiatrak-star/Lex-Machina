@@ -50,7 +50,7 @@
 
 | Akt | Metryka ISAP zweryfikowana | Status roboczy systemu | Uwagi wdrożeniowe |
 |---|---:|---|---|
-| Kodeks pracy | Dz.U. 2025 poz. 277; tekst ujednolicony ISAP `D19740141Lj.pdf`, opracowanie z 16.04.2026 | aktualny na dzień audytu z wymogiem sprawdzenia zmian 2026 | szczególnie sprawdzać zmiany PIP i ZFŚS |
+| Kodeks pracy | Dz.U. 2026 poz. 1245 t.j. (stan na 27.08.2026; ELI 2026-12-23) | aktualny na dzień audytu z wymogiem sprawdzenia zmian 2026 | szczególnie sprawdzać zmiany PIP i ZFŚS |
 | Kodeks spółek handlowych | tekst ujednolicony ISAP `D20001037Lj.pdf`, opracowanie z 12.03.2026; widoczne zmiany 2025 i 2026 | wymaga sprawdzania wejścia zmian dla spółek | istotne przy zarządzie, KRS, odpowiedzialności, transformacjach |
 | Ustawa o ochronie konkurencji i konsumentów | Dz.U. 2025 poz. 1714 | aktualny na dzień audytu | moduł UOKiK/regulacyjny |
 | Prawo energetyczne | Dz.U. 2026 poz. 43; tekst ujednolicony ISAP `D19970348Lj.pdf` | aktualny na dzień audytu | sprawy URE, taryfy, przyłączenia, koncesje |
@@ -78,7 +78,7 @@
 |---|---:|---|---|
 | Ustawa o cudzoziemcach | Dz.U. 2025 poz. 1079; po t.j. widoczna zmiana Dz.U. 2025 poz. 1794 | wymaga sprawdzenia przepisów przejściowych | pobyt, powrót, wydalenie, zezwolenia |
 | Ustawa o ochronie danych osobowych | tekst ujednolicony ISAP `D20181000Lj.pdf` | wymaga sprawdzenia Dz.U. przed cytowaniem | postępowanie przed UODO + RODO |
-| Ustawa o pomocy społecznej | Dz.U. 2025 poz. 1214; tekst ujednolicony ISAP z późniejszymi zmianami 2025/2026 | wymaga sprawdzenia aktualnego ujednolicenia | zasiłki, DPS, świadczenia, odwołania SKO/WSA |
+| Ustawa o pomocy społecznej | Dz.U. 2026 poz. 639 t.j. (stan na 28.04.2026; ELI 2026-12-23) | wymaga sprawdzenia aktualnego ujednolicenia | zasiłki, DPS, świadczenia, odwołania SKO/WSA |
 
 ---
 

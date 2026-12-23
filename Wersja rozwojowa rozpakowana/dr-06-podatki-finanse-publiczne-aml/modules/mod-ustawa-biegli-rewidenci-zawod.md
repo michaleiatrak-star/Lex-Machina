@@ -56,8 +56,8 @@ rewidentów oraz "atestacja sprawozdawczości zrównoważonego rozwoju"
 ```
 1. Samorząd: Polska Izba Biegłych Rewidentów (PIBR) — Krajowa Rada Biegłych
    Rewidentów. Lista biegłych rewidentów i firm audytorskich prowadzona przez
-   PIBR; nadzór publiczny: Komisja Nadzoru Audytowego (KNA) / PANA — weryfikuj
-   aktualną strukturę nadzoru w ISAP (organ nadzoru był reformowany).
+   nadzór publiczny: Polska Agencja Nadzoru Audytowego (PANA), od 2020 r. w miejsce KNA.
+   Prowadzącego listę i zakres nadzoru odczytaj z aktualnego t.j.
 
 2. Zakres czynności biegłego rewidenta (art. 3 ustawy — weryfikuj aktualne
    brzmienie):
@@ -103,16 +103,9 @@ NAKŁADAJĄCE SIĘ reformy UE (⚠️ NIE MYLIĆ):
     mikroprzedsiębiorstw): PIERWOTNIE 2027 r. (za 2026) →
     PRZESUNIĘTA na **2029 R. (ZA 2028 R.)** — ok. 100 jednostek
 
-⭐⭐⭐ ZAWĘŻENIE ZAKRESU NA PRZYSZŁOŚĆ (Omnibus I) — OD raportowania
-  ZA lata OBROTOWE rozpoczynające SIĘ od 1.01.2027: OBOWIĄZEK
-  MAJĄ mieć TYLKO NAJWIĘKSZE firmy — **POWYŻEJ 1000 PRACOWNIKÓW**
-  ORAZ spełniające PRÓG przychodowy — ⚠️ RÓŻNE ŹRÓDŁA podają
-  RÓŻNIĄCE się KONKRETNE progi przychodowe (jedno: "obrót NETTO
-  >50 MLN EUR", inne: "obrót POWYŻEJ 450 MLN EUR") — NIE
-  ROZSTRZYGNIĘTO w tej sesji, KTÓRA wartość jest OSTATECZNIE
-  poprawna — MOŻLIWE, że RÓŻNE progi DOTYCZĄ różnych KRYTERIÓW
-  (np. próg UE vs. próg zaimplementowany KRAJOWO) — SPRAWDŹ
-  DOKŁADNIE przed cytowaniem KONKRETNEJ liczby w sprawie
+⭐⭐⭐ ZAWĘŻENIE ZAKRESU (Omnibus I, dyrektywa (UE) 2026/470, motyw 7) — ŁĄCZNIE: przychody netto
+  ze sprzedaży PONAD 450 000 000 EUR ORAZ średnio PONAD 1000 pracowników w roku obrotowym.
+  Próg „50 mln EUR” jest nieaktualny. Datę i krajowe brzmienie sprawdź w ustawie o rachunkowości
 
 ⭐ DOBROWOLNE ZWOLNIENIE dla PODMIOTÓW "wypadających" Z nowego,
   ZAWĘŻONEGO zakresu: jednostki, KTÓRE wcześniej SPEŁNIAŁY stare

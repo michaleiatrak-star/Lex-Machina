@@ -76,7 +76,7 @@ Punktacja wynika z: (1) wskaźników liczebności zwierzyny, (2) czynników
 rozporządzenie ministra właściwego ds. środowiska (art. 26a ust. 4).
 
 **Znaczenie praktyczne dla kancelarii:** kategoria obwodu przekłada się
-bezpośrednio na wysokość czynszu dzierżawnego (art. 31 — zob. § 5) i bywa
+bezpośrednio na wysokość czynszu dzierżawnego (art. 30 ust. 2a — zob. § 7) i bywa
 przedmiotem sporu przy zmianie kategorii w trakcie trwania dzierżawy.
 
 ---
@@ -213,16 +213,17 @@ hodowli zwierzyny) — do potwierdzenia przy sprawie.
 - **Okres dzierżawy: nie krótszy niż 10 lat.**
 - **Rozwiązanie umowy** następuje w razie: (1) wyłączenia obwodu z
   wydzierżawienia, (2) rozwiązania koła łowieckiego, (3) zgodnego
-  oświadczenia stron.
+  oświadczenia stron (art. 29a ust. 2); wypowiedzenie bez zachowania
+  terminów — art. 29a ust. 2a.
 - **Rozliczenie przy zmianie dzierżawcy/podziale obwodu** (ust. 4):
   zwrot nadpłaconego czynszu dzierżawnego oraz nakładów na
   zagospodarowanie poniesionych w ostatnich **2 latach** przed zmianą.
 
-**Art. 29a — elementy umowy dzierżawy.** ⚠️ [NIEWERYFIKOWANE] pełna lista
-elementów obligatoryjnych umowy — potwierdzone źródłowo jedynie, że
-umowa "w szczególności powinna zawierać: 1) numer obwodu [...]" — reszta
-katalogu do uzupełnienia przy sprawie wymagającej analizy konkretnej
-umowy dzierżawy.
+**Art. 29a — elementy umowy dzierżawy.** Umowa powinna
+zawierać w szczególności (ust. 1): numer i powierzchnię obwodu, obszar gruntów
+leśnych i polnych, kategorię obwodu, wysokość czynszu i termin płatności,
+obowiązki stron, zasady zastosowania odstrzału zastępczego, sposób i terminy
+rozliczeń przy rozwiązaniu umowy.
 
 **Art. 29b — delegacja.** Minister właściwy ds. środowiska określa w
 rozporządzeniu tryb składania wniosków o dzierżawę obwodów łowieckich.
@@ -237,16 +238,14 @@ dzierżawcę — ⚠️ [NIEWERYFIKOWANE] dokładny mechanizm i wysokość
 partycypacji w kosztach ochrony lasu; do zweryfikowania przy sprawie
 (potencjalny punkt sporny między nadleśnictwem a kołem łowieckim).
 
-**Art. 31 — sposób ustalania i podział czynszu.**
-- Czynsz dzierżawny ustala się **w zależności od kategorii obwodu**
+**Art. 30 ust. 2a i art. 31 — sposób ustalania i podział czynszu.**
+- Czynsz dzierżawny ustala się (art. 30 ust. 2a) **w zależności od kategorii obwodu**
   (art. 26a), mnożąc liczbę hektarów obszaru dzierżawionego obwodu przez
   równowartość pieniężną **żyta**, stosując wskaźnik przeliczeniowy
   **nie wyższy niż 0,07 q żyta za 1 ha**.
-- ⚠️ [NIEWERYFIKOWANE] dokładny mechanizm podziału czynszu między
-  podmioty uprawnione (właściciele gruntów rolnych/leśnych wchodzących w
-  skład obwodu) — do ustalenia przy sprawie; sygnalizowane w tytule
-  artykułu ("Podział czynszu dzierżawnego"), ale treść nie w pełni
-  zweryfikowana źródłowo w tej sesji.
+- Podział (art. 31): wydzierżawiający rozlicza czynsz między nadleśnictwa
+  (powierzchnia państwowych gruntów leśnych) i gminy (pozostała powierzchnia
+  obwodu). Właściciele gruntów nie uczestniczą w podziale czynszu.
 
 ---
 
@@ -333,7 +332,7 @@ uprawie (46 i n.)? Odpowiedź determinuje właściwy moduł i pozwanego.
    gatunków, hodowla rodzimych gatunków, hodowla gatunków pożytecznych w
    biocenozach leśnych, szkolenia). Prowadzący: PGL Lasy Państwowe, PZŁ,
    instytucje naukowo-dydaktyczne, inne jednostki prowadzące takie ośrodki
-   przed wejściem ustawy w życie (1995). Prawo prowadzenia — niezbywalne.
+   do dnia wejścia ustawy w życie (17.02.1996). Prawo prowadzenia — niezbywalne.
    Ust. 4: minister określa w rozporządzeniu szczegółowe zasady przekazania
    w zarząd (metryka rozporządzenia — NIE ustalona w tej sesji, osobny
    punkt do dociągnięcia).
@@ -344,8 +343,9 @@ uprawie (46 i n.)? Odpowiedź determinuje właściwy moduł i pozwanego.
    — lista **częściowa**). Ust. 2: umowa rozwiązuje się przy (1) wyłączeniu
    z wydzierżawiania, (2) rozwiązaniu koła, (3) zgodnym oświadczeniu stron.
    Ust. 2a: wydzierżawiający może wypowiedzieć bez zachowania terminów przy
-   niezrealizowaniu ≥80% planu pozyskania zwierzyny grubej przez 3 kolejne
-   lata, albo przy negatywnej ocenie gospodarki łowieckiej przez PZŁ.
+   nieusprawiedliwionym niezrealizowaniu planu na poziomie co najmniej 80%
+   minimalnej liczby zwierzyny grubej w każdym z 3 kolejnych łowieckich lat
+   gospodarczych, albo przy negatywnej ocenie gospodarki łowieckiej przez PZŁ.
    ⭐ **Bonus — realne orzeczenie odnalezione i zweryfikowane w RZĄD 1:**
    **IX Ca 408/23** (orzeczenia.ms.gov.pl, Portal Orzeczeń Sądów
    Powszechnych) — dzierżawa obwodu łowieckiego to stosunek o charakterze

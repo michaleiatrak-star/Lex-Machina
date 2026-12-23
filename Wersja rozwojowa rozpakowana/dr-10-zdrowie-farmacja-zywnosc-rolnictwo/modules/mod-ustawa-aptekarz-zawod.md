@@ -35,10 +35,11 @@ Ustawa o izbach aptekarskich (z 19.04.1991):
 
 Powiązane (kontekst — patrz mod-PrFarm-* dla treści):
   Prawo farmaceutyczne — DR-10/mod-PrFarm-prawo-farmaceutyczne
-  Ustawa o zawodzie farmaceuty (jeśli odrębna od ustawy o izbach aptekarskich)
-    — WERYFIKUJ online, czy istnieje osobna "ustawa o zawodzie farmaceuty"
-    z 2020 r. i jej aktualny t.j. (możliwy odrębny akt regulujący zakres
-    czynności zawodowych farmaceuty, niezależny od ustawy o izbach)
+  Ustawa z 10.12.2020 o zawodzie farmaceuty — t.j. Dz.U. 2025 poz. 608, ODRĘBNA od ustawy
+    o izbach: uzyskiwanie prawa wykonywania zawodu, wykonywanie zawodu, ustawiczny rozwój
+    zawodowy (art. 1); opieka farmaceutyczna, usługi i zadania zawodowe (art. 4);
+    kwalifikacje (art. 5); ochrona tytułu „farmaceuta” (art. 20); samodzielność aptekarza,
+    brak związania poleceniem służbowym (art. 35)
 ```
 
 ---
@@ -172,7 +173,7 @@ web_search: "ustawa o zawodzie farmaceuty 2020 tekst jednolity isap"
   mod-PrFarm-*)?
 □ Jeśli sprawa dotyczy opinii izby w postępowaniu zezwoleniowym (apteka/
   hurtownia) — czy zastosowano OBA moduły (ten + mod-PrFarm-*)?
-□ Czy sprawdzono istnienie odrębnej "ustawy o zawodzie farmaceuty" (2020)
+□ Czy przy uprawnieniach i zadaniach zastosowano ustawę o zawodzie farmaceuty (Dz.U. 2025 poz. 608)
   i jej relację do ustawy o izbach aptekarskich?
 □ Czy każde brzmienie przepisu zweryfikowane online — żadnych cytatów
   z pamięci?

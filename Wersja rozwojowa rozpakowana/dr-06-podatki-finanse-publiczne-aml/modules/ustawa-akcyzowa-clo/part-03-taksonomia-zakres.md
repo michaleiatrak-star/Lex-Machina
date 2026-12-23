@@ -160,7 +160,7 @@ potwierdzający, że temat skażonego alkoholu POZOSTAJE aktywny).
 | ⚠️ Podatek/opłata cukrowa (napoje słodzone) | ✅ ROZSTRZYGNIĘTE 2026-08-11 (8+ zgodnych źródeł, grudzień 2025): Prezydent Karol Nawrocki ZAWETOWAŁ W CAŁOŚCI nowelizację ustawy o zdrowiu publicznym + ustawy o PIT, która miała podnieść: opłatę STAŁĄ z 0,50 na 0,70 zł/l, opłatę ZMIENNĄ (za cukier >5g/100ml) z 0,05 na 0,10 zł/g, oraz PUŁAP maksymalny z 1,2 na 1,8 zł/l — WETO objęło CAŁY pakiet zmian, NIE tylko część — AKTUALNE stawki POZOSTAJĄ: 0,50 zł/l (podstawowa) + 0,05 zł/g (zmienna), pułap 1,2 zł/l | Ustawa o zdrowiu publicznym |
 | Akcyza alkoholowa — ⚠️ ZWIĄZANE z wetem wyżej | ✅ ROZSTRZYGNIĘTE 2026-08-11: Prezydent RÓWNOLEGLE zawetował ODRĘBNĄ nowelizację ustawy akcyzowej, która miała PODNIEŚĆ skalę podwyżki 2026 r. z bazowych 5% do 15% (i 2027 r. z zapowiadanych 5% do 10%) — ⭐⭐ KLUCZOWE: weto NIE ZATRZYMUJE wzrostu cen w ogóle — BAZOWA podwyżka **5% w 2026 r.** (uchwalona WCZEŚNIEJ, odrębną ustawą, NIEOBJĘTA tym wetem) NADAL OBOWIĄZUJE — zawetowano WYŁĄCZNIE DODATKOWĄ nadwyżkę ponad te 5% — STAWKI piwa/wina/spirytusu W TABELI WYŻEJ już PRAWIDŁOWO odzwierciedlają TĘ bazową podwyżkę 5% (potwierdzone matematycznie: 222×1,05=233,1≈233 zł wino; 10,92×1,05=11,466≈11,47 zł piwo). ⚠️ Od 1.01.2027 stawki alkoholowe podnosi odrębna ustawa z 22.10.2026 [OD 2027-01-01: 2026/1540] — wartości w wierszach wyżej (odczyt ELI 2026-12-22) |
 | Energia elektryczna | 5,00 zł/MWh (3,00 zł/MWh — zużycia z ust. 3a) | art. 89 ust. 3 i 3a u.p.a. |
-| Samochody osobowe (>2000 cm³) | 18,6% podstawy | art. 105 u.p.a. |
+| Samochody osobowe (>2000 cm³) | 18,6% podstawy; pozostałe 3,1%; hybrydy z art. 105: 9,3% (2000–3500 cm³), 1,55% (do 2000 cm³) | art. 105 u.p.a. |
 
 > ⚠ **T.j. drukuje w art. 93–97, 99–99cd stawki docelowe, a na lata przejściowe stosuje się art. 165a–165c** — dla 2026 r. nie cytuj samego art. 93–99cd. Zawsze weryfikuj aktualną tabelę na:
 > https://www.podatki.gov.pl/akcyza/stawki-akcyzy/
@@ -168,7 +168,7 @@ potwierdzający, że temat skażonego alkoholu POZOSTAJE aktywny).
 ### Podatnicy akcyzy (art. 13 u.p.a.)
 
 - Podmiot prowadzący **skład podatkowy** (produkcja, przetwarzanie, magazynowanie)
-- **Zarejestrowany odbiorca** (import zwolniony z procedury zawieszenia poboru)
+- **Zarejestrowany odbiorca** (nabycie wewnątrzwspólnotowe wyrobów wysłanych w procedurze zawieszenia poboru akcyzy)
 - **Importer** (wwóz spoza UE)
 - **Nabywca wewnątrzwspólnotowy** (nabycie z innego kraju UE)
 

@@ -368,9 +368,9 @@ PRZEPISY PRZEJŚCIOWE (art. 2 ustawy 2026/1518):
   → ust. 2 — takie postępowania dotyczące reklamy placówek obrotu pozaaptecznego
     w zakresie produktów leczniczych — przepisy dotychczasowe
 
-KONTEKST (wcześniejsza wersja modułu; niezweryfikowane w ELI): wyrok TSUE C-200/2024
-  z 19.06.2025 (zakaz reklamy aptek a dyrektywa 2000/31/WE i art. 49 TFUE) — sygnaturę,
-  datę i tezę sprawdź w EUR-Lex/CURIA przed powołaniem.
+KONTEKST: wyrok TSUE C-200/24 Komisja/Polska (ECLI:EU:C:2025:459)
+  z 19.06.2025 (zakaz reklamy aptek a dyrektywa 2000/31/WE i art. 49, 56 TFUE; uchybienie zobowiązaniom) — potwierdzony
+  w EUR-Lex 2026-12-23; sentencję odczytaj przed cytowaniem.
 ```
 
 ## REFUNDACJA I CENY
@@ -466,5 +466,5 @@ oficjalny footnote obwieszczenia z 17.04.2026 wymienia dokładnie te same
 (ustawa o zdrowiu zwierząt — poza zakresem treści tego modułu, dotyczy
 weterynarii). Brak rozbieżności, treść modułu aktualna.
 *URPL: urpl.gov.pl | GIF: gif.gov.pl | NIA: nia.org.pl*
-*Projekt UDER114: legislacja.rcl.gov.pl | TSUE C-200/2024: curia.europa.eu*
+*Projekt UDER114: legislacja.rcl.gov.pl | TSUE C-200/24: curia.europa.eu*
 *Weryfikacja: 22.05.2026 — zakaz cytowania przepisów z pamięci*

@@ -39,7 +39,7 @@
 >
 > **⚠️ AUDYT 2026-08-13 — 4 luki uzupełnione** (zgodnie z ZASADĄ 7
 > OUTPUT-COMPLETENESS, audyt-systemu-v4): art. 106/106a (współdziałanie
-> organów, Dział II Rozdz. 5a), art. 189g-189k (przedawnienie/zaległość/
+> organów, Dział II Rozdz. 7), art. 189g-189k (przedawnienie/zaległość/
 > ulgi kar administracyjnych, Dział IVa), art. 265-267 (ściąganie
 > należności, odpowiedzialność pracownika, zwolnienie strony, Dział IX),
 > art. 22 §3 (katalog podmiotów uprawnionych do wniosku o rozpatrzenie
@@ -74,7 +74,7 @@
 | 5a | Udział prokuratora (Dział IV, art. 182-189) | `czesc-03-prokurator-kary-administracyjne.md` |
 | 6 | Kary administracyjne — Dział IVa (art. 189a-189k) w CAŁOŚCI | `czesc-03-prokurator-kary-administracyjne.md` |
 | 6a | Postępowanie uproszczone (Dział II, Rozdz. 14) | `czesc-04-uproszczone-wspoldzialanie.md` |
-| 6a1 | Współdziałanie organów (Dział II, Rozdz. 5a, art. 106/106a) | `czesc-04-uproszczone-wspoldzialanie.md` |
+| 6a1 | Współdziałanie organów (Dział II, Rozdz. 7, art. 106/106a) | `czesc-04-uproszczone-wspoldzialanie.md` |
 | 6b | Właściwość organów (Dział I, Rozdz. 4, art. 19-23, spory kompetencyjne) | `czesc-05-wlasciwosc-organow.md` |
 | 7 | Skarga do WSA — wymogi formalne (w tym §7a: akty prawa miejscowego/nadzoru) | `czesc-06-skarga-wsa-dowody.md` |
 | 8 | Dowody | `czesc-06-skarga-wsa-dowody.md` |

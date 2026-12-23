@@ -97,7 +97,7 @@ Wynik pracy modułu:
 
 ### Perspektywa powoda (strony inicjującej)
 
-1. Ustal tryb postępowania (procesowy vs nieprocesowy) — błąd trybu = odrzucenie pisma.
+1. Ustal tryb postępowania (procesowy vs nieprocesowy). Błąd trybu nie powoduje odrzucenia: sąd rozpoznaje sprawę w trybie właściwym albo ją przekazuje (art. 201 § 2 KPC), ale traci się czas.
 2. Złóż wniosek o zabezpieczenie alimentów RAZEM z pozwem o rozwód / alimenty (sąd może orzec przed wysłuchaniem pozwanego — art. 753 KPC).
 3. Jeśli jest kwestia winy w rozkładzie pożycia — zgromadź dowody przed złożeniem pozwu (wiadomości, zeznania świadków, nagrania).
 4. W sprawach o kontakty / władzę rodzicielską: postaw dobro dziecka jako oś argumentacji (art. 56 §2, art. 95 KRO).
@@ -117,7 +117,7 @@ Wynik pracy modułu:
 | Brak dowodów winy | Twierdzenia nieudowodnione | Dokumenty, świadkowie, e-maile, nagrania |
 | Negatywna opinia OZSS | Biegły niekorzystny dla strony | Wniosek o uzupełnienie / inny biegły — zob. "OPINIA OZSS — ROZSZERZONE" |
 | Przewlekłość | Sprawy rodzinne trwają długo | Wniosek o zabezpieczenie na czas trwania (art. 753 KPC); rozważ mediację dla kwestii ugodowych |
-| Ukrycie majątku przez dru. stronę | Zaniżenie majątku wspólnego | Wniosek o wyjawienie majątku (art. 913 KPC) |
+| Ukrycie majątku przez dru. stronę | Zaniżenie majątku wspólnego | Zobowiązanie do złożenia dokumentów (art. 248 KPC), informacje z ZUS/US i banków; wyjawienie majątku (art. 913 KPC) dopiero w egzekucji |
 | Upływ terminu na zaprzeczenie ojcostwa | Termin zawity — niemożność przywrócenia | Prokurator (art. 86 KRO) jako ścieżka pomocnicza |
 | Stronniczy/niewiarygodny świadek strony przeciwnej | Świadek rodzinny/bliski, wiedza "ze słyszenia" | `shared/MOD-ATAK-NA-SWIADKA.md` (SW-A1/SW-A3) + sekcja ŚWIADKOWIE (S1-S4) tego modułu; formuła zarzutu wg art. 233 §1 KPC (S2) |
 | Podejrzenie fałszywych zeznań świadka | Zeznanie sprzeczne z dowodami | Rozważ S3 — metodyczne podważenie wiarygodności (S2) często skuteczniejsze procesowo niż zawiadomienie z art. 233 KK |

@@ -99,6 +99,9 @@ TO ODPOWIADA WPROST NA WĄTPLIWOŚĆ UŻYTKOWNIKA ("czy naprawdę złapie
     za niewykonanie/nienależyte wykonanie umowy kredytu przez
     konsumenta — konsument MOŻE JEDNAK nadal DOBROWOLNIE wpłacać
     należności, jeśli chce
+  → W czasie wstrzymania bank nie może wypowiedzieć umowy ani zgłaszać zaległości do rejestrów
+    (art. 3 ust. 3–4); nie może odmówić przyjęcia świadczenia, gdy suma spłat jest niższa od
+    kwoty kredytu (ust. 6). Ustawa dotyczy TYLKO kredytów powiązanych z CHF (art. 1)
 
 ⭐⭐ ART. 4 — POSIEDZENIA NIEJAWNE JAKO NOWA NORMA: sąd I instancji
   MOŻE rozpoznać sprawę na posiedzeniu NIEJAWNYM (bez rozprawy) —
@@ -112,24 +115,22 @@ TO ODPOWIADA WPROST NA WĄTPLIWOŚĆ UŻYTKOWNIKA ("czy naprawdę złapie
     niejawnych (dotyczy zarówno spraw NOWYCH, jak i JUŻ TOCZĄCYCH
     SIĘ w apelacji)
 
-⭐ ART. 7 — PRZESŁUCHANIE NA PIŚMIE: sędzia MOŻE przesłać stronie
-  LUB świadkowi LISTĘ PYTAŃ pocztą, zamiast wzywać na salę —
-  odpowiedź udzielana PISEMNIE
-  → ⚠️ WYJĄTEK BEZPIECZEŃSTWA: jeśli sędzia UZNA, że ktoś KŁAMIE
-    LUB dowody SOBIE PRZECZĄ — MOŻE NADAL wezwać na NORMALNĄ
-    rozprawę i odebrać przysięgę — pisemna forma NIE JEST
-    ostateczna/wiążąca, jeśli budzi wątpliwości
+⭐ ART. 7 — ZEZNANIA STRONY NA PIŚMIE: dotyczy TYLKO STRONY (nie świadka) i wymaga
+  postanowienia sądu oraz braku potrzeby odebrania przyrzeczenia
+⭐ ART. 6 — ŚWIADEK: przesłuchanie na odległość jest możliwe mimo sprzeciwu z art. 263¹ KPC
 
-ROZLICZENIE W JEDNYM POSTĘPOWANIU: ustawa WYDŁUŻA termin, w którym
-  bank MOŻE wnieść POWÓDZTWO WZAJEMNE — DO ZAKOŃCZENIA postępowania
-  przed sądem I instancji (zamiast wcześniejszych, sztywniejszych
+ROZLICZENIE W JEDNYM POSTĘPOWANIU (art. 8): ustawa WYDŁUŻA termin, w którym bank MOŻE wnieść
+  POWÓDZTWO WZAJEMNE — DO ZAMKNIĘCIA ROZPRAWY w I instancji, a gdy sprawa jest rozpoznawana na
+  posiedzeniu niejawnym — do wydania wyroku (zamiast wcześniejszych, sztywniejszych
   ograniczeń) — CEL: rozliczenie roszczeń KREDYTOBIORCY i BANKU w
   JEDNYM postępowaniu/JEDNYM orzeczeniu, zamiast DWÓCH odrębnych
   procesów
 
-REFERENDARZE SĄDOWI: otrzymali UPRAWNIENIE do UMARZANIA postępowań
-  PO cofnięciu pozwu ALBO apelacji — bez angażowania sędziego do tej
-  czysto formalnej czynności
+REFERENDARZE SĄDOWI: mogą UMORZYĆ postępowanie po cofnięciu pozwu przed wydaniem wyroku
+  (art. 9) oraz po cofnięciu apelacji (art. 14)
+
+POZOSTAŁE: II instancja — co do zasady 1 sędzia, z zastrzeżeniem art. 367¹ § 3 KPC (art. 11);
+  właściwość (art. 15); sprawy w toku (art. 17); powiadomienie rejestrów (art. 18)
 
 ⭐ ZACHĘTA FINANSOWA do KOŃCZENIA sporów: jeśli kredytobiorca COFNIE
   pozew ALBO ZREZYGNUJE z apelacji W CIĄGU 6 MIESIĘCY od wejścia
@@ -219,8 +220,7 @@ doświadczenia użytkownika)
   skutek W PRAKTYCE poszczególnych wydziałów/sędziów
 ```
 
-## 5. WAŻNY KONTEKST LEGISLACYJNY — USUNIĘTE, KONTROWERSYJNE PRZEPISY
-O POTRĄCENIU
+## 5. PRZEPISY O POTRĄCENIU — CO ZOSTAŁO W USTAWIE
 
 ```
 ⭐ ISTOTNE DLA OCENY BEZPIECZEŃSTWA PRAWNEGO: PIERWOTNY projekt
@@ -234,14 +234,11 @@ O POTRĄCENIU
   opóźnieniu ze strony BANKU — z RYZYKIEM niezgodności z linią
   orzeczniczą TSUE
 
-⭐⭐ POD NAPOREM tej krytyki (w tym z ŁONA koalicji rządzącej) —
-  Ministerstwo Sprawiedliwości ZREZYGNOWAŁO z tych przepisów PRZED
-  ostatecznym uchwaleniem (poprawki KO usuwające zarzut potrącenia
-  PRZESZŁY w komisjach 28.05.2026, dzień PRZED głosowaniem
-  całościowym) — WNIOSEK PRAKTYCZNY: OSTATECZNA, PODPISANA wersja
-  ustawy NIE ZAWIERA tego ryzyka — konsumenci NIE UTRACĄ należnych
-  odsetek ustawowych z tego tytułu — TO WAŻNA, POZYTYWNA
-  INFORMACJA dla oceny bezpieczeństwa prawnego całej reformy
+⭐⭐ WERSJA OGŁOSZONA (Dz.U. 2026 poz. 985) NIE przejęła krytykowanych rozwiązań o skutkach
+  materialnych potrącenia, ALE nadal reguluje potrącenie w **art. 5 i 19** — wyłącznie co do
+  KOSZTÓW PROCESU: gdy bank podniósł zarzut potrącenia po wytoczeniu powództwa, a konsument go
+  nie kwestionował, koszty ponosi bank. Nie pisz, że ustawa „w ogóle nie zawiera” przepisów o
+  potrąceniu; odsetki za opóźnienie oceniaj na zasadach ogólnych KC
 
 Potwierdzone w 8+ zgodnych, szczegółowych źródłach z maja-sierpnia
 2026 (rp.pl [3× różne daty], gov.pl/sprawiedliwosc [Rząd 1],

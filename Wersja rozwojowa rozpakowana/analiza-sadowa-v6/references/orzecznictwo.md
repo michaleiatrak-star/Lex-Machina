@@ -80,8 +80,8 @@ Szukaj wzorca, nie pojedynczego orzeczenia. Wskazuj gdy:
 
 **POPRAWNIE:**
 ```
-SN, 12.09.2019, II KK 182/19, sn.pl
-— sąd wskazał, że zamiar kierunkowy musi być udowodniony bezpośrednio.
+SN, [data], [sygnatura potwierdzona w bazie SN], [adres karty orzeczenia]
+— sąd wskazał, że [teza własnymi słowami, z rozważań SN].
 ```
 
 **BŁĘDNIE (za długi cytat):**

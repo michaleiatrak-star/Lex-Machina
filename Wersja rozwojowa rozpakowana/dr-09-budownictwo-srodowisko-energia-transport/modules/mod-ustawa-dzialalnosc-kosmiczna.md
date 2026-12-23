@@ -16,12 +16,12 @@ source_policy: "RZĄD 1 only"
 
 - Działalność kosmiczna: wyniesienie lub próba wyniesienia, eksploatacja, kontrolowanie i usuwanie (w tym deorbitacja) obiektu kosmicznego (art. 8 ust. 1); poza zakresem — krótkofalarstwo (służba radiokomunikacyjna amatorska, ust. 2).
 - Zasady wykonywania: bez zagrożenia dla bezpieczeństwa i obronności, minimum ryzyka dla życia, zdrowia i mienia, zrównoważone wykorzystanie przestrzeni kosmicznej (art. 9).
-- Nie stosuje się do obiektów wyniesionych przed wejściem w życie (art. 70); wpis istniejących do Rejestru z urzędu w 6 miesięcy (art. 71).
+- Nie stosuje się do obiektów wyniesionych przed wejściem w życie, z wyjątkiem art. 48, art. 51 i rozdziału 7 (art. 70); wpis istniejących do Rejestru z urzędu w 6 miesięcy (art. 71).
 
 ## 2. Zezwolenie (rozdział 2)
 
 - Podmioty uprawnione (art. 10); organ: Prezes Polskiej Agencji Kosmicznej, decyzja na czas określony (art. 11); wniosek (art. 12); opinie m.in. MON (art. 14); termin rozpatrzenia 6 miesięcy (art. 16); treść zezwolenia (art. 17).
-- Odmowa (art. 18), zmiany (art. 19), cofnięcie (art. 20–21), przeniesienie na inny podmiot, także zagraniczny (art. 22–24).
+- Odmowa (art. 18), zmiany (art. 19), cofnięcie (art. 20), zawieszenie na wniosek (art. 21), przeniesienie na inny podmiot, także zagraniczny (art. 22–24).
 - Opłata od wniosku — 150% przeciętnego wynagrodzenia (art. 25–26).
 
 ## 3. Odpowiedzialność cywilna i ubezpieczenie
@@ -31,7 +31,7 @@ source_policy: "RZĄD 1 only"
 | Ogólnie | operator i podmiot działający bez zezwolenia; solidarnie z podmiotem współpracującym | art. 27 |
 | Na powierzchni Ziemi i statkowi powietrznemu w locie | niezależnie od winy, także przy sile wyższej; nie można wyłączyć ani ograniczyć | art. 28 |
 | W innym miejscu / inne szkody | zasady ogólne | art. 29 |
-| Ubezpieczenie OC operatora | obowiązkowe, poza ustawą o ubezpieczeniach obowiązkowych | art. 31 i nast. |
+| Ubezpieczenie OC operatora | obowiązkowe (nie dotyczy działalności w celu naukowym lub edukacyjnym oraz jednostek MON — art. 32 ust. 2), poza ustawą o ubezpieczeniach obowiązkowych | art. 31 i nast. |
 
 ## 4. Kontrola, rejestr, zdarzenia, śmieci kosmiczne
 

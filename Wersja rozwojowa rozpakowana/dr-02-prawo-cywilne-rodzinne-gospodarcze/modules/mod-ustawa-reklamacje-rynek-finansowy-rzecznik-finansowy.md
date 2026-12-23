@@ -13,7 +13,7 @@ Kredyt konsumencki, frankowicze, klauzule abuzywne → `mod-KC-konsumenckie.md`;
 |---|---|
 | art. 3 | reklamację składa się w każdej jednostce obsługującej klientów: pisemnie (papier, elektronicznie, e-Doręczenia) albo ustnie (telefon, protokół) |
 | art. 5 | odpowiedź **na piśmie**; postać według formy reklamacji albo wniosku klienta |
-| art. 6 | termin **30 dni** od otrzymania reklamacji; wystarczy wysłanie przed upływem |
+| art. 6 | termin **30 dni** od otrzymania reklamacji; wystarczy wysłanie przed upływem; reklamacja dotycząca usług płatniczych — **15 dni roboczych**, w sprawach szczególnie skomplikowanych do 35 dni roboczych (art. 15a ustawy o usługach płatniczych) |
 | art. 7 | sprawy szczególnie skomplikowane — informacja o przyczynie i nowy termin, **maks. 60 dni** |
 | art. 8 | **fikcja pozytywna**: brak odpowiedzi w terminie → reklamacja rozpatrzona zgodnie z wolą klienta |
 | art. 9 | treść odpowiedzi: uzasadnienie faktyczne i prawne, fragmenty wzorca / umowy, osoba podpisująca, termin realizacji (maks. 30 dni od odpowiedzi) |

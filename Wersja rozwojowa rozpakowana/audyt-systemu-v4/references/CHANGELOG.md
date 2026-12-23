@@ -1,5 +1,16 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.315 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
+- 6.314 (2026-12-23): Zmiany po t.j. odnotowane w nagłówkach: 2026/1077, 2026/1605, 2026/1728 (ELI 2026-12-23)
+- 6.313 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23
+- 6.312 (2026-12-23): T15: przy niedostępnym ELI kończy po serii nieudanych połączeń (kod 2, ELI_NIEDOSTEPNE) zamiast czekać na każdy rocznik osobno; chwilowe 404/5xx dalej ponawiane
+- 6.311 (2026-12-23): przegląd modułów, partia 12: rachunkowość, akcyza, KRO, meldunek, służebności, KPA, PZP
+- 6.310 (2026-12-23): Przegląd modułów 105-137 z ELI: spadki, przysposobienie, opieka, broń, DPSK, PIP, KPA nieważność, płatności gotówkowe, PZP, ZRID, kaucje, zwierzęta
+- 6.309 (2026-12-23): Inspekcja kolejnych 75 najstarszych modulow DR: korekty z ELI (KK, KW, KP, KPA, PrFarm, cudzoziemcy, compliance)
+- 6.308 (2026-12-23): Te same bledy w innych modulach: oplata za opinie zabezpieczajaca, obwieszczenie refundacyjne co 3 miesiace, wycofany projekt AILD, adres EUREKA; T59: rejestr przy sciezce wzglednej
+- 6.307 (2026-12-23): Inspekcja 68 najstarszych modulow DR: terminy, organy, kary, progi i numery pomocowe porownane z ELI/EUR-Lex 2026-12-23; T28: 4 nowe wzorce
+- 6.306 (2026-12-23): art. 70 § 2, 3 i 6, art. 81b OP uzupełnione (ELI 2026-12-23)
+- 6.305 (2026-12-23): odczyt wierszy powołujących zmienione przepisy (W-10) i korekty opisów z ELI: art. 30, 38, 47, 177 KP; art. 767 KPC; art. 82 KW; art. 82–83 UKAS; art. 112b VAT; art. 7, 77–79 uor; PrBank 2026/1206 (ELI 2026-12-23)
 - 6.304 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach
 - 6.303 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony
 - 6.302 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia

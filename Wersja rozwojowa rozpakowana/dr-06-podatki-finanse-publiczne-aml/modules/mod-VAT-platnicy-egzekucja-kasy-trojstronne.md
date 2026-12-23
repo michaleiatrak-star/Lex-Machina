@@ -48,7 +48,7 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
     VAT albo dostawa korzystałaby u niego ze zwolnienia — podatku nie ma.
 ```
 
-### ⭐⭐⭐ FAKTURA KOMORNICZA (art. 106c, 106e ust. 1 pkt 20, 106g ust. 2)
+### ⭐⭐⭐ FAKTURA KOMORNICZA (art. 106c, 106e ust. 1 pkt 20, 106gc ust. 3 i 6)
 
 ```
 ⭐ art. 106c — faktury dokumentujące dostawę z art. 18, z tytułu której
@@ -64,17 +64,15 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
   ⛔ TO JEST TEST POPRAWNOŚCI FAKTURY: jeżeli w polu sprzedawcy widnieje
   komornik zamiast dłużnika — faktura jest wadliwa.
 
-⭐ LICZBA EGZEMPLARZY (art. 106g ust. 2): faktura papierowa w **TRZECH
+⭐ LICZBA EGZEMPLARZY (art. 106gc ust. 6): faktura papierowa w **TRZECH
   EGZEMPLARZACH** — jeden nabywcy, drugi w dokumentacji wystawcy,
-  trzeci PRZEKAZYWANY DŁUŻNIKOWI.
-  ⚠️ W REŻIMIE KSeF odpowiednikiem jest art. 106gc ust. 6 — zweryfikuj
-  aktualną numerację i brzmienie w ISAP (przepisy KSeF były wielokrotnie
-  nowelizowane; patrz alerty KSeF w
+  trzeci PRZEKAZYWANY DŁUŻNIKOWI. Fakturę ELEKTRONICZNĄ przesyła się
+  lub udostępnia nabywcy I dłużnikowi w sposób z nimi uzgodniony
+  (art. 106gc ust. 3). Art. 106g jest uchylony (alerty KSeF:
   `mod-VAT-podatek-od-towarow-i-uslug.md`).
-  ⭐ KSeF a komornik: sprawdź krąg podmiotów uprawnionych do korzystania
-  z KSeF (art. 106nb) — komornik działa w imieniu dłużnika, co rodzi
-  odrębne kwestie uprawnień/uwierzytelnienia. ⛔ TEMAT ŚWIEŻY,
-  weryfikuj online przy każdej sprawie.
+  ⭐ KSeF a komornik: podmioty z art. 106c (organy egzekucyjne i
+  komornicy) MOGĄ korzystać z KSeF z mocy art. 106nb pkt 3, a wskazane
+  przez nie osoby fizyczne — pkt 4; bez uprawnień od dłużnika.
 ```
 
 ### ⭐⭐ PRAWO NABYWCY DO ODLICZENIA Z FAKTURY KOMORNIKA
@@ -89,9 +87,11 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
   (`podatki.gov.pl/narzedzia/eureka/`).
 
 ⛔⛔ RYZYKO KLUCZOWE — BRAK INFORMACJI U KOMORNIKA:
-  gdy komornik NIE dysponuje informacjami pozwalającymi ustalić prawo
-  do zwolnienia (typowo: nieruchomość — pierwsze zasiedlenie, art. 43
-  ust. 1 pkt 10/10a), praktyka idzie w kierunku OPODATKOWANIA transakcji.
+  gdy UDOKUMENTOWANE działania komornika/organu nie doprowadziły, z
+  powodu braku informacji od dłużnika, do potwierdzenia warunków
+  zwolnienia (art. 43 ust. 1 pkt 2, 3 i 9–10a; typowo nieruchomość),
+  **z mocy art. 43 ust. 21** przyjmuje się, że warunki zwolnienia NIE
+  są spełnione → dostawa OPODATKOWANA.
   ⭐ SKUTEK DLA NABYWCY: ryzyko zakwestionowania odliczenia, jeżeli
   organ następnie ustali, że dostawa BYŁA zwolniona — wtedy wchodzi
   **art. 88 ust. 3a pkt 2** (faktura dokumentująca czynność zwolnioną).
@@ -127,15 +127,16 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
 ### ⛔⛔ SANKCJA ZA BRAK EWIDENCJONOWANIA (art. 111 ust. 2)
 
 ```
-⛔ Podatnik, który narusza obowiązek prowadzenia ewidencji przy
-  zastosowaniu kasy, traci prawo do obniżenia podatku należnego
-  o kwotę odpowiadającą **30%** podatku naliczonego przy nabyciu
-  towarów i usług — do czasu rozpoczęcia prowadzenia ewidencji.
-  ⭐ TO NIE JEST „kara 30%" — to UTRATA CZĘŚCI PRAWA DO ODLICZENIA.
-  ⛔ Zweryfikuj AKTUALNE brzmienie ust. 2 w ISAP — w szczególności
-  wyłączenie stosowania wobec osób fizycznych ponoszących
-  odpowiedzialność za wykroczenie/przestępstwo skarbowe (zakaz
-  podwójnego karania) — art. 111 ust. 2 zd. 2.
+⛔ Gdy podatnik narusza obowiązek prowadzenia ewidencji przy
+  zastosowaniu kasy, naczelnik US albo naczelnik UCS USTALA (decyzją)
+  DODATKOWE ZOBOWIĄZANIE PODATKOWE w wysokości odpowiadającej **30%**
+  podatku naliczonego przy nabyciu towarów i usług — za okres do
+  rozpoczęcia prowadzenia ewidencji.
+  ⭐ TO NIE JEST utrata prawa do odliczenia (dawne brzmienie) —
+  odliczenie zostaje, a sankcja jest ODRĘBNYM zobowiązaniem.
+  ⛔ Zobowiązania NIE ustala się wobec osób fizycznych, które za ten
+  sam czyn ponoszą odpowiedzialność za wykroczenie skarbowe albo
+  przestępstwo skarbowe — art. 111 ust. 2 zd. 2.
   ⭐ ZBIEG Z KKS: brak ewidencjonowania / niewydanie paragonu to
   odrębna odpowiedzialność karnoskarbowa → `mod-OP-ordynacja-podatkowa`
   (czynny żal) i DR-03.
@@ -151,9 +152,9 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
 
 ⭐⭐ WYSOKOŚĆ ULGI (art. 111 ust. 4): **90% ceny zakupu kasy (bez podatku),
   nie więcej niż 700 ZŁ** na każdą kasę.
-  ⭐ Dotyczy kas ONLINE; przysługuje podatnikom rozpoczynającym
-  prowadzenie ewidencji w OBOWIĄZUJĄCYCH TERMINACH oraz podmiotom
-  objętym obowiązkową wymianą kas.
+  ⭐ Dotyczy kas z ust. 6a (ONLINE); przysługuje podatnikom, którzy
+  (pkt 1) rozpoczęli ewidencję w OBOWIĄZUJĄCYCH TERMINACH albo (pkt 2)
+  zaczęli ją DOBROWOLNIE, bez obowiązku, i dotychczas NIE używali kas.
 
 ⭐ WARUNKI (rozporządzenie MF w sprawie odliczania lub zwrotu kwot
   wydanych na zakup kas rejestrujących — Dz.U. 2019 poz. 820, § 2 i 3):
@@ -163,11 +164,12 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
     prowadzenia ewidencji
   ⛔ Zweryfikuj aktualny tekst rozporządzenia i ewentualne zmiany.
 
-⭐ MECHANIZM ROZLICZENIA (§ 3 ust. 2 rozporządzenia): przy podatku
-  należnym wyższym od naliczonego odliczenie do wysokości RÓŻNICY;
-  nadwyżka ulgi PRZECHODZI na następne okresy rozliczeniowe.
-  ⭐ art. 111 ust. 5 — podatnicy ZWOLNIENI z VAT: tryb ZWROTU na rachunek
-  bankowy (odrębny reżim i odrębne terminy).
+⭐ MECHANIZM ROZLICZENIA (art. 111 ust. 4): odliczenie od podatku
+  NALEŻNEGO; gdy ulga jest w okresie wyższa od podatku należnego —
+  do wyboru ZWROT różnicy na rachunek ALBO odliczenie jej w następnych
+  okresach rozliczeniowych (szczegóły: § 3 rozporządzenia).
+  ⭐ art. 111 ust. 5 — podatnicy ZWOLNIENI z VAT: ZWROT na rachunek
+  bankowy na WNIOSEK, do **25. dnia** od dnia jego złożenia.
 ```
 
 ### ⛔⛔ ZWROT ULGI (art. 111 ust. 6) — PUŁAPKA PRZY LIKWIDACJI
@@ -213,10 +215,12 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
   zaniedbanie może uruchomić OBA skutki jednocześnie.
   ⭐ Skoro kara jest nakładana DECYZJĄ → przysługuje odwołanie
   w trybie Ordynacji podatkowej (14 dni) → `mod-OP-ordynacja-podatkowa`.
+  ⏳ Od 1.01.2027 taka sama kara 300 zł grozi za niezłożenie w terminie
+  wniosku o WYREJESTROWANIE kasy (ust. 6kb, Dz.U. 2026 poz. 1270).
 
 ⭐ art. 111 ust. 3a — pozostałe obowiązki (m.in. wydawanie paragonu
-  nabywcy, zapewnienie połączenia z CRK, zapoznanie osób obsługujących
-  kasę z zasadami — pod rygorem odpowiedzialności).
+  nabywcy, przeglądy techniczne, udostępnianie kasy do kontroli,
+  zapewnienie połączenia z CRK, prawidłowe zakończenie używania kasy).
 ⭐ art. 111b — kasy w postaci OPROGRAMOWANIA (kasy wirtualne) —
   odrębny reżim, weryfikuj rozporządzenia wykonawcze.
 ⭐ POWIĄZANIE: faktura do paragonu — art. 106b ust. 5 (wymóg NIP
@@ -247,7 +251,16 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
     ⛔ jeżeli transport organizuje OSTATNI — procedura uproszczona
     NIE MA ZASTOSOWANIA (to jest najczęstszy punkt dyskwalifikacji)
 
-⭐⭐⭐ SKUTEK PROCEDURY (art. 135 ust. 1 pkt 4, art. 136 ust. 1): uznaje się,
+⛔ DODATKOWE WARUNKI PROCEDURY UPROSZCZONEJ (art. 135 ust. 1 pkt 4) —
+  ŁĄCZNIE:
+  □ dostawę na rzecz ostatniego bezpośrednio poprzedza WNT u DRUGIEGO
+  □ DRUGI nie ma SIEDZIBY w państwie zakończenia transportu
+  □ DRUGI używa wobec obu stron TEGO SAMEGO numeru VAT, nadanego przez
+    państwo INNE niż państwo rozpoczęcia i zakończenia transportu
+  □ OSTATNI używa numeru VAT państwa ZAKOŃCZENIA transportu
+  □ DRUGI wskazał OSTATNIEGO jako obowiązanego do rozliczenia VAT
+
+⭐⭐⭐ SKUTEK PROCEDURY (art. 135 ust. 2, art. 136 ust. 1): uznaje się,
   że WNT zostało opodatkowane u DRUGIEGO w kolejności podatnika —
   mimo że faktycznie nie rozlicza on WNT. Podatek rozlicza OSTATNI
   w kolejności podatnik w państwie zakończenia transportu.
@@ -271,10 +284,10 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
     podatnika), stosowany przez niego wobec PIERWSZEGO i OSTATNIEGO
   □ NUMER identyfikacyjny VAT OSTATNIEGO w kolejności podatnika
   ⛔ BRAK PEŁNEJ ADNOTACJI = BRAK PRAWA DO PROCEDURY UPROSZCZONEJ.
-  Sądy traktują ten wymóg RESTRYKCYJNIE (m.in. linia TSUE dot.
-  wymogów formalnych procedury uproszczonej — ⛔ zweryfikuj aktualne
-  orzecznictwo TSUE i NSA przez `orzeczenia-sadowe-v2` PRZED powołaniem
-  konkretnego wyroku; nie cytuj sygnatur z pamięci).
+  TSUE, wyrok z 8.12.2022, C-247/21 (Luxury Trust Automobil): bez
+  wzmianki „odwrotne obciążenie” nabywca końcowy NIE jest skutecznie
+  wyznaczony jako zobowiązany do VAT, a braku tej wzmianki NIE można
+  skorygować później (⛔ sprawdź też wymaganą adnotację z art. 106e).
   ⭐ Na fakturze uproszczonej NIE podaje się stawki VAT.
 ```
 
@@ -288,8 +301,9 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
   ⛔ To oznaczenie jest warunkiem spójności danych w VIES —
   jego brak generuje typowe wezwanie z US.
 ⭐ JAKO OSTATNI podmiot: rozpoznajesz WNT i ROZLICZASZ VAT.
-⭐ art. 138 — obowiązki ewidencyjne przy procedurze uproszczonej —
-  zweryfikuj zakres w ISAP.
+⭐ art. 138 ust. 1 — ewidencja DODATKOWO: DRUGI — wynagrodzenie za
+  dostawy w procedurze oraz nazwa i adres OSTATNIEGO; OSTATNI — obrót,
+  kwota podatku oraz nazwa i adres DRUGIEGO.
 
 ⛔ MODELE WIELOPODMIOTOWE (4+ uczestników): praktyka interpretacyjna
   dopuszcza stosowanie procedury do TRÓJKI podmiotów WYODRĘBNIONEJ
@@ -314,7 +328,8 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
 □ KASY: nie pomylono ULGI (90%, max 700 zł) z KARĄ za brak przeglądu
   (300 zł)? — ⛔ to był realny błąd wychwycony w audycie
 □ KASY: przy likwidacji sprawdzono 3-letni okres zwrotu ulgi?
-□ KASY: sankcja z art. 111 ust. 2 to utrata 30% odliczenia, nie grzywna?
+□ KASY: sankcja z art. 111 ust. 2 to dodatkowe zobowiązanie 30% podatku
+  naliczonego, nie utrata odliczenia i nie grzywna?
 □ TRÓJSTRONNE: sprawdzono, KTO organizuje transport (pierwszy/drugi,
   nie ostatni)?
 □ TRÓJSTRONNE: faktura zawiera WSZYSTKIE CZTERY elementy z art. 136 ust. 1?
@@ -373,7 +388,8 @@ RZĄD 2 — trójstronne: interpretacja KIS 0114-KDIP1-2.4012.141.2025.1.RM
   art. 52 ust. 1 → `mod-VAT-import-towarow-i-zwolnienia-importowe.md`
   (sygn. C-405/24 + NSA I FSK 110/21, POTWIERDZONE); (d) TSUE syndyk/
   rachunek VAT → `mod-VAT-kursy-walut-rachunek-VAT-tax-free.md` (sygn.
-  C-709/22, POTWIERDZONE); (f) WSA Łódź wykreślenie z rejestru →
+  C-709/22, wyrok z 12.09.2024 — TSUE NIE rozstrzygnął o pierwszeństwie
+  fiskusa); (f) WSA Łódź wykreślenie z rejestru →
   `mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja.md` (I SA/Łd
   190/20 i 417/20 POTWIERDZONE, wzmocnione uchwałą 7 sędziów NSA
   I FPS 3/23). Punkt (e) — sankcja 36-miesięczna art. 33a — mechanizm

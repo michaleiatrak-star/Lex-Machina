@@ -14,7 +14,7 @@
 | § 26 ust. 1 | oświetlenie dzienne stanowisk — wymagania „określone w Polskiej Normie” |
 | § 26 ust. 2 | oświetlenie elektryczne — „o parametrach zgodnych z Polskimi Normami” |
 | § 27 | stosunek średnich natężeń oświetlenia (czytać brzmienie) |
-| § 28 | oświetlenie awaryjne o odpowiednim natężeniu, zgodnie z Polską Normą |
+| § 28 (w brzmieniu 2007/330) | oświetlenie awaryjne spełniające wymagania określone w odrębnych przepisach i Polskich Normach |
 | § 28a | instalacje oświetleniowe (czytać brzmienie) |
 | § 6 | znaki i barwy bezpieczeństwa — zgodnie z Polskimi Normami |
 
@@ -34,9 +34,9 @@ Do 2027-01-10 § 30a nie obowiązuje (dotychczasowe brzmienie rozporządzenia ni
 | Przepis | Funkcja |
 |---|---|
 | § 7 pkt 1 | przemienne łączenie pracy przy monitorze z innymi pracami, bez przekraczania godziny nieprzerwanej pracy |
-| § 7 pkt 2 | albo co najmniej 5-minutowa przerwa wliczana do czasu pracy po każdej godzinie |
+| § 7 pkt 2 | lub co najmniej 5-minutowa przerwa wliczana do czasu pracy po każdej godzinie |
 | § 8 ust. 1 | profilaktyczna opieka zdrowotna |
-| § 8 ust. 2 | okulary lub szkła kontaktowe korygujące wzrok, zgodnie z zaleceniem lekarza |
+| § 8 ust. 2 | okulary lub szkła kontaktowe korygujące wzrok, zgodne z zaleceniem lekarza, jeżeli badania okulistyczne w ramach opieki profilaktycznej wykażą potrzebę ich stosowania przy obsłudze monitora |
 
 ## Routing
 Zgłoszenie naruszenia: `mod-klasyfikacja-naruszen-bhp-prawa-pracy`; PIP: `mod-ustawa-PIP-inspekcja-pracy`; wypadek: `mod-wypadek-przy-pracy-choroba-zawodowa`. Oświetlenie i warunki techniczne budynku: dr-09 `mod-PrBud-uzupelnienie-pokrycia-2026` (§ 9a).

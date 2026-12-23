@@ -35,6 +35,8 @@ Obwieszczenie Marszałka Sejmu z 2.10.2026 r. (ogłoszone 15.10.2026) ogłasza j
 | X | środki odwoławcze | 🟢 B+ |
 | XI | nadzwyczajne środki zaskarżenia | 🟢 B+ |
 | XII | postępowanie po uprawomocnieniu się orzeczenia | 🟢 B+ |
+| XIIA | postępowanie w sprawach ze stosunków międzynarodowych (od art. 116a) | odczyt z ELI |
+| XIII | koszty postępowania | odczyt z ELI |
 
 ## 3. Dział I — zasady ogólne
 
@@ -143,7 +145,7 @@ Dział reguluje również wznowienie postępowania. Właściwość sądu i opła
 
 ## 14. Dział XII — po prawomocności
 
-Dział obejmuje m.in. roszczenia za niesłuszne ukaranie lub zatrzymanie. Art. 114 przewiduje ustawowe przesłanki odszkodowania i zadośćuczynienia w określonych sytuacjach po kasacji/wznowieniu albo przy niewątpliwie niesłusznym zatrzymaniu.
+Dział obejmuje m.in. roszczenia za niesłuszne ukaranie lub zatrzymanie. Art. 114 przewiduje ustawowe przesłanki odszkodowania i zadośćuczynienia w określonych sytuacjach po kasacji/wznowieniu albo przy niewątpliwie niesłusznym zatrzymaniu. Roszczenia przedawniają się po 6 miesiącach od uprawomocnienia się orzeczenia albo zwolnienia zatrzymanego (art. 115 § 2).
 
 Przed sformułowaniem roszczenia ustal podstawę, prawomocność rozstrzygnięcia, związek szkody/krzywdy z wykonanym środkiem oraz właściwy tryb.
 

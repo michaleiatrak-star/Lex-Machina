@@ -1,8 +1,8 @@
 49eca7b24319ac4a396f2e3ff07b4f2971ca7f70f749c47b18a8ffdfc0546969  ./PORTABILITY-MANIFEST.md
-73c82722d551d7fb9f5c26ede31f386ac1a12d0fadafa70703ddfdd49141815b  ./SKILL.md
+26889f650704d92b73f854c54c906a8b78c9c3d562d9f83b33c0981eb6c96202  ./SKILL.md
 7838c9ee5368ea708512d2c10455cd0b85db0707af3c0f1ef0c44d63480b4d85  ./agents/openai.yaml
 49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee  ./assets/icon.svg
-2a7da8d0a275f4ccec93ae56ad67a33d3c0f112f36f33e3364adc5da86d5bfe6  ./references/CHANGELOG.md
+86eb646d21d1abead8afead38d03f9c051e789c160b0e5d1c562de7c15736a0c  ./references/CHANGELOG.md
 ca00b89d47c27e8d4ef7167471e955330f0b31abf56107609db42435537f7dea  ./references/HISTORIA-ZMIAN-PLIKOW.md
 25c886d5354f39c4d33f8e550e05d6c6e36274e24c5c6a436a4c3e71cad87667  ./references/M1-zasady.md
 cc1d632aee2a40f8b93e9384420761f9a13400443be828662f64ef1df88b1d02  ./references/M2-intake.md
@@ -12,7 +12,7 @@ d0716b4b7517848fa1a1affd3d012f07552926dda8e9aa344835b6f23bb9b73f  ./references/M
 19326d9ef192d6d0fc8c7348be2db462243a9e88425493a26916f4c7008bec95  ./references/M8-checklista.md
 92e5d28a510abec3e3b626d34562249a981e0230158d0f71b766f3f3831af3fd  ./references/M9-format.md
 eebd19d504b90212fce84c565840395e66d509d35d06dd15e8432d7805a1601e  ./references/SPC-SPD-SPE.md
-ebb3d2a000d248414179e33c4af0b201f0243bbaee034afc61284a3398d28b5e  ./references/SPE-ostateczne.md
+adae163239eca655edea7f50a63ac274c54e4b5f075e25806b0906c61c1cccd8  ./references/SPE-ostateczne.md
 a45c2e74ef40a18d4a2ac1453ed49349ddfc1b80325cd19f0195cff88ca980a2  ./references/SPI-zawezwanie.md
 8d3c16e54760c36696bd479734c33d4626ffb0b7efc931dbd68b6d562c24e033  ./references/SPK-skarga-do-UODO.md
 56f7a3a64cbb011ef753f84d27a1713346ee679388065d1432c9b9ec27251d58  ./references/SPL-interpretacja-GIP.md

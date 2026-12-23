@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.195"
+version: "6.201"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,13 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.195 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach
+  Wersja bieżąca: 6.201 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
+  6.200 (2026-12-23): Zmiany po t.j. odnotowane w nagłówkach: 2026/1077, 2026/1605, 2026/1728 (ELI 2026-12-23)
+  6.199 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23
+  6.198 (2026-12-23): inspekcja 155 modułów i map z ELI 2026-12-23: poprawki terminów, kar, właściwości, organów, numerów t.j.
+  6.197 (2026-12-23): Te same bledy w innych modulach: oplata za opinie zabezpieczajaca, obwieszczenie refundacyjne co 3 miesiace, wycofany projekt AILD, adres EUREKA; T59: rejestr przy sciezce wzglednej
+  6.196 (2026-12-23): Inspekcja 68 najstarszych modulow DR: terminy, organy, kary, progi i numery pomocowe porownane z ELI/EUR-Lex 2026-12-23; T28: 4 nowe wzorce
+  6.195 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach
   6.194 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony
   6.193 (2026-12-22): Wyróżnienia w uzasadnieniu: każdy punkt zaczyna się numerem i krótką wytłuszczoną tezą, bez wytłuszczeń wewnątrz zdań (FORMAL-CHECK, MOD-SZABLONY, M4-struktura)
   6.192 (2026-12-22): Weryfikacja źródła przez użytkownika także w czacie: okno gov.pl/sn.pl w konektorze sn (zrodlo_okno_otworz, zrodlo_okno_odczytaj), bez konektora wklejony tekst z kontrolą sygnatury, daty i cytatu, potem wznowienie kroku
@@ -19,12 +25,6 @@ changelog: |
   6.190 (2026-12-22): Porządki licencyjne: NOTICE (własna adaptacja commercial-legal-pl, ustalenia o API z prawo-pl-eli), teksty licencji Apache-2.0 i MIT, uzupełniona atrybucja
   6.189 (2026-12-22): Jedna odpowiedź użytkownika zamyka zatrzymanie: PRE-W2 GATE-STOP i CHECKPOINT-W2 nie zadają tego samego pytania drugi raz
   6.188 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
-  6.187 (2026-12-22): Profesjonalna rejestracja pojazdów (PRD art. 80s–80zf) w mod-PRD-rejestracja-pojazdow; druk 3400; projekty ustaw zatwierdzone 2026-12-22 (ELI, API Sejmu); szybsze check_procedowane.py
-  6.186 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
-  6.185 (2026-12-22): PROJEKTY-W-TOKU i ZMIANY-OD-AKTUALIZACJI: poprawione statusy; REJESTR-ZMIAN-W-CZASIE (2026/1656, 2026/1744 art. 2); migawki 2026-12-22
-  6.184 (2026-12-22): REJESTR-ZMIAN-W-CZASIE C: 2026/1733, 1742, 1744, 1745; KOREKTY-ELI: 2026/1733 od 2027-06-19; KATALOG-TJ bez rozporządzeń zastąpionych nowym aktem
-  6.182 (2026-12-21): automatyczna aktualizacja numerów t.j. z ELI 2026-12-21: Kodeks pracy 2018/917 → 2026/1245; Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania b 2021/251 → 2026/1737; Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób uprawnionych do zaw 2021/1033 → 2026/1732; o finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania 2021/403 → 2023/1296; o obronie Ojczyzny 2025/825 → 2026/1730; o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcj 2025/499 → 2026/1705 (sam numer t.j.; treść przepisów nie porównywana)
-  6.181 (2026-12-19): flash DR-04: komisja lekarska ZUS, sprzeciw do komisji lekarskiej, renta z tytułu niezdolności; „potrącenie”: DR-02 (wierzytelności, oświadczenie o potrąceniu), DR-03 (potrącenie pieszego, kierowca uciekł), DR-04 (z wynagrodzenia, z wypłaty, z emerytury); ROUTING-MAP: moduł renty FUS
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

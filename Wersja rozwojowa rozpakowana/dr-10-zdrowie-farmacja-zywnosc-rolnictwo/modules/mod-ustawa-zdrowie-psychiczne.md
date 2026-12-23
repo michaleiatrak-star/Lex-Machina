@@ -24,7 +24,7 @@ bez zgody, opiekun prawny, rodzaje swiadczen.
 ## Przyjecie do szpitala psychiatrycznego
 ```
 Dobrowolne:      Na wniosek pacjenta z podpisana zgoda (art. 22)
-Bez zgody:       Bezposrednie niebezpieczenstwo dla siebie lub innych (art. 23)
+Bez zgody:       Choroba psychiczna + bezposrednie zagrozenie WLASNEMU ZYCIU albo zyciu lub zdrowiu innych (art. 23 ust. 1)
                  ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — poprzednia
                  wersja mylnie łączyła to w jeden "termin sądu 48h".
                  W RZECZYWISTOŚCI to 4 ODRĘBNE terminy (potwierdzone w
@@ -35,7 +35,7 @@ Bez zgody:       Bezposrednie niebezpieczenstwo dla siebie lub innych (art. 23)
                       osobę w szpitalu, licząc od otrzymania zawiadomienia
                    4) 14 dni — pełna ROZPRAWA sądowa, licząc od wpływu
                       wniosku/zawiadomienia (art. 45)
-Tryb nagly:      Komendant policji moze doprowadzic do SOR (art. 46a)
+Policja:         Pomoc przy wykonaniu postanowien sadu i przymus — art. 18, 46a (nie jest to odrebny „tryb nagly” komendanta)
 Obserwacja:      Do 10 dni bez zgody (art. 24) — ✅ POTWIERDZONE, poprawne
 ```
 

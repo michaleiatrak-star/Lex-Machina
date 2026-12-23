@@ -456,7 +456,7 @@ INTERPRETACJA OGÓLNA MF DD8.8203.1.2023 z 25.01.2024:
   → Wymagane: zamknięcie ksiąg + zawiadomienie + SF w 3 miesiące
   → Weryfikuj: web_search "DD8.8203.1.2023 estoński CIT przejście w trakcie roku"
 
-⚠️ PUŁAPKA — ZYSK NA KAPITALE ZAPASOWYM (KIS 0111-KDIB2-1.4010.342.2021):
+⚠️ PUŁAPKA — ZYSK NA KAPITALE ZAPASOWYM (KIS 0111-KDIB2-1.4010.342.2021.2.MK, 18.11.2021):
   → Zysk przekazany na kapitał zapasowy w czasie estońskiego CIT podlega CIT
     przy rezygnacji z estońskiego opodatkowania
   → Weryfikuj: web_search "zysk kapitał zapasowy estoński CIT rezygnacja KIS"

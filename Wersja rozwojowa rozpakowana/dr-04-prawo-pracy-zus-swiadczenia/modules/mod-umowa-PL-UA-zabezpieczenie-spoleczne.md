@@ -99,7 +99,7 @@ WYJĄTKI UZGADNIANE (art. 8): władze właściwe obu Stron lub wyznaczone instyt
           osoby lub grupy osób, W ICH INTERESIE.
 ```
 
-⚠️ Art. 7 ust. 1 i 2 mówią o **okresie przewidywanym**; przy sporze z ZUS o podleganie ubezpieczeniu kluczowa jest treść zaświadczenia wydanego w trybie Porozumienia administracyjnego (poz. 1375 — treść nieodczytana).
+⚠️ Art. 7 ust. 1 i 2 mówią o **okresie przewidywanym**; przy sporze z ZUS o podleganie ubezpieczeniu kluczowa jest treść zaświadczenia wydanego w trybie Porozumienia administracyjnego (poz. 1375 — art. 4, sekcja 6A).
 
 ## 4. EMERYTURY I RENTY — MECHANIZM (art. 12–16)
 
@@ -302,7 +302,7 @@ ust. 5  Przy stosowaniu art. 7 do osób delegowanych przed wejściem Umowy w ży
 | Zasiłek pogrzebowy, renta rodzinna | `mod-FUS-zasilek-pogrzebowy-renta-rodzinna-waloryzacja.md` |
 | Zasiłek dla bezrobotnych, służby zatrudnienia | `mod-ustawa-rynek-pracy-zatrudnienie.md` |
 | Ubezpieczenie rolników | `mod-KRUS-rolnicze-ubezpieczenia.md` |
-| Postępowanie odwoławcze od decyzji ZUS | DR-05 (KPA) + `pisma-procesowe-v3` |
+| Postępowanie odwoławcze od decyzji ZUS | odwołanie do sądu według KPC (art. 83 ust. 2 ustawy o systemie ubezpieczeń społecznych, art. 477⁹ KPC) — DR-02 `mod-KPC-current-state-COV` + `pisma-procesowe-v3` |
 | Mały ruch graniczny PL–UA (Dz.U. 2009 poz. 858) — **inna umowa** | `dr-14/mod-maly-ruch-graniczny.md` |
 | Pobyt i praca cudzoziemców, ochrona czasowa | `dr-05/mod-ustawa-cudzoziemcy` |
 

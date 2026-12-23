@@ -27,30 +27,29 @@ WIELOŚĆ SPECUSTAW — KAŻDA Z WŁASNYMI ZASADAMI (⚠️ NIE ISTNIEJE JEDNA,
   → Ustawa o gospodarce nieruchomościami — TRYB OGÓLNY (podstawowy),
     stosowany gdy BRAK specustawy dedykowanej danej inwestycji
 
-PROCEDURA OGÓLNA (wzorzec, z wariantami wg konkretnej specustawy):
-  1) Decyzja o LOKALIZACJI inwestycji (nazwa różni się wg ustawy:
-     ZRID dla dróg, decyzja lokalizacyjna dla innych)
-  2) OBOWIĄZEK ROKOWAŃ inwestora z właścicielem PRZED wywłaszczeniem
-     przymusowym — cel: UZGODNIENIE wysokości odszkodowania, forma:
-     PISEMNA umowa
-  3) BRAK POROZUMIENIA w ciągu **2 MIESIĘCY** od uostatecznienia się
-     decyzji lokalizacyjnej → wysokość odszkodowania ustala WOJEWODA
-     w drodze DECYZJI ADMINISTRACYJNEJ
-  4) WYCENA przez RZECZOZNAWCĘ MAJĄTKOWEGO — decyzja o odszkodowaniu
-     w terminie do **30 DNI**
-  5) BONUS za SZYBKIE opróżnienie/udostępnienie: dodatkowe **5%**
-     wysokości odszkodowania dla właścicieli, którzy przekażą
-     nieruchomość w terminie WSKAZANYM (opróżnią i udostępnią
-     inwestorowi)
+⛔ NIE MA jednej „procedury ogólnej” dla specustaw — terminy i organ ustalaj z tej ustawy,
+   na podstawie której wydano decyzję:
+  1) Tryb ogólny (UGN): wywłaszczenie poprzedzają ROKOWANIA o nabycie w drodze umowy
+  2) Specustawa PRZECIWPOWODZIOWA (t.j. Dz.U. 2026 poz. 104, zm. 2026/436): wysokość
+     odszkodowania uzgadnia się PISEMNIE pod rygorem nieważności; brak uzgodnienia w ciągu
+     **2 MIESIĘCY** od ostateczności decyzji o pozwoleniu na realizację inwestycji →
+     ustala je WOJEWODA decyzją (art. 20)
+  3) CPK (t.j. Dz.U. 2026 poz. 1433, zm. 2026/1514): odszkodowanie ustala WOJEWODA decyzją w
+     terminie 30 dni od ostateczności decyzji lokalizacyjnej, a przy rygorze natychmiastowej
+     wykonalności — 60 dni od jego nadania (art. 59a)
+  4) Podstawą jest WYCENA rzeczoznawcy majątkowego
+  5) BONUS za niezwłoczne wydanie nieruchomości: dodatkowe **5%** jej wartości (specustawa
+     drogowa i przeciwpowodziowa; w innych ustawach — sprawdź odrębnie)
 
 ⭐ ZALICZKI — ISTOTNE RÓŻNICE MIĘDZY SPECUSTAWAMI (⚠️ brak
   jednolitego standardu, każda inwestycja ma WŁASNE zasady):
   → Specustawa DROGOWA: zaliczka **70%** ustalonej kwoty, NA WNIOSEK
     KAŻDEGO wywłaszczonego
-  → Specustawa PRZECIWPOWODZIOWA: zaliczka **100%**, ALE TYLKO gdy
-    wywłaszczony ODWOŁAŁ SIĘ od decyzji ustalającej odszkodowanie
-  → Specustawa CPK: zaliczka **85%** wartości, TYLKO dla WŁAŚCICIELI
-    NIERUCHOMOŚCI ZABUDOWANYCH (nie dotyczy niezabudowanych działek)
+  → Specustawa PRZECIWPOWODZIOWA: tekst jednolity 2026/104 nie zawiera przepisu o zaliczce —
+    wcześniejszy zapis „100% przy odwołaniu” usunięty jako niepotwierdzony
+  → Ustawa o CPK: zaliczka **85%** odszkodowania ustalonego w I instancji, na wniosek KAŻDEJ
+    osoby uprawnionej skierowany do Spółki Celowej, wypłata w 30 dni; nie ogranicza się do
+    nieruchomości zabudowanych (art. 59a ust. 3)
 
 CO PODLEGA ODSZKODOWANIU (część zabudowań/przedmiotów spornych):
   → BUDYNKI mieszkalne/gospodarcze, BUDOWLE (drogi, ogrodzenia,

@@ -67,11 +67,11 @@ Nie utrwalaj progów ani parametrów statusu MŚP bez fresh gate. Jeżeli skutek
 
 ## 8. Intertemporalność
 
-Dla zdarzeń historycznych ustal wersję ustawy obowiązującą w relewantnym dniu oraz przepisy przejściowe nowelizacji. Tekst jednolity 2025/1480 jest punktem wejścia do stanu bieżącego, nie automatyczną podstawą dla wcześniejszych stanów faktycznych.
+Dla zdarzeń historycznych ustal wersję ustawy obowiązującą w relewantnym dniu oraz przepisy przejściowe nowelizacji. Tekst jednolity 2026/1484 jest punktem wejścia do stanu bieżącego, nie automatyczną podstawą dla wcześniejszych stanów faktycznych.
 
 ## 9. Quality gate
 
-- [ ] potwierdzono Dz.U. 2025 poz. 1480 i późniejsze zmiany w ELI;
+- [ ] potwierdzono Dz.U. 2026 poz. 1484 i późniejsze zmiany w ELI;
 - [ ] ustalono status przedsiębiorcy i działalności gospodarczej;
 - [ ] sprawdzono lex specialis sektorowy;
 - [ ] dla reglamentacji ustalono konkretną podstawę i organ;

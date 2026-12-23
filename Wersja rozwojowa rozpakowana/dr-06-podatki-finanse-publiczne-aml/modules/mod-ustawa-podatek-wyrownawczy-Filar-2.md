@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Opodatkowanie wyrównawcze grup (globalny minimalny podatek, Filar II)
 
-**Akt:** UOpWyr (ustawa o opodatkowaniu wyrównawczym jednostek składowych grup międzynarodowych i krajowych) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1685 (w życie 1.01.2025, część przepisów dzień po ogłoszeniu; zm. 2026/347 od 2026-03-18 (art. 4); bez dalszych zmian i bez t.j. w ELI 2026-12-16).
+**Akt:** UOpWyr (ustawa o opodatkowaniu wyrównawczym jednostek składowych grup międzynarodowych i krajowych) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1685 (w życie 1.01.2025, część przepisów dzień po ogłoszeniu; zm. 2026/347 od 2026-03-18 — art. 133, 154; bez dalszych zmian i bez t.j. w ELI 2026-12-16).
 **Akty wykonawcze:** m.in. Dz.U. 2026 poz. 571 oraz obwieszczenia w M.P. 2025/128, 2025/1010, 2026/605.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2024/1685 (2026-12-02; nowelizacje — brak nowych w ELI 2026-12-16). Ustawa liczy ponad 150 artykułów technicznych — przy rachunku ETR, kwalifikowanego dochodu i podatków czytaj przepis wprost.
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -33,7 +33,7 @@ source_policy: "RZĄD 1 only"
 | V | kwalifikowany dochód (strata): księgowy wynik netto i korekty, wyłączenia (m.in. żegluga międzynarodowa) |
 | VI | skorygowane podatki kwalifikowane (art. 77 i nast.) |
 | VII | substrat majątkowo-osobowy (art. 100 i nast.) |
-| VIII | restrukturyzacje, zbycie udziałów i aktywów, grupy o kilku dominujących (art. 103–113) |
+| VIII | restrukturyzacje, zbycie udziałów i aktywów, grupy o kilku dominujących (art. 103–112) |
 | IX | szczególne systemy: jednostki przejrzyste, systemy opodatkowania wypłaty zysków (art. 115), jednostki inwestycyjne |
 | X | bezpieczne przystanie i de minimis (art. 124 i nast.), początkowy okres działalności (art. 128 i nast.) |
 | XI | obowiązki administracyjne (art. 133–137) |
@@ -41,8 +41,8 @@ source_policy: "RZĄD 1 only"
 
 ## 4. Obowiązki i terminy
 
-- Informacja o opodatkowaniu wyrównawczym — do końca 15. miesiąca po roku podatkowym, elektronicznie (art. 133 ust. 1–2); możliwość realizacji przez wyznaczoną jednostkę (ust. 3).
-- Zeznanie i zapłata każdego z trzech podatków — do końca 18. miesiąca po roku podatkowym (art. 134 ust. 1); za pierwszy rok — zasady szczególne (ust. 2).
+- Informacja o opodatkowaniu wyrównawczym — do końca 15. miesiąca po roku podatkowym, elektronicznie (art. 133 ust. 1–2); za pierwszy rok podatkowy — do końca 18. miesiąca (ust. 10); możliwość realizacji przez wyznaczoną jednostkę (ust. 3).
+- Zeznanie i zapłata każdego z trzech podatków — do końca 18. miesiąca po roku podatkowym (art. 134 ust. 1); za pierwszy rok — do końca 21. miesiąca (ust. 2).
 - Wybory podatkowe — art. 137; korekty — art. 136.
 - Zmiany: CIT, rachunkowość, Ordynacja podatkowa, KKS, PPSA, KAS, wymiana informacji (art. 138–146).
 

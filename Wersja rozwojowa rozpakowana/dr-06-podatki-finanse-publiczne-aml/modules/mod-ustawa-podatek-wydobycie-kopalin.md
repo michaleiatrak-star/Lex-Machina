@@ -55,8 +55,8 @@ stawka (art. 7 ust. 1). Stawki — **wzory** z art. 7 ust. 2–5, zależne od ś
 
 | Metal | Średnia cena powyżej progu | Średnia cena nie wyższa niż próg |
 |---|---|---|
-| miedź (za tonę) | [0,033 × cena + (0,001 × cena)^2,5] × 0,85; **maksimum 16 000 zł** | (cena − kwota bazowa) × 0,374; **minimum 0,5 % ceny** |
-| srebro (za kg) | [0,125 × cena + (0,001 × cena)^4] × 0,85; **maksimum 2100 zł** | (cena − kwota bazowa) × 0,638; **minimum 0,5 % ceny** |
+| miedź (za tonę) | [0,033 × cena + (0,001 × cena)^2,5] × **0,74** w 2026 r., × **0,68** w latach 2027–2028 (art. 22b ust. 1–2), × 0,85 od 2029 r. (art. 7 ust. 2); **maksimum 16 000 zł** | (cena − kwota bazowa) × 0,374; **minimum 0,5 % ceny** |
+| srebro (za kg) | [0,125 × cena + (0,001 × cena)^4] × **0,74** w 2026 r., × **0,68** w latach 2027–2028 (art. 22b ust. 3–4), × 0,85 od 2029 r. (art. 7 ust. 4); **maksimum 2100 zł** | (cena − kwota bazowa) × 0,638; **minimum 0,5 % ceny** |
 
 ⛔ **Progi i kwoty bazowe** (w t.j.: 15 000 i 12 000 zł dla miedzi; 1200 i 1000 zł dla srebra)
 **podlegają corocznej waloryzacji** wskaźnikiem CPI (art. 9 ust. 1); aktualne kwoty ogłasza
@@ -87,7 +87,7 @@ Właściwości złoża — z dokumentacji geologicznej lub geologiczno-inwestycy
 - **Kwalifikowane nakłady inwestycyjne — miedź i srebro** (art. 10b ust. 1): odliczenie
   **40 %** nakładów (środki trwałe, WNiP, utrzymanie środka trwałego — art. 10b ust. 2)
   związanych z przedsięwzięciami inwestycyjnymi z art. 10b ust. 3; kolejność chronologiczna
-  (ust. 4); księgi przechowywane **15 lat** (ust. 12). Podmioty przed powstaniem obowiązku
+  (ust. 4); limit **30 %** podatku za dany miesiąc (ust. 6); księgi przechowywane **15 lat** (ust. 12). Podmioty przed powstaniem obowiązku
   podatkowego — art. 10c.
 - **Przepisy przejściowe** (art. 5 ustawy `2025/1804`, poza t.j.): art. 10b–10c stosuje się do
   nakładów od **1.01.2026**; nakłady z lat 2026–2028 odlicza się najwcześniej od podatku za

@@ -28,7 +28,7 @@ KLUCZOWE AKTY PRAWNE (weryfikuj aktualne teksty):
    Art. 535: umowa sprzedaży
    Art. 556–576: rękojmia za wady
    
-3. Ustawa o własności lokali: Dz.U. 2000 poz. 903 (sygnatura pierwotna)
+3. Ustawa o własności lokali: t.j. Dz.U. 2026 poz. 232 (akt pierwotny Dz.U. 1994 nr 85 poz. 388)
    ⚠ Weryfikuj aktualny tekst jednolity: ELI (RZĄD 1) → "ustawa o własności lokali"
 
 UWAGA PRZEJŚCIOWA: Inwestycje z rachunkiem powierniczym otwartym przed 01.07.2022

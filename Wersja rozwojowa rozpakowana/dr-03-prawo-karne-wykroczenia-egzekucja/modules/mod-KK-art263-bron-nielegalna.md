@@ -84,7 +84,7 @@ STRONA PODMIOTOWA: przestępstwo UMYŚLNE — możliwe w zamiarze
 
 ```
 ✅ BROŃ GAZOWA — JEST bronią palną w rozumieniu ustawy (uchwała 7
-   sędziów SN z 29.01.2004, sygn. I KZP 39/03) — posiadanie bez
+   sędziów SN z 29.01.2004, sygn. I KZP 39/03; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem) — posiadanie bez
    zezwolenia = przestępstwo. Stanowisko jednolicie akceptowane w
    orzecznictwie.
 ✅ BROŃ ALARMOWA — wprost wymieniona w art. 4 ust. 1 pkt 1 BrońAmunU
@@ -102,12 +102,12 @@ STRONA PODMIOTOWA: przestępstwo UMYŚLNE — możliwe w zamiarze
    miotacze gazu obezwładniającego, broń BIAŁA, broń CIĘCIWOWA (kusze),
    przedmioty do obezwładniania energią elektryczną (paralizatory) —
    te mogą podlegać INNYM przepisom (np. KW), ale NIE art. 263 KK
-⚠️ POSIADANIE MIMO WAŻNEGO POZWOLENIA na INNY egzemplarz — SN, wyrok z
+⚠️ AMUNICJA POZA CELEM POZWOLENIA na broń — SN, wyrok z
    16.12.2020, sygn. IV KK 420/19: penalizowane jest już samo posiadanie
-   AMUNICJI bez wymaganego zezwolenia, NIEZALEŻNIE od odrębnego
-   posiadania broni — oba (broń i amunicja) wymagają WŁASNEGO tytułu
-   prawnego, jedno pozwolenie nie legalizuje automatycznie drugiego
-   poza zakresem, na jaki zostało wydane
+   AMUNICJI bez wymaganego zezwolenia. Pozwolenie na broń obejmuje też
+   amunicję do niej, ale tylko dopuszczoną do celu pozwolenia: pozwolenie
+   łowieckie nie legalizuje nabojów zakazanych na polowaniu, choćby
+   pasowały do tej broni
 ```
 
 **Praktyczna pułapka dla kolekcjonerów militariów:** "znalazłem w domu
@@ -130,17 +130,15 @@ może być bronią wymagającą zezwolenia) WYSTARCZA do przypisania winy.
 
 ---
 
-## 5. KONSEKWENCJE DODATKOWE — OBLIGATORYJNA GRZYWNA
+## 5. KONSEKWENCJE DODATKOWE — OBLIGATORYJNE ŚWIADCZENIE PIENIĘŻNE (art. 43a KK)
 
 ```
-Niezależnie od kary pozbawienia wolności (nawet przy WARUNKOWYM
-ZAWIESZENIU) — OBLIGATORYJNA kara finansowa:
-  □ CO NAJMNIEJ 5000 zł — za POSIADANIE (§2)
-  □ CO NAJMNIEJ 10000 zł — za HANDEL (§1)
-⚠️ Dokładna podstawa prawna tego obowiązku (czy to element samego art.
-263, czy odrębny przepis, np. art. 33 §2 KK w zw. z okolicznościami) —
-NIE potwierdzona w pełni w tej sesji, zweryfikuj na ISAP przed
-wyliczeniem konkretnej sprawy.
+W razie skazania sąd ORZEKA (także przy warunkowym zawieszeniu) świadczenie pieniężne
+na Fundusz Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej — to środek karny,
+nie grzywna:
+  □ art. 43a § 2 KK — za art. 263 § 2 (posiadanie): co najmniej 5000 zł
+  □ art. 43a § 3 KK — za art. 263 § 1 (wyrób, handel): co najmniej 10 000 zł
+  □ górna granica: 60 000 zł
 ```
 
 ---
@@ -181,7 +179,7 @@ wyliczeniem konkretnej sprawy.
   zakres posiadanego zezwolenia (SN IV KK 420/19)
 □ Czy zachodzi zbieg z art. 258 KK (zorganizowana grupa) lub innymi
   przepisami z sekcji 6?
-□ Czy uwzględniono OBLIGATORYJNĄ karę finansową (min. 5000/10000 zł)
+□ Czy uwzględniono OBLIGATORYJNE świadczenie z art. 43a § 2–3 KK (min. 5000/10 000 zł)
   niezależnie od ewentualnego zawieszenia kary pozbawienia wolności?
 ```
 

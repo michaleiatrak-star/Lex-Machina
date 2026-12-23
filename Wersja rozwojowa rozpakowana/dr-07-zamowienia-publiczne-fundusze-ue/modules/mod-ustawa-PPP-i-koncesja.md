@@ -31,7 +31,7 @@
   → Koncesjonariusz ponosi ryzyko ekonomiczne → koncesja
 □ Podmiot publiczny: JST / administracja rządowa / ZOZ / uczelnia?
 □ Czy przeprowadzono analizę efektywności (Value for Money)?
-□ Czy wpis do rejestru umów PPP (MF)?
+□ Czy potrzebna opinia ministra ds. rozwoju regionalnego (art. 3b, fakultatywna) lub zgoda MF (finansowanie z budżetu państwa ponad 100 mln zł, art. 18)?
 □ Jakie procedura wyboru partnera: tryb koncesyjny czy PZP?
 ```
 
@@ -42,15 +42,15 @@
 ### PPP — zasady absolutne
 
 ```
-Podmiot publiczny (art. 2 pkt 1 uPPP): JST, adm. rządowa, ZOZ, uczelnie publiczne
-Analiza efektywności (VfM): obowiązkowa przed wszczęciem
+Podmiot publiczny (art. 2 pkt 1 uPPP): jednostka sektora finansów publicznych, podmiot prawa publicznego (lit. b), ich związki
+Ocena efektywności: obowiązkowa przed wszczęciem (art. 3a ust. 1)
 Ryzyko operacyjne: musi przejść na partnera (warunek PPP = wyłączenie z długu publicznego)
 Czas trwania: odpowiadający zwrotowi nakładów partnera
-Rejestr umów PPP: obowiązkowy wpis w Ministerstwie Finansów
+Rejestr umów PPP: ustawa PPP nie przewiduje obowiązkowego wpisu w Ministerstwie Finansów
 
 Procedura wyboru partnera:
-  → Tryb koncesyjny (gdy partner pobiera wynagrodzenie od użytkowników)
-  → Tryb PZP (gdy zamawiający wypłaca wynagrodzenie)
+  → zasada: Prawo zamówień publicznych (art. 4 ust. 1)
+  → umowa spełniająca warunki koncesji (art. 3 ustawy o umowie koncesji): ustawa koncesyjna ALBO PZP (art. 4 ust. 2)
 ```
 
 ### Koncesja — różnica od PZP i PPP
@@ -71,9 +71,9 @@ Zastosowanie: parkingi P&R, autostrady, stadiony, sieci wod-kan z opłatami,
 
 **Strategia:** Przed PPP/koncesją — analiza VfM i prawna struktury (czy ryzyko operacyjne faktycznie przechodzi). Przy umowie — klauzule o zmianie wynagrodzenia, siła wyższa, rozwiązanie.
 
-**Quality gate:** Analiza VfM przeprowadzona? Ryzyko operacyjne ustalone? Wpis do rejestru MF?
+**Quality gate:** Analiza VfM przeprowadzona? Podział zadań i ryzyk ustalony? Zgoda MF przy progu 100 mln zł?
 
-**Output:** Kwalifikacja (PPP / koncesja / PZP) → procedura wyboru → umowa → ryzyko → rejestr.
+**Output:** Kwalifikacja (PPP / koncesja / PZP) → procedura wyboru → umowa → ryzyko.
 
 **Powiązania:** `mod-PZP-zamowienia-publiczne-KIO` | `analizator-umow-v1` | `dr-08` (JST jako strona PPP)
 

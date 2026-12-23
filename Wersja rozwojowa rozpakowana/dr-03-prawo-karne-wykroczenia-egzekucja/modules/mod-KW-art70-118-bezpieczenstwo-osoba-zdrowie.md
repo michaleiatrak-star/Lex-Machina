@@ -49,12 +49,13 @@ wywołuje stan niebezpieczny dla życia/zdrowia → areszt albo grzywna.
 Art. 77 §1 — kto nie zachowuje zwykłych/nakazanych środków ostrożności
              przy TRZYMANIU zwierzęcia → ograniczenie wolności, grzywna
              do 1000 zł albo nagana
-§2 — TA SAMA kara, gdy zwierzę swoim zachowaniem stwarza niebezpieczeństwo
-     dla życia/zdrowia człowieka (typ obostrzony okolicznościowo)
+§2 — zwierzę swoim zachowaniem stwarza niebezpieczeństwo dla życia/zdrowia
+     człowieka → SUROWIEJ: ograniczenie wolności, grzywna (do 5000 zł, art. 24
+     § 1) albo nagana — typ kwalifikowany, bez limitu 1000 zł
 
 Art. 78 — kto przez DRAŻNIENIE lub PŁOSZENIE doprowadza zwierzę do tego,
           że staje się niebezpieczne → ograniczenie wolności, grzywna do
-          1000 zł
+          1000 zł albo nagana
 ```
 **Powiązanie praktyczne:** te dwa artykuły to podstawa prawna w sprawach
 o "groźnego psa" (właściciel trzymający psa na nieogrodzonej posesji lub
@@ -81,8 +82,8 @@ materiałów niebezpiecznych pożarowo oraz inne ustawowo wskazane zachowania.
 **Aktualizacja sankcji:** ustawa z 7.11.2025 r. — Dz.U. 2025 poz. 1814
 zmieniła sankcje w art. 82 § 1, 2, 4 i 5 oraz § 3. W aktualnym reżimie
 wskazane jednostki przewidują karę aresztu, ograniczenia wolności albo
-grzywny. Ta sama nowelizacja zmieniła art. 24 § 1a KW i art. 96 § 1ad KPW,
-co ma znaczenie dla maksymalnej grzywny mandatowej.
+grzywny. Grzywna za art. 82 § 1–3, 4 i 5 sięga 30 000 zł (art. 24 § 1a KW);
+nowelizacja zmieniła też art. 96 § 1ad KPW (maksymalny mandat).
 
 **RZĄD 1 / weryfikacja 2026-08-27:**
 - ELI, t.j. KW: Dz.U. 2026 poz. 1372 (stan 23.09.2026; poprzednio 2025/734);
@@ -122,19 +123,20 @@ albo grzywna.
 Kto przez RAŻĄCE naruszenie obowiązków wynikających z władzy
 rodzicielskiej dopuszcza do popełnienia przez nieletniego czynu
 zabronionego (przestępstwo, przestępstwo skarbowe, wykroczenie,
-wykroczenie skarbowe) wskazującego na DEMORALIZACJĘ nieletniego.
+wykroczenie skarbowe) wskazującego na DEMORALIZACJĘ nieletniego → grzywna albo
+nagana; osoba, pod której nadzór odpowiedzialny oddano nieletniego — surowiej (§ 2).
 
 ### Art. 106 — zagrożenie małoletniego do lat 7
 
-Dopuszczenie do przebywania małoletniego DO LAT 7 w okolicznościach
-niebezpiecznych dla zdrowia (np. pozostawienie bez opieki w miejscu
-niebezpiecznym).
+Obowiązany do opieki lub nadzoru nad małoletnim DO LAT 7 albo inną osobą
+niezdolną rozpoznać niebezpieczeństwo dopuszcza do jej przebywania w
+okolicznościach niebezpiecznych dla zdrowia → grzywna albo nagana.
 
 ### ⭐ Art. 107 — ZŁOŚLIWE NIEPOKOJENIE (przepis CENTRALNY, jeden z najczęściej stosowanych w praktyce)
 
 **Treść:** kto W CELU DOKUCZENIA innej osobie ZŁOŚLIWIE wprowadza ją
 w błąd lub w inny sposób ZŁOŚLIWIE NIEPOKOI → ograniczenie wolności,
-grzywna do 1500 zł albo nagana.
+grzywna (do 5000 zł, art. 24 § 1) albo nagana.
 
 **Katalog zachowań OTWARTY** — orzecznictwo/doktryna wymieniają: spory
 sąsiedzkie, robienie zdjęć z ukrycia, dokuczanie, śledzenie, grożenie,
@@ -202,17 +204,18 @@ niespełniającej norm sanitarnych i jej zanieczyszczanie.
 
 ### Art. 115 — obowiązkowe szczepienia (⭐ istotne praktycznie)
 
-Niepoddanie się OBOWIĄZKOWEMU SZCZEPIENIU ochronnemu lub badaniu stanu
-zdrowia. **§2 — niewykonanie obowiązku poddania MAŁOLETNIEGO
-obowiązkowemu szczepieniu ochronnemu** — bogata linia orzecznicza (SN,
-WSA, NSA — 6 pozycji w bazie standardyprawa.pl) — istotne w sprawach
-rodziców odmawiających szczepień dzieci.
+§ 1 — kto POMIMO ZASTOSOWANIA ŚRODKÓW EGZEKUCJI ADMINISTRACYJNEJ nie poddaje się
+obowiązkowemu szczepieniu lub badaniu; § 2 — sprawujący pieczę nad małoletnim lub
+osobą bezradną, który pomimo egzekucji nie poddaje jej szczepieniu lub badaniu →
+grzywna do 1500 zł albo nagana. ⛔ Linia obrony rodzica: bez uprzedniej egzekucji
+administracyjnej (grzywna w celu przymuszenia) brak znamion wykroczenia.
 
 ### Art. 116 — nakazy przy chorobie zakaźnej (⭐ istotne po pandemii)
 
-Nieprzestrzeganie NAKAZU, ZAKAZU lub OBOWIĄZKU przez CHOREGO lub
-NOSICIELA choroby zakaźnej albo OSOBĘ SPRAWUJĄCĄ NAD NIMI PIECZĘ —
-bogata linia orzecznicza SN (4 pozycje). **Bezpośrednie powiązanie z
+§ 1 — CHORY, podejrzany, mający styczność z chorym lub NOSICIEL nie przestrzega
+zakazu, nakazu lub obowiązku z przepisów o zakażeniach, o PIS lub decyzji; § 1a —
+nieprzestrzeganie ograniczeń i nakazów z ustawy o zakażeniach także przez inne osoby;
+grzywna albo nagana. Bezpośrednie powiązanie z
 `dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-stany-nadzwyczajne-sytuacje-kryzysowe.md`** — ten przepis
 jest MATERIALNOPRAWNĄ podstawą sankcji za łamanie nakazów kwarantanny/
 izolacji nakładanych w reżimie "stanu epidemii" (ustawa z 2008 r.) —

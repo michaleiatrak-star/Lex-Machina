@@ -119,6 +119,10 @@ to najsilniejszy element podobieństwa między obiema procedurami.
 
 ## 5. ⭐⭐⭐ ORZECZNICTWO SN — ZAKRES STOSOWANIA I WYMOGI TREŚCIOWE
 
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23: I CSK 551/17, III CSKP 23/21, III SK 25/16 (20.04.2017),
+IV CSK 287/16 (1.03.2017), III UK 7/19 (9.07.2020).
+⚠️ Niepotwierdzone u źródła: SA w Poznaniu I ACa 890/08 — sprawdź przed powołaniem.
+
 **Zakres przedmiotowy (uchwała SN III CZP 55/05 z 27.10.2005, podtrzymana
 III CZP 50/08 z 27.06.2008 i wyrokami II CSK 286/09 z 3.02.2010,
 I CSK 551/17 z 5.07.2018 — cytowane wprost w postanowieniu SN
@@ -140,7 +144,8 @@ wymaga, by strona **wskazała konkretny przepis** postępowania, który
 jej zdaniem sąd naruszył (tak np. V CSK 544/12, III SK 25/16); inne
 orzeczenia przyjmują, że wystarczy zgłoszenie zastrzeżenia w
 kontekście pozwalającym sądowi ustalić, na czym uchybienie polega
-(IV CSK 287/16). **Praktyczna rekomendacja kancelaryjna wobec tej
+(IV CSK 287/16; tak też samo III CSKP 23/21: wskazania przepisów „nie
+można jednak uznać za warunek skuteczności składanego zastrzeżenia”). **Praktyczna rekomendacja kancelaryjna wobec tej
 rozbieżności: zawsze wskazywać konkretny przepis** — koszt wskazania
 jest zerowy, koszt jego pominięcia przy niekorzystnej linii
 orzeczniczej to utrata zarzutu.
@@ -148,13 +153,15 @@ orzeczniczej to utrata zarzutu.
 **Adresat przepisu — sąd pierwszej instancji** (wyrok SN III UK 7/19):
 przepis art. 162 odnosi się do uchybień sądu I instancji; zastrzeżenie
 zgłasza się na posiedzeniu, na którym doszło do uchybienia, a nie
-dopiero po jego zamknięciu.
+dopiero po jego zamknięciu (w obecnym brzmieniu § 1: najpóźniej na
+kolejnym posiedzeniu).
 
-**Cel instytucji** (wyrok SA w Poznaniu I ACa 890/08, wyrok SN
-IV CSK 340/06): mobilizacja stron do bieżącego sygnalizowania
-uchybień w celu ich niezwłocznego wyeliminowania i zapobieżenia
-celowemu tolerowaniu uchybień z zamiarem wykorzystania ich dopiero
-w środku odwoławczym (zapobieganie nielojalności procesowej).
+**Cel instytucji** (wyrok SN IV CSK 340/06): aktywne współdziałanie stron
+w eliminacji uchybień bez przenoszenia ich do instancji nadrzędnej,
+pobudzanie inicjatywy stron i przyspieszenie postępowania; wyrok SA
+w Poznaniu I ACa 890/08 dodaje zapobieganie celowemu tolerowaniu uchybień
+z zamiarem wykorzystania ich dopiero w środku odwoławczym (zapobieganie
+nielojalności procesowej).
 
 ## 6. ⭐⭐ ZASTOSOWANIE DO POSTANOWIEŃ DOWODOWYCH — NAJCZĘSTSZY PRZYPADEK
 

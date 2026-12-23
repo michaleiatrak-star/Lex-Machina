@@ -60,7 +60,8 @@ Odwołanie od decyzji odmownej:   do organu wyższego stopnia (np. SKO) — KPA,
                                   (art. 16 ust. 2 pkt 1 UDIP)
 Wniosek o ponowne rozpatrzenie:  TYLKO gdy brak organu wyższego stopnia (art. 127 § 3 KPA)
 Skarga do WSA na decyzję:        30 dni od doręczenia decyzji ostatecznej (art. 53 § 1 PPSA)
-Skarga do WSA na bezczynność:    po wniesieniu ponaglenia (nie ma sztywnego terminu
+Skarga do WSA na bezczynność:    BEZ ponaglenia — UDIP go nie przewiduje, a KPA stosuje się tylko do
+                                  decyzji (NSA III OSK 2753/24, 19.03.2025; 🟨 snapshot); (nie ma sztywnego terminu
                                   — składaj gdy organ nie odpowiada po rozsądnym czasie)
 ```
 
@@ -87,7 +88,7 @@ Decyzja administracyjna (art. 16 UDIP) — musi mieć formę decyzji z uzasadnie
 
   ↓ [MILCZENIE / BEZCZYNNOŚĆ]
 Ponaglenie do organu wyższego stopnia (art. 37 KPA)
-  ↓ [po bezskutecznym ponagleniu]
+  ↓ [po upływie terminu z art. 13 UDIP; ponaglenie niewymagane]
 Skarga do WSA na bezczynność (art. 3 §2 pkt 8 PPSA)
   → WSA może: zobowiązać organ do udostępnienia + stwierdzić bezczynność +
     nałożyć grzywnę + przyznać sumę pieniężną wnioskodawcy
@@ -172,7 +173,7 @@ Procedura:
 | Teza | Dowód | Źródło | Siła | Luka | Działanie |
 |---|---|---|---|---|---|
 | Złożenie wniosku w terminie | Potwierdzenie doręczenia / e-mail z datą | wnioskodawca | wysoka | brak potwierdzenia | ePUAP / list polecony |
-| Bezczynność organu | Daty: wniosek vs brak odpowiedzi | korespondencja | wysoka | — | 14 dni po terminie → ponaglenie |
+| Bezczynność organu | Daty: wniosek vs brak odpowiedzi | korespondencja | wysoka | — | po upływie 14 dni (lub terminu z art. 13 ust. 2) → skarga do WSA |
 | Odmowa bez formy decyzji | Pismo odmowne bez oznaczenia „decyzja" | organ | wysoka | — | zarzut braku formy → skarga do WSA |
 | Informacja jest publiczna | Charakter dokumentu / zakres zadań organu | charakter prawny | wysoka | spór o charakter | orzecznictwo NSA |
 | Wykazanie interesu (inf. przetworzona) | Działalność wnioskodawcy, cel publiczny | wnioskodawca | średnia | subiektywność | konkretne uzasadnienie |
@@ -184,7 +185,7 @@ Procedura:
 ### Perspektywa wnioskodawcy
 
 1. Wniosek sformułuj precyzyjnie — dokumenty zidentyfikowane, zakres określony.
-2. Przy bezczynności — ponaglenie + skarga do WSA po bezskutecznym upływie terminu.
+2. Przy bezczynności — skarga do WSA po bezskutecznym upływie terminu, bez ponaglenia (art. 21 UDIP: akta w 15 dni, rozpoznanie w 30 dni).
 3. Odmowa bez formy decyzji to wadliwość procesowa — żądaj decyzji na piśmie.
 4. Wyłączenie prywatności lub tajemnicy — kwestionuj zakres (czy wszystkie dane są objęte?).
 5. Przy informacji przetworzonej — uzasadnij interes publiczny konkretnie i szczegółowo.
@@ -230,7 +231,7 @@ web_search: "UDIP BIP ustawa dostęp informacja Dz.U. 2022 poz. 902 isap"
 
 ## 9. OUTPUT
 
-1. Stan faktyczny; 2. Kwalifikacja (podmiot zobowiązany / charakter informacji); 3. Stan prawny (Dz.U. z ISAP); 4. Terminy; 5. Matryca dowodowa; 6. Zarzuty i kontrargumenty; 7. Analiza ryzyk; 8. Strategia; 9. Rekomendacja (wniosek o ponowne / WSA / ponaglenie); 10. Kontrola ISAP/temporalności.
+1. Stan faktyczny; 2. Kwalifikacja (podmiot zobowiązany / charakter informacji); 3. Stan prawny (Dz.U. z ISAP); 4. Terminy; 5. Matryca dowodowa; 6. Zarzuty i kontrargumenty; 7. Analiza ryzyk; 8. Strategia; 9. Rekomendacja (odwołanie albo wniosek o ponowne / skarga do WSA); 10. Kontrola ISAP/temporalności.
 
 ---
 

@@ -54,8 +54,8 @@ nabywa się Z GÓRY, z początkiem każdego roku kalendarzowego (nie
 narasta miesięcznie).
 
 **Urlop u KOLEJNEGO pracodawcy** (w tym samym roku): ustala się
-PROPORCJONALNIE do okresu zatrudnienia u TEGO pracodawcy w danym roku
-kalendarzowym.
+PROPORCJONALNIE do okresu pozostałego do końca roku (albo okresu zatrudnienia, gdy
+krótszy) — art. 155¹ §1 pkt 2; niepełny dzień zaokrągla się w górę (art. 155³).
 
 ---
 
@@ -72,17 +72,11 @@ rozwiązaniu/wygaśnięciu stosunku pracy (patrz sekcja 5) lub w innych
 szczególnych przypadkach określonych ustawą.
 
 **Termin wykorzystania:** urlopu udziela się w dni będące dla pracownika
-DNIAMI PRACY wg jego rozkładu. **Zaległy urlop** musi zostać wykorzystany
-do **30 WRZEŚNIA** roku następnego (termin praktyczny przypominany
-corocznie przez działy kadr — sprawdź dokładną podstawę prawną i czy
-nie uległa zmianie).
+DNIAMI PRACY wg jego rozkładu. Zaległy urlop pracodawca udziela najpóźniej
+do 30 WRZEŚNIA roku następnego (art. 168; nie dotyczy urlopu na żądanie).
 
-**Odwołanie pracownika z urlopu (przez pracodawcę)** — DOPUSZCZALNE
-TYLKO w sytuacjach WYJĄTKOWYCH:
-```
-□ Wystąpią NIEPRZEWIDZIANE okoliczności, ORAZ
-□ Obecność pracownika jest NIEZBĘDNA dla funkcjonowania zakładu pracy
-```
+**Odwołanie pracownika z urlopu (art. 167 §1)** — TYLKO gdy obecności w zakładzie
+wymagają okoliczności NIEPRZEWIDZIANE w chwili rozpoczynania urlopu.
 Pracodawca MUSI wtedy pokryć KOSZTY poniesione przez pracownika w
 bezpośrednim związku z odwołaniem: koszty powrotu, koszt niewykorzystanego
 pobytu, wydatki członków rodziny zmuszonych przerwać wypoczynek.
@@ -99,25 +93,19 @@ przekroczyć wymiaru proporcjonalnego wynikającego z przepisów.
 
 ## 4. URLOP NA ŻĄDANIE I ZWOLNIENIE Z TYT. SIŁY WYŻSZEJ
 
-**Urlop na żądanie:** część puli 20/26 dni (⚠️ dokładny wymiar — 4 dni
-rocznie wg powszechnej wiedzy branżowej, NIE potwierdzony bezpośrednim
-cytatem z KP w tej sesji — zweryfikuj) — dla nagłych/awaryjnych sytuacji
-uniemożliwiających stawienie się w pracy.
+**Urlop na żądanie (art. 167², 167³):** do 4 DNI w roku kalendarzowym w ramach puli
+20/26 dni, łącznie u wszystkich kolejnych pracodawców; żądanie najpóźniej w dniu
+rozpoczęcia urlopu.
 
-**Zwolnienie z obowiązku świadczenia pracy — SIŁA WYŻSZA (nowość
-zidentyfikowana w tej sesji):** pracownik ma prawo wnioskować o zwolnienie
-z obowiązku pracy w sytuacjach związanych z DZIAŁANIEM SIŁY WYŻSZEJ —
-pojęcie rozumiane SZEROKO w doktrynie/orzecznictwie. Uprawnienie: **do 2
-DNI lub 16 GODZIN** wolnego — wystarczy złożyć wniosek, pracodawca ma
-OBOWIĄZEK go uwzględnić (⚠️ sprawdź dokładną podstawę prawną — art. z
-Działu VIII, prawdopodobnie powiązany z dyrektywą UE work-life balance —
-zweryfikuj przy użyciu).
+**Zwolnienie z powodu SIŁY WYŻSZEJ (art. 148¹):** 2 DNI albo 16 GODZIN w roku, w pilnych
+sprawach RODZINNYCH spowodowanych chorobą lub wypadkiem, gdy niezbędna jest natychmiastowa
+obecność; wniosek najpóźniej w dniu zwolnienia, pracodawca MUSI udzielić; wynagrodzenie
+w wysokości POŁOWY.
 
-**Urlop OPIEKUŃCZY (Rozdział Ia):** ⚠️ nieopracowany szczegółowo w tej
-sesji — związany z opieką nad członkiem rodziny/domownikiem — sprawdź
-wymiar i zasady przy konkretnej sprawie. Wg jednego ze źródeł: 5 dni
-doliczane do puli 20/26 dni normalnego urlopu — niewykorzystany PRZEPADA
-(nie kumuluje się jak urlop wypoczynkowy).
+**Urlop OPIEKUŃCZY (art. 173¹):** 5 dni w roku na osobistą opiekę lub wsparcie dziecka,
+rodzica, małżonka albo osoby ze wspólnego gospodarstwa z poważnych względów medycznych;
+wniosek co najmniej 1 dzień wcześniej; wlicza się do okresu zatrudnienia (art. 173²).
+BEZ wynagrodzenia, o ile przepisy zakładowe nie stanowią inaczej.
 
 ---
 
@@ -127,18 +115,15 @@ doliczane do puli 20/26 dni normalnego urlopu — niewykorzystany PRZEPADA
 §1 — W przypadku NIEWYKORZYSTANIA przysługującego urlopu w całości/
      części z powodu ROZWIĄZANIA lub WYGAŚNIĘCIA stosunku pracy —
      przysługuje EKWIWALENT PIENIĘŻNY
-§2 — Jeśli świadczenie pieniężne za czas urlopu jest NIŻSZE od
-     wynagrodzenia z art. 172 (za czas urlopu) lub od ekwiwalentu —
-     pracodawca MUSI wypłacić różnicę
+§2 — UCHYLONY
 §3 — Pracodawca NIE MA obowiązku wypłaty ekwiwalentu, gdy strony
      postanowią o wykorzystaniu urlopu w czasie pozostawania pracownika
      w stosunku pracy na podstawie KOLEJNEJ umowy o pracę zawartej
      z TYM SAMYM pracodawcą BEZPOŚREDNIO po rozwiązaniu/wygaśnięciu
      poprzedniej umowy
-§4-5 (⭐ NOWE, dodane nowelizacją Dz.U. 2026 poz. 25, w życie 27.01.2026) —
-     jasne zasady WYPŁATY ekwiwalentu: w NAJBLIŻSZYM ustalonym terminie
-     wypłaty wynagrodzenia (kończy wcześniejszą niepewność co do
-     terminu wypłaty ekwiwalentu przy rozwiązaniu umowy)
+§4-5 (Dz.U. 2026 poz. 25, od 27.01.2026) — ekwiwalent w terminie wypłaty
+     wynagrodzenia (art. 85); gdy termin ten przypada PRZED ustaniem stosunku pracy
+     — w 10 dni od ustania (dzień wolny → dzień poprzedzający)
 ```
 
 **Podstawa obliczenia:** wynagrodzenie pracownika oraz inne świadczenia
@@ -151,11 +136,10 @@ aktualną treść przy wyliczeniach).
 
 ## 6. URLOPY BEZPŁATNE (Rozdział II, art. 174-175¹)
 
-⚠️ NIE zweryfikowane szczegółowo w tej sesji. Ogólna zasada (wiedza
-ogólna, do potwierdzenia): urlop bezpłatny udzielany na PISEMNY wniosek
-pracownika, okres urlopu bezpłatnego NIE wlicza się do stażu pracy, od
-którego zależą uprawnienia pracownicze (z zastrzeżeniami dla okresów do
-3 miesięcy przy niektórych uprawnieniach — zweryfikuj dokładnie).
+Na wniosek pracownika w postaci papierowej lub elektronicznej pracodawca MOŻE udzielić urlopu
+bezpłatnego (art. 174 §1); nie wlicza się on do okresu pracy, od którego zależą uprawnienia (§2);
+przy urlopie dłuższym niż 3 miesiące strony mogą przewidzieć odwołanie z ważnych przyczyn (§3).
+Wyjątek: urlop za zgodą pracownika na pracę u innego pracodawcy (art. 174¹) — wlicza się.
 
 ---
 
@@ -166,7 +150,7 @@ którego zależą uprawnienia pracownicze (z zastrzeżeniami dla okresów do
   (wliczanie okresów B2B/zlecenia, patrz mod-KP-prawo-pracy.md)
 □ Sprawdź czy wymiar (20 czy 26 dni) i proporcjonalność (niepełny etat/
   pierwszy rok pracy) zostały wyliczone poprawnie
-□ Czy pracodawca odwołał pracownika z urlopu ZGODNIE z przesłankami
+□ Czy pracodawca odwołał pracownika z urlopu ZGODNIE z art. 167
   (nieprzewidziane okoliczności + niezbędność obecności) i pokrył koszty?
 □ Czy zaległy urlop został wykorzystany do 30 września — jeśli nie,
   czyja to "wina" proceduralna (roszczenie o wykorzystanie vs ekwiwalent)?

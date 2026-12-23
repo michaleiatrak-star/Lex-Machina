@@ -7,7 +7,7 @@
 **Korekta 2026-12-13:** droga odwołania od decyzji WZON (sąd pracy i ubezpieczeń społecznych, nie SKO/WSA) i kwoty zaokrąglone w górę — sprawdzone w t.j. z ELI: Dz.U. 2026 poz. 873 (art. 4 ust. 2, art. 30), poz. 884 (art. 6c ust. 8), poz. 468 (art. 477^9 KPC).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** Ustawa o świadczeniu wspierającym — Dz.U. 2023 poz. 1429 | Ustawa o rehabilitacji — Dz.U. 2026 poz. 884 t.j. ze zm.
+**Źródło weryfikacji:** Ustawa o świadczeniu wspierającym — t.j. Dz.U. 2026 poz. 873 | Ustawa o rehabilitacji — Dz.U. 2026 poz. 884 t.j. ze zm.
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu i aktualne kwoty przed powołaniem → isap.sejm.gov.pl + web_search
 
@@ -16,8 +16,8 @@
 ## ⚡ ALERT — NOWY SYSTEM OD 2024, ZAKOŃCZONE WDRAŻANIE W 2026
 
 ```
-Świadczenie wspierające zastąpiło dotychczasowy 500+ dla niepełnosprawnych
-(który był świadczeniem uzupełniającym — odrębna ustawa).
+Świadczenie wspierające NIE zastąpiło świadczenia uzupełniającego
+(„500+” dla niezdolnych do samodzielnej egzystencji) — to odrębna ustawa i odrębne prawo.
 
 HARMONOGRAM WDROŻENIA (zakończony w 2026):
   2024 r. (I etap):  dostęp dla osób z 87–100 pkt
@@ -39,7 +39,7 @@ OD 01.01.2026: świadczenie wspierające przysługuje WSZYSTKIM z decyzją WZON
 
 | Akt | Dz.U. |
 |---|---|
-| Ustawa z dnia 7 lipca 2023 r. o świadczeniu wspierającym | Dz.U. 2023 poz. 1429 ze zm. |
+| Ustawa z dnia 7 lipca 2023 r. o świadczeniu wspierającym | t.j. Dz.U. 2026 poz. 873 |
 | Ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych | Dz.U. 2026 poz. 884 t.j. ze zm. |
 | Rozp. MRPiPS w sprawie ustalania poziomu potrzeby wsparcia | Dz.U. 2023 — weryfikuj aktualny w ELI (RZĄD 1) |
 
@@ -52,7 +52,7 @@ OD 01.01.2026: świadczenie wspierające przysługuje WSZYSTKIM z decyzją WZON
 □ Czy wniosek do ZUS złożono w terminie 3 miesięcy od decyzji WZON? → wyrównanie
 □ Czy osoba przebywa w DPS lub placówce całodobowej? → wyłączenie
 □ Jakie inne świadczenia pobiera? → sprawdź możliwość łączenia
-□ Czy opiekun pobierał świadczenie pielęgnacyjne / spec. zasiłek? → wyjątek etapowy
+□ Czy opiekun pobiera świadczenie pielęgnacyjne / spec. zasiłek / zasiłek dla opiekuna? → NIE łączy się (art. 63 ust. 6)
 □ Czy decyzja WZON jest w toku odwołania? → wstrzymanie świadczenia
 □ Aktualny stan sprawy: WZON / ZUS / odwołanie do sądu pracy i ubezpieczeń społecznych (od decyzji WZON albo ZUS)?
 ```
@@ -68,7 +68,7 @@ ETAP 1 — Ustalenie poziomu potrzeby wsparcia (organ: WZON):
   1. Wniosek do WZON (Wojewódzki Zespół ds. Orzekania o Niepełnosprawności)
      + kwestionariusz samooceny + dokumentacja medyczna
   2. WZON przeprowadza ocenę funkcjonalną (25 najwyższych wyników z 32 czynności)
-  3. Decyzja WZON ustalająca poziom potrzeby wsparcia w skali 70–100 pkt
+  3. Decyzja WZON ustalająca poziom potrzeby wsparcia w skali 0–100 pkt (świadczenie od 70)
   4. Odwołanie od decyzji WZON → sąd pracy i ubezpieczeń społecznych (art. 6c ust. 8 ustawy
      o rehabilitacji); wnosi się do WZON w terminie miesiąca od doręczenia (art. 477^9 § 1 KPC).
      NIE SKO ani WSA: decyzja WZON nie podlega kontroli sądów administracyjnych.
@@ -76,7 +76,8 @@ ETAP 1 — Ustalenie poziomu potrzeby wsparcia (organ: WZON):
 ETAP 2 — Przyznanie świadczenia (organ: ZUS):
   1. Wniosek do ZUS (PUE ZUS) na podstawie ostatecznej decyzji WZON
      ⚠️ Złóż w terminie 3 miesięcy od wydania decyzji WZON → wyrównanie od miesiąca
-        złożenia wniosku do WZON lub od wskazanej daty
+        złożenia wniosku do WZON (art. 26 ust. 2); po odwołaniu do sądu 3 miesiące liczy się
+        od uprawomocnienia się decyzji WZON (art. 26 ust. 4)
   2. ZUS wydaje decyzję o przyznaniu świadczenia
   3. Odwołanie od decyzji ZUS → SO (wydział pracy i ubezpieczeń) — termin 1 miesiąc
 ```
@@ -169,10 +170,12 @@ Warunki ŁĄCZNE:
   □ Posiadanie OSTATECZNEJ decyzji WZON z poziomem ≥ 70 punktów
   □ Brak pobytu w DPS, ZOL, zakładzie całodobowej opieki
 
-Wyłączenia:
-  □ Pobyt w domu pomocy społecznej (DPS)
-  □ Pobyt w zakładzie opiekuńczo-leczniczym (ZOL)
-  □ Pobyt w innej placówce zapewniającej całodobową opiekę
+Wyłączenia (art. 5):
+  □ Umieszczenie w DPS, rodzinnym domu pomocy, ZOL, zakładzie pielęgnacyjno-opiekuńczym
+    albo placówce całodobowej opieki z przepisów o pomocy społecznej
+  □ Zakład karny, areszt śledczy, zakład poprawczy, schronisko dla nieletnich
+  □ Prawo za granicą do podobnego świadczenia (własne albo innej osoby na opiekę),
+    chyba że umowa dwustronna stanowi inaczej
 ```
 
 ---
@@ -183,11 +186,13 @@ Wyłączenia:
 MOŻNA łączyć:
   □ Renta socjalna (w tym z nowym dodatkiem dopełniającym)
   □ Renta z tytułu niezdolności do pracy (ZUS)
-  □ Świadczenie pielęgnacyjne opiekuna
   □ Programy PFRON (rehabilitacja zawodowa i społeczna)
 
 NIE MOŻNA łączyć:
   □ Z pobytem w placówce całodobowej (wyłączenie)
+  □ Ze świadczeniem pielęgnacyjnym, specjalnym zasiłkiem opiekuńczym i zasiłkiem dla opiekuna
+    pobieranym na tę samą osobę — art. 63 ust. 6; wypłatę wstrzymuje się (ust. 9), a pobrane
+    za ten sam okres są nienależnie pobrane (ust. 11). Przed wnioskiem porównaj opłacalność
 
 Cechy świadczenia:
   □ Niezależne od dochodu — brak kryterium dochodowego
@@ -203,7 +208,7 @@ Cechy świadczenia:
 ```
 Złożenie wniosku do ZUS w ciągu 3 miesięcy od dnia wydania decyzji WZON:
   → Świadczenie od miesiąca złożenia wniosku do WZON (wyrównanie wstecz)
-  → LUB od wskazanej przez wnioskodawcę daty
+  → Po odwołaniu od decyzji WZON: 3 miesiące od jej uprawomocnienia się (art. 26 ust. 4)
 
 Złożenie po 3 miesiącach:
   → Świadczenie wyłącznie od miesiąca złożenia wniosku do ZUS

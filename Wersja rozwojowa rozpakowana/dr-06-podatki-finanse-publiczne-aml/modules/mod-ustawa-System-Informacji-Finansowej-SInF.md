@@ -20,7 +20,7 @@ source_policy: "RZĄD 1 only"
 ## 2. Co trafia do SInF (rozdział 3)
 
 - Informacja rejestrowana: informacja o rachunku oraz o umowach przechowywania przedmiotów i papierów wartościowych i udostępnienia skrytki sejfowej (art. 4; wyłączenia dla umów z sektorem publicznym).
-- Obowiązek instytucji zobowiązanych (art. 3 pkt 2: banki krajowe i oddziały instytucji kredytowych i banków zagranicznych, SKOK i Kasa Krajowa, instytucje płatnicze i pieniądza elektronicznego oraz pozostałe wymienione w przepisie) przy otwarciu, zmianie, zamknięciu (art. 10–11); zakres danych (art. 12); przekaz przez STIR (art. 13) w 3 dni (art. 14).
+- Obowiązek instytucji zobowiązanych (art. 3 pkt 2: banki krajowe i oddziały instytucji kredytowych i banków zagranicznych, SKOK i Kasa Krajowa, instytucje płatnicze i pieniądza elektronicznego oraz pozostałe wymienione w przepisie) przy otwarciu, zmianie, zamknięciu (art. 10–11); zakres danych (art. 12); przekaz przez STIR (art. 13) w 3 dni, bez sobót i dni ustawowo wolnych (art. 14).
 - Przechowywanie 5 lat od zamknięcia rachunku lub końca umowy, z możliwością przedłużenia o najwyżej 5 lat po ocenie konieczności (art. 16).
 
 ## 3. Kto ma dostęp (rozdział 4)
@@ -31,7 +31,7 @@ source_policy: "RZĄD 1 only"
 
 ## 4. Sankcje
 
-- Kara pieniężna do 1 500 000 zł dla instytucji zobowiązanej za nieprzekazanie w terminie, niekompletne lub niezgodne informacje; nakłada KNF albo inny organ według przepisu (art. 31); izba rozliczeniowa (art. 32).
+- Kara pieniężna do 1 500 000 zł dla instytucji zobowiązanej za nieprzekazanie w terminie, niekompletne lub niezgodne informacje; nakłada KNF albo naczelnik urzędu celno-skarbowego, zależnie od kontroli (art. 31 ust. 2); izba rozliczeniowa (art. 32).
 - Przestępstwa: ujawnienie informacji z SInF osobom nieuprawnionym (art. 34), przetwarzanie bez uprawnienia (art. 35).
 
 ## 5. Praktyka

@@ -48,7 +48,11 @@ PODSTAWA: art. 431 §1 Kodeksu cywilnego — "Kto zwierzę chowa albo się
     indziej: w OCENIE, czy zachowano "należytą ostrożność" (patrz
     niżej, sekcja 3) I w ewentualnym PRZYCZYNIENIU SIĘ poszkodowanego
 
-JEDYNY SPOSÓB UWOLNIENIA SIĘ OD ODPOWIEDZIALNOŚCI: właściciel MUSI
+⚠️ ART. 431 § 2 KC: nawet przy braku winy poszkodowany może żądać całkowitego lub częściowego
+  naprawienia szkody, jeżeli z okoliczności (zwłaszcza z porównania stanu majątkowego stron)
+  wynika, że wymagają tego ZASADY WSPÓŁŻYCIA SPOŁECZNEGO
+
+UWOLNIENIE SIĘ OD ODPOWIEDZIALNOŚCI Z § 1: właściciel MUSI
   udowodnić, że ANI on, ANI osoba odpowiedzialna za zwierzę NIE
   PONOSI WINY — W PRAKTYCE bardzo TRUDNE do wykazania (np. pies
   wcześniej NIGDY nie wykazywał agresywnych/nieprzewidywalnych

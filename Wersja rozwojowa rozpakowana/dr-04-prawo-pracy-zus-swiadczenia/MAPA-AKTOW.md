@@ -30,7 +30,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o układach zbiorowych pracy i porozumieniach zbiorowych + routing związkowy | Dz.U. 2025 poz. 1661 ze zm. + właściwe ustawy związkowe | `mod-ustawa-zwiazki-zawodowe-spory-zbiorowe` | ✅ aktywny |
 | Ustawa o związkach zawodowych; ustawa o informowaniu pracowników i przeprowadzaniu z nimi konsultacji | ZZ t.j. Dz.U. 2026 poz. 549 t.j.; informowanie pracowników Dz.U. 2006 poz. 550 ze zm. (bez t.j.); ✅ obie zm. Dz.U. 2026 poz. 1340 w mocy od 30.10.2026 (ZZ art. 32 ust. 9¹, art. 32¹; 2006/550 art. 5 ust. 1, art. 13) ✅ [VER] RZĄD 1 2026-10-17 | `mod-ustawa-zwiazki-zawodowe-spory-zbiorowe` | ✅ aktywny; temporal gate 30.10.2026 |
 | Karta Nauczyciela — aspekty pracownicze | Dz.U. 2026 poz. 515 t.j. ze zm. | `mod-ustawa-karta-nauczyciela-pracownicze` | ✅ aktywny; fresh gate |
-| Ustawa o rynku pracy i służbach zatrudnienia | Dz.U. 2025 poz. 620 ze zm. (m.in. 2026/507 art. 11 — CEIDG, w życie 14.10.2026) | `mod-ustawa-rynek-pracy-zatrudnienie` | ✅ aktywny |
+| Ustawa o rynku pracy i służbach zatrudnienia | Dz.U. 2026 poz. 1575 t.j. (stan na 4.11.2026; akt pierwotny 2025/620) ✅ [VER] RZĄD 1 2026-12-23 | `mod-ustawa-rynek-pracy-zatrudnienie` | ✅ aktywny |
 | Ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych / PFRON; orzeczenie o stopniu niepełnosprawności, odwołanie od orzeczenia zespołu do spraw orzekania o niepełnosprawności | Dz.U. 2026 poz. 884 t.j. ze zm. | `mod-ustawa-rehabilitacja-PFRON` | ✅ aktywny; ✅ VER 2026-09-01 RZĄD 1 (ELI DU/2026/884: obwieszczenie 19.06.2026, ogł. 1.07.2026, obowiązujący; DU/2025/913 — status wygaśnięcie aktu) |
 | Ustawa o systemie ubezpieczeń społecznych (SUS) — current-state | Dz.U. 2026 poz. 1474 t.j. (ELI 2026-11-11); 2025/1413 w mocy od 2026-11-01; 2026/734 art. 36 ust. 13a–13b w mocy od 2026-12-06; ⏳ 2026/507 art. 5 (art. 36b ust. 2, art. 43 ust. 5aa — zgłoszenia przez CEIDG, spółka cywilna) od 1.11.2028 | `mod-SUS-current-state-COV.md` + `mod-SUS-ZUS-ubezpieczenia-spoleczne` + rodzina modułów SUS | 🟢 B+/COV; fresh gate |
 | SUS — podstawa wymiaru składek / rozporządzenie składkowe | aktualne brzmienie SUS + właściwego rozporządzenia składkowego | `mod-ROZP-SKLADKOWE-podstawa-wymiaru` | ✅ aktywny; fresh gate kwot, wyłączeń i limitów |
@@ -80,7 +80,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-22 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-22 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-23 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-23 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2025/236 | — | — | 1 |
 | DU/2025/316 | — | — | 1 |
 | DU/2025/1577 | DU/2026/1542 (od 2027-01-01) | — | 1 |
-| DU/2025/1644 | DU/2026/26 (od 2027-01-01) | — | 4 |
+| DU/2025/1644 | DU/2026/26 (od 2027-01-01), DU/2026/1752 (od 2027-09-22) | — | 4 |
 | DU/2025/1661 | — | — | 1 |
 | DU/2025/1691 | — | — | 3 |
 | DU/2025/1714 | DU/2026/1296 (od 2026-11-06) | — | 1 |
@@ -113,7 +113,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/549 | DU/2026/1340 (od 2026-10-30) | — | 1 |
 | DU/2026/639 | DU/2026/974 (od 2026-08-05), DU/2026/986 (od 2026-08-07) | — | 1 |
 | DU/2026/795 | — | — | 1 |
-| DU/2026/854 | DU/2026/1123 (od 2028-01-01) | — | 8 |
+| DU/2026/854 | DU/2026/1752 (od 2027-09-22), DU/2026/1123 (od 2028-01-01) | — | 8 |
 | DU/2026/873 | — | — | 1 |
 | DU/2026/884 | DU/2026/1556 (od 2026-12-10), DU/2026/1102 (od 2029-01-01) | — | 2 |
 | DU/2026/986 | — | — | 1 |
@@ -125,4 +125,5 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/1474 | DU/2026/1556 (od 2026-12-10), DU/2026/1752 (od 2027-09-22), DU/2026/1713 (od 2027-12-17), DU/2026/1605 (od 2028-01-01) | — | 14 |
 | DU/2026/1533 | DU/2026/1713 (od 2027-09-17) | — | 11 |
 | DU/2026/1556 | — | — | 1 |
+| DU/2026/1575 | DU/2026/1605 (od 2028-01-01), DU/2026/1728 (od 2028-01-01) | — | 1 |
 <!-- migawka:koniec -->

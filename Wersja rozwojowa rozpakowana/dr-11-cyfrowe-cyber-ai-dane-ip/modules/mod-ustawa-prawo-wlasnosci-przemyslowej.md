@@ -24,15 +24,15 @@ Rejestracja UPRP (Polska) lub EUIPO (UE). Czas: 10 lat (odnawialny).
 **Wzory przemysłowe:** Ochrona wyglądu produktu (5 × 5 = do 25 lat). Wzory użytkowe: 10 lat.
 
 **Naruszenie IP:**
-- Roszczenia cywilne: zaniechanie, odszkodowanie, zyski (art. 296 p.w.p.)
-- Odpowiedzialność karna: art. 303–310 p.w.p. (do 2 lat pozbawienia wolności)
+- Roszczenia cywilne: patent — art. 287, znak towarowy — art. 296 p.w.p. (zaniechanie, wydanie korzyści, przy winie odszkodowanie na zasadach ogólnych albo opłata licencyjna)
+- Odpowiedzialność karna: art. 303–310 p.w.p.; podrabianie znaków — art. 305 (do 2 lat; surowiej przy stałym źródle dochodu lub znacznej wartości, ust. 3); art. 303, 304, 305 ust. 1–2 ścigane na wniosek (art. 310 ust. 1)
 
 ## Zasady absolutne
 ```
 Patent:     Pierwszeństwo od daty zgłoszenia (not first-to-invent)
 Znak:       Nieużywanie przez 5 lat → wygaśnięcie na wniosek (art. 169 p.w.p.)
 Know-how:   Ochrona przez UZNK (tajemnica przedsiębiorstwa) — bez rejestracji
-Domena:     Nie jest prawem IP — spory PARINT/Sąd w razie konfliktu
+Domena:     Nie jest prawem IP — spór: sąd polubowny ds. domen albo sąd powszechny (właściwość sprawdź w regulaminie rejestru)
 ```
 
 ## Weryfikacja online

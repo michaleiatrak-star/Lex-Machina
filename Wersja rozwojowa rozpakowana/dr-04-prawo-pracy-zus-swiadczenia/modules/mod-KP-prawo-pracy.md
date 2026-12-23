@@ -101,20 +101,22 @@ PRZEDAWNIENIE (art. 291):
 ### Wypowiedzenie — wymogi formalne (art. 30 KP)
 
 ```
-Przy umowie na czas NIEOKREŚLONY pracodawca MUSI:
-  □ Forma pisemna
-  □ Konkretna, prawdziwa i rzeczywista przyczyna
-    (ogólnikowa lub pozorna → wadliwość = skuteczne odwołanie)
-  □ Pouczenie o prawie odwołania w 21 dniach do sądu pracy
-  □ Konsultacja ze ZZ (art. 38 KP) gdy ZOZ istnieje
+Przy umowie na czas NIEOKREŚLONY i OKREŚLONY pracodawca MUSI:
+  □ Oświadczenie na piśmie (art. 30 § 3)
+  □ Konkretna, prawdziwa i rzeczywista przyczyna (art. 30 § 4)
+    (ogólnikowa lub pozorna → wadliwość = podstawa odwołania)
+  □ Pouczenie o prawie odwołania do sądu pracy (art. 30 § 5); termin 21 dni (art. 264 § 1)
+  □ Konsultacja ze ZZ (art. 38 KP): zawiadomienie z przyczyną w postaci
+    papierowej lub elektronicznej; zastrzeżenia ZZ w 5 dni
+  (KOREKTA 2026-12-23: było „przy umowie na czas określony przyczyna NIE jest
+  wymagana” — stan nieaktualny; t.j. 2026/1245, art. 30 § 4, art. 38 § 1)
 
-Przy umowie na czas OKREŚLONY:
-  □ Forma pisemna
-  □ Przyczyna — NIE jest wymagana (art. 30 §4 in fine KP)
-    ⚠️ Wyjątek: gdy pracodawca podaje przyczynę → musi być prawdziwa
+Umowa na okres PRÓBNY: art. 30 § 4 i art. 38 § 1 jej nie wymieniają
+  (przyczyna i konsultacja — tylko umowy na czas określony i nieokreślony;
+  przyczyna także przy rozwiązaniu bez wypowiedzenia każdej umowy).
 ```
 
-### Okresy wypowiedzenia (art. 36 KP — weryfikuj w ELI (RZĄD 1) po reformie stażu)
+### Okresy wypowiedzenia (art. 36 § 1 KP — czas określony i nieokreślony)
 
 | Staż u danego pracodawcy | Okres |
 |---|---|
@@ -122,7 +124,7 @@ Przy umowie na czas OKREŚLONY:
 | ≥ 6 miesięcy do < 3 lat | 1 miesiąc |
 | ≥ 3 lata | 3 miesiące |
 
-> ⚠️ Po reformie stażu (Dz.U. 2025 poz. 1423) — do stażu wlicza się teraz m.in. zlecenia i JDG. Oblicz staż zgodnie z nowym art. 30² KP.
+> ⚠️ Po reformie stażu (Dz.U. 2025 poz. 1423) — do stażu wlicza się teraz m.in. zlecenia i JDG. Do stażu u DANEGO pracodawcy (art. 36) — tylko okresy pracy na rzecz tego pracodawcy (art. 302¹ § 8 KP).
 
 ### Dyscyplinarka (art. 52 KP) — kiedy obalić
 
@@ -141,11 +143,11 @@ Przy umowie na czas OKREŚLONY:
 
 | Chroniony | Podstawa | Zakres ochrony |
 |---|---|---|
-| Ciąża | art. 177 KP | Zakaz wypowiedzenia i rozwiązania od momentu zajścia w ciążę |
+| Ciąża | art. 177 KP | Zakaz wypowiedzenia, rozwiązania i przygotowań do nich w okresie ciąży; wyjątek: wina pracownicy i zgoda ZOZ (§ 1 pkt 2) |
 | Wiek przedemerytalny | art. 39 KP | 4 lata przed uzyskaniem prawa do emerytury |
 | Zwolnienie lekarskie (L4) | art. 41 KP | Zakaz w trakcie zwolnienia (do limitów z art. 53 KP) |
 | Działacz ZZ | art. 32 ustawy o ZZ | Zakaz bez zgody zarządu ZOZ |
-| Urlop macierzyński / rodzicielski | art. 177, 186⁸ KP | Zakaz przez cały urlop — ⚠️ TO JEST tylko aspekt OCHRONNY; pełna treść urlopów (długości, warunki) ✅ NAPRAWIONA 2026-08-13 (F-27): patrz `mod-KP-dzial-VIII-rodzicielstwo.md` |
+| Urlop macierzyński / ojcowski / rodzicielski; wychowawczy | art. 177; art. 186⁸ KP | Zakaz od dnia złożenia wniosku do końca urlopu; wniosek złożony przedwcześnie — od 14 / 21 / 7 dni przed urlopem (art. 177 § 1¹), wychowawczy — 21 dni (art. 186⁸ § 3) — ⚠️ TO JEST tylko aspekt OCHRONNY; pełna treść urlopów (długości, warunki) ✅ NAPRAWIONA 2026-08-13 (F-27): patrz `mod-KP-dzial-VIII-rodzicielstwo.md` |
 
 ### Roszczenia pracownika (art. 45 KP)
 
@@ -157,9 +159,13 @@ ODSZKODOWANIE (art. 47¹ KP):
   ⚠️ Dolna granica: 2 TYGODNIE — nie miesiące
 
 PRZYWRÓCENIE DO PRACY + wynagrodzenie za czas procesu (art. 47 KP):
-  Standardowo: nie więcej niż 3 miesiące, nie mniej niż 1 miesiąc
+  Warunek: pracownik podjął pracę w wyniku przywrócenia
+  Standardowo: nie więcej niż za 2 miesiące; gdy okres wypowiedzenia
+  wynosił 3 miesiące — nie więcej niż za 1 miesiąc
   Pracownik chroniony (ciąża, wiek przedemeryt., działacz ZZ):
     → wynagrodzenie za CAŁY czas pozostawania bez pracy — BRAK LIMITU
+  (KOREKTA 2026-12-23: było „nie więcej niż 3 miesiące, nie mniej niż
+  1 miesiąc”; t.j. 2026/1245, art. 47)
 ```
 
 ---
@@ -187,7 +193,8 @@ TERMIN NA DOKUMENTACJĘ: 24 miesiące od wejścia ustawy w życie
 
 WPŁYW NA ROSZCZENIA:
   ⚠️ Wymiar urlopu — szybsze osiągnięcie 10 lat → 26 dni
-  ⚠️ Okresy wypowiedzenia (art. 36 KP) — mogą być dłuższe niż dotąd
+  ⚠️ Okresy wypowiedzenia (art. 36 KP) — dłuższe tylko o okresy pracy na rzecz
+    TEGO pracodawcy na innej podstawie (art. 302¹ § 8)
   ⚠️ Odprawy (ustawa o zwolnieniach grupowych) — mogą wzrosnąć
   ⚠️ Dodatki stażowe w sektorze publicznym — automatycznie przeliczane
 ```

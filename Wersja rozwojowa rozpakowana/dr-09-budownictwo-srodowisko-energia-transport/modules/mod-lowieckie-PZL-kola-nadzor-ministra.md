@@ -194,7 +194,8 @@ bezpośrednio uzupełnia `mod-szkody-lowieckie-szacowanie-odszkodowanie.md`:
 | **uchybienie przez koło terminowi** z art. 46c ust. 8 lub art. 46e ust. 3 (ust. 2b) | PZŁ ponosi **odpowiedzialność SOLIDARNĄ** | do **koła** (ust. 2d) |
 
 ⭐ **Wniosek dla pozwu o odszkodowanie łowieckie:** przy zlikwidowanym kole
-lub przy uchybieniu terminom szacowania **można pozwać PZŁ** — w drugim
+(gdy jego majątek nie wystarcza) lub przy uchybieniu terminowi wypłaty
+odszkodowania **można pozwać PZŁ** — w drugim
 wypadku solidarnie z kołem. Dla zarządu koła to z kolei realne ryzyko
 osobiste (regres z ust. 2c), z ciężarem wykazania braku winy **po stronie
 członka zarządu**.
@@ -276,7 +277,7 @@ organu działającego po formalnym upływie kadencji.
 
 ---
 
-## 6. ZADANIA PZŁ (art. 34) — 12 POZYCJI
+## 6. ZADANIA PZŁ (art. 34) — 14 POZYCJI
 
 Prowadzenie gospodarki łowieckiej (pkt 1); troska o rozwój łowiectwa
 i współdziałanie z administracją, PGL LP, parkami narodowymi i organizacjami
@@ -298,9 +299,7 @@ ust. 1 pkt 3 (delikt dyscyplinarny). **Pkt 6** był współprzedmiotem sprawy
 postępowania dyscyplinarnego; odpowiedzią ustawodawcy było dodanie Rozdz. 6a.
 
 ⚠️ **Pkt 11a** — punkt styku z ustawą z 21.11.2025 o zdrowiu zwierząt,
-której metryka Dz.U. **nadal pozostaje nieustalona** (sygnał otwarty od sesji
-2026-08-16, powtórzony w module Rozdz. 8). Nie zamykać tego wątku bez
-ustalenia pozycji publikacyjnej.
+Dz.U. 2025 poz. 1795 (w życie od 18.03.2026).
 
 ---
 
@@ -360,8 +359,8 @@ uchwały**. **Ust. 11** — prawo żądania innych wyjaśnień od KZD, NRŁ i ZG
 
 ⭐ **Konsekwencja procesowa:** skoro środki z ust. 9 zapadają **w formie
 decyzji administracyjnej**, przysługuje od nich tryb administracyjny
-(wniosek o ponowne rozpatrzenie sprawy przez ministra — organ naczelny),
-a następnie **skarga do WSA**. To **druga**, obok art. 42da ust. 3, droga
+(wniosek o ponowne rozpatrzenie sprawy przez ministra — art. 127 § 3 KPA)
+albo od razu **skarga do WSA** (art. 52 § 3 PPSA). To **druga**, obok art. 42da ust. 3, droga
 z Prawa łowieckiego na sąd administracyjny — i jedyna dotycząca ustroju PZŁ.
 ⚠️ [NIEWERYFIKOWANE] czy przepisy szczególne modyfikują tu tryb z KPA —
 sprawdzić przy sprawie przez `dr-05`.
@@ -369,7 +368,7 @@ sprawdzić przy sprawie przez `dr-05`.
 ⚠️ **Rozgraniczenie dwóch nadzorów — częsty błąd:**
 | Przedmiot | Organ nadzoru | Forma | Zaskarżenie |
 |---|---|---|---|
-| uchwały **kół łowieckich** | **zarząd okręgowy PZŁ** (art. 33 ust. 5) | uchylenie w ramach nadzoru korporacyjnego | tryb wewnątrzorganizacyjny → art. 33 ust. 6 (sąd okręgowy) |
+| uchwały **kół łowieckich** | **zarząd okręgowy PZŁ** (art. 33 ust. 5) | uchylenie w ramach nadzoru korporacyjnego | tryb wewnątrzorganizacyjny; art. 33 ust. 6 (sąd okręgowy) tylko w sprawach utraty członkostwa w kole, nabycia lub utraty członkostwa w PZŁ i orzeczeń dyscyplinarnych |
 | uchwały **KZD i NRŁ** | **minister ds. środowiska** (art. 35a ust. 9) | **decyzja administracyjna** | tryb administracyjny → **WSA** |
 
 ---
@@ -377,7 +376,8 @@ sprawdzić przy sprawie przez `dr-05`.
 ## 9. CHECKLIST INTAKE
 
 - [ ] Czyja uchwała jest kwestionowana: **koła** (nadzór zarządu okręgowego,
-      art. 33 ust. 5 → sąd okręgowy) czy **KZD/NRŁ** (decyzja ministra,
+      art. 33 ust. 5; sąd okręgowy z art. 33 ust. 6 tylko w sprawach
+      członkostwa i dyscyplinarnych) czy **KZD/NRŁ** (decyzja ministra,
       art. 35a ust. 9 → WSA)? Pomyłka co do trybu = utrata sprawy.
 - [ ] Czy sprawa dotyczy **odszkodowania łowieckiego**, a koło jest
       zlikwidowane albo uchybiło terminom z art. 46c ust. 8 / 46e ust. 3? →
@@ -428,8 +428,8 @@ sprawdzić przy sprawie przez `dr-05`.
   wyłącznie z `dr-13/MAPA-AKTOW.md`).
 - **Punkt styku dr-01:** art. 33e — stany nadzwyczajne.
 - **Punkt styku dr-10 (weterynaria):** art. 34 pkt 11a — choroby zakaźne
-  zwierząt łownych; ustawa z 21.11.2025 o zdrowiu zwierząt (metryka nadal
-  nieustalona).
+  zwierząt łownych; ustawa z 21.11.2025 o zdrowiu zwierząt (Dz.U. 2025
+  poz. 1795).
 - **Punkt styku dr-02:** koło łowieckie jako osoba prawna — zdolność sądowa,
   reprezentacja przez zarząd (art. 33b ust. 1 pkt 2).
 - **Pozostaje otwarte w F-91:** Rozdz. 7 (straż łowiecka, 36–41), Rozdz. 1–4
@@ -472,13 +472,13 @@ sprawdzić przy sprawie przez `dr-05`.
    upomnienie). **Brak odnalezionego przepisu szczególnego** modyfikującego
    tryb zaskarżenia — wobec braku organu wyższego stopnia nad ministrem
    zastosowanie ma ogólna zasada z art. 127 § 3 KPA (wniosek o ponowne
-   rozpatrzenie sprawy do tego samego ministra), a następnie skarga do
-   WSA. ⚠️ **Nie potwierdzono źródłowo braku przepisu szczególnego** —
+   rozpatrzenie sprawy do tego samego ministra); wniosek jest fakultatywny,
+   skargę do WSA można wnieść od razu (art. 52 § 3 PPSA). ⚠️ **Nie potwierdzono źródłowo braku przepisu szczególnego** —
    ustalenie oparte na braku wzmianki w odczytanych źródłach, nie na
    pozytywnym potwierdzeniu w ISAP; traktować jako wysoce prawdopodobne,
    nie pewne.
-5. Metryka Dz.U. ustawy z 21.11.2025 o zdrowiu zwierząt (art. 34 pkt 11a) —
-   sygnał otwarty od 2026-08-16, wciąż nieustalony.
+5. ✅ Metryka ustawy z 21.11.2025 o zdrowiu zwierząt (art. 34 pkt 11a):
+   Dz.U. 2025 poz. 1795.
 6. Kontrola nowelizacji Prawa łowieckiego po t.j. 2025.539 — ⛔ niewykonalna
    bez ISAP (ROBOTS_DISALLOWED), ta sama przeszkoda co F-79, F-88, F-92.
 7. ⚠️ **CZĘŚCIOWO ROZJAŚNIONE (2026-08-18, F-91 pkt 8, tylko wątek art.

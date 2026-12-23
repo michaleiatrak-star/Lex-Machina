@@ -20,17 +20,17 @@ odpadami ostatnich lat, obowiązująca w całej Polsce od 1.10.2025.
 ## 1. PODSTAWA PRAWNA I GENEZA
 
 ```
-□ Ustawa z 13.06.2023 r. o gospodarce opakowaniami i odpadami
-  opakowaniowymi + nowelizacja z 21.11.2024 r. + rozporządzenie
-  Ministra Klimatu z 8.07.2024 r. (wysokość kaucji)
+□ Ustawa z 13.06.2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (t.j. Dz.U. 2026
+  poz. 619; system kaucyjny — rozdz. 6b, art. 40g i n.) + nowelizacja z 21.11.2024 r. +
+  rozporządzenie Ministra Klimatu z 8.07.2024 r. (wysokość kaucji)
 □ WEJŚCIE W ŻYCIE systemu: 1.10.2025 r. (ogólnokrajowo, jednocześnie)
 □ GENEZA: implementacja unijnej dyrektywy SUP (Single-Use Plastics) —
   cel: ograniczenie plastikowych odpadów jednorazowych, zwłaszcza z
   branży napojowej
-□ NOWELIZACJA z lutego 2026 r. (podpisana przez Prezydenta): browary
-  (producenci napojów w szklanych butelkach zwrotnych) MOGĄ do końca
-  2028 r. prowadzić WŁASNE, NIEZALEŻNE systemy zbiórki — WARUNEK: BRAK
-  wymogu okazywania paragonu przy zwrocie butelki
+□ NOWELIZACJA z 9.01.2026 (Dz.U. 2026 poz. 174, od 18.02.2026): przystąpienie do systemu dla napojów
+  w BUTELKACH SZKLANYCH WIELOKROTNEGO UŻYTKU jest DOBROWOLNE do 31.12.2028 (art. 40h ust. 2a) —
+  dla wszystkich wprowadzających, nie tylko browarów. Własny system: bez wymogu dowodu zakupu
+  (art. 21a ust. 2, art. 44 ust. 2a)
 ```
 
 ---
@@ -71,12 +71,11 @@ Kaucja jest DOLICZANA do ceny napoju przy zakupie i ZWRACANA w całości
 ```
 □ PRODUCENCI i IMPORTERZY napojów wprowadzający na rynek opakowania
   objęte systemem
-□ PUNKTY SPRZEDAŻY (sklepy) — obowiązek POBIERANIA kaucji przy
-  sprzedaży ORAZ przyjmowania zwracanych opakowań (z pewnymi
-  wyłączeniami dla najmniejszych placówek — ⚠️ dokładne progi
-  powierzchniowe/przychodowe zwalniające małe sklepy z obowiązku
-  PRZYJMOWANIA zwrotów NIE zweryfikowane w pełni w tej sesji)
-□ OPERATORZY systemu kaucyjnego — podmioty zarządzające
+□ JEDNOSTKI HANDLU (art. 44) — próg POWIERZCHNI SPRZEDAŻY 200 m²:
+  □ powyżej 200 m²: pobieranie kaucji, zwrot i odbieranie opakowań
+  □ do 200 m²: przy plastiku i puszkach obowiązkowe pobieranie kaucji, zwrot i zbieranie
+    DOBROWOLNE; przy szkle wielokrotnego użytku także zwrot i zbieranie
+□ PODMIOTY REPREZENTUJĄCE („operatorzy”; zezwolenie ministra ds. klimatu, art. 40j) — zarządzają
   infrastrukturą zbiórki/rozliczeń — USTAWA DOPUSZCZA więcej niż
   jednego operatora, z obowiązkiem WZAJEMNEGO rozliczania kaucji i
   opakowań między operatorami
@@ -104,7 +103,7 @@ Kaucja jest DOLICZANA do ceny napoju przy zakupie i ZWRACANA w całości
   zbieranie PORZUCONYCH butelek/puszek (istotny element ekologiczny —
   "sprzątanie" przestrzeni publicznej niezależnie od tego, kto był
   pierwotnym nabywcą)
-□ PUNKTY ZBIÓRKI: KAŻDA gmina musi mieć CO NAJMNIEJ jeden punkt odbioru
+□ PUNKTY ZBIÓRKI: w KAŻDEJ gminie CO NAJMNIEJ jeden stacjonarny punkt (art. 40g)
   — w praktyce głównie SKLEPY (obowiązek przyjmowania) + nowoczesne
   AUTOMATY do zbierania opakowań w większych placówkach handlowych
 □ Opakowania BEZ oznakowania systemu (np. sprzedane przed 1.10.2025 r.
@@ -116,14 +115,9 @@ Kaucja jest DOLICZANA do ceny napoju przy zakupie i ZWRACANA w całości
 ## 6. CELE ILOŚCIOWE I SANKCJE DLA PRODUCENTÓW
 
 ```
-□ CEL USTAWOWY na pierwsze lata: 77% poziom SELEKTYWNEJ ZBIÓRKI
-  opakowań objętych systemem
-□ CEL DOCELOWY: 90% do 2029 r. (zgodnie z wymogami dyrektywy SUP)
-□ SANKCJE dla producentów/wprowadzających NIEOSIĄGAJĄCYCH wymaganych
-  poziomów zbiórki: KARA finansowa — orientacyjnie 3 ZŁ za KAŻDY
-  BRAKUJĄCY KILOGRAM opakowań (⚠️ dokładna podstawa prawna i pełny
-  mechanizm naliczania NIE zweryfikowane w pełni w tej sesji —
-  zweryfikuj na ISAP przy konkretnej sprawie dot. producenta)
+□ POZIOMY SELEKTYWNEJ ZBIÓRKI (zał. 1a): 77% w latach 2025–2028, 90% od 2029 r.
+□ NIEOSIĄGNIĘCIE poziomu → OPŁATA PRODUKTOWA (art. 34 i n.), liczona od brakującej masy opakowań —
+  ⚠️ stawkę na dany rok sprawdź w ELI przy sprawie
 □ Sposób LICZENIA poziomu zbiórki różni się dla poszczególnych
   kategorii opakowań (plastik/metal — stosunek MASY zebranej do masy
   wprowadzonej do obrotu; szkło — stosunek WYSOKOŚCI KAUCJI zwróconej
@@ -152,14 +146,12 @@ Producent/importer napojów w opakowaniach objętych systemem musi:
 □ Czy produkt klienta (napój) mieści się w JEDNEJ z trzech kategorii
   objętych systemem (PET do 3l / puszka do 1l / szkło zwrotne do 1,5l)
 □ Czy klient jest SKLEPEM — sprawdź czy podlega obowiązkowi
-  PRZYJMOWANIA zwrotów (małe placówki mogą mieć wyłączenia — zweryfikuj
-  aktualne progi)
+  PRZYJMOWANIA zwrotów (próg 200 m² powierzchni sprzedaży, art. 44 — sekcja 4)
 □ Czy klient jest PRODUCENTEM/importerem — sprawdź obowiązek
   rejestracji, oznakowania, oraz RYZYKO sankcji za nieosiągnięcie
   poziomów zbiórki
-□ Czy klient to BROWAR prowadzący WŁASNY system zbiórki butelek
-  zwrotnych — sprawdź warunki korzystania z wyjątku wprowadzonego
-  nowelizacją z lutego 2026 r. (do końca 2028 r., bez wymogu paragonu)
+□ Czy klient wprowadza napoje w SZKLE WIELOKROTNEGO UŻYTKU poza systemem — przystąpienie dobrowolne
+  do 31.12.2028; własny system bez wymogu dowodu zakupu
 □ Czy opakowanie zwracane przez konsumenta SPEŁNIA warunki przyjęcia
   (całe, nieuszkodzone, czytelna etykieta/kod kreskowy) — sklep MOŻE
   odmówić przyjęcia uszkodzonego opakowania

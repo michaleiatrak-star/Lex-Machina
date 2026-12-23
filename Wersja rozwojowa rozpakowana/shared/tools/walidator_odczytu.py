@@ -19,6 +19,10 @@ CHUNK = 4000
 TEKST_MIN = 80  # znaków warstwy tekstowej, poniżej = skan
 
 
+# Strony idą równolegle (-j), więc każdy proces OCR ma jeden wątek: inaczej wszystkie walczą o te same
+# rdzenie (zmierzone na 4 rdzeniach pod obciążeniem: 18 s zamiast ponad 85 s, tekst ten sam).
+OCR_ENV = {**os.environ, 'OMP_THREAD_LIMIT': '1'}
+
 def md5(p):
     h = hashlib.md5()
     with open(p, 'rb') as f:
@@ -102,12 +106,12 @@ def _ocr_jedna(arg):
         src = tmp
     else:
         src = sciezka
-    t = subprocess.run(['tesseract', src, '-', '-l', 'pol+eng'], capture_output=True, text=True).stdout
+    t = subprocess.run(['tesseract', src, '-', '-l', 'pol+eng'], capture_output=True, text=True, env=OCR_ENV).stdout
     if jakosc(t) < 0.6:  # obcy alfabet, krzywe zdjęcie lub szum: 300 dpi, automatyczny układ, kilka języków
         if typ == 'pdf':
             subprocess.run(['pdftoppm', '-r', '300', '-f', str(n), '-l', str(n), '-png', '-singlefile', sciezka, tmp[:-4]], capture_output=True)
         for jez in ('pol+eng', 'kor+eng', 'chi_sim+eng', 'rus+eng'):
-            t += '\n' + subprocess.run(['tesseract', src, '-', '-l', jez, '--psm', '1'], capture_output=True, text=True).stdout
+            t += '\n' + subprocess.run(['tesseract', src, '-', '-l', jez, '--psm', '1'], capture_output=True, text=True, env=OCR_ENV).stdout
     open(out, 'w').write(t)
     if os.path.exists(tmp):
         os.remove(tmp)

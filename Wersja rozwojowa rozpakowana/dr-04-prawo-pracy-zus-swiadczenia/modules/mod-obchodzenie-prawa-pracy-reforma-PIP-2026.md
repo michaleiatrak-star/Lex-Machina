@@ -69,8 +69,9 @@ podstawy składek, nadużywanie L4, praca "na czarno" przy świadczeniach)
   prawidłowości wykorzystania zwolnienia (czy chory faktycznie
   przebywa w miejscu wskazanym, czy nie wykonuje innej pracy
   zarobkowej w trakcie L4) — SANKCJA: utrata prawa do zasiłku za
-  CAŁY okres zwolnienia (nie tylko za dzień kontroli), z mocą
-  wsteczną
+  CAŁY okres zwolnienia (art. 17 ustawy zasiłkowej, t.j. Dz.U. 2026 poz. 854): praca zarobkowa
+  albo aktywność niezgodna z celem zwolnienia; czynności incydentalne wymuszone istotnymi
+  okolicznościami nie szkodzą, ale polecenie pracodawcy taką okolicznością NIE jest
 □ PRACA "NA CZARNO" przy jednoczesnym POBIERANIU zasiłku dla
   bezrobotnych/świadczeń — RYZYKO: zwrot nienależnie pobranego
   świadczenia + odsetki, możliwa odpowiedzialność karna (oszustwo,
@@ -114,19 +115,17 @@ MECHANIZM: utworzenie w sklepie "KĄCIKA CZYTELNICZEGO" +
   18.10.2023, sygn. III KK 57/23** — wyjątek DOTYCZY placówek
   handlowych działających PRZY zakładach kultury (czytelnia jest
   GŁÓWNA, sklep dodatkiem), a NIE sytuacji ODWRÓCONEJ (sklep główny,
-  czytelnia jako dodatek wewnątrz) — "stworzenie czytelni W SKLEPIE
-  nie spełnia ustawowych przesłanek". Linia orzecznicza CONSEKWENTNA
+  czytelnia jako dodatek wewnątrz) — „zakład (…) musi być jednostką
+  główną, a placówka handlowa powinna się mieścić w ramach tego zakładu”. Linia orzecznicza CONSEKWENTNA
   od 2023 r.: wyjątki od zakazu handlu NALEŻY interpretować ŚCIŚLE,
   nie rozszerzająco
 
 ⭐ WZORZEC HISTORYCZNY — TO JUŻ DRUGA "FALA" TEGO SAMEGO MECHANIZMU:
   wcześniej (przed 2021 r.) sieci handlowe wykorzystywały ANALOGICZNY
   wyjątek dla PLACÓWEK POCZTOWYCH — rejestrowały sklep jako punkt
-  pocztowy, by ominąć zakaz. USTAWODAWCA ZAREAGOWAŁ: nowelizacja
-  przyjęta przez Sejm w 2021 r., kluczowe przepisy w życie od
-  **1 LUTEGO 2023 R.** — DOPRECYZOWANO, że wyjątek pocztowy NIE
-  przysługuje, jeśli działalność pocztowa NIE JEST głównym profilem
-  placówki. TERAZ (2026) sieci PRZERZUCIŁY SIĘ na analogiczny wyjątek
+  pocztowy, by ominąć zakaz. USTAWODAWCA ZAREAGOWAŁ: ustawa z 14.10.2021 (Dz.U. 2021 poz. 1891),
+  w życie od **1 LUTEGO 2022 R.** — wyjątek pocztowy tylko przy PRZEWAŻAJĄCEJ działalności
+  pocztowej (art. 6 ust. 1 pkt 7). TERAZ (2026) sieci PRZERZUCIŁY SIĘ na analogiczny wyjątek
   "czytelniczy" — TEN SAM wzorzec (znajdź wyjątek → wykorzystaj →
   ustawodawca zamyka → znajdź KOLEJNY wyjątek) — brak dotąd
   analogicznego DOPRECYZOWANIA dla wyjątku bibliotecznego/

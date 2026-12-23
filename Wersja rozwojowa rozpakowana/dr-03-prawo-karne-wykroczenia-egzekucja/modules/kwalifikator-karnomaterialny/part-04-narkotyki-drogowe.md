@@ -29,22 +29,23 @@ CO ROBIŁ SPRAWCA?
 │       │   ⚠️ „Nieznaczna" = brak definicji ustawowej — weryfikuj linię SN/SA
 │       │   Wniosek do prokuratora o umorzenie — złóż jak najwcześniej
 │       ├─ Powyżej nieznacznej
-│       │   → ART. 62 §1 ustawy PN — posiadanie (do 3 lat PW)
+│       │   → ART. 62 ust. 1 ustawy PN — posiadanie (do 3 lat PW)
 │       └─ Znaczna ilość
-│           → ART. 62 §2 ustawy PN — do 10 lat PW
+│           → ART. 62 ust. 2 ustawy PN — 1–10 lat PW
 │           ⚠️ „Znaczna" = kilkadziesiąt–kilkaset porcji — weryfikuj orzecznictwo SA
 │
 ├─ UDZIELAŁ INNYM / SPRZEDAWAŁ
-│   ├─ Odpłatnie/nieodpłatnie → ART. 58 §1 (do 3 lat PW)
-│   ├─ W celu osiągnięcia korzyści → ART. 59 §1 (1–10 lat PW)
-│   ├─ Odpłatnie małoletniemu → ART. 59 § 2 (3–20 lat PW)
-│   ├─ Wprowadzanie do obrotu / udział w obrocie → ART. 56 § 1
+│   ├─ Bez celu korzyści → ART. 58 ust. 1 ustawy PN (do 3 lat PW); małoletniemu albo
+│   │  w znacznych ilościach → ART. 58 ust. 2 ustawy PN (6 miesięcy–8 lat PW)
+│   ├─ W celu osiągnięcia korzyści → ART. 59 ust. 1 (1–10 lat PW)
+│   ├─ Odpłatnie małoletniemu → ART. 59 ust. 2 (3–20 lat PW)
+│   ├─ Wprowadzanie do obrotu / udział w obrocie → ART. 56 ust. 1
 │   │  (grzywna i 6 miesięcy–8 lat PW)
-│   └─ Znaczna ilość w obrocie → ART. 56 § 3
+│   └─ Znaczna ilość w obrocie → ART. 56 ust. 3
 │      (grzywna i 2–12 lat PW)
 │
 └─ UPRAWIAŁ (mak / konopie)
-    └─ → ART. 63 §1 ustawy PN (do 3 lat PW)
+    └─ → ART. 63 ust. 1 ustawy PN (do 3 lat PW)
          Uprawa mogąca dostarczyć znacznej ilości → 6 miesięcy–8 lat PW
 
 STRATEGIA: „Typ uprzywilejowany" art. 62a — złóż wniosek do prokuratora

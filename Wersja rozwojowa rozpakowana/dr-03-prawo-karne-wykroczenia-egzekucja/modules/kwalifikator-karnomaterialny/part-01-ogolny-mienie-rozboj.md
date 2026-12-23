@@ -120,14 +120,16 @@ Ryzyko sportowe/nowatorskie — kontratyp pozaustawowy, dla czynności
   wykonywanych zgodnie z regułami danej dyscypliny/dziedziny
 
 ### FORMY WINY WYŁĄCZAJĄCE ODPOWIEDZIALNOŚĆ (art. 28-31 KK) ###
-Art. 28 — błąd co do faktu (nieświadomość okoliczności stanowiącej
-  znamię czynu) — wyłącza umyślność
+Art. 28 — błąd co do okoliczności stanowiącej znamię czynu — sprawca nie
+  popełnia przestępstwa, jeśli błąd jest usprawiedliwiony
 Art. 30 — błąd co do bezprawności (usprawiedliwiona nieświadomość, że
   czyn jest zabroniony) — wyłącza winę, jeśli błąd usprawiedliwiony
 Art. 31 — niepoczytalność (§1, całkowite zniesienie zdolności rozpoznania
   znaczenia czynu/pokierowania postępowaniem — wyłącza winę CAŁKOWICIE) lub
   poczytalność ograniczona w stopniu znacznym (§2 — sąd MOŻE zastosować
-  nadzwyczajne złagodzenie) — ZAWSZE wymaga opinii biegłego psychiatry
+  nadzwyczajne złagodzenie) — ZAWSZE wymaga opinii co najmniej dwóch
+  biegłych psychiatrów (art. 202 § 1 KPK); § 1–2 nie stosuje się przy zawinionym
+  wprawieniu się w stan nietrzeźwości lub odurzenia (§ 3)
 ```
 
 ---
@@ -178,7 +180,7 @@ CZY UŻYTO PRZEMOCY, GROŹBY LUB PODSTĘPU?
 │        Przerwa czasowa (np. pościg 20 min) → spór doktrynalny — weryfikuj sn.pl
 │        Wypadek mniejszej wagi (art. 283 KK)?
 │        ├─ TAK (niska wartość, minimalna przemoc, mienie odzyskane)
-│        │   → Kara: do 2 lat PW
+│        │   → Kara: 3 miesiące – 5 lat PW
 │        └─ NIE → pozostaje 1–10 lat
 │
 └─ PO zaborze, cel: WYMUSZENIE rozporządzenia mieniem / zaprzestania działalności
@@ -187,7 +189,9 @@ CZY UŻYTO PRZEMOCY, GROŹBY LUB PODSTĘPU?
          ⚠️ Źródło: Dz.U. 2026 poz. 1342 t.j. — weryfikuj w ELI (RZĄD 1)
          ⚠️ WĘZEŁ GRANICZNY 282 vs 191 §2 KK:
          → 282: żądanie mienia + przemoc/groźba
-         → 191 §2: zmuszanie do zaprzestania działalności gospodarczej
+         → 191 §2: przemoc/groźba w celu wymuszenia zwrotu wierzytelności
+         → zmuszenie do zaprzestania/ograniczenia działalności gospodarczej
+           w celu korzyści majątkowej to art. 282, nie 191 §2
 ```
 
 ---
@@ -206,8 +210,8 @@ JAKA JEST WARTOŚĆ SKRADZIONEGO MIENIA?
 │
 ├─ > 800 zł → ART. 278 §1 KK — PRZESTĘPSTWO KRADZIEŻY
 │              Kara: 3 miesiące – 5 lat pozbawienia wolności
-│              Wypadek mniejszej wagi (art. 283 KK)?
-│              ├─ TAK → kara: do 2 lat PW
+│              Wypadek mniejszej wagi (art. 278 § 3 KK)?
+│              ├─ TAK → grzywna, ograniczenie wolności albo PW do roku
 │              └─ NIE → kara standardowa
 │
 └─ Kradzież z włamaniem (przełamano zabezpieczenie)?
@@ -229,14 +233,18 @@ Sprawdź WSZYSTKIE jednocześnie:
   □ Wielość zachowań (≥2 epizody lub wielość ruchów w jednym zdarzeniu)
   □ Krótkie odstępy czasu między zachowaniami
   □ Z góry powzięty zamiar (plan, premedytacja, powtarzalność)
-  □ Ten sam przedmiot zamachu (to samo dobro prawne)
+  □ Tożsamość pokrzywdzonego — tylko gdy przedmiotem zamachu jest dobro
+    osobiste (przy mieniu niewymagana)
 │
 ├─ WSZYSTKIE TAK → SUMUJ WARTOŚCI
 │   Suma > 800 zł → art. 278 §1 KK (PRZESTĘPSTWO)
 │   Suma ≤ 800 zł → art. 119 §1 KW (WYKROCZENIE, choć ciągłe)
 │
-└─ KTÓRAKOLWIEK NIE → brak czynu ciągłego
-    Każdy epizod oceniaj osobno
+└─ KTÓRAKOLWIEK NIE → brak czynu ciągłego z § 1; sprawdź art. 12 § 2 KK:
+    ≥2 umyślne wykroczenia przeciwko mieniu w krótkich odstępach czasu,
+    ta sama/taka sama sposobność lub podobny sposób, łączna wartość ponad
+    próg → odpowiedzialność za jedno przestępstwo BEZ z góry powziętego zamiaru.
+    Dopiero gdy odpada także § 2 — każdy epizod oceniaj osobno
 
 DOWODY Z GÓRY POWZIĘTEGO ZAMIARU — szukaj aktywnie:
   → Kartka z listą / obliczeniami wartości (klasyczny przypadek)
@@ -261,9 +269,9 @@ UWAGA KLUCZOWA:
 | Próg wartości | >800 zł | ≤800 zł | BRAK | BRAK | BRAK |
 | Przemoc | Brak | Brak | Przed/podczas zaboru | Po zaborze | W celu wymuszenia |
 | Cel przemocy | — | — | Dokonanie kradzieży | Utrzymanie mienia | Wymuszenie rozporządzenia |
-| Min. kara | 3 miesiące | brak (grzywna) | 2 lata | 1 rok | 2 lata |
-| Max. kara | 5 lat | areszt 30 dni | 15 lat | 10 lat | 15 lat |
-| KRK | TAK | NIE | TAK | TAK | TAK |
+| Min. kara | 3 miesiące | brak (grzywna) | 2 lata | 1 rok | 1 rok |
+| Max. kara | 5 lat | areszt 30 dni | 15 lat | 10 lat | 10 lat |
+| KRK | TAK | NIE (chyba że skazanie na areszt) | TAK | TAK | TAK |
 | Czyn ciągły | TAK (art. 12 §1) | TAK (sumowanie) | NIE dotyczy | NIE dotyczy | NIE dotyczy |
 
 ---
@@ -310,8 +318,9 @@ integralność/funkcjonalność CUDZEJ rzeczy?
        └─ CZYN O CHARAKTERZE CHULIGAŃSKIM (art. 115 §21 KK — sprawca
           działał PUBLICZNIE i BEZ POWODU lub z oczywiście błahego powodu,
           okazując rażące lekceważenie porządku prawnego, np. graffiti na
-          elewacji) → kara może być wymierzona w wysokości do górnej
-          granicy ustawowego zagrożenia zwiększonego o połowę
+          elewacji) → kara nie niższa od dolnej granicy ustawowego
+          zagrożenia zwiększonego o połowę (art. 57a §1 KK); z reguły także
+          nawiązka (art. 57a §2 KK)
 
 TRZY CZYNNOŚCI SPRAWCZE (rozróżnienie istotne dla opisu czynu):
   NISZCZY — całkowite unicestwienie rzeczy lub jej właściwości
@@ -337,7 +346,7 @@ USTALANIE WARTOŚCI SZKODY (⛔ kluczowe dla kwalifikacji przestępstwo/wykrocze
     rzeczoznawcę (mechanik, konserwator, inżynier budownictwa — zależnie
     od rodzaju rzeczy)
   Kryterium to WYSOKOŚĆ SZKODY, nie WARTOŚĆ RZECZY jako takiej (SN,
-    22.10.1998, III KKN 146/97) — zniszczenie drogiej rzeczy w niewielkim
+    22.10.1998, III KKN 146/97; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem) — zniszczenie drogiej rzeczy w niewielkim
     stopniu może dać niską szkodę i pozostać wykroczeniem
   JEDEN CZYN, WIELE PRZEDMIOTÓW: liczy się ŁĄCZNA wartość szkody z
     jednego zdarzenia (np. porysowanie 3 samochodów jednej nocy — suma
@@ -351,9 +360,9 @@ ZBIEG Z INNYMI PRZEPISAMI:
     ODWRÓCENIA dysproporcji dóbr — szkoda ze zniszczenia ZNACZNIE wyższa
     niż wartość skradzionego mienia (orzecznictwo)
   Mienie ZNACZNEJ WARTOŚCI lub dobro o SZCZEGÓLNYM ZNACZENIU DLA KULTURY
-    (art. 288 §1/3 w takich przypadkach) → zaostrzona odpowiedzialność —
-    ⛔ weryfikuj aktualny próg "znacznej wartości" w ELI (RZĄD 1) (powiązany z
-    wielokrotnością minimalnego wynagrodzenia, zmienia się co roku)
+    (art. 294 § 1–2 KK) → 1–10 lat PW; znaczna wartość to kwota stała,
+    ponad 200 000 zł w czasie czynu (art. 115 § 5 KK), a nie wielokrotność
+    minimalnego wynagrodzenia
 
 ŚRODKI KOMPENSACYJNE:
   Przy przestępstwie (art. 288 KK): sąd MOŻE orzec, a NA WNIOSEK

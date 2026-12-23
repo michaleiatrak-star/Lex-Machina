@@ -70,7 +70,11 @@ przykładowy, sprawdź pełną listę w ustawie):
   rodzinne),
 - być członkiem zarządów, rad nadzorczych spółdzielni (z wyjątkiem rad
   nadzorczych spółdzielni mieszkaniowych),
-- być członkiem zarządów fundacji prowadzących działalność gospodarczą.
+- być członkiem zarządów fundacji prowadzących działalność gospodarczą,
+- być syndykiem, zastępcą syndyka, nadzorcą lub zarządcą (pkt 1a),
+- posiadać w spółce prawa handlowego więcej niż **10%** akcji lub udziałów (pkt 5).
+
+Wybór lub powołanie do władz wbrew art. 4 i 7 jest z mocy prawa NIEWAŻNE (art. 9).
 
 ---
 
@@ -79,12 +83,11 @@ przykładowy, sprawdź pełną listę w ustawie):
 - Osoby objęte ustawą składają **oświadczenia o swoim stanie
   majątkowym** — organ odbierający oświadczenie dokonuje analizy
   danych i może porównać treść z oświadczeniami złożonymi wcześniej.
-- **Roczny zakaz zatrudnienia po zakończeniu pełnienia funkcji** —
-  ograniczenie podejmowania zatrudnienia u przedsiębiorcy, jeśli osoba
-  brała udział w wydawaniu rozstrzygnięć w sprawach indywidualnych
-  dotyczących tego przedsiębiorcy (typowy mechanizm "cooling-off
-  period" znany z innych systemów antykorupcyjnych) — sprawdź dokładny
-  zakres czasowy i podmiotowy w aktualnym tekście.
+- Nieprawda w oświadczeniu — PW do 5 lat (art. 14; wypadek mniejszej wagi — do roku).
+- **Roczny zakaz zatrudnienia** (art. 7) — przez ROK od zaprzestania funkcji u przedsiębiorcy,
+  wobec którego osoba brała udział w rozstrzygnięciu indywidualnym; nie dotyczy wymiaru
+  podatków i opłat lokalnych (poza ulgami i zwolnieniami). Zgodę na wcześniejsze zatrudnienie
+  może dać komisja przy Prezesie RM (decyzja w 30 dni).
 
 ---
 
@@ -94,20 +97,15 @@ przykładowy, sprawdź pełną listę w ustawie):
 ⚠️ SANKCJE MAJĄ CHARAKTER PRZEDE WSZYSTKIM ADMINISTRACYJNY/USTROJOWY,
 NIE KARNY:
 
-NAJCZĘSTSZA SANKCJA (art. 5) — ODWOŁANIE lub WYGAŚNIĘCIE MANDATU osoby
-naruszającej zakazy z art. 4, na zasadach określonych w przepisach
-odrębnych (dotyczących danego stanowiska/mandatu) — sankcja o
-charakterze ustrojowym, nie karnym.
+ART. 5 — wg grupy: pracownicy urzędów itd. → odpowiedzialność dyscyplinarna lub rozwiązanie
+bez wypowiedzenia z winy pracownika; prezesi/członkowie SKO i in. → odwołanie; wójt
+(burmistrz, prezydent) → WYGAŚNIĘCIE MANDATU; pozostali samorządowi → odwołanie albo
+rozwiązanie umowy w miesiąc od informacji.
 
-WYJĄTEK KARNY (art. 15) — kto ZATRUDNIA osobę objętą ustawą wbrew
-warunkom rocznego zakazu zatrudnienia (art. 7) → odpowiedzialność na
-zasadach określonych w tym przepisie — WERYFIKUJ dokładne brzmienie i
-zagrożenie, bo to jedyny fragment ustawy o charakterze wprost karnym
-(dotyczy PRACODAWCY zatrudniającego, nie samej osoby objętej zakazem).
+PRZEPISY KARNE: art. 14 — fałszywe oświadczenie (PRZESTĘPSTWO, do 5 lat);
+art. 15 — zatrudnienie wbrew art. 7 → areszt albo grzywna (dotyczy ZATRUDNIAJĄCEGO).
 
-DODATKOWO — skutki na gruncie prawa cywilnego: czynność prawna
-naruszająca ograniczenie może być dotknięta nieważnością, z dalszymi
-konsekwencjami odszkodowawczymi.
+SKUTEK CYWILNY/REJESTROWY: art. 9 — nieważność wyboru lub powołania, brak wpisu do rejestru.
 ```
 
 ---

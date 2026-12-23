@@ -43,7 +43,7 @@
 **Weryfikacja:** ELI (RZĄD 1) + GIW.gov.pl przed każdym cytowaniem.
 
 ## Zakres
-Inspekcja Weterynaryjna (GIW/WIJHARS):
+Inspekcja Weterynaryjna (Główny, wojewódzcy, powiatowi i graniczni lekarze weterynarii; ⛔ WIJHARS to odrębna Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych):
 1. Nadzór nad zdrowiem zwierząt (zwalczanie chorób zakaźnych: ASF, pryszczyca, wścieklizna)
 2. Nadzór nad jakością artykułów rolno-spożywczych pochodzenia zwierzęcego
 3. Kontrola zakładów przetwórstwa mięsnego, mleczarskich, paszarni
@@ -52,17 +52,10 @@ Ubojnia: wymagany lekarz weterynarii urzędowy; badanie przedubojowe i poubojowe
 
 ## Zasady absolutne
 ```
-Choroba zakaźna:  Obowiązek natychmiastowego zgłoszenia
-                  ⛔ [NUMERACJA NIEAKTUALNA 2026-08-21] — poprzednio art. 42 u.o.z.z.
-                  (ustawy uchylonej 18.03.2026). Odpowiednik w nowej ustawie o
-                  zdrowiu zwierząt (Dz.U. 2025 poz. 1795) POTWIERDZONY źródłami wtórnymi
-                  jako obowiązujący nadal (RolnikInfo, LEX, PROKURENT — kary do
-                  ~50 tys. zł za niezgłoszenie), ale DOKŁADNY numer artykułu
-                  NIEUSTALONY w tej sesji (źródła cytują różne artykuły dla
-                  pokrewnych obowiązków — np. art. 137 dot. rejestracji działalności,
-                  nie samego zgłoszenia choroby). Wymaga odczytu pełnego tekstu
-                  ISAP WDU20250001795 przy najbliższej sprawie dotykającej tego
-                  przepisu — NIE cytować numeru artykułu z pamięci do tego czasu.
+Choroba zakaźna:  Powiadomienie właściwego organu — art. 18 rozp. (UE) 2016/429: niezwłocznie przy
+                  podejrzeniu lub wykryciu choroby z art. 9 ust. 1 lit. a, a o nietypowych
+                  upadkach — lekarza weterynarii. Sankcję odczytaj z ustawy o zdrowiu zwierząt
+                  (Dz.U. 2025 poz. 1795); art. 42 dawnej ustawy nie obowiązuje od 18.03.2026.
 Zakaz:            Sprzedaż zwierząt z objawami choroby (odpowiedzialność karna)
 Ognisko choroby:  PIW zarządza strefę zagrożenia, ubój sanitarny, zakaz przemieszczania
 ```

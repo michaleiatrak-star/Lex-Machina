@@ -27,7 +27,7 @@ temidium.pl (Okręgowa Izba Radców Prawnych, orzecznictwo do art. 106 §3
 i 113). RZĄD 3 potwierdzająco — i-kancelaria.pl, dlajurysty.pl.
 Minimum 2–3 źródła niezależne przy każdym cytowanym artykule.
 
-**Zmiana od 1.10.2026:** Dz.U. 2026 poz. 846 zmienia wyłącznie art. 53 §1
+**Zmiana od 26.06.2026:** Dz.U. 2026 poz. 846 zmienia wyłącznie art. 53 §1
 i art. 264 §2 PPSA; nie zmienia przepisów rozdziału 7 o posiedzeniach.
 Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
 
@@ -303,8 +303,8 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
 ⭐ ART. 100 — z przebiegu posiedzenia JAWNEGO protokolant pod kierunkiem
   przewodniczącego spisuje PROTOKÓŁ. Z posiedzenia NIEJAWNEGO sporządza
   się NOTATKĘ URZĘDOWĄ, jeżeli NIE WYDANO orzeczenia; notatka może być
-  utrwalona w systemie teleinformatycznym sądu i opatrzona podpisem
-  elektronicznym.
+  utrwalona w systemie teleinformatycznym sądu i opatrzona kwalifikowanym
+  podpisem elektronicznym.
 ⭐ ART. 101 — elementy protokołu (oznaczenie sądu, sprawy, uczestników,
   przebieg czynności, wnioski i twierdzenia stron — pełne wyliczenie
   sprawdź w t.j.).
@@ -315,6 +315,8 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
 ⭐⭐ ART. 103 — SPROSTOWANIE LUB UZUPEŁNIENIE PROTOKOŁU: strony mogą
   żądać na następnym posiedzeniu, **nie później jednak niż w terminie
   30 DNI** od dnia posiedzenia, z którego sporządzono protokół.
+  Od zarządzenia przewodniczącego — odwołanie do sądu w 7 dni od
+  doręczenia.
   ⭐ Termin łatwy do przegapienia, a protokół bywa jedynym dowodem, że
   zastrzeżenie z art. 105 w ogóle padło. **Kolejność czynności: zgłoś
   zastrzeżenie → odbierz protokół → sprawdź, czy zastrzeżenie zostało
@@ -342,9 +344,10 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
   także rozstrzygnięcia: sąd ZARZĄDZA (obligatoryjnie), jeżeli sprawy
   mogły być objęte jedną skargą i nie spowoduje to nadmiernego
   przedłużenia postępowania (brzmienie od 5.11.2025 — Dz.U. 2025
-  poz. 1427; KOREKTA 2026-12-16: brak wskazania brzmienia; t.j. 2026/143). Praktycznie istotne przy serii
+  poz. 1427; KOREKTA 2026-12-16: brak wskazania brzmienia; t.j. 2026/143). § 2: sąd MOŻE połączyć sprawy, które
+  pozostają ze sobą w związku. Praktycznie istotne przy serii
   jednorodnych decyzji wobec tego samego adresata — wniosek o połączenie
-  bywa w interesie skarżącego (jeden wpis, jedna rozprawa), ale ⚠️ może
+  bywa w interesie skarżącego (jedna rozprawa; wpis pobiera się od każdej skargi, art. 230), ale ⚠️ może
   też rozmyć najmocniejszą sprawę w słabszych.
 
 ⭐⭐ ART. 112 — GRZYWNA DLA ORGANU: w razie UCHYLANIA SIĘ organu od
@@ -442,9 +445,6 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
 
 - art. 93 — pełne wyliczenie elementów zawiadomienia (⚠️ do odczytania z t.j.)
 - art. 101 — pełne wyliczenie elementów protokołu
-- art. 111 — przesłanki połączenia spraw
-- art. 106 — jednostka redakcyjna uprawnienia do zwrócenia się o pogląd
-  organizacji społecznej (sekcja 5, ⚠️ [NIEWERYFIKOWANE])
 - art. 154 § 6 — aktualna wysokość grzywny (odesłanie z art. 112)
 - orzecznictwo do art. 105 — granica „uchybień branych pod rozwagę z urzędu"
 - zmiany Dz.U. 2026 poz. 846 nie obejmują rozdziału 7 (zweryfikowane w art. 10 nowelizacji)

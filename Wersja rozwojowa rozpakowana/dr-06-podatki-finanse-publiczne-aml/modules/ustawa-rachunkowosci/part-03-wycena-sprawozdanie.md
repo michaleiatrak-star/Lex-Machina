@@ -28,7 +28,8 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
      przedsiębiorstw
   1a) NIERUCHOMOŚCI/WNiP zaliczane do INWESTYCJI: analogicznie jak
      środki trwałe (odesłanie do przepisów szczególnych — art. 31,
-     32 ust. 1-5, 33)
+     32 ust. 1-5, 33) ALBO wg ceny rynkowej bądź inaczej określonej
+     wartości godziwej
   3-4) UDZIAŁY w jednostkach PODPORZĄDKOWANYCH zaliczone do aktywów
      trwałych: wg zasad ANALOGICZNYCH LUB METODĄ PRAW WŁASNOŚCI —
      ⚠️ WARUNEK: metoda MUSI być stosowana JEDNOLICIE wobec
@@ -38,8 +39,8 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
      wg CENY NABYCIA lub RYNKOWEJ (NIŻSZA z dwóch — ⭐ ZASADA
      OSTROŻNOŚCI w działaniu praktycznym), ALBO wg SKORYGOWANEJ
      ceny nabycia (JEŚLI określono TERMIN WYMAGALNOŚCI) — DLA
-     inwestycji BEZ aktywnego rynku, gdy NIE można inaczej ustalić
-     wartości godziwej
+     inwestycji BEZ aktywnego rynku — w inny sposób określona
+     wartość godziwa
   6) RZECZOWE SKŁADNIKI AKTYWÓW OBROTOWYCH (np. zapasy, towary): wg
      CEN NABYCIA lub KOSZTÓW WYTWORZENIA — NIE WYŻSZYCH niż CENA
      SPRZEDAŻY NETTO na dzień bilansowy — ⭐ TO KLASYCZNA zasada
@@ -52,7 +53,7 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
      — MOGĄ (fakultatywnie) być wyceniane WEDŁUG SKORYGOWANEJ ceny
      nabycia — ODMIENNA od "zwykłej" metody z pkt 7
 
-⭐⭐ DEFINICJA "SKORYGOWANEJ CENY NABYCIA" (ust. 8, dla aktywów/
+⭐⭐ DEFINICJA "SKORYGOWANEJ CENY NABYCIA" (ust. 8a, dla aktywów/
   zobowiązań FINANSOWYCH): cena nabycia (wartość), W JAKIEJ
   składnik ZOSTAŁ PO RAZ PIERWSZY wprowadzony DO ksiąg, POMNIEJSZONA
   o SPŁATY wartości NOMINALNEJ, ODPOWIEDNIO SKORYGOWANA o
@@ -62,7 +63,7 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
   ODPISY AKTUALIZUJĄCE wartość — ⭐ TECHNICZNIE ZŁOŻONA metoda,
   stosowana GŁÓWNIE przez INSTYTUCJE FINANSOWE
 
-⭐⭐ ODPISY AKTUALIZUJĄCE Z TYTUŁU TRWAŁEJ UTRATY WARTOŚCI (ust. 2,
+⭐⭐ ODPISY AKTUALIZUJĄCE Z TYTUŁU TRWAŁEJ UTRATY WARTOŚCI (art. 35 ust. 2,
   inwestycje ZALICZONE do aktywów trwałych): DOKONUJE SIĘ ODPISU
   NIE PÓŹNIEJ niż NA KONIEC OKRESU SPRAWOZDAWCZEGO — ⚠️ TO WYMÓG
   CZASOWY (kiedy NAJPÓŹNIEJ trzeba dokonać odpisu), NIE reguła O
@@ -109,7 +110,8 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
 
 ```
 ⭐⭐ PODSTAWOWY, MINIMALNY SKŁAD (art. 45 ust. 2) — DOTYCZY WSZYSTKICH
-  jednostek prowadzących pełne księgi, BEZ WYJĄTKU:
+  jednostek prowadzących pełne księgi (jednostka MIKRO może nie
+  sporządzać informacji dodatkowej — art. 48 ust. 3):
   1) BILANS — zestawienie AKTYWÓW i PASYWÓW jednostki NA DZIEŃ
      kończący bieżący ORAZ poprzedni rok obrotowy (ujęcie STATYCZNE
      — stan NA dany moment)
@@ -156,13 +158,15 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
   → WALUTA: PLN
   → FORMA: WYŁĄCZNIE ELEKTRONICZNA (od 1.10.2018, wprowadzone
     ustawą z 26.01.2018 zmieniającą ustawę o KRS, Dz.U. poz. 398 ze
-    zm.) — z KWALIFIKOWANYM podpisem elektronicznym LUB PODPISEM
-    ZAUFANYM (profil zaufany) członków zarządu
+    zm.) — z KWALIFIKOWANYM podpisem elektronicznym, PODPISEM
+    ZAUFANYM (profil zaufany) albo OSOBISTYM; podpisują osoba prowadząca
+    księgi i kierownik jednostki (art. 52 ust. 2)
   → MOMENT sporządzenia: NA DZIEŃ BILANSOWY (zazwyczaj 31 grudnia,
     JEŚLI rok obrotowy = kalendarzowemu), PO ZAMKNIĘCIU ksiąg
     rachunkowych
-  → ODPOWIEDZIALNY za SPORZĄDZENIE (art. 69 ust. 1): KIEROWNIK
-    JEDNOSTKI (członkowie zarządu, wspólnicy, właściciele) — MOŻE
+  → ODPOWIEDZIALNY za SPORZĄDZENIE — w 3 MIESIĄCE od dnia bilansowego
+    (art. 52 ust. 1; złożenie w rejestrze sądowym — art. 69 ust. 1, 15 dni
+    od zatwierdzenia): KIEROWNIK JEDNOSTKI (członkowie zarządu, wspólnicy, właściciele) — MOŻE
     delegować FAKTYCZNE wykonanie zadania (np. głównej księgowej),
     ALE osoba DELEGOWANA powinna PODPISAĆ PRZYJĘCIE odpowiedzialności
     za sporządzenie (np. w treści umowy o pracę) — SAMA delegacja
@@ -189,11 +193,12 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
   — SZCZEGÓŁY tych uproszczeń POZOSTAJĄ luką #13 tego modułu, NIE
   rozwinięte w tej transzy
 
-⭐ SZCZEGÓLNY REŻIM DLA EMITENTÓW GIEŁDOWYCH I DUŻYCH GRUP: sprawozdania
-  finansowe EMITENTÓW, których papiery wartościowe SĄ dopuszczone do
-  obrotu na RYNKU REGULOWANYM, sporządzane SĄ zgodnie Z
-  MIĘDZYNARODOWYMI STANDARDAMI RACHUNKOWOŚCI (MSSF UE), PODOBNIE jak
-  SKONSOLIDOWANE sprawozdania DUŻYCH grup kapitałowych — TEN reżim
+⭐ SZCZEGÓLNY REŻIM DLA EMITENTÓW GIEŁDOWYCH I BANKÓW: JEDNOSTKOWE
+  sprawozdania EMITENTÓW, których papiery wartościowe SĄ dopuszczone do
+  obrotu na RYNKU REGULOWANYM, MOGĄ być sporządzane zgodnie Z
+  MSR (art. 45 ust. 1a, decyzja organu zatwierdzającego); OBOWIĄZEK MSR
+  dotyczy SKONSOLIDOWANYCH sprawozdań emitentów i banków (art. 55 ust. 5),
+  nie „dużych grup” jako takich — TEN reżim
   jest ODRĘBNY od "zwykłej" ustawy o rachunkowości (choć u.o.r.
   ODSYŁA do MSSF w takich przypadkach)
 

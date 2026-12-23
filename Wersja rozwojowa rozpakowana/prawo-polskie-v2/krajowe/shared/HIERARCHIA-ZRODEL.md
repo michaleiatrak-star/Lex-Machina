@@ -346,7 +346,7 @@ dowód istnienia orzeczenia):** lista przykładowa, nie zamknięta:
   tematyczna, aktualizowana)
 - biznes.gov.pl — wyłącznie treści poradnikowe/informacyjne (odróżnij od
   aktów prawnych i oficjalnych interpretacji organów — te, gdy dostępne
-  bezpośrednio na stronach urzędowych, np. podatki.gov.pl/eureka, należą
+  bezpośrednio na stronach urzędowych, np. eureka.mf.gov.pl, należą
   do Rzędu 1/2A, nie do tej listy)
 - inne duże portale o podobnym profilu: redakcja zawodowa/wydawnicza,
   systematyczna aktualizacja po nowelizacjach, rozpoznawalna marka —

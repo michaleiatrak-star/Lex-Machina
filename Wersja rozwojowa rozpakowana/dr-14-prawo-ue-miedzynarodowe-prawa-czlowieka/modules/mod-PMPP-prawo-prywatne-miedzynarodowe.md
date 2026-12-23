@@ -134,7 +134,7 @@ Rozporządzenia UE kolizyjne — eur-lex.europa.eu:
     Ochrona konsumenta (art. 6): min. standard z prawa miejsca zamieszkania konsumenta
     Ochrona pracownika (art. 8): min. standard z prawa miejsca świadczenia pracy
   Rzym II (864/2007) — prawo właściwe dla deliktów (lex loci damni)
-  Rzym III (1259/2010) — prawo właściwe dla rozwodów (nie wszystkie państwa UE)
+  Rzym III (1259/2010) — prawo właściwe dla rozwodów (wzmocniona współpraca; Polska nie uczestniczy — art. 54 PPM)
   Rozp. spadkowe 650/2012 — prawo właściwe i jurysdykcja w sprawach spadkowych
     (Polska: uczestnik od 17.08.2015; zwykłe miejsce pobytu jako łącznik główny)
   MIFID/EMIR: prawo właściwe dla instrumentów finansowych

@@ -61,7 +61,7 @@ Kontrola podatkowa (US) i kontrola celno-skarbowa (UCS/KAS), uprawnienia funkcjo
 | Podstawa | Op dział VI (art. 281–292a) | Ustawa o KAS |
 | Wszczęcie | Zawiadomienie (co do zasady) | Upoważnienie (bez obowiązku wcześniejszego zawiadomienia) |
 | Wynik | Protokół kontroli | Wynik kontroli celno-skarbowej |
-| Po doręczeniu | zastrzeżenia do protokołu w 14 dni (art. 291 § 1 Op); korekta deklaracji po zakończeniu kontroli dopuszczalna (art. 81b § 1 pkt 2 lit. a Op) | korekta w 14 dni od doręczenia wyniku (art. 82 ust. 3 UKAS); złożona później, przed postanowieniem o przekształceniu — bez skutków prawnych (art. 82 ust. 3 zd. 2); korekta cofająca ustalenia kontroli — bezskuteczna (art. 83 ust. 1c) |
+| Po doręczeniu | zastrzeżenia do protokołu w 14 dni (art. 291 § 1 Op); korekta deklaracji po zakończeniu kontroli dopuszczalna (art. 81b § 1 pkt 2 lit. a Op) | deklaracja lub korekta w 14 dni od doręczenia wyniku, przy zgodzie z ustaleniami w całości albo w części (art. 82 ust. 3 UKAS); złożona później, przed postanowieniem o przekształceniu — bez skutków prawnych (art. 82 ust. 3 zd. 2); korekta cofająca ustalenia kontroli — bezskuteczna (art. 83 ust. 1c) |
 | Skutek braku korekty | Postępowanie podatkowe (wszczęcie) | Przekształcenie kontroli w postępowanie podatkowe postanowieniem bez zażalenia (art. 83 ust. 1 i 3 UKAS), dalej decyzja naczelnika UCS (art. 83 ust. 4) |
 | Odwołanie | Do DIAS w 14 dniach | Do DIAS w 14 dniach |
 
@@ -110,11 +110,14 @@ nieobecny, kluczowy element proceduralny)
   1) Kontrola KOŃCZY SIĘ doręczeniem WYNIKU kontroli LUB
      PROTOKOŁEM (ZALEŻNIE od PRZEDMIOTU kontroli)
   2) Podatnik MA **14 DNI** od DORĘCZENIA wyniku NA złożenie
-     korekty deklaracji, UWZGLĘDNIAJĄCEJ stwierdzone
-     nieprawidłowości
-  3) JEŚLI korekta NIE ZOSTANIE złożona (LUB organ jej NIE
-     uwzględni W CAŁOŚCI) — zakończona kontrola PRZEKSZTAŁCA SIĘ
-     W POSTĘPOWANIE podatkowe
+     deklaracji lub korekty deklaracji, jeżeli zgadza się W CAŁOŚCI
+     ALBO W CZĘŚCI z nieprawidłowościami (art. 82 ust. 3)
+  3) Kontrola PRZEKSZTAŁCA SIĘ W POSTĘPOWANIE podatkowe (art. 83 ust. 1), gdy:
+     pkt 1 — nie złożono deklaracji / korekty; pkt 2 — organ jej nie
+     uwzględnił; pkt 2a — zgoda tylko w części, a organ uwzględnił
+     deklarację / korektę; pkt 3 — organ uwzględnił, ale są przesłanki
+     dodatkowego zobowiązania w VAT albo art. 108 ustawy o VAT
+     (KOREKTA 2026-12-23: brak pkt 2a i 3; t.j. 2026/1492)
   4) TERMIN przekształcenia: art. 83 UKAS (t.j. 2026/1492) NIE
      zawiera terminu 6 miesięcy. Teza o takim terminie z wyroku NSA
      I FSK 1264/21 ⚠️ [NIEWERYFIKOWANE] — przed powołaniem sprawdź w

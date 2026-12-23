@@ -14,8 +14,8 @@
 
 NUMERY ALARMOWE — PODAJ NATYCHMIAST GDY SYTUACJA NAGŁA:
   112                — Policja / Pogotowie / Straż Pożarna
-  116 123            — Niebieska Linia (całodobowa, bezpłatna)
-  800 12 00 02       — Ogólnopolskie Pogotowie dla Ofiar Przemocy (bezpłatna)
+  800 120 002        — Niebieska Linia, Ogólnopolskie Pogotowie dla Ofiar Przemocy (całodobowo, bezpłatnie)
+  116 123            — ogólny telefon wsparcia dla dorosłych w kryzysie emocjonalnym (bezpłatny)
   22 668 70 00       — Niebieska Linia (Instytut Psychologii Zdrowia)
 ```
 
@@ -47,8 +47,9 @@ NUMERY ALARMOWE — PODAJ NATYCHMIAST GDY SYTUACJA NAGŁA:
    → zażalenie sprawcy / prokuratora do sądu rejonowego: 3 dni od doręczenia; sąd w 3 dni (art. 15aj)
    → Policja co najmniej 3 razy sprawdza przestrzeganie (art. 15ai); odpis do prokuratora,
      zespołu interdyscyplinarnego, sądu opiekuńczego przy małoletnich (art. 15ad ust. 4)
-   → Naruszenie: art. 244 KK obejmuje środki ORZECZONE PRZEZ SĄD; nakazu wydanego przez Policję
-     art. 244 nie wymienia — skutek naruszenia ustal w ustawie o Policji i KPK ⚠️ [NIEWERYFIKOWANE]
+   → Naruszenie nakazu lub zakazu Policji albo ŻW oraz cywilnego postanowienia sądu:
+     wykroczenie z art. 66b KW (areszt, ograniczenie wolności albo grzywna; t.j. Dz.U. 2026
+     poz. 1372). Art. 244 KK dotyczy zakazów i nakazów wymienionych w tym przepisie
 
 2. NIEBIESKA KARTA (art. 9d u.p.p.d.):
    → wszczęcie: wypełnienie formularza przy podejrzeniu w toku czynności służbowych (Policja,
@@ -92,7 +93,7 @@ PODSTAWOWE PRZEPISY:
   Art. 190a KK — stalking / cyberstalking (często łącznie z art. 207)
     §1/§2: **6 miesięcy – 8 lat** (Dz.U. 2026 poz. 1342)
     §3:   targnięcie pokrzywdzonego na życie — **2–15 lat** (art. 190a §3 KK)
-    TRYB: na wniosek pokrzywdzonego
+    TRYB: § 1 i 2 — na wniosek (art. 190a § 4); § 3 — z urzędu
 
   Art. 197 KK — zgwałcenie / wymuszenie czynności seksualnej
     TRYB: z urzędu (zmiana od 01.10.2023 — wcześniej: na wniosek)
@@ -104,13 +105,15 @@ PODSTAWOWE PRZEPISY:
 
   Art. 209 KK — niealimentacja
     §1: do 1 roku / ograniczenie wolności | §1a (narażenie na niemożność zaspokojenia potrzeb): do 2 lat
-    TRYB: na wniosek (§2) — złóż wniosek o ściganie
+    TRYB: na wniosek (§2); z urzędu, gdy pokrzywdzonemu przyznano świadczenia rodzinne albo
+    z funduszu alimentacyjnego (§3)
 
 ZAWIADOMIENIE O PRZESTĘPSTWIE:
   → Pisemne lub ustne do protokołu na Policji / w prokuraturze
   → Brak formularza — wystarczy opis zdarzenia
   → Policja ma obowiązek przyjąć i nadać bieg (art. 304 §2 KPK)
-  → Termin na wszczęcie: niezwłocznie — pokrzywdzony może złożyć zażalenie na bezczynność
+  → Brak zawiadomienia o wszczęciu albo odmowie w 6 tygodni → zażalenie do prokuratora
+    nadrzędnego albo nadzorującego (art. 306 § 3 KPK)
 ```
 
 ### POSTĘPOWANIE CYWILNE / RODZINNE
@@ -124,7 +127,7 @@ ROZDZIELNOŚĆ MAJĄTKOWA (przemoc ekonomiczna):
   → Wniosek do SR — z ważnych powodów (art. 52 KRO)
   → Skutek od daty pozwu (co do zasady) — możliwe wstecz
 
-ALIMENTY ZABEZPIECZAJĄCE (art. 730 KPC):
+ALIMENTY ZABEZPIECZAJĄCE (art. 753 KPC — wystarczy uprawdopodobnić istnienie roszczenia):
   → Wniosek łącznie z pozwem o alimenty
   → SR w trybie natychmiastowym — bez rozprawy jeśli pilne
 

@@ -205,13 +205,13 @@ ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych t.
 ## MOD-DOKUMENT-ANOMALIE_v1.1.0.md — format numeru REGON
 
 *Moduł `JUR:shared-anomalie-regon` — wydzielone 2026-12-16 z `shared/MOD-DOKUMENT-ANOMALIE_v1.1.0.md` (REGUŁA-REGON-FORMAT;
-metoda DA zostaje w narzędziu). Stan ELI 2026-12-16: rozporządzenie Rady Ministrów z 30.11.2015 r. w sprawie sposobu
-i metodologii prowadzenia i aktualizacji krajowego rejestru urzędowego podmiotów gospodarki narodowej (Dz.U. 2015 poz. 2009,
-brak t.j.; zmiany: 2016/1821, 2017/1100, 2019/1110, 2020/560, 2023/964, 2024/1941 — nie obejmują § 12 ust. 3 i 8).*
+metoda DA zostaje w narzędziu). Stan ELI 2026-12-23: rozporządzenie Rady Ministrów z 3.12.2026 r. w sprawie szczegółowego
+sposobu prowadzenia i aktualizacji rejestru REGON (Dz.U. 2026 poz. 1676, od 17.12.2026). Do 16.12.2026: rozporządzenie
+z 30.11.2015 r. (Dz.U. 2015 poz. 2009), § 12 ust. 3 i 8 — ten sam format numeru.*
 
-- § 12 ust. 3 — numer REGON podmiotu gospodarki narodowej składa się z dziewięciu cyfr (osiem cyfr liczby porządkowej
+- § 11 ust. 3 — numer REGON podmiotu gospodarki narodowej składa się z dziewięciu cyfr (osiem cyfr liczby porządkowej
   i cyfra kontrolna).
-- § 12 ust. 8 — numer REGON jednostki lokalnej składa się z czternastu cyfr: dziewięć pierwszych jest tożsame z REGON osoby
+- § 11 ust. 7 — numer REGON jednostki lokalnej składa się z czternastu cyfr: dziewięć pierwszych jest tożsame z REGON osoby
   prawnej, jednostki organizacyjnej niemającej osobowości prawnej lub osoby fizycznej prowadzącej działalność, cztery
   kolejne to liczba porządkowa jednostki lokalnej, czternasta — cyfra kontrolna.
 - Korekta 2026-12-16: źródło przypisywało numer 14-cyfrowy „jednostkom budżetowym i ich wydziałom” i każdy 14-cyfrowy REGON

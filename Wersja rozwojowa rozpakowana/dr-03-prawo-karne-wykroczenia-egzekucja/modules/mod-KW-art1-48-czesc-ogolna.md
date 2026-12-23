@@ -19,11 +19,10 @@ wykroczeniowej (rekomendacja priorytetowa #2 raportu pokrycia KW,
 > Procedurę (KPSW) — patrz `mod-KW-KPW-framework-szczegolowy.md`. Ten
 > moduł dostarcza WYŁĄCZNIE materialnoprawną treść części ogólnej KW.
 
-**Akt:** Kodeks wykroczeń — ustawa z 20.05.1971 r., **t.j. Dz.U. 2025 poz.
-734** (obwieszczenie Marszałka Sejmu z 21.05.2025), ze zm. **Dz.U. 2025
-poz. 1676** (ustawa z 4.12.2025 o poprawie bezpieczeństwa ruchu drogowego —
-zmiany w art. 24, 84 i rozdz. XI) oraz **Dz.U. 2025 poz. 1814** (ustawa
-z 7.11.2025 — dalsze zmiany art. 24 i powiązanego KPSW art. 96).
+**Akt:** Kodeks wykroczeń — ustawa z 20.05.1971 r., **t.j. Dz.U. 2026 poz.
+1372**, który obejmuje m.in. zmiany z Dz.U. 2025 poz. 1872 (ustawa z
+4.12.2025 — poprawa bezpieczeństwa ruchu drogowego) i Dz.U. 2025 poz. 1814
+(ustawa z 7.11.2025 — KW i KPSW). Zastąpił tekst z 2025 r. (poz. 734).
 ✅ VER: isap.sejm.gov.pl (WDU20250000734, WDU20250001814), api.sejm.gov.pl,
 infor.pl, prawo.pl, dziennikustaw.gov.pl — 2026-08-14 (F-67)
 
@@ -84,8 +83,10 @@ ograniczenia wolności za ten czyn).
 Zasady analogiczne do KK — czyn uważa się za popełniony w czasie, w którym
 sprawca działał lub zaniechał działania, do którego był obowiązany.
 
-### Art. 7 — błąd co do faktu (kontratyp)
-Nie popełnia wykroczenia UMYŚLNEGO, kto pozostaje w błędzie co do
+### Art. 7 — błąd (kontratyp)
+§1: nieświadomość, że czyn jest zagrożony karą, NIE wyłącza
+odpowiedzialności, chyba że była USPRAWIEDLIWIONA.
+§2: nie popełnia wykroczenia UMYŚLNEGO, kto pozostaje w błędzie co do
 okoliczności stanowiącej ZNAMIĘ czynu zabronionego.
 
 ### Art. 8 — dolna granica wieku sprawcy
@@ -112,13 +113,16 @@ dodatkowych środków karnych z pozostałych.
 przestępstwa — orzeka się ZA OBA (za przestępstwo i za wykroczenie), z
 zastrzeżeniem: jeżeli orzeczono za przestępstwo i za wykroczenie karę lub
 środek karny TEGO SAMEGO RODZAJU — wykonuje się SUROWSZĄ karę lub środek,
-a orzeczenie łagodniejszego nie stoi na przeszkodzie wykonaniu surowszego
+a uprzednio wykonaną łagodniejszą ZALICZA SIĘ na poczet surowszej (§ 1
+zd. 2; przelicznik: 1 dzień aresztu = 1 dzień pozbawienia wolności = 2 dni
+ograniczenia wolności = 20–150 zł grzywny, § 2)
 (mechanizm konsumpcji przy tożsamości rodzajowej sankcji).
 
-### Art. 10a — wykonywanie kary/środka przy zbiegu kar
-Reguły techniczne wykonawcze przy zbiegu kar lub środków karnych z różnych
-rozstrzygnięć — weryfikuj szczegółowo w ELI (RZĄD 1) przy konkretnym stanie
-faktycznym zbiegu (przepis techniczny, rzadko samodzielnie decydujący).
+### Art. 10a — wykroczenia składające się na przestępstwo (łączna wartość mienia)
+Jeżeli wykroczenie wspólnie z innym czynem lub czynami stanowi przestępstwo
+ze względu na ŁĄCZNĄ WARTOŚĆ MIENIA, a kary lub środki karne są tego samego
+rodzaju — wykonuje się SUROWSZĄ, z zaliczeniem jak w art. 10; przy kilku
+wykroczeniach liczy się SUMĘ kar za nie (§ 2).
 
 ### Art. 11 — usiłowanie
 Odpowiedzialność za USIŁOWANIE wykroczenia — w przeciwieństwie do KK, gdzie
@@ -131,7 +135,8 @@ usiłowania — domyślnie NIE jest karalne.
 ### Art. 12–14 — podżeganie, pomocnictwo, współsprawstwo
 Analogicznie do usiłowania — odpowiedzialność za formy zjawiskowe
 (podżeganie, pomocnictwo) jest w KW WYJĄTKIEM, nie zasadą, i wymaga
-wyraźnej podstawy w przepisie szczególnym lub w tych artykułach. Karę za
+wyraźnej podstawy w przepisie szczególnym ORAZ dokonania czynu przez
+sprawcę (art. 14 § 1). Karę za
 podżeganie/pomocnictwo wymierza się w granicach zagrożenia przewidzianego
 dla sprawstwa (art. 14 §3).
 
@@ -188,8 +193,8 @@ co do przebiegu odbywania kary.
 ### Art. 21 — wymiar pracy społecznie użytecznej
 Praca w wymiarze **20–40 godzin** w odpowiednim zakładzie pracy, placówce
 służby zdrowia, opieki społecznej, organizacji charytatywnej lub na rzecz
-społeczności lokalnej. Alternatywnie (za zgodą/na wniosek zatrudnionego
-ukaranego): **potrącenie 10–25% wynagrodzenia** na rzecz Skarbu Państwa
+społeczności lokalnej. Alternatywnie, wobec osoby ZATRUDNIONEJ, sąd może
+orzec (zgoda ukaranego nie jest wymagana): **potrącenie 10–25% wynagrodzenia** na rzecz Skarbu Państwa
 lub celu społecznego, zamiast wykonywania pracy — w tym okresie ukarany
 NIE MOŻE bez zgody sądu rozwiązać stosunku pracy.
 
@@ -208,8 +213,9 @@ przysługuje ZAŻALENIE.
 
 ### Art. 24 — grzywna (przepis intensywnie nowelizowany — sprawdź KAŻDORAZOWO)
 Wysokość standardowa: **20–5000 zł**. Dla wykroczeń wymienionych w §1a
-(m.in. **art. 82 §1-3, 4 i 5** — po nowelizacji Dz.U. 2025 poz. 1814; oraz
-wykroczenia z **rozdziału XI**, komunikacyjne) — górna granica podniesiona
+(katalog zamknięty: art. 82 § 1–3, 4 i 5, art. 86 § 1, 1a i 2, art. 86b § 1,
+86c, 87 § 1, 92 § 1 i 2, 92a § 2, 92b, 93 § 1, 94 § 1, 96 § 3, 97a — nie
+cały rozdział XI) — górna granica podniesiona
 do **30 000 zł**. Przy wymiarze bierze się pod uwagę dochody sprawcy,
 warunki osobiste i rodzinne, stosunki majątkowe, możliwości zarobkowe.
 ⚠️ [F-67, 2026-08-14] Katalog wykroczeń objętych podwyższonym progiem
@@ -241,8 +247,8 @@ przepisie szczególnym.
 
 ### Art. 29 — zakaz prowadzenia pojazdów
 Wymierza się w MIESIĄCACH lub LATACH, na okres **od 6 miesięcy do 3 lat**
-(przepis szczególny — np. art. 87 §2 KW dla nietrzeźwych kierujących —
-może modyfikować lub czynić obligatoryjnym).
+(art. 87 KW: przy § 1 — pojazd mechaniczny po użyciu alkoholu — zakaz
+OBLIGATORYJNY, § 3; przy § 1a i 2 — fakultatywny, inne pojazdy, § 4).
 
 ### Art. 30 — przepadek przedmiotów (zakres)
 §1: obejmuje narzędzia lub inne przedmioty, które SŁUŻYŁY lub były
@@ -265,19 +271,21 @@ Sąd wymierza karę/środek karny wg swojego UZNANIA, w granicach
 przewidzianych przez ustawę, biorąc pod uwagę stopień społecznej
 szkodliwości czynu i cele kary w zakresie społecznego oddziaływania oraz
 cele zapobiegawcze i wychowawcze wobec sprawcy — dyrektywa analogiczna do
-art. 53 KK, ale bez formalnego katalogu okoliczności obciążających/
-łagodzących wprost w ustawie (praktyka orzecznicza wypracowała katalog
-per analogiam).
+art. 53 KK. § 2 wymienia okoliczności brane pod uwagę, § 3 — przykładowe
+okoliczności ŁAGODZĄCE, § 4 — OBCIĄŻAJĄCE (m.in. uprzednie ukaranie za
+podobny czyn, działanie pod wpływem alkoholu); § 5 — odpowiednio do środków
+karnych.
 
 ### Art. 34 — indywidualizacja
 Okoliczności wpływające na wymiar kary/środka uwzględnia się TYLKO wobec
 tej osoby, której dotyczą (zasada indywidualizacji odpowiedzialności przy
 współdziałaniu kilku sprawców).
 
-### Art. 35 — preferencja kar wolnościowych
-Zasada preferowania kar nieizolacyjnych (ograniczenie wolności, grzywna,
-nagana) przed aresztem, gdy cel kary może być osiągnięty łagodniejszym
-środkiem.
+### Art. 35 — ograniczenie orzekania aresztu
+Przy wyborze między aresztem a inną karą areszt można orzec TYLKO, gdy czyn
+popełniono UMYŚLNIE, a zarazem przemawia za tym waga czynu, okoliczności
+świadczą o demoralizacji sprawcy albo sposób działania zasługuje na
+szczególne potępienie.
 
 ### Art. 36 — kara nagany
 Można orzec, gdy ze względu na charakter i okoliczności czynu lub
@@ -286,28 +294,31 @@ POPRZESTANIE na niej wystarczy dla osiągnięcia celów kary. ⚠️ **Nagany NI
 MOŻNA orzec za wykroczenie o charakterze CHULIGAŃSKIM.**
 
 ### Art. 37 — nawiązka przy wykroczeniu chuligańskim
-Szczególna podstawa nawiązki dla wykroczeń o charakterze chuligańskim —
-niezależnie od podstaw z art. 32.
+Tylko gdy wykroczeniem o charakterze chuligańskim WYRZĄDZONO SZKODĘ —
+nawiązka do **1000 zł** na rzecz pokrzywdzonego, PCK albo innego celu
+społecznego; niezależnie od podstaw z art. 32.
 
 ### Art. 37a — UCHYLONY
 Nie stosować — przepis formalnie usunięty z systemu.
 
-### Art. 38 — recydywa wielokrotna (nadzwyczajne zaostrzenie)
-Podstawa nadzwyczajnego ZAOSTRZENIA kary przy wielokrotnym powrocie do
-podobnego wykroczenia — sprawdź szczegółowe przesłanki w ELI (RZĄD 1) przy
-konkretnym stanie faktycznym (przepis techniczny o wysokiej zmienności
-interpretacyjnej).
+### Art. 38 — powrót do wykroczenia
+§1: ukaranemu co najmniej DWUKROTNIE za podobne wykroczenia umyślne, który
+w ciągu 2 lat od ostatniego ukarania popełnia kolejne podobne umyślne —
+można wymierzyć ARESZT, choćby zagrożenie było łagodniejsze.
+§2: kierujący ukarany za wykroczenie z listy (art. 86 § 1a i 2, 86b § 1,
+86c, 87 § 1, 92 § 2, 92a § 2, 92b, 94 § 1, 97a), który w ciągu 2 lat od
+prawomocnego ukarania popełnia TO SAMO — grzywna nie niższa niż
+DWUKROTNOŚĆ dolnej granicy zagrożenia.
 
 ### Art. 39 — nadzwyczajne złagodzenie / odstąpienie od wymierzenia kary
-§1–2: w wypadkach zasługujących na szczególne uwzględnienie sąd MOŻE
-zastosować nadzwyczajne złagodzenie kary (w tym orzec karę rodzajowo
-łagodniejszą niż przewidziana, np. naganę zamiast aresztu/grzywny — ⚠️
-ALE: nadzwyczajne złagodzenie NIE zwalnia z obowiązku orzeczenia
-OBLIGATORYJNEGO środka karnego, jeśli przepis szczególny go przewiduje —
-błąd praktyczny: sąd odstępujący od kary zasadniczej niekiedy bezpodstawnie
-pomija obligatoryjny środek karny, np. zakaz prowadzenia pojazdów z art.
-87 §2 KW).
-§3: przesłanki odstąpienia od wymierzenia kary w ogóle.
+§1: w wypadkach zasługujących na szczególne uwzględnienie sąd MOŻE
+zastosować nadzwyczajne złagodzenie kary albo ODSTĄPIĆ od wymierzenia kary
+lub środka karnego.
+§2: złagodzenie = kara poniżej dolnej granicy zagrożenia albo kara
+łagodniejszego rodzaju; samo złagodzenie kary nie obejmuje środka karnego.
+§3: uchylony.
+§4: przy odstąpieniu od wymierzenia kary można zastosować środek
+oddziaływania społecznego (np. przeproszenie pokrzywdzonego).
 
 ---
 
@@ -323,12 +334,12 @@ dla wszczęcia postępowania.
 
 ## 5. ROZDZIAŁ IV — WARUNKOWE ZAWIESZENIE WYKONANIA KARY ARESZTU (art. 42–44)
 
-Instytucja analogiczna funkcjonalnie do warunkowego zawieszenia w KK, ale
-z odrębnymi, węższymi przesłankami właściwymi dla wykroczeń — WERYFIKUJ
-aktualne brzmienie art. 42–44 w ISAP przed użyciem, ten fragment wymaga
-osobnej, dedykowanej weryfikacji przy sprawie, w której zawieszenie
-aresztu jest realną opcją (rzadziej stosowane niż w prawie karnym
-sensu stricto, z uwagi na krótkie wymiary aresztu 5-30 dni).
+Art. 42: zawieszenie MOŻLIWE przy pozytywnej prognozie, okres próby **od 6
+miesięcy do roku**; przy szkodzie w mieniu — tylko po jej naprawieniu w
+całości. Art. 43: nie stosuje się do karanego w ciągu 2 lat za podobny czyn i
+przy czynie chuligańskim, chyba że zachodzą wyjątkowe okoliczności. Art. 44:
+podobne przestępstwo lub wykroczenie w okresie próby — OBLIGATORYJNE
+zarządzenie wykonania, inne — fakultatywne; na postanowienie zażalenie.
 
 ---
 
@@ -369,9 +380,10 @@ efektywnie okres do zatarcia ponad podstawowe 2 lata.
 ## 7. ROZDZIAŁ VI–VII — DEFINICJE I STOSUNEK DO USTAW SZCZEGÓLNYCH (art. 47–48)
 
 ### Art. 47 — słowniczek ustawowy
-Definicje pojęć używanych w KW (np. "mienie znacznej wartości",
-"korzyść majątkowa" itp.) — sprawdź konkretną definicję w ELI (RZĄD 1) przy
-kwalifikacji czynu z części szczególnej, gdzie dane pojęcie występuje.
+§2 przestępstwa i wykroczenia PODOBNE, §3 osoba najbliższa, §4 instytucja,
+§5 charakter CHULIGAŃSKI, §6 ocena społecznej szkodliwości, §7 rzecz
+ruchoma, §8 dokument. Nie definiuje „mienia znacznej wartości” ani
+„korzyści majątkowej”.
 
 ### Art. 48 — stosunek do ustaw szczególnych (przepis "łącznikowy")
 **Przepisy CZĘŚCI OGÓLNEJ Kodeksu wykroczeń stosuje się do wykroczeń
@@ -399,8 +411,8 @@ wyraźnie odstępuje od reguł ogólnych KW.
 - Czy NIE UPŁYNĄŁ termin przedawnienia karalności (art. 45 — 1 rok,
   wydłużony do 3 lat przy wszczętym postępowaniu)?
 - Jaka kara zasadnicza (art. 18) i czy przepis szczególny przewiduje
-  OBLIGATORYJNY środek karny (art. 28) — którego nie wolno pominąć nawet
-  przy nadzwyczajnym złagodzeniu (art. 39)?
+  OBLIGATORYJNY środek karny (art. 28) — samo złagodzenie kary go nie
+  usuwa, wymaga odrębnego odstąpienia (art. 39 § 1)?
 - Czy ukaranie z przeszłości uległo już ZATARCIU (art. 46) — istotne dla
   oceny recydywy/powrotności?
 

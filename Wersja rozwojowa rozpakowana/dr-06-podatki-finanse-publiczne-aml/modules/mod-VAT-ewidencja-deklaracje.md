@@ -38,8 +38,9 @@ EWIDENCYJNE — art. 109, 109a, 110 ustawy VAT
   ⛔ ust. 2 — SANKCJA ZA BRAK LUB NIERZETELNOŚĆ: gdy nie da się ustalić
     wartości sprzedaży z dokumentacji, organ OSZACUJE wartość sprzedaży
     opodatkowanej; ⭐ JEŻELI NIE MOŻNA OKREŚLIĆ PRZEDMIOTU OPODATKOWANIA
-    — podatek ustala się przy zastosowaniu stawki **22%** (przepis
-    posługuje się stawką historyczną — NIE jest to omyłka modułu)
+    — podatek ustala się przy zastosowaniu stawki **23%** (art. 109 ust. 2
+    podaje 22%, ale w okresie z art. 146ef ust. 1 pkt 1 stawka z art. 109
+    ust. 2 i art. 110 wynosi 23%)
   → analogiczny mechanizm szacowania: art. 110 (podmioty niezobowiązane
     do ewidencji z ust. 3, które dokonały sprzedaży opodatkowanej i nie
     zapłaciły podatku)
@@ -77,22 +78,11 @@ EWIDENCYJNE — art. 109, 109a, 110 ustawy VAT
 
 ⭐⭐⭐ KOREKTA EWIDENCJI I KARA 500 ZŁ — ŚCIEŻKA KROK PO KROKU
   (art. 109 ust. 3e–3l):
-  ⛔⛔ **PROPAGACJA F-88 (2026-08-19): CAŁY TEN MECHANIZM ZOSTAJE ZNIESIONY
-  OD 1.01.2027** — ustawa z 29.05.2026 o zmianie ustawy Ordynacja podatkowa
-  oraz niektórych innych ustaw (Dz.U. 2026 poz. 846, podpisana 19.06.2026),
-  wśród licznych obszarów tego omnibusa, przenosi zasady korekty ewidencji
-  JPK_VAT z ustawy o VAT do Ordynacji podatkowej i ujednolica je z zasadami
-  dla JPK_CIT/PIT. **Termin wejścia w życie tej konkretnej zmiany to
-  1.01.2027 — inny niż główny termin omnibusa (1.10.2026)**, nie mylić.
-  Dwa konkretne skutki potwierdzone (Rząd 2/3, zrozumvat.pl): (a) 14-dniowy
-  obowiązek przesłania korekty z ust. 3e ZOSTAJE ZNIESIONY — korekta ma
-  stać się UPRAWNIENIEM podatnika, nie obowiązkiem; (b) kara pieniężna
-  500 zł za błąd z ust. 3h ZOSTAJE ZLIKWIDOWANA. ⚠️ Dokładne nowe brzmienie
-  przepisów w Ordynacji podatkowej (który dział/artykuł przejmie tę
-  regulację) NIE ustalone w tej sesji — do sprawdzenia przy sprawie
-  dotyczącej korekt JPK z terminem po 1.01.2027. **Do tego czasu (do
-  31.12.2026) opisana niżej procedura art. 109 ust. 3e-3l NADAL
-  OBOWIĄZUJE w pełni** — moduł pozostaje aktualny dla spraw bieżących.
+  ⛔ Art. 109 ust. 3e–3l OBOWIĄZUJE NADAL, także po 1.01.2027: ustawa
+  Dz.U. 2026 poz. 846 zmieniła w ustawie o VAT tylko art. 99 ust. 12
+  (art. 11), a Dz.U. 2026 poz. 1270 w art. 109 tylko ust. 11ic (ELI
+  2026-12-23). Wcześniejsza informacja o zniesieniu obowiązku korekty i kary
+  500 zł, oparta na źródle wtórnym, była błędna.
   1) ust. 3e — podatnik ma **14 DNI** na przesłanie korekty ewidencji od
      dnia STWIERDZENIA błędów/niezgodności ze stanem faktycznym LUB od
      dnia ZMIANY danych zawartych w przesłanej ewidencji
@@ -155,8 +145,7 @@ EWIDENCYJNE — art. 109, 109a, 110 ustawy VAT
 ✅ [LUKA ZAMKNIĘTA 2026-08-12 (iteracja II): deklaracje (art. 99) i
    informacje podsumowujące (art. 100) opracowano w sekcji **5a** niżej.
    Niniejsza sekcja opisuje EWIDENCJĘ, sekcja 5a — DEKLARACJE.
-   ⚠️ POZOSTAJE nieopracowane: art. 99 ust. 11c (tryb przesyłania),
-   art. 101–102 (korekty informacji podsumowujących)]
+   ⚠️ POZOSTAJE nieopracowane: art. 99 ust. 11c (tryb przesyłania)]
 ```
 
 ---
@@ -180,7 +169,10 @@ dnia
 ⭐⭐ ROZLICZENIE KWARTALNE (art. 99 ust. 2–3):
   □ MALI PODATNICY, KTÓRZY WYBRALI METODĘ KASOWĄ — deklaracje ZA OKRESY
     KWARTALNE do **25. dnia** miesiąca następującego po kwartale
-  □ powrót do rozliczeń miesięcznych — NIE WCZEŚNIEJ niż po upływie
+  □ także MALI PODATNICY BEZ METODY KASOWEJ i podatnicy estońskiego CIT
+    (sprzedaż do 4 000 000 euro) — po pisemnym zawiadomieniu naczelnika US
+    do 25. dnia drugiego miesiąca pierwszego kwartału (art. 99 ust. 3)
+  □ powrót do rozliczeń miesięcznych (ust. 4) — NIE WCZEŚNIEJ niż po upływie
     **4 KWARTAŁÓW** rozliczanych kwartalnie, po uprzednim pisemnym
     zawiadomieniu naczelnika US
   ⚠️ [dokładne warunki wyboru i utraty prawa do kwartału — ust. 3–3c —
@@ -195,8 +187,9 @@ dnia
   załącznika nr 15, w danym kwartale LUB w poprzedzających go 4
   kwartałach, o łącznej wartości przekraczającej próg w KTÓRYMKOLWIEK
   miesiącu tych okresów; (3) import towarów rozliczany procedurą
-  uproszczoną z art. 33a ust. 1; (4) czwarty przypadek nieustalony w tej
-  sesji. **Próg z pkt 2 (dotąd niepodany w module): 50 000 zł netto.**
+  uproszczoną z art. 33a ust. 1; (4) stwierdzono, że podatnik wbrew
+  art. 19a Prawa przedsiębiorców nie zapewniał płatności bezgotówkowych
+  (powrót do kwartału nie wcześniej niż po 6 miesiącach — art. 99 ust. 4b). **Próg z pkt 2 (dotąd niepodany w module): 50 000 zł netto.**
   ⚠️ ZAŁĄCZNIK 15 W TYM MODULE JEST POPRAWNY — starsze materiały (sprzed
   1.11.2019) odwoływały się do załącznika nr 13, uchylonego i wchłoniętego
   do zał. 15 tą nowelizacją; nie cofać się do zał. 13 jako rzekomej
@@ -229,7 +222,7 @@ dnia
     — deklaracje w zakresie nabyć, MIESIĘCZNIE, do **25. dnia**
   ust. 8a — przedstawiciel podatkowy składa deklaracje we własnym imieniu
     na rzecz podatnika, MIESIĘCZNIE, do **25. dnia**
-  ust. 9 — podatnicy z art. 17 ust. 1 pkt 4, 5 (i dalszych) niemający
+  ust. 9 — podatnicy z art. 17 ust. 1 pkt 4 i 5 niemający
     obowiązku z ust. 1–3 lub 8 — deklaracja do **25. dnia** miesiąca
     następującego po miesiącu POWSTANIA OBOWIĄZKU PODATKOWEGO
   ⭐ DEKLARACJA „ZEROWA": brak czynności w okresie NIE ZWALNIA z
@@ -260,8 +253,8 @@ dnia
     składania „zerowych" informacji podsumowujących — obowiązek powstaje
     dopiero przy WYSTĄPIENIU transakcji objętej art. 100 ust. 1
     (odwrotnie niż przy deklaracji z art. 99 ust. 1)
-  □ art. 101–102 — korekty informacji podsumowujących i delegacje
-    ⚠️ [NIEOPRACOWANE — zweryfikuj w ISAP]
+  □ art. 101 — błąd w informacji podsumowującej: korekta NIEZWŁOCZNIE,
+    elektronicznie; art. 102 — delegacja (wzory)
 
 □ SANKCJE ZA UCHYBIENIA DEKLARACYJNE: niezłożenie deklaracji lub
   informacji podsumowującej w terminie to czyn z Kodeksu karnego
@@ -307,7 +300,7 @@ dnia
 
 **Strategia:** Weryfikuj kontrahentów na białej liście ZANIM dokonasz płatności. Przy odmowie odliczenia — udowodnij dobrą wiarę i należytą staranność. Przy KSeF — sprawdź termin obowiązku dla swojej firmy.
 
-**Quality gate:** Stawka ustalona PROCEDURĄ z sekcji 3 (kod CN/PKWiU w ISZTAR4 na datę czynności → zał. 3/10 i rozp. Dz.U. 2023 poz. 2670 → przepisy epizodyczne art. 146x → EUREKA), ze śladem weryfikacji (źródło + data dostępu + data stanu prawnego)? Nigdy z pamięci ani z tabeli w module? Zał. 15 sprawdzony przy MPP? Biała lista weryfikowana w dacie transakcji? KSeF — termin obowiązku ustalony? ⭐ DODANE 2026-08-12: Czy sprawdzono przesłanki NEGATYWNE z art. 88 (nie tylko art. 86 ust. 1)? Czy przy zwrocie użyto terminu 40 dni (NIE 60)? Czy przy sprzedaży środka trwałego policzono korektę wieloletnią z art. 91 ust. 4-6? Czy przy pustej fakturze rozdzielono stronę wystawcy (art. 108) od strony nabywcy (art. 88 ust. 3a pkt 4)? Czy nałożono nowelizacje po t.j. (poz. 894, 896, 1203, 1811, 2026/507, 2026/846)?
+**Quality gate:** Stawka ustalona PROCEDURĄ z sekcji 3 (kod CN/PKWiU w ISZTAR4 na datę czynności → zał. 3/10 i rozp. Dz.U. 2023 poz. 2670 → przepisy epizodyczne art. 146ef, 146ej → EUREKA), ze śladem weryfikacji (źródło + data dostępu + data stanu prawnego)? Nigdy z pamięci ani z tabeli w module? Zał. 15 sprawdzony przy MPP? Biała lista weryfikowana w dacie transakcji? KSeF — termin obowiązku ustalony? ⭐ DODANE 2026-08-12: Czy sprawdzono przesłanki NEGATYWNE z art. 88 (nie tylko art. 86 ust. 1)? Czy przy zwrocie użyto terminu 40 dni (NIE 60)? Czy przy sprzedaży środka trwałego policzono korektę wieloletnią z art. 91 ust. 4-6? Czy przy pustej fakturze rozdzielono stronę wystawcy (art. 108) od strony nabywcy (art. 88 ust. 3a pkt 4)? Czy nałożono nowelizacje po t.j. (poz. 894, 896, 1203, 1811, 2026/507, 2026/846)?
 
 **Output:** Kwalifikacja VAT → stawka → odliczenie/zwrot → MPP → KSeF (termin) → spór (termin 14 dni).
 
@@ -323,8 +316,8 @@ dnia
 
 ```
 Formularz: VAT-R — złożony elektronicznie do US właściwego dla podatnika
-Odmowa rejestracji: decyzja → odwołanie 14 dni (Op)
-Wykreślenie z rejestru: organ może wykreślić z urzędu (weryfikuj przesłanki w ustawie)
+Odmowa rejestracji: w przypadkach z art. 96 ust. 4a organ NIE rejestruje i NIE musi zawiadamiać podmiotu (brak decyzji)
+Wykreślenie z rejestru: z urzędu, art. 96 ust. 9 (bez zawiadamiania) i 9a; wniosek o przywrócenie w 2 miesiące od wykreślenia (ust. 9h)
 Weryfikacja statusu VAT kontrahenta:
   → Biała lista: https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
   → API (masowa weryfikacja): https://wl-api.mf.gov.pl
@@ -339,8 +332,15 @@ Warunki solidarnej odpowiedzialności nabywcy za VAT sprzedawcy:
     podatek nie zostanie zapłacony przez sprzedawcę
 
 OBRONA NABYWCY:
-  □ Zapłata na rachunek z białej listy podatników VAT
   □ Zastosowanie split payment (MPP) — zwalnia z odpowiedzialności
+    (art. 105a ust. 3 pkt 6)
+  □ Faktura powyżej 15 000 zł brutto — wyłączona (ust. 3 pkt 5; tu działa
+    obowiązkowy MPP z art. 108a ust. 1a i jego sankcja)
+  □ Zaległość dostawcy niezwiązana z nierzetelnym rozliczaniem podatku
+    (ust. 3 pkt 2)
+  ⛔ Sama zapłata na rachunek z białej listy nie jest wyłączeniem
+    z art. 105a (dotyczy odrębnej odpowiedzialności z art. 117ba OP)
+  ⏳ Od 2027-01-01 także usługi z załącznika nr 16 (2026/1270)
   □ Należyta staranność (weryfikacja sprzedawcy, cena rynkowa)
   ⚠️ Weryfikuj aktualne przepisy art. 105a VAT w ELI (RZĄD 1).
 ```

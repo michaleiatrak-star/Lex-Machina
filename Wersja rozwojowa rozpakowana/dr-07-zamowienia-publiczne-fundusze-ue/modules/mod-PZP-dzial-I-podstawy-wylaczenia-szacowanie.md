@@ -69,16 +69,14 @@ listę na ISAP przy konkretnej sprawie):
 ```
 □ Zamówienia realizowane na podstawie INNEJ, szczególnej procedury
   (np. wynikającej z umowy międzynarodowej)
-□ Usługi PRAWNE związane z zastępstwem procesowym (arbitraż, postępowanie
-  sądowe, pojednawcze) świadczone przez adwokata/radcę prawnego/prawnika
-  zagranicznego — ORAZ doradztwo prawne w przygotowaniu takich postępowań
-  — podstawa: art. 51 TFUE (nie dotyczy zwykłych opinii prawnych/
-  projektów decyzji administracyjnych na zlecenie władzy publicznej —
-  te WCIĄŻ podlegają PZP)
+□ Usługi PRAWNE wymienione w art. 11 ust. 1 pkt 2: zastępstwo procesowe adwokata/radcy
+  prawnego/prawnika zagranicznego; doradztwo przy przygotowaniu takich postępowań lub gdy ich
+  wszczęcie jest wysoce prawdopodobne; czynności notarialne; usługi pełnomocnika lub doradcy
+  wyznaczonego przez sąd/organ; usługi związane z wykonywaniem władzy publicznej.
+  Zwykłe opinie prawne PODLEGAJĄ PZP
 □ Usługi Narodowego Banku Polskiego, usługi Banku Gospodarstwa Krajowego
   (określony zakres)
-□ Umowy z zakresu prawa pracy, w tym zarządzanie PPK (pracownicze plany
-  kapitałowe)
+□ Umowy z zakresu prawa pracy (art. 11 ust. 2 pkt 1), w tym zarządzanie PPK
 □ Nabycie WŁASNOŚCI NIERUCHOMOŚCI i innych praw do nieruchomości
   — ⚠️ KLUCZOWE ZASTRZEŻENIE (SN, wyrok z 16.09.2009, sygn. II CSK
   104/09): wyłączenie NIE OBEJMUJE nieruchomości, która JESZCZE NIE
@@ -89,14 +87,11 @@ listę na ISAP przy konkretnej sprawie):
   roboty budowlane. Dotyczy WYŁĄCZNIE "czystych" umów obrotu
   nieruchomościami (ze względu na unikatowy charakter każdej
   nieruchomości) — TSUE
-□ Usługi w zakresie BADAŃ NAUKOWYCH, prac rozwojowych, usług badawczych
-  — ALE TYLKO gdy ŁĄCZNIE: (a) dostawy/usługi służą WYŁĄCZNIE celom
-  badawczym/eksperymentalnym (NIE mieszanym z bieżącą działalnością
-  zamawiającego), (b) wartość poniżej progu z rozporządzenia wykonawczego,
-  (c) NIE służą produkcji seryjnej mającej na celu rentowność rynkową
-  ani pokryciu kosztów badań. Sam zakup APARATURY/sprzętu do badań to
-  DOSTAWA — podlega PZP normalnie, wyłączenie dotyczy wyłącznie SAMEJ
-  usługi badawczej
+□ Usługi BADAWCZE i rozwojowe (art. 11 ust. 1 pkt 3) — wyłączone, CHYBA ŻE mają kody CPV
+  73000000-2–73120000-9, 73300000-5, 73420000-2 lub 73430000-5 I ŁĄCZNIE: (a) korzyści
+  przypadają WYŁĄCZNIE zamawiającemu na potrzeby własnej działalności, (b) CAŁOŚĆ
+  wynagrodzenia płaci zamawiający (wtedy ustawę stosuje się). Zakup aparatury to DOSTAWA —
+  wyłączenie jej nie obejmuje
 □ Usługi transportu pasażerskiego koleją lub metrem (określony zakres)
 ```
 
@@ -120,11 +115,11 @@ prawidłowości konkretnych działań zamawiającego (w tym przy ocenie opisu
 przedmiotu zamówienia — patrz `mod-PZP-opis-przedmiotu-zakaz-znakow-
 towarowych.md`):
 ```
-□ Zachowanie UCZCIWEJ KONKURENCJI oraz RÓWNE TRAKTOWANIE wykonawców
-□ PROPORCJONALNOŚĆ i PRZEJRZYSTOŚĆ
-□ Bezstronność i obiektywizm osób wykonujących czynności w postępowaniu
-□ Pisemność postępowania
-□ Jawność postępowania (z zastrzeżeniami dot. tajemnicy przedsiębiorstwa)
+□ Art. 16 — uczciwa konkurencja i równe traktowanie, przejrzystość, proporcjonalność
+□ Art. 17 — najlepsza jakość uzasadniona środkami, najlepszy stosunek nakładów do efektów;
+  wybór wykonawcy zgodnie z ustawą; bezstronność i obiektywizm wykonujących czynności
+□ Art. 18 — jawność; ograniczenia tylko z ustawy, w tym zastrzeżona tajemnica przedsiębiorstwa
+□ Art. 20 — pisemność, język polski
 ```
 Te zasady są PODSTAWĄ do kwestionowania konkretnych działań zamawiającego
 nawet gdy nie naruszają one wprost żadnego SZCZEGÓŁOWEGO przepisu — sądy
@@ -159,11 +154,11 @@ unieważnione/zakwestionowane przez kontrolę Prezesa UZP (patrz
 `mod-PZP-dzial-XI-XII-kontrola-kary-UZP.md`) jako naruszenie mogące mieć
 wpływ na wynik.
 
-**Agregacja zamówień tego samego rodzaju (art. 30):** przy PLANOWANIU
-zakupów na dany rok zamawiający powinien zsumować przewidywane zamówienia
-tego samego rodzaju, żeby prawidłowo ustalić, czy sumaryczna wartość
-przekracza próg — to zapobiega NIEUMYŚLNEMU (nie tylko celowemu)
-zaniżeniu wartości przez brak planowania.
+**Zakaz zaniżania i dzielenia (art. 29) oraz zamówienia w częściach (art. 30):** wartość
+zamówienia udzielanego w częściach to ŁĄCZNA wartość części. Wyjątek (art. 30 ust. 4): do
+części poniżej 80 000 euro (dostawy, usługi) albo 1 000 000 euro (roboty) można stosować
+przepisy właściwe dla jej wartości, jeżeli łączna wartość takich części nie przekracza 20%
+wartości zamówienia. Zamówienia powtarzające się i odnawialne — art. 35.
 
 ---
 
@@ -225,19 +220,15 @@ PRZESŁANKA 2 (pkt 2) — ⭐ ASPEKT RODZINNY:
 PRZESŁANKA 3 (pkt 3) — ⭐⭐ ASPEKT PRACOWNICZY (dokładna odpowiedź na
   pytanie użytkownika):
   W OKRESIE 3 LAT przed wszczęciem postępowania, osoba:
-  □ POZOSTAWAŁA W STOSUNKU PRACY LUB ZLECENIA z wykonawcą, LUB
-  □ OTRZYMYWAŁA OD WYKONAWCY WYNAGRODZENIE Z INNEGO TYTUŁU, LUB
-  □ BYŁA CZŁONKIEM organów ZARZĄDZAJĄCYCH lub NADZORCZYCH wykonawcy
-  ubiegającego się o dane zamówienie
+  □ POZOSTAWAŁA W STOSUNKU PRACY LUB ZLECENIA, OTRZYMYWAŁA WYNAGRODZENIE Z INNEGO TYTUŁU
+  albo BYŁA CZŁONKIEM organów wykonawcy W OKRESIE 3 LAT przed wszczęciem postępowania
 
-PRZESŁANKA 4 (dodatkowa, karna) — osoba została PRAWOMOCNIE SKAZANA za
-  przestępstwo popełnione W ZWIĄZKU z postępowaniem o udzielenie
-  zamówienia — katalog: art. 228-230a KK (korupcja urzędnicza), art. 270
-  KK (fałszerstwo dokumentu), art. 276 KK, art. 286-287 KK (oszustwo),
-  art. 296-296a KK (nadużycie zaufania/korupcja sektora prywatnego),
-  art. 297 KK (wyłudzenie kredytu), art. 303 KK i inne (⚠️ pełna lista
-  niepotwierdzona w tej sesji) — BEZPOŚREDNIE powiązanie z modułami
-  DR-03 wymienionymi w sekcji integracji
+PRZESŁANKA 4 — stosunek prawny lub faktyczny rodzący uzasadnioną wątpliwość co do
+  bezstronności w związku z postępowaniem, w tym interes finansowy, ekonomiczny lub osobisty
+
+PRZESŁANKA ODRĘBNA, KARNA (art. 56 ust. 3) — PRAWOMOCNE SKAZANIE za przestępstwo popełnione
+  w związku z postępowaniem: art. 228–230a, 270, 276, 286, 287, 296, 296a, 297, 303 lub 305
+  KK — wyłączenie do zatarcia skazania
 ```
 
 **Procedura (art. 56 ust. 4 i n.):**
@@ -258,13 +249,10 @@ PRZESŁANKA 4 (dodatkowa, karna) — osoba została PRAWOMOCNIE SKAZANA za
   podmiotu, z którym była powiązana — nie czekać na formalne stwierdzenie
 ```
 
-**Konsekwencja dla WYKONAWCY (nie tylko dla osoby po stronie zamawiającego):**
-konflikt interesów w rozumieniu art. 56 ust. 1-2 jest RÓWNIEŻ podstawą
-WYKLUCZENIA WYKONAWCY z postępowania (odesłanie w przepisach o
-wykluczeniu — patrz `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 6,
-wykluczenie wykonawcy art. 108-110) — to jest MECHANIZM DWUSTRONNY: chroni
-zarówno przed stronniczością osoby PO STRONIE ZAMAWIAJĄCEGO, jak i przed
-UZYSKANIEM zamówienia przez wykonawcę korzystającego z takich powiązań.
+**Konsekwencja dla WYKONAWCY:** konflikt interesów z art. 56 ust. 2 jest FAKULTATYWNĄ
+podstawą wykluczenia (art. 109 ust. 1 pkt 6) — tylko gdy zamawiający przewidział ją w
+ogłoszeniu/dokumentach zamówienia i gdy konfliktu nie da się skutecznie wyeliminować inaczej
+niż przez wykluczenie wykonawcy (patrz `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 6).
 
 **Checklist praktyczny:**
 ```
@@ -307,10 +295,9 @@ konkretnej, użytecznej treści:
   niedyskryminujących, ogólnie dostępnych, interoperacyjnych — jeśli
   narzędzie NIE jest ogólnie dostępne, musi zapewnić wykonawcom
   BEZPŁATNY dostęp do niego.
-□ Art. 65 — WYJĄTKI od obowiązku elektronizacji: (1) gdy wymagałoby to
-  specjalistycznych formatów/urządzeń niedostępnych ogólnie (pkt 1);
-  (2) gdy wymagałoby pozyskania specjalistycznych urządzeń biurowych
-  przez zamawiającego (pkt 2) — katalog zamknięty, wąski.
+□ Art. 65 — WYJĄTKI od elektronizacji: specjalistyczne narzędzia, formaty lub oprogramowanie
+  niedostępne ogólnie, specjalistyczny sprzęt biurowy, modele i próbki, ochrona informacji
+  poufnych — katalog zamknięty (pkt 1–6), interpretowany wąsko.
 □ Art. 78¹ §1 KC (forma elektroniczna) — oświadczenie w postaci
   elektronicznej z kwalifikowanym podpisem elektronicznym wystarcza do
   zachowania formy elektronicznej wymaganej ustawą.
@@ -331,16 +318,15 @@ konkretnej, użytecznej treści:
 □ Art. 72 — protokół musi zawierać m.in. informację o TRYBIE udzielenia
   zamówienia i wskazanie OKOLICZNOŚCI uzasadniających jego zastosowanie
   (przy trybach niekonkurencyjnych — kluczowe dla kontroli legalności).
-□ Dokumentacja z postępowania UDOSTĘPNIANA na wniosek — MUSI być
-  przekazana przy użyciu środków komunikacji ELEKTRONICZNEJ (tak samo
-  jak sam protokół), niezależnie od formy, w jakiej pierwotnie
-  prowadzono postępowanie.
+□ Art. 74 — protokół jest JAWNY i udostępniany na wniosek; oferty z załącznikami — niezwłocznie
+  po otwarciu, nie później niż w 3 DNI; pozostałe załączniki — po wyborze oferty albo
+  unieważnieniu postępowania.
+□ Art. 78 — przechowywanie protokołu z załącznikami: 4 LATA od zakończenia postępowania.
 ```
 
 ⚠️ Pozostaje do dociągnięcia przy konkretnej sprawie: pełna, szczegółowa
 treść poszczególnych artykułów 62/64/66-70 (specyfika komunikacji przy
-poszczególnych czynnościach) oraz art. 73-82 (elementy protokołu,
-załączniki, okres przechowywania) — powyższe to szkielet z kluczowymi
+poszczególnych czynnościach) oraz art. 73, 75–77, 79–82 — powyższe to szkielet z kluczowymi
 zasadami, nie wyczerpujący komentarz. Potwierdzone źródłowo: lexlege.pl,
 ekomentarzpzp.uzp.gov.pl (oficjalny komentarz UZP — Rząd 1-adjacent),
 legalnabudowa.pl, przetargipubliczne.pl, gov.pl (opracowanie UZP).

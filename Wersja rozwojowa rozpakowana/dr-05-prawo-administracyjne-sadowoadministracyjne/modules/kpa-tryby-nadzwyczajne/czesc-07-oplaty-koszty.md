@@ -23,7 +23,10 @@ pierwotnie zasygnalizowanych luk W CAŁEJ rodzinie plików KPA
   wniesienia — TERMIN nie MOŻE być KRÓTSZY niż **7 DNI**, a
   DŁUŻSZY niż **14 DNI** — GDY w wyznaczonym TERMINIE należności
   NIE zostaną uiszczone — PODANIE podlega ZWROTOWI lub czynność
-  UZALEŻNIONA od opłaty ZOSTANIE zaniechana — NA postanowienie w
+  UZALEŻNIONA od opłaty ZOSTANIE zaniechana — WYJĄTEK (§4): organ
+  załatwia podanie MIMO braku opłaty, gdy przemawiają za tym względy
+  SPOŁECZNE lub ważny interes STRONY, podanie jest czynnością Z
+  terminem ZAWITYM albo wniosła je osoba zamieszkała ZA GRANICĄ — NA postanowienie w
   sprawie ZWROTU podania SŁUŻY zażalenie (powiązanie Z sekcją O
   postanowieniach/zażaleniach, mod-KPA-decyzja-i-odwolanie.md)
 

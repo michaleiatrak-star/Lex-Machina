@@ -14,7 +14,7 @@ source_policy: "RZĄD 1 only"
 
 ## 1. Struktura
 
-- KSK: podmioty lecznicze zakwalifikowane przez Prezesa NFZ na jeden z trzech poziomów zabezpieczenia opieki kardiologicznej (art. 3, 13); zakres świadczeń poziomów I–III (art. 7–9); elektrofizjologia i elektroterapia (art. 10); ośrodek koordynujący — Narodowy Instytut Kardiologii (art. 11, 23).
+- KSK: podmioty lecznicze zakwalifikowane przez Prezesa NFZ na jeden z trzech poziomów zabezpieczenia opieki kardiologicznej (art. 3, 13); zakres świadczeń poziomów I–III (art. 7–9); elektrofizjologia i elektroterapia (art. 10, w życie po 36 miesiącach od wejścia w życie ustawy — art. 58); ośrodek koordynujący — Narodowy Instytut Kardiologii (art. 11, 23).
 - Kwalifikacja, odmowa, weryfikacja, wykreślenie decyzją Prezesa NFZ (art. 13–18); warunki kwalifikacji (art. 16).
 - Koordynator opieki kardiologicznej informuje pacjenta i zapewnia ciągłość opieki (art. 6); obowiązek wyznaczenia na poziomach II i III (art. 46).
 

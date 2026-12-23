@@ -122,7 +122,8 @@ Art. 61¹⁶ — Legitymacja prokuratora:
   SPOŁECZNEGO. Jeżeli dziecko zmarło PRZED pełnoletnością — prokurator
   może wytoczyć powództwo o zaprzeczenie DO DNIA, w którym dziecko
   osiągnęłoby pełnoletność. Wytoczenie przez prokuratora NIEDOPUSZCZALNE,
-  jeżeli dziecko zmarło PO osiągnięciu pełnoletności. (⭐ to brzmienie
+  jeżeli dziecko zmarło PO osiągnięciu pełnoletności (dotyczy powództwa
+  o zaprzeczenie). (⭐ to brzmienie
   zastąpiło poprzednie, węższe z 2008 r. — zmiana ustawą z 16.05.2019 r.,
   rozszerzająca możliwość działania prokuratora po śmierci dziecka w
   określonych granicach czasowych — potwierdzone: orka.sejm.gov.pl, druk
@@ -165,7 +166,8 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
    ⚠️ Domniemanie NIE DZIAŁA, gdy dziecko urodziło się PO UPŁYWIE 300 DNI
    od ORZECZENIA SEPARACJI (nie samego jej wniosku)
    ⚠️ Jeśli matka zawarła DRUGIE małżeństwo przed upływem 300 dni od
-   ustania pierwszego — domniemywa się ojcostwo DRUGIEGO męża
+   ustania pierwszego — domniemywa się ojcostwo DRUGIEGO męża (wyjątek:
+   procedura medycznie wspomaganej prokreacji za zgodą pierwszego męża)
 
 2. UZNANIE OJCOSTWA (art. 72-83 KRO) — dla dzieci POZAMAŁŻEŃSKICH,
    DOBROWOLNE:
@@ -173,7 +175,9 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
      opiekuńczym; za granicą — przed polskim KONSULEM), że JEST ojcem
    □ MATKA POTWIERDZA jednocześnie LUB w ciągu 3 MIESIĘCY od oświadczenia
      mężczyzny — bez potwierdzenia matki uznanie NIE JEST skuteczne
-   □ MOŻLIWE PRZED URODZENIEM dziecka już POCZĘTEGO (art. 75 KRO)
+   □ MOŻLIWE PRZED URODZENIEM dziecka już POCZĘTEGO (art. 75 KRO);
+     NIEDOPUSZCZALNE po osiągnięciu przez dziecko pełnoletności
+     (art. 76 § 1) i gdy toczy się sprawa o ustalenie ojcostwa (art. 72 § 2)
    □ BEZPŁATNE (opłata sądowa dotyczy TYLKO ścieżki sądowej)
    □ Szczególny wariant przy PROKREACJI MEDYCZNIE WSPOMAGANEJ z użyciem
      komórek/zarodka od ANONIMOWEGO DAWCY — mężczyzna może oświadczyć
@@ -183,9 +187,9 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
    uznania (spór/odmowa/brak porozumienia):
    □ UPRAWNIENI do powództwa: DZIECKO, MATKA, DOMNIEMANY OJCIEC,
      PROKURATOR (gdy wymaga tego dobro dziecka lub interes społeczny,
-     art. 86 KRO) — ⚠️ BIOLOGICZNY ojciec sam NIE MA legitymacji do
-     wytoczenia powództwa, może jedynie ZWRÓCIĆ SIĘ do prokuratora o
-     zainicjowanie sprawy
+     art. 86 KRO) — ⚠️ domniemany ojciec (mężczyzna podający się za
+     biologicznego) pozywa SAM (art. 84 § 1); nie ma legitymacji tylko do
+     ZAPRZECZENIA ojcostwa męża matki — tu może zwrócić się do prokuratora
    □ DOMNIEMANIE z art. 85 KRO: ojcem dziecka jest TEN, KTO OBCOWAŁ z
      matką NIE WCZEŚNIEJ niż w 300., a NIE PÓŹNIEJ niż w 181. dniu
      PRZED urodzeniem dziecka — obalane, gdy z okoliczności wynika, że
@@ -193,11 +197,13 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
    □ DOWÓD: badanie DNA (praktyczny standard — profile 15-24 markerów
      STR, prawdopodobieństwo zwykle >99,99% przy zgodności, 0% przy
      niezgodności ≥3 niezależnych loci)
-   □ BRAK krótkiego terminu zawitego dla powództwa O USTALENIE (w
-     PRZECIWIEŃSTWIE do zaprzeczenia — patrz różnica niżej)
+   □ TERMIN: matka i domniemany ojciec — TYLKO do pełnoletności dziecka
+     (art. 84 § 2); dziecko — bez terminu (inaczej niż przy
+     zaprzeczeniu — patrz różnica niżej)
    □ TRYB: procesowy, sąd REJONOWY (wydział rodzinny) właściwy dla
      miejsca zamieszkania dziecka
-   □ OPŁATA: 200 zł od pozwu (⚠️ zweryfikuj aktualność kwoty)
+   □ OPŁATA: strona dochodząca USTALENIA ojcostwa ZWOLNIONA od kosztów
+     (art. 96 ust. 1 pkt 1 KSCU); 200 zł — przy ZAPRZECZENIU (art. 27 KSCU)
 ```
 
 ### ⚡ ZAPOWIEDZIANA REFORMA (2026, status: PROJEKT, NIE uchwalone)
@@ -221,8 +227,8 @@ stanu prawnego, zweryfikuj status legislacyjny PRZED każdym użyciem.**
 □ Czy doszło już do UZNANIA — jeśli TAK, dalsze "ustalanie" jest zbędne
   (chyba że kwestionuje się samo uznanie — inny tryb)
 □ Kto wytacza powództwo o USTALENIE — sprawdź legitymację (dziecko,
-  matka, domniemany ojciec, prokurator — NIE sam biologiczny ojciec
-  bezpośrednio)
+  matka, domniemany ojciec, prokurator); przy ojcostwie męża matki
+  najpierw ZAPRZECZENIE — do niego biologiczny ojciec nie ma legitymacji
 □ Czy klientowi zależy na SZYBKIEJ, bezpłatnej ścieżce (uznanie w USC
   za zgodą obu stron) czy sytuacja WYMAGA postępowania sądowego (spór)?
 □ ⚠️ Sprawdź AKTUALNY status projektu reformy art. 62 KRO — może zmienić

@@ -1,5 +1,6 @@
 # CHANGELOG — orzeczenia-sadowe-v2
 
+- 2.44 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
 - 2.43 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony
 - 2.42 (2026-12-22): Sądy dyscyplinarne izb adwokackich: przegląd 24 izb z listy NRA, drugie orzeczenie Poznania (SD 30/21) z biblioteki plików
 - 2.41 (2026-12-22): Weryfikacja źródła przez użytkownika także w czacie: okno gov.pl/sn.pl w konektorze sn (zrodlo_okno_otworz, zrodlo_okno_odczytaj), bez konektora wklejony tekst z kontrolą sygnatury, daty i cytatu, potem wznowienie kroku

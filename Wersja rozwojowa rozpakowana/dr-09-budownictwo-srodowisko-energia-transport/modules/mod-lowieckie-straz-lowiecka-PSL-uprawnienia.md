@@ -210,9 +210,8 @@ PROKURATORA**.
 To jedyna ścieżka kwestionowania czynności PSŁ przewidziana w tym rozdziale —
 **nie jest to zażalenie do sądu ani skarga administracyjna**. Wpisać do
 kalendarza terminów natychmiast po przyjęciu sprawy.
-⚠️ [NIEWERYFIKOWANE] termin do wniesienia zażalenia (przepis go nie
-określa — prawdopodobne odesłanie do KPK przez ust. 1, ale **nie
-potwierdzone w tej sesji**); ustalić przed wniesieniem.
+Termin: przepis go nie określa; przez ust. 1 przyjmować 7 dni (art. 460 KPK,
+art. 108 § 1 KPW) — zob. pkt 2 listy na końcu modułu.
 ⚠️ Odnotować dla `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md` (F-13): to kolejny
 przypadek zażalenia o **nietypowym adresacie** — organ prokuratorski, nie sąd.
 
@@ -372,9 +371,10 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
      zdrowie lub wolność uprawnionego lub innej osoby, albo konieczność
      przeciwdziałania czynnościom zmierzającym bezpośrednio do takiego
      zamachu" — PSŁ odesłanie do pkt 1 lit. a i pkt 2 (ustalone wcześniej)
-     = **wyłącznie obrona życia/zdrowia**, NIE obejmuje ochrony mienia czy
-     obiektów (te są w dalszych punktach art. 45, do których PSŁ nie ma
-     dostępu).
+     = obrona życia, zdrowia lub wolności oraz (pkt 2) przeciwstawienie się
+     osobie, która nie porzuca broni lub niebezpiecznego przedmiotu na wezwanie
+     albo usiłuje bezprawnie odebrać broń; NIE obejmuje ochrony mienia czy
+     obiektów (pkt 1 lit. b i c, do których PSŁ nie ma dostępu).
    - **Art. 47** (przesłanki WYKORZYSTANIA broni palnej — czyli strzał NIE
      w kierunku osoby/zwierzęcia w celu obezwładnienia, tylko np.
      ostrzegawczy) — katalog 7-punktowy, od 4.07.2026 **8-punktowy**
@@ -387,9 +387,8 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
      — praktycznie istotne dla PSŁ, strzał ostrzegawczy (pkt 6). PSŁ
      odesłanie do pkt 1, 3, 5 i 6 (ustalone wcześniej) — **potwierdza się,
      że PSŁ MOŻE strzelać do zagrażającego zwierzęcia (pkt 5) oraz oddać
-     strzał ostrzegawczy (pkt 6), ale NIE do zatrzymywania pojazdów (pkt 1
-     jest formalnie w odesłaniu, ale w kontekście łowieckim rzadko
-     aktualny) ani przy pokonywaniu przeszkód budowlanych (pkt 2 poza
+     strzał ostrzegawczy (pkt 6), a także
+     zatrzymać pojazd zagrażający życiu lub zdrowiu (pkt 1), ale NIE przy pokonywaniu przeszkód budowlanych (pkt 2 poza
      odesłaniem PSŁ)**.
    - **Art. 12** (katalog środków przymusu bezpośredniego, pełny) —
      **✅ ZWERYFIKOWANE (2026-08-18), Dz.U. 2026 poz. 244 t.j.** — ⚠️ katalog
@@ -429,9 +428,10 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
      (przykłady zastosowania u innych służb — Policja, Straż Leśna, KAS —
      dające czytelny wzorzec redakcyjny odesłań analogicznych do PSŁ).
    **Wniosek praktyczny:** PSŁ ma wyraźnie WĄSKIE uprawnienia w zakresie
-   broni palnej — użycie tylko w obronie życia/zdrowia (nie mienia),
-   wykorzystanie głównie do neutralizacji zagrażającego zwierzęcia i
-   strzału ostrzegawczego. To istotnie zawęża pole manewru prawnego przy
+   broni palnej — użycie w obronie życia, zdrowia lub wolności i w przypadkach
+   z art. 45 pkt 2 (nie w obronie mienia), wykorzystanie z art. 47 pkt 1, 3, 5
+   i 6: zatrzymanie pojazdu, zaalarmowanie, unieszkodliwienie zwierzęcia, strzał
+   ostrzegawczy. To istotnie zawęża pole manewru prawnego przy
    ocenie ewentualnego przekroczenia uprawnień przez strażnika.
 2. ✅ **ZWERYFIKOWANE (2026-08-18, F-91 pkt 3):** termin do wniesienia
    zażalenia z art. 39 ust. 10 — sam przepis Prawa łowieckiego nie określa
@@ -441,9 +441,9 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
    lub sprzeciw wnosi się w terminie 7 dni od daty ogłoszenia postanowienia,
    a jeżeli ustawa nakazuje doręczenie postanowienia – od daty doręczenia"
    (potwierdzone: lexlege.pl, arslege.pl, sip.lex.pl, aktualny t.j.
-   Dz.U. 2026 poz. 490) — analogicznie **art. 103 KPW** dla spraw o wykroczenia
-   łowieckie (odpowiednik 7-dniowy, NIE odczytany źródłowo w tej sesji —
-   ⚠️ [NIEWERYFIKOWANE] tylko dla gałęzi KPW, gałąź KPK zamknięta).
+   Dz.U. 2026 poz. 490) — analogicznie **art. 108 § 1 KPW** dla spraw
+   o wykroczenia łowieckie: 7 dni, a przy zaskarżeniu czynności — od daty jej
+   dokonania (t.j. Dz.U. 2026 poz. 1336).
 3. ✅ **CZĘŚCIOWO ZWERYFIKOWANE (2026-08-18, F-91 pkt 1):** metryki
    rozporządzeń z delegacji art. 41 ust. 1-3 — **znaleziono, NIE
    ostatecznie potwierdzono jako aktualnie obowiązujące** (brak dostępu
@@ -456,12 +456,10 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
      odnalezione źródło — rozp. z 1997 r. (Dz.U. 1997 nr 73 poz. 460);
      ⚠️ nieustalone, czy istnieje nowszy następca — do sprawdzenia.
    - art. 41 ust. 2 pkt 2 i ust. 3 (broń palna bojowa, myśliwska
-     śrutowa, amunicja, miotacze gazu w siedzibach PSŁ): **DWIE
-     kolejne wersje odnalezione** — Dz.U. 2002 nr 179 poz. 1497 (broń
-     krótka) i Dz.U. 2005 nr 116 poz. 984 (bojowa/śrutowa/miotacze) —
-     ⚠️ relacja między nimi (czy 2005 w całości zastąpiło 2002, czy
-     regulują różny zakres broni) NIE rozstrzygnięta źródłowo w tej
-     sesji.
+     śrutowa, amunicja, miotacze gazu w siedzibach PSŁ): obie
+     odnalezione wersje wg ELI utraciły moc: Dz.U. 2002 nr 179 poz. 1497 —
+     30.06.2005, Dz.U. 2005 nr 116 poz. 984 — 6.06.2014. Następcy nie znaleziono
+     w ELI; nie powoływać żadnej z nich jako obowiązującej.
    Zapoznaj się z art. 49 ust. 1 (szacowanie szkód) osobno w module
    szkód łowieckich — rozp. MŚ z 16.04.2019 r., Dz.U. 2019 poz. 776.
    **Pozostaje otwarte:** ostateczne potwierdzenie aktualności (czy

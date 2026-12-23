@@ -34,10 +34,9 @@ lexlege.pl, lowiecki.pl (art. 18 dosłownie).
 > polowań jako odrębna instytucja już NIE ISTNIEJE w aktualnym stanie
 > prawnym**; działalność turystyczna obejmująca polowania jest dziś
 > regulowana WYŁĄCZNIE przez art. 18 i n. (obowiązek warunków +
-> zabezpieczenia majątkowego), BEZ odrębnego rejestru. ⚠️ Dokładna data
-> i metryka nowelizacji uchylającej art. 17, 19, 20 — NIEUSTALONA w tej
-> sesji, do ustalenia przy sprawie dotyczącej stanu prawnego sprzed
-> uchylenia (np. spór o wpis historyczny do dawnego rejestru polowań).
+> zabezpieczenia majątkowego), BEZ odrębnego rejestru. Art. 17, 19
+> i 20 uchylił od 1.07.2011 art. 14 ustawy z 25.03.2011 r. o ograniczaniu barier
+> administracyjnych dla obywateli i przedsiębiorców (Dz.U. 2011 nr 106 poz. 622).
 
 > ⭐ **Rozstrzygnięcie metryki Prawa przedsiębiorców (art. 22b):** rozdział
 > odsyła w sprawach nieuregulowanych do ustawy z 6.03.2018 r. — Prawo
@@ -45,16 +44,14 @@ lexlege.pl, lowiecki.pl (art. 18 dosłownie).
 > jednolitego tego aktu w treści przepisu (np. "Dz.U. poz. 646" — arslege;
 > "Dz.U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222" —
 > lexlege, cytujący stan z nowelizacji cząstkowych do t.j. 2024.236).
-> **AKTUALNY, najnowszy tekst jednolity Prawa przedsiębiorców to Dz.U. 2025
-> poz. 1480** (obwieszczenie Marszałka Sejmu z 20.10.2025, ogłoszony
-> 28.10.2025) — potwierdzony bezpośrednio w ISAP (Rząd 1,
-> WDU20250001480) oraz dziennikustaw.gov.pl (Rząd 1, PDF obwieszczenia),
-> a także portalkadrowy.pl i gov.pl/wiorin-katowice (Rząd 2/3). Odesłanie
+> **AKTUALNY tekst jednolity Prawa przedsiębiorców to Dz.U. 2026
+> poz. 1484** (obwieszczenie Marszałka Sejmu z 3.11.2026, ogłoszony
+> 10.11.2026); zastąpił Dz.U. 2025 poz. 1480. Odesłanie
 > z art. 22b jest odesłaniem BLANKIETOWYM do całej ustawy — nie do
 > konkretnego numeru Dz.U. wskazanego w treści przepisu Prawa łowieckiego,
 > więc różnica w cytowanej metryce między źródłami NIE zmienia
 > rozstrzygnięcia sprawy, ale przy powoływaniu Prawa przedsiębiorców
-> w piśmie procesowym należy używać AKTUALNEGO t.j. (2025.1480), nie
+> w piśmie procesowym należy używać AKTUALNEGO t.j. (2026.1484), nie
 > metryk cytowanych wewnątrz nieaktualizowanego tekstu Prawa łowieckiego.
 
 ---
@@ -127,8 +124,9 @@ UMYŚLNE przestępstwo z:
 finansowych w porozumieniu z ministrem środowiska — minimalna suma
 gwarancji (ust. 4) oraz szczegółowy zakres ubezpieczenia obowiązkowego,
 termin powstania obowiązku, minimalna suma gwarancyjna (ust. 5, po opinii
-Polskiej Izby Ubezpieczeń). ⚠️ NIEUSTALONE: aktualne metryki obu
-rozporządzeń wykonawczych i aktualne stawki.
+Polskiej Izby Ubezpieczeń). Rozporządzenia Ministra
+Finansów z 19.02.2005: ust. 4 — Dz.U. 2005 nr 32 poz. 282, ust. 5 — Dz.U. 2005
+nr 32 poz. 283 (oba obowiązują wg ELI 2026-12-23).
 
 ---
 
@@ -186,20 +184,15 @@ WYŁĄCZNIE profesjonalnych pośredników/skupujących.
 2) zapewniać **badania zwierzyny i mięsa** zgodnie z przepisami
    o produktach pochodzenia zwierzęcego.
 
-**⚠️ UWAGA ŹRÓDŁOWA:** treść ust. 1 pkt 2 w pobranym źródle brzmi "zgodnie
-z przepisami o produktach pochodzenia zwierzęcego" — **odmiennie** od
-wcześniej ustalonej (w module Rozdz. 7, sesja 16g, przy okazji art. 37
-PSŁ) formuły "zgodnie z przepisami o zwalczaniu chorób zakaźnych zwierząt,
-badaniu zwierząt rzeźnych i mięsa oraz Inspekcji". Możliwe, że jest to
-efekt nowelizacji upraszczającej odesłanie (przejście z wyliczenia kilku
-aktów na jedno zbiorcze odesłanie do "przepisów o produktach pochodzenia
-zwierzęcego") — ⚠️ NIEUSTALONE, do zweryfikowania bezpośrednio w ISAP przy
-najbliższej okazji (kontrola nowelizacji NIEWYKONANA w całym cyklu F-91
-z uwagi na ROBOTS_DISALLOWED).
+**Zmiana brzmienia:** formuła „o produktach pochodzenia zwierzęcego” obowiązuje
+od 18.03.2026 (art. 107 pkt 5 ustawy z 21.11.2025 o zdrowiu zwierząt, Dz.U. 2025
+poz. 1795). Wcześniej, także w t.j. Dz.U. 2025 poz. 539: „o zwalczaniu chorób
+zakaźnych zwierząt, badaniu zwierząt rzeźnych i mięsa oraz Inspekcji
+Weterynaryjnej”.
 
 **Ust. 2 — delegacja:** minister środowiska określa zakres i wzór
-ewidencji skupu, kierując się rodzajem działalności. ⚠️ NIEUSTALONA
-metryka rozporządzenia wykonawczego.
+ewidencji skupu, kierując się rodzajem działalności. Rozporządzenie
+z 7.02.2005 r., Dz.U. 2005 nr 27 poz. 231.
 
 ---
 
@@ -262,52 +255,32 @@ Sprawa dotyczy przedsiębiorcy oferującego USŁUGI TURYSTYCZNE z polowaniami
 │      z art. 22 ust. 1, sprawa wraca do art. 15 Rozdz. 3
 └── Sprawa dotyczy kwestii proceduralnej/organizacyjnej nieuregulowanej
     wprost w Rozdz. 4 (np. tryb kontroli, terminy, forma pism)?
-    → TAK → art. 22b → Prawo przedsiębiorców (Dz.U. 2025 poz. 1480)
+    → TAK → art. 22b → Prawo przedsiębiorców (Dz.U. 2026 poz. 1484)
 ```
 
 ---
 
 ## Punkty ⚠️ NIEUSTALONE (5)
 
-1. ✅ **CZĘŚCIOWO ZWERYFIKOWANE (2026-08-18, F-91 pkt 15):** nowelizacja
-   uchylająca dawne art. 17, 19, 20 — **ustawa z 22.03.2018 r. o zmianie
-   ustawy Prawo łowieckie oraz niektórych innych ustaw (Dz.U. 2018 poz.
-   651)**, weszła w życie 1.04.2018 r. (bardzo krótkie vacatio legis —
-   podpisana 29.03, weszła w życie 3 dni później). Ustawa kompleksowo
-   przebudowała Rozdz. 4 (zastąpienie koncesji reżimem
-   zezwoleń/wpisu do rejestru), co jest spójne z ustaleniem sesji
-   2026-08-17 (art. 17/19/20 uchylone). Kontekst geneza: wyrok TK z
-   10.07.2014, sygn. **P 19/13** (niekonstytucyjność poprzedniego reżimu
-   obejmowania nieruchomości obwodem łowieckim bez ochrony prawnej
-   właściciela) — utrata mocy przepisu po 18 mies. wymusiła całą
-   nowelizację 2018. ⚠️ **Dokładne wskazanie, KTÓRY artykuł ustawy
-   zmieniającej uchylił każdy z art. 17/19/20 z osobna — NIE ustalone**
-   (potwierdzony sam fakt i akt nowelizujący, nie numeracja przepisu
-   zmieniającego wewnątrz Dz.U. 2018 poz. 651).
+1. ✅ Dawne art. 17, 19 i 20 uchylił art. 14 pkt 1 i 3 **ustawy z 25.03.2011 r.
+   o ograniczaniu barier administracyjnych dla obywateli i przedsiębiorców
+   (Dz.U. 2011 nr 106 poz. 622)**, od 1.07.2011 — zniósł wpis do rejestru
+   i dał obecne brzmienie art. 18 ust. 1–3 oraz art. 22a. Ustawa z 22.03.2018 r.
+   (Dz.U. 2018 poz. 651) tych przepisów nie uchylała.
 2. ✅ **CZĘŚCIOWO ZWERYFIKOWANE (2026-08-18, F-91 pkt 2):** rozporządzenie
    wykonawcze z art. 18 ust. 5 (obecna numeracja t.j. 2025.539) — ubezpieczenie
    OC przedsiębiorcy działalność gospodarcza w zakresie łowiectwa: **rozp.
    Ministra Finansów z 19.02.2005 r., Dz.U. 2005 nr 32 poz. 283**
    (potwierdzone zbieżnie: piu.org.pl, atea.pl, pzu.pl — minimalna suma
    gwarancyjna m.in. 20 tys. euro / 10 tys. euro w zależności od zakresu
-   działalności). ⚠️ Flaga oryginalnie mówiła o "2 aktach" z ust. 4-5 —
-   w tej sesji odnaleziono TYLKO JEDEN akt wykonawczy (do ust. 5 wg
-   obecnej numeracji); drugi akt (jeśli istnieje pod inną numeracją
-   sprzed nowelizacji 2018 r., możliwe przesunięcie ust. 4→5) —
-   NIEODNALEZIONY, pozostaje otwarte. Możliwe, że pierwotna flaga liczyła
-   podwójnie tę samą delegację pod starą i nową numeracją — do wyjaśnienia.
+   działalności). Drugi akt, do ust. 4 (minimalna
+   suma gwarancji bankowej lub ubezpieczeniowej) — rozp. Ministra Finansów
+   z 19.02.2005 r., **Dz.U. 2005 nr 32 poz. 282**.
 3. ✅ **ZWERYFIKOWANE (2026-08-19, F-93):** rozbieżność rozstrzygnięta —
-   to NIE błąd, lecz różnica między brzmieniem AKTUALNYM a
-   PRZEDNOWELIZACYJNYM tego samego przepisu. Aktualny t.j. (Dz.U.
-   2025.114.0000539, potwierdzony niezależnie w inforlex — stan na
-   23.04.2025) brzmi: "zapewniać badania zwierzyny i mięsa zgodnie
-   z przepisami o produktach pochodzenia zwierzęcego" — ZGODNE z treścią
-   już przyjętą w tym module. Starsze publikacje (m.in. infor.pl z
-   archiwalnym stanem 2017, izbarolnicza.opole.pl) podają wcześniejsze
-   brzmienie: "...zgodnie z przepisami o zwalczaniu chorób zakaźnych
-   zwierząt, badaniu zwierząt rzeźnych i mięsa oraz Inspekcji
-   Weterynaryjnej" — to źródło nieaktualizowanej wersji sprzed
-   nowelizacji upraszczającej odesłanie. **Domniemany moduł "Rozdz. 7"
+   formułę „o produktach pochodzenia zwierzęcego” wprowadził od 18.03.2026
+   art. 107 pkt 5 ustawy o zdrowiu zwierząt (Dz.U. 2025 poz. 1795). T.j. Dz.U.
+   2025 poz. 539 ma jeszcze brzmienie wcześniejsze: „o zwalczaniu chorób zakaźnych
+   zwierząt, badaniu zwierząt rzeźnych i mięsa oraz Inspekcji Weterynaryjnej”. **Domniemany moduł "Rozdz. 7"
    przywołany w pierwotnej treści tego punktu NIE istnieje** — żaden
    plik `dr-09/modules/mod-lowieckie-*` dotyczący Rozdz. 7 (straż
    łowiecka) nie zawiera odniesienia do art. 22 (potwierdzone `grep`);
@@ -316,9 +289,8 @@ Sprawa dotyczy przedsiębiorcy oferującego USŁUGI TURYSTYCZNE z polowaniami
    ust. 2 (zakres i wzór ewidencji skupu) — **rozp. Ministra Środowiska,
    Dz.U. 2005 nr 27 poz. 231** "w sprawie ewidencji skupu zwierzyny żywej,
    tusz zwierzyny i ich części", wydane na podstawie art. 22 ust. 2 ustawy
-   (źródło: prawo.pl). Metryka aktu potwierdzona; **aktualność (czy nadal
-   obowiązuje w tym brzmieniu) NIE potwierdzona** — ograniczenie ISAP,
-   patrz uwaga systemowa w CHANGELOG.
+   (źródło: prawo.pl). Metryka aktu potwierdzona; obowiązuje bez zmian (ELI,
+   2026-12-23).
 5. Czy istnieje minimalny standard długości terminu wyznaczanego w
    wezwaniu z art. 22a ust. 1 (np. z odesłania do Prawa przedsiębiorców),
    czy jest to w pełni uznaniowe dla marszałka województwa.

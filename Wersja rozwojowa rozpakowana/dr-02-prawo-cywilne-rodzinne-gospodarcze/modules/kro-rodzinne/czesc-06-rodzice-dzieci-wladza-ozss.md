@@ -164,11 +164,10 @@ rozróżnienia PODSTAW i PRAKTYCZNYCH konsekwencji)
      przy WSPARCIU (kurator, terapeuta, ASYSTENT)
   2) ZAWIESZENIE (art. 110) — rozwiązanie TYMCZASOWE, stosowane PRZY
      CZASOWEJ przeszkodzie (np. CHOROBA, długotrwała NIEOBECNOŚĆ) —
-     ⭐ władza PRZYWRACANA AUTOMATYCZNIE, gdy przeszkoda USTANIE —
-     rodzic ZACHOWUJE prawo UDZIAŁU w KLUCZOWYCH decyzjach
-     (leczenie, szkoła, wyjazd ZA granicę), ALE NIE sprawuje
-     bieżącej, CODZIENNEJ opieki — decyzje DNIA codziennego
-     podejmuje RODZIC wychowujący dziecko SAMODZIELNIE
+     ⛔ NIE USTAJE AUTOMATYCZNIE: zawieszenie UCHYLA SĄD OPIEKUŃCZY, gdy odpadnie jego
+     przyczyna (art. 110 § 2 KRO) — potrzebne jest orzeczenie. W czasie zawieszenia rodzic nie
+     wykonuje władzy, także w sprawach istotnych; wykonuje ją drugi rodzic, a gdy go brak —
+     potrzebna jest opieka
   3) POZBAWIENIE (art. 111) — ŚRODEK OSTATECZNY, KONIECZNY gdy: (a)
      ograniczenie OKAZAŁO się bezskuteczne (MIMO pomocy BRAK
      poprawy), (b) zagrożenie JEST skrajne I natychmiastowe

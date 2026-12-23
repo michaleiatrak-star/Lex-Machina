@@ -1,6 +1,6 @@
 ---
 name: dr-10-zdrowie-farmacja-zywnosc-rolnictwo
-version: "3.86"
+version: "3.92"
 description: "Zdrowie, farmacja, żywność i rolnictwo: działalność lecznicza, prawa pacjenta, produkty lecznicze, żywność, weterynaria i regulacje sektora rolnego."
 dependencies:
   requires:
@@ -121,7 +121,7 @@ FARMACJA:
                proponowana nowelizacja]. Odpowiedź na pytanie
                użytkownika)
               (scalony kanceryjski: framework + intake + GIF/WIF + URPL + refundacja +
-               reklama; t.j. Dz.U. 2026 poz. 612; alerty: TSUE C-200/2024, projekt UDER114)
+               reklama; t.j. Dz.U. 2026 poz. 612; alerty: TSUE C-200/24, projekt UDER114)
   [✓] OK    mod-PrFarm-szczegolowy
               (szczegółowy framework: dopuszczanie do obrotu, GMP, reklama,
                apteki, hurtownie — uzupełnia mod-PrFarm-prawo-farmaceutyczne;

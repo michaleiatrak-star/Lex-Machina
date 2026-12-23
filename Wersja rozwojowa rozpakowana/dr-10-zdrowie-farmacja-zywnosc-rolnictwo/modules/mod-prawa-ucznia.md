@@ -60,9 +60,9 @@ dla ogólnego kontekstu kuratorium).
 □ Prawo do znajomości kryteriów oceniania z każdego przedmiotu
   (nauczyciel ma obowiązek poinformować o wymaganiach na początku
   roku szkolnego — wynika z ogólnych zasad WSO/PZO)
-□ Ocena z RELIGII/ETYKI podlega TYM SAMYM zasadom co inne przedmioty
-  (umieszczenie na świadectwie, wliczanie do średniej) — potwierdzone:
-  ordoiuris.pl, z zastrzeżeniem KONSTYTUCYJNYM: ocenianiu podlegają
+□ Ocena z RELIGII/ETYKI jest umieszczana na świadectwie, lecz NIE wpływa na promocję (rozp. o
+  nauce religii, t.j. Dz.U. 2026 poz. 1648, § 9); ⚠️ wliczanie do średniej — sprawdź aktualne
+  rozporządzenie o ocenianiu. Zastrzeżenie KONSTYTUCYJNE: ocenianiu podlegają
   wiedza/umiejętności/aktywność/pilność/sumienność, NIE udział w
   praktykach religijnych jako takich
 □ Nauka religii — WYŁĄCZNIE po złożeniu DEKLARACJI przez rodziców
@@ -94,12 +94,9 @@ Art. 70 ust. 1 pkt 5 Prawa oświatowego — kompetencja rady pedagogicznej
 Art. 104 KPA — decyzja o skreśleniu to DECYZJA ADMINISTRACYJNA,
   wymaga zgodności z KPA (uzasadnienie, pouczenie o odwołaniu itd.)
 
-⚠️ WYJĄTEK KRYTYCZNY: uczniów szkół PUBLICZNYCH objętych OBOWIĄZKIEM
-SZKOLNYM (do 18 lat w szkole podstawowej) NIE MOŻNA skreślić — mogą
-być JEDYNIE PRZENIESIENI do innej szkoły przez kuratora oświaty.
-Skreślenie z listy uczniów dotyczy praktycznie WYŁĄCZNIE szkół
-ponadpodstawowych (licea, technika) i placówek NIEOBJĘTYCH obowiązkiem
-szkolnym.
+⚠️ WYJĄTEK (art. 68 ust. 3): skreślenie NIE dotyczy ucznia objętego OBOWIĄZKIEM SZKOLNYM (do ukończenia
+szkoły podstawowej, nie dłużej niż do 18 lat) — takiego ucznia na wniosek dyrektora może PRZENIEŚĆ
+do innej szkoły kurator oświaty. Skreślenie dotyczy praktycznie szkół ponadpodstawowych.
 ```
 
 ### Etapy procedury (kolejność obowiązkowa)

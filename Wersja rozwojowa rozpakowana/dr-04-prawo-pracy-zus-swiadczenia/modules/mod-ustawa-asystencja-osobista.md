@@ -12,7 +12,7 @@ source_policy: "RZĄD 1 only"
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2026/1556 (2026-12-02).
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
-**Wejście w życie etapami (art. 133):** całość po 14 dniach od ogłoszenia (10.12.2026); system do przyznawania prawa (art. 6 ust. 1 pkt 1, art. 8 ust. 2–5) po 12 miesiącach; system obsługi realizacji (art. 6 ust. 1 pkt 2, art. 7 ust. 2–7) po 14 miesiącach; realizator — powiat (art. 59–68) i art. 99 — od pierwszego dnia miesiąca po upływie 5 miesięcy od ogłoszenia. Przed udzieleniem informacji o możliwości złożenia wniosku sprawdź przepisy przejściowe (rozdział 16, art. 119 i nast.).
+**Wejście w życie etapami (art. 133):** całość po 14 dniach od ogłoszenia (10.12.2026); system do przyznawania prawa (art. 6 ust. 1 pkt 1, art. 8 ust. 2–5) po 12 miesiącach; system obsługi realizacji (art. 6 ust. 1 pkt 2, art. 7 ust. 2–7) po 14 miesiącach; realizator — powiat (art. 59–68) i art. 99 — od pierwszego dnia miesiąca po upływie 5 miesięcy od ogłoszenia. Przed udzieleniem informacji o możliwości złożenia wniosku sprawdź przepisy przejściowe (rozdział 16, art. 119 i nast.). Wniosek i prawo do asystencji (art. 120): co najmniej 90 pkt — od 1.12.2027 i 1.04.2028; 85 pkt — od 1.05.2028 i 1.09.2028; 80 pkt — od 1.09.2028 i 1.01.2029; osoby w wieku 13–18 lat oraz przebywające w podmiotach z art. 51 ust. 1 — od 1.05.2029 i 1.01.2030.
 
 ## 1. Kto (art. 3)
 
@@ -20,13 +20,13 @@ source_policy: "RZĄD 1 only"
 - Wiek i orzeczenia (ust. 3):
   - 18–65 lat: ostateczna decyzja o poziomie potrzeby wsparcia (art. 6b³ ust. 1 ustawy o rehabilitacji) co najmniej 80 punktów;
   - 13–18 lat: orzeczenie o niepełnosprawności ze wskazaniami z art. 6b ust. 3 pkt 7 i 8 albo orzeczenie o znacznym stopniu ze wskazaniem z pkt 7.
-- Kontynuacja po 65. roku życia dla osoby, która nabyła prawo wcześniej — ust. 4.
+- Kontynuacja po 65. roku życia dla osoby, która nabyła prawo wcześniej, tylko do upływu okresu, na który wydano decyzję — ust. 4.
 
 ## 2. Przyznanie prawa (rozdział 3)
 
 - Decyzja wojewódzkiego zespołu do spraw orzekania o niepełnosprawności (Zespół; art. 2) na wniosek złożony do Zespołu właściwego według miejsca zamieszkania (art. 16–17); dostęp do środków technicznych w oddziałach ZUS (art. 18).
 - Ustalenie potrzeby przez 2-osobowy Skład: formularz samooceny, wywiad bezpośredni i obserwacja, ocena poziomu potrzeby (art. 9–11); w Składzie w miarę możliwości osoba z niepełnosprawnością (art. 14); ochrona jak funkcjonariusza publicznego (art. 13).
-- Wymiar miesięczny: 20–240 godzin (18–65 lat) albo 20–80 godzin (13–18 lat); niewykorzystane godziny do 31 grudnia, najwyżej dwukrotność miesięcznego wymiaru (art. 21).
+- Wymiar miesięczny: 20–240 godzin (18–65 lat; w 2028 r. najwyżej 200, w 2029 r. najwyżej 220 — art. 121) albo 20–80 godzin (13–18 lat); niewykorzystane godziny do 31 grudnia, najwyżej dwukrotność miesięcznego wymiaru (art. 21).
 - Decyzja na okres od roku do 5 lat; określa wymiar, obszary i czynności, poziom stawki, okres (art. 22). Zmiana potrzeb (art. 24); kolejna decyzja — wniosek najwcześniej 6 miesięcy przed upływem (art. 25).
 - KPA w sprawach nieuregulowanych; WSA właściwy według miejsca zamieszkania osoby (art. 4).
 

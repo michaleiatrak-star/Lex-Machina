@@ -55,7 +55,7 @@ działów) — patrz sekcja "Pozostaje do pogłębienia".
   §2: w piśmie NALEŻY UPRAWDOPODOBNIĆ okoliczności wskazujące na BRAK
     WINY (⭐ wystarczy UPRAWDOPODOBNIĆ, nie trzeba UDOWODNIĆ w pełnym
     rygorze dowodowym)
-  §3: RÓWNOCZEŚNIE z wnioskiem strona MUSI DOKONAĆ czynności, której
+  §4: RÓWNOCZEŚNIE z wnioskiem strona MUSI DOKONAĆ czynności, której
     nie dokonała w terminie (⭐⭐⭐ NAJCZĘSTSZY błąd praktyczny — samo
     złożenie wniosku o przywrócenie BEZ jednoczesnego wniesienia np.
     skargi/skargi kasacyjnej jest bezskuteczne)
@@ -89,9 +89,10 @@ naturalny, najczęściej używany krok po niekorzystnym wyroku WSA
 ```
 ⭐⭐⭐ ART. 173 §1 — PRZEDMIOT ZASKARŻENIA: od wyroku LUB postanowienia
   KOŃCZĄCEGO postępowanie, wydanego przez WSA, przysługuje skarga
-  kasacyjna do NSA — Z WYŁĄCZENIEM przypadków z art. 58 §1 pkt 2-4,
-  art. 161 §1 oraz art. 220 §3 (⚠️ te wyłączenia — konkretne przypadki
-  odrzucenia/umorzenia — NIE zbadane szczegółowo w tej sesji)
+  kasacyjna do NSA — Z WYŁĄCZENIEM przypadków z art. 58 §1 pkt 2-4 i
+  art. 220 §3 (odrzucenie skargi) oraz art. 161 §1 (umorzenie): tu
+  przysługuje ZAŻALENIE do NSA w terminie 7 DNI od doręczenia
+  postanowienia (art. 194 §1 pkt 1a-1b i §2)
 
 ⭐⭐ ART. 173 §2 — KTO MOŻE WNIEŚĆ: strona, prokurator, Rzecznik Praw
   Obywatelskich, Rzecznik Małych i Średnich Przedsiębiorców LUB
@@ -112,7 +113,7 @@ naturalny, najczęściej używany krok po niekorzystnym wyroku WSA
 
 ⭐⭐⭐ ART. 175 — PRZYMUS ADWOKACKO-RADCOWSKI (⭐ BEZWZGLĘDNY wymóg
   formalny, częsty powód odrzucenia): skargę kasacyjną MUSI sporządzić
-  I wnieść ADWOKAT, RADCA PRAWNY, LUB DORADCA PODATKOWY — art. 175 § 3
+  ADWOKAT, RADCA PRAWNY, LUB DORADCA PODATKOWY — art. 175 § 3
   pkt 1 w brzmieniu od 1.03.2026 (Dz.U. 2025 poz. 1882): w sprawach
   obowiązków z art. 2 ust. 1 pkt 1 i 3a ustawy o doradztwie podatkowym,
   tj. podatkowych i CELNYCH, opłat objętych Ordynacją podatkową,
@@ -122,17 +123,20 @@ naturalny, najczęściej używany krok po niekorzystnym wyroku WSA
   PATENTOWY (sprawy własności przemysłowej). (KOREKTA 2026-12-16: było
   „sprawy podatkowe, ⚠️ NIE sprawy CELNE … orzecznictwo wyraźnie
   WYKLUCZA doradcę podatkowego z cła”; t.j. 2026/143 z przyp. 56–57)
-  WYJĄTEK: sędziowie/prokuratorzy/
-  notariusze/profesorowie i doktorzy habilitowani nauk prawnych MOGĄ
-  być pełnomocnikiem, ale TYLKO gdy spełniają też wymogi ogólne z art.
-  35 PPSA (⭐ wyjątek NIE podlega wykładni rozszerzającej — nie
+  WYJĄTEK (§ 2): sędzia/prokurator/notariusz/radca Prokuratorii
+  Generalnej/profesor lub doktor habilitowany nauk prawnych, będący
+  STRONĄ, jej przedstawicielem lub pełnomocnikiem (pełnomocnik — także
+  art. 35 PPSA), oraz skarga wnoszona przez prokuratora, RPO lub RPD;
+  § 2a — Prokuratoria Generalna (⭐ wyjątek NIE podlega wykładni rozszerzającej — nie
   obejmuje np. prokuratora W STANIE SPOCZYNKU ani emerytowanego
   notariusza)
 
-⭐⭐ ART. 176 — WYMOGI TREŚCI skargi kasacyjnej: MUSI zawierać wniosek
-  o UCHYLENIE LUB ZMIANĘ orzeczenia z OZNACZENIEM zakresu żądanego
-  uchylenia/zmiany, ORAZ przytoczenie PODSTAW KASACYJNYCH i ich
-  UZASADNIENIE. ⚠️ Wyrok TK z 8.04.2014, SK 22/11: art. 180/178/176 w
+⭐⭐ ART. 176 — WYMOGI TREŚCI skargi kasacyjnej: §1 — OZNACZENIE
+  zaskarżonego orzeczenia (w całości czy w części), przytoczenie
+  PODSTAW KASACYJNYCH i ich UZASADNIENIE, wniosek o UCHYLENIE LUB
+  ZMIANĘ orzeczenia z OZNACZENIEM zakresu; §2 — wymogi pisma strony
+  ORAZ wniosek o rozpoznanie na rozprawie albo oświadczenie o
+  zrzeczeniu się rozprawy. ⚠️ Wyrok TK z 8.04.2014, SK 22/11: art. 180/178/176 w
   zakresie odrzucania BEZ wezwania do uzupełnienia braku dot. WNIOSKU
   o uchylenie/zmianę — NIEZGODNY z Konstytucją (art. 45 ust. 1, art.
   31 ust. 3, art. 78) — ⭐ czyli: braki INNE niż podstawy kasacyjne i
@@ -155,7 +159,7 @@ naturalny, najczęściej używany krok po niekorzystnym wyroku WSA
 ⭐⭐ ART. 178 — WSA ODRZUCA na posiedzeniu NIEJAWNYM skargę kasacyjną:
   wniesioną PO TERMINIE, z innych przyczyn NIEDOPUSZCZALNĄ, LUB której
   braków strona NIE UZUPEŁNIŁA w wyznaczonym terminie. WSA UMORZY
-  postępowanie kasacyjne, jeśli strona SKUTECZNIE COFNĘŁA skargę PRZED
+  (art. 178a) postępowanie kasacyjne, jeśli strona SKUTECZNIE COFNĘŁA skargę PRZED
   przedstawieniem akt NSA. Na postanowienie PRZYSŁUGUJE ZAŻALENIE.
 
 ⭐ ART. 183 §1 (wzmiankowany w doktrynie) — NSA rozpoznaje sprawę W
@@ -166,10 +170,8 @@ naturalny, najczęściej używany krok po niekorzystnym wyroku WSA
 
 ---
 
-## 3. PRAWO POMOCY (Dział V, Rozdz. 3, Oddz. 2, art. 243-263 — ⚠️ raport
-zewnętrzny podawał zakres 243-263, część źródeł wtórnych numeruje
-Oddział jako 239-301 — rozbieżność NIEROZSTRZYGNIĘTA w tej sesji,
-kluczowe artykuły 245-259 potwierdzone spójnie) — ⭐⭐⭐ praktyczny temat
+## 3. PRAWO POMOCY (Dział V, Rozdz. 3, Oddz. 2, art. 243-263; art. 263
+uchylony) — ⭐⭐⭐ praktyczny temat
 dla klientów o niskich dochodach
 
 ```
@@ -204,17 +206,20 @@ dla klientów o niskich dochodach
 ⭐ ART. 251 — WYGAŚNIĘCIE prawa pomocy: ze ŚMIERCIĄ strony, która je
   uzyskała (⭐ nie przechodzi na spadkobierców automatycznie)
 
-⭐⭐ ART. 252 — TREŚĆ WNIOSKU: dla osób fizycznych — informacje o
-  STANIE RODZINNYM oraz oświadczenie o NIEZATRUDNIENIU/niepozostawaniu
-  w innym stosunku prawnym z pełnomocnikiem. ⭐⭐⭐ MUSI być złożony NA
+⭐⭐ ART. 252 — TREŚĆ WNIOSKU: oświadczenie o STANIE MAJĄTKOWYM i
+  DOCHODACH (każdy wnioskodawca), a dla osób fizycznych ponadto o
+  STANIE RODZINNYM oraz o NIEZATRUDNIENIU/niepozostawaniu w innym
+  stosunku prawnym z pełnomocnikiem; pod rygorem odpowiedzialności
+  karnej, z klauzulą z § 1a. ⭐⭐⭐ MUSI być złożony NA
   URZĘDOWYM FORMULARZU — wniosek profesjonalnego pełnomocnika,
   niespełniający wymogów formularza, POZOSTAWIA SIĘ BEZ ROZPOZNANIA
   (utrwalona linia orzecznicza NSA)
 
-⭐ ART. 255 — dokumentowanie stanu majątkowego: m.in. odpisy zeznań
-  podatkowych, wyciągi/wykazy z rachunków bankowych (w tym lokat
-  dewizowych), wypisy z rejestrów urzędowych, zaświadczenia o
-  wynagrodzeniach
+⭐ ART. 255 — gdy oświadczenie z wniosku nie wystarcza lub budzi
+  wątpliwości, strona NA WEZWANIE w zakreślonym terminie składa
+  dodatkowe oświadczenie lub dokumenty źródłowe; ich rodzaje (odpisy
+  zeznań podatkowych, wyciągi z rachunków, zaświadczenia o
+  wynagrodzeniach) — rozporządzenie z art. 256 pkt 2
 
 ⭐⭐ ART. 257 — wniosek NIE złożony na urzędowym formularzu LUB
   którego braków strona NIE UZUPEŁNIŁA w terminie — POZOSTAWIA SIĘ BEZ
@@ -222,9 +227,11 @@ dla klientów o niskich dochodach
   brak formalnego rozstrzygnięcia merytorycznego)
 
 ⭐⭐⭐ ART. 258 — ORGAN ROZSTRZYGAJĄCY: czynności w zakresie
-  przyznania prawa pomocy WYKONUJE REFERENDARZ SĄDOWY (⭐ NIE sędzia —
-  to istotne dla trybu zaskarżenia, patrz niżej), w tym: przyjmowanie
-  wniosków, przesyłanie do właściwego sądu, badanie wniosków
+  przyznania prawa pomocy WYKONUJE REFERENDARZ SĄDOWY, w tym:
+  przyjmowanie wniosków, przesyłanie do właściwego sądu, badanie
+  wniosków, postanowienia o przyznaniu/odmowie (§ 2). § 4: w szczególnie
+  uzasadnionych przypadkach czynności może wykonać SĄD — wtedy na
+  rozstrzygnięcia z § 2 pkt 6–8 służy ZAŻALENIE, nie sprzeciw
 
 ⭐⭐ ART. 259 § 1 — SPRZECIW od zarządzeń/postanowień referendarza wydanych w sprawach z art. 258 § 2 pkt 6–8 (✅ RZĄD 1 2026-09-16m — nie od każdej czynności referendarza): strona
   ALBO jej pełnomocnik (adwokat/radca/doradca podatkowy/rzecznik
@@ -232,8 +239,7 @@ dla klientów o niskich dochodach
   od doręczenia. Sprzeciw wniesiony PRZEZ PEŁNOMOCNIKA WYMAGA
   UZASADNIENIA (⭐ strona działająca samodzielnie — bez tego wymogu)
 
-⚠️ Art. 263 w niektórych wersjach t.j. oznaczony jako UCHYLONY — status
-  DOKŁADNY na 2026 r. NIE zweryfikowany w tej sesji, punkt startowy.
+Art. 263 — uchylony (t.j. Dz.U. 2026 poz. 143).
 ```
 
 ---
@@ -282,12 +288,11 @@ minimum Rząd 1 + Rząd 2B zgodne przed oznaczeniem jako zweryfikowane.
     adwokatem/radcą prawnym: koszty sądowe + koszty przejazdów do
     sądu (strony lub pełnomocnika) + równowartość zarobku utraconego
     wskutek stawiennictwa (limit wg przepisów odrębnych).
-  §2 (⚠️ numer paragrafu wymaga potwierdzenia przy najbliższej
-    aktualizacji — treść pewna, jednostka redakcyjna nie w pełni
-    zweryfikowana w tej sesji) — strona z ZAWODOWYM pełnomocnikiem
-    (adwokat/radca prawny): koszty ustala się wg przepisów o opłatach
-    za czynności adwokackie/radcowskie, analogicznie do mechanizmu
-    znanego z prawa pomocy (art. 250, sekcja 3 wyżej).
+  §2 — strona z ZAWODOWYM pełnomocnikiem (adwokat/radca prawny;
+    §4 — także doradca podatkowy, rzecznik patentowy, Prokuratoria
+    Generalna): wynagrodzenie nie wyższe niż stawki z odrębnych
+    przepisów i wydatki JEDNEGO pełnomocnika, koszty sądowe oraz
+    koszty nakazanego przez sąd osobistego stawiennictwa strony.
 
 ⭐⭐ ART. 208 — ⭐ ZASADA ZAWINIENIA, wyjątek NIEZALEŻNY od wyniku
   sprawy: sąd MOŻE włożyć na stronę obowiązek zwrotu kosztów (w
@@ -302,11 +307,12 @@ minimum Rząd 1 + Rząd 2B zgodne przed oznaczeniem jako zweryfikowane.
   żądania zwrotu kosztów, jeżeli NAJPÓŹNIEJ przed zamknięciem
   rozprawy bezpośrednio poprzedzającej wydanie orzeczenia NIE
   ZGŁOSI wniosku o przyznanie należnych kosztów. ⛔ Analogicznie do
-  art. 162 KPC/art. 105 PPSA (sekcja 7 tego modułu, dr-02 mod-KPC-
-  art162) — MILCZENIE NA SALI kosztuje zarzut/roszczenie; tu akurat
+  art. 162 KPC (dr-02 mod-KPC-art162) i art. 105 PPSA — MILCZENIE NA SALI kosztuje zarzut/roszczenie; tu akurat
   chodzi o roszczenie o zwrot kosztów, nie o zarzut procesowy, ale
   mechanizm prekluzji identyczny: brak zgłoszenia na czas = trwała
-  utrata uprawnienia.
+  utrata uprawnienia. Stronę bez zawodowego pełnomocnika sąd powinien
+  pouczyć (§1 zd. 2), a gdy taka strona działa sama i sąd orzeka na
+  posiedzeniu NIEJAWNYM — o kosztach orzeka Z URZĘDU (§2).
 
 ⭐⭐ WPIS (art. 230-233): DWA RODZAJE — wpis STOSUNKOWY (sprawy o
   należności PIENIĘŻNE) i wpis STAŁY (wszystkie inne sprawy). Pobiera
@@ -338,11 +344,12 @@ minimum Rząd 1 + Rząd 2B zgodne przed oznaczeniem jako zweryfikowane.
 
 ⭐⭐ ZWOLNIENIE Z MOCY USTAWY (art. 239-242, Oddz. 1 Rozdz. 3 — pomost
   do sekcji 3 "prawo pomocy" wyżej): NIE MAJĄ OBOWIĄZKU uiszczenia
-  kosztów sądowych m.in.: strona skarżąca bezczynność/przewlekłość w
-  sprawach pomocy społecznej, statusu bezrobotnego, chorób
-  zawodowych, stosunków pracy/służbowych, ubezpieczeń społecznych,
-  powszechnego obowiązku obrony (art. 239 §1 pkt 1); prokurator, RPO,
-  RPD (pkt 2); kurator strony (pkt 3); ⭐⭐⭐ strona, KTÓREJ PRZYZNANO
+  kosztów sądowych m.in.: strona skarżąca działanie, bezczynność lub
+  przewlekłość w sprawach pomocy i opieki społecznej, statusu
+  bezrobotnego, chorób zawodowych i świadczeń leczniczych, stosunków
+  pracy/służbowych, ubezpieczeń społecznych, obowiązku obrony Ojczyzny,
+  ochrony cudzoziemców, dodatków mieszkaniowych (art. 239 §1 pkt 1);
+  prokurator, RPO, RPD, Rzecznik MŚP (pkt 2); kurator strony (pkt 3); ⭐⭐⭐ strona, KTÓREJ PRZYZNANO
   PRAWO POMOCY — w zakresie określonym w PRAWOMOCNYM postanowieniu o
   przyznaniu tego prawa (pkt 4, ⭐ to właśnie ten przepis SPINA
   Oddział 1 z Oddziałem 2/sekcją 3 tego modułu). Organizacje pożytku
@@ -358,11 +365,7 @@ w całości — Rozdz. 1 (zwrot kosztów między stronami, art. 199-210) i
 Rozdz. 2 (koszty sądowe: przepisy ogólne, wpis, opłata kancelaryjna,
 wydatki, art. 211-238) opisane tutaj, Rozdz. 3 Oddz. 1 (zwolnienie z
 mocy ustawy, art. 239-242) tutaj, Rozdz. 3 Oddz. 2 (prawo pomocy,
-art. 243-263) w sekcji 3 powyżej. ⚠️ Pozostaje NIEROZSTRZYGNIĘTE (jak
-odnotowano w sekcji 3): rozbieżność numeracji Oddziału 2 między
-raportem źródłowym (243-263) a częścią źródeł wtórnych (239-301,
-łącznie z prawem pomocy) — nie ma to wpływu na treść merytoryczną
-opisaną tutaj, tylko na dokładne granice numeracji.
+art. 243-263, art. 263 uchylony) w sekcji 3 powyżej.
 
 ---
 
@@ -390,7 +393,9 @@ Art. 64b — §1: do sprzeciwu STOSUJE SIĘ ODPOWIEDNIO przepisy o SKARDZE,
   chyba że ustawa (ten rozdział) stanowi inaczej — odesłanie WEWNĘTRZNE
   obejmujące całą PPSA i akty wykonawcze dot. skargi.
   §2: SZCZEGÓLNE wymogi formalne sprzeciwu (lex specialis względem art.
-  57 §1 dot. zwykłej skargi) — ⭐ skarżący NIE MA obowiązku wskazywania
+  57 §1 dot. zwykłej skargi) — wymogi pisma oraz wskazanie zaskarżonej
+  decyzji, żądanie jej UCHYLENIA i oznaczenie organu, który ją wydał;
+  ⭐ skarżący NIE MA obowiązku wskazywania
   naruszenia PRAWA lub INTERESU PRAWNEGO (jak przy zwykłej skardze);
   jeśli stawia zarzuty, powinny dotyczyć naruszenia PRZEPISÓW
   POSTĘPOWANIA, które MOGŁO mieć wpływ na wynik sprawy (nie muszą to
@@ -410,12 +415,11 @@ Art. 64c — TERMIN I TRYB:
   §5: organ MOŻE w terminie 14 dni UWZGLĘDNIĆ sprzeciw W CAŁOŚCI,
      uchylając zaskarżoną decyzję i wydając NOWĄ na podstawie art. 138
      §1 lub §4 KPA (czyli może sam naprawić błąd bez czekania na sąd).
-  §6-7: SANKCJA za bezczynność organu — sąd NA WNIOSEK skarżącego może
-     wymierzyć organowi GRZYWNĘ (wysokość jak w art. 154 §6 — skarga na
-     bezczynność z żądaniem grzywny); jeśli mimo grzywny organ nadal
-     nie przekaże akt, sąd rozpoznaje sprawę na podstawie ODPISU
-     sprzeciwu NADESŁANEGO PRZEZ SKARŻĄCEGO (obejście bezczynności
-     organu).
+  §6-7: SANKCJA za nieprzekazanie sprzeciwu lub akt (§4) — sąd NA
+     WNIOSEK skarżącego może wymierzyć organowi GRZYWNĘ (wysokość jak
+     w art. 154 §6); jeśli mimo grzywny organ nadal nie przekaże
+     SPRZECIWU, sąd rozpoznaje sprawę na podstawie ODPISU sprzeciwu
+     NADESŁANEGO PRZEZ SKARŻĄCEGO.
 
 ⭐⭐ RÓŻNICE WZGLĘDEM ZWYKŁEJ SKARGI (✅ RZĄD 1 2026-09-16m — PPSA t.j. Dz.U. 2026
 poz. 143; poprzednio „potwierdzone wprost, rp.pl" — źródło wtórne):
@@ -458,8 +462,9 @@ Art. 64f — SPRZECIW OD POSTANOWIENIA: analogiczny mechanizm dla
 proceduralne — nie substytut zwykłej skargi merytorycznej, tylko szybka
 kontrola, czy organ II instancji NADUŻYŁ decyzji kasatoryjnej zamiast
 rozstrzygnąć sprawę samodzielnie. Jeśli sąd UWZGLĘDNI sprzeciw — SKUTEK
-to zwykle nakazanie organowi rozstrzygnięcia sprawy merytorycznie (nie
-samo rozstrzygnięcie przez sąd). Termin 14-dniowy jest ISTOTNIE krótszy
+to uchylenie decyzji kasatoryjnej w całości i ewentualnie grzywna dla
+organu (art. 151a §1); od takiego wyroku nie przysługuje środek
+odwoławczy, a na samą grzywnę — zażalenie (§3). Termin 14-dniowy jest ISTOTNIE krótszy
 niż przy zwykłej skardze — łatwa pułapka dla pełnomocnika przyzwyczajonego
 do standardowych 30 dni.
 
@@ -499,9 +504,11 @@ GRUPA 2 — WYROK TK / ORGANU MIĘDZYNARODOWEGO (art. 272):
   §1: gdy TK orzekł o NIEZGODNOŚCI aktu normatywnego z Konstytucją,
      umową międzynarodową lub ustawą, NA PODSTAWIE którego wydano
      orzeczenie
-  (dodatkowo, wg lexlege): także gdy potrzeba wznowienia wynika z
-     ROZSTRZYGNIĘCIA organu międzynarodowego działającego na podstawie
-     ratyfikowanej umowy międzynarodowej
+  §2a: także gdy orzeczenie TSUE ma wpływ na treść wydanego orzeczenia
+     — 3 miesiące od publikacji sentencji w Dz.Urz. UE
+  §3: także gdy potrzeba wznowienia wynika z ROZSTRZYGNIĘCIA organu
+     międzynarodowego działającego na podstawie ratyfikowanej umowy —
+     3 miesiące od doręczenia rozstrzygnięcia stronie lub pełnomocnikowi
   §2: TERMIN 3-miesięczny liczy się OD DNIA WEJŚCIA W ŻYCIE wyroku TK
      (⭐ nie od dnia jego ogłoszenia — rozróżnienie istotne praktycznie)
 
@@ -524,21 +531,26 @@ GRUPA 3 — INNE PRZYCZYNY (art. 273):
       sprawy — sąd bada Z URZĘDU wszystkie prawomocne orzeczenia dot.
       tej sprawy, nie tylko zaskarżone.
 
-WŁAŚCIWOŚĆ SĄDU (art. 274, wg lexplay.pl):
+Art. 274 — wznowienie z powodu PRZESTĘPSTWA: czyn ustalony prawomocnym
+  wyrokiem skazującym, chyba że postępowanie karne nie może być wszczęte
+  lub umorzono je z innych przyczyn niż brak dowodów.
+
+WŁAŚCIWOŚĆ SĄDU (art. 275):
   - dla NIEWAŻNOŚCI (grupa 1): sąd, który WYDAŁ zaskarżone orzeczenie;
     jeśli zaskarżono orzeczenia OBU instancji — właściwy NSA
   - dla INNYCH podstaw (grupy 2-3): sąd, który OSTATNIO orzekał w
     sprawie
 
-Art. 275 — SĘDZIA WYŁĄCZONY: sędzia, którego udziału/zachowania w
+Art. 283 — SĘDZIA WYŁĄCZONY: sędzia, którego udziału/zachowania w
   POPRZEDNIM postępowaniu dotyczy skarga o wznowienie, jest Z MOCY
   PRAWA wyłączony od orzekania w postępowaniu WZNOWIENIOWYM.
 
-Art. 276 — BRAK WSTRZYMANIA WYKONANIA: wniesienie skargi o wznowienie
+Art. 284 — BRAK WSTRZYMANIA WYKONANIA: wniesienie skargi o wznowienie
   NIE TAMUJE wykonania zaskarżonego orzeczenia (⭐ różnica od typowego
   skutku zawieszającego niektórych innych środków). WYJĄTEK: przy
   UPRAWDOPODOBNIENIU groźby NIEPOWETOWANEJ SZKODY, sąd MOŻE wstrzymać
-  wykonanie — postanowienie może zapaść na posiedzeniu NIEJAWNYM.
+  wykonanie — postanowienie może zapaść na posiedzeniu NIEJAWNYM;
+  przysługuje na nie ZAŻALENIE.
 
 Art. 277 — TERMIN: skargę o wznowienie WNOSI SIĘ w terminie
   **3-MIESIĘCZNYM**. Liczony OD DNIA, w którym strona DOWIEDZIAŁA SIĘ
@@ -557,18 +569,18 @@ Art. 279 — WYMOGI FORMALNE skargi: oznaczenie ZASKARŻONEGO orzeczenia,
   ZACHOWANIE TERMINU do wniesienia skargi, oraz WNIOSEK o UCHYLENIE lub
   ZMIANĘ zaskarżonego orzeczenia.
 
-Art. 280 (odesłanie proceduralne) — do skargi o wznowienie STOSUJE SIĘ
+Art. 276 (odesłanie proceduralne) — do skargi o wznowienie STOSUJE SIĘ
   ODPOWIEDNIO przepisy o postępowaniu przed sądem PIERWSZEJ instancji,
   chyba że przepisy tego działu stanowią inaczej; gdy właściwy jest
-  NSA — odpowiednie stosowanie przepisów o postępowaniu przed NSA.
+  NSA — odpowiednio art. 175 (przymus adwokacko-radcowski).
 
-Art. 281-282 (dwuetapowe rozpoznanie) — sąd NAJPIERW rozstrzyga o
-  DOPUSZCZALNOŚCI wznowienia, a DOPIERO PO stwierdzeniu dopuszczalności
-  bada podstawy wznowienia i orzeka CO DO ISTOTY sprawy (⚠️ dokładna
-  numeracja tego dwuetapowego mechanizmu NIE potwierdzona precyzyjnie
-  w tej sesji — struktura ogólna potwierdzona przez art. 283 §2 niżej).
+Art. 280-281 (dwuetapowe rozpoznanie) — sąd NAJPIERW bada na
+  posiedzeniu niejawnym termin i ustawową podstawę wznowienia (brak —
+  odrzucenie, art. 280 §1), potem na ROZPRAWIE rozstrzyga o
+  dopuszczalności i może połączyć to z rozpoznaniem sprawy (art. 281);
+  sprawę rozpoznaje w granicach podstawy wznowienia (art. 282 §1).
 
-Art. 283 — SKUTKI PO PONOWNYM ROZPOZNANIU:
+Art. 282 — SKUTKI PO PONOWNYM ROZPOZNANIU:
   §2: sąd (a) ODDALA skargę o wznowienie, ALBO (b) UWZGLĘDNIA ją,
      stosując odpowiednio przepisy o postępowaniu przed sądem, który
      wznowił postępowanie, ALBO (c) UCHYLA zaskarżone orzeczenie i
@@ -579,15 +591,11 @@ Art. 283 — SKUTKI PO PONOWNYM ROZPOZNANIU:
      CO DO ISTOTY, ALBO przekazuje sprawę właściwemu WSA do ponownego
      rozpoznania.
 
-Art. 284 — ⭐ ZAKAZ WZNOWIENIA WZNOWIONEGO: NIEDOPUSZCZALNE jest DALSZE
+Art. 285 — ⭐ ZAKAZ WZNOWIENIA WZNOWIONEGO: NIEDOPUSZCZALNE jest DALSZE
   wznowienie postępowania ZAKOŃCZONEGO prawomocnym orzeczeniem wydanym
   NA SKUTEK skargi o wznowienie (jednorazowość instytucji) — WYJĄTEK:
-  gdy nowa skarga oparta jest na podstawie z art. 272 (TK/organ
-  międzynarodowy) — tę PODSTAWĘ można powołać nawet po wcześniejszym
-  wznowieniu z innej przyczyny.
-
-Art. 285 — (przepis zamykający dział, ⚠️ dokładna treść nie odczytana w
-  tej sesji).
+  gdy nowa skarga oparta jest na podstawie z art. 272 §1, 2a lub 3
+  (TK/TSUE/organ międzynarodowy; art. 285 §2).
 ```
 
 ⭐⭐ **Wniosek praktyczny:**
@@ -607,9 +615,7 @@ NAJCZĘSTSZY BŁĄD (potwierdzony orzecznictwem): mylenie podstawy z art.
   wznowienia w ogóle.
 ```
 
-⚠️ **Pozostaje do dociągnięcia:** dokładna, dosłowna treść art. 279-282
-i 285 (struktura dwuetapowego rozpoznania potwierdzona tylko pośrednio) —
-do odczytania przy konkretnej sprawie wymagającej precyzyjnego cytatu.
+Numeracja art. 274–285 w tej sekcji zgodna z t.j. Dz.U. 2026 poz. 143.
 
 ---
 
@@ -625,8 +631,8 @@ do odczytania przy konkretnej sprawie wymagającej precyzyjnego cytatu.
 ```
 ⚡ Ustawa z 29.05.2026 o zmianie ustawy — Ordynacja podatkowa oraz
   niektórych innych ustaw (Dz.U. 2026 poz. 846, ta sama ustawa co zmiany MDR
-  opisane w `mod-OP-ordynacja-podatkowa.md` sekcja 6a), w życie
-  1.10.2026, zmienia RÓWNIEŻ PPSA.
+  opisane w `mod-OP-ordynacja-podatkowa.md` sekcja 6a), zmienia RÓWNIEŻ
+  PPSA — art. 10 w życie 26.06.2026, dzień po ogłoszeniu (art. 35 pkt 1).
 
 ⭐⭐ Art. 10 nowelizacji zmienia wyłącznie dwie jednostki PPSA:
   1) art. 53 §1 — odesłanie „art. 3 §2 pkt 4a” zastąpiono odesłaniem
@@ -647,7 +653,7 @@ wcześniejszej hipotezie o odrębnej, nienazwanej „opinii transgranicznej”.
 |---|---|
 | Pismo: wniosek o przywrócenie terminu, skarga kasacyjna, wniosek o prawo pomocy | `pisma-procesowe-v3` |
 | Orzecznictwo NSA dot. terminów, kasacji, prawa pomocy | `orzeczenia-sadowe-v2` |
-| Prekluzja przy braku zgłoszenia na czas (art. 210 PPSA — koszty; art. 105 PPSA — zarzuty procesowe, sekcja 7; art. 162 KPC — zarzuty procesowe, `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-art162-zastrzezenie-protokol.md`) | `dr-02` — trzy analogiczne mechanizmy prekluzyjne w dwóch procedurach |
+| Prekluzja przy braku zgłoszenia na czas (art. 210 PPSA — koszty; art. 105 PPSA — zarzuty procesowe; art. 162 KPC — zarzuty procesowe, `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-art162-zastrzezenie-protokol.md`) | `dr-02` — trzy analogiczne mechanizmy prekluzyjne w dwóch procedurach |
 
 ---
 
@@ -660,18 +666,7 @@ wcześniejszej hipotezie o odrębnej, nienazwanej „opinii transgranicznej”.
   orzeczeń sądowych poza już opisanym wycinkiem (Rozdz. 10, art.
   132-144 — dokończenie tematu, art. 145/147/148/152 już opisane w
   innym module wg mapy pokrycia).
-- Dokładne wyłączenia z art. 173 §1 (odesłania do art. 58 §1 pkt 2-4,
-  161 §1, 220 §3) — nie zbadane szczegółowo.
-- Status art. 263 (możliwe uchylenie) — do potwierdzenia w ISAP.
-- Rozbieżność w numeracji zakresu Oddziału 2 "Prawo pomocy" (243-263
-  wg jednego źródła, 239-301 wg innego) — art. 245-259 są SPÓJNIE
-  potwierdzone w obu ujęciach, rozbieżność dotyczy tylko GRANIC
-  całego oddziału, nie treści kluczowych przepisów.
-- **Nowe (sekcja 4, 2026-08-22):** dokładna jednostka redakcyjna art.
-  205 §2 (koszty strony z zawodowym pełnomocnikiem) wymaga
-  potwierdzenia przy najbliższej aktualizacji — treść merytoryczna
-  pewna (Rząd 1 wielokrotnie potwierdzony), numer paragrafu przyjęty
-  przez analogię do struktury art. 205 §1, nie zweryfikowany wprost
-  osobnym zapytaniem. Dokładne stawki wpisu stosunkowego/stałego
+- Art. 263 — uchylony; Oddział 2 „Prawo pomocy” to art. 243-263 (t.j.).
+- **Sekcja 4:** dokładne stawki wpisu stosunkowego/stałego
   (rozporządzenie wykonawcze do art. 233) — poza zakresem tej sesji,
   wymaga odrębnego modułu lub sekcji o rozporządzeniach wykonawczych.

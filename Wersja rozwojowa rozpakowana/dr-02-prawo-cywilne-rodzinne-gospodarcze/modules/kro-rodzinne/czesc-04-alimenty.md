@@ -67,11 +67,12 @@ alimentacyjnych oraz pozwaną w sprawie o **obniżenie** alimentów. Sprawdzić
 PRZED podaniem jakiejkolwiek kwoty opłaty. WPS (art. 22 KPC: suma świadczeń za
 rok) jest mimo to potrzebny — właściwość i koszty zastępstwa.
 
-⛔ **Koszty zastępstwa w sprawie o alimenty: stawka minimalna 240 zł,
-NIEZALEŻNIE OD WPS** — § 4 ust. 1 pkt 9 obu taks (adwokackiej
+⛔ **Koszty zastępstwa w sprawie o alimenty: stawka minimalna 240 zł, ALE
+gdy koszty zwraca ZOBOWIĄZANY do alimentów — stawka od WPS (§ 4 ust. 4 w zw.
+z § 2)** — § 4 ust. 1 pkt 9 obu taks (adwokackiej
 `Dz.U. 2026 poz. 215`, radcowskiej `Dz.U. 2026 poz. 118`), ✅ [VER] RZĄD 1
-2026-09-10v z odczytu treści. Tabela stawek od WPS (§ 2) **nie ma tu
-zastosowania** — policzenie z niej zawyża koszty blisko czterokrotnie.
+2026-09-10v z odczytu treści. Tabela stawek od WPS (§ 2) nie ma
+zastosowania **tylko wtedy**, gdy koszty obciążają stronę uprawnioną do alimentów.
 Pozostałe stawki rodzinne i pełne tabele: `prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md`.
 
 ### Zmiana / uchylenie (art. 138 KRO)
@@ -96,8 +97,10 @@ KRĄG ZOBOWIĄZANYCH (art. 128 KRO) NIE OGRANICZA SIĘ do rodziców i dzieci
 ORAZ RODZEŃSTWO.
 
 ZASADA POMOCNICZOŚCI: obowiązek DALSZYCH krewnych (np. dziadków)
-AKTUALIZUJE SIĘ dopiero, gdy BLIŻSI krewni (rodzice) NIE ISTNIEJĄ lub
-NIE SĄ W STANIE zaspokoić potrzeb uprawnionego — dziadkowie NIE
+AKTUALIZUJE SIĘ dopiero, gdy BLIŻSI krewni (rodzice) NIE ISTNIEJĄ,
+NIE SĄ W STANIE zaspokoić potrzeb uprawnionego albo uzyskanie od nich
+środków NA CZAS jest niemożliwe lub połączone z nadmiernymi trudnościami
+(art. 132 KRO) — dziadkowie NIE
 odpowiadają "równolegle" z rodzicami, lecz SUBSYDIARNIE.
 
 PRZYKŁAD: wnuk może dochodzić alimentów od dziadków, gdy rodzice są
@@ -137,9 +140,9 @@ KRYTERIA OCENY "starań" — WYPRACOWANE W ORZECZNICTWIE SN (nie w
     "zaniedbuje się w studiach, nie robi postępów, z własnej winy
     powtarza lata"
   → Rzeczywista chęć + ZDOLNOŚCI/cechy charakteru pozwalające na
-    faktyczne kontynuowanie nauki — SN (III CKN 257/97, 14.11.1997):
+    faktyczne kontynuowanie nauki — SN (III CKN 257/97, 14.11.1997; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem):
     sama DEKLAROWANA chęć nauki NIE WYSTARCZY
-  → Uczelnia PRYWATNA + czesne: SN (III CKN 199/99, 30.06.1999) —
+  → Uczelnia PRYWATNA + czesne: SN (III CKN 199/99, 30.06.1999; ⚠️ jw.) —
     UWZGLĘDNIA SIĘ, czy na to pozwala STOPA ŻYCIOWA rodziców (nie
     automatyczne prawo do najdroższej opcji)
   → CHOROBA (w tym PSYCHICZNA) dziecka: NIE różni się od choroby

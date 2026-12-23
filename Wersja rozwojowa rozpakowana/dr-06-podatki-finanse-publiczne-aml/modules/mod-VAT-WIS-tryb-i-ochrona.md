@@ -36,13 +36,14 @@
   VAT: dostawy towarów, IMPORTU towarów, WNT albo świadczenia usług.
   ZAWIERA:
   1) opis towaru albo usługi będących przedmiotem WIS,
-  2) KLASYFIKACJĘ — towaru wg **CN** (dział/pozycja/podpozycja/kod)
-     albo wg **PKOB** (obiekty budowlane), albo usługi wg **PKWiU**
+  2) KLASYFIKACJĘ — towaru wg **CN** (dział/pozycja/podpozycja/kod),
+     wg **PKWiU** albo wg **PKOB** (obiekty budowlane), albo usługi wg **PKWiU**
      (dział/grupa/klasa/kategoria/podkategoria/pozycja) — niezbędną do:
      a) określenia stawki właściwej dla towaru albo usługi,
      b) stosowania przepisów ustawy i przepisów wykonawczych —
         w przypadku, o którym mowa w art. 42b ust. 4,
-  3) STAWKĘ podatku właściwą dla towaru albo usługi.
+  3) STAWKĘ podatku właściwą dla towaru albo usługi — z wyjątkiem
+     przypadku z art. 42b ust. 4 (sama klasyfikacja).
 
 ⭐⭐⭐ DWA CELE WNIOSKU — ROZRÓŻNIENIE KLUCZOWE:
   1) określenie STAWKI VAT, albo
@@ -82,16 +83,24 @@
   □ zamawiającego w rozumieniu ustawy o umowie koncesji.
   ⛔ Zweryfikuj PEŁNY, aktualny katalog art. 42b ust. 1 w ISAP.
 
-⭐ FORMA: wniosek składany **WYŁĄCZNIE ELEKTRONICZNIE**.
-⭐ ELEMENTY: szczegółowy opis towaru/usługi, wskazanie celu wniosku,
-  proponowana klasyfikacja (opcjonalnie), oświadczenia.
+⭐ FORMA: wniosek i pisma składa się i doręcza **WYŁĄCZNIE przez konto w
+  e-Urzędzie Skarbowym** (art. 42g ust. 4); wnioskodawca musi mieć konto
+  z aktualnym e-mailem lub telefonem (art. 42b ust. 1a).
+⭐ TERMIN WYDANIA: 3 miesiące od otrzymania wniosku (art. 42g ust. 1).
+⭐ ELEMENTY: szczegółowy opis towaru/usługi, wskazanie celu wniosku
+  (przy art. 42b ust. 4 także przepisów), oświadczenie pod rygorem
+  odpowiedzialności karnej o braku postępowania, kontroli i decyzji w tym
+  zakresie (art. 42b ust. 3; fałszywe = brak ochrony z art. 42c ust. 1).
 ⭐ MOŻLIWOŚĆ ŻĄDANIA PRÓBEK/DOKUMENTÓW: organ może wezwać do
   dostarczenia próbki towaru; koszty badań/analiz obciążają
   wnioskodawcę — ⛔ to jest realny, czasem znaczący koszt, którego
-  klient się nie spodziewa. Zweryfikuj aktualne zasady w art. 42b
-  ust. 7 i n. oraz art. 42e.
-⛔ OPŁATA: reżim opłat od wniosku o WIS był nowelizowany (SLIM VAT 3
-  m.in. w zakresie opłaty podstawowej). ⛔ NIE podawaj kwoty z pamięci
+  klient się nie spodziewa. Dokumenty i próbkę dostarcza się w **7 DNI**
+  od doręczenia wezwania (art. 42b ust. 7a i 8), zaliczkę na badania — w
+  terminie z wezwania, min. 7 dni (art. 42e ust. 4); uchybienie =
+  pozostawienie wniosku bez rozpatrzenia (postanowienie, zażalenie).
+⛔ OPŁATA: opłaty od samego wniosku ustawa nie przewiduje (art. 42d
+  uchylony); pozostaje opłata za badania lub analizy w wysokości
+  rzeczywistych wydatków (art. 42e). ⛔ NIE podawaj kwoty z pamięci
   ani z tego modułu — sprawdź aktualny stan na podatki.gov.pl
   i w art. 42e (opłata za badania/analizy; art. 42d uchylony) w ELI.
 ```
@@ -101,13 +110,15 @@
 ## 11c. ⭐⭐⭐ MOC WIĄŻĄCA I OCHRONA (art. 42c) — SEDNO INSTYTUCJI
 
 ```
-⭐⭐⭐ ZWIĄZANIE ORGANÓW: WIS wiąże organy podatkowe wobec podatnika,
-  dla którego została wydana, w odniesieniu do towaru albo usługi
-  będących jej przedmiotem.
+⭐⭐⭐ ZWIĄZANIE ORGANÓW **I ADRESATA** (art. 42c ust. 1): WIS wiąże organy
+  podatkowe wobec podmiotu z art. 42b ust. 1 pkt 1 i 2, dla którego została
+  wydana, **oraz ten podmiot** — co do czynności dokonanych w okresie
+  ważności WIS. ⛔ Zamawiający (pkt 3–5) nie jest objęty tym związaniem.
   ⭐ Z ochrony mogą korzystać RÓWNIEŻ INNI podatnicy — na zasadach
-  określonych w ustawie (⛔ zweryfikuj dokładny zakres art. 42c ust. 2
-  i n.: dotyczy to WIS opublikowanych w BIP/EUREKA i sytuacji
-  tożsamości towaru lub usługi).
+  określonych w art. 42c ust. 3 pkt 1: od dnia następującego po
+  zamieszczeniu WIS w BIP do dnia zamieszczenia decyzji o zmianie albo
+  uchyleniu, dnia poprzedzającego wygaśnięcie albo upływu ważności WIS;
+  ochrona przez odpowiednie stosowanie art. 14k–14m OP.
 
 ⭐⭐ ZAKRES OCHRONY W PRAKTYCE — co realnie chroni:
   □ przed określeniem zaległości wynikającej z zastosowania stawki
@@ -132,14 +143,15 @@
 ```
 ⭐⭐ OKRES WAŻNOŚCI (art. 42ha ust. 1): **5 LAT**, licząc od dnia
   NASTĘPUJĄCEGO po dniu doręczenia WIS.
-  ⭐ 5-letni okres dotyczy TAKŻE decyzji zmieniających WIS wydanych
-  na podstawie art. 42h ust. 2 albo 3 (liczony od ich wydania).
+  ⭐ Zmiana WIS następuje na podstawie art. 42h ust. 3 i 3a (ust. 2
+  uchylony); okres ważności decyzji o zmianie sprawdź w BIP (art. 42i).
 
 ⛔ UTRATA WAŻNOŚCI PRZED UPŁYWEM 5 LAT — z dniem następującym po dniu
   doręczenia:
   □ decyzji o ZMIANIE WIS, albo
-  □ decyzji o UCHYLENIU WIS.
-  ⛔ Zweryfikuj pełny katalog art. 42ha ust. 2 w ISAP.
+  □ decyzji o UCHYLENIU WIS;
+  a także z dniem WYGAŚNIĘCIA na podstawie art. 42h ust. 1 — decyduje
+  zdarzenie wcześniejsze (art. 42ha ust. 2).
 
 ⛔⛔ WYGAŚNIĘCIE Z MOCY PRAWA (art. 42h ust. 1) — MECHANIZM NAJBARDZIEJ
   RYZYKOWNY DLA PODATNIKA:
@@ -153,21 +165,22 @@
   ⭐⭐ SKUTEK OPERACYJNY DLA SYSTEMU: **każda WIS w aktach klienta wymaga
   ponownego sprawdzenia po każdej zmianie stawek/załączników** — w tym
   po zmianach rozporządzenia MF z 9.12.2023 (Dz.U. 2023 poz. 2670
-  ze zm.) i po zmianach przepisów epizodycznych (art. 146ea, 146ef,
-  146ej, 146x). To jest bezpośrednie sprzężenie z sekcją 3
+  ze zm.) i po zmianach przepisów epizodycznych (art. 146ef,
+  146ej). To jest bezpośrednie sprzężenie z sekcją 3
   `mod-VAT-podatek-od-towarow-i-uslug.md` — KROK weryfikacji stawki
   musi obejmować pytanie „czy WIS nie wygasła".
   ⭐ RATIO wg MF: 5-letni okres ważności ma zmniejszać ryzyko
   długotrwałego posługiwania się WIS, która wygasła niezauważenie,
   i pozwala wystąpić ponownie z uwzględnieniem aktualnego stanu prawnego.
 
-⭐ ZMIANA/UCHYLENIE (art. 42h ust. 2–3): Dyrektor KIS albo Szef KAS
-  może zmienić albo uchylić WIS m.in. w razie stwierdzenia jej
+⭐ ZMIANA/UCHYLENIE (art. 42h ust. 3–4): Dyrektor KIS z urzędu (także na
+  żądanie Szefa KAS, który może przejąć sprawę) zmienia albo uchyla
+  ostateczną WIS m.in. przy zmianie CN, wyroku TSUE oraz w razie jej
   nieprawidłowości spowodowanej BŁĘDNĄ WYKŁADNIĄ przepisów lub
   NIEWŁAŚCIWĄ OCENĄ co do zastosowania przepisu prawa materialnego,
   a także w trybie odwoławczym.
-  ⛔ Zweryfikuj, KTÓRY organ jest właściwy w danym trybie — to bywa
-  zmieniane.
+  ⭐ Adresat, który stosował WIS przed zmianą albo uchyleniem, korzysta
+  z ochrony z art. 14k–14m OP (art. 42c ust. 2).
 
 ⭐ ŚRODKI ZASKARŻENIA: WIS jest decyzją → odwołanie w trybie Ordynacji
   (14 dni), następnie skarga do WSA → `dr-05` / `mod-OP-ordynacja-podatkowa`.

@@ -51,7 +51,7 @@
 - **Art. 342:** jurysdykcja **wyłączna**, gdy w PL jest **COMI** dłużnika (ust. 1); jurysdykcja także, gdy dłużnik prowadzi w PL działalność, ma miejsce zamieszkania, siedzibę lub majątek (ust. 2); wyłączna → postępowanie **główne**; pozostałe → **uboczne** (ust. 3). (W postanowieniu o otwarciu / zatwierdzeniu wskazuje się podstawę jurysdykcji i charakter wg rozp. 2015/848 — art. 233 ust. 2, 223 ust. 2.)
 - **Art. 343:** **umów o jurysdykcję nie stosuje się**.
 - **Art. 344:** ustanowienie zarządcy zagranicznego do czynności w PL **nie wyłącza** jurysdykcji polskiej.
-- **Art. 345:** sąd i sędzia-komisarz porozumiewają się **bezpośrednio** z sądem i zarządcą zagranicznym (telefon, faks, e-mail).
+- **Art. 345:** sąd i sędzia-komisarz mogą porozumiewać się **bezpośrednio** z sądem i zarządcą zagranicznym (telefon, faks, e-mail).
 - **Art. 346:** nadzorca sądowy / zarządca — bezpośrednio lub przez sędziego-komisarza.
 - **Art. 347:** **obowiązek współpracy** w sprawach tego samego dłużnika.
 - **Art. 348:** przekazywanie i żądanie informacji o majątku i postępowaniach (pkt 1), zabezpieczeniu i restrukturyzacji zobowiązań (pkt 2), zaspokojeniu wierzycieli (pkt 3).

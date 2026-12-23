@@ -47,7 +47,8 @@ JAK SPRAWCA UZYSKAŁ KORZYŚĆ LUB SPOWODOWAŁ SZKODĘ?
 │        Kara: 3 miesiące – 5 lat PW
 │
 └─ Przez KRADZIEŻ TOŻSAMOŚCI / UŻYCIE DOKUMENTÓW INNEJ OSOBY
-    └─ → ART. 275 KK (kradzież dokumentu) + ART. 286 KK (oszustwo)
+    └─ → ART. 275 KK (posłużenie się/kradzież dokumentu) + ART. 286 KK (oszustwo);
+         podszywanie się z użyciem cudzych danych → także ART. 190a §2 KK (na wniosek)
          Zbieg przepisów — kumulatywna kwalifikacja (art. 11 §2 KK)
 
 NIUANS KLUCZOWY:
@@ -79,7 +80,7 @@ START: Czy czyn dotyczył systemów informatycznych lub danych?
 ├─ NIEUPRAWNIONY DOSTĘP do systemu / sieci
 │   └─ → ART. 267 §1 KK — HACKING
 │       Kara: do 2 lat PW
-│       ⚠️ Tryb: prywatnoskargowy (§4) — weryfikuj aktualny stan
+│       ⚠️ Tryb: na WNIOSEK pokrzywdzonego (art. 267 § 5)
 │       ⚠️ Dostęp osoby uprawnionej (np. pracownik) — może nie być 267
 │       → Sprawdź zakres uprawnień + cel działania (RODO / prawo pracy)
 │
@@ -105,7 +106,9 @@ START: Czy czyn dotyczył systemów informatycznych lub danych?
 │   │      KPC) oceniana każdorazowo przez sąd — orzecznictwo NIEJEDNOLITE:
 │   │      część sądów uznaje potajemne nagranie za "dowód niedopuszczalny"
 │   │      sprzeczny z zasadami współżycia społecznego (SA Warszawa I ACa
-│   │      380/99, SA Kraków I ACa 1431/17), inne dopuszczają z oceną
+│   │      380/99), inne dopuszczają nagranie własnej rozmowy, o ile okoliczności
+│   │      nie naruszają poważnie zasad współżycia społecznego (SA Kraków
+│   │      18.05.2018, I ACa 1431/17), z oceną
 │   │      wiarygodności (autentyczność, kontekst, sposób uzyskania)
 │   │
 │   └─ OSOBA TRZECIA nagrywa/podsłuchuje CUDZĄ rozmowę (nie bierze w niej
@@ -119,8 +122,9 @@ START: Czy czyn dotyczył systemów informatycznych lub danych?
 │      w komentarzach: "nie jest koniecznym... rzeczywiste uzyskanie...
 │      wystarczy, że sprawca podejmuje czynności... choćby jej nie uzyskał")
 │      Chroniony jest DOROZUMIANY poufny charakter wypowiedzi uczestników
-│      — bez znaczenia INTENCJE nagrywającego (SN, III KK 265/15: cel
-│      obrony w sprawie rozwodowej NIE wyłącza odpowiedzialności karnej)
+│      — cel dowodowy nagrywającego nie tworzy uprawnienia do podsłuchu
+│      (SN 27.04.2016, III KK 265/15, sprawa pracownicza o mobbing); w tej
+│      sprawie uniewinnienie utrzymano z braku społecznej szkodliwości czynu
 │      PRZYKŁADY Z ORZECZNICTWA: ukryty dyktafon w biurze/mieszkaniu/
 │      samochodzie (wyrok opisany w komentarzach), urządzenie GPS w
 │      cudzym pojeździe do śledzenia trasy/miejsca pobytu — SN V KK 505/18:
@@ -143,25 +147,26 @@ START: Czy czyn dotyczył systemów informatycznych lub danych?
 │       zaostrzenie — odrębny czyn za sam fakt ujawnienia)
 │
 ├─ DOWÓD W POSTĘPOWANIU KARNYM z nielegalnego nagrania (⛔ inny standard
-│  niż w cywilnym): art. 168a KPK — sąd MOŻE, ale NIE MUSI wykluczyć
-│  dowód zdobyty czynem zabronionym; ocena każdorazowa, "owoc zatrutego
-│  drzewa" nie jest automatycznie wykluczony w polskim prawie karnym
-│  (odmiennie niż w niektórych systemach common law)
+│  niż w cywilnym): art. 168a KPK — dowodu NIE MOŻNA uznać za niedopuszczalny
+│  WYŁĄCZNIE dlatego, że uzyskano go z naruszeniem przepisów lub czynem
+│  zabronionym; wyjątek: związek z obowiązkami funkcjonariusza publicznego
+│  w wyniku zabójstwa, umyślnego uszczerbku na zdrowiu lub pozbawienia wolności
 │
 ├─ KONTROLA OPERACYJNA SŁUŻB (podsłuch LEGALNY, prowadzony przez
 │  Policję/ABW/CBA i in.) → WYMAGA uprzedniej zgody sądu okręgowego
-│  (na wniosek Prokuratora Generalnego/właściwego prokuratora, art. 19
+│  (na wniosek organu Policji lub służby, złożony po uzyskaniu pisemnej
+│  zgody prokuratora; w przypadkach niecierpiących zwłoki — art. 19 ust. 3; art. 19
 │  ustawy o Policji i analogiczne przepisy w ustawach o służbach) —
 │  ⛔ INNY reżim niż art. 267 KK, nie stosuj tego drzewa do służb
 │  działających w ramach uprawnień — patrz dr-13 (służby, informacje
 │  niejawne) dla szczegółów kontroli operacyjnej
 │
 ├─ SABOTAŻ DANYCH / SYSTEMÓW → ART. 268a KK
-│   Kara: do 3 lat PW; znaczna szkoda → do 5 lat PW
+│   Kara: do 3 lat PW; znaczna szkoda → 3 miesiące – 5 lat PW; na wniosek
 │
 └─ PHISHING / PRZEJĘCIE DANYCH LOGOWANIA → mienie
     └─ → ART. 287 §1 KK — OSZUSTWO INFORMATYCZNE
-         Kara: do 5 lat PW
+         Kara: od 3 miesięcy do 5 lat PW
          Zbieg z art. 286 KK gdy nastąpiło rozporządzenie mieniem
          → Kumulatywna kwalifikacja (art. 11 §2 KK) — kara z przepisu surowszego
 ```

@@ -6,7 +6,7 @@
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** Ustawa o skardze na przewlekłość — weryfikuj aktualny t.j. w ELI (RZĄD 1) | PPSA — Dz.U. 2026 poz. 143 | KPA — Dz.U. 2025 poz. 1691
+**Źródło weryfikacji:** Ustawa o skardze na przewlekłość — t.j. Dz.U. 2023 poz. 1725 | PPSA — Dz.U. 2026 poz. 143 | KPA — Dz.U. 2025 poz. 1691
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 
@@ -22,7 +22,7 @@ Skarga na przewlekłość postępowania administracyjnego (art. 36–38 KPA + sk
 | Akt | Dz.U. |
 |---|---|
 | KPA art. 36–38 (bezczynność i przewlekłość organu) | Dz.U. 2025 poz. 1691 t.j. |
-| Ustawa o skardze na naruszenie prawa strony do rozpoznania sprawy bez nieuzasadnionej zwłoki | weryfikuj aktualny t.j. w ELI (RZĄD 1) |
+| Ustawa o skardze na naruszenie prawa strony do rozpoznania sprawy bez nieuzasadnionej zwłoki | t.j. Dz.U. 2023 poz. 1725 |
 | PPSA art. 3 §2 pkt 8 (skarga do WSA na bezczynność) | Dz.U. 2026 poz. 143 t.j. |
 
 ---
@@ -80,11 +80,13 @@ WARUNKI (ustawa o skardze na przewlekłość — weryfikuj w ELI (RZĄD 1)):
   □ Postępowanie sądowe (cywilne, karne, sądowoadministracyjne)
   □ Nieuzasadniona zwłoka w działaniu sądu
 
-Właściwy sąd: sąd przełożony nad sądem prowadzącym sprawę
-Opłata: weryfikuj aktualną kwotę w ustawie w ELI (RZĄD 1)
-Żądania: stwierdzenie przewlekłości + zalecenie + suma pieniężna (100–20 000 zł)
-  Minimalna suma: 2 000 zł za każdy rok przewlekłości — weryfikuj w ELI (RZĄD 1)
-Ponowna skarga: nie wcześniej niż po 12 miesiącach od poprzedniej
+Właściwy sąd (art. 4): przełożony; SA — gdy skarga obejmuje SR i SO albo SO i SA; SN — dla SA i SN;
+  NSA — dla WSA i NSA
+Opłata: 200 zł od każdego skarżącego (art. 17); zwracana z urzędu przy uwzględnieniu lub odrzuceniu
+Żądania: stwierdzenie przewlekłości + zalecenia + suma pieniężna 2 000–20 000 zł (art. 12 ust. 4),
+  nie mniej niż 500 zł za każdy rok dotychczasowego trwania postępowania
+Ponowna skarga: po 12 miesiącach; po 6 miesiącach przy tymczasowym aresztowaniu w postępowaniu
+  przygotowawczym oraz w sprawach egzekucyjnych i wykonawczych (art. 14)
 ```
 
 ---
@@ -140,7 +142,7 @@ Prawo do sądu (art. 45 Konstytucji) obejmuje dostępność proceduralną:
   → Tłumacz migowy na rozprawie (art. 5 KPC — weryfikuj w ELI (RZĄD 1))
   → Przesłuchanie w miejscu zamieszkania
   → Elektroniczne składanie pism (e-sąd, portal informacyjny)
-  → WCAG na stronach sądów: ustawa o dostępności (Dz.U. 2022 poz. 2240)
+  → Dostępność cyfrowa stron: ustawa z 4.04.2019 r.; pozostała dostępność: t.j. Dz.U. 2024 poz. 1411
   → Wnioski o dostępność: mod-ustawa-dostepnosc-niepelnosprawni (DR-05)
 ```
 

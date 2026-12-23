@@ -32,7 +32,7 @@ przepisy 2025/1847 z odroczonym terminem (20.09.2026) i 2025/1673
 Istniejące moduły pozwolenia/zgłoszenia, samowoli i utrzymania obiektów
 pozostają pierwszeństwem. Ten plik uzupełnia wcześniej puste rozdziały.
 
-## 2. Samodzielne funkcje techniczne — art. 12–12b
+## 2. Samodzielne funkcje techniczne — art. 12–12a
 
 Przy projektancie/kierowniku/inspektorze ustal:
 - rodzaj samodzielnej funkcji technicznej;
@@ -118,7 +118,7 @@ Następnie ustal szczebel i właściwość rzeczową/miejscową. Nie traktuj sta
 wojewody, PINB i WINB jako organów zamiennych. Środek zaskarżenia zależy od
 organu wydającego akt i ustawy.
 
-## 9. Odpowiedzialność zawodowa — art. 95–103
+## 9. Odpowiedzialność zawodowa — art. 95–101
 
 Ustal:
 - czy osoba wykonuje samodzielną funkcję techniczną;
@@ -169,6 +169,9 @@ Sprawy wszczęte przed 1.12.2026 (§ 394): WT 2002 w brzmieniu z 20.09.2026,
 chyba że inwestor wnioskuje o nowe WT. Okna czasowe:
 do 19.09.2026 – WT 2002; 20.09–30.11.2026 – tylko art. 102a–102c PrBud;
 od 1.12.2026 – WT 2026 (z § 394).
+Rozbieżność w źródłach: art. 102a PrBud mówi o przepisach „obowiązujących do
+dnia 19 września 2026 r.”, a odnośnik w rozp. 2026/1579 podaje utratę mocy WT 2002
+z dniem 21.09.2026 (§ 394: brzmienie z 20.09.2026) — sprawdź przy dacie granicznej.
 
 Reżim przejściowy (18 miesięcy od 20.09.2026, tj. do 19.03.2028 —
 ⚠️ koniec okresu obliczony, weryfikuj wg reguł obliczania terminów):

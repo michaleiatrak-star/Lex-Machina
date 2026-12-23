@@ -2,7 +2,7 @@
 module: SUS-current-state-COV
 version: "1.0"
 verified_on: "2026-08-28"
-coverage: "B+/COV — wszystkie 13 rozdziałów SUS zmapowane do realnych modułów i fresh gate"
+coverage: "B+/COV — wszystkie rozdziały SUS (1–13 i 9a) zmapowane do realnych modułów i fresh gate"
 source_policy: "RZĄD 1 ELI"
 ---
 
@@ -45,21 +45,22 @@ Zmiany po t.j. 2026/1474 (odczyt tekstu nowelizacji w ELI 2026-12-16):
 - Dz.U. 2026 poz. 1605 (art. 4) — [OD 2028-01-01: 2026/1605] art. 36d ust. 2 pkt 4 uchylony, ust. 3 (oświadczenia tylko z ust. 2 pkt 3);
   do wniosków o pomoc de minimis złożonych i nierozpatrzonych przed 1.01.2028 — przepisy dotychczasowe (art. 23 nowelizacji).
 
-## 2. Mapa 13 rozdziałów
+## 2. Mapa rozdziałów (1–13 i 9a)
 
 | Rozdział | Zakres strukturalny | Routing |
 |---|---|---|
 | 1 — Przepisy ogólne | art. 1–5 | `mod-SUS-uzupelnienie-pokrycia-2026.md` |
 | 2 — Zasady podlegania ubezpieczeniom społecznym | art. 6–14 | `mod-SUS-dzial-2-podleganie-ubezpieczeniom.md` |
 | 3 — Zasady ustalania składek na ubezpieczenia społeczne | art. 15–32 | `mod-SUS-uzupelnienie-pokrycia-2026.md` + `mod-ROZP-SKLADKOWE-podstawa-wymiaru.md` |
-| 4 — Zgłoszenia, konta, rejestry, rozliczanie składek i zasiłków | art. 33–50a | `mod-SUS-uzupelnienie-pokrycia-2026.md` |
+| 4 — Zgłoszenia, konta, rejestry, rozliczanie składek i zasiłków | art. 33–50f | `mod-SUS-uzupelnienie-pokrycia-2026.md` |
 | 5 — Fundusz Ubezpieczeń Społecznych | od art. 51 | `mod-SUS-uzupelnienie-pokrycia-2026.md` |
 | 6 — Fundusz Rezerwy Demograficznej | od art. 58 | jw. |
 | 7 — Zakład Ubezpieczeń Społecznych | art. 66–79b | jw. + `mod-SUS-ZUS-ubezpieczenia-spoleczne.md` |
 | 8 — Obowiązki ubezpieczonych oraz tryb odwoławczy | od art. 80 | `mod-SUS-ZUS-ubezpieczenia-spoleczne.md` + routing KPC |
 | 9 — Zwrot nienależnie pobranych świadczeń i odsetki | art. 84–85 | `mod-SUS-uzupelnienie-pokrycia-2026.md` |
-| 10 — Kontrola zadań z zakresu ubezpieczeń społecznych | art. 86–97 | jw. |
-| 11 — Odpowiedzialność za wykroczenia | art. 98 | jw. + routing DR-03 |
+| 9a — Orzekanie dla celów świadczeń, zasady i tryb wydawania orzeczeń | art. 85a–85j | odczyt z ELI |
+| 10 — Kontrola zadań z zakresu ubezpieczeń społecznych | art. 86–97 | `mod-SUS-uzupelnienie-pokrycia-2026.md` |
+| 11 — Odpowiedzialność za wykroczenia | art. 98 | `mod-SUS-uzupelnienie-pokrycia-2026.md` + routing DR-03 |
 | 12 — Zmiany w obowiązujących przepisach | art. 99–106 pominięte w t.j. | ten indeks; zakres historyczno-techniczny |
 | 13 — Przepisy epizodyczne, przejściowe i końcowe | od art. 107 | ten indeks + fresh/temporal gate do ELI |
 
@@ -79,7 +80,7 @@ strukturalnego COV całego aktu, ale wyklucza status `FULL`.
 
 - [ ] ustalono tytuł ubezpieczenia;
 - [ ] sprawdzono tekst ujednolicony po t.j. 2026/1474 (zmiany ⏳ z datą przyszłą);
-- [ ] sprawdzono cztery akty zmieniające wskazane przez ELI i daty wejścia;
+- [ ] sprawdzono akty zmieniające po t.j. (nagłówek i ELI) oraz daty ich wejścia w życie;
 - [ ] dla składek odczytano również właściwy akt wykonawczy;
 - [ ] dla odwołania uruchomiono właściwy reżim KPC;
 - [ ] dla zdarzenia historycznego zastosowano wersję przepisu z właściwej daty.

@@ -21,7 +21,7 @@
   (konsument w trybie 491¹ i n. → mod-PrUpad-konsument-workflow)
 □ Data obwieszczenia postanowienia o zakończeniu → 30 dni na wniosek o plan spłaty
 □ Czy upadły celowo doprowadził do niewypłacalności? Czy w ostatnich 10 latach (przed wnioskiem)
-  umorzono mu zobowiązania w upadłości?
+  prowadzono wobec niego upadłość z umorzeniem zobowiązań?
 □ Sytuacja osobista: trwała / przemijająca niezdolność do spłat?
 □ Zakaz działalności: kto (upadły, reprezentant, faktycznie zarządzający), która przesłanka,
   kiedy ogłoszono / oddalono / zakończono — czy nie upłynął termin z art. 377?
@@ -94,7 +94,7 @@ Uchylenie warunkowego umorzenia (ust. 2f): brak sprawozdania w terminie; niepraw
 Brak wniosku → umorzenie z upływem 5 lat; postanowienie stwierdzające z datą umorzenia (ust. 2h)
 Oddalenie wniosku (ust. 3): upadły CELOWO doprowadził do niewypłacalności lub istotnie
   zwiększył jej stopień (trwonienie majątku, celowe nieregulowanie) ALBO w 10 LAT przed
-  wnioskiem o upadłość umorzono mu (całość lub część) zobowiązania w upadłości —
+  wnioskiem o upadłość prowadzono wobec niego upadłość, w której umorzono całość lub część zobowiązań —
   chyba że względy słuszności lub humanitarne
 ```
 
@@ -145,7 +145,7 @@ Wykonanie → postanowienie o stwierdzeniu wykonania i umorzeniu (370f ust. 1); 
 
 **Zakres zakazu:** **od 1 do 10 lat** — prowadzenie działalności na własny rachunek lub w spółce cywilnej oraz funkcje: zarządcy sukcesyjnego, członka rady nadzorczej, członka komisji rewizyjnej, reprezentanta lub pełnomocnika przedsiębiorcy osoby fizycznej (w zakresie działalności), spółki handlowej, przedsiębiorstwa państwowego, spółdzielni, fundacji lub stowarzyszenia.
 
-| Podstawa | Osoba / zachowanie (z winy) |
+| Podstawa | Osoba / zachowanie (wina — ust. 1; ust. 3 bez wymogu winy) |
 |---|---|
 | 373 ust. 1 pkt 1 | zobowiązany ustawowo nie złożył wniosku o upadłość w ustawowym terminie (art. 21) |
 | 373 ust. 1 pkt 1a | faktycznie zarządzający istotnie przyczynił się do niezłożenia wniosku w terminie |
@@ -206,7 +206,7 @@ Powiązane: KSH art. 586 i KK art. 302 (zweryfikowane w ELI — zob. `mod-PrUpad
 | 30 dni | obwieszczenie postanowienia o zakończeniu — wniosek o plan spłaty / umorzenie bez planu | art. 369 ust. 1–1a |
 | 5 lat | prawomocność warunkowego umorzenia bez planu | art. 369 ust. 2, 2h |
 | do końca kwietnia | sprawozdanie roczne (warunkowe umorzenie / plan spłaty) | art. 369 ust. 2d, 370c ust. 4 |
-| 10 lat przed wnioskiem | wcześniejsze umorzenie zobowiązań w upadłości — przesłanka oddalenia | art. 369 ust. 3 pkt 2 |
+| 10 lat przed wnioskiem | prowadzenie wcześniejszej upadłości z umorzeniem zobowiązań — przesłanka oddalenia | art. 369 ust. 3 pkt 2 |
 | 36 / 36–84 mies. | okres planu spłaty (zwykły / przy winie) | art. 370a ust. 1–2 |
 | 1 rok / 2 lata | maks. plan przy spłacie ≥ 70% / ≥ 50% | art. 370a ust. 3–4 |
 | 6 mies. od ogłoszenia | początek zaliczania okresu do planu | art. 370a ust. 5 |
@@ -225,7 +225,7 @@ Powiązane: KSH art. 586 i KK art. 302 (zweryfikowane w ELI — zob. `mod-PrUpad
 - Termin 30 dni z art. 369 liczy się od **obwieszczenia** zakończenia, nie od doręczenia.
 - Wyłączenia z umorzenia (370f ust. 2) obejmują zobowiązania umyślnie nieujawnione, jeżeli wierzyciel nie uczestniczył.
 - Plan spłaty nie zwalnia poręczyciela ani współdłużnika wobec wierzyciela (370a ust. 11 zd. 1).
-- Zakaz działalności wymaga winy i wniosku uprawnionego; sąd nie orzeka go z urzędu (376 ust. 1).
+- Zakaz działalności wymaga wniosku uprawnionego; sąd nie orzeka go z urzędu (376 ust. 1). Wina jest przesłanką z art. 373 ust. 1, celowe działanie lub rażące niedbalstwo — z art. 374; art. 373 ust. 3 (ponowna upadłość) winy nie wymaga.
 - Art. 541–542 i 524–535 są pominięte w t.j. — nie twórz ich treści; art. 370 uchylony.
 
 ## POWIĄZANIA

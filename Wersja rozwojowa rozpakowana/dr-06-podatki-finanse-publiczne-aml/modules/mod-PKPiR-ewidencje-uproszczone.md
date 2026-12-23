@@ -193,11 +193,9 @@ RZETELNOŚĆ I NIEWADLIWOŚĆ KSIĘGI (§ 4 rozporządzenia): podatnik
   do wzoru.
   ⭐⭐ USTAWOWE WYJĄTKI OD SANKCJI NIERZETELNOŚCI — księga NADAL
   uznawana za rzetelną, GDY:
-  1) błędy Z sumie NIE PRZEKRACZAJĄ 0,5% przychodu (⚠️ [DO WERYFIKACJI
-     PRZY KONKRETNEJ SPRAWIE] dokładna WYSOKOŚĆ progu procentowego
-     wymaga potwierdzenia — źródła TEJ sesji NIE wskazały wprost
-     tej liczby, ale KATALOG wyjątków JEST szerszy niż wyłącznie
-     próg procentowy, patrz PUNKTY 2-5 niżej)
+  1) kwota NIEWPISANYCH lub BŁĘDNIE WPISANYCH przychodów NIE PRZEKRACZA łącznie
+     **0,5% przychodu** wykazanego w księdze (§ 4 ust. 4 pkt 1 rozporządzenia
+     Dz.U. 2025 poz. 1299)
   2) BRAK właściwych zapisów jest ZWIĄZANY z NIESZCZĘŚLIWYM wypadkiem
      LUB zdarzeniem LOSOWYM, które UNIEMOŻLIWIŁY podatnikowi
      PROWADZENIE księgi
@@ -309,8 +307,9 @@ ZEZNANIE ROCZNE: sporządzane NA podstawie zapisów W księdze — TERMIN
   SKARBOWEGO: PO zakończeniu roku PODATKOWEGO, w TERMINIE do UPŁYWU
   terminu ZŁOŻENIA zeznania rocznego, PODATNIK przesyła WŁAŚCIWEMU
   naczelnikowi urzędu SKARBOWEGO księgę W formie USTRUKTURYZOWANEJ
-  (JPK_PKPIR) — WYNIKA z NOWEGO art. 24a ust. 7 ustawy O PIT (dodany
-  NOWELIZACJĄ wprowadzającą zmiany OD 2026 r.) — ⭐ ANALOGICZNY
+  (JPK_PKPIR) — art. 24a ust. **1e** ustawy O PIT; ETAPAMI: od
+  1.01.2026 r. — podatnicy składający JPK_VAT miesięcznie, od 1.01.2027 r. — pozostali
+  (art. 66 ustawy Dz.U. 2021 poz. 2105 w brzmieniu 2022/1265, daty: Dz.U. 2023 poz. 1059) — ⭐ ANALOGICZNY
   mechanizm DO obowiązków JPK_KR W pełnej księgowości (patrz
   mod-ustawa-rachunkowosci.md ORAZ ⚠️ powiązanie z modułem
   mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md — patrz SEKCJA 8
@@ -322,7 +321,7 @@ PRZECHOWYWANIE KSIĘGI I DOWODÓW: OBOWIĄZEK wynika Z art. 86 Ordynacji
   KALENDARZOWEGO, w KTÓRYM upłynął termin PŁATNOŚCI podatku), CHYBA
   że ustawy PODATKOWE stanowią INACZEJ — ⭐ PRZYKŁAD: księga ZA rok
   2018 (termin PŁATNOŚCI 30.04.2019) WYMAGAŁA przechowywania CO
-  NAJMNIEJ do KOŃCA 2025 r. — POWIĄZANIE z mod-ustawa-rachunkowosci.md
+  NAJMNIEJ do KOŃCA 2024 r. — POWIĄZANIE z mod-ustawa-rachunkowosci.md
   sekcja 4e (przechowywanie DOKUMENTACJI księgowej — TA SAMA
   metodologia 5-LETNIA, choć podstawa PRAWNA częściowo ODRĘBNA —
   Ordynacja podatkowa DLA PKPiR, u.o.r. DLA pełnych ksiąg)
@@ -405,8 +404,8 @@ clo-UCC.md.
 
 ZIDENTYFIKOWANE LUKI DO DALSZEGO POGŁĘBIENIA:
 □ Dokładna treść 19 kolumn PKPiR (numeracja, nazwy, przeznaczenie)
-□ Dokładny próg procentowy błędów przy ocenie rzetelności księgi
-  (0,5%? — niepotwierdzone wprost w tej sesji)
+□ [zamknięte 2026-12-23] próg błędów przy ocenie rzetelności: 0,5% przychodu
+  (§ 4 ust. 4 pkt 1 rozp. Dz.U. 2025 poz. 1299)
 □ Dokładna podstawa prawna i przesłanki zwolnienia z obowiązku
   PKPiR ze względu na szczególne okoliczności
 □ Pełny katalog wymogów formalnych dowodu księgowego

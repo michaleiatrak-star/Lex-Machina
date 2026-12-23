@@ -51,7 +51,7 @@ SDS jest **obowiązkowa** dla:
 
 1. **Substancji** spełniających kryteria klasyfikacji jako niebezpieczne (CLP)
 2. **Substancji** trwałych, bioakumulujących i toksycznych (PBT) lub vPvB
-3. **Substancji** z listy SVHC (kandydackiej REACH Annex XIV)
+3. **Substancji** z listy SVHC kandydackiej (art. 59 REACH)
 4. **Mieszanin** sklasyfikowanych jako niebezpieczne (CLP)
 5. **Mieszanin** niesklasyfikowanych, ale zawierających:
    - substancję SVHC > 0,1% w/w — SDS na żądanie odbiorcy; ⚠️ DODANE
@@ -164,17 +164,22 @@ Użytkownik końcowy (nie DU)
 
 | Organ | Zakres |
 |-------|--------|
-| **Inspekcja Ochrony Środowiska (GIOŚ/WIOŚ)** | Kontrola przestrzegania REACH/CLP |
-| **Państwowa Inspekcja Pracy (PIP)** | NDS w miejscu pracy, SDS sekcja 8 |
-| **Inspekcja Handlowa** | Oznakowanie produktów konsumenckich |
-| **WSSE / Sanepid** | Substancje w żywności/kosmetykach |
+| **Państwowa Inspekcja Sanitarna** (i Wojskowa) | Nadzór ogólny nad ustawą oraz REACH/CLP (art. 29) |
+| **Inspekcja Ochrony Środowiska** | Zagrożenia dla środowiska: SDS (uwolnienie, magazynowanie, odpady, informacje ekologiczne), warunki zezwoleń, ograniczenia (art. 29 pkt 1) |
+| **Państwowa Inspekcja Pracy** | Zakres swoich kompetencji — środowisko pracy (art. 29 pkt 2) |
+| **Inspekcja Handlowa** | Rejestracja substancji i dostarczenie SDS (art. 29 pkt 3) |
 
 ### Sankcje (ustawa o substancjach chemicznych i ich mieszaninach)
 
-- Brak SDS lub niepełna SDS: **grzywna do 50 000 zł** (art. 35 ustawy)
-- Wprowadzenie substancji bez rejestracji REACH: **kara pieniężna GIOŚ**
-- Naruszenie CLP: **do 50 000 zł** + ewentualnie art. 163 KK (sprowadzenie zagrożenia)
-- Ponowne naruszenie: możliwość cofnięcia zezwolenia na prowadzenie działalności
+Rozdział 7 przewiduje kary KARNE (grzywna orzekana przez sąd), nie kary administracyjne GIOŚ:
+
+- Niedostarczenie SDS zgodnej z załącznikiem II REACH albo SDS niezaktualizowana: **grzywna** (art. 52)
+- Produkcja lub obrót bez rejestracji (art. 5 REACH): **grzywna do 200 000 zł** (art. 49 ust. 1); brak aktualizacji rejestracji: do 50 000 zł (ust. 2)
+- Załącznik XIV bez zezwolenia lub wbrew jego warunkom: grzywna, ograniczenie wolności albo pozbawienie wolności do roku (art. 37)
+- Naruszenie ograniczeń: grzywna, ograniczenie wolności albo pozbawienie wolności do lat 2 (art. 36)
+- CLP — brak klasyfikacji (art. 41), oznakowania (art. 44), właściwego opakowania (art. 46): **grzywna**
+- Brak informacji o SVHC w wyrobie, także na żądanie konsumenta: grzywna (art. 54)
+- Art. 35 dotyczy wyłącznie oznakowania detergentów
 
 > **Kwalifikator karny:** Jeśli naruszenie stwarza bezpośrednie zagrożenie dla zdrowia/życia → rozważ art. 163 §1 KK (sprowadzenie niebezpieczeństwa powszechnego) lub art. 182 KK (zanieczyszczenie środowiska).
 

@@ -53,11 +53,8 @@ WYMOGI OSOBOWE (art. 76a ust. 3) — działalność MOGĄ wykonywać
   odpowiedzialności CYWILNEJ za szkody WYRZĄDZONE w związku Z
   prowadzoną działalnością — SZCZEGÓŁOWY zakres ubezpieczenia
   OBOWIĄZKOWEGO (W TYM sumę GWARANCYJNĄ) OKREŚLA rozporządzenie
-  ministra WŁAŚCIWEGO ds. instytucji FINANSOWYCH — ⚠️ [DO
-  WERYFIKACJI PRZY SPRAWIE] aktualna suma GWARANCYJNA na DANY rok
-  (wskazywana W ROUTING-MAP jako Dz.U. 2014 poz. 1616 — ⚠️
-  [NIEWERYFIKOWANE BEZPOŚREDNIO] sprawdź, CZY NIE zastąpiono
-  NOWSZYM aktem WYKONAWCZYM)
+  ministra WŁAŚCIWEGO ds. instytucji FINANSOWYCH — Dz.U. 2014 poz. 1616 (obowiązuje, ELI
+  2026-12-23); minimalną sumę GWARANCYJNĄ odczytaj w jego treści
 
 ⭐ POWIĄZANIE Z SANKCJAMI (art. 77, sekcja 5 w pliku
 `part-05-sankcje-skonsolidowane.md`): PROWADZENIE działalności
@@ -147,9 +144,10 @@ Dz.U.
 
 STANDARDY JUŻ PRZYWOŁANE W TYM MODULE (potwierdzenie SPÓJNOŚCI
   wewnętrznej):
-  □ KSR nr 4 — rezerwy, bierne ROZLICZENIA międzyokresowe kosztów,
-    zobowiązania WARUNKOWE (przywołany W sekcji 4b, wycena)
-  □ KSR nr 12 — inwentaryzacja (przywołany W sekcji 3b)
+  □ KSR nr 6 — rezerwy, bierne ROZLICZENIA międzyokresowe kosztów,
+    zobowiązania WARUNKOWE (sekcja 4b, wycena); KSR nr 4 dotyczy utraty wartości aktywów
+  □ inwentaryzacja (sekcja 3b) — NIE KSR nr 12 (ten dotyczy działalności rolniczej); szukaj
+    stanowiska Komitetu Standardów Rachunkowości w sprawie inwentaryzacji zapasów
 
 ⭐ ZNACZENIE PRAKTYCZNE: KSR NIE MAJĄ mocy PRAWA powszechnie
   obowiązującego (W przeciwieństwie DO samej ustawy), ALE STANOWIĄ

@@ -225,7 +225,7 @@ katalogu przesłanek Z art. 189d ani cytowania BRZmienia art. 189f)
 
 ```
 ⭐⭐⭐ ART. 189d — DYREKTYWY wymiaru administracyjnej kary
-  PIENIĘŻNEJ (⭐ katalog OTWARTY — organ bierze POD uwagę,
+  PIENIĘŻNEJ (⭐ katalog pkt 1–7, bez zwrotu „w szczególności” — organ bierze POD uwagę,
   ustalając WYSOKOŚĆ kary W GRANICACH określonych PRZEZ ustawę):
   1) WAGĘ i okoliczności NARUSZENIA prawa, W szczególności potrzebę
      OCHRONY życia lub ZDROWIA, ochrony mienia W znacznych
@@ -248,28 +248,27 @@ katalogu przesłanek Z art. 189d ani cytowania BRZmienia art. 189f)
      UNIKNĘŁA
   7) W przypadku OSOBY fizycznej — warunki OSOBISTE strony, NA
      którą jest NAKŁADANA administracyjna kara PIENIĘŻNA
-  ⭐⭐ TE SAME przesłanki (1-7) MAJĄ zastosowanie ODPOWIEDNIO przy
-  UDZIELANIU ulg z art. 189k (⭐ powiązanie Z sekcją 6.1 niżej —
-  organ MOŻE posiłkować się TĄ SAMĄ matrycą oceny PRZY rozpatrywaniu
-  wniosku O odroczenie/umorzenie)
+  ⭐⭐ Przesłanki te dotyczą WYMIERZANIA kary; ulgi z art. 189k mają
+  WŁASNĄ przesłankę: ważny interes PUBLICZNY lub ważny interes STRONY
 
 ⭐⭐⭐ ART. 189f — ODSTĄPIENIE od nałożenia administracyjnej kary
   PIENIĘŻNEJ (⭐ organ ODSTĘPUJE i POPRZESTAJE na POUCZENIU —
   DWIE, rozłączne PRZESŁANKI, KAŻDA samodzielnie wystarczająca):
   §1 pkt 1: WAGA naruszenia PRAWA jest ZNIKOMA, a STRONA zaprzestała
-    NARUSZANIA prawa LUB usunęła jego SKUTKI (⭐⭐ DWA łączne warunki
-    W ramach TEJ przesłanki: znikomość ORAZ zaprzestanie/usunięcie
-    skutków — SAMA znikomość bez NAPRAWIENIA sytuacji NIE wystarcza)
-  §1 pkt 2: za TO samo zachowanie STRONA została już PRAWOMOCNIE
-    ukarana przez INNY uprawniony organ ADMINISTRACJI publicznej
-    (⭐ zakaz PODWÓJNEGO karania administracyjnego ZA ten sam czyn —
-    powiązanie Z art. 189d pkt 3 wyżej, KTÓRY dotyczy odrębnie
-    zbiegu Z odpowiedzialnością KARNĄ/wykroczeniową, NIE
-    administracyjną)
-  ⭐ §2: organ, ODSTĘPUJĄC od nałożenia kary, MOŻE wydać DECYZJĘ
-    zawierającą POUCZENIE o KONIECZNOŚCI zaniechania naruszania
-    prawa LUB usunięcia jego skutków (⭐ pouczenie NIE jest
-    obligatoryjnym elementem — MOŻE, nie MUSI)
+    NARUSZANIA prawa (⭐⭐ DWA łączne warunki: znikomość ORAZ
+    zaprzestanie — SAMO usunięcie skutków bez zaprzestania NIE
+    wystarcza; usunięcie naruszenia ma znaczenie w trybie §2–3)
+  §1 pkt 2: za TO samo zachowanie na STRONĘ nałożono już PRAWOMOCNĄ
+    decyzją administracyjną karę pieniężną przez INNY uprawniony organ
+    LUB strona została PRAWOMOCNIE ukarana za wykroczenie/wykroczenie
+    skarbowe albo skazana za przestępstwo/przestępstwo skarbowe — I
+    uprzednia kara SPEŁNIA CELE administracyjnej kary pieniężnej
+    (⭐ warunek ŁĄCZNY, trzeba go wykazać)
+  ⭐ §2: W INNYCH przypadkach, jeżeli pozwoli to spełnić cele kary,
+    organ MOŻE POSTANOWIENIEM wyznaczyć stronie TERMIN do przedstawienia
+    dowodów USUNIĘCIA naruszenia LUB powiadomienia właściwych podmiotów
+  ⭐⭐ §3: strona przedstawiła dowody wykonania postanowienia → organ
+    ODSTĘPUJE od kary i poprzestaje na pouczeniu (obligatoryjnie)
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny tekst
 art. 189d i 189f (dlajurysty.pl [pełny katalog 7 przesłanek §1
@@ -298,11 +297,9 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
     można wszcząć postępowania W sprawie nałożenia kary (⭐ 5-letni
     termin jest REGUŁĄ domyślną — przepis SZCZEGÓLNY może ją
     WYŁĄCZYĆ na rzecz WŁASNEGO reżimu)
-  ⭐ §3: organ ODSTĘPUJE od nałożenia kary I poprzestaje NA
-    pouczeniu — GDY W przypadkach z §2 STRONA przedstawiła DOWODY
-    potwierdzające WYKONANIE postanowienia (⭐ powiązanie Z
-    odstąpieniem OD kary z art. 189f, ALE odrębna, WĘŻSZA
-    przesłanka)
+  ⭐ §3: PRZEDAWNIENIE EGZEKUCJI — kara NIE podlega egzekucji, JEŻELI
+    upłynęło **5 LAT** od dnia, W KTÓRYM powinna być wykonana
+    (odstąpienie po wykonaniu postanowienia reguluje art. 189f §3)
   ⭐⭐ WAŻNE Z orzecznictwa/doktryny: "NAŁOŻENIE" kary OZNACZA
     wydanie DECYZJI ostatecznej I prawomocnej (ewentualnie
     prawomocnego ORZECZENIA sądu powszechnego WŁAŚCIWEGO do
@@ -314,7 +311,13 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
 ⭐⭐⭐ ART. 189h — PRZERWANIE i ZAWIESZENIE biegu terminu
   PRZEDAWNIENIA nałożenia kary:
   §1: bieg TERMINU przedawnienia NAŁOŻENIA kary PRZERYWA ogłoszenie
-    UPADŁOŚCI strony — PO przerwaniu TERMIN biegnie NA nowo
+    UPADŁOŚCI strony — PO przerwaniu TERMIN biegnie NA nowo (§2–3)
+  ⭐⭐ §4: TERMIN NIE rozpoczyna się, a rozpoczęty ulega ZAWIESZENIU z
+    dniem: 1) wniesienia środka zaskarżenia od decyzji o karze DO sądu
+    albo skargi kasacyjnej, 2) żądania ustalenia przez sąd powszechny
+    istnienia stosunku prawnego/prawa, 3) doręczenia zarządzenia
+    ZABEZPIECZENIA, 4) postanowienia o zawieszeniu postępowania NA
+    podstawie art. 97 §1 pkt 2–4
   ⭐⭐ §5: TERMIN przedawnienia ROZPOCZYNA się (a PO zawieszeniu
     biegnie DALEJ) od DNIA następującego PO dniu: 1) uprawomocnienia
     się ORZECZENIA sądu administracyjnego/powszechnego WŁAŚCIWEGO
@@ -325,7 +328,8 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
     powszechnego W sprawie ustalenia ISTNIENIA/nieistnienia
     stosunku prawnego LUB prawa, 3) zakończenia postępowania
     ZABEZPIECZAJĄCEGO w trybie przepisów O postępowaniu
-    egzekucyjnym w ADMINISTRACJI (⭐ TRZY odrębne zdarzenia
+    egzekucyjnym w ADMINISTRACJI, 4) podjęcia postępowania W przypadku z
+    art. 97 §2 (⭐ CZTERY odrębne zdarzenia
     "resetujące"/wznawiające BIEG terminu — praktycznie ISTOTNE
     przy sprawach ZAWISŁYCH równolegle przed kilkoma organami/sądami)
 
@@ -341,13 +345,13 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
     do zasady in DUBIO pro tributario JUŻ zasygnalizowanej przy
     art. 81a KPA)
 
-⭐⭐ ART. 189j — PRZEDAWNIENIE EGZEKUCJI administracyjnej kary
-  pieniężnej: administracyjna kara PIENIĘŻNA NIE podlega EGZEKUCJI,
-  JEŻELI upłynęło **5 LAT** od dnia, W KTÓRYM kara POWINNA być
-  wykonana (⭐⭐⭐ ODRĘBNY, DRUGI 5-letni termin — NIE mylić z
-  przedawnieniem NAŁOŻENIA z art. 189g: TEN dotyczy fazy
-  WYKONAWCZEJ/egzekucyjnej, PO tym jak kara ZOSTAŁA już PRAWOMOCNIE
-  nałożona)
+⭐⭐ ART. 189g §3 i 189j — PRZEDAWNIENIE EGZEKUCJI administracyjnej
+  kary pieniężnej: **5 LAT** od dnia, W KTÓRYM kara POWINNA być
+  wykonana (art. 189g §3; ODRĘBNY, DRUGI termin — NIE mylić z
+  przedawnieniem NAŁOŻENIA z art. 189g §1). Art. 189j reguluje jego
+  PRZERWANIE: ogłoszenie UPADŁOŚCI, zastosowanie ŚRODKA EGZEKUCYJNEGO,
+  o którym zobowiązanego zawiadomiono, doręczenie zarządzenia
+  ZABEZPIECZENIA — potem TERMIN biegnie NA nowo
 
 ⭐⭐⭐ ART. 189k — ULGI w WYKONANIU administracyjnej kary
   pieniężnej (⭐ praktycznie NAJCZĘŚCIEJ wykorzystywany INSTRUMENT
@@ -355,8 +359,9 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
   §1: organ, KTÓRY nałożył KARĘ, NA wniosek strony, W przypadkach
     uzasadnionych WAŻNYM interesem PUBLICZNYM lub WAŻNYM interesem
     strony, MOŻE udzielić ULG w wykonaniu KARY przez: 1) odroczenie
-    TERMINU wykonania kary LUB rozłożenie jej NA raty, 2) odroczenie
-    TERMINU wykonania ZALEGŁEJ kary lub rozłożenie JEJ na raty, 3)
+    TERMINU zapłaty kary LUB rozłożenie jej NA raty, 2) odroczenie
+    TERMINU zapłaty ZALEGŁEJ kary lub rozłożenie JEJ na raty wraz Z
+    odsetkami za zwłokę, 3)
     UMORZENIE kary W całości lub W części, 4) UMORZENIE odsetek za
     zwłokę W całości lub W części
   §2: W przypadku UMORZENIA zaległej kary — UMORZENIU podlegają
@@ -365,10 +370,11 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
     powiązanie kary I odsetek — strona NIE musi składać odrębnego
     wniosku O umorzenie samych ODSETEK)
   §3: DLA strony PROWADZĄCEJ działalność GOSPODARCZĄ — właściwy
-    organ MOŻE udzielać ULG z §1, GDY stanowią ONE pomoc DE MINIMIS
-    albo pomoc DE minimis W rolnictwie lub RYBOŁÓWSTWIE (⭐
-    ograniczenie WYNIKAJĄCE z prawa POMOCY publicznej UE — wymaga
-    dodatkowej WERYFIKACJI limitów DE minimis przy przedsiębiorcach)
+    organ MOŻE udzielać ULG z §1, które: 1) NIE stanowią pomocy
+    publicznej, 2) stanowią pomoc DE MINIMIS (także W rolnictwie lub
+    RYBOŁÓWSTWIE) albo 3) stanowią pomoc PUBLICZNĄ z §3 pkt 3 (klęski
+    żywiołowe, poważne zaburzenia W gospodarce, inna dopuszczalna przez
+    UE) — ZAWSZE ustal, KTÓRA kategoria zachodzi
   ⭐⭐ FORMA: ulga UDZIELANA jest W drodze DECYZJI administracyjnej,
     wydawanej W odrębnym postępowaniu WSZCZYNANYM na WNIOSEK strony
     (⭐ NIE jest to element TEJ SAMEJ decyzji nakładającej KARĘ —
@@ -378,7 +384,7 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
     odmowa doręczona po 2 miesiącach od wniosku — przerwa w odsetkach;
     niezapłacenie odroczonej kary lub raty → decyzja WYGASA z mocy
     prawa (w całości / co do raty; po 3 niezapłaconych ratach — co do
-    wszystkich rat); art. 189l — ulgi (umorzenie, art. 189k § 1 pkt
+    wszystkich NIEZAPŁACONYCH rat); art. 189l — ulgi (umorzenie, art. 189k § 1 pkt
     3–4) Z URZĘDU m.in. przy bezskutecznej egzekucji, po zakończonej
     likwidacji/upadłości lub przy karze ≤ 5× koszty upomnienia
     (KOREKTA 2026-12-16: brak wskazania art. 189k § 2a–2f i 189l;
@@ -397,11 +403,12 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
     zawieszenie Z art. 189h
   □ Czy kara STAŁA się już ZALEGŁA (14 dni OD ostateczności decyzji,
     art. 189i) — jeśli TAK, naliczane SĄ odsetki jak PODATKOWE
-  □ Czy od TERMINU wykonania upłynęło 5 LAT (art. 189j) — jeśli TAK,
+  □ Czy od TERMINU wykonania upłynęło 5 LAT (art. 189g §3), z
+    uwzględnieniem przerwania (art. 189j) — jeśli TAK,
     egzekucja NIEDOPUSZCZALNA
   □ Czy STRONA może skorzystać z ULGI (art. 189k) — odroczenie/
     raty/umorzenie — SZCZEGÓLNIE istotne PRZY przedsiębiorcach
-    (limit de MINIMIS)
+    (kategorie z art. 189k §3)
 
 Potwierdzone w 8+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 189g-189k (lexlege.pl [×3], arslege.pl, dlajurysty.pl

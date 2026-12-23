@@ -18,17 +18,21 @@
 
 ```
 Podstawy (art. 145 §1 KPA):
-  □ Fałszywe dowody będące podstawą decyzji
-  □ Przestępstwo popełnione w związku ze sprawą
-  □ Decyzja wydana przez pracownika/organ podlegający wyłączeniu
-  □ Strona nie brała udziału bez własnej winy
-  □ Wyszły na jaw nowe okoliczności / dowody nieznane w dacie decyzji
-  □ Decyzja wydana na podstawie innej decyzji/orzeczenia następnie uchylonego
-  □ Wyrok TK o niezgodności przepisu z Konstytucją (art. 145a KPA)
-  □ Wyrok TSUE mający wpływ na treść decyzji (art. 145aa KPA — NOWY)
+  □ pkt 1 — FAŁSZYWE dowody, na których ustalono istotne okoliczności
+  □ pkt 2 — decyzja wydana w wyniku PRZESTĘPSTWA
+  □ pkt 3 — wydana przez pracownika lub organ podlegający WYŁĄCZENIU
+  □ pkt 4 — strona BEZ WŁASNEJ WINY nie brała udziału
+  □ pkt 5 — nowe okoliczności lub dowody ISTNIEJĄCE w dniu wydania, nieznane organowi
+  □ pkt 6 — brak wymaganego stanowiska innego organu
+  □ pkt 7 — zagadnienie wstępne rozstrzygnięte odmiennie
+  □ pkt 8 — uchylona lub zmieniona inna decyzja/orzeczenie, na którym oparto decyzję
+  □ Wyrok TK (art. 145a), TSUE (art. 145aa) — skarga w 1 MIESIĄC; naruszenie zasady równego
+    traktowania (art. 145b)
+Bariera (art. 146 § 1): uchylenie niedopuszczalne po 10 latach (pkt 1–2) albo 5 latach (pozostałe
+  podstawy)
 
 Termin: 1 miesiąc od dowiedzenia się o podstawie wznowienia (art. 148 KPA)
-Organ właściwy: organ który wydał decyzję (ostateczną)
+Organ właściwy: organ, który wydał decyzję w OSTATNIEJ instancji (art. 150 § 1)
 ```
 
 ### Nieważność decyzji (art. 156 KPA)
@@ -39,13 +43,14 @@ Podstawy (art. 156 §1 KPA) — wady kwalifikowane:
   □ Wydana bez podstawy prawnej lub z rażącym naruszeniem prawa
   □ Dotyczy sprawy już rozstrzygniętej inną ostateczną decyzją (res iudicata)
   □ Skierowana do osoby niebędącej stroną
-  □ Niewykonalna w dniu wydania i pozostała niewykonalna po 3 latach
+  □ Niewykonalna W DNIU WYDANIA, a niewykonalność ma charakter TRWAŁY (pkt 5)
   □ W przypadku jej wykonania wywołałaby czyn zagrożony karą
   □ Zawiera wadę powodującą nieważność z mocy prawa
 
 LIMITY CZASOWE (nowelizacja — Dz.U. 2021 poz. 1491, w życie 16.09.2021):
-  Do 10 lat od doręczenia/ogłoszenia → możliwe stwierdzenie nieważności
-  Po 10 latach → NIE stwierdza się nieważności; możliwe stwierdzenie wydania z naruszeniem prawa
+  Stwierdzenie nieważności WYŁĄCZONE po 10 latach od doręczenia/ogłoszenia ALBO gdy decyzja
+    wywołała nieodwracalne skutki prawne (art. 156 § 2)
+                  → stwierdza się tylko wydanie z naruszeniem prawa (art. 158 § 2)
                   → podstawa roszczenia odszkodowawczego (art. 4171 KC)
   Po 30 latach → zakaz wszczęcia postępowania nieważnościowego (art. 158 §3 KPA)
 ```

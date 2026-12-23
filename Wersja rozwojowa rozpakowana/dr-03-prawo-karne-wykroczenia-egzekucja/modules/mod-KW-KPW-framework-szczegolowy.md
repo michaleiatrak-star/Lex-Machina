@@ -118,7 +118,7 @@ Uchwała SN I KZP 7/25 z 19.03.2026 (sn.pl):
   → Przyjęcie mandatu = res iudicata → nie można potem ścigać za to samo
     zdarzenie jako element przestępstwa ciągłego
   Kontekst: dotyczy wykroczeń kumulujących się do progu przestępstwa
-  ⚠️ Uzasadnienie w przygotowaniu — weryfikuj URL w sn.pl przed powołaniem
+  Sentencja i uzasadnienie: zweryfikowano w pełnym tekście (API SN) 2026-12-23
 
 Postanowienie SN IV KK 145/24 z 10.09.2024 (sn.pl):
   Wcześniejsza podstawa: prawomocne zakończenie postępowania wykroczeniowego
@@ -164,7 +164,7 @@ IN PLUS: brak znamion, przedawnienie, błędy proceduralne (np. brak pouczenia
 IN MINUS: nagranie, radar, dwóch policjantów, przyznanie się, upływ terminu
 BENCHMARKING: → wywołaj orzeczenia-sadowe-v2
   Uchwała SN I KZP 7/25 z 19.03.2026 i postanowienie IV KK 145/24 — powaga mandatu
-  (⚠️ weryfikuj URL w sn.pl przed każdym powołaniem)
+  (oba: zweryfikowano w pełnym tekście (API SN) 2026-12-23)
 REKOMENDACJA: □ Sprzeciw od wyroku nakazowego  □ Rozprawa  □ Przyjąć mandat
 ```
 
@@ -244,7 +244,7 @@ NOWE PRZESTĘPSTWA KK (NIE wykroczenia — odesłanie):
 ---
 *KW (Dz.U. 2026 poz. 1372 t.j.) + KPSW (Dz.U. 2026 poz. 1336 t.j.)*
 *KPK stosowany posiłkowo (Dz.U. 2026 poz. 490 t.j.)*
-*Uchwała SN I KZP 7/25 z 19.03.2026 — sn.pl (weryfikuj URL)*
+*Uchwała SN I KZP 7/25 z 19.03.2026 — sn.pl*
 *Postanowienie SN IV KK 145/24 z 10.09.2024 — sn.pl*
 *Mandaty: rozp. PRM z 24.11.2003 (t.j. Dz.U. 2013 poz. 1624 ze zm.); punkty karne: rozp. MSWiA Dz.U. 2026 poz. 724 — weryfikuj w ELI*
 *Nowe wykroczenia drogowe: Dz.U. 2025 poz. 1872 (art. 86c KW drift, zloty) — weryfikuj ISAP*

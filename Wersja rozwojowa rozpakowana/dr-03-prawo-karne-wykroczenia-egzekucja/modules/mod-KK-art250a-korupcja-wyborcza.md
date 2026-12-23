@@ -19,24 +19,23 @@
 ```
 START: Czy sprawca, w związku z wyborami do Sejmu, Senatu, Parlamentu
 Europejskiego, organu samorządu terytorialnego, wyborem Prezydenta RP
-LUB referendum, UDZIELIŁ / PRZYJĄŁ korzyść majątkową lub osobistą (albo
-jej obietnicę) w zamian za GŁOSOWANIE W OKREŚLONY SPOSÓB?
+LUB referendum, UDZIELIŁ / PRZYJĄŁ / ŻĄDAŁ korzyści majątkowej lub osobistej
+w zamian za GŁOSOWANIE W OKREŚLONY SPOSÓB? (sama obietnica nie jest znamieniem)
 │
 ├─ Strona BIERNA — osoba uprawniona do głosowania PRZYJMUJE korzyść za
 │  głosowanie w określony sposób (w tym za powstrzymanie się od
 │  głosowania) → art. 250a §1 KK → 3 m-ce – 5 lat
 │
-├─ Strona CZYNNA — osoba UDZIELA lub OBIECUJE korzyść w tym celu →
+├─ Strona CZYNNA — osoba UDZIELA korzyści w tym celu →
 │  art. 250a §2 KK → 3 m-ce – 5 lat (symetrycznie do §1)
 │
 ├─ Wypadek mniejszej wagi (art. 250a §3) → grzywna, ograniczenie
 │  wolności lub do 2 lat
 │
-└─ ⛔ CZYNNY ŻAL (art. 250a §4 KK) — analogicznie do art. 229 §6:
-   NIE PODLEGA KARZE sprawca strony czynnej, jeżeli korzyść lub jej
-   obietnicę przyjęto, a sprawca zawiadomił o tym organ ścigania i
-   ujawnił wszystkie istotne okoliczności, zanim organ dowiedział się
-   o czynie samodzielnie
+└─ ⛔ CZYNNY ŻAL (art. 250a §4 KK) — ODWROTNIE niż w art. 229 §6: dotyczy strony
+   BIERNEJ (§1 lub §3 w zw. z §1). Zawiadomienie organu o czynie i okolicznościach,
+   zanim się dowiedział → sąd STOSUJE nadzwyczajne złagodzenie, może odstąpić
+   od wymierzenia kary. Strona czynna z tej klauzuli nie korzysta
 ```
 
 ⚠️ **Zakres podmiotowy jest SZEROKI** — obejmuje zarówno "zwykłego"
@@ -73,8 +72,8 @@ proporcjonalności rozbudowy do zapotrzebowania).
 
 | Czyn | Przepis | Zagrożenie | Czynny żal? |
 |---|---|---|---|
-| Przyjęcie korzyści za głos (bierne) | art. 250a §1 | 3 m-ce – 5 lat | brak wprost |
-| Udzielenie korzyści za głos (czynne) | art. 250a §2 | 3 m-ce – 5 lat | TAK (§4) |
+| Przyjęcie/żądanie korzyści za głos (bierne) | art. 250a §1 | 3 m-ce – 5 lat | TAK (§4) — złagodzenie lub odstąpienie |
+| Udzielenie korzyści za głos (czynne) | art. 250a §2 | 3 m-ce – 5 lat | NIE |
 | Wypadek mniejszej wagi | art. 250a §3 | grzywna/ogr. wolności/do 2 lat | — |
 
 ⚠️ Zagrożenia do potwierdzenia na isap.sejm.gov.pl przed użyciem w

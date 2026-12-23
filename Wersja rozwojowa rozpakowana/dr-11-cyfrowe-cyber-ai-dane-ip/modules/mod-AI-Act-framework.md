@@ -79,7 +79,7 @@ PRAWO POLSKIE:
 POWIĄZANE:
   - RODO (rozporządzenie 2016/679) — dane osobowe w systemach AI
   - Dyrektywa 2013/36/UE (CRD IV) — AI w finansach
-  - Dyrektywa o odpowiedzialności za AI (projekt) — w toku na poziomie UE
+  - Dyrektywa o odpowiedzialności za AI — projekt COM(2022) 496 WYCOFANY (C/2025/5423, 6.10.2025); stosuj dyr. (UE) 2024/2853 o odpowiedzialności za produkty
 ```
 
 ---
@@ -376,7 +376,7 @@ Praktyczne pytania prawne 2025–2026:
     regulacji KPK/KPC; stosuj: zasada swobodnej oceny dowodów (art. 233 KPC, art. 7 KPK)
     + wymóg transparentności AI Act
   - Odpowiedzialność cywilna za błąd AI → KC art. 415 (wina) lub art. 435 (ryzyko) +
-    dyrektywa o odpowiedzialności za AI (projekt UE)
+    odpowiedzialność za produkt (dyr. (UE) 2024/2853); projekt dyrektywy o odpowiedzialności za AI wycofany
   - RODO + AI w postępowaniu sądowym → art. 22 RODO: zakaz wyłącznie zautomatyzowanego
     podejmowania decyzji wywołujących skutki prawne
 ```

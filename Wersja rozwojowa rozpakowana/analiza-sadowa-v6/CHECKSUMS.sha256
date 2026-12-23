@@ -1,10 +1,10 @@
 edfb5f1b223f65c1137167bcbb9a19d4097273dd9a8a90f7ff03b55d7143dcd6  ./PORTABILITY-MANIFEST.md
-d935bd77bc5f9314f93966b58a7db36490215445ee902f977607c4fde40a6734  ./SKILL.md
+e0b39011742b588f553565322116479f7c659cd23472ca1c8ad476274e0679d3  ./SKILL.md
 6cd157d80e361a91cedd7ae637ff98224e7f763f8b08b244bc02e47f078a21c7  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 63c7a5209184e7cefb4aaa6b2bda03ba83948f676d983ffde2af30b7f74f7697  ./assets/widget-analiza.html
 3fe3023f67e152f04e7af584cdb29a9bb76b80e8c1bac3be50dc437719f4d189  ./references/BLUEPRINT-SCHEMA.md
-faf1cb9a3d471c9a025166752163209a294b791e9b1d1f788319730141862c1e  ./references/CHANGELOG.md
+6c4887209e18d0b5aff4de4ab05fb23b4f520c6e2edc10b7c08f16ec79ffccb8  ./references/CHANGELOG.md
 4b7597c688d7cb0f3247e97e1fdf145bbf76cb143b175dbf6642bf0253500182  ./references/MOD-A.md
 7065d6d18235e4224b429584a5621d65a604c8fffa66ab3e99977215077a1ca2  ./references/MOD-B.md
 446cb101a509e6e62e6ba55202a4afaf20e0be5cc6a742cf68de558b26dd3638  ./references/MOD-C.md
@@ -20,4 +20,4 @@ decd8d01eda868c67ee327fd168c454f6d06c3933094939a28bd5ab812adab6c  ./references/e
 68c499f2dc40c48a701d92b1cf50c1c594a6c705c663508a40dc04c0fa533ff8  ./references/engines/file-analysis-staged-engine.md
 ac4c7d659dc5ffa7d07dae6db3ff2a935c7c6b9ef7d3c124525b396579cb5660  ./references/filtry-analityczne.md
 9f072f8451895d5e3ad4bcba38945f708bceddf6a518d334f6dab2755228a018  ./references/moduly-spec.md
-7db67315aef9f04bf9c67c1b592392a68d0cbb1249668522fda848863243f4fe  ./references/orzecznictwo.md
+975e5318ed574e9353293e3b0d8ca9168bc2dddd72432b26ee644a8b7f1d4ab0  ./references/orzecznictwo.md

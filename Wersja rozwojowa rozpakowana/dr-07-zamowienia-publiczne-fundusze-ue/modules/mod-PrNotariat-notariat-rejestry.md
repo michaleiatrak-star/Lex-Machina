@@ -16,7 +16,7 @@
 ## 1. CORE
 
 ### Zakres
-Czynności notarialne (akt notarialny, poświadczenie, depozyt notarialny, protokół), odmowa dokonania czynności, odpowiedzialność dyscyplinarna i cywilna notariusza, skarga na notariusza, rejestry (KRS, CEIDG, KW, CRRN — Centralny Rejestr Rejestrantów Notarialnych), e-doręczenia notarialne.
+Czynności notarialne (akt notarialny, poświadczenie, depozyt notarialny, protokół), odmowa dokonania czynności, odpowiedzialność dyscyplinarna i cywilna notariusza, skarga na notariusza, rejestry (KRS, CEIDG, KW, Centralne Repozytorium Elektronicznych Wypisów Aktów Notarialnych, Rejestr Spadkowy), e-doręczenia notarialne.
 
 ### Akty
 
@@ -36,7 +36,7 @@ Czynności notarialne (akt notarialny, poświadczenie, depozyt notarialny, proto
 □ Czy jest skarga na notariusza (błąd, przewlekłość, nieprawidłowość)?
 □ Czy dotyczy odpowiedzialności cywilnej notariusza za szkodę?
 □ Data czynności i czy termin na zaskarżenie nie upłynął?
-□ Jakie rejestry są zaangażowane (KRS, CEIDG, KW, CRRN)?
+□ Jakie rejestry są zaangażowane (KRS, CEIDG, KW, Repozytorium, Rejestr Spadkowy)?
 ```
 
 ---
@@ -74,11 +74,15 @@ NOTARIALNY TYTUŁ EGZEKUCYJNY (art. 777 §1 pkt 4–6 KPC):
 
 ```
 Podstawa: notariusz odmawia gdy czynność byłaby sprzeczna z prawem (art. 81 PrNot)
-Forma odmowy: pisemna, z uzasadnieniem — na żądanie strony
-Zaskarżenie:
-  → Wniosek do sądu rejonowego właściwego dla kancelarii notarialnej
-  → Termin: 7 dni od doręczenia odmowy pisemnej (weryfikuj art. 83 PrNot w ELI (RZĄD 1))
-  → Sąd rozpoznaje w trybie nieprocesowym
+Uzasadnienie odmowy: na pisemne żądanie zgłoszone w terminie tygodnia od odmowy (art. 82 PrNot)
+Zaskarżenie (art. 83 PrNot):
+  → ZAŻALENIE do sądu OKRĘGOWEGO właściwego dla siedziby kancelarii, za pośrednictwem
+    notariusza, który odmówił (§ 1)
+  → Termin: tydzień od doręczenia uzasadnienia, a gdy go nie żądano — od dowiedzenia się
+    o odmowie (§ 1)
+  → Notariusz ustosunkowuje się w tydzień (§ 1a); sąd orzeka na rozprawie, odpowiednio
+    przepisy o postępowaniu nieprocesowym (§ 1b)
+  → Opłata: 100 zł (art. 25 ust. 1a KSCU)
 ```
 
 ### Odpowiedzialność notariusza
@@ -91,25 +95,26 @@ CYWILNA (art. 49 PrNot):
   Przedawnienie: 3 lata od dowiedzenia się o szkodzie (art. 442¹ KC — weryfikuj)
 
 DYSCYPLINARNA:
-  Organ: Sąd Dyscyplinarny Krajowej Rady Notarialnej
-  Kary: upomnienie, nagana, kara pieniężna, zawieszenie, wydalenie z zawodu
-  Skarga do RN: pisemna, bez terminu zawitego
+  Organy: sąd dyscyplinarny izby notarialnej, w II instancji Wyższy Sąd Dyscyplinarny (art. 53 PrNot)
+Kary (art. 51 § 1 PrNot): upomnienie, nagana, kara pieniężna, pozbawienie prawa prowadzenia kancelarii
+Skarga: do rady izby notarialnej
 
 ZAWODOWA:
-  Nadzór: Prezes Sądu Apelacyjnego + Krajowa Rada Notarialna
-  Lustracje kancelarii notarialnych
+  Nadzór: Minister Sprawiedliwości, m.in. przez prezesów sądów apelacyjnych (art. 42 § 1 PrNot),
+oraz rada izby notarialnej (art. 44 § 1 PrNot)
+  Wizytacja każdej kancelarii co najmniej raz na 4 lata (art. 44 § 2 PrNot)
 ```
 
 ---
 
-## 4. CRRN — CENTRALNY REJESTR REJESTRANTÓW NOTARIALNYCH
+## 4. REPOZYTORIUM WYPISÓW I REJESTR SPADKOWY
 
 ```
-Rejestr aktów notarialnych i poświadczeń
-Dostęp: notariusze, sądy, organy publiczne
-Baza testamentów notarialnych (NORT): weryfikacja przed wszczęciem postępowania spadkowego
-
-Weryfikacja aktów online: rejestry.gov.pl / CRRN
+Centralne Repozytorium Elektronicznych Wypisów Aktów Notarialnych (art. 92a PrNot):
+  prowadzi Krajowa Rada Notarialna; elektroniczne wypisy i wyciągi z aktów; dostęp:
+  notariusze, sądy i uprawnione organy państwowe
+Rejestr Spadkowy (art. 95h–95ha PrNot): wpis aktu poświadczenia dziedziczenia niezwłocznie
+  po jego sporządzeniu; obejmuje też postanowienia o stwierdzeniu nabycia spadku
 ```
 
 ---
@@ -118,15 +123,15 @@ Weryfikacja aktów online: rejestry.gov.pl / CRRN
 
 **Dowody:** akt notarialny (oryginalny lub odpis) + dowód odmowy czynności + korespondencja z kancelarią + OC notariusza + dokumentacja szkody.
 
-**Strategia:** Odmowa czynności — zaskarż w 7 dniach do SR. Szkoda — pozew + zawiadomienie do ubezpieczyciela OC. Przy podejrzeniu nieprawidłowości — skarga do KRN równolegle z roszczeniem cywilnym.
+**Strategia:** Odmowa czynności — zażalenie w tydzień do SO, przez notariusza. Szkoda — pozew + zawiadomienie do ubezpieczyciela OC. Przy podejrzeniu nieprawidłowości — skarga do rady izby notarialnej równolegle z roszczeniem cywilnym.
 
-**Quality gate:** Forma czynności prawidłowa (ad solemnitatem)? Termin zaskarżenia odmowy (7 dni)? Aktualny PrNot z ISAP?
+**Quality gate:** Forma czynności prawidłowa (ad solemnitatem)? Termin zażalenia na odmowę (tydzień)? Aktualny PrNot z ISAP?
 
 **Output:** Kwalifikacja czynności → forma → odmowa / nieprawidłowość → tryb zaskarżenia → odpowiedzialność → rekomendacja.
 
 **Powiązania:** `dr-02` → `mod-KPC-egzekucja-windykacja` (NTE) | `dr-02` → `mod-KC-spadki` (testament) | `pisma-procesowe-v3`
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20221799 | https://rejestry.gov.pl
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000614 | https://krn.org.pl
 
 ---
 
@@ -162,7 +167,7 @@ Przewiduj:
 ### Strategia — 7 priorytetów
 
 1. Zabezpiecz termin i dowód doręczenia odmowy / orzeczenia.
-2. Uzyskaj akta i pełną podstawę rozstrzygnięcia (art. 84 PrNot — żądanie pisemnej odmowy).
+2. Uzyskaj akta i pełną podstawę rozstrzygnięcia (art. 82 PrNot — żądanie uzasadnienia odmowy).
 3. Oddziel zarzuty formalne od materialnych — formalne mają pierwszeństwo.
 4. Wskaż fakty decydujące, nie wszystkie fakty.
 5. Buduj żądanie główne i ewentualne.
@@ -177,12 +182,12 @@ Sprawa CYWILNA:
   → Odpowiedzialność odszkodowawcza notariusza (pozew cywilny)
 
 Sprawa ADMINISTRACYJNA / REJESTROWA:
-  → Zaskarżenie odmowy dokonania czynności (SR — tryb nieprocesowy)
+  → Zaskarżenie odmowy dokonania czynności (zażalenie do SO, art. 83 PrNot)
   → Wpisy i odmowy wpisów do KRS, CEIDG, KW (SR rejestrowy)
 
 Sprawa DYSCYPLINARNA:
-  → Skarga na notariusza do Rady Notarialnej / Sądu Dyscyplinarnego KRN
-  → Nadzór: Prezes SA + KRN
+  → Skarga na notariusza do rady izby notarialnej / sąd dyscyplinarny izby
+  → Nadzór: Minister Sprawiedliwości (przez prezesów SA) i rada izby
 
 Sprawa KARNA:
   → Notariusz jako funkcjonariusz publiczny (art. 115 §13 KK)

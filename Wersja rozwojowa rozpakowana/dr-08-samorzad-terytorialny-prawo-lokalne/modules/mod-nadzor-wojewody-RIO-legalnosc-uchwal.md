@@ -53,7 +53,7 @@ JST podjęła uchwałę/zarządzenie → doręczenie Wojewodzie
     A. Nie podjąć działań (milczenie = akceptacja)
     B. Wystąpić z wnioskiem o wyjaśnienia
     C. Stwierdzić nieważność (całość / część) — ROZSTRZYGNIĘCIE NADZORCZE
-    D. Wstrzymać wykonanie i zaskarżyć do WSA
+      D. Wstrzymać wykonanie w toku postępowania nadzorczego (art. 91 ust. 2); po 30 dniach — tylko skarga do WSA (art. 93)
 
 ROZSTRZYGNIĘCIE NADZORCZE stwierdzające nieważność:
   → Skutek: uchwała traci moc ze skutkiem ex tunc (od momentu podjęcia)
@@ -89,7 +89,7 @@ OPINIA RIO (obowiązkowa, niewiążąca):
 
 **Dowody:** treść uchwały z dziennika woj./BIP + protokół sesji + rozstrzygnięcie nadzorcze Wojewody + korespondencja z urzędem + uchwała RIO (jeśli dotyczy finansów).
 
-**Strategia:** JST kwestionująca rozstrzygnięcie nadzorcze: wykaż że uchwała miała delegację ustawową, była prawidłowo podjęta i opublikowana. Podmiot zewnętrzny zaskarżający uchwałę: wezwij JST do usunięcia naruszenia → skarga do WSA.
+**Strategia:** JST kwestionująca rozstrzygnięcie nadzorcze: wykaż że uchwała miała delegację ustawową, była prawidłowo podjęta i opublikowana; podstawą skargi musi być uchwała lub zarządzenie organu (art. 98 ust. 3 USG). Podmiot zewnętrzny: skarga do WSA z art. 101 USG wprost — wezwania do usunięcia naruszenia prawa już nie ma.
 
 **Quality gate:** Termin 30 dni na zaskarżenie rozstrzygnięcia? Aktualny t.j. USG/USP/USW (2025)? Właściwość: WSA w I instancji także dla rozstrzygnięć RIO; NSA — skarga kasacyjna?
 

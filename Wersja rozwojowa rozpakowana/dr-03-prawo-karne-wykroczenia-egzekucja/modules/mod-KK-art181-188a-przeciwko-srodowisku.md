@@ -25,11 +25,11 @@ przedsiębiorców, gospodarka odpadami/BDO).
 | **182** | **Zanieczyszczenie środowiska w znacznych rozmiarach** |
 | **183** | **Nieodpowiednie postępowanie z odpadami** |
 | 184 | Nieodpowiednie postępowanie z materiałem promieniotwórczym/źródłem promieniowania jonizującego |
-| 185 | Typy KWALIFIKOWANE (skutek śmiertelny/ciężki uszczerbek u wielu osób) dla 182-184 |
+| 185 | Typy KWALIFIKOWANE dla 182-184: zniszczenia/obniżenie jakości i ciężki uszczerbek (§1–2: 2–12 lat), śmierć lub ciężki uszczerbek wielu osób (§3: 3–20 lat) |
 | 186 | Brak dbałości o urządzenia ochronne |
 | 187 | Niszczenie/uszkadzanie chronionych terenów lub obiektów |
-| 188 | Działalność zagrażająca środowisku (naruszenie warunków decyzji/pozwolenia środowiskowego) |
-| 188a | ⚠️ treść niepotwierdzona w tej sesji — zweryfikuj (prawdopodobnie dodany nowelizacją 2022, powiązany z rozszerzeniem katalogu) |
+| 188 | Budowa lub działalność zagrażająca środowisku na terenie CHRONIONYM albo w jego otulinie |
+| 188a | Czynny żal — dobrowolne naprawienie szkody przy art. 182, 183, 184 |
 
 ⚠️ **Reforma 2022:** ustawa z 22.07.2022 r. o zmianie niektórych ustaw w
 celu przeciwdziałania przestępczości środowiskowej (Dz.U. 2022 poz. 1726)
@@ -50,7 +50,9 @@ POSTACI, że może to:
 - spowodować zniszczenie w świecie roślinnym/zwierzęcym W ZNACZNYCH
   ROZMIARACH
 
-→ pozbawienie wolności **od 6 miesięcy do 8 lat**.
+→ pozbawienie wolności **od 6 miesięcy do 8 lat**; nieumyślnie (§2) — grzywna, ograniczenie
+wolności albo do 3 lat; w związku z eksploatacją instalacji wymagającej pozwolenia (§3) —
+**od roku do 10 lat**, nieumyślnie (§4) od 3 miesięcy do 5 lat.
 
 **Charakter abstrakcyjno-konkretnego narażenia:** przestępstwo NIE WYMAGA
 faktycznego wystąpienia szkody — wystarczy, że zanieczyszczenie MOŻE
@@ -64,14 +66,15 @@ pieniężnymi WIOŚ).
 
 ## 3. ART. 183 — NIEODPOWIEDNIE POSTĘPOWANIE Z ODPADAMI
 
-Kto WBREW PRZEPISOM składuje, usuwa, przetwarza, dokonuje odzysku,
-unieszkodliwia albo TRANSPORTUJE odpady lub substancje w takich
-warunkach lub w taki sposób, że może to zagrozić życiu/zdrowiu człowieka
-lub spowodować obniżenie jakości wody/powietrza/powierzchni ziemi lub
-zniszczenie w świecie roślinnym/zwierzęcym — sankcja analogiczna do art.
-182 (⚠️ dokładny wymiar kary dla art. 183 §1 nie został w pełni
-potwierdzony w tej sesji — zweryfikuj na ISAP, prawdopodobnie zbliżony
-do art. 182 ze względu na wspólną konstrukcję znamion skutkowych).
+Kto WBREW PRZEPISOM składuje, usuwa, przetwarza, zbiera, dokonuje odzysku,
+unieszkodliwia albo TRANSPORTUJE odpady lub substancje w takich warunkach
+lub w taki sposób, że może to zagrozić życiu/zdrowiu człowieka lub spowodować
+obniżenie jakości wody/powietrza/powierzchni ziemi lub zniszczenie w świecie
+roślinnym/zwierzęcym (§1) → pozbawienie wolności **od roku do 10 lat**.
+Ta sama kara: przywóz substancji zagrażających środowisku (§2), dopuszczenie do czynu
+(§3), nielegalny przywóz lub wywóz odpadów (§4). Odpady NIEBEZPIECZNE — obrót z zagranicą
+bez zgłoszenia/zezwolenia (§5) albo porzucenie (§5a) → **od 2 do 12 lat**. Nieumyślnie (§6)
+— grzywna, ograniczenie wolności albo do 5 lat.
 
 **Znaczenie praktyczne:** to NAJCZĘSTSZA podstawa odpowiedzialności karnej
 przedsiębiorców w branży gospodarki odpadami — obejmuje CAŁY łańcuch
@@ -91,18 +94,19 @@ kwestionującej podwójne karanie za ten sam czyn.
 
 ## 4. ART. 184 — MATERIAŁ PROMIENIOTWÓRCZY
 
-Nieodpowiednie postępowanie z materiałem promieniotwórczym lub innym
-źródłem promieniowania jonizującego — analogiczna konstrukcja do art. 182-183
-(zagrożenie życia/zdrowia lub środowiska). ⚠️ Dokładna treść §1-2 nie w
-pełni potwierdzona w tej sesji.
+Wyrób, transport, gromadzenie, posiadanie, porzucenie lub niezabezpieczenie materiału
+jądrowego albo innego źródła promieniowania w sposób mogący zagrozić ludziom lub środowisku
+(§1), także dopuszczenie do czynu (§2) → **od 3 miesięcy do 5 lat**; nieumyślnie (§3)
+— grzywna, ograniczenie wolności albo do 2 lat.
 
 ---
 
-## 5. ART. 185 — TYPY KWALIFIKOWANE (skutek śmiertelny)
+## 5. ART. 185 — TYPY KWALIFIKOWANE PRZEZ NASTĘPSTWO
 
-Jeżeli następstwem czynu z art. 182 §1/3, 183 §1/3 lub 184 §1/2 jest
-**śmierć człowieka lub ciężki uszczerbek na zdrowiu wielu osób** →
-pozbawienie wolności **od 2 do 12 lat**.
+Następstwo czynu z art. 182 §1/3, 183 §1/3 lub 184 §1/2:
+- zniszczenie przyrody w znacznych rozmiarach lub istotne obniżenie jakości (§1) → **2–12 lat**;
+- ciężki uszczerbek na zdrowiu człowieka (§2) → **2–12 lat**;
+- **śmierć człowieka lub ciężki uszczerbek na zdrowiu wielu osób** (§3) → **3–20 lat**.
 
 ---
 
@@ -111,11 +115,11 @@ pozbawienie wolności **od 2 do 12 lat**.
 **Art. 181 (zniszczenia w przyrodzie):**
 ```
 §1 — zniszczenie w świecie roślinnym/zwierzęcym W ZNACZNYCH ROZMIARACH
-     → 3 miesiące - 5 lat (nieumyślnie, §4: grzywna/ograniczenie
+     → 6 miesięcy - 8 lat (nieumyślnie, §4: grzywna/ograniczenie
      wolności/do 2 lat)
 §2 — WBREW przepisom obowiązującym na terenie OBJĘTYM OCHRONĄ, zniszczenie/
-     uszkodzenie roślin/zwierząt z ISTOTNĄ SZKODĄ → grzywna/ograniczenie
-     wolności/do 2 lat
+     uszkodzenie roślin, zwierząt, grzybów lub siedlisk z ISTOTNĄ SZKODĄ →
+     grzywna/ograniczenie wolności/3 miesiące - 5 lat
 §3 — TA SAMA kara NIEZALEŻNIE OD MIEJSCA czynu, dla gatunków POD OCHRONĄ
      GATUNKOWĄ (nie wymaga terenu chronionego — sama ochrona gatunkowa
      wystarczy) z istotną szkodą
@@ -128,32 +132,32 @@ pozbawienie wolności **od 2 do 12 lat**.
      używa urządzeń zabezpieczających wodę/powietrze/powierzchnię ziemi
      przed zanieczyszczeniem, lub urządzeń zabezpieczających przed
      skażeniem promieniotwórczym/promieniowaniem jonizującym → grzywna/
-     ograniczenie wolności/do 2 lat
+     ograniczenie wolności/3 miesiące - 5 lat
 §2 — TA SAMA kara dla tego, kto oddaje lub WBREW OBOWIĄZKOWI dopuszcza
      do użytkowania obiekt budowlany/zespół obiektów BEZ wymaganych
      prawem urządzeń z §1
-§3 — nieumyślnie (⚠️ dokładny wymiar niepotwierdzony w tej sesji)
+§3 — nieumyślnie: grzywna albo ograniczenie wolności
 ```
 
-**Art. 187 (niszczenie chronionych terenów/obiektów):** niszczenie lub
-uszkadzanie terenów lub obiektów objętych ochroną (⚠️ dokładna treść
-niepotwierdzona w tej sesji, sprawdź na ISAP — dotyczy prawdopodobnie
-parków narodowych/rezerwatów/pomników przyrody).
+**Art. 187:** niszczenie, poważne uszkodzenie lub istotne zmniejszenie wartości
+przyrodniczej prawnie chronionego terenu lub obiektu z istotną szkodą → grzywna, ograniczenie
+wolności albo do 2 lat (§1); nieumyślnie — grzywna albo ograniczenie wolności (§2).
 
 ---
 
-## 7. ART. 188 — DZIAŁALNOŚĆ ZAGRAŻAJĄCA ŚRODOWISKU
+## 7. ART. 188 — ZABUDOWA I DZIAŁALNOŚĆ NA TERENIE CHRONIONYM
 
-Naruszenie warunków decyzji administracyjnej/pozwolenia środowiskowego
-(w tym pozwolenia zintegrowanego) — kluczowe dla przedsiębiorców
-prowadzących działalność wymagającą takich zezwoleń. ⚠️ Dokładna treść
-niepotwierdzona w pełni w tej sesji — zweryfikuj na ISAP.
+Wzniesienie lub powiększenie obiektu budowlanego albo działalność gospodarcza zagrażająca
+środowisku — wbrew przepisom, na terenie chronionym ze względów przyrodniczych lub
+krajobrazowych albo w jego OTULINIE → grzywna, ograniczenie wolności albo do 2 lat. Samo
+naruszenie warunków pozwolenia (np. zintegrowanego) poza takim terenem tu nie podpada —
+wtedy art. 182 §3 albo odpowiedzialność administracyjna.
 
 ---
 
-## 8. CZYNNY ŻAL — DOBROWOLNE NAPRAWIENIE SZKODY (⚠️ dokładny numer artykułu do potwierdzenia)
+## 8. ART. 188a — DOBROWOLNE NAPRAWIENIE SZKODY
 
-Dla sprawcy przestępstwa z art. 182, 183 lub 184 KK, który DOBROWOLNIE
+Dla sprawcy z art. 182 §1/3, art. 183 §1, 3, 5a lub 6 albo art. 184 §1/2 KK, który DOBROWOLNIE
 naprawił szkodę W CAŁOŚCI ALBO W ZNACZNEJ CZĘŚCI, sąd MOŻE zastosować
 nadzwyczajne złagodzenie kary, a nawet ODSTĄPIĆ od jej wymierzenia.
 
@@ -163,14 +167,8 @@ zwłaszcza istotne dla podmiotów zdolnych do:
 - usunięcia odpadów,
 - przywrócenia jakości wody/powietrza/gleby.
 
-Warunek skuteczności: działania naprawcze muszą być DOBROWOLNE, WCZESNE
-i DOBRZE UDOKUMENTOWANE — im wcześniej i bardziej samodzielnie (przed
-wykryciem przez organy kontrolne), tym większa waga dla sądu.
-
-⚠️ Dokładny numer artykułu tej instytucji NIE został potwierdzony w tej
-sesji (prawdopodobnie art. 186a lub podobny — kontekst źródłowy sugerował
-kontynuację numeracji po art. 186, ale nie uzyskano bezpośredniego
-potwierdzenia numeru) — zweryfikuj na ISAP przed użyciem w piśmie.
+Ustawa wymaga dobrowolności, nie wskazuje momentu — wczesne i udokumentowane działanie
+(przed wykryciem) zwiększa wagę dla sądu. Zastosowanie jest fakultatywne.
 
 **Najlepsza ochrona prewencyjna (compliance):** aktualne pozwolenia
 środowiskowe (w tym pozwolenie zintegrowane), rzetelna ewidencja odpadów

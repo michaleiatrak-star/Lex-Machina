@@ -14,15 +14,16 @@ na iso.org lub PKN (pkn.pl). Powiązane akty prawne weryfikuj w ELI (RZĄD 1).
 
 ## 1. Akty i źródła do weryfikacji
 
-- ISO 37001:2016 — Anti-bribery management systems. Requirements with guidance for use
-  [VER: iso.org/standard/65034.html — norma obowiązująca; sprawdź czy nie wydano rewizji]
-  Certyfikacja przez jednostki akredytowane przy PCA (pca.gov.pl)
+- ISO 37001:2025 — Anti-bribery management systems. Requirements with guidance for use
+  (wyd. 2, luty 2025; zastąpiła ISO 37001:2016 — certyfikaty na wydanie 2016 wymagają przejścia,
+  termin potwierdź w jednostce certyfikującej)
+  Zmiany: „anti-bribery function” zamiast „anti-bribery compliance function”, kultura
+  antykorupcyjna, konflikt interesów, układ zgodny z ISO 37301
 - Ustawa o ochronie sygnalistów — Dz.U. 2024 poz. 928 ze zm.
   [WYMAGA WERYFIKACJI RZĄD 1: isap.sejm.gov.pl — kanał zgłoszeń jako element ABMS]
 - Kodeks karny — art. 228–231 (łapownictwo, płatna protekcja, nadużycie funkcji)
-  Dz.U. 2025 poz. 383 (obecny t.j. Dz.U. 2026 poz. 1342) ze zm. [WYMAGA WERYFIKACJI RZĄD 1]
-- Ustawa o odpowiedzialności podmiotów zbiorowych — Dz.U. 2002 poz. 1661 ze zm.
-  [WYMAGA WERYFIKACJI RZĄD 1 — reforma planowana/w toku; weryfikuj aktualny stan]
+  t.j. Dz.U. 2026 poz. 1342
+- Ustawa o odpowiedzialności podmiotów zbiorowych — t.j. Dz.U. 2024 poz. 1822
 - Ustawa o ograniczeniu prowadzenia działalności gospodarczej przez osoby
   pełniące funkcje publiczne (1997) — pełne omówienie zakresu podmiotowego,
   zakazów i sankcji: `mod-ustawa-antykorupcyjna-1997-ograniczenia.md`
@@ -222,7 +223,7 @@ Brak orzecznictwa sądowego wprost do ISO 37001. Szukaj w:
 Przed odpowiedzią lub dokumentem stosuj:
 - `shared/HYBRID-VALIDATION.md`
 - `shared/ISAP-AUDIT-PROTOCOL.md` — dla powiązanych aktów ustawowych (KK, sygnaliści)
-- `shared/TEMPORAL-LAW-CHECK.md` — ustawa o odpowiedzialności podmiotów zbiorowych: reforma w toku
+- `shared/TEMPORAL-LAW-CHECK.md` — ustawa o odpowiedzialności podmiotów zbiorowych: brzmienie na datę czynu
 - `shared/RISK-ASSESSMENT.md`
 - `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md` jeśli sporządzane pismo lub raport
 

@@ -79,7 +79,7 @@ Przy terminie ponad 120 dni zbadaj dodatkowo uprawnienie do zakończenia
 umowy i jego przesłanki z art. 7 ust. 3a–3b; samo przekroczenie 120 dni
 nie wystarcza bez pozostałych warunków.
 
-## 5. Pełny szereg stawek dla zakresu 2024–2026 — art. 4 pkt 3, art. 11b–11c
+## 5. Pełny szereg stawek dla zakresu od 1.01.2024 do 30.06.2027 — art. 4 pkt 3, art. 11b–11c
 
 Stopy procentowe rocznie. W każdym wierszu zweryfikowano oba warianty.
 Są to odsetki USTAWOWE za opóźnienie w transakcjach handlowych, nie
@@ -93,8 +93,9 @@ odsetki kapitałowe ani każda umowna stopa; odrębnie zbadaj umowę i jej grani
 | 2025-07-01 | 2025-12-31 | 13,25 | 15,25 | [M.P. 2025 poz. 602](https://eli.gov.pl/eli/MP/2025/602/ogl/pol/pdf) {RZĄD: 1} |
 | 2026-01-01 | 2026-06-30 | 12,00 | 14,00 | [M.P. 2025 poz. 1257](https://eli.gov.pl/eli/MP/2025/1257/ogl/pol/pdf) {RZĄD: 1} |
 | 2026-07-01 | 2026-12-31 | 11,75 | 13,75 | [M.P. 2026 poz. 642](https://eli.gov.pl/eli/MP/2026/642/ogl/pol/pdf) {RZĄD: 1} |
+| 2027-01-01 | 2027-06-30 | 11,75 | 13,75 | [M.P. 2026 poz. 1231](https://eli.gov.pl/eli/MP/2026/1231/ogl/pol/pdf) {RZĄD: 1} |
 
-**STOP poza zakresem:** data przed 01.01.2024 albo po 31.12.2026 = LUKA;
+**STOP poza zakresem:** data przed 01.01.2024 albo po 30.06.2027 = LUKA;
 pozyskaj kolejne obwieszczenia. Nie ekstrapoluj stopy z sąsiedniego okresu.
 Nie zmieniaj stopy w środku półrocza tylko dlatego, że RPP zmieniła stopę:
 ustawa wskazuje stany na 1 stycznia/1 lipca. Odrębnie kontroluj zmianę prawa.

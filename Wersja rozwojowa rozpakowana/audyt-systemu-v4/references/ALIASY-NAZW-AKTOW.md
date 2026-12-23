@@ -75,6 +75,7 @@ w rejestrze operacyjnym unieważnia alias i sygnał wraca — celowo.
 | Dz.U. 2026 poz. 1328 | Ustawa o odpadach | ustawa o odpadach (wiersz złożony z gospodarką komunalną; nowy t.j. z 1.09.2026) | 2026-10-15c, RZĄD 1 (T31) |
 | Dz.U. 2026 poz. 1519 | Ustawa o archiwach i dokumentacji | ustawa o narodowym zasobie archiwalnym i archiwach (t.j. z 3.11.2026) | 2026-12-01, ELI DU/2026/1519 (zgł. Windows/audyt) |
 | Dz.U. 2023 poz. 1075 | Ustawa z dnia 11 marca 2004 r. o wymaganiach weterynaryjnych przy przemieszczaniu w celach niehandlowych zwierząt domowych towarzyszących podróżnym i zwierząt cyrkowych oraz o stosowaniu substancji o działaniu hormonalnym, tyreostatycznym i beta--agonistycznym | t.j. ogłoszony pod dawnym tytułem „ustawa o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt”; akt bazowy DU/2004/625 ma nowy tytuł po ustawie o zdrowiu zwierząt Dz.U. 2025 poz. 1795 (od 2026-03-18) | 2026-12-01, ELI DU/2023/1075 /references → DU/2004/625; DU/2025/1795 |
+| Dz.U. 2026 poz. 884 | Ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych / PFRON; orzeczenie o stopniu niepełnosprawności, odwołanie od orzeczenia zespołu do spraw orzekania o niepełnosprawności | ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (t.j.) | 2026-12-23, ELI DU/2026/884 |
 
 ---
 

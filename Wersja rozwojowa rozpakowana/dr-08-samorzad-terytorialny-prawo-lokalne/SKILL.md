@@ -1,6 +1,6 @@
 ---
 name: dr-08-samorzad-terytorialny-prawo-lokalne
-version: "3.47"
+version: "3.51"
 description: "Samorząd terytorialny i prawo lokalne: gmina, powiat, województwo, uchwały, akty prawa miejscowego, nadzór, kompetencje JST i lokalne planowanie."
 dependencies:
   requires:
@@ -70,8 +70,8 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 
 - `prawo-polskie-v2/krajowe/shared/definicje/DEF-BUDOWLANE-DROGOWE.md` — opłata SPP (charakter prawny,
   zaskarżenie wyłącznie w egzekucji), obiekt liniowy, samowola budowlana
-- `prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md` — termin zawity (art. 33 UPEA — 7 dni,
-  bezwzględny dla SPP)
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md` — termin zawity; zarzut w egzekucji opłaty SPP
+  (art. 33 § 5, art. 35 § 1 UPEA)
 
 ## ORKA-BAS — Definicje wspomagające (shared/ORKA-BAS-LEKSYKON.md)
 

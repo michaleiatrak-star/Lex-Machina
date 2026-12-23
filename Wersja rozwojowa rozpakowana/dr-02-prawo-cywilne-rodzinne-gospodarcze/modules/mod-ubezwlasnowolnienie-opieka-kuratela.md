@@ -46,10 +46,11 @@ MOMENT OCENY: stan uzasadniający ubezwłasnowolnienie musi ISTNIEĆ W
 ## 2. KTO MOŻE ZŁOŻYĆ WNIOSEK
 
 ```
-□ Wniosek o ubezwłasnowolnienie CAŁKOWITE: małżonek, krewni W LINII
-  PROSTEJ, RODZEŃSTWO, przedstawiciel ustawowy
-□ Wniosek o ubezwłasnowolnienie CZĘŚCIOWE: małżonek, krewni w linii
-  prostej, PROKURATOR
+□ Wniosek o ubezwłasnowolnienie CAŁKOWITE i CZĘŚCIOWE — TEN SAM KRĄG (art. 545 § 1 KPC): małżonek,
+  krewni w linii prostej i rodzeństwo, przedstawiciel ustawowy; ponadto PROKURATOR (art. 7 KPC)
+  □ Krewni NIE mogą, jeżeli osoba ma przedstawiciela ustawowego (§ 2)
+  □ Częściowe — już na rok przed pełnoletnością (§ 3)
+  □ Wniosek w złej wierze lub lekkomyślny → grzywna (§ 4)
 ⭐ ZASADA NADRZĘDNA: ubezwłasnowolnienie orzeka się ZAWSZE W INTERESIE
   osoby, której dotyczy — NIE MOŻE być stosowane wyłącznie dla WYGODY
   rodziny/opiekunów faktycznych ani ze względu na CUDZY interes
@@ -85,19 +86,17 @@ CAŁKOWITE:
     MOŻE samodzielnie: sprzedać/podarować majątku, kupić czegoś
     wartościowego, wynająć mieszkania, zaciągnąć zobowiązania,
     przyjąć darowizny, sporządzić testamentu
-  □ WYJĄTEK: może samodzielnie dokonywać DROBNYCH czynności ŻYCIA
-    CODZIENNEGO (bieżące zakupy, drobne usługi — fryzjerskie, szewskie)
+  □ WYJĄTEK (art. 14 § 2 KC): umowa powszechnie zawierana w DROBNYCH bieżących sprawach życia
+    codziennego staje się ważna z chwilą wykonania, chyba że rażąco krzywdzi osobę niezdolną
   □ NIE MOŻE zawrzeć MAŁŻEŃSTWA (patrz `mod-KRO-zawarcie-malzenstwa-
     bigamia-transgraniczne.md` Część A — przeszkoda bezwzględna)
   □ Utrata CZYNNEGO prawa wyborczego
 
 CZĘŚCIOWE:
-  □ OGRANICZONA (nie zniesiona) zdolność do czynności prawnych —
-    czynności PRZEKRACZAJĄCE zwykły zarząd WYMAGAJĄ zgody kuratora,
-    by być SKUTECZNE
-  □ Może samodzielnie dokonywać czynności NIEWYMAGAJĄCYCH zgody
-    przedstawiciela (rozporządzanie własnym zarobkiem w pewnym
-    zakresie, drobne bieżące sprawy)
+  □ OGRANICZONA zdolność do czynności prawnych — do ważności czynności, przez którą osoba zaciąga
+    zobowiązanie lub rozporządza prawem, potrzebna jest ZGODA kuratora (art. 17 KC)
+  □ Samodzielnie: umowy w drobnych bieżących sprawach życia codziennego (art. 20) i rozporządzanie
+    własnym ZAROBKIEM, chyba że sąd z ważnych powodów postanowi inaczej (art. 21)
 ```
 
 ---
@@ -149,23 +148,15 @@ krewnych gotowych się podjąć) — mechanizm działa NASTĘPUJĄCO:
   □ KORZYSTANIE z pełni praw PUBLICZNYCH
   □ NIEPOSZLAKOWANA opinia
   □ STAN ZDROWIA pozwalający na pełnienie funkcji
-  □ NIEKARALNOŚĆ za przestępstwo UMYŚLNE
+  □ Brak przeszkód z art. 148 KRO (m.in. brak pełnej zdolności, pozbawienie praw publicznych lub
+    władzy rodzicielskiej, skazanie za wskazane tam przestępstwa)
 
-□ ⚠️ WYNAGRODZENIE: sąd rodzinny MOŻE przyznać opiekunowi/kuratorowi,
-  NA JEGO ŻĄDANIE, stosowne WYNAGRODZENIE — POKRYWANE Z DOCHODÓW LUB
-  MAJĄTKU osoby, dla której opiekun jest ustanowiony (NIE z budżetu
-  publicznego wprost — choć jeśli podopieczny NIE MA środków, kwestia
-  finansowania bywa PRAKTYCZNIE PROBLEMATYCZNA — sprawdź aktualne
-  zasady przy konkretnej sprawie)
+□ WYNAGRODZENIE opiekuna (art. 162 KRO): na jego żądanie, z dochodów lub majątku podopiecznego, a gdy
+  ich nie ma — ze ŚRODKÓW PUBLICZNYCH na podstawie przepisów o pomocy społecznej (§ 3)
 
-□ CZY PRACOWNIK OŚRODKA MOŻE BYĆ ZMUSZONY przez pracodawcę do pełnienia
-  tej funkcji DODATKOWO do swoich obowiązków zawodowych? NIE —
-  obowiązki opiekuna PRZEKRACZAJĄ znacząco zakres typowych obowiązków
-  pracownika socjalnego (wykonywane o KAŻDEJ porze dnia i nocy,
-  odpowiedzialność osobista) — pracodawca NIE MOŻE skutecznie tego
-  wymusić, choć w praktyce bywa to źródłem napięć między pracownikiem
-  a kadrą kierowniczą ośrodka. Pracownik MOŻE dobrowolnie się zgłosić
-  jako kandydat, ale nie jest to jego obowiązek służbowy.
+□ CZY MOŻNA ODMÓWIĆ? Osoba USTANOWIONA przez sąd opiekunem ma obowiązek objąć opiekę; z ważnych
+  powodów sąd może z niego ZWOLNIĆ (art. 152 KRO). Pracodawca (ośrodek) nie może sam narzucić
+  pracownikowi funkcji opiekuna — ustanawia ją wyłącznie sąd opiekuńczy.
 
 □ NADZÓR: praca opiekuna prawnego osoby CAŁKOWICIE ubezwłasnowolnionej
   PODLEGA NADZOROWI sądu rodzinnego — nie jest to funkcja bez kontroli
@@ -223,10 +214,8 @@ funkcjonowanie → droga proceduralna:
 ```
 □ Czy przesłanki wskazują na CAŁKOWITE czy CZĘŚCIOWE ubezwłasnowolnienie
   — sprawdź stopień niemożności kierowania postępowaniem
-□ Kto ma LEGITYMACJĘ do złożenia wniosku — różni się dla całkowitego
-  (szerszy krąg: małżonek, krewni w linii prostej, rodzeństwo,
-  przedstawiciel ustawowy) i częściowego (węższy: małżonek, krewni w
-  linii prostej, prokurator)
+□ Kto ma LEGITYMACJĘ — krąg jest TAKI SAM dla całkowitego i częściowego (art. 545 § 1 KPC); sprawdź
+  wyłączenie krewnych, gdy osoba ma przedstawiciela ustawowego (§ 2)
 □ Czy istnieje MAŁŻONEK lub RODZICE — jeśli TAK, oni mają PIERWSZEŃSTWO
   jako opiekunowie (chyba że dobro podopiecznego przemawia inaczej)
 □ Jeśli BRAK rodziny — skontaktuj się z WŁAŚCIWYM OPS/MOPS/GOPS w celu

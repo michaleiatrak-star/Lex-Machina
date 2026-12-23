@@ -91,46 +91,41 @@ Potwierdzone w 6+ zgodnych źródłach (legeartis.org, infor.pl,
 gov.pl/premier [Rząd 1, uzasadnienie projektu ustawy], isap.sejm.gov.pl).
 ```
 
-## 3. ⚡ LOMBARDY — ZUPEŁNIE NOWA USTAWA (⚠️ SPRAWDŹ AKTUALNY STATUS)
+## 3. ⚡ LOMBARDY — USTAWA O KONSUMENCKIEJ POŻYCZCE LOMBARDOWEJ (OBOWIĄZUJE)
 
 ```
-⚠️ STATUS: NA DZIEŃ WERYFIKACJI (05.08.2026) — projekt USTAWY (tytuł
-  ZMIENIONY w toku prac: pierwotnie "o działalności lombardowej",
-  OBECNIE "o konsumenckiej pożyczce lombardowej") — SPRAWDŹ, czy już
-  UCHWALONA i OPUBLIKOWANA przed cytowaniem jako obowiązującego prawa
+PODSTAWA: ustawa z 14.04.2023 o konsumenckiej pożyczce lombardowej — t.j. Dz.U. 2024
+  poz. 1111. Nie stosuje się do umów zawartych przed jej wejściem w życie (art. 59)
 
-TREŚĆ PROJEKTU (kluczowe elementy):
-  → Prowadzenie działalności lombardowej = działalność REGULOWANA,
-    WYMAGA wpisu do REJESTRU prowadzonego przez KNF
-  → Prowadzenie BEZ wpisu = czyn zabroniony, kara grzywny do
-    **500 000 ZŁ**
-  → Opłata za wniosek o wpis: **600 ZŁ**; za zmianę wpisu: **200 ZŁ**
-  → OKRES PRZEJŚCIOWY: prowadzenie bez wpisu MOŻLIWE przez **6
-    MIESIĘCY** od wejścia w życie ustawy — JEŚLI w tym czasie
-    złożono wniosek o wpis — działalność MOŻE być kontynuowana AŻ
-    DO prawomocnego rozpatrzenia wniosku
-  → Wymogi ANALOGICZNE do instytucji pożyczkowych: forma sp. z o.o.
-    LUB S.A., minimalny kapitał zakładowy **1 000 000 ZŁ**
-  → OGRANICZENIA W REKLAMIE działalności lombardowej — planowane
-  → OBOWIĄZKOWE **DWIE AUKCJE** przy sprzedaży przedmiotu
-    zabezpieczenia (zastawionej rzeczy) — sprzedaż BEZ dwóch aukcji
-    = kara grzywny do **100 000 ZŁ**
-  → OBOWIĄZEK zwrotu konsumentowi NADWYŻKI z ceny sprzedaży
-    (ponad kwotę długu) — brak zwrotu/naruszenie zasad = kara
-    grzywny do **100 000 ZŁ**
-  → Nieprawidłowe ustalenie ceny wywoławczej = kara grzywny do
-    **100 000 ZŁ**
-  → NADZÓR nad przestrzeganiem: Inspekcja Handlowa (NIE bezpośrednio
-    KNF dla praktyk konsumenckich, choć KNF prowadzi rejestr)
+UMOWA:
+  → udzielać pożyczek i sprzedawać zastaw może WYŁĄCZNIE przedsiębiorca wykonujący
+    działalność lombardową, wpisany do rejestru (art. 4, 38)
+  → w razie wątpliwości co do charakteru umowy — reguła kwalifikacyjna z art. 5 (ważna przy
+    „umowach kupna-sprzedaży z prawem odkupu”)
+  → przedmiotem zabezpieczenia może być tylko rzecz ruchoma konsumenta; przedsiębiorca
+    zaspokaja się WYŁĄCZNIE z tego przedmiotu (art. 6)
+  → forma PISEMNA POD RYGOREM NIEWAŻNOŚCI (art. 8), treść obowiązkowa — art. 10,
+    informacje przed zawarciem — art. 7; umowy na odległość — art. 18–20
 
-DANE RYNKOWE (badanie ZPP, cytowane w uzasadnieniu projektu): **88%**
-  zastawiających PRZEDMIOT w lombardzie, JEŚLI wykupuje zastaw, robi
-  to W CIĄGU MIESIĄCA — średnia cena ZASTAWU: **397 ZŁ**, średnia
-  cena WYKUPU: **469 ZŁ** (różnica = koszt/odsetki za miesięczne
-  "przechowanie" prawa własności)
+SPRZEDAŻ ZASTAWU (art. 25–34):
+  → AUKCJA ELEKTRONICZNA dla nieograniczonego kręgu, min. 5 dni — chyba że kwota pożyczki
+    nie przekracza 500 zł (art. 27)
+  → I aukcja: cena wywoławcza = wartość szacunkowa z umowy, a gdy całkowita kwota do spłaty
+    jest wyższa — ta kwota (art. 29)
+  → II aukcja: nie wcześniej niż 14 i nie później niż 30 dni po pierwszej (art. 31), cena
+    min. 90% ceny z pierwszej (art. 32); potem sprzedaż bez aukcji (art. 33)
+  → NADWYŻKA ponad całkowitą kwotę do spłaty należy do konsumenta — zwrot niezwłocznie, do
+    7 dni; przedsiębiorca może potrącić najwyżej 20% nadwyżki (art. 34 ust. 2–3), a prawo to
+    traci przy naruszeniu terminów II aukcji (art. 31 ust. 2)
 
-Potwierdzone w 3+ zgodnych źródłach, w tym BEZPOŚREDNIO gov.pl/premier
-(Rząd 1 — oficjalna strona projektu ustawy) i knf.gov.pl (Rząd 1).
+ODPOWIEDZIALNOŚĆ (grzywny, tryb KPW — art. 45–50):
+  → działalność bez wpisu: do 500 000 zł (art. 45); reklama z naruszeniem art. 44: do
+    50 000 zł (art. 46); sprzedaż poza aukcją lub w złym terminie, wadliwa cena wywoławcza,
+    brak zwrotu nadwyżki: do 100 000 zł (art. 47–49)
+
+NADZÓR: Inspekcja Handlowa kontroluje przestrzeganie ustawy (art. 3 ust. 1 ustawy o IH);
+  spory można kierować do Rzecznika Finansowego. Warunki wpisu do rejestru — odczytaj
+  rozdział o działalności lombardowej w ELI
 ```
 
 ## 4. LICHWA — ART. 304 KK, TRZY TYPY, ROZWÓJ HISTORYCZNY
@@ -168,8 +163,8 @@ NIE jeden, jednolity przepis):
   NIEZWIĄZANYM z ich działalnością gospodarczą/zawodową — NIE
   dotyczy pożyczek między przedsiębiorcami
 
-⭐ DALSZY ROZWÓJ — USTAWA ANTYLICHWIARSKA z 6.10.2022 (Dz.U. 2023
-  poz. 1028): DODATKOWE wzmocnienie przepisów — pozaodsetkowe koszty
+⭐ DALSZY ROZWÓJ — USTAWA ANTYLICHWIARSKA z 6.10.2022 (Dz.U. 2022
+  poz. 2339): DODATKOWE wzmocnienie przepisów — pozaodsetkowe koszty
   kredytu + przepisy PRZECIWKO "ROLOWANIU" (mechanizm polegający na
   ciągłym refinansowaniu/przedłużaniu pożyczki, co pozwalało
   nieuczciwym pożyczkodawcom OMIJAĆ jednorazowe limity kosztowe
@@ -183,8 +178,10 @@ TRYB ŚCIGANIA: lichwa (WSZYSTKIE trzy typy) ŚCIGANA Z URZĘDU —
 ⭐ RÓWNOLEGŁA ŚCIEŻKA CYWILNA — art. 388 KC (wyzysk): TA SAMA
   konstrukcja co art. 304 §1 KK, ale NA GRUNCIE cywilnym — strona
   wyzyskana może żądać ZMNIEJSZENIA swojego świadczenia LUB
-  ZWIĘKSZENIA należnego jej świadczenia, ALBO — przy RAŻĄCEJ
-  dysproporcji — UNIEWAŻNIENIA umowy w CIĄGU 2 LAT od jej zawarcia —
+  ZWIĘKSZENIA należnego jej świadczenia ALBO UNIEWAŻNIENIA umowy (według swego wyboru).
+  Dysproporcja musi być RAŻĄCA; domniemywa się ją, gdy świadczenie co najmniej DWUKROTNIE
+  przewyższa wzajemne (§ 1¹). Uprawnienia wygasają po **3 LATACH** od zawarcia umowy, a gdy
+  stroną jest konsument — po **6 LATACH** (§ 2) —
   ⭐ PRAKTYCZNA ZALETA ścieżki cywilnej: NIE WYMAGA precyzyjnego
   dowodzenia znamion PRZESTĘPSTWA (niższy próg dowodowy niż w
   postępowaniu karnym), MOŻE być łatwiejsza do wygrania niż sprawa

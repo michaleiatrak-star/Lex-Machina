@@ -21,9 +21,9 @@ art. 54-57), pozostałe przez RZĄD 2.
 **Ustawa z 19.12.2008 r. o emeryturach pomostowych**, aktualny tekst
 jednolity: **Dz.U. 2024 poz. 1696**. Weszła w życie 1.01.2009 r.
 
-⭐ **Charakter przejściowy — kluczowe dla całej ustawy:** dotyczy WYŁĄCZNIE
-osób urodzonych **po 31.12.1948 r.**, które pracę w szczególnych warunkach
-lub o szczególnym charakterze **rozpoczęły przed 1.01.1999 r.** TK w wyroku
+⭐ **Zakres:** dotyczy osób urodzonych **po 31.12.1948 r.**; warunek rozpoczęcia
+pracy w szczególnych warunkach lub o szczególnym charakterze przed 1.01.1999 r.
+**uchylono od 1.01.2024 r.** (art. 4 pkt 5; Dz.U. 2023 poz. 1667). TK w wyroku
 z 16.03.2010 r. (K 17/09) opisał ją jako "pomost między dotychczasowym
 systemem z licznymi możliwościami przechodzenia na emeryturę w obniżonym
 wieku a nowym systemem, w którym takie rozwiązania są wyjątkiem".
@@ -35,12 +35,12 @@ wieku a nowym systemem, w którym takie rozwiązania są wyjątkiem".
 2) co najmniej 15 LAT pracy w szczególnych warunkach lub o szczególnym
    charakterze (w rozumieniu art. 3 ust. 1 i 3 TEJ ustawy — NIE mylić z
    szerszym pojęciem z art. 32/33 ustawy o emeryturach i rentach z FUS,
-   patrz róznica w pkt 5 niżej)
+   patrz pułapka niżej)
 3) WIEK: co najmniej 55 lat (kobiety) / 60 lat (mężczyźni)
 4) staż UBEZPIECZENIOWY (składkowy + nieskładkowy wg art. 5-9 i 11
    ustawy o FUS): co najmniej 20 lat (kobiety) / 25 lat (mężczyźni)
-5) PRZED 1.01.1999 r. wykonywał pracę w szczególnych warunkach/charakterze
-   w rozumieniu ART. 32 i 33 ustawy o FUS (STARE, szersze rozumienie)
+5) (uchylony od 1.01.2024 r. — Dz.U. 2023 poz. 1667; praca w szczególnych
+   warunkach przed 1.01.1999 r. nie jest już warunkiem)
 6) PO 31.12.2008 r. wykonywał pracę w szczególnych warunkach/charakterze
    w rozumieniu ART. 3 UST. 1 i 3 TEJ ustawy (NOWE, węższe rozumienie —
    tylko prace z załącznika nr 1 lub 2)
@@ -64,26 +64,32 @@ szczególnych warunkach/charakterze.
 
 ⚠️ **Praca w tym samym zawodzie na innej podstawie NIE liczy się:** ten
 sam rodzaj pracy wykonywany w ramach działalności gospodarczej lub
-umowy zlecenia (a nie stosunku pracy) NIE stanowi podstawy do emerytury
-pomostowej — wymóg dotyczy wyłącznie pracownika w rozumieniu KP.
+umowy zlecenia z innym podmiotem niż pracodawca NIE stanowi podstawy do
+emerytury pomostowej. „Pracownik” to ubezpieczony z art. 6 ust. 1 pkt 1 oraz
+art. 8 ust. 1, 2a i ust. 6 pkt 2 u.s.u.s. (art. 2 pkt 3), a więc także
+zleceniobiorca własnego pracodawcy (art. 8 ust. 2a u.s.u.s.).
 
 ## 2. GRUPY ZAWODOWE Z ODRĘBNYMI WARUNKAMI (art. 5-12) — KATALOG
 
 Ustawa przewiduje ODRĘBNE, ZMODYFIKOWANE warunki (zwykle niższy wiek,
-15 lat w KONKRETNYM zawodzie, czasem dodatkowo orzeczenie o niezdolności
+15 lat w KONKRETNYM zawodzie, a w art. 8 i 10 — 10 lat, czasem dodatkowo orzeczenie o niezdolności
 do dalszej pracy w danym zawodzie) dla:
 
 ```
 art. 5  — praca w powietrzu na statkach powietrznych
 art. 6  — porty morskie (praca w szczególnych warunkach z zał. 1 pkt 21
           lub o szczególnym charakterze z zał. 2 pkt 12)
-art. 7  — (⚠️ treść nie odczytana w tej sesji)
+art. 7  — hutnictwo (pkt 4-12 załącznika nr 1): 55 lat, 15 lat takiej pracy,
+          orzeczenie lekarza medycyny pracy o niezdolności do tych prac
 art. 8  — praca wymieniona w pkt 20, 22 i 32 załącznika nr 1 — warunki
-          jak art. 4 pkt 1, 4 i 6 (BEZ warunku wieku 55/60 — inny reżim)
+          jak art. 4 pkt 1, 4 i 6, wiek 50 lat (kobiety) / 55 lat (mężczyźni)
+          i co najmniej 10 lat takiej pracy
 art. 9  — maszyniści pojazdów trakcyjnych (pkt 5 załącznika nr 2)
 art. 10 — członkowie zawodowych ekip ratownictwa górskiego
 art. 11 — prace górnicze w rozumieniu art. 50c ustawy o FUS
-art. 12 — (⚠️ treść nie odczytana w tej sesji)
+art. 12 — nie grupa zawodowa: do okresu pracy z art. 4-11 nie wlicza się
+          niewykonywania pracy z wynagrodzeniem lub świadczeniem z ubezpieczenia
+          społecznego w razie choroby i macierzyństwa
 ```
 ⚠️ **Ten katalog jest szkieletem, NIE pełną treścią** — przy konkretnej
 sprawie z konkretnym zawodem (np. pilot, marynarz, górnik, maszynista,
@@ -113,8 +119,11 @@ ze źródła, nie poprzestawać na tym zestawieniu.
 Odszkodowanie w formie DODATKU DO KAPITAŁU POCZĄTKOWEGO za UTRATĘ
 możliwości nabycia wcześniejszej emerytury z tytułu pracy w szczególnych
 warunkach — dla osób urodzonych po 31.12.1948 r., za które były opłacane
-składki przed 1.01.1999 r. (art. 173 ustawy o FUS), a które NIE spełnią
-warunków emerytury pomostowej. **To odrębne świadczenie od samej
+składki przed 1.01.1999 r. (art. 173 ustawy o FUS), które przed 1.01.2009 r.
+mają co najmniej 15 lat pracy w szczególnych warunkach lub charakterze
+w rozumieniu ustawy o FUS (art. 21 ust. 1), a nie mają ustalonego decyzją
+prawomocną prawa do emerytury pomostowej (art. 2 pkt 5) ani do emerytury
+z FUS lub przepisów odrębnych (art. 21 ust. 2). **To odrębne świadczenie od samej
 emerytury pomostowej — dla "przegranych" reformy z 1999 r., nie substytut
 emerytury pomostowej.**
 
@@ -136,21 +145,22 @@ emerytury pomostowej.**
 
 ## 6. PROCEDURA (Rozdział 4, art. 24-28) — ⚠️ NIE ODCZYTANA W PEŁNI
 
-⚠️ Punkt startowy, nie w pełni zweryfikowany w tej sesji: wszczęcie
-postępowania w sprawie emerytury pomostowej, rola ZUS, dokumenty wymagane
-przy wniosku. Odesłanie źródłowe: art. 24 ustawy — do dociągnięcia przy
-konkretnej sprawie.
+Postępowanie wszczyna wniosek pracownika złożony w organie rentowym ZUS
+bezpośrednio lub przez płatnika składek (art. 24); od decyzji przysługuje
+odwołanie do sądu na zasadach art. 83 u.s.u.s. (art. 25 ust. 2). Dokumenty
+wymagane przy wniosku — do dociągnięcia przy konkretnej sprawie.
 
 ## ⚠️ PUNKTY NIEZWERYFIKOWANE (do dociągnięcia przy konkretnej sprawie)
 
-1. Pełna treść art. 7 i art. 12 (odrębne grupy zawodowe).
+1. Art. 7 i art. 12 — odczytane z t.j. (sekcja 2).
 2. Pełny wykaz załączników nr 1 i 2 (dziesiątki pozycji — sprawdzić
    konkretny zawód klienta wprost ze źródła, NIE zgadywać czy dana praca
    się kwalifikuje).
 3. Procedura wnioskowa (Rozdział 4, art. 24-28) w szczególe.
-4. Ścieżka przejściowa z art. 49 dla osób z 15-letnim stażem już na
-   dzień wejścia ustawy w życie (2009) — wspomniana w źródłach, treść
-   nie odczytana w pełni.
+4. Art. 49 (odczytany z t.j.): prawo ma też osoba, która po 31.12.2008 r. nie
+   wykonywała pracy z art. 3 ust. 1 i 3, jeżeli spełnia art. 4 pkt 1-4 lub
+   art. 5-12, a wymagany okres pracy w rozumieniu art. 3 ust. 1 i 3 miała już
+   1.01.2009 r.
 5. Pełna lista nowelizacji tekstu jednolitego Dz.U. 2024 poz. 1696 (czy
    coś zmieniło się po tej dacie) — niepotwierdzone bez ISAP.
 6. Orzecznictwo poza jednym przykładem (VIII U 764/23) — uruchomić

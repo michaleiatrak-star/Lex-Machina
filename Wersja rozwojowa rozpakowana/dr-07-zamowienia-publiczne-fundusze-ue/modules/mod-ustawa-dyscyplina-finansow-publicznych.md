@@ -22,15 +22,22 @@
 Odpowiada: kierownik jednostki sektora finansow publicznych, glowny ksiegowy,
 pracownicy odpowiedzialni za gosp. finansowa, czlonkowie zarzadow i rad nadzorczych JST
 
-## Naruszenia dyscypliny (art. 5-18b)
+## Naruszenia dyscypliny (art. 5-18c) — ✅ odczyt ELI 2026-12-23
 ```
-Art. 5:   Wydatki bez planu finansowego lub z jego przekroczeniem
-Art. 6:   Dochody nieodprowadzone w terminie
-Art. 7:   Zobowiazania bez planu lub ponad plan
-Art. 11:  Zaniechanie windykacji naleznosci
-Art. 12:  Wykonanie zobowiazania z naruszoniem trybu
-Art. 17:  Naruszenie PZP przy udzielaniu zamowien publicznych
-Art. 18:  Nieprawidlowe rozliczenie srodkow z UE
+Art. 5:   Nieustalenie, niepobranie, niedochodzenie albo bezpodstawne umorzenie naleznosci
+Art. 6:   Nieprzekazanie w terminie dochodow do budzetu
+Art. 7:   Przeznaczenie dochodow jednostki budzetowej na jej wydatki
+Art. 8-9: Dotacje — udzielenie, rozliczenie, wykorzystanie niezgodne z przeznaczeniem, zwrot
+Art. 11:  Wydatek bez upowaznienia, z jego przekroczeniem lub z naruszeniem przepisow
+Art. 12:  Rezerwa na inny cel niz w decyzji
+Art. 13:  Srodki unijne i zagraniczne
+Art. 14:  Skladki ZUS, zdrowotne, FP, FGSP, PFRON, Fundusz Solidarnosciowy nieoplacone w terminie
+Art. 15:  Zaciagniecie lub zmiana zobowiazania bez upowaznienia lub z jego przekroczeniem
+Art. 16:  Niewykonanie zobowiazania w terminie, skutkujace odsetkami, karami, oplatami
+Art. 17:  Zamowienia publiczne
+Art. 18:  Inwentaryzacja i sprawozdania
+Art. 18b: Wstepna kontrola operacji
+Art. 18c: Kontrola zarzadcza
 ```
 
 ## Postepowanie i kary
@@ -38,7 +45,7 @@ Art. 18:  Nieprawidlowe rozliczenie srodkow z UE
 Organy orzekajace:  Komisje orzekajace przy RIO i MF
 Instancja I:        Komisja orzekajaca (z MF lub RIO)
 Instancja II:       Glowna Komisja Orzekajaca przy MF
-Kasacja:            Naczelny Sad Administracyjny
+Skarga:             Na prawomocne orzeczenie GKO — do sadu ADMINISTRACYJNEGO (WSA); wstrzymuje wykonanie (art. 169)
 ```
 
 ```

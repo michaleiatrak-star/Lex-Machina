@@ -158,7 +158,9 @@ OBOWIĄZEK: SKŁADANIE, ZA POMOCĄ środków komunikacji ELEKTRONICZNEJ,
 
 ⭐ REZYGNACJA: podatnik Z siedzibą WYŁĄCZNIE W Polsce MOŻE ponownie
   określić miejsce świadczenia PO uprzednim zawiadomieniu O
-  rezygnacji (PRZED początkiem miesiąca, W którym REZYGNUJE)
+  rezygnacji (PRZED początkiem miesiąca, W którym REZYGNUJE); sam WYBÓR zgłasza
+  się do 10. dnia miesiąca następującego PO miesiącu wyboru
+  (art. 22a ust. 3, art. 28k ust. 4)
 
 PRAKTYCZNE ZASTOSOWANIE: dotyczy PRZEDE WSZYSTKIM małych i średnich
   sprzedawców e-commerce/usług cyfrowych, DLA których PROSTSZE jest
@@ -176,11 +178,11 @@ TREŚĆ (przepis KRÓTKI, DWUPUNKTOWY): zwalnia się OD podatku
   wewnątrzwspólnotowe NABYCIE:
   1) towarów, DO których miałyby ZASTOSOWANIE przepisy art. 43 ust. 1
      pkt 5–8 (⭐ ODESŁANIE do zwolnień PRZEDMIOTOWYCH z art. 43 —
-     m.in. dostawa CZĘŚCI ciała/organów/krwi/mleka kobiecego,
-     zwolnienia DLA rolnika ryczałtowego W określonym zakresie —
-     ⚠️ PRZY konkretnej sprawie SPRAWDŹ dokładny zakres pkt 5–8 W
-     aktualnym brzmieniu art. 43, gdyż numeracja PUNKTÓW w tym
-     przepisie ULEGAŁA zmianom historycznie)
+     dostawa ludzkich organów i mleka kobiecego (pkt 5), krwi, osocza
+     i preparatów krwiopochodnych niebędących lekami (pkt 6),
+     transakcje na walutach, banknotach i monetach (pkt 7), dostawa
+     złota DLA NBP (pkt 8); zwolnienie rolnika RYCZAŁTOWEGO to pkt 3 —
+     art. 44 go NIE obejmuje)
   2) towarów, KTÓRYCH import NA warunkach określonych W przepisach
      dotyczących importu towarów BYŁBY zwolniony OD podatku (⭐⭐
      ODESŁANIE "lustrzane" DO całego Rozdziału 3 Działu VIII —
@@ -201,11 +203,10 @@ TREŚĆ (przepis KRÓTKI, DWUPUNKTOWY): zwalnia się OD podatku
 ### 5.5. Art. 84–85 — szczególne metody ustalania podatku należnego
 
 ```
-⚠️ ZNACZENIE MALEJĄCE W PRAKTYCE — obie METODY są ALTERNATYWĄ DLA
-  standardowej ewidencji PRZY zastosowaniu kas REJESTRUJĄCYCH
-  (art. 111) i W praktyce DOTYCZĄ WĄSKIEJ grupy podatników NIE
-  objętych obowiązkiem KASY fiskalnej, ALE prowadzących sprzedaż
-  MIESZANĄ (opodatkowana + zwolniona LUB różne stawki).
+⚠️ ZNACZENIE MALEJĄCE W PRAKTYCE — warunek BRAKU obowiązku ewidencji na
+  KASIE (art. 111 ust. 1) dotyczy WYŁĄCZNIE art. 84 (handel, sprzedaż
+  opodatkowana + zwolniona LUB różne stawki); art. 85 (usługi, w tym
+  handel i gastronomia) takiego warunku NIE zawiera.
 
 ART. 84 — METODA "STRUKTURY ZAKUPÓW" (handel):
   □ DOTYCZY: podatników świadczących USŁUGI W zakresie HANDLU,
@@ -223,20 +224,16 @@ ART. 84 — METODA "STRUKTURY ZAKUPÓW" (handel):
 
 ART. 85 — METODA "W STU" (usługi, W TYM handel i GASTRONOMIA):
   □ MECHANIZM: kwota PODATKU należnego MOŻE być OBLICZANA jako
-    ILOCZYN wartości DOSTAWY i STAWKI. ✅ ZWERYFIKOWANE 2026-08-13 —
-    aktualne przeliczniki (potwierdzone w ifirma.pl, Z przykładem
-    rozliczenia ZA styczeń 2023, WIĘC już PO podwyżce stawek z 2011 r.
-    — pierwsza WERSJA tej sekcji błędnie SUGEROWAŁA możliwą
-    nieaktualność, POPRAWIONE po dodatkowej weryfikacji):
+    ILOCZYN wartości DOSTAWY i STAWKI. W okresie podwyższonych stawek
+    (art. 146ef — od 1.01.2024) obowiązują przeliczniki:
     • 18,70% — DLA towarów/usług opodatkowanych STAWKĄ 23%
+      (art. 146eg pkt 1)
     • 7,41% — DLA towarów/usług opodatkowanych STAWKĄ 8%
+      (art. 146eg pkt 2)
     • 4,76% — DLA towarów/usług opodatkowanych STAWKĄ 5%
-    ⚠️ [POTWIERDZONE POŚREDNIO, NIE WPROST NA ISAP] — źródło
-    (ifirma.pl, Rząd 2B) NIE cytuje wprost numeracji punktów art. 85
-    z aktualnymi przelicznikami — PRZED zastosowaniem W piśmie
-    procesowym POTWIERDŹ dokładne brzmienie NA ISAP, zwłaszcza
-    PRZYPORZĄDKOWANIE konkretnego przelicznika DO konkretnego
-    punktu przepisu.
+      (art. 85 pkt 3)
+    Po tym okresie wracają 18,03% (stawka 22%) i 6,54% (stawka 7%) —
+    art. 85 pkt 1–2.
 
 RELACJA DO ART. 106e (przeliczniki "w stu" NA FAKTURZE): ⭐⭐ ISTOTNE
   ROZRÓŻNIENIE wykryte PRZY tej weryfikacji — art. 85 I art. 106e
@@ -247,24 +244,19 @@ RELACJA DO ART. 106e (przeliczniki "w stu" NA FAKTURZE): ⭐⭐ ISTOTNE
     wartość BRUTTO sprzedaży, SP — stawka procentowa) — ZASTOSOWANIE
     POWSZECHNE, DLA każdego podatnika WYSTAWIAJĄCEGO faktury,
     NIEZALEŻNIE od reżimu Z art. 84/85
-  • Art. 85 — ODRĘBNA metoda, ZASTRZEŻONA dla WĄSKIEGO kręgu
-    podatników ŚWIADCZĄCYCH usługi (W TYM handel/gastronomia) BEZ
-    obowiązku EWIDENCJI kasowej Z art. 111 — SŁUŻY do WYLICZENIA
+  • Art. 85 — ODRĘBNA metoda DLA podatników ŚWIADCZĄCYCH usługi
+    (W TYM handel/gastronomia), bez warunku co do KASY z art. 111 — SŁUŻY do WYLICZENIA
     zbiorczego podatku NALEŻNEGO za CAŁY okres rozliczeniowy, NIE
     pojedynczej transakcji
   ⚠️ NIE MYLIĆ obu mechanizmów PRZY doradztwie — mają RÓŻNY zakres
   zastosowania I różną PODSTAWĘ prawną, mimo POZORNEGO podobieństwa
   nazwy potocznej ("metoda w stu").
 
-RELACJA DO ART. 111 (kasy fiskalne): OBIE metody (art. 84 i 85) SĄ
-  wyraźnie skonstruowane JAKO wyjątek DLA podatników NIEOBJĘTYCH
-  obowiązkiem ewidencjonowania PRZY użyciu kas rejestrujących —
-  ⭐ W PRAKTYCE, WOBEC powszechności OBOWIĄZKU kas fiskalnych PO
-  kolejnych nowelizacjach art. 111, KRĄG podatników REALNIE
-  mogących SKORZYSTAĆ Z art. 84–85 JEST dziś WĄSKI — SPRAWDŹ
-  najpierw, CZY klient W OGÓLE jest zwolniony Z obowiązku KASY
-  (patrz sekcja "KASY FISKALNE" wyżej W tym module), ZANIM
-  zaproponujesz metodę Z art. 84 lub 85 jako ROZWIĄZANIE.
+RELACJA DO ART. 111 (kasy fiskalne): TYLKO metoda z art. 84 jest
+  zastrzeżona DLA podatników NIEOBJĘTYCH obowiązkiem ewidencjonowania
+  na kasie — SPRAWDŹ najpierw, CZY klient jest zwolniony Z obowiązku
+  KASY (patrz sekcja "KASY FISKALNE" wyżej W tym module), ZANIM
+  zaproponujesz art. 84. Art. 85 NIE zawiera tego warunku.
 ```
 
 ⚠️ Sekcja 5 ZAMYKA grupę "szybką" luk peryferyjnych (ETAP 2a). Grupa

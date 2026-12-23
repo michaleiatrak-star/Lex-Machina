@@ -14,7 +14,7 @@
 
 ## Struktura current-state
 
-Kodeks dzieli się na **część ogólną** i **część szczególną**.
+Kodeks dzieli się na **część ogólną**, **część szczególną**, **część wojskową** (od rozdz. XVI) i **część końcową** (od rozdz. XXI).
 
 ### Część ogólna
 

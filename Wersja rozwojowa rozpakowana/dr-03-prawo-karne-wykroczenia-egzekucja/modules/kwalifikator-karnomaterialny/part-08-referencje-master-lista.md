@@ -139,7 +139,7 @@ AKTY PRAWNE (weryfikuj aktualność przed użyciem):
 | Rozbój kwalifikowany | art. 280 §2 KK | z urzędu | 3 lata | 20 lat |
 | Kradzież rozbójnicza | art. 281 KK | z urzędu | 1 rok | 10 lat |
 | Wymuszenie rozbójnicze | art. 282 KK | z urzędu | 1 rok | 10 lat |
-| Wypadek mniejszej wagi (typy z art. 279 § 1, art. 280 § 1 lub art. 281) | art. 283 KK | z urzędu | 3 m-ce | 5 lat |
+| Wypadek mniejszej wagi (typy z art. 279 § 1, art. 280 § 1, art. 281 lub art. 282) | art. 283 KK | z urzędu | 3 m-ce | 5 lat |
 | Oszustwo | art. 286 §1 KK | z urzędu | 6 m-cy | 8 lat |
 | Oszustwo kredytowe | art. 297 §1 KK | z urzędu | 3 m-ce | 5 lat |
 | Oszustwo informatyczne | art. 287 § 1 KK | z urzędu; na szkodę osoby najbliższej — na wniosek (§ 3) | 3 m-ce | 5 lat |
@@ -157,18 +157,18 @@ AKTY PRAWNE (weryfikuj aktualność przed użyciem):
 | Ujawnienie informacji z hackingu/podsłuchu | art. 267 §4 KK | **na wniosek** (§5) | — | 2 lata |
 | Jazda po alkoholu — wykroczenie | art. 87 §1 KW | z urzędu | **areszt 5–30 dni (art. 19 KW)** albo **grzywna nie niższa niż 2 500 zł** | grzywna do 30 000 zł (art. 24 §1a KW) ✅ [VER ELI 2026-08-25] |
 | Jazda w stanie nietrzeźwości | art. 178a §1 KK | z urzędu | — | **3 lata PW** (od 01.10.2023; sankcja JEDNORODNA — bez grzywny i ogr. wolności) ✅ [VER 2026-08-25] |
-| Wypadek drogowy (średni/ciężki) | art. 177 §1 KK | z urzędu | — | 3 lata |
-| Wypadek drogowy ze śmiercią | art. 177 §2 KK | z urzędu | 6 m-cy | 8 lat |
+| Wypadek drogowy (obrażenia z art. 157 § 1) | art. 177 §1 KK | z urzędu | — | 3 lata |
+| Wypadek drogowy ze śmiercią albo ciężkim uszczerbkiem na zdrowiu | art. 177 §2 KK | z urzędu | 6 m-cy | 8 lat |
 | — w nielegalnym wyścigu / w warunkach art. 178d / w czasie zakazu (od 2026-01-29, 2025/1872) | art. 177 §2a KK | z urzędu | 1 rok | 10 lat |
 | Nielegalny wyścig — organizacja/prowadzenie/udział jako kierujący (od 2026-01-29, 2025/1872; definicja art. 115 §26) | art. 178c §1 KK | z urzędu | 3 m-ce | 5 lat |
 | Rażące przekroczenie prędkości + rażące naruszenie innych zasad, narażenie (od 2026-01-29, 2025/1872) | art. 178d KK | z urzędu | 3 m-ce | 5 lat |
-| Posiadanie narkotyków | art. 62 §1 ustawy PN | z urzędu | — | 3 lata |
-| Posiadanie — znaczna ilość | art. 62 §2 ustawy PN | z urzędu | 1 rok | 10 lat |
+| Posiadanie narkotyków | art. 62 ust. 1 ustawy PN | z urzędu | — | 3 lata |
+| Posiadanie — znaczna ilość | art. 62 ust. 2 ustawy PN | z urzędu | 1 rok | 10 lat |
 | Udział w zorganizowanej grupie/związku | art. 258 §1 KK | z urzędu | 6 m-cy | 8 lat |
 | — grupa/związek zbrojny lub terrorystyczny | art. 258 §2 KK | z urzędu | 1 rok | 10 lat |
 | Założenie/kierowanie grupą/związkiem | art. 258 §3 KK | z urzędu | 2 lata | 15 lat |
 | Założenie/kierowanie grupą terrorystyczną | art. 258 §4 KK | z urzędu | 3 lata | 20 lat |
-| Fałszywa faktura (wystawienie/użycie) | art. 271a §1 KK | z urzędu | 6 m-cy | 8 lat |
+| Fałszywa faktura o wartości znacznej, > 200 000 zł (wystawienie/użycie) | art. 271a §1, art. 115 §5 i 7 KK | z urzędu | 6 m-cy | 8 lat |
 | — wartość >5× mienia wielkiej wartości albo stałe źródło dochodu | art. 271a §2 KK | z urzędu | 3 lata | 20 lat |
 | — wartość >10× mienia wielkiej wartości | art. 277a §1 KK | z urzędu | **5 lat** | **25 lat** |
 | Fałsz materialny dokumentu (podrobienie/przerobienie/użycie) | art. 270 §1 KK | z urzędu | 3 m-ce | 5 lat |

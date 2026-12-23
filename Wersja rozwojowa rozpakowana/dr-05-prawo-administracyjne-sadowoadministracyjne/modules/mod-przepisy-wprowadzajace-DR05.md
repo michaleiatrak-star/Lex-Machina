@@ -19,7 +19,7 @@ source_policy: "RZĄD 1 only"
 - Utworzenie WSA w Warszawie i siedzibach dawnych ośrodków zamiejscowych NSA; organizacja, sędziowie, pracownicy (art. 85–96).
 - Sprawy wniesione do NSA przed 1.01.2004 i niezakończone — rozpoznają WSA według PPSA (art. 97).
 - Ocena prawna z orzeczenia NSA sprzed 1.01.2004 wiąże w sprawie WSA i organ (art. 99); ocena z uchwał NSA sprzed tej daty nie wiąże WSA w sprawach z art. 97 (art. 100).
-- Sprawy zakończone przed 1.01.2004: skarga kasacyjna do 31.03.2004 zamiast rewizji nadzwyczajnej (art. 101–102); wznowienie (art. 103); akta (art. 105).
+- Sprawy zakończone przed 1.01.2004: skarga kasacyjna do 31.03.2004 zamiast rewizji nadzwyczajnej (art. 101); przy rewizji już wniesionej — 30 dni od doręczenia postanowienia SN o umorzeniu (art. 102 § 2); wznowienie (art. 103); akta (art. 105).
 - Przejściowo skarga wniesiona bezpośrednio do sądu (art. 98).
 
 Znaczenie dziś: wykładnia mocy wiążącej dawnych orzeczeń i uchwał NSA (art. 99–100) oraz wznowienia spraw sprzed 2004 r.

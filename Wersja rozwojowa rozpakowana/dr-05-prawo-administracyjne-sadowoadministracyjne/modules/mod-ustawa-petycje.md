@@ -25,7 +25,7 @@ Zakres: petycja do organu władzy publicznej w interesie publicznym lub własnym
 ```
 □ Czy żądanie dotyczy interesu publicznego lub własnego podmiotu wnoszącego?
 □ Do kogo kierowana: Sejm / Senat / organ JST / organ administracji rządowej?
-□ Czy petycja jest anonimowa? (pozostawiona bez rozpatrzenia)
+□ Czy petycja jest anonimowa? (brak oznaczenia podmiotu lub adresu — pozostawiona bez rozpatrzenia, art. 7 ust. 1)
 □ Czy toczy się postępowanie w tej samej sprawie (indywidualnej)?
 □ Czy jest pilność — szkoda grożąca w razie bezczynności?
 ```
@@ -39,7 +39,8 @@ Zakres: petycja do organu władzy publicznej w interesie publicznym lub własnym
 ```
 Wniesienie: pisemne lub elektronicznie (BIP organu / ePUAP)
 Termin rozpatrzenia: 3 miesiące od złożenia
-Przedłużenie: o kolejne 3 miesiące z uzasadnieniem (maksymalnie 6 miesięcy łącznie)
+Przedłużenie: okoliczności niezależne od rozpatrującego — do 3 miesięcy od upływu terminu (art. 10 ust. 3)
+Braki z art. 7 ust. 2: wezwanie w 30 dni od złożenia, uzupełnienie w 14 dni; termin biegnie od uzupełnienia
 Odpowiedź: pisemna lub elektronicznie — z uzasadnieniem sposobu rozpatrzenia
 Jawność: organ publikuje petycje i odpowiedzi na BIP
 ```
@@ -47,21 +48,22 @@ Jawność: organ publikuje petycje i odpowiedzi na BIP
 ### Petycja wielokrotna
 
 ```
-Gdy w ciągu 3 miesięcy wpłynęło wiele petycji w tej samej sprawie:
-→ Organ ogłasza na BIP oczekiwanie na dalsze petycje (max 12 miesięcy)
-→ Następnie rozpatruje wszystkie łącznie
+Gdy w ciągu MIESIĄCA od otrzymania petycji wpływają dalsze w tej samej sprawie (art. 11 ust. 1):
+→ Organ ogłasza na BIP oczekiwanie na dalsze petycje (nie dłużej niż 2 miesiące od ogłoszenia, art. 11 ust. 2)
+→ Następnie rozpatruje łącznie; termin 3 miesięcy biegnie od upływu okresu oczekiwania
 ```
 
 ### Petycja vs skarga i wniosek KPA — kwalifikator
 
 ```
 PETYCJA: żądanie w interesie publicznym / własnym / innej osoby (za jej zgodą)
-         → Brak trybu odwoławczego KPA → skarga do WSA na bezczynność
+         → SPOSÓB ZAŁATWIENIA petycji nie może być przedmiotem skargi (art. 13 ust. 2)
+  → skarga do WSA na samą bezczynność: dopuszczalność ustal w CBOSA przed wniesieniem (🟨 nieustalone)
 
-SKARGA KPA (art. 221): krytyka działania organu / zaniedbanie / naruszenie prawa
+SKARGA KPA (art. 221, 227): krytyka działania organu / zaniedbanie / naruszenie prawa
          → Tryb KPA; termin 1 miesiąc na rozpatrzenie
 
-WNIOSEK KPA (art. 221): propozycja ulepszenia, udoskonalenia pracy organu
+WNIOSEK KPA (art. 221, 241): propozycja ulepszenia, udoskonalenia pracy organu
          → Tryb KPA; termin 1 miesiąc na rozpatrzenie
 ```
 
@@ -69,7 +71,7 @@ WNIOSEK KPA (art. 221): propozycja ulepszenia, udoskonalenia pracy organu
 
 ## 4. STRATEGIA, QUALITY GATE, OUTPUT
 
-**Strategia:** Petycja skuteczna przy kwestiach systemowych lub legislacyjnych — nie do rozstrzygnięcia indywidualnej sprawy. Przy braku odpowiedzi — skarga do WSA na bezczynność (art. 3 §2 pkt 8 PPSA).
+**Strategia:** Petycja skuteczna przy kwestiach systemowych lub legislacyjnych — nie do rozstrzygnięcia indywidualnej sprawy. Przy braku odpowiedzi — monit; skarga na bezczynność (art. 3 § 2 pkt 8 PPSA) dopiero po sprawdzeniu dopuszczalności w orzecznictwie. Treści odpowiedzi nie da się zaskarżyć (art. 13 ust. 2).
 
 **Quality gate:** Dane podmiotu wskazane (nie anonimowa)? Organ właściwy? Termin 3 miesięcy — czy minął?
 

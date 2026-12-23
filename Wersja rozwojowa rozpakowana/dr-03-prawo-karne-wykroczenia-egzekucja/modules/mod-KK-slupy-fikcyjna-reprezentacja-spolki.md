@@ -117,9 +117,9 @@ DODATKOWO na odpowiedzialność z:
 ```
 □ Art. 296 KK (nadużycie zaufania przy zarządzaniu majątkiem spółki) —
   do 5 lat, przy szkodzie wielkich rozmiarów do 10 lat
-□ Art. 586-590 KSH (przestępstwa gospodarcze): niezgłoszenie wniosku
-  o upadłość w terminie (art. 586, do 1 roku), podanie fałszywych
-  danych w dokumentach rejestrowych, nieprowadzenie ksiąg rachunkowych
+□ KSH: niezgłoszenie wniosku o upadłość (art. 586, do 1 roku), ogłaszanie lub
+  przedstawianie nieprawdziwych danych (art. 587, do 2 lat; nieumyślnie do 1 roku)
+□ Nieprowadzenie ksiąg rachunkowych — ustawa o rachunkowości, nie KSH
 □ Art. 299 KSH (odpowiedzialność CYWILNA, nie karna) — subsydiarna
   odpowiedzialność członków zarządu wobec wierzycieli przy bezskutecznej
   egzekucji z majątku spółki — to JEST realnym ryzykiem finansowym
@@ -180,11 +180,12 @@ a) organ jest "prawidłowo ukształtowany", ale dla skuteczności czynności
 b) gdy od początku brakuje właściwej reprezentacji osoby prawnej
    (np. osoba w ogóle nie jest/nie była członkiem zarządu)
 ```
-**Powiązanie z art. 17 KSH:** czynności prawne wymagające zgody
-korporacyjnej (uchwały wspólników/rady nadzorczej) dokonane BEZ tej
-zgody — objęte SANKCJĄ BEZSKUTECZNOŚCI ZAWIESZONEJ (nie nieważnością
-bezwzględną), z możliwością potwierdzenia NASTĘPCZO, nawet z MOCĄ
-WSTECZNĄ (art. 17 §2 KSH).
+**Powiązanie z art. 17 KSH:** brak uchwały wspólników, walnego lub rady nadzorczej
+wymaganej przez USTAWĘ → czynność NIEWAŻNA (§ 1), chyba że zgodę wyrażono przed
+oświadczeniem spółki albo do 2 MIESIĘCY po nim — z mocą wsteczną (§ 2). Zgoda wymagana
+wyłącznie przez UMOWĘ LUB STATUT → czynność WAŻNA, odpowiedzialność tylko wewnętrzna (§ 3).
+Działanie osoby bez umocowania jako organu → art. 39 KC: ważność umowy zależy od
+potwierdzenia przez osobę prawną (bezskuteczność zawieszona wprost z ustawy).
 
 **Znaczenie wpisu w KRS (art. 14 i 17 ustawy o KRS):** orzecznictwo SN
 zajmowało się odrębnie kwestią skutków czynności dokonanej przez osobę

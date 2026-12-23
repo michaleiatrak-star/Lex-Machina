@@ -37,6 +37,6 @@
 
 1. Decyzja ZUS (odmowa, uchylenie, nienależne świadczenie) → **odwołanie do Prezesa ZUS** za pośrednictwem ZUS, 14 dni od doręczenia (art. 127 § 1, 129 § 1–2 KPA, t.j. Dz.U. 2025 poz. 1691).
 2. Decyzja Prezesa ZUS → skarga do WSA (art. 28 ust. 3), 30 dni od doręczenia (art. 53 § 1 PPSA), za pośrednictwem organu (art. 54 § 1 PPSA; zmiana brzmienia od 2029-10-01 — sprawdź w ELI).
-3. Sprawy koordynacji (praca za granicą) → wojewoda (art. 16); kontrola sądowoadministracyjna według ogólnych zasad.
+3. Sprawy koordynacji (praca za granicą) → wojewoda ustala stosowanie przepisów o koordynacji i pierwszeństwo, a prawo rozstrzyga ZUS na podstawie informacji wojewody (art. 16); kontrola sądowoadministracyjna według ogólnych zasad.
 
 Typowe spory: rozwiedzeni rodzice (art. 22 vs art. 5 ust. 2a — opieka naprzemienna tylko z orzeczenia sądu); praca rodzica za granicą (art. 8 pkt 4, koordynacja 883/2004); cudzoziemcy po 1 czerwca 2026 r. (aktywność zawodowa, SIO); zwrot „nienależnie pobranego” — badaj, czy była świadomość wprowadzenia w błąd (art. 25 ust. 2 pkt 2) i termin 2 lat (ust. 6).

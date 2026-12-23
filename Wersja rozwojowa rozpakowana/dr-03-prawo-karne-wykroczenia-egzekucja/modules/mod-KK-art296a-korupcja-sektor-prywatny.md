@@ -14,14 +14,13 @@
 
 ```
 START: Czy osoba pełni funkcję kierowniczą w jednostce organizacyjnej
-wykonującej działalność gospodarczą LUB ma, z racji zajmowanego
-stanowiska/pełnionej funkcji, istotny wpływ na podejmowanie decyzji
-związanych z działalnością takiej jednostki?
+wykonującej działalność gospodarczą ALBO pozostaje z nią w stosunku pracy,
+umowy zlecenia lub umowy o dzieło?
 │
 ├─ NIE → to nie jest osoba objęta zakresem podmiotowym art. 296a —
 │  rozważ art. 228 (jeśli funkcja publiczna) zamiast tego przepisu
 │
-└─ TAK → czy PRZYJĘŁA korzyść majątkową/osobistą (lub jej obietnicę)
+└─ TAK → czy ŻĄDAŁA lub PRZYJĘŁA korzyść majątkową/osobistą (lub jej obietnicę)
    W ZAMIAN ZA NADUŻYCIE UPRAWNIEŃ LUB NIEDOPEŁNIENIE OBOWIĄZKÓW,
    MOGĄCE WYRZĄDZIĆ TEJ JEDNOSTCE SZKODĘ MAJĄTKOWĄ LUB STANOWIĄCE CZYN
    NIEUCZCIWEJ KONKURENCJI albo niedopuszczalną czynność preferencyjną
@@ -87,19 +86,12 @@ typ kwalifikowany z §4 wymaga RZECZYWISTEJ szkody znacznej wartości.
 
 ---
 
-## 2. TRYB ŚCIGANIA (art. 296a §6 KK)
+## 2. TRYB ŚCIGANIA
 
 ```
-⛔ ŚCIGANIE NA WNIOSEK pokrzywdzonego (nie z urzędu!) — WYJĄTEK: jeśli
-pokrzywdzonym jest Skarb Państwa, jednostka samorządu terytorialnego
-lub inna osoba prawna prawa publicznego → ściganie Z URZĘDU.
+⛔ ŚCIGANIE Z URZĘDU — art. 296a nie zawiera przepisu o wniosku pokrzywdzonego
+(kończy się na § 5; „§ 6” nie istnieje).
 ```
-
-⚠️ To istotna różnica proceduralna od art. 228-230 (zawsze z urzędu) —
-w typowej sprawie korupcji między dwiema prywatnymi spółkami,
-BEZ WNIOSKU pokrzywdzonej spółki postępowania nie wszczyna się z
-urzędu — częsty błąd praktyczny przy zawiadomieniach kierowanych
-bezpośrednio do prokuratury bez zadbania o formalny wniosek.
 
 ---
 
@@ -107,7 +99,7 @@ bezpośrednio do prokuratury bez zadbania o formalny wniosek.
 
 | Czyn | Przepis | Zagrożenie | Tryb ścigania |
 |---|---|---|---|
-| Łapownictwo menadżerskie bierne | art. 296a §1 | 3 m-ce – 5 lat | na wniosek (wyjątek: Skarb Państwa/JST — z urzędu) |
+| Łapownictwo menadżerskie bierne | art. 296a §1 | 3 m-ce – 5 lat | z urzędu |
 | Łapownictwo menadżerskie czynne | art. 296a §2 | 3 m-ce – 5 lat | j.w. |
 | Wypadek mniejszej wagi | art. 296a §3 | grzywna/ogr. wolności/do 2 lat | j.w. |
 | Szkoda znacznej wartości | art. 296a §4 | 6 m-cy – 8 lat | j.w. |

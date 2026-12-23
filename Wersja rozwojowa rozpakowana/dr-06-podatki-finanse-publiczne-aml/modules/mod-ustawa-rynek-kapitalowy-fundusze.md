@@ -20,13 +20,13 @@
 ## 1. CORE
 
 ### Zakres
-Fundusze inwestycyjne (FIO, SFIO, FIZ, ASI), TFI, rynek kapitałowy (GPW, Catalyst), obligacje korporacyjne i komunalne, obrót instrumentami finansowymi (MiFID II), oferta publiczna (prospekt emisyjny), insider trading, AIFMD II (implementacja 2024).
+Fundusze inwestycyjne (FIO, SFIO, FIZ, ASI), TFI, rynek kapitałowy (GPW, Catalyst), obligacje korporacyjne i komunalne, obrót instrumentami finansowymi (MiFID II), oferta publiczna (prospekt emisyjny), insider trading, AIFMD II (dyrektywa (UE) 2024/927 — stan wdrożenia sprawdź w ELI).
 
 ### Akty
 
 | Akt | Dz.U. | Uwaga |
 |---|---|---|
-| Ustawa o funduszach inwestycyjnych | Dz.U. 2026 poz. 1665 t.j. ze zm. | AIFMD II — implementacja 2024 |
+| Ustawa o funduszach inwestycyjnych | Dz.U. 2026 poz. 1665 t.j. ze zm. | AIFMD, UCITS; AIFMD II — sprawdź przepisy wdrażające |
 | Ustawa o obrocie instrumentami finansowymi | Dz.U. 2024 poz. 722 t.j. ze zm. — weryfikuj | MiFID II |
 | Ustawa o ofercie publicznej | Dz.U. 2025 poz. 592 t.j. ze zm. — weryfikuj | Rozp. Prospektowy UE 2017/1129 |
 | Ustawa o obligacjach | Dz.U. 2025 poz. 1667 t.j. ze zm. (POPRAWKA 2026-07-02g) | zastępuje nieaktualny 2022.2218 |
@@ -57,55 +57,16 @@ ASI (Alternatywna Spółka Inwestycyjna):
 ## 3. OBLIGACJE KORPORACYJNE — ZASADY ABSOLUTNE
 
 ```
-⚠️⚠️ POPRAWIONE 2026-08-12 (na żądanie użytkownika) — POPRZEDNIA
-  wersja tej sekcji BYŁA ZNACZĄCO UPROSZCZONA/NIEDOKŁADNA (twierdziła
-  "próg 2,5 mln EUR + wyjątek <150 osób LUB <1 mln EUR" — TO NIE
-  ODDAWAŁO rzeczywistej, WIELOPOZIOMOWEJ struktury progów)
-
-⭐⭐⭐ RZECZYWISTA, WIELOPOZIOMOWA STRUKTURA (Rozporządzenie Prospektowe
-  UE 2017/1129 + ustawa o ofercie publicznej, art. 3/37a/37b):
-  → PONIŻEJ 1 MLN EUR (łącznie z ofertami z OSTATNICH 12 miesięcy):
-    Rozporządzenie UE W OGÓLE NIE MA zastosowania (art. 1 ust. 3) —
-    ANI prospekt, ANI unijny wymóg dokumentu — ⭐ ALE Polska
-    SKORZYSTAŁA z opcji narodowej: DLA ofert 100 000-1 000 000 EUR
-    WYMAGANY jest UPROSZCZONY "dokument informacyjny" (art. 37a
-    ustawy o ofercie) — NIE prospekt, NIE memorandum — LŻEJSZY
-    dokument z podstawowymi informacjami o emitencie/papierach
-  → 1 MLN — do progu KRAJOWEGO (⚠️ patrz "REFORMA 2026" niżej):
-    WYMAGANE memorandum INFORMACYJNE (art. 37b) — OBSZERNIEJSZY
-    dokument NIŻ art. 37a, ALE NADAL NIE pełny prospekt
-  → POWYŻEJ progu krajowego: PEŁNY PROSPEKT wymagany, ZATWIERDZANY
-    przez KNF lub właściwy organ UE
-
-⭐⭐ WYJĄTEK "150 OSÓB" — NIEZALEŻNY od WARTOŚCI oferty: JEŚLI oferta
-  SKIEROWANA jest DO MNIEJ niż 150 ADRESATÓW (Z WYŁĄCZENIEM
-  inwestorów KWALIFIKOWANYCH) — ANI prospekt, ANI memorandum, ANI
-  dokument art. 37a NIE SĄ wymagane, NIEZALEŻNIE OD wartości oferty
-  — ⚠️ WAŻNE zastrzeżenie: PRZY KOLEJNYCH ofertach W OKRESIE 12
-  miesięcy NALEŻY SUMOWAĆ łączną LICZBĘ adresatów — JEŚLI PRZEKROCZY
-  149 osób ŁĄCZNIE, powstaje OBOWIĄZEK publikacji memorandum
-  — ⭐ JEDYNY BEZWZGLĘDNY wyjątek: oferta DO JEDNEGO inwestora NIGDY
-  nie jest "ofertą PUBLICZNĄ" w ogóle
-
-⭐⭐⭐ ⚡ REFORMA 2026 — "LISTING ACT" (BARDZO ŚWIEŻA, weszła W ŻYCIE
-  **5 CZERWCA 2026 R.**, ok. 2 MIESIĄCE przed tą weryfikacją):
-  → CEL: UJEDNOLICENIE dotychczasowej, DWUPOZIOMOWEJ struktury
-    (dokument informacyjny + memorandum) W JEDEN, PROSTSZY próg
-  → NOWY art. 3 ust. 2 lit. b Rozporządzenia Prospektowego: UNIJNY
-    pułap PODNIESIONY do **12 MLN EUR** (znacząco WYŻEJ niż
-    wcześniejszy, NIŻSZY unijny domyślny próg)
-  → ⚠️ PAŃSTWA członkowskie MOGĄ jednak ZAOSTRZYĆ ten unijny pułap —
-    Polska ROZWAŻAŁA (wg doniesień z PARP) OGRANICZENIE do **PONIŻEJ
-    5 MLN EUR** na EMITENTA/oferującego w OKRESIE 12 miesięcy — ⚠️⚠️
-    NIE ZWERYFIKOWANO W TEJ SESJI, czy TA konkretna wartość (5 mln
-    EUR) ZOSTAŁA już OSTATECZNIE WDROŻONA W polskiej ustawie o
-    ofercie, CZY POZOSTAJE jeszcze na etapie PROJEKTU/ROZWAŻAŃ UKNF
-    — SPRAWDŹ AKTUALNY stan WDROŻENIA przed cytowaniem KONKRETNEGO
-    progu w sprawie
-  → PRAKTYCZNY SKUTEK docelowy: PONIŻEJ nowego, JEDNOLITEGO progu —
-    WYSTARCZY JEDEN, ujednolicony dokument INFORMACYJNY (zamiast
-    obecnego rozróżnienia dokument/memorandum), BEZ obowiązku
-    ZATWIERDzania przez KNF
+Progi oferty publicznej (łącznie z ofertami z 12 miesięcy; ustawa o ofercie, t.j. Dz.U. 2025 poz. 592):
+  → 100 000 – poniżej 1 000 000 EUR: dokument informacyjny (art. 37a) — nie prospekt
+  → 1 000 000 – poniżej 5 000 000 EUR: memorandum informacyjne (art. 37b ust. 1–2)
+  → od 5 000 000 EUR: prospekt zatwierdzony przez KNF albo właściwy organ UE
+  → Mniej niż 150 adresatów innych niż kwalifikowani na państwo: bez prospektu (art. 1 ust. 4
+    lit. b rozp. 2017/1129); gdy liczba adresatów z 12 miesięcy przekroczy 149 — memorandum
+    z art. 38b (art. 3 ust. 1a ustawy)
+  → Listing Act (rozp. (UE) 2024/2809): od 5.06.2026 pułap unijny 12 mln EUR z opcją krajową
+    5 mln EUR. Nowelizacje ustawy o ofercie po t.j. nie zmieniły art. 37a–37b — relację progów
+    krajowych do nowego art. 3 ust. 2 rozporządzenia sprawdź w konkretnej sprawie
 
 Zgromadzenie obligatariuszy — **Rozdział 5, art. 46-73**, RZĄD 1 ELI:
   → art. 46: reprezentuje wszystkich obligatariuszy danej serii / danego kodu;
@@ -126,72 +87,18 @@ Zgromadzenie obligatariuszy — **Rozdział 5, art. 46-73**, RZĄD 1 ELI:
   wykupu: przesłanki natychmiastowego/przedterminowego wykupu są uregulowane
   odrębnie, m.in. w art. 74 i nast.
 
-⭐⭐⭐ INSIDER TRADING — ROZBUDOWANE 2026-08-12, na żądanie użytkownika
-(POPRZEDNIA wersja BYŁA jednozdaniowa I zawierała BŁĄD — cytowała
-art. 154 jako PODSTAWĘ sankcji karnej):
-
-```
-⚠️ NAPRAWIONY BŁĄD: art. 154 ustawy O obrocie TO PRZEPIS
-  DEFINICYJNY (określa, CZYM jest "INFORMACJA poufna"), NIE
-  podstawa SANKCJI karnej — SAME sankcje ZNAJDUJĄ SIĘ W ZUPEŁNIE
-  innych artykułach (180 I 181), Z ODESŁANIEM do UNIJNEGO
-  Rozporządzenia MAR (596/2014)
-
-⭐⭐⭐ DWA ODRĘBNE CZYNY ZABRONIONE — RÓŻNE sankcje:
-  1) ART. 181 u.o.i.f. — WYKORZYSTANIE informacji poufnej (WBREW
-     zakazowi Z art. 14 lit. a Rozporządzenia MAR): grzywna DO
-     **5 000 000 ZŁ** ALBO kara pozbawienia WOLNOŚCI OD 3 MIESIĘCY
-     DO **5 LAT**, ALBO OBIE kary ŁĄCZNIE — ⭐ TO NAJSUROWSZA sankcja
-     W CAŁYM katalogu
-  2) ART. 180 u.o.i.f. — UJAWNIENIE informacji poufnej: grzywna DO
-     **2 000 000 ZŁ** ALBO kara pozbawienia WOLNOŚCI DO **4 LAT**,
-     ALBO OBIE kary łącznie — ⭐ NIŻSZA sankcja NIŻ za samo
-     WYKORZYSTANIE, ALE NADAL POWAŻNA
-
-⭐⭐ DEFINICJA INFORMACJI POUFNEJ (art. 154 u.o.i.f., Z odwołaniem
-  DO art. 7 Rozporządzenia MAR): informacje OKREŚLONE W sposób
-  PRECYZYJNY, dotyczące BEZPOŚREDNIO LUB pośrednio jednego LUB
-  kilku instrumentów FINANSOWYCH/emitentów, KTÓRE NIE zostały
-  przekazane DO publicznej wiadomości, A MOGŁYBY W istotny SPOSÓB
-  wpłynąć NA ich cenę — ⭐ ROZSZERZENIE dla OSÓB realizujących
-  ZLECENIA klientów: informacje PRZEKAZANE przez klienta O jego
-  zleceniach W TRAKCIE realizacji RÓWNIEŻ się KWALIFIKUJĄ
-
-⭐⭐ ROZRÓŻNIENIE "INSIDER PIERWOTNY" vs "WTÓRNY" (art. 156 ust. 1
-  pkt 1 u.o.i.f.): INSIDER PIERWOTNY — osoba posiadająca INFORMACJĘ
-  poufną W ZWIĄZKU z pełnieniem FUNKCJI w organach SPÓŁKI,
-  posiadaniem AKCJI/udziałów, LUB w związku Z zatrudnieniem/
-  wykonywaniem ZAWODU/umową zlecenia — NIE MOŻE JEJ wykorzystywać —
-  ⭐ REKOMENDOWANIE lub NAKŁANIANIE innych DO transakcji NA
-  podstawie takiej informacji (art. 156 ust. 2 pkt 2) — RÓWNIEŻ
-  ZABRONIONE, sankcjonowane ANALOGICZNIE (grzywna DO 2 mln zł, kara
-  DO 3 lat, LUB OBIE)
-
-⭐⭐ DODATKOWE, ROZSZERZONE konsekwencje (poza karą główną):
-  → KARY FINANSOWE administracyjne KNF (RÓWNOLEGŁE do
-    odpowiedzialności KARNEJ) — MOGĄ sięgać DO 5 MLN EUR DLA osób
-    fizycznych ORAZ DO 15% ROCZNYCH przychodów DLA firm
-  → ZAKAZ zajmowania STANOWISK w organach SPÓŁEK giełdowych —
-    MOŻLIWY do orzeczenia PRZEZ sąd
-  → PRZEPADEK środków UZYSKANYCH w wyniku NIELEGALNYCH transakcji
-
-⭐ ŚCIEŻKA POSTĘPOWANIA: GŁÓWNYM źródłem POSTĘPOWAŃ karnych JEST
-  analiza DOKONANA przez KNF NA podstawie danych OD firm
-  inwestycyjnych LUB GPW — PO przeprowadzeniu postępowania
-  WYJAŚNIAJĄCEGO — Przewodniczący KNF MOŻE złożyć ZAWIADOMIENIE o
-  podejrzeniu POPEŁNIENIA przestępstwa DO prokuratury
-
-Potwierdzone w 7+ zgodnych źródeł, w tym akademickich (tbsp.wpia.
-uj.edu.pl, gov.pl [Rząd 1, publikacja naukowa]) i praktyki prawniczej
-(kkz.com.pl [wrzesień 2025, Z dosłownym cytatem art. 180/181],
-lexfocus.pl [luty 2025], przestepstwagieldowe.pl, tradersarea.pl [×2]).
-```
-
-Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO KNF (Rząd 1,
-Q&A "Oferty publiczne o wartości poniżej 5.000.000 euro") oraz PARP
-[×2, z omówieniem reformy Listing Act i DOKŁADNĄ datą 5.06.2026],
-seg.org.pl [Stowarzyszenie Emitentów Giełdowych, ×2], ck-legal.pl,
-prawainwestora.pl.
+INFORMACJE POUFNE I MANIPULACJA — sankcje karne (ustawa o obrocie, t.j. Dz.U. 2024 poz. 722):
+  → art. 181 ust. 1 — wykorzystanie informacji poufnej (art. 14 lit. a MAR): grzywna do 5 000 000 zł
+    albo 3 miesiące – 5 lat, albo obie kary
+  → art. 180 — ujawnienie (art. 14 lit. c MAR): grzywna do 2 000 000 zł albo do 4 lat, albo obie
+  → art. 182 — rekomendowanie lub nakłanianie (art. 14 lit. b MAR): grzywna do 2 000 000 zł albo
+    do 4 lat, albo obie
+  → art. 183 — manipulacja (art. 15 MAR): grzywna do 5 000 000 zł albo 3 miesiące – 5 lat, albo
+    obie (ust. 1); porozumienie w celu manipulacji: grzywna do 2 000 000 zł (ust. 2)
+  ⛔ Definicja informacji poufnej i zakazy wynikają wprost z rozp. (UE) 596/2014 (art. 7, 8, 14,
+    15). Art. 154 i 156 ustawy o obrocie nie obowiązują — nie powołuj ich.
+  → Sankcje administracyjne KNF — równolegle; podstawę i górną granicę odczytaj z ustawy o obrocie,
+    ustawy o ofercie i art. 30 MAR
 ```
 
 ---
@@ -213,13 +120,13 @@ wyłączeniem tajemnicy zawodowej.
 
 ## 5. QUALITY GATE / OUTPUT
 
-**Quality gate:** Obligacje: Dz.U. 2025 poz. 1667 t.j. i Rozdział 5 art. 46-73 zweryfikowane w RZĄD 1 ELI 2026-08-28. Aktualne Dz.U. pozostałych aktów zweryfikowane? AIFMD II (transpozycja 2024) uwzględniona? Wymogi ESG (SFDR) sprawdzone?
+**Quality gate:** Publikatory i nowelizacje sprawdzone w ELI? Próg oferty i liczba adresatów z 12 miesięcy? Podstawa sankcji z art. 180–183, nie 154/156? Wymogi ESG (SFDR) sprawdzone?
 
 **Output:** Kwalifikacja (typ funduszu / instrument) → wymogi regulacyjne → nadzór KNF → ryzyka → rekomendacja.
 
 **Powiązania:** `mod-prawo-bankowe-KNF-BFG` | `mod-ustawa-AML-instytucje-obowiazkowe` | `dr-11` → `mod-AI-Act-framework`
 
 **Źródła:**
-- Fundusze: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241034
+- Fundusze: https://eli.gov.pl/eli/DU/2026/1665/ogl
 - KNF (nadzór): https://knf.gov.pl
 - ESMA (regulacje UE): https://www.esma.europa.eu

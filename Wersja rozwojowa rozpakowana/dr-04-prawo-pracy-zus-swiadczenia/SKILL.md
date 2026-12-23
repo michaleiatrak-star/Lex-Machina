@@ -1,6 +1,6 @@
 ---
 name: dr-04-prawo-pracy-zus-swiadczenia
-version: "3.91"
+version: "3.100"
 description: "Prawo pracy, ZUS i świadczenia: KP, zatrudnienie, rozwiązanie stosunku pracy, ubezpieczenia społeczne, emerytury, renty, KRUS, PFRON i pomoc społeczna."
 dependencies:
   requires:
@@ -80,7 +80,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   odpowiednia praca / bezrobotny
   ✅ ZAKTUALIZOWANO: ustawa o promocji zatrudnienia UCHYLONA 01.06.2025,
   definicje przeniesione bez zmiany substancji do art. 2 pkt 1/14/16 ustawy
-  o rynku pracy i służbach zatrudnienia (Dz.U. 2025 poz. 620). NOWOŚĆ:
+  o rynku pracy i służbach zatrudnienia (t.j. Dz.U. 2026 poz. 1575). NOWOŚĆ:
   rolnicy >2 ha przeliczeniowe bez stałych dochodów mogą się rejestrować
   jako bezrobotni; nowa kategoria "osoby bierne zawodowo" (emeryci,
   studenci, urlop wychowawczy — objęci wsparciem PUP, nie są bezrobotnymi)

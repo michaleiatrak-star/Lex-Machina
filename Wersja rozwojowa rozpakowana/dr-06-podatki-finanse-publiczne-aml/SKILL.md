@@ -1,6 +1,6 @@
 ---
 name: dr-06-podatki-finanse-publiczne-aml
-version: "3.99.44"
+version: "3.99.53"
 description: "Podatki, finanse publiczne i AML: Ordynacja podatkowa, PIT, CIT, VAT, akcyza, cło, KAS, finanse publiczne i obowiązki przeciwdziałania praniu pieniędzy."
 dependencies:
   requires:
@@ -243,9 +243,8 @@ audytu pokrycia działami. Domknięto luki priorytetu P2:
   art. 33 (⛔ termin **10 DNI** w modelu standardowym — NIE 25. dzień),
   ⭐ art. 33a w pełnym ujęciu (warunki łączne, ⛔ skutek uboczny:
   obowiązek rozliczeń MIESIĘCZNYCH — konflikt z metodą kasową;
-  mechanizm trzystopniowy: okno korekty **4 miesiące** → utrata prawa
-  + odsetki → ⛔ **fakultatywna** decyzja o pozbawieniu prawa na
-  **36 miesięcy**), art. 33b, art. 34–40; Dział VIII rozdz. 3
+  mechanizm dwustopniowy: okno korekty **4 miesiące** → utrata prawa
+  + odsetki; dawna sankcja 36 miesięcy z ust. 9–12 jest UCHYLONA), art. 33b, art. 34–40; Dział VIII rozdz. 3
   (art. 45–82a) w ujęciu NAWIGACYJNYM z ⛔ **dwoma alertami**:
   (a) art. 51/próg 22 EUR — zwolnienie dla małych przesyłek zniesione
   na poziomie unijnym od 1.07.2021 (pakiet e-commerce), opracowania
@@ -303,21 +302,21 @@ Domknięto luki priorytetu P1:
   z terminem 2 miesięcy + charakter czynności materialno-technicznej
   i konsekwencja dla wyboru środka zaskarżenia; art. 97 VAT-UE
   i efekt kaskadowy na stawkę 0% przy WDT), Dział X rozdz. 4
-  (art. 103–105d: termin 25. dnia, ⛔ **PAKIET PALIWOWY — 5 DNI**
-  z art. 103 ust. 5a, art. 103a/103b, ⭐ kaucja gwarancyjna
-  art. 105b + ostrzeżenie zał. 13 vs zał. 15), Dział IV rozdz. 3
+  (art. 103–105a: termin 25. dnia, ⛔ **PAKIET PALIWOWY — 5 DNI**
+  albo CHWILA PRZEMIESZCZENIA z art. 103 ust. 5a, art. 103a/103b,
+  odpowiedzialność solidarna art. 105a; art. 105b–105d UCHYLONE), Dział IV rozdz. 3
   (art. 21 metoda kasowa — rozróżnienie od rozliczenia kwartalnego,
   art. 86 ust. 10e u nabywcy, wyjątki WNT/import usług), Dział II
   rozdz. 4 (art. 14 remanent likwidacyjny — sprzężenie z art. 91
   ust. 4–6 i ze zwrotem ulgi na kasę, zwolnienie 12-miesięczne,
-  checklist likwidacyjny, ⚠️ MONITORUJ projekt UD314 — zapowiedziana
-  likwidacja VAT-S1M/VAT-S1K)
+  checklist likwidacyjny, od 1.01.2027 bez odrębnej informacji
+  o spisie z natury — Dz.U. 2026 poz. 1270)
 - `mod-VAT-platnicy-egzekucja-kasy-trojstronne.md` (NOWY) —
-  Dział III (art. 18 + art. 106c/106e ust. 1 pkt 20/106g ust. 2:
+  Dział III (art. 18 + art. 106c/106e ust. 1 pkt 20/106gc ust. 3 i 6:
   ⭐⭐⭐ komornik i organ egzekucyjny jako PŁATNIK, podatnikiem
   pozostaje DŁUŻNIK; odliczenie u nabywcy i ryzyko art. 88 ust. 3a
   pkt 2 przy nieruchomości; wątek KSeF), Dział XI rozdz. 3 w warstwie
-  USTAWOWEJ (art. 111 ust. 2 — utrata 30% odliczenia; ust. 4–5 ulga;
+  USTAWOWEJ (art. 111 ust. 2 — dodatkowe zobowiązanie 30%; ust. 4–5 ulga;
   ust. 6 zwrot ulgi w okresie 3 lat; ust. 6ka kara 300 zł; art. 111b),
   Dział XII rozdz. 8 (art. 135–138 procedura uproszczona — warunki
   łączne, ⛔ organizator transportu, CZTERY obowiązkowe elementy
@@ -523,7 +522,7 @@ przez cross-reference, bez duplikacji treści).
               (dodany 2026-08-12, iteracja VII: Dział VII w całości
                [art. 26a, 33, 33a, 33b, 34-40] + Dział VIII rozdz. 3
                [art. 45-82a, nawigacyjnie]. ⛔ Alerty: termin 10 dni,
-               sankcja 36 miesięcy [fakultatywna], zniesienie progu
+               sankcja 36 miesięcy UCHYLONA, zniesienie progu
                22 EUR od 1.07.2021, TSUE ws. art. 52)
   [✓] NOWY  mod-VAT-WIS-tryb-i-ochrona
               (dodany 2026-08-12, iteracja VII: art. 42a-42i — domyka

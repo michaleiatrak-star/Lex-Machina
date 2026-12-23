@@ -7,7 +7,7 @@
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Weryfikacja:** snapshot PDF 04.10.2026 (SHA-256 zgodny z `references/prrestr/metadata.json`); status t.j. „obowiązuje” potwierdzony w ELI 08.10.2026 ✅ [VER: isap_lookup DU/2015/978 → DU/2026/533, 2026-10-08]
 **Zmiany po t.j. w tym zakresie:** brak (późniejsze nowelizacje dotyczą art. 4 i 156 → `references/insolvency/wersje-i-przepisy-przejsciowe.md`). Art. 209 ust. 1 ze zmianą z DU/2025/1172 (odnośnik 51 t.j.) — ujęty w t.j.
-**ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 201 --verify-online`. Zażalenie przysługuje **tylko gdy ustawa tak stanowi** (200 ust. 1); termin **tydzień** (201 ust. 1), wyjątkowo dwa tygodnie przy umorzeniu (327 ust. 3). Brak skargi kasacyjnej i wznowienia (202).
+**ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 201 --verify-online`. Zażalenie przysługuje **tylko gdy ustawa tak stanowi** (200 ust. 1); termin **tydzień** (201 ust. 1), wyjątkowo dwa tygodnie w przedmiocie zatwierdzenia układu (165 ust. 7) i przy umorzeniu (327 ust. 3). Brak skargi kasacyjnej i wznowienia (202).
 
 ---
 
@@ -111,7 +111,7 @@
 | 2 tygodnie / tydzień / tydzień | opinia organu pomocy; zmienione propozycje; zmieniony plan | art. 204–205 |
 | > 15% | umorzenie PPU | art. 326 ust. 1 |
 | > 30 dni opóźnienia | domniemanie utraty zdolności (PU, sanacja) | art. 326 ust. 2 |
-| 2 tygodnie | zażalenie na umorzenie | art. 327 ust. 3 |
+| 2 tygodnie | zażalenie na umorzenie; zażalenie w przedmiocie zatwierdzenia układu | art. 327 ust. 3; 165 ust. 7 |
 | tydzień od zgromadzenia | uproszczony wniosek sanacyjny | art. 328 ust. 1 |
 | 30 dni od umorzenia sanacji | wstąpienie wierzyciela do sprawy o bezskuteczność | art. 333 ust. 1 |
 | termin zażalenia | uproszczony wniosek o upadłość | art. 334 ust. 1 |

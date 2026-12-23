@@ -89,10 +89,13 @@
   delegacja (dotychczasowe rozporządzenie z art. 33b ust. 5 — wzory
   VAT-IM — traci moc, art. 6 noweli). Deklaracje za okresy sprzed
   2026-11-18 — przepisy dotychczasowe (art. 2 noweli).
-⭐ art. 34–37 — decyzje organu celnego, korekty, zabezpieczenia.
-⭐ art. 38–40 — odpowiednie stosowanie przepisów celnych; zwrot podatku
-  nienależnie pobranego. ⛔ Zweryfikuj zakres odesłania w ISAP przed
-  budowaniem argumentacji na przepisach UKC.
+⭐ art. 34 — decyzja w innych przypadkach (ust. 1, 1a); odwołanie do
+  dyrektora IAS za pośrednictwem naczelnika UCS (ust. 3), zakres
+  odesłania do UKC, Prawa celnego i OP — ust. 4. Art. 35–36 uchylone.
+⭐ art. 37 — zapłata w 10 DNI od doręczenia decyzji (ust. 1); odsetki
+  50 % albo 150 % stawki (ust. 1aa–1ab).
+⛔ art. 40 — nadpłacony podatek importowy NIE podlega zwrotowi, jeżeli
+  pomniejszył podatek należny.
 ```
 
 ### ⭐⭐⭐ PROCEDURA UPROSZCZONA (art. 33a) — rozliczenie w JPK_V7
@@ -111,26 +114,29 @@
     w brzmieniu od 2026-11-18, 2026/1446: dokumentu już się nie składa)
   □ przedstawienie naczelnikowi urzędu celno-skarbowego zaświadczeń
     o BRAKU ZALEGŁOŚCI we wpłatach należnych podatków oraz składek
-    na ubezpieczenie społeczne (⭐ zaświadczenia mają ograniczony
-    okres ważności — w praktyce ok. 6 miesięcy; zweryfikuj aktualny
-    wymóg, bo bywa zastępowany OŚWIADCZENIEM)
-  □ zawiadomienie/wniosek do naczelnika UCS o zamiarze stosowania
-    art. 33a
-  □ ⭐ ALTERNATYWA: status **AEO** (upoważniony przedsiębiorca,
-    art. 38 UKC) albo pozwolenie na stosowanie uproszczeń celnych
-    (art. 166 UKC — zgłoszenie uproszczone / wpis do rejestru
-    zgłaszającego) — daje łagodniejszy reżim
+    na ubezpieczenie społeczne przekraczających 3 % (odrębnie z każdego
+    tytułu), wydanych nie wcześniej niż 6 miesięcy przed importem
+    (ust. 2 pkt 1), albo OŚWIADCZEŃ tej samej treści pod rygorem
+    odpowiedzialności karnej (ust. 2a–2b)
+  □ zgłoszenia celne dokonywane przez PRZEDSTAWICIELA bezpośredniego
+    lub pośredniego (ust. 2 pkt 3)
+  □ ⭐ z warunku przedstawiciela (i tylko z niego) zwalnia status **AEO**
+    (art. 38 UKC) albo pozwolenie na uproszczenie z art. 166 oraz
+    art. 182 UKC (ust. 2d)
+  □ odrębnego zawiadomienia o zamiarze stosowania art. 33a ustawa nie
+    wymaga (ust. 2 pkt 2 i ust. 4 uchylone)
 
 ⛔⛔ SKUTEK UBOCZNY, KTÓRY BYWA POMIJANY: skorzystanie z art. 33a
-  wiąże się z obowiązkiem rozliczania VAT **MIESIĘCZNIE** — dla firmy
-  na kwartałach oznacza to trwałą zmianę rytmu sprawozdawczego.
+  wiąże się z obowiązkiem rozliczania VAT **MIESIĘCZNIE** (art. 99
+  ust. 3a pkt 3) — powrót do kwartałów nie wcześniej niż po 12 miesiącach
+  od ostatniego miesiąca kwartału, w którym był import (art. 99 ust. 4a).
   ⭐ SPRZĘŻENIE: to jest realny konflikt z art. 21 (metoda kasowa)
   i art. 99 ust. 2–3 → `mod-VAT-rejestracja-zaplata-metoda-kasowa-
   likwidacja.md`, sekcja 6c. Doradzając art. 33a małemu podatnikowi,
   policz koszt utraty kwartalnego rozliczenia.
 ```
 
-### ⛔⛔ SANKCJA ZA NIEROZLICZENIE — MECHANIZM DWUSTOPNIOWY
+### ⛔⛔ SKUTKI NIEROZLICZENIA — KOREKTA, POTEM UTRATA PRAWA DLA ZGŁOSZENIA
 
 ```
 ⭐ KROK 1 — OKNO NAPRAWCZE: gdy podatnik nie rozliczył w całości
@@ -146,19 +152,13 @@
 
 ⛔ KROK 2 — UTRATA PRAWA: po bezskutecznym upływie terminu podatnik
   TRACI prawo do rozliczania w deklaracji podatku z tego zgłoszenia
-  celnego → obowiązek ZAPŁATY kwoty podatku WRAZ Z ODSETKAMI.
+  celnego → obowiązek ZAPŁATY kwoty podatku WRAZ Z ODSETKAMI (ust. 7).
+  ⛔ Zapłata obciąża SOLIDARNIE przedstawiciela bezpośredniego lub
+  pośredniego (ust. 8), chyba że działa dla podatnika z AEO albo
+  z pozwoleniem z art. 166 oraz art. 182 UKC (ust. 8a).
 
-⛔⛔ KROK 3 — SANKCJA SYSTEMOWA (najdotkliwsza): naczelnik urzędu
-  celno-skarbowego może w drodze decyzji POZBAWIĆ podatnika prawa
-  do korzystania z procedury uproszczonej na okres **36 MIESIĘCY**,
-  licząc od okresu rozliczeniowego następującego po miesiącu
-  doręczenia decyzji.
-  ⭐ DECYZJA MA CHARAKTER FAKULTATYWNY („może") — to jest KLUCZOWY
-  punkt zaczepienia obrony: należy wykazać okoliczności przemawiające
-  za odstąpieniem (incydentalność, brak uszczuplenia, natychmiastowa
-  korekta). ⛔ Zweryfikuj aktualne brzmienie i linię orzeczniczą
-  w orzeczenia.nsa.gov.pl przez `orzeczenia-sadowe-v2`.
-  ⭐ Decyzja → odwołanie 14 dni (Ordynacja) → `mod-OP-ordynacja-podatkowa`.
+⭐ POZBAWIENIE PRAWA DO PROCEDURY NA 36 MIESIĘCY — już NIE obowiązuje
+  (art. 33a ust. 9–12 uchylone); nie powoływać i nie straszyć klienta.
 
 ⭐ KOREKTA PO ZAPŁACIE: gdy podatnik zapłacił podatek organowi celnemu
   (z uwagi na niedochowanie wymogów), a wykazał go też w deklaracji —
@@ -199,6 +199,8 @@
   □ towarów objętych procedurą USZLACHETNIANIA CZYNNEGO
   □ towarów objętych ODPRAWĄ CZASOWĄ z całkowitym zwolnieniem
     od należności celnych przywozowych
+  □ (pkt 11) towarów w przesyłkach do 150 EUR rozliczanych w IOSS — gdy
+    przy imporcie podano organowi celnemu ważny numer IOSS
   □ towarów POWRACAJĄCYCH z państwa trzeciego, zwolnionych od cła,
     dokonywany przez podatnika, który wcześniej te towary wywiózł
     (⭐ tzw. powrotny przywóz — częste przy reklamacjach i targach)
@@ -210,11 +212,10 @@
   — zweryfikuj w ISAP przy konkretnej sprawie)
 
 ⛔⛔ art. 51 — PRZESYŁKI O MAŁEJ WARTOŚCI (historycznie: równowartość
-  **22 EUR**) — ⚠️⚠️ **STATUS WYMAGA BEZWZGLĘDNEJ WERYFIKACJI**:
+  **22 EUR**) — ⛔ **UCHYLONY** (t.j. 2026/1263), zwolnienia nie ma:
   pakiet VAT e-commerce zniósł na poziomie unijnym zwolnienie dla
   małych przesyłek (usunięcie tytułu IV dyrektywy 2009/132/WE
-  **z dniem 1 lipca 2021 r.**). ⛔ NIE POWOŁUJ progu 22 EUR bez
-  sprawdzenia aktualnego statusu art. 51 w ISAP — dostępne opracowania
+  **z dniem 1 lipca 2021 r.**). ⛔ NIE POWOŁUJ progu 22 EUR — opracowania
   opisujące ten próg pochodzą sprzed reformy i są mylące.
   ⭐ W miejsce zniesionego zwolnienia weszła **IOSS** dla przesyłek
   ≤150 EUR → `mod-VAT-podatek-od-towarow-i-uslug.md` (OSS/IOSS)
@@ -249,7 +250,9 @@
   organizacji charytatywnych, dla osób niepełnosprawnych, próbki,
   materiały reklamowe, dokumenty, wyposażenie naukowe, paliwo
   w standardowych zbiornikach).
-⭐ art. 81–82a — delegacje i zwolnienia rozporządzeniowe.
+⭐ art. 81 — zwolnienia z art. 47–80 tylko wtedy, gdy zastosowano zwolnienie
+  od CŁA (wyjątki: art. 56 i art. 74 ust. 1 pkt 19).
+⭐ art. 82–82a — delegacje i zwolnienia rozporządzeniowe.
   ⭐⭐ AKT WYKONAWCZY KLUCZOWY: rozporządzenie MF z 20.12.2013
   w sprawie zwolnień od podatku od towarów i usług oraz warunków
   stosowania tych zwolnień — ✅ t.j. **Dz.U. 2025 poz. 832**
@@ -281,8 +284,8 @@
   w postaci obowiązku rozliczeń MIESIĘCZNYCH?
 □ Przy uchybieniu w art. 33a — czy okno korekty 4 MIESIĄCE jeszcze
   biegnie? Czy podatnik ma status AEO/art. 166 UKC (dłuższy termin)?
-□ Przy decyzji o pozbawieniu prawa na 36 miesięcy — podniesiono
-  FAKULTATYWNOŚĆ decyzji jako podstawę obrony?
+□ Czy ustalono solidarną odpowiedzialność przedstawiciela celnego
+  (art. 33a ust. 8–8a)?
 □ Przy zwolnieniu importowym — sprawdzono STATUS przepisu w ISAP,
   a nie w opracowaniu sprzed 2021 r.? (⛔ pułapka art. 51 / 22 EUR)
 □ Czy sprawa nie wymaga równoległego sprawdzenia mod-UCC-clo,
@@ -310,13 +313,8 @@
   państwie UE → WNT w Polsce)
 - DR-06/`mod-OP-ordynacja-podatkowa` (odwołanie od decyzji, odsetki)
 - `orzeczenia-sadowe-v2` (TSUE ws. art. 52 — ✅ ZWERYFIKOWANE 2026-08-20,
-  patrz wyżej; NSA ws. sankcji 36-miesięcznej — ⚠️ F-19 punkt e
-  CZĘŚCIOWO: mechanizm ustawowy [art. 33a ust. 10-11 — fakultatywność
-  decyzji, wyjątek dla uchybień "nieistotnych"/"sporadycznych"]
-  POTWIERDZONY wielokrotnie w źródłach wtórnych, ALE konkretna
-  sygnatura NSA budująca "linię orzeczniczą" NIE ZNALEZIONA w tej
-  sesji — punkt startowy dla przyszłej sesji, jeśli teza sądowa
-  [a nie tylko ustawowa] będzie potrzebna w konkretnej sprawie)
+  patrz wyżej; sankcja 36-miesięczna — przepis [art. 33a ust. 9–12]
+  uchylony, F-19 punkt e bezprzedmiotowy)
 
 ---
 
@@ -329,7 +327,7 @@ RZĄD 2 — lexlege.pl / przepisy.gofin.pl (zakresy artykułów, brzmienie
   art. 45, 51, 52)
 RZĄD 2 — praktyka art. 33/33a: mddp.pl (01.2026), taxmachine.pl (05.2026 —
   AIS/IMPORT PLUS od 19.06.2025), porozmawiajmyopodatkach.pl, lexplay.pl
-  (sankcja 36 miesięcy, fakultatywność decyzji), asl.pl (02.2026)
+  (sankcja 36 miesięcy — opis nieaktualny, przepis uchylony), asl.pl (02.2026)
 RZĄD 2 — eur-lex.europa.eu: usunięcie tytułu IV dyrektywy 2009/132/WE
   z 1.07.2021 (zniesienie zwolnienia dla przesyłek ≤22 EUR)
 RZĄD 2 — studio.pwc.pl: sygnalizacja wyroku TSUE ws. art. 52 ust. 1

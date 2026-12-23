@@ -30,7 +30,7 @@ ELEMENTY OBLIGATORYJNE (art. 107 §1 KPA — weryfikuj aktualne):
   7. Pouczenie (środki zaskarżenia)
   8. Podpis z podaniem imienia, nazwiska, stanowiska
 
-BRAK UZASADNIENIA lub BRAKI ISTOTNE = wada decyzji → odwołanie z art. 138 §2 KPA
+BRAK UZASADNIENIA lub BRAKI ISTOTNE = wada decyzji → odwołanie (art. 127 § 1 KPA); organ II instancji może uchylić i przekazać sprawę (art. 138 § 2 KPA), a na taką decyzję służy SPRZECIW do WSA w 14 dni, nie skarga (art. 64a, 64c § 1 PPSA)
   Organ odwoławczy może uchylić i przekazać do ponownego rozpatrzenia
 ```
 

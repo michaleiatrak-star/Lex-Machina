@@ -7,13 +7,13 @@
 
 **Stan weryfikacji:** 2026-08-28  
 **Tekst jednolity bazowy:** Dz.U. 2026 poz. 1245  
-**Stan prawny tekstu jednolitego:** 2025-02-07  
+**Stan prawny tekstu jednolitego:** 2026-08-27  
 **Źródło kanoniczne:** ELI/ISAP  
 **Status:** **B+ / COV** — aktualna struktura kodeksu jest zmapowana do rodziny modułów prawa pracy; brak deklaracji `FULL` artykuł-po-artykule.
 
 ## 1. Bramka źródłowa
 
-ELI: `https://eli.gov.pl/eli/DU/2025/277/ogl`
+ELI: `https://eli.gov.pl/eli/DU/2026/1245/ogl`
 
 ELI wskazuje akty zmieniające po tekście jednolitym. Przed użyciem konkretnej jednostki sprawdź tekst ujednolicony oraz datę wejścia w życie właściwej nowelizacji. Nie utrwalaj w module dynamicznych kwot minimalnego wynagrodzenia, limitów zależnych od wynagrodzenia ani danych rocznych.
 
@@ -117,7 +117,7 @@ Przed analizą ustal:
 
 ## 5. Quality gate
 
-- [ ] aktualny Dz.U. 2025 poz. 277 i tekst ujednolicony sprawdzone w ELI;
+- [ ] aktualny Dz.U. 2026 poz. 1245 i tekst ujednolicony sprawdzone w ELI;
 - [ ] sprawdzono późniejsze nowelizacje i ich daty wejścia w życie;
 - [ ] ustalono prawidłową podstawę zatrudnienia;
 - [ ] zakładowe źródła prawa pracy skonfrontowano z ustawą;
@@ -128,6 +128,6 @@ Przed analizą ustal:
 
 ## 6. Źródła urzędowe
 
-- ELI — Kodeks pracy, Dz.U. 2025 poz. 277: `https://eli.gov.pl/eli/DU/2025/277/ogl`
+- ELI — Kodeks pracy, Dz.U. 2026 poz. 1245: `https://eli.gov.pl/eli/DU/2026/1245/ogl`
 
 **Zasada runtime:** ten plik jest indeksem pokrycia. Źródłem normy pozostaje aktualny tekst urzędowy i właściwe akty wykonawcze.

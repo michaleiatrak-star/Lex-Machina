@@ -51,10 +51,10 @@ Konsument ↔ Konsument:                BRAK LIMITU
 
 ## 3. SANKCJA ZA NARUSZENIE
 
-⚠️ **Sankcja dotyczy CAŁEJ kwoty, nie tylko nadwyżki ponad limit.**
-Przedsiębiorca, który zapłaci gotówką za transakcję B2B przekraczającą
-15 000 zł, TRACI PRAWO do zaliczenia CAŁEJ kwoty wydatku do kosztów
-uzyskania przychodu (KUP) — nie tylko części ponad próg. ⭐ PODSTAWA
+⚠️ **Nie zalicza się do kosztów W TEJ CZĘŚCI, w jakiej płatność nastąpiła bez rachunku płatniczego.**
+Przy transakcji B2B ponad 15 000 zł traci się KUP od CAŁEJ kwoty zapłaconej gotówką (nie tylko od
+nadwyżki ponad próg), ale część zapłacona PRZELEWEM pozostaje kosztem. Ta sama sankcja: przelew na
+rachunek spoza wykazu podatników VAT i pominięcie obowiązkowego MPP. ⭐ PODSTAWA
 (dodano 2026-08-12, na żądanie użytkownika — dotąd JAWNIE oznaczona
 luka): **art. 22p ustawy o PIT** oraz **art. 15d ustawy o CIT** —
 potwierdzone jednogłośnie w 9+ zgodnych źródeł, w tym dosłowny tekst
@@ -112,23 +112,16 @@ TA JEST REALNA, uchwalona na poziomie UE, nie projekt krajowy:**
 ```
 Podstawa: unijne rozporządzenie AML (pakiet AML 2024, w tym
   Rozporządzenie (UE) 2024/1624)
-Nowy limit: 10 000 EUR (lub równowartość w walucie krajowej) — DOTYCZY
-  RÓWNIEŻ transakcji z udziałem KONSUMENTÓW (nie tylko B2B jak obecny
-  polski limit)
-Wejście w życie: planowane od 2027 r. (⚠️ dokładna data i sposób
-  implementacji w Polsce NIEZWERYFIKOWANE w tej sesji — sprawdź
-  aktualny stan prac legislacyjnych przed użyciem)
-DODATKOWO: obowiązek weryfikacji tożsamości przy płatnościach
-  gotówkowych powyżej 3 000 EUR
-WAŻNE: państwa członkowskie MOGĄ wprowadzić NIŻSZY limit krajowy niż
-  10 000 EUR — polski limit 15 000 zł (ok. 3 500 EUR) jest OBECNIE
-  NIŻSZY niż przyszły unijny próg, więc możliwe, że Polska go
-  UTRZYMA bez zmian, ale to NIE jest jeszcze przesądzone
+Limit: 10 000 EUR (art. 80) — płatności gotówkowe za towary lub usługi u osób handlujących towarami
+  lub świadczących usługi, RÓWNIEŻ od KONSUMENTÓW; nie dotyczy płatności między osobami
+  fizycznymi niedziałającymi zawodowo
+Stosowanie: od 10.07.2027 (art. 90) — rozporządzenie działa BEZPOŚREDNIO, bez implementacji
+NIŻSZE limity krajowe NADAL obowiązują (art. 80 ust. 2–3) — polski limit B2B 15 000 zł pozostaje,
+  dopóki ustawodawca go nie zmieni
+⚠️ Progi identyfikacji klienta przy gotówce (art. 19) — sprawdź w EUR-Lex przy sprawie
 ```
 
-⚠️ **Ta sekcja opisuje przepis, który JESZCZE NIE WSZEDŁ W ŻYCIE w
-Polsce** — traktuj jako zapowiedź do monitorowania, nie jako aktualnie
-obowiązujące prawo. Sprawdź status implementacji przed cytowaniem.
+⚠️ **Do 10.07.2027 limitu unijnego się nie stosuje** — do tego dnia obowiązuje wyłącznie limit B2B.
 
 ---
 

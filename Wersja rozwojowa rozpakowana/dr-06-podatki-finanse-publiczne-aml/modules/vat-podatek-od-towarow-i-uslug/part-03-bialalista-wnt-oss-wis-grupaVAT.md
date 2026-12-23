@@ -17,10 +17,13 @@
 ### Biała lista podatników VAT
 
 ```
-Obowiązek weryfikacji rachunku kontrahenta przed płatnością ≥ 15 000 PLN:
+Obowiązek weryfikacji rachunku kontrahenta, gdy wartość TRANSAKCJI między
+przedsiębiorcami PRZEKRACZA 15 000 zł (niezależnie od liczby płatności):
   → baza: https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
   → Zapłata na niezarejestrowany rachunek → odpowiedzialność solidarna za VAT!
-  → Zgłoszenie do US (ZAW-NR) do 7 dni — może zwolnić od odpowiedzialności
+  → Zgłoszenie (ZAW-NR) do naczelnika US właściwego dla PŁACĄCEGO w 7 dni od
+    ZLECENIA przelewu — wyłącza odpowiedzialność; wyłącza ją też zapłata w MPP
+    (art. 117ba § 3 OP)
 ```
 
 ### ⭐⭐⭐ WNT I IMPORT USŁUG — ODWROTNE OBCIĄŻENIE — dodane
@@ -62,7 +65,9 @@ VAT — dotąd CAŁKOWICIE nieobecne)
     bez SIEDZIBY w PL Z limitem krajowym + DODATKOWYM limitem
     UNIJNYM 100 000 EUR
   → ⚠️ WARUNEK WSPÓLNY wyłączenia (art. 10 ust. 1 pkt 2): całkowita
-    wartość WNT w roku podatkowym NIE przekroczyła **50 000 zł**
+    wartość WNT w roku podatkowym ANI w poprzednim NIE przekroczyła
+    **50 000 zł** (ust. 2; wyłączenie nie dotyczy nowych środków transportu
+    i wyrobów akcyzowych — ust. 3)
     (limit 240 000 zł dotyczy zwolnienia z art. 113, nie WNT); kategorie
     z ustawy: rolnicy ryczałtowi, podatnicy wykonujący wyłącznie
     czynności bez prawa odliczenia, zwolnieni na podstawie art. 113
@@ -166,9 +171,9 @@ Checklist praktyczny:
 ### WIS — Wiążąca Informacja Stawkowa
 
 ```
-Wniosek: do Dyrektora KIS
+Wniosek: do Dyrektora KIS — wyłącznie przez konto w e-Urzędzie Skarbowym (art. 42g ust. 4)
 Termin na wydanie: 3 miesiące od otrzymania wniosku (art. 42g ust. 1 VAT, ELI 2026-12-22; art. 42b — kto i jak składa wniosek)
-Wiążąca: dla organu i podatnika (przez 5 lat — weryfikuj aktualne przepisy)
+Wiążąca: dla organu i podatnika (przez 5 lat od dnia po doręczeniu; wcześniej wygasa przy zmianie przepisów — art. 42ha)
 ```
 
 ### ⭐⭐⭐ GRUPA VAT (art. 8c–8e, art. 15a, art. 2 pkt 47 ustawy VAT) —
@@ -209,7 +214,8 @@ DR-06 (dotąd CAŁKOWICIE nieobecna — instytucja funkcjonująca w Polsce od
   □ Grupa VAT NIE MOŻE być członkiem INNEJ grupy VAT
   □ W TRAKCIE trwania umowy grupa NIE MOŻE być rozszerzona O nowych
     członków ANI pomniejszona O żadnego Z dotychczasowych — SKŁAD
-    jest ZAMROŻONY na cały okres obowiązywania umowy
+    jest ZAMROŻONY na cały okres obowiązywania umowy, zawieranej na
+    CO NAJMNIEJ 3 LATA (art. 15a ust. 10)
 
 ⭐⭐⭐ SKUTEK PODSTAWOWY — NEUTRALNOŚĆ WEWNĘTRZNA (art. 8c ust. 1):
   dostawy TOWARÓW i świadczenie USŁUG DOKONYWANE POMIĘDZY członkami
@@ -227,7 +233,7 @@ DR-06 (dotąd CAŁKOWICIE nieobecna — instytucja funkcjonująca w Polsce od
   wykazuje się TAK, jakby dokonała ich SAMA grupa jako JEDEN podatnik
   → ⭐ ODDZIAŁ zagranicznego podatnika należący DO grupy: czynności
     dokonane PRZEZ centralę na rzecz TEGO oddziału TRAKTUJE SIĘ jako
-    dokonane NA rzecz grupy VAT (art. 8c ust. 2–3 — analiza analogiczna
+    dokonane NA rzecz grupy VAT (art. 8c ust. 4–5 — analiza analogiczna
     DO orzecznictwa TSUE ws. Skandia)
 
 ⭐⭐⭐ ODPOWIEDZIALNOŚĆ SOLIDARNA (art. 8e): za ZALEGŁOŚCI podatkowe
@@ -250,9 +256,10 @@ DR-06 (dotąd CAŁKOWICIE nieobecna — instytucja funkcjonująca w Polsce od
     rejestracji (art. 96 ust. 4) — JEŻELI przesłanki NIE zostaną
     POTWIERDZONE, naczelnik ODMAWIA rejestracji, ZAWIADAMIAJĄC
     przedstawiciela
-  □ SKŁADA zbiorczy JPK w IMIENIU grupy (JPK_GV) ORAZ ODRĘBNĄ,
-    ELEKTRONICZNĄ ewidencję czynności WEWNĄTRZGRUPOWYCH — NA żądanie
-    organu udostępnia się JĄ w TERMINIE 7 dni OD doręczenia żądania
+  □ SKŁADA zbiorczy JPK w IMIENIU grupy; ODRĘBNĄ,
+    ELEKTRONICZNĄ ewidencję czynności WEWNĄTRZGRUPOWYCH (JPK_GV) prowadzą
+    CZŁONKOWIE i przesyłają ją do US co MIESIĄC, do 25. dnia następnego
+    miesiąca (art. 109 ust. 11g–11h)
   □ OBOWIĄZEK zgłoszenia zmian W stanie faktycznym/prawnym
     SKUTKUJĄCYCH naruszeniem WARUNKÓW uznania grupy ZA podatnika — W
     TERMINIE 14 DNI od ZAISTNIENIA zmiany
@@ -284,8 +291,9 @@ DR-06 (dotąd CAŁKOWICIE nieobecna — instytucja funkcjonująca w Polsce od
   sprzedaż OPODATKOWANĄ, część ZWOLNIONĄ lub NIEPODLEGAJĄCĄ VAT) —
   przepisy WYMAGAJĄ liczenia proporcji ODLICZENIA ODRĘBNIE DLA
   KAŻDEGO członka Z osobna (NIE jednej, zbiorczej proporcji DLA
-  całej grupy) — USTAWA NIE precyzuje szczegółowej METODOLOGII przy
-  zakupach WSPÓLNYCH — W PRAKTYCE rekomenduje się W PIERWSZEJ
+  całej grupy) — przy zakupach WSPÓLNYCH — art. 90 ust. 10d:
+  odrębne określenie kwot związanych z prawem do odliczenia, a gdy to
+  niemożliwe — szacunkowa proporcja dla grupy — W PRAKTYCE rekomenduje się W PIERWSZEJ
   kolejności USTALENIE, jakiego RODZAJU sprzedaży (dającej/
   niedającej prawo DO odliczenia) DOTYCZY dany zakup, NIEZALEŻNIE
   OD tego, KTÓRY członek GO dokonał i KTÓRY dokonuje POWIĄZANEJ
@@ -319,7 +327,7 @@ Checklist praktyczny:
 □ Czy PRZEDSTAWICIEL złożył VAT-R Z umową Z ODPOWIEDNIM wyprzedzeniem
   przed PLANOWANĄ datą nabycia statusu podatnika
 □ Czy PROWADZONA jest wymagana, ODRĘBNA ewidencja elektroniczna
-  transakcji WEWNĄTRZGRUPOWYCH (gotowość NA żądanie organu W 7 dni)
+  transakcji WEWNĄTRZGRUPOWYCH (przesyłana przez członków do 25. dnia następnego miesiąca)
 □ Przy GRUPACH mieszanych (opodatkowana + zwolniona sprzedaż) — czy
   proporcja ODLICZENIA liczona jest ODRĘBNIE dla KAŻDEGO członka
 □ Czy MONITOROWANE są zmiany STRUKTURALNE/własnościowe u członków POD

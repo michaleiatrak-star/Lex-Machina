@@ -20,8 +20,8 @@
   gospodarczej, zwane "DOWODAMI ŹRÓDŁOWYMI" — ⚠️ WAŻNE rozróżnienie
   pojęciowe: NIE KAŻDY dokument (NAWET "dokument księgowy") jest
   AUTOMATYCZNIE dowodem księgowym — TYLKO dokumenty SPEŁNIAJĄCE
-  wymogi USTAWY (LUB — dla podatników PKPiR — rozporządzenia MF z
-  23.12.2019) mogą stanowić PODSTAWĘ zapisu
+  wymogi USTAWY (LUB — dla podatników PKPiR — rozporządzenia z 6.09.2025,
+  Dz.U. 2025 poz. 1299) mogą stanowić PODSTAWĘ zapisu
 
 ⭐⭐⭐ RODZAJE DOWODÓW KSIĘGOWYCH (art. 20 ust. 2, wg POCHODZENIA):
   1) ZEWNĘTRZNE OBCE — POCHODZĄ OD kontrahentów (np. FAKTURY
@@ -34,11 +34,12 @@
 
 ⭐ DODATKOWE, SPECJALNE rodzaje (art. 20 ust. 3-4, sporządzane PRZEZ
   jednostkę na SZCZEGÓLNYCH zasadach):
-  → DOWODY ZBIOROWE — SŁUŻĄ do dokonania ŁĄCZNYCH zapisów ZBIORU
+  → DOWODY ZBIORCZE — SŁUŻĄ do dokonania ŁĄCZNYCH zapisów ZBIORU
     dowodów źródłowych — WARUNEK: dowody źródłowe MUSZĄ być W
     dowodzie zbiorczym WYMIENIONE POJEDYNCZO (nie WYSTARCZY suma
     zbiorcza BEZ wyszczególnienia)
-  → DOWODY ROZLICZENIOWE (korekcyjne) — UJMUJĄ dokonane WCZEŚNIEJ
+  → DOWODY KORYGUJĄCE poprzednie zapisy (art. 20 ust. 3 pkt 2)
+  → DOWODY ROZLICZENIOWE — UJMUJĄ dokonane WCZEŚNIEJ
     zapisy ZGODNIE Z NOWYMI kryteriami klasyfikacyjnymi
   → ⭐⭐ DOWODY ZASTĘPCZE — WYSTAWIANE W ZASTĘPSTWIE do CZASU
     otrzymania dowodu zewnętrznego OBCEGO — art. 20 ust. 4: KIEROWNIK
@@ -165,10 +166,9 @@ dodano 2026-08-11, na żądanie użytkownika)
      ZNACZNIE DŁUŻSZY cykl DLA TEJ konkretnej, DOBRZE
      KONTROLOWANEJ kategorii (mniejsze RYZYKO nieprawidłowości przy
      ścisłej ewidencji ilościowo-wartościowej)
-  3) DLA NIERUCHOMOŚCI oraz INNYCH wskazanych kategorii — RÓWNIEŻ
-     WYDŁUŻONE cykle (⚠️ dokładne SZCZEGÓŁY pkt 3 NIE w pełni
-     zweryfikowane w tej sesji — WYMAGA sprawdzenia na ISAP przy
-     KONKRETNEJ sprawie)
+  3) DLA NIERUCHOMOŚCI zaliczonych do środków trwałych i inwestycji oraz innych środków trwałych
+     i środków trwałych w budowie na TERENIE STRZEŻONYM — **RAZ W CIĄGU 4 LAT** (art. 26 ust. 3)
+  4) pozostałe kategorie z pkt 4–5 — raz w roku
 
 ⭐ SZCZEGÓLNY TERMIN — METODA POTWIERDZENIA SALD: uzgodnienie sald
   PRZEPROWADZA SIĘ W OKRESIE OD **1 PAŹDZIERNIKA** roku obrotowego

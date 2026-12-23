@@ -27,6 +27,7 @@ organizacyjnej niemającej osobowości prawnej?
    wyrządził tej jednostce ZNACZNĄ SZKODĘ MAJĄTKOWĄ?
    │
    ├─ Typ podstawowy, umyślny (art. 296 §1) → 3 m-ce – 5 lat
+   ├─ Samo bezpośrednie NIEBEZPIECZEŃSTWO znacznej szkody (art. 296 §1a) → do 3 lat
    │
    ├─ Działanie W CELU OSIĄGNIĘCIA KORZYŚCI MAJĄTKOWEJ (art. 296 §2)
    │  → 6 m-cy – 8 lat (typ kwalifikowany podmiotowo — motyw korzyści)
@@ -34,8 +35,9 @@ organizacyjnej niemającej osobowości prawnej?
    ├─ Szkoda WIELKIEJ WARTOŚCI (art. 296 §3, w zw. z art. 115 §6) →
    │  1-10 lat
    │
-   ├─ Typ NIEUMYŚLNY — sprawca nieumyślnie wyrządza znaczną szkodę
-   │  majątkową (art. 296 §4) → do 3 lat
+   ├─ Typ NIEUMYŚLNY — do czynu z §1 lub §3 (art. 296 §4) → do 3 lat
+   ├─ NIEKARALNOŚĆ — dobrowolne naprawienie CAŁEJ szkody przed wszczęciem
+   │  postępowania karnego (art. 296 §5)
    │
    └─ ⚠️ ESKALACJA ZBRODNIOWA (art. 306b KK — dodane 2026-07-26, FAZA 3E/
       ZASADA 14, weryfikacja odłożona z poprzedniej transzy, teraz
@@ -57,11 +59,8 @@ organizacyjnej niemającej osobowości prawnej?
       dwustopniową drabinę zagrożenia dla tego samego czynu bazowego.
 ```
 
-⚠️ **Ściganie na wniosek pokrzywdzonego (art. 296 §4a KK)** — analogicznie
-do art. 296a: jeśli pokrzywdzonym jest podmiot inny niż Skarb Państwa/
-JST, ściganie następuje NA WNIOSEK pokrzywdzonego (nie z urzędu) —
-sprawdź aktualne brzmienie i czy dotyczy wszystkich typów czy tylko
-niektórych paragrafów.
+⚠️ **Tryb:** z URZĘDU. Na wniosek (pokrzywdzonego, wspólnika, akcjonariusza, udziałowca lub
+członka spółdzielni) ściga się TYLKO czyn z §1a, gdy pokrzywdzonym nie jest Skarb Państwa (§4a).
 
 ⚠️ **Różnica od art. 296a (korupcja menadżerska):** art. 296 NIE WYMAGA
 elementu korzyści od OSOBY TRZECIEJ (łapówki) — obejmuje SAMO
@@ -82,10 +81,11 @@ pamięci — częsty błąd w kwalifikacji, bo próg bywa zmieniany.
 
 | Typ | Przepis | Zagrożenie | Tryb |
 |---|---|---|---|
-| Nadużycie zaufania (umyślne, znaczna szkoda) | art. 296 §1 | 3 m-ce – 5 lat | na wniosek (wyjątek: Skarb Państwa/JST) |
-| Dla korzyści majątkowej | art. 296 §2 | 6 m-cy – 8 lat | j.w. |
-| Szkoda wielkiej wartości | art. 296 §3 | 1-10 lat | j.w. |
-| Nieumyślne | art. 296 §4 | do 3 lat | j.w. |
+| Nadużycie zaufania (umyślne, znaczna szkoda) | art. 296 §1 | 3 m-ce – 5 lat | z urzędu |
+| Niebezpieczeństwo znacznej szkody | art. 296 §1a | do 3 lat | na wniosek (wyjątek: Skarb Państwa) |
+| Dla korzyści majątkowej | art. 296 §2 | 6 m-cy – 8 lat | z urzędu |
+| Szkoda wielkiej wartości | art. 296 §3 | 1-10 lat | z urzędu |
+| Nieumyślne | art. 296 §4 | do 3 lat | z urzędu |
 
 ⚠️ Zagrożenia i progi kwotowe do potwierdzenia na isap.sejm.gov.pl
 przed użyciem w piśmie (PRAWO-HARDGATE).

@@ -50,7 +50,7 @@ analogicznym pokryciem dla WOJSKOWYCH służb specjalnych. Zamyka F-59.
 
 ---
 
-## 2. USTRÓJ I NADZÓR (art. 3, 5, 13, 18)
+## 2. USTRÓJ I NADZÓR (art. 3, 7, 13, 18, 19)
 
 ```
 ⭐⭐⭐ ART. 3 — Szef SKW i Szef SWW są CENTRALNYMI ORGANAMI ADMINISTRACJI
@@ -69,7 +69,7 @@ analogicznym pokryciem dla WOJSKOWYCH służb specjalnych. Zamyka F-59.
   ZASTĘPCÓW Szefów powołuje MON na wniosek właściwego Szefa, po opinii
   Sejmowej Komisji ds. Służb Specjalnych
 
-⭐⭐ ART. 5 — MON określa KIERUNKI DZIAŁANIA SKW/SWW w drodze WYTYCZNYCH
+⭐⭐ ART. 7 — MON określa KIERUNKI DZIAŁANIA SKW/SWW w drodze WYTYCZNYCH
   (zatwierdzanych przez PRM, jeśli powołano Ministra Koordynatora —
   w uzgodnieniu z nim). Szefowie SKW/SWW: składają MON roczne PLANY
   DZIAŁANIA (do 3 miesięcy przed końcem roku) i coroczne SPRAWOZDANIA
@@ -91,8 +91,9 @@ analogicznym pokryciem dla WOJSKOWYCH służb specjalnych. Zamyka F-59.
 ## 3. WSPÓŁPRACA MIĘDZYNARODOWA I FINANSOWANIE
 
 ```
-⭐⭐ Szefowie SKW/SWW, każdy w zakresie swojej właściwości, MOGĄ
-  podejmować WSPÓŁPRACĘ z właściwymi organami/służbami INNYCH PAŃSTW —
+⭐⭐ ART. 9 — Szefowie SKW/SWW, każdy w zakresie swojej właściwości, MOGĄ
+  podejmować WSPÓŁPRACĘ z właściwymi organami/służbami INNYCH PAŃSTW
+  oraz z organizacjami międzynarodowymi —
   wymaga ZGODY Prezesa Rady Ministrów (PRM przed wyrażeniem zgody
   zasięga opinii MON)
 
@@ -102,9 +103,10 @@ analogicznym pokryciem dla WOJSKOWYCH służb specjalnych. Zamyka F-59.
   wyznaczania/zwalniania ze stanowisk (⭐ odrębny, szczególny reżim
   kadrowy dla najwyższego kierownictwa tych Służb)
 
-⭐ Art. 15 — powołanie na stanowisko Szefa OSOBY NIEBĘDĄCEJ żołnierzem
-  zawodowym/funkcjonariuszem SKW/SWW = RÓWNOZNACZNE z nawiązaniem
-  stosunku PRACY na podstawie powołania (KP, Dz.U. 2025 poz. 277)
+⭐ Art. 15 — powołanie na stanowisko Szefa lub zastępcy Szefa OSOBY
+  NIEBĘDĄCEJ żołnierzem zawodowym/funkcjonariuszem SKW/SWW =
+  RÓWNOZNACZNE z nawiązaniem stosunku PRACY na podstawie powołania
+  (KP, Dz.U. 2026 poz. 1245 t.j.)
 ```
 
 ---
@@ -122,9 +124,9 @@ naprawy, sygnalizacja tylko orientacyjna)
   NIEZBADANE szczegółowo w tej sesji. Szefowie SKW/SWW mogą upoważniać
   podległych żołnierzy/funkcjonariuszy do załatwiania spraw w ich
   imieniu, ALE upoważnienie Szefa SKW NIE MOŻE obejmować spraw z art.
-  29 ust. 3, art. 33 ust. 1 i art. 34 ust. 1 (⭐ te najbardziej
-  ingerujące uprawnienia pozostają zastrzeżone dla samego Szefa,
-  bez możliwości delegacji)
+  29 ust. 3, art. 33 ust. 1 i art. 34 ust. 1 oraz art. 31 (kontrola
+  operacyjna) — z wyjątkiem upoważnienia ZASTĘPCY Szefa SKW w zakresie
+  art. 31 ust. 7a (art. 20 ust. 2)
 
 ✅ Kontrola operacyjna SKW — art. 31 ustawy o SKW/SWW; postanowienia wydaje sąd (zażalenie, ust. 10:
   Pierwszy Zastępca PG Prokurator Krajowy i Szef SKW; do zażalenia — odpowiednio KPK); od 31.10.2026

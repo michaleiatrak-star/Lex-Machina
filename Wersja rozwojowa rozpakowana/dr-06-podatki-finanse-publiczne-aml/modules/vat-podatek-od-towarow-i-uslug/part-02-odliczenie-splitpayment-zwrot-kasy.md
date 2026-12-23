@@ -62,11 +62,14 @@ OBOWIĄZKOWY przy fakturach:
   → ⚠️ Weryfikuj aktualny zał. 15 w ELI (RZĄD 1) — katalog uzupełniany
 
 Konto VAT (rachunek VAT):
-  → Środki zablokowane — można przeznaczyć wyłącznie na VAT/ZUS/CIT/akcyzę
-  → Wniosek o uwolnienie: do US w 60 dniach
+  → Środki zablokowane — można przeznaczyć wyłącznie na cele z art. 62b ust. 2
+    Prawa bankowego: m.in. VAT dostawcy w MPP, VAT/PIT/CIT/akcyzę/cło i ZUS
+  → Wniosek o uwolnienie: do naczelnika US; naczelnik wydaje
+    postanowienie w 60 dni od otrzymania wniosku (art. 108b VAT)
 
 Naruszenie MPP przez nabywcę: dodatkowe zobowiązanie **30%** podatku z faktury (art. 108a ust. 7 VAT, ELI 2026-12-22;
   ⛔ do 2026-12-22 moduł błędnie podawał 100%); nie ustala się go osobie fizycznej ponoszącej za ten czyn odpowiedzialność karną skarbową
+  ani gdy dostawca rozliczył całą kwotę podatku z tej faktury (ust. 8)
 ```
 
 ### ⭐⭐⭐ ZWROT RÓŻNICY PODATKU — TERMINY I PRZEDŁUŻENIE WERYFIKACJI
@@ -191,27 +194,30 @@ powszechny temat praktyczny)
 ⭐⭐ PODSTAWA: rozporządzenie MF z 17.12.2024 (Dz.U. 2024 poz. 1902)
   — OBOWIĄZUJE co do ZASADY do **31.12.2027 R.**
 
-⭐⭐⭐ DWA CAŁKOWICIE ODRĘBNE MECHANIZMY zwolnienia — NIE MYLIĆ:
+⭐⭐⭐ ODRĘBNE MECHANIZMY zwolnienia — NIE MYLIĆ:
   1) ZWOLNIENIE PODMIOTOWE (limit OBROTU): **20 000 ZŁ** rocznego
      obrotu NA rzecz osób FIZYCZNYCH nieprowadzących działalności
      GOSPODARCZEJ oraz ROLNIKÓW ryczałtowych — ⭐ SPRZEDAŻ B2B
      (faktury DLA firm) W OGÓLE NIE WLICZA się DO tego limitu,
      NIEZALEŻNIE od WYSOKOŚCI
   2) ZWOLNIENIE PRZEDMIOTOWE (rodzaj DZIAŁALNOŚCI, NIEZALEŻNE od
-     obrotu): LISTA **58 KATEGORII** czynności zwolnionych (np.
+     obrotu): LISTA **59 POZYCJI** (od 31.03.2026, Dz.U. 2026 poz. 420) czynności zwolnionych (np.
      usługi FINANSOWE, ubezpieczeniowe, edukacyjne, pocztowe,
      kurierskie) — TE dwa mechanizmy DZIAŁAJĄ NIEZALEŻNIE od siebie
+  3) UDZIAŁ PROCENTOWY: czynności z CZĘŚCI I załącznika stanowiły w
+     poprzednim roku PONAD 80% sprzedaży na rzecz osób z pkt 1 —
+     zwolniona CAŁA sprzedaż (§ 3 ust. 1 pkt 3–4 rozp. Dz.U. 2024 poz. 1902)
 
 ⭐ SPOSÓB LICZENIA limitu 20 000 zł: DLA czynnych podatników VAT —
   WARTOŚĆ sprzedaży NETTO; DLA podatników ZWOLNIONYCH z VAT —
   kwota BRUTTO
 
-⭐⭐⭐ "OBOWIĄZEK BEZWZGLĘDNY" — PRAWIE 40 KATEGORII BEZ ŻADNEGO
-  zwolnienia, KASA WYMAGANA OD PIERWSZEJ transakcji, NIEZALEŻNIE OD
+⭐⭐⭐ "OBOWIĄZEK BEZWZGLĘDNY" — PRAWIE 40 KATEGORII BEZ
+  zwolnień z § 2 i § 3 (WYJĄTKI: § 4 ust. 2 i 3), KASA WYMAGANA OD PIERWSZEJ transakcji, NIEZALEŻNIE OD
   obrotu (§ 4 rozporządzenia) — PRZYKŁADY: usługi FRYZJERSKIE,
   kosmetyczne, GASTRONOMICZNE, prawnicze, serwis POJAZDÓW, sprzedaż
   PALIW, RTV/AGD — ⭐ ROZSZERZENIE OD 1.07.2025: RÓWNIEŻ e-papierosy,
-  wyroby KONOPNE, płyny ODKAŻAJĄCE, węgiel — ⭐ POWIĄZANIE Z systemem:
+  wyroby do palenia lub wdychania bez spalania (CN 2404, 8543 40 00), płyny ODKAŻAJĄCE, węgiel — ⭐ POWIĄZANIE Z systemem:
   TE SAME kategorie (e-papierosy/wyroby NIKOTYNOWE) OPISANE już
   SZCZEGÓŁOWO W mod-ustawa-akcyzowa-i-clo-UCC.md (reforma 2025-2027,
   wymóg SKŁADU podatkowego) — TERAZ widać, że OBEJMUJE TO RÓWNIEŻ
@@ -227,9 +233,11 @@ powszechny temat praktyczny)
   roku podatkowym)
 
 ⭐ WYJĄTEK — SPRZEDAŻ WYSYŁKOWA/internetowa: ZWOLNIONA Z obowiązku
-  kasy POD DWOMA warunkami ŁĄCZNIE: (1) PŁATNOŚĆ MUSI W CAŁOŚCI
-  wpłynąć NA rachunek BANKOWY firmy, (2) Z OPISU przelewu/ewidencji
-  MUSI jasno WYNIKAĆ, CZEGO dotyczyła TRANSAKCJA
+  kasy, gdy ŁĄCZNIE: (1) PŁATNOŚĆ W CAŁOŚCI wpłynęła za pośrednictwem
+  poczty, banku lub SKOK, (2) Z ewidencji i dowodów zapłaty jasno WYNIKA,
+  CZEGO dotyczyła TRANSAKCJA i NA CZYJĄ rzecz (dane nabywcy z ADRESEM).
+  ⚠️ NIE obejmuje towarów z § 4 ust. 1 pkt 1 (m.in. paliwa, tytoń,
+  alkohol, perfumy, elektronika) — tam kasa od pierwszej sprzedaży
 
 Potwierdzone w 9+ zgodnych, BARDZO aktualnych źródeł 2026
 (poradnikprzedsiebiorcy.pl [×2, NAJŚWIEŻSZE, sprzed 1-3 tygodni],

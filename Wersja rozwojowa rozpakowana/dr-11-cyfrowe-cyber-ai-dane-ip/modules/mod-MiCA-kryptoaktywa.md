@@ -27,7 +27,7 @@ Wylaczenia:                      NFT jako unikalne (oceniac indywidualnie), DeFi
 
 ## CASP (Crypto-Asset Service Provider)
 ```
-Wymagane zezwolenie: Od KNF (lub innego organu w UE - paszport regulacyjny)
+Wymagane zezwolenie: Od organu wlasciwego panstwa UE (paszport); w Polsce brak wyznaczonego organu — nizej
 Uslugi:              Handel, przechowywanie, wymiana, doradztwo, transfer
 Kapital minimalny:   ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — było
   błędnie "12 500 - 150 000 EUR". Załącznik IV MiCA: TRZY klasy CASP,
@@ -37,19 +37,11 @@ Kapital minimalny:   ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — było
   kwota z zał. IV ALBO 1/4 stałych kosztów pośrednich z poprzedniego
   roku (art. 67 MiCA) — może więc być WYŻSZE niż same progi bazowe.
 
-⚠️ **SYTUACJA KRYTYCZNA, PILNA (potwierdzona 2026-07-27, źródło z
-7.05.2026, legalgeek.pl):** Polska NADAL NIE PRZYJĘŁA ustawy o
-kryptoaktywach implementującej MiCA — brak krajowych przepisów
-pozwalających na złożenie PEŁNEGO wniosku o zezwolenie CASP do KNF.
-Jednocześnie **maksymalny okres przejściowy (grandfathering) dla
-podmiotów z wpisem w rejestrze VASP upływa 1 LIPCA 2026 r. — TA DATA
-JUŻ MINĘŁA na dzień tego audytu (28.07.2026)**. Oznacza to potencjalną
-LUKĘ REGULACYJNĄ: podmioty działające dotąd na podstawie wpisu VASP
-mogą znaleźć się bez jasnej podstawy prawnej do dalszego działania,
-a nowe podmioty nie mają w Polsce żadnej ścieżki do uzyskania licencji
-CASP. **SPRAWDŹ NATYCHMIAST aktualny status ustawy i ewentualne
-przepisy przejściowe/interpretacje KNF przed jakąkolwiek poradą w
-tym temacie** — sytuacja mogła się zmienić po dacie źródła (maj 2026).
+⚠️ STAN 23.12.2026: w ELI nadal BRAK polskiej ustawy o rynku kryptoaktywów (są tylko rozp. MF
+2026/355–357). Według prasy kolejne ustawy zawetowano, a nowy projekt prezydencki trafił do Sejmu
+we wrześniu 2026 r. Skutek: brak krajowego organu z art. 93 MiCA i krajowej ścieżki zezwolenia CASP.
+Okres przejściowy z art. 143 ust. 3 MiCA skończył się najpóźniej 1.07.2026 — wpis do rejestru
+walut wirtualnych nie zastępuje zezwolenia. Przed poradą sprawdź ELI i komunikaty KNF.
 Ochrona klientow:    Segregacja aktywow, polityka refundacji, whitepaper
 ```
 

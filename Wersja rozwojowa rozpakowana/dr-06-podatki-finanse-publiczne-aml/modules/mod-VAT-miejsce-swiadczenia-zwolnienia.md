@@ -86,19 +86,22 @@ VAT)
   → art. 28f — TRANSPORT PASAŻERÓW: miejsce, GDZIE OdBYWA SIĘ
     transport, proporcjonalnie DO POKONANYCH odległości (dotyczy OBU)
     | TRANSPORT TOWARÓW: DLA B2B — zasada ogólna art. 28b (siedziba
-    nabywcy); DLA B2C — miejsce ROZPOCZĘCIA transportu, Z WYJĄTKIEM
-    transportu WEWNĄTRZWSPÓLNOTOWEGO (miejsce ROZPOCZĘCIA, ALE inne
-    zasady PRZY podaniu numeru VAT — ⚠️ SZCZEGÓŁOWA analiza WYMAGA
-    odrębnej weryfikacji przy TRANSPORCIE międzynarodowym)
+    nabywcy), z wyjątkiem ust. 1a: transport w CAŁOŚCI poza UE dla
+    nabywcy z Polski — poza UE; w całości W Polsce dla nabywcy z państwa
+    trzeciego — Polska; DLA B2C — miejsce, gdzie ODBYWA SIĘ transport,
+    wg pokonanych odległości (ust. 2), a przy transporcie MIĘDZY dwoma
+    państwami UE — miejsce ROZPOCZĘCIA (ust. 3)
 
   → art. 28g — USŁUGI KULTURALNE, artystyczne, SPORTOWE, naukowe,
     edukacyjne, ROZRYWKOWE i PODOBNE (WSTĘP na imprezy + usługi
     POMOCNICZE): DLA B2C — miejsce, GDZIE usługi SĄ faktycznie
     wykonywane; DLA B2B — WSTĘP na TAKIE imprezy: miejsce, GDZIE
     impreza SIĘ odbywa (POZOSTAŁE usługi B2B ZWIĄZANE Z tą
-    działalnością — zasada OGÓLNA art. 28b)
+    działalnością — zasada OGÓLNA art. 28b) — ⚠️ udział WIRTUALNY: B2B —
+    zasada ogólna (ust. 1), B2C — miejsce siedziby/zamieszkania/pobytu
+    NABYWCY (ust. 3)
 
-  → art. 28h–28h1 — USŁUGI POMOCNICZE do transportu (załadunek,
+  → art. 28h — USŁUGI POMOCNICZE do transportu (załadunek,
     rozładunek, przeładunek) I WYCENA/prace NA rzeczowym majątku
     RUCHOMYM: DLA B2C — miejsce FAKTYCZNEGO wykonania
 
@@ -107,7 +110,7 @@ VAT)
     faktycznie WYKONYWANE na POKŁADACH statków, statków POWIETRZNYCH
     lub W pociągach PODCZAS części transportu PASAŻERÓW wykonanej NA
     terytorium UE — miejsce ROZPOCZĘCIA transportu PASAŻERÓW (art.
-    28i ust. 2, w ZW. z art. 28f ust. 1a) — POWIĄZANIE Z mechanizmem
+    28i ust. 2) — POWIĄZANIE Z mechanizmem
     "gastronomia/catering" opisanym W module klasyfikacji VAT
     (STAWKA), ALE to ODRĘBNE zagadnienie (MIEJSCE vs STAWKA)
 
@@ -124,7 +127,13 @@ VAT)
     nabywca POSIADA siedzibę/stałe MIEJSCE zamieszkania/zwykłe
     miejsce POBYTU — ⭐⭐ KLUCZOWE dla e-commerce/usług CYFROWYCH:
     SPRZEDAWCA rozlicza VAT WEDŁUG stawki KRAJU KONSUMENTA, NIE
-    własnego kraju — ⭐ POWIĄZANIE z mechanizmem VAT OSS (sekcja
+    własnego kraju — ⛔ WYJĄTEK (ust. 2): do progu **10 000 EUR
+    (42 000 zł)** netto rocznie, łącznie z WSTO, w bieżącym i poprzednim
+    roku, usługodawca z siedzibą tylko w jednym państwie UE rozlicza VAT
+    u SIEBIE (ust. 3 — od usługi przekraczającej próg reguła ust. 1;
+    ust. 4–5 — wybór ust. 1 wiąże 2 lata) [OD 2027-01-01: 2026/1509 —
+    dodatkowo brak stałego miejsca prowadzenia działalności w UE]
+    — ⭐ POWIĄZANIE z mechanizmem VAT OSS (sekcja
     wyżej W tym module) — REJESTRACJA W OSS pozwala UNIKNĄĆ
     rejestracji LOKALNEJ w KAŻDYM państwie nabywcy
 
@@ -143,8 +152,7 @@ VAT)
   → art. 28n — USŁUGI TURYSTYKI rozliczane W procedurze MARŻY:
     miejsce SIEDZIBY/stałego miejsca prowadzenia działalności/
     zwykłego miejsca POBYTU usługodawcy — STATUS usługobiorcy NIE MA
-    znaczenia (JEDYNY wyjątek W całym katalogu, GDZIE nie ROZRÓŻNIA
-    się B2B/B2C)
+    znaczenia (podobnie jak w art. 28e, 28f ust. 1, 28i i 28j ust. 1)
 
   → art. 28o — DELEGACJA dla MINISTRA finansów DO określenia W
     rozporządzeniu INNEGO miejsca świadczenia W szczególnych
@@ -255,7 +263,7 @@ VAT — dotąd TYLKO przelotna wzmianka wewnątrz innej sekcji)
 
 ⭐⭐⭐ PODSTAWOWA ZASADA (art. 113 ust. 1): ZWALNIA SIĘ od podatku
   sprzedaż DOKONYWANĄ przez PODATNIKÓW, U KTÓRYCH wartość SPRZEDAŻY
-  NIE PRZEKROCZYŁA łącznie W POPRZEDNIM roku podatkowym kwoty
+  NIE PRZEKROCZYŁA W POPRZEDNIM ANI W BIEŻĄCYM roku podatkowym kwoty
   **240 000 ZŁ** — DO wartości sprzedaży NIE WLICZA się kwoty
   podatku (LICZY SIĘ NETTO)
 
@@ -264,12 +272,17 @@ VAT — dotąd TYLKO przelotna wzmianka wewnątrz innej sekcji)
   terytorium KRAJU + EKSPORT towarów + WDT (wewnątrzwspólnotowa
   dostawa TOWARÓW)
 
-⭐⭐⭐ CO NIE WLICZA SIĘ DO LIMITU (art. 113 ust. 2) — CZĘSTY BŁĄD
+⭐⭐⭐ CO NIE WLICZA SIĘ DO LIMITU — CZĘSTY BŁĄD
   praktyczny:
-  → IMPORT USŁUG
-  → WNT (wewnątrzwspólnotowe NABYCIE towarów)
-  → dostawa, DLA KTÓREJ podatnikiem JEST nabywca (odwrotne
-    obciążenie)
+  → IMPORT USŁUG i WNT (nie są „sprzedażą” — art. 2 pkt 22)
+  → czynności ZWOLNIONE z art. 43 ust. 1 lub rozporządzenia z art. 82
+    ust. 3 (art. 113 ust. 2 pkt 2) — ⛔ ale WLICZA się transakcje
+    związane z NIERUCHOMOŚCIAMI (np. najem mieszkań), usługi z art. 43
+    ust. 1 pkt 7, 12 i 38–41 oraz ubezpieczeniowe, jeżeli nie są
+    transakcjami pomocniczymi
+  → dostawa towarów zaliczanych do ŚRODKÓW TRWAŁYCH i WNiP
+    podlegających amortyzacji (art. 113 ust. 2 pkt 3)
+  → SOTI nieopodatkowana w Polsce (art. 113 ust. 2 pkt 1a)
   → sprzedaż PODLEGAJĄCA opodatkowaniu POZA terytorium POLSKI
   → WSTO (wewnątrzwspólnotowa SPRZEDAŻ towarów NA odległość)
     NIEOPODATKOWANA na terytorium POLSKI
@@ -289,12 +302,15 @@ VAT — dotąd TYLKO przelotna wzmianka wewnątrz innej sekcji)
   PIERWSZEJ sprzedaży (art. 113 ust. 13, ⚠️ NIEZALEŻNIE od
   wysokości OBROTU — MUSZĄ być czynnymi PODATNIKAMI VAT od SAMEGO
   początku): ORIENTACYJNIE OBEJMUJE m.in. dostawę WYROBÓW z metali
-  SZLACHETNYCH, świadczenie USŁUG prawniczych, doradczych,
-  jubilerskich — ⚠️ PEŁNY katalog WYMAGA weryfikacji NA ISAP przy
+  SZLACHETNYCH, towarów akcyzowych (z wyjątkami), terenów budowlanych,
+  nowych środków transportu, sprzedaż NA ODLEGŁOŚĆ kosmetyków,
+  elektroniki, urządzeń elektrycznych i maszyn, części do pojazdów,
+  świadczenie USŁUG prawniczych, doradczych (poza rolniczymi),
+  jubilerskich, ściągania długów i factoringu — ⚠️ PEŁNY katalog WYMAGA weryfikacji NA ISAP przy
   KONKRETNEJ branży, TU podane TYLKO PRZYKŁADY
 
-⭐⭐⭐ ⚡ NOWY MECHANIZM — PROCEDURA SME (art. 113b i n., TRANSGRANICZNE
-  zwolnienie DLA małych PRZEDSIĘBIORSTW z UE): ⭐ ROZSZERZENIE
+⭐⭐⭐ ⚡ NOWY MECHANIZM — PROCEDURA SME (art. 113a — podmioty z innych państw UE
+  w Polsce; art. 113b — polscy podatnicy w innych państwach UE): ⭐ ROZSZERZENIE
   zwolnienia NA podmioty ZAGRANICZNE (Z INNYCH państw UE) — WARUNKI:
   1) POWIADOMIENIE państwa CZŁONKOWSKIEGO, W KTÓRYM podmiot MA
      SIEDZIBĘ, O zamiarze SKORZYSTANIA ze zwolnienia NA terytorium
@@ -302,6 +318,11 @@ VAT — dotąd TYLKO przelotna wzmianka wewnątrz innej sekcji)
   2) UZYSKANIE W tym PAŃSTWIE indywidualnego NUMERU identyfikacyjnego
      zawierającego KOD "EX" — SPECJALNY numer NA potrzeby
      korzystania ZE zwolnienia TRANSGRANICZNEGO
+  3) ROCZNY OBRÓT na terytorium UE do **100 000 EUR**, a sprzedaż
+     w Polsce do limitu z art. 113 ust. 1 (w poprzednim i bieżącym
+     roku) oraz brak czynności z art. 113 ust. 13 (art. 113a ust. 1)
+  → POLSKI podatnik w innym państwie UE: uprzednie powiadomienie
+    naczelnika US; numer PL…EX w 35 dni roboczych (art. 113b ust. 2–4)
   → ⭐ TO GENUINE, NOWA instytucja — ROZSZERZAJĄCA logikę zwolnienia
     podmiotowego POZA granice KRAJOWE, ZGODNIE Z unijną dyrektywą O
     procedurze SME (small AND medium enterprises)
@@ -339,7 +360,7 @@ DEFINICJA "TOWARU UŻYWANEGO" (art. 120 ust. 1 pkt 4): RUCHOME dobro
   naprawie — WYMAGA rzeczywistego wcześniejszego UŻYTKOWANIA (samo
   nabycie/magazynowanie/posiadanie BEZ faktycznego korzystania NIE
   WYSTARCZA, by uznać towar za "używany" w tym rozumieniu) — NIE
-  obejmuje nieruchomości
+  obejmuje nieruchomości ANI metali i kamieni SZLACHETNYCH
 
 MECHANIZM: podstawą opodatkowania jest MARŻA = różnica między kwotą
   SPRZEDAŻY a kwotą NABYCIA, POMNIEJSZONA o VAT (nie cała wartość
@@ -401,15 +422,20 @@ WARUNKI stawki 0% dla WDT (art. 42 ustawy VAT) — WSZYSTKIE łącznie:
      VAT-UE
   4) Dostawca ZŁOŻYŁ w terminie (do 25. dnia miesiąca po miesiącu
      powstania obowiązku) INFORMACJĘ PODSUMOWUJĄCĄ VAT-UE — BRAK tego
-     zgłoszenia WYKLUCZA stawkę 0%, nawet gdy pozostałe warunki
-     spełnione
+     zgłoszenia (albo błędne dane) WYKLUCZA stawkę 0%, CHYBA ŻE
+     podatnik należycie WYJAŚNIŁ uchybienie NA PIŚMIE naczelnikowi US
+     (art. 42 ust. 1a)
 
 ⭐ BRAK DOKUMENTACJI W TERMINIE — CO ROBIĆ (art. 42 ust. 12-12a):
   □ Rozliczenie KWARTALNE: jeśli dokumentów brak przed upływem terminu
     złożenia deklaracji za KOLEJNY kwartał — dostawę wykazuje się z
     KRAJOWĄ stawką (zwykle 23%), NIE jako WDT — możliwa KOREKTA po
     późniejszym zebraniu dokumentów
-  □ Analogiczny mechanizm przy rozliczeniu MIESIĘCZNYM
+  □ Rozliczenie MIESIĘCZNE: okres DŁUŻSZY — stawka krajowa dopiero
+    w okresie KOLEJNYM PO NASTĘPNYM, gdy do terminu tej deklaracji nadal
+    brak dowodów (ust. 12 pkt 2); do tego czasu dostawy NIE wykazuje się
+  □ Dowody otrzymane później → 0% wstecz, w okresie powstania obowiązku,
+    z korektą deklaracji i informacji podsumowującej (ust. 12a)
   □ NSA (uchwała I FPS 1/10): WYSTARCZY posiadanie TYLKO NIEKTÓRYCH z
     dowodów wymienionych w ustawie — nie wszystkich naraz, jeśli łącznie
     potwierdzają fakt wywozu/dostarczenia
@@ -426,7 +452,7 @@ WYJĄTEK PODMIOTOWY: podatnik ZWOLNIONY z VAT (korzystający ze
   od statusu stron)
 
 ORZECZNICTWO — ZAKRES ODPOWIEDZIALNOŚCI DOSTAWCY (TSUE, postanowienie
-  z 9.01.2023): CO DO ZASADY nie jest rolą podatnika BADANIE, czy
+  z 9.01.2023, C-289/22 — na tle prawa do ODLICZENIA, nie WDT): CO DO ZASADY nie jest rolą podatnika BADANIE, czy
   kontrahenci na WCZEŚNIEJSZYCH etapach łańcucha dostaw przestrzegali
   przepisów — to ORGAN PODATKOWY musi WYKAZAĆ, że podatnik dopuścił się
   oszustwa VAT lub o nim WIEDZIAŁ/mógł wiedzieć — korzystne dla
@@ -458,10 +484,10 @@ Checklist praktyczny:
 □ Czy nabywca ma WAŻNY i AKTYWNY numer VAT-UE — zweryfikuj w systemie
   VIES PRZED transakcją
 □ Czy zebrano WYMAGANE dowody wywozu/dostarczenia PRZED terminem
-  deklaracji — jeśli NIE, rozważ wykazanie ze stawką krajową z
-  możliwością późniejszej korekty
+  deklaracji — jeśli NIE, WDT nie wykazuje się za ten okres; stawka
+  krajowa dopiero w terminach z art. 42 ust. 12, potem korekta (ust. 12a)
 □ Czy złożono INFORMACJĘ PODSUMOWUJĄCĄ VAT-UE w terminie — BRAK tego
-  wyklucza 0% nawet przy pozostałych warunkach spełnionych
+  wyklucza 0%, chyba że uchybienie wyjaśniono na piśmie (ust. 1a)
 □ Czy to WDT (do kraju UE) czy EKSPORT (poza UE) — różne wymogi
   dokumentacyjne dla stawki 0% w każdym przypadku
 ```

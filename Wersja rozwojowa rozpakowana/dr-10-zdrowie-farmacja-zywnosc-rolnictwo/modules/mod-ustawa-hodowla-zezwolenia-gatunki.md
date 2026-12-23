@@ -25,11 +25,12 @@ DEFINICJA: nielegalna/niezarejestrowana hodowla prowadząca MASOWE,
   WYŁĄCZNIE dla zysku, bez dbałości o dobrostan, zdrowie, selekcję
   genetyczną — termin środowiskowy (kynologiczny), NIE ustawowy wprost
 
-PODSTAWA PRAWNA POŚREDNIA: sprzedaż zwierząt POZA zarejestrowanymi
-  hodowlami jest NIEZGODNA Z PRAWEM od 2012 r. — ⚠️ WAŻNE: samo
-  KUPNO psa od pseudohodowcy NIE JEST nielegalne dla osoby prywatnej
-  (kupujący nie ponosi odpowiedzialności prawnej, choć wspiera
-  nieetyczny proceder)
+PODSTAWA PRAWNA (ustawa o ochronie zwierząt, t.j. Dz.U. 2026 poz. 1485):
+  □ art. 10a ust. 1 pkt 3 — zakaz wprowadzania do obrotu psów i kotów poza miejscem chowu/hodowli
+  □ art. 10a ust. 2 i 6 — zakaz rozmnażania w celach handlowych poza hodowlami zarejestrowanymi w
+    ogólnokrajowych organizacjach społecznych zajmujących się hodowlą rasowych psów i kotów
+  □ art. 10b — zakaz NABYWANIA także dla KUPUJĄCEGO: na targowiskach, targach i giełdach oraz poza
+    miejscem chowu lub hodowli (wyjątek: schroniska, organizacje ochrony zwierząt)
 
 ⚡ POWIĄZANIE Z NOWĄ USTAWĄ O ZDROWIU ZWIERZĄT (patrz sekcja wyżej):
   każda hodowla psów/kotów RASOWYCH musi być ZGŁOSZONA/ZATWIERDZONA
@@ -112,9 +113,9 @@ PODSTAWA: Rozporządzenie MSWiA z 28.04.2003 r. (Dz.U. 2003 nr 77
   10) moskiewski stróżujący
   11) owczarek kaukaski
 
-PROCEDURA: wniosek do WÓJTA/BURMISTRZA/PREZYDENTA MIASTA właściwego
-  dla miejsca utrzymania psa/prowadzenia hodowli — termin: **30 DNI**
-  od nabycia psa. Organ WYDA ODMOWĘ, jeśli pies utrzymywany w
+PROCEDURA (art. 10): wniosek do WÓJTA/BURMISTRZA/PREZYDENTA MIASTA właściwego dla PLANOWANEGO miejsca
+  utrzymywania psa lub hodowli składa osoba ZAMIERZAJĄCA go utrzymywać — zezwolenie trzeba mieć
+  PRZED nabyciem psa. Organ WYDA ODMOWĘ, jeśli pies byłby utrzymywany w
   warunkach stanowiących zagrożenie — z tych samych względów MOŻE
   COFNĄĆ już wydane zezwolenie. Brak zezwolenia = WYKROCZENIE
   (grzywna, w skrajnych przypadkach PRZEPADEK psa)
@@ -142,7 +143,7 @@ PODSTAWA: Rozp. Rady (WE) 338/97 + Konwencja Waszyngtońska (Polska
     Warszawa) — wzór wg zał. I rozp. wykonawczego KE 792/2012
   □ REJESTR LOKALNY (dla przetrzymywania/hodowli w Polsce): prowadzi
     STAROSTA właściwy dla miejsca przetrzymywania — obowiązek
-    wynika z art. 27e ustawy o ochronie przyrody. Do rejestracji:
+    wynika z art. 64 ustawy o ochronie przyrody (t.j. Dz.U. 2026 poz. 1315). Do rejestracji:
     świadectwo legalnego przywozu LUB zaświadczenie weterynarza o
     urodzeniu w niewoli
   ⚠️ ZMIANA: nowy obowiązek rejestracji DODATKOWO dla hodowców

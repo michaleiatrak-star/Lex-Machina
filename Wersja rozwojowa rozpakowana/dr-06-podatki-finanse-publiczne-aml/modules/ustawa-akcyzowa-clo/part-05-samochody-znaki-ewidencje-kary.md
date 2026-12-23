@@ -43,17 +43,16 @@ WYŁĄCZENIE Z OBOWIĄZKU (art. 101): OBOWIĄZEK podatkowy Z tytułu WNT
   POŚREDNIKÓW handlowych W samochodach: krótkie "OKNO" 30-dniowe na
   DALSZĄ odsprzedaż BEZ zapłaty akcyzy W Polsce
 
-STAWKI (art. 105, potwierdzenie ZGODNE z JUŻ obecną tabelą W module):
-  □ 3,1% podstawy OPODATKOWANIA — silniki O pojemności DO 2000 cm³
-  □ 18,6% podstawy OPODATKOWANIA — silniki O pojemności POWYŻEJ
-    2000 cm³
-  ⭐ PREFERENCJE DLA pojazdów NISKOEMISYJNYCH: SAMOCHODY elektryczne
-  (BEV), wodorowe ORAZ (Z ZASTRZEŻENIAMI czasowymi DO 31.12.2029 r.)
-  hybrydy PLUG-IN (PHEV) O pojemności PONIŻEJ 2000 cm³ — KORZYSTAJĄ
-  z PREFERENCYJNEGO traktowania (⚠️ [NIEWERYFIKOWANE W PEŁNI] dokładny
-  MECHANIZM — czy PEŁNE zwolnienie, CZY obniżona STAWKA — wymaga
-  POTWIERDZENIA wprost NA ISAP przy konkretnej SPRAWIE, gdyż źródła
-  WTÓRNE różnią się W sformułowaniach)
+STAWKI (art. 105, t.j. Dz.U. 2026 poz. 412):
+  □ 18,6% — silniki powyżej 2000 cm³
+  □ 9,3% — hybrydy (zwykłe i PHEV) powyżej 2000 cm³ do 3500 cm³ (pkt 1a)
+  □ 1,55% — hybrydy bez ładowania z zewnątrz do 2000 cm³ włącznie (pkt 1b)
+  □ 3,1% — pozostałe
+  ⭐ ZWOLNIENIA (pełne, po uzyskaniu ZAŚWIADCZENIA naczelnika US):
+  □ pojazdy ELEKTRYCZNE i WODOROWE — bezterminowo (art. 109a)
+  □ hybrydy PLUG-IN do 2000 cm³ włącznie — do 31.12.2029 r. (art. 163a)
+  ⭐ ZWROT akcyzy przy WDT lub eksporcie samochodu: wniosek w ciągu ROKU od dostawy albo eksportu
+    (art. 107)
 
 TERMIN I DEKLARACJA: NA opłacenie akcyzy — 30 DNI od SPROWADZENIA
   pojazdu (LUB innego zdarzenia RODZĄCEGO obowiązek); NA złożenie

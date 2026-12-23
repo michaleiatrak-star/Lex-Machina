@@ -33,14 +33,14 @@ Zawiadomienie o nieprawidłowościach może złożyć każdy (art. 17). Decyzje 
 - Kontrola IH: planowa i doraźna (art. 22), uprawnienia (art. 23), próbki (art. 25), protokół (art. 26), środki po kontroli (art. 27–29).
 - Sprzedaż na odległość: kontrola zdalna, zakup kontrolny utrwalany obrazem lub dźwiękiem (art. 30–39).
 - Postępowanie w sprawie ogólnego bezpieczeństwa produktu przed Prezesem UOKiK: wszczęcie z urzędu (art. 40–41), czynności (art. 42), strona (art. 43), decyzje — produkt niebezpieczny lub niezgodny (art. 48), umorzenie (art. 49), obciążenia strony po decyzji (art. 50), odpowiednio KPA (art. 51).
-- Niewykonanie decyzji przy poważnym ryzyku: decyzje z art. 52–53 natychmiast wykonalne (art. 54).
+- Natychmiastowa wykonalność (art. 54): decyzje z art. 52 (stwierdzono, że produkt jest niebezpieczny) i art. 53 (poważne ryzyko).
 - Platformy internetowe i dostawcy usług społeczeństwa informacyjnego — oddział 5 (art. 55 i nast.).
 
 ## 4. Kary pieniężne (art. 60–88)
 
 - Katalog kar według podmiotu: producent (art. 60–63), upoważniony przedstawiciel (art. 64), importer (art. 65–69), dystrybutor (art. 70–73), podmiot gospodarczy (art. 74–79), osoba odpowiedzialna (art. 80), platforma (art. 81–82), dostawca usług (art. 83), kontrolowany (art. 84–85).
 - Przykład progu: producent wprowadzający produkt niezgodny z ogólnym wymaganiem bezpieczeństwa (art. 5 i 9 ust. 1 rozporządzenia 2023/988) — do 1 000 000 zł (art. 60). Pozostałe progi odczytaj z przepisu.
-- Organ nakładający: Prezes UOKiK (art. 60–76, 78, 80–83) albo wojewódzki inspektor IH (art. 77, 79, 84, 85); dyrektywy wymiaru — art. 86 ust. 3.
+- Organ nakładający: Prezes UOKiK (art. 60–76, 78, 80–83) albo wojewódzki inspektor IH (art. 77, 79, 84, 85); dyrektywy wymiaru — art. 86 ust. 3 (kary Prezesa UOKiK) i ust. 5 (kary IH).
 
 ## 5. Powiązania
 

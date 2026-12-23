@@ -30,19 +30,15 @@ SEKTOR PRYWATNY: zatrudnianie członków rodziny jest W POLSCE CAŁKOWICIE
   następuje WYŁĄCZNIE przez WEWNĘTRZNE polityki compliance/etyki danej
   organizacji (jeśli takie wdrożono) — nie ma tu przymusu ustawowego.
 
-SEKTOR PUBLICZNY: ustawa o finansach publicznych WYMAGA od urzędników
-  gospodarujących środkami publicznymi UNIKANIA sytuacji, które "MOGŁYBY
-  WYWOŁAĆ PODEJRZENIE o stronniczość lub rodzić konflikt interesów" —
-  naruszenie tego obowiązku RODZI konsekwencje (⚠️ dokładny rodzaj
-  sankcji niepotwierdzony w pełni w tej sesji — sprawdź przy konkretnej
-  sprawie, prawdopodobnie w powiązaniu z odpowiedzialnością za naruszenie
-  dyscypliny finansów publicznych, patrz DR-07 `mod-ustawa-dyscyplina-
-  finansow-publicznych.md`). W instytucjach publicznych PRAKTYKOWANE są
-  DODATKOWO przepisy WEWNĘTRZNE zakazujące zatrudniania krewnych na
-  stanowiskach PODLEGŁYCH SOBIE nawzajem (bezpośredni stosunek
-  podległości służbowej) — w razie konieczności przenosi się jedną z
-  osób na inne stanowisko, by uniknąć bezpośredniej relacji
-  przełożony-podwładny między krewnymi.
+SEKTOR PUBLICZNY — zakazy USTAWOWE (nie tylko regulaminowe):
+  □ Pracownicy samorządowi (art. 26 ustawy, t.j. Dz.U. 2024 poz. 1135): małżonkowie, krewni
+    do 2. stopnia, powinowaci 1. stopnia oraz osoby w stosunku przysposobienia, opieki lub
+    kurateli NIE MOGĄ być zatrudnieni, jeżeli powstałaby BEZPOŚREDNIA podległość służbowa
+  □ Służba cywilna (art. 79 ustawy, t.j. Dz.U. 2026 poz. 590): ten sam krąg — w urzędzie nie
+    może powstać stosunek podległości służbowej (także pośredniej)
+  □ Zajęcia dodatkowe: art. 30 ustawy o pracownikach samorządowych (zakaz zajęć wywołujących
+    podejrzenie o stronniczość lub interesowność; naruszenie → niezwłoczne rozwiązanie
+    stosunku pracy), art. 80 ustawy o służbie cywilnej (pisemna zgoda dyrektora generalnego)
 ```
 
 ---
@@ -116,10 +112,8 @@ wagi przywiązywanej do uczciwości.
 ```
 □ MECHANIZMY KONTROLI I AUDYTÓW — monitorowanie procesów zatrudniania/
   awansów przez NIEZALEŻNE jednostki lub zewnętrzne audyty
-□ OGRANICZENIE BEZPOŚREDNIEGO NADZORU nad członkami rodziny — w
-  instytucjach publicznych stosuje się zakaz zatrudniania krewnych na
-  stanowiskach bezpośrednio SOBIE PODLEGŁYCH; w razie potrzeby
-  przenoszenie na inne stanowiska (patrz sekcja 1)
+□ OGRANICZENIE NADZORU nad członkami rodziny — w samorządzie i służbie cywilnej to zakaz
+  USTAWOWY (sekcja 1); w pozostałych podmiotach — polityka wewnętrzna
 □ KANAŁY DLA SYGNALISTÓW — bezpieczne, anonimowe kanały zgłaszania
   przypadków nepotyzmu bez obawy o represje — bezpośrednie powiązanie z
   `mod-ustawa-sygnalisci.md` (DR-05/DR-15) i `mod-KP-naduzycia-
@@ -172,15 +166,13 @@ zależy od tego, KTO ponosi ryzyko decyzji kadrowej:
   dział kadr + bezpośredni przełożony, nie jednoosobowo)?
 □ Czy istnieje BEZPOŚREDNIA relacja podległości służbowej między
   krewnymi? Jeśli TAK — rozważ przeniesienie jednej z osób na inne
-  stanowisko, zwłaszcza w sektorze publicznym (gdzie może być to
-  WYMAGANE, nie tylko zalecane)
+  stanowisko; w samorządzie i służbie cywilnej podległość jest ZAKAZANA ustawą (sekcja 1)
 □ Czy wynagrodzenie/zakres obowiązków krewnego jest PROPORCJONALNY do
   analogicznych stanowisk zajmowanych przez osoby niepowiązane?
 □ Czy istnieje bezpieczny kanał zgłaszania podejrzeń nepotyzmu (ochrona
   sygnalisty)?
-□ Czy sprawa dotyczy SEKTORA PUBLICZNEGO — jeśli tak, sprawdź DODATKOWO
-  obowiązki z ustawy o finansach publicznych (unikanie sytuacji
-  rodzących PODEJRZENIE stronniczości, nie tylko faktyczną stronniczość)
+□ Czy sprawa dotyczy SEKTORA PUBLICZNEGO — jeśli tak, sprawdź art. 26 i 30 ustawy o
+  pracownikach samorządowych albo art. 79–80 ustawy o służbie cywilnej (sekcja 1)
 ```
 
 ---

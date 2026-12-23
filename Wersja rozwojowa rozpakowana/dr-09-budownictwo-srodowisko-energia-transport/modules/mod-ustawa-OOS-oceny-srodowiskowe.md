@@ -27,25 +27,31 @@ udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na 
 2. OOŚ dla przedsięwzięć (EIA — Environmental Impact Assessment):
    Przedsięwzięcia I grupy:  Zawsze wymagana OOŚ (art. 59 ust. 1)
    Przedsięwzięcia II grupy: Może wymagać (screening przez organ)
-   Organ: RDOŚ (Regionalny Dyrektor Ochrony Środowiska)
+   Organ: wójt/burmistrz/prezydent; RDOŚ — tylko przypadki z art. 75 ust. 1 pkt 1 (m.in. drogi
+   i linie „zawsze znacząco”, tereny zamknięte MON, obszary morskie, zmiana lasu)
 ```
 
 ## Decyzja o środowiskowych uwarunkowaniach (DŚU)
 
 ```
-Obowiązkowa przed: pozwoleniem na budowę, WZ, koncesją górniczą, decyzją wodnoprawną
-Termin:            90 dni (przedłużenia możliwe)
+Obowiązkowa przed: decyzjami z art. 72 ust. 1 (m.in. pozwolenie na budowę, WZ, koncesja
+                   geologiczna, pozwolenia wodnoprawne wskazane w pkt 6, ZRID, zezwolenia odpadowe)
+Termin:            ustal z KPA i przepisów szczególnych; czasu uzgodnień nie wlicza się (art. 35 § 5 KPA)
 Zawartość:         Warunki realizacji inwestycji, monitoring, działania kompensacyjne
 Odwołanie:         Do SKO (sprawy samorządowe) lub organu wyższego stopnia
-Ważność DŚU:       6 lat od wydania (możliwość przedłużenia o 4 lata)
+Ważność DŚU:       wniosek o decyzję następczą w 6 lat od dnia, gdy DŚU stała się OSTATECZNA
+                   (art. 72 ust. 3); do 10 lat — po stanowisku organu uzyskanym przed upływem
+                   6 lat (ust. 4); 10 lat wprost dla inwestycji z ust. 4b (m.in. jądrowe, offshore)
 ```
 
 ## Udział społeczeństwa
 
 ```
-21-dniowy termin na uwagi:    Obowiązkowy przy OOŚ dla przedsięwzięć
+30-dniowy termin na uwagi:    art. 33 ust. 1 pkt 7; spóźnione pozostawia się bez rozpatrzenia (art. 35)
 Publicznie dostępne wykazy:   Organ prowadzi rejestr DŚU na BIP
-Organizacje ekologiczne:      Mają prawa strony (art. 44 ustawy) — mogą zaskarżyć do WSA
+Organizacje ekologiczne:      Prawa strony po zgłoszeniu udziału — min. 12 miesięcy działalności
+                              przed wszczęciem (art. 44 ust. 1); odwołanie także bez udziału
+                              w I instancji (ust. 2)
 ```
 
 ## Ścieżka odwoławcza
@@ -65,7 +71,7 @@ DŚU wydana przez RDOŚ:
 - [ ] Aktualny t.j. UOOŚiS zweryfikowany w ISAP (Dz.U. 2026 poz. 670)?
 - [ ] Czy przedsięwzięcie I czy II grupy? (weryfikuj rozporządzenie RM)
 - [ ] Organ właściwy dla DŚU ustalony?
-- [ ] Termin ważności DŚU sprawdzony (6 lat)?
+- [ ] Termin z art. 72 ust. 3–4b policzony od ostateczności DŚU?
 - [ ] Udział organizacji ekologicznych uwzględniony?
 
 ## Weryfikacja online

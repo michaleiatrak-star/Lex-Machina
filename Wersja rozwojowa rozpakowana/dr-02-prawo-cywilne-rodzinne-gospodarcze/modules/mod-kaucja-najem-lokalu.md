@@ -20,8 +20,8 @@ całkowita luka.
 ```
 □ Art. 6 ustawy z 21.06.2001 r. o ochronie praw lokatorów, mieszkaniowym
   zasobie gminy i o zmianie Kodeksu cywilnego (dla najmu ZWYKŁEGO)
-□ Art. 19a ust. 4-5 tej samej ustawy (dla najmu OKAZJONALNEGO —
-  odrębny, WĘŻSZY limit)
+□ Art. 19a ust. 4-5 (najem OKAZJONALNY) i art. 19f ust. 5–8 (najem
+  INSTYTUCJONALNY) — odrębny, WĘŻSZY limit 6-krotności
 □ FUNKCJA: kaucja ZABEZPIECZA pokrycie NALEŻNOŚCI wynajmującego z
   tytułu najmu (zaległy czynsz, szkody w lokalu) ISTNIEJĄCYCH W DNIU
   OPRÓŻNIENIA lokalu — to NIE jest dodatkowa opłata za zawarcie umowy
@@ -45,8 +45,8 @@ całości miesięcznych obciążeń najemcy
 
 PRAKTYKA RYNKOWA: mimo że ustawa dopuszcza aż 12-krotność, w praktyce
   WYNAJMUJĄCY najczęściej żądają 1-3-KROTNOŚCI miesięcznego czynszu —
-  wyższe kaucje bywają zastrzeżeniem dla najmu INSTYTUCJONALNEGO lub
-  najmu okazjonalnego o podwyższonym ryzyku
+  przy najmie OKAZJONALNYM i INSTYTUCJONALNYM limit ustawowy to 6-KROTNOŚĆ
+  miesięcznego czynszu (art. 19a ust. 4, art. 19f)
 
 ⭐ Limit ten jest BEZWZGLĘDNIE WIĄŻĄCY — postanowienie umowy PRZEKRACZAJĄCE
   limit ustawowy jest NIEWAŻNE w tym zakresie, NAWET jeśli najemca
@@ -77,9 +77,9 @@ TERMIN ZWROTU: W CIĄGU 1 MIESIĄCA od dnia OPRÓŻNIENIA lokalu przez
     kaucja PIERWOTNIE pobrana (waloryzacja działa TYLKO na KORZYŚĆ
     najemcy przy wzroście czynszu, nigdy na jego NIEKORZYŚĆ przy
     ewentualnym spadku)
-  □ WYJĄTEK: BRAK obowiązku waloryzacji, gdy nowa umowa najmu jest
-    zawierana w związku z ZAMIANĄ lokalu, a najemca UZYSKAŁ już zwrot
-    kaucji z poprzedniego najmu BEZ jej waloryzacji
+  □ KAUCJI W OGÓLE SIĘ NIE POBIERA (art. 6 ust. 2), gdy umowa dotyczy
+    lokalu zamiennego lub najmu socjalnego albo jest zawierana w związku z
+    ZAMIANĄ lokalu, a najemca uzyskał zwrot kaucji BEZ jej waloryzacji
 
 TO OZNACZA: przy najmie DŁUGOTERMINOWYM z rosnącym czynszem (np.
   indeksacja roczna wg CPI/GUS), kwota zwracanej kaucji MOŻE być
@@ -129,8 +129,8 @@ PROCEDURA przy sporze o zwrot:
 ## 6. CHECKLIST PRAKTYCZNY
 
 ```
-□ Czy to najem ZWYKŁY (limit 12-krotność) czy OKAZJONALNY (limit
-  6-krotność) — sprawdź RODZAJ umowy PRZED oceną, czy żądana kaucja
+□ Czy to najem ZWYKŁY (limit 12-krotność) czy OKAZJONALNY albo INSTYTUCJONALNY
+  (limit 6-krotność) — sprawdź RODZAJ umowy PRZED oceną, czy żądana kaucja
   mieści się w granicach ustawowych
 □ Czy żądana/pobrana kaucja liczona jest od SAMEGO czynszu, czy
   BŁĘDNIE wliczono do niej opłaty za media/administrację

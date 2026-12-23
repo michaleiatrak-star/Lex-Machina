@@ -223,10 +223,10 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
 ⭐⭐ PRAKTYCZNA KONSEKWENCJA: powyżej 750 000 EUR — pełna procedura
   klasyczna powyżej progów UE (z modyfikacjami art. 360); poniżej —
   procedura klasyczna PODPROGOWA (głównie tryb podstawowy w trzech
-  wariantach — patrz moduł KIO). ⭐ Ustawa NIE wprowadza dla usług
-  społecznych żadnych istotnych ułatwień proceduralnych ponad to, co
-  wynika z reżimu podprogowego — sama kategoryzacja ma znaczenie
-  głównie sprawozdawcze/statystyczne.
+  wariantach — patrz moduł KIO). ⭐ ART. 361 — w obu grupach (pkt 1
+  i 2) zamawiający MOŻE ZASTRZEC zamówienie na wskazane kody CPV dla
+  wykonawców nienastawionych na zysk, spełniających łącznie warunki
+  z ust. 1; umowa wtedy na maks. 3 LATA (ust. 2).
 
 ⭐⭐ ART. 360 — dla zamówień z art. 359 pkt 1 (powyżej 750 000 EUR)
   zamawiający MOŻE NIE STOSOWAĆ przepisów dotyczących m.in.:
@@ -269,9 +269,9 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
   działu).
 - `mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna.md`
   — analogiczna konstrukcja umowy ramowej w zamówieniach sektorowych
-  (art. 389, odesłanie do art. 311-315) i w dziedzinach obronności
-  (możliwość wydłużenia okresu obowiązywania powyżej 7 lat w
-  szczególnych okolicznościach).
+  (art. 389 — regulacja własna, okres do 8 lat) i w dziedzinach
+  obronności (art. 422 — do 7 lat, dłużej tylko w nadzwyczajnych
+  okolicznościach).
 
 ## 7. POZOSTAJE DO POGŁĘBIENIA
 

@@ -237,7 +237,7 @@ linia jednolita i bogata — poniżej wybrane, najczęściej cytowane orzeczenia
 | Orzeczenie | Teza |
 |---|---|
 | SN, wyrok z 16.03.2021, sygn. II KK 74/21 (potwierdzone: sn.pl — baza orzeczeń, inforlex.pl, kbpp.pl, adwokat.suszynski.com.pl) | Kasacja RPO uwzględniona, uniewinnienie. SN wskazał wprost: ustawa z 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi NIE zawiera unormowań określających możliwość i warunki ograniczenia konstytucyjnej wolności poruszania się — akty rangi niższej niż ustawa (rozporządzenie z 31.03.2020) nie mogą limitować tej wolności |
-| SN, wyroki z 16.03.2021, sygn. II KK 64/21 i II KK 97/21 (potwierdzone: sn.pl, adwokat.suszynski.com.pl) — wydane tego samego dnia, ta sama linia | Analogiczna argumentacja — brak podstawy ustawowej dla zakazu przemieszczania się z rozporządzenia z 31.03.2020 |
+| SN, wyroki z 16.03.2021, sygn. II KK 64/21 i II KK 97/21 (potwierdzone: sn.pl, adwokat.suszynski.com.pl) — wydane tego samego dnia, ta sama linia | Analogiczna argumentacja — brak podstawy ustawowej dla zakazu przemieszczania się z rozporządzenia z 31.03.2020 (II KK 64/21: czyn z 11.04.2020, SN wskazał właściwe już rozporządzenie z 10.04.2020 o podobnym zakazie) i z 10.04.2020 (II KK 97/21) |
 | SN, wyrok z 14.04.2021, sygn. II KK 122/21 (potwierdzone: bip.brpo.gov.pl — pełny tekst orzeczenia) | Kontynuacja linii z 16.03.2021 — powołuje się wprost na II KK 74/21, II KK 64/21, II KK 97/21 jako ugruntowaną linię |
 
 **Wniosek praktyczny:** to jest linia JEDNOLITA (nie ma tu poważnej linii

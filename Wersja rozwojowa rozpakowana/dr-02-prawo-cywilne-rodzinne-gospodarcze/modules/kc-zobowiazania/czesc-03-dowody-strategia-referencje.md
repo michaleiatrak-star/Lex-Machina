@@ -130,7 +130,7 @@ REKOMENDACJA: □ Sąd — nakaz zapłaty  □ Sąd — tryb zwykły  □ Ugoda 
 
 ## ŹRÓDŁA ONLINE
 
-- KC: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001071
+- KC: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000795
 - KPC: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000468
 - SN: https://www.sn.pl
 - Kurs NBP (aktualna stopa): https://nbp.pl
