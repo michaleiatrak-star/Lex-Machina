@@ -54,10 +54,10 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
    - Tylko zdarzenia w ramach **świadczeń finansowanych przez NFZ w szpitalu**
    - Nie wymaga udowodnienia winy — wystarczy wykazanie, że zdarzenia można było uniknąć
    - Kwoty (waloryzowane co roku w dniu 6 września — ZAWSZE weryfikuj na rpp.gov.pl):
-     - Stan od **06.09.2026** (waloryzacja +3,6%; kwoty z publikacji branżowych — potwierdź na stronie RPP):
+     - Stan od **06.09.2026** (potwierdzone na stronie Rzecznika Praw Pacjenta 2026-12-23: https://www.gov.pl/web/rpp/wysokosc-swiadczenia-kompensacyjnego):
      - Zakażenie, uszkodzenie ciała, rozstrój zdrowia: **2 393–239 131 zł**
      - Śmierć pacjenta: **23 914–119 566 zł** dla każdej uprawnionej osoby
-     - Opłata od wniosku: **361 zł** (zwrot przy przyznaniu świadczenia, art. 67t ust. 5)
+     - Opłata od wniosku: **361 zł** (zwrot przy przyznaniu świadczenia, art. 67t ust. 5); od odwołania: **241 zł** (kwota z ustawy 200 zł, waloryzowana, art. 67ze ust. 2–3; zwrot przy uchyleniu decyzji, ust. 5)
      - (06.09.2025–05.09.2026: do 230 821 zł / 115 411 zł / 348 zł; wcześniej 222 800 / 111 400 / 335 zł)
    - Postępowania nie wszczyna się (umarza), gdy toczy się lub zakończyła sprawa cywilna o to samo
      zdarzenie albo wypłacono odszkodowanie (art. 67v); bieg przedawnienia jest zawieszony (art. 67w ust. 2)

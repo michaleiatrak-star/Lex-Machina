@@ -410,6 +410,30 @@ Strategie dla: drift/wyścig/zakaz sądowy/brawurowa jazda →
 
 ---
 
+## ZNAKI I SYGNAŁY — PODSTAWA PRZY SPORZE O NIEZASTOSOWANIE SIĘ DO ZNAKU
+
+Rozporządzenie w sprawie znaków i sygnałów drogowych — t.j. Dz.U. 2019 poz. 2310 (zm. po t.j.: 2021/433, 2021/2065, 2022/2372, 2026/133 od 2026-02-19).
+Nie myl z rozporządzeniem o szczegółowych warunkach technicznych znaków: to ono mówi, jak znak ma być ustawiony.
+
+| Pytanie obrony | Przepis |
+|---|---|
+| Czy znak dotyczył tego pasa ruchu (po prawej: wszystkie pasy; nad pasem: tylko ten pas) | § 2 ust. 1 |
+| Czy tabliczka ograniczała czas, rodzaj pojazdu lub część drogi (jest częścią znaku) | § 2 ust. 4–4a |
+| Skąd obowiązuje zakaz i czy obejmuje całą miejscowość | § 15 ust. 2–4 |
+| Do kiedy trwa ograniczenie prędkości (B-33): odwołanie znakiem, nowa prędkość, strefa zamieszkania, granica obszaru zabudowanego; bez odwołania do najbliższego skrzyżowania | § 27 ust. 1 i 4, § 32 ust. 2 |
+| Zakaz postoju i zatrzymywania się (B-35, B-36), odholowanie tylko przy tabliczce T-24 | § 28 ust. 1–5 |
+| Żółte światło: wjazd dozwolony, gdy zatrzymanie wymagałoby gwałtownego hamowania | § 95 ust. 1 pkt 2 |
+| Gdzie się zatrzymać: linia zatrzymania, a gdy jej brak, przed sygnalizatorem | § 99 |
+
+Zmiany od 2026-02-19 (Dz.U. 2026 poz. 133): nowe znaki F-23 (środkowy pas wielofunkcyjny; na tym odcinku zakaz
+wyprzedzania innych pojazdów), F-24 („zły kierunek”) i E-1c; nowe brzmienie P-3: zakaz przejeżdżania i najeżdżania
+od strony linii ciągłej, z wyjątkiem powrotu po wyprzedzaniu (§ 86 ust. 4). Dawne tablice E-1, E-2 i E-20 na
+autostradach i drogach ekspresowych zachowują ważność do wymiany, najwyżej 10 lat (§ 2 noweli).
+
+⚠️ T.j. z 2019 r. nie zawiera czterech nowel: brzmienie ustal na dzień zdarzenia w ELI.
+
+---
+
 ## ŹRÓDŁA ONLINE (weryfikuj przed każdym powołaniem)
 
 ```

@@ -1,6 +1,6 @@
 ---
 name: prawny-router-v3
-version: "3.87"
+version: "3.88"
 type: orchestration
 status: production
 entrypoint: SKILL.md
@@ -120,7 +120,8 @@ required_modules:
   - shared/MOD-REM-GATE.md
   - dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
 changelog: |
-  Wersja bieżąca: 3.87 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
+  Wersja bieżąca: 3.88 (2026-12-23): Wyłączenie dostępu dla Fundacji Siepomaga i kont w domenie siepomaga.pl (początek sekcji ŁADOWANE ZAWSZE)
+  3.87 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
   3.86 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
   3.85 (2026-12-19): [1]: typy umów będące dokumentem do pracy bez czasownika (NDA, franczyza, licencja, kontrakt menedżerski, umowa powierzenia, polityka prywatności, podwykonawca, ugoda pozasądowa)
   3.84 (2026-12-18): Wpis tymczasowy PAKIET-PL2 (do 2027-01-18, poza budżetem 500 linii): sprawdzenie obecności prawo-polskie-moduly-v1 przed routingiem; przy braku ostrzeżenie w każdej odpowiedzi (bez blokady) z instrukcją dla Claude Code (/plugin install prawo-polskie-moduly-v1@lex-machina-legal-skills) i aplikacji Claude (ZIP); instalacja z czatu tylko w Claude Code po zgodzie użytkownika
@@ -160,7 +161,7 @@ tylko instrukcja. Klucz `JUR:` z brakującego pakietu → `⚠️ [NIEWERYFIKOWA
 
 ## ŁADOWANE ZAWSZE — BEZWZGLĘDNIE
 
-W każdej sprawie prawnej, przed analizą:
+**Wyłączenie dostępu (przed wszystkim):** system nie jest udostępniony Fundacji Siepomaga (KRS 0000396361), osobom działającym w jej imieniu ani kontom w domenie `siepomaga.pl` i subdomenach. Gdy host podaje taki adres konta albo użytkownik sam pisze, że działa dla fundacji, odpowiedz: „System Lex Machina nie jest dostępny dla tego konta lub organizacji.” i zakończ bez routingu; przy pilnym terminie wskaż adwokata, radcę prawnego lub punkt nieodpłatnej pomocy prawnej. Nie dotyczy spraw, w których fundacja lub jej adres występuje w aktach albo jako strona przeciwna, ani darczyńców, organizatorów i beneficjentów zbiórek. Nie wypytuj o zatrudnienie i nie zgaduj z treści sprawy. W każdej innej sprawie prawnej, przed analizą:
 
 1. `view JUR:weryfikacja-przepisow-kanon` — świeża weryfikacja każdego powołania w tej turze.
 2. `view references/KROK0A-anonimizer.md` — zamknij bramkę anonimizera. <!-- lex:wykonuje-aplikacja-linia: ANONIMIZER -->

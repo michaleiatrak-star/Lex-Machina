@@ -1,5 +1,6 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.118 (2026-12-23): Uzupełnienia: FKZM (kwoty od 6.09.2026 u źródła), AMLR art. 19 (3000 EUR), bezczynność przy petycjach, nowela o wodociągach 2026/605, znaki drogowe, KRUS art. 5a–46
 - 3.117 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 - 3.116 (2026-12-23): W-6: 2026/1646 (USGr, PRD, UBiA, UCudz) w mocy od 2026-12-23; inspekcja dzienna jako podgląd w otwartych PR
 - 3.115 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty

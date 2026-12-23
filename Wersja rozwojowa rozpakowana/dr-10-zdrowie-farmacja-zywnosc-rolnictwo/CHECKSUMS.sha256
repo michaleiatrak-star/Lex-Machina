@@ -2,7 +2,7 @@
 35e6b9f262bcff1135292fc0dcdcac4176baece46735a760d07e0f61d0f9c7ac  ./MAPA-AKTOW.md
 3f9cf7cd239729f3105feb60e002df6239a889656d7d1752de5d6ff60bd14d63  ./MAPA-POKRYCIA.md
 93c70aa27ded8dd55a23051bde455f08453fa3d966b2b0d6bfde845a27df6de1  ./PORTABILITY-MANIFEST.md
-707ace0cb4a3a55b5fbf817c72c178bff55ed9398893a9d0418fe5e94b1e88ea  ./SKILL.md
+4e0dcdf30cf99a10cc6f033fd6286c211e0122b46280fb774bc3616be7e67471  ./SKILL.md
 a382d8462c2c8582cc67f736e5750f5cd6e641f3cd25e5b907e9d1b93e7609d9  ./WZORY-URZEDOWE.md
 ee2f304c7b47b9ae45e7c4a708348f6be9a5d29f60faa1b3f15124ea502375ea  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -27,11 +27,11 @@ d5b1098cf318096d17b373e8d31e8e4ac8b04eb30f0ea88207b48b006ce94284  ./modules/mod-
 13a8a238b1253809577c941282f84f89c4097ea5518fd3274d2f42d31aed860e  ./modules/mod-ustawa-inspekcja-weterynaryjna.md
 ac8be7e2bff3a8cfa7ddd5fa1e1a376e364de61d90c1e82a25f8ee4efbeb0bcc  ./modules/mod-ustawa-jakosc-opieka-zdrowotna.md
 fd1adcae04f9d9b513db2a7ece0e59f1f9f5326164137234ebff742ceaeb46f2  ./modules/mod-ustawa-lekarz-weterynarii-zawod.md
-7d1783b5107a882f42996c12b4882d3d36e9c49ad962b5417abdb5482312f6c4  ./modules/mod-ustawa-medyczne-szczegolowy.md
+0798cb89c34c144cee2af7d5cfc591a82d97d6ef9029cd5215c81ebc448adc97  ./modules/mod-ustawa-medyczne-szczegolowy.md
 68ab5bc5ba916391f8b1563e1a405dd1af001279333a490709217a6190812ef1  ./modules/mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne.md
 27f6fc5be3d6b043009b5ef2a8e0153c5b2a09510ab2f85ef7cceb9fb0401f04  ./modules/mod-ustawa-oswiata-szkolnictwo-wyzsze.md
 f8ae9c2cf287be3df08b81b8ec12fbbb4abf365296be6107b09cbe90788c2c16  ./modules/mod-ustawa-pielegniarka-polozna.md
-cb82776774d51da68142c5fd8237bf499e357b5074cde8deafdcfdbd58a8e207  ./modules/mod-ustawa-prawa-pacjenta-framework.md
+3aa1a98c3486d7136e5e4f30894f8f1799c16193ddd1027ecfdf56ce76fdff53  ./modules/mod-ustawa-prawa-pacjenta-framework.md
 c8812e8e5e1d573dd921c5d92eab3a13014f72718c9631b2d604e21243ff60d6  ./modules/mod-ustawa-produkty-biobojcze.md
 78f29c8f147cee7465bf450b0d35e4179f333dec116de50db88fcfe33f62fed1  ./modules/mod-ustawa-produkty-kosmetyczne.md
 55d3a4dda6298be7770e5184e7baefead3d375d009136f89efa1f96c23addc01  ./modules/mod-ustawa-psycholog-zawod.md
@@ -42,5 +42,5 @@ a36fc18f2a065bc46077c5077074feac58a60f817e7042ea0dc88d95563eb613  ./modules/mod-
 271d6f3b461927ac736debd4306cf7fa9071eb37b3df74096a44541e0fcd86de  ./modules/mod-ustawa-zawody-prawnicze-pokrewne.md
 e4e063b99d984ec510dc398cd1fefa0690b23266a1bb6e2a77aa823f07c45847  ./modules/mod-ustawa-zdrowie-psychiczne.md
 ed887524a474b7537b0efd4765ed855482968adeb821c97567ef13663b51c6ea  ./modules/mod-wyroby-medyczne.md
-7922d3e55a72dd80152a080cdb2d91855ca94936015705168b4e7ac8c4aa753d  ./references/CHANGELOG.md
+6b88790e7418e3f00e275a32ce2d7ca7b97d2fdfaefe2b72ab015d0dc3aa2d12  ./references/CHANGELOG.md
 855248345d0da0b0116e7414a8819b5e9c8ce4113495cb3b8388e40ac593d670  ./references/HISTORIA-ZMIAN-PLIKOW.md
