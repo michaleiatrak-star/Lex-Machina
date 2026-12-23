@@ -1,8 +1,8 @@
 613eddcc473e56ca4e7d7bdafc4e011d3ec2ec84c58c2555a3dcb491e9c42f82  ./KATALOG-TJ.md
-41e1fbf58d1691d074cfc8b12eec8a4d80796567383ff865570cc97baba19ea5  ./MAPA-AKTOW.md
+966713a490d1afcb7b06ad2a8000e76ea8d9b344dafc0e38c9353006eef51433  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-6c6e7e1a056e8afef3a7ae1ed525fb33ab18875a95963322343cb91553235de6  ./SKILL.md
+689cc1cc43d6477de4ca6cdd1b74ae99427438341413cac9a5369f04bfb6000f  ./SKILL.md
 0baa594d1d7b9e3a7ebfd6215e04a074f84a227c71d02a1abe051e5e107a8341  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -85,7 +85,7 @@ a69b33e376372d234950a8091c6df35044536d89964386a9529552f2ca5cbb79  ./modules/mod-
 33f0d29a4bfd3035ccd1564473698e65c6685b7f63ad32480f6fc302070366cc  ./modules/mod-liczba-pelnomocnikow-strona-samodzielna.md
 33c4065324317d7840c732056c4e70c589bb764c1a08ff3eab39524542bdbfb9  ./modules/mod-parabanki-chwilowki-lombardy-lichwa.md
 bac007c4b2f2c6cb13fb5e5dfa7032df0aa2f970ec4ffdca0b35a03acf3e7477  ./modules/mod-piecza-zastepcza-rodzina-zastepcza.md
-f4d2bcfc9c0c772dc3b49cb289274f6d55f7b7f6da73fc97cdeae6e19a128ec1  ./modules/mod-pies-droga-rowerowa-odpowiedzialnosc.md
+8831ff16d241721b86cc19e9eb5e439c04d28255d95b5d7b685df6c4fc4dda02  ./modules/mod-pies-droga-rowerowa-odpowiedzialnosc.md
 739f1f3ca07e03a75203b2bca90c17faecf6d25925fe65809b38b0bd407e45d8  ./modules/mod-prawo-przedsiebiorcow.md
 c805d1fc94c1ab871f10b5cb1632d60c6b7432caa14fd7b6d623e3818b8c415d  ./modules/mod-prawo-spoldzielcze.md
 f71bf435c90fd2dc09717d1348ab39eaa79a15e9bb8cf8ec4cab70becdaac5e2  ./modules/mod-prawo-wekslowe-czekowe.md
@@ -106,7 +106,7 @@ ca260e56c280ed6dd2bafda3c94745a1844352c661e8118eb62f279ed6d96d27  ./modules/mod-
 a502637cac50aba93ea1bd3da90fde6c5c96d90ccb8043d9f2a0df55d891b74b  ./modules/mod-ustawa-frankowa-2026-procedura.md
 2c584e1a1969dd86ccc508afb7f2a4f6c84564dab5875379a7a34db74d1523b6  ./modules/mod-ustawa-fundacja-rodzinna.md
 80df583df819629c66d18310c370b251ea81a1eb5e93aae67c39484694e94c33  ./modules/mod-ustawa-fundacje-stowarzyszenia.md
-0821c982d548599368dedfbc4c6ed5c183ea3fb55034ca410d7fc08e4bd02d6d  ./modules/mod-ustawa-kredyt-konsumencki-SKD.md
+0cafdb60acfd444ca88112af04b77c8308e85e513d571b58ed63636c5b5d32c8  ./modules/mod-ustawa-kredyt-konsumencki-SKD.md
 478080bba06c3b9ffde2d65c2269209d72b12fecc4bebe56c49f060bc3f4f93a  ./modules/mod-ustawa-monopole-panstwowe.md
 f0798154cb33ff7cf2a6d57010e480890ee17f5380cb3f1b59f0a46f929542e0  ./modules/mod-ustawa-ochrona-praw-lokatorow-najem-eksmisja.md
 157732d6469b8ac64549476792c9fb0b615b2a3800dcd1559a88ff7e53f7bcae  ./modules/mod-ustawa-ogolne-bezpieczenstwo-produktow.md
@@ -124,7 +124,7 @@ bb30c8bebb82e54e73ded34b9cfc455f71fe60c854ae62b50b2336caa9731004  ./modules/mod-
 c88f4aa3f84f25eaf7d5648622abbc39a42e8a10fc649673794c08bdf97ec12b  ./modules/mod-ustawa-zastaw-rejestrowy.md
 c2ceadccfb6e358ec20768e9b941a08ceba1fb8b9c66d6947191afb2ec25f1db  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 ce5239152adb77bb66ef816bfe36bfff3e7761b98fbad4c1a19db0eb92531717  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-cc6c421de0d5265317b86fcb17d09e8a024aa58fa2404792f22db5ab247773d1  ./references/CHANGELOG.md
+8d251623075c56e189f672b3bcdb23ec19665b19c3c1ba6f55bb61673a126aa1  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

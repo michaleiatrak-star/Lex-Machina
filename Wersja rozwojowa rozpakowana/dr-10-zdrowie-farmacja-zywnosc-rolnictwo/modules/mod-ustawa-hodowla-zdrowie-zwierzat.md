@@ -444,16 +444,16 @@ WYMOGI DLA HODOWCÓW W ZALEŻNOŚCI OD STREFY:
 
 ⭐ ODSZKODOWANIA: hodowcy, u których wystąpiło ognisko ASF,
   SPEŁNIAJĄCY wymagania weterynaryjne (W TYM identyfikacji i
-  rejestracji świń — ⚠️ WARUNEK KONIECZNY, brak prawidłowej
-  rejestracji MOŻE wykluczyć odszkodowanie) otrzymują odszkodowanie
+  rejestracji świń — ⚠️ naruszenie w ciągu 6 miesięcy przed
+  ogniskiem zmniejsza odszkodowanie o 15–30%, art. 47 ust. 6 pkt 1 ustawy o zdrowiu zwierząt;
+  całkowite wyłączenia: ust. 5) otrzymują odszkodowanie
   za: świnie zabite z nakazu Inspekcji, ZNISZCZONE PASZE, oraz SPRZĘT
 
 ⭐ OBOWIĄZEK ZGŁOSZENIA: KAŻDY hodowca, u którego wystąpiły
   niepokojące objawy chorobowe LUB PADNIĘCIA świń, MUSI zgłosić to
-  BEZPOŚREDNIO powiatowemu lekarzowi weterynarii, ZA POŚREDNICTWEM
-  opiekującego się gospodarstwem lekarza weterynarii, LUB ZA
-  pośrednictwem właściwego organu samorządu terytorialnego (wójt/
-  burmistrz/prezydent)
+  powiatowemu lekarzowi weterynarii, a o nietypowych padnięciach i objawach lekarzowi weterynarii
+  (art. 18 rozp. 2016/429, art. 10 ustawy o zdrowiu zwierząt). Zgłoszenie przez wójta przewidywał
+  art. 42 dawnej ustawy; nowa ustawa go nie powtarza
 
 Potwierdzone w 10+ zgodnych, bardzo aktualnych źródeł (agroprofil.pl,
 agronews.com.pl, agropolska.pl, wiescirolnicze.pl, wetgiw.gov.pl
@@ -468,8 +468,8 @@ wszystkich unikalnych elementów obu)
 ```
 ⚡ ŚWIEŻA ZMIANA PODSTAWY PRAWNEJ: nowa USTAWA O ZDROWIU ZWIERZĄT z
 21.11.2025 r. (Dz.U. 2025 poz. 1795) — weszła w życie **18 MARCA
-2026 R.**, ZASTĘPUJĄC dotychczasową ustawę z 11.03.2004 r. o ochronie
-zdrowia zwierząt (przepis o szczepieniu: był art. 56, TERAZ art. 44).
+2026 R.**, PRZEJMUJĄC przepisy ustawy z 11.03.2004 r. o ochronie
+zdrowia zwierząt, zawężonej przez art. 114 (przepis o szczepieniu: był art. 56, TERAZ art. 44).
 Okres przejściowy 3 miesiące — zakończył się **18 CZERWCA 2026 R.**
 
 SZCZEPIENIE PRZECIWKO WŚCIEKLIŹNIE (psy) — OBOWIĄZEK NIEZMIENIONY co
@@ -698,7 +698,7 @@ maksymalizowanie rygoru, lecz wykonalność.
 ⚠️ DO ZWERYFIKOWANIA PRZED POWOŁANIEM (źródło Rząd 3, pojedyncze):
 zaostrzenie kar za znęcanie się nad zwierzętami, regulacje
 dobrostanu w hodowlach i zwiększenie nadzoru nad schroniskami —
-sygnalizowane jako element tej samej nowelizacji, ale
+sygnalizowane jako element tej samej nowelizacji (nadzór nad schroniskami → `mod-ustawa-inspekcja-weterynaryjna.md`), ale
 NIEPOTWIERDZONE w wystarczającej liczbie źródeł. Jeżeli sprawa
 dotyczy WYMIARU KARY z art. 35 ustawy o ochronie zwierząt,
 sprawdź brzmienie w ELI (RZĄD 1) — nie opieraj się na tym akapicie.

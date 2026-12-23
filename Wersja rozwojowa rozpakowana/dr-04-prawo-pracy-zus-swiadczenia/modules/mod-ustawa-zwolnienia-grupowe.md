@@ -181,4 +181,4 @@ Stan faktyczny → kwalifikacja → procedura → odprawa (obliczenie) → dowod
 
 ---
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000570
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001195

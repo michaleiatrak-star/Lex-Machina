@@ -56,14 +56,30 @@ Ubezpieczenie społeczne rolników (emerytalno-rentowe, wypadkowe, chorobowe i m
 ### Warunki podlegania KRUS (art. 5a, 5b, 7, 16)
 
 ```
-Z mocy ustawy, wypadkowe, chorobowe i macierzyńskie (art. 7 ust. 1) oraz emerytalno-rentowe (art. 16 ust. 1):
+Wypadkowe, chorobowe i macierzyńskie z mocy ustawy (art. 7 ust. 1):
   □ rolnik z gospodarstwem powyżej 1 ha przeliczeniowego lub działem specjalnym, domownik takiego rolnika
   □ brak innego ubezpieczenia społecznego i prawa do emerytury, renty lub świadczeń
   □ pomocnik rolnika: tylko jednorazowe odszkodowanie (art. 7 ust. 1a)
 
-Na wniosek:
-  □ inny rolnik lub domownik, dla którego działalność rolnicza jest stałym źródłem utrzymania (art. 7 ust. 2)
+Wypadkowe, chorobowe i macierzyńskie na wniosek:
+  □ inny rolnik lub domownik, dla którego działalność rolnicza jest stałym źródłem utrzymania, oraz
+    rolnik, który przeznaczył grunty do zalesienia (art. 7 ust. 2)
   □ kto ma inne ubezpieczenie, emeryturę lub rentę: tylko jednorazowe odszkodowanie (art. 7 ust. 3)
+  ⛔ nie dla emerytów i rencistów z orzeczoną niezdolnością do samodzielnej egzystencji (art. 7 ust. 4)
+
+Emerytalno-rentowe z mocy ustawy (art. 16 ust. 1) — krąg osób INNY niż w art. 7:
+  □ rolnik powyżej 1 ha przeliczeniowego lub z działem specjalnym oraz jego domownik (pkt 1–2)
+  □ pobierający rentę strukturalną współfinansowaną z funduszy UE (pkt 3) i jego małżonek, jeżeli renta
+    jest wypłacana ze zwiększeniem na małżonka (pkt 4)
+
+Emerytalno-rentowe na wniosek (art. 16 ust. 2):
+  □ inny rolnik lub domownik, który podlega ubezpieczeniu z art. 7 w PEŁNYM zakresie (pkt 1)
+  □ były rolnik, który zaprzestał działalności bez prawa do emerytury lub renty, po co najmniej
+    12 latach i 6 miesiącach ubezpieczenia emerytalno-rentowego (pkt 2)
+  □ pobierający okresową rentę rolniczą z tytułu niezdolności do pracy (pkt 3)
+  □ pobierający rodzicielskie świadczenie uzupełniające, do uzyskania 25 lat ubezpieczenia (pkt 3a)
+⛔ Wyłączenie (art. 16 ust. 3): inne ubezpieczenie społeczne albo prawo do emerytury, renty lub świadczeń
+   z ubezpieczeń społecznych. Obejmuje ust. 1 oraz ust. 2 pkt 1 i 2; pkt 3 i 3a NIE
 
 Działalność gospodarcza a pozostanie w KRUS (art. 5a), warunki łączne:
   □ co najmniej 3 lata nieprzerwanego ubezpieczenia w pełnym zakresie z mocy ustawy

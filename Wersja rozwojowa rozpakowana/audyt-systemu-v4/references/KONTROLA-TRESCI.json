@@ -4917,7 +4917,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "f4d2bcfc9c0c",
+   "sha": "8831ff16d241",
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-prawo-przedsiebiorcow.md": {
@@ -5560,7 +5560,7 @@
    },
    "otwarte": 0,
    "porownane": 15,
-   "sha": "0821c982d548",
+   "sha": "0cafdb60acfd",
    "wartosci": 16
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-monopole-panstwowe.md": {
@@ -6852,6 +6852,7 @@
    "data": "2026-12-23",
    "mechaniczna": {
     "DU/2026/1342": [
+     "106",
      "115",
      "228",
      "229",
@@ -6860,13 +6861,14 @@
      "250a",
      "251",
      "258",
+     "60",
      "65"
     ]
    },
    "otwarte": 0,
    "porownane": 10,
-   "sha": "712344725003",
-   "wartosci": 10
+   "sha": "02b6dc430ef7",
+   "wartosci": 11
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art255b-patostreaming.md": {
    "data": "2026-12-22",
@@ -9518,8 +9520,10 @@
      "14",
      "15",
      "16",
+     "3",
      "4",
      "4a",
+     "5",
      "7",
      "7a",
      "8",
@@ -9530,7 +9534,9 @@
      "14",
      "15",
      "16",
+     "3",
      "4",
+     "5",
      "7",
      "8",
      "9"
@@ -9540,7 +9546,9 @@
      "14",
      "15",
      "16",
+     "3",
      "4",
+     "5",
      "7",
      "8",
      "9"
@@ -9548,8 +9556,8 @@
    },
    "otwarte": 0,
    "porownane": 8,
-   "sha": "30cb78f6cbb3",
-   "wartosci": 11
+   "sha": "d8c840169a56",
+   "wartosci": 12
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-oplaty-w-sprawach-karnych.md": {
    "data": "2026-12-23",
@@ -10071,15 +10079,26 @@
    "data": "2026-12-23",
    "mechaniczna": {
     "DU/2025/1770": [
+     "10",
      "11",
+     "12",
+     "13",
+     "14",
+     "16",
+     "21",
+     "36",
+     "46",
+     "5a",
+     "5b",
      "6",
-     "7"
+     "7",
+     "9"
     ]
    },
    "otwarte": 0,
-   "porownane": 0,
-   "sha": "178a12020780",
-   "wartosci": 3
+   "porownane": 5,
+   "sha": "d336364c55d5",
+   "wartosci": 21
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ROZP-SKLADKOWE-podstawa-wymiaru.md": {
    "data": "2026-12-23",
@@ -11371,7 +11390,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "29fcd75a01f0",
+   "sha": "07652ee22dfa",
    "wartosci": 21
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-wypadek-przy-pracy-choroba-zawodowa.md": {
@@ -12656,7 +12675,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "a3bf783a083a",
+   "sha": "f7b3a0776b52",
    "wartosci": 2
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-wojewoda-administracja-rzadowa.md": {
@@ -15229,7 +15248,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "5764e663ec0a",
+   "sha": "6b62b5b73886",
    "wartosci": 5
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-ryczalt-przychody.md": {
@@ -19763,6 +19782,7 @@
     "DU/2026/795": [
      "126",
      "362",
+     "366",
      "46",
      "47",
      "48",
@@ -19772,9 +19792,9 @@
     ]
    },
    "otwarte": 0,
-   "porownane": 19,
-   "sha": "e722b3f3de07",
-   "wartosci": 34
+   "porownane": 20,
+   "sha": "d4f09be1f953",
+   "wartosci": 35
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-umowa-przewozu-CMR-konwencje-przewozowe.md": {
    "data": "2026-12-22",
@@ -22319,6 +22339,7 @@
    "mechaniczna": {
     "DU/2021/1342": [
      "10",
+     "114",
      "12",
      "18",
      "19",
@@ -22387,6 +22408,7 @@
     ],
     "DU/2025/1795": [
      "10",
+     "114",
      "12",
      "18",
      "19",
@@ -22402,6 +22424,7 @@
     ],
     "DU/2026/1462": [
      "10",
+     "114",
      "12",
      "18",
      "19",
@@ -22443,8 +22466,8 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "3bf2a78c06d6",
-   "wartosci": 37
+   "sha": "67c0964d69b2",
+   "wartosci": 39
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-hodowla-zezwolenia-gatunki.md": {
    "data": "2026-12-23",
@@ -22482,27 +22505,87 @@
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-inspekcja-weterynaryjna.md": {
    "data": "2026-12-23",
    "mechaniczna": {
-    "DU/2024/12": [
-     "42",
+    "DU/2023/1075": [
+     "11",
+     "4",
+     "45",
+     "47",
+     "49",
+     "77",
+     "85",
      "9"
     ],
+    "DU/2024/12": [
+     "11",
+     "4",
+     "9"
+    ],
+    "DU/2025/1424": [
+     "4"
+    ],
     "DU/2025/1675": [
-     "42",
+     "11",
+     "4",
+     "45",
+     "47",
+     "49",
      "9"
     ],
     "DU/2025/1795": [
-     "42",
+     "1",
+     "10",
+     "100",
+     "101",
+     "102",
+     "11",
+     "114",
+     "11c",
+     "12",
+     "127",
+     "129",
+     "141",
+     "142",
+     "145",
+     "146",
+     "147",
+     "18",
+     "25",
+     "27",
+     "4",
+     "43",
+     "44",
+     "45",
+     "47",
+     "49",
+     "50",
+     "51",
+     "55",
+     "56",
+     "58",
+     "62",
+     "77",
+     "85",
+     "9",
+     "98"
+    ],
+    "DU/2026/1485": [
+     "11",
+     "11b",
+     "11c",
+     "4",
      "9"
     ],
     "DU/2026/981": [
-     "42",
+     "11",
+     "11b",
+     "4",
      "9"
     ]
    },
    "otwarte": 0,
-   "porownane": 0,
-   "sha": "13a8a238b125",
-   "wartosci": 1
+   "porownane": 6,
+   "sha": "ebb5c377a72f",
+   "wartosci": 16
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-jakosc-opieka-zdrowotna.md": {
    "data": "2026-12-22",

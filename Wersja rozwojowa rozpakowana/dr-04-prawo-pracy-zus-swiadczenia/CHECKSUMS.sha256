@@ -2,7 +2,7 @@
 7f4bc5704276e0d683b0c0747b3a7233a5f62d99b2bfcb95ceee7e2156319910  ./MAPA-AKTOW.md
 84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-3979f7a24c6018f3691bfae524656ca3e9f2797f3fcd07cd6b7507760fd9f8ae  ./SKILL.md
+d8d42e5451a48ad1bff0d4c4d196f9d73473d07197ad725bc28dd891fa42d841  ./SKILL.md
 c8231c96ec0e743715e453ea205a5d1ec694476c5337b62f642263de18e9da89  ./WZORY-URZEDOWE.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
@@ -20,7 +20,7 @@ f403d4b7cdf47551c25133d6f1f947fd23d3944cee04043c6e7357daf1f8724e  ./modules/mod-
 40aa4d4fd5647863069eedbae2329587ec90ed627c6573f73cbe58017523c04a  ./modules/mod-KP-naduzycia-pracodawcy-limity-kary-degradacja.md
 2460a399975446e17741dba802ac4f13487e6574a1f17636ea01bff71841714b  ./modules/mod-KP-praca-zdalna.md
 3345d51cfd85fa0dca756747c2fd99d96d4c95968ccdbdbf3af6075ff01a108b  ./modules/mod-KP-prawo-pracy.md
-2349130299a73c4aec52dd89bf9cac41c1d4e544206ac01f817bbd3ff1df5188  ./modules/mod-KRUS-rolnicze-ubezpieczenia.md
+d336364c55d5acda6bb59c9e03a5aec824e2fb2c2f920440f424f139a39aa49f  ./modules/mod-KRUS-rolnicze-ubezpieczenia.md
 003c86306c5b7755e762b755a8f492895e4254f2a119409210bf6fbcc90f7dcd  ./modules/mod-ROZP-SKLADKOWE-podstawa-wymiaru.md
 e97958fd8b6b2cb6554074519a6eba48577feabd814e759c07e2b44528883bd3  ./modules/mod-SUS-ZUS-ubezpieczenia-spoleczne.md
 c148047cc86936312bcf07d53295d16748b59cb45590df68da4848fdcff814e2  ./modules/mod-SUS-current-state-COV.md
@@ -60,8 +60,8 @@ a28f91e6fc596d4f7bedf86fe93e1d9097250fd46c1b168705edd7e15c027486  ./modules/mod-
 1278fb0cb508054c2127c38f464bbf490661bbc165c44a336a8f8500bb54cfdc  ./modules/mod-ustawa-zasilkowa-choroba-macierzynstwo.md
 cfbfe4a05fad7ae1e19d17e4af0f0dd86cd182e4fc822ddb7bbb9ce8ff0c6a63  ./modules/mod-ustawa-zasilkowa-current-state-COV.md
 19c70bdac8adcfe060f1d22283b76f0c4da6485523653d7ad938b4778fa2a03b  ./modules/mod-ustawa-zwiazki-zawodowe-spory-zbiorowe.md
-29fcd75a01f0df83e8309fb26a70aa122a9c5361addd1e462dc8f0d6018d0397  ./modules/mod-ustawa-zwolnienia-grupowe.md
+07652ee22dfa556e546c588454f3a9e5be299e63f2048c0a94fc1ac1cbb9ed64  ./modules/mod-ustawa-zwolnienia-grupowe.md
 c95ea04141ba265ccf3764dfdd866d4644f9db00b190d5fbf46c97d57ad7c879  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 20b5dd9b1d8f8c075c646b3d1371d9728d710d6ddd87d4dcf96e4267f7cd9d08  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-2100a716282b13a1a45dc90b830d3c605e0d9a0ea777694cc5da81b25dbcfcb1  ./references/CHANGELOG.md
+9a19dfb0324c87fca05cfdee272df270dbc36249743bcf2b1b86593961edced7  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md

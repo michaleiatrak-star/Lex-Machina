@@ -85,8 +85,12 @@ piśmie (PRAWO-HARDGATE).
 
 - Korupcja urzędnicza (funkcja publiczna) — kryterium rozgraniczające
   od korupcji wyborczej → `mod-KK-art228-231-korupcja-urzednicza.md`.
-- Kontekst ustrojowy wyborów (Kodeks wyborczy, PKW) — moduł jeszcze nie
-  istnieje w dr-01, do utworzenia przy pierwszej samodzielnej sprawie
-  wyborczej → `dr-01-ustroj-konstytucyjny-i-zrodla-prawa/SKILL.md`.
+- Kodeks wyborczy (t.j. Dz.U. 2026 poz. 1261) — system NIE ma osobnego modułu; brzmienie
+  czytaj w ELI (DU/2026/1261), kontekst ustrojowy → `dr-01-ustroj-konstytucyjny-i-zrodla-prawa/SKILL.md`.
+  Czyny pokrewne, rozgraniczenie z art. 250a KK (tam korzyść za GŁOSOWANIE):
+  - korzyść za zbieranie lub złożenie PODPISU pod zgłoszeniem kandydata — zakaz art. 106 § 3,
+    kara art. 497 § 3 Kodeksu wyborczego: grzywna 10 000 – 50 000 zł (obie strony);
+  - PEŁNOMOCNICTWO do głosowania za korzyść — zakaz art. 60 § 3, kara art. 512: areszt albo
+    grzywna (udzielający pełnomocnictwa).
 - Działanie zorganizowane / grupa przestępcza jako okoliczność
   zaostrzająca → `mod-KK-kwalifikator-karnomaterialny.md`.
