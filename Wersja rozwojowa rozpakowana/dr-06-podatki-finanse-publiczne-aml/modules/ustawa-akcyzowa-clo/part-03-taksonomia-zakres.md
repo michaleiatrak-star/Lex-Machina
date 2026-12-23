@@ -61,9 +61,11 @@ prawnym):
      LUKA klasyfikacyjna pozostaje
 
   3) ⭐⭐ NADUŻYCIE SKAŻONEGO (DENATUROWANEGO) ALKOHOLU — spirytus
-     SKAŻONY (uczyniony niezdatnym do spożycia) jest ZWOLNIONY z
-     akcyzy (bo akcyza OBCIĄŻA co do zasady KONSUMPCJĘ napojów
-     alkoholowych, NIE alkohol przemysłowy) — TECHNIKI nadużycia:
+     SKAŻONY jest ZWOLNIONY z akcyzy TYLKO warunkowo: (i) CAŁKOWICIE
+     skażony dopuszczonymi środkami (art. 30 ust. 9 pkt 1) albo (ii)
+     skażony określonymi środkami i użyty do wyrobów NIEPRZEZNACZONYCH
+     do spożycia przez ludzi, po spełnieniu warunków z art. 32 ust. 4
+     pkt 2 i ust. 5 i n.; naruszenie warunków = akcyza — TECHNIKI nadużycia:
      (a) "ODKAŻANIE" — częściowe LUB całkowite USUWANIE środka
      skażającego (zakazane WPROST już w przepisach MIĘDZYWOJENNYCH,
      art. o powrotnym uzyskiwaniu spirytusu ze skażonego), (b)
@@ -142,30 +144,32 @@ potwierdzający, że temat skażonego alkoholu POZOSTAJE aktywny).
 
 ## 1. PODATEK AKCYZOWY — ZAKRES
 
-### Wyroby akcyzowe (art. 2 ustawy akcyzowej)
+### Wyroby akcyzowe (art. 2 ust. 1 pkt 1 ustawy akcyzowej) oraz samochody osobowe i opłata od napojów (nie są wyrobami akcyzowymi)
 
 | Kategoria | Stawka (orientacyjna — weryfikuj!) | Podstawa |
 |-----------|-----------------------------------|----------|
 | Benzyny silnikowe (CN 2710 12 45, 2710 12 49) | ustawowo **1 529 zł**/1000 l; **3.10–31.12.2026: 1 239 zł**/1000 l (obniżka rozporządzeniem Dz.U. 2026 poz. 1289 na podstawie art. 11 ustawy 2026/1287). Od 1.01.2027 stawka ustawowa, chyba że wydano kolejne rozporządzenie — sprawdź w ELI. ⛔ Do 2026-12-22 tabela podawała 1 565 i 1 540 zł z „Zał. nr 2” | art. 89 ust. 1 pkt 2 u.p.a. (odczyt ELI 2026-12-22) |
 | Oleje napędowe (CN 2710 19 43, 2710 20 11) | ustawowo **1 160 zł**/1000 l; **3.10–31.12.2026: 880 zł**/1000 l (Dz.U. 2026 poz. 1289; tak samo biokomponenty — pkt 8). ⛔ Do 2026-12-22 było 1 196 zł | art. 89 ust. 1 pkt 6 i 8 u.p.a. (odczyt ELI 2026-12-22) |
 | Gaz skroplony LPG (do napędu) | **659 zł**/1000 kg (⛔ do 2026-12-22 było 670 zł) | art. 89 ust. 1 pkt 12 lit. a tiret 1 u.p.a. (odczyt ELI 2026-12-22) |
-| ⭐ Gaz ziemny CNG/LNG, biogaz, wodór, biowodór (DO NAPĘDU silników spalinowych) | ✅ **0 ZŁ** (STAWKA ZEROWA) — dodano 2026-08-11, na żądanie użytkownika — obowiązuje od 14.08.2019 (ustawa z 4.07.2019, Dz.U. poz. 1520), potwierdzone w 5+ zgodnych źródłach, w tym BEZPOŚREDNIO podatki.gov.pl (Rząd 1) — DOTYCZY: CN 2711 11 00/2711 21 00 (LNG/CNG), biogaz (BEZ WZGLĘDU na kod CN), wodór/biowodór (CN 2804 10 00) — WYŁĄCZNIE gdy PRZEZNACZONE do napędu silników spalinowych — ⭐ RADYKALNA różnica względem LPG (659 zł/1000 kg) — cel: PROMOCJA paliw alternatywnych/niskoemisyjnych | art. 89 ust. 1 pkt 12 lit. aa i b u.p.a. |
+| ⭐ Gaz ziemny CNG/LNG, biogaz, wodór, biowodór (DO NAPĘDU silników spalinowych) | ✅ **0 ZŁ** (STAWKA ZEROWA) — dodano 2026-08-11, na żądanie użytkownika — obowiązuje od 14.08.2019 (ustawa z 4.07.2019, Dz.U. poz. 1520), potwierdzone w 5+ zgodnych źródłach, w tym BEZPOŚREDNIO podatki.gov.pl (Rząd 1) — DOTYCZY: CN 2711 11 00/2711 21 00 (LNG/CNG) oraz biogazu (BEZ WZGLĘDU na kod CN) i wodoru/biowodoru (CN 2804 10 00), ale tylko WYPRODUKOWANYCH w składzie podatkowym i spełniających wymagania jakościowe (lit. b; pozostałe gazy napędowe — 14,00 zł/GJ, lit. c) — WYŁĄCZNIE gdy PRZEZNACZONE do napędu silników spalinowych — ⭐ RADYKALNA różnica względem LPG (659 zł/1000 kg) — cel: PROMOCJA paliw alternatywnych/niskoemisyjnych | art. 89 ust. 1 pkt 12 lit. aa i b u.p.a. |
 | Piwo | ✅ 2026: **11,47 zł**/hl za każdy stopień Plato (było błędnie 10,00 zł — nieaktualne, prawdopodobnie z 2022-2023 r.) — potwierdzone oficjalną "mapą akcyzową" (2022: 9,43 → 2023: 9,90 → 2024: 10,40 → 2025: 10,92 → 2026: 11,47 zł), zgodne w 6+ źródłach | art. 165a ust. 1 pkt 2 lit. e u.p.a. (W-1 ELI 2026-11-14, t.j. Dz.U. 2026 poz. 412); **od 1.01.2027: 13,82 zł** — art. 94 ust. 4 [OD 2027-01-01: 2026/1540] (nie 12,04 zł z t.j.) |
 | Wino (ciche) | ✅ 2026: **233,00 zł**/hl (było błędnie 188,00 zł — znacząco nieaktualne) — mapa akcyzowa: 2022: 191 → 2023: 201 → 2024: 211 → 2025: 222 → 2026: 233 zł | art. 165a ust. 1 pkt 3 lit. e u.p.a. (W-1 ELI 2026-11-14); **od 1.01.2027: 280,83 zł** — art. 95 ust. 4 [OD 2027-01-01: 2026/1540] (nie 245,00 zł z t.j.) |
 | Napoje fermentowane | 2026: 233,00 zł/hl; cydr i perry do 5,0% obj. (CN 2206 00 31, 51, 81): 97,00 zł/hl | art. 165a ust. 1 pkt 4 lit. e, art. 96 ust. 4 u.p.a.; **od 1.01.2027: 280,83 zł**, cydr i perry **116,40 zł** — art. 96 ust. 4 [OD 2027-01-01: 2026/1540] |
 | Wyroby pośrednie | 2026: 467,00 zł/hl | art. 165a ust. 1 pkt 5 lit. e u.p.a.; **od 1.01.2027: 562,93 zł** — art. 97 ust. 4 [OD 2027-01-01: 2026/1540] |
 | Wyroby spirytusowe | ✅ 2026: **8 391,00 zł**/hl alkoholu 100% vol. (było błędnie 6 275,00 zł — znacząco nieaktualne, ok. 2 lata za stare) | art. 165a ust. 1 pkt 1 lit. e u.p.a. (W-1 ELI 2026-11-14); **od 1.01.2027: 10 109,00 zł** — art. 93 ust. 4 [OD 2027-01-01: 2026/1540] (nie 8 811,00 zł z t.j.) |
-| Papierosy | 2026 (cały rok): **414,00 zł**/1000 szt. + 32,05% maks. ceny detalicznej; **od 1.01.2027: 476,10 zł** + 32,05%. ⛔ Do 2026-12-22 moduł błędnie podawał 476,10 zł jako stawkę od 29.03.2026 — ustawa z tą datą (2026/414) dotyczyła tylko paliw | 2026: art. 165a ust. 2 pkt 1 lit. e u.p.a.; od 2027: art. 99 ust. 2 pkt 1 (odczyt ELI 2026-12-22) |
+| Papierosy | 2026 (cały rok): **414,00 zł**/1000 szt. + 32,05% maks. ceny detalicznej, nie mniej niż stawka minimalna z art. 99 ust. 4 (105% akcyzy od średniej ważonej ceny); **od 1.01.2027: 476,10 zł** + 32,05%. ⛔ Do 2026-12-22 moduł błędnie podawał 476,10 zł jako stawkę od 29.03.2026 — ustawa z tą datą (2026/414) dotyczyła tylko paliw | 2026: art. 165a ust. 2 pkt 1 lit. e u.p.a.; od 2027: art. 99 ust. 2 pkt 1 (odczyt ELI 2026-12-22) |
 | Tytoń do palenia; cygara i cygaretki | 2026: 338,18 zł/kg + 32,05%; 786,00 zł/kg. **Od 1.01.2027:** 412,58 zł/kg + 32,05%; 903,90 zł/kg | 2026: art. 165a ust. 2 pkt 2–3 lit. e; od 2027: art. 99 ust. 2 pkt 2–3 u.p.a. |
-| ⚠️ Podatek/opłata cukrowa (napoje słodzone) | ✅ ROZSTRZYGNIĘTE 2026-08-11 (8+ zgodnych źródeł, grudzień 2025): Prezydent Karol Nawrocki ZAWETOWAŁ W CAŁOŚCI nowelizację ustawy o zdrowiu publicznym + ustawy o PIT, która miała podnieść: opłatę STAŁĄ z 0,50 na 0,70 zł/l, opłatę ZMIENNĄ (za cukier >5g/100ml) z 0,05 na 0,10 zł/g, oraz PUŁAP maksymalny z 1,2 na 1,8 zł/l — WETO objęło CAŁY pakiet zmian, NIE tylko część — AKTUALNE stawki POZOSTAJĄ: 0,50 zł/l (podstawowa) + 0,05 zł/g (zmienna), pułap 1,2 zł/l | Ustawa o zdrowiu publicznym |
+| ⚠️ Podatek/opłata cukrowa (napoje słodzone) | ✅ ROZSTRZYGNIĘTE 2026-08-11 (8+ zgodnych źródeł, grudzień 2025): Prezydent Karol Nawrocki ZAWETOWAŁ W CAŁOŚCI nowelizację ustawy o zdrowiu publicznym + ustawy o PIT, która miała podnieść: opłatę STAŁĄ z 0,50 na 0,70 zł/l, opłatę ZMIENNĄ (za cukier >5g/100ml) z 0,05 na 0,10 zł/g, oraz PUŁAP maksymalny z 1,2 na 1,8 zł/l — WETO objęło CAŁY pakiet zmian, NIE tylko część — AKTUALNE stawki POZOSTAJĄ: 0,50 zł/l (podstawowa) + 0,05 zł/l za każdy gram cukrów powyżej 5 g/100 ml (zmienna) + 0,10 zł/l za dodatek kofeiny lub tauryny, pułap 1,2 zł/l; napoje z co najmniej 20% soku i cukrami powyżej 5 g/100 ml — tylko część zmienna | art. 12a–12g (stawki: art. 12f) ustawy o zdrowiu publicznym, t.j. Dz.U. 2026 poz. 149 |
 | Akcyza alkoholowa — ⚠️ ZWIĄZANE z wetem wyżej | ✅ ROZSTRZYGNIĘTE 2026-08-11: Prezydent RÓWNOLEGLE zawetował ODRĘBNĄ nowelizację ustawy akcyzowej, która miała PODNIEŚĆ skalę podwyżki 2026 r. z bazowych 5% do 15% (i 2027 r. z zapowiadanych 5% do 10%) — ⭐⭐ KLUCZOWE: weto NIE ZATRZYMUJE wzrostu cen w ogóle — BAZOWA podwyżka **5% w 2026 r.** (uchwalona WCZEŚNIEJ, odrębną ustawą, NIEOBJĘTA tym wetem) NADAL OBOWIĄZUJE — zawetowano WYŁĄCZNIE DODATKOWĄ nadwyżkę ponad te 5% — STAWKI piwa/wina/spirytusu W TABELI WYŻEJ już PRAWIDŁOWO odzwierciedlają TĘ bazową podwyżkę 5% (potwierdzone matematycznie: 222×1,05=233,1≈233 zł wino; 10,92×1,05=11,466≈11,47 zł piwo). ⚠️ Od 1.01.2027 stawki alkoholowe podnosi odrębna ustawa z 22.10.2026 [OD 2027-01-01: 2026/1540] — wartości w wierszach wyżej (odczyt ELI 2026-12-22) |
 | Energia elektryczna | 5,00 zł/MWh (3,00 zł/MWh — zużycia z ust. 3a) | art. 89 ust. 3 i 3a u.p.a. |
-| Samochody osobowe (>2000 cm³) | 18,6% podstawy; pozostałe 3,1%; hybrydy z art. 105: 9,3% (2000–3500 cm³), 1,55% (do 2000 cm³) | art. 105 u.p.a. |
+| Samochody osobowe (>2000 cm³) | 18,6% podstawy; pozostałe 3,1%; hybrydy: 9,3% (powyżej 2000 do 3500 cm³), 1,55% (do 2000 cm³, bez ładowania z zewnątrz); zwolnione za zaświadczeniem naczelnika US: elektryczne i wodorowe (art. 109a) oraz hybrydy ładowane z zewnątrz do 2000 cm³ — do 31.12.2029 (art. 163a) | art. 105, 109a, 163a u.p.a. |
 
 > ⚠ **T.j. drukuje w art. 93–97, 99–99cd stawki docelowe, a na lata przejściowe stosuje się art. 165a–165c** — dla 2026 r. nie cytuj samego art. 93–99cd. Zawsze weryfikuj aktualną tabelę na:
 > https://www.podatki.gov.pl/akcyza/stawki-akcyzy/
 
-### Podatnicy akcyzy (art. 13 u.p.a.)
+### Podatnicy akcyzy (art. 13 u.p.a.; samochody osobowe — art. 102)
+
+Katalog otwarty: każdy, kto dokonuje czynności opodatkowanej lub wobec kogo zaistniał opodatkowany stan faktyczny, w tym **nabywca lub posiadacz** wyrobów poza procedurą zawieszenia, od których nie zapłacono należnej akcyzy (ust. 1 pkt 1). Najczęstsi:
 
 - Podmiot prowadzący **skład podatkowy** (produkcja, przetwarzanie, magazynowanie)
 - **Zarejestrowany odbiorca** (nabycie wewnątrzwspólnotowe wyrobów wysłanych w procedurze zawieszenia poboru akcyzy)

@@ -24,7 +24,11 @@
 ZASADA: VAT naliczony odlicza się gdy zakup związany ze sprzedażą opodatkowaną
 
 Odmowa odliczenia — typowe zarzuty organu:
-  → Brak dobrej wiary (uczestnictwo w karuzeli VAT — nawet nieświadome)
+  → Brak dobrej wiary (uczestnictwo w karuzeli VAT) — odmowa tylko, gdy
+    ORGAN wykaże na podstawie obiektywnych przesłanek, że podatnik
+    wiedział lub powinien był wiedzieć o oszustwie (TSUE, wyrok z
+    21.06.2012, C-80/11 i C-142/11); nieświadomość mimo staranności
+    nie odbiera odliczenia
   → Zakup od podmiotu nieistniejącego / pustego
   → Niezachowanie należytej staranności (brak weryfikacji kontrahenta)
 
@@ -42,13 +46,13 @@ OBRONA:
 ⛔ PRZESŁANKI NEGATYWNE — art. 88: samo spełnienie art. 86 ust. 1 NIE
   WYSTARCZA. Katalog wyłączeń (podmiot nieistniejący, czynność
   niedokonana, kwoty niezgodne z rzeczywistością, nocleg/gastronomia,
-  brak rejestracji) — PEŁNE opracowanie w sekcji **4h** tego modułu
+  brak rejestracji) — PEŁNE opracowanie w sekcji **4h** `mod-VAT-sankcje-bony-odliczenia.md`
   (dodane 2026-08-12; wcześniej art. 88 był w DR-06 całkowicie nieobecny)
 
 ⭐ ODLICZENIE CZĘŚCIOWE — gdy zakup służy także czynnościom zwolnionym
   lub celom spoza działalności gospodarczej: proporcja (art. 90),
   prewspółczynnik (art. 86 ust. 2a-2h), korekta wieloletnia 5/10 lat
-  (art. 91) — sekcja **4i** tego modułu
+  (art. 91) — sekcja **4i** `mod-VAT-sankcje-bony-odliczenia.md`
 
 web_search: "dobra wiara odliczenie VAT TSUE NSA orzecznictwo 2025"
 ```
@@ -59,7 +63,8 @@ web_search: "dobra wiara odliczenie VAT TSUE NSA orzecznictwo 2025"
 OBOWIĄZKOWY przy fakturach:
   → Wartość > 15 000 PLN brutto ORAZ
   → Towar/usługa z załącznika 15 do ustawy VAT
-  → ⚠️ Weryfikuj aktualny zał. 15 w ELI (RZĄD 1) — katalog uzupełniany
+  → ⚠️ Weryfikuj aktualny zał. 15 w ELI (RZĄD 1) — katalog uzupełniany;
+    nowe brzmienie załącznika [OD 2027-01-01: 2026/1270]
 
 Konto VAT (rachunek VAT):
   → Środki zablokowane — można przeznaczyć wyłącznie na cele z art. 62b ust. 2
@@ -67,7 +72,7 @@ Konto VAT (rachunek VAT):
   → Wniosek o uwolnienie: do naczelnika US; naczelnik wydaje
     postanowienie w 60 dni od otrzymania wniosku (art. 108b VAT)
 
-Naruszenie MPP przez nabywcę: dodatkowe zobowiązanie **30%** podatku z faktury (art. 108a ust. 7 VAT, ELI 2026-12-22;
+Naruszenie MPP przez nabywcę: dodatkowe zobowiązanie **30%** podatku przypadającego na towary/usługi z zał. 15 wykazane na fakturze (art. 108a ust. 7 VAT, ELI 2026-12-22;
   ⛔ do 2026-12-22 moduł błędnie podawał 100%); nie ustala się go osobie fizycznej ponoszącej za ten czyn odpowiedzialność karną skarbową
   ani gdy dostawca rozliczył całą kwotę podatku z tej faktury (ust. 8)
 ```
@@ -101,7 +106,9 @@ VAT
   □ **25 dni** (ust. 6a) — NA WNIOSEK zawarty w deklaracji, zwrot NA
     RACHUNEK VAT (nie na rachunek rozliczeniowy) — tryb odrębny od ust. 6,
     BEZ warunków z ust. 6
-  □ **15 dni** (ust. 6d–6e) — tzw. podatnik bezgotówkowy. Warunki
+  □ **15 dni** (ust. 6d–6e) — tzw. podatnik bezgotówkowy; termin biegnie
+    od upływu terminu do złożenia deklaracji, a przy korekcie złożonej po
+    tym terminie — od jej złożenia. Warunki
     ŁĄCZNIE m.in.: udział sprzedaży zaewidencjonowanej na kasach online
     ≥ **80%** całej sprzedaży ORAZ udział płatności bezgotówkowych ≥ **80%**
     sprzedaży kasowej (za 3 okresy, a przy rozliczeniu kwartalnym — 1
@@ -178,11 +185,8 @@ VAT
   z ust. 2 zd. 1 i ust. 5a traktuje się jako NADPŁATĘ podlegającą
   oprocentowaniu wg Ordynacji podatkowej
 
-✅ [VER: lexlege.pl — pełny tekst art. 87 ustawy o VAT, Dz.U. 2025 poz. 775
-   t.j., stan prawny na 12.08.2026; pobrane 2026-08-12]
-⚠️ [ZALECANA WERYFIKACJA w ELI (RZĄD 1) przed powołaniem w piśmie — akt ma
-   nowelizacje po t.j.: Dz.U. 2025 poz. 894, 896, 1203, 1811; Dz.U. 2026
-   poz. 507, 846]
+✅ Akt: ustawa o VAT, t.j. Dz.U. 2026 poz. 1263 (art. 87 — odczyt ELI
+   2026-12-23); zmiany po t.j. sprawdź w ELI przed powołaniem w piśmie
 ```
 
 ### ⭐⭐⭐ KASY FISKALNE — OBOWIĄZEK EWIDENCJONOWANIA — dodane
@@ -199,14 +203,19 @@ powszechny temat praktyczny)
      obrotu NA rzecz osób FIZYCZNYCH nieprowadzących działalności
      GOSPODARCZEJ oraz ROLNIKÓW ryczałtowych — ⭐ SPRZEDAŻ B2B
      (faktury DLA firm) W OGÓLE NIE WLICZA się DO tego limitu,
-     NIEZALEŻNIE od WYSOKOŚCI
+     NIEZALEŻNIE od WYSOKOŚCI — ⚠️ NIE przysługuje temu, kto w
+     poprzednim roku miał obowiązek ewidencji lub przestał spełniać
+     warunki zwolnienia (§ 3 ust. 2 pkt 1); nie wlicza się też
+     sprzedaży z poz. 40 i 50 załącznika (§ 3 ust. 3 pkt 1)
   2) ZWOLNIENIE PRZEDMIOTOWE (rodzaj DZIAŁALNOŚCI, NIEZALEŻNE od
      obrotu): LISTA **59 POZYCJI** (od 31.03.2026, Dz.U. 2026 poz. 420) czynności zwolnionych (np.
      usługi FINANSOWE, ubezpieczeniowe, edukacyjne, pocztowe,
      kurierskie) — TE dwa mechanizmy DZIAŁAJĄ NIEZALEŻNIE od siebie
   3) UDZIAŁ PROCENTOWY: czynności z CZĘŚCI I załącznika stanowiły w
      poprzednim roku PONAD 80% sprzedaży na rzecz osób z pkt 1 —
-     zwolniona CAŁA sprzedaż (§ 3 ust. 1 pkt 3–4 rozp. Dz.U. 2024 poz. 1902)
+     zwolniona CAŁA sprzedaż (§ 3 ust. 1 pkt 3–4 rozp. Dz.U. 2024 poz. 1902),
+     z wyjątkiem czynności z § 4; udział 80% lub niższy w półroczu —
+     utrata zwolnienia po 2 miesiącach od jego końca (§ 5 ust. 1 pkt 3)
 
 ⭐ SPOSÓB LICZENIA limitu 20 000 zł: DLA czynnych podatników VAT —
   WARTOŚĆ sprzedaży NETTO; DLA podatników ZWOLNIONYCH z VAT —
@@ -216,7 +225,7 @@ powszechny temat praktyczny)
   zwolnień z § 2 i § 3 (WYJĄTKI: § 4 ust. 2 i 3), KASA WYMAGANA OD PIERWSZEJ transakcji, NIEZALEŻNIE OD
   obrotu (§ 4 rozporządzenia) — PRZYKŁADY: usługi FRYZJERSKIE,
   kosmetyczne, GASTRONOMICZNE, prawnicze, serwis POJAZDÓW, sprzedaż
-  PALIW, RTV/AGD — ⭐ ROZSZERZENIE OD 1.07.2025: RÓWNIEŻ e-papierosy,
+  PALIW, sprzętu RTV i elektroniki (nie AGD) — ⭐ ROZSZERZENIE OD 1.07.2025: RÓWNIEŻ e-papierosy,
   wyroby do palenia lub wdychania bez spalania (CN 2404, 8543 40 00), płyny ODKAŻAJĄCE, węgiel — ⭐ POWIĄZANIE Z systemem:
   TE SAME kategorie (e-papierosy/wyroby NIKOTYNOWE) OPISANE już
   SZCZEGÓŁOWO W mod-ustawa-akcyzowa-i-clo-UCC.md (reforma 2025-2027,
@@ -237,7 +246,9 @@ powszechny temat praktyczny)
   poczty, banku lub SKOK, (2) Z ewidencji i dowodów zapłaty jasno WYNIKA,
   CZEGO dotyczyła TRANSAKCJA i NA CZYJĄ rzecz (dane nabywcy z ADRESEM).
   ⚠️ NIE obejmuje towarów z § 4 ust. 1 pkt 1 (m.in. paliwa, tytoń,
-  alkohol, perfumy, elektronika) — tam kasa od pierwszej sprzedaży
+  alkohol, perfumy, elektronika) — tam kasa od pierwszej sprzedaży.
+  USŁUGI opłacone w całości przez pocztę, bank lub SKOK też są
+  zwolnione (poz. 42 załącznika), z wyjątkiem usług z § 4
 
 Potwierdzone w 9+ zgodnych, BARDZO aktualnych źródeł 2026
 (poradnikprzedsiebiorcy.pl [×2, NAJŚWIEŻSZE, sprzed 1-3 tygodni],

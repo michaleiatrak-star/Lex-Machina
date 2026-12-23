@@ -74,8 +74,10 @@ DECYDUJE, CZY polski PIT W OGÓLE ma zastosowanie)
 
 ⭐⭐⭐ "ŁAMANA REZYDENCJA" — DOPUSZCZALNA ZMIANA W TRAKCIE roku
   podatkowego: POTWIERDZONA interpretacją INDYWIDUALNĄ KIS
-  (0114-KDIP3-2.4011.944.2024.2.JM): "Fakt DOPUSZCZALNOŚCI łamanej
-  rezydencji PODATKOWEJ jest NIESPORNY" — ⭐ ZMIANA rezydencji
+  (0114-KDIP3-2.4011.944.2024.2.JM, 4.02.2025): "zmiana państwa
+  rezydencji podatkowej może nastąpić w trakcie roku podatkowego"
+  (ocena organu; słowa o "niespornej" dopuszczalności pochodzą ze
+  stanowiska wnioskodawcy — nie cytuj ich jako KIS) — ⭐ ZMIANA rezydencji
   DZIAŁA PROSPEKTYWNIE (NA przyszłość), NIE RETROAKTYWNIE —
   PODATNIK MOŻE być PRZEZ część roku REZYDENTEM (obowiązek
   nieograniczony), A PRZEZ POZOSTAŁĄ część — NIEREZYDENTEM
@@ -165,10 +167,10 @@ NAJŚWIEŻSZE źródło].
 |---|---|---|---|
 | Zasady ogólne (skala) | 12% / 32% | Co do zasady | 30 000 zł |
 | Podatek liniowy | 19% | JDG — wybór; brak kwoty wolnej | NIE |
-| Ryczałt ewidencjonowany | 2%–17% zależnie od PKD | JDG — wybór | NIE |
+| Ryczałt ewidencjonowany | 2%–17% zależnie od rodzaju faktycznych czynności (PKWiU), nie od wpisu PKD | JDG — wybór | NIE |
 | Karta podatkowa | uchylona od 01.01.2022 | Tylko kontynuacja | — |
 
-> Metoda kasowa rozliczania przychodów JDG (art. 14c, od 1.01.2025 — Dz.U. 2024 poz. 1593): przychody z roku poprzedniego ≤ **2 000 000 zł** (od 1.01.2026 — Dz.U. 2025 poz. 1858; wcześniej 1 000 000 zł), brak ksiąg rachunkowych, oświadczenie do 20 lutego; tylko transakcje B2B udokumentowane fakturą; przychód najpóźniej po 2 latach od wystawienia faktury (t.j. Dz.U. 2026 poz. 592, art. 14c).
+> Metoda kasowa rozliczania przychodów JDG (art. 14c, od 1.01.2025 — Dz.U. 2024 poz. 1593): przychody z roku poprzedniego ≤ **2 000 000 zł** (od 1.01.2026 — Dz.U. 2025 poz. 1858; wcześniej 1 000 000 zł), brak ksiąg rachunkowych, oświadczenie do 20 lutego (rozpoczynający działalność: do 20. dnia następnego miesiąca, a w razie rozpoczęcia w grudniu — do końca roku); tylko transakcje B2B udokumentowane fakturą, bez podmiotów powiązanych (udział co najmniej 5%); przychód najpóźniej po 2 latach od wystawienia faktury (t.j. Dz.U. 2026 poz. 592, art. 14c).
 
 > ⚠️ Progi i kwoty wolne — weryfikuj AKTUALNIE:
 > `web_search: "PIT skala podatkowa progi kwota wolna 2025 2026"`
@@ -214,21 +216,25 @@ formularza PIT-38, BEZ treści merytorycznej)
   → ART. 30B PIT — zyski Z ODPŁATNEGO zbycia: akcje, ETF,
     OBLIGACJE, instrumenty POCHODNE (CFD, opcje, FUTURES),
     kryptowaluty (⭐ TRAKTOWANE jako "WALUTY wirtualne", TEŻ 19%,
-    ALE ROZLICZANE ODRĘBNIE, formularz PIT-38 DEDYKOWANY) —
+    ALE ROZLICZANE ODRĘBNIE, wspólny formularz PIT-38) —
     PODSTAWA: PRZYCHÓD POMNIEJSZONY o KOSZTY (NIE sam przychód)
 
 ⭐⭐ STAWKA: **19%** OD dochodu — BEZ preferencji DLA
-  DŁUGOTERMINOWYCH inwestycji, BEZ ogólnej KWOTY wolnej (⚠️ patrz
-  planowana REFORMA OKI niżej)
+  DŁUGOTERMINOWYCH inwestycji, BEZ ogólnej KWOTY wolnej (⚠️ od
+  1.01.2027 patrz OKI niżej)
 
 ⭐ ROZLICZENIE — ZASADY TECHNICZNE:
   → METODA kolejności SPRZEDANYCH papierów: **FIFO** (pierwsze
-    WESZŁO, pierwsze WYSZŁO) — W POLSCE OBOWIĄZKOWE, BRAK
-    możliwości WYBORU innej metody
-  → KURS walutowy DLA transakcji W walutach OBCYCH: Z DNIA
-    POPRZEDZAJĄCEGO dzień ROZLICZENIA transakcji (T-1), NIE Z dnia
-    SAMEJ transakcji — DLA akcji Z rozliczeniem T+2, OZNACZA to
-    kurs Z dnia T+1
+    WESZŁO, pierwsze WYSZŁO) — stosowana, gdy NIE da się
+    zidentyfikować zbywanych papierów, ODRĘBNIE dla KAŻDEGO rachunku
+    inwestycyjnego (art. 30b ust. 7 i 7a); przy możliwej
+    identyfikacji — koszt konkretnych papierów
+  → KURS walutowy DLA transakcji W walutach OBCYCH: ŚREDNI kurs NBP
+    z OSTATNIEGO DNIA ROBOCZEGO poprzedzającego dzień uzyskania
+    przychodu (koszty: dzień poniesienia kosztu) — art. 11a; przychód
+    ze zbycia papierów powstaje w chwili przeniesienia ich własności
+    (art. 17 ust. 1ab pkt 1) — przy rozliczeniu T+2 to kurs z T+1,
+    jeżeli był dniem roboczym
   → FORMULARZ: **PIT-38** — roczne ZEZNANIE dla zysków Z odpłatnego
     zbycia (art. 30b) — SKŁADANE NIEZALEŻNIE od ewentualnego
     podatku U źródła Z art. 30a
@@ -243,24 +249,32 @@ formularza PIT-38, BEZ treści merytorycznej)
   wprowadzone przez USTAWODAWCĘ, PREFEROWANE formy OSZCZĘDZANIA
   DŁUGOTERMINOWEGO):
   1) **IKE** (Indywidualne Konto EMERYTALNE) — BRAK podatku Belki
-     PRZY wypłacie PO ukończeniu 60. ROKU życia
+     PRZY wypłacie PO ukończeniu 60 lat (albo 55 lat i nabyciu
+     uprawnień emerytalnych) ORAZ po wpłatach w co najmniej 5
+     dowolnych latach albo dokonaniu ponad połowy wpłat najpóźniej 5
+     lat przed wnioskiem (art. 34 ustawy o IKE i IKZE); wcześniejszy
+     ZWROT — 19% od dochodu (art. 30a ust. 1 pkt 10 PIT)
   2) **IKZE** (Indywidualne Konto ZABEZPIECZENIA Emerytalnego) —
      ODLICZENIE wpłat OD podstawy PIT + TYLKO 10% podatku PRZY
-     wypłacie (ZAMIAST 19%)
+     wypłacie po 65. roku życia i wpłatach w co najmniej 5 latach
+     kalendarzowych (art. 34a); wcześniejszy ZWROT — CAŁA kwota jest
+     przychodem z innych źródeł wg skali (art. 20 ust. 1 PIT)
   3) **PPK** (Pracownicze PLANY Kapitałowe) — brak PODATKU przy
-     wypłacie PO 60. roku ŻYCIA
-  4) ⭐⭐⭐ ⚡ **OKI** (Osobiste Konto INWESTYCYJNE) — PLANOWANE OD
-     **2027 R.** (⚠️ NA dzień weryfikacji WCIĄŻ na ETAPIE
-     ZAPOWIEDZI/koncepcji MF, NIE uchwalonej ustawy — SPRAWDŹ
-     AKTUALNY status PRZED cytowaniem W konkretnej sprawie) —
-     ZAPOWIADANE zwolnienie Z Belki DO **100 000 ZŁ** aktywów (W
-     TYM DO 25 000 zł W części OSZCZĘDNOŚCIOWEJ — lokaty/obligacje)
-     — BEZ konieczności CZEKANIA do wieku emerytalnego (RÓŻNICA
-     względem IKE/IKZE) — POWYŻEJ limitu: NOWY, ZAPOWIADANY podatek
-     ~**0,71% ROCZNIE** OD wartości aktywów (⚠️ ZAMIAST 19% od
-     zysku — CAŁKOWICIE INNA konstrukcja, warta ODNOTOWANIA jako
-     ISTOTNA zmiana FILOZOFII opodatkowania kapitału, JEŚLI
-     ostatecznie WEJDZIE w życie)
+     wypłacie PO 60. roku ŻYCIA: 25% jednorazowo i 75% w co najmniej
+     120 ratach miesięcznych; mniej rat albo jednorazowo — 19%
+     (art. 99 ustawy o PPK, art. 30a ust. 1 pkt 11b PIT)
+  4) ⭐⭐⭐ ⚡ **OKI** (Osobiste Konto INWESTYCYJNE) — ustawa z
+     3.07.2026, Dz.U. 2026 poz. 1098 [OD 2027-01-01: 2026/1098]:
+     przychody z aktywów OKI poza PIT (art. 32), zamiast tego podatek
+     od WARTOŚCI aktywów, należny także przy stracie. Zwolnienie:
+     25 000 zł (rachunek w złotych, obligacje oszczędnościowe i inne
+     aktywa z art. 26 ust. 1 pkt 1), ŁĄCZNIE do 100 000 zł (art. 26
+     ust. 2), dla wskazanych aktywów. Stawka w 2027 r. **0,85%**
+     (art. 43), potem 19% stopy referencyjnej NBP z 31 października,
+     nie mniej niż 0,1% (art. 25). Zeznanie w e-Urzędzie Skarbowym
+     15.03–31.05 roku następnego (art. 29). BEZ konieczności CZEKANIA
+     do wieku emerytalnego. Szczegóły:
+     `mod-ustawa-OKI-osobiste-konta-inwestycyjne.md`
 
 Potwierdzone w 7+ zgodnych, BARDZO aktualnych źródeł 2026 (forsal.pl
 [marzec 2026, Z historią WPROWADZENIA], podatekgieldy.pl [Z
@@ -279,11 +293,11 @@ art. 30a, aktualny t.j. Dz.U. 2026 poz. 592]).
 
 | Zagadnienie | Uwaga |
 |---|---|
-| Ryczałt ewidencjonowany | Stawki 2%–17% zależnie od PKD — weryfikuj ISAP |
+| Ryczałt ewidencjonowany | Stawki 2%–17% zależnie od faktycznych czynności i PKWiU (art. 12 ustawy o ryczałcie), nie od PKD — weryfikuj w ELI |
 | IP Box (art. 30ca–30cb) | 5% PIT/CIT; wymagana ewidencja kwalifikowanego IP; kwalifikowane prawa IP |
 | Ulga B+R (art. 26e–26f) | Odliczenie kosztów kwalifikowanych od dochodu |
 | Ulga dla młodych (art. 21 ust. 1 pkt 148) | Do 26. roku życia; limit roczny — weryfikuj |
-| Najem prywatny (od 2023) | WYŁĄCZNIE ryczałt 8,5% / 12,5% (brak KUP) |
+| Najem prywatny (od 2023) | WYŁĄCZNIE ryczałt 8,5% / 12,5% (brak KUP); [OD 2027-01-01: 2026/1585] od podmiotu powiązanego 15% zamiast 12,5% |
 | Odszkodowania i zadośćuczynienia | Zwolnienie art. 21 ust. 1 pkt 3 — zależy od podstawy; weryfikuj |
 | Koszty uzyskania przychodu (KUP) | Wykazanie związku z przychodem; dokumentacja |
 | Przychody z zagranicy | Metoda wyłączenia z progresją vs odliczenia — zależy od umowy o UPO |
@@ -306,8 +320,14 @@ Rozporządzenie MF z 11.03.2022 — t.j. Dz.U. 2025 poz. 1672 (zm. po t.j.: 2026
 
 ```
 Ulga na dziecko:           kwoty zależne od liczby dzieci — weryfikuj MF
-Ulga dla seniora:          zwolnienie po 60/65 r.ż. przy kontynuacji pracy
-Ulga dla powracających:    zwolnienie przez 4 lata po powrocie z zagranicy
+Ulga dla seniora:          zwolnienie po 60/65 r.ż. przy kontynuacji pracy, tylko gdy podatnik
+                           mimo nabycia uprawnienia NIE pobiera emerytury i podlega z tych
+                           przychodów ubezpieczeniom społecznym (art. 21 ust. 1 pkt 154);
+                           limit 85 528 zł rocznie, wspólny dla ulg z pkt 148 i 152–154
+Ulga dla powracających:    zwolnienie przez 4 lata (od roku przeniesienia albo następnego) do
+                           85 528 zł rocznie; wymaga m.in. braku zamieszkania w RP przez 3 pełne
+                           lata kalendarzowe przed rokiem powrotu i certyfikatu lub innego dowodu
+                           rezydencji (art. 21 ust. 1 pkt 152, ust. 43)
 IP Box:                    5% od dochodów z praw własności intelektualnej
 Ulga rehabilitacyjna:      wydatki na niepełnosprawność — katalog w ustawie
 web_search: "ulgi PIT 2025 2026 kwoty odliczenia MF podatki.gov.pl"
@@ -319,11 +339,15 @@ web_search: "ulgi PIT 2025 2026 kwoty odliczenia MF podatki.gov.pl"
 PIT-37: Przychody z umowy o pracę / zlecenia (PIT przekazany przez płatnika)
 PIT-36: JDG na zasadach ogólnych / inne przychody
 PIT-36L: JDG podatek liniowy
-PIT-38: Zyski kapitałowe (giełda, dywidendy)
+PIT-38: Zyski kapitałowe (giełda); dywidendy krajowe rozlicza płatnik, wykazuje się
+        m.in. zagraniczne (art. 30a ust. 11)
 PIT-39: Sprzedaż nieruchomości
 
 Termin: do 30 KWIETNIA roku następnego
-Usługa Twój e-PIT: preuzupełniona przez KAS — weryfikuj i zatwierdź/koryguj
+Usługa Twój e-PIT: preuzupełniona przez KAS — weryfikuj i zatwierdź/koryguj; brak reakcji
+                   oznacza złożenie zeznania TYLKO u podatnika bez innych dochodów niż
+                   wykazane przez płatników (art. 45cd ust. 4) — pozostali (np. JDG) muszą
+                   zaakceptować zeznanie
 ```
 
 ---
@@ -333,7 +357,7 @@ Usługa Twój e-PIT: preuzupełniona przez KAS — weryfikuj i zatwierdź/korygu
 | Teza | Dowód | Źródło | Siła | Luka | Działanie |
 |---|---|---|---|---|---|
 | KUP przy IP Box | Ewidencja kwalifikowanego IP (wymagana!) | spółka | wysoka | brak ewidencji | nie można zastosować IP Box |
-| Ryczałt — prawidłowa stawka | Klasyfikacja PKD / faktyczne czynności | rejestr CEIDG | wysoka | zmiana zakresu | zaktualizuj PKD |
+| Ryczałt — prawidłowa stawka | Klasyfikacja PKWiU / faktyczne czynności | umowy, faktury, opinia klasyfikacyjna GUS | wysoka | zmiana zakresu | ustal PKWiU usługi; sama zmiana PKD nie zmienia stawki |
 | Ulga na dziecko | Akty urodzenia, zameldowanie, alimenty | USC | wysoka | dziecko pełnoletnie | weryfikuj art. 27f |
 | Koszty faktycznie poniesione | Faktury, rachunki, umowy | dokumenty | wysoka | faktura VAT osoby bliskiej | uwaga na transakcje z podmiotami powiązanymi |
 
@@ -349,7 +373,7 @@ Usługa Twój e-PIT: preuzupełniona przez KAS — weryfikuj i zatwierdź/korygu
 
 **Powiązania:** `mod-OP-ordynacja-podatkowa` | `mod-ustawa-ryczalt-przychody` | `pisma-procesowe-v3`
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000163 | https://podatki.gov.pl
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000592 | https://podatki.gov.pl
 
 ---
 
@@ -365,7 +389,7 @@ Składki ZUS społeczne (emerytalne, rentowe, chorobowe, wypadkowe):
 Składka zdrowotna (NFZ):
   → Od 2022 r. (Nowy Ład): NIE odlicza się od podatku (przełomowa zmiana!)
   → Wyjątek: liniowy (19%) — odliczenie do limitu rocznie — weryfikuj aktualny limit
-  → Ryczałt: odliczenie do limitu rocznie — weryfikuj aktualny limit
+  → Ryczałt: odliczenie od przychodu 50% zapłaconych składek (art. 11 ust. 1a ustawy o ryczałcie; bez limitu kwotowego)
   ⚠️ ZAWSZE weryfikuj aktualne kwoty odliczenia składki zdrowotnej:
   web_search: "odliczenie składka zdrowotna PIT 2025 2026 limit kwota"
 ```
@@ -382,8 +406,8 @@ Podatek liniowy (19%):
   → Składka zdrowotna: odliczenie do limitu (weryfikuj aktualny) — od dochodu
 
 Ryczałt ewidencjonowany:
-  → Składki społeczne: odliczenie 50% od przychodu
-  → Składka zdrowotna: odliczenie do limitu (weryfikuj aktualny) — od przychodu
+  → Składki społeczne: od przychodu w całości (art. 11 ust. 1 ustawy o ryczałcie)
+  → Składka zdrowotna: 50% zapłaconych składek — od przychodu (art. 11 ust. 1a)
 ```
 ---
 
@@ -423,11 +447,12 @@ same stawki bez wskazania granicy):
     następnego
 
 ⭐⭐ MECHANIZM DLA MAŁŻONKÓW ZE WSPÓLNOŚCIĄ MAJĄTKOWĄ — ISTOTNA ZMIANA
-  HISTORYCZNA OD **1.07.2023 R.**:
-  → DO 30.06.2023: limit 100 000 zł BYŁ WSPÓLNY dla OBOJGA
+  HISTORYCZNA — przychody od **1.01.2023 R.** (nowela w życie 1.07.2023,
+  stosowana do przychodów całego 2023 r. — Dz.U. 2023 poz. 1059, art. 29):
+  → DO końca 2022: limit 100 000 zł BYŁ WSPÓLNY dla OBOJGA
     małżonków ŁĄCZNIE (NIEZALEŻNIE od USTROJU majątkowego)
-  → OD 1.07.2023 (STAN AKTUALNY): KAŻDY z małżonków MA WŁASNY,
-    ODRĘBNY limit 100 000 zł
+  → Przychody od 1.01.2023 (STAN AKTUALNY): KAŻDY z małżonków MA
+    WŁASNY, ODRĘBNY limit 100 000 zł
   → ⭐⭐ DOMYŚLNY mechanizm (BEZ oświadczenia): KAŻDY małżonek
     rozlicza **POŁOWĘ** przychodu Z najmu — W PRAKTYCE oznacza to
     ŁĄCZNY, EFEKTYWNY limit **200 000 ZŁ** DLA małżeństwa (2×100 000)
@@ -436,11 +461,13 @@ same stawki bez wskazania granicy):
     limit 8,5% DLA tej osoby WYNOSI **200 000 ZŁ** (drugi małżonek
     NIE wykazuje przychodu W OGÓLE) — TERMIN złożenia oświadczenia:
     DO 20. dnia miesiąca NASTĘPUJĄCEGO po miesiącu UZYSKANIA
-    pierwszego przychodu Z najmu W roku podatkowym
-  → ⚠️ MATEMATYCZNIE: W WIĘKSZOŚCI przypadków OBIE opcje (50/50 vs
-    oświadczenie) DAJĄ TEN SAM wynik podatkowy — RÓŻNICA POJAWIA SIĘ
-    DOPIERO przy przychodzie POWYŻEJ 200 000 zł łącznie, LUB gdy
-    podział NIE jest równy 50/50
+    pierwszego przychodu Z najmu W roku podatkowym (pierwszy przychód
+    w grudniu: do końca roku); wybór działa też w latach następnych,
+    do rezygnacji (art. 12 ust. 7 i 8a)
+  → ⚠️ MATEMATYCZNIE: przy równym podziale OBIE opcje (50/50 vs
+    oświadczenie) DAJĄ TEN SAM wynik podatkowy, także POWYŻEJ
+    200 000 zł łącznie — RÓŻNICA może powstać DOPIERO, gdy podział
+    NIE jest równy 50/50 albo małżonek ma inny przychód z limitem
 
 ⭐ RÓŻNICA WZGLĘDEM WYNAJMU W RAMACH DZIAŁALNOŚCI GOSPODARCZEJ —
   SKŁADKA ZDROWOTNA: NAJEM PRYWATNY jest CAŁKOWICIE ZWOLNIONY ze
@@ -457,7 +484,7 @@ PKWiU 2025 — HARMONOGRAM DLA PIT/RYCZAŁT:
   → web_search: "PKWiU 2015 ryczałt do 2028 PIT stawki" — weryfikuj
 
 REZYDENCJA PODATKOWA:
-  → Centrum interesów osobistych LUB pobyt >183 dni
+  → Centrum interesów osobistych LUB gospodarczych ALBO pobyt >183 dni
   → Centrum interesów = niekoniecznie wyższa liczba — jakość związku z Polską
   → web_search: "rezydent podatkowy centrum interesów interpretacja KIS 2024 2025"
 ```
