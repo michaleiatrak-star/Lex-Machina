@@ -42,8 +42,9 @@ wiersz z datą odczytu i wynikiem (wiersze B albo „brak”) — brak wiersza =
 ## Monitoring
 
 Codziennie (`.github/workflows/tj-eli-codziennie.yml`): `check_nowelizacje.py --rejestr … --raport` dla
-modułów DR (zmiana rejestru trafia do codziennego PR t.j.) → zgłoszenie „Monitoring zmian w aktach modułów DR” z tabelą zmian wchodzących
-w życie i listą znalezisk (BRAK_NOWELIZACJI, ZMIANA_WESZLA, BEZ_ZNACZNIKA, NOWY_TJ…).
+modułów DR (zmiana rejestru trafia do codziennego PR t.j.) → podgląd: jeden komentarz
+w każdym otwartym PR do `main` (`scripts/podglad_inspekcji_pr.py`; bez otwartych PR — zgłoszenie „Monitoring zmian
+w aktach modułów DR”) z tabelą zmian wchodzących w życie i listą znalezisk (BRAK_NOWELIZACJI, ZMIANA_WESZLA, BEZ_ZNACZNIKA, NOWY_TJ…).
 Znalezisko obsługuje się krokami W-2…W-7 dla wskazanych modułów.
 
 Migawka (W-8): codziennie `migawka_stanu.py --od-migawki` — nowy t.j. (`NOWY_TJ_OD_MIGAWKI`), akt zmieniający
