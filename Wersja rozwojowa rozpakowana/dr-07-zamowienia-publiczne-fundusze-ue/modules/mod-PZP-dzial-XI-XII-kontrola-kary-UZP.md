@@ -27,6 +27,9 @@ KONTROLA DORAŹNA — może być wszczęta:
   □ Z URZĘDU (Prezes UZP działa samodzielnie)
   □ NA WNIOSEK KAŻDEJ OSOBY — nie wymaga interesu prawnego wnioskodawcy
   Może dotyczyć postępowania PRZED zawarciem umowy LUB PO jej zawarciu
+  Przesłanka: uzasadnione przypuszczenie naruszenia, które mogło wpłynąć na wynik, albo umowy/zmiany
+  zawartej z naruszeniem (art. 607 ust. 1); wszczęcie najpóźniej 4 LATA od udzielenia zamówienia
+  lub unieważnienia postępowania (art. 607 ust. 4)
 
 KONTROLA UPRZEDNIA — przeprowadzana PRZED zawarciem umowy, ZAREZERWOWANA
   dla WĄSKIEGO katalogu zamówień:
@@ -34,6 +37,10 @@ KONTROLA UPRZEDNIA — przeprowadzana PRZED zawarciem umowy, ZAREZERWOWANA
     - roboty budowlane: ≥ równowartość 20 000 000 EUR
     - dostawy/usługi: ≥ równowartość 10 000 000 EUR (art. 613 ust. 2 pkt 2)
   □ Zamówienia w częściach: części o wartości ≥ 1 000 000 EUR (art. 613 ust. 3)
+  ⛔ Do doręczenia informacji o wyniku NIE WOLNO zawrzeć umowy (art. 616 ust. 4); wynik w 14 dni od doręczenia
+    materiałów, przy sprawie szczególnie skomplikowanej 30 (ust. 3)
+  Odrębnie: kontrola uprzednia dokumentów zamówienia innowacyjnego od progów unijnych, fakultatywna,
+    na wniosek ZAMAWIAJĄCEGO, także bez środków UE (art. 614)
   (ELI t.j. 2026/793, 2026-12-03; zgł. #168)
 ```
 
@@ -66,8 +73,10 @@ przedmiotem kontroli, mimo że samo zamówienie formalnie jest poza PZP).
   Prezesowi UZP dokumentacji postępowania
 □ Informacja o wyniku kontroli publikowana w BIP Prezesa UZP w terminie
   30 DNI od zakończenia kontroli
-□ Zamawiającemu przysługuje możliwość wniesienia ZASTRZEŻEŃ do wyniku
-  kontroli (⚠️ dokładny termin niepotwierdzony w tej sesji)
+□ Zamawiającemu przysługują umotywowane ZASTRZEŻENIA do Prezesa UZP w
+  terminie 7 DNI od doręczenia informacji o wyniku kontroli doraźnej
+  (art. 610 ust. 1) i uprzedniej (art. 617); nieuwzględnione opiniuje KIO
+  uchwałą WIĄŻĄCĄ Prezesa UZP (art. 610 ust. 2–4)
 ```
 
 ### 4. Skutki stwierdzenia naruszenia — TRZY MOŻLIWE DZIAŁANIA Prezesa UZP
@@ -75,7 +84,8 @@ przedmiotem kontroli, mimo że samo zamówienie formalnie jest poza PZP).
 ```
 1. NAŁOŻENIE KARY PIENIĘŻNEJ (Dział XII, art. 618-622) — patrz Część B
 2. WYSTĄPIENIE DO SĄDU o unieważnienie umowy w CAŁOŚCI lub W CZĘŚCI
-   (art. 459 ust. 1 PZP) — ⚠️ UPRAWNIENIE WYGASA z upływem 4 LAT od
+   (art. 611 pkt 2) — tylko zmiany umowy sprzecznej z art. 454–455 albo
+   umowy z wadą z art. 457 ust. 1 (art. 459 ust. 1 PZP) — ⚠️ UPRAWNIENIE WYGASA z upływem 4 LAT od
    dnia zawarcia umowy lub jej zmiany (termin zawity — sprawdź czy nie
    upłynął przed rekomendacją klientowi jakiejkolwiek strategii opartej
    na tym uprawnieniu)
@@ -88,18 +98,20 @@ przedmiotem kontroli, mimo że samo zamówienie formalnie jest poza PZP).
 ### 5. Katalog organów kontroli (art. 596) — nie tylko Prezes UZP
 
 Art. 596 PZP wskazuje, że oprócz Prezesa UZP, uprawnienia kontrolne
-(w oparciu o PRZEPISY ODRĘBNE, nie samą PZP) mają również:
+(na podstawie PZP ORAZ przepisów odrębnych, art. 596 ust. 1) mają również:
 ```
 □ Organy, o których mowa w ustawie o kontroli w administracji rządowej
   (z wyłączeniem Prezesa Rady Ministrów) — np. minister, kierownik
   urzędu centralnego, przewodniczący komitetu w Radzie Ministrów
 □ Regionalne Izby Obrachunkowe (RIO) — działające na podstawie WŁASNEJ
   ustawy o RIO — patrz `mod-ustawa-RIO-regionalne-izby.md`, NIE duplikuj
+□ Instytucja zarządzająca programów polityki spójności, PROW, planu
+  strategicznego WPR oraz funduszy morskich/rybackich (pkt 4)
 ```
 **Norma kolizyjna (art. 596 ust. 3):** w razie sprzeczności między
-zasadami kontroli z Działu XI PZP a zasadami z przepisów odrębnych
-właściwych dla danego organu kontrolnego — rozstrzyga przepis odrębny
-(dla danego organu), nie Dział XI PZP.
+przepisami rozdziału 1 Działu XI PZP (art. 596–602) a przepisami odrębnymi
+właściwymi dla danego organu kontroli — stosuje się przepisy PZP
+(rozdział 1), nie przepis odrębny.
 
 ---
 
@@ -108,6 +120,9 @@ właściwych dla danego organu kontrolnego — rozstrzyga przepis odrębny
 ### 6. Wysokość kar — zależna od wartości zamówienia
 
 ```
+⛔ KOGO dotyczą (art. 618): zamawiających z art. 4 pkt 3 (podmioty prawa publicznego spoza sektora
+  finansów publicznych) oraz sektorowych z art. 5 ust. 1 pkt 2 i 3 — NIE jednostek sektora finansów
+  publicznych (art. 4 pkt 1); tam pozostaje dyscyplina finansów publicznych (art. 612)
 Kara pieniężna (art. 619) ma STAŁE kwoty zależne od wartości zamówienia
 (art. 620 ust. 2):
   - poniżej progów unijnych — 3 000 zł
@@ -138,7 +153,9 @@ dwóch systemów kar mimo podobnych rzędów wielkości kwot.
   dużego zamówienia)
 □ Przygotuj kompletną dokumentację postępowania do przekazania w KOPII
 □ Rozważ, czy stwierdzone naruszenie MOGŁO MIEĆ WPŁYW na wynik
-  postępowania — to kluczowe kryterium przy ocenie wagi naruszenia
+  postępowania — bez wpływu na wynik nie stwierdza się niezgodności z
+  ustawą (art. 601 ust. 1); WYJĄTEK: zamówienie współfinansowane ze
+  środków UE, tu wpływ nie jest wymagany (ust. 2)
 □ Sprawdź TERMIN 4 LAT dla uprawnienia Prezesa UZP do wystąpienia o
   unieważnienie umowy — jeśli upłynął, to uprawnienie WYGASŁO
 □ Jeśli ujawniono czyn dot. dyscypliny finansów publicznych — przygotuj
@@ -162,7 +179,7 @@ dwóch systemów kar mimo podobnych rzędów wielkości kwot.
   podział zamówienia (zaniżenie wartości) jako typowy przedmiot kontroli
   prowadzącej do kary.
 - **`mod-PZP-fundusze-UE-podwojny-rezim.md`** — kontrola uprzednia
-  dotyczy WYŁĄCZNIE zamówień współfinansowanych z UE powyżej progu —
+  z art. 613 dotyczy WYŁĄCZNIE zamówień współfinansowanych z UE od progu —
   bezpośrednie powiązanie z tamtym modułem.
 
 ---

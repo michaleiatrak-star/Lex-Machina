@@ -1,7 +1,7 @@
 # mod-PPSA-terminy-kasacja-prawo-pomocy
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -142,14 +142,20 @@ naturalny, najczęściej używany krok po niekorzystnym wyroku WSA
   o uchylenie/zmianę — NIEZGODNY z Konstytucją (art. 45 ust. 1, art.
   31 ust. 3, art. 78) — ⭐ czyli: braki INNE niż podstawy kasacyjne i
   ich uzasadnienie DAJĄ prawo do wezwania o uzupełnienie (patrz art.
-  177a niżej), TYLKO całkowity brak UZASADNIENIA podstaw = od razu
+  177a niżej), natomiast brak PODSTAW kasacyjnych LUB ich UZASADNIENIA =
   odrzucenie bez wezwania
 
 ⭐⭐ ART. 177 — TERMIN I TRYB WNIESIENIA: skargę kasacyjną WNOSI SIĘ do
   SĄDU (WSA), KTÓRY WYDAŁ zaskarżony wyrok/postanowienie — termin 30
   DNI od doręczenia stronie odpisu orzeczenia z uzasadnieniem (⭐ TA
   SAMA reguła co ogólny termin skargi kasacyjnej wzmiankowany już w
-  innych modułach DR-05, TU z pełnym umocowaniem w PPSA)
+  innych modułach DR-05, TU z pełnym umocowaniem w PPSA).
+  ⛔ Gdy WSA skargę ODDALIŁ, uzasadnienie sporządza się tylko na WNIOSEK
+  strony w 7 DNI od ogłoszenia wyroku albo doręczenia odpisu sentencji
+  (art. 141 § 2); bez niego termin 30 dni nie ruszy i kasacji nie ma
+  (art. 173 § 2). Pełnomocnik z prawa pomocy ustanowiony po orzeczeniu:
+  termin od zawiadomienia go o wyznaczeniu, nie wcześniej niż od
+  doręczenia stronie odpisu z uzasadnieniem (art. 177 § 3)
 
 ⭐⭐ ART. 177a (⭐ dodany po wyroku TK SK 22/11 — patrz wyżej) — jeżeli
   skarga kasacyjna NIE SPEŁNIA wymogów z art. 176 INNYCH niż
@@ -161,7 +167,9 @@ naturalny, najczęściej używany krok po niekorzystnym wyroku WSA
   wniesioną PO TERMINIE, z innych przyczyn NIEDOPUSZCZALNĄ, LUB której
   braków strona NIE UZUPEŁNIŁA w wyznaczonym terminie. WSA UMORZY
   (art. 178a) postępowanie kasacyjne, jeśli strona SKUTECZNIE COFNĘŁA skargę PRZED
-  przedstawieniem akt NSA. Na postanowienie PRZYSŁUGUJE ZAŻALENIE.
+  przedstawieniem akt NSA. Na postanowienie PRZYSŁUGUJE ZAŻALENIE (7 dni);
+  zażalenie na odrzucenie skargi kasacyjnej też sporządza adwokat/radca
+  prawny (art. 194 § 2 i 4; wyjątki z art. 175 § 2–3 odpowiednio).
 
 ⭐ ART. 183 §1 (wzmiankowany w doktrynie) — NSA rozpoznaje sprawę W
   GRANICACH skargi kasacyjnej, BIORĄC jednak Z URZĘDU pod uwagę
@@ -192,11 +200,15 @@ dla klientów o niskich dochodach
     ponieść JAKICHKOLWIEK kosztów postępowania
   §1 pkt 2 — zakres CZĘŚCIOWY: gdy wykaże, że NIE JEST W STANIE
     ponieść PEŁNYCH kosztów, BEZ USZCZERBKU utrzymania koniecznego dla
-    SIEBIE i RODZINY (⭐⭐ standard TK — wyrok SK 5/20, 18.11.2020:
-    prawo dostępu do sądu WYKLUCZA bariery ekonomiczne uniemożliwiające
-    uruchomienie postępowania; ciężar UDOWODNIENIA okoliczności
-    uzasadniających spoczywa NA STRONIE — przesłanki są NIEDOOKREŚLONE,
-    wymagają indywidualnej analizy sytuacji majątkowej)
+    SIEBIE i RODZINY (⭐⭐ TK, wyrok SK 5/20, 18.11.2020: § 1
+    pkt 2 ZGODNY z art. 45 ust. 1 w związku z art. 2 Konstytucji w zakresie
+    wniosku związanego ze wznowieniem przed NSA, co do reszty umorzenie;
+    „uszczerbek utrzymania koniecznego” nie jest nadmiernie niedookreślony,
+    a jedynym kryterium jest sytuacja materialna, którą WYKAZUJE strona)
+  §2 — OSOBA PRAWNA i jednostka bez osobowości prawnej: całkowity, gdy
+    wykaże brak ŻADNYCH środków; częściowy — brak DOSTATECZNYCH środków
+  Art. 247 — prawo pomocy NIE przysługuje przy OCZYWISTEJ BEZZASADNOŚCI
+    skargi
 
 ⭐⭐ ART. 250 — WYNAGRODZENIE pełnomocnika z urzędu: wg zasad z
   przepisów o opłatach za czynności adwokatów/radców/doradców/
@@ -279,7 +291,8 @@ minimum Rząd 1 + Rząd 2B zgodne przed oznaczeniem jako zweryfikowane.
 
 ⭐⭐ ART. 203-204 — postępowanie KASACYJNE, odwrócenie zasady: w razie
   UWZGLĘDNIENIA skargi kasacyjnej strona wnosząca ją odzyskuje koszty
-  od strony przeciwnej (art. 203); w razie ODDALENIA skargi kasacyjnej
+  od organu, gdy uchylono wyrok oddalający skargę, albo od skarżącego,
+  gdy uchylono wyrok uwzględniający skargę (art. 203); w razie ODDALENIA skargi kasacyjnej
   strona, która ją wniosła, ZWRACA niezbędne koszty postępowania
   kasacyjnego stronie przeciwnej (art. 204) — czyli TU obowiązuje
   odpowiedzialność za wynik, w przeciwieństwie do I instancji.
@@ -465,7 +478,9 @@ kontrola, czy organ II instancji NADUŻYŁ decyzji kasatoryjnej zamiast
 rozstrzygnąć sprawę samodzielnie. Jeśli sąd UWZGLĘDNI sprzeciw — SKUTEK
 to uchylenie decyzji kasatoryjnej w całości i ewentualnie grzywna dla
 organu (art. 151a §1); od takiego wyroku nie przysługuje środek
-odwoławczy, a na samą grzywnę — zażalenie (§3). Termin 14-dniowy jest ISTOTNIE krótszy
+odwoławczy, a na samą grzywnę — zażalenie (§3). Od wyroku ODDALAJĄCEGO
+sprzeciw przysługuje skarga kasacyjna (art. 173 § 1; NSA rozpoznaje ją na
+posiedzeniu niejawnym, art. 182 § 2a). Termin 14-dniowy jest ISTOTNIE krótszy
 niż przy zwykłej skardze — łatwa pułapka dla pełnomocnika przyzwyczajonego
 do standardowych 30 dni.
 

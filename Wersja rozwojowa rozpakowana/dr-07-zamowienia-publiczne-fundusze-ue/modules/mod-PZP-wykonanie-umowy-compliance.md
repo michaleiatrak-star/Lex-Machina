@@ -64,7 +64,9 @@ KROK C3 — Porównanie parametrów produktu z SWZ:
   Tabela: [parametr | wymagana wartość | oferowana wartość | wynik ✅/❌/⚠️]
   Przy ❌ lub ⚠️ → pytanie do zamawiającego (art. 135 PZP)
 
-KROK C4 — Pytanie do zamawiającego (termin: przed połową terminu składania ofert):
+KROK C4 — Pytanie do zamawiającego; obowiązek odpowiedzi tylko, gdy wniosek wpłynie najpóźniej
+  14 dni (7 dni przy skróconym terminie z art. 138 ust. 2 pkt 2) przed upływem terminu składania
+  ofert — art. 135 ust. 2 PZP; w trybie podstawowym 4 dni — art. 284 ust. 2 PZP:
   Wzór: "Dot. [nr postępowania], SWZ rozdział [X], pkt [Y]:
   Prosimy o wyjaśnienie czy wymóg [opis] jest bezwzględny, czy możliwe jest
   zaoferowanie urządzenia o parametrach [opis alternatywny] spełniającego tę samą funkcję.
@@ -102,11 +104,14 @@ OBOWIĄZKI WYKONAWCY:
   (Poprawione 2026-12-03, zgł. #168: wcześniej „sprzeciw 14 dni (art. 464)”.)
 
 BEZPOŚREDNIA ZAPŁATA ZAMAWIAJĄCEGO NA RZECZ PODWYKONAWCY (art. 465 PZP):
-  → Gdy wykonawca nie zapłacił podwykonawcy za roboty budowlane
-  → Podwykonawca zgłasza roszczenie do zamawiającego
-  → Zamawiający wstrzymuje płatność wykonawcy do wyjaśnienia
-  → Uwaga: zamawiający odpowiada solidarnie za wynagrodzenie podwykonawcy
-    (roboty budowlane — art. 647¹ KC stosowany posiłkowo)
+  → Tylko przy umowach na roboty budowlane: wymagalne wynagrodzenie z umowy zaakceptowanej przez
+    zamawiającego (roboty) albo mu przedłożonej (dostawy, usługi), gdy zobowiązany uchyla się od
+    zapłaty (ust. 1); należności powstałe po akceptacji / przedłożeniu, bez odsetek (ust. 2–3)
+  → Zamawiający daje wykonawcy co najmniej 7 dni na pisemne uwagi (ust. 4), po czym płaci, odmawia
+    albo składa kwotę do depozytu sądowego (ust. 5)
+  → Wypłaconą kwotę potrąca z wynagrodzenia wykonawcy (ust. 6)
+  → Obok tego solidarna odpowiedzialność zamawiającego jako inwestora za roboty zgłoszone przed ich
+    rozpoczęciem, chyba że złożył sprzeciw (art. 647¹ § 1 KC w zw. z art. 465 ust. 8 PZP)
 
 UDOSTĘPNIENIE ZASOBÓW przez podmioty trzecie (art. 118–123 PZP):
   → Wykonawca może polegać na zdolnościach podmiotu trzeciego
@@ -149,7 +154,9 @@ ZWROT (art. 453): w 30 dni od wykonania zamówienia i uznania go za należycie
 
 GWARANCJA JAKOŚCI (różna od zabezpieczenia!):
   → Część oferty — wykonawca określa warunki gwarancji
-  → Komisja KIO orzeka o sporach w trakcie realizacji dotyczących gwarancji
+  → Spory o gwarancję w toku realizacji rozstrzyga sąd powszechny albo mediacja / polubowne
+    rozwiązanie sporu (art. 591 PZP); KIO orzeka tylko o czynnościach i zaniechaniach zamawiającego
+    w postępowaniu o udzielenie zamówienia (art. 513 PZP)
   ⚠️ Weryfikuj aktualne art. 449–453 PZP w ELI (RZĄD 1)
 ```
 
@@ -164,14 +171,16 @@ CO TO JEST:
   □ Wykonawca spełnia wskazane w certyfikacie warunki udziału
 
 KORZYŚCI:
-  Zamawiający akceptuje certyfikat zamiast JEDZ i dokumentów podmiotowych
+  Certyfikat zastępuje podmiotowe środki dowodowe w swoim zakresie (art. 124 ust. 2 PZP),
+  nie JEDZ / oświadczenie z art. 125 ust. 1 PZP
   Wielokrotne użycie w różnych postępowaniach
 
 PODMIOTY CERTYFIKUJĄCE:
   Akredytowane przez PCA (Polskie Centrum Akredytacji)
   Weryfikuj rejestr: pca.gov.pl / uzp.gov.pl
 
-STATUS: Obowiązuje od 12.07.2026 (wyjątek: art. 5 zmieniony art. 11 ust. 4 PZP — od 01.01.2026)
+STATUS: Obowiązuje od 12.07.2026; część przepisów wcześniej (art. 14, 19–23, 25, 32–35 oraz zmiana
+art. 11 ust. 4 PZP), a poziomy zdolności dla dostaw i usług po 4 latach od ogłoszenia (art. 42)
 ⚠️ Nowe — weryfikuj aktualną praktykę i interpretacje UZP
 web_search: "certyfikacja wykonawców zamówień publicznych Dz.U. 2025 poz. 1235 PCA UZP"
 ```

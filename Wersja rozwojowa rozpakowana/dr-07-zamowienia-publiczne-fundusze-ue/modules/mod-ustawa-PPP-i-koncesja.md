@@ -26,9 +26,10 @@
 ## 2. INTAKE
 
 ```
-□ PPP czy koncesja — na którym ryzyku opiera się model?
-  → Podmiot publiczny ponosi ryzyko ekonomiczne → PPP
-  → Koncesjonariusz ponosi ryzyko ekonomiczne → koncesja
+□ Kto ponosi ryzyko ekonomiczne eksploatacji (popyt lub podaż)?
+  → partner/koncesjonariusz → warunki koncesji (art. 3 ust. 3–5 ustawy koncesyjnej); może to być także PPP
+    (art. 4 ust. 2 uPPP)
+  → podział zadań i ryzyk, wynagrodzenie np. za dostępność → PPP w trybie PZP (art. 1 ust. 2, art. 4 ust. 1 uPPP)
 □ Podmiot publiczny: JST / administracja rządowa / ZOZ / uczelnia?
 □ Czy przeprowadzono analizę efektywności (Value for Money)?
 □ Czy potrzebna opinia ministra ds. rozwoju regionalnego (art. 3b, fakultatywna) lub zgoda MF (finansowanie z budżetu państwa ponad 100 mln zł, art. 18)?
@@ -44,13 +45,21 @@
 ```
 Podmiot publiczny (art. 2 pkt 1 uPPP): jednostka sektora finansów publicznych, podmiot prawa publicznego (lit. b), ich związki
 Ocena efektywności: obowiązkowa przed wszczęciem (art. 3a ust. 1)
-Ryzyko operacyjne: musi przejść na partnera (warunek PPP = wyłączenie z długu publicznego)
-Czas trwania: odpowiadający zwrotowi nakładów partnera
+Ryzyko: ustawa wymaga podziału zadań i ryzyk (art. 1 ust. 2), nie przejścia całego ryzyka na partnera.
+  Odrębnie: brak wpływu na państwowy dług publiczny i deficyt, gdy partner ponosi WIĘKSZOŚĆ ryzyka budowy
+  ORAZ większość ryzyka dostępności LUB popytu (art. 18a ust. 1)
+Czas trwania: uPPP nie określa; w formule koncesyjnej czas oznaczony, a ponad 5 lat — nie dłużej niż okres
+  zasadnego odzyskania nakładów ze zwrotem kapitału (art. 45 ustawy koncesyjnej)
 Rejestr umów PPP: ustawa PPP nie przewiduje obowiązkowego wpisu w Ministerstwie Finansów
 
 Procedura wyboru partnera:
   → zasada: Prawo zamówień publicznych (art. 4 ust. 1)
-  → umowa spełniająca warunki koncesji (art. 3 ustawy o umowie koncesji): ustawa koncesyjna ALBO PZP (art. 4 ust. 2)
+  → umowa spełniająca warunki koncesji (art. 3 ustawy o umowie koncesji): ustawa koncesyjna ALBO PZP (art. 4 ust. 2;
+    przy PZP stosuje się też art. 6 i 45 ustawy koncesyjnej)
+  → gdy nie stosuje się żadnej z tych ustaw: tryb zapewniający uczciwą i wolną konkurencję, równe traktowanie,
+    przejrzystość i proporcjonalność; wkład własny w nieruchomości — także ugn (art. 4 ust. 3)
+  → ustawę koncesyjną stosuje się od szacunkowej wartości 130 000 zł (jej art. 4)
+Umowa PPP: nie stosuje się m.in. art. 437–440, 443, 447, 452–453 i 463–465 PZP (art. 7 ust. 3a i 4 uPPP)
 ```
 
 ### Koncesja — różnica od PZP i PPP

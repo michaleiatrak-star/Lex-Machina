@@ -25,7 +25,7 @@
 | **Certyfikacja wykonawców** | **OBOWIĄZUJE od 12.07.2026** — nowa ustawa | Dz.U. 2025 poz. 1235 |
 | **Zm. PZP + ustawa koncesyjna** — wykonawcy z państw trzecich niebędących stronami GPA/umów UE: art. 16a–16b, odrzucenie oferty art. 226 ust. 1 pkt 5a (wniosku art. 146 ust. 1 pkt 4a), brak środków ochrony prawnej art. 505 ust. 1a | **OBOWIĄZUJE od 09.09.2025**; przejściowe art. 3–4 ustawy 2025/1165 (art. 16a i odrzucenie z pkt 5a także w postępowaniach w toku) | Dz.U. 2025 poz. 1165 |
 | **Progi UE 2026–2027 (kurs EUR: 4,31 zł)** | **OBOWIĄZUJĄ od 01.01.2026** | M.P. 2025 poz. 1247 |
-| **Nowe przesłanki odrzucenia oferty ICT (art. 226 ust. 1 pkt 17/19)** | **OBOWIĄZUJE od 03.04.2026** — dotyczy też postępowań w toku | Dz.U. 2026 poz. 252 (zm. ustawy o KSC) |
+| **Nowe przesłanki odrzucenia oferty ICT (art. 226 ust. 1 pkt 17/19)** | **OBOWIĄZUJE od 03.04.2026** — pkt 17 także w postępowaniach w toku (art. 30 ustawy 2026/252; o pkt 19 przepis milczy) | Dz.U. 2026 poz. 252 (zm. ustawy o KSC) |
 
 ---
 
@@ -56,7 +56,9 @@ Postępowanie o udzielenie zamówienia publicznego, odwołanie do KIO, skarga na
 □ Rodzaj zamówienia: roboty budowlane / dostawy / usługi / usługi społeczne?
 □ Wartość zamówienia — który próg:
   → < 170 000 zł → brak PZP (zasady wewnętrzne zamawiającego)
-  → 170 000 zł – progi UE → PZP tryby krajowe
+  → 170 000 zł – progi UE → PZP tryby krajowe — tylko zamówienia klasyczne i konkursy zamawiających
+    publicznych; sektorowe, obronne i zamawiający subsydiowani: PZP dopiero od progów UE (art. 2
+    ust. 1 pkt 2–4)
   → ≥ progi UE → PZP tryby unijne + pełne KIO
 □ Jaka czynność zamawiającego jest kwestionowana?
   treść SWZ / wykluczenie / odrzucenie oferty / wybór najkorzystniejszej / zmiana umowy
@@ -172,8 +174,8 @@ TRYBY PODSTAWOWE:
     elektronicznie (ust. 4); wydłużenie o 5 dni w sytuacjach z art. 133
     ust. 2–3 (ust. 3). ⛔ Ustawa NIE przewiduje terminu poniżej 15 dni
     (poprzedni zapis „poniżej 15 dni w sytuacjach nadzwyczajnych" — błędny;
-    ✅ RZĄD 1 2026-09-16j). NAJCZĘŚCIEJ stosowany tryb w Polsce — najkrótszy
-    czas trwania postępowania spośród trybów wieloetapowych.
+    ✅ RZĄD 1 2026-09-16j). Tryb jednoetapowy: terminu na
+    wnioski o dopuszczenie nie ma.
   Przetarg ograniczony (art. 140 PZP; tryb art. 140–151) — zaproszeni po kwalifikacji
     DWUETAPOWY. ETAP 1 — wszyscy zainteresowani składają WNIOSKI O DOPUSZCZENIE;
     termin min. 30 dni od przekazania ogłoszenia UPUE (art. 144 ust. 1), przy
@@ -247,9 +249,11 @@ FAKULTATYWNE (art. 109 ust. 1 PZP, pkt 1–10) — zamawiający MOŻE wykluczyć
   obligatoryjne — w ELI t.j. 2026/793 jak wyżej.)
 
 SELF-CLEANING (art. 110 PZP):
-  Wykonawca mimo przesłanki wykluczenia może wykazać rzetelność przez:
+  Tylko przy art. 108 ust. 1 pkt 1, 2 i 5 oraz art. 109 ust. 1 pkt 2–5 i 7–10 (nie przy zaległościach
+  podatkowych, zakazie ubiegania się o zamówienia ani konflikcie interesów); wykonawca udowadnia
+  ŁĄCZNIE (ust. 2):
   □ Naprawienie szkody / zapłatę odszkodowania
-  □ Współpraca z organami ścigania / organem kontrolnym
+  □ Wyczerpujące wyjaśnienie faktów i aktywna współpraca z organami albo zamawiającym
   □ Środki techniczne, organizacyjne, kadrowe zapobiegające w przyszłości
   Zamawiający ocenia indywidualnie i uzasadnia odmowę self-cleaning
 ```
@@ -261,7 +265,7 @@ SELF-CLEANING (art. 110 PZP):
 ```
 NAJCZĘSTSZE PRZESŁANKI:
   □ Niezgodność z warunkami zamówienia (art. 226 ust. 1 pkt 5) — najczęstsza
-  □ Rażąco niska cena (art. 224–225 PZP) — procedura wyjaśnień obowiązkowa PRZED odrzuceniem
+  □ Rażąco niska cena (art. 226 ust. 1 pkt 8) — procedura wyjaśnień z art. 224 obowiązkowa PRZED odrzuceniem
   □ Błędy w obliczeniu ceny (pkt 10)
   □ Niezgodność z przepisami prawa (pkt 3)
   □ ⚡ NOWE (od 3.04.2026, wg [ustawa z 23.01.2026 o zm. ustawy o KSC, Dz.U. 2026
@@ -273,12 +277,17 @@ NAJCZĘSTSZE PRZESŁANKI:
     pojęcia ICT wg rozp. UE 2019/881); pkt 19 (NOWY) — oferta obejmuje produkt
     ICT, którego typ określono w decyzji o uznaniu dostawcy za dostawcę
     wysokiego ryzyka (art. 67b ust. 15 KSC), lub usługę ICT albo proces ICT
-    określone w tej decyzji. ⚠️ Stosuje się RÓWNIEŻ do postępowań wszczętych i
-    niezakończonych przed 3.04.2026 (brak przepisu przejściowego dla pkt 19)
+    określone w tej decyzji. ⚠️ Do postępowań wszczętych i niezakończonych przed
+    3.04.2026 nowe brzmienie pkt 17 stosuje się wprost (art. 30 ustawy 2026/252);
+    pkt 19 przepis przejściowy nie wymienia — jego stosowanie w toku oceń osobno
 
-RAŻĄCO NISKA CENA — PROCEDURA (art. 224–225 PZP):
-  Zamawiający MUSI wezwać do wyjaśnień (brak wezwania = naruszenie PZP)
-  Ciężar dowodu: na wykonawcy (wyjaśnienia muszą być konkretne i udokumentowane)
+RAŻĄCO NISKA CENA — PROCEDURA (art. 224 PZP):
+  Zamawiający MUSI wezwać do wyjaśnień, gdy cena, koszt lub istotna część składowa wydają się rażąco
+  niskie albo budzą wątpliwości (ust. 1) oraz gdy cena całkowita jest niższa o co najmniej 30 % od
+  wartości zamówienia z VAT lub średniej ofert, chyba że rozbieżność jest oczywista (ust. 2 pkt 1);
+  przy wartości zaktualizowanej po wszczęciu — MOŻE (ust. 2 pkt 2)
+  Ciężar dowodu: wobec zamawiającego — wykonawca (ust. 5); w KIO — wykonawca, który złożył ofertę,
+  jeżeli jest stroną lub uczestnikiem, w innym razie zamawiający (art. 537)
   Wyjaśnienia: oszczędności metody / innowacje / koszty pracy / pomoc publiczna
   Ogólnikowe wyjaśnienia bez dowodów = podstawa odrzucenia
   Brak odpowiedzi na wezwanie = obligatoryjne odrzucenie
@@ -297,8 +306,11 @@ OBRONA PRZY ODRZUCENIU:
 
 ```
 ZAKRES (art. 513 PZP):
-  Powyżej progów UE: każda czynność lub zaniechanie niezgodne z PZP
-  Poniżej progów UE: ograniczony katalog — weryfikuj aktualny art. 513 pkt 2 w ELI (RZĄD 1)
+  Bez względu na progi UE: niezgodna z ustawą czynność zamawiającego, w tym projektowane
+  postanowienie umowy (pkt 1), zaniechanie obowiązkowej czynności (pkt 2), zaniechanie
+  przeprowadzenia postępowania lub konkursu (pkt 3)
+  ZAKAZ ZAWARCIA UMOWY do ogłoszenia orzeczenia KIO (art. 577); Izba może go uchylić na wniosek
+  zamawiającego (art. 578)
 
 OBLIGATORYJNA TREŚĆ ODWOŁANIA (art. 516 PZP):
   □ Oznaczenie zamawiającego i postępowania (nr ogłoszenia)
@@ -309,8 +321,12 @@ OBLIGATORYJNA TREŚĆ ODWOŁANIA (art. 516 PZP):
     (ust. 2 pkt 4); wniosek dowodowy: oznaczyć dowód i fakty (art. 534 ust. 1a)
   □ Załączniki (ust. 2): dowód wpisu, dowód przekazania odwołania zamawiającemu, umocowanie
 
-PLATFORMA: e-Zamówienia (ezamowienia.gov.pl)
-  → Wymagany kwalifikowany podpis elektroniczny lub ePUAP
+WNIESIENIE — do Prezesa KIO, nie przez platformę zakupową (art. 508, 514 ust. 1):
+  → forma pisemna (operator pocztowy, osobiście, posłaniec), forma elektroniczna (podpis
+    kwalifikowany) albo postać elektroniczna z podpisem zaufanym
+  → elektronicznie: na adres do doręczeń elektronicznych; zwykły e-mail nie wystarcza dla odwołania
+    i przystąpienia (§ 4 ust. 2–3 rozporządzenia Dz.U. 2020 poz. 2453 w brzmieniu 2026/329); w
+    postępowaniach wszczętych przed 13.03.2026 — elektroniczna skrzynka podawcza Urzędu
 
 ZDALNE ROZPRAWY (od 13.03.2026 — Dz.U. 2025 poz. 769):
   → Zarządza Prezes Izby przy wyznaczaniu terminu rozpoznania odwołania (art. 544 ust. 3a);
@@ -335,7 +351,9 @@ Sąd: Sąd Okręgowy w Warszawie — JEDEN ogólnopolski Sąd Zamówień Publicz
 Termin: 14 dni od doręczenia orzeczenia KIO (art. 580 ust. 2 PZP)
 Za pośrednictwem: Prezesa KIO
 Opłata: 3× wpis od odwołania (weryfikuj aktualnie)
-Zakres: kontrola orzeczenia KIO — sąd nie rozpoznaje ponownie co do meritum
+Zakres: przepisy KPC o apelacji stosuje się odpowiednio (art. 579 ust. 2); uwzględniając skargę, sąd
+  zmienia orzeczenie i orzeka co do istoty sprawy, bez uchylenia do ponownego rozpoznania (art. 588
+  ust. 2)
 ```
 
 ---
@@ -345,13 +363,19 @@ Zakres: kontrola orzeczenia KIO — sąd nie rozpoznaje ponownie co do meritum
 ```
 ZAKAZ ZMIAN ISTOTNYCH (art. 454 PZP):
   Zmiana istotna = bezprawna = wymagałoby nowego postępowania
-  Istotna gdy zmienia: charakter / zakres / wartość / równowagę ekonomiczną / krąg wykonawców
+  Istotna gdy zmienia: charakter / zakres świadczeń w sposób znaczny / równowagę
+  ekonomiczną na korzyść wykonawcy / krąg wykonawców lub treść ofert / osobę wykonawcy (ust. 2)
 
 DOPUSZCZALNE ZMIANY (art. 455 PZP) — katalog zamknięty:
   □ Klauzula przeglądowa przewidziana w SWZ (zakres, charakter, warunki zmian)
-  □ Nowy wykonawca: sukcesja, restrukturyzacja, gwarancja (art. 455 ust. 1 pkt 2)
+  □ Nowy wykonawca: klauzula umowna, sukcesja (przejęcie, połączenie, upadłość, restrukturyzacja,
+    dziedziczenie…), przejęcie zobowiązań wobec podwykonawców (art. 455 ust. 1 pkt 2)
+  □ Niezbędne dodatkowe dostawy, usługi lub roboty dotychczasowego wykonawcy, gdy jego zmiana jest
+    niemożliwa ekonomicznie lub technicznie i istotnie niedogodna; wzrost ceny z każdej zmiany
+    do 50 % wartości pierwotnej umowy (art. 455 ust. 1 pkt 3); ogłoszenie o zmianie (ust. 3)
   □ Art. 455 ust. 2: łączna wartość zmian musi być jednocześnie mniejsza niż progi unijne i niższa niż 10% wartości pierwotnej umowy (dostawy/usługi) albo 15% (roboty budowlane); bez zmiany ogólnego charakteru umowy — re-ver ELI 2026-08-28
-  □ Okoliczności nieprzewidywalne (art. 455 ust. 1 pkt 4):
+  □ Okoliczności nieprzewidywalne (art. 455 ust. 1 pkt 4) — bez zmiany ogólnego charakteru umowy,
+    wzrost ceny z każdej kolejnej zmiany do 50 % wartości pierwotnej umowy; ogłoszenie (ust. 3):
     → COVID, konflikt zbrojny, gwałtowny wzrost cen materiałów, klęska żywiołowa
   □ Zmiana nieistotna (test: czy zmiana wpłynęłaby na krąg oferentów lub wynik przetargu)
 
@@ -385,7 +409,7 @@ UNIEWAŻNIENIE ZMIANY (art. 458 PZP): zmiana dokonana z naruszeniem art. 454
 
 | Teza | Dowód | Źródło | Siła | Luka | Działanie |
 |---|---|---|---|---|---|
-| Termin odwołania dotrzymany | UPO z platformy e-Zamówienia / potwierdzenie złożenia | platforma | wysoka | brak UPO | zrzut ekranu z godziną |
+| Termin odwołania dotrzymany | Dowód otrzymania z adresu do doręczeń elektronicznych / prezentata KIO (decyduje wpływ do Prezesa KIO) | Prezes KIO | wysoka | brak UPO | zrzut ekranu z godziną |
 | Naruszenie procedury RNC | Brak wezwania do wyjaśnień / brak odpowiedzi na wyjaśnienia | korespondencja | wysoka | — | dokumentuj całą komunikację |
 | Preferowanie produktu (art. 99 ust. 4) | OPZ z datą + tabela parametrów jednego producenta | SWZ / strona | wysoka | — | analiza rynku alternatywnych produktów |
 | Self-cleaning | Dowód naprawienia szkody / współpraca z organami | dokumenty | wysoka | niedoprecyzowane | konkretne środki, nie deklaracje |
@@ -400,13 +424,13 @@ UNIEWAŻNIENIE ZMIANY (art. 458 PZP): zmiana dokonana z naruszeniem art. 454
 1. Termin na odwołanie — oblicz co do dnia i godziny od momentu otrzymania informacji.
 2. Wpis — zapłać PRZED złożeniem odwołania lub tego samego dnia.
 3. Zarzuty muszą być konkretne z powołaniem przepisów — ogólniki = KIO oddali.
-4. Dowody — złóż łącznie z odwołaniem lub wskaż z wnioskiem o dopuszczenie.
+4. Dowody — złóż z odwołaniem, najpóźniej w dniu poprzedzającym rozprawę lub posiedzenie, pod rygorem utraty prawa ich powoływania; później tylko, gdy wcześniej nie było to możliwe albo potrzeba wynikła w toku (art. 535 ust. 1–2).
 5. Rozważ pytanie do zamawiającego (art. 135 PZP) zanim złożysz odwołanie — może rozwiązać spór bez postępowania.
 
 ### Perspektywa zamawiającego
 
 1. Każda czynność dokumentuj datą i formą przekazania (determinuje termin odwołania wykonawcy).
-2. RNC: wezwanie do wyjaśnień jest obowiązkowe — pominięcie = naruszenie PZP.
+2. RNC: gdy zachodzą przesłanki z art. 224 ust. 1 lub ust. 2 pkt 1, wezwanie do wyjaśnień jest obowiązkowe — pominięcie = naruszenie PZP.
 3. Przesłanki fakultatywne (art. 109 PZP) — wskaż w SWZ, inaczej nie działają.
 4. Zmiana umowy — sprawdź art. 455 PZP przed podpisaniem aneksu.
 

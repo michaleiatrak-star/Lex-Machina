@@ -16,7 +16,7 @@
 ## 1. CORE
 
 ### Zakres
-Arbitraż krajowy i międzynarodowy (KPC cz. V), zapis na sąd polubowny, skuteczność i nieważność zapisu, postępowanie arbitrażowe, uznanie i stwierdzenie wykonalności wyroku arbitrażowego, skarga o uchylenie wyroku, mediacja (KPC art. 183¹–183¹⁵), ugoda przed mediatorem jako tytuł egzekucyjny, Europejski Nakaz Zapłaty (ENZ), Europejskie Postępowanie Drobnych Roszczeń (EPDR), uznanie i wykonanie orzeczeń zagranicznych.
+Arbitraż krajowy i międzynarodowy (KPC cz. V), zapis na sąd polubowny, skuteczność i nieważność zapisu, postępowanie arbitrażowe, uznanie i stwierdzenie wykonalności wyroku arbitrażowego, skarga o uchylenie wyroku, mediacja (KPC art. 183¹–183¹⁵), ugoda przed mediatorem jako tytuł wykonawczy, Europejski Nakaz Zapłaty (ENZ), Europejskie Postępowanie Drobnych Roszczeń (EPDR), uznanie i wykonanie orzeczeń zagranicznych.
 
 ### Akty i źródła
 
@@ -41,7 +41,8 @@ Arbitraż krajowy i międzynarodowy (KPC cz. V), zapis na sąd polubowny, skutec
 □ Jaki regulamin arbitrażowy (SA przy PKPP Lewiatan, SA przy KIG, ICC, VIAC, inne)?
 □ Czy wyrok arbitrażowy zapadł? Na jakim etapie: uznanie / stwierdzenie wyk.?
 □ Etap: skarga o uchylenie / stwierdzenie wykonalności / mediacja / ENZ / EPDR?
-□ Czy dotyczy zamówień publicznych? → mediacja / ugoda przy KIO (odrębna procedura)
+□ Czy dotyczy sporu z umowy o zamówienie publiczne? → mediacja lub inne polubowne rozwiązanie sporu:
+  Sąd Polubowny przy Prokuratorii Generalnej RP albo wybrany mediator (art. 591–595 PZP), nie KIO
 □ Termin na skargę o uchylenie: 2 miesiące od doręczenia wyroku (art. 1208 § 1 KPC), do sądu apelacyjnego
 ```
 
@@ -61,12 +62,14 @@ Zapis z konsumentem: tylko PO powstaniu sporu, forma pisemna, pod rygorem niewa�
   wskazanie, że strony znają skutki zapisu (art. 1164¹ § 1–2 KPC)
 Zapis w sprawach z zakresu prawa pracy: tylko po powstaniu sporu, pisemnie (art. 1164 KPC)
 Zarzut zapisu przed sądem: przed wdaniem się w spór co do istoty (art. 1165 § 1 KPC)
+Zarzut braku właściwości przed sądem polubownym: najpóźniej w odpowiedzi na pozew; na postanowienie
+  oddalające zarzut — wniosek do sądu w 2 tygodnie od doręczenia (art. 1180 § 2–3 KPC)
 ```
 
 ### Postępowanie arbitrażowe
 
 ```
-Skład: 1 lub 3 arbitrów (lub wedle regulaminu)
+Skład: liczba arbitrów według umowy; bez jej określenia — trzech (art. 1169 § 1–2 KPC)
 Siedziba: wskazana w zapisie lub przez arbitrów
 Prawo właściwe: strony wskazują; brak wskazania → arbitrzy stosują prawo właściwe
 Zasady: rzetelne postępowanie, równe traktowanie stron, prawo do bycia wysłuchanym
@@ -78,14 +81,20 @@ Po wyroku:
     orzeczenia o wniosku o uzupełnienie / sprostowanie / wykładnię (art. 1208 § 1 KPC);
     przestępstwo lub prawomocny wyrok w tej samej sprawie — od dowiedzenia się,
     nie później niż 5 lat od doręczenia (art. 1208 § 2 KPC)
-  Podstawy: nieważny zapis / brak zdatności arbitrażowej / naruszenie prawa do obrony /
-              sprzeczność z podstawowymi zasadami porządku prawnego (klauzula porządku publ.)
+  Skarga służy tylko od wyroku wydanego w Polsce (art. 1205 § 1 KPC); wobec zagranicznego —
+  obrona w sprawie o uznanie / stwierdzenie wykonalności (art. 1215 § 2 KPC)
+  Podstawy (art. 1206 KPC): brak, nieważność lub przekroczenie zapisu / pozbawienie możności obrony /
+              wadliwy skład lub naruszenie podstawowych zasad postępowania / przestępstwo lub podrobiony
+              dokument / wcześniejszy prawomocny wyrok; z urzędu: brak zdatności arbitrażowej /
+              klauzula porządku publicznego / pozbawienie konsumenta bezwzględnie wiążącej ochrony
 ```
 
 ### Mediacja (art. 183¹–183¹⁵ KPC)
 
 ```
-Dobrowolna: przed wszczęciem postępowania, a za zgodą stron także w toku sprawy (art. 183¹ § 1 i 4)
+Dobrowolna: przed wszczęciem postępowania, a za zgodą stron także w toku sprawy (art. 183¹ § 1 i 4),
+  ale odmowa bez uzasadnionej przyczyny może obciążyć stronę kosztami procesu niezależnie
+  od wyniku (art. 103 § 3 pkt 1¹ KPC)
 Mediator: z listy stałych mediatorów sądowych lub wybrany przez strony
 Termin: ze skierowania sądu — do 3 miesięcy, z możliwością przedłużenia (art. 183¹⁰ § 1);
   sprzeciw strony wobec skierowania — tydzień (art. 183⁸ § 2)
@@ -93,20 +102,24 @@ Termin: ze skierowania sądu — do 3 miesięcy, z możliwością przedłużenia
 Ugoda przed mediatorem:
   → Po zatwierdzeniu ma moc ugody sądowej; zatwierdzona przez nadanie klauzuli
     wykonalności jest tytułem WYKONAWCZYM (art. 183¹⁵ § 1 KPC)
-  → Mediacja umowna: wniosek do SR miejsca zawarcia ugody, chyba że strony wskażą inny SR
-    (art. 183¹³ § 1 KPC)
+  → Mediacja umowna: wniosek do SR miejsca zawarcia ugody, chyba że strony w ugodzie wskażą inny SR;
+    bez tych podstaw — SR miejsca zamieszkania / siedziby wnioskodawcy (art. 183¹³ § 1 KPC);
+    adwokat, radca prawny, rzecznik patentowy, PG RP i prokurator — przez portal informacyjny (§ 1²)
+  → Mediacja ze skierowania: mediator składa protokół i ugodę w sądzie rozpoznającym sprawę (§ 2)
   → Sąd odmawia zatwierdzenia gdy: sprzeczność z prawem lub zasadami współżycia,
     obejście prawa, niezrozumiałość lub sprzeczności (art. 183¹⁴ § 3 KPC)
 
 Koszty mediacji: wynagrodzenie i wydatki mediatora obciążają strony (art. 183⁵ § 1 KPC);
-  po skierowaniu przez sąd — część niezbędnych kosztów procesu (art. 98¹ § 1 KPC)
+  po skierowaniu przez sąd — część niezbędnych kosztów procesu (art. 98¹ § 1 KPC); po mediacji
+  przedsądowej bez ugody — do 1/4 opłaty, gdy sprawę wszczęto w 3 miesiące od jej zakończenia (§ 2)
 ```
 
 ### Europejskie instrumenty procesowe
 
 ```
 ENZ — Europejski Nakaz Zapłaty (Rozp. 1896/2006):
-  → Transgraniczne roszczenia pieniężne niekwestionowane
+  → Transgraniczne roszczenia pieniężne; co do zasady umowne — pozaumowne tylko objęte umową
+    stron lub uznaniem długu albo ze współwłasności (art. 2 ust. 2 lit. d); nie dotyczy Danii
   → Formularz A: wniosek do SR albo SO wg właściwości rzeczowej (art. 505¹⁶ § 1 KPC)
   → Termin na sprzeciw pozwanego: 30 dni od doręczenia
   → Brak sprzeciwu → nakaz wykonalny we wszystkich państwach UE
@@ -139,7 +152,7 @@ Priorytet: termin (skarga o uchylenie — 2 miesiące), forma zapisu, zdatność
 Kwestionuj ważność zapisu (abuzywność, forma) lub wyrok (naruszenie prawa do obrony, klauzula porządku publicznego). Wnioskuj o zabezpieczenie przed stwierdzeniem wykonalności.
 
 ### Wariant eskalacyjny
-Uznanie i stwierdzenie wykonalności → egzekucja w Polsce. Odmowa uznania → sąd powszechny.
+Uznanie i stwierdzenie wykonalności → egzekucja w Polsce. Na postanowienie co do wyroku krajowego — zażalenie do innego składu tego samego sądu apelacyjnego (art. 1214 § 4 KPC); co do zagranicznego, prawomocne — skarga kasacyjna (art. 1215 § 3 KPC).
 
 ---
 
@@ -166,7 +179,7 @@ Uznanie i stwierdzenie wykonalności → egzekucja w Polsce. Odmowa uznania → 
 | Umowa z klauzulą arbitrażową | `analizator-umow-v1` |
 | Pismo: skarga o uchylenie / wniosek o uznanie | `pisma-procesowe-v3` |
 | Orzecznictwo SN — arbitraż | `orzeczenia-sadowe-v2` |
-| Zamówienia publiczne — mediacja przy KIO | `mod-PZP-zamowienia-publiczne-KIO` |
+| Zamówienia publiczne — mediacja w sporze z umowy (art. 591–595 PZP) | `mod-PZP-uzupelnienie-pokrycia-2026` |
 
 ---
 

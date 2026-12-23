@@ -92,7 +92,9 @@ CYWILNA (art. 49 PrNot):
   Za szkodę wyrządzoną przy wykonywaniu czynności notarialnych
   Ubezpieczenie OC notariusza: obowiązkowe
   Roszczenie: pozew do sądu cywilnego + ewentualnie do ubezpieczyciela
-  Przedawnienie: 3 lata od dowiedzenia się o szkodzie (art. 442¹ KC — weryfikuj)
+  Przedawnienie: 3 lata od dowiedzenia się (albo gdy przy należytej staranności można się było
+  dowiedzieć) o szkodzie i osobie zobowiązanej, najwyżej 10 lat od zdarzenia; szkoda z przestępstwa —
+  20 lat od jego popełnienia (art. 442¹ § 1–2 KC)
 
 DYSCYPLINARNA:
   Organy: sąd dyscyplinarny izby notarialnej, w II instancji Wyższy Sąd Dyscyplinarny (art. 53 PrNot)
@@ -111,7 +113,8 @@ oraz rada izby notarialnej (art. 44 § 1 PrNot)
 
 ```
 Centralne Repozytorium Elektronicznych Wypisów Aktów Notarialnych (art. 92a PrNot):
-  prowadzi Krajowa Rada Notarialna; elektroniczne wypisy i wyciągi z aktów; dostęp:
+  prowadzi Krajowa Rada Notarialna; elektroniczne wypisy i wyciągi z aktów, a od 2026-11-19 także
+  inne elektroniczne dokumenty (2026/1099); dostęp:
   notariusze, sądy i uprawnione organy państwowe
 Rejestr Spadkowy (art. 95h–95ha PrNot): wpis aktu poświadczenia dziedziczenia niezwłocznie
   po jego sporządzeniu; obejmuje też postanowienia o stwierdzeniu nabycia spadku
@@ -178,12 +181,15 @@ Przewiduj:
 
 ```
 Sprawa CYWILNA:
-  → Zakwestionowanie ważności aktu notarialnego (powództwo do SO)
+  → Zakwestionowanie ważności czynności z aktu notarialnego: o prawa majątkowe do SR, a powyżej
+    100 000 zł wartości przedmiotu sporu do SO (art. 16 i 17 pkt 4 KPC)
   → Odpowiedzialność odszkodowawcza notariusza (pozew cywilny)
 
 Sprawa ADMINISTRACYJNA / REJESTROWA:
   → Zaskarżenie odmowy dokonania czynności (zażalenie do SO, art. 83 PrNot)
-  → Wpisy i odmowy wpisów do KRS, CEIDG, KW (SR rejestrowy)
+  → Wpisy i odmowy wpisów: KRS — sąd rejestrowy; księgi wieczyste — SR prowadzący księgi (art. 23
+    UKWH); CEIDG prowadzi minister właściwy do spraw gospodarki, nie sąd — wykreślenie z urzędu
+    decyzją administracyjną (art. 29 ust. 1 ustawy o CEIDG, Dz.U. 2026 poz. 30)
 
 Sprawa DYSCYPLINARNA:
   → Skarga na notariusza do rady izby notarialnej / sąd dyscyplinarny izby
