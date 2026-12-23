@@ -373,10 +373,10 @@
  },
  "DU/2021/1073": {
   "poprzedni": "DU/2017/2176",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 29,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2021/1342": {
   "poprzedni": "DU/2019/965",
@@ -434,10 +434,10 @@
  },
  "DU/2022/282": {
   "poprzedni": "DU/2016/160",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 18,
   "wiersze": 3,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2022/623": {
   "poprzedni": "DU/2020/1200",
@@ -465,10 +465,10 @@
  },
  "DU/2023/123": {
   "poprzedni": "DU/1983/223",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 22,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2023/1309": {
   "poprzedni": "DU/2018/2175",
@@ -532,10 +532,10 @@
  },
  "DU/2023/1790": {
   "poprzedni": "DU/2023/711",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 11,
   "wiersze": 11,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2023/180": {
   "poprzedni": null,
@@ -623,10 +623,10 @@
  },
  "DU/2023/725": {
   "poprzedni": "DU/2022/172",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 21,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2023/845": {
   "poprzedni": "DU/2017/2070",
@@ -648,10 +648,10 @@
  },
  "DU/2024/101": {
   "poprzedni": "DU/2021/497",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 32,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2024/1111": {
   "poprzedni": null,
@@ -661,10 +661,10 @@
  },
  "DU/2024/1135": {
   "poprzedni": "DU/2022/530",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 6,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2024/1186": {
   "poprzedni": "DU/2021/269",
@@ -704,10 +704,10 @@
  },
  "DU/2024/1251": {
   "poprzedni": "DU/2023/1047",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 180,
   "wiersze": 2,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2024/1262": {
   "poprzedni": "DU/2020/8",
@@ -747,10 +747,10 @@
  },
  "DU/2024/1513": {
   "poprzedni": "DU/2020/344",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 11,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2024/1564": {
   "poprzedni": "DU/2022/1184",
@@ -814,10 +814,10 @@
  },
  "DU/2024/18": {
   "poprzedni": "DU/2022/1467",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 109,
   "wiersze": 28,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2024/1822": {
   "poprzedni": "DU/2023/659",
@@ -851,10 +851,10 @@
  },
  "DU/2024/334": {
   "poprzedni": "DU/2023/217",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 55,
   "wiersze": 3,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2024/377": {
   "poprzedni": "DU/2023/1357",
@@ -888,10 +888,10 @@
  },
  "DU/2024/581": {
   "poprzedni": "DU/2023/1545",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 39,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2024/622": {
   "poprzedni": "DU/2023/1093",
@@ -961,10 +961,10 @@
  },
  "DU/2025/1228": {
   "poprzedni": "DU/2024/959",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 5,
   "wiersze": 2,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2025/1235": {
   "poprzedni": null,
@@ -1004,10 +1004,10 @@
  },
  "DU/2025/1461": {
   "poprzedni": "DU/2024/146",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 35,
   "wiersze": 2,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2025/1484": {
   "poprzedni": "DU/2024/104",
@@ -1083,10 +1083,10 @@
  },
  "DU/2025/1691": {
   "poprzedni": "DU/2024/572",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 10,
   "wiersze": 2,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2025/1693": {
   "poprzedni": "DU/2024/688",
@@ -1096,10 +1096,10 @@
  },
  "DU/2025/1714": {
   "poprzedni": "DU/2024/1616",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 11,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2025/1733": {
   "poprzedni": null,
@@ -1121,10 +1121,10 @@
  },
  "DU/2025/1770": {
   "poprzedni": "DU/2025/197",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 8,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2025/1783": {
   "poprzedni": "DU/2023/551",
@@ -1242,10 +1242,10 @@
  },
  "DU/2025/592": {
   "poprzedni": "DU/2024/620",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 7,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2025/595": {
   "poprzedni": "DU/2023/227",
@@ -1255,10 +1255,10 @@
  },
  "DU/2025/633": {
   "poprzedni": "DU/2024/628",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 9,
   "wiersze": 3,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2025/636": {
   "poprzedni": "DU/2024/145",
@@ -1268,10 +1268,10 @@
  },
  "DU/2025/644": {
   "poprzedni": "DU/2023/1124",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 11,
   "wiersze": 4,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2025/7": {
   "poprzedni": "DU/2023/1325",
@@ -1281,10 +1281,10 @@
  },
  "DU/2025/707": {
   "poprzedni": "DU/2023/70",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 7,
   "wiersze": 2,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2025/712": {
   "poprzedni": "DU/2024/184",
@@ -1372,10 +1372,10 @@
  },
  "DU/2026/1208": {
   "poprzedni": "DU/2024/1669",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 10,
   "wiersze": 2,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1214": {
   "poprzedni": "DU/2024/1162",
@@ -1415,10 +1415,10 @@
  },
  "DU/2026/1245": {
   "poprzedni": "DU/2025/277",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 85,
   "wiersze": 38,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/125": {
   "poprzedni": "DU/2023/154",
@@ -1434,10 +1434,10 @@
  },
  "DU/2026/1263": {
   "poprzedni": "DU/2025/775",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 48,
   "wiersze": 35,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1270": {
   "poprzedni": null,
@@ -1495,17 +1495,17 @@
  },
  "DU/2026/1311": {
   "poprzedni": "DU/2026/268",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 11,
   "wiersze": 5,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1313": {
   "poprzedni": "DU/2025/89",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 3,
   "wiersze": 8,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1315": {
   "poprzedni": "DU/2026/13",
@@ -1533,10 +1533,10 @@
  },
  "DU/2026/1336": {
   "poprzedni": "DU/2025/860",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 7,
   "wiersze": 10,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/134": {
   "poprzedni": null,
@@ -1546,17 +1546,17 @@
  },
  "DU/2026/1342": {
   "poprzedni": "DU/2025/383",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 16,
   "wiersze": 95,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1362": {
   "poprzedni": "DU/2024/1571",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 78,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1366": {
   "poprzedni": "DU/2025/198",
@@ -1566,10 +1566,10 @@
  },
  "DU/2026/1372": {
   "poprzedni": "DU/2025/734",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 7,
-  "wiersze": 26,
-  "odczyt": "wartosci"
+  "wiersze": 25,
+  "odczyt": "calosc"
  },
  "DU/2026/1389": {
   "poprzedni": "DU/2024/1151",
@@ -1597,10 +1597,10 @@
  },
  "DU/2026/143": {
   "poprzedni": "DU/2024/935",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 21,
   "wiersze": 15,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1447": {
   "poprzedni": "DU/2025/1483",
@@ -1610,10 +1610,10 @@
  },
  "DU/2026/1453": {
   "poprzedni": "DU/2025/647",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 31,
   "wiersze": 2,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1462": {
   "poprzedni": "DU/2024/1741",
@@ -1635,10 +1635,10 @@
  },
  "DU/2026/1484": {
   "poprzedni": "DU/2025/1480",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 7,
   "wiersze": 4,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1485": {
   "poprzedni": "DU/2023/1580",
@@ -1654,24 +1654,24 @@
  },
  "DU/2026/1492": {
   "poprzedni": "DU/2025/1131",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 18,
   "wiersze": 3,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1502": {
   "poprzedni": "DU/2021/24",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 27,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1505": {
   "poprzedni": "DU/2025/869",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 24,
   "wiersze": 21,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1519": {
   "poprzedni": "DU/2020/164",
@@ -1681,10 +1681,10 @@
  },
  "DU/2026/1533": {
   "poprzedni": "DU/2025/1749",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 24,
   "wiersze": 3,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1543": {
   "poprzedni": "DU/2025/504",
@@ -1718,10 +1718,10 @@
  },
  "DU/2026/157": {
   "poprzedni": "DU/2024/1405",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 7,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/1579": {
   "poprzedni": null,
@@ -1803,10 +1803,10 @@
  },
  "DU/2026/20": {
   "poprzedni": "DU/2024/1077",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 9,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/200": {
   "poprzedni": "DU/2023/1095",
@@ -1816,17 +1816,17 @@
  },
  "DU/2026/232": {
   "poprzedni": "DU/2021/1048",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 3,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/236": {
   "poprzedni": "DU/2023/2809",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 2,
   "wiersze": 11,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/244": {
   "poprzedni": "DU/2025/555",
@@ -1842,10 +1842,10 @@
  },
  "DU/2026/3": {
   "poprzedni": "DU/2024/1045",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 26,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/300": {
   "poprzedni": null,
@@ -1873,10 +1873,10 @@
  },
  "DU/2026/38": {
   "poprzedni": "DU/2024/1646",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 18,
-  "wiersze": 1,
-  "odczyt": "wartosci"
+  "wiersze": 2,
+  "odczyt": "calosc"
  },
  "DU/2026/384": {
   "poprzedni": "DU/2025/274",
@@ -1892,10 +1892,10 @@
  },
  "DU/2026/399": {
   "poprzedni": "DU/2024/1145",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 12,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/41": {
   "poprzedni": null,
@@ -1911,17 +1911,17 @@
  },
  "DU/2026/43": {
   "poprzedni": "DU/2024/266",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 64,
   "wiersze": 4,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/44": {
   "poprzedni": "DU/2024/1534",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 7,
   "wiersze": 2,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/454": {
   "poprzedni": "DU/2022/1539",
@@ -1937,10 +1937,10 @@
  },
  "DU/2026/468": {
   "poprzedni": "DU/2024/1568",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 87,
   "wiersze": 63,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/47": {
   "poprzedni": "DU/2024/1459",
@@ -1950,17 +1950,17 @@
  },
  "DU/2026/478": {
   "poprzedni": "DU/2024/1837",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 11,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/490": {
   "poprzedni": "DU/2025/46",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 15,
   "wiersze": 8,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/492": {
   "poprzedni": null,
@@ -1982,10 +1982,10 @@
  },
  "DU/2026/515": {
   "poprzedni": "DU/2024/986",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 28,
   "wiersze": 3,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/521": {
   "poprzedni": "DU/2024/593",
@@ -1995,17 +1995,17 @@
  },
  "DU/2026/522": {
   "poprzedni": "DU/2023/120",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 37,
-  "wiersze": 19,
-  "odczyt": "wartosci"
+  "wiersze": 22,
+  "odczyt": "calosc"
  },
  "DU/2026/524": {
   "poprzedni": "DU/2025/418",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 27,
   "wiersze": 9,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/532": {
   "poprzedni": null,
@@ -2015,17 +2015,17 @@
  },
  "DU/2026/533": {
   "poprzedni": "DU/2024/1428",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 47,
   "wiersze": 137,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/538": {
   "poprzedni": "DU/2024/1130",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 21,
   "wiersze": 12,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/548": {
   "poprzedni": null,
@@ -2041,10 +2041,10 @@
  },
  "DU/2026/554": {
   "poprzedni": "DU/2025/278",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 25,
   "wiersze": 6,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/558": {
   "poprzedni": "DU/2025/366",
@@ -2066,10 +2066,10 @@
  },
  "DU/2026/592": {
   "poprzedni": "DU/2025/163",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 20,
   "wiersze": 10,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/612": {
   "poprzedni": "DU/2025/750",
@@ -2097,17 +2097,17 @@
  },
  "DU/2026/622": {
   "poprzedni": "DU/2025/111",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 44,
   "wiersze": 10,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/623": {
   "poprzedni": "DU/2025/611",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 16,
   "wiersze": 2,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/639": {
   "poprzedni": "DU/2025/1214",
@@ -2117,10 +2117,10 @@
  },
  "DU/2026/662": {
   "poprzedni": "DU/2025/1153",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 7,
   "wiersze": 5,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/663": {
   "poprzedni": "DU/2025/567",
@@ -2154,10 +2154,10 @@
  },
  "DU/2026/76": {
   "poprzedni": "DU/2023/192",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 1,
   "wiersze": 1,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/760": {
   "poprzedni": null,
@@ -2173,31 +2173,31 @@
  },
  "DU/2026/783": {
   "poprzedni": "DU/2025/367",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 27,
   "wiersze": 5,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/79": {
   "poprzedni": "DU/2025/438",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 5,
   "wiersze": 4,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/793": {
   "poprzedni": "DU/2024/1320",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 49,
   "wiersze": 20,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/795": {
   "poprzedni": "DU/2025/1071",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 13,
   "wiersze": 16,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/810": {
   "poprzedni": "DU/2024/390",
@@ -2219,10 +2219,10 @@
  },
  "DU/2026/823": {
   "poprzedni": "DU/2024/1109",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 7,
   "wiersze": 3,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/830": {
   "poprzedni": null,
@@ -2232,10 +2232,10 @@
  },
  "DU/2026/85": {
   "poprzedni": "DU/2022/1233",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 4,
   "wiersze": 4,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/854": {
   "poprzedni": "DU/2025/501",
@@ -2281,17 +2281,17 @@
  },
  "DU/2026/913": {
   "poprzedni": "DU/2025/614",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 11,
   "wiersze": 19,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/920": {
   "poprzedni": "DU/2025/1419",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "zmienione": 8,
   "wiersze": 2,
-  "odczyt": "wartosci"
+  "odczyt": "calosc"
  },
  "DU/2026/925": {
   "poprzedni": "DU/2023/2211",

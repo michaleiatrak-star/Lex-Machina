@@ -53,15 +53,32 @@ Fundusz Gwarancyjny BFG:
 
 ---
 
-## 3. NOWELIZACJE PRAWA BANKOWEGO 2025
+## 3. NOWELIZACJE PRAWA BANKOWEGO 2025–2026
 
 ```
-Dz.U. 2025 poz. 1170 i poz. 1191 (ustawa z 25.07.2025) — OBOWIĄZUJĄ:
-  → Obowiązek zgody KNF na powołanie członków zarządu dużych banków
-  → Limity kadencji i zakaz "drzwi obrotowych" dla byłych urzędników KNF
-  → Nowe wymogi ESG (ryzyko środowiskowe, społeczne, ładu korporacyjnego)
-  → Reżim dla zagranicznych instytucji z państw trzecich (obowiązek oddziału + zezwolenie KNF)
-⚠️ Weryfikuj aktualne przepisy w Dz.U. 2026 poz. 38 t.j. w ELI (RZĄD 1).
+Dz.U. 2025 poz. 1170 (ustawa z 5.08.2025):
+  → art. 104 ust. 2 pkt 4b–4d PrBank: tajemnica bankowa nie dotyczy udzielenia
+    informacji syndykowi, nadzorcy sądowemu, zarządcy i tymczasowemu nadzorcy
+    sądowemu; do postępowań wszczętych wcześniej — przepisy dotychczasowe (art. 5)
+Dz.U. 2025 poz. 1191 (ustawa z 25.07.2025):
+  → art. 59a ust. 6, art. 59b PrBank: rachunki nieaktywne — obowiązek zapytania
+    rejestru PESEL (5 lat od ostatniej dyspozycji; 3 miesiące od wygaśnięcia umowy
+    terminowej)
+Dz.U. 2026 poz. 1206 (ustawa z 31.07.2026), od 29.09.2026:
+  → art. 22b ust. 1–1a PrBank: zgoda KNF na prezesa i członka zarządu z art. 22a
+    ust. 4 (każdy bank); w bankach z ust. 1a (duże instytucje) także na
+    przewodniczącego rady nadzorczej i członków zarządu
+  → art. 4 ust. 1 pkt 57b–57c, art. 22aa PrBank: ryzyko ESG w ocenie członków
+    organów i planach banku
+  → ustawa o nadzorze nad rynkiem finansowym (t.j. Dz.U. 2026 poz. 935):
+    art. 8 ust. 2 — funkcja Przewodniczącego lub Zastępcy łącznie najwyżej 14 lat
+    (powołani po 11.01.2026 — art. 50 ustawy 2026/1206);
+    art. 10 ust. 3a — zakaz pracy w podmiotach, które pracownik UKNF nadzorował:
+    6 miesięcy od odejścia (lobbing: 3 miesiące), z rekompensatą 100% (ust. 3b)
+[OD 2027-01-11: 2026/1206] art. 41a–41y PrBank: oddział z państwa trzeciego — klasa 1
+  albo 2, zezwolenie KNF; istniejące oddziały banków zagranicznych — wniosek do
+  10.02.2027 (art. 49 noweli)
+(KOREKTA 2026-12-23: treść ustawy 2026/1206 przypisano nowelom 2025/1170 i 2025/1191)
 ```
 
 ---
@@ -82,7 +99,7 @@ Uprawnienia KNF:
   □ Kontrole na miejscu i zdalnie
   □ Cofnięcie zezwolenia, kara pieniężna, zakaz działalności
   □ Publikacja listy ostrzeżeń (podmioty bez licencji / fraud)
-  □ Zgoda na powołanie zarządu dużych banków (od 2025 r.)
+  □ Zgoda na powołanie prezesa i wskazanych członków zarządu banku (art. 22b PrBank)
 
 Rejestr i lista ostrzeżeń: https://knf.gov.pl
 ```

@@ -2,7 +2,7 @@
 5a6789bdfb914d37dca1f46ad9148f988ab207f256442cfc8657cd6e8f3b87b6  ./MAPA-AKTOW.md
 972cf2ef83a28f9fccc6dbf8f4fdc3db7dad01c33d28683e56eea61586a39332  ./MAPA-POKRYCIA.md
 6c3d025cebaf55649c653846e434164faad4a8ed618f3489bcc72a53f0447ddc  ./PORTABILITY-MANIFEST.md
-458f38f2d3804035b502ed2d13b06375cbeaf3ba30fbeaf169ea37942d339fba  ./SKILL.md
+d3eb0bf95a7cec1821a0216f190ee75f798f7f931a4240a891ddf002d5afc7e9  ./SKILL.md
 2beb090a572ba0feb4962087bec45e3773ecb2044b15ef0722bc4d6f8c28e1e3  ./WZORY-URZEDOWE.md
 d27a6bc6669c2682e6f6b034bae8e340e317cacdd03d8bb5411ab000182eebd0  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -20,7 +20,7 @@ bbc6b1f0c30b2af325d82992aa4edf363798e8f49cc86b18f2f79b5e78289ee4  ./modules/mod-
 ead4d2d587c7710e75e5700dd2d6bc859f98328df04c3e8b561ad411476f9506  ./modules/mod-RODO-DSAR-zadania-osob.md
 1427a3812ec059750877dccaaab99d64b394f908245f6794da5fb54405ed25b8  ./modules/mod-RODO-GDPR-2016-679.md
 426dbb40453531af9e2c701e4cb98363cf344c8fe62e52d1dba2552c1285149e  ./modules/mod-RODO-RCP-DPA-rejestr-powierzenie.md
-498992080c39c487d5a31807615cd956239188a465f496531a3e123714b973e3  ./modules/mod-RODO-szczegolowy.md
+475d1afbfd8bbe278db114ba9806759ef0d033b4a467625bf5cbadb1917b4ba6  ./modules/mod-RODO-szczegolowy.md
 86195ff7c9ac3ed6e84604a59c1fb9e4ecabc68e172b19d26f590d4c0bcb17e5  ./modules/mod-UODO-postepowanie-ochrona-danych.md
 7c31a1da05cf02f5cae5310b7b2260a1880dbb03d0e465cf2d9fc2916428f49b  ./modules/mod-przepisy-wprowadzajace-DR11.md
 efbd4662adde3b98ad2479069f010b35fd69d56f543b878086bfa26f51a4a62c  ./modules/mod-ustawa-certyfikacja-cyberbezpieczenstwa.md
@@ -30,4 +30,4 @@ f4c541c467013f1914a2105f12ffecaf7d12d3e46d4490ee51d9275de230af66  ./modules/mod-
 e3669c5c939db128b21f48c596f2c73ae951671c7f18267ff46b1ce232fe0320  ./modules/mod-ustawa-prawo-wlasnosci-przemyslowej.md
 db20414bbdd32caa5b4c479a31dbb8f091923d10907b4d70252ae504edaf5056  ./modules/mod-ustawa-uslugi-elektroniczne.md
 33e6408c2baf45e981b19d5846f958770852160e881f42042a98f788ba33b221  ./modules/mod-ustawa-zarzadzanie-danymi-DGA.md
-157ab2b941449be9f01d46bef9ec175bb6e661483a6a7eea2b3edcd207695adb  ./references/CHANGELOG.md
+867d2709d5763bc39db446420413d6d34e2e37781f0aa76e0384bf932551f36b  ./references/CHANGELOG.md

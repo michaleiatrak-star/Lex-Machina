@@ -1,5 +1,6 @@
 # CHANGELOG — dr-11-cyfrowe-cyber-ai-dane-ip
 
+- 3.61 (2026-12-23): odczyt wierszy powołujących zmienione przepisy (W-10) i korekty opisów z ELI: art. 30, 38, 47, 177 KP; art. 767 KPC; art. 82 KW; art. 82–83 UKAS; art. 112b VAT; art. 7, 77–79 uor; PrBank 2026/1206 (ELI 2026-12-23)
 - 3.60 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
 - 3.59 (2026-12-22): Profesjonalna rejestracja pojazdów (PRD art. 80s–80zf) w mod-PRD-rejestracja-pojazdow; druk 3400; projekty ustaw zatwierdzone 2026-12-22 (ELI, API Sejmu); szybsze check_procedowane.py
 - 3.58 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)

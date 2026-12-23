@@ -2,13 +2,13 @@
 963c0fb229e8432784266543797c913f1a763ca7b3c2e70218f5d0652ea1f92d  ./MAPA-AKTOW.md
 c51e0247bbfb3b9377a8c8018bf6a3917f020a47b1579f1cc36ddf6b0e2782da  ./MAPA-POKRYCIA.md
 7c457e1307ad99afea550a549ede21895435a27f83e9063245575b7342edcca4  ./PORTABILITY-MANIFEST.md
-b649a94bc6ae72a46d7c4a8a352f1985dad2b004f0284cb0c46c72d08d2b0932  ./SKILL.md
+0f2336a2289f5b45cf9f6daef7063150511dfe6aa6a7587cbeef572c21ed2f82  ./SKILL.md
 eb63533a1bcbaacf53015c7383a52b4cd8ed67d6c8b96b1f99a35fcecfdbc6a6  ./WZORY-URZEDOWE.md
 0723118e130945c731bd069a055c853011fcada42c7815680bd87b474239c8c5  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 9dd6481f0409ee7ba49abeb80ccd29ea187c1d10e58e740a42c81915552e18e4  ./modules/mod-CIT-podatek-dochodowy-prawne.md
 5f911c0edf008294ef00d9e8bed1d9202eb579d7ff463a6f2469ea355ee8b114  ./modules/mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md
-2d218291dd52d07f9d80344c8d280524fd0a2a7a75f2350f3ffa00b30d5be235  ./modules/mod-KAS-kontrola-celno-skarbowa.md
+5136baae6cd3280d9b3a7f7fc524b2450dd2ec642f29237125645de976096378  ./modules/mod-KAS-kontrola-celno-skarbowa.md
 15e8ad8599a4310410e35b00f91c954965b349f58f8841758b1b5bc6cb11662c  ./modules/mod-OP-czynnosci-sprawdzajace-dzial-V.md
 66f78b3a398655b4dc49fb1cc426e80b52d0018cf1f6f64df046cbe8ecb15847  ./modules/mod-OP-dzial-IV-rozdzial-11-dowody.md
 b1452f001944ddf55475faf5ecb9bb5f3cd39f3528557b1ec2dd763fb90f0b2a  ./modules/mod-OP-kontrola-podatkowa-dzial-VI.md
@@ -30,7 +30,7 @@ b20e1362f818ac7fa105985ac5c2664216bd40cfde2cdd013732b1fcb7dff71f  ./modules/mod-
 a63c9abf6be17d88d98d8a8cdb9e9d8d643f76ecee3e28c96997c6934b271487  ./modules/mod-VAT-platnicy-egzekucja-kasy-trojstronne.md
 dead62bfd80660a5c9fd778cb2bc30ebc56bbe9d1190a970d074ce6fb791ef8c  ./modules/mod-VAT-podatek-od-towarow-i-uslug.md
 a6aabafda747403b6e969623902c6ad5ee55d57366b71a79f5675f8a9c0385ed  ./modules/mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja.md
-02d6e03a3875c0cd33640dc5e4f4598d6682adb5a9060d55dc1b87dfc7ba8c04  ./modules/mod-VAT-sankcje-bony-odliczenia.md
+41e5b0df9868f804c6b32f2c2166e4925b7e90e9d702ac5a4f8c7bdb499ab68c  ./modules/mod-VAT-sankcje-bony-odliczenia.md
 611a6a74a9cd7ce54a91db9ac777436a42e34ff40266250a9d70980e1676efab  ./modules/mod-VAT-transakcje-fakturowanie.md
 000112ff5fe6c12494b19a7b524b27daf7e36cdce38387087a02a67cc89f3242  ./modules/mod-alkohol-tyton-regulacja-sprzedazy.md
 54453f0a2163a58fb4d63084b034f4371f8606fe2fcf6e443e47618dcab3d3d6  ./modules/mod-clo-podroznych-limity-towary-zabronione.md
@@ -39,7 +39,7 @@ a6aabafda747403b6e969623902c6ad5ee55d57366b71a79f5675f8a9c0385ed  ./modules/mod-
 5e73cf1e23c9f2d05f7ece486ad180f14811fdc7b4d49f2d9a67351da53d9985  ./modules/mod-limit-platnosci-gotowkowych.md
 bed68d64082bd37f1abf656253d3f28e6616ee2828af3018c57d1423d34ef0ca  ./modules/mod-odliczenia-uzytek-mieszany-firma-prywatny-KUP.md
 97fcd9cb6280ea1e85651f0a3dc3e12128ed1c955c1ad28f9ad81ea6633d74dd  ./modules/mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md
-63ea0df950c8cee127c1eff35872aeda5b0c5128e00e9c4faec7da0683bbc7b5  ./modules/mod-prawo-bankowe-KNF-BFG.md
+2e8c23501dd3f8c0da62496e8b3d0c057851fbc707aa4b96c6e71d2f22d7c993  ./modules/mod-prawo-bankowe-KNF-BFG.md
 e8035004c043011036bd64d537fe47b8b04a42c3e61a6dfb0786a620b8887683  ./modules/mod-przepisy-wprowadzajace-DR06.md
 a8607c532b373b7051c784506a0c715955a59c1883ba2a40041adffeca4d35a1  ./modules/mod-rachunkowosc-budzetowa-JSFP.md
 49924f5d38285b53bffc6ad256d9c69fe9abca0c5ae4dedc839aa73ebe0336a7  ./modules/mod-ustawa-AML-instytucje-obowiazkowe.md
@@ -65,11 +65,11 @@ fd5b0052e273ad4a1b00230d3657dddeacd36a822ffdd836a3a68dde5a88bb00  ./modules/usta
 bc6ef6b81846fd0a274d86eb6c065921e0e93540c4e4d04eb4bfb9a8c5e03d48  ./modules/ustawa-akcyzowa-clo/part-06-clo-naruszenia-organy-weryfikacja.md
 30ac91bb29a814b991875527fc3388a7c63386a36522e9ce109a135c23c15f4d  ./modules/ustawa-akcyzowa-clo/part-07-klasyfikacja-CN-strategia.md
 cdd040a40ab9f5bb0fac6960b2d0fc8a8feaa3c763c02fffb9fecfec1448c8c8  ./modules/ustawa-akcyzowa-clo/part-08-aneks-WIA.md
-4e9e87c4ea75f62e49bc8d4cf90d43b1ea1d263bebc07745e3e85df8fa79fbe5  ./modules/ustawa-rachunkowosci/part-01-zasady-terminy.md
+9d9e9e13853340789c1f24fa188764f119ab900aa8813d43a68ff33accc1c1b1  ./modules/ustawa-rachunkowosci/part-01-zasady-terminy.md
 9f497c194fe2f047be319a8112efe31f4584e17dced17988548b69db5497fba9  ./modules/ustawa-rachunkowosci/part-02-dowody-inwentaryzacja.md
-ee4bfe189bc7e5a8d93b4c4d80a9ff0ae3fedec012179df64f5ea3595fcd2b9e  ./modules/ustawa-rachunkowosci/part-03-wycena-sprawozdanie.md
+1d9fdab434470368a7b26c16e28e456e0c5add26b70b48b25cfa32fe4481d75b  ./modules/ustawa-rachunkowosci/part-03-wycena-sprawozdanie.md
 916aff195b8faa8cd956b561ea833e0bfb2d63d3258a4864a7fde0cd17b7f96a  ./modules/ustawa-rachunkowosci/part-04-mikro-biegly-przechowywanie.md
-9870ab3a5ac702d6da9550dd8aeffebd36f785ca2c1c57912aabf816f93791ed  ./modules/ustawa-rachunkowosci/part-05-sankcje-skonsolidowane.md
+7b5bddd292b18685404c177a65c27e0a8f4fc6d324aac35a111fb6e87dac0dd0  ./modules/ustawa-rachunkowosci/part-05-sankcje-skonsolidowane.md
 73487fee49828d8b4eab6081994b22cd717e83d4c6355266f54e14d97ffe2503  ./modules/ustawa-rachunkowosci/part-06-esg-waluty-odpowiedzialnosc.md
 9260049b0993afb99419a13859199379adf1ce27986039579cefa7a88e48ab8e  ./modules/ustawa-rachunkowosci/part-07-uslugowe-wynik-ksr.md
 cb13868bee2bea59fd49104a4130bd7b6c21d228a0bccbaedfc4467f916888ba  ./modules/vat-podatek-od-towarow-i-uslug/part-01-core-intake-stawki.md
@@ -80,5 +80,5 @@ a5b29f73b46ab265ae6ba5c44d0a97d9a32d26ede6dd85305c39bb293516e556  ./modules/vat-
 a25b754600c6d5240a0fcb8c6eba165739c9c87e346044666d70b098c4d65120  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
 96b0b7e6d97ec2eee1d0e3790763ad44fad0ec2d2a0aafb6404e60617d203450  ./references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md
 917e190c5b7f72f753c2ca739edef6ca06b29e6a8e410d70bf7f7d605703c839  ./references/BAZA-AKTOW-OKOLOPODATKOWYCH.md
-ff9d08648efc6fb5152d57c22297dec6e05ecdfac95680410ce45350dd8ef82f  ./references/CHANGELOG.md
+7900e2a7dc4dfbc4e77488602e75701bdeb9cfd1d3d90e041a8ecf0232d3ebbe  ./references/CHANGELOG.md
 0f04d7c347f094d44d41df4e026937cf23482a7e4ce7e3393ee611dad0c8e05a  ./references/HISTORIA-ZMIAN-PLIKOW.md

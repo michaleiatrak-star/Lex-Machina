@@ -48,16 +48,22 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
     aktywów/pasywów WYCENIA SIĘ, STOSUJĄC rzeczywiście PONIESIONE
     NA ich nabycie/wytworzenie CENY/koszty, Z ZACHOWANIEM zasady
     ostrożności
-  → KONKRETNE, WYMIENIONE elementy WYMAGANE do UWZGLĘDNIENIA W
-    wyniku finansowym, BEZ WZGLĘDU NA jego WYSOKOŚĆ: (1) zmniejszenia
-    WARTOŚCI użytkowej LUB handlowej składników aktywów, W TYM
-    dokonywane W postaci ODPISÓW amortyzacyjnych LUB umorzeniowych;
-    (2) TYLKO NIEWĄTPLIWE pozostałe PRZYCHODY operacyjne i ZYSKI
-    nadzwyczajne (UJMOWANE dopiero PO ich FAKTYCZNYM uzyskaniu); (3)
-    WSZYSTKIE poniesione, NAWET jeszcze NIEZAFAKTUROWANE straty,
-    KOSZTY i ZOBOWIĄZANIA, KTÓRYCH kwota LUB termin wymagalności
-    WYNIKA z warunków UMOWY, ORAZ zdarzenia, KTÓRE zaszły DO dnia
-    bilansowego
+  → W wyniku finansowym, bez względu na jego wysokość, uwzględnia się w
+    szczególności (art. 7 ust. 1): pkt 1 — zmniejszenia wartości użytkowej
+    lub handlowej składników aktywów, także odpisy amortyzacyjne i
+    umorzeniowe; pkt 3 — WYŁĄCZNIE NIEWĄTPLIWE pozostałe przychody
+    operacyjne i zyski nadzwyczajne; pkt 4 — WSZYSTKIE poniesione pozostałe
+    koszty operacyjne i straty nadzwyczajne; pkt 5 — REZERWY na znane
+    ryzyko, grożące straty i skutki innych zdarzeń (pkt 2 uchylony)
+  → Zdarzenia ujawnione MIĘDZY dniem bilansowym a zamknięciem ksiąg też się
+    uwzględnia (ust. 2)
+  → WYJĄTEK (ust. 2b): jednostka MIKRO i MAŁA może zrezygnować z zasady
+    ostrożności co do odpisów aktualizujących i rezerw; NIE dotyczy jednostek
+    sektora finansów publicznych, spółek kapitałowych i S.K.A. ani spółek
+    jawnych i komandytowych, w których nieograniczoną odpowiedzialność ponoszą
+    wyłącznie takie spółki (ust. 2c)
+    (KOREKTA 2026-12-23: brak rezerw i ust. 2–2c, treść pkt 3–4 niezgodna
+    z ustawą; t.j. 2026/522, art. 7)
   → ⭐ ISTOTA praktyczna: zasada NAKAZUJE ASYMETRYCZNE traktowanie
     OCZEKIWANYCH strat vs OCZEKIWANYCH zysków — STRATY/koszty
     ujmuje SIĘ, GDY SĄ prawdopodobne, PRZYCHODY/zyski — DOPIERO gdy

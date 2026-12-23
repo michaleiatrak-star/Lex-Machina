@@ -2,7 +2,7 @@ a65e92d22c653df4cf498f556127b4122b58c28dbc5f6406f3a3c708cc288e35  ./KATALOG-TJ.m
 2d0ce6ac1bdcff7cd6566d43b6a58102b0af2ee0b437520ae99090b653fd9072  ./MAPA-AKTOW.md
 45e6b02208be6e21ef104eb7300b235a42772566bad58bc37b9920ec19c51479  ./MAPA-POKRYCIA.md
 1f31019a1365f4cda2e6f4849e64b29cd2e793be0f09a763518d451db6a7a2b5  ./PORTABILITY-MANIFEST.md
-843c1970b4c826d30e0e2b2294cd1d60a085bc61f8af489e098a7853a017c6ca  ./SKILL.md
+0a7b44480ea435b58ec24b08b6f78a38ad90c360b58d4f42be8160e96ea0147c  ./SKILL.md
 c2c37855abc162f7a37453978b4a26ecdeba06b5b24bb80ecb76792dc4cdab15  ./WZORY-URZEDOWE.md
 d233400387309c7a87d8e09858b5dc021fd6eac8faf77bf09dc6e4c1432c35ca  ./agents/openai.yaml
 0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a  ./assets/icon.svg
@@ -13,10 +13,10 @@ e97da0c8e0b50045103ad1a69119b5c18b6b534a2cdfb32e117ac032c8eb5fd1  ./modules/mod-
 98d5b8ddb9a344624bdbe156de4f5aed00fbc836535970146eecfef72e70380a  ./modules/mod-PZP-dzial-XI-XII-kontrola-kary-UZP.md
 410e750c3998195d2045de8a1f1c94ef4450aa9e4aafd251ee1383a37ca3d942  ./modules/mod-PZP-fundusze-UE-podwojny-rezim.md
 046c0c7bb76ba64fa18a806f0e4a763da6386fb775549ac7b06af338e2b2856c  ./modules/mod-PZP-opis-przedmiotu-zakaz-znakow-towarowych.md
-7a62cf79bbf33c54f491abf5e50d6f907d2e59a3da3169908fa6e8b24de4f25f  ./modules/mod-PZP-otwarcie-badanie-ofert-przebieg-KIO.md
+806d6e6d8b25fa30b4cb01a3a69571a15d11eec6bf0d336209ebd2e53f5b0b3c  ./modules/mod-PZP-otwarcie-badanie-ofert-przebieg-KIO.md
 cdf74de9b9c7032297cd0e02b794c5e64b01c40e335a4f55ade5cde292aa383d  ./modules/mod-PZP-uzupelnienie-pokrycia-2026.md
-4cfc6cfc6fab13bd9e25de477533369e569f4d6c1163b6aa9bd30c7c56f6bcab  ./modules/mod-PZP-wykonanie-umowy-compliance.md
-cb3847eb9999106464f3d2ba3929e1bab1525833cf0d3f38faa0d0d56b334f10  ./modules/mod-PZP-zamowienia-publiczne-KIO.md
+b99017c5f09ff4d6632ec1bcdffeae4242cd62983bf908edf439f14bc508030c  ./modules/mod-PZP-wykonanie-umowy-compliance.md
+62bbd620243ad996d4a0103ed9d051b9032bcf866c16c7c3dde2ff6fdf0036fd  ./modules/mod-PZP-zamowienia-publiczne-KIO.md
 d1de594542b72ae83e9c5e8ddc8170c680ef3b06a042cb71482118b41d105d36  ./modules/mod-PrNotariat-notariat-rejestry.md
 984f252a8a4c5877115314d4ca4c2f44d145ea910dd2d823abcba8feabec3ed7  ./modules/mod-przepisy-wprowadzajace-DR07.md
 b621d0a780fecf2e3b5921ae93ba14ae98d4fa30cbbd449b522384381bfbff6d  ./modules/mod-ustawa-NIK.md
@@ -27,5 +27,5 @@ a3ca3b98708f4044aba31748bc4c5d7d68206bf38b52d888d6a917890d275410  ./modules/mod-
 a72126eb12f2b4afd40cc1905e4b5f0d1973f663694fd4548af16626051c8fb9  ./modules/mod-ustawa-arbitraz-mediacja.md
 bad5f224e0ad4b34b456f16ab10328dd830bad321759cac1e296cfe2fb5cb6ba  ./modules/mod-ustawa-dyscyplina-finansow-publicznych.md
 7c0a55521b74910c902aa2f22c0ebae489a7f7f08e9d000cefa2f0e3bfe40783  ./modules/mod-ustawa-fundusze-UE-pomoc-publiczna.md
-7f2ba20e297c97b3490ae03c44e6c0b9fe9548064e315d82e3fce10ece987dc2  ./references/CHANGELOG.md
+5ada836dff696a7cfd07b6d9f59b2746a9314c66163e1e21742d58f1a1449b84  ./references/CHANGELOG.md
 4925736ce9856044215d5b0986eda1a9e0d15a01926bb7fabcbdbadab36a6b59  ./references/HISTORIA-ZMIAN-PLIKOW.md

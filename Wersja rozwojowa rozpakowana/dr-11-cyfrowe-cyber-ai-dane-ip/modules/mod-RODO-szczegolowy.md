@@ -129,18 +129,24 @@ i zawiadomień. Decyzję o zgłoszeniu i WYSYŁKĘ wykonuje administrator/IOD.
 ## MONITORING PRACOWNIKÓW (art. 22² KP)
 ```
 WARUNKI LEGALNOŚCI MONITORINGU WIZYJNEGO:
-  □ Cel: ochrona mienia / kontrola produkcji / bezpieczeństwo
+  □ Cel (§ 1): bezpieczeństwo pracowników / ochrona mienia / kontrola produkcji /
+    tajemnica informacji narażających pracodawcę na szkodę
   □ Forma: układ zbiorowy / regulamin / obwieszczenie
-  □ Poinformowanie pracowników — przed dopuszczeniem do pracy
-  □ Oznakowanie pomieszczeń (co najmniej 2 tygodnie przed uruchomieniem)
-  □ Zakaz monitorowania: pomieszczeń sanitarnych, szatni, stołówek, palarni,
-    miejsc odpoczynku (chyba że wymagają tego szczególne warunki — art. 22² §2 KP)
-  □ Przechowywanie: max 3 miesiące (chyba że dowód w postępowaniu)
+  □ Poinformowanie pracowników — nie później niż 2 tygodnie przed uruchomieniem (§ 7);
+    nowy pracownik — przed dopuszczeniem do pracy, w postaci papierowej lub
+    elektronicznej (§ 8)
+  □ Oznakowanie pomieszczeń i terenu — nie później niż 1 dzień przed uruchomieniem (§ 9)
+    (KOREKTA 2026-12-23: było „oznakowanie co najmniej 2 tygodnie przed”; t.j. 2026/1245)
+  □ Zakaz monitorowania: pomieszczeń ZOZ (§ 1¹, bez wyjątku); sanitarnych, szatni,
+    stołówek, palarni — chyba że niezbędne do celu z § 1 i bez naruszenia godności (§ 2);
+    sanitarne — tylko za uprzednią zgodą ZOZ / przedstawicieli pracowników (§ 2)
+  □ Przechowywanie: max 3 miesiące od nagrania (§ 3); dowód w postępowaniu — do jego
+    prawomocnego zakończenia (§ 4)
 
-MONITORING POCZTY E-MAIL (art. 22³ KP — weryfikuj numerację w aktualnym t.j. KP Dz.U. 2026 poz. 1245):
-  → Cel: weryfikacja wykonania pracy
+MONITORING POCZTY E-MAIL (art. 22³ KP, t.j. Dz.U. 2026 poz. 1245):
+  → Cel: pełne wykorzystanie czasu pracy i właściwe użytkowanie narzędzi pracy (§ 1)
   → Zakaz naruszania tajemnicy korespondencji i dóbr osobistych
-  → Te same wymogi informacyjne jak monitoring wizyjny
+  → Te same wymogi informacyjne jak monitoring wizyjny (§ 3: art. 22² § 6–10 odpowiednio)
 ```
 
 ## ODSZKODOWANIE — PODSTAWY I STRATEGIA (art. 82 RODO)

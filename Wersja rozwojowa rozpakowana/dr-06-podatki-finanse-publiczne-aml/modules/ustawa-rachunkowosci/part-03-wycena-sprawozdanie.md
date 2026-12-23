@@ -161,8 +161,9 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
   → MOMENT sporządzenia: NA DZIEŃ BILANSOWY (zazwyczaj 31 grudnia,
     JEŚLI rok obrotowy = kalendarzowemu), PO ZAMKNIĘCIU ksiąg
     rachunkowych
-  → ODPOWIEDZIALNY za SPORZĄDZENIE (art. 69 ust. 1): KIEROWNIK
-    JEDNOSTKI (członkowie zarządu, wspólnicy, właściciele) — MOŻE
+  → ODPOWIEDZIALNY za SPORZĄDZENIE — w 3 MIESIĄCE od dnia bilansowego
+    (art. 52 ust. 1; złożenie w rejestrze sądowym — art. 69 ust. 1, 15 dni
+    od zatwierdzenia): KIEROWNIK JEDNOSTKI (członkowie zarządu, wspólnicy, właściciele) — MOŻE
     delegować FAKTYCZNE wykonanie zadania (np. głównej księgowej),
     ALE osoba DELEGOWANA powinna PODPISAĆ PRZYJĘCIE odpowiedzialności
     za sporządzenie (np. w treści umowy o pracę) — SAMA delegacja

@@ -158,8 +158,8 @@ dokładną treść przy konkretnej sprawie.
 
 ### ⚡ NOWELIZACJA 2026 (Dz.U. 2026 poz. 25, w życie 27.01.2026)
 
-Ustawa z 4.12.2025 o zmianie Kodeksu pracy — dopuszcza FORMĘ
-ELEKTRONICZNĄ (obok pisemnej) dla:
+Ustawa z 4.12.2025 o zmianie Kodeksu pracy — zamiast wniosku pisemnego
+wniosek w POSTACI PAPIEROWEJ LUB ELEKTRONICZNEJ dla:
 - wniosku o udzielenie czasu wolnego za nadgodziny (art. 151² §1),
 - wniosku o wyjście prywatne w czasie pracy (art. 151 §2¹),
 - wniosków o indywidualny rozkład czasu pracy (art. 142), system

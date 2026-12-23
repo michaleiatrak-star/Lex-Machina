@@ -111,8 +111,9 @@ BEZPOŚREDNIA ZAPŁATA ZAMAWIAJĄCEGO NA RZECZ PODWYKONAWCY (art. 465 PZP):
 UDOSTĘPNIENIE ZASOBÓW przez podmioty trzecie (art. 118–123 PZP):
   → Wykonawca może polegać na zdolnościach podmiotu trzeciego
   → Wymaga: pisemnego zobowiązania podmiotu trzeciego
-  → Podmiot trzeci odpowiada solidarnie za wykonanie gdy udostępnia zasoby
-    niezbędne do realizacji zamówienia
+  → Podmiot trzeci odpowiada solidarnie z wykonawcą za SZKODĘ zamawiającego wskutek
+    nieudostępnienia zasobów (sytuacja finansowa lub ekonomiczna), chyba że bez winy (art. 120)
+    (KOREKTA 2026-12-23: było „solidarnie za wykonanie”; t.j. 2026/793)
   ⚠️ Weryfikuj aktualne przepisy art. 462–475 PZP w ELI (RZĄD 1)
 ```
 

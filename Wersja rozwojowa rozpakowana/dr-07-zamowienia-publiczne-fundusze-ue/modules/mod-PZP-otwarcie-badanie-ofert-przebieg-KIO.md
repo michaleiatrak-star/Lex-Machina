@@ -95,8 +95,11 @@ istniejącej treści w `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 7
   pkt 1 — oferta złożona PO TERMINIE składania ofert
   pkt 2 lit. a-c — oferta złożona przez wykonawcę PODLEGAJĄCEGO
     wykluczeniu, NIESPEŁNIAJĄCEGO warunków udziału, LUB który NIE
-    ZŁOŻYŁ w terminie oświadczenia z art. 125 ust. 1 lub wymaganego
-    podmiotowego środka dowodowego
+    ZŁOŻYŁ w terminie oświadczenia z art. 125 ust. 1, podmiotowego lub
+    przedmiotowego środka dowodowego albo innych dokumentów
+  pkt 5a — wykonawca z państwa trzeciego niebędącego stroną umowy
+    międzynarodowej (także wspólnie z nim), chyba że zamawiający dopuścił go
+    na podstawie art. 16b ust. 1 pkt 1 lub 2
   pkt 10 — oferta zawiera BŁĘDY w obliczeniu ceny lub kosztu
   pkt 11 — wykonawca w wyznaczonym terminie ZAKWESTIONOWAŁ poprawienie
     omyłki z art. 223 ust. 2 pkt 3 (⭐⭐ mechanizm: sprzeciw wykonawcy
@@ -107,6 +110,9 @@ istniejącej treści w `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 7
   pkt 16 — przyjęcie oferty NARUSZAŁOBY bezpieczeństwo publiczne lub
     istotny interes bezpieczeństwa państwa, którego nie można inaczej
     zagwarantować
+  pkt 17, 19 — produkt, usługa lub proces ICT z rekomendacji (art. 33 ust. 4
+    KSC) albo z decyzji o dostawcy wysokiego ryzyka (art. 67b ust. 15 KSC)
+  pkt 18 — brak wymaganej wizji lokalnej lub sprawdzenia dokumentów na miejscu
 
 ⭐ ODESŁANIE (art. 163 dla trybów z negocjacjami):
   ust. 1 — oferty wstępne bez negocjacji (wybór na ich podstawie): art. 218,

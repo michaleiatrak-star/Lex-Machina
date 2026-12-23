@@ -59,8 +59,9 @@ Kontrola odwrotna: codziennie `kontrola_odwrotna.py` — od aktów ogłoszonych 
 - W-9 i W-10 uzupełniają się: różnicowy wykrywa przeterminowanie (pomiar 2026-12-22: 393 z 393 podstawionych
   dawnych wartości, 0 fałszywych na 572 nowych; kontrola treści tych samych 347 z 393), nie widzi błędu obecnego od początku. Żaden nie
   ocenia opisu słownego bez liczby i skutku, wartości bez powołania w pobliżu ani rozporządzeń z samymi §.
-- W-10, przegląd początkowy 2026-12-22: przeczytano wiersze z wartościami (`odczyt: wartosci`), nie wszystkie
-  wiersze o zmienionym samym tekście.
+- W-10, przegląd początkowy: 2026-12-22 przeczytano wiersze z wartościami, 2026-12-23 pozostałe ok. 580
+  (fragment przy powołaniu; pełny kontekst i ELI tylko dla wierszy podejrzanych). Znalezione błędy opisowe
+  (np. art. 30 § 4 KP, art. 767 § 4 KPC) leżały często obok powołania, nie w nim — czytaj cały blok.
 
 - ELI nie podaje tekstu skonsolidowanego po t.j., przepisów przejściowych jako danych ani
   wyjątków od daty wejścia dla pojedynczych jednostek — to zawsze W-4 (odczyt nowelizacji).

@@ -2,7 +2,7 @@
 a355cfb534c5a10ce65f566eb37b2855e79dfefb75c9379c016bf2c3ac3d9a60  ./MAPA-AKTOW.md
 84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-b25056da317237bb696841c145f79fdd6a2246d24735ef671780a952eaaaf3c2  ./SKILL.md
+3425d707c5e61e859c608b1c7246413f3cb933a7f4459bae9a3f95f583847d22  ./SKILL.md
 c8231c96ec0e743715e453ea205a5d1ec694476c5337b62f642263de18e9da89  ./WZORY-URZEDOWE.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
@@ -12,14 +12,14 @@ c8231c96ec0e743715e453ea205a5d1ec694476c5337b62f642263de18e9da89  ./WZORY-URZEDO
 b1c9dbe41bd3f64fa80fe7da1fcafec80fa26f3760e2d78dca9accc1a49f6799  ./modules/mod-KP-current-state-COV.md
 fc51769f930bba5d17deab1f9fd9aec0e245ebcde2f40d1b3b9e4da32d61c617  ./modules/mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc.md
 f50ef0bbd12e1920d15e4d69f8c9a66137541e8cdc6ea6f69280c93c553afe53  ./modules/mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie.md
-e746b2867b7a4c115b9c7caa8784c76fc1bb7686438df7af6bae7707f831d409  ./modules/mod-KP-dzial-VI-czas-pracy.md
+6491275df74e87fb7203476b8d17608d6a0b6192531f33002d36fa9d1f19085a  ./modules/mod-KP-dzial-VI-czas-pracy.md
 24fc04b3fa1d0c3a12f60fd60b5969fac777cbcada89f7521cbf366a17c3380f  ./modules/mod-KP-dzial-VII-urlopy-pracownicze.md
 9a11411ffdc8a7cceccfbb8f6e1cec05ae6c9be79caa238e55244daa9cf83bf7  ./modules/mod-KP-dzial-VIII-rodzicielstwo.md
 2299f9558f7d143e3768aaabf8ce966e4691caf231764c20cf6c00f14179186b  ./modules/mod-KP-konflikt-interesow-rodzina-nepotyzm.md
 f403d4b7cdf47551c25133d6f1f947fd23d3944cee04043c6e7357daf1f8724e  ./modules/mod-KP-mobbing-dyskryminacja.md
 3b17fc69c499dfe494223a2ee353b454ddccbee6768c45130ec3f4430d531161  ./modules/mod-KP-naduzycia-pracodawcy-limity-kary-degradacja.md
 2460a399975446e17741dba802ac4f13487e6574a1f17636ea01bff71841714b  ./modules/mod-KP-praca-zdalna.md
-824046a518a9c82a025e9c818867c16b57476a0ddb98a404ccc79bf276a56468  ./modules/mod-KP-prawo-pracy.md
+3345d51cfd85fa0dca756747c2fd99d96d4c95968ccdbdbf3af6075ff01a108b  ./modules/mod-KP-prawo-pracy.md
 ab0ad188cb3b6c04d783dad01cf66566fdea4d17adf97c506658c6ca5e5cb268  ./modules/mod-KRUS-rolnicze-ubezpieczenia.md
 34947bef9b6470325ad87bb118a221b14ec1dc4a023bc956a826c100d5e8558c  ./modules/mod-ROZP-SKLADKOWE-podstawa-wymiaru.md
 3df4da986b2a64625c0b3c8cbcb988a786a9cec4c8a72fa4e310a11f8178c440  ./modules/mod-SUS-ZUS-ubezpieczenia-spoleczne.md
@@ -63,5 +63,5 @@ cfbfe4a05fad7ae1e19d17e4af0f0dd86cd182e4fc822ddb7bbb9ce8ff0c6a63  ./modules/mod-
 b58d92b9ef925fe40a25baea58c2344a4e55c75090b5f8f745bae74dbc4adf31  ./modules/mod-ustawa-zwolnienia-grupowe.md
 c95ea04141ba265ccf3764dfdd866d4644f9db00b190d5fbf46c97d57ad7c879  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 ffffe23cc6a344db5b4ef0de847e37bdf54533483a239a937545b90272872b97  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-12e0a2a1dcd0ab5300a4b39838c4b14c49693c08de6327f5ae0e1eb6474c9b50  ./references/CHANGELOG.md
+b951e48aa6ea70a4f7880c5e2b3f2fac4edc99dbe5c9d24161666e7db26031b7  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md

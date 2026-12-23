@@ -288,9 +288,9 @@ lexlege.pl, infor.pl, prawo-porady.pl), Rząd 2B:
   NASCITURUSA)
 
 ⭐⭐ ART. 183 — kurator DLA OSOBY niepełnosprawnej:
-  §1: USTANAWIA się, JEŻELI osoba TA potrzebuje POMOCY do
-    PROWADZENIA wszelkich spraw ALBO spraw OKREŚLONEGO rodzaju,
-    lub DO załatwienia POSZCZEGÓLNEJ sprawy
+  §1: USTANAWIA się, JEŻELI pełnoletnia osoba TA potrzebuje WSPARCIA
+    w PROWADZENIU wszelkich spraw, spraw OKREŚLONEGO rodzaju ALBO
+    w załatwieniu OKREŚLONEJ sprawy
   → reprezentacja: TYLKO gdy sąd TAK postanowi (JAK przy art. 181)
     — sąd MOŻE OKREŚLIĆ konkretną sprawę/ZAKRES spraw W postanowieniu
   → §12: kuratorem MOŻE zostać OSOBA pełnoletnia, KTÓRA WYRAZIŁA

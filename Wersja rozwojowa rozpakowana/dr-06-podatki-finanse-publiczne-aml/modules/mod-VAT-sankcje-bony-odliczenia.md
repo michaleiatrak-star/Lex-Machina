@@ -77,20 +77,23 @@ systemowy mechanizm sankcyjny VAT)
     skarbowej, ZŁOŻY korektę deklaracji UWZGLĘDNIAJĄCĄ stwierdzone
     nieprawidłowości I najpóźniej W dniu złożenia TEJ korekty
     WPŁACI kwotę zobowiązania/zwróci NIENALEŻNY zwrot (art. 112b
-    ust. 2 pkt 1)
-  □ DO 15% — NAJNIŻSZY próg, GDY podatnik ZŁOŻYŁ korektę W TRAKCIE
-    kontroli CELNO-skarbowej, W terminie 14 DNI od doręczenia
-    UPOWAŻNIENIA do kontroli, I NAJPÓŹNIEJ w dniu jej złożenia
+    ust. 2 pkt 1); przy niezłożonej deklaracji — ZŁOŻY ją i najpóźniej
+    tego dnia wpłaci zobowiązanie (ust. 2 pkt 2)
+  □ DO 15% — NAJNIŻSZY próg, GDY podatnik ZŁOŻYŁ deklarację lub korektę
+    zgodnie z art. 62 ust. 4 UKAS (kontrola CELNO-skarbowa, 14 DNI od
+    doręczenia UPOWAŻNIENIA) I NAJPÓŹNIEJ w dniu jej złożenia
     WPŁACIŁ kwotę zobowiązania/zwrócił NIENALEŻNY zwrot (art. 112b
     ust. 2a) — SZYBKA reakcja podatnika JEST premiowana NAJNIŻSZYM
     progiem
 
 ⭐⭐⭐ KRYTERIA MIARKOWANIA (uwzględniane PRZEZ organ PRZY ustalaniu
   konkretnej wysokości W GRANICACH "do X%", wprowadzone nowelizacją
-  6.06.2023, art. 112b ust. 2b): RODZAJ i STOPIEŃ naruszenia
-  ciążącego NA podatniku obowiązku, KTÓRE skutkowało powstaniem
-  nieprawidłowości; WAGA i CZĘSTOTLIWOŚĆ stwierdzanych DOTYCHCZAS
-  nieprawidłowości — ⚠️ przepis TEN NIE odwołuje się DO art. 112c
+  6.06.2023, art. 112b ust. 2b): (1) okoliczności powstania
+  nieprawidłowości; (2) rodzaj i stopień naruszenia obowiązku; (3) rodzaj,
+  stopień i częstotliwość dotychczasowych nieprawidłowości dotyczących
+  nieprzedawnionych zobowiązań; (4) kwota nieprawidłowości; (5) działania
+  podatnika podjęte w celu usunięcia skutków (KOREKTA 2026-12-23: były tylko
+  pkt 2–3; t.j. 2026/1263) — ⚠️ przepis TEN NIE odwołuje się DO art. 112c
   (sankcja 100% POZOSTAJE poza mechanizmem MIARKOWANIA)
 
 ⭐⭐⭐ SANKCJA 100% — art. 112c (SZTYWNA, BEZ miarkowania nawet PO

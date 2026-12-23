@@ -22,23 +22,25 @@ PODSTAWY ODPOWIEDZIALNOŚCI:
       → nieprowadzenia ksiąg rachunkowych,
       → prowadzenia ich WBREW przepisom ustawy,
       → podawania W TYCH KSIĘGACH NIERZETELNYCH danych,
-      → (⭐ ROZSZERZONY katalog, potwierdzony w źródle z 2025 r.)
-        niesporządzenia sprawozdania finansowego, skonsolidowanego
+      → (pkt 2) niesporządzenia sprawozdania finansowego, skonsolidowanego
         sprawozdania finansowego, sprawozdania Z DZIAŁALNOŚCI,
         sprawozdania z działalności GRUPY KAPITAŁOWEJ, sprawozdania
-        Z PŁATNOŚCI na rzecz administracji publicznej
+        Z PŁATNOŚCI na rzecz administracji publicznej (także
+        skonsolidowanego), sprawozdania O PODATKU DOCHODOWYM, sporządzenia
+        ich NIEZGODNIE z ustawą lub zawarcia w nich NIERZETELNYCH danych
       KARA: grzywna LUB pozbawienie wolności DO 2 LAT, ALBO OBIE
         kary ŁĄCZNIE
       ADRESAT: OSOBA ODPOWIEDZIALNA za prowadzenie ksiąg w danej
         jednostce — ZAZWYCZAJ CZŁONKOWIE ZARZĄDU (kierownik
         jednostki), MOŻE również dotyczyć GŁÓWNEGO KSIĘGOWEGO
-      → DODATKOWE, NOWSZE kategorie czynów W ART. 77 (dot.
-        BIEGŁYCH REWIDENTÓW/firm audytorskich): prowadzenie
-        działalności usługowego prowadzenia ksiąg BEZ wymaganego
-        ubezpieczenia OC (art. 76h ust. 1), ROZWIĄZANIE umowy o
-        badanie sprawozdania BEZ uzasadnionej podstawy LUB BEZ
-        poinformowania PANA (Polskiej Agencji Nadzoru Audytowego)/
-        odpowiednio KNF
+      → ODRĘBNE typy: art. 78 — biegły rewident sporządzający opinię
+        niezgodną ze stanem faktycznym (do 2 lat; nieumyślnie — grzywna albo
+        ograniczenie wolności); art. 79 (grzywna albo ograniczenie wolności)
+        — m.in. niepoddanie sprawozdania badaniu, niezłożenie w rejestrze
+        sądowym lub do ogłoszenia, usługowe prowadzenie ksiąg bez OC (pkt 7),
+        rozwiązanie umowy o badanie bez uzasadnionej podstawy lub bez
+        informacji dla PANA / KNF (pkt 8)
+        (KOREKTA 2026-12-23: czyny te przypisano art. 77; t.j. 2026/522)
 
   (B) ⭐ ART. 60 §1 KKS — PRZESTĘPSTWO SKARBOWE (ODRĘBNE od A):
       KTO WBREW OBOWIĄZKOWI NIE PROWADZI księgi — KARA grzywny DO
@@ -139,13 +141,10 @@ SKŁAD skonsolidowanego sprawozdania: skonsolidowany BILANS,
     zatrudnienie)
   □ PO wyłączeniach konsolidacyjnych: 40 mln zł (suma AKTYWÓW), 80 mln
     zł (przychody NETTO ze sprzedaży), 250 OSÓB
-  ⚠️ [ROZBIEŻNOŚĆ MIĘDZY ŹRÓDŁAMI — WYMAGA WERYFIKACJI PRZY SPRAWIE]
-  część źródeł WTÓRNYCH podaje NIŻSZE, historyczne kwoty (38,4 mln/
-  76,8 mln zł) — SYGNAŁ, że progi BYŁY WIELOKROTNIE podwyższane
-  (analogicznie DO progu 2,5 mln EUR z art. 2 — patrz LUKA #20 mapy
-  pokrycia) — PRZED zastosowaniem W konkretnej sprawie, POTWIERDŹ
-  WPROST na ISAP aktualnie OBOWIĄZUJące kwoty, NIE polegaj na ŻADNEJ
-  z powyższych bez ŚWIEŻEJ weryfikacji
+  ✅ Kwoty zgodne z art. 56 ust. 1 (t.j. 2026/522, ELI 2026-12-23); niższe
+  kwoty w źródłach wtórnych (38,4 mln / 76,8 mln zł) — stan dawny.
+  Przekroczenie dwóch z trzech wielkości w roku obrotowym i poprzednim → utrata
+  zwolnienia już za bieżący rok (ust. 1a)
 
 ⭐⭐ ZWOLNIENIE JEDNOSTKI DOMINUJĄCEJ NIŻSZEGO SZCZEBLA (art. 56 ust. 2
   i n.): jednostka DOMINUJĄCA, sama ZALEŻNA od INNEJ jednostki
