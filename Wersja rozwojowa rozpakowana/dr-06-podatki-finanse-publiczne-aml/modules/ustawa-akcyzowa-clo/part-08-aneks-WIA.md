@@ -40,30 +40,33 @@ DEFINICJA I ZAKRES (art. 7d ust. 1): WIA JEST decyzją WYDAWANĄ na
   DO Dyrektora KIS ZA pośrednictwem PUESC (od 1.01.2024 r. WYŁĄCZNIE
   elektronicznie — poprzedni PAPIEROWY wzór wniosku Z rozporządzenia
   MF z 12.12.2014 r. STRACIŁ moc)
-  ⚠️ [NIEWERYFIKOWANE BEZPOŚREDNIO W ISAP] potwierdzone WPROST na
-  kis.gov.pl (Rząd 1 — oficjalna STRONA KIS) — WYSOKI stopień
-  pewności mimo braku BEZPOŚREDNIEGO dostępu do ISAP w tej SESJI.
+  Podstawa: art. 14 ust. 1a ustawy akcyzowej (Dyrektor KIS; Szef KAS tylko
+  po przejęciu postępowania o zmianę lub uchylenie WIA — art. 7ha ust. 6).
 
 WNIOSEK: DOTYCZY WYŁĄCZNIE jednego WYROBU akcyzowego ALBO jednego
   samochodu OSOBOWEGO (NIE można łączyć WIELU wyrobów W jednym
   wniosku) — sam wniosek NIE PODLEGA opłacie, ale
   wnioskodawca pokrywa koszt badań lub analiz, na wezwanie z zaliczką
-  (art. 7f) (⭐ W przeciwieństwie DO niektórych
-  innych wiążących INFORMACJI — np. WIS ma OPŁATĘ w OKREŚLONYCH
-  przypadkach) — JEŚLI działa PEŁNOMOCNIK, wymagana OPŁATA skarbowa
+  (art. 7f) (tak samo WIS — przepis o opłacie od wniosku, art. 42d VAT,
+  jest uchylony) — JEŚLI działa PEŁNOMOCNIK, wymagana OPŁATA skarbowa
   OD pełnomocnictwa w wysokości 17 ZŁ (Z WYJĄTKIEM pełnomocnictwa
   OGÓLNEGO)
 
 TERMIN NA WYDANIE: 3 MIESIĄCE od dnia OTRZYMANIA wniosku (art. 7g ust. 1) — ⭐ ANALOGICZNY
-  do terminu WIS w VAT (patrz sekcja "WIS" wyżej W module VAT) — DO
-  tego terminu STOSUJE się zasady ANALOGICZNE jak PRZY interpretacjach
-  indywidualnych (m.in. MOŻLIWOŚĆ przedłużenia W sprawach
-  SKOMPLIKOWANYCH)
+  do terminu WIS w VAT (`mod-VAT-WIS-tryb-i-ochrona.md`) — do terminu nie
+  wlicza się tylko okresów z art. 139 § 4 OP i dni awarii PUESC; ustawa nie
+  przewiduje przedłużenia z powodu skomplikowania sprawy. Po upływie terminu:
+  ponaglenie do Szefa KAS (art. 141 § 1 pkt 3 OP)
 
 OKRES WAŻNOŚCI: WIA WYDAWANA jest NA okres 5 LAT i JEST ważna OD dnia
   NASTĘPUJĄCEGO po dniu, W KTÓRYM stała się OSTATECZNA (art. 7d ust. 4)
-  — ⭐ okres 5 lat jak WIS w VAT; możliwe PRZEDŁUŻENIE na wniosek złożony
-  najpóźniej 3 MIESIĄCE przed upływem (art. 7hb ust. 1)
+  — ⭐ 5 lat jak WIS, ale WIS jest ważna od dnia następującego po DORĘCZENIU
+  (art. 42ha ust. 1 VAT); organ MOŻE przedłużyć WIA na okresy do 5 lat na
+  wniosek złożony najpóźniej 3 MIESIĄCE przed upływem (art. 7hb ust. 1).
+  ⚠️ WIA traci ważność wcześniej także wskutek ZMIANY lub UCHYLENIA — z dniem
+  następującym po dniu, w którym ta decyzja stała się ostateczna (art. 7d
+  ust. 5 pkt 1); Dyrektor KIS wszczyna takie postępowanie z urzędu m.in. po
+  zmianie uwag do CN, wyroku TSUE lub przy błędzie wykładni (art. 7ha ust. 1)
 
 MOC WIĄŻĄCA (art. 7d ust. 3): WIA WIĄŻE organy PODATKOWE ORAZ podmiot,
   NA rzecz KTÓREGO została WYDANA, W ODNIESIENIU do wyrobów/samochodów,
@@ -86,7 +89,10 @@ PRZESŁANKA ODMOWY WYDANIA (art. 7i pkt 1): wniosek NIE DOTYCZY wyrobu
   interpretacji indywidualnej UCHYLONA (art. 7i pkt 2–4) — kolejność
   wniosków nie ma już znaczenia. WIA nie wydaje się m.in. wtedy, gdy
   w zakresie wniosku toczy się postępowanie lub kontrola albo sprawę
-  rozstrzygnięto co do istoty (art. 7e ust. 2b)
+  rozstrzygnięto co do istoty, albo jest on przedmiotem porozumienia
+  inwestycyjnego (art. 7e ust. 2b). Braki wniosku — 7 dni od wezwania, potem
+  pozostawienie bez rozpatrzenia (ust. 4). W obu wypadkach zapada POSTANOWIENIE
+  — służy na nie ZAŻALENIE, nie odwołanie (ust. 5)
 
 FAŁSZYWE OŚWIADCZENIE: wnioskodawca SKŁADA oświadczenie, że W dniu
   złożenia wniosku NIE toczy się postępowanie PODATKOWE/kontrola
