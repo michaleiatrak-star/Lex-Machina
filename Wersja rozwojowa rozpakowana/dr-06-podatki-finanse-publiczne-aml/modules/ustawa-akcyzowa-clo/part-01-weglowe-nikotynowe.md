@@ -26,7 +26,7 @@ tematu akcyzy)
 ⭐⭐ KLUCZOWE ZWOLNIENIE (dotyczy WIĘKSZOŚCI zwykłych obywateli):
   gospodarstwa domowe NABYWAJĄCE i ZUŻYWAJĄCE wyroby węglowe/gazowe
   NA WŁASNE cele opałowe — ZWOLNIONE Z AKCYZY CAŁKOWICIE (art. 31a
-  ust. 1 pkt 3 dla węgla, art. 31b ust. 1 dla gazu) — RÓWNIEŻ
+  ust. 1 pkt 3 dla węgla, art. 31b ust. 2 pkt 1 dla gazu) — RÓWNIEŻ
   zwolnione: organy administracji publicznej, jednostki Sił
   Zbrojnych RP, podmioty systemu oświaty, żłobki/kluby dziecięce
 
@@ -34,7 +34,9 @@ tematu akcyzy)
   → przy zakupie WĘGLA: obowiązek OKAZANIA sprzedawcy dowodu
     osobistego/innego dokumentu tożsamości — ODMOWA okazania
     dokumentu = sprzedawca MUSI doliczyć akcyzę
-  → przy zakupie GAZU: wymagane OŚWIADCZENIE nabywcy, że NIE używa
+  → przy zakupie GAZU: do limitów z art. 31b (grupa E: 10 m³/h i 8000 m³
+    rocznie; zaazotowany: 25 m³/h i 10 650 m³) oświadczenie nie jest
+    potrzebne; POWYŻEJ limitów wymagane OŚWIADCZENIE nabywcy, że NIE używa
     wyrobów na inne cele niż prowadzenie gospodarstwa domowego
     (w tym NIE na działalność gospodarczą) — LUB oświadczenie o
     PROPORCJI zużycia na inne cele (dla lokali MIESZANYCH,
@@ -63,9 +65,10 @@ TERMIN POWSTANIA OBOWIĄZKU PODATKOWEGO (gdy akcyza JEST należna, bo
 ⭐ ZAKŁAD ENERGOCHŁONNY (odrębna kategoria zwolnienia
   PRZEDSIĘBIORCÓW, NIE gospodarstw domowych): podmiot wykorzystujący
   wyroby gazowe MOŻE kwalifikować się do zwolnienia jako "zakład
-  energochłonny" — z WYMOGIEM osiągnięcia określonego PROCENTOWEGO
-  udziału kosztów wyrobów gazowych w wartości produkcji — PRZY
-  NIEOSIĄGNIĘCIU progu na koniec PIERWSZEGO roku działalności —
+  energochłonny" — z WYMOGIEM, aby zakup wyrobów gazowych
+  stanowił co najmniej 5% wartości produkcji sprzedanej, oraz wdrożonego
+  systemu ochrony środowiska lub efektywności energetycznej; podmiot
+  ROZPOCZYNAJĄCY działalność, który nie osiągnie progu na koniec roku —
   obowiązek ZAPŁATY akcyzy w I KWARTALE KOLEJNEGO roku, WRAZ Z
   ODSETKAMI
 
@@ -113,8 +116,9 @@ stosuj art. 165a–165c, nie samą stawkę z art. 99b–99cd):
   → ZESTAWY CZĘŚCI do urządzeń: **40,00 zł/szt.** — art. 99cb ust. 2; od 8.02.2027
     **50,00 zł** [OD 2027-02-08: 2026/1398]
   → SASZETKI NIKOTYNOWE: 2026: **200,00 zł/kg** (art. 165b pkt 2; 1.08–31.12.2025: 150 zł/kg),
-    od 1.01.2027: **250,00 zł/kg** (art. 99cc ust. 4). Ust. 5 — dwukrotność tej stawki,
-    ale tylko przy produkcji niezgodnej z art. 47
+    od 1.01.2027: **250,00 zł/kg** (art. 99cc ust. 4). Ust. 5 — dwukrotność tej stawki
+    przy produkcji niezgodnej z art. 47, a przez ust. 7 także w dalszych
+    przypadkach (m.in. nabycie lub posiadanie bez zapłaconej akcyzy)
   → INNE WYROBY NIKOTYNOWE: 2026: **200,00 zł/kg** (art. 165c pkt 2), od 1.01.2027:
     **250,00 zł/kg** (art. 99cd ust. 4)
   → WYROBY NOWATORSKIE: 2026: **678,62 zł/kg** + 32,05% średniej ważonej detalicznej ceny

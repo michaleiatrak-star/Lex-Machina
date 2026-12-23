@@ -2,8 +2,8 @@
 """F-108/46: statyczny test wydania, nie dowód skuteczności modelu ani aktualności prawa.
 
 Uruchom: python3 scripts/test_f108_trade.py --repo-root KATALOG_SKILLI
-Wzorzec sześciu okresów pochodzi z osobno odczytanych M.P. wymienionych
-w module (2026-08-27). Zmianę danych po nowym źródle aktualizuj jawnie
+Wzorzec siedmiu okresów pochodzi z osobno odczytanych M.P. wymienionych
+w module (2026-08-27; M.P. 2026 poz. 1231 — 2026-12-23). Zmianę danych po nowym źródle aktualizuj jawnie
 również w teście. Testy mutacyjne działają w pamięci, nie zmieniają plików.
 """
 import argparse
@@ -19,6 +19,7 @@ EXPECTED = [
     ('2025-07-01', '2025-12-31', '13,25', '15,25', '2025/602'),
     ('2026-01-01', '2026-06-30', '12,00', '14,00', '2025/1257'),
     ('2026-07-01', '2026-12-31', '11,75', '13,75', '2026/642'),
+    ('2027-01-01', '2027-06-30', '11,75', '13,75', '2026/1231'),
 ]
 
 
@@ -82,7 +83,7 @@ def main():
     def check(label, ok):
         checks.append(bool(ok))
         print(('PASS ' if ok else 'FAIL ') + label)
-    check('6 półroczy: wartości, źródła, ciągłość', rate_contract(content))
+    check('7 półroczy: wartości, źródła, ciągłość', rate_contract(content))
     line = next(x for x in content.splitlines() if x.startswith('| 2025-07-01'))
     check('mutacja: usunięcie półrocza blokuje', not rate_contract(content.replace(line, '')))
     check('mutacja: błędna stopa blokuje', not rate_contract(content.replace('15,25', '15,75')))

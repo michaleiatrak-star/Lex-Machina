@@ -34,7 +34,7 @@ VAT — podatek od towarów i usług; BAZA WERYFIKACJI STAWEK (sekcja 3: ISAP/za
 □ Rok podatkowy i okres rozliczeniowy?
 □ Czy spór z organem (decyzja US) czy optymalizacja?
 □ Data decyzji → termin 14 dni!
-□ Czy operator KSeF jest wdrożony? (dla firm od 01.02.2026 lub 01.04.2026)
+□ Czy operator KSeF jest wdrożony? (dla firm od 01.02.2026 lub 01.04.2026; do 31.12.2026 faktury poza KSeF tylko przy sprzedaży fakturowanej do 10 000 zł miesięcznie — art. 145m)
 □ Czy split payment był stosowany dla transakcji z zał. 15?
 □ Czy kontrahent figuruje na białej liście w dacie transakcji?
 ```
@@ -156,8 +156,10 @@ C1. EUREKA — SYSTEM INFORMACYJNY MF/KIS
     → PEŁNY opis możliwości i ZASTRZEŻENIA co do skuteczności samej
       wyszukiwarki: `mod-VAT-klasyfikacja-produktow-baza-
       niejednoznacznosci.md`, sekcja 3a
-    ⚠️ WIS WYDANA DLA INNEGO PODATNIKA NIE CHRONI TWOJEGO KLIENTA —
-      to materiał porównawczy i argumentacyjny, nie ochrona prawna
+    ⚠️ WIS WYDANA DLA INNEGO PODATNIKA nie wiąże organu wobec klienta, ale
+      od dnia po jej publikacji w BIP zastosowanie się do niej CHRONI
+      (art. 42c ust. 3 pkt 1 VAT w zw. z art. 14k–14m OP) — do zmiany,
+      uchylenia lub wygaśnięcia; towar lub usługa muszą być tożsame
 
 └────────────────────────────────────────────────────────────────────┘
 
@@ -166,8 +168,11 @@ C1. EUREKA — SYSTEM INFORMACYJNY MF/KIS
 D1. WIS — WIĄŻĄCA INFORMACJA STAWKOWA (art. 42a-42i ustawy VAT)
     Wniosek do Dyrektora Krajowej Informacji Skarbowej.
     ⭐ TO JEDYNY instrument dający OCHRONĘ PRAWNĄ co do stawki
-    ⭐ WAŻNOŚĆ WIS wydanych pod PKWiU 2015: do 31.12.2027 (patrz alert
-      PKWiU na początku modułu)
+    ⭐ WAŻNOŚĆ WIS: 5 LAT od dnia następującego po doręczeniu (art. 42ha
+      ust. 1); wcześniej wygasa z mocy prawa, gdy zmiana przepisów czyni
+      klasyfikację lub stawkę niezgodną (art. 42h ust. 1). PKWiU 2015 do
+      celów VAT stosuje się do 31.12.2027 (§ 2 pkt 1 rozp. Dz.U. 2025
+      poz. 1829) — WIS dla usług wydane pod PKWiU 2015 sprawdź po tej dacie
     → szczegóły trybu: sekcja o WIS w części 4 tego modułu
     ⚠️ [zakres związania, przesłanki uchylenia i moc ochronna — art.
        42a-42i — NIEOPRACOWANE W PEŁNI; zweryfikuj w ISAP]

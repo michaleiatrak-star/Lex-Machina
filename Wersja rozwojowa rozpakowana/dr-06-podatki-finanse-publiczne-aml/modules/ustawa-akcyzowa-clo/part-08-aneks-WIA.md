@@ -46,13 +46,15 @@ DEFINICJA I ZAKRES (art. 7d ust. 1): WIA JEST decyzją WYDAWANĄ na
 
 WNIOSEK: DOTYCZY WYŁĄCZNIE jednego WYROBU akcyzowego ALBO jednego
   samochodu OSOBOWEGO (NIE można łączyć WIELU wyrobów W jednym
-  wniosku) — NIE PODLEGA opłacie (⭐ W przeciwieństwie DO niektórych
+  wniosku) — sam wniosek NIE PODLEGA opłacie, ale
+  wnioskodawca pokrywa koszt badań lub analiz, na wezwanie z zaliczką
+  (art. 7f) (⭐ W przeciwieństwie DO niektórych
   innych wiążących INFORMACJI — np. WIS ma OPŁATĘ w OKREŚLONYCH
   przypadkach) — JEŚLI działa PEŁNOMOCNIK, wymagana OPŁATA skarbowa
   OD pełnomocnictwa w wysokości 17 ZŁ (Z WYJĄTKIEM pełnomocnictwa
   OGÓLNEGO)
 
-TERMIN NA WYDANIE: 3 MIESIĄCE od dnia ZŁOŻENIA wniosku — ⭐ ANALOGICZNY
+TERMIN NA WYDANIE: 3 MIESIĄCE od dnia OTRZYMANIA wniosku (art. 7g ust. 1) — ⭐ ANALOGICZNY
   do terminu WIS w VAT (patrz sekcja "WIS" wyżej W module VAT) — DO
   tego terminu STOSUJE się zasady ANALOGICZNE jak PRZY interpretacjach
   indywidualnych (m.in. MOŻLIWOŚĆ przedłużenia W sprawach
@@ -60,7 +62,8 @@ TERMIN NA WYDANIE: 3 MIESIĄCE od dnia ZŁOŻENIA wniosku — ⭐ ANALOGICZNY
 
 OKRES WAŻNOŚCI: WIA WYDAWANA jest NA okres 5 LAT i JEST ważna OD dnia
   NASTĘPUJĄCEGO po dniu, W KTÓRYM stała się OSTATECZNA (art. 7d ust. 4)
-  — ⭐ IDENTYCZNY okres jak WIS w VAT
+  — ⭐ okres 5 lat jak WIS w VAT; możliwe PRZEDŁUŻENIE na wniosek złożony
+  najpóźniej 3 MIESIĄCE przed upływem (art. 7hb ust. 1)
 
 MOC WIĄŻĄCA (art. 7d ust. 3): WIA WIĄŻE organy PODATKOWE ORAZ podmiot,
   NA rzecz KTÓREGO została WYDANA, W ODNIESIENIU do wyrobów/samochodów,
@@ -78,37 +81,32 @@ MOC WIĄŻĄCA (art. 7d ust. 3): WIA WIĄŻE organy PODATKOWE ORAZ podmiot,
   akcyzie) MAJĄ TĘ SAMĄ, ryzykowną DLA podatnika konstrukcję
   automatycznego WYGAŚNIĘCIA
 
-PRZESŁANKI ODMOWY WYDANIA (art. 7i ust. 1 pkt 3): organ ODMÓWI
-  wydania WIA, JEŻELI wniosek DOTYCZY informacji O rodzaju wyrobu,
-  DLA którego wnioskodawca POSIADA już interpretację INDYWIDUALNĄ w
-  TYM zakresie — ⭐ RELACJA jednokierunkowa: KOLEJNOŚĆ "najpierw WIA,
-  potem interpretacja INDYWIDUALNA" jest w PEŁNI dopuszczalna, ale
-  ODWROTNA kolejność ("najpierw interpretacja, POTEM WIA dla TEGO
-  SAMEGO wyrobu") SKUTKUJE odmową — ⭐⭐ ISTOTNA wskazówka STRATEGICZNA
-  przy DORADZTWIE: jeśli klient POTRZEBUJE OBU instrumentów, WNIOSEK
-  o WIA powinien BYĆ złożony JAKO pierwszy
+PRZESŁANKA ODMOWY WYDANIA (art. 7i pkt 1): wniosek NIE DOTYCZY wyrobu
+  akcyzowego albo samochodu osobowego. Dawna odmowa z powodu wcześniejszej
+  interpretacji indywidualnej UCHYLONA (art. 7i pkt 2–4) — kolejność
+  wniosków nie ma już znaczenia. WIA nie wydaje się m.in. wtedy, gdy
+  w zakresie wniosku toczy się postępowanie lub kontrola albo sprawę
+  rozstrzygnięto co do istoty (art. 7e ust. 2b)
 
 FAŁSZYWE OŚWIADCZENIE: wnioskodawca SKŁADA oświadczenie, że W dniu
   złożenia wniosku NIE toczy się postępowanie PODATKOWE/kontrola
   podatkowa/kontrola CELNO-SKARBOWA W zakresie PRZEDMIOTOWYM wniosku,
   ORAZ że sprawa NIE została ROZSTRZYGNIĘTA co DO istoty W decyzji/
-  postanowieniu — OŚWIADCZENIE zawiera KLAUZULĘ "Jestem świadomy
-  odpowiedzialności KARNEJ za złożenie FAŁSZYWEGO oświadczenia" —
+  postanowieniu — OŚWIADCZENIE zawiera KLAUZULĘ "Świadomy
+  odpowiedzialności karnej za złożenie fałszywego oświadczenia oświadczam, że…"
+  (art. 7e ust. 2a) —
   ⭐⭐⭐ W RAZIE złożenia fałszywego OŚWIADCZENIA — przepis O mocy
   wiążącej WIA (art. 7d ust. 3) NIE STOSUJE się — decyzja TRACI
   praktyczną WARTOŚĆ ochronną, mimo FORMALNEGO pozostawania W obrocie
 
-ZASKARŻENIE: SKARGA do WSA W terminie 30 DNI od doręczenia (ZGODNIE
-  z ogólnymi zasadami zaskarżania DECYZJI administracyjnych) — ⚠️
-  [NIEWERYFIKOWANE W PEŁNI] przy KONKRETNEJ sprawie potwierdź, czy
-  ZMIANA organu wydającego (Z IAS Wrocław NA Dyrektora KIS) wpłynęła
-  RÓWNIEŻ na organ ODWOŁAWCZY (WCZEŚNIEJ: Dyrektor IAS w WARSZAWIE) —
-  TA sesja NIE zawierała pogłębionej WERYFIKACJI tego konkretnego
-  aspektu
+ZASKARŻENIE: najpierw ODWOŁANIE w terminie 14 DNI od doręczenia (art. 223
+  § 2 Ordynacji podatkowej w zw. z art. 7g ust. 2 u.p.a.); rozpatruje je
+  TEN SAM organ — Dyrektor KIS (art. 221 § 2 OP). Dopiero na decyzję
+  wydaną po odwołaniu — SKARGA do WSA w terminie 30 DNI od doręczenia
 
 PUBLIKACJA: decyzje WIA (WRAZ z decyzjami o ZMIANIE/uchyleniu/odmowie
   wydania, informacjami O okresie ważności) SĄ publikowane W
-  ogólnodostępnym SYSTEMIE Informacji Celno-Skarbowej EUREKA — PO
+  Biuletynie Informacji Publicznej ministra finansów — PO
   usunięciu danych IDENTYFIKUJĄCYCH wnioskodawcę I danych OBJĘTYCH
   tajemnicą przedsiębiorstwa (art. 7k) — ⭐ PRAKTYCZNE narzędzie:
   PRZED złożeniem WŁASNEGO wniosku o WIA, WARTO przeszukać EUREKA
@@ -120,7 +118,7 @@ PUBLIKACJA: decyzje WIA (WRAZ z decyzjami o ZMIANIE/uchyleniu/odmowie
   wiążąca informacja STAWKOWA w VAT) mają WSPÓLNĄ architekturę
   konstrukcyjną (5 LAT ważności, wygaśnięcie Z mocy prawa PRZY
   zmianie przepisów, PUBLIKACJA w systemie WYSZUKIWAWCZYM), ale SĄ
-  wydawane PRZEZ RÓŻNE organy i DOTYCZĄ różnych PODATKÓW — NIE MYLIĆ
+  odrębnymi decyzjami (obie wydaje Dyrektor KIS) i DOTYCZĄ różnych PODATKÓW — NIE MYLIĆ
   przy doradztwie DLA klienta wprowadzającego NOWY produkt na RYNEK,
   który MOŻE wymagać OBU instrumentów RÓWNOLEGLE (np. wyrób akcyzowy
   będący JEDNOCZEŚNIE przedmiotem sporu O stawkę VAT).

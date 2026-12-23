@@ -19,17 +19,17 @@
 | Roszczenie | Termin | Art. KC | Uwagi |
 |---|---|---|---|
 | Ogólny | 6 lat | art. 118 | Koniec: ostatni dzień roku kalendarzowego |
-| Z działalności gospodarczej | 3 lata | art. 118 | Między przedsiębiorcami |
-| Delikt — od wiedzy | 3 lata | art. 442¹ § 1 | Od dowiedzenia się o szkodzie i sprawcy |
-| Delikt — max | 10 lat | art. 442¹ § 1 | Od zdarzenia |
+| Z działalności gospodarczej; świadczenia okresowe | 3 lata | art. 118 | Decyduje związek roszczenia z działalnością wierzyciela, także wobec konsumenta; koniec roku kalendarzowego |
+| Delikt — od wiedzy | 3 lata | art. 442¹ § 1 | Od dowiedzenia się o szkodzie i sprawcy albo gdy przy należytej staranności można było się dowiedzieć |
+| Delikt — max | 10 lat | art. 442¹ § 1 | Od zdarzenia; szkoda na osobie — nie wcześniej niż 3 lata od dowiedzenia się (§ 3), małoletni — nie wcześniej niż 2 lata od pełnoletności (§ 4) |
 | Delikt — zbrodnia/występek | 20 lat | art. 442¹ § 2 | Od popełnienia |
 | Sprzedaż w zakresie działalności przedsiębiorstwa sprzedawcy (także rzemieślnik, płody rolne) | 2 lata | art. 554 | Inna sprzedaż — art. 118 |
-| Dzieło | 2 lata | art. 646 | Od oddania dzieła |
+| Dzieło | 2 lata | art. 646 | Od oddania dzieła; nieoddane — od dnia, w którym miało być oddane |
 | Zachowek | 5 lat | art. 1007 | § 1: od ogłoszenia testamentu; § 2–4 (uzupełnienie od obdarowanego, zapisobiercy windykacyjnego, fundacji rodzinnej): od otwarcia spadku |
-| Wyrok / ugoda sądowa | 6 lat | art. 125 | Od uprawomocnienia |
+| Wyrok / ugoda sądowa | 6 lat (świadczenia okresowe należne w przyszłości — 3 lata) | art. 125 § 1 | Od uprawomocnienia |
 | Skarga pauliańska | 5 lat | art. 534 | Od daty pokrzywdzającej czynności |
 
-**Zawezwanie do próby ugodowej:** przerywa bieg przedawnienia WYŁĄCZNIE gdy złożone w dobrej wierze — weryfikuj aktualną linię orzeczniczą SN.
+**Zawezwanie do próby ugodowej:** nie przerywa, lecz ZAWIESZA bieg przedawnienia na czas postępowania pojednawczego (art. 121 pkt 6 KC; mediacja — pkt 5). Dla wniosków sprzed tej zmiany sprawdź przepisy przejściowe.
 
 ---
 
@@ -88,7 +88,7 @@ Cztery przesłanki łącznie:
   □ Brak podstawy prawnej (causa)
 
 Nie wymaga winy ani bezprawności.
-Granica roszczenia: aktualne wzbogacenie (art. 409 KC) — może zmaleć lub zniknąć.
+Granica roszczenia: aktualne wzbogacenie (art. 409 KC) — może zmaleć lub zniknąć, chyba że wzbogacony, wyzbywając się korzyści, powinien był liczyć się z obowiązkiem zwrotu.
 Przedawnienie: 6 lat ogólne / 3 lata przy działalności gosp. (art. 118 KC).
 ```
 
@@ -161,10 +161,10 @@ Odsetki i koszty: odsetki umowne ≤ odsetki maksymalne (art. 359 § 2¹–2³);
   w pożyczce dla osoby fizycznej niezwiązanej z jej działalnością;
   nadwyżka → należą się koszty w maksymalnej wysokości).
   Odstąpienie dającego przed wydaniem: art. 721 (zły stan majątkowy
-  biorącego, o którym nie wiedział). Wady rzeczy: art. 724.
+  biorącego, o którym dający nie wiedział i nie mógł z łatwością się dowiedzieć). Wady rzeczy: art. 724.
 
-Tryb dochodzenia: dokument podpisany przez dłużnika uznający dług /
-  umowa + dowód wypłaty → postępowanie nakazowe (art. 485 KPC);
-  inaczej upominawcze / EPU / zwykłe (schemat w indeksie modułu).
+Tryb dochodzenia: wezwanie do zapłaty + pisemne uznanie długu, weksel
+  lub inny dokument z art. 485 KPC → postępowanie nakazowe;
+  sama umowa + dowód wypłaty → upominawcze / EPU / zwykłe (schemat w indeksie modułu).
   Podatek PCC od umowy pożyczki → DR-06 (nie oceniaj tu stawek).
 ```

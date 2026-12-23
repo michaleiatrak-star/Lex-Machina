@@ -44,21 +44,21 @@ PODSTAWY ODPOWIEDZIALNOŚCI:
 
   (B) ⭐ ART. 60 §1 KKS — PRZESTĘPSTWO SKARBOWE (ODRĘBNE od A):
       KTO WBREW OBOWIĄZKOWI NIE PROWADZI księgi — KARA grzywny DO
-      240 STAWEK DZIENNYCH — ⭐⭐ WYMAGA UMYŚLNOŚCI (art. 4 §3 KKS) —
+      240 STAWEK DZIENNYCH — ⭐⭐ WYMAGA UMYŚLNOŚCI (art. 4 §1–2 KKS) —
       JEŚLI nieprowadzenie WYNIKAŁO z NIEWIEDZY/błędu (np. podmiot
       NIE ZORIENTOWAŁ SIĘ, że przekroczył próg 2,5 mln EUR i dalej
       prowadził TYLKO PKPiR) — BRAK odpowiedzialności KARNOSKARBOWEJ
-      z TEGO przepisu (choć NADAL możliwa z art. 77 u.o.r., KTÓRY
-      NIE WYMAGA identycznego standardu umyślności w TAKI SAM
-      sposób — ⚠️ SPRAWDŹ dokładnie przy konkretnej sprawie)
+      z TEGO przepisu (również art. 77 u.o.r. WYMAGA umyślności: to występek
+      bez klauzuli nieumyślności — art. 8 KK)
       ⚠️ WAŻNE ROZRÓŻNIENIE: prowadzenie INNEJ księgi NIŻ wymagana
       (np. PKPiR ZAMIAST pełnych ksiąg rachunkowych) TRAKTOWANE
       JEST jako "NIEPROWADZENIE" właściwej księgi DLA CELÓW tego
       przepisu — TO NIE JEST "wadliwe prowadzenie" (kategoria niżej)
 
   (C) ⭐ ART. 61 §1 KKS — WYKROCZENIE/PRZESTĘPSTWO SKARBOWE (zależnie
-      od WAGI) — WADLIWE LUB NIERZETELNE prowadzenie księgi — KARA
-      grzywny DO 240 STAWEK DZIENNYCH
+      od WAGI) — prowadzenie księgi NIERZETELNE (§ 1) — KARA
+      grzywny DO 240 STAWEK DZIENNYCH; WADLIWE (§ 3) i wypadek mniejszej
+      wagi (§ 2) — grzywna za WYKROCZENIE skarbowe
       → ⭐⭐ ROZRÓŻNIENIE (art. 53 §22-23 KKS): KSIĘGA NIERZETELNA =
         prowadzona NIEZGODNIE ZE STANEM RZECZYWISTYM (wpisy o
         zdarzeniach, które NIE MIAŁY miejsca; POMINIĘTE zdarzenia;
@@ -79,7 +79,8 @@ PODSTAWY ODPOWIEDZIALNOŚCI:
   → STOSUJE SIĘ KAŻDY z tych przepisów (formalnie kwalifikacja
     obejmuje WSZYSTKIE zbiegające się normy)
   → WYKONANIU podlega TYLKO NAJSUROWSZA z kar (art. 8 §2 KKS) — NIE
-    SUMUJE SIĘ kar
+    SUMUJE SIĘ kar; WYJĄTEK (§ 3): GRZYWNA orzeczona obok kary
+    najsurowszej podlega łącznemu wykonaniu
   → ALE: ŚRODKI KARNE i środki ZABEZPIECZAJĄCE ORAZ dozór, orzeczone
     na podstawie WSZYSTKICH zbiegających się przepisów, MOGĄ być
     WYKONANE ŁĄCZNIE, NIEZALEŻNIE od zasady "tylko najsurowsza kara"
@@ -157,6 +158,9 @@ SKŁAD skonsolidowanego sprawozdania: skonsolidowany BILANS,
   □ jednostka DOMINUJĄCA wyższego szczebla POSIADA co NAJMNIEJ 90%
     udziałów, A pozostali UDZIAŁOWCY zatwierdzili DECYZJĘ o
     niesporządzaniu
+  ⚠️ DODATKOWO warunki ust. 2a (objęcie konsolidacją na wyższym szczeblu,
+    złożenie i ujawnienie dokumentów); zwolnienie NIE dotyczy EMITENTÓW
+    papierów dopuszczonych do obrotu regulowanego w EOG (ust. 5)
   ⭐ rozszerzenie ZAKRESU (nowelizacja): PIERWOTNIE zwolnienie
   dotyczyło WYŁĄCZNIE sytuacji, GDY jednostka wyższego SZCZEBLA
   miała siedzibę W Polsce — DZIŚ obejmuje RÓWNIEŻ jednostki Z siedzibą
@@ -168,22 +172,24 @@ METODY KONSOLIDACJI (art. 58–61):
     odpowiednich SPRAWOZDAŃ jednostki dominującej I zależnych,
     Z dokonaniem WYŁĄCZEŃ konsolidacyjnych (eliminacja TRANSAKCJI
     wewnątrzgrupowych, WZAJEMNYCH należności/zobowiązań)
-  □ METODA PRAW WŁASNOŚCI — DLA jednostek STOWARZYSZONYCH (art. 55
-    ust. 5): dane jednostek stowarzyszonych WYKAZUJE się TĄ metodą;
+  □ METODA PRAW WŁASNOŚCI — DLA jednostek STOWARZYSZONYCH (art. 59
+    ust. 3 i 5): dane jednostek stowarzyszonych WYKAZUJE się TĄ metodą;
     JEŻELI jednostka stowarzyszona SAMA sporządza skonsolidowane
     sprawozdanie — metodę PRAW własności STOSUJE się do AKTYWÓW
     netto Z JEJ skonsolidowanego sprawozdania
-  □ METODA PROPORCJONALNA — DLA jednostek WSPÓŁZALEŻNYCH (w
-    OKREŚLONYCH przypadkach Z art. 57 ust. 1 pkt 2 W związku z ust. 6)
+  □ METODA PROPORCJONALNA albo PRAW WŁASNOŚCI — DLA jednostek
+    WSPÓŁZALEŻNYCH (art. 59 ust. 2)
 
 WYŁĄCZENIE JEDNOSTKI ZALEŻNEJ SPOD KONSOLIDACJI (art. 57): KONKRETNE
   przesłanki, m.in. GDY UDZIAŁY nabyto/zakupiono WYŁĄCZNIE z
-  PRZEZNACZENIEM do PÓŹNIEJSZEJ odsprzedaży (⭐ ISTOTNE dla FUNDUSZY
+  PRZEZNACZENIEM do PÓŹNIEJSZEJ odsprzedaży w terminie ROKU od nabycia
+  (terminu nie stosuje się do ASI — ust. 2) (⭐ ISTOTNE dla FUNDUSZY
   private equity/venture CAPITAL i alternatywnych SPÓŁEK
   inwestycyjnych — ASI — KTÓRE nie MUSZĄ konsolidować SPÓŁEK
-  portfelowych nabywanych "NA wyjście") — ⚠️ [NIEWERYFIKOWANE W
-  PEŁNI] dokładny PEŁNY katalog przesłanek Z art. 57 ust. 1 (poza
-  omówioną WYŻEJ) wymaga POGŁĘBIENIA przy konkretnej SPRAWIE
+  portfelowych nabywanych "NA wyjście") — pozostałe
+  przesłanki: poważne DŁUGOTERMINOWE ograniczenia kontroli (pkt 2),
+  niewspółmierne koszty lub zwłoka w uzyskaniu danych (pkt 3) oraz
+  NIEISTOTNOŚĆ danych jednostki (art. 58)
 
 DECYZJA O STOSOWANIU MSR: skonsolidowane sprawozdania JEDNOSTEK
   dominujących NIŻSZEGO szczebla, WCHODZĄCYCH w skład GRUPY, W której

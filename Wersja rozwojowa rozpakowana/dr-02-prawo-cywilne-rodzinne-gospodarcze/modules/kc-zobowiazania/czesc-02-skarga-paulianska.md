@@ -33,7 +33,7 @@ Przesłanki (wszystkie łącznie):
   [E] Osoba trzecia wiedziała lub mogła się dowiedzieć o tej świadomości
 
 Domniemania odwracalne (dłużnik / os. trzecia musi obalić):
-  → Czynność nieodpłatna → wiedza os. trzeciej domniemana (art. 528 KC)
+  → Czynność nieodpłatna → wiedza os. trzeciej BEZ ZNACZENIA — skarga nawet, gdy nie wiedziała i nie mogła się dowiedzieć (art. 528 KC; to nie domniemanie)
   → Osoba bliska dłużnika → wiedza domniemana (art. 527 §3 KC)
   → Przedsiębiorca w stałym stosunku gosp. → wiedza domniemana (art. 527 §4 KC)
 
@@ -107,7 +107,8 @@ Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
   RÓWNIEŻ pierwsza czynność została dokonana w okolicznościach
   uzasadniających uznanie jej za bezskuteczną (czyli: udowodnić
   przesłanki wobec transakcji dłużnik-B ORAZ wiedzę C o tych
-  okolicznościach).
+  okolicznościach ALBO nieodpłatność rozporządzenia na C — art. 531
+  § 2 KC).
   ⚠️ Orzeczenie NIE ma charakteru uchwały — NIE zamyka innych
   interpretacji. Istnieje starszy wyrok (sygn. II CSK 448/11, 12.04.2012
   — potwierdzone niezależnie), wskazujący zaskarżenie PIERWSZEJ czynności
@@ -129,18 +130,21 @@ sygn. **III CZP 60/19**)
   DŁUŻNIKOWI (wyrok pauliański tworzył fikcję prawną, że przedmiot
   nadal jest w jego majątku). OD TEJ UCHWAŁY: zaspokojenie następuje w
   drodze egzekucji skierowanej BEZPOŚREDNIO przeciwko OSOBIE TRZECIEJ —
-  wyrok pauliański SAM W SOBIE ma stanowić tytuł wykonawczy przeciwko
-  osobie trzeciej (⭐ konstrukcja skargi pauliańskiej SIĘ NIE ZMIENIA —
+  wyrok pauliański może być samodzielną podstawą egzekucji przeciwko
+  osobie trzeciej PO NADANIU przeciwko niej klauzuli wykonalności i pod
+  warunkiem uzyskania tytułu wykonawczego przeciwko dłużnikowi (⭐ konstrukcja skargi pauliańskiej SIĘ NIE ZMIENIA —
   osoba trzecia NIE staje się dłużnikiem, jej obowiązek ma charakter
   PUBLICZNOPRAWNY — znoszenia egzekucji).
   ⭐⭐⭐ PRAKTYCZNE ZNACZENIE DLA REDAKCJI POZWU/WYROKU: sentencja MUSI
-  zawierać sformułowanie w rodzaju "i zezwala na prowadzenie egzekucji
-  przeciwko trzecionabywcy z tego składnika majątkowego" — samo
-  określenie wierzyciela/wierzytelności/zaskarżonej czynności/przedmiotu
-  majątkowego (dawny standard) JUŻ NIE WYSTARCZA. Realizacja ochrony
+  określać, do JAKIEJ wierzytelności i z JAKICH przedmiotów powód może
+  dochodzić zaspokojenia z majątku pozwanego. Formuła wprost („nakazuje
+  pozwanemu znoszenie egzekucji”) może ujednolicić praktykę, ale według
+  uzasadnienia III CZP 60/19 „nie jest jednak niezbędne”.
+  ⚠️ Teza pochodzi z UZASADNIENIA; sentencja uchwały dotyczy uczestnika
+  postępowania egzekucyjnego (art. 997 KPC). Realizacja ochrony
   nadal wymaga DWÓCH wyroków: (1) tytuł wykonawczy przeciwko dłużnikowi
-  [zasądzenie wierzytelności], (2) wyrok pauliański, teraz SAM będący
-  tytułem wykonawczym przeciwko osobie trzeciej.
+  [zasądzenie wierzytelności], (2) wyrok pauliański z klauzulą
+  wykonalności nadaną przeciwko osobie trzeciej.
 ```
 
 ### 8d. Wierzyciel pauliański a wierzyciele hipoteczni osoby trzeciej
@@ -158,8 +162,9 @@ sygn. **III CZP 60/19**)
   wieczystej roszczenia wierzyciela pauliańskiego — ZASTOSOWANIE MAJĄ
   REGUŁY PIERWSZEŃSTWA z ustawy o księgach wieczystych i hipotece, NIE
   pierwszeństwo z art. 532 KC (⭐⭐⭐ osłabienie pozycji wierzyciela
-  pauliańskiego — art. 532 KC NIE dotyczy wierzycieli RZECZOWYCH osoby
-  trzeciej, tylko jej wierzycieli osobistych)
+  pauliańskiego — art. 532 KC literalnie nie ogranicza pierwszeństwa do
+  wierzycieli osobistych osoby trzeciej, ale ustępuje regułom u.k.w.h. przy hipotece
+  ustanowionej czynnością prawną przed ujawnieniem roszczenia)
   ⭐⭐ WYJĄTEK/OBRONA: wierzyciel pauliański MOŻE zwalczyć pierwszeństwo
   hipoteczne, wykazując, że wierzyciel hipoteczny uzyskał zabezpieczenie
   w ZŁEJ WIERZE w rozumieniu art. 6 ust. 2 u.k.w.h. (wiedział o

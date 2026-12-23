@@ -60,16 +60,21 @@ PODMIOT ZOBOWIĄZANY DO ZAPŁATY: może to być m.in. jeden ze
   naruszeniem uprawnień pozostałych współwłaścicieli (nie tylko
   osoba trzecia)
 
-WYGAŚNIĘCIE roszczenia: z chwilą uzyskania przez posiadacza TYTUŁU
-  PRAWNEGO do nieruchomości (np. zawarcie nowej umowy najmu, przy
+PRZEDAWNIENIE: roszczenia o wynagrodzenie, zwrot pożytków i naprawienie
+  szkody z powodu pogorszenia rzeczy — ROK od dnia ZWROTU rzeczy
+  (art. 229 § 1 KC)
+
+KONIEC NALICZANIA (roszczenie za okres wcześniejszy pozostaje): z chwilą
+  uzyskania przez posiadacza TYTUŁU PRAWNEGO do nieruchomości (np. zawarcie nowej umowy najmu, przy
   zgodzie właściciela) — od tego momentu stosunek przestaje być
   "bezumowny"
 
 ⚠️ LOKALE MIESZKALNE — ODRĘBNY REŻIM: dla byłych najemców lokali
   mieszkalnych zastosowanie ma art. 18 ustawy o ochronie praw
-  lokatorów (odszkodowanie za bezumowne zajmowanie lokalu — WYŻSZA
-  stawka niż zwykły czynsz, jeśli właściciel nie ma możliwości
-  wynajęcia komuś innemu z powodu zajmowania przez byłego najemcę) —
+  lokatorów (comiesięczne odszkodowanie = czynsz, jaki właściciel
+  mógłby otrzymać z NAJMU lokalu; gdy nie pokrywa strat — odszkodowanie
+  uzupełniające, ust. 2; odrębnie osoby uprawnione do lokalu zamiennego
+  lub najmu socjalnego, ust. 3 i 3a) —
   NIE stosuje się WPROST art. 224/225 KC, tylko przepis szczególny
 
 PROCEDURA: roszczenie o ZAPŁATĘ może być DOCHODZONE JEDNOCZEŚNIE z
