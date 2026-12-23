@@ -232,7 +232,7 @@ KARY DLA PRACODAWCY za nielegalne zatrudnienie:
 | Karta pobytu ICT (art. 139a) | TAK (jednostka przyjmująca) | Nie zmienia pracodawcy swobodnie |
 | Wiza D cel pkt 5 (oświadczenie) | TAK (u wskazanego pracodawcy, do 24 mies./36) | Oświadczenie wpisane do ewidencji PUP |
 | Wiza D cel pkt 5a (sezonowe) | TAK (sektory sezonowe) | Zezwolenie sezonowe Starosty |
-| Wiza D cel pkt 6 (zezwolenie na pracę typ A/C) | TAK (u wskazanego pracodawcy) | Zezwolenie Wojewody |
+| Wiza D cel pkt 6 (zezwolenie na pracę; ustawa Dz.U. 2025 poz. 621 nie zna już typów A–E) | TAK (u wskazanego pracodawcy) | Zezwolenie Wojewody |
 | Wiza D cel pkt 9 (studia) | TAK (bez zezwolenia — studenci dzienni) | — |
 | Wiza D cel pkt 12/13 (dydaktyczny/badania) | TAK (zakres zezwolenia) | — |
 | Wiza C Schengen (jakikolwiek cel) | NIE | Zakaz pracy |

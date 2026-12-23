@@ -33,7 +33,8 @@ Ochrona zabytków (formy ochrony, rejestr zabytków WUOZ, obowiązki właścicie
 2. Wpis na **Listę Skarbów Dziedzictwa** (art. 7 pkt 1a)
 3. Uznanie za pomnik historii (Prezydent RP)
 4. Utworzenie parku kulturowego (uchwała rady gminy)
-5. Ustalenia w MPZP / decyzji WZ
+5. Ustalenia w MPZP albo w decyzji: lokalizacyjnej celu publicznego, WZ, ZRID, o linii kolejowej
+   lub lotnisku użytku publicznego (art. 7 pkt 4)
 ```
 
 ### Obowiązki właściciela zabytku

@@ -1,8 +1,8 @@
-00d21ac3672ebd58ad45cedb945d5670d7a12be0fc3e4052d21e4e1616c56207  ./KATALOG-TJ.md
+e4181cf32e0af52f5a914731393e0425dfd784affe3fc32a8c50081fcd4b5990  ./KATALOG-TJ.md
 a052073321863b4fdcd31f7689e1f89f51a749e042b225b6da3670931664aadb  ./MAPA-AKTOW.md
 687e3e36469ed053dad761ac32adaaf36eec02dfa06025f7fa1c1e7077d4bf94  ./MAPA-POKRYCIA.md
 5bb12ce059b79b514a3d11ba63efd201748c8e3a064a8f97bf576eace6a83782  ./PORTABILITY-MANIFEST.md
-5dcc264092a1e594bb4e66e82b5678ba46a919a291598c2054d329de055b95cc  ./SKILL.md
+737773f41015f772e7e2a169f734fb49be29ba03ce910e65283bdc3267d0385f  ./SKILL.md
 dfbd82b2f3718b3eba676744377bc605b44deb9cbe2e613da76bba1e41606489  ./WZORY-URZEDOWE.md
 5681f9c71bd5ec9f182f0618b4a75d9711a50f1d57cb6788f5a98b5b4603e99b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -24,8 +24,8 @@ ae034b83bfaee123a5aa1ff3aa6a0a3214cb38e91a91473ad048cfaca4aa5970  ./modules/mod-
 b031016b5611c41ec18a3b049597a2ce96d24af4940139bf042b2a6209c237c4  ./modules/mod-ustawa-referendum-lokalne.md
 c20f1b30f759e2fd4341c3e1e3af3d334a829a2a6f1f7ab0c46bbbf11c173515  ./modules/mod-ustawa-samorzad-powiatowy.md
 39f2eade4bb80f7d89f876eb632b5b9ae8adfc058b0057606a4ec3f64ad86a3b  ./modules/mod-ustawa-samorzad-wojewodztwa.md
-ce06fa19b4359bc60a65de8a552a39e2380acf49be2305f454ac9fe3a61678f3  ./modules/mod-ustawa-zabytki-rewitalizacja.md
+9fba868cb5653c3dca07862e308fb15a69cbe01b8f1fc5a7a3aa7a88afb1db91  ./modules/mod-ustawa-zabytki-rewitalizacja.md
 3fd68b3e52b42c8f8b85bca989fc0373c94d316cf9f9baa4281126058a0f9f2f  ./modules/mod-ustawa-zarzadzanie-kryzysowe.md
 83dcb93286a7e38822992025adf37941630f38867bc400af7fb98027651f78c3  ./modules/mod-wojewoda-administracja-rzadowa-current-state-COV.md
 edca8a063df1eae4f6d90af8187afac49d80432108006c69bcfac494137306e7  ./modules/mod-zwiazki-metropolitalne.md
-72c49b75f51b7fb577edd7d3c0aa727183f349d7029e2513f898dae4c05dc278  ./references/CHANGELOG.md
+5faf89aa06727c2a54c1ebc40ea63d4d64e3dd126c1cbae5fe041c84b942f292  ./references/CHANGELOG.md

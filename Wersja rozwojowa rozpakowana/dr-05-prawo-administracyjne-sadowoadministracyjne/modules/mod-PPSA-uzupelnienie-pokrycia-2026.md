@@ -15,8 +15,8 @@ source_policy: "RZĄD 1 only"
 ## 1. Źródło
 
 Prawo o postępowaniu przed sądami administracyjnymi — aktualny tekst
-jednolity **Dz.U. 2026 poz. 143**. ELI wskazuje późniejsze zmiany, więc przy
-każdym terminie i środku zaskarżenia wykonaj kontrolę temporalną.
+jednolity **Dz.U. 2026 poz. 143**. Zmiany po t.j. sprawdź w ELI — m.in. Dz.U. 2026 poz. 846
+(art. 53 § 1 i art. 264 § 2); przy każdym terminie i środku zaskarżenia wykonaj kontrolę temporalną.
 
 - https://eli.gov.pl/eli/DU/2026/143/ogl
 

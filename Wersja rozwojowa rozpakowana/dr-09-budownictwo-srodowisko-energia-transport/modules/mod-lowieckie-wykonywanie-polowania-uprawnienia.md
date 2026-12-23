@@ -56,9 +56,8 @@ gospodarstwa rolne z problemem szkodników inwazyjnych.
 **5 lat** od nabycia uprawnień nie uzyskał członkostwa PZŁ, lub po upływie
 5 lat od ustania członkostwa PZŁ.
 
-**Bioasekuracja:** ustęp dot. przestrzegania zasad bioasekuracji podczas
-polowania/odstrzału sanitarnego — ⚠️ [NIEWERYFIKOWANE] pełna treść, do
-ustalenia przy sprawie związanej z ASF lub inną chorobą zakaźną zwierząt.
+**Bioasekuracja (art. 42 ust. 1b, 10a, 10b):** obowiązek przestrzegania zasad bioasekuracji
+przy polowaniu i odstrzale sanitarnym; dokładne obowiązki odczytaj z ELI na dzień zdarzenia.
 
 **Delegacja wykonawcza:** minister ds. środowiska w porozumieniu z MSWiA,
 po opinii PZŁ, określa w rozporządzeniu: sposób powoływania komisji
@@ -86,11 +85,12 @@ posiadają również obywatele państw członkowskich UE, jeżeli:
 
 Uprawnienia z art. 42a **wygasają po upływie 5 lat** od dnia egzaminu.
 
-**Art. 43 — cudzoziemcy (także z UE, jeśli nie spełniają art. 42a) / Polacy
-stale za granicą.** Niebędący członkami PZŁ polują po wykupieniu polowania
-u przedsiębiorcy z art. 18 albo za zgodą ministra środowiska; cudzoziemiec tylko
-w obecności przedstawiciela dzierżawcy lub zarządcy będącego członkiem PZŁ
-(ust. 1a).
+**Art. 43 — cudzoziemcy (także z UE, jeśli nie spełniają art. 42a) / Polacy stale za granicą.** Osoba niebędąca członkiem PZŁ
+albo niespełniająca warunków z art. 42a może polować po **wykupieniu polowania u przedsiębiorcy
+z art. 18** albo na podstawie **zgody ministra właściwego do spraw środowiska** (na wniosek PZŁ,
+a w obwodach zarządzanych — zarządcy) (ust. 1). Cudzoziemiec poluje wyłącznie w obecności
+przedstawiciela dzierżawcy lub zarządcy będącego członkiem PZŁ, który wskazuje zwierzynę
+i odpowiada za wpis do książki ewidencji (ust. 1a).
 
 ---
 
@@ -171,12 +171,13 @@ przy polowaniu zbiorowym (42ab), dyscyplinowanie myśliwych (42da).
 ## 3. DOKUMENTACJA POLOWANIA (art. 42b, 42c)
 
 **Art. 42b — książka ewidencji pobytu na polowaniu indywidualnym.**
-Termin rozpoczęcia i zakończenia polowania indywidualnego oraz liczba i
-gatunek pozyskanej zwierzyny oraz liczba wszystkich strzałów oddanych do
-zwierzyny grubej **podlega wpisowi** w książce ewidencji, którą **dzierżawcy
-i zarządcy obwodów** są obowiązani prowadzić w postaci elektronicznej dla
-każdego obwodu. Wpis rozpoczęcia — przed polowaniem, nie wcześniej niż 24 godziny
-(ust. 1b).
+Prowadzą ją dzierżawcy i zarządcy **w postaci elektronicznej** dla każdego obwodu. Wpisowi
+podlegają: termin rozpoczęcia i zakończenia, jednoznacznie określone miejsce polowania, imię
+i nazwisko myśliwego, numer upoważnienia, liczba i gatunek pozyskanej zwierzyny (także IGO) oraz
+liczba **wszystkich strzałów oddanych do zwierzyny grubej** (ust. 1). Wpisów dokonuje wyłącznie
+myśliwy, myśliwy przez niego upoważniony albo osoba upoważniona przez dzierżawcę lub zarządcę
+(ust. 1a). Wpis rozpoczęcia — przed polowaniem,
+nie wcześniej niż 24 godziny (ust. 1b).
 
 **Praktyczne znaczenie dowodowe:** w sprawach o naruszenie zasad
 wykonywania polowania (art. 53 Prawa łowieckiego — zob.
@@ -238,7 +239,10 @@ otwarte w F-91).
 
 ## 5. ZEZWOLENIA SZCZEGÓLNE NA ODSTRZAŁ/ODŁÓW (art. 44, 44a)
 
-**Art. 44 — cele naukowe, edukacyjne, odbudowa populacji.**
+**Art. 44 ust. 1–2 — okresy polowań:** określa je rozporządzenie ministra; sejmik województwa
+może je na swoim terenie skrócić.
+
+**Art. 44 ust. 3 i n. — cele naukowe, edukacyjne, odbudowa populacji.**
 - **Organ:** minister właściwy ds. środowiska, po zasięgnięciu opinii
   Państwowej Rady Ochrony Przyrody.
 - **Cel:** badania naukowe i edukacja, odbudowa populacji, zasiedlanie i
@@ -281,8 +285,8 @@ Trzy odrębne podstawy i trzy różne organy — częsty punkt pomyłki:
 ### Ust. 2 — niezrealizowanie planu łowieckiego (odstrzał zastępczy)
 - **Organ:** ten sam nadleśniczy (z upoważnienia dyrektora RDLP).
 - **Forma:** postanowienie.
-- **Warunek:** dzierżawca nie realizuje rocznego
-  planu łowieckiego w zakresie pozyskania zwierzyny.
+- **Warunek:** dzierżawca nie realizuje rocznego planu łowieckiego w zakresie pozyskania
+  zwierzyny (przepis nie wymaga tu „nieusprawiedliwienia”; to przesłanka z art. 30 ust. 1).
 - **Zasady:** wg umowy dzierżawy obwodu łowieckiego (cross-ref: art. 30
   Rozdz. 5, § 7 `mod-lowieckie-obwody-dzierzawa-odszkodowania.md` —
   możliwy zbieg z partycypacją w kosztach ochrony lasu).

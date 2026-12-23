@@ -2,7 +2,7 @@
 3f6ea723bbfd4ecf69783a24c4fb1cc119b4d68ab30ea740783c665c28caca04  ./MAPA-AKTOW.md
 c51e0247bbfb3b9377a8c8018bf6a3917f020a47b1579f1cc36ddf6b0e2782da  ./MAPA-POKRYCIA.md
 7c457e1307ad99afea550a549ede21895435a27f83e9063245575b7342edcca4  ./PORTABILITY-MANIFEST.md
-db06c5a3647cf545bd1888ffea5912d896c070d7bc67ddf158e4be9c8131d9f1  ./SKILL.md
+f394779685effcab41ee524fb5d70faeb3f7348a3850beba485caca43f7d8887  ./SKILL.md
 eb63533a1bcbaacf53015c7383a52b4cd8ed67d6c8b96b1f99a35fcecfdbc6a6  ./WZORY-URZEDOWE.md
 0723118e130945c731bd069a055c853011fcada42c7815680bd87b474239c8c5  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -13,8 +13,8 @@ f1ed964e0f5170c17c62b6fb45fa9024ad61ba70df127647fd4d1258fb81dc87  ./modules/mod-
 06cebd2fec1a82b112b628e6ce672a5327115500325f601dc1c19f8d959e97b8  ./modules/mod-OP-dzial-IV-rozdzial-11-dowody.md
 f94adf6a0e2f86268ac9d877cceae5e11d6da5d8de2306e0d6b5b69c854926c6  ./modules/mod-OP-kontrola-podatkowa-dzial-VI.md
 9608429ce78d8d119051120a3f642fe433851923d1d568fd9d057fb62b273820  ./modules/mod-OP-ordynacja-podatkowa.md
-61baf1b3680b63f8601c6307761f38c1d9b1aef383f4ed980635dd2c59793039  ./modules/mod-OP-ulgi-w-splacie-dzial-III-rozdzial-7a.md
-61c65e9d7da6199da6d0bba4c5a9920bc8b0bac94cd3e88b5390e2957f6974e2  ./modules/mod-OP-uzupelnienie-pokrycia-2026.md
+a45595003076273ab77d6650e688e14edb72befff7b51aa5ec038fb342b462f2  ./modules/mod-OP-ulgi-w-splacie-dzial-III-rozdzial-7a.md
+88b25dbdefcc88c61aecd435fbb65cc931902dcdc311e9460ed1a5ef2f14e050  ./modules/mod-OP-uzupelnienie-pokrycia-2026.md
 97803fea6a54336d57784405d3e85ebb032cc573f89ca7b26e90884e00b45d2f  ./modules/mod-PIT-podatek-dochodowy-fizyczne.md
 e9c04013daf7d74cbda95c69d024ff35353f3e4259194f562a50849e73817a9e  ./modules/mod-PKPiR-ewidencje-uproszczone.md
 62f1efecf42e91a8744f00c276fe2bbaf8afef730af543612dd1102db4b28ec4  ./modules/mod-PKWiU-klasyfikacje-statystyczne.md
@@ -47,7 +47,7 @@ b68fe797f82f8ae68f78a7081ce978a335ada8d96e1d4db8619afd641ba2c6af  ./modules/mod-
 290af80607d93c745e9d91dde58b405a4c3ae7e3d309397e56ed5a9a36d0fa75  ./modules/mod-ustawa-PCC-i-podatek-spadkow-darowizn.md
 f89099856adba4c25813deb4a2877472d9eb7f881ba4c6aa5060ca15c94d2336  ./modules/mod-ustawa-System-Informacji-Finansowej-SInF.md
 e4c43011c97979226eccc1781a3e962bbee44fdbf5246ed20e65cafee941b97d  ./modules/mod-ustawa-akcyzowa-i-clo-UCC.md
-fb5d84037ace4ccb8669887aae32ed15e138995b080f4c57a5f75e3af32d8567  ./modules/mod-ustawa-biegli-rewidenci-zawod.md
+4dea8b288c0d4c0798aa1f371acad9c9d397ecfdcb31c04880eb66814070fbd3  ./modules/mod-ustawa-biegli-rewidenci-zawod.md
 d1fa9b536c641a95dc2fb4e9fd8b30fcdf9373d3cd0f50678e074eeb37b95718  ./modules/mod-ustawa-doradcy-podatkowi-zawod.md
 8e90317dd65474fc567bcb9af9d043c8786ec4e3da0f3b3c090c0634322a3400  ./modules/mod-ustawa-oplata-skarbowa.md
 4dc4e18b3084c3b33155289cd7f951b9c88216ab29b2bec7ae354d4689061d28  ./modules/mod-ustawa-podatek-nieruchomosci-i-lokalne.md
@@ -80,5 +80,5 @@ dd4cd5366cad71e26ba1806c1c1f1a898c7a0e39de97865978b6f91ed814a490  ./modules/usta
 126725e9bd258af8abf86856af460d1754813bb9c846d0253162100b5f8ea512  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
 96b0b7e6d97ec2eee1d0e3790763ad44fad0ec2d2a0aafb6404e60617d203450  ./references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md
 917e190c5b7f72f753c2ca739edef6ca06b29e6a8e410d70bf7f7d605703c839  ./references/BAZA-AKTOW-OKOLOPODATKOWYCH.md
-4f2187441b6e01b9a79b465f54153c99b5d91037158cfec36fb332bce76e2c15  ./references/CHANGELOG.md
+b515142e4f73dcf81067297176ea29e270f9b821eb55d9df31ac71d3dd5618ae  ./references/CHANGELOG.md
 0f04d7c347f094d44d41df4e026937cf23482a7e4ce7e3393ee611dad0c8e05a  ./references/HISTORIA-ZMIAN-PLIKOW.md

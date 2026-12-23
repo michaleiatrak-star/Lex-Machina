@@ -20,13 +20,11 @@ priorytetowego wg tablicy sterującej — po Rozdz. 9 (16b), Rozdz. 5 (16c),
 Rozdz. 8 (16d) i Rozdz. 6a (16e). Rozdz. 6 wskazany jako następny, bo jest
 bezpośrednim kontekstem ustrojowym zamkniętego Rozdz. 6a.
 
-**Status weryfikacji źródłowej:** pełna treść rozdziału pobrana z lexlege.pl
-(Rząd 2B, strona ROZDZIAŁU, jeden `web_fetch`, stan deklarowany 16.08.2026,
-oznaczenie Dz.U. 2025 poz. 539 t.j.) — artykuł po artykule, z ustępami
-i punktami. Art. 32b zweryfikowany dodatkowo co do źródła nowelizacji
-(ustawa z 5.12.2024 o ochronie ludności i obronie cywilnej, Dz.U. 2024
-poz. 1907 — akt już skatalogowany w systemie: dr-01, dr-08, dr-13).
-⛔ Kontrola nowelizacji w ISAP NIEWYKONANA (ROBOTS_DISALLOWED).
+**Status weryfikacji źródłowej:** treść rozdziału porównana z t.j. Dz.U. 2025 poz. 539
+w ELI (2026-12-23). Art. 32b dodała ustawa z 5.12.2024 o ochronie ludności i obronie
+cywilnej (Dz.U. 2024 poz. 1907).
+Zmiana po t.j.: ustawa z 21.11.2025 o zdrowiu zwierząt (Dz.U. 2025 poz. 1795, art. 107,
+w życie 18.03.2026) — art. 8, 8a, 8c, 11, 22 ust. 1 pkt 2, 42aa pkt 14; Rozdziału 6 nie zmienia.
 
 > ⚠️ **ODNOTOWANIE PORZĄDKOWE (jak brak art. 35q w Rozdz. 6a):** spis treści
 > ustawy opisuje Rozdz. 6 jako „32–35a", ale rozdział zawiera **także
@@ -477,10 +475,9 @@ sprawdzić przy sprawie przez `dr-05`.
    ustalenie oparte na braku wzmianki w odczytanych źródłach, nie na
    pozytywnym potwierdzeniu w ISAP; traktować jako wysoce prawdopodobne,
    nie pewne.
-5. ✅ Metryka ustawy z 21.11.2025 o zdrowiu zwierząt (art. 34 pkt 11a):
-   Dz.U. 2025 poz. 1795.
-6. Kontrola nowelizacji Prawa łowieckiego po t.j. 2025.539 — ⛔ niewykonalna
-   bez ISAP (ROBOTS_DISALLOWED), ta sama przeszkoda co F-79, F-88, F-92.
+5. ZAMKNIĘTE (ELI, 2026-12-23): ustawa o zdrowiu zwierząt = Dz.U. 2025 poz. 1795.
+6. ZAMKNIĘTE (ELI, 2026-12-23): jedyna zmiana Prawa łowieckiego po t.j. 2025/539 to
+   art. 107 ustawy Dz.U. 2025 poz. 1795 (zakres w nagłówku modułu).
 7. ⚠️ **CZĘŚCIOWO ROZJAŚNIONE (2026-08-18, F-91 pkt 8, tylko wątek art.
    8a):** mechanizm odmowy zatwierdzenia rocznego planu łowieckiego
    potwierdzony źródłowo — art. 8a ust. 14: odmowa możliwa, gdy plan (1)

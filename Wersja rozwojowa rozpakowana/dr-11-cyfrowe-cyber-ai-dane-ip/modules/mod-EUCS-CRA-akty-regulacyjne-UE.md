@@ -7,23 +7,17 @@
 
 ## Akt prawny / źródło
 - Cyber Resilience Act (CRA) — Rozp. (UE) 2024/2847
-  Dz.Urz. UE L 2024/2847, wejście w życie: 11.12.2024
+  Dz.Urz. UE L 2024/2847, wejście w życie: 10.12.2024 (dwudziesty dzień po publikacji z 20.11.2024, art. 71 ust. 1)
   Stosowanie: stopniowe do 11.12.2027
-  ⚠️ UZUPEŁNIONE 2026-07-27 (FAZA 3E/ZASADA 14) — poprzednia wersja
-  pomijała KLUCZOWE, CZASOWO BLISKIE terminy pośrednie. Harmonogram
-  pełny (potwierdzony w 7+ źródłach 2026 r.: cra-polska.pl,
-  staniekandpartners.pl, multicert.pl, kicb.pl, bakertilly-tpa.pl):
-    • 11.06.2026 — notyfikacja jednostek oceny zgodności (JUŻ MINĘŁO
-      na dzień tego audytu, 28.07.2026)
-    • **11.09.2026 — OBOWIĄZEK RAPORTOWANIA aktywnie wykorzystywanych
-      podatności (w ciągu 24 GODZIN) i poważnych incydentów do ENISA
-      (Single Reporting Platform), art. 14 CRA — ⚠️ TO ZA OK. 6
-      TYGODNI od dnia tego audytu, dotyczy KAŻDEGO produktu z
-      elementami cyfrowymi już wprowadzonego na rynek UE, NIE tylko
-      nowych — sprawdź ponownie bliżej terminu**
-    • 11.12.2027 — pełne stosowanie (CE marking, ocena zgodności)
-  Sankcje (art. 64 CRA): do 15 mln EUR/2,5% obrotu (naruszenie
-    wymagań zasadniczych), do 10 mln EUR/2% (inne obowiązki), do 5 mln
+  Harmonogram (art. 71 ust. 2, art. 69):
+    • od 11.06.2026 — rozdział IV (art. 35–51, notyfikacja jednostek) — STOSUJE SIĘ
+    • **od 11.09.2026 — art. 14: zgłaszanie aktywnie wykorzystywanych podatności
+      i poważnych incydentów (wczesne ostrzeżenie w 24 godziny) — STOSUJE SIĘ,
+      także do produktów wprowadzonych do obrotu przed 11.12.2027 (art. 69 ust. 3)**
+    • 11.12.2027 — pełne stosowanie (CE marking, ocena zgodności); produkty
+      wprowadzone wcześniej — tylko po istotnej modyfikacji (art. 69 ust. 2)
+  Sankcje (art. 64 CRA): do 15 mln EUR/2,5% obrotu (wymagania
+    zasadnicze z zał. I oraz art. 13 i 14), do 10 mln EUR/2% (inne obowiązki), do 5 mln
     EUR/1% (błędne informacje dla organów)
   ✅ [VER: eur-lex.europa.eu, 2026-05-31; terminy pośrednie 2026-07-27]
 - Data Governance Act (DGA) — Rozp. (UE) 2022/868
@@ -48,7 +42,7 @@ obowiązki producentów urządzeń, umowy B2B dotyczące danych, przenoszenie da
 
 ## Zasady absolutne
 ```
-CRA:  Dotyczy produktów wprowadzanych do obrotu w UE po 11.12.2027 (dla większości klas)
+CRA:  Dotyczy produktów wprowadzanych do obrotu w UE od 11.12.2027; art. 14 (zgłaszanie) — wszystkich już od 11.09.2026
 DA:   Stosowany od 12.09.2025 — umowy na dane IoT wymagają weryfikacji pod kątem DA
 DGA:  Pośrednicy danych: rejestracja w organie krajowym (UKE / MC)
 ```

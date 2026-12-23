@@ -32,14 +32,19 @@ PODSTAWA PRAWNA:
   → Orzecznictwo TSUE: C-260/18 (Dziubak), C-80/21, C-81/21, C-82/21
   → Uchwała SN z 7.05.2021 r. III CZP 6/21 (zasada prawna): teoria dwóch kondykcji
   → Wyrok TSUE C-520/21 (2023): bank NIE ma prawa do wynagrodzenia za korzystanie z kapitału
+  → Wyrok TSUE C-396/24 (19.06.2025): art. 7 ust. 1 dyrektywy 93/13 stoi na przeszkodzie orzecznictwu,
+    według którego bank żąda zwrotu CAŁEJ nominalnej kwoty kredytu niezależnie od spłat konsumenta;
+    pkt 2: sprzeciwia się też obowiązkowemu rygorowi natychmiastowej wykonalności (art. 333 § 1 pkt 2 KPC)
+    po uznaniu powództwa banku, jeżeli sąd nie może ochronić konsumenta przed szkodliwymi skutkami
 
 DWA TRYBY ROSZCZENIA KONSUMENTA:
   1. UNIEWAŻNIENIE umowy kredytu indeksowanego/denominowanego w CHF:
      → Klauzule indeksacyjne = abuzywne = niewiążące konsumenta (art. 385¹ KC)
      → Bez klauzul: umowa nie może być wykonana → unieważnienie in integrum
      → Roszczenia: zwrot wszystkich zapłaconych rat + spreadu walutowego
-     → Roszczenia banku: zwrot kapitału (bez odsetek i kosztów)
-     → Teoria salda vs. teoria dwóch kondykcji (art. 405 KC) — weryfikuj aktualną linię SN
+     → Roszczenia banku: zwrot kapitału, lecz z uwzględnieniem dokonanych spłat (TSUE C-396/24)
+     → Teoria salda vs. teoria dwóch kondykcji (art. 405 KC) — teoria dwóch kondykcji w wersji z III CZP 6/21
+       podważona przez TSUE C-396/24; weryfikuj linię SN po 19.06.2025
 
   2. ODFRANKOWIENIE (odwalutowanie):
      → Usunięcie klauzuli przeliczeniowej, dalsze wykonywanie jako PLN + LIBOR/SARON

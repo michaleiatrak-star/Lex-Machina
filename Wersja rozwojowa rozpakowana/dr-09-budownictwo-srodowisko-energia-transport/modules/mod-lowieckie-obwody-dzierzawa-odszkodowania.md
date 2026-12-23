@@ -53,9 +53,9 @@ pkt 1–2 — zob. § 4 niżej).
   granice miasta obejmują większe obszary leśne/rolne, z tych obszarów
   MOŻE być utworzony obwód lub mogą być włączone do innych obwodów —
   częsty punkt sporny przy nieruchomościach na obrzeżach miast).
-- ⚠️ [NIEWERYFIKOWANE] pełny katalog pozostałych wyłączeń (ogrody
-  zoologiczne, tereny zamknięte, strefy ochronne ujęć wody) — do
-  potwierdzenia w ISAP przy konkretnej sprawie.
+- tereny zajęte przez miejscowości niezaliczane do miast — w granicach obejmujących
+  zabudowania mieszkalne i gospodarcze z podwórzami, placami i ulicami — oraz pozostałe
+  tereny wymienione w art. 26 pkt 3–4 (katalog ma cztery punkty; brzmienie w ELI).
 
 ---
 
@@ -232,20 +232,23 @@ rozporządzeniu tryb składania wniosków o dzierżawę obwodów łowieckich.
 
 ## 7. CZYNSZ DZIERŻAWNY I ROZLICZENIA (art. 30–31)
 
-**Art. 30 — udział w kosztach ochrony lasu przed zwierzyną.** W przypadku
-nieusprawiedliwionego niezrealizowania rocznego planu łowieckiego przez
-dzierżawcę — ⚠️ [NIEWERYFIKOWANE] dokładny mechanizm i wysokość
-partycypacji w kosztach ochrony lasu; do zweryfikowania przy sprawie
-(potencjalny punkt sporny między nadleśnictwem a kołem łowieckim).
+**Art. 30 — udział w kosztach ochrony lasu i wysokość czynszu.**
+- Ust. 1: nieusprawiedliwione niezrealizowanie rocznego planu łowieckiego → dzierżawca
+  uczestniczy w kosztach ochrony lasu przed zwierzyną.
+- Ust. 2: udział uwzględnia się w wysokości czynszu i przypada on w całości właściwemu
+  nadleśnictwu.
+- Ust. 2a: czynsz = liczba hektarów dzierżawionego obwodu × równowartość pieniężna żyta ×
+  wskaźnik zależny od kategorii obwodu, **nie wyższy niż 0,07 q żyta za 1 ha**.
+- Ust. 3: zasady partycypacji określa rozporządzenie — za niezrealizowanie planu pozyskania
+  łosi, jeleni, danieli i saren nie więcej niż 10% wpływów ze sprzedaży tusz tych gatunków
+  w roku poprzednim.
 
-**Art. 30 ust. 2a i art. 31 — sposób ustalania i podział czynszu.**
-- Czynsz dzierżawny ustala się (art. 30 ust. 2a) **w zależności od kategorii obwodu**
-  (art. 26a), mnożąc liczbę hektarów obszaru dzierżawionego obwodu przez
-  równowartość pieniężną **żyta**, stosując wskaźnik przeliczeniowy
-  **nie wyższy niż 0,07 q żyta za 1 ha**.
-- Podział (art. 31): wydzierżawiający rozlicza czynsz między nadleśnictwa
-  (powierzchnia państwowych gruntów leśnych) i gminy (pozostała powierzchnia
-  obwodu). Właściciele gruntów nie uczestniczą w podziale czynszu.
+**Art. 31 — podział czynszu.**
+- Wydzierżawiający rozlicza czynsz między nadleśnictwa i gminy (ust. 1): nadleśnictwu przypada
+  część odpowiadająca powierzchni państwowych gruntów leśnych, gminom — pozostałej powierzchni
+  obwodu (ust. 2). **Właściciele gruntów nie są uprawnieni do udziału w czynszu.**
+- Za obwody wyłączone z wydzierżawiania zarządca uiszcza ekwiwalent równy średniemu czynszowi
+  w obwodach danej gminy lub gmin sąsiednich (ust. 3).
 
 ---
 
