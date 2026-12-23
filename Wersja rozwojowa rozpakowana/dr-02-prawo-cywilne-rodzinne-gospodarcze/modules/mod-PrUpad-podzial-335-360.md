@@ -148,6 +148,7 @@ Nieruchomość / użytkowanie wieczyste / spółdzielcze prawo / statek — PRZE
 - Pożytki przedmiotu obciążonego idą do funduszów masy, nie do zabezpieczonego (336 ust. 3).
 - Zabezpieczony rzeczowo uczestniczy w planie ogólnym tylko z niedoborem (340).
 - Rozbij zgłoszenie: kapitał w kategorii I/II, odsetki w III, składki starsze niż 3 lata w II.
+- Odsetki: z masy tylko za okres do dnia ogłoszenia upadłości; odsetki od wierzytelności zabezpieczonych rzeczowo — wyłącznie z przedmiotu zabezpieczenia (art. 92), nie w kategorii III.
 - Kategoria IV dotyczy tylko spółek kapitałowych i pożyczek z 5 lat; sprawdź wyjątki z ust. 5.
 - Ostateczny plan obwieszcza się dopiero po prawomocnym wynagrodzeniu ostatecznym syndyka (349 ust. 2).
 - Wykonanie planu nie przed prawomocnością postanowienia o ogłoszeniu (352 ust. 1).

@@ -34,7 +34,7 @@ Powiązane: rozwód, alimenty, władza rodzicielska — `mod-KRO-rodzinne`; przy
 | art. 5 | kierownik USC odmawia przy przeszkodzie; w razie wątpliwości — wniosek do sądu | |
 | art. 6 | pełnomocnik do złożenia oświadczenia — tylko za zezwoleniem sądu z ważnych powodów; pełnomocnictwo pisemne z podpisem urzędowo poświadczonym, z oznaczeniem drugiej osoby | sankcja — art. 16 |
 | art. 7 | publicznie, dwóch pełnoletnich świadków; treść oświadczenia | |
-| art. 8 § 1–2 | duchowny przyjmuje oświadczenia tylko po przedstawieniu zaświadczenia USC o braku przeszkód; sporządza zaświadczenie podpisane przez małżonków i dwóch świadków | |
+| art. 8 § 1–2 | duchowny przyjmuje oświadczenia tylko po przedstawieniu zaświadczenia USC o braku przeszkód (ważne **6 miesięcy** od wydania — art. 4¹ § 2); sporządza zaświadczenie podpisane przez małżonków i dwóch świadków | |
 | art. 8 § 3 | zaświadczenia do USC przed upływem **5 dni** od zawarcia; nadanie przesyłką poleconą w polskiej placówce **operatora wyznaczonego** = przekazanie; siła wyższa zawiesza bieg; nie liczy się dni ustawowo wolnych od pracy | sobota nie jest dniem ustawowo wolnym — to nie „5 dni roboczych” |
 | art. 9 | niebezpieczeństwo dla życia — oświadczenia bez dokumentów (przed USC) lub bez zaświadczenia (przed duchownym), z zapewnieniem o braku przeszkód | |
 
@@ -97,7 +97,7 @@ Kwalifikacja i proces karny — DR-03.
 | PASC art. 107 | odmowa transkrypcji: pkt 1 wady dokumentu lub zdarzenie inne niż urodzenie/małżeństwo/zgon; pkt 2 dokument z transkrypcji w państwie trzecim; pkt 3 sprzeczność z podstawowymi zasadami porządku prawnego RP | podstawa odmowy transkrypcji to art. 107 pkt 3, nie art. 103 (art. 103 dotyczy rejestracji zdarzenia) |
 | PASC art. 103 | odmowa rejestracji zdarzenia zagranicznego (brak dokumentu albo sprzeczność z podstawowymi zasadami porządku prawnego) | |
 
-Bigamia za granicą (obywatel polski już w związku małżeńskim): przeszkoda z art. 13 KRO przez PPM art. 48; transkrypcja — odmowa (PASC art. 107 pkt 3); pierwsze małżeństwo trwa; drugie podlega unieważnieniu na żądanie każdego z interesem prawnym (także po śmierci — art. 18); odpowiedzialność karna — zwykle wyłączona przez KK art. 111 § 1.
+Bigamia za granicą (obywatel polski już w związku małżeńskim): przeszkoda z art. 13 KRO przez PPM art. 48; transkrypcja — odmowa (PASC art. 107 pkt 3); pierwsze małżeństwo trwa; drugie podlega unieważnieniu na żądanie każdego z interesem prawnym (także po śmierci — art. 18); odpowiedzialność karna — istnieje, gdy bigamia jest przestępstwem także w miejscu zawarcia (sprawdź prawo miejscowe); wyłączona tylko tam, gdzie czyn nie jest przestępstwem (KK art. 111 § 1).
 
 ---
 
@@ -105,14 +105,14 @@ Bigamia za granicą (obywatel polski już w związku małżeńskim): przeszkoda 
 
 Stan prawa krajowego: KRO art. 1 i Konstytucja art. 18 — w Polsce brak formy zawarcia małżeństwa osób tej samej płci i brak ustawy o związkach partnerskich (sprawdź ELI przed opinią — temat legislacyjnie aktywny).
 
-**Orzecznictwo — snapshot, NIE zweryfikowany w tej sesji (sprawdź w curia.europa.eu i CBOSA przed powołaniem; nie awansuj do rangi ustalonego stanu prawnego):**
-- TSUE, wyrok z 25.11.2025, C-713/23 — według źródeł wtórnych: obowiązek uznania (transkrypcji) małżeństwa obywateli UE zawartego w innym państwie członkowskim w związku ze swobodą przemieszczania się (art. 21 TFUE); bez obowiązku wprowadzenia takiego małżeństwa do prawa krajowego.
-- NSA, wyrok z 20.03.2026 (sygnatura do ustalenia w CBOSA) — według źródeł wtórnych: uchylenie odmów i nakaz transkrypcji. Brak trafienia w CBOSA = nie powołuj.
+**Orzecznictwo:**
+- TSUE (wielka izba), wyrok z 25.11.2025, C-713/23 (tekst sprawdzony w EUR-Lex 2026-12-23): art. 20 i art. 21 ust. 1 TFUE w świetle art. 7 i 21 Karty stoją na przeszkodzie odmowie uznania małżeństwa dwóch obywateli danego państwa, legalnie zawartego przy korzystaniu ze swobody przemieszczania się i pobytu w innym państwie członkowskim, w którym rozwinęli lub umocnili życie rodzinne — oraz odmowie transkrypcji w tym celu, gdy jest ona jedynym przewidzianym środkiem uznania.
+- NIEZWERYFIKOWANE (CBOSA): NSA, wyrok z 20.03.2026 (sygnatura do ustalenia) — według źródeł wtórnych: uchylenie odmów i nakaz transkrypcji. Brak trafienia w CBOSA = nie powołuj.
 
 Praktyka do czasu weryfikacji:
 - Zakres: pary obywateli UE, małżeństwo zawarte w innym państwie UE, element swobody przemieszczania. Małżeństwa spoza UE — nie zakładaj tego samego skutku.
 - Transkrypcja ≠ pełnia skutków materialnych (wspólność, dziedziczenie, nazwisko) — każdy skutek wymaga odrębnej analizy i aktualnego orzecznictwa.
-- Odmowa USC oparta na PASC art. 107 pkt 3 — forma decyzji administracyjnej (PASC art. 2 ust. 6), organ odwoławczy wojewoda (PASC art. 11 ust. 2), dalej skarga do WSA (PPSA — brzmienie z ELI).
+- Odmowa USC oparta na PASC art. 107 pkt 3 wyłącznie z powodu tej samej płci małżonków jest w zakresie wyroku C-713/23 sprzeczna z prawem UE — zarzut w odwołaniu i skardze; forma decyzji administracyjnej (PASC art. 2 ust. 6), organ odwoławczy wojewoda (PASC art. 11 ust. 2), dalej skarga do WSA (PPSA — brzmienie z ELI).
 
 ---
 

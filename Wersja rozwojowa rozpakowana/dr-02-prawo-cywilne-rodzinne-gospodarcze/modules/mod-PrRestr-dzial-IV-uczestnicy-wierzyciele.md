@@ -108,7 +108,7 @@
 - **Art. 113:** **kworum ≥ 1/5** wierzycieli uprawnionych do głosu (ust. 1); uprawnieni — wyłącznie wierzyciele z art. 107 ust. 1 i 3 **objęci układem** (ust. 2); brak dowodu doręczenia zawiadomień wierzycielom stanowiącym **≤ ½ liczby** i **≤ 1/3 sumy** nie blokuje głosowania (ust. 3); gdy ich głosy mogły przesądzić — **przerwa** dla prawidłowego doręczenia, chyba że dokument wykazuje ich wiedzę (ust. 4).
 - **Art. 114:** w PPU i PU nadzorca przedstawia **założenia planu** (ust. 1); w sanacji zarządca — **sprawozdanie z wykonania planu**, efekty i działania po przyjęciu układu (ust. 2).
 - **Art. 115:** nadzorca/zarządca składa **opinię o możliwości wykonania układu**.
-- **Art. 116 — brak prawa głosu w sprawach układu:** małżonek, krewni i powinowaci w linii prostej, w bocznej do 2. stopnia, przysposobieni; przy spółce handlowej — osoby uprawnione do reprezentacji; przy osobowej — wspólnik odpowiadający całym majątkiem (ust. 1); **spółka powiązana**, dominująca lub zależna i jej reprezentanci (ust. 2); spółka kapitałowa mająca **tę samą spółkę dominującą** (ust. 3); przy dłużniku-spółce kapitałowej — osoba fizyczna reprezentująca **> 25% kapitału** (w PSA — **> 25% akcji**) (ust. 4).
+- **Art. 116 — brak prawa głosu w sprawach układu:** małżonek, krewni i powinowaci w linii prostej, w bocznej do 2. stopnia, przysposabiający i przysposobieni; przy spółce handlowej — osoby uprawnione do reprezentacji; przy osobowej — wspólnik odpowiadający całym majątkiem (ust. 1); **spółka powiązana**, dominująca lub zależna i jej reprezentanci (ust. 2); spółka kapitałowa mająca **tę samą spółkę dominującą** (ust. 3); przy dłużniku-spółce kapitałowej — osoba fizyczna reprezentująca **> 25% kapitału** (w PSA — **> 25% akcji**) (ust. 4).
 - **Art. 117:** przy kilku propozycjach — kolejność ustala sędzia-komisarz; głosuje się nad wszystkimi; przyjęte = największe poparcie według **sumy wierzytelności** z uwzględnieniem art. 119 (ust. 1); **zmiany propozycji** na zgromadzeniu (dłużnik, zarządca, nadzorca) — pisemny głos „za” liczy się „za”, jeżeli zmiany są **korzystniejsze dla tego wierzyciela**; pozostałe — „przeciw” (ust. 2).
 - **Art. 118 — warunki dopuszczenia głosowania:** dokumenty potwierdzające wykonanie **zabezpieczeń osób trzecich, kredytu/pożyczki, zgód osób trzecich** (w tym zmiany hipotek i zastawów) (ust. 1) oraz powierzenia **zarządu** osobom wskazanym (ust. 2); przy **konwersji na udziały/akcje** — zgoda **Prezesa UOKiK lub Komisji Europejskiej** albo wykazanie zbędności (ust. 3); przy **pomocy publicznej** — zgoda organu albo wykazanie zbędności (ust. 4).
 - **Art. 119 — większości:** **większość głosujących** mających **≥ 2/3 sumy** wierzytelności głosujących (ust. 1); w grupach — w **każdej** grupie (ust. 2). **Cram-down** (ust. 3): układ przyjęty mimo braku większości w niektórych grupach, jeżeli (1) za głosowała **większość grup**, w tym co najmniej jedna grupa z art. 161 ust. 1a pkt 3 lub wierzycieli o wyższym stopniu zaspokojenia niż należności z art. 342 ust. 1 pkt 2 PrUp, albo (2) w braku tego — co najmniej jedna grupa, która w upadłości otrzymałaby jakiekolwiek zaspokojenie przy **wycenie zakładającej kontynuację** — i za głosowali wierzyciele mający **≥ ½ sumy** wierzytelności głosujących. **Reguła pierwszeństwa** (ust. 4): jeżeli grupa niższa otrzymuje cokolwiek, grupy wyższe głosujące przeciw muszą uzyskać **pełne zaspokojenie** w terminie układu; definicja stopnia zaspokojenia z uwzględnieniem planu oddzielnego (ust. 5); wyjątki z art. 160 lub 162 ust. 2 (ust. 6).
@@ -154,7 +154,7 @@
 | ≤ ½ liczby i ≤ 1/3 sumy | dopuszczalny brak dowodu doręczenia | art. 113 ust. 3 |
 | > 25% kapitału / akcji | wyłączenie głosu osoby fizycznej | art. 116 ust. 4 |
 | > ½ głosujących + ≥ 2/3 sumy | przyjęcie układu (w każdej grupie) | art. 119 ust. 1–2 |
-| większość grup + ≥ ½ sumy | cram-down | art. 119 ust. 3 |
+| większość grup (w tym grupa z pkt 1) albo co najmniej jedna grupa z pkt 2 + zawsze ≥ ½ sumy | cram-down | art. 119 ust. 3 |
 | tydzień; ≥ 3 wierzycieli lub ≥ 1/5 sumy | ustanowienie rady na wniosek | art. 121 ust. 2 |
 | 5 + 2 / 3 członków (< 7 uczestników) | skład rady | art. 122 |
 | 1/5 / 2/5 sumy | wskazanie członków rady | art. 123 |
@@ -176,14 +176,14 @@
 - Wstrzymujący się nie liczy się do głosujących (110 ust. 5) — wpływa na większości z art. 111 i 119.
 - Wierzytelności nabyte po otwarciu nie dają głosu (109) — poza PZU.
 - Sędzia-komisarz nie może uchylić uchwały o przyjęciu układu (120 ust. 3) — kontrola następuje przy zatwierdzeniu układu przez sąd.
-- Brak zezwolenia rady na czynność z art. 129 = nieważność; zezwolenie chroni przed bezskutecznością w późniejszej upadłości (129 ust. 4).
+- Brak zezwolenia rady na czynność z art. 129 = nieważność; zezwolenie chroni przed bezskutecznością w późniejszej upadłości tylko czynności z ust. 1, nie sprzedaż z ust. 2 (129 ust. 4).
 - Uchwały rady nie wykonuje się przed upływem 2 tygodni od przekazania sędziemu-komisarzowi (136 ust. 5).
 
 ## POWIĄZANIA
 
 - Nadzorca, zarządca, art. 24, 39, wynagrodzenie (art. 55) → `mod-PrRestr-dzial-III-nadzorca-zarzadca`
 - PPU/PU: spisy w 30 dni, zastrzeżenia do testów (art. 261–264, 280–282) → `mod-PrRestr-ppu-pu`
-- Sanacja, uproszczony wniosek (art. 328) → `mod-PrRestr-sanacja`; PZU → `mod-PrRestr-pzu`
+- Sanacja → `mod-PrRestr-sanacja`; uproszczony wniosek (art. 328) → `mod-PrRestr-procedura-zakonczenie`; PZU → `mod-PrRestr-pzu`
 - Układ: grupy, art. 160–162, objęcie układem, zatwierdzenie → `mod-PrRestr-dzial-VI-uklad`
 - Pomoc publiczna (art. 118 ust. 4) → `mod-PrRestr-dzial-V-pomoc-publiczna`
 - Kategorie art. 342 PrUp (cram-down, art. 119 ust. 3) → `mod-PrUpad-podzial-335-360`

@@ -7,7 +7,7 @@
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Weryfikacja:** snapshot PDF 04.10.2026 (SHA-256 zgodny z `references/prrestr/metadata.json`); status t.j. „obowiązuje” potwierdzony w ELI 08.10.2026 ✅ [VER: isap_lookup DU/2015/978 → DU/2026/533, 2026-10-08]
 **Zmiany po t.j. w tym zakresie:** brak (późniejsze nowelizacje dotyczą art. 4 i 156 → `references/insolvency/wersje-i-przepisy-przejsciowe.md`). Art. 209 ust. 1 ze zmianą z DU/2025/1172 (odnośnik 51 t.j.) — ujęty w t.j.
-**ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 201 --verify-online`. Zażalenie przysługuje **tylko gdy ustawa tak stanowi** (200 ust. 1); termin **tydzień** (201 ust. 1), wyjątkowo dwa tygodnie w przedmiocie zatwierdzenia układu (165 ust. 7) i przy umorzeniu (327 ust. 3). Brak skargi kasacyjnej i wznowienia (202).
+**ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 201 --verify-online`. Zażalenie przysługuje **tylko gdy ustawa tak stanowi** (200 ust. 1); termin **tydzień** (201 ust. 1), wyjątkowo dwa tygodnie w przedmiocie zatwierdzenia układu (165 ust. 7) i przy umorzeniu (327 ust. 3) oraz 30 dni od obwieszczenia dla wierzyciela z zagranicy co do jurysdykcji (223 ust. 4, 237 ust. 1). Brak skargi kasacyjnej i wznowienia (202).
 
 ---
 
@@ -120,11 +120,11 @@
 
 - Pismo złożone poza systemem nie wywołuje skutków (196a ust. 1) — z wyjątkiem uprzywilejowanych wierzycieli z 196b i dokumentów z 196c.
 - Brak konta w systemie = doręczenie przez pozostawienie w aktach (198 ust. 6); pierwsze doręczenie osobie bez pisma — tradycyjne (198 ust. 5).
-- Termin zaskarżenia biegnie od zamieszczenia w systemie albo obwieszczenia — nie od faktycznego zapoznania się (201); od obwieszczenia nie ma obrony nieznajomością (206 ust. 3).
-- Brak opinii biegłego w postępowaniu restrukturyzacyjnym — poza sprzeciwem do spisu (196).
+- Termin zaskarżenia biegnie od zamieszczenia w systemie albo obwieszczenia — nie od faktycznego zapoznania się (201 ust. 1–2); dla osób, którym ustawa nakazuje doręczyć postanowienie — od doręczenia (201 ust. 3); od obwieszczenia nie ma obrony nieznajomością (206 ust. 3).
+- Brak opinii biegłego w postępowaniu restrukturyzacyjnym — poza sprzeciwem do spisu (196) i ustaleniem ceny wykupu przez Skarb Państwa w sanacji (323 ust. 2b).
 - Brak skargi kasacyjnej i wznowienia (202) oraz przepisów KPC o zawieszeniu (209 ust. 1).
 - Kolejne postępowanie restrukturyzacyjne przed zakończeniem poprzedniego jest niedopuszczalne (191).
-- Umorzenie na wniosek dłużnika wymaga zezwolenia rady (325 ust. 1 pkt 2) — bez niego wniosek nie wystarcza.
+- Umorzenie na wniosek dłużnika wymaga zezwolenia rady (325 ust. 1 pkt 2), a gdy rady nie ustanowiono — sędziego-komisarza (139 ust. 1) — bez niego wniosek nie wystarcza.
 - Oddalenie wniosku o umorzenie skarży tylko wnioskodawca (327 ust. 2); termin zażalenia na umorzenie — 2 tygodnie (nie tydzień).
 - Uproszczony wniosek odsuwa odzyskanie zarządu przez dłużnika (329 ust. 2).
 - Wstąpienie do sprawy pauliańskiej po umorzeniu sanacji — tylko w 30 dni (333).

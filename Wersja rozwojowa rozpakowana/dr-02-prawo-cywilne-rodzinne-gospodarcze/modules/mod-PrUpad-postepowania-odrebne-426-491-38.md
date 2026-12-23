@@ -91,7 +91,7 @@
 - **Art. 448:** kolejność z masy osobnej: (1) koszty likwidacji masy (z wynagrodzeniem kuratora), odsetki i należności uboczne z listów i okresowe płatności odsetkowe z pochodnych; (2) roszczenia z listów według wartości nominalnej i z instrumentów pochodnych.
 - **Art. 449:** niedobór masy osobnej → zaspokojenie w podziale **funduszów masy ogólnej**; kwotę przekazuje się do funduszu masy osobnej.
 - **Art. 450:** listy zastawne będące **własnością upadłego** nie mogą wejść do obiegu — umorzenie.
-- **Art. 450a:** do upadłości banków hipotecznych **nie stosuje się tytułu Va części I**.
+- **Art. 450a:** do upadłości banków hipotecznych **nie stosuje się tytułu Va części I** (układ w upadłości, art. 266a–266f) — układ w tym trybie jest wyłączony.
 
 ## C. Instytucje kredytowe, firmy inwestycyjne, banki z elementem EOG (art. 451–470)
 

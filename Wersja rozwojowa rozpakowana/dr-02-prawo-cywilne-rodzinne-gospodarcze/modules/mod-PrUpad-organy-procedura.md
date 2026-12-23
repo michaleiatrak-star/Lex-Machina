@@ -101,7 +101,7 @@ Obowiązek stawiennictwa: syndyk, członkowie rady, upadły wezwany do wyjaśnie
 
 | Art. | Prawo głosu / większość |
 |---|---|
-| 195 | głosują wierzyciele z wierzytelnościami **uznanymi**, z sumą z listy; s.-k. może dopuścić wierzyciela warunkowego lub z wierzytelnością uprawdopodobnioną i oznaczyć sumę głosu |
+| 195 | głosują wierzyciele z wierzytelnościami **uznanymi**, z sumą z listy; s.-k. na wniosek wierzyciela i po wysłuchaniu upadłego może dopuścić wierzyciela z wierzytelnością pod warunkiem zawieszającym lub uprawdopodobnioną; oznacza wtedy sumę głosu |
 | 196 | wierzytelność solidarna/niepodzielna — wspólny pełnomocnik (pełnomocnictwo z podpisem notarialnie poświadczonym; adwokat/radca bez poświadczenia; może nim być jeden z wierzycieli; powiadomienie s.-k.); brak wyboru → zarządca wg KC o zarządzie współwłasnością; brak obu nie wstrzymuje wyznaczenia terminu |
 | 197 | **brak głosu** z wierzytelności nabytej przelewem/indosem **po** ogłoszeniu — chyba że wskutek spłaty długu, za który nabywca odpowiadał osobiście lub rzeczowo, ze stosunku sprzed ogłoszenia (ust. 2–4 uchylone) |
 | 198 | głosowanie ustne lub pisemne; protokół z imieniem i nazwiskiem, kierunkiem głosu i sumą; wstrzymujący się = nieuczestniczący; głos przez pełnomocnika dopuszczalny |
@@ -121,8 +121,8 @@ OBOWIĄZKOWO w TYGODNIU na wniosek: upadłego / co najmniej 3 wierzycieli / wier
    > 25% kapitału spółki kapitałowej — wg urzędowego t.j. DU/2026/533 z korpusu]
 Do zatwierdzenia listy uprawnienia wierzycieli ustala się z: spisu wierzycieli dłużnika,
   spisu bezspornych wierzytelności syndyka, tytułów egzekucyjnych, spisu z restrukturyzacji (201 ust. 3)
-Skład: 5 członków + 2 zastępców spośród wierzycieli-uczestników; 3 członków, gdy wierzycieli
-  < 7 (202 ust. 1); odwołanie za nienależyte pełnienie (prawomocnie odwołany nie wraca);
+Skład: 5 członków + 2 zastępców spośród wierzycieli-uczestników; może mieć 3 członków, gdy
+  wierzycieli < 7 (202 ust. 1); odwołanie za nienależyte pełnienie (prawomocnie odwołany nie wraca);
   na własny wniosek (ust. 1a); można odmówić przyjęcia funkcji (ust. 3); zastępca głosuje
   za nieobecnego, w kolejności z postanowienia (ust. 4)
 ```
@@ -177,12 +177,12 @@ Brak rady albo bezczynność w terminie s.-k. lub z art. 308 ust. 2 → czynnoś
 | 218a | pouczenia uczestnika bez profesjonalnego pełnomocnika przy wyznaczeniu rozprawy (pełnomocnik nieobowiązkowy; zastrzeżenie do protokołu najpóźniej na kolejnym posiedzeniu — skutki jego braku dla reprezentowanego; fakty przyznane; uznanie faktów za przyznane) |
 | 219 | orzeczenia — **postanowienia**; z niejawnego posiedzenia uzasadniane z urzędu, gdy zaskarżalne; utrwalane w systemie z kwalifikowanym podpisem; dostęp uczestników do akt przez system; informacja o terminie i sposobie zaskarżenia albo o jego braku; numer składnika masy ze spisu inwentarza (postanowienia o składnikach — obwieszczane); numer zgłoszenia i pozycji listy przy wierzytelnościach; odpowiednio uchwały rady i zgromadzenia; prawomocność ujawnia sekretariat, obwieszczenie — organ |
 | 219a | w KRZ rejestr aktualnego składu i stanu masy (dane o wierzytelnościach upadłego — art. 69 ust. 1ca) oraz w aktach rejestr stanu wierzytelności i niezaspokojonych zobowiązań masy |
-| 220 | doręczenia postanowień z niejawnego posiedzenia: upadłemu, zainteresowanym, syndykowi; nie wierzycielom przy sprawach ogółu; **przez system** (art. 131¹ § 2 KPC); zaskarżalne — z uzasadnieniem; nie dotyczy osób z 216aa (mogą wybrać e-doręczenie, rezygnacja działa na przyszłość); **pierwsze doręczenie** osobie, która nie wniosła pisma — tradycyjnie; brak konta w systemie → pismo **pozostawia się w aktach ze skutkiem doręczenia** (pouczenie przy pierwszym doręczeniu) |
+| 220 | doręczenia postanowień z niejawnego posiedzenia: upadłemu, zainteresowanym, syndykowi; nie wierzycielom przy sprawach ogółu; **przez system** (art. 131¹ § 2 KPC — bez potwierdzenia odbioru skutek z upływem **14 dni** od umieszczenia pisma w systemie); zaskarżalne — z uzasadnieniem; nie dotyczy osób z 216aa (mogą wybrać e-doręczenie, rezygnacja działa na przyszłość); **pierwsze doręczenie** osobie, która nie wniosła pisma — tradycyjnie; brak konta w systemie → pismo **pozostawia się w aktach ze skutkiem doręczenia** (pouczenie przy pierwszym doręczeniu) |
 | 220a | s.-k. może wzywać, zawiadamiać i doręczać w najbardziej celowy sposób, nawet z pominięciem przepisów ogólnych, byle adresat mógł zapoznać się z treścią |
 | 221 | obwieszczenia w KRZ (z informacją o zaskarżeniu, gdy termin biegnie od obwieszczenia); także inny sposób (s.-k.), na żądanie i koszt upadłego/wierzyciela; każdy ma dostęp do obwieszczonych danych |
 | 222 | zażalenie tylko w przypadkach ustawowych; na postanowienia s.-k. — sąd upadłościowy jako II instancja; na postanowienia sądu upadłościowego — inny skład tego sądu, **wyjątek**: art. 163 ust. 4, 166 ust. 6, 172 ust. 1, 362 ust. 1, 365 ust. 3, 366 ust. 3, 368, 370a ust. 10, 370d ust. 1–2, 370e ust. 1, 370f ust. 3, 371 ust. 3, 491¹ ust. 2, 491⁵ ust. 2, 491¹²ᵃ ust. 8, 491¹⁴ ust. 7, 491¹⁹ ust. 1–3, 491²⁰ ust. 1, 491²¹ ust. 1, 491²² ust. 1–2 → sąd II instancji w składzie 3 sędziów; doręczenia odpisów zażalenia; rozpoznanie w **30 dni** od przedstawienia akt |
 | 223 | **brak skargi kasacyjnej** (chyba że ustawa inaczej) i **brak skargi o stwierdzenie niezgodności z prawem** |
-| 224 | **zażalenie — tydzień** (wyjątek: art. 56d ust. 2 — dwa tygodnie); bieg: od **zamieszczenia** w systemie (niejawne); od **obwieszczenia** (gdy podlega); od **doręczenia** (dla adresatów obowiązkowego doręczenia); postanowienie ogłoszone na jawnym — wniosek o uzasadnienie w tydzień (od posiedzenia / zamieszczenia / obwieszczenia), termin od doręczenia z uzasadnieniem; czynności rady, syndyka i innych organów — od zamieszczenia pouczenia w systemie |
+| 224 | **zażalenie — tydzień** (wyjątki: art. 56d ust. 2 — dwa tygodnie; art. 54a ust. 1 — **30 dni** dla wierzyciela z siedzibą lub miejscem zwykłego pobytu za granicą, gdy skarży ogłoszenie upadłości w części dotyczącej jurysdykcji); bieg: od **zamieszczenia** w systemie (niejawne); od **obwieszczenia** (gdy podlega); od **doręczenia** (dla adresatów obowiązkowego doręczenia); postanowienie ogłoszone na jawnym — wniosek o uzasadnienie w tydzień (od posiedzenia / zamieszczenia / obwieszczenia), termin od doręczenia z uzasadnieniem; czynności rady, syndyka i innych organów — od zamieszczenia pouczenia w systemie |
 | 225 | skarga na czynności komornika do s.-k. w **tydzień** od zakończenia czynności |
 | 226 | zabezpieczenie przez depozyt sądowy; wydanie — s.-k. po wysłuchaniu; zażalenie (ust. 3 uchylony) |
 | 227 | sumy masy i ze zbycia obciążonych składników (jeżeli nie do natychmiastowego wydania) — na **oprocentowany rachunek bankowy** lub rachunek depozytowy Ministra Finansów |
@@ -223,12 +223,13 @@ Od wierzyciela nie żąda się zwrotu do masy kosztów jego czynności; po zako�
 | tydzień | wniosek uprawnionych — ustanowienie rady przez s.-k. | art. 201 ust. 2 |
 | 3 mies. | prowadzenie przedsiębiorstwa bez zezwolenia rady (od ogłoszenia) | art. 206 ust. 1 pkt 1 |
 | 2 tyg. | wniosek do rady — podjęcie uchwały | art. 207 ust. 1b |
-| tydzień | zarzuty przeciw uchwale rady | art. 210 ust. 2 |
+| tydzień | zarzuty przeciw uchwale rady (od zamieszczenia w systemie pouczenia o zaskarżeniu) | art. 210 ust. 2; 224 ust. 5 |
 | tydzień | rozpoznanie zarzutów przez s.-k. | art. 210 ust. 3 |
 | 2 tyg. | uchylenie uchwały rady / najwcześniejsze wykonanie uchwały (od przekazania s.-k.) | art. 210 ust. 4–5 |
 | 3 dni | złożenie oryginału przy kopii elektronicznej dokumentu | art. 216a ust. 1e |
 | tydzień | zażalenie (zamieszczenie / obwieszczenie / doręczenie) | art. 224 ust. 1–3 |
 | 2 tyg. | wyjątek: zażalenie na postanowienie o zatwierdzeniu warunków sprzedaży (od obwieszczenia w Rejestrze) | art. 56d ust. 2 |
+| 30 dni | wyjątek: zażalenie wierzyciela zagranicznego na ogłoszenie upadłości w części dotyczącej jurysdykcji (od obwieszczenia w Rejestrze); wierzyciel krajowy — tydzień | art. 54a ust. 1 |
 | tydzień | wniosek o uzasadnienie postanowienia z posiedzenia jawnego | art. 224 ust. 4 |
 | 30 dni | rozpoznanie zażalenia (od przedstawienia akt) | art. 222 ust. 5 |
 | tydzień | skarga na czynności komornika (od zakończenia czynności) | art. 225 |

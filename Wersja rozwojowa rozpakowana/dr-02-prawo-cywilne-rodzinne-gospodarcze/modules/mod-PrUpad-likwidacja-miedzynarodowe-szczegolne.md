@@ -133,7 +133,7 @@
 
 **Kontynuacja przez innego przedsiębiorcę (425l–425m)**
 - **Art. 425l:** na wniosek syndyka sędzia-komisarz może zgodzić się na **sprzedaż nieruchomości przedsiębiorcy zobowiązanemu do kontynuacji** (ust. 1). Nabywca odpowiada **solidarnie** z upadłym za zobowiązania z umów deweloperskich, z ich przekształcenia lub odstąpienia — te zobowiązania **nie są zaspokajane w upadłości** (ust. 2); nabywa prawa upadłego z tych umów (ust. 3); sprzedaż **bez skutków egzekucyjnych**, bez art. 313 (ust. 4); sędzia-komisarz uwzględnia interes nabywców i prawdopodobieństwo dokończenia (ust. 5); bez art. 98 i 91 (ust. 6); bez art. 336, 345, 346 (ust. 7).
-- **Art. 425m:** nabywca nieruchomości zawiera umowę **mieszkaniowego rachunku powierniczego w 30 dni** od zgody i informuje syndyka (ust. 1); syndyk dysponuje przekazaniem środków na nowy rachunek (ust. 2); umowa rachunku upadłego **wygasa** po przekazaniu (ust. 3).
+- **Art. 425m:** jeżeli dla przedsięwzięcia jest prowadzony mieszkaniowy rachunek powierniczy upadłego, nabywca nieruchomości zawiera umowę **mieszkaniowego rachunku powierniczego w 30 dni** od zgody i informuje syndyka (ust. 1); syndyk dysponuje przekazaniem środków na nowy rachunek (ust. 2); umowa rachunku upadłego **wygasa** po przekazaniu (ust. 3).
 
 **Kontynuacja w układzie (425n–425s)**
 - **Art. 425n:** nabywcy stanowiący **≥ 20% liczby nabywców** przedsięwzięcia mogą zgłosić propozycje układowe w **30 dni od ogłoszenia** upadłości.
@@ -180,7 +180,7 @@
 - Likwidacja masy (art. 306–334), art. 313 → `mod-PrUpad-syndyk-likwidacja`
 - Bezskuteczność (art. 127–130a), umowy wzajemne (art. 98), art. 91 → `mod-PrUpad-skutki-masa-bezskutecznosc`
 - Kategorie zaspokojenia (art. 342), art. 336, 345, 346 → `mod-PrUpad-podzial-335-360`
-- Jurysdykcja i właściwość w części pierwszej (tytuł II), kurator (art. 187) → `mod-PrUpad-organy-procedura`
+- Właściwość sądu w części pierwszej (tytuł II, art. 18–19) → `mod-PrUpad-wniosek-ogloszenie`; kurator (art. 187) → `mod-PrUpad-organy-procedura`
 - Układ w upadłości → `mod-PrUpad-uklad-likwidacja-zakonczenie`
 - Banki, SKOK, obligacje (art. 426 i n., 488–490) → `mod-PrUpad-postepowania-odrebne-426-491-38`
 - Sanacja dewelopera (PrRestr art. 358–359), art. 162 PrRestr → `mod-PrRestr-sanacja`, `mod-PrRestr-dzial-VI-uklad`

@@ -306,8 +306,8 @@ orzecznictwa przy konkretnej sprawie.
   przysposobienia przez związki jednopłciowe (art. 115 § 1 KRO; sekcja E tamtego modułu —
   spójne z brakiem uznania małżeństwa jednopłciowego w prawie krajowym).
 - **DR-14 (Prawo UE, Międzynarodowe)** — Konwencja o prawach dziecka
-  ONZ (art. 21) jako źródło zasady subsydiarności — sprawdź
-  `mod-ONZ-pakty-prawa-czlowieka.md`.
+  ONZ (art. 21) jako źródło zasady subsydiarności — tekst: Dz.U. 1991
+  poz. 526 (nr 120; w ELI skan — art. 21 odczytaj z obrazu przed cytowaniem).
 - **`mod-ustawa-cudzoziemcy.md`** (DR-02) — aspekty pobytowe cudzoziemca
   adoptującego dziecko w Polsce (wiza/pobyt na czas postępowania).
 

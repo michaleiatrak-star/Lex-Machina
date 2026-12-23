@@ -20,7 +20,7 @@
 □ PU: uprawdopodobnienie zdolności do bieżącego pokrywania kosztów i zobowiązań po otwarciu (266)
 □ PPU: zaliczka = 1× wynagrodzenie GUS (III kw. roku poprz.) z dowodem przy wniosku (230)
 □ Dłużnik — przedsiębiorstwo państwowe / jednoosobowa spółka SP (229, 235 ust. 3)? spółka publiczna (235 ust. 6)? telekom (235 ust. 7)?
-□ Egzekucje w toku: objęte układem z mocy prawa (zawieszenie) vs zabezpieczone rzeczowo (tylko z przedmiotu, zawieszenie ≤ 3 mies.)
+□ Egzekucje w toku: objęte układem z mocy prawa (zawieszenie; od 23.08.2025 także zabezpieczone rzeczowo, 151 ust. 2) — relacja do egzekucji z przedmiotu zabezpieczenia z art. 260: zob. PUŁAPKI
 □ Umowy o podstawowym znaczeniu (najem lokalu, kredyt, leasing, rachunek, licencje, gwarancje) — ochrona przed wypowiedzeniem (256)
 □ Wpisy hipotek/zastawów złożone < 6 mies. przed wnioskiem (246 ust. 2)
 □ Wsparcie publiczne w propozycjach (art. 140) → doręczenie testów i terminy art. 204–205 przed zgromadzeniem (263 ust. 2)
@@ -88,7 +88,7 @@
 
 ## D. PPU — przebieg (art. 261–264)
 
-- **Art. 261:** nadzorca w **30 dni** od otwarcia składa sędziemu-komisarzowi **plan restrukturyzacyjny**, **spis wierzytelności** i **spis wierzytelności spornych** (ust. 1); co najmniej **30 dni** przed głosowaniem pisemnym (art. 110 ust. 7) lub zwołaniem zgromadzenia: **test zaspokojenia** (art. 10a ust. 1), **opinię o wykonalności** propozycji podmiotów z art. 155, **test prywatnego wierzyciela / inwestora** (art. 140) (ust. 2); **zastrzeżenia** uczestników w **2 tygodnie** od sporządzenia; nadzorca w 2 tygodnie zmienia dokumenty albo składa oświadczenie z uzasadnieniem; zastrzeżenia **nie przesuwają** głosowania (ust. 3).
+- **Art. 261:** nadzorca w **30 dni** od otwarcia składa sędziemu-komisarzowi **plan restrukturyzacyjny**, **spis wierzytelności** i **spis wierzytelności spornych** (ust. 1); co najmniej **30 dni** przed głosowaniem wyłącznie w systemie teleinformatycznym (art. 110 ust. 7) lub dniem zwołania zgromadzenia: **test zaspokojenia** (art. 10a ust. 1), **opinię o wykonalności** propozycji podmiotów z art. 155, **test prywatnego wierzyciela / inwestora** (art. 140) (ust. 2); **zastrzeżenia** uczestników w **2 tygodnie** od sporządzenia; nadzorca w 2 tygodnie zmienia dokumenty albo składa oświadczenie z uzasadnieniem; zastrzeżenia **nie przesuwają** głosowania (ust. 3).
 - **Art. 262:** przy zmianach lub zastrzeżeniach dłużnika z art. 90 ust. 1 — nadzorca składa na zgromadzeniu **aktualne spisy**.
 - **Art. 263:** po złożeniu dokumentów sędzia-komisarz niezwłocznie wyznacza termin zgromadzenia (ust. 1); przy wsparciu z art. 140 — doręczenie planu i testu udzielającemu wsparcia z dokumentami z art. 37 ustawy o pomocy publicznej; termin zgromadzenia dopiero po terminach z art. 204–205 (ust. 2).
 - **Art. 264:** nadzorca zawiadamia wierzycieli ze spisu, doręczając propozycje, informację o **podziale na kategorie interesów**, sposób głosowania i pouczenie o art. 107–110, 113, 115–119 (ust. 1); tak samo wierzycieli ze **spisu spornych** — z informacją, że sędzia-komisarz może dopuścić ich do zgromadzenia po **uprawdopodobnieniu** wierzytelności (ust. 2).
@@ -116,7 +116,7 @@
 
 ## G. PU — przebieg (art. 280–282)
 
-- **Art. 280:** nadzorca w **30 dni** od otwarcia: **plan restrukturyzacyjny** i **spis wierzytelności** (bez spisu spornych) (ust. 1); **30 dni** przed głosowaniem: test zaspokojenia, opinia o wykonalności, test prywatnego wierzyciela/inwestora (ust. 2); zastrzeżenia w **2 tygodnie** jak art. 261 ust. 3 (ust. 3).
+- **Art. 280:** nadzorca w **30 dni** od otwarcia: **plan restrukturyzacyjny** i **spis wierzytelności** (bez spisu spornych) (ust. 1); co najmniej **30 dni** przed głosowaniem w systemie (art. 110 ust. 7) albo dniem **zwołania zgromadzenia**: test zaspokojenia, opinia o wykonalności, test prywatnego wierzyciela/inwestora (ust. 2); zastrzeżenia w **2 tygodnie** jak art. 261 ust. 3 (ust. 3).
 - **Art. 281:** termin zgromadzenia — niezwłocznie po złożeniu planu i **zatwierdzeniu spisu wierzytelności** (ust. 1); art. 263 ust. 2 odpowiednio (ust. 2).
 - **Art. 282:** zawiadomienia — art. 264 ust. 1 (ust. 1); wierzyciel, którego dotyczy **nierozpoznany prawomocnie sprzeciw** — jak wierzyciel sporny (art. 264 ust. 1 i ust. 2 zd. 2) (ust. 2).
 
@@ -139,7 +139,7 @@
 | 3 tygodnie | spis umów o podstawowym znaczeniu | art. 256 ust. 2 |
 | ≤ 3 mies. | zawieszenie egzekucji z przedmiotu zabezpieczenia | art. 260 ust. 2 |
 | 30 dni od otwarcia | plan i spisy (PPU) / plan i spis (PU) / skład masy (PU) | art. 261 ust. 1; 280 ust. 1; 274 ust. 1 |
-| ≥ 30 dni przed głosowaniem; 2 tyg. | testy i opinia; zastrzeżenia i odpowiedź nadzorcy | art. 261 ust. 2–3; 280 ust. 2–3 |
+| ≥ 30 dni przed zwołaniem zgromadzenia (lub głosowaniem z art. 110 ust. 7); 2 tyg. | testy i opinia; zastrzeżenia i odpowiedź nadzorcy | art. 261 ust. 2–3; 280 ust. 2–3 |
 | ¼–2× (do 4×) GUS III kw.; tydzień | wynagrodzenie tymczasowego nadzorcy; wniosek | art. 268 ust. 7–9 |
 
 ## PUŁAPKI
@@ -149,7 +149,7 @@
 - Ochrona umów (256) działa już od obwieszczenia wpisania wniosku do repertorium — ale nie chroni przed wypowiedzeniem za zaległości powstałe po otwarciu.
 - Klauzule ipso facto są nieważne (247), a utrudniające cel — bezskuteczne wobec masy (248): różne skutki.
 - Wierzytelności z umów ramowych z close-out netting nie są objęte układem (250); klauzula kompensacyjna nienaruszona (251).
-- Egzekucja wierzyciela zabezpieczonego rzeczowo nie jest zawieszona z mocy prawa — tylko z przedmiotu zabezpieczenia, z możliwym zawieszeniem ≤ 3 mies. (260).
+- Wierzyciel zabezpieczony rzeczowo: od 23.08.2025 jego wierzytelność jest objęta układem z mocy prawa (151 ust. 2 po zmianie DU/2025/1085), więc obejmuje ją brzmienie art. 259 / 278 (zawieszenie, zakaz wszczęcia); art. 260 ust. 1 nadal dopuszcza jednak egzekucję z przedmiotu zabezpieczenia, a zawieszenie ≤ 3 mies. (260 ust. 2) dotyczy tylko wierzytelności nieobjętych z mocy prawa. Nowelizacja nie uzgodniła tych przepisów — sprawdź orzecznictwo i nie zakładaj żadnego z wariantów jako pewnego. Sprawy z wnioskiem lub dniem układowym sprzed 23.08.2025 — przepisy dotychczasowe (art. 4 nowelizacji).
 - Przedawnienie roszczeń objętych zakazem egzekucji jest zawieszone (259 ust. 4).
 - Zastrzeżenia do testów nie przesuwają głosowania (261 ust. 3, 280 ust. 3).
 - Wsparcie publiczne w propozycjach blokuje wyznaczenie zgromadzenia do upływu terminów z art. 204–205 (263 ust. 2).
@@ -159,7 +159,7 @@
 ## POWIĄZANIA
 
 - Cele i tryby, test zaspokojenia (art. 3, 10a) → `mod-PrRestr-wejscie-plan-test`
-- Nadzorca, zarządca, kurator art. 68, art. 42–46 → `mod-PrRestr-dzial-III-nadzorca-zarzadca`
+- Nadzorca, zarządca, art. 42–46 → `mod-PrRestr-dzial-III-nadzorca-zarzadca`; kurator (art. 68) → `mod-PrRestr-dzial-IV-uczestnicy-wierzyciele`
 - Spis wierzytelności, zastrzeżenia art. 90, głosowanie art. 107–119, rada wierzycieli art. 129 → `mod-PrRestr-dzial-IV-uczestnicy-wierzyciele`
 - Pomoc publiczna, test prywatnego wierzyciela (art. 140, 204–205) → `mod-PrRestr-dzial-V-pomoc-publiczna`
 - Układ, podmioty z art. 155 → `mod-PrRestr-dzial-VI-uklad`
@@ -169,4 +169,4 @@
 
 ## WYNIK
 
-Wybór trybu (art. 3: 15%) → wniosek z kompletem z 227 (PU: 265–266) → zaliczka (230 / 267) → otwarcie (232–235 / 270–271) z zawiadomieniami w dniu otwarcia → ochrona: zakaz świadczeń (252), zakaz potrąceń (253), umowy kluczowe (256), zawieszenie egzekucji (259 / 278) → plan i spisy w 30 dni (261 / 280) → testy 30 dni przed głosowaniem → zgromadzenie i zawiadomienia z kategoriami interesów (263–264 / 281–282).
+Wybór trybu (art. 3: 15%) → wniosek z kompletem z 227 (PU: 265–266) → zaliczka (230 / 267) → otwarcie (232–235 / 270–271) z zawiadomieniami w dniu otwarcia → ochrona: zakaz świadczeń (252), zakaz potrąceń (253), umowy kluczowe (256), zawieszenie egzekucji (259 / 278) → plan i spisy w 30 dni (261 / 280) → testy 30 dni przed zwołaniem zgromadzenia lub głosowaniem z art. 110 ust. 7 → zgromadzenie i zawiadomienia z kategoriami interesów (263–264 / 281–282).
