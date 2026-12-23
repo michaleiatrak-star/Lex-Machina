@@ -6,7 +6,7 @@ c5267dea09a5514ab5a023c01cbec6c9885c1e7ef1845dfc372ef7ea21ee55b6  ./SKILL.md
 9ee1966319ea2b350010b74b2639a562fe192ee02e70df78c503dc5b3b8dabf2  ./WZORY-URZEDOWE.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
-64f201d277020a5d718bd0ebe2087ac9ca3e05822cc5a73eb075356390893c4c  ./modules/mod-GDDKiA-specustawa-drogowa-ZRID.md
+f26714567972aaf6421633bd79af56c71ecc9fc2e141d18d2dbb06e6b5420df2  ./modules/mod-GDDKiA-specustawa-drogowa-ZRID.md
 31a40d9d3ff4c51e5fb335e5290092e8ec587b302bc371e7b362bf7a7f66a7d3  ./modules/mod-POS-prawo-ochrony-srodowiska-szczegoly.md
 89d4804156936fb1271bd9d76f95ec06386fc3dec304951aaa676623f69dab4a  ./modules/mod-POS-prawo-ochrony-srodowiska.md
 a76a27fd25f673681dc34f454eb14da19fb46822a797cf4b4293d4111d696ad2  ./modules/mod-PRD-rejestracja-pojazdow.md
@@ -31,7 +31,7 @@ f051339277fbb086f9ec03bcee8b1a91eaec8223abd0e5005d9ddf8f00684aa4  ./modules/mod-
 fdb3806c68b16a287c585e28a9859fc190f1785aa24b51e0ca9a1e8f95f9a8ba  ./modules/mod-lowieckie-zasady-gospodarki-lowieckiej-plany.md
 a7407976915ddbade7c5a214ca4e7f68f4ec1185a5b51ff589edcf1bcdcae09a  ./modules/mod-lowiectwo-klusownictwo.md
 ff89272854adac26e750175e99e069ec4631f8cdadddc3d89a2857c91474964f  ./modules/mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej.md
-56d8909fc1ac1c0a2b7ef4fbf1028ffcdd5ca9d8c46d251c90f2654bf55a4581  ./modules/mod-prawo-geologiczne-gornicze.md
+378cf4f43db58bb1ad2e1c9b7c6064ee66b483a7a5d12a5b3ae4932bfb6ec74b  ./modules/mod-prawo-geologiczne-gornicze.md
 f9ef59d36f71a26373e46bf3f669d3cbddb226188e3e4db4366e1ab30d72b46f  ./modules/mod-przepisy-wprowadzajace-DR09.md
 655d9f17dbe7b4829f8cd5666cf3abf3685277ee6a27ef035d46c88bb66b19d0  ./modules/mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja.md
 21321c8fc7ee3de0abe358d150dc45c6fbf55fe652699f0a624ae66c041a94e5  ./modules/mod-system-kaucyjny-opakowania.md
@@ -40,14 +40,14 @@ d4f09be1f9533c10941f2ad109b53fcafebb57c0a0fd0fcbb22a8bdd34588e36  ./modules/mod-
 a17df92bd9b3f93b7ec740e6a4437de0a78cdc7d5f6535d3f888ebd334a4e183  ./modules/mod-ustawa-Krajowy-Zasob-Nieruchomosci.md
 267e32b1f2ebacf3bf948be898ad03f4961fa976872b800aa7792990ca6bf8bf  ./modules/mod-ustawa-OOS-oceny-srodowiskowe.md
 37263105a5882c0a31cf63758981d68d2fcccde8ae5b3d0589cda70e14dcbfdb  ./modules/mod-ustawa-architekci-inzynierowie-budownictwa-zawod.md
-459e523666fe8d1425958ccb4de644fd0d5e2cbbe9e87c090c7ee5fb72fa1268  ./modules/mod-ustawa-charakterystyka-energetyczna.md
+ae76c1115c79edd6321a37a50515d112bec812149daaeae8200d5120707b2481  ./modules/mod-ustawa-charakterystyka-energetyczna.md
 82579487629eeb3c01e0841c067dcb358b3c870cbce4bdeec997fd103ea99b26  ./modules/mod-ustawa-czyste-powietrze-pomoc-poszkodowanym.md
 056dada306a6c667cc5864a69ce7f3568cfda9c2215a18f61a488d664c68640d  ./modules/mod-ustawa-dzialalnosc-kosmiczna.md
 89eaa2b27b16e53e87563a7f34a8cebd01c266591838729f4b5bdcd96e09cb18  ./modules/mod-ustawa-kluczowe-inwestycje-infrastrukturalne.md
 7a79e01f84edbe8506659057d3da50c37af9cb92cb76fb8201072b074a67cbfa  ./modules/mod-ustawa-lesna-lowiecka-ochrona-przyrody.md
 860ab911934ea6956022ad7f68608efc233eaf5c8c7bed680db989ee013ff077  ./modules/mod-ustawa-obszary-morskie-administracja-morska.md
 d09c7e9307d30c07b47425e5eb91a54b11c7931241f8e66498eee5d26071c0b1  ./modules/mod-ustawa-odpadach-gospodarka-komunalna.md
-3abf2e0ffcff68ae41f92ad5c62d583c87198ad2bc7b031a62b987246652a969  ./modules/mod-ustawa-planowanie-przestrzenne.md
+a939a511b6a9fda7a3da27a56dc9edfc008119762550eb733c27128075855bb2  ./modules/mod-ustawa-planowanie-przestrzenne.md
 04babad6d29e8b6076ff156b7b536916b955bb65265380aba2800565c0efec26  ./modules/mod-ustawa-prawo-gazowe.md
 1fdcceab8253d9d1ae0996d5d9d11c0ff6f8dc25f3824f26f526597db3574a78  ./modules/mod-ustawa-termomodernizacja-CEEB.md
 ff5fd10ed56c00a1b979425526714b1f5d49682a4ae1d33a019d81ffa6ae2608  ./modules/mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski.md

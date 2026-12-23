@@ -2,6 +2,7 @@
 
 **Akt:** USG (ustawa o samorządzie gminnym) — t.j. Dz.U. 2026 poz. 662 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10b; 2026/1273 [OD 2027-03-30: 2026/1273] — art. 36, 37, 37e (dodany)).
 **Akt:** UPS (ustawa o pracownikach samorządowych) — t.j. Dz.U. 2024 poz. 1135.
+**Akt:** rozporządzenie RM w sprawie wynagradzania pracowników samorządowych — t.j. Dz.U. 2024 poz. 1638 (zm. po t.j.: 2025/702 od 2025-06-14 — załącznik nr 3; 2025/1260 od 2025-10-07 — załączniki nr 1–3; 2026/246 od 2026-03-17 — załączniki nr 1–3).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
