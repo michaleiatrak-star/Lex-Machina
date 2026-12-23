@@ -91,7 +91,8 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
   powodu braku informacji od dłużnika, do potwierdzenia warunków
   zwolnienia (art. 43 ust. 1 pkt 2, 3 i 9–10a; typowo nieruchomość),
   **z mocy art. 43 ust. 21** przyjmuje się, że warunki zwolnienia NIE
-  są spełnione → dostawa OPODATKOWANA.
+  są spełnione → dostawa OPODATKOWANA. Tak samo przy zwolnieniu
+  PODMIOTOWYM dłużnika (art. 113 ust. 1 i 9) — art. 113 ust. 10a.
   ⭐ SKUTEK DLA NABYWCY: ryzyko zakwestionowania odliczenia, jeżeli
   organ następnie ustali, że dostawa BYŁA zwolniona — wtedy wchodzi
   **art. 88 ust. 3a pkt 2** (faktura dokumentująca czynność zwolnioną).
@@ -158,10 +159,12 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
 
 ⭐ WARUNKI (rozporządzenie MF w sprawie odliczania lub zwrotu kwot
   wydanych na zakup kas rejestrujących — Dz.U. 2019 poz. 820, § 2 i 3):
-  □ rozpoczęcie ewidencjonowania w obowiązujących terminach
-  □ posiadanie DOWODU ZAPŁATY całej należności za kasę
+  □ rozpoczęcie ewidencjonowania w obowiązujących terminach (nie dotyczy
+    zaczynających DOBROWOLNIE, ust. 4 pkt 2)
+  □ posiadanie FAKTURY zakupu ORAZ DOWODU ZAPŁATY całej należności za kasę
   □ zakup kasy nie później niż w ciągu **6 MIESIĘCY** od dnia rozpoczęcia
-    prowadzenia ewidencji
+    prowadzenia ewidencji (art. 111 ust. 4 ustawy); przy WIELU kasach także
+    rozpoczęcie ewidencji na KAŻDEJ z nich w tym okresie (§ 2 ust. 2)
   ⛔ Zweryfikuj aktualny tekst rozporządzenia i ewentualne zmiany.
 
 ⭐ MECHANIZM ROZLICZENIA (art. 111 ust. 4): odliczenie od podatku
@@ -169,7 +172,9 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
   do wyboru ZWROT różnicy na rachunek ALBO odliczenie jej w następnych
   okresach rozliczeniowych (szczegóły: § 3 rozporządzenia).
   ⭐ art. 111 ust. 5 — podatnicy ZWOLNIENI z VAT: ZWROT na rachunek
-  bankowy na WNIOSEK, do **25. dnia** od dnia jego złożenia.
+  bankowy na WNIOSEK, do **25. dnia** od dnia jego złożenia;
+  ⛔ wniosek składa się w MIESIĄCU NASTĘPUJĄCYM po miesiącu rozpoczęcia
+  ewidencji (§ 4 ust. 1 rozporządzenia).
 ```
 
 ### ⛔⛔ ZWROT ULGI (art. 111 ust. 6) — PUŁAPKA PRZY LIKWIDACJI
@@ -181,6 +186,9 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
     ⭐⭐ SPRZĘŻENIE KRYTYCZNE: to jest ukryty koszt likwidacji firmy —
     sprawdzaj ZAWSZE razem z remanentem z art. 14
     (`mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja.md`, sekcja 6d)
+  □ TRWALE ZAPRZESTANIE ewidencji na danej kasie, także BEZ likwidacji
+    firmy (§ 5 ust. 1 pkt 1 rozporządzenia; zwrot tylko za kasy, których
+    to dotyczy — § 5 ust. 2)
   □ NIE PODDA kas obowiązkowemu PRZEGLĄDOWI TECHNICZNEMU w terminie
   □ NARUSZY obowiązki z art. 111 ust. 3a pkt 12 lub ust. 3ab
     (m.in. brak zapewnienia POŁĄCZENIA kasy online z **CRK** —
@@ -208,7 +216,8 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
 ```
 ⭐ Gdy podatnik nie podda kasy obowiązkowemu przeglądowi technicznemu
   w terminie (przez właściwy podmiot prowadzący serwis) — naczelnik US
-  nakłada **W DRODZE DECYZJI** karę pieniężną **300 ZŁ**.
+  nakłada **W DRODZE DECYZJI** karę pieniężną **300 ZŁ**,
+  płatną BEZ wezwania w **14 dni** od doręczenia decyzji (ust. 6l).
   ⭐ Przegląd techniczny: co do zasady nie rzadziej niż co **2 LATA**;
   termin pierwszego liczony od FISKALIZACJI kasy.
   ⭐ Kara 300 zł jest ODRĘBNA od obowiązku ZWROTU ULGI — te same
@@ -240,7 +249,10 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
 
 ```
 ⭐⭐⭐ WARUNKI TRANSAKCJI TRÓJSTRONNEJ (art. 135 ust. 1 pkt 2) — ŁĄCZNIE:
-  □ TRZECH podatników (⛔ dokładnie trzech w ramach danej transakcji)
+  □ TRZECH podatników (⛔ dokładnie trzech w ramach danej transakcji);
+    OSTATNIM może być też OSOBA PRAWNA niebędąca podatnikiem,
+    zidentyfikowana na potrzeby transakcji wewnątrzwspólnotowych w państwie
+    zakończenia transportu (art. 135 ust. 2, art. 136 ust. 2)
   □ każdy zarejestrowany na potrzeby transakcji wewnątrzwspólnotowych
     w INNYM państwie członkowskim
   □ dostawa formalnie: pierwszy → drugi ORAZ drugi → ostatni

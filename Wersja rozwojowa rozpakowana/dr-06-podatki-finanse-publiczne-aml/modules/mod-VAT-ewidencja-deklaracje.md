@@ -212,7 +212,9 @@ dnia
 □ PRZYPADKI SZCZEGÓLNE (art. 99):
   ust. 7a — ZAWIESZENIE DZIAŁALNOŚCI: brak obowiązku składania deklaracji
     za okresy, których zawieszenie dotyczy; ⭐ WYŁĄCZENIA (deklarację I
-    TAK trzeba złożyć), m.in.: okres rozliczeniowy niepokryty
+    TAK trzeba złożyć — ust. 7b): podatnik dokonujący WNT (pkt 2);
+    import usług lub nabycie towarów, przy których nabywca jest
+    podatnikiem — w tym zakresie (pkt 3); okres rozliczeniowy niepokryty
     zawieszeniem w całości; okresy, za które podatnik ma rozliczyć
     czynności opodatkowane; okresy, za które ma dokonać KOREKTY PODATKU
     NALICZONEGO (np. korekta roczna z art. 91 — sekcja 4i)
@@ -227,6 +229,11 @@ dnia
     następującego po miesiącu POWSTANIA OBOWIĄZKU PODATKOWEGO
   ⭐ DEKLARACJA „ZEROWA": brak czynności w okresie NIE ZWALNIA z
     obowiązku złożenia deklaracji (poza trybem zawieszenia z ust. 7a)
+  ust. 7 — deklaracji z ust. 1 NIE składają zwolnieni z art. 113/113a
+    ani wykonujący wyłącznie czynności zwolnione (art. 43 ust. 1, przepisy
+    z art. 82 ust. 3), CHYBA ŻE przysługuje im zwrot podatku albo mają
+    obowiązek korekty (art. 90a, 90c, 91, 89a ust. 4, 89b ust. 1) lub
+    prawo do korekty z art. 89b ust. 4
 
 ⭐⭐ INFORMACJE PODSUMOWUJĄCE VAT-UE (art. 100):
   ✅ KWALIFIKATOR Z t.j. Dz.U. 2026 poz. 1263 (ELI, 2026-12-16) —
@@ -288,7 +295,7 @@ dnia
 | KSeF — wystawienie faktury | Numer KSeF + status UPO | KSeF | wysoka (od 01.02/04.2026) | brak wdrożenia | plan wdrożenia + certyfikat |
 | WDT — stawka 0% | Dokumenty przewozowe (CMR), specyfikacja, potwierdzenie odbioru, numer VAT-UE nabywcy z dnia dostawy | strony / VIES | wysoka | brak potwierdzenia odbioru | oświadczenie nabywcy + korespondencja spedytora |
 | Pierwsze zasiedlenie (art. 43 ust. 1 pkt 10) | Pozwolenie na użytkowanie, pierwsza umowa najmu/sprzedaży, ewidencja ulepszeń | inwestor / KW | wysoka | brak dat ulepszeń | zestawienie nakładów z datami i wartością początkową |
-| Ulga na złe długi (art. 89a) | Faktura, wezwanie do zapłaty, status VAT dłużnika, wyciąg braku zapłaty | wierzyciel / biała lista | wysoka | dłużnik w restrukturyzacji | sprawdź KRZ w dacie korekty |
+| Ulga na złe długi (art. 89a) | Faktura, wezwanie do zapłaty, status VAT dłużnika, wyciąg braku zapłaty | wierzyciel / biała lista | wysoka | upływ 3 lat od końca roku wystawienia faktury (ust. 2 pkt 5); dłużnik niebędący podatnikiem VAT czynnym (ust. 2a) | sprawdź, czy wierzyciel jest VAT czynny na dzień przed złożeniem deklaracji (ust. 2 pkt 3); restrukturyzacja dłużnika nie wyklucza korekty; przy ust. 2a — prawomocne orzeczenie i egzekucja, wpis do rejestru długów albo upadłość konsumencka |
 | Pusta faktura — brak wprowadzenia do obrotu (art. 108) | Dowód wycofania/zniszczenia egzemplarza, korekta „do zera", potwierdzenie braku odliczenia u odbiorcy | wystawca / odbiorca | średnia–wysoka | faktura już odliczona | wystąp do odbiorcy o korektę + udokumentuj datę |
 | Należyta staranność nad pracownikiem (C-442/22) | Zakres czynności, procedury autoryzacji faktur, logi systemu, ślad kontroli wewnętrznej | pracodawca | średnia | brak procedur | rekonstrukcja z regulaminów i korespondencji |
 | Prewspółczynnik bardziej reprezentatywny (art. 86 ust. 2h) | Dane ilościowe (m³, m², godziny), kalkulacja porównawcza obu metod | podatnik | średnia | brak ewidencji ilościowej | wdroż ewidencję przed kolejnym rokiem |
@@ -300,13 +307,13 @@ dnia
 
 **Strategia:** Weryfikuj kontrahentów na białej liście ZANIM dokonasz płatności. Przy odmowie odliczenia — udowodnij dobrą wiarę i należytą staranność. Przy KSeF — sprawdź termin obowiązku dla swojej firmy.
 
-**Quality gate:** Stawka ustalona PROCEDURĄ z sekcji 3 (kod CN/PKWiU w ISZTAR4 na datę czynności → zał. 3/10 i rozp. Dz.U. 2023 poz. 2670 → przepisy epizodyczne art. 146ef, 146ej → EUREKA), ze śladem weryfikacji (źródło + data dostępu + data stanu prawnego)? Nigdy z pamięci ani z tabeli w module? Zał. 15 sprawdzony przy MPP? Biała lista weryfikowana w dacie transakcji? KSeF — termin obowiązku ustalony? ⭐ DODANE 2026-08-12: Czy sprawdzono przesłanki NEGATYWNE z art. 88 (nie tylko art. 86 ust. 1)? Czy przy zwrocie użyto terminu 40 dni (NIE 60)? Czy przy sprzedaży środka trwałego policzono korektę wieloletnią z art. 91 ust. 4-6? Czy przy pustej fakturze rozdzielono stronę wystawcy (art. 108) od strony nabywcy (art. 88 ust. 3a pkt 4)? Czy nałożono nowelizacje po t.j. (poz. 894, 896, 1203, 1811, 2026/507, 2026/846)?
+**Quality gate:** Stawka ustalona PROCEDURĄ z sekcji 3 (kod CN/PKWiU w ISZTAR4 na datę czynności → zał. 3/10 i rozp. Dz.U. 2023 poz. 2670 → przepisy epizodyczne art. 146ef, 146ej → EUREKA), ze śladem weryfikacji (źródło + data dostępu + data stanu prawnego)? Nigdy z pamięci ani z tabeli w module? Zał. 15 sprawdzony przy MPP? Biała lista weryfikowana w dacie transakcji? KSeF — termin obowiązku ustalony? ⭐ DODANE 2026-08-12: Czy sprawdzono przesłanki NEGATYWNE z art. 88 (nie tylko art. 86 ust. 1)? Czy przy zwrocie użyto terminu 40 dni (NIE 60)? Czy przy sprzedaży środka trwałego policzono korektę wieloletnią z art. 91 ust. 4-6? Czy przy pustej fakturze rozdzielono stronę wystawcy (art. 108) od strony nabywcy (art. 88 ust. 3a pkt 4)? Czy nałożono nowelizacje po t.j. (t.j. Dz.U. 2026 poz. 1263; po nim: 2026/1270, 1446, 1509, 1556, 1745 — sprawdź daty wejścia w życie)?
 
 **Output:** Kwalifikacja VAT → stawka → odliczenie/zwrot → MPP → KSeF (termin) → spór (termin 14 dni).
 
 **Powiązania:** `mod-OP-ordynacja-podatkowa` | `mod-KAS-kontrola-celno-skarbowa` | `pisma-procesowe-v3` | `mod-CIT-podatek-dochodowy-prawne` (rozróżnienie grupa VAT vs podatkowa grupa kapitałowa PGK — odrębne instytucje, odrębne warunki)
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000775 | https://ksef.podatki.gov.pl | https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263 | https://ksef.podatki.gov.pl | https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
 
 ---
 
@@ -315,9 +322,9 @@ dnia
 ### Rejestracja VAT
 
 ```
-Formularz: VAT-R — złożony elektronicznie do US właściwego dla podatnika
+Formularz: VAT-R — do naczelnika US PRZED dniem wykonania pierwszej czynności z art. 5 (art. 96 ust. 1)
 Odmowa rejestracji: w przypadkach z art. 96 ust. 4a organ NIE rejestruje i NIE musi zawiadamiać podmiotu (brak decyzji)
-Wykreślenie z rejestru: z urzędu, art. 96 ust. 9 (bez zawiadamiania) i 9a; wniosek o przywrócenie w 2 miesiące od wykreślenia (ust. 9h)
+Wykreślenie z rejestru: z urzędu, art. 96 ust. 9 (bez zawiadamiania) i 9a; wniosek o przywrócenie w 2 miesiące od wykreślenia — tylko przy ust. 9 pkt 1–4 i ust. 9a pkt 2 (ust. 9h; odpowiednio ust. 9ha); przy ust. 9 pkt 5 — ust. 9j, bez tego terminu
 Weryfikacja statusu VAT kontrahenta:
   → Biała lista: https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
   → API (masowa weryfikacja): https://wl-api.mf.gov.pl
@@ -340,7 +347,12 @@ OBRONA NABYWCY:
     (ust. 3 pkt 2)
   ⛔ Sama zapłata na rachunek z białej listy nie jest wyłączeniem
     z art. 105a (dotyczy odrębnej odpowiedzialności z art. 117ba OP)
-  ⏳ Od 2027-01-01 także usługi z załącznika nr 16 (2026/1270)
+  ⏳ Od 2027-01-01 także usługi z załącznika nr 16 (2026/1270) — z obowiązkiem
+    podatkowym powstałym od tego dnia (art. 3 noweli). ⚠️ Przy usługach próg
+    działa ODWROTNIE niż przy towarach: wyłączone są faktury PONIŻEJ 15 000 zł
+    brutto, chyba że usługi od jednego podmiotu w miesiącu przekroczyły
+    50 000 zł netto (ust. 3 pkt 7); wyłączenie faktur > 15 000 zł (pkt 5)
+    dotyczy tylko towarów
   □ Należyta staranność (weryfikacja sprzedawcy, cena rynkowa)
   ⚠️ Weryfikuj aktualne przepisy art. 105a VAT w ELI (RZĄD 1).
 ```

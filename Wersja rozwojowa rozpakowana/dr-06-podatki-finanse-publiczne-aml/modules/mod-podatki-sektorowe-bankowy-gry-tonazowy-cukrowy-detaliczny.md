@@ -41,25 +41,22 @@ PRZEDMIOT: NADWYŻKA sumy wartości AKTYWÓW podatnika (wg zasad
   rachunkowości) na OSTATNI DZIEŃ MIESIĄCA, PONAD próg:
   □ 4 MLD ZŁ — dla banków, instytucji kredytowych, SKOK
   □ 2 MLD ZŁ — dla zakładów ubezpieczeń/reasekuracji
-  ⭐ Progi oblicza się ŁĄCZNIE dla wszystkich podatników ZALEŻNYCH/
-  WSPÓŁZALEŻNYCH od jednego podmiotu lub w RAMACH grupy powiązanej
+  □ 200 MLN ZŁ — dla INSTYTUCJI POŻYCZKOWYCH (art. 5 ust. 3)
+  ⭐ Progi 2 mld i 200 mln oblicza się ŁĄCZNIE dla podatników zależnych/
+  współzależnych od jednego podmiotu lub grupy (art. 5 ust. 2 i 3);
+  dla banków i SKOK (4 mld, ust. 1) ustawa tego nie przewiduje
 
 POMNIEJSZENIA podstawy: fundusze WŁASNE, aktywa w SKARBOWYCH papierach
-  wartościowych (dla banków/SKOK), obligacje/kredyty od BFG (od zmiany
-  z 7.05.2022), wartość aktywów PPK (dla zakładów ubezpieczeń)
+  wartościowych (dla banków/SKOK), nabyte obligacje BFG i kredyty/pożyczki
+  udzielone BFG (banki, SKOK i ubezpieczyciele — art. 5 ust. 11), wartość aktywów PPK (dla zakładów ubezpieczeń)
 
-STAWKA: ⚠️ ZAKTUALIZOWANE 2026-07-27 (FAZA 3E/ZASADA 14) — STAWKA
-  ZRÓŻNICOWANA po nowelizacji (art. 7 i art. 12a ustawy), NIE
-  jednolite 0,0366% dla wszystkich jak poprzednio podawano:
-    • BANKI krajowe, oddziały banków zagranicznych/instytucji
-      kredytowych, SKOK — OBNIŻONA do **0,0293%** miesięcznie (≈0,35%
-      rocznie); w 2027 r. przejściowo **0,0329%** (art. 12a ustawy)
-    • Zakłady ubezpieczeń/reasekuracji, instytucje pożyczkowe —
-      STAWKA BEZ ZMIAN: 0,0366% miesięcznie (≈0,44% rocznie)
-  Potwierdzone w źródle z 12.2025 (arenaadvisory.com) — sprawdź, czy
-  do dnia użycia nie nastąpiła KOLEJNA zmiana (temat aktywny
-  legislacyjnie, obniżka dla banków to część szerszej reformy
-  opodatkowania sektora finansowego)
+STAWKA (art. 7):
+    • do 31.12.2026 — 0,0366% miesięcznie dla WSZYSTKICH podatników
+    • [OD 2027-01-01: 2025/1658] banki, oddziały banków zagranicznych/
+      instytucji kredytowych, SKOK (art. 4 pkt 1–4) — 0,0329% w 2027 r.
+      (art. 12a), 0,0293% od 2028 r. (art. 7 pkt 2)
+    • [OD 2027-01-01: 2025/1658] ubezpieczyciele, reasekuratorzy
+      i instytucje pożyczkowe — nadal 0,0366% (art. 7 pkt 1)
 
 ZWOLNIENIA: banki PAŃSTWOWE, podatnicy objęci PROGRAMEM/PLANEM
   postępowania naprawczego, podatnicy wobec których KNF wydała
@@ -91,8 +88,9 @@ PODSTAWA: ustawa z 19.11.2009 r. o grach hazardowych. AKTUALNY t.j.:
 
 PODMIOT OPODATKOWANIA (art. 71): opodatkowaniu PODLEGAJĄ podmioty
   PROWADZĄCE działalność w ZAKRESIE gier LOSOWYCH i zakładów
-  WZAJEMNYCH. Obowiązek PODATKOWY powstaje Z chwilą ROZPOCZĘCIA
-  wykonywania działalności, a KOŃCZY się Z chwilą jej ZAPRZESTANIA.
+  WZAJEMNYCH. Obowiązek PODATKOWY powstaje z dniem ROZPOCZĘCIA
+  urządzania gier hazardowych, a w turnieju pokera — z chwilą
+  przystąpienia do turnieju (art. 71 ust. 3).
   □ Podatnikiem JEST osoba fizyczna, osoba PRAWNA lub jednostka
     organizacyjna BEZ osobowości prawnej, KTÓRA urządza gry HAZARDOWE
     na PODSTAWIE koncesji/zezwolenia — Z WYŁĄCZENIEM loterii
@@ -104,8 +102,8 @@ PODMIOT OPODATKOWANIA (art. 71): opodatkowaniu PODLEGAJĄ podmioty
     działalności w PIERWSZYM z punktów LUB na PIERWSZEJ ze stron
     internetowych OBJĘTYCH zezwoleniem
   □ GDY nie MOŻNA określić dnia powstania OBOWIĄZKU — za DATĘ jego
-    powstania UZNAJE się dzień, W którym ORGAN podatkowy/kontroli
-    skarbowej STWIERDZIŁ prowadzenie działalności LUB wykonanie
+    powstania UZNAJE się dzień, W którym uprawniony ORGAN podatkowy
+    STWIERDZIŁ urządzanie gier LUB wykonanie
     czynności (⭐ mechanizm ANALOGICZNY do domniemań stosowanych PRZY
     działalności NIEZAREJESTROWANEJ w innych PODATKACH)
 
@@ -114,16 +112,18 @@ CHARAKTER: podatek OD GIER stanowi dochód BUDŻETU PAŃSTWA (art. 72).
 PODSTAWA OPODATKOWANIA (art. 73) — ODRĘBNA dla KAŻDEGO rodzaju gry,
   NIE PODLEGAJĄCA SUMOWANIU (art. 73 ust. 2 — ⭐⭐ WAŻNE: podstawy
   opodatkowania POSZCZEGÓLNYCH rodzajów gier LICZY SIĘ ODDZIELNIE,
-  W SZCZEGÓLNOŚCI nie SUMUJE się podstawy z ZAKŁADÓW wzajemnych z
-  podstawą z INNYCH gier):
+  W SZCZEGÓLNOŚCI nie SUMUJE się podstawy z gier cylindrycznych, w kości
+  i w karty z podstawą z gier na AUTOMATACH):
   □ loteria PIENIĘŻNA, loteria FANTOWA, gra TELEBINGO — SUMA wpływów
     ze SPRZEDAŻY losów/innych DOWODÓW udziału w GRZE
-  □ wideoloterie — RÓŻNICA między kwotą WPŁACONĄ/zakredytowaną w
-    PAMIĘCI terminala a SUMĄ wygranych UCZESTNIKÓW
-  □ gry NA automatach — RÓŻNICA między kwotą Z wymiany ŻETONÓW (lub
-    wpłaconą DO kasy/zakredytowaną w PAMIĘCI automatu) a SUMĄ wygranych
-  □ poker, W KTÓRYM uczestnicy GRAJĄ między SOBĄ a kasyno URZĄDZA
-    grę — SUMA wpływów KASYNA z tego TYTUŁU
+  □ loteria AUDIOTEKSOWA — przychód organizatora w rozumieniu CIT (pkt 2)
+  □ gra LICZBOWA — suma wpłaconych stawek (pkt 3)
+  □ BINGO pieniężne — wartość nominalna kartonów ZAKUPIONYCH przez
+    urządzającego (pkt 5); bingo fantowe — kartonów UŻYTYCH do gry (pkt 6)
+  □ gry cylindryczne, w kości, w karty (bez turnieju pokera) — suma
+    wpłaconych stawek minus suma wypłaconych wygranych (pkt 7)
+  □ TURNIEJ pokera — wygrana pomniejszona o wpisowe (pkt 8)
+  □ gry na AUTOMATACH — suma wpłaconych stawek minus suma wygranych (pkt 9)
   □ zakłady WZAJEMNE — SUMA wpłaconych STAWEK
 
 STAWKI PODATKU (art. 74) — pełny KATALOG siedmiu POZYCJI (wszystkie
@@ -146,14 +146,17 @@ OBOWIĄZKI PODATNIKÓW (art. 75) — Z WYŁĄCZENIEM podatników W pokerze
   wezwania, DO: (1) SKŁADANIA właściwemu naczelnikowi URZĘDU
   skarbowego DEKLARACJI podatkowej (WEDŁUG wzoru określonego
   rozporządzeniem — art. 76), (2) OBLICZANIA i WPŁACANIA podatku —
-  ⚠️ [NIEWERYFIKOWANE W PEŁNI] dokładny TERMIN składania deklaracji/
-  wpłaty NIE był przedmiotem odrębnej, POGŁĘBIONEJ weryfikacji w tej
-  sesji — sprawdź WPROST art. 75 przy KONKRETNEJ sprawie
+  za okresy miesięczne, do 10. DNIA następnego miesiąca (ust. 1).
+  Gry LICZBOWE — ponadto wpłaty dzienne w 10 dni od losowania (ust. 2–3).
+  TURNIEJ pokera — płatnikiem jest podmiot urządzający: deklaracja
+  i wpłata do 20. dnia następnego miesiąca (ust. 6). Loteria fantowa
+  i bingo fantowe — także rozliczenie wyniku gry w 30 dni od jej
+  zakończenia (ust. 9)
 
-WŁAŚCIWOŚĆ ORGANU (art. 77): USTALANA na podstawie SIEDZIBY/miejsca
-  zamieszkania ORGANIZATORA gier — ⚠️ [NIEWERYFIKOWANE W PEŁNI]
-  dokładny mechanizm WŁAŚCIWOŚCI (analogiczny CZY odrębny OD zasad
-  ogólnych OP) wymaga POTWIERDZENIA przy konkretnej SPRAWIE
+WŁAŚCIWOŚĆ ORGANU (art. 77): naczelnik US według SIEDZIBY podmiotu
+  urządzającego gry (ust. 2; wykaz urzędów — rozporządzenie z ust. 5);
+  gdy nie można jej ustalić — Naczelnik Trzeciego Urzędu Skarbowego
+  Warszawa-Śródmieście (ust. 3)
 
 ⭐ MECHANIZM DOPŁAT (art. 80-84, Rozdział 9 — ODRĘBNY od podatku OD
   gier, ALE ŚCIŚLE powiązany): PODMIOT urządzający gry OBJĘTE
@@ -164,17 +167,18 @@ WŁAŚCIWOŚĆ ORGANU (art. 77): USTALANA na podstawie SIEDZIBY/miejsca
   DOCHODÓW. Dopłaty PRZEKAZYWANE są DO czterech FUNDUSZY celowych:
   Fundusz Rozwoju KULTURY Fizycznej (75%), Fundusz PROMOCJI Kultury
   (20%), Fundusz WSPIERANIA Rozwoju Społeczeństwa OBYWATELSKIEGO
-  (4%), Fundusz ROZWIĄZYWANIA Problemów HAZARDOWYCH (dysponent —
+  (4%), Fundusz ROZWIĄZYWANIA Problemów HAZARDOWYCH (1%; dysponent —
   minister ZDROWIA) — ⭐ OSTATNI z funduszy MA znaczenie PRZY sprawach
   DOTYCZĄCYCH leczenia UZALEŻNIEŃ od hazardu, WARTO o NIM pamiętać
   przy DORADZTWIE w sprawach OSOBISTYCH klientów Z problemem
   hazardowym
 
 POWIĄZANIE Z KONCESJĄ/ZEZWOLENIEM: prowadzenie działalności hazardowej
-  wymaga UPRZEDNIEGO uzyskania koncesji/zezwolenia — patrz `mod-KSH-
-  spolki-handlowe.md` sekcja 1b (reglamentacja działalności, DR-02) —
-  hazard to KLASYCZNY przykład dziedziny KONCESJONOWANEJ (element
-  uznaniowy organu, ze względu na "ważny interes publiczny")
+  wymaga UPRZEDNIEGO uzyskania koncesji/zezwolenia — patrz `mod-wekslowe-
+  kontrola-przedsiebiorcy-koncesje.md` cz. C (DR-02). KONCESJA dotyczy kasyna
+  (gry cylindryczne, w karty, w kości, na automatach), ZEZWOLENIE — bingo
+  pieniężnego i zakładów wzajemnych; tylko SA lub sp. z o.o. z siedzibą
+  w RP (art. 6 ust. 1–3, 5; poza monopolem państwa z art. 5)
 
 ZAKŁADY WZAJEMNE I GRY HAZARDOWE PRZEZ INTERNET — odrębny REŻIM
   regulacyjny w RAMACH samej ustawy o GRACH hazardowych (art. 15d-15j):
@@ -190,9 +194,13 @@ ZAKŁADY WZAJEMNE I GRY HAZARDOWE PRZEZ INTERNET — odrębny REŻIM
   przy KONKRETNEJ sprawie Z zakresu hazardu INTERNETOWEGO
 
 KARY PIENIĘŻNE (Rozdział 10, art. 89-91) — ODRĘBNY od podatku
-  mechanizm SANKCYJNY za NARUSZENIA ustawy (np. urządzanie GIER bez
-  koncesji/zezwolenia) — ⚠️ [PUNKT NAWIGACYJNY] nie było PRZEDMIOTEM
-  pogłębionej analizy W tej sesji, ISTOTNE przy SPRAWACH karnoskarbowych
+  mechanizm SANKCYJNY: gry na automatach bez koncesji/zezwolenia —
+  100 tys. zł od KAŻDEGO automatu, tyle samo posiadacz lokalu
+  gastronomicznego, handlowego lub usługowego z niezarejestrowanym
+  automatem; inne gry — 5-krotność opłaty; członek zarządu — do
+  100 tys. zł; UCZESTNIK nielegalnej gry — 100% wygranej (art. 89
+  ust. 1, 3, 4). Nakłada naczelnik urzędu CELNO-SKARBOWEGO, płatność
+  w 7 dni od ostateczności decyzji (art. 90) — ISTOTNE przy SPRAWACH karnoskarbowych
   dot. NIELEGALNEGO hazardu — SPRAWDŹ powiązanie Z KKS (mod-OP-
   ordynacja-podatkowa.md, sekcja CZYNNY żal, oraz DR-03 dla
   odpowiedzialności KARNEJ za urządzanie gier BEZ zezwolenia)
@@ -207,12 +215,16 @@ KARY PIENIĘŻNE (Rozdział 10, art. 89-91) — ODRĘBNY od podatku
 użytkownika) — dotąd punkt startowy, poniżej pełne opracowanie.
 
 PODSTAWA: ustawa z 24.08.2006 r. o podatku tonażowym. AKTUALNY t.j.:
-  Dz.U. 2021 poz. 985 (potwierdzone w sip.lex.pl — Rząd 2B — oraz
-  arslege.pl, zgodne ze sobą; ⚠️ [NIEWERYFIKOWANE BEZPOŚREDNIO W ISAP]
-  sprawdź, czy nie nastąpiła nowelizacja/nowy t.j. po 2021 r. przy
-  konkretnej sprawie — starsze źródła MF podają wcześniejszy t.j.
-  2018 poz. 381, co potwierdza, że numer był co najmniej raz
-  aktualizowany).
+  Dz.U. 2021 poz. 985.
+  ⏳ ZMIENIONA ustawą Dz.U. 2026 poz. 1079 (art. 3; w życie 10.09.2026), ale
+  nowe brzmienie stosuje się do dochodów uzyskanych od 1 STYCZNIA ROKU
+  NASTĘPUJĄCEGO po roku wydania pozytywnej decyzji KE (art. 8 noweli); do
+  tego czasu — brzmienie t.j. opisane niżej. Nowela m.in.: okres
+  opodatkowania wskazany w oświadczeniu, min. 5 lat zamiast 10; holownik
+  i pogłębiarka pod banderą UE/EOG; warunki prowadzenia działalności
+  z UE, personelu i udziału bandery UE (art. 3 ust. 1a–1c); coroczne
+  oświadczenie do 31 stycznia; nowe stawki. ⛔ Przed doradztwem ustal, czy
+  i kiedy KE wydała decyzję.
 
 ISTOTA: ALTERNATYWNY reżim opodatkowania DOCHODU przedsiębiorców
   ŻEGLUGOWYCH (armatorów) — ZAMIAST standardowego CIT/PIT od
@@ -228,29 +240,36 @@ PODMIOT I ZAKRES PRZEDMIOTOWY (art. 3): opodatkowaniu PODLEGAJĄ
   międzynarodowej, Z WYKORZYSTANIEM statków O pojemności BRUTTO (GT)
   POWYŻEJ 100 jednostek KAŻDY, w ZAKRESIE:
   □ transportu ŁADUNKÓW i/lub PASAŻERÓW
-  □ holowania PEŁNOMORSKIEGO — POD warunkiem że CO NAJMNIEJ 50%
-    przychodów Z działalności FAKTYCZNIE wykonywanej w CIĄGU roku
-    przez HOLOWNIK stanowią przychody Z usługi holowania INNEGO niż
-    holowanie DO portu i Z portu oraz W granicach PORTU
-  □ pogłębiania — POD warunkiem że CO NAJMNIEJ 50% przychodów Z
-    całości działalności FAKTYCZNIE wykonywanej w CIĄGU roku przez
-    POGŁĘBIARKĘ stanowią przychody Z transportu WYDOBYTYCH materiałów
-    NA pełnym MORZU
+  □ usług holownika — jeżeli co najmniej 50% CZASU PRACY faktycznie
+    wykonywanej w ciągu roku stanowi przewóz ładunku lub pasażerów
+    drogą morską
+  □ usług pogłębiarki — jeżeli co najmniej 50% CZASU PRACY faktycznie
+    wykonywanej w ciągu roku stanowi przewóz wydobytego materiału
+    drogą morską
+  □ ratownictwa pełnomorskiego (pkt 2)
+  oraz w zakresie działalności związanej z art. 3 ust. 2 (np. terminale
+  pasażerskie, zarządzanie cudzym statkiem, czarter)
   ⭐ KATALOG WYŁĄCZEŃ (art. 3 ust. 3): NIE podlega opodatkowaniu
   działalność W zakresie: poszukiwań, BADAŃ geologicznych ORAZ
-  wydobycia zasobów MINERALNYCH z dna MORSKIEGO; eksploatacji
+  wydobycia zasobów MINERALNYCH z dna MORSKIEGO; rybołówstwa; budowy
+  portów, elektrowni wiatrowych, rurociągów i dróg wodnych; prac podwodnych;
+  pilotażu i żeglugi pasażerskiej w granicach portów; edukacji, badań,
+  sportu, transportu rekreacyjnego; eksploatacji
   statków STALE zakotwiczonych LUB zacumowanych, KTÓRE nie POSIADAJĄ
   zdolności ŻEGLUGOWEJ
 
 DEFINICJA PRZEDSIĘBIORCY ŻEGLUGOWEGO (art. 2 pkt 3a): osoba FIZYCZNA,
   osoba PRAWNA i SPÓŁKA (o KTÓREJ mowa W art. 1 ust. 3 pkt 1 i 1a
-  ustawy O KRS), która:
+  ustawy o CIT), która:
   □ we WŁASNYM imieniu UPRAWIA żeglugę statkiem WŁASNYM lub CUDZYM
     ORAZ posiada WAŻNY Dokument ZGODNOŚCI, LUB
   □ JEST właścicielem statku, ale NIE uprawia RÓWNOCZEŚNIE we
-    własnym IMIENIU żeglugi statkiem WŁASNYM lub cudzym
-  ⭐ SUKCESJA: w przypadku ŚMIERCI przedsiębiorcy — DO końca okresu
-  opodatkowania PRZEDSIĘBIORSTWO w SPADKU kontynuuje opodatkowanie
+    własnym IMIENIU żeglugi statkiem WŁASNYM lub cudzym, LUB
+  □ zarządza CUDZYM statkiem w cudzym imieniu i na cudzą rzecz na
+    podstawie umowy oraz posiada ważny Dokument Zgodności
+  ⭐ SUKCESJA: w przypadku ŚMIERCI przedsiębiorcy — do wygaśnięcia
+  zarządu sukcesyjnego (albo uprawnienia do powołania zarządcy), nie dłużej
+  niż do końca okresu opodatkowania, PRZEDSIĘBIORSTWO w SPADKU kontynuuje opodatkowanie
   podatkiem TONAŻOWYM na ZASADACH, jakie OBOWIĄZYWAŁY zmarłego
   przedsiębiorcę (art. 3 ust. 4-5)
 
@@ -266,17 +285,15 @@ PODSTAWA OPODATKOWANIA I STAWKI (art. 4-5): PODSTAWĄ jest DOCHÓD
   ZYSKU spółki (przy BRAKU dowodu przeciwnego — PRZYJMUJE się równe
   udziały)
   ⭐⭐⭐ STAWKA PODSTAWOWA: 19% podstawy OPODATKOWANIA (art. 5 ust. 4) —
-  ⭐ WYLICZANA BEZ pomniejszenia PRZYCHODU o koszty UZYSKANIA przychodu
-  (art. 7 — CHARAKTERYSTYCZNE dla podatku RYCZAŁTOWEGO/przychodowego,
-  nie DOCHODOWEGO sensu stricto, mimo terminologicznego UŻYCIA słowa
-  "dochód")
+  podstawa jest
+  RYCZAŁTOWA (art. 4), niezależna od rzeczywistych przychodów i kosztów;
+  dochodu tego nie łączy się z innymi dochodami podatnika (art. 7 ust. 1)
   ⭐ STAWKA SZCZEGÓLNA 15% (art. 8 ust. 1; ELI 2026-12-22, t.j. Dz.U. 2021 poz. 985): PRZYCHODY ze
   SPRZEDAŻY statków, W CZĘŚCI niewykorzystanej NA nabycie/remont/
   modernizację/przebudowę INNYCH statków, W okresie 3 LAT od dnia
   sprzedaży — OPODATKOWANE ryczałtowo 15% (ZAMIAST standardowej
   stawki 19%) — TERMIN wpłaty: DO 20. dnia miesiąca NASTĘPUJĄCEGO po
-  miesiącu, W którym UPŁYNĄŁ termin DO wydatkowania (LUB w KTÓRYM
-  dokonano wydatku NA inne cele PRZED upływem 3 lat)
+  miesiącu, W którym UPŁYNĄŁ termin DO wydatkowania (art. 8 ust. 2)
 
 WYBÓR OPODATKOWANIA — OŚWIADCZENIE (art. 9): wybór NASTĘPUJE przez
   ZŁOŻENIE oświadczenia (formularz PT-1) DO organu podatkowego
@@ -295,8 +312,8 @@ WYBÓR OPODATKOWANIA — OŚWIADCZENIE (art. 9): wybór NASTĘPUJE przez
   sprzedaży detalicznej (Część E) — SPRAWDŹ aktualność DECYZJI KE
   przy konkretnej SPRAWIE
 
-⭐⭐⭐ OKRES ZWIĄZANIA WYBOREM — 10 LAT (art. 10, ✅ ZWERYFIKOWANE
-  BEZPOŚREDNIO w sip.lex.pl): przedsiębiorca ŻEGLUGOWY podlega
+⭐⭐⭐ OKRES ZWIĄZANIA WYBOREM — 10 LAT (art. 10 ust. 1 t.j.; po nowelizacji
+  2026/1079 — okres z oświadczenia, min. 5 lat, od daty z art. 8 noweli): przedsiębiorca ŻEGLUGOWY podlega
   opodatkowaniu PODATKIEM tonażowym PRZEZ okres OPODATKOWANIA 10 LAT
   — W tym okresie NIE JEST możliwa ZMIANA formy opodatkowania. ⭐
   NAJDŁUŻSZY okres związania WYBOREM spośród wszystkich MECHANIZMÓW
@@ -322,7 +339,7 @@ OBOWIĄZKI SPRAWOZDAWCZE I TERMINY PŁATNOŚCI:
     rok PODATKOWY — DO 31 STYCZNIA roku następnego
   □ obowiązek PROWADZENIA odrębnego wykazu ŚRODKÓW trwałych oraz
     wartości NIEMATERIALNYCH i prawnych ZWIĄZANYCH z działalnością
-    opodatkowaną TYM podatkiem (art. 6) — DLA spółki cywilnej/jawnej
+    opodatkowaną TYM podatkiem (art. 7 ust. 2) — DLA spółki cywilnej/jawnej
     niebędącej podatnikiem CIT, wykaz PROWADZI sama spółka
   □ obowiązek ZAWIADOMIENIA organu O zmianach danych Z oświadczenia w
     TERMINIE do 20. dnia MIESIĄCA następującego po miesiącu ZMIANY
@@ -374,13 +391,14 @@ PRZEDMIOT: napoje z DODATKIEM:
   — wprowadzane na rynek KRAJOWY. Definicja "napoju" obejmuje też
   SYROP będący środkiem spożywczym (PKWiU 10.32, 10.89, dział 11).
 
-WYŁĄCZENIA PRZEDMIOTOWE (art. 12a ust. 1 pkt wyłączeń — katalog
-  potwierdzony w 3+ źródłach): wyroby MEDYCZNE w rozumieniu art. 2
-  pkt 1 rozp. UE 2017/745; napoje z zawartością NATURALNEGO soku
-  owocowego/warzywnego/owocowo-warzywnego POWYŻEJ 20%, jeśli zawartość
+WYŁĄCZENIA PRZEDMIOTOWE (art. 12b ust. 2): wyroby MEDYCZNE w rozumieniu art. 2
+  pkt 1 rozp. UE 2017/745; suplementy diety; żywność specjalnego
+  przeznaczenia medycznego i preparaty dla niemowląt; wyroby akcyzowe;
+  napoje, w których udział masowy soku owocowego/warzywnego/owocowo-
+  warzywnego wynosi CO NAJMNIEJ 20% składu surowcowego, jeśli zawartość
   cukrów ≤5 g/100 ml; roztwory węglowodanowo-elektrolitowe o zawartości
-  cukrów ≤5 g/100 ml; wyroby na bazie MLEKA i jego przetwory (jogurty,
-  maślanki, kefiry, mleko zsiadłe); substancje słodzące/kofeina
+  cukrów ≤5 g/100 ml; wyroby, w których MLEKO lub jego przetwory są na
+  PIERWSZYM miejscu w wykazie składników; substancje słodzące/kofeina
   WYSTĘPUJĄCE NATURALNIE (np. kofeina naturalnie zawarta w kawie) —
   opłata dotyczy DODATKU, nie naturalnej obecności substancji
   (potwierdzone też w orzecznictwie sądowo-administracyjnym — patrz
@@ -398,6 +416,10 @@ STRUKTURA OPŁATY — SUMA TRZECH SKŁADNIKÓW (stawki AKTUALNE na
     zawiera DODATEK kofeiny LUB tauryny (niezależnie od pozostałych
     dwóch składników)
   □ PUŁAP MAKSYMALNY: opłata łączna NIE MOŻE przekroczyć 1,2 zł/l
+  ⭐ WYJĄTEK (art. 12f ust. 7): napoje z min. 20% soku i roztwory
+    węglowodanowo-elektrolitowe, gdy mają POWYŻEJ 5 g cukrów/100 ml —
+    tylko część ZMIENNA, bez stałej 0,50 zł/l; cukry zaokrągla się w górę
+    do pełnego grama (ust. 5)
 
 ⚠️ PROJEKT PODWYŻKI — AKTUALNY STATUS (na 12.08.2026): Ministerstwo
   Finansów i Gospodarki przygotowało NOWY projekt nowelizacji
@@ -417,16 +439,22 @@ STRUKTURA OPŁATY — SUMA TRZECH SKŁADNIKÓW (stawki AKTUALNE na
   (Rada Ministrów ma się nim zająć w III kw. 2026), NIE trafił jeszcze
   do Sejmu — STAWKI OBECNE (0,50/0,05/0,10, pułap 1,2 zł/l) POZOSTAJĄ
   W MOCY. ⛔ Sprawdź AKTUALNY etap procesu legislacyjnego (sejm.gov.pl,
-  RCL) przed każdą poradą dot. przyszłych okresów rozliczeniowych —
+  RCL) przed każdą poradą dot. przyszłych okresów rozliczeniowych
+  (ELI 2026-12-23: po t.j. 2026/149 ogłoszono tylko zmianę art. 8b —
+  Dz.U. 2026 poz. 1004; art. 12a–12k bez zmian) —
   temat wybitnie aktywny legislacyjnie.
 
 OBOWIĄZEK PODATKOWY: powstaje z dniem WPROWADZENIA na rynek krajowy
   napoju objętego opłatą.
 
-PODMIOT ZOBOWIĄZANY: podmiot SPRZEDAJĄCY napoje do PIERWSZEGO punktu
-  sprzedaży DETALICZNEJ — a więc zwykle producent, podmiot dokonujący
-  wewnątrzwspólnotowego nabycia lub importer, NIE ostateczny sprzedawca
-  detaliczny (chyba że sam jest jednocześnie producentem/importerem).
+PODMIOT ZOBOWIĄZANY: producent, podmiot dokonujący WNT lub importer —
+  sprzedający napoje do punktów sprzedaży detalicznej albo sam prowadzący
+  sprzedaż detaliczną (art. 12d ust. 1 pkt 1).
+  ⭐ ZAMAWIAJĄCY (np. sieć z marką własną), gdy skład napoju jest elementem
+  umowy z producentem — wtedy opłata obciąża WYŁĄCZNIE jego (ust. 1 pkt 2,
+  ust. 2), a producent zgłasza umowę organowi najpóźniej w dniu powstania
+  obowiązku zapłaty (ust. 3). Przy sprzedaży podmiotowi prowadzącemu
+  zarazem hurt i detal płaci sprzedający mu, od całości (art. 12e ust. 3).
   Jeżeli opłata została już RAZ pobrana od danego napoju na wcześniejszym
   etapie obrotu, KOLEJNY podmiot w łańcuchu (dalsza sprzedaż/wprowadzenie
   na rynek TYCH SAMYCH napojów) NIE płaci opłaty ponownie ani nie
@@ -440,18 +468,16 @@ TRYB I TERMIN: podmiot zobowiązany SKŁADA informację (bez wezwania
   pomyłki przy wielotorowym rozliczaniu tego samego miesiąca różnymi
   daninami, sprawdź kalendarz łącznie.
 
-SANKCJA ZA BRAK TERMINOWEJ ZAPŁATY: w razie NIEDOKONANIA opłaty w
-  terminie, organ właściwy USTALA, w drodze DECYZJI, DODATKOWĄ opłatę
-  w wysokości odpowiadającej 50% kwoty należnej opłaty (sankcja
-  administracyjna, niezależna od odpowiedzialności karnoskarbowej,
-  jeśli zaistnieją jej przesłanki — sprawdź zbieg z KKS w konkretnej
-  sprawie).
+SANKCJA ZA BRAK TERMINOWEJ ZAPŁATY (art. 12i): organ w drodze DECYZJI
+  ustala DODATKOWĄ opłatę DO 50% kwoty niewpłaconej lub zaniżonej
+  (ust. 1, 1b) — wysokość podlega miarkowaniu (ust. 1c); DO 25%, gdy
+  w 14 dni po zakończeniu kontroli podatkowej podmiot złoży informację/
+  korektę i zapłaci z odsetkami (ust. 1a). Dalsze wyłączenia (m.in.
+  zapłata przed kontrolą, odpowiedzialność karnoskarbowa osoby
+  fizycznej) — ust. 1d.
 
-ORGAN WŁAŚCIWY: naczelnik urzędu skarbowego właściwy analogicznie do
-  zasad ogólnych — ⚠️ [NIEWERYFIKOWANE W PEŁNI] dokładna właściwość
-  miejscowa NIE była przedmiotem odrębnej, pogłębionej weryfikacji w
-  tej sesji; przy konkretnej sprawie potwierdź wprost z art. 12g
-  ustawy i/lub biznes.gov.pl.
+ORGAN WŁAŚCIWY: naczelnik urzędu skarbowego według miejsca zamieszkania
+  albo siedziby podmiotu obowiązanego do zapłaty (art. 12e ust. 5).
 
 ORZECZNICTWO: sądy administracyjne (potwierdzenie w źródle EY Polska,
   2026) akcentują, że opłata NIE MOŻE dotyczyć cukrów WYSTĘPUJĄCYCH
@@ -463,9 +489,8 @@ ORZECZNICTWO: sądy administracyjne (potwierdzenie w źródle EY Polska,
   zamiast cytować z tej ogólnej wzmianki.
 
 CEL: instrument POLITYKI ZDROWOTNEJ (ograniczenie spożycia cukru), nie
-  wyłącznie fiskalny — 96,5% dodatkowych wpływów z planowanej podwyżki
-  ma zasilić NFZ (wg uzasadnienia projektu UD417); również obecne
-  wpływy częściowo kierowane do NFZ.
+  wyłącznie fiskalny — 96,5% opłaty i opłaty dodatkowej to przychód NFZ,
+  3,5% — dochód budżetu państwa (art. 12c ust. 1, obowiązujący).
 ```
 
 ---
@@ -492,11 +517,10 @@ PODSTAWA: ustawa z 6.07.2016 r. o podatku od sprzedaży detalicznej.
   Komisja Europejska wszczęła postępowanie, uznając przepisy za
   niedozwoloną pomoc publiczną (zarzut: kwota wolna faworyzuje
   mniejsze sklepy) → pobór WIELOKROTNIE zawieszany (kolejne
-  przedłużenia do 1.07.2020, potem do 1.01.2021) → TSUE w wyroku z
-  16.05.2019 r. (sygn. T-836/16 i T-624/17) STWIERDZIŁ NIEWAŻNOŚĆ
-  decyzji KE → opinia rzecznik generalnej TSUE Juliane Kokott z
-  15.10.2020 r. (sygn. C-562/19 P) potwierdziła brak naruszenia
-  prawa UE → MF OSTATECZNIE POTWIERDZIŁO brak dalszych prac nad
+  przedłużenia do 1.07.2020, potem do 1.01.2021) → SĄD (UE) wyrokiem z
+  16.05.2019 r. (T-836/16 i T-624/17) STWIERDZIŁ NIEWAŻNOŚĆ decyzji KE
+  → TSUE (wielka izba) wyrokiem z 16.03.2021 r. (C-562/19 P)
+  ODDALIŁ odwołanie Komisji → wcześniej MF OSTATECZNIE POTWIERDZIŁO brak dalszych prac nad
   przedłużeniem zawieszenia → pobór ruszył OD 1.01.2021 R. i trwa
   BEZ PRZERWY do dziś (12.08.2026) — BRAK jakichkolwiek sygnałów o
   kolejnym zawieszeniu w żadnym z 8+ przeszukanych źródeł.
@@ -509,16 +533,22 @@ PRZEDMIOT I PODMIOT (uzupełnione, potwierdzone w 3+ źródłach):
   □ Podatnikami są: osoby prawne, osoby fizyczne, jednostki
     organizacyjne bez osobowości prawnej — DOKONUJĄCE w ramach
     działalności gospodarczej ODPŁATNEGO ZBYCIA towarów NA RZECZ
-    konsumentów (art. 5 ustawy)
+    konsumentów (art. 3 pkt 4–5, art. 4 ustawy)
   □ "Konsument" w rozumieniu tej ustawy = osoba fizyczna
     NIEPROWADZĄCA działalności gospodarczej ORAZ osoba fizyczna
     prowadząca działalność gospodarczą, JEŻELI nabywa towary NA CELE
     NIEZWIĄZANE z tą działalnością (a więc pojęcie SZERSZE niż
     "konsument" z art. 22¹ KC — obejmuje też przedsiębiorców
-    kupujących prywatnie)
+    kupujących prywatnie), a także ROLNIK RYCZAŁTOWY
   □ Sprzedaż WYŁĄCZNIE na rzecz przedsiębiorców (B2B) oraz sprzedaż
     USŁUG NIE podlega temu podatkowi
-  □ Sprzedaż WYSYŁKOWA spoza terytorium RP — poza zakresem ustawy
+  □ Sprzedaż NA ODLEGŁOŚĆ (internetowa, wysyłkowa), także krajowa — poza
+    zakresem: ustawa obejmuje tylko umowy zawarte w LOKALU lub POZA
+    LOKALEM przedsiębiorstwa w rozumieniu ustawy o prawach konsumenta
+    (art. 3 pkt 5)
+  □ WYŁĄCZENIA (art. 7): m.in. energia, gaz ziemny, ciepło i woda z sieci,
+    paliwa stałe, gaz i oleje opałowe, refundowane leki, żywność
+    specjalnego przeznaczenia i wyroby medyczne
   □ Kategoria przychodu jest SZEROKA: obejmuje też zaliczki, raty,
     przedpłaty, zadatki otrzymane PRZED wydaniem towaru
 
@@ -560,11 +590,9 @@ ORGAN WŁAŚCIWY (właściwość miejscowa, potwierdzona wprost w
   □ jeżeli właściwości NIE MOŻNA ustalić wg powyższych zasad →
     również Naczelnik Drugiego US Warszawa-Śródmieście
 
-⚠️ TEMAT AKTYWNY W PRAKTYCE GAAR: Szef KAS w opinii o unikaniu
-  opodatkowania z 17.04.2025 r. (sygn. DKP1.8082.6.2024, dot.
-  fundacji rodzinnej) uznał za sztuczne unikanie opodatkowania m.in.
-  PSD obok CIT/PIT — sygnał, że organy TRAKTUJĄ ten podatek jako
-  pełnoprawny element analizy GAAR, nie marginalny formalny obowiązek.
+⛔ Informacja Szefa KAS o odmowie wydania opinii zabezpieczającej
+  DKP1.8082.6.2024 (fundacja rodzinna) NIE dotyczy tego podatku: skrót
+  „PSD” oznacza w niej podatek OD SPADKÓW I DAROWIZN — nie powołuj.
 ```
 
 ---
@@ -591,7 +619,8 @@ STAWKA (art. 8): 60% podstawy; podatnik niewytwarzający paliw (tylko obrót z z
   kapitałowe (CIT) / zysku netto, przypadającego proporcjonalnie na rok podatkowy.
 ZALICZKI (art. 9): miesięczne, narastająco, do 25. dnia następnego miesiąca; pierwsza
   za 1.03–31.10.2026 (płatna do 25.11.2026). Zeznanie i dopłata: do 31.12.2027.
-  Nadpłata: zwrot w 3 mies. od zeznania (2 mies. od wniosku z korektą).
+  Nadpłata: zwrot w 3 mies. od zeznania (2 mies. od wniosku z korektą,
+  nie wcześniej niż 3 mies. od zeznania).
 KUP: podatek NIE jest kosztem uzyskania przychodów — art. 52zu PIT, art. 38zb CIT.
 AKCYZA (art. 11): MF może rozporządzeniem obniżać stawki akcyzy na paliwa (art. 89 ust. 1
   pkt 2, 6, 8 u.p.a.) do końca roku podatkowego (31.03.2027).
@@ -602,8 +631,8 @@ AKCYZA (art. 11): MF może rozporządzeniem obniżać stawki akcyzy na paliwa (a
 ## CHECKLIST ZBIORCZY — KIEDY SPRAWDZIĆ KTÓRY PODATEK SEKTOROWY
 
 ```
-□ Klient jest BANKIEM/SKOK/zakładem ubezpieczeń o dużej sumie aktywów
-  (blisko progu 2-4 mld zł) → sprawdź podatek bankowy
+□ Klient jest BANKIEM/SKOK (próg 4 mld zł), zakładem ubezpieczeń (2 mld zł)
+  albo INSTYTUCJĄ POŻYCZKOWĄ (200 mln zł aktywów) → sprawdź podatek bankowy
 □ Klient prowadzi/planuje działalność HAZARDOWĄ (kasyno, zakłady
   wzajemne, automaty, loterie) → sprawdź RÓWNOLEGLE podatek od gier
   (stawki 2,5%-50% zależnie od typu, Część B) ORAZ wymóg koncesji
@@ -611,8 +640,8 @@ AKCYZA (art. 11): MF może rozporządzeniem obniżać stawki akcyzy na paliwa (a
   pieniężne za działalność bez zezwolenia
 □ Klient jest ARMATOREM MORSKIM (statki >100 GT) → rozważ opcjonalny
   podatek tonażowy (stawka 19%, Część C) jako alternatywę dla CIT —
-  ⭐ PAMIĘTAJ o 10-LETNIM okresie związania wyborem, najdłuższym w
-  systemie — wymaga szczególnie starannej kalkulacji opłacalności
+  ⭐ PAMIĘTAJ o 10-LETNIM okresie związania wyborem (po nowelizacji 2026/1079
+  min. 5 lat — zależnie od decyzji KE) — wymaga szczególnie starannej kalkulacji opłacalności
 □ Klient PRODUKUJE/IMPORTUJE/SPRZEDAJE napoje słodzone → sprawdź
   opłatę cukrową (stawki 0,50 zł/l + 0,05 zł/g + 0,10 zł/l za
   kofeinę/taurynę, pułap 1,2 zł/l, Część D)
@@ -686,6 +715,5 @@ na isap.sejm.gov.pl.
   zgodne co do formularza PSD-1, terminu 25. dnia, stawek progresywnych
 - podatki.biz — potwierdza definicję "konsumenta" na potrzeby ustawy
   (szerszą niż art. 22¹ KC) oraz wyłączenie sprzedaży wysyłkowej/usług
-- kpmg.com (podsumowanie tygodnia 05/2025) — potwierdza aktywne
-  wykorzystanie PSD jako elementu analizy GAAR (opinia Szefa KAS
-  DKP1.8082.6.2024)
+- eureka.mf.gov.pl — DKP1.8082.6.2024 (odmowa opinii zabezpieczającej):
+  dotyczy podatku od spadków i darowizn, nie sprzedaży detalicznej

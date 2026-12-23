@@ -87,7 +87,11 @@ Właściwości złoża — z dokumentacji geologicznej lub geologiczno-inwestycy
 - **Kwalifikowane nakłady inwestycyjne — miedź i srebro** (art. 10b ust. 1): odliczenie
   **40 %** nakładów (środki trwałe, WNiP, utrzymanie środka trwałego — art. 10b ust. 2)
   związanych z przedsięwzięciami inwestycyjnymi z art. 10b ust. 3; kolejność chronologiczna
-  (ust. 4); limit **30 %** podatku za dany miesiąc (ust. 6); księgi przechowywane **15 lat** (ust. 12). Podmioty przed powstaniem obowiązku
+  (ust. 4); limit **30 %** podatku za dany miesiąc (ust. 6);
+  reszta w kolejnych miesiącach, nie dłużej niż **15 lat** od końca roku poniesienia (ust. 5);
+  utrata odliczenia i doliczenie go do podatku, gdy w ciągu **10 lat** zobowiązanie umorzono,
+  przedawniło się albo nakład zwrócono lub pokryto z bezzwrotnego wsparcia (ust. 8), a także przy zbyciu
+  składnika lub oddaniu go do używania innemu podmiotowi (ust. 9); księgi przechowywane **15 lat** (ust. 12). Podmioty przed powstaniem obowiązku
   podatkowego — art. 10c.
 - **Przepisy przejściowe** (art. 5 ustawy `2025/1804`, poza t.j.): art. 10b–10c stosuje się do
   nakładów od **1.01.2026**; nakłady z lat 2026–2028 odlicza się najwcześniej od podatku za
@@ -101,7 +105,8 @@ Właściwości złoża — z dokumentacji geologicznej lub geologiczno-inwestycy
 | Obowiązek | Termin / forma | Podstawa |
 |---|---|---|
 | **deklaracja** do naczelnika US | miesięcznie, **do 25. dnia** miesiąca następującego po miesiącu powstania obowiązku; **wyłącznie elektronicznie** | art. 14 ust. 1 pkt 1, ust. 1a |
-| **zapłata** podatku (samoobliczenie) | jw., na rachunek właściwego US | art. 14 ust. 1 pkt 2 |
+| **zapłata** podatku (samoobliczenie) | jw., na rachunek **Pierwszego Urzędu Skarbowego w Bydgoszczy** (cały kraj; § 4 rozporządzenia `2025/1850`), nie urzędu, do którego składa się deklarację | art. 14 ust. 1 pkt 2 |
+| **informacja o kwalifikowanych nakładach** — podmiot z koncesją, jeszcze niebędący podatnikiem (art. 10c ust. 1) | do **25 stycznia** za poprzedni rok, bez wezwania, elektronicznie; gdy w ciągu roku stał się podatnikiem — do 25. dnia następnego miesiąca | art. 10c ust. 9, 11 |
 | pomiary dzienne (urobek, koncentrat, zawartość Cu; próbki Ag, rozliczane miesięcznie) | przyrządy pod prawną kontrolą metrologiczną; metodyki zatwierdzone przez krajową jednostkę akredytującą | art. 15 |
 | pomiary gazu i ropy | w chwili wprowadzenia do sieci albo załadunku | art. 15a |
 | ewidencja pomiarów | przechowywanie **do upływu przedawnienia** zobowiązania | art. 16 ust. 3 |
@@ -112,7 +117,10 @@ według **siedziby** (osoby prawne i jednostki) albo **miejsca zamieszkania** (o
 (art. 11 ust. 1); dla podmiotów z art. 10c — art. 11 ust. 1a. Konkretne urzędy — rozporządzenie
 z art. 11 ust. 3 — rozporządzenie MFiG z 22.12.2025 w sprawie właściwości urzędów skarbowych
 i izb administracji skarbowej w sprawie podatku od wydobycia niektórych kopalin
-(`Dz.U. 2025 poz. 1850`, w życie 1.01.2026; ✅ status z ELI, treść — odczyt przy sprawie).
+(`Dz.U. 2025 poz. 1850`, w życie 1.01.2026): **miedź i srebro oraz podmioty z art. 10c** — dla
+całego kraju Naczelnik US w **Legnicy** i Dyrektor IAS we **Wrocławiu** (§ 1); gaz i ropa — wykaz
+w załączniku (§ 2; województwo małopolskie od 27.11.2026: US Kraków-Nowa Huta, `Dz.U. 2026 poz. 1493`);
+gdy właściwości nie da się ustalić — § 3.
 Wzór deklaracji — rozporządzenie z art. 14 ust. 2 (ostatnia zmiana: `Dz.U. 2025 poz. 1856`).
 Rejestr podatników — właściwy naczelnik US (art. 13).
 Postępowanie — Ordynacja podatkowa (`mod-OP-ordynacja-podatkowa`; terminy — `prawo-polskie-v2/krajowe/shared/terminy.md`).

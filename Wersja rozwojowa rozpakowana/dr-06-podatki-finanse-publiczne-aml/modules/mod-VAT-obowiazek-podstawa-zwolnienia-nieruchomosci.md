@@ -72,7 +72,9 @@ okresie rozliczeniowym wykazać podatek NALEŻNY)
     NIE później NIŻ 15. dnia MIESIĄCA następującego PO upływie
     okresu rozliczeniowego (LUB po otrzymaniu ZALICZKI w trakcie
     okresu) — POTWIERDZONE interpretacją KIS Z 3.06.2025 (sygn.
-    0111-KDIB3-1.4012.212.2025.7.KO)
+    0111-KDIB3-1.4012.212.2025.7.KO); ⚠️ NIE dotyczy usług z art. 19a
+    ust. 5 pkt 4 (najem, stała obsługa prawna i biurowa, ochrona, media):
+    tam termin faktury upływa z TERMINEM PŁATNOŚCI (art. 106i ust. 3 pkt 4)
 
 ⭐⭐⭐ ZALICZKI, ZADATKI, PRZEDPŁATY (ust. 8) — ZASADA I WYJĄTEK:
   □ ZASADA: JEŻELI PRZED dokonaniem dostawy/wykonaniem usługi
@@ -92,11 +94,13 @@ okresie rozliczeniowym wykazać podatek NALEŻNY)
     ⚠️ POTWIERDZONE liniami ORZECZNICZYMI WSA Kraków (I SA/Kr
     528/16) i NSA (3.08.2018, I FSK 1842/16, najem): SAMO ustalenie W umowie terminu
     zapłaty ZALICZKI ANI jej FAKTYCZNA zapłata NIE powoduje
-    powstania obowiązku — TYLKO wystawienie FAKTURY
+    powstania obowiązku — TYLKO wystawienie FAKTURY, a przy jej braku
+    lub opóźnieniu UPŁYW terminu jej wystawienia (ust. 7)
     → ⭐ PRAKTYCZNA DONIOSŁOŚĆ dla PRAKTYKI kancelaryjnej: umowy O
       stałą OBSŁUGĘ prawną Z miesięcznym RYCZAŁTEM należą DO tej
       kategorii — otrzymanie ZALICZKI od klienta NIE generuje
-      obowiązku, DOPÓKI nie wystawiono FAKTURY
+      obowiązku, DOPÓKI nie wystawiono FAKTURY — ⛔ najpóźniej jednak
+      z upływem TERMINU PŁATNOŚCI (ust. 7 w zw. z art. 106i ust. 3 pkt 4)
 
 ⭐⭐ SZCZEGÓLNE MOMENTY (ust. 5) — NAJWAŻNIEJSZE PRZYPADKI:
   □ pkt 1 — Z chwilą OTRZYMANIA całości/części ZAPŁATY: komis
@@ -119,7 +123,8 @@ okresie rozliczeniowym wykazać podatek NALEŻNY)
   □ pkt 4 — MEDIA (energia, gaz, woda, ŚCIEKI), usługi TELEKOMUNIKACYJNE i USŁUGI ciągłe
     wymienione WYŻEJ (najem, ochrona itd.) — obowiązek Z chwilą
     WYSTAWIENIA faktury (POWIĄZANE z wyjątkiem OD zaliczek, ust. 8,
-    opisanym wyżej)
+    opisanym wyżej); brak faktury LUB opóźnienie → z upływem terminu
+    płatności (ust. 7 obejmuje pkt 3 I pkt 4; art. 106i ust. 3 pkt 4)
 
 ⏳ OD 1.01.2027: art. 19a ust. 5 pkt 1 lit. ba — usługi świadczone z
   nakazu organu władzy publicznej LUB z mocy prawa za odszkodowaniem:
@@ -136,8 +141,9 @@ okresie rozliczeniowym wykazać podatek NALEŻNY)
 
 ⭐ WNT, WDT, IMPORT TOWARÓW — ODESŁANIE: momenty SZCZEGÓLNE DLA tych
   kategorii transakcji SĄ uregulowane ODRĘBNIE (art. 20 dla WNT/WDT —
-  patrz sekcja "WNT I IMPORT USŁUG" wyżej w TYM module, gdzie OPISANO
-  termin 15. dnia miesiąca NASTĘPUJĄCEGO po dostawie).
+  chwila WYSTAWIENIA faktury, nie później niż 15. dnia miesiąca
+  NASTĘPUJĄCEGO po miesiącu dostawy; sekcja "WNT I IMPORT USŁUG" jest
+  w `vat-podatek-od-towarow-i-uslug/part-03-bialalista-wnt-oss-wis-grupaVAT.md`).
 
   ✅ **ZWERYFIKOWANE (2026-08-19, F-35) — art. 19a ust. 9-11 dla importu
   towarów, PEŁNA treść aktualnej numeracji (Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09) t.j.):**
@@ -149,9 +155,10 @@ okresie rozliczeniowym wykazać podatek NALEŻNY)
     uszlachetniania czynnego** (zgodnie z art. 324 rozporządzenia
     wykonawczego UE 2015/2447 do unijnego kodeksu celnego) — NIE z
     chwilą powstania długu celnego jak w zasadzie ogólnej. ⭐ To
-    KLUCZOWA różnica: przy uszlachetnianiu czynnym dług celny może w
-    ogóle NIE powstać (towar wraca poza UE po przetworzeniu), więc
-    ustawodawca powiązał obowiązek podatkowy z odrębnym zdarzeniem
+    KLUCZOWA różnica: art. 324 obejmuje przypadki szczególne
+    uznawane ZA powrotny wywóz (m.in. dostarczenie statku powietrznego),
+    w których towar może zostać w UE bez długu celnego — NIE każdy
+    faktyczny wywóz poza UE; ustawodawca powiązał obowiązek podatkowy z odrębnym zdarzeniem
     (zamknięciem procedury), nie z długiem celnym.
   - **Ust. 11 (PROCEDURY Z OPŁATAMI WYRÓWNAWCZYMI, BEZ DŁUGU CELNEGO):**
     dla procedur: składu celnego, odprawy czasowej z całkowitym
@@ -182,8 +189,8 @@ Checklist praktyczny:
   RÓŻNE traktowanie na gruncie ust. 3–4
 □ Przy OTRZYMANEJ zaliczce — czy ŚWIADCZENIE, którego DOTYCZY,
   znajduje SIĘ na LIŚCIE wyjątków ust. 5 pkt 4 (media, NAJEM, ochrona
-  itd.) — JEŚLI tak, obowiązek POWSTAJE dopiero PRZY wystawieniu
-  faktury, NIE przy wpłacie
+  itd.) — JEŚLI tak, obowiązek POWSTAJE PRZY wystawieniu faktury, NIE
+  przy wpłacie, a bez faktury — z upływem terminu płatności (ust. 7)
 □ Przy USŁUGACH budowlanych — czy FAKTURA została wystawiona W
   terminie (art. 106i ust. 3–4) — PRZY opóźnieniu obowiązek I TAK
   powstaje Z upływem tego TERMINU (nie można GO odroczyć przez
@@ -370,8 +377,9 @@ zidentyfikowanej w audycie pokrycia DR-06 (dotąd CAŁKOWICIE nieobecne
     obrotu a ZWRÓCONYMI w danym roku (kwota różnicy ZAWIERA podatek);
     rozliczenie w deklaracji za PIERWSZY okres NASTĘPNEGO roku —
     MECHANIZM roczny, ODRĘBNY od zasady
-    "dzień PO terminie zwrotu" opisanej wyżej — ⚠️ TA regulacja jest
-    ŚWIEŻA (weszła w życie w TRAKCIE bieżącej sesji audytowej) —
+    "dzień PO terminie zwrotu" opisanej wyżej; stawka — właściwa dla
+    PRODUKTU w opakowaniu, z ostatniego dnia roku (art. 41 ust. 14i, od
+    1.12.2026, Dz.U. 2026 poz. 1270) — ⚠️ regulacja od 1.01.2025 —
     SPRAWDŹ aktualne brzmienie PRZY sprawach Z branży NAPOJOWEJ/
     systemu kaucyjnego
 
@@ -390,17 +398,18 @@ zidentyfikowanej w audycie pokrycia DR-06 (dotąd CAŁKOWICIE nieobecne
       wartość celna + cło, które BYŁOBY należne, gdyby towar był objęty
       procedurą dopuszczenia do obrotu (+ akcyza).
     - **Ust. 3a (uszlachetnianie CZYNNE z art. 324 rozp. 2015/2447):**
-      WYŁĄCZNIE wartość celna (bez dodawania cła — bo w tej procedurze
-      cło zwykle nie jest wymierzane w standardowy sposób).
+      wartość celna BEZ cła (+ akcyza, jeśli towar akcyzowy); koszty
+      dodatkowe z ust. 4 i należności z ust. 6 dolicza się także tutaj.
     - **Ust. 4 (koszty dodatkowe):** DOLICZA się prowizje, opakowania,
       transport, ubezpieczenie — O ILE NIE zostały już wliczone do
       wartości celnej, PONIESIONE do PIERWSZEGO miejsca przeznaczenia
-      na terytorium kraju.
+      na terytorium kraju, a także do innego miejsca przeznaczenia w UE,
+      jeżeli jest znane w chwili importu.
     - **Ust. 6:** DOLICZA się także inne należności wymagane przez organy
       celne z tytułu importu.
     ⭐⭐ **Praktyczna pułapka:** ust. 3a (uszlachetnianie czynne) jest
     WYJĄTKIEM od reguły "wartość celna + cło" — TU cła się NIE dodaje,
-    tylko sama wartość celna. Pomylenie z zasadą ogólną (ust. 1) prowadzi
+    ale akcyzę oraz pozycje z ust. 4 i 6 — TAK. Pomylenie z zasadą ogólną (ust. 1) prowadzi
     do zawyżenia podstawy opodatkowania. Potwierdzone w 6+ zgodnych
     źródłach: lexlege.pl, sip.lex.pl, mddp.pl, ifirma.pl, gofin.pl,
     izbapodatkowa.pl.
@@ -409,8 +418,12 @@ zidentyfikowanej w audycie pokrycia DR-06 (dotąd CAŁKOWICIE nieobecne
     lub zwiększa wartość CELNĄ importowanego towaru (ust. 1); dostawa z
     art. 17 ust. 1 pkt 5 z montażem, gdy podatek pobrano w całości z
     tytułu importu (ust. 2)
-  □ art. 32 — SZACOWANIE podstawy PRZEZ organ PODATKOWY przy
-    powiązaniach MIĘDZY stronami transakcji WPŁYWAJĄCYCH na CENĘ
+  □ art. 32 — określenie podstawy PRZEZ organ PODATKOWY wg WARTOŚCI
+    RYNKOWEJ: powiązania MUSZĄ wpływać na wynagrodzenie, a ponadto
+    (ust. 1 pkt 1–3) cena zaniżona i nabywca BEZ pełnego prawa do
+    odliczenia ALBO dostawca bez pełnego prawa (cena zaniżona przy
+    dostawie zwolnionej lub cena zawyżona); NIE stosuje się przy
+    uprzednim porozumieniu cenowym (ust. 5)
     (odesłanie do CEN transferowych — ⭐ POWIĄZANIE Z mod-CIT,
     sekcja cen TRANSFEROWYCH, jeśli ISTNIEJE)
 
@@ -447,8 +460,8 @@ wzmianką przy VAT marża — połączone W jedną sekcję, bo NIERUCHOMOŚCI
 są NAJWAŻNIEJSZYM praktycznie podzbiorem zwolnień przedmiotowych)
 
 ```
-⭐⭐ ROZRÓŻNIENIE od zwolnienia PODMIOTOWEGO (art. 113, opisanego
-  wyżej): zwolnienie PRZEDMIOTOWE zależy OD rodzaju czynności, NIE od
+⭐⭐ ROZRÓŻNIENIE od zwolnienia PODMIOTOWEGO (art. 113 —
+  `mod-VAT-miejsce-swiadczenia-zwolnienia`): zwolnienie PRZEDMIOTOWE zależy OD rodzaju czynności, NIE od
   wysokości OBROTU — status podatnika (mały/duży) NIE ma znaczenia —
   podatnik NIE wybiera zwolnienia przedmiotowego DOBROWOLNIE (poza
   wyjątkami Z opcją opodatkowania, patrz NIŻEJ) — STOSUJE się je
@@ -467,10 +480,14 @@ są NAJWAŻNIEJSZYM praktycznie podzbiorem zwolnień przedmiotowych)
     kryteria, W praktyce RZADKO stosowane przy zbywaniu NIERUCHOMOŚCI
   □ pkt 9-10a — DOSTAWA nieruchomości — patrz ROZBUDOWANA sekcja
     niżej
-  □ pkt 17-41 — KATALOG opisowy (wprowadzony NOWELIZACJĄ od
+  □ pkt 4–8, 12 i 17–41 — KATALOG opisowy (wprowadzony NOWELIZACJĄ od
     1.01.2011): usługi POCZTOWE powszechne, FINANSOWE (kredyty,
     pożyczki, gwarancje, TRANSAKCJE płatnicze, obrót WALUTAMI,
-    zarządzanie FUNDUSZAMI), UBEZPIECZENIOWE i reasekuracyjne,
+    zarządzanie FUNDUSZAMI), UBEZPIECZENIOWE i reasekuracyjne —
+    ⛔ zwolnienie z pkt 7, 12 i 37–41 NIE obejmuje ściągania długów
+    (w tym FACTORINGU), DORADZTWA ani LEASINGU (ust. 15); przy pkt 7, 12
+    i 38–41 podatnik może WYBRAĆ opodatkowanie usług dla podatników
+    (ust. 22),
     EDUKACYJNE (kształcenie W systemie oświaty, w TYM szkoły
     NIEPUBLICZNE wpisane DO ewidencji JST — pkt 26; nauczanie PRYWATNE
     świadczone PRZEZ nauczycieli, m.in. KOREPETYCJE — pkt 27; nauczanie
@@ -484,7 +501,10 @@ są NAJWAŻNIEJSZYM praktycznie podzbiorem zwolnień przedmiotowych)
     ludzkie ORGANY, znaczki POCZTOWE sprzedawane PO wartości
     nominalnej, złoto DLA Narodowego Banku Polskiego
   □ ⭐ NAJEM lokali MIESZKALNYCH na cele MIESZKANIOWE (pkt 36) —
-    ZWOLNIENIE OBLIGATORYJNE (bez opcji rezygnacji) — ⚠️ CZĘSTY
+    ZWOLNIENIE OBLIGATORYJNE (bez opcji rezygnacji), tylko NA WŁASNY
+    rachunek albo na rzecz społecznych agencji najmu; ⛔ NIE obejmuje
+    usług zakwaterowania z poz. 47 zał. nr 3 (PKWiU 55, m.in. najem
+    krótkotrwały; ust. 20) — ⚠️ CZĘSTY
     przedmiot SPORÓW co DO faktycznego CELU najmu (mieszkaniowy VS
     inny, np. najem NA rzecz firmy w celu ZAKWATEROWANIA pracowników
     — WYMAGA odrębnej weryfikacji CELU rzeczywistego użytku)
@@ -576,13 +596,15 @@ są NAJWAŻNIEJSZYM praktycznie podzbiorem zwolnień przedmiotowych)
     podstawy opodatkowania — GRUNT "dzieli byt PRAWNY" budynku:
     JEŻELI budynek KORZYSTA ze zwolnienia, ZWOLNIONA jest RÓWNIEŻ
     dostawa gruntu (I odwrotnie — PRZY opodatkowaniu budynku,
-    opodatkowany JEST też grunt)
+    opodatkowany JEST też grunt); wyjątek: oddanie gruntu w użytkowanie
+    WIECZYSTE z równoczesną dostawą budynku (art. 29a ust. 9)
   □ ⭐ DZIAŁKI NIEZABUDOWANE — odrębny reżim (art. 43 ust. 1 pkt 9):
     zwolniona jest DOSTAWA terenów NIEZABUDOWANYCH, INNYCH niż
     tereny BUDOWLANE — ⚠️ BRAK opcji rezygnacji Z tego zwolnienia
-    (w przeciwieństwie DO pkt 10) — DZIAŁKA budowlana (objęta
-    planem ZAGOSPODAROWANIA lub DECYZJĄ o warunkach zabudowy) jest
-    OPODATKOWANA obligatoryjnie, NIE zwolniona
+    (w przeciwieństwie DO pkt 10) — DZIAŁKA budowlana (grunt
+    PRZEZNACZONY pod zabudowę w planie miejscowym, a DOPIERO w braku
+    planu — zgodnie z decyzją o warunkach zabudowy; art. 2 pkt 33) NIE
+    korzysta ze zwolnienia z pkt 9; pozostaje sprawdzić pkt 2
 
 ⭐⭐ VAT A PCC — WZAJEMNA WYŁĄCZNOŚĆ (odesłanie do mod-ustawa-PCC-i-
   podatek-spadkow-darowizn):
@@ -592,7 +614,10 @@ są NAJWAŻNIEJSZYM praktycznie podzbiorem zwolnień przedmiotowych)
     VAT na PODSTAWIE pkt 10/10a (BEZ wyboru opcji opodatkowania) →
     NABYWCA płaci PCC (2% wartości RYNKOWEJ nieruchomości) — sprzedaż
     OPODATKOWANA VAT (w TYM PRZEZ wybór opcji Z ust. 10-11) → BRAK
-    PCC po stronie NABYWCY
+    PCC po stronie NABYWCY — ⛔ WYJĄTEK: SZÓSTY i każdy następny LOKAL
+    MIESZKALNY kupowany przez tego samego nabywcę w budynku lub budynkach
+    na jednej nieruchomości gruntowej → PCC 6% MIMO VAT (art. 2 pkt 4
+    lit. a i art. 7a ustawy o PCC)
   □ ⭐ PRAKTYCZNA DECYZJA biznesowa: WYBÓR opodatkowania VAT (zamiast
     zwolnienia) PRZENOSI ciężar Z jednorazowego PCC (2%, KOSZT
     bezzwrotny) NA VAT (23%, ALE PODLEGAJĄCY odliczeniu PRZEZ
@@ -605,13 +630,15 @@ są NAJWAŻNIEJSZYM praktycznie podzbiorem zwolnień przedmiotowych)
 
 ⭐ ODESŁANIE DO WIS: PRZY wątpliwości CO do zwolnienia KONKRETNEJ
   usługi (np. czy DANE świadczenie MIEŚCI się w kategorii
-  "EDUKACYJNej" lub "MEDYCZNEJ") — WIS (sekcja wyżej W tym module)
-  obejmuje RÓWNIEŻ zwolnienia, NIE tylko stawki obniżone
+  "EDUKACYJNej" lub "MEDYCZNEJ") — WIS (`mod-VAT-WIS-tryb-i-ochrona`) da
+  tylko KLASYFIKACJĘ na potrzeby innych przepisów (art. 42b ust. 4), NIE
+  rozstrzygnie o prawie do zwolnienia → w tym zakresie interpretacja
+  INDYWIDUALNA (art. 14b OP)
 
 Checklist praktyczny (nieruchomości):
 □ USTAL datę PIERWSZEGO zasiedlenia (art. 2 pkt 14) — sprawdź, czy
   budynek BYŁ kiedykolwiek ODDANY do użytkowania (najem, WŁASNA
-  działalność) — I czy PÓŹNIEJSZE ulepszenia PRZEKROCZYŁY 30%
+  działalność) — I czy PÓŹNIEJSZE ulepszenia wyniosły CO NAJMNIEJ 30%
   wartości POCZĄTKOWEJ (co "ODNAWIA" pierwsze zasiedlenie)
 □ POLICZ, czy od pierwszego ZASIEDLENIA do PLANOWANEJ dostawy minęły
   PEŁNE 2 LATA — jeśli TAK, zastosowanie ma PKT 10 (zwolnienie ZE
@@ -629,7 +656,8 @@ Checklist praktyczny (nieruchomości):
   kwalifikacji przez ORGAN (kto PONOSI dodatkowy VAT/PCC, korekta
   ceny)
 □ Czy TO nieruchomość ZABUDOWANA (pkt 10/10a) czy NIEZABUDOWANA (pkt
-  9) — RÓŻNE reżimy, przy DZIAŁCE budowlanej brak ZWOLNIENIA w ogóle
+  9) — RÓŻNE reżimy, przy DZIAŁCE budowlanej brak ZWOLNIENIA z pkt 9
+  (przeznaczenie wg planu, a w braku planu wg WZ — art. 2 pkt 33)
 
 ⚠️ Weryfikuj aktualne brzmienie art. 43 w ELI (RZĄD 1) — KATALOG jest
   OBSZERNY (ust. 1 ma KILKADZIESIĄT punktów) i BYŁ wielokrotnie
@@ -694,7 +722,9 @@ kancelaryjnej przy WINDYKACJI należności handlowych)
     deklaracji ZA ten okres wierzytelność NIE została uregulowana/
     zbyta — ⚠️ korekty NIE dokonuje SIĘ wstecznie za OKRES pierwotnego
     wykazania FAKTURY — WYŁĄCZNIE na BIEŻĄCO, w okresie SPEŁNIENIA
-    warunku 90 dni
+    warunku 90 dni; ⏳ mały podatnik na metodzie KASOWEJ — nie wcześniej
+    niż za okres powstania obowiązku podatkowego (ust. 3a)
+    [OD 2027-01-01: 2026/1270]
   □ ⭐⭐ ODWRÓCENIE korekty PRZY późniejszej ZAPŁACIE (ust. 4): jeśli
     PO skorzystaniu z ulgi NALEŻNOŚĆ zostanie uregulowana LUB zbyta w
     jakiejkolwiek FORMIE — wierzyciel MA obowiązek zwiększenia
@@ -724,6 +754,8 @@ kancelaryjnej przy WINDYKACJI należności handlowych)
     należność NAJPÓŹNIEJ w OSTATNIM dniu okresu rozliczeniowego, W
     KTÓRYM upłynął 90. dzień (tj. ZAPŁATA jeszcze W tym samym
     okresie ZWALNIA z obowiązku korekty)
+  □ CZĘŚCIOWA zapłata w terminie 90 dni (ust. 2): korekta dotyczy TYLKO
+    podatku przypadającego na NIEUREGULOWANĄ część należności
   □ ⭐⭐⭐ ⚠️ NIESPÓJNOŚĆ MIĘDZY art. 89a i 89b PO nowelizacji
     1.10.2021 (sygnalizowana W piśmiennictwie, dotycząca DŁUŻNIKÓW
     w RESTRUKTURYZACJI): art. 89a (STRONA wierzyciela) NIE zawiera
