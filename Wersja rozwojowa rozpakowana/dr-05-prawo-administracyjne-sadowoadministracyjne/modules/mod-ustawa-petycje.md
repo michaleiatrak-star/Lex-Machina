@@ -38,7 +38,8 @@ Zakres: petycja do organu władzy publicznej w interesie publicznym lub własnym
 
 ```
 Wniesienie: pisemne lub elektronicznie (BIP organu / ePUAP)
-Termin rozpatrzenia: 3 miesiące od złożenia
+Termin rozpatrzenia: 3 miesiące od złożenia; gdy adresat przekazał petycję właściwemu podmiotowi
+  (ma na to 30 dni, art. 6 ust. 1) — od otrzymania jej przez ten podmiot (art. 10 ust. 2)
 Przedłużenie: okoliczności niezależne od rozpatrującego — do 3 miesięcy od upływu terminu (art. 10 ust. 3)
 Braki z art. 7 ust. 2: wezwanie w 30 dni od złożenia, uzupełnienie w 14 dni; termin biegnie od uzupełnienia
 Odpowiedź: pisemna lub elektronicznie — z uzasadnieniem sposobu rozpatrzenia

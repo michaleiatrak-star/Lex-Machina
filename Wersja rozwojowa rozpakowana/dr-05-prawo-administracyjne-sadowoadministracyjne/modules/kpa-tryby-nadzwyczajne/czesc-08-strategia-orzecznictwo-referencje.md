@@ -16,10 +16,10 @@
 
 ### Perspektywa strony skarżącej
 
-1. Sprawdź termin — odwołanie 14 dni, skarga do WSA 30 dni — PRIORYTET ABSOLUTNY.
+1. Sprawdź termin — odwołanie 14 dni, skarga do WSA 30 dni, a przy decyzji kasacyjnej (art. 138 § 2 KPA) nie skarga, lecz SPRZECIW w 14 dni (art. 64a, 64c § 1 PPSA) — PRIORYTET ABSOLUTNY.
 2. Skarga do WSA przez organ (nie bezpośrednio) — skarga złożona wprost do sądu przed upływem terminu i tak zachowuje termin, sąd przesyła ją organowi (art. 53 § 4 PPSA).
 3. Dla trybu nadzwyczajnego oceń którą podstawę (wznowienie / nieważność) zastosować.
-4. Przy nieważności sprawdź 10-letni limit — po nim organ stwierdza wydanie decyzji z naruszeniem prawa (art. 158 § 2 KPA), co otwiera drogę do odszkodowania; po 30 latach postępowania się nie wszczyna (art. 158 § 3).
+4. Przy nieważności sprawdź 10-letni limit i nieodwracalne skutki prawne (blokują też przed upływem 10 lat, art. 156 § 2 KPA) — wtedy organ stwierdza wydanie decyzji z naruszeniem prawa (art. 158 § 2 KPA), co otwiera drogę do odszkodowania; po 30 latach postępowania się nie wszczyna (art. 158 § 3).
 5. Przy bezczynności najpierw ponaglenie, potem WSA.
 
 ### Kontrargumenty organu / ryzyka

@@ -37,7 +37,8 @@ Art. 30 ust. 1 — składniki wynagrodzenia nauczyciela:
   2) dodatki: za wysługę lat, motywacyjny, funkcyjny (w tym z tytułu
      funkcji wychowawcy klasy), za warunki pracy
   3) wynagrodzenie za godziny ponadwymiarowe i doraźnych zastępstw
-  4) nagrody i inne świadczenia (regulamin nagród, świadczenie na start)
+  4) nagrody i inne świadczenia ze stosunku pracy — BEZ świadczeń z ZFŚS,
+     świadczenia na start (art. 53a) i dodatku wiejskiego (art. 54 ust. 5)
 
 Art. 30 ust. 3 — "średnie wynagrodzenie nauczycieli" jako % kwoty bazowej
   z ustawy budżetowej: początkujący 120% (od 2027-01-01: 122,7696%),
@@ -73,7 +74,7 @@ Art. 54 ust. 5 — dodatek wiejski 10% wynagrodzenia zasadniczego (wieś lub
   (art. 30 ust. 10), ale ust. 6 nie daje podstawy do tworzenia nowych
   składników. Wyrok SA Warszawa z 12.07.2005, III APa 89/05 dotyczy wynagrodzenia
   zasadniczego jako jedynego obowiązkowego składnika płacy (tak cytują go SN
-  II PK 273/11 i VII Pa 313/15), nie zamkniętego katalogu z KN — nie powołuj
+  II PK 273/11 i SO w Łodzi VII Pa 313/15), nie zamkniętego katalogu z KN — nie powołuj
   na tę tezę.
   Minimalne stawki: rozporządzenie ministra ds. oświaty w porozumieniu z
   ministrem ds. pracy (art. 30 ust. 5 pkt 1).
@@ -136,7 +137,8 @@ Art. 42a — obniżenie pensum: organ prowadzący MOŻE określić przypadki
 Art. 42c — pięciodniowy tydzień pracy (ust. 1). Zajęcia w dniu wolnym: inny
   dzień wolny, w szczególnie uzasadnionych przypadkach odrębne
   wynagrodzenie (ust. 3). Święto poza dwoma dniami wolnymi: inny dzień
-  wolny albo wynagrodzenie ze 100% dodatkiem (ust. 4).
+  wolny, a tylko w szczególnie uzasadnionych przypadkach wynagrodzenie ze
+  100% dodatkiem (ust. 4).
 ```
 
 ---
@@ -190,7 +192,8 @@ Przesłanki (art. 73 ust. 1):
     ≥1/2 obowiązkowego wymiaru zajęć (przerwa uważana za nieprzerwaną,
     jeśli podjęcie zatrudnienia nastąpiło w ciągu 3 m-cy)
   - cel: leczenie choroby zagrażającej chorobą zawodową LUB choroby, w
-    której powstaniu istotną rolę odgrywają czynniki środowiska pracy,
+    której powstaniu istotną rolę odgrywają czynniki środowiska pracy LUB sposób
+    wykonywania pracy,
     LUB leczenie/rehabilitacja uzdrowiskowa
 
 Wymiar: NIEPRZEKRACZAJĄCY JEDNORAZOWO ROKU; ŁĄCZNIE najwyżej 3 LATA w całym
@@ -205,7 +208,8 @@ Tryb (leczenie, ust. 10–10i):
     prowadzący (ust. 10)
   - odwołanie nauczyciela LUB dyrektora: 14 DNI od otrzymania orzeczenia, na
     piśmie z uzasadnieniem, przez lekarza, który je wydał, do wojewódzkiego
-    ośrodka medycyny pracy (ust. 10d–10e); rozpoznanie w 30 dni, orzeczenie
+    ośrodka medycyny pracy, a gdy orzekał lekarz tego ośrodka — do instytutu
+    badawczego medycyny pracy (ust. 10d–10e); rozpoznanie w 30 dni, orzeczenie
     ostateczne (ust. 10g); koszty badań ponosi szkoła (ust. 10h)
   - uzdrowisko: na podstawie potwierdzonego skierowania, na okres w nim
     ustalony (ust. 10j)
@@ -239,8 +243,8 @@ Kontrola (ust. 6): przy urlopie >30 dni — obowiązkowe kontrolne badania
 | art. 20 ust. 1, 3 | likwidacja szkoły, mniej oddziałów, zmiana planu nauczania — 3 miesiące wypowiedzenia, koniec roku szkolnego (wyjątki: ust. 4) |
 | art. 20 ust. 2 | odprawa mianowanego: 6-miesięczne wynagrodzenie zasadnicze; zatrudniony na umowę: ustawa o zwolnieniach z przyczyn niedotyczących pracowników |
 | art. 20 ust. 5a | zawiadomienie związku o zamiarze (tylko ust. 1 pkt 2); zastrzeżenia w **7 dni** |
-| art. 20 ust. 5c | wniosek o **stan nieczynny: 30 dni** od doręczenia wypowiedzenia — wypowiedzenie bezskuteczne, stosunek pracy wygasa po 6 miesiącach |
-| art. 23 ust. 1–2 | mianowany: wniosek własny, niezdolność >182 dni (gruźlica, ciąża: 270), orzeczenie o niezdolności, negatywna ocena pracy — każda przyczyna z własnym terminem ustania |
+| art. 20 ust. 5c | wniosek o **stan nieczynny: 30 dni** od doręczenia wypowiedzenia (tylko przyczyny z ust. 1 pkt 2, nie całkowita likwidacja szkoły) — wypowiedzenie bezskuteczne, stosunek pracy wygasa po 6 miesiącach |
+| art. 23 ust. 1–2 | mianowany: wniosek własny, niezdolność >182 dni (gruźlica, ciąża: 270; możliwe przedłużenie o 12 miesięcy przy świadczeniu rehabilitacyjnym lub urlopie zdrowotnym), orzeczenie o niezdolności, negatywna ocena pracy — każda przyczyna z własnym terminem ustania. Poza wnioskiem własnym stosuje się też do umowy na czas nieokreślony (art. 27 ust. 3) |
 | art. 27 ust. 1 | umowa na czas nieokreślony: 3 miesiące, koniec roku szkolnego |
 | art. 27 ust. 4, 6 | brak stopnia mianowanego w 6 lat od rozpoczęcia przygotowania do zawodu — rozwiązanie z końcem roku szkolnego |
 | art. 87 ust. 1 | odprawa emerytalna, rentowa, przy świadczeniu kompensacyjnym: po 10 latach 2-, po 15 latach 3-, po 20 latach 6-miesięczne wynagrodzenie; zbieg z art. 28 i 20 ust. 2: ust. 4–5 |

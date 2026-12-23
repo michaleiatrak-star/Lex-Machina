@@ -20,6 +20,8 @@
   poza sprawami cudzoziemców u ministra ds. zagranicznych i konsula)
 □ Składana ZA POŚREDNICTWEM organu II instancji (NIE bezpośrednio do WSA)
 □ Termin: 30 dni od doręczenia decyzji II inst. (art. 53 §1 PPSA)
+  WYJĄTEK: od decyzji kasacyjnej (art. 138 § 2 KPA) skarga NIE przysługuje — SPRZECIW w 14 dni
+  (art. 64a, 64c § 1 PPSA)
 □ WSA bada WYŁĄCZNIE zgodność z prawem — nie zastępuje organu merytoryczne
 □ Wpis sądowy: zależny od rodzaju sprawy — art. 230–233 PPSA i rozp. RM wydane na
   podstawie art. 233 (KSCU nie ma tu zastosowania) — weryfikuj w ELI

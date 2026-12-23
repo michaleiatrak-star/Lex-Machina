@@ -63,7 +63,7 @@ TRANSFER ŚWIADCZEŃ / eksport (art. 5 ust. 1)
 WYŁĄCZENIA OD EKSPORTU (art. 5 ust. 2)
   Ukraina — zasiłki z tytułu bezrobocia.
   RP      — zasiłki dla bezrobotnych ORAZ świadczenia przyznawane w szczególnym trybie
-            i w drodze wyjątku (w praktyce: świadczenia uznaniowe Prezesa ZUS / ministra).
+            i w drodze wyjątku (art. 82 ustawy o FUS — Prezes Rady Ministrów; art. 83 — Prezes ZUS).
 
 ZRÓWNANIE FAKTÓW I ZDARZEŃ (art. 14)
   Fakty i zdarzenia wpływające na nabycie prawa, zawieszenie lub wysokość emerytury/renty,
@@ -137,7 +137,7 @@ KROK 4 — obliczenie proporcjonalne (art. 16), gdy prawo powstało dzięki art.
 | Zasiłek dla bezrobotnych | art. 9 | Okresy drugiej Strony uwzględnia się, jeżeli to **niezbędne** i okresy się nie pokrywają — **pod warunkiem**, że zainteresowany ma okresy ubezpieczenia przebyte **bezpośrednio przed utratą pracy** wg ustawodawstwa tej drugiej (rozpatrującej) Strony. Okres wypłaty skraca się o okres, w którym pobierał taki zasiłek u drugiej Strony w ciągu ostatnich **12 miesięcy** przed złożeniem wniosku |
 | Choroba i macierzyństwo | art. 10–11 | Sumowanie okresów przy ustalaniu prawa i okresu przysługiwania (gdy się nie pokrywają); świadczenia przyznaje i wypłaca **na swój koszt** Strona, na której terytorium osoba jest ubezpieczona; wypłata za granicę — tylko jeżeli przewiduje to stosowane ustawodawstwo |
 | Wypadki przy pracy / choroby zawodowe | art. 17 | Prawo wg ustawodawstwa, któremu ubezpieczony podlegał **w chwili wypadku** albo podczas pracy, w wyniku której powstała choroba zawodowa. Jeżeli ustawodawstwo wymaga stwierdzenia choroby po raz pierwszy na swoim terytorium — warunek uważa się za spełniony także przy stwierdzeniu u drugiej Strony. Wymóg wykonywania pracy przez określony czas — uwzględnia się pracę tego samego rodzaju u drugiej Strony. Czasowa niezdolność do pracy z tych tytułów — odpowiednio art. 11 |
-| Pogłębienie choroby zawodowej | art. 18 | Instytucja pierwszej Strony wypłaca dalej świadczenie **bez uwzględnienia pogłębienia**, jeżeli osoba nie wykonywała u drugiej Strony pracy narażającej; gdy pogłębienie nastąpiło przy pracy u drugiej Strony mogącej je spowodować — instytucja drugiej Strony przyznaje świadczenie w wysokości **różnicy** między świadczeniem po pogłębieniu a przed pogłębieniem, wg własnego ustawodawstwa |
+| Pogłębienie choroby zawodowej | art. 18 | Jeżeli osoba **nie** wykonywała u drugiej Strony pracy narażającej — pogłębienie **pokrywa instytucja pierwszej Strony** (ust. 1). Gdy pogłębienie nastąpiło przy pracy u drugiej Strony mogącej je spowodować (ust. 2) — instytucja pierwszej Strony wypłaca dotychczasowe świadczenie **bez uwzględnienia pogłębienia**, a instytucja drugiej Strony przyznaje świadczenie w wysokości **różnicy** między świadczeniem po pogłębieniu a przed pogłębieniem, wg własnego ustawodawstwa |
 | Zasiłek pogrzebowy | art. 19 | Ustala instytucja tej Strony, której ustawodawstwo stosuje się do pracownika, osoby pracującej na własny rachunek, emeryta lub rencisty **w chwili śmierci**. Jeżeli zmarły pobierał świadczenie od obu Stron i prawo przysługuje wg obu — zasiłek przyznaje instytucja Strony **miejsca zamieszkania w chwili śmierci**. Stosuje się odpowiednio do osób z art. 3 pkt 2 |
 
 ## 6. PROCEDURA — CO WYKORZYSTAĆ W SPRAWIE (art. 20–27)
@@ -253,7 +253,7 @@ ust. 4  ⭐ Świadczenia przyznane PRZED wejściem Umowy w życie mogą być NA 
         ponownie ustalone wg Umowy, jeżeli zmiana wynika wyłącznie z jej postanowień. Jeżeli
         ponowne ustalenie spowodowałoby brak prawa lub OBNIŻENIE dotychczas wypłacanych świadczeń,
         polska instytucja właściwa zapewnia UZUPEŁNIENIE sumy wypłacanych świadczeń polskich
-        i ukraińskich do wysokości świadczeń wypłacanych wcześniej — pod warunkiem, że
+        i ukraińskich (albo samych ukraińskich, gdy prawo polskie odpadło) do wysokości świadczeń wypłacanych wcześniej — pod warunkiem, że
         świadczeniobiorca zamieszkuje na terytorium RP.
 ust. 5  Przy stosowaniu art. 7 do osób delegowanych przed wejściem Umowy w życie — okresy
         zatrudnienia z tego artykułu liczy się OD DATY wejścia Umowy w życie.

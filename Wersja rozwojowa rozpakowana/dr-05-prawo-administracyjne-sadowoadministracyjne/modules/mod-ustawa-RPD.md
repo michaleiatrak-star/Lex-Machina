@@ -38,7 +38,7 @@ Aktualny art. 10 przewiduje szeroki katalog działań RPD. W zależności od spr
 - występować do Sądu Najwyższego oraz korzystać z nadzwyczajnych środków zaskarżenia na zasadach określonych w przepisach proceduralnych;
 - żądać wszczęcia postępowania cywilnego i uczestniczyć w nim na prawach prokuratora;
 - uczestniczyć w postępowaniu w sprawach nieletnich;
-- żądać wszczęcia postępowania przygotowawczego w sprawach ściganych z urzędu;
+- żądać wszczęcia przez uprawnionego oskarżyciela postępowania przygotowawczego w sprawach o przestępstwa;
 - zwracać się o wszczęcie postępowania administracyjnego, wnosić skargi do sądu administracyjnego i uczestniczyć w takich postępowaniach;
 - działać w postępowaniu w sprawach o wykroczenia w zakresie ustawowym;
 - zlecać badania i ekspertyzy potrzebne do ochrony praw dziecka.

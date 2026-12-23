@@ -184,8 +184,8 @@ INTERPRETACJE PODATKOWE I POKREWNE
 
 ⭐⭐⭐ ART. 149 §1a — JEDNOCZEŚNIE sąd STWIERDZA, czy bezczynność lub
   przewlekłość MIAŁY MIEJSCE Z RAŻĄCYM NARUSZENIEM PRAWA (⭐ element
-  o samodzielnym znaczeniu — otwiera drogę do żądania grzywny/sumy
-  pieniężnej z §2 oraz stanowi PREJUDYKAT dla ewentualnej
+  o samodzielnym znaczeniu — grzywna/suma pieniężna z §2 NIE zależy od
+  rażącego naruszenia; stwierdzenie to może mieć znaczenie dla ewentualnej
   odpowiedzialności odszkodowawczej organu na zasadach ogólnych
   art. 417 i n. KC, a także dla odpowiedzialności majątkowej
   funkcjonariusza publicznego względem podmiotu publicznego —
@@ -195,9 +195,11 @@ INTERPRETACJE PODATKOWE I POKREWNE
   przypadku pkt 1 i 2 sąd MOŻE PONADTO orzec o ISTNIENIU lub
   NIEISTNIENIU uprawnienia/obowiązku, jeżeli pozwala na to CHARAKTER
   sprawy oraz NIEBUDZĄCE UZASADNIONYCH wątpliwości okoliczności stanu faktycznego
-  i prawnego (⭐ w odróżnieniu od art. 145a PPSA, gdzie taka kompetencja
-  ma charakter OBLIGATORYJNY w określonych przypadkach — tu jest to
-  uprawnienie fakultatywne sądu).
+  i prawnego (⭐ inaczej art. 145a PPSA: po uchyleniu decyzji z powodu prawa
+  materialnego albo stwierdzeniu nieważności sąd, gdy uzasadniają to
+  okoliczności, a sprawa nie jest uznaniowa, ZOBOWIĄZUJE organ do wydania
+  decyzji w terminie i wskazuje rozstrzygnięcie; o samym uprawnieniu
+  orzeka dopiero na skargę strony, gdy organ terminu nie dotrzyma, § 3).
 
 ⭐⭐⭐ ART. 149 §2 — SANKCJE: sąd, w przypadku §1, MOŻE PONADTO orzec Z
   URZĘDU albo NA WNIOSEK strony o:
@@ -267,9 +269,10 @@ SKUTKACH PRAKTYCZNYCH, DOTĄD NIEOBECNY W SYSTEMIE
 ⭐⭐⭐ NARZĘDZIE PRAKTYCZNE — mechanizm egzekwowania: gdy organ przy
   ponownym rozpoznaniu NIE zastosuje się do oceny prawnej sądu,
   strona może to podnieść jako samodzielny zarzut naruszenia art. 153
-  w kolejnej skardze na nowo wydany akt — sąd bada wówczas WYŁĄCZNIE,
-  czy organ prawidłowo uwzględnił wytyczne z poprzedniego wyroku, nie
-  otwierając na nowo całej sprawy merytorycznie.
+  w kolejnej skardze na nowo wydany akt — sąd bada wówczas, czy organ
+  uwzględnił ocenę i wskazania z poprzedniego wyroku, i sam jest nimi
+  związany; poza tym zakresem nadal nie wiążą go zarzuty skargi (art. 134
+  § 1), więc podnieś też nowe uchybienia.
 ```
 
 ## 7. ⭐⭐ UMORZENIE POSTĘPOWANIA (art. 161)
@@ -347,7 +350,7 @@ SKUTKACH PRAKTYCZNYCH, DOTĄD NIEOBECNY W SYSTEMIE
   orzeczenia referendarza sądowego; sprzeciw od orzeczeń referendarza
   z art. 167a § 2 — 7 dni od doręczenia, § 4) — do opracowania przy
   kolejnej sesji.
-- Dokładna relacja art. 145a PPSA (obligatoryjne orzeczenie
-  merytoryczne w określonych przypadkach) do art. 149 §1b
+- Dokładna relacja art. 145a PPSA (zobowiązanie organu do wydania
+  decyzji o wskazanym rozstrzygnięciu) do art. 149 §1b
   (fakultatywne orzeczenie merytoryczne przy bezczynności) —
   wzmiankowana w sekcji 5, wymaga osobnego opracowania.

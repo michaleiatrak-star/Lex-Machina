@@ -59,7 +59,9 @@ Przedłużenie do 2 miesięcy:      gdy organ nie może udostępnić w 14 dni (z
 Odwołanie od decyzji odmownej:   do organu wyższego stopnia (np. SKO) — KPA, 14 dni
                                   od doręczenia; organ odwoławczy rozpoznaje je w 14 dni
                                   (art. 16 ust. 2 pkt 1 UDIP)
-Wniosek o ponowne rozpatrzenie:  TYLKO gdy brak organu wyższego stopnia (art. 127 § 3 KPA)
+Wniosek o ponowne rozpatrzenie:  do tego samego podmiotu — gdy odmówił podmiot NIEBĘDĄCY organem władzy
+                                  publicznej, np. spółka komunalna (art. 17 ust. 2 UDIP), albo gdy decyzję
+                                  w I instancji wydał minister lub SKO (art. 127 § 3 KPA)
 Skarga do WSA na decyzję:        30 dni od doręczenia decyzji ostatecznej (art. 53 § 1 PPSA)
 Skarga do WSA na bezczynność:    BEZ ponaglenia — UDIP go nie przewiduje, a KPA stosuje się tylko do
                                   decyzji (NSA III OSK 2753/24, 19.03.2025; potwierdzone wtórnie: inforlex.pl, 2026-12-23; CBOSA niedostępna); (bez terminu końcowego;
@@ -77,8 +79,9 @@ Udostępnienie niezwłocznie lub w 14 dniach
   ↓ [ODMOWA]
 Decyzja administracyjna (art. 16 UDIP) — musi mieć formę decyzji z uzasadnieniem
   ↓ [14 dni] ODWOŁANIE do organu wyższego stopnia (KPA; rozpoznanie w 14 dni —
-     art. 16 ust. 2 pkt 1 UDIP). Wniosek o ponowne rozpatrzenie — tylko gdy organu
-     wyższego stopnia nie ma (art. 127 § 3 KPA).
+     art. 16 ust. 2 pkt 1 UDIP). Wniosek o ponowne rozpatrzenie zamiast odwołania — gdy
+     odmówił podmiot niebędący organem władzy publicznej (art. 17 ust. 2 UDIP) albo minister
+     lub SKO w I instancji (art. 127 § 3 KPA).
   ↓ [30 dni od doręczenia decyzji ostatecznej] SKARGA DO WSA (art. 53 § 1 PPSA).
      Art. 52 § 3 PPSA pozwala pominąć WNIOSEK O PONOWNE ROZPATRZENIE (gdy to on
      przysługuje), ale NIE zwalnia z ODWOŁANIA do organu wyższego stopnia
@@ -93,7 +96,8 @@ Skarga do WSA na bezczynność (art. 3 §2 pkt 8 PPSA)
   → WSA może: zobowiązać organ do udostępnienia + stwierdzić bezczynność +
     nałożyć grzywnę + przyznać sumę pieniężną wnioskodawcy
 
-KASACJA do NSA: 30 dni od wyroku WSA z uzasadnieniem (przymus radcowski/adwokacki)
+KASACJA do NSA: 30 dni od doręczenia stronie odpisu orzeczenia z uzasadnieniem (art. 177 § 1 PPSA;
+  przymus radcowski/adwokacki)
 ```
 
 ### Podmiot zobowiązany — kwalifikator
@@ -102,10 +106,14 @@ KASACJA do NSA: 30 dni od wyroku WSA z uzasadnieniem (przymus radcowski/adwokack
 ZAWSZE zobowiązany:
   □ Organ władzy publicznej (ministry, urzędy, sądy, prokuratura, ZUS, NFZ, ABW itd.)
   □ Organ samorządu terytorialnego
-  □ Podmiot wykonujący zadania publiczne i dysponujący majątkiem publicznym
+  □ Podmiot wykonujący zadania publiczne LUB dysponujący majątkiem publicznym (art. 4 ust. 1 pkt 5)
+  □ Osoba prawna, w której Skarb Państwa, JST albo samorząd gospodarczy lub zawodowy ma pozycję
+    dominującą (art. 4 ust. 1 pkt 5)
+  □ Partia polityczna oraz reprezentatywna organizacja związkowa i pracodawców (art. 4 ust. 2)
 
 UWAGA — nie każdy podmiot to organ władzy:
-  □ Prywatna spółka handlowa — NIE (chyba że wykonuje zadania publiczne na zlecenie)
+  □ Prywatna spółka handlowa — NIE (chyba że wykonuje zadania publiczne lub dysponuje majątkiem
+    publicznym)
   □ Stowarzyszenie — NIE (co do zasady)
   □ Kościoły — NIE w sprawach wyznaniowych; TAK w zakresie majątku publicznego
 ```
@@ -124,10 +132,13 @@ JEST informacją publiczną:
 NIE jest informacją publiczną:
   □ Informacje wewnętrzne robocze (notatki służbowe bez waloru decyzyjnego)
   □ Prywatna korespondencja urzędnika (prywatna, nie służbowa)
-  □ Informacje objęte tajemnicą ustawową (tajemnica państwowa, skarbowa, bankowa,
-    lekarska, adwokacka, notarialna — katalog ustawowy)
-  □ Dane osobowe osób fizycznych niebędących funkcjonariuszami publicznymi
-    (chyba że osoby te pełnią funkcje publiczne)
+
+JEST informacją publiczną, ale z OGRANICZONYM dostępem (art. 5) — odmowa wymaga DECYZJI (art. 16 ust. 1),
+nie zwykłego pisma:
+  □ Informacje niejawne i objęte tajemnicą ustawową (skarbowa, bankowa, lekarska, adwokacka,
+    notarialna)
+  □ Prywatność osoby fizycznej i tajemnica przedsiębiorcy (nie dotyczy osób pełniących funkcje
+    publiczne w związku z tą funkcją)
 ```
 
 ### Informacja przetworzona
@@ -201,7 +212,7 @@ Procedura:
 | Ryzyko | Opis | Działanie zaradcze |
 |---|---|---|
 | Odmowa bez decyzji | WSA uzna to za bezczynność | Żądaj decyzji pisemnie |
-| Przekroczenie terminu skargi | Skarga niedopuszczalna | Pilnuj 30 dni od decyzji po ponownym rozpatrzeniu |
+| Przekroczenie terminu skargi | Skarga niedopuszczalna | Pilnuj 30 dni od doręczenia decyzji po odwołaniu albo ponownym rozpatrzeniu |
 | Brak wykazania interesu (inf. przetworzona) | Odmowa udostępnienia | Uzasadnij szczegółowo działalność i cel publiczny |
 | Wyłączenie zbyt szerokie | Anonimizacja zamiast odmowy | Kwestionuj zakres wyłączenia |
 
@@ -267,11 +278,16 @@ Re-use ≠ UDIP:
 Warunki re-use:
   → Informacje udostępnione w BIP lub na wniosek
   → Podmiot zobowiązany może nałożyć warunki (licencja standardowa lub szczególna)
-  → Opłata: tylko za odtworzenie, zapewnienie i rozpowszechnienie (koszty krańcowe)
+  → Opłata: zasadą jest brak opłaty (art. 17); wyjątkowo dodatkowe koszty przygotowania lub przekazania
+    informacji w żądany sposób (art. 18); muzea mogą więcej (art. 19)
 
 Wniosek o re-use:
-  → Termin rozpatrzenia: 14 dni (może być przedłużony do 2 miesięcy)
-  → Odmowa: decyzja administracyjna (odwołanie → KPA → WSA)
+  → Termin rozpatrzenia: 14 dni od otrzymania wniosku; przy opóźnieniu najwyżej 2 miesiące od jego
+    złożenia (art. 40)
+  → Oferta z warunkami lub opłatą: w 14 dni sprzeciw albo zawiadomienie o przyjęciu; milczenie =
+    wycofanie wniosku (art. 41 ust. 2); po sprzeciwie podmiot wydaje decyzję (art. 41 ust. 3)
+  → Odmowa: decyzja administracyjna; odwołanie od niej i od decyzji o warunkach lub opłacie do
+    ministra właściwego do spraw informatyzacji (art. 43 ust. 1), potem WSA
 ```
 
 **Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001524

@@ -26,13 +26,16 @@ Podstawy (art. 145 §1 KPA):
   □ pkt 6 — brak wymaganego stanowiska innego organu
   □ pkt 7 — zagadnienie wstępne rozstrzygnięte odmiennie
   □ pkt 8 — uchylona lub zmieniona inna decyzja/orzeczenie, na którym oparto decyzję
-  □ Wyrok TK (art. 145a), TSUE (art. 145aa) — skarga w 1 MIESIĄC; naruszenie zasady równego
-    traktowania (art. 145b)
+  □ Wyrok TK (art. 145a) — 1 MIESIĄC od wejścia w życie orzeczenia; TSUE (art. 145aa) — 1 miesiąc od
+    publikacji sentencji w Dz.Urz. UE; naruszenie zasady równego traktowania (art. 145b) — 1 miesiąc
+    od uprawomocnienia się orzeczenia sądu
 Bariera (art. 146 § 1): uchylenie niedopuszczalne po 10 latach (pkt 1–2) albo 5 latach (pozostałe
   podstawy)
 
-Termin: 1 miesiąc od dowiedzenia się o podstawie wznowienia (art. 148 KPA)
-Organ właściwy: organ, który wydał decyzję w OSTATNIEJ instancji (art. 150 § 1)
+Termin: 1 miesiąc od dowiedzenia się o podstawie wznowienia, a przy pkt 4 — o DECYZJI (art. 148 KPA)
+Podanie SKŁADA SIĘ do organu, który wydał decyzję w PIERWSZEJ instancji (art. 148 § 1)
+ROZSTRZYGA organ, który wydał decyzję w OSTATNIEJ instancji (art. 150 § 1); gdy przyczyną wznowienia
+  jest jego działalność — organ wyższego stopnia, z wyjątkiem ministra i SKO (art. 150 § 2–3)
 ```
 
 ### Nieważność decyzji (art. 156 KPA)
@@ -41,7 +44,7 @@ Organ właściwy: organ, który wydał decyzję w OSTATNIEJ instancji (art. 150 
 Podstawy (art. 156 §1 KPA) — wady kwalifikowane:
   □ Wydana z naruszeniem przepisów o właściwości
   □ Wydana bez podstawy prawnej lub z rażącym naruszeniem prawa
-  □ Dotyczy sprawy już rozstrzygniętej inną ostateczną decyzją (res iudicata)
+  □ Dotyczy sprawy już rozstrzygniętej inną ostateczną decyzją albo załatwionej milcząco (res iudicata)
   □ Skierowana do osoby niebędącej stroną
   □ Niewykonalna W DNIU WYDANIA, a niewykonalność ma charakter TRWAŁY (pkt 5)
   □ W przypadku jej wykonania wywołałaby czyn zagrożony karą
@@ -69,12 +72,13 @@ LIMITY CZASOWE (nowelizacja — Dz.U. 2021 poz. 1491, w życie 16.09.2021):
 ### Ugoda administracyjna (art. 114-122 KPA)
 
 ```
-□ MOŻLIWA, gdy w postępowaniu UCZESTNICZĄ DWIE strony (lub więcej) o
-  SPORNYCH interesach — organ ODRACZA wydanie decyzji i WYZNACZA
-  termin do zawarcia ugody, jeśli PRZYCZYNI SIĘ to do uproszczenia/
-  przyspieszenia postępowania
-□ Ugoda WYMAGA ZATWIERDZENIA przez organ (postanowieniem) — dopiero
-  wtedy wywołuje SKUTKI takie jak decyzja
+□ MOŻLIWA między stronami toczącego się postępowania, gdy pozwala na to
+  CHARAKTER sprawy i nie sprzeciwiają się przepisy szczególne (art. 114);
+  przy istnieniu przesłanek organ ODRACZA wydanie decyzji i WYZNACZA
+  termin do zawarcia ugody (art. 116 § 1)
+□ Ugoda WYMAGA ZATWIERDZENIA przez organ (postanowieniem w 7 dni, na które
+  służy ZAŻALENIE, art. 119 § 1) — dopiero wtedy wywołuje SKUTKI takie jak
+  decyzja (art. 121)
 □ Odmowa zatwierdzenia — gdy ugoda NARUSZA prawo, interes społeczny,
   lub SŁUSZNY interes stron
 ```
@@ -89,7 +93,9 @@ KPA reguluje jedynie MECHANIZM, nie tworzy go samodzielnie.
 
 □ SKUTEK: milczące załatwienie NASTĘPUJE dnia NASTĘPNEGO po upływie
   terminu przewidzianego na wydanie decyzji/postanowienia kończącego
-  sprawę (lub wniesienie sprzeciwu)
+  sprawę (lub wniesienie sprzeciwu) — MIESIĄC od doręczenia żądania
+  właściwemu organowi, chyba że przepis szczególny określa inny termin
+  (art. 122a § 2); przy brakach podania — od ich uzupełnienia (art. 122c § 2)
 □ Organ ZAMIESZCZA w aktach ADNOTACJĘ o milczącym załatwieniu, ze
   wskazaniem TREŚCI rozstrzygnięcia i PODSTAWY PRAWNEJ
 □ NIE STOSUJE SIĘ: zasady czynnego udziału stron (art. 10) ani
@@ -132,8 +138,12 @@ w istocie), nie sądowym.
   zadań przez organy/instytucje, naruszenie praworządności lub
   słusznych interesów obywateli, przewlekłe/biurokratyczne załatwianie
   spraw
-□ WŁAŚCIWOŚĆ: organ, któremu podlega jednostka niewłaściwie działająca
-  (rozpatrywana wg właściwości, art. 223-229)
+□ WŁAŚCIWOŚĆ (art. 229): skarga na wójta i kierowników jednostek gminnych
+  — rada gminy; na starostę/zarząd powiatu — rada powiatu; na marszałka/
+  zarząd województwa — sejmik; w sprawach zleconych — wojewoda lub organ
+  wyższego stopnia; na radę lub sejmik — wojewoda (finanse: RIO); na
+  ministra — Prezes RM; niewłaściwy organ przekazuje ją w 7 dni (art. 231)
+□ TERMIN załatwienia: miesiąc (art. 237 § 1)
 □ WNIOSKI (Rozdział 3, art. 241-247) — ODRĘBNA kategoria: przedmiotem
   jest ulepszenie organizacji, usprawnienie pracy, zapobieganie
   nadużyciom, ochrona własności — nie "skarga" na konkretne zaniedbanie
@@ -145,8 +155,8 @@ w istocie), nie sądowym.
 □ NADZÓR I KONTROLA (Rozdział 6) — organy WYŻSZEGO stopnia sprawują
   nadzór nad przyjmowaniem/załatwianiem skarg i wniosków przez organy
   niższe
-□ PONOWIENIE skargi uznanej za BEZZASADNĄ (art. 239) — MOŻLIWE, ale
-  organ MOŻE podtrzymać swoje poprzednie stanowisko z odpowiednią
+□ PONOWIENIE skargi uznanej za BEZZASADNĄ (art. 239) — MOŻLIWE, ale bez
+  wskazania NOWYCH okoliczności organ MOŻE, nie zawiadamiając skarżącego, podtrzymać swoje poprzednie stanowisko z odpowiednią
   adnotacją, bez powtarzania całego postępowania wyjaśniającego
 ```
 
@@ -155,9 +165,12 @@ w istocie), nie sądowym.
 □ Czy chodzi o KONKRETNĄ DECYZJĘ administracyjną, którą chcesz
   ZASKARŻYĆ do sądu — WŁAŚCIWA jest skarga do WSA (PPSA, sekcja 7)
 □ Czy chodzi o OGÓLNE zaniedbanie/nienależyte działanie organu, BEZ
-  konkretnej decyzji do zaskarżenia (np. opieszałość urzędnika,
-  niewłaściwe traktowanie) — WŁAŚCIWA jest skarga z Działu VIII KPA
-  (czysto administracyjna, nie sądowa)
+  konkretnej decyzji do zaskarżenia (np. niewłaściwe traktowanie) —
+  WŁAŚCIWA jest skarga z Działu VIII KPA (czysto administracyjna, nie
+  sądowa)
+□ Czy organ zwleka w TWOJEJ sprawie indywidualnej — WŁAŚCIWE jest
+  PONAGLENIE (art. 37 KPA), a po nim skarga do WSA na bezczynność lub
+  przewlekłość (art. 3 § 2 pkt 8, art. 53 § 2b PPSA)
 □ Oba środki MOGĄ być stosowane RÓWNOLEGLE w różnych aspektach tej
   samej sprawy — nie wykluczają się nawzajem
 ```
