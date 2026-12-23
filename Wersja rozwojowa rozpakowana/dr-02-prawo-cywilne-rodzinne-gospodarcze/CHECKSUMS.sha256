@@ -1,8 +1,8 @@
-446e7bd9ef4d8a70270a2fa0070adc47b5fdb7040de8175a1b4b5c054348c024  ./KATALOG-TJ.md
+613eddcc473e56ca4e7d7bdafc4e011d3ec2ec84c58c2555a3dcb491e9c42f82  ./KATALOG-TJ.md
 41e1fbf58d1691d074cfc8b12eec8a4d80796567383ff865570cc97baba19ea5  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-ed5ffe9a46927d00644ca53c333cc5c79df02f6c9b48b3161f899ba2f9487e5e  ./SKILL.md
+56d891769512b08cffb2f8e56d9ec85a1ccbba4b38ba901fb6b29a1c4114b4c9  ./SKILL.md
 0baa594d1d7b9e3a7ebfd6215e04a074f84a227c71d02a1abe051e5e107a8341  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -68,7 +68,7 @@ edd5a3b2fa146c90af3c3eca0a46e1d27976e750f321360d234b9e0f9a2d081f  ./modules/mod-
 0f4266934ff6d2dbd6e3bcfa93fb61394f2743fd04db4926f02163190a6fd665  ./modules/mod-PrRestr-zrodla-i-wersje.md
 5f884d25b7f17ec3f29da1da1ccdd1f9c5dc34cb630d50fe25fe8ad4b96ce1e0  ./modules/mod-PrUp-PrRestr-uzupelnienie-pokrycia-2026.md
 6c165d4bb010e71be8a4fd9d2c23cb78406e692854903b191e9be4d12841ea4b  ./modules/mod-PrUpad-konsument-workflow.md
-28fd32b759ab44f4a29ab321159238d50e9ab92783dc702cfd4681987104804f  ./modules/mod-PrUpad-likwidacja-miedzynarodowe-szczegolne.md
+6284c99495a69ed0d397c53e267635f01399994961ba88e32b0fcedb0e2a274d  ./modules/mod-PrUpad-likwidacja-miedzynarodowe-szczegolne.md
 d994ac32042b0f55a52b53f05fed06f481f14cd9cad2315a03847cce50f2ddbb  ./modules/mod-PrUpad-organy-procedura.md
 50327d6d0c4a16d399cbe7dc78aa4025e194c870e8be5b2930ea0fa7564e9386  ./modules/mod-PrUpad-podzial-335-360.md
 d24b4e8c6e446005047fc5a5618b7a654839027776b9838560b951162ca2201b  ./modules/mod-PrUpad-postepowania-odrebne-426-491-38.md
@@ -124,7 +124,7 @@ bb30c8bebb82e54e73ded34b9cfc455f71fe60c854ae62b50b2336caa9731004  ./modules/mod-
 c88f4aa3f84f25eaf7d5648622abbc39a42e8a10fc649673794c08bdf97ec12b  ./modules/mod-ustawa-zastaw-rejestrowy.md
 c2ceadccfb6e358ec20768e9b941a08ceba1fb8b9c66d6947191afb2ec25f1db  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 ce5239152adb77bb66ef816bfe36bfff3e7761b98fbad4c1a19db0eb92531717  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-c2679f24dade3e05a678a39d0ae93cc61647e28ce4a627c17fd46828a3c3d094  ./references/CHANGELOG.md
+1cdeb3bb56d9000e1577ac8a58d90b3d369899f6c19885f7022c82fed5e720d4  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

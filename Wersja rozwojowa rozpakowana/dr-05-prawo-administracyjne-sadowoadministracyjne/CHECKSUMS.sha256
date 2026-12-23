@@ -1,8 +1,8 @@
-13348bff8e7213b5449708c6efbd93e22a528f96588b0b53768b029684f95b17  ./KATALOG-TJ.md
+0d0fe518a4253c09f23ee89adfdec301bb2cb869bdaa2714d7100384a76ede81  ./KATALOG-TJ.md
 411fa390e29b9d76de8fea7b4340d015a268845da2227b55e51ad2feaca84a76  ./MAPA-AKTOW.md
 921b37804f0718d7cbae987a4e44961ed3d50a6f4bfe5fdcca9238b40ef5c688  ./MAPA-POKRYCIA.md
 a808237feda76fe62f698fa05077021474124d22b033504d5c34a649534077fd  ./PORTABILITY-MANIFEST.md
-85cd1f8df0252e6ace730f8661d0bf577429dc7cc9770cda06d3b0524f15be7b  ./SKILL.md
+51864432d314b240e82893b5d2841b40a378b6aec24a7d80ac49bf7d1e2b82fd  ./SKILL.md
 0bab0af8ee91bed2ac118379757e02c6cc286b0167c71d0dcee545aaa66ea50a  ./WZORY-URZEDOWE.md
 baecf8aed4d2ca051e8212f1e45ad5dc19ad072d16f130d24009bd3e8404214b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -40,4 +40,4 @@ a3bf783a083a7db58192780b6ebd04ce9692e771f61fa23e37d207742084798f  ./modules/mod-
 f6ea38fe7ec036dfde61390800a2170dbae2dc31de29f66494e299cb07706881  ./modules/mod-ustawa-wojewoda-administracja-rzadowa.md
 4a52d5caf523c96ccaa140e9d61036a78e2196b84dbb011788d473bc2ce1693b  ./modules/mod-ustawa-zaskarzanie-decyzji-wlasnosci.md
 c032aeb8e0a1a72fe66e88c3ef16690c228d347f2ac84d024eb8e74ff1af855e  ./modules/mod-ustawy-Eurodac-EES-systemy-UE-granica.md
-ad24123aaeea0a721a7d0cd33ff221260a20ec178e266983a4733735945b638f  ./references/CHANGELOG.md
+92bfd9f31be9de8c42348001e0aed3aae76508522b528e899b17a00ee6be1a5d  ./references/CHANGELOG.md

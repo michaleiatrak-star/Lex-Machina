@@ -213,16 +213,17 @@ jobs:
           set -euo pipefail
           DZIEN=$(date -u +%F)
           {
-            cat "$RUNNER_TEMP/raport.md"
-            echo
-            cat "$RUNNER_TEMP/monitoring-zgloszenie.md" 2>/dev/null || true
-            echo
+            # Wynik regresji na początku: limit znaków ucina koniec opisu.
             if [ "${{ steps.regresja.outputs.kod }}" = "0" ]; then
               echo "Regresja: PASS."
             else
               echo "Regresja: FAIL (kod ${{ steps.regresja.outputs.kod }}). Nie scalać przed poprawą."
               echo; echo '```'; tail -40 "$RUNNER_TEMP/regresja.txt"; echo '```'
             fi
+            echo
+            cat "$RUNNER_TEMP/raport.md"
+            echo
+            cat "$RUNNER_TEMP/monitoring-zgloszenie.md" 2>/dev/null || true
           } > "$RUNNER_TEMP/opis-pelny.md"
           # Opis PR: ten sam limit 65 536 znaków co zgłoszenie.
           python3 - "$RUNNER_TEMP/opis-pelny.md" "$RUNNER_TEMP/opis.md" <<'PY'
