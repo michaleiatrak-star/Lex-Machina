@@ -28,7 +28,7 @@ Powiązane: skład sądu `mod-sklad-sadu-liczba-sedziow`; koszty i pełnomocnik 
 |---|---|---|
 | art. 86 | strona działa osobiście lub przez pełnomocników | KPC nie ogranicza liczby pełnomocników, niezależnie od szczebla sądu |
 | art. 87 § 1 | zamknięty katalog osób: adwokat, radca prawny, rzecznik patentowy (własność intelektualna), doradca restrukturyzacyjny (restrukturyzacja i upadłość), zarządca majątku/interesów, stały zleceniobiorca, współuczestnik, małżonek, rodzeństwo, zstępni, wstępni, przysposobienie | katalog wymienia osoby, nie spółki — umocuj konkretnego adwokata/radcę, nie kancelarię |
-| art. 87 § 2–5 | dodatkowo: pracownik osoby prawnej/przedsiębiorcy; przedstawiciel organu pomocy społecznej lub organizacji (pochodzenie dziecka, alimenty); organizacja rolników; organizacja konsumencka | § 6 uchylony — brak dalszej kategorii |
+| art. 87 § 2–5 | dodatkowo: pracownik osoby prawnej/przedsiębiorcy; przedstawiciel organu pomocy społecznej lub organizacji (pochodzenie dziecka, alimenty); organizacja rolników; organizacja konsumencka | § 6 uchylony; poza art. 87 dalsze kategorie zna art. 465 (prawo pracy i ubezpieczenia społeczne): pracownik lub ubezpieczony — także przedstawiciel związku zawodowego, inspektor pracy, pracownik zakładu pracy mocodawcy (§ 1); pracodawca i organ rentowy — § 1¹; PIP — § 1² |
 | art. 87¹ § 1–3 | przymus adwokacko-radcowski przed SN (także czynności przed sądem niższej instancji związane z postępowaniem przed SN) | § 2 wyjątki (zwolnienie od kosztów, ustanowienie pełnomocnika, sędzia/prokurator/notariusz/profesor, dr hab. nauk prawnych itd.); to wymóg kwalifikacji, nie limit liczby |
 | art. 88 | pełnomocnictwo procesowe (ogólne lub do sprawy) albo do poszczególnych czynności; § 2 pełnomocnik do doręczeń — każda osoba fizyczna | |
 | art. 89 § 1 | przy pierwszej czynności — pełnomocnictwo lub wierzytelny odpis (+ odpis dla przeciwnika); profesjonalista sam uwierzytelnia; zbędne, gdy sąd sprawdzi umocowanie w rejestrze elektronicznym | § 1¹ uchylony od 1.03.2026; § 1² — forma elektroniczna: podpis kwalifikowany, zaufany albo osobisty; § 2 ustnie do protokołu; § 3 uchylony |
@@ -36,7 +36,7 @@ Powiązane: skład sądu `mod-sklad-sadu-liczba-sedziow`; koszty i pełnomocnik 
 | art. 94 | wypowiedzenie: skutek wobec sądu z zawiadomieniem, wobec przeciwnika z doręczeniem | § 2: adwokat/radca działa jeszcze 2 tygodnie, chyba że zwolniony |
 | art. 97 | tymczasowe dopuszczenie (po wniesieniu pozwu) do **naglącej** czynności osoby niemogącej na razie przedstawić pełnomocnictwa; fakultatywne („może”), możliwe zabezpieczenie kosztów | § 2: sąd wyznacza termin na złożenie pełnomocnictwa lub zatwierdzenie; po bezskutecznym upływie pomija czynności; przeciwnik może żądać zwrotu kosztów od działającego |
 | art. 98 § 3, art. 99 | koszty zastępstwa zwracane w granicach stawek i wydatków **jednego** adwokata (radca, rzecznik — art. 99) | kolejni pełnomocnicy = koszt nieodzyskiwalny od przeciwnika |
-| art. 379 pkt 2, 5 | nieważność: pełnomocnik nienależycie umocowany (pkt 2); pozbawienie możności obrony (pkt 5) | zarzut apelacyjny przy błędnej odmowie dopuszczenia lub działaniu osoby spoza art. 87 |
+| art. 379 pkt 2, 5 | nieważność: pełnomocnik nienależycie umocowany (pkt 2); pozbawienie możności obrony (pkt 5) | zarzut apelacyjny przy błędnej odmowie dopuszczenia lub działaniu osoby spoza art. 87 i 465 |
 
 Wielu pełnomocników: brak podziału zadań w pełnomocnictwie = każdy ma pełny zakres z art. 91.
 
@@ -94,7 +94,7 @@ Liczba pełnomocników w KPC nie jest ograniczona (pkt 1). Liczba „2” w sąd
 | Przepis | Kwalifikator |
 |---|---|
 | art. 47 § 1 | I instancja — co do zasady jeden sędzia |
-| art. 47 § 2 pkt 1 | sędzia + dwóch ławników w sprawach z zakresu prawa pracy: lit. a (istnienie/treść/nawiązanie/wygaśnięcie stosunku pracy, bezskuteczność wypowiedzenia, przywrócenie do pracy i warunków, łącznie dochodzone roszczenia, odszkodowanie za wadliwe wypowiedzenie lub rozwiązanie); lit. b (równe traktowanie); lit. c (mobbing); lit. d (naruszenie dóbr osobistych — od 5.11.2026, Dz.U. 2026 poz. 1046) |
+| art. 47 § 2 pkt 1 | sędzia + dwóch ławników w sprawach z zakresu prawa pracy: lit. a (istnienie/treść/nawiązanie/wygaśnięcie stosunku pracy, bezskuteczność wypowiedzenia, przywrócenie do pracy i warunków, łącznie dochodzone roszczenia, odszkodowanie za wadliwe wypowiedzenie lub rozwiązanie); lit. b (równe traktowanie); lit. c (mobbing); lit. d (naruszenie dóbr osobistych — tylko w postępowaniach wszczętych od 5.11.2026, Dz.U. 2026 poz. 1046 art. 5) |
 | art. 47 § 2 pkt 2 | sprawy rodzinne z ławnikami: rozwód, separacja, bezskuteczność uznania ojcostwa, rozwiązanie przysposobienia |
 | art. 47 § 4 | prezes sądu może zarządzić skład trzech sędziów (zawiłość, precedens) |
 
