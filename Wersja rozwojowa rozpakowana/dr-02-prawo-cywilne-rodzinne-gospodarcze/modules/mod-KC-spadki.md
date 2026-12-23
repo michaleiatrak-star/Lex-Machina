@@ -328,5 +328,5 @@ Wynik pracy modułu:
 | Upływ terminu 6 miesięcy | Przyjęcie z dobrodziejstwem inwentarza z mocy prawa | Aktywne złożenie oświadczenia w terminie |
 | Długi przewyższające aktywa | Przyjęcie proste = odpowiedzialność całym majątkiem | Zawsze z dobrodziejstwem inwentarza gdy niepewne |
 | Nieważny testament | Brak wymagań formy / zdolności do czynności | Analiza przez prawnika przed wszczęciem postępowania |
-| Zaginięcie testamentu | Testament nie znaleziony | Wniosek do sądu o przeszukanie akt; notariusze (CRRN) |
+| Zaginięcie testamentu | Testament nie znaleziony | Wniosek do sądu o przeszukanie akt; Notarialny Rejestr Testamentów (KRN) |
 | Pominięcie przy zachowku | Rozliczenie darowizn z przeszłości | Pełna analiza darowizn za życia spadkodawcy |

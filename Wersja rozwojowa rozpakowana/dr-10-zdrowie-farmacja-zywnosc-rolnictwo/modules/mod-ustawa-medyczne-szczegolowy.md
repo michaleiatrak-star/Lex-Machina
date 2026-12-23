@@ -58,20 +58,16 @@ ZAKRES: Zdarzenia medyczne w szpitalach (hospitalizations) od 06.09.2023
   → Uszkodzenie ciała lub rozstrój zdrowia pacjenta
   → Śmierć pacjenta — roszczenia bliskich
 
-PROGI KWOTOWE — ✅ ZAKTUALIZOWANE 2026-07-30 (FAZA 3E/ZASADA 14):
-  poprzednie kwoty (200 000/100 000 zł) to BAZOWE wartości SPRZED
-  waloryzacji — AKTUALNE, obowiązujące od 06.09.2025 (potwierdzone
-  niezależnie w mod-ustawa-prawa-pacjenta-framework.md, transza
-  27z105 tej sesji, zgodność potwierdzona):
-  → Uszkodzenie ciała / rozstrój zdrowia: do **230 821 zł**
-  → Śmierć: do **115 411 zł** (na rzecz każdego uprawnionego)
-  ⚠️ Kolejna coroczna waloryzacja: 06.09.2026 — sprawdź nową kwotę,
-  jeśli data użycia przypada PO tym dniu
+PROGI KWOTOWE od 06.09.2026 (kwoty z publikacji branżowych — potwierdź na stronie RPP):
+  → Zakażenie, uszkodzenie ciała, rozstrój zdrowia: **2 393–239 131 zł**
+  → Śmierć: **23 914–119 566 zł** (na rzecz każdego uprawnionego)
+  → 06.09.2025–05.09.2026: do 230 821 zł / 115 411 zł; bazowe z ustawy: 200 000 / 100 000 zł (art. 67s)
 
 PROCEDURA:
-  Wniosek do Prezesa RPP → Komisja RPP (90 dni) → propozycja świadczenia
-  → AKCEPTACJA: wypłata (zrzeczenie się dalszych roszczeń!)
-  → ODMOWA lub ODRZUCENIE: wniosek o ponowne rozpatrzenie (30 dni) → WSA
+  Wniosek do Rzecznika Praw Pacjenta → opinia Zespołu (2 mies., art. 67x) → decyzja RPP w 3 mies.
+  od kompletnego i opłaconego wniosku (art. 67za ust. 3)
+  → odwołanie do Komisji Odwoławczej przy RPP (art. 67ze), potem skarga do sądu administracyjnego
+  → po prawomocności: 30 dni na oświadczenie o przyjęciu lub rezygnacji (art. 67zc)
 
 ⚠️ PRZYJĘCIE ŚWIADCZENIA Z FKZM = ZAMKNIĘCIE ŚCIEŻKI SĄDOWEJ
   Rozważ dokładnie przed akceptacją — nie łącz z pozwem cywilnym
@@ -178,7 +174,7 @@ BENCHMARKING:
     "zgoda na zabieg art. 19 ustawa o prawach pacjenta SN"
   ⚠️ NIEZWERYFIKOWANE — wyszukaj URL: sn.pl / orzeczenia.ms.gov.pl
 
-REKOMENDACJA: □ FKZM (do 200 000 zł, szybciej)  □ Pozew cywilny (bez limitu)
+REKOMENDACJA: □ FKZM (do 239 131 zł od 06.09.2026, szybciej)  □ Pozew cywilny (bez limitu)
               □ Oba — UWAGA: FKZM zamyka ścieżkę sądową
 ```
 

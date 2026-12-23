@@ -8,7 +8,7 @@
 **Rozporządzenie (UE) 2022/1925 z 14.09.2022 r. o kontestowalnych i uczciwych rynkach w sektorze cyfrowym (DMA)**
 - Dz.Urz. UE L 265/1 z 12.10.2022
   VER: eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32022R1925 [2026-05-31]
-- Stosowanie: od **02.05.2023** (dla dozorcow bramy - gatekeeperow od 06.03.2024)
+- Stosowanie: od **02.05.2023** (obowiazki straznika: 6 miesiecy od wskazania uslugi w decyzji, art. 3 ust. 10; pierwsi - od 03.2024)
 - PL: Prezes UOKiK = wlasciwy organ krajowy egzekwujacy reguly z art. 1 ust. 6 DMA
   (art. 31 pkt 7c UOKiK, od 19.06.2025 - 2025/794 art. 2) (KOREKTA 2026-12-16: brak
   wskazania podstawy krajowej)
@@ -18,12 +18,13 @@
 ## Dozorcy bramy (Gatekeepers)
 ```
 Kryteria wyznaczenia (art. 3):
-  - Obroty >= 7,5 mld EUR lub cap. market >= 75 mld EUR
-  - >= 45 mln aktywnych end-users w UE + >= 10 000 przedsiebiorstw
-  - Status przez ostatnie 3 lata
+  - Obrot w UE >= 7,5 mld EUR w kazdym z 3 ostatnich lat obrotowych lub kapitalizacja >= 75 mld EUR
+  w ostatnim roku, ta sama usluga w >= 3 panstwach (ust. 2 lit. a) - domniemanie wzruszalne (ust. 5)
+  - >= 45 mln uzytkownikow koncowych miesiecznie + >= 10 000 uzytkownikow biznesowych rocznie w UE
+  - Progi uzytkownikow osiagniete w kazdym z 3 ostatnich lat obrotowych
 
-Wyznaczeni przez KE (2024): Alphabet (Google/Android), Apple, Meta, Microsoft,
-  Amazon, ByteDance (TikTok), Samsung (czesciowo) - AKTUALIZUJ:
+Wyznaczeni przez KE (stan 10.2026, zrodla wtorne - 7 podmiotow): Alphabet (Google/Android), Apple, Meta, Microsoft,
+  Amazon, ByteDance (TikTok), Booking (od 13.05.2024); Samsung NIE jest straznikiem dostepu - AKTUALIZUJ:
   web_search: "DMA gatekeepers designated 2025 European Commission list"
 ```
 
@@ -46,7 +47,8 @@ Wymagane:
 ```
 Za naruszenie: Do 10% globalnego obrotu
 Powtarzajace sie: Do 20% globalnego obrotu
-Zakaz przejec:    Przy systemowych naruszeniach - do 10 lat
+Zakaz przejec:    systematyczne naruszenia (co najmniej 3 decyzje w 8 lat, art. 18 ust. 3) - na
+                  OGRANICZONY okres, bez liczby lat w przepisie (art. 18 ust. 2)
 ```
 
 ## Weryfikacja online

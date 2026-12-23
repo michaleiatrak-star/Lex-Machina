@@ -304,15 +304,16 @@ TRYB EGZEKUCJI NALEŻNOŚCI PIENIĘŻNYCH:
     egzekucja z nieruchomości
 
 UPRAWNIENIA ZOBOWIĄZANEGO:
-  → Zarzuty (art. 33 UPEA): w ciągu 7 dni od doręczenia TW — najważniejszy środek
-    Podstawy: wykonanie obowiązku, brak wymagalności, przedawnienie,
-              błąd co do osoby, brak podstawy prawnej TW, brak doręczenia decyzji
+  → Zarzut do wierzyciela przez organ egzekucyjny (art. 33 § 1 UPEA) — najważniejszy środek
+    Podstawy (§ 2): nieistnienie obowiązku, określenie niezgodne z jego treścią, błąd co do
+              zobowiązanego, brak wymaganego upomnienia, wygaśnięcie, brak wymagalności
   → Skarga na czynności egzekucyjne (art. 54 UPEA)
   → Wniosek o zawieszenie egzekucji
 
 ⚠️ TERMINY:
-  Zarzuty: 7 dni od doręczenia TW (ZAWITY — art. 33 §1 UPEA)
-  Skarga na czynności: 14 dni (weryfikuj aktualny termin)
+  Zarzut wniesiony w 7 dni od doręczenia odpisu TW zawiesza egzekucję (art. 35 § 1 UPEA);
+  później nadal dopuszczalny — terminy końcowe w art. 33 § 5 UPEA
+  Skarga na czynność: 7 dni od doręczenia odpisu dokumentu (art. 54 § 3 UPEA)
 ```
 
 ---
@@ -400,7 +401,7 @@ NSA (linia):
 □ Czy mandat jest prawomocny czy można jeszcze odmówić?
 □ Termin na sprzeciw od wyroku nakazowego (7 dni) — czy nie upłynął?
 □ Termin na uchylenie mandatu (7 dni) — czy nie upłynął?
-□ Termin zarzutów egzekucyjnych (7 dni od TW) — czy nie upłynął?
+□ Zarzut w egzekucji — czy trwa 7 dni dające zawieszenie (art. 35 § 1 UPEA), czy nie minął termin końcowy (art. 33 § 5)?
 □ Czy to kara adm. (KPA Dz. IVa) → sprawdź termin przedawnienia 5 lat
 □ Czy opłata parkingowa → obrona TYLKO w egzekucji
 □ Taryfikator mandatów zweryfikowany w ELI (rozp. PRM 24.11.2003, t.j. Dz.U. 2013 poz. 1624 ze zm.; Dz.U. 2026 poz. 724 = punkty karne, nie mandaty)?

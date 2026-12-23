@@ -35,7 +35,7 @@ WSPÓLNE ZASADY DLA MODUŁU:
 | URE | Prawo energetyczne — Dz.U. 2026 poz. 43 według rejestru |
 | UKE | Prawo komunikacji elektronicznej — Dz.U. 2024 poz. 1221 (brak t.j.; ⏳ zm.: Dz.U. 2025 poz. 637, 820, Dz.U. 2026 poz. 252, 815 (od 4.07.2026 — art. 26: „uchyla się art. 42”), 1296); ustawa o wspieraniu rozwoju usług i sieci telekomunikacyjnych — Dz.U. 2026 poz. 562 t.j. (było: Dz.U. 2025 poz. 311 — nieaktualny t.j.; ELI 2026-10-12); ⏳ Po t.j.: Dz.U. 2026 poz. 815 (od 4.07.2026 — art. 13: nowe brzmienie art. 29d ust. 6a) |
 | KNF | ustawy sektorowe rynku finansowego — każdorazowo sprawdzić ISAP |
-| Sądowa kontrola | PPSA — Dz.U. 2026 poz. 143, chyba że przepis szczególny przewiduje inny sąd/tryb |
+| Sądowa kontrola | ⛔ **Nie WSA, lecz SO w Warszawie — sąd ochrony konkurencji i konsumentów (SOKiK):** UOKiK — miesiąc od doręczenia (art. 81 ust. 1); URE — 14 dni, zażalenie 7 dni (art. 30 ust. 2 i 4 PrEn); UKE — decyzje z wykazu ustawowego, w tym kary (Prawo komunikacji elektronicznej). **WSA/PPSA** (Dz.U. 2026 poz. 143): KNF i decyzje UKE spoza tego wykazu |
 
 ## WALIDACJA
 

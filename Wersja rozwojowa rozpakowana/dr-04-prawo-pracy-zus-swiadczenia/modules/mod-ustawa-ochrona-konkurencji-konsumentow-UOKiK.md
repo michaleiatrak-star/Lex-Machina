@@ -72,7 +72,7 @@ K6. Wybierz ścieżkę procesową (patrz niżej)
 | Inspekcja Handlowa | IH | Konkretny sklep, BHP produktu |
 | UOKiK | UOKiK | Zbiorowe naruszenie interesów konsumentów |
 | Sąd cywilny (roszczenie indywidualne) | SR / SO | Gdy inne ścieżki nieskuteczne |
-| ODR (platforma UE) | Komisja Europejska | Zakupy transgraniczne online |
+| ECK (Europejskie Centrum Konsumenckie) | sieć ECC | Zakupy transgraniczne; platforma ODR zamknięta 20.07.2025 (rozp. (UE) 2024/3228) |
 
 ---
 
@@ -82,7 +82,7 @@ K6. Wybierz ścieżkę procesową (patrz niżej)
 |---|---|---|
 | Ukryte koszty przed finalizacją zamówienia | Obowiązek informacyjny ustawy o PK | Klauzula bezskuteczna; żądanie zwrotu |
 | Fałszywy licznik promocji (odliczanie) | Nieuczciwa praktyka rynkowa | Decyzja UOKiK; roszczenie cywilne |
-| Cena „przed obniżką" bez najniższej ceny z 30 dni | Zasady Omnibus (art. 4a ustawy o PK) | Naruszenie ustawy; kara UOKiK |
+| Cena „przed obniżką" bez najniższej ceny z 30 dni | art. 4 ust. 2 ustawy o informowaniu o cenach (Dz.U. 2023 poz. 168) | Kara IH do 20 000 zł, przy 3 naruszeniach w 12 mies. do 40 000 zł (art. 6); możliwa decyzja UOKiK |
 | Automatyczne przedłużanie subskrypcji bez jasnej zgody | Abuzywność; praktyka naruszająca zbiorowe interesy | Decyzja UOKiK; klauzula nie wiąże |
 | Regulamin wyłącza ustawową odpowiedzialność sprzedawcy | Klauzula abuzywna (art. 385¹ KC) | Klauzula nie wiąże — ex lege |
 | Fałszywe opinie konsumentów (kupione recenzje) | Nieuczciwa praktyka rynkowa (Omnibus) | Kara UOKiK; roszczenie cywilne |
@@ -114,10 +114,11 @@ Rejestr klauzul niedozwolonych UOKiK:
 
 ```
 Obowiązek: przy promocji podawać najniższą cenę z 30 dni poprzedzających obniżkę
-  → art. 4a ustawy o prawach konsumenta (Dz.U. 2026 poz. 1244 t.j.)
+  → art. 4 ust. 2 ustawy o informowaniu o cenach towarów i usług (t.j. Dz.U. 2023 poz. 168);
+   towar oferowany krócej niż 30 dni — ust. 3; szybko psujący się — ust. 4
   ⚠️ Weryfikuj aktualne brzmienie w ELI (RZĄD 1)
 
-Naruszenie: kara UOKiK + roszczenie cywilne konsumenta
+Naruszenie: kara wojewódzkiego inspektora IH (art. 6: do 20 000 / 40 000 zł); UOKiK przy zbiorowych interesach
   Brak najniższej ceny z 30 dni → informacja wprowadzająca w błąd
 
 Platformy online: obowiązek ujawniania parametrów rankingów (P2B/DSA)
@@ -168,7 +169,7 @@ Decyzja UOKiK:
 
 1. Dokumentuj naruszenie natychmiast (screenshoty z datą, archiwum www).
 2. Złóż reklamację pisemnie — zachowaj dowód doręczenia.
-3. Brak odpowiedzi w 14 dniach = reklamacja uznana (art. 7a ustawy o PK — weryfikuj w ELI (RZĄD 1)).
+3. Brak odpowiedzi w 14 dniach = reklamacja uznana (art. 7a ust. 1–2 ustawy o PK).
 4. Powiatowy Rzecznik Konsumentów — bezpłatna pomoc; warto użyć przed sądem.
 5. UOKiK nie rozstrzyga sporów indywidualnych — tylko zbiorowe.
 
@@ -221,8 +222,8 @@ web_search: "DSA platforma cyfrowa obowiązki Polska 2025 2026"
 
 ## ŹRÓDŁA ONLINE
 
-- Ustawa o ochronie konkurencji: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241221
-- Ustawa o prawach konsumenta: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20232759
+- Ustawa o ochronie konkurencji: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001714
+- Ustawa o prawach konsumenta: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001244
 - Rejestr klauzul UOKiK: https://rejestr.uokik.gov.pl
 - UOKiK (decyzje): https://uokik.gov.pl/decyzje.php
-- ODR (spory transgraniczne): https://ec.europa.eu/consumers/odr
+- ECK Polska (spory transgraniczne): https://konsument.gov.pl

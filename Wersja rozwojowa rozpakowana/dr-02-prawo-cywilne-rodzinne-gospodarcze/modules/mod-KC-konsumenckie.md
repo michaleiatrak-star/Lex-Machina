@@ -201,10 +201,10 @@ Termin roszczenia: 1 rok od dnia lotu (art. 205c PrLot) — zawieszony na czas r
 | Organ | Zakres | URL |
 |---|---|---|
 | UOKiK | Naruszenia zbiorowe, klauzule niedozwolone | uokik.gov.pl |
-| Inspekcja Handlowa | Konkretny sklep/usługodawca | gios.gov.pl |
+| Inspekcja Handlowa | Konkretny sklep/usługodawca | wojewódzki inspektorat IH (wykaz: uokik.gov.pl) |
 | Rzecznik Konsumentów (powiatowy) | BEZPŁATNA pomoc indywidualna | — |
 | Rzecznik Finansowy | Banki, ubezpieczenia, finanse | rf.gov.pl |
-| ODR (platforma UE) | Spory z zagranicznymi sprzedawcami online | ec.europa.eu/consumers/odr |
+| Europejskie Centrum Konsumenckie | Spory z zagranicznymi sprzedawcami (platforma ODR zlikwidowana 20.07.2025, rozp. (UE) 2024/3228) | konsument.gov.pl |
 
 
 ---

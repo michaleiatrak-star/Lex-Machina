@@ -1,5 +1,6 @@
 # CHANGELOG — dr-06-podatki-finanse-publiczne-aml
 
+- 3.99.47 (2026-12-23): Inspekcja 68 najstarszych modulow DR: terminy, organy, kary, progi i numery pomocowe porownane z ELI/EUR-Lex 2026-12-23; T28: 4 nowe wzorce
 - 3.99.46 (2026-12-23): art. 70 § 2, 3 i 6, art. 81b OP uzupełnione (ELI 2026-12-23)
 - 3.99.45 (2026-12-23): odczyt wierszy powołujących zmienione przepisy (W-10) i korekty opisów z ELI: art. 30, 38, 47, 177 KP; art. 767 KPC; art. 82 KW; art. 82–83 UKAS; art. 112b VAT; art. 7, 77–79 uor; PrBank 2026/1206 (ELI 2026-12-23)
 - 3.99.44 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach

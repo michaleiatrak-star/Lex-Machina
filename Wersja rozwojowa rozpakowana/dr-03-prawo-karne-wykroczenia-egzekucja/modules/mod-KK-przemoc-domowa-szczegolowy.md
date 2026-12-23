@@ -14,8 +14,8 @@
 
 NUMERY ALARMOWE — PODAJ NATYCHMIAST GDY SYTUACJA NAGŁA:
   112                — Policja / Pogotowie / Straż Pożarna
-  116 123            — Niebieska Linia (całodobowa, bezpłatna)
-  800 12 00 02       — Ogólnopolskie Pogotowie dla Ofiar Przemocy (bezpłatna)
+  800 120 002        — Niebieska Linia, Ogólnopolskie Pogotowie dla Ofiar Przemocy (całodobowo, bezpłatnie)
+  116 123            — ogólny telefon wsparcia dla dorosłych w kryzysie emocjonalnym (bezpłatny)
   22 668 70 00       — Niebieska Linia (Instytut Psychologii Zdrowia)
 ```
 

@@ -68,16 +68,13 @@ Wydawanie pozwolenia: procedura:
 ```
 Dopuszczenie do obrotu bez pozwolenia dla:
   → produktu leczniczego sprowadzanego z zagranicy
-  → na zapotrzebowanie lekarza dla konkretnego pacjenta
-  → gdy brak dostępności w Polsce (lub gdy wymaga tego interes pacjenta)
-
-Procedura:
-  → Lekarz wystawia zapotrzebowanie → do hurtowni farmaceutycznej
-  → Hurtownia składa wniosek przez SOID (System Obsługi Importu Docelowego)
-  → Prezes Urzędu wydaje zgodę (lub odmawia)
-  → Produkt może być wydany wyłącznie na receptę lekarza wnioskującego
-
-Podstawa prawna: art. 4 PF — weryfikuj aktualne brzmienie i procedurę w ELI (RZĄD 1)
+  → niezbędnego dla ratowania życia lub zdrowia pacjenta i dopuszczonego w kraju pochodzenia (ust. 1)
+  → podstawa: recepta oraz zapotrzebowanie lekarza potwierdzone przez konsultanta
+    z danej dziedziny medycyny (ust. 2)
+  → wyłączenia (ust. 3): odmowa lub cofnięcie pozwolenia; dostępny odpowiednik (ta sama
+    substancja, dawka i postać)
+Klęska żywiołowa / inne zagrożenie: czasowe dopuszczenie przez ministra zdrowia (ust. 8)
+Organ właściwy: minister zdrowia, NIE Prezes URPL; tryb elektroniczny (SOID) — sprawdź komunikat MZ
 ```
 
 ---
@@ -87,7 +84,8 @@ Podstawa prawna: art. 4 PF — weryfikuj aktualne brzmienie i procedurę w ELI (
 ### Zezwolenie na wytwarzanie (art. 38 PF)
 
 ```
-Wytwarzanie i import produktów leczniczych wymaga zezwolenia Prezesa Urzędu.
+Wytwarzanie i import produktów leczniczych wymaga zezwolenia GŁÓWNEGO INSPEKTORA
+FARMACEUTYCZNEGO (art. 38 ust. 1–2 PF).
 
 WYJĄTKI (art. 38 ust. 1 pkt 1 PF — weryfikuj):
   → apteki sporządzające leki recepturowe i apteczne
@@ -110,9 +108,10 @@ Zwolnienie serii = poświadczenie przez Osobę Wykwalifikowaną (art. 2 pkt 47a 
 
 ```
 Wytwarzanie, import i dystrybucja substancji czynnych (API):
-  → wymagają rejestracji u Prezesa Urzędu (nie pełnego zezwolenia wytwórczego)
-  → obowiązuje GMP substancji pomocniczych
-  → wytwórcy z państw trzecich: certyfikat GMP uznawany przez Prezesa Urzędu
+  → wymagają wpisu do Krajowego Rejestru Wytwórców, Importerów oraz Dystrybutorów Substancji
+    Czynnych — organ: GIF (art. 51b ust. 1–2 PF)
+  → obowiązuje GMP substancji czynnych
+  → wytwórcy z państw trzecich: nadzór i certyfikaty GMP — GIF
   → dostawcy API muszą figurować w dokumentacji rejestracyjnej leku
 ```
 
@@ -128,7 +127,7 @@ DEFINICJA REKLAMY (art. 52 ust. 1 PF — weryfikuj):
   produktu leczniczego, mające na celu zwiększenie liczby przepisywanych recept,
   dostarczania, sprzedaży lub konsumpcji produktów leczniczych.
 
-NIE JEST REKLAMĄ (art. 52 ust. 2 PF):
+NIE JEST REKLAMĄ (art. 52 ust. 3 PF):
   → oznakowanie opakowania i ulotka dla pacjenta
   → korespondencja z odpowiedzią na pytanie o konkretny produkt
   → informacje o cenach i wykazach zamieszczone w hurtowniach/aptekach
@@ -148,9 +147,11 @@ OBLIGATORYJNE ELEMENTY reklamy (art. 53 PF — weryfikuj aktualne brzmienie):
 BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
   → sugerowanie że produkt jest suplementem diety lub kosmetykiem
   → zapewnienie o braku działań niepożądanych
-  → reklama skierowana wyłącznie lub głównie do dzieci
-  → reklama przez lekarzy, farmaceutów lub inne osoby polecające w ramach zawodu
-  → sponsorowanie przekazów skierowanych do ogółu, jeśli dotyczą leków Rx
+  → kierowanie reklamy do dzieci lub jakikolwiek element do nich kierowany (art. 53 ust. 3)
+  → prezentowanie przez osoby znane publicznie, naukowców, osoby z wykształceniem medycznym
+    lub farmaceutycznym (także sugerujące je) albo odwołanie do ich zaleceń (art. 55 ust. 1)
+  → reklama do publicznej wiadomości leków Rx, odurzających i psychotropowych oraz refundowanych,
+    także o identycznej nazwie (art. 57 ust. 1–1a)
 ```
 
 ### Reklama kierowana do profesjonalistów (HCP)
@@ -161,9 +162,12 @@ DOPUSZCZALNA DLA: leków Rx i OTC, kierowana do lekarzy, farmaceutów, ratownik�
 WYMOGI (art. 56–58 PF — weryfikuj):
   → informacja zgodna z ChPL (Charakterystyką Produktu Leczniczego)
   → nazwa produktu, ChPL, data zatwierdzenia, data reklamy
-  → zakaz oferowania prezentów powyżej wartości "de minimis" (weryfikuj aktualne limity)
+  → zakaz korzyści, prezentów i wycieczek; wyjątek: przedmioty do 100 zł związane z praktyką,
+    ze znakiem firmy lub produktu (art. 58 ust. 1 i 3)
   → zakaz uzależniania korzyści od ilości przepisywanych recept
-  → próbki: wyłącznie na pisemny wniosek, max 4 szt. rocznie, z ChPL, bez próbek narkotyków
+  → próbki (art. 54 ust. 3 i 5): na wniosek w formie pisemnej lub dokumentowej, do 5 opakowań
+    rocznie tego samego leku na osobę, najmniejsze opakowanie, z ChPL; bez środków odurzających
+    i psychotropowych
 
 ZAKAZ: reklamy produktów w trakcie badań klinicznych (bez zatwierdzonego pozwolenia)
 ```
@@ -172,9 +176,12 @@ ZAKAZ: reklamy produktów w trakcie badań klinicznych (bez zatwierdzonego pozwo
 
 ```
 Organ nadzoru: Główny Inspektor Farmaceutyczny (GIF) — art. 62 PF
-Procedura: GIF nakazuje zaprzestanie i usunięcie reklamy, może nałożyć karę pieniężną
-Podstawa skargi: podmiot, któremu wyrządzono szkodę reklamą, lub organ może wszcząć
-Kara pieniężna: weryfikuj art. 62 i 127 PF — aktualne widełki po nowelizacji 2025
+Decyzje (art. 62 ust. 2): zaprzestanie reklamy, publikacja decyzji i sprostowania, usunięcie
+  naruszeń; pkt 1 i 3 z rygorem natychmiastowej wykonalności (ust. 3)
+Sankcje: GRZYWNA KARNA — art. 128 (korzyści wbrew art. 58) i art. 129 (reklama nieuprawniona,
+  leku niedopuszczonego, Rx, niewykonanie decyzji). Kara pieniężna do 1 000 000 zł
+  (od 2026-12-03, 2026/1518; wcześniej do 50 000 zł) dotyczy
+  reklamy APTEKI (art. 94a, 129b — nakłada WIF); art. 127 nie dotyczy reklamy.
 ```
 
 ---
@@ -191,18 +198,22 @@ PODMIOT UPRAWNIONY DO UZYSKANIA ZEZWOLENIA (art. 99 ust. 4 PF):
           - przedmiotem działalności jest WYŁĄCZNIE prowadzenie aptek
           - wspólnikami/partnerami są WYŁĄCZNIE farmaceuci z prawem wyk. zawodu
 
-ZAKAZ SUKCESJI (art. 99 ust. 4 PF in fine):
+  pkt 3: uczelnia prowadząca kształcenie na kierunku farmacja
+
+ZAKAZ SUKCESJI (art. 99 ust. 2a PF; wyjątek przy art. 553 § 2 — spółka spełnia ust. 4 pkt 2):
   → do zezwoleń nie stosuje się art. 494 §2, 531 §2, 553 §2 KSH
   → zezwolenie NIE przechodzi automatycznie na nabywcę w ramach połączenia/podziału spółki
 
 OGRANICZENIA ANTYKONCENTRACYJNE (art. 99 ust. 3 PF — weryfikuj aktualne brzmienie):
   → jeden podmiot (lub podmioty powiązane) nie może prowadzić więcej niż 1% aptek
     ogólnodostępnych w danym województwie
-  → limit 4 aptek per farmaceuta/spółka (po nowelizacji — weryfikuj aktualny stan)
+  → odmowa, gdy wnioskodawca, wspólnik, podmioty kontrolowane lub grupa prowadzą co najmniej
+    4 apteki (ust. 3a); zakaz przejęcia kontroli nad apteką z naruszeniem tych warunków (ust. 3aa)
 
-KRYTERIA GEOGRAFICZNO-DEMOGRAFICZNE (art. 99 ust. 3a–3b PF):
-  → odmowa gdy: liczba mieszkańców gminy / liczba aptek < 3000 per apteka
-    I odległość od planowanej apteki do najbliższej istniejącej < 500 m
+KRYTERIA GEOGRAFICZNO-DEMOGRAFICZNE (art. 99 ust. 3b i 3d PF):
+  → zezwolenie wydaje się, gdy ŁĄCZNIE: co najmniej 3000 mieszkańców gminy na aptekę I co najmniej
+    500 m do najbliższej apteki (niespełnienie JEDNEGO warunku = odmowa)
+  → nie stosuje się m.in. przy odległości co najmniej 1000 m i przy nabyciu całej apteki (ust. 3d)
 
 PRZENIESIENIE ZEZWOLENIA (art. 104a PF):
   → możliwe przy sprzedaży całej apteki (zorganizowana część przedsiębiorstwa)
@@ -217,18 +228,15 @@ TRYB ODWOŁAWCZY: odwołanie do GIF → skarga do WSA → NSA
 ### Cofnięcie zezwolenia (art. 103 PF — weryfikuj aktualne brzmienie)
 
 ```
-WIF COFA ZEZWOLENIE gdy apteka:
-  → prowadzi obrót produktami leczniczymi niedopuszczonymi do obrotu
-  → prowadzi obrót hurtowy produktami leczniczymi (zakaz dla aptek)
-  → w ciągu 3 miesięcy nie podjęła działalności / przerwała ją bez uzasadnienia
-  → narusza przepisy dot. informowania o cenach leków
-  → przekazuje dane pacjentów innym podmiotom (z wyjątkami po nowelizacji 2025)
-  → narusza art. 86a PF (zbywanie i przekazywanie produktów leczniczych)
-  → nastąpiła utrata prawa wykonywania zawodu przez farmaceutę-właściciela
-    i brak możliwości dalszego prowadzenia apteki
-
-DEREGULACJA 2025: projekt łagodzenia art. 103 ust. 2 pkt 4a — weryfikuj
-stan po wejściu w życie nowelizacji z 24.06.2025 (Dz.U. 2025 poz. 924)
+WIF COFA (obligatoryjnie, ust. 1): obrót produktami niedopuszczonymi; naruszenie art. 86a
+  (znikoma waga — można odstąpić, ust. 1b); utrata prawa wykonywania zawodu przez farmaceutę
+  uniemożliwiająca prowadzenie apteki. Także ust. 1a (art. 101 pkt 3).
+WIF MOŻE COFNĄĆ (ust. 2), m.in.:
+  → nieusunięcie uchybień wskazanych w decyzji; utrudnianie kontroli; uporczywe niezaspokajanie potrzeb
+  → nieuruchomienie w 4 miesiące od zezwolenia albo przerwa co najmniej 6 miesięcy (pkt 4)
+  → przekazywanie danych pacjenta, lekarza, świadczeniodawcy (pkt 4a; wyjątki: Inspekcja, NFZ, SIM)
+  → sprzedaż wysyłkowa bez zgłoszenia lub leków Rx (pkt 7–8)
+  → ograniczanie samodzielności aptekarza (pkt 10)
 ```
 
 ### Kierownik apteki (art. 88 PF)
@@ -236,15 +244,16 @@ stan po wejściu w życie nowelizacji z 24.06.2025 (Dz.U. 2025 poz. 924)
 ```
 Obowiązkowe zatrudnienie osoby odpowiedzialnej za prowadzenie apteki.
 Wymagania: farmaceuta z co najmniej 5-letnim stażem w aptece
-           LUB 3-letnim stażem + specjalizacja farmaceutyczna
+           LUB specjalizacja (farmacja apteczna, kliniczna, farmakologia) + 2 lata stażu (ust. 2 pkt 1)
 Odpowiedzialność: za przestrzeganie prawa farmaceutycznego w aptece
 ```
 
 ### Punkty apteczne i obrót pozaapteczny (art. 70–71 PF)
 
 ```
-Punkt apteczny: zezwolenie WIF; ograniczony asortyment (leki OTC + sprzęt rehab.)
-Obrót pozaapteczny: sklepy zielarsko-medyczne, sklepy ogólnodostępne, apteki szpitalne
+Punkt apteczny: zezwolenie WIF; tylko wieś bez apteki ogólnodostępnej (art. 70 ust. 3)
+Obrót pozaapteczny: sklepy zielarsko-medyczne, specjalistyczne zaopatrzenia
+  medycznego, ogólnodostępne — tylko leki bez przepisu lekarza (art. 71 ust. 1)
   → wykaz produktów dopuszczonych do sprzedaży pozaaptecznej — rozporządzenie MZ
   → weryfikuj aktualne rozporządzenie wykonawcze online
 ```
@@ -265,7 +274,7 @@ Wymogi dla hurtowni:
   → rejestracja dostaw i sprzedaży — pełna identyfikowalność serii
   → zakaz dystrybucji produktów leczniczych nieznanego pochodzenia
 
-GDP = Dobra Praktyka Dystrybucji — Rozporządzenie Komisji UE 2013/C 68/01
+GDP = Dobra Praktyka Dystrybucji — Wytyczne Komisji 2013/C 343/01 (nie rozporządzenie); definicja: art. 2 pkt 4 PF
   → transport w odpowiednich warunkach temperaturowych
   → weryfikacja autentyczności produktów (FMD — Falsified Medicines Directive)
 

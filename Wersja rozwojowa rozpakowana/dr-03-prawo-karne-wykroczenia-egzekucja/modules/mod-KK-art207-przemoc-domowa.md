@@ -17,9 +17,8 @@ nakaz opuszczenia lokalu przez sprawcę, zakaz zbliżania, izolacja ofiary.
 
 2. **Art. 157 §2 KK (lekki uszczerbek) — WYJĄTEK OD TRYBU PRYWATNO-SKARGOWEGO:**
    Lekki uszczerbek jest co do zasady prywatnoskargowy, ALE przy przemocy domowej staje się
-   ścigany **z urzędu**, gdy:
-   - Pokrzywdzony wspólnie zamieszkuje ze sprawcą, LUB
-   - Sprawca był wcześniej prawomocnie skazany za umyślne przestępstwo p-ko zdrowiu tej osoby
+   ścigany **z urzędu**, gdy pokrzywdzonym jest **osoba najbliższa zamieszkująca wspólnie ze
+   sprawcą** (art. 157 § 4 KK). Uprzednia karalność sprawcy nie jest przesłanką zmiany trybu.
    → W takim przypadku ofiara NIE musi wnosić prywatnego aktu oskarżenia.
 
 3. **Art. 190 §1 KK (groźba karalna) w kontekście przemocy domowej:**
@@ -30,9 +29,11 @@ nakaz opuszczenia lokalu przez sprawcę, zakaz zbliżania, izolacja ofiary.
 
 4. **NIEBIESKA KARTA (NK)** → procedura wszczynana przez Policję, MOPS, szkołę, służbę zdrowia —
    NIE TYLKO przez ofiarę. Uruchomienie NK nie wymaga zgody ofiary.
-5. **NAKAZ OPUSZCZENIA LOKALU (art. 11a ustawy)** → może wydać sąd LUB Policja/żandarmeria
-   natychmiast (tryb administracyjny — bez postępowania sądowego).
-   Nakaz policyjny → obowiązuje 14 dni → sąd przedłuża na wniosek.
+5. **NAKAZ OPUSZCZENIA LOKALU — dwa tryby:**
+   POLICJA natychmiast: nakaz i zakaz (art. 15aa ustawy o Policji), tracą moc po 14 dniach od wydania,
+   chyba że sąd udzielił zabezpieczenia, którym je przedłużono (art. 15ak ust. 1).
+   SĄD na żądanie osoby doznającej przemocy: opuszczenie mieszkania (art. 11a), zakaz zbliżania
+   i kontaktowania się (art. 11aa ustawy o przeciwdziałaniu przemocy domowej).
 6. **ZAKAZ ZBLIŻANIA (art. 275a KPK)** → środek zapobiegawczy w postępowaniu karnym,
    możliwy już przy zatrzymaniu sprawcy.
 7. **IZOLACJA OD SPRAWCY** → ofiara ma prawo pozostać w lokalu; to sprawca musi odejść.
@@ -41,8 +42,8 @@ nakaz opuszczenia lokalu przez sprawcę, zakaz zbliżania, izolacja ofiary.
 
 ## KLUCZOWE AKTY PRAWNE — WERYFIKUJ W ISAP PRZED POWOŁANIEM
 
-- Art. 207 KK (znęcanie) → ELI (RZĄD 1) (Dz.U. 2024 poz. 17 — weryfikuj)
-- Ustawa o przeciwdziałaniu przemocy domowej → ELI (RZĄD 1) (weryfikuj aktualną nazwę i numer)
+- Art. 207 KK (znęcanie) → ELI (RZĄD 1) (t.j. Dz.U. 2026 poz. 1342)
+- Ustawa o przeciwdziałaniu przemocy domowej → ELI (RZĄD 1) (t.j. Dz.U. 2024 poz. 1673)
   ⚠️ UWAGA: Ustawa była nowelizowana — zweryfikuj aktualną wersję w ISAP
 - Art. 275a KPK (zakaz zbliżania jako środek zapobiegawczy) → isap.sejm.gov.pl
 - Art. 11a ustawy antyprzemocowej (nakaz opuszczenia) → isap.sejm.gov.pl
@@ -56,7 +57,7 @@ nakaz opuszczenia lokalu przez sprawcę, zakaz zbliżania, izolacja ofiary.
 | Zatrzymanie sprawcy | Karny | Policja | Natychmiast |
 | Nakaz opuszczenia lokalu | Administracyjny | Policja / sąd | Natychmiast / do 14 dni |
 | Zakaz zbliżania (275a KPK) | Karny | Prokurator / sąd | W toku postępowania |
-| Niebieska Karta | Administracyjny | GKRPA / MOPS | Wszczęcie natychmiast |
+| Niebieska Karta | Administracyjny | Policja, pomoc społeczna, oświata, ochrona zdrowia, gminna komisja; prowadzi zespół interdyscyplinarny (art. 9a, 9d) | Wszczęcie natychmiast |
 | Zakaz zbliżania (wyrok) | Karny (art. 41a KK) | Sąd karny | W wyroku skazującym |
 | Zakaz zbliżania / kontaktowania / opuszczenie mieszkania (cywilny) | Cywilny — nieproces, art. 560² i n. KPC (sprawy z art. 11a–11ab ustawy o przeciwdziałaniu przemocy domowej; brzmienie od 15.08.2023, Dz.U. 2023 poz. 289); zabezpieczenie, w tym przedłużenie policyjnego nakazu/zakazu — art. 755² KPC | Sąd cywilny (rejonowy) | Orzeczenie lub zabezpieczenie (KOREKTA 2026-12-16: było „Cywilny (art. 755 KPC) … Zabezpieczenie tymczasowe”; t.j. KPC 2026/468) |
 
@@ -75,7 +76,7 @@ nakaz opuszczenia lokalu przez sprawcę, zakaz zbliżania, izolacja ofiary.
 ```
 
 **⚠️ PRIORYTET BEZPIECZEŃSTWA:** Gdy sytuacja jest nagła → poinformuj o numerach alarmowych
-(112, 116 123 Niebieska Linia) PRZED analizą prawną.
+(112; Niebieska Linia dla osób doznających przemocy 800 120 002 — całodobowo, bezpłatnie; 116 123 to ogólny telefon kryzysowy dla dorosłych) PRZED analizą prawną.
 
 ---
 

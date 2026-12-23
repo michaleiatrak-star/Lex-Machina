@@ -33,14 +33,17 @@ Organy: Prezes URPL (Urząd Rejestracji Produktów Leczniczych, Wyrobów
 Rejestr wyrobów medycznych: EUDAMED (baza UE) oraz baza krajowa URPL
 
 Klasyfikacja (MDR):
-  → Klasa I (niskie ryzyko): samoocena zgodności
+  → Klasa I (niskie ryzyko): samoocena; wyrób sterylny, z funkcją pomiarową lub narzędzie
+    chirurgiczne wielokrotnego użytku — jednostka notyfikowana w tym zakresie (art. 52 ust. 7 MDR)
   → Klasa IIa, IIb, III (wysokie ryzyko): jednostka notyfikowana (NB)
   → Klasa III + wyroby implantowalne: obowiązkowo jednostka notyfikowana
 
 Ocena kliniczna: obowiązkowa przed wprowadzeniem do obrotu
 Zdarzenia niepożądane i incydenty: obowiązek zgłoszenia do Prezesa URPL
-  → terminy zgłoszenia zróżnicowane wg powagi incydentu — weryfikuj
-    aktualne terminy w MDR art. 87 i wytycznych MDCG przed powołaniem
+  → terminy producenta od powzięcia wiadomości (art. 87 ust. 3–5 MDR): poważny incydent
+    15 DNI; zgon lub nieprzewidziane poważne pogorszenie stanu zdrowia 10 DNI; poważne zagrożenie
+    zdrowia publicznego 2 DNI; można złożyć zgłoszenie wstępne (ust. 6)
+  ✅ [VER] RZĄD 1 2026-12-23, CELEX 02017R0745-20261109
 ```
 
 ### Obowiązki podmiotów gospodarczych (MDR)
@@ -51,7 +54,7 @@ WYTWÓRCA:
   → Ocena zgodności (samoocena lub z udziałem jednostki notyfikowanej — wg klasy)
   → Oznakowanie CE — wymagane przed wprowadzeniem do obrotu w UE
   → System UDI: przypisanie unikalnego identyfikatora wyrobu + rejestracja w EUDAMED
-  → Nadzór po wprowadzeniu do obrotu (PMS) — dla klasy I; okresowe raporty
+  → Nadzór po wprowadzeniu do obrotu (PMS) — wszystkie klasy; raport PMS dla klasy I; okresowe raporty
     o bezpieczeństwie (PSUR) — dla klas IIa/IIb/III
   → Przechowywanie dokumentacji technicznej, deklaracji zgodności i certyfikatów:
     ✅ POTWIERDZONE 2026-07-30: co najmniej **10 LAT** od wprowadzenia
@@ -59,8 +62,9 @@ WYTWÓRCA:
     (art. 10 ust. 8 MDR), a dla WYROBÓW DO IMPLANTACJI — co najmniej
     **15 LAT** — potwierdzone jednogłośnie w 8+ zgodnych źródłach
     (pacjentwbadaniach.abm.gov.pl [Rząd 1], cemed.info, iso.org.pl)
-  → Producenci spoza UE: obowiązek wyznaczenia osoby odpowiedzialnej za zgodność
-    regulacyjną (PRRC) lub stały dostęp do takiej osoby
+  → KAŻDY producent: osoba odpowiedzialna za zgodność regulacyjną (PRRC) w organizacji;
+    mikro- i mali przedsiębiorcy — stały dostęp do takiej osoby (art. 15 ust. 1–2 MDR)
+  → Producent spoza UE: upoważniony przedstawiciel w UE (art. 11 MDR), także z dostępem do PRRC (art. 15 ust. 6)
 
 IMPORTER / DYSTRYBUTOR:
   → Odrębne, własne obowiązki weryfikacyjne wynikające z MDR (rozdz. II) —
@@ -75,6 +79,8 @@ EUDAMED:
     ogłoszenia jego pełnej funkcjonalności w Dzienniku Urzędowym UE
     (rozp. (UE) 2024/1860, zmiana art. 34 MDR/IVDR) — weryfikuj aktualny status
     modułów: health.ec.europa.eu/medical-devices-eudamed
+  → Od 28.05.2026 obowiązkowe: podmioty, wyroby/UDI, jednostki notyfikowane i certyfikaty,
+    nadzór rynku; obserwacja (vigilance) i badania kliniczne — sprawdź status u źródła
 ```
 
 ---
@@ -86,7 +92,7 @@ EUDAMED:
   substancję czynną — rozgraniczenie kwalifikacji)
 - DR-11 (cyfrowe/RODO) — gdy wyrób medyczny zawiera oprogramowanie z AI
   (→ BAS-W36, AI Act — wyroby medyczne jako systemy wysokiego ryzyka,
-  termin 02.08.2027 dla komponentów podlegających odrębnym normom)
+  termin 02.08.2028 dla zał. I — art. 113 po zmianie rozp. (UE) 2026/1744)
 
 ---
 
@@ -100,9 +106,9 @@ EUDAMED:
 □ Oznakowanie CE i UDI przypisane?
 □ Rola podmiotu: wytwórca / importer / dystrybutor / upoważniony przedstawiciel
   — czy obowiązki właściwe dla tej roli zostały zidentyfikowane?
-□ Producent spoza UE — czy wyznaczono PRRC (osobę odpowiedzialną za zgodność)?
+□ Czy producent ma PRRC? Producent spoza UE — czy wyznaczył upoważnionego przedstawiciela?
 □ Czy zgłoszono zdarzenie niepożądane do Prezesa URPL w aktualnym terminie
-  (weryfikuj MDR art. 87 + wytyczne MDCG — terminy zależą od powagi incydentu)?
+  (art. 87 MDR: 15 / 10 / 2 dni)?
 □ Status modułów EUDAMED zweryfikowany (czy obowiązkowy dla tego zgłoszenia)?
 □ Czy wyrób zawiera komponent AI? → sprawdź BAS-W36 (DR-11/DR-04)
 ```

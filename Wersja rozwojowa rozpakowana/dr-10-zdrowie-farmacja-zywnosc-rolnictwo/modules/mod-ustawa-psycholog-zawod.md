@@ -118,16 +118,13 @@ przejściowych dot. nauczycieli-psychologów):
     zakresu czynności
   → art. 94 ust. 1: katalog kar dyscyplinarnych, w tym pkt 4 (ograniczenie
     zakresu czynności) i pkt 5 (zawieszenie prawa wykonywania zawodu)
-  → WERYFIKUJ pełny katalog i procedurę w ELI (RZĄD 1) przed powołaniem — powyżej
-    tylko fragmenty potwierdzone przez cytowania w przepisach przejściowych
-    Karty Nauczyciela
+  → pełny katalog (ust. 1): upomnienie, nagana, kara pieniężna, ograniczenie czynności
+    (6 miesięcy–2 lata), zawieszenie (rok–5 lat), pozbawienie prawa wykonywania zawodu
 
-Wymogi dostępu do zawodu (wg komentarzy — WERYFIKUJ dokładne brzmienie
-w ustawie przed cytowaniem):
-  → ukończenie studiów psychologicznych
-  → odbycie stażu (komentarz FOR wskazuje 150 godzin — WERYFIKUJ w ustawie)
-  → przynależność do samorządu zawodowego psychologów (organizowanego na
-    wzór izb lekarskich/adwokackich)
+Dostęp do zawodu: prawo wykonywania zawodu i wpis do Rejestru (art. 5, 9; wniosek z opłatą
+  z art. 13 ust. 1); obowiązkowa przynależność do jednej izby regionalnej (art. 16)
+Po wpisie: współpraca z opiekunem — 150 godzin, w tym co najmniej 75 stacjonarnie (art. 17 ust. 7, Dz.U. 2026 poz. 187);
+  opiekuna wskazuje regionalna rada w 30 dni od wpisu (art. 18 ust. 1). To wymóg PO wpisie, nie przed.
 ```
 
 ---

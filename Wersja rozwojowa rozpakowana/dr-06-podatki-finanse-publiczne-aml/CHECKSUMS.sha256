@@ -2,7 +2,7 @@
 963c0fb229e8432784266543797c913f1a763ca7b3c2e70218f5d0652ea1f92d  ./MAPA-AKTOW.md
 c51e0247bbfb3b9377a8c8018bf6a3917f020a47b1579f1cc36ddf6b0e2782da  ./MAPA-POKRYCIA.md
 7c457e1307ad99afea550a549ede21895435a27f83e9063245575b7342edcca4  ./PORTABILITY-MANIFEST.md
-e69bf9ad0213a9c0302d4392d9a1713b5ccadcdf43c96ba58e5315bacf8c2f44  ./SKILL.md
+00c0e9d43c1f04d5de1b1d59cf8af970a60fa395b7d98642f4b0c09b6e9ef71b  ./SKILL.md
 eb63533a1bcbaacf53015c7383a52b4cd8ed67d6c8b96b1f99a35fcecfdbc6a6  ./WZORY-URZEDOWE.md
 0723118e130945c731bd069a055c853011fcada42c7815680bd87b474239c8c5  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -34,7 +34,7 @@ a6aabafda747403b6e969623902c6ad5ee55d57366b71a79f5675f8a9c0385ed  ./modules/mod-
 611a6a74a9cd7ce54a91db9ac777436a42e34ff40266250a9d70980e1676efab  ./modules/mod-VAT-transakcje-fakturowanie.md
 000112ff5fe6c12494b19a7b524b27daf7e36cdce38387087a02a67cc89f3242  ./modules/mod-alkohol-tyton-regulacja-sprzedazy.md
 54453f0a2163a58fb4d63084b034f4371f8606fe2fcf6e443e47618dcab3d3d6  ./modules/mod-clo-podroznych-limity-towary-zabronione.md
-5c75710bcbeb4f7122a852343e7172fc654a441fd9ca754c7951cd13d3d47692  ./modules/mod-interpretacje-definicje-podatkowe.md
+6d03048641d958bb5f729a0fa8281902b77b48b0c26a4a933695ae588b3ddf5f  ./modules/mod-interpretacje-definicje-podatkowe.md
 736671ccae191ceb92ef55567ab72829dc496b58bf6a43fb8b007939dc13e7c0  ./modules/mod-kasy-rejestrujace-fiskalizacja.md
 5e73cf1e23c9f2d05f7ece486ad180f14811fdc7b4d49f2d9a67351da53d9985  ./modules/mod-limit-platnosci-gotowkowych.md
 bed68d64082bd37f1abf656253d3f28e6616ee2828af3018c57d1423d34ef0ca  ./modules/mod-odliczenia-uzytek-mieszany-firma-prywatny-KUP.md
@@ -80,5 +80,5 @@ a5b29f73b46ab265ae6ba5c44d0a97d9a32d26ede6dd85305c39bb293516e556  ./modules/vat-
 a25b754600c6d5240a0fcb8c6eba165739c9c87e346044666d70b098c4d65120  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
 96b0b7e6d97ec2eee1d0e3790763ad44fad0ec2d2a0aafb6404e60617d203450  ./references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md
 917e190c5b7f72f753c2ca739edef6ca06b29e6a8e410d70bf7f7d605703c839  ./references/BAZA-AKTOW-OKOLOPODATKOWYCH.md
-925b4ec306496585555d238b45bd05a1dc0990d68b908ea2598bc6cb1e13b885  ./references/CHANGELOG.md
+40a5e83b377589ecc2501a3d9edab9378526239b8ccefb0eab912deccdb612be  ./references/CHANGELOG.md
 0f04d7c347f094d44d41df4e026937cf23482a7e4ce7e3393ee611dad0c8e05a  ./references/HISTORIA-ZMIAN-PLIKOW.md

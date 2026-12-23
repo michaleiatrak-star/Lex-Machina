@@ -156,7 +156,7 @@ Mapowanie starych domen (14) na nowe kategorie (4) →
 → Aktualizacja SoA (nowe zabezpieczenia: 11 nowych w 27001:2022) →
 → Aktualizacja polityk i procedur →
 → Nowy audyt (migracyjny lub recertyfikacyjny) →
-→ Termin migracji: do 31.10.2025 (certyfikaty ISO 27001:2013 wygasają)
+→ Termin migracji upłynął 31.10.2025 — certyfikat na wersję 2013 nie jest już ważny; potrzebna nowa certyfikacja
     [WERYFIKUJ: sprawdź aktualny termin u jednostki certyfikującej / IAF]
 ```
 
@@ -164,7 +164,7 @@ Mapowanie starych domen (14) na nowe kategorie (4) →
 
 Sprawdź:
 - czy organizacja jest objęta KSC (podmiot kluczowy / ważny) — wpływa na obligatoryjność ISMS,
-- datę wygaśnięcia certyfikatu ISO 27001:2013 (termin migracji na 2022),
+- wersję certyfikatu (2013 po 31.10.2025 nieważny),
 - czy incydent bezpieczeństwa dotknął dane osobowe (równoległy obowiązek RODO),
 - właściwy CSIRT dla danego podmiotu (GOV / MON / NASK),
 - nakładanie DORA (sektor finansowy) — który reżim surowszy,
@@ -186,7 +186,7 @@ Sprawdź:
 |---|---|
 | Certyfikat ISO 27001 nie zwalnia z KSC | Prawidłowe — ISO 27001 jest akceptowaną metodą wykazania zgodności, nie zwolnieniem |
 | ISMS papierowy — brak wdrożenia | Wykazać audyty wewnętrzne, obsłużone incydenty, testy BCP |
-| Opóźnione zgłoszenie incydentu do CSIRT | Wykazać moment klasyfikacji jako "istotny" — termin biegnie od klasyfikacji |
+| Opóźnione zgłoszenie incydentu do CSIRT | Termin 24 h / 72 h biegnie od WYKRYCIA incydentu poważnego (art. 11 ust. 1 pkt 4–4a KSC), nie od klasyfikacji; wykazać chwilę wykrycia i przyczyny zwłoki |
 | Brak testów BCP/DRP | Przeprowadzić natychmiast; wykazać harmonogram i historię testów |
 | Certyfikat ISO 27001:2013 wygasł | Migracja na 2022 lub recertyfikacja — priorytet |
 
@@ -195,9 +195,9 @@ Sprawdź:
 Priorytety:
 
 1. Ustal, czy organizacja jest podmiotem kluczowym / ważnym wg KSC — to określa obowiązkowy zakres,
-2. Przy incydencie — odtwórz chronologię: wykrycie → klasyfikacja → zgłoszenie CSIRT,
+2. Przy incydencie — odtwórz chronologię: wykrycie → klasyfikacja → zgłoszenie CSIRT (terminy KSC biegną od WYKRYCIA),
 3. Sprawdź nakładanie RODO (72h do UODO) przy incydentach obejmujących dane osobowe,
-4. Przy certyfikacji 2013 — pilnuj terminu migracji na ISO 27001:2022,
+4. Certyfikat 2013 — okres przejściowy minął 31.10.2025; nie powołuj go jako dowodu bieżącej zgodności,
 5. ISO 27001 + ISO 22301 + ISO 31000 = zintegrowany system (IMS) — rozważ integrację,
 6. BCP/DRP: RTO i RPO muszą być weryfikowalne — bez testów są tylko deklaracjami,
 7. Przy sektorze finansowym — sprawdź DORA filar 1 (zarządzanie ryzykiem ICT) jako uzupełnienie.
@@ -208,7 +208,7 @@ Priorytety:
 |---|---|---|
 | Certyfikat ISO 27001:2013 wygasa | Brak aktualnego certyfikatu = utrata dowodu zgodności | Natychmiast inicjuj migrację na 2022 |
 | Incydent niezgłoszony do CSIRT | Sankcja KNF / KSC | Automatyczny trigger: wykrycie → klasyfikacja → zgłoszenie |
-| Naruszenie RODO niezgłoszone w 72h | Kara UODO do 20 mln EUR lub 4% obrotu | Procedura równoległego zgłoszenia RODO |
+| Naruszenie RODO niezgłoszone w 72h | Kara UODO do 10 mln EUR lub 2% obrotu (naruszenie art. 33 RODO — art. 83 ust. 4 lit. a) | Procedura równoległego zgłoszenia RODO |
 | ISMS nie obejmuje dostawców chmurowych | Luki w zakresie; ryzyko przerzucone bez podstawy | Umowy z klauzulami bezpieczeństwa + audyt cloud |
 | Brak BCP/DRP dla procesów krytycznych | Brak odporności na incydent | BIA + BCP + testy co rok |
 | NIS2 wdrożona nowelizacją KSC Dz.U. 2026 poz. 252 | Obowiązki podmiotów kluczowych i ważnych (rejestracja, zarządzanie ryzykiem, zgłaszanie incydentów 24 h / 72 h / miesiąc) | Brzmienie w ELI (t.j. 2026/20 + 2026/252) |

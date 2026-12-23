@@ -23,7 +23,7 @@ Arbitraż krajowy i międzynarodowy (KPC cz. V), zapis na sąd polubowny, skutec
 | Akt | Dz.U. / źródło |
 |---|---|
 | KPC cz. V (sąd polubowny) | Dz.U. 2026 poz. 468 t.j. — art. 1154–1217 |
-| KPC cz. IV (mediacja) | Dz.U. 2026 poz. 468 t.j. — art. 183¹–183¹⁵ |
+| KPC cz. I (mediacja) | Dz.U. 2026 poz. 468 t.j. — art. 183¹–183¹⁵ |
 | KSCU | Dz.U. 2025 poz. 1228 t.j. |
 | Konwencja nowojorska 1958 (uznanie i wyk. wyroków) | weryfikuj ratyfikację i zastrzeżenia |
 | Rozp. UE Bruksela I bis (1215/2012) | jurysdykcja i uznanie w UE |
@@ -42,7 +42,7 @@ Arbitraż krajowy i międzynarodowy (KPC cz. V), zapis na sąd polubowny, skutec
 □ Czy wyrok arbitrażowy zapadł? Na jakim etapie: uznanie / stwierdzenie wyk.?
 □ Etap: skarga o uchylenie / stwierdzenie wykonalności / mediacja / ENZ / EPDR?
 □ Czy dotyczy zamówień publicznych? → mediacja / ugoda przy KIO (odrębna procedura)
-□ Termin na skargę o uchylenie: 3 miesiące od doręczenia wyroku (art. 1208 KPC — weryfikuj)
+□ Termin na skargę o uchylenie: 2 miesiące od doręczenia wyroku (art. 1208 § 1 KPC), do sądu apelacyjnego
 ```
 
 ---
@@ -52,13 +52,15 @@ Arbitraż krajowy i międzynarodowy (KPC cz. V), zapis na sąd polubowny, skutec
 ### Zapis na sąd polubowny — warunki skuteczności
 
 ```
-Forma: pisemna (lub równoważna: telegram, telefaks, e-mail potwierdzający)
-       ⚠️ Weryfikuj art. 1162 KPC w ELI (RZĄD 1)
+Forma: pisemna; wystarczą pisma lub oświadczenia wymienione środkami porozumiewania się
+  na odległość, które utrwalają treść, albo odesłanie w pisemnej umowie do dokumentu
+  z zapisem (art. 1162 § 1–2 KPC)
 Zdatność arbitrażowa: spory majątkowe (z wyjątkiem alimentów) + niemajątkowe
                       gdy mogą być przedmiotem ugody sądowej
-Nieważność zapisu (art. 1164 KPC — weryfikuj):
-  → Zapis dotyczący sporów z umów z konsumentami zawartych przed sporem
-    może być abuzywny — weryfikuj orzecznictwo SN
+Zapis z konsumentem: tylko PO powstaniu sporu, forma pisemna, pod rygorem nieważności
+  wskazanie, że strony znają skutki zapisu (art. 1164¹ § 1–2 KPC)
+Zapis w sprawach z zakresu prawa pracy: tylko po powstaniu sporu, pisemnie (art. 1164 KPC)
+Zarzut zapisu przed sądem: przed wdaniem się w spór co do istoty (art. 1165 § 1 KPC)
 ```
 
 ### Postępowanie arbitrażowe
@@ -70,26 +72,34 @@ Prawo właściwe: strony wskazują; brak wskazania → arbitrzy stosują prawo w
 Zasady: rzetelne postępowanie, równe traktowanie stron, prawo do bycia wysłuchanym
 
 Po wyroku:
-  → Uznanie i stwierdzenie wykonalności przez SR
-    (art. 1212–1217 KPC — weryfikuj w ELI (RZĄD 1))
-  → Skarga o uchylenie: 3 miesiące od doręczenia wyroku (art. 1208 §1 KPC — weryfikuj)
-    Podstawy: nieważny zapis / brak zdatności arbitrażowej / naruszenie prawa do obrony /
+  → Uznanie i stwierdzenie wykonalności: na wniosek, sąd APELACYJNY (art. 1213 § 1,
+    art. 1213¹ § 1 KPC); wyrok zagraniczny — po rozprawie (art. 1215 § 1 KPC)
+  → Skarga o uchylenie: do sądu APELACYJNEGO, 2 miesiące od doręczenia wyroku albo
+    orzeczenia o wniosku o uzupełnienie / sprostowanie / wykładnię (art. 1208 § 1 KPC);
+    przestępstwo lub prawomocny wyrok w tej samej sprawie — od dowiedzenia się,
+    nie później niż 5 lat od doręczenia (art. 1208 § 2 KPC)
+  Podstawy: nieważny zapis / brak zdatności arbitrażowej / naruszenie prawa do obrony /
               sprzeczność z podstawowymi zasadami porządku prawnego (klauzula porządku publ.)
 ```
 
 ### Mediacja (art. 183¹–183¹⁵ KPC)
 
 ```
-Dobrowolna: w każdym czasie (przed i w toku postępowania)
+Dobrowolna: przed wszczęciem postępowania, a za zgodą stron także w toku sprawy (art. 183¹ § 1 i 4)
 Mediator: z listy stałych mediatorów sądowych lub wybrany przez strony
-Termin: brak ustawowego (ustalany przez strony i mediatora)
+Termin: ze skierowania sądu — do 3 miesięcy, z możliwością przedłużenia (art. 183¹⁰ § 1);
+  sprzeciw strony wobec skierowania — tydzień (art. 183⁸ § 2)
 
 Ugoda przed mediatorem:
-  → Tytuł egzekucyjny po zatwierdzeniu przez sąd (art. 183¹⁵ §1 KPC)
-  → Wniosek o zatwierdzenie: do SR właściwego dla sprawy
-  → Sąd odmawia zatwierdzenia gdy: sprzeczność z prawem lub zasadami współżycia
+  → Po zatwierdzeniu ma moc ugody sądowej; zatwierdzona przez nadanie klauzuli
+    wykonalności jest tytułem WYKONAWCZYM (art. 183¹⁵ § 1 KPC)
+  → Mediacja umowna: wniosek do SR miejsca zawarcia ugody, chyba że strony wskażą inny SR
+    (art. 183¹³ § 1 KPC)
+  → Sąd odmawia zatwierdzenia gdy: sprzeczność z prawem lub zasadami współżycia,
+    obejście prawa, niezrozumiałość lub sprzeczności (art. 183¹⁴ § 3 KPC)
 
-Koszty mediacji: strony dzielą po połowie (art. 183³ §1 KPC — weryfikuj)
+Koszty mediacji: wynagrodzenie i wydatki mediatora obciążają strony (art. 183⁵ § 1 KPC);
+  po skierowaniu przez sąd — część niezbędnych kosztów procesu (art. 98¹ § 1 KPC)
 ```
 
 ### Europejskie instrumenty procesowe
@@ -97,7 +107,7 @@ Koszty mediacji: strony dzielą po połowie (art. 183³ §1 KPC — weryfikuj)
 ```
 ENZ — Europejski Nakaz Zapłaty (Rozp. 1896/2006):
   → Transgraniczne roszczenia pieniężne niekwestionowane
-  → Formularz A: wniosek do SR (sąd właściwy wg Bruksela I bis)
+  → Formularz A: wniosek do SR albo SO wg właściwości rzeczowej (art. 505¹⁶ § 1 KPC)
   → Termin na sprzeciw pozwanego: 30 dni od doręczenia
   → Brak sprzeciwu → nakaz wykonalny we wszystkich państwach UE
 
@@ -115,7 +125,7 @@ EPDR — Drobne roszczenia transgraniczne (Rozp. 861/2007):
 |---|---|---|
 | Nieważny zapis arbitrażowy | Klauzula zbyt ogólna / abuzywna (konsumenci) | Analiza przed podpisaniem umowy |
 | Brak zdatności arbitrażowej | Sprawa poza zakresem art. 1157 KPC | Sprawdź przedmiot sporu przed wszczęciem |
-| Przekroczenie terminu skargi | 3 miesiące — zawity | Oblicz od doręczenia wyroku natychmiast |
+| Przekroczenie terminu skargi | 2 miesiące (art. 1208 § 1 KPC) | Oblicz od doręczenia wyroku natychmiast |
 | Błędna jurysdykcja (ENZ/EPDR) | Pozwany w innym państwie UE | Weryfikuj Bruksela I bis przed złożeniem |
 
 ---
@@ -123,7 +133,7 @@ EPDR — Drobne roszczenia transgraniczne (Rozp. 861/2007):
 ## 5. STRATEGIA
 
 ### Wariant ostrożny
-Priorytet: termin (skarga o uchylenie — 3 miesiące), forma zapisu, zdatność arbitrażowa. Sprawdź regulamin i siedzibę arbitrażu przed wszczęciem.
+Priorytet: termin (skarga o uchylenie — 2 miesiące), forma zapisu, zdatność arbitrażowa. Sprawdź regulamin i siedzibę arbitrażu przed wszczęciem.
 
 ### Wariant ofensywny
 Kwestionuj ważność zapisu (abuzywność, forma) lub wyrok (naruszenie prawa do obrony, klauzula porządku publicznego). Wnioskuj o zabezpieczenie przed stwierdzeniem wykonalności.
@@ -136,7 +146,7 @@ Uznanie i stwierdzenie wykonalności → egzekucja w Polsce. Odmowa uznania → 
 ## 6. QUALITY GATE
 
 - [ ] Zapis arbitrażowy — forma i zdatność?
-- [ ] Termin skargi o uchylenie (3 miesiące) obliczony?
+- [ ] Termin skargi o uchylenie (2 miesiące, sąd apelacyjny) obliczony?
 - [ ] Prawo właściwe dla zapisu i meritum ustalone?
 - [ ] Właściwy instrument UE (ENZ / EPDR) dobrany?
 - [ ] Aktualne Dz.U. KPC zweryfikowane w ISAP?

@@ -38,7 +38,7 @@ czy podmiot należy do kategorii objętej obowiązkiem.
 - Testy odporności cyfrowej (filar 3) — TLPT dla znaczących podmiotów
 - Ryzyko dostawców ICT zewnętrznych (filar 4) — umowy, rejestr, due diligence
 - Wymiana informacji (filar 5) — uczestnictwo w platformach wymiany
-- Raportowanie do organu nadzorczego (KNF) — terminy 4h / 24h / 1 miesiąc
+- Raportowanie do organu nadzorczego (KNF) — terminy 4 h (max 24 h od wiedzy) / 72 h / miesiąc
 - Spory z dostawcami ICT — klauzule umowne wymagane przez DORA
 - Postępowania nadzorcze KNF za naruszenie DORA
 - Nakładanie DORA i NIS2/KSC — właściwa ścieżka compliance
@@ -79,17 +79,14 @@ Raportowanie:
                        (dwa nakładające się limity — który upłynie
                        pierwszy)
   Raport pośredni:     ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) —
-                       poprzednia wersja błędnie podawała "24 godziny"
-                       (to pomylenie z limitem zgłoszenia wstępnego).
-                       Poprawnie: 72 GODZINY od złożenia zgłoszenia
-                       wstępnego — potwierdzone w 6+ zgodnych źródłach
-                       (pentestica.pl, arcus.pl, eitt.pl, rkrodo.pl,
-                       legalgeek.pl)
-  Raport końcowy:      1 miesiąc (od rozwiązania incydentu / od
-                       złożenia raportu pośredniego — źródła się
-                       nieznacznie różnią co do punktu odniesienia,
-                       sprawdź dokładnie w RTS przed terminem)
-Organ: KNF (Komisja Nadzoru Finansowego)
+                       POPRAWNIE:
+                       72 godziny od wstępnego powiadomienia
+                       (rozp. del. 2025/301, art. 5 ust. 1 lit. b)
+  Raport końcowy:      miesiąc od sprawozdania śródokresowego albo
+                       jego ostatniej aktualizacji (art. 5 ust. 1 lit. c)
+  Weekend / dzień wolny: do południa następnego dnia roboczego (ust. 4) — nie dla wstępnego
+    i śródokresowego u banków, CCP, systemów obrotu, podmiotów kluczowych i ważnych (ust. 5)
+  Organ: KNF (Komisja Nadzoru Finansowego)
 Powiadamianie klientów: jeśli incydent dotyczy interesów finansowych
 ```
 
@@ -124,7 +121,7 @@ Warunek: poufność, ochrona danych, bez uszczerbku dla postępowań
 ```
 Zdarzenie ICT → Wykrycie i klasyfikacja (czy to "poważny incydent"?) →
 → [jeśli poważny] Zgłoszenie wstępne do KNF (4h) →
-→ Raport pośredni (24h) → Raport końcowy (1 miesiąc) →
+→ Raport pośredni (72h) → Raport końcowy (1 miesiąc) →
 → Powiadomienie klientów (jeśli wymagane) →
 → Analiza przyczyn źródłowych → Działania naprawcze →
 → Aktualizacja ram zarządzania ryzykiem ICT
@@ -172,7 +169,7 @@ Sprawdź:
 | Zarzut KNF | Kontrargument |
 |---|---|
 | Opóźnione zgłoszenie incydentu | Wykazać moment klasyfikacji jako "poważny" — termin biegnie od klasyfikacji, nie wykrycia |
-| Brak klauzul DORA w umowach | Umowy zawarte przed 17.01.2025 — sprawdź przepisy przejściowe DORA (art. 64) |
+| Brak klauzul DORA w umowach | Umowy zawarte przed 17.01.2025 — DORA NIE ma przepisu przejściowego dla starych umów (art. 64: stosowanie od 17.01.2025); wykaż plan i postęp renegocjacji |
 | Brak rejestru dostawców ICT | Rejestr istnieje — wykazać datę wdrożenia i zakres |
 | TLPT nie przeprowadzony | Czy podmiot jest "znaczący"? Klasyfikacja może być kwestionowana |
 | CMS papierowy bez wdrożenia | Wykazać dowody rzeczywistego wdrożenia: szkolenia, incydenty obsłużone, audyty |
@@ -185,7 +182,7 @@ Priorytety:
 2. Zidentyfikuj, który z 5 filarów jest przedmiotem sprawy,
 3. Przy incydencie — odtwórz dokładną chronologię: wykrycie → klasyfikacja → zgłoszenie,
 4. Przy postępowaniu nadzorczym — zgromadź dowody rzeczywistego (nie tylko formalnego) wdrożenia,
-5. Przy umowach z dostawcami — sprawdź przepisy przejściowe (stare umowy) i plan renegocjacji,
+5. Przy umowach z dostawcami — stare umowy też muszą spełniać art. 30 (brak okresu przejściowego); plan renegocjacji,
 6. Oceń nakładanie z NIS2/KSC — zastosuj reżim surowszy lub skonsultuj z KNF,
 7. Przygotuj plan wyjścia od dostawcy ICT jako element due diligence.
 
@@ -209,7 +206,7 @@ Szukaj w:
 | Brak planu wyjścia od dostawcy ICT | Krytyczna zależność; naruszenie art. 28 | Opracować plan wyjścia jako element umowy |
 | Nakładanie NIS2/DORA — luki | Niespójne wdrożenie obu reżimów | Zintegrowany program compliance |
 | Kwalifikacja jako "znaczący" — TLPT | Brak testu = naruszenie art. 26 | Monitorować progi klasyfikacji |
-| Stare umowy ICT bez klauzul DORA | Naruszenie po upływie przepisów przejściowych | Harmonogram renegocjacji |
+| Stare umowy ICT bez klauzul DORA | Naruszenie art. 30 od 17.01.2025 | Harmonogram renegocjacji |
 
 ## 12. Quality gate
 

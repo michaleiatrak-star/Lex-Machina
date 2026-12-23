@@ -2,7 +2,7 @@
 bc26910901010146ce2d198effcbe372dea04c5c4184714edb2e5ec92eb4922b  ./MAPA-AKTOW.md
 87997b6a2385ed2002d50f985ffdb901e4da816ad1bd9efdbd91586ff4e0859b  ./MAPA-POKRYCIA.md
 7114bc8b687168e76fb874a553183db97691e69a7864d60a31f348a6e408dc3f  ./PORTABILITY-MANIFEST.md
-98527c6a8c31cabe476fa759658a63735b0fdd4dbddc0ee076e14c651b5a1146  ./SKILL.md
+f26687dd642779bbd527ae54709883da60183070f6f666abe30392a62a34af08  ./SKILL.md
 89ed3ca62a1e2340b89b8c4c5f9fcc52bf8119732cc3423b4d66c6d6b9fd8d80  ./WZORY-URZEDOWE.md
 d015e63761fe4291d6a7faa309515a05d52d9d0e65242b36d2693f056fef03b1  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -24,7 +24,7 @@ e6ef315bbfddad493049d1d3bfc79daaac371ee8367746ff8aae9956fa806e5e  ./modules/mod-
 0c70673d59ec7c3b2d6ebcdf11f3ed620752c7fa6962de254ce77c04893b27bc  ./modules/mod-KK-art18-22-formy-popelnienia.md
 753c7119353b2f0d0f9dcc317208a90367b62641a021bd1cb44ce64f823639b2  ./modules/mod-KK-art181-188a-przeciwko-srodowisku.md
 e4d7a693668394ea4ee222d7b20d1a96554c95631040fbb50dd0dc372cb72dc1  ./modules/mod-KK-art190a-stalking.md
-f4afda976fdd03353ff1bf211e532185bb9c8ba3e727c5915ae3d7a84e11a6d6  ./modules/mod-KK-art207-przemoc-domowa.md
+39c5fa8a9e6a2fc03d9f43af0eb1f1e48451da8a4290f16cb79385da3209e0db  ./modules/mod-KK-art207-przemoc-domowa.md
 f90308905fd90818aec696ff4357d0b0d7bb9d4e3d08f7e9590b2a43ad911276  ./modules/mod-KK-art212-216-przeciwko-czci.md
 de9d4020a82c262dcfd28947b4d4890aceac513b93ee8cf7d5c775c252dcfc31  ./modules/mod-KK-art222-226-ochrona-funkcjonariusza.md
 cdc6a443b63d4a8492a81ba1f6b29a3f9af159fc77cd5e60343c2c59c8a38444  ./modules/mod-KK-art228-231-korupcja-urzednicza.md
@@ -45,7 +45,7 @@ d8ecc2291f48cf3edc797412403ed7fc8fe2bf83c89365b3931ee19104dcceb5  ./modules/mod-
 8c1f259cf33655fea38534308baff3923a0e707067bbabd3bc15333ee8f9f12c  ./modules/mod-KK-cyberprzestepstwa-szczegolowy.md
 7c8935a5cd22b27b8dd145af4365099567a23d47b2ea060b88b1fd3777976e33  ./modules/mod-KK-kodeks-karny.md
 3175fffdde88bd440c42b5f922c1b30479ee9ef2d978ff834c1bd16e29ee8349  ./modules/mod-KK-kwalifikator-karnomaterialny.md
-b3003f09c79d1cfdccd7ec12b751dbe6ebbeb33dd1e9a9e3fe43774f2622a02c  ./modules/mod-KK-przemoc-domowa-szczegolowy.md
+2a998a91fd0c7d81ce867b5a65d5076f6423f366e8baa9a9f5cd119b689be356  ./modules/mod-KK-przemoc-domowa-szczegolowy.md
 eb8b2f26b6914d2945fe5044dd74da256605bee6001c6942f1cccc78337b169c  ./modules/mod-KK-slupy-fikcyjna-reprezentacja-spolki.md
 3ccc1593ac18e52a675bf33819375114ba01b95c6b5d811f13f658fb37006e1b  ./modules/mod-KKS-karny-skarbowy-i-AML.md
 86d18f81281b0550b3cf4ae570932572f2bad25be9f7e7a0ebb725833b685adc  ./modules/mod-KKW-current-state-COV.md
@@ -71,7 +71,7 @@ d55de4958596c337659167d4d7e3e0e275c176affafe9a6412de4a14cb64409a  ./modules/mod-
 260e182b549ac604c2f6443d7e3e331f25815d526b5fef32fc669c044f815dec  ./modules/mod-PRD-prawo-jazdy-punkty-karne.md
 c565bffea74a83aebf87cd5622a077e2e2269171ace5aafdd4522ef26cbc085e  ./modules/mod-czynny-zal-KK-KKS-samooskarzenie.md
 21b917757287290c0378a3a619ba3e806678ad2fb2861fc6a6b5ea1bb03fddff  ./modules/mod-dobrowolne-poddanie-sie-karze-KPK.md
-72843f976420d4c50392318e502f6ee6faaf3c60e1e7f53adfe63ed6fbacc4cd  ./modules/mod-grzywny-mandaty-szczegolowe.md
+2536a89d7711e1dedbcbab5bedb44b51ad5651c2ec25b496ef098527ae0368ab  ./modules/mod-grzywny-mandaty-szczegolowe.md
 9ccb79fa4a020c3e67aee1b5b28260fc63704cc7dc8e2c011ff3c761704591f2  ./modules/mod-lincz-ochrona-swiadkow-lowcy-pedofili.md
 18d5d9e71b417bb2418de030db1f553d63c3794c3d549f0674b1119b06cb32ec  ./modules/mod-narkomania-current-state-COV.md
 24edabc1ad09bf1df81c32bc47be0e38660c1353486efa71e829251898d0f712  ./modules/mod-nielegalny-pobor-mediow.md
@@ -87,5 +87,5 @@ d2c164bada1da129da53d11263faddae96ffc3ff35ffe3d8cc82efcf822495ce  ./modules/mod-
 31380a42959b9871e04edddb613836aeb5661a6bdb988a6919ffed4195d8984f  ./modules/mod-ustawa-ochrona-pokrzywdzonego-swiadka.md
 e5186972d626209c694caaeb6b86a0c05847bf646b43bf5d244df504a100337c  ./modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md
 9b8b2e84cb26cd83a697c554c178f34b3a5579f57c0462d86aac23c75bc02be9  ./modules/mod-ustawa-oplaty-w-sprawach-karnych.md
-892ab26ff31d44a7c405ae716a8fe8adfb789861869f4dae03500b1c52eed8be  ./references/CHANGELOG.md
+07853b9acea15c6818034dabdf7314bcd0791b26df74d2ed577a102b44de624f  ./references/CHANGELOG.md
 c537bcd52ab8b224148b204932e65753214dbef21468654ff293799339ba752d  ./references/HISTORIA-ZMIAN-PLIKOW.md

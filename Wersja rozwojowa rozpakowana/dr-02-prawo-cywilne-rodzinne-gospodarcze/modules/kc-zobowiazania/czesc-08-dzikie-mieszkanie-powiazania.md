@@ -58,25 +58,24 @@ JEDYNA LEGALNA DROGA: POSTĘPOWANIE SĄDOWE o EKSMISJĘ — podstawa
   okolicznościach NIE STANOWI NADUŻYCIA PRAWA (art. 5 KC) z
   uwzględnieniem art. 8 EKPC (prawo do poszanowania życia
   prywatnego/rodzinnego/MIESZKANIA) — POTWIERDZONE wyrokiem SO
-  Warszawa-Praga (IV Ca 2244/16, 14.10.2019, WCIĄŻ cytowany w 2026
-  r.): "eksmisja jest najdalej idącym, często NIEODWRACALNYM
+  Warszawa-Praga (IV Ca 2244/16, 23.07.2019): "eksmisja jest najdalej idącym, często NIEODWRACALNYM
   ograniczeniem prawa do mieszkania; już samo ZAGROŻENIE eksmisją
   jest ingerencją" w to prawo — NIE wystarczy stwierdzić "brak
   tytułu prawnego = eksmisja zasądzona" bez dalszej analizy
 
 WYŁĄCZENIA Z OCHRONY PRZYSŁUGUJĄCEJ "ZWYKŁYM" LOKATOROM (dziki
   lokator NIE KORZYSTA z tych przywilejów):
-  → art. 17 ustawy o ochronie praw lokatorów: CO DO ZASADY wyklucza
-    przyznanie MIESZKANIA SOCJALNEGO osobie, która zajęła cudzy
+  → art. 17 ust. 1 i 1a ustawy o ochronie praw lokatorów: CO DO ZASADY wyklucza
+    uprawnienie do NAJMU SOCJALNEGO LOKALU osoby, która zajęła cudzy
     dom/lokal BEZ tytułu prawnego — WYJĄTEK: sytuacje SZCZEGÓLNIE
     uzasadnione zasadami współżycia społecznego
   → BRAK OKRESU OCHRONNEGO (zimowego, 1.11-31.03): eksmisja
     "dzikiego lokatora" MOŻE nastąpić W DOWOLNYM CZASIE ROKU — TA
     SAMA zasada dotyczy sprawców przemocy domowej i osób rażąco
     naruszających porządek domowy
-  → MOŻLIWA "eksmisja na bruk" (bez zapewnienia LOKALU ZASTĘPCZEGO
-    czy TYMCZASOWEGO POMIESZCZENIA) — jeden z NIEWIELU przypadków w
-    polskim prawie, gdy to dopuszczalne
+  → BRAK prawa do TYMCZASOWEGO POMIESZCZENIA, gdy z tytułu wykonawczego wynika
+    zajęcie lokalu bez tytułu prawnego (art. 25d pkt 1) — komornik usuwa dłużnika do
+    noclegowni, schroniska lub innej placówki wskazanej przez gminę (art. 1046 § 5¹ KPC)
 
 ROSZCZENIA RÓWNOLEGŁE właściciela: ODSZKODOWANIE za bezumowne
   korzystanie z lokalu (patrz `czesc-06-bezumowne-korzystanie.md` — art. 224/225 KC lub art.
@@ -130,9 +129,9 @@ KTÓRY próbuje wyeliminować NIECHCIANEGO lokatora POZA drogą sądową):
   Konstytucji (WOLNOŚĆ dysponowania MIENIEM) — ⭐ POKAZUJE to, że
   NAWET WOBEC osoby zajmującej mieszkanie CAŁKOWICIE bezprawnie
   (squatting) — WŁAŚCICIEL WCIĄŻ RYZYKUJE odpowiedzialność karną Z
-  TEGO przepisu, JEŚLI podejmie SAMOPOMOC — ⚠️ WYNIK sprawy PRZED TK
-  NIE zweryfikowany W TEJ transzy, WYMAGA sprawdzenia AKTUALNEGO
-  stanu
+  TEGO przepisu, JEŚLI podejmie SAMOPOMOC — TK UMORZYŁ
+  postępowanie (postanowienie z 2.10.2019, ipo.trybunal.gov.pl): pytanie pozostało bez
+  rozstrzygnięcia, przepis obowiązuje bez zmian
 
 ⭐ PRAKTYCZNA REKOMENDACJA: JEDYNA bezpieczna ŚCIEŻKA to
   wypowiedzenie UMOWY → pozew O eksmisję → egzekucja PRZEZ
@@ -160,16 +159,9 @@ sprawie PRZED TK (trybunal.gov.pl, Rząd 1).
   należności ZA OKRES ich FAKTYCZNEGO, stałego ZAMIESZKIWANIA — NIE
   za CAŁY okres trwania UMOWY najmu
 
-⚠️ SYGNALIZOWANA ZMIANA (⚠️ status LEGISLACYJNY NIE w pełni
-  zweryfikowany W tej transzy, WYMAGA sprawdzenia AKTUALNOŚCI):
-  ŹRÓDŁA wskazują NA planowaną/PROPONOWANĄ zmianę, KTÓRA MIAŁABY
-  WYŁĄCZYĆ Z tej odpowiedzialności ZSTĘPNYCH (dzieci) najemcy,
-  KTÓRZY: kontynuują NAUKĘ, LUB mają przewlekłą CHOROBĘ/
-  niepełnosprawność — TE osoby NIE odpowiadałyby ZA zobowiązania Z
-  najmu, Z momentem OSIĄGNIĘCIA samodzielności EKONOMICZNEJ — BEZ
-  obowiązku zapłaty ZA WCZEŚNIEJSZY okres (TYLKO zobowiązania
-  PRZYSZŁE) — SPRAWDŹ, CZY ta ZMIANA już WESZŁA w ŻYCIE przed
-  cytowaniem W konkretnej SPRAWIE
+WYJĄTEK obowiązujący (art. 688¹ § 1 KC): nie odpowiadają pełnoletni zstępni pozostający
+  na utrzymaniu najemcy, którzy nie są w stanie utrzymać się samodzielnie; zakres
+  odpowiedzialności pozostałych — § 2 (czynsz i opłaty za okres stałego zamieszkiwania)
 
 Potwierdzone w 4+ zgodnych źródłach, w tym kodekscywilny.pl (Z
 dosłownym cytatem art. 688¹).

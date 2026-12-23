@@ -2,7 +2,7 @@ e089bbda971fc3c008be93f36d91adc4336262db1220e358d0d56ea5699d008d  ./JURYSDYKCJA.
 6253be0043954c57e488b901bca7bd6d99380d324a38610baa0db18b6d0f37a4  ./NOTICE
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 78709ccd5456a9e679a0411602a03e33167a7d7ad2b3a596d360272f833370f0  ./ROUTING-MAP.md
-bf0ee6d449266555b8a60a7ba54de0ea4536c1561196c6e5a60d5d073ec2750d  ./SKILL.md
+da2a19e7fb77c98b90891dab1a12583d841149ad2e511154cdea581644d6cb26  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 ff68969cec1d9ee1aaf56670aeac1c0eea9a9b74c6cff96803ebcf8178417202  ./krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md
@@ -15,7 +15,7 @@ d8bb88ecd27c3c669ff3ab4eda1b01381d8f2927f9c681c77685f6bf8c2d4f29  ./krajowe/anal
 7dfc5c6a03aa3bda24d1f55e0a7dc247ad582ec2c8b7387f8d36842161a64252  ./krajowe/analizator-umow-v1/references/mod-J4-finansowanie.md
 953671c27e6219edf3f10f25dae0df857e1ff297815b1599b6bd2c5574e8bedb  ./krajowe/analizator-umow-v1/references/mod-J5-umowy-wykonawcze.md
 e8e7432ec46c9b81529e7f7d2832908fa68326fd18c03a46c69da778b7d979a2  ./krajowe/analizator-umow-v1/references/mod-J7-pzp.md
-d849f606c50c294443dfec3dd3ddcc2bea2dc6257627995db0f6c13ed77b8e96  ./krajowe/analizator-umow-v1/references/mod-J8-b2c.md
+2cc2baf80aaf192824c62208b3f8351b22aa70222134bb3ca4e14b57aeba9ef1  ./krajowe/analizator-umow-v1/references/mod-J8-b2c.md
 a29ba8c67f8bce99b25f70e1a44b1745e6ae98bdd0971717fab9aa352db346bb  ./krajowe/analizator-umow-v1/references/mod-J9a-kod-ai.md
 ead22e203403dd938d440bedace734ea5f28513ff37f994ea2d4662317e267a3  ./krajowe/analizator-umow-v1/references/mod-MA-transakcje.md
 83e0fd3c51c3e26ee5392b91bf6f25610b92738e71b36caaa329e4101dd8725f  ./krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md
@@ -64,7 +64,7 @@ b37bebc28fd1bc0500de51fe28e37a938f41a220b8f696d827ac7e9bbd81c02e  ./krajowe/shar
 ff03524a01bf035a91faf7a065be9bec11f5d7a6f2ded14fb32f7b8bdc2af4a2  ./krajowe/shared/ZAWIADOMIENIA-KRZYZOWE.md
 b55dd8229ee08b953491dd11337e6e647f8f6e3ccf874c20beffd2a6e3f5e252  ./krajowe/shared/ZAZALENIE-ADRESAT-GATE.md
 5e95864d86bda0065b4fe9dc39b0b658b75e2394db043ff07299b74d4da4a8a9  ./krajowe/shared/ZMIANY-OD-AKTUALIZACJI.md
-af16e0bcaa11994934ca676135e1ee3590748b9c41d2695b196dbc974c2658ac  ./krajowe/shared/definicje/DEF-ADMINISTRACYJNE.md
+4d2f1e534c15a5eb7d4b127a83ff6ae19071bbf79f139d4edce55607388bb62f  ./krajowe/shared/definicje/DEF-ADMINISTRACYJNE.md
 1980d1819ab92f7b0d706b5abc1a2b87213f56b7ad407f0647bf53698f97c1a7  ./krajowe/shared/definicje/DEF-BUDOWLANE-DROGOWE.md
 b1cf6c2dfb07152eee6f0ddc39d825ed715a83fe9585666c16cb8ee6817bb20a  ./krajowe/shared/definicje/DEF-CYWILNE-WYKLADNIA.md
 d4cd5b5fe00812618849b3cd858b2e8aa455951bdef56e15fb42d49db97b07c6  ./krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md
@@ -180,5 +180,5 @@ f516617dbeb8440625f4253f69a16d82523f778d35cfd8a4f3f867088f92fd3e  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-404630c2fbb462c6885bbedf2f7546579471e1cb96334b2497343d20ba7a843b  ./references/CHANGELOG.md
+a5f5e8327a0fa13457858dc82ab7c79239cd2c5165079343925732c0ff2943a2  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

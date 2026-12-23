@@ -16,7 +16,7 @@ Weryfikuj aktualne wymagania AI Act w eur-lex.europa.eu oraz wytycznych EAIA (EU
   [VER: eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32024R1689]
   Stosowanie etapami:
   → 02.02.2025: zakazy systemów AI o niedopuszczalnym ryzyku (Rozdz. II)
-  → 08.08.2025: obowiązki dla GPAI (modeli ogólnego przeznaczenia) + organy nadzorcze
+  → 02.08.2025: obowiązki dla GPAI (modeli ogólnego przeznaczenia) + organy nadzorcze
   → 02.08.2026: ogólna data stosowania (pozostałe przepisy)
   → 02.12.2027: systemy wysokiego ryzyka z zał. III; 02.08.2028: z zał. I
   (art. 113 po zmianie rozp. (UE) 2026/1744) ✅ [VER: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02024R1689-20260727, 2026-11-27]
@@ -27,8 +27,7 @@ Weryfikuj aktualne wymagania AI Act w eur-lex.europa.eu oraz wytycznych EAIA (EU
 - ISO/IEC TR 24368 — AI. Overview of ethical and societal concerns
 - Rozporządzenie RODO — Rozp. (UE) 2016/679 (systemy AI przetwarzające dane osobowe)
   [WYMAGA WERYFIKACJI: eur-lex.europa.eu]
-- Dyrektywa o odpowiedzialności za AI (AI Liability Directive) — projekt UE
-  [WERYFIKUJ stan legislacyjny: eur-lex.europa.eu — czy uchwalona?]
+- Dyrektywa o odpowiedzialności za AI — projekt COM(2022) 496 WYCOFANY przez KE (C/2025/5423, 6.10.2025), nie powołuj; odpowiedzialność za produkt: dyrektywa (UE) 2024/2853
 - Krajowa implementacja — organ nadzorczy ds. AI dla Polski:
   [WYMAGA WERYFIKACJI: sprawdź web_search — organ wyznaczony / w toku wyznaczania]
 
@@ -69,21 +68,23 @@ AI Act stosowany etapami — zawsze weryfikuj, które przepisy już obowiązują
 ### Poziom 1 — Ryzyko niedopuszczalne (ZAKAZ od 02.02.2025)
 ```
 ⛔ ZAKAZANE bezwzględnie:
-- Social scoring przez organy publiczne lub w ich imieniu
-- Biometryczne rozpoznawanie emocji w miejscu pracy i edukacji (z wyjątkami)
+- Scoring społeczny — także podmiotów prywatnych (lit. c)
+- Wnioskowanie o emocjach w miejscu pracy i edukacji (wyjątek: względy medyczne lub bezpieczeństwa, lit. f)
 - Kategoryzacja biometryczna na podstawie cech chronionych
-- Targetowanie reklam na dzieci (profilowanie)
+- Przewidywanie przestępczości wyłącznie z profilowania (lit. d); bazy twarzy z nieukierunkowanego
+  scrapingu (lit. e); intymne deepfake'i bez zgody i materiały z art. 2 dyr. 2011/93 (lit. ba, bb — 2026/1744)
 - Manipulacja podprogowa lub techniki eksploatujące podatności
 - Biometria zdalna w czasie rzeczywistym w przestrzeni publicznej
   (z wyjątkami: terroryzm, zaginięcie dziecka, ściganie karne art. 5 ust. 1 lit. h)
 
-[WYMAGA WERYFIKACJI AI Act art. 5 — pełna lista zakazów]
+✅ [VER] RZĄD 1 2026-12-23, CELEX 02024R1689-20260727, art. 5. Profilowanie reklam dzieci — DSA, nie AI Act
 Kara: do 35 mln EUR lub 7% rocznego obrotu globalnego
 ```
 
 ### Poziom 2 — Wysokie ryzyko (Aneks III — obowiązki od 02.12.2027, art. 113 po zmianie 2026/1744)
 ```
 Sektory wysokiego ryzyka (Aneks III AI Act):
+0. Biometria (w Aneksie III jako pkt 1; dalsza numeracja modułu jest skrótowa)
 1. Infrastruktura krytyczna
 2. Edukacja i kształcenie zawodowe
 3. Zatrudnienie, zarządzanie pracownikami, dostęp do samozatrudnienia
@@ -107,7 +108,8 @@ Obowiązki DOSTAWCY (Provider) — art. 16 AI Act:
 Obowiązki DEPLOYERA (Deployer/User) — art. 26 AI Act:
 → Środki techniczne i organizacyjne dla nadzoru ludzkiego
 → Monitorowanie działania systemu
-→ FRIA (Fundamental Rights Impact Assessment) — dla organów publicznych
+→ FRIA (art. 27) — podmioty prawa publicznego, prywatne świadczące usługi publiczne oraz
+  zał. III pkt 5 lit. b i c (scoring kredytowy, ubezpieczenia); wyjątek: infrastruktura krytyczna
 → Informowanie pracowników i osób dotkniętych systemem
 ```
 
@@ -163,7 +165,7 @@ Identyfikacja systemu AI →
 → [wysokie ryzyko] Ocena zgodności: dokumentacja techniczna + system zarządzania ryzykiem →
 → [GPAI] Weryfikacja obowiązków dla modeli GPAI →
 → DPIA (jeśli przetwarzanie danych osobowych) →
-→ FRIA (jeśli organ publiczny lub zatrudnienie) →
+→ FRIA (podmioty z art. 27 ust. 1) →
 → Rejestracja w EU AI database (systemy wysokiego ryzyka) →
 → Wdrożenie + monitoring + logi
 ```
@@ -180,7 +182,7 @@ Wszczęcie przez krajowy organ ds. AI / KE →
 ### Ścieżka — szkoda wyrządzona przez system AI
 ```
 Szkoda → Identyfikacja dostawcy i deployera →
-→ Ocena odpowiedzialności (AI Liability Directive / krajowe prawo deliktowe) →
+→ Ocena odpowiedzialności (krajowe prawo deliktowe / odpowiedzialność za produkt — dyr. (UE) 2024/2853) →
 → Roszczenie cywilne →
 → [jeśli dane osobowe] Równoległa ścieżka RODO / UODO
 ```
@@ -236,7 +238,7 @@ Szukaj w:
 | System AI zakwalifikowany jako zakazany | Natychmiastowe zaprzestanie + sankcja do 35 mln EUR | Audyt klasyfikacji PRZED wdrożeniem |
 | Brak oceny zgodności systemu wysokiego ryzyka | Naruszenie AI Act; blokada rynkowa | Gap analysis + plan naprawczy |
 | GPAI bez wymagań od 08.2025 | Naruszenie AI Act; kara do 15 mln EUR lub 3% obrotu | Monitorować wytyczne EU AI Office |
-| Biometryczne naruszenie zakazu | Najsurowsza kategoria kar | Zero tolerancji dla systemów z Aneksu I |
+| Biometryczne naruszenie zakazu | Najsurowsza kategoria kar | Sprawdź art. 5 ust. 1 lit. g–h przed wdrożeniem |
 | Brak DPIA dla systemu AI przetwarzającego dane os. | Naruszenie RODO | DPIA jako element standardowej oceny AI |
 | Odpowiedzialność za szkody AI niejasna | Łańcuch: dostawca → deployer → użytkownik | Klauzule umowne regulujące odpowiedzialność |
 

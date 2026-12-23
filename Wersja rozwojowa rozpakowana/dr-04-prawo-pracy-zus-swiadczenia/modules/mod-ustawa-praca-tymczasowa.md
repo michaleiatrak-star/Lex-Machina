@@ -22,9 +22,12 @@ pracodawca użytkownik (PU).
 ```
 Limit 18/36:   Pracownik tymczasowy może być kierowany do tego samego PU max:
                - 18 miesięcy w ciągu 36 kolejnych miesięcy (art. 20)
-               - W razie przekroczenia: nawiązanie umowy o pracę na czas nieokreślony z APT
-Praca szczególnie niebezpieczna: APT nie może kierować (art. 8)
-Strajk/akcja protests.:          APT nie może kierować na czas trwania (art. 8)
+               - Limit wiąże też PU (ust. 3) i liczy się łącznie z umowami cywilnoprawnymi (ust. 2, 4)
+                 - Wyjątek: zastępstwo nieobecnego pracownika — do 36 miesięcy ciągle (ust. 5)
+                 - Ustawa nie przewiduje automatycznego przekształcenia w umowę na czas nieokreślony
+Zakazy (art. 8): praca szczególnie niebezpieczna; stanowisko strajkującego pracownika PU; praca
+                 tego samego rodzaju co zwolnionego w ostatnich 3 miesiącach z przyczyn niedotyczących pracowników
+Strajk/akcja protests.:          zakaz dotyczy stanowiska pracownika uczestniczącego w strajku (art. 8 pkt 2)
 ```
 
 ## Obowiązki pracodawcy użytkownika
@@ -37,10 +40,11 @@ BHP:           PU odpowiada za BHP w miejscu pracy
 
 ## Prawa pracownika tymczasowego
 ```
-Zasada równego traktowania:  Identyczne jak pracownicy stali (w zakresie warunków zatrudnienia)
-ZFŚS:          Pracownik tymczasowy ma prawo do ŚS z ZFŚS PU (art. 16a)
-Urlop:         Proporcjonalny (2 dni za każdy miesiąc pracy)
-Dostęp do urządzeń socjalnych: Na warunkach ustalonych z PU
+Zasada równego traktowania:  nie mniej korzystnie niż pracownicy PU na takim samym lub podobnym stanowisku
+                 (art. 15); odszkodowania dochodzi się od APT (art. 16)
+ZFŚS:          brak prawa do świadczeń z ZFŚS PU na podstawie tej ustawy; urządzenia socjalne PU — art. 22
+Urlop:         2 dni za każdy miesiąc w dyspozycji PU (art. 17 ust. 1)
+Dostęp do urządzeń socjalnych: na zasadach jak pracownicy PU (art. 22)
 ```
 
 ## Weryfikacja online

@@ -31,10 +31,13 @@ Struktura (14 działów, 461 artykułów):
 
 ## Zasady absolutne
 ```
-Bezrobotny:  Rejestracja w PUP — warunki nabycia statusu (art. 2 §1 pkt 2)
-Zasiłek:     Warunki: 365 dni składkowych w 18 mies. poprzedzających rejestrację
-             Wysokość: 100% 80% 20% po przepracowaniu odpowiednio zależnie od stażu
-             Termin: 90 lub 180 dni w zależności od poziomu bezrobocia w powiecie
+Bezrobotny:  Rejestracja w PUP — warunki nabycia statusu (art. 2 pkt 1)
+Zasiłek:     365 dni w 18 miesiącach przed rejestracją, m.in. zatrudnienie z wynagrodzeniem co najmniej
+             minimalnym (art. 218 ust. 1); wyłączenia i odroczenia: art. 219–220
+Wysokość:    (ustawa z 20.03.2025, Dz.U. 2025 poz. 620) od 1.06.2026: 1783,90 zł przez pierwsze 90 dni, potem 1400,90 zł (M.P. 2026 poz. 268;
+             art. 224 ust. 1 i 2, Dz.U. 2025 poz. 620; 120% przy co najmniej 20 latach okresów uprawniających)
+Okres:       180 dni albo 365 dni (art. 225 ust. 1, Dz.U. 2025 poz. 620): m.in. niepełnosprawni, Karta Dużej Rodziny,
+             powyżej 50 lat z 20-letnim okresem, dziecko do 18 lat na utrzymaniu
 Cudzoziemcy: Odrębna ustawa z 24.04.2025 (Dz.U. 2025 poz. 619)
 ```
 

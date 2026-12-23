@@ -29,10 +29,12 @@ Certyfikacja wykonawców zamówień publicznych jako dobrowolny instrument potwi
 ## 2. CO TO JEST CERTYFIKAT WYKONAWCY
 
 ```
-CERTYFIKAT = Urzędowe potwierdzenie przez akredytowany podmiot certyfikujący że:
-  □ Nie zachodzą wobec wykonawcy obligatoryjne podstawy wykluczenia (art. 108 PZP)
-  □ Nie zachodzą wskazane fakultatywne podstawy wykluczenia (art. 109 PZP)
-  □ Wykonawca spełnia wskazane w certyfikacie warunki udziału w postępowaniu
+CERTYFIKACJA potwierdza (art. 3 ustawy), w zakresie wskazanym przez wykonawcę:
+  □ niepodleganie wykluczeniu — art. 108 ust. 1 pkt 1–5 PZP, opcjonalnie wybrane podstawy
+    z art. 108 ust. 2 i art. 109 ust. 1 pkt 1–5, 7–10 PZP (art. 4)
+  □ zdolność do należytego wykonania zamówienia — art. 112 ust. 2 PZP (art. 5)
+DOMNIEMANIE (art. 8): wykonawca nie podlega wykluczeniu / jest zdolny; obalić można tylko
+  w postępowaniu, w którym powołuje się on na certyfikację; ciężar — kwestionujący
 
 CHARAKTER: FAKULTATYWNY (nie obowiązkowy dla wykonawców)
 
@@ -51,21 +53,15 @@ WIELOKROTNE UŻYCIE: jeden certyfikat ważny w wielu postępowaniach
 ## 3. PROCEDURA CERTYFIKACJI
 
 ```
-PODMIOTY CERTYFIKUJĄCE:
-  → Akredytowane przez PCA (Polskie Centrum Akredytacji)
-  → Rejestr: pca.gov.pl / uzp.gov.pl
-  → Działają na zasadach komercyjnych (opłaty za certyfikację)
-
-ZAKRES CERTYFIKATU:
-  → Określony przez podmiot certyfikujący wg standardu uzgodnionego z UZP
-  → Może obejmować: wszystkie obligatoryjne wyłączenia + wybrane fakultatywne
-    + wybrane warunki udziału (zdolność techniczna, finansowa)
-
-WAŻNOŚĆ: Określona w certyfikacie — weryfikuj przez podmiot certyfikujący
-
-WYCOFANIE / ZAWIESZENIE CERTYFIKATU:
-  → Podmiot certyfikujący może wycofać gdy przesłanki przestały być spełnione
-  → Wykonawca zobowiązany do niezwłocznego informowania o zmianach
+PODMIOTY CERTYFIKUJĄCE (akredytacja PCA, art. 14 i 34):
+  → niepodleganie wykluczeniu: tylko jednostki sektora finansów publicznych, państwowe jednostki
+    bez osobowości prawnej, jednoosobowe spółki Skarbu Państwa (art. 14 ust. 1)
+  → zdolność wykonawcy: każdy podmiot akredytowany (art. 14 ust. 2)
+TRYB: wniosek i umowa z podmiotem certyfikującym (art. 16); do 30 dni od zawarcia umowy,
+  chyba że umowa stanowi inaczej (art. 20 ust. 1)
+WAŻNOŚĆ: od roku do 3 lat, według żądania wykonawcy (art. 7 ust. 1)
+UTRATA / ZAWIESZENIE: art. 10 i 12; w tym czasie nie wolno powoływać się na certyfikat (art. 9)
+REJESTR: Baza Danych o Certyfikacji Wykonawców Zamówień Publicznych, minister ds. gospodarki (art. 26)
 ```
 
 ---
@@ -78,10 +74,11 @@ Zamawiający:
   □ Nie może żądać ponownego złożenia dokumentów objętych certyfikatem
   □ Może żądać dokumentów nieobjętych certyfikatem (np. warunki spoza zakresu)
 
-Wyjątek: Zamawiający może odstąpić od akceptacji gdy:
-  → Certyfikat stracił ważność
-  → Zamawiający ma uzasadnione wątpliwości co do aktualności danych
-  → Weryfikuj aktualny art. ustawy w ELI (RZĄD 1) — przepisy szczegółowe
+Kwestionowanie certyfikacji (art. 128a PZP):
+  → wezwanie wykonawcy do wyjaśnień, co najmniej 5 dni (ust. 1)
+  → wyjaśnienia niewystarczające → zawiadomienie podmiotu certyfikującego (ust. 2), który
+    sprawdza w 3 dni robocze (art. 11 ust. 2 ustawy o certyfikacji)
+  → zawieszenie certyfikacji → wezwanie o podmiotowe środki dowodowe, co najmniej 5 dni (ust. 3)
 ```
 
 ---
@@ -94,5 +91,5 @@ Wyjątek: Zamawiający może odstąpić od akceptacji gdy:
 
 **Powiązania:** `mod-PZP-zamowienia-publiczne-KIO` (główny moduł PZP) | UZP: uzp.gov.pl | PCA: pca.gov.pl
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251235
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001235
 web_search: "certyfikacja wykonawców zamówień publicznych Dz.U. 2025 poz. 1235 PCA UZP 2026"
