@@ -67,7 +67,9 @@ Przy sporze kompetencyjnym ustal:
 - ustawowe zadanie ZUS;
 - organ jednostki ZUS i upoważnienie;
 - czy sprawa kończy się decyzją;
-- tryb odwoławczy z KPC;
+- tryb odwoławczy z KPC (WYJĄTEK, art. 83 ust. 4: świadczenie w drodze
+  wyjątku, umorzenie składek i wykreślenie zastawu — nie odwołanie, lecz
+  wniosek do Prezesa Zakładu o ponowne rozpatrzenie sprawy);
 - szczególne kompetencje Prezesa/Zarządu/Rady Nadzorczej, jeśli relewantne.
 
 Nie używaj nazwy „ZUS” jako substytutu wskazania konkretnego organu/czynności.

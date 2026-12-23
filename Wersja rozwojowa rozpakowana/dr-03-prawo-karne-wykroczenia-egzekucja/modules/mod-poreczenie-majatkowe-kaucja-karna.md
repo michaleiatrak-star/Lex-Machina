@@ -23,9 +23,14 @@ tymczasowego aresztowania), dotąd całkowita luka.
   oskarżony/podejrzany będzie się STAWIAŁ na wezwania i NIE BĘDZIE
   UTRUDNIAŁ postępowania
 □ ⭐ ZNACZENIE PRAKTYCZNE: to NAJWAŻNIEJSZA, NAJCZĘŚCIEJ stosowana
-  ALTERNATYWA wobec TYMCZASOWEGO ARESZTOWANIA (art. 257 §2 KPK — sąd
-  może w KAŻDYM czasie zmienić areszt na łagodniejszy środek, w tym
-  poręczenie) — "kaucja" pozwalająca uniknąć/zakończyć areszt
+  ALTERNATYWA wobec TYMCZASOWEGO ARESZTOWANIA (art. 257 §2 KPK — sąd,
+  STOSUJĄC areszt, może zastrzec jego zmianę po złożeniu poręczenia
+  w wyznaczonym terminie; sprzeciw prokuratora wstrzymuje zmianę do
+  uprawomocnienia, §3) — "kaucja" pozwalająca uniknąć/zakończyć areszt
+□ PÓŹNIEJ: wniosek o zmianę środka w KAŻDYM czasie (art. 254 §1,
+  rozstrzygnięcie do 3 dni); zażalenie na odmowę tylko, gdy wniosek
+  złożono po co najmniej 3 miesiącach od postanowienia w przedmiocie
+  środka (§2)
 ```
 
 ---

@@ -131,13 +131,20 @@ Ustawa Prawo prywatne międzynarodowe:
 
 Rozporządzenia UE kolizyjne — eur-lex.europa.eu:
   Rzym I (593/2008) — prawo właściwe dla zobowiązań umownych
-    Ochrona konsumenta (art. 6): min. standard z prawa miejsca zamieszkania konsumenta
-    Ochrona pracownika (art. 8): min. standard z prawa miejsca świadczenia pracy
-  Rzym II (864/2007) — prawo właściwe dla deliktów (lex loci damni)
+    Ochrona konsumenta (art. 6): prawo państwa ZWYKŁEGO POBYTU konsumenta, a przy wyborze innego prawa — jako
+      minimum; tylko gdy przedsiębiorca wykonuje lub kieruje działalność do tego państwa (ust. 1);
+      wyjątki ust. 4 (m.in. usługi wyłącznie w innym państwie, przewóz, nieruchomości)
+    Ochrona pracownika (art. 8): min. standard z prawa państwa, w którym (z którego) pracę ZAZWYCZAJ się świadczy;
+      tymczasowe zatrudnienie za granicą go nie zmienia (ust. 2), ściślejszy związek przeważa (ust. 4)
+  Rzym II (864/2007) — prawo właściwe dla deliktów (lex loci damni; najpierw wspólny zwykły pobyt stron,
+    art. 4 ust. 2, i wyjątek ściślejszego związku, ust. 3)
+    WYPADKI DROGOWE: Konwencja haska z 4.05.1971 (Dz.U. 2003 poz. 585), nie Rzym II (art. 34 PPM)
   Rzym III (1259/2010) — prawo właściwe dla rozwodów (wzmocniona współpraca; Polska nie uczestniczy — art. 54 PPM)
   Rozp. spadkowe 650/2012 — prawo właściwe i jurysdykcja w sprawach spadkowych
-    (Polska: uczestnik od 17.08.2015; zwykłe miejsce pobytu jako łącznik główny)
-  MIFID/EMIR: prawo właściwe dla instrumentów finansowych
+    (spadki po zmarłych od 17.08.2015 włącznie, art. 83 ust. 1; łącznik: zwykły pobyt w chwili śmierci,
+    chyba że zachodzi oczywiście ściślejszy związek z innym państwem, art. 21 ust. 2)
+  Instrumenty finansowe: MiFID/EMIR nie są aktami kolizyjnymi — prawo właściwe wg Rzym I
+    (art. 4 ust. 1 lit. h, art. 6 ust. 4 lit. d–e)
 
 Konwencje haskie — hcch.net:
   Haga 1980 — uprowadzenie dziecka (szybki powrót; weryfikuj art. 13b)
@@ -146,5 +153,6 @@ Konwencje haskie — hcch.net:
   Apostille (1961) — uwierzytelnianie dokumentów urzędowych
 
 ⚠️ Rozp. spadkowe: zwykłe miejsce pobytu ≠ obywatelstwo. Testamentowy wybór prawa
-   ojczystego jest możliwy (art. 22 Rozp. 650/2012) — weryfikuj w eur-lex.
+   ojczystego (obywatelstwo z chwili wyboru albo śmierci) jest możliwy, wyraźnie lub gdy wynika
+   z postanowień rozrządzenia na wypadek śmierci (art. 22 Rozp. 650/2012) — weryfikuj w eur-lex.
 ```

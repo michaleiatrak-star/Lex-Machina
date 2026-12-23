@@ -44,7 +44,7 @@ WSPÓLNE ZASADY DLA MODUŁU:
 □ ogólny opis środków technicznych i organizacyjnych (art. 32 ust. 1)
 ```
 
-**Podmiot przetwarzający (art. 30 ust. 2)** — węższy zakres: kategorie przetwarzań w imieniu KAŻDEGO administratora, transfery + zabezpieczenia, opis środków.
+**Podmiot przetwarzający (art. 30 ust. 2)** — węższy zakres: dane kontaktowe procesora i KAŻDEGO administratora (oraz przedstawiciela i IOD), kategorie przetwarzań w imieniu każdego z nich, transfery + zabezpieczenia, opis środków.
 
 Walidacja krzyżowa: czynność w RCP z kryterium wysokiego ryzyka → flaga "wymaga przesiewu DPIA" → `mod-RODO-DPIA-ocena-skutkow.md`.
 
@@ -57,7 +57,7 @@ Umowa MUSI stanowić, że podmiot przetwarzający:
 | a | przetwarza WYŁĄCZNIE na udokumentowane polecenie administratora (w tym transfery) | □ |
 | b | zapewnia zobowiązanie do POUFNOŚCI osób upoważnionych | □ |
 | c | stosuje środki BEZPIECZEŃSTWA wymagane art. 32 | □ |
-| d | przestrzega warunków PODPOWIERZENIA (zgoda uprzednia szczegółowa/ogólna + te same obowiązki na subprocesora, art. 28 ust. 2 i 4) | □ |
+| d | przestrzega warunków PODPOWIERZENIA (uprzednia PISEMNA zgoda szczegółowa/ogólna + te same obowiązki na subprocesora, art. 28 ust. 2 i 4) | □ |
 | e | POMAGA administratorowi odpowiadać na żądania osób (prawa rozdz. III) | □ |
 | f | POMAGA w obowiązkach art. 32–36 (bezpieczeństwo, naruszenia, DPIA, konsultacje) | □ |
 | g | po zakończeniu usług USUWA lub ZWRACA dane (wybór administratora) + usuwa kopie | □ |

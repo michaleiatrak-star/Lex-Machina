@@ -55,7 +55,7 @@ PODSTAWA: art. 112-142 ustawy o gospodarce nieruchomościami (ugn),
 
 ODSZKODOWANIE:
   → Wysokość: RÓWNA WARTOŚCI RYNKOWEJ wywłaszczanego prawa (art. 128
-    ust. 1 ugn) — na podstawie AKTUALNEGO operatu szacunkowego
+    ust. 1, art. 134 ust. 1 ugn) — na podstawie AKTUALNEGO operatu szacunkowego
     rzeczoznawcy (orzecznictwo NSA: odszkodowanie MUSI być oparte na
     aktualnym operacie, nie historycznym)
   → Pomniejszenie: o wartość innych praw rzeczowych obciążających
@@ -66,17 +66,22 @@ ODSZKODOWANIE:
     pieniężnego, z dopłatą różnicy wartości
 
 ZWROT WYWŁASZCZONEJ NIERUCHOMOŚCI (art. 136-142 ugn):
-  → WARUNEK: cel wywłaszczenia NIE ZOSTAŁ ZREALIZOWANY (nieruchomość
-    stała się zbędna na cel określony w decyzji)
-  → Termin na złożenie WNIOSKU o zwrot: **3 MIESIĄCE** od otrzymania
-    zawiadomienia od starosty o zbędności nieruchomości (art. 136
-    ust. 3) — TERMIN ZAWITY, po jego upływie prawo do zwrotu WYGASA
+  → WARUNEK: nieruchomość ZBĘDNA na cel z decyzji (art. 137 ust. 1): w 7 lat
+    od ostateczności decyzji nie rozpoczęto prac ALBO w 10 lat celu nie
+    zrealizowano
+  → Termin na złożenie WNIOSKU o zwrot (do starosty, art. 136 ust. 3):
+    a) **3 MIESIĄCE** od otrzymania zawiadomienia organu o ZAMIARZE UŻYCIA
+       nieruchomości na inny cel (art. 136 ust. 2 i 5; przy braku możliwości
+       zawiadomienia — ust. 2a),
+    b) niezależnie od zawiadomienia — **20 LAT** od dnia ostateczności
+       decyzji o wywłaszczeniu (art. 136 ust. 7);
+    po upływie uprawnienie do zwrotu WYGASA
   → WARUNEK ZWROTU: poprzedni właściciel/spadkobierca musi ZWRÓCIĆ
     otrzymane odszkodowanie (lub nieruchomość zamienną + ew. dopłatę),
     proporcjonalnie przy zwrocie udziału — WARTOŚĆ przeliczana na
     dzień ZWROTU (nie dzień wywłaszczenia), bez uwzględnienia zmian
     MPZP i otoczenia
-  → Organ: STAROSTA wydaje decyzję o zwrocie (art. 141 ust. 1)
+  → Organ: STAROSTA wydaje decyzję o zwrocie (art. 142 ust. 1)
   → ⚠️ WAŻNE ZASTRZEŻENIE (uchwała 7 sędziów NSA z 13.04.2015, I OPS
     3/14): jeśli Skarb Państwa/JST ZBYŁO nieruchomość osobie trzeciej
     Z POMINIĘCIEM procedury zawiadomienia o zbędności — to może być
@@ -96,13 +101,16 @@ użytkownika — dotąd NIEOBECNE w systemie jako odrębny temat)
 
 ```
 PIERWOKUP KODEKSOWY (ogólny, art. 596-602 KC):
-  → Termin wykonania: **1 MIESIĄC** od otrzymania zawiadomienia o
-    warunkowej umowie sprzedaży, CHYBA że inny termin zastrzeżono w
-    umowie/ustawie szczególnej
-  → Forma: oświadczenie uprawnionego w formie AKTU NOTARIALNEGO
-  → Sprzedaż BEZWARUNKOWA mimo istniejącego prawa pierwokupu = zasadniczo
-    NIEWAŻNA (sprzedawca musi zawrzeć umowę WARUNKOWĄ, dającą
-    uprawnionemu szansę wykonania pierwokupu)
+  → Termin wykonania od otrzymania zawiadomienia o sprzedaży (art. 598
+    § 2): nieruchomość — **1 MIESIĄC**, inne rzeczy — **1 TYDZIEŃ**, CHYBA
+    że zastrzeżono inne terminy
+  → Forma: oświadczenie składa się zobowiązanemu; gdy umowa sprzedaży
+    wymaga formy szczególnej (nieruchomość — akt notarialny), oświadczenie
+    w tej samej formie (art. 597 § 2)
+  → Sprzedaż BEZWARUNKOWA mimo prawa pierwokupu (art. 599): NIEWAŻNA tylko,
+    gdy pierwokup przysługuje Z USTAWY Skarbowi Państwa, JST, współwłaścicielowi
+    albo dzierżawcy (§ 2); w pozostałych przypadkach (np. pierwokup umowny) —
+    umowa ważna, a sprzedawca odpowiada za SZKODĘ (§ 1)
 
 PIERWOKUP NIERUCHOMOŚCI ROLNEJ (ustawa z 11.04.2003 o kształtowaniu
   ustroju rolnego, art. 3-9) — HIERARCHIA UPRAWNIONYCH:
@@ -125,10 +133,15 @@ PIERWOKUP NIERUCHOMOŚCI ROLNEJ (ustawa z 11.04.2003 o kształtowaniu
        rodzinne nabywcy DO POWIERZCHNI NIE WIĘKSZEJ niż 300 ha, a
        nieruchomość leży w gminie zamieszkania nabywcy LUB gminie
        SĄSIEDNIEJ
-     → Jeśli cena w umowie RAŻĄCO ODBIEGA od wartości rynkowej — KOWR
-       może w terminie **14 DNI** wystąpić do SĄDU o ustalenie ceny
-  → Naruszenie procedury (brak zawiadomienia uprawnionego) → nabycie
-    MOŻE BYĆ NIEWAŻNE (art. 9 ustawy) — w tym nabycie oparte na
+     → Jeśli cena w umowie RAŻĄCO ODBIEGA od wartości rynkowej —
+       wykonujący pierwokup może w terminie **14 DNI** od złożenia
+       oświadczenia o jego wykonaniu wystąpić do SĄDU o ustalenie ceny
+       (art. 3 ust. 8)
+  → ⛔ WYŁĄCZENIA pierwokupu dzierżawcy i KOWR (art. 3 ust. 5) — m.in. gdy
+    nabywcą jest JST, Skarb Państwa albo osoba bliska zbywcy; sprawdź pełny
+    katalog przed zawiadomieniem
+  → Nabycie niezgodnie z ustawą (np. brak zawiadomienia uprawnionego)
+    JEST NIEWAŻNE (art. 9 ust. 1 ustawy) — w tym nabycie oparte na
     nieprawdziwych oświadczeniach
 
 Potwierdzone w 6+ zgodnych źródłach (wir.org.pl, notariusz-
@@ -150,9 +163,9 @@ KLUCZOWE ODRĘBNOŚCI od najmu:
     INNEGO RODZAJU (np. część plonów — dzierżawa rolna)
   → Wypowiedzenie: przy dzierżawie GRUNTU ROLNEGO — jeśli czas
     trwania NIE OZNACZONO, wypowiedzenie na JEDEN ROK NAPRZÓD, na
-    koniec roku dzierżawnego (art. 704 KC, chyba że zwyczaj miejscowy
-    stanowi inaczej); przy INNEJ dzierżawy — na 6 miesięcy naprzód
-    (art. 704 KC odczytywany a contrario dla nieokreślonego czasu)
+    koniec roku dzierżawnego (art. 704 KC, w braku odmiennej umowy);
+    INNA dzierżawa — na 6 miesięcy naprzód przed upływem roku
+    dzierżawnego (także art. 704 KC wprost)
 
 ⚠️ POWIĄZANIE Z PRAWEM PIERWOKUPU (patrz sekcja wyżej): dzierżawca
   NIERUCHOMOŚCI ROLNEJ, przy spełnieniu warunków formy pisemnej+daty

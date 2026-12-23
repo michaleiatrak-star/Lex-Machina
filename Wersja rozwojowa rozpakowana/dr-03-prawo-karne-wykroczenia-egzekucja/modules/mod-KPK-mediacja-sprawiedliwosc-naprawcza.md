@@ -53,6 +53,12 @@ formalnie należy do ORGANU (sąd/referendarz/prokurator), a nie do stron —
 strony wyrażają jedynie zgodę lub same wnioskują o skierowanie; organ
 zachowuje uznaniowość ("**może**", nie "musi").
 
+**Skutki:** pozytywne wyniki mediacji sąd BIERZE pod uwagę przy wymiarze kary
+(art. 53 § 3 KK), pojednanie może uzasadniać nadzwyczajne złagodzenie (art. 60 § 2
+pkt 1 KK); ugodzie mediacyjnej nadaje się KLAUZULĘ WYKONALNOŚCI (art. 107 § 3 KPK),
+chyba że jest sprzeczna z prawem lub zasadami współżycia albo zmierza do obejścia
+prawa (§ 4).
+
 ---
 
 ## 2. SPRAWIEDLIWOŚĆ NAPRAWCZA — IDEA LEŻĄCA U PODSTAW

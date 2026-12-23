@@ -77,7 +77,7 @@ Kary pieniężne zależą od rodzaju naruszenia, podmiotu, podstawy ustawowej i 
 - indywidualny konsument → `mod-ustawa-prawa-konsumenta.md` + `mod-KC-konsumenckie.md`;
 - zmowa przetargowa / odpowiedzialność karna → DR-03;
 - prawo konkurencji UE → art. 101/102 TFUE i właściwe akty UE w DR-14;
-- skarga/odwołanie od decyzji organu → właściwa procedura szczególna + DR-05/16 według trybu.
+- odwołanie od decyzji Prezesa UOKiK → sąd ochrony konkurencji i konsumentów (SO w Warszawie), miesiąc od doręczenia; zażalenie na postanowienie: tydzień (art. 81 ust. 1 i 5) — nie skarga do WSA; pismo: DR-16.
 
 ## Fresh gate
 

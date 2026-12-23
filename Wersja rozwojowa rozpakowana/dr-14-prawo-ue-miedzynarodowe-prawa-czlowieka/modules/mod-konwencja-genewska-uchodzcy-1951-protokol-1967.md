@@ -104,7 +104,7 @@ przy interpretacji przepisu krajowego w świetle jego traktatowego źródła.
   ⭐⭐ TRZECI wyjątek — WYNIKA z art. 1 lit. F (klauzula wyłączająca,
   patrz pkt 1 wyżej) — osoba wyłączona z możliwości uzyskania statusu
   uchodźcy z powodu poważnych zbrodni NIE korzysta z ochrony art. 33
-  w ogóle (⭐ różnica konstrukcyjna: art. 33 ust. 2 dotyczy osoby, która
+  w ogóle, ale nadal chroni ją EKPC: pobyt tolerowany, art. 351 pkt 1 UCudz (⭐ różnica konstrukcyjna: art. 33 ust. 2 dotyczy osoby, która
   JEST uchodźcą, ale wyjątkowo można ją wydalić; art. 1 lit. F dotyczy
   osoby, która OD POCZĄTKU nie kwalifikuje się jako uchodźca)
 
@@ -112,7 +112,9 @@ przy interpretacji przepisu krajowego w świetle jego traktatowego źródła.
   JEST możliwe z powodu zasady non-refoulement, ale osoba NIE SPEŁNIA
   (lub przestała spełniać) przesłanek pełnego statusu uchodźcy —
   powstaje potrzeba ALTERNATYWNEJ formy ochrony (w polskim systemie:
-  OCHRONA UZUPEŁNIAJĄCA lub POBYT TOLEROWANY, patrz dr-05 `mod-ustawa-
+  OCHRONA UZUPEŁNIAJĄCA, POBYT ZE WZGLĘDÓW HUMANITARNYCH [art. 348 UCudz]
+  albo POBYT TOLEROWANY [art. 351 UCudz — m.in. gdy zgody humanitarnej
+  odmówiono z przyczyn z art. 349], patrz dr-05 `mod-ustawa-
   cudzoziemcy.md` — ROZGRANICZENIE poniżej)
 ```
 
@@ -218,9 +220,9 @@ SPRAWACH KARNYCH/WYKROCZENIOWYCH DOT. PRZEKROCZENIA GRANICY
 
 | Temat | Gdzie |
 |---|---|
-| Polska ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP — procedura krajowa (UdSC, wniosek, odwołanie, ochrona uzupełniająca, pobyt tolerowany) | dr-05, `mod-ustawa-cudzoziemcy.md` — TEN moduł dostarcza WYŁĄCZNIE warstwę traktatową (art. 1, 31-33 Konwencji), NIE duplikować procedury administracyjnej |
-| Ścieżka odwoławcza UW → SZUSC → WSA → NSA w sprawach cudzoziemców | dr-05, `mod-ustawa-cudzoziemcy.md` |
-| Ochrona uzupełniająca (gdy ktoś NIE spełnia definicji uchodźcy z art. 1, ale non-refoulement wciąż wyklucza wydalenie) | dr-05, `mod-ustawa-cudzoziemcy.md` — konstrukcja UNIJNA (dyrektywa kwalifikacyjna), NIE wprost z Konwencji genewskiej, ale FUNKCJONALNIE wypełnia lukę pozostawioną przez wąski katalog przesłanek z art. 1 |
+| Polska ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP — procedura krajowa (UdSC, wniosek, odwołanie, ochrona uzupełniająca; pobyt humanitarny i tolerowany są w ustawie o cudzoziemcach) | dr-05, `mod-ustawa-cudzoziemcy.md` — TEN moduł dostarcza WYŁĄCZNIE warstwę traktatową (art. 1, 31-33 Konwencji), NIE duplikować procedury administracyjnej |
+| Ścieżka odwoławcza UW → SZUSC → WSA → NSA w sprawach pobytowych; w sprawach o ochronę międzynarodową: Szef UdSC → **Rada do Spraw Uchodźców** (art. 89p UOchr) → WSA → NSA | dr-05, `mod-ustawa-cudzoziemcy.md` |
+| Ochrona uzupełniająca (gdy ktoś NIE spełnia definicji uchodźcy z art. 1, ale non-refoulement wciąż wyklucza wydalenie) | dr-05, `mod-ustawa-cudzoziemcy.md` — konstrukcja UNIJNA (od 1.07.2026 rozporządzenie (UE) 2024/1347, art. 42, stosowane bezpośrednio; dyrektywa 2011/95/UE utraciła moc 12.06.2026, art. 41), NIE wprost z Konwencji genewskiej, ale FUNKCJONALNIE wypełnia lukę pozostawioną przez wąski katalog przesłanek z art. 1 |
 | Immunitety dyplomatyczne/konsularne (konwencje wiedeńskie) | `mod-konwencje-wiedenskie-dyplomatyczne-konsularne.md` — INNA rodzina traktatów ONZ z podobnego okresu, BRAK związku merytorycznego mimo obu dotyczących prawa międzynarodowego publicznego |
 
 ## ŁĄCZ Z

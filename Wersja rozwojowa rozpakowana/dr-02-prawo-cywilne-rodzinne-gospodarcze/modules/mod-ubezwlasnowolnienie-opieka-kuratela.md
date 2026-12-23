@@ -66,6 +66,10 @@ MOMENT OCENY: stan uzasadniający ubezwłasnowolnienie musi ISTNIEĆ W
   właściwości sądów rodzinnych)
 □ W POSTĘPOWANIU UCZESTNICZY Z URZĘDU PROKURATOR — dba o bezstronność
   i legalność procesu
+□ ZAŁĄCZNIK KONIECZNY: świadectwo lekarza PSYCHIATRY o stanie psychicznym albo opinia PSYCHOLOGA
+  o stopniu niepełnosprawności umysłowej (przy pijaństwie lub narkomanii — zaświadczenie z poradni);
+  jego niezłożenie na żądanie sądu → ODRZUCENIE wniosku, chyba że złożenie nie jest możliwe
+  (art. 552 KPC)
 □ DOWODY: opinia BIEGŁYCH (psychiatra/psycholog), dokumentacja
   MEDYCZNA, zeznania członków rodziny, ewentualnie organizacje
   społeczne działające na rzecz osób z niepełnosprawnościami
@@ -90,11 +94,14 @@ CAŁKOWITE:
     codziennego staje się ważna z chwilą wykonania, chyba że rażąco krzywdzi osobę niezdolną
   □ NIE MOŻE zawrzeć MAŁŻEŃSTWA (patrz `mod-KRO-zawarcie-malzenstwa-
     bigamia-transgraniczne.md` Część A — przeszkoda bezwzględna)
-  □ Utrata CZYNNEGO prawa wyborczego
+  □ Utrata CZYNNEGO prawa wyborczego i prawa udziału w referendum (także przy ubezwłasnowolnieniu
+    CZĘŚCIOWYM — art. 62 ust. 2 Konstytucji, art. 10 § 2 pkt 3 Kodeksu wyborczego)
 
 CZĘŚCIOWE:
   □ OGRANICZONA zdolność do czynności prawnych — do ważności czynności, przez którą osoba zaciąga
-    zobowiązanie lub rozporządza prawem, potrzebna jest ZGODA kuratora (art. 17 KC)
+    zobowiązanie lub rozporządza prawem, potrzebna jest ZGODA kuratora (art. 17 KC); kurator
+    reprezentuje osobę i zarządza jej majątkiem tylko, gdy sąd tak postanowi (art. 181 § 1 KRO)
+  □ NIE MOŻE sporządzić ani odwołać testamentu (art. 944 § 1 KC — wymagana PEŁNA zdolność)
   □ Samodzielnie: umowy w drobnych bieżących sprawach życia codziennego (art. 20) i rozporządzanie
     własnym ZAROBKIEM, chyba że sąd z ważnych powodów postanowi inaczej (art. 21)
 ```
@@ -111,6 +118,8 @@ przeszkodzie, opiekunem ubezwłasnowolnionego CAŁKOWICIE powinien
 zostać ustanowiony PRZEDE WSZYSTKIM:
   1) MAŁŻONEK
   2) W BRAKU małżonka — OJCIEC lub MATKA
+  3) Dalej: krewni lub inne osoby bliskie, a w ich braku osoba wskazana przez pomoc społeczną
+     (art. 149 § 2–3 w zw. z art. 175 KRO)
 ```
 
 ### ⭐⭐⭐ SYTUACJA BEZ RODZINY — bezpośrednia odpowiedź na pytanie użytkownika
@@ -204,7 +213,9 @@ funkcjonowanie → droga proceduralna:
     z nią sposób prowadzenia spraw i informuje o działaniach (§ 1⁴)
   → kuratelę uchyla się na żądanie tej osoby (§ 2)
   → KPC art. 600 § 3–6: obowiązkowe wysłuchanie (odstąpienie tylko gdy brak
-    porozumienia potwierdzi lekarz), wywiad kuratora sądowego, biegły
+    porozumienia potwierdzi lekarz); wywiad kuratora sądowego (sąd MOŻE zlecić) i biegły
+    (w razie potrzeby) są fakultatywne; wniosek składa sama osoba albo — za jej zgodą —
+    organizacja pozarządowa, a gdy stan ją wyłącza, sąd może działać z urzędu (§ 1–2)
 ```
 
 ---

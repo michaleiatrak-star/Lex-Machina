@@ -37,7 +37,8 @@ FUNDAMENTALNY dział Kodeksu (Dział II Tytułu I)
     zaświadczenia O braku okoliczności WYŁĄCZAJĄCYCH zawarcie
     małżeństwa
   → §2: małżonkowie MOGĄ nosić WSPÓLNE nazwisko BĘDĄCE
-    dotychczasowym nazwiskiem JEDNEGO z nich
+    dotychczasowym nazwiskiem JEDNEGO z nich; każdy może też połączyć swoje nazwisko
+    z nazwiskiem drugiego (najwyżej DWA człony)
   → ⭐ §3 — WAŻNY, DOMYŚLNY skutek: W RAZIE niezłożenia OŚWIADCZENIA
     w sprawie NAZWISKA — KAŻDY z małżonków ZACHOWUJE swoje
     DOTYCHCZASOWE nazwisko (BRAK działania = ZACHOWANIE
@@ -68,7 +69,8 @@ FUNDAMENTALNY dział Kodeksu (Dział II Tytułu I)
     małżonków (POZOSTAJĄCYCH we wspólnym POŻYCIU) — DRUGI małżonek
     MOŻE za NIEGO działać W sprawach zwykłego ZARZĄDU — W
     SZCZEGÓLNOŚCI może BEZ pełnomocnictwa (np. ODEBRAĆ przypadające
-    mu ŚWIADCZENIA, zarządzać JEGO majątkiem)
+    mu ŚWIADCZENIA, zarządzać JEGO majątkiem), chyba że SPRZECIWIA się temu małżonek, którego
+    przeszkoda dotyczy; sprzeciw jest skuteczny wobec osób trzecich, gdy był im wiadomy
 
 ⭐⭐⭐ ⚡ BARDZO ŚWIEŻY, KONTROWERSYJNY WYROK ETPC — WYMIAR PRAW
   CZŁOWIEKA obowiązku MAŁŻEŃSKIEGO: wyrok ETPC z 23.01.2025 R.,
@@ -131,7 +133,10 @@ USTROJE UMOWNE (art. 47-51¹ KRO) — wymagają UMOWY MAJĄTKOWEJ MAŁŻEŃSKIEJ
   ("intercyza") w formie AKTU NOTARIALNEGO (rygor nieważności), może
   poprzedzać ślub LUB być zawarta w trakcie małżeństwa:
   □ ROZSZERZONA WSPÓLNOŚĆ — włączenie do wspólności składników, które
-    normalnie byłyby majątkiem osobistym
+    normalnie byłyby majątkiem osobistym, ALE NIE wszystkich: umową nie można objąć m.in. przedmiotów,
+    które przypadną z dziedziczenia, zapisu lub darowizny, praw niezbywalnych, wierzytelności
+    o odszkodowanie za uszkodzenie ciała i zadośćuczynienie oraz niewymagalnego wynagrodzenia
+    za pracę (art. 49 § 1 KRO)
   □ OGRANICZONA WSPÓLNOŚĆ — wyłączenie niektórych składników ze
     wspólności (bez pełnej rozdzielności)
   □ ROZDZIELNOŚĆ MAJĄTKOWA (pełna) — KAŻDY z małżonków zachowuje

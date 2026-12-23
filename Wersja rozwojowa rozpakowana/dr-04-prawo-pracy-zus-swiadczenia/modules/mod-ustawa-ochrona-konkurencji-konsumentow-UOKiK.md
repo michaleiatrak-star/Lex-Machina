@@ -36,7 +36,9 @@ UOKiK (Urząd Ochrony Konkurencji i Konsumentów), praktyki naruszające zbiorow
 
 ```
 □ Jaki status stron: konsument / przedsiębiorca / prosument* / platforma?
-  * prosument = os. fizyczna prowadząca JDG, gdy umowa niezwiązana bezpośrednio z dz. gosp.
+  * „prosument” (przedsiębiorca na prawach konsumenta) = os. fizyczna z JDG, gdy umowa JEST bezpośrednio
+    związana z dz. gosp., lecz nie ma dla niej charakteru zawodowego (art. 7aa u.p.k., art. 385⁵ KC);
+    umowa niezwiązana bezpośrednio z działalnością = zwykły konsument
 □ Jaka data czynności: przed czy po 01.01.2023 (reforma konsumencka)?
 □ Naruszenie indywidualne (roszczenie cywilne) czy zbiorowe (UOKiK)?
 □ Jaki charakter naruszenia:
@@ -69,7 +71,7 @@ K6. Wybierz ścieżkę procesową (patrz niżej)
 | Reklamacja do sprzedawcy | Sprzedawca | Zawsze jako pierwszy krok |
 | Rzecznik Finansowy | RF | Usługi finansowe (banki, ubezpieczenia) |
 | Powiatowy / Miejski Rzecznik Konsumentów | PMRK | BEZPŁATNA pomoc indywidualna |
-| Inspekcja Handlowa | IH | Konkretny sklep, BHP produktu |
+| Inspekcja Handlowa | IH | Konkretny sklep, bezpieczeństwo i oznakowanie produktu |
 | UOKiK | UOKiK | Zbiorowe naruszenie interesów konsumentów |
 | Sąd cywilny (roszczenie indywidualne) | SR / SO | Gdy inne ścieżki nieskuteczne |
 | ECK (Europejskie Centrum Konsumenckie) | sieć ECC | Zakupy transgraniczne; platforma ODR zamknięta 20.07.2025 (rozp. (UE) 2024/3228) |
@@ -80,7 +82,7 @@ K6. Wybierz ścieżkę procesową (patrz niżej)
 
 | Sygnał | Naruszone prawo | Skutek |
 |---|---|---|
-| Ukryte koszty przed finalizacją zamówienia | Obowiązek informacyjny ustawy o PK | Klauzula bezskuteczna; żądanie zwrotu |
+| Ukryte koszty przed finalizacją zamówienia | Obowiązek informacyjny ustawy o PK | Zwrot płatności dodatkowej bez wyraźnej zgody (art. 10 ust. 2 u.p.k.); przycisk bez informacji o obowiązku zapłaty — umowa nie zostaje zawarta (art. 17 ust. 4) |
 | Fałszywy licznik promocji (odliczanie) | Nieuczciwa praktyka rynkowa | Decyzja UOKiK; roszczenie cywilne |
 | Cena „przed obniżką" bez najniższej ceny z 30 dni | art. 4 ust. 2 ustawy o informowaniu o cenach (Dz.U. 2023 poz. 168) | Kara IH do 20 000 zł, przy 3 naruszeniach w 12 mies. do 40 000 zł (art. 6); możliwa decyzja UOKiK |
 | Automatyczne przedłużanie subskrypcji bez jasnej zgody | Abuzywność; praktyka naruszająca zbiorowe interesy | Decyzja UOKiK; klauzula nie wiąże |
@@ -99,12 +101,16 @@ Przesłanki abuzywności (art. 385¹ §1 KC):
   □ Postanowienie nie zostało indywidualnie uzgodnione
   □ Kształtuje prawa/obowiązki konsumenta sprzecznie z dobrymi obyczajami
   □ Rażące naruszenie interesów konsumenta
+  ⚠️ Nie dotyczy postanowień o głównych świadczeniach stron (cena, wynagrodzenie), jeżeli są
+     sformułowane jednoznacznie; ciężar dowodu uzgodnienia ma ten, kto się na nie powołuje (§ 4)
 Skutek: postanowienie nie wiąże ex lege — umowa wiąże w pozostałej części
 
 Szara lista (art. 385³ KC): katalog postanowień domniemanych jako abuzywne
   → weryfikuj aktualny art. 385³ KC w ELI (RZĄD 1)
 
-Rejestr klauzul niedozwolonych UOKiK:
+Decyzja Prezesa UOKiK o uznaniu postanowienia wzorca za niedozwolone (art. 23a–23b UOKiK) działa wobec
+przedsiębiorcy, którego dotyczy, i jego konsumentów (art. 23d).
+Rejestr klauzul niedozwolonych (dawne wyroki SOKiK; materiał porównawczy, nie wiąże wobec innych firm):
   → https://rejestr.uokik.gov.pl
 ```
 
@@ -131,7 +137,9 @@ Platformy online: obowiązek ujawniania parametrów rankingów (P2B/DSA)
 
 ```
 UOKiK wszczyna postępowanie w sprawach zbiorowych (nie indywidualnych)
-  → Praktyka naruszająca zbiorowe interesy konsumentów
+  → Praktyka naruszająca zbiorowe interesy konsumentów (nie wszczyna się po 3 latach od końca
+    roku zaprzestania — art. 105)
+  → Niedozwolone postanowienia wzorców umów (art. 23a–23b; kara — art. 106 ust. 1 pkt 3a)
   → Niedozwolone porozumienia / nadużywanie pozycji dominującej
 
 Kary:
@@ -169,7 +177,7 @@ Decyzja UOKiK:
 
 1. Dokumentuj naruszenie natychmiast (screenshoty z datą, archiwum www).
 2. Złóż reklamację pisemnie — zachowaj dowód doręczenia.
-3. Brak odpowiedzi w 14 dniach = reklamacja uznana (art. 7a ust. 1–2 ustawy o PK).
+3. Brak odpowiedzi w 14 dniach od otrzymania = reklamacja uznana (art. 7a ust. 1–2 ustawy o PK), chyba że przepisy odrębne stanowią inaczej (np. usługi finansowe, telekomunikacja).
 4. Powiatowy Rzecznik Konsumentów — bezpłatna pomoc; warto użyć przed sądem.
 5. UOKiK nie rozstrzyga sporów indywidualnych — tylko zbiorowe.
 
@@ -187,7 +195,7 @@ Decyzja UOKiK:
 ```
 web_search: "klauzula abuzywna rejestr UOKiK decyzja rejestr.uokik.gov.pl"
 web_search: "nieuczciwa praktyka rynkowa dark pattern UOKiK decyzja 2025 2026"
-web_search: "Omnibus cena referencyjna 30 dni art 4a ustawa prawa konsumenta"
+web_search: "Omnibus cena referencyjna 30 dni art. 4 ust. 2 ustawa o informowaniu o cenach towarów i usług"
 web_search: "DSA platforma cyfrowa obowiązki Polska 2025 2026"
 ```
 

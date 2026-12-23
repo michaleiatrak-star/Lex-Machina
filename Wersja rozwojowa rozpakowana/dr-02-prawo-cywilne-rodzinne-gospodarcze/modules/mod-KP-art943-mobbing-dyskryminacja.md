@@ -21,7 +21,7 @@
 □ Kto jest sprawcą: przełożony / współpracownicy / pracodawca?
 □ Jakie skutki: rozstrój zdrowia / zwolnienie chorobowe / wypowiedzenie / rezygnacja?
 □ Czy są dowody: maile, SMS, nagrania, zeznania świadków, dokumentacja medyczna?
-□ Czy pracodawca ma regulamin antymobbingowy (art. 94³ᵃ; dostosowanie w 6 miesięcy — art. 4 ustawy 2026/1046)?
+□ Czy pracodawca zatrudnia co najmniej 10 pracowników i ma regulamin antymobbingowy (art. 94³ᵃ § 1, chyba że reguły są w układzie zbiorowym lub regulaminie pracy; dostosowanie w 6 miesięcy — art. 4 ustawy 2026/1046)?
 ```
 
 ---
@@ -58,8 +58,8 @@ Długotrwałość i pięć łącznych przesłanek dotyczą tylko stanów sprzed 
 | Roszczenie | Podstawa | Warunek |
 |---|---|---|
 | Zadośćuczynienie | art. 94³ § 11 KP | doznanie mobbingu; **nie niższe niż sześciokrotność minimalnego wynagrodzenia** (rozstrój zdrowia nie jest przesłanką) |
-| Odszkodowanie | art. 94³ § 11 KP | szkoda majątkowa (alternatywnie do zadośćuczynienia — „lub”); regres pracodawcy do sprawcy — § 12 |
-| Zadośćuczynienie / odszkodowanie za dyskryminację | art. 18³d § 1–3 KP | zadośćuczynienie nie niższe niż minimalne wynagrodzenie albo odszkodowanie; przy wielokrotnym naruszeniu — nie niższe niż trzykrotność |
+| Odszkodowanie | art. 94³ § 11 KP | szkoda majątkowa („lub” — przepis nie wyklucza dochodzenia obok zadośćuczynienia); regres pracodawcy do sprawcy — § 12 |
+| Zadośćuczynienie / odszkodowanie za dyskryminację | art. 18³d § 1–3 KP | zadośćuczynienie nie niższe niż minimalne wynagrodzenie lub odszkodowanie; przy wielokrotnym naruszeniu (także jednokrotnym z wielu przyczyn jednocześnie, § 3) — zadośćuczynienie nie niższe niż trzykrotność |
 
 ---
 
@@ -70,8 +70,8 @@ Długotrwałość i pięć łącznych przesłanek dotyczą tylko stanów sprzed 
 □ DOKUMENTACJA MEDYCZNA — zaświadczenia lekarskie, historia leczenia, psychiatra
 □ KORESPONDENCJA — maile, SMS, komunikatory służbowe
 □ ZEZNANIA ŚWIADKÓW — współpracownicy (ocena wiarygodności!)
-□ NAGRANIA — legalne w postępowaniu jako dowód (art. 308 KPC)
-  (uwaga: nagranie z pracy — kwestia sporna; weryfikuj orzecznictwo SN)
+□ NAGRANIA — art. 308 KPC określa tylko sposób przeprowadzenia dowodu (oględziny, dokument);
+  dopuszczalność nagrania potajemnego jest sporna — weryfikuj orzecznictwo SN
 □ DOKUMENTY HR — oceny pracownicze, pisma pracodawcy, protokoły rozmów
 ```
 
@@ -87,7 +87,7 @@ Typowe kontrargumenty pracodawcy:
   → Pracownik nadużywa roszczenia po wypowiedzeniu
 
 Obowiązek pracodawcy: przeciwdziałanie mobbingowi (art. 94³ §1 KP)
-  → regulamin antymobbingowy (art. 94³ᵃ); pracodawca dostosowuje regulamin pracy w 6 miesięcy od 2026-11-05 (art. 4 ustawy 2026/1046)
+  → regulamin antymobbingowy, gdy zatrudnia co najmniej 10 pracowników i reguł nie ma w układzie zbiorowym lub regulaminie pracy (art. 94³ᵃ § 1); treść uzgadnia ze związkami, a bez nich z przedstawicielami pracowników (§ 2–5); dostosowanie regulaminu pracy albo wydanie regulaminu w 6 miesięcy od 2026-11-05 (art. 4 ustawy 2026/1046)
 ```
 
 ---
@@ -95,7 +95,7 @@ Obowiązek pracodawcy: przeciwdziałanie mobbingowi (art. 94³ §1 KP)
 ## WERYFIKACJA ONLINE
 
 ```
-web_search: "art 94(3) KP mobbing przesłanki isap.sejm.gov.pl Dz.U. 2025 poz. 277"
+web_search: "art 94(3) KP mobbing przesłanki isap.sejm.gov.pl Dz.U. 2026 poz. 1245"
 web_search: "mobbing dyskryminacja ciężar dowodu orzecznictwo SN 2025 2026"
 web_search: "zadośćuczynienie mobbing rozstrój zdrowia SN kryteria kwoty"
 web_search: "dyskryminacja art 18(3a) KP orzecznictwo SN uprawdopodobnienie"
@@ -117,7 +117,7 @@ web_search: "dyskryminacja art 18(3a) KP orzecznictwo SN uprawdopodobnienie"
 
 ## ŹRÓDŁA ONLINE
 
-- KP: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000277
+- KP: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001245
 - SN (orzeczenia pracownicze): https://www.sn.pl
 
 
@@ -164,7 +164,7 @@ Wynik pracy modułu:
 
 1. Wdróż Wewnętrzną Politykę Antymobbingową (WPA) — brak nie zwalnia od odpowiedzialności, ale utrudnia udowodnienie zaniedbania.
 2. Reaguj na każde zgłoszenie mobbingu / dyskryminacji — dokumentuj działania zaradcze.
-3. Oddzielaj zarządzanie i krytykę zawodową od mobbingu — różnica: cel demoralizacji vs cel poprawy.
+3. Oddzielaj zarządzanie i krytykę zawodową od mobbingu — decyduje, czy zachowanie jest uzasadnione i wyrażone we właściwej formie (art. 94³ § 9); brak celu nękania nie wyłącza mobbingu (§ 7).
 4. Zachowaj wszystkie dokumenty HR — oceny, pisma, protokoły rozmów.
 
 ### Ryzyka
@@ -173,7 +173,7 @@ Wynik pracy modułu:
 |---|---|---|
 | Brak dokumentacji zdarzeń | Powód nie może udowodnić mobbingu | Dziennik zdarzeń od początku |
 | Wyrok oddalający (brak przesłanki) | Jedna przesłanka niespełniona = brak mobbingu | Pełna analiza przed wniesieniem pozwu |
-| Brak dokumentacji medycznej | Rozstrój zdrowia niewykazany | Leczenie + dokumentacja medyczna przed pozwem |
+| Brak dokumentacji medycznej | Nie wyklucza roszczenia (rozstrój zdrowia nie jest przesłanką od 2026-11-05), ale osłabia dowód rozmiaru krzywdy i szkody; przy stanach zakończonych wcześniej — brak przesłanki zadośćuczynienia | Leczenie + dokumentacja medyczna przed pozwem |
 | Kontrpozew pracodawcy | Naruszenie tajemnicy, nieuzasadniony pozew | Analiza ryzyk przed złożeniem pozwu |
 
 ---
@@ -184,7 +184,7 @@ Wynik pracy modułu:
 Roszczenia z art. 94³ KP i art. 18³a KP są ROSZCZENIAMI PRACOWNICZYMI
   → właściwy: sąd pracy — sąd rejonowy (art. 461 § 1¹ KPC w brzmieniu od 2026-11-05), NIE wydział cywilny
   → tryb: KPC art. 459–477 (postępowanie odrębne w sprawach z zakresu prawa pracy)
-  → właściwość przemienna: siedziba pracodawcy / zakład / miejsce zamieszkania pracownika
+  → właściwość przemienna: sąd ogólnie właściwy dla pozwanego albo sąd miejsca, w którym praca jest, była lub miała być wykonywana (art. 461 § 1 KPC); miejsce zamieszkania pracownika nie daje właściwości
 
 Koszty: pracownik wnoszący powództwo nie ma obowiązku uiszczania kosztów sądowych
   (art. 96 ust. 1 pkt 4 KSCU), z zastrzeżeniem art. 35 ust. 1 zd. 2 KSCU — gdy WPS
@@ -197,7 +197,7 @@ Koszty: pracownik wnoszący powództwo nie ma obowiązku uiszczania kosztów są
 
 Przedawnienie:
   → Art. 291 KP: 3 lata od wymagalności roszczenia (nie art. 118 KC!)
-  → Bieg: od dnia rozwiązania umowy / od dnia, gdy rozstrój zdrowia był ewidentny
+  → Bieg: od wymagalności roszczenia (art. 291 § 1), nie od rozwiązania umowy; przy sporze o początek licz ostrożnie od najwcześniejszych zachowań
 ```
 
 ## ŁĄCZ Z DR-04

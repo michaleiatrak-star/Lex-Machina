@@ -37,10 +37,16 @@ uczestniczących państw.
 
 ```
 Rozdz. 61 — Immunitety dyplomatyczne/konsularne (art. 578-584)
-Rozdz. 62-64 — EKSTRADYCJA i pomoc prawna w sprawach karnych (klasyczna,
-  pozaunijna — z państwami spoza UE lub w trybie konwencji wielostronnych,
-  np. Europejska Konwencja o ekstradycji Rady Europy 1957) — ⚠️ sprawdź
-  dokładne numery artykułów w ISAP, nie cytuj z pamięci
+Rozdz. 62 — Pomoc prawna i doręczenia (art. 585-589f; wspólny zespół
+  śledczy: art. 589b-589f)
+Rozdz. 62a-62b — Zatrzymanie dowodów i zabezpieczenie mienia w UE (od art. 589g)
+Rozdz. 62c-62d — EUROPEJSKI NAKAZ DOCHODZENIOWY (END) — dowód w innym
+  państwie UE uzyskuje się END, nie wnioskiem o pomoc prawną (PL wydaje:
+  od art. 589w; wykonanie w PL: od art. 589ze)
+Rozdz. 63 — Przejęcie i przekazanie ścigania (art. 590-592)
+Rozdz. 64 — EKSTRADYCJA CZYNNA: wniosek PL o wydanie (art. 593-601)
+Rozdz. 65 — EKSTRADYCJA BIERNA: wydanie na wniosek państwa obcego
+  (art. 602-607; przeszkody: art. 604)
 Rozdz. 65a — Wystąpienie PL do państwa UE o ENA (art. 607a-607j)
 Rozdz. 65b — Wystąpienie państwa UE do PL o ENA (art. 607k-607zc)
 Rozdz. 65c — Wystąpienie PL o wykonanie środka zapobiegawczego (UE)
@@ -70,8 +76,10 @@ Elementy nakazu (art. 607c): oznaczenie sądu (§ 1 pkt 1 w brzmieniu od 2026-12
   wysokość orzeczonej kary, opis stanu faktycznego — MUSI być przetłumaczony
   na język urzędowy państwa wykonania.
 Zasada specjalności (art. 607e) — osoby przekazanej NIE MOŻNA ścigać za
-  przestępstwa inne niż te, które były podstawą ENA (poza wyjątkami zgody
-  państwa wykonania).
+  przestępstwa inne niż te, które były podstawą ENA. Wyjątki (§ 3) to nie tylko
+  zgoda państwa wykonania, lecz m.in. zrzeczenie się ściganego (nie można go
+  cofnąć, § 3a), pozostanie w PL 45 dni po prawomocnym zakończeniu postępowania
+  lub powrót, sprawa bez środka izolacyjnego.
 ⚠️ NIE MYLIĆ z ekstradycją — ENA to uproszczona procedura WEWNĄTRZ UE
   (bez etapu decyzji politycznej ministra, sąd-do-sądu), ekstradycja to
   klasyczna procedura międzypaństwowa (zwykle z udziałem etapu decyzji
@@ -85,14 +93,16 @@ Zasada specjalności (art. 607e) — osoby przekazanej NIE MOŻNA ścigać za
   wcześniejszym stanem: Polska PIERWOTNIE (2017-2021) NIE przystąpiła do
   EPPO (opt-out razem z Węgrami, Szwecją, Irlandią, Danią — powoływano się
   na suwerenność). EPPO rozpoczęła działalność 1.06.2021 BEZ Polski.
-  Polska PRZYSTĄPIŁA later — Minister Sprawiedliwości/Prokurator Generalny
+  Polska PRZYSTĄPIŁA (decyzja Komisji (UE) 2024/807 z 29.02.2024) — Minister Sprawiedliwości/Prokurator Generalny
   zainicjował procedurę, w grudniu 2024 Rada UE zatwierdziła polskiego
   prokuratora europejskiego (Grażyna Stronikowska) — członkostwo Polski
   stało się faktem. ⛔ Sprawdź aktualny status przed sprawą — obszar
   podlega bieżącej polityce.
 Kompetencja EPPO: przestępstwa przeciwko interesom finansowym UE —
-  oszustwa dot. funduszy UE >10 000 EUR, transgraniczne oszustwa VAT
-  >10 mln EUR, pranie pieniędzy związane z tymi środkami, korupcja i
+  oszustwa dot. funduszy UE (przy szkodzie poniżej 10 000 EUR tylko w dwóch
+  wypadkach z art. 25 ust. 2 rozp. 2017/1939: reperkusje na poziomie Unii
+  lub podejrzany urzędnik Unii), transgraniczne oszustwa VAT
+  co najmniej 10 mln EUR, pranie pieniędzy związane z tymi środkami, korupcja i
   sprzeniewierzenie funduszy UE, udział w organizacji przestępczej gdy
   jej celem jest przestępstwo przeciw interesom finansowym UE.
 Mechanizm: Europejscy Prokuratorzy Delegowani (działający w Polsce,

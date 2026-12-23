@@ -67,8 +67,8 @@ online), naruszenie wizerunku, fałszywe profile, procedury dowodowe dla cyberpr
 ✅ [VER: ELI DU/2026/1342 text.pdf (t.j. KK), art. 267–269c, RZĄD 1, 2026-10-20] — zagrożenia i tryby w tabeli zgodne z t.j.
 | 269c | Klauzula white-hat — wyłączenie karalności dla art. 267 §2 i 269a | — | patrz Zasada 6 |
 | 287 §1 | Oszustwo komputerowe (phishing, ingerencja w dane w celu korzyści) | Poz. wolności od **3 m-cy do 5 lat** | **Z urzędu** (wyjątek: osoba najbliższa → wniosek, §3) |
-| 287 §2 | Mniejsza waga | Grzywna / ogr. wolności / poz. wolności do **1 roku** | **Z urzędu** |
-| 190a §2 | Podszywanie się pod inną osobę (kradzież tożsamości online) | Poz. wolności od **6 m-cy do 8 lat** (po nowelizacji 2023) | **Na wniosek** (§4) |
+| 287 §2 | Mniejsza waga | Grzywna / ogr. wolności / poz. wolności do **1 roku** | **Z urzędu** (wyjątek: osoba najbliższa → wniosek, §3) |
+| 190a §2 | Podszywanie się pod inną osobę (kradzież tożsamości online) | Poz. wolności od **6 m-cy do 8 lat** (po nowelizacji 2020/568); znamię: wyrządzenie szkody majątkowej lub osobistej | **Na wniosek** (§4) |
 | 190 §1 | Groźba karalna (np. w Messengerze) | Poz. wolności do **3 lat** | **Na wniosek** (§2); wyjątek: art. 12 §4 KPK |
 | 212 §1,2 | Zniesławienie online | §1: grzywna/ogr.wol.; §2 (media): do 1 roku | **Prywatno-skargowy** |
 | 216 §1,2 | Zniewaga online | j.w. | **Prywatno-skargowy** |
@@ -88,8 +88,8 @@ online), naruszenie wizerunku, fałszywe profile, procedury dowodowe dla cyberpr
 | Wyłudzenie na Allegro / OLX | Art. 286 §1 KK (zwykłe oszustwo) | **Z urzędu** (lub wniosek gdy osoba bliska) | Zawiadomienie karne |
 | Szpiegowanie komputera (keylogger, RAT) | Art. 267 §3 KK | **Na wniosek** | Zawiadomienie karne + wniosek o ściganie |
 | Ransomware | Art. 268a + 287 KK | **Z urzędu** (287) / na wniosek (268a) | Zawiadomienie karne |
-| Wyciek danych z firmy przez pracownika | Art. 267 §4 + 268a KK; RODO art. 83 | Na wniosek + z urzędu | Karne + zgłoszenie do UODO |
-| Deepfake / intymny wizerunek bez zgody | Art. 191a KK (utrwalanie) + art. 23 KC | Na wniosek (191a §2) | Karne + cywilne |
+| Wyciek danych z firmy przez pracownika | Art. 266 §1 KK (ujawnienie informacji poznanej w związku z pracą); dane osobowe: art. 107 ustawy o ochronie danych osobowych; 267 §4 tylko, gdy informację uzyskano w sposób z §1–3; RODO art. 83 | Na wniosek (266 §3) + z urzędu (art. 107) | Karne + zgłoszenie do UODO |
+| Deepfake / intymny wizerunek bez zgody | Art. 191a KK (rozpowszechnianie bez zgody; samo utrwalenie karalne tylko przy przemocy, groźbie bezprawnej lub podstępie) + art. 23 KC | Na wniosek (191a §2) | Karne + cywilne |
 
 ---
 
@@ -108,7 +108,9 @@ NATYCHMIAST (zanim platforma usunie):
 
 ADRES IP SPRAWCY:
   → Tylko policja/prokuratura uzyska go od platformy/operatora (art. 218 KPK)
-  → Dlatego zawiadomienie karne = warunek ustalenia tożsamości anonimowego sprawcy
+  → Dlatego zawiadomienie karne = warunek ustalenia tożsamości anonimowego sprawcy; przy czynach
+    prywatnoskargowych (212, 216) → skarga ustna lub pisemna na Policji, która zabezpiecza dowody
+    i przesyła ją sądowi (art. 488 KPK)
 
 ZGŁOSZENIE DO PLATFORMY:
   → Równolegle z zawiadomieniem karnym (nie zamiast)
@@ -149,7 +151,7 @@ Prywatno-skargowe (212, 216 — zniesławienie/zniewaga online):
 □ Czy sprawa ma wymiar transgraniczny (platforma lub sprawca za granicą)?
 □ Czy to zdarzenie jednorazowe czy trwające (nękanie, stalking online)?
 □ Czy jest szkoda majątkowa? (phishing, ransomware, wyłudzenie — art. 287 KK)
-□ Czy sprawca to osoba bliska? (tryb wnioskowyn dla art. 268, 268a, 287 §3)
+□ Czy sprawca to osoba bliska? (tryb wnioskowy przy osobie najbliższej: art. 278 §4, 286 §4, 287 §3; art. 267, 268, 268a zawsze na wniosek)
 ```
 
 ---

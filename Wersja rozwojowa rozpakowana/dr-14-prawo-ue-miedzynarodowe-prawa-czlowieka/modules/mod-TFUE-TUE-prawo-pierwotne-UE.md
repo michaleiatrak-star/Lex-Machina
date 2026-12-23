@@ -85,9 +85,9 @@ Ustal kolejno:
 | Mechanizm | Podstawa | Routing |
 |---|---|---|
 | skarga Komisji przeciw państwu członkowskiemu | art. 258 TFUE | DR-14 |
-| skarga państwa przeciw państwu | art. 259 TFUE | DR-14 |
-| kontrola legalności aktów UE | art. 263 TFUE | DR-14 / procedura TSUE |
-| bezczynność instytucji UE | art. 265 TFUE | DR-14 |
+| skarga państwa przeciw państwu (najpierw sprawa do Komisji; po 3 miesiącach bez opinii wolno skarżyć) | art. 259 TFUE | DR-14 |
+| kontrola legalności aktów UE: skarga w **2 miesiące** od publikacji, notyfikacji lub powzięcia wiadomości; osoba prywatna tylko na akt do niej skierowany, dotyczący jej bezpośrednio i indywidualnie albo regulacyjny, dotyczący jej bezpośrednio i bez środków wykonawczych | art. 263 TFUE | DR-14 / procedura TSUE |
+| bezczynność instytucji UE: najpierw **wezwanie do działania**; brak stanowiska przez 2 miesiące → skarga w następnych 2 miesiącach | art. 265 TFUE | DR-14 |
 | pytanie prejudycjalne | art. 267 TFUE | DR-14 + właściwy DR krajowy |
 | odpowiedzialność pozaumowna UE | art. 340 TFUE | DR-14 |
 

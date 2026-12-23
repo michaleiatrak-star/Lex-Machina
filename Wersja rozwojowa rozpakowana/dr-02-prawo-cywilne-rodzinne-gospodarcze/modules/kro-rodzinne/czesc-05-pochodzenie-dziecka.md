@@ -201,7 +201,8 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
      (art. 84 § 2); dziecko — bez terminu (inaczej niż przy
      zaprzeczeniu — patrz różnica niżej)
    □ TRYB: procesowy, sąd REJONOWY (wydział rodzinny) właściwy dla
-     miejsca zamieszkania dziecka
+     pozwanego albo — do wyboru — dla miejsca zamieszkania osoby
+     uprawnionej (art. 32 KPC)
    □ OPŁATA: strona dochodząca USTALENIA ojcostwa ZWOLNIONA od kosztów
      (art. 96 ust. 1 pkt 1 KSCU); 200 zł — przy ZAPRZECZENIU (art. 27 KSCU)
 ```
@@ -254,6 +255,9 @@ Domniemanie ojcostwa (art. 62 KRO):
   LUB przed upływem 300 dni od ustania/unieważnienia/separacji
 
 WSZYSTKIE TERMINY BIEGNĄ OD DOWIEDZENIA SIĘ — NIE OD URODZENIA.
+
+⛔ Zaprzeczenie NIEDOPUSZCZALNE, gdy dziecko urodziło się w następstwie procedury medycznie
+  wspomaganej prokreacji, na którą mąż matki wyraził zgodę (art. 68).
 
 TERMINY NA ZAPRZECZENIE:
   Mąż matki (art. 63): ROK od dowiedzenia się, że dziecko od niego nie

@@ -29,7 +29,10 @@ DEFINICJA: eksploatowanie rzeczy/nieruchomości BEZ TYTUŁU PRAWNEGO —
   RZECZYWIŚCIE poniósł stratę (np. i tak nie zamierzał wynajmować) —
   sam FAKT bezumownego korzystania rodzi obowiązek zapłaty
 
-DWA RÓŻNE REŻIMY WG DOBREJ/ZŁEJ WIARY POSIADACZA:
+DWA RÓŻNE REŻIMY WG DOBREJ/ZŁEJ WIARY POSIADACZA (były najemca/dzierżawca
+  to posiadacz ZALEŻNY — przepisy niżej stosuje się do niego ODPOWIEDNIO
+  przez art. 230 KC, o ile przepisy o danym stosunku nie stanowią inaczej,
+  np. art. 677 KC dla roszczeń z najmu; w pozwie powołaj art. 230 KC):
   → POSIADACZ SAMOISTNY W ZŁEJ WIERZE (art. 225 KC): zobowiązany do
     zapłaty za CAŁY OKRES bezumownego władania — OD MOMENTU
     OBJĘCIA W POSIADANIE w złej wierze
@@ -62,7 +65,13 @@ PODMIOT ZOBOWIĄZANY DO ZAPŁATY: może to być m.in. jeden ze
 
 PRZEDAWNIENIE: roszczenia o wynagrodzenie, zwrot pożytków i naprawienie
   szkody z powodu pogorszenia rzeczy — ROK od dnia ZWROTU rzeczy
-  (art. 229 § 1 KC)
+  (art. 229 § 1 KC). ⚠️ To NIE znaczy, że przed zwrotem nic się nie
+  przedawnia: wcześniej biegną terminy ogólne z art. 118 KC, a zwrot
+  skraca je do roku — roszczeń już przedawnionych nie odnawia (SN,
+  III CSK 232/17, 25.09.2019; II CSKP 703/22, 25.03.2022; inaczej SN,
+  V CSK 296/06: brak przedawnienia przed wydaniem). Nie czekaj z pozwem
+  na zwrot rzeczy. Rok od zwrotu dotyczy też roszczeń posiadacza o
+  zwrot nakładów (art. 229 § 1 zd. 2)
 
 KONIEC NALICZANIA (roszczenie za okres wcześniejszy pozostaje): z chwilą
   uzyskania przez posiadacza TYTUŁU PRAWNEGO do nieruchomości (np. zawarcie nowej umowy najmu, przy

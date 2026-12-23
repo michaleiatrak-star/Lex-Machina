@@ -55,6 +55,8 @@ OKRES 2 — PO PRZYJĘCIU spadku:
 □ OD CHWILI DZIAŁU SPADKU — odpowiedzialność PRZESTAJE być solidarna,
   każdy spadkobierca odpowiada JUŻ TYLKO w STOSUNKU DO WIELKOŚCI swojego
   udziału
+□ ZAPISOBIERCA WINDYKACYJNY do działu odpowiada SOLIDARNIE ze spadkobiercami (art. 1034¹ § 1), po
+  dziale — proporcjonalnie do przysporzenia (art. 1034²), zawsze tylko do wartości przedmiotu zapisu (art. 1034³)
 ```
 
 ### Wyjątek — informacje ujawnione PO złożeniu wykazu/spisie inwentarza
@@ -63,7 +65,8 @@ Przyjęcie z dobrodziejstwem inwentarza (art. 1031 § 2, 1032 KC):
 □ NIE wiedział o innych długach mimo należytej staranności → za niespłacone odpowiada tylko do
   RÓŻNICY między stanem czynnym spadku a wartością spłaconych długów (art. 1032 § 1)
 □ WIEDZIAŁ lub mógł się dowiedzieć → odpowiada PONAD wartość stanu czynnego, do wysokości, w
-  jakiej byłby zobowiązany przy prawidłowym spłacaniu (art. 1032 § 2)
+  jakiej byłby zobowiązany przy prawidłowym spłacaniu (art. 1032 § 2); NIE dotyczy to spadkobiercy
+  bez pełnej zdolności do czynności prawnych ani takiego, wobec którego istnieje podstawa ubezwłasnowolnienia
 □ PODSTĘPNE pominięcie przedmiotów spadku lub uwzględnienie nieistniejących długów w wykazie
   albo spisie → ograniczenie odpowiedzialności ODPADA (art. 1031 § 2 zd. 2)
 
@@ -143,10 +146,10 @@ WYJĄTEK — SKARB PAŃSTWA zamiast gminy, gdy:
 □ Gmina/Skarb Państwa NIE MOGĄ ODRZUCIĆ spadku przypadającego im
   Z USTAWY (art. 935) — to dziedziczenie PRZYMUSOWE, w przeciwieństwie
   do zwykłych spadkobierców
-□ MOGĄ jednak ODRZUCIĆ (lub przyjąć wprost, BEZ ograniczenia
-  odpowiedzialności) spadek przypadający im Z TESTAMENTU — to inny
-  reżim niż dziedziczenie ustawowe z art. 935
-□ NIE SKŁADAJĄ w ogóle oświadczenia o przyjęciu spadku ustawowego —
+□ MOGĄ jednak ODRZUCIĆ spadek przypadający im Z TESTAMENTU — zakaz
+  z art. 1023 § 1 obejmuje tylko spadek z mocy ustawy
+□ NIE SKŁADAJĄ w ogóle oświadczenia o przyjęciu spadku (art. 1023 § 2
+  nie rozróżnia dziedziczenia ustawowego i testamentowego) —
   spadek UWAŻA SIĘ za przyjęty Z DOBRODZIEJSTWEM INWENTARZA AUTOMATYCZNIE,
   z mocy samego prawa (art. 1023 KC) — odpowiedzialność ZAWSZE
   OGRANICZONA do wartości stanu czynnego spadku
@@ -218,13 +221,15 @@ WYJĄTEK — SKARB PAŃSTWA zamiast gminy, gdy:
 □ ZASADA OGÓLNA: właściwe prawo dla CAŁOŚCI spadku to prawo państwa,
   w którym zmarły miał MIEJSCE ZWYKŁEGO POBYTU w chwili śmierci
   (nie prawo obywatelstwa, co jest ZMIANĄ względem tradycyjnej reguły
-  polskiego prawa prywatnego międzynarodowego)
+  polskiego prawa prywatnego międzynarodowego); wyjątkowo prawo państwa, z którym zmarły był
+  w sposób oczywisty bliżej związany (art. 21 ust. 2). Dotyczy zgonów od 17.08.2015 (art. 83 ust. 1).
+  Najpierw sprawdź umowę dwustronną z państwem trzecim — ma pierwszeństwo (art. 75 ust. 1)
 □ WYBÓR PRAWA: spadkodawca MOŻE wybrać w testamencie prawo państwa,
   którego jest OBYWATELEM, jako właściwe dla całości spadku (professio
   iuris)
 □ EUROPEJSKIE POŚWIADCZENIE SPADKOWE (EPS) — jednolity dokument UE
   potwierdzający status spadkobiercy/zapisobiercy/wykonawcy testamentu,
-  UZNAWANY we WSZYSTKICH państwach członkowskich UE BEZ dodatkowej
+  UZNAWANY we WSZYSTKICH państwach związanych rozporządzeniem (bez Danii i Irlandii) BEZ dodatkowej
   procedury — WYDAWANY przez organ właściwy wg prawa krajowego (w
   Polsce: SĄD SPADKU albo NOTARIUSZ)
 □ ZASTOSOWANIE PRAKTYCZNE: gdy spadkodawca miał majątek w kilku krajach
@@ -238,9 +243,10 @@ Rząd 2B/3:
 □ ORGANY WŁAŚCIWE (⭐ DWIE równoległe ścieżki, analogiczne do już
   istniejących krajowych trybów spadkowych — wnioskodawca WYBIERA):
   1) SĄD REJONOWY (sąd spadku) — punktem odniesienia jest postępowanie
-     o STWIERDZENIE NABYCIA SPADKU; jeśli między spadkobiercami jest
-     SPÓR lub nie wszyscy mogą stawić się razem — TA ścieżka jest
-     KONIECZNA (notariusz nie rozstrzyga sporów)
+     o STWIERDZENIE NABYCIA SPADKU. Przy SPORZE EPS nie wyda ani notariusz, ani sąd
+     (art. 67 ust. 1 lit. a rozp.) — najpierw sprawa o stwierdzenie nabycia spadku. Brak możliwości
+     wspólnego stawiennictwa NIE zmusza do drogi sądowej: przy akcie poświadczenia dziedziczenia
+     wystarczy zgoda na projekt protokołu, złożona także u innego notariusza (art. 95ca Prawa o notariacie)
   2) NOTARIUSZ — punktem odniesienia jest postępowanie o wydanie AKTU
      POŚWIADCZENIA DZIEDZICZENIA (czynności notarialne podlegają
      instancyjnej kontroli sądowej)
@@ -259,7 +265,7 @@ Rząd 2B/3:
   - w SĄDZIE: opłata od wniosku o wydanie EPS — 300 zł (art. 24 ust. 1 UKSC)
   ⭐ PRAKTYCZNA WSKAZÓWKA (zgodna z rekomendacją 2+ źródeł): NIE
   wyrabiać dwóch odrębnych dokumentów "na zapas" — jeśli w skład
-  spadku wchodzi COKOLWIEK za granicą (nawet drobny składnik), od razu
+  spadku wchodzi COKOLWIEK w innym państwie związanym rozporządzeniem (nie w Danii, Irlandii ani poza UE), od razu
   wnioskować o EPS zamiast zwykłego krajowego aktu poświadczenia
   dziedziczenia/postanowienia — unika się drugiego, odrębnego
   postępowania
@@ -331,10 +337,10 @@ już znaczenie ograniczone niemal wyłącznie do zakresu stosowania).
 
 ⭐ POWIĄZANE OGRANICZENIE (⚠️ dotyczy PÓŹNIEJSZEGO rozporządzania, a poza dziedziczeniem ustawowym,
 przez osobę bliską lub rolnika indywidualnego — także DZIEDZICZENIA: KOWR może
-złożyć oświadczenie o nabyciu nieruchomości, art. 4 ust. 1 pkt 4 i ust. 4 pkt 2 UKUR): ustawa o kształtowaniu ustroju rolnego
-nadal reguluje OBRÓT ziemią rolną (prawo pierwokupu KOWR przy sprzedaży
-nabywcy niebędącemu rolnikiem, ograniczenia przy zniesieniu
-współwłasności/dziale spadku dot. "szachownicy gruntów") — spadkobierca
+złożyć oświadczenie o nabyciu nieruchomości za zapłatą, art. 4 ust. 1 pkt 4 i ust. 4 pkt 2 UKUR; KOWR zawiadamia nabywca, art. 4 ust. 5 pkt 1 lit. c): ustawa o kształtowaniu ustroju rolnego
+nadal reguluje OBRÓT ziemią rolną (prawo pierwokupu dzierżawcy, a w jego braku KOWR — także przy sprzedaży
+rolnikowi, z wyjątkami m.in. dla osoby bliskiej i powiększenia gospodarstwa rodzinnego w tej samej lub
+sąsiedniej gminie, art. 3 ust. 1, 4, 5 i 7 UKUR; podział gospodarstwa w dziale spadku — art. 1070 i 213–218 KC) — spadkobierca
 NABYWA własność z chwilą otwarcia spadku (z zastrzeżeniem prawa nabycia KOWR), ale przy PODZIALE fizycznym gospodarstwa
 lub jego SPRZEDAŻY może napotkać te odrębne ograniczenia.
 □ Powiązanie z ustawą o kształtowaniu ustroju rolnego (ograniczenia

@@ -31,9 +31,7 @@ Prawo o notariacie:
   ⚠️ POPRAWKA 2026-07-02: Dz.U. 2026 poz. 614 t.j. (potwierdzone w tej samej
   sesji, FAZA 3A/krok 10 WARN-26) — BYŁO błędnie opisane jako "brak nowego
   t.j." z bazą 1991 nr 22 poz. 91; ten opis był nieaktualny
-  Stan na 2026-06-05 (do zweryfikowania czy nadal aktualne po nowym t.j.):
-    Dz.U. 2025 poz. 497, 621, 622, 769, 820, 1203
-    Dz.U. 2026 poz. 252, 347, 473
+  Zmiana po t.j.: Dz.U. 2026 poz. 1099 od 2026-11-19 — art. 92a
   ✅ VER: 2026-07-02
   → ZAWSZE weryfikuj aktualną wersję w ELI (RZĄD 1) przed cytowaniem
 
@@ -42,8 +40,10 @@ Postępowanie dyscyplinarne notariuszy — Prawo o notariacie, Rozdział 6
   → I instancja: SĄD DYSCYPLINARNY przy Radzie Izby Notarialnej (wybierany
     przez Walne Zgromadzenie notariuszy danej izby na 3-letnią kadencję)
   → II instancja (odwoławcza): WYŻSZY SĄD DYSCYPLINARNY
-  → Rzecznik Dyscyplinarny Notariatu — wszczyna i prowadzi dochodzenie
-    dyscyplinarne (art. 55); przedawnienie — 5 lat (art. 52)
+  → wniosek o wszczęcie: Minister Sprawiedliwości lub rada właściwej izby
+    notarialnej (art. 58); rzecznicy sądów dyscyplinarnych izb i Wyższego Sądu
+    Dyscyplinarnego — notariusze z wyboru (art. 55); odwołanie — 14 dni od
+    otrzymania orzeczenia z uzasadnieniem (art. 63 § 1); przedawnienie — 5 lat (art. 52)
   → Pomocniczo stosuje się przepisy postępowania karnego
   → Kasacja do Sądu Najwyższego możliwa w określonych przypadkach (art. 63a-63c)
   ✅ VER: 2026-07-02 (zadanie specjalne, na żądanie użytkownika)
@@ -65,10 +65,10 @@ KC art. 158 — obowiązkowa forma notarialna przeniesienia własności nierucho
 1. **Obowiązkowa forma notarialna** (ad solemnitatem — brak → nieważność bezwzględna):
    - przeniesienie własności nieruchomości (art. 158 KC),
    - umowa deweloperska (ustawa deweloperska),
-   - umowa spółki z o.o. i jej zmiany (art. 157 KSH),
-   - testament notarialny (art. 950 KC),
+   - umowa spółki z o.o. (art. 157 § 2 KSH; wyjątek: wzorzec w systemie teleinformatycznym — art. 157¹) i jej zmiana (protokół notarialny — art. 255 § 3; wyjątek § 4),
+   - testament z zapisem windykacyjnym (art. 981¹ § 1 KC); zwykły testament może, ale nie musi być notarialny (art. 950 KC),
    - pełnomocnictwo do czynności wymagającej formy notarialnej.
-2. Akt notarialny = tytuł egzekucyjny po nadaniu klauzuli (art. 777 KPC).
+2. Akt notarialny jest tytułem egzekucyjnym tylko, gdy dłużnik poddał się w nim (lub w odrębnym akcie) egzekucji i spełnia on wymogi art. 777 § 1 pkt 4–6, § 2 i 2¹ KPC; po nadaniu klauzuli wykonalności staje się tytułem wykonawczym.
 3. Notariusz MA OBOWIĄZEK odmówić czynności sprzecznej z prawem (art. 81 p.n.).
 4. Odpowiedzialność cywilna notariusza: za szkodę z niezgodnego z prawem działania.
 5. OC: obowiązkowe — suma gwarancyjna: weryfikuj aktualne rozp. MS.
@@ -119,6 +119,7 @@ Strategia: ostrożny / ofensywny / eskalacyjny
 
 ```text
 □ prawidłowy tryb i organ
+□ uzasadnienia odmowy żądaj na piśmie w tydzień od odmowy (art. 82)
 □ zażalenie na odmowę: tydzień od doręczenia uzasadnienia, a bez żądania uzasadnienia — od dowiedzenia się o odmowie (art. 83 § 1)
 □ legitymacja strony
 □ żądanie możliwe prawnie
@@ -187,7 +188,7 @@ Przed końcową odpowiedzią sprawdź:
 
 ```text
 □ Czy sprawdzono aktualną wersję p.n. u źródła? **t.j. Dz.U. 2026 poz. 614** ✅ [VER] RZĄD 1 2026-09-10i
-  (obwieszczenie z 30.04.2026, zero nowelizacji po tekście jednolitym) — ⛔ wcześniejszy zapis „brak t.j." był nieprawdziwy
+  (obwieszczenie z 30.04.2026; po nim zmiana Dz.U. 2026 poz. 1099 od 2026-11-19 — art. 92a) — ⛔ wcześniejszy zapis „brak t.j." był nieprawdziwy
 □ Czy taksy NIE podano z pamięci — tylko z aktualnego rozp. MS?
 □ Czy oddzielono nieważność aktu od nieważności czynności prawnej?
 □ Czy zidentyfikowano prawidłowy środek (zaskarżenie odmowy vs powództwo)?
@@ -228,7 +229,8 @@ web_search: "art 777 KPC akt notarialny tytuł egzekucyjny orzecznictwo 2025"
 
 Wynagrodzenie notariusza ustanawia **rozporządzenie MS z 28.06.2004 r. w sprawie
 maksymalnych stawek taksy notarialnej**, t.j. `Dz.U. 2024 poz. 1566`
-✅ [VER] RZĄD 1 2026-09-12c (status ELI `obowiązujący`).
+✅ [VER] RZĄD 1 2026-09-12c (status ELI `obowiązujący`), **zmienione przez
+`Dz.U. 2026 poz. 1370` od 2026-11-05** (m.in. § 3 pkt 7–8, § 8, § 9, § 10–10b — wyższe stawki).
 
 ```text
 view prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md      # sekcja 6d — tabela § 3 z odczytu treści

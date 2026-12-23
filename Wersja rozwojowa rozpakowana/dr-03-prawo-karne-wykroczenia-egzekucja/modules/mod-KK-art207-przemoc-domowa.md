@@ -31,11 +31,16 @@ nakaz opuszczenia lokalu przez sprawcę, zakaz zbliżania, izolacja ofiary.
    NIE TYLKO przez ofiarę. Uruchomienie NK nie wymaga zgody ofiary.
 5. **NAKAZ OPUSZCZENIA LOKALU — dwa tryby:**
    POLICJA natychmiast: nakaz i zakaz (art. 15aa ustawy o Policji), tracą moc po 14 dniach od wydania,
-   chyba że sąd udzielił zabezpieczenia, którym je przedłużono (art. 15ak ust. 1).
+   chyba że sąd udzielił zabezpieczenia, którym je przedłużono (art. 15ak ust. 1). Policja może też
+   wydać zakaz zbliżania się do osoby, kontaktowania się i wstępu do szkoły lub miejsca pracy
+   (art. 15aaa) — także gdy strony nie mieszkają razem. Zażalenie do sądu rejonowego: 3 dni od
+   doręczenia (art. 15aj ust. 1).
    SĄD na żądanie osoby doznającej przemocy: opuszczenie mieszkania (art. 11a), zakaz zbliżania
    i kontaktowania się (art. 11aa ustawy o przeciwdziałaniu przemocy domowej).
 6. **ZAKAZ ZBLIŻANIA (art. 275a KPK)** → środek zapobiegawczy w postępowaniu karnym,
-   możliwy już przy zatrzymaniu sprawcy.
+   możliwy już przy zatrzymaniu sprawcy. Tylko przy przestępstwie z użyciem PRZEMOCY na szkodę osoby
+   WSPÓLNIE ZAMIESZKUJĄCEJ i na okres do 3 miesięcy; przedłuża sąd na wniosek prokuratora (§ 4).
+   W innych przypadkach: dozór Policji z zakazem kontaktu i zbliżania (art. 275 § 2 KPK).
 7. **IZOLACJA OD SPRAWCY** → ofiara ma prawo pozostać w lokalu; to sprawca musi odejść.
 
 ---
@@ -56,7 +61,7 @@ nakaz opuszczenia lokalu przez sprawcę, zakaz zbliżania, izolacja ofiary.
 |---|---|---|---|
 | Zatrzymanie sprawcy | Karny | Policja | Natychmiast |
 | Nakaz opuszczenia lokalu | Administracyjny | Policja / sąd | Natychmiast / do 14 dni |
-| Zakaz zbliżania (275a KPK) | Karny | Prokurator / sąd | W toku postępowania |
+| Zakaz zbliżania (275a KPK) | Karny | Prokurator / sąd | Do 3 miesięcy; przedłuża sąd na wniosek prokuratora |
 | Niebieska Karta | Administracyjny | Policja, pomoc społeczna, oświata, ochrona zdrowia, gminna komisja; prowadzi zespół interdyscyplinarny (art. 9a, 9d) | Wszczęcie natychmiast |
 | Zakaz zbliżania (wyrok) | Karny (art. 41a KK) | Sąd karny | W wyroku skazującym |
 | Zakaz zbliżania / kontaktowania / opuszczenie mieszkania (cywilny) | Cywilny — nieproces, art. 560² i n. KPC (sprawy z art. 11a–11ab ustawy o przeciwdziałaniu przemocy domowej; brzmienie od 15.08.2023, Dz.U. 2023 poz. 289); zabezpieczenie, w tym przedłużenie policyjnego nakazu/zakazu — art. 755² KPC | Sąd cywilny (rejonowy) | Orzeczenie lub zabezpieczenie (KOREKTA 2026-12-16: było „Cywilny (art. 755 KPC) … Zabezpieczenie tymczasowe”; t.j. KPC 2026/468) |

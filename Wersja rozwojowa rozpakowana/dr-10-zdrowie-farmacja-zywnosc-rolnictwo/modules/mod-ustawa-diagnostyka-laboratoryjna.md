@@ -20,17 +20,20 @@ medycyny laboratoryjnej. Zasady dzialania laboratoriow diagnostycznych.
 
 ## Diagnostyka laboratoryjna - kluczowe pojecia
 ```
-Uprawnieni do czynnosci:   Diagnosta laboratoryjny; takze technik analityki medycznej, licencjat
-                           analityki medycznej oraz magister biologii, mikrobiologii lub
-                           biotechnologii — w zakresie i pod nadzorem z art. 5
+Uprawnieni do czynnosci:   Samodzielnie: diagnosta laboratoryjny i lekarz ze specjalizacja z art. 4 pkt 2.
+                           Technik i licencjat analityki medycznej: badania samodzielnie, a ocena
+                           jakosci, interpretacja i autoryzacja wyniku tylko pod nadzorem diagnosty
+                           (art. 5 ust. 2). Magister biologii, mikrobiologii lub biotechnologii: pod
+                           nadzorem, samodzielnie dopiero jako specjalista (art. 5 ust. 3)
 Samorzad:                  Krajowa Izba Diagnostow Laboratoryjnych
 Laboratorium:              Wymagania i standardy jakosci odczytaj z ustawy i rozporzadzen; ISO 15189
                            to norma dobrowolna, nie zakladaj obowiazku akredytacji
-Badania POCT:              Point of Care Testing - poza laboratoriami szpitalnymi
+Badania POCT:              badania parametrow krytycznych w miejscu udzielania swiadczen (takze w szpitalu),
+                           przez uprawniony personel medyczny (art. 2 pkt 6), wg standardow z art. 7
 ```
 
 ## Weryfikacja online
 ```
-web_search: "ustawa medycyna laboratoryjna Dz.U. 2022 poz. 2162 isap"
+web_search: "ustawa medycyna laboratoryjna Dz.U. 2025 poz. 1295 isap"
 web_search: "diagnosta laboratoryjny KIDL akredytacja 2025"
 ```

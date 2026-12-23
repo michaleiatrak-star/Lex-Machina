@@ -60,14 +60,17 @@ Nadzór (ustawa 1296):
 ## Adresaci i kategorie
 ```
 Posrednicy (hosting, cache, access): Podstawowe zasady "safe harbour"
-Platformy internetowe:               Powiadomienie o nielegalnych tresciach + usuniecie
-Duze platformy (VLOP):               > 45 mln uzytkownikow/mies. w UE - dodatkowe obowiazki
+Hosting (w tym platformy):           Zglaszanie nielegalnych tresci (art. 16) + uzasadnienie decyzji (art. 17)
+Platformy internetowe:               Dodatkowo skargi wewnetrzne, spory pozasadowe, reklama, maloletni (art. 20–28)
+  - Wyjatek: mikro- i male przedsiebiorstwa zwolnione z sekcji 3 (poza art. 24 ust. 3), chyba ze VLOP — art. 19
+Duze platformy (VLOP):               co najmniej 45 mln uzytkownikow/mies. w UE i decyzja KE o wskazaniu (art. 33) - dodatkowe obowiazki
   - Ocena ryzyka systemowego (co roku)
   - Audyt niezalezny
   - Dostep do danych dla badaczy
 Bardzo duze wyszukiwarki (VLOSE):    Analogicznie
 
-Nadzor nad VLOP/VLOSE: KE (Komisja Europejska) - bezposrednio
+Nadzor nad VLOP/VLOSE: KE — wylacznie w zakresie sekcji 5 rozdz. III; w pozostalym takze panstwo siedziby,
+  jezeli KE nie wszczela postepowania (art. 56 ust. 2–4)
 ```
 
 ## Kluczowe obowiazki
@@ -75,7 +78,8 @@ Nadzor nad VLOP/VLOSE: KE (Komisja Europejska) - bezposrednio
 Notice-and-action: System zglaszan nielegalnych tresci + szybka reakcja
 Przejrzystosc reklam: Oznaczenie reklam + baza reklam (VLOP)
 Zakaz targetowania: Dzieci, dane wrazliwe - zakaz targetowanej reklamy
-Mechanizm skargi:   Wewnetrzny + zewnetrzny do DSC
+Mechanizm skargi:   Wewnetrzny (co najmniej 6 mies. od decyzji, art. 20), certyfikowany organ pozasadowy
+                    (niewiazacy, art. 21), skarga do DSC (art. 53), w kazdej chwili sad
 Srodki przymusu:    Do 6% globalnego obrotu (VLOP niezastosowanie sie do KE)
 ```
 

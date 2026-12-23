@@ -63,6 +63,11 @@ niespodziewanie używa przemocy) — pozostali odpowiadają TYLKO za
 uzgodniony zakres, chyba że eksces był OBJĘTY ICH ŚWIADOMOŚCIĄ jako
 możliwy wariant przebiegu zdarzenia (dolus eventualis co do ekscesu).
 
+⚠️ **Okoliczność osobista będąca znamieniem (art. 21 § 2 KK)** — np. szczególna
+właściwość sprawcy przy przestępstwie indywidualnym: współdziałający odpowiada
+za ten czyn, jeżeli o okoliczności WIEDZIAŁ, choć go nie dotyczy; sąd może
+zastosować nadzwyczajne złagodzenie kary (§ 3).
+
 ---
 
 ## DRZEWO F.2 — PODŻEGANIE (art. 18 §2 KK)

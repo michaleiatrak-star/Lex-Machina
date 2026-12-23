@@ -18,7 +18,7 @@ source_policy: "RZĄD 1 only"
 
 - Wejście w życie Kodeksu wyborczego po 6 miesiącach od ogłoszenia (art. 1); uchylenie ustawy o wyborze Prezydenta (1990), ordynacji samorządowej (1998), ordynacji do Sejmu i Senatu (2001), ustawy o bezpośrednim wyborze wójta, burmistrza i prezydenta miasta (2002) i ordynacji do PE (2004) — art. 10; odesłania do uchylonych ustaw = Kodeks wyborczy (art. 11).
 - PKW działająca w dniu wejścia w życie staje się PKW według Kodeksu (art. 12); podział gmin na okręgi i obwody (art. 13–14); przepisy wykonawcze (art. 15).
-- Intertemporalnie: Kodeks do wyborów zarządzonych po jego wejściu w życie i kadencji po tych wyborach; do wyborów zarządzonych wcześniej — przepisy dotychczasowe (art. 16).
+- Intertemporalnie: Kodeks do wyborów zarządzonych po jego wejściu w życie i kadencji po tych wyborach; do wyborów zarządzonych wcześniej — przepisy dotychczasowe (art. 16). Uwaga: wyrokiem TK K 9/11 (Dz.U. 2011 nr 149 poz. 889, pkt 12) art. 16 ust. 1 i 2 uznano za niezgodne z art. 2 Konstytucji w zakresie uzależnienia reżimu prawnego wyborów od terminu ich zarządzenia — nie opieraj na nich wyboru przepisów.
 
 ## 2. Trybunał Konstytucyjny (2016)
 
@@ -32,7 +32,7 @@ Uwaga: Ocena konstytucyjności i skutków tych przepisów, w tym ich oceny w orz
 
 ## 3. Ordery i odznaczenia (1992)
 
-Uchylenie ustawy z 1960 r. o orderach i odznaczeniach (art. 2); Kapituły orderów (art. 3–4); zakończenie nadawania odznaczeń wojennych i dawnych odznaczeń, odznaczenia o charakterze wojskowym za lata 1939–1945 (art. 5–8); zniesienie tytułów honorowych z zachowaniem prawa używania (art. 12–13).
+Uchylenie ustawy z 1960 r. o orderach i odznaczeniach (art. 2); Tymczasowa Rada Orderu Orła Białego (art. 3), Kapituły Orderów Virtuti Militari i Odrodzenia Polski (art. 4); zakończenie nadawania odznaczeń wojennych i dawnych odznaczeń, odznaczenia o charakterze wojskowym za lata 1939–1945 (art. 5–8); zniesienie tytułów honorowych z zachowaniem prawa używania (art. 12–13).
 
 ## 4. Powiązania
 

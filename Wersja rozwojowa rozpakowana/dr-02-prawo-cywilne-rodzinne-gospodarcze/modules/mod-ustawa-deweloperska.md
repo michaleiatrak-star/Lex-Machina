@@ -12,12 +12,13 @@
 
 ```
 □ Czy deweloper posiada mieszkaniowy rachunek powierniczy (MRP)?
-□ Jaki typ rachunku: zamknięty (bezpieczniejszy) czy otwarty z gwarancją?
+□ Jaki typ rachunku: zamknięty (bezpieczniejszy) czy otwarty (oba ze składką na DFG)?
 □ Czy sporządzono prospekt informacyjny?
 □ Jaki etap: umowa deweloperska / odbiór / przeniesienie własności?
 □ Czy są wady lokalu? → termin i procedura zgłoszenia
 □ Czy deweloper opóźnia wydanie lokalu lub przeniesienie własności?
-□ Data zawarcia umowy (ustawa nowa = od 01.07.2022 lub stara)?
+□ Data zawarcia umowy ORAZ rozpoczęcia sprzedaży: przy sprzedaży rozpoczętej przed 01.07.2022 z co najmniej jedną umową
+  zawartą przed tym dniem przez 2 lata (także do umów z tego okresu) stosuje się przepisy dotychczasowe z wyjątkami (art. 76)
 ```
 
 ---

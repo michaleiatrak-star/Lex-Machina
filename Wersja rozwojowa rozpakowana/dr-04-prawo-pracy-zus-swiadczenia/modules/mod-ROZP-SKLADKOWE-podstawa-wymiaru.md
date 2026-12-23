@@ -309,7 +309,8 @@ składkowy:
 
 ```
 [1] SKŁADKOWA
-    art. 24 ust. 4 usus  → przedawnienie 5 LAT od wymagalności
+    art. 24 ust. 4 usus  → przedawnienie 5 LAT od wymagalności (bieg zawiesza m.in.
+                           wszczęcie postępowania o wydanie decyzji, ust. 5f)
                            ⇒ ZUS rekonstruuje 5 lat naraz
     odsetki za zwłokę    → z mocy prawa, brak instytucji „czynnego żalu"
     art. 24 ust. 1a usus → DODATKOWA OPŁATA do 100% nieopłaconych składek

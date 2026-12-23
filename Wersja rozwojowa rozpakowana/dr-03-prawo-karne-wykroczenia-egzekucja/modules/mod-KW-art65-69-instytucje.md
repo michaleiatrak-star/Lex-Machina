@@ -22,7 +22,7 @@ ELI publikuje tekst ujednolicony; przy każdej konkretnej kwalifikacji odczytaj
 aktualne brzmienie jednostki i datę czynu.
 
 - https://eli.gov.pl/eli/DU/2026/1372/ogl
-- tekst ujednolicony ELI: D20250734Lj.pdf
+- tekst jednolity ELI: DU/2026/1372
 
 Moduł domyka lukę pomiędzy `mod-KW-art49-64-porzadek-publiczny.md`
 a `mod-KW-art70-118-bezpieczenstwo-osoba-zdrowie.md`.
@@ -38,7 +38,7 @@ a `mod-KW-art70-118-bezpieczenstwo-osoba-zdrowie.md`.
 | art. 66b | niestosowanie się do ustawowych nakazów/zakazów Policji, ŻW lub postanowień sądu związanych z przemocą domową | areszt, ograniczenie wolności albo grzywna; odczytaj pełny katalog aktualny |
 | art. 66c | uporczywe niestosowanie się do obowiązków wskazanych w ustawie o przeciwdziałaniu przemocy domowej | ograniczenie wolności albo grzywna |
 | art. 67 §1–2 | umyślne usuwanie/uszkadzanie publicznych ogłoszeń, afiszy lub plakatów i uniemożliwianie zapoznania się z nimi | sankcja zależy od §; fresh gate |
-| art. 68 §1–3 | bezprawne wyrabianie, wydawanie, posiadanie, zamawianie lub nabywanie pieczęci, godła albo znaku wskazanej instytucji/organizacji | grzywna; przepadek przedmiotu |
+| art. 68 §1–3 | § 1: wyrabianie bez właściwego zamówienia pieczęci, godła lub znaku instytucji państwowej, samorządowej albo organizacji społecznej lub wydanie ich osobie nieupoważnionej; § 2: bezprawne posiadanie, zamawianie lub nabywanie — tylko PIECZĘCI | grzywna; przepadek przedmiotu |
 | art. 69 | umyślne niszczenie/uszkadzanie/usuwanie lub czynienie bezskutecznymi urzędowych znaków identyfikujących, zamykających lub oddających przedmiot pod rozporządzenie władzy | areszt, grzywna albo nagana |
 
 ## 3. Bramki kwalifikacyjne

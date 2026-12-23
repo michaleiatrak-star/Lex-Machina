@@ -20,8 +20,8 @@ Kodeks karny wykonawczy — **Dz.U. 2026 poz. 1307 t.j.** (poprzedni t.j. 2025/9
 2.09.2026, obejmuje nowelizację 2025/1423 (✅ [VER] RZĄD 1 2026-10-09). Przed powołaniem jednostki
 odczytaj aktualny tekst ujednolicony.
 
-- https://eli.gov.pl/eli/DU/2025/911/ogl
-- https://eli.gov.pl/api/acts/DU/2025/911/text/T/D20250911L.pdf
+- https://eli.gov.pl/eli/DU/2026/1307/ogl
+- https://eli.gov.pl/api/acts/DU/2026/1307/text/T/D20261307L.pdf
 
 Istniejący `mod-KKW-kodeks-karny-wykonawczy.md` pozostaje modułem
 szczegółowym dla warunkowego zwolnienia, odroczenia/przerwy, SDE,

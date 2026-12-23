@@ -204,7 +204,10 @@ art. 59-62)
   (ochrona pomieszczeń), art. 60 (zwolnienie od opłat/podatków), art.
   61 (nietykalność archiwów/dokumentów), art. 62 (zwolnienie od opłat
   celnych) — ⭐⭐ REŻIM OSOBNY, węższy niż dla urzędów zawodowych,
-  stosowany ODPOWIEDNIO wraz z art. 36-39, 54 ust. 3, 55 ust. 2-3
+  wraz z art. 28-30, 34-39, 54 ust. 3, 55 ust. 2-3 (art. 58 ust. 1).
+  Art. 41 (nietykalność osobista) urzędnika HONOROWEGO NIE obejmuje; ma on
+  m.in. immunitet za czynności urzędowe z art. 43 (art. 58 ust. 2),
+  a rodzina nie ma immunitetów (ust. 3)
 ```
 
 ### 8. PRAWO DO KONTAKTU KONSULARNEGO — ART. 36 (⭐⭐⭐ NAJWAŻNIEJSZY
@@ -328,7 +331,7 @@ KLUCZOWA RÓŻNICA WZGLĘDEM DYPLOMATY
 |---|---|
 | Immunitet PAŃSTWA (jako takiego, nie jego przedstawicieli) — acta iure imperii/gestionis | POZA ZAKRESEM tego modułu — inna instytucja prawna, wymaga osobnego opracowania |
 | Mały ruch graniczny | `mod-maly-ruch-graniczny.md` — INNY reżim, brak związku z immunitetami |
-| Konwencja genewska o uchodźcach (1951) | F-61, kandydat na osobny moduł — NIE mylić z konwencjami wiedeńskimi mimo obu dotyczących prawa międzynarodowego publicznego |
+| Konwencja genewska o uchodźcach (1951) | `mod-konwencja-genewska-uchodzcy-1951-protokol-1967.md` — NIE mylić z konwencjami wiedeńskimi mimo obu dotyczących prawa międzynarodowego publicznego |
 | Immunitet w postępowaniu KARNYM — zbieg z przepisami KPK dot. jurysdykcji | dr-03, `mod-KPK-*` — punkt startowy do POGŁĘBIENIA (nie zbadany w tej sesji) |
 
 ## ŁĄCZ Z
@@ -345,12 +348,11 @@ KLUCZOWA RÓŻNICA WZGLĘDEM DYPLOMATY
 - Konsekwencje naruszenia obowiązku pouczenia z art. 36 KWSK w polskim
   postępowaniu karnym (czy istnieje sankcja procesowa, np. wyłączenie
   dowodu) — NIE zbadane, potencjalny most do dr-03.
-- Weryfikacja sprawy Avena (MTS, 2004) — przywołana z pamięci ogólnej,
-  NIE potwierdzona źródłowo w tej sesji, wymaga sprawdzenia przed
-  powołaniem.
-- Rozdział o personelu SŁUŻBY misji/urzędu (niższy szczebel — kucharze,
-  kierowcy) i PRYWATNYCH SŁUŻĄCYCH — zakres ich ochrony (art. 37 §3-4
-  KWSD i odpowiednik konsularny) NIE opracowany.
+- Tezy sprawy Avena (MTS, 31.03.2004; metryka i link w pkt 8) — odczytaj
+  wyrok przed powołaniem.
+- Personel SŁUŻBY misji (kucharze, kierowcy): immunitet TYLKO za czynności
+  służbowe (art. 37 ust. 3 KWSD); PRYWATNI SŁUŻĄCY: tylko w zakresie uznanym
+  przez państwo przyjmujące (ust. 4). Odpowiednik konsularny NIE opracowany.
 - Konwencja o misjach specjalnych (1969) i Konwencja o zapobieganiu
   przestępstwom przeciwko osobom korzystającym z ochrony
   międzynarodowej (Nowy Jork) — wzmiankowane w źródłach jako powiązane

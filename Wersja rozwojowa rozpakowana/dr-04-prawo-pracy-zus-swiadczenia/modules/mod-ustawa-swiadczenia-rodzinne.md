@@ -16,8 +16,9 @@
 ## Zakres
 Katalog świadczeń rodzinnych (art. 2 u.ś.r.):
 1. Zasiłek rodzinny + dodatki (poród, wielodzietność, kształcenie, rehabilitacja)
-2. Świadczenia opiekuńcze: zasiłek pielęgnacyjny, świadczenie pielęgnacyjne, specjalny zasiłek opiekuńczy
-3. Jednorazowa zapomoga z tytułu urodzenia dziecka (becikowe)
+2. Świadczenia opiekuńcze: zasiłek pielęgnacyjny, świadczenie pielęgnacyjne (specjalny zasiłek opiekuńczy — uchylony, tylko prawa zachowane)
+3. Jednorazowa zapomoga z tytułu urodzenia dziecka (becikowe, art. 15b) — 1000 zł; kryterium 1922 zł/os.,
+   wniosek w 12 miesięcy od narodzin, opieka medyczna najpóźniej od 10. tygodnia ciąży
 4. Świadczenie rodzicielskie (kosiniakowe — 1000 zł/mies.)
 
 ## Kluczowe kwoty (weryfikuj przed cytowaniem — zmieniają się rokrocznie!)
@@ -32,13 +33,14 @@ Zasiłek rodzinny:            zależnie od wieku dziecka (95/124/135 zł) — we
 
 ## Terminy
 ```
-Wniosek: od 1 lipca danego roku na nowy okres zasiłkowy (1.11–31.10)
-Decyzja w 30 dni od złożenia kompletnego wniosku (KPA)
+Wniosek: elektronicznie od 1 lipca, papierowo od 1 sierpnia, na nowy okres zasiłkowy (1.11–31.10)
+Decyzja i wypłata (art. 26): wniosek do 31.08 → do 30.11; 1.09–31.10 → do 31.12; 1.11–31.12 → do końca lutego;
+  poza tym art. 35 KPA (miesiąc)
 Odwołanie: 14 dni do SKO (art. 129 KPA)
 ```
 
 ## Organ
-Gmina (ośrodek pomocy społecznej / centrum usług społecznych)
+Wójt/burmistrz/prezydent miasta (art. 3 pkt 11, art. 20); kierownik OPS/dyrektor CUS — z upoważnienia
 
 ## Weryfikacja online
 ```
@@ -88,13 +90,18 @@ OD 1.01.2024 r.: opiekun MOŻE JEDNOCZEŚNIE pobierać świadczenie
   LIMITU zarobków, BEZ RYZYKA wstrzymania wypłaty świadczenia
 □ Opiekun MOŻE DODATKOWO: pobierać świadczenia emerytalno-rentowe,
   uzyskiwać dochód z WSZELKICH źródeł — BEZ OGRANICZEŃ
-□ To NAJWIĘKSZA zmiana w polskim systemie wsparcia opiekunów od lat
+□ WYJĄTEK — prawa zachowane: kto pobiera świadczenie na zasadach sprzed
+  1.01.2024 (art. 63 ustawy o świadczeniu wspierającym, t.j. 2026/873),
+  podlega DOTYCHCZASOWYM przepisom, w tym zakazowi pracy; traci je też,
+  gdy podopieczny otrzyma świadczenie wspierające (art. 63 ust. 6), a sam
+  wniosek o nie wstrzymuje wypłatę (ust. 9)
 ```
 
 ### Warunki nabycia prawa
 
 ```
-Świadczenie przysługuje OPIEKUNOWI dziecka/osoby, która:
+Świadczenie przysługuje OPIEKUNOWI osoby W WIEKU DO UKOŃCZENIA 18. ROKU
+ŻYCIA (dorosły podopieczny: świadczenie wspierające dla niego samego), która:
   □ Legitymuje się orzeczeniem o ZNACZNYM stopniu niepełnosprawności
     ALBO orzeczeniem o niepełnosprawności ŁĄCZNIE ze wskazaniami:
     (a) konieczności STAŁEJ/DŁUGOTRWAŁEJ opieki/pomocy w związku ze
@@ -117,9 +124,11 @@ OD 1.01.2024 r.: opiekun MOŻE JEDNOCZEŚNIE pobierać świadczenie
   — UCHYLONO art. 16a ustawy o świadczeniach rodzinnych (regulujący
   SPECJALNY ZASIŁEK OPIEKUŃCZY)
 □ NA PODSTAWIE przepisów PRZEJŚCIOWYCH — specjalny zasiłek opiekuńczy
-  MOŻE być NADAL przyznawany OSOBOM, które nabyły do niego prawo PRZED
-  tą datą (⚠️ dokładny zakres przepisów przejściowych niepotwierdzony
-  w pełni w tej sesji)
+  MOŻE być NADAL przyznawany OSOBOM, które miały do niego prawo do
+  31.12.2023 (art. 63 ust. 1–4 ustawy o świadczeniu wspierającym):
+  wniosek na kolejny okres w 3 miesiące od końca poprzedniego; przy nowym
+  orzeczeniu — wniosek o orzeczenie w 3 miesiące od wygaśnięcia starego
+  i wniosek o świadczenie w 3 miesiące od wydania nowego
 ```
 
 ### ⚠️ Możliwa PRZYSZŁA zmiana — łączenie świadczeń (STATUS: postulat, NIE prawo)
@@ -152,7 +161,10 @@ doradzaniem klientowi w oparciu o te liczby.
   wpływu na prawo do świadczenia
 □ WYMÓG DOKUMENTACYJNY: zaświadczenie LEKARSKIE potwierdzające ciężkie/
   nieodwracalne upośledzenie lub nieuleczalną chorobę zagrażającą
-  życiu (tzw. "zaświadczenie za życiem")
+  życiu (tzw. "zaświadczenie za życiem"; lekarz specjalista, art. 4 ust. 3)
+□ OPIEKA MEDYCZNA najpóźniej od 10. tygodnia ciąży do porodu, potwierdzona
+  zaświadczeniem (art. 10 ust. 5–6); nie dotyczy opiekunów prawnych,
+  faktycznych i przysposabiających (ust. 7)
 □ TERMIN złożenia wniosku: 12 MIESIĘCY od dnia narodzin dziecka —
   TERMIN ZAWITY, po jego upływie prawo WYGASA
 □ ORGAN: gmina (ośrodek pomocy społecznej)

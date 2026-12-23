@@ -30,8 +30,8 @@ przyrody i ich ZRÓŻNICOWANYCH reżimów zakazów.
 ## 1. ⭐ KATALOG 10 FORM OCHRONY PRZYRODY (art. 6 ustawy)
 
 ```
-Formami ochrony przyrody są (katalog ZAMKNIĘTY, w kolejności OD
-NAJSUROWSZEJ do NAJŁAGODNIEJSZEJ):
+Formami ochrony przyrody są (katalog ZAMKNIĘTY; kolejność ustawowa,
+nie ranking surowości):
   1) PARKI NARODOWE
   2) REZERWATY PRZYRODY
   3) PARKI KRAJOBRAZOWE
@@ -65,6 +65,12 @@ DODATKOWO: w drodze POROZUMIENIA z sąsiednimi PAŃSTWAMI mogą być
   stanu zasobów, ODTWORZENIE zniekształconych siedlisk
 □ ORGAN USTANAWIAJĄCY zadania ochronne: MINISTER właściwy ds.
   środowiska, w drodze ZARZĄDZENIA
+□ ⛔ ZAKAZY USTAWOWE (art. 15 ust. 1) — obowiązują z mocy ustawy w parkach
+  narodowych i rezerwatach, m.in. zakaz budowy i przebudowy obiektów
+  budowlanych niesłużących celom parku/rezerwatu; wyłączenia — ust. 2.
+  ODSTĘPSTWA: park narodowy — minister ds. środowiska (ust. 3); rezerwat —
+  GDOŚ (ochrona przyrody, wskazane inwestycje, ust. 4) albo RDOŚ (badania,
+  cele edukacyjne, turystyczne itp., ust. 5)
 □ ⭐ UTWORZENIE/POWIĘKSZENIE parku narodowego JEST CELEM PUBLICZNYM w
   rozumieniu ustawy o gospodarce nieruchomościami — GDY obejmuje
   nieruchomości NIEBĘDĄCE własnością Skarbu Państwa, następuje ZA
@@ -341,7 +347,7 @@ WYJĄTKI:
 □ ZASŁUGUJĄCE na ochronę POZOSTAŁOŚCI ekosystemów, mające ZNACZENIE
   dla zachowania RÓŻNORODNOŚCI biologicznej — np. NATURALNE zbiorniki
   wodne, śródpolne i śródleśne "OCZKA WODNE", KĘPY drzew i krzewów,
-  BAGNA, TORFOWISKA, WYDMY, PŁATY nieużytkowanej roślinności, STAROROZŁA
+  BAGNA, TORFOWISKA, WYDMY, PŁATY nieużytkowanej roślinności, STARORZECZA
 □ USTANOWIENIE: rada GMINY, w drodze uchwały
 ```
 
@@ -404,9 +410,14 @@ ZWERYFIKOWANE (2026-08-19, F-42)
   dla wszystkich gatunków bez sprawdzenia.
 □ ⭐⭐ WYJĄTEK PRAKTYCZNY: zakazy NIE dotyczą czynności związanych z
   RACJONALNĄ GOSPODARKĄ LEŚNĄ, jeżeli technologia prac UNIEMOŻLIWIA ich
-  przestrzeganie (odesłanie do dyrektywy siedliskowej UE 92/43/EWG).
-□ ODSTĘPSTWA OD ZAKAZÓW: możliwe za ZEZWOLENIEM (GDOŚ/RDOŚ w zależności
-  od zasięgu) — obecność gatunku chronionego NIE blokuje automatycznie
+  przestrzeganie. ⛔ Wyjątek NIE OBEJMUJE ptaków ani gatunków z załączników
+  II i IV dyrektywy siedliskowej 92/43/EWG (§ 9 pkt 8 rozp. o ochronie
+  zwierząt, t.j. Dz.U. 2022 poz. 2380; zob. też art. 51 ust. 3 i art. 52
+  ust. 5–6 ustawy).
+□ ODSTĘPSTWA OD ZAKAZÓW: możliwe za ZEZWOLENIEM (art. 56: GDOŚ/RDOŚ — zależnie
+  od statusu ochrony gatunku i rodzaju zakazu, ust. 1–2; w parku narodowym
+  minister, ust. 2b), tylko przy braku rozwiązań alternatywnych i braku szkody
+  dla populacji, z jednej z przesłanek ust. 4 — obecność gatunku chronionego NIE blokuje automatycznie
   inwestycji, ale wymaga rzetelnej oceny, unikania szkody, działań
   minimalizujących, właściwego harmonogramu prac (np. poza okresem
   lęgowym) i czasem formalnego zezwolenia na odstępstwo.
@@ -428,7 +439,7 @@ rozporządzenia), szkoladendrologii.pl, przygodyprzyrody.pl.
 ```
 Forma ochrony                    | Organ ustanawiający
 ----------------------------------|---------------------------
-Park narodowy                     | Rada Ministrów (utworzenie) / Minister środowiska (zadania ochronne, zarządzenie)
+Park narodowy                     | USTAWA (utworzenie, likwidacja) / Rada Ministrów (określenie i zmiana granic — rozporządzenie, art. 10 ust. 1, po uzgodnieniu z JST, ust. 2) / Minister środowiska (zadania ochronne, zarządzenie)
 Rezerwat przyrody                 | Regionalny Dyrektor Ochrony Środowiska (RDOŚ)
 Park krajobrazowy                 | Sejmik województwa (uchwała, art. 16 ust. 3; zakazy wybrane z art. 17 ust. 1)
 Obszar chronionego krajobrazu     | Sejmik województwa (uchwała, art. 23 ust. 2; strefy — uchwała z art. 23a)
@@ -450,8 +461,8 @@ Ochrona gatunkowa                  | Minister środowiska (rozporządzenie)
   tryb ZASKARŻENIA (uchwała rady gminy → inny tryb niż zarządzenie
   ministra)
 □ Czy inwestycja/nieruchomość klienta znajduje się NA terenie objętym
-  KTÓRĄKOLWIEK z 10 form — sprawdź rejestr form ochrony przyrody
-  prowadzony przez WŁAŚCIWEGO RDOŚ
+  KTÓRĄKOLWIEK z 10 form — sprawdź CENTRALNY REJESTR form ochrony
+  przyrody prowadzony przez GDOŚ (art. 113 ust. 1)
 □ Czy sprawa dotyczy OBSZARU CHRONIONEGO KRAJOBRAZU — sprawdź, czy
   nieruchomość leży w WYZNACZONEJ STREFIE ochrony krajobrazu (mogą
   obowiązywać INNE zakazy niż na pozostałym obszarze)

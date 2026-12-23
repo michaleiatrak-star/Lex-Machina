@@ -15,7 +15,8 @@
 **Weryfikacja:** ELI (RZĄD 1) + MF przed każdym cytowaniem.
 
 ## Zakres — informatyzacja
-Obowiązki podmiotów publicznych: elektroniczna obsługa spraw (ePUAP/mObywatel),
+Obowiązki podmiotów publicznych: elektroniczna obsługa spraw (ePUAP/mObywatel; doręczenie przez ePUAP równoważne e-Doręczeniu
+między podmiotami publicznymi do 30.09.2029, a od i do osób prywatnych tylko do 31.12.2025 — art. 147 UDE),
 dostęp przez Internet do informacji publicznej, standardy interoperacyjności.
 e-Doręczenia: ustawa o doręczeniach elektronicznych (t.j. Dz.U. 2026 poz. 3) —
 terminy dla podmiotów publicznych są zróżnicowane (art. 155, ELI 2026-12-03):
@@ -44,16 +45,18 @@ do 31.12.2026 → podatnik, którego miesięczna sprzedaż udokumentowana
             zgodnie z regułą ustawową.
 1.01.2027 → kończy się ww. okres przejściowy dla najmniejszych podatników.
 ```
-**Podstawa prawna:** przepisy ustawy o VAT o fakturach ustrukturyzowanych/KSeF oraz akty nowelizujące; historycznie system utworzył art. 4 ustawy Dz.U. 2021 poz. 2076. Terminy wdrożenia potwierdza oficjalny portal Ministerstwa Finansów. Nie traktować historycznej ustawy nowelizującej jako samodzielnej „ustawy o KSeF”.
+**Podstawa prawna:** art. 106ga (obowiązek i wyłączenia, m.in. faktury dla konsumentów), art. 145l–145m ustawy o VAT (t.j. Dz.U. 2026 poz. 1263; okres przejściowy); historycznie system utworzył art. 4 ustawy Dz.U. 2021 poz. 2076. Terminy wdrożenia potwierdza oficjalny portal Ministerstwa Finansów. Nie traktować historycznej ustawy nowelizującej jako samodzielnej „ustawy o KSeF”.
 
 ## Zasady absolutne
 ```
 e-Doręczenia publiczne:  wg art. 155 UDE — terminy różne dla grup podmiotów (patrz wyżej)
-e-Doręczenia prywatne:  Stopniowe wdrożenie dla biznesu — weryfikuj harmonogram
+e-Doręczenia prywatne:  KRS sprzed komunikatu — 3 mies. od dnia z komunikatu (art. 151); nowe wpisy CEIDG od
+                        1.01.2025; pozostali z CEIDG — najpóźniej do 30.09.2026 (art. 152); obowiązek z art. 9
+                        obejmuje też adwokatów, radców, doradców podatkowych, notariuszy i in.
 KSeF obowiązek:         ✅ RZĄD 1/MF VER 2026-08-28 — 1.02.2026 duzi + odbiór;
                         1.04.2026 pozostali; do 31.12.2026 okres przejściowy
                         dla sprzedaży fakturowej ≤10 000 zł/mies.; patrz wyżej
-Dostępność cyfrowa:     WCAG 2.1 — strony podmiotów publicznych (Dz.U. 2019 poz. 848)
+Dostępność cyfrowa:     wymagania z załącznika do ustawy albo pkt 9–11 normy EN 301 549 (art. 5 UDC, t.j. Dz.U. 2023 poz. 1440)
 ```
 
 ## Weryfikacja online

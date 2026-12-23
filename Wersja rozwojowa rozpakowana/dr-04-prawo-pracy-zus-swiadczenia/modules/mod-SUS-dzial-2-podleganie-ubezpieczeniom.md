@@ -76,7 +76,9 @@ Z JAKIEGO tytułu. Zamyka F-72.
 
 ```
 ⭐⭐⭐ ART. 8 — dla celów ubezpieczeń społecznych za PRACOWNIKA uważa
-  się OSOBĘ POZOSTAJĄCĄ w stosunku pracy — ALE ustawa ROZSZERZA to
+  się OSOBĘ POZOSTAJĄCĄ w stosunku pracy (wyjątek: osoba spełniająca
+  kryteria osoby współpracującej z ust. 11, np. małżonek pracodawcy we
+  wspólnym gospodarstwie — traktowana jako współpracująca, ust. 2) — ALE ustawa ROZSZERZA to
   pojęcie w konkretnych sytuacjach (⭐ NAJWAŻNIEJSZA praktycznie
   konsekwencja): jeżeli osoba wykonuje na rzecz WŁASNEGO pracodawcy
   (z którym pozostaje w stosunku pracy) UMOWĘ ZLECENIA/AGENCYJNĄ/INNĄ
@@ -115,8 +117,8 @@ pytanie w tej materii
   3) etat z wynagrodzeniem < PŁACY MINIMALNEJ + zlecenie → obowiązkowe
      składki z OBU tytułów łącznie (etat + zlecenie)
   4) uczeń/student < 26 lat na etacie + zlecenie z innym podmiotem →
-     analogicznie do pkt 2, niezależnie od wysokości wynagrodzenia z
-     etatu (⭐ status ucznia/studenta wpływa TYLKO na samo zlecenie —
+     ze zlecenia BRAK składek społecznych i zdrowotnej, niezależnie od
+     wysokości wynagrodzenia z etatu (⭐ status ucznia/studenta wpływa TYLKO na samo zlecenie —
      patrz zwolnienie z ubezpieczeń dla zleceniobiorców-studentów <26
      lat, art. 6 ust. 4; wyjątek: umowa uaktywniająca, ust. 4a)
   5) WIELE umów zlecenia jednocześnie (z różnymi podmiotami) →
@@ -125,8 +127,14 @@ pytanie w tej materii
      od płacy minimalnej (art. 9 ust. 2 i 2c). Zlecenie + pozarolnicza
      działalność: działalność obowiązkowa, jeżeli podstawa ze zlecenia
      jest niższa od najniższej podstawy dla działalności z art. 18
-     ust. 8 (przy art. 18a albo 18c — oba tytuły; ust. 2a). Stosunek
+     ust. 8 (przy art. 18a albo 18c — oba tytuły, chyba że łączna podstawa
+     osiąga płacę minimalną; ust. 2a i 2c). Stosunek
      służby + zlecenie: zlecenie dobrowolne (ust. 8)
+  6) emeryt/rencista + zlecenie → zlecenie OBOWIĄZKOWE, jeżeli nie
+     pozostaje równocześnie w stosunku pracy (ust. 4a), a u własnego
+     pracodawcy także przy etacie (ust. 4b); działalność emeryta —
+     dobrowolna (ust. 5), działalność osoby z rentą z tytułu niezdolności
+     do pracy — obowiązkowa do ustalenia prawa do emerytury (ust. 4c)
 
 ⭐ PRAKTYCZNA WSKAZÓWKA: mechanizm zbiegu jest ZMIENNY (próg płacy
   minimalnej zmienia się co roku) — ZAWSZE weryfikować AKTUALNĄ kwotę

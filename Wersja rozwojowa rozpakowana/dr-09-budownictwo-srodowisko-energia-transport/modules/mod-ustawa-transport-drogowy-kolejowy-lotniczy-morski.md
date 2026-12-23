@@ -42,11 +42,16 @@ Licencje i zezwolenia transportu drogowego, kary ITD/Inspekcji Transportu Drogow
 ```
 Ustawa o transporcie drogowym (Dz.U. 2025 poz. 1490 t.j. ze zm. — weryfikuj w ELI (RZĄD 1))
 Organ kontrolny: ITD (Inspekcja Transportu Drogowego)
-Organ licencyjny: starosta (licencja taxi, przewóz osób) / Główny Inspektor Transportu Drogowego
+Organy (art. 7 ust. 2 i 4 ustawy):
+  → starosta: zezwolenie na wykonywanie zawodu przewoźnika drogowego, licencje
+    krajowe na przewóz osób samochodem osobowym
+  → wójt/burmistrz/prezydent miasta: licencja taxi (art. 7 ust. 4 pkt 3)
+  → Główny Inspektor Transportu Drogowego: licencja wspólnotowa
 
-Licencje:
-  → Przewóz osób i rzeczy: licencja od starosty lub GITD
-  → Transport kabotażowy: licencja wspólnotowa (UE)
+Licencje i zezwolenia:
+  → Podstawa działalności przewoźnika: zezwolenie na wykonywanie zawodu
+    przewoźnika drogowego (art. 5)
+  → Transport międzynarodowy w UE i kabotaż: licencja wspólnotowa
   → ADR: zezwolenie na przewóz materiałów niebezpiecznych
 ```
 
@@ -55,7 +60,12 @@ Licencje:
 ```
 Kara administracyjna: decyzja → odwołanie do GITD (14 dni) → WSA (30 dni)
 Typowe naruszenia: czas jazdy/odpoczynku (tachograf), przekroczenie masy, brak dokumentów
-Kara pieniężna: do 15 000 PLN (weryfikuj aktualny taryfikator)
+Kara pieniężna (art. 92a): 50–12 000 zł za każde naruszenie, łącznie do
+  12 000 zł przy jednej kontroli drogowej; wyższe limity przy kontroli w
+  przedsiębiorstwie i dla pośredników przewozu osób — odczytaj ust. 1 i 3–6;
+  stawki za naruszenia — załączniki do ustawy (ust. 7 i n.)
+Wykonanie: po 30 dniach od doręczenia decyzji ostatecznej; po wniesieniu
+  skargi do WSA organ wstrzymuje wykonanie z urzędu (art. 93 ust. 2)
 Mandat karny (art. 96 KPW): naruszenia z art. 92f ust. 1 i zał. nr 1 ustawy
   o transporcie drogowym (ITD, Policja, KAS, SG) — do 2 000 zł (§ 1a pkt 2);
   wykroczenia z rozdziału XI KW — do 5 000 zł, przy zbiegu 6 000 zł (§ 1ad)
@@ -86,7 +96,7 @@ specustawa-drogowa-ZRID.md` (dodany 2026-07-21), NIE duplikowany tutaj.
 ```
 Pas drogowy: grunt + droga + pobocze + rowy + urządzenia
 Zajęcie pasa: decyzja zarządcy drogi + opłata (zezwolenie indywidualne lub kategoryzowane)
-Reklama w pasie: zakaz dla autostrad; ograniczenia dla innych — weryfikuj art. 43 w ELI (RZĄD 1)
+Reklama w pasie: zakaz poza obszarem zabudowanym, z wyłączeniem parkingów i MOP (art. 39 ust. 1 pkt 5 lit. b); w pozostałych miejscach — zezwolenie zarządcy
 
 Odpowiedzialność zarządcy za szkodę z nieutrzymania drogi:
   → Art. 20 ustawy o drogach + art. 415 KC / 429 KC
@@ -110,29 +120,40 @@ ZRID (Zezwolenie na Realizację Inwestycji Drogowej) =
 
 Organ I instancji:
   → Starosta: drogi powiatowe i gminne
-  → Wojewoda: drogi krajowe, ekspresowe, autostrady
+  → Wojewoda: drogi krajowe (w tym ekspresowe, autostrady) i WOJEWÓDZKIE (art. 11a ust. 1)
 
 Termin: 90 dni od złożenia kompletnego wniosku
-Rygor natychmiastowej wykonalności: DECYZJA NADAJE GO Z MOCY USTAWY
-  → Odwołanie NIE wstrzymuje budowy!
+Rygor natychmiastowej wykonalności: NIE z mocy ustawy — nadaje go organ na
+  wniosek zarządcy drogi uzasadniony interesem społecznym lub gospodarczym
+  (art. 17 ust. 1); sprawdź, czy został nadany
+  → Z rygorem: odwołanie NIE wstrzymuje budowy; obowiązek niezwłocznego
+    wydania nieruchomości (art. 17 ust. 3)
+  → Bez rygoru: termin wydania nieruchomości nie krótszy niż 120 dni od
+    ostateczności decyzji (art. 16 ust. 2)
   → Wniosek o wstrzymanie wykonania: WSA (art. 61 §3 PPSA) — rzadko skuteczny
 
-Zaskarżenie: odwołanie do Wojewody / Ministra Infrastruktury (14 dni) → WSA (30 dni)
+Zaskarżenie: odwołanie do wojewody (decyzja starosty) / ministra właściwego ds. budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa (decyzja wojewody) (14 dni) → WSA (30 dni); odwołanie musi zawierać zarzuty i zakres żądania (art. 11g ust. 1 i 1a)
 ```
 
 ### Wywłaszczenie i odszkodowanie przy ZRID
 
 ```
 Wywłaszczenie z mocy prawa: grunty pod drogę stają się własnością Skarbu Państwa / JST
-  z dniem uprawomocnienia ZRID
+  z dniem, w którym ZRID stała się OSTATECZNA (art. 12 ust. 4)
 
 Odszkodowanie:
-  → Starosta ustala w terminie 30 dni od ZRID
-  → Podstawa: 105% wartości rynkowej nieruchomości (premia za szybkość)
-  → Wszczęcie postępowania o wyższe odszkodowanie: sąd cywilny
-  → Termin na wniesienie pozwu o wyższe odszkodowanie: weryfikuj przepisy w ELI (RZĄD 1)
+  → Ustala organ, który wydał ZRID (starosta albo wojewoda, art. 12 ust. 4a),
+    w 30 dni od ostateczności ZRID, a przy rygorze — w 60 dni od jego nadania
+    (ust. 4b, 4g)
+  → Podstawa: wartość rynkowa; +5% TYLKO za wydanie nieruchomości w 30 dni
+    (art. 18 ust. 1e); +10 000 zł dla właściciela zamieszkałego w budynku
+    mieszkalnym/lokalu (ust. 1f)
+  → Spór o wysokość: odwołanie od decyzji odszkodowawczej → WSA → NSA
+    (tryb administracyjny, art. 12 ust. 5 — przepisy o gospodarce
+    nieruchomościami), nie pozew cywilny
 
-Prawo wejścia na teren: natychmiast po rygorzę natychmiastowej wykonalności
+Prawo wejścia na teren: po nadaniu rygoru natychmiastowej wykonalności
+  (art. 17 ust. 3), bez rygoru — po terminie z decyzji
 ```
 
 ---
@@ -151,9 +172,8 @@ Prezes UTK (Urząd Transportu Kolejowego):
 PLK (PKP Polskie Linie Kolejowe S.A.): Zarządca infrastruktury
 
 Licencja przewoźnika: UTK na podstawie kryteriów wiarygodności i zasobów
-Certyfikat bezpieczeństwa:
-  Część A (SMS — System Zarządzania Bezpieczeństwem)
-  Część B (konkretna sieć/infrastruktura)
+Jednolity certyfikat bezpieczeństwa (art. 17e; dawny podział na część A i B
+  nieaktualny) — warunek korzystania z infrastruktury; licencja go nie zastępuje
 ```
 
 ### Dostęp do infrastruktury
@@ -162,7 +182,7 @@ Certyfikat bezpieczeństwa:
 Zasada otwartego dostępu: każdy uprawniony przewoźnik ma prawo dostępu do infrastruktury PLK
 Harmonogram (rozkład jazdy): negocjowany z PLK (aktualizowany co grudzień)
 Opłaty dostępowe (unit charges): stawki zatwierdzone przez UTK
-Odmowa dostępu: decyzja PLK → odwołanie do Prezesa UTK → WSA
+Odmowa przydzielenia zdolności przepustowej: skarga aplikanta do Prezesa UTK (art. 30a) → decyzja Prezesa UTK; zarządca nie wydaje decyzji administracyjnej, więc nie ma „odwołania”
 ```
 
 ---
@@ -185,10 +205,14 @@ Kategorie unijne (Rozp. UE 2019/945 + 2019/947):
   Szczególna (STS): deklaracja / autoryzacja ULC
   Certyfikowana: dla dużych dronów — pełna certyfikacja
 
-Rejestracja: drony > 250 g lub z kamerą → obowiązkowa w ewidencji ULC
+Rejestracja: rejestruje się OPERATOR (nie dron) — kategoria otwarta: dron ≥ 250 g albo z czujnikiem zbierającym dane osobowe (np. kamera; wyjątek: zabawki), kategoria szczególna: zawsze (art. 14 ust. 5 rozp. 2019/947; rejestr operatorów Prezesa ULC — art. 156l PrLot)
 Strefy zakazu lotów: lotniska, granice państwa, drogi — mapa ULC/PANSA (app PansaUTM)
-Certyfikat operatora (UAVO): wymagany przy komercyjnym lataniu dronem
-Naruszenie stref zakazu: mandat + przepadek drona
+Kwalifikacje pilota: zależą od kategorii i podkategorii operacji, nie od tego,
+  czy lot jest komercyjny
+Naruszenie warunków strefy geograficznej: administracyjna kara pieniężna
+  10 000 zł za każde naruszenie (art. 209un ust. 1); brak rejestracji operatora —
+  10 000 zł (ust. 2); naruszenie warunków kategorii otwartej — 4000 zł (ust. 4);
+  niezależnie sprawdź odpowiedzialność karną (art. 212)
 ```
 
 ### Prawa pasażera lotniczego
@@ -197,7 +221,13 @@ Naruszenie stref zakazu: mandat + przepadek drona
 Rozporządzenie UE 261/2004 (odszkodowania za opóźnienia/odwołania):
   → Opóźnienie ≥ 3 h lub odwołanie → odszkodowanie 250/400/600 EUR (zależnie od dystansu)
   → Wyłączenie: nadzwyczajne okoliczności (weryfikuj orzecznictwo TSUE)
-  → Skarga do ULC lub pozew do sądu cywilnego
+  → Brak odszkodowania za odwołanie m.in. przy informacji co najmniej 2 tygodnie
+    przed odlotem (art. 5 ust. 1 lit. c)
+  → ⏱️ KOLEJNOŚĆ (art. 205c PrLot): najpierw REKLAMACJA do przewoźnika (30 dni na
+    odpowiedź; brak odpowiedzi = uznanie), potem pozew albo Rzecznik Praw
+    Pasażerów przy Prezesie ULC (art. 205a)
+  → ⏱️ PRZEDAWNIENIE: 1 ROK od wykonania (planowanego) przewozu, zawieszone na
+    czas reklamacji (art. 205c ust. 7–8)
 ```
 
 ---
@@ -208,9 +238,13 @@ Rozporządzenie UE 261/2004 (odszkodowania za opóźnienia/odwołania):
 
 ```
 Tworzy: Rada gminy (na wniosek wójta/burmistrza/prezydenta)
-Wjazd tylko: pojazdy elektryczne, wodorowe, CNG/LNG, hybrydowe (warunki)
-Wyłączenia: pojazdy niepełnosprawnych, służby ratunkowe, mieszkańcy na wniosek
-Opłaty: gmina może pobierać opłaty za wjazd (weryfikuj przepisy w ELI (RZĄD 1))
+Wjazd (art. 39 ust. 1): pojazdy elektryczne, wodorowe, na gaz ziemny oraz
+  wyłączone uchwałą rady gminy (ust. 4); hybrydy i pojazdy mieszkańców —
+  TYLKO jeżeli wyłącza je uchwała
+Zwolnienia ustawowe: ust. 2 (m.in. służby, autobusy zeroemisyjne i szkolne)
+Opłaty: uchwała może dopuścić wjazd innych pojazdów za opłatą tylko przez
+  maks. 3 lata od ustanowienia strefy (ust. 5)
+Obowiązek utworzenia strefy przy przekroczeniu norm: ust. 3a
 ```
 
 ### Infrastruktura ładowania — AFIR
@@ -242,7 +276,9 @@ Armator: właściciel lub użytkownik statku we własnym imieniu i na własny ra
 Bandera polska: statek wpisany do rejestru okrętowego (Izba Morska)
 Konosament (bill of lading): dokument przewozu morskiego — papier wartościowy
 Odpowiedzialność armatora: wg Reguł Haga-Wisby (ograniczona do SDR)
-Termin dochodzenia: 1 rok od wydania ładunku lub daty przewozu (Reguły Haga)
+Przedawnienie (art. 108 KM): konosament — 1 rok od dnia, w którym ładunek wydano
+  lub miano wydać (§ 2); umowa przewozu — 2 lata od wymagalności (§ 1); regres
+  wobec osoby trzeciej — do 6 miesięcy (§ 3)
 Konwencje: SOLAS, MARPOL, MLC 2006, UNCLOS — stosowane bezpośrednio
 ```
 
@@ -255,10 +291,10 @@ Problem → kwalifikacja trybu:
   Kara ITD → decyzja administracyjna → GITD → WSA
   Odmowa licencji transportowej → decyzja → odwołanie → WSA
   Szkoda z dziury w drodze → pozew do sądu cywilnego (art. 415 KC)
-  ZRID (budowa drogi) → odwołanie → Wojewoda/Minister → WSA (nie wstrzymuje!)
+  ZRID (budowa drogi) → odwołanie → Wojewoda/Minister → WSA (nie wstrzymuje, gdy nadano rygor — art. 17)
   Odmowa dostępu do torów → Prezes UTK → WSA
-  Dron w zakazanej strefie → mandat ITD lub sprawa karna
-  Opóźnienie lotu → skarga do ULC lub pozew (sąd cywilny)
+  Dron w zakazanej strefie → kara pieniężna (art. 209un PrLot) lub sprawa karna
+  Opóźnienie lotu → reklamacja do przewoźnika → Rzecznik Praw Pasażerów lub pozew (1 rok!)
 ```
 
 ---
@@ -279,7 +315,7 @@ Problem → kwalifikacja trybu:
 - [ ] Właściwa kategoria transportu i ustawa zidentyfikowane?
 - [ ] Aktualny Dz.U. (transport kolejowy: 2026 poz. 1324; drogi: 2025 poz. 889) zweryfikowany?
 - [ ] Termin 14 dni na odwołanie od decyzji nie upłynął?
-- [ ] ZRID — rygor natychmiastowej wykonalności uwzględniony?
+- [ ] ZRID — czy nadano rygor natychmiastowej wykonalności (art. 17)?
 - [ ] Drony — kategoria UE i obowiązki rejestracyjne sprawdzone?
 - [ ] Brzmienie przepisów z ISAP, nie z pamięci?
 

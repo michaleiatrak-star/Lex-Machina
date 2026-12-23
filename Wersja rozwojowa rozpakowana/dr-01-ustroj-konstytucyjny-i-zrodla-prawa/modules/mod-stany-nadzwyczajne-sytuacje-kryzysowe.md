@@ -77,7 +77,9 @@ zakaz zmiany Konstytucji, ordynacji wyborczych do Sejmu/Senatu/samorządu,
 ustawy o wyborze Prezydenta oraz ustaw o stanach nadzwyczajnych; zakaz
 skrócenia kadencji Sejmu, przeprowadzania referendum ogólnokrajowego i
 wyborów (Sejm, Senat, samorząd, Prezydent) — także przez 90 dni po
-zakończeniu stanu — z odpowiednim przedłużeniem kadencji tych organów.
+zakończeniu stanu — z odpowiednim przedłużeniem kadencji tych organów
+(art. 228 ust. 7; wyjątek: wybory samorządowe są możliwe tam, gdzie stanu
+nadzwyczajnego nie wprowadzono).
 
 **Ustawy wykonawcze do art. 228-234 (jedna ustawa na każdy z trzech stanów):**
 
@@ -95,8 +97,8 @@ bez nowego t.j. jest wiarygodne dla rzadko używanej ustawy, ale ⚠️
 zweryfikuj ponownie na ISAP przed użyciem w piśmie, gdyby w międzyczasie
 doszło do nowelizacji). Stan wojenny miał NAJWIĘKSZĄ rozbieżność — poprzedni
 zapis modułu podawał wyłącznie datę uchwalenia bez numeru Dz.U., podczas gdy
-istnieje t.j. z 10.04.2025 (Dz.U. 2025 poz. 504), nowszy niż poprzedni
-t.j. 2022.2091.
+od 2026 r. obowiązuje t.j. Dz.U. 2026 poz. 1543 (zastąpił t.j. 2025 poz. 504
+i 2022 poz. 2091).
 
 ⚠️ Mimo pełnej weryfikacji 2026-08-14 (F-77), przed użyciem którejkolwiek
 z tych ustaw w piśmie procesowym ponownie zweryfikuj aktualny t.j. na ISAP —
@@ -164,10 +166,12 @@ z tej samej rodziny zagadnień co MOD-SPECUSTAWY sekcja 5 (graf zależności)
 ### 3.3 Stan zagrożenia epidemicznego / stan epidemii (ustawa z 5.12.2008)
 
 Ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi —
-art. 46, 46a, 46b (dodane nowelizacją z 8.03.2020) — wprowadza WŁASNE
-"stany": **stan zagrożenia epidemicznego** i **stan epidemii**, ogłaszane
-rozporządzeniem Ministra Zdrowia (na podstawie upoważnienia ustawowego) lub
-Rady Ministrów co do dalszych nakazów/zakazów.
+art. 46, 46a, 46b (art. 46a–46b dodane od 8.03.2020) — wprowadza WŁASNE
+"stany": **stan zagrożenia epidemicznego** i **stan epidemii**: na obszarze
+województwa lub jego części ogłasza je WOJEWODA (na wniosek państwowego
+wojewódzkiego inspektora sanitarnego), na obszarze więcej niż jednego
+województwa — Minister Zdrowia rozporządzeniem (art. 46 ust. 1–2); Rada
+Ministrów — w przypadkach z art. 46a i 46b.
 
 **⚠️ KLUCZOWE ROZRÓŻNIENIE (najczęstszy błąd w analizie):** stan epidemii z
 tej ustawy **nie ma nic wspólnego z konstytucyjnym katalogiem stanów

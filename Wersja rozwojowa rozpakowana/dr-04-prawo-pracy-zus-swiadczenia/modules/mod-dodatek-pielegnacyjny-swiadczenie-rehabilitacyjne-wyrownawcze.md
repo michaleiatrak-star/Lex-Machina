@@ -47,7 +47,7 @@ istnienie nieznanego świadczenia.
 
 ---
 
-## 1. ⭐⭐ DODATEK PIELĘGNACYJNY (art. 75-76 ustawy emerytalnej, ZUS) — dodane 2026-07-20
+## 1. ⭐⭐ DODATEK PIELĘGNACYJNY (art. 75 ustawy emerytalnej, ZUS) — dodane 2026-07-20
 
 > Odpowiedź na pytanie użytkownika — dotąd CAŁKOWITA luka, mimo
 > istnienia od dawna w systemie emerytalno-rentowym.
@@ -95,13 +95,14 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
 □ KWOTA (stan orientacyjny 2024-2026, ⚠️ zweryfikuj aktualną —
   podlega corocznej waloryzacji od 1 marca): ok. 330-366 zł miesięcznie
 □ WYŁĄCZENIE: dodatek NIE PRZYSŁUGUJE, jeśli emeryt/rencista przebywa
-  w zakładzie OPIEKUŃCZO-LECZNICZYM lub PIELĘGNACYJNO-OPIEKUŃCZYM
-  DŁUŻEJ niż określony czas (⚠️ dokładny okres niepotwierdzony w pełni
-  w tej sesji — zweryfikuj)
+  w zakładzie OPIEKUŃCZO-LECZNICZYM lub PIELĘGNACYJNO-OPIEKUŃCZYM,
+  chyba że przebywa POZA placówką dłużej niż 2 tygodnie w miesiącu
+  (art. 75 ust. 4)
 □ ⭐ WYŁĄCZENIE dla RENTY SOCJALNEJ: osoby pobierające RENTĘ SOCJALNĄ
   (finansowaną z BUDŻETU PAŃSTWA, nie z FUS) NIE MOGĄ otrzymać dodatku
-  pielęgnacyjnego z ZUS — przysługuje im WYŁĄCZNIE zasiłek
-  pielęgnacyjny z gminy/OPS
+  pielęgnacyjnego z ZUS — przysługuje im zasiłek pielęgnacyjny
+  z gminy, a przy niezdolności do samodzielnej egzystencji także DODATEK
+  DOPEŁNIAJĄCY z ZUS (art. 6a ustawy o rencie socjalnej, t.j. 2026/377)
 □ ODWOŁANIE od niekorzystnego orzeczenia lekarza orzecznika: SPRZECIW
   w 14 dni od doręczenia — do 2026-12-31 do komisji lekarskiej ZUS
   (art. 14 ust. 2a FUS), od 2027-01-01 do ZUS, sprawę rozpatruje
@@ -124,17 +125,15 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
 □ UPRAWNIENI (katalog z art. 16):
   1) Dziecko NIEPEŁNOSPRAWNE (orzeczenie o niepełnosprawności)
   2) Osoba niepełnosprawna POWYŻEJ 16. roku życia — legitymująca się
-     orzeczeniem o ZNACZNYM stopniu niepełnosprawności ALBO
-     orzeczeniem o niepełnosprawności ŁĄCZNIE ze wskazaniami:
-     konieczności STAŁEJ/DŁUGOTRWAŁEJ opieki + konieczności STAŁEGO
-     WSPÓŁUDZIAŁU opiekuna w LECZENIU/REHABILITACJI/EDUKACJI
+     orzeczeniem o ZNACZNYM stopniu niepełnosprawności
   3) Osoba, która UKOŃCZYŁA 75 LAT
-  4) Osoba ze ZNACZNYM stopniem niepełnosprawności, gdy
-     NIEPEŁNOSPRAWNOŚĆ powstała DO UKOŃCZENIA 21. roku życia (przy
-     UMIARKOWANYM stopniu, z tym samym warunkiem wieku powstania)
-□ PODWYŻSZENIE przy opiece nad WIĘCEJ niż jedną osobą — analogicznie
-  do mechanizmu przy świadczeniu pielęgnacyjnym (patrz `mod-ustawa-
-  swiadczenia-rodzinne.md`)
+  4) Osoba powyżej 16. roku życia z UMIARKOWANYM stopniem
+     niepełnosprawności, jeżeli niepełnosprawność powstała DO UKOŃCZENIA
+     21. roku życia (przy stopniu znacznym wiek powstania bez znaczenia)
+□ BEZ podwyższenia przy opiece nad kilkoma osobami — zasiłek przysługuje
+  każdej uprawnionej osobie z osobna
+□ WYŁĄCZENIE: umieszczenie w instytucji zapewniającej całodobowe
+  utrzymanie (ust. 5) oraz dodatek pielęgnacyjny (ust. 6)
 □ WYŁĄCZENIE: NIE PRZYSŁUGUJE, jeśli osobie za granicą przysługują
   świadczenia NA POKRYCIE wydatków związanych z PIELĘGNACJĄ — chyba
   że przepisy o KOORDYNACJI systemów zabezpieczenia społecznego lub
@@ -163,8 +162,11 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
   pracy, MAKSYMALNIE 12 MIESIĘCY (⚠️ zweryfikuj aktualny limit na
   ISAP — bywał przedmiotem zmian)
 □ WYSOKOŚĆ: procent PODSTAWY WYMIARU (analogicznej do zasiłku
-  chorobowego) — ⚠️ dokładne stawki procentowe wg okresu
-  niepotwierdzone w pełni w tej sesji, zweryfikuj na zus.pl
+  chorobowego): 90% przez pierwsze 3 miesiące, 75% za dalszy okres,
+  100% w ciąży (art. 19 ust. 1)
+□ NIE PRZYSŁUGUJE m.in. uprawnionym do emerytury, renty z tytułu
+  niezdolności do pracy, zasiłku dla bezrobotnych, świadczenia
+  przedemerytalnego i urlopu dla poratowania zdrowia (art. 18 ust. 7)
 □ ORZEKA: lekarz ORZECZNIK ZUS, na podstawie WNIOSKU złożonego
   NAJPÓŹNIEJ na 30 DNI przed zakończeniem okresu zasiłkowego
   (formularz OL-6)
@@ -187,13 +189,12 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
   emerytura dla opiekuna dziecka niepełnosprawnego — instytucja
   HISTORYCZNA, dotycząca głównie osób, które nabyły uprawnienia PRZED
   zmianami systemu emerytalnego)
-□ ISTOTA: WYRÓWNANIE różnicy między świadczeniem WCZEŚNIEJSZYM a
-  poziomem, jaki przysługiwałby WG innych zasad — mechanizm
-  KOMPENSACYJNY
-□ ⚠️ Dokładne warunki, wysokość i krąg uprawnionych NIE zostały w
-  pełni zweryfikowane w tej sesji — PUNKT STARTOWY, temat NISZOWY
-  (dotyczy zamkniętej, historycznej grupy uprawnionych), wymaga
-  pogłębienia przy KONKRETNEJ sprawie
+□ ISTOTA: dopłata do kwoty ŚWIADCZENIA PIELĘGNACYJNEGO (różnica między
+  nim a pobieraną emeryturą/rentą brutto, bez dodatku pielęgnacyjnego)
+□ WARUNKI (ustawa z 29.10.2021, Dz.U. 2021 poz. 2314, art. 2–3):
+  wcześniejsza emerytura na podstawie rozporządzenia z 15.05.1989,
+  niższa od świadczenia pielęgnacyjnego, i DALSZE sprawowanie opieki nad
+  tym dzieckiem; wniosek do ZUS lub organu wypłacającego emeryturę
 ```
 
 ### Wariant 2 — dla działaczy opozycji antykomunistycznej (NIEZWIĄZANE z niepełnosprawnością)
@@ -201,8 +202,8 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
 ```
 □ UPRAWNIENI: osoby posiadające STATUS działacza OPOZYCJI
   ANTYKOMUNISTYCZNEJ lub osoby REPRESJONOWANE z powodów politycznych
-  (odrębna ustawa, ⚠️ dokładny tytuł i numer Dz.U. niepotwierdzony w
-  tej sesji)
+  (ustawa z 20.03.2015 o działaczach opozycji antykomunistycznej oraz
+  osobach represjonowanych, t.j. Dz.U. 2026 poz. 1053, art. 10a–10g)
 □ ISTOTA: dopłata WYRÓWNUJĄCA emeryturę/rentę do OKREŚLONEGO minimum,
   dla tej konkretnej, HISTORYCZNIE zdefiniowanej grupy uprawnionych
 □ ⚠️ TEN wariant NIE DOTYCZY niepełnosprawności jako takiej — odnotowany

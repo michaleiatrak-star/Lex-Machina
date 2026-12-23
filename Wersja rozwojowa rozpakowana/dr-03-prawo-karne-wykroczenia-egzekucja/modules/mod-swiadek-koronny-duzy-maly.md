@@ -57,8 +57,18 @@ Najpoważniejsza nowelizacja: ustawa z 22.07.2006
   bezpośrednie powiązanie pojęciowe)
 □ Sąd wydaje POSTANOWIENIE w przedmiocie dopuszczenia dowodu z zeznań
   świadka koronnego (art. 5 ustawy)
-□ Decyzja o statusie NIE jest automatyczna — wymaga OCENY wartości
-  dowodowej i wiarygodności współpracy
+□ Także (bez grupy/związku) korupcja i pokrewne: art. 228-231, 250a,
+  296a KK oraz przestępstwa z ustawy o sporcie — w zakresie z art. 1 ust. 2
+□ Do chwili wniesienia AKTU OSKARŻENIA podejrzany musi przekazać
+  informacje ORAZ ujawnić MAJĄTEK swój i znany mu majątek pozostałych
+  sprawców, a także zobowiązać się do zeznań przed sądem (art. 3 ust. 1)
+□ WYŁĄCZENIA (art. 4): zabójstwo (także usiłowanie i współdziałanie),
+  nakłanianie do czynu w celu skierowania postępowania przeciw
+  nakłanianemu, KIEROWANIE grupą lub związkiem
+□ Wniosek składa PROKURATOR za zgodą Prokuratora Generalnego lub jego
+  upoważnionego zastępcy; orzeka sąd okręgowy w 14 dni; zażalenie na
+  postanowienie sądu przysługuje tylko prokuratorowi (art. 5)
+□ Odmowa → wyjaśnienia złożone w tym trybie NIE mogą być dowodem (art. 6)
 ```
 
 ### 4. Skutek — NIEPODLEGANIE KARZE + PROGRAM OCHRONY
@@ -81,12 +91,18 @@ Najpoważniejsza nowelizacja: ustawa z 22.07.2006
 □ ⚠️ RYZYKO WZNOWIENIA: jeżeli świadek koronny W CIĄGU 5 LAT od
   uprawomocnienia się postanowienia o umorzeniu POPEŁNI NOWE
   przestępstwo UMYŚLNE lub umyślne przestępstwo SKARBOWE —
-  postępowanie MOŻNA WZNOWIĆ
+  postępowanie MOŻNA WZNOWIĆ (art. 11 ust. 2). OBOWIĄZKOWO wznawia się je
+  (ust. 1), gdy w tym czasie popełnił przestępstwo w grupie/związku, świadomie
+  nie ujawnił majątku lub nie wykonał zobowiązania, albo wyszły na jaw
+  okoliczności z art. 4
+□ Status upada też PRZED umorzeniem (art. 10): fałszywe zeznania, zatajenie
+  prawdy lub majątku, odmowa zeznań, nowe przestępstwo w grupie
 □ Na postanowienie o WZNOWIENIU — ZAŻALENIE do sądu (art. 5 ustawy —
   ten sam sąd, który dopuszczał dowód z zeznań)
 □ Przy wznowieniu i SKAZANIU za przestępstwo objęte wznowionym
   postępowaniem — sąd MOŻE (nie musi) zastosować NADZWYCZAJNE
-  ZŁAGODZENIE KARY — czyli nawet po "upadku" statusu świadka koronnego
+  ZŁAGODZENIE KARY, lecz tylko w wypadkach z art. 10 ust. 1 pkt 1 i ust. 4
+  oraz art. 11 ust. 2 (art. 12) — czyli nawet po "upadku" statusu świadka koronnego
   pozostaje CZĘŚCIOWA korzyść
 ```
 
@@ -110,22 +126,26 @@ nieprawniczej.
 ### 7. Treść przepisu
 
 ```
-Art. 60 §3 KK — sąd STOSUJE nadzwyczajne złagodzenie kary, a MOŻE
+Art. 60 §3 KK — NA WNIOSEK PROKURATORA sąd STOSUJE nadzwyczajne złagodzenie kary, a MOŻE
   nawet warunkowo zawiesić jej wykonanie, wobec SPRAWCY, który,
   WSPÓŁDZIAŁAJĄC z innymi osobami w popełnieniu przestępstwa,
   UJAWNIA wobec organu powołanego do ścigania przestępstw INFORMACJE
   dotyczące OSÓB UCZESTNICZĄCYCH w popełnieniu przestępstwa oraz
   ISTOTNE OKOLICZNOŚCI jego popełnienia
-Art. 60 §4 KK — analogiczne narzędzie dla PROKURATORA — może zawrzeć
-  z podejrzanym "układ" przed skierowaniem sprawy do sądu (⚠️ dokładny
-  mechanizm proceduralny niepotwierdzony w pełni w tej sesji)
+Art. 60 §4 KK — na wniosek PROKURATORA sąd MOŻE (fakultatywnie)
+  złagodzić karę sprawcy, który NIEZALEŻNIE od wyjaśnień w swojej
+  sprawie ujawnił i przedstawił istotne, NIEZNANE organowi okoliczności
+  INNEGO przestępstwa zagrożonego karą powyżej 5 LAT
+Art. 60 §5 KK — w obu wypadkach karę do 5 lat można warunkowo zawiesić
+  na próbę do 10 lat
 ```
 
 ### 8. Charakter OBLIGATORYJNY, ale ZAKRES UZNANIOWY
 
 ```
 □ Zastosowanie ART. 60 §3 jest, CO DO ZASADY, OBLIGATORYJNE gdy
-  przesłanki są spełnione (§3: sąd "STOSUJE", nie "MOŻE zastosować")
+  przesłanki są spełnione I prokurator złożył WNIOSEK (§3: sąd "STOSUJE",
+  nie "MOŻE zastosować"); §4 jest FAKULTATYWNY
 □ ALE: ocena, CZY informacje są WYSTARCZAJĄCO ISTOTNE, WIARYGODNE i
   ZŁOŻONE W ODPOWIEDNIM MOMENCIE — pozostaje W GESTII SĘDZIOWSKIEJ
   OCENY — sąd bada m.in.: ETAP postępowania, na którym złożono zeznania
@@ -161,6 +181,8 @@ oraz wprowadzenie OBOWIĄZKOWEGO NAGRYWANIA przesłuchań z udziałem
 "małych świadków koronnych" — DOTĄD (na dzień weryfikacji w tej sesji)
 BRAK prac legislacyjnych w tym kierunku — sprawdź AKTUALNY status przy
 konkretnej sprawie karnoskarbowej, NIE zakładaj identyczności reżimów.
+Art. 36 §3 KKS działa BEZ wniosku prokuratora, lecz wymaga ujawnienia
+WSZYSTKICH istotnych informacji; wyłączenia (m.in. kierujący) w §4.
 ```
 
 ---
@@ -173,7 +195,7 @@ konkretnej sprawie karnoskarbowej, NIE zakładaj identyczności reżimów.
 | Korzyść | NIEPODLEGANIE karze (immunitet) | NADZWYCZAJNE ZŁAGODZENIE kary |
 | Program ochrony | TAK (nowa tożsamość, ochrona) | NIE |
 | Decyzja | Postanowienie sądu o dopuszczeniu dowodu | Element wyroku skazującego (złagodzony wymiar) |
-| Ryzyko utraty statusu | Wznowienie w ciągu 5 lat przy nowym przestępstwie | Brak analogicznego mechanizmu — raz przyznane złagodzenie jest częścią prawomocnego wyroku |
+| Ryzyko utraty statusu | Podjęcie zawieszonego postępowania (art. 10) lub wznowienie w ciągu 5 lat (art. 11) | TAK: wznowienie, gdy skazany nie potwierdził w postępowaniu karnym ujawnionych informacji (art. 540a pkt 1 KPK); po odwołaniu lub istotnej zmianie wyjaśnień sąd odwoławczy może orzec surowiej nawet z apelacji na korzyść (art. 434 §4 KPK) |
 | Dostępność | Węższa (formalna procedura, decyzja PG) | Szersza (dostępna w każdej odpowiedniej sprawie karnej) |
 
 ---

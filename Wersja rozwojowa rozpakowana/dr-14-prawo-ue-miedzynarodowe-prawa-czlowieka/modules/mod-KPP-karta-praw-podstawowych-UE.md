@@ -30,8 +30,10 @@ VII. Postanowienia ogólne (art. 51–54): zakres stosowania, nadużycie praw
 ```
 Art. 47:   Prawo do skutecznego środka prawnego — bezpośrednia skuteczność
 Art. 50:   Zakaz podwójnego karania (ne bis in idem) — orzecznictwo TSUE
-Art. 7 i 8: Prywatność i ochrona danych — podstawa dla RODO
-Zakres:    KPP stosuje się WYŁĄCZNIE gdy państwo wdraża prawo UE
+Art. 7 i 8: Prywatność i ochrona danych — podstawa dla RODO; NIE są absolutne: ograniczenie dopuszczalne,
+           gdy jest przewidziane ustawą, szanuje istotę prawa i jest proporcjonalne (art. 52 ust. 1)
+Zakres:    instytucje i organy UE — zawsze; państwa członkowskie wyłącznie, gdy STOSUJĄ prawo Unii
+           (art. 51 ust. 1; nie tylko transpozycja dyrektywy)
 ```
 
 ## Weryfikacja online

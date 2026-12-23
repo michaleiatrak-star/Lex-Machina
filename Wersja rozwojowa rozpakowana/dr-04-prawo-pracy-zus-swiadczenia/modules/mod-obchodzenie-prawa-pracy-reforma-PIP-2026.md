@@ -20,11 +20,12 @@ BARDZIEJ SZCZEGÓŁOWEJ i precyzyjnej, w:**
 
 📌 **`mod-ustawa-PIP-inspekcja-pracy.md` (dr-04), sekcja 5-6** — tam
 znajduje się KANONICZNY opis: dokładne numery nowych przepisów (art.
-14b i art. 10 ust. 1 pkt 7a ustawy o PIP, zmiany w art. 631-632 i art.
+14b i art. 11 ust. 1 pkt 7a ustawy o PIP, zmiany w art. 63¹–63² i art.
 398² §2 KPC), pełna procedura (polecenie → decyzja → odwołanie do sądu
-pracy), oraz PRECYZYJNE rozróżnienie skutków czasowych (decyzja działa
-"na przyszłość" natychmiast, ale wykonanie w zakresie ZALEGŁYCH
-zobowiązań jest wstrzymane do prawomocności — z odrębną, RÓWNOLEGŁĄ
+pracy), oraz PRECYZYJNE rozróżnienie skutków czasowych (decyzja wywołuje
+skutki od dnia wydania, ale WYKONALNA jest dopiero po upływie terminu
+odwołania albo prawomocnym wyroku, chyba że nadano rygor — tylko dla osób
+szczególnie chronionych, art. 33a ust. 5 i art. 34 ust. 2j–2k — z odrębną, RÓWNOLEGŁĄ
 ścieżką ZUS sięgającą 5 lat wstecz niezależnie od tego mechanizmu).
 
 **Usunięto z TEGO modułu zduplikowaną treść** (była mniej precyzyjna
@@ -47,7 +48,8 @@ podstawy składek, nadużywanie L4, praca "na czarno" przy świadczeniach)
 □ DZIELENIE ETATU na kilka mniejszych umów cywilnoprawnych z RÓŻNYMI
   podmiotami (spółki-córki/podwykonawcy) — by ominąć progi ilościowe
   (np. próg 20 zatrudnionych dla zwolnień grupowych, próg 50
-  pracowników dla obowiązku ustawy o sygnalistach)
+  osób wykonujących pracę zarobkową, także na umowach cywilnoprawnych,
+  dla obowiązku ustawy o sygnalistach)
 □ ŁAŃCUSZEK umów na czas określony — już ograniczone limitem 3
   umów/33 miesiące (art. 25¹ KP, zob. `mod-KP-naduzycia-pracodawcy-
   limity-kary-degradacja.md`)
@@ -59,7 +61,8 @@ podstawy składek, nadużywanie L4, praca "na czarno" przy świadczeniach)
 □ ZANIŻANIE podstawy wymiaru składek (część wynagrodzenia "pod
   stołem", zwłaszcza przy minimalnym wynagrodzeniu jako oficjalnej
   podstawie + dopłata gotówkowa) — RYZYKO: domiar ZUS z odsetkami,
-  odpowiedzialność karna skarbowa
+  odpowiedzialność z art. 98 usus i art. 219 KK (karna skarbowa — co do
+  zaliczek na podatek)
 ```
 
 ## 3. MECHANIZMY OBCHODZENIA PRZEZ PRACOWNIKÓW — KATALOG
@@ -132,7 +135,9 @@ MECHANIZM: utworzenie w sklepie "KĄCIKA CZYTELNICZEGO" +
   czytelniczego (na dzień weryfikacji)
 
 SANKCJE: mandat karny → w razie skierowania sprawy do sądu — grzywna
-  do **100 000 ZŁ** (dolna granica: 1 000 zł) — ⚠️ ODNOTOWANA KRYTYKA
+  do **100 000 ZŁ** (dolna granica: 1 000 zł); powierzanie pracy w niedziele
+  ZŁOŚLIWIE LUB UPORCZYWIE to już PRZESTĘPSTWO (art. 218a KK: grzywna
+  albo ograniczenie wolności) — ⚠️ ODNOTOWANA KRYTYKA
   ZWIĄZKÓW ZAWODOWYCH (przewodniczący handlowej Solidarności, Alfred
   Bujara): "W Polsce bardziej opłaca się naginać przepisy niż ich
   przestrzegać. Kary za otwieranie sklepu w niehandlowe niedziele są

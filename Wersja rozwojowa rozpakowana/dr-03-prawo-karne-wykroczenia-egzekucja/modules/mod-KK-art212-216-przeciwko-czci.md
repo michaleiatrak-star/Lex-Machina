@@ -36,6 +36,13 @@ stanowiska/zawodu/rodzaju działalności?
    └─ Zarzut PUBLICZNY (§2) → wymaga ŁĄCZNIE: zarzut prawdziwy ORAZ
       dotyczy postępowania osoby pełniącej funkcję publiczną LUB
       służy obronie społecznie uzasadnionego interesu
+      │
+      └─ Zarzut dotyczy ŻYCIA PRYWATNEGO lub RODZINNEGO → dowód prawdy TYLKO,
+         gdy zarzut ma zapobiec niebezpieczeństwu dla życia lub zdrowia
+         człowieka albo demoralizacji małoletniego (§2 zd. ostatnie)
+
+Art. 214 KK: brak przestępstwa z art. 213 nie wyłącza odpowiedzialności za
+ZNIEWAGĘ ze względu na formę podniesienia lub rozgłoszenia zarzutu.
 ```
 
 ⚠️ **Ciężar dowodu prawdziwości zarzutu** — spoczywa co do zasady na
@@ -64,10 +71,10 @@ zachowanie — to różnica od art. 212)?
 ├─ Za pomocą środków masowego komunikowania (art. 216 §2) →
 │  zagrożenie surowsze
 │
-└─ KONTRATYP — art. 216 §3 KK: sąd MOŻE odstąpić od wymierzenia kary,
+└─ ODSTĄPIENIE OD KARY (nie kontratyp — przestępstwo pozostaje) — art. 216 §3 KK: sąd MOŻE odstąpić od wymierzenia kary,
    jeżeli zniewagę wywołało WYZYWAJĄCE ZACHOWANIE POKRZYWDZONEGO albo
    pokrzywdzony odpowiedział naruszeniem nietykalności cielesnej lub
-   zniewagą wzajemną (retorsja, art. 216 §3 w zw. z art. 221)
+   zniewagą wzajemną (retorsja, art. 216 §3)
 ```
 
 ---

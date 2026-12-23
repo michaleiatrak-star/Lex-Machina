@@ -15,7 +15,7 @@ source_policy: "RZĄD 1 only"
 ## 1. Źródło i zakres
 
 - Stosuje rozporządzenie (UE) 2023/988 (GPSR) i rozporządzenie (UE) 2019/1020 w zakresie ogólnego bezpieczeństwa (art. 1–3). Obowiązki producenta, importera, dystrybutora i platform wynikają z rozporządzenia 2023/988; ustawa określa organy, procedury i sankcje.
-- Uchyla ustawę z 12.12.2003 r. o ogólnym bezpieczeństwie produktów (art. 102). Produkty zgodne z dawną ustawą — art. 93 (przepis przejściowy).
+- Uchyla ustawę z 12.12.2003 r. o ogólnym bezpieczeństwie produktów (art. 102). Produkty zgodne z dawną ustawą można udostępniać tylko, gdy wprowadzono je do obrotu przed 13.12.2024 (art. 93). Kontrole i postępowania w toku 3.01.2026 — przepisy dotychczasowe (art. 94–95).
 
 ## 2. Organy (art. 6–21)
 
@@ -33,7 +33,7 @@ Zawiadomienie o nieprawidłowościach może złożyć każdy (art. 17). Decyzje 
 - Kontrola IH: planowa i doraźna (art. 22), uprawnienia (art. 23), próbki (art. 25), protokół (art. 26), środki po kontroli (art. 27–29).
 - Sprzedaż na odległość: kontrola zdalna, zakup kontrolny utrwalany obrazem lub dźwiękiem (art. 30–39).
 - Postępowanie w sprawie ogólnego bezpieczeństwa produktu przed Prezesem UOKiK: wszczęcie z urzędu (art. 40–41), czynności (art. 42), strona (art. 43), decyzje — produkt niebezpieczny lub niezgodny (art. 48), umorzenie (art. 49), obciążenia strony po decyzji (art. 50), odpowiednio KPA (art. 51).
-- Natychmiastowa wykonalność (art. 54): decyzje z art. 52 (stwierdzono, że produkt jest niebezpieczny) i art. 53 (poważne ryzyko).
+- Natychmiastowa wykonalność: decyzja z art. 48, gdy stwierdzono poważne ryzyko (art. 48 ust. 5); zakaz udostępniania wydany po kontroli i jego przedłużenie (art. 27 ust. 3); decyzje wobec platformy (art. 52 ust. 1) i dostawcy usług (art. 53 ust. 1) — art. 54.
 - Platformy internetowe i dostawcy usług społeczeństwa informacyjnego — oddział 5 (art. 55 i nast.).
 
 ## 4. Kary pieniężne (art. 60–88)

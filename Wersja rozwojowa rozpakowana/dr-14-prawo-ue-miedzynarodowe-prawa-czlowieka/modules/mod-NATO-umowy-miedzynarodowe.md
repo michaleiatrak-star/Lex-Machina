@@ -18,7 +18,7 @@
 
 ## Zakres
 Art. 5 Traktatu Waszyngtońskiego: klauzula wzajemnej obrony — atak na jednego = atak
-na wszystkich (collectve defence). Nie jest jednak automatyczny — każde państwo decyduje
+na wszystkich (collective defence). Nie jest jednak automatyczny — każde państwo decyduje
 o własnych działaniach.
 
 STANAG: standardy techniczne i operacyjne NATO — nie są publikowane w Dz.U.,
@@ -29,17 +29,25 @@ SOFA: jurysdykcja nad żołnierzami obcych państw na terytorium RP.
 
 ## Zasady absolutne
 ```
-Art. 5:     "Atak zbrojny" — definicja hybrydowa po aktualizacji doktryny (cyber, dezinfo)
+Art. 5:     zbrojna napaść w Europie lub Ameryce Północnej (zakres terytorialny: art. 6); każda Strona podejmuje
+            działania, jakie uzna za konieczne. Traktat NIE definiuje napaści hybrydowej (cyber, dezinfo) —
+            to kwestia oceny politycznej Stron; konsultacje przy zagrożeniu: art. 4
 SOFA:       Jurysdykcja karna nad obcym żołnierzem — państwo wysyłające ma pierwszeństwo
-            przy przestępstwach w służbie; przyjmujące przy innych
-Ustawa:     Zgodę na pobyt wojsk obcych wydaje MON, a w wypadkach ustawowych inny organ (art. 3), na
+            przy czynach w służbie ORAZ wyłącznie przeciwko własnemu państwu, jego żołnierzom, personelowi
+            i ich rodzinom; przyjmujące przy innych (art. VII ust. 3). Czyn karalny tylko w jednym państwie:
+            jurysdykcja wyłączna tego państwa (ust. 2); pierwszeństwa można się zrzec (ust. 3 lit. c).
+            Bez umowy ratyfikowanej o statusie: sądy POLSKIE (art. 8 ust. 1 ustawy), z możliwością
+            przekazania ścigania poza wyjątkami z ust. 5
+Ustawa:     Zgodę na pobyt wojsk obcych wydaje MON, gdy pobyt nie przekracza 3 miesięcy (wojska spoza NATO:
+            dodatkowo do 1000 osób i tylko szkolenie), a przy dłuższym pobycie, przedłużeniu i w innych
+            przypadkach RADA MINISTRÓW na czas określony (art. 3 ust. 1), na
             wzmocnienie i operacje w czasie pokoju — PREZYDENT na wniosek MON za zgodą PRM (art. 3a).
             Art. 117 Konstytucji wymaga umowy ratyfikowanej lub ustawy, nie zgody Sejmu
 ```
 
 ## Połącz z
 - DR-13/mod-ustawa-obrona-ojczyzny-mobilizacja (obrona RP)
-- DR-14/mod-TFUE-TUE-prawo-pierwotne-UE (art. 42 TUE — wspólna obrona UE)
+- DR-14/mod-TFUE-TUE-prawo-pierwotne-UE (art. 42 ust. 7 TUE — obowiązek pomocy w razie napaści; wspólna obrona UE wymaga jednomyślnej decyzji Rady Europejskiej, ust. 2)
 
 ## Weryfikacja online
 ```

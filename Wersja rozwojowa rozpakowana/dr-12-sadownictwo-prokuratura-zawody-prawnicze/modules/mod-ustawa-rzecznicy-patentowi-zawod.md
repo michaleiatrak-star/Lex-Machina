@@ -26,7 +26,7 @@ WSPÓLNE ZASADY DLA MODUŁU:
 ```
 Ustawa o rzecznikach patentowych (z 11.04.2001):
   t.j. Dz.U. 2026 poz. 778 ✅ VER: isap.sejm.gov.pl 2026-06-14
-  → https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000749
+  → https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000778
 
 Nowelizacja: ustawa z 17.10.2025 o zmianie ustawy o rzecznikach patentowych
   Dz.U. 2025 poz. 1679 ✅ VER: 2026-06-14
@@ -69,18 +69,21 @@ Nowelizacja: ustawa z 17.10.2025 o zmianie ustawy o rzecznikach patentowych
    Adwokaci i radcowie prawni mogą reprezentować strony przed UP RP w zakresie
    znaków towarowych, wzorów przemysłowych i oznaczeń geograficznych — to NIE
    jest wyłączny monopol rzeczników patentowych. Rzecznicy patentowi z kolei
-   mogą występować we wszystkich sprawach własności intelektualnej (nie tylko
-   przemysłowej) od 2020 r. — weryfikuj aktualny zakres w ELI (RZĄD 1).
+   mogą występować w sprawach własności intelektualnej innych niż przemysłowa
+   tylko w postępowaniu cywilnym (art. 9 ust. 1a ustawy) — weryfikuj aktualny zakres w ELI (RZĄD 1).
 
 5. Odpowiedzialność dyscyplinarna: sądy dyscyplinarne samorządu (Polska Izba
-   Rzeczników Patentowych) — weryfikuj aktualną procedurę w ustawie.
+   Rzeczników Patentowych); odwołanie do Odwoławczego Sądu Dyscyplinarnego —
+   miesiąc od doręczenia orzeczenia (art. 63 ust. 1), kasacja do SN — 30 dni (art. 66 ust. 3).
 
-6. Zawieszenie/utrata prawa wykonywania zawodu (art. 23-24 ustawy):
+6. Zawieszenie prawa wykonywania zawodu (art. 23a ustawy); wpis na listę, odmowa wpisu
+   i skreślenie — decyzja Prezesa Urzędu Patentowego, skarga do sądu
+   administracyjnego (art. 25 ust. 1–2), nie uchwała KRRP:
    → obowiązek zawiadomienia KRRP w terminie 1 miesiąca o okolicznościach
      skutkujących zawieszeniem
    → KRRP podejmuje uchwałę w terminie 3 miesięcy
    → na uchwałę KRRP — skarga do sądu administracyjnego w terminie 30 dni
-     (✅ VER: isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240000749, 2026-06-14)
+     od doręczenia uchwały (art. 23a ust. 4; t.j. Dz.U. 2026 poz. 778)
 ```
 
 ---
@@ -104,7 +107,8 @@ Nowelizacja: ustawa z 17.10.2025 o zmianie ustawy o rzecznikach patentowych
 ## MAPA PROCEDURALNA
 
 ```
-Zgłoszenie / decyzja UP RP / uchwała KRRP (zawieszenie, skreślenie)
+Zgłoszenie / decyzja UP RP (także wpis i skreślenie z listy — art. 25) /
+  uchwała KRRP (zawieszenie, przywrócenie — art. 23a)
   ↓
 Kwalifikacja: postępowanie przed UP RP / skarga do WSA / postępowanie
   dyscyplinarne / spór cywilny (wynagrodzenie, odpowiedzialność rzecznika)
@@ -112,7 +116,7 @@ Kwalifikacja: postępowanie przed UP RP / skarga do WSA / postępowanie
 Właściwy organ: UP RP / WSA w Warszawie (z zasady dla decyzji UP RP) /
   sąd dyscyplinarny PIRP / sąd cywilny
   ↓
-Środek: odwołanie / skarga do WSA (30 dni od uchwały KRRP wg art. 24) /
+Środek: odwołanie / skarga do WSA (30 dni od doręczenia uchwały KRRP — art. 23a ust. 4) /
   pozew / odwołanie dyscyplinarne
   ↓
 Walidacja formalna: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
@@ -126,7 +130,7 @@ Ocena ryzyka: shared/RISK-ASSESSMENT.md
 
 ```
 □ prawidłowy organ (UP RP / WSA / sąd dyscyplinarny / sąd cywilny)
-□ termin: 30 dni do WSA na uchwałę KRRP (art. 24 — weryfikuj aktualne brzmienie)
+□ termin: 30 dni do WSA od doręczenia uchwały KRRP (art. 23a ust. 4 — weryfikuj aktualne brzmienie)
 □ legitymacja: rzecznik patentowy / klient / KRRP
 □ kontrola ISAP na dzień zdarzenia i na dzień orzekania
 □ czy sprawa dotyczy znaków/wzorów/oznaczeń geograficznych — sprawdź czy
@@ -155,10 +159,12 @@ web_search: "kompetencje rzecznika patentowego adwokat radca prawny znaki towaro
 □ Czy zawód rzecznika patentowego potraktowany jako zawód zaufania publicznego
   (art. 1 ustawy — fakt ustawowy, nie interpretacja)?
 □ Czy rozróżniono kompetencje rzecznik patentowy vs adwokat/radca prawny
-  (znaki/wzory/oznaczenia — dzielone; pozostałe IP — rzecznik patentowy)?
+  (przed UP RP: znaki, wzory przemysłowe, oznaczenia geograficzne — także adwokat
+  i radca; wynalazki, wzory użytkowe, topografie — rzecznik patentowy, z wyjątkami
+  art. 236 ust. 2–3 PWP; przed sądami adwokat i radca bez tego ograniczenia)?
 □ Czy sprawdzono nowelizację Dz.U. 2025 poz. 1679 (PESEL w rejestrze,
   w życie 3.02.2026) jeśli sprawa dotyczy wpisu na listę?
-□ Czy termin na skargę do WSA (art. 24) zweryfikowany w ISAP?
+□ Czy termin na skargę do WSA (art. 23a ust. 4) zweryfikowany w ISAP?
 □ Czy każde brzmienie przepisu zweryfikowane online — żadnych cytatów z pamięci?
 ```
 

@@ -147,7 +147,9 @@ T2 — WINA ROZKŁADU POŻYCIA:
   dowodowe: świadkowie, korespondencja, nagrania), koszt psychologiczny stron.
   Zaradczo: rozważ z klientem realny bilans zysk/strata orzeczenia o winie
   (skutek: art. 60 §2 KRO) vs. czas/koszt/eskalacja. SN: obowiązek wszechstronnego
-  wyjaśnienia przyczyn rozkładu niezależnie od stanowiska stron co do winy
+  wyjaśnienia przyczyn rozkładu niezależnie od stanowiska stron co do winy (ale przy uznaniu
+  pozwu i braku wspólnych małoletnich dzieci sąd może ograniczyć dowody do przesłuchania stron —
+  art. 442 KPC)
   (uchwała SN z 18.03.1968 r., III CZP 70/66 — istnienie i datę potwierdza III CZP 72/11; brzmienie sprawdź w OSNCP 1968/5/77) — nawet zgodny
   wniosek bez orzekania o winie NIE zwalnia sądu z tego obowiązku dowodowego.
 
@@ -242,7 +244,7 @@ ZNIESIENIE SEPARACJI (art. 61⁶ KRO):
     normalnego funkcjonowania)
   □ WYJĄTEK: sąd ROZSTRZYGA PRZY ZNOSZENIU o władzy rodzicielskiej nad
     wspólnym małoletnim dzieckiem — TO NIE ustaje automatycznie
-  □ Na ZGODNY wniosek małżonków, znosząc separację, sąd MOŻE orzec o
+  □ Na ZGODNY wniosek małżonków, znosząc separację, sąd ORZEKA o
     UTRZYMANIU rozdzielności majątkowej (mimo zniesienia separacji) —
     kolejny wyjątek od zasady automatycznego powrotu do stanu sprzed
     separacji
@@ -290,6 +292,8 @@ BEZPOŚREDNIO dosłowny tekst art. 567¹ KPC (sip.lex.pl, arslege.pl).
 □ Klient NIE JEST pewien, czy rozpad jest OSTATECZNY (możliwość pojednania)
 □ Klient ma powody RELIGIJNE/ŚWIATOPOGLĄDOWE przeciw rozwodowi, ale
   potrzebuje formalnego rozdzielenia majątkowego/uregulowania sytuacji
+  ⚠️ Pozew o separację nie chroni przed rozwodem: gdy drugi małżonek zażąda ROZWODU i żądanie jest
+  uzasadnione, sąd orzeka ROZWÓD (art. 61² § 1 KRO)
 □ Klient jest WYŁĄCZNIE WINNY rozkładu i obawia się, że przy rozwodzie
   drugi małżonek mógłby (choć to rzadkie) skutecznie się sprzeciwić —
   przy separacji ten dodatkowy "bufor" nie istnieje

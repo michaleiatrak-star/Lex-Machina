@@ -176,12 +176,12 @@ Rozporządzenia UE — egzekucja i procedury transgraniczne:
   Bruksela Ia 1215/2012 — jurysdykcja i uznawanie orzeczeń cywilnych i handlowych
     (stosowane od 10.01.2015; znosi exequatur w UE)
   Bruksela IIb 2019/1111 — sprawy małżeńskie i władza rodzicielska
-    (stosowane od 01.08.2022)
+    (postępowania wszczęte od 01.08.2022; do wcześniejszych nadal 2201/2003, art. 100)
   Rzym I 593/2008 — prawo właściwe dla zobowiązań umownych
   Rzym II 864/2007 — prawo właściwe dla zobowiązań pozaumownych
   ENZ 1896/2006 — europejski nakaz zapłaty
   ESCP 861/2007 — europejskie postępowanie w sprawie drobnych roszczeń
-    (do 5 000 EUR bez kosztów i odsetek; formularz online)
+    (do 5 000 EUR bez kosztów i odsetek; formularz A: osobiście, pocztą lub elektronicznie; wyłączenia art. 2, m.in. prawo pracy)
   Rozp. 2020/1784 — doręczenia zagraniczne (od 01.07.2022 zastąpiło 1393/2007)
   ✅ VER: eur-lex.europa.eu 2026-06-07
 
@@ -191,12 +191,15 @@ Prawo prywatne międzynarodowe (ustawa):
 
 Kluczowe procedury:
   Uznanie orzeczenia zagranicznego: art. 1145–1149 KPC
-  Stwierdzenie wykonalności (exequatur): art. 1150–1153 KPC, sąd okręgowy (art. 1151¹ § 1)
+  Stwierdzenie wykonalności (exequatur): art. 1150–1152 KPC, sąd okręgowy (art. 1151¹ § 1)
     — zbędne dla Bruksela Ia (tytuł wykonawczy z mocy art. 1153¹⁴ pkt 1 KPC)
-  Europejski nakaz zapłaty (ENZ): wniosek do SR albo SO wg właściwości rzeczowej (art. 505¹⁶ § 1 KPC), formularz A, sprzeciw → umorzenie ENZ
-  Doręczenie za granicą: Rozp. 2020/1784 (e-doręczenia od 01.07.2022)
+  Europejski nakaz zapłaty (ENZ): wniosek do SR albo SO wg właściwości rzeczowej (art. 505¹⁶ § 1 KPC), formularz A, sprzeciw w 30 dni od doręczenia → ENZ traci moc, sprawa do sądu wg właściwości ogólnej; umorzenie tylko, gdy powód tego zażądał (art. 505¹⁹ § 1 i 4 KPC)
+  Doręczenie za granicą: Rozp. 2020/1784 (e-doręczenie bezpośrednie tylko za uprzednią wyraźną zgodą adresata, art. 19)
   Apostille / legalizacja: Konwencja haska 1961 — weryfikuj przy każdym dokumencie
 
 ⚠️ Bruksela Ia znosi exequatur — orzeczenie sądu UE wykonalne w Polsce bez dodatkowego
-   postępowania. Wyjątek: klauzula porządku publicznego (art. 45 Bruksela Ia).
+   postępowania, na podstawie odpisu i zaświadczenia z art. 53 (art. 42), doręczonego dłużnikowi przed pierwszym
+   środkiem egzekucyjnym (art. 43). Odmowa wykonania tylko na WNIOSEK dłużnika do sądu okręgowego (art. 46;
+   art. 1153²³ § 1 KPC), z podstaw art. 45: porządek publiczny, wadliwe doręczenie pozwu przy niewdaniu się
+   w spór, sprzeczne orzeczenia, naruszenie jurysdykcji wyłącznej lub ochronnej.
 ```

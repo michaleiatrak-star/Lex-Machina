@@ -93,9 +93,10 @@ Inspektor IOŚ przy wykonywaniu kontroli jest UPRAWNIONY do:
      użyciem BEZZAŁOGOWYCH STATKÓW POWIETRZNYCH (drony) — w celu
      ustalenia stanu środowiska i oceny go w świetle przepisów
   3) OBSERWOWANIA I REJESTROWANIA przy użyciu środków technicznych
-     (w tym techniki satelitarne i drony) obrazu zdarzeń oraz dźwięku
+     (w tym techniki satelitarne i drony) obrazu zdarzeń oraz dźwięku —
+     TYLKO art. 10b (zob. niżej)
   4) GROMADZENIA I ZABEZPIECZANIA dowodów popełnienia przestępstwa lub
-     wykroczenia
+     wykroczenia — TYLKO art. 10b
   5) ŻĄDANIA pisemnych lub ustnych INFORMACJI oraz PRZESŁUCHIWANIA osób
      w zakresie niezbędnym dla ustalenia stanu faktycznego — z
      pouczeniem o odpowiedzialności karnej za fałszywe zeznania (KK)
@@ -103,19 +104,24 @@ Inspektor IOŚ przy wykonywaniu kontroli jest UPRAWNIONY do:
      niezbędnych do wymierzenia grzywny mandatem lub sporządzenia
      wniosku o ukaranie
   7) NAKŁADANIA GRZYWIEN w postępowaniu mandatowym za wykroczenia
-  8) dokonywania OGLĘDZIN pomieszczeń i innych miejsc
+  8) dokonywania OGLĘDZIN pomieszczeń i innych miejsc — TYLKO art. 10b
   9) zatrzymywania lub przeszukiwania POJAZDÓW przewożących towary +
-     kontroli dokumentów przewozowych
+     kontroli dokumentów przewozowych — TYLKO art. 10b
   10) żądania od kierownika zakładu przeprowadzenia POSTĘPOWANIA
       SŁUŻBOWEGO przeciw osobom winnym uchybień + informacji o wynikach
+      (uprawnienie WIOŚ — art. 12 ust. 3)
+
+⛔ Czynności z art. 10b wymagają UZASADNIONEGO PODEJRZENIA przestępstwa
+z art. 182, 183 lub 186 KK albo wykroczenia przeciwko środowisku — bez
+niego są zarzutem do kontroli.
 ```
 
-⭐⭐ **UPRAWNIENIA DECYZYJNE w toku kontroli (art. 9, dalsze ustępy):**
-WIOŚ może upoważnić inspektora do wydania W TRAKCIE kontroli decyzji o:
-(a) **WSTRZYMANIU działalności** naruszającej wymagania ochrony
-środowiska — TYLKO gdy zachodzi BEZPOŚREDNIE zagrożenie zdrowia/życia
-ludzi LUB bezpośrednie zagrożenie zniszczenia środowiska w ZNACZNYCH
-rozmiarach; (b) **wstrzymaniu oddania do użytku** obiektu/instalacji
+⭐⭐ **UPRAWNIENIA DECYZYJNE w toku kontroli (art. 12 ust. 4–6):**
+WIOŚ może W TRAKCIE kontroli wydać decyzję o:
+(a) **WSTRZYMANIU działalności** w zakresie stwarzającym zagrożenie
+zdrowia lub życia ludzi ALBO zagrożenie zniszczenia środowiska; decyzje
+z (a) i (b) są NATYCHMIAST WYKONALNE (ust. 5), a sąd ich nie wstrzyma —
+wyłączony art. 61 § 3 i 4 PPSA (ust. 6); (b) **wstrzymaniu oddania do użytku** obiektu/instalacji
 niespełniających wymagań ochrony środowiska.
 
 ⭐ **Procedura formalna kontroli:** legitymacja służbowa OBOWIĄZKOWA
@@ -127,9 +133,10 @@ legitymacja, a upoważnienie doręcza się NIE PÓŹNIEJ niż w terminie
 **3 dni roboczych** od wszczęcia kontroli. IOŚ ma status **oskarżyciela
 publicznego** w sprawach o wykroczenia przeciwko środowisku.
 
-□ RODZAJE kontroli WIOŚ — ✅ POTWIERDZONE: **planowe, interwencyjne**
-  (na skutek zgłoszenia/skargi), **doraźne** — klasyfikacja zgodna z
-  wcześniejszym orientacyjnym ustaleniem modułu.
+□ RODZAJE kontroli WIOŚ (art. 9 ust. 1, 1b, 1c): **planowe** i
+  **pozaplanowe** — na wniosek organów/podmiotów (gdy przewiduje to przepis
+  szczególny) oraz **interwencyjne** (skargi i interwencje, poważne awarie,
+  przeciwdziałanie przestępstwu/wykroczeniu). Kategorii „doraźnych” brak.
 ```
 
 Potwierdzone w 6+ zgodnych źródłach: arslege.pl (t.j. Dz.U. 2024 poz. 425,
@@ -143,6 +150,9 @@ oficjalna strona WIOŚ), okieminspektora.pl.
 ```
 □ WIOŚ (I INSTANCJA) — wydaje decyzję/nakłada mandat/nakazuje
   usunięcie naruszeń
+□ ⛔ MANDATU nie zaskarża się do GIOŚ: można odmówić przyjęcia (art. 97
+  § 2 KPW — sprawa trafia do sądu), a po przyjęciu tylko wniosek do sądu o
+  uchylenie w 7 dni od uprawomocnienia (art. 101 § 1 KPW, wąskie przesłanki)
 □ ODWOŁANIE od decyzji WIOŚ → do GŁÓWNEGO INSPEKTORA OCHRONY
   ŚRODOWISKA (GIOŚ, II INSTANCJA)
 □ ⭐ W STRUKTURZE GIOŚ funkcjonuje DEPARTAMENT INSPEKCJI, który PEŁNI
@@ -164,13 +174,13 @@ oficjalna strona WIOŚ), okieminspektora.pl.
 ```
 □ Czy sprawa dotyczy KONTROLI planowanej czy INTERWENCYJNEJ (na
   skutek zgłoszenia) — wpływa na PRZYGOTOWANIE klienta
-□ Czy decyzja/mandat pochodzi z WIOŚ — sprawdź TERMIN odwołania do
+□ Czy decyzja pochodzi z WIOŚ (mandat → § 4) — sprawdź TERMIN odwołania do
   GIOŚ (patrz ogólne zasady KPA, `mod-KPA-postepowanie-
   administracyjne.md`, DR-05)
 □ Czy sprawa dotyczy EMISJI gazów/pyłów do powietrza — sprawdź, czy
   WŁAŚCIWY jest Departament Inspekcji GIOŚ jako II instancja
   (potwierdzone jako SZCZEGÓLNIE właściwy dla TEGO typu spraw)
-□ Czy WOJEWÓDZKI Inspektor został powołany PRAWID�ŁOWO (zgoda GIOŚ) —
+□ Czy WOJEWÓDZKI Inspektor został powołany PRAWIDŁOWO (zgoda GIOŚ) —
   RZADKO kwestionowane, ale możliwy zarzut proceduralny w SPORNYCH
   sprawach
 □ Czy warto RÓWNOLEGLE dochodzić roszczenia CYWILNEGO (odszkodowanie

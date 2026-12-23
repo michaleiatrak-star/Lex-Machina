@@ -27,8 +27,8 @@ source_policy: "RZĄD 1 only"
 
 ## 3. Zaświadczenie
 
-- Po osobistym zbadaniu i zapoznaniu się z dokumentacją medyczną (art. 11); przy pobycie w szpitalu, hospicjum lub podobnym zakładzie możliwe bez osobistego badania, na podstawie dokumentacji (art. 12 ust. 4); gdy stan zdrowia nie pozwala na stawienie się — badanie w miejscu pobytu (art. 12 ust. 3); w miejscach i godzinach z umowy (art. 12); po okazaniu wezwania lub zawiadomienia (art. 13); obowiązek przedstawienia dokumentacji przez uczestnika (art. 14).
-- Rejestr zaświadczeń; udostępnienie prezesowi sądu, sądowi, prokuratorowi (art. 15–16); czynności sprawdzające organu przy wątpliwościach (art. 10, 17).
+- Po osobistym zbadaniu i zapoznaniu się z dokumentacją medyczną (art. 11); przy pobycie w szpitalu, hospicjum lub podobnym zakładzie możliwe bez osobistego badania, na podstawie dokumentacji (art. 12 ust. 4); gdy stan zdrowia nie pozwala na stawienie się — badanie w miejscu pobytu (art. 12 ust. 3); w miejscach i godzinach z umowy (art. 12 ust. 1); **właściwy jest tylko lekarz z wykazu dla okręgu sądu okręgowego miejsca pobytu uczestnika (art. 12 ust. 2)**, niekoniecznie sądu prowadzącego sprawę; po okazaniu wezwania lub zawiadomienia albo po oświadczeniu o jego otrzymaniu i okazaniu dokumentu tożsamości (art. 13); obowiązek przedstawienia dokumentacji przez uczestnika (art. 14).
+- Rejestr zaświadczeń; udostępnienie prezesowi sądu, sądowi, prokuratorowi (art. 15–16); czynności sprawdzające organu przy wątpliwościach (art. 17); rozwiązanie umowy z lekarzem przez prezesa sądu okręgowego (art. 10).
 - Wynagrodzenie za każde zaświadczenie (art. 18); wstrzymanie wypłaty (art. 19); brak wynagrodzenia za zaświadczenie poświadczające nieprawdę (art. 20).
 
 ## 4. Praktyka

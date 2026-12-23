@@ -124,7 +124,7 @@ PODSTAWA PRAWNA (KPC art. 183² i n., Dz.U. 2026 poz. 468 t.j.):
   prawnych korzystająca w pełni z praw publicznych, Z WYJĄTKIEM sędziego
   (nie w stanie spoczynku).
 - "STAŁY MEDIATOR" — odrębna kategoria: dodatkowe wymogi (niekaralność za
-  przestępstwo umyślne, wiek min. 26 lat, znajomość języka polskiego,
+  umyślne przestępstwo lub umyślne przestępstwo skarbowe, wiek min. 26 lat, znajomość języka polskiego,
   wiedza/umiejętności w zakresie prowadzenia mediacji) + WPIS na listę
   stałych mediatorów prowadzoną przez prezesa sądu okręgowego (rozp. MS
   z 20.01.2016 o prowadzeniu listy stałych mediatorów, Dz.U. 2016 poz. 122
@@ -172,10 +172,10 @@ PRAKTYCZNA KONSEKWENCJA DLA INTAKE:
 KPC — Część V: Sąd polubowny (arbitraż), mediacja:
   Dz.U. 2026 poz. 468 t.j.
   ✅ VER: isap.sejm.gov.pl 2026-06-05
-  → Tytuł I (art. 1154–1217): Sąd polubowny (arbitraż krajowy)
-  → Tytuł II (art. 1218–1226): Uznanie i stwierdzenie wykonalności wyroków
-    sądów polubownych zagranicznych
-  → Mediacja: art. 1831–18315 KPC
+  → art. 1154–1211: zapis, postępowanie, wyrok, skarga o uchylenie wyroku
+  → Tytuł VIII (art. 1212–1217): uznanie i stwierdzenie wykonalności wyroków
+    sądów polubownych — krajowych i zagranicznych (zagraniczne: art. 1215)
+  → Mediacja (część pierwsza KPC, nie piąta): art. 183¹–183¹⁵
   → https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000468
 
 Konwencja nowojorska (1958 r.) o uznawaniu i wykonywaniu zagranicznych
@@ -222,11 +222,7 @@ Przed końcową odpowiedzią sprawdź:
   jako ostatnią — brzmienie §1 pod tą wersją nadal mówi o terminie **dwóch
   miesięcy** od doręczenia wyroku (albo od doręczenia orzeczenia o wniosku
   o uzupełnienie/sprostowanie/wykładnię). Zbieżnie: lexlege.pl (RZĄD 2B).
-  ⚠️ **Poziom potwierdzenia: RZĄD 2B, nie RZĄD 1** — `web_fetch` ISAP
-  zablokowany (F-8), a tekst jednolity w ELI to PDF ~276 stron, nieczytany
-  w całości w tej sesji. Zgodnie z ZASADĄ 14 pkt 2 nie oznaczam tego jako
-  pełne ✅ [VER — RZĄD 1]. Przed powołaniem terminu w piśmie procesowym
-  potwierdź brzmienie w ISAP.
+  ✅ Art. 1208 § 1 potwierdzony w t.j. Dz.U. 2026 poz. 468 w ELI (RZĄD 1) 2026-12-23.
   ⚠️ Uwaga historyczna, istotna przy starszych sprawach: termin **3 miesięcy**
   obowiązywał w pierwotnym brzmieniu Części piątej KPC (dodanej ustawą
   z 28.07.2005, Dz.U. Nr 178 poz. 1478, obowiązującej od 17.10.2005) — stąd
@@ -243,10 +239,11 @@ Przed końcową odpowiedzią sprawdź:
   ☑ Sentencja i uzasadnienie: zweryfikowano w pełnym tekście (API SN) 2026-12-23. ⚠️ STARSZE źródła (money.pl
   z 2013, e-prawnik.pl) wciąż pokazują nieaktualne "3 miesiące" —
   termin został SKRÓCONY nowelizacją, sprawdź dokładną datę zmiany
-  przed cytowaniem. Dodatkowo: BEZWZGLĘDNY termin maksymalny 5 LAT od
-  doręczenia wyroku dla podstaw odkrytych później (przestępstwo,
-  podrobiony dokument, wcześniejszy prawomocny wyrok — art. 1208 §2)
-  — na uznanie?
+  przed cytowaniem. Wyjątek: dla podstaw z art. 1206 § 1 pkt 5–6
+  (przestępstwo, dokument podrobiony lub przerobiony, prawomocny wyrok w tej
+  samej sprawie) termin 2 miesięcy liczy się od dowiedzenia się o podstawie,
+  nie później niż 5 LAT od doręczenia wyroku stronie (art. 1208 § 2).
+  Uznanie i stwierdzenie wykonalności: na wniosek strony (art. 1213 § 1).
 □ Czy uwzględniono skutki dla biegu przedawnienia?
 □ Czy sprawdzono skutki podatkowe, ubezpieczeniowe i kosztowe ugody?
 □ Jeśli sprawa dotyczy STATUSU mediatora — czy rozróżniono mediatora

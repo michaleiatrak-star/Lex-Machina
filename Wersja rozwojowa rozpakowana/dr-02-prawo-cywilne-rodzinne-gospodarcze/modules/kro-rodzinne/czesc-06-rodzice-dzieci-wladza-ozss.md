@@ -92,10 +92,11 @@ Kontakty (art. 113 i n. KRO — weryfikuj w ELI (RZĄD 1)):
   transkrypt testu skleił oba w jeden zakres „dalsze ograniczenie/zakazanie
   kontaktów"; 113⁴ NIE jest sankcją i błąd zamyka klientowi realnie
   dostępną, pośrednią opcję):
-  → ART. 113³ KRO — WYŁĄCZENIE kontaktów: sąd opiekuńczy zakaże osobistej
-    styczności z dzieckiem, gdy utrzymywanie kontaktów poważnie zagraża
-    dobru dziecka lub je narusza. Środek NAJDALEJ idący — całkowite
-    zerwanie, nie samo ograniczenie sposobu.
+  → ART. 113³ KRO — WYŁĄCZENIE kontaktów: sąd ZAKAŻE UTRZYMYWANIA KONTAKTÓW,
+    gdy poważnie zagrażają one dobru dziecka lub je naruszają. Środek NAJDALEJ idący — całkowite
+    zerwanie. Łagodniejszy jest ART. 113² — OGRANICZENIE: m.in. zakaz spotykania się albo
+    zabierania dziecka, spotkania tylko w obecności kuratora lub innej osoby, kontakt tylko
+    na odległość.
   → ART. 113⁴ KRO — ZOBOWIĄZANIE DO OKREŚLONEGO POSTĘPOWANIA: sąd
     opiekuńczy, orzekając w sprawie kontaktów, MOŻE zobowiązać rodziców
     do określonego postępowania, w szczególności skierować ich do
@@ -127,8 +128,10 @@ Kontakty (art. 113 i n. KRO — weryfikuj w ELI (RZĄD 1)):
   obowiązków związane jest z zachowaniem SAMEGO DZIECKA, niewywołanym
   przez osobę sprawującą pieczę. Sąd musi ustalić z urzędu, czy brak
   kontaktu nie był wyrazem samodzielnej decyzji dziecka, zanim zastosuje
-  sankcję wobec opiekuna. [Do weryfikacji w RZĘDZIE 1 przed cytowaniem
-  w piśmie: aktualne brzmienie po nowelizacji, ISAP]
+  sankcję wobec opiekuna. Wyrok dotyczy art. 598¹⁶ § 1 w zw. z art. 598¹⁵ § 1 KPC, czyli NAKAZANIA
+  ZAPŁATY (Dz.U. 2022 poz. 1371). ⭐ Przy uzasadnionej obawie naruszeń sąd może zagrozić zapłatą
+  już w sprawie o kontakty (art. 582¹ § 3 KPC) — po naruszeniu wniosek od razu o nakazanie zapłaty
+  (art. 598¹⁶ § 2 KPC)
 ```
 
 ### ⭐⭐⭐ TRZY POZIOMY INGERENCJI — ROZBUDOWANE (dodano 2026-08-12,
@@ -143,8 +146,8 @@ rozróżnienia PODSTAW i PRAKTYCZNYCH konsekwencji)
     separacja, LUB po PROSTU nie mieszkają RAZEM): sąd MOŻE
     określić SPOSÓB wykonywania władzy — ⭐ PREFERUJE zgodne
     POROZUMIENIE rodziców — §1: sąd POZOSTAWIA władzę OBOJGU, JEŻELI
-    przedstawili ZGODNE z dobrem DZIECKA porozumienie O wykonywaniu
-    władzy — §2: W BRAKU porozumienia — sąd, UWZGLĘDNIAJĄC prawo
+    przedstawili PISEMNE, ZGODNE z dobrem DZIECKA porozumienie O wykonywaniu
+    władzy i utrzymywaniu kontaktów — §2: W BRAKU porozumienia — sąd, UWZGLĘDNIAJĄC prawo
     DZIECKA do wychowania PRZEZ oboje rodziców, ROZSTRZYGA o
     sposobie WSPÓLNEGO wykonywania — ⭐ TU NIE chodzi O zagrożenie
     dobra DZIECKA, TYLKO o PRAKTYCZNE uregulowanie opieki PRZY
@@ -168,7 +171,10 @@ rozróżnienia PODSTAW i PRAKTYCZNYCH konsekwencji)
      przyczyna (art. 110 § 2 KRO) — potrzebne jest orzeczenie. W czasie zawieszenia rodzic nie
      wykonuje władzy, także w sprawach istotnych; wykonuje ją drugi rodzic, a gdy go brak —
      potrzebna jest opieka
-  3) POZBAWIENIE (art. 111) — ŚRODEK OSTATECZNY, KONIECZNY gdy: (a)
+  3) POZBAWIENIE (art. 111) — ŚRODEK OSTATECZNY. Ustawa: sąd POZBAWI przy trwałej przeszkodzie,
+     nadużywaniu władzy albo rażącym zaniedbywaniu obowiązków (§ 1); MOŻE pozbawić, gdy mimo pomocy
+     nie ustały przyczyny umieszczenia dziecka w pieczy zastępczej, w szczególności gdy rodzice
+     trwale nie interesują się dzieckiem (§ 1a). Typowe sytuacje: (a)
      ograniczenie OKAZAŁO się bezskuteczne (MIMO pomocy BRAK
      poprawy), (b) zagrożenie JEST skrajne I natychmiastowe
      (CIĘŻKA przemoc, wykorzystywanie SEKSUALNE), (c) rodzic
@@ -227,8 +233,8 @@ standardyprawa.pl [z katalogiem powiązanego orzecznictwa SN/SR]).
 ## OPINIA OZSS — ROZSZERZONE
 
 > Podstawa: ustawa z dnia 5 sierpnia 2015 r. o opiniodawczych zespołach sądowych
-> specjalistów — t.j. Dz.U. z 2018 r. poz. 708 ze zm. ⚠️ [NIEWERYFIKOWANE — data
-> ostatniego t.j. wymaga potwierdzenia w ISAP przed cytowaniem w piśmie].
+> specjalistów — t.j. Dz.U. z 2018 r. poz. 708 (zm. 2026/187 [OD 2028-05-19: 2026/187] —
+> wymagania wobec psychologów).
 > OZSS zastąpiły dawne Rodzinne Ośrodki Diagnostyczno-Konsultacyjne (RODK) od
 > 1.01.2016. Standardy metodologii opiniowania: zarządzenie MS z 1.02.2016 r.
 > (weryfikuj aktualność w ELI (RZĄD 1)).

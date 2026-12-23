@@ -162,7 +162,9 @@ to wyjaśniać dopiero po interwencji dziennikarskiej):
   → ⭐ GDY PIESZY MUSI PRZEKROCZYĆ pas rowerowy (np. by dotrzeć do
     sklepu/przystanku położonego po "rowerowej" stronie): MA
     OBOWIĄZEK zrobić to PROSTOPADLE do tej drogi, USTĘPUJĄC PRZY TYM
-    PIERWSZEŃSTWA rowerzystom — TO JEST WYJĄTEK od ogólnej zasady
+    PIERWSZEŃSTWA rowerzystom (poza przejściem dla pieszych; na przejściu
+    pierwszeństwo ma pieszy — art. 13 ust. 1a i 3 PRD; poza przejściem tylko na przejściu
+    sugerowanym albo dalej niż 100 m od przejścia — ust. 2) — TO JEST WYJĄTEK od ogólnej zasady
     pierwszeństwa pieszego — DOTYCZY KONKRETNIE momentu przekraczania
     "cudzego" pasa, NIE poruszania się w OBRĘBIE własnego wyznaczonego
     pasa
@@ -186,8 +188,8 @@ to wyjaśniać dopiero po interwencji dziennikarskiej):
       (część znaku po stronie rowerowej) OBOWIĄZUJĄ TE SAME zasady co
       na SAMODZIELNYM znaku C-13 (patrz "DLA PORÓWNANIA" niżej) —
       PIERWSZEŃSTWO MA ROWERZYSTA, piesi co do zasady NIE MAJĄ tam
-      prawa przebywać (poza wyjątkami: prowadzenie roweru/wózka,
-      brak alternatywy)
+      prawa przebywać (poza wyjątkiem z art. 11 ust. 4 PRD: brak drogi dla
+      pieszych lub pobocza albo niemożność korzystania z nich)
     → W OBRĘBIE strefy "droga dla pieszych" — zwykłe zasady chodnika,
       pierwszeństwo pieszego
     → INTERPRETACJA "auto-swiat.pl" ("każdy trzyma się swojej strony"
@@ -206,9 +208,10 @@ to wyjaśniać dopiero po interwencji dziennikarskiej):
 
 DLA PORÓWNANIA — DROGA WYŁĄCZNIE DLA ROWERÓW (sam znak C-13, BEZ
   C-16): pierwszeństwo ma ROWERZYSTA — piesi CO DO ZASADY NIE MAJĄ
-  prawa się tam poruszać, Z WYJĄTKIEM: osób PROWADZĄCYCH rower/wózek
-  dziecięcy/wózek inwalidzki, LUB w sytuacji BRAKU alternatywnego
-  chodnika — TU role są ODWRÓCONE względem ciągu pieszo-rowerowego
+  prawa się tam poruszać, Z WYJĄTKIEM sytuacji BRAKU drogi dla pieszych
+  lub pobocza albo niemożności korzystania z nich (art. 11 ust. 4 PRD, t.j. Dz.U. 2024
+  poz. 1251); wtedy ustępują miejsca rowerzyście (nie dotyczy osoby niepełnosprawnej).
+  Prowadzący rower lub wózek to też PIESZY (art. 2 pkt 18 PRD) — TU role są ODWRÓCONE względem ciągu pieszo-rowerowego
 
 ZNACZENIE DLA OCENY ODPOWIEDZIALNOŚCI PRZY KOLIZJI Z PSEM: JEŚLI
   kolizja z psem NASTĄPIŁA na WYZNACZONYM PASIE ROWEROWYM (część

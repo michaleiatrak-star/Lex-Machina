@@ -42,17 +42,24 @@ Taryfy wod-kan (zatwierdzane przez Wody Polskie, nie gminę):
 STAWKI UCHWALANE PRZEZ RADĘ GMINY w granicach maksymalnych z obwieszczenia MF:
   → Obwieszczenie MF: co roku (weryfikuj aktualne!):
     web_search: "stawki maksymalne podatek nieruchomości 2026 MF obwieszczenie"
-  → Uchwała rady: do 30 listopada na rok następny (jeśli brak — obowiązują stawki poprzednie)
+  → Uchwała rady: przed początkiem roku podatkowego, z ogłoszeniem i co do zasady 14 dniami vacatio (ustawa nie
+    zna terminu 30 listopada); jeśli brak — stawki z roku poprzedniego (art. 20a ust. 1), a w podatku od środków
+    transportowych stawki minimalne z załączników, gdy są wyższe (ust. 2)
   → Publikacja: dziennik urzędowy województwa
 
 OPŁATA ZA ŚMIECI (opłata za gospodarowanie odpadami komunalnymi):
   → Rada gminy: uchwalenie stawek i regulaminu
-  → Kryteria: od osoby / od m² / od gospodarstwa / od ilości wody (do wyboru)
+  → Kryteria: od osoby / od m² / od gospodarstwa / od ilości wody (do wyboru, można łączyć); stawki do ustawowych
+    maksimów (art. 6k ust. 2a); nieruchomości niezamieszkane — od liczby pojemników lub worków (art. 6j ust. 3)
   → Stawka dla niesegregujących: NIE MOŻE być niższa niż 2× ani wyższa niż 4× stawki podstawowej (art. 6k ust. 3 ustawy o utrzymaniu czystości i porządku w gminach) — ⚠️ UZUPEŁNIONE 2026-07-27 (FAZA 3E/ZASADA 14): poprzednia wersja podawała TYLKO dolną granicę ("min. 2×"), pomijając górną (max 4×), którą część gmin faktycznie stosuje (np. Słupsk — 4× jako maksimum dozwolone ustawą). Potwierdzone w 5+ źródłach 2026 r. (portalsamorzadowy.pl, biznes.gov.pl, przyjazne-deklaracje.pl, forsal.pl [marzec 2026])
-  → Zaskarżenie uchwały: tryb art. 101 USG + WSA
+  → Zaskarżenie uchwały: tryb art. 101 USG + WSA; organem nadzoru nad uchwałami podatkowymi jest RIO,
+    nie wojewoda (art. 11 ust. 1 pkt 5 ustawy o RIO)
 
 OPŁATA TARGOWA, MIEJSCOWA, UZDROWISKOWA:
-  → Rada gminy uchwalana w granicach ustawy
+  → Wprowadzenie jest fakultatywne; uchwała rady gminy w granicach ustawy (art. 15, 17, 19 UPOL)
+  → OD 1.01.2027 nowy art. 17 (Dz.U. 2026 poz. 1354): opłata miejscowa do 5,00 zł / 5,50 zł (obszar ochrony
+    uzdrowiskowej), uzdrowiskowa do 6,86 zł za noc; płatnikiem jest podmiot świadczący zakwaterowanie.
+    Dotychczasowe uchwały o tych opłatach TRACĄ MOC (art. 8) — bez nowej uchwały opłaty nie pobiera się
   → Weryfikuj katalog i limity w ustawie o podatkach i opłatach lokalnych
 ```
 

@@ -42,7 +42,13 @@ Termin przedawnienia — 5 lat, ale punkt startowy zależy od zobowiązanego (ar
 Zobowiązani: spadkobiercy, dalej zapisobiercy windykacyjni, obdarowani, fundacja rodzinna i
   osoby, które otrzymały jej mienie przy rozwiązaniu
 
+Podstawa obliczenia: do spadku dolicza się darowizny i zapisy windykacyjne (art. 993), ale nie drobne
+  zwyczajowe ani darowizny sprzed ponad 10 lat od otwarcia spadku dla osób niebędących spadkobiercami
+  albo uprawnionymi do zachowku (art. 994 § 1; § 2–3 — wyjątki dla zstępnego i małżonka)
+
 Zaliczenie darowizn: darowizny na rzecz uprawnionego zmniejszają zachowek
+
+Obrona zobowiązanego: odroczenie, raty (co do zasady do 5 lat), wyjątkowo obniżenie zachowku (art. 997¹)
 ```
 
 ---
@@ -131,6 +137,9 @@ Art. 688 [Odpowiednie stosowanie przepisów o zniesieniu współwłasności]
   stosuje się ODPOWIEDNIO przepisy o ZNIESIENIU WSPÓŁWŁASNOŚCI (art.
   617-625 KPC + art. 210-221 KC materialnie) — to główny "silnik"
   mechanizmu podziału, gdy strony się nie zgadzają.
+  ⛔ PREKLUZJA (art. 618 § 2–3 w zw. z art. 688): roszczenia z art. 686
+  zgłoś w toku działu — po prawomocnym postanowieniu uczestnik nie może
+  ich dochodzić, choćby ich nie zgłosił.
 
 Art. 689 [Połączenie działu ze zniesieniem współwłasności] — jeżeli majątek spadkowy lub rzeczy
   z niego stanowią współwłasność TAKŻE Z INNEGO TYTUŁU niż dziedziczenie, dział spadku i
@@ -172,6 +181,7 @@ ZAPIS ZWYKŁY (art. 968-981):
     przedmiotu zapisu
   □ Można żądać wykonania NIEZWŁOCZNIE po ogłoszeniu testamentu (jeśli
     spadkodawca nie postanowił inaczej)
+  □ PRZEDAWNIENIE: 5 lat od dnia wymagalności zapisu (art. 981)
   □ DALSZY ZAPIS: spadkodawca może obciążyć zapisem zwykłym także
     samego zapisobiercę (art. 968 §2)
 
@@ -288,7 +298,8 @@ prawa do zachowku, jeżeli uprawniony:
 
 **⚠️ WAŻNE OGRANICZENIE:** w obowiązującym stanie prawnym NIE JEST
 możliwe wydziedziczenie CZĘŚCIOWE — albo wydziedziczenie następuje w
-całości, albo wcale.
+całości, albo wcale. Zstępni wydziedziczonego zstępnego zachowują własne
+prawo do zachowku, choćby przeżył on spadkodawcę (art. 1011 KC).
 
 **PRZEBACZENIE (art. 1010 KC) — analogiczne do niegodności:** spadkobierca
 NIE MOŻE zostać wydziedziczony, jeśli spadkodawca MU PRZEBACZYŁ.
@@ -307,7 +318,7 @@ rozrządzenie na PODWAŻENIE przez sąd.
 ## ⭐⭐⭐ NIEGODNOŚĆ DZIEDZICZENIA (art. 928-930 KC) — dodano
 2026-08-12, na żądanie użytkownika — dotąd TYLKO wzmiankowana PRZY
 okazji nowelizacji 2023 (patrz sekcja "ZMIANY OD 15.11.2023"
-niżej), BEZ wyjaśnienia SAMEJ instytucji
+w `mod-KC-spadki.md`), BEZ wyjaśnienia SAMEJ instytucji
 
 ```
 ⭐⭐⭐ CEL i CHARAKTER: instytucja POZBAWIENIA spadkobiercy zdolności
@@ -325,15 +336,17 @@ niżej), BEZ wyjaśnienia SAMEJ instytucji
      spadkodawcy
   2) NAKŁONIENIE go PODSTĘPEM lub GROŹBĄ do sporządzenia/odwołania
      testamentu
-  3) PODSTĘPNE przeszkodzenie W sporządzeniu/odwołaniu TESTAMENTU
+  3) przeszkodzenie PODSTĘPEM lub GROŹBĄ W sporządzeniu/odwołaniu
+     TESTAMENTU
   4) umyślne UKRYCIE/zniszczenie/podrobienie/przerobienie TESTAMENTU
      spadkodawcy ALBO świadome KORZYSTANIE z testamentu
      PODROBIONEGO/przerobionego przez INNĄ osobę
   5) ⭐⭐ DWIE NOWE przesłanki OD 15.11.2023: uporczywe UCHYLANIE
      się od PŁACENIA alimentów NA rzecz spadkodawcy; uporczywe
      UCHYLANIE się OD wykonywania obowiązku PIECZY nad SPADKODAWCĄ
-     — ⭐ OBEJMUJE RÓŻNE rodzaje alimentów (NA rzecz pełnoletniego
-     DZIECKA, dziecka NA rzecz rodzica, Z umowy/UGODY/orzeczenia) —
+     — alimenty muszą być OKREŚLONE CO DO WYSOKOŚCI orzeczeniem,
+     ugodą albo umową (pkt 4); obie przesłanki tylko do zdarzeń PO
+     15.11.2023 (art. 11 ust. 1 ustawy Dz.U. 2023 poz. 1615) —
      "UPORCZYWOŚĆ" oceniana PRZEZ pryzmat złej WOLI, świadomości,
      powtarzalności
 
@@ -354,16 +367,18 @@ niżej), BEZ wyjaśnienia SAMEJ instytucji
 
 ⭐⭐⭐ SKUTKI (art. 928 §2): osoba UZNANA za niegodną TRAKTOWANA jest
   TAK, jakby NIE dożyła chwili OTWARCIA spadku:
-  → dziedziczenie USTAWOWE: udział NIEGODNEGO przechodzi NA osoby
-    powołane W dalszej kolejności
+  → dziedziczenie USTAWOWE: udział niegodnego dziecka przypada jego
+    ZSTĘPNYM (art. 931 § 2), a dopiero w ich braku pozostałym
+    spadkobiercom ustawowym
   → dziedziczenie TESTAMENTOWE: wyłączony — MIEJSCE mogą ZAJĄĆ
     spadkobiercy PODSTAWIENI (art. 963 KC) LUB udział ULEGA
     przyrostowi (art. 965 KC)
   → ⭐⭐ JEŻELI niegodność ZOSTANIE stwierdzona PO prawomocnym
     stwierdzeniu NABYCIA spadku LUB po DZIALE spadku — wyrok
-    STANOWI podstawę DO uchylenia LUB zmiany wcześniejszych
-    ROZSTRZYGNIĘĆ (⭐ RETROAKTYWNY wpływ NA już ZAKOŃCZONE
-    postępowania spadkowe)
+    nie zmienia ich sam: trzeba wniosku o zmianę stwierdzenia
+    nabycia spadku (art. 679 KPC); uczestnik poprzedniego
+    postępowania — tylko na podstawie, której nie mógł powołać, i w
+    ciągu ROKU od uzyskania tej możności
 
 ⭐ PRZEBACZENIE (art. 930): spadkodawca MOŻE przebaczyć NIEGODNEMU
   — SKUTECZNE przebaczenie WYŁĄCZA możliwość UZNANIA za

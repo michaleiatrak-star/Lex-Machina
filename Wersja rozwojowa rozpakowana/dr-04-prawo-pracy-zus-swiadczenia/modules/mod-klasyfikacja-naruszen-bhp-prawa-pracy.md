@@ -85,7 +85,8 @@ Adresat (dla pracownika/świadka zgłaszającego, jeśli pracodawca tego
 Charakter: może być WYŁĄCZNIE cywilne (zwykłe opóźnienie) LUB
   przestępstwo, jeśli ZŁOŚLIWE LUB UPORCZYWE (art. 218 § 1a KK)
 Adresat:
-  (a) PIP — skarga pracownicza, kontrola, może nałożyć mandat/
+  (a) PIP — skarga pracownicza, kontrola, może NAKAZAĆ wypłatę należnego
+      wynagrodzenia (art. 11 ust. 1 pkt 7 ustawy o PIP), nałożyć mandat/
       wystąpić z wnioskiem o ukaranie za wykroczenie (art. 282 KP; grzywny z art. 281–283 KP
       wynoszą 2000–60 000 zł)
   (b) Sąd pracy — ROSZCZENIE CYWILNE o zapłatę zaległego
@@ -103,8 +104,8 @@ Charakter: cywilnoprawne (roszczenie odszkodowawcze) + administracyjne
   (kontrola PIP); może też wyczerpać znamiona art. 218 § 1a KK (uporczywe naruszanie praw
   pracownika) albo art. 207 KK (znęcanie się nad osobą w stosunku zależności)
 Adresat:
-  (a) PIP — kontrola, może stwierdzić naruszenie w decyzji
-      pokontrolnej (BEZ własnego trybu odszkodowawczego — PIP nie
+  (a) PIP — kontrola, może stwierdzić naruszenie w wystąpieniu lub
+      poleceniu (art. 11 ust. 1 pkt 8 ustawy o PIP), nie w decyzji (BEZ własnego trybu odszkodowawczego — PIP nie
       zasądza odszkodowania)
   (b) Sąd pracy — WYŁĄCZNA droga dochodzenia ODSZKODOWANIA/
       ZADOŚĆUCZYNIENIA (art. 94³ KP dla mobbingu, art. 18³ᵈ KP dla
@@ -141,8 +142,9 @@ Wskaźniki: zatrzymanie dokumentów tożsamości, izolacja, długi za
 Adresat: ESKALACJA NATYCHMIASTOWA do Policji/Prokuratury/Straży
   Granicznej — zob. `prawo-polskie-v2/krajowe/shared/ZAWIADOMIENIA-KRZYZOWE.md` sekcja "HANDEL
   LUDŹMI" dla pełnej procedury, numerów kontaktowych i podstawy
-  prawnej (art. 189a KK, art. 240 KK — wzmocniony obowiązek
-  zawiadomienia). PIP NIE jest tu adresatem docelowym, tylko
+  prawnej (art. 189a KK, art. 304 KPK; art. 189a NIE jest w katalogu
+  art. 240 § 1 KK — samo niezawiadomienie nie jest przestępstwem, chyba
+  że czyn wypełnia też znamiona z katalogu, np. art. 189 KK). PIP NIE jest tu adresatem docelowym, tylko
   POŚREDNIM ogniwem zawiadamiającym (art. 304 §2 KPK), jeśli sama
   natrafi na te wskaźniki w toku zwykłej kontroli warunków pracy.
 ```
@@ -171,7 +173,7 @@ Adresat: jeśli naruszenie ma ZNAMIONA KORUPCJI (np. żądanie łapówki
 | Mobbing/dyskryminacja | Cywilne (odszkodowanie) | Sąd pracy | PIP (kontrola, bez odszkodowania) |
 | Praca "na czarno" | Wielowymiarowe | PIP + ZUS + KAS równolegle | — |
 | Wskaźniki handlu ludźmi/pracy przymusowej | Zbrodnia | Policja/Prokuratura/SG | KCIK (wsparcie ofiary) |
-| Korupcja w zatrudnieniu (administracja) | Przestępstwo, W KATALOGU sygnalisty | CBA/Policja | Tryb sygnalisty dostępny (korupcja = pkt 16) |
+| Korupcja w zatrudnieniu (administracja) | Przestępstwo, W KATALOGU sygnalisty | CBA/Policja | Tryb sygnalisty dostępny (korupcja: art. 3 ust. 1 pkt 1 ustawy) |
 
 ---
 

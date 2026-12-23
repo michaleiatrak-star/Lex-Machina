@@ -209,8 +209,6 @@ tę lukę dla dwóch najpilniejszych tematów.
 - Dokładne przesłanki wyboru między rozstrzygnięciem merytorycznym a
   kasatoryjnym przez sąd II instancji (art. 386 §2-4 w pełnym
   brzmieniu).
-- Wyjątek z art. 383 (zmiana okoliczności — żądanie wartości/innego
-  przedmiotu) — dokładne brzmienie niezweryfikowane.
 - Zastosowanie zakazu reformationis in peius w postępowaniu
   NIEPROCESOWYM — zależne od typu sprawy, wymaga odrębnej analizy
   przy konkretnym stanie faktycznym.
@@ -223,9 +221,9 @@ tę lukę dla dwóch najpilniejszych tematów.
 
 | Orzeczenie / akt | Środek | Do kogo / za pośrednictwem | Termin | Kwalifikator |
 |---|---|---|---|---|
-| wyrok sądu I instancji (cywilny) | apelacja | sąd II instancji, wnoszona do sądu, który wydał wyrok | 2 tygodnie od doręczenia wyroku z uzasadnieniem; 3 tygodnie przy przedłużonym terminie uzasadnienia | KPC art. 367 § 1–2, art. 369 § 1–1¹; art. 369 § 3 — termin zachowany także przy wniesieniu wprost do sądu II instancji |
+| wyrok sądu I instancji (cywilny) | apelacja | sąd II instancji, wnoszona do sądu, który wydał wyrok | 2 tygodnie od doręczenia wyroku z uzasadnieniem; 3 tygodnie przy przedłużonym terminie uzasadnienia; NAJPIERW wniosek o doręczenie wyroku z uzasadnieniem — tydzień od ogłoszenia, a gdy wyrok doręcza się z urzędu, od doręczenia (art. 328 § 1–2) | KPC art. 367 § 1–2, art. 369 § 1–1¹; art. 369 § 3 — termin zachowany także przy wniesieniu wprost do sądu II instancji |
 | postanowienie kończące postępowanie i katalog art. 394 § 1 | zażalenie (pionowe) | sąd II instancji | tydzień od doręczenia postanowienia z uzasadnieniem | KPC art. 394 § 1–3 |
-| postanowienia z katalogu art. 394¹a § 1 (m.in.: zwolnienie od kosztów, koszty pomocy prawnej z urzędu, wynagrodzenie biegłego, grzywna, wyłączenie sędziego, rygor natychmiastowej wykonalności; koszty procesu między stronami — zażalenie pionowe, art. 394 § 1 pkt 6) | zażalenie poziome | inny skład sądu I instancji (3 sędziów) | jak art. 394 § 2 (odesłanie w art. 394¹a § 2) | KPC art. 394¹a § 1, § 1², § 2, § 3 |
+| postanowienia z katalogu art. 394¹a § 1 (m.in.: zwolnienie od kosztów, koszty pomocy prawnej z urzędu, wynagrodzenie biegłego, grzywna, wyłączenie sędziego, rygor natychmiastowej wykonalności; koszty procesu między stronami — zażalenie pionowe, art. 394 § 1 pkt 6, tylko gdy strona nie składa środka co do istoty) | zażalenie poziome | inny skład sądu I instancji (3 sędziów) | jak art. 394 § 2 (odesłanie w art. 394¹a § 2) | KPC art. 394¹a § 1, § 1², § 2, § 3 |
 | przepis szczególny daje zażalenie, nie wskazując sądu | zażalenie | sąd II instancji | art. 394 § 2 | KPC art. 394 § 4 |
 
 ### SO-1 — Apelacja cywilna
@@ -238,11 +236,12 @@ tę lukę dla dwóch najpilniejszych tematów.
 - § 2: sprawy majątkowe — wartość przedmiotu zaskarżenia.
 
 #### Granice i skutki
-- art. 378 § 1: sąd II instancji rozpoznaje sprawę w granicach apelacji; z urzędu tylko nieważność w granicach zaskarżenia. Wniosek praktyczny: czego nie zarzucono, tego sąd zwykle nie bada (źródło P1).
+- art. 378 § 1: sąd II instancji rozpoznaje sprawę w granicach apelacji; z urzędu tylko nieważność w granicach zaskarżenia. Zarzuty procesowe wiążą sąd, więc niepodniesionych nie zbada; prawo materialne stosuje z urzędu, nie jest związany zarzutami (uchwała 7 sędziów SN, zasada prawna, 31.01.2008, III CZP 49/07).
 - art. 380: na wniosek sąd bada niezaskarżalne zażaleniem postanowienia, które miały wpływ na rozstrzygnięcie — wniosek trzeba zgłosić w apelacji.
 - art. 381–382: nowe fakty i dowody mogą być pominięte, gdy strona mogła je powołać wcześniej; orzekanie na materiale z obu instancji.
 - art. 384: zakaz reformationis in peius, chyba że apelację wniosła także strona przeciwna.
-- art. 386 § 4: uchylenie i przekazanie poza nieważnością i odrzuceniem pozwu/umorzeniem tylko przy nierozpoznaniu istoty sprawy albo konieczności przeprowadzenia postępowania dowodowego w całości — wniosek o uchylenie bez tych przesłanek jest słaby; domyślnie wnoś o zmianę.
+- art. 386 § 4: uchylenie i przekazanie poza nieważnością i odrzuceniem pozwu/umorzeniem tylko przy nierozpoznaniu istoty sprawy albo konieczności przeprowadzenia postępowania dowodowego w całości — wniosek o uchylenie bez tych przesłanek jest słaby; domyślnie wnoś o zmianę. Na wyrok uchylający i przekazujący służy zażalenie do SN w terminie tygodnia (art. 394¹ § 1¹, § 3 w zw. z art. 394 § 2).
+- Postępowanie uproszczone: tylko zarzuty z art. 505⁹ § 1¹, a po upływie terminu do apelacji dalszych zarzutów nie można przytaczać (§ 2).
 - art. 373 § 1: odrzucenie apelacji spóźnionej, nieopłaconej, niedopuszczalnej albo z nieusuniętymi brakami.
 
 #### Praktyka formułowania zarzutów (ze źródeł)
@@ -253,12 +252,12 @@ tę lukę dla dwóch najpilniejszych tematów.
 5. **Zarzut prawa materialnego wskazuje skutek dla rozstrzygnięcia** (jaki wynik przy prawidłowej wykładni/zastosowaniu) (P1).
 6. **Typowe błędy (P1):** nieważność bez podstaw (np. powaga rzeczy osądzonej bez wskazania sprawy i sygnatury); zarzut pominięcia dowodu bez wykazania jego istotności; błędne przypisanie przyznania faktu (art. 229); błędne przytoczenie treści zeznań lub dokumentu; zarzut wobec opinii biegłego bez wskazania wewnętrznej sprzeczności i bez wniosku o opinię uzupełniającą.
 7. **Nowe dowody w apelacji (P2):** apelacja nie służy powtórzeniu postępowania; art. 381 KPC „nie wyklucza uwzględnienia przez sąd drugiej instancji nowych faktów, choćby strona mogła je powołać” wcześniej (wyrok SN z 12.09.2000, I PKN 28/00; [VER] SAOS 79910, 2026-12-23); brak adwokata w I instancji nie jest samodzielną podstawą powołania nowych faktów (SN V CKN 1269/00, 16.05.2002; tekstu brak w bazie SN, potwierdza SN V CSK 192/16, 2026-12-23). Uprawdopodobnienie z art. 368 § 1² w samej apelacji, z dowodem na brak winy.
-8. **Postanowienia niezaskarżalne:** gdy wpływały na wynik (np. oddalenie wniosku dowodowego), wniosek z art. 380 w apelacji; bez niego sąd ich nie bada.
+8. **Postanowienia niezaskarżalne:** gdy wpływały na wynik (np. oddalenie wniosku dowodowego), wniosek z art. 380 w apelacji; bez niego sąd ich nie bada. Strona z zawodowym pełnomocnikiem traci zarzut uchybienia procesowego, jeżeli nie zgłosiła zastrzeżenia do protokołu najpóźniej na kolejnym posiedzeniu (art. 162; wyjątki § 3) → `mod-KPC-art162-zastrzezenie-protokol.md`.
 
 ### SO-2 — Zażalenie cywilne (pionowe i poziome)
 
 - **Dobór drogi (P5, P6):** reguła — zażalenie dewolutywne; poziome tylko w katalogu art. 394¹a § 1 (I instancja) albo art. 394² § 1–1¹ (II instancja). Zażalenia „osierocone” (przepis szczególny nie mówi, kto rozpoznaje) były najczęstszym problemem pełnomocników (P6); od nowelizacji z 2023 r. rozstrzyga je art. 394 § 4 — sąd II instancji (P5, potwierdzone t.j. 2026/468).
-- **Uzasadnienie jako warunek (P6):** postanowienia z posiedzenia niejawnego sąd uzasadnia tylko na żądanie zgłoszone w tygodniu od doręczenia (art. 357 § 2¹); termin na zażalenie biegnie od doręczenia postanowienia z uzasadnieniem (art. 394 § 2). Wyjątek: gdy sąd z urzędu doręczył postanowienie z uzasadnieniem, wniosek odpada (art. 357 § 2⁴); gdy sąd odstąpił od uzasadnienia — termin od ogłoszenia/doręczenia (art. 394 § 2 zd. 2).
+- **Uzasadnienie jako warunek (P6):** postanowienie ogłoszone na posiedzeniu jawnym — żądanie w tygodniu od ogłoszenia (art. 357 § 1); postanowienia z posiedzenia niejawnego sąd uzasadnia tylko na żądanie zgłoszone w tygodniu od doręczenia (art. 357 § 2¹); termin na zażalenie biegnie od doręczenia postanowienia z uzasadnieniem (art. 394 § 2). Wyjątek: gdy sąd z urzędu doręczył postanowienie z uzasadnieniem, wniosek odpada (art. 357 § 2⁴); gdy sąd odstąpił od uzasadnienia — termin od ogłoszenia/doręczenia (art. 394 § 2 zd. 2).
 - **„Zasadnicze powody rozstrzygnięcia” to nie uzasadnienie (P6)** — nie otwierają biegu terminu ani drogi zażalenia; częsty błąd stron (P5).
 - **Skład i odrzucenie:** zażalenie poziome — 3 sędziów (art. 394¹a § 1²); odrzucenie spóźnionego/niedopuszczalnego — 1 sędzia sądu, który wydał postanowienie (§ 1¹). Wątpliwości składu przy rozstrzygnięciach niemerytorycznych mogą prowadzić do nieważności (P6) — w zażaleniu na odrzucenie sprawdź skład.
 - **Autokontrola:** zarzut nieważności albo oczywista zasadność — sąd, który wydał postanowienie, może sam je uchylić (art. 395 § 2); formułuj taki zarzut wprost na początku.

@@ -45,7 +45,7 @@ Radca prawny świadczy pomoc prawną w formach dopuszczonych ustawą. Przy anali
 - obowiązkowe ubezpieczenie OC;
 - szczególne reguły procesowe właściwe dla rodzaju sprawy.
 
-**Nie wpisuj ogólnego twierdzenia o „pełnej zdolności postulacyjnej bez wyjątków”.** Uprawnienie do występowania w konkretnej sprawie i ewentualne ograniczenia wynikają także z KPC/KPK i ustaw szczególnych.
+**Nie wpisuj ogólnego twierdzenia o „pełnej zdolności postulacyjnej bez wyjątków”.** Uprawnienie do występowania w konkretnej sprawie i ewentualne ograniczenia wynikają także z KPC/KPK i ustaw szczególnych. Obrońcą w sprawie karnej i karnej skarbowej radca może być tylko, gdy nie pozostaje w stosunku pracy; zakaz nie dotyczy pracowników badawczych i badawczo-dydaktycznych (art. 8 ust. 6).
 
 ## 4. Nowelizacja obowiązująca — Dz.U. 2026 poz. 731
 
@@ -72,7 +72,7 @@ Przy sprawie dyscyplinarnej ustal:
 2. właściwą normę ustawową i etyczną;
 3. organ I i II instancji;
 4. dopuszczalny środek odwoławczy;
-5. możliwość kasacji do SN według aktualnego art. 62²;
+5. możliwość kasacji do SN według aktualnego art. 62²: 30 dni od doręczenia orzeczenia z uzasadnieniem, za pośrednictwem Wyższego Sądu Dyscyplinarnego (art. 62⁴); po nowelizacji 731 termin do kasacji ani jej wniesienie nie wstrzymują już wykonania orzeczenia z mocy samej ustawy (uchylone art. 62² ust. 2 i 62⁵ ust. 2);
 6. przepisy przejściowe Dz.U. 2026 poz. 731, jeżeli orzeczenie lub kasacja wiążą się z okresem przejściowym.
 
 Kasacja do Sądu Najwyższego jest nadzwyczajnym środkiem kontroli, nie „trzecią instancją”.
@@ -117,11 +117,11 @@ TOR 2 — odpowiedzialność pełnomocnika (gdy przywrócenie nieudane lub wyklu
   skarga dyscyplinarna (sekcja 5) — nie daje odszkodowania.
 ```
 
-## 8. Zmiana przyszła — Dz.U. 2026 poz. 846
+## 8. Zmiana obowiązująca od 1.10.2026 — Dz.U. 2026 poz. 846
 
-Ustawa z 29.05.2026 r. zmienia m.in. art. 3 ustawy o radcach prawnych w obszarze relacji tajemnicy do obowiązków raportowych. Zasadnicza data wejścia w życie ustawy to **1.10.2026**.
+Ustawa z 29.05.2026 r. zmienia m.in. art. 3 ustawy o radcach prawnych w obszarze relacji tajemnicy do obowiązków raportowych. Weszła w życie **1.10.2026**: wyłączenie tajemnicy w art. 3 ust. 6 obejmuje tylko informacje udostępniane na podstawie przepisów AML, w zakresie w nich określonym; odesłanie do rozdziału 11a Ordynacji podatkowej (MDR) usunięto.
 
-**Na dzień 2026-08-28 nie stosuj przyszłego brzmienia jako obowiązującego.** Po 1.10.2026 wykonaj nowy fresh gate.
+**Nowe brzmienie obowiązuje.** Przy zdarzeniach sprzed 1.10.2026 sprawdź brzmienie dotychczasowe i przepisy przejściowe ustawy.
 
 ## 9. Routing
 
@@ -141,11 +141,11 @@ Ustawa z 29.05.2026 r. zmienia m.in. art. 3 ustawy o radcach prawnych w obszarze
 - [ ] tajemnicę ustawową odróżniono od procesowych zakazów dowodowych;
 - [ ] kasację do SN odróżniono od zwykłej instancji;
 - [ ] aktualny model OC i stawki pobrano z urzędowego aktu;
-- [ ] przyszłej zmiany z 1.10.2026 nie zastosowano przed jej wejściem w życie.
+- [ ] uwzględniono brzmienie art. 3 ust. 6 obowiązujące od 1.10.2026 (Dz.U. 2026 poz. 846).
 
 ## 11. Źródła urzędowe
 
 - ELI — ustawa o radcach prawnych, Dz.U. 2024 poz. 499: `https://eli.gov.pl/eli/DU/2024/499/ogl`
 - ELI — nowelizacja, Dz.U. 2026 poz. 731: `https://eli.gov.pl/eli/DU/2026/731/ogl`
-- ELI — przyszła zmiana, Dz.U. 2026 poz. 846: `https://eli.gov.pl/eli/DU/2026/846/ogl`
+- ELI — zmiana od 1.10.2026, Dz.U. 2026 poz. 846: `https://eli.gov.pl/eli/DU/2026/846/ogl`
 - KIRP — Kodeks Etyki Radcy Prawnego i Regulamin wykonywania zawodu: oficjalna strona `kirp.pl`.

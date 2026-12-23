@@ -101,8 +101,8 @@ zamknięty katalog; przy użyciu w piśmie potwierdź aktualność na trybunal.g
 
 | Orzeczenie | Teza |
 |---|---|
-| TK, wyrok z 1.07.2003, sygn. P 31/02 (ISAP, isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20031191120/T/D20031120TK.pdf) | Definicja ekspektatywy maksymalnie ukształtowanej: taka, która spełnia zasadniczo wszystkie przesłanki ustawowe jej nabycia pod rządami danej ustawy — dopuszczalna ochrona nawet bez pełnego powstania prawa podmiotowego |
-| TK, wyrok z 12.04.2000, sygn. K 8/98, OTK ZU nr 3/2000, poz. 87 (potwierdzone via SAOS, saos.org.pl/judgments/110313) | Art. 2 Konstytucji obejmuje ochroną już nabyte, maksymalnie ukształtowane ekspektatywy prawa własności — na przykładzie przekształcenia użytkowania wieczystego; nie jest konieczne pełne rozstrzygnięcie charakteru prawa, wystarczy spełnienie warunków ustawowych umożliwiających racjonalne oczekiwanie działania organu |
+| TK, wyrok z 1.07.2003, sygn. P 31/02 (ISAP, isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20031191120/T/D20031120TK.pdf) | Definicja ekspektatywy maksymalnie ukształtowanej (spełnia zasadniczo wszystkie przesłanki ustawowe nabycia prawa) pada tu w relacji pytania sądu, z powołaniem na orzecznictwo TK; sam TK w tej sprawie istnienia prawnie chronionej ekspektatywy NIE przyjął (wstąpienie w stosunek najmu, pkt 5.7–5.9 uzasadnienia) |
+| TK, wyrok z 12.04.2000, sygn. K 8/98, OTK ZU nr 3/2000, poz. 87 (SAOS, saos.org.pl/judgments/206009) | Przekształcenie użytkowania wieczystego osób fizycznych we własność: art. 1 ust. 2a ustawy z 4.09.1997 r. niezgodny z art. 2 Konstytucji, art. 5, 5a i 6 ust. 1 pkt 4–5 — także z art. 165 ust. 1 i art. 167 ust. 1–2; w pozostałej części zgodność. O ekspektatywie nabycia własności mowa tylko w zdaniu odrębnym — nie powołuj wyroku jako źródła ochrony ekspektatyw |
 
 ⛔ Każde KOLEJNE powołanie wyroku TK spoza tej tabeli (np. przy innym stanie
 faktycznym) wymaga odrębnej weryfikacji online — HARDGATE, zero cytowań z
@@ -143,9 +143,10 @@ KROK 1 — Czy ustawa nowelizująca ma WŁASNE przepisy przejściowe (przepisy
 
 KROK 2 — Czy sprawa/postępowanie było wszczęte i niezakończone przed wejściem
          w życie nowego prawa?
-  TAK → domniemanie Techniki A (kontynuacja) — ale sprawdź, czy nowy przepis
-        nie zawiera klauzuli "stosuje się również do spraw wszczętych i
-        niezakończonych" (czyli w istocie Technika B).
+  TAK → nie zakładaj Techniki A (kontynuacji): zamiar czasowego stosowania
+        przepisów dotychczasowych prawodawca zaznacza wyraźnie (§ 31 ust. 1
+        ZTP), więc przy milczeniu punktem wyjścia jest Technika B (pkt 2);
+        sprawdź orzecznictwo dla danej dziedziny; dalej KROK 3.
   NIE → KROK 3.
 
 KROK 3 — Czy sprawa dotyczy odpowiedzialności karnej / sankcji?

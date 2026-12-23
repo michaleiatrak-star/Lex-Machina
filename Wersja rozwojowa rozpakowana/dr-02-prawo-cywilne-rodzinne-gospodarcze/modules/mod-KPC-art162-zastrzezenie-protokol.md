@@ -109,7 +109,7 @@ to najsilniejszy element podobieństwa między obiema procedurami.
   jeśli dopuszczalne w danej kategorii spraw) — rygoru § 2 NIE
   stosuje się wprost do niej; ⭐ ale sąd ma **obowiązek pouczenia** tej
   strony o treści art. 162 § 1 na podstawie art. 210 § 2¹ KPC
-  (przepis wprowadzony tą samą nowelą — pouczenie obejmuje łącznie
+  (przepis zmieniony tą samą nowelą — pouczenie obejmuje łącznie
   art. 162 § 1, art. 205¹² § 2, art. 229 i art. 230 KPC).
 - ⭐⭐ **Pułapka zmiany pełnomocnika w toku sprawy:** jeśli strona była
   reprezentowana w chwili uchybienia, a następnie pełnomocnictwo
@@ -194,7 +194,8 @@ mechanizmu opisanego dla art. 380 KPC w module
 `mod-KPC-prawomocnosc-granice-apelacji.md` w kontekście przywrócenia
 terminu — ⭐ to ten sam wzorzec proceduralny co luka SPH-B naprawiona
 w F-13, sesja 2026-08-21). Zgłoszenie prawidłowego zastrzeżenia z
-art. 162 jest **warunkiem wstępnym** skuteczności takiego wniosku o
+art. 162 jest — dla strony zastępowanej przez zawodowego pełnomocnika
+(art. 162 § 2) — **warunkiem wstępnym** skuteczności takiego wniosku o
 kontrolę na podstawie art. 380 — brak zastrzeżenia zamyka tę drogę
 razem z bezpośrednim zarzutem apelacyjnym.
 

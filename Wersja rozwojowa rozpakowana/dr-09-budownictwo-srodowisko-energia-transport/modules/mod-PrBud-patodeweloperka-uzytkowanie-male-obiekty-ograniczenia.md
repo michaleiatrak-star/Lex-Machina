@@ -74,11 +74,11 @@ Organ WNOSI sprzeciw, jeżeli zmiana:
 ### 4. Konsekwencje ZMIANY BEZ ZGŁOSZENIA — art. 71a (postępowanie legalizacyjne)
 
 ```
-□ Zmiana BEZ wymaganego zgłoszenia LUB MIMO sprzeciwu = SAMOWOLA
-  BUDOWLANA (w tej konkretnej postaci) — analogiczny reżim do samowoli
-  budowlanej sensu stricto, patrz `mod-PrBud-prawo-budowlane.md`
-□ Organ NADZORU BUDOWLANEGO wstrzymuje użytkowanie, nakłada OBOWIĄZEK
-  (termin) doprowadzenia do stanu zgodnego z prawem
+□ Zmiana BEZ wymaganego zgłoszenia → LEGALIZACJA możliwa (ust. 1–3);
+  zmiana MIMO SPRZECIWU → legalizacji NIE MA, od razu decyzja nakazująca
+  przywrócenie poprzedniego sposobu użytkowania (ust. 4)
+□ Organ NADZORU BUDOWLANEGO postanowieniem wstrzymuje użytkowanie i nakłada
+  OBOWIĄZEK przedstawienia w terminie dokumentów z art. 71 ust. 2
 □ Po sprawdzeniu wykonania obowiązku → OPŁATA LEGALIZACYJNA (postanowienie,
   zaskarżalne zażaleniem) — stawka WEDŁUG art. 59f (kara za
   nieprawidłowości przy kontroli), ale PODWYŻSZONA DZIESIĘCIOKROTNIE
@@ -93,8 +93,9 @@ Organ WNOSI sprzeciw, jeżeli zmiana:
   Zweryfikowane 6 zgodnych źródeł: biznes.gov.pl (2×, oficjalne), WINB
   Wrocław (bip-e.pl, oficjalna procedura urzędowa), legalnabudowa.pl,
   budowlaneabc.gov.pl (MRiT), prawo-budowlane.info.
-□ Dalsze UŻYTKOWANIE mimo wstrzymania/sprzeciwu = odrębna, surowsza
-  konsekwencja (⚠️ dokładny wymiar niepotwierdzony w pełni w tej sesji)
+□ Niewykonanie obowiązku w terminie, dalsze UŻYTKOWANIE mimo wstrzymania albo
+  zmiana mimo sprzeciwu → decyzja NAKAZUJĄCA PRZYWRÓCENIE poprzedniego sposobu
+  użytkowania obiektu lub jego części (art. 71a ust. 4)
 ```
 
 ---
@@ -111,6 +112,10 @@ Organ WNOSI sprzeciw, jeżeli zmiana:
 > poz. 1161 — 18 miesięcy od 20.09.2026, po oświadczeniu inwestora) →
 > `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a. Parametry niżej opisują dawne WT — NIE
 > przedstawiaj ich jako stanu bieżącego bez tego zastrzeżenia.
+> ⛔ WT 2026 mają INNE parametry: budynek wielorodzinny > 4 kondygnacji — ściana 4 m, okno/drzwi
+> 5 m, balkon 3 m od granicy (§ 11 ust. 1–2); powierzchnia biologicznie czynna 30% (zabudowa
+> śródmiejska 20%), publicznie dostępny plac > 1000 m² — 35% (§ 32); produkcja/magazyn
+> > 1000 m² — nadal 30 m (§ 11 ust. 9); lokal użytkowy min. 25 m² (§ 52).
 
 ### 5. Co to jest — zjawisko, nie termin prawny
 
@@ -153,10 +158,10 @@ WEJŚCIE W ŻYCIE ETAPOWE: część od 1.04.2024, reszta od 1.08.2024
   □ Publicznie dostępne place >1000 m² → co najmniej 20% teren
     biologicznie czynny (chyba że MPZP ustala wyższy %)
 
-⭐ MINIMALNA POWIERZCHNIA LOKALU UŻYTKOWEGO (⚠️ status jako PROJEKT,
-  nie potwierdzone czy weszło w życie — zweryfikuj): proponowane 25 m²
-  dla lokali użytkowych NA WYŻSZYCH kondygnacjach (nie parter/1. piętro
-  z bezpośrednim dostępem z zewnątrz) — cel: przeciwdziałanie budowaniu
+⭐ MINIMALNA POWIERZCHNIA LOKALU UŻYTKOWEGO — OBOWIĄZUJE: 25 m² powierzchni
+  użytkowej (§ 56a dawnych WT; § 52 WT 2026); mniejszy lokal tylko na
+  pierwszej lub drugiej kondygnacji nadziemnej z bezpośrednim dostępem
+  z zewnątrz; wyłączenia — ust. 3 — cel: przeciwdziałanie budowaniu
   małych lokali "użytkowych" faktycznie wykorzystywanych jako mieszkalne
 ```
 
@@ -178,16 +183,19 @@ rygorystycznie).
 BEZ POZWOLENIA I BEZ ZGŁOSZENIA (przykłady, katalog szerszy — sprawdź
   pełną listę art. 29 ust. 1-4 na ISAP):
   □ Altany działkowe, obiekty gospodarcze na działkach ROD
-  □ Boiska szkolne, przydomowe, place zabaw
-  □ Niektóre OGRODZENIA (do określonej wysokości)
-  □ Przyłącza (elektroenergetyczne, wodociągowe, kanalizacyjne, gazowe,
-    cieplne, telekomunikacyjne)
+  □ OGRODZENIA o wysokości do 2,20 m (art. 29 ust. 2 pkt 20)
 
 WYMAGA WYŁĄCZNIE ZGŁOSZENIA (nie pozwolenia):
+  □ Boiska szkolne, boiska, korty i bieżnie do sportu lub rekreacji
+    (art. 29 ust. 1 pkt 20)
+  □ OGRODZENIA powyżej 2,20 m (ust. 1 pkt 21)
+  □ Przyłącza (ust. 1 pkt 23) — zgłoszenie ALBO, bez zgłoszenia, plan
+    sytuacyjny i przepisy energetyczne/wodociągowe (art. 29a)
   □ DOMY JEDNORODZINNE WOLNOSTOJĄCE o powierzchni zabudowy DO 70 m²
     (reforma 2022, tzw. "budowa bez pozwolenia") — WARUNKI DODATKOWE:
     obszar oddziaływania mieszczący się w CAŁOŚCI na działce
-    inwestora, budowa na WŁASNY UŻYTEK (nie komercyjny), projekt
+    inwestora, najwyżej 2 kondygnacje, budowa na WŁASNE POTRZEBY
+    MIESZKANIOWE (oświadczenie inwestora — art. 30 ust. 2a), projekt
     budowlany i projekt techniczny WCIĄŻ WYMAGANE (art. 42 ust. 1 pkt 1
     lit. b); kierownik budowy NIE jest obowiązkowy — art. 42 ust. 1 pkt 2
     lit. b obejmuje art. 29 ust. 1 pkt 1 i 1b, ale nie pkt 1a
@@ -288,28 +296,29 @@ OBOWIĄZKOWE UJAWNIENIE (od 1.01.2018): OSZP MUSZĄ być ujawnione w
 ### 13. Zakazy na obszarach OSZP (art. 77 ustawy Prawo wodne)
 
 ```
-ZAKAZ, m.in.:
-  □ Lokalizowania NOWYCH przedsięwzięć MOGĄCYCH ZNACZĄCO oddziaływać
-    na środowisko
+ZAKAZ (art. 77 ust. 1 pkt 3):
   □ GROMADZENIA ŚCIEKÓW (np. szamba), NAWOZÓW naturalnych, ŚRODKÓW
     CHEMICZNYCH i innych substancji MOGĄCYCH ZANIECZYŚCIĆ wody
   □ PRZETWARZANIA/SKŁADOWANIA odpadów
   □ LOKALIZOWANIA nowych CMENTARZY
-  □ Wykonywania ROBÓT/CZYNNOŚCI utrudniających ochronę przed powodzią
-    lub zwiększających zagrożenie powodziowe, w tym: budowa OBIEKTÓW
-    BUDOWLANYCH (z wyjątkiem dróg rowerowych), SADZENIE drzew/krzewów
-    (z wyjątkiem plantacji wiklinowych/roślinności wzmacniającej brzegi),
-    ZMIANA UKSZTAŁTOWANIA terenu, SKŁADOWANIE materiałów
+NIE ZAKAZ, LECZ POZWOLENIE WODNOPRAWNE (art. 390 ust. 1 pkt 1):
+  □ lokalizowanie na OSZP nowych OBIEKTÓW BUDOWLANYCH oraz nowych
+    przedsięwzięć mogących znacząco oddziaływać na środowisko
+
+ODRĘBNIE — WAŁY PRZECIWPOWODZIOWE (art. 176 ust. 1 pkt 5): zakaz wykonywania
+  obiektów budowlanych, studni, dołów i rowów bliżej niż 50 m od stopy wału
 ```
 
 ### 14. Procedura zwolnienia z zakazu
 
 ```
 □ ORGAN: Wody Polskie (Regionalny Zarząd Gospodarki Wodnej)
-□ DECYZJA ZWALNIAJĄCA wymagana PRZED złożeniem wniosku o pozwolenie
-  wodnoprawne (dla nowych obiektów budowlanych/przedsięwzięć znacząco
-  oddziałujących)
-□ Organ ODMÓWI zwolnienia, jeśli planowana zabudowa:
+□ ZWOLNIENIE Z ZAKAZU (art. 77 ust. 3) — dotyczy tylko zakazów z ust. 1 pkt 3
+  (ścieki, nawozy, chemikalia, odpady; cmentarze — art. 77 ust. 7);
+  przesłanka: brak zagrożenia dla jakości wód przy powodzi
+□ NOWA ZABUDOWA — inna ścieżka: UZGODNIENIE projektu planu/WZ/lokalizacji
+  z Wodami Polskimi (art. 166 ust. 2) i POZWOLENIE WODNOPRAWNE (art. 390)
+□ Organ ODMÓWI UZGODNIENIA (art. 166 ust. 10), jeśli planowana zabudowa:
   □ NARUSZA plan gospodarowania wodami na obszarze dorzecza
   □ NARUSZA plan zarządzania ryzykiem powodziowym
   □ Stanowi zagrożenie dla zdrowia ludzi/środowiska/zabytków
@@ -334,8 +343,8 @@ teren może być OSZP nawet jeśli plan tego wprost nie precyzuje.
   pozwolenia (sprawdź czy wiąże się z robotami budowlanymi objętymi
   obowiązkiem pozwolenia)?
 □ PATODEWELOPERKA: czy inwestycja WIELORODZINNA >4 kondygnacje spełnia
-  NOWE wymogi odległości (5 m, nie 3-4 m) i terenu biologicznie
-  czynnego (25%/20%)?
+  wymogi odległości i terenu biologicznie czynnego WŁAŚCIWYCH WT
+  (dawne: 5 m, 25%/20%; WT 2026: 4 m ściana / 5 m okno, 30%/20%/35%)?
 □ WT PO 19.09.2026: które WT stosuje projekt — dawne (art. 102a–102c
   PrBud, oświadczenie inwestora, 18 mies.) czy nowe rozporządzenie
   (Dz.U. 2026 poz. 1579, od 1.12.2026; § 394 dla spraw wcześniejszych)?
@@ -346,8 +355,9 @@ teren może być OSZP nawet jeśli plan tego wprost nie precyzuje.
   jeśli nie, sprawdź normy operatora + rozporządzenie ws. warunków
   technicznych
 □ STREFA POWODZIOWA: czy działka leży w OSZP (sprawdź mapy zagrożenia
-  powodziowego niezależnie od MPZP) — jeśli tak, czy uzyskano decyzję
-  zwalniającą PRZED pozwoleniem wodnoprawnym?
+  powodziowego niezależnie od MPZP) — jeśli tak, czy uzgodniono
+  zabudowę z Wodami Polskimi (art. 166) i uzyskano pozwolenie wodnoprawne
+  (art. 390)?
 ```
 
 ---

@@ -25,17 +25,24 @@ niewystępujące — wymaga UCZCIWEGO wyjaśnienia terminologicznego.
   "samooskarżenie" jako TAKA — to POTOCZNE określenie, które w
   ZALEŻNOŚCI od kontekstu odnosi się do JEDNEJ z poniższych,
   RZECZYWIŚCIE istniejących instytucji:
-  1) CZYNNY ŻAL (art. 15 KK / art. 16-16a KKS) — dobrowolne
-     ZAWIADOMIENIE organu O WŁASNYM czynie zabronionym, PRZED jego
-     wykryciem — patrz sekcje 1-2 niżej
+  1) CZYNNY ŻAL — dwa różne mechanizmy (sekcje 1-2 niżej):
+     art. 16 KKS — ZAWIADOMIENIE organu O WŁASNYM czynie SKARBOWYM
+     przed jego udokumentowaniem; art. 15 KK — dobrowolne ODSTĄPIENIE
+     od usiłowania lub zapobieżenie skutkowi, BEZ zawiadamiania organu
   2) PRZYZNANIE SIĘ DO WINY w toku JUŻ TOCZĄCEGO się postępowania —
      element FAKTYCZNY, brany pod uwagę przy wymiarze kary (art. 53
-     §2 KK — właściwości i warunki osobiste sprawcy, jego zachowanie
+     §2b pkt 8 KK — dobrowolne UJAWNIENIE własnego przestępstwa organowi
+     ścigania jest ustawową okolicznością ŁAGODZĄCĄ; §2 — właściwości i warunki osobiste sprawcy, jego zachowanie
      PO popełnieniu czynu), ale NIE ODRĘBNA instytucja proceduralna
   3) DOBROWOLNE PODDANIE SIĘ KARZE (art. 335/387 KPK) — MECHANIZM
      KONSENSUALNY zakończenia postępowania JUŻ WSZCZĘTEGO, gdzie
      akceptacja odpowiedzialności jest ELEMENTEM ugody z organem —
-     patrz sekcja 3-4 niżej
+     patrz `mod-dobrowolne-poddanie-sie-karze-KPK.md`; w sprawach
+     SKARBOWYCH odrębna instytucja: dobrowolne poddanie się
+     odpowiedzialności (art. 17-18 KKS) — zezwolenie sądu po zapłacie
+     należności, kwoty grzywny i kosztów, bez wpisu do KRK; wyłączone,
+     gdy przestępstwo skarbowe zagrożone jest karą ograniczenia lub
+     pozbawienia wolności
 
 ⭐ KLUCZOWA RÓŻNICA: czynny żal działa PRZED wykryciem czynu przez
 organy (PREWENCYJNIE, można UNIKNĄĆ kary CAŁKOWICIE) — dobrowolne
@@ -63,6 +70,8 @@ lub PRZYSPIESZENIE, nie o CAŁKOWITE uniknięcie odpowiedzialności)
   już do DOKONANIA innego, odrębnego przestępstwa (np. przy nieudanym
   zabójstwie sprawca ZDĄŻYŁ spowodować uszczerbek na zdrowiu PRZED
   odstąpieniem) — za TO odrębne przestępstwo sprawca NADAL odpowiada
+□ NIESKUTECZNE staranie o zapobieżenie skutkowi (art. 15 §2 KK) → sąd
+  MOŻE zastosować nadzwyczajne złagodzenie kary
 □ ✅ **art. 17 KK — ZWERYFIKOWANE (2026-08-18, F-26):** analogiczna
   instytucja dla PRZYGOTOWANIA. **§1:** nie podlega karze za przygotowanie,
   kto DOBROWOLNIE od niego odstąpił, w szczególności zniszczył
@@ -193,7 +202,8 @@ TYLKO CZĘŚCIĄ wymogu, NIE całością
   jeśli DOTYCZY — patrz zastrzeżenie WYŻEJ)
 □ Art. 16 KKS MOŻE być PODSTAWĄ apelacji — jeśli SĄD I instancji
   BŁĘDNIE nie uwzględnił skuteczności czynnego żalu; W OSTATECZNOŚCI
-  możliwa SKARGA kasacyjna
+  możliwa KASACJA (art. 519 KPK; na korzyść tylko przy karze pozbawienia
+  wolności bez zawieszenia, chyba że uchybienie z art. 439 — art. 523 KPK)
 □ ⭐ WYŁĄCZENIE zakresowe: PRZEPISEM tym NIE SĄ objęte zachowania z
   art. 79 ustawy o RACHUNKOWOŚCI — TE NIE SĄ ani przestępstwami
   skarbowymi, ani wykroczeniami skarbowymi (KKS dotyczy WYŁĄCZNIE

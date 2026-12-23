@@ -41,7 +41,7 @@ transgraniczne" — rozróżnij od razu przy intake:
   kredytów bankowych... (Dz.U. 2025 poz. 973) — weszła w życie 24.07.2025
 - Rama UE: Rozporządzenie (UE) 2019/452 ustanawiające ramy monitorowania
   bezpośrednich inwestycji zagranicznych w Unii — ⚠️ zweryfikuj aktualne
-  brzmienie, rama unijna bywa nowelizowana
+  brzmienie; zastąpi je rozporządzenie (UE) 2026/1386, stosowane od 17.01.2028 (inwestycje ukończone lub monitorowane w tym dniu: nadal 2019/452, art. 30)
 
 **⚠️ Ustawa była wielokrotnie nowelizowana pod presją wydarzeń (COVID-19,
 wojna w Ukrainie) — ZAWSZE weryfikuj aktualny t.j. w ELI (RZĄD 1) przed sprawą.**
@@ -51,25 +51,30 @@ wojna w Ukrainie) — ZAWSZE weryfikuj aktualny t.j. w ELI (RZĄD 1) przed spraw
 ```
 MECHANIZM 1 — PODSTAWOWY (od 2015, stały):
   Zakres: zamknięta lista KONKRETNYCH podmiotów o znaczeniu strategicznym
-  dla państwa, publikowana w rozporządzeniu Rady Ministrów (coroczna
-  aktualizacja "wykazu podmiotów podlegających ochronie" — sprawdź
-  najnowsze rozporządzenie w ISAP, zmienia się co roku).
-  Kontrola: każde nabycie znaczącego uczestnictwa (≥20% głosów/udziału w
-  zyskach) lub dominacji nad podmiotem z wykazu wymaga zgody organu kontroli
+  dla państwa, publikowana w rozporządzeniu Rady Ministrów (art. 4 ust. 2: „może określić”;
+  sprawdź najnowsze rozporządzenie w ISAP, w praktyce zmieniane).
+  Kontrola: każde nabycie ISTOTNEGO uczestnictwa (od 20% głosów albo udziału
+  kapitałowego w spółce osobowej; NIE udziału w zyskach) lub dominacji nad
+  podmiotem z wykazu wymaga UPRZEDNIEGO ZAWIADOMIENIA i braku SPRZECIWU organu
+  (decyzja do 90 dni, art. 9 ust. 5; do tego czasu nie wolno dokonać czynności)
   — niezależnie od pochodzenia inwestora (dotyczy też inwestorów krajowych).
 
 MECHANIZM 2 — ART. 12a-12k (wprowadzony 24.07.2020 jako reakcja na COVID-19,
 przedłużany, USTAWĄ Z 9.07.2025 UCZYNIONY BEZTERMINOWYM od 24.07.2025):
   Zakres: SZERSZY krąg "podmiotów objętych ochroną" (sektory wrażliwe —
   sprawdź aktualną definicję w art. 12d), ale WYŁĄCZNIE inwestycje przez
-  podmioty SPOZA UE/EOG/OECD.
+  podmioty SPOZA UE/EOG/OECD: brak obywatelstwa albo siedziby od co najmniej
+  2 lat (art. 12a ust. 1); także spółki od nich zależne i oddziały (art. 12e
+  ust. 4); przy obejściu prawa przez podmiot z UE — postępowanie z urzędu
+  (art. 12e ust. 2). Podmiot chroniony: przychód w RP ponad 10 mln EUR w jednym
+  z 2 ostatnich lat (art. 12d ust. 4).
   Cel wprost w ustawie: ochrona porządku publicznego, bezpieczeństwa
   publicznego lub zdrowia publicznego (art. 52 ust. 1 i art. 65 ust. 1 TFUE).
-  ⚠️ ZMIANA 2025: nowelizacja z 9.07.2025 usunęła Prezesa UOKiK z roli
-  nadzorczej w tym mechanizmie (wcześniej opiniował) — sprawdź aktualny
-  organ kontroli w ISAP, nie zakładaj UOKiK z pamięci.
+  ⚠️ ZMIANA 2025: nowelizacja z 9.07.2025 odebrała Prezesowi UOKiK rolę
+  organu kontroli w tym mechanizmie — organem jest MINISTER WŁAŚCIWY DO SPRAW
+  GOSPODARKI (art. 12c ust. 1 pkt 4).
   Wyjątek: nabycie/dominacja przez Skarb Państwa (poza nabyciem pośrednim)
-  — art. 2a — mechanizmu tego się NIE stosuje.
+  — art. 2a — NIE stosuje się OBU mechanizmów (art. 5–12k, 15–16b).
 ```
 
 ### Procedura (intake)
@@ -80,12 +85,17 @@ przedłużany, USTAWĄ Z 9.07.2025 UCZYNIONY BEZTERMINOWYM od 24.07.2025):
   rok) — MECHANIZM 1?
 □ Czy podmiot docelowy mieści się w szerszej definicji "podmiotu objętego
   ochroną" wg art. 12d — MECHANIZM 2 (tylko inwestorzy spoza UE/EOG/OECD)?
-□ Próg: czy transakcja osiąga 20% głosów/udziału w zyskach (znaczące
-  uczestnictwo) lub dominację?
-□ Organ kontroli właściwy dla danego podmiotu (zależny od sektora —
-  sprawdź w rozporządzeniu, nie zakładaj jednego organu dla wszystkich)
-□ Zgłoszenie PRZED dokonaniem inwestycji — brak zgody = nieważność
-  czynności prawnej (sprawdź aktualną sankcję w ELI (RZĄD 1))
+□ Próg: czy transakcja osiąga 20% głosów lub udziału kapitałowego (oba
+  mechanizmy; w MECHANIZMIE 2 także 20% udziału w zyskach) lub dominację?
+□ Organ kontroli właściwy dla danego podmiotu — MECHANIZM 1: wg
+  rozporządzenia minister ds. aktywów państwowych, MON albo minister ds.
+  gospodarki morskiej (art. 3 ust. 1 pkt 6); MECHANIZM 2: zawsze minister
+  ds. gospodarki
+□ Zawiadomienie PRZED zawarciem umowy zobowiązującej do nabycia — brak
+  zawiadomienia albo działanie mimo sprzeciwu = nieważność (art. 12 ust. 1,
+  art. 12k ust. 1) i kara: grzywna do 100 mln zł (M1, art. 15) albo 50 mln zł
+  (M2, art. 16a) lub 6 miesięcy–5 lat więzienia. Czas w M2: 30 dni roboczych
+  + do 120 dni postępowania kontrolnego (art. 12h ust. 5 i 8)
 ```
 
 ### ⭐ PRZYKŁAD ROBOCZY (dodany 2026-07-18): INWESTOR ROSYJSKI W PRZEMYŚLE ZBROJENIOWYM
@@ -99,15 +109,16 @@ KROK 1 — Czy podmiot zbrojeniowy figuruje na WYKAZIE (rozporządzenie RM)?
   i pokrewne) TYPOWO figurują na wykazie MECHANIZMU 1 jako podmioty o
   znaczeniu strategicznym — sprawdź AKTUALNY wykaz na dany rok, nie
   zakładaj z pamięci które konkretnie spółki są wpisane.
-  → Jeśli TAK: KAŻDE nabycie ≥20% głosów/udziału w zyskach lub dominacji
-    wymaga zgody organu kontroli — NIEZALEŻNIE od tego, skąd pochodzi
+  → Jeśli TAK: KAŻDE nabycie ≥20% głosów lub dominacji wymaga zawiadomienia
+    organu kontroli i braku sprzeciwu — NIEZALEŻNIE od tego, skąd pochodzi
     inwestor (dotyczy też inwestorów z UE, nie tylko Rosji).
 
 KROK 2 — Inwestor rosyjski = ZAWSZE "spoza UE/EOG/OECD" → MECHANIZM 2
-  stosuje się DODATKOWO (niezależnie od wyniku Kroku 1), jeśli podmiot
+  stosuje się, gdy podmiotu NIE MA na wykazie z Kroku 1 (art. 12a ust. 2:
+  mechanizmy się wykluczają), a podmiot
   docelowy mieści się w SZERSZEJ definicji "podmiotu objętego ochroną"
-  (art. 12d) — sektory wrażliwe, prawdopodobnie obejmujące obronność/
-  bezpieczeństwo wprost.
+  (art. 12d ust. 3 pkt 7 — wytwarzanie i obrót bronią, amunicją, materiałami
+  wybuchowymi i technologią wojskową wprost).
 
 KROK 3 — WARSTWA DODATKOWA, NIEZALEŻNA OD USTAWY O KONTROLI INWESTYCJI:
   SANKCJE UE wobec Rosji (kolejne "pakiety sankcyjne", np. 16. pakiet
@@ -131,8 +142,8 @@ KROK 4 — OBOWIĄZKI ŁAŃCUCHA DOSTAW (kontekst dodatkowy, nie sama
   transakcji w tym sektorze, niezależnie od samej kontroli inwestycji.
 
 WNIOSEK PRAKTYCZNY: przy transakcji z udziałem podmiotu rosyjskiego w
-sektorze zbrojeniowym w Polsce — ZAWSZE sprawdź WSZYSTKIE CZTERY warstwy
-łącznie (Mechanizm 1 + Mechanizm 2 + sankcje UE + compliance łańcucha
+sektorze zbrojeniowym w Polsce — ZAWSZE sprawdź WSZYSTKIE warstwy
+łącznie (Mechanizm 1 ALBO Mechanizm 2 + sankcje UE + compliance łańcucha
 dostaw), nie tylko jedną z nich. Prawdopodobieństwo, że transakcja
 zostanie ZABLOKOWANA na którymś etapie jest bardzo wysokie — praktyczna
 rekomendacja dla klienta: taka transakcja jest w obecnych warunkach
@@ -195,7 +206,7 @@ ROZSZERZENIE ORZECZNICZE (⚠️ istotne dla spraw z sektora energetycznego):
   Wyrok TSUE C-741/19 Komstroy (2.09.2021): analogiczna niezgodność z
     prawem UE dotyczy arbitrażu na podstawie Traktatu Karty Energetycznej
     (ECT) w relacjach intra-UE — z tych samych przyczyn co Achmea.
-  Wyrok TSUE C-109/20 PL Holdings (27.10.2021): niedopuszczalny jest też
+  Wyrok TSUE C-109/20 PL Holdings (26.10.2021): niedopuszczalny jest też
     arbitraż intra-UE oparty na AD HOC zgodzie stron (nie na klauzuli
     traktatowej) — wyrok KORZYSTNY DLA POLSKI jako pozwanej.
 ```
