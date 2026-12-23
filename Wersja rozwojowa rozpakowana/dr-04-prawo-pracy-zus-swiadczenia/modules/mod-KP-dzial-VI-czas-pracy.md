@@ -47,7 +47,8 @@ pracowników mogą mieć różne "doby pracownicze").
 
 **System równoważnego czasu pracy:** dobowy wymiar może być WYDŁUŻONY
 (nawet do 12, a w niektórych systemach do 24 godzin) w zamian za
-dodatkowe dni wolne lub krótsze inne dni robocze — łączny czas pracy
+dodatkowe dni wolne lub krótsze inne dni robocze, w okresie rozliczeniowym co do zasady
+do 1 miesiąca (art. 135–137; dłuższy: art. 135 § 2–3 i art. 129 § 2) — łączny czas pracy
 w okresie rozliczeniowym musi pozostać zgodny z normami art. 129.
 
 ---
@@ -87,6 +88,8 @@ nadliczbowych.
    ZAKOŃCZENIU okresu rozliczeniowego (praca >40h w danym tygodniu
    NIE zawsze jest nadgodziną — zależy od bilansu całego okresu)
 ```
+Niepełny etat: godziny ponad wymiar z umowy dają dodatek dopiero po przekroczeniu liczby godzin
+ustalonej w umowie o pracę (art. 151 § 5).
 
 ⚠️ **Zasada zapobiegania podwójnemu naliczeniu:** przekroczenie obu norm
 w tym samym okresie NIE skutkuje naliczeniem dwóch dodatków za te same
@@ -154,6 +157,13 @@ BEZ WNIOSKU pracownika (z inicjatywy pracodawcy) — czas wolny w wymiarze
   wolnego), udzielany W TYM SAMYM okresie rozliczeniowym
 ```
 
+⚠️ **Bez wynagrodzenia i dodatku (art. 151⁴):** pracownicy zarządzający zakładem w imieniu
+pracodawcy i kierownicy wyodrębnionych komórek za pracę w razie konieczności poza normalnymi
+godzinami; kierownikom komórek należą się za niedzielę i święto, jeżeli nie dostali dnia wolnego.
+
+**Praca w dniu wolnym z pięciodniowego tygodnia (np. w sobotę):** inny DZIEŃ WOLNY do końca okresu
+rozliczeniowego, w terminie uzgodnionym z pracownikiem (art. 151³).
+
 Pracownikom pracującym STALE poza zakładem pracy wynagrodzenie z dodatkiem za
 nadgodziny można zastąpić RYCZAŁTEM (art. 151¹ §4). Art. 151⁵ dotyczy DYŻURU:
 nie wlicza się do czasu pracy, jeżeli pracownik nie pracował; poza dyżurem domowym
@@ -180,7 +190,8 @@ pracownicze.md`).
   3 h na dobę lub 1/4 czasu pracy w okresie rozliczeniowym (§2).
 - Dodatek nocny: 20% stawki godzinowej z minimalnego wynagrodzenia (art. 151⁸ §1).
 - Niedziela: dzień wolny w 6 dni przed lub po, inaczej do końca okresu rozliczeniowego, a w
-  braku — dodatek 100% za godzinę; święto: dzień wolny w okresie rozliczeniowym (art. 151¹¹).
+  braku — dodatek 100% za godzinę; święto: dzień wolny w okresie rozliczeniowym, w braku — też
+  dodatek 100% (art. 151¹¹ § 1–3).
 
 ---
 
@@ -217,8 +228,8 @@ pracownicze.md`).
 - **`mod-ustawa-rehabilitacja-PFRON.md`** — ograniczenia nadgodzin dla
   pracowników z niepełnosprawnością.
 - **`mod-ustawa-PIP-inspekcja-pracy.md`** — kontrola PIP w zakresie
-  czasu pracy; podwyższone kary (do 90 000 zł) po reformie 2026 za
-  naruszenia przepisów o czasie pracy.
+  czasu pracy; grzywna za naruszenie przepisów o czasie pracy: od 2000 zł do
+  60 000 zł (art. 281 § 1 pkt 5 KP; 90 000 zł dotyczy tylko wypadku z § 2).
 
 ---
 

@@ -41,7 +41,7 @@ OD 01.01.2026: świadczenie wspierające przysługuje WSZYSTKIM z decyzją WZON
 |---|---|
 | Ustawa z dnia 7 lipca 2023 r. o świadczeniu wspierającym | t.j. Dz.U. 2026 poz. 873 |
 | Ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych | Dz.U. 2026 poz. 884 t.j. ze zm. |
-| Rozp. MRPiPS w sprawie ustalania poziomu potrzeby wsparcia | Dz.U. 2023 — weryfikuj aktualny w ELI (RZĄD 1) |
+| Rozp. MRiPS z 23.11.2023 w sprawie ustalania poziomu potrzeby wsparcia (32 czynności — § 10 ust. 2; 25 najwyższych iloczynów — § 11 ust. 11) | Dz.U. 2023 poz. 2581 |
 
 ---
 
@@ -53,7 +53,7 @@ OD 01.01.2026: świadczenie wspierające przysługuje WSZYSTKIM z decyzją WZON
 □ Czy osoba przebywa w DPS lub placówce całodobowej? → wyłączenie
 □ Jakie inne świadczenia pobiera? → sprawdź możliwość łączenia
 □ Czy opiekun pobiera świadczenie pielęgnacyjne / spec. zasiłek / zasiłek dla opiekuna? → NIE łączy się (art. 63 ust. 6)
-□ Czy decyzja WZON jest w toku odwołania? → wstrzymanie świadczenia
+□ Czy decyzja WZON jest w toku odwołania do sądu? → 3 miesiące na wniosek do ZUS liczą się od uprawomocnienia (art. 26 ust. 4)
 □ Aktualny stan sprawy: WZON / ZUS / odwołanie do sądu pracy i ubezpieczeń społecznych (od decyzji WZON albo ZUS)?
 ```
 
@@ -69,16 +69,21 @@ ETAP 1 — Ustalenie poziomu potrzeby wsparcia (organ: WZON):
      + kwestionariusz samooceny + dokumentacja medyczna
   2. WZON przeprowadza ocenę funkcjonalną (25 najwyższych wyników z 32 czynności)
   3. Decyzja WZON ustalająca poziom potrzeby wsparcia w skali 0–100 pkt (świadczenie od 70)
-  4. Odwołanie od decyzji WZON → sąd pracy i ubezpieczeń społecznych (art. 6c ust. 8 ustawy
-     o rehabilitacji); wnosi się do WZON w terminie miesiąca od doręczenia (art. 477^9 § 1 KPC).
+  4. NAJPIERW wniosek o ponowne rozpatrzenie sprawy do WZON — 14 DNI od doręczenia (art. 6b^5
+     ust. 5 ustawy o rehabilitacji); bez niego decyzja staje się ostateczna
+  5. Odwołanie od decyzji WZON → sąd rejonowy — sąd pracy i ubezpieczeń społecznych (art. 6c ust. 8
+     ustawy o rehabilitacji; art. 477^8 § 2 pkt 4a KPC); wnosi się do WZON w terminie miesiąca od doręczenia (art. 477^9 § 1 KPC).
      NIE SKO ani WSA: decyzja WZON nie podlega kontroli sądów administracyjnych.
 
 ETAP 2 — Przyznanie świadczenia (organ: ZUS):
-  1. Wniosek do ZUS (PUE ZUS) na podstawie ostatecznej decyzji WZON
+  1. Wniosek do ZUS wyłącznie elektronicznie (profil ZUS, bank, portal ministra — art. 11 ust. 1),
+     najwcześniej w miesiącu, w którym decyzja WZON stała się ostateczna (art. 9 ust. 2)
      ⚠️ Złóż w terminie 3 miesięcy od wydania decyzji WZON → wyrównanie od miesiąca
         złożenia wniosku do WZON (art. 26 ust. 2); po odwołaniu do sądu 3 miesiące liczy się
         od uprawomocnienia się decyzji WZON (art. 26 ust. 4)
-  2. ZUS wydaje decyzję o przyznaniu świadczenia
+  2. Przyznanie nie wymaga decyzji — ZUS umieszcza informację na profilu; decyzję wydaje przy odmowie,
+     uchyleniu lub zmianie prawa i świadczeniu nienależnie pobranym (art. 13 ust. 1, 2 i 4); pisma uznaje
+     się za doręczone po 14 dniach od umieszczenia na profilu (art. 13 ust. 6)
   3. Odwołanie od decyzji ZUS → SO (wydział pracy i ubezpieczeń) — termin 1 miesiąc
 ```
 
@@ -112,8 +117,11 @@ Poziom potrzeby wsparcia = suma 25 NAJWYŻSZYCH iloczynów spośród 32 czynnoś
 □ Czy ocena odzwierciedla realne ograniczenia funkcjonalne?
 □ Czy dokumentacja medyczna była kompletna przy ocenie?
 
-ODWOŁANIE (od decyzji WZON ustalającej poziom potrzeby wsparcia):
-  → Do sądu pracy i ubezpieczeń społecznych — art. 6c ust. 8 ustawy o rehabilitacji
+KROK 1 — wniosek o PONOWNE ROZPATRZENIE do WZON w 14 DNI od doręczenia decyzji
+  (art. 6b^5 ust. 5 ustawy o rehabilitacji)
+
+KROK 2 — ODWOŁANIE (od decyzji WZON ustalającej poziom potrzeby wsparcia):
+  → Do sądu REJONOWEGO (sąd pracy i ubezpieczeń społecznych; art. 477^8 § 2 pkt 4a KPC) — art. 6c ust. 8 ustawy o rehabilitacji
     (t.j. Dz.U. 2026 poz. 884)
   → Wnosi się na piśmie do WZON (albo do protokołu) w terminie MIESIĄCA od doręczenia
     — art. 477^9 § 1 KPC (t.j. Dz.U. 2026 poz. 468); WZON w 30 dni przekazuje akta
@@ -198,7 +206,9 @@ Cechy świadczenia:
   □ Niezależne od dochodu — brak kryterium dochodowego
   □ Nie podlega podatkowi dochodowemu
   □ Nie może być zajęte przez komornika
-  □ Maksymalny czas przyznanego świadczenia: 7 lat (weryfikuj aktualne przepisy)
+  □ Czas: jak ważność decyzji WZON — na okres orzeczenia o niepełnosprawności, najwyżej 7 lat
+    (art. 6b^5 ust. 3 ustawy o rehabilitacji; art. 26 ust. 5); kolejny wniosek do WZON najwcześniej
+    3 miesiące przed upływem ważności (art. 6b^3 ust. 2)
 ```
 
 ---
@@ -238,7 +248,7 @@ Złożenie po 3 miesiącach:
 1. Przed złożeniem wniosku do WZON — kompletna dokumentacja medyczna wszystkich schorzeń, w tym współistniejących.
 2. Kwestionariusz samooceny — opisuj REALNE trudności w każdej czynności, nie idealne możliwości.
 3. Po decyzji WZON — złóż wniosek do ZUS w ciągu 3 miesięcy (kluczowy termin na wyrównanie).
-4. Przy zaniżonej punktacji — sprawdź tabelę w decyzji: czy uwzględniono wszystkie 25 najwyższych wyników? Odwołanie do sądu pracy i ubezpieczeń społecznych, składane w WZON w terminie miesiąca.
+4. Przy zaniżonej punktacji — sprawdź tabelę w decyzji: czy uwzględniono wszystkie 25 najwyższych wyników? Najpierw wniosek o ponowne rozpatrzenie do WZON w 14 dni, potem odwołanie do sądu rejonowego (pracy i ubezpieczeń społecznych), składane w WZON w terminie miesiąca.
 5. 1 punkt różnicy może oznaczać skok progu = kilkaset zł więcej miesięcznie — warto odwoływać.
 
 ### Ryzyka
@@ -246,7 +256,7 @@ Złożenie po 3 miesiącach:
 | Ryzyko | Opis | Działanie zaradcze |
 |---|---|---|
 | Upływ 3 miesięcy bez wniosku do ZUS | Utrata wyrównania wstecznego | Złóż wniosek do ZUS natychmiast po decyzji WZON |
-| Zaniżona punktacja | Niższe świadczenie przez 7 lat | Odwołanie do sądu pracy (przez WZON, 1 miesiąc) + kompletna dokumentacja |
+| Zaniżona punktacja | Niższe świadczenie do 7 lat | Ponowne rozpatrzenie w WZON (14 dni), potem odwołanie do sądu (przez WZON, 1 miesiąc) + kompletna dokumentacja |
 | Pominięte schorzenia | Zaniżony wynik | Uzupełnij dokumentację przed wnioskiem |
 | Zmiana przepisów | Progi punktowe / kwoty / czas świadczenia w trakcie zmian | Weryfikuj aktualny stan ustawy w ELI (RZĄD 1) |
 

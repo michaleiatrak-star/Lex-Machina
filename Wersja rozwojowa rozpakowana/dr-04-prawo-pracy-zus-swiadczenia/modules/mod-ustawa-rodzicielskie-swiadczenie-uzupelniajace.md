@@ -21,7 +21,7 @@ Emerytury i najniższa emerytura → `mod-SUS-ZUS-ubezpieczenia-spoleczne.md`; r
 | art. 3 ust. 6–9 | nie przysługuje: areszt, kara pozbawienia wolności (poza dozorem elektronicznym), emerytura / renta co najmniej w wysokości najniższej emerytury |
 | art. 4 | wniosek do **ZUS** (KRUS przy okresach rolniczych); oświadczenia o urodzeniu, wychowaniu, przerwach, dochodach — pod rygorem odpowiedzialności karnej (klauzula) |
 | art. 5 ust. 1–3 | decyzja **Prezesa ZUS** (albo Prezesa KRUS) — świadczenie uznaniowe („może przyznać”) |
-| art. 5 ust. 4 | środek: **wniosek o ponowne rozpatrzenie sprawy** do Prezesa ZUS / KRUS (jak od decyzji ministra), potem skarga do WSA |
+| art. 5 ust. 4 | środek: **wniosek o ponowne rozpatrzenie sprawy** do Prezesa ZUS / KRUS (jak od decyzji ministra) albo od razu skarga do WSA (art. 52 § 3 PPSA) |
 | art. 6 ust. 1 | braki → wezwanie, min. 7 dni, pod rygorem odmowy |
 | art. 7 ust. 1–2 | wysokość **do najniższej emerytury**; przy niższej emeryturze / rencie — dopełnienie do najniższej |
 | art. 7 ust. 3 | prawo od 1. dnia miesiąca wydania decyzji (bez wyrównania wstecz) |
@@ -31,7 +31,7 @@ Emerytury i najniższa emerytura → `mod-SUS-ZUS-ubezpieczenia-spoleczne.md`; r
 
 ## Ścieżka sporu
 
-1. Odmowa przyznania (Prezes ZUS / KRUS) → wniosek o ponowne rozpatrzenie, 14 dni (art. 5 ust. 4 RSU, art. 127 § 3, 129 § 1–2 KPA t.j. Dz.U. 2025 poz. 1691) → skarga do WSA, 30 dni (art. 53 § 1 PPSA t.j. Dz.U. 2026 poz. 143; zm. po t.j.: 2026/846 od 2026-06-26 — w art. 53 § 1 tylko odesłanie do art. 3 § 2 pkt 4b).
+1. Odmowa przyznania (Prezes ZUS / KRUS) → wniosek o ponowne rozpatrzenie, 14 dni (art. 5 ust. 4 RSU, art. 127 § 3, 129 § 1–2 KPA t.j. Dz.U. 2025 poz. 1691) → skarga do WSA, 30 dni, także od razu od pierwszej decyzji, bez wniosku o ponowne rozpatrzenie (art. 52 § 3 i art. 53 § 1 PPSA t.j. Dz.U. 2026 poz. 143; zm. po t.j.: 2026/846 od 2026-06-26 — w art. 53 § 1 tylko odesłanie do art. 3 § 2 pkt 4b).
 2. Ustanie prawa, wysokość, zwrot (organ rentowy) → odwołanie do sądu ubezpieczeń społecznych, 1 miesiąc, przez organ (art. 11 ust. 2 RSU, art. 477⁹ § 1 KPC t.j. Dz.U. 2026 poz. 468; zm. po t.j.: 2026/473, 2026/830, 2026/1003, 2026/1046, 2026/1296, 2026/1608 [OD 2027-01-03] — nie zmieniają art. 477⁹; art. 477⁹ § 2¹ i § 3¹ w nowym brzmieniu od 2027-01-01 (wydrukowane w t.j.)).
 
 ## Typowe spory

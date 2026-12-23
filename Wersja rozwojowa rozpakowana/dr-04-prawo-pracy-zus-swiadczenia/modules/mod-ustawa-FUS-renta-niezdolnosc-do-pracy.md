@@ -25,8 +25,9 @@ Renta socjalna (niezdolność od dzieciństwa / nauki) → `mod-ustawa-renta-soc
 | art. 14 ust. 2a–2c (do 2026-12-31) | **sprzeciw do komisji lekarskiej ZUS — 14 dni** od doręczenia orzeczenia, przez jednostkę ZUS właściwą dla zamieszkania; sprzeciw po terminie nie jest rozpatrywany, ZUS może przywrócić termin (także po odrzuceniu odwołania z art. 477⁹ § 3¹ KPC) |
 | art. 14 ust. 2d (do 2026-12-31) | zarzut wadliwości Prezesa ZUS — 14 dni od wydania orzeczenia |
 | art. 14 ust. 3 (do 2026-12-31) | orzeczenie (bez sprzeciwu) albo orzeczenie komisji — podstawa decyzji ZUS |
-| art. 57 ust. 1 | warunki łączne: (1) niezdolność; (2) wymagany staż składkowy i nieskładkowy; (3) niezdolność powstała w okresach ubezpieczenia/zrównanych z art. 57 ust. 1 pkt 3 albo **w ciągu 18 miesięcy** od ich ustania; (4) brak prawa do emerytury z FUS i niespełnianie warunków do niej |
+| art. 57 ust. 1 | warunki łączne: (1) niezdolność; (2) wymagany staż składkowy i nieskładkowy; (3) niezdolność powstała w okresach ubezpieczenia/zrównanych z art. 57 ust. 1 pkt 3 albo **w ciągu 18 miesięcy** od ich ustania; (4) nie ma ustalonego prawa do emerytury z FUS **lub** nie spełnia warunków do jej uzyskania |
 | art. 57 ust. 2 | warunek pkt 3 nie dotyczy: staż ≥20 lat (kobieta) / ≥25 lat (mężczyzna) **i** całkowita niezdolność |
+| art. 57a | warunek stażu (pkt 2) **nie jest wymagany**, gdy niezdolność spowodował wypadek w drodze do pracy lub z pracy |
 | art. 58 ust. 1 | wymagany staż wg wieku powstania niezdolności: do 20 lat — 1 rok; 20–22 — 2 lata; 22–25 — 3 lata; 25–30 — 4 lata; powyżej 30 — 5 lat |
 | art. 58 ust. 2 | 5 lat musi przypadać w **ostatnim dziesięcioleciu** przed wnioskiem albo przed powstaniem niezdolności (bez okresów pobierania rent, świadczenia pielęgnacyjnego itp.) |
 | art. 58 ust. 3 | młodzi: zgłoszenie do ubezpieczenia przed 18. rokiem albo w 6 mies. po nauce i ciągłość okresów (przerwy ≤6 mies.) |

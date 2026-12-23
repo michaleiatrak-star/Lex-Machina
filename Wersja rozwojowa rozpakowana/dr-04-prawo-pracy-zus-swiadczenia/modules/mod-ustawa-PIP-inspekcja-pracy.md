@@ -36,7 +36,7 @@ PIP = organ nadzoru i kontroli przestrzegania prawa pracy (BHP, czas pracy, wyna
 ```
 □ Kto składa skargę/wniosek: pracownik / pracodawca / osoba trzecia?
 □ Czego dotyczy: wynagrodzenie / BHP / czas pracy / umowa / nielegalny stosunek pracy?
-□ Czy skarga jest poufna? (art. 44 ustawy o PIP — pracodawca NIE może się dowiedzieć kto złożył)
+□ Czy skarga jest poufna? (art. 44 ust. 3 ustawy o PIP — inspektor nie ujawnia, że kontrola wynika ze skargi, chyba że skarżący wyrazi na to PISEMNĄ zgodę)
 □ Jakie działania PIP już podjęła: nakaz / mandat / wniosek o ukaranie?
 □ Czy PIP zakwestionowała umowę B2B jako stosunek pracy?
 ```
@@ -53,8 +53,9 @@ PIP = organ nadzoru i kontroli przestrzegania prawa pracy (BHP, czas pracy, wyna
 □ Mandat karny do 5 000 zł, przy recydywie do 10 000 zł (art. 96 § 1a–1b KPSW; przed 08.07.2026 —
   do 2 000 zł, przy recydywie do 5 000 zł) / wniosek o ukaranie do sądu REJONOWEGO
 □ Skarga pracownika: przyjmowana w trybie art. 44 — POUFNOŚĆ DANYCH SKARŻĄCEGO
-□ Pseudosamozatrudnienie: PIP może kwalifikować umowę B2B jako stosunek pracy
-   i nakazać zawarcie umowy o pracę
+□ Pseudosamozatrudnienie: inspektor wydaje POLECENIE (art. 11 ust. 2), a po jego
+   niewykonaniu okręgowy inspektor może STWIERDZIĆ istnienie stosunku pracy decyzją albo wnieść
+   powództwo (art. 33a ust. 3; sekcja 6.2) — nie ma „nakazu zawarcia umowy o pracę"
 ```
 
 ### Kontrola PIP — prawa i obowiązki
@@ -68,7 +69,9 @@ Godziny kontroli: bez uprzedzenia i o KAŻDEJ porze dnia i nocy — prawo pracy,
   zatrudnienia, minimalna stawka godzinowa (art. 24 ust. 1 ustawy)
 
 Prawa pracodawcy:
-  → Odwołanie od nakazu inspektora do okręgowego inspektora pracy — 7 dni (art. 34)
+  → Odwołanie od nakazu inspektora do okręgowego inspektora pracy — 7 dni od doręczenia (art. 34 ust. 5);
+    ⚠️ nakazy z art. 11 ust. 1 pkt 2–4 (zagrożenie życia/zdrowia) i pkt 7 (wypłata wynagrodzenia)
+    podlegają NATYCHMIASTOWEMU wykonaniu mimo odwołania; wstrzymać można tylko pkt 2–4 (art. 34 ust. 6)
   → Decyzja stwierdzająca stosunek pracy: odwołanie do sądu pracy (sekcja 6.2)
 ```
 
@@ -111,8 +114,10 @@ poszczególnych przepisów — sprawdź art. przejściowe w ELI (RZĄD 1) przy k
   (art. 14k i nast. Ordynacji podatkowej, mechanizm porównawczy, nie tożsamy).
 □ Jeśli późniejsza kontrola wykaże, że umowa jest faktycznie wykonywana na innych warunkach
   niż opisano we wniosku — interpretacja NIE chroni przed reklasyfikacją.
-□ Odwołanie od decyzji interpretacyjnej: na zasadach KPC (nowe art. 631–632 KPC, zmiana
-  art. 398² §2 KPC — dodanie pkt 4 dot. odwołań od decyzji art. 14b).
+□ Odwołanie od decyzji interpretacyjnej: za pośrednictwem organu, miesiąc od doręczenia, do SĄDU
+  OKRĘGOWEGO właściwego dla odwołującego się (art. 477⁷ʲ w zw. z art. 477⁷ᵇ, art. 461 § 1² i § 2⁴ KPC);
+  opłata stała 200 zł (art. 36a KSCU); skarga kasacyjna NIEDOPUSZCZALNA (art. 398² § 2 pkt 4 KPC).
+  Art. 63¹–63² KPC to co innego: powództwa okręgowego inspektora o ustalenie stosunku pracy.
 ```
 
 ### 6.2 Nowy art. 11 ust. 1 pkt 7a ustawy o PIP — decyzja
@@ -162,13 +167,19 @@ jak wskazywała poprzednia wersja)
     przedemerytalna) — TYLKO wtedy stosunek pracy jest wykonalnie
     ustalony NATYCHMIAST, mimo wniesionego odwołania
   ⭐ PRAKTYCZNA MOŻLIWOŚĆ DLA PRACODAWCY przy decyzjach Z rygorem: MOŻE
-    złożyć WNIOSEK o wstrzymanie, KTÓRY sąd rozpoznaje w **3 DNI**
+    zawrzeć w ODWOŁANIU wniosek o uchylenie rygoru albo wnieść ZAŻALENIE na
+    postanowienie o rygorze w terminie **TYGODNIA** (art. 477⁷ᶠ § 1 i 3 KPC);
+    sąd rozpoznaje je w **3 DNI**
     (termin sądu na wyznaczenie posiedzenia: **1 miesiąc**)
   ⭐ ROZRÓŻNIENIE od kwestii ZUS: NAWET przy WSTRZYMANIU wykonania
     decyzji PIP (co do stosunku pracy), ZUS ZACHOWUJE WŁASNE, NIEZALEŻNE
     uprawnienie do prowadzenia postępowań w granicach 5-letniego
-    przedawnienia składek — TO SĄ dwie ODRĘBNE ścieżki (sama decyzja
-    PIP jest DOWODEM, NIE tytułem egzekucyjnym w tym zakresie)
+    przedawnienia składek — TO SĄ dwie ODRĘBNE ścieżki. ⚠️ Decyzja
+    PIP nie jest jednak samym dowodem: od dnia WYDANIA wywołuje skutki także
+    w ubezpieczeniach społecznych, zdrowotnym i podatkach (art. 34 ust. 2j),
+    a płatnik ma 7 dni od jej ostateczności (przy odwołaniu — od
+    prawomocności orzeczenia) na zgłoszenie do ubezpieczeń
+    (art. 36 ust. 4e SUS)
   ⭐ DODATKOWA MOŻLIWOŚĆ w trakcie sporu: zabezpieczenie z art. 755⁶ KPC
     — pozwala UREGULOWAĆ obowiązki stron NA CZAS postępowania, DO
     czasu rozstrzygnięcia
@@ -189,8 +200,9 @@ jak wskazywała poprzednia wersja)
   art. 282 § 1 i 283 § 1 — od 2 000 do 60 000 zł.
 □ Postępowanie mandatowe PIP: mandat do 5000 zł (art. 96 § 1a pkt 1 KPSW),
   w razie recydywy — do 10 000 zł.
-□ Nowy obowiązek: pracodawca musi odnotować w świadectwie pracy informację o zajęciu
-  wynagrodzenia (egzekucja, w tym alimentacyjna) — sankcja do 90 000 zł za brak/obejście.
+□ Wzmianka o zajęciu wynagrodzenia w świadectwie pracy to obowiązek z art. 97 § 2 KP — ustawa 2026/473
+  go nie zmieniła. Grzywna 3 000–90 000 zł z art. 282 § 3 KP dotyczy czego innego: wypłaty wynagrodzenia
+  wyższego niż w umowie bez potrąceń alimentacyjnych pracownikowi — dłużnikowi z KRZ.
 ```
 
 ### 6.4 Pozostałe zmiany systemowe
@@ -214,11 +226,13 @@ jak wskazywała poprzednia wersja)
 ### 6.6 ✅ ZWERYFIKOWANE (2026-08-19, F-79) — Zmiany w KSCU i KPW wprowadzone przez tę samą ustawę (art. 6-7)
 
 ⭐⭐⭐ **Poprawka wcześniejszej niejasności:** flaga zakładała zmiany "w KSCU
-oraz Ordynacji podatkowej" — **PO ODCZYCIE PEŁNEGO TEKSTU (isap.sejm.gov.pl,
-orka.sejm.gov.pl, potwierdzone 3 niezależnymi źródłami legislacyjnymi):
-ORDYNACJA PODATKOWA W OGÓLE NIE JEST DOTKNIĘTA** tą ustawą — to była
-błędna przesłanka pierwotnej flagi. Ustawa zmienia zamiast tego: ustawę
-o PIP, KP, **KSCU (art. 7)**, i **KPW (art. 6)**.
+oraz Ordynacji podatkowej" — **KOREKTA 2026-12-23 — ustawa ZMIENIA Ordynację podatkową (art. 4)**: przekazanie
+do sądu odwołania od decyzji stwierdzającej stosunek pracy albo wniesienie
+powództwa przez okręgowego inspektora ZAWIESZA bieg przedawnienia zobowiązania
+podatkowego (art. 70 § 6 pkt 3a–3b, art. 70ca OP), a rozstrzygnięcie o stosunku
+pracy jest zagadnieniem wstępnym (art. 201 § 1aa OP). Ustawa zmienia też KPC
+(art. 2), KP (art. 3), SUS (art. 5), **KPW (art. 6)**, **KSCU (art. 7)** i ustawę
+o powierzaniu pracy cudzoziemcom (art. 8).
 
 ```
 □ ART. 7 — zmiany w ustawie o kosztach sądowych w sprawach cywilnych
@@ -229,20 +243,20 @@ o PIP, KP, **KSCU (art. 7)**, i **KPW (art. 6)**.
      PIP — sekcja 6.2 wyżej) — pracodawca płaci tak samo jak w zwykłej
      sprawie pracowniczej.
   2) ⭐⭐ NOWY ART. 36a KSCU — OPŁATA STAŁA 200 ZŁ pobierana od:
-     (a) ODWOŁANIA od decyzji okręgowego inspektora pracy (art. 14b
-         ust. 8 ustawy o PIP — nowa decyzja administracyjna ustalająca
-         stosunek pracy, sekcja 6.2), (b) APELACJI w takiej sprawie,
+     (a) ODWOŁANIA od INTERPRETACJI INDYWIDUALNEJ Głównego Inspektora
+         Pracy (art. 14b ust. 8 ustawy o PIP, sekcja 6.1), (b) APELACJI w takiej sprawie,
          (c) SKARGI o stwierdzenie niezgodności z prawem prawomocnego
          orzeczenia w takiej sprawie. ⭐ Niska, stała opłata (200 zł)
-     niezależnie od wartości przedmiotu sporu — ułatwia dostęp do sądu
-     przy odwołaniu od nowej decyzji PIP.
-  3) Dodanie GIP/okręgowego inspektora pracy/związków zawodowych do
-     katalogu podmiotów zwolnionych z kosztów sądowych w sprawach z
-     zakresu prawa pracy (nowy pkt 8 odpowiedniego przepisu — dokładny
-     numer artykułu macierzystego NIE ustalony w tej sesji).
+     niezależnie od wartości przedmiotu sporu — dotyczy TYLKO
+     spraw o interpretację; odwołanie od decyzji z art. 11 ust. 1 pkt 7a
+     jest sprawą z zakresu prawa pracy (art. 476 § 1 pkt 12 KPC) — opłata
+     od pracodawcy dopiero od apelacji itd. (art. 35 ust. 1 KSCU).
+  3) Art. 96 ust. 1 pkt 8 KSCU — zwolnieni z kosztów sądowych w sprawach
+     z zakresu prawa pracy: Główny Inspektor Pracy, okręgowy inspektor
+     pracy (dotąd „inspektor pracy”) oraz — jak dotąd — związki zawodowe.
 □ ART. 6 — zmiana w Kodeksie postępowania w sprawach o wykroczenia
-  (art. 96 KPW) — ⚠️ dokładna treść zmiany NIE odczytana w pełni w tej
-  sesji, tylko sam fakt nowelizacji potwierdzony (orka.sejm.gov.pl).
+  (art. 96 KPW): § 1a pkt 1 — mandat PIP do 5 000 zł (było 2 000 zł);
+  § 1b–1bc — przy recydywie do 10 000 zł (było 5 000 zł).
 ```
 
 ⭐ **Przepis przejściowy (art. 15-16 ustawy nowelizującej):**
@@ -255,8 +269,8 @@ o PIP, KP, **KSCU (art. 7)**, i **KPW (art. 6)**.
   w życie zawarł umowę cywilnoprawną spełniającą cechy stosunku pracy
   (art. 22 §1 KP) i który w terminie 12 MIESIĘCY od wejścia w życie
   DOBROWOLNIE doprowadzi do stanu zgodnego z prawem (zawrze umowę o
-  pracę) — NIE PODLEGA odpowiedzialności [za wykroczenie z tego tytułu
-  — dokładny zakres wyłączonej odpowiedzialności do potwierdzenia].
+  pracę) — NIE PODLEGA odpowiedzialności z art. 281 § 1 pkt 1 KP — TYLKO tej
+  (nie chroni przed składkami, podatkiem ani roszczeniami pracownika).
   Termin abolicji upływa więc **08.07.2027**.
 
 Źródła zbieżne: isap.sejm.gov.pl (WDU20260000473, tekst pełny),
