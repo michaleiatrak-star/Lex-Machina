@@ -15,7 +15,7 @@ OD CHWILI ZATRZYMANIA — ŻĄDAJ NATYCHMIAST:
     [OD 2027-03-01: 2026/1657] pouczenie z § 2 obejmie też prawo i termin dochodzenia
     odszkodowania i zadośćuczynienia za niewątpliwie niesłuszne zatrzymanie (do 2027-02-28 — bez tego elementu)
   □ Prawo do milczenia (art. 175 §1 KPK) — na każde pytanie
-  □ Prawo do powiadomienia osoby bliskiej lub pracodawcy (art. 245 §2 KPK)
+  □ Prawo do powiadomienia osoby bliskiej lub pracodawcy (art. 245 §3 w zw. z art. 261 KPK) — na żądanie
   □ Prawo do tłumacza (art. 72 KPK) — gdy nie władasz językiem polskim
   □ Prawo do lekarza (gdy stan zdrowia wymaga)
 
@@ -45,21 +45,25 @@ POSTĘPOWANIE PRZYGOTOWAWCZE:
       ↓
 POSTĘPOWANIE SĄDOWE:
   Rozprawa główna
-      ↓ [14 dni od wyroku] APELACJA → Sąd Okręgowy / Apelacyjny
-      ↓ [30 dni od SA] KASACJA do SN (przymus adwokacki)
+      ↓ [ZAWITE 7 dni od ogłoszenia wyroku] wniosek o uzasadnienie i jego doręczenie (art. 422 §1 KPK)
+      ↓ [14 dni od doręczenia wyroku Z UZASADNIENIEM] APELACJA → Sąd Okręgowy / Apelacyjny (art. 445 §1)
+      ↓ [ZAWITE 7 dni od ogłoszenia] wniosek o doręczenie wyroku sądu odwoławczego z uzasadnieniem
+      ↓ [30 dni od tego doręczenia] KASACJA do SN (art. 524 §1; adwokat lub radca prawny, art. 526 §2);
+        na korzyść co do zasady tylko przy karze PW bez zawieszenia (art. 523 §2)
 ```
 
 ## TRYBY ŚCIGANIA
 | Tryb | Przykłady | Jak wszcząć |
 |---|---|---|
-| Z urzędu | Zabójstwo, rozbój, przemoc domowa | Policja/Prokuratura działa sama |
-| Na wniosek | Stalking, gwałt, zniszczenie mienia | Wniosek pokrzywdzonego |
+| Z urzędu | Zabójstwo, rozbój, zgwałcenie, znęcanie się | Policja/Prokuratura działa sama |
+| Na wniosek | Stalking, groźba karalna, zniszczenie mienia | Wniosek pokrzywdzonego |
 | Prywatnoskargowy | Zniesławienie, naruszenie NTN | Prywatny akt oskarżenia |
 
 ## WARUNKOWE UMORZENIE (art. 66–68 KK) — STRATEGIA OBRONY
 ```
 WARUNKI ŁĄCZNIE (wszystkie muszą być spełnione):
   □ Wina i społeczna szkodliwość czynu nieznaczne
+  □ Okoliczności popełnienia czynu nie budzą wątpliwości
   □ Sprawca niekarany za przestępstwo umyślne
   □ Postawa, właściwości i warunki osobiste sprawcy rokują przestrzeganie prawa
   □ Zagrożenie do 5 lat pozbawienia wolności
@@ -79,9 +83,10 @@ STRATEGIA:
 KIEDY: Na każdym etapie postępowania (prokuratura + sąd)
 KTO: Mediator wpisany na listę Prezesa SO
 SKUTKI:
-  → Porozumienie z pokrzywdzonym → podstawa warunkowego umorzenia
+  → Ugoda z pokrzywdzonym → argument za warunkowym umorzeniem (przesłanki z art. 66 KK nadal wymagane)
   → Naprawienie szkody → nadzwyczajne złagodzenie kary
-  → Możliwe umorzenie postępowania (za zgodą prokuratora)
+  → Umorzenia z powodu samej ugody lub naprawienia szkody KK nie przewiduje (art. 59a uchylony);
+    przy czynach wnioskowych możliwe cofnięcie wniosku (art. 12 §3 KPK)
 WNIOSEK: pisemny do prokuratora / sądu — złóż jak najwcześniej
 ```
 
@@ -93,7 +98,7 @@ Występek zagroż. > 5 lat PW:      15 lat                 ⚠️ (dodany próg)
 Występek zagroż. > 3 lat PW:      10 lat
 Pozostałe występki:                 5 lat
 Prywatnoskargowe (§2):             1 rok od wiedzy / max 3 lata od czynu
-Wykroczenia:                        1 rok (2 lata gdy wszczęto)
+Wykroczenia:                        1 rok; gdy w tym czasie wszczęto — jeszcze 2 lata od końca tego roku (art. 45 §1 KW)
 
 Przedłużenie po wszczęciu (art. 102 KK): +10 lat dla przestępstw z §1 / +5 lat dla pozostałych
 ```
@@ -144,7 +149,8 @@ zakazu prowadzenia pojazdów mechanicznych orzeczonego w związku ze skazaniem z
 □ Sprawdź czy to droga publiczna / strefa ruchu / teren zabudowany
 □ Warunkowe umorzenie: MOŻLIWE przy §1, niekaralność, niska szkodliwość
   → wymaga: wina i szkodliwość nieznaczne + zagrożenie ≤ 5 lat ✓ + brak skazania za umyślne
-□ Blokada alkoholowa (art. 182a KKW) — wniosek po ½ zakazu prowadzenia
+□ Blokada alkoholowa (art. 182a KKW) — wniosek po ½ zakazu prowadzenia; przy zakazie z art. 42 §3 lub 4 KK
+  (dożywotni) dopiero po 10 latach
 □ Przepadek pojazdu: skarżyć wartość, żądać wyceny rynkowej
 ```
 
@@ -157,6 +163,7 @@ zakazu prowadzenia pojazdów mechanicznych orzeczonego w związku ze skazaniem z
         ⛔ nie podawaj samej górnej granicy bez dolnej — opis byłby niepełny
   + zakaz prowadzenia pojazdów OBLIGATORYJNY (art. 87 §3 KW)
 > 0,5‰ we krwi (lub > 0,25 mg/dm³ w powietrzu) → art. 178a §1 KK (PRZESTĘPSTWO)
+  tylko pojazd MECHANICZNY; rower i inny pojazd niemechaniczny → wykroczenie z art. 87 §1a KW
   Kara: POZBAWIENIE WOLNOŚCI DO LAT 3 (sankcja jednorodna, od 1.10.2023)
         + zakaz prowadzenia min. 3 lata (art. 42 §2 KK)
   ⛔ Znaczenie procesowe: 3 lata < 8 lat → art. 258 §2 KPK nie działa;
@@ -178,7 +185,8 @@ zakazu prowadzenia pojazdów mechanicznych orzeczonego w związku ze skazaniem z
 ### §2 — Tryb ścigania: NA WNIOSEK pokrzywdzonego
 - Brak wniosku = Policja nie wszczyna postępowania z urzędu
 - Wyjątek: prokurator może wszcząć bez wniosku gdy: duże prawdopodobieństwo że brak wniosku wynika z obawy przed odwetem LUB przemawia interes społeczny
-- Wycofanie wniosku: za zgodą prokuratora (etap przygotowawczy) lub sądu (do zamknięcia przewodu)
+- Cofnięcie wniosku: za zgodą prokuratora (etap przygotowawczy) lub sądu (do zamknięcia przewodu na PIERWSZEJ
+  rozprawie głównej; po rozpoczęciu przewodu wymaga braku sprzeciwu obecnego oskarżyciela publicznego); ponowny wniosek niedopuszczalny (art. 12 §3 KPK)
 
 ## 5 LINII OBRONY OSKARŻONEGO
 ```

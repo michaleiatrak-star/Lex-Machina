@@ -134,7 +134,7 @@ WYŁĄCZNIE sprawcy czynu z §1 lub §2.
 
 | Sytuacja | Właściwy przepis/tryb | Moduł |
 |---|---|---|
-| Odszkodowanie za szkodę wyrządzoną zmową (droga cywilna, niezależnie od odpowiedzialności karnej) | art. 415 KC; unieważnienie umowy zawartej w aukcji/przetargu — art. 70⁵ KC (art. 305 KC dotyczy służebności, nie zmowy) | `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md` |
+| Odszkodowanie za szkodę wyrządzoną zmową (droga cywilna, niezależnie od odpowiedzialności karnej) | art. 415 KC; unieważnienie umowy zawartej w aukcji/przetargu — art. 70⁵ KC, TERMIN: miesiąc od dowiedzenia się o przyczynie, najpóźniej rok od zawarcia umowy (art. 305 KC dotyczy służebności, nie zmowy) | `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md` |
 | Wykluczenie wykonawcy z postępowania o zamówienie publiczne za zmowę | Prawo zamówień publicznych, przesłanki wykluczenia | `dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-zamowienia-publiczne-KIO.md` |
 | Naruszenie zakazu porozumień ograniczających konkurencję (prawo antymonopolowe, niezależnie od odpowiedzialności karnej konkretnej osoby) | ustawa o ochronie konkurencji i konsumentów, UOKiK | poza zakresem dr-03 — kandydat do dr-02/dr-16 |
 | Łapówka wręczona urzędnikowi prowadzącemu przetarg (a nie konkurentowi) | art. 228/229/230 KK | `mod-KK-art228-231-korupcja-urzednicza.md` |
@@ -143,8 +143,9 @@ WYŁĄCZNIE sprawcy czynu z §1 lub §2.
 ⚠️ **NAJCZĘSTSZY BŁĄD:** art. 305 KC i art. 305 KK to DWA RÓŻNE PRZEPISY
 w dwóch różnych kodeksach o identycznym numerze — zawsze precyzuj w
 piśmie, o który kodeks chodzi (KK — udaremnienie przetargu jako
-przestępstwo, vs KC — odpowiedzialność odszkodowawcza uczestnika
-przetargu wobec organizatora).
+przestępstwo, vs KC — służebność osobista wniesiona jako wkład do
+rolniczej spółdzielni produkcyjnej; roszczenia cywilne ze zmowy:
+art. 70⁵ i 415 KC).
 
 ---
 

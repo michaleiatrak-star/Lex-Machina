@@ -16,7 +16,8 @@
 > nowelizacje i prawo intertemporalne przed użyciem w konkretnej sprawie.
 > ⚠️ Nowelizacja 2023 (Dz.U. 2022 poz. 2600, wejście w życie 01.10.2023) WYDŁUŻYŁA
 > terminy przedawnienia karalności — sprawdzaj ZAWSZE, czy czyn popełniono
-> przed czy po tej dacie (przepisy przejściowe, art. 15 ustawy zmieniającej).
+> przed czy po tej dacie (przepis przejściowy: art. 25 ustawy 2022/2600 — nowe terminy stosuje się także
+> do czynów wcześniejszych, chyba że termin przedawnienia już upłynął).
 
 ---
 
@@ -45,10 +46,12 @@ instytucje, uregulowane w innych aktach (KC, KPK).
 START: Kiedy popełniono czyn? (art. 101 §1 — termin liczony OD DNIA
 POPEŁNIENIA CZYNU, nie od ujawnienia/wszczęcia postępowania — wyjątek
 przy przestępstwach materialnych, gdzie skutek następuje później: wtedy
-liczy się od dnia, gdy skutek nastąpił — art. 101 §3)
+liczy się od dnia, gdy skutek nastąpił — art. 101 §3; czyn trwający
+dłużej niż jeden dzień — z upływem ostatniego dnia, w którym sprawca
+wypełniał znamiona, art. 101 §3a)
 
 │
-├─ Zbrodnia zabójstwa (art. 148 KK) → 40 lat (⚠️ POPRAWKA 2026-07-26,
+├─ Zbrodnia zabójstwa (art. 148 §1–3 KK; §4 — afekt — to występek, 15 lat) → 40 lat (⚠️ POPRAWKA 2026-07-26,
 │  FAZA 3E/ZASADA 14: BYŁO błędnie "30 lat" — to liczba SPRZED
 │  nowelizacji z 7.07.2022 r., Dz.U. 2022 poz. 2600, w życie 1.10.2023 r.,
 │  która wydłużyła ten termin z 30 DO 40 LAT. Ironicznie, ten sam moduł
@@ -131,9 +134,9 @@ postępowania nie wstrzymuje biegu terminu z art. 101 (termin biegnie
 mimo ukrywania się — to częsty błąd w ocenie spraw, gdzie klient liczy,
 że "przeczeka" — ukrywanie się NIE zatrzymuje zegara przedawnienia
 karalności, chyba że doszło do zawieszenia postępowania z przyczyn
-faktycznych, art. 102 dot. tylko WSZCZĘCIA, nie zawieszenia z powodu
-nieobecności sprawcy — art. 104 §1 reguluje to inaczej dla przedawnienia
-WYKONANIA kary, patrz niżej).
+faktycznych; art. 102 dot. tylko WSZCZĘCIA, nie zawieszenia z powodu
+nieobecności sprawcy; art. 104 §1 zawiesza bieg tylko wtedy, gdy PRZEPIS
+USTAWY nie pozwala wszcząć lub prowadzić postępowania — patrz niżej).
 
 ### 2.2 — USTAWOWA PRZESZKODA (art. 104 KK)
 
@@ -143,14 +146,15 @@ postępowania karnego. Nie dotyczy to braku wniosku o ściganie ani
 oskarżenia prywatnego. Sam pobyt skazanego za granicą nie jest przesłanką
 wymienioną w art. 104.
 
-⚠️ **Czyny z okresu epidemii — zawieszenie z art. 15zzr1 ustawy COVID
-(lex specialis poza KK; dodano 2026-12-16):** terminy przedawnienia
-karalności i wykonania kary w sprawach o przestępstwa i przestępstwa
-skarbowe, których bieg na podstawie art. 15zzr1 nie rozpoczął się,
-rozpoczynają bieg, a zawieszone — biegną dalej od **1.10.2023 r.**
-(art. 39 ust. 1–2 w zw. z art. 40 pkt 1 ustawy z 7.07.2023, Dz.U. 2023
-poz. 1860). Okres zawieszenia (początek) ustal z brzmienia art. 15zzr1
-w ELI — nie wynika z ustawy 2023/1860.
+⚠️ **Czyny z okresu epidemii — NIE doliczaj zawieszenia z art. 15zzr1 ustawy
+COVID:** art. 15zzr1 ust. 1 uznano za niezgodny z art. 2 Konstytucji (wyrok TK
+z 12.12.2023, P 12/22, Dz.U. 2023 poz. 2740, ogłoszony 21.12.2023); w t.j.
+Dz.U. 2025 poz. 764 — „utracił moc”. Termin liczy się według KK z jedynym
+wydłużeniem z dawnego art. 15zzr ust. 6 (31.03–16.05.2020), także dla czynów
+sprzed 31.03.2020 (SN, uchwała 7 sędziów z 14.09.2022, I KZP 9/22). SN podaje
+tu 47 dni (wyrok z 3.12.2026, IV KK 272/26) albo 46 dni (postanowienie
+z 30.06.2026, III KK 265/26). Art. 39 ust. 1–2 ustawy 2023/1860 nie przywraca
+skutku art. 15zzr1.
 
 ---
 
@@ -175,8 +179,9 @@ osobę prywatną **podlega przedawnieniu po 40 latach** (⚠️ POPRAWKA
 2026-07-26, MOD-PROPAGACJA-NOWELIZACJI — to samo, wcześniej naprawione
 w DRZEWO P.1, DRUGIE wystąpienie w tym samym pliku, przeoczone przy
 pierwszej naprawie; patrz DRZEWO P.1) — nie myl z tym wyjątkiem, który
-dotyczy wyłącznie funkcjonariuszy publicznych działających w związku ze
-służbą, oraz zbrodni międzynarodowych.
+obejmuje tylko typy z listy wyżej: zbrodnie międzynarodowe, czyny
+funkcjonariuszy publicznych w związku ze służbą oraz typy z art. 105 pkt 3–6
+(m.in. zabójstwo w związku ze zgwałceniem ze szczególnym okrucieństwem).
 
 ---
 
@@ -184,7 +189,7 @@ służbą, oraz zbrodni międzynarodowych.
 
 | Kategoria czynu | Podstawowy termin (art. 101) | Po wszczęciu post. (art. 102) |
 |---|---|---|
-| Zabójstwo (art. 148 §1) | 40 lat | +10 lat = 50 lat |
+| Zabójstwo (art. 148 §1–3) | 40 lat | +10 lat = 50 lat |
 | Inna zbrodnia | 20 lat | +10 lat = 30 lat |
 | Występek, zagrożenie > 5 lat pozb. wolności | 15 lat | +10 lat = 25 lat |
 | Występek, zagrożenie > 3 lata (≤5) | 10 lat | +10 lat = 20 lat |

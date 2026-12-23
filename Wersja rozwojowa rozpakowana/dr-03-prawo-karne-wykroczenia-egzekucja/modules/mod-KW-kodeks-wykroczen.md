@@ -16,7 +16,7 @@ granica wykroczenie/przestępstwo (800 zł / 0,5‰).
 ## ZASADA ABSOLUTNA — TERMIN 7 DNI NA SPRZECIW
 
 Sprzeciw od wyroku nakazowego → **7 dni od doręczenia** (art. 94 § 1 KPW w zw. z art. 506 § 1 KPK). ZAWITY. ✅ [VER] RZĄD 1 2026-10-17 — KPW `Dz.U. 2026 poz. 1336` art. 94 § 1, KPK `Dz.U. 2026 poz. 490` art. 506 § 1.
-**Po upływie wyrok nakazowy staje się prawomocny — brak możliwości cofnięcia.**
+**Po upływie wyrok nakazowy staje się prawomocny — wzrusza go tylko przywrócenie terminu:** przyczyna niezależna od strony, wniosek w zawitym terminie 7 dni od ustania przeszkody razem ze sprzeciwem (art. 126 § 1 KPK w zw. z art. 38 § 1 KPW).
 
 ---
 
@@ -28,10 +28,13 @@ Kradzież (art. 119 KW / 278 KK):
   > 800 zł  → PRZESTĘPSTWO
   ⚠️ Czyn ciągły (art. 12 §2 KK): kumulacja kilku kradzieży < 800 zł
      może łącznie przekroczyć próg → PRZESTĘPSTWO
+  ⚠️ Niezależnie od wartości PRZESTĘPSTWO (art. 130 KW): kradzież z włamaniem lub szczególnie
+     zuchwała, użycie przemocy lub groźby, przedmiotem broń, amunicja, materiały wybuchowe
 
 Alkohol za kierownicą (art. 87 KW / 178a KK):
   0,2–0,5‰ (lub 0,1–0,25 mg/l) → WYKROCZENIE
-  > 0,5‰   (lub > 0,25 mg/l)   → PRZESTĘPSTWO
+  > 0,5‰   (lub > 0,25 mg/l)   → PRZESTĘPSTWO tylko przy pojeździe MECHANICZNYM;
+     rower i inny pojazd niemechaniczny → nadal WYKROCZENIE (art. 87 § 1a KW)
 ```
 
 ---

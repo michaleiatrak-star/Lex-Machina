@@ -1,7 +1,7 @@
 # Moduł — Ochrona i pomoc dla pokrzywdzonego i świadka
 
 **Akt:** UOPŚ (ustawa o ochronie i pomocy dla pokrzywdzonego i świadka) — t.j. Dz.U. 2026 poz. 1306.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 1–5, 8–14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-23 (art. 1–14).
 **Stan prawny na dzień:** 2026-12-19 (zmiany późniejsze sprawdź w ELI).
 
 Świadek anonimowy (art. 184 KPK), prawa pokrzywdzonego w procesie → `mod-KK-KPK-framework-szczegolowy.md`; Fundusz Pomocy Pokrzywdzonym → `mod-ustawa-fundusz-pomocy-pokrzywdzonym.md`; przemoc domowa → `mod-KK-przemoc-domowa-szczegolowy.md`.
@@ -15,6 +15,7 @@
 | art. 3 | środki: ochrona na czas czynności procesowej, ochrona osobista, pomoc w zmianie miejsca pobytu; udziela **komendant wojewódzki (Stołeczny) Policji** |
 | art. 4 | ochrona na czas czynności: obecność Policji w czasie czynności i w drodze |
 | art. 5 ust. 1 | ochrona osobista: **wysoki stopień zagrożenia**, potrzeba długotrwałej ochrony — sprawy sądu okręgowego oraz **art. 197 § 1, 1a, 2 i art. 207 KK**, wyjątkowo inne |
+| art. 6–7 | pomoc w zmianie miejsca pobytu: **wysoki stopień zagrożenia**, inne środki mogą nie wystarczyć; sprawy sądu okręgowego, inne tylko w szczególnie uzasadnionych przypadkach (bez rozszerzenia na art. 197 i 207 KK z art. 5); pomoc finansowa do 3500 zł miesięcznie (małoletni 2000 zł) |
 | art. 8–9 | przy zmianie miejsca pobytu — przekierowanie korespondencji przez Policję |
 | art. 10 | **pomoc psychologiczna**: informacja o podmiotach (Fundusz Pomocy Pokrzywdzonym); na wniosek organ / sąd wzywa podmiot do pomocy w 14 dni |
 | art. 12 ust. 1–3 | **pisemny wniosek** pokrzywdzonego / świadka przez organ prowadzący postępowanie albo sąd (z opinią), albo wniosek organu za zgodą; zarządzenie komendanta w **14 dni**, natychmiast wykonalne |

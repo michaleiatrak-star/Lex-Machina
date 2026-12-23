@@ -5,7 +5,7 @@
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
-**Zakres:** Art. 190a §1 KK (stalking), §2 (podszywanie pod osobę), §3 (kwalifikowany
+**Zakres:** Art. 190a §1 KK (stalking), §2 (podszywanie pod osobę, przez które sprawca wyrządza jej szkodę), §3 (kwalifikowany
 — skutek samobójstwo), cyberstalking, zabezpieczenie dowodów, zawiadomienie
 o przestępstwie, zakaz zbliżania (środek zapobiegawczy i nakazowy).
 
@@ -67,8 +67,9 @@ view prawo-polskie-v2/krajowe/shared/STALKING-NEKANIE.md
 Zawiera: znamiona art. 190a §1, §2, §3 (omówienie z przykładami), cyberstalking
 i naruszenie wizerunku (art. 190a §2), strategię zabezpieczania dowodów (logi,
 zrzuty ekranu, bilingi, zeznania świadków), zawiadomienie o przestępstwie —
-wymogi i tryb, zakaz zbliżania jako środek zapobiegawczy (art. 275a KPK) i środek
-nakazowy po wyroku, ochrona cywilna (art. 24 KC — naruszenie dóbr osobistych).
+wymogi i tryb, zakaz kontaktowania się i zbliżania w ramach dozoru Policji (art. 275 § 2 KPK;
+art. 275a KPK tylko przy przemocy wobec osoby wspólnie zamieszkującej; art. 276a § 1a KPK, gdy stalking
+z powodu zawodu pokrzywdzonego) i środek karny w wyroku (art. 41a KK), ochrona cywilna (art. 24 KC — naruszenie dóbr osobistych).
 
 ---
 

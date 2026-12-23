@@ -56,8 +56,8 @@ dokumentu jako autentycznego (niekoniecznie sam go fałszując)?
    │
    ├─ Podrobienie/przerobienie DOKUMENTU ZWYKŁEGO (nie tożsamości) w celu
    │  użycia za autentyczny, LUB użycie takiego dokumentu
-   │   → ART. 270 §1 KK — grzywna, ograniczenie wolności albo pozbawienie
-   │     wolności OD 3 MIESIĘCY DO LAT 5
+   │   → ART. 270 §1 KK — pozbawienie wolności OD 3 MIESIĘCY DO LAT 5
+   │     (grzywna lub ograniczenie wolności: §2a — wypadek mniejszej wagi)
    │
    ├─ Wypełnienie BLANKIETU/WEKSLA IN BLANCO opatrzonego cudzym podpisem,
    │  NIEZGODNIE z wolą podpisanego i NA JEGO SZKODĘ (lub użycie takiego)
@@ -132,8 +132,9 @@ też warianty fakturowe 270a/271a/277a-d w mod-KKS-karny-skarbowy-i-AML.md.
 │   → ART. 274 KK — grzywna, ograniczenie wolności albo pozbawienie
 │     wolności DO LAT 2
 │
-├─ Sprawca POSŁUGUJE SIĘ dokumentem tożsamości innej osoby (lub jej
-│  prawami majątkowymi) ALBO taki dokument KRADNIE/PRZYWŁASZCZA
+├─ Sprawca POSŁUGUJE SIĘ dokumentem stwierdzającym tożsamość innej osoby
+│  albo jej prawa majątkowe (także bezprawnie wywozi/przesyła go za
+│  granicę — §2, ta sama kara) ALBO taki dokument KRADNIE/PRZYWŁASZCZA
 │   → ART. 275 §1 KK — grzywna, ograniczenie wolności albo pozbawienie
 │     wolności DO LAT 2
 │
@@ -210,8 +211,10 @@ PODPIS FAKSYMILOWY (mechaniczne odwzorowanie podpisu — pieczątka, druk):
 
 KOPIA / REPRODUKCJA DOKUMENTU (skan, kserokopia, zdjęcie):
   → NIE ma mocy dokumentu urzędowego dopóki nie zostanie POŚWIADCZONA ZA
-    ZGODNOŚĆ Z ORYGINAŁEM (art. 129 §2 KPC) — przez notariusza, adwokata/
-    radcę prawnego w zakresie prowadzonej sprawy, lub organ.
+    ZGODNOŚĆ Z ORYGINAŁEM (art. 129 §2 KPC) — przez notariusza albo
+    występującego w sprawie pełnomocnika strony: adwokata, radcę
+    prawnego, rzecznika patentowego, albo radcę/referendarza Prokuratorii
+    Generalnej RP; na żądanie przeciwnika trzeba złożyć oryginał (§1).
   → NIEODPOWIEDNIO poświadczona reprodukcja to PROBLEM DOWODOWY (sąd może
     odmówić mocy dowodowej, żądać oryginału — art. 129 §4 KPC), nie
     automatycznie przestępstwo — ale jeśli ktoś świadomie przedstawia
