@@ -73,7 +73,7 @@ jobs:
 
       # Monitoring modułów DR (METODYKA-MODULY-DR W-2, W-5, W-6): nowelizacje po t.j.
       # nieodnotowane w module, zmiany z datą przyszłą i te, które właśnie weszły w życie.
-      # Wynik w jednym zgłoszeniu aktualizowanym codziennie; nie blokuje aktualizacji t.j.
+      # Wynik: podgląd w otwartych PR (krok „Podgląd inspekcji w otwartych PR”); nie blokuje aktualizacji t.j.
       # Kod 1 skryptu = znaleziska, nie awaria: bez continue-on-error i set +e (powłoka kroku
       # ma -e) przerywał workflow przed PR z t.j. (przebiegi 2026-11-14…19 bez PR).
       # Wszystkie moduły, bez --tylko-wskazania: flaga pomijała 55 modułów (m.in. CIT, PIT, OP, PrBud),
@@ -90,14 +90,7 @@ jobs:
             --raport "$RUNNER_TEMP/monitoring.md" > "$RUNNER_TEMP/monitoring.txt" 2>&1
           KOD=$?
           tail -5 "$RUNNER_TEMP/monitoring.txt"
-          TYTUL="Monitoring zmian w aktach modułów DR"
-          NR=$(gh issue list --state open --search "\"$TYTUL\" in:title" --json number -q '.[0].number' 2>/dev/null || true)
-          # Zgłoszenie żyje, gdy są znaleziska albo zmiany z datą przyszłą.
-          if [ "$KOD" = "0" ] && ! grep -q '^| 20' "$RUNNER_TEMP/monitoring.md" && [ -z "$NR" ]; then
-            exit 0
-          fi
-          # Treść zgłoszenia ma limit 65 536 znaków: dłuższy raport (2026-12-14: 1380 znalezisk)
-          # kończył krok błędem „Body is too long”. Pełny raport jest artefaktem przebiegu.
+          # Raport do opisu PR auto/tj-eli: limit 65 536 znaków; pełny jest artefaktem przebiegu.
           python3 - "$RUNNER_TEMP/monitoring.md" "$RUNNER_TEMP/monitoring-zgloszenie.md" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" <<'PY'
           import sys
           zrodlo, cel, przebieg = sys.argv[1:4]
@@ -107,15 +100,9 @@ jobs:
               tekst = tekst[:LIMIT].rsplit("\n", 1)[0] + f"\n\n… raport skrócony ({len(tekst)} znaków); pełny: artefakt monitoring-dr w {przebieg}\n"
           open(cel, "w", encoding="utf-8").write(tekst)
           PY
-          if [ -n "$NR" ]; then
-            gh issue edit "$NR" --body-file "$RUNNER_TEMP/monitoring-zgloszenie.md"
-            # Alarm tylko dla zmian, które weszły w życie i czekają na wdrożenie (W-6).
-            if grep -qE '^(ZMIANA_WESZLA|WESZLA_PO_PRZEGLADZIE)' "$RUNNER_TEMP/monitoring.txt"; then
-              gh issue comment "$NR" --body "$(date -u +%F): zmiany weszły w życie — wdrożyć jako brzmienie obowiązujące (METODYKA-MODULY-DR W-6). $(grep -E '^(ZMIANA_WESZLA|WESZLA_PO_PRZEGLADZIE)' "$RUNNER_TEMP/monitoring.txt" | head -20)"
-            fi
-          else
-            gh issue create --title "$TYTUL" --body-file "$RUNNER_TEMP/monitoring-zgloszenie.md"
-          fi
+          # 1 = znaleziska (są w podglądzie), 2 = błąd ELI.
+          if [ "$KOD" -gt 1 ]; then echo "::warning::Monitoring: błąd ELI (kod $KOD)"; fi
+          exit 0
 
       # W-10: nowy t.j. porównany z poprzednim artykuł po artykule; t.j., którego zmiany nie dotykają
       # żadnego wiersza modułów, wpisuje się sam, reszta czeka na odczyt (T60 FAIL w opisie PR).
@@ -174,6 +161,20 @@ jobs:
             ${{ runner.temp }}/tresc.txt
             ${{ runner.temp }}/odwrotna.txt
           if-no-files-found: ignore
+
+      # Jeden komentarz na otwarty PR, nadpisywany codziennie; bez otwartych PR — jedno zgłoszenie.
+      - name: Podgląd inspekcji w otwartych PR
+        if: always()
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 scripts/podglad_inspekcji_pr.py --repo "$GITHUB_REPOSITORY" --dzien "$(date -u +%F)" \
+            --przebieg "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            --monitoring "$RUNNER_TEMP/monitoring.txt" --nadchodzace "$RUNNER_TEMP/monitoring.md" \
+            --sekcja "Zmiany od migawki stanu prawnego (W-8)=$RUNNER_TEMP/migawka.txt" \
+            --sekcja "Kontrola treści (W-9)=$RUNNER_TEMP/tresc.txt" \
+            --sekcja "Test różnicowy artykułów (W-10)=$RUNNER_TEMP/roznice.txt" \
+            --sekcja "Kontrola odwrotna=$RUNNER_TEMP/odwrotna.txt"
 
       # mapy_tj.py i check_procedowane.py --zapisz zmieniają pliki skilli po przepakowaniu
       # w aktualizuj_tj.py: paczki ZIP rozjeżdżały się z drzewem (T34 FAIL, przebieg 2026-12-14).

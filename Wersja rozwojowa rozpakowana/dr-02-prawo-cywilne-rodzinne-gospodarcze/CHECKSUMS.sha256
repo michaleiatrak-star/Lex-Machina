@@ -2,7 +2,7 @@
 41e1fbf58d1691d074cfc8b12eec8a4d80796567383ff865570cc97baba19ea5  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-4c96b61aa0f3a588cbf980987ad69cdb595e0a9a11e59239bd78a3f64c679efe  ./SKILL.md
+ed5ffe9a46927d00644ca53c333cc5c79df02f6c9b48b3161f899ba2f9487e5e  ./SKILL.md
 0baa594d1d7b9e3a7ebfd6215e04a074f84a227c71d02a1abe051e5e107a8341  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -100,7 +100,7 @@ b7c06656b47392ec56455110f638b76ed1dccedf7e50ed94b6aa86e46f4b7c5e  ./modules/mod-
 43dcf9972d3fba14eaf69d9fcbf66b731dede3818f18b9fdd1146868195f88fa  ./modules/mod-ustawa-UOKIK-antymonopolowe.md
 35ef4936771cdf69611b449685938751ea19593cca845c3924268a627f9cae29  ./modules/mod-ustawa-UZNK-nieuczciwa-konkurencja.md
 c6e856d6087663577c80db86eb741a29947074740cdda11b51e0af7bf2a193d1  ./modules/mod-ustawa-anty-SLAPP-debata-publiczna.md
-9a66f9102d5abd05edfda6cab486d23e3eff9ba0df4ab22d7a8898abef0491a4  ./modules/mod-ustawa-cudzoziemcy.md
+1b73be217bc74b41e131165f1eb29c211df34b9e61b436b422f019e6947fbb35  ./modules/mod-ustawa-cudzoziemcy.md
 c0f390632871eed19b9524d992fa52e56b3a81540a7a89c1c55c82534b29f37e  ./modules/mod-ustawa-deweloperska.md
 ca260e56c280ed6dd2bafda3c94745a1844352c661e8118eb62f279ed6d96d27  ./modules/mod-ustawa-doradca-restrukturyzacyjny-zawod.md
 a502637cac50aba93ea1bd3da90fde6c5c96d90ccb8043d9f2a0df55d891b74b  ./modules/mod-ustawa-frankowa-2026-procedura.md
@@ -124,7 +124,7 @@ bb30c8bebb82e54e73ded34b9cfc455f71fe60c854ae62b50b2336caa9731004  ./modules/mod-
 c88f4aa3f84f25eaf7d5648622abbc39a42e8a10fc649673794c08bdf97ec12b  ./modules/mod-ustawa-zastaw-rejestrowy.md
 c2ceadccfb6e358ec20768e9b941a08ceba1fb8b9c66d6947191afb2ec25f1db  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 ce5239152adb77bb66ef816bfe36bfff3e7761b98fbad4c1a19db0eb92531717  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-60b95edd7f1385a7fdcf27c13f09b925cfec2124a342e6378bc37b45e1fc696b  ./references/CHANGELOG.md
+c2679f24dade3e05a678a39d0ae93cc61647e28ce4a627c17fd46828a3c3d094  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

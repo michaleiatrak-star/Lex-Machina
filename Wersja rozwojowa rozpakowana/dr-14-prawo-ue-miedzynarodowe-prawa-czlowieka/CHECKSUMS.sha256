@@ -2,7 +2,7 @@
 2ffadab9229ccfababf6473a3974dc3e69a6e695a671aade325ce4ca80e6ca66  ./MAPA-AKTOW.md
 afc080fa6c163b25960985dc80c541245402958855d3ac853835e9640037f01d  ./MAPA-POKRYCIA.md
 433b720250fe97d5e9dd1f0db7ce7a1bb464a4de16c6e9b8fe4fc16e2396a083  ./PORTABILITY-MANIFEST.md
-487dd12ccbd7fc30cb460f285d0fb5dc6d423588c7a008da708b75d4cee3e6e9  ./SKILL.md
+4895160445787e3387d84cea9052f35f4fafd8adf8797fd7f29f19d2783c059d  ./SKILL.md
 48bba92d124e6ce9187caecc4dfb057d23f384409bd2b50e6fa1f78308c8c5b1  ./WZORY-URZEDOWE.md
 674c95294d72b9adf311234a798c639d004bd5e0fdcaacbcd912be772e223a2e  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -14,8 +14,8 @@ ce693f73f91e9f06a232a701a93fe8bb88bc40d6c692b47ee7ec301123f7bdb3  ./modules/mod-
 839fafef7bdae16c42c1161b713f05998d9dcfb05302107e3f37ff796950c295  ./modules/mod-PMPP-prawo-prywatne-miedzynarodowe.md
 b756e26740fe3d43556950fa3e226be7e0e7f2851312fec1af2b599ff66a5822  ./modules/mod-TFUE-TUE-prawo-pierwotne-UE.md
 fd8216a2df0d70708f10cff273536db203cceb31af9f3d046f9db4bf92bd6102  ./modules/mod-inwestycje-transgraniczne-FDI-BIT.md
-9964a4b6a64217f7c5bd0e36d77e466acdfbfb8cf52dea509b1b00d88bd9a8f4  ./modules/mod-konwencja-genewska-uchodzcy-1951-protokol-1967.md
-5dc72dc8639ec56b399922ffb5c48da9507b5db7d6ecd82a8cc59ff65449b381  ./modules/mod-konwencje-wiedenskie-dyplomatyczne-konsularne.md
-1767f9d4331d05341b05f56923a8c507582ac201870ae5770e69159ddbc0c275  ./modules/mod-maly-ruch-graniczny.md
+deda53c63a56d7c3e48577a77e9ca2eda025e911ef26f38e861bc6c7f50fcf18  ./modules/mod-konwencja-genewska-uchodzcy-1951-protokol-1967.md
+36ae01fcbdeb6550d2f1654b5de9d7f79b2908189e451671db8b090f10142c1b  ./modules/mod-konwencje-wiedenskie-dyplomatyczne-konsularne.md
+f2d62750eeed6a2f762cbec06e5ebba97751ef5fbb3c669504a71611f619e065  ./modules/mod-maly-ruch-graniczny.md
 f2240767817550124f310ba508e3e7930bee8311affe78322439ba72c6c45433  ./modules/mod-rejestr-zrodla-prawa-lifecycle.md
-35ad665435a2b261f90300eac794a5cad3336837ff74e54fde4675be92d8267f  ./references/CHANGELOG.md
+e2a58f3c23b642eab53ad1759e87388906acc47b7664c55deed26452f8525fde  ./references/CHANGELOG.md
