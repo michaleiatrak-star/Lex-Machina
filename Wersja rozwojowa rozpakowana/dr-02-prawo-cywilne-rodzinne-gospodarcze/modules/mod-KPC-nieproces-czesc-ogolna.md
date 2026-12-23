@@ -373,7 +373,7 @@ w praktyce kancelaryjnej):
      ⚠️ sprawdź nakładanie się z istniejącymi modułami DR-02 o KRO
      przed tworzeniem nowego pliku (CHECKLIST-DEDUP)
   6) Dział Ia — przeciwdziałanie przemocy domowej
-  7) DEPOZYT SĄDOWY (692–693¹⁷) — pełny tryb
+  7) DEPOZYT SĄDOWY (692–693²²) — pełny tryb
   8) Art. 519¹ — pełny katalog dopuszczalności skargi kasacyjnej
   9) Postępowanie rejestrowe
 

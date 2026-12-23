@@ -70,8 +70,8 @@ analogicznym pokryciem dla WOJSKOWYCH służb specjalnych. Zamyka F-59.
   Sejmowej Komisji ds. Służb Specjalnych
 
 ⭐⭐ ART. 7 — MON określa KIERUNKI DZIAŁANIA SKW/SWW w drodze WYTYCZNYCH
-  (zatwierdzanych przez PRM, jeśli powołano Ministra Koordynatora —
-  w uzgodnieniu z nim). Szefowie SKW/SWW: składają MON roczne PLANY
+  (ZAWSZE zatwierdza je PRM; jeśli powołano Ministra Koordynatora —
+  MON określa je w uzgodnieniu z nim). Szefowie SKW/SWW: składają MON roczne PLANY
   DZIAŁANIA (do 3 miesięcy przed końcem roku) i coroczne SPRAWOZDANIA
   z działalności i wykonania budżetu (do 31 marca, dla PRM i MON)
 
@@ -117,7 +117,8 @@ naprawy, sygnalizacja tylko orientacyjna)
 ```
 ⚠️ Ustawa zawiera Rozdziały o czynnościach operacyjno-rozpoznawczych
   (m.in. art. 29 — obserwowanie/rejestrowanie obrazu zdarzeń w
-  miejscach publicznych, art. 33 — niejawne nabycie/zbycie/przejęcie
+  miejscach publicznych [ust. 2: zażalenie do prokuratora w 7 DNI od
+  dowiedzenia się o czynnościach], art. 33 — niejawne nabycie/zbycie/przejęcie
   przedmiotów pochodzących z przestępstwa, art. 34 — niejawny nadzór
   nad wytwarzaniem/przemieszczaniem/przechowywaniem/obrotem
   przedmiotami przestępstwa) — analogiczne do uprawnień ABW, ale

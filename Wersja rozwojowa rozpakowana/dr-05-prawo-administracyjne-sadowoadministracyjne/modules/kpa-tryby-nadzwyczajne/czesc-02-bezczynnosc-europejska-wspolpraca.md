@@ -32,6 +32,11 @@ starym mechanizmem "zażalenia do organu wyższego stopnia")
     art. 61 §3, sekcja 2c innego pliku RODZINY)
     ⭐ **1 MIESIĄC** — postępowanie ODWOŁAWCZE, liczony OD dnia
     otrzymania ODWOŁANIA przez organ II instancji
+  §3a: postępowanie UPROSZCZONE — niezwłocznie, najpóźniej 1 MIESIĄC
+  ⭐⭐ §5: do terminów NIE wlicza się: terminów ustawowych na dokonanie
+    określonych czynności, doręczania publiczną usługą HYBRYDOWĄ,
+    zawieszenia, MEDIACJI oraz opóźnień z winy STRONY albo przyczyn
+    niezależnych od organu — odlicz je PRZED ponagleniem (art. 37 §3a)
 
 ⭐⭐ ART. 36 — OBOWIĄZEK zawiadomienia O zwłoce:
   §1: KAŻDY przypadek niezałatwienia sprawy W terminie Z art. 35 (LUB
@@ -90,8 +95,9 @@ starym mechanizmem "zażalenia do organu wyższego stopnia")
   Krok 2: Skarga do WSA (art. 53 §2b PPSA) — SKŁADANA za
     pośrednictwem organu, PO wniesieniu ponaglenia (⭐ NIE trzeba
     czekać NA rozpatrzenie ponaglenia — wystarczy je WNIEŚĆ)
-  → WSA MOŻE: zobowiązać organ DO działania + stwierdzić
-    bezczynność/przewlekłość (Z oceną RAŻĄCEGO naruszenia prawa) +
+  → WSA, uwzględniając skargę, ZOBOWIĄZUJE organ DO działania i STWIERDZA
+    bezczynność/przewlekłość (Z oceną RAŻĄCEGO naruszenia prawa, art. 149
+    § 1–1a PPSA); MOŻE ponadto, z urzędu albo na wniosek,
     wymierzyć GRZYWNĘ LUB przyznać skarżącemu SUMĘ pieniężną (do
     połowy kwoty z art. 154 § 6 PPSA) — art. 149 § 2 PPSA
 

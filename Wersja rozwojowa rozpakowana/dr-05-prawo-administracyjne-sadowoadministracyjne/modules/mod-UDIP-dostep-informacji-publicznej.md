@@ -53,16 +53,17 @@ Wniosek o udostępnienie informacji publicznej, odmowa udostępnienia (decyzja a
 ```
 Udostępnienie informacji:        niezwłocznie, nie później niż w 14 dniach
                                   (art. 13 ust. 1 UDIP — weryfikuj w ELI (RZĄD 1))
-Przedłużenie do 2 miesięcy:      gdy informacja wymaga przetworzenia / wyszukania
-                                  → organ musi powiadomić w terminie 14 dni
+Przedłużenie do 2 miesięcy:      gdy organ nie może udostępnić w 14 dni (z każdego powodu, nie tylko
+                                  przetworzenia) → w tym terminie musi podać powody opóźnienia i nowy
+                                  termin; liczy się 2 miesiące od ZŁOŻENIA wniosku (art. 13 ust. 2)
 Odwołanie od decyzji odmownej:   do organu wyższego stopnia (np. SKO) — KPA, 14 dni
                                   od doręczenia; organ odwoławczy rozpoznaje je w 14 dni
                                   (art. 16 ust. 2 pkt 1 UDIP)
 Wniosek o ponowne rozpatrzenie:  TYLKO gdy brak organu wyższego stopnia (art. 127 § 3 KPA)
 Skarga do WSA na decyzję:        30 dni od doręczenia decyzji ostatecznej (art. 53 § 1 PPSA)
 Skarga do WSA na bezczynność:    BEZ ponaglenia — UDIP go nie przewiduje, a KPA stosuje się tylko do
-                                  decyzji (NSA III OSK 2753/24, 19.03.2025; potwierdzone wtórnie: inforlex.pl, 2026-12-23; CBOSA niedostępna); (nie ma sztywnego terminu
-                                  — składaj gdy organ nie odpowiada po rozsądnym czasie)
+                                  decyzji (NSA III OSK 2753/24, 19.03.2025; potwierdzone wtórnie: inforlex.pl, 2026-12-23; CBOSA niedostępna); (bez terminu końcowego;
+                                  dopuszczalna po upływie 14 dni albo terminu wskazanego według art. 13 ust. 2)
 ```
 
 > ⚠️ Weryfikuj aktualne terminy w UDIP w ISAP — przepisy były nowelizowane.
@@ -87,8 +88,7 @@ Decyzja administracyjna (art. 16 UDIP) — musi mieć formę decyzji z uzasadnie
      ⚠️ art. 52 § 4 PPSA UCHYLONY. (Poprawione 2026-12-03, zgł. #168.)
 
   ↓ [MILCZENIE / BEZCZYNNOŚĆ]
-Ponaglenie do organu wyższego stopnia (art. 37 KPA)
-  ↓ [po upływie terminu z art. 13 UDIP; ponaglenie niewymagane]
+  ↓ [po upływie terminu z art. 13 UDIP; bez ponaglenia z art. 37 KPA]
 Skarga do WSA na bezczynność (art. 3 §2 pkt 8 PPSA)
   → WSA może: zobowiązać organ do udostępnienia + stwierdzić bezczynność +
     nałożyć grzywnę + przyznać sumę pieniężną wnioskodawcy

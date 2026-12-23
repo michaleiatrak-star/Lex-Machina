@@ -53,14 +53,17 @@ pierwotnie zasygnalizowanych luk W CAŁEJ rodzinie plików KPA
   STRON (w przypadkach Z art. 56 — zwrot KOSZTÓW stawiennictwa),
   koszty spowodowane OGLĘDZINAMI na miejscu, koszty DORĘCZENIA
   stronom pism URZĘDOWYCH, a TAKŻE koszty MEDIACJI (⭐ powiązanie
-  Z ugodą/mediacją, JUŻ opisaną W sekcji 4a innego pliku rodziny)
+  Z ugodą/mediacją, JUŻ opisaną W sekcji 4a innego pliku rodziny; W
+  sprawach, w których MOŻE być zawarta ugoda, koszty mediacji ponoszą
+  STRONY po równo, chyba że postanowią inaczej — art. 96l §2)
   — §2: organ MOŻE zaliczyć DO kosztów TAKŻE inne koszty
   BEZPOŚREDNIO związane Z rozstrzygnięciem sprawy
 
 ⭐ ART. 264 §1: JEDNOCZEŚNIE z wydaniem DECYZJI organ USTALI w
   drodze POSTANOWIENIA wysokość KOSZTÓW postępowania, OSOBY
   zobowiązane DO ich poniesienia ORAZ termin i SPOSÓB ich
-  uiszczenia
+  uiszczenia — ⭐⭐ §2: osobie zobowiązanej służy NA to postanowienie
+  ZAŻALENIE (7 dni, art. 141 §2)
 
 ⭐⭐ ART. 265 — ŚCIĄGANIE nieuiszczonych należności (uzupełnienie
   2026-08-13, luka z audytu pokrycia KPA): WSZELKIE nieuiszczone

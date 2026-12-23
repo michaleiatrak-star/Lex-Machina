@@ -45,7 +45,7 @@ Zdarzenie przed 31.10.2026 → brzmienie dotychczasowe; kontrola zarządzona prz
 | Żandarmeria Wojskowa | art. 31 ust. 1a, 11, 15, 15a, 16j, 18–19 | art. 4 |
 | ABW | art. 27 ust. 1a, 10, 11a, 14, 14a, 15l, 16, 16a | art. 5 |
 | CBA | art. 17 ust. 1a, 10, 14, 14a, 15j, 16–17 | art. 6 |
-| SKW / SWW | art. 31 ust. 1a, 8, 10, 13, 13a, 14j, 15, 15a | art. 7 |
+| SKW (nie SWW) | art. 31 ust. 1a, 8, 10, 13, 13a, 14j, 15, 15a | art. 7 |
 | KAS | art. 118 ust. 2, 8, 13, 13a, 16; art. 122 ust. 4; art. 123 ust. 1a, 3, 4 | art. 9 |
 | SOP | art. 42 ust. 3, art. 46 ust. 1, art. 49 ust. 2, art. 49a (nowy), art. 50, 53, 54 | art. 10 |
 | Prokuratura | art. 11 § 1 Prawa o prokuraturze (roczna informacja PG — nowe kategorie) | art. 8 |
@@ -92,16 +92,25 @@ Treść pozostałych ustępów — każdorazowo z t.j. i ELI aktu zmienianego, n
 ### Podstawa prawna (rozproszona w ustawach ustrojowych poszczególnych służb)
 
 ```
-□ Art. 19a ustawy o Policji — działania POLICJANTA POD PRZYKRYCIEM
-  (wnikanie w struktury przestępcze)
-□ Art. 20a-20b ustawy o Policji — posługiwanie się DOKUMENTAMI
-  PUBLICZNYMI uniemożliwiającymi ustalenie tożsamości funkcjonariusza
-  oraz ŚRODKAMI IDENTYFIKACJI ELEKTRONICZNEJ z danymi innymi niż
-  rzeczywiste — obejmuje to również MOŻLIWOŚĆ TWORZENIA/POSŁUGIWANIA
-  SIĘ podmiotem gospodarczym (firmą) jako elementem "legalizacji"
-□ Analogiczne przepisy w ustawach ustrojowych: ABW/AW (art. 21-27,
-  patrz `mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md` — NIE duplikuj,
-  tylko odsyłaj), Straż Graniczna, CBA, Żandarmeria Wojskowa
+□ Art. 19a ustawy o Policji — ZAKUP KONTROLOWANY i kontrolowane wręczenie
+  lub przyjęcie KORZYŚCI MAJĄTKOWEJ (także złożenie propozycji, ust. 2):
+  tylko do sprawdzenia UZYSKANYCH WCZEŚNIEJ WIARYGODNYCH informacji
+  o przestępstwie z art. 19 ust. 1; zarządza organ Policji po pisemnej
+  zgodzie prokuratora okręgowego (ust. 3), do 3 miesięcy + jednorazowo
+  3 miesiące, dalej wyjątkowo (ust. 4–5)
+□ Art. 19b — niejawne nadzorowanie przemieszczania i obrotu przedmiotami
+  przestępstwa (zawiadamia się prokuratora okręgowego)
+□ Art. 20a ust. 2–3a ustawy o Policji — posługiwanie się DOKUMENTAMI
+  uniemożliwiającymi ustalenie danych policjanta oraz ŚRODKAMI
+  IDENTYFIKACJI ELEKTRONICZNEJ z innymi danymi. ⚠️ Przepis NIE wspomina
+  o zakładaniu firmy — nie powołuj go jako wprost wyrażonej podstawy
+  „firmy przykrywkowej"
+□ Art. 20b — kiedy wolno UDZIELIĆ INFORMACJI o czynnościach operacyjnych
+  (m.in. żądanie sądu lub prokuratora, tryb art. 20ba)
+□ Analogiczne przepisy w ustawach ustrojowych: SG art. 9f–9g, CBA art. 19,
+  ŻW art. 32, SKW art. 33, KAS art. 119, ABW art. 29–30 i 35 (art. 27 =
+  kontrola operacyjna; patrz `mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md`
+  — NIE duplikuj, tylko odsyłaj)
 ```
 
 ### Typologia metod pracy operacyjnej (doktryna, J. Widacki)
@@ -152,9 +161,10 @@ wielotygodniowe SZKOLENIA (manipulacja, podstawy psychologii, zajęcia
 zdemaskowania i związaną z tym bezwzględność środowisk przestępczych —
 istotny kontekst przy ocenie WIARYGODNOŚCI dowodowej działań
 prowadzonych w ramach takiej operacji oraz przy analizie ewentualnych
-zarzutów PROWOKACJI (art. 24 ustawy o Policji dot. zakupu kontrolowanego/
-kombinacji operacyjnej — ⚠️ dokładna treść i granice dopuszczalnej
-prowokacji NIE zostały w pełni zbadane w tej sesji, zweryfikuj na ISAP
+zarzutów PROWOKACJI (art. 19a ustawy o Policji: czynność ma sprawdzać
+uzyskaną WCZEŚNIEJ wiarygodną informację o przestępstwie; w ustawach o ABW —
+art. 29 ust. 3 — i o CBA — art. 19 ust. 4 — wprost zakaz kierowania działaniami
+wyczerpującymi znamiona czynu zabronionego. ⚠️ Granice z orzecznictwa zweryfikuj
 przy konkretnej sprawie, zwłaszcza pod kątem linii obrony powołującej
 się na PRZEKROCZENIE granic dozwolonej czynności operacyjnej).
 
@@ -164,8 +174,9 @@ się na PRZEKROCZENIE granic dozwolonej czynności operacyjnej).
 □ Czy działanie funkcjonariusza/informatora mieściło się w granicach
   ustawowego umocowania (art. 19a i n. ustawy o Policji lub odpowiednik
   w ustawie właściwej służby), czy przekroczyło je (PROWOKACJA)?
-□ Czy dokumentacja/zgoda na czynność (np. zgoda sądu/prokuratora na
-  kontrolę operacyjną, jeśli wymagana dla danej metody) była PRAWIDŁOWA
+□ Czy dokumentacja/zgoda na czynność (kontrola operacyjna — postanowienie
+  sądu, art. 19; zakup kontrolowany — zarządzenie organu po pisemnej zgodzie
+  prokuratora okręgowego, art. 19a ust. 3) była PRAWIDŁOWA
   i aktualna w chwili działania?
 □ Czy "firma przykrywkowa" była wykorzystana WYŁĄCZNIE do celów
   operacyjnych, czy wykroczyła poza nie (np. rzeczywista działalność

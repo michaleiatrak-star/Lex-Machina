@@ -46,7 +46,7 @@
 > sporu kompetencyjnego przez NSA, doprecyzowanie wcześniej otwartej
 > flagi). Kontynuacja tej samej sesji: art. 189a-189c/189e (zakres
 > stosowania, definicja, lex mitior, siła wyższa) DOMKNIĘTE — Dział IVa
-> KPA (189a-189k) pokryty w CAŁOŚCI. Przy tej okazji WYKRYTO i
+> KPA (189a-189l) pokryty w CAŁOŚCI. Przy tej okazji WYKRYTO i
 > NAPRAWIONO regresję: wcześniejsza edycja niezamierzenie usunęła
 > treść art. 189d/189f (miarkowanie/odstąpienie) — przywrócona i
 > rozszerzona w sekcji 6.0a. Szczegóły: CHECKLIST-DEDUP.md, NOTA-11
@@ -72,7 +72,7 @@
 | 5 (Dział I) | Załatwianie spraw, bezczynność i przewlekłość, ponaglenie | `czesc-02-bezczynnosc-europejska-wspolpraca.md` |
 | 5 (Dział VIIIa) | Europejska współpraca administracyjna | `czesc-02-bezczynnosc-europejska-wspolpraca.md` |
 | 5a | Udział prokuratora (Dział IV, art. 182-189) | `czesc-03-prokurator-kary-administracyjne.md` |
-| 6 | Kary administracyjne — Dział IVa (art. 189a-189k) w CAŁOŚCI | `czesc-03-prokurator-kary-administracyjne.md` |
+| 6 | Kary administracyjne — Dział IVa (art. 189a-189l) w CAŁOŚCI | `czesc-03-prokurator-kary-administracyjne.md` |
 | 6a | Postępowanie uproszczone (Dział II, Rozdz. 14) | `czesc-04-uproszczone-wspoldzialanie.md` |
 | 6a1 | Współdziałanie organów (Dział II, Rozdz. 7, art. 106/106a) | `czesc-04-uproszczone-wspoldzialanie.md` |
 | 6b | Właściwość organów (Dział I, Rozdz. 4, art. 19-23, spory kompetencyjne) | `czesc-05-wlasciwosc-organow.md` |

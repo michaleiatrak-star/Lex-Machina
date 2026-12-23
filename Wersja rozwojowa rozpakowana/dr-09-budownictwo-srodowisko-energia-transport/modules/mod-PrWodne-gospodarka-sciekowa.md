@@ -40,7 +40,7 @@ ZASADA: właściciel nieruchomości ma OBOWIĄZEK przyłączenia do
   chyba że budowa sieci jest TECHNICZNIE lub EKONOMICZNIE
   NIEUZASADNIONA (wtedy: obowiązek wyposażenia w zbiornik
   bezodpływowy — szambo — LUB przydomową oczyszczalnię ścieków,
-  art. 5 ust. 2)
+  również art. 5 ust. 1 pkt 2; ust. 2 dotyczy terenu budowy)
 
 ⚠️ KLUCZOWA NIEŚCISŁOŚĆ DO UNIKANIA: USTAWA NIE OKREŚLA TERMINU, w
   którym właściciel MUSI wykonać przyłącze — wójt/burmistrz/prezydent
@@ -59,11 +59,11 @@ ZASADA: właściciel nieruchomości ma OBOWIĄZEK przyłączenia do
 
 JEDYNY WYJĄTEK zwalniający z obowiązku przyłączenia mimo dostępnej
   sieci: nieruchomość WYPOSAŻONA w PRZYDOMOWĄ OCZYSZCZALNIĘ ŚCIEKÓW
-  spełniającą wymagania techniczne — ALE TYLKO jeśli oczyszczalnia
-  została WYBUDOWANA I ODEBRANA PRZED pojawieniem się sieci
-  kanalizacyjnej (prawo chroni już istniejące, legalne inwestycje;
-  NIE MOŻNA budować oczyszczalni PO powstaniu sieci, żeby uniknąć
-  przyłącza — organ odmówi/wniesie sprzeciw wobec zgłoszenia)
+  spełniającą wymagania określone w przepisach odrębnych (art. 5 ust. 1
+  pkt 2 in fine ucpg). Przepis NIE zawiera warunku, że oczyszczalnia
+  powstała PRZED siecią.
+  ⚠️ NIEUSTALONE: czy zwalnia także oczyszczalnia zbudowana PO powstaniu
+  sieci — sprawdź orzecznictwo w CBOSA i stanowisko organu przed budową
   ⚠️ ZWYKŁE SZAMBO (zbiornik bezodpływowy) NIE JEST oczyszczalnią —
   ten wyjątek GO NIE DOTYCZY, niezależnie od tego, jak szczelne/nowe
 
@@ -72,8 +72,10 @@ PROCEDURA EGZEKWOWANIA przy niewykonaniu obowiązku:
      wykonanie przyłącza w określonym w DECYZJI terminie (dopiero na
      TYM etapie pojawia się konkretna data)
   2) Odwołanie od decyzji — na zasadach ogólnych KPA
-  3) Przy dalszym niewykonaniu → WYKONANIE ZASTĘPCZE: gmina zleca
-     wykonanie przyłącza wybranej firmie NA KOSZT właściciela
+  3) Przy dalszym niewykonaniu → egzekucja administracyjna decyzji
+     (art. 5 ust. 9 ucpg) w trybie ustawy z 17.06.1966 o postępowaniu
+     egzekucyjnym w administracji — wykonanie zastępcze na koszt
+     właściciela dopiero jako środek w tym postępowaniu
 
 KONTROLE GMINNE (obowiązek od nowelizacji 2022 r.): gminy mają
   obowiązek na bieżąco AKTUALIZOWAĆ EWIDENCJĘ zbiorników
@@ -100,14 +102,19 @@ SANKCJE:
 BUDOWA SZAMBA (zbiornika bezodpływowego) — WYMOGI FORMALNE:
   → Zbiorniki DO 10 m³ pojemności: BEZ pozwolenia na budowę, TYLKO
     ZGŁOSZENIE do organu architektoniczno-budowlanego (starostwo/urząd
-    miasta na prawach powiatu) — art. 29 ust. 1 pkt 3 w zw. z art. 30
-    ust. 1 PrBud
+    miasta na prawach powiatu) — art. 29 ust. 1 pkt 6 w zw. z art. 30
+    ust. 1b PrBud (przydomowa oczyszczalnia do 7,50 m³/dobę — pkt 5)
   → ODLEGŁOŚCI (rozporządzenie ws. warunków technicznych budynków —
     ⛔ rozp. z 12.04.2002 nie obowiązuje od 20.09.2026; nowe WT – Dz.U. 2026 poz. 1579
     (od 1.12.2026; sprawy sprzed – § 394); przejściowo art. 102a–102b PrBud,
     Dz.U. 2026 poz. 1161 → `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a):
-    min. **5 M** od okien/drzwi zewnętrznych budynków przeznaczonych
-    na pobyt ludzi; min. **2 M** od granicy działki sąsiedniej
+    § 29 WT, liczone od pokrywy i wylotu wentylacji zbiornika do 15 m³:
+    ZASADA min. **15 M** od okien pomieszczeń na pobyt ludzi i drzwi
+    zewnętrznych budynku oraz min. **7,5 M** od granicy działki, drogi lub ciągu
+    pieszego (ust. 1 pkt 1); WYJĄTEK dla zabudowy jednorodzinnej, zagrodowej
+    i budynku rekreacji indywidualnej: min. **5 M** i **2 M** (ust. 2);
+    zbiorniki powyżej 15 do 50 m³ — 30 m, 7,5 m od granicy i 10 m od
+    drogi lub ciągu pieszego (ust. 1 pkt 2)
 
 Potwierdzone w 7+ zgodnych źródłach z 2024-2026 (blog.ongeo.pl [15.06.
 2026 — sprostowanie medialnych alarmów], portalsamorzadowy.pl [x2],
@@ -130,18 +137,24 @@ LUB ogólnodostępny hydrant):
 
 1) ODCIĘCIE ZA ZALEGŁOŚCI PŁATNICZE:
    → Przesłanka: brak zapłaty za DWA PEŁNE OKRESY OBRACHUNKOWE
+     następujące PO otrzymaniu upomnienia (art. 8 ust. 1 pkt 2 UZZW,
+     t.j. Dz.U. 2024 poz. 757)
    → Warunek WSTĘPNY: wcześniejsze UPOMNIENIE — termin biegnie
      DOPIERO od doręczenia upomnienia zalegającemu
    → Termin PRZED faktycznym odcięciem: informacja o ZAMIARZE
      odcięcia ORAZ o sposobie udostępnienia punktu zastępczego —
-     CO NAJMNIEJ **20 DNI** przed odcięciem
+     CO NAJMNIEJ **20 DNI** przed odcięciem — odbiorcy, państwowemu
+     powiatowemu inspektorowi sanitarnemu i wójtowi (art. 8 ust. 3)
    → OBOWIĄZEK przedsiębiorstwa: mimo odcięcia regularnego przyłącza,
      MUSI udostępnić ZASTĘPCZY punkt poboru (najczęściej beczkowóz,
-     czasem ogólnodostępny hydrant) — zapewniający MINIMUM SANITARNE
+     czasem ogólnodostępny hydrant) — art. 8 ust. 2; obowiązek dotyczy
+     odcięcia za zaległości, nie odcięcia z ust. 1 pkt 1, 3 i 4 (np.
+     nielegalny pobór)
    → ⚠️ Odbiorcy w budynkach WIELOLOKALOWYCH: umowa jest zawierana ZE
-     WSPÓLNOTĄ/SPÓŁDZIELNIĄ/ZARZĄDCĄ, NIE z indywidualnym mieszkańcem
-     — mieszkaniec NIE JEST bezpośrednim "odbiorcą usług" w rozumieniu
-     ustawy, co ma znaczenie przy analizie kto może być odcięty
+     WŁAŚCICIELEM LUB ZARZĄDCĄ budynku (art. 6 ust. 5 UZZW), chyba że na
+     ich wniosek zawarto ją także z osobą korzystającą z lokalu (ust. 6 —
+     warunki pkt 1–7; ust. 7 — za zgodą przedsiębiorstwa). Ustal, kto ma
+     umowę: od tego zależy, kogo i jak można odciąć
 
 2) SYTUACJA KRYZYSOWA (awaria sieci, skażenie, klęska żywiołowa, akt
    terrorystyczny, zagrożenie bezpieczeństwa kraju):
@@ -156,10 +169,13 @@ LUB ogólnodostępny hydrant):
      przepisów, WARTA odnotowania przy doradzaniu jednostkom
      samorządu/przedsiębiorstwom wodociągowym o obowiązkach
      planistycznych
-   → Podstawa formalna: rozporządzenie ws. zapewnienia funkcjonowania
-     publicznych urządzeń zaopatrzenia w wodę w warunkach specjalnych
-     (M.P. — dokładny numer i pozycja do zweryfikowania na ISAP przed
-     cytowaniem)
+   → Podstawa formalna: gminny plan zarządzania kryzysowego (art. 5 i 19
+     ustawy o zarządzaniu kryzysowym, t.j. Dz.U. 2026 poz. 574) oraz zadanie
+     wójta utrzymywania infrastruktury ochrony ludności i zaopatrzenia
+     w wodę (art. 10 ust. 1 pkt 7 ustawy z 5.12.2024 o ochronie ludności
+     i obronie cywilnej, Dz.U. 2024 poz. 1907).
+     ⛔ Zarządzenie z M.P. 1995 nr 59 poz. 663 (urządzenia zaopatrzenia
+     w wodę w warunkach specjalnych) uchylone 30.03.2001 — nie powołuj
 
 Potwierdzone w 5+ zgodnych źródłach (lexlege.pl — dosłowny tekst
 ustawy, infor.pl, witrynawiejska.org.pl [12.05.2026], raport NIK
@@ -336,6 +352,6 @@ Przed odpowiedzią lub pismem zastosuj:
 Prawo wodne: Dz.U. 2026 poz. 1335 t.j. (obwieszczenie 17.09.2026, ogł. 14.10.2026) ✅ [VER] RZĄD 1 2026-10-15 (ELI); brak zmian po t.j. do 2026-10-15; ⚡ po t.j.: **Dz.U. 2026 poz. 1358** (ustawa z 4.09.2026 o zmianie ustawy – Prawo wodne, ogł. 19.10.2026, w mocy 3.11.2026; tekst odczytany ✅ [VER: ELI DU/2026/1358 text.pdf, RZĄD 1, 2026-10-20] — zmienia WYŁĄCZNIE przepisy o kąpieliskach (wdrożenie dyr. 2006/7/WE): art. 16 pkt 15a, 23, 50c (definicje: duża liczba kąpiących się, klasyfikacja wody w kąpielisku, stały zakaz kąpieli), art. 44 ust. 4, art. 45 ust. 2, nowy art. 46a, art. 47 ust. 2 pkt 5, art. 240 ust. 3 pkt 14a, art. 344 ust. 5 pkt 9–10 (sinice, makroalgi), art. 345 ust. 1–2 (harmonogram próbek), art. 346 ust. 1, 6, 7, 9, art. 347 ust. 2a i 3; ⛔ gospodarki ściekowej i opłat nie dotyczy — żaden moduł korpusu nie obejmuje kąpielisk); ⚡ po t.j.: **Dz.U. 2026 poz. 1632** (w mocy 2026-12-22) — art. 340 ust. 2 pkt 2, ust. 3, 3a–3d (protokół kontroli gospodarowania wodami: podpis kontrolowanego albo upoważnionego przedstawiciela, zastrzeżenia w 7 dni, rozpatrzenie w 7 dni); kontrole z art. 335 ust. 1 w toku — nowe brzmienie, terminy biegną od 2026-12-22 (art. 6 ustawy 2026/1632) ✅ [VER: ELI DU/2026/1632 text.pdf, 2026-12-16] ✅ [VER] RZĄD 1 2026-10-20 (metadane ELI DU/2026/1358, `Akty zmieniające` DU/2017/1566); t.j. obejmuje 2025/1535, 2026/445, 605, 815 (od 4.07.2026 — art. 18: art. 240 ust. 3 pkt 24), 1033 oraz 2026/1156 (w tekście jako brzmienie od 1.01.2027) (⛔ KOREKTA: było „2024 poz. 1773” — t.j. ustawy o minimalnym wynagrodzeniu)
   Metrum kontrolne: Dz.U. 2026 poz. 1335 — weryfikuj w ELI (RZĄD 1) czy jest nowszy t.j. (poprzedni t.j. 2025/960)
   ✅ VER: isap.sejm.gov.pl 2026-06-05
-  → Źródło: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241773
+  → Źródło: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001335
 Wody Polskie: https://wody.gov.pl
 ```

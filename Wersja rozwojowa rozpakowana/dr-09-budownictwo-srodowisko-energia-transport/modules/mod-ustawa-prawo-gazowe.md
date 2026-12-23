@@ -19,23 +19,36 @@
 ```
 Organ regulacyjny: Prezes Urzedu Regulacji Energetyki (URE)
 Sprzedaz gazu:     Liberalizowany rynek - wiele podmiotow, wybor sprzedawcy
-Taryfy:            Operatorzy systemu gazowego zatwierdza taryfy URE
-                   Sprzedaz do odbiorow: taryfy lub oferty rynkowe
-Magazynowanie:     GAZ-SYSTEM - operator systemu przesylowego
+Taryfy:            Operatorzy systemu gazowego: taryfy zatwierdza Prezes URE (art. 47 PrEn)
+                   Sprzedaz (obrot): co do zasady bez zatwierdzania (art. 47 ust. 1a), ALE
+                   taryfy dla gospodarstw domowych i innych odbiorcow z art. 62b ust. 1 pkt 2
+                   podlegaja zatwierdzeniu — do 31.12.2027
+Magazynowanie:     operator systemu magazynowania (art. 3 pkt 26 PrEn); przesylanie —
+                   operator systemu przesylowego (pkt 24), GAZ-SYSTEM
 ```
 
 ## Obowiazek sprzedazy na gieldzie (TGE)
 ```
-Obowiazek gieldowy: Sprzedawcy gazu musza oferowac na TGE (Towarowa Gielda Energii)
-                    okreslony % wolumenu
+Obowiazek gieldowy: art. 49b PrEn — przedsiebiorstwo obrotu sprzedaje na gieldzie towarowej
+                    (lub rynku/platformie z ust. 1) nie mniej niz 55 % gazu wysokometanowego
+                    wprowadzonego w danym roku do sieci przesylowej; wylaczenia: ust. 2–3
 Cele: Transparentnosc cen, rynek spot i terminowy
 ```
 
-## Ochrona odbiorcy wrazliwego (art. 3 pkt 13c PrEn.)
+## Ochrona odbiorcy wrazliwego paliw gazowych (art. 3 pkt 13d PrEn; pkt 13c = energia elektryczna)
 ```
-Odbiorca wrazliwy gazu:    Osoba fizyczna, kobieta w ciazy lub grzejnik glowny
-Ochrona: Zasilanie nieprzerwane w sezonie grzewczym nawet przy dlugach
-Zmiana sprzedawcy:         Wniosek do sprzedawcy z 1-miesiac wypowiedzeniem
+Odbiorca wrazliwy gazu:    osoba z przyznanym ryczaltem na zakup opalu (art. 6 ust. 7 ustawy
+                           o dodatkach mieszkaniowych), bedaca strona umowy kompleksowej lub
+                           sprzedazy gazu i zamieszkujaca w miejscu dostarczania
+Ochrona: ⛔ BRAK zimowego zakazu odciecia gazu — zakaz 1.11–31.03 dotyczy energii elektrycznej
+         (art. 6b ust. 3d). Gaz mozna wstrzymac po 30 dniach zwloki (art. 6b ust. 1–2) i pisemnym
+         powiadomieniu z 14 dniami na zaplate (ust. 3); reklamacja odbiorcy w gosp. domowym w 14 dni
+         od powiadomienia wstrzymuje odciecie (art. 6c ust. 1); licznik przedplatowy na wniosek
+         odbiorcy wrazliwego — w 21 dni, na koszt przedsiebiorstwa (art. 6f)
+Zmiana sprzedawcy:         gospodarstwo domowe: umowa rozwiazuje sie z ostatnim
+                           dniem miesiaca nastepujacego po miesiacu, w ktorym oswiadczenie dotarlo
+                           do sprzedawcy (art. 4j ust. 4), mozna wskazac termin pozniejszy; umowa terminowa —
+                           mozliwe koszty z umowy (ust. 3a); operator umozliwia zmiane w 21 dni (ust. 6)
 ```
 
 ## Gaz LNG i biogas
@@ -46,7 +59,8 @@ Biometan:                 art. 3 pkt 3a PrEn — paliwa gazowe obejmuja biometan
                           przylaczenia instalacji biometanu: lokalizacja alternatywna / maks. dostepna moc,
                           uzasadnienie (w brzmieniu od 2026-12-01 (2026/1347)); gazociag bezposredni biogazu/
                           biometanu — art. 7a ust. 5–7, art. 7a¹ PrEn [OD 2027-10-17: 2026/1347]
-Wodor:                    Przepisy w toku - blending H2 do sieci i pure H2
+Wodor:                    PrEn reguluje juz sieci i operatorow wodorowych (definicje: art. 3 pkt 77–92);
+                          domieszki H2 do sieci gazowej — sprawdz aktualne przepisy
 web_search: "wodor siec gazowa Polska regulacje 2025 2026"
 ```
 

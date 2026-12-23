@@ -33,7 +33,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 | Konst. art. 45 | prawo do sądu; ust. 2 — wyłączenie jawności, wyrok ogłaszany publicznie |
 | Konst. art. 51 ust. 3–4 | dostęp do dotyczących danej osoby urzędowych dokumentów; sprostowanie i usunięcie informacji |
 | Konst. art. 54, 61 | wolność wypowiedzi; prawo do informacji publicznej i podstawy jego ograniczenia (art. 61 ust. 3) |
-| Konst. art. 77 ust. 1–2, art. 78 | odszkodowanie za niezgodne z prawem działanie władzy; zakaz zamykania drogi sądowej; zaskarżalność orzeczeń I instancji |
+| Konst. art. 77 ust. 1–2, art. 78 | odszkodowanie za niezgodne z prawem działanie władzy; zakaz zamykania drogi sądowej; zaskarżalność orzeczeń i decyzji I instancji (wyjątki i tryb określa ustawa) |
 | Konst. art. 79 | skarga konstytucyjna: przedmiotem jest **przepis** będący podstawą ostatecznego orzeczenia, nie samo orzeczenie; nie dotyczy praw z art. 56 |
 | Konst. art. 80 | wniosek do Rzecznika Praw Obywatelskich |
 | Konst. art. 190 ust. 1, 3, 4 | moc orzeczeń TK; odroczenie utraty mocy do 18 miesięcy (ustawa) lub 12 (inny akt); wzruszenie orzeczeń opartych na niekonstytucyjnym przepisie |

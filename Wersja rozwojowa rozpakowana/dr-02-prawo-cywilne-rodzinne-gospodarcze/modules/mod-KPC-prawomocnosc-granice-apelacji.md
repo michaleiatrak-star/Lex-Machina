@@ -69,8 +69,8 @@ tę lukę dla dwóch najpilniejszych tematów.
      ⚠️ jeśli sąd orzekł PONAD żądanie [plus] albo o CZYMŚ INNYM
      [aliud] — powagą objęte jest to, o CZYM RZECZYWIŚCIE
      rozstrzygnięto, nie to, o czym sąd POWINIEN był rozstrzygnąć —
-     kwestia sporna w doktrynie, ale dominujące stanowisko orzecznicze
-     SN [np. post. V CSK 673/14])
+     kwestia sporna; stanowisko SN wyszukaj przed powołaniem
+     [V CSK 673/14 tej tezy NIE zawiera — odczyt 2026-12-23])
   2) OGRANICZENIE PODMIOTOWE: TYLKO MIĘDZY TYMI SAMYMI STRONAMI (⭐
      nowe powództwo z UDZIAŁEM innej osoby — nawet w tej samej
      sprawie faktycznej — NIE JEST zablokowane powagą rzeczy
@@ -187,10 +187,10 @@ tę lukę dla dwóch najpilniejszych tematów.
 |---|---|
 | Egzekucja i windykacja (KPC cz. III) | `mod-KPC-egzekucja-windykacja.md` — NIE duplikować |
 | Arbitraż i mediacja (KPC cz. V) | `mod-KPC-arbitraz-mediacja-ADR.md` (DR-02/DR-12) |
-| Skarga kasacyjna do SN (KPC Dział Va, art. 398¹-398²¹) | ⚠️ POZA zakresem tej naprawy — nadal bez podstawy prawnej, punkt startowy |
+| Skarga kasacyjna do SN (KPC Dział Va, art. 398¹-398²¹) | sekcja „Skarga kasacyjna do SN” niżej; postępowanie nieprocesowe (art. 519¹) — `mod-KPC-nieproces-czesc-ogolna.md` |
 | Skarga na orzeczenie referendarza (KPC Dział Vb, art. 398²²-398²⁴) | Treść ISTNIEJE, ale w `prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/SPH-inne.md` (moduł DRAFTOWANIA pism), NIE w kanonicznym module DR- — ✅ ZWERYFIKOWANE 2026-08-14: to NIE jest realna luka merytoryczna, tylko rozproszenie lokalizacji (patrz F-65, punkt zamknięty jako "fałszywy alarm") |
-| Zażalenie (KPC Dział V, Rozdział 2) | ⚠️ POZA zakresem tej naprawy, punkt startowy |
-| Wznowienie postępowania CYWILNEGO (KPC Dział VI) | ⚠️ POZA zakresem tej naprawy, punkt startowy — NIE mylić z wznowieniem postępowania ADMINISTRACYJNEGO (DR-05, `mod-KPA-tryby-nadzwyczajne-i-strategia.md`) |
+| Zażalenie (KPC Dział V, Rozdział 2) | sekcja „Wybór środka” niżej |
+| Wznowienie postępowania CYWILNEGO (KPC Dział VI) | `mod-KPC-uzupelnienie-pokrycia-2026.md`, pkt 4 — NIE mylić z wznowieniem postępowania ADMINISTRACYJNEGO (DR-05, `mod-KPA-tryby-nadzwyczajne-i-strategia.md`) |
 
 ## ŁĄCZ Z
 
@@ -202,10 +202,6 @@ tę lukę dla dwóch najpilniejszych tematów.
 ---
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
-- Skarga kasacyjna do SN (art. 398¹-398²¹) — całkowicie poza zakresem
-  tej naprawy, wciąż bez podstawy prawnej w żadnym module DR-.
-- Zażalenie (art. 394 i n.) — poza zakresem.
-- Wznowienie postępowania cywilnego (art. 399-416¹) — poza zakresem.
 - Dokładne przesłanki wyboru między rozstrzygnięciem merytorycznym a
   kasatoryjnym przez sąd II instancji (art. 386 §2-4 w pełnym
   brzmieniu).
@@ -216,6 +212,62 @@ tę lukę dla dwóch najpilniejszych tematów.
 ## Środki odwoławcze w praktyce — apelacja i zażalenie (dodano 2026-11-19)
 
 > Praktyka ze źródeł (2026-11-19): każda reguła ma źródło (Pn). Orzeczenia przytoczone przez źródła wtórne oznaczone `[ORZ-DO-WERYFIKACJI]` — przed powołaniem `weryfikator-orzeczen`. Tezy źródeł starszych niż t.j. sprawdzone z t.j.; rozbieżność = KOREKTA.
+
+### Skarga kasacyjna do SN (art. 398¹–398²¹ KPC, t.j. 2026/468)
+
+```
+CO: prawomocny wyrok sądu II instancji albo postanowienie o odrzuceniu pozwu
+  lub umorzeniu postępowania kończące sprawę (art. 398¹ § 1)
+KTO: strona; także Prokurator Generalny, RPO, RPD (tylko z podstaw z art. 398³ § 2
+  i dopóki skargi w tym zakresie nie wniosła strona — art. 398¹ § 2)
+⛔ NIEDOPUSZCZALNA (art. 398²):
+  → prawa majątkowe: wartość przedmiotu ZASKARŻENIA poniżej 50 000 zł;
+    prawo pracy i ubezpieczenia społeczne: poniżej 10 000 zł
+    WYJĄTEK bez progu: przyznanie i wstrzymanie emerytury lub renty, objęcie
+    obowiązkiem ubezpieczenia społecznego, odszkodowanie za szkodę wyrządzoną
+    prawomocnym orzeczeniem niezgodnym z prawem
+  → bez względu na wartość (§ 2): rozwód, separacja, alimenty, czynsz najmu lub
+    dzierżawy, naruszenie posiadania; kary porządkowe, świadectwo pracy i roszczenia
+    z nim związane, deputaty; sprawy rozpoznane w postępowaniu UPROSZCZONYM;
+    odwołania od decyzji PIP z art. 14b ust. 8 ustawy o PIP (pkt 4, od 2026-07-08 — 2026/473)
+  → ustalenie nieistnienia lub unieważnienie małżeństwa, gdy strona po
+    uprawomocnieniu zawarła nowe małżeństwo (§ 3); powództwo oczywiście
+    bezzasadne oddalone z art. 191¹ (§ 4–5)
+TERMIN: 2 MIESIĄCE od doręczenia orzeczenia Z UZASADNIENIEM; do sądu, który je wydał
+  (art. 398⁵ § 1) — najpierw wniosek o doręczenie z uzasadnieniem.
+  PG, RPO, RPD: 6 miesięcy od uprawomocnienia, a gdy strona zażądała doręczenia
+  z uzasadnieniem — od doręczenia stronie (§ 2)
+  Pełnomocnik z urzędu, wniosek złożony w terminie: termin biegnie od doręczenia
+  orzeczenia PEŁNOMOCNIKOWI (art. 124 § 3); po oddaleniu wniosku — art. 124 § 4
+PRZYMUS: adwokat albo radca prawny, w sprawach własności intelektualnej także
+  rzecznik patentowy; wyjątki — art. 87¹ § 2–3
+PODSTAWY (art. 398³): naruszenie prawa materialnego albo przepisów postępowania,
+  gdy uchybienie mogło mieć istotny wpływ na wynik.
+  ⛔ NIE: ustalenie faktów i ocena dowodów (§ 3); nowe fakty i dowody (art. 398¹³ § 2)
+TREŚĆ (art. 398⁴): 1) zaskarżone orzeczenie i zakres, 2) podstawy z uzasadnieniem,
+  3) wniosek o uchylenie albo uchylenie i zmianę z zakresem; ODRĘBNIE wniosek
+  o PRZYJĘCIE do rozpoznania z uzasadnieniem (§ 2); wartość przedmiotu zaskarżenia;
+  dwa dodatkowe odpisy (SN i PG)
+  ⛔ Brak elementu z § 1 albo opłaty = ODRZUCENIE bez wezwania (art. 398⁶ § 2)
+  i zawiadomienie samorządu zawodowego przy braku z § 1 (§ 4). Uzupełnić w tydzień
+  można tylko braki z § 2 i 3 (§ 1)
+PRZEDSĄD (art. 398⁹ § 1), wystarczy jedna: istotne zagadnienie prawne; potrzeba
+  wykładni przepisów budzących poważne wątpliwości lub rozbieżności; nieważność
+  postępowania; oczywista zasadność. Odmowa — bez pisemnego uzasadnienia (§ 2)
+ODPOWIEDŹ: 2 tygodnie od doręczenia skargi, do sądu II instancji (art. 398⁷ § 1)
+ROZPOZNANIE: posiedzenie niejawne; rozprawa, gdy występuje istotne zagadnienie prawne
+  i skarżący wnosił o nią W SKARDZE, albo z innych względów (art. 398¹¹ § 1);
+  granice zaskarżenia i podstaw, z urzędu tylko nieważność (art. 398¹³ § 1)
+WYNIK: oddalenie także mimo błędnego uzasadnienia, gdy orzeczenie odpowiada prawu
+  (art. 398¹⁴); uchylenie i przekazanie, innemu składowi (art. 398¹⁵); orzeczenie co do
+  istoty na WNIOSEK, gdy oczywiście uzasadnione jest naruszenie prawa materialnego
+  (art. 398¹⁶); wykładnia SN wiąże w tej sprawie (art. 398²⁰)
+OPŁATA: jak od pozwu, od wartości przedmiotu zaskarżenia (art. 3 ust. 2 pkt 3,
+  art. 13 KSCU); opłaty szczególne i zwolnienia — moduł KSCU
+```
+⚠️ Wniesienie skargi nie wstrzymuje wykonania: potrzebny WNIOSEK do sądu II instancji i groźba
+niepowetowanej szkody (art. 388 § 1 KPC); z urzędu wstrzymuje się tylko sprzedaż nieruchomości,
+do upływu terminu do wniesienia skargi (§ 3).
 
 ### Wybór środka (KPC, t.j. 2026/468)
 

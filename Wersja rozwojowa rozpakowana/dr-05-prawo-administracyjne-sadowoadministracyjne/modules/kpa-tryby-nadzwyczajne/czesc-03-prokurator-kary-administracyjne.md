@@ -82,7 +82,7 @@ materiał szkoleniowy].
 
 ---
 
-## 6. KARY ADMINISTRACYJNE — DZIAŁ IVA KPA (art. 189a–189k)
+## 6. KARY ADMINISTRACYJNE — DZIAŁ IVA KPA (art. 189a–189l)
 
 ### 6.0 ⭐⭐⭐ ZAKRES STOSOWANIA, DEFINICJA, PRAWO MIĘDZYCZASOWE,
 SIŁA WYŻSZA (art. 189a–189c, 189e KPA) — dodano 2026-08-13,
@@ -305,7 +305,8 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
     prawomocnego ORZECZENIA sądu powszechnego WŁAŚCIWEGO do
     rozpoznania odwołania OD decyzji o karze) — SAMO wszczęcie
     postępowania LUB wydanie NIEOSTATECZNEJ decyzji NIE wystarcza,
-    ABY przerwać bieg TEGO terminu — organ POWINIEN uwzględniać
+    ABY zachować TEN termin (wniesienie skargi do sądu
+    ZAWIESZA jego bieg — §4 pkt 1 art. 189h) — organ POWINIEN uwzględniać
     upływ TERMINU z URZĘDU
 
 ⭐⭐⭐ ART. 189h — PRZERWANIE i ZAWIESZENIE biegu terminu
@@ -330,7 +331,8 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
     ZABEZPIECZAJĄCEGO w trybie przepisów O postępowaniu
     egzekucyjnym w ADMINISTRACJI, 4) podjęcia postępowania W przypadku z
     art. 97 §2 (⭐ CZTERY odrębne zdarzenia
-    "resetujące"/wznawiające BIEG terminu — praktycznie ISTOTNE
+    wznawiające BIEG terminu; zawieszenie NIE zeruje okresu, który już
+    upłynął — praktycznie ISTOTNE
     przy sprawach ZAWISŁYCH równolegle przed kilkoma organami/sądami)
 
 ⭐⭐⭐ ART. 189i — ZALEGŁA administracyjna kara PIENIĘŻNA:

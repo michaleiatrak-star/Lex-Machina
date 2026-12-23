@@ -16,7 +16,7 @@ pełnomocnik, żeby doprowadzić do porozumienia"**. Wypełnia lukę odnotowaną
 wprost w `CHECKLIST-DEDUP.md` ("brak jeszcze modułu ogólnego" dla mediacji
 cywilnej poza kontekstem rozwodowym).
 
-> ⛔ NIE DUBLUJ: podstawy ustawowej (KPC art. 1831-18315), statusu mediatora
+> ⛔ NIE DUBLUJ: podstawy ustawowej (KPC art. 183¹–183¹⁵), statusu mediatora
 > (zwykły/stały/KRM), wzoru wniosku o mediację, skutków procesowych ugody —
 > to wszystko pozostaje w `mod-KPC-arbitraz-mediacja-ADR.md`. Ten moduł
 > dostarcza WYŁĄCZNIE warstwę technik/metodyki, niezależną od tego, w jakim
@@ -41,15 +41,22 @@ standard, do którego odwołuje się orzecznictwo i doktryna przy ocenie
 jakości przeprowadzonej mediacji.
 
 1. **Dobrowolność** — każda ze stron może wycofać się z mediacji w każdym
-   momencie, bez negatywnych konsekwencji procesowych z samego faktu wycofania.
+   momencie. ⚠️ W sprawie cywilnej odmowa mediacji bez uzasadnionej przyczyny
+   albo nieusprawiedliwione niestawiennictwo na posiedzeniu mediacyjnym po
+   wyrażeniu zgody mogą skutkować obciążeniem kosztami procesu niezależnie od
+   wyniku (KPC art. 103 § 3 pkt 1¹ i 2).
 2. **Bezstronność** — mediator nie faworyzuje żadnej ze stron; jeśli nie
    jest w stanie zachować bezstronności, ma OBOWIĄZEK wycofać się z mediacji.
 3. **Neutralność** — mediator nie narzuca własnych rozwiązań ani ocen co do
    przedmiotu sporu (odróżnia to mediację facylitatywną od ewaluacyjnej —
    sekcja 3).
-4. **Poufność** — to, co dzieje się w mediacji, nie może być wykorzystane
-   jako dowód w późniejszym postępowaniu sądowym (już odnotowane w
-   `mod-KRO-rodzinne.md` dla spraw rozwodowych — tu jako zasada ogólna).
+4. **Poufność** (KPC art. 183⁴) — mediator, strony i inni uczestnicy zachowują
+   w tajemnicy fakty poznane w związku z mediacją, a powoływanie się w procesie
+   na propozycje ugodowe, ustępstwa i inne oświadczenia z mediacji jest
+   bezskuteczne (§ 2–3). Strony mogą zwolnić mediatora i inne osoby z tajemnicy
+   (§ 2 zd. 2) — wtedy mediator może zeznawać (art. 259¹). Przepis nie wyłącza
+   dowodów istniejących niezależnie od mediacji. W sprawie karnej: KPK art. 178a
+   (wyjątek: przestępstwa z art. 240 § 1 KK).
 5. **Akceptowalność** — strony akceptują osobę mediatora i zasady procesu;
    brak akceptacji = przesłanka do zmiany mediatora lub przerwania mediacji.
 
@@ -87,7 +94,7 @@ ETAP 4 — Generowanie opcji i dochodzenie do porozumienia
   kreatywności stron.
 
 ETAP 5 — Spotkania indywidualne (caucus)
-  Patrz sekcja 5 — osobna sesja z każdą stroną, z zachowaniem poufności
+  Patrz sekcja 7 — osobna sesja z każdą stroną, z zachowaniem poufności
   między caucusami (mediator NIE przekazuje drugiej stronie informacji
   z caucusu bez wyraźnej zgody).
 
@@ -349,6 +356,8 @@ zamiast zwykłego kompromisu.
 
 ---
 
+## 3. STYLE (MODELE) MEDIACJI
+
 Za: Gmurzyńska/Morek, *Mediacje. Teoria i praktyka*, rozdz. 9.2 (rodzaje
 mediacji) — pełna typologia polskiej doktryny:
 
@@ -545,6 +554,8 @@ w reakcji na milczenie bywa niepotrzebną stratą pozycji negocjacyjnej.
 ---
 
 
+## 7. CAUCUS (SPOTKANIA INDYWIDUALNE)
+
 **Definicja:** odrębna sesja mediatora z JEDNĄ stroną, bez obecności drugiej.
 
 **Zasady:**
@@ -616,6 +627,8 @@ komunikatów niewerbalnych.
 ---
 
 
+## 8. PRZECIWWSKAZANIA I NIERÓWNOWAGA SIŁ
+
 Rozszerzenie już istniejącego w `mod-KRO-rodzinne.md` punktu (przemoc
 domowa jako przeciwwskazanie do mediacji rozwodowej) na ogólną teorię:
 
@@ -658,8 +671,8 @@ KROK 2 — Oszacuj (na ile możliwe) BATNA drugiej strony i sprawdź, czy ZOPA
          w ogóle istnieje (sekcja 5B). Brak nakładania się zakresów →
          rozważ poszerzenie zakresu negocjacji (dodatkowe zmienne) PRZED
          rezygnacją z mediacji.
-KROK 3 — Rozpisz cele klienta w 4 kategoriach (merytoryczny/proceduralny/
-         relacyjny/psychologiczny — sekcja 2A/Krok 2) i ustal priorytety
+KROK 3 — Rozpisz cele klienta według źródeł konfliktu z Koła Moore'a (dane,
+         interesy, struktura, relacje, wartości — sekcja 2A/Krok 2) i ustal priorytety
          KAŻDEJ spornej kwestii wg macierzy z sekcji 2B — to da Ci gotową
          kolejność, w jakiej doradzić klientowi poruszanie tematów.
 KROK 4 — Sprawdź przesłanki przeciwwskazujące (sekcja 8) — zwłaszcza
@@ -670,7 +683,9 @@ KROK 5 — Przygotuj klienta na strukturę spotkania (sekcja 2) — zwłaszcza
          zwiększa komfort i skuteczność klienta.
 KROK 6 — Po osiągnięciu porozumienia — sprawdź (patrz też
          `mod-KPC-arbitraz-mediacja-ADR.md`) skutki podatkowe,
-         ubezpieczeniowe, egzekucyjne PRZED zatwierdzeniem ugody przez sąd.
+         ubezpieczeniowe, egzekucyjne PRZED PODPISANIEM ugody — podpis
+         oznacza zgodę na wniosek o jej zatwierdzenie (KPC art. 183¹² § 2¹),
+         a ugoda zatwierdzona klauzulą jest tytułem wykonawczym (art. 183¹⁵ § 1).
 KROK 7 — Po zakończeniu (niezależnie od wyniku) — przeprowadź analizę
          pougodową z klientem (sekcja 2A/Krok 5): co zadziałało, czy BATNA
          była trafna, czy cele zostały zaspokojone.
@@ -766,7 +781,9 @@ sprawie karnej z elementem mediacyjnym.
   rodzicielska) — ten moduł dostarcza OGÓLNĄ warstwę technik, którą DR-02
   może wykorzystać jako podstawę, nie duplikując.
 - **`mod-ustawa-zwiazki-zawodowe-spory-zbiorowe.md`** (DR-04) — mediacja
-  w sporach zbiorowych (mediator z listy MRiPS) — techniki z tego modułu
+  w sporach zbiorowych (mediatora ustalają strony; przy braku zgody w 5 dni
+  wskazuje go z listy minister ds. pracy na wniosek strony — art. 11 ustawy,
+  t.j. Dz.U. 2026 poz. 437) — techniki z tego modułu
   (zwł. sekcja 4 — interesy pracownicze vs stanowiska negocjacyjne,
   sekcja 8 — nierównowaga siły pracodawca/związek) mają bezpośrednie
   zastosowanie, choć procedura formalna pozostaje odrębna.

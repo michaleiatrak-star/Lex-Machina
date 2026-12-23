@@ -32,7 +32,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - przepisy przejściowe,
 - właściwy organ i tryb zaskarżenia.
 
-- ⚡ **Kontrola operacyjna od 31.10.2026** — Straż Graniczna: art. 9e (zmiany: art. 2 ustawy 2026/1281; nowy ust. 21 — roczna informacja MSWiA dla Sejmu i Senatu, pierwsza do 30.06.2027): sąd i prokurator mogą żądać informacji w toku i zakończyć kontrolę z urzędu, sąd uzasadnia postanowienia, materiały niszczy się w 3 miesiące; kontrola zarządzona przed 31.10.2026 → art. 11 ustawy 2026/1281. Szczegóły: `mod-ustawa-sluzby-operacyjne-retencja-danych`. ✅ [VER: ELI DU/2026/1281, RZĄD 1, 2026-11-04]
+- ⚡ **Kontrola operacyjna od 31.10.2026** — Straż Graniczna: art. 9e (zmiany: art. 2 ustawy 2026/1281; nowy ust. 21 — roczna informacja MSWiA dla Sejmu i Senatu, pierwsza do 30.06.2027): sąd i prokurator mogą żądać informacji w toku i zakończyć kontrolę z urzędu, sąd uzasadnia postanowienia, materiały niedopuszczalne w procesie niszczy się w 3 miesiące od zarządzenia sądu (ust. 16j), a zbędne dowodowo — niezwłocznie (ust. 18); kontrola zarządzona przed 31.10.2026 → art. 11 ustawy 2026/1281. Szczegóły: `mod-ustawa-sluzby-operacyjne-retencja-danych`. ✅ [VER: ELI DU/2026/1281, RZĄD 1, 2026-11-04]
 
 ## 2. Zakres spraw
 - kontrola graniczna
@@ -214,25 +214,31 @@ Kluczowe sprawy SG:
       strzeżonym ośrodku lub zastosowanie aresztu dla cudzoziemców
     → Sąd w postanowieniu wskazuje okres pobytu: NIE DŁUŻSZY niż
       3 MIESIĄCE (nie "14 dni" jak błędnie wcześniej), z możliwością
-      przedłużania do 6 miesięcy, a w uzasadnionych przypadkach
-      maksymalnie do 12 miesięcy łącznie
+      przedłużania do 6 miesięcy (art. 403 ust. 3 UCudz), a gdy cudzoziemiec
+      nie współpracuje albo opóźniają się dokumenty z państwa trzeciego —
+      o KOLEJNE do 12 miesięcy (ust. 3a), czyli łącznie do 18; każde
+      postanowienie na max 3 miesiące. Wnioskodawca ochrony
+      międzynarodowej: do 60 dni, łącznie max 6 miesięcy (art. 89 ust. 1, 5 UOchr)
     → Prawo do adwokata z urzędu
     → ZAŻALENIE na postanowienie sądu: 7 DNI od doręczenia postanowienia
-      (nie "skarga do WSA w 14 dni" — to ZAŻALENIE do SĄDU REJONOWEGO
-      za pośrednictwem Straży Granicznej, ŚCIEŻKA SĄDÓW POWSZECHNYCH,
+      (nie "skarga do WSA w 14 dni" — to ZAŻALENIE do SĄDU OKRĘGOWEGO,
+      art. 403 ust. 8 UCudz; do sądu rejonowego za pośrednictwem SG idzie
+      tylko zażalenie na odmowę ZWOLNIENIA z ośrodka — art. 406 ust. 2,
+      wniosek po min. 1 miesiącu, ust. 3; ŚCIEŻKA SĄDÓW POWSZECHNYCH,
       analogiczna do KPK, NIE ścieżka sądowoadministracyjna jak przy
       zobowiązaniu do powrotu/odmowie wjazdu poniżej). Sąd rozpoznaje
       zażalenie również w terminie 7 dni.
     → Odszkodowanie/zadośćuczynienie od Skarbu Państwa możliwe, jeśli
-      zatrzymanie/umieszczenie okazało się nieuzasadnione
+      zatrzymanie/umieszczenie było niesłuszne (art. 407 UCudz — tryb KPK,
+      przedawnienie ROCZNE: art. 555 KPK)
   Zobowiązanie do powrotu:
-    → Decyzja SG → odwołanie do Komendanta Głównego SG (14 dni)
+    → Decyzja SG → odwołanie do Komendanta Głównego SG (7 DNI od doręczenia — art. 321 ust. 2 UCudz)
     → Skarga do WSA → NSA
   Odmowa wjazdu:
     → Decyzja przy granicy (pilna) → prawo do tłumacza i pełnomocnika
-    → Zaskarżenie do komendanta nadrzędnego → WSA
+    → Odwołanie do Komendanta Głównego SG (art. 33 ust. 2 UCudz; decyzja natychmiast wykonalna — ust. 3) → WSA
   Push-back (zawracanie na granicy):
-    → ETPC: wyrok pilot Hudorovič + inne → weryfikuj aktualną linię ETPC
+    → ETPC: M.K. i inni p. Polsce, skargi 40503/17, 42902/17 i 43643/17, wyrok z 23.07.2020 (art. 3, 13, 34 EKPC, art. 4 Protokołu nr 4) → weryfikuj aktualną linię ETPC
 ```
 
 ---
@@ -261,28 +267,30 @@ Kluczowe sprawy SG:
 ### 2. Tryb kontroli — ZA ZAWIADOMIENIEM lub BEZ (analogia do Prawa przedsiębiorców)
 
 ```
-□ NA PODSTAWIE ZAWIADOMIENIA: funkcjonariusze INFORMUJĄ pracodawcę o
-  ZAMIARZE kontroli — PO DORĘCZENIU zawiadomienia, kontrola MOŻE
+□ ZASADA dla SG: kontroli legalności pracy cudzoziemców (art. 1 ust. 2
+  pkt 13a ustawy o SG) NIE POPRZEDZA SIĘ zawiadomieniem — art. 48 ust. 11
+  pkt 15 Prawa przedsiębiorców (PIP w takiej kontroli — pkt 16)
+□ Jeżeli mimo to zawiadomiono (reguła ogólna, inne kontrole): PO DORĘCZENIU zawiadomienia, kontrola MOŻE
   rozpocząć się NIE WCZEŚNIEJ niż po 7 DNIACH i NIE PÓŹNIEJ niż w
   CIĄGU 30 DNI (⭐ MECHANIZM IDENTYCZNY jak ogólne zasady kontroli
   przedsiębiorcy z Rozdziału 5 Prawa przedsiębiorców, patrz
   `mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md` (DR-02) cz. B — PO upływie 30 dni
   zawiadomienie WYGASA, wymaga PONOWNEGO doręczenia)
-□ BEZ zawiadomienia — w określonych, WYJĄTKOWYCH okolicznościach
-  (⚠️ dokładny katalog wyjątków analogiczny do ogólnych zasad Prawa
-  przedsiębiorców, NIE potwierdzony w pełni w tej sesji dla SG
-  konkretnie)
-□ Kontrolę PRZEPROWADZA WYŁĄCZNIE osoba posiadająca stosowne
-  UPOWAŻNIENIE wydane przez KOMENDANTA właściwej placówki SG
+□ Kontrolę prowadzi się na podstawie UPOWAŻNIENIA właściwego komendanta,
+  okazanego przed rozpoczęciem (art. 10d ust. 2 ustawy o SG); przy
+  podejrzeniu naruszeń i potrzebie niezwłocznego działania — na podstawie
+  LEGITYMACJI, a upoważnienie doręcza się do 7 DNI od podjęcia (ust. 4);
+  przedsiębiorcy — do 3 DNI ROBOCZYCH (art. 49 ust. 1 Prawa przedsiębiorców)
 ```
 
 ### 3. Przebieg kontroli i PROTOKÓŁ
 
 ```
-□ Z kontroli SPORZĄDZA SIĘ PROTOKÓŁ zawierający USTALENIA
+□ PROTOKÓŁ sporządza się, gdy stwierdzono NIEPRAWIDŁOWOŚCI; w innym razie —
+  notatkę służbową (art. 10d ust. 14 ustawy o SG)
 □ ⭐ KONTROLOWANY MA PRAWO zgłosić PRZED podpisaniem protokołu
-  ZASTRZEŻENIA do ustaleń — w TERMINIE 7 DNI od dnia OTRZYMANIA KOPII
-  protokołu
+  ZASTRZEŻENIA do ustaleń — NA PIŚMIE w TERMINIE 7 DNI od dnia PRZEDSTAWIENIA
+  protokołu (art. 10d ust. 17)
 □ Organ kontrolujący MA OBOWIĄZEK NIEZWŁOCZNEGO ustosunkowania się do
   zastrzeżeń oraz PRZEKAZANIA kontrolowanemu NA PIŚMIE informacji o
   sposobie ich ROZPATRZENIA
@@ -297,9 +305,12 @@ Kluczowe sprawy SG:
   MECHANIZMU już opisanego w `mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md` (DR-02) cz. B
   (DR-02) dla kontroli WIOŚ/innych organów — TEN SAM instrument
   proceduralny, TERAZ potwierdzony jako STOSOWANY RÓWNIEŻ wobec SG
-□ PRZYKŁADOWE podstawy sprzeciwu: BRAK zawiadomienia kontrolowanego o
-  ZAMIARZE wszczęcia kontroli; podjęcie kontroli BEZ okazania
-  LEGITYMACJI służbowej i UPOWAŻNIENIA
+□ TERMIN: 3 DNI ROBOCZE od wszczęcia kontroli lub wystąpienia przesłanki;
+  na piśmie, z UZASADNIENIEM, do organu kontroli + pisemne zawiadomienie
+  kontrolującego (art. 59 ust. 1, 3, 4)
+□ PODSTAWY: tylko naruszenie przepisów wymienionych w art. 59 ust. 1, np.
+  art. 49 (upoważnienie/legitymacja). BRAK zawiadomienia NIE jest podstawą
+  przy kontroli SG z art. 1 ust. 2 pkt 13a (art. 48 ust. 11 pkt 15)
 ```
 
 ### 5. ⭐⭐ OBOWIĄZKI ZGŁOSZENIOWE PRACODAWCY — CO SPRAWDZA SG
@@ -309,14 +320,17 @@ Kluczowe sprawy SG:
   przedstawienia WAŻNEGO dokumentu uprawniającego do POBYTU w Polsce
   (art. 4 ust. 2 ustawy o warunkach dopuszczalności powierzania pracy
   cudzoziemcom) — I PRZECHOWYWAĆ KOPIĘ tych dokumentów przez CAŁY
-  okres zatrudnienia
+  okres pracy ORAZ 2 LATA od końca roku, w którym ustał stosunek prawny
+  (art. 4 ust. 4 i 6)
 □ ⭐ "BEZPIECZNA PRZYSTAŃ": pracodawca, KTÓRY wypełnił ten obowiązek
-  (zażądał i przechowuje kopię), NIE PODLEGA karze za wykroczenie
+  (zażądał i przechowuje kopię) I ŁĄCZNIE zgłosił cudzoziemca do
+  UBEZPIECZEŃ SPOŁECZNYCH, o ile musiał (art. 85), NIE PODLEGA karze za wykroczenie
   powierzenia pracy cudzoziemcowi BEZ ważnej wizy/dokumentu — CHYBA że
   WIEDZIAŁ, że dokument był SFAŁSZOWANY
 □ OBOWIĄZEK INFORMACYJNY o PODJĘCIU LUB NIEPODJĘCIU pracy przez
   cudzoziemca NA PODSTAWIE OŚWIADCZENIA o powierzeniu wykonywania
-  pracy — ⭐ TEN konkretny obowiązek KIERUJE SIĘ do URZĘDU PRACY
+  pracy: podjęcie — 7 DNI, niepodjęcie — 14 DNI od dnia rozpoczęcia pracy
+  (z oświadczenia), przez system teleinformatyczny (art. 70 ust. 1 i 3) — ⭐ TEN konkretny obowiązek KIERUJE SIĘ do URZĘDU PRACY
   (starosty), NIE bezpośrednio do SG — ALE SG WERYFIKUJE PRZY KONTROLI,
   czy pracodawca TEGO dopełnił — BRAK dopełnienia = RYZYKO przy
   kontroli SG, mimo że adresatem zgłoszenia jest inny organ
@@ -353,12 +367,13 @@ Kluczowe sprawy SG:
 □ Czy DOPEŁNIONO obowiązku informacyjnego wobec URZĘDU PRACY
   (podjęcie/niepodjęcie pracy z oświadczenia) — SG to WERYFIKUJE, mimo
   że adresatem jest inny organ
-□ Czy KONTROLA SG odbyła się ZA ZAWIADOMIENIEM (sprawdź termin 7-30
-  dni) czy BEZ NIEGO — jeśli za zawiadomieniem, sprawdź czy ZACHOWANO
-  wymogi formalne
+□ Czy przed KONTROLĄ SG okazano UPOWAŻNIENIE albo LEGITYMACJE (wtedy
+  upoważnienie doręczone w terminie — pkt 2) — zawiadomienia o zamiarze kontroli
+  ustawa tu NIE wymaga
 □ Czy warto złożyć SPRZECIW wobec czynności kontrolnych (art. 59 Prawa
   przedsiębiorców) — sprawdź, czy zaszła KTÓRAKOLWIEK z przesłanek
-  (brak zawiadomienia, brak legitymacji/upoważnienia)
+  (np. brak legitymacji/upoważnienia; NIE brak zawiadomienia) i czy nie
+  minęły 3 DNI ROBOCZE
 □ Czy KLIENT (cudzoziemiec) ma WĄTPLIWOŚCI co do WŁASNYCH dokumentów —
   rozważ DOBROWOLNE zgłoszenie się do najbliższej jednostki SG,
   ZAMIAST czekania na przypadkową kontrolę

@@ -24,7 +24,7 @@ source_policy: "RZĄD 1 only"
 | art. 69 | niekaralność za występek popełniony w związku ze służbą lub zatrudnieniem w WSI albo w wojskowych jednostkach wywiadu i kontrwywiadu przed wejściem w życie ustawy o WSI z 2003 r., jeżeli sprawca ujawnił go w oświadczeniu albo przed Komisją Weryfikacyjną | klauzula niekaralności (ust. 1–2 — czytaj całość) |
 | art. 79 | oświadczenie nieprawdy w oświadczeniach z art. 67 ust. 1 lub 3 — pozbawienie wolności od 6 miesięcy do lat 8 | typ czynu zabronionego poza KK: „art. 79 ustawy — Przepisy wprowadzające ustawę o SKW oraz SWW…” |
 
-- Następstwo: należności i zobowiązania, postępowania w toku, decyzje i poświadczenia bezpieczeństwa (art. 72–74); przejścia do SKW/SWW i z ABW/AW (art. 76–78).
+- Następstwo: należności i zobowiązania, postępowania w toku, decyzje i poświadczenia bezpieczeństwa (art. 72–74); zakaz służby i zatrudnienia w SKW/SWW bez złożonego oświadczenia (art. 76); 6 miesięcy na zaprzestanie działalności niedozwolonej — osoby w SKW/SWW (art. 77) i funkcjonariusze ABW/AW (art. 78).
 
 ## 2. Straż Marszałkowska (2018)
 

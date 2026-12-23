@@ -113,7 +113,7 @@ formalnej (powiązanie z sekcją 2c, art. 65-66, innego pliku RODZINY)
   □ Jeśli ŻADNA reguła nie PASUJE — art. 21 §2 (miejsce ZDARZENIA
     lub Śródmieście Warszawa)
   □ Jeśli DWA+ organy się SPIERAJĄ — który TRYB sporu z art. 22
-    §1 pkt 1-7 pasuje DO tej pary organów?
+    §1 pkt 1-9 pasuje DO tej pary organów?
   □ Do CZASU rozstrzygnięcia sporu — czy SĄ czynności NIECIERPIĄCE
     zwłoki DO wykonania (art. 23)?
 

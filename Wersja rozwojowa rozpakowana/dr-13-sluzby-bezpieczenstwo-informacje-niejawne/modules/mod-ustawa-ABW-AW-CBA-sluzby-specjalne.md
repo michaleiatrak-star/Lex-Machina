@@ -181,21 +181,26 @@ Ustawa o CBA: Dz.U. 2025 poz. 712 t.j. (obwieszczenie Marszałka Sejmu z 10.04.2
   ✅ VER: isap.sejm.gov.pl (WDU20250000712), infor.pl, lexlege.pl 2026-08-14 (F-57)
 Ustawa o SOP: Dz.U. 2026 poz. 1761 t.j. (poprzedni: 2025 poz. 34)
   → Dz.U. 2025 poz. 1366 — zakwaterowanie funkcjonariuszy SOP
-  ⏳ Po t.j.: Dz.U. 2025 poz. 179, 718, 1366, 1823; 2026 poz. 646, 815 (od 4.07.2026 — art. 19: nowe brzmienie art. 37 ust. 1–2 [katalog ŚPB i broni palnej] i art. 39 ust. 1 [urządzenia uniemożliwiające telekomunikację]), 821, 1123, 1281
+  ⏳ Po POPRZEDNIM t.j. (2025 poz. 34): Dz.U. 2025 poz. 179, 718, 1366, 1823; 2026 poz. 646, 815 (od 4.07.2026 — art. 19: nowe brzmienie art. 37 ust. 1–2 [katalog ŚPB i broni palnej] i art. 39 ust. 1 [urządzenia uniemożliwiające telekomunikację]), 821, 1123, 1281
 Ustawa o działaniach antyterrorystycznych: **Dz.U. 2025 poz. 194 t.j.** ✅ [VER] RZĄD 1 2026-09-10c (F-148a; poprzednio błędnie 2024/1474 — obwieszczenie MS o t.j. ROZPORZĄDZENIA, inny akt; ⛔ KROK 2C: nowelizacja po tekście jednolitym, Dz.U. 2026 poz. 815 (od 4.07.2026 — art. 17: uchylony art. 2 pkt 3; nowe brzmienie art. 4, art. 12 ust. 1 pkt 1–2 i ust. 2, dodane art. 12 ust. 3–4; zm. art. 5 ust. 1, 15 ust. 9, 16 ust. 1 pkt 4, 17) — akt zmieniający) t.j. — weryfikuj
   ✅ VER: isap.sejm.gov.pl 2026-06-05 (poz. ABW/AW/SOP/antyterrorystyczna nie objęte
     weryfikacją F-57 — dotyczyła wyłącznie CBA)
 
 Kontrola operacyjna — postanowienie sądu:
-  → Wymagana zgoda sądu okręgowego (na wniosek szefa służby + PG lub MS)
-  → Termin: 3 miesiące (przedłużalny)
+  → Zarządza SĄD OKRĘGOWY W WARSZAWIE na pisemny wniosek Szefa ABW/CBA albo Komendanta SOP, po pisemnej zgodzie
+    Pierwszego Zastępcy PG Prokuratora Krajowego (UABW art. 27 ust. 1–2, UCBA art. 17 ust. 1–2, USOP art. 42)
+  → Niecierpiące zwłoki: zarządza szef służby za zgodą Prokuratora Krajowego i jednocześnie występuje do sądu;
+    brak zgody sądu w 5 dni → wstrzymanie i zniszczenie materiałów (UABW art. 27 ust. 3, UCBA art. 17 ust. 3)
+  → Termin: do 3 miesięcy + JEDNORAZOWO do 3 miesięcy; dalej tylko przy nowych okolicznościach, na kolejne okresy
+    (UABW art. 27 ust. 8–9; UCBA art. 17 ust. 8–9 i USOP art. 44 — łącznie do 12 miesięcy)
   → Materiały z kontroli niezgodnej z prawem: niedopuszczalne jako dowód
   → Zniszczenie zebranych materiałów gdy nie użyto w postępowaniu
   → Od 31.10.2026 (Dz.U. 2026 poz. 1281): nadzór sądu i prokuratora nad kontrolą operacyjną — informacja w toku, zakończenie kontroli z urzędu, uzasadnienie postanowień, terminy niszczenia materiałów; tabela przepisów i art. 11 (kontrola zarządzona przed 31.10.2026) → `mod-ustawa-sluzby-operacyjne-retencja-danych`, sekcja „KONTROLA OPERACYJNA — NADZÓR SĄDU I PROKURATORA”.
     ABW art. 27, CBA art. 17, SOP art. 42–54 (w tym nowy art. 49a).
 
 Skargi na działania służb:
-  → Skargi do Kolegium ds. Służb Specjalnych (przy Prezesie RM)
+  → Skarga na działalność Szefa ABW/AW/CBA → Prezes Rady Ministrów (art. 229 KPA; UABW art. 3, UCBA art. 5)
+    — NIE Kolegium ds. Służb Specjalnych: to organ opiniodawczo-doradczy przy Radzie Ministrów (UABW art. 11)
   → Sejmowa Komisja ds. Służb Specjalnych — kontrola parlamentarna
   → RPO — skargi na naruszenia praw obywatelskich
   → Sąd cywilny — odszkodowanie za bezprawne działania (art. 417 KC)

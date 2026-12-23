@@ -30,7 +30,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - przepisy przejściowe,
 - właściwy organ i tryb zaskarżenia.
 
-- ⚡ **Kontrola operacyjna od 31.10.2026** — Policja: art. 19 (zmiany: art. 1 ustawy 2026/1281): sąd i prokurator mogą żądać informacji w toku i zakończyć kontrolę z urzędu, sąd uzasadnia postanowienia, materiały niszczy się w 3 miesiące; kontrola zarządzona przed 31.10.2026 → art. 11 ustawy 2026/1281. Szczegóły: `mod-ustawa-sluzby-operacyjne-retencja-danych`. ✅ [VER: ELI DU/2026/1281, RZĄD 1, 2026-11-04]
+- ⚡ **Kontrola operacyjna od 31.10.2026** — Policja: art. 19 (zmiany: art. 1 ustawy 2026/1281): sąd i prokurator mogą żądać informacji w toku i zakończyć kontrolę z urzędu, sąd uzasadnia postanowienia, materiały niedopuszczalne w procesie niszczy się w 3 miesiące od zarządzenia sądu (ust. 15j; przedłużenie o kolejne 3), a zbędne dowodowo — niezwłocznie (ust. 17); kontrola zarządzona przed 31.10.2026 → art. 11 ustawy 2026/1281. Szczegóły: `mod-ustawa-sluzby-operacyjne-retencja-danych`. ✅ [VER: ELI DU/2026/1281, RZĄD 1, 2026-11-04]
 
 ## 2. Zakres spraw
 - legitymowanie
@@ -211,9 +211,16 @@ Ustawa o środkach przymusu bezpośredniego i broni palnej:
 
 Odpowiedzialność odszkodowawcza Skarbu Państwa za działania Policji:
   → Art. 417 KC (delikt władzy publicznej)
-  → Art. 15e ustawy o Policji — odszkodowanie za bezprawne zatrzymanie
-  → Właściwy: sąd cywilny (nie WSA)
-  → Przedawnienie: 3 lata od dowiedzenia się o szkodzie (art. 4421 KC — weryfikuj)
+  → Niewątpliwie niesłuszne ZATRZYMANIE: art. 552 § 4 KPK — żądanie do SĄDU OKRĘGOWEGO miejsca zwolnienia
+    (art. 554 § 1 KPK); przedawnienie: ROK od daty zwolnienia (art. 555 KPK)
+  → Pozostałe szkody (art. 417 KC): sąd cywilny (nie WSA); przedawnienie 3 lata od dowiedzenia się o szkodzie
+    i osobie zobowiązanej, najpóźniej 10 lat od zdarzenia (art. 442(1) § 1 KC; wyjątki — § 2–4)
+
+Zażalenia (pilnuj terminu — przed skargą):
+  □ Zatrzymanie → sąd rejonowy (art. 246 KPK)
+  □ Kontrola osobista, przeglądanie bagażu/ładunku → sąd rejonowy miejsca czynności, 7 DNI od jej dokonania
+    (art. 15d ust. 11, art. 15e ust. 11 ustawy o Policji)
+  □ Sposób prowadzenia innych czynności, np. legitymowania → prokurator (art. 15 ust. 7 ustawy o Policji)
 
 Skargi na funkcjonariuszy Policji:
   □ Skarga do przełożonego (art. 227 KPA + przepisy wewn.)
