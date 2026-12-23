@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.323 (2026-12-23): T61: każda sekcja modułu krajowego wskazywana przez skille wykonawcze musi istnieć w pakiecie innego kraju
 - 6.322 (2026-12-23): Uzupełnienia modułów: KRUS art. 16, podmioty zbiorowe art. 4a, sygnaliści, zdrowie zwierząt i schroniska, sumy kontrolne
 - 6.321 (2026-12-23): Pakiet prawa Rwandy (jurysdykcje/rwanda): router UP-5 wskazuje pakiet kraju, test T61 kontroluje pakiety innych krajów
 - 6.320 (2026-12-23): T28: reguła W1-328 dotyczy tylko KPC (art. 328¹ KSH istnieje — rejestr akcjonariuszy, ELI 2026-12-23)

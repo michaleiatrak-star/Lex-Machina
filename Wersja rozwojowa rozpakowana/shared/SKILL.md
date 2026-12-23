@@ -1,6 +1,6 @@
 ---
 name: shared
-version: "3.99.96"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+version: "3.99.97"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
                   # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
                   # dla każdego narzędzia porównującego liczbowo. Wykryte
                   # testem T12 (check_wersje_changelog.py), 2026-08-20z.
@@ -49,7 +49,7 @@ limitations:
 required_modules: []
   # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
 changelog: |
-  Wersja bieżąca: 3.99.96 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
+  Wersja bieżąca: 3.99.97 (2026-12-23): Klucze JUR: wybierają prawo według jurysdykcji ustawionej przez użytkownika (Polska albo Rwanda); zakaz sięgania do modułu innego kraju
   3.99.95 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
   3.99.94 (2026-12-23): walidator_odczytu.py: jeden wątek na proces OCR (strony idą równolegle), krótszy odczyt skanów przy obciążeniu, tekst bez zmian
   3.99.93 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony

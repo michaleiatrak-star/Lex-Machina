@@ -37,3 +37,47 @@ dzień ogłoszenia: przy sporze o datę sprawdź numer i datę dziennika na pier
 - Ustawa zmieniona bywa pokazana bez wzmianki o zmianie.
 - Ustawa uchylona bywa nadal wśród obowiązujących; uchylenie potwierdź w ustawie uchylającej.
 - „Law of …” i rozporządzenia o podobnych tytułach: rozstrzyga numer i data, nie tytuł.
+
+## Sekcje wywoływane przez narzędzia
+
+Nazwy sekcji są stałe we wszystkich krajach, bo wskazują je narzędzia. „NIE DOTYCZY” oznacza, że instytucji nie ma: napisz to i nie szukaj polskiego przepisu.
+
+### MOD-VACATIO-LEGIS.md — wejście w życie aktów normatywnych i przykład nowelizacji wieloetapowej
+
+Sekcje o wejściu w życie wyżej; typy niżej.
+
+### Typ 1 — standardowe vacatio legis
+
+Zasada 14 dni: NIE DOTYCZY. Decyduje przepis końcowy aktu, zwykle dzień ogłoszenia w Official Gazette.
+
+### Typ 3 — nowelizacja wieloetapowa
+
+Czytaj przepis końcowy każdej ustawy zmieniającej osobno; przykładu wieloetapowego w pakiecie nie opisano.
+
+### Pojęcia metody → prawo krajowe
+
+Tekst jednolity: brak; akt zmieniający: amending law; dziennik: Official Gazette.
+
+### Statusy aktu
+
+Obowiązuje, zmieniony, uchylony, uchylony w części, nieustalony: kolumna „Status i zmiany” w modułach.
+
+### Terminy zaskarżenia
+
+`pisma-srodki-zaskarzenia.md`, tabela „Dobór środka”; liczenie: `terminy.md`.
+
+### Ostateczność i prawomocność decyzji
+
+Decyzja organu staje się ostateczna po odpowiedzi na odwołanie wstępne albo po upływie czasu na nią (kodeks postępowania cywilnego, art. 178: `pisma-administracja.md`). Wyrok: prawomocny po upływie terminu lub wyczerpaniu środków. Rozróżnienie „ostateczna” i „prawomocna” z polskiego KPA: NIE DOTYCZY.
+
+### Doręczenie, forma i wady oświadczeń woli
+
+Doręczenia sądowe: `terminy.md`; oświadczenia umowne: `umowy-klauzule.md`; wady umowy: `rw-02-…/modules/mod-umowy.md`.
+
+### Czynności procesowe stron
+
+Cofnięcie sprawy, zrzeczenie się, uznanie: `pisma-wnioski.md`, wiersze o cofnięciu i zrzeczeniu.
+
+### Postanowienia prokuratorskie — subsydiarny akt oskarżenia
+
+Odpowiednik: private prosecution po zamknięciu sprawy albo po 3 lub 6 miesiącach bezczynności, `rw-03-…/modules/mod-kpk-rozprawa-srodki-zaskarzenia.md`. Zażalenie na umorzenie do sądu: NIE DOTYCZY.

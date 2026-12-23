@@ -50,3 +50,51 @@ błąd składu w kolumnie angielskiej (zły numer, ucięte zdanie) wyjaśnij wer
 
 - Odczytano: podaj akt, artykuł, adres i datę odczytu.
 - Nie odczytano: „niezweryfikowane” i nazwa źródła, które nie odpowiedziało. Nie podawaj brzmienia z pamięci.
+
+## Sekcje wywoływane przez narzędzia
+
+Nazwy sekcji są stałe we wszystkich krajach, bo wskazują je narzędzia. „NIE DOTYCZY” oznacza, że instytucji nie ma: napisz to i nie szukaj polskiego przepisu.
+
+### ZASADA ABSOLUTNA
+
+Bez odczytu w tej samej odpowiedzi nie ma numeru artykułu, kwoty, terminu ani cytatu.
+
+### KROK 1 — odczyt aktu
+
+Sekcja „Odczyt aktu” wyżej. API ELI i ISAP: NIE DOTYCZY.
+
+### KROK 2B — WERYFIKACJA PRZEDMIOTU AKTU
+
+Tytuł w pliku musi odpowiadać sprawie; sam numer dokumentu portalu nie wystarcza.
+
+### KROK 2C — SPRAWDZENIE AKTUALNOŚCI
+
+Sekcja „Czy przepis obowiązuje” wyżej. Tekst jednolity: NIE DOTYCZY; złóż brzmienie z ustawy i jej zmian.
+
+### KROK 5A — zapis śladu
+
+Akt, artykuł, adres, data odczytu, wersja językowa.
+
+### KROK 5B — status sporny
+
+Orzeczenie o niekonstytucyjności: `orzecznictwo.md`, „KROK 5B”.
+
+### BRAMKA ANTY-FASADOWA
+
+Nie pisz „zweryfikowano”, gdy narzędzie nie zwróciło tekstu. Podaj, co odpowiedziało, a co nie.
+
+### KOTWICA URZĘDOWA
+
+Gdy treści nie da się pobrać, podaj urzędowy adres aktu z modułu i oznacz przepis jako niezweryfikowany.
+
+### KROK G — blokada
+
+Brak odczytu przepisu, od którego zależy wynik: nie wydawaj gotowego pisma; opisz brak i poproś o tekst.
+
+### KROK DODATKOWY — WERYFIKACJA ROLI CYTOWANEGO FRAGMENTU
+
+`orzecznictwo.md`, sekcja o tej samej nazwie.
+
+### §8 — cytaty z dokumentów sprawy
+
+Cytat z dokumentu strony porównuje się z dokumentem, nie z portalem.

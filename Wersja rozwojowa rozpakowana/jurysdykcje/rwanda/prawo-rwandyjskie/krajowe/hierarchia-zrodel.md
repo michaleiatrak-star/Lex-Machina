@@ -48,3 +48,27 @@ Prawo Rwandy łączy ustawy w układzie kontynentalnym z rosnącą rolą precede
 
 Dokonuje jej Supreme Court; wniosek składa Rząd albo Bar Association, a każda osoba zainteresowana — za pośrednictwem Bar Association
 [KRW art. 96]. To osobna droga, nie środek zaskarżenia w sprawie.
+
+## Sekcje wywoływane przez narzędzia
+
+Nazwy sekcji są stałe we wszystkich krajach, bo wskazują je narzędzia. „NIE DOTYCZY” oznacza, że instytucji nie ma: napisz to i nie szukaj polskiego przepisu.
+
+### KANON KOLEJNOŚCI
+
+Portal Official Gazette, potem strona organu, potem opracowania: `weryfikacja-przepisow.md`, „Źródła”.
+
+### RZĄD 1 — PIERWSZORZĘDNE
+
+Official Gazette i orzeczenia na portalu urzędowym.
+
+### RZĄD 2 — DRUGORZĘDNE
+
+2A: strony sądów i organów. 2B: portale branżowe organów, `portale.md`.
+
+### RZĄD 3 — TRZECIORZĘDNE
+
+Bazy prywatne, kancelarie, blogi: tylko wskazówka.
+
+### 3B — Próbki i fragmenty książek
+
+Reguła wspólna: tylko legalny fragment, nigdy jako podstawa brzmienia przepisu.

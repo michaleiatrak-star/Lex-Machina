@@ -49,3 +49,23 @@ Opłata jest stała, zależy od sądu, nie od wartości przedmiotu sporu.
 
 - Notariusz: `mod-notariat` (rw-12). Organ odwoławczy w zamówieniach: `mod-zamowienia-odwolania-umowa-wykluczenie` (rw-07).
 - Pozwolenie wodne, licencje lotnicze i drony, prawo jazdy: moduły rw-09. Rejestracja znaku lub patentu: `mod-wlasnosc-przemyslowa` (rw-11).
+
+## Sekcje wywoływane przez narzędzia
+
+Nazwy sekcji są stałe we wszystkich krajach, bo wskazują je narzędzia. „NIE DOTYCZY” oznacza, że instytucji nie ma: napisz to i nie szukaj polskiego przepisu.
+
+### REGUŁA KOLEJNOŚCI
+
+1. zwolnienie, 2. rozporządzenie o opłatach w aktualnym brzmieniu, 3. strona sądu lub organu.
+
+### KROK 0 — czy strona w ogóle płaci
+
+Sprawdź zwolnienia i zaświadczenie o ubóstwie w tabelach wyżej, potem podaj kwotę.
+
+### 7. REJESTR TABEL SATELICKICH
+
+Opłaty organów są w modułach dziedzin; tu tylko sądowe, notarialne i komornicze.
+
+### 8. Czego ten plik NIE zastępuje
+
+Odczytu rozporządzenia w dniu użycia.

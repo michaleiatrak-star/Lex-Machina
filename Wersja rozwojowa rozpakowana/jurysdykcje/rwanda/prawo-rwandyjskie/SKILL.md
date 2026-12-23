@@ -1,13 +1,14 @@
 ---
 name: prawo-rwandyjskie
-version: "1.0"
+version: "1.1"
 type: domain-router
 description: "Fasada routingu prawa Rwandy: wybiera jedną z dziedzin RW-01–RW-16 i przekazuje sprawę do jej modułów; źródło: Official Gazette (amategeko.gov.rw)."
 dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.0 (2026-12-23): pierwsze wydanie pakietu prawa Rwandy, teksty z Official Gazette (amategeko.gov.rw)
+  Wersja bieżąca: 1.1 (2026-12-23): moduły `krajowe/` dla narzędzi wykonawczych (umowy, pisma, dowody, orzecznictwo, obliczenia); 174 klucze `JUR:`
+  Poprzednia: 1.0 (2026-12-23): pierwsze wydanie pakietu prawa Rwandy, teksty z Official Gazette (amategeko.gov.rw)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md`.
@@ -55,7 +56,8 @@ prawny-router-v3 → prawo-rwandyjskie (ten plik) → rw-XX-…/SKILL.md → rw-
 - `prawo-rwandyjskie/ROUTING-MAP.md` — temat → ustawa → moduł.
 - `rw-XX-…/MAPA-AKTOW.md` — wszystkie akty dziedziny, także rozporządzenia i umowy międzynarodowe.
 - `prawo-rwandyjskie/INDEKS-AKTOW.md` — numer dokumentu każdej ustawy w portalu, także uchylonych.
-- `prawo-rwandyjskie/JURYSDYKCJA.md` — dostawca jurysdykcji i klucze `JUR:` dla narzędzi wykonawczych (pisma, umowy, dowody, terminy).
+- `prawo-rwandyjskie/JURYSDYKCJA.md` — dostawca jurysdykcji i klucze `JUR:` dla narzędzi wykonawczych.
+- `prawo-rwandyjskie/krajowe/` — odpowiednik `prawo-polskie-moduly-v1`: umowy, pisma, dowody, przesłuchanie, orzecznictwo, strony, portale, obliczenia, definicje.
 
 ## Zastrzeżenie
 

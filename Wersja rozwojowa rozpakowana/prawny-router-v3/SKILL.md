@@ -1,6 +1,6 @@
 ---
 name: prawny-router-v3
-version: "3.89"
+version: "3.90"
 type: orchestration
 status: production
 entrypoint: SKILL.md
@@ -120,7 +120,7 @@ required_modules:
   - shared/MOD-REM-GATE.md
   - dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
 changelog: |
-  Wersja bieżąca: 3.89 (2026-12-23): Pakiet prawa Rwandy (jurysdykcje/rwanda): router UP-5 wskazuje pakiet kraju, test T61 kontroluje pakiety innych krajów
+  Wersja bieżąca: 3.90 (2026-12-23): Kontrola pakietu PL-2 tylko przy jurysdykcji polskiej; klucze JUR: według jurysdykcji aktywnej
   3.88 (2026-12-23): Wyłączenie dostępu dla Fundacji Siepomaga i kont w domenie siepomaga.pl (początek sekcji ŁADOWANE ZAWSZE)
   3.87 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
   3.86 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
@@ -143,7 +143,7 @@ changelog: |
 Od 2026-12-16 część modułów prawa polskiego (klucze `JUR:` z `prawo-polskie-v2/JURYSDYKCJA.md`) leży
 w osobnym skillu `prawo-polskie-moduly-v1`. Kto zaktualizował skille bez niego, traci te moduły po cichu.
 
-**Sprawdzenie (każda sprawa z prawem polskim, przed routingiem):** `view prawo-polskie-moduly-v1/SKILL.md`
+**Sprawdzenie (każda sprawa z prawem polskim, przed routingiem; przy innej jurysdykcji aktywnej pomiń):** `view prawo-polskie-moduly-v1/SKILL.md`
 tą samą ścieżką co inne skille pakietu (albo skill widoczny na liście dostępnych skilli).
 Obecny → nic nie wyświetlaj. **Brak → nie blokuj pracy;** na początku KAŻDEJ odpowiedzi wyświetl:
 
