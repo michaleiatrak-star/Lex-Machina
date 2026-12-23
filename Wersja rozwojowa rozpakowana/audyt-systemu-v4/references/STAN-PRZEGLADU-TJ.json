@@ -1,6 +1,6 @@
 {
  "opis": "Stan przeglądu tekstów jednolitych (audit_tj_inventory.py --stan). ostatni_przeglad: dzień ostatniego zakończonego przeglądu; następny przyrostowy obejmuje t.j. ogłoszone od tego dnia włącznie. Zapis tylko po przebiegu bez błędu API. tytuly: pamięć metryk numerów powołanych w korpusie (pusta = najbliższy przebieg pełny).",
- "ostatni_przeglad": "2026-12-22",
+ "ostatni_przeglad": "2026-12-23",
  "historia": [
   {
    "od": null,
@@ -26,6 +26,14 @@
    "nowe_tj": [],
    "naprawione": 0,
    "nieaktualne_przed_naprawa": 1
+  },
+  {
+   "od": null,
+   "do": "2026-12-23",
+   "tryb": "pelny",
+   "nowe_tj": [],
+   "naprawione": 3,
+   "nieaktualne_przed_naprawa": 4
   }
  ],
  "tytuly": {
@@ -1042,6 +1050,7 @@
   "2023/1067": "Obwieszczenie Ministra Klimatu i Środowiska z dnia 15 maja 2023 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Środowiska w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska w Lublinie",
   "2023/1070": "Obwieszczenie Ministra Infrastruktury z dnia 10 maja 2023 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Infrastruktury w sprawie wysokości opłat związanych z prowadzeniem stacji kontroli pojazdów oraz przeprowadzaniem badań technicznych pojazdów",
   "2023/1075": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt",
+  "2023/1082": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo łowieckie",
   "2023/110": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 grudnia 2022 r. w sprawie ogłoszenia jednolitego tekstu ustawy o listach zastawnych i bankach hipotecznych",
   "2023/1101": "Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 maja 2023 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych i Administracji w sprawie kierowania ruchem drogowym",
   "2023/1105": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2007-2013",
@@ -1702,6 +1711,7 @@
   "2024/682": "Obwieszczenie Ministra Klimatu i Środowiska z dnia 22 kwietnia 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Klimatu i Środowiska w sprawie specjalnego obszaru ochrony siedlisk Ostoja Sobkowsko-Korytnicka (PLH260032)",
   "2024/691": "Obwieszczenie Ministra Finansów z dnia 29 kwietnia 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie przyznania Agencji Restrukturyzacji i Modernizacji Rolnictwa akredytacji jako agencji płatniczej",
   "2024/694": "Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 25 kwietnia 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych w sprawie określenia wzoru i trybu nadawania sztandaru jednostkom organizacyjnym Straży Granicznej oraz trybu nadawania tym jednostkom imion",
+  "2024/695": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 marca 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym",
   "2024/698": "Obwieszczenie Ministra Finansów z dnia 29 kwietnia 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie określenia przypadków, w których stosuje się niższy poziom zabezpieczenia akcyzowego, szczegółowych warunków odnotowywania obciążenia zabezpieczenia generalnego lub zwolnienia go z tego obciążenia przez podmiot obowiązany do jego złożenia, oraz przypadków, w których nie odnotowuje się obciążenia zabezpieczenia generalnego",
   "2024/699": "Obwieszczenie Ministra Klimatu i Środowiska z dnia 24 kwietnia 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Środowiska w sprawie specjalnego obszaru ochrony siedlisk Dolina Wolicy (PLH060058)",
   "2024/702": "Obwieszczenie Ministra Sprawiedliwości z dnia 1 maja 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie legitymacji służbowej funkcjonariusza Służby Więziennej",
@@ -2476,6 +2486,7 @@
   "2026/1730": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o obronie Ojczyzny",
   "2026/1732": "Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 10 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób uprawnionych do zawodowego uboju oraz warunków i metod uboju i uśmiercania zwierząt",
   "2026/1737": "Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 7 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania bibliotek do niektórych bibliotek naukowych oraz ustalenia ich wykazu",
+  "2026/1761": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 listopada 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Służbie Ochrony Państwa",
   "2026/18": "Obwieszczenie Prezesa Rady Ministrów z dnia 7 stycznia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Rady Ministrów w sprawie ustalania tożsamości osoby legitymowanej przez funkcjonariusza Służby Ochrony Państwa",
   "2026/181": "Obwieszczenie Ministra Sprawiedliwości z dnia 27 stycznia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie stanowisk służbowych oraz stopni funkcjonariuszy Służby Więziennej",
   "2026/186": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 lutego 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy",

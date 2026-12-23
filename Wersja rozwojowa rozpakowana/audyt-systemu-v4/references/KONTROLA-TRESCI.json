@@ -5376,7 +5376,7 @@
    },
    "otwarte": 0,
    "porownane": 13,
-   "sha": "9a66f9102d5a",
+   "sha": "1b73be217bc7",
    "wartosci": 28
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-deweloperska.md": {
@@ -8799,7 +8799,7 @@
    "wartosci": 50
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-PRD-prawo-jazdy-punkty-karne.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2024/1251": [
      "135",
@@ -8902,7 +8902,7 @@
    },
    "otwarte": 0,
    "porownane": 11,
-   "sha": "260e182b549a",
+   "sha": "ea95d5feb75b",
    "wartosci": 57
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-czynny-zal-KK-KKS-samooskarzenie.md": {
@@ -12408,7 +12408,7 @@
    "wartosci": 26
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-cudzoziemcy.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2025/1079": [
      "10",
@@ -12505,7 +12505,7 @@
    },
    "otwarte": 0,
    "porownane": 17,
-   "sha": "0920eba3a83d",
+   "sha": "21c6f194bf77",
    "wartosci": 47
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-dostepnosc-niepelnosprawni.md": {
@@ -18017,7 +18017,7 @@
    "wartosci": 13
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PRD-rejestracja-pojazdow.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2024/1251": [
      "1",
@@ -18056,7 +18056,7 @@
    },
    "otwarte": 0,
    "porownane": 40,
-   "sha": "1676f054643a",
+   "sha": "a76a27fd25f6",
    "wartosci": 54
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia.md": {
@@ -19103,28 +19103,6 @@
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-przepisy-ogolne-organy-administracji.md": {
    "data": "2026-12-23",
    "mechaniczna": {
-    "DU/2023/1082": [
-     "1",
-     "10",
-     "11",
-     "15",
-     "16a",
-     "18",
-     "2",
-     "27b",
-     "3",
-     "36",
-     "3a",
-     "4",
-     "42",
-     "5",
-     "6",
-     "7",
-     "8a",
-     "8c",
-     "9",
-     "9a"
-    ],
     "DU/2025/539": [
      "1",
      "10",
@@ -19184,7 +19162,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "7e8abff68da0",
+   "sha": "3985cd7e8545",
    "wartosci": 0
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-przepisy-przejsciowe-koncowe-derogacja.md": {
@@ -21451,7 +21429,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "6f484a52ce70",
+   "sha": "b1d64115a424",
    "wartosci": 15
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-GIF-GIS-nadzor-farmaceutyczny-sanitarny.md": {
@@ -25174,7 +25152,7 @@
    },
    "otwarte": 0,
    "porownane": 11,
-   "sha": "f4731d419236",
+   "sha": "69fee463dc17",
    "wartosci": 37
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-przepisy-wprowadzajace-DR13.md": {
@@ -26036,11 +26014,11 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "67ed54407237",
+   "sha": "4e84281d412b",
    "wartosci": 4
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-straz-graniczna.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2025/1079": [
      "23",
@@ -26079,7 +26057,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "ef42e670945e",
+   "sha": "6076a6a79ae5",
    "wartosci": 17
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-szczegolne-srodki-zabezpieczajace.md": {
@@ -26318,7 +26296,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "9964a4b6a642",
+   "sha": "deda53c63a56",
    "wartosci": 0
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-konwencje-wiedenskie-dyplomatyczne-konsularne.md": {
@@ -26379,11 +26357,11 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "5dc72dc8639e",
+   "sha": "36ae01fcbdeb",
    "wartosci": 0
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-maly-ruch-graniczny.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/1997/483": [
      "1",
@@ -26426,7 +26404,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "1767f9d4331d",
+   "sha": "f2d62750eeed",
    "wartosci": 20
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-rejestr-zrodla-prawa-lifecycle.md": {
