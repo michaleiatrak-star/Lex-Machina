@@ -1057,7 +1057,7 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 |---|---|---:|---:|---:|
 | dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-23 | 22 | 17 | 0 |
 | dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-23 | 76 | 83 | 0 |
-| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-23 | 25 | 51 | 0 |
+| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-23 | 26 | 51 | 0 |
 | dr-04-prawo-pracy-zus-swiadczenia | 2026-12-23 | 46 | 43 | 0 |
 | dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-23 | 22 | 6 | 0 |
 | dr-06-podatki-finanse-publiczne-aml | 2026-12-23 | 49 | 124 | 0 |

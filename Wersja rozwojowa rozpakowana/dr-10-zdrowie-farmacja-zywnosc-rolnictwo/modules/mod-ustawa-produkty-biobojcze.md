@@ -42,8 +42,8 @@ Fumigacja:    Produkty do fumigacji z substancjami z wykazu (art. 25 ust. 7 usta
               naruszenie - grzywna do 30 000 zl (art. 45a) (brzmienie po 2025/1709)
               KOREKTA 2026-11-19: bylo "Deratyzacja - kwalifikacje (art. 3 ust. 3)"; art. 3 ma jeden
               ustep (organ wlasciwy), ustawa nie wprowadza odrebnych kwalifikacji do deratyzacji
-SDS:          Karta charakterystyki (Safety Data Sheet) - w odpowiednich przypadkach, wg art. 31
-              rozp. 1907/2006 (art. 70 rozp. 528/2012)
+SDS:          Karta charakterystyki (Safety Data Sheet) - w odpowiednich przypadkach, wg
+              rozp. 1907/2006 art. 31 (REACH; art. 70 rozp. 528/2012)
 ```
 
 ## Weryfikacja online

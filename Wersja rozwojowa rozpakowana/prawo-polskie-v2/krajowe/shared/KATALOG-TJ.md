@@ -496,7 +496,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O wsparciu przygotowania III Igrzysk Europejskich w 2023 roku | Dz.U. 2024 poz. 75 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wsparciu rozwoju kompetencji cyfrowych nauczycieli | Dz.U. 2024 poz. 1771 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wspieraniu działalności naukowej z Funduszu Polskiej Nauki | Dz.U. 2024 poz. 1554 t.j.; zm. po t.j.: 2026/635 od 2026-05-27, 2026/1604 [OD 2027-01-01: 2026/1604] | DR-05 | tytuł (heurystyka) |
-| O wspieraniu i resocjalizacji nieletnich | Dz.U. 2026 poz. 163 t.j. | DR-03 | tytuł (heurystyka) |
+| O wspieraniu i resocjalizacji nieletnich | Dz.U. 2026 poz. 163 t.j. | DR-03 | nagłówek modułu |
 | O wspieraniu nowych inwestycji | Dz.U. 2025 poz. 469 t.j.; zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542] | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wspieraniu przedsiębiorców dotkniętych skutkami powodzi z 2010 r | Dz.U. 2026 poz. 238 t.j. | DR-02 | tytuł (heurystyka) |
 | O wspieraniu restrukturyzacji przemysłowego potencjału obronnego i modernizacji technicznej Sił Zbrojnych Rzeczypospolitej Polskiej | Dz.U. 2020 poz. 1663 t.j. | DR-02, DR-13 | tytuł (heurystyka) |

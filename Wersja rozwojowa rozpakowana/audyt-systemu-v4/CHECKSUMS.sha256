@@ -9,7 +9,7 @@ f06c3969a5625a2560967736e6ff8646e822d6af40573c4a77910816f281cf7d  ./modules/MOD-
 24a8be916a6577be68fb4d6bf885834b4d5bed4ce9225b5dddbe65aa55c1ddc7  ./modules/MOD-TRESC-MERYTORYCZNA.md
 1e9a008f510d7c111cf383cc8d189de424c03d1b319d7261dbf05001aeabd803  ./modules/MOD-WSTAWKI.md
 2b10525ff58a192f2d107c993c598a22a8002951c107d4daac37070485ad591e  ./references/ALIASY-NAZW-AKTOW.md
-8a69f6dd59b87d0c7f03073108b7d14db9cf6d98eb6367ff8488534f0a614fba  ./references/AUDIT-JOURNAL.md
+fa58ac2df6beab6fc7717fa70ef59498fad843e68edf7c221311216a9f2fa05e  ./references/AUDIT-JOURNAL.md
 e67a70ffff59cf2bd5840fcd84dbc3e7c73803efb9810e77a47593d30985e2ec  ./references/CHANGELOG.md
 f1a9a7ed5a3f17f9e445651e37cedb400a5eed9f6eb5305c101f1f624a00c0af  ./references/CHECKLIST-DEDUP.md
 07e3147e3888c7e81ff3f7ca82de4434653787ce1ff03f5be03f05736c86fcf0  ./references/COWORK-HARMONOGRAM-NATYWNY.md
@@ -20,7 +20,7 @@ f1a9a7ed5a3f17f9e445651e37cedb400a5eed9f6eb5305c101f1f624a00c0af  ./references/C
 2efd55dbc611204a517f0bec3a2e90087f6ffb7c1ab7da72926d75e572a71f92  ./references/FORMAT-RAPORTU-ROZNIC.md
 81bd5703506a077e4297d684c41d5f83d89310d4437b5ca057a51183d24e507d  ./references/HARMONOGRAM-CRON.md
 3e942ed743bd772dc42b93bff517a69ca72b1121f9a70575853b1384c9382307  ./references/HISTORIA-ZMIAN-PLIKOW.md
-a9e8231c971a92bbd1985752389c850130c7e1874fbc2db98eafd68c83e6bf81  ./references/KONTROLA-TRESCI.json
+fbae1dd0c45f1f6cb9941fb198912a2b9a8516a47a83ce11366250e33bfdc01d  ./references/KONTROLA-TRESCI.json
 7eb91dc85010789ce36c2dab5e1856c9ea35b7bcb7b417b730803ad2950b64cc  ./references/METODYKA-MODULY-DR.md
 51eb171184ccb5b1a915258215d13c45835ce7d5f1007f98cec53a32e83b4ba3  ./references/PAMIEC-TRWALA-ROUTER.md
 130d83bf178bce74155d999e5569e344dd2c454fc8e21e311ece0f7f97e599ae  ./references/PLAN-POMIARU-BRAMEK-UNIWERSALNY.md
@@ -30,7 +30,7 @@ a9e8231c971a92bbd1985752389c850130c7e1874fbc2db98eafd68c83e6bf81  ./references/K
 619e87936e7005572e83cdb2e1c88c1a8f85334cd29d01dc7fa677a345313941  ./references/REGRESSION-TEST-PLAN.md
 7d686fdded7384b7019838905dbd4315db145e4a0167f1dee30909a629c07f2b  ./references/REJESTR-BRAMEK-POMIAR.json
 722f681125e6308658fb3b47433a57a3355409a245477df47f6a2e937c3981d4  ./references/REJESTR-KORPUSU-POMIAROWEGO.md
-eff8a4e36129734a39f6c8827404c5d0fc4f351725584899a6296238bce3e230  ./references/ROZNICE-TJ.json
+855d8918436ef27793d406ef90e083aa44ce7ff7f2adeadc796e9704d78e1131  ./references/ROZNICE-TJ.json
 6ae8e0d9e087d1ca377e66e641f21b21e8e6d6a5d42e4284ee41208dd6b43f0f  ./references/SCHEDULED-TASK-COWORK.md
 39e8f9bf5f29799d20cd72ac46fb5e5e0a8f9c92fcc942a60d0658fc12e3e461  ./references/SKRYPTY-RECZNE.md
 78ec4cfd23d9a01ac78ae2eafc02667f066e1fcb09e5d066e4724fc35f802f65  ./references/STAN-PRZEGLADU-TJ.json
@@ -54,8 +54,8 @@ f30ce6b250bf6ce55198838a2dc6bafea866c50c101b563f0458c3fea229c11f  ./references/m
 de24beb67a28a296cf99806812ca8e7a8ef474bc65cd160e2194394fa80ab953  ./references/migracja-jurysdykcji/E4-umowy-b.tsv
 d7aafe0f987ebce314a92ce031a4e1685f4778c389e5897752231ac7821c8974  ./references/migracja-jurysdykcji/PLAN-I-MAPA.md
 aaf41a327d52af06d7bdf33cbf50817b265e5ab81c25d7e689be83ec75994f6f  ./references/plan_akty_spoza_map.csv
-7147ef4f4a18fcd57e4bb76665d9190511c4310a91ac4ce0be174410dbcab2c8  ./references/raporty-pokrycia-2026-08-13/00-indeks-raportow-pokrycia.md
-aac20dec6dd5149fb789dc4830ed599371bfa00fa65a8702665a280505dcacef  ./references/raporty-pokrycia-2026-08-13/raport-pokrycia-KKW.md
+50cfa37d27e4b19e0d2bf308042ea8f5244f748fd55ac73ca9a4ede2fb9734a7  ./references/raporty-pokrycia-2026-08-13/00-indeks-raportow-pokrycia.md
+c077063b298de62441547790b21a7e354ec2a768e1532f5a2b77c8027127ab98  ./references/raporty-pokrycia-2026-08-13/raport-pokrycia-KKW.md
 74cc9056fbc56dadbb80f69bcd68388debf47cf98dc9529628a16d06b2881687  ./references/raporty-pokrycia-2026-08-13/raport-pokrycia-KPC.md
 b13ce51045a75b780920da8b08bcdaac121aff563af74243a4e911e3d47e56fa  ./references/raporty-pokrycia-2026-08-13/raport-pokrycia-KSH.md
 e0c3391817ddec31f479a64704a2ef29747881265fca2af592862823872bfc43  ./references/raporty-pokrycia-2026-08-13/raport-pokrycia-KW.md
