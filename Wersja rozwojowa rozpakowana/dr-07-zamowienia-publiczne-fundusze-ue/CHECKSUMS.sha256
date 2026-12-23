@@ -6,7 +6,7 @@ ba82823df89291ad06acfcdc084a06a03e5a9685cd20a2e1a3e9155907cf3fc9  ./KATALOG-TJ.m
 c2c37855abc162f7a37453978b4a26ecdeba06b5b24bb80ecb76792dc4cdab15  ./WZORY-URZEDOWE.md
 d233400387309c7a87d8e09858b5dc021fd6eac8faf77bf09dc6e4c1432c35ca  ./agents/openai.yaml
 0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a  ./assets/icon.svg
-8b6df56a88d5685b0147a8697d7466fd568e0dfdb3f7b82e7a5cac5b52d97543  ./modules/mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md
+3d05e50f253ace0340aa475ca9c657b9e510042fb1d5b9e29049cfd8ef6782d2  ./modules/mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md
 c829ec2051e31f660c3ad8ef9a5c8e233bc782ab7e6405efe48e21c513c9c756  ./modules/mod-PZP-dzial-II-kwalifikacja-kryteria-uniewaznienie.md
 63323ae4492963f73b3b22768a9f2b3aad5ec98bf25ff5b16b765be415d58f3c  ./modules/mod-PZP-dzial-IV-szczegolne-instrumenty.md
 e66dbcbd283b5abb5e331bb33a2686a74371883f40b40898d46100906a3eabd3  ./modules/mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna.md
@@ -25,7 +25,7 @@ afed3bb853fa4211e3f0ee3efdb40e1774e9150b8ef5623a8a53c76bfb9e7b62  ./modules/mod-
 6261e5af854efb7024dc369eaca6de12ca2f976eb16c45ceaa5474e2eb3a3f59  ./modules/mod-ustawa-Prokuratorii-Generalnej.md
 b75243d83cd64409e4cb8cb9e712685c71c304a52285a2b9027768c787ea04fe  ./modules/mod-ustawa-RIO-regionalne-izby.md
 aeedae250fb586bcfa7311eb671ee7b7e8506858572cfc89d6f285936567c4cf  ./modules/mod-ustawa-arbitraz-mediacja.md
-7cbf4e3e3edbc003c0fca1845f419beca5505f2d010270f3f2c34779e1f86c7d  ./modules/mod-ustawa-dyscyplina-finansow-publicznych.md
+7c1ba75a49d8fd9e275b6099dbe68c1f89ed2f2d9e0c0ad7dba3cf2d8704ec57  ./modules/mod-ustawa-dyscyplina-finansow-publicznych.md
 d3d26ecd6b8974b5ee43bb027bdf8795093fe4af2ba95fbb76f793b582e27886  ./modules/mod-ustawa-fundusze-UE-pomoc-publiczna.md
 99b4ba58ae07994e8886c088653ca284cf9ee3ec7777fb065d4450cb02b89a65  ./references/CHANGELOG.md
 4925736ce9856044215d5b0986eda1a9e0d15a01926bb7fabcbdbadab36a6b59  ./references/HISTORIA-ZMIAN-PLIKOW.md
