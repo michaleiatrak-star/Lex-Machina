@@ -1,5 +1,6 @@
 # CHANGELOG — dr-06-podatki-finanse-publiczne-aml
 
+- 3.99.50 (2026-12-23): Przegląd modułów 105-137 z ELI: spadki, przysposobienie, opieka, broń, DPSK, PIP, KPA nieważność, płatności gotówkowe, PZP, ZRID, kaucje, zwierzęta
 - 3.99.49 (2026-12-23): Inspekcja kolejnych 75 najstarszych modulow DR: korekty z ELI (KK, KW, KP, KPA, PrFarm, cudzoziemcy, compliance)
 - 3.99.48 (2026-12-23): Te same bledy w innych modulach: oplata za opinie zabezpieczajaca, obwieszczenie refundacyjne co 3 miesiace, wycofany projekt AILD, adres EUREKA; T59: rejestr przy sciezce wzglednej
 - 3.99.47 (2026-12-23): Inspekcja 68 najstarszych modulow DR: terminy, organy, kary, progi i numery pomocowe porownane z ELI/EUR-Lex 2026-12-23; T28: 4 nowe wzorce

@@ -25,11 +25,11 @@ strukturalna, żaden fragment nie był redagowany, przenumerowany ani skracany.
 ## ZACHOWEK (art. 991–1011 KC)
 
 ```
-Uprawnieni: dzieci, małżonek, rodzice (gdy byliby powołani do dziedziczenia)
+Uprawnieni: ZSTĘPNI, małżonek, rodzice (gdy byliby powołani do dziedziczenia z ustawy)
 
 Wysokość:
   ½ wartości udziału spadkowego (co do zasady)
-  ⅔ wartości udziału — gdy uprawniony jest trwale niezdolny do pracy lub małoletni
+  ⅔ wartości udziału — gdy uprawniony jest trwale niezdolny do pracy albo ZSTĘPNY jest małoletni
 
 Termin przedawnienia — 5 lat, ale punkt startowy zależy od zobowiązanego (art. 1007 KC):
   § 1 — wobec spadkobierców (oraz zmniejszenie zapisów zwykłych i poleceń): od OGŁOSZENIA TESTAMENTU
@@ -39,7 +39,8 @@ Termin przedawnienia — 5 lat, ale punkt startowy zależy od zobowiązanego (ar
   ⛔ Przy dziedziczeniu ustawowym brak testamentu do ogłoszenia — § 1 nie wyznacza wtedy
   daty; ustal ją przy sprawie (odczyt treści + orzecznictwo). ✅ [VER] RZĄD 1 2026-09-16f (KC `Dz.U. 2026 poz. 795`)
 
-Zobowiązani: spadkobiercy (i obdarowani przy darowiznach zaliczanych do substratu)
+Zobowiązani: spadkobiercy, dalej zapisobiercy windykacyjni, obdarowani, fundacja rodzinna i
+  osoby, które otrzymały jej mienie przy rozwiązaniu
 
 Zaliczenie darowizn: darowizny na rzecz uprawnionego zmniejszają zachowek
 ```
@@ -65,15 +66,13 @@ money.pl, przepisy.gofin.pl, profinfo.pl — spis treści komentarza,
 standardyprawa.pl — z indeksem orzecznictwa per artykuł):
 
 ```
-Art. 680 [Wniosek o dział spadku] — ⚠️ pełna treść nie odczytana w tej
-  sesji (tylko tytuł); punkt startowy.
+Art. 680 [Wniosek o dział spadku] — wniosek wskazuje postanowienie o stwierdzeniu nabycia
+  spadku albo zarejestrowany akt poświadczenia dziedziczenia oraz spis inwentarza; bez spisu
+  podaje się majątek ulegający działowi. Brzmienie odczytaj w ELI (KPC, t.j. Dz.U. 2026 poz. 468).
 
-Art. 681 [Dodatkowe postanowienie] — ⭐ MOŻLIWOŚĆ POŁĄCZENIA etapów:
-  jeśli w toku postępowania działowego okaże się, że nie zostało
-  jeszcze wydane postanowienie o stwierdzeniu nabycia spadku, sąd
-  SPADKU wydaje je RÓWNOCZEŚNIE z postanowieniem działowym — nie trzeba
-  osobnego, wcześniejszego postępowania. ⚠️ Dokładne brzmienie NIE
-  odczytane w pełni — tylko funkcja przepisu potwierdzona pośrednio.
+Art. 681 [Dodatkowe postanowienie] — jeżeli stwierdzenie nabycia spadku jeszcze nie nastąpiło i
+  nie ma aktu poświadczenia dziedziczenia, postanowienie o stwierdzeniu nabycia
+  spadku wydaje SĄD W TOKU postępowania działowego — nie trzeba osobnego postępowania.
 
 Art. 682 [Dane współspadkobierców] — współspadkobiercy MAJĄ OBOWIĄZEK
   podać sądowi swój WIEK, ZAWÓD, STAN RODZINNY oraz DANE co do swoich
@@ -130,10 +129,9 @@ Art. 688 [Odpowiednie stosowanie przepisów o zniesieniu współwłasności]
   617-625 KPC + art. 210-221 KC materialnie) — to główny "silnik"
   mechanizmu podziału, gdy strony się nie zgadzają.
 
-Art. 689 [Połączenie postępowań] — sąd MOŻE zarządzić ŁĄCZNE
-  rozpoznanie spraw o dział SPADKU dotyczących TEGO SAMEGO spadku,
-  toczących się ODDZIELNIE (np. z różnych wniosków różnych
-  spadkobierców) — ekonomika procesowa.
+Art. 689 [Połączenie działu ze zniesieniem współwłasności] — jeżeli majątek spadkowy lub rzeczy
+  z niego stanowią współwłasność TAKŻE Z INNEGO TYTUŁU niż dziedziczenie, dział spadku i
+  zniesienie współwłasności MOGĄ być połączone w jednym postępowaniu.
 ```
 
 ⭐⭐ **Wniosek praktyczny — struktura postępowania działowego:**
@@ -153,9 +151,7 @@ Art. 689 [Połączenie postępowań] — sąd MOŻE zarządzić ŁĄCZNE
    (art. 687-688)
 ```
 
-⚠️ **Pozostaje do dociągnięcia:** pełna treść art. 680 i 681 (tylko
-tytuły/funkcja potwierdzone, nie dosłowne brzmienie) — do odczytania
-przy sprawie wymagającej precyzyjnego cytatu.
+⚠️ Przed dosłownym cytatem art. 680–689 KPC odczytaj brzmienie w ELI.
 
 ---
 
@@ -182,8 +178,8 @@ ZAPIS WINDYKACYJNY (art. 981¹-981⁶, wprowadzony 2011 r.):
   □ PRZEDMIOT ograniczony do: rzeczy OZNACZONEJ CO DO TOŻSAMOŚCI,
     zbywalnego prawa majątkowego, przedsiębiorstwa lub gospodarstwa
     rolnego, ustanowienia użytkowania lub służebności na rzecz
-    zapisobiercy — KATALOG ZAMKNIĘTY (nie każde świadczenie, jak przy
-    zapisie zwykłym)
+    zapisobiercy, ogółu praw i obowiązków wspólnika spółki osobowej
+    (art. 981¹ § 2 pkt 1–5) — KATALOG ZAMKNIĘTY
   □ SKUTEK: RZECZOWY — własność przedmiotu przechodzi na zapisobiercę
     AUTOMATYCZNIE z chwilą otwarcia spadku (śmierci spadkodawcy),
     BEZ potrzeby "wykonywania" przez spadkobierców — to WYJĄTEK od
@@ -219,9 +215,10 @@ zapisobierca MA roszczenie; przy poleceniu NIKT nie ma bezpośredniego
 roszczenia o jego wykonanie (chyba że przepis szczególny stanowi
 inaczej — WYKONANIA polecenia może żądać KAŻDY ze spadkobierców, chyba
 że polecenie ma WYŁĄCZNIE na celu korzyść obciążonego)
-⚠️ Dokładna treść art. 983-985 (m.in. odpowiednie stosowanie przepisów
-o zapisie, wygaśnięcie polecenia) NIE zweryfikowana w pełni w tej
-sesji — zweryfikuj na ISAP przy konkretnej sprawie.
+Art. 983 — obciążony poleceniem zapisobierca może wstrzymać się z nim do wykonania zapisu; art. 984 —
+gdy zapisobierca nie chce lub nie może nim być, polecenie wykonuje spadkobierca; art. 985 —
+wykonania może żądać każdy spadkobierca i wykonawca testamentu, a przy interesie społecznym także
+właściwy organ państwowy. Brzmienie odczytaj w ELI.
 
 PRZYKŁAD PRAKTYCZNY: polecenie opieki nad zwierzęciem spadkodawcy,
 polecenie utrzymania grobu, polecenie przeznaczenia części majątku na
@@ -241,9 +238,9 @@ cel społeczny — bez czynienia nikogo "wierzycielem" w prawnym sensie.
 □ Szczególnie PRZYDATNE przy: skonfliktowanych spadkobiercach, złożonym
   majątku (firma, gospodarstwo rolne), potrzebie CZASOWEGO zarządzania
   majątkiem (np. do osiągnięcia pełnoletności przez spadkobiercę)
-⚠️ Dokładna treść art. 987-990 (uprawnienia szczegółowe, wynagrodzenie,
-odpowiedzialność, zwolnienie wykonawcy) NIE zweryfikowana w pełni w
-tej sesji — zweryfikuj na ISAP przy konkretnej sprawie.
+□ Wykonawcą nie może być osoba bez pełnej zdolności do czynności prawnych (art. 986 § 2); odmowa —
+  oświadczenie przed sądem albo notariuszem (art. 987); zarząd majątkiem i procesy — art. 988;
+  zwolnienie przez sąd z ważnych powodów — art. 990
 
 REKOMENDACJA PRAKTYCZNA: przy sporządzaniu testamentu obejmującego
 znaczny/złożony majątek LUB przewidywany konflikt między spadkobiercami

@@ -38,10 +38,8 @@ Ust. 5 — WYJĄTEK: dopuszczalne wskazanie znaków towarowych/patentów/
          pochodzenia GDY zamawiający NIE MOŻE opisać przedmiotu w
          wystarczająco PRECYZYJNY i ZROZUMIAŁY sposób W INNY sposób,
          a wskazaniu TOWARZYSZĄ WYRAZY "LUB RÓWNOWAŻNY"
-Ust. 6 — obowiązki zamawiającego przy zastosowaniu wyjątku z ust. 5
-         (⚠️ dokładna treść niepotwierdzona w pełni w tej sesji —
-         dotyczy prawdopodobnie procedury oceny równoważności,
-         zweryfikuj na ISAP)
+Ust. 6 — zamawiający WSKAZUJE w opisie przedmiotu zamówienia KRYTERIA stosowane
+         w celu oceny równoważności (ich brak to wada opisu)
 ```
 
 **Umiejscowienie systemowe:** art. 99 ust. 4 jest KONKRETYZACJĄ ogólnej

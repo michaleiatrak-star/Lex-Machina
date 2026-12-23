@@ -28,7 +28,7 @@ towary zakazane) była CAŁKOWITĄ LUKĄ.
 ```
 □ Rozporządzenie PE i Rady (UE) 2018/1672 z 23.10.2018 r. (w życie od
   3.06.2021 r.) — zastąpiło wcześniejsze rozporządzenie 1889/2005
-□ Ustawa Prawo dewizowe z 27.07.2002 r. (przepisy krajowe uzupełniające)
+□ Krajowe Prawo dewizowe (t.j. Dz.U. 2024 poz. 1131) — tylko uzupełniająco
 □ PRÓG: 10 000 EURO (lub RÓWNOWARTOŚĆ w innej walucie) — od TEJ kwoty
   WZWYŻ powstaje OBOWIĄZEK zgłoszenia
 □ ⭐ ŚRODEK LOKOMOCJI NIE MA ZNACZENIA — obowiązek dotyczy KAŻDEGO
@@ -38,22 +38,19 @@ towary zakazane) była CAŁKOWITĄ LUKĄ.
 ### 2. Rozszerzona definicja "środków pieniężnych" (kluczowe dla praktyki)
 
 ```
-Pojęcie OBEJMUJE NIE TYLKO gotówkę, ale RÓWNIEŻ:
-  □ ZŁOTO/PLATYNĘ dewizową (bez względu na ilość — próg 10 000 EUR
-    dotyczy TYLKO środków płatniczych, złoto/platyna zgłasza się
-    NIEZALEŻNIE od wartości — patrz sekcja 3)
-  □ TOWARY używane jako WYSOCE PŁYNNE środki przechowywania wartości
-  □ KARTY PRZEDPŁACONE (rozszerzenie z rozporządzenia 2018/1672 —
-    WCZEŚNIEJSZE rozporządzenie 1889/2005 tego nie obejmowało)
+Pojęcie OBEJMUJE NIE TYLKO gotówkę (art. 2 i zał. I rozp. 2018/1672), ale też:
+  □ ZBYWALNE instrumenty na okaziciela (czeki, weksle, przekazy)
+  □ TOWARY będące wysoce płynnym środkiem przechowywania wartości — ZŁOTO: monety o zawartości
+    co najmniej 90% i kruszec co najmniej 99,5%
+  □ KARTY PRZEDPŁACONE — tylko w zakresie wskazanym w zał. I (sprawdź, czy jakieś ujęto)
 ```
 
-### 3. Odrębny obowiązek — złoto/platyna dewizowa
+### 3. Złoto a próg 10 000 EUR
 
 ```
-⭐ NIEZALEŻNIE od progu 10 000 EUR dla środków płatniczych — osoby
-przekraczające granicę MAJĄ OBOWIĄZEK zgłaszać PISEMNIE przywóz/wywóz
-ZŁOTA DEWIZOWEGO lub PLATYNY DEWIZOWEJ BEZ WZGLĘDU NA ILOŚĆ (brak progu
-kwotowego dla tych dwóch kategorii — to CZĘSTO pomijany szczegół)
+⭐ Złoto z zał. I LICZY SIĘ DO TEGO SAMEGO PROGU 10 000 EUR co gotówka. Dawnego obowiązku zgłaszania
+złota i platyny dewizowej „bez względu na ilość” NIE MA w obowiązującym t.j. Prawa dewizowego
+(Dz.U. 2024 poz. 1131, sprawdzono w ELI 2026-12-23).
 ```
 
 ### 4. Procedura zgłoszenia
@@ -78,10 +75,9 @@ kwotowego dla tych dwóch kategorii — to CZĘSTO pomijany szczegół)
 ### 5. Konsekwencje niezgłoszenia lub nieujawnienia
 
 ```
-□ CZASOWE ZATRZYMANIE środków w drodze DECYZJI ADMINISTRACYJNEJ — przy
-  braku złożenia deklaracji LUB przy podejrzeniu związku z działalnością
-  PRZESTĘPCZĄ
-□ POSTĘPOWANIE WYJAŚNIAJĄCE — może trwać MAKSYMALNIE 90 DNI
+□ CZASOWE ZATRZYMANIE środków w drodze DECYZJI (art. 7 rozp. 2018/1672) — przy braku zgłoszenia lub
+  ujawnienia ALBO przy przesłankach związku z działalnością przestępczą, niezależnie od kwoty
+□ Okres zatrzymania: do 30 DNI, przedłużany w uzasadnionych przypadkach do łącznie 90 DNI
 □ Organy MOGĄ przeprowadzić KONTROLĘ bagażu, pojazdu ORAZ kontrolę
   OSOBISTĄ w celu weryfikacji wykonania obowiązku zgłoszenia
 ```
@@ -112,11 +108,9 @@ Towary PRZEKRACZAJĄCE powyższe wartości — NALEŻY zgłosić przy kontroli
 ### 7. Normy ilościowe — wyroby tytoniowe (dla osób, które ukończyły 17 lat)
 
 ```
-Transport LĄDOWY: 200 sztuk PAPIEROSÓW albo 100 CYGARETEK (do 3 g/szt.)
-  albo 50 CYGAR albo 250 g TYTONIU do palenia
-Transport LOTNICZY/MORSKI: WYŻSZE normy (⚠️ dokładne wartości dla tej
-  kategorii transportu nie zostały w pełni zweryfikowane w tej sesji —
-  sprawdź aktualny poradnik KAS)
+Transport LOTNICZY/MORSKI: 200 PAPIEROSÓW albo 100 CYGARETEK (do 3 g/szt.) albo 50 CYGAR albo 250 g
+  TYTONIU do palenia
+Inny transport (LĄDOWY): 40 papierosów albo 20 cygaretek albo 10 cygar albo 50 g tytoniu
 MOŻLIWA KOMBINACJA proporcjonalna: różne wyroby tytoniowe MOŻNA łączyć,
   pod warunkiem że SUMA wartości procentowych wykorzystanych z
   poszczególnych limitów NIE PRZEKRACZA 100%
@@ -129,6 +123,7 @@ MOŻLIWA KOMBINACJA proporcjonalna: różne wyroby tytoniowe MOŻNA łączyć,
   ALKOHOL ETYLOWY nieskażony ≥80% — LIMIT: 1 LITR
   ALBO
 □ Alkohol/napoje o mocy ≤22% (np. likiery) — LIMIT: 2 LITRY
+□ DODATKOWO: 4 litry wina niemusującego i 16 litrów piwa (art. 56 ustawy o VAT)
 ⭐ MOŻNA ŁĄCZYĆ oba powyższe limity PROPORCJONALNIE — warunek: suma
   wartości procentowych z poszczególnych zwolnień NIE PRZEKRACZA 100%
   (PRZYKŁAD: 0,5 litra wódki [50% limitu mocnego alkoholu] + 1 litr
@@ -185,11 +180,9 @@ reżim dla przesyłek pocztowych niż dla bagażu osobistego)
 □ LEGALNY przywóz MOŻLIWY WYŁĄCZNIE na podstawie odpowiednich
   ZEZWOLEŃ i ŚWIADECTW CITES (wydawanych przez organy administracyjne
   CITES odpowiednich państw)
-□ ⭐ SANKCJA KARNA: nielegalny przewóz okazów CITES to PRZESTĘPSTWO —
-  kara OD 3 MIESIĘCY DO 5 LAT pozbawienia wolności (⚠️ sprawdź
-  dokładną podstawę w KK/ustawie o ochronie przyrody na ISAP przy
-  konkretnej sprawie — możliwy zbieg z `mod-lowiectwo-klusownictwo.md`
-  DR-09 dla aspektu ochrony gatunkowej)
+□ ⭐ SANKCJA KARNA: art. 128 ustawy o ochronie przyrody (t.j. Dz.U. 2026 poz. 1315) — przewóz przez
+  granicę Unii okazów bez wymaganego dokumentu: od 3 MIESIĘCY DO 5 LAT; handel większą liczbą
+  okazów — art. 128a
 ```
 
 ### 13. Środki odurzające i substancje psychotropowe
@@ -376,8 +369,8 @@ Dz.Urz.UE C 2021/528], tvn24.pl.
 ## 15. CHECKLIST ZBIORCZY
 
 ```
-□ Czy klient przewozi środki pieniężne ≥10 000 EUR (LUB złoto/platynę
-  BEZ WZGLĘDU na wartość) — jeśli TAK, wymagana pisemna deklaracja
+□ Czy klient przewozi środki pieniężne ≥10 000 EUR (złoto z zał. I rozp. 2018/1672 wlicza się
+  do progu) — jeśli TAK, wymagane zgłoszenie
   (rozważ WCZEŚNIEJSZE wypełnienie przez PUESC/Cyfrowa Granica)
 □ Czy wartość towarów w bagażu PRZEKRACZA 300/430 EUR (zależnie od
   środka transportu) — jeśli TAK, obowiązek zgłoszenia przy kontroli

@@ -2,7 +2,7 @@
 163dac75a6d1f2078cbecd242bef6740517097fca3774ac8eb92d42ee0ed62ca  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-ef34956a9feec5b7cd745f90e55f3db651cfea3456acec21e8ed01fa688c4aa1  ./SKILL.md
+45cfbbfdeaefc5f39f63583309f064d5dd7f614cfc42f3b3de06821877b63a5a  ./SKILL.md
 0baa594d1d7b9e3a7ebfd6215e04a074f84a227c71d02a1abe051e5e107a8341  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -19,7 +19,7 @@ d41aa536e478f389e949dd23b7af39e02d206128aeb2809e2fadcf64560b5b20  ./modules/kc-z
 b641a4debc35f4c1661145b8f5386554e1b0f8d28f81588c3c98a275d6c1de49  ./modules/kc-zobowiazania/czesc-06-bezumowne-korzystanie.md
 8f4b077c953fb611abab4817dc3ae01297c394ae391e4c8034165293cd813730  ./modules/kc-zobowiazania/czesc-07-zameldowanie-wymeldowanie.md
 ba7aea473b8441c8c6d27abbdc817842e69b2c55c0f1f1abe5f19f556bd45573  ./modules/kc-zobowiazania/czesc-08-dzikie-mieszkanie-powiazania.md
-0a65cc0ca6d4369350147c3ea104f94e4092137821bed6fc6e2814c9c1e1697f  ./modules/kro-rodzinne/czesc-01-malzenstwo-ustroj-konkubinat.md
+7670187b4ec3149f4b1fe771b2b7e08bd6dd6d9b66a6ca3f83cc226dc05eb948  ./modules/kro-rodzinne/czesc-01-malzenstwo-ustroj-konkubinat.md
 c974c061f13196cb01af0b11f9b28c9cea367ee9b8537d64c1c08436e929b128  ./modules/kro-rodzinne/czesc-02-rozwod-separacja-eksmisja.md
 fe3f0f482e9904222485d709ac0049a67f85d5711876be8515d9f93422c84974  ./modules/kro-rodzinne/czesc-03-podzial-majatku.md
 69e1865a9e4041c3a048b3118a847e9c9b84982b919aa396ebfd3ef6f6bc5873  ./modules/kro-rodzinne/czesc-04-alimenty.md
@@ -31,8 +31,8 @@ c7db323d7cdcc58e5f043e8836bfa79dce884dcb0a018bef5cb7a1daa331c5b0  ./modules/kro-
 8e8be6da6e16e5ac20fdedf6f4ec3bcf5091cf77b39df82c1c9bf129116f7200  ./modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md
 a74d36795c8aa0f33dcaa79885a679aa17b4d3c0ff7ccee03b433d4bfbcc69c2  ./modules/mod-KC-konsumenckie.md
 78130b84fb0722ce51408d3bb7c149214a13c7614d05122964177d80bf028573  ./modules/mod-KC-kredyty-frankowe.md
-93ad4280545991f9d4680af703a0ac6620c8b54897b9baf8a89d881c5424e6da  ./modules/mod-KC-spadki-dlugi-umowy-transgraniczne.md
-bf4e05234cea23dfd869b30b97a5367dec4b7b18d0f8548cb65cc60adcba91c8  ./modules/mod-KC-spadki-zachowek-dzial-rozrzadzenia.md
+f2eb1983dcd9f9d428e3b618c3cef49e463b5fe5588afb278b6f5f261bcabfe1  ./modules/mod-KC-spadki-dlugi-umowy-transgraniczne.md
+10fe9616028bac3c747d624618e3420691a3f5c42c385ac09974b33eacdae3a9  ./modules/mod-KC-spadki-zachowek-dzial-rozrzadzenia.md
 af06d87a23bf7deaef60330d54dd20c75104b8f6d2c702bccbb2b436def35d85  ./modules/mod-KC-spadki.md
 a566404d2e6f83146fc8e8ac2dfb6b68d9909ccbcbbd562917c58261cd692738  ./modules/mod-KC-ubezpieczenia.md
 fdacb2309c2f4dd5d424242b5b2e18097cc72f3924e2949278256d41673196f7  ./modules/mod-KC-umowy-nazwane.md
@@ -45,7 +45,7 @@ b6e9c931ecc7768378ace8ee9340fa176156595127f4813c741639e570f81086  ./modules/mod-
 0d2d8bc9bea314fe631f09be12aaa50a7688422f39f0ce6316d806a43bdc1195  ./modules/mod-KPC-prawomocnosc-granice-apelacji.md
 1b5a175be808de1a65172c09c237105dc2bc23650631b1026bd40b53bd95316d  ./modules/mod-KPC-uzupelnienie-pokrycia-2026.md
 8d5398db3e3730ee3c769f9fe624e5d883f1fa392d68285c667badc3db02ce01  ./modules/mod-KRO-opieka-i-kuratela.md
-27edd0f325e8b2f657f1fe155107f954d9ead07a910bd5cca5604e428f4e4392  ./modules/mod-KRO-przysposobienie-adopcja-miedzynarodowa.md
+cf7676ac656c7fc0968e8f4a826036d57f4191db028898890c1b5bb373a55a1c  ./modules/mod-KRO-przysposobienie-adopcja-miedzynarodowa.md
 a7c9f81a59d47d52a0bb6aa9cb1660f9644aa1ba331a207131822a221fb7ef99  ./modules/mod-KRO-rodzinne.md
 c42bcd89738a89d3573bd35797f50ebe014f7c758959c64dc91b034e8123fc9e  ./modules/mod-KRO-zawarcie-malzenstwa-bigamia-transgraniczne.md
 9d4b1aed3bec66edc471f8a849bf4d0de47b85a2538e423f02cd42f782d79378  ./modules/mod-KSH-organy-spolki-zoo.md
@@ -81,10 +81,10 @@ ee30f557c06864ed89bf2bd605e8255f313b581af435deb596813b4e0c41e30f  ./modules/mod-
 0fc22934d2074d347f1579a25e41aceb79fe9baa6dda5905cc4178044a0cc99d  ./modules/mod-PrUpad-zakonczenie-zakaz-karne.md
 22e429dd306486bb7742e8346dcba6c66e856197175e4d604bbb421ed9d4b521  ./modules/mod-PrUpad-zrodla-i-wersje.md
 ba0b05240a3eba1ecc90a46631ff452e7f4f4b8bd14bdee55bf215b02c3a14a5  ./modules/mod-Prawo-przedsiebiorcow-current-state-COV.md
-1fe6bbe81688431e284a823d7907eac2793c21122bc05ff7ad42ab36cc313af2  ./modules/mod-kaucja-najem-lokalu.md
+5d98cf8d4fcf0fa9614926897dab6193cd22aa944dfdc9f19fe998057da56b9b  ./modules/mod-kaucja-najem-lokalu.md
 049de2d925f89c9f840a82292bc04da6022112c46675d61e3308967a95c0b21a  ./modules/mod-liczba-pelnomocnikow-strona-samodzielna.md
 cb4847c1bcec1a0a2e7b693e10fe3834a8486a83bb417eaaf4a77ea754067424  ./modules/mod-parabanki-chwilowki-lombardy-lichwa.md
-fa8f6ecc7b44f91fdf977fbd45e9cdd68e21b89a0746946ba39676e068f91be5  ./modules/mod-piecza-zastepcza-rodzina-zastepcza.md
+bac007c4b2f2c6cb13fb5e5dfa7032df0aa2f970ec4ffdca0b35a03acf3e7477  ./modules/mod-piecza-zastepcza-rodzina-zastepcza.md
 6e59df585aed6b71a314fc8891905af8ec20ef3ba34475ca081c5d3476482fa8  ./modules/mod-pies-droga-rowerowa-odpowiedzialnosc.md
 739f1f3ca07e03a75203b2bca90c17faecf6d25925fe65809b38b0bd407e45d8  ./modules/mod-prawo-przedsiebiorcow.md
 0daa77eda56815a18664275fc141d3dc5097336f28b860c5625bd1e0c538dd61  ./modules/mod-prawo-spoldzielcze.md
@@ -94,7 +94,7 @@ fec85aee3e6068576825380c554409ff86be426c8406156a056036a00e401197  ./modules/mod-
 2acb9dc9213230cc1bfce21117f0e251a0559f43b771e02b2eb5fa6b92343154  ./modules/mod-rzeczy-znalezione-zasiedzenie.md
 a042c8045383a04e89f0327cb1630d3173a4c06108b2e81a7188077da87c4b4b  ./modules/mod-sklad-sadu-liczba-sedziow.md
 d3dddd662b774daf58c4d85bab40e5f0a83b2a019a8cca760a93fc2544d29f58  ./modules/mod-transakcje-handlowe-opoznienia.md
-2a4f4276e96dc724d9b116174f6fc578464ec9c9639a0973318885c8d88dc1c0  ./modules/mod-ubezwlasnowolnienie-opieka-kuratela.md
+8a349503ab3c6485cacdf21405913466292e251dc14bff06eb10fcfb78693e68  ./modules/mod-ubezwlasnowolnienie-opieka-kuratela.md
 677b1b69b825ab46e62b0782af3b021bcf1f46244ce151a9da01fc163ce9c427  ./modules/mod-ustawa-KRS-rejestr-sadowy.md
 668f5fb71aa4a37482539423553f9e2abd4e9da107b670d2e5d405c350aae57a  ./modules/mod-ustawa-OIPE-PEPP.md
 43dcf9972d3fba14eaf69d9fcbf66b731dede3818f18b9fdd1146868195f88fa  ./modules/mod-ustawa-UOKIK-antymonopolowe.md
@@ -123,8 +123,8 @@ bb30c8bebb82e54e73ded34b9cfc455f71fe60c854ae62b50b2336caa9731004  ./modules/mod-
 043b70207f13b97539d08758c5f70caa2278dac889d3ad37df543e2e64e68cb4  ./modules/mod-ustawa-ubezpieczenia-obowiazkowe-UFG-PBUK.md
 c88f4aa3f84f25eaf7d5648622abbc39a42e8a10fc649673794c08bdf97ec12b  ./modules/mod-ustawa-zastaw-rejestrowy.md
 2e50267a00861b2866c6cc4e9410ef82ee7702d585fea394174252373f16bd09  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
-3235617326c3c6bb25e5554fcfd007698a309c7e3594806b24178e46c0eda83a  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-e9aaebd390aee730ac6090504e90c72182ebbaaea7afc3e514da8c859421d609  ./references/CHANGELOG.md
+ce5239152adb77bb66ef816bfe36bfff3e7761b98fbad4c1a19db0eb92531717  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
+eae9378964e3f8655b678fe16ae99aed9e5aff68a19b0f79e565f33ac53eea6e  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

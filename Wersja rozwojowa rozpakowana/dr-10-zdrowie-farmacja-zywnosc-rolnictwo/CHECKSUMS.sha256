@@ -2,7 +2,7 @@ a6158acbcc2b2de73e533eaefe52d594544ec24490f94b2a4d59277fe1112cc1  ./KATALOG-TJ.m
 527d0d71485bd110afbeceecfad2bfcb21d0ab5812dcb516bc7145b5bb084483  ./MAPA-AKTOW.md
 3f9cf7cd239729f3105feb60e002df6239a889656d7d1752de5d6ff60bd14d63  ./MAPA-POKRYCIA.md
 93c70aa27ded8dd55a23051bde455f08453fa3d966b2b0d6bfde845a27df6de1  ./PORTABILITY-MANIFEST.md
-b049c1150e2a3ddb4f8ea7bdb10cdb2e3e3b65fce59a2759e96cf0ea940067bf  ./SKILL.md
+2d0ac6b2f0dca2d1ba7fd4e37449640ed8c41f2dac7b63fb0836184e546c6bdf  ./SKILL.md
 a382d8462c2c8582cc67f736e5750f5cd6e641f3cd25e5b907e9d1b93e7609d9  ./WZORY-URZEDOWE.md
 ee2f304c7b47b9ae45e7c4a708348f6be9a5d29f60faa1b3f15124ea502375ea  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -11,10 +11,10 @@ e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.
 9ab8e0bcb49e15eeee4e2534384cdc498691a98929f9a4d605f58a6924fb26f8  ./modules/mod-PrFarm-refundacja-nadzor-sankcje.md
 e95367867f312ee7211a891d0001005158f84d6c27f7f421c4a9e5e4878c1a57  ./modules/mod-PrFarm-szczegolowy.md
 1fae7706570a97acdbe3a5351b6460e602a569e220adb670293f3fa5c02ebb82  ./modules/mod-REACH-CLP-chemikalia.md
-7566c7aa20c18d8892974d1c4793cee9cc3380c823f8f0a7705bfc31cdff2c0d  ./modules/mod-prawa-ucznia.md
+afbebd385913382ccf5637e9a04c92bc96266f43e76577ec720e443b0e969a7c  ./modules/mod-prawa-ucznia.md
 b11ea0764a10fc53dfee23940fd9e1e51614aa23ace27f96d5004b705d67a6a3  ./modules/mod-przepisy-wprowadzajace-DR10.md
 32b262b4794ed3e19ff0f29a74c73c6b808defaa33551599a85e0662ee52a589  ./modules/mod-rzadkie-choroby-genetyczne-plan-leki-sieroce.md
-596a8d8131cff1a20537e48bc983a7798d2b8704c39ab9ffbed83d23d41d1c1d  ./modules/mod-rzecznik-praw-pacjenta-RPP.md
+4fb92ff6b64f19eb81b8175a735caf616f13c05f8987ff397e1d009ab49fd732  ./modules/mod-rzecznik-praw-pacjenta-RPP.md
 2794ecc76637a05731ad49b1bebee12a4c216756565bab0dbbeabe1a8f84dae8  ./modules/mod-ustawa-Krajowa-Siec-Kardiologiczna.md
 7ef87485b5b7ea49fa2967e88b1c098c69373d37a72695dc81aa30f17a5f158f  ./modules/mod-ustawa-NFZ-swiadczenia.md
 9d25ebf5c8d4c0f79a2237ff20ccca1b44de0017f54e662ccc6e688eacc0ecbd  ./modules/mod-ustawa-aptekarz-zawod.md
@@ -22,8 +22,8 @@ df2473b1f780cba511e449d7b041bc601648e9e0a2ecbbe28b2f4fa5ccfaef32  ./modules/mod-
 d5b1098cf318096d17b373e8d31e8e4ac8b04eb30f0ea88207b48b006ce94284  ./modules/mod-ustawa-diagnostyka-laboratoryjna.md
 7f5664ae24c0825dbd203e7b29e93e1784fd632c994cc98ad8894636644ab733  ./modules/mod-ustawa-dzialalnosc-lecznicza-pacjent.md
 827248150fdbf6144e5f36f226c74452c3b6a95a63b40ffcba1454652970a039  ./modules/mod-ustawa-edukacja-specjalna-dostepnosc.md
-b128a1af7ca8052955c3f60fc69f79224668ef53f0df67a94d187930095085ce  ./modules/mod-ustawa-hodowla-zdrowie-zwierzat.md
-c68a847db6ec09b48d66b019dbacd765ad0f28bcacea91cd894174d57fc80d52  ./modules/mod-ustawa-hodowla-zezwolenia-gatunki.md
+3bf2a78c06d63255a61ab0ad809927df756f19866b9970a10500261a4411d5f9  ./modules/mod-ustawa-hodowla-zdrowie-zwierzat.md
+8e60b4c0849e341ca4f5a0601835a8a885da4a6eb506dfd9867c5a3189f08a77  ./modules/mod-ustawa-hodowla-zezwolenia-gatunki.md
 13a8a238b1253809577c941282f84f89c4097ea5518fd3274d2f42d31aed860e  ./modules/mod-ustawa-inspekcja-weterynaryjna.md
 ac8be7e2bff3a8cfa7ddd5fa1e1a376e364de61d90c1e82a25f8ee4efbeb0bcc  ./modules/mod-ustawa-jakosc-opieka-zdrowotna.md
 fd1adcae04f9d9b513db2a7ece0e59f1f9f5326164137234ebff742ceaeb46f2  ./modules/mod-ustawa-lekarz-weterynarii-zawod.md
@@ -42,5 +42,5 @@ a36fc18f2a065bc46077c5077074feac58a60f817e7042ea0dc88d95563eb613  ./modules/mod-
 271d6f3b461927ac736debd4306cf7fa9071eb37b3df74096a44541e0fcd86de  ./modules/mod-ustawa-zawody-prawnicze-pokrewne.md
 e4e063b99d984ec510dc398cd1fefa0690b23266a1bb6e2a77aa823f07c45847  ./modules/mod-ustawa-zdrowie-psychiczne.md
 ed887524a474b7537b0efd4765ed855482968adeb821c97567ef13663b51c6ea  ./modules/mod-wyroby-medyczne.md
-39776adc7edebd755eff33553b064c5eeaae8a5617ed014f768ae421b87ea110  ./references/CHANGELOG.md
+b1387f255ab3ba1e00b28d7bbf1d55eb10b5aa300e7baf1e91a3fdbd7b0cbae9  ./references/CHANGELOG.md
 855248345d0da0b0116e7414a8819b5e9c8ce4113495cb3b8388e40ac593d670  ./references/HISTORIA-ZMIAN-PLIKOW.md

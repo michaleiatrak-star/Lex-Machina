@@ -52,10 +52,11 @@ CEL USTAWOWY POWIĄZANIA: ustawa o wspieraniu rodziny WPROST wskazuje,
   PODTRZYMYWANIE bliskich, osobistych i społecznie akceptowanych
   kontaktów z rodziną i rówieśnikami (łagodzenie skutków doświadczenia
   straty/separacji, zdobywanie umiejętności społecznych)
-□ UMIESZCZENIE dziecka w pieczy zastępczej następuje CO DO ZASADY na
-  podstawie ORZECZENIA SĄDU (z wyjątkami dla sytuacji nagłych/
-  kryzysowych — ⚠️ dokładne wyjątki nie zweryfikowane w pełni w tej
-  sesji)
+□ UMIESZCZENIE dziecka w pieczy zastępczej — na podstawie ORZECZENIA SĄDU (art. 35 ust. 1).
+  Wyjątki: umowa rodziny zastępczej ze starostą w pilnej konieczności, na wniosek lub za zgodą
+  rodziców (art. 35 ust. 2; starosta zawiadamia sąd); orzeczenie organu obcego (art. 35a);
+  doprowadzenie przez Policję/SG i umieszczenie interwencyjne (art. 58 ust. 1 pkt 2–3,
+  art. 103 ust. 2 pkt 2–3)
 ```
 
 ---
@@ -64,22 +65,19 @@ CEL USTAWOWY POWIĄZANIA: ustawa o wspieraniu rodziny WPROST wskazuje,
 
 ```
 FORMA RODZINNA (preferowana ustawowo, ma mieć "szczególne miejsce"):
-  □ RODZINA ZASTĘPCZA SPOKREWNIONA — tworzona przez OSOBY BLISKO
-    SPOKREWNIONE z dzieckiem (⭐ TO JEST "ADOPCJA PRZEZ RODZINĘ" w
-    potocznym rozumieniu użytkownika — precyzyjniej: OPIEKA, nie
-    adopcja, sprawowana przez np. DZIADKÓW, WUJOSTWO, DOROSŁE RODZEŃSTWO
-    dziecka — NAJCZĘSTSZY, najbardziej "naturalny" wariant pieczy
-    zastępczej)
-  □ RODZINA ZASTĘPCZA NIEZAWODOWA — osoby NIESPOKREWNIONE, pełniące
-    funkcję bez statusu zawodowego (zwykle 1-3 dzieci)
+  □ RODZINA ZASTĘPCZA SPOKREWNIONA — TYLKO WSTĘPNI (np. dziadkowie) i RODZEŃSTWO
+    dziecka (art. 41 ust. 2) — to OPIEKA, nie adopcja. Wujostwo i inni krewni mogą
+    być wyłącznie rodziną NIEZAWODOWĄ albo zawodową (inne świadczenia!)
+  □ RODZINA ZASTĘPCZA NIEZAWODOWA — osoby niebędące wstępnymi ani rodzeństwem dziecka;
+    niezawodowa i zawodowa: łącznie NIE WIĘCEJ NIŻ 3 dzieci i pełnoletnich wychowanków
+    (art. 53 ust. 1; wyjątek dla rodzeństwa — ust. 2)
   □ RODZINA ZASTĘPCZA ZAWODOWA — profesjonalny status, w tym:
     - ZWYKŁA zawodowa
     - PEŁNIĄCA FUNKCJĘ POGOTOWIA RODZINNEGO (dzieci w sytuacjach
       NAGŁYCH/kryzysowych, pobyt zwykle KRÓTKOTRWAŁY)
-    - SPECJALISTYCZNA (dzieci z ORZECZENIEM O NIEPEŁNOSPRAWNOŚCI lub
-      w stopniu ZNACZNYM/UMIARKOWANYM, oraz — od nowelizacji z 2022 r.
-      — dzieci na podstawie ustawy o wspieraniu i resocjalizacji
-      nieletnich)
+    - SPECJALISTYCZNA (art. 59): dzieci z orzeczeniem o niepełnosprawności albo o znacznym lub
+      umiarkowanym stopniu, dzieci na podstawie ustawy o wspieraniu i resocjalizacji nieletnich,
+      małoletnie matki z dziećmi; dwóch pierwszych grup nie umieszcza się razem (ust. 2)
   □ RODZINNY DOM DZIECKA — forma zbliżona do rodziny zastępczej
     zawodowej. ✅ LIMIT ZWERYFIKOWANY 2026-08-13c (art. 61 ustawy,
     t.j. Dz.U. 2026 poz. 980 — 3+ zgodne źródła): **NIE WIĘCEJ NIŻ 8**
@@ -97,26 +95,13 @@ FORMA RODZINNA (preferowana ustawowo, ma mieć "szczególne miejsce"):
   □ RODZINA POMOCOWA — WSPARCIE dla powyższych, na czas np. WYPOCZYNKU
     rodziny zastępczej lub CZASOWEJ niemożności sprawowania opieki
 
-FORMA INSTYTUCJONALNA — ✅ CZĘŚCIOWO UZUPEŁNIONE 2026-08-13c (Rząd 3,
-  1 źródło branżowe — domydziecka.org — NIE potwierdzone krzyżowo w
-  źródle Rządu 1/2, ⚠️ przed użyciem w piśmie zweryfikować limit
-  liczbowy bezpośrednio w art. 95/105 ustawy):
-  □ Placówki OPIEKUŃCZO-WYCHOWAWCZE (socjalizacyjne, specjalistyczno-
-    terapeutyczne, interwencyjne — art. 93 i nast.) — limit liczby
-    dzieci: **max 14** w placówkach utworzonych PO 2011 r., max 30 w
-    placówkach STARSZYCH (trwa stopniowe przekształcanie 30-osobowych
-    w mniejsze jednostki); od 2.01.2021 r. w nowo tworzonej/
-    przekształcanej placówce nie może przebywać więcej niż 14 dzieci.
-    Wojewoda MOŻE, w uzasadnionych przypadkach, wyrazić zgodę na
-    zwiększenie limitu. Prowadzi POWIAT lub podmiot zlecony (NGO,
-    instytucja kościelna).
-  □ Regionalne placówki opiekuńczo-terapeutyczne — dla dzieci
-    wymagających szczególnej opieki (niepełnosprawność, choroba) —
-    ⚠️ szczegółowy limit i procedura NIE zweryfikowane w tej sesji,
-    pozostaje punkt startowy.
-  □ Interwencyjne ośrodki preadopcyjne — ⚠️ szczegóły NIE zweryfikowane
-    w tej sesji, pozostaje punkt startowy (niski priorytet — rzadka
-    forma).
+FORMA INSTYTUCJONALNA (ELI, t.j. Dz.U. 2026 poz. 980):
+  □ Placówki OPIEKUŃCZO-WYCHOWAWCZE (socjalizacyjne, interwencyjne, specjalistyczno-
+    terapeutyczne) — dzieci POWYŻEJ 10. roku życia; młodsze tylko wyjątkowo (art. 95 ust. 1–2:
+    rodzic w placówce, stan zdrowia, rodzeństwo); łącznie nie więcej niż 14 dzieci (art. 95)
+  □ REGIONALNE placówki opiekuńczo-terapeutyczne — dzieci wymagające szczególnej opieki ze
+    względu na stan zdrowia; nie więcej niż 30 dzieci (art. 109 ust. 2)
+  □ INTERWENCYJNE ośrodki preadopcyjne — dzieci do 1. roku życia, nie więcej niż 20 (art. 111)
 ```
 
 ### Wynagrodzenie (przykład orientacyjny, ⚠️ ZAWSZE zweryfikuj aktualne stawki — ustalane lokalnie przez rady powiatów/miast, WALORYZOWANE)
@@ -143,8 +128,8 @@ jednej "krajowej" kwoty do zacytowania.
   □ Prowadzący rodzinny dom dziecka: min. ustawowe jak zawodowa
     (4 902 zł), lokalnie może być znacznie wyższe (potwierdzony
     przykład: 9 136 zł)
-Rodzina zastępcza SPOKREWNIONA i NIEZAWODOWA — inny, zwykle NIŻSZY
-  poziom wsparcia finansowego (⚠️ zweryfikuj dokładne zasady i kwoty)
+Świadczenie na utrzymanie dziecka (art. 80 ust. 1) — kwoty bazowe 660 zł (rodzina spokrewniona) i
+  1000 zł (niezawodowa, zawodowa, RDD) miesięcznie, WALORYZOWANE (⚠️ aktualne kwoty — obwieszczenie)
 ```
 
 ---
@@ -199,10 +184,9 @@ POWIĄZANIE proceduralne między pieczą zastępczą a systemem adopcyjnym
   sprawdź czy kwalifikuje się do rodziny zastępczej SPECJALISTYCZNEJ
 □ Czy dziecko ma RODZEŃSTWO już umieszczone w innej rodzinie
   zastępczej — dąż do NIEROZDZIELANIA (zasada ustawowa)
-□ Czy KANDYDACI NA rodzinę zastępczą spełniają wymogi formalne (⚠️
-  szczegółowe kryteria kwalifikacyjne NIE zweryfikowane w pełni w tej
-  sesji — sprawdź w ELI (RZĄD 1)/u organizatora rodzinnej pieczy zastępczej
-  przy konkretnej sprawie)
+□ Czy KANDYDACI spełniają wymogi art. 42: rękojmia, niepozbawienie i nieograniczenie władzy
+  rodzicielskiej, wykonywanie obowiązku alimentacyjnego, pełna zdolność do czynności prawnych,
+  zaświadczenie lekarskie i opinia psychologiczna, niekaralność, warunki bytowe, szkolenie
 □ Czy celem docelowym jest POWRÓT dziecka do rodziny biologicznej,
   UTRZYMANIE w pieczy zastępczej, czy DOCELOWA adopcja — to WPŁYWA na
   strategię i wybór właściwej instytucji od samego początku

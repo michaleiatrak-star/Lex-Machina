@@ -2,7 +2,7 @@
 a355cfb534c5a10ce65f566eb37b2855e79dfefb75c9379c016bf2c3ac3d9a60  ./MAPA-AKTOW.md
 84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-8a4722b481e09cff793f49f8a9432b1d24f455088b8c77de6cefd1244516f78f  ./SKILL.md
+b8cd044f2d5cae444f3a1d9beb460ae7a60bbd3b65412f763fa7d97af9a88c5a  ./SKILL.md
 c8231c96ec0e743715e453ea205a5d1ec694476c5337b62f642263de18e9da89  ./WZORY-URZEDOWE.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
@@ -15,7 +15,7 @@ fc51769f930bba5d17deab1f9fd9aec0e245ebcde2f40d1b3b9e4da32d61c617  ./modules/mod-
 21e70255832e7b86223351daaf2d3f4b84297f5a092ef65e7d4eb77402159977  ./modules/mod-KP-dzial-VI-czas-pracy.md
 8867832c0f88e182a199ef6cf1a4053bc2cb0a3b9bfd230df6efff61eb25ac4f  ./modules/mod-KP-dzial-VII-urlopy-pracownicze.md
 9a11411ffdc8a7cceccfbb8f6e1cec05ae6c9be79caa238e55244daa9cf83bf7  ./modules/mod-KP-dzial-VIII-rodzicielstwo.md
-2299f9558f7d143e3768aaabf8ce966e4691caf231764c20cf6c00f14179186b  ./modules/mod-KP-konflikt-interesow-rodzina-nepotyzm.md
+a45ef3a59bb75d59d91f5ca9f7f7b1da3f9d4e9ccb7e5c02b25803158072935d  ./modules/mod-KP-konflikt-interesow-rodzina-nepotyzm.md
 f403d4b7cdf47551c25133d6f1f947fd23d3944cee04043c6e7357daf1f8724e  ./modules/mod-KP-mobbing-dyskryminacja.md
 3b17fc69c499dfe494223a2ee353b454ddccbee6768c45130ec3f4430d531161  ./modules/mod-KP-naduzycia-pracodawcy-limity-kary-degradacja.md
 2460a399975446e17741dba802ac4f13487e6574a1f17636ea01bff71841714b  ./modules/mod-KP-praca-zdalna.md
@@ -28,8 +28,8 @@ e1c18806ea77df4fdff18d3e2297507b56ebaf315c38105ad3ab0a18c35d703f  ./modules/mod-
 5b68c297eb392ad65bd61be224c5f6287571aed173beaefd446fdbbf9bdc1a98  ./modules/mod-SUS-uzupelnienie-pokrycia-2026.md
 21c16752cb9e333f275639c89551060faf71f498f713232ae2a87ee8caa4db21  ./modules/mod-dodatek-pielegnacyjny-swiadczenie-rehabilitacyjne-wyrownawcze.md
 c7df4e39563833f6e9de9def19d9b620afded21963af713e8201cb57b35d23e0  ./modules/mod-emerytury-pomostowe.md
-5e895a40c8310fe999fee53d59fd28d55d21919d34a2af453e140db2a9779abc  ./modules/mod-klasyfikacja-naruszen-bhp-prawa-pracy.md
-936aa84e3d9d1338a9bc2bfadeec335d91dfe80dc6411671a0474331928bdb80  ./modules/mod-obchodzenie-prawa-pracy-reforma-PIP-2026.md
+e8b0743d572195a1f72743d0823e804d88b21e1c93756adb23db97d8cfe6d73a  ./modules/mod-klasyfikacja-naruszen-bhp-prawa-pracy.md
+f1c4ea70d6e9f891766b25332c672cbe8748be63f5d712f0fcded0d01766a59b  ./modules/mod-obchodzenie-prawa-pracy-reforma-PIP-2026.md
 2d607920d087143e37a72a032047c49aa579d7e52bd951910d49bad0e33f0a0d  ./modules/mod-przepisy-wprowadzajace-DR04.md
 b42376fcba8f9fa412bfcb16a1cdb38ed4c7f9aed6b09c6b8c5abd6237895679  ./modules/mod-reforma-stazu-pracy-2025-2026.md
 4081985aea310e93ab38bc6de494e35c45f9503f90b4712e1d03c3fd79bfa350  ./modules/mod-umowa-PL-Japonia-zabezpieczenie-spoleczne.md
@@ -63,5 +63,5 @@ cfbfe4a05fad7ae1e19d17e4af0f0dd86cd182e4fc822ddb7bbb9ce8ff0c6a63  ./modules/mod-
 29fcd75a01f0df83e8309fb26a70aa122a9c5361addd1e462dc8f0d6018d0397  ./modules/mod-ustawa-zwolnienia-grupowe.md
 c95ea04141ba265ccf3764dfdd866d4644f9db00b190d5fbf46c97d57ad7c879  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 ffffe23cc6a344db5b4ef0de847e37bdf54533483a239a937545b90272872b97  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-1f87ef1538a63309a674a6103220c27506d05afee4ed8538a3a53603b39b489f  ./references/CHANGELOG.md
+1ea9a6e67c0553598eaa405d00ecf6e75275950f81fe9b15c8257b103bb5b22f  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md

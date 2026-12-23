@@ -2,7 +2,7 @@
 bc26910901010146ce2d198effcbe372dea04c5c4184714edb2e5ec92eb4922b  ./MAPA-AKTOW.md
 87997b6a2385ed2002d50f985ffdb901e4da816ad1bd9efdbd91586ff4e0859b  ./MAPA-POKRYCIA.md
 7114bc8b687168e76fb874a553183db97691e69a7864d60a31f348a6e408dc3f  ./PORTABILITY-MANIFEST.md
-3be9f00e779da5c51f857f880fcebdaf50fcdb763d6273562371f159929b2bba  ./SKILL.md
+c9cda765181c05545c0e6b9a890dd84bebad7cea1e6375ece0fdc8ffb2ff908b  ./SKILL.md
 89ed3ca62a1e2340b89b8c4c5f9fcc52bf8119732cc3423b4d66c6d6b9fd8d80  ./WZORY-URZEDOWE.md
 d015e63761fe4291d6a7faa309515a05d52d9d0e65242b36d2693f056fef03b1  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -31,7 +31,7 @@ b1cb4aa0cefeff46bb487fd25b596e456265a18f864043cc0f2c9c4ee652cad7  ./modules/mod-
 8b61274e99ccec4d20dacfd2d87987b1bc19ae2f5be774e6006ebbbb0227da4f  ./modules/mod-KK-art233-244b-przeciwko-wymiarowi-sprawiedliwosci.md
 7123447250038d13984111c13fecdb48ad92dfd8156d7b18c20c39805ddca0dd  ./modules/mod-KK-art250a-korupcja-wyborcza.md
 dad11daf95db21a3748233917c2be13878e7b8663018e73123722a5d465d9055  ./modules/mod-KK-art255b-patostreaming.md
-df28f2c75a88e65f06065c317b8ae90acbe03e44ee450a68bab821a90df65bfe  ./modules/mod-KK-art263-bron-nielegalna.md
+ac4486ee20e36a792731338ea97c379ea7ad4b84204ef087cc97a07e4ff89908  ./modules/mod-KK-art263-bron-nielegalna.md
 903b67151032f43bd071784b24942e5de60e09d34ec7e0c460b2ca91ecbfa52f  ./modules/mod-KK-art267-269c-cyberprzestepstwa.md
 15285b819697c2438eb214c570000efc9cee679a488a0831289af436513a6531  ./modules/mod-KK-art270-310-falszerstwa-dokumentow.md
 e20ef00489bb2e8c0d8fe9a7c7d3b84ef5dcddfe37af26602dfecdc9218a8829  ./modules/mod-KK-art278-295-przestepstwa-przeciwko-mieniu.md
@@ -70,7 +70,7 @@ ca179069bb63ecc234e07b6be1f8f023b4442713304e3e33fe53c068f863f377  ./modules/mod-
 d55de4958596c337659167d4d7e3e0e275c176affafe9a6412de4a14cb64409a  ./modules/mod-PRD-nowe-przestepstwa-drogowe-BRD.md
 260e182b549ac604c2f6443d7e3e331f25815d526b5fef32fc669c044f815dec  ./modules/mod-PRD-prawo-jazdy-punkty-karne.md
 c565bffea74a83aebf87cd5622a077e2e2269171ace5aafdd4522ef26cbc085e  ./modules/mod-czynny-zal-KK-KKS-samooskarzenie.md
-21b917757287290c0378a3a619ba3e806678ad2fb2861fc6a6b5ea1bb03fddff  ./modules/mod-dobrowolne-poddanie-sie-karze-KPK.md
+7b8e5c71c9039699adfc06b278aecdd842da70e8402ef01d3f0bab366b0551f4  ./modules/mod-dobrowolne-poddanie-sie-karze-KPK.md
 0b2defca88f510964281aa0a81cd4a0f9164061050d2f87d6b51a2639533fe07  ./modules/mod-grzywny-mandaty-szczegolowe.md
 9ccb79fa4a020c3e67aee1b5b28260fc63704cc7dc8e2c011ff3c761704591f2  ./modules/mod-lincz-ochrona-swiadkow-lowcy-pedofili.md
 18d5d9e71b417bb2418de030db1f553d63c3794c3d549f0674b1119b06cb32ec  ./modules/mod-narkomania-current-state-COV.md
@@ -87,5 +87,5 @@ d2c164bada1da129da53d11263faddae96ffc3ff35ffe3d8cc82efcf822495ce  ./modules/mod-
 31380a42959b9871e04edddb613836aeb5661a6bdb988a6919ffed4195d8984f  ./modules/mod-ustawa-ochrona-pokrzywdzonego-swiadka.md
 30cb78f6cbb3475228cbc1fdf84c12d8938e003806761b30859dd7dd13c9f25c  ./modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md
 9b8b2e84cb26cd83a697c554c178f34b3a5579f57c0462d86aac23c75bc02be9  ./modules/mod-ustawa-oplaty-w-sprawach-karnych.md
-a8e2c26f8ef1a0cc52ed61ae88307c7ec7fa382d9fd9c90b2c7bec5ea75bf3d4  ./references/CHANGELOG.md
+24d30e84c71b9e17b31875c49537b80deb3faf00b99da6a14f52dc9a20af2020  ./references/CHANGELOG.md
 c537bcd52ab8b224148b204932e65753214dbef21468654ff293799339ba752d  ./references/HISTORIA-ZMIAN-PLIKOW.md

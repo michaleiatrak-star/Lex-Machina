@@ -1,5 +1,6 @@
 # CHANGELOG — dr-04-prawo-pracy-zus-swiadczenia
 
+- 3.95 (2026-12-23): Przegląd modułów 105-137 z ELI: spadki, przysposobienie, opieka, broń, DPSK, PIP, KPA nieważność, płatności gotówkowe, PZP, ZRID, kaucje, zwierzęta
 - 3.94 (2026-12-23): Inspekcja kolejnych 75 najstarszych modulow DR: korekty z ELI (KK, KW, KP, KPA, PrFarm, cudzoziemcy, compliance)
 - 3.93 (2026-12-23): Inspekcja 68 najstarszych modulow DR: terminy, organy, kary, progi i numery pomocowe porownane z ELI/EUR-Lex 2026-12-23; T28: 4 nowe wzorce
 - 3.92 (2026-12-23): odczyt wierszy powołujących zmienione przepisy (W-10) i korekty opisów z ELI: art. 30, 38, 47, 177 KP; art. 767 KPC; art. 82 KW; art. 82–83 UKAS; art. 112b VAT; art. 7, 77–79 uor; PrBank 2026/1206 (ELI 2026-12-23)

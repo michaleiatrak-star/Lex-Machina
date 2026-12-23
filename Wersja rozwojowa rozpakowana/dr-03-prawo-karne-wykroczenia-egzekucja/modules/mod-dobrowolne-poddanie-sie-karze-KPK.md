@@ -22,12 +22,12 @@ karnym.
 ⭐ Dobrowolne Poddanie się Karze (DPK) funkcjonuje w DWÓCH wariantach,
 w zależności od ETAPU postępowania:
 
-1) ART. 335 KPK — "SKAZANIE BEZ ROZPRAWY"
-   □ WNIOSEK składa PROKURATOR (nie oskarżony) — na etapie
-     POSTĘPOWANIA PRZYGOTOWAWCZEGO (śledztwo/dochodzenie)
-   □ PO uprzednim UZGODNIENIU kary z PODEJRZANYM
-   □ Sprawa TRAFIA do sądu JUŻ z GOTOWYM porozumieniem — bez
-     pełnego aktu OSKARŻENIA w zwykłej formie
+1) ART. 335 KPK — "SKAZANIE BEZ ROZPRAWY" (wniosek PROKURATORA, po uzgodnieniu z oskarżonym)
+   □ § 1 — wniosek ZAMIAST aktu oskarżenia: oskarżony PRZYZNAJE SIĘ, a jego wyjaśnienia,
+     okoliczności i wina nie budzą wątpliwości
+   □ § 2 — wniosek DOŁĄCZONY do aktu oskarżenia: przyznanie się NIE jest wymagane; oświadczenia
+     dowodowe oskarżonego nie mogą być sprzeczne z ustaleniami, a okoliczności i wina nie
+     mogą budzić wątpliwości
 
 2) ART. 387 KPK — WNIOSEK OSKARŻONEGO O WYROK SKAZUJĄCY
    □ WNIOSEK składa SAM OSKARŻONY (lub jego OBROŃCA) — na etapie
@@ -79,16 +79,16 @@ w zależności od ETAPU postępowania:
 □ ART. 387 §2 — WYMAGANY jest BRAK SPRZECIWU:
   1) PROKURATORA — musi WYRAZIĆ zgodę, AKCEPTUJĄC warunki
      PROPONOWANEJ kary i środków karnych
-  2) NALEŻYCIE POWIADOMIONEGO pokrzywdzonego — pokrzywdzony OTRZYMUJE
-     POUCZENIE o możliwości zgłoszenia PRZEZ oskarżonego takiego
-     wniosku, i NIE MOŻE wnieść sprzeciwu (⭐ zgoda OBU stron —
-     prokuratora i pokrzywdzonego — jest WARUNKIEM KONIECZNYM)
+  2) POKRZYWDZONEGO należycie powiadomionego o terminie i pouczonego o możliwości zgłoszenia
+     wniosku — wystarczy BRAK SPRZECIWU, zgoda nie jest potrzebna
+□ ART. 335 — sprzeciw pokrzywdzonego RÓWNIEŻ blokuje uwzględnienie wniosku (art. 343 § 2)
 ```
 
 ### Ograniczenia — kiedy tryb NIEDOPUSZCZALNY
 
 ```
-□ NIEDOPUSZCZALNY w sprawach o ZBRODNIE
+□ ART. 335 — tylko WYSTĘPKI. Art. 387 — próg to zagrożenie do 15 lat, więc zbrodnia z
+  takim zagrożeniem nie jest wyłączona sama przez się
 □ NIEDOPUSZCZALNY przy przestępstwach ZAGROŻONYCH KARĄ PRZEKRACZAJĄCĄ
   15 LAT pozbawienia wolności — ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA
   14): było błędnie "powyżej 5 lat". Art. 387 §1 KPK wprost: "przestępstwo
@@ -107,17 +107,15 @@ w zależności od ETAPU postępowania:
 ## 3. PRZEBIEG I MOŻLIWE ROZSTRZYGNIĘCIA SĄDU
 
 ```
-□ Sąd NIE JEST związany treścią wniosku CO DO ZASADY, ALE zmiana
-  warunków SKAZANIA w stosunku do określonych we WNIOSKU jest MOŻLIWA
-  TYLKO za ZGODĄ oskarżonego (art. 387 §3 KPK, ⚠️ zweryfikuj numer
-  paragrafu na ISAP)
+□ Zmiana wniosku: art. 335 — sąd uzależnia uwzględnienie od zmiany przez PROKURATORA, zaakceptowanej
+  przez oskarżonego (art. 343 § 3); art. 387 — od zmiany przez OSKARŻONEGO (art. 387 § 3)
 □ Sąd MOŻE ODRZUCIĆ wniosek, JEŻELI uzna, że:
   □ UZGODNIONA kara jest ZBYT ŁAGODNA
   □ Warunki są NIEZGODNE z prawem
   □ BRAKUJE jednoznacznych DOWODÓW winy
 □ SKUTEK ODRZUCENIA: sprawa WRACA AUTOMATYCZNIE:
-  □ Przy TRYBIE z art. 335 — DO PROKURATORA (dla dalszego prowadzenia
-    postępowania przygotowawczego w ZWYKŁYM trybie)
+  □ Przy TRYBIE z art. 335 § 1 — zwrot sprawy PROKURATOROWI; przy § 2 — sprawa toczy się na
+    zasadach ogólnych (art. 343 § 7)
   □ Przy TRYBIE z art. 387 — KIEROWANA na NORMALNĄ rozprawę GŁÓWNĄ (z
     pełnym postępowaniem dowodowym)
 ```
@@ -147,10 +145,9 @@ w zależności od ETAPU postępowania:
 ### Ryzyka i ograniczenia
 
 ```
-□ ⭐⭐ OSKARŻONY TRACI MOŻLIWOŚĆ ZASKARŻENIA wyroku CO DO:
-  □ BŁĘDÓW w USTALENIACH FAKTYCZNYCH
-  □ WYSOKOŚCI kary — POZA UCHYBIENIAMI PROCEDURALNYMI (te NADAL można
-    podnosić)
+□ ⭐⭐ APELACJA od wyroku z art. 343, 343a lub 387 (art. 447 § 5): WYŁĄCZONE zarzuty błędu w
+  ustaleniach faktycznych i rażącej niewspółmierności (art. 438 pkt 3 i 4) ZWIĄZANE Z TREŚCIĄ
+  ZAWARTEGO POROZUMIENIA; dopuszczalne: obraza prawa materialnego i przepisów postępowania
 □ Oskarżony MUSI zaakceptować ZARZUTY i UZGODNIONĄ karę — brak
   możliwości "negocjacji" PO fakcie
 □ PRAWOMOCNE skazanie SKUTKUJE wpisem do Krajowego Rejestru KARNEGO

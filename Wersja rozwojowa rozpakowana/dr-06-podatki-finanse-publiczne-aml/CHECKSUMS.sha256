@@ -2,7 +2,7 @@
 963c0fb229e8432784266543797c913f1a763ca7b3c2e70218f5d0652ea1f92d  ./MAPA-AKTOW.md
 c51e0247bbfb3b9377a8c8018bf6a3917f020a47b1579f1cc36ddf6b0e2782da  ./MAPA-POKRYCIA.md
 7c457e1307ad99afea550a549ede21895435a27f83e9063245575b7342edcca4  ./PORTABILITY-MANIFEST.md
-b377eda84b1828f2f5ff8ab15a68c0a7b1eebd978574c8e90166d62fd4a3cdf7  ./SKILL.md
+2f8fd5e687bdc6d61c223b69d41cdc049ced24a7ff8cc13316ac59365d9ccbaf  ./SKILL.md
 eb63533a1bcbaacf53015c7383a52b4cd8ed67d6c8b96b1f99a35fcecfdbc6a6  ./WZORY-URZEDOWE.md
 0723118e130945c731bd069a055c853011fcada42c7815680bd87b474239c8c5  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -33,10 +33,10 @@ a6aabafda747403b6e969623902c6ad5ee55d57366b71a79f5675f8a9c0385ed  ./modules/mod-
 41e5b0df9868f804c6b32f2c2166e4925b7e90e9d702ac5a4f8c7bdb499ab68c  ./modules/mod-VAT-sankcje-bony-odliczenia.md
 611a6a74a9cd7ce54a91db9ac777436a42e34ff40266250a9d70980e1676efab  ./modules/mod-VAT-transakcje-fakturowanie.md
 000112ff5fe6c12494b19a7b524b27daf7e36cdce38387087a02a67cc89f3242  ./modules/mod-alkohol-tyton-regulacja-sprzedazy.md
-54453f0a2163a58fb4d63084b034f4371f8606fe2fcf6e443e47618dcab3d3d6  ./modules/mod-clo-podroznych-limity-towary-zabronione.md
+49631b74b87c511c044e0f5f6a8d6892677bd17baf9fd1c0860c2c321d9f767f  ./modules/mod-clo-podroznych-limity-towary-zabronione.md
 b3f9b64e56f18c85cbf3a2a0c0b83ac928c8fad74682cfa4b74575124d20d0d6  ./modules/mod-interpretacje-definicje-podatkowe.md
 736671ccae191ceb92ef55567ab72829dc496b58bf6a43fb8b007939dc13e7c0  ./modules/mod-kasy-rejestrujace-fiskalizacja.md
-5e73cf1e23c9f2d05f7ece486ad180f14811fdc7b4d49f2d9a67351da53d9985  ./modules/mod-limit-platnosci-gotowkowych.md
+1d4e946474902e9f043ff2445644801e1d0866640061fe4fd450eaeec3a865e4  ./modules/mod-limit-platnosci-gotowkowych.md
 bed68d64082bd37f1abf656253d3f28e6616ee2828af3018c57d1423d34ef0ca  ./modules/mod-odliczenia-uzytek-mieszany-firma-prywatny-KUP.md
 97fcd9cb6280ea1e85651f0a3dc3e12128ed1c955c1ad28f9ad81ea6633d74dd  ./modules/mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md
 2e8c23501dd3f8c0da62496e8b3d0c057851fbc707aa4b96c6e71d2f22d7c993  ./modules/mod-prawo-bankowe-KNF-BFG.md
@@ -80,5 +80,5 @@ a5b29f73b46ab265ae6ba5c44d0a97d9a32d26ede6dd85305c39bb293516e556  ./modules/vat-
 a25b754600c6d5240a0fcb8c6eba165739c9c87e346044666d70b098c4d65120  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
 96b0b7e6d97ec2eee1d0e3790763ad44fad0ec2d2a0aafb6404e60617d203450  ./references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md
 917e190c5b7f72f753c2ca739edef6ca06b29e6a8e410d70bf7f7d605703c839  ./references/BAZA-AKTOW-OKOLOPODATKOWYCH.md
-55d139bc67cd309e4a57f56ba38e73b02a049a10f3669566274c54c575e780ee  ./references/CHANGELOG.md
+ad76aafc2ecd07c2c16b8d6771cb2b30e48545b5f0a7525f985efad1f4152b3d  ./references/CHANGELOG.md
 0f04d7c347f094d44d41df4e026937cf23482a7e4ce7e3393ee611dad0c8e05a  ./references/HISTORIA-ZMIAN-PLIKOW.md

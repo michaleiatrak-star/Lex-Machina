@@ -2,11 +2,11 @@
 63daec3d44ec3b19b2fe7eb0d2818dfd63ee3a47a6711538312c32083ce450e9  ./MAPA-AKTOW.md
 3cb09f58ce76e2470dd5efdebe725c27337628a02e62807100c66a7226f6ea14  ./MAPA-POKRYCIA.md
 b98cd207fee28b302956c1019e3235e74c558cdb35e87764a20020e630672fdb  ./PORTABILITY-MANIFEST.md
-51355aae342fa0216762cb26925e6cd742d7f6eef303c8d043432bddda3119ee  ./SKILL.md
+1764c29d376e536e08e89288e20c2590ace0c814426129a1f55d834f14120aa5  ./SKILL.md
 9ee1966319ea2b350010b74b2639a562fe192ee02e70df78c503dc5b3b8dabf2  ./WZORY-URZEDOWE.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
-bc42be665659c96709c61421181f2c4dd15abc4766e72fcb7529bdf8115d3e28  ./modules/mod-GDDKiA-specustawa-drogowa-ZRID.md
+64f201d277020a5d718bd0ebe2087ac9ca3e05822cc5a73eb075356390893c4c  ./modules/mod-GDDKiA-specustawa-drogowa-ZRID.md
 3d28bb34e8b1fc58707e13dbeef6200063cfdf7aa3f6620b3ae825a88cdfc225  ./modules/mod-POS-prawo-ochrony-srodowiska-szczegoly.md
 cfdb1677429c17876dc5a812c12e0763bc09bf175ddeb641fdd6eb0cd90563c5  ./modules/mod-POS-prawo-ochrony-srodowiska.md
 1676f054643afca026c5f3e692326722189aef29237a59c72f7dbdf7dec83520  ./modules/mod-PRD-rejestracja-pojazdow.md
@@ -34,7 +34,7 @@ ff89272854adac26e750175e99e069ec4631f8cdadddc3d89a2857c91474964f  ./modules/mod-
 ef415d405275357eeaf1b57c44eef2a19c7df3939e8990bf16f9a256f7c048ab  ./modules/mod-prawo-geologiczne-gornicze.md
 cdb84f5e674a8529b895a6c7efe0ee4d3654a612070d91cee711028892076dc4  ./modules/mod-przepisy-wprowadzajace-DR09.md
 ffb10c3e52aa1f7f1b8a1c45f60f05aef94b94bf0e765b99405c7fb674be0642  ./modules/mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja.md
-ad21eb19124299a16e244593098f79d79c2092df48a20ea9b7a245d3facfa793  ./modules/mod-system-kaucyjny-opakowania.md
+21321c8fc7ee3de0abe358d150dc45c6fbf55fe652699f0a624ae66c041a94e5  ./modules/mod-system-kaucyjny-opakowania.md
 4cefd91f12dc358c65e7aabeda96d97362a73cbee74c97f87e2b90af302e8683  ./modules/mod-szkody-lowieckie-szacowanie-odszkodowanie.md
 5285d4fb5b57e3bebfcdc961ce2ecbbfa926ea1c3e4cac29ca597f02344a1826  ./modules/mod-umowa-przewozu-CMR-konwencje-przewozowe.md
 bc0d991e2592594702d451364c95aabf56e39596bfc70d83c9d137026f2a0c2f  ./modules/mod-ustawa-Krajowy-Zasob-Nieruchomosci.md
@@ -55,10 +55,10 @@ fca46ab86853c9e0bb84727c3859ed198fd179156d0ab4a02202cbfb988f8bb0  ./modules/mod-
 95906899db53489183114acf9cde24b12bae39551268f64113c9b3129e08b170  ./modules/mod-ustawa-wsparcie-energochlonnych-2027.md
 53f47b68e0d10914dd8dde4c4659c33fe0ebe9a902e231257ef7f99002fb6a0c  ./modules/mod-ustawy-homologacja-pojazdy-silniki.md
 db059d95cf6be1111e67b07059a1b1ed595e436c14921b445e7af558f84cd3f3  ./modules/ochrona-zabytkow/czesc-01-zabytki-dostepnosc.md
-7bb502e9b1d11e5b94eb474c9068f05b1502ef8aefadb66f390b4705528e3088  ./modules/ochrona-zabytkow/czesc-02-kategorie-apteka-zaklady.md
+8f5d3620f4ff703b80a0a67a558116c41c6b485c82c7bb901b0eee2d1e140231  ./modules/ochrona-zabytkow/czesc-02-kategorie-apteka-zaklady.md
 a0c44e042d185f103bacbe6dcd4d95142cb51271f64a30278dd9942019422b14  ./modules/ochrona-zabytkow/czesc-03-zlobki-transformatory-paliwa.md
 16947ae49ed78d7a9f925f2b1808490cbe49d57f4b5e6a46d46d913d02a24a49  ./modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md
 8b19e1787f287d057a328eacab2245d75dd8b44c6d51f474d3a035ce35ec1286  ./modules/ochrona-zabytkow/czesc-05-plac-zabaw-mikrokawalerki.md
 ea0f6543562d6356a8865f5f6fd338560f8171f49cd8f4fec18a63d0d64ef900  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
-afff893ccc7f2497df960879de06d0fdf8e6d407be743ec24d342117e5a5fd4c  ./references/CHANGELOG.md
+751b6bed0e409dad829cbe4d77073260fa1cea74bae861574388b8e39e5716a5  ./references/CHANGELOG.md
 abe6aa1f0c7be329d8f30b4e26b575581c1ed0421413f61d72d7af313e414223  ./references/HISTORIA-ZMIAN-PLIKOW.md

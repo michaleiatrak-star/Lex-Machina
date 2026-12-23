@@ -82,10 +82,9 @@ DWA RODZAJE:
 7) Oznaczenie DATY i MIEJSCA wystawienia
 8) PODPIS wystawcy
 
-⚠️ BRAK KTÓREGOKOLWIEK elementu = dokument NIE JEST wekslem w rozumieniu
-ustawy (z nielicznymi wyjątkami dopełniającymi wprost przewidzianymi —
-np. brak miejsca płatności → miejscem płatności jest miejsce wskazane
-przy nazwisku trasata)
+⚠️ BRAK KTÓREGOKOLWIEK elementu = dokument NIE JEST wekslem, z wyjątkami art. 2: brak terminu
+płatności → płatny za okazaniem; brak miejsca płatności → miejsce przy nazwisku trasata; brak
+miejsca wystawienia → miejsce przy nazwisku wystawcy
 
 WEKSEL WŁASNY (art. 101) — analogiczne elementy, BEZ trasata (bo
   wystawca sam się zobowiązuje) — brak jednego z wymaganych elementów =
@@ -106,7 +105,7 @@ WEKSEL WŁASNY (art. 101) — analogiczne elementy, BEZ trasata (bo
 ```
 □ INDOS = pisemne oświadczenie na wekslu (lub załączniku) przenoszące
   prawa z weksla na inną osobę — mechanizm "obiegowości" weksla
-□ Indos MUSI być BEZWARUNKOWY — indos CZĘŚCIOWY jest NIEWAŻNY
+□ Indos powinien być BEZWARUNKOWY — warunki uważa się za NIENAPISANE; indos CZĘŚCIOWY jest NIEWAŻNY
 □ Indos NA OKAZICIELA jest RÓWNOZNACZNY z indosem in blanco (bez
   wskazania indosatariusza)
 □ WEKSEL IN BLANCO — weksel NIEWYPEŁNIONY (w chwili wystawienia) w
@@ -177,8 +176,9 @@ przerwanie działa tylko wobec dłużnika, którego dotyczy)
   przedawnienie.md`, DR-04)
 □ SĄDOWE DOCHODZENIE roszczeń wekslowych — POSTĘPOWANIE NAKAZOWE
   (art. 485 i n. KPC) — SZYBSZA ścieżka niż zwykły proces, sąd wydaje
-  nakaz zapłaty na podstawie SAMEGO weksla (dokument urzędowy o
-  szczególnej mocy dowodowej) — patrz `mod-KPC-egzekucja-windykacja.md`
+  nakaz zapłaty na podstawie należycie wypełnionego weksla, którego prawdziwość i treść nie
+  nasuwają wątpliwości (art. 485 § 2 KPC; weksel to dokument PRYWATNY, papier wartościowy) —
+  patrz `mod-KPC-egzekucja-windykacja.md`
 ```
 
 ### 12. Checklist praktyczny
@@ -250,35 +250,31 @@ kontroli i ich łączenie — art. 54 i n. (odczytaj przy konkretnej sprawie).
 ### 16. KSIĄŻKA KONTROLI
 
 ```
-□ Przedsiębiorca PROWADZI książkę kontroli oraz PRZECHOWUJE protokoły
-  kontroli
-□ Organ kontroli DOKONUJE wpisu do książki kontroli PRZED podjęciem
-  czynności — obejmującego m.in.: oznaczenie organu, upoważnienie do
-  kontroli, zakres przedmiotowy, daty rozpoczęcia/zakończenia
-□ Przedsiębiorca dokonuje wpisu INFORMUJĄCEGO o WYKONANIU zaleceń
-  pokontrolnych (lub o ich UCHYLENIU przez organ nadrzędny/sąd)
+□ Przedsiębiorca PROWADZI i przechowuje w siedzibie książkę kontroli oraz upoważnienia i protokoły
+  kontroli (art. 57 ust. 1), w postaci papierowej lub elektronicznej
+□ Wpisy: organ, upoważnienie, zakres, daty podjęcia i zakończenia (ust. 2); w książce PAPIEROWEJ
+  dokonuje ich kontrolujący, w ELEKTRONICZNEJ — przedsiębiorca (ust. 4)
+□ Po wszczęciu kontroli przedsiębiorca niezwłocznie okazuje książkę (ust. 6)
 ```
 
 ### 17. Sprzeciw wobec czynności kontrolnych
 
 ```
-□ Przedsiębiorca MOŻE wnieść SPRZECIW, gdy uzna, że czynności kontrolne
-  NARUSZAJĄ przepisy o ograniczeniach kontroli (np. brak zawiadomienia
-  bez uzasadnionego wyjątku, przekroczenie dozwolonego czasu trwania)
-□ SPRZECIW NIE PRZYSŁUGUJE, gdy organ powołuje się na WYJĄTKI z sekcji
-  14 (kontrola bez zawiadomienia z uzasadnionych przyczyn — logiczna
-  konsekwencja: skoro wyjątek jest ustawowy, sprzeciw wobec samego
-  faktu jego zastosowania jest wyłączony)
+□ SPRZECIW (art. 59) — na piśmie z uzasadnieniem, do organu kontroli, w 3 DNI ROBOCZE od wszczęcia
+  kontroli lub wystąpienia przesłanki; przedsiębiorca zawiadamia o nim kontrolującego
+□ PODSTAWY (ust. 1): naruszenie art. 48 ust. 1–11, 49, 50 ust. 1 i 5, 51 ust. 1, 54 ust. 1,
+  55 ust. 1–2, 55a, 58
+□ SKUTEK: wstrzymanie czynności i biegu czasu kontroli (ust. 5); BEZ wstrzymania, gdy organ powołuje
+  się na wyjątki wskazane w ust. 5a (m.in. przeciwdziałanie przestępstwu)
+□ Organ rozstrzyga w 3 dni robocze (ust. 7); milczenie = ODSTĄPIENIE od czynności (ust. 8); na
+  postanowienie o kontynuowaniu — zażalenie w 3 dni (ust. 9)
 ```
 
 ### 18. Odpowiedzialność odszkodowawcza organu
 
-Przedsiębiorca, który poniósł SZKODĘ na skutek przeprowadzenia czynności
-kontrolnych Z NARUSZENIEM przepisów o kontroli — ma prawo do
-ODSZKODOWANIA, dochodzonego na zasadach OGÓLNYCH (odrębne przepisy —
-prawdopodobnie art. 417 i n. KC, odpowiedzialność za działania władzy
-publicznej — ⚠️ dokładna podstawa niepotwierdzona precyzyjnie w tej
-sesji).
+Art. 46 Prawa przedsiębiorców: szkoda z czynności kontrolnych naruszających prawo → ODSZKODOWANIE
+(ust. 1), dochodzone na zasadach odrębnych, tj. art. 417 i n. KC (ust. 2); dowody zebrane z
+istotnym naruszeniem przepisów mogą być wyłączone (ust. 3 — brzmienie w ELI).
 
 ### 19. Checklist praktyczny — kontrola przedsiębiorcy
 

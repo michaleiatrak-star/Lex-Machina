@@ -59,12 +59,13 @@ OKRES 2 — PO PRZYJĘCIU spadku:
 
 ### Wyjątek — informacje ujawnione PO złożeniu wykazu/spisie inwentarza
 
-Jeżeli spadkobierca DOPIERO PO złożeniu wykazu inwentarza lub
-sporządzeniu spisu inwentarza POWZIĄŁ WIADOMOŚĆ o istnieniu
-NIEWSKAZANYCH TAM przedmiotów albo o NIEISTNIENIU wskazanych tam
-długów — odpowiedzialność w tym zakresie ocenia się na podstawie
-ODRĘBNYCH przesłanek z art. 1032 §2 KC (⚠️ dokładna treść niepotwierdzona
-w pełni w tej sesji, zweryfikuj na ISAP).
+Przyjęcie z dobrodziejstwem inwentarza (art. 1031 § 2, 1032 KC):
+□ NIE wiedział o innych długach mimo należytej staranności → za niespłacone odpowiada tylko do
+  RÓŻNICY między stanem czynnym spadku a wartością spłaconych długów (art. 1032 § 1)
+□ WIEDZIAŁ lub mógł się dowiedzieć → odpowiada PONAD wartość stanu czynnego, do wysokości, w
+  jakiej byłby zobowiązany przy prawidłowym spłacaniu (art. 1032 § 2)
+□ PODSTĘPNE pominięcie przedmiotów spadku lub uwzględnienie nieistniejących długów w wykazie
+  albo spisie → ograniczenie odpowiedzialności ODPADA (art. 1031 § 2 zd. 2)
 
 ### Checklist praktyczny
 
@@ -103,9 +104,11 @@ być stronami takiej umowy — praktyczna konsekwencja: nie da się
 "wyeliminować" gminy/SP z łańcucha ewentualnego dziedziczenia w drodze
 umownej.
 
-⚠️ Dokładna treść pozostałych przepisów Tytułu IX (np. umowa o zbycie
-spadku już otwartego, umowa o dział spadku przed jego otwarciem —
-CO DO ZASADY zakazana) NIE zweryfikowana w pełni w tej sesji.
+□ Umowa o spadek po osobie ŻYJĄCEJ jest NIEWAŻNA (art. 1047), z wyjątkiem zrzeczenia się
+  dziedziczenia (art. 1048–1050, akt notarialny)
+□ Spadek JUŻ OTWARTY można zbyć po przyjęciu (art. 1051), w akcie notarialnym (art. 1052 § 3);
+  nabywca wstępuje w prawa i obowiązki spadkobiercy (art. 1053), a za długi odpowiada
+  solidarnie ze zbywcą (art. 1055)
 ```
 
 ---
@@ -242,18 +245,18 @@ Rząd 2B/3:
      POŚWIADCZENIA DZIEDZICZENIA (czynności notarialne podlegają
      instancyjnej kontroli sądowej)
 
-□ WŁAŚCIWOŚĆ MIĘDZYNARODOWA: organ polski (w tym notariusz) może wydać
-  EPS, JEŻELI spadkodawca w chwili śmierci był OBYWATELEM polskim LUB
-  miał miejsce zamieszkania/zwykłego pobytu w RP
+□ WŁAŚCIWOŚĆ MIĘDZYNARODOWA (art. 64 rozp. 650/2012): EPS wydaje państwo, którego sądy mają
+  jurysdykcję wg art. 4, 7, 10 lub 11 — zasadą jest OSTATNI ZWYKŁY POBYT zmarłego w Polsce
+  (art. 4). Samo obywatelstwo polskie NIE wystarcza: przy pobycie poza UE potrzebny jest
+  jeszcze majątek w Polsce (art. 10 ust. 1 lit. a); przy pobycie w innym państwie
+  związanym rozporządzeniem — wybór prawa polskiego i sądu (art. 7)
 
 □ KOSZTY (⭐ rozbieżność między trybami — WARTO poinformować klienta
   PRZED wyborem drogi):
-  - u NOTARIUSZA: maksymalna stawka taksy notarialnej za czynność EPS
-    to 400 zł + VAT + koszty wypisów (ok. 6 zł netto/strona + VAT) —
-    do tego DOLICZYĆ koszt protokołu przeszukania rejestru testamentów
-    NORT (ok. 200 zł netto + VAT) oraz opłatę 5 zł za wpis do Rejestru
-    Spadkowego
-  - w SĄDZIE: opłata sądowa od wniosku o wydanie EPS wynosi 300 zł
+  - u NOTARIUSZA: maksymalna stawka za czynności dotyczące EPS to 600 zł (§ 10a ust. 4 rozp. o
+    taksie, zm. Dz.U. 2026 poz. 1370, od 2026-11-05; wcześniej 400 zł) + VAT, projekt protokołu
+    dziedziczenia do 200 zł, wypisy, koszt przeszukania rejestru testamentów
+  - w SĄDZIE: opłata od wniosku o wydanie EPS — 300 zł (art. 24 ust. 1 UKSC)
   ⭐ PRAKTYCZNA WSKAZÓWKA (zgodna z rekomendacją 2+ źródeł): NIE
   wyrabiać dwóch odrębnych dokumentów "na zapas" — jeśli w skład
   spadku wchodzi COKOLWIEK za granicą (nawet drobny składnik), od razu
