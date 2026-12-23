@@ -37,10 +37,13 @@ NA WNIOSEK:
   □ POSIADACZA nieruchomości — ZA ZGODĄ właściciela
   □ WŁAŚCICIELA URZĄDZEŃ (art. 49 §1 KC — sieci przesyłowe) — jeśli
     drzewo/krzew ZAGRAŻA funkcjonowaniu tych urządzeń
-WYJĄTEK od wymogu zgody właściciela: wniosek złożony przez WSPÓLNOTĘ
-  MIESZKANIOWĄ (gdy zarząd powierzono zarządowi zgodnie z ustawą o
-  własności lokali) — zgoda właścicieli lokali NIE jest wymagana
-  odrębnie w tym trybie
+WYJĄTEK od wymogu zgody właściciela (art. 83 ust. 2-3): wniosek
+  SPÓŁDZIELNI MIESZKANIOWEJ, WSPÓLNOTY MIESZKANIOWEJ (gdy zarząd
+  powierzono zarządowi zgodnie z ustawą o własności lokali), zarządcy
+  nieruchomości Skarbu Państwa, użytkownika wieczystego lub posiadacza
+  nieruchomości o nieuregulowanym stanie prawnym
+  ALE spółdzielnia i zarząd wspólnoty informują wcześniej o zamiarze,
+  z co najmniej 30-dniowym terminem na uwagi (art. 83 ust. 4)
 ```
 
 ### 2. ⭐ ZWOLNIENIA Z OBOWIĄZKU ZEZWOLENIA (art. 83f) — progi obwodu pnia
@@ -69,82 +72,97 @@ sprzeciw decyzją w 14 dni od oględzin (ust. 8); braki — uzupełnienie w 7 dn
     które wcześniej były rolne
   □ Wycinka w ramach AKCJI RATOWNICZEJ (jednostki ochrony
     przeciwpożarowej/służby ratunkowe)
-  □ Wycinka związana z BEZPIECZEŃSTWEM RUCHU KOLEJOWEGO (art. 56 ustawy
+  □ Wycinka związana z BEZPIECZEŃSTWEM RUCHU KOLEJOWEGO — na podstawie
+    DECYZJI właściwego organu (art. 83f ust. 1 pkt 8; art. 56 ustawy
     o transporcie kolejowym)
 ```
 
-### 3. Okres ochronny — zakaz wycinki w sezonie lęgowym
+### 3. Okres lęgowy — ochrona gatunkowa, nie kalendarzowy zakaz wycinki
 
 ```
-ZAKAZ wycinania drzew: OD 1 MARCA DO 15 PAŹDZIERNIKA każdego roku —
-  ze względu na OKRES LĘGOWY ptaków (⚠️ dotyczy TYLKO niektórych
-  sytuacji/gatunków — zweryfikuj dokładny zakres tego ograniczenia na
-  ISAP, może nie być bezwzględny dla wszystkich przypadków)
+Ustawa NIE zawiera ogólnego zakazu wycinki od 1 marca do 15 października.
+  Ograniczenie wynika z ZAKAZÓW GATUNKOWYCH (art. 52 ust. 1, m.in.
+  niszczenie siedlisk i gniazd, płoszenie w okresie lęgowym) i działa
+  przez CAŁY ROK, jeżeli w drzewie są gatunki chronione.
+  □ Okres 16 października – koniec lutego dotyczy ODSTĘPSTWA na USUWANIE
+    GNIAZD (art. 52 ust. 2 pkt 1-2), nie wycinki drzew
+  □ Przed zezwoleniem organ bada występowanie gatunków chronionych;
+    naruszenie zakazów = zawieszenie do czasu przedłożenia zezwolenia na
+    odstępstwo (art. 83c ust. 1-2)
 ```
 
 ### 4. Wycinka na terenach CHRONIONYCH — dodatkowe wymogi
 
 ```
-□ Obszary NATURA 2000 i inne tereny chronione — wymagają SPECJALNYCH
-  zezwoleń, niezależnie od progów obwodu
-□ POMNIKI PRZYRODY — wycinka ZASADNICZO ZABRONIONA; wymaga specjalnego
-  zezwolenia wydawanego przez RADĘ GMINY lub WOJEWÓDZKIEGO KONSERWATORA
-  ZABYTKÓW, TYLKO w wyjątkowych, uzasadnionych przypadkach (np.
-  zagrożenie życia) — procedura SKOMPLIKOWANA, rzadko kończy się zgodą
-□ REDUKCJA KORONY przekraczająca 30% — MOŻE być uznana za UDOKUMENTOWANE
-  USZKODZENIE drzewa (nie tylko pielęgnację) — ryzyko kary administracyjnej
-  analogicznej do nielegalnego usunięcia
+□ PARK NARODOWY / REZERWAT (ochrona krajobrazowa) — zezwolenie po
+  UZGODNIENIU z dyrektorem parku albo RDOŚ (art. 83a ust. 3); przy
+  zgłoszeniu z art. 83f ust. 4 lokalizacja w parku, rezerwacie, parku
+  krajobrazowym, obszarze chronionego krajobrazu lub Naturze 2000 jest
+  podstawą możliwego SPRZECIWU (art. 83f ust. 14 pkt 1 lit. c)
+□ POMNIKI PRZYRODY — zakaz niszczenia/uszkadzania wynika z uchwały rady
+  gminy (art. 44 ust. 2, art. 45 ust. 1); wyjątki m.in.: likwidowanie
+  nagłych zagrożeń bezpieczeństwa powszechnego, prace na potrzeby ochrony
+  przyrody po uzgodnieniu z radą gminy (art. 45 ust. 2). ZNIESIENIE
+  ochrony — uchwała RADY GMINY uzgodniona z RDOŚ, tylko z przyczyn z
+  art. 44 ust. 4 (utrata wartości, inwestycja celu publicznego bez
+  alternatywy, bezpieczeństwo powszechne)
+□ REDUKCJA KORONY ponad 30% — USZKODZENIE drzewa (kara: opłata × 0,6),
+  ponad 50% — ZNISZCZENIE (kara: co do zasady dwukrotność opłaty) (art. 87a ust. 4-5,
+  art. 89 ust. 1-2); wyjątki: gałęzie obumarłe/nadłamane, utrzymanie
+  formowanej korony, przywrócenie statyki z dokumentacją (ust. 2-3)
 ```
 
 ### 5. Procedura — zgłoszenie vs zezwolenie (dla osób fizycznych poza progami art. 83f)
 
 ```
 □ Dla wycinki PRZEKRACZAJĄCEJ progi z art. 83f, ALE nadal na cele
-  prywatne (nie gospodarcze) — czasem wystarczy ZGŁOSZENIE (uproszczony
-  tryb), a nie pełne zezwolenie — zależy od konkretnej kwalifikacji
-□ WNIESIENIE SPRZEZIWU przez organ NIE zamyka możliwości wycinki — WSA
-  Warszawa: sprzeciw oznacza jedynie, że usunięcie NIE MOŻE nastąpić w
-  UPROSZCZONYM trybie zgłoszeniowym, tylko w TRYBIE ZWYKŁYM (uzyskanie
-  pełnego zezwolenia)
-□ TERMIN WYKONANIA po zezwoleniu/braku sprzeciwu: JEŻELI drzewo NIE
-  zostanie usunięte przed upływem 6 MIESIĘCY od przewidzianego terminu
-  (art. 83f ust. 13) — ⚠️ konsekwencja (wygaśnięcie uprawnienia?)
-  niepotwierdzona w pełni w tej sesji
+  prywatne (nie gospodarcze), na nieruchomości będącej własnością osoby
+  fizycznej — OBOWIĄZKOWE ZGŁOSZENIE zamiast zezwolenia (art. 83f ust. 4)
+□ WNIESIENIE SPRZECIWU przez organ NIE zamyka możliwości wycinki —
+  ostateczna decyzja o sprzeciwie jest podstawą wniosku o ZEZWOLENIE
+  z art. 83 ust. 1 (art. 83f ust. 16)
+□ TERMIN WYKONANIA przy braku sprzeciwu: 6 MIESIĘCY OD OGLĘDZIN; po tym
+  terminie usunięcie wymaga PONOWNEGO ZGŁOSZENIA (art. 83f ust. 13)
 ```
 
 ### 6. Kary za nielegalną wycinkę
 
 ```
-□ KARY ADMINISTRACYJNE (nie karne) — naliczane INDYWIDUALNIE, zależne
-  od: GATUNKU drzewa, WARTOŚCI PRZYRODNICZEJ, zwykle jako WIELOKROTNOŚĆ
-  opłaty za legalne usunięcie — MOGĄ SIĘGAĆ dziesiątek tysięcy złotych
-□ Za usunięcie WYWROTU/ZŁOMU bez procedury (zamiast żywego drzewa) —
-  kara zwykle NIŻSZA o ok. 50%, ale nadal WYSOKA
+□ KARY ADMINISTRACYJNE (nie karne) — wymierza wójt/burmistrz/prezydent
+  (art. 88 ust. 1), także za usunięcie bez zgłoszenia lub mimo sprzeciwu
+  (pkt 5-6): DWUKROTNOŚĆ opłaty za usunięcie, a gdy usunięcie jest
+  zwolnione z opłaty — JEDNOKROTNOŚĆ (art. 89 ust. 1); opłata =
+  obwód pnia na wys. 130 cm × stawka wg gatunku i obwodu (art. 85)
+□ Za usunięcie drzewa OBUMARŁEGO, NIEROKUJĄCEGO, ZŁOMU lub WYWROTU —
+  kara obniżona o 50% (art. 89 ust. 6); stan wyższej konieczności —
+  bez kary (ust. 7)
 □ MOŻLIWA RÓWNOLEGLE odpowiedzialność KARNA — jeśli dotyczy gatunku
   chronionego → art. 181 KK (patrz `mod-KK-art181-188a-przeciwko-
   srodowisku.md`, DR-03 — NIE duplikuj, tylko odsyłaj)
-□ NASADZENIA ZASTĘPCZE — organ MOŻE nałożyć obowiązek zamiast/obok kary
-□ KOMPENSACJA PRZYRODNICZA — OBLIGATORYJNA, gdy BRAK alternatywnych
-  rozwiązań, a przedsięwzięcie wynika z NADRZĘDNEGO interesu publicznego
-  (art. 34 ustawy o ochronie przyrody)
+□ NASADZENIA ZASTĘPCZE — warunek ZEZWOLENIA na usunięcie (art. 83c
+  ust. 3), NIE zamiennik kary za usunięcie nielegalne
+□ KOMPENSACJA PRZYRODNICZA — tylko przy zezwoleniu RDOŚ (na obszarach
+  morskich: dyrektora urzędu morskiego) na plan lub działania mogące
+  znacząco negatywnie oddziaływać na NATURĘ 2000 (nadrzędny interes
+  publiczny, brak alternatyw — art. 34 ustawy o ochronie przyrody)
 ```
 
 ### 7. Checklist praktyczny — wycinka drzew
 
 ```
 □ Czy drzewo mieści się w progu obwodu pnia z art. 83f (wg gatunku) —
-  jeśli TAK i cel NIE gospodarczy, brak formalności
+  jeśli TAK, brak formalności bez względu na cel (ust. 1 pkt 3)
 □ Czy to drzewo OWOCOWE — sprawdź wyjątek dla terenów zieleni/zabytków
 □ Czy działka jest ROLNA i drzewo/krzew zarosło ją wtórnie — sprawdź
   wyjątek dla rolników (art. 83f ust. 1 pkt 3b)
-□ Czy jest sezon lęgowy (1.03-15.10) — sprawdź czy ograniczenie ma
-  zastosowanie do konkretnej sytuacji
+□ Czy w drzewie są gniazda/gatunki chronione — zakazy gatunkowe z
+  art. 52 działają niezależnie od daty (kalendarzowego zakazu brak)
 □ Czy teren jest CHRONIONY (Natura 2000, pomnik przyrody) — inny,
   surowszy reżim
 □ Czy gatunek jest pod OCHRONĄ GATUNKOWĄ zwierząt (siedlisko) —
   sprawdź PRZED wycinką, niezależnie od statusu samego drzewa
 □ Czy doszło już do wycinki BEZ formalności — oceń wysokość kary
-  administracyjnej (gatunek, wartość przyrodnicza) i możliwy zbieg z
+  administracyjnej (gatunek, obwód pnia) i możliwy zbieg z
   art. 181 KK
 ```
 
@@ -175,33 +193,42 @@ ZAKAZANE: zmiana klasyfikacji odpadów NIEBEZPIECZNYCH na odpady INNE
   poziomu określonego dla odpadów niebezpiecznych — KLASYCZNY sposób
   NIELEGALNEGO "wybielania" odpadów niebezpiecznych, WPROST zakazany
 
-WYJĄTEK (dopuszczalne mieszanie): gdy mieszanie SŁUŻY POPRAWIE
+Od zakazu z art. 5 NIE MA wyjątku. Odrębny jest zakaz samego MIESZANIA
+  (art. 21 ust. 1); mieszanie dopuszczalne, gdy ŁĄCZNIE: służy POPRAWIE
   BEZPIECZEŃSTWA procesów przetwarzania odpadów powstałych po zmieszaniu
-  — czyli mieszanie w CELU BEZPIECZNIEJSZEGO postępowania, NIE w celu
-  ukrycia niebezpiecznego charakteru
+  ORAZ nie nastąpi wzrost zagrożenia dla życia i zdrowia ludzi lub
+  środowiska (art. 21 ust. 2) — nie uprawnia to do zmiany klasyfikacji
 ```
 
-### 10. Procedura zmiany klasyfikacji (art. 4 ust. 2-3, art. 8)
+### 10. Procedura zmiany klasyfikacji (art. 7-8)
 
 ```
-□ Minister właściwy ds. środowiska/klimatu określa w ROZPORZĄDZENIU:
-  szczegółowe warunki uznania odpadów niebezpiecznych za INNE niż
-  niebezpieczne + sposób ustalenia spełnienia tych warunków
+□ PRZESŁANKA (art. 7 ust. 1): posiadacz WYKAZUJE, że odpady nie mają
+  właściwości niebezpiecznych z rozporządzeń (UE) 1357/2014 i 2017/997
+  (przy zakaźnych — także warunków z przepisów wydanych na podst. art. 3
+  ust. 5); delegacja dla ministra z art. 7 ust. 2-3 jest UCHYLONA
 □ POSIADACZ odpadów obowiązany do PRZEDŁOŻENIA MARSZAŁKOWI WOJEWÓDZTWA
-  ZGŁOSZENIA zmiany klasyfikacji (art. 8) — nie może samodzielnie
-  "przeklasyfikować" bez zgłoszenia organowi
+  ZGŁOSZENIA zmiany klasyfikacji z wynikami badań z laboratorium z
+  art. 147a POŚ (art. 8 ust. 1-4); marszałek wydaje DECYZJĘ zatwierdzającą
+  albo SPRZECIW (ust. 5) — samo zgłoszenie nie zmienia klasyfikacji
 ```
 
 ### 11. WYSYPISKA — składowanie na dużą skalę (progi ilościowe)
 
 ```
-Ocena oddziaływania na środowisko WYMAGANA (nie tylko sama zgoda
-  administracyjna) dla:
+OOŚ obowiązkowa (przedsięwzięcia mogące ZAWSZE znacząco oddziaływać —
+  rozp. RM Dz.U. 2019 poz. 1839, § 2 ust. 1): instalacje i składowiska
+  odpadów NIEBEZPIECZNYCH (pkt 41 — bez progu); inne instalacje i
+  składowiska przyjmujące ≥ 10 t/dobę lub o pojemności ≥ 25 000 t (pkt 47)
+ORGAN zezwolenia na zbieranie/przetwarzanie (art. 41 ust. 3 ustawy o
+  odpadach): STAROSTA, a MARSZAŁEK WOJEWÓDZTWA m.in. dla przedsięwzięć
+  mogących zawsze znacząco oddziaływać na środowisko, zbierania ponad
+  3000 Mg/rok oraz dla:
   □ Odpadów INNYCH niż niebezpieczne poddawanych ODZYSKOWI w procesie
     WYPEŁNIANIA terenów niekorzystnie przekształconych — JEŻELI ilość
     umieszczanych odpadów jest NIE MNIEJSZA niż 10 Mg/dobę LUB całkowita
     pojemność wyrobiska/zapadliska NIE MNIEJSZA niż 25 000 Mg
-  □ REGIONALNYCH INSTALACJI do przetwarzania odpadów komunalnych
+  □ INSTALACJI KOMUNALNYCH
 ORGAN właściwy do zezwolenia na ZBIERANIE/PRZETWARZANIE odpadów NA
   TERENACH ZAMKNIĘTYCH: REGIONALNY DYREKTOR OCHRONY ŚRODOWISKA
 ```
@@ -213,11 +240,12 @@ ORGAN właściwy do zezwolenia na ZBIERANIE/PRZETWARZANIE odpadów NA
   niebezpieczny (kod z gwiazdką)?
 □ Czy doszło do PODEJRZANEGO rozcieńczenia/zmieszania obniżającego
   stężenie substancji niebezpiecznych — sprawdź czy to legalna poprawa
-  bezpieczeństwa przetwarzania czy PRÓBA OBEJŚCIA klasyfikacji (art. 5)
-□ Czy zmiana klasyfikacji z niebezpiecznych na inne była POPRZEDZONA
-  wymaganym ZGŁOSZENIEM do marszałka województwa?
-□ Czy skala składowania przekracza progi wymagające OCENY oddziaływania
-  na środowisko (10 Mg/dobę lub 25 000 Mg pojemności)?
+  bezpieczeństwa przetwarzania (art. 21 ust. 2) czy PRÓBA OBEJŚCIA
+  klasyfikacji (art. 5)
+□ Czy zmianę klasyfikacji z niebezpiecznych na inne ZATWIERDZIŁ decyzją
+  marszałek województwa po zgłoszeniu (art. 8 ust. 5)?
+□ Czy przedsięwzięcie wymaga OOŚ (odpady niebezpieczne — bez progu;
+  inne — 10 t/dobę lub 25 000 t pojemności; rozp. RM 2019/1839 § 2)?
 □ Czy zachodzi zbieg z odpowiedzialnością KARNĄ — art. 183 KK
   (nieodpowiednie postępowanie z odpadami) → `mod-KK-art181-188a-
   przeciwko-srodowisku.md` (DR-03, już istniejący, NIE duplikuj)
@@ -240,8 +268,9 @@ REŻIM 1 — Ustawa o zapobieganiu szkodom w środowisku i ich naprawie
 
 REŻIM 2 — Prawo ochrony środowiska (POŚ), art. 101a-101m — REMEDIACJA
   HISTORYCZNYCH ZANIECZYSZCZEŃ POWIERZCHNI ZIEMI — dla zanieczyszczeń
-  Z OKRESU SPRZED wejścia w życie ustawy szkodowej (30.04.2007) LUB
-  innych sytuacji nieobjętych reżimem szkodowym — patrz sekcja 14 niżej
+  zaistniałych PRZED 30.04.2007, LUB z działalności ZAKOŃCZONEJ przed
+  tym dniem, LUB szkody w powierzchni ziemi, od której emisji/zdarzenia
+  upłynęło ponad 30 LAT (art. 3 pkt 5a POŚ) — patrz sekcja 14 niżej
 ```
 
 **Terminologia:** "REMEDIACJA" (od łac. remedium — środek zaradczy) —
@@ -257,17 +286,20 @@ potocznie używaną "rekultywację" w tym konkretnym kontekście POŚ.
 KROK 1 — IDENTYFIKACJA (art. 101d): STAROSTA prowadzi WYKAZ
   potencjalnych historycznych zanieczyszczeń powierzchni ziemi,
   AKTUALIZOWANY CO 2 LATA
-KROK 2 — ZGŁOSZENIE (art. 101e): WŁADAJĄCY powierzchnią ziemi MOŻE
-  (a w pewnych sytuacjach MUSI) zgłosić zanieczyszczenie
+KROK 2 — ZGŁOSZENIE (art. 101e): WŁADAJĄCY, który STWIERDZIŁ
+  zanieczyszczenie na swoim terenie, MUSI niezwłocznie zgłosić je RDOŚ
+  (ust. 1); KAŻDY inny MOŻE zgłosić potencjalne zanieczyszczenie STAROŚCIE
+  (ust. 3)
 KROK 3 — WPIS DO REJESTRU (art. 101c): REGIONALNY DYREKTOR OCHRONY
   ŚRODOWISKA (RDOŚ) dokonuje wpisu o POTENCJALNYM historycznym
   zanieczyszczeniu w drodze DECYZJI, w terminie 6 MIESIĘCY od
   otrzymania wykazu/aktualizacji/zgłoszenia. ⚠️ Brak wpisu do rejestru
   NIE WSTRZYMUJE dalszego postępowania (decyzje o obowiązku remediacji
   mogą zapaść niezależnie od formalnego wpisu)
-KROK 4 — BADANIA (art. 101f i n.): ustalenie PRAWDOPODOBIEŃSTWA
-  występowania zanieczyszczenia, WŁADAJĄCY obowiązany UMOŻLIWIĆ
-  wykonanie badań na swoim terenie
+KROK 4 — BADANIA (art. 101f i n.): RDOŚ MOŻE decyzją nałożyć na
+  WŁADAJĄCEGO będącego podmiotem korzystającym ze środowiska OBOWIĄZEK
+  WYKONANIA badań gleby i ziemi w terminie (art. 101f ust. 1; wyjątek:
+  pozwolenie zintegrowane określające badania — ust. 3)
 KROK 5 — OBOWIĄZEK REMEDIACJI (art. 101h) — patrz sekcja 15 (KTO
   odpowiada)
 KROK 6 — PLAN REMEDIACJI (art. 101l): decyzja ustalająca PLAN, ze
@@ -300,25 +332,29 @@ SCENARIUSZ C (odpowiedzialność SOLIDARNA) — jeżeli zanieczyszczenie
   "wybielić" samą wiedzą o cudzym zanieczyszczeniu, jeśli na nie
   przyzwolił)
 
-DODATKOWO (art. 101i) — RDOŚ SAM przeprowadza remediację (na koszt
-  publiczny, z możliwością późniejszego dochodzenia zwrotu), gdy:
+DODATKOWO (art. 101i) — RDOŚ SAM przeprowadza remediację (zwrot
+  kosztów: od władającego w przypadku pkt 4, od wykazanego innego
+  sprawcy — art. 101k ust. 2-3; przedawnienie 5 lat — ust. 5), gdy:
   □ NIE MOŻNA wszcząć postępowania egzekucyjnego wobec władającego
     (np. jego brak/niewypłacalność) LUB egzekucja okazała się
     BEZSKUTECZNA
   □ Władający wykazał "innego sprawcę", wobec którego RÓWNIEŻ nie
     można wszcząć/przeprowadzić skutecznej egzekucji
-  □ Zanieczyszczenie wystąpiło na terenie, do którego "inny sprawca"
-    NIE MA tytułu prawnego (władający i tak musi UMOŻLIWIĆ badania/
-    remediację, ale nie ponosi kosztów w tym scenariuszu)
+  □ Władający dokonał zgłoszenia na podstawie art. 12 ustawy wprowadzającej
+    z 27.07.2001, a starosta uwzględnił je w rejestrze (pkt 3)
+  □ KONIECZNE jest NIEZWŁOCZNE przeprowadzenie (zagrożenie zdrowia ludzi,
+    możliwość nieodwracalnych szkód w środowisku) (pkt 4)
+UWAGA: brak tytułu prawnego "innego sprawcy" do terenu NIE jest przesłanką
+  remediacji przez RDOŚ — władający musi tylko UMOŻLIWIĆ jej prowadzenie
 ```
 
 ### 16. Sankcje za utrudnianie remediacji
 
-Odpowiedzialność (⚠️ dokładny charakter — administracyjna/karna,
-niepotwierdzony w pełni) za UNIEMOŻLIWIENIE przeprowadzenia remediacji
-lub badań zanieczyszczenia zgodnie z obowiązkami z art. 101l ust. 6,
-art. 101m ust. 7 i art. 101o ust. 1 — sprawdź aktualną kwalifikację i
-wymiar na ISAP przy konkretnej sprawie.
+WYKROCZENIE zagrożone GRZYWNĄ (art. 335d POŚ; tryb KPW — art. 361 POŚ):
+UNIEMOŻLIWIENIE przeprowadzenia remediacji lub badań zanieczyszczenia
+zgodnie z obowiązkami z art. 101l ust. 6, art. 101m ust. 7 i art. 101o
+ust. 1 (ust. 2), a także remediacja NIEZGODNA z planem i nieprzedłożenie
+RDOŚ projektu planu mimo obowiązku (ust. 1).
 
 ### 17. Checklist praktyczny — tereny skażone/remediacja
 
@@ -331,8 +367,8 @@ wymiar na ISAP przy konkretnej sprawie.
   to KLUCZOWA linia obrony przy nabyciu zanieczyszczonej nieruchomości
 □ Czy władający WIEDZIAŁ/ZEZWOLIŁ na działania innego sprawcy —
   ryzyko odpowiedzialności SOLIDARNEJ (Scenariusz C)
-□ Czy teren figuruje w WYKAZIE starosty / REJESTRZE RDOŚ — sprawdź
-  PRZED zakupem nieruchomości (podobnie jak w przypadku OSZP z Części E)
+□ Czy teren figuruje w WYKAZIE starosty / REJESTRZE GDOŚ (wpisów
+  dokonuje RDOŚ) — sprawdź PRZED zakupem nieruchomości
 □ Czy egzekucja wobec pierwotnie zobowiązanego okazała się bezskuteczna
   — może otworzyć drogę do przeprowadzenia remediacji przez RDOŚ
   (z odroczonym rozliczeniem kosztów)
@@ -355,12 +391,14 @@ kategorie prawne, z RÓŻNYMI reżimami odpowiedzialności:
 
 ```
 KATEGORIA 1 — "ŚRODEK ZASTĘPCZY" (art. 4 pkt 27) — DEFINICJA OTWARTA/
-  BLANKIETOWA: substancja używana ZAMIAST środka odurzającego/
-  psychotropowego, w TYCH SAMYCH celach, której wytwarzanie/wprowadzanie
+  BLANKIETOWA: PRODUKT zawierający substancję działającą na OUN, który
+  MOŻE BYĆ użyty w TAKICH SAMYCH celach jak środek odurzający, substancja
+  psychotropowa lub NSP, których wytwarzanie/wprowadzanie
   do obrotu NIE JEST regulowane odrębnymi przepisami
-  → REŻIM: WYŁĄCZNIE ADMINISTRACYJNY (kary pieniężne, Rozdział 6a,
-    art. 52a-52e: OD 20 000 DO 1 000 000 ZŁ) — NIE odpowiedzialność
-    KARNA
+  → REŻIM ustawy: ADMINISTRACYJNY (kara pieniężna za wytwarzanie lub
+    wprowadzanie do obrotu, art. 52a: OD 20 000 DO 1 000 000 ZŁ) — brak
+    typu KARNEGO w tej ustawie, ALE możliwy art. 165 § 1 pkt 2 KK
+    (obrót substancjami szkodliwymi, niebezpieczeństwo dla wielu osób)
   → PRZYCZYNA tego rozwiązania: definicja OTWARTA nie spełniałaby
     KONSTYTUCYJNYCH wymogów JASNEJ i PRECYZYJNEJ definicji przestępstwa
     (zasada określoności czynu zabronionego, nullum crimen sine lege
@@ -370,7 +408,7 @@ KATEGORIA 1 — "ŚRODEK ZASTĘPCZY" (art. 4 pkt 27) — DEFINICJA OTWARTA/
 KATEGORIA 2 — "NOWA SUBSTANCJA PSYCHOAKTYWNA" (NSP, art. 4 pkt 11a) —
   DEFINICJA ZAMKNIĘTA: substancja pochodzenia naturalnego/syntetycznego
   działająca na OUN, OKREŚLONA W ROZPORZĄDZENIU Ministra Zdrowia
-  (wykaz wydany na podstawie art. 44b ust. 2) — LISTA KONKRETNYCH
+  (wykaz wydany na podstawie art. 44f pkt 3) — LISTA KONKRETNYCH
   substancji/grup, aktualizowana rozporządzeniem (np. wykaz z 2017 r.
   zawierał 21 substancji — ⚠️ ZAWSZE sprawdź AKTUALNY wykaz, zmienia
   się częściej niż ustawa)
@@ -379,6 +417,8 @@ KATEGORIA 2 — "NOWA SUBSTANCJA PSYCHOAKTYWNA" (NSP, art. 4 pkt 11a) —
     (dodanie art. 62b) — DOPIERO OD TEJ DATY posiadanie NSP z
     zamkniętej listy jest przestępstwem, nie tylko naruszeniem
     administracyjnym
+  → OBRÓT NSP (sprzedawca) — art. 56: grzywna i od 6 MIESIĘCY DO 8 LAT,
+    przy znacznej ilości od 2 DO 12 LAT
 ```
 
 **Praktyczna konsekwencja rozróżnienia:** ta SAMA substancja fizyczna
@@ -412,9 +452,8 @@ KLASYCZNYCH środków odurzających/substancji psychotropowych to OD RAZU
 do 3 lat pozbawienia wolności (typ podstawowy) — posiadanie NSP w typie
 PODSTAWOWYM to TYLKO grzywna — RÓŻNICA istotna praktycznie, "dopalacze"
 z listy NSP są traktowane ŁAGODNIEJ niż klasyczne narkotyki przy
-zwykłym posiadaniu, ale TAK SAMO surowo przy ZNACZNEJ ilości (oba do 3
-lat w tym wariancie, choć górna granica dla klasycznych przy znacznej
-ilości sięga aż 10 lat wg art. 62 §2 — WYŻSZA niż dla NSP).
+zwykłym posiadaniu i ŁAGODNIEJ przy ZNACZNEJ ilości (NSP do 3 lat,
+klasyczne od roku do 10 lat — art. 62 ust. 2).
 
 ### 20. Zgłaszanie zatruć (Rozdział 4a, dodane nowelizacją 2018)
 
@@ -439,22 +478,21 @@ spożycia" mimo faktycznego oddziaływania na ośrodkowy układ nerwowy.
 
 ### 22. Zamykanie punktów sprzedaży ("sklepy z dopalaczami")
 
-⚠️ **Uczciwie odnotowana niepewność:** dokładna, AKTUALNA podstawa
-prawna i procedura NATYCHMIASTOWEGO zamykania punktów sprzedaży przez
-Państwową Inspekcję Sanitarną NIE została w pełni zweryfikowana w tej
-sesji z bezpośrednim cytatem przepisu — ogólny mechanizm (kontrola
-sanitarna, kary pieniężne z Rozdziału 6a jako główne narzędzie wobec
-"środków zastępczych" o otwartej definicji, MOŻLIWOŚĆ zabezpieczenia/
-zajęcia towaru w toku kontroli) jest SPÓJNY z resztą ustaleń tej sekcji,
-ale ZWERYFIKUJ dokładny przepis proceduralny (prawdopodobnie w
-Rozdziale 6a lub przepisach o Państwowej Inspekcji Sanitarnej) na ISAP
-przed sporządzeniem pisma opartego na tym mechanizmie.
+Podstawa: **art. 44c** ustawy o przeciwdziałaniu narkomanii; organ:
+państwowy inspektor sanitarny właściwy wg miejsca wytwarzania/obrotu.
+- Uzasadnione podejrzenie środka zastępczego → decyzja o WSTRZYMANIU
+  wytwarzania lub WYCOFANIU z obrotu na czas badań, max 18 miesięcy
+  (ust. 1), oraz zabezpieczenie produktu i nakaz ZAPRZESTANIA działalności
+  w pomieszczeniach na czas usunięcia zagrożenia, max 3 MIESIĄCE (ust. 3).
+- Potwierdzenie środka zastępczego → zakaz, wycofanie, PRZEPADEK
+  i zniszczenie (ust. 4); koszty badań i zniszczenia ponosi strona (ust. 6).
+- Kara z art. 52a — decyzja natychmiast wykonalna (art. 52a ust. 2).
 
 ### 23. Checklist praktyczny — dopalacze/NPS
 
 ```
 □ Czy substancja FIGURUJE na AKTUALNYM wykazie NSP (rozporządzenie
-  Ministra Zdrowia, wydane na podstawie art. 44b ust. 2)?
+  Ministra Zdrowia, wydane na podstawie art. 44f pkt 3)?
   TAK → reżim KARNY (art. 62b) — sprawdź ilość (znaczna → do 3 lat;
         nieznaczna na własny użytek → możliwe umorzenie)
   NIE → sprawdź, czy mimo to spełnia OTWARTĄ definicję "środka
@@ -466,11 +504,11 @@ przed sporządzeniem pisma opartego na tym mechanizmie.
 □ Czy reklama/promocja produktu SUGERUJE działanie psychoaktywne —
   możliwe naruszenie art. 20 ust. 3
 □ Czy klient prowadzący PUNKT SPRZEDAŻY może stanąć wobec DECYZJI o
-  zamknięciu — zweryfikuj AKTUALNĄ podstawę prawną tej procedury na
-  ISAP, NIE zakładaj z pamięci (sekcja 22 oznaczona jako niepewna)
+  zaprzestaniu działalności (art. 44c ust. 3 pkt 2 — max 3 miesiące;
+  sekcja 22)
 □ Porównaj wymiar kary z KLASYCZNYMI narkotykami (art. 62) — NSP w
-  typie podstawowym traktowane ŁAGODNIEJ (sama grzywna), ale przy
-  znacznej ilości oba reżimy zbliżają się (do 3 lat)
+  typie podstawowym traktowane ŁAGODNIEJ (sama grzywna), przy znacznej
+  ilości także (NSP do 3 lat, klasyczne od roku do 10 lat)
 ```
 
 ---

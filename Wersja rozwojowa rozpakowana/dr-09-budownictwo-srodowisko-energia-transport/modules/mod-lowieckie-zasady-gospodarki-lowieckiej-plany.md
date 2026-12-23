@@ -336,7 +336,8 @@ terenów rolnych/leśnych/rybackich, w warunkach stałego polepszania
    możliwy argument interpretacyjny przy sporach o ogrodzenia
    ochronne/zwierzoprzejścia na drogach niższej kategorii).
 
-**⭐ Ust. 3 — WSPÓŁDZIAŁANIE przy zwalczaniu chorób zwierząt** — dzierżawcy/
+**⭐ Ust. 3 — WSPÓŁDZIAŁANIE przy zwalczaniu chorób zwierząt oraz przy
+zagospodarowaniu obwodów (ochrona i hodowla zwierzyny)** — dzierżawcy/
 zarządcy, wójtowie i nadleśniczowie PGL LP współdziałają ze sobą oraz
 z właścicielami/posiadaczami/zarządcami gruntów.
 
@@ -346,8 +347,8 @@ Inspekcji Weterynaryjnej o pomoc w zakresie ich kompetencji — konkretne
 formy pomocy: zabezpieczenie terenu polowania, wsparcie poszukiwania
 padłych zwierząt (choroby wg **art. 2 pkt 1 ustawy z 21.11.2025 r.
 o zdrowiu zwierząt, Dz.U. 2025 poz. 1795** — patrz UWAGA na wstępie
-modułu), kontrola przestrzegania zasad bioasekuracji przy odstrzale
-sanitarnym z art. 8 ust. 8.
+modułu), kontrola przestrzegania zasad bioasekuracji przez osoby
+uprawnione do wykonywania polowania, w tym przy odstrzale sanitarnym z art. 8 ust. 8.
 
 ---
 
@@ -516,7 +517,7 @@ Sprawa dotyczy planu łowieckiego (rocznego)?
    (Cervus nippon) i daniel (Dama dama)**, utrzymywane w warunkach
    fermowych w celu pozyskania mięsa/skór, **pod warunkiem że pochodzą z
    chowu lub hodowli zamkniętej, o których mowa w przepisach prawa
-   łowieckiego** — to dokładne domknięcie odesłania z art. 16 ust. 1.
+   łowieckiego, albo z chowu lub hodowli fermowej** — to dokładne domknięcie odesłania z art. 16 ust. 1.
    Poza jeleniowatymi wyjątek dotyczy również bażanta (wprost w treści
    art. 16 ust. 1). Źródło zbieżne: prawo-pl.com (art. 2), orka.sejm.gov.pl
    (dokumentacja procesu legislacyjnego). Metryka: ustawa z 10.12.2020 r.,

@@ -30,7 +30,9 @@ trafiało na moduł KARNY i było obsługiwane niewłaściwym materiałem.
 > lexlege.pl/arslege.pl (stan prawny serwisu: 16.08.2026).
 >
 > ✅ **KONTROLA NOWELIZACJI WYKONANA (2026-08-19, F-92)** — po t.j. 2024.485
-> ogłoszono DWIE nowelizacje, obie potwierdzone niezależnie (inforlex —
+> ogłoszono do 23.12.2026 TRZY nowelizacje: dwie niżej oraz Dz.U. 2026 poz. 1646
+> (art. 5: nowy art. 3 pkt 2d — broń personelu Europejskiej Straży Granicznej
+> i Przybrzeżnej); dwie pierwsze potwierdzone niezależnie (inforlex —
 > oficjalna chronologia zmian aktu; ISAP-hosted PDF z nagłówkiem stan na
 > 30.03.2026 wprost wymieniający obie pozycje w podstawie prawnej):
 > 1. **Dz.U. 2025 poz. 1795** — ustawa z 21.11.2025 o zdrowiu zwierząt
@@ -98,7 +100,9 @@ COFNIĘCIE (art. 20): również w drodze DECYZJI ADMINISTRACYJNEJ.
 **⭐ Konsekwencja proceduralna (ścieżka odwoławcza — brak przepisu szczególnego,
 stosuje się KPA/PPSA):**
 ```
-decyzja KWP → odwołanie do KOMENDANTA GŁÓWNEGO POLICJI (14 dni, art. 127-129 KPA)
+decyzja KWP (w Warszawie i okolicy: Komendanta Stołecznego) → odwołanie do KOMENDANTA GŁÓWNEGO POLICJI (14 dni, art. 127-129 KPA)
+decyzja komendanta POWIATOWEGO (miejskiego) → odwołanie do KWP; rejonowego → do Komendanta Stołecznego (art. 6a ust. 2 ustawy o Policji)
+decyzja komendanta oddziału ŻW → odwołanie do Komendanta Głównego ŻW (art. 6 ust. 1 ustawy o ŻW, art. 17 pkt 3 KPA)
            → skarga do WSA (30 dni od doręczenia decyzji ostatecznej, art. 53 §1 PPSA)
            → skarga kasacyjna do NSA (30 dni, przymus adwokacko-radcowski)
 Warstwa proceduralna → `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-decyzja-i-odwolanie.md`,
@@ -110,6 +114,8 @@ Warstwa proceduralna → `dr-05-prawo-administracyjne-sadowoadministracyjne/modu
 (uznanie administracyjne). Zarzut i strategia są RÓŻNE: przy związaniu atakuje
 się USTALENIE PRZESŁANKI, przy uznaniu — sposób jego wykonania (art. 7, 7a, 8,
 77 §1, 80, 107 §3 KPA: zupełność materiału, granice uznania, uzasadnienie).
+Art. 7a §2 KPA wyłącza rozstrzyganie wątpliwości na korzyść strony, gdy wymaga
+tego ważny interes publiczny, w tym bezpieczeństwo lub porządek publiczny.
 
 ---
 
@@ -154,7 +160,8 @@ osobista — pistolety/rewolwery centralnego zapłonu 6–12 mm, paralizatory
 >10 mA, miotacze gazu; cele łowieckie — wyłącznie broń dopuszczona do polowań
 odrębnymi przepisami).
 
-**Broń szczególnie niebezpieczna (art. 10 ust. 5) — pozwolenia NIE WYDAJE SIĘ na:**
+**Broń szczególnie niebezpieczna (art. 10 ust. 5) — pozwolenia NIE WYDAJE SIĘ
+(wyjątek: świadectwo broni dla podmiotów z art. 29 ust. 2) na:**
 samoczynną broń palną; broń zatajającą przeznaczenie lub imitującą inne
 przedmioty; broń z tłumikiem huku **(wyjątek: pozwolenie do celów łowieckich,
 a użycie takiej broni ograniczone do odstrzału sanitarnego z nakazu — art. 10
@@ -290,7 +297,7 @@ OBOWIĄZEK DENUNCJACYJNY LEKARZA/PSYCHOLOGA: przy orzeczeniu negatywnym —
 KOSZTY (art. 15 ust. 8, art. 15e): ponosi osoba badana; maksymalna opłata za
   badanie lekarskie i osobno psychologiczne — po 15% przeciętnego wynagrodzenia
   w gospodarce narodowej z roku poprzedniego (GUS/M.P.).
-WYŁĄCZENIA (ust. 6): funkcjonariusze Policji, ABW, AW, SKW, SWW, CBA, SOP, SG,
+WYŁĄCZENIA (ust. 6; tylko od badań z ust. 3 i 4 — badanie nadzwyczajne z ust. 5 ich obejmuje): funkcjonariusze Policji, ABW, AW, SKW, SWW, CBA, SOP, SG,
   Straży Marszałkowskiej, SCS, SW, innych formacji uzbrojonych i żołnierze
   zawodowi z przydzieloną bronią służbową.
 ```
@@ -410,11 +417,14 @@ EWIDENCJONOWANIE (art. 32 ust. 2) — dodano 2026-08-19, naprawa F-92
     klasy S1 wg normy PN-EN 14450 (§ 7: deklaracja zgodności
     z PN albo certyfikat jednostki akredytowanej przez PCA)
   → ZWYKŁE meble (szafa, komoda, szuflada) NIE SPEŁNIAJĄ wymogu —
-    konieczny specjalistyczny sejf/szafa na broń
+    konieczny specjalistyczny sejf/szafa na broń; broń kolekcjonerską
+    i pamiątkową można zamiast tego trzymać w gablotach spełniających
+    warunki § 6
   → broń MUSI być przechowywana ROZŁADOWANA, z ROZŁĄCZONYM magazynkiem
   → amunicja — w pojemnikach/pudełkach UNIEMOŻLIWIAJĄCYCH uderzenie
-    w spłonkę naboju; MOŻE być przechowywana W TYM SAMYM urządzeniu
-    co broń, JEŚLI jest fizycznie WYDZIELONA (osobna skrytka/pojemnik)
+    w spłonkę naboju, NIGDY w magazynkach nabojowych (§ 3 ust. 3);
+    także w urządzeniu klasy S1 (§ 5 ust. 1) — może to być to samo
+    urządzenie co broń
   → ewidencja z kopiami dokumentów zakupu — obowiązek PODMIOTÓW
     posiadających broń, w magazynie broni (§ 9 ust. 1-2); osób fizycznych
     nie dotyczy
@@ -477,24 +487,26 @@ Pozwolenia NIE WYMAGA m.in.:
 
 ```
 ⭐ ZASADA OGÓLNA PRZEWOZU PRZEZ TERYTORIUM RP (art. 34):
-  → §1: przewóz broni i amunicji PRZEZ terytorium RP — na podstawie
+  → ust. 1: przewóz broni i amunicji PRZEZ terytorium RP — na podstawie
     ZAŚWIADCZENIA wydanego przez właściwego KONSULA RP
-  → §2: WYJĄTEK — obywatele państwa członkowskiego UE posiadający
+  → ust. 2: WYJĄTEK — obywatele państwa członkowskiego UE posiadający
     Europejską Kartę Broni Palnej (EKB) NIE potrzebują zaświadczenia
-    konsula (art. 34 §2)
-  → art. 35 — przewożenie środkami transportu PUBLICZNEGO — zasady
-    szczególne (⚠️ treść §2 i n. NIEUSTALONA w tej sesji)
+    konsula (art. 34 ust. 2)
+  → art. 35 — przewożenie środkami transportu PUBLICZNEGO: dopuszczalne,
+    gdy broń i amunicja są zabezpieczone przed zagrożeniem życia, zdrowia
+    lub mienia (ust. 1); w KABINACH PASAŻERSKICH statków powietrznych
+    ZAKAZANE dla osób nieupoważnionych odrębnymi przepisami (ust. 2)
 
 ⭐⭐ PRZYWÓZ/WYWÓZ PRZEZ CUDZOZIEMCÓW Z MISJI DYPLOMATYCZNYCH
   (art. 39-41, dot. osób z art. 39 [członkowie misji dyplomatycznych,
   urzędów konsularnych] i art. 40 [ochrona misji/delegacji]):
-  → art. 41 §1: wymaga UPRZEDNIEGO zaświadczenia KONSULA RP —
+  → art. 41 ust. 1: wymaga UPRZEDNIEGO zaświadczenia KONSULA RP —
     zaświadczenie ZASTĘPUJE pozwolenie na broń na okres DO 30 DNI
     od dnia przywozu
   → ust. 2: po upływie terminu ważności — broń i amunicja podlegają
     NIEZWŁOCZNEMU złożeniu do DEPOZYTU organu Policji właściwego
     ze względu na miejsce pobytu cudzoziemca
-  → §3: w SZCZEGÓLNIE UZASADNIONYCH przypadkach właściwy organ
+  → ust. 3: w SZCZEGÓLNIE UZASADNIONYCH przypadkach właściwy organ
     POLICJI (nie konsul) może wydać zaświadczenie zastępcze +
     uprawniające do wywozu, na okres NIE DŁUŻSZY niż 14 DNI
   → zaświadczenia wydaje się PO uzyskaniu POZYTYWNEJ OPINII
@@ -523,7 +535,10 @@ Pozwolenia NIE WYMAGA m.in.:
      i liczby egzemplarzy broni/amunicji, ORAZ
   2) zgodę NA WYWÓZ z terytorium RP — obie wydawane przez
      KOMENDANTA WOJEWÓDZKIEGO POLICJI właściwego ze względu na
-     miejsce nabycia broni
+     miejsce nabycia broni; zgoda na wywóz jest ważna tylko 2 DNI od
+     nabycia (ust. 4), potem broń niezwłocznie do depozytu KWP (ust. 5)
+  → do wniosku: upoważnienie władz własnego państwa poświadczone przez
+     konsula RP (ust. 3); obywatele UE — zgoda przewozowa (ust. 6)
 
 ⭐ REJESTR DANYCH OSOBOWYCH CUDZOZIEMCÓW (art. 43 ust. 13, prowadzi
   Komendant Główny Policji; dot. osób z art. 39 ust. 1, 40, 42 ust. 1-2,
@@ -543,12 +558,10 @@ Pozwolenia NIE WYMAGA m.in.:
   ✅ VER: 2026-08-19 (infor.pl, prawo.pl — zgodne co do numeru Dz.U.
   i daty). ZASTĄPIŁO poprzednie rozporządzenie z 20.02.2012 (Dz.U.
   poz. 213), które utraciło moc.
-  ⚠️ Dokładna liczba i numeracja załączników (wzorów) W NOWYM
-  rozporządzeniu z 2024 r. NIEUSTALONA w tej sesji — poprzednie
-  rozporządzenie z 2000 r. miało 5 wzorów (przewóz przez RP; przywóz
-  własny obywateli PL; przywóz/wywóz cudzoziemców; zaświadczenie
-  zastępcze + wywóz; nabycie przez cudzoziemców) — struktura MOŻE,
-  ale nie musi być identyczna w wersji 2024.
+  Rozporządzenie zawiera 8 wzorów (§ 1): zał. 1 przewóz przez RP;
+  zał. 2 przywóz spoza UE przez obywateli PL; zał. 3 i 4 przywóz i wywóz
+  (zał. 3 — cudzoziemiec); zał. 5 i 6 zaświadczenie zastępujące pozwolenie
+  + wywóz (zał. 5 — cudzoziemiec); zał. 7 nabycie; zał. 8 zgoda na wywóz.
 
 ⭐ AMUNICJA MIĘDZY PAŃSTWAMI UE (art. 44a) — ODESŁANIE: przemieszczanie
   amunicji przez granice WEWNĘTRZNE państw UE i stowarzyszonych, przez
@@ -563,17 +576,15 @@ Pozwolenia NIE WYMAGA m.in.:
     art. 38 (wywóz przez obywateli polskich)
   □ art. 39-40 pełna treść definicyjna (kto dokładnie należy do
     kategorii misji dyplomatycznych/ochrony delegacji)
-  □ art. 35 §2 i n. (szczegóły przewozu środkami transportu publicznego)
+  □ rozporządzenie z art. 35 ust. 3 (szczegóły przewozu środkami transportu publicznego)
   □ Europejska Karta Broni Palnej — pełna procedura wydania w Polsce
     (odesłanie do art. 10a w Rozdz. 2, tu tylko przywołane)
 
 Źródła: lexlege.pl (art. 34, 41, 42, 43, 44, 44a — dosłowne brzmienie),
 granica.gov.pl (Straż Graniczna — potwierdza tryb dla cudzoziemców),
 klzeran.pl (koło łowieckie, tekst art. 34-35 zgodny) — 3+ źródła
-zgodne. ⚠️ Aktualny tekst jednolity ustawy o broni i amunicji NIE zweryfikowany
-w tej sesji — przed cytowaniem w piśmie potwierdzić numer Dz.U. na
-isap.sejm.gov.pl (moduł macierzysty MAPA-AKTOW dr-13 zawiera już
-weryfikowany numer z sesji 2026-08-16 — sprawdzić tam, nie zgadywać).
+zgodne. Tekst jednolity: Dz.U. 2024 poz. 485 ze zm. (zob. nagłówek modułu;
+art. 34-44a porównane z ELI 2026-12-23).
 ```
 
 ---
@@ -587,12 +598,15 @@ weryfikowany numer z sesji 2026-08-16 — sprawdzić tam, nie zgadywać).
   strzelnicy; MSWiA wydaje wzorcowy regulamin (rozporządzenie)
 □ art. 47 — ⭐ ZATWIERDZENIE REGULAMINU następuje w drodze DECYZJI
   ADMINISTRACYJNEJ wydawanej przez WÓJTA, BURMISTRZA (PREZYDENTA MIASTA);
-  do postępowania stosuje się dział II rozdz. 14 KPA
+  do postępowania stosuje się dział II rozdz. 14 KPA (MILCZĄCE załatwienie: brak decyzji
+  w miesiąc od doręczenia wniosku = uwzględnienie w całości, art. 122a §2 KPA; braki
+  podania przesuwają początek terminu — art. 122c §2; zaświadczenie na wniosek — art. 122f)
   → organ odwoławczy: SKO (nie Policja!) — patrz `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-SKO.md`
 □ art. 48 — wymagania środowiskowe budowy i użytkowania strzelnic
   (rozporządzenie ministra klimatu w porozumieniu z ministrem środowiska)
   → hałas/emisje: `dr-09-budownictwo-srodowisko-energia-transport/modules/mod-POS-prawo-ochrony-srodowiska.md`
-□ art. 49 — strzelnice wyłączone spod stosowania przepisów ustawy
+□ art. 49 — strzelnice wojska, Policji i wymienionych służb wyłączone spod przepisów ROZDZIAŁU 4
+  (nie całej ustawy)
 ```
 
 ---
@@ -688,7 +702,7 @@ oba wątki równolegle — wynik sprawy wykroczeniowej nie wyczerpuje ryzyka.
 
 ```
 □ ✅ CZĘŚCIOWO ZAMKNIĘTE (F-92, 2026-08-19): kontrola nowelizacji po t.j.
-  2024.485 wykonana — DWIE nowelizacje potwierdzone (Dz.U. 2025 poz. 1795,
+  2024.485 wykonana — trzy nowelizacje (Dz.U. 2025 poz. 1795, Dz.U. 2026 poz. 1646 art. 5 — art. 3 pkt 2d,
   Dz.U. 2026 poz. 187 art. 137 zmieniający art. 15c ust. 1 pkt 1). Art. 137
   ustawy 2026.187 wchodzi w życie 19.05.2028 (treść wyżej);
   Dz.U. 2025 poz. 1795 art. 109 zmienił tylko nazwę przywołanej ustawy
@@ -699,7 +713,7 @@ oba wątki równolegle — wynik sprawy wykroczeniowej nie wyczerpuje ryzyka.
   chorobowych (art. 15 ust. 9), wzorcowy regulamin strzelnic (art. 46 ust. 3)
 □ Rozdz. 3 (art. 34-44a) — ROZWINIĘTY 2026-08-19 (F-92, sekcja 7a); pozostaje
   wyłącznie: art. 36-38 (przywóz os. fizycznych spoza kategorii uprzywilejowanych),
-  art. 39-40 pełna treść, art. 35 §2+ (transport publiczny), pełna procedura EKB
+  art. 39-40 pełna treść, rozporządzenie z art. 35 ust. 3 (transport publiczny), pełna procedura EKB
 □ Rozdz. 6 (art. 52-56) — nieopracowany
 □ Orzecznictwo: art. 15 ma 295, art. 18 — 290, art. 10 — 76 odnotowanych
   orzeczeń (lexlege). Sygnatury podane w tym module pochodzą ze źródeł

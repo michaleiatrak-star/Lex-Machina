@@ -72,13 +72,13 @@ WARUNKI (art. 7): przepływ nieprzerwany i szybki; postój/kotwiczenie tylko prz
 NIESZKODLIWY dopóki nie zagraża pokojowi, porządkowi publicznemu, bezpieczeństwu RP (art. 8).
 KATALOG DZIAŁAŃ SZKODLIWYCH (art. 9 pkt 1–12): m.in. groźba/użycie siły, ćwiczenia z bronią, wywiad,
                   starty/lądowania statków powietrznych, naruszenia celne/imigracyjne, umyślne zanieczyszczenie,
-                  rybołówstwo, badania/hydrografia, zakłócanie łączności, „wszelkie inne działania niezwiązane z przepływem".
+                  rybołówstwo, badania/hydrografia, zakłócanie łączności, „wszelkie inne działania niezwiązane bezpośrednio z przepływem".
 ```
 
 - Trasy przepływu, systemy rozgraniczenia ruchu — rozporządzenie ministra gospodarki morskiej w porozumieniu z MON (art. 10).
 - Obowiązek przestrzegania prawa polskiego i przepisów o zapobieganiu zderzeniom i ochronie środowiska (art. 11).
 - **Jurysdykcja karna** na obcym statku w przepływie — co do zasady **nie**, chyba że: skutki na terytorium RP, naruszenie porządku na morzu teryt., prośba kapitana/konsula, zwalczanie handlu narkotykami (art. 12 ust. 1); bez ograniczeń, gdy statek wypłynął z polskich wód wewn. (art. 12 ust. 2).
-- **Jurysdykcja cywilna**: zakaz zatrzymania statku dla czynności wobec osoby na statku; egzekucja/zajęcie tylko za zobowiązania powstałe w związku z przepływem przez polskie wody (art. 13).
+- **Jurysdykcja cywilna**: zakaz zatrzymania statku dla czynności wobec osoby na statku; egzekucja/zajęcie tylko za zobowiązania powstałe w związku z przepływem przez polskie wody (art. 13 ust. 1–2); ograniczenie egzekucji i zajęcia **nie działa**, gdy statek stoi na morzu terytorialnym albo płynie po opuszczeniu polskich wód wewnętrznych (ust. 3).
 
 ## 3. SZTUCZNE WYSPY, KONSTRUKCJE I URZĄDZENIA — W TYM MFW (art. 23–25, 27a–27t)
 
@@ -143,7 +143,7 @@ art. 66a reżim przejściowy dla PSZW opłaconych przed 1.06.2019 (15 lat; 3 lat
 ## 5. BADANIA, ZATOPIONE MATERIAŁY, WRAKI (art. 28–35b)
 
 - **Podmioty obce** (państwa, osoby, organizacje międzynarodowe): pozwolenie ministra gospodarki morskiej po uzgodnieniu z ministrami, MON, ABW i AW (art. 28 ust. 1); wniosek ≥ **3 mies.** przed badaniem, dla MFW ≥ **1 mies.**, pod rygorem pozostawienia bez rozpoznania (ust. 1c–1d); uzgodnienie 30 dni / dla MFW 14 dni (ust. 3, 3a); żywe zasoby — minister rybołówstwa (art. 32a). Obowiązki: udział polskich przedstawicieli, wyniki i dane w 6 mies. (art. 30); naruszenie = odmowa kolejnych pozwoleń (art. 30a); wstrzymanie / cofnięcie (art. 32).
-- **Podmioty polskie**: bez pozwolenia, **zgłoszenie dyrektorowi UM 14 dni przed** i po zakończeniu (art. 31 ust. 1); „polskie" tylko gdy informujący, wykonawca, armator i zlecający są polscy (ust. 1d); wykaz badań u dyrektora UM (ust. 1e–1j).
+- **Podmioty polskie**: bez pozwolenia z UOM, **zgłoszenie dyrektorowi UM 14 dni przed** i po zakończeniu (art. 31 ust. 1); wyniki i dane dla ministra w 6 mies. — jak podmioty obce (ust. 1a); ⛔ badania archeologiczne, połowy badawcze i badania dot. broni chemicznej — przepisy odrębne: o ochronie zabytków, rybołówstwie, konwencji o broni chemicznej (ust. 2–4); „polskie" tylko gdy informujący, wykonawca, armator i zlecający są polscy (ust. 1d); wykaz badań u dyrektora UM (ust. 1e–1j).
 - **Zatopione materiały niebezpieczne** (amunicja, broń chemiczna, wraki z paliwem): zgłoszenie do BHMW (art. 32c); neutralizacja — pozwolenie dyrektora UM (art. 32d); rejestr BHMW (art. 41ca).
 - **Nurkowanie na wraku**: pozwolenie dyrektora UM (art. 35a ust. 1), max 30 dni, jeden podmiot naraz (ust. 8–10); lista wraków wolnych od pozwolenia — zarządzenie (ust. 7); zakaz wydobywania przedmiotów (art. 35b ust. 2).
 - Kopaliny — prawo geologiczne i górnicze (art. 34).
@@ -226,7 +226,7 @@ OCENA:   co najmniej raz na 10 lat; zmiana w trybie przyjęcia (art. 37i).
 Kara pieniężna (art. 55–56c)      → ODWOŁANIE do ministra gosp. morskiej (art. 57 ust. 2) → WSA.
 Decyzje dyrektora UM (art. 43)    → odwołanie do ministra (KPA — nadzór z art. 38 ust. 2; ustawa nie reguluje odrębnie).
 Decyzje ministra w I instancji    → (PSZW w WSE, uzgodnienie art. 27, badania art. 28) — wniosek o ponowne
-                                    rozpatrzenie (KPA) → WSA. ⚠️ UOM tego nie stanowi — wynika z KPA.
+                                    rozpatrzenie (art. 127 § 3 KPA) albo od razu skarga do WSA (art. 52 § 3 PPSA). ⚠️ UOM tego nie stanowi — wynika z KPA.
 Postępowanie rozstrzygające (WSE) → bez KPA (art. 27f); unieważnienie z urzędu lub na wniosek w 14 dni (art. 27m ust. 1);
                                     od decyzji — wniosek o ponowne rozpatrzenie 14 dni (art. 27m ust. 2)
                                     → skarga do WSA w Warszawie (art. 27n); ⛔ inny tryb wyłączony (art. 27o);

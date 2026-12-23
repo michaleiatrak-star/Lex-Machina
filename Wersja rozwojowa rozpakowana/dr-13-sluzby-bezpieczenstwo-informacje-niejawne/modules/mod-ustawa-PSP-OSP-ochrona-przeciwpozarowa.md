@@ -29,7 +29,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - przepisy przejściowe,
 - właściwy organ i tryb zaskarżenia.
 
-Zakwaterowanie strażaków (rozdz. 8 „Zakwaterowanie strażaków Państwowej Straży Pożarnej”, art. 74–82a) w brzmieniu nadanym ustawą Dz.U. 2025 poz. 1366 (art. 4, z mocą od 1.07.2025): prawo do zakwaterowania od przyjęcia do służby do zwolnienia, w formach z art. 74 ust. 2 (przydział lokalu mieszkalnego, przydział kwatery tymczasowej, miejsce w internacie albo kwatera internatowa, świadczenie mieszkaniowe); dodane art. 74a–74c, 80a–80c, 81a, 82a; uchylone art. 77–81 i 83–84. Strażak, który otrzymał lokal albo kwaterę przed tą ustawą: przepisy przejściowe ustawy 2025/1366 (art. 12 i n.), nie t.j. — czytaj je w ELI DU/2025/1366. Inne zmiany w t.j. 2026/1473: art. 93 ust. 1 pkt 8 i art. 97g — świadczenie teleinformatyczne (Dz.U. 2026 poz. 252, od 3.04.2026); art. 37r ust. 3 i art. 37u ust. 1 (Dz.U. 2026 poz. 646, od 1.06.2026); art. 106 ust. 1a–1f — umowa i zwrot kosztów nauki strażaka (Dz.U. 2026 poz. 821, od 23.06.2026).
+Zakwaterowanie strażaków (rozdz. 8 „Zakwaterowanie strażaków Państwowej Straży Pożarnej”, art. 74–82a) w brzmieniu nadanym ustawą Dz.U. 2025 poz. 1366 (art. 4, z mocą od 1.07.2025; pkt 12 — od dnia następującego po ogłoszeniu): prawo do zakwaterowania na wniosek strażaka mianowanego, od przyjęcia do służby do zwolnienia (nie przysługuje m.in. temu, kto nabył przydzielony lokal od SP lub JST z bonifikatą, przed uzyskaniem kwalifikacji do zawodu strażak i w służbie kandydackiej — art. 74c; zob. też art. 74 ust. 11), w formach z art. 74 ust. 2 (przydział lokalu mieszkalnego, przydział kwatery tymczasowej, miejsce w internacie albo kwatera internatowa, świadczenie mieszkaniowe); dodane art. 74a–74c, 80a–80c, 81a, 82a; uchylone art. 77–81 i 83–84. Strażak, który otrzymał lokal albo kwaterę przed tą ustawą: przepisy przejściowe ustawy 2025/1366 (art. 12 i n.), nie t.j. — czytaj je w ELI DU/2025/1366. Inne zmiany w t.j. 2026/1473: art. 93 ust. 1 pkt 8 i art. 97g — świadczenie teleinformatyczne (Dz.U. 2026 poz. 252, od 3.04.2026); art. 37r ust. 3 i art. 37u ust. 1 (Dz.U. 2026 poz. 646, od 1.06.2026); art. 106 ust. 1a–1f — umowa i zwrot kosztów nauki strażaka (Dz.U. 2026 poz. 821, od 23.06.2026).
 
 ## 2. Zakres spraw
 - status prawny i zadania PSP (formacja zawodowa, umundurowana) vs OSP (stowarzyszenie w rozumieniu Prawa o stowarzyszeniach, Dz.U. 2020 poz. 2261)
@@ -41,7 +41,7 @@ Zakwaterowanie strażaków (rozdz. 8 „Zakwaterowanie strażaków Państwowej S
 - finansowanie PSP (rozdz. 2a ustawy o PSP) i OSP (rozdz. 4 ustawy o OSP)
 - majątek i likwidacja OSP (rozdz. 5 ustawy o OSP, w tym odesłanie do art. 38 Prawa o stowarzyszeniach)
 - relacje gmina - OSP (obowiązek zawarcia umowy, art. 7 ustawy o OSP)
-- czynności kontrolno-rozpoznawcze PSP wobec obiektów (rozdz. 4 ustawy o ochronie przeciwpożarowej)
+- czynności kontrolno-rozpoznawcze PSP wobec obiektów (rozdz. 4 ustawy o PSP, art. 23–27)
 - odpowiedzialność za naruszenie przepisów przeciwpożarowych (art. 3 ust. 2 ustawy o ochronie przeciwpożarowej — odsyła do innych przepisów: KW, Prawo budowlane, prawo administracyjne)
 
 ## 3. Intake
@@ -58,18 +58,18 @@ Ustal obowiązkowo:
 Stosuj ścieżkę zależną od typu sprawy:
 
 A. Dyscyplinarka strażaka PSP:
-przewinienie -> czynności sprawdzające -> wniosek rzecznika dyscyplinarnego -> komisja dyscyplinarna I instancji (rozprawa, 30 dni) -> odwołanie (7 dni od wpływu) -> odwoławcza komisja dyscyplinarna -> skarga do WSA (art. 124j) -> skarga kasacyjna do NSA
+przewinienie -> czynności sprawdzające -> wniosek rzecznika dyscyplinarnego -> komisja dyscyplinarna I instancji (rozprawa, 30 dni) -> odwołanie (termin wniesienia: pouczenie i KPK odpowiednio, art. 124n; por. art. 445 § 1 KPK — 14 dni) -> odwoławcza komisja dyscyplinarna (rozpoznaje w 7 dni od wpływu, art. 124f) -> skarga do WSA (art. 124j) -> skarga kasacyjna do NSA
 
 Wariant uproszczony: przewinienie mniejszej wagi -> kara upomnienia przez przełożonego dyscyplinarnego (do 3 miesięcy od powzięcia wiadomości, art. 118) -> odwołanie do komisji dyscyplinarnej (bez reformationis in peius) -> linia orzecznicza NSA/WSA potwierdza dopuszczalność skargi do sądu administracyjnego również na tym etapie.
 
 B. Obowiązki ppoż. właściciela obiektu:
-kontrola/czynność kontrolno-rozpoznawcza PSP -> protokół -> decyzja/nakaz usunięcia nieprawidłowości -> odwołanie w trybie KPA (o ile decyzja administracyjna) -> WSA/NSA — UWAGA: art. 7b ustawy o ochronie przeciwpożarowej wyłącza KPA dla dopuszczeń i opinii (nie dla wszystkich aktów!) — sprawdzaj każdorazowo charakter aktu.
+kontrola/czynność kontrolno-rozpoznawcza PSP -> protokół (zastrzeżenia przed podpisaniem, art. 23 ust. 14 ustawy o PSP) -> decyzja komendanta powiatowego (miejskiego) PSP (art. 26; wstrzymanie robót i zakaz eksploatacji są natychmiast wykonalne — ust. 2) -> odwołanie do komendanta wojewódzkiego PSP (art. 27, tryb KPA) -> WSA/NSA — UWAGA: art. 7b ustawy o ochronie przeciwpożarowej wyłącza KPA tylko dla dopuszczeń wyrobów (art. 7) i opinii o pojazdach (art. 7a), nie dla nakazów wobec obiektu.
 
 C. Świadczenia/wypadek strażaka ratownika OSP:
-zdarzenie -> zgłoszenie -> ustalenie prawa do świadczenia odszkodowawczego/renty (analogicznie do strażaków PSP, przez komendanta wojewódzkiego PSP jako organ wypłacający) -> odwołanie w trybie właściwym dla świadczenia
+zdarzenie -> zgłoszenie -> sprawdzenie ewidencji zdarzenia w Systemie Wspomagania Decyzji PSP (warunek z art. 13 ust. 1 i art. 14 ust. 1 ustawy o OSP) -> właściwy organ: jednorazowe odszkodowanie, odszkodowanie za mienie i rekompensata — komendant wojewódzki PSP (art. 13 ust. 4 i 6, art. 14 ust. 3); renta — tryb ustawy z 30.10.2002 o zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach (art. 13 ust. 5) -> odwołanie w trybie właściwym dla świadczenia
 
 D. Spory wewnątrz OSP (stowarzyszenie):
-uchwała organu OSP -> zaskarżenie w trybie Prawa o stowarzyszeniach i statutu OSP -> sąd rejestrowy (KRS) / sąd cywilny, NIE sąd administracyjny — status stowarzyszeniowy oznacza, że tryb administracyjny/dyscyplinarny państwowy NIE ma zastosowania do wewnętrznych sporów OSP, co jest częstym błędem kwalifikacyjnym.
+uchwała organu OSP -> środki ze statutu OSP; uchylenia uchwały na podstawie art. 29 ust. 1 pkt 2 Prawa o stowarzyszeniach może żądać tylko organ nadzorujący (starosta, art. 8 ust. 5 pkt 2) lub prokurator — członek może wnioskować do nich o wystąpienie albo iść drogą cywilną -> sąd, NIE sąd administracyjny — status stowarzyszeniowy oznacza, że tryb administracyjny/dyscyplinarny państwowy NIE ma zastosowania do wewnętrznych sporów OSP, co jest częstym błędem kwalifikacyjnym.
 
 W sprawach ppoż. zawsze rozważ równolegle:
 - odpowiedzialność wykroczeniową (Kodeks wykroczeń — DR-03, art. 3 ust. 2 ustawy o ochronie przeciwpożarowej odsyła do "innych przepisów"),
@@ -79,7 +79,7 @@ W sprawach ppoż. zawsze rozważ równolegle:
 
 ## 5. Warunki skuteczności
 Sprawdź:
-- termin (dyscyplinarny: 3 mies. upomnienie / 7 dni odwołanie / przedawnienie 1-2 lata; administracyjny: KPA ogólne, o ile stosowane),
+- termin (dyscyplinarny: 3 mies. upomnienie (termin przełożonego) / 7 dni na rozpoznanie odwołania przez komisję / przedawnienie 1-2 lata od czynu; administracyjny: KPA ogólne, o ile stosowane),
 - właściwość organu/sądu (komendant powiatowy vs wojewódzki vs Komendant Główny — zależnie od szczebla),
 - legitymację (strażak PSP / strażak ratownik OSP / obrońca / rzecznik dyscyplinarny / właściciel obiektu),
 - w postępowaniu dyscyplinarnym: prawo do obrońcy (strażak, adwokat lub radca prawny — art. 124a),
@@ -125,10 +125,10 @@ Przewiduj:
 ## 9. Strategia
 Priorytety:
 1. ustal precyzyjnie, KTÓREGO aktu i KTÓREGO statusu (PSP / OSP / właściciel obiektu) dotyczy sprawa — błąd na tym etapie rzutuje na całą dalszą kwalifikację,
-2. zabezpiecz termin i dowód doręczenia (szczególnie 7-dniowe terminy w postępowaniu dyscyplinarnym PSP),
+2. zabezpiecz termin i dowód doręczenia (w postępowaniu dyscyplinarnym PSP ustawa nie określa terminu wniesienia odwołania — ustal go z pouczenia i KPK, art. 124n),
 3. uzyskaj pełne akta postępowania dyscyplinarnego / kontroli ppoż.,
 4. oddziel zarzuty formalne od materialnych,
-5. dla strażaka OSP w sprawie świadczeniowej — ustal właściwego komendanta wojewódzkiego PSP jako organ wypłacający,
+5. dla strażaka OSP w sprawie świadczeniowej — ustal organ według rodzaju świadczenia: ekwiwalent — gmina (art. 15 ust. 2); świadczenie ratownicze — decyzja komendanta powiatowego (miejskiego) PSP, odwołanie do wojewódzkiego (art. 17 ust. 1 i 9); jednorazowe odszkodowanie, mienie, rekompensata — komendant wojewódzki PSP; renta — ustawa z 30.10.2002,
 6. dla sporu wewnątrz OSP — skieruj na właściwą drogę (stowarzyszeniowa/cywilna), nie administracyjną,
 7. oceń, czy korzystniejsze jest: uchylenie orzeczenia dyscyplinarnego, stwierdzenie przedawnienia, skarga do WSA, czy droga cywilna odszkodowawcza.
 
@@ -146,10 +146,10 @@ Oceń:
 - ryzyko błędnej kwalifikacji aktu (PSP/ochrona przeciwpożarowa/OSP pomylone — trzy różne Dz.U. tego samego dnia dla dwóch pierwszych aktów),
 - ryzyko przedawnienia dyscyplinarnego przeoczonego przez organ,
 - ryzyko niewłaściwej drogi sądowej (administracyjna zamiast cywilnej dla sporu OSP),
-- ryzyko spóźnienia (terminy 3 mies./7 dni są krótkie),
+- ryzyko spóźnienia (terminy odwołania i 30-dniowej skargi do WSA),
 - ryzyko braku legitymacji,
-- ryzyko kosztowe (koszty komisji dyscyplinarnej ponosi Skarb Państwa — art. 124g, ale koszty sądowoadministracyjne już nie),
-- ryzyko równoległych postępowań (dyscyplinarne + karne/wykroczeniowe za ten sam czyn — art. 116 ustawy o PSP: niezależność odpowiedzialności).
+- ryzyko kosztowe (koszty funkcjonowania komisji dyscyplinarnej ponosi Skarb Państwa, ale o kosztach postępowania orzeka komisja, a obrońcę z wyboru opłaca obwiniony — art. 124g ust. 1 i 1a, ale koszty sądowoadministracyjne już nie),
+- ryzyko równoległych postępowań (dyscyplinarne + karne/wykroczeniowe za ten sam czyn — art. 115 ust. 2 ustawy o PSP: niezależność odpowiedzialności; wyjątek art. 116 ust. 2 — wykroczenie popełnione w wykonaniu polecenia służbowego: tylko dyscyplinarna, chyba że umyślne).
 
 ## 12. Quality gate
 Przed odpowiedzią lub pismem zastosuj:
@@ -173,17 +173,21 @@ Ustawa o Państwowej Straży Pożarnej: Dz.U. 2026 poz. 1473 t.j. (ustawa z 24.0
   art. 37r, 37u, 67 ust. 2, 93 ust. 1 pkt 8, 97g, 105b, 105e (⏳ 1.01.2028), 106 ust. 1a–1f)
   Organy: Komendant Główny PSP -> komendant wojewódzki -> komendant powiatowy (miejski)
   Rozdz. 11 (art. 115-124n) — odpowiedzialność dyscyplinarna strażaków:
-    -> przedawnienie: 1 rok od czynu / 2 lata od wszczęcia postępowania (art. 119)
+    -> przedawnienie: 1 rok od czynu; jeżeli w tym roku wszczęto postępowanie — 2 lata OD CZYNU (art. 119 ust. 1);
+       czyn ze znamionami przestępstwa — nie wcześniej niż według KK (ust. 2)
     -> kara upomnienia (przewinienie mniejszej wagi): przełożony dyscyplinarny, do 3 mies.
        od powzięcia wiadomości (art. 118) — odwołanie do komisji dyscyplinarnej,
        zakaz reformationis in peius
     -> postępowanie I instancji: rozprawa, zakończenie w 30 dni (art. 124b)
-    -> odwołanie: 7 dni do rozpoznania przez odwoławczą komisję dyscyplinarną (art. 124f)
+    -> odwołanie: rozpoznanie przez odwoławczą komisję w 7 dni od wpływu (art. 124f); terminu WNIESIENIA ustawa nie
+       określa — pouczenie i KPK odpowiednio (art. 124n; por. art. 445 § 1 KPK: 14 dni od doręczenia z uzasadnieniem)
     -> skarga do sądu administracyjnego na orzeczenie kończące postępowanie w II instancji
        (art. 124j) — linia orzecznicza NSA (uchwała 7 sędziów) potwierdza dopuszczalność
        również dla trybu uproszczonego z art. 118
     -> KPK stosowany odpowiednio (art. 124n)
-    -> wznowienie na niekorzyść ukaranego: do 10 lat, gdy ujawniono przestępstwo (art. 124k i n.)
+    -> wznowienie na niekorzyść ukaranego: gdy umorzenie/orzeczenie zapadło wskutek przestępstwa ALBO gdy w ciągu 10 lat
+       wyjdą na jaw nowe okoliczności lub dowody; nie po ustaniu karalności czynu (art. 124k ust. 2 i 3b)
+    -> wznowienie na korzyść: 10 lat od uprawomocnienia; bez terminu przy wydaleniu ze służby (ust. 3 i 3a)
 
 Ustawa o ochronie przeciwpożarowej: Dz.U. 2025 poz. 188 t.j. (ustawa z 24.08.1991,
   obwieszczenie 5.02.2025) — WERYFIKUJ dalsze zmiany w ELI (RZĄD 1) przed cytowaniem
@@ -197,14 +201,15 @@ Ustawa o ochronie przeciwpożarowej: Dz.U. 2025 poz. 188 t.j. (ustawa z 24.08.19
     (zm. Dz.U. 2026 poz. 815, od 4.07.2026)
   UWAGA: ten sam dzień uchwalenia (24.08.1991) co ustawa o PSP, ale ODRĘBNY akt
      i odrębny Dz.U. — nie mylić numerów.
-  Art. 3-4 — obowiązki właściciela/zarządcy/użytkownika budynku, obiektu, terenu:
+  Art. 3-4 — obowiązki z art. 4 ust. 1 ciążą na WŁAŚCICIELU; zarządca lub użytkownik przejmuje je na podstawie umowy
+    cywilnoprawnej, a bez takiej umowy odpowiada faktycznie władający (art. 4 ust. 1a); zakres:
     wymagania techniczno-budowlane, urządzenia ppoż. i gaśnice, przeglądy/konserwacja,
     ewakuacja, przygotowanie do akcji ratowniczej, zapoznanie pracowników, plan postępowania
   Art. 3 ust. 2 — odpowiedzialność za naruszenie przepisów ppoż. "w trybie i na zasadach
     określonych w innych przepisach" -> odsyła do KW (DR-03), Prawa budowlanego (DR-09),
     prawa administracyjnego ogólnego — NIE zawiera własnego reżimu sankcyjnego
-  Art. 7b — wyłączenie KPA dla dopuszczeń i opinii (NIE dla wszystkich aktów — sprawdzaj
-    charakter konkretnego aktu przed przyjęciem trybu)
+  Art. 7b — wyłączenie KPA tylko dla dopuszczeń wyrobów (art. 7) i opinii o pojazdach (art. 7a);
+    decyzje wobec obiektów: art. 26-27 ustawy o PSP, tryb KPA
   KSRG (krajowy system ratowniczo-gaśniczy) — nadzór ministra właściwego ds. wewnętrznych
   Jednostki ochrony przeciwpożarowej (art. 15) — PSP, Wojskowa Ochrona Przeciwpożarowa, OSP i in.
 
@@ -219,13 +224,16 @@ Ustawa o ochotniczych strażach pożarnych (OSP): Dz.U. 2025 poz. 244 t.j. (usta
   Art. 5-6 — komendant powiatowy (miejski) prowadzi ewidencję sił/środków OSP;
     komendant wojewódzki zapewnia wsparcie
   Rozdz. 3 (art. 12-31) — świadczenia dla strażaków ratowników OSP: ekwiwalent pieniężny,
-    świadczenie ratownicze, odszkodowania/renty za wypadek — wypłacane przez komendanta
-    wojewódzkiego PSP na zasadach analogicznych do strażaków PSP (ustawa z 2014 r.
-    o świadczeniach odszkodowawczych — weryfikuj osobno w ELI (RZĄD 1))
+    świadczenie ratownicze, odszkodowania/renty za wypadek. Organy: ekwiwalent — stawkę ustala rada gminy,
+    wypłata z budżetu gminy (art. 15 ust. 2); świadczenie ratownicze — decyzja komendanta powiatowego (miejskiego) PSP,
+    odwołanie do wojewódzkiego, wypłaca organ emerytalny (art. 17 ust. 1, 9 i 10a pkt 2, art. 18 ust. 1); jednorazowe
+    odszkodowanie (ustawa z 4.04.2014), szkoda w mieniu i rekompensata — komendant wojewódzki PSP (art. 13 ust. 4 i 6,
+    art. 14 ust. 3); renta — ustawa z 30.10.2002 (art. 13 ust. 5)
   Rozdz. 4 (art. 32-34) — finansowanie: dotacje na wniosek OSP/związku OSP do Komendanta
     Głównego PSP za pośrednictwem komendanta powiatowego
   Rozdz. 5 (art. 35-36) — majątek i ewidencja; likwidacja OSP -> art. 38 Prawa
-    o stowarzyszeniach (NIE przepisy o PSP)
+    o stowarzyszeniach (NIE przepisy o PSP); wyposażenie ratownicze kupione przy udziale środków państwa lub JST
+    przechodzi na jednostkę ochrony ppoż. zabezpieczającą gminę (art. 36 ust. 2)
   Art. 31 — możliwość łączenia funkcji: wójt/burmistrz/radny może być członkiem władz OSP
   Młodzieżowe/dziecięce drużyny pożarnicze (art. 4) — osoby do 18 lat za zgodą opiekuna
 
