@@ -65,14 +65,14 @@ GENEZA I PODSTAWA: NOWY Rozdział 6c ustawy O rachunkowości —
     sprawozdawczości ZA lata 2026-2027 (POD warunkiem przedstawienia
     PRZYCZYN takiej decyzji)
 
-PROGI NOWE (PO ostatniej nowelizacji, wg pakietu OMNIBUS I) — ⭐⭐
-  Omnibus I ZASADNICZO ZAWĘZIŁ krąg PODMIOTÓW objętych obowiązkiem:
-  jednostki Z zatrudnieniem PRZEKRACZAJĄCYM 1000 osób ORAZ przychodami
-  NETTO ze sprzedaży PRZEKRACZAJĄCYMI 450 mln EURO (⚠️ [WYMAGA
-  DODATKOWEJ WERYFIKACJI] — TE liczby POCHODZĄ z JEDNEGO źródła
-  [pit.pl], NIE zostały POTWIERDZONE krzyżowo Z drugim NIEZALEŻNYM
-  źródłem W tej sesji — PRZED zastosowaniem W konkretnej sprawie,
-  zweryfikuj WPROST na gov.pl/web/finanse LUB bezpośrednio NA ISAP)
+PROGI OMNIBUS I W POLSCE — ZWOLNIENIE CZASOWE (art. 84a u.o.r., t.j. Dz.U. 2026 poz. 522): za
+  lata obrotowe rozpoczynające się od 1.01.2025 do 31.12.2026 jednostka MOŻE nie sporządzać
+  sprawozdawczości ZR, jeżeli w tym i poprzednim roku nie przekroczyła:
+  □ 1000 osób zatrudnienia LUB
+  □ 1 900 000 000 ZŁ przychodów netto ze sprzedaży (grupa: 1,9 mld zł po wyłączeniach
+    konsolidacyjnych albo 2,28 mld zł przed nimi)
+  Decyduje kierownik jednostki (ust. 3). Próg 450 mln EUR pochodzi z dyrektywy — dla lat od
+  2027 r. sprawdź jej wdrożenie w ELI
 
 TREŚĆ RAPORTU: sprawozdawczość ZR (zrównoważonego rozwoju) STANOWI
   CZĘŚĆ sprawozdania Z DZIAŁALNOŚCI jednostki (NIE odrębny, samodzielny

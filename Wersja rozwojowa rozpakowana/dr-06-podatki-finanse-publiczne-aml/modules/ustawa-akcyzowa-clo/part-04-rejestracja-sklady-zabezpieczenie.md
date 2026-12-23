@@ -57,13 +57,11 @@ FORMA: zgłoszenie PODPISUJE się kwalifikowanym PODPISEM elektronicznym,
   BRAKU podpisu elektronicznego)
 
 ⭐⭐⭐ KWALIFIKACJA KARNOSKARBOWA BRAKU REJESTRACJI (art. 56b § 2 KKS):
-  "Kto WBREW obowiązkom określonym w art. 16, art. 16b, art. 17 i
-  art. 19 ustawy AKCYZOWEJ NIE składa zgłoszenia rejestracyjnego,
-  zgłoszenia rejestracyjnego UPROSZCZONEGO, powiadomienia, zgłoszenia
-  o ZAPRZESTANIU prowadzenia działalności, ALBO nie zgłasza ZMIANY
-  danych W nich zawartych, ALBO składa JE po terminie LUB podaje W
-  nich dane NIEZGODNE ze stanem RZECZYWISTYM, PODLEGA karze grzywny
-  DO 120 stawek DZIENNYCH" — WYKROCZENIE/przestępstwo skarbowe,
+  kto wbrew obowiązkom z **art. 16, art. 16b i art. 19** ustawy AKCYZOWEJ (po zmianie — już bez
+  art. 17) nie dokonuje zgłoszenia rejestracyjnego, nie składa zgłoszenia uproszczonego lub
+  zgłoszenia o zaprzestaniu, nie zgłasza zmiany danych, robi to po terminie albo podaje dane
+  niezgodne ze stanem rzeczywistym, podlega karze grzywny DO 120 stawek DZIENNYCH —
+  PRZESTĘPSTWO skarbowe (nie wykroczenie),
   ⭐ ODRĘBNE od samego NIEZAPŁACENIA akcyzy — sama LUKA rejestracyjna
   jest SAMODZIELNYM czynem ZABRONIONYM
   ⭐⭐ CZYNNY ŻAL (art. 16 KKS): Ministerstwo Finansów WPROST wskazuje,

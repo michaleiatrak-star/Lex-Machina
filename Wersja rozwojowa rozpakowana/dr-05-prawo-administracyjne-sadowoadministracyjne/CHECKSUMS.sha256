@@ -2,7 +2,7 @@
 1b351f9e79edf0af44e26711bbe7cf549c496e55f6eda226db45c542f6e85bcd  ./MAPA-AKTOW.md
 921b37804f0718d7cbae987a4e44961ed3d50a6f4bfe5fdcca9238b40ef5c688  ./MAPA-POKRYCIA.md
 a808237feda76fe62f698fa05077021474124d22b033504d5c34a649534077fd  ./PORTABILITY-MANIFEST.md
-709db32b62b37955ceeab2f718234af00f0d8ff3fe1a3e26f0c479d9d86ec510  ./SKILL.md
+498a25d5b1da7d0d61238cff860f3d78506a2e2b853ef97f4117807b82abbe0d  ./SKILL.md
 0bab0af8ee91bed2ac118379757e02c6cc286b0167c71d0dcee545aaa66ea50a  ./WZORY-URZEDOWE.md
 baecf8aed4d2ca051e8212f1e45ad5dc19ad072d16f130d24009bd3e8404214b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -10,7 +10,7 @@ d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.
 4f686ff711698f825d8c1c5134ebcd34d92ff7ed6411338d41e6a4bf7a66c7f9  ./modules/kpa-tryby-nadzwyczajne/czesc-02-bezczynnosc-europejska-wspolpraca.md
 7f4e06a68e4a75c7cf74c88f5b3756986e655bcdae18f8ca0f67bf3e40b2ac6d  ./modules/kpa-tryby-nadzwyczajne/czesc-03-prokurator-kary-administracyjne.md
 935086919ce925f91078d469f4f7d295d356192f6dcea233a8a789b440cc93dc  ./modules/kpa-tryby-nadzwyczajne/czesc-04-uproszczone-wspoldzialanie.md
-478483a07968a5d66cd401942bfeeef538a66ba3b3cdb593ae67a0de8bd09e0a  ./modules/kpa-tryby-nadzwyczajne/czesc-05-wlasciwosc-organow.md
+775301c87098f23d8b6a8cc7ab1567d0e4b24caf941126b2ca4cec1eebcdeb3a  ./modules/kpa-tryby-nadzwyczajne/czesc-05-wlasciwosc-organow.md
 d365d9e0f0486abed5a31f46b28d0b827ded73fe460a7ab48f44dd76f7dc195b  ./modules/kpa-tryby-nadzwyczajne/czesc-06-skarga-wsa-dowody.md
 715177374c921e864fa9936457128e49ea7ccdb191da90d09aaa056d707b3c63  ./modules/kpa-tryby-nadzwyczajne/czesc-07-oplaty-koszty.md
 4f676d5c7e7adbf2229c2e6256d755a708ee3ebacc8e0016c9f903c879248a74  ./modules/kpa-tryby-nadzwyczajne/czesc-08-strategia-orzecznictwo-referencje.md
@@ -18,7 +18,7 @@ c6f6f0bae757c42dc483dafbb7656e49a418f64b15eac033e1559017ab7c944a  ./modules/mod-
 98d22f537a32d530b17487d6ded68ac3fa659a1b2697cba7ad721e541c89e79f  ./modules/mod-KPA-decyzja-i-odwolanie.md
 e412b4e5b2aa51c6f9be536c69328388d5fbdec7125a4e6e4d5899a570b3dd7b  ./modules/mod-KPA-mechanizmy-w-toku-sprawy.md
 cc04bfa6604cbdd1b364221697ded3be4edbc576cde947f5d92384b7d88ab610  ./modules/mod-KPA-postepowanie-administracyjne.md
-b87f9acbe9d5432fe809c25d6c2596a12acf5d804261cd151ab95d519122fd92  ./modules/mod-KPA-tryby-nadzwyczajne-i-strategia.md
+540be485593f993cc1818851d6fe68a47f64f9d7b553a8f11141f0d68a8c9cf4  ./modules/mod-KPA-tryby-nadzwyczajne-i-strategia.md
 ad0187ad8334f52251930c5dcb95641b92159c6efbe19970d73d2d862071c212  ./modules/mod-PPSA-orzeczenia-sadowe-rozdzial-10.md
 264d7f02090184639675fa3ce58ce44ae075b860755a707a50af45716d78c284  ./modules/mod-PPSA-posiedzenia-sadowe-rozdzial-7.md
 0c99006a8e747c4f7f329a86e55650d3fa709e92a09df42f551614bee9cec46b  ./modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md
@@ -40,4 +40,4 @@ a3bf783a083a7db58192780b6ebd04ce9692e771f61fa23e37d207742084798f  ./modules/mod-
 f6ea38fe7ec036dfde61390800a2170dbae2dc31de29f66494e299cb07706881  ./modules/mod-ustawa-wojewoda-administracja-rzadowa.md
 4a52d5caf523c96ccaa140e9d61036a78e2196b84dbb011788d473bc2ce1693b  ./modules/mod-ustawa-zaskarzanie-decyzji-wlasnosci.md
 c032aeb8e0a1a72fe66e88c3ef16690c228d347f2ac84d024eb8e74ff1af855e  ./modules/mod-ustawy-Eurodac-EES-systemy-UE-granica.md
-16937e5c1d2b6ad74930825ab1406a855c3129dc809dbe741d71ba05f2576fc9  ./references/CHANGELOG.md
+731a0ded58fdb2292bf39530f415cbe6f5b28833146aa6377b989aa94143dc81  ./references/CHANGELOG.md

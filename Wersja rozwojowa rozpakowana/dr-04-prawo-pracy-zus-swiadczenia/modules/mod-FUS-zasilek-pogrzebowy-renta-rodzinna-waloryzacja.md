@@ -12,8 +12,8 @@ temat zadeklarowany w innych modułach, ale bez rzeczywistej treści],
 waloryzacja [88-94, temat aktualny co roku].)
 
 > ⛔ HARDGATE — zweryfikuj aktualny t.j. na ISAP przed użyciem w piśmie.
-> Akt bazowy: ustawa o emeryturach i rentach z FUS, Dz.U. 2025 poz.
-> 1749 t.j. ⚠️ Kwoty ŚWIADCZEŃ zmieniają się co roku (waloryzacja +
+> Akt bazowy: ustawa o emeryturach i rentach z FUS, Dz.U. 2026 poz.
+> 1533 t.j. ⚠️ Kwoty ŚWIADCZEŃ zmieniają się co roku (waloryzacja +
 > nowelizacje) — ZAWSZE zweryfikuj aktualną kwotę przed użyciem w piśmie,
 > nie polegaj na kwotach z tego modułu dłużej niż kilka tygodni.
 
@@ -78,11 +78,9 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
 
 ⭐ PROCEDURA: wniosek Z-12 (PUE/eZUS, osobiście, pocztą, lub przez
   ZAKŁAD POGRZEBOWY z upoważnieniem do wypłaty na jego konto). ZUS
-  wypłaca NIEZWŁOCZNIE, NIE PÓŹNIEJ niż w terminie 30 DNI od
-  wyjaśnienia OSTATNIEJ niezbędnej okoliczności (⚠️ część źródeł z
-  2026 r. wskazuje SKRÓCONY termin 14 dni po nowelizacji — NIEPEWNE,
-  wymaga potwierdzenia dokładnego brzmienia w ISAP przed powołaniem w
-  piśmie)
+  wydaje decyzję (jeśli jest potrzebna) w ciągu **14 DNI** od wyjaśnienia
+  ostatniej niezbędnej okoliczności — art. 118 ust. 1b, przepis szczególny
+  wobec ogólnych 30 dni z ust. 1
 ```
 
 ---
@@ -108,11 +106,11 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
   4) RODZICE (⭐ za rodziców UWAŻA SIĘ RÓWNIEŻ ojczyma/macochę oraz
      osoby PRZYSPOSABIAJĄCE)
 
-⭐⭐ ART. 68 i n. — SZCZEGÓŁOWE PRZESŁANKI dla dzieci: prawo do renty
-  DO UKOŃCZENIA 16 lat (LUB 25 lat, jeśli się UCZĄ — ⚠️ dokładny
-  mechanizm graniczny NIE w pełni zweryfikowany w tej sesji) LUB BEZ
-  WZGLĘDU na wiek, jeśli stały się CAŁKOWICIE niezdolne do pracy oraz
-  do samodzielnej egzystencji PRZED ukończeniem wieku granicznego
+⭐⭐ ART. 68 — SZCZEGÓŁOWE PRZESŁANKI dla dzieci: (1) do ukończenia 16 lat;
+  (2) przy nauce w szkole — do jej ukończenia, najdłużej do 25 lat, a gdy 25 lat
+  mija na ostatnim roku studiów — do końca tego roku (ust. 2); (3) bez względu
+  na wiek przy całkowitej niezdolności do pracy (także bez niezdolności do
+  samodzielnej egzystencji) powstałej w tych okresach
 
 ⭐⭐ ART. 69 — WARUNKI DODATKOWE dla wnuków/rodzeństwa/innych dzieci
   przyjętych na wychowanie (pkt 2 wyżej): MUSZĄ być SPEŁNIONE ŁĄCZNIE
@@ -154,7 +152,8 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
   do WŁASNEGO świadczenia (emerytura/renta) MOGĄ, od 1 LIPCA 2025,
   WYBRAĆ wypłatę W ZBIEGU zamiast tylko jednego, korzystniejszego
   świadczenia (jak dotychczas): **100% JEDNEGO świadczenia + 15%
-  DRUGIEGO** (wybór, które świadczenie w 100%, należy do uprawnionego)
+  DRUGIEGO do 31.12.2026 r., a od 1.01.2027 r. — 25%** (ustawa Dz.U. 2024 poz. 1243;
+  wybór, które świadczenie w 100%, należy do uprawnionego)
   ⭐⭐ LIMIT: suma świadczeń wypłacanych W ZBIEGU NIE MOŻE przekroczyć
   **3-KROTNOŚCI najniższej emerytury** (kwota zmienna, waloryzowana
   1 marca — na 1.03.2025 limit wynosił 5636,73 zł)
@@ -197,14 +196,8 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
 ⭐ ART. 94 §1 — PUBLIKACJA: wskaźniki cen OGŁASZA w formie KOMUNIKATU
   w "Monitorze Polskim" PREZES GŁÓWNEGO URZĘDU STATYSTYCZNEGO
 
-⚠️ ZMIANA LEGISLACYJNA W TOKU (⚠️ ŚLEDZIĆ — NIE jeszcze uchwalona w
-  chwili tej naprawy): projekt PREZYDENTA Karola Nawrockiego (art. 94a)
-  wprowadzający GWARANTOWANĄ MINIMALNĄ KWOTĘ podwyższenia przy
-  waloryzacji (150 zł, sama podlegająca corocznej waloryzacji) — JEŻELI
-  wyliczona kwota podwyższenia z waloryzacji procentowej jest NIŻSZA od
-  kwoty minimalnej, RÓŻNICĘ SIĘ UZUPEŁNIA. Planowane zastosowanie: OD
-  waloryzacji 1.03.2027 — ⚠️ STATUS: PROJEKT, nie ustawa — zweryfikować
-  aktualny stan procesu legislacyjnego przed powołaniem w piśmie
+⚠️ PROJEKT PREZYDENTA (minimalna kwota podwyższenia 150 zł, projektowany art. 94a): na
+  2026-12-23 brak art. 94a w tekście jednolitym i w zmianach po nim — nie powołuj jako prawa
 ```
 
 ---
@@ -228,11 +221,7 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
 ---
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
-- Dokładny mechanizm granicy wieku dla dzieci (16 vs 25 lat przy nauce)
-  w art. 68 — potwierdzić precyzyjne brzmienie.
-- Dokładny numer artykułu i pełna treść przepisu o 12-miesięcznym
-  terminie zasiłku pogrzebowego (praktyka wskazuje art. 81, nie
-  zweryfikowano wprost w ISAP).
+- [zamknięte 2026-12-23] art. 68 i art. 81 ustawy odczytane w ELI.
 - Renta z tytułu niezdolności do pracy (Rozdział 1, art. 57-64) —
   odrębna instytucja, całkowicie poza zakresem tej naprawy.
 - Status projektu ustawy Prezydenta (art. 94a, minimalna kwota

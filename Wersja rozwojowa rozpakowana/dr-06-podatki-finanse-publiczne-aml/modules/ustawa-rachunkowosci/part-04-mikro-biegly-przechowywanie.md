@@ -18,12 +18,9 @@
 DOTYCZY WIĘKSZOŚCI małych spółek z o.o. w Polsce)
 
 ```
-⚠️⚠️ WAŻNA DATA GRANICZNA: OD 1.01.2025 R. obowiązują ZMIENIONE
-  definicje jednostki mikro/małej (nowelizacja, Dz.U. 2024 poz.
-  1863) — stosowane PIERWSZY RAZ do sprawozdań ZA rok obrotowy
-  ROZPOCZYNAJĄCY SIĘ PO 31.12.2023 R. — SPRAWDŹ, KTÓREGO roku
-  obrotowego dotyczy KONKRETNA sprawa, PRZED zastosowaniem PONIŻSZYCH,
-  AKTUALNYCH progów
+⚠️⚠️ DATY GRANICZNE (Dz.U. 2024 poz. 1863): nowe definicje i progi jednostki mikro/małej
+  stosuje się PIERWSZY RAZ do sprawozdań za rok obrotowy ROZPOCZYNAJĄCY SIĘ PO 31.12.2023 R.;
+  progi obowiązkowego BADANIA (sekcja 4d) — dopiero do roku rozpoczynającego się PO 31.12.2024 R.
 
 ⭐⭐ JEDNOSTKA MIKRO (art. 3 ust. 1a): jednostka, KTÓRA W ROKU
   OBROTOWYM (za KTÓRY sporządza sprawozdanie) ORAZ W ROKU
@@ -113,41 +110,30 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika —
 BEZPOŚREDNIO POWIĄZANE z progiem z sekcji 4a, art. 45 ust. 3)
 
 ```
-⭐⭐⭐ AKTUALNE PROGI (art. 64 ust. 1 pkt 4, PO nowelizacji GRUDNIOWEJ
-  — DLA jednostek "POZOSTAŁYCH", spoza katalogu z pkt 1-3) — obowiązek
-  BADANIA powstaje PO PRZEKROCZENIU CO NAJMNIEJ 2 Z 3 progów:
-  → **2 500 000 EUR** — suma AKTYWÓW bilansu
-  → **5 000 000 EUR** — przychody NETTO ze sprzedaży TOWARÓW i
-    produktów ORAZ operacji FINANSOWYCH
-  → **50 OSÓB** — średnioroczne zatrudnienie W przeliczeniu NA
-    pełne etaty
+⭐⭐⭐ AKTUALNE PROGI (art. 64 ust. 1 pkt 4 — jednostki "POZOSTAŁE", spoza katalogu pkt 1–3):
+  badaniu podlega sprawozdanie, jeżeli w POPRZEDZAJĄCYM roku obrotowym jednostka spełniła
+  CO NAJMNIEJ 2 Z 3 warunków:
+  → **50 OSÓB** — średnioroczne zatrudnienie w przeliczeniu na pełne etaty
+  → **3 125 000 EUR** — suma aktywów bilansu na koniec roku
+  → **6 250 000 EUR** — przychody netto ze sprzedaży towarów i produktów (bez operacji
+    finansowych)
 
-⚠️⚠️ WAŻNA DATA GRANICZNA: TE progi ZMIENIŁY SIĘ nowelizacją Z
-  GRUDNIA (dla sprawozdań ZA rok obrotowy ZAKOŃCZONY PO 31.12.2024)
-  — DO KOŃCA 2024 R. obowiązywały INNE, STARSZE progi z tego samego
-  art. 64 ust. 1 pkt 4 — ⭐ SPRAWDŹ, KTÓREGO roku obrotowego DOTYCZY
-  KONKRETNA sprawa PRZED zastosowaniem powyższych, AKTUALNYCH wartości
+⚠️⚠️ KTÓRE PROGI: powyższe — do roku obrotowego rozpoczynającego się PO 31.12.2024 R. (Dz.U.
+  2024 poz. 1863). Do lat wcześniejszych: 2 500 000 / 5 000 000 EUR, a przychody obejmowały też
+  operacje finansowe. ⛔ Nie myl z progiem 2 500 000 EUR z art. 2 — to próg PEŁNYCH KSIĄG
 
-⭐⭐ MECHANIZM PRZELICZANIA WALUTOWEGO: progi WYRAŻONE W euro
-  PRZELICZA SIĘ na PLN wg ŚREDNIEGO kursu OGŁOSZONEGO przez NBP NA
-  OSTATNI DZIEŃ BILANSOWY roku POPRZEDZAJĄCEGO (nie roku, ZA KTÓRY
-  ustala się obowiązek) — PRZYKŁAD z praktyki: dla USTALENIA
-  obowiązku badania ZA 2026 R. — ANALIZUJE SIĘ dane FINANSOWE za
-  2025 R., a progi PRZELICZA się wg kursu NBP Z 31.12.2025 R. (ok.
-  4,2267 zł/euro) — ⚠️ NIEWŁAŚCIWE zastosowanie kursu TO CZĘSTY
-  BŁĄD, który MOŻE PROWADZIĆ do PRZEOCZENIA momentu wejścia W
-  ustawowy obowiązek audytu
-  → PRZYKŁAD HISTORYCZNY (za 2024 rok, kurs 31.12.2023 = 4,3480
-    zł/euro): 2 500 000 EUR = 10 870 000 ZŁ; 5 000 000 EUR =
-    21 740 000 ZŁ — ⭐ ILUSTRUJE, JAK ZMIENNE mogą być KWOTY W ZŁ
-    ROK DO ROKU, mimo TEGO SAMEGO progu W EURO
+⭐⭐ PRZELICZANIE: średni kurs NBP na DZIEŃ BILANSOWY (art. 3 ust. 2) — czyli kurs z końca roku,
+  którego dane się bada. PRZYKŁAD: obowiązek badania za 2026 r. → dane za 2025 r. i kurs NBP z
+  31.12.2025 r. (ok. 4,2267 zł/euro): 3 125 000 EUR ≈ 13 208 000 ZŁ; 6 250 000 EUR ≈
+  26 417 000 ZŁ. Próg pełnych ksiąg przelicza się inaczej — kurs z pierwszego dnia roboczego
+  października (art. 3 ust. 3)
 
 ⭐⭐ RÓWNOLEGŁA ŚCIEŻKA — jednostki OBOWIĄZANE NIEZALEŻNIE OD PROGÓW
-  (art. 64 ust. 1 pkt 1-3): SZEROKI katalog PODMIOTÓW (⚠️ NIE W
-  PEŁNI zweryfikowany w tej sesji, WYMAGA sprawdzenia na ISAP —
-  ORIENTACYJNIE obejmuje m.in. banki, zakłady UBEZPIECZEŃ, jednostki
-  działające NA podstawie przepisów O obrocie PAPIERAMI
-  wartościowymi/funduszami INWESTYCYJNYMI) — ⭐ CIEKAWY, MNIEJ
+  (art. 64 ust. 1 pkt 1–3): banki krajowe, oddziały banków i instytucji kredytowych, zakłady
+  ubezpieczeń i reasekuracji, SKOK, jednostki działające na podstawie przepisów o obrocie
+  papierami wartościowymi, finansowaniu społecznościowym i funduszach inwestycyjnych, fundusze
+  emerytalne, krajowe instytucje płatnicze i instytucje pieniądza elektronicznego oraz
+  **SPÓŁKI AKCYJNE** (poza spółkami w organizacji na dzień bilansowy) — ⭐ CIEKAWY, MNIEJ
   OCZYWISTY PRZYPADEK: RÓWNIEŻ jednostki, KTÓRE DLA CELÓW
   PODATKOWYCH WYBRAŁY BILANSOWĄ METODĘ ustalania RÓŻNIC KURSOWYCH
   (na podstawie art. 14b ust. 2 ustawy o PIT LUB art. 9b ust. 1 pkt

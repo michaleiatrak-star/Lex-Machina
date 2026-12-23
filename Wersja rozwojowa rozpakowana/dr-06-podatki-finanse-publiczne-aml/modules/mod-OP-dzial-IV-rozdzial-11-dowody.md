@@ -112,8 +112,7 @@ definicje-podatkowe.md`. TEN moduł wypełnia etap DOWODOWY.
   organy władzy PUBLICZNEJ — stanowią DOWÓD tego, co ZOSTAŁO w nich
   URZĘDOWO STWIERDZONE (⭐ domniemanie PRAWDZIWOŚCI treści — analogicznie
   do dokumentów urzędowych w KPC, ale odrębna podstawa prawna)
-  ⚠️ dokładne warunki obalenia tego domniemania — NIE zweryfikowane
-  szczegółowo w tej sesji, punkt startowy
+  §3: dopuszczalny jest DOWÓD PRZECIWKO dokumentowi urzędowemu
 ```
 
 ---
@@ -141,11 +140,11 @@ przepis tego modułu
 
 ⭐⭐⭐ ART. 193 §4 — SKUTEK NIERZETELNOŚCI/WADLIWOŚCI: organ podatkowy
   NIE UZNAJE za DOWÓD [w rozumieniu §1] ksiąg podatkowych, które są
-  PROWADZONE NIERZETELNIE LUB [⚠️ dokładna dalsza treść przepisu — w
-  jakim zakresie wadliwe księgi tracą moc dowodową — NIE zweryfikowana
-  w pełni w tej sesji, punkt startowy — ALE z ustalonej praktyki:
-  wadliwość formalna NIE zawsze dyskwalifikuje całość ksiąg, w
-  przeciwieństwie do nierzetelności]
+  PROWADZONE NIERZETELNIE LUB W SPOSÓB WADLIWY
+  §5 — WYJĄTEK: wadliwe księgi są jednak dowodem, jeżeli wady NIE MAJĄ ISTOTNEGO ZNACZENIA
+  §6–8 — organ wskazuje w PROTOKOLE BADANIA KSIĄG, za jaki okres i w jakiej części ich nie
+    uznaje; strona ma **14 DNI** od doręczenia odpisu na ZASTRZEŻENIA z dowodami. ⭐ Brak
+    protokołu lub pominięcie zastrzeżeń to samodzielny zarzut procesowy
 
 ⭐⭐⭐ ROZKŁAD CIĘŻARU OBALENIA DOMNIEMANIA (⭐⭐ KLUCZOWA zasada
   praktyczna, potwierdzona orzecznictwem NSA): organ podatkowy, UZNAJĄC
@@ -210,8 +209,7 @@ mechanizmu rozkładu ciężaru dowodu w oparciu o powyższe artykuły)
   najczęstsza forma weryfikacji deklaracji.
 - Dział VI — kontrola podatkowa (art. 281-292) — nadal zero treści,
   pierwszy kontakt podatnika z organem.
-- Dokładny zakres art. 193 §4 (jakie konkretnie wady dyskwalifikują
-  księgi w całości vs częściowo).
+- [zamknięte 2026-12-23] art. 193 § 4–8 odczytany w ELI.
 - Dokładna podstawa prawna szczególnej mocy dowodowej deklaracji
   podatkowych jako trzeciego "domniemanego" środka dowodowego.
 - Rozprawa (art. 200a-200d) — nowszy element proceduralny, nie zbadany.

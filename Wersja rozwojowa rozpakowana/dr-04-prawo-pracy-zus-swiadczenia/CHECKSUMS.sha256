@@ -2,13 +2,13 @@
 a355cfb534c5a10ce65f566eb37b2855e79dfefb75c9379c016bf2c3ac3d9a60  ./MAPA-AKTOW.md
 84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-b8cd044f2d5cae444f3a1d9beb460ae7a60bbd3b65412f763fa7d97af9a88c5a  ./SKILL.md
+5fcee27fd18595bc2baa06d981c7557d4cc8bf539197c3f54ffcb759b4588efe  ./SKILL.md
 c8231c96ec0e743715e453ea205a5d1ec694476c5337b62f642263de18e9da89  ./WZORY-URZEDOWE.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
 5ecfc54fdbb85a5cec63c76b942afc3053fdd9b2fc4034b250b46c1a39f3ee57  ./modules/mod-BHP-ogolne-oswietlenie-monitory.md
 6698fd057cf1d1d3360b7c5e3a28757ca9cbd1718aa31bdabf65d4e7849ca7c9  ./modules/mod-FUS-uzupelnienie-pokrycia-2026.md
-079186eb39ca25dd4e2433c2bd1094ecab1d7ca7717371c5bc0e76fbfe5c816f  ./modules/mod-FUS-zasilek-pogrzebowy-renta-rodzinna-waloryzacja.md
+336ec698ba26c753989b042ece6dd443fcbfaa6fde40eea951009b09cf9506a9  ./modules/mod-FUS-zasilek-pogrzebowy-renta-rodzinna-waloryzacja.md
 b1c9dbe41bd3f64fa80fe7da1fcafec80fa26f3760e2d78dca9accc1a49f6799  ./modules/mod-KP-current-state-COV.md
 fc51769f930bba5d17deab1f9fd9aec0e245ebcde2f40d1b3b9e4da32d61c617  ./modules/mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc.md
 58e5413dec0735191f55d205d06ef5bb8bbb341764f1a523ef936ae97921019c  ./modules/mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie.md
@@ -63,5 +63,5 @@ cfbfe4a05fad7ae1e19d17e4af0f0dd86cd182e4fc822ddb7bbb9ce8ff0c6a63  ./modules/mod-
 29fcd75a01f0df83e8309fb26a70aa122a9c5361addd1e462dc8f0d6018d0397  ./modules/mod-ustawa-zwolnienia-grupowe.md
 c95ea04141ba265ccf3764dfdd866d4644f9db00b190d5fbf46c97d57ad7c879  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 ffffe23cc6a344db5b4ef0de847e37bdf54533483a239a937545b90272872b97  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-1ea9a6e67c0553598eaa405d00ecf6e75275950f81fe9b15c8257b103bb5b22f  ./references/CHANGELOG.md
+73d1f194aa8cd28b9a0332f665133e3fd3d900cd43619ff2200d24c0d04c525b  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md

@@ -25,14 +25,12 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
   napędowy = pełna, wysoka stawka) — TA różnica jest GŁÓWNYM
   MOTOREM oszustw akcyzowych w tym obszarze
 
-⭐ RZĄD WIELKOŚCI RÓŻNICY (orientacyjny, ⚠️ WERYFIKUJ aktualne
-  stawki — źródła miały różne daty):
-  → Olej napędowy (pełna stawka, cel napędowy): ok. 1048-1458 zł/
-    1000 l (akcyza + opłata paliwowa łącznie, wg MF)
-  → Olej napędowy PRZEZNACZONY do celów OPAŁOWYCH (zabarwiony na
-    CZERWONO + oznaczony znacznikiem): TYLKO 232,00 zł/1000 l
-  → RÓŻNICA: olej "opałowy" jest OK. 4-6 RAZY TAŃSZY niż olej do
-    napędu — STĄD silna pokusa nadużycia
+⭐ RZĄD WIELKOŚCI RÓŻNICY (art. 89 ust. 1, t.j. Dz.U. 2026 poz. 412; ⚠️ przed cytowaniem
+  sprawdź zmiany po t.j. i obniżki czasowe):
+  → Olej napędowy (cel napędowy): 1160 zł/1000 l akcyzy, do tego OPŁATA PALIWOWA
+  → Olej napędowy PRZEZNACZONY do celów OPAŁOWYCH (zabarwiony na CZERWONO i oznaczony
+    znacznikiem): 232 zł/1000 l; oleje opałowe o gęstości ≥ 890 kg/m³: 69 zł/1000 kg
+  → sama akcyza jest 5 RAZY NIŻSZA — STĄD silna pokusa nadużycia
 
 ⭐⭐ MECHANIZM ZNAKOWANIA I BARWIENIA (art. 90 ustawy akcyzowej) —
   GŁÓWNE narzędzie zapobiegawcze:
@@ -51,24 +49,23 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
   → WIZUALNIE: dodatkowo barwienie na CZERWONO dla łatwej
     identyfikacji "na oko" (obok NIEWIDOCZNEGO znacznika chemicznego)
 
-⭐⭐ DRUGI FILAR — MECHANIZM OŚWIADCZEŃ (dla obrotu olejem opałowym):
-  → SPRZEDAWCA MUSI uzyskać od NABYWCY pisemne OŚWIADCZENIE o
-    przeznaczeniu oleju NA CELE OPAŁOWE — z danymi
-    UMOŻLIWIAJĄCYMI IDENTYFIKACJĘ nabywcy (⭐ TK potwierdził
-    KONSTYTUCYJNOŚĆ tego wymogu — sam fakt otrzymania oświadczenia
-    NIEUMOŻLIWIAJĄCEGO identyfikacji nabywcy = TAK, jakby
-    oświadczenia W OGÓLE nie było)
-  → SPRZEDAWCA MUSI dołączyć oświadczenie do dokumentów ORAZ
-    złożyć MIESIĘCZNE zestawienie zebranych oświadczeń do organu
-    podatkowego
+⭐⭐ DRUGI FILAR — OŚWIADCZENIE W ZGŁOSZENIU SENT (art. 89 ust. 5–5d):
+  → preferencyjna stawka zależy łącznie od tego, że: (1) nabywca jest pośredniczącym albo
+    zużywającym podmiotem olejowym, (2) sprzedawca dokonał zgłoszenia w systemie monitorowania
+    (ustawa z 9.03.2017), (3) nabywca oświadczył, że zużyje albo sprzeda wyrób do celów
+    opałowych — treść oświadczenia podaje ustawa, (4) nabywca uzupełnił zgłoszenie o to
+    oświadczenie
+  → drobna sprzedaż detaliczna (opakowania do 30 kg / 30 l, jednorazowo do 100 kg / 100 l):
+    rejestr nabywców (art. 138ta) i faktura z klauzulą o przeznaczeniu (ust. 5a)
+  → dawny model „papierowe oświadczenie + miesięczne zestawienie” stosuj tylko do zdarzeń
+    sprzed zmiany przepisów — ustal brzmienie na datę sprzedaży
 
 ⭐⭐⭐ SANKCJE — DWUTOROWE, RÓŻNI ADRESACI (KLUCZOWE rozróżnienie):
 
   (A) SANKCYJNA STAWKA AKCYZY (odpowiedzialność PODATKOWA,
       NIEZALEŻNIE od winy):
-      → **1822,00 zł/1000 litrów** (⚠️ dla olejów o gęstości ≥890
-        kg/m³ w 15°C — STAWKA MOŻE różnić się dla innych parametrów,
-        weryfikuj przed cytowaniem) — TA sankcyjna stawka jest
+      → **1822,00 zł/1000 litrów**, a gdy gęstość w 15°C jest równa lub wyższa od 890 kg/m³ —
+        **2047,00 zł/1000 kilogramów** (art. 89 ust. 4 pkt 1) — TA sankcyjna stawka jest
         WYŻSZA nawet niż zwykła, PEŁNA stawka na olej napędowy!
       → ZASTOSOWANIE: (a) gdy olej NIE SPEŁNIA wymogów znakowania/
         barwienia, LUB (b) gdy SPRZEDAWCA nie posiada PRAWIDŁOWYCH
@@ -79,7 +76,7 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
         żadnego urządzenia grzewczego) wykorzystał go JAKO paliwo
         silnikowe — sankcyjna stawka 1822 zł/1000 l ZASTOSOWANA
 
-  (B) ODPOWIEDZIALNOŚĆ KARNA SKARBOWA (KKS, art. 65 ust. 1a — dla
+  (B) ODPOWIEDZIALNOŚĆ KARNA SKARBOWA (**art. 73a KKS** — zmiana przeznaczenia wyrobu; dla
       NABYWCY, GDY sprzedawca dopełnił WSZYSTKICH formalności):
       → KARA: grzywna DO 720 STAWEK DZIENNYCH, ALBO pozbawienie
         wolności DO 2 LAT, ALBO OBIE kary ŁĄCZNIE

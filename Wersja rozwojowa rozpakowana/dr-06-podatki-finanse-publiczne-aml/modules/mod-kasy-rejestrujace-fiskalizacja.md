@@ -114,8 +114,9 @@ WARUNKI SZCZEGÓŁOWE (§ 3 rozporządzenia):
   SZCZEGÓŁOWO W TEJ SESJI] pełna LISTA pozycji załącznika — patrz
   BEZPOŚREDNIO na ISAP LUB gofin.pl/lexlege.pl PRZY konkretnej sprawie
   — ZMIANY w 2024 r. objęły m.in. PRZEŁOŻENIE dotychczasowych symboli
-  PKWiU na kody CN, oraz DALSZE modyfikacje wprowadzone rozporządzeniem
-  Z 2026 poz. 420)
+  PKWiU na kody CN; zmiana 2026 poz. 420 (od 31.03.2026): nowe brzmienie poz. 38 — parkingi
+  pracodawcy oraz spółdzielni i wspólnot, i nowa poz. 59 — automaty na bilon bez stałego
+  zasilania elektrycznego)
 
 ⭐ PRZYKŁAD SZCZEGÓLNEGO WYŁĄCZENIA: dostawa WĘGLA, brykietów i
   podobnych PALIW stałych wytwarzanych Z węgla/węgla BRUNATNEGO/
@@ -189,19 +190,13 @@ OBOWIĄZEK TERMINALA PŁATNICZEGO: art. 19a ustawy z 6.03.2018 r. —
   ⚠️ [ZAKRES NIEOPRACOWANY SZCZEGÓŁOWO] dokładne WARUNKI i wyjątki
   od TEGO obowiązku wymagają POGŁĘBIENIA przy konkretnej sprawie
 
-PARAGON Z NIP JAKO FAKTURA UPROSZCZONA: art. 106e ust. 5 pkt 3
-  ustawy o VAT — PARAGON fiskalny Z NIP nabywcy DO kwoty 450 zł
-  (BRUTTO) TRAKTOWANY jest jako FAKTURA uproszczona — ⭐ POWIĄZANIE
-  z mod-VAT-transakcje-fakturowanie.md (SPRAWDŹ, czy TAMTEN moduł
-  omawia FAKTURY uproszczone szczegółowo — jeśli NIE, rozważ
-  uzupełnienie PRZY przyszłej sesji)
+PARAGON Z NIP JAKO FAKTURA: art. 106e ust. 5 pkt 3 ustawy o VAT — paragon z NIP nabywcy do
+  450 zł brutto traktowany jest jak faktura
 
-RELACJA Z KSEF: taxmachine.pl SYGNALIZUJE relację KAS fiskalnych Z
-  Krajowym Systemem e-Faktur — ⚠️ [ZAKRES NIEOPRACOWANY SZCZEGÓŁOWO
-  W TEJ SESJI] dokładny MECHANIZM WSPÓŁISTNIENIA obu systemów
-  (KIEDY kasa fiskalna WYSTARCZA, kiedy WYMAGANA jest RÓWNIEŻ faktura
-  w KSeF) wymaga POGŁĘBIENIA — patrz moduły VAT DLA ogólnego kontekstu
-  KSeF
+RELACJA Z KSEF — ZMIANA OD 1.01.2027: podatnicy obowiązani do faktur ustrukturyzowanych mogą
+  tylko DO 31.12.2026 r. wystawiać faktury z kasy rejestrującej i paragony z NIP uznane za
+  faktury (art. 145n ust. 1 VAT). Od 1.01.2027 r. także rozporządzenie o kasach nie przewiduje
+  już wystawiania faktur przez kasę (zm. Dz.U. 2026 poz. 1659)
 ```
 
 ---
@@ -209,25 +204,16 @@ RELACJA Z KSEF: taxmachine.pl SYGNALIZUJE relację KAS fiskalnych Z
 ## 4. SANKCJE
 
 ```
-⭐ ART. 112b USTAWY O VAT — SANKCJE ZA BRAK KASY: ⚠️ [ZAKRES
-  NIEOPRACOWANY SZCZEGÓŁOWO W TEJ SESJI] dokładna WYSOKOŚĆ i
-  MECHANIZM sankcji administracyjnej ZA brak prowadzenia EWIDENCJI
-  przy użyciu kasy REJESTRUJĄCEJ (mimo istniejącego OBOWIĄZKU) — TA
-  sekcja jedynie SYGNALIZUJE istnienie przepisu — DO pogłębienia
-  reaktywnie PRZY konkretnej sprawie, LUB sprawdź POWIĄZANE moduły
-  VAT/KKS dla ANALOGICZNYCH sankcji już OPISANYCH (np. sankcja 30%
-  utraty prawa DO odliczenia z art. 111 ust. 2, JUŻ opracowana W
-  mod-podatki-sektorowe-... i mod-VAT-...)
+⭐ ART. 111 UST. 2 USTAWY O VAT — SANKCJA ZA BRAK KASY: naczelnik US ustala dodatkowe
+  zobowiązanie w wysokości **30% podatku naliczonego** przy nabyciu towarów i usług za okres
+  bez ewidencji. Nie dotyczy osób fizycznych, które za ten sam czyn ponoszą odpowiedzialność z
+  KKS. ⛔ Nie powołuj art. 112b — reguluje inne naruszenia (zaniżenie zobowiązania)
 
-⭐ ODPOWIEDZIALNOŚĆ KARNOSKARBOWA: brak prowadzenia EWIDENCJI przy
-  użyciu kasy MOŻE stanowić RÓWNIEŻ przesłankę odpowiedzialności NA
-  gruncie KKS (art. 60-62 KKS — nieprowadzenie/wadliwe LUB nierzetelne
-  prowadzenie KSIĘGI, GDZIE "księgą" W rozumieniu KKS JEST TAKŻE
-  ewidencja SPRZEDAŻY prowadzona za POMOCĄ kasy REJESTRUJĄCEJ,
-  analogicznie DO mechanizmu OPISANEGO w mod-ustawa-rachunkowosci.md
-  sekcja 5 DLA ksiąg rachunkowych) — ⚠️ [WYMAGA POTWIERDZENIA PRZY
-  KONKRETNEJ SPRAWIE] czy EWIDENCJA kasowa JEST wprost TRAKTOWANA
-  jako "KSIĘGA" na gruncie art. 53 § 21 KKS
+⭐ ODPOWIEDZIALNOŚĆ KARNOSKARBOWA:
+  □ sprzedaż z pominięciem kasy albo niewydanie paragonu: **art. 62 § 4 KKS** — grzywna do 180
+    stawek dziennych; wypadek mniejszej wagi — wykroczenie skarbowe (§ 5)
+  □ zapisy kasy są „KSIĘGĄ” — art. 53 § 21 pkt 5 KKS wymienia je wprost, więc przy wadliwej
+    lub nierzetelnej ewidencji badaj też art. 60–61 KKS
 ```
 
 ---

@@ -151,11 +151,9 @@ mechanizm dwuetapowy, praktycznie kluczowy
   kryteriów JAKOŚCIOWYCH (⭐ eliminuje "wyścig cenowy" tam, gdzie cena
   i tak jest sztywna)
 
-⭐ ART. 243 — kryteria SZCZEGÓLNE dla zamówień obejmujących
-  świadczenia z zakresu DZIAŁALNOŚCI TWÓRCZEJ lub NAUKOWEJ, KTÓRYCH
-  rezultatu NIE MOŻNA z góry opisać jednoznacznie/wyczerpująco (⚠️
-  dokładna treść tego wyjątku NIE zweryfikowana w pełni w tej sesji,
-  punkt startowy)
+⭐ ART. 243 — świadczenia z zakresu DZIAŁALNOŚCI TWÓRCZEJ lub NAUKOWEJ, których rezultatu nie
+  można z góry opisać: wybór WYŁĄCZNIE na podstawie ceny lub kosztu ORAZ kryteriów
+  jakościowych (sama cena niedopuszczalna)
 ```
 
 ---
@@ -175,25 +173,21 @@ mechanizm dwuetapowy, praktycznie kluczowy
      NAJCZĘSTSZA praktycznie przesłanka unieważnienia — automatyczna,
      BEZ potrzeby przeprowadzenia pełnego badania/oceny ofert, gdy z
      góry wiadomo że ŻADNA cena nie zmieści się w limicie)
-  4) wystąpiła ISTOTNA zmiana OKOLICZNOŚCI powodująca, że prowadzenie
-     postępowania LUB wykonanie zamówienia NIE LEŻY w interesie
-     PUBLICZNYM, czego NIE MOŻNA było wcześniej przewidzieć (⚠️
-     dokładne brzmienie NIE zweryfikowane w pełni, punkt startowy)
-  5-8) [⚠️ pozostałe punkty katalogu — NIE zbadane szczegółowo w tej
-     sesji, w tym przesłanki dot. wad NIEUSUWALNYCH postępowania i
-     naruszeń niemożliwych do naprawienia]
+  4) złożono oferty DODATKOWE o takiej samej cenie lub koszcie (przypadki z art. 248 ust. 3,
+     art. 249 i art. 250 ust. 2)
+  5) wystąpiła ISTOTNA zmiana OKOLICZNOŚCI powodująca, że prowadzenie postępowania LUB wykonanie
+     zamówienia NIE LEŻY w interesie PUBLICZNYM, czego NIE MOŻNA było wcześniej przewidzieć
+  6) postępowanie ma NIEUSUWALNĄ WADĘ uniemożliwiającą zawarcie umowy niepodlegającej
+     unieważnieniu
+  7) wykonawca nie wniósł zabezpieczenia należytego wykonania lub uchylił się od zawarcia umowy
+     (z uwzględnieniem art. 263)
+  8) w zamówieniu z WOLNEJ RĘKI negocjacje nie doprowadziły do umowy
 
-⭐⭐ ART. 256 — PRZESŁANKA FAKULTATYWNA "OTWARTA" (⭐⭐ SZEROKA,
-  ELASTYCZNA podstawa — ALE OGRANICZONA orzecznictwem, patrz niżej):
-  zamawiający MOŻE unieważnić postępowanie, JEŻELI środki PUBLICZNE,
-  KTÓRE zamierzał przeznaczyć na sfinansowanie CAŁOŚCI/CZĘŚCI
-  zamówienia, NIE ZOSTAŁY mu przyznane — ⚠️ UWAGA PRAKTYCZNA
-  (potwierdzona orzecznictwem KIO): art. 256 NIE JEST "WYTRYCHEM" do
-  unieważniania POSTĘPOWAŃ z DOWOLNEGO powodu — stanowi ODRĘBNĄ,
-  WĄSKO rozumianą przesłankę, NIE ogólną klauzulę "gdy zamawiającemu
-  się rozmyśli". ⚠️ Dokładny zakres tej przesłanki (czy obejmuje np.
-  wadliwie skonstruowane kryteria oceny, jak w przykładzie orzeczniczym
-  poniżej) NIE w pełni zweryfikowany w tej sesji.
+⭐⭐ ART. 256 — PRZESŁANKA FAKULTATYWNA, OGRANICZONA CZASEM: zamawiający MOŻE unieważnić
+  postępowanie TYLKO PRZED UPŁYWEM terminu składania wniosków albo ofert, jeżeli wystąpiły
+  okoliczności powodujące, że dalsze prowadzenie jest NIEUZASADNIONE. Po tym terminie zostaje
+  wyłącznie katalog z art. 255. Nieprzyznanie środków publicznych to ODRĘBNA przesłanka
+  fakultatywna — art. 257, dostępna TYLKO gdy przewidziano ją w ogłoszeniu lub zaproszeniu
 
 ⭐⭐ WADA POSTĘPOWANIA jako przesłanka unieważnienia — przykład z
   praktyki ORZECZNICZEJ (⭐ ilustracja stosowania art. 240/241 wyżej):
@@ -232,7 +226,6 @@ mechanizm dwuetapowy, praktycznie kluczowy
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
 - Procedura OTWARCIA i BADANIA ofert krok po kroku (poza samymi
   kryteriami oceny) — nadal bez systematycznej treści.
-- Pozostałe punkty katalogu art. 255 (5-8) i dokładny zakres art. 256.
-- Art. 243 — kryteria dla świadczeń twórczych/naukowych.
+- [zamknięte 2026-12-23] art. 243, 255 i 256 odczytane w ELI.
 - Dział IV — szczególne instrumenty (umowa ramowa, DSZ, konkurs,
   partnerstwo innowacyjne) — nadal poza zakresem, tylko nazwy.

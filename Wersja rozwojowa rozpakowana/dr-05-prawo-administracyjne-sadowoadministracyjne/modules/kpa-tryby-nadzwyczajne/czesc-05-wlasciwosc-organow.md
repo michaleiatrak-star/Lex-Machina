@@ -64,9 +64,10 @@ formalnej (powiązanie z sekcją 2c, art. 65-66, innego pliku RODZINY)
     województwach, ORAZ między wojewodą A organami NIEZESPOLONYMI →
     minister WŁAŚCIWY ds. administracji PUBLICZNEJ (W pkt 7 — PO
     porozumieniu z organem sprawującym NADZÓR)
-  ⭐ §2: KATALOG dalszych, BARDZIEJ szczegółowych przypadków
-    (m.in. RADA Ministrów jako organ ROZSTRZYGAJĄCY spory NAJWYŻSZEJ
-    rangi ustrojowej — art. 22 §2 pkt 9)
+  §1 pkt 8: MIĘDZY innymi organami administracji → WSPÓLNY organ wyższego stopnia, a w braku —
+    minister WŁAŚCIWY ds. administracji PUBLICZNEJ
+  §1 pkt 9: gdy jednym z organów jest MINISTER → **PREZES RADY MINISTRÓW** (nie Rada Ministrów)
+  ⭐ §2: spory KOMPETENCYJNE między organami JST a administracją RZĄDOWĄ → SĄD ADMINISTRACYJNY
   ⭐⭐⭐ §3 — DOPRECYZOWANE 2026-08-13 (uzupełnienie luki z audytu
     pokrycia KPA, wcześniej oznaczone jako wymagające weryfikacji):
     KATALOG podmiotów UPRAWNIONYCH do wniosku O rozpatrzenie sporu

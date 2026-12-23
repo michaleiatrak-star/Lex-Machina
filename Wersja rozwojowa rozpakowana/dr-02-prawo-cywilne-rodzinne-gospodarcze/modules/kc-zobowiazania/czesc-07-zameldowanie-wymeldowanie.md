@@ -23,7 +23,8 @@ PODSTAWA: ustawa z 24.09.2010 o ewidencji ludności, art. 24/27/28/33
 OBOWIĄZEK I TERMIN: KAŻDA osoba przebywająca w Polsce (obywatel PL
   lub cudzoziemiec z UE/EFTA/Szwajcarii) musi zameldować się
   NAJPÓŹNIEJ W 30. DNIU od przybycia do miejsca pobytu (art. 24, 27)
-  → CUDZOZIEMCY spoza UE/EFTA: znacznie KRÓTSZY termin — 4. dzień od
+  → CZŁONKOWIE RODZINY obywatela UE niebędący obywatelami UE — też 30 dni (art. 41 ust. 2)
+  → CUDZOZIEMCY spoza UE/EFTA (pozostali): znacznie KRÓTSZY termin — najpóźniej 4. dnia od
     przybycia (obowiązek NIE POWSTAJE, jeśli pobyt ≤30 dni)
   ⚠️ OD 1.01.2013: uchylono WYKROCZENIE za niedopełnienie obowiązku
     meldunkowego — obowiązek formalnie NADAL ISTNIEJE, ale brak
@@ -105,11 +106,10 @@ prawo-mieszkaniowe.info [maj 2026]).
   wprost, wielokrotnie w źródłach eksperckich: "Meldunek ma
   odzwierciedlać rzeczywistość, a nie ją kreować"
 
-KTO MOŻE ZŁOŻYĆ WNIOSEK: WYŁĄCZNIE właściciel LUB inna osoba
-  DYSPONUJĄCA TYTUŁEM PRAWNYM do lokalu (główny najemca w lokalu
-  komunalnym, użytkownik wieczysty itd.) — NIE decyduje WOLA
-  właściciela, tylko ORGAN ADMINISTRACJI (wójt/burmistrz/prezydent
-  miasta) po przeprowadzeniu postępowania wyjaśniającego (tryb KPA)
+WSZCZĘCIE (art. 35): organ gminy wydaje decyzję o wymeldowaniu Z URZĘDU albo NA
+  WNIOSEK właściciela lub innego podmiotu dysponującego tytułem prawnym do lokalu
+  (art. 28 ust. 2). Rozstrzyga ORGAN (wójt/burmistrz/prezydent) po postępowaniu
+  wyjaśniającym (tryb KPA), nie wola właściciela
 
 JEDYNA PRZESŁANKA MATERIALNA: TRWAŁE i DOBROWOLNE opuszczenie lokalu
   przez osobę zameldowaną, BEZ ZAMIARU POWROTU — ⚠️ "trwałe

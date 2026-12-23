@@ -38,6 +38,8 @@ ZASADA (art. 47 §1 KPC): w PIERWSZEJ instancji sąd rozpoznaje sprawy
         wypowiedzeniu/rozwiązaniu
      d) naruszenie ZASADY RÓWNEGO TRAKTOWANIA w zatrudnieniu
      e) odszkodowanie/zadośćuczynienie z tytułu MOBBINGU
+     f) naruszenie DÓBR OSOBISTYCH i roszczenia z tym związane — art. 47 § 2 pkt 1 lit. d,
+        od 5.11.2026 (Dz.U. 2026 poz. 1046)
   2) SPRAWY ZE STOSUNKÓW RODZINNYCH:
      a) ROZWÓD
      b) SEPARACJA
@@ -178,7 +180,7 @@ Potwierdzone w 8+ zgodnych, jednolitych źródłach (arslege.pl
 | Postępowanie | Sytuacja                                    | Skład                    |
 |---|---|---|
 | KPC I inst.  | Zasada ogólna                                | 1 sędzia                 |
-| KPC I inst.  | Praca (art. 47 §2 pkt 1 lit. a–c) / rodzinne (pkt 2 lit. a–d) | 1 sędzia + 2 ławników    |
+| KPC I inst.  | Praca (art. 47 §2 pkt 1 lit. a–d; lit. d od 5.11.2026) / rodzinne (pkt 2 lit. a–d) | 1 sędzia + 2 ławników    |
 | KPC I inst.  | Zarządzenie prezesa (art. 47 §4: zawiłość/precedens) | 3 sędziów          |
 | KPC apelacja | Zasada ogólna (po reformie art. 367¹)        | 1 sędzia                 |
 | KPC apelacja | art. 367¹ §1 pkt 1–3 (WPZ > 1 mln zł, SO w I inst., art. 47 §4) | 3 sędziów |

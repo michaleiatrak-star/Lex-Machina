@@ -67,25 +67,27 @@ podział majątku
     gospodarki rolnej (⭐ OCENA dokonywana PRZEZ biegłego Z zakresu
     rolnictwa) — sąd PRZYZNA to gospodarstwo TEMU współwłaścicielowi,
     NA którego wyrażą ZGODĘ wszyscy WSPÓŁWŁAŚCICIELE
-  → W BRAKU zgody wszystkich: sąd PRZYZNA gospodarstwo TEMU, KTÓRY
-    JE prowadzi LUB stale W nim pracuje, CHYBA że interes
-    SPOŁECZNO-gospodarczy przemawia ZA wyborem INNEGO współwłaściciela
-  → GDY powyższe WARUNKI spełnia WIĘCEJ niż JEDEN współwłaściciel
-    LUB nie SPEŁNIA ich ŻADEN — sąd PRZYZNA gospodarstwo TEMU, kto
-    DAJE najlepszą GWARANCJĘ jego NALEŻYTEGO prowadzenia
-  → MOŻLIWE RÓWNIEŻ zniesienie WSPÓŁWŁASNOŚCI przez SPRZEDAŻ
-    gospodarstwa (GDY żadne Z powyższych rozwiązań NIE jest możliwe)
+  → W BRAKU zgody wszystkich (art. 214 § 1): sąd PRZYZNA gospodarstwo TEMU, kto JE prowadzi
+    LUB stale W nim pracuje, CHYBA że interes społeczno-gospodarczy przemawia ZA wyborem innego
+  → GDY warunki te spełnia kilku współwłaścicieli LUB nie spełnia ich żaden (§ 2): TEMU, kto
+    daje najlepszą GWARANCJĘ należytego prowadzenia
+  → SPRZEDAŻ gospodarstwa: na wniosek WSZYSTKICH współwłaścicieli (§ 3) albo gdy ŻADEN z nich
+    nie wyraża zgody na przyznanie mu gospodarstwa (§ 4)
 
 ⭐⭐⭐ SPŁATY — SZCZEGÓLNY MECHANIZM, ALE Z WAŻNYM WYJĄTKIEM DLA
   MAŁŻONKÓW: sąd MOŻE OBNIŻYĆ spłaty NA rzecz pozostałych
   współwłaścicieli LUB rozłożyć JE na RATY — łączny OKRES nie MOŻE
-  przekroczyć **10 LAT** — ⚠️⚠️ WAŻNY WYJĄTEK: USTAWODAWCA WYŁĄCZYŁ
-  zastosowanie TEGO przepisu O obniżaniu spłat DO spłat NA rzecz
-  MAŁŻONKA, GDY gospodarstwo NALEŻAŁO do MAJĄTKU wspólnego — ⭐
-  OZNACZA to, że TEN korzystny MECHANIZM (obniżenie spłaty) NIE
+  przekroczyć **10 LAT** (art. 216 § 3) — ⚠️⚠️ WAŻNY WYJĄTEK (§ 4): przepisów O OBNIŻENIU
+  SPŁAT ORAZ O RATACH I ODROCZENIU nie stosuje się DO spłat NA rzecz MAŁŻONKA, GDY
+  gospodarstwo NALEŻAŁO do MAJĄTKU wspólnego — ⭐ OZNACZA to, że TE korzystne MECHANIZMY NIE
   działa PRZY podziale MAJĄTKU wspólnego MIĘDZY małżonkami — DZIAŁA
   wyłącznie PRZY "zwykłej" współwłasności (np. MIĘDZY rodzeństwem
   po SPADKU)
+
+⭐ ZBYCIE W CIĄGU 5 LAT (art. 217 KC): kto dostał gospodarstwo przy obniżonych spłatach i zbył
+  je odpłatnie przed upływem 5 lat od zniesienia współwłasności, co do zasady wydaje
+  pozostałym (proporcjonalnie do udziałów) korzyści z obniżenia, CHYBA że zbycie służyło
+  racjonalnemu prowadzeniu gospodarstwa
 
 ⭐ ZAMIESZKIWANIE po ZNIESIENIU: współwłaściciele, KTÓRZY nie
   OTRZYMALI gospodarstwa (LUB jego części), a DO chwili zniesienia

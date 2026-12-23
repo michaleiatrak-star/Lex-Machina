@@ -88,16 +88,11 @@ ISTOTA: FAKULTATYWNA procedura SZCZEGÓLNA — podatnik świadczący usługi
 
 ⚠️ ROZBIEŻNOŚĆ TEKST-PRAKTYKA (istotna DLA precyzji cytowania):
   □ LITERALNE brzmienie art. 114 ust. 1 WSKAZUJE stawkę 3%
-  □ FAKTYCZNIE STOSOWANA stawka TO 4% — NIE na mocy ZMIANY samego
-    art. 114, LECZ na PODSTAWIE ODRĘBNEGO przepisu przejściowego
-    (art. 146aa ust. 1 pkt 4, WCZEŚNIEJ art. 146a pkt 4), KTÓRY
-    PODWYŻSZA stawki O 1 punkt procentowy OD 1.01.2011 r. — MECHANIZM
-    analogiczny DO relacji między NOMINALNĄ stawką podstawową 22%
-    (Z tekstu ustawy) a FAKTYCZNIE stosowaną 23% (PRZEZ przepisy
-    przejściowe) — ⭐⭐ PRZY cytowaniu W piśmie procesowym, WSKAZUJ
-    OBA przepisy łącznie (art. 114 ORAZ art. 146aa ust. 1 pkt 4),
-    NIE tylko art. 114 samodzielnie, ABY uniknąć ZARZUTU
-    nieaktualności powołanej stawki
+  □ FAKTYCZNIE STOSOWANA stawka TO **4%** — obecnie na podstawie **art. 146ef ust. 1 pkt 4**
+    (od 1.01.2024, do spełnienia warunku dot. wydatków obronnych); wcześniej art. 146aa ust. 1
+    pkt 4 i art. 146a pkt 4. Ten sam przepis podnosi stawkę 22% do 23% (pkt 1)
+  ⭐⭐ W piśmie WSKAZUJ OBA przepisy: art. 114 ust. 1 w zw. z przepisem epizodycznym właściwym
+    dla okresu rozliczeniowego
 
 WARUNKI WYBORU: PISEMNE zawiadomienie NACZELNIKA urzędu skarbowego
   (formularz VAT-R) W TERMINIE do KOŃCA miesiąca POPRZEDZAJĄCEGO
@@ -254,12 +249,9 @@ WYŁĄCZENIA ZWROTU: kwoty PODATKU zafakturowane NIEZGODNIE z
 ⭐⭐ AKTUALIZACJA WYKONAWCZA (2026): rozporządzenie WYKONAWCZE do
   art. 89 zostało ZMIENIONE rozporządzeniem Ministra Finansów I
   Gospodarki z 27.05.2026 r. (Dz.U. 2026 poz. 736), KTÓRE weszło W
-  życie 6.06.2026 r. — ⚠️ [WYMAGA POTWIERDZENIA ZAKRESU ZMIANY] treść
-  tej konkretnej NOWELIZACJI nie BYŁA przedmiotem odrębnej, SZCZEGÓŁOWEJ
-  weryfikacji w TEJ sesji — PRZED zastosowaniem PRZY konkretnej sprawie
-  z zakresu VAT-REF, SPRAWDŹ wprost zakres ZMIAN wprowadzonych tą
-  nowelizacją (może DOTYCZYĆ np. terminów, PROGÓW kwotowych, lub
-  zakresu DANYCH we wniosku)
+  życie 6.06.2026 r. — ZAKRES: podmiot z UE przesyła z wnioskiem numery KSeF faktur, a kopie
+  faktur tylko wtedy, gdy numerów nie ma lub ich nie podał (§ 6 ust. 5–5b rozporządzenia
+  Dz.U. 2021 poz. 1982)
 ```
 
 ### 6.5. Art. 32 — szacowanie podstawy opodatkowania przy powiązaniach

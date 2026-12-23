@@ -2,12 +2,12 @@ a65e92d22c653df4cf498f556127b4122b58c28dbc5f6406f3a3c708cc288e35  ./KATALOG-TJ.m
 2d0ce6ac1bdcff7cd6566d43b6a58102b0af2ee0b437520ae99090b653fd9072  ./MAPA-AKTOW.md
 45e6b02208be6e21ef104eb7300b235a42772566bad58bc37b9920ec19c51479  ./MAPA-POKRYCIA.md
 1f31019a1365f4cda2e6f4849e64b29cd2e793be0f09a763518d451db6a7a2b5  ./PORTABILITY-MANIFEST.md
-bb54f4c9b5003f518045d3556a7b87f6b533e9d8052d144f626a4d9d7c88393f  ./SKILL.md
+1c844d1f305916e183226bf1cebe557bfc5521b4382897b637b6b95b36d8b970  ./SKILL.md
 c2c37855abc162f7a37453978b4a26ecdeba06b5b24bb80ecb76792dc4cdab15  ./WZORY-URZEDOWE.md
 d233400387309c7a87d8e09858b5dc021fd6eac8faf77bf09dc6e4c1432c35ca  ./agents/openai.yaml
 0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a  ./assets/icon.svg
 b6d047940a6deae1fb9c07ef2119388f13712b6d55988b6f60c7a1f58c163823  ./modules/mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md
-28e3ad36cef730583ae8d4ed9c50f38bb6f4fd86e12b9494300c8ca5a1ccdb42  ./modules/mod-PZP-dzial-II-kwalifikacja-kryteria-uniewaznienie.md
+676900eaf77765c2b47a3e3800918ada6b77a7bebc5faf6ee00f4aeee306d4d4  ./modules/mod-PZP-dzial-II-kwalifikacja-kryteria-uniewaznienie.md
 e97da0c8e0b50045103ad1a69119b5c18b6b534a2cdfb32e117ac032c8eb5fd1  ./modules/mod-PZP-dzial-IV-szczegolne-instrumenty.md
 8144e33f1e128c1caa73d676f6a0975be5b20307f7322099846caad379ab2f20  ./modules/mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna.md
 98d5b8ddb9a344624bdbe156de4f5aed00fbc836535970146eecfef72e70380a  ./modules/mod-PZP-dzial-XI-XII-kontrola-kary-UZP.md
@@ -27,5 +27,5 @@ d85e35f40895f7a0be5c289560ee3557760b253ecc915aacaef72e2ca219603b  ./modules/mod-
 03435c38623a3affc1a41b6260b9bed1a94ae4e229eef98b312ad81aa8859ce9  ./modules/mod-ustawa-arbitraz-mediacja.md
 7cbf4e3e3edbc003c0fca1845f419beca5505f2d010270f3f2c34779e1f86c7d  ./modules/mod-ustawa-dyscyplina-finansow-publicznych.md
 7c0a55521b74910c902aa2f22c0ebae489a7f7f08e9d000cefa2f0e3bfe40783  ./modules/mod-ustawa-fundusze-UE-pomoc-publiczna.md
-ab9afcefddec964edc3d3013568816d875bba6be372207ef4a861f027d24491c  ./references/CHANGELOG.md
+7fe4c2a22c547b238bf9f70afe2aaf164b80e302061cdf921318d0948aaf42fb  ./references/CHANGELOG.md
 4925736ce9856044215d5b0986eda1a9e0d15a01926bb7fabcbdbadab36a6b59  ./references/HISTORIA-ZMIAN-PLIKOW.md

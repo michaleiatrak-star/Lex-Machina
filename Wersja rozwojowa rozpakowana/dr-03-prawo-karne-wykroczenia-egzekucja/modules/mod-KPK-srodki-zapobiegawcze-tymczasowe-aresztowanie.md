@@ -44,14 +44,14 @@ zapobieżenia nowemu ciężkiemu przestępstwu.
   nie wystarczy.
 - Art. 259 § 1: co do zasady odstąpienie przy poważnym zagrożeniu życia lub
   zdrowia albo wyjątkowo ciężkich skutkach dla oskarżonego lub rodziny.
-- Art. 259 § 2: TA nie stosuje się, gdy można przewidywać karę z
-  warunkowym zawieszeniem albo karę łagodniejszą niż pozbawienie wolności,
-  chyba że oskarżony ukrywa się, uporczywie nie stawia na wezwania lub w
-  inny bezprawny sposób utrudnia postępowanie albo nie można ustalić jego
-  tożsamości.
+- Art. 259 § 2: TA nie stosuje się, gdy można przewidywać karę z warunkowym
+  zawieszeniem lub łagodniejszą **albo że okres TA przekroczy przewidywany wymiar
+  kary bez zawieszenia**.
 - Art. 259 § 3: TA nie może być stosowane, gdy czyn jest zagrożony karą
-  pozbawienia wolności nieprzekraczającą roku, chyba że zachodzą wyjątki
-  wskazane w tym przepisie.
+  pozbawienia wolności nieprzekraczającą roku.
+- Art. 259 § 4 — wyjątki od § 2 i 3: ukrywanie się, uporczywe niestawiennictwo,
+  inne bezprawne utrudnianie, nieustalona tożsamość; od § 2 także wysokie
+  prawdopodobieństwo środka zabezpieczającego w zakładzie zamkniętym.
 
 ---
 
@@ -189,9 +189,10 @@ obywatelskie, a art. 244 zatrzymanie przez Policję.
 
 ## 7. KONTAKT Z OBROŃCĄ PO 14 DNIACH — ART. 73 § 2–4
 
-W postępowaniu przygotowawczym prokurator może zastrzec swoją obecność
-przy porozumiewaniu się tymczasowo aresztowanego z obrońcą, a w szczególnie
-uzasadnionych wypadkach także kontrolę korespondencji. Zastrzeżenia te nie
+W postępowaniu przygotowawczym prokurator może — tylko w szczególnie
+uzasadnionych wypadkach i ze względu na dobro postępowania — zastrzec obecność
+swoją lub osoby upoważnionej przy porozumiewaniu się z obrońcą (§ 2) oraz
+kontrolę korespondencji (§ 3). Zastrzeżenia te nie
 mogą być utrzymywane ani dokonane po upływie 14 dni od dnia TA.
 
 Po upływie terminu ograniczenie wygasa z mocy ustawy. Obrońca powinien
