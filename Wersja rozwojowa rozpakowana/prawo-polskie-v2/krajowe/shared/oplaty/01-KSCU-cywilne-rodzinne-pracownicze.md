@@ -9,8 +9,9 @@
 
 **Akt:** ustawa z 28.07.2005 o kosztach sądowych w sprawach cywilnych.
 **Tekst jednolity:** `Dz.U. 2025 poz. 1228` ✅ [VER] RZĄD 1 2026-09-10t.
-⛔ **KROK 2C:** jedna nowelizacja po tekście jednolitym — `Dz.U. 2026 poz. 473`
-(ustawa z 11.03.2026 o zmianie ustawy o PIP, w życie 8.07.2026).
+⛔ **KROK 2C:** nowelizacje po tekście jednolitym — `Dz.U. 2026 poz. 473`
+(ustawa z 11.03.2026 o zmianie ustawy o PIP, w życie 8.07.2026), `Dz.U. 2026 poz. 1003`
+oraz `Dz.U. 2026 poz. 346` (od 30.09.2028).
 
 ### ⛔⛔ PUŁAPKA, KTÓRA UNIEWAŻNIA NAJCZĘŚCIEJ PODAWANĄ KWOTĘ
 
@@ -123,7 +124,7 @@ pomijany w każdej znanej tabeli satelickiej.** Przy nakazie nakazowym na
 | wniosek o **udzielenie, zmianę lub uchylenie zabezpieczenia** | **100 zł** | art. 68 pkt 1 |
 | wniosek o zabezpieczenie **roszczenia pieniężnego złożony przed** wniesieniem pisma wszczynającego | **1/4** opłaty należnej od pozwu o to roszczenie | art. 69 ust. 1 |
 | wniosek o wyjawienie majątku, o ukaranie grzywną dłużnika, o wykonanie zastępcze i in. | 200 zł | art. 70 |
-| wniosek o **nadanie klauzuli wykonalności** (tytuł inny niż orzeczenie sądu, ugoda sądowa, nakaz zapłaty, ugoda przed mediatorem z postanowienia sądu; przeciw małżonkowi dłużnika; przeciw następcy prawnemu; przeciw wspólnikowi) | **50 zł** | art. 71 pkt 1–6 |
+| wniosek o **nadanie klauzuli wykonalności** (tytuł inny niż orzeczenie sądu, ugoda sądowa, nakaz zapłaty, ugoda przed mediatorem z postanowienia sądu; przeciw małżonkowi dłużnika; przeciw następcy prawnemu; przeciw wspólnikowi) | **50 zł** | art. 71 pkt 1–4 |
 | poświadczony odpis, wypis, wyciąg, odpis ze stwierdzeniem prawomocności lub wykonalności, zaświadczenie | **20 zł za każde rozpoczęte 10 stron** | art. 77 ust. 1 |
 | zapis dźwięku albo obrazu i dźwięku z posiedzenia | 20 zł **za każdy nośnik** | art. 77 ust. 1a |
 | **pierwszy** wniosek strony, która wszczęła postępowanie, o odpis orzeczenia kończącego z klauzulą wykonalności | **bez opłaty** | art. 77a |
@@ -236,10 +237,10 @@ pkt 4 i art. 14 ust. 3.
 | **pracodawca** — pozew, odpowiedź na pozew, pisma w toku I instancji | opłata **nie jest pobierana** (art. 35 ust. 1 wymienia zamknięty katalog pism) | art. 35 ust. 1 zd. 1 |
 | pracodawca — **apelacja, zażalenie, skarga kasacyjna, skarga o stwierdzenie niezgodności z prawem** | **opłata podstawowa 30 zł** | art. 35 ust. 1 zd. 1 w zw. z art. 14 ust. 3 |
 | **WPS ponad 50 000 zł** — apelacja pracownika **i** pracodawcy | opłata wg art. 13, liczona **od nadwyżki ponad 50 000 zł** | art. 35 ust. 1 zd. 2 |
-| pracodawca w sprawie o ustalenie istnienia stosunku pracy z powództwa **inspektora pracy** | opłata podstawowa od pism z ust. 1 | art. 35 ust. 2 |
+| pracodawca w sprawie o ustalenie istnienia lub treści stosunku pracy z powództwa **okręgowego inspektora pracy** | opłata podstawowa od pism z ust. 1 | art. 35 ust. 2 |
 | **ubezpieczenia społeczne** i odwołania rozpoznawane przez sąd pracy i ubezpieczeń społecznych | opłata podstawowa **wyłącznie** od apelacji, zażalenia, skargi kasacyjnej i skargi o stwierdzenie niezgodności z prawem | art. 36 ust. 1 |
-| strona wnosząca **odwołanie** do sądu pracy i ubezpieczeń społecznych | art. 36 ust. 1 **nie ma zastosowania** — odwołanie bez opłaty | art. 36 ust. 2 w zw. z art. 96 ust. 1 pkt 4 |
-| **inspektor pracy i związki zawodowe** w sprawach z zakresu prawa pracy | bez obowiązku uiszczenia kosztów sądowych | art. 96 ust. 1 pkt 8 |
+| strona wnosząca **odwołanie** do sądu pracy i ubezpieczeń społecznych | art. 36 ust. 1 **nie ma zastosowania** — odwołanie bez opłaty; wyjątek: odwołanie od decyzji w sprawie interpretacji indywidualnej GIP (art. 14b ust. 8 ustawy o PIP), apelacja i skarga w takiej sprawie — **200 zł** | art. 36 ust. 2 w zw. z art. 96 ust. 1 pkt 4; art. 36a |
+| **Główny Inspektor Pracy, okręgowy inspektor pracy i związki zawodowe** w sprawach z zakresu prawa pracy | bez obowiązku uiszczenia kosztów sądowych | art. 96 ust. 1 pkt 8 |
 | ochrona roszczeń pracowniczych przy niewypłacalności pracodawcy | bez obowiązku uiszczenia kosztów sądowych | art. 96 ust. 1 pkt 14 |
 
 ⛔ **Trzy błędy, które ten przepis generuje najczęściej:**

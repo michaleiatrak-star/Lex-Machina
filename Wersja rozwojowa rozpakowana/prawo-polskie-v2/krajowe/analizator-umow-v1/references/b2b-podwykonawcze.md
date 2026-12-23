@@ -226,11 +226,9 @@ NIE JEST zakazane SAMO W SOBIE — ALE jeśli dodatkowa umowa obejmuje
 TE SAME obowiązki, wykonywane pod TYM SAMYM kierownictwem i wg TEJ
 SAMEJ organizacji pracy — istnieją PODSTAWY do zakwestionowania jako
 PRÓBY OBEJŚCIA przepisów o CZASIE PRACY/nadgodzinach (nie tylko
-przepisów o stosunku pracy jako takim) — SANKCJA: grzywna od 1000 zł
-do 30 000 zł (⚠️ zweryfikuj czy kwoty te zostały już zaktualizowane
-zgodnie z podwyższonymi widełkami z reformy 2026, patrz odesłanie
-wyżej do sekcji 6.3 mod-ustawa-PIP-inspekcja-pracy.md — MOŻLIWA
-NIESPÓJNOŚĆ między źródłami co do aktualnych kwot, zweryfikuj na ISAP).
+przepisów o stosunku pracy jako takim) — SANKCJA: grzywna od 2000 zł
+do 60 000 zł (art. 281 § 1 KP, t.j. Dz.U. 2026 poz. 1245; zob. sekcja 6.3
+mod-ustawa-PIP-inspekcja-pracy.md).
 ```
 
 ---
@@ -428,9 +426,10 @@ zakazu konkurencji — patrz Moduł I, Pułapka ZK-11):
 PROBLEM: "Wykonawca przenosi na Zamawiającego wszelkie majątkowe prawa autorskie
           do wszystkich utworów stworzonych w trakcie realizacji Umowy"
           → klauzula zbyt szeroka → może obejmować narzędzia, frameworki, open-source
-          → brak określenia pól eksploatacji → art. 41 ust. 2 PrAut: bez wskazania pól → nieważna!
-          → brak wynagrodzenia za przeniesienie → art. 43 PrAut: jeśli umowa o przeniesienie nie
-            określa wynagrodzenia, twórcy należy się "wynagrodzenie odpowiednie"
+          → brak określenia pól eksploatacji → art. 41 ust. 2 PrAut: umowa obejmuje tylko pola wyraźnie wymienione → prawa na niewskazanych polach zostają przy twórcy
+          → brak wynagrodzenia za przeniesienie → art. 43 PrAut: jeśli z umowy nie wynika
+            nieodpłatność, twórcy należy się wynagrodzenie "godziwe i odpowiednie" (ust. 1–2);
+            art. 43 nie stosuje się do programów komputerowych (art. 77 ust. 1 PrAut)
 
 WERYFIKUJ: ELI (RZĄD 1) → ustawa z 4.02.1994 o prawie autorskim → art. 41, 43, 45, 65
 
@@ -442,8 +441,8 @@ REKOMENDACJA:
   przed zawarciem Umowy, w tym oprogramowania open-source. Wynagrodzenie za
   przeniesienie praw zawarte jest w wynagrodzeniu określonym w §[Y]."
 
-PUŁAPKA: przeniesienie praw do "przyszłych utworów" nieznanych w chwili zawarcia umowy
-→ art. 41 ust. 3 PrAut → nieważne w zakresie przekraczającym specyfikację
+PUŁAPKA: przeniesienie praw do wszystkich (albo wszystkich określonego rodzaju) przyszłych
+utworów tego samego twórcy → art. 41 ust. 3 PrAut → umowa nieważna w tej części
 ```
 
 ### PUŁAPKA 3 — Termin płatności >60 dni (MEDIUM/HIGH RISK)
@@ -458,7 +457,8 @@ PROBLEM: Termin płatności powyżej 60 dni w transakcjach handlowych
 WERYFIKUJ:
   isap.sejm.gov.pl → ustawa 2013 przeciwdziałanie nadmiernym opóźnieniom (t.j. Dz.U.2023.1790) → art. 7, 8, 10
   Sprawdź aktualny próg odsetek ustawowych za opóźnienie w transakcjach handlowych
-  (M.P. 2025 poz. 602 — od 1.07.2025; wcześniej M.P. 2024 poz. 1106)
+  (M.P. 2026 poz. 642 — 1.07–31.12.2026: 13,75%, dłużnik – publiczny podmiot leczniczy 11,75%;
+  M.P. 2026 poz. 1231 — te same stawki 1.01–30.06.2027)
 
 AUTOMATYCZNE UPRAWNIENIA WIERZYCIELA (bez klauzuli w umowie!):
   → Odsetki ustawowe za opóźnienie w transakcjach handlowych (wyższe niż zwykłe)
@@ -467,7 +467,9 @@ AUTOMATYCZNE UPRAWNIENIA WIERZYCIELA (bez klauzuli w umowie!):
       • 70 EUR gdy wartość wierzytelności > 5 000 zł i < 50 000 zł
       • 100 EUR gdy wartość wierzytelności ≥ 50 000 zł
     (przeliczenie wg kursu NBP z ostatniego dnia roboczego miesiąca poprzedzającego wymagalność)
-  → Prawo do rozwiązania lub zmiany postanowień umowy rażąco niesprawiedliwych
+  → Prawo odstąpienia od umowy albo jej wypowiedzenia, gdy termin zapłaty przekracza 120 dni
+    i ustalono go z naruszeniem art. 7 ust. 2 (art. 7 ust. 3a); postanowienia naruszające limity
+    zastępuje termin ustawowy (art. 13 ust. 2)
 
 REKOMENDACJA:
   „§X Wynagrodzenie płatne będzie w terminie [14/30] dni od daty doręczenia
@@ -491,7 +493,7 @@ REKOMENDACJA DLA WYKONAWCY:
   netto Wykonawcy z ostatnich [3/12] miesięcy realizacji Umowy, chyba że szkoda
   wynikła z winy umyślnej lub rażącego niedbalstwa Wykonawcy."
 
-PUŁAPKA: Wyłączenie odpowiedzialności za winę umyślną → art. 473 §2 KC → bezskuteczne
+PUŁAPKA: Wyłączenie odpowiedzialności za winę umyślną → art. 473 §2 KC → nieważne
 ```
 
 ### PUŁAPKA 5 — Kara umowna od wynagrodzenia (CRITICAL)
@@ -517,8 +519,9 @@ PROBLEM: "Wykonawca nie może przelewać wierzytelności wynikających z Umowy
           → blokada faktoringu = realne utrudnienie cash flow
 
 UWAGA SZCZEGÓLNA: Weryfikuj czy Zamawiający jest dużym przedsiębiorcą —
-  ustawa o przeciwdziałaniu nadmiernym opóźnieniom zakazuje takich klauzul
-  w relacji: MŚP (wierzyciel) vs duże przedsiębiorstwo (dłużnik)
+  art. 9a ustawy o przeciwdziałaniu nadmiernym opóźnieniom: w relacji MŚP (wierzyciel)
+  vs duży przedsiębiorca (dłużnik) klauzula nie jest zakazana, ale staje się bezskuteczna,
+  gdy zapłata nie nastąpiła w terminie (nie dotyczy dłużnika – podmiotu publicznego)
 
 REKOMENDACJA:
   „§X. Cesja wierzytelności wymagać będzie uprzedniej pisemnej zgody Zamawiającego,
@@ -625,7 +628,8 @@ MECHANIZM (art. 647¹ KC — brzmienie od 2025-12-04, Dz.U. 2025 poz. 1508; stos
     (b) umowa GW z Inwestorem określa szczegółowy przedmiot robót podwykonawcy
         (art. 647¹ §2 KC)
   → Sprzeciw inwestora: forma pisemna pod rygorem nieważności (art. 647¹ §4 KC)
-  → Inwestor odpowiada tylko do wysokości wynagrodzenia GW (art. 647¹ §3 KC)
+  → Inwestor odpowiada za wynagrodzenie z umowy podwykonawca–wykonawca, najwyżej do wynagrodzenia
+    należnego wykonawcy za te same (zgłoszone / wskazane w umowie) roboty (art. 647¹ §3 KC)
   → Formularz sprzeciwu i zgłoszenia: wyłącznie forma pisemna!
 → ZAWSZE wymagaj pisemnego zgłoszenia podwykonawcy inwestorowi przed rozpoczęciem robót
 → Dokumentuj brak sprzeciwu (brak sprzeciwu w terminie z art. 647¹ § 1¹ KC = odpowiedzialność inwestora; termin: 30 dni od doręczenia zgłoszenia, chyba że umowa inwestora z wykonawcą zastrzega krótszy — sprawdź umowę)
@@ -634,7 +638,7 @@ MECHANIZM (art. 647¹ KC — brzmienie od 2025-12-04, Dz.U. 2025 poz. 1508; stos
 
 **Pułapka B-2 — Wynagrodzenie podwykonawcy > wynagrodzenie GW:**
 ```
-→ Inwestor odpowiada do wysokości wynagrodzenia GW (nie więcej)
+→ Inwestor odpowiada najwyżej do wynagrodzenia należnego GW za roboty objęte zgłoszeniem / umową (art. 647¹ §3 KC)
 → Jeśli PW wynegocjował niższe wynagrodzenie niż PdW → ryzyko niedoboru
 → Weryfikuj: harmonogram płatności GW vs harmonogram płatności PW
 ```
@@ -672,7 +676,7 @@ REKOMENDACJA:
 **Pułapka B-5 — Rozszerzony zakres rękojmi:**
 ```
 PROBLEM: Umowa wydłuża rękojmię do 5-10 lat dla robót budowlanych
-WERYFIKUJ: ELI (RZĄD 1) → KC art. 568 (rękojmia nieruchomości = 5 lat)
+WERYFIKUJ: ELI (RZĄD 1) → KC art. 656 § 1 i 638 § 1 w zw. z art. 568 (rękojmia nieruchomości = 5 lat)
            Strony mogą skrócić lub wydłużyć ten termin w B2B (art. 558 §1 KC)
 
 ALERT: Rękojmia B2B może być ograniczona lub wyłączona — sprawdź klauzulę
@@ -812,7 +816,7 @@ SCORING:
    c) szkody wynikające z działania lub zaniechania Zamawiającego
       lub osób trzecich niezwiązanych z Wykonawcą.
 3. Ograniczenia z ust. 1–2 nie stosuje się do szkód wyrządzonych umyślnie
-   lub wskutek rażącego niedbalstwa Wykonawcy (art. 473 §2 KC).
+   (art. 473 §2 KC) lub wskutek rażącego niedbalstwa Wykonawcy.
 ```
 
 ---
@@ -889,8 +893,8 @@ DODANE PO KONFRONTACJI Z PRAKTYKĄ KANCELARYJNĄ (2026-07-13n):
 2. Precyzja przedmiotu świadczenia zapobiega 80% sporów — większość
    sporów B2B to spory o zakres, nie o cenę.
 3. Każdy limit (kwotowy, czasowy, terytorialny) musi mieć wyraźnie
-   wskazaną wartość — brak limitu w klauzuli ryzyka = klauzula nieważna
-   lub bezskuteczna przy kontroli sądowej (patrz G.2, art. 58 KC).
+   wskazaną wartość — brak limitu odpowiedzialności nie unieważnia klauzuli,
+   lecz oznacza odpowiedzialność pełną (art. 361 § 2 KC; patrz G.2).
 4. Nie kopiuj klauzul z niepowiązanych umów bez dostosowania definicji
    stron i przedmiotu — najczęstsze źródło wewnętrznych sprzeczności.
 5. Jeśli klauzula brzmi dobrze dla obu stron — sprawdź, czy to

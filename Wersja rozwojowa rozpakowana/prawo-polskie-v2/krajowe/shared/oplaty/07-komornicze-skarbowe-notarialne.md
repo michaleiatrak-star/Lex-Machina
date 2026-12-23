@@ -146,8 +146,8 @@ Dziedzina: `dr-06-podatki-finanse-publiczne-aml`.
 ## 6d. TAKSA NOTARIALNA — stawki MAKSYMALNE, nie minimalne
 
 **Akt:** rozporządzenie MS z 28.06.2004 r. w sprawie maksymalnych stawek taksy
-notarialnej, t.j. **`Dz.U. 2024 poz. 1566`** ✅ [VER] RZĄD 1 2026-09-12c —
-status ELI `obowiązujący`.
+notarialnej, t.j. **`Dz.U. 2024 poz. 1566`**, zm. `Dz.U. 2026 poz. 1370` od 2026-11-05
+(m.in. § 3 pkt 7–8, § 8–10b, § 12–13) ✅ [VER] RZĄD 1 2026-12-23.
 
 ⛔ **Odwrotna logika niż w taksach adwokackiej i radcowskiej.** Tam § 2 podaje
 stawki **minimalne** (podłoga zasądzenia). Tu § 3 podaje **maksimum** — notariusz
@@ -162,7 +162,8 @@ prowadzi do podawania klientowi ceny jako „stawki należnej".
 | ponad 30 000 do 60 000 zł | 710 zł + **1 %** od nadwyżki ponad 30 000 zł | § 3 pkt 4 |
 | ponad 60 000 do 1 000 000 zł | 1 010 zł + **0,4 %** od nadwyżki ponad 60 000 zł | § 3 pkt 5 |
 | ponad 1 000 000 do 2 000 000 zł | 4 770 zł + **0,2 %** od nadwyżki ponad 1 000 000 zł | § 3 pkt 6 |
-| ponad 2 000 000 zł | 6 770 zł + **0,25 %** od nadwyżki ponad 2 000 000 zł, **nie więcej niż 10 000 zł**, a między osobami z **I grupy podatkowej** — **nie więcej niż 7 500 zł** | § 3 pkt 7 |
+| ponad 2 000 000 do 5 000 000 zł | 6 770 zł + **0,25 %** od nadwyżki ponad 2 000 000 zł | § 3 pkt 7 (od 2026-11-05) |
+| ponad 5 000 000 zł | 14 270 zł + **0,15 %** od nadwyżki ponad 5 000 000 zł, **nie więcej niż 25 000 zł**, a między osobami z **I grupy podatkowej** — **nie więcej niż 15 000 zł** | § 3 pkt 8 (od 2026-11-05) |
 
 ⚠️ § 4: przy obliczaniu wartości przedmiotu czynności **nie odlicza się obciążeń
 ani bonifikat** — hipoteka obciążająca nieruchomość nie obniża podstawy.

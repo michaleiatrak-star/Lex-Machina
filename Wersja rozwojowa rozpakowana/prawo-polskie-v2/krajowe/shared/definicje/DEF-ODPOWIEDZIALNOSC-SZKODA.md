@@ -121,7 +121,7 @@ MIARKOWANIE: art. 362 KC — przyczynienie poszkodowanego → zmniejszenie
 
 ### SIŁA WYŻSZA — brak definicji ustawowej
 ```
-Weryfikacja: brak definicji legalnej w KC (mowa o niej w art. 121, 471, 558,
+Weryfikacja: brak definicji legalnej w KC (mowa o niej m.in. w art. 121 pkt 4, art. 435,
   budowanie odpowiedzialności na zasadzie ryzyka — ale bez definicji)
 
 DEFINICJA ORZECZNICZA (utrwalona linia SN, cyt. infor.pl):
@@ -140,7 +140,7 @@ PRZYKŁADY (orzecznictwo): klęski żywiołowe, wojny, epidemie/pandemie,
 
 SKUTKI PRAWNE:
   → Wyłącza odpowiedzialność na zasadzie ryzyka (np. art. 435, 436 KC)
-  → Przerywa/zawiesza bieg przedawnienia (art. 121 pkt 4 KC — "siła wyższa
+  → Zawiesza bieg przedawnienia, nie przerywa go (art. 121 pkt 4 KC — "siła wyższa
     uniemożliwiająca dochodzenie roszczeń")
   → Może być podstawą niewykonania zobowiązania bez odpowiedzialności
     (art. 471 KC — "okoliczności, za które dłużnik nie odpowiada")
@@ -201,7 +201,8 @@ TRYB: WYŁĄCZNIE w drodze POWÓDZTWA (konstytutywne orzeczenie sądu)
     pogląd — po wygaśnięciu/wykonaniu modyfikacja niedopuszczalna, SN/SA)
 
 ZASTOSOWANIE SZCZEGÓLNE — art. 632 §2 KC (umowa o dzieło, wynagrodzenie
-  ryczałtowe): odrębna, węższa klauzula "istotnej zmiany stosunków" —
+  ryczałtowe): odrębna klauzula "zmiany stosunków, której nie można
+  było przewidzieć", grożącej przyjmującemu zamówienie rażącą stratą —
   NIE MYLIĆ z art. 357¹ (ogólną)
 
 REGUŁA PRAKTYCZNA: art. 357¹ KC to "duża artyleria" — wymaga zdarzenia

@@ -8,7 +8,7 @@
 > KRO `Dz.U. 2026 poz. 236` (2026-09-12k); Prawo upadłościowe
 > `Dz.U. 2026 poz. 913` i Prawo restrukturyzacyjne `Dz.U. 2026 poz. 533`
 > (2026-09-12l); KSH `Dz.U. 2024 poz. 18` (2026-09-12m);
-> KP `Dz.U. 2025 poz. 277` (2026-09-12n); KC `Dz.U. 2026 poz. 795`
+> KP `Dz.U. 2026 poz. 1245` (2026-12-23); KC `Dz.U. 2026 poz. 795`
 > (2026-09-12o)**.
 > Pozycje spoza tych trzech kodeksów zachowują wcześniejsze daty weryfikacji.
 
@@ -76,7 +76,7 @@ ręcznie — nie ma testu, który by tego pilnował.
 | **6 tygodni** | Zaskarżenie uchwały wspólnoty mieszkaniowej — od **podjęcia** uchwały na zebraniu albo od **powiadomienia** o uchwale podjętej w trybie indywidualnego zbierania głosów | art. 25 ust. 1a uWŁ (t.j. `Dz.U. 2026 poz. 232`, ✅ RZĄD 1 2026-09-16f) |
 | **6 miesięcy** | Przyjęcie/odrzucenie spadku — od dowiedzenia się o tytule powołania; ⚠️ wystarcza złożenie przed upływem **wniosku do sądu** o odebranie oświadczenia (§ 1¹); postępowanie o zezwolenie sądu **zawiesza** bieg (§ 1²); brak oświadczenia = przyjęcie z dobrodziejstwem inwentarza (§ 2) | art. 1015 KC |
 | **tydzień** | Wniosek o **przywrócenie terminu** — od ustania przyczyny uchybienia; równocześnie należy dokonać czynności (§ 3); po roku tylko w wypadkach wyjątkowych (§ 4) | **art. 169 § 1 KPC** |
-| **tydzień** | **Skarga na czynności komornika** — od dokonania czynności | art. 767 § 4 KPC |
+| **tydzień** | **Skarga na czynności komornika** — od dokonania czynności, gdy skarżący był przy niej obecny lub zawiadomiony o jej terminie; w innych wypadkach od zawiadomienia o dokonaniu, a w jego braku od powzięcia wiadomości; przy zaniechaniu — od dowiedzenia się, że czynność miała być dokonana | art. 767 § 4 KPC |
 | **3 miesiące** | Skarga o **wznowienie** postępowania cywilnego | art. 407 § 1 KPC |
 | **2 miesiące** | Skarga kasacyjna (cywilna) — od doręczenia orzeczenia z uzasadnieniem | art. 398⁵ § 1 KPC |
 | **7 dni** | Zażalenie / sprzeciw w postępowaniu karnym — od ogłoszenia postanowienia, a gdy ustawa nakazuje doręczenie — od doręczenia | **art. 460 KPK** |
@@ -289,12 +289,11 @@ art. 100–103 KSCU. Instytucja, przesłanki i tryb są własne.
 
 ✅ [VER] RZĄD 1 2026-09-12i — `Dz.U. 2026 poz. 622` (t.j. z 22.04.2026).
 
-⛔⛔ **KROK 2C wykonany i istotny: po tekście jednolitym ogłoszono PIĘĆ ustaw
-zmieniających**, wszystkie z odroczonym wejściem w życie:
-`Dz.U. 2026 poz. 1154` (16.09.2026), `poz. 825` (24.09.2026), `poz. 846`
-(1.10.2026), `poz. 875` i `poz. 1098` (1.01.2027). **Brzmienia niżej są
-aktualne na 12.09.2026**, ale trzy z tych ustaw wchodzą w życie **w ciągu
-najbliższych trzech tygodni**. Przy sprawie po 16.09.2026 odczytać ponownie.
+⛔⛔ **KROK 2C wykonany i istotny (stan 23.12.2026): ustawy zmieniające po tekście
+jednolitym** — obowiązują już `Dz.U. 2026 poz. 1154` (od 16.09.2026), `poz. 825`
+(od 24.09.2026) i `poz. 846` (od 1.10.2026); od 1.01.2027 `poz. 875`, `poz. 1098`
+i `poz. 1542` (tylko art. 299 § 3), od 11.01.2027 `poz. 1206` (tylko art. 119zg).
+Żadna nie zmienia terminów z tabeli niżej.
 
 ✅ **ZAKRES WSZYSTKICH PIĘCIU USTALONY — odczyt treści 2026-09-16 (F-OP-2026-09 zamknięta).**
 Żadna z nich **nie zmienia art. 68, 70, 162, 223, 236 ani 241** — brzmienia w tabeli
@@ -309,9 +308,9 @@ niżej pozostają aktualne także po 16.09, 24.09, 1.10.2026 i 1.01.2027.
 - `poz. 1098` (1.01.2027, OKI) — art. 3b § 2–3, 297, 298, 299 § 1, 299c, 306 § 2;
   ⛔ **NIE dotyka art. 70** (zapis „dotyka art. 70" z 2026-09-12i był błędny).
 
-⚠️ **Zmiana terminowa od 1.10.2026 (poz. 846, art. 1 pkt 57):** art. 213 § 5 —
+⚠️ **Zmiana terminowa obowiązująca od 1.10.2026 (poz. 846, art. 1 pkt 57):** art. 213 § 5 —
 odmowa uzupełnienia lub sprostowania decyzji następuje postanowieniem **bez zażalenia**
-(dziś: „na które służy zażalenie"), a **termin do wniesienia odwołania od decyzji lub
+(do 30.09.2026: „na które służy zażalenie"), a **termin do wniesienia odwołania od decyzji lub
 skargi biegnie od dnia doręczenia tego postanowienia**. Art. 228 § 1 pkt 3 — pozostawienie
 odwołania bez rozpatrzenia także przy niespełnieniu warunków z art. 168 § 2, 3 lub 3a.
 
@@ -344,7 +343,7 @@ postępowania w sprawie o **przestępstwo lub wykroczenie skarbowe**, o którym
 podatnik został zawiadomiony (§ 6 pkt 1) i wniesienia **skargi do sądu
 administracyjnego** (§ 6 pkt 2).
 
-⛔ **Art. 70 § 6 pkt 1 Op jest w mocy na 12.09.2026** — sprawdzone w treści
+⛔ **Art. 70 § 6 pkt 1 Op jest w mocy na 23.12.2026** — sprawdzone w treści
 tekstu jednolitego. Krążące twierdzenie o jego uchyleniu nie znalazło
 potwierdzenia w ustawach `Dz.U. 2026 poz. 825` ani `poz. 846`; przed powołaniem
 się na uchylenie **wskazać konkretną ustawę i datę wejścia w życie**.
@@ -545,18 +544,18 @@ gdy klient zgłasza się po latach.
 
 ⚠️ Opłata od pozwu o uchylenie albo stwierdzenie nieważności uchwały: **opłata
 stała 200 zł** w sprawach o uchylenie uchwały organu spółdzielni lub wspólnoty
-(art. 27 KSCU) — ⛔ dla uchwał **spółek handlowych** odczytać właściwy przepis
-przy sprawie; to inna kategoria niż spółdzielnie.
+(art. 27 KSCU) — ⛔ dla uchwał **spółek handlowych** opłata stała **5000 zł**
+(art. 29 pkt 3–5 KSCU); to inna kategoria niż spółdzielnie.
 
 
 ---
 
 ## Prawo pracy (KP) — z odczytu treści
 
-✅ [VER] RZĄD 1 2026-09-12n — `Dz.U. 2025 poz. 277`. **KROK 2C:** nowelizacja
-`Dz.U. 2026 poz. 1046` (w życie **5.11.2026**) zmienia art. 18³ᵃ, 18³ᵈ–18³ᵍ, 94, 94³–94³ᵃ, 104¹ <!-- korekta 2026-09-16 F-189: wcześniej „11, 18, 94, 104" — art. 11 nie jest zmieniany -->
+✅ [VER] RZĄD 1 2026-12-23 — t.j. `Dz.U. 2026 poz. 1245`. **KROK 2C:** nowelizacja
+`Dz.U. 2026 poz. 1046` (obowiązuje od **5.11.2026**) zmienia art. 18³ᵃ, 18³ᵈ–18³ᵍ, 94, 94³–94³ᵃ, 104¹ <!-- korekta 2026-09-16 F-189: wcześniej „11, 18, 94, 104" — art. 11 nie jest zmieniany -->
 KP oraz art. 47 i 461 KPC — **nie dotyka** art. 52, 109, 112, 264, 265 ani 291.
-⚠️ Wchodzi za niespełna dwa miesiące; przy sprawie po tej dacie odczytać ponownie.
+⚠️ Art. 18³ᵃ–18³ᵍ i 94³–94³ᵃ KP czytać już w brzmieniu tej nowelizacji.
 
 | Termin | Czynność | Podstawa |
 |---|---|---|
@@ -725,7 +724,7 @@ cały akt w jednym pliku, bez limitu pobrania. Cała sekcja jest już RZĘDU 1.
 `2026/548` (art. 34 ust. 2a, od 23.07.2026), `2026/1003` (art. 59a, od 28.10.2026) — żadna
 nie dotyczy trybu ani terminów. KPA `2025/1691`, PPSA `2026/143`.
 ⚠️ Terminy z samego RODO (72 h, miesiąc na odpowiedź, 3 miesiące z art. 78 ust. 2) — akt UE,
-**niezweryfikowany w RZĘDZIE 1** z tego środowiska (EUR-Lex niedostępny maszynowo).
+zob. sekcję RODO w tym pliku.
 
 | Termin | Czynność | Podstawa |
 |---|---|---|
@@ -769,8 +768,8 @@ dla terminu 3.04.2027 jest błędne (poprawione w `dr-11` 2026-09-16k).
 ## Zamówienia publiczne (PZP) — środki ochrony prawnej (dodane 2026-09-16j, F-135)
 
 ✅ [VER] RZĄD 1 2026-09-16j — PZP t.j. `Dz.U. 2026 poz. 793` (ogłoszony 16.06.2026; obejmuje
-zmiany z 13.03.2026); KPC `2026/468`; KSCU `2025/1228`. KROK 2C: metryka `DU/2019/2019` —
-brak nowelizacji po t.j.
+zmiany z 13.03.2026); KPC `2026/468`; KSCU `2025/1228`. KROK 2C (2026-12-23): po t.j.
+`2026/1347` (od 1.12.2026: art. 214, 364) i `2026/1542` (od 1.01.2027: art. 11 ust. 5 pkt 9) — nie dotykają terminów.
 
 | Termin | Czynność | Podstawa |
 |---|---|---|

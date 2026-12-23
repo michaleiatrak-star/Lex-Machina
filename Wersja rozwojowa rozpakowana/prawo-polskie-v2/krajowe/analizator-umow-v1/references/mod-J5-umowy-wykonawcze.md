@@ -58,7 +58,7 @@ REKOMENDACJA DLA WYKONAWCY:
 **DZ-3 — Wynagrodzenie ryczałtowe a zmiany zakresu (HIGH RISK)**
 ```
 PRAWO: KC art. 632 → wynagrodzenie ryczałtowe = stałe, bez podwyżki za dodatkową pracę
-  Wyjątek: "rażąca strata" (art. 632 §2 KC) → sąd może podwyższyć (rzadko stosowane)
+  Wyjątek: "rażąca strata" (art. 632 §2 KC) → sąd może podwyższyć ryczałt lub rozwiązać umowę (rzadko stosowane)
 
 PUŁAPKA: Klient zmienia zakres w trakcie ("scope creep") → wykonawca realizuje bez dodatkowej zapłaty
 
@@ -112,7 +112,7 @@ REKOMENDACJA:
 
 ## J.11 UGODA I POROZUMIENIE
 
-**Podstawa: KC art. 917–919**
+**Podstawa: KC art. 917–918**
 
 ### Pułapki:
 
@@ -129,18 +129,20 @@ OCHRONA:
   → Przy wątpliwościach: ugoda sądowa > ugoda pozasądowa (sąd bada świadomość stron)
 
 PAMIĘTAJ: Zrzeczenie wynagrodzenia pracowniczego → art. 84 KP → nieważne
-  Nawet w ugodzie pracownik nie może się zrzec wypłaconego wynagrodzenia
+  Nawet w ugodzie pracownik nie może się zrzec prawa do wynagrodzenia
 ```
 
 **UG-2 — Ugoda zawarta pod wpływem błędu lub przymusu (HIGH RISK)**
 ```
 PRAWO: KC art. 918 → uchylenie się od ugody:
-  Możliwe gdy: strona była w błędzie co do okoliczności faktycznych,
-  które ugoda miała regulować, i błąd był istotny
+  Możliwe tylko gdy: błąd dotyczy stanu faktycznego, który według treści ugody obie strony
+  uważały za niewątpliwy, a spór albo niepewność nie powstałyby, gdyby znały prawdziwy stan (§ 1)
+  Odnalezienie dowodów co do roszczeń nie wystarcza, chyba że ugodę zawarto w złej wierze (§ 2)
   UWAGA: Błąd co do prawa NIE jest podstawą uchylenia (weryfikuj aktualnie: sn.pl)
 
 PUŁAPKA: "Rozwiązanie sporu" gdy jedna strona nie znała kluczowych faktów
-  (np. nieznane faktury, ukryte wady, fałszywe dokumenty)
+  (np. nieznane faktury, ukryte wady) → samo to nie wystarcza (art. 918 KC); przy podstępie
+  lub fałszywych dokumentach rozważ art. 86 KC i art. 918 § 2 in fine
   → Uchylenie możliwe w ciągu roku od wykrycia błędu (art. 88 KC)
 ```
 

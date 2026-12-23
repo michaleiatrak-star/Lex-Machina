@@ -39,9 +39,9 @@ Najczęściej stosowane przepisy wg dziedzin (ORIENTACYJNIE — weryfikuj online
 - art. 87 §1 — dopuszczalność potrąceń z wynagrodzenia
 - art. 94 pkt 1, 2, 9a — obowiązki pracodawcy
 - art. 99 §1–2 — odszkodowanie za wadliwe świadectwo pracy
-- art. 101² §2 — zakaz konkurencji: wymóg wynagrodzenia
+- art. 101² § 1 i 3 — zakaz konkurencji po ustaniu stosunku pracy: wymóg odszkodowania (min. 25 % wynagrodzenia)
 - art. 109 §2 — wymóg wysłuchania pracownika przed karą porządkową
-- art. 167¹ — urlop a zwolnienie ze świadczenia pracy
+- art. 167¹ — urlop w okresie wypowiedzenia (zwolnienie ze świadczenia pracy: art. 36²)
 - art. 171 §1 — ekwiwalent za niewykorzystany urlop
 - art. 264 §1 — terminy zawite na odwołania od wypowiedzenia (21 dni)
 - art. 265 — przywrócenie terminu na odwołanie
@@ -61,7 +61,7 @@ Najczęściej stosowane przepisy wg dziedzin (ORIENTACYJNIE — weryfikuj online
 - art. 481 — odsetki za opóźnienie
 
 ### Prawo procesowe cywilne (KPC)
-- art. 3 §1 — obowiązek mówienia prawdy procesowej
+- art. 3 — obowiązek mówienia prawdy procesowej
 - art. 6 §2 — koncentracja materiału dowodowego
 - art. 227 — przedmiot dowodu (fakty istotne dla rozstrzygnięcia)
 - art. 230 — milczenie jako przyznanie faktu
@@ -69,7 +69,7 @@ Najczęściej stosowane przepisy wg dziedzin (ORIENTACYJNIE — weryfikuj online
 - art. 232 — obowiązek dowodowy stron
 - art. 233 §1 — swobodna ocena dowodów
 - art. 233 §2 — odmowa/utrudnianie dowodu na niekorzyść strony
-- art. 302 §2 — ocena odmowy zeznań przez stronę
+- art. 302 § 1 — ocena niestawiennictwa lub odmowy zeznań przez stronę
 
 ### Prawo karne materialne (KK)
 - art. 190a — stalking

@@ -91,8 +91,8 @@ WYŁĄCZENIE NA WNIOSEK (art. 49 KPC, "iudex suspectus"):
   ⚠️⚠️ ZAKTUALIZOWANO 2026-06-13 — LINIA ORZECZNICZA TK JEST SZERSZA NIŻ
   JEDEN WYROK, A JEJ OBOWIĄZYWANIE JEST PRZEDMIOTEM SPORU KONSTYTUCYJNEGO:
 
-  WYROK TK P 10/19 (23.02.2022, ogłoszony — status publikacji w Dz.U. SPORNY,
-  patrz niżej; ZWERYFIKOWANO ONLINE: trybunal.gov.pl, rzeczpospolita.pl):
+  WYROK TK P 10/19 (23.02.2022, opublikowany: Dz.U. 2022 poz. 480;
+  ZWERYFIKOWANO ONLINE: trybunal.gov.pl, api.sejm.gov.pl):
   Dotyczył pytania prawnego SN (Izba Kontroli Nadzwyczajnej) ws. art. 49 §1 KPC.
   TK: rozumienie art. 49 §1 KPC jako dopuszczające wyłączenie sędziego
   WYŁĄCZNIE z powodu okoliczności powołania go przez Prezydenta na wniosek
@@ -126,8 +126,9 @@ WYŁĄCZENIE NA WNIOSEK (art. 49 KPC, "iudex suspectus"):
   nie istnieje w polskim porządku — żaden organ nie może "unieważnić" wyroku
   przez niepublikowanie.
   → Rząd: praktycznie IGNORUJE tę argumentację (nie publikuje).
-  → SKUTEK DLA PRAKTYKI: P 10/19 i P 7/23 NIE SĄ opublikowane w Dz.U.
-    (stan na 06.2026). Czy "obowiązują" zależy od tego, czy sąd/organ uznaje
+  → SKUTEK DLA PRAKTYKI: P 13/19 (Dz.U. 2020 poz. 1017) i P 10/19 (Dz.U. 2022
+    poz. 480) SĄ opublikowane; P 7/23 NIE jest (stan na 23.12.2026; tylko OTK ZU
+    A/2026, poz. 39). Czy P 7/23 "obowiązuje", zależy od tego, czy sąd/organ uznaje
     autorytet TK w obecnym składzie — SYTUACJA JEST DYNAMICZNA I POLITYCZNIE
     SPORNA. Część sądów powszechnych (zwłaszcza "starego nadania") w praktyce
     NADAL uwzględnia wnioski o wyłączenie neosędziów, powołując się
@@ -140,8 +141,8 @@ WYŁĄCZENIE NA WNIOSEK (art. 49 KPC, "iudex suspectus"):
 
   REGUŁA PRAKTYCZNA: argument "neoKRS jako podstawa wyłączenia sędziego"
   ma DZIŚ status PODWÓJNIE niejednoznaczny: (1) merytorycznie — TK (P 10/19,
-  P 7/23) mówi NIE, ETPCz/TSUE sugerują inaczej; (2) formalnie — czy wyroki
-  TK w ogóle "obowiązują" przy niepublikowaniu, to spór konstytucyjny sam
+  P 7/23) mówi NIE, ETPCz/TSUE sugerują inaczej; (2) formalnie — czy P 7/23
+  "obowiązuje" mimo niepublikowania, to spór konstytucyjny sam
   w sobie. PRZED powołaniem się na którąkolwiek linię — web_search:
   "wyłączenie sędziego neoKRS [aktualny miesiąc/rok] orzecznictwo SN ETPCz status"
   i sprawdź NAJNOWSZE orzeczenie SĄDU, przed którym sprawa się toczy —
@@ -175,7 +176,8 @@ PRAWO ODMOWY ZEZNAŃ (art. 261 KPC) — wyłącznie dla:
 PRAWO ODMOWY ODPOWIEDZI NA KONKRETNE PYTANIE (art. 261 §2 KPC, analog
   KPK art. 183): gdy odpowiedź mogłaby narazić świadka (lub bliskich) na
   ODPOWIEDZIALNOŚĆ KARNĄ, dotkliwą i bezpośrednią szkodę majątkową, lub
-  pociągać za sobą ZNIEWAŻENIE świadka/bliskich
+  narazić ich na HAŃBĘ, albo gdy zeznanie łączyłoby się z pogwałceniem
+  istotnej tajemnicy zawodowej
   → To JEST forma uwzględnienia "interesu własnego" świadka — ale ograniczona
     do KONKRETNEGO PYTANIA, nie całości zeznań
 
@@ -254,7 +256,7 @@ Weryfikacja: KC art. 83 (Dz.U. 2026 poz. 795 t.j.)
 
 PRZEPIS (art. 83 §1 KC):
   "Nieważne jest oświadczenie woli złożone drugiej stronie za jej zgodą
-  dla ukrycia innej czynności prawnej. Jeżeli oświadczenie takie zostało
+  dla pozoru. Jeżeli oświadczenie takie zostało
   złożone dla ukrycia innej czynności prawnej, ważność oświadczenia ocenia
   się według właściwości tej czynności."
 
@@ -329,7 +331,8 @@ PRÓG KONTROLI (dla osób prawnych — domniemanie):
 
 OBOWIĄZEK REJESTRACJI W CRBR:
   → Spółki handlowe (z wyłączeniem spółek publicznych) — obowiązek
-    zgłoszenia w terminie 7 dni od wpisu do KRS / zmiany danych
+    zgłoszenia w terminie 14 dni od wpisu do KRS / zmiany danych; bez sobót i dni
+    ustawowo wolnych od pracy (art. 60 ust. 1, 1a i 2)
   → Sankcja za niezgłoszenie: kara pieniężna do 1 000 000 zł (art. 153
     ustawy AML)
 
@@ -368,7 +371,7 @@ w ciągu ostatnich 3 lat) opisany w:
 ```
 view dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md
 ```
-sekcja 6.1 (art. 56-57 PZP) — NIE myl zakresów pokrewieństwa między
+sekcja 6.1 (art. 56 PZP) — NIE myl zakresów pokrewieństwa między
 tymi dwoma odrębnymi reżimami proceduralnymi.
 
 ## QUALITY GATE

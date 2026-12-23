@@ -75,7 +75,7 @@
 
 | Dokument | Podstawa prawna | Kiedy wymagany | Sekcja |
 |---|---|---|---|
-| Polityka prywatności (strona/aplikacja) | RODO art. 13/14, ustawa o świadczeniu usług drogą elektroniczną (cookies) | praktycznie zawsze przy zbieraniu danych online | J21.2 |
+| Polityka prywatności (strona/aplikacja) | RODO art. 13/14, Prawo komunikacji elektronicznej art. 399 (cookies) | praktycznie zawsze przy zbieraniu danych online | J21.2 |
 | Klauzula informacyjna (art. 13/14 RODO) | RODO art. 13 (zbieranie od osoby) / art. 14 (od osoby trzeciej) | KAŻDE zbieranie danych osobowych | J21.2 |
 | Rejestr czynności przetwarzania (RCP) | RODO art. 30 ust. 1 | administrator ≥250 osób ZATRUDNIONYCH LUB przetwarzanie nie-okazjonalne / dane szczególnych kategorii / wysokie ryzyko (wyjątki art. 30 ust. 5 — WERYFIKUJ) | J21.3 |
 | Rejestr kategorii czynności przetwarzania (RCO) | RODO art. 30 ust. 2 | dla podmiotów przetwarzających (processor) | J21.3 |
@@ -142,9 +142,9 @@ PUŁAPKI:
   przetwarzania — KAŻDA polityka musi odpowiadać RZECZYWISTYM procesom
   (audyt przed redakcją!)
 □ brak rozróżnienia cookies analitycznych/marketingowych vs niezbędnych —
-  cookies niezbędne nie wymagają zgody, inne — wymagają (Prawo
-  telekomunikacyjne / ustawa o świadczeniu usług drogą elektroniczną,
-  weryfikuj aktualny status po implementacji ePrivacy)
+  cookies niezbędne nie wymagają zgody, inne — wymagają (art. 399
+  Prawa komunikacji elektronicznej, Dz.U. 2024 poz. 1221; zwolnienie
+  z ust. 3 — transmisja komunikatu lub usługa żądana przez użytkownika)
 □ podstawa prawna "zgoda" dla procesu, który faktycznie odbywa się na
   podstawie umowy/obowiązku prawnego — błędna podstawa = ryzyko, że osoba
   może "wycofać zgodę" dla procesu, który administrator chce/musi
@@ -185,7 +185,7 @@ zlecenie): nazwa/kontakt procesora i każdego administratora w jego imieniu,
 kategorie przetwarzań dla każdego administratora, przekazania do państw
 trzecich, opis środków bezpieczeństwa.
 
-FORMAT: RODO nie przewiduje formy — najczęściej tabela/arkusz (Excel,
+FORMAT: forma pisemna, w tym elektroniczna (art. 30 ust. 3 RODO) — najczęściej tabela/arkusz (Excel,
 dedykowany system). Praktyczna rekomendacja: jeden wiersz = jeden proces
 przetwarzania, aktualizacja przy KAŻDEJ zmianie procesu.
 ```
@@ -300,7 +300,7 @@ ELEMENTY PROCEDURY WEWNĘTRZNEJ:
 wg ELI) NIE zmienia art. 104 ani 77² KP — zmienia formę czynności
 („w postaci papierowej lub elektronicznej”), art. 171 § 4–5 KP oraz
 art. 4 ust. 3 i art. 8 ust. 2 UZFŚS. Progi poniżej obowiązywały już
-w t.j. Dz.U. 2026 poz. 1245; t.j. KP 2026/1245.)
+przed nią, m.in. w t.j. Dz.U. 2018 poz. 917; aktualny t.j. KP 2026/1245.)
 
 BRZMIENIE OBOWIĄZUJĄCE — art. 104 KP (t.j. 2026/1245):
 - § 1¹: pracodawca zatrudniający CO NAJMNIEJ 50 PRACOWNIKÓW wprowadza
@@ -378,9 +378,10 @@ KOREKTA 2026-12-16: było „który DOPIERO TERAZ zrównano na 50”)
 ZWIĄZKÓW ZAWODOWYCH:
 - u pracodawców ≥50 pracowników (oraz 20-49 nieobjętych układem zbiorowym)
   BEZ działającej zakładowej organizacji związkowej — postanowienia
-  regulaminu ZFŚS dotyczące w szczególności WYSOKOŚCI ODPISU na Fundusz
-  lub DECYZJI O JEGO NIETWORZENIU WYMAGAJĄ UZGODNIENIA z pracownikami
-  WYBRANYMI PRZEZ ZAŁOGĘ do reprezentowania jej interesów
+  REGULAMINU WYNAGRADZANIA o WYSOKOŚCI ODPISU na Fundusz lub o JEGO
+  NIETWORZENIU WYMAGAJĄ UZGODNIENIA z pracownikami WYBRANYMI PRZEZ ZAŁOGĘ
+  do reprezentowania jej interesów (art. 4 ust. 3 UZFŚS); z tymi samymi
+  pracownikami uzgadnia się regulamin ZFŚS (art. 8 ust. 2 UZFŚS)
 - cel: zwiększenie reprezentacji pracowniczej i ujednolicenie sposobu
   reprezentacji w różnych sprawach prawa pracy (jeden mechanizm
   reprezentacji, nie ad hoc dla każdej sprawy)
@@ -476,9 +477,12 @@ prawu do usunięcia w tym zakresie (art. 17 ust. 3 lit. b RODO).
 REGULAMIN MONITORINGU (KP art. 22¹–22³):
 □ cel monitoringu (bezpieczeństwo pracowników, ochrona mienia, kontrola
   produkcji, zachowanie tajemnicy — katalog z art. 22² §1, weryfikuj)
-□ zakres (pomieszczenia/obszar) — WYŁĄCZENIA: pomieszczenia sanitarne,
-  szatnie, palarnie, pomieszczenia ZZ (poza zgodą — weryfikuj wyjątki)
-□ okres przechowywania nagrań (WERYFIKUJ aktualny termin w KP)
+□ zakres (pomieszczenia/obszar) — WYŁĄCZENIA: pomieszczenia ZZ — bezwzględnie
+  (§ 1¹); sanitarne, szatnie, stołówki, palarnie — chyba że niezbędne i bez
+  naruszenia godności, a w sanitarnych także uprzednia zgoda ZZ lub
+  przedstawicieli pracowników (§ 2)
+□ okres przechowywania nagrań: do 3 miesięcy (art. 22² § 3 KP; dłużej, gdy
+  nagranie jest lub może być dowodem — § 4)
 □ obowiązek informacyjny: oznaczenie monitorowanych obszarów + poinformowanie
   pracowników PRZED rozpoczęciem monitoringu (forma — po Dz.U. 2026/25
   możliwa "postać papierowa lub elektroniczna", art. 22² §8)
@@ -490,18 +494,17 @@ REGULAMIN KORZYSTANIA ZE SPRZĘTU SŁUŻBOWEGO / POCZTY / INTERNETU:
   / dozwolony)
 □ zasady bezpieczeństwa (hasła, VPN, urządzenia mobilne — BYOD jeśli
   dotyczy)
-□ konsekwencje naruszenia (odpowiedzialność porządkowa wg KP — kary
-  porządkowe wymagają regulaminu pracy jako podstawy!)
+□ konsekwencje naruszenia (odpowiedzialność porządkowa wg art. 108 KP;
+  regulamin pracy ma zawierać informację o karach — art. 104¹ § 2 KP)
 □ POWIĄZANIE z monitoringiem poczty/Internetu (art. 22³ KP) — regulamin
   powinien być spójny z regulaminem monitoringu
 
 ⚠️ JEŚLI PRACODAWCA NIE MA REGULAMINU PRACY (po zmianie progów — patrz
 J21.4, pracodawcy <50 bez wniosku ZZ): kary porządkowe (upomnienie, nagana,
-kara pieniężna — art. 108 i n. KP) WYMAGAJĄ podstawy w regulaminie pracy
-LUB w samej ustawie. Sprawdź, czy brak regulaminu ogranicza możliwość
-stosowania kar porządkowych za naruszenia regulaminu sprzętu/monitoringu —
-może być potrzebna podstawa w UMOWIE O PRACĘ lub odrębnym dokumencie
-zaakceptowanym przez pracownika.
+kara pieniężna) stosuje się wprost na podstawie art. 108 KP. Sprawdź, czy
+zasady korzystania ze sprzętu należą do ustalonej i znanej pracownikowi
+organizacji i porządku pracy (§ 1); kara pieniężna tylko w przypadkach z § 2.
+Katalogu kar nie można rozszerzyć umową ani regulaminem.
 ```
 
 ### J21.7a POLITYKA KORZYSTANIA Z AI W ORGANIZACJI (dodane 2026-07-30)
@@ -522,16 +525,18 @@ Art. 4 AI Act — obowiązek kompetencyjny (AI literacy):
   □ Obowiązuje OD 2.02.2025 r. — to już aktualne prawo, nie przyszły wymóg
   □ Obejmuje pracowników ORAZ osoby trzecie działające w imieniu organizacji
     (podwykonawcy, konsultanci)
-  □ Standard: "wystarczający poziom znajomości AI", dostosowany do wiedzy
+  □ Standard (brzmienie po zmianie 2026/1744): środki wspierające rozwój
+    kompetencji, bez obowiązku zapewnienia określonego poziomu u poszczególnych
+    osób; dostosowane do wiedzy
     technicznej, doświadczenia, wykształcenia i kontekstu użycia (np. dyrektor
     finansowy używający AI do prognoz i asystentka piszą maile z AI — różne
     programy szkoleniowe, obie udokumentowane)
-  □ Jednorazowe, ogólne szkolenie NIE wystarcza — wymagane podejście
-    systematyczne, ciągłe, z dokumentacją (programy, wskaźniki uczestnictwa,
+  □ Przepis nie narzuca formy środków; dobra praktyka: zamiast jednorazowego
+    ogólnego szkolenia podejście systematyczne, ciągłe, z dokumentacją (programy, wskaźniki uczestnictwa,
     wyniki ocen, regularne aktualizacje)
 
-Art. 50 AI Act — obowiązki transparentności (⚠️ stosowany OD 2.08.2026 r.
-  — sprawdź AKTUALNĄ datę względem dnia sesji, to nadchodzący/świeży termin):
+Art. 50 AI Act — obowiązki transparentności (stosowany OD 2.08.2026 r.;
+  art. 50 ust. 2 dla systemów sprzed tej daty — od 2.12.2026, art. 111 ust. 4):
   □ Obowiązek informowania o interakcji z AI (chatboty, asystenci głosowi)
     — nie dotyczy, gdy jest to całkowicie oczywiste z kontekstu
   □ Obowiązek ujawniania treści typu deepfake (obrazy/wideo/audio generowane

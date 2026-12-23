@@ -114,7 +114,7 @@ NIE AKTYWUJ gdy:
 │     │                                  │        │ NIP? (sprawdź IBAN → NIP)     │
 └─────┴──────────────────────────────────┴────────┴──────────────────────────────┘
 
-Łącznie: 10 elementów (E01–E10) | Wagi: ★★★★=4, ★★★=3, ★★=2, ★=1 | Max: 28 pkt
+Łącznie: 10 elementów (E01–E10) | Wagi: ★★★★=4, ★★★=3, ★★=2, ★=1 | Max: 26 pkt
 Próg większościowy: podmiot z ≥ 60% sumy ważonej dostępnych elementów = PODMIOT WSKAZANY
 ```
 
@@ -249,7 +249,7 @@ KLASYFIKACJA BŁĘDÓW PESEL → ANOMALIE MOD-DOKUMENT-ANOMALIE
   ERR-CK (błąd sumy kontrolnej) → ANOMALIA KLASA III
     → PESEL statystycznie nie może być przypadkowo błędny na P11
     → Wniosek: przepisanie z błędem lub podanie nieprawidłowego PESEL
-    → Rozważ wniosek o weryfikację tożsamości przez organ (art. 212 KPC)
+    → Rozważ wniosek o ustalenie numeru PESEL pozwanego przez sąd (art. 208¹ KPC)
 
   ERR-F (błąd formatu) → ANOMALIA KLASA I
     → Braki cyfr, spacje, litery = błąd maszynowy/edycyjny
@@ -489,7 +489,7 @@ KWALIFIKACJA: błąd pisarski jednej cyfry NIP nabywcy przy prawidłowej nazwie 
 
 ARGUMENT: faktura identyfikuje nabywcę przez nazwę i adres; błąd jednej cyfry NIP
 nie pozbawia prawa do odliczenia VAT gdy transakcja jest rzeczywista i nabywca
-jednoznacznie zidentyfikowalny (WERYFIKUJ: orzecznictwo TSUE C-563/11, NSA).
+jednoznacznie zidentyfikowalny (TSUE, wyrok C-516/14 Barlis 06, pkt 42–44; orzecznictwo NSA — WERYFIKUJ).
 ```
 
 ### SYTUACJA-2: Umowa B2B z błędną firmą na nagłówku
@@ -509,8 +509,8 @@ Analiza ISU:
   E08 (Pieczęć) → podmiot_B (córka)
 
 WYNIK ISU-2:
-  Podmiot_A (matka): 1 element (E02 — nazwa w nagłówku) = 4 pkt = 14%
-  Podmiot_B (córka): 7 elementów = 24 pkt = 86%
+  Podmiot_A (matka): 1 element (E02 — nazwa w nagłówku) = 4 pkt = 17%
+  Podmiot_B (córka): 7 elementów = 19 pkt = 83%
 
 KWALIFIKACJA: PODMIOT WSKAZANY = podmiot_B (spółka-córka).
   Nazwa w nagłówku = błąd pisarski (skopiowany z wzorca matki).
@@ -598,7 +598,7 @@ NORMY KRAJOWE:
 PRAWO PODATKOWE (faktury):
   □ Art. 106e USTAWY o VAT — elementy obowiązkowe faktury
   □ Art. 88 USTAWY o VAT — zakaz odliczenia (weryfikuj czy błąd formalny mieści się)
-  □ Orzecznictwo TSUE: C-563/11, C-250/21 (błędy formalne ≠ nieuczciwa transakcja)
+  □ Orzecznictwo TSUE: C-516/14 Barlis 06 (same braki formalne faktury nie odbierają prawa do odliczenia, gdy organ ma dane o przesłankach materialnych)
     → WERYFIKUJ AKTUALNOŚĆ na curia.europa.eu
   □ Orzecznictwo NSA: sygnatur NIE cytuj z pamięci → web_search "NSA błąd NIP faktura VAT"
 

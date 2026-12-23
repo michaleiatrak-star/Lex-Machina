@@ -15,17 +15,15 @@
 Weryfikacja online: KK art. 115 §11 (Dz.U. 2026 poz. 1342 t.j.) + orzecznictwo SN
 Definicja ustawowa: BRAK — pojęcie ocenne
 Definicja orzecznicza (SN):
-  "Faktyczne wspólne pożycie" = trwały związek obojga płci o charakterze
-  quasi-małżeńskim: wspólne zamieszkanie + wspólne pożycie fizyczne +
-  wspólne prowadzenie gospodarstwa domowego
-  ⚠️ SN: tradycyjnie tylko związek osoba fizyczna różnej płci (konkubinat);
-  od 2020–2022 orzecznictwo się zmienia — weryfikuj aktualne wyroki SN/TK
-  TSUE C-124/20 (Viking Line) + ETPCz (Fedotova): możliwy wpływ na interpretację
+  KK mówi „osoba pozostająca we wspólnym pożyciu” = relacja faktyczna, w której
+  istnieją jednocześnie więzi duchowe (emocjonalne), fizyczne i gospodarcze
+  (wspólne gospodarstwo domowe); brak jednej z więzi nie wyklucza pożycia, gdy jest
+  obiektywnie usprawiedliwiony (uchwała 7 sędziów SN z 25.02.2016, I KZP 20/15)
+  ⚠️ Odmienność płci NIE jest warunkiem wspólnego pożycia (I KZP 20/15)
+  ETPCz (Fedotova): możliwy wpływ na interpretację
 Skutki procesowe (art. 115 §11 KK):
   → Osoba pozostająca we faktycznym wspólnym pożyciu = "osoba najbliższa"
   → Prawo odmowy zeznań (art. 182 KPK)
-  → Obrona konieczna dla ochrony tej osoby
-  → Zakaz prowadzenia postępowania (art. 17 §1 pkt 11 KPK — weryfikuj)
 Reguła: Ocena ad casum (ORKA-REG-04) — sąd ocenia na podstawie całokształtu
 faktów. Formalne zameldowanie ≠ kryterium; brak formalnego związku ≠ wykluczenie.
 web_search: "faktyczne wspólne pożycie art 115 §11 KK SN 2024 2025 para tej samej płci"
@@ -101,11 +99,13 @@ CECHY HIPOTEKI:
 
 RODZAJE:
   Umowna — ustanawiana umową dłużnika z wierzycielem
-  Przymusowa — na podstawie tytułu wykonawczego (wyrok, ugoda)
-  Ustawowa — z mocy prawa (Skarb Państwa, ZUS, fiskus)
+  Przymusowa — na podstawie tytułu wykonawczego (art. 109), a także m.in. postanowienia
+    o zabezpieczeniu lub decyzji administracyjnej (art. 110; tu należności publicznoprawne)
+  Hipoteki z mocy prawa (bez wpisu) ustawa nie przewiduje — wpis jest niezbędny (art. 67)
 
 WYGAŚNIĘCIE (art. 94 u.k.w.h.):
-  Wygaśnięcie wierzytelności → hipoteka wygasa z mocy prawa
+  Wygaśnięcie wierzytelności → hipoteka wygasa z mocy prawa, chyba że ze stosunku prawnego
+    mogą powstać kolejne wierzytelności podlegające zabezpieczeniu
   Wykreślenie z KW: konieczne mimo wygaśnięcia z mocy prawa (deklaratoryjne)
 
 REGUŁA PROCESOWA: hipoteka w KW → wierzyciel może prowadzić egzekucję
@@ -130,7 +130,7 @@ DEFINICJA USTAWOWA (art. 405 KC):
 
 SZCZEGÓLNY PRZYPADEK — NIENALEŻNE ŚWIADCZENIE (art. 410 KC):
   → Świadczono w wykonaniu nieważnej czynności prawnej
-  → Świadczono w celu, który nie został osiągnięty (causa finita)
+  → Świadczono w celu, który nie został osiągnięty; podstawa świadczenia odpadła (causa finita)
   → Świadczono pod przymusem
   → Wiedza o braku zobowiązania wyklucza condictio (art. 411 pkt 1 KC)
 
@@ -154,11 +154,12 @@ ODRÓŻNIENIE od odpowiedzialności kontraktowej i deliktowej:
 
 ### BAS-004 — Dziecko niepełnosprawne
 ```
-Weryfikacja: ustawa o rehabilitacji zawodowej i społecznej art. 1 ust. 1
+Weryfikacja: ustawa o rehabilitacji zawodowej i społecznej art. 4a ust. 1
   (Dz.U. 2026 poz. 884 t.j.) — ZWERYFIKOWANO
-Definicja: Osoba z naruszoną sprawnością fizyczną lub psychiczną o przewidywanym
-okresie powyżej 12 miesięcy, wymagająca opieki lub pomocy przewyższającej wsparcie
-typowe dla wieku.
+Definicja: Osoba, która nie ukończyła 16 lat, z naruszoną sprawnością fizyczną lub psychiczną
+o przewidywanym okresie trwania powyżej 12 miesięcy, z powodu wady wrodzonej, długotrwałej
+choroby lub uszkodzenia organizmu, wymagająca całkowitej opieki lub pomocy w zaspokajaniu
+podstawowych potrzeb życiowych w sposób przewyższający wsparcie potrzebne w danym wieku.
 Podstawa: ustawa o rehabilitacji zawodowej i społecznej (Dz.U. 2026 poz. 884 t.j.)
 Reguła: Niepełnosprawność dziecka stwierdza PZON (nie lekarz!) — orzeczenie wydaje
 się na wniosek. Bez orzeczenia brak dostępu do świadczeń z tytułu niepełnosprawności.
@@ -178,7 +179,7 @@ w zakresie aktu, dla którego została ustanowiona. Nie przenosi się automatycz
 
 ### BAS-124 — Niezdolność do samodzielnej egzystencji
 ```
-Weryfikacja online: ustawa emerytalno-rentowa art. 13 (Dz.U. 2024 poz. 1542 t.j.)
+Weryfikacja online: ustawa emerytalno-rentowa art. 13 (Dz.U. 2026 poz. 1533 t.j.)
 Definicja: Naruszenie sprawności organizmu w stopniu powodującym konieczność
 stałej lub długotrwałej opieki i pomocy innej osoby w zaspokajaniu podstawowych
 potrzeb życiowych.
@@ -219,7 +220,7 @@ KLUCZOWE PRAWO PROCESOWE:
   → Bez wyjątków, bez wniosku stron
   → Brak obrońcy = bezwzględna przyczyna odwoławcza (art. 439 §1 pkt 10 KPK)
 
-  KPC art. 157 §2: prawo do ZAPISU DŹWIĘKU z akt sprawy
+  KPC art. 9 §2: prawo do ZAPISU DŹWIĘKU z akt sprawy
   → Kluczowe dla niewidomego, który nie może czytać akt pisemnych
 
   Prawo o notariacie: obowiązek przywołania OSOBY ZAUFANEJ na życzenie niewidomego
@@ -252,7 +253,7 @@ Kluczowa granica prawna:
   → Niepoczytalność: art. 31 §1 KK (ocena biegłych psychiatrów — nie stopień NI!)
 
 Obrona obligatoryjna:
-  → Art. 79 §1 pkt 4 KPK: "uzasadniona wątpliwość co do poczytalności"
+  → Art. 79 §1 pkt 3 KPK (poczytalność w czasie czynu) i pkt 4 (stan zdrowia psychicznego a udział w postępowaniu)
   → Każde uzasadnione podejrzenie NI trigguje obowiązek opinii psychiatrycznej
 
 ⚠️⚠️ ALERT 02.06.2026: Rząd PRZYJĄŁ projekt ustawy likwidującej ubezwłasnowolnienie
@@ -271,14 +272,14 @@ Weryfikacja: → prawo-polskie-v2/krajowe/shared/mod-niepelnosprawnosc-intelektu
 Symbol orzeczenia: 03-L (zaburzenia głosu, mowy i choroby słuchu)
 
 Obrona obligatoryjna: art. 79 §1 pkt 2 KPK ("głuchy")
-Prawo do tłumacza PJM: art. 72 §2 KPK — KAŻDA czynność procesowa
-  → bez tłumacza = nieważność; koszt = Skarb Państwa
+Prawo do tłumacza PJM: art. 204 § 1 pkt 1 KPK — przesłuchanie głuchego lub niemego,
+  gdy nie wystarcza porozumienie się za pomocą pisma
   → pouczenie praw wyłącznie pisemne po polsku = NIEWYSTARCZAJĄCE!
 
 Administracja: ustawa o języku migowym (Dz.U. 2023 poz. 20)
-  → organy publ. obowiązane zapewnić tłumacza w 3 dni robocze
+  → osoba uprawniona zgłasza chęć skorzystania co najmniej 3 dni robocze przed zdarzeniem (poza sytuacjami nagłymi); organ zapewnia obsługę w terminie wyznaczonym lub uzgodnionym (art. 12)
 
-Świadczenie wspierające od 2024: ≥70 pkt WZON → 752–4134 zł/mies.
+Świadczenie wspierające od 2024: ≥70 pkt WZON → 40–220 % renty socjalnej miesięcznie (kwotę policz od aktualnej renty socjalnej)
 
 PEŁNA TREŚĆ:
   view prawo-polskie-v2/krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md

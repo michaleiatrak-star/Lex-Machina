@@ -116,7 +116,7 @@ z doktryną tej sekcji.
 |---|---|---|
 | **podstawowa** | **200 % podstawowej stopy lombardowej NBP + 2 %**, ⛔ **nie mniej niż 8 %** | art. 56 § 1 OP |
 | **obniżona** | **50 %** stawki podstawowej | art. 56a § 1 OP |
-| **podwyższona** | **150 %** stawki podstawowej | art. 56b OP |
+| **podwyższona** (tylko VAT i akcyza; gdy zaniżenie przekracza 25 % kwoty należnej i pięciokrotność minimalnego wynagrodzenia albo nie złożono deklaracji i nie zapłacono) | **150 %** stawki podstawowej | art. 56b OP |
 
 ⛔ **Inna kotwica niż w KC.** OP używa **stopy lombardowej**, KC — **referencyjnej**.
 Podstawienie jednej za drugą daje wynik błędny o kilka punktów.
@@ -206,8 +206,8 @@ i danina solidarnościowa **nie są tu przepisywane** — dziedzina
 
 | Wartość | Akt ustanawiający | Stan |
 |---|---|---|
-| minimalne wynagrodzenie | rozporządzenie RM, wydawane co roku we wrześniu | 2026: **4806 zł** — `Dz.U. 2025 poz. 1242` §1 ✅ [VER] RZĄD 1 (odczyt treści) |
-| minimalna stawka godzinowa | jw. | 2026: **31,40 zł** — `Dz.U. 2025 poz. 1242` §2 |
+| minimalne wynagrodzenie | rozporządzenie RM, wydawane co roku we wrześniu | 2026: **4806 zł** — `Dz.U. 2025 poz. 1242` §1 ✅ [VER] RZĄD 1 (odczyt treści); od 1.01.2027: **4950 zł** — `Dz.U. 2026 poz. 1213` §1 |
+| minimalna stawka godzinowa | jw. | 2026: **31,40 zł** — `Dz.U. 2025 poz. 1242` §2; od 1.01.2027: **32,30 zł** — `Dz.U. 2026 poz. 1213` §2 |
 | ustawa o minimalnym wynagrodzeniu (akt bazowy) | `Dz.U. 2024 poz. 1773` | potwierdzony **w podstawie prawnej rozporządzenia** |
 
 ⛔ **Cezura roczna.** Minimalne wynagrodzenie zmienia się 1 stycznia (czasem

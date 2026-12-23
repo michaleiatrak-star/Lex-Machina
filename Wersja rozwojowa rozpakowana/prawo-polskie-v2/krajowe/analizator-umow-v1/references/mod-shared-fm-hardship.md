@@ -57,9 +57,9 @@ MECHANIZM 1 — SIŁA WYŻSZA (vis maior / force majeure):
 
   ⚠️ ZASTRZEŻENIE UMOWNE WYŁĄCZAJĄCE OCHRONĘ FM (art. 473 KC, dodane 2026-07-30):
   Strony mogą UMOWNIE ROZSZERZYĆ odpowiedzialność dłużnika NA przypadki siły
-  wyższej (art. 473 §1 KC) — jeśli umowa zawiera taki zapis (np. "Wykonawca
-  odpowiada za niewykonanie umowy niezależnie od przyczyny" lub podobne
-  sformułowanie rozszerzające odpowiedzialność na zasadzie ryzyka), dłużnik
+  wyższej (art. 473 §1 KC) — ale tylko z powodu OZNACZONYCH okoliczności; ogólny
+  zapis (np. "Wykonawca odpowiada niezależnie od przyczyny") jest podatny na zarzut,
+  że nie wskazuje okoliczności. Gdy umowa wymienia siłę wyższą, dłużnik
   NIE MOŻE powołać się na siłę wyższą, nawet jeśli faktycznie wystąpiła i
   spełnia wszystkie trzy przesłanki powyżej. PUŁAPKA PRZY AUDYCIE: klauzula
   FM w §X umowy może wyglądać poprawnie, ale jeśli klauzula odpowiedzialności
@@ -67,9 +67,9 @@ MECHANIZM 1 — SIŁA WYŻSZA (vis maior / force majeure):
   od przyczyny" lub "na zasadzie ryzyka" — klauzula FM może być w praktyce
   MARTWA. Zawsze sprawdzaj klauzulę FM RAZEM z klauzulą odpowiedzialności,
   nie osobno (patrz też `mod-shared-economic.md` OEK.5).
-  Wyjątek nieusuwalny: art. 473 §2 KC — nawet rozszerzona odpowiedzialność
-  nie może obejmować winy umyślnej wyłączonej z góry (to inny mechanizm niż
-  FM, ale ta sama norma ograniczająca swobodę umów w obu przypadkach).
+  Granica w drugą stronę: art. 473 §2 KC — nieważne jest zastrzeżenie, że
+  dłużnik nie odpowiada za szkodę wyrządzoną umyślnie (dotyczy ograniczania
+  odpowiedzialności, nie jej rozszerzania).
 
 MECHANIZM 2 — HARDSHIP (nadzwyczajna zmiana stosunków):
   Podstawa ustawowa: KC art. 357¹ (rebus sic stantibus)

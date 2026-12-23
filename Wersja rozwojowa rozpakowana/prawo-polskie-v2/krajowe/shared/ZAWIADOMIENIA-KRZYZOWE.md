@@ -71,10 +71,8 @@ Zob. `dr-06-podatki-finanse-publiczne-aml/modules/mod-KAS-kontrola-celno-skarbow
 Jeśli sąd cywilny/administracyjny w toku SWOJEGO postępowania
 natrafi na dowody przestępstwa — obowiązek zawiadomienia ciąży na
 PREZESIE SĄDU (funkcja kierownicza), NIE na sędzim referencie sprawy
-osobiście (patrz niuans wyżej). Osobna podstawa w KPC: art. 474 KPC
-(w postępowaniu nieprocesowym) — potwierdza, że art. 304 §2 KPK
-obejmuje sąd jako instytucję, ale realizowany jest przez jego organ
-kierowniczy.
+osobiście (patrz niuans wyżej). Podstawą jest art. 304 §2 KPK, który
+obejmuje sąd jako instytucję; realizuje go jego organ kierowniczy.
 
 ### RELACJA DO ART. 304 §1 (obowiązek społeczny "każdego")
 Strona/pełnomocnik/świadek w postępowaniu, który sam (nie jako
@@ -104,7 +102,7 @@ na żądanie użytkownika)
 Podstawa: art. 189a KK
   § 1 — handel ludźmi (werbowanie, transport, przekazywanie,
        przyjmowanie osoby w celu jej wykorzystania) — ZBRODNIA,
-       nie krócej niż 3 lata
+       od 3 do 20 lat
   § 2 — PRZYGOTOWANIE do handlu ludźmi — 3 miesiące do 5 lat
   Ściganie: Z URZĘDU, niezależnie od woli pokrzywdzonego
 
@@ -122,16 +120,15 @@ Straż Graniczna, KCIK, zaufanyprawnik.pl):
   → Fundacja La Strada — telefon zaufania 22 628-99-99 — pomoc,
     poradnictwo (NGO, nie organ)
 
-⚠️ **OBOWIĄZEK ZAWIADOMIENIA WZMOCNIONY SANKCJĄ (art. 240 KK) —
-POŁĄCZENIE Z ZASADĄ 304 §1 WYŻEJ:** handel ludźmi jest jedną z
-ENUMERATYWNIE WYMIENIONYCH zbrodni w art. 240 KK, dla których
-obowiązek zawiadomienia NIE jest tylko społeczny (jak dla większości
-przestępstw pod art. 304 §1) — NIEZAWIADOMIENIE organów ścigania o
-WIARYGODNEJ wiedzy o przygotowaniu, usiłowaniu lub dokonaniu handlu
-ludźmi jest SAMO W SOBIE PRZESTĘPSTWEM (art. 240 §1 KK), z sankcją
-karną. To WĄSKI WYJĄTEK od ogólnej zasady "obowiązek społeczny bez
-sankcji" opisanej wyżej — sprawdź dokładny, aktualny katalog czynów
-objętych art. 240 KK przed poradą (katalog bywa nowelizowany).
+⚠️ **OBOWIĄZEK ZAWIADOMIENIA POD SANKCJĄ (art. 240 KK) —
+POŁĄCZENIE Z ZASADĄ 304 §1 WYŻEJ:** art. 189a KK (handel ludźmi) NIE
+JEST wymieniony w art. 240 §1 KK, więc samo niezawiadomienie o handlu
+ludźmi nie jest przestępstwem z art. 240. Katalog obejmuje jednak czyny,
+które często mu towarzyszą: art. 189 (pozbawienie wolności), art. 156,
+art. 197 § 3–5, art. 198, art. 200, art. 252 — wiarygodna wiadomość
+o ich karalnym przygotowaniu, usiłowaniu lub dokonaniu wymaga
+niezwłocznego zawiadomienia (do 3 lat pozbawienia wolności). Sprawdź
+aktualny katalog przed poradą.
 
 POŁĄCZENIE Z PIP (kontrola krzyżowa — patrz cross-ref wyżej):
 inspektor PIP prowadzący kontrolę warunków pracy, natrafiając na
@@ -139,8 +136,8 @@ WSKAŹNIKI handlu ludźmi/pracy przymusowej (np. zatrzymanie
 dokumentów tożsamości pracowników, izolacja, długi za "transport",
 brak swobody rozwiązania umowy) — ma obowiązek zawiadomić
 Policję/prokuraturę na podstawie art. 304 §2 KPK (dla PIP jako
-instytucji) ORAZ osobiście podlega wzmocnionemu reżimowi art. 240 KK
-jeśli poweźmie WIARYGODNĄ wiedzę o handlu ludźmi konkretnie (nie
+instytucji); art. 240 KK dotyczy go osobiście tylko wtedy, gdy ma
+WIARYGODNĄ wiadomość o czynie z jego katalogu, np. z art. 189 KK (nie
 tylko o narušeniach BHP/prawa pracy, które są POZA katalogiem
 sygnalisty, ale SĄ w kompetencji PIP wprost — patrz
 `mod-ustawa-sygnalisci.md`, korekta 2026-07-27b).
@@ -148,9 +145,9 @@ sygnalisty, ale SĄ w kompetencji PIP wprost — patrz
 
 ⚠️ Powyższe zweryfikowane 2026-07-27: zaufanyprawnik.pl, policja.gov.pl
 (kilka jednostek terenowych), mops.krakow.pl, rzeszow.uw.gov.pl —
-8+ źródeł zgodnych co do kar i kanałów zgłoszenia. Dokładny katalog
-art. 240 KK NIEWERYFIKOWANY wprost w tej sesji poza potwierdzeniem,
-że handel ludźmi się w nim znajduje.
+8+ źródeł zgodnych co do kar i kanałów zgłoszenia. Katalog
+art. 240 § 1 KK odczytany 2026-12-23 (t.j. Dz.U. 2026 poz. 1342):
+art. 189a (handel ludźmi) w nim nie ma.
 
 ---
 

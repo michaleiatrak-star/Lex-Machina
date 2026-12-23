@@ -23,7 +23,7 @@ KLUCZOWE AKTY PRAWNE (weryfikuj aktualne teksty):
    
 2. Kodeks cywilny:
    Art. 389–390: umowa przedwstępna (słaby/silny skutek)
-   Art. 394–396: zadatek i zaliczka
+   Art. 394–396: zadatek, umowne prawo odstąpienia, odstępne (zaliczki KC nie reguluje)
    Art. 158: forma aktu notarialnego dla przeniesienia własności nieruchomości
    Art. 535: umowa sprzedaży
    Art. 556–576: rękojmia za wady
@@ -31,9 +31,10 @@ KLUCZOWE AKTY PRAWNE (weryfikuj aktualne teksty):
 3. Ustawa o własności lokali: t.j. Dz.U. 2026 poz. 232 (akt pierwotny Dz.U. 1994 nr 85 poz. 388)
    ⚠ Weryfikuj aktualny tekst jednolity: ELI (RZĄD 1) → "ustawa o własności lokali"
 
-UWAGA PRZEJŚCIOWA: Inwestycje z rachunkiem powierniczym otwartym przed 01.07.2022
-  mogą podlegać starej ustawie deweloperskiej z 2011 r.
-  Sprawdź: data zawarcia umowy deweloperskiej + data wpisu do rejestru inwestycji
+UWAGA PRZEJŚCIOWA: Przedsięwzięcia, w których przed 01.07.2022 rozpoczęto sprzedaż
+  i zawarto co najmniej jedną umowę deweloperską, podlegały ustawie z 2011 r. przez 2 lata
+  (od 01.07.2022); umowy zawarte w tym okresie bez przeniesienia prawa — nadal (art. 76 UUDE)
+  Sprawdź: data rozpoczęcia sprzedaży + data pierwszej umowy + data umowy klienta
 ```
 
 ---
@@ -41,7 +42,7 @@ UWAGA PRZEJŚCIOWA: Inwestycje z rachunkiem powierniczym otwartym przed 01.07.20
 ## J2.2 ANALIZA UMOWY DEWELOPERSKIEJ (UUDE) — CHECKLIST
 
 ```
-ELEMENTY OBOWIĄZKOWE UMOWY DEWELOPERSKIEJ (weryfikuj art. 26 UUDE):
+ELEMENTY OBOWIĄZKOWE UMOWY DEWELOPERSKIEJ (weryfikuj art. 35 UUDE):
 
 □ Dane stron (pełne — Deweloper: KRS/CEIDG, NIP, adres)
 □ Opis nieruchomości (adres, KW, nr działki, powierzchnia użytkowa ±2%)
@@ -57,8 +58,8 @@ ELEMENTY OBOWIĄZKOWE UMOWY DEWELOPERSKIEJ (weryfikuj art. 26 UUDE):
 □ Termin i zasady odbioru lokalu
 □ Oświadczenie nabywcy o zapoznaniu się z prospektem informacyjnym
 
-ALERT: Brak któregokolwiek z elementów → umowa może być nieważna lub nabywca
-  może żądać jej uzupełnienia / zmian.
+ALERT: Brak któregokolwiek z elementów z art. 35 → nabywca może odstąpić od umowy
+  w terminie 30 dni od jej zawarcia (art. 43 ust. 1 pkt 1 i ust. 2 UUDE).
 ```
 
 ---
@@ -95,16 +96,19 @@ SPRAWDŹ:
 ```
 PRAWO (art. 43 UUDE — weryfikuj w ELI (RZĄD 1)):
   Nabywca może odstąpić od umowy deweloperskiej gdy:
-  1. Prospekt informacyjny zawiera informacje niezgodne z umową (14 dni)
-  2. Brak w umowie obligatoryjnych elementów (art. 26 UUDE)
+  1. Umowa jest niezgodna z prospektem, prospektu lub jego zmian nie doręczono, prospekt jest
+     niezgodny ze stanem faktycznym/prawnym lub niekompletny (pkt 2–5; 30 dni od zawarcia umowy)
+  2. Brak w umowie obligatoryjnych elementów (art. 35 UUDE; pkt 1; 30 dni od zawarcia umowy)
   3. Deweloper nie przeniósł własności w terminie z umowy + bezskuteczny upływ
-     dodatkowego terminu wyznaczonego przez nabywcę (min. 120 dni)
-  4. Wada istotna: deweloper nie usunął jej w terminie lub odmówił → nabywca
-     może nie przyjąć lokalu lub odmówić podpisania aktu
-  5. Ogłoszenie upadłości dewelopera
-  6. Nabywca zrezygnował z warunków kredytu hipotecznego (14 dni od decyzji kredytowej)
+     120-dniowego terminu wyznaczonego przez nabywcę (pkt 6, ust. 3)
+  4. Wada istotna: uznana i nieusunięta (pkt 10) albo stwierdzona w opinii rzeczoznawcy
+     budowlanego przy powtórnym odbiorze (pkt 11)
+  5. Syndyk zażądał wykonania umowy (art. 98 Prawa upadłościowego; pkt 12) — samo ogłoszenie
+     upadłości nie wystarcza
+  6. Brak zgody wierzyciela hipotecznego (pkt 8; 60 dni od zawarcia umowy); brak umowy MRP
+     z innym bankiem lub niewykonanie obowiązku z art. 12 ust. 2 (pkt 7 i 9)
   
-  SKUTEK ODSTĄPIENIA (art. 43 ust. 2 UUDE):
+  SKUTEK ODSTĄPIENIA (art. 44 ust. 2–3 UUDE; środki wypłacone deweloperowi z otwartego MRP zwraca on w 30 dni):
   Umowa uważana za niezawartą. Nabywca nie ponosi żadnych kosztów.
   Bank wypłaca środki z MRP nabywcy niezwłocznie.
 
@@ -114,8 +118,9 @@ PUŁAPKA: Klauzule ograniczające prawo odstąpienia lub nakładające kary
   
 PUŁAPKA: Brak klauzuli dodatkowego terminu dla dewelopera:
   → Jeśli deweloper opóźnia się → nabywca NIE może odstąpić natychmiast
-  → Musi najpierw wyznaczyć min. 120-dniowy termin dodatkowy
-  → Wymaga pisemnego wezwania przed odstąpieniem
+  → Musi najpierw wyznaczyć 120-dniowy termin (art. 43 ust. 3)
+  → Oświadczenie o odstąpieniu: forma pisemna z podpisami notarialnie poświadczonymi
+    i zgoda na wykreślenie roszczeń z księgi wieczystej (art. 45 ust. 1)
 
 OCENA:
   □ Czy umowa wymienia podstawy odstąpienia zgodne z art. 43?
@@ -126,8 +131,10 @@ OCENA:
 ### DW-3 — Termin przeniesienia własności — brak sankcji (HIGH RISK)
 
 ```
-PRAWO: UUDE nie określa minimalnej kary za opóźnienie dewelopera.
-  → Odsetki ustawowe za opóźnienie (KC art. 481) → niskie (weryfikuj aktualną stopę NBP)
+PRAWO: UUDE nie nakazuje zastrzeżenia kary umownej za opóźnienie dewelopera, ale:
+  → bez kary i odsetek w umowie deweloper płaci rekompensatę równą odsetkom ustawowym, jakie
+    należałyby się jemu za opóźnienie nabywcy (art. 39 ust. 2 UUDE)
+  → odsetki dla dewelopera nie mogą przewyższać kar umownych dla nabywcy (art. 39 ust. 1 UUDE)
   → Strony mogą umówić wyższą karę umowną (KC art. 483)
 
 PUŁAPKA: Umowa nie zawiera kary umownej dla dewelopera za opóźnienie
@@ -150,22 +157,27 @@ REKOMENDACJA:
 ### DW-4 — Odbiór lokalu i protokół wad (HIGH RISK)
 
 ```
-PRAWO (art. 41–42 UUDE — weryfikuj w ELI (RZĄD 1)):
+PRAWO (art. 41 UUDE — weryfikuj w ELI (RZĄD 1)):
   → Odbiór musi być przeprowadzony z udziałem nabywcy
   → Nabywca może wskazać wady w protokole odbioru
-  → Deweloper ma [30] dni na uznanie wad lub odmowę z uzasadnieniem
-  → Wady istotne (uniemożliwiające korzystanie) → nabywca może ODMÓWIĆ odbioru
-    i wyznaczyć termin usunięcia (deweloper ma max 30 + 60 = 90 dni)
-  → Wada istotna nieusunięta → nabywca może odstąpić od umowy (art. 43 ust. 1 pkt 4)
+  → Deweloper ma 14 dni od podpisania protokołu na uznanie wad lub odmowę z przyczynami;
+    brak odpowiedzi = uznanie (ust. 4–5)
+  → Uznane wady usuwa w 30 dni od podpisania protokołu albo wskazuje inny termin z uzasadnieniem;
+    potem nabywca wyznacza nowy termin, a po nim usuwa wady na koszt dewelopera (ust. 6–8)
+  → Nabywca może ODMÓWIĆ odbioru, gdy deweloper odmówi uznania wady istotnej w protokole (ust. 9)
+  → Wada istotna uznana i nieusunięta albo stwierdzona przez rzeczoznawcę → odstąpienie
+    (art. 41 ust. 11 i 15, art. 43 ust. 1 pkt 10–11)
   → Wady nieistotne → nabywca odbiera lokal z adnotacją i żąda usunięcia
 
 RĘKOJMIA ZA WADY (KC art. 556–576 — weryfikuj w ELI (RZĄD 1)):
   Termin rękojmi: 5 lat od wydania rzeczy (dla nieruchomości)
-  Termin na zawiadomienie o wadzie: przed upływem roku od jej wykrycia
+  Roszczenie o usunięcie wady przedawnia się z upływem roku od stwierdzenia wady; wobec konsumenta
+  nie wcześniej niż z upływem 5 lat od wydania (art. 568 § 2 KC); termin
+  zawiadomienia tylko między przedsiębiorcami: niezwłocznie, pod rygorem utraty uprawnień (art. 563 KC)
   
 PUŁAPKA: Umowa skraca termin rękojmi lub ją wyłącza
-  → B2C: wyłączenie/ograniczenie rękojmi wobec konsumenta → BEZSKUTECZNE (KC art. 558)
-  → Sprawdź: art. 558 §2 KC — weryfikuj w ELI (RZĄD 1)
+  → B2C: wyłączenie/ograniczenie rękojmi wobec konsumenta → NIEDOPUSZCZALNE poza przypadkami z przepisów szczególnych
+    (art. 558 § 1 zd. 2 KC); § 2 dotyczy wady podstępnie zatajonej
 
 PUŁAPKA: Brak procedury odbioru z rzeczoznawcą
   REKOMENDACJA: zawsze przed odbiorem skorzystaj z usług rzeczoznawcy budowlanego
@@ -179,8 +191,8 @@ PUŁAPKA: "Brak zastrzeżeń w protokole = akceptacja stanu lokalu"
 ### DW-5 — Prospekt informacyjny — obowiązek weryfikacji (MEDIUM RISK)
 
 ```
-PRAWO (art. 24–25 UUDE — weryfikuj w ELI (RZĄD 1)):
-  Deweloper OBOWIĄZKOWO udostępnia prospekt informacyjny PRZED zawarciem umowy.
+PRAWO (art. 20–22 UUDE i załącznik — wzór prospektu; weryfikuj w ELI (RZĄD 1)):
+  Deweloper OBOWIĄZKOWO doręcza prospekt informacyjny PRZED zawarciem umowy.
   Prospekt zawiera:
   □ Stan prawny nieruchomości (KW, hipoteki, obciążenia)
   □ Informacje o deweloperze (finanse, dotychczasowe inwestycje)
@@ -191,12 +203,13 @@ WERYFIKACJA OBOWIĄZKOWA PRZED PODPISANIEM:
   □ Kto jest właścicielem działki? → odpis z KW (ekw.ms.gov.pl — bezpłatnie)
   □ Czy działka ma obciążenia (hipoteka banku developera)?
     → TAK: czy jest umowa z bankiem o bezobciążeniowe wyodrębnienie lokalu?
-    → BEZ tej umowy: bank może przejąć nieruchomość przy upadłości dewelopera
+    → BEZ zgody (art. 25 ust. 1 UUDE): nabywca może odstąpić w 60 dni od zawarcia umowy
+      (art. 43 ust. 1 pkt 8 i ust. 5); bank zachowuje hipotekę na nieruchomości
   □ Czy pozwolenie na budowę jest ostateczne (nie zaskarżone)?
   □ Czy inwestycja jest ujęta w oficjalnym rejestrze/wykazie inwestycji deweloperskich (zweryfikuj właściwy rejestr na gov.pl)?
 
 PUŁAPKA: Rozbieżność prospektu i umowy
-  → Nabywca może żądać zmiany umowy LUB odstąpić (art. 43 ust. 1 pkt 1 UUDE)
+  → Nabywca może odstąpić w 30 dni od zawarcia umowy (art. 43 ust. 1 pkt 2 i ust. 2 UUDE)
   → Sprawdź: czy umowa odpowiada treści prospektu?
 ```
 
@@ -208,11 +221,13 @@ PUŁAPKA: Rozbieżność prospektu i umowy
 PRAWO (KC art. 389–390 — weryfikuj w ELI (RZĄD 1)):
 
 SKUTEK SŁABY (gdy umowa przedwstępna nie spełnia wymogów umowy przyrzeczonej):
-  → W razie uchylenia się od zawarcia: tylko odszkodowanie za szkodę (damnum emergens)
-  → Ograniczenie: tylko straty rzeczywiste, nie utracone korzyści
-  → Art. 390 §1 KC: "Strona, która uchyla się od zawarcia umowy przyrzeczonej..."
+  → W razie uchylenia się od zawarcia: tylko odszkodowanie za szkodę poniesioną
+    przez to, że strona liczyła na zawarcie umowy przyrzeczonej (ujemny interes umowny)
+  → Strony mogą w umowie przedwstępnej odmiennie określić zakres odszkodowania
+  → Art. 390 §1 KC: "...druga strona może żądać naprawienia szkody, którą poniosła przez to,
+    że liczyła na zawarcie umowy przyrzeczonej"
 
-SKUTEK SILNY (gdy umowa przedwstępna zawiera wszystkie essentialia negotii):
+SKUTEK SILNY (gdy umowa przedwstępna spełnia wymagania ważności umowy przyrzeczonej, zwłaszcza co do formy):
   → Można dochodzić zawarcia umowy przez sąd (art. 390 §2 KC)
   → Wyrok zastępuje oświadczenie woli strony uchylającej się
 
@@ -220,7 +235,8 @@ JAK OSIĄGNĄĆ SILNY SKUTEK:
   □ Umowa przedwstępna musi zawierać wszystkie istotne elementy umowy przyrzeczonej:
     - Cena (kwota lub jednoznaczna metoda wyliczenia)
     - Opis przedmiotu (adres, numer KW lub działki, powierzchnia)
-    - Termin zawarcia umowy przyrzeczonej
+    - Termin zawarcia umowy przyrzeczonej (zalecany; bez niego termin wyznacza strona uprawniona,
+      najpóźniej w rok od umowy przedwstępnej — art. 389 § 2 KC)
     - Strony (pełne dane)
   □ Forma: jeśli umowa przyrzeczona wymaga aktu notarialnego (przeniesienie własności)
     → Silny skutek automatycznie gdy przedwstępna jest aktem notarialnym
@@ -259,7 +275,7 @@ PRZY ODBIORZE:
   □ Nie podpisuj oświadczenia "brak zastrzeżeń" jeśli wady są widoczne
 
 PO ODBIORZE:
-  □ Termin zgłoszenia wad: przed upływem roku od wykrycia
+  □ Roszczenia o usunięcie wady: rok od stwierdzenia, dla konsumenta nie krócej niż 5 lat od wydania (art. 568 § 2 KC)
   □ Rękojmia: 5 lat od wydania nieruchomości
   □ Wady ukryte: zawsze zgłaszaj niezwłocznie i dokumentuj pisemnie
 ```

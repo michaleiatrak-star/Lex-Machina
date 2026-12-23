@@ -340,6 +340,8 @@ REJESTR_C = [(ident, re.compile(wzor, re.IGNORECASE), poprawnie, sesja,
               _wymaga_cyfry(_sre_parse.parse(wzor, re.IGNORECASE)))
              for ident, wzor, poprawnie, sesja in REJESTR]
 CYFRA = re.compile(r"[0-9]")
+# KSH ma art. 328(1)–328(15) (rejestr akcjonariuszy; ELI 2024/18, 2026-12-23); reguła W1-328 dotyczy KPC.
+KSH_328 = re.compile(r"\bKSH\b|k\.\s*s\.\s*h\.|Kodeks\w* spółek", re.I)
 
 
 def opisuje_blad_przy(linia_nisko, start, koniec):
@@ -377,6 +379,8 @@ def skanuj_tekst(tekst, sciezka="<bufor>"):
         for ident, wzor, poprawnie, sesja, wymaga_cyfry in REJESTR_C:
             if wymaga_cyfry and not ma_cyfre:
                 continue
+            if ident == "W1-328" and KSH_328.search(linia) and "kpc" not in nisko_linii.replace(".", ""):
+                continue
             if any(not opisuje_blad_przy(nisko_linii, m.start(), m.end())
                    for m in wzor.finditer(linia)):
                 fails.append((sciezka, i, ident,
@@ -404,6 +408,8 @@ def skanuj_tekst(tekst, sciezka="<bufor>"):
 # SELFTEST — offline, bez dostępu do korpusu
 # ---------------------------------------------------------------------------
 PRZYPADKI = [
+    ("W1-328: art. 328¹ KSH istnieje", "wpis do rejestru akcjonariuszy (art. 328¹ KSH)", 0, 0),
+    ("W1-328: art. 328¹ KPC nie istnieje", "wniosek z art. 328¹ KPC, nie KSH", 1, 0),
     # (opis, tekst, oczekiwane_fail, oczekiwane_warn)
     ("W1 łapie podatek od kopalin z numerem ustawy rehabilitacyjnej",
      "| Ustawa o podatku od wydobycia kopalin | Dz.U. 2024 poz. 44 ze zm. |", 1, 0),

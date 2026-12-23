@@ -47,13 +47,14 @@ TRZY FUNDAMENTALNIE RÓŻNE INSTYTUCJE — najczęstszy błąd prawnika:
     ⛔ KOREKTA 2026-09-16m: poprzednio „art. 128 KPA — odwołanie" (art. 128 dotyczy treści
     odwołania) i „art. 33 UPEA — zarzuty 7 dni" (taki termin nie istnieje — terminy
     końcowe z art. 33 § 5 UPEA; patrz `prawo-polskie-v2/krajowe/shared/terminy.md`, UPEA) — ✅ [VER] RZĄD 1 2026-09-16m
-  → Przykłady zawite w KPK: zażalenia, apelacje (14 dni od doręczenia)
+  → Przykłady zawite w KPK: zażalenie (7 dni, art. 460), apelacja (14 dni od doręczenia
+    wyroku z uzasadnieniem, art. 445 § 1)
 
   TERMIN INSTRUKCYJNY (porządkowy):
   → Upływ = czynność NADAL SKUTECZNA; brak sankcji materialnych
   → Naruszenie = możliwa odpowiedzialność dyscyplinarna organu; kara porządkowa
   → Przykłady: art. 35 KPA — załatwienie sprawy w 1 mies./2 mies.
-  → Przekroczenie → zażalenie na bezczynność (art. 37 KPA)
+  → Przekroczenie → ponaglenie (art. 37 KPA)
 
 TABELA RÓŻNIC:
   Cecha              | Przedawnienie | Zawity    | Instrukcyjny
@@ -84,7 +85,8 @@ UCZESTNIK NA PRAWACH STRONY:
 PEŁNOMOCNIK (art. 32–33 KPA):
   Strona może działać przez pełnomocnika (pisemne/ustne do protokołu)
   Adwokat/radca: zawodowy pełnomocnik
-  Bliski krewny: bez pełnomocnictwa
+  Członek najbliższej rodziny lub domownik: w sprawach mniejszej wagi organ może nie żądać
+  pełnomocnictwa, gdy nie ma wątpliwości co do upoważnienia (art. 33 § 4 KPA)
 ```
 
 

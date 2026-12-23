@@ -102,7 +102,7 @@ KROK 3 — LISTA KONTROLNA KLAUZUL DPA (wymagane przez art. 28 RODO):
   [ ] Bezpieczeństwo (art. 32 RODO) → czy odesłanie lub konkretne środki?
   [ ] Podpowierzenie (podprocesory) → tryb zgody (ogólna/indywidualna)?
   [ ] Prawa osób (dostęp, sprostowanie, usunięcie) → procedura współpracy?
-  [ ] Naruszenia bezpieczeństwa → termin notyfikacji administratora (max 72h)?
+  [ ] Naruszenia bezpieczeństwa → termin powiadomienia administratora przez procesora (bez zbędnej zwłoki, art. 33 ust. 2; 72 h biegnie dla administratora)?
   [ ] Usunięcie danych po zakończeniu → termin + potwierdzenie?
   [ ] Audyt → prawo administratora do weryfikacji procesora?
 

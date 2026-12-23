@@ -62,10 +62,10 @@ KLUCZOWE ORZECZENIA — weryfikuj w sn.pl przed powołaniem:
   → Wyrok SN V CSK (szukaj tezy: "kara umowna miarkowanie kryteria")
   Weryfikacja: web_search "SN kara umowna miarkowanie art 484 KC uchwała wyrok 2023 2024 2025"
 
-TSUE — brak bezpośredniego zastosowania w B2B; w B2C → dyrektywa 93/13 + art. 385³ pkt 16
+TSUE — brak bezpośredniego zastosowania w B2B; w B2C → dyrektywa 93/13 + art. 385³ pkt 16 i 17
 
 RYZYKA KONTRAKTOWE:
-  ⚠️ Kara jednostronna (tylko dla jednej strony) → abuzywna w B2C (pkt 16)
+  ⚠️ Kara jednostronna (tylko dla jednej strony) → abuzywna w B2C (pkt 16 i 17)
   ⚠️ Kara powyżej wartości umowy → ryzyko miarkowania przez sąd
   ⚠️ Kara za niewykonanie + odszkodowanie za szkodę ponad karę → dopuszczalne jeśli zastrzeżono
   ⚠️ Kara za opóźnienie vs. kara za zwłokę — rozróżnienie krytyczne (art. 476 KC)
@@ -84,7 +84,7 @@ AUTOMATYCZNY KALKULATOR EKONOMICZNY:
 │      │ weryfikuj: curia.europa.eu                               │
 │ SA   │ Sądy apelacyjne: weryfikuj saos.org.pl                   │
 │ LINIA│ DOMINUJĄCA: miarkowanie przy rażącym wygórowaniu ✅     │
-│      │ ROZBIEŻNOŚCI: czy korekta dopuszczalna z urzędu — tak   │
+│      │ ROZBIEŻNOŚCI: z urzędu — nie, tylko na żądanie dłużnika │
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ```
 
@@ -146,11 +146,11 @@ LINIA SN — zakaz konkurencji B2B:
   → weryfikuj: web_search "SN zakaz konkurencji B2B bez wynagrodzenia 2023 2024 2025"
 
 LINIA SN — pracowniczy (art. 101¹–101⁴ KP):
-  Brak określenia wynagrodzenia (co najmniej 25% wynagrodzenia) → nieważność
+  Brak określenia odszkodowania → umowa ważna, należy się minimum 25% wynagrodzenia (uchwała SN III PZP 16/03)
   Czas: po ustaniu stosunku pracy max wynagrodzenie × czas → weryfikuj KP
 
 TSUE:
-  C-279/21 (zakaz konkurencji prac. → ochrona) — weryfikuj curia.europa.eu
+  Brak zweryfikowanego wyroku o pracowniczym zakazie konkurencji — szukaj w curia.europa.eu
 
 RYZYKA:
   ⚠️ Zakaz 5 lat dla całej branży → nieważny (zbyt szeroki, naruszenie wolności pracy)
@@ -173,7 +173,7 @@ LINIA SN — siła wyższa:
 
 LINIA SN — klauzula rebus sic stantibus (art. 357¹ KC):
   Nadzwyczajna zmiana stosunków → sąd może zmienić/rozwiązać umowę
-  Wysoki próg: "niemożność" lub "rażąca strata" → weryfikuj orzecznictwo
+  Wysoki próg: "nadmierne trudności" lub "rażąca strata" → weryfikuj orzecznictwo
 
 RYZYKI:
   ⚠️ Zbyt wąska definicja FM (tylko "klęski żywiołowe") → wyklucza pandemię/wojnę
@@ -212,17 +212,17 @@ ORP.8 WYNAGRODZENIE/CENA:
   Weryfikuj: sn.pl → "zmiana wynagrodzenia umowna waloryzacja" + franki
 
 ORP.9 PRAWA AUTORSKIE/IP:
-  Ryzyka: przeniesienie praw na nieznane pola eksploatacji → nieważne (art. 41 §4 PrAut)
+  Ryzyka: przeniesienie praw na nieznane pola eksploatacji → nieważne (art. 41 ust. 4 PrAut)
   Wynagrodzenie oddzielne dla każdego pola → art. 45 PrAut
   Weryfikuj: ELI (RZĄD 1) → PrAut → art. 41–45
 
 ORP.10 RODO/DPA:
   Ryzyka: brak DPA mimo powierzenia przetwarzania (art. 28 RODO) → naruszenie
-  Klauzula "dane można przekazywać podwykonawcom bez ograniczeń" → abuzywna
+  Klauzula "dane można przekazywać podwykonawcom bez ograniczeń" → sprzeczna z art. 28 ust. 2 RODO
   Weryfikuj: eur-lex.europa.eu → GDPR art. 28 + decyzje UODO: uodo.gov.pl
 
 ORP.11 GWARANCJA/RĘKOJMIA:
-  Wyłączenie rękojmi B2C → nieważne (art. 558 §2 KC — weryfikuj)
+  Wyłączenie rękojmi B2C → nieważne (art. 558 § 1 zd. 2 KC; przy towarach art. 7 i 43a u.p.k.)
   Skrócenie terminów rękojmi B2C → nieważne
   Weryfikuj: ELI (RZĄD 1) → KC → art. 556–576
 

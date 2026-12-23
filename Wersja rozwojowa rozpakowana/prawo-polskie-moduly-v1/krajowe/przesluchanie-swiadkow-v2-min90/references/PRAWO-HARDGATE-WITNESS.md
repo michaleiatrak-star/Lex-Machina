@@ -16,7 +16,7 @@ przepisy lub orzeczenia. Każdy obszar wymaga weryfikacji w ELI (RZĄD 1) przed 
 | Zagadnienie | Przepis (orientacyjny — weryfikuj) | Ryzyko dezaktualizacji |
 |---|---|---|
 | Przebieg zeznań (najpierw „co i z jakiego źródła wiadomo”, potem pytania) — art. 271 NIE zakazuje pytań sugerujących; uchyla je przewodniczący w ramach kierowania rozprawą | art. 271 § 1 KPC ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf, 2026-11-27] | niska |
-| Świadkowie wyłączeni od zeznań (prawo odmowy) | art. 261 KPC | niska |
+| Prawo odmowy zeznań (osoby wyłączone od zeznań: art. 259 KPC) | art. 261 KPC | niska |
 | Przedmiot zeznań — fakty istotne dla rozstrzygnięcia | art. 227 KPC | niska |
 | ~~Zakaz zastępowania zeznań dokumentem — art. 258 KPC~~ — art. 258 UCHYLONY (t.j. 2026 poz. 468) | — | — |
 | Mediator jako świadek | art. 259¹ KPC | średnia (dodany nowelizacją) |
@@ -118,7 +118,7 @@ Odesłanie do KPK (art. 39, 41 KPW) — weryfikuj zakres odesłania aktualnym br
 | Zagadnienie | Przepis (orientacyjny — weryfikuj) |
 |---|---|
 | Zeznania świadka | art. 83 KPA |
-| Osoby wyłączone od zeznań | art. 83 §2 KPA |
+| Osoby wyłączone od zeznań | art. 82 KPA |
 | Protokół przesłuchania | art. 67–68 KPA |
 
 ---

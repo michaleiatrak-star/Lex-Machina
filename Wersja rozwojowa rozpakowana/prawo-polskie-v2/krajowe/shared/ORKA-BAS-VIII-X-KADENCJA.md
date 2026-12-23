@@ -81,7 +81,7 @@ Kluczowa różnica (MRiPS z 23.02.2023):
   Praca zdalna okazjonalna = wykonywanie pracy (nie zwolnienie od pracy)!
   → Oba uprawnienia niezależne, nie zastępują się wzajemnie.
 
-Weryfikuj: ELI (RZĄD 1) → KP art. 67¹⁸–67³⁴ (KOREKTA 2026-12-16: było „6718–6735” — rozdział IIc kończy się na art. 67³⁴; t.j. Dz.U. 2025 poz. 277 (obecny t.j. Dz.U. 2026 poz. 1245))
+Weryfikuj: ELI (RZĄD 1) → KP art. 67¹⁸–67³⁴ (KOREKTA 2026-12-16: było „6718–6735” — rozdział IIc kończy się na art. 67³⁴; t.j. Dz.U. 2026 poz. 1245)
 ```
 
 ### BAS-W04 — Ochrona pracownika szczególna — kategorie (interpelacja MRPiPS)
@@ -105,7 +105,7 @@ Systematyka ochrony szczególnej (stanowisko ministerialne):
 
 Reguła: Ochrona szczególna ma charakter bezwzględny w zakresie wypowiedzenia —
 naruszenie = roszczenie o przywrócenie do pracy (bez prawa wyboru odszkodowania
-przez pracodawcę, z wyjątkami art. 45 §2 KP).
+przez pracodawcę, z wyjątkami art. 45 § 3 KP).
 ```
 
 ### BAS-W05 — Urlop wypoczynkowy — definicja funkcjonalna (MRiPS 2023)
@@ -236,7 +236,7 @@ ZMIANY 2022–2023 (nowelizacja PrBud, weszła w życie 01.2023):
   → "Abolicja budowlana": uproszczona legalizacja ponad 20-letnich samowoli
     bez opłat legalizacyjnych (art. 49f i n. PrBud) — weryfikuj warunki
   → Uchylono: możliwość przedawnienia samowoli budowlanej (samowola nie przedawnia się)
-  → "Milcząca zgoda" legalizacyjna po zapłacie opłaty
+  → Po uiszczeniu opłaty legalizacyjnej organ wydaje decyzję o legalizacji (art. 49 ust. 4) — brak milczącej zgody
   → Nadzór GINB: od 2022 r. wzrost zalegalizowanych obiektów (527 → 1208/rok)
 
 Reguła: Data budowy ma znaczenie — ocenia się wymogi prawa OBOWIĄZUJĄCEGO
@@ -295,14 +295,14 @@ instancji za niedostateczne uzasadnienie jest właściwą sankcją.
 ### BAS-W12 — Wynagrodzenie dla celów egzekucji administracyjnej (zmiana 2024)
 ```
 Źródło: Zmiana UPEA od 25.03.2024 r. (ustawa z marca 2023 r., vacatio 12 mies.)
-Weryfikacja: kpmg.com blog prawny + ELI (RZĄD 1) → UPEA art. 8 §1 pkt 7
+Weryfikacja: kpmg.com blog prawny + ELI (RZĄD 1) → UPEA art. 1a pkt 17
 
 Stara definicja (do 24.03.2024):
   Wynagrodzenie = wynagrodzenia oraz niewyłączone spod egzekucji inne świadczenia
   pieniężne związane z pracą lub funkcją, jeżeli z tego tytułu zobowiązany
   otrzymywał OKRESOWE świadczenia pieniężne.
 
-Nowa definicja (od 25.03.2024 — art. 8 §1 pkt 7 UPEA — weryfikuj t.j.):
+Nowa definicja (od 25.03.2024 — art. 1a pkt 17 UPEA — weryfikuj t.j.):
   Wynagrodzenie = wynagrodzenia + inne świadczenia pieniężne związane z pracą
   + ŚWIADCZENIA Z UBEZPIECZENIA SPOŁECZNEGO w razie choroby i macierzyństwa
   wypłacane przez pracodawcę, w tym także przez 12 MIESIĘCY od rozwiązania
@@ -311,7 +311,8 @@ Nowa definicja (od 25.03.2024 — art. 8 §1 pkt 7 UPEA — weryfikuj t.j.):
 Zmiana: Rozszerzono o zasiłki chorobowe i macierzyńskie wypłacane przez pracodawcę
 + objęto ochroną przez 12 miesięcy po ustaniu zatrudnienia.
 Reguła procesowa: Komornik egzekucyjny może teraz zajmować szersze kategorie
-świadczeń; chroni je ta sama ochrona co wynagrodzenie (potrącenia do 3/5 lub 1/2).
+świadczeń; zakres egzekucji z tych świadczeń określają przepisy o emeryturach
+i rentach z FUS, a nie limity z KP (art. 9 § 5 UPEA).
 ```
 
 ---
@@ -321,7 +322,7 @@ Reguła procesowa: Komornik egzekucyjny może teraz zajmować szersze kategorie
 ### BAS-W13 — Niezgodność towaru z umową (B2C od 01.01.2023)
 ```
 Weryfikacja online: ustawa o prawach konsumenta art. 43a–43n
-  (Dz.U. 2022 poz. 2581 ze zm.) — implementacja dyrektywy 2019/771
+  (t.j. Dz.U. 2026 poz. 1244) — implementacja dyrektywy 2019/771
 
 Definicja po reformie 2023:
   B2C: RĘKOJMIA ZASTĄPIONA przez "NIEZGODNOŚĆ TOWARU Z UMOWĄ"
@@ -333,12 +334,13 @@ Definicja po reformie 2023:
   c) MONTAŻU: nieprawidłowy montaż przez sprzedawcę lub wadliwa instrukcja
 
   UPRAWNIENIA KONSUMENTA (art. 43c–43e u.p.k.):
-  → żądanie NAPRAWY lub WYMIANY towaru (sprzedawca wybiera, konsument wskazuje)
+  → żądanie NAPRAWY lub WYMIANY towaru (wybiera konsument; przedsiębiorca może zmienić sposób tylko przy niemożliwości
+    lub nadmiernych kosztach — art. 43d ust. 1–2)
   → żądanie OBNIŻENIA CENY lub ODSTĄPIENIA od umowy (po bezskutecznej naprawie)
 
   TERMINY:
-  → Domniemanie niezgodności: pierwsza 2 lata (w nowych towarach) lub 1 rok (używane)
-  → Termin reklamacji: 2 lata od stwierdzenia niezgodności (konsument ma)
+  → Domniemanie niezgodności: 2 lata od dostarczenia, także dla towarów używanych (art. 43c ust. 1)
+  → Odpowiedzialność przedsiębiorcy: brak ujawniony w ciągu 2 lat od dostarczenia towaru
 
 Reguła ORKA-REG-01: B2B (przedsiębiorca-przedsiębiorca) = nadal KC art. 556–576
 B2C (konsument) = ustawa o prawach konsumenta art. 43a–43n. NIE MIESZAĆ!
@@ -354,13 +356,16 @@ Weryfikacja: ustawa z 19.11.2024 r. o zmianie ustawy o podatku rolnym, upol i in
   wejście w życie: 01.01.2025 r.
 
 ZMIANY FUNDAMENTALNE — nowe definicje w art. 1a upol:
-  BUDYNEK (nowa def.): obiekt wzniesiony przez człowieka, trwale związany z gruntem,
-    wydzielony z przestrzeni za pomocą przegród budowlanych, posiadający dach
+  BUDYNEK (nowa def.): obiekt wzniesiony w wyniku robót budowlanych, wraz z instalacjami,
+    trwale związany z gruntem, wydzielony przegrodami budowlanymi, z fundamentami i dachem;
+    bez obiektów na materiały sypkie, w kawałkach, ciekłe lub gazowe, których głównym
+    parametrem jest pojemność (art. 1a ust. 1 pkt 1 upol)
     → weryfikuj dokładne brzmienie: ELI (RZĄD 1) → Dz.U. 2024 poz. 1757
 
-  BUDOWLA (nowa def.): obiekt budowlany niebędący budynkiem, trwale związany
-    z gruntem, w tym ogrodzenia, mosty, wiadukty + instalacje i urządzenia
-    → ZMIANA: nowy wykaz budowli w załączniku do upol
+  BUDOWLA (nowa def.): obiekt niebędący budynkiem wymieniony w załączniku nr 4 do upol,
+    wraz z instalacjami, oraz pozycje z art. 1a ust. 1 pkt 2 lit. b–e (m.in. części budowlane
+    elektrowni, urządzenia budowlane, fundamenty pod maszyny)
+    → ZMIANA: wykaz budowli w załączniku nr 4 do upol
     → Eliminuje spory wynikające z odesłania do Prawa budowlanego
 
 ⚠️ KLUCZOWE: Wyrok TK z 4.07.2023 r. (SK 14/21) — obalił poprzednią definicję
@@ -414,10 +419,10 @@ Pensum: różne dla różnych stanowisk (art. 42 ust. 3 KN), np.:
   Nauczyciel przedszkola: 25 godz.
   Pedagog/psycholog szkolny: 22 godz.
 
-Limit godzin ponadwymiarowych: max 1/2 tygodniowego pensum (w wyjątkowych
-  przypadkach do pełnego pensum — za zgodą nauczyciela lub na jego wniosek)
+Limit godzin ponadwymiarowych: max 1/4 tygodniowego pensum; za zgodą nauczyciela do 1/2
+  (art. 35 ust. 1 KN); nauczyciele zawodu za zgodą także powyżej 1/2 (ust. 1a)
 
-MRiPS X kadencja: 24 godziny okazjonalnej pracy zdalnej dla nauczycieli —
+MRiPS X kadencja: 24 dni okazjonalnej pracy zdalnej dla nauczycieli —
   nie proporcjonalne do wymiaru etatu.
 ```
 
@@ -484,7 +489,7 @@ Definicja orzecznicza KIO (utrwalona linia):
   pokrywa średniego jednostkowego kosztu zmiennego wykonania."
   (KIO 488/22 z 14.03.2022, KIO 2315/19 z 02.12.2019)
 
-Czynniki oceny (art. 224 ust. 2 PZP — weryfikuj):
+Czynniki oceny (art. 224 ust. 3 PZP — weryfikuj):
   → oszczędność metody wykonania
   → wybrane rozwiązania techniczne
   → wyjątkowo sprzyjające warunki wykonania
@@ -493,10 +498,10 @@ Czynniki oceny (art. 224 ust. 2 PZP — weryfikuj):
   → pomoc publiczna
 
 Tryb: zamawiający WZYWA do wyjaśnień — brak wyjaśnień LUB wyjaśnienia
-niewystarczające → odrzucenie oferty (art. 226 ust. 1 pkt 10 PZP)
+niewystarczające → odrzucenie oferty (art. 226 ust. 1 pkt 8 i art. 224 ust. 6 PZP)
 
-UWAGA od 2022: Do średniej ofert wliczane są wszystkie oferty
-(zmiana — weryfikuj aktualny art. 224 ust. 1 PZP)
+UWAGA: do średniej wlicza się oferty niepodlegające odrzuceniu na podstawie
+art. 226 ust. 1 pkt 1, 5a i 10 PZP (art. 224 ust. 2 pkt 1)
 
 Reguła ORKA: Zysk nie jest kryterium — cena może nie przynosić zysku
 i nie być rażąco niska, jeśli pokrywa koszty. Brak definicji legalnej = 
@@ -583,13 +588,13 @@ KONTEKST ZWIĄZANY Z PRACĄ:
 NARUSZENIE PRAWA (przedmiot zgłoszenia):
   → działanie lub zaniechanie niezgodne z prawem lub mające na celu
     obejście prawa (w określonych obszarach = ZAMKNIĘTY KATALOG)
-  → Obszary obligatoryjne: zamówienia publiczne, finansowanie unijne,
-    usługi finansowe, AML, ochrona środowiska, zdrowie publiczne,
+  → Obszary (art. 3 ust. 1 pkt 1–17), m.in.: korupcja, zamówienia publiczne, interesy finansowe
+    SP, JST i UE, konstytucyjne wolności i prawa, usługi finansowe, AML, ochrona środowiska, zdrowie publiczne,
     bezpieczeństwo żywności, cyberbezpieczeństwo, ochrona konsumentów,
     ochrona prywatności i danych osobowych, prawo konkurencji
 
 Kanały zgłoszeń:
-  → wewnętrzny (u podmiotu prawnego — obowiązek dla ≥50 pracowników)
+  → wewnętrzny (u podmiotu prawnego — obowiązek, gdy pracę zarobkową wykonuje co najmniej 50 osób, także poza stosunkiem pracy, art. 23)
   → zewnętrzny (Rzecznik Praw Obywatelskich + organy branżowe)
   → publiczne ujawnienie (warunki szczególne)
 
@@ -598,7 +603,7 @@ Ochrona sygnalisty:
   → ciężar dowodu: pracodawca musi wykazać brak związku działania odwetowego
     ze zgłoszeniem (odwrócony ciężar dowodu — art. 12 ustawy)
 
-Reguła: RPO = Centralny Organ Zewnętrzny w Polsce (art. 34 ustawy)
+Reguła: RPO = Centralny Organ Zewnętrzny w Polsce (art. 30 ust. 2 i art. 31 ustawy)
 Weryfikuj: ELI (RZĄD 1) → Dz.U. 2024 poz. 928 (nowelizacje 2025?)
 ```
 
@@ -685,7 +690,7 @@ REGUŁA: lit. f RODO nie jest "wyjściem awaryjnym" gdy brak innej podstawy —
 
 ### BAS-W36 — System AI wysokiego ryzyka (AI Act art. 6 + Annex III) ⚠️ TERMIN 02.12.2027 (przesunięty z 02.08.2026)
 ```
-⚠️⚠️ NAJWYŻSZY PRIORYTET — TERMIN ZA < 2 MIESIĄCE (stan na 12.06.2026)
+⚠️⚠️ TERMIN DLA SYSTEMÓW Z ZAŁĄCZNIKA III: 02.12.2027 (stan na 23.12.2026)
 
 Weryfikacja: rozporządzenie (UE) 2024/1689 (AI Act) art. 6 + Załącznik III
   (Dz.U.UE.L.2024.1689) — rozporządzenie UE = STOSOWANE BEZPOŚREDNIO,
@@ -746,15 +751,13 @@ INTERAKCJA Z RODO (kumulacja obowiązków — DR-11):
     (Data Protection Impact Assessment, art. 35 RODO)
   → AI Act FRIA + RODO DPIA — DWIE odrębne oceny, częściowo nakładające się
 
-POLSKA USTAWA WDROŻENIOWA — STATUS (06.2026):
-  Projekt ustawy o systemach sztucznej inteligencji (Ministerstwo Cyfryzacji)
-  → Przewiduje nowy organ: KOMISJA ROZWOJU I BEZPIECZEŃSTWA SZTUCZNEJ
+POLSKA USTAWA WDROŻENIOWA — STATUS (12.2026):
+  Ustawa z 3.07.2026 r. o systemach sztucznej inteligencji (Dz.U. 2026 poz. 1003)
+  → Organ: KOMISJA ROZWOJU I BEZPIECZEŃSTWA SZTUCZNEJ
     INTELIGENCJI — nadzór rynkowy nad AI w Polsce
-  → Projekt na etapie prac rządowych — BRAK jeszcze uchwalenia (06.2026)
+  → Komisja jest organem nadzoru rynku w rozumieniu art. 70 ust. 1 AI Act (art. 5 ust. 1 ustawy)
   ⚠️ Rozporządzenie UE STOSUJE SIĘ NIEZALEŻNIE od ustawy krajowej —
-    obowiązki z art. 6 + Annex III obowiązują od 02.12.2027 nawet
-    bez polskiej ustawy (organ nadzoru może być tymczasowo niewyznaczony,
-    co nie zwalnia podmiotów z obowiązków materialnych)
+    obowiązki z art. 6 + Annex III obowiązują od 02.12.2027
 
 PRAKTYCZNE ZASTOSOWANIE — PYTANIA DLA KLIENTA (DR-04 intake):
   □ Czy pracodawca używa narzędzi AI do rekrutacji (ATS ze scoringiem,
@@ -762,17 +765,17 @@ PRAKTYCZNE ZASTOSOWANIE — PYTANIA DLA KLIENTA (DR-04 intake):
   □ Czy AI wpływa na decyzje o awansie, zwolnieniu, przydziale zadań?
   □ Czy istnieją systemy monitorujące wydajność/zachowanie pracowników
     z elementami AI (np. analiza produktywności, keystroke logging z ML)?
-  → Jeśli TAK: po 02.08.2026 pracodawca jako "użytkownik" systemu wysokiego
-    ryzyka ma obowiązki: FRIA, nadzór ludzki, zgodność z prawem pracy
+  → Jeśli TAK: od 02.12.2027 pracodawca jako podmiot stosujący system wysokiego ryzyka
+    ma obowiązki z art. 26: nadzór ludzki, stosowanie zgodnie z instrukcją, informowanie
+    pracowników; FRIA (art. 27) tylko podmioty publiczne i prywatne świadczące usługi publiczne
   → Pracownik dotknięty decyzją AI: prawo do informacji o logice działania
     systemu + prawo do interwencji ludzkiej (art. 22 RODO + AI Act)
 
 REGUŁA PROCESOWA: spór o zwolnienie/nieawansowanie z udziałem systemu AI
-  po 02.08.2026 — pracownik może żądać: (1) informacji czy w procesie decyzyjnym
-  użyto systemu wysokiego ryzyka, (2) dokumentacji FRIA, (3) wykazania
+  od 02.12.2027 — pracownik może żądać: (1) informacji czy w procesie decyzyjnym
+  użyto systemu wysokiego ryzyka, (2) dokumentacji FRIA, gdy pracodawca podlega art. 27, (3) wykazania
   nadzoru ludzkiego nad decyzją. Brak tych elementów = naruszenie AI Act,
   możliwy argument o wadliwości procedury (KP) + naruszeniu art. 22 RODO.
 
-web_search: "ustawa o systemach sztucznej inteligencji Polska 2026 uchwalenie
-  Komisja Rozwoju Bezpieczeństwa AI status" (re-check co 1-2 miesiące do 08.2026)
+Ustawa o systemach AI ogłoszona: Dz.U. 2026 poz. 1003 — brzmienie z ELI (RZĄD 1).
 ```

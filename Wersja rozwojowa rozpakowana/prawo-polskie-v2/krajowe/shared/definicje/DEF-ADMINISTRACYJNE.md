@@ -60,9 +60,9 @@ WYKONALNOŚĆ vs OSTATECZNOŚĆ DECYZJI:
 KLAUZULA NATYCHMIASTOWEJ WYKONALNOŚCI (art. 108 KPA):
   Organ może nadać decyzji nieostatecznej rygor natychmiastowej wykonalności gdy:
   → niezbędna ochrona zdrowia/życia ludzkiego, lub
-  → konieczna ochrona interesu społecznego, lub
-  → grozi niepowetowana szkoda, lub
-  → wynika to z istoty sprawy
+  → zabezpieczenie gospodarstwa narodowego przed ciężkimi stratami, lub
+  → inny interes społeczny, lub
+  → wyjątkowo ważny interes strony (organ może żądać zabezpieczenia)
   ⚠️ Wymaga: uzasadnienia w decyzji lub postanowieniu (art. 108 §1 KPA)
 ```
 

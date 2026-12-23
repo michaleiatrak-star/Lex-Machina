@@ -14,7 +14,7 @@ view prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md
 ⛔ **Pytanie o zwolnienie poprzedza pytanie o kwotę.** Trzy niezależne warstwy:
 podmiotowa z mocy ustawy (art. 96 ust. 1 KSCU — 18 kategorii), przedmiotowa
 (art. 95 — „nie pobiera się opłat od…", niezależnie od tego, kto wnosi),
-na wniosek (art. 100–103). Czwarte pytanie: czy opłata **wróci** (art. 79 — OP-4).
+na wniosek (art. 100–103). Czwarte pytanie: czy opłata **wróci** (art. 79 — OP-2a).
 
 ⛔⛔ **Art. 104a KSCU — w elektronicznym postępowaniu upominawczym oraz przy
 rejestracji spółki w trybie S24 przepisów art. 100–103, art. 104 ust. 2
@@ -55,10 +55,11 @@ niesie dwa brzmienia art. 13 ust. 2 obok siebie — odczyt bez odnośników daje
 wygasłe 200 000 zł.
 
 ⛔ **Przed art. 13 sprawdź przepis szczególny:** art. 13a (czynności bankowe,
-konsument — 1000 zł), 13b (planowanie przestrzenne — 1000 zł), 13c (niezgodność
+konsument, WPS ponad 20 000 zł — 1000 zł), 13b (roszczenia z art. 36 u.p.z.p.,
+WPS ponad 20 000 zł — 1000 zł), 13c (niezgodność
 KW / pozbawienie wykonalności / zwolnienie od egzekucji przy WPS ponad 40 000 zł
 — 2000 zł), 13d (postępowanie grupowe — połowa, 100 zł–200 000 zł), 13f (skarga
-pauliańska — 1000 zł).
+pauliańska przy WPS ponad 20 000 zł i roszczeniu stwierdzonym prawomocnym orzeczeniem lub ugodą — 1000 zł).
 
 ⚠️ **Art. 13e — obniżka o 2/3 (max 400 zł)**, gdy powód przed wytoczeniem
 powództwa wziął udział w mediacji albo wystąpił o pozasądowe rozwiązanie sporu
@@ -106,7 +107,7 @@ pkt 1**; „EPU 1,25 % WP, art. 19 §2b" → **1/4 opłaty, art. 19 ust. 2 pkt 2
 (§2b nie istnieje; wzór procentowy działa dopiero powyżej progu 20 000 zł);
 zarzuty „art. 19 §3" → **art. 19 ust. 4** wraz z konsumenckim capem 750 zł;
 „apelacja karna 0 zł, art. 620 KPK" → art. 620 KPK dotyczy **wykładania wydatków
-przez Skarb Państwa**, nie opłaty od apelacji — opłaty karne reguluje ustawa
+na obrońcę lub pełnomocnika przez stronę, która go ustanowiła**, nie opłaty od apelacji — opłaty karne reguluje ustawa
 z 23.06.1973 i powstają one w orzeczeniu kończącym.
 
 ### OP-1a — poza KSCU: komornicze, skarbowe, notarialne, karne
@@ -133,7 +134,7 @@ pozwany w sprawie o **obniżenie** alimentów (pkt 2); klauzule niedozwolone
 (pkt 3); **pracownik** wnoszący powództwo lub wniosek oraz strona wnosząca
 **odwołanie** do sądu pracy i ubezpieczeń społecznych (pkt 4); kurator sądowy
 (pkt 5); prokurator, RPO, RPD, Rzecznik Praw Pacjenta, Rzecznik Finansowy,
-Rzecznik MŚP (pkt 6); **inspektor pracy i związki zawodowe** (pkt 8); ochrona
+Rzecznik MŚP (pkt 6); **Główny Inspektor Pracy, okręgowy inspektor pracy i związki zawodowe** (pkt 8); ochrona
 zdrowia psychicznego (pkt 9); ubezwłasnowolniony (pkt 9a); **osoba doznająca
 przemocy domowej** (pkt 15); pozew o **rentę** z art. 444 § 2 lub 446 § 2 KC
 (pkt 16).
@@ -145,8 +146,9 @@ nieuiszczonymi kosztami — zwolnienie z pkt 1 nie jest bezwarunkowe.
 
 **B. Przedmiotowe — art. 95 KSCU** („nie pobiera się opłat od…", niezależnie od
 tego, kto wnosi): wniosek o zabezpieczenie zgłoszony **w piśmie wszczynającym**;
-wnioski opiekuńcze, o przysposobienie, o odebranie osoby podlegającej władzy
-rodzicielskiej; pisma wszczynające postępowanie z urzędu; **zażalenie na odmowę
+wnioski o przysposobienie dziecka, o odebranie osoby podlegającej władzy
+rodzicielskiej lub pozostającej pod opieką, o umieszczenie dziecka w rodzinie zastępczej
+(inne wnioski opiekuńcze — 100 zł, art. 23 pkt 1); pisma wszczynające postępowanie z urzędu; **zażalenie na odmowę
 lub cofnięcie zwolnienia od kosztów**; **zażalenie na postanowienie o wysokości
 opłaty albo wydatków**; skarga na orzeczenie referendarza w przedmiocie
 zwolnienia; pisma nieletniego; zażalenie na policyjny nakaz opuszczenia mieszkania
@@ -196,8 +198,8 @@ art. 102 **KSCU** — przy cytowaniu zawsze dopisuj akt.
 | Zakres zwrotu | Najczęstsze wypadki | Podstawa |
 |---|---|---|
 | **cała** | pismo zwrócone wskutek braków formalnych; pismo odrzucone lub cofnięte przed wysłaniem odpisu innym stronom; środek zaskarżenia uwzględniony z powodu **oczywistego naruszenia prawa**; ugoda **przed rozpoczęciem rozprawy** w I instancji | art. 79 ust. 1 pkt 1 lit. a, b, e, h |
-| **3/4** | ugoda przed mediatorem **po** rozpoczęciu rozprawy; skarga kasacyjna **nieprzyjęta do rozpoznania**; ugoda z zawezwania do próby ugodowej | art. 79 ust. 1 pkt 2 lit. a, b, e |
-| **połowa** | pismo cofnięte przed rozpoczęciem posiedzenia; **rozwód lub separacja na zgodny wniosek bez orzekania o winie**; ugoda sądowa po rozpoczęciu rozprawy; ugoda w II instancji | art. 79 ust. 1 pkt 3 lit. a, b, c, d |
+| **3/4** | ugoda przed mediatorem **po** rozpoczęciu rozprawy; apelacja, gdy przed sądem II instancji zawarto ugodę przed mediatorem (lit. ab); skarga kasacyjna **nieprzyjęta do rozpoznania**; ugoda z zawezwania do próby ugodowej | art. 79 ust. 1 pkt 2 lit. a, b, e |
+| **połowa** | pismo cofnięte przed rozpoczęciem posiedzenia; **rozwód lub separacja na zgodny wniosek bez orzekania o winie**; ugoda sądowa po rozpoczęciu rozprawy; ugoda sądowa w II instancji | art. 79 ust. 1 pkt 3 lit. a, b, c, d |
 | **cała** (rozwód/separacja) | cofnięcie pozwu wskutek **pojednania** w I instancji; przy pojednaniu w toku apelacji — połowa opłaty od apelacji | art. 79 ust. 2 |
 
 ⚠️ Art. 79 ust. 3: zwrot z pkt 1 lit. a, b, h, całego pkt 2 oraz pkt 3 lit. a, c, d
@@ -228,14 +230,14 @@ art. 102 **KSCU** — przy cytowaniu zawsze dopisuj akt.
 | ⛔ **Zarzuty od nakazu w postępowaniu NAKAZOWYM** — doręczenie na terytorium UE (w tym w Polsce) | **MIESIĄC** | doręczenia nakazu | **art. 480² § 2 pkt 3 KPC** | jw. |
 | Zaskarżenie nakazu — doręczenie **poza terytorium UE** | **3 miesiące** | doręczenia nakazu | art. 480² § 2 pkt 4 KPC | jw. |
 | Wniosek o uzasadnienie wyroku | **tydzień** | ogłoszenia wyroku (a gdy wyrok doręcza się z urzędu — doręczenia, § 2) | **art. 328 § 1 KPC** | Brak możliwości wniesienia apelacji |
-| Apelacja cywilna | 14 dni | doręczenia uzasadnienia | art. 369 §1 KPC | Wyrok prawomocny |
+| Apelacja cywilna | 14 dni (3 tygodnie, gdy przedłużono termin sporządzenia uzasadnienia — § 1¹) | doręczenia wyroku z uzasadnieniem | art. 369 § 1–1¹ KPC | Wyrok prawomocny |
 | Zażalenie | 7 dni | doręczenia postanowienia | art. 394 §2 KPC | Postanowienie prawomocne |
-| Sprzeciw od orzeczenia ref. | 7 dni | doręczenia | art. 398²² KPC | Orzeczenie prawomocne |
+| Skarga na orzeczenie referendarza | 7 dni | doręczenia | art. 398²² KPC | Orzeczenie prawomocne |
 | Odwołanie od wypowiedzenia (KP) | 21 dni | doręczenia wypowiedzenia | art. 264 §1 KP | Utrata roszczenia |
-| Odwołanie od rozwiązania bez wypow. | 21 dni | dnia rozwiązania | art. 264 §2 KP | Utrata roszczenia |
-| Przywrócenie terminu | 7 dni | ustania przeszkody | art. 168 KPC | Niedopuszczalność |
+| Odwołanie od rozwiązania bez wypow. | 21 dni | doręczenia zawiadomienia o rozwiązaniu bez wypowiedzenia albo dnia wygaśnięcia umowy | art. 264 § 2 KP | Utrata roszczenia |
+| Przywrócenie terminu | tydzień | ustania przyczyny uchybienia | art. 168–169 § 1 KPC | Niedopuszczalność |
 | Skarga kasacyjna (cywilna) | 2 miesiące | doręczenia orzeczenia z uzasadnieniem | art. 398⁵ § 1 KPC | Niedopuszczalna |
-| Zażalenie prokuratora na odmowę | 7 dni | doręczenia postanowienia | art. 306 KPK | — |
+| Zażalenie pokrzywdzonego na odmowę wszczęcia śledztwa | 7 dni | doręczenia postanowienia | art. 306 § 1 i art. 460 KPK | — |
 
 ---
 
@@ -250,21 +252,14 @@ KROK 4: Jeśli ostatni dzień to ustawowy dzień wolny od pracy →
          termin przesuwa się analogicznie
 KROK 5: Data ZŁOŻENIA pisma = data nadania w placówce pocztowej
          (art. 165 §2 KPC) lub data złożenia w biurze podawczym sądu
-         ⚠️⚠️ DODANE 2026-07-18: przepis był ZMIENIANY WIELOKROTNIE (co
-         najmniej 4 razy w ostatnich latach, m.in. w reakcji na wyrok
-         TSUE C-545/17 z 27.03.2019) i JEGO WYKŁADNIA POZOSTAJE SPORNA —
-         część doktryny/orzecznictwa twierdzi, że nadal TYLKO nadanie u
-         "operatora wyznaczonego" (Poczta Polska) daje pewność zachowania
-         terminu; inne źródła wskazują na rozszerzenie na KAŻDEGO operatora
-         świadczącego "usługi powszechne" lub nawet każdego operatora
-         wpisanego do rejestru (259 podmiotów wg stanu z lutego 2025).
-         **REKOMENDACJA PRAKTYCZNA: dla pism o KRYTYCZNYM znaczeniu
-         (środki zaskarżenia, pisma z zawitym terminem) nadawaj WYŁĄCZNIE
-         za pośrednictwem Poczty Polskiej, dopóki nie zweryfikujesz online
-         AKTUALNEGO brzmienia art. 165 §2 KPC i najnowszego orzecznictwa SN
-         na dzień sporządzania pisma — ryzyko nieskuteczności czynności
-         procesowej przy użyciu innego operatora jest realne i NIE zostało
-         jednoznacznie wyeliminowane.** Patrz też
+         Brzmienie art. 165 § 2 KPC (t.j. Dz.U. 2026 poz. 468): skutek ma oddanie
+         pisma „w polskiej placówce operatora świadczącego pocztowe usługi
+         powszechne" albo w placówce takiego operatora w innym państwie UE.
+         Przepis nie ogranicza się do operatora wyznaczonego, ale zwykły kurier
+         lub operator bez usług powszechnych nie daje tego skutku.
+         Praktycznie: pisma z terminem zawitym nadawaj w Poczcie Polskiej
+         listem poleconym — bez sporu o status operatora.
+         Patrz też
          `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-monopole-panstwowe.md` sekcja o operatorze
          wyznaczonym (Poczta Polska) dla szerszego kontekstu.
 
@@ -281,8 +276,9 @@ Jeśli termin już upłynął: ⛔ TERMIN UPŁYNĄŁ — oceń możliwość przy
    - Tytuł: sygnatura / typ pisma / imię i nazwisko strony
    - Potwierdzenie przelewu → załączyć do pisma
 
-2. **Znakami opłaty sądowej** (znaczki sądowe) — dla opłat do 1 500 zł
-   - Naklejone na pierwszej stronie pisma
+2. **Znakami opłaty sądowej** (e-znaki generowane w systemie Ministerstwa Sprawiedliwości)
+   - Załączone do pisma; jednorazowo w danej sprawie najwyżej 10 znaków (rozp. MS,
+     t.j. Dz.U. 2023 poz. 923)
 
 3. **Przez e-Płatności** (portal Ministerstwa Sprawiedliwości)
    - Dostępne dla wybranych sądów

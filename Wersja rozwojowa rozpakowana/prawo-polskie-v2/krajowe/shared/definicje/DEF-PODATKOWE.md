@@ -17,9 +17,12 @@
 
 ```
 PRZYCHÓD (art. 11 ust. 1 PIT / art. 12 ust. 1 CIT — weryfikuj w ELI (RZĄD 1)):
-  = "Przychodami są otrzymane lub postawione do dyspozycji podatnika pieniądze
+  PIT (art. 11 ust. 1) = "Przychodami są otrzymane lub postawione do dyspozycji podatnika pieniądze
   i wartości pieniężne oraz wartość otrzymanych świadczeń w naturze
   i innych nieodpłatnych świadczeń"
+  CIT (art. 12 ust. 1; t.j. Dz.U. 2026 poz. 554) = w szczególności OTRZYMANE pieniądze i wartości
+  pieniężne, wartość otrzymanych rzeczy, praw i innych świadczeń (bez „postawionych do dyspozycji”);
+  przy działalności gospodarczej także przychody należne (art. 12 ust. 3)
   → PIT: ELI (RZĄD 1) → ustawa o PIT Dz.U. 2026 poz. 592 t.j. art. 11
     (⚠️ POPRAWIONE 2026-08-08: poprzednio "2024 poz. 226" — TEN numer
     JEST PRZESTARZAŁY, od tego czasu ogłoszono JESZCZE DWA kolejne

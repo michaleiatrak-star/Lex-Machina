@@ -3,7 +3,9 @@
 ```
 □ NAGRANIA bez wiedzy nagrywanej + miejsce prywatne
   → ryzyko art. 267 §3 KK; sąd cywilny może dopuścić (SN II CSK 478/15, 22.04.2016)
-  → sąd karny: art. 168a KPK — zakaz dowodowy
+  → sąd karny: art. 168a KPK — sama bezprawność uzyskania NIE wyklucza dowodu;
+    wyjątek: funkcjonariusz publiczny i zabójstwo, umyślny uszczerbek na zdrowiu
+    lub pozbawienie wolności
   → aktualizuj M2: nielegalne=-4.0 / wątpliwe=-1.5
 
 □ DANE OSOBOWE: art. 5–6 RODO; dane pracownika art. 22¹ KP

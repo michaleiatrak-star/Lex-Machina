@@ -1,6 +1,6 @@
 f1306e7d29cbbac14d14f7a3c096c646d340ab41c8bae37f1250c6c3916e5978  ./PORTABILITY-MANIFEST.md
 2cf33abe59a4fc8cfb7ca289790b86a818eaf6c885379d4ef2fa5c63d749ac3b  ./README.md
-8f682d1b682b29dce1264405c22218f1a07bef4fcf713352f10b5983874137dc  ./SKILL.md
+f7f26ccef11fff6e5f49daec7c15dd763be7b276b628a3de3356f83910c09da8  ./SKILL.md
 6ab72bd687f07b8de1615a237b2c3813b4375c88775ae09e9c16136a424cb68b  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 4e1fb6c25693e16536b9397c060ecfb476328c75513dd15b7b77732009c02e52  ./modules/MOD-DESCRIPTION.md
@@ -10,7 +10,7 @@ f06c3969a5625a2560967736e6ff8646e822d6af40573c4a77910816f281cf7d  ./modules/MOD-
 1e9a008f510d7c111cf383cc8d189de424c03d1b319d7261dbf05001aeabd803  ./modules/MOD-WSTAWKI.md
 2b10525ff58a192f2d107c993c598a22a8002951c107d4daac37070485ad591e  ./references/ALIASY-NAZW-AKTOW.md
 8a69f6dd59b87d0c7f03073108b7d14db9cf6d98eb6367ff8488534f0a614fba  ./references/AUDIT-JOURNAL.md
-90108e5d104217c95f0d0575e468bc3036f4b480d2ae3eee6669c95044664fba  ./references/CHANGELOG.md
+9b1f02ece9ae872f6414d93c1d0634f3f0b6fba2ed5230298fa443088cc1b5fb  ./references/CHANGELOG.md
 f1a9a7ed5a3f17f9e445651e37cedb400a5eed9f6eb5305c101f1f624a00c0af  ./references/CHECKLIST-DEDUP.md
 07e3147e3888c7e81ff3f7ca82de4434653787ce1ff03f5be03f05736c86fcf0  ./references/COWORK-HARMONOGRAM-NATYWNY.md
 66e497bbb2a82803bd65a4c78172c48c795c3d6b1d6d852983a7bd96b92339fb  ./references/F-108-lista-MS-egzamin-2026.md
@@ -103,7 +103,7 @@ f381ef7f583f3b482b194a39eb5df70bb148688908d26fa770a8bb43568ee853  ./scripts/chec
 9abbaec72564bbc1cf339ce9fdfe65d7261392fc0ca85d3962790720d54c6850  ./scripts/check_testy_skilli.py
 a9fa427e8b98d9707041f39f966601fc400fcbc9872e79ec898edbf57247535d  ./scripts/check_uchylone.py
 e34fe83a8d721fe4e4f0e7a371812cb4f55a2d4191c05359e65d0a8fb452fc21  ./scripts/check_utrata_tresci.py
-b8c17df802b545a6b21966afd8fc4869f169ec766460208c311a09fb75b0ff1b  ./scripts/check_wartosci_prawne.py
+4feaa95a6f528a6b9a72bdfe31c18e16b51c37aa8a9d08a6ae276a1779e98fe1  ./scripts/check_wartosci_prawne.py
 0d0b478e9680a6b8a3bf341d5c40a5cba845bd252f88686882ad38dd2e8355d9  ./scripts/check_wejscie_dokumentu.py
 b5f972264dd8c5fe0a854666c50af310d71dbbc8df26c726b623fe4452751e89  ./scripts/check_wersje_changelog.py
 35e9cbe2c06350a8c47348898dfb810c0b69b33c71a74b528f8a0322b44b88aa  ./scripts/check_widmowe_pokrycie.py

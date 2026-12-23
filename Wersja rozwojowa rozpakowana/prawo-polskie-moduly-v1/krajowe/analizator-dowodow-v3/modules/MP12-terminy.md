@@ -78,8 +78,8 @@ Odpowiedź na pozew:
    (art. 339 §1 KPC). To DALEJ IDĄCY skutek niż sama prekluzja twierdzeń]
 
 Apelacja:
-  art. 369 KPC — 2 tygodnie od doręczenia wyroku z uzasadnieniem
-  [ALERT: termin zawity — nie podlega przywróceniu bez wykazania winy sądu]
+  art. 369 § 1 KPC — 2 tygodnie od doręczenia wyroku z uzasadnieniem; 3 tygodnie, gdy przedłużono termin sporządzenia uzasadnienia (§ 1¹)
+  [ALERT: przywrócenie tylko przy braku winy strony — art. 168 § 1 KPC; wniosek w ciągu tygodnia, art. 169 § 1]
 
 Wniosek o uzasadnienie wyroku:
   art. 328 § 1 KPC — tydzień od ogłoszenia wyroku; gdy wyrok doręcza się
@@ -95,13 +95,13 @@ Skarga kasacyjna:
   Uwaga: przez adwokata / radcę prawnego / rzecznika patentowego / PG / RPO
 
 Skarga o wznowienie postępowania:
-  art. 407–408 KPC — 3 miesiące od dowiedzenia się o podstawie; 5 lat od uprawomocnienia
+  art. 407–408 KPC — 3 miesiące od dowiedzenia się o podstawie; 10 lat od uprawomocnienia (wyjątek: pozbawienie możności działania lub brak należytej reprezentacji)
 
 Skarga na czynności komornika:
   art. 767 § 4 KPC — 1 tydzień od dokonania czynności lub dowiedzenia się o niej
 
 Wniosek o zabezpieczenie roszczenia:
-  art. 730–7301 KPC — przed lub w toku postępowania
+  art. 730–730¹ KPC — przed lub w toku postępowania
 
 Wniosek o przywrócenie terminu:
   art. 168–172 KPC — 1 tydzień od ustania przyczyny uchybienia
@@ -125,7 +125,7 @@ Odwołanie od rozwiązania umowy bez wypowiedzenia:
 
 Przedawnienie roszczeń ze stosunku pracy:
   art. 291 KP — 3 lata od daty wymagalności
-  Wyjątki: odszkodowanie z art. 183d KP — 3 lata; roszczenia o wynagrodzenie
+  Wyjątki: roszczenia pracodawcy o naprawienie szkody — 1 rok od wiadomości, najpóźniej 3 lata od wyrządzenia (§ 2); szkoda umyślna — KC (§ 3); roszczenie stwierdzone orzeczeniem lub ugodą — 10 lat (§ 5)
 
 Przywrócenie terminu (sprawy pracownicze):
   art. 265 KP — wniosek w ciągu 7 dni od ustania przyczyny uchybienia
@@ -137,11 +137,11 @@ Przywrócenie terminu (sprawy pracownicze):
 TERMINY KARNE — do weryfikacji w aktualnym KPK (ISAP):
 
 Zawiadomienie o przestępstwie ściganym z oskarżenia prywatnego:
-  art. 101 § 2 KK — przedawnienie karalności: 1 rok od dowiedzenia się o sprawcy
+  art. 101 § 2 KK — przedawnienie karalności: 1 rok od dowiedzenia się o sprawcy, nie później niż 3 lata od popełnienia czynu
   (dla czynów z art. 216, 217 KK i inne — weryfikacja szczegółowych przepisów)
 
 Subsydiarny akt oskarżenia:
-  art. 55 KPK — 1 miesiąc od doręczenia zawiadomienia o ponownym umorzeniu
+  art. 55 KPK — 1 miesiąc od doręczenia zawiadomienia o postanowieniu prokuratora nadrzędnego o utrzymaniu w mocy zaskarżonego postanowienia
 
 Apelacja od wyroku:
   art. 445 KPK — 14 dni od doręczenia wyroku z uzasadnieniem
@@ -229,7 +229,7 @@ Data | Termin / czynność | Typ | Podstawa | Status | Odpowiedzialny
 ```
 
 **Reguła kalendarza:**
-- czerwony = termin zawity lub prekluzja (nie można przywrócić)
+- czerwony = termin zawity lub prekluzja (przywrócenie wyjątkowo, gdy przepis je dopuszcza, np. art. 126 KPK, art. 265 KP)
 - pomarańczowy = termin urzędowy z możliwością przywrócenia
 - żółty = termin wyznaczony przez sąd / organ
 - zielony = termin umowny lub informacyjny
@@ -244,7 +244,7 @@ Termin:
 Kiedy upłynął:
 Powód uchybienia (wersja strony):
 Czy uchybienie niezawinione: tak / nie / wymaga analizy
-Podstawa do przywrócenia (art. 168 KPC / art. 265 KP / art. 58 KPK):
+Podstawa do przywrócenia (art. 168 KPC / art. 265 KP / art. 126 KPK / art. 58 KPA):
   Warunki formalne wniosku:
   Termin na złożenie wniosku o przywrócenie:
   Szansa na uwzględnienie: wysoka / średnia / niska

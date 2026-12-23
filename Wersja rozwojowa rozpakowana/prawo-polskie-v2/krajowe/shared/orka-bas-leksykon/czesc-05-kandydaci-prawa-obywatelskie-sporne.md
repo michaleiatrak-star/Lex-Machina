@@ -50,7 +50,7 @@ BAS-120  Powierzenie cudzoziemcowi nielegalnego wykonywania pracy
   web_search: "powierzenie pracy cudzoziemcowi nielegalna ustawa definicja sankcje 2025"
 
 BAS-122  Żołnierz (definicja ustawowa)
-  Kierunek: ustawa o obronie Ojczyzny art. 4 pkt 1 (**Dz.U. 2026 poz. 1730 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 7 nowelizacji po tekście jednolitym (ELI 2026-10-12: Dz.U. 2025 poz. 1014, 1080; 2026 poz. 26, 426, 635, 815 — od 4.07.2026, zmienia tylko art. 650; 1123) — weryfikuj)
+  Kierunek: ustawa o obronie Ojczyzny art. 2 pkt 39 i 40 (**Dz.U. 2026 poz. 1730 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 7 nowelizacji po tekście jednolitym (ELI 2026-10-12: Dz.U. 2025 poz. 1014, 1080; 2026 poz. 26, 426, 635, 815 — od 4.07.2026, zmienia tylko art. 650; 1123) — weryfikuj)
   web_search: "żołnierz definicja ustawa o obronie ojczyzny 2025"
 
 BAS-123  Choroba zawodowa
@@ -74,21 +74,22 @@ BAS-125  CRU JSFP — definicja jednostki w centralnym rejestrze umów
 ### BAS-134 — Środki karne + zatarcie skazania — odesłanie
 ```
 Weryfikacja: → prawo-polskie-v2/krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md (weryfikacja 2026-06-11)
-  KK art. 39–43b, 106–107 (Dz.U. 2025 poz. 383 t.j. (obecny t.j. Dz.U. 2026 poz. 1342)) — ZWERYFIKOWANO
+  KK art. 39–43b, 106–107 (Dz.U. 2026 poz. 1342) — ZWERYFIKOWANO
 Środki karne (KK art. 39 — katalog ZAMKNIĘTY):
-  9 typów środków + pozbawienie praw publicznych (art. 40 KK)
+  pkt 1–3 (z 2a, 2aa, 2b–2e) i 7–9, w tym pozbawienie praw publicznych (pkt 1); pkt 4–6 uchylone
 
 POZBAWIENIE PRAW PUBLICZNYCH (art. 40 KK):
   = utrata: czynne + bierne prawo wyborcze, pełnienie funkcji w organach
     państwowych/samorządowych, stopień wojskowy (→ szeregowy), ordery/odznaczenia
   Kiedy: skazanie na ≥ 3 lata poz. wolności za przestępstwo z motywacji
-    zasługującej na szczególne potępienie (fakultatywny!)
+    zasługującej na szczególne potępienie albo za przestępstwa z § 2 pkt 2 (fakultatywnie);
+    art. 130 § 1–5 lub 7–9 KK — obligatoryjnie (§ 3)
   Czas trwania: 1–10 lat (nie biegnie podczas odbywania kary więzienia!)
 
 ZATARCIE SKAZANIA (art. 106–107 KK) — terminy z mocy prawa:
   grzywna         → 1 rok od wykonania
   ograniczenie w. → 3 lata od wykonania
-  zawieszenie     → 6 miesięcy od zakończenia okresu próby
+  zawieszenie     → 1 rok od zakończenia okresu próby (art. 76 § 1 KK)
   pozbawienie w.  → 10 lat od wykonania (skrócenie do 5 lat na wniosek, kara ≤ 3 lat)
   dożywocie       → 10 lat od darowania (brak skrócenia!)
 
@@ -158,6 +159,7 @@ DEFINICJA (art. 12 §1 KK):
   Dwa lub więcej zachowań = JEDEN CZYN jeżeli:
   1. Podjęte w krótkich odstępach czasu
   2. W wykonaniu Z GÓRY POWZIĘTEGO ZAMIARU
+  3. Przy zamachu na dobro osobiste: TOŻSAMOŚĆ POKRZYWDZONEGO
 
 "Z GÓRY POWZIĘTY ZAMIAR" — sporne:
   → SN: zamiar musi istnieć PRZED pierwszym zachowaniem lub najpóźniej
@@ -171,8 +173,9 @@ DEFINICJA (art. 12 §1 KK):
   → Jeśli prokurator błędnie rozdzieli czyn ciągły na odrębne zarzuty
     = naruszenie ne bis in idem przy kolejnym postępowaniu
 
-KWALIFIKOWANY CZYN CIĄGŁY (art. 12 §2 KK — dodany w 2019):
-  Przestępstwo przeciwko mieniu popełnione czynem ciągłym:
+ŁĄCZENIE WYKROCZEŃ PRZECIWKO MIENIU (art. 12 § 2 KK — dodany ustawą Dz.U. 2018 poz. 2077):
+  Dwa lub więcej umyślnych WYKROCZEŃ przeciwko mieniu w krótkich odstępach czasu, przy tej samej
+  lub takiej samej sposobności albo w podobny sposób = jeden czyn wyczerpujący znamiona przestępstwa:
   → Łączna wartość mienia decyduje o kwalifikacji (wykroczenie vs przestępstwo)
 ```
 
@@ -221,9 +224,10 @@ Weryfikacja: ustawa z 29.07.2005 r. o przeciwdziałaniu narkomanii
 
 STATUS: BRAK DEFINICJI LEGALNEJ — pojęcie ocenne, kazuistyczne
 
-Przepis: "Jeżeli przedmiotem czynu jest nieznaczna ilość środka odurzającego
-lub substancji psychotropowej przeznaczonej na własny użytek sprawcy,
-postępowanie można umorzyć"
+Przepis (streszczenie): przy czynie z art. 62 ust. 1 lub 3 i ilości nieznacznej, przeznaczonej
+na własny użytek sprawcy, postępowanie można umorzyć, także przed wszczęciem śledztwa lub
+dochodzenia, JEŻELI orzeczenie kary byłoby niecelowe ze względu na okoliczności popełnienia
+czynu i stopień jego społecznej szkodliwości
 
 "NIEZNACZNA ILOŚĆ" — linia prokuratorsko-sądowa:
   → BRAK ustawowej lub rozporządzeniowej granicy ilościowej

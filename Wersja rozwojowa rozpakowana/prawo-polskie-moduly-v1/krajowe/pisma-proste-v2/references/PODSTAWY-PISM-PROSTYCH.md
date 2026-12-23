@@ -25,7 +25,7 @@ schematu, który budujesz.*
   zasadności tego przejścia)
 - **art. 71 KSCU** — opłata stała **50 zł** m.in. od wniosku o nadanie klauzuli wykonalności:
   pkt 1 — tytułowi egzekucyjnemu INNEMU niż orzeczenie sądu, ugoda sądowa, nakaz zapłaty
-  albo ugoda przed mediatorem zatwierdzona przez sąd (np. akt notarialny);
+  albo ugoda zawarta przed mediatorem w mediacji ze skierowania sądu (np. akt notarialny);
   pkt 2 — przeciwko małżonkowi dłużnika; pkt 3 — przeciwko / na rzecz następcy prawnego;
   pkt 4 — przeciwko wspólnikowi odpowiadającemu całym majątkiem.
   Klauzula do orzeczenia sądu, ugody sądowej, nakazu zapłaty — art. 71 jej NIE obejmuje;
@@ -116,9 +116,9 @@ schematu, który budujesz.*
   koszty próby uwzględnia się w orzeczeniu kończącym sprawę, jeżeli wzywający wniósł potem pozew, odpowiedź na pozew,
   sprzeciw lub zarzuty. Odmowa zawarcia ugody nie jest w art. 186 podstawą obciążenia kosztami)
 - **art. 917–918 KC** — ugoda jako umowa prawa materialnego (definicja, wady)
-- **art. 123 §1 pkt 1 KC** — zawezwanie przerywa bieg przedawnienia (brzmienie t.j.: każda czynność przed sądem
-  przedsięwzięta bezpośrednio w celu dochodzenia, ustalenia, zaspokojenia lub zabezpieczenia roszczenia; zawezwanie
-  nie jest w przepisie wymienione — ocenę skutku zweryfikuj w orzecznictwie przez `orzeczenia-sadowe-v2`)
+- **art. 121 pkt 6 KC** — zawezwanie do próby ugodowej ZAWIESZA bieg przedawnienia roszczeń objętych wnioskiem na czas
+  postępowania pojednawczego, nie przerywa go (skutek zawezwań sprzed dodania tego przepisu oceń według przepisów
+  przejściowych i orzecznictwa przez `orzeczenia-sadowe-v2`)
 
 > ⚠ Weryfikuj aktualność przepisów na ELI (RZĄD 1) przed użyciem.
 

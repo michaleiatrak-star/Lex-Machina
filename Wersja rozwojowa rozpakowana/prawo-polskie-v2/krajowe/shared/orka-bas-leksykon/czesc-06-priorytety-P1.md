@@ -44,27 +44,30 @@ REGUŁA: Ustalenie czy dana czynność = świadczenie zdrowotne ma znaczenie dla
 
 ### BAS-007 — Gospodarstwo rolne (DR-09/10)
 ```
-Weryfikacja: ustawa o podatku rolnym art. 1 (**Dz.U. 2025 poz. 1344 t.j.** ✅ [VER] RZĄD 1 2026-09-10n — weryfikuj)
-  + KC art. 553 + ustawa o kształtowaniu ustroju rolnego art. 2
+Weryfikacja: ustawa o podatku rolnym art. 1 i art. 2 ust. 1 (**Dz.U. 2025 poz. 1344 t.j.** ✅ [VER] RZĄD 1 2026-09-10n — weryfikuj)
+  + KC art. 55³ + ustawa o kształtowaniu ustroju rolnego art. 2
 
-DEFINICJA PODATKOWA (art. 1 ustawy o podatku rolnym):
+DEFINICJA PODATKOWA (art. 2 ust. 1 ustawy o podatku rolnym): obszar gruntów z art. 1
+  o łącznej powierzchni przekraczającej 1 ha lub 1 ha przeliczeniowy, stanowiących własność lub
+  znajdujących się w posiadaniu osoby fizycznej, osoby prawnej albo jednostki organizacyjnej.
+  Grunty z art. 1 (przedmiot opodatkowania):
   "Grunty sklasyfikowane w ewidencji gruntów i budynków jako użytki rolne,
   z wyjątkiem gruntów zajętych na prowadzenie działalności gospodarczej innej
   niż działalność rolnicza."
   → Obejmuje: grunty orne, sady, łąki, pastwiska, grunty rolne zabudowane,
     grunty pod wodami, nieużytki, grunty pod rowami
 
-DEFINICJA CYWILNA (KC art. 553):
-  "Nieruchomości rolne (grunty rolne), nieruchomości leśne, urządzenia służące
-  do produkcji rolniczej wchodzące w skład gospodarstwa, inwentarz żywy oraz
-  prawa związane z prowadzeniem gospodarstwa rolnego, jeżeli stanowią lub mogą
-  stanowić zorganizowaną całość gospodarczą."
+DEFINICJA CYWILNA (KC art. 55³):
+  "Za gospodarstwo rolne uważa się grunty rolne wraz z gruntami leśnymi, budynkami
+  lub ich częściami, urządzeniami i inwentarzem, jeżeli stanowią lub mogą stanowić
+  zorganizowaną całość gospodarczą, oraz prawami związanymi z prowadzeniem
+  gospodarstwa rolnego."
   → Szersze: obejmuje budynki, urządzenia, inwentarz, prawa
 
 DEFINICJA USTROJU ROLNEGO (art. 2 u.k.u.r.):
   Nieruchomość rolna = nieruchomość przeznaczona do prowadzenia działalności
   wytwórczej w rolnictwie w zakresie produkcji roślinnej lub zwierzęcej
-  → Minimalna powierzchnia gospodarstwa rodzinnego: nie więcej niż 300 ha UR
+  → Maksymalna powierzchnia gospodarstwa rodzinnego: 300 ha UR (art. 5 ust. 1 pkt 2)
 
 ⚠️ REGUŁA ORKA-REG-01: Definicja sektorowa — każda z trzech ustaw definiuje
   "gospodarstwo rolne" inaczej! Zawsze wskaż która ustawa ma zastosowanie.
@@ -96,7 +99,10 @@ ZAMKNIĘTY KATALOG (art. 21 ust. 25 PIT) — wydatki uprawniające:
   → Nabycie gruntu pod budowę budynku mieszkalnego
   → Budowa, rozbudowa, nadbudowa, przebudowa, REMONT własnego lokalu/budynku
   → Spłata kredytu + odsetki (zaciągniętego przed sprzedażą, w banku/SKOK)
-  NIE OBEJMUJE: zakup sprzętu AGD/RTV, meble, wyposażenie nieruchomości
+  OBEJMUJE wg interpretacji ogólnej DD2.8202.4.2020: zakup i montaż kuchenki, płyty, piekarnika,
+  zmywarki, pralki, lodówki, okapu, oświetlenia sufitowego i ściennego, szafki z umywalką,
+  mebli w zabudowie kuchennej i mebli trwale związanych z lokalem na indywidualne zlecenie
+  NIE OBEJMUJE: małe AGD (np. ekspres, toster, mikrofalówka), lampy wolnostojące
 
 "WŁASNE" — sporna wykładnia:
   MF + KIS (tradycyjnie): cel musi dotyczyć osobistego zamieszkania podatnika
@@ -104,7 +110,7 @@ ZAMKNIĘTY KATALOG (art. 21 ust. 25 PIT) — wydatki uprawniające:
   → Zakup kolejnego mieszkania na wynajem: SPORNE (rozbieżne interpretacje KIS)
 
   Interpretacja ogólna MF DD2.8202.4.2020 (13.10.2021):
-  Uściśliła m.in. kiedy spłata kredytu jest kosztem kwalifikowanym
+  Dotyczy wydatków na remont i wykończenie (AGD, oświetlenie, meble w zabudowie), nie spłaty kredytu
 
   NSA II FSK 1324/20 (12.05.2023):
   Ulga mieszkaniowa = prawo majątkowe → podlega dziedziczeniu;
@@ -139,7 +145,10 @@ KONTEKST: Art. 1a ust. 1 pkt 3 upol (stare brzmienie — przed reformą 2025):
 ⚠️ UWAGA KLUCZOWA — REFORMA UPOL OD 01.01.2025:
   Ustawa Dz.U. 2024 poz. 1757 wprowadza NOWE DEFINICJE budynku i budowli
   BEZPOŚREDNIO w upol — nie przez odesłanie do PrBud (wyrok TK SK 14/21)
-  → "Względy techniczne" NADAL w nowym art. upol — ale zakres może się zmienić!
+  → "Względy techniczne" NIE występują w t.j. upol (Dz.U. 2025 poz. 707); do działalności
+    gospodarczej nie zalicza się obiektów trwale wyłączonych z użytkowania ostateczną decyzją
+    nadzoru budowlanego lub górniczego (art. 1a ust. 2a pkt 3) — powyższe linie NSA
+    dotyczą dawnego brzmienia
   → ZAWSZE weryfikuj przez: ELI (RZĄD 1) → upol aktualne brzmienie 2025/2026
   web_search: "względy techniczne podatek od nieruchomości upol 2025 NSA definicja"
 ```
@@ -201,13 +210,14 @@ DZIAŁALNOŚĆ GOSPODARCZA (art. 3 PrPrzedsięb):
   3 CECHY ŁĄCZNIE: zorganizowanie + zarobkowość + ciągłość
 
 MAŁE PROGI (art. 5 PrPrzedsięb — działalność nierejestrowana):
-  Osoba fizyczna nieprowadząca DG rejestrowanej, gdy przychód ≤ 75% minimalnego
-  wynagrodzenia w miesiącu → NIE jest przedsiębiorcą w rozumieniu ustawy
-  (ulga na start od 2022 r. — weryfikuj aktualne progi)
+  Osoba fizyczna nieprowadząca DG rejestrowanej, gdy przychód należny nie przekracza
+  w żadnym kwartale 225 % minimalnego wynagrodzenia i w ostatnich 60 miesiącach nie wykonywała
+  działalności gospodarczej → NIE jest przedsiębiorcą w rozumieniu ustawy
 
 REGUŁA ORKA-REG-01: Definicja "przedsiębiorcy" różni się w:
   → Prawo przedsiębiorców: jak wyżej
-  → KC art. 431: "osoba fizyczna lub prawna prowadząca przedsiębiorstwo"
+  → KC art. 43¹: osoba fizyczna, osoba prawna i jednostka organizacyjna z art. 33¹ § 1,
+    "prowadząca we własnym imieniu działalność gospodarczą lub zawodową"
   → RODO: brak definicji — "administrator" ≠ "przedsiębiorca"
   → KPC: "przedsiębiorca" szerzej niż PrPrzedsięb (obejmuje też rolników)
   ZAWSZE stosuj definicję z właściwego aktu!

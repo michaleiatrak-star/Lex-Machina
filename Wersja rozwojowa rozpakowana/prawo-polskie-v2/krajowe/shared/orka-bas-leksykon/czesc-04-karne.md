@@ -29,9 +29,9 @@ Status: BRAK legalnej definicji "mowy nienawiści" w polskim prawie karnym
 Przepisy KK: art. 256 (publiczne propagowanie totalitaryzmu, nawoływanie do
   nienawiści z powodów rasowych, etnicznych, religijnych), art. 257 (publiczne
   znieważanie grupy z tych powodów)
-⚠️ ZMIANY 2024/2025: ustawa rozszerzająca art. 256 o orientację seksualną, tożsamość
-  płciową, wiek, niepełnosprawność — uchwalona Sejm X kad., kierowana do Prezydenta;
-  weryfikuj: web_search "art 256 257 KK zmiana 2025 orientacja seksualna podpis"
+⚠️ Ustawa z 6.03.2025 r. rozszerzająca art. 53, 119, 256 i 257 KK o niepełnosprawność, wiek,
+  płeć i orientację seksualną NIE weszła w życie — wyrok TK z 30.09.2025 r., Kp 3/25
+  (niezgodność z Konstytucją)
 Reguła: Wymagane jest "publiczne" głoszenie + skutek nawołujący/propagujący;
 nie każda wypowiedź obraźliwa wypełnia znamiona.
 ```
@@ -59,7 +59,7 @@ Definicja ustawowa (art. 115 §22 KK — weryfikuj!):
   przyjmowanie osoby z zastosowaniem: przemocy, groźby, podstępu, nadużycia
   stosunku zależności, wprowadzenia w błąd, wyzysku bezradności — w celu
   wykorzystania, nawet za zgodą ofiary.
-Kara: 3 lata – 15 lat (typ kwalifikowany: 5–25 lat)
+Kara: 3 lata – 20 lat (art. 189a § 1 KK); przygotowanie: 3 miesiące – 5 lat (§ 2)
 Reguła: Zgoda ofiary jest IRRELEWANTNA gdy zastosowano środki z art. 115 §22 KK.
 ```
 
@@ -81,12 +81,12 @@ RECYDYWA ZWYKŁA / SZCZEGÓLNA PODSTAWOWA (art. 64 §1 KK):
   3. W ciągu 5 LAT po odbyciu (choć w części) kary
   4. Popełnia UMYŚLNE PRZESTĘPSTWO PODOBNE (art. 115 §3 KK)
 
-  Skutek: sąd może wymierzyć karę do górnej granicy ustawowego zagrożenia
-  ZWIĘKSZONEJ O POŁOWĘ
+  Skutek: sąd WYMIERZA karę powyżej dolnej granicy ustawowego zagrożenia, a MOŻE ją
+  wymierzyć do górnej granicy ZWIĘKSZONEJ O POŁOWĘ
 
 MULTIRECYDYWA (art. 64 §2 KK):
   Przesłanki ŁĄCZNIE:
-  1. Uprzednie skazanie w warunkach art. 64 §1 (KONIECZNE jako "poprzednik")
+  1. Uprzednie skazanie w warunkach art. 64 §1 lub art. 64a (KONIECZNE jako "poprzednik")
   2. Odbył łącznie CO NAJMNIEJ ROK kary poz. wolności
   3. W ciągu 5 LAT po odbyciu (w całości lub części) ostatniej kary
   4. Popełnia umyślne przestępstwo z KATALOGU ZAMKNIĘTEGO art. 64 §2:
@@ -96,8 +96,8 @@ MULTIRECYDYWA (art. 64 §2 KK):
      → kradzież z włamaniem
      → inne przestępstwo przeciwko mieniu z użyciem przemocy lub groźby
 
-  Skutek: kara poz. wolności POWYŻEJ ustawowego minimum, do górnej granicy
-  ZWIĘKSZONEJ O POŁOWĘ (§3: dotyczy tylko występków, nie zbrodni)
+  Skutek: kara poz. wolności od DOLNEJ granicy zwiększonej o połowę do GÓRNEJ granicy
+  zwiększonej o połowę (§3: podwyższenie górnej granicy nie dotyczy zbrodni)
   Multirecydywa WYKLUCZA: warunkowe umorzenie postępowania (art. 66 §1 KK)
   Warunkowe zwolnienie: po odbyciu ¾ kary (nie po ½)
 
@@ -135,9 +135,10 @@ SKUTKI WARUNKOWEGO UMORZENIA:
   → Brak wpisu do Krajowego Rejestru Karnego jako skazanie
   → Sąd stwierdza winę, ale nie wymierza kary
   → Okres próby: 1–3 lata (art. 67 §1 KK)
-  → Sąd może nałożyć: zakaz prowadzenia pojazdów, obowiązek naprawienia
-    szkody, świadczenie pieniężne, zakaz kontaktowania się z pokrzywdzonym
-  → Podjęcie postępowania: gdy sprawca rażąco narusza porządek prawny
+  → Sąd NAKŁADA obowiązek naprawienia szkody albo nawiązkę; może orzec zakaz prowadzenia
+    pojazdów do 2 lat, świadczenie pieniężne, obowiązki z art. 72 § 1 KK (art. 67 § 3)
+  → Podjęcie postępowania: OBLIGATORYJNIE przy skazaniu za przestępstwo umyślne popełnione
+    w okresie próby (art. 68 § 1); fakultatywnie: gdy sprawca rażąco narusza porządek prawny
     w okresie próby lub uchyla się od nałożonych obowiązków (art. 68 KK)
 
 PUŁAPKA PROCESOWA: brak wątpliwości co do okoliczności czynu wymaga

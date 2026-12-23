@@ -36,11 +36,11 @@
 > KLUCZOWE AKTY — ZWERYFIKOWANE 2026-06-15:
 > KSH — Dz.U. 2024 poz. 18 t.j. ze zm.
 >   https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000018
-> KC (spółka cywilna, art. 860-875; swoboda umów art. 353¹) — Dz.U. 2025
->   poz. 1071 ze zm.
+> KC (spółka cywilna, art. 860-875; swoboda umów art. 353¹) — Dz.U. 2026
+>   poz. 795 t.j.
 >   https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000795
 > Prawo przedsiębiorców (JDG, CEIDG) — Dz.U. 2026 poz. 1484 t.j.
->   https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001480
+>   https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001484
 > ```
 
 ---
@@ -53,7 +53,7 @@
 | Founders' agreement (uzupełniający istniejącą umowę spółki) | jak wyżej | J20.2 |
 | Umowa spółki cywilnej | pisemna ad probationem (art. 860 §2 KC) | J20.3 |
 | Umowa spółki jawnej/partnerskiej/komandytowej | pisemna / akt notarialny (komandytowa) / S24 | J20.4 |
-| Umowa spółki z o.o. / statut PSA (akt założycielski) | akt notarialny / S24 (wzorzec) | J20.5 |
+| Umowa spółki z o.o. / umowa PSA (akt założycielski) | akt notarialny / S24 (wzorzec) | J20.5 |
 | Statut S.A. / S.K.A. | akt notarialny | J20.5 |
 | Regulamin zarządu | forma wg umowy/statutu — zwykle pisemna, uchwała | J20.6 |
 | Regulamin rady nadzorczej / rady dyrektorów (PSA monistyczna) | jak wyżej | J20.6 |
@@ -219,9 +219,8 @@ CHECKLIST OBLIGATORYJNA:
 
 ⚠️ PUŁAPKA — PRZEKSZTAŁCENIE: gdy biznes rośnie i wspólnicy chcą
 ograniczyć odpowiedzialność, częste przekształcenie spółki cywilnej w
-spółkę jawną (jeśli przychody netto przekroczą ustawowy próg — obowiązek
-przekształcenia w sp. jawną wynika z KSH, weryfikuj aktualny próg w art. 26
-§4 KSH) lub w sp. z o.o. — sprawdź czy umowa spółki cywilnej zawiera
+spółkę jawną (fakultatywnie, zgłoszenie przez wszystkich wspólników — art. 26 §4 KSH;
+ustawa nie przewiduje progu przychodów ani obowiązku przekształcenia) lub w sp. z o.o. — sprawdź czy umowa spółki cywilnej zawiera
 postanowienia ułatwiające taką transformację (np. zgoda z góry większości
 na przekształcenie).
 ```
@@ -245,11 +244,11 @@ dokładną treść art. 25 KSH dla sp. jawnej, analogicznie dla innych):
   wartość akcji
 
 SPECYFIKA SP. PARTNERSKIEJ:
-□ określenie WOLNEGO ZAWODU partnerów (art. 87 KSH — katalog zawodów,
+□ określenie WOLNEGO ZAWODU partnerów (art. 88 KSH — katalog zawodów,
   weryfikuj aktualną listę w ELI (RZĄD 1))
-□ czy umowa przewiduje, że niektórzy partnerzy odpowiadają jak wspólnicy
-  spółki jawnej za zobowiązania niezwiązane z wykonywaniem wolnego zawodu
-  (art. 95 §2 KSH — weryfikuj)?
+□ czy umowa przewiduje, że jeden albo więcej partnerów godzi się odpowiadać
+  jak wspólnik spółki jawnej, czyli także za zobowiązania z wykonywania zawodu
+  przez pozostałych partnerów (art. 95 §2 KSH)?
 □ regulamin wykonywania wolnego zawodu — jeśli wymagany przez ustawę
   zawodową (np. dla adwokatów/radców — DR-12, dla biegłych
   rewidentów/doradców podatkowych — DR-06)
@@ -284,9 +283,9 @@ CHECKLIST OBLIGATORYJNA — elementy minimalne (weryfikuj art. 157 KSH dla
 sp. z o.o., art. 304 KSH dla S.A., odpowiednio dla PSA/S.K.A.):
 □ firma i siedziba
 □ przedmiot działalności (PKD)
-□ wysokość kapitału zakładowego (sp. z o.o.: min. 5 000 zł; S.A./S.K.A.:
-  min. 100 000 zł) / kapitału akcyjnego (PSA: min. 1 zł — art. 300² §2 KSH,
-  weryfikuj)
+□ wysokość kapitału zakładowego (sp. z o.o.: min. 5 000 zł; S.A.:
+  min. 100 000 zł; S.K.A.: min. 50 000 zł — art. 126 §2 KSH); PSA: kapitał akcyjny
+  min. 1 zł, jego wysokości nie określa się w umowie (art. 300³ §1–2 KSH)
 □ liczba i wartość nominalna udziałów/akcji objętych przez każdego
   wspólnika/akcjonariusza
 □ czas trwania spółki (jeśli określony)
@@ -309,8 +308,8 @@ POSTANOWIENIA FAKULTATYWNE — WARTE ROZWAŻENIA PRZY REDAKCJI:
 
 ⚠️ ZMIANA UMOWY/STATUTU wymaga AKTU NOTARIALNEGO (art. 255 §3 KSH dla
 sp. z o.o., art. 430 §1 KSH dla S.A. — weryfikuj) + odpowiedniej większości
-na zgromadzeniu + wpisu zmiany do KRS (zmiana skuteczna z dniem wpisu dla
-niektórych postanowień — weryfikuj art. 256 §3 KSH).
+na zgromadzeniu + wpisu zmiany do KRS (zmiana umowy/statutu zawsze wymaga
+uchwały i wpisu do rejestru — art. 255 §1, art. 430 §1 KSH).
 ```
 
 ---
@@ -335,7 +334,7 @@ REGULAMIN RADY NADZORCZEJ / RADY DYREKTORÓW:
 □ S.A.: RN OBLIGATORYJNA (art. 381 i n. KSH)
 □ S.K.A.: RN obligatoryjna przy >25 akcjonariuszach (weryfikuj art. 142 KSH)
 □ PSA — WYBÓR SYSTEMU w statucie:
-  - DUALISTYCZNY: zarząd + RN (jak sp. z o.o./S.A.)
+  - ZARZĄD, a RN tylko gdy przewiduje ją umowa spółki (art. 300⁵² §1–2 KSH)
   - MONISTYCZNY: rada dyrektorów łącząca funkcje zarządcze i nadzorcze
     (art. 300⁷³ i n. KSH) — regulamin rady dyrektorów określa podział
     między dyrektorów wykonawczych i niewykonawczych

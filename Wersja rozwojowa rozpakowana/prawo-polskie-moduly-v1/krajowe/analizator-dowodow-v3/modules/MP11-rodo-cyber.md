@@ -20,8 +20,8 @@ Typ zdarzenia:
   ☐ Przetwarzanie bez podstawy prawnej (art. 6 RODO)
   ☐ Naruszenie ochrony danych osobowych (art. 33–34 RODO)
   ☐ Nieuprawniony dostęp do systemu (art. 267 KK)
-  ☐ Niszczenie / usuwanie danych (art. 268 KK)
-  ☐ Zakłócenie działania systemu (art. 269 KK)
+  ☐ Niszczenie / usuwanie danych (art. 268 i 268a KK)
+  ☐ Zakłócenie działania systemu (art. 269a KK)
   ☐ Nielegalny monitoring pracownika (art. 22² KP — monitoring wizyjny;
     art. 22³ KP — poczta elektroniczna/inne formy monitoringu —
     ⚠️ POPRAWIONE 2026-08-04, FAZA 3E/ZASADA 14: poprzednia wersja
@@ -54,7 +54,7 @@ Strony:
 [RODO-01]
 Dane objęte sprawą (kategorie):
   ☐ Dane zwykłe (art. 6 RODO)
-  ☐ Dane szczególnej kategorii (art. 9 RODO): zdrowie / rasa / religia / płeć / inne
+  ☐ Dane szczególnej kategorii (art. 9 RODO): zdrowie / pochodzenie rasowe lub etniczne / religia / seksualność lub orientacja seksualna / inne
   ☐ Dane dotyczące wyroków i naruszeń prawa (art. 10 RODO)
 
 Podstawa przetwarzania wskazana przez administratora:
@@ -78,16 +78,16 @@ Ocena podstawy:
 ```text
 [MON-01]
 Typ monitoringu:
-  ☐ Monitoring wizyjny (art. 222 KP)
-  ☐ Monitoring poczty elektronicznej (art. 223 KP)
+  ☐ Monitoring wizyjny (art. 22² KP)
+  ☐ Monitoring poczty elektronicznej (art. 22³ KP)
   ☐ Monitoring aktywności na komputerze
   ☐ Monitoring GPS / lokalizacji
   ☐ Monitoring rozmów telefonicznych
   ☐ Kontrola skrzynek e-mail po rozwiązaniu stosunku pracy
 
-Wymagania formalne art. 222–223 KP:
+Wymagania formalne art. 22²–22³ KP:
   □ Cel monitoringu uzasadniony i udokumentowany
-  □ Monitoring uwzględniony w układzie zbiorowym lub regulaminie pracy
+  □ Monitoring uwzględniony w układzie zbiorowym lub regulaminie pracy albo w obwieszczeniu (gdy brak układu i obowiązku regulaminu)
   □ Pracownicy poinformowani co najmniej 2 tygodnie przed uruchomieniem
   □ Oznaczenia wizualne (kamery) / informacje w systemie
   □ Zakres monitoringu proporcjonalny do celu
@@ -96,9 +96,9 @@ Naruszenia formalne:
 Status monitoringu: legalny / częściowo nielegalny / nielegalny
 Skutek procesowy nielegalnego monitoringu:
   → dowód z nielegalnego monitoringu: dopuszczalność w postępowaniu cywilnym
-    (art. 308 KPC — sąd ocenia swobodnie; brak wyraźnego zakazu)
+    (art. 233 § 1 KPC — sąd ocenia swobodnie; brak wyraźnego zakazu)
   → dowód z nielegalnego monitoringu: dopuszczalność w postępowaniu karnym
-    (art. 168a KPK — zakaz dowodowy przy naruszeniu przepisów przy uzyskaniu dowodu)
+    (art. 168a KPK — samo naruszenie przepisów lub czyn zabroniony nie wyklucza dowodu; wyjątek: funkcjonariusz publiczny w związku ze służbą, w wyniku zabójstwa, umyślnego uszczerbku lub pozbawienia wolności)
 ```
 
 ---
@@ -107,24 +107,28 @@ Skutek procesowy nielegalnego monitoringu:
 
 ```text
 [CYBER-01]
-Przepis: art. 267 § 1–4 KK (weryfikacja aktualnego brzmienia: ISAP)
+Przepis: art. 267 § 1–5 KK (weryfikacja aktualnego brzmienia: ISAP)
 
 Znamiona:
   § 1: Kto bez uprawnienia uzyskuje dostęp do informacji dla niego
-       nieprzeznaczonej — sprawca musi przełamać zabezpieczenie
-  § 2: Uzyskanie informacji przez podsłuch, wizyjny lub inny specjalny środek
-  § 3: Ujawnienie informacji uzyskanej bezprawnie
-  § 4: Zniszczenie, uszkodzenie, usunięcie lub zmiana informacji
+       nieprzeznaczonej, otwierając zamknięte pismo, podłączając się do sieci
+       telekomunikacyjnej albo przełamując lub omijając zabezpieczenie
+  § 2: Dostęp bez uprawnienia do całości lub części systemu informatycznego
+       (przełamanie zabezpieczenia nie jest wymagane)
+  § 3: Zakładanie lub użycie urządzenia podsłuchowego, wizualnego albo innego
+       urządzenia lub oprogramowania w celu uzyskania informacji
+  § 4: Ujawnienie innej osobie informacji uzyskanej w sposób z § 1–3
+  § 5: Ściganie czynów z § 1–4 na wniosek pokrzywdzonego
 
 Analiza stanu faktycznego:
   Czy była ochrona techniczna (hasło, szyfrowanie, ograniczenie dostępu)?
   Czy dostęp był faktycznie nieuprawniony czy istnieje spór o uprawnienie?
   Czy doszło do dalszego ujawnienia informacji?
   Kto jest pokrzywdzonym?
-  Tryb ścigania: na wniosek (§ 1–3) / z urzędu (§ 4)?
+  Tryb ścigania: na wniosek pokrzywdzonego (§ 5 — dotyczy § 1–4)
 
 Zarzuty obrony (najczęstsze):
-  — brak zabezpieczenia technicznego (brak przełamania)
+  — brak zabezpieczenia technicznego (brak przełamania lub ominięcia; istotne przy § 1, nie przy § 2)
   — uprawnienie domniemane (np. pracownik z dostępem)
   — brak umyślności
   — działanie w obronie własnego interesu prawnego
@@ -186,7 +190,7 @@ Jak zabezpieczyć na przyszłość:
 Typ nagrania: rozmowy prywatnej / rozmowy z pracodawcą / zebranie / inne
 Nagrywający: strona sporu / osoba trzecia
 Czy nagrywany wiedział: tak / nie
-Czy wymagana zgoda: [analiza art. 267 KK, art. 14 ust. 1 KP, art. 47 Konstytucji]
+Czy wymagana zgoda: [analiza art. 267 KK, art. 11¹ KP, art. 47 Konstytucji]
 
 Dopuszczalność w postępowaniu cywilnym:
   → Sądy dopuszczają dowód z nagrania bez zgody nagranego, gdy:
@@ -194,10 +198,10 @@ Dopuszczalność w postępowaniu cywilnym:
     (b) brak innej możliwości udowodnienia faktu,
     (c) treść nie jest poufna co do istoty.
   → Kluczowe orzeczenia: [weryfikacja przez orzeczenia-sadowe-v2]
-  → Ryzyko oddalenia z art. 235² § 1 pkt 2 KPC (zbędność / dowód spóźniony)
+  → Ryzyko pominięcia z art. 235² § 1 KPC (pkt 2 — fakt bezsporny, nieistotny lub udowodniony; pkt 5 — zwłoka)
 
 Dopuszczalność w postępowaniu karnym:
-  → art. 168a KPK: zakaz dowodowy przy naruszeniu przepisów
+  → art. 168a KPK: naruszenie przepisów samo nie czyni dowodu niedopuszczalnym (wyjątek jak w 11.3)
   → czy nagranie zostało pozyskane przez funkcjonariusza publicznego?
   → czy nagranie wiąże się z czynem zabronionym z art. 267 KK?
 
@@ -225,7 +229,7 @@ Klasyfikacja naruszenia:
 Obowiązek zgłoszenia do UODO (art. 33 RODO):
   Termin: 72 godziny od stwierdzenia naruszenia
   Czy zgłoszono: tak / nie / przekroczono termin
-  Skutki braku zgłoszenia: [kara administracyjna art. 83 RODO — do weryfikacji]
+  Skutki braku zgłoszenia: [kara administracyjna art. 83 ust. 4 RODO — do 10 000 000 EUR, a w przypadku przedsiębiorstwa do 2 % rocznego światowego obrotu, zastosowanie ma kwota wyższa]
 
 Obowiązek zawiadomienia osób (art. 34 RODO):
   Czy naruszenie stwarza wysokie ryzyko dla osób: tak / nie
@@ -248,9 +252,9 @@ Prawo | Status realizacji | Naruszenie | Termin odpowiedzi | Skutek
 Dostęp (art. 15) | | | 1 miesiąc | skargi do UODO
 Sprostowanie (art. 16) | | | 1 miesiąc |
 Usunięcie (art. 17) | | | 1 miesiąc |
-Ograniczenie przetwarzania (art. 18) | | | niezwłocznie |
+Ograniczenie przetwarzania (art. 18) | | | bez zbędnej zwłoki, najpóźniej 1 miesiąc |
 Przenoszenie danych (art. 20) | | | 1 miesiąc |
-Sprzeciw (art. 21) | | | niezwłocznie |
+Sprzeciw (art. 21) | | | bez zbędnej zwłoki, najpóźniej 1 miesiąc |
 
 Tryb skargi do UODO:
   Art. 77 RODO — prawo wniesienia skargi

@@ -3,7 +3,7 @@
 *Plik zawiera pięć schematów obsługiwanych przez SPH:*
 *SPH-A (zwolnienie od kosztów), SPH-B (przywrócenie terminu),*
 *SPH-C (wgląd do akt), SPH-D (doręczenie przez komornika),*
-*SPH-E (sprzeciw od orzeczenia referendarza).*
+*SPH-E (skarga na orzeczenie referendarza).*
 *Ładuj tylko odpowiednią sekcję zgodnie z typem pisma ustalonym w M2-intake.md.*
 
 ---
@@ -13,17 +13,18 @@
 # SEKCJA SPH-A — Wniosek o Zwolnienie od Kosztów Sądowych
 
 *Ładuj gdy: użytkownik nie może ponieść kosztów sądowych bez uszczerbku
-dla utrzymania siebie i rodziny (art. 102 §1 KSCU).*
+dla utrzymania siebie i rodziny (art. 102 ust. 1 KSCU).*
 *Brak opłaty od wniosku (art. 102 KSCU — sam wniosek jest zwolniony).*
 
 ---
 
 ## PODSTAWA PRAWNA
 
-- **art. 102 §1 KSCU** — zwolnienie od kosztów na wniosek
-- **art. 117 §1 KPC** — prawo do złożenia wniosku przez stronę
-- **art. 1171 §1 KPC** — obowiązek złożenia oświadczenia majątkowego
-- **art. 111 §1 KSCU** — cofnięcie zwolnienia gdy okoliczności ustaną
+- **art. 102 ust. 1 KSCU** — zwolnienie od kosztów na wniosek osoby fizycznej
+- **art. 102 ust. 2 KSCU** — obowiązek dołączenia oświadczenia o stanie rodzinnym,
+  majątku, dochodach i źródłach utrzymania (urzędowy wzór)
+- **art. 110 KSCU** — cofnięcie zwolnienia, gdy okoliczności nie istniały lub ustały
+- art. 117 KPC dotyczy pełnomocnika z urzędu — to odrębny wniosek
 
 > ⚠ Weryfikuj przepisy na ELI (RZĄD 1) przed użyciem.
 
@@ -81,7 +82,7 @@ choroba, bezrobocie, zadłużenie, brak majątku, itp.]
 
 Szczegółowe dane dotyczące mojego stanu majątkowego, dochodów
 i zobowiązań zawarte są w oświadczeniu majątkowym złożonym
-w załączeniu (art. 1171 §1 KPC).
+w załączeniu (art. 102 ust. 2 KSCU).
 
 Wniosek o zwolnienie od kosztów sądowych nie podlega opłacie
 (art. 102 KSCU).
@@ -104,7 +105,7 @@ Załączniki:
 - Do wniosku **obowiązkowo** dołącz oświadczenie majątkowe (formularz dostępny
   na stronie sądu lub w kancelarii).
 - Sąd może cofnąć zwolnienie jeśli okaże się, że okoliczności uzasadniające
-  zwolnienie nie istniały lub ustały (art. 111 §1 KSCU).
+  zwolnienie nie istniały lub ustały (art. 110 KSCU).
 - Odmowa zwolnienia → zażalenie w terminie 7 dni od doręczenia postanowienia
   z uzasadnieniem. ⚠️ **Adresat: zażalenie POZIOME** — do innego składu
   **tego samego sądu**, który wydał postanowienie (art. 394¹ᵃ §1 pkt 1 KPC),
@@ -131,8 +132,10 @@ i chce go przywrócić (art. 168 KPC).*
 
 - **art. 168 §1 KPC** — przesłanki przywrócenia terminu (brak winy strony)
 - **art. 169 §1 KPC** — termin 7 dni od ustania przeszkody na złożenie wniosku
-- **art. 169 §2 KPC** — obowiązek jednoczesnego dokonania czynności procesowej
-- **art. 170 KPC** — postanowienie sądu o przywróceniu / odmowie przywrócenia
+- **art. 169 §2 KPC** — uprawdopodobnienie okoliczności uzasadniających wniosek
+- **art. 169 §3 KPC** — obowiązek jednoczesnego dokonania czynności procesowej
+- **art. 169 §4 KPC** — po roku od uchybionego terminu tylko w wypadkach wyjątkowych
+- **art. 171 KPC** — odrzucenie wniosku spóźnionego lub niedopuszczalnego
 
 > ⚠ Termin 7-dniowy liczy się od ustania przeszkody, nie od jej zaistnienia.
 > Weryfikuj przepisy na ELI (RZĄD 1).
@@ -154,7 +157,7 @@ i chce go przywrócić (art. 168 KPC).*
 
 ---
 
-## PRZESŁANKI (obie muszą być spełnione)
+## PRZESŁANKI (wszystkie muszą być spełnione)
 
 ```
 1. BRAK WINY STRONY — strona nie mogła dokonać czynności z powodu
@@ -165,7 +168,7 @@ i chce go przywrócić (art. 168 KPC).*
    (art. 169 §1 KPC).
 
 3. JEDNOCZESNA CZYNNOŚĆ — wraz z wnioskiem należy dokonać
-   uchybionej czynności procesowej (art. 169 §2 KPC).
+   uchybionej czynności procesowej (art. 169 §3 KPC).
 ```
 
 ---
@@ -195,7 +198,7 @@ Na podstawie art. 168 §1 KPC w zw. z art. 169 §1 KPC wnoszę o:
    sprzeciwu od nakazu zapłaty / złożenia wniosku o sporządzenie
    uzasadnienia wyroku] w sprawie sygn. akt [sygnatura].
 
-2. Jednocześnie — zgodnie z art. 169 §2 KPC — dokonuję uchybionej
+2. Jednocześnie — zgodnie z art. 169 §3 KPC — dokonuję uchybionej
    czynności poprzez złożenie [sprzeciwu / wniosku / innego pisma]
    w załączeniu.
 
@@ -228,7 +231,7 @@ Załączniki:
 ## UWAGI SPH-B
 
 - **Obowiązek jednoczesności:** bez dokonania uchybionej czynności (załącznik)
-  sąd odrzuci wniosek jako niekompletny (art. 169 §2 KPC).
+  wniosek nie spełnia wymogu z art. 169 §3 KPC i nie będzie skuteczny.
 - Sąd orzeka o wniosku **postanowieniem** — może wydać je niejawnie
   (bez rozprawy) lub na posiedzeniu.
 - Odmowa przywrócenia → **zażalenie** w terminie 7 dni od doręczenia
@@ -261,7 +264,8 @@ zakończonej sprawy sądowej (art. 9 §1 KPC).*
 ## PODSTAWA PRAWNA
 
 - **art. 9 §1 KPC** — strony i uczestnicy mają prawo wglądu w akta sprawy
-- **art. 9 §2 KPC** — prawo do sporządzania odpisów, kopii, fotokopii
+- **art. 9 §1 KPC** — także prawo do otrzymania odpisów, kopii lub wyciągów z akt
+- **art. 9 §2 KPC** — zapis dźwięku albo obrazu i dźwięku z posiedzenia
 - **art. 525 KPC** — wgląd w sprawie nieprocesowej
 
 > ⚠ Weryfikuj przepisy na ELI (RZĄD 1).
@@ -319,8 +323,9 @@ Wniosek nie podlega opłacie (art. 9 KPC).
 ## UWAGI SPH-C
 
 - Wgląd odbywa się w **czytelni akt** sądu — zadzwoń wcześniej i umów termin.
-- Kserokopie sporządzone przez sąd mogą podlegać opłacie kancelaryjnej
-  (6 zł za stronę poświadczoną — art. 77 §1 KSCU; 1 zł za niepoświadczoną).
+- Wydruki i odpisy sporządzone przez sąd podlegają opłacie: poświadczony odpis —
+  20 zł za każde rozpoczęte 10 stron (art. 77 ust. 1 KSCU), zwykła kopia —
+  20 zł za każde rozpoczęte 20 stron (art. 78 KSCU).
 - Pełnomocnik musi wylegitymować się pełnomocnictwem.
 - W sprawach zakończonych akta przekazywane są do archiwum — wskaż
   w nagłówku: „sprawa zakończona" i podaj sygnaturę archiwum, jeśli znana.
@@ -333,17 +338,20 @@ Wniosek nie podlega opłacie (art. 9 KPC).
 
 *Ładuj gdy: pozwany uchyla się od odbioru korespondencji; doręczenie przez
 komornika (art. 139¹ KPC) jest warunkiem skuteczności doręczenia.*
-*Opłata: **60 zł** (Rozporządzenie MS w sprawie opłat za czynności komorników).*
+*Opłata: **60 zł** (art. 41 ust. 1 ustawy o kosztach komorniczych, Dz.U. 2024 poz. 377).*
 
 ---
 
 ## PODSTAWA PRAWNA
 
-- **art. 139¹ §1 KPC** — wniosek o doręczenie przez komornika po bezskutecznym
-  doręczeniu pocztą (dwukrotne awizo)
-- **art. 139¹ §2 KPC** — obowiązek wskazania aktualnego adresu lub oświadczenie
-  o braku możliwości jego ustalenia
-- **Rozporządzenie MS z 15.02.2016 r.** — opłata komornicza 60 zł
+- **art. 139¹ §1 KPC** — po bezskutecznym powtórnym zawiadomieniu pozwanego będącego
+  osobą fizyczną przewodniczący przesyła powodowi odpis pisma i zobowiązuje go
+  do doręczenia za pośrednictwem komornika
+- **art. 139¹ §2 KPC** — 2 miesiące od doręczenia zobowiązania na złożenie potwierdzenia
+  doręczenia albo zwrot korespondencji z dowodem na piśmie, że pozwany mieszka pod
+  adresem z pozwu; po terminie — zawieszenie postępowania (art. 177 §1 pkt 6 KPC)
+- **art. 41 ust. 1 i 2 ustawy o kosztach komorniczych** (Dz.U. 2024 poz. 377) —
+  60 zł za doręczenie na jeden adres; 40 zł za ustalanie aktualnego adresu
 
 > ⚠ Weryfikuj aktualną stawkę i przepisy na ELI (RZĄD 1).
 
@@ -371,17 +379,17 @@ komornika (art. 139¹ KPC) jest warunkiem skuteczności doręczenia.*
 [Adres]
 [PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
 
-                        [Nazwa Sądu]
-                        [Wydział]
-                        [Adres sądu]
+                        Komornik Sądowy przy Sądzie Rejonowym
+                        w [miejscowość] [imię i nazwisko]
+                        [Adres kancelarii]
 
-Sygn. akt: [sygnatura sprawy]
+Sygn. akt sądu: [sygnatura sprawy, nazwa sądu]
 
             WNIOSEK O DORĘCZENIE PISMA
             ZA POŚREDNICTWEM KOMORNIKA SĄDOWEGO
 
-Na podstawie art. 139¹ §1 KPC wnoszę o zwrócenie się do komornika
-sądowego o doręczenie [nazwanego pisma — np. odpisu pozwu wraz
+W wykonaniu zobowiązania sądu z dnia [data], doręczonego mi dnia [data]
+(art. 139¹ §1 KPC), wnoszę o osobiste doręczenie [nazwanego pisma — np. odpisu pozwu wraz
 z odpisem nakazu zapłaty / wezwania na rozprawę] pozwanemu:
 
 [Imię i nazwisko / Nazwa firmy Pozwanego]
@@ -396,13 +404,12 @@ bezskuteczne — przesyłka była dwukrotnie awizowana w dniach
 Aktualny adres pozwanego / ostatni znany adres pozwanego:
 [adres].
 
-[Opcjonalnie: Wnioskodawca nie dysponuje informacją o aktualnym
-adresie pozwanego. W związku z tym oświadcza zgodnie z art. 139¹ §2
-KPC, że podjął następujące czynności zmierzające do ustalenia adresu:
-__________.]
+[Opcjonalnie: Na wypadek ustalenia, że pozwany nie zamieszkuje pod
+wskazanym adresem, wnoszę o podjęcie czynności zmierzających do
+ustalenia jego aktualnego adresu (opłata 40 zł).]
 
-Opłata komornicza w kwocie 60 zł zostanie uiszczona bezpośrednio
-do komornika, do którego sąd się zwróci.
+Opłatę w kwocie 60 zł uiszczono (art. 41 ust. 1 ustawy o kosztach
+komorniczych).
 
 Załączniki:
 1. Koperta zwrócona z adnotacją poczty o dwukrotnym awizowaniu.
@@ -417,11 +424,14 @@ Załączniki:
 
 ## UWAGI SPH-D
 
-- Wniosek składa się do **sądu prowadzącego sprawę** — to sąd zwraca się
-  do komornika, nie wnioskodawca bezpośrednio.
-- Opłatę 60 zł uiszcza się bezpośrednio komornikowi po jego wyznaczeniu.
-- Po dokonaniu doręczenia komornik sporządza **protokół** — stanowi on dowód
-  doręczenia w rozumieniu art. 139¹ §3 KPC.
+- Wniosek składa **powód bezpośrednio do komornika**, po otrzymaniu z sądu odpisu
+  pisma i zobowiązania; sąd nie zwraca się do komornika za powoda.
+- Opłatę 60 zł uiszcza się komornikowi.
+- W ciągu **2 miesięcy** od doręczenia zobowiązania powód składa do akt sądu
+  potwierdzenie doręczenia albo zwraca korespondencję z dowodem na piśmie, że pozwany
+  mieszka pod adresem z pozwu (art. 139¹ §2 KPC); inaczej sąd zawiesza postępowanie.
+- Gdy powód wykaże, że pozwany tam mieszka, przesyłkę awizowaną uważa się
+  za doręczoną (art. 139¹ §3 KPC).
 - Jeśli komornik ustali, że pozwany **nie mieszka** pod wskazanym adresem →
   obowiązek wskazania nowego adresu spoczywa na powodzie.
 
@@ -429,21 +439,28 @@ Załączniki:
 
 ---
 
-# SEKCJA SPH-E — Sprzeciw od Orzeczenia Referendarza Sądowego
+# SEKCJA SPH-E — Skarga na Orzeczenie Referendarza Sądowego
 
-*Ładuj gdy: referendarz sądowy wydał nakaz zapłaty, postanowienie o kosztach
-lub inne orzeczenie, od którego przysługuje sprzeciw (art. 398²² KPC).*
-*Termin zawity: **7 dni** od doręczenia orzeczenia (art. 398²³ §1 KPC).*
-*Brak opłaty sądowej od sprzeciwu złożonego w terminie.*
+*Ładuj gdy: referendarz sądowy wydał postanowienie (np. o kosztach) lub zarządzenie,
+na które — gdyby wydał je sąd — służyłoby zażalenie (art. 398²² §1 KPC).*
+*Nakaz zapłaty wydany przez referendarza: NIE ta sekcja — sprzeciw albo zarzuty
+w terminie z art. 480² §2 KPC (SPA-sprzeciw.md).*
+*Termin: **tydzień** od doręczenia orzeczenia (art. 398²² §2 KPC).*
+*Opłata: jak od wniosku o wydanie orzeczenia, nie więcej niż 100 zł
+(art. 25 ust. 2 KSCU); zwolnienia — art. 95 KSCU.*
 
 ---
 
 ## PODSTAWA PRAWNA
 
-- **art. 398²² KPC** — sprzeciw od orzeczenia referendarza sądowego
-- **art. 398²³ §1 KPC** — termin 7 dni od doręczenia orzeczenia
-- **art. 398²³ §2 KPC** — skutek: orzeczenie traci moc, sprawę rozpoznaje sąd
-- **art. 39823 §3 KPC** — wymogi formalne sprzeciwu
+- **art. 398²² §1 KPC** — skarga na orzeczenie referendarza sądowego
+- **art. 398²² §2 KPC** — tydzień od doręczenia; gdy doręczono bez uzasadnienia,
+  a strona o nie wniosła — od doręczenia orzeczenia z uzasadnieniem
+- **art. 398²² §3 i 5 KPC** — skutek: orzeczenie traci moc, sprawę rozpoznaje sąd
+  jako sąd pierwszej instancji
+- **art. 398²³ §1 i 3 KPC** — wyjątek: skarga na postanowienie o kosztach sądowych
+  lub kosztach procesu albo o odmowie pełnomocnika z urzędu tylko wstrzymuje jego
+  wykonalność; sąd utrzymuje je w mocy lub zmienia jako sąd drugiej instancji
 
 > ⚠ Weryfikuj oznaczenie artykułów (§ i superscripty) na ELI (RZĄD 1)
 > — numeracja art. 398²² i 398²³ KPC może różnić się w zapisie edytorskim.
@@ -453,12 +470,12 @@ lub inne orzeczenie, od którego przysługuje sprzeciw (art. 398²² KPC).*
 ## DANE WYMAGANE (z M2-intake.md)
 
 ```
-□ Imię i nazwisko / firma skarżącego (strona wnosząca sprzeciw), adres, PESEL/NIP
+□ Imię i nazwisko / firma skarżącego (strona wnosząca skargę), adres, PESEL/NIP
 □ Nazwa sądu, wydział, sygnatura sprawy
-□ Rodzaj orzeczenia referendarza (nakaz zapłaty / postanowienie o kosztach / inne)
+□ Rodzaj orzeczenia referendarza (postanowienie o kosztach / inne postanowienie / zarządzenie)
 □ Data doręczenia orzeczenia (wyznacza termin 7-dniowy)
 □ Treść zaskarżanego orzeczenia (co referendarz orzekł)
-□ Zarzuty / powody sprzeciwu
+□ Zarzuty / powody skargi
 ```
 
 ---
@@ -478,18 +495,19 @@ lub inne orzeczenie, od którego przysługuje sprzeciw (art. 398²² KPC).*
 
 Sygn. akt: [sygnatura sprawy]
 
-            SPRZECIW OD ORZECZENIA REFERENDARZA SĄDOWEGO
+            SKARGA NA ORZECZENIE REFERENDARZA SĄDOWEGO
 
-Na podstawie art. 398²² KPC wnoszę sprzeciw od orzeczenia referendarza
-sądowego [nakazu zapłaty / postanowienia w przedmiocie kosztów / innego]
+Na podstawie art. 398²² KPC wnoszę skargę na orzeczenie referendarza
+sądowego [postanowienie w przedmiocie kosztów / inne]
 wydanego w dniu [data orzeczenia] w sprawie sygn. akt [sygnatura],
 doręczonego skarżącemu w dniu [data doręczenia].
 
                         WNOSZĘ O:
 
-1. Uchylenie zaskarżonego orzeczenia w całości / w części.
-2. [Żądanie merytoryczne: np. oddalenie powództwa / zmianę rozstrzygnięcia
-   o kosztach / inne żądanie zależne od rodzaju orzeczenia].
+1. [Postanowienie o kosztach albo o odmowie pełnomocnika z urzędu:
+   zmianę zaskarżonego postanowienia przez ...].
+2. [Inne orzeczenia: rozpoznanie sprawy przez sąd i ... — żądanie zależne
+   od rodzaju orzeczenia].
 3. Zasądzenie od strony przeciwnej na rzecz skarżącego kosztów
    postępowania według norm przepisanych.
 
@@ -505,7 +523,7 @@ referendarza jest błędne. Np.:
 — błędna wykładnia przepisu,
 — pominięcie dowodu,
 — błędne obliczenie kosztów,
-— brak podstawy do wydania nakazu.]
+— brak podstawy do wydania orzeczenia.]
 
 [OCENA PRAWNA]
 [Przepis uzasadniający zarzut — zweryfikowany online.]
@@ -513,11 +531,12 @@ referendarza jest błędne. Np.:
 [KONKLUZJA]
 W świetle powyższego wnoszę jak na wstępie.
 
-Sprzeciw złożony w terminie 7 dni od doręczenia orzeczenia nie podlega
-opłacie sądowej.
+Skargę wniesiono w terminie tygodnia od doręczenia orzeczenia
+(art. 398²² §2 KPC). Opłatę w kwocie [kwota, do 100 zł] uiszczono
+(art. 25 ust. 2 KSCU) / skarga jest wolna od opłaty na podstawie [przepis].
 
 Załączniki:
-1. Odpis sprzeciwu dla strony przeciwnej.
+1. Odpis skargi dla strony przeciwnej.
 2. [inne dokumenty]
 
                         [Miejscowość], dnia [data]
@@ -529,14 +548,14 @@ Załączniki:
 
 ## UWAGI SPH-E
 
-- Skuteczny sprzeciw powoduje **utratę mocy** przez orzeczenie referendarza —
-  sprawa wraca do rozpoznania przez sąd (art. 398²³ §2 KPC).
-- Sprzeciw **nie wymaga uzasadnienia merytorycznego** pod rygorem odrzucenia,
-  jednak brak zarzutów osłabia pozycję na posiedzeniu.
-- Jeśli sprzeciw dotyczy **postanowienia o kosztach** — wskaż konkretną pozycję
-  kosztorysu, którą kwestionujesz.
-- Po złożeniu sprzeciwu sąd (nie referendarz) wyznaczy termin posiedzenia
-  lub rozpozna sprawę na posiedzeniu niejawnym.
+- Skuteczna skarga powoduje **utratę mocy** orzeczenia referendarza — sprawę rozpoznaje
+  sąd jako sąd pierwszej instancji (art. 398²² §3 i 5 KPC).
+- Skarga na **postanowienie o kosztach** albo o odmowie pełnomocnika z urzędu nie
+  odbiera mu mocy, tylko wstrzymuje wykonalność (art. 398²³ §1 KPC); wskaż konkretną
+  pozycję, którą kwestionujesz.
+- Referendarz może sam uwzględnić skargę oczywiście uzasadnioną w ciągu tygodnia
+  od jej wniesienia (art. 398²² §4 KPC).
+- Brak zarzutów osłabia pozycję przy rozpoznaniu skargi.
 
 ---
 

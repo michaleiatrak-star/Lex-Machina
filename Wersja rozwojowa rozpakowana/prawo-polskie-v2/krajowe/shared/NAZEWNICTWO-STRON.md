@@ -49,7 +49,7 @@
 | Czynności sprawdzające (przed zarzutami) | **Osoba podejrzana** | **Zawiadamiający** | Brak formalnego statusu strony | art. 71 KPK |
 | Postępowanie przygotowawcze | **Podejrzany** | **Pokrzywdzony** | Obie strony po przedstawieniu zarzutów | art. 71 §1 KPK |
 | Postępowanie jurysdykcyjne (sądowe) | **Oskarżony** | **Oskarżyciel publiczny** (prokurator) | — | art. 71 §2 KPK |
-| Postępowanie sądowe (pokrzywdzony aktywny) | **Oskarżony** | **Oskarżyciel posiłkowy** | Wymaga oświadczenia przed rozprawą | art. 53–58 KPK |
+| Postępowanie sądowe (pokrzywdzony aktywny) | **Oskarżony** | **Oskarżyciel posiłkowy** | Wymaga oświadczenia do rozpoczęcia przewodu sądowego na rozprawie głównej (art. 54 § 1) | art. 53–58 KPK |
 | Postępowanie z oskarżenia prywatnego | **Oskarżony** | **Oskarżyciel prywatny** | Tryb prywatnoskargowy | art. 59 KPK |
 | Postępowanie wykonawcze | **Skazany** | — | — | KKW |
 
@@ -73,7 +73,7 @@
 |---|---|---|---|---|
 | Postępowanie przed organem I instancji | Inicjuje / broni interesu | **Strona** | Brak rozróżnienia powód/pozwany | art. 28 KPA |
 | Środek odwoławczy | Wnosi odwołanie | **Odwołujący się** (lub: strona wnosząca odwołanie) | — | art. 127 KPA |
-| Sprzeciw od decyzji | Wnosi sprzeciw | **Strona** | — | art. 127a KPA |
+| Sprzeciw od decyzji kasacyjnej (art. 138 § 2 KPA) | Wnosi sprzeciw do WSA | **Skarżący** | Art. 127a KPA dotyczy zrzeczenia się odwołania | art. 64a PPSA |
 
 ---
 
@@ -193,7 +193,8 @@ Elementy **obligatoryjne** w każdym piśmie:
 ### W5 — Skarga do WSA (art. 46–57 PPSA) ⚠ HARDGATE
 
 ```
-[WSA-1]  Oznaczenie sądu: Wojewódzki Sąd Administracyjny w [miejscowość]
+[WSA-1]  Oznaczenie sądu: Wojewódzki Sąd Administracyjny w [miejscowość] — za pośrednictwem
+         organu, którego skarga dotyczy (art. 54 §1 PPSA)
 [WSA-2]  Strony: Skarżący + oznaczenie organu (pełna nazwa z siedzibą)
 [WSA-3]  Wskazanie zaskarżonej decyzji / postanowienia / bezczynności / przewlekłości
          z datą i numerem aktu
@@ -213,7 +214,7 @@ TERMIN: 30 dni od doręczenia decyzji (art. 53 §1 PPSA) ⚠
 [ZAW-1]  Oznaczenie organu: Prokuratura Rejonowa w [miejscowość] LUB Policja
 [ZAW-2]  Dane zawiadamiającego: imię, nazwisko, adres, PESEL
 [ZAW-3]  Opis czynu: kto, kiedy, gdzie, co zrobił (fakty — nie kwalifikacja prawna)
-[ZAW-4]  Wskazanie podejrzanego (jeśli znany) — imię, nazwisko, adres
+[ZAW-4]  Wskazanie osoby podejrzanej (jeśli znana) — imię, nazwisko, adres
 [ZAW-5]  Wskazanie dowodów (dokumenty, nagrania, świadkowie)
 [ZAW-6]  Wniosek o ściganie (w przestępstwach wnioskowych — niezbędny)
 [ZAW-7]  Podpis i data
@@ -325,6 +326,7 @@ Wartość przedmiotu wniosku: [kwota] złotych [jeśli majątkowy]
 
 Wojewódzki Sąd Administracyjny w [Miejscowość]
 ul. [Ulica i numer], [kod] [Miejscowość]
+za pośrednictwem: [organ, którego działanie lub bezczynność jest przedmiotem skargi]
 
 Skarżący:  [Imię Nazwisko / Nazwa podmiotu]
            [adres], PESEL/NIP/KRS: [numer]
@@ -356,7 +358,7 @@ Zawiadamiający (Pokrzywdzony):
            ul. [adres], [kod] [Miejscowość]
            tel: [numer], e-mail: [adres]
 
-Podejrzany (jeśli znany):
+Osoba podejrzana (jeśli znana):
            [Imię Nazwisko / Nazwa podmiotu]
            [adres]
 

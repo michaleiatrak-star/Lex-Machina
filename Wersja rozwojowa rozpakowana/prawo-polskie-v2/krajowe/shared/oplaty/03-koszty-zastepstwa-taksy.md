@@ -34,7 +34,7 @@ i europejskie nakazowe mają WŁASNĄ, niższą tabelę** (do 500 zł – 60 zł
 500–1500 zł – 180 zł; 1500–5000 zł – 600 zł itd.). Nie stosować tabeli z § 2
 w tych trybach.
 
-### ⛔ Sprawy rodzinne — stawka NIE zależy od WPS
+### ⛔ Sprawy rodzinne — stawka co do zasady NIE zależy od WPS (wyjątek: alimenty, § 4 ust. 4)
 
 ✅ [VER] RZĄD 1 2026-09-10v — odczyt treści, obie taksy identyczne:
 
@@ -48,16 +48,16 @@ w tych trybach.
 | rozstrzygnięcie w istotnych sprawach rodziny lub co do zarządu majątkiem wspólnym | 480 zł | § 4 ust. 1 pkt 6 |
 | ustanowienie rozdzielności majątkowej między małżonkami | 720 zł | § 4 ust. 1 pkt 7 |
 | podział majątku wspólnego | stawka z § 2 **od wartości udziału**; przy zgodnym wniosku małżonków — **50% tej stawki** | § 4 ust. 1 pkt 8 |
-| **alimenty**, nakazanie wypłacenia wynagrodzenia za pracę do rąk drugiego małżonka | **240 zł** | § 4 ust. 1 pkt 9 |
+| **alimenty**, nakazanie wypłacenia wynagrodzenia za pracę do rąk drugiego małżonka | **240 zł**; stawka **od wartości przedmiotu sprawy**, gdy obowiązek zwrotu kosztów obciąża zobowiązanego do alimentów (lub małżonka, którego wynagrodzenie ma być wypłacane) | § 4 ust. 1 pkt 9 i ust. 4 |
 
 ✅ [VER] RZĄD 1 2026-09-16e — odczyt § 4 w `Dz.U. 2026 poz. 215` i `Dz.U. 2026 poz. 118`;
 kolumna podstawy i trzy pominięte pozycje (pkt 2–4) dopisane po T32. Stawka z pkt 1
 obejmuje roszczenia majątkowe dochodzone łącznie, poza art. 58 § 2 i 3 KRO (§ 4 ust. 2).
 
 ⛔ **To jest przepis szczególny wobec § 2 i najczęstszy błąd w tej materii.**
-W sprawie o alimenty stawka minimalna wynosi **240 zł niezależnie od WPS** —
-policzenie jej z tabeli WPS (np. 900 zł przy rocznej sumie świadczeń 4 800 zł)
-zawyża koszty zastępstwa **blisko czterokrotnie**.
+W sprawie o alimenty stawka minimalna wynosi **240 zł** tylko wtedy, gdy koszty zwraca
+uprawniony. Gdy zwrot obciąża **zobowiązanego do alimentów**, stawkę ustala się
+od wartości przedmiotu sprawy (§ 4 ust. 4), np. 900 zł przy rocznej sumie świadczeń 4 800 zł.
 
 ⚠️ Stawka w sprawie o rozwód obejmuje również roszczenia majątkowe dochodzone
 łącznie — **z wyjątkiem** roszczeń z art. 58 § 2 i 3 KRO, od których pobiera się

@@ -86,10 +86,12 @@ Każda umowa PZP MUSI zawierać:
   Brak limitu = naruszenie art. 436 pkt 3 PZP; skutek oceniaj ostrożnie przez art. 58 KC, treść SWZ i środki ochrony prawnej
 
 □ art. 436 pkt 4 — klauzule waloryzacyjne (umowy >12 miesięcy):
-  lit. a): zmiany stawki VAT i podatku akcyzowego
-  lit. b): zmiany minimalnego wynagrodzenia (ustawa 2002)
-  lit. c): zmiany zasad ubezpieczeń społecznych / zdrowotnych
-  lit. d): zmiany zasad PPK
+  lit. a): wysokość kar umownych za brak zapłaty lub nieterminową zapłatę
+    podwykonawcom z tytułu zmiany wynagrodzenia (art. 439 ust. 5)
+  lit. b) tiret 1: zmiany stawki VAT i podatku akcyzowego
+  lit. b) tiret 2: zmiany minimalnego wynagrodzenia (ustawa 2002)
+  lit. b) tiret 3: zmiany zasad ubezpieczeń społecznych / zdrowotnych
+  lit. b) tiret 4: zmiany zasad PPK
   KONSEKWENCJA: Nie ma obowiązku waloryzacji na żądanie — strony muszą
   aktywnie skorzystać z klauzuli przez złożenie wniosku.
 
@@ -143,7 +145,8 @@ DOPUSZCZALNE ZMIANY (art. 455 PZP — weryfikuj aktualne brzmienie):
 
 NIEDOPUSZCZALNE ZMIANY:
   → Zmiana istotna (essential change): zmiana zakresu, charakteru, stron
-  → Zmiana ceny powyżej 50% wartości umowy
+  → Wzrost ceny powyżej 50% wartości pierwotnej umowy przy zmianach z art. 455 ust. 1 pkt 3 i 4
+    (liczony dla każdej kolejnej zmiany)
   → Zmiana skutkująca nierównym traktowaniem wykonawców (zasada przejrzystości)
 
 PUŁAPKA PZP-2: Zamawiający proponuje aneks przekraczający limity art. 455
@@ -155,7 +158,7 @@ PUŁAPKA PZP-2: Zamawiający proponuje aneks przekraczający limity art. 455
 
 ```
 PRAWO (art. 439 PZP):
-  Wykonawca ma prawo żądać zmiany wynagrodzenia gdy:
+  Strony (także zamawiający, przy spadku cen) mogą żądać zmiany wynagrodzenia, gdy:
   (a) zmieniły się ceny materiałów/kosztów o więcej niż [poziom z umowy]
   (b) zmiana nastąpiła po terminie składania ofert
   (c) złożono wniosek o waloryzację z dokumentacją
@@ -164,7 +167,7 @@ PROCEDURA (typowa, sprawdź SWZ):
   1. Wykonawca składa pisemny wniosek + dowody zmiany cen (faktury, indeksy)
   2. Zamawiający ma [30] dni na odpowiedź
   3. Strony negocjują → aneks
-  4. Brak odpowiedzi zamawiającego w terminie → spór → KIO / sąd
+  4. Brak odpowiedzi zamawiającego w terminie → spór → sąd powszechny (KIO nie rozpoznaje sporów o wykonanie umowy)
 
 DOKUMENTACJA NIEZBĘDNA DO WNIOSKU:
   □ Porównanie cen materiałów: oferta (data składania) vs. aktualne faktury
@@ -182,15 +185,16 @@ BŁĄD: Waloryzacja nie działa automatycznie — wymaga aktywnego wniosku wykon
 PRAWO (art. 462–465 PZP — weryfikuj w ELI (RZĄD 1)):
 
   □ Wykonawca może powierzyć podwykonawcy część zamówienia
-  □ OBOWIĄZEK: wskazanie w ofercie zakresu robót dla podwykonawców
+  □ Wskazanie w ofercie części dla podwykonawców — gdy zamawiający tego żąda (art. 462 ust. 2)
   □ OBOWIĄZEK: zawarcie umowy z podwykonawcą w formie pisemnej
-  □ Zamawiający zatwierdza podwykonawców (lub zgłasza sprzeciw w [30] dni)
+  □ Roboty budowlane: zamawiający zgłasza zastrzeżenia do projektu lub sprzeciw do umowy
+    o podwykonawstwo w terminie określonym w umowie; brak reakcji = akceptacja (art. 464)
   
   BEZPOŚREDNIA ZAPŁATA (art. 465 PZP):
   Podwykonawca może żądać bezpośredniej zapłaty od zamawiającego gdy GW nie płaci.
   Zamawiający płaci bezpośrednio podwykonawcy i potrąca z należności GW.
-  LIMIT: Bezpośrednia zapłata możliwa do wysokości wynagrodzenia należnego
-  podwykonawcy potwierdzonego przez zamawiającego w protokole.
+  ZAKRES: tylko roboty budowlane oraz umowy zaakceptowane lub przedłożone zamawiającemu (art. 465 ust. 1–2);
+  wyłącznie należne wynagrodzenie, bez odsetek (ust. 3).
 
   PUŁAPKA PZP-4: GW przekazuje podwykonawcy inną umowę niż zatwierdzona przez zamawiającego
   → Zamawiający może odmówić bezpośredniej zapłaty → ryzyko dla PW
@@ -198,7 +202,7 @@ PRAWO (art. 462–465 PZP — weryfikuj w ELI (RZĄD 1)):
 
   KLAUZULE WALORYZACYJNE DLA PODWYKONAWCÓW (art. 439 ust. 5 PZP):
   Jeśli GW dostał waloryzację od zamawiającego, ma OBOWIĄZEK przekazać odpowiednią
-  część podwykonawcy — gdy umowa podwykonawcza przekracza 12 miesięcy.
+  część podwykonawcy — gdy umowa podwykonawcza przekracza 6 miesięcy.
   BŁĄD GW: Zatrzymanie całej waloryzacji = naruszenie PZP.
 ```
 

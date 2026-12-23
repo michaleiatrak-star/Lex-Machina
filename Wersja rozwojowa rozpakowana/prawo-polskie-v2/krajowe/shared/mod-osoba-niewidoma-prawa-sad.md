@@ -113,17 +113,18 @@ SŁABOWIDZĄCA — posiada pewne możliwości wzrokowe, ale ich poziom
 PODSTAWA: art. 79 §1 pkt 2 KPK (Dz.U. 2026 poz. 490 t.j. — weryfikuj)
 
 PRZEPIS:
-  "Oskarżony musi mieć obrońcę, jeżeli jest głuchy, niemy lub NIEWIDOMY,
-  albo gdy zachodzi uzasadniona wątpliwość co do jego poczytalności."
+  "W postępowaniu karnym oskarżony musi mieć obrońcę, jeżeli: (...)
+  2) jest głuchy, niemy lub niewidomy" (wątpliwości co do poczytalności
+  i stanu zdrowia psychicznego — odrębnie pkt 3 i 4)
 
 CHARAKTER: OBLIGATORYJNY — bez wyjątków, na wniosek ani bez wniosku
   → Sąd OBOWIĄZANY zapewnić obrońcę nawet gdy oskarżony nie wnosi
-  → Postępowanie bez obrońcy = bezwzględna przyczyna odwoławcza (nieważność)
+  → Postępowanie bez obrońcy = bezwzględna przyczyna odwoławcza (art. 439 § 1 pkt 10 KPK)
 
 STOSOWANIE ANALOGICZNE:
   → Postępowanie karno-skarbowe
-  → W sprawach o wykroczenia: obrońca z urzędu gdy wymaga tego dobro
-    wymiaru sprawiedliwości (dyskrecjonalnie — nie obligatoryjnie)
+  → W sprawach o wykroczenia: obrońca przed sądem także OBLIGATORYJNY
+    (art. 21 § 1 pkt 1 KPW; bez obrońcy z wyboru — z urzędu, § 4)
 
 WAŻNE: "niewidomy" w KPK = osoba pozbawiona lub znacznie ograniczona
   w zakresie wzroku — interpretacja funkcjonalna, nie tylko formalna
@@ -137,7 +138,7 @@ WERYFIKUJ: ELI (RZĄD 1) → KPK Dz.U. 2026 poz. 490 art. 79
 ```
 PODSTAWA: KPC (Dz.U. 2026 poz. 468 t.j. — weryfikuj)
 
-A. ZAPIS DŹWIĘKU Z AKT (art. 157 §2 KPC — KLUCZOWE DLA NIEWIDOMYCH):
+A. ZAPIS DŹWIĘKU Z AKT (art. 9 §2 KPC — KLUCZOWE DLA NIEWIDOMYCH):
    "Strony i uczestnicy postępowania mają prawo do otrzymania z akt
    sprawy zapisu dźwięku albo obrazu i dźwięku, chyba że protokół
    sporządzony wyłącznie pisemnie."
@@ -148,21 +149,20 @@ A. ZAPIS DŹWIĘKU Z AKT (art. 157 §2 KPC — KLUCZOWE DLA NIEWIDOMYCH):
    → Dotyczy też postępowania nieprocesowego
 
 B. PRZESŁUCHANIE W MIEJSCU POBYTU (art. 263 KPC — weryfikuj):
-   "Przesłuchanie osób dotkniętych chorobą lub kalectwem, które nie mogą
-   bez szkody dla stanu zdrowia przybyć w celu przesłuchania do budynku
-   sądu, odbywa się w miejscu ich przebywania."
+   "Świadka, który nie może się stawić na wezwanie z powodu choroby,
+   niepełnosprawności lub innej niedającej się usunąć przeszkody,
+   przesłuchuje się w miejscu jego pobytu."
    → Niewidomy może wnioskować o przesłuchanie w domu/miejscu pobytu
 
-C. BRAK PODPISU — DORĘCZENIE (art. 139 i n. KPC — weryfikuj):
-   "Jeżeli odbierający pismo nie może potwierdzić jego odbioru
-   własnoręcznym podpisem, doręczający sam oznacza datę doręczenia
-   oraz przyczyny braku podpisu."
+C. BRAK PODPISU — DORĘCZENIE (art. 142 § 2 KPC):
+   "Jeżeli tego nie może lub nie chce uczynić, doręczający sam oznacza
+   datę doręczenia oraz przyczyny braku podpisu."
    → Doręczenie skuteczne mimo braku podpisu osoby niewidomej
 
 D. PEŁNOMOCNIK Z URZĘDU (art. 117 KPC):
    → Brak odrębnej regulacji jak w KPK
-   → Sąd MOŻE (nie musi) ustanowić pełnomocnika z urzędu gdy
-     uzna udział za potrzebny
+   → Sąd uwzględni wniosek, jeżeli udział pełnomocnika w sprawie
+     uzna za potrzebny (art. 117 § 5)
    → Osoba niewidoma powinna złożyć wniosek wskazując na utrudnienia
      w samodzielnej obronie praw
    → Wniosek: pisemnie lub ustnie do protokołu (bez opłaty)
@@ -212,7 +212,7 @@ PODSTAWA: Prawo o notariacie (Dz.U. 2026 poz. 614 t.j. — weryfikuj)
 
 OSOBA NIEWIDOMA PRZY CZYNNOŚCIACH NOTARIALNYCH:
 
-A. PRAWO DO OSOBY ZAUFANEJ (art. ustawy — weryfikuj):
+A. PRAWO DO OSOBY ZAUFANEJ (art. 87 § 1 pkt 3):
    "Jeżeli osoba biorąca udział w czynnościach jest niewidoma,
    notariusz NA ŻYCZENIE TAKIEJ OSOBY POWINIEN PRZYWOŁAĆ DO CZYNNOŚCI
    WSKAZANĄ PRZEZ NIĄ ZAUFANĄ OSOBĘ."
@@ -227,9 +227,10 @@ B. NIEMOŻNOŚĆ PISANIA / PODPISU:
    → Notariusz stwierdza w akcie, że osoba nie podpisała,
      i podaje PRZYCZYNY
 
-C. ROZUMIENIE TREŚCI:
+C. ROZUMIENIE TREŚCI (art. 87 § 1 pkt 2 — osoba głucha lub głuchoniema,
+   przepis nie wymienia niewidomej):
    Notariusz obowiązany przekonać się, że treść czynności jest
-   osobie niewidomej "DOKŁADNIE ZNANA I ZROZUMIAŁA"
+   takiej osobie "DOKŁADNIE ZNANA I ZROZUMIAŁA"
    → W razie wątpliwości: notariusz MOŻE przywołać biegłego
 ```
 
@@ -265,7 +266,7 @@ TREŚĆ:
 SKUTEK PRAWNY:
   → Podstawa żądania dostosowań proceduralnych w każdym postępowaniu
   → Sąd/organ nie może odmówić dostosowania bez uzasadnienia
-  → Naruszenie art. 13 = skarga do Komitetu ONZ ds. Osób Niepełnosprawnych
+  → Skarga indywidualna do Komitetu ONZ ds. Osób Niepełnosprawnych NIE przysługuje: Polska nie ratyfikowała protokołu fakultatywnego (stan wg BIP RPO, IV 2026 — sprawdź)
   → Podstawa dla RPO/RPD do interwencji
 ```
 
@@ -276,22 +277,24 @@ SKUTEK PRAWNY:
 ### III.1 Dofinansowanie do wynagrodzenia (PFRON)
 
 ```
-STAWKA DLA NIEWIDOMYCH (2025 — weryfikuj aktualne):
-  Podstawowa: 1 550 zł/mies. (lekki/umiarkowany)
-  Podwyższona: 2 585 zł/mies. — dla "schorzeń szczególnych",
-    w tym NIEWIDOMI jako jedna ze wskazanych grup
+STAWKA DLA NIEWIDOMYCH (art. 26a ust. 1 i 1b ustawy o rehabilitacji, Dz.U. 2026 poz. 884):
+  Podstawowa: znaczny 2 760 zł, umiarkowany 1 550 zł, lekki 575 zł/mies.
+  Zwiększenie dla niewidomych: znaczny +1 380 zł, umiarkowany +1 035 zł, lekki +690 zł
+  Razem: znaczny 4 140 zł, umiarkowany 2 585 zł, lekki 1 265 zł/mies.
   → web_search: "PFRON dofinansowanie wynagrodzenie niewidomy 2025 2026 kwota"
   → Weryfikuj: pfron.org.pl
 
-WARUNKI: pracownik z orzeczeniem 04-O znaczny/umiarkowany stopień
+WARUNKI: pracownik niewidomy z orzeczonym stopniem znacznym, umiarkowanym lub lekkim
 ```
 
 ### III.2 Ulgi i uprawnienia osoby niewidomej
 
 ```
 KOMUNIKACJA:
-  → Ulga 95% w przejazdach PKP/PKS (znaczny stopień)
-  → Bezpłatny przejazd dla opiekuna/przewodnika (I grupy inwalidztwa)
+  → Niewidomi niezdolni do samodzielnej egzystencji: ulga 93% (pociągi osobowe, autobusy
+    w komunikacji zwykłej) i 51% (pozostałe); pozostali niewidomi: 37%
+    (art. 4 ust. 1a, 2a i 3 ustawy o uprawnieniach do ulgowych przejazdów, Dz.U. 2024 poz. 380)
+  → Ulga 95% (nie przejazd bezpłatny) dla przewodnika, opiekuna lub asystenta osobistego (art. 2 ust. 3)
   → Pies przewodnik: prawo wstępu do obiektów użyteczności publicznej
 
 PODATKOWE:
@@ -299,7 +302,7 @@ PODATKOWE:
   → Odliczenie zakupu sprzętu niezbędnego dla niewidomych
 
 KARTA PARKINGOWA:
-  → Przysługuje przy znacznym stopniu z 04-O
+  → Przysługuje przy znacznym lub umiarkowanym stopniu, gdy orzeczono znacznie ograniczone możliwości samodzielnego poruszania się (art. 8 ust. 3a PRD)
   → W SPP: parkowanie na kopercie dla niepełnosprawnych
 
 PRAWO WYBORCZE:
@@ -320,13 +323,13 @@ WERYFIKUJ: pzn.org.pl/baza-wiedzy/ulgi-i-przywileje
 □ Jeśli brak orzeczenia — czy funkcjonalnie niewidoma? (→ wniosek o orzeczenie)
 □ Jakie postępowanie: karne / cywilne / adm. / notarialne / SKA?
 □ Postępowanie KARNE → obrońca z urzędu OBLIGATORYJNY (art. 79 §1 pkt 2 KPK)
-□ Czy osoba ma dostęp do akt? Forma: zapis dźwięku (art. 157 §2 KPC) — złożony?
+□ Czy osoba ma dostęp do akt? Forma: zapis dźwięku (art. 9 §2 KPC) — złożony?
 □ Czy może fizycznie dotrzeć do sądu? → wniosek o przesłuchanie w miejscu pobytu
 □ Czy może złożyć podpis? → tryb doręczenia bez podpisu lub tuszowy odcisk
 □ Czy czynność notarialna? → żądanie osoby zaufanej (obligacja notariusza)
 □ Czy złożono wniosek o pełnomocnika z urzędu (KPC)? Uzasadniony utrudnieniami?
 □ Czy powołano się na art. 13 Konwencji ONZ? → żądanie dostosowań proceduralnych
-□ PFRON: czy pracodawca korzysta z podwyższonej stawki 2 585 zł?
+□ PFRON: czy pracodawca korzysta ze zwiększenia dla niewidomych (razem 4 140 / 2 585 / 1 265 zł)?
 ```
 
 ### IV.2 Mapa działań — postępowanie karne z osobą niewidomą
@@ -334,7 +337,7 @@ WERYFIKUJ: pzn.org.pl/baza-wiedzy/ulgi-i-przywileje
 ```
 1. AUTOMATYCZNE:
    Sąd/obrońca z urzędu MUSI być ustanowiony (art. 79 §1 pkt 2 KPK)
-   Brak obrońcy = nieważność postępowania (art. 439 §1 pkt 10 KPK)
+   Brak obrońcy = bezwzględna przyczyna odwoławcza (art. 439 §1 pkt 10 KPK)
 
 2. PRZESŁUCHANIE:
    → Z udziałem biegłego lekarza lub tłumacza (odpowiednio do potrzeb)
@@ -357,7 +360,7 @@ WERYFIKUJ: pzn.org.pl/baza-wiedzy/ulgi-i-przywileje
 PODSTAWY PRAWNE (weryfikuj aktualne t.j. w ELI (RZĄD 1)):
   KPK art. 79 §1 pkt 2 — obrońca obligatoryjny dla niewidomego
     isap.sejm.gov.pl → Dz.U. 2026 poz. 490
-  KPC art. 157 §2 — zapis dźwięku z akt
+  KPC art. 9 §2 — zapis dźwięku z akt
     isap.sejm.gov.pl → Dz.U. 2026 poz. 468
   KPC art. 263 — przesłuchanie w miejscu pobytu
   Prawo o notariacie — osoba niewidoma przy czynnościach
@@ -378,7 +381,7 @@ PODSTAWY PRAWNE (weryfikuj aktualne t.j. w ELI (RZĄD 1)):
   
 WEB SEARCH:
   "osoba niewidoma KPK art 79 obrońca z urzędu 2025 2026"
-  "osoba niewidoma zapis dźwięku akta sądu KPC art 157"
+  "osoba niewidoma zapis dźwięku akta sądu KPC art 9"
   "PFRON niewidomy dofinansowanie wynagrodzenie 2585 2025 2026"
   "osoba niewidoma definicja prawna rozporządzenie 2003 § 32"
   "konwencja ONZ art 13 dostosowania proceduralne postępowanie"
