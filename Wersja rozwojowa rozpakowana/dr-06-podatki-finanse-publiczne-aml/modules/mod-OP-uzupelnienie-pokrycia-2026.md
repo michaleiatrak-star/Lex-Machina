@@ -16,9 +16,8 @@ source_policy: "RZĄD 1 only"
 ## 1. Źródło i alert temporalny
 
 Aktualny tekst jednolity: **Dz.U. 2026 poz. 622**, stan prawny 21.04.2026.
-Na dzień 27.08.2026 są już ogłoszone zmiany z późniejszym wejściem w życie,
-w tym Dz.U. 2026 poz. 825 i 846. Nie stosuj przyszłego brzmienia przed
-jego datą wejścia w życie.
+Zmiany po t.j. Dz.U. 2026 poz. 825 (od 24.09.2026) i 846 (od 1.10.2026) **już obowiązują**;
+Dz.U. 2026 poz. 875 wchodzi w życie 1.01.2027. Dobierz brzmienie do daty zdarzenia.
 
 **Nowelizacje po t.j. — stan na 2026-09-22 (F-195)** ✅ [VER: api.sejm.gov.pl/eli,
 DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 2026-09-22]:

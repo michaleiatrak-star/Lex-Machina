@@ -11,16 +11,8 @@ materii dawnego art. 139a Prawa restrukturyzacyjnego, uchylonego WŁAŚNIE
 przez tę ustawę — wykryte jako luka uboczna przy pracy nad
 `mod-PrRestr-dzial-V-pomoc-publiczna.md`, sesja 2026-08-20.)
 
-> ⛔ HARDGATE — zweryfikuj aktualny t.j. na ISAP przed użyciem w piśmie.
-> Akt bazowy: ustawa z 16.07.2020 r. o udzielaniu pomocy publicznej w celu
-> ratowania lub restrukturyzacji przedsiębiorców, Dz.U. 2020 poz. 1298
-> (weszła w życie 11.08.2020). ⚠️ [NIEWERYFIKOWANE RZĄD 1] — ISAP
-> zablokowany w tym środowisku (ROBOTS_DISALLOWED); RZĄD 2/3 (lexlege.pl —
-> treść zawierająca odesłania zaktualizowane do 2025 r., przepisy.gofin.pl,
-> orka.sejm.gov.pl — tekst ustalony po poprawkach Senatu, Andersen —
-> komentarz branżowy) ZGODNE co do numeracji, struktury i treści
-> przywoływanych przepisów. Aktualny TEKST JEDNOLITY:
-> Dz.U. 2026 poz. 113 (stan prawny 2026-01-23, potwierdzony w ELI).
+> **Tekst jednolity: Dz.U. 2026 poz. 113** (ELI, 2026-12-23). Akt bazowy: ustawa z 16.07.2020 r.,
+> Dz.U. 2020 poz. 1298 (weszła w życie 11.08.2020) — nie powołuj go jako aktualnej metryki.
 
 **Rola w systemie:** akt SEKTOROWY, odrębny od Prawa restrukturyzacyjnego
 (PrRestr), regulujący WYŁĄCZNIE pomoc publiczną udzielaną ze środków
@@ -246,8 +238,18 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
 ---
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
-- Pełna treść Rozdziałów 2 (art. 17-25), 3 (art. 27-34), 4 (art. 35-37,
-  39-48) poza already-zbadanymi przepisami.
-- Dodanie wiersza do centralnej mapy Dz.U. (`mapa_dzu`) dla Dz.U. 2020
-  poz. 1298 — NIE wykonane w tej sesji, priorytet dla następnej (patrz
-  AUDIT-JOURNAL).
+Ustalone z t.j. Dz.U. 2026 poz. 113 (ELI, 2026-12-23):
+- **Limit wynagrodzeń 400%** — art. 10 (organy nadzorcze i zarządzające, główny księgowy, kierownicy
+  i zastępcy).
+- **Notyfikacja KE** — art. 11; ust. 2 zwalnia z niej pomoc dla MŚP do równowartości 10 mln EUR
+  (wyjątek istnieje, odwrotnie niż sugerowała poprzednia wersja).
+- **Pomoc na ratowanie** — pożyczka (art. 16 ust. 1), oprocentowanie nie niższe niż stopa bazowa KE
+  + 4 pp, do 6 miesięcy; MŚP niebędący jeszcze w trudnej sytuacji — art. 15 ust. 2 (pilne potrzeby
+  płynnościowe).
+- **Tymczasowe wsparcie restrukturyzacyjne** (art. 26–31) — tylko MŚP, pożyczka (art. 28), do
+  18 miesięcy łącznie z poprzedzającą pomocą na ratowanie.
+- **Pomoc na restrukturyzację** — formy w art. 39: pożyczka, objęcie akcji/udziałów, objęcie obligacji,
+  zmiana terminów spłaty, konwersja pożyczki na kapitał; ust. 2: ulga w wykonaniu administracyjnej
+  kary pieniężnej. Scenariusz alternatywny — art. 36, wkład własny — art. 37, środki wyrównujące —
+  art. 38.
+- **COVID-19 (art. 51)** — dotyczył pomocy do 31.12.2021; znaczenie wyłącznie historyczne.

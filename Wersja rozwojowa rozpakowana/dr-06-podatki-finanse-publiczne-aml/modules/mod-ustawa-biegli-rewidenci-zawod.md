@@ -135,14 +135,14 @@ altoadvisory.pl [czerwiec 2026], montevero.pl.
 ## INTAKE
 
 ```
-□ rola: biegły rewident / firma audytorska / badana jednostka / PIBR / KNA
+□ rola: biegły rewident / firma audytorska / badana jednostka / PIBR / PANA
 □ przedmiot: badanie sprawozdania finansowego, atestacja ESG, spór o
   wynagrodzenie, odpowiedzialność cywilna/dyscyplinarna biegłego rewidenta
 □ czy sprawa dotyczy harmonogramu ESG/CSRD — jeśli tak, ZAWSZE web_search
   aktualnego stanu (przepisy odraczane wielokrotnie)
 □ czy sprawa dotyczy uprawnienia do atestacji ESG (nowe, od rozp. 25.09.2025)
   vs tradycyjnego badania sprawozdań finansowych — różne uprawnienia
-□ data decyzji/uchwały PIBR/KNA i termin na środek
+□ data decyzji/uchwały PIBR/PANA i termin na środek
 ```
 
 ---
@@ -153,11 +153,11 @@ altoadvisory.pl [czerwiec 2026], montevero.pl.
 Decyzja/uchwała PIBR (wpis/skreślenie/kara dyscyplinarna) lub spór z klientem
   (wynagrodzenie, jakość badania, odpowiedzialność za szkodę)
   ↓
-Kwalifikacja: postępowanie dyscyplinarne PIBR / nadzór KNA / spór cywilny
+Kwalifikacja: postępowanie dyscyplinarne PIBR / nadzór PANA / spór cywilny
   (odpowiedzialność kontraktowa lub deliktowa) / postępowanie administracyjne
   (np. wpis na listę)
   ↓
-Właściwy organ: sąd dyscyplinarny PIBR / KNA / sąd cywilny / WSA (jeśli decyzja
+Właściwy organ: sąd dyscyplinarny PIBR / PANA / sąd cywilny / WSA (jeśli decyzja
   administracyjna)
   ↓
 Środek: odwołanie dyscyplinarne / skarga do WSA / pozew cywilny
@@ -170,7 +170,7 @@ Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUT
 ## WARUNKI SKUTECZNOŚCI
 
 ```
-□ prawidłowy organ (PIBR / KNA / sąd cywilny / WSA)
+□ prawidłowy organ (PIBR / PANA / sąd cywilny / WSA)
 □ termin na środek — weryfikuj w aktualnym t.j. (terminy dyscyplinarne mogą
   różnić się od ogólnych terminów KPA/KPC)
 □ legitymacja: biegły rewident / firma audytorska / badana jednostka / klient
@@ -204,7 +204,7 @@ web_search: "harmonogram CSRD ESG Polska 2026 odroczenie ustawa"
   na dzień odpowiedzi?
 □ Czy rozróżniono uprawnienie do badania sprawozdań finansowych od
   uprawnienia do atestacji ESG (odrębne, od rozp. 25.09.2025)?
-□ Czy organ nadzoru (KNA/PANA — nazwa może się zmieniać) zweryfikowany online?
+□ Czy organ nadzoru to PANA (KNA zniesiona od 2020 r.) i czy sprawdzono zakres jej właściwości?
 □ Czy każde brzmienie przepisu zweryfikowane — żadnych cytatów z pamięci?
 ```
 
@@ -228,7 +228,7 @@ web_search: "harmonogram CSRD ESG Polska 2026 odroczenie ustawa"
 |---|---|---|
 | ISAP — tekst jednolity | isap.sejm.gov.pl | Dz.U. 2025 poz. 1891, 2024 poz. 1863 |
 | Polska Izba Biegłych Rewidentów | pibr.org.pl | Lista, regulacje krajowe, komunikaty |
-| Komisja Nadzoru Audytowego | knf.gov.pl / mf.gov.pl | Nadzór publiczny — weryfikuj aktualną nazwę organu |
+| Polska Agencja Nadzoru Audytowego | pana.gov.pl | Nadzór publiczny, lista firm audytorskich |
 
 ---
 

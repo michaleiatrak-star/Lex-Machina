@@ -287,7 +287,7 @@ nieobecne
     wyłączeniu OD udziału w postępowaniu W SPRAWIE wniosku o
     PONOWNE rozpatrzenie sprawy, JEŻELI brał UDZIAŁ w wydaniu
     decyzji OBJĘTEJ wnioskiem (POTWIERDZONE uchwałą 7 sędziów NSA
-    z 22.07.2007)
+    z 2007 r.; ⚠️ [NIEWERYFIKOWANE] data i sygnatura — sprawdź w CBOSA przed powołaniem)
 
 ⭐⭐⭐ KONSEKWENCJE PROCESOWE — KLUCZOWE powiązanie: JEŻELI decyzja
   ZOSTAŁA wydana przez PRACOWNIKA lub ORGAN podlegający WYŁĄCZENIU
@@ -323,6 +323,8 @@ Z NAJCZĘŚCIEJ praktycznie ISTOTNYCH mechanizmów proceduralnych
   podaniu, ALBO na ADRES powiązany Z kwalifikowaną usługą
   REJESTROWANEGO doręczenia elektronicznego, ZA pomocą KTÓREJ
   wniesiono PODANIE
+  Gdy e-doręczenie niemożliwe: hybrydowo przez operatora albo przez pracowników
+  (art. 39 § 2), w ostateczności przesyłką rejestrowaną (§ 3)
 
 ⭐⭐⭐ ART. 40 — KOMU doręcza SIĘ pisma:
   → §1: PISMA doręcza się STRONIE, a GDY strona DZIAŁA przez
@@ -575,6 +577,6 @@ e-prawnik.pl, srokowo-online.pl, prawo.link).
 | Zasiłek rodzinny / DPS | GOPS / MOPS | SKO |
 | Kara administracyjna | Organ branżowy | Organ wyższy |
 | Decyzja środowiskowa | RDOŚ / Wójt | GDOŚ / SKO |
-| Decyzja ZUS / KRUS | ZUS / KRUS | Sąd Okręgowy (pracy) |
+| Decyzja ZUS / KRUS | ZUS / KRUS | Sąd Okręgowy; Sąd Rejonowy m.in. zasiłki chorobowe, odszkodowania wypadkowe, niepełnosprawność (art. 477⁸ KPC) |
 
 ---

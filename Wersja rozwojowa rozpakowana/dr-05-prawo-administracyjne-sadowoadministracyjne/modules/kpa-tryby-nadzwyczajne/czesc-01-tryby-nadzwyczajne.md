@@ -51,7 +51,7 @@ LIMITY CZASOWE (nowelizacja — Dz.U. 2021 poz. 1491, w życie 16.09.2021):
   Stwierdzenie nieważności WYŁĄCZONE po 10 latach od doręczenia/ogłoszenia ALBO gdy decyzja
     wywołała nieodwracalne skutki prawne (art. 156 § 2)
                   → stwierdza się tylko wydanie z naruszeniem prawa (art. 158 § 2)
-                  → podstawa roszczenia odszkodowawczego (art. 4171 KC)
+                  → podstawa roszczenia odszkodowawczego (art. 417¹ § 2 KC)
   Po 30 latach → zakaz wszczęcia postępowania nieważnościowego (art. 158 §3 KPA)
 ```
 

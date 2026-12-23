@@ -53,7 +53,7 @@ najbardziej pułapkowy przepis rozdziału.
          2026 poz. 846), zaległość podatkową, odsetki za zwłokę lub
          opłatę prolongacyjną
 
-⭐⭐⭐ PIERWSZA PUŁAPKA — CO MOŻNA UMORZYĆ, A CZEGO NIE:
+⭐⭐⭐ PIERWSZA PUŁAPKA — CO MOŻNA UMORZYĆ (ZMIANA OD 1.10.2026):
   - odroczenie i raty: dotyczą ZARÓWNO podatku niewymagalnego (pkt 1),
     JAK I zaległości (pkt 2)
   - UMORZENIE (pkt 3): od 1.10.2026 obejmuje TAKŻE PODATEK (przed
@@ -70,15 +70,19 @@ najbardziej pułapkowy przepis rozdziału.
   wniosku o odsetki przy wniosku o zaległość główną; odwrotnie NIE
   działa — można umorzyć same odsetki, zostawiając zaległość główną.
 
-⭐⭐⭐ ART. 67a § 3–15 [OD 2027-01-01: 2026/875] — MILCZĄCE ZAŁATWIENIE
-  wniosku o umorzenie zaległości, odsetek lub opłaty prolongacyjnej: brak
-  decyzji lub postanowienia kończącego w 60 DNI od złożenia = uwzględnienie
-  w całości (§ 3). Warunek: kwota wnioskowana w danym podatku do jednego
-  organu nie przekracza w roku podatkowym MINIMALNEGO WYNAGRODZENIA z dnia
-  wniosku (§ 4). Wyłączenia m.in.: wezwanie z art. 155 § 1 lub art. 169
-  § 1 przed upływem terminu, odmowa zgody wymaganego organu (§ 5). Dotyczy
-  wniosków składanych w roku podatkowym rozpoczynającym się najwcześniej
-  1.01.2027 (art. 20 ustawy 2026/875).
+⭐⭐⭐ OD 1.01.2027 — MILCZĄCE UMORZENIE (art. 67a § 3–15, Dz.U. 2026 poz. 875):
+  - wniosek o umorzenie ZALEGŁOŚCI, ODSETEK lub OPŁATY PROLONGACYJNEJ (nie
+    podatku) uznaje się za uwzględniony w całości, jeżeli w 60 DNI od złożenia
+    organ nie wyda decyzji ani postanowienia kończącego (§ 3)
+  - limit: wnioskowana kwota u jednego organu w danym podatku nie przekracza
+    w roku podatkowym minimalnego wynagrodzenia z dnia wniosku (§ 4)
+  - nie działa m.in., gdy organ przed upływem terminu wezwał z art. 155 § 1
+    lub 169 § 1 albo organ, którego zgoda jest wymagana, jej odmówił (§ 5;
+    pełny katalog w ELI)
+  - podatki JST pobierane przez US: zgoda przewodniczącego zarządu JST także
+    milcząca po 14 dniach (art. 22 ust. 1a ustawy o dochodach JST)
+  - stosuje się do wniosków złożonych w roku podatkowym rozpoczynającym się
+    najwcześniej 1.01.2027 (art. 20 ustawy 2026/875)
 ```
 
 ---
@@ -439,8 +443,8 @@ ROZDZIAŁU)
 ## 10. ⛔ PUŁAPKI — ZESTAWIENIE SKRÓCONE
 
 ```
-1. „Umorzenie podatku" przed terminem płatności — dopuszczalne na wniosek
-   od 1.10.2026; wcześniej wniosek przedwczesny (sekcja 1).
+1. „Umorzenie podatku" przed terminem płatności — dopuszczalne dopiero od
+   1.10.2026 (sekcja 1); od 1.01.2027 licz 60 dni na milczące załatwienie.
 2. Cytowanie zakresu rozdziału jako „67a–67e" — pomija art. 67da
    (nagłówek modułu).
 3. Powoływanie art. 259 Op. przy wygaśnięciu decyzji ratalnej — materia

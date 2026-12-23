@@ -46,7 +46,8 @@ Skarga na przewlekłość postępowania administracyjnego (art. 36–38 KPA + sk
 
 ```
 KROK 1: Ponaglenie do organu wyższego stopnia (art. 37 §1 KPA)
-  → Brak ustawowego terminu na złożenie ponaglenia
+  → Brak terminu końcowego, ale ponaglenie wniesione PRZED upływem terminu z art. 35 lub przepisu
+    szczególnego organ pozostawia bez rozpoznania (art. 37 § 3a KPA)
   → Organ wyższy rozpatruje w 7 dniach
   → Może: wskazać termin + uznać przewlekłość + nakazać wyjaśnienia
 

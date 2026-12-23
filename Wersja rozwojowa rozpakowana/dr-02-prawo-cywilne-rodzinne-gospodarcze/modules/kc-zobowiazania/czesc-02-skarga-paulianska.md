@@ -30,7 +30,8 @@ Przesłanki (wszystkie łącznie):
   [C] Czynność krzywdzi wierzycieli (art. 527 §2 KC: dłużnik stał się
       niewypłacalny lub pogłębił niewypłacalność)
   [D] Dłużnik działał ze świadomością pokrzywdzenia wierzycieli
-  [E] Osoba trzecia wiedziała lub mogła się dowiedzieć o tej świadomości
+  [E] Osoba trzecia wiedziała o tej świadomości albo przy zachowaniu należytej
+      staranności mogła się o niej dowiedzieć
 
 Domniemania odwracalne (dłużnik / os. trzecia musi obalić):
   → Czynność nieodpłatna → wiedza os. trzeciej BEZ ZNACZENIA — skarga nawet, gdy nie wiedziała i nie mogła się dowiedzieć (art. 528 KC; to nie domniemanie)

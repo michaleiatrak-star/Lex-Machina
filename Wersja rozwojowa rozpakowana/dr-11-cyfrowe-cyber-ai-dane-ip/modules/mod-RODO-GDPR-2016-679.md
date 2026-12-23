@@ -55,7 +55,7 @@ A. Skarga do Prezesa UODO (uodo.gov.pl)
    → Od decyzji → skarga do WSA (nie SO!)
 
 B. Pozew cywilny o odszkodowanie (art. 82 RODO)
-   → Sąd powszechny (SO lub SR zależnie od WPS)
+   → ZAWSZE sąd okręgowy, bez względu na wartość (art. 93 ustawy o ochronie danych osobowych)
    → Niezależnie od postępowania przed UODO
 
 C. Oba równocześnie (A + B)

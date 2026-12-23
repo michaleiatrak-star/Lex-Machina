@@ -56,9 +56,9 @@ DO 10 LAT od doręczenia decyzji:
   → Stwierdzenie nieważności MOŻLIWE (art. 156 §1 KPA)
 
 PO 10 LATACH od doręczenia decyzji:
-  → NIE stwierdza się nieważności decyzji dotyczącej nieruchomości
+  → NIE stwierdza się nieważności decyzji (każdej, z każdej przyczyny z art. 156 § 1; art. 156 § 2 KPA)
   → Możliwe wyłącznie: stwierdzenie wydania decyzji z naruszeniem prawa
-  → Skutek: podstawa roszczenia odszkodowawczego (art. 4171 §2 KC)
+  → Skutek: podstawa roszczenia odszkodowawczego (art. 417¹ § 2 KC)
 
 PO 30 LATACH od doręczenia decyzji:
   → ZAKAZ wszczęcia postępowania nieważnościowego (art. 158 §3 KPA)
@@ -102,7 +102,7 @@ Data decyzji wywłaszczeniowej / nacjonalizacyjnej: [___]
 
 ## 5. STRATEGIA, DOWODY, QUALITY GATE, OUTPUT
 
-**Strategia:** Przed wszczęciem postępowania — oblicz terminy z art. 156 §2 i art. 158 §3 KPA. Przy upływie 10 lat — wniosek o stwierdzenie naruszenia prawa + odszkodowanie z art. 4171 KC. Dla spraw warszawskich — sprawdź czy komisja reprywatyzacyjna ma właściwość.
+**Strategia:** Przed wszczęciem postępowania — oblicz terminy z art. 156 §2 i art. 158 §3 KPA. Przy upływie 10 lat — wniosek o stwierdzenie naruszenia prawa + odszkodowanie z art. 417¹ § 2 KC. Dla spraw warszawskich — sprawdź czy komisja reprywatyzacyjna ma właściwość.
 
 **Dowody:** Data doręczenia decyzji (potwierdzenie z akt archiwalnych) + dokumenty własności + dokumenty nacjonalizacji/wywłaszczenia + wycena nieruchomości (przy odszkodowaniu).
 
@@ -110,6 +110,6 @@ Data decyzji wywłaszczeniowej / nacjonalizacyjnej: [___]
 
 **Output:** 1. Kwalifikacja (termin od decyzji); 2. Dopuszczalny tryb (nieważność / naruszenie prawa / odszkodowanie); 3. Dowody; 4. Strategia; 5. Rekomendacja.
 
-**Powiązania:** `dr-02` → `mod-KC-cywilne-zobowiazania-odpowiedzialnosc` (odszkodowanie z art. 4171 KC) | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` | `pisma-procesowe-v3`
+**Powiązania:** `dr-02` → `mod-KC-cywilne-zobowiazania-odpowiedzialnosc` (odszkodowanie z art. 417¹ § 2 KC) | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` | `pisma-procesowe-v3`
 
 **Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251691 (KPA) | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210000795 (ustawa reprywatyzacyjna)

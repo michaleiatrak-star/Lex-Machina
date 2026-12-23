@@ -1,12 +1,12 @@
-100ddb4725a6b10edbef2c8720cb8fb62d7e690eb6178cd31074740f296a9092  ./KATALOG-TJ.md
+60d7ee5a1bbd72160f4db3ecf962de4db3f88e89e79abb6f5fface7fd3de5dc9  ./KATALOG-TJ.md
 2ffadab9229ccfababf6473a3974dc3e69a6e695a671aade325ce4ca80e6ca66  ./MAPA-AKTOW.md
 afc080fa6c163b25960985dc80c541245402958855d3ac853835e9640037f01d  ./MAPA-POKRYCIA.md
 433b720250fe97d5e9dd1f0db7ce7a1bb464a4de16c6e9b8fe4fc16e2396a083  ./PORTABILITY-MANIFEST.md
-4895160445787e3387d84cea9052f35f4fafd8adf8797fd7f29f19d2783c059d  ./SKILL.md
+329c81cfb0b20b5b8d9d6adf38cf0dba6b52efede9f8b4a998d5036715fed4e2  ./SKILL.md
 48bba92d124e6ce9187caecc4dfb057d23f384409bd2b50e6fa1f78308c8c5b1  ./WZORY-URZEDOWE.md
 674c95294d72b9adf311234a798c639d004bd5e0fdcaacbcd912be772e223a2e  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
-cad753dbc22b411f601a023a87031285775fa4422958af42271e24f4346c59fd  ./modules/mod-EKPC-ETPC-prawa-czlowieka.md
+d33a9ba89f7531244461a608c95c6b8476d33c53c003eee22e3cbee01fde2613  ./modules/mod-EKPC-ETPC-prawa-czlowieka.md
 773f48aefcd093630ec6abdf120ca9ba07e2728a24b5ec43a5af046de30d5165  ./modules/mod-KPC-egzekucja-transgraniczna-UE.md
 9f85d944802779dcfd19bc4f41e2e26afec94feb4a93fc79abe1888e3c534376  ./modules/mod-KPP-karta-praw-podstawowych-UE.md
 b21e575aeda16de9edddb3693b094e90900f3a8094e55d4629814af235987dc7  ./modules/mod-NATO-umowy-miedzynarodowe.md
@@ -18,4 +18,4 @@ deda53c63a56d7c3e48577a77e9ca2eda025e911ef26f38e861bc6c7f50fcf18  ./modules/mod-
 36ae01fcbdeb6550d2f1654b5de9d7f79b2908189e451671db8b090f10142c1b  ./modules/mod-konwencje-wiedenskie-dyplomatyczne-konsularne.md
 f2d62750eeed6a2f762cbec06e5ebba97751ef5fbb3c669504a71611f619e065  ./modules/mod-maly-ruch-graniczny.md
 f2240767817550124f310ba508e3e7930bee8311affe78322439ba72c6c45433  ./modules/mod-rejestr-zrodla-prawa-lifecycle.md
-e2a58f3c23b642eab53ad1759e87388906acc47b7664c55deed26452f8525fde  ./references/CHANGELOG.md
+97129445fe5bc1fcd6ecb83dd660900a139b67b4ec6d1d5cd20531101c5adfd6  ./references/CHANGELOG.md

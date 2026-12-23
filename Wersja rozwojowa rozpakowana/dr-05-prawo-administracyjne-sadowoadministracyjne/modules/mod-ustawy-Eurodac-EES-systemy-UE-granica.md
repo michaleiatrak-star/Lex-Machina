@@ -10,7 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** UdEurod (ustawa o udziale Rzeczypospolitej Polskiej w systemie Eurodac) — akt pierwotny, bez t.j.: Dz.U. 2026 poz. 760 (w życie 12.06.2026, art. 19 i art. 28 ust. 6–7 dzień po ogłoszeniu; bez zmian, ELI 2026-12-16).
 **Akt:** UdEes (ustawa o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1688 (w życie z dniem określonym w decyzji Komisji Europejskiej z art. 66 ust. 1 rozporządzenia 2017/2226; zm. 2025/1794 od 2025-12-18 (art. 9); bez innych zmian, ELI 2026-12-16).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstami ELI DU/2026/760 i DU/2024/1688 (2026-12-02). Datę uruchomienia EES potwierdź w decyzji Komisji (Dz.Urz. UE) — ELI nie podaje daty wejścia w życie.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstami ELI DU/2026/760 i DU/2024/1688 (2026-12-02). EES uruchomiono 12.10.2025 (art. 1 decyzji wykonawczej Komisji (UE) 2025/1544, Dz.Urz. UE L 2025/1544); ELI nie podaje daty wejścia w życie ustawy.
 **Stan prawny na dzień:** 2026-12-16 (status aktów i akty zmieniające sprawdzone w ELI 2026-12-16; kwalifikatory z tekstów 2026-12-02; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Eurodac (rozporządzenie 2024/1358) — Dz.U. 2026 poz. 760

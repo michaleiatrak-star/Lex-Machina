@@ -2,7 +2,7 @@
 41e1fbf58d1691d074cfc8b12eec8a4d80796567383ff865570cc97baba19ea5  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-56d891769512b08cffb2f8e56d9ec85a1ccbba4b38ba901fb6b29a1c4114b4c9  ./SKILL.md
+634da1469cd887bd2b418240d371c9cb067ab59f9dc2b276a00f205bd1082eae  ./SKILL.md
 0baa594d1d7b9e3a7ebfd6215e04a074f84a227c71d02a1abe051e5e107a8341  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -12,7 +12,7 @@ efe16898e59358897449ec7de10c7e34da8acc158402494182603267a4e8fe89  ./modules/kc-u
 1e157e04aea7d9974124c7df432535cce3f9e43c68bab0a224127a152bc49a86  ./modules/kc-umowy-nazwane/czesc-04-poreczenie-darowizna-renta-dozywocie-ugoda.md
 8fd6fa599f2f50fe34675eaa8cfe6d1cc4200ffb0ed199fc54d0068dbfe58ece  ./modules/kc-umowy-nazwane/czesc-05-kontraktacja-przelew-przejecie-dlugu-posrednictwo.md
 00f5e6f9f23777795649bfaf608609458187defbb49e7331850a2d417ea0409b  ./modules/kc-zobowiazania/czesc-01-przedawnienie-kara-umowna-wady-wzbogacenie-odsetki.md
-b75a6a8c0bd0a172d4ad9f62b41eb30480d61f6e30d274d0af28bd8a573d1535  ./modules/kc-zobowiazania/czesc-02-skarga-paulianska.md
+58ecabf7e908441de6b89fa2f42b4811231ab5eac3325fca7f580f2cb05436a4  ./modules/kc-zobowiazania/czesc-02-skarga-paulianska.md
 da5eca54c61f9162c1dbc3559118d5ea567b16510f6c165fe957228474653cfc  ./modules/kc-zobowiazania/czesc-03-dowody-strategia-referencje.md
 210c7e1d0d7afde6d685480d4e0bbad10e018fadf95dd6b0742ee1430e73305e  ./modules/kc-zobowiazania/czesc-04-aneks-d-sluzebnosci.md
 b14198d35be26190c292473e28f10e9c4e251b99ee461c2735cc60d42f047b30  ./modules/kc-zobowiazania/czesc-05-aneks-e-wywlaszczenie.md
@@ -30,7 +30,7 @@ c7db323d7cdcc58e5f043e8836bfa79dce884dcb0a018bef5cb7a1daa331c5b0  ./modules/kro-
 2b4915af7d0d8083c2d6beb83242e57b352f6c8cab6f5637275174a75d6ffcf2  ./modules/mod-KC-current-state-COV.md
 8e8be6da6e16e5ac20fdedf6f4ec3bcf5091cf77b39df82c1c9bf129116f7200  ./modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md
 a74d36795c8aa0f33dcaa79885a679aa17b4d3c0ff7ccee03b433d4bfbcc69c2  ./modules/mod-KC-konsumenckie.md
-78130b84fb0722ce51408d3bb7c149214a13c7614d05122964177d80bf028573  ./modules/mod-KC-kredyty-frankowe.md
+5cb14d10a835545fa09f0e35d17ecd43ffd9d88338dad7e92f01259df974b8d5  ./modules/mod-KC-kredyty-frankowe.md
 eab73d8502a9946c7ad345279cf4c63421bf5a42d43568f332e751120659b1b5  ./modules/mod-KC-spadki-dlugi-umowy-transgraniczne.md
 0b17defefb022c29b5ff4fbbc6244a83c3ef15e0f1bd9ffbd0edda8e4dd75d12  ./modules/mod-KC-spadki-zachowek-dzial-rozrzadzenia.md
 1272913adf395f005da0d6e75e0b9f6809123953688c159e0e434e27e2021493  ./modules/mod-KC-spadki.md
@@ -111,7 +111,7 @@ a502637cac50aba93ea1bd3da90fde6c5c96d90ccb8043d9f2a0df55d891b74b  ./modules/mod-
 f0798154cb33ff7cf2a6d57010e480890ee17f5380cb3f1b59f0a46f929542e0  ./modules/mod-ustawa-ochrona-praw-lokatorow-najem-eksmisja.md
 157732d6469b8ac64549476792c9fb0b615b2a3800dcd1559a88ff7e53f7bcae  ./modules/mod-ustawa-ogolne-bezpieczenstwo-produktow.md
 01a028f29ff7fcc651e2b885f57b553d1f3a7c1e9ed042a0c812d00675b8b489  ./modules/mod-ustawa-podmioty-obslugujace-kredyty-nabywcy.md
-4daae7e2e195c5a7e425e9a1f9d0c8261405a7d4ad63695ceef1e59bb4ef1176  ./modules/mod-ustawa-pomoc-ratowanie-restrukturyzacja-przedsiebiorcow.md
+da16af56b6067b803433d87eb82fbb0d9592e2550e0db3f1bd89ab7538f8111c  ./modules/mod-ustawa-pomoc-ratowanie-restrukturyzacja-przedsiebiorcow.md
 74a2841d32fab7bad79711677b0deb5190580c7556c8580a9d6e86a3fce8fb1f  ./modules/mod-ustawa-prawa-konsumenta.md
 66e39a64cef68607b08336b97c949a406a6a74143b2114b27b900ebd28753583  ./modules/mod-ustawa-przedsiebiorcy-zagraniczni-oddzialy-przedstawicielstwa.md
 3b3c757318986147ec8567d20155c66759fddf44088f701511fbca210b81625e  ./modules/mod-ustawa-reklamacje-rynek-finansowy-rzecznik-finansowy.md
@@ -124,7 +124,7 @@ bb30c8bebb82e54e73ded34b9cfc455f71fe60c854ae62b50b2336caa9731004  ./modules/mod-
 c88f4aa3f84f25eaf7d5648622abbc39a42e8a10fc649673794c08bdf97ec12b  ./modules/mod-ustawa-zastaw-rejestrowy.md
 c2ceadccfb6e358ec20768e9b941a08ceba1fb8b9c66d6947191afb2ec25f1db  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 ce5239152adb77bb66ef816bfe36bfff3e7761b98fbad4c1a19db0eb92531717  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-1cdeb3bb56d9000e1577ac8a58d90b3d369899f6c19885f7022c82fed5e720d4  ./references/CHANGELOG.md
+cd2fd124b6fd24efd1c9c8aaeb27072601cc4684a70e213c1e1680515b2d62ca  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

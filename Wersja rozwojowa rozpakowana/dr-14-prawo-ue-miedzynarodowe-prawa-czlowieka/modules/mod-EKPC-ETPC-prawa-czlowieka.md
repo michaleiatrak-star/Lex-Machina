@@ -140,7 +140,7 @@ Orzecznictwo ETPC wobec Polski — weryfikuj:
   ⚠️ Nie cytuj sygnatur ETPC z pamięci — weryfikuj w HUDOC przed powołaniem
 
 Karta Praw Podstawowych UE (KPP):
-  Dz.Urz. UE C 326 z 26.10.2012, s. 391
+  Dz.Urz. UE C 202 z 7.06.2016, s. 389
   Stosowanie: wyłącznie gdy państwo wdraża prawo UE (art. 51 ust. 1 KPP)
   ✅ VER: eur-lex.europa.eu 2026-06-07
 ```
