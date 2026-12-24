@@ -37,5 +37,5 @@ source_policy: "RZĄD 1 only"
 
 ## 3. Praktyka
 
-- Odmowa wjazdu, zobowiązanie do powrotu, przekroczenie okresu pobytu — rejestr EES jest dowodem dat wjazdu i wyjazdu; spór o dane — wniosek o sprostowanie (EES: do Krajowej Jednostki ds. EES, czyli Komendanta Głównego SG, bez KPA — art. 5 ust. 2 pkt 12 i ust. 3; odpowiedź w 45 dni — art. 52 rozporządzenia 2017/2226; potem skarga do Prezesa UODO; Eurodac: art. 26).
+- Odmowa wjazdu, zobowiązanie do powrotu, przekroczenie okresu pobytu — rejestr EES jest dowodem dat wjazdu i wyjazdu, ale samego braku wpisu nie wolno użyć przeciw cudzoziemcowi, a gdy danych EES brak, rozstrzyga stempel (art. 5 ust. 3 rozporządzenia 2025/1534 o stopniowym uruchamianiu EES); spór o dane — wniosek o sprostowanie (EES: do Krajowej Jednostki ds. EES, czyli Komendanta Głównego SG, bez KPA — art. 5 ust. 2 pkt 12 i ust. 3; odpowiedź w 45 dni — art. 52 rozporządzenia 2017/2226; potem skarga do Prezesa UODO; Eurodac: art. 26).
 - Sprawy cudzoziemców — `mod-ustawa-cudzoziemcy` (DR-05); ochrona międzynarodowa; służby — DR-13.

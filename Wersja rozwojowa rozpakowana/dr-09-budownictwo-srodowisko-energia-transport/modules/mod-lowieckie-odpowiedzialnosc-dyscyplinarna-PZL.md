@@ -251,8 +251,8 @@ Konsekwencje praktyczne (najmocniejsze narzędzie obrony w dyscyplinarce
 ⚠️ „Odpowiednio" oznacza stosowanie z modyfikacjami wynikającymi ze
 specyfiki postępowania korporacyjnego — każdy przepis KPK trzeba uzasadnić
 osobno, a nie powoływać blokowo.
-⚠️ Ustawa przywołuje KPK w metryce pierwotnej publikacji (Dz. U. Nr 89,
-poz. 555, z późn. zm.). **Aktualny tekst jednolity KPK ustalać wyłącznie
+⚠️ Ustawa (art. 35s ust. 2 w t.j. 2025/539) przywołuje KPK w metryce Dz. U.
+z 2025 r. poz. 46. **Aktualny tekst jednolity KPK ustalać wyłącznie
 z `dr-03/MAPA-AKTOW.md`** — nie przepisywać metryki z treści Prawa
 łowieckiego do pisma.
 
@@ -400,7 +400,8 @@ ilustracyjny** — nie powoływać jako linii orzeczniczej.
 - [ ] Czy sankcja ma skutki **wyłącznie wewnątrzorganizacyjne**, czy wykracza
       poza nie? (test z K 21/11 — przesądza o realnej kontroli sądowej)
 - [ ] Czy sprawa nie dotyczy w istocie **kary porządkowej z art. 42da**? →
-      wtedy INNY tryb (Zarząd Główny PZŁ → WSA), nie art. 33 ust. 6.
+      wtedy INNY tryb (odwołanie do Zarządu Głównego PZŁ — 14 dni → skarga do
+      WSA — też 14 dni, nie 30), nie art. 33 ust. 6.
 - [ ] Czy klient nie zamierza „załatwić sprawy" wystąpieniem z PZŁ? →
       uprzedzić: postępowanie toczy się nadal (art. 35h ust. 2).
 - [ ] Które przepisy **KPK** mają zastosowanie odpowiednie i jak to

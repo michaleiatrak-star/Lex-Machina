@@ -45,7 +45,7 @@ instalacyjnych/sanitarnych WYKRACZAJĄCYCH poza zakres zgłoszenia —
 sama procedura zgłoszenia NIE WYSTARCZY, konieczne PEŁNE pozwolenie na
 budowę (art. 71 ust. 5 pkt 1).
 
-### 2. Procedura — ZGŁOSZENIE, nie pozwolenie (chyba że wymaga robót budowlanych)
+### 2. Procedura — ZGŁOSZENIE, nie pozwolenie (chyba że wymaga robót objętych POZWOLENIEM na budowę — wtedy zmianę użytkowania rozstrzyga pozwolenie, art. 71 ust. 6 pkt 1)
 
 ```
 □ ZGŁOSZENIE do organu ADMINISTRACJI ARCHITEKTONICZNO-BUDOWLANEJ, PRZED
@@ -102,7 +102,7 @@ Organ WNOSI sprzeciw, jeżeli zmiana:
 
 ## CZĘŚĆ B — "PATODEWELOPERKA" — REFORMA WARUNKÓW TECHNICZNYCH (2024)
 
-> ⛔ **STAN PRAWNY WT OD 20.09.2026 (dodano 2026-10-04)** — ✅ [VER: api.sejm.gov.pl/eli
+> ⛔ **STAN PRAWNY WT OD 21.09.2026 (dodano 2026-10-04)** — ✅ [VER: api.sejm.gov.pl/eli
 > DU/2002/690 (NOT_IN_FORCE), DU/2019/1696 art. 66 w brzmieniu DU/2024/1081, DU/2026/1161, 2026-10-04]
 > Rozporządzenie MI z 12.04.2002 w sprawie warunków technicznych, jakim powinny odpowiadać
 > budynki i ich usytuowanie (Dz.U. 2002 nr 75 poz. 690; t.j. 2022 poz. 1225 ze zm., w tym
@@ -216,6 +216,13 @@ WYMAGA WYŁĄCZNIE ZGŁOSZENIA (nie pozwolenia):
     i BYŁ WIELOKROTNIE nowelizowany
 ```
 
+**⛔ Wyjątki od zwolnień (art. 29 ust. 5a–7):** roboty z ust. 1–4 przy obiekcie
+WPISANYM do rejestru zabytków wymagają POZWOLENIA na budowę, a na obszarze
+wpisanym do rejestru — ZGŁOSZENIA (także gdy zwykle nie trzeba nic); do obu
+dołącza się pozwolenie konserwatorskie (ust. 7). Pozwolenia wymagają też
+przedsięwzięcia z obowiązkową oceną oddziaływania na środowisko lub na obszar
+Natura 2000 (ust. 6 — tam też wyjątki).
+
 **⚠️ Pułapka praktyczna:** zwolnienie z POZWOLENIA nie oznacza zwolnienia
 z INNYCH wymogów (projekt budowlany, kierownik budowy, zgodność z MPZP,
 przepisy techniczno-budowlane) — "budowa bez pozwolenia" to skrót
@@ -251,8 +258,15 @@ STREFY OCHRONNE DLA ZABUDOWY (przykładowe wartości dla linii 110 kV):
   II strefa (pole elektromagnetyczne ≤1 kV/m) — ok. 14,5 m
   Dla linii 400 kV: I strefa ~8,5 m, II strefa ~33 m
 
+PRZEPIS WIĄŻĄCY OGÓLNIE: § 342 ust. 1 WT 2026 (dawny § 314) zakazuje sytuować
+budynek z pomieszczeniem na pobyt ludzi tam, gdzie przekroczony jest dopuszczalny
+poziom pola elektromagnetycznego; limity — rozp. MZ z 17.12.2019 (Dz.U. 2019
+poz. 2448) dla 50 Hz: 1 kV/m i 60 A/m na terenach pod zabudowę mieszkaniową,
+10 kV/m i 60 A/m w miejscach dostępnych dla ludności. Rozstrzyga pomiar lub
+obliczenie pola, nie sama odległość.
+
 ⚠️ BRAK JEDNOLITEGO, OGÓLNOKRAJOWEGO przepisu ustawowego określającego
-sztywne odległości dla WSZYSTKICH napięć — konkretne odległości
+sztywne odległości W METRACH dla WSZYSTKICH napięć — konkretne odległości
 WYNIKAJĄ z: (a) zapisów KONKRETNEGO miejscowego planu zagospodarowania
 przestrzennego (MPZP) — jeśli je zawiera (NIE WSZYSTKIE plany mają
 takie zapisy!), (b) norm technicznych operatora sieci, (c) rozporządzenia
@@ -287,8 +301,10 @@ odrębnymi)
 
 ```
 Podstawa: ustawa Prawo wodne z 20.07.2017 (od 1.01.2018)
-DEFINICJA: tereny o WYSOKIM prawdopodobieństwie wystąpienia powodzi —
-  zazwyczaj obszary zalewowe w dolinach rzek/w pobliżu zbiorników wodnych
+DEFINICJA (art. 16 pkt 34 PrWod): obszary o prawdopodobieństwie powodzi
+  ŚREDNIM (1%, raz na 100 lat) ORAZ WYSOKIM (10%, raz na 10 lat), a także
+  obszary między linią brzegu a wałem lub naturalnym wysokim brzegiem
+  (wyspy, przymuliska) i pas techniczny — nie tylko strefa 10%
 OBOWIĄZKOWE UJAWNIENIE (od 1.01.2018): OSZP MUSZĄ być ujawnione w
   dokumentach PLANISTYCZNYCH i DECYZJACH LOKALIZACYJNYCH (wcześniej
   fakultatywne — istotna poprawa przejrzystości dla inwestorów/kupujących)
@@ -307,13 +323,18 @@ NIE ZAKAZ, LECZ POZWOLENIE WODNOPRAWNE (art. 390 ust. 1 pkt 1):
     przedsięwzięć mogących znacząco oddziaływać na środowisko
 
 ODRĘBNIE — WAŁY PRZECIWPOWODZIOWE (art. 176 ust. 1 pkt 5): zakaz wykonywania
-  obiektów budowlanych, studni, dołów i rowów bliżej niż 50 m od stopy wału
+  obiektów budowlanych, studni, dołów i rowów bliżej niż 50 m od stopy wału;
+  organ Wód Polskich może decyzją ZWOLNIĆ z zakazów pkt 1–5, jeżeli nie wpłynie
+  to na szczelność lub stabilność wału (art. 176 ust. 4)
 ```
 
 ### 14. Procedura zwolnienia z zakazu
 
 ```
-□ ORGAN: Wody Polskie (Regionalny Zarząd Gospodarki Wodnej)
+□ ORGAN: zwolnienia (art. 77 ust. 3, art. 176 ust. 4) — dyrektor RZGW Wód
+  Polskich (art. 397 ust. 3 pkt 1 lit. e); pozwolenie wodnoprawne na nową
+  zabudowę OSZP — co do zasady dyrektor ZARZĄDU ZLEWNI (art. 397 ust. 3
+  pkt 2 lit. a; wyjątki — pkt 1 lit. a, c i d)
 □ ZWOLNIENIE Z ZAKAZU (art. 77 ust. 3) — dotyczy tylko zakazów z ust. 1 pkt 3
   (ścieki, nawozy, chemikalia, odpady; cmentarze — art. 77 ust. 7);
   przesłanka: brak zagrożenia dla jakości wód przy powodzi
@@ -323,6 +344,7 @@ ODRĘBNIE — WAŁY PRZECIWPOWODZIOWE (art. 176 ust. 1 pkt 5): zakaz wykonywania
   □ NARUSZA plan gospodarowania wodami na obszarze dorzecza
   □ NARUSZA plan zarządzania ryzykiem powodziowym
   □ Stanowi zagrożenie dla zdrowia ludzi/środowiska/zabytków
+  □ UTRUDNIA zarządzanie ryzykiem powodziowym (pkt 5)
   □ NARUSZA funkcjonowanie INFRASTRUKTURY KRYTYCZNEJ (patrz też
     `mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna.md`,
     DR-07, dla aspektu zamówieniowego infrastruktury krytycznej —

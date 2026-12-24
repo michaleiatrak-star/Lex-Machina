@@ -41,7 +41,7 @@
 ⚠️ **Granice tej weryfikacji — czytaj przed użyciem w sprawie:**
 - Odczytany jest **pełny tekst t.j.** (art. 1–71). Art. 61–65, 66 i 68 są w t.j. „pominięte".
 - **Przepisy przejściowe ustaw zmieniających nie weszły do t.j.** (pkt 2 obwieszczenia) — m.in. art. 3–4 ustawy Dz.U. 2025 poz. 409 (badania MFW od 1.01.2026; postępowania wszczęte przed zmianą — stare przepisy) i art. 16 ustawy Dz.U. 2025 poz. 1535 (kable MFW: uzupełnienie wniosku o warunki przyłączenia w 30 dni pod rygorem umorzenia). Przy sprawie w toku sprawdź datę wszczęcia.
-- **Rozporządzenia wykonawcze nie są odczytane** (granice morza terytorialnego, strefy przyległej, plany zagospodarowania obszarów morskich, kryteria postępowania rozstrzygającego z art. 27g ust. 2, urzędy morskie). ELI pokazuje m.in. DU/2026/977 i DU/2026/978 (utworzenie **Urzędu Morskiego w Słupsku**, 17.07.2026) — ⛔ właściwość miejscową dyrektora UM ustal z aktualnego rozporządzenia z art. 40 ust. 2.
+- **Rozporządzenia wykonawcze nie są odczytane** (granice morza terytorialnego, strefy przyległej, plany zagospodarowania obszarów morskich, kryteria postępowania rozstrzygającego z art. 27g ust. 2, urzędy morskie). ELI pokazuje m.in. DU/2026/977 i DU/2026/978 (utworzenie **Urzędu Morskiego w Słupsku**, od 1.08.2026) — ⛔ właściwość: Szczecin – od zachodniej granicy do południka 15°23'11'', Słupsk – do 17°40'30'', Gdynia – dalej na wschód (dokładny przebieg: § 2 rozp., t.j. Dz.U. 2021 poz. 1339 ze zm. 2026/977); postępowania administracyjne wszczęte wcześniej kończy dotychczasowy dyrektor (§ 3 ust. 4 rozp. 2026/978).
 - Tryb odwoławczy od decyzji innych niż kary (art. 57) wynika z **KPA**, nie z UOM — ustawa go nie powtarza.
 - Orzecznictwo (WSA/NSA) — nie weryfikowane; `orzeczenia-sadowe-v2`.
 
@@ -77,7 +77,7 @@ KATALOG DZIAŁAŃ SZKODLIWYCH (art. 9 pkt 1–12): m.in. groźba/użycie siły, 
 
 - Trasy przepływu, systemy rozgraniczenia ruchu — rozporządzenie ministra gospodarki morskiej w porozumieniu z MON (art. 10).
 - Obowiązek przestrzegania prawa polskiego i przepisów o zapobieganiu zderzeniom i ochronie środowiska (art. 11).
-- **Jurysdykcja karna** na obcym statku w przepływie — co do zasady **nie**, chyba że: skutki na terytorium RP, naruszenie porządku na morzu teryt., prośba kapitana/konsula, zwalczanie handlu narkotykami (art. 12 ust. 1); bez ograniczeń, gdy statek wypłynął z polskich wód wewn. (art. 12 ust. 2).
+- **Jurysdykcja karna** na obcym statku w przepływie — co do zasady **nie**, chyba że: skutki na terytorium RP, naruszenie porządku na morzu teryt., prośba kapitana/konsula, zwalczanie handlu narkotykami (art. 12 ust. 1); bez ograniczeń, gdy statek wypłynął z polskich wód wewn. (art. 12 ust. 2). Przestępstwo sprzed wejścia na morze teryt., gdy statek z obcego portu tylko przepływa — żadnych czynności, chyba że naruszono prawa RP z art. 17 lub ściga się sprawcę zanieczyszczenia (ust. 3–4).
 - **Jurysdykcja cywilna**: zakaz zatrzymania statku dla czynności wobec osoby na statku; egzekucja/zajęcie tylko za zobowiązania powstałe w związku z przepływem przez polskie wody (art. 13 ust. 1–2); ograniczenie egzekucji i zajęcia **nie działa**, gdy statek stoi na morzu terytorialnym albo płynie po opuszczeniu polskich wód wewnętrznych (ust. 3).
 
 ## 3. SZTUCZNE WYSPY, KONSTRUKCJE I URZĄDZENIA — W TYM MFW (art. 23–25, 27a–27t)
@@ -90,7 +90,7 @@ KATALOG DZIAŁAŃ SZKODLIWYCH (art. 9 pkt 1–12): m.in. groźba/użycie siły, 
 | ⛔ Zakaz | **MFW zakazane na wodach wewnętrznych i morzu terytorialnym** — tylko WSE | art. 23 ust. 1a |
 | Organ: **minister gosp. morskiej** | (a) WSE; (b) wody wewn./morze teryt. **bez planu** z art. 37a, gdy przedsięwzięcie wymaga pozwolenia na budowę | art. 23 ust. 1b pkt 1 |
 | Organ: **dyrektor UM** (właściwy terytorialnie) | wody wewn./morze teryt., gdy (a) jest plan albo (b) brak planu i brak wymogu pozwolenia na budowę; przy kilku UM — ten, gdzie większa część przedsięwzięcia | art. 23 ust. 1b pkt 2, ust. 1c |
-| Opinie | ministrowie (aktywa państwowe, energia, gospodarka, surowce energetyczne, klimat, kultura, rybołówstwo, środowisko, wewnętrzne), MON; dla MFW i zespołu wyprowadzenia mocy — także **Szef ABW**; **90 dni**, milczenie = brak zastrzeżeń; opinii brak przy przedsięwzięciach bez pozwolenia na budowę wydawanych przez dyrektora UM | art. 23 ust. 2–2b |
+| Opinie | ministrowie (aktywa państwowe, energia, gospodarka, surowce energetyczne, klimat, kultura, rybołówstwo, środowisko, wewnętrzne), MON; dla MFW i zespołu wyprowadzenia mocy — także **Szef ABW**; **90 dni**, milczenie = brak zastrzeżeń (od 31.12.2026 dla portów z art. 2 pkt 2 ustawy Dz.U. 2026 poz. 1709 — **45 dni**); opinii brak przy przedsięwzięciach bez pozwolenia na budowę wydawanych przez dyrektora UM | art. 23 ust. 2–2b |
 | Odmowa (obligatoryjna) | zagrożenie dla: środowiska/zasobów/złóż, interesu gospodarki narodowej, obronności, żeglugi, rybołówstwa, lotów, podwodnego dziedzictwa, bezpieczeństwa eksploatacji złóż, funkcji podstawowych planu | art. 23 ust. 3 |
 | Treść | rodzaj, lokalizacja (współrzędne geocentryczne geodezyjne), parametry techniczne; dla MFW katalog 13 parametrów (liczba turbin, moc maks., wysokość, rozstaw, fundamenty itd.) | art. 23 ust. 5, 5a |
 | Zespół wyprowadzenia mocy | pozwolenie tylko po uzyskaniu (wstępnych) warunków przyłączenia albo umowy przyłączeniowej | art. 23 ust. 5b |
@@ -125,7 +125,7 @@ art. 66a reżim przejściowy dla PSZW opłaconych przed 1.06.2019 (15 lat; 3 lat
 ### 3.4. Strefy bezpieczeństwa (art. 24–25)
 
 - Zarządzenie dyrektora UM: ≤ **500 m** od krawędzi obiektu/kabla (art. 24 ust. 1); opinia ministra rybołówstwa, 14 dni (ust. 3).
-- Obowiązkowa strefa wokół zakładów węglowodorowych (art. 24a) i **każdej turbiny MFW / stacji elektroenergetycznej na morzu**: **150–500 m**; zakaz wchodzenia statków z wyjątkami (serwis, kable, ratownictwo, pogoda, zgoda dyrektora UM lub wytwórcy) (art. 24b).
+- Obowiązkowa strefa wokół zakładów węglowodorowych (art. 24a: ≤ 500 m, bez minimum) i **każdej turbiny MFW / stacji elektroenergetycznej na morzu**: **150–500 m** (art. 24b ust. 2); zakaz wchodzenia statków z wyjątkami (serwis, kable, ratownictwo, pogoda, zgoda dyrektora UM lub wytwórcy) (art. 24b).
 - Publikacja informacji — Biuro Hydrograficzne Marynarki Wojennej (art. 25).
 
 ## 4. KABLE I RUROCIĄGI (art. 26–27)
@@ -152,7 +152,7 @@ art. 66a reżim przejściowy dla PSZW opłaconych przed 1.06.2019 (15 lat; 3 lat
 
 - Pas techniczny + pas ochronny; granice — zarządzenie dyrektora UM (art. 36 ust. 5).
 - Inne wykorzystanie pasa technicznego — **zgoda dyrektora UM (decyzja)** (art. 37 ust. 1); ognisko, pojazd, impreza bez obiektów — **milczące załatwienie sprawy** (KPA dział II rozdz. 14) (art. 37 ust. 1e).
-- Uzgodnienie z dyrektorem UM: pozwolenia wodnoprawne, WZ, pozwolenia na budowę, projekty MPZP i planów województwa dot. pasa technicznego, ochronnego i portów (art. 37 ust. 3).
+- Uzgodnienie z dyrektorem UM: pozwolenia wodnoprawne, zgłoszenia i oceny wodnoprawne, WZ, pozwolenia na budowę, projekty MPZP i planów województwa dot. pasa technicznego, ochronnego i portów (art. 37 ust. 3).
 
 ## 7. PLAN ZAGOSPODAROWANIA PRZESTRZENNEGO OBSZARÓW MORSKICH (art. 37¹–37k)
 
@@ -186,7 +186,7 @@ OCENA:   co najmniej raz na 10 lat; zmiana w trybie przyjęcia (art. 37i).
 - **I instancja = dyrektor UM**, chyba że przepis szczególny wskazuje ministra (art. 43).
 - Zasięg: terytorium RP + WSE (art. 44).
 - Przepisy prawne — zarządzenia dyrektora UM (wojewódzki dziennik urzędowy, vacatio 14 dni) (art. 47); **zarządzenia porządkowe** (art. 48), w trybie pilnym przez radio/obwieszczenie (ust. 6).
-- Kapitan portu: tymczasowe zatrzymanie statku na wniosek wierzyciela ≤ **72 h**, bez dni ustawowo wolnych od pracy (art. 42a); przy podejrzeniu wypadku morskiego ≤ **48 h** (art. 42b).
+- Kapitan portu: tymczasowe zatrzymanie statku na wniosek wierzyciela ≤ **72 h**, bez dni ustawowo wolnych od pracy — ⛔ tylko dla roszczeń z opłat portowych, szkód w urządzeniach portowych, dokach lub drogach żeglugowych i zanieczyszczenia środowiska (wydobyty wrak — koszty usunięcia); wierzyciel odpowiada za szkody z nieuzasadnionego zatrzymania (art. 42a); przy podejrzeniu wypadku morskiego ≤ **48 h** (art. 42b).
 - Nadzór i inspekcje: art. 49–54 (kontrola obcego statku i doprowadzenie do portu — art. 52; obowiązek zatrzymania na sygnał SG — art. 53).
 
 ## 9. OPŁATY (art. 27b, 27r)
@@ -215,7 +215,7 @@ OCENA:   co najmniej raz na 10 lat; zmiana w trybie przyjęcia (art. 37i).
 | art. 60a–60ca | wykroczenia (strefy zamknięte, porty, pas techniczny, jachty bez karty bezpieczeństwa) | **grzywna** — tryb KPW; mandat pracowników UM (art. 60d) |
 
 - Wyłączenia art. 55: rybołówstwo i zanieczyszczenia ze statków — przepisy szczególne (art. 55 ust. 2a, 3).
-- Kary art. 55–56c: **decyzja dyrektora UM**, **rygor natychmiastowej wykonalności** z mocy ustawy (oprócz art. 56a ust. 1 i 56b) (art. 57 ust. 1, 3); wymiar: zakres, powtarzalność, korzyść (ust. 4).
+- Kary art. 55–56c: **decyzja dyrektora UM**, której obligatoryjnie nadaje się **rygor natychmiastowej wykonalności** (oprócz art. 56a ust. 1 i 56b) (art. 57 ust. 1, 3); wymiar: zakres, powtarzalność, korzyść (ust. 4).
 - Przedawnienie: nałożenie — 5 lat od czynu; pobór — 5 lat od ostatecznej decyzji (art. 58).
 - Zabezpieczenie: depozyt/gwarancja, zajęcie statku, zatrzymanie ≤ 48 h; egzekucja w trybie UPEA (art. 59).
 - ⛔ UOM **nie zawiera przestępstw** — dział IV to kary administracyjne i wykroczenia; odpowiedzialność karna z KK (np. fałszywe oświadczenie, art. 27a ust. 2a).
@@ -232,7 +232,9 @@ Postępowanie rozstrzygające (WSE) → bez KPA (art. 27f); unieważnienie z urz
                                     → skarga do WSA w Warszawie (art. 27n); ⛔ inny tryb wyłączony (art. 27o);
                                     unieważnienie = podstawa wznowienia postępowania o PSZW (art. 27p).
 Plan morski (rozporządzenie RM)   → brak skargi na nieuwzględnienie uwag (art. 37f ust. 2).
-Zarządzenia dyrektora UM          → przepisy prawne i porządkowe (art. 47–48); charakter i tryb kontroli — UOM nie reguluje.
+Zarządzenia dyrektora UM          → akty prawa miejscowego organu niezespolonej administracji rządowej (art. 47–48 UOM; art. 56 ust. 1 pkt 8,
+                                    art. 59 ustawy o wojewodzie, t.j. Dz.U. 2025 poz. 428) → skarga do WSA podmiotu, którego interes prawny
+                                    lub uprawnienie naruszono (art. 63 ust. 1 tej ustawy; art. 3 § 2 pkt 5 PPSA).
 ```
 
 ## 12. ROUTING / POWIĄZANIA

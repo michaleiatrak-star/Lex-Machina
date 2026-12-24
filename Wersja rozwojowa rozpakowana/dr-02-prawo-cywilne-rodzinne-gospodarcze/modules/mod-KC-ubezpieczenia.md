@@ -39,7 +39,8 @@ Obowiązki ubezpieczyciela: zapłata świadczenia (odszkodowanie / suma ubezpiec
 Obowiązki ubezpieczającego: zapłata składki
 
 ZASADA INDEMNIZACJI: odszkodowanie nie może przekroczyć szkody (nie źródło zysku)
-  → wyjątek: ubezpieczenia na życie (suma ubezpieczenia, nie odszkodowanie)
+  → w ubezpieczeniu szkody strony mogą umówić się inaczej (art. 824¹ § 1 KC); ubezpieczenia na życie — suma
+    ubezpieczenia, nie odszkodowanie
 ```
 
 ---
@@ -59,7 +60,8 @@ Szkoda rzeczowa (mienie):
 Szkoda osobowa (OC komunikacyjne):
   → Odszkodowanie: koszty leczenia, utracone dochody, koszty opieki
   → Zadośćuczynienie: krzywda (ból, cierpienie, trwałe następstwa)
-  → Renta: gdy trwała utrata zdolności do pracy
+  → Renta: całkowita LUB CZĘŚCIOWA utrata zdolności do pracy zarobkowej albo zwiększone potrzeby, albo zmniejszone
+    widoki powodzenia na przyszłość (art. 444 § 2 KC)
 
 Termin na likwidację szkody:
   → 30 dni od zgłoszenia (podstawowy)
@@ -70,7 +72,8 @@ Termin na likwidację szkody:
 
 Termin przedawnienia roszczeń z OC: jak dla roszczenia wobec sprawcy (art. 819 § 3 KC) —
   3 lata od dowiedzenia się o szkodzie i sprawcy, max 10 lat od zdarzenia (art. 442¹ § 1)
-  ⛔ szkoda na osobie — granica 10 lat nie obowiązuje (§ 3); 20 lat — zbrodnia lub występek (§ 2)
+  ⛔ szkoda na osobie — granica 10 lat nie obowiązuje (§ 3), a u małoletniego przedawnienie nie skończy się przed
+  upływem 2 lat od pełnoletności (§ 4); 20 lat — zbrodnia lub występek (§ 2)
 ```
 
 ---
@@ -85,7 +88,12 @@ Reklamacja do UBEZPIECZYCIELA (30 dni, sprawy skomplikowane 60; brak odpowiedzi 
 Wniosek o interwencję do Rzecznika Finansowego (RF) — klient będący osobą fizyczną:
   https://rf.gov.pl
   ↓ brak satysfakcji
-Pozew do sądu (właściwość: miejsce zamieszkania poszkodowanego lub sąd ogólny)
+Pozew do sądu — właściwość miejscowa:
+  OC posiadaczy pojazdów: WYŁĄCZNIE sąd miejsca zamieszkania/siedziby poszkodowanego albo miejsca zdarzenia;
+    ogólna tylko w braku tych podstaw (art. 34a ustawy o ubezpieczeniach obowiązkowych)
+  inne obowiązkowe: ogólna albo miejsce zamieszkania/siedziby poszkodowanego lub uprawnionego (art. 20)
+  dobrowolne: ogólna albo miejsce zamieszkania/siedziby ubezpieczającego, ubezpieczonego lub uprawnionego
+    (art. 10 ustawy o działalności ubezpieczeniowej i reasekuracyjnej)
   LUB
 Wniosek o polubowne postępowanie przy RF
 ```
@@ -184,7 +192,9 @@ Typowe wyłączenia w OWU AC (weryfikuj konkretną polisę!):
   → Jazda bez prawa jazdy
   → Alkohol / środki odurzające
 
-⚠️ Klauzule AC mogą być abuzywne — weryfikuj rejestr UOKiK: rejestr.uokik.gov.pl
+⚠️ Klauzule AC mogą być abuzywne — kontrola indywidualna z art. 385¹ KC i decyzje Prezesa UOKiK o uznaniu postanowienia
+   za niedozwolone (art. 23a–23d ustawy o ochronie konkurencji i konsumentów); dawny rejestr z art. 479⁴⁵ KPC stosowano
+   najdłużej do kwietnia 2026 (10 lat, art. 9 ustawy Dz.U. 2015 poz. 1634) — dziś tylko argument pomocniczy
 ⚠️ Zawsze czytaj OWU łącznie z polisą — warunki szczególne mogą modyfikować OWU.
 ```
 
@@ -377,4 +387,4 @@ STRATEGIA PRAKTYCZNA dla klienta z niedoubezpieczeniem:
 | Wyłączenia OWU | Klauzule wyłączające odpowiedzialność | Analiza OWU przed zawarciem polisy |
 | Zaniżone odszkodowanie | Wycena ubezpieczyciela poniżej rzeczywistej szkody | Własna opinia rzeczoznawcy / biegłego |
 | Brak dokumentacji | Brak dowodów na zakres szkody | Dokumentuj na bieżąco po zdarzeniu |
-| Abuzywne klauzule OWU | Klauzule sprzeczne z dobrymi obyczajami | Rejestr UOKiK + art. 385¹ KC |
+| Abuzywne klauzule OWU | Klauzule sprzeczne z dobrymi obyczajami | Art. 385¹ KC + decyzje Prezesa UOKiK (art. 23a–23b ustawy o ochronie konkurencji i konsumentów) |

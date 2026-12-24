@@ -325,7 +325,7 @@ BRAWUROWA JAZDA (nowe):
 
 ```
 Ustawa BRD I: isap.sejm.gov.pl → WDU20250001676
-Ustawa BRD II: isap.sejm.gov.pl → WDU20251001872
+Ustawa BRD II: isap.sejm.gov.pl → WDU20250001872
 
 web_search (generuj zawsze przed podaniem konkretnych wartości):
   "brawurowa jazda art KK 2026 przesłanki kara"

@@ -308,6 +308,6 @@ po 08.07.2026 / decyzja reklasyfikacyjna po 08.07.2026) → dowody → strategia
 
 **POWIĄZANIA:** `mod-KP-prawo-pracy` | `mod-ustawa-zwolnienia-grupowe` | `pisma-procesowe-v3` |
 `prawo-polskie-v2/krajowe/shared/INTERPRETACJE-URZEDOWE.md` (DR-04 → zus.pl, pip.gov.pl)
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241712 (t.j. 2024) |
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001712 (t.j. 2024) |
 https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000473 (nowelizacja, sekcja 5) |
 https://pip.gov.pl | https://www.gov.pl/web/rodzina

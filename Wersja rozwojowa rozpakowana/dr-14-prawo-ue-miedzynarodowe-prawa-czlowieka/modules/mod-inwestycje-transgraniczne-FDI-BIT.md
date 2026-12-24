@@ -87,14 +87,21 @@ przedłużany, USTAWĄ Z 9.07.2025 UCZYNIONY BEZTERMINOWYM od 24.07.2025):
   ochroną" wg art. 12d — MECHANIZM 2 (tylko inwestorzy spoza UE/EOG/OECD)?
 □ Próg: czy transakcja osiąga 20% głosów lub udziału kapitałowego (oba
   mechanizmy; w MECHANIZMIE 2 także 20% udziału w zyskach) lub dominację?
+  Także KOLEJNE progi (M1: 25%, 33%; M2: 40%) i nabycie PRZEDSIĘBIORSTWA
+  lub jego zorganizowanej części, w M2 także dzierżawa (art. 3 ust. 4,
+  art. 12c ust. 5)
 □ Organ kontroli właściwy dla danego podmiotu — MECHANIZM 1: wg
   rozporządzenia minister ds. aktywów państwowych, MON albo minister ds.
   gospodarki morskiej (art. 3 ust. 1 pkt 6); MECHANIZM 2: zawsze minister
   ds. gospodarki
 □ Zawiadomienie PRZED zawarciem umowy zobowiązującej do nabycia — brak
   zawiadomienia albo działanie mimo sprzeciwu = nieważność (art. 12 ust. 1,
-  art. 12k ust. 1) i kara: grzywna do 100 mln zł (M1, art. 15) albo 50 mln zł
-  (M2, art. 16a) lub 6 miesięcy–5 lat więzienia. Czas w M2: 30 dni roboczych
+  art. 12k ust. 1); za brak zawiadomienia także kara: grzywna do 100 mln zł
+  (M1, art. 15) albo 50 mln zł (M2, art. 16a) lub 6 miesięcy–5 lat więzienia,
+  albo obie łącznie. WYJĄTEK: nabycie pośrednie przez czynność wg prawa
+  obcego (np. fuzja spółek matek za granicą) — zawiadamia podmiot zależny
+  w 7 dni PO nabyciu (art. 5 ust. 3 i 7, art. 12f ust. 3 i 7), a skutkiem
+  braku jest zakaz głosowania. Czas w M2: 30 dni roboczych
   + do 120 dni postępowania kontrolnego (art. 12h ust. 5 i 8)
 ```
 
@@ -129,6 +136,11 @@ KROK 3 — WARSTWA DODATKOWA, NIEZALEŻNA OD USTAWY O KONTROLI INWESTYCJI:
   ZAKAZANA WPROST przez reżim sankcyjny, NIEZALEŻNIE od wyniku analizy
   z Kroków 1-2 (ustawa o kontroli inwestycji i reżim sankcyjny działają
   RÓWNOLEGLE, nie zastępują się wzajemnie — sprawdź OBA).
+  Podstawa wiążąca wprost strony transakcji: ROZPORZĄDZENIE Rady (UE)
+  269/2014, art. 2 (zamrożenie i zakaz udostępniania środków; obejmuje też
+  podmioty powiązane i kontrolowane) — decyzja 2014/145/WPZiB to jej odpowiednik
+  dla państw. Odrębnie: LISTA KRAJOWA ministra ds. wewnętrznych w BIP
+  (ustawa z 13.04.2022, t.j. Dz.U. 2025 poz. 514, art. 1–3).
   ⚠️ Listy sankcyjne UE zmieniają się często (kolejne pakiety) —
   ZAWSZE weryfikuj AKTUALNĄ listę przed transakcją, nie polegaj na
   wcześniejszej weryfikacji nawet sprzed kilku miesięcy.
@@ -190,7 +202,8 @@ PODZIAŁ KLUCZOWY:
     arbitrażowe inwestor-państwo w BIT-ach intra-UE SPRZECZNE z prawem UE
     (naruszają autonomię prawa UE i wyłączność jurysdykcji TSUE, art. 267
     i 344 TFUE). W maju 2020 większość państw UE (NIE: Austria, Finlandia,
-    Irlandia, Szwecja) podpisała porozumienie wielostronne o wygaśnięciu
+    Irlandia, Szwecja) podpisała porozumienie wielostronne (Bruksela
+    5.05.2020, Dz.U. 2021 poz. 753; umowy Polski: załączniki A i B) o wygaśnięciu
     BIT-ów intra-UE ZE ZNIESIENIEM klauzul sunset (okresów przejściowych,
     w niektórych BIT-ach do 15-20 lat ochrony po wypowiedzeniu). Polska
     wypowiedziała bilateralnie liczne BIT-y intra-UE (m.in. Holandia,
@@ -216,7 +229,7 @@ ROZSZERZENIE ORZECZNICZE (⚠️ istotne dla spraw z sektora energetycznego):
 ```
 Polska NIGDY NIE RATYFIKOWAŁA Konwencji waszyngtońskiej z 1965 r.
 (Konwencja ICSID — ustanawia Międzynarodowe Centrum Rozstrzygania Sporów
-Inwestycyjnych, Bank Światowy) — jest JEDYNYM państwem europejskim, które
+Inwestycyjnych, Bank Światowy) — jest JEDYNYM państwem UE, które
 tego nie zrobiło. NIE zakładaj z pamięci, że spory z udziałem Polski toczą
 się przed ICSID w trybie podstawowym (Konwencja).
 

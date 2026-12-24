@@ -21,7 +21,8 @@ Stosowanie: instytucje UE + państwa członkowskie przy wykonywaniu prawa UE
 I. Godność (art. 1–5): godność, życie, integralność, zakaz tortur, zakaz niewolnictwa
 II. Wolności (art. 6–19): wolność, prywatność, ochrona danych, wolność wypowiedzi
 III. Równość (art. 20–26)
-IV. Solidarność (art. 27–38): prawa pracownicze, ochrona socjalna
+IV. Solidarność (art. 27–38): prawa pracownicze, ochrona socjalna; postanowienia zawierające ZASADY
+    (nie prawa) powołasz w sądzie tylko do wykładni i kontroli legalności aktów je wykonujących (art. 52 ust. 5)
 V. Prawa obywatelskie (art. 39–46)
 VI. Wymiar sprawiedliwości (art. 47–50): prawo do sądu, domniemanie niewinności, ne bis in idem
 VII. Postanowienia ogólne (art. 51–54): zakres stosowania, nadużycie praw

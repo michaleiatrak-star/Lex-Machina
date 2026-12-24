@@ -195,7 +195,9 @@ NIEBIESKA KARTA UE (art. 127 u.c.) — zmiany od 01.06.2025:
   → Ważność: okres pracy + 3 miesiące, nie dłużej niż 3 lata (art. 128 UCudz)
   → Od 01.06.2025: PEŁNY dostęp do rynku pracy (zmiana pracodawcy bez zmiany zezwolenia)
      Obowiązek: zawiadomienie Wojewody w 15 dni ROBOCZYCH o utracie pracy i o zmianie pracodawcy (art. 134; rygor cofnięcia — art. 133 ust. 1 pkt 4)
-  → Karty wydane PRZED 01.06.2025: swoboda zmiany pracy dopiero po 2 latach
+  → Karty wydane PRZED 01.06.2025 (decyzja sprzed tej daty: dawne art. 134 i 135 UCudz): w pierwszych 2 latach
+     zmiana pracodawcy, stanowiska lub obniżenie wynagrodzenia tylko po zmianie zezwolenia przez wojewodę;
+     po 2 latach bez zmiany zezwolenia, z zawiadomieniem w 15 dni roboczych (m.in. o zmianie stanowiska)
 
 ICT — PRZENIESIENIE WEWNĄTRZ PRZEDSIĘBIORSTWA (art. 139a u.c.):
   → Dla: kadry kierowniczej, specjalistów, pracowników odbywających staż

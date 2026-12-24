@@ -288,7 +288,7 @@ web_search: "renta niezdolność do pracy biegły sądowy orzecznictwo SN sn.pl"
 ## ŹRÓDŁA ONLINE
 
 - Ustawa SUS: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001474
-- Ustawa FUS: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251749
+- Ustawa FUS: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001749
 - ZUS (wnioski): https://www.zus.pl
 - SN (orzeczenia): https://www.sn.pl
 

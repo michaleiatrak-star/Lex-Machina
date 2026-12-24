@@ -80,7 +80,7 @@ source_policy: "RZĄD 1 only"
 
 ## 7. Wycofanie czasowe i wyrejestrowanie
 
-- Czasowe wycofanie — art. 78a: zamknięta lista pojazdów (ust. 2); ciężarowe, specjalne, autobusy 2–24 mies., łącznie do 48 (ust. 4); osobowe tylko przy naprawie elementów nośnych lub szkodzie istotnej, 3–12 mies. bez przedłużenia, kolejne po 3 latach (ust. 4a–4b); potem dodatkowe badanie techniczne (ust. 4c). Postój poza drogą publiczną, strefą zamieszkania i ruchu (ust. 5).
+- Czasowe wycofanie — art. 78a: zamknięta lista pojazdów (ust. 2); ciężarowe i przyczepy o DMC od 3,5 t (lżejsze nie), ciągniki samochodowe, specjalne, autobusy 2–24 mies., łącznie do 48 (ust. 4); osobowe tylko przy naprawie elementów nośnych lub szkodzie istotnej, 3–12 mies. bez przedłużenia, kolejne po 3 latach (ust. 4a–4b); potem dodatkowe badanie techniczne (ust. 4c). Postój poza drogą publiczną, strefą zamieszkania i ruchu (ust. 5).
 - Wyrejestrowanie na wniosek: art. 79 ust. 1 pkt 1–7 (demontaż, kradzież, wywóz, kasacja za granicą, trwała i zupełna utrata posiadania, niekompletny pojazd, wycofanie z obrotu). ⚠️ Sama sprzedaż w kraju ani brak używania nie jest podstawą. Dokumenty: RozpRej § 19.
 - Trwała i zupełna utrata posiadania: musi być udokumentowana i wymaga opłaty na rzecz gminy (ust. 1 pkt 5, ust. 5).
 - Z urzędu: ust. 3–3b. Ust. 3 ma w t.j. dwa brzmienia; nowe wchodzi z dniem wdrożenia podanym w komunikacie — sprawdź komunikat.
@@ -90,7 +90,7 @@ source_policy: "RZĄD 1 only"
 
 | Naruszenie | Kara (art. 140mb) |
 |---|---|
-| Brak wniosku w terminie z art. 73aa ust. 1 albo 2 | 500 zł (ust. 1); po 180 dniach 1000 zł (ust. 5 pkt 1) |
+| Brak wniosku w terminie z art. 73aa ust. 1 albo 2 | 500 zł (ust. 1); brak wniosku w 180 dni, liczonych od dnia zdarzenia z art. 73aa, a nie od końca terminu: 1000 zł (ust. 5 pkt 1) |
 | Przedsiębiorca obrotu — art. 73aa ust. 3 | 1000 zł (ust. 2); po 180 dniach 2000 zł (ust. 5 pkt 2) |
 | Braki wniosku nieuzupełnione mimo wezwania | jak wyżej (ust. 3; wyjątek ust. 4) |
 | Brak zawiadomienia o zbyciu w 30 dni | 250 zł (ust. 6) |

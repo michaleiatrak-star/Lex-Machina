@@ -79,7 +79,8 @@ Odwołanie:       ⛔ TRZY RÓŻNE ŚCIEŻKI, nie myl ich:
                  cudzoziemca; przysługuje WNIOSEK O PONOWNE ROZPATRZENIE SPRAWY
                  PRZEZ KONSULA, w terminie 14 dni od doręczenia decyzji
                  (art. 42 ust. 1–4 ustawy o cudzoziemcach) — NIE odwołanie do
-                 organu wyższego stopnia;
+                 organu wyższego stopnia; skarga do WSA NIE przysługuje
+                 (art. 5 pkt 5 PPSA, t.j. Dz.U. 2026 poz. 143);
                  (2) UNIEWAŻNIENIE zezwolenia — decyzja komendanta wojewódzkiego
                  lub powiatowego (miejskiego) Policji albo komendanta oddziału
                  lub placówki Straży Granicznej, który przy kontroli legalności

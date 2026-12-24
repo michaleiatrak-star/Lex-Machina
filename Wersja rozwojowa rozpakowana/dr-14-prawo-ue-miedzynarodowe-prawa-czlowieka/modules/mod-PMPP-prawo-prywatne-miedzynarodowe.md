@@ -161,4 +161,8 @@ Konwencje haskie — hcch.net:
 ⚠️ Rozp. spadkowe: zwykłe miejsce pobytu ≠ obywatelstwo. Testamentowy wybór prawa
    ojczystego (obywatelstwo z chwili wyboru albo śmierci) jest możliwy, wyraźnie lub gdy wynika
    z postanowień rozrządzenia na wypadek śmierci (art. 22 Rozp. 650/2012) — weryfikuj w eur-lex.
+⚠️ OBYWATEL PAŃSTWA TRZECIEGO: najpierw umowa dwustronna o pomocy prawnej — ma pierwszeństwo przed Rozp. 650/2012
+   (art. 75 ust. 1), Rzym I (art. 25) i Rzym II (art. 28). Ukraina (Dz.U. 1994 nr 96 poz. 465, art. 37): ruchomości —
+   prawo obywatelstwa zmarłego, nieruchomości — prawo miejsca położenia, a wybór prawa może być niedopuszczalny
+   (TSUE C-21/22, 12.10.2023). Sprawdź też Białoruś (Dz.U. 1995 poz. 619) i Rosję (Dz.U. 2002 poz. 750).
 ```

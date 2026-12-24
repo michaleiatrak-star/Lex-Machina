@@ -262,7 +262,7 @@ web_search: "UDIP BIP ustawa dostęp informacja Dz.U. 2022 poz. 902 isap"
 
 - UDIP: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220000902
 - NSA (orzeczenia UDIP): https://orzeczenia.nsa.gov.pl
-- CBOSA: https://cbosa.nsa.gov.pl
+- CBOSA: https://orzeczenia.nsa.gov.pl
 
 ---
 

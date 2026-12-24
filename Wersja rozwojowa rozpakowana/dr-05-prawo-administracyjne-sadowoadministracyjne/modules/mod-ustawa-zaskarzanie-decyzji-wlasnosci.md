@@ -119,4 +119,4 @@ Data decyzji wywłaszczeniowej / nacjonalizacyjnej: [___]
 
 **Powiązania:** `dr-02` → `mod-KC-cywilne-zobowiazania-odpowiedzialnosc` (odszkodowanie z art. 417¹ § 2 KC) | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` | `pisma-procesowe-v3`
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251691 (KPA) | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210000795 (ustawa reprywatyzacyjna)
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001691 (KPA) | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210000795 (ustawa reprywatyzacyjna)

@@ -194,7 +194,15 @@ Kluczowe procedury:
   Stwierdzenie wykonalności (exequatur): art. 1150–1152 KPC, sąd okręgowy (art. 1151¹ § 1)
     — zbędne dla Bruksela Ia (tytuł wykonawczy z mocy art. 1153¹⁴ pkt 1 KPC)
   Europejski nakaz zapłaty (ENZ): wniosek do SR albo SO wg właściwości rzeczowej (art. 505¹⁶ § 1 KPC), formularz A, sprzeciw w 30 dni od doręczenia → ENZ traci moc, sprawa do sądu wg właściwości ogólnej; umorzenie tylko, gdy powód tego zażądał (art. 505¹⁹ § 1 i 4 KPC)
+    Po terminie: wniosek o ponowne zbadanie i uchylenie nakazu (art. 20 rozp. 1896/2006, art. 505²⁰ KPC) — doręczenie za późno
+    na obronę bez winy pozwanego, siła wyższa albo nakaz oczywiście błędny; działaj NIEZWŁOCZNIE
   Doręczenie za granicą: Rozp. 2020/1784 (e-doręczenie bezpośrednie tylko za uprzednią wyraźną zgodą adresata, art. 19)
+  Orzeczenia SPOZA UE — przed trybem z art. 1145–1152 KPC sprawdź umowę międzynarodową:
+    Szwajcaria, Norwegia, Islandia: konwencja z Lugano z 30.10.2007 (sprawy cywilne i handlowe) — wykonanie po
+    stwierdzeniu wykonalności na wniosek (art. 38), nie Bruksela Ia
+    Ukraina (od 1.09.2023), Wielka Brytania (od 1.07.2025): konwencja haska z 2.07.2019 — tylko postępowania wszczęte,
+    gdy już obowiązywała między państwami (art. 16); wyłączenia art. 2, m.in. alimenty, rodzina, spadki
+    Ukraina także: umowa z 24.05.1993 (Dz.U. 1994 nr 96 poz. 465), art. 49–52
   Apostille / legalizacja: Konwencja haska 1961 — weryfikuj przy każdym dokumencie
 
 ⚠️ Bruksela Ia znosi exequatur — orzeczenie sądu UE wykonalne w Polsce bez dodatkowego

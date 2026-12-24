@@ -33,8 +33,10 @@ ochrony międzynarodowej. Polska ustawa o udzielaniu cudzoziemcom ochrony
 na terytorium RP (opisana ogólnie w dr-05, `mod-ustawa-cudzoziemcy.md`)
 IMPLEMENTUJE definicję i zasady tej Konwencji — TEN moduł dostarcza
 WARSTWĘ ŹRÓDŁOWĄ (numery artykułów traktatu), potrzebną przy powoływaniu
-się na prawo międzynarodowe wprost (np. w kontekście art. 91 Konstytucji
-— pierwszeństwo umowy międzynarodowej ratyfikowanej przed ustawą) lub
+się na prawo międzynarodowe wprost (np. w kontekście art. 91 ust. 2
+Konstytucji — pierwszeństwo przed ustawą ma umowa ratyfikowana za zgodą
+wyrażoną w ustawie; dla Konwencji z 1951 r., ratyfikowanej przed 1997 r.,
+podstawą jest art. 241 ust. 1 Konstytucji) lub
 przy interpretacji przepisu krajowego w świetle jego traktatowego źródła.
 
 ---
@@ -101,6 +103,10 @@ przy interpretacji przepisu krajowego w świetle jego traktatowego źródła.
   (b) uchodźca jest osobą SKAZANĄ PRAWOMOCNYM wyrokiem za SZCZEGÓLNIE
       POWAŻNE ZBRODNIE i STANOWI niebezpieczeństwo dla SPOŁECZEŃSTWA
       tego państwa
+  ⚠️ Wyjątki z ust. 2 nie otwierają drogi do wydalenia, gdy grozi śmierć,
+      tortury lub nieludzkie traktowanie w rozumieniu EKPC: wtedy udziela
+      się zgody na pobyt tolerowany także osobie groźnej dla bezpieczeństwa
+      (art. 351 pkt 1 w zw. z art. 349 UCudz)
   ⭐⭐ TRZECI wyjątek — WYNIKA z art. 1 lit. F (klauzula wyłączająca,
   patrz pkt 1 wyżej) — osoba wyłączona z możliwości uzyskania statusu
   uchodźcy z powodu poważnych zbrodni NIE korzysta z ochrony art. 33
@@ -151,7 +157,9 @@ SPRAWACH KARNYCH/WYKROCZENIOWYCH DOT. PRZEKROCZENIA GRANICY
   uregulowania statusu)
 
 ⭐⭐⭐ ZNACZENIE PRAKTYCZNE dla dr-03: przy zarzucie nielegalnego
-  przekroczenia granicy (np. z KK lub ustawy o cudzoziemcach) wobec
+  przekroczenia granicy (art. 49a KW, a przy przemocy, groźbie, podstępie
+  lub współdziałaniu z innymi osobami — art. 264 § 2 KK; pobyt bez tytułu —
+  art. 465 ust. 1 pkt 1 UCudz) wobec
   osoby deklarującej zamiar ubiegania się o ochronę międzynarodową —
   art. 31 Konwencji jest POTENCJALNĄ podstawą wyłączenia
   odpowiedzialności karnej/wykroczeniowej, JEŚLI spełnione są warunki

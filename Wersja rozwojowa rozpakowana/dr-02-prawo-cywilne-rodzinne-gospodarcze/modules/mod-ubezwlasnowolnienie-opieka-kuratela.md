@@ -70,7 +70,8 @@ MOMENT OCENY: stan uzasadniający ubezwłasnowolnienie musi ISTNIEĆ W
   o stopniu niepełnosprawności umysłowej (przy pijaństwie lub narkomanii — zaświadczenie z poradni);
   jego niezłożenie na żądanie sądu → ODRZUCENIE wniosku, chyba że złożenie nie jest możliwe
   (art. 552 KPC)
-□ DOWODY: opinia BIEGŁYCH (psychiatra/psycholog), dokumentacja
+□ DOWODY: badanie przez BIEGŁYCH — obowiązkowo psychiatra lub neurolog, A TAKŻE
+  psycholog (art. 553 § 1 KPC), dokumentacja
   MEDYCZNA, zeznania członków rodziny, ewentualnie organizacje
   społeczne działające na rzecz osób z niepełnosprawnościami
 □ Po UPRAWOMOCNIENIU orzeczenia (art. 558 KPC) — sąd okręgowy Z URZĘDU
@@ -155,8 +156,8 @@ krewnych gotowych się podjąć) — mechanizm działa NASTĘPUJĄCO:
   □ PEŁNA zdolność do czynności prawnych (pełnoletność, brak własnego
     ubezwłasnowolnienia)
   □ KORZYSTANIE z pełni praw PUBLICZNYCH
-  □ NIEPOSZLAKOWANA opinia
-  □ STAN ZDROWIA pozwalający na pełnienie funkcji
+  □ BRAK prawdopodobieństwa, że nie wywiąże się należycie z obowiązków (art. 148 § 2 KRO);
+    odrębnego wymogu „nieposzlakowanej opinii” ani stanu zdrowia ustawa nie stawia
   □ Brak przeszkód z art. 148 KRO (m.in. brak pełnej zdolności, pozbawienie praw publicznych lub
     władzy rodzicielskiej, skazanie za wskazane tam przestępstwa)
 
@@ -164,7 +165,8 @@ krewnych gotowych się podjąć) — mechanizm działa NASTĘPUJĄCO:
   ich nie ma — ze ŚRODKÓW PUBLICZNYCH na podstawie przepisów o pomocy społecznej (§ 3)
 
 □ CZY MOŻNA ODMÓWIĆ? Osoba USTANOWIONA przez sąd opiekunem ma obowiązek objąć opiekę; z ważnych
-  powodów sąd może z niego ZWOLNIĆ (art. 152 KRO). Pracodawca (ośrodek) nie może sam narzucić
+  powodów sąd może z niego ZWOLNIĆ (art. 152 KRO). ⛔ TERMIN: wniosek o zwolnienie w ciągu TYGODNIA od
+  doręczenia postanowienia (art. 592 KPC); za uchylanie się od objęcia opieki grozi grzywna (art. 598 § 1 KPC). Pracodawca (ośrodek) nie może sam narzucić
   pracownikowi funkcji opiekuna — ustanawia ją wyłącznie sąd opiekuńczy.
 
 □ NADZÓR: praca opiekuna prawnego osoby CAŁKOWICIE ubezwłasnowolnionej
@@ -202,7 +204,7 @@ funkcjonowanie → droga proceduralna:
   przedstawicielstwa ustawowego, lecz UŁATWIENIE załatwiania spraw
   wobec trudności FAKTYCZNYCH wynikających z niepełnosprawności
 □ Osoba objęta tą kuratelą ZACHOWUJE PEŁNĄ zdolność do czynności
-  prawnych — kurator jedynie WSPIERA, nie ZASTĘPUJE
+  prawnych — kurator WSPIERA, a reprezentuje tylko, gdy sąd tak postanowi (§ 1¹)
 □ Brzmienie od 15.02.2024 (Dz.U. 2023 poz. 1606; t.j. KRO 2026/236):
   → przesłanka: pełnoletnia osoba niepełnosprawna „potrzebuje wsparcia”
     w prowadzeniu wszelkich spraw, spraw określonego rodzaju albo określonej

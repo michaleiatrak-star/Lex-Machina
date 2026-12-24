@@ -84,7 +84,9 @@ SKO NIE może orzec na niekorzyść strony odwołującej się
 
 ```
 □ Utrzymanie decyzji w mocy (oddalenie odwołania)
-□ Uchylenie decyzji i orzeczenie co do istoty (SKO rozstrzyga merytorycznie)
+□ Uchylenie decyzji i orzeczenie co do istoty (SKO rozstrzyga merytorycznie; w sprawach
+  podatkowych tylko, gdy przepisy nie pozostawiają rozstrzygnięcia uznaniu organu
+  I instancji, inaczej SKO ogranicza się do uchylenia: art. 233 § 3 OP)
 □ Uchylenie decyzji i przekazanie do ponownego rozpatrzenia
   → Naruszenie przepisów postępowania + konieczny do wyjaśnienia zakres sprawy istotny dla rozstrzygnięcia (art. 138 § 2 KPA)
 □ Uchylenie decyzji i umorzenie postępowania I instancji w całości albo w części (art. 138 § 1 pkt 2 KPA)

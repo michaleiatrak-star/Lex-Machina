@@ -63,7 +63,8 @@ DZIAŁ III: Kuratela (178-184)
 ⭐⭐⭐ ART. 149 — HIERARCHIA wyboru OPIEKUNA (⭐ WAŻNA, PRAKTYCZNA
   kolejność):
   1) §1: PRZEDE WSZYSTKIM osoba WSKAZANA przez OJCA lub MATKĘ,
-     JEŻELI nie byli POZBAWIENI władzy rodzicielskiej
+     JEŻELI nie byli POZBAWIENI władzy rodzicielskiej, a dobro
+     dziecka nie stoi temu na przeszkodzie
   2) §2: W BRAKU takiej wskazanej OSOBY — opiekun POWINIEN być
      ustanowiony SPOŚRÓD krewnych LUB innych osób BLISKICH
      pozostającego POD opieką albo JEGO rodziców
@@ -239,7 +240,11 @@ lexlege.pl, infor.pl, prawo-porady.pl), Rząd 2B:
   przy MAŁOLETNIM nacisk na WYCHOWANIE; przy UBEZWŁASNOWOLNIONYM
   nacisk na WŁAŚCIWE LECZENIE i zabezpieczenie interesów (w tym,
   na podstawie ustawy o ochronie zdrowia psychicznego, możliwość
-  umieszczenia w zakładzie leczniczym za pisemną zgodą opiekuna)
+  przyjęcia do szpitala psychiatrycznego za pisemną zgodą opiekuna — ⛔ ale
+  opiekun wyraża ją za ZGODĄ SĄDU OPIEKUŃCZEGO (w nagłym wypadku sąd może być
+  po przyjęciu), a podopieczny zdolny do wyrażenia zgody też musi się zgodzić;
+  przy sprzecznych oświadczeniach decyduje sąd — art. 22 ust. 3-5 ustawy
+  o ochronie zdrowia psychicznego; DPS: zezwolenie sądu, art. 38 ust. 3-4)
 
 ⭐⭐⭐ ART. 176 — HIERARCHIA WYBORU OPIEKUNA dla ubezwłasnowolnionego
   całkowicie (⚠️ NIE MYLIĆ z pełnym, osobnym opracowaniem TEJ SAMEJ
@@ -257,8 +262,8 @@ lexlege.pl, infor.pl, prawo-porady.pl), Rząd 2B:
   przyczyny:
   1) UCHYLENIE ubezwłasnowolnienia (osoba odzyskuje pełną zdolność)
   2) ZMIANA ubezwłasnowolnienia CAŁKOWITEGO na CZĘŚCIOWE (⭐ wtedy
-     opieka PRZEKSZTAŁCA się w KURATELĘ dla osoby częściowo
-     ubezwłasnowolnionej — patrz Dział III, art. 181 wyżej)
+     opieka USTAJE, a dla osoby częściowo ubezwłasnowolnionej sąd
+     USTANAWIA KURATELĘ — art. 16 § 2 KC, patrz Dział III, art. 181 niżej)
 ```
 
 ---
@@ -274,9 +279,9 @@ lexlege.pl, infor.pl, prawo-porady.pl), Rząd 2B:
   modyfikacjami
 
 ⭐ ART. 178 §1: kuratora USTANAWIA się W wypadkach PRZEWIDZIANYCH
-  W ustawie (⭐ KATALOG otwarty — RÓŻNE przepisy KRO/KC/KPC
-  PRZEWIDUJĄ różne SYTUACJE wymagające kuratora, WYLICZONE
-  szczegółowo W kolejnych ARTYKUŁACH poniżej)
+  W ustawie (⭐ TYLKO gdy przewiduje to przepis; podstawy są
+  ROZPROSZONE w KRO/KC/KPC i innych ustawach — artykuły poniżej
+  to jedynie część z nich)
 
 ⭐ ART. 179: WYNAGRODZENIE za sprawowanie KURATELI — organ
   PAŃSTWOWY, KTÓRY ustanowił KURATORA, PRZYZNA mu NA żądanie

@@ -106,8 +106,9 @@ wojewódzkie Gdańsk/Szczecin/Warszawa, legalhr.pl), Rząd 1/2B.
   WPŁYWU do urzędu
 
 ⭐⭐ WYJĄTKI — sprawy NADAL wymagające formy PAPIEROWEJ (⭐ MYLĄCE:
-  użycie portalu MOS do TYCH spraw też jest błędem, skutkuje TĄ SAMĄ
-  sankcją pozostawienia bez rozpoznania):
+  użycie portalu MOS do TYCH spraw też jest błędem; sankcję
+  pozostawienia bez rozpoznania art. 106c ust. 5 wiąże jednak tylko z
+  wnioskiem złożonym inaczej niż przez MOS):
   - przeniesienie wewnątrz przedsiębiorstwa (ICT): zezwolenie z art. 139a
     ust. 1 i mobilność długoterminowa z art. 139o ust. 1 (art. 106k)
   - wniosek o ZMIANĘ zezwolenia na pobyt czasowy i pracę, np. przy zmianie
@@ -119,7 +120,9 @@ wojewódzkie Gdańsk/Szczecin/Warszawa, legalhr.pl), Rząd 1/2B.
     POZA Polską
 
 ⭐⭐ ODRĘBNA ŚCIEŻKA — karta pobytu CUKR ("Poprzednio posiadacz ochrony
-  czasowej", dla byłych beneficjentów ochrony czasowej z Ukrainy,
+  czasowej", dla obywatela Ukrainy, który ma status UKR w dniu wniosku,
+  miał go 4.06.2025 i nieprzerwanie przez co najmniej 365 dni — art. 42c
+  specustawy, t.j. Dz.U. 2026 poz. 1293,
   powiązanie z ustawą wygaszającą z 23.01.2026, Aneks A niżej):
   składanie wniosków MOŻLIWE od **4 MAJA 2026 R.** (osobna data niż
   start MOS). ⭐ Brak odbioru karty w ciągu 60 DNI → BEZPOWROTNE
@@ -222,7 +225,7 @@ Praca: z zezwoleniem lub oświadczeniem, gdy wizę wydano w celu z art. 3 ust. 3
   nie przy celach 1, 2, 11, 14, 15, 16, 22, 25
 ```
 
-**Wiza krajowa (typ D)** — art. 60 ust. 1 u.c., wyłącznie krajowa dla pkt 9, 13–13b, 18a–22:
+**Wiza krajowa (typ D)** — art. 60 ust. 1 u.c., wyłącznie krajowa dla pkt 9, 13–13b, 18a–21:
 ```
 Okres: do 1 roku; przedłużalna jednokrotnie (art. 59 ust. 3, art. 84 ust. 2; przesłanki — art. 82 u.c.)
 Wydaje: konsul; minister właściwy do spraw zagranicznych w przypadkach z art. 66 ust. 1a i 4 u.c.
@@ -262,7 +265,7 @@ CELE wizy krajowej D (art. 60 ust. 1) z adnotacją w polu "uwagi":
   pkt 19a — rodzina osoby z pobytem stałym na Karcie Polaka — TYLKO WIZA KRAJOWA D
   pkt 20  — uprawnienia z Karty Polaka — TYLKO WIZA KRAJOWA D
   pkt 21  — repatriacja — TYLKO WIZA KRAJOWA D
-  pkt 22  — korzystanie z ochrony czasowej — TYLKO WIZA KRAJOWA D
+  pkt 22  — UCHYLONY od 5.03.2026 (Dz.U. 2026 poz. 203, art. 12); wizy w celu korzystania z ochrony czasowej już się nie wydaje
   pkt 23  — względy humanitarne / interes państwa / zobowiązania międzynar.
   pkt 24  — realizacja zezwolenia na pobyt w celu łączenia rodzin
   pkt 24a — realizacja zezwolenia ICT (przeniesienie wewnątrz przedsiębiorstwa)
@@ -279,7 +282,7 @@ WAŻNE: wizy wydane w celach 1, 2, 11, 14, 15, 16, 22 i 25 (art. 3 ust. 3 pkt 1 
 |---|---|---|---|---|
 | Pobyt czasowy — ogólny | art. 98 u.c. | do 3 lat | wg celu zezwolenia | udokumentowany cel pobytu |
 | Pobyt czasowy + praca (jednolite) | art. 114 u.c. | do 3 lat | TAK (u wskazanego pracodawcy) | wniosek składa cudzoziemiec (podmiot powierzający pracę wypełnia załącznik); zmiana pracodawcy — wniosek o zmianę zezwolenia (art. 120 u.c.) |
-| Pobyt czasowy — nauka (studia) | art. 144 u.c. | pierwsze: 15 miesięcy (programy mobilności: 2 lata; szkoła doktorska: 2 lata i 6 miesięcy); kolejne: okres studiów + 3 miesiące, max 3 lata (art. 145) | TAK bez ogranicz. (art. 3 ust. 1 pkt 14 UPPC) | zaświadczenie z uczelni; reforma wizowa Dz.U. 2025 poz. 622 |
+| Pobyt czasowy — nauka (studia) | art. 144 u.c. | pierwsze: 15 miesięcy (programy mobilności: 2 lata; szkoła doktorska: 2 lata i 6 miesięcy); kolejne: okres studiów + 3 miesiące, max 3 lata, a dla doktorantów + 6 miesięcy (art. 145) | TAK bez ogranicz. (art. 3 ust. 1 pkt 14 UPPC) | zaświadczenie z uczelni; reforma wizowa Dz.U. 2025 poz. 622 |
 | Pobyt czasowy — badania naukowe | art. 151, 153 u.c. (mobilność długoterminowa naukowca — art. 151b) | do 3 lat | TAK (pełny dostęp, art. 3 ust. 1 pkt 14 UPPC) | umowa o przyjęciu z instytucją badawczą |
 | Pobyt czasowy — Niebieska Karta UE | art. 127 u.c. | do 3 lat | TAK (pełny dostęp rynku pracy od 01.06.2025) | studia wyższe LUB 5 lat dośw. (zawody z wykazu z art. 138a: 3 lata w ostatnich 7); wynagrodzenie ≥ 150% przeciętnego z roku poprzedzającego wniosek (13 355,34 zł brutto/mies. dla wniosków z 2026 r.) |
 | Pobyt czasowy — ICT (przeniesienie wewnątrz przedsiębiorstwa) | art. 139a u.c. | do 3 lat; staż — do 1 roku (art. 139c) | TAK (jednostka przyjmująca) | pracodawca macierzysty poza UE; kadra kierownicza / specjalista / stażysta; to samo przedsiębiorstwo lub grupa; wniosek składa jednostka przyjmująca, a cudzoziemiec przy pierwszym zezwoleniu nie może przebywać w RP (art. 139e) |
@@ -316,10 +319,10 @@ PODSTAWY WYDALENIA (art. 302 u.c. — weryfikuj w ELI (RZĄD 1)):
   → Z decyzją łączy się zakaz ponownego wjazdu: od 6 miesięcy do 10 lat (art. 318–319 u.c.)
 
 OCHRONA PRZED WYDALENIEM:
-  □ Małżeństwo z obywatelem PL albo z posiadaczem pobytu stałego lub rezydenta UE (art. 303 ust. 1 pkt 4)
+  □ Małżeństwo z obywatelem PL albo z posiadaczem pobytu stałego lub rezydenta UE (art. 303 ust. 1 pkt 4; nie chroni przy względach bezpieczeństwa ani przy małżeństwie dla obejścia przepisów)
   □ Status uchodźcy / ochrona uzupełniająca / zgoda humanitarna lub tolerowana / pobyt stały (art. 303 ust. 1 pkt 1, 2, 6)
   □ Życie rodzinne lub prywatne, prawa dziecka → zgoda na pobyt ze względów humanitarnych (art. 348 pkt 2, 3)
-  □ Trwające postępowanie o ochronę międzynarodową lub zgodę humanitarną — decyzji nie wykonuje się (art. 330)
+  □ Trwające postępowanie o ochronę międzynarodową lub zgodę humanitarną — decyzji nie wykonuje się (art. 330 ust. 1; wyjątek: kolejny wniosek o ochronę międzynarodową złożony w warunkach z ust. 2)
   □ Długoletni legalny pobyt + silne więzi z PL (ETPC art. 8 EKPC)
   □ Małoletni bez opieki — szczególna ochrona
 
@@ -488,7 +491,7 @@ web_search: "ustawa praca cudzoziemców Dz.U. 2025 poz. 621 elektronizacja isap"
 
 ## ŹRÓDŁA ONLINE
 
-- Ustawa o cudzoziemcach: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251079
+- Ustawa o cudzoziemcach: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001079
 - Ustawa o pracy cudzoziemców: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000621
 - Urząd ds. Cudzoziemców: https://udsc.gov.pl
 - praca.gov.pl: https://praca.gov.pl
@@ -682,14 +685,15 @@ Art. 52 § 3 PPSA (Dz.U. 2026 poz. 143, ELI 2026-12-03):
 ## ANEKS C — PO DECYZJI SZUSC — TERMIN WYJAZDU
 
 ```
-Po ostatecznej decyzji odmawiającej pobytu:
+Po ostatecznej decyzji odmawiającej pobytu (po upływie maksymalnego okresu ochrony czasowej — także 30 dni, art. 299 ust. 6a u.c.):
   → Cudzoziemiec ma obowiązek opuszczenia RP w terminie 30 dni od dnia,
     gdy decyzja stała się ostateczna, a przy decyzji SZUSC — od jej DORĘCZENIA
     (art. 299 ust. 6 pkt 1 u.c.); pobyt w tym czasie jest legalny, chyba że wniosek
     złożono po terminie (ust. 7) albo wcześniej wszczęto sprawę o powrót (ust. 8a)
 Po decyzji o ZOBOWIĄZANIU DO POWROTU:
-  → termin dobrowolnego wyjazdu z decyzji: 8–30 dni od doręczenia; można go nie
-    określić przy ryzyku ucieczki lub zagrożeniu bezpieczeństwa (art. 315 u.c.)
+  → termin dobrowolnego wyjazdu z decyzji: 8–30 dni od doręczenia; nie
+    określa się go przy prawdopodobieństwie ucieczki lub zagrożeniu bezpieczeństwa
+    (art. 315 ust. 2 u.c.; w drugim przypadku decyzja jest natychmiast wykonalna — ust. 5)
   → Nieopuszczenie = podstawa do deportacji przymusowej
 
 Środki ochronne podczas postępowania WSA:

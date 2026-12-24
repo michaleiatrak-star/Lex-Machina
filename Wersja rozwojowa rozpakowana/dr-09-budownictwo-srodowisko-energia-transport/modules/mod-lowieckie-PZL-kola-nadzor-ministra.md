@@ -66,7 +66,7 @@ i likwidacja koła (pkt 12).
 | Reżim | Podstawa | Tryb |
 |---|---|---|
 | **sankcje porządkowe** statutowe | art. 32 ust. 4 pkt 11 | wewnątrzorganizacyjny wg statutu |
-| **kary porządkowe** za selekcję osobniczą | art. 42da | zarząd okręgowy → Zarząd Główny → WSA |
+| **kary porządkowe** za selekcję osobniczą | art. 42da | zarząd okręgowy → Zarząd Główny (14 dni) → WSA (⚠️ **14 dni**, nie 30 z art. 53 § 1 PPSA) |
 | **kary dyscyplinarne** | art. 35c (Rozdz. 6a) | sądy łowieckie → sąd okręgowy (art. 33 ust. 6) |
 
 **Warunki członkostwa osoby fizycznej (ust. 5)** — pięć przesłanek

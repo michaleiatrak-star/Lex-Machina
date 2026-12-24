@@ -55,8 +55,10 @@ nowelizacji obowiązującej OD 1 czerwca 2017 r.)
     podstawie danych, KTÓRYMI już DYSPONUJE organ
   §2: NIE stosuje się art. 81 (⭐ okoliczność faktyczna uznana za
     UDOWODNIONĄ tylko, gdy strona miała możność WYPOWIEDZIEĆ się co DO
-    dowodów); art. 163e NIE wyłącza art. 10 § 1 (wypowiedzenie się PRZED
-    wydaniem decyzji)
+    dowodów); sam art. 163e NIE wyłącza art. 10 § 1, ale w postępowaniu
+    uproszczonym stosuje się przepisy o milczącym załatwieniu sprawy,
+    chyba że przepis szczególny stanowi inaczej (art. 163b § 3), a te
+    wyłączają art. 10 i art. 79a (art. 122d § 1)
 
 ⭐ ART. 163f — UZASADNIENIE uproszczone: uzasadnienie DECYZJI może
   OGRANICZAĆ się do wskazania FAKTÓW uznanych za UDOWODNIONE oraz

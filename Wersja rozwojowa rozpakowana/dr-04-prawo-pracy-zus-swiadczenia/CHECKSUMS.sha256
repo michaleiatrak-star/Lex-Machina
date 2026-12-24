@@ -22,7 +22,7 @@ fe96bcb83a6b5e37d8840f7173e90305e66896c3708973d61651f0aeb9471b71  ./modules/mod-
 0f617e0136a996cb4d85d5cefa4e80b2ebcc34945f887b4b471a1d081e2c29b0  ./modules/mod-KP-prawo-pracy.md
 49394a4a849ffd3b48499c1aa84c6b2bec74a1bd9e8fdaedbe51c002ee30ff6e  ./modules/mod-KRUS-rolnicze-ubezpieczenia.md
 525a12a5db1e0cad2918361d5df404309608c81d845a1abb43431373076a8983  ./modules/mod-ROZP-SKLADKOWE-podstawa-wymiaru.md
-de55b83c76d38c9d9fcc31782f8a3fc8883437f52b3a40d344b3a8bd79c2290c  ./modules/mod-SUS-ZUS-ubezpieczenia-spoleczne.md
+b8b21441819f2ea94f66a5ea788e5c50c0d809c484e2ba0217a1a89e75414fcc  ./modules/mod-SUS-ZUS-ubezpieczenia-spoleczne.md
 841332ee477a4c1cd9ad7735fb2c1c1d55399deba71172c2129c9cb0199cb8e4  ./modules/mod-SUS-current-state-COV.md
 0d863f7c39c1171fe9f67ac61a7b0dcf342d5e8af6a54fb9bd69d86bc58602bb  ./modules/mod-SUS-dzial-2-podleganie-ubezpieczeniom.md
 0e09803e7daf53c8bbe8dd3e8e77311a6f3de8174e51a0b5f735a29cb64ccbb0  ./modules/mod-SUS-uzupelnienie-pokrycia-2026.md
@@ -35,7 +35,7 @@ b556a5f0f39c1d758fd8f0691f2185f00eee2108262d151f01973ebacb4a398a  ./modules/mod-
 3c25a5ff5e5aa550a3996748f96db8aae76ea8adea864e54d84bd6758ae5fb2c  ./modules/mod-umowa-PL-Japonia-zabezpieczenie-spoleczne.md
 b10e4b2a893a4bf77011fa84c7ab2bd95525c95d43df07fa26a3e10b049169fb  ./modules/mod-umowa-PL-UA-zabezpieczenie-spoleczne.md
 b549090a354e01cb5ef28393abc3b5d3e80c9df5c9a25ff0d84eca85b8a63d39  ./modules/mod-ustawa-FUS-renta-niezdolnosc-do-pracy.md
-e45689ab38ad4f15fa22b5d7c203ad41bc2a045443f46833363576307174846b  ./modules/mod-ustawa-PIP-inspekcja-pracy.md
+52095e305447078cdc822013cccff368f6b2292153836d7759baaa65799cd261  ./modules/mod-ustawa-PIP-inspekcja-pracy.md
 4d4cca77701b581a39db59aaf40a411c50ac6584824309c93972f08299a22f95  ./modules/mod-ustawa-ZFSS.md
 8ed23c96eea8119a2606d5ffa5b59e6817818969ef7c770d988a6304199a3e4d  ./modules/mod-ustawa-aktywny-rodzic.md
 d3395d32a543caeb1f025f95bf94a709ea8e6b236703a2400dbe2dbfabe724af  ./modules/mod-ustawa-asystencja-osobista.md
@@ -59,7 +59,7 @@ ac864d87a29af44aa25ea483ea40d9b580d69152e9f0bad1560442eb2b859cb9  ./modules/mod-
 5ae668c50e06ab1d083d139921086ae3003b3e10e2dda61e7202aa6e7eecdbb0  ./modules/mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna.md
 a2f85eeb53fcfa145cb0ed97e663838cfcb234f037aa0e5e1e4e537615b428d4  ./modules/mod-ustawa-zasilkowa-choroba-macierzynstwo.md
 9ade66d3494bc79d02a398e3adf54449a4dd8307b4294382114fe97e8bb7d403  ./modules/mod-ustawa-zasilkowa-current-state-COV.md
-e80484a1d183c7e3c1d504950ac3c7e9e520f0d856f64ec1509c1c3df36e5e45  ./modules/mod-ustawa-zwiazki-zawodowe-spory-zbiorowe.md
+4416fff5ed3800c4064afcaf6b7b3df032866aee5176662ac62afdb94ea3a28f  ./modules/mod-ustawa-zwiazki-zawodowe-spory-zbiorowe.md
 7dcbc8aa40957a5316abe5432cd7b3f66eba6920a2ca96726d9cac4d6f29826e  ./modules/mod-ustawa-zwolnienia-grupowe.md
 414340427fb88ceca20d7d5b9b3d538649b347338c57ab4d7f24c2fc068ffb4f  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 20b5dd9b1d8f8c075c646b3d1371d9728d710d6ddd87d4dcf96e4267f7cd9d08  ./modules/mod-zwolnienia-grupowe-current-state-COV.md

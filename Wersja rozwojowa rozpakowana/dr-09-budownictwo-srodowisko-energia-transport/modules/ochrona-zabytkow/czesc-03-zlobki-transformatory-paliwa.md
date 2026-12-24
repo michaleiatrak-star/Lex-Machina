@@ -24,7 +24,7 @@ typu obiektu z odrębnymi, szczegółowymi wymogami)
   Dz.U. 2019 poz. 72 ([OD 2027-06-01: 2026/1726] § 2a–2d: temperatura w salach), dostępny na isap.sejm.gov.pl; DLA PRZEDSZKOLI: Prawo
   budowlane + rozp. ws. warunków technicznych budynków + rozp. MEN
   ws. bezpieczeństwa i higieny w szkołach/placówkach (31.12.2002)
-  (rozp. WT budynków — stan od 20.09.2026: patrz alert w sekcji 7
+  (rozp. WT budynków — stan od 21.09.2026: patrz alert w sekcji 7
   niżej)
 
 POTRÓJNA KONTROLA PRZED OTWARCIEM (silniejsza niż zwykły obiekt

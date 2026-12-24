@@ -54,7 +54,7 @@ OKRES 2 — PO PRZYJĘCIU spadku:
   odpowiadających WIELKOŚCI ich udziałów spadkowych (roszczenie regresowe)
 □ OD CHWILI DZIAŁU SPADKU — odpowiedzialność PRZESTAJE być solidarna,
   każdy spadkobierca odpowiada JUŻ TYLKO w STOSUNKU DO WIELKOŚCI swojego
-  udziału
+  udziału (gdy są zapisy windykacyjne — w stosunku do wartości przysporzenia, art. 1034² KC)
 □ ZAPISOBIERCA WINDYKACYJNY do działu odpowiada SOLIDARNIE ze spadkobiercami (art. 1034¹ § 1), po
   dziale — proporcjonalnie do przysporzenia (art. 1034²), zawsze tylko do wartości przedmiotu zapisu (art. 1034³)
 ```
@@ -168,7 +168,7 @@ WYJĄTEK — SKARB PAŃSTWA zamiast gminy, gdy:
 ### Kontekst historyczny i praktyczny
 
 ```
-□ PRZED reformą z 14.02.2003 r. — JEDYNYM ostatecznym spadkobiercą był
+□ PRZED reformą (ustawa z 14.02.2003 r., Dz.U. Nr 49 poz. 408, w życie 25.09.2003) — JEDYNYM ostatecznym spadkobiercą był
   wyłącznie SKARB PAŃSTWA (bez udziału gmin) — od 2003 r. wprowadzono
   gminę jako "pierwszeństwo" przed Skarbem Państwa
 □ Rozwiązanie było PRZEDMIOTEM KONTROLI Trybunału Konstytucyjnego —
@@ -402,10 +402,10 @@ SZERSZY niż tylko spadkobierca (⭐ kluczowe dla wierzyciela spadkodawcy):
 ⭐ ZASKARŻALNOŚĆ (art. 637 §4): na postanowienie w przedmiocie
   sporządzenia spisu inwentarza PRZYSŁUGUJE ZAŻALENIE
 
-⚠️ POZOSTAJE OTWARTE (drobne, niski priorytet): dokładne stawki kosztów
-komorniczych za sporządzenie spisu (rozliczane wg taksy komorniczej za
-czynności, nie jednolita opłata sądowa) — jeśli aktywna sprawa tego
-wymaga, sprawdzić aktualne rozporządzenie o kosztach komorniczych.
+⚠️ POZOSTAJE OTWARTE (drobne, niski priorytet): wydatki komornika przy spisie (np. wycena
+biegłego) — ustalić w konkretnej sprawie. OPŁATY są stałe: komornicza od wniosku
+o spis — 400 zł (art. 40 pkt 2 ustawy o kosztach komorniczych, Dz.U. 2024 poz. 377 t.j.),
+sądowa od wniosku o spis — 100 zł (art. 49 ust. 1 pkt 3 UKSC).
 ```
 
 ---

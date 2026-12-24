@@ -20,7 +20,7 @@
 MPPOiP: prawo do życia, zakaz tortur, wolność od niewolnictwa, prawo do sądu,
 wolność myśli/sumienia/wyznania, wolność słowa, prawo do prywatności.
 Komitet Praw Człowieka ONZ (KPCz) — organ traktatowy nadzorujący wykonanie MPPOiP.
-Skargi indywidualne do KPCz: możliwe po wyczerpaniu krajowych środków ochrony i gdy ta sama sprawa nie jest rozpatrywana w innej procedurze międzynarodowej (art. 5 ust. 2 Protokołu). Polska złożyła zastrzeżenie wyłączające także sprawy już rozpatrzone w innej takiej procedurze, np. przez ETPC.
+Skargi indywidualne do KPCz: możliwe po wyczerpaniu krajowych środków ochrony (nie dotyczy nieuzasadnionej zwłoki w ich stosowaniu, art. 5 ust. 2 lit. b) i gdy ta sama sprawa nie jest rozpatrywana w innej procedurze międzynarodowej (art. 5 ust. 2 Protokołu). Polska złożyła zastrzeżenie wyłączające także sprawy już rozpatrzone w innej takiej procedurze, np. przez ETPC.
 
 MPPGSiK: prawo do pracy, godziwego wynagrodzenia, edukacji, zdrowia, opieki społecznej.
 Monitorowanie: Komitet Praw Gospodarczych, Społecznych i Kulturalnych ONZ.

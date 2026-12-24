@@ -106,7 +106,7 @@ web_fetch: https://rzs.ms.gov.pl
 ## Źródła online
 
 - Ustawa o timeshare: https://eli.gov.pl/eli/DU/2011/1370/ogl
-- Ustawa o zastawie rejestrowym: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20182017
+- Ustawa o zastawie rejestrowym: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180002017
 - Rejestr zastawów sądowy: https://rzs.ms.gov.pl
 
 

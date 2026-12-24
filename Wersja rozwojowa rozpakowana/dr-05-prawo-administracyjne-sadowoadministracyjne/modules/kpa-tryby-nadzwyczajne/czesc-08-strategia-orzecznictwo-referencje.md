@@ -90,7 +90,7 @@ web_search: "kary administracyjne miarkowanie art 189d KPA NSA 2025 2026"
 
 ## ŹRÓDŁA ONLINE
 
-- KPA: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251691
+- KPA: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001691
 - PPSA: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000143
 - NSA (orzeczenia): https://orzeczenia.nsa.gov.pl
-- CBOSA: https://cbosa.nsa.gov.pl
+- CBOSA: https://orzeczenia.nsa.gov.pl

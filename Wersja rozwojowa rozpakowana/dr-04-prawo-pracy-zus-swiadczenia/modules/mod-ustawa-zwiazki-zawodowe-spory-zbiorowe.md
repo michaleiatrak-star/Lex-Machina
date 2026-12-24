@@ -176,4 +176,4 @@ Procedura:
 
 ---
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000549 | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251661
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000549 | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001661

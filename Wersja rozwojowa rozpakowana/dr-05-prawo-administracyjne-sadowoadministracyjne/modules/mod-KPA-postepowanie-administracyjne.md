@@ -303,7 +303,7 @@ nieobecne
     wyłączeniu OD udziału w postępowaniu W SPRAWIE wniosku o
     PONOWNE rozpatrzenie sprawy, JEŻELI brał UDZIAŁ w wydaniu
     decyzji OBJĘTEJ wnioskiem (art. 27 §1a KPA; tak też wcześniej uchwała 7 sędziów NSA
-    z 2007 r.; ⚠️ [NIEWERYFIKOWANE] data i sygnatura — sprawdź w CBOSA przed powołaniem)
+    z 22.02.2007, II GPS 2/06; potwierdzone wtórnie: SAOS, I CSK 142/13)
 
 ⭐⭐⭐ KONSEKWENCJE PROCESOWE — KLUCZOWE powiązanie: JEŻELI decyzja
   ZOSTAŁA wydana przez PRACOWNIKA lub ORGAN podlegający WYŁĄCZENIU

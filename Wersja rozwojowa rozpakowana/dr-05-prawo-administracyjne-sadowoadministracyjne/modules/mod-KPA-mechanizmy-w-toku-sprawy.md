@@ -568,7 +568,7 @@ postepowanie-administracyjne.md zawierał TYLKO terminy KONKRETNYCH
   ⭐ WAŻNE zastrzeżenie ORZECZNICZE: nadanie ZA pośrednictwem
     operatora INNEGO niż wyznaczony (np. KURIER prywatny, NIE
     Poczta Polska) — zachowanie TERMINU ocenia się WEDŁUG daty
-    WPŁYWU do organu, NIE według daty NADANIA (NSA 21.09.2017)
+    WPŁYWU do organu, NIE według daty NADANIA (wynika z art. 57 § 5 pkt 2 KPA)
 
 ⭐⭐⭐ ART. 58 — PRZYWRÓCENIE terminu:
   §1: PRZESŁANKA — na PROŚBĘ zainteresowanego, JEŻELI uprawdopodobni,
@@ -617,7 +617,7 @@ Potwierdzone w 7+ zgodnych źródeł, w tym KRZYŻOWO w Rządzie 2
 wyrokiem TK P 1/18, Dz.U. 2019 poz. 2196, co DO art. 57 §5 pkt 2 w
 brzmieniu do 2.07.2019 — obecnego brzmienia NIE dotyczy],
 e-prawnik.pl [×2], dlajurysty.pl) oraz dodatkowo doktryną i
-orzecznictwem (uchwała NSA I OPS 1/11, NSA 21.09.2017, WSA Kielce
+orzecznictwem (uchwała NSA I OPS 1/11, WSA Kielce
 I SA/Ke 670/17 [⚠️ nie znaleziono poza modułem 2026-12-23 (CBOSA
 niedostępna) — sprawdź przed powołaniem], lublinadwokaci.pl).
 ```

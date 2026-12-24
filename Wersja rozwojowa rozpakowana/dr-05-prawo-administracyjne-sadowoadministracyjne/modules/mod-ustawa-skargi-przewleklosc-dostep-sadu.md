@@ -81,7 +81,9 @@ KROK 2: Skarga do WSA na bezczynność / przewlekłość (art. 3 §2 pkt 8 PPSA)
 ```
 WARUNKI (ustawa o skardze na przewlekłość — weryfikuj w ELI (RZĄD 1)):
   □ Postępowanie sądowe (cywilne, karne, sądowoadministracyjne), przygotowawcze (art. 2 ust. 1a) albo
-    egzekucyjne i inne wykonawcze, także prowadzone przez komornika (art. 2 ust. 1–2)
+    egzekucyjne i inne wykonawcze, także prowadzone przez komornika (art. 2 ust. 1–2);
+    NIE wykonawcze karne (art. 1 § 1 KKW), chyba że dotyczą obowiązku naprawienia
+    szkody, zadośćuczynienia lub nawiązki na rzecz pokrzywdzonego (art. 2 ust. 1b)
   □ Nieuzasadniona zwłoka w działaniu sądu, prokuratora albo komornika
   □ Skarga W TOKU postępowania (art. 5 ust. 1); po jego prawomocnym zakończeniu — tylko odszkodowanie
     z art. 417 KC (art. 16)

@@ -140,8 +140,12 @@ reżimów, każdy z WŁASNĄ bazą/rejestrem:
   magazynowe); XVII tylko dla warsztatów rzemieślniczych — patrz sekcja 3 wyżej (Załącznik
   do PrBud)
 □ OCHRONA PRZECIWPOŻAROWA — ekspertyza/uzgodnienie z rzeczoznawcą ds.
-  zabezpieczeń przeciwpożarowych (obowiązkowe dla większych zakładów)
-  → BAZA: rozporządzenia MSWiA ws. ochrony przeciwpożarowej budynków,
+  zabezpieczeń przeciwpożarowych. Uzgodnienie projektu jest obowiązkowe
+  nie tylko dla dużych zakładów: strefa pożarowa PM >1000 m² (lub łącznie
+  >2000 m²) przy obciążeniu ogniowym >500 MJ/m², strefa PM >5000 m² albo
+  ZAGROŻENIE WYBUCHEM niezależnie od powierzchni; także fotowoltaika >50 kW
+  → BAZA: rozp. MSWiA z 5.08.2023, Dz.U. 2023 poz. 1563, § 3 ust. 1
+  (pkt 5, 12) oraz rozporządzenie ws. ochrony przeciwpożarowej budynków;
   nadzór: Państwowa Straż Pożarna
 □ BHP (bezpieczeństwo i higiena pracy) — Kodeks pracy dział X +
   liczne rozporządzenia szczegółowe wg BRANŻY (chemia, spożywcza,
