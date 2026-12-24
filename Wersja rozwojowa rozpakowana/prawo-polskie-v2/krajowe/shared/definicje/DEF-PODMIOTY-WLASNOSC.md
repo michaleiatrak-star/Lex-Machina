@@ -20,7 +20,8 @@
 ```
 OSOBA FIZYCZNA: każdy człowiek od urodzenia do śmierci (art. 8 KC)
   Zdolność prawna: od urodzenia
-  Zdolność do czynności prawnych: pełna po ukończeniu 18 lat (art. 11 KC)
+  Zdolność do czynności prawnych: pełna z chwilą uzyskania pełnoletności (art. 11 KC) — 18 lat
+    albo wcześniej przez zawarcie małżeństwa (art. 10 § 1–2 KC)
   → ELI (RZĄD 1): KC Dz.U. 2026 poz. 795 art. 8–24
 
 OSOBA PRAWNA: Skarb Państwa + jednostki, którym przepisy przyznają osobowość prawną
@@ -66,7 +67,11 @@ ROZSZERZONA OCHRONA: "PRZEDSIĘBIORCA NA PRAWACH KONSUMENTA" (art. 385⁵ KC):
   od 01.01.2021 (ustawa z 31.07.2019 Dz.U. 2019 poz. 1495):
   Osoba fizyczna / CEIDG + umowa bezpośrednio związana z działalnością + 
   NIE ma charakteru zawodowego dla tej osoby
-  → charakter zawodowy oceniany wg kodów PKD w CEIDG
+  → zakres art. 385⁵: tylko art. 385¹–385³ KC (klauzule niedozwolone); rękojmia: art. 556⁴ KC;
+    umowy na odległość, towary i treści cyfrowe: art. 7aa ustawy o prawach konsumenta
+  → gdy charakter umowy nie wynika z jej treści: osoba może złożyć oświadczenie najpóźniej
+    w chwili zawarcia umowy; druga strona nie może uzależnić od niego zawarcia umowy (§ 1¹)
+  → charakter zawodowy oceniany w szczególności wg przedmiotu działalności (kodów PKD) w CEIDG
   → wystawienie faktury "na firmę" ≠ automatyczna utrata ochrony konsumenckiej
   → weryfikuj: KC art. 385⁵ w ELI (RZĄD 1) + web_search "przedsiębiorca prawa konsumenta 2025"
 ```
@@ -85,7 +90,8 @@ DEFINICJA USTAWOWA (art. 46 §1 KC):
   → KC Dz.U. 2026 poz. 795 art. 46
 
 TRZY RODZAJE NIERUCHOMOŚCI:
-  a) Nieruchomość gruntowa: wyodrębniona działka ewidencyjna
+  a) Nieruchomość gruntowa: część powierzchni ziemskiej stanowiąca odrębny przedmiot własności
+     (może obejmować jedną lub więcej działek ewidencyjnych)
   b) Nieruchomość budynkowa: budynek trwale z gruntem związany, odrębna własność
      (wyjątek od zasady superficies solo cedit — np. budynki na użytkowaniu wieczystym)
   c) Nieruchomość lokalowa: lokal mieszkalny / użytkowy z odrębną KW
@@ -95,7 +101,8 @@ RZECZ RUCHOMA: wszystko co nie jest nieruchomością (KC art. 46 a contrario)
   Pieniądze + papiery wartościowe + pojazdy = rzeczy ruchome
 
 CZĘŚĆ SKŁADOWA RZECZY (art. 47 KC):
-  Część połączona z rzeczą w sposób nieprzemijający — dzieli los rzeczy głównej
+  Wszystko, co nie może być odłączone bez uszkodzenia lub istotnej zmiany całości albo przedmiotu
+  odłączonego (§ 2); nie może być odrębnym przedmiotem własności (§ 1)
   (np. okna, drzwi, instalacje w budynku)
   ⚠️ art. 47 §3: przedmioty połączone przemijająco ≠ część składowa
 

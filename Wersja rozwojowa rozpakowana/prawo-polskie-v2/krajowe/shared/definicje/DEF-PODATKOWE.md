@@ -17,7 +17,7 @@
 
 ```
 PRZYCHÓD (art. 11 ust. 1 PIT / art. 12 ust. 1 CIT — weryfikuj w ELI (RZĄD 1)):
-  PIT (art. 11 ust. 1) = "Przychodami są otrzymane lub postawione do dyspozycji podatnika pieniądze
+  PIT (art. 11 ust. 1) = "Przychodami są otrzymane lub postawione do dyspozycji podatnika w roku kalendarzowym pieniądze
   i wartości pieniężne oraz wartość otrzymanych świadczeń w naturze
   i innych nieodpłatnych świadczeń"
   CIT (art. 12 ust. 1; t.j. Dz.U. 2026 poz. 554) = w szczególności OTRZYMANE pieniądze i wartości
@@ -94,21 +94,23 @@ PRZYCHÓD vs DOCHÓD (wyjaśnienie IZ6.nsf/6A0E7E37 — MF):
   Obliczanie podatku: od DOCHODU (nie przychodu) przy zasadach ogólnych
 
 KOSZTY PRZY UMOWIE ZLECENIA I O DZIEŁO:
-  KUP = 20% przychodu pomniejszonego o składki ZUS potrącone przez płatnika
+  KUP = 20% przychodu pomniejszonego o składki na ubezpieczenia SPOŁECZNE potrącone przez płatnika
+    (nie o składkę zdrowotną)
   Podstawa: art. 22 ust. 9 pkt 4 ustawy PIT
   → Weryfikuj aktualne stawki: ELI (RZĄD 1) → PIT Dz.U. 2026 poz. 592 art. 22 (⚠️ zob. korekta wyżej — numer 2024 poz. 226 nieaktualny)
 
 ZALICZKA NA PODATEK:
-  Przy stosunku pracy: pobiera PŁATNIK (pracodawca), art. 31 PIT
+  Przy stosunku pracy: pobiera PŁATNIK (zakład pracy), art. 32 ust. 1 PIT (art. 31 uchylony)
   Przy umowie zlecenia: tylko gdy zleceniodawca jest osobą fizyczną prowadzącą DG,
     osobą prawną lub inną jednostką organizacyjną, art. 41 ust. 1 PIT
-  Termin przekazania: do 20. dnia miesiąca następnego
+  Termin przekazania: do 20. dnia miesiąca następnego (art. 38 ust. 1 i art. 42 ust. 1 PIT)
 
 RYCZAŁT — szczególna sytuacja (IZ4.nsf/1D1D3180 — MF):
   Przy ryczałcie od przychodów ewidencjonowanych: podstawa = PRZYCHÓD (bez KUP)
   → Niemożliwe dokładne ustalenie dochodu
-  → Dla celów świadczeń rodzinnych: dochód deklarowany w oświadczeniu
-  → Próg ochronny: dochód nie niższy niż 6× (podatek + składka zdrowotna)
+  → Dla celów świadczeń rodzinnych: dochód miesięczny = 1/12 dochodu ogłaszanego corocznie
+    w Monitorze Polskim przez ministra właściwego do spraw rodziny (art. 5 ust. 7a ustawy
+    o świadczeniach rodzinnych, Dz.U. 2026 poz. 1240), nie dochód z oświadczenia
 ```
 
 #### H.3.2 Koszty uzyskania — zakłady pracy chronionej (IZ6.nsf/2592F9C1 — MF)
