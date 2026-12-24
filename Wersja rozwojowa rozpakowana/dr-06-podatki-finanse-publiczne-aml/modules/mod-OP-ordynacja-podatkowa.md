@@ -75,7 +75,7 @@ Skarga kasacyjna NSA:              30 dni od doręczenia odpisu wyroku WSA z uza
                                    po oddaleniu skargi uzasadnienie tylko na wniosek złożony w 7 dni (art. 141 § 2)
 Korekta deklaracji:                zawieszona po wszczęciu postępowania/kontroli (art. 81b Op)
 Wniosek o interpretację indyw.:    3 miesiące na wydanie (art. 14d Op)
-Czynny żal (KKS):                  PRZED wszczęciem postępowania przez organ
+Czynny żal (KKS):                  ZANIM organ udokumentuje wiadomość o czynie lub rozpocznie czynność zmierzającą do jego ujawnienia (art. 16 § 5 KKS)
 Przedawnienie zobowiązania:        5 lat od końca roku cal. (art. 70 §1 Op)
 ⚠️ Weryfikuj aktualne brzmienie każdego przepisu w ELI (RZĄD 1).
 ```
@@ -477,7 +477,7 @@ INTERPRETACJA OGÓLNA (art. 14a Op):
 OPINIA ZABEZPIECZAJĄCA (art. 119w Op):
   Wniosek do Szefa KAS
   Chroni przed zastosowaniem GAAR do opisanej transakcji
-  Termin: 6 miesięcy od otrzymania wniosku (art. 119zb § 1); w sprawach złożonych przedłużenie do 9 miesięcy (§ 3)
+  Termin: 6 miesięcy od otrzymania wniosku (art. 119zb § 1); w sprawach złożonych przedłużenie o najwyżej 9 miesięcy, łącznie do 15 (§ 3)
   Opłata: 20 000 zł, w 7 dni; przy wspólnym wniosku +5000 zł od piątego zainteresowanego (art. 119zc § 1)
 ```
 
@@ -732,10 +732,10 @@ LEGALNOŚCI (dodano 2026-07-30, na żądanie użytkownika)
      między księgami a dokumentacją źródłową, NIETYPOWE transakcje
      na KONIEC okresu sprawozdawczego
   5) ZANIŻANIE OBROTÓW — zgłaszanie niższej sprzedaży niż rzeczywista
-     (typowy mechanizm w branżach z dużym obrotem gotówkowym) — SN
-     WPROST wskazał (analiza NSA): systematyczne zaniżanie wartości
-     sprzedaży z przedstawianiem organom FAŁSZYWYCH danych to NIE
-     TYLKO oszustwo podatkowe, ale PRZESTĘPSTWO SKARBOWE
+     (typowy mechanizm w branżach z dużym obrotem gotówkowym);
+     podanie nieprawdy w deklaracji i narażenie podatku na uszczuplenie
+     to OSZUSTWO PODATKOWE z art. 56 KKS (przestępstwo skarbowe, a poniżej
+     ustawowego progu wykroczenie — § 3)
 
 ⚠️ ODPOWIEDZIALNOŚĆ OSOBISTA — NIE TYLKO SPRAWCA BEZPOŚREDNI: nawet
   osoby, które JEDYNIE ZATWIERDZAJĄ zmanipulowane dane BEZ podjęcia
@@ -839,7 +839,7 @@ Organ podatkowy może zabezpieczyć zobowiązanie przed terminem płatności (§
 postępowania lub kontroli — przed decyzją ustalającą, określającą albo co do zwrotu (§ 2):
   → Gdy zachodzi uzasadniona obawa, że zobowiązanie nie zostanie wykonane
   → Formy: zajęcie rachunku i innych praw, hipoteka przymusowa (art. 164 upea) ALBO na wniosek
-    strony gwarancja, poręczenie banku, weksel, depozyt i in. (art. 33d § 2)
+    strony gwarancja, poręczenie banku, weksel z poręczeniem wekslowym banku, depozyt i in. (art. 33d § 2)
   → Zawiesza przedawnienie (art. 70 § 6 pkt 4); decyzja wygasa z doręczeniem decyzji określającej
     albo 14 dni po doręczeniu ustalającej (art. 33a)
   ⚠️ Weryfikuj przesłanki i tryb w aktualnym art. 33 Op w ELI (RZĄD 1)

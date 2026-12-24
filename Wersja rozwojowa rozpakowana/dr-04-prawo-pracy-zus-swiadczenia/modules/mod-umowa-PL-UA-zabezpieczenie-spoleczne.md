@@ -275,7 +275,7 @@ ust. 5  Przy stosowaniu art. 7 do osób delegowanych przed wejściem Umowy w ży
 □ Czy prawo powstaje bez sumowania (art. 15)? Jeśli tak — brak proporcji z art. 16
 □ Okresy ubezpieczenia: czy się POKRYWAJĄ (art. 12 ust. 1)? Czy jakiś okres < 12 miesięcy (art. 13)?
 □ Czy był okres w państwie trzecim związanym umową z obiema Stronami (art. 12 ust. 3)?
-□ Delegowanie: 24 miesiące, przedłużenie do 36 TYLKO za zgodą drugiej Strony (art. 7 ust. 1);
+□ Delegowanie: 24 miesiące, przedłużenie o kolejny okres do 36 miesięcy TYLKO za zgodą drugiej Strony (art. 7 ust. 1);
   samozatrudnienie — 24 miesiące bez przedłużenia (ust. 2)
 □ Termin odwołania — art. 24: złożenie u organu jednej Strony zachowuje termin u drugiej
 □ Czy organ żąda legalizacji/uwierzytelnienia dokumentów? art. 23 ust. 2 — nie wolno

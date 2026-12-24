@@ -83,10 +83,13 @@ Mandat karny (art. 96 KPW): naruszenia z art. 92f ust. 1 i zał. nr 1 ustawy
 ### Kategorie dróg i zarządcy
 
 ```
-Drogi krajowe:      GDDKiA + autostrady/ekspresowe (zarząd ministerialny)
-Drogi województwa:  Zarząd Dróg Wojewódzkich
-Drogi powiatowe:    Zarząd Dróg Powiatowych / Starosta
-Drogi gminne:       Wójt / Burmistrz / Prezydent
+Drogi krajowe (w tym autostrady/ekspresowe): Generalny Dyrektor Dróg Krajowych i Autostrad
+Drogi wojewódzkie:  zarząd województwa
+Drogi powiatowe:    zarząd powiatu
+Drogi gminne:       wójt / burmistrz / prezydent miasta
+(art. 19 ust. 2; ZDW i ZDP to jednostki pomocnicze zarządcy, art. 21)
+Miasto na prawach powiatu: prezydent miasta — wszystkie drogi publiczne oprócz
+  autostrad i dróg ekspresowych (art. 19 ust. 5)
 ```
 
 ⭐ Mechanizm SPECUSTAWY DROGOWEJ (ZRID — Zezwolenie na Realizację
@@ -108,7 +111,8 @@ Odpowiedzialność zarządcy za szkodę z nieutrzymania drogi:
   → Przedawnienie: 3 lata od dowiedzenia się o szkodzie (art. 442¹ § 1 KC), nie dłużej niż 10 lat od zdarzenia
     — ⛔ WYJĄTEK: przy szkodzie na osobie (obrażenia) granica 10 lat nie obowiązuje (§ 3);
     przestępstwo — 20 lat (§ 2). ✅ [VER] RZĄD 1 2026-09-16f (KC `Dz.U. 2026 poz. 795`)
-  → Pozew do sądu cywilnego właściwego dla siedziby zarządcy
+  → Pozew do sądu cywilnego: właściwego dla pozwanego (art. 27–30 KPC) albo, do wyboru,
+    sądu miejsca zdarzenia wywołującego szkodę (art. 35 KPC)
 ```
 
 ---
@@ -248,7 +252,8 @@ Wjazd (art. 39 ust. 1): pojazdy elektryczne, wodorowe, na gaz ziemny oraz
 Zwolnienia ustawowe: ust. 2 (m.in. służby, autobusy zeroemisyjne i szkolne)
 Opłaty: uchwała może dopuścić wjazd innych pojazdów za opłatą tylko przez
   maks. 3 lata od ustanowienia strefy (ust. 5)
-Obowiązek utworzenia strefy przy przekroczeniu norm: ust. 3a
+Obowiązek utworzenia strefy: miasto powyżej 100 000 mieszkańców przy przekroczeniu
+  poziomu dopuszczalnego dwutlenku azotu (ust. 3a)
 ```
 
 ### Infrastruktura ładowania — AFIR
@@ -256,7 +261,9 @@ Obowiązek utworzenia strefy przy przekroczeniu norm: ust. 3a
 ```
 Rozp. UE 2023/1804 (AFIR): sieci ładowania co 60 km wzdłuż sieci TEN-T
 Obowiązek budynków: biurowce i obiekty handlowe → min. % miejsc z LPE (weryfikuj EPBD)
-Operatorzy OC-P: wymagana rejestracja w URE + interoperacyjność
+Operator ogólnodostępnej stacji ładowania: zgłoszenie do rejestru prowadzonego przez
+  Prezesa UDT, najpóźniej w dniu wniosku o badanie techniczne; wymagany numer EIPA
+  lub uznany kod (ustawa o elektromobilności, art. 42 ust. 2, 5, 5a)
 ```
 
 ---
@@ -279,7 +286,10 @@ Operatorzy OC-P: wymagana rejestracja w URE + interoperacyjność
 Armator: właściciel lub użytkownik statku we własnym imieniu i na własny rachunek
 Bandera polska: statek wpisany do rejestru okrętowego (Izba Morska)
 Konosament (bill of lading): dokument przewozu morskiego — papier wartościowy
-Odpowiedzialność armatora: wg Reguł Haga-Wisby (ograniczona do SDR)
+Odpowiedzialność PRZEWOŹNIKA za ładunek: art. 165–167 KM (limit za sztukę lub jednostkę;
+  ograniczenie odpada w wypadkach z art. 167 § 4)
+Ograniczenie odpowiedzialności dłużnika (m.in. armatora) za ROSZCZENIA MORSKIE: odrębna
+  instytucja — art. 97 i n. KM i Konwencja londyńska z 1976 r.
 Przedawnienie (art. 108 KM): konosament — 1 rok od dnia, w którym ładunek wydano
   lub miano wydać (§ 2); umowa przewozu — 2 lata od wymagalności (§ 1); regres
   wobec osoby trzeciej — do 6 miesięcy (§ 3)

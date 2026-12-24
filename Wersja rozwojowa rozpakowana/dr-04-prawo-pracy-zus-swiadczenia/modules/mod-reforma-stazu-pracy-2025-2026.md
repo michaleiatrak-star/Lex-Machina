@@ -54,6 +54,8 @@ stosunek pracy RÓWNIEŻ się liczą, jeśli spełniają przesłanki ustawowe.
   kółek rolniczych (art. 302¹ § 2 pkt 4–5)
 □ Okres z art. 18 ust. 1 Prawa przedsiębiorców (start działalności bez
   ubezpieczeń emerytalnego i rentowych) (art. 302¹ § 4)
+□ NAKŁADANIE SIĘ okresów (także na stosunek pracy): nie sumują się —
+  wlicza się jeden, najkorzystniejszy dla pracownika (art. 302¹ § 10)
 ```
 
 ⚠️ **KRYTERIA (art. 302¹ KP, t.j. 2026/1245):** działalność gospodarcza

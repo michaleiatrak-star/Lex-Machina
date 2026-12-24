@@ -103,7 +103,8 @@ WNIOSEK (art. 46 ust. 3-5):
     wystąpienia szkody; wskazanie RODZAJU uszkodzonej uprawy lub płodu
   □ Termin (ust. 5): „umożliwiający dokonanie szacowania" — dookreśla go
     § 2 ust. 1 rozp. MŚ z 16.04.2019 (Dz.U. 2019 poz. 776): co do zasady 3 DNI
-    od stwierdzenia szkody
+    od stwierdzenia szkody; dziki na łąkach i pastwiskach poza okresem wegetacyjnym —
+    w terminie umożliwiającym szacowanie przed przywróceniem terenu do stanu pierwotnego
 
 DWA ETAPY (ust. 6): OGLĘDZINY → SZACOWANIE OSTATECZNE
 WYJĄTEK — TYLKO SZACOWANIE OSTATECZNE (ust. 7), gdy:

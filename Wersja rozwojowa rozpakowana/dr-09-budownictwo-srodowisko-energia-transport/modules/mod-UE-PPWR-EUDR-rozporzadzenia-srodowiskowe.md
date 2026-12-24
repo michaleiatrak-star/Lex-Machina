@@ -103,7 +103,10 @@ od 12.08.2026.** Ostatnia zmiana ustawy jest o **siedem miesięcy starsza** niż
 data rozpoczęcia stosowania rozporządzenia.
 
 ⚠️ **Co to znaczy praktycznie:** obowiązki z PPWR **wiążą przedsiębiorcę już
-teraz** (sekcja „PIERWSZA RZECZ"), ale brakuje krajowego organu i sankcji —
+teraz** (sekcja „PIERWSZA RZECZ"), z wyjątkiem tych, dla których sam artykuł podaje późniejszą
+datę — m.in. zharmonizowana etykieta (art. 12 ust. 1: 12.08.2028 lub później), klasy zdatności
+do recyklingu (art. 6 ust. 2–3: 1.01.2030 lub później), minimalny recyklat w tworzywach (art. 7
+ust. 1: 1.01.2030 lub później); datę zawsze odczytaj z artykułu, ale brakuje krajowego organu i sankcji —
 luka dotyczy **egzekwowania**, nie obowiązku. ⛔ Nie doradzać, że „skoro nie ma
 przepisów krajowych, to nie trzeba stosować".
 
@@ -137,6 +140,9 @@ Odczyt art. 38 z **wersji skonsolidowanej na 26.12.2025**:
 ⛔ **Wyjątek dla małych podmiotów NIE obejmuje produktów objętych załącznikiem
 do rozporządzenia (UE) nr 995/2010** — dla nich obowiązuje data podstawowa.
 
+⚠️ EUDR nie stosuje się do odnośnych produktów wyprodukowanych przed 29.06.2023 r. (art. 1 ust. 2);
+wyjątek dla drewna wprowadzanego do obrotu od 31.12.2029 r. — art. 37 ust. 3.
+
 ⚠️ Rozporządzenie 995/2010 traci moc 30.12.2026 r., ale do **31 grudnia 2029 r.** stosuje się
 do drewna i produktów z drewna wyprodukowanych przed 29.06.2023 r. i wprowadzonych do
 obrotu od 30.12.2026 r. (art. 37 ust. 2 EUDR).
@@ -164,7 +170,8 @@ skonsolidowanych.
 Rozporządzenie obejmuje **odnośne towary i produkty** wymienione w **załączniku I**,
 sklasyfikowane wg Nomenklatury scalonej (rozporządzenie EWG nr 2658/87).
 Załącznik I zmieniony rozporządzeniem delegowanym (UE) 2026/2102 (konsolidacja 18.09.2026);
-część nowych pozycji stosuje się dopiero od 30.12.2027 r.
+część nowych pozycji stosuje się dopiero od 30.12.2027 r.; skreślono m.in. skóry i skórki
+bydlęce (CN 4101, 4104, 4107), a poza zakresem są próbki i produkty do badań (przypis 5).
 ⛔ Kwalifikacja idzie po **kodzie CN**, nie po nazwie handlowej — przy sprawie
 ustalić kod, a nie opis produktu.
 
@@ -188,9 +195,9 @@ ustawy o lasach, o Inspekcji Ochrony Środowiska albo do ustawy okołobudżetowe
 pod tytułem, który słowa „wylesianie" nie zawiera. Wyszukiwanie po tytule tego
 nie wykryje.
 
-⚠️ Termin ma jeszcze zapas: EUDR stosuje się od **30.12.2026**, więc brak
-ustawy w połowie września 2026 nie jest jeszcze zaległością — jest stanem do
-monitorowania. Przy sprawie sprawdzić ponownie, **bliżej daty**.
+⚠️ EUDR stosuje się od **30.12.2026** bezpośrednio, także bez polskiej ustawy (rozporządzenie UE).
+Ponowne wyszukanie w ELI 2026-12-24: nadal brak aktu z tym słowem w tytule. Organ właściwy i sankcje
+sprawdź przy każdej sprawie na nowo.
 
 ⚠️ Materia sąsiadująca: ustawa o lasach i ochrona przyrody →
 `mod-ustawa-lesna-lowiecka-ochrona-przyrody`, `mod-formy-ochrony-przyrody-obszary-chronione`.

@@ -105,7 +105,11 @@ Właściwy sąd (KPC art. 477⁸): SO w sprawach podlegania, składek, emerytur 
   SR w sprawach o zasiłek chorobowy i o odszkodowanie z tytułu wypadku przy pracy rolniczej (§ 2 pkt 1 i 3)
 Brak decyzji: odwołanie także przy niewydaniu decyzji (art. 36 ust. 3; KPC art. 477⁹ § 4 — po 2 miesiącach)
 Decyzja o podleganiu i składkach jest wykonalna mimo odwołania (art. 36 ust. 4)
-Tryb: KPC art. 477⁸–477¹⁴ — NIE tryb WSA
+Tryb: KPC art. 477⁸–477¹⁴ — NIE tryb WSA (sprawy z art. 36 ust. 1 pkt 1–9 i 12)
+WYJĄTEK — bez odwołania do sądu powszechnego (art. 36 ust. 1 pkt 10–11): ulgi i umorzenie należności (art. 41a),
+  świadczenie w drodze wyjątku (art. 55), przyznanie lub odmowa rodzicielskiego świadczenia uzupełniającego
+  → wniosek do Prezesa KRUS o ponowne rozpatrzenie, potem skarga do WSA (art. 52 ust. 1 w zw. z art. 83 ust. 4
+  ustawy o SUS; RSU — art. 5 ust. 4 ustawy t.j. Dz.U. 2025 poz. 1577)
 ```
 
 ---

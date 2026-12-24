@@ -38,10 +38,16 @@ od 23.10.2027.
 2. **Ustawa szczególna przed KC.** Przepisy KC o umowie przewozu (art. 774–793) stosuje się do przewozu
    w poszczególnych rodzajach transportu „tylko o tyle, o ile przewóz ten nie jest uregulowany odrębnymi
    przepisami” (KC art. 775 — t.j. Dz.U. 2026 poz. 795, ELI DU/2026/795).
+   Przesyłka pocztowa, w tym kurierska, przyjęta przez operatora pocztowego — odrębny reżim: Prawo pocztowe
+   art. 87–92 (t.j. Dz.U. 2026 poz. 558): limity odszkodowania art. 88, reklamacja do 12 miesięcy od nadania
+   (art. 92 ust. 3), KC tylko uzupełniająco; najpierw ustal, czy umowa jest usługą pocztową, czy przewozem
+   rzeczy innych niż korespondencja na podstawie odrębnych przepisów (art. 2 ust. 2 pkt 2).
 3. **Zakres CMR — test z art. 1 ust. 1.** CMR stosuje się do każdej umowy odpłatnego przewozu drogowego
    towarów pojazdami, gdy miejsce przyjęcia towaru i miejsce przewidziane do dostawy, określone w umowie,
    leżą w dwóch różnych państwach, z których co najmniej jedno jest stroną konwencji — niezależnie od
    miejsca zamieszkania i obywatelstwa stron (CMR, art. 1 ust. 1 — tekst autentyczny, UNTS t. 399, nr 5742).
+   Nie stosuje się (art. 1 ust. 4) do przewozu na podstawie międzynarodowych konwencji pocztowych,
+   przewozu zwłok i przesiedleń (przeprowadzek).
 4. **Klauzule sprzeczne z CMR są nieważne.** Z zastrzeżeniem art. 40 nieważne jest postanowienie, które
    bezpośrednio lub pośrednio odstępuje od konwencji; nieważność nie obejmuje reszty umowy (CMR, art. 41 ust. 1).
 5. Brzmienie i kwoty — zawsze z aktu obowiązującego w chwili miarodajnej (OŚ-GATE): protokoły zmieniły
@@ -88,7 +94,7 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
 | Zakres | art. 1 ust. 1–2 | przewóz odpłatny pojazdami, dwa państwa, co najmniej jedno strona |
 | Odpowiedzialność | art. 17 ust. 1 | za utratę całkowitą lub częściową i uszkodzenie od przyjęcia do dostawy oraz za opóźnienie |
 | Zwolnienia | art. 17 ust. 2 i 4, art. 18 | m.in. wina uprawnionego, jego instrukcje, wada własna towaru, okoliczności, których przewoźnik nie mógł uniknąć — ciężar dowodu na przewoźniku (art. 18 ust. 1); przy szczególnych ryzykach z art. 17 ust. 4 — domniemanie (art. 18 ust. 2) |
-| Wysokość odszkodowania | art. 23 | według wartości towaru w miejscu i czasie przyjęcia do przewozu; górna granica 8,33 SDR za kilogram brakującej masy brutto (art. 23 ust. 3 w brzmieniu Protokołu z 1978 r., Dz.U. 2011 poz. 382) |
+| Wysokość odszkodowania | art. 23 | według wartości towaru w miejscu i czasie przyjęcia do przewozu; górna granica 8,33 SDR za kilogram brakującej masy brutto (art. 23 ust. 3 w brzmieniu Protokołu z 1978 r., Dz.U. 2011 poz. 382); opóźnienie: szkoda udowodniona, najwyżej do kwoty przewoźnego (ust. 5); ponad limit tylko przy deklaracji wartości lub interesu specjalnego (ust. 6, art. 24, 26) |
 | Odsetki | art. 27 ust. 1 | 5% w stosunku rocznym od dnia pisemnej reklamacji albo wszczęcia postępowania |
 | Utrata limitów | art. 29 | umyślne złe postępowanie przewoźnika (wilful misconduct) lub wina, którą prawo sądu orzekającego uznaje za równoważną; także jego pracowników i osób, którymi się posługuje |
 | Opóźnienie — zastrzeżenie | art. 30 ust. 3 | na piśmie w ciągu 21 dni od postawienia towaru do dyspozycji odbiorcy; bez niego brak odszkodowania za opóźnienie |
@@ -107,7 +113,7 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
 | Reklamacja przed pozwem | PrPrzew art. 75 ust. 1–2 | droga sądowa po bezskutecznym wyczerpaniu reklamacji (bezskuteczna: brak zapłaty w 3 miesiące od doręczenia) |
 | Przyjęcie bez zastrzeżeń | PrPrzew art. 76 | wygaśnięcie roszczeń o ubytek lub uszkodzenie, z wyjątkami (m.in. szkoda niewidoczna zgłoszona w 7 dni, wina umyślna lub rażące niedbalstwo przewoźnika) |
 | Przedawnienie | PrPrzew art. 77 | co do zasady rok; zwłoka bez ubytku lub uszkodzenia — 2 miesiące od wydania; początek biegu według ust. 3; reklamacja zawiesza bieg najwyżej na okres przewidziany do jej załatwienia (ust. 4) |
-| Wysokość odszkodowania | PrPrzew art. 80 | odczytaj z t.j. |
+| Wysokość odszkodowania | PrPrzew art. 80, 81, 83 | utrata lub ubytek: art. 80; uszkodzenie: art. 81; zwłoka w przewozie: art. 83, do podwójnej kwoty przewoźnego |
 | KC — zakres | KC art. 774–775 | definicja umowy przewozu; stosowanie, o ile przewóz nie jest uregulowany odrębnie |
 | KC — przewóz osób | KC art. 778 | przedawnienie roku od wykonania przewozu (albo od dnia, kiedy miał być wykonany) |
 | KC — regres między przewoźnikami | KC art. 793 | sześć miesięcy od naprawienia szkody albo wytoczenia powództwa przeciw przewoźnikowi |

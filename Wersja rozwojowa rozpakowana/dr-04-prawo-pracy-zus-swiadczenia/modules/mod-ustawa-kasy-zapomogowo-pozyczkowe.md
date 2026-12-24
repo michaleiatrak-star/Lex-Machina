@@ -33,7 +33,7 @@ source_policy: "RZĄD 1 only"
 - Na wniosek; umowa pożyczki w formie pisemnej, dokumentowej lub elektronicznej (art. 35 ust. 2); pożyczka ponad wysokość wkładu — co najmniej dwóch poręczycieli, w zasadzie nie małżonek (art. 35 ust. 3–4); wypłata na rachunek, na wniosek do rąk własnych (art. 36).
 - Skreślenie dłużnika: potrącenie z wkładu, reszta w ratach; przy skreśleniu na własny wniosek albo za niedopełnienie obowiązków z art. 12 ust. 1 pkt 2 lub 3 zadłużenie jest natychmiast wymagalne (art. 38).
 - Opóźnienie: pisemne wezwanie z terminem, kopia poręczycielom; potem pokrycie z wkładów poręczycieli albo potrącenie z ich wynagrodzenia lub zasiłku (art. 39). Śmierć członka — poręczyciele nie spłacają (art. 40). Umorzenie nieściągalnego zadłużenia z funduszu rezerwowego (art. 41). Reprezentacja KZP w sporze (art. 42).
-- Zapomogi z KZP nie podlegają egzekucji (art. 54: art. 833 § 9 KPC).
+- Zapomogi z KZP nie podlegają egzekucji sądowej ani administracyjnej (art. 54: art. 833 § 9 KPC; art. 55: art. 10 § 7 ustawy o postępowaniu egzekucyjnym w administracji).
 
 ## 5. Likwidacja, rachunkowość, sankcja
 

@@ -93,7 +93,12 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
   ustalone prawo do EMERYTURY LUB RENTY z tytułu niezdolności do
   pracy, LUB SPEŁNIAŁA warunki WYMAGANE do uzyskania jednego z tych
   świadczeń (⭐ nie trzeba było FAKTYCZNIE POBIERAĆ świadczenia —
-  wystarczy SPEŁNIANIE warunków w chwili śmierci)
+  wystarczy SPEŁNIANIE warunków w chwili śmierci); przyjmuje się przy
+  tym, że zmarły był CAŁKOWICIE niezdolny do pracy (ust. 2) — nie odmawiaj
+  z powodu braku orzeczenia, badaj pozostałe warunki renty (staż — art. 57–58).
+  Renta rodzinna przysługuje TAKŻE po osobie pobierającej zasiłek lub
+  świadczenie przedemerytalne albo nauczycielskie świadczenie
+  kompensacyjne (art. 66)
 
 ⭐⭐⭐ ART. 67 §1 — KRĄG UPRAWNIONYCH członków rodziny (⭐ katalog
   zamknięty, cztery kategorie):
@@ -103,7 +108,8 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
      ramach RODZINY ZASTĘPCZEJ lub rodzinnego domu dziecka (⭐
      wyłączenie tej konkretnej kategorii formalnej pieczy zastępczej)
   3) MAŁŻONEK (wdowa/wdowiec)
-  4) RODZICE (⭐ za rodziców UWAŻA SIĘ RÓWNIEŻ ojczyma/macochę oraz
+  4) RODZICE — tylko gdy zmarły bezpośrednio przed śmiercią przyczyniał
+     się do ich utrzymania i spełniają warunki jak wdowa/wdowiec (art. 71) (⭐ za rodziców UWAŻA SIĘ RÓWNIEŻ ojczyma/macochę oraz
      osoby PRZYSPOSABIAJĄCE)
 
 ⭐⭐ ART. 68 — SZCZEGÓŁOWE PRZESŁANKI dla dzieci: (1) do ukończenia 16 lat;

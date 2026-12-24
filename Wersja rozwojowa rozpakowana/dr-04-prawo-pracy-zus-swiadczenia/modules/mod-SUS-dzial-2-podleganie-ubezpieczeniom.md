@@ -34,7 +34,12 @@ Z JAKIEGO tytułu. Zamyka F-72.
     zlecenia lub inną umowę o świadczenie usług, do której stosuje
     się przepisy o zleceniu (pkt 4) — ORAZ osoby z nimi
     WSPÓŁPRACUJĄCE
-  - osobami prowadzącymi POZAROLNICZĄ DZIAŁALNOŚĆ (przedsiębiorcy)
+  - osobami prowadzącymi POZAROLNICZĄ DZIAŁALNOŚĆ (przedsiębiorcy);
+    WYJĄTEK „ulga na start”: przez 6 miesięcy od podjęcia działalności po raz
+    pierwszy albo po co najmniej 60 miesiącach przerwy brak obowiązkowych
+    ubezpieczeń społecznych, o ile nie pracuje się dla byłego pracodawcy w tym
+    samym zakresie; można zrezygnować przez zgłoszenie (art. 8 ust. 6a; art. 18
+    ust. 1–2 Prawa przedsiębiorców, t.j. Dz.U. 2026 poz. 1484)
   - DOKTORANTAMI otrzymującymi stypendium doktoranckie (pkt 7b)
   - MARYNARZAMI (pkt 24), małżonkiem Prezydenta RP (pkt 23), osobami
     na urlopie wychowawczym lub pobierającymi zasiłek macierzyński

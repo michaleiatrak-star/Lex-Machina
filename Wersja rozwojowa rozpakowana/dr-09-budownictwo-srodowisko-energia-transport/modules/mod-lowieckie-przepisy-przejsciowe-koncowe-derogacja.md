@@ -68,7 +68,8 @@ lub rekonstrukcyjną.
 ## 2. ART. 55-57 — PRZEPISY ZMIENIAJĄCE (treść pominięta w tekście jednolitym)
 
 Tekst jednolity **nie odtwarza treści** tych przepisów — w obu źródłach
-figuruje formuła „(zmiany pominięto)". Ustawy zmieniane:
+figuruje formuła „(zmiany pominięto)". Pomija też art. 61 i 62 („(pominięty)"):
+ich treść czytaj z Dz.U. 1995 poz. 713 i Dz.U. 1997 poz. 72 (zmiana art. 61). Ustawy zmieniane:
 
 | Przepis | Ustawa zmieniana | Status ustawy zmienianej |
 |---|---|---|
@@ -278,7 +279,7 @@ Sprawa dotyczy zdarzenia lub statusu SPRZED 17.02.1996?
     ├── Byt / ciągłość koła łowieckiego lub PZŁ
     │   → ⭐ art. 59 ust. 1-2 → dalej mod-lowieckie-PZL-kola-nadzor-ministra
     ├── Status obwodu łowieckiego utworzonego przed cezurą
-    │   → ⭐ art. 60 ust. 1 (staje się obwodem) → mod-lowieckie-obwody-dzierzawa
+    │   → ⭐ art. 60 ust. 1 (staje się obwodem) → mod-lowieckie-obwody-dzierzawa-odszkodowania
     ├── Status ośrodka hodowli zwierzyny (OHZ)
     │   → art. 60 ust. 2 — sprawdź, czy cele dostosowano w ciągu roku;
     │     jeśli nie — obwód NIE stał się OHZ

@@ -18,7 +18,8 @@ Katalog świadczeń rodzinnych (art. 2 u.ś.r.):
 1. Zasiłek rodzinny + dodatki (poród, wielodzietność, kształcenie, rehabilitacja)
 2. Świadczenia opiekuńcze: zasiłek pielęgnacyjny, świadczenie pielęgnacyjne (specjalny zasiłek opiekuńczy — uchylony, tylko prawa zachowane)
 3. Jednorazowa zapomoga z tytułu urodzenia dziecka (becikowe, art. 15b) — 1000 zł; kryterium 1922 zł/os.,
-   wniosek w 12 miesięcy od narodzin, opieka medyczna najpóźniej od 10. tygodnia ciąży
+   wniosek w 12 miesięcy od narodzin (opiekun prawny lub faktyczny, przysposabiający: od objęcia opieką
+   lub przysposobienia, najpóźniej do 18 lat dziecka), opieka medyczna najpóźniej od 10. tygodnia ciąży
 4. Świadczenie rodzicielskie (kosiniakowe — 1000 zł/mies.)
 
 ## Kluczowe kwoty (weryfikuj przed cytowaniem — zmieniają się rokrocznie!)
@@ -26,9 +27,11 @@ Katalog świadczeń rodzinnych (art. 2 u.ś.r.):
 UWAGA: Kwoty świadczeń określa rozporządzenie Rady Ministrów — aktualizuj przez:
 web_search: "świadczenia rodzinne wysokość 2025 2026 rozporządzenie"
 
-Kryterium dochodowe (ogólne): 504 zł/os. (gdy dziecko z orzeczeniem: 583 zł/os.)
+Kryterium dochodowe (ogólne): 674 zł/os. (gdy dziecko z orzeczeniem: 764 zł/os.) od 1.11.2024
+  (rozporządzenie RM, Dz.U. 2024 poz. 1238, § 1 pkt 1–2; 504 i 583 zł w tekście art. 5 to kwoty pierwotne);
+  przekroczenie obniża świadczenia, nie zawsze je wyklucza (art. 5 ust. 3–3c)
 Zasiłek rodzinny:            zależnie od wieku dziecka (95/124/135 zł) — weryfikuj
-Świadczenie pielęgnacyjne:   powiązane z minimalnym wynagrodzeniem — weryfikuj
+Świadczenie pielęgnacyjne:   3386 zł w 2026 r., 3488 zł w 2027 r. (kwotę ogłasza w M.P. minister, nie rozporządzenie RM — art. 17 ust. 3d)
 ```
 
 ## Terminy
@@ -36,11 +39,16 @@ Zasiłek rodzinny:            zależnie od wieku dziecka (95/124/135 zł) — we
 Wniosek: elektronicznie od 1 lipca, papierowo od 1 sierpnia, na nowy okres zasiłkowy (1.11–31.10)
 Decyzja i wypłata (art. 26): wniosek do 31.08 → do 30.11; 1.09–31.10 → do 31.12; 1.11–31.12 → do końca lutego;
   poza tym art. 35 KPA (miesiąc)
+Prawo co do zasady od miesiąca wniosku (art. 24 ust. 2). WSTECZ: wniosek w 3 miesiące od wydania orzeczenia
+  o niepełnosprawności → od miesiąca wniosku o orzeczenie (ust. 2a); świadczenie rodzicielskie — wniosek
+  w 3 miesiące od urodzenia, przysposobienia lub objęcia opieką → od miesiąca tego zdarzenia (ust. 9)
 Odwołanie: 14 dni do SKO (art. 129 KPA)
 ```
 
 ## Organ
-Wójt/burmistrz/prezydent miasta (art. 3 pkt 11, art. 20); kierownik OPS/dyrektor CUS — z upoważnienia
+Wójt/burmistrz/prezydent miasta (art. 3 pkt 11, art. 20); kierownik OPS/dyrektor CUS — z upoważnienia.
+WYJĄTEK — koordynacja UE/EOG/Szwajcaria (np. rodzic pracuje za granicą): decyzję wydaje WOJEWODA (art. 21 ust. 1),
+a odwołanie trafia do ministra właściwego do spraw zabezpieczenia społecznego, nie do SKO (art. 21 ust. 6)
 
 ## Weryfikacja online
 ```
@@ -108,13 +116,20 @@ OD 1.01.2024 r.: opiekun MOŻE JEDNOCZEŚNIE pobierać świadczenie
         ZNACZNIE ograniczoną możliwością samodzielnej egzystencji, ORAZ
     (b) konieczności STAŁEGO WSPÓŁUDZIAŁU opiekuna w procesie LECZENIA,
         REHABILITACJI i EDUKACJI dziecka
-□ WYSOKOŚĆ (2026, ⚠️ zweryfikuj aktualną kwotę): ok. 3287-3386 zł/mies.
+□ WYSOKOŚĆ (2026, ⚠️ zweryfikuj aktualną kwotę): 3386 zł/mies.; od 1.01.2027: 3488 zł/mies.
   (powiązana z minimalnym wynagrodzeniem — waloryzowana wraz z nim)
 □ OPIEKA NAD WIĘCEJ NIŻ JEDNĄ osobą: świadczenie PODWYŻSZA SIĘ o 100%
   na DRUGĄ i KAŻDĄ KOLEJNĄ osobę, nad którą sprawowana jest opieka
+□ UPRAWNIENI (art. 17 ust. 1): matka albo ojciec; inne osoby z obowiązkiem
+  alimentacyjnym i małżonkowie; opiekun faktyczny; rodzina zastępcza,
+  rodzinny dom dziecka i dyrektorzy placówek z pkt 4
+□ NIE PRZYSŁUGUJE m.in., gdy opiekun ma już świadczenie pielęgnacyjne,
+  specjalny zasiłek opiekuńczy lub zasiłek dla opiekuna albo gdy na tę
+  samą osobę ustalono je komuś innemu; gdy podopieczny przebywa w DPS,
+  ZOL lub placówce całodobowej (art. 17 ust. 5)
 □ BRAK KRYTERIUM DOCHODOWEGO — świadczenie NIE JEST uzależnione od
   dochodu rodziny (w przeciwieństwie do niektórych innych świadczeń
-  rodzinnych z kryterium 504/583 zł/os.)
+  rodzinnych z kryterium 674/764 zł/os.)
 ```
 
 ### Zbieg z uchylonym specjalnym zasiłkiem opiekuńczym
@@ -137,10 +152,10 @@ OD 1.01.2024 r.: opiekun MOŻE JEDNOCZEŚNIE pobierać świadczenie
 ⚠️ ODNOTOWANY, NIEUCHWALONY postulat/oczekiwanie środowiska osób
 z niepełnosprawnościami: MOŻLIWOŚĆ ŁĄCZENIA:
   1) świadczenia WSPIERAJĄCEGO (pobiera OSOBA niepełnosprawna — do
-     ok. 4134 zł przy 100 punktach WZON, patrz `mod-ustawa-swiadczenie-
+     4353 zł przy 95–100 punktach WZON (stan 2026), patrz `mod-ustawa-swiadczenie-
      wspierajace-WZON.md`), ORAZ
-  2) świadczenia PIELĘGNACYJNEGO (pobiera OPIEKUN — ok. 3287 zł)
-RAZEM dałoby to łącznie DO OK. 7421 ZŁ MIESIĘCZNIE dla gospodarstwa
+  2) świadczenia PIELĘGNACYJNEGO (pobiera OPIEKUN — 3386 zł w 2026 r.)
+RAZEM dałoby to łącznie DO OK. 7739 ZŁ MIESIĘCZNIE dla gospodarstwa
 domowego — ALE NA DZIEŃ TEJ SESJI (20.07.2026) TA MOŻLIWOŚĆ ŁĄCZENIA
 NIE JEST jeszcze obowiązującym prawem — sprawdź AKTUALNY status przed
 doradzaniem klientowi w oparciu o te liczby.
@@ -165,7 +180,9 @@ doradzaniem klientowi w oparciu o te liczby.
 □ OPIEKA MEDYCZNA najpóźniej od 10. tygodnia ciąży do porodu, potwierdzona
   zaświadczeniem (art. 10 ust. 5–6); nie dotyczy opiekunów prawnych,
   faktycznych i przysposabiających (ust. 7)
-□ TERMIN złożenia wniosku: 12 MIESIĘCY od dnia narodzin dziecka —
+□ TERMIN złożenia wniosku: 12 MIESIĘCY od dnia narodzin dziecka (opiekun
+  prawny lub faktyczny, przysposabiający: od objęcia opieką albo
+  przysposobienia, najpóźniej do 18 lat dziecka; art. 10 ust. 4) —
   TERMIN ZAWITY, po jego upływie prawo WYGASA
 □ ORGAN: gmina (ośrodek pomocy społecznej)
 □ ODWOŁANIE od odmowy: 14 DNI od otrzymania decyzji
@@ -219,8 +236,9 @@ pochodzi z zasad programu (sprawdź w aktualnej edycji programu przed powołanie
 
 Checklist praktyczny:
 □ Czy klient (opiekun) planuje SKORZYSTAĆ z pobytu CAŁODOBOWEGO — jeśli
-  TAK, ZWERYFIKUJ dokładnie, czy łączny czas w TYGODNIU NIE PRZEKROCZY
-  5 DNI, inaczej ryzykuje UTRATĘ świadczenia pielęgnacyjnego
+  TAK, ZWERYFIKUJ dokładnie, czy ośrodek nie jest placówką z art. 17 ust. 5
+  pkt 2 — ustawa nie zna progu 5 dni, więc krótszy pobyt nie daje pewności
+  zachowania świadczenia pielęgnacyjnego
 □ Czy klient złożył wniosek W OKNIE NABORU dla danej edycji — poza tym
   okresem wniosek NIE BĘDZIE przyjęty
 □ Czy klient wykorzystał już limit godzin/dób w BIEŻĄCYM roku

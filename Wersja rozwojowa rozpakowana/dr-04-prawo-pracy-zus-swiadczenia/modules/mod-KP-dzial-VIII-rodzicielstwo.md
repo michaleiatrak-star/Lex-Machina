@@ -220,7 +220,9 @@ do macierzyńskiego/rodzicielskiego/ojcowskiego
   wymiaru czasu pracy (§ 2 — katalog zamknięty)
 
 ⭐⭐ PROCEDURA: wniosek co najmniej 21 dni wcześniej (§ 1; treść: § 3).
-  Pracodawca NIE jest związany wnioskiem: waży potrzeby obu stron (§ 4) i w
+  Pracodawca NIE jest związany wnioskiem (WYJĄTEK: wniosek o pracę zdalną
+  z art. 67¹⁹ § 6, m.in. rodzica dziecka do 4 lat — obowiązek uwzględnienia,
+  chyba że organizacja lub rodzaj pracy to uniemożliwia): waży potrzeby obu stron (§ 4) i w
   7 dni zawiadamia o uwzględnieniu, przyczynie odmowy albo innym terminie
   (§ 5). Złożenie wniosku nie może uzasadniać wypowiedzenia ani rozwiązania
   bez wypowiedzenia; inny powód udowadnia pracodawca (§ 7–8)
@@ -234,7 +236,7 @@ do macierzyńskiego/rodzicielskiego/ojcowskiego
 |---|---|
 | Urlopy Z Działu VIII (ich długość, warunki, ochrona) | **TEN moduł** |
 | Świadczenie pieniężne "Aktywny Rodzic" (dopłata ZUS/gminna, NIEZALEŻNA od urlopu) | `mod-ustawa-aktywny-rodzic.md` — ⚠️ TO NIE JEST to samo co urlopy z Działu VIII; poprzednie odesłanie w mod-KP-dzial-VII było BŁĘDNE |
-| Zasiłek macierzyński jako świadczenie z ubezpieczenia społecznego (ustawa zasiłkowa) | `mod-SUS-ZUS-ubezpieczenia-spoleczne.md`, `mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc.md` |
+| Zasiłek macierzyński jako świadczenie z ubezpieczenia społecznego (ustawa zasiłkowa) | `mod-ustawa-zasilkowa-choroba-macierzynstwo.md`, `mod-SUS-ZUS-ubezpieczenia-spoleczne.md`, `mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc.md` |
 | Urlopy WYPOCZYNKOWE (Dział VII) | `mod-KP-dzial-VII-urlopy-pracownicze.md` — NIE duplikować |
 | Ochrona przed zwolnieniem w ciąży i w związku z urlopem macierzyńskim, uzupełniającym, ojcowskim, rodzicielskim (art. 177) | poza zakresem tego modułu — sprawdź `mod-KP-prawo-pracy.md` |
 

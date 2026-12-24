@@ -274,7 +274,9 @@ VAT — dotąd TYLKO przelotna wzmianka wewnątrz innej sekcji)
   próg JEST wspominany
 
 ⭐⭐⭐ PODSTAWOWA ZASADA (art. 113 ust. 1): ZWALNIA SIĘ od podatku
-  sprzedaż DOKONYWANĄ przez PODATNIKÓW, U KTÓRYCH wartość SPRZEDAŻY
+  sprzedaż DOKONYWANĄ przez PODATNIKÓW Z SIEDZIBĄ działalności W POLSCE
+  (podatnik z siedzibą w innym państwie UE — art. 113a; spoza UE — brak
+  zwolnienia podmiotowego), U KTÓRYCH wartość SPRZEDAŻY
   NIE PRZEKROCZYŁA W POPRZEDNIM ANI W BIEŻĄCYM roku podatkowym kwoty
   **240 000 ZŁ** — DO wartości sprzedaży NIE WLICZA się kwoty
   podatku (LICZY SIĘ NETTO)

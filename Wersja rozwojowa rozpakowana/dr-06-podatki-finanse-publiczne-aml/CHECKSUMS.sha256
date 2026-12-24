@@ -6,13 +6,13 @@ c6ac573d496b1f4f2e2deec529eadb7a757d274a864dce4cc6b8f42bc667c557  ./SKILL.md
 eb63533a1bcbaacf53015c7383a52b4cd8ed67d6c8b96b1f99a35fcecfdbc6a6  ./WZORY-URZEDOWE.md
 0723118e130945c731bd069a055c853011fcada42c7815680bd87b474239c8c5  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
-e4444b11f68a8c68b01ac5e1ff92809a09dc4bc94e23ec47770b33545e431728  ./modules/mod-CIT-podatek-dochodowy-prawne.md
+3837a9e543b45ed16ecb8b5984cfb844cbd6580bd6d398594d81ebfb242530e3  ./modules/mod-CIT-podatek-dochodowy-prawne.md
 a1bf6fcaad8762d1faae000736ae62e065a1a725f0c065924884075bd285911c  ./modules/mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md
 9256d86071fec4e4915a3621a0f3d079bb00da210446c9eeab7f309790c1ebb1  ./modules/mod-KAS-kontrola-celno-skarbowa.md
 9d47a430867ee6a58fdb11d4e9cd59200662b7c106c8d40f107a84a163b4ec81  ./modules/mod-OP-czynnosci-sprawdzajace-dzial-V.md
 cc0269d8f7975de92e621f279d82df32c66b06fdbd833f4b931b41ecc4a12755  ./modules/mod-OP-dzial-IV-rozdzial-11-dowody.md
 29af01afd0f358584b955c811aa65f37885736a7892029f0874f332ea1237dd4  ./modules/mod-OP-kontrola-podatkowa-dzial-VI.md
-c4dbaeaeb44032ec7912fdd468d5ddb0b3a69c33a7623037026910d89f2e1406  ./modules/mod-OP-ordynacja-podatkowa.md
+7ae5e194c0b1b0eb0cc4304d686086877b4943d870bdc5c159e6feced6e1f1aa  ./modules/mod-OP-ordynacja-podatkowa.md
 b4cdff682bae3c760fa48f39280e09e1bfa12e9496a61bfd443a1b7abff70eef  ./modules/mod-OP-ulgi-w-splacie-dzial-III-rozdzial-7a.md
 db4e89ff282551ff7f312670b5c44fa6d656c29480b1f908e379ff553e011625  ./modules/mod-OP-uzupelnienie-pokrycia-2026.md
 4d61b99f17eeee6cbfb0836b9cb5b32ac6417dc633e06252af9eb41b97c5c232  ./modules/mod-PIT-podatek-dochodowy-fizyczne.md
@@ -25,7 +25,7 @@ f1f9fd9a14d8c1c58b92b5417933761e0df9bad3483f185bc235d238571c9ad5  ./modules/mod-
 450c4d0007588c51d97ba2b1711a51ae7cdb1f6ce0477d27503721fdf0757c93  ./modules/mod-VAT-import-towarow-i-zwolnienia-importowe.md
 5fd273c023cb129325ba0a8c224be2e4032722e15dcd5933e30e0ceefd55013b  ./modules/mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md
 2a78f3613918331b0e87f2d08e75cbfcd722753ba357c9da96da9d726dcd909a  ./modules/mod-VAT-kursy-walut-rachunek-VAT-tax-free.md
-ba8ae78a9013b53cd654a0bb64e173fc3232b01db8c1da1e3fc5750cd3020563  ./modules/mod-VAT-miejsce-swiadczenia-zwolnienia.md
+23e9d29cb4ebcec0388a843bf0d73fa65bd94ca4dd7a861706f913c3211a2736  ./modules/mod-VAT-miejsce-swiadczenia-zwolnienia.md
 081a4e0239d8d3d11432c344b9d424213df12288336475a5130652db6c03e64c  ./modules/mod-VAT-obowiazek-podstawa-zwolnienia-nieruchomosci.md
 049a6258e3429af5e87a03828d547ab7e626592882df21700efef6796f65bfc6  ./modules/mod-VAT-platnicy-egzekucja-kasy-trojstronne.md
 93e9e328523eacbb67aef2866af920287a5e2a370848ab982ba537ff2c032bc5  ./modules/mod-VAT-podatek-od-towarow-i-uslug.md
@@ -37,8 +37,8 @@ fce65f31a05744b2b8b89e7834ce97ecc0bfdda899d1d7773f0361781902f567  ./modules/mod-
 2f2ed86428a7b66b6b9f3ce175aca7823e336f758572d04e5e35bba007285ea8  ./modules/mod-interpretacje-definicje-podatkowe.md
 bb2e26b5b05f2217649ab5290ab6b6b2775e370cfb477f7b3cab7d1014208750  ./modules/mod-kasy-rejestrujace-fiskalizacja.md
 b1062bd3ad9a2041d363aa65a5f5d84c257025ffdd9757d650f5db6f170815f9  ./modules/mod-limit-platnosci-gotowkowych.md
-3431bb46a052675d1ee119c39da516efc41a04f1726ee8d4e45c957e21bfed4f  ./modules/mod-odliczenia-uzytek-mieszany-firma-prywatny-KUP.md
-c4c7434422eabebb8a5b381404fd5732767734dc0eb540db80cd7768003be8b0  ./modules/mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md
+d125455af98c49ee551bc11c401a9e54034c732eaf61880d4bc2c3059c82ba43  ./modules/mod-odliczenia-uzytek-mieszany-firma-prywatny-KUP.md
+e7b85ad471c936c5a9f38636e58c197071eac4ee6da632fbc725aee64e5ad675  ./modules/mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md
 bf3a42bb80054defd868947f34bd2898de22a3950e4646b40da32bc9cece766d  ./modules/mod-prawo-bankowe-KNF-BFG.md
 e8035004c043011036bd64d537fe47b8b04a42c3e61a6dfb0786a620b8887683  ./modules/mod-przepisy-wprowadzajace-DR06.md
 4fe9e17b140586b296b50e997e96336da1178d8016bf84d448001f6a29639832  ./modules/mod-rachunkowosc-budzetowa-JSFP.md

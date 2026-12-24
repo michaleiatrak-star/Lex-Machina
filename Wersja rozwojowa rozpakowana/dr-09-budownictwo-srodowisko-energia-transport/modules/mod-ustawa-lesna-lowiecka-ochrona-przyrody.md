@@ -1,4 +1,4 @@
-# mod-CP-lesne-lowieckie-przyroda.md — Prawo leśne, łowieckie i ochrona przyrody
+# mod-ustawa-lesna-lowiecka-ochrona-przyrody.md — Prawo leśne, łowieckie i ochrona przyrody
 
 **Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.

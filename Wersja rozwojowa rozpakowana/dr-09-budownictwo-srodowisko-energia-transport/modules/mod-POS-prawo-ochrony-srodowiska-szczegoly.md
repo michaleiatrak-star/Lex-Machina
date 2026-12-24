@@ -197,15 +197,17 @@ OBSZARY SPECJALNEJ OCHRONY PTAKÓW (OSO) i SPECJALNEJ OCHRONY SIEDLISK (SOO):
     przedsięwzięcie może znacząco oddziaływać na obszar i nie służy jego ochronie
     (art. 59 ust. 2 u.u.i.ś.); poza I i II grupą obowiązek stwierdza RDOŚ
     (art. 96–97)
-  → Organ: RDOŚ (dla I grupy) lub uzgodnienie RDOŚ (dla II grupy)
+  → Organ: przedsięwzięcia I i II grupy — ocena w ramach DŚU, organ z art. 75, przy OOŚ po uzgodnieniu
+    z RDOŚ (art. 77 ust. 1 pkt 1); inne przedsięwzięcia — postanowienie RDOŚ (art. 97–98)
   → Zakaz pogarszania stanu siedlisk i gatunków chronionych (art. 33 ustawy o ochr. przyrody
     Dz.U. 2026 poz. 1315 t.j.)
 
 DEROGACJE (wyjątkowe zezwolenia na odstępstwo):
-  → RDOŚ może zezwolić gdy: nadrzędny interes publiczny + brak alternatyw + kompensacja
+  → RDOŚ (na obszarach morskich dyrektor urzędu morskiego) może zezwolić gdy: nadrzędny interes publiczny + brak alternatyw + kompensacja
     (art. 34 ust. 1 ustawy o ochronie przyrody)
   → ⛔ Siedliska i gatunki PRIORYTETOWE: tylko cele z zamkniętej listy art. 34 ust. 2
-    (m.in. zdrowie i życie ludzi, bezpieczeństwo powszechne)
+    (zdrowie i życie ludzi, bezpieczeństwo powszechne, korzystne następstwa o pierwszorzędnym
+    znaczeniu dla środowiska; inny nadrzędny interes publiczny — po opinii Komisji Europejskiej)
   → Decyzja RDOŚ → podlega kontroli WSA
 
 ⚠️ Weryfikuj ustawa o ochronie przyrody: Dz.U. 2026 poz. 1315 t.j. (ogł. 9.10.2026) w ELI (RZĄD 1).

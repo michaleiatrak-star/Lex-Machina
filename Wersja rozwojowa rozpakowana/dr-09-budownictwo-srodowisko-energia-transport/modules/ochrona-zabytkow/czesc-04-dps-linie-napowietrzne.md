@@ -22,6 +22,13 @@
   społecznej) — dostępny na sip.lex.pl/isap.sejm.gov.pl
 
 WYMOGI LOKALOWE (§ 6 ust. 1 rozporządzenia):
+  → Liczba miejsc w domu: nie większa niż **100** (pkt 1 lit. d)
+  → Budynek i otoczenie bez barier architektonicznych; wielokondygnacyjny —
+    winda dla osób niepełnosprawnych (w domach z art. 56 pkt 3–5 ustawy
+    zalecana) (pkt 1 lit. a–b)
+  → System przyzywowo-alarmowy i system sygnalizacji pożarowej (pkt 1
+    lit. c); w budynku dla nie więcej niż 10 mieszkańców, ze stale obecnym
+    personelem, dopuszczalne autonomiczne czujki dymu (ust. 1b)
   → Pokój JEDNOOSOBOWY: min. **9 M²**
   → Pokój WIELOOSOBOWY: min. **6 M²/OSOBĘ**, przy czym:
     • dla osób poruszających się SAMODZIELNIE: max **3 OSOBY** w pokoju
@@ -90,7 +97,9 @@ między różnymi poradnikami internetowymi):
   (C) PAS OCHRONNY — uwzględnia BEZPIECZNE ODSTĘPY IZOLACYJNE między
       przewodem pod napięciem a innymi obiektami — SZERSZY niż (A)/(B)
   (D) ⚠️ ODRĘBNA, CZWARTA kategoria: STREFA OCHRONNA ze względu na
-      POLE ELEKTROMAGNETYCZNE (limit 1 kV/m) — NIE jest tym samym co
+      POLE ELEKTROMAGNETYCZNE (limit 1 kV/m dla 50 Hz — tylko tereny
+      przeznaczone pod zabudowę mieszkaniową; miejsca dostępne dla
+      ludności: 10 kV/m, Dz.U. 2019 poz. 2448, załącznik) — NIE jest tym samym co
       odległość izolacyjna! Dla 110 kV to **14,5 M**, dla 400 kV to
       **33 M** — ZNACZĄCO WIĘKSZE niż "proste" odległości izolacyjne
       cytowane w wielu poradnikach (stąd pozorne rozbieżności między

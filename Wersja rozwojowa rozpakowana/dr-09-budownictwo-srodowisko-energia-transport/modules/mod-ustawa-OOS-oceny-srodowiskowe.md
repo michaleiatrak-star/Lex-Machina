@@ -48,8 +48,8 @@ Termin:            ustal z KPA i przepisów szczególnych; czasu uzgodnień nie 
 Zawartość:         Warunki realizacji inwestycji, monitoring, działania kompensacyjne
 Odwołanie:         Do SKO (sprawy samorządowe) lub organu wyższego stopnia
 Ważność DŚU:       wniosek o decyzję następczą w 6 lat od dnia, gdy DŚU stała się OSTATECZNA
-                   (art. 72 ust. 3); do 10 lat — po stanowisku organu uzyskanym przed upływem
-                   6 lat (ust. 4); 10 lat wprost dla inwestycji z ust. 4b (m.in. jądrowe, offshore)
+                   (art. 72 ust. 3); do 10 lat — po stanowisku organu I instancji uzyskanym przed
+                   upływem 6 lat, na wniosek złożony nie wcześniej niż po 5 latach (ust. 4); 10 lat wprost dla inwestycji z ust. 4b (m.in. jądrowe, offshore)
 ```
 
 ## Udział społeczeństwa

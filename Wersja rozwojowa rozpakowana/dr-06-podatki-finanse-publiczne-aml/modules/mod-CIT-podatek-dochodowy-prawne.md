@@ -175,7 +175,8 @@ HISTORIA: przepis miał obowiązywać od 2022 r. (Polski Ład), ale jego
   deklaracjach składanych w 2025 r. za rok 2024)
 
 KTO PODLEGA (art. 24ca ust. 1) — spółki (i podatkowe grupy kapitałowe)
-  będące podatnikami CIT od CAŁOŚCI dochodów, które w danym roku:
+  będące podatnikami CIT od CAŁOŚCI dochodów oraz odpowiednio nierezydenci
+  działający przez zagraniczny zakład w RP (ust. 17), które w danym roku:
   □ PONIOSŁY STRATĘ ze źródła przychodów INNYCH niż zyski kapitałowe,
     ALBO
   □ Osiągnęły UDZIAŁ DOCHODÓW w przychodach (z działalności operacyjnej)
@@ -487,7 +488,8 @@ Warunki do spełnienia łącznie (art. 28j CIT — weryfikuj w ELI (RZĄD 1)):
   □ Brak udziałów w innych spółkach (także osobowych), funduszach
     inwestycyjnych i praw z fundacji/trustów (ust. 1 pkt 5)
   □ Zatrudnienie co najmniej 3 osób (etaty, nie udziałowcy) na umowę
-    o pracę ALBO wydatki ≥ 3× przeciętne wynagrodzenie miesięcznie na
+    o pracę przez co najmniej 300 dni w roku podatkowym (rok inny niż 12
+    miesięcy — 82% dni) ALBO wydatki ≥ 3× przeciętne wynagrodzenie miesięcznie na
     wynagrodzenia ≥ 3 osób fizycznych na innej umowie, jeżeli podatnik
     jest od nich płatnikiem PIT lub składek (art. 28j ust. 1 pkt 3;
     mały podatnik w 1. roku — 1 osoba, ust. 3; rozpoczynający działalność —
@@ -499,6 +501,7 @@ Warunki do spełnienia łącznie (art. 28j CIT — weryfikuj w ELI (RZĄD 1)):
   □ Przychody pasywne < 50% przychodów z POPRZEDNIEGO roku podatkowego
   □ Sp. z o.o., S.A., PSA, sp. komandytowa lub S.K.A., której wspólnikami są
     tylko osoby fizyczne (bez praw z fundacji/trustów, poza fundacją rodzinną)
+  □ Brak sprawozdań finansowych według MSR za okres ryczałtu (ust. 1 pkt 6)
   □ Złożenie zawiadomienia ZAW-RD do końca PIERWSZEGO miesiąca pierwszego
     roku podatkowego ryczałtu (ust. 1 pkt 7)
   □ Brak wyłączeń z art. 28k (m.in. przedsiębiorstwa finansowe, upadłość,

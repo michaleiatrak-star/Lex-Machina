@@ -95,6 +95,9 @@ PODMIOT OPODATKOWANIA (art. 71): opodatkowaniu PODLEGAJĄ podmioty
     organizacyjna BEZ osobowości prawnej, KTÓRA urządza gry HAZARDOWE
     na PODSTAWIE koncesji/zezwolenia — Z WYŁĄCZENIEM loterii
     promocyjnych
+  □ Loterie fantowe i bingo fantowe z pulą do kwoty bazowej (na zgłoszenie,
+    art. 7 ust. 1a) NIE podlegają podatkowi (art. 71 ust. 2 pkt 1); powyżej
+    tej kwoty na zgłoszenie OPP — podatnikiem jest OPP (ust. 1a pkt 1)
   □ Podatnikiem JEST RÓWNIEŻ podmiot urządzający GRY objęte MONOPOLEM
     państwa oraz UCZESTNIK turnieju gry W POKERA organizowanego przez
     podmiot Z koncesją NA prowadzenie kasyna gry
@@ -178,7 +181,11 @@ POWIĄZANIE Z KONCESJĄ/ZEZWOLENIEM: prowadzenie działalności hazardowej
   kontrola-przedsiebiorcy-koncesje.md` cz. C (DR-02). KONCESJA dotyczy kasyna
   (gry cylindryczne, w karty, w kości, na automatach), ZEZWOLENIE — bingo
   pieniężnego i zakładów wzajemnych; tylko SA lub sp. z o.o. z siedzibą
-  w RP (art. 6 ust. 1–3, 5; poza monopolem państwa z art. 5)
+  w RP (art. 6 ust. 1–3, 5; poza monopolem państwa z art. 5) albo taka
+  spółka z UE/EFTA-EOG przez przedstawiciela lub oddział (art. 7a).
+  ZEZWOLENIE także na loterie fantowe, promocyjne i bingo fantowe (każdy
+  podmiot; mniejsze fantowe — zgłoszenie, art. 7 ust. 1–1b) oraz audioteksowe
+  (spółki jak wyżej, art. 7 ust. 2)
 
 ZAKŁADY WZAJEMNE I GRY HAZARDOWE PRZEZ INTERNET — odrębny REŻIM
   regulacyjny w RAMACH samej ustawy o GRACH hazardowych (art. 15d-15j):
@@ -238,7 +245,8 @@ ISTOTA: ALTERNATYWNY reżim opodatkowania DOCHODU przedsiębiorców
 PODMIOT I ZAKRES PRZEDMIOTOWY (art. 3): opodatkowaniu PODLEGAJĄ
   przedsiębiorcy ŻEGLUGOWI prowadzący działalność W ŻEGLUDZE
   międzynarodowej, Z WYKORZYSTANIEM statków O pojemności BRUTTO (GT)
-  POWYŻEJ 100 jednostek KAŻDY, w ZAKRESIE:
+  POWYŻEJ 100 jednostek KAŻDY, o POLSKIEJ przynależności (art. 2 pkt 5 t.j.;
+  po nowelizacji 2026/1079 — wg jej brzmienia), w ZAKRESIE:
   □ transportu ŁADUNKÓW i/lub PASAŻERÓW
   □ usług holownika — jeżeli co najmniej 50% CZASU PRACY faktycznie
     wykonywanej w ciągu roku stanowi przewóz ładunku lub pasażerów

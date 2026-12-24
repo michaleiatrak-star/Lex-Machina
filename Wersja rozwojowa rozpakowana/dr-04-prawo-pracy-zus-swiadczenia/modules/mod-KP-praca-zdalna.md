@@ -75,7 +75,8 @@ BHP PRZY PRACY ZDALNEJ (art. 67³¹ KP):
     uniwersalna ocena dla grup stanowisk) + informacja BHP (§ 5)
   → Wyłączone obowiązki działu X: art. 208 § 1, 209¹, 212 pkt 1 i 4, 213,
     214, 232, 233 (§ 1); szkolenie wstępne stanowisk administracyjno-
-    biurowych może być w całości zdalne (§ 2)
+    biurowych może być w całości zdalne, gdy pracę zdalną uzgodniono przy
+    zawieraniu umowy (§ 2 w zw. z art. 67¹⁹ § 1 pkt 1)
   → Wypadek przy pracy zdalnej: art. 234 + przepisy z art. 237 § 1 pkt 1–2
     odpowiednio; oględziny w terminie uzgodnionym (§ 9–10)
   (KOREKTA 2026-12-16: było „Nie stosuje się obowiązku oceny ryzyka …

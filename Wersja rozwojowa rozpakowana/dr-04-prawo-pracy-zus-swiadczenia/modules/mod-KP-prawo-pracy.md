@@ -212,7 +212,8 @@ WPŁYW NA ROSZCZENIA:
     TEGO pracodawcy na innej podstawie (art. 302¹ § 8)
   ⚠️ Odprawy (ustawa o zwolnieniach grupowych) — liczy się staż u DANEGO
     pracodawcy (art. 8 ust. 1), więc jak przy okresie wypowiedzenia
-  ⚠️ Dodatki stażowe w sektorze publicznym — automatycznie przeliczane
+  ⚠️ Dodatki stażowe w sektorze publicznym — przeliczane PO udokumentowaniu okresów
+    przez pracownika w terminie 24 miesięcy (art. 5 ustawy 2025/1423), nie automatycznie
 ```
 
 ---

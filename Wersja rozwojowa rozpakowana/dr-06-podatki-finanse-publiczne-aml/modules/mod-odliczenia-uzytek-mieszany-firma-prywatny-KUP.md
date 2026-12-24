@@ -272,7 +272,7 @@ SCENARIUSZ                          | VAT                | PIT/CIT (KUP)
 Zakup PRZEZ FIRMĘ, wyłącznie SŁUŻBOWY | 100% (z warunkami)  | 100% kosztu (w limicie)
 Zakup PRZEZ FIRMĘ, użytek MIESZANY    | 50% (domyślnie)     | samochód osobowy: 75% kosztów EKSPLOATACJI, amortyzacja/leasing w limicie kwotowym (sekcja 9); inne wydatki — tylko część związana z działalnością
 Zakup PRZEZ KONSUMENTA (os. prywatna) | BRAK prawa do odliczenia (nie jest podatnikiem VAT) | BRAK KUP (nie prowadzi działalności)
-Towar w celu ODSPRZEDAŻY (handel)     | Zasady OGÓLNE (100%, związek ze sprzedażą opodatkowaną) LUB procedura VAT MARŻA (towary używane, patrz `mod-VAT-podatek-od-towarow-i-uslug.md` sekcja o marży) | Koszt (cena nabycia) jako KUP w dacie SPRZEDAŻY (zasada współmierności); PKPiR metodą uproszczoną — w dniu poniesienia
+Towar w celu ODSPRZEDAŻY (handel)     | Zasady OGÓLNE (100%, związek ze sprzedażą opodatkowaną) LUB procedura VAT MARŻA (towary używane, patrz `mod-VAT-miejsce-swiadczenia-zwolnienia.md` — art. 120) | Koszt (cena nabycia) jako KUP w dacie SPRZEDAŻY (zasada współmierności); PKPiR metodą uproszczoną — w dniu poniesienia
 Towar o NIEJEDNOZNACZNEJ klasyfikacji (np. rękawice medyczne/robocze) | Zależnie od STATUSU/PRZEZNACZENIA — patrz `mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md` | Standardowe zasady KUP, niezależne od stawki VAT
 ```
 
@@ -320,7 +320,7 @@ Częsty błąd praktyczny: ZAŁOŻENIE, że ograniczenie odliczenia VAT (np.
 
 ## 13. INTEGRACJA Z SYSTEMEM
 
-- **`mod-VAT-podatek-od-towarow-i-uslug.md`** (DR-06) — procedura VAT
+- **`mod-VAT-miejsce-swiadczenia-zwolnienia.md`** (DR-06) — procedura VAT
   marża (odsprzedaż towarów używanych), eksport/WDT — TEN moduł
   dostarcza KOMPLEMENTARNIE zasady odliczenia przy zakupie/użytku
   mieszanym, bez duplikacji.

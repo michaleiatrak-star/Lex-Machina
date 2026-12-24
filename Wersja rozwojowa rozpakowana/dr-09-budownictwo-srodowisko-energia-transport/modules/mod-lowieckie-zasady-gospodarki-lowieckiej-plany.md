@@ -127,7 +127,8 @@ zwierzyny.
 obwodu, powierzchnia, dane dzierżawcy), zagospodarowanie i szkody
 łowieckie, przychody ze sprzedaży tusz, dane o zwierzynie wg gatunków
 (w tym ⭐ **przedziały pozyskania: 90–110% dla zwierzyny grubej, 85–115%
-dla drobnej** — ust. 6 pkt 4 lit. i, z regułą zaokrąglania), oraz od
+dla drobnej** — ust. 6 pkt 4 lit. i, z regułą zaokrąglania; NIE dotyczy dzików — dla nich
+plan określa tylko liczbę minimalną, lit. j), oraz od
 nowelizacji IGO (gatunki inwazyjne obce) — liczba zaobserwowanych
 i pozyskanych osobników IGO (ust. 6 pkt 5, styk z art. 42 ust. 8a
 w module Rozdz. 8 — odstrzał IGO bez limitu).
@@ -205,7 +206,8 @@ obwody o zbliżonych warunkach przyrodniczych), na **10 kolejnych
 **Zawartość (ust. 3):** część ogólna (dane rejonu, gatunki, struktura
 płciowa/wiekowa) i część szczegółowa — w tym ⭐ **docelowe zagęszczenia
 zwierzyny na 1000 ha / 100 ha** (łosie, jelenie szlachetne, daniele,
-muflony, dziki, sarny, zające, kuropatwy) — kluczowe dla oceny, czy
+muflony, sarny; dla dzików liczba MAKSYMALNA — ust. 3 pkt 2 lit. e; zające i kuropatwy: tylko stan
+na dzień sporządzenia, lit. b) — kluczowe dla oceny, czy
 roczny plan łowiecki (art. 8a ust. 14 pkt 2) "gwarantuje osiągnięcie
 celów" WŁPH.
 
@@ -298,6 +300,7 @@ WYŁĄCZNIE w sieci i pułapki nieraniące, w tym niechwytające za kończynę.
 
 **Art. 9a — zezwolenie marszałka województwa na odstępstwo od zakazu
 płoszenia:**
+- wydawane po zasięgnięciu opinii Polskiego Związku Łowieckiego (ust. 1);
 - 2 kumulatywne przesłanki: brak rozwiązań alternatywnych ORAZ brak
   szkodliwości dla stanu ochrony populacji;
 - szczegółowy katalog wniosku (5 elementów) i treści zezwolenia

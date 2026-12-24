@@ -34,6 +34,9 @@ odpadami ostatnich lat, obowiązująca w całej Polsce od 1.10.2025.
   (art. 21a ust. 2, art. 44 ust. 2a); poza systemem trzeba samodzielnie osiągnąć poziomy zbierania
   (inaczej opłata produktowa, art. 40h ust. 2b) i zawiadomić ministra ds. klimatu w 3 miesiące od
   pierwszego wprowadzenia napojów w tym systemie do obrotu (art. 40h ust. 2c)
+□ SYSTEMY WŁASNE dla szkła sprzed 13.10.2023: mogą działać na dotychczasowych zasadach do 31.12.2028,
+  jeżeli zamiar kontynuacji zgłoszono ministrowi do 31.03.2026 (art. 9 ust. 3 ustawy Dz.U. 2023
+  poz. 1852 w brzmieniu Dz.U. 2026 poz. 174, art. 3)
 ```
 
 ---
@@ -126,7 +129,8 @@ Kaucja jest DOLICZANA do ceny napoju przy zakupie i ZWRACANA w całości
 □ POZIOMY SELEKTYWNEJ ZBIÓRKI (zał. 1a): 77% w latach 2025–2028, 90% od 2029 r.
 □ NIEOSIĄGNIĘCIE poziomu → OPŁATA PRODUKTOWA (art. 34 i n.), liczona od brakującej masy opakowań:
   po 50% wprowadzający z umową i podmiot reprezentujący (ust. 2e); wprowadzający BEZ umowy — POTRÓJNA
-  stawka (ust. 2c). Stawki za 1 kg (Dz.U. 2025 poz. 988): plastik i puszki 0,10 zł (2025), 1 zł (2026),
+  stawka (ust. 2c); wyjątek: szkło wielokrotnego użytku poza systemem — zwykła opłata, odpowiednio
+  ust. 2d (art. 40h ust. 2b). Stawki za 1 kg (Dz.U. 2025 poz. 988): plastik i puszki 0,10 zł (2025), 1 zł (2026),
   5 zł (od 2027); szkło 0,01 / 0,05 / 0,25 zł
 □ Sposób LICZENIA poziomu zbiórki różni się dla poszczególnych
   kategorii opakowań (plastik/metal — stosunek MASY zebranej do masy
