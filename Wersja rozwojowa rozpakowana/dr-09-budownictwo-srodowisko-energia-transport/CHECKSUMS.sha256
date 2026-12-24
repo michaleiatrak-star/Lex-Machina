@@ -1,8 +1,8 @@
 8f6b376f745e1bcdfbeed620b84c7b1467050bdd9ce59dda97c39d87894f7921  ./KATALOG-TJ.md
-66947d1effd4f213e6b19f89bbc9bcc5aeb6732936622f087ffb15225645fa95  ./MAPA-AKTOW.md
+0622a78005cb05d728f19d999089d936b3ff1e0f80e4c729868d498162658d79  ./MAPA-AKTOW.md
 3cb09f58ce76e2470dd5efdebe725c27337628a02e62807100c66a7226f6ea14  ./MAPA-POKRYCIA.md
 b98cd207fee28b302956c1019e3235e74c558cdb35e87764a20020e630672fdb  ./PORTABILITY-MANIFEST.md
-b69b0c85770fccca78451274a8af674256390f728d503c73586a9d5690c42471  ./SKILL.md
+c5267dea09a5514ab5a023c01cbec6c9885c1e7ef1845dfc372ef7ea21ee55b6  ./SKILL.md
 9ee1966319ea2b350010b74b2639a562fe192ee02e70df78c503dc5b3b8dabf2  ./WZORY-URZEDOWE.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -56,9 +56,9 @@ fca46ab86853c9e0bb84727c3859ed198fd179156d0ab4a02202cbfb988f8bb0  ./modules/mod-
 53f47b68e0d10914dd8dde4c4659c33fe0ebe9a902e231257ef7f99002fb6a0c  ./modules/mod-ustawy-homologacja-pojazdy-silniki.md
 e9792047d5e4b55f38e6cfa931a35b7865383a4caa67029f7bc3b68540dc5fb9  ./modules/ochrona-zabytkow/czesc-01-zabytki-dostepnosc.md
 8f5d3620f4ff703b80a0a67a558116c41c6b485c82c7bb901b0eee2d1e140231  ./modules/ochrona-zabytkow/czesc-02-kategorie-apteka-zaklady.md
-8fa4acd609b825692ada40097fd8f4e6efcc6fc293185ab548c4a86154f47e20  ./modules/ochrona-zabytkow/czesc-03-zlobki-transformatory-paliwa.md
+29e1b37abafa2875f6cadacfc8698cd12548f7ab762a47bacc6afb39b667caaf  ./modules/ochrona-zabytkow/czesc-03-zlobki-transformatory-paliwa.md
 f6f02803715731a8074912f66d216cbc09c65b95c0a8633724e5a1f69697b445  ./modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md
 57a5c38ecc3435ce832ea333037f7af263dd79973ac50368f63e923092cbd577  ./modules/ochrona-zabytkow/czesc-05-plac-zabaw-mikrokawalerki.md
 8368735a4028fa8aa4d5f4e279e1080fec70f9e1497d24024b67265c736f2976  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
-9baa875f772de55fe3c7885a7287d05a8ed263c2f56caad577b8bee35cc5fedd  ./references/CHANGELOG.md
+c64d63a024437a8ead3fe1dd194aa0dc380a548804c64c23e21ab326b5b8621e  ./references/CHANGELOG.md
 abe6aa1f0c7be329d8f30b4e26b575581c1ed0421413f61d72d7af313e414223  ./references/HISTORIA-ZMIAN-PLIKOW.md

@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.325 (2026-12-24): Inspekcja 2026-12-24: test różnicowy 9 nowych t.j., kontrola treści, migawka
 - 6.324 (2026-12-24): mapy aktów kraju w układzie map polskich: `scripts/mapy_aktow_kraju.py` (akt | źródło | Moduł | status, zakres artykułów, migawka, pokrycie) i kontrola zgodności w T61
 - 6.323 (2026-12-23): T61: każda sekcja modułu krajowego wskazywana przez skille wykonawcze musi istnieć w pakiecie innego kraju
 - 6.322 (2026-12-23): Uzupełnienia modułów: KRUS art. 16, podmioty zbiorowe art. 4a, sygnaliści, zdrowie zwierząt i schroniska, sumy kontrolne

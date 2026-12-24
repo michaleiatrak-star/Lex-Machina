@@ -11,7 +11,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o Żandarmerii Wojskowej | Dz.U. 2026 poz. 159 t.j.; po t.j. (ELI 2026-10-12): 2026/815 (w mocy 4.07.2026), 2026/1281 (w mocy 31.10.2026 — art. 31) | `mod-ustawa-zandarmeria-wojskowa` | ✅ aktywny |
 | Ustawa o ABW oraz AW | Dz.U. 2026 poz. 937 t.j. ze zm. (⚡ art. 27 — kontrola operacyjna: zm. 2026/1281 art. 5, w mocy 31.10.2026) | `mod-ustawa-ABW-AW-CBA-sluzby-specjalne` | ✅ aktywny; fresh gate |
 | Ustawa o CBA | Dz.U. 2025 poz. 712 t.j. ze zm. (⚡ art. 17 — kontrola operacyjna: zm. 2026/1281 art. 6, w mocy 31.10.2026) | `mod-ustawa-ABW-AW-CBA-sluzby-specjalne` | ✅ aktywny |
-| Ustawa o SOP | **Dz.U. 2026 poz. 1761 t.j.** (obwieszczenie 19.11.2026, ogł. 22.12.2026, stan na 8.11.2026; [VER] RZĄD 1 2026-12-23 — metadane; treść w ELI 2026-12-23 jeszcze niedostępna, moduły porównano z poprzednim t.j. 2025/34 i zmianami 2025/179–2026/1281; 2026/1123 od 1.01.2028) | `mod-ustawa-ABW-AW-CBA-sluzby-specjalne` | ✅ aktywny |
+| Ustawa o SOP | **Dz.U. 2026 poz. 1761 t.j.** (obwieszczenie 19.11.2026, ogł. 22.12.2026, stan na 8.11.2026; [VER] RZĄD 1 2026-12-24 — tekst; test różnicowy z 2025/34: brak zmian w przepisach powołanych w modułach; 2026/1123 od 1.01.2028) | `mod-ustawa-ABW-AW-CBA-sluzby-specjalne` | ✅ aktywny |
 | Ustawa o SKW oraz SWW | Dz.U. 2026 poz. 157 t.j. ze zm. (⚡ art. 31 — kontrola operacyjna: zm. 2026/1281 art. 7, w mocy 31.10.2026) | `mod-ustawa-SKW-SWW` | ✅ aktywny; fresh gate |
 | Kontrola operacyjna — nadzór sądu i prokuratora (Policja, SG, ŻW, ABW, CBA, SKW/SWW, KAS, SOP) | Dz.U. 2026 poz. 1281 (ustawa z 4.09.2026; w mocy 31.10.2026; art. 11 — kontrola zarządzona wcześniej) | `mod-ustawa-sluzby-operacyjne-retencja-danych` | ✅ aktywny; fresh gate |
 | Ustawa o ochronie informacji niejawnych | Dz.U. 2025 poz. 1209 t.j. ze zm. | `mod-ustawa-informacje-niejawne` | ✅ aktywny |
@@ -44,7 +44,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-23 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-23 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-24 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-24 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -53,7 +53,6 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2022/1689 | DU/2026/1713 (od 2026-12-31) | — | 1 |
 | DU/2024/485 | DU/2025/1795 (od 2026-03-18), DU/2026/1646 (od 2026-12-23), DU/2026/187 (od 2028-05-19) | — | 1 |
 | DU/2024/1907 | DU/2026/646 (od 2026-05-29), DU/2026/815 (od 2026-07-04), DU/2025/1705 (od 2027-01-01) | — | 2 |
-| DU/2025/34 | DU/2025/179 (od 2025-02-27), DU/2024/1871 (od 2025-03-19), DU/2025/1366 (od 2025-07-01), DU/2025/1823 (od 2025-07-01), DU/2025/718 (od 2026-01-01), DU/2026/646 (od 2026-06-01), DU/2026/821 (od 2026-06-23), DU/2026/815 (od 2026-07-04), DU/2026/1281 (od 2026-10-31), DU/2026/1123 (od 2028-01-01) | — | 4 |
 | DU/2025/188 | DU/2026/815 (od 2026-07-04) | — | 1 |
 | DU/2025/194 | DU/2026/815 (od 2026-07-04), DU/2026/1517 (od 2026-12-03) | — | 1 |
 | DU/2025/244 | DU/2025/900 (od 2026-04-08), DU/2026/426 (od 2026-04-14), DU/2026/180 (od 2026-05-18), DU/2026/1159 (od 2026-09-16) | — | 1 |
@@ -75,4 +74,5 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/1473 | — | — | 3 |
 | DU/2026/1579 | — | — | 1 |
 | DU/2026/1730 | DU/2026/1733 (od 2027-01-02) | — | 3 |
+| DU/2026/1761 | — | — | 4 |
 <!-- migawka:koniec -->

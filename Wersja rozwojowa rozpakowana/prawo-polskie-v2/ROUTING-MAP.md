@@ -892,7 +892,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o ABW i AW | Dz.U. 2026 poz. 937 t.j. (WARN-28 zamknięty, sync 2026-07-02 — było błędnie 2024.1183; to nowy t.j. tej samej ustawy z 2002 r., nie nowa reforma) (⚡ kontrola operacyjna: zm. Dz.U. 2026 poz. 1281 art. 5 — art. 27, w mocy 31.10.2026) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md | ✅ OK |
 | Ustawa o CBA | Dz.U. 2025 poz. 712 t.j. (sync 2026-07-02 z dr-13) (⚡ kontrola operacyjna: zm. Dz.U. 2026 poz. 1281 art. 6 — art. 17, w mocy 31.10.2026) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md | ✅ OK |
 | Kontrola operacyjna służb — nadzór sądu i prokuratora (informacja w toku, zakończenie z urzędu, uzasadnienie postanowień, niszczenie materiałów) | Dz.U. 2026 poz. 1281 (ustawa z 4.09.2026, w mocy 31.10.2026; art. 11 — kontrola zarządzona wcześniej) ✅ [VER] RZĄD 1 2026-11-04 (ELI) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-sluzby-operacyjne-retencja-danych.md | ✅ OK |
-| Ustawa o SOP | ✅ **SKORYGOWANE 2026-08-18 (F-89):** **Dz.U. 2026 poz. 1761 t.j.** (obwieszczenie 19.11.2026, ogł. 22.12.2026, stan na 8.11.2026; [VER] RZĄD 1 2026-12-23 — metadane; treść w ELI 2026-12-23 jeszcze niedostępna, moduły porównano z poprzednim t.j. 2025/34 i zmianami 2025/179–2026/1281; 2026/1123 od 1.01.2028) — poprzedni numer "2024 poz. 1672" był BŁĘDNY, nie odpowiadał żadnemu potwierdzonemu dokumentowi tej ustawy (poprawka lokalnie w dr-13 z 2026-07-04, teraz zsynchronizowana z ROUTING-MAP) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md | ✅ ZSYNCHRONIZOWANE 2026-08-18 |
+| Ustawa o SOP | ✅ **SKORYGOWANE 2026-08-18 (F-89):** **Dz.U. 2026 poz. 1761 t.j.** (obwieszczenie 19.11.2026, ogł. 22.12.2026, stan na 8.11.2026; [VER] RZĄD 1 2026-12-24 — tekst; test różnicowy z 2025/34: brak zmian w przepisach powołanych w modułach; 2026/1123 od 1.01.2028) — poprzedni numer "2024 poz. 1672" był BŁĘDNY, nie odpowiadał żadnemu potwierdzonemu dokumentowi tej ustawy (poprawka lokalnie w dr-13 z 2026-07-04, teraz zsynchronizowana z ROUTING-MAP) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md | ✅ ZSYNCHRONIZOWANE 2026-08-18 |
 | Ustawa o ochronie informacji niejawnych | Dz.U. 2025 poz. 1209 t.j. | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-informacje-niejawne.md | ✅ OK |
 | Ustawa o obronie Ojczyzny | Dz.U. 2026 poz. 1730 t.j.; po t.j. (ELI 2026-10-12): 2025/1014, 2025/1080, 2026/26, 2026/426, 2026/635, 2026/815 (w mocy 4.07.2026), 2026/1123 (sync 2026-07-02 — nowy t.j.) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-obrona-ojczyzny-mobilizacja.md | ✅ OK |
 | Ustawa o ochronie ludności i obronie cywilnej | Dz.U. 2024 poz. 1907 (brak t.j.); zm. (ELI 2026-10-12): 2025/1705, 2026/646 (w życie 29.05.2026), 2026/815 (w mocy 4.07.2026) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna.md | ✅ OK |
@@ -1056,18 +1056,18 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
 |---|---|---:|---:|---:|
 | dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-23 | 22 | 17 | 0 |
-| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-23 | 73 | 76 | 0 |
+| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-24 | 75 | 80 | 0 |
 | dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-23 | 25 | 51 | 0 |
-| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-23 | 42 | 43 | 0 |
-| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-23 | 21 | 6 | 0 |
-| dr-06-podatki-finanse-publiczne-aml | 2026-12-23 | 46 | 123 | 0 |
+| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-24 | 45 | 43 | 0 |
+| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-24 | 22 | 6 | 0 |
+| dr-06-podatki-finanse-publiczne-aml | 2026-12-24 | 47 | 124 | 0 |
 | dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-23 | 18 | 24 | 0 |
 | dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-23 | 31 | 30 | 0 |
-| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-23 | 53 | 76 | 0 |
-| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-23 | 54 | 63 | 0 |
+| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-24 | 55 | 78 | 0 |
+| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-24 | 56 | 64 | 0 |
 | dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-23 | 24 | 30 | 0 |
 | dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-23 | 26 | 59 | 0 |
-| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-23 | 27 | 70 | 0 |
+| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-24 | 27 | 60 | 0 |
 | dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-23 | 10 | 12 | 0 |
 | dr-15-compliance-iso-governance-audyt | 2026-12-23 | 13 | 22 | 0 |
 | dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-23 | 18 | 25 | 0 |

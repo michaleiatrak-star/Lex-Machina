@@ -1,8 +1,8 @@
 613eddcc473e56ca4e7d7bdafc4e011d3ec2ec84c58c2555a3dcb491e9c42f82  ./KATALOG-TJ.md
-966713a490d1afcb7b06ad2a8000e76ea8d9b344dafc0e38c9353006eef51433  ./MAPA-AKTOW.md
+f41e88f4ec2d60284acd64b0753ca592949d92cb212a191ba278f4be8769ea6b  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-689cc1cc43d6477de4ca6cdd1b74ae99427438341413cac9a5369f04bfb6000f  ./SKILL.md
+b809594c2e52af2b2e5747f365a9703f2bccfdc16b9a2faee0b74af0652ecd50  ./SKILL.md
 0baa594d1d7b9e3a7ebfd6215e04a074f84a227c71d02a1abe051e5e107a8341  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -15,7 +15,7 @@ efe16898e59358897449ec7de10c7e34da8acc158402494182603267a4e8fe89  ./modules/kc-u
 58ecabf7e908441de6b89fa2f42b4811231ab5eac3325fca7f580f2cb05436a4  ./modules/kc-zobowiazania/czesc-02-skarga-paulianska.md
 da5eca54c61f9162c1dbc3559118d5ea567b16510f6c165fe957228474653cfc  ./modules/kc-zobowiazania/czesc-03-dowody-strategia-referencje.md
 ac0664d10f85fa54bf835c1f2c41f52a84173cbb3470971ff975b8190c6e13c9  ./modules/kc-zobowiazania/czesc-04-aneks-d-sluzebnosci.md
-b14198d35be26190c292473e28f10e9c4e251b99ee461c2735cc60d42f047b30  ./modules/kc-zobowiazania/czesc-05-aneks-e-wywlaszczenie.md
+adb867ae8638ce6f675d3553d5da20d359812b8bda35552b6640fd7b5fba74ec  ./modules/kc-zobowiazania/czesc-05-aneks-e-wywlaszczenie.md
 27f6572ee77a3a300acdbd923d03db19d58886e401a123cc4b322202cdb8f11a  ./modules/kc-zobowiazania/czesc-06-bezumowne-korzystanie.md
 d3cdc888110b036418ed91dc79aeb2ce0fea34ff2d38e2cd0642d30bbac59389  ./modules/kc-zobowiazania/czesc-07-zameldowanie-wymeldowanie.md
 14bf1375fbb43a778298ba93c50f31fd32b2168cecdc52435b27369a2c1f35f2  ./modules/kc-zobowiazania/czesc-08-dzikie-mieszkanie-powiazania.md
@@ -124,7 +124,7 @@ bb30c8bebb82e54e73ded34b9cfc455f71fe60c854ae62b50b2336caa9731004  ./modules/mod-
 c88f4aa3f84f25eaf7d5648622abbc39a42e8a10fc649673794c08bdf97ec12b  ./modules/mod-ustawa-zastaw-rejestrowy.md
 c2ceadccfb6e358ec20768e9b941a08ceba1fb8b9c66d6947191afb2ec25f1db  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 ce5239152adb77bb66ef816bfe36bfff3e7761b98fbad4c1a19db0eb92531717  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-8d251623075c56e189f672b3bcdb23ec19665b19c3c1ba6f55bb61673a126aa1  ./references/CHANGELOG.md
+e3c1510f38519239ca06f892eb2182c4b4862161d6f5600dcebdf1061cd3e5ce  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

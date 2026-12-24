@@ -1,7 +1,9 @@
 # Ochrona zabytków / obiekty użyteczności publicznej — część 3: żłobki/przedszkola, stacje transformatorowe, stacje paliw
 
 **Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 29 ust. 1 pkt 41–44 (dodane), 30 ust. 2a pkt 5, 41 ust. 4, 42 ust. 1 pkt 2 lit. b, 43 ust. 1 pkt 2, 62 ust. 2 pkt 2 lit. b; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Akt:** UOD3 (ustawa o opiece nad dziećmi w wieku do lat 3) — t.j. Dz.U. 2025 poz. 798 (zm. po t.j.: 2026/1123 [OD 2027-01-01: 2026/1123] — art. 25 ust. 4–7 (dodane); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 2, 2a (dodany), 25 ust. 2a–2c, rozdz. 3 (uchylony), 4a–4b (dodane); pozostałe jednostki i daty: art. 48 noweli).
+**Akt:** RZlob (rozporządzenie w sprawie wymagań lokalowych i sanitarnych dotyczących żłobków i klubów dziecięcych) — t.j. Dz.U. 2019 poz. 72 (zm. po t.j.: 2026/1726 [OD 2027-06-01: 2026/1726] — § 2a–2d (dodane)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej.md`
 > (podział 2026-08-20, naprawa F-78 — plik źródłowy przekroczył 1000
@@ -38,6 +40,10 @@ POTRÓJNA KONTROLA PRZED OTWARCIEM (silniejsza niż zwykły obiekt
   ⚠️ Decyzje/opinię wydaje się po zakończeniu robót i uzyskaniu
   pozwolenia na użytkowanie (zawiadomieniu bez sprzeciwu); brak
   któregokolwiek dokumentu = brak wpisu i możliwości działania
+  [OD 2027-01-01: 2026/1123] art. 25 ust. 4–6: żłobek utworzony po 31.12.2026 musi mieć plac zabaw na swoim
+  terenie; starszy żłobek i każdy klub — zapewnić dzieciom dostęp do placu zabaw (art. 35 noweli)
+  [OD 2028-01-01: 2026/1123] art. 25 ust. 2a: także klub dziecięcy potrzebuje DECYZJI sanepidu (dziś
+  opinia wójta) — w sprawach wszczętych po 31.12.2027 (art. 34 noweli); dziennego opiekuna zastępuje punkt opieki dziennej, wpis do nowego rejestru (art. 2a, 47i)
 
 POWIERZCHNIA: minimalna zależna od LICZBY DZIECI:
   → Dla 3-5 dzieci: min. **16 M²**
