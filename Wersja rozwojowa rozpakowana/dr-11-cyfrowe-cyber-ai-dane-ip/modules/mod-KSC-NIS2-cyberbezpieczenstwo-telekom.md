@@ -203,7 +203,11 @@ Kluczowe zmiany wdrażające NIS2 (Dyrektywa 2022/2555):
     — i wtedy jest to podmiot KLUCZOWY (art. 5 ust. 1 pkt 3); przedsiębiorca komunikacji
     elektronicznej: od średniego — kluczowy (art. 5 ust. 1 pkt 2), mikro/mały — ważny
     (art. 5 ust. 2 pkt 4); niezależnie od wielkości — m.in. DNS, kwalifikowany dostawca usług
-    zaufania, podmiot krytyczny, podmiot publiczny z zał. nr 1 (art. 5 ust. 1 pkt 4) (KOREKTA 2026-12-16: było bez wskazania
+    zaufania, podmiot krytyczny, podmiot publiczny z zał. nr 1 (art. 5 ust. 1 pkt 4);
+    WAŻNE niezależnie od wielkości: samorządowe jednostki i zakłady budżetowe, instytucje kultury i spółki
+    komunalne niebędące kluczowymi, jeżeli realizują zadanie publiczne z użyciem systemów informacyjnych
+    (art. 5 ust. 2 pkt 8); podmiot leczniczy niebędący przedsiębiorcą: 50–249 zatrudnionych — ważny,
+    od 250 — kluczowy (art. 5 ust. 8) (KOREKTA 2026-12-16: było bez wskazania
     kategorii; 2026/252 art. 1 pkt 10)
   → Mechanizm SAMOIDENTYFIKACJI: wniosek o wpis do wykazu w 6 MIESIĘCY od spełnienia przesłanek
     (art. 7c ust. 1); wyjątki: wpis z urzędu (art. 7a ust. 2 — m.in. przedsiębiorcy telekomunikacyjni,
@@ -232,6 +236,9 @@ w życie 3.04.2026) na tle t.j. `Dz.U. 2026 poz. 20`.
   Treść Dz.U. 2026 poz. 1003 i 1206 — odczytać u źródła przy sprawie.
 
 ZGŁASZANIE INCYDENTU POWAŻNEGO (art. 11 ust. 1 pkt 4–4c KSC w brzmieniu od 3.04.2026):
+  → WYJĄTEK: bank i inny podmiot kluczowy/ważny z sektora bankowości i infrastruktury rynków
+    finansowych nie stosuje poniższych zgłoszeń ani przepisów o SZBI (art. 8i ust. 1 — z wyliczonymi
+    wyjątkami); poważny incydent ICT zgłasza do KNF (art. 18zg ustawy o nadzorze nad rynkiem finansowym, DORA art. 19)
   → WCZESNE OSTRZEŻENIE — niezwłocznie, nie później niż w ciągu 24 GODZIN od wykrycia
     (pkt 4), do właściwego CSIRT sektorowego
     UWAGA: do komunikatu o zdolności operacyjnej CSIRT sektorowego — do CSIRT MON / NASK / GOV
@@ -242,6 +249,8 @@ ZGŁASZANIE INCYDENTU POWAŻNEGO (art. 11 ust. 1 pkt 4–4c KSC w brzmieniu od 3
   → sprawozdanie KOŃCOWE — nie później niż w ciągu MIESIĄCA od dnia ZGŁOSZENIA z pkt 4a
     (pkt 4c); gdy obsługa trwa dłużej: sprawozdanie z POSTĘPU, a końcowe — w ciągu
     miesiąca od ZAKOŃCZENIA obsługi (art. 12b ust. 1–2)
+  → PODMIOT WAŻNY będący podmiotem PUBLICZNYM — tylko zgłoszenie z pkt 4a, bez wczesnego ostrzeżenia
+    i sprawozdań okresowego, z postępu i końcowego (art. 12c)
   → DOSTAWCA USŁUG ZAUFANIA — zgłoszenie incydentu poważnego w ciągu 24 GODZIN (art. 11 ust. 1a)
   ⚠️ Terminy godzinowe biegną od WYKRYCIA — liczyć z godziną (jak zegar 72 h w RODO),
      równoległe zgłoszenie do UODO przy danych osobowych — odrębny reżim (art. 33 RODO)

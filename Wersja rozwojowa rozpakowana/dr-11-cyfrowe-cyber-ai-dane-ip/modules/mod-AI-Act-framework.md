@@ -41,6 +41,8 @@ ETAPY STOSOWANIA AI Act (zweryfikowano 2026-05-25):
   02.08.2026  → ogólna data stosowania (pozostałe przepisy, m.in. art. 50)
   02.12.2027  → Systemy wysokiego ryzyka (aneks III) — rozdz. III sekcje 1–3
   02.08.2028  → Systemy wysokiego ryzyka z art. 6 ust. 1 (aneks I)
+                Systemy wysokiego ryzyka wprowadzone do obrotu lub oddane do użytku przed tymi datami: tylko po późniejszej
+                istotnej zmianie projektu; przeznaczone dla organów publicznych: do 02.08.2030 (art. 111 ust. 2)
   (art. 113 po zmianie rozporządzeniem (UE) 2026/1744 ✅ [VER: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02024R1689-20260727, 2026-11-27])
 
 PRAWO POLSKIE:
@@ -302,7 +304,8 @@ rebrandera z mocy samego prawa.
 
 ```
 Obowiązki dostawców GPAI:
-  □ Dokumentacja techniczna
+  □ Dokumentacja techniczna (nie dotyczy modeli na bezpłatnej otwartej licencji z jawnymi parametrami, chyba że
+    z ryzykiem systemowym — art. 53 ust. 2)
   □ Streszczenie danych treningowych (prawa autorskie)
   □ Polityka zgodności z prawem autorskim
   □ Dodatkowe dla modeli z ryzykiem systemowym (FLOP > 10^25):
@@ -319,7 +322,8 @@ Obowiązki dostawców GPAI:
 Systemy zakazane (art. 5):         do 35 mln EUR lub 7% globalnego obrotu
 Systemy wysokiego ryzyka (narusz.): do 15 mln EUR lub 3% globalnego obrotu
 Podanie nieprawdziwych informacji:  do 7,5 mln EUR lub 1% globalnego obrotu
-Przedsiębiorstwo: górną granicą jest kwota WYŻSZA z dwóch; MŚP i start-up: NIŻSZA (ust. 6)
+Przedsiębiorstwo: górną granicą jest kwota WYŻSZA z dwóch; MŚP i start-up: NIŻSZA (ust. 6);
+mała spółka o średniej kapitalizacji: NIŻSZA przy karach z ust. 4 i 5 (ust. 6a)
 
 ⚡⚡ POTWIERDZONE 2026-07-30 (na żądanie użytkownika) — USTAWA KRAJOWA
 JUŻ PODPISANA: Ustawa z 3.07.2026 o systemach sztucznej inteligencji

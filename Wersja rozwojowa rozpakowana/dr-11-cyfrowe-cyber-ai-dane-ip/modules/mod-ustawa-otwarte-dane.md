@@ -15,6 +15,8 @@
 ## Zakres
 Obowiazek udostepniania danych publicznych do ponownego wykorzystywania.
 Regula domyslna: dane publiczne = otwarte (nie zamkniete).
+Wylaczenia podmiotowe (art. 4 ust. 1): m.in. publiczna radiofonia i telewizja, PAP, instytucje kultury (poza muzeami
+i bibliotekami), uczelnie (poza danymi badawczymi i bibliotekami), szkoly - chyba ze informacja podlega BIP.
 
 ## Katalog danych o wysokiej wartosci
 ```
@@ -35,6 +37,9 @@ Definicja:   Wykorzystywanie przez uzytkownikow (kazda osoba fizyczna, prawna lu
              z wyjatkiem wymiany miedzy podmiotami zobowiazanymi wylacznie dla zadan publicznych (art. 2 pkt 12 i 14)
 Warunki:     Podmiot publiczny nie moze ograniczac (wyj.: prywatnosc, tajemnica, IP)
 Oplaty:      Dozwolone w wyjatkowych wypadkach (koszt marginalny) lub wg rozporzadzenia
+Tryb:        Wniosek rozpatrywany w 14 dni, najdluzej 2 miesiace (art. 40). Na oferte z warunkami lub oplata wnioskodawca
+             ma 14 dni: przyjecie albo sprzeciw; milczenie = wycofanie wniosku (art. 41 ust. 2). Decyzja o warunkach
+             i oplatach zapada dopiero po sprzeciwie (art. 41 ust. 3); od oferty na staly dostep sprzeciwu nie ma (art. 42)
 Skargi:      Odwolanie od decyzji (odmowa, warunki, oplaty) do ministra wlasciwego do spraw informatyzacji (art. 43 ust. 1),
              potem skarga do WSA; w reszcie KPA i PPSA (art. 43 ust. 2-3)
 ```

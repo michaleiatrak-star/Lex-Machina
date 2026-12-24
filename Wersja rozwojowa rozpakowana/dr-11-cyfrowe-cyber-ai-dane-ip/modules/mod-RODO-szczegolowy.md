@@ -39,7 +39,7 @@
 ## MAPA POSTĘPOWAŃ
 ```
 A. SKARGA DO PREZESA UODO
-   ↓ bezpłatna; pisemna lub przez ePUAP; brak terminu (tylko przedawnienie)
+   ↓ bezpłatna; pisemna, przez e-Doręczenia lub konto w systemie urzędu; zwykły e-mail pozostaje bez rozpoznania (art. 63 § 1 KPA); brak terminu
    Prezes UODO — decyzja administracyjna
    ↓ [30 dni] skarga do WSA
    WSA → NSA (kasacja)

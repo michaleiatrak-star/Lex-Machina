@@ -31,7 +31,8 @@ Rejestracja UPRP (Polska) lub EUIPO (UE). Czas: 10 lat (odnawialny).
 **Postępowanie przed UPRP:**
 - Sprzeciw wobec zgłoszenia znaku: 3 miesiące od ogłoszenia, termin nieprzywracalny (art. 152¹⁷ ust. 1 p.w.p.)
 - Decyzja UPRP: wniosek o ponowne rozpatrzenie w 2 miesiące, postanowienie — 1 miesiąc (art. 244 ust. 4), potem skarga do WSA (art. 248)
-- Unieważnienie i wygaśnięcie prawa: UPRP w postępowaniu spornym (art. 255)
+- Unieważnienie i wygaśnięcie prawa: UPRP w postępowaniu spornym (art. 255); od decyzji co do istoty po rozprawie
+  NIE ma wniosku o ponowne rozpatrzenie (art. 256 ust. 3; wyjątek: ust. 3¹) — od razu skarga do WSA (art. 257)
 
 ## Zasady absolutne
 ```

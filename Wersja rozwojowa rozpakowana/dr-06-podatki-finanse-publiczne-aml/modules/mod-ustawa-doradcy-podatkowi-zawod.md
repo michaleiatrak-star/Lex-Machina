@@ -46,7 +46,7 @@ dokładny zakres"):
     OD 1.03.2026 doradcy PODATKOWI MOGĄ świadczyć usługi RÓWNIEŻ w
     sprawach OPŁAT, do KTÓRYCH stosuje się PRZEPISY Ordynacji
     podatkowej — KONKRETNE przykłady: OPŁATA CUKROWA (już opisana W
-    dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-akcyzowa-i-clo-UCC.md, sekcja o alkoholu/cukrze
+    dr-06-podatki-finanse-publiczne-aml/modules/mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md
     — POWIĄZANIE między modułami), opłata "OD MAŁPEK" (⭐ potoczna
     nazwa OPŁATY od małych, MINIATUROWYCH butelek alkoholu, do 300 ml)
   → ⭐ NOWA PODSTAWA świadczenia usług: MOŻLIWOŚĆ wykonywania czynności
@@ -102,7 +102,11 @@ doradcę podatkowego
    radców prawnych, biegłych rewidentów (porady i audyt funkcji podatkowej,
    ale NIE reprezentacja przed organami i sądami — art. 3 ust. 2), firmy
    audytorskie, spółki doradztwa z rejestru, organizacje zawodowe (tylko
-   wpisane do rejestru na 1.03.2026 i na rzecz członków). NIE zakładaj monopolu doradców podatkowych —
+   wpisane do rejestru na 1.03.2026 i na rzecz członków). Zastrzeżone są
+   tylko porady, reprezentacja i audyt funkcji podatkowej (art. 2 ust. 1 pkt 1, 4
+   i 5 w zw. z ust. 2); księgi i deklaracje (pkt 2, 3) oraz raportowanie (pkt 3a)
+   może prowadzić każdy. Naruszenie wyłączności: grzywna do 100 000 zł (art. 81).
+   NIE zakładaj monopolu doradców podatkowych —
    WERYFIKUJ aktualny katalog podmiotów uprawnionych.
 
 4. Tajemnica doradcy podatkowego — własny reżim, analogiczny funkcjonalnie

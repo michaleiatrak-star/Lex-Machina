@@ -24,6 +24,11 @@ przedsiębiorcami PRZEKRACZA 15 000 zł (niezależnie od liczby płatności):
     podatnika VAT CZYNNEGO → DWA skutki: odpowiedzialność solidarna za VAT
     (art. 117ba § 1 OP) ORAZ wyłączenie wydatku z KUP (art. 22p ust. 1 pkt 2
     PIT, art. 15d ust. 1 pkt 2 CIT)
+    ⚠️ [OD 2027-01-01: 2026/1371] sankcja w KUP za rachunek spoza wykazu
+    znika (art. 22p ust. 1 PIT, art. 15d ust. 1 CIT: tylko płatność bez
+    rachunku płatniczego); dawne przepisy — do płatności z faktur
+    wystawionych przed 1.01.2027 (art. 3 ust. 2 noweli); zostaje
+    odpowiedzialność z art. 117ba OP
   → Zgłoszenie (ZAW-NR) do naczelnika US właściwego dla PŁACĄCEGO w 7 dni od
     ZLECENIA przelewu, przy PIERWSZEJ zapłacie na ten rachunek — wyłącza oba
     skutki; wyłącza je też zapłata w MPP; nie dotyczą WNT, importu
@@ -92,6 +97,9 @@ VAT — dotąd CAŁKOWICIE nieobecne)
   → ⛔ WYJĄTEK — usługi związane z NIERUCHOMOŚCIAMI (art. 28e): gdy
     dostawca jest zarejestrowany do VAT w Polsce (art. 96 ust. 4), podatek
     rozlicza ON, nie nabywca
+  → [OD 2027-01-01: 2026/1270] nabywca nie rozlicza usług ani towarów
+    zwolnionych z VAT na podstawie art. 43 ust. 1, art. 113a ust. 1 albo
+    przepisów z art. 82 ust. 3 (art. 17 ust. 1k)
   → MECHANIZM analogiczny DO WNT — nabywca WYKAZUJE VAT należny I
     (jeśli PRZYSŁUGUJE) naliczony — zagraniczny DOSTAWCA NIE
     uczestniczy W polskim systemie PODATKOWYM

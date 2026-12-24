@@ -201,8 +201,8 @@ użytkownika — dotąd CAŁKOWICIE nieobecny temat)
     albo nieczynna (pkt 1 lit. a–b) — ⚠️ patrz WAŻNY WYJĄTEK 2025 poniżej
   → grunty/budynki/budowle POZOSTAŁE po LIKWIDACJI linii kolejowych
     — CZASOWO, max **3 LATA** od decyzji/rozporządzenia o likwidacji
-  → infrastruktura PORTOWA (portów morskich/przystani morskich) +
-    grunty POD nią
+  → BUDOWLE infrastruktury PORTOWEJ i zapewniającej dostęp do portów/przystani morskich +
+    grunty POD nimi (pkt 2 — nie budynki)
   → grunty W POSIADANIU podmiotu ZARZĄDZAJĄCEGO portem, pozyskane NA
     rozwój portu — max **5 LAT** od objęcia W posiadanie
   → budynki/budowle/grunty NA terenie CZĘŚCI LOTNICZYCH lotnisk
@@ -343,6 +343,8 @@ web_search: "cena skupu żyta GUS podatek rolny 2025 2026 podstawa opodatkowania
 Zwolnienia (art. 12), m.in.: użytki rolne klasy V, VI i VIz, użytki ekologiczne, grunty nabyte na utworzenie
   lub powiększenie gospodarstwa do 100 ha (5 lat; nie przy zakupie od najbliższej rodziny — ust. 5),
   grunty z zaprzestaną produkcją (do 20% i 10 ha, 3 lata); samo rolnictwo ekologiczne NIE zwalnia
+⚠️ Zwolnienia z art. 12 ust. 1 pkt 3–7 (m.in. nabycie gruntów, zaprzestanie produkcji) — tylko NA WNIOSEK, w drodze
+  decyzji, od miesiąca następującego po złożeniu wniosku (art. 13d ust. 1 i 3)
 ```
 
 ---

@@ -20,7 +20,7 @@ Umowy, reklamacje, postępowania, rezerwacje częstotliwości, numeracja albo po
 
 | Kwestia | Reguła | Przepis |
 |---|---|---|
-| Uchylenie | Prawo telekomunikacyjne z 16.07.2004; część przepisów (m.in. dział VIIa o bezpieczeństwie sieci) dopiero z wejściem w życie wdrożenia NIS 2 — ust. 3 | art. 68 |
+| Uchylenie | Prawo telekomunikacyjne z 16.07.2004; część przepisów (m.in. dział VIIa o bezpieczeństwie sieci) z wejściem w życie wdrożenia NIS 2, czyli od 3.04.2026 (2026/252, art. 21 uchylił ust. 3); obowiązki z działu VIIa przedsiębiorca telekomunikacyjny wykonuje na dotychczasowych zasadach do rozpoczęcia obowiązków z rozdz. 3 KSC (2026/252 art. 33 ust. 5) | art. 68 |
 | Opłata telekomunikacyjna, urządzenia radiowe | reguły przejściowe (urządzenia radiowe do 31.12.2035) | art. 69–71 |
 | Umowy o usługi telekomunikacyjne zawarte wcześniej | stosuje się PKE z wyłączeniami (art. 285–290, 293 PKE; przy wypowiedzeniu przed końcem okresu z winy abonenta lub przez abonenta także art. 304 i 309 — roszczenie według dawnej umowy, do wysokości ulgi pomniejszonej proporcjonalnie, ust. 4) | art. 80 |
 | Reklamacje | do zdarzeń sprzed wejścia w życie — przepisy dotychczasowe | art. 85 |

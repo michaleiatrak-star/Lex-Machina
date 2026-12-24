@@ -126,8 +126,8 @@ REKOMENDACJA: przy zakupie hurtowym rękawic ZAWSZE żądać (a) dowodu
 
 ```
 STATUS "WYRÓB MEDYCZNY" (maseczki chirurgiczne z certyfikacją
-  medyczną) → potencjalnie stawka obniżona (jeśli mieszczą się w
-  odpowiedniej pozycji załącznika)
+  medyczną, dopuszczone do obrotu w RP) → STAWKA 8% (poz. 13 zał. nr 3,
+  bez względu na CN)
 STATUS "ZWYKŁA MASECZKA OCHRONNA" (bez certyfikacji medycznej, np.
   maseczki tekstylne/higieniczne powszechnego użytku) → STAWKA
   PODSTAWOWA 23%
@@ -157,12 +157,13 @@ STATUS "ZWYKŁY KOSMETYK/środek czyszczący" (bez rejestracji jako
 ### 2.4. Podkłady chłonne/higieniczne jednorazowe
 
 ```
-STATUS "WYRÓB MEDYCZNY" (stosowane w placówkach opieki zdrowotnej,
-  certyfikowane) → potencjalnie stawka obniżona
-STATUS "PRODUKT WETERYNARYJNY/przemysłowy/dla zwierząt" (te SAME
-  fizycznie podkłady, sprzedawane np. do klinik weterynaryjnych lub
-  zastosowań pozamedycznych) → STAWKA PODSTAWOWA 23%, MIMO identycznej
-  konstrukcji produktu
+STATUS "WYRÓB MEDYCZNY" (przeznaczenie określone przez producenta, zgodny
+  z MDR, dopuszczony do obrotu w RP) → 8% (poz. 13 zał. nr 3), także gdy
+  kupuje klinika weterynaryjna — decyduje status, nie nabywca (sekcja 1)
+BEZ TEGO STATUSU (podkłady do łóżka, maty dla zwierząt) → STAWKA
+  PODSTAWOWA 23% (z superchłonnym polimerem: CN 3924 90 00) — NIE 5%
+  z poz. 21 zał. nr 10 (CN 9619 — podpaski, pieluchy): Dyrektor KIS zmienił
+  takie WIS z 5% na 23% (0110-KSI1-2.442.2.2025.4.AD, 23.06.2025)
 ```
 
 ### 2.5. Inne kategorie z tym samym mechanizmem — ✅ ZWERYFIKOWANE 2026-08-19

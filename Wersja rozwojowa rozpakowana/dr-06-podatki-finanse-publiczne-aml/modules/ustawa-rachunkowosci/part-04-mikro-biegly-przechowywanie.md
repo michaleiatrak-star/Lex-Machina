@@ -93,7 +93,11 @@ DOTYCZY WIĘKSZOŚCI małych spółek z o.o. w Polsce)
   inwestycyjne i ubiegający się o zezwolenie lub wpis; EMITENCI rynku
   regulowanego EOG i ubiegający się o dopuszczenie; emitenci w alternatywnym
   systemie obrotu; krajowe INSTYTUCJE PŁATNICZE; instytucje pieniądza
-  elektronicznego
+  elektronicznego. Ponadto przepisów o wyborze uproszczeń z załączników nr 4 i 5
+  decyzją organu zatwierdzającego nie stosuje się do jednostek sektora
+  finansów publicznych i organizacji z art. 3 ust. 2 i ust. 3 pkt 1–2 ustawy
+  o działalności pożytku publicznego, poza spółkami kapitałowymi (art. 49c
+  ust. 3); dla tych organizacji jest załącznik nr 6 (art. 46 ust. 5 pkt 6)
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 3 ust. 1a-1d/1h (poradnikprzedsiebiorcy.pl [×2],
@@ -192,7 +196,9 @@ Dz.U. 2026 poz. 522], ecovispoland.pl).
   → ZATWIERDZONE roczne SPRAWOZDANIE finansowe: **5 LAT**, LICZĄC
     od POCZĄTKU roku NASTĘPUJĄCEGO PO roku obrotowym, W KTÓRYM
     NASTĄPIŁO zatwierdzenie
-  → KSIĘGI RACHUNKOWE: **5 LAT**
+  → KSIĘGI RACHUNKOWE: **5 LAT**, LICZĄC od POCZĄTKU roku następującego
+    po roku obrotowym, którego dotyczą (tak samo inne zbiory z ust. 2, gdy
+    przepis nie wskazuje innego początku; art. 74 ust. 3)
   → KARTY WYNAGRODZEŃ pracowników LUB ich ODPOWIEDNIKI: PRZEZ
     okres WYMAGANEGO dostępu DO tych informacji, WYNIKAJĄCY z
     przepisów EMERYTALNYCH, rentowych ORAZ podatkowych, NIE
@@ -252,10 +258,9 @@ Dz.U. 2026 poz. 522], ecovispoland.pl).
     module GAAR/Ordynacja podatkowa — patrz mod-OP-ordynacja-
     podatkowa.md)
   → DOKUMENTY ZUS: kopie DOKUMENTÓW przekazanych DO ZUS —
-    **5 LAT**, JEŚLI PRZEKAZANE NIE WCZEŚNIEJ niż 1.01.2012 — ⭐
-    STARSZE dokumenty (przekazane PRZED TĄ datą) — NADAL obowiązuje
-    DŁUŻSZY, DZIESIĘCIOLETNI termin — ⚠️ RÓŻNE TERMINY DLA różnych
-    OKRESÓW przekazania, WYMAGA UWAGI przy STARSZEJ dokumentacji
+    **5 LAT** od dnia PRZEKAZANIA do ZUS (art. 47 ust. 3c ustawy o systemie
+    ubezpieczeń społecznych, t.j. Dz.U. 2026 poz. 1474); dawny termin
+    10-letni dla dokumentów sprzed 1.01.2012 upłynął już w całości
   → WNIOSEK PRAKTYCZNY: JEŚLI termin PRZECHOWYWANIA OKREŚLONO W
     RÓŻNYCH aktach PRAWNYCH obowiązujących JEDNOSTKĘ (u.o.r. +
     Ordynacja PODATKOWA + przepisy ZUS/ubezpieczeniowe) — NALEŻY

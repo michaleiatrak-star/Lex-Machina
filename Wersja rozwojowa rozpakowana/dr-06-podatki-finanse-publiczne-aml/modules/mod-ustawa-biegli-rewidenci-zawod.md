@@ -172,7 +172,10 @@ Kwalifikacja: postępowanie dyscyplinarne PIBR / nadzór PANA / spór cywilny
 Właściwy organ: Krajowy Sąd Dyscyplinarny albo sąd okręgowy z oskarżenia PANA (zasada 4) / PANA /
   sąd cywilny / WSA (jeśli decyzja administracyjna)
   ↓
-Środek: odwołanie dyscyplinarne do sądu apelacyjnego (30 dni) / skarga do WSA / pozew cywilny
+Środek: odwołanie dyscyplinarne do sądu apelacyjnego (30 dni) / od uchwały Krajowej Rady o wpisie lub
+  skreśleniu z rejestru — odwołanie do PANA za pośrednictwem Rady w 14 dni (art. 21), dopiero potem skarga
+  do WSA / od decyzji PANA o liście firm lub karze — wniosek o ponowne rozpatrzenie (art. 63 ust. 2,
+  art. 188 ust. 2) albo skarga do WSA / pozew cywilny
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
 ```

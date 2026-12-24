@@ -233,6 +233,11 @@ CAŁKOWITY ZAKAZ przewozu BEZ specjalnego zezwolenia; WYJĄTEK: przywóz/wywóz 
   art. 51; jednorazowe pozwolenie na stały wywóz wydaje minister właściwy do spraw kultury, wniosek
   przez wojewódzkiego konserwatora zabytków — art. 52; brak wymogu i dokumenty, które to
   potwierdzają — art. 59; wywóz bez pozwolenia: 3 miesiące–5 lat — art. 109
+  PRZYWÓZ dóbr kultury spoza UE (rozp. 2019/880): zakaz, gdy wywieziono je z kraju pochodzenia
+  nielegalnie (art. 3 ust. 1); znaleziska archeologiczne i części zabytków starsze niż 250 lat —
+  POZWOLENIE ministra właściwego do spraw kultury bez względu na wartość (art. 4; art. 61a ustawy);
+  inne z cz. C zał. starsze niż 200 lat i od 18 000 EUR — oświadczenie importera (art. 5).
+  Przywóz bez pozwolenia: do 2 lat i możliwy przepadek (art. 108b ustawy)
 □ PODRÓBKI/TOWARY NARUSZAJĄCE PRAWA WŁASNOŚCI INTELEKTUALNEJ — ✅
   **ZWERYFIKOWANE (2026-08-19, F-35):** organy celne UPRAWNIONE do
   zatrzymania towarów podejrzanych o naruszenie praw IP na podstawie

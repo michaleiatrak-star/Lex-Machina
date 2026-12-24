@@ -53,7 +53,8 @@ lexlege.pl, arslege.pl, prawo.pl, eli.gov.pl, infor.pl.
   została doręczona adresatowi), termin **12 miesięcy** od dnia nadania
   przesyłki, wnoszona w każdej placówce operatora, z którym zawarto
   umowę. Roszczenia przedawniają się po 12 miesiącach od nadania
-  (zawieszenie na czas reklamacji — art. 93); przyjęcie przesyłki bez
+  (zawieszenie na czas reklamacji — art. 93); usługa powszechna: sąd lub
+  ADR dopiero po wyczerpaniu reklamacji (art. 94); przyjęcie przesyłki bez
   zastrzeżeń wygasza roszczenie, wady ukryte zgłoś w 7 dni (art. 87 ust. 6).
   Odpowiedzialność operatora: Rozdział 8, z wyłączeniami (siła
   wyższa, wina nadawcy/adresata, naruszenie regulaminu).

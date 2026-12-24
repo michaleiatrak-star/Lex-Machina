@@ -27,7 +27,7 @@ Weryfikuj aktualne wymagania AI Act w eur-lex.europa.eu oraz wytycznych Urzędu 
 - ISO/IEC TR 24368 — AI. Overview of ethical and societal concerns
 - Rozporządzenie RODO — Rozp. (UE) 2016/679 (systemy AI przetwarzające dane osobowe)
   [WYMAGA WERYFIKACJI: eur-lex.europa.eu]
-- Dyrektywa o odpowiedzialności za AI — projekt COM(2022) 496 WYCOFANY przez KE (C/2025/5423, 6.10.2025), nie powołuj; odpowiedzialność za produkt: dyrektywa (UE) 2024/2853 — tylko produkty wprowadzone do obrotu po 9.12.2026 (art. 2 ust. 1), starsze: dotychczasowe przepisy KC
+- Dyrektywa o odpowiedzialności za AI — projekt COM(2022) 496 WYCOFANY przez KE (C/2025/5423, 6.10.2025), nie powołuj; odpowiedzialność za produkt: dyrektywa (UE) 2024/2853 — tylko produkty wprowadzone do obrotu po 8.12.2026 (art. 2 ust. 1 po sprostowaniu), starsze: dotychczasowe przepisy KC
 - Krajowa implementacja — ustawa o systemach sztucznej inteligencji, Dz.U. 2026 poz. 1003: organem nadzoru
   rynku jest Komisja Rozwoju i Bezpieczeństwa Sztucznej Inteligencji (art. 5)
 

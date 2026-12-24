@@ -188,9 +188,9 @@ Przed końcową odpowiedzią sprawdź:
   ustawy z 29.08.1997 r. o ochronie danych osobowych
 □ Z DNIEM 25.05.2018 r. (wejście w życie RODO + nowej krajowej ustawy
   o ochronie danych osobowych z 10.05.2018 r.) — GIODO ZASTĄPIONY przez
-  PREZESA URZĘDU OCHRONY DANYCH OSOBOWYCH (Prezes UODO) — to NIE jest
-  tylko zmiana nazwy tego samego stanowiska, lecz NOWY organ o innych
-  kompetencjach (dostosowanych do RODO)
+  PREZESA URZĘDU OCHRONY DANYCH OSOBOWYCH (Prezes UODO) — GIODO
+  „staje się Prezesem Urzędu” z mocy art. 166 ust. 1 u.o.d.o. (ciągłość
+  organu), ale z nowymi kompetencjami (dostosowanymi do RODO)
 ⭐ Jeśli klient/dokument PRZYWOŁUJE "GIODO" — w 99% przypadków chodzi o
   UODO (potoczne przyzwyczajenie terminologiczne, szczególnie u osób
   starszych lub przy starszych dokumentach/umowach sprzed 2018 r.) —
@@ -198,9 +198,9 @@ Przed końcową odpowiedzią sprawdź:
   ten temat
 □ WYJĄTEK: jeśli sprawa dotyczy zdarzenia/decyzji SPRZED 25.05.2018 r.
   — właściwe mogą być PRZEPISY PRZEJŚCIOWE dot. postępowań wszczętych
-  przez GIODO i niezakończonych do tej daty (⚠️ dokładny zakres
-  przepisów przejściowych niepotwierdzony w pełni w tej sesji —
-  RZADKI, praktycznie wygasający przypadek po tylu latach)
+  przez GIODO i niezakończonych do tej daty — prowadzi je
+  Prezes UODO na podstawie dawnej ustawy z 1997 r. i KPA (art. 160
+  ust. 1–2 u.o.d.o.) — RZADKI, praktycznie wygasający przypadek
 ```
 
 ### 9.1 Zasada subsydiarności — kiedy skarga jest właściwa
@@ -253,10 +253,12 @@ Przed końcową odpowiedzią sprawdź:
 ### 9.3 Forma, opłata, właściwość
 
 ```
-□ FORMA: pisemna (własnoręczny podpis), ELEKTRONICZNA (przez
-  Elektroniczną Skrzynkę Podawczą UODO — podpis kwalifikowany lub
-  profil zaufany/ePUAP), lub USTNIE do PROTOKOŁU w siedzibie UODO
-  (Warszawa, ul. Stawki 2 — WYMAGA wcześniejszego umówienia terminu)
+□ FORMA: pisemna (własnoręczny podpis), ELEKTRONICZNA (na
+  adres do e-Doręczeń lub przez konto w systemie urzędu — art. 63 § 1
+  KPA; UODO podaje też skrzynkę podawczą ePUAP; podpis kwalifikowany,
+  zaufany lub osobisty; zwykły E-MAIL pozostaje BEZ ROZPOZNANIA), lub USTNIE do PROTOKOŁU w siedzibie UODO
+  (Warszawa, ul. Stanisława Moniuszki 1A, 00-014 — WYMAGA wcześniejszego
+  umówienia terminu)
 □ OPŁATA: BRAK — złożenie skargi jest BEZPŁATNE dla samego
   zainteresowanego (⚠️ PRZED wejściem RODO w 2018 r. obowiązywała
   opłata — dziś JUŻ NIE)
@@ -265,7 +267,7 @@ Przed końcową odpowiedzią sprawdź:
   albo urzędowo poświadczonego odpisu pełnomocnictwa (art. 33 § 3 KPA;
   adwokat i radca uwierzytelniają odpis sami)
 □ WŁAŚCIWOŚĆ MIĘDZYNARODOWA (sprawy transgraniczne w UE): skargę można
-  złożyć do organu nadzorczego PAŃSTWA zamieszkania, miejsca pracy, LUB
+  złożyć do organu nadzorczego PAŃSTWA ZWYKŁEGO POBYTU, miejsca pracy, LUB
   miejsca POPEŁNIENIA domniemanego naruszenia — WYBÓR należy do osoby
   składającej skargę, brak sztywnego kryterium pierwszeństwa
 ```
@@ -342,7 +344,7 @@ GOTOWY WZÓR SKARGI: `pisma-proste-v2/references/SPK-skarga-do-UODO.md`
 
 - sylwiaczub.pl — elementy skargi, brak opłaty, wyjątek dla
   pełnomocnika (17 zł), żądania możliwe/niemożliwe (zakaz żądania kary).
-- politykabezpieczenstwa.pl — podstawa proceduralna KPA (art. 237 §2),
+- politykabezpieczenstwa.pl — podstawa proceduralna KPA (powołuje błędnie art. 237 § 2 — zob. 9.4),
   forma elektroniczna przez ESP UODO, wymogi formalne.
 - porady.pl — właściwość międzynarodowa, elementy z wytycznych UODO.
 - kancelariawyrzykowscy.pl — zasada subsydiarności, terminy

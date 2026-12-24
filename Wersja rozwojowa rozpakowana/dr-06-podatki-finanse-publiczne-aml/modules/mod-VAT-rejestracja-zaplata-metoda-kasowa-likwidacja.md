@@ -148,8 +148,9 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   wydania, jedno źródło branżowe określało go jako NIEPRAWOMOCNY; stał
   się prawomocny później wskutek braku skutecznego zaskarżenia —
   potwierdzone przez WIELE źródeł z lat 2022+ jako "wyrok prawomocny")
-  oraz I SA/Łd 417/20 z 27.11.2020 (przywrócenie do rejestru na
-  podstawie art. 96 ust. 9j). Linia zgodna też z wcześniejszym
+  oraz I SA/Łd 417/20 z 27.11.2020 (skarga na WYKREŚLENIE z art. 96
+  ust. 9 pkt 5 — oddalona; art. 96 ust. 9j wskazany jako droga powrotu
+  po obaleniu podejrzenia). Linia zgodna też z wcześniejszym
   wyrokiem NSA z 25.06.2012, I FSK 1370/11, oraz szeregiem wyroków WSA
   z 2019 (Gdańsk I SA/Gd 392/19 — czynność materialno-techniczna, ale
   z obowiązkiem pisemnego zawiadomienia; Gliwice 1.08.2019,
@@ -330,7 +331,9 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 
 ⛔ WYJĄTKI — obowiązek podatkowy NA ZASADACH OGÓLNYCH mimo metody
   kasowej: WNT, import usług, dostawy, dla których podatnikiem jest
-  nabywca (odwrotne obciążenie). Metoda kasowa ICH NIE OBEJMUJE.
+  nabywca (odwrotne obciążenie), a także **WDT** (art. 20 ust. 1–4),
+  bony (art. 8a ust. 1 i 3) i dostawy przez platformy (art. 7a) —
+  art. 21 ust. 6 pkt 2. Metoda kasowa ICH NIE OBEJMUJE.
 
 ⭐ REZYGNACJA (art. 21 ust. 3): nie wcześniej niż po upływie
   **12 MIESIĘCY** stosowania metody, po uprzednim pisemnym
@@ -385,7 +388,10 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   ⭐ SPRZĘŻENIE Z KOREKTĄ WIELOLETNIĄ: przy środkach trwałych sprawdź
   RÓWNOLEGLE art. 91 ust. 4–6 (`mod-VAT-sankcje-bony-odliczenia.md`
   sekcja 4i) — likwidacja w okresie korekty 5/10 lat może generować
-  ODRĘBNY obowiązek korekty. NIE ZAKŁADAJ, że remanent go konsumuje.
+  ODRĘBNY obowiązek korekty. Towar opodatkowany w remanencie uważa się
+  do końca okresu korekty za wykorzystywany do czynności OPODATKOWANYCH
+  (ust. 4 i ust. 6 pkt 1): przy pełnym odliczeniu korekta nie zmniejsza
+  podatku naliczonego, przy częściowym — może go zwiększyć (ust. 5 — jednorazowo).
 
 ⭐ MOMENT (art. 14 ust. 5): spis z natury sporządza się NA DZIEŃ
   rozwiązania spółki lub zaprzestania wykonywania czynności

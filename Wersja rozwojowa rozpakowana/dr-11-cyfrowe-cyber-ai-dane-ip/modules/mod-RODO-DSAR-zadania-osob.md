@@ -74,7 +74,8 @@ Jedno pismo może zawierać KILKA żądań — klasyfikuj i terminuj każde osob
 □ art. 12 ust. 5 — ewidentnie bezzasadne / nadmierne (zwł. ustawiczny charakter)?
   → opłata rozsądna ALBO odmowa; udokumentuj ocenę (ciężar dowodu!)
 □ wyjątki specyficzne dla prawa (zwł. art. 17 ust. 3, art. 20 ust. 4, art. 15 ust. 4)
-□ ograniczenia krajowe (art. 23 RODO): UODO art. 2 (prasa, twórczość, wypowiedź akademicka), art. 5
+□ ograniczenia krajowe (art. 23 RODO): UODO art. 2 (prasa, twórczość, wypowiedź akademicka;
+  nie wyłącza art. 17 RODO — odmowa usunięcia tylko z art. 17 ust. 3 lit. a), art. 5
   (administrator z zadaniem publicznym), art. 5a (dane od podmiotu publicznego, który tego zażądał —
   odpowiedz tak, by nie ujawnić przetwarzania), art. 6 + przepisy sektorowe — weryfikuj ISAP/ELI
 □ dane osób trzecich w kopii → pseudonimizacja / redakcja przed wydaniem

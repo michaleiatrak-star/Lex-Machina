@@ -61,7 +61,9 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
   8) ZOBOWIĄZANIA: w kwocie wymagającej zapłaty (finansowe — także
      skorygowana cena nabycia, pkt 8a)
   9) REZERWY: w uzasadnionej, wiarygodnie oszacowanej wartości
-  10) KAPITAŁY własne oraz pozostałe aktywa i pasywa: wartość NOMINALNA
+  10) KAPITAŁY własne oraz pozostałe aktywa i pasywa: wartość NOMINALNA;
+     WYJĄTKI: udziały (akcje) własne — cena nabycia (pkt 9a), kapitał akcyjny
+     P.S.A. — wysokość wpisana w rejestrze (pkt 9b)
   WALUTY OBCE na dzień bilansowy: średni kurs NBP z tego dnia (art. 30
   ust. 1 pkt 1)
 
@@ -154,6 +156,9 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
      `part-04-mikro-biegly-przechowywanie.md`; ZASYGNALIZOWANE JEST tu BEZPOŚREDNIE POWIĄZANIE strukturalne
      między "kto MUSI mieć rozszerzone sprawozdanie" a "kto MUSI
      poddać się badaniu" — TE progi SĄ ZE SOBĄ POWIĄZANE)
+  3) alternatywnej spółki inwestycyjnej (ASI) — NIEZALEŻNIE od wielkości
+     (art. 45 ust. 3 pkt 3), ponadto zestawienie lokat (ust. 3b) i zestawienie
+     informacji dodatkowych o spółce (ust. 3c)
   DODATKOWE ELEMENTY:
   4) ZESTAWIENIE ZMIAN W KAPITALE (FUNDUSZU) WŁASNYM
   5) RACHUNEK PRZEPŁYWÓW PIENIĘŻNYCH (RPP, "cash flow") — ⭐
@@ -242,7 +247,7 @@ Kwalifikatory sprawdzone z t.j. Dz.U. 2026 poz. 522 w ELI 2026-12-19; nowelizacj
 | art. 53 ust. 3 | Jednostki badane: podział/pokrycie wyniku dopiero po zatwierdzeniu poprzedzonym opinią biegłego (bez zastrzeżeń lub z zastrzeżeniami); inaczej nieważny z mocy prawa |
 | art. 53 ust. 4 | Jednostki niebadane: podział wyniku po zatwierdzeniu |
 
-Praktyka: członek zarządu, który nie zgadza się ze sprawozdaniem, nie blokuje go milczeniem; składa odmowę podpisu z uzasadnieniem (art. 52 ust. 2). Opinia z zastrzeżeniem nie blokuje podziału zysku (art. 53 ust. 3); odmowa wydania opinii i opinia negatywna nie są wymienione. Sankcje za niesporządzenie, niezatwierdzenie, niezłożenie - sekcja 5 (part-05).
+Praktyka: członek zarządu, który nie zgadza się ze sprawozdaniem, nie blokuje go milczeniem; składa odmowę podpisu z uzasadnieniem (art. 52 ust. 2). Opinia z zastrzeżeniem nie blokuje podziału zysku (art. 53 ust. 3); odmowa wydania opinii i opinia negatywna nie są wymienione. Sankcje za niesporządzenie, niepoddanie badaniu, niezłożenie - sekcja 5 (part-05); samego niezatwierdzenia art. 77 i 79 nie wymieniają (niezatwierdzone sprawozdanie i tak składa się w rejestrze - art. 69 ust. 2).
 
 ## 4g. Zdarzenia po dniu bilansowym i błędy lat ubiegłych (art. 54)
 

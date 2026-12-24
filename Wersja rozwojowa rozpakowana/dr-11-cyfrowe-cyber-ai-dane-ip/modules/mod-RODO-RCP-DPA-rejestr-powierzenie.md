@@ -39,7 +39,7 @@ WSPÓLNE ZASADY DLA MODUŁU:
 □ kategorie osób, których dane dotyczą
 □ kategorie danych osobowych
 □ kategorie odbiorców (w tym w państwach trzecich / org. międzynarodowych)
-□ transfery do państw trzecich + dokumentacja zabezpieczeń (rozdz. V)
+□ transfery do państw trzecich z NAZWĄ państwa lub organizacji (lit. e); dokumentacja zabezpieczeń — przy transferze z art. 49 ust. 1 akapit drugi
 □ planowane terminy usunięcia poszczególnych kategorii danych (retencja)
 □ ogólny opis środków technicznych i organizacyjnych (art. 32 ust. 1)
 ```
@@ -63,7 +63,7 @@ Umowa MUSI stanowić, że podmiot przetwarzający:
 | g | po zakończeniu usług USUWA lub ZWRACA dane (wybór administratora) + usuwa kopie | □ |
 | h | udostępnia informacje niezbędne do wykazania zgodności + umożliwia AUDYTY i inspekcje | □ |
 
-Plus elementy opisowe (art. 28 ust. 3 zd. 1): przedmiot, czas trwania, charakter i cel przetwarzania, rodzaj danych, kategorie osób, obowiązki i prawa administratora. Plus transfery: rozdz. V (decyzja adekwatności / SCC / BCR) — weryfikuj aktualne SCC na EUR-Lex, nie z pamięci.
+Forma: pisemna, w tym elektroniczna (art. 28 ust. 9; tak samo RCP — art. 30 ust. 3). Plus elementy opisowe (art. 28 ust. 3 zd. 1): przedmiot, czas trwania, charakter i cel przetwarzania, rodzaj danych, kategorie osób, obowiązki i prawa administratora. Plus transfery: rozdz. V (decyzja adekwatności / SCC / BCR) — weryfikuj aktualne SCC na EUR-Lex, nie z pamięci.
 
 ```
 WYNIK KONTROLI:

@@ -189,7 +189,8 @@ WYŁĄCZENIE JEDNOSTKI ZALEŻNEJ SPOD KONSOLIDACJI (art. 57): KONKRETNE
   portfelowych nabywanych "NA wyjście") — pozostałe
   przesłanki: poważne DŁUGOTERMINOWE ograniczenia kontroli (pkt 2),
   niewspółmierne koszty lub zwłoka w uzyskaniu danych (pkt 3) oraz
-  NIEISTOTNOŚĆ danych jednostki (art. 58)
+  NIEISTOTNOŚĆ danych jednostki (art. 58 ust. 1; NIE, gdy dane kilku
+  takich jednostek są łącznie istotne — ust. 2)
 
 MSR OBOWIĄZKOWE dla skonsolidowanych sprawozdań emitentów i banków
   (art. 55 ust. 5); DECYZJA O STOSOWANIU MSR: skonsolidowane sprawozdania JEDNOSTEK

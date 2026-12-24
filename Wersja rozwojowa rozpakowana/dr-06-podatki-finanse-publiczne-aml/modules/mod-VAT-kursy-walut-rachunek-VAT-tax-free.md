@@ -167,8 +167,9 @@
 ⭐⭐ RACHUNEK TECHNICZNY (art. 108b ust. 10–15) — sytuacja po zamknięciu
   rachunku rozliczeniowego:
   gdy na dzień rozwiązania umowy rachunku rozliczeniowego podatnik
-  ma środki na rachunku VAT i ich nie przeniósł ani nie wystąpił
-  o uwolnienie — bank przeksięgowuje je na wyodrębniony **RACHUNEK
+  ma środki na rachunku VAT i nie wskazał innego swojego rachunku VAT
+  w tym banku, a bank nie ma informacji o postanowieniu z art. 108b ust. 4
+  (sam złożony wniosek nie wystarcza) — bank przeksięgowuje je na wyodrębniony **RACHUNEK
   TECHNICZNY** (art. 62e Prawa bankowego).
   □ ust. 10 — podatnik może wystąpić o zgodę na WYPŁATĘ tych środków,
   □ ust. 11 — we wniosku wskazuje numer rachunku VAT, z którego

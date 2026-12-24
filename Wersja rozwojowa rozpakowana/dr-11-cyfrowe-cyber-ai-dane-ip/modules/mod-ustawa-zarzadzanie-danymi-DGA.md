@@ -28,7 +28,7 @@ Stosuje rozporządzenie (UE) 2022/868 (DGA). Nie myl z ustawą o otwartych danyc
 - Wniosek do podmiotu sektora publicznego za pośrednictwem ministra do spraw informatyzacji (art. 7).
 - Wezwanie do wyjaśnień (art. 8); wynik: informacja o braku danych, oferta albo odmowa (art. 9); treść oferty (art. 10).
 - Wnioskodawca w 14 dni przyjmuje ofertę albo wnosi sprzeciw; milczenie = wycofanie wniosku (art. 11); opłata (art. 12); udostępnienie (art. 13).
-- Po sprzeciwie — decyzja odmowna; odwołanie do ministra do spraw informatyzacji (art. 14).
+- Po sprzeciwie — decyzja odmowna; odwołanie od niej i od odmowy wydanej bez oferty (art. 9 pkt 3) do ministra do spraw informatyzacji (art. 14).
 - Prawo wyłączne (art. 15); opłaty — kryteria ministra (art. 5); odpowiednio KPA (art. 2, 16).
 
 ## 3. Pośrednictwo danych i altruizm danych

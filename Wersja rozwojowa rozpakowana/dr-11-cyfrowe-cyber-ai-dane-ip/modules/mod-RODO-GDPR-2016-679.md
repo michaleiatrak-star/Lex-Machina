@@ -27,7 +27,7 @@ zgody marketingowe, monitoring pracowników, administrator vs. podmiot przetwarz
 
 - Rozporządzenie RODO (UE) 2016/679 → eur-lex.europa.eu
 - Ustawa o ochronie danych osobowych (UODO) → isap.sejm.gov.pl
-- Dane przetwarzane przez Policję i inne organy do zwalczania przestępczości lub wykonywania kar — RODO się nie stosuje (art. 2 ust. 2 lit. d), lecz ustawa z 14.12.2018 (Dz.U. 2023 poz. 1206 t.j.); skarga do Prezesa UODO w 30 dni (art. 50 ust. 1)
+- Dane przetwarzane przez Policję i inne organy do zwalczania przestępczości lub wykonywania kar — RODO się nie stosuje (art. 2 ust. 2 lit. d), lecz ustawa z 14.12.2018 (Dz.U. 2023 poz. 1206 t.j.); skarga do Prezesa UODO w 30 dni od powzięcia wiadomości o naruszeniu lub informacji od administratora (art. 50 ust. 1); ustawa nie obejmuje danych w aktach spraw i czynności prowadzonych m.in. na podstawie KPK, KKW, KKS i KPW (art. 3 pkt 1)
 - Kodeks pracy — monitoring (art. 22²–22³ KP) → isap.sejm.gov.pl
 
 ⚠️ RODO to rozporządzenie UE — tekst weryfikuj w EUR-LEX, nie tylko ISAP.

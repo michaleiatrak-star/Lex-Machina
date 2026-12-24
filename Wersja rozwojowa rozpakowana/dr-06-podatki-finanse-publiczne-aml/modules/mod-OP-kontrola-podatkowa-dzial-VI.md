@@ -66,7 +66,9 @@ PORÓWNAWCZA
 ⭐ MIEJSCE prowadzenia CZYNNOŚCI: siedziba KONTROLOWANEGO, miejsce
   przechowywania DOKUMENTACJI, miejsca PROWADZENIA działalności —
   MOŻLIWE RÓWNIEŻ W siedzibie ORGANU podatkowego, ALE TYLKO za
-  ZGODĄ podatnika (⚠️ RÓŻNICA względem kontroli celno-skarbowej,
+  ZGODĄ podatnika (art. 285b OP; wyjątek: u MIKROprzedsiębiorcy, po czynnościach
+  na miejscu, analiza dokumentów i protokół bez zgody — art. 55 ust. 6a
+  Prawa przedsiębiorców) (⚠️ RÓŻNICA względem kontroli celno-skarbowej,
   gdzie TAKA zgoda NIE jest wymagana)
 
 ⭐ WYJĄTEK — kontrola BEZ uprzedniego zawiadomienia: katalog w
@@ -93,6 +95,11 @@ PORÓWNAWCZA
 ⭐⭐ PODSTAWA: tylko naruszenie przepisów wymienionych w art. 59 ust. 1
   (art. 48 ust. 1–11, art. 49, 50 ust. 1 i 5, 51 ust. 1, 54 ust. 1,
   55 ust. 1 i 2, 55a, 58), nie sama niezgoda na kontrolę
+  ⛔ Art. 55a (częstotliwość kontroli według kategorii ryzyka) NIE dotyczy
+  kontroli organów KAS, w tym naczelnika US (art. 55a ust. 3 pkt 1)
+  Limit z art. 55 ust. 1 (kontrole organu w roku kalendarzowym, dni robocze):
+  mikro 6, mały 18, średni 24, pozostali 48; wyjątki w ust. 2, wydłużenie
+  do dwukrotności w ust. 4–6a
 
 ⭐ WYMOGI FORMALNE: sprzeciw MUSI zawierać STOSOWNE uzasadnienie —
   PRZEDSIĘBIORCA MUSI RÓWNIEŻ ZAWIADOMIĆ NA PIŚMIE kontrolujących O
@@ -138,7 +145,9 @@ DEREGULACYJNY (BRZOSKI)
      tym dniem i nie zakończono przed nim (art. 2 ustawy Dz.U. 2025 poz. 1414)
   2) ZASADA rozstrzygania NIEDAJĄCYCH się usunąć WĄTPLIWOŚCI co DO
      stanu FAKTYCZNEGO na KORZYŚĆ podatnika — ZASTOSOWANIE W
-     postępowaniach WSZCZYNANYCH z URZĘDU (art. 122 § 2 OP) — OGRANICZONA
+     postępowaniach WSZCZYNANYCH z URZĘDU (art. 122 § 2 OP), TAKŻE
+     wszczętych i niezakończonych przed 4.11.2025 (art. 2 ustawy Dz.U.
+     2025 poz. 1417) — OGRANICZONA
      WYJĄTKAMI (m.in. strony o SPORNYCH interesach, ważny interes PUBLICZNY, obowiązek DOWODOWY strony)
      — ⚠️ NIE jest to ZASADA bezwzględna, WYMAGA oceny W
      konkretnych OKOLICZNOŚCIACH

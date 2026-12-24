@@ -142,6 +142,8 @@ WARUNEK proceduralny: zezwolenia wydaje się po uzyskaniu POZYTYWNEJ
   OPINII gminnej komisji rozwiązywania problemów alkoholowych — wyłącznie
   o zgodności LOKALIZACJI punktu z uchwałami rady gminy z art. 12
   ust. 1–3 (art. 18 ust. 3a)
+[OD 2027-01-01: 2026/875] art. 18 ust. 3aa — komisja wydaje opinię w 30 dni
+  od żądania; brak opinii w terminie = opinia POZYTYWNA
 ```
 
 ### 2. Czas trwania zezwolenia
@@ -220,6 +222,12 @@ SKUTEK: ponowny wniosek nie wcześniej niż po 3 LATACH od wydania
   przedsiębiorcy — TO OZNACZA: odpowiedzialność przedsiębiorcy za
   sprzedaż nieletniemu jest PRAKTYCZNIE OBIEKTYWNA (surowsza niż przy
   zwykłej "należytej staranności" biznesowej)
+
+⭐ ODPOWIEDZIALNOŚĆ KARNA (niezależnie od cofnięcia zezwolenia): sprzedaż
+  lub podanie alkoholu wbrew zakazowi (np. nieletniemu), bez zezwolenia
+  albo wbrew jego warunkom — PRZESTĘPSTWO, grzywna; odpowiada też
+  kierownik zakładu za brak nadzoru; możliwy przepadek alkoholu i zakaz
+  działalności (art. 43 ust. 1–4)
 ```
 
 ### 5. Ograniczenia godzinowe i lokalne (art. 12 ust. 4)
@@ -447,9 +455,10 @@ zastępuje art. 12a.
   wpisu do rejestru
 □ Prawo DOPUSZCZA wytwarzanie na własny użytek NIEKTÓRYCH produktów
   fermentowanych o niskiej zawartości alkoholu BEZ wymogu rejestracji
-  (⚠️ dokładny katalog — np. wino domowe/piwo domowe w określonych
-  granicach — NIE zweryfikowany w pełni w tej sesji, sprawdź na ISAP
-  — to PRAWDOPODOBNIE dotyczy PROSTEJ FERMENTACJI, nie DESTYLACJI,
+  (piwo, wino i napoje fermentowane, wytwarzane domowym sposobem przez
+  osobę fizyczną na własny użytek i nie na sprzedaż — poza obowiązkiem
+  produkcji w składzie podatkowym, art. 47 ust. 1 pkt 3 ustawy o podatku
+  akcyzowym; dotyczy to FERMENTACJI, nie DESTYLACJI,
   która jest tym, co odróżnia bimber od wina/piwa domowego)
 □ NALEWKI i inne napoje spirytusowe wytworzone domowym sposobem, na własny
   użytek i nieprzeznaczone do obrotu — poza ustawą z 2006 r. (art. 1
