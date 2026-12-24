@@ -205,7 +205,9 @@ ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy) — § 98 rozp.:
     WIELORODZINNYCH i zamieszkania zbiorowego: min. **60 M**
   → Od innych budynków (niewymienionych wyżej): **20 M**
   → Od budynku samej stacji paliw: **10 M**
-  → Od miejsc postojowych/granicy działki: **10 M**
+  → Od miejsc postojowych/granicy działki/krawędzi jezdni: **10 M**
+  → Od granicy lasu: **20 M** (bez zmniejszenia z § 124 ust. 2);
+    od linii elektroenergetycznych — § 124 ust. 1 pkt 8–9
   → ZMNIEJSZENIE O POŁOWĘ (§ 124 ust. 2): ściana REI 120 zasłaniająca
     zbiornik (NIE dotyczy progów 30 m i 60 m), butle do 440 kg w
     kontenerach ażurowych LUB zbiorniki podziemne
@@ -221,12 +223,17 @@ ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy) — § 98 rozp.:
   cytowaniem w piśmie
 
 DODATKOWE WYMOGI OPERACYJNE:
-  → Podczas napełniania zbiornika ze stacji: wydawanie paliwa
-    WSTRZYMANE, pojazdy czekające min. 10 m od cysterny (wyjątek przy
-    odpowiednim rozstawieniu dystrybutorów)
+  → Podczas napełniania zbiornika stacji: strefa 2 zagrożenia
+    wybuchem 1,5 m od włazu i płaszcza cysterny, gdy właz jest otwarty
+    (załącznik, ust. 1 pkt 9); rozp. 2023/1707 NIE zawiera zakazu
+    wydawania paliwa ani odległości 10 m od cysterny — sprawdź
+    instrukcję stacji
   → Przeglądy środków gaśniczych: MIN. RAZ W ROKU (brak = odpowiedzialność
     prawna)
-  → Szkolenia ppoż. personelu: NIE RZADZIEJ niż co **2 LATA**
+  → Personel: zapoznanie z przepisami przeciwpożarowymi (art. 4 ust. 1
+    pkt 6 ustawy o ochronie przeciwpożarowej) — bez ustawowego cyklu;
+    raz na **2 LATA** aktualizuje się instrukcję bezpieczeństwa
+    pożarowego (§ 6 ust. 7 rozp. MSWiA, t.j. Dz.U. 2023 poz. 822)
   → Zadaszenie stanowiska tankowania LPG: wysokość w świetle min.
     **2,5 M**, wyposażone w instalację odgromową
 

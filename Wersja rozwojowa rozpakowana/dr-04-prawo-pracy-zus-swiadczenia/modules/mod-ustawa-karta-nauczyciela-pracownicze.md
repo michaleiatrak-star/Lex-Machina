@@ -59,7 +59,8 @@ Art. 30 ust. 6, 6a — stawki i warunki dodatków określa regulamin organu
 Art. 35 — godziny ponadwymiarowe: bez zgody do 1/4 pensum, za zgodą do 1/2
   (ust. 1; wyjątek dla przedmiotów zawodowych: ust. 1a); wynagrodzenie także
   za godziny niezrealizowane z przyczyn niedotyczących nauczyciela, gdy był
-  gotów do pracy (ust. 3e).
+  gotów do pracy (ust. 3e). Kobieta w ciąży i osoba wychowująca dziecko do lat 4 —
+  godziny ponadwymiarowe TYLKO za zgodą, także do 1/4 pensum (ust. 4).
 
 Art. 47 — nagroda jubileuszowa: 20 lat 75%, 25 lat 100%, 30 lat 150%, 35 lat
   200%, 40 lat 300%, 45 lat 400% wynagrodzenia miesięcznego.

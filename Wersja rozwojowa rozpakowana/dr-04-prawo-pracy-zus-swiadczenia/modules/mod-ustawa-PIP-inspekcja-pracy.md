@@ -259,7 +259,10 @@ o powierzaniu pracy cudzoziemcom (art. 8).
   § 1b–1bc — przy recydywie do 10 000 zł (było 5 000 zł).
 ```
 
-⭐ **Przepis przejściowy (art. 15-16 ustawy nowelizującej):**
+⭐ **Przepisy przejściowe (art. 13–16 ustawy nowelizującej):**
+- Art. 13: do postępowań kontrolnych wszczętych i niezakończonych przed
+  08.07.2026 stosuje się przepisy dotychczasowe — w takiej kontroli nie ma
+  decyzji o stwierdzeniu istnienia stosunku pracy (6.2).
 - Art. 15: do postępowań sądowych WSZCZĘTYCH i NIEZAKOŃCZONYCH przed
   wejściem w życie (08.07.2026), w których PIP wniosła powództwo o
   ustalenie stosunku pracy — stosuje się przepisy KPC w BRZMIENIU
@@ -284,11 +287,12 @@ skierowanie do TK).
 ```
 □ Spór o kwalifikację B2B/zlecenie ↔ umowa o pracę: rozważ wniosek o interpretację
   indywidualną GIP (art. 14b, 40 zł) jako szybszą i tańszą alternatywę/uzupełnienie
-  postępowania przed sądem pracy — ALE: nie składaj wniosku, jeśli sprawa jest już objęta
-  kontrolą PIP/ZUS (interpretacja nie zostanie wydana).
+  postępowania przed sądem pracy — ALE: nie składaj wniosku, jeśli sprawa jest już
+  przedmiotem postępowania administracyjnego PIP lub ZUS (interpretacja nie zostanie wydana).
 □ Pracownik/zleceniobiorca: decyzja reklasyfikacyjna PIP (6.2) to nowa, niezależna od sądu
   pracy droga ustalenia stosunku pracy — ale dopiero po niewykonaniu polecenia inspektora
-  przez zatrudniającego (proces dwuetapowy).
+  przez zatrudniającego (proces dwuetapowy). Decyzja ustala umowę o pracę co do zasady od dnia
+  jej wydania (art. 34 ust. 2f, wyjątek ust. 2g ustawy o PIP) — za okres wcześniejszy potrzebne powództwo.
 □ Pracodawca: ryzyko finansowe wykroczeń z art. 281–283 KP wzrasta nawet 2–3×
   (60 000–90 000 zł) od 08.07.2026 — w analizie ryzyka uwzględnij datę zdarzenia.
 ```

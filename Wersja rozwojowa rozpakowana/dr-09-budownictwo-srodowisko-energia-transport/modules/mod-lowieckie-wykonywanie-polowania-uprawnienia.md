@@ -315,11 +315,15 @@ Trzy odrębne podstawy i trzy różne organy — częsty punkt pomyłki:
   wykonania odłowu/odstrzału — ustawa nie precyzuje trybu wejścia na
   cudzy grunt w tym kontekście. Istotne przy obronie właściciela
   nieruchomości, na której planowane jest wykonanie decyzji.
-- **Zastosowanie praktyczne:** najczęściej dziki, lisy, jenoty w
+- **Tryb:** odwołanie od decyzji starosty rozpoznaje SKO (art. 17 pkt 1 KPA; to samo
+  postanowienie NSA II OW 131/15).
+- **Zastosowanie praktyczne:** najczęściej dziki i lisy (tylko „zwierzyna”, czyli gatunki z listy
+  łownych; jenot nie jest łowny od 1.04.2022 — Dz.U. 2022 poz. 696) w
   granicach miast lub przy obiektach infrastruktury krytycznej (np.
-  lotniska) — **NIE może być podstawą** odstrzału ze względu na ochronę
-  zdrowia zwierząt gospodarskich/gospodarki hodowlanej (dobro chronione
-  przepisem to funkcjonowanie obiektu, nie stan sanitarny zwierząt).
+  lotniska). Sama ochrona zdrowia zwierząt gospodarskich nie wystarcza
+  według brzmienia przepisu (wymaga zagrożenia funkcjonowania obiektu
+  produkcyjnego albo użyteczności publicznej) — wniosek z wykładni
+  językowej, bez potwierdzenia w orzecznictwie.
 
 ### Ust. 4 — wykonawcy
 Odstrzały redukcyjne i zastępcze **mogą przeprowadzać wyłącznie osoby
@@ -327,11 +331,8 @@ uprawnione do wykonywania polowania** (zob. § 1 niniejszego modułu —
 art. 42).
 
 ### Opłata skarbowa
-Wniosek o zezwolenie z art. 45 ust. 3 — opłata skarbowa (wysokość zmienna
-w czasie wg BIP-ów urzędów; ⚠️ potwierdzić aktualną stawkę przy sprawie —
-różne źródła BIP podają 10 zł w różnych latach, ale to podustawowa
-opłata podlegająca zmianom tabeli opłat skarbowych, nie do przyjęcia
-automatycznie bez weryfikacji aktualności).
+Decyzja z art. 45 ust. 3 wydana na wniosek — 10 zł (część I poz. 53 załącznika do ustawy o opłacie
+skarbowej, t.j. Dz.U. 2026 poz. 1395: decyzja inna niż wymieniona w załączniku); stawka ustawowa, nie gminna.
 
 ---
 
@@ -422,5 +423,4 @@ z rejestru F-93/WARN-OTWARTE — **ZAMKNIĘTE**.
 5. ✅ Bioasekuracja — art. 42 ust. 1b, 10a i 10b.
 6. ✅ Metryka Dz.U. ustawy z 21.11.2025 r. o zdrowiu zwierząt — **ZAMKNIĘTE
    2026-08-18** (Dz.U. 2025 poz. 1795, patrz § 7 wyżej, propagacja z F-93).
-7. Aktualna stawka opłaty skarbowej za wniosek z art. 45 ust. 3 (zmienna
-   w czasie, nie przyjmować automatycznie z BIP bez weryfikacji daty).
+7. ✅ Opłata skarbowa za decyzję z art. 45 ust. 3 — 10 zł (§ 6).

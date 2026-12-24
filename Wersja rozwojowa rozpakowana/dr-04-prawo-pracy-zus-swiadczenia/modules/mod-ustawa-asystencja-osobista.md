@@ -24,7 +24,7 @@ source_policy: "RZĄD 1 only"
 
 ## 2. Przyznanie prawa (rozdział 3)
 
-- Decyzja wojewódzkiego zespołu do spraw orzekania o niepełnosprawności (Zespół; art. 2) na wniosek złożony do Zespołu właściwego według miejsca zamieszkania (art. 16–17); dostęp do środków technicznych w oddziałach ZUS, a na uzasadniony wniosek w powiecie lub w miejscu zamieszkania, w 7 dni (art. 18). Termin rozpatrzenia: 120 dni dla wniosków złożonych do 31.12.2028, 90 dni do 30.06.2030, 60 dni do 30.06.2031 (art. 122).
+- Decyzja wojewódzkiego zespołu do spraw orzekania o niepełnosprawności (Zespół; art. 2) na wniosek złożony do Zespołu właściwego według miejsca zamieszkania (art. 16–17), wyłącznie w postaci elektronicznej, z formularzem samooceny (art. 19 ust. 4 pkt 2 i ust. 5); dostęp do środków technicznych w oddziałach ZUS, a na uzasadniony wniosek w powiecie lub w miejscu zamieszkania, w 7 dni (art. 18). Termin rozpatrzenia: 120 dni dla wniosków złożonych do 31.12.2028, 90 dni do 30.06.2030, 60 dni do 30.06.2031 (art. 122).
 - Ustalenie potrzeby przez 2-osobowy Skład: formularz samooceny, wywiad bezpośredni i obserwacja, ocena poziomu potrzeby (art. 9–11); w Składzie w miarę możliwości osoba z niepełnosprawnością (art. 14); ochrona jak funkcjonariusza publicznego (art. 13).
 - Wymiar miesięczny: 20–240 godzin (18–65 lat; w 2028 r. najwyżej 200, w 2029 r. najwyżej 220 — art. 121) albo 20–80 godzin (13–18 lat); niewykorzystane godziny do 31 grudnia, najwyżej dwukrotność miesięcznego wymiaru (art. 21).
 - Decyzja na okres od roku do 5 lat; określa wymiar, obszary i czynności, poziom stawki, okres (art. 22). Zmiana potrzeb (art. 24); kolejna decyzja — wniosek najwcześniej 6 miesięcy przed upływem (art. 25).

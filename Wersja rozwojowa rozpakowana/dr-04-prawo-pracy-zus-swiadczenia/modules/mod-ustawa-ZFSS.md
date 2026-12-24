@@ -42,6 +42,8 @@ Obowiązkowe:    Pracodawcy zatrudniający na 1 stycznia ≥ 50 pracowników w p
 Na wniosek ZZ:  Pracodawcy 20–49 pracowników (tak samo liczonych) — obowiązek na wniosek zakładowej organizacji związkowej (art. 3 ust. 1c)
 Sektor publ.:   Jednostki budżetowe i samorządowe zakłady budżetowe — zawsze, bez względu na liczbę pracowników (art. 3 ust. 2)
 Opcjonalne:     Pozostali < 50 pracowników — mogą tworzyć lub wypłacać świadczenie urlopowe (art. 3 ust. 3)
+Wpłata:         odpis na rachunek Funduszu do 30 września, w tym co najmniej 75% do 31 maja (art. 6 ust. 2; nie dotyczy
+                tworzących dobrowolnie, ust. 2a)
 Szkolnictwo:    Nauczyciele — odpis według art. 53 Karty Nauczyciela; pozostali pracownicy szkół — ta ustawa (art. 5 ust. 8 pkt 2)
 ```
 

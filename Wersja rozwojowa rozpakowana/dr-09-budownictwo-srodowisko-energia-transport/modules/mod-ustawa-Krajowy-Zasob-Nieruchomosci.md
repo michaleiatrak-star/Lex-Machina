@@ -28,7 +28,7 @@
 
 ⚠️ **Granice tej weryfikacji — czytaj przed użyciem w sprawie:**
 - Odczytany jest **tekst ustawy** (t.j. 2026 poz. 1299). Art. 112–128 (zmiany w innych ustawach) są w t.j. „pominięte".
-- **Akty wykonawcze** — treści nie czytano. ELI wskazuje m.in.: statut KZN (DU/2022/2837, t.j.; art. 4 ust. 6), przetargi (DU/2019/2382; art. 54 ust. 8), wzór wykazu (DU/2019/2300, t.j.; art. 17), wynagrodzenie RN (DU/2017/2061; art. 32 ust. 8). ⛔ Sprawdź aktualny t.j. przed powołaniem.
+- **Akty wykonawcze** — treści nie czytano. ELI wskazuje m.in.: statut KZN (t.j. Dz.U. 2026 poz. 824; art. 4 ust. 6), przetargi (DU/2019/2382; art. 54 ust. 8), wzór wykazu (t.j. Dz.U. 2025 poz. 480; art. 17), wynagrodzenie RN (DU/2017/2061; art. 32 ust. 8). ⛔ Sprawdź aktualny t.j. przed powołaniem.
 - **Orzecznictwo** (SN, NSA, sądy powszechne) — niezweryfikowane; `orzeczenia-sadowe-v2`.
 - Zmiany po 20.10.2026 — niezweryfikowane; ⛔ fresh gate przy sprawie.
 - Numeracja artykułów w uchylonych rozdz. 6–7 (między art. 66a a art. 96) i rozdz. 9 (między art. 107 a art. 112) **nie wynika z t.j.** — nie przypisuj im numerów.

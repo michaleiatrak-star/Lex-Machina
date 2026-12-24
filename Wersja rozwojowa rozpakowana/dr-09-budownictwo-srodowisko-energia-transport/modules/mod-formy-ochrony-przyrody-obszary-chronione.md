@@ -64,13 +64,17 @@ DODATKOWO: w drodze POROZUMIENIA z sąsiednimi PAŃSTWAMI mogą być
 □ CEL: zachowanie różnorodności biologicznej, PRZYWRÓCENIE właściwego
   stanu zasobów, ODTWORZENIE zniekształconych siedlisk
 □ ORGAN USTANAWIAJĄCY zadania ochronne: MINISTER właściwy ds.
-  środowiska, w drodze ZARZĄDZENIA
+  środowiska, w drodze ZARZĄDZENIA — tylko DO CZASU ustanowienia PLANU
+  OCHRONY (art. 22 ust. 1); plan ochrony: park narodowy — ROZPORZĄDZENIE
+  ministra (art. 19 ust. 5), rezerwat — zarządzenie RDOŚ, akt prawa
+  miejscowego (ust. 6). Najpierw ustal, który akt obowiązuje
 □ ⛔ ZAKAZY USTAWOWE (art. 15 ust. 1) — obowiązują z mocy ustawy w parkach
   narodowych i rezerwatach, m.in. zakaz budowy i przebudowy obiektów
   budowlanych niesłużących celom parku/rezerwatu; wyłączenia — ust. 2.
   ODSTĘPSTWA: park narodowy — minister ds. środowiska (ust. 3); rezerwat —
   GDOŚ (ochrona przyrody, wskazane inwestycje, ust. 4) albo RDOŚ (badania,
-  cele edukacyjne, turystyczne itp., ust. 5)
+  cele edukacyjne, turystyczne itp., ust. 5); decyzja na czas określony, do
+  5 lat (ust. 6), wniosek — ust. 7
 □ ⭐ UTWORZENIE/POWIĘKSZENIE parku narodowego JEST CELEM PUBLICZNYM w
   rozumieniu ustawy o gospodarce nieruchomościami — GDY obejmuje
   nieruchomości NIEBĘDĄCE własnością Skarbu Państwa, następuje ZA
@@ -175,6 +179,12 @@ TRZY RODZAJE OCHRONY W RAMACH ZADAŃ OCHRONNYCH (dotyczy OBU: park
 □ FINANSOWANIE wdrożenia i funkcjonowania sieci — odrębnie uregulowane
   (art. 39 ustawy, ⚠️ dokładny mechanizm niepotwierdzony w pełni w tej
   sesji)
+□ ⛔ ZAKAZ USTAWOWY (art. 33 ust. 1): działania mogące, osobno lub łącznie z
+  innymi, znacząco negatywnie oddziaływać na cele ochrony obszaru — także
+  spoza jego granic. ZEZWOLENIE (art. 34): RDOŚ, na obszarach morskich
+  dyrektor urzędu morskiego; łącznie: konieczne wymogi nadrzędnego interesu
+  publicznego + brak rozwiązań alternatywnych + kompensacja przyrodnicza;
+  siedliska i gatunki PRIORYTETOWE — tylko cele z ust. 2
 □ KLUCZOWE dla INWESTORÓW: każda inwestycja MOGĄCA znacząco oddziaływać
   na obszar Natura 2000 WYMAGA szczególnej OCENY oddziaływania (patrz
   `mod-ustawa-OOS-oceny-srodowiskowe.md`, DR-09, dla PEŁNEJ procedury
@@ -361,6 +371,14 @@ WYJĄTKI:
   pomniki, stanowiska dokumentacyjne, użytki ekologiczne, zespoły
   przyrodniczo-krajobrazowe — w PRZECIWIEŃSTWIE do "wysokich" form,
   gdzie decyduje minister/RDOŚ/sejmik województwa)
+□ ⛔ ZAKAZY dla czterech form lokalnych są FAKULTATYWNE — obowiązują tylko
+  WYBRANE w uchwale spośród art. 45 ust. 1 (art. 44 ust. 2) → odczytaj
+  uchwałę. Wyjątki — art. 45 ust. 2 (m.in. inwestycja celu publicznego bez
+  alternatywy, PO UZGODNIENIU z organem ustanawiającym)
+□ USTANOWIENIE i ZNIESIENIE wymagają uzgodnienia z RDOŚ (art. 44 ust. 3a;
+  milczenie przez miesiąc = uzgodnienie, ust. 3b); zniesienie tylko z przyczyn
+  z art. 44 ust. 4 (utrata wartości, inwestycja celu publicznego bez
+  alternatywy, bezpieczeństwo powszechne) i ust. 5 (park kulturowy)
 ```
 
 ### 4.5 Ochrona gatunkowa roślin, zwierząt i grzybów (10. forma) — ✅
@@ -396,16 +414,20 @@ ZWERYFIKOWANE (2026-08-19, F-42)
      czynności/ingerencję w liczebność osobników wobec objętych nią
      gatunków (np. wiewiórka pospolita — częściowa).
   3) **OCHRONA STREFOWA** — DODATKOWY mechanizm (nie alternatywa dla
-     1-2, lecz nakładka) — wyznaczenie fizycznych STREF wokół ostoi,
+     1-2, lecz nakładka; strefę ustala DECYZJĄ RDOŚ, a bez jego zezwolenia
+     zakazane są w niej m.in. przebywanie osób, wycinka i wznoszenie
+     obiektów — art. 60 ust. 3 i 6) — wyznaczenie fizycznych STREF wokół ostoi,
      miejsc rozrodu, regularnego przebywania (głównie dla ptaków
      drapieżnych: orlik krzykliwy, bocian czarny, puchacz, bielik, orzeł
      przedni, głuszec — przykłady z praktyki RDLP Kraków, 55 stref).
 □ KATALOG ZAKAZÓW (§6 rozporządzenia o zwierzętach) — zestaw wspólny dla
   gatunków objętych ochroną ścisłą i częściową (zakres per gatunek może
-  być WĘŻSZY, nie każdy zakaz dotyczy każdego gatunku): zabijanie,
-  okaleczanie, chwytanie, przetrzymywanie, płoszenie, niepokojenie,
-  niszczenie jaj/gniazd/nor/siedlisk/stanowisk, zrywanie, wykopywanie,
-  uszkadzanie, pozyskiwanie. ⭐ Dokładny zakres zależy od KONKRETNEGO
+  być WĘŻSZY, nie każdy zakaz dotyczy każdego gatunku): UMYŚLNE zabijanie,
+  okaleczanie, chwytanie, niszczenie jaj; transport, chów, przetrzymywanie,
+  pozyskiwanie, zbywanie okazów; niszczenie siedlisk, gniazd, nor i innych
+  schronień (⚠️ te zakazy BEZ warunku umyślności); umyślne płoszenie i
+  niepokojenie — tylko gatunki oznaczone (1)–(2) w załącznikach (§ 6 ust. 2–3).
+  Zrywanie i uszkadzanie dotyczy ROŚLIN i GRZYBÓW (art. 51 ust. 1 ustawy). ⭐ Dokładny zakres zależy od KONKRETNEGO
   gatunku i właściwego załącznika — nie zakładać identycznego katalogu
   dla wszystkich gatunków bez sprawdzenia.
 □ ⭐⭐ WYJĄTEK PRAKTYCZNY: zakazy NIE dotyczą czynności związanych z
@@ -462,7 +484,8 @@ Ochrona gatunkowa                  | Minister środowiska (rozporządzenie)
   ministra)
 □ Czy inwestycja/nieruchomość klienta znajduje się NA terenie objętym
   KTÓRĄKOLWIEK z 10 form — sprawdź CENTRALNY REJESTR form ochrony
-  przyrody prowadzony przez GDOŚ (art. 113 ust. 1)
+  przyrody prowadzony przez GDOŚ (art. 113 ust. 1); ⚠️ rejestr obejmuje
+  tylko formy 1–9, brak wpisu NIE wyklucza ochrony gatunkowej (forma 10)
 □ Czy sprawa dotyczy OBSZARU CHRONIONEGO KRAJOBRAZU — sprawdź, czy
   nieruchomość leży w WYZNACZONEJ STREFIE ochrony krajobrazu (mogą
   obowiązywać INNE zakazy niż na pozostałym obszarze)

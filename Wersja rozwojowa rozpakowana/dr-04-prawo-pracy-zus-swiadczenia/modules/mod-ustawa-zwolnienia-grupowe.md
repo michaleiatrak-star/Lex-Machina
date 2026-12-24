@@ -29,6 +29,7 @@ Rozwiązywanie stosunków pracy z przyczyn niedotyczących pracowników (ekonomi
 
 ```
 □ Ile pracowników zatrudnia pracodawca? (próg stosowania ustawy: ≥ 20)
+□ Czy pracownik nie jest zatrudniony na podstawie mianowania? (ustawy nie stosuje się — art. 11)
 □ Ile wypowiedzeń planowane w ciągu 30 dni? → sprawdź czy próg zwolnień grupowych
 □ Jakie przyczyny: ekonomiczne / organizacyjne / technologiczne?
 □ Czy przeprowadzono konsultację z ZOZ lub reprezentantami?
@@ -89,13 +90,15 @@ Wliczaj też porozumienia stron z inicjatywy pracodawcy, jeżeli dotyczą co naj
 ```
 Należna z mocy prawa — pracodawca nie może się zwolnić:
 
-Staż u danego pracodawcy:
+Staż u danego pracodawcy (dolicz poprzedniego pracodawcę przy przejściu zakładu
+z art. 23¹ KP i innym następstwie prawnym — art. 8 ust. 2 w zw. z art. 36 § 1¹ KP):
   Do 2 lat:      1 miesięczne wynagrodzenie
   2–8 lat:       2 miesięczne wynagrodzenia
   Powyżej 8 lat: 3 miesięczne wynagrodzenia
 
 Maximum: 15-krotność minimalnego wynagrodzenia za pracę
-  ⚠️ Minimalne wynagrodzenie 2026: 4 806 zł → max odprawa: 72 090 zł
+  ⚠️ Minimalne wynagrodzenie 2026: 4 806 zł → max odprawa: 72 090 zł; od 1.01.2027: 4 950 zł → 74 250 zł
+     (decyduje dzień rozwiązania stosunku pracy)
   ⚠️ Weryfikuj aktualną kwotę min. wynagrodzenia przed każdą sprawą
 
 ```

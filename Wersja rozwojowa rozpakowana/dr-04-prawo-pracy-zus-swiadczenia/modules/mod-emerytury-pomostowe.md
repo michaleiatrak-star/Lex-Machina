@@ -53,7 +53,7 @@ A i B) jest szerszy niż załączniki nr 1 i 2 do ustawy pomostowej. Wyłącznie
 się dla: pracy **po 31.12.2008 r.** (art. 4 pkt 6) i całej ścieżki z **art. 49**. Kto spełnia art. 4 pkt 6,
 do 15 lat dolicza także okresy sprzed 2009 r. według starego pojęcia (art. 3 ust. 7). Stare pojęcie
 decyduje też o **rekompensacie** (art. 21).
-[NIEWERYFIKOWANE: VIII U 764/23 — sygnatura do sprawdzenia przed powołaniem]
+Tak dla art. 49: wyrok SO w Łodzi z 11.01.2024, VIII U 764/23 (SAOS; brzmienie sprzed 2024 r.).
 
 ⚠️ **15-letni staż NIE musi być nieprzerwany** — sumuje się okresy, także z różnych stanowisk
 i u różnych pracodawców. **Art. 12:** nie wlicza się okresów niewykonywania pracy, za które
@@ -152,4 +152,4 @@ emerytury pomostowej.**
 ## ⚠️ PUNKTY NIEZWERYFIKOWANE (do dociągnięcia przy konkretnej sprawie)
 
 1. Załączniki nr 1 i 2 — konkretny zawód klienta sprawdź wprost w ELI; nie zgaduj kwalifikacji.
-2. Orzecznictwo — uruchom `orzeczenia-sadowe-v2`; VIII U 764/23 niezweryfikowana.
+2. Orzecznictwo — uruchom `orzeczenia-sadowe-v2`; prawomocność VIII U 764/23 sprawdź przed powołaniem.

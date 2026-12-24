@@ -53,6 +53,9 @@ są w jednym, bardziej szczegółowym miejscu:
   czy pracodawca ZAWIADOMIŁ okręgowego inspektora PRACY i PROKURATORA
   (art. 234 §2 KP, patrz sekcja "ZAWIADOMIENIE PIP I PROKURATORA" niżej)
 □ Czy sporządzono protokół powypadkowy (obowiązek ustalenia okoliczności — art. 234 §1 KP; termin 14 dni od zawiadomienia o wypadku — § 9 ust. 1 rozporządzenia, Dz.U. 2009 nr 105 poz. 870)?
+□ Poszkodowany NIE jest pracownikiem (zlecenie, działalność, stypendysta, poseł itd. — art. 3 ust. 3 UWyp)? Zamiast protokołu
+  powypadkowego sporządza się KARTĘ WYPADKU: przy zleceniu — podmiot, na rzecz którego wykonywana jest praca; przy
+  działalności — ZUS (art. 5 ust. 1 pkt 6 i 8 UWyp)
 □ Czy pracownik podpisał/zakwestionował protokół?
   → Zakwestionowanie: złożyć uwagi na piśmie, wnioskować o uzupełnienie
 □ Czy ZUS wydał decyzję o uznaniu/odmowie uznania wypadku?
@@ -77,7 +80,11 @@ RENTA WYPADKOWA z ZUS: gdy niezdolność do pracy trwała po wypadku
 
 BRAK ŚWIADCZEŃ dla ubezpieczonego (art. 21): wyłączną przyczyną było udowodnione umyślne lub rażąco niedbałe
   naruszenie przepisów ochrony życia i zdrowia; albo nietrzeźwość / środki odurzające i znaczne przyczynienie się;
-  odmowa badania trzeźwości = utrata prawa
+  odmowa badania trzeźwości = utrata prawa, chyba że ubezpieczony udowodni przyczyny, które badanie uniemożliwiły (ust. 3)
+
+ZADŁUŻENIE: prowadzący pozarolniczą działalność i współpracujący z zaległością składkową ponad 1% minimalnego wynagrodzenia
+  w dniu wypadku (przy chorobie zawodowej: złożenia wniosku) nie mają świadczeń do spłaty całości; brak spłaty w 6 miesięcy = przedawnienie m.in. zasiłku
+  i jednorazowego odszkodowania (art. 6 ust. 2–3)
 
 ROSZCZENIA UZUPEŁNIAJĄCE Z KC (wina pracodawcy albo zasada ryzyka, art. 435 KC):
   → Renta wyrównawcza (art. 444 §2 KC)
@@ -118,6 +125,10 @@ ZUS odmawia świadczenia?
   → Odwołanie do sądu ubezpieczeń społecznych, wnoszone ZA POŚREDNICTWEM ZUS: jednorazowe odszkodowanie i zasiłek —
     sąd rejonowy, renta — sąd okręgowy (art. 477⁸ KPC)
   → Termin: 1 miesiąc od doręczenia decyzji ZUS (art. 477⁹ § 1 KPC)
+  → ⛔ Spór o uszczerbek na zdrowiu lub niezdolność do pracy: NAJPIERW sprzeciw od orzeczenia lekarza orzecznika ZUS w
+    14 DNI od jego doręczenia (do 2026-12-31 do komisji lekarskiej, art. 14 ust. 2a ustawy o FUS; [OD 2027-01-01: 2026/26]
+    art. 85f ust. 1–2 ustawy o SUS). Bez sprzeciwu sąd ODRZUCI odwołanie oparte tylko na zarzutach do orzeczenia
+    (art. 477⁹ § 3¹ KPC)
 
 Choroba zawodowa:
   → Wykaz chorób zawodowych: rozporządzenie RM z 30.06.2009 w sprawie chorób

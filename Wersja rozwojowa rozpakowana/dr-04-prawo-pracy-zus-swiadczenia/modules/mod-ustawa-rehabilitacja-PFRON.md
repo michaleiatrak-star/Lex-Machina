@@ -152,7 +152,7 @@ Stosuj bezwzględnie `shared/DISABILITY-FUNCTIONAL-ASSESSMENT.md`.
 - akty PFRON;
 - ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami;
 - KPA, jeżeli procedura administracyjna;
-- KPC przy orzeczeniach o niepełnosprawności: powiatowy zespół → wojewódzki zespół (art. 6 ust. 1) → odwołanie do sądu pracy i ubezpieczeń społecznych (art. 6c ust. 8), sąd rejonowy (art. 477⁸ § 2 pkt 4 KPC), miesiąc od doręczenia (art. 477⁹ § 1 KPC) — nie WSA.
+- KPC przy orzeczeniach o niepełnosprawności: powiatowy zespół → wojewódzki zespół (art. 6 ust. 1; odwołanie w 14 dni od doręczenia, za pośrednictwem powiatowego zespołu — § 16 ust. 1 rozporządzenia) → odwołanie do sądu pracy i ubezpieczeń społecznych (art. 6c ust. 8), sąd rejonowy (art. 477⁸ § 2 pkt 4 KPC), miesiąc od doręczenia (art. 477⁹ § 1 KPC) — nie WSA.
 
 ### Matryca funkcjonalna
 

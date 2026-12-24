@@ -70,7 +70,7 @@ i o dużym znaczeniu praktycznym dla linii obrony:
 | Wariant | Definicja | Przykład |
 |---|---|---|
 | **A. Sposób niebędący polowaniem w ogóle** | działanie, które nigdy nie mieściłoby się w katalogu dozwolonych metod z art. 4 ust. 2, niezależnie od uprawnień sprawcy | sidła/wnyki, trucizna, sieci elektryczne, pojazdy silnikowe do pościgu — metody poza dozwolonym katalogiem |
-| **B. Polowanie z naruszeniem warunków dopuszczalności** | działanie MIEŚCI SIĘ formalnie w katalogu dozwolonych metod (np. strzelanie z broni myśliwskiej), ALE narusza warunek dopuszczalności określony gdzie indziej w ustawie | osoba bez uprawnień łowieckich strzela z broni myśliwskiej; polowanie poza okresem ochronnym; polowanie bez wymaganego upoważnienia z Rozdz. 8 |
+| **B. Polowanie z naruszeniem warunków dopuszczalności** | działanie MIEŚCI SIĘ formalnie w katalogu dozwolonych metod (np. strzelanie z broni myśliwskiej), ALE narusza warunek dopuszczalności określony gdzie indziej w ustawie | osoba bez uprawnień łowieckich strzela z broni myśliwskiej; polowanie w czasie ochronnym (poza okresem polowań); polowanie bez wymaganego upoważnienia z Rozdz. 8 |
 
 **⭐⭐ KLUCZOWE ZNACZENIE PRAKTYCZNE:** wariant B oznacza, że **każde
 naruszenie warunku formalnego** dopuszczalności polowania (brak
@@ -201,8 +201,9 @@ rocznym planem łowieckim oraz odłowów na podstawie ustawy z 21.11.2025
 o zdrowiu zwierząt).
 Ustawa o zdrowiu zwierząt (21.11.2025): Dz.U. 2025 poz. 1795 (jej art. 107
 zmienił art. 42aa pkt 14 od 18.03.2026).
-Zaczynaj kwalifikację OD art. 42aa: to on definiuje bezprawność, a przepisy
-karne wyłącznie dobierają do niej sankcję.
+Zaczynaj kwalifikację OD art. 42aa: to on określa bezprawność, a przepisy
+karne dobierają sankcję. Nie obejmuje jednak wszystkich czynów: art. 51 ust. 1 pkt 2–4, 6–7a,
+art. 52 pkt 3 i 9 oraz art. 53 pkt 6 mają znamiona poza art. 42aa.
 ```
 
 ### Środki dodatkowe — przepadek (art. 54 Prawa łowieckiego)
@@ -237,7 +238,8 @@ WYKROCZENIE z art. 27b (ograniczenie wolności albo grzywna nie niższa niż 200
 PRZESTĘPSTWO (art. 27c ust. 1 ustawy, t.j. Dz.U. 2022 poz. 883 — surowsze; art. 27a to wykroczenia):
   □ Połów SIECIĄ lub innym narzędziem rybackim przez osobę NIEUPRAWNIONĄ do rybactwa
   □ Użycie PRĄDU ELEKTRYCZNEGO
-  □ Użycie MATERIAŁÓW WYBUCHOWYCH lub TRUCIZN/środków odurzających
+  □ Użycie MATERIAŁÓW WYBUCHOWYCH lub TRUCIZN/środków odurzających, GŁUSZENIE ryb,
+    NARZĘDZIA KALECZĄCE (art. 8 ust. 1 pkt 8 — z wyjątkiem m.in. haczyka wędki i harpuna kuszy)
   □ Połów w OBRĘBIE OCHRONNYM (art. 14 ust. 2) — niezależnie od skali
 ```
 
@@ -258,7 +260,8 @@ złowionej ilości.
 
 Zabijanie/chwytanie zwierząt objętych OCHRONĄ GATUNKOWĄ (niezależnie od
 tego, czy są jednocześnie zwierzyną łowną) — podstawa: ustawa o ochronie
-przyrody (art. 127a — przestępstwo, do 5 lat; art. 131 pkt 14 — wykroczenie) ORAZ **art. 181 KK** (już opracowany w
+przyrody (art. 127a — przestępstwo, od 3 miesięcy do 5 lat: wejście w posiadanie okazów w liczbie większej niż
+nieznaczna, z wpływem na właściwy stan ochrony gatunku; art. 131 pkt 14 — wykroczenie: naruszenie zakazów bez zezwolenia) ORAZ **art. 181 KK** (już opracowany w
 `mod-KK-art181-188a-przeciwko-srodowisku.md`, sekcja 6 tego modułu — w
 tym rozróżnienie §2 dla terenów chronionych i §3 dla samej ochrony
 gatunkowej niezależnie od miejsca) — **NIE duplikuj tej treści tutaj,
@@ -278,7 +281,7 @@ o ochronie przyrody.
 START: Czy przedmiotem czynu jest RYBA lub inny organizm WODNY?
   TAK → REŻIM 2 (rybactwo śródlądowe) → KROK R2: czy użyto metod
         NIESELEKTYWNYCH/niebezpiecznych (sieci, prąd, trucizny,
-        materiały wybuchowe) albo łowiono w obrębie ochronnym (art. 14 ust. 2)?
+        materiały wybuchowe, głuszenie, narzędzia kaleczące) albo łowiono w obrębie ochronnym (art. 14 ust. 2)?
         TAK → przestępstwo, art. 27c ust. 1, do 2 lat
         NIE → prawdopodobnie wykroczenie (brak karty, nadmiar wędek,
               wymiary ochronne)

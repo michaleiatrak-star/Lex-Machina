@@ -44,6 +44,11 @@ służebności gruntowe związane z zabudową; rękojmia za wady obiektu budowla
      decyzja była ostateczna. Weryfikuj stan przed złożeniem wniosku.
    - Brak wolnej legalizacji, brak nakazu → PINB wszczyna postępowanie z art. 48 PrBud
      lub art. 49f PrBud (zależnie od czasu od zakończenia budowy).
+     ⛔ Budowa zakończona przed 1.01.1995 r. (albo postępowanie wszczęte przed tym dniem):
+     art. 48 NIE stosuje się — przepisy dotychczasowe, tj. ustawa z 24.10.1974 r. (Dz.U. 1974
+     poz. 229, art. 37, 40), chyba że właściciel lub zarządca zażąda art. 49f (art. 103 ust. 2,
+     art. 49f ust. 2 PrBud). Sprawa wszczęta i niezakończona przed 19.09.2020 r. — PrBud
+     w brzmieniu dotychczasowym (art. 25 ustawy Dz.U. 2020 poz. 471).
    - ⚡ Od 7.01.2026 (Dz.U. 2025 poz. 1847): **art. 50 ust. 6** — gdy od zakończenia
      robót (art. 50 ust. 1 pkt 1–3 lub istotne odstępstwo) upłynęło **≥ 10 lat**: organ
      bada tylko zagrożenie życia/zdrowia (art. 51 ust. 1 pkt 1–2), a przy istotnym
@@ -230,13 +235,18 @@ DWIE ŚCIEŻKI LEGALIZACJI:
     pkt 2–3); ⛔ NIE dotyczy obiektów z art. 29 ust. 1 pkt 1–3 (m.in. dom
     jednorodzinny na zgłoszenie) — te wg wzoru ×50
   Opłata WNOSZONA Z GÓRY, przed wydaniem decyzji legalizacyjnej.
+  ⛔ TERMIN: 7 dni od doręczenia postanowienia o ustaleniu opłaty (art. 59g
+  ust. 2 w zw. z art. 49d ust. 2); nieuiszczenie w terminie = nakaz rozbiórki
+  (art. 49e pkt 5). Na postanowienie służy zażalenie (art. 49 ust. 2b).
   Możliwy wniosek o ULGĘ (raty/odroczenie) do wojewody przed upływem
-  terminu płatności.
+  terminu płatności (art. 59g ust. 5).
 
 BRAK MOŻLIWOŚCI LEGALIZACJI → OBLIGATORYJNY nakaz rozbiórki, gdy:
-  • ekspertyza techniczna wykazuje zagrożenie dla życia/zdrowia,
-  • obiekt nie nadaje się do użytkowania,
-  • inwestycja niezgodna z MPZP/WZ,
+  • w trybie UPROSZCZONYM: ekspertyza wykazuje zagrożenie dla życia/zdrowia
+    albo brak możliwości bezpiecznego użytkowania (art. 49i ust. 1 pkt 2),
+  • w trybie ZWYKŁYM (art. 49e): inwestycja niezgodna z MPZP/WZ (brak
+    wymaganego zaświadczenia), ⛔ KONTYNUOWANIE BUDOWY mimo postanowienia
+    o jej wstrzymaniu (pkt 6),
   • inwestor nie dopełnił obowiązków/terminów procedury legalizacyjnej
     (wówczas ORGAN NIE MA SWOBODY — musi orzec rozbiórkę)
   Dane operacyjne: w 2025 r. wydano 269 nakazów rozbiórki nielegalnie
@@ -261,8 +271,9 @@ gdzie zaznaczono rozbieżność do dalszej weryfikacji.
 DEFINICJA: niewielkie obiekty w rozumieniu art. 3 pkt 4
   PrBud, NIEBĘDĄCE budynkami (brak dachu nad zamkniętą przestrzenią,
   fundamentów w rozumieniu przepisów, ścian wydzielających wnętrze) —
-  ławki, altany, pergole, fontanny, place zabaw, murki, kapliczki,
-  rzeźby, oczka wodne, ogrodzenia
+  ławki, pergole, fontanny, place zabaw, kapliczki, rzeźby
+  (⚠️ ogrodzenia to URZĄDZENIA BUDOWLANE — art. 3 pkt 9; altany i oczka
+  wodne mają własne pozycje w art. 29, niżej)
 
 ZASADA OGÓLNA: w przestrzeni PRYWATNEJ zasadniczo BEZ pozwolenia i
   BEZ zgłoszenia (w miejscu PUBLICZNYM — zgłoszenie, art. 29 ust. 1
@@ -298,6 +309,9 @@ NIE SĄ małą architekturą: wolnostojące reklamy, tymczasowe obiekty
 
 5. **TERMINY ODWOŁAŃ — ZAWITE:**
    - Odwołanie od decyzji PINB (I inst.) → **14 dni** do WINB
+   - ⛔ Zażalenie na POSTANOWIENIE (wstrzymanie budowy — art. 48 ust. 4, usunięcie
+     nieprawidłowości — art. 49 ust. 1b, opłata legalizacyjna — art. 49 ust. 2b) →
+     **7 dni** od doręczenia (art. 141 § 2 KPA)
    - Skarga do WSA → **30 dni** od decyzji WINB
    - ⚡ Od 7.01.2026 (art. 10b PrBud, dodany Dz.U. 2025 poz. 1847): odwołanie/zażalenie
      od aktu wydanego na podstawie PrBud MUSI zawierać zarzuty, zakres żądania i wskazanie
@@ -648,9 +662,13 @@ STWIERDZENIE SAMOWOLI przez PINB
            dokumenty legalizacyjne (art. 49g PrBud)
     NIE → zwykłe postępowanie art. 48 PrBud (wniosek o legalizację w 30 dni od
          doręczenia postanowienia o wstrzymaniu budowy, art. 48a):
-         [2] Czy możliwa legalizacja? (zgodność z MPZP/WZ + przepisy techniczno-budowlane)
+         [2] Postanowienie o wstrzymaniu budowy — ZAWSZE pierwsze, także gdy budowa
+             zakończona (art. 48 ust. 1 i 5); poucza o wniosku i opłacie (ust. 3)
+         [3] Wniosek złożony i możliwa legalizacja? (zgodność z MPZP/WZ + przepisy
+             techniczno-budowlane; przy zakończonej budowie — z chwili jej zakończenia,
+             art. 49 ust. 1 pkt 2)
              NIE → nakaz rozbiórki (art. 49e PrBud) — odwołanie do WINB
-             TAK → postanowienie o wstrzymaniu robót + nałożenie obowiązków
+             TAK → postanowienie o obowiązku przedłożenia dokumentów (art. 48b)
                   → złożenie projektu budowlanego + zaświadczenia o zgodności
                   → opłata legalizacyjna (art. 49d: wg wzoru ×50 albo stała 5000 / 2500 zł)
                   → decyzja o legalizacji

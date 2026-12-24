@@ -129,7 +129,9 @@ ok. 8h nadgodzin/tydzień × liczba tygodni w okresie, z korektą o urlopy).
 
 **Ograniczenia podmiotowe:**
 ```
-□ Pracownicy w CIĄŻY — nadgodziny i praca nocna BEZWZGLĘDNIE zakazane (art. 178 §1)
+□ Pracownicy w CIĄŻY — nadgodziny i praca nocna BEZWZGLĘDNIE zakazane (art. 178 §1);
+  także w systemach przedłużonych (np. równoważnym 12 h) najwyżej 8 h na dobę, z zachowaniem
+  wynagrodzenia (art. 148 pkt 2); tak samo stanowiska z przekroczeniem NDS/NDN (pkt 1)
 □ Pracownik wychowujący dziecko do ukończenia 8 LAT — nadgodziny, praca nocna
   WYŁĄCZNIE za ZGODĄ (art. 178 §2); próg 4 lat dotyczy tylko dobowej normy 8 h
   w systemach przedłużonych (art. 148 pkt 3)

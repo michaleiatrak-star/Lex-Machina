@@ -36,7 +36,7 @@ konkretnej osoby:
   sprawdź tam szczegóły kwotowe)
 □ DOFINANSOWANIE do ZAOPATRZENIA w PRZEDMIOTY ORTOPEDYCZNE/środki
   pomocnicze (NFZ + PFRON) — inny mechanizm, sprzętowy nie pieniężny
-□ DODATEK PIELĘGNACYJNY (ZUS) — patrz sekcja 2 — MOŻLIWE pomylenie
+□ DODATEK PIELĘGNACYJNY (ZUS) — patrz sekcja 1 — MOŻLIWE pomylenie
   nazw ("pielęgnacyjny"/"rehabilitacyjny" bywają mylone potocznie)
 ```
 
@@ -56,7 +56,7 @@ istnienie nieznanego świadczenia.
 
 ```
 ⭐ DODATEK pielęgnacyjny (ZUS/KRUS) i ZASIŁEK pielęgnacyjny (gmina/OPS,
-patrz sekcja 4) to DWIE RÓŻNE instytucje o PODOBNEJ nazwie:
+patrz sekcja 2) to DWIE RÓŻNE instytucje o PODOBNEJ nazwie:
   □ DODATEK — dla osób UPRAWNIONYCH DO EMERYTURY LUB RENTY (z FUS lub
     KRUS) — wypłaca ZUS/KRUS WRAZ z tym świadczeniem
   □ ZASIŁEK — dla osób z ORZECZENIEM o niepełnosprawności/niezdolności
@@ -84,8 +84,8 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
   CAŁKOWITĄ niezdolność DO PRACY ORAZ do SAMODZIELNEJ EGZYSTENCJI
   (łącznie — obie przesłanki)
 □ DOKUMENTACJA: zaświadczenie o stanie zdrowia na druku OL-9,
-  wypełnione przez lekarza prowadzącego NIE PÓŹNIEJ niż na MIESIĄC
-  przed złożeniem wniosku
+  wystawione przez lekarza prowadzącego NIE WCZEŚNIEJ niż MIESIĄC
+  przed złożeniem wniosku (formularz EDP)
 □ TA SAMA zasada dla świadczeń z KRUS (rolnicy)
 ```
 
@@ -163,13 +163,14 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
   ISAP — bywał przedmiotem zmian)
 □ WYSOKOŚĆ: procent PODSTAWY WYMIARU (analogicznej do zasiłku
   chorobowego): 90% przez pierwsze 3 miesiące, 75% za dalszy okres,
-  100% w ciąży (art. 19 ust. 1)
+  100% w ciąży (art. 19 ust. 1); z ubezpieczenia WYPADKOWEGO zawsze 100%
+  (art. 9 ust. 1 ustawy wypadkowej, t.j. Dz.U. 2025 poz. 1644)
 □ NIE PRZYSŁUGUJE m.in. uprawnionym do emerytury, renty z tytułu
   niezdolności do pracy, zasiłku dla bezrobotnych, świadczenia
   przedemerytalnego i urlopu dla poratowania zdrowia (art. 18 ust. 7)
 □ ORZEKA: lekarz ORZECZNIK ZUS, na podstawie WNIOSKU złożonego
-  NAJPÓŹNIEJ na 30 DNI przed zakończeniem okresu zasiłkowego
-  (formularz OL-6)
+  co najmniej 6 TYGODNI przed zakończeniem okresu zasiłkowego
+  (formularz ZNp-7 z zaświadczeniem OL-9)
 □ ODWOŁANIE: analogicznie do dodatku pielęgnacyjnego — sprzeciw
   w 14 dni (komisja lekarska tylko do 2026-12-31), następnie sąd pracy i ubezpieczeń społecznych
 ```
@@ -221,7 +222,7 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
 Świadczenie wspierające (WZON, system punktowy) | mod-ustawa-swiadczenie-wspierajace-WZON.md (DR-04)
 Świadczenie pielęgnacyjne (dla opiekuna, reforma 2024) | mod-ustawa-swiadczenia-rodzinne.md (DR-04)
 Świadczenie uzupełniające (500+ dla niepełnosprawnych) | mod-ustawa-rehabilitacja-PFRON.md ANEKS (DR-04)
-Renta socjalna | mod-ustawa-swiadczenie-wspierajace-WZON.md (DR-04) — sprawdź głębokość, ⚠️ możliwy punkt do pogłębienia w przyszłości
+Renta socjalna i dodatek dopełniający | mod-ustawa-renta-socjalna.md (DR-04)
 Dofinansowanie PFRON (turnus rehabilitacyjny, sprzęt, likwidacja barier) | mod-ustawa-rehabilitacja-PFRON.md (DR-04)
 Wypożyczalnia PFRON (aktualna sytuacja likwidacyjna) | mod-ustawa-rehabilitacja-PFRON.md ANEKS (DR-04)
 Ustawa "za życiem" (4000 zł jednorazowo) | mod-ustawa-swiadczenia-rodzinne.md (DR-04)
