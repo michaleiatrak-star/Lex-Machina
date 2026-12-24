@@ -72,6 +72,8 @@ Obligacje rządu i NBR, papiery banków i inne wskazane w ustawie emituje się w
 | Oferta publiczna | prospekt | [CIS art. 59] |
 | Fałszywy prospekt | odszkodowanie od operatora, rady lub powiernika, także dla nabywcy wtórnego | [CIS art. 62] |
 | Błędna wycena | odszkodowanie, gdy błąd przekracza 1% wartości aktywów netto | [CIS art. 81] |
+| Ryzyko uczestnika | tylko do kwoty należnej wpłaty; nie odpowiada za operatora ani powiernika | [CIS art. 70] |
+| Zgromadzenie roczne | poza spółką inwestycyjną nieobowiązkowe | [CIS art. 74] |
 | Beneficjenci rzeczywiści | fundusz lub operator ustala i rejestruje | [CIS art. 72] |
 
 **Inwestor w funduszu bez licencji** może żądać zwrotu pieniędzy od operatora, agenta lub usługodawcy i naprawienia szkody [CIS art. 43].

@@ -153,7 +153,7 @@ Dobrowolne ujawnienie znosi odsetki i kary tylko dla niezarejestrowanych albo dl
 
 ## Inne
 
-- **Wiążąca interpretacja (advance tax ruling)** na wniosek lub z urzędu [PP art. 9].
+- **Interpretacja przed transakcją (advance tax ruling)** na wniosek lub z urzędu; skierowaną do ogółu organ ogłasza [PP art. 9]. Przepis nie nadaje jej mocy wiążącej ani ochronnej, a dyrektyw o trybie w zbiorze RRA nie znaleziono.
 - **Umowy podatkowe:** korzyść dopiero po potwierdzeniu certyfikatu rezydencji [PP art. 101].
 - **Pełnomocnik:** specjalista potrzebuje pełnomocnictwa z podpisem i datą, adwokat nie [PP art. 98].
 - **Nagroda za zgłoszenie uchylania się:** 5% odzyskanego podatku, najwyżej 10 000 000 FRW [EFD art. 12].

@@ -242,6 +242,27 @@ tymi samymi karami przed właściwym sądem [PK art. 322].
 
 Pełny spis ustaw z własnymi karami: `mod-kk-czesc-ogolna.md`. Ustawa szczególna wyprzedza Kodeks [PK art. 5].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Czy rzecz zabrano, czy powierzono klientowi? Od tego zależy kradzież albo nadużycie zaufania [PK art. 166, 176].
+- Kiedy był czyn? Część przepisów zmieniono lub uchylono w 2019 i 2023 r. [PK-2019 art. 9–10], [PK-2023 art. 18]
+- Kto wystawił i kto użył dokumentu? [PK art. 276]
+
+**Zbierz:**
+
+- dowód własności, wartości i przekazania rzeczy.
+- oryginał dokumentu i próbki pisma do opinii.
+- nagrania, dane z telefonu, świadkowie; dowód zwrotu lub naprawienia szkody.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| to była kradzież | wykaż, że rzecz powierzono, albo odwrotnie: zależnie od roli klienta [PK art. 166, 176] |
+| zniewaga władzy jest karalna | sprawdź uchylenia z 2019 i 2023 r. [PK-2019 art. 9–10], [PK-2023 art. 18] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Zniewaga władz krajowych i Prezydenta (przepisy 233 i 236) została uchylona w 2019 r. [PK-2019 art. 9–10], a zniewaga przedstawicieli obcych państw w 2023 r. [PK-2023 art. 18].

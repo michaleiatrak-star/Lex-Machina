@@ -29,7 +29,7 @@ Akt i artykuły powołane w module; skrót jak w tabeli „Akty” modułu. Prze
 | DIP-P (Ministerial Order n° 009/07.01/13 of 19/12/2013 podmioty prywatne) — art. 3–5 | https://www.amategeko.gov.rw/view/doc/4361/4529 | `mod-dostep-do-informacji-publicznej` | treść w module |
 | DIP-J (Ministerial Order n° 006/07.01/13 of 19/12/2013 determining in details the information to be disclosed) — art. 3–4 | https://www.amategeko.gov.rw/view/doc/4372/4548 | `mod-dostep-do-informacji-publicznej` | treść w module |
 | DIP-B (Ministerial Order n° 005/07.01/13 of 19/12/2013 determining which information could destabilize national security) — art. 4, 6, 13–17 | https://www.amategeko.gov.rw/view/doc/4468/4639 | `mod-dostep-do-informacji-publicznej` | treść w module |
-| ED (Law n° 010/2021 of 16/02/2021 determining the organisation of education) — art. 8, 17, 20, 31–33, 49–51, 53, 55–59, 61, 67–68, 70–71, 88, 92, 125–132, 134, 137 | https://www.amategeko.gov.rw/view/doc/4263/4433 | `mod-edukacja-nauka-kultura-sport` | treść w module |
+| ED (Law n° 010/2021 of 16/02/2021 determining the organisation of education) — art. 8, 17, 20, 31–33, 49–51, 53, 55–59, 61, 67–68, 70–71, 88, 90–92, 125–132, 134, 137 | https://www.amategeko.gov.rw/view/doc/4263/4433 | `mod-edukacja-nauka-kultura-sport` | treść w module |
 | UR (Law n° 053/2024 of 07/06/2024 governing the University of Rwanda) — art. 3, 36, 40 | https://www.amategeko.gov.rw/view/doc/5853/6107 | `mod-edukacja-nauka-kultura-sport` | treść w module |
 | RP (Law n° 054/2024 of 07/06/2024 governing Rwanda Polytechnic) — art. 40 | https://www.amategeko.gov.rw/view/doc/5854/6108 | `mod-edukacja-nauka-kultura-sport` | treść w module |
 | NESA (Presidential Order n° 121/01 of 15/10/2020 establishing National Examination and School Inspection Authority) — art. 6–7 | https://www.amategeko.gov.rw/view/doc/4158/4327 | `mod-edukacja-nauka-kultura-sport` | treść w module |
@@ -244,7 +244,7 @@ Liczba artykułów aktu powołanych w modułach. „Pogłębione” od połowy, 
 | MLOD — Law n° 001/2016 of 05/02/2016 on the National Youth Council | 1 z 24 | wybrane przepisy | `mod-edukacja-nauka-kultura-sport` |
 | PNR — Law n° 006/2024 of 19/01/2024 governing advance passenger information and passenger name record data | 7 z 27 | operacyjne | `mod-imigracja-emigracja` |
 | KPC-2024 — Law n° 007/2023 of 22/01/2024 amending Law n° 22/2018 | 1 z 7 | wybrane przepisy | `mod-postepowanie-przed-administracja-skarga` |
-| ED — Law n° 010/2021 of 16/02/2021 determining the organisation of education | 32 z 138 | operacyjne | `mod-edukacja-nauka-kultura-sport` |
+| ED — Law n° 010/2021 of 16/02/2021 determining the organisation of education | 34 z 138 | operacyjne | `mod-edukacja-nauka-kultura-sport` |
 | RALC — Law n° 011/2020 of 28/08/2020 (likwidacja Rwanda Academy of Language and Culture) | 1 z 7 | wybrane przepisy | `mod-edukacja-nauka-kultura-sport` |
 | SU — Law n° 017/2020 of 07/10/2020 establishing the general statute governing public servants | 41 z 93 | operacyjne | `mod-sluzba-publiczna` |
 | SU-2026 — Law n° 017/2026 amending Law n° 017/2020 (statuty szczególne) | 2 z 4 | pogłębione | `mod-sluzba-publiczna` |

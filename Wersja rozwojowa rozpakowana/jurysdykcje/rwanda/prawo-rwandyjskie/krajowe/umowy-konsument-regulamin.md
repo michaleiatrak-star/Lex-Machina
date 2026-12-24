@@ -11,6 +11,7 @@
 |---|---|---|---|---|
 | KK | Law n° 011/2026 of 26/02/2026 relating to competition and consumer protection | 2026-03-04 | obowiązuje od ogłoszenia; uchyliła ustawę o konkurencji i ochronie konsumenta z 2012 r. | https://www.amategeko.gov.rw/view/doc/10446/10999 |
 | UF | Law n° 017/2021 of 03/03/2021 relating to financial service consumer protection | 2021-03-05 | obowiązuje; okres dostosowawczy minął | https://www.amategeko.gov.rw/view/doc/4776/4945 |
+| UFR | Regulation n° 55/2022 of 27/10/2022 relating to financial service consumer protection | 2022-11-07 | obowiązuje | https://www.amategeko.gov.rw/view/doc/4881/5050 |
 | RI | Law n° 31/2017 of 25/07/2017 establishing Rwanda Inspectorate, Competition and Consumer Protection Authority (RICA) | 2017-08-18 | obowiązuje; ustrój organu | https://www.amategeko.gov.rw/view/doc/4105/4276 |
 | UM | Law n° 45/2011 of 25/11/2011 governing contracts | 2012-01-23 | obowiązuje; w wykazie portalu brak ustaw zmieniających | https://www.amategeko.gov.rw/view/doc/4551/4724 |
 | DO | Law n° 058/2021 of 13/10/2021 relating to the protection of personal data and privacy | 2021-10-15 | obowiązuje; bez zmian | https://www.amategeko.gov.rw/view/doc/3947/4116 |
@@ -19,9 +20,11 @@
 
 1. Czy kupujący nie nabywa do odsprzedaży ani produkcji? [KK art. 2] 2. Czy to usługa finansowa? Wtedy UF, a konsumentem może być też przedsiębiorstwo [UF art. 2].
 3. Czy klauzula powoduje znaczną nierównowagę albo jest na liście: nieznany dokument, jednostronna zmiana, wyłączenie odszkodowania, brak okresu wypowiedzenia? [KK art. 24]
-4. Skutek: nie wiąże konsumenta [KK art. 24]; w usługach finansowych jest nieważna w całości [UF art. 26].
+4. Czy to bank, pożyczka lub ubezpieczenie? Porównaj z listą 14 klauzul [UFR art. 50]; niejasne postanowienie czytaj na korzyść klienta [UFR art. 51].
+5. Skutek: nie wiąże konsumenta [KK art. 24]; w usługach finansowych jest nieważna w całości [UF art. 26].
+6. Organ: RICA może nakazać zaprzestanie i ukarać [KK art. 57, 67]. Pełna lista i porównanie z UOKiK: `rw-02-…/modules/mod-konkurencja-ochrona-konsumenta.md`.
 
-Polski rejestr klauzul niedozwolonych, dyrektywa 93/13, DSA i Omnibus nie są tu podstawą. W umowie B2B zostaje kontrola porządku publicznego i pokrzywdzenia [UM art. 58–61, 73].
+Rejestru klauzul nie ma w ustawie; decyzje organ ogłasza na swojej stronie [KK art. 57]. Polski rejestr klauzul niedozwolonych, dyrektywa 93/13, DSA i Omnibus nie są tu podstawą. W umowie B2B zostaje kontrola porządku publicznego i pokrzywdzenia [UM art. 58–61, 73].
 
 ## Regulamin sklepu lub usługi internetowej
 

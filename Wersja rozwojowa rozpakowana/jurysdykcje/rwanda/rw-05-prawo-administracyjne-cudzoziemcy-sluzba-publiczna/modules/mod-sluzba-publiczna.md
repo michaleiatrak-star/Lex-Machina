@@ -179,6 +179,27 @@ Tak samo liczy się świadczenie przy przejściu na emeryturę [SU art. 86]. Św
   6 miesięcy tymczasowego aresztowania liczy się od dnia zatrzymania, a nie od doręczenia pisma o zawieszeniu. Po tym czasie następuje usunięcie z urzędu bez dalszego postępowania („gusezererwa nta mpaka”).
   Za niewykorzystany urlop, o który urzędnik prosił na piśmie, nie ma ekwiwalentu; urlop wybiera się w pierwszym miesiącu następnego roku.
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Czy klient jest urzędnikiem stałym, czy kontraktowym? [SU art. 2]
+- Jaka decyzja i którego dnia ją doręczono? Na odwołanie jest 5 dni.
+- Czy to wydalenie dyscyplinarne, czy usunięcie ze stanowiska?
+
+**Zbierz:**
+
+- akt mianowania lub umowa; decyzja z dowodem doręczenia.
+- wezwanie do wyjaśnień, odpowiedź i protokoły komisji.
+- oceny pracy, paski płacowe; odwołanie z potwierdzeniem złożenia.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| odwołanie po terminie | udowodnij datę doręczenia; sprawdź, czy przepis mówi o dniach roboczych [SU art. 70] |
+| jednostka ma własny statut | sprawdź, czy statut może regulować tę sprawę [SU-2026 art. 1–2] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Teksty ustawy bez zmian są nieaktualne: nowe brzmienie mają art. 3, 4, 9, 21 i 21 bis, a art. 22–25 uchylono <!-- PL --> [SU-2026 art. 1, 2] [SU-2024 art. 1–7].

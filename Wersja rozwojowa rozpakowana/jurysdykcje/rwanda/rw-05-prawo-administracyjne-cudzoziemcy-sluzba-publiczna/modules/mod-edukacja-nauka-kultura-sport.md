@@ -66,6 +66,7 @@ Statut urzędników: `mod-sluzba-publiczna.md`. Prawo pracy: RW-04.
 
 - Agencją inspekcji dla szkół jest NESA (National Examination and School Inspection Authority). Akredytuje szkoły prywatne, może je zawiesić lub zamknąć i prowadzi egzaminy krajowe [NESA art. 6, 7].
 - NESA uznaje też zagraniczne świadectwa szkolne i zawodowe do poziomu 5 [NESA art. 7]. Dla dyplomów wyższych sprawdź Higher Education Council (wykaz niżej).
+- Student uczelni prywatnej zamkniętej na stałe przez państwo: sposób dokończenia studiów wskazuje agencja uczelni [ED art. 91]; przy uczelni dotowanej określa go umowa [ED art. 90].
 - Uczelnia zamknięta na stałe traci osobowość prawną, ale jej wcześniejsze czynności są ważne [ED art. 92].
 
 ## Kary administracyjne

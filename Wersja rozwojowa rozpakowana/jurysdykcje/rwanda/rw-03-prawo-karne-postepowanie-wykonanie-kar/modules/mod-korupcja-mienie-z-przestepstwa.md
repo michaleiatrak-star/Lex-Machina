@@ -113,6 +113,27 @@ Termin: 5 lat od czynu albo od dowiedzenia się o nim; sprawa karna lub inna spr
 - Orzeczenia obce mogą być wykonane po ich zbadaniu [MIENIE art. 28]; koszty zwrotu ponosi państwo wnioskujące [MIENIE art. 29].
 - Podział skonfiskowanego mienia z obcym państwem: gdy brało ono udział w śledztwie lub sprawie cywilnej [MIENIE-2021 art. 2]; wniosek drogą dyplomatyczną [MIENIE-2021 art. 3].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kto dał, kto przyjął i w zamian za co? [KOR art. 2]
+- Czy klient zgłosił sprawę, komu i kiedy? Od tego zależy zwolnienie z odpowiedzialności [KOR art. 19].
+- Skąd pochodzi majątek i jak to udokumentować? [KOR art. 9]
+
+**Zbierz:**
+
+- przelewy, mobile money, wiadomości, nagrania.
+- umowy, deklaracje podatkowe i majątkowe pokazujące źródło majątku.
+- potwierdzenie i data zgłoszenia.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| majątku nie da się wyjaśnić | przedstaw dokument dla każdego składnika; domniemanie niewinności obowiązuje [KPK art. 107] |
+| czyn jest stary | korupcja się nie przedawnia [KOR art. 21], ale pozew o mienie ma 5 lat [MIENIE art. 13] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Kary za korupcję nie ma w kodeksie karnym z 2018 r.; pierwszeństwo ma ustawa szczególna [PK art. 5].

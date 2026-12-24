@@ -107,6 +107,28 @@ Od tych czynności należy się 18% [VAT art. 4].
 - Z systemu są zwolnione osoby, które nie muszą składać rocznej deklaracji dochodowej [EFD art. 8].
 - Konsument, który przedstawi fakturę elektroniczną, dostaje nagrodę od zapłaconego VAT [VAT art. 27].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Jaki obrót miał klient w roku i w kwartale? [PP art. 11]
+- Co dokładnie sprzedano, komu i kiedy? Zwolnienia zmieniono w 2025 r. [VAT-2025 art. 1]
+- Czy sprzedawca odprowadził VAT z faktury klienta? [VAT art. 26]
+
+**Zbierz:**
+
+- faktury elektroniczne, deklaracje, dowody zapłaty.
+- dokumenty wywozu lub przewozu przy stawce 0%.
+- umowa i opis usługi; przy usługach z zagranicy miejsce korzystania [VAT art. 6].
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| sprzedawca nie wpłacił podatku | bez zgodności z wpłatą nie ma zwrotu [VAT art. 26]; dochodź kwoty od sprzedawcy |
+| czynność nie jest zwolniona | czytaj listę w brzmieniu z daty czynności [VAT-2025 art. 1] |
+| faktura nie jest elektroniczna | sprawdź warunki odliczenia [VAT art. 17, 19] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Teksty i poradniki sprzed 27.05.2025 pokazują nieaktualne zwolnienia (przewóz towarów, telefony, ICT).

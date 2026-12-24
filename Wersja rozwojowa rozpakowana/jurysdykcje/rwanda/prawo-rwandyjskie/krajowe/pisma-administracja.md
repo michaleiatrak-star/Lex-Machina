@@ -45,9 +45,9 @@ Treść: dane skarżącego i administratora, jakie dane i cel, daty żądania i 
 
 | Rodzaj | Odpowiednik | Moc i tryb |
 |---|---|---|
-| Interpretacja indywidualna podatkowa | **advance tax ruling** Commissioner General, na wniosek albo z urzędu | wiążąca na zasadach z przepisu [PP art. 9]; warunki, opłatę i termin odczytaj w nim i w dyrektywach RRA |
+| Interpretacja indywidualna podatkowa | **advance tax ruling** Commissioner General, na wniosek albo z urzędu | przepis nie mówi, że wiąże ani że chroni podatnika; tryb mają określić dyrektywy [PP art. 9], których w zbiorze RRA nie znaleziono. Opłata, termin i moc: nieustalone, zapytaj RRA na piśmie |
 | Objaśnienia ogólne podatków | public rulings i dyrektywy Commissioner General; część w Official Gazette | `rw-06-…/modules/mod-procedura-podatkowa.md` |
-| Informacja taryfowa, cło | decyzja klasyfikacyjna organu celnego według prawa EAC | `rw-06-…/modules/mod-clo-eac.md` |
+| Informacja taryfowa, cło | advance ruling: klasyfikacja i pochodzenie towaru; protokół WTO o ułatwieniach w handlu (https://www.amategeko.gov.rw/view/doc/4909/6009), przepis 3 ust. 5: wiąże państwo wobec wnioskodawcy. Tryb i data stosowania w Rwandzie: nieustalone, zapytaj RRA | `rw-06-…/modules/mod-clo-eac.md` |
 | Interpretacja składkowa (RSSB) | brak odrębnej instytucji w odczytanych aktach; zapytanie pisemne bez mocy wiążącej | `rw-04-…/modules/mod-zabezpieczenie-spoleczne-emerytury.md` |
 | Interpretacja inspekcji pracy | brak odpowiednika; inspektor pracy przyjmuje spór i kontroluje | `rw-04-…/modules/mod-rozwiazanie-umowy-spory.md` |
 | Wykładnia ustawy | authentic interpretation przez Supreme Court (sprawy RS/INTL) | `hierarchia-zrodel.md` |
@@ -88,7 +88,7 @@ Advance tax ruling [PP art. 9]; treść wniosku wyżej. KIS, opłata 40 zł, ter
 
 ### references/SPM-interpretacja-podatkowa.md — tryb interpretacji indywidualnej
 
-Wydaje Commissioner General na wniosek albo z urzędu; tryb określają jego dyrektywy [PP art. 9]. Skarga na ruling: osobnej drogi nie ustalono; na decyzję podatkową służy odwołanie [PP art. 51].
+Wydaje Commissioner General na wniosek albo z urzędu; tryb mają określić jego dyrektywy, w zbiorze RRA ich nie znaleziono; mocy wiążącej przepis nie podaje [PP art. 9]. Skarga na ruling: osobnej drogi nie ustalono; na decyzję podatkową służy odwołanie [PP art. 51].
 
 ### SPJ — interpretacja składkowa
 

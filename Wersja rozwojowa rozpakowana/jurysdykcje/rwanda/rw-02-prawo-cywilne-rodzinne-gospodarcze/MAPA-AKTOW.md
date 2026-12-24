@@ -40,8 +40,9 @@ Akt i artykuły powołane w module; skrót jak w tabeli „Akty” modułu. Prze
 | RG (Prime Minister’s Order n° 028/03 of 28/06/2024 determining the regulatory authority for gaming activities) — art. 1 | https://www.amategeko.gov.rw/view/doc/5890/6160 | `mod-inwestycje-strefy-ekonomiczne-turystyka` | treść w module |
 | SG (Ministerial Order n° 001/MINICOM/2023 of 31/03/2023 sankcje administracyjne wobec operatorów gier) — art. 2, 4, 9, 17 | https://www.amategeko.gov.rw/view/doc/3901/4069 | `mod-inwestycje-strefy-ekonomiczne-turystyka` | treść w module |
 | RZ (Law n° 19/2010 of 09/06/2010 organising the craft sector) — art. 6, 8, 12 | https://www.amategeko.gov.rw/view/doc/4690/4860 | `mod-inwestycje-strefy-ekonomiczne-turystyka` | treść w module |
-| KK (Law n° 011/2026 of 26/02/2026 relating to competition and consumer protection) — art. 2–11, 14, 22, 24–25, 27, 34–39, 42, 44, 46–48, 51, 56, 58–63, 65–67, 69, 71–76 | https://www.amategeko.gov.rw/view/doc/10446/10999 | `mod-konkurencja-ochrona-konsumenta` | treść w module |
+| KK (Law n° 011/2026 of 26/02/2026 relating to competition and consumer protection) — art. 2–11, 14, 22, 24–25, 27, 34–39, 42, 44, 46–51, 56–63, 65–67, 69, 71–76 | https://www.amategeko.gov.rw/view/doc/10446/10999 | `mod-konkurencja-ochrona-konsumenta` | treść w module |
 | UF (Law n° 017/2021 of 03/03/2021 relating to financial service consumer protection) — art. 2–3, 5, 9, 13, 18, 20, 22–26, 28–30, 36, 38, 43 | https://www.amategeko.gov.rw/view/doc/4776/4945 | `mod-konkurencja-ochrona-konsumenta` | treść w module |
+| UFR (Regulation n° 55/2022 of 27/10/2022 relating to financial service consumer protection) — art. 50–51 | https://www.amategeko.gov.rw/view/doc/4881/5050 | `mod-konkurencja-ochrona-konsumenta` | treść w module |
 | RI (Law n° 31/2017 of 25/07/2017 establishing Rwanda Inspectorate, Competition and Consumer Protection Authority RICA) — art. 6 | https://www.amategeko.gov.rw/view/doc/4105/4276 | `mod-konkurencja-ochrona-konsumenta` | treść w module |
 | OD (Law n° 71/2018 of 31/08/2018 relating to the protection of the child) — art. 2–3, 11–17, 23–39 | https://www.amategeko.gov.rw/view/doc/4428/4596 | `mod-ochrona-dziecka` | treść w module |
 | PD (Law n° 71/2024 of 26/06/2024 governing persons and family) — art. 119, 319, 342 | https://www.amategeko.gov.rw/view/doc/5922/6201 | `mod-ochrona-dziecka` | treść w module |
@@ -60,6 +61,10 @@ Akt i artykuły powołane w module; skrót jak w tabeli „Akty” modułu. Prze
 | KO (Law n° 057/2024 of 20/06/2024 governing cooperatives) — art. 9, 11–12, 26, 30, 32, 35, 37–38, 41, 46, 60, 62, 64, 68–69, 90, 92, 97, 129, 131, 138, 143, 145, 156–157, 163, 166, 171 | https://www.amategeko.gov.rw/view/doc/5885/6155 | `mod-partnerstwa-spoldzielnie-fundacje-trusty` | treść w module |
 | FU (Law n° 059/2021 of 14/10/2021 governing foundations) — art. 4–5, 7–8, 14, 16–17, 19, 28–31, 36, 41–43, 46, 54, 68, 77 | https://www.amategeko.gov.rw/view/doc/4869/5039 | `mod-partnerstwa-spoldzielnie-fundacje-trusty` | treść w module |
 | TR (Law n° 063/2021 of 14/10/2021 governing trusts) — art. 3, 7–8, 14–15, 17, 32–35, 38, 48–51, 55, 64, 80–81, 106, 110, 112, 116 | https://www.amategeko.gov.rw/view/doc/4842/5010 | `mod-partnerstwa-spoldzielnie-fundacje-trusty` | treść w module |
+| KO (Law n° 057/2024 of 20/06/2024 governing cooperatives) — art. 25, 31–32, 35–36, 42, 57, 63, 85, 88–92, 98–101, 104–105, 107, 110, 120, 122, 126, 129–131, 134, 138, 143–150, 157–159, 162–166, 170 | https://www.amategeko.gov.rw/view/doc/5885/6155 | `mod-spoldzielnie-czlonek-organy` | treść w module |
+| REP (Regulations n° 002/RCA/2026 of 15/10/2026 relating to the representation in the General Assembly) — art. 1, 3 | https://www.amategeko.gov.rw/view/doc/11080/11657 | `mod-spoldzielnie-czlonek-organy` | treść w module |
+| BEN (Guidelines n° 004/RCA/2026 of 15/10/2026 relating to the identification of beneficial owners in a cooperative) — art. 1 | https://www.amategeko.gov.rw/view/doc/11078/11655 | `mod-spoldzielnie-czlonek-organy` | treść w module |
+| WL (Directives n° 005/RCA/2026 of 15/10/2026 determining the modalities for approving new leaders of a cooperative) — art. 1–2 | https://www.amategeko.gov.rw/view/doc/11077/11653 | `mod-spoldzielnie-czlonek-organy` | treść w module |
 | SP (Law n° 007/2021 of 05/02/2021 governing companies) — art. 5–9, 11, 20–21, 23–24, 27–28, 30–31, 36, 41–42, 45, 47, 49, 58–59, 66, 70, 73, 75, 83–84, 92, 96, 100, 102–103, 105–107, 113, 118, 131, 142, 147–148, 150–151, 153–154, 156–158, 160, 162–164, 167–170, 174, 191, 194–198, 202–205, 209–210, 228, 230–231, 234–238, 240–242, 244, 248, 251, 253, 260, 268, 280–282, 286, 295, 312–316, 318–320, 325, 328–333, 335, 337–342, 345, 348–353, 361 | https://www.amategeko.gov.rw/view/doc/4925/5095 | `mod-spolki` | treść w module |
 | SP-2023 (Law n° 019/2023 of 30/03/2023 amending Law n° 007/2021) — art. 1–5, 7–9, 11–13, 17–21 | https://www.amategeko.gov.rw/view/doc/4880/5053 | `mod-spolki` | treść w module |
 | UM (Law n° 45/2011 of 25/11/2011 governing contracts) — art. 2, 4, 7, 10, 13–14, 17, 19–21, 26, 29, 32–34, 36–37, 39–51, 53–62, 64–65, 67–73, 75–77, 81, 83–86, 88–90, 92–97, 101, 103–107, 109, 111, 113–114, 117–118, 120–122, 128, 131, 134, 136, 138–147, 149, 151–152, 154–160, 162–164 | https://www.amategeko.gov.rw/view/doc/4551/4724 | `mod-umowy` | treść w module |
@@ -249,12 +254,14 @@ Liczba artykułów aktu powołanych w modułach. „Pogłębione” od połowy, 
 
 | Akt | Artykuły powołane | Pokrycie | Moduły |
 |---|---|---|---|
+| WL — Directives n° 005/RCA/2026 of 15/10/2026 determining the modalities for approving new leaders of a cooperative | 2 z 4 | pogłębione | `mod-spoldzielnie-czlonek-organy` |
+| BEN — Guidelines n° 004/RCA/2026 of 15/10/2026 relating to the identification of beneficial owners in a cooperative | 1 z 3 | operacyjne | `mod-spoldzielnie-czlonek-organy` |
 | SD — Instructions of the President of the Supreme Court n° 001/2026 of 01/10/2026 (sprawy z udziałem dzieci) | 7 z 18 | operacyjne | `mod-ochrona-dziecka` |
 | IH — Instructions of the Registrar General n° 001/2020/ORG of 12/05/2020 regulating modalities of management, lease, auction and acquisition of mortgage | 16 z 49 | operacyjne | `mod-zabezpieczenia-hipoteka-zastaw` |
 | IW — Law n° 006/2021 of 05/02/2021 on investment promotion and facilitation | 17 z 32 | pogłębione | `mod-inwestycje-strefy-ekonomiczne-turystyka` |
 | SP — Law n° 007/2021 of 05/02/2021 governing companies | 122 z 362 | operacyjne | `mod-spolki` |
 | PA — Law n° 008/2021 of 16/02/2021 governing partnerships | 36 z 146 | operacyjne | `mod-partnerstwa-spoldzielnie-fundacje-trusty` |
-| KK — Law n° 011/2026 of 26/02/2026 relating to competition and consumer protection | 44 z 76 | pogłębione | `mod-konkurencja-ochrona-konsumenta` |
+| KK — Law n° 011/2026 of 26/02/2026 relating to competition and consumer protection | 47 z 76 | pogłębione | `mod-konkurencja-ochrona-konsumenta` |
 | UF — Law n° 017/2021 of 03/03/2021 relating to financial service consumer protection | 18 z 45 | operacyjne | `mod-konkurencja-ochrona-konsumenta` |
 | PA-2023 — Law n° 018/2023 of 30/03/2023 amending Law n° 008/2021 | 10 z 24 | operacyjne | `mod-partnerstwa-spoldzielnie-fundacje-trusty` |
 | SP-2023 — Law n° 019/2023 of 30/03/2023 amending Law n° 007/2021 | 16 z 24 | pogłębione | `mod-spolki` |
@@ -262,7 +269,7 @@ Liczba artykułów aktu powołanych w modułach. „Pogłębione” od połowy, 
 | PK — Law n° 027/2019 of 19/09/2019 relating to the criminal procedure | 3 z 267 | wybrane przepisy | `mod-ochrona-dziecka` |
 | OW — Law n° 029/2025 of 20/10/2025 on accident compensation | 15 z 18 | pogłębione | `mod-odpowiedzialnosc-wypadki-odszkodowania` |
 | RD — Law n° 057/2023 of 17/11/2023 governing Rwanda Development Board (RDB) | 1 z 35 | wybrane przepisy | `mod-inwestycje-strefy-ekonomiczne-turystyka` |
-| KO — Law n° 057/2024 of 20/06/2024 governing cooperatives | 29 z 174 | operacyjne | `mod-partnerstwa-spoldzielnie-fundacje-trusty` |
+| KO — Law n° 057/2024 of 20/06/2024 governing cooperatives | 64 z 174 | operacyjne | `mod-partnerstwa-spoldzielnie-fundacje-trusty`, `mod-spoldzielnie-czlonek-organy` |
 | NG — Law n° 058/2024 of 20/06/2024 governing non-governmental organisations | 31 z 50 | pogłębione | `mod-organizacje-pozarzadowe-wyznaniowe` |
 | FU — Law n° 059/2021 of 14/10/2021 governing foundations | 20 z 84 | operacyjne | `mod-partnerstwa-spoldzielnie-fundacje-trusty` |
 | IZ — Law n° 060/2021 of 14/10/2021 governing negotiable instruments | 36 z 130 | operacyjne | `mod-instrumenty-platnicze-leasing` |
@@ -287,6 +294,8 @@ Liczba artykułów aktu powołanych w modułach. „Pogłębione” od połowy, 
 | SG — Ministerial Order n° 001/MINICOM/2023 of 31/03/2023 (sankcje administracyjne wobec operatorów gier) | 4 z 26 | operacyjne | `mod-inwestycje-strefy-ekonomiczne-turystyka` |
 | FG — Presidential Order n° 054/01 of 02/08/2023 governing Special Guarantee Fund (SGF) | 2 z 30 | wybrane przepisy | `mod-odpowiedzialnosc-wypadki-odszkodowania` |
 | RG — Prime Minister’s Order n° 028/03 of 28/06/2024 determining the regulatory authority for gaming activities | 1 z 4 | operacyjne | `mod-inwestycje-strefy-ekonomiczne-turystyka` |
+| UFR — Regulation n° 55/2022 of 27/10/2022 relating to financial service consumer protection | 2 z 111 | wybrane przepisy | `mod-konkurencja-ochrona-konsumenta` |
+| REP — Regulations n° 002/RCA/2026 of 15/10/2026 relating to the representation in the General Assembly | 2 z 6 | operacyjne | `mod-spoldzielnie-czlonek-organy` |
 | WD — Regulations of the Chief Executive Officer of RGB n° 01/2025 of 06/03/2025 (dodatkowe wymogi) | 11 z 26 | operacyjne | `mod-organizacje-pozarzadowe-wyznaniowe` |
 
 <!-- migawka:start -->
@@ -296,6 +305,8 @@ Liczba artykułów aktu powołanych w modułach. „Pogłębione” od połowy, 
 
 | Akt | Zmiany ogłoszone po akcie | Otwarte w modułach | Moduły |
 |---|---|---|---|
+| WL — Directives n° 005/RCA/2026 of 15/10/2026 determining the modalities for approving new leaders of a cooperative | — | — | 1 |
+| BEN — Guidelines n° 004/RCA/2026 of 15/10/2026 relating to the identification of beneficial owners in a cooperative | — | — | 1 |
 | SD — Instructions of the President of the Supreme Court n° 001/2026 of 01/10/2026 (sprawy z udziałem dzieci) | — | — | 1 |
 | IH — Instructions of the Registrar General n° 001/2020/ORG of 12/05/2020 regulating modalities of management, lease, auction and acquisition of mortgage | 2/2021/0RG (2021-07-02), 2/2021/0RG (2021-07-02, uchyla część) | — | 1 |
 | IW — Law n° 006/2021 of 05/02/2021 on investment promotion and facilitation | — | — | 1 |
@@ -309,7 +320,7 @@ Liczba artykułów aktu powołanych w modułach. „Pogłębione” od połowy, 
 | PK — Law n° 027/2019 of 19/09/2019 relating to the criminal procedure | 58/2023 (2023-12-05) | — | 1 |
 | OW — Law n° 029/2025 of 20/10/2025 on accident compensation | — | — | 1 |
 | RD — Law n° 057/2023 of 17/11/2023 governing Rwanda Development Board (RDB) | — | — | 1 |
-| KO — Law n° 057/2024 of 20/06/2024 governing cooperatives | — | — | 1 |
+| KO — Law n° 057/2024 of 20/06/2024 governing cooperatives | — | — | 2 |
 | NG — Law n° 058/2024 of 20/06/2024 governing non-governmental organisations | — | — | 1 |
 | FU — Law n° 059/2021 of 14/10/2021 governing foundations | — | — | 1 |
 | IZ — Law n° 060/2021 of 14/10/2021 governing negotiable instruments | — | — | 1 |
@@ -334,5 +345,7 @@ Liczba artykułów aktu powołanych w modułach. „Pogłębione” od połowy, 
 | SG — Ministerial Order n° 001/MINICOM/2023 of 31/03/2023 (sankcje administracyjne wobec operatorów gier) | — | — | 1 |
 | FG — Presidential Order n° 054/01 of 02/08/2023 governing Special Guarantee Fund (SGF) | — | — | 1 |
 | RG — Prime Minister’s Order n° 028/03 of 28/06/2024 determining the regulatory authority for gaming activities | — | — | 1 |
+| UFR — Regulation n° 55/2022 of 27/10/2022 relating to financial service consumer protection | — | — | 1 |
+| REP — Regulations n° 002/RCA/2026 of 15/10/2026 relating to the representation in the General Assembly | — | — | 1 |
 | WD — Regulations of the Chief Executive Officer of RGB n° 01/2025 of 06/03/2025 (dodatkowe wymogi) | — | — | 1 |
 <!-- migawka:koniec -->

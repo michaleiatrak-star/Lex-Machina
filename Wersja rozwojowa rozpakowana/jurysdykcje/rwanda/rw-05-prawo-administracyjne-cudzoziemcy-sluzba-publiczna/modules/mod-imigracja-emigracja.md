@@ -166,6 +166,28 @@ domniemywa się, że pracodawca o tym wiedział [IE art. 33]. Podobne domniemani
 - Pasażer ma prawo dostępu, sprostowania, ograniczenia i drogę sądową [PNR art. 20]. Danych o pochodzeniu, religii, poglądach, zdrowiu nie wolno przetwarzać; trzeba je usunąć [PNR art. 22].
 - Katalog naruszeń, sankcje i odwołanie ma określić rozporządzenie ministra [PNR art. 25]; w indeksie portalu jest tylko Ministerial Order n° 001/01 of 10/05/2024
   o elementach i terminach danych (https://www.amategeko.gov.rw/view/doc/5819/6049).
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kiedy klient wjechał, na jakiej wizie i co robił w kraju? [RIE art. 12, 14]
+- Jaką decyzję dostał: odmowę, uznanie za niepożądanego, wydalenie?
+- Kiedy ją doręczono? Odwołanie w 30 dni nie wstrzymuje wykonania [RIE art. 47–48].
+- Co łączy go z Rwandą: rodzina, praca, firma?
+
+**Zbierz:**
+
+- paszport ze stemplami, wiza, zezwolenie, wnioski z datami.
+- decyzja i dowód doręczenia.
+- umowa o pracę, dokumenty firmy, akty stanu cywilnego dzieci i małżonka.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| pracował na wizie gościnnej | ustal rzeczywiste czynności i datę wniosku o zezwolenie [RIE art. 12, 14, 18] |
+| odwołanie nie wstrzymuje wydalenia | złóż osobny wniosek o wstrzymanie [RIE art. 47] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Zagrożenia za fałsz dokumentu w dwóch przepisach różnią się spójnikiem: „i” w [IE art. 47], „lub” w [IE art. 49]. Sprawdź, z którego przepisu postawiono zarzut.

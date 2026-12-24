@@ -238,6 +238,28 @@ Ustawa szczególna ma pierwszeństwo przed Kodeksem [PK art. 5].
 | Pobranie narządu od osoby niezdolnej do zgody | 20–25 lat i 20 000 000–25 000 000 FRW | urząd; I | [BODY art. 32] |
 | Pobranie albo przeszczep bez zgody | 20–25 lat i 20 000 000–25 000 000 FRW | urząd; I | [BODY art. 36] |
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Jaki skutek ma pokrzywdzony i kto go stwierdził?
+- Ile lat ma pokrzywdzony i sprawca?
+- Czy są małżeństwem lub rodziną? Wtedy mediacja prokuratorska może być wyłączona.
+- Kiedy był czyn? Pobicie i czyny wobec dziecka czytaj w wersji z 2023 r. [PK-2023 art. 8, 11]
+
+**Zbierz:**
+
+- dokumentacja medyczna z datą i opinia biegłego.
+- zdjęcia obrażeń, wiadomości, nagrania.
+- świadkowie; wcześniejsze zgłoszenia.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| to był wypadek | oddziel działanie umyślne od nieostrożności [PK art. 118], [PK-2023 art. 10] |
+| czyn się przedawnił | ustal górną granicę kary i kategorię czynu [PK art. 17], [KPK art. 6] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Portal pokazuje tekst z 2018 r. bez zmian. Pobicie, zarażenie, zabójstwo dziecka, aborcję własną i czyny seksualne wobec dziecka czytaj w PK-2023, a cudzołóstwo

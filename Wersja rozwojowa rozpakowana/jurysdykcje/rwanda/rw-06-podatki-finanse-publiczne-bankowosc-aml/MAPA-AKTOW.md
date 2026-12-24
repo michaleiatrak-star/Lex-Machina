@@ -72,7 +72,7 @@ Akt i artykuły powołane w module; skrót jak w tabeli „Akty” modułu. Prze
 | RK-ZM (Law N° 45/2018 of 13/08/2018 modifying Law N° 01/2011) — art. 1–2, 7, 10–13, 15 | https://www.amategeko.gov.rw/view/doc/4674/4840 | `mod-rynek-kapitalowy` | treść w module |
 | CMA (Law Nº 057/2021 bis of 18/09/2021 establishing the Capital Market Authority) — art. 2, 5, 7, 9, 37 | https://www.amategeko.gov.rw/view/doc/4221/4393 | `mod-rynek-kapitalowy` | treść w module |
 | IRP (Ministerial Order N° 003/12/2012 of 18/05/2012 on the Capital Market Independent Review Panel) — art. 6, 16 | https://www.amategeko.gov.rw/view/doc/4691/4861 | `mod-rynek-kapitalowy` | treść w module |
-| CIS (Law N° 062/2021 of 14/10/2021 governing Collective Investment Schemes) — art. 2, 18, 20, 23, 26, 41, 43, 55, 59, 62, 72, 81, 126, 129, 132, 137 | https://www.amategeko.gov.rw/view/doc/4863/5041 | `mod-rynek-kapitalowy` | treść w module |
+| CIS (Law N° 062/2021 of 14/10/2021 governing Collective Investment Schemes) — art. 2, 18, 20, 23, 26, 41, 43, 55, 59, 62, 70, 72, 74, 81, 126, 129, 132, 137 | https://www.amategeko.gov.rw/view/doc/4863/5041 | `mod-rynek-kapitalowy` | treść w module |
 | CSD (Law N° 016/2025 of 02/06/2025 governing the Central Securities Depository, qualified financial contracts and netting agreements) — art. 4, 13–14, 19, 22, 28, 30, 40–41, 51, 58, 63 | https://www.amategeko.gov.rw/view/doc/9577/10061 | `mod-rynek-kapitalowy` | treść w module |
 | UBEZP (Law N° 030/2021 of 30/06/2021 governing the organisation of insurance business) — art. 6, 8, 11, 49, 53, 70, 72, 75, 88–89, 91, 94–95, 97–99, 102, 106, 109–113, 116–125, 127–129, 131–134, 137, 143, 146, 150, 152, 155–156, 158–159, 163, 165, 174, 177, 182–185, 187, 190 | https://www.amategeko.gov.rw/view/doc/4915/5083 | `mod-ubezpieczenia` | treść w module |
 | VAT (Law Nº 049/2023 of 05/09/2023 establishing value added tax) — art. 2–9, 12–14, 16–20, 23–24, 26–29, 31, 36 | https://www.amategeko.gov.rw/view/doc/4326/4497 | `mod-vat` | treść w module |
@@ -352,7 +352,7 @@ Liczba artykułów aktu powołanych w modułach. „Pogłębione” od połowy, 
 | DGF — Law N° 039/2024 of 22/03/2024 establishing the Deposit Guarantee Fund | 5 z 23 | operacyjne | `mod-bank-narodowy-banki` |
 | BANK — Law N° 044/2024 of 30/05/2024 governing banks | 34 z 114 | operacyjne | `mod-bank-narodowy-banki` |
 | FIC — Law N° 045/2021 of 18/08/2021 governing the Financial Intelligence Centre | 2 z 31 | wybrane przepisy | `mod-aml-cft` |
-| CIS — Law N° 062/2021 of 14/10/2021 governing Collective Investment Schemes | 16 z 138 | wybrane przepisy | `mod-rynek-kapitalowy` |
+| CIS — Law N° 062/2021 of 14/10/2021 governing Collective Investment Schemes | 18 z 138 | wybrane przepisy | `mod-rynek-kapitalowy` |
 | RK-ZM — Law N° 45/2018 of 13/08/2018 modifying Law N° 01/2011 | 8 z 21 | operacyjne | `mod-rynek-kapitalowy` |
 | CEL — Law N° 72/2008 of 31/12/2008 determining the entry into force of the East African Community Customs Management Act | 3 z 4 | pogłębione | `mod-clo-eac` |
 | AML — Law Nº 001/2025 of 22/01/2025 on the prevention and punishment of money laundering, terrorist financing and the financing of proliferation of weapons of mass destruction | 41 z 77 | pogłębione | `mod-aml-cft` |

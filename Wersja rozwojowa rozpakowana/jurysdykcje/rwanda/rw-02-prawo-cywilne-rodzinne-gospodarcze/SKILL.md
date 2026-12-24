@@ -35,6 +35,7 @@ Przed wysłaniem odpowiedzi: `view shared/SELF-CHECK-ANTY-FASADA.md`.
 | `modules/mod-osoby-i-rodzina.md` | Osoby, małżeństwo, pokrewieństwo, przysposobienie, opieka |
 | `modules/mod-partnerstwa-spoldzielnie-fundacje-trusty.md` | Partnerstwa, spółdzielnie, fundacje, trusty |
 | `modules/mod-spolki.md` | Spółki handlowe |
+| `modules/mod-spoldzielnie-czlonek-organy.md` | Spółdzielnia: prawa członka, walne, kontrola, kary |
 | `modules/mod-umowy.md` | Umowy: zawarcie, ważność, wykonanie, naruszenie, środki |
 | `modules/mod-upadlosc-restrukturyzacja.md` | Niewypłacalność, restrukturyzacja, likwidacja, upadłość konsumencka |
 | `modules/mod-ustroje-majatkowe-darowizny-spadki.md` | Ustroje majątkowe, darowizny, spadki |

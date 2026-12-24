@@ -114,6 +114,28 @@ Weekendów i świąt nie wlicza się do terminów godzinowych [KPC art. 276]. Za
 
 Kto przegra spór o własność zajętej rzeczy, płaci od dwustu do pięciuset tysięcy FRW odszkodowania [KPC art. 254].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Jaki jest tytuł i czy ma klauzulę? [KPC art. 241–242]
+- Czy wyrok jest ostateczny i minęło 30 dni? [KPC art. 159, 247]
+- Co zajęto i do kogo rzecz należy?
+- Kiedy klient dostał wycenę? 15 dni na kontrwycenę [KPC-2023 art. 2]
+
+**Zbierz:**
+
+- tytuł z klauzulą, dowód doręczenia i wpłat.
+- protokół zajęcia, wycena, obwieszczenie.
+- dowód własności osoby trzeciej.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| apelacja wstrzymuje wykonanie | sprawdź natychmiastową wykonalność [KPC art. 236–238] |
+| wycena jest ostateczna | liczy się termin 15 dni [KPC-2023 art. 2] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Na portalu ustawa z 2018 r. pokazuje stare zasady: licytacja po 5 dniach [KPC art. 253], zapłata w 24 godziny [KPC art. 255] i kontrwycena bez terminu [KPC art. 252].

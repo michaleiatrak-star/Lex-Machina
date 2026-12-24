@@ -109,6 +109,28 @@ W aplikacji: `read_country_law`, dokument „EACCMA” z numerem sekcji albo „
 | VAT od importu | `mod-vat.md` |
 | Zaliczka i podatek u źródła przy imporcie | `mod-podatek-dochodowy.md` |
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Co to za towar, skąd i do czego służy? Potrzebny jest kod HS.
+- Kiedy doręczono decyzję lub zajęto towar? 30 dni (EACCMA, section 229) i miesiąc (section 214).
+- Czy klient podpisał ugodę? Zamyka ona drogę odwołania.
+
+**Zbierz:**
+
+- faktura, umowa, dowód zapłaty, list przewozowy i ubezpieczenie.
+- świadectwo pochodzenia (EACCMA, section 111).
+- karta techniczna i zdjęcia towaru; protokół zajęcia z datą.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| wartość zaniżono | udowodnij cenę zapłaconą i porównywalne przywozy (EACCMA, section 122) |
+| błędny kod HS | przedstaw skład i przeznaczenie towaru |
+| brak pochodzenia EAC | okaż świadectwo (EACCMA, section 111) |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - **Nie cytuj EACCMA z załącznika w Official Gazette:** pokazuje stan z grudnia 2008 r. Cytuj wydanie 2018 i napisz, że późniejsze zmiany sprawdzono albo nie.
