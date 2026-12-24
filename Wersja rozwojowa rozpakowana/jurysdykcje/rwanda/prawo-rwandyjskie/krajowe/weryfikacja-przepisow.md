@@ -7,13 +7,16 @@
 
 | Rząd | Źródło | Do czego |
 |---|---|---|
-| 1 | Portal urzędowy `https://www.amategeko.gov.rw` (Official Gazette, trzy języki) | ustawy, rozporządzenia, umowy międzynarodowe, orzeczenia, Rwanda Law Reports |
-| 1 | `https://www.minijust.gov.rw`, `https://www.judiciary.gov.rw` | numery Official Gazette, komunikaty, sądy |
-| 1 | strona organu, który wydał akt (np. RRA, BNR, RPPA, RURA) | regulacje i formularze organu, gdy portal ich nie ma |
-| 1 | `https://www.eac.int`, `https://www.eacj.org` | prawo Wspólnoty Wschodnioafrykańskiej |
-| 2 | prywatne bazy i opracowania kancelarii | tylko wskazówka, czego szukać; nie podstawa powołania |
+| 1 | Portal urzędowy `https://www.amategeko.gov.rw` (Official Gazette, trzy języki) | ustawy, rozporządzenia, umowy międzynarodowe |
+| 2A | ten sam portal, zakładki Judgments i Law Reports; `https://www.judiciary.gov.rw`, `https://www.eacj.org` | orzeczenia |
+| 1 | `https://www.minijust.gov.rw` | pliki numerów Official Gazette |
+| 2A | strona organu, który wydał akt (np. RRA, BNR, RPPA, RURA) | regulacje i formularze organu, gdy portal ich nie ma |
+| 1 | `https://www.eac.int` (EAC Gazette) | prawo Wspólnoty Wschodnioafrykańskiej; programom odmawia, tekst z kopii RRA (2A) |
+| 2B, 3 | prywatne bazy i opracowania kancelarii | tylko wskazówka, czego szukać; nie podstawa powołania |
 
 RwandaLII odmawia dostępu programom: nie czytaj go automatycznie i nie obchodź blokady. Adres możesz podać użytkownikowi.
+
+Pełne reguły rzędów i kolejność E-1…E-5: `view prawo-rwandyjskie/krajowe/hierarchia-zrodel.md`.
 
 ## Odczyt aktu
 

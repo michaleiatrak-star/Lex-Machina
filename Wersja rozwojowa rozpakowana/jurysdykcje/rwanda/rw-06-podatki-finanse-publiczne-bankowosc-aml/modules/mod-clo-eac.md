@@ -1,6 +1,6 @@
 # RW-06 — Cło i prawo celne Wspólnoty Wschodnioafrykańskiej (EAC)
 
-**Hasła spraw:** cło, odprawa celna, import towaru, eksport, wartość celna, pochodzenie towaru, urząd celny
+**Hasła spraw:** cło, celnik, zajęcie towaru przez celników, taryfa celna, odprawa celna, import towaru, eksport, wartość celna, pochodzenie towaru, urząd celny
 
 > Stan: 2026-12-23, teksty z Official Gazette (amategeko.gov.rw). Przed powołaniem przepisu w piśmie odczytaj go
 > ponownie i sprawdź ustawy zmieniające (`prawo-rwandyjskie/krajowe/weryfikacja-przepisow.md`).

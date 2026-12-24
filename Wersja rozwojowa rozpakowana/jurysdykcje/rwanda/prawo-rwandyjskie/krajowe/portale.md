@@ -13,7 +13,7 @@ Adres daje urząd, nie treść prawa. Regulację organu odczytaj na jego stronie
 |---|---|---|---|
 | Wszystkie | Official Gazette, orzeczenia | https://www.amategeko.gov.rw | odpowiada |
 | Wszystkie | Ministry of Justice | https://www.minijust.gov.rw | odpowiada |
-| 02, 15 | Rwanda Development Board: spółki, hipoteki, własność przemysłowa, inwestycje | https://rdb.rw, https://org.rdb.rw | połączenia nie dało się sprawdzić |
+| 02, 15 | Rwanda Development Board: spółki, hipoteki, własność przemysłowa, inwestycje | https://rdb.rw, https://org.rdb.rw; rejestracja online: https://urs.rdb.rw | odpowiada przeglądarce; programom nie, bo serwer wysyła zły certyfikat pośredni |
 | 05 | National Commission for Human Rights | https://nchr.org.rw | nie odpowiada |
 | 06 | Rwanda Revenue Authority | https://www.rra.gov.rw, https://etax.rra.gov.rw | odpowiada |
 | 06 | National Bank of Rwanda | https://www.bnr.rw | odpowiada przeglądarce, programom 403 |
@@ -35,6 +35,7 @@ Adres daje urząd, nie treść prawa. Regulację organu odczytaj na jego stronie
 | Potrzeba | Gdzie |
 |---|---|
 | Interpretacje i objaśnienia podatkowe, stawki, formularze | RRA |
+| Dane spółki (numer, zarząd, status) | RDB, Office of the Registrar General: poproś użytkownika o wyciąg; publicznej wyszukiwarki dla programów nie znaleziono (2026-12-24) |
 | Regulacje banków, płatności, ubezpieczeń, kursy | BNR |
 | Taryfy i licencje łączności, energii, wody, transportu | RURA |
 | Wzory dokumentów przetargowych, lista wykluczonych | RPPA |

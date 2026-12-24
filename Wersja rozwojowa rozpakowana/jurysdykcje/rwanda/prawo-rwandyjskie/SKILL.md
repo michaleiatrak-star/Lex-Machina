@@ -1,13 +1,14 @@
 ---
 name: prawo-rwandyjskie
-version: "1.2"
+version: "1.3"
 type: domain-router
 description: "Fasada routingu prawa Rwandy: wybiera jedną z dziedzin RW-01–RW-16 i przekazuje sprawę do jej modułów; źródło: Official Gazette (amategeko.gov.rw)."
 dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.2 (2026-12-23): wykaz świąt, rozbieżność w liczeniu dni, źródła celne RRA, dostawca bazy sądów
+  Wersja bieżąca: 1.3 (2026-12-24): pełne rzędy źródeł i kolejność E-1…E-5, dostawca semantyki, droga do danych spółki
+  Poprzednio: 1.2 (2026-12-23): wykaz świąt, rozbieżność w liczeniu dni, źródła celne RRA, dostawca bazy sądów
   Poprzednio: 1.1 (2026-12-23): moduły `krajowe/` dla narzędzi wykonawczych (umowy, pisma, dowody, orzecznictwo, obliczenia); 174 klucze `JUR:`
   Poprzednia: 1.0 (2026-12-23): pierwsze wydanie pakietu prawa Rwandy, teksty z Official Gazette (amategeko.gov.rw)
 ---
@@ -40,7 +41,7 @@ prawny-router-v3 → prawo-rwandyjskie (ten plik) → rw-XX-…/SKILL.md → rw-
 | przestępstwo, offence, kodeks karny, penal code, zabójstwo, murder, pobicie, pobił mnie, ukradł, assault, kradzież, theft, oszustwo, fraud, zgwałcenie, rape, defilement, groźby, zniesławienie, fałszerstwo, forgery, korupcja, corruption, łapówka, przemoc domowa, gender-based violence, ideologia ludobójstwa, genocide ideology, ludobójstwo, handel ludźmi, human trafficking, terroryzm, narkotyki, narcotic, zatrzymanie, arrest, areszt tymczasowy, provisional detention, akt oskarżenia, prokurator, pokrzywdzony, kara więzienia, przedawnienie karalności, recydywa, zatarcie skazania, rehabilitation, ekstradycja, extradition, więzienie, correctional service | `rw-03-prawo-karne-postepowanie-wykonanie-kar` |
 | umowa o pracę, employment contract, wypowiedzenie, dismissal, zwolnienie z pracy, termination of employment, odprawa, wynagrodzenie, salary, urlop, leave, nadgodziny, overtime, praca dzieci, związek zawodowy, trade union, strajk, inspektor pracy, labour inspector, wypadek przy pracy, choroba zawodowa, RSSB, emerytura, pension, składka, Ejo Heza, zasiłek macierzyński, maternity leave, niepełnosprawność, disability | `rw-04-prawo-pracy-zabezpieczenie-spoleczne` |
 | decyzja administracyjna, administrative decision, odwołanie administracyjne, administrative appeal, skarga administracyjna, wiza, visa, pobyt, residence permit, zezwolenie na pracę cudzoziemca, work permit, imigracja, immigration, deportacja, obywatelstwo, nationality, uchodźca, refugee, azyl, paszport, urzędnik, public servant, dyscyplina służbowa, rekrutacja do służby, dostęp do informacji, access to information, dowód tożsamości, national ID, szkoła, edukacja, uniwersytet, prywatyzacja, mienie państwowe | `rw-05-prawo-administracyjne-cudzoziemcy-sluzba-publiczna` |
-| podatek, tax, podatek dochodowy, income tax, PIT, CIT, PAYE, VAT, podatek u źródła, withholding tax, akcyza, excise duty, cło, customs, EACCMA, RRA, Rwanda Revenue Authority, kontrola podatkowa, tax audit, odwołanie podatkowe, EBM, podatek od nieruchomości, trading licence, budżet, finanse publiczne, bank, Narodowy Bank Rwandy, BNR, mikrofinanse, usługa płatnicza, mobile money, ubezpieczyciel, insurance, rynek kapitałowy, capital market, papiery wartościowe, pranie pieniędzy, AML, Financial Intelligence Centre | `rw-06-podatki-finanse-publiczne-bankowosc-aml` |
+| podatek, tax, podatek dochodowy, income tax, PIT, CIT, PAYE, VAT, podatek u źródła, withholding tax, akcyza, excise duty, cło, celnik, celników, taryfa celna, customs, EACCMA, RRA, Rwanda Revenue Authority, kontrola podatkowa, tax audit, odwołanie podatkowe, EBM, podatek od nieruchomości, trading licence, budżet, finanse publiczne, bank, Narodowy Bank Rwandy, BNR, mikrofinanse, usługa płatnicza, mobile money, ubezpieczyciel, insurance, rynek kapitałowy, capital market, papiery wartościowe, pranie pieniędzy, AML, Financial Intelligence Centre | `rw-06-podatki-finanse-publiczne-bankowosc-aml` |
 | zamówienie publiczne, public procurement, przetarg, tender, oferta, bid, wykonawca, zamawiający, wykluczenie wykonawcy, debarment, odwołanie w przetargu, Independent Review Panel, RPPA, partnerstwo publiczno-prywatne, PPP, koncesja | `rw-07-zamowienia-publiczne-ppp` |
 | dystrykt, district, miasto Kigali, City of Kigali, rada dystryktu, burmistrz, Mayor, sektor, sector, komórka, cell, wioska, village, prowincja, province, umuganda, community works, DASSO, cmentarz | `rw-08-jednostki-zdecentralizowane` |
 | grunt, land, dzierżawa wieczysta, emphyteutic lease, freehold, tytuł do gruntu, land title, wywłaszczenie, wywłaszcza działkę, działka, expropriation, wycena nieruchomości, pozwolenie na budowę, building permit, planowanie, urban planning, kondominium, architekt, środowisko, environment, ocena oddziaływania, environmental impact assessment, REMA, las, forest, woda, mokradło, wetland, plastik, energia, electricity, RURA, paliwa, petroleum, górnictwo, mining, kopalnia, licencja górnicza, ruch drogowy, road traffic, prawo jazdy, przekroczenie prędkości, driving licence, punkty karne, transport, lotnictwo, aviation, dron | `rw-09-ziemia-budownictwo-srodowisko-energia-transport` |

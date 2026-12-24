@@ -1,13 +1,14 @@
 ---
 name: rw-06-podatki-finanse-publiczne-bankowosc-aml
-version: "1.1"
+version: "1.2"
 description: "Podatki i finanse Rwandy: dochodowy, VAT, akcyza, procedura podatkowa, finanse publiczne, banki, ubezpieczenia, rynek kapitałowy, AML."
 dependencies:
   requires:
     - shared
     - prawo-rwandyjskie
 changelog: |
-  Wersja bieżąca: 1.1 (2026-12-23): EACCMA według wydania 2018, taryfa CET 2025, EAC Gazette, interpretacje RRA
+  Wersja bieżąca: 1.2 (2026-12-24): hasła spraw celnych
+  Poprzednio: 1.1 (2026-12-23): EACCMA według wydania 2018, taryfa CET 2025, EAC Gazette, interpretacje RRA
   Poprzednio: 1.0 (2026-12-23): pierwsze wydanie pakietu prawa Rwandy, teksty z Official Gazette (amategeko.gov.rw)
 ---
 
