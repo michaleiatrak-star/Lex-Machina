@@ -105,6 +105,28 @@ Uchylono w 2021 r. przepisy o licytacji ustnej i o zatwierdzaniu raportu. Wierzy
 - Court of Appeal, 2024-07-05, RCOMAA 00044/2023/CA: sam wniosek o wszczęcie postępowania z niewypłacalności nie wstrzymuje wierzyciela zabezpieczonego; potrzebny jest plan ratunkowy. Gdy sąd oddala wniosek, bank odzyskuje prawo do licytacji; licytację utrzymano. Właściciel, który użyczył nieruchomości na zabezpieczenie cudzego długu, zachowuje własność i ma interes w interwencji, choć tu jej nie dopuszczono. https://www.amategeko.gov.rw/view/doc/10017/10523
 - Supreme Court, 2023-02-10 (portal: 2025-02-12), RS/INJUST/RCOM 00004/2022/SC: dłużnik, który przyrzekł hipotekę, nie może zbyć nieruchomości bez pisemnej zgody wierzyciela; sąd nakazał przywrócić poprzedni wpis własności, aby umożliwić rejestrację hipoteki. Nie zasądził „ewentualnej reszty długu”, bo jej kwota nie była ustalona. https://www.amategeko.gov.rw/view/doc/8891/9227
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Czy zabezpieczenie wpisano i kiedy?
+- Czy oboje małżonkowie podpisali?
+- Jaki środek umowa daje wierzycielowi i kiedy zawiadomił? 30 dni roboczych [HZ art. 2]
+- Czy klient kwestionuje wycenę? Kontrwycena musi paść wcześniej [IH art. 28].
+
+**Zbierz:**
+
+- umowa kredytu i zabezpieczenia, świadectwo wpisu.
+- zawiadomienie z datą wpływu do Registrar General.
+- historia spłat, wycena i kontrwycena, ogłoszenia licytacji.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| dłużnik wiedział o sprzedaży | termin liczy się od wpływu kopii do Registrar General [HZ art. 2] |
+| umowa pozwala przejąć rzecz | sprawdź, czy środek wprost w niej wymieniono [HZ art. 2] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Umowa bez klauzul o zarządzie, najmie, sprzedaży lub przejęciu nie daje podstawy do środka pozasądowego [HZ art. 2].

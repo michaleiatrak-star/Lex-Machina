@@ -30,6 +30,8 @@
 3. **Czy przepis wskazuje High Court albo Supreme Court w pierwszej instancji?** (tabela niżej).
 4. **Miejsce:** sąd domicylu, pobytu albo domicylu z wyboru pozwanego; przy kilku pozwanych wybiera powód [WS art. 13].
 
+Sąd dla sektora i dystryktu: załączniki I i II do WS; w aplikacji `country_court`. Ta sama nazwa sektora bywa w kilku dystryktach, więc ustal oba.
+
 ## Pierwsza instancja
 
 | Sprawa | Sąd | Podstawa |

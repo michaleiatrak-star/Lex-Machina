@@ -143,6 +143,29 @@ Przyczyny: strajk lub lokaut zgodny z prawem; kara porządkowa na 8 dni roboczyc
 - Przedstawiciele pracowników: wybory od 10 zatrudnionych [RPW art. 2]; kadencja 3 lata [RPW art. 4]; skarga na wynik w 48 godzin do komisji wyborczej [RPW art. 23].
 - Układ zbiorowy: obowiązkowa treść [PP art. 91]; na piśmie, podpisany przez obie strony [PP art. 93]; związek zarejestrowany nabywa osobowość po ogłoszeniu statutu w Official Gazette [PP art. 86].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kto wydawał polecenia, płacił i ustalał godziny? [PP art. 3]
+- Czy umowa jest na piśmie i ile trwa praca? Ustna najwyżej 90 dni [PP art. 11].
+- Od kiedy jest zaległość? 2 lata [PP art. 76, 104]
+- Czy firma ma regulamin lub układ zbiorowy? [PP art. 4, 92]
+
+**Zbierz:**
+
+- umowa, paski płacowe, przelewy, mobile money.
+- grafik, lista obecności, wiadomości z poleceniami.
+- potwierdzenie składek; świadkowie z pracy.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| to było zlecenie, nie praca | wykaż podporządkowanie i wynagrodzenie; dowód jest dowolny [PP art. 3, 11] |
+| nadgodziny odebrano czasem wolnym | żądaj ewidencji czasu [RCP art. 17] |
+| roszczenie wygasło | policz 2 lata osobno dla każdej wypłaty [PP art. 76] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Tekst PP na portalu nie jest ujednolicony: 45 godzin [PP art. 43], 12 tygodni macierzyńskiego [PP art. 56] i odpoczynek tygodniowy z ustawy są nieaktualne.

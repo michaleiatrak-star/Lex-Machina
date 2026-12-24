@@ -130,6 +130,27 @@ Tryb: zarządca składa w sądzie zawiadomienie i doręcza je kontrahentowi; kto
 
 Bankructwo oszukańcze spółek ma osobne przepisy: `mod-spolki.md`.
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kim jest dłużnik i których długów nie płaci od kiedy? [NI art. 7]
+- Czy klient jest wierzycielem zabezpieczonym? [NI art. 12]
+- Jakie płatności i przeniesienia były w ostatnim roku? [NI art. 215–217]
+
+**Zbierz:**
+
+- sprawozdania, wyciągi, lista wierzycieli i zabezpieczeń.
+- umowa i wpis zabezpieczenia; tytuły i wezwania.
+- dokumenty czynności z ostatniego roku i zapłaty za nie.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| postępowanie wstrzymuje egzekucję | zależy od trybu: porównaj regułę ogólną i reorganizację [NI art. 12, 87] |
+| płatność faworyzowała wierzyciela | odpowiedz na zawiadomienie w terminie, bierność działa jak przegrana [NI art. 218] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Przepisy o wstrzymaniu są rozproszone i nie w pełni zgodne: ogólnie zabezpieczony wierzyciel działa dalej [NI art. 12], ale w reorganizacji jest wstrzymany [NI art. 87]. Sprawdź najpierw tryb.

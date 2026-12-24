@@ -124,6 +124,27 @@ W strefach wyznaczonych na podstawie planów [URB art. 59] sprzedający składa 
 | Użyczenie licencji albo użycie cudzej [INZ art. 48] | 2–3 lata albo 5 000 000–7 000 000 FRW [INZ art. 48] | 13 000 000–15 000 000 FRW [INZ art. 48] |
 | Utrudnianie audytu, fałszywe informacje [INZ art. 49] | 1–2 lata albo 3 000 000–5 000 000 FRW [INZ art. 49] | 7 000 000–10 000 000 FRW [INZ art. 49] |
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Jakie jest przeznaczenie gruntu i kategoria budynku? [POZ art. 14, 18]
+- Jakie pozwolenie, z jaką datą, kiedy zaczęto budowę? [POZ art. 29]
+- Kto wydał nakaz lub karę i kiedy?
+
+**Zbierz:**
+
+- tytuł do gruntu i wypis z planu.
+- pozwolenie, projekt, przy kategorii 4 i 5 „non objection” [POZ art. 27].
+- zdjęcia z datami, dziennik i protokoły kontroli, umowa z wykonawcą.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| budynek jest sprzeczny z planem | jeśli organ wydał pozwolenie, koszt usunięcia może go obciążać [PRZE art. 37] |
+| pozwolenie wygasło | udowodnij datę rozpoczęcia robót [POZ art. 29] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Zgoda w kategorii 4 i 5 bez opinii organu mieszkalnictwa jest nieważna, choć inwestor o tym nie wie [POZ art. 27]. Żądaj dokumentu „non objection”.

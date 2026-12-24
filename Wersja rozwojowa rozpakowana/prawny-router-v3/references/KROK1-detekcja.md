@@ -133,6 +133,9 @@ V2 — Klasyfikacja dziedzinowa i wczytanie skilla (obowiązkowe)
   view prawo-polskie-v2/SKILL.md
   → ROUTING-MAP wskaże właściwy DR-skill (DR-01…DR-16) i moduł aktu (lazy loading).
 
+  INNY KRAJ NIŻ POLSKA: ten sam numer dziedziny w pakiecie kraju (dr-03 → rw-03), moduł wg jego
+  ROUTING-MAP (`JUR:mapa-dziedzin`); brak odpowiednika = „nie dotyczy”. Skróty niżej tylko dla prawa polskiego.
+
   SKRÓTY ZWERYFIKOWANE — dla 16 dziedzin istnieją oznaczone moduły "wejściowe"
   (tag [XX] w nagłówku). Jeśli sprawa jednoznacznie dotyczy jednej z nich, można
   wczytać bezpośrednio (równolegle z krokiem podstawowym, nie zamiast niego):
@@ -246,7 +249,7 @@ view prawo-polskie-v2/ROUTING-MAP.md
 Dla każdej sprawy z prawa polskiego stosuj:
 - `JUR:standard-modulu-prawa-krajowego`
 - `JUR:polish-law-completeness-matrix`
-- `dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-narzedzie-kontroler-kompletnosci.md`
+- `JUR:kontroler-kompletnosci`
 - `shared/ISAP-AUDIT-PROTOCOL.md`
 - `shared/TEMPORAL-LAW-CHECK.md`
 - `shared/LEGAL-QUALITY-GATE.md`

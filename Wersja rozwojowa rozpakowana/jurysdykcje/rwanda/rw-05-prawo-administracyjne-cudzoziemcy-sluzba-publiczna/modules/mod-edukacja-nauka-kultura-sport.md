@@ -18,6 +18,7 @@
 | DZIED | Law n° 28/2016 of 22/7/2016 on the preservation of cultural heritage and traditional knowledge | 2016-08-15 | obowiązuje | https://www.amategeko.gov.rw/view/doc/4175/4345 |
 | RCHA | Presidential Order n° 082/01 of 28/08/2020 establishing the Rwanda Cultural Heritage Academy | 2020-09-04 | obowiązuje | https://www.amategeko.gov.rw/view/doc/4214/4384 |
 | IP | Organic Law n° 001/2020.OL establishing general provisions governing public institutions | 2020-06-08 | obowiązuje | https://www.amategeko.gov.rw/view/doc/4151/4321 |
+| ABI | Law n° 052/2023 of 11/09/2023 establishing the African Biomanufacturing Institute | 2023-09-15 | obowiązuje; uczelnia wyższa kształcąca kadry do produkcji szczepionek i leków, nadzór ministra edukacji [ABI art. 2, 4, 7] | https://www.amategeko.gov.rw/view/doc/4119/4288 |
 | RALC | Law n° 011/2020 of 28/08/2020 (likwidacja Rwanda Academy of Language and Culture) | 2020-09-04 | obowiązuje; uchyliła ustawę n° 01/2010 | https://www.amategeko.gov.rw/view/doc/4050/4226 |
 | SPORT | Law n° 32/2017 of 03/08/2017 governing organisation of sport, games and leisure | 2017-08-18 | obowiązuje; uchyliła ustawę n° 05/1987 | https://www.amategeko.gov.rw/view/doc/4078/4252 |
 | STAT | Law n° 45/2013 of 16/06/2013 on statistical activities | 2013-06-16 | obowiązuje | https://www.amategeko.gov.rw/view/doc/4139/4308 |
@@ -65,6 +66,7 @@ Statut urzędników: `mod-sluzba-publiczna.md`. Prawo pracy: RW-04.
 
 - Agencją inspekcji dla szkół jest NESA (National Examination and School Inspection Authority). Akredytuje szkoły prywatne, może je zawiesić lub zamknąć i prowadzi egzaminy krajowe [NESA art. 6, 7].
 - NESA uznaje też zagraniczne świadectwa szkolne i zawodowe do poziomu 5 [NESA art. 7]. Dla dyplomów wyższych sprawdź Higher Education Council (wykaz niżej).
+- Student uczelni prywatnej zamkniętej na stałe przez państwo: sposób dokończenia studiów wskazuje agencja uczelni [ED art. 91]; przy uczelni dotowanej określa go umowa [ED art. 90].
 - Uczelnia zamknięta na stałe traci osobowość prawną, ale jej wcześniejsze czynności są ważne [ED art. 92].
 
 ## Kary administracyjne

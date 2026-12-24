@@ -130,6 +130,29 @@ Nieustalone:
   Wypadek kierowcy i zniszczenie samochodu nie zwalniają pracodawcy z pisemnego rozwiązania umowy. Samo zaprzestanie płacenia to bezprawne zwolnienie; sąd zasądził 6 miesięcznych płac.
   Pracodawca, który nie zgłosił pracownika do RSSB, sam pokrywa leczenie i świadczenia po wypadku.
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kto zakończył umowę, kiedy i co napisał jako powód?
+- Czy klient był na urlopie, w ciąży, po wypadku albo zgłaszał molestowanie? [PP art. 8, 19, 24, 61]
+- Czy sprawa była u przedstawicieli pracowników i inspektora? [PP art. 102]
+- Kiedy powstał spór? 2 lata [PP art. 104]
+
+**Zbierz:**
+
+- umowa, regulamin, pismo o rozwiązaniu, wezwania do wyjaśnień.
+- potwierdzenia wynagrodzenia i składek.
+- protokół inspektora pracy; świadkowie z pracy.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| było ciężkie naruszenie | sprawdź, czy zawiadomiono w 48 godzin od pojawienia się dowodu [PP art. 26] |
+| przyczyna była prawdziwa | brak procedury sam wystarcza [PP art. 3] |
+| roszczenie przedawnione | wezwanie na piśmie albo oddanie sprawy inspektorowi przerywa bieg [PP art. 104] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Termin 48 godzin dotyczy zawiadomienia o ciężkim naruszeniu i liczy się od pojawienia się dowodu, nie od czynu [PP art. 26].

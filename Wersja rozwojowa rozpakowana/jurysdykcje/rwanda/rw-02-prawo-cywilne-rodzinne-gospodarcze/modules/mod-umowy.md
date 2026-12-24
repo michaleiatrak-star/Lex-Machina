@@ -122,6 +122,28 @@ Po unieważnieniu: zwrot korzyści [UM art. 156], a przy odmowie zwrotu zajęcie
 
 “Damages shall not be granted for loss that the party in breach did not have reason to foresee as a probable result of such breach when the contract was made.” [UM art. 141]
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kiedy i jak doszło do zgody, kto podpisał, jaka jest wartość? Umowa sprzedaży towarów powyżej 50 000 FRW wymaga pisma [UM art. 42].
+- Kiedy klient zauważył wadę albo naruszenie i co wtedy napisał? Prawo można stracić przez zwłokę [UM art. 159].
+- Czy klient sam wykonał swoje świadczenie, a jeśli nie, dlaczego? [UM art. 83–84]
+
+**Zbierz:**
+
+- umowa z aneksami, oferta i jej przyjęcie, korespondencja.
+- dowód wykonania: odbiór, faktury, potwierdzenia płatności, także mobile money.
+- zawiadomienie o naruszeniu lub unieważnieniu z datą; wyliczenie szkody.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| umowa nie ma wymaganej formy | szukaj pisma, z którego wynika zgoda; brak formy nie czyni umowy nieistniejącą [UM art. 2, 42] |
+| uprawniony zwlekał | pokaż datę wiedzy i niezwłoczne zawiadomienie [UM art. 159–160] |
+| wykonanie stało się niemożliwe | sprawdź przesłanki zwolnienia [UM art. 92] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Ustawa jest wzorowana na prawie umów common law (consideration, promise, reliance interest). Nie przenoś na nią polskich konstrukcji nieważności względnej, zadatku ani rękojmi. <!-- PL -->

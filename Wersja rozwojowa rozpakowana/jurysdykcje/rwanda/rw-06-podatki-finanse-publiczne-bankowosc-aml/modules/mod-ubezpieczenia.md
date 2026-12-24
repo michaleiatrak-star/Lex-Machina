@@ -98,6 +98,28 @@ Szkody polityczne, wojenne i terrorystyczne są wyłączone, o ile umowa nie sta
 **Przestępstwo:** działalność lub podawanie się za ubezpieczyciela albo pośrednika bez licencji: 3–5 lat i 7 000 000–10 000 000 FRW albo jedna z tych kar [UBEZP art. 183]. Sankcje administracyjne określają regulations [UBEZP art. 182].
 **Nieodebrane świadczenia:** po 10 latach zawiadomienie i ogłoszenie, po dalszych 3 miesiącach środki są nieodebrane, ale właściciel może je odzyskać [UBEZP art. 185].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kiedy zapłacono pierwszą składkę? [UBEZP art. 99]
+- Kiedy zdarzenie zgłoszono i z jakimi szczegółami? 5 dni roboczych [UBEZP art. 121]
+- Jaki powód odmowy podano na piśmie? [UBEZP art. 122, 124]
+
+**Zbierz:**
+
+- wniosek, polisa, ogólne warunki, dowody składek.
+- zgłoszenie z datą, odmowa, korespondencja.
+- wycena szkody, notatka policji, dokumentacja medyczna.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| zgłoszenie było spóźnione | spóźnienie zmniejsza wypłatę o stratę ubezpieczyciela, nie wyłącza jej [UBEZP art. 121] |
+| zataił informacje | porównaj powód z listą i wyjątkami [UBEZP art. 124–125] |
+| nie ma polisy | brak polisy nie unieważnia umowy [UBEZP art. 102] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Termin 5 dni liczy się w dniach roboczych. Spóźnienie nie wyłącza automatycznie wypłaty; zmniejsza ją o stratę ubezpieczyciela [UBEZP art. 121].

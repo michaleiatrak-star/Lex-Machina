@@ -153,11 +153,33 @@ Dobrowolne ujawnienie znosi odsetki i kary tylko dla niezarejestrowanych albo dl
 
 ## Inne
 
-- **Wiążąca interpretacja (advance tax ruling)** na wniosek lub z urzędu [PP art. 9].
+- **Interpretacja przed transakcją (advance tax ruling)** na wniosek lub z urzędu; skierowaną do ogółu organ ogłasza [PP art. 9]. Przepis nie nadaje jej mocy wiążącej ani ochronnej, a dyrektyw o trybie w zbiorze RRA nie znaleziono.
 - **Umowy podatkowe:** korzyść dopiero po potwierdzeniu certyfikatu rezydencji [PP art. 101].
 - **Pełnomocnik:** specjalista potrzebuje pełnomocnictwa z podpisem i datą, adwokat nie [PP art. 98].
 - **Nagroda za zgłoszenie uchylania się:** 5% odzyskanego podatku, najwyżej 10 000 000 FRW [EFD art. 12].
 - **Wymiana informacji o rachunkach:** instytucja finansowa składa raport do 30 kwietnia za poprzedni rok, także zerowy [AEOI art. 4]; kara 1 000 000–2 000 000 FRW [AEOI art. 11]; odwołanie w 30 dni [AEOI art. 15].
+
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kiedy i jak doręczono pismo? [PP art. 6, 8]
+- Co klient przedstawił w kontroli, a czego nie? Później tylko z ważnego powodu [PP art. 57].
+- Jaka część podatku jest niesporna i czy ją zapłacono? [PP art. 51]
+
+**Zbierz:**
+
+- zawiadomienie o kontroli, projekt, protokół, decyzja.
+- księgi, faktury elektroniczne, wyciągi bankowe i mobile money.
+- odwołanie z dowodem złożenia w 30 dni [PP art. 51].
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| dokumentu nie było w kontroli | wykaż ważny powód [PP art. 57] |
+| pismo doręczono na znany adres | sprawdź zgłoszenie zmiany adresu [PP art. 5–6] |
+| nie zapłacono części niespornej | bez tego pobór trwa; zapłać i wykaż [PP art. 51] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
 
 ## Pułapki
 
@@ -187,6 +209,22 @@ Nieustalone: czy wytyczne z 2020 r. o dużych podatnikach są nadal stosowane; n
 - **Interpretacja podatkowa**, RS/INCONST/SPEC 00001/2020/SC, Supreme Court, 30.10.2020 (https://www.amategeko.gov.rw/view/doc/10159/10695).
   Advance tax ruling jest aktem administracyjnym: wiąże administrację, która go wydała, a podatnik stosuje go w dobrej wierze. Niezadowolony podatnik może żądać uchylenia w trybie administracyjnym albo przed właściwym sądem.
   Sąd uznał, że uprawnienie to nie narusza równości ani wyłączności autentycznej wykładni ustaw. Wyrok dotyczy ustawy nr 026/2019; dziś odpowiednikiem jest [PP art. 9].
+
+## Interpretacje i dyrektywy organu
+
+Wykaz: https://www.rra.gov.rw/en/laws-policies-and-rulings. To stanowisko organu, nie przepis; sprawdź, czy ustawa, której dotyczy, jeszcze obowiązuje.
+
+| Dokument | Czego dotyczy |
+|---|---|
+| Directives Nº 001/2024 of 31/05/2024 | spłata zaległości w ratach |
+| Rules No 004/2020 of 05/08/2020 | ugodowe zakończenie sporu podatkowego |
+| Directives Nº 002 of 07/01/2025 | duży podatnik |
+| Instructions Nº 001/2023 of 11/01/2023 | kwartalne PAYE i VAT |
+| Guidelines, lipiec 2026 | odroczenie VAT |
+| Public ruling do art. 18 i 24 ustawy N° 027/2022 | podatek dochodowy |
+| Public ruling do art. 2 ustawy N° 051/2023 | zmiana ustawy o podatku dochodowym |
+
+Interpretacje z lat ustaw nr 25/2005, 16/2005, 37/2012 i 16/2018 są w wykazie, ale odnoszą się do dawnych ustaw. Większość public rulings to skany: aplikacja czyta je przez OCR (kilka minut), a numery i kwoty porównaj z oryginałem. Bez tekstu podaj adres i oznacz treść jako niesprawdzoną.
 
 ## Powiązania
 

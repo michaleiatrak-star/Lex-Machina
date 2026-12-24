@@ -100,6 +100,28 @@ Wniosek praktyczny: po podpisaniu protokołu rozbieżności zawsze wnieś pozew 
 4. Czy ujęto wszystkie naniesienia sprzed ogłoszenia listy [WYW art. 17].
 5. Czy protokół rozbieżności wymienia punkty sporne i ma datę podpisu [WYW art. 34].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Co klient dostał i co podpisał? Podpis raportu to zgoda na kwotę [WYW art. 32].
+- Czy kwestionuje cel, listę czy kwotę? Każde ma inny termin [WYW art. 18, 20, 33].
+- Kiedy ogłoszono listę i raport?
+
+**Zbierz:**
+
+- tytuł, dowód własności naniesień, akt stanu cywilnego [WYW art. 26].
+- raport z wyceny z datą doręczenia; kontrwycena [WYW art. 33–34].
+- zdjęcia i spis zabudowań, upraw i drzew sprzed prac.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| właściciel podpisał raport | ustal, co dokładnie podpisał i kiedy [WYW art. 32] |
+| sprzeciw po terminie | licz osobno 30, 15 i 7 dni [WYW art. 18, 20, 33] |
+| klient nie ma tytułu | sprawdź, czy ma prawo do naniesień [WYW art. 26] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Podpisanie zatwierdzonego raportu oznacza zgodę na kwotę [WYW art. 32]. Klient, który chce walczyć o wyższą, nie podpisuje raportu, lecz składa sprzeciw.

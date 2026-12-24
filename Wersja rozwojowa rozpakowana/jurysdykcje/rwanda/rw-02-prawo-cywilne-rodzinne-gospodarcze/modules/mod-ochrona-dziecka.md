@@ -109,7 +109,7 @@ Instrukcje obejmują też sprawy opiekuńcze i rodzinne [SD art. 3].
 | Porzucenie lub zaniedbanie | 3–5 lat i 50 000–100 000 FRW; miejsce ukryte 5–7 lat; śmierć lub zaginięcie: dożywocie | [OD art. 36] |
 | Wciąganie w żebractwo | 6 miesięcy–1 rok; dziecko z niepełnosprawnością 2–3 lata | [OD art. 37] |
 
-Współżycie z dzieckiem (child defilement) karze ustawa ogólna [KR art. 133]. Aktualne brzmienie tego przepisu nadała ustawa zmieniająca z 2023 r. (https://www.amategeko.gov.rw/view/doc/3909/4073); kary odczytaj z niej albo z rw-03.
+Współżycie z dzieckiem (child defilement) karze ustawa ogólna [KR art. 133]. Przepis zmieniały Law n° 69/2019 i Law n° 059/2023; aktualne brzmienie nadała ta druga (art. 14, https://www.amategeko.gov.rw/view/doc/3909/4073); kary odczytaj z niej albo z rw-03.
 
 **Dekret z 1973 r. (odczyt ze skanu)**: zakaz przebywania w barach dla niezamężnych i nieżonatych poniżej 18 lat bez rodzica lub opiekuna; odpowiada prowadzący lokal; przy wejściu ma wisieć tekst dekretu i napis o zakazie.
 Ustawa z 2018 r. uchyliła wcześniejsze przepisy sprzeczne z nią [OD art. 39], więc zakres dalszego stosowania dekretu jest nieustalony.

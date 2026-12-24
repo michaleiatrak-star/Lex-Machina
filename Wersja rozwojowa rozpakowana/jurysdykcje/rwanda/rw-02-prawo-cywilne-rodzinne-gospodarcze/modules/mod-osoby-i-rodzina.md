@@ -146,6 +146,28 @@ Alimenty między małżonkami: według potrzeb uprawnionego i możliwości zobow
 - Majątek dziecka: opiekun nie zbywa i nie obciąża go bez zgody rady opiekuńczej [OR art. 128], a przy nieruchomości potrzebna jest także zgoda sądu miejsca położenia [OR art. 115]. Rodzice: zgoda obojga [OR art. 347].
 - Dorosły z niepełnosprawnością umysłową: opiekuna ustanawia sąd po wysłuchaniu osoby, świadków, rady rodzinnej i po zbadaniu dokumentacji medycznej [OR art. 138]; wobec osób trzecich działa od prawomocności [OR art. 140]; wcześniejsze czynności można unieważnić, gdy przyczyna istniała i była znana [OR art. 141].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Czy jest małżeństwo cywilne, od kiedy i z jakim ustrojem?
+- Kiedy klient dowiedział się o podstawie rozwodu albo o wątpliwości co do ojcostwa? 5 lat [OR art. 250] i 6 miesięcy [OR art. 301].
+- Czy są dzieci poniżej 18 lat i kto się nimi faktycznie opiekuje?
+- Czy sprawa zaczęła się pod rządami ustaw z 2016 r.? [OR art. 401]
+
+**Zbierz:**
+
+- akty stanu cywilnego; wcześniejsze orzeczenia i decyzje urzędnika.
+- dowody podstawy rozwodu z datami; świadkowie z rodziny i sąsiedztwa.
+- przy ojcostwie: data dowiedzenia się i wniosek o badanie biegłego.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| minął termin | ustal i udowodnij datę wiedzy; ustalenie ojcostwa się nie przedawnia [OR art. 308] |
+| sprawa powinna iść najpierw do urzędu | dotyczy czynności i sprostowań stanu cywilnego [OR art. 66, 79] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Małżeństwo tylko religijne albo zwyczajowe nie daje skutków małżeństwa; przy konkubinacie szukaj podstaw podziału wspólnie wypracowanego majątku w orzecznictwie (`mod-ustroje-majatkowe-darowizny-spadki.md`).

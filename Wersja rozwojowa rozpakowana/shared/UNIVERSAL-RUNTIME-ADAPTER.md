@@ -83,11 +83,34 @@ R-1…R-4 do `shared`. Router robi to w PATH-SELFTEST i wypisuje wynik w KROKU 3
 ## 1B. KLUCZE JURYSDYKCJI `JUR:`
 
 Odwołanie `view JUR:<klucz>` (np. `JUR:terminy-procesowe`) wskazuje treść prawa krajowego,
-nie plik. Rozwiązanie: otwórz manifest aktywnej jurysdykcji — dla prawa polskiego
-`prawo-polskie-v2/JURYSDYKCJA.md` — znajdź wiersz klucza i wczytaj moduł z kolumny „Moduł”
-(adresem logicznym jak w §1). Aplikacja Lex Machina robi to sama (`read_legal_resource`
+nie plik. Klucz wybiera prawo według **jurysdykcji aktywnej**, a tę ustala użytkownik.
+
+**Która jurysdykcja jest aktywna** (pierwsza spełniona):
+
+1. aplikacja: kraj z ustawienia „Jurysdykcja”; pytanie o inny kraj → powiedz, że trzeba go przełączyć;
+2. czat: kraj wskazany przez użytkownika w tej rozmowie („prawo Rwandy”, „przełącz na Polskę”);
+3. kraj wynikający jednoznacznie ze sprawy (sąd, organ, akt); przy wątpliwości zapytaj;
+4. w pozostałych przypadkach Polska.
+
+Zmiana działa od następnego odczytu, na wszystkie klucze naraz. Przy zmianie odrzuć moduły, terminy, kwoty
+i sygnatury odczytane dla poprzedniego kraju.
+
+| Jurysdykcja | Manifest kluczy |
+|---|---|
+| Polska (PL) | `prawo-polskie-v2/JURYSDYKCJA.md` |
+| Rwanda (RW) | `prawo-rwandyjskie/JURYSDYKCJA.md` (katalog `jurysdykcje/rwanda/`) |
+| kolejny kraj | manifest `JURYSDYKCJA.md` fasady w `jurysdykcje/<kraj>/` |
+
+Rozwiązanie: otwórz manifest aktywnej jurysdykcji, znajdź wiersz klucza i wczytaj moduł z kolumny
+„Moduł” (adresem logicznym jak w §1). Aplikacja Lex Machina robi to sama (`read_legal_resource`
 z `path=JUR:<klucz>`). Klucz bez wiersza albo brak modułu → `⛔ TRYB ZDEGRADOWANY — klucz
-jurysdykcji nierozwiązany`; nie zastępuj go pamięcią modelu.
+jurysdykcji nierozwiązany`; nie zastępuj go pamięcią modelu **ani modułem innego kraju**. Kraj bez pakietu:
+prawo tylko z odczytu źródeł urzędowych tego kraju (`prawny-router-v3`, UP-5).
+Sprawa dotyczy dwóch krajów → dwa osobne odczyty i dwie oznaczone części odpowiedzi, bez mieszania przepisów.
+
+**Moduł dziedzinowy innego kraju.** Ścieżka `dr-NN-…/modules/…` w skillu wykonawczym to przykład polski. Przy innej
+jurysdykcji czytaj dziedzinę o tym samym numerze z jej pakietu (`dr-03` → `rw-03`), moduł według jej ROUTING-MAP;
+brak odpowiednika → napisz „nie dotyczy”. Aplikacja podstawia dziedzinę sama i podaje `counterpartOf`.
 
 ## 2. Operacje semantyczne
 

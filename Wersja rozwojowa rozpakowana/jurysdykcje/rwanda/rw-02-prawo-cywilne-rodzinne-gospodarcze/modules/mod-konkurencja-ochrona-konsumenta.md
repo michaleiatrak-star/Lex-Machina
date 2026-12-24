@@ -13,6 +13,7 @@
 |---|---|---|---|---|
 | KK | Law n° 011/2026 of 26/02/2026 relating to competition and consumer protection | 2026-03-04 | obowiązuje od ogłoszenia; uchyliła ustawę o konkurencji i ochronie konsumenta z 2012 r. | https://www.amategeko.gov.rw/view/doc/10446/10999 |
 | UF | Law n° 017/2021 of 03/03/2021 relating to financial service consumer protection | 2021-03-05 | obowiązuje; okres dostosowawczy minął | https://www.amategeko.gov.rw/view/doc/4776/4945 |
+| UFR | Regulation n° 55/2022 of 27/10/2022 relating to financial service consumer protection | 2022-11-07 | obowiązuje; lista klauzul nieuczciwych w usługach finansowych | https://www.amategeko.gov.rw/view/doc/4881/5050 |
 | RI | Law n° 31/2017 of 25/07/2017 establishing Rwanda Inspectorate, Competition and Consumer Protection Authority (RICA) | 2017-08-18 | obowiązuje; ustrój organu | https://www.amategeko.gov.rw/view/doc/4105/4276 |
 
 Uchylenie starej ustawy i wejście w życie [KK art. 74, 76]. Działający sprzedawcy internetowi mieli najwyżej 6 miesięcy od ogłoszenia na dostosowanie [KK art. 73]. Ustawa nie ma przepisu o sprawach w toku; dla czynów sprzed ogłoszenia: nieustalone, które kary stosować.
@@ -96,8 +97,45 @@ Odwołanie ani pozew nie wstrzymują decyzji, chyba że komitet lub sąd postano
 - Czas do namysłu: do 30 dni roboczych od podpisania [UF art. 28].
 - Przed pociągnięciem do odpowiedzialności wierzyciel doręcza wezwanie z wyliczeniem i daje 30 dni [UF art. 29].
 - Po spłacie: zaświadczenie w 15 dni i zwrot hipoteki bez opłat za wykreślenie [UF art. 30].
-- Nieuczciwa klauzula jest nieważna w całości [UF art. 26].
+- Nieuczciwa klauzula jest nieważna w całości [UF art. 26]; lista i niejasne postanowienia: „Klauzule niedozwolone” niżej.
 - Spór: najpierw procedura u dostawcy [UF art. 36], potem komitet do spraw skarg konsumentów usług finansowych, potem sąd [UF art. 38].
+
+## Klauzule niedozwolone i organ ochrony konsumenta
+
+| Polska | Rwanda |
+|---|---|
+| Prezes UOKiK | Regulatory Authority [KK art. 2], czyli RICA [RI art. 6]; usługi finansowe: regulator sektora [UF art. 2] |
+| Klauzula niedozwolona nie wiąże | tak samo: zakazana i nie wiąże konsumenta [KK art. 24]; w usługach finansowych nieważna [UF art. 26] [UFR art. 50] |
+| Rejestr klauzul niedozwolonych | brak przepisu o rejestrze; organ ogłasza decyzje na swojej stronie [KK art. 57] |
+| Decyzja o klauzuli i kara | nakaz zaprzestania, usunięcia skutków i kara [KK art. 57]; za klauzulę 30 000–500 000 FRW zależnie od obrotu [KK art. 67] |
+| Zawiadomienie organu | konsument, organizacja lub każda osoba; organ działa też z urzędu [KK art. 49–50] |
+
+**Lista ogólna** [KK art. 24], poza pięcioma przykładami z sekcji „Prawa konsumenta”: brak odpowiedzialności za pracownika lub agenta; sprzedawca sam ocenia zgodność towaru albo odbiera prawo wykładni umowy;
+konsument ma świadczyć, choć sprzedawca jeszcze nie świadczył; odebranie prawa do rozwiązania lub wykonania umowy; zastrzeżone dla sprzedawcy prawo rozwiązania; zatrzymanie zabezpieczenia po rozwiązaniu. Organ może listę rozszerzyć [KK art. 24].
+
+**Usługi finansowe** [UFR art. 50], lista otwarta: zawyżone opłaty za opóźnienie, zmiana warunków bez ważnego powodu, automatyczne przedłużenie z za krótkim czasem na rezygnację, przeniesienie obowiązków bez zgody klienta, ograniczenie drogi sądowej, ukryte opłaty, wyłączenie odpowiedzialności za niedbalstwo lub pracowników.
+Postanowienie niejasne wykłada się na korzyść klienta [UFR art. 51].
+
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Co kupiono, gdzie i do jakiego celu? [KK art. 2]
+- Kiedy klient reklamował i co odpowiedział sprzedawca? 5 dni, potem 15 dni na skargę [KK art. 60]
+- Czy umowa była na odległość? 7 dni na odstąpienie [KK art. 47]
+
+**Zbierz:**
+
+- paragon lub faktura, oferta, zrzuty strony.
+- reklamacja z dowodem wysłania i odpowiedź.
+- zdjęcia wady, opinia serwisu.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| klient nie reklamował | bez reklamacji skarga jest przedwczesna [KK art. 60]; złóż ją teraz |
+| kupił do firmy | sprawdź cel zakupu i definicję konsumenta [KK art. 2] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
 
 ## Pułapki
 
@@ -111,7 +149,6 @@ Odwołanie ani pozew nie wstrzymują decyzji, chyba że komitet lub sąd postano
 
 | Akt | Przedmiot | Źródło |
 |---|---|---|
-| Regulation n° 55/2022 of 27/10/2022 | ochrona konsumenta usług finansowych, szczegóły | https://www.amategeko.gov.rw/view/doc/4881/5050 |
 | Regulation n° 56/2022 of 27/10/2022 | wewnętrzne rozpatrywanie skarg | https://www.amategeko.gov.rw/view/doc/4714/4887 |
 
 Regulaminów wydanych na podstawie ustawy z 2026 r. (progi, licencje e-commerce) nie ma w wykazie portalu na dzień opracowania.
