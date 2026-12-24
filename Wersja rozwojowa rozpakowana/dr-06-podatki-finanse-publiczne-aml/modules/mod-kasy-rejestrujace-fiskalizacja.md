@@ -148,6 +148,9 @@ WARUNKI SZCZEGÓŁOWE (§ 3 rozporządzenia):
     samochodów, parkingi (wyjątki — § 4 ust. 2–3; m.in. porady
     lekarskie, prawnicze i podatkowe wyłącznie na odległość, zapłacone
     w całości przelewem — poz. 42 załącznika)
+  □ sprzedaż towarów i usług z AUTOMATÓW (§ 4 ust. 1 pkt 1 lit. w, pkt 2
+    lit. o) — z okresem przejściowym: zwolnienie DO 31.03.2027 r. (§ 8
+    ust. 4; nie dotyczy myjni — § 4 ust. 1 pkt 2 lit. m)
   ⭐ obowiązek instalacji KASY dotyczy TYCH towarów/usług JESZCZE
   PRZED dokonaniem PIERWSZEJ sprzedaży NA rzecz osób FIZYCZNYCH — NIE
   można "dorosnąć" DO progu, TRZEBA mieć KASĘ OD pierwszej transakcji
@@ -168,7 +171,12 @@ PODSTAWA: rozporządzenie MF z 25.06.2025 r. W sprawie kas
 ⭐⭐ CZTERY RODZAJE KAS (potwierdzone taxmachine.pl):
   1) KASY ONLINE — Z bezpośrednim POŁĄCZENIEM z Centralnym
      Repozytorium KAS (CRK), STANDARD dla nowych instalacji
-  2) KASY Z elektronicznym zapisem KOPII (EJ)
+  2) KASY Z elektronicznym zapisem KOPII (EJ) — też tylko KONTYNUACJA:
+     potwierdzenia GUM wygasły 31.12.2022 r. (specjalne: 31.12.2023 r.),
+     a używać wolno tylko kasy nabytej w okresie ważności potwierdzenia
+     (art. 145a ust. 7 i 12, art. 111 ust. 3c ustawy o VAT); w branżach z
+     art. 145b ust. 1 (m.in. gastronomia, fryzjer, lekarz, prawnik,
+     warsztat) wyłącznie kasa online
   3) KASY papierowe (⭐ STOPNIOWO wycofywane Z obrotu, tylko
      KONTYNUACJA istniejących instalacji)
   4) KASY wirtualne (aplikacja/oprogramowanie, DLA określonych
@@ -181,8 +189,11 @@ FISKALIZACJA: proces URUCHOMIENIA kasy REJESTRUJĄCEJ, W wyniku
   KTÓREGO zostaje ONA zaprogramowana DO trwałego zapisu DANYCH — OD
   MOMENTU fiskalizacji kasa PROWADZI ewidencję W sposób NIEODWRACALNY
 
-PRZEGLĄDY TECHNICZNE: obowiązkowe CO 2 LATA (⭐ potwierdzone
-  taxmachine.pl) — ⭐⭐ POWIĄZANIE Z sankcjami: BRAK terminowego
+PRZEGLĄDY TECHNICZNE: obowiązkowe nie rzadziej niż CO 2 LATA od
+  fiskalizacji (§ 55 ust. 1 i 3 rozp. Dz.U. 2025 poz. 845); TAKSÓWKI — w
+  terminie kolejnej legalizacji taksometru, najpóźniej co 25 miesięcy
+  (§ 55 ust. 2); nie w okresie zawieszenia działalności bez ewidencji
+  (§ 55 ust. 5) — ⭐⭐ POWIĄZANIE Z sankcjami: BRAK terminowego
   przeglądu SKUTKUJE karą 300 ZŁ (patrz mod-VAT-podatek-od-towarow-
   i-uslug.md, sekcja o KASACH fiskalnych W rdzeniu VAT, ORAZ mod-
   VAT-platnicy-egzekucja-kasy-trojstronne.md, sekcja 7b —
@@ -217,12 +228,15 @@ RELACJA Z KSEF — ZMIANA OD 1.01.2027: podatnicy obowiązani do faktur ustruktu
 ## 4. SANKCJE
 
 ```
-⭐ ART. 111 UST. 2 USTAWY O VAT — SANKCJA ZA BRAK KASY: naczelnik US ustala dodatkowe
+⭐ ART. 111 UST. 2 USTAWY O VAT — SANKCJA ZA BRAK KASY: naczelnik US lub UCS ustala dodatkowe
   zobowiązanie w wysokości **30% podatku naliczonego** przy nabyciu towarów i usług za okres
   bez ewidencji. Nie dotyczy osób fizycznych, które za ten sam czyn ponoszą odpowiedzialność z
   KKS. ⛔ Nie powołuj art. 112b — reguluje inne naruszenia (zaniżenie zobowiązania)
 ⭐ BRAK PRZEGLĄDU W TERMINIE: kara 300 zł decyzją naczelnika US (art. 111 ust. 6ka; starsze kasy
   bez połączenia z CRK — art. 145a ust. 10)
+⭐ [OD 2027-01-01] BRAK WNIOSKU O WYREJESTROWANIE KASY w terminie (5 dni od protokołu z
+  odczytu pamięci — § 32 ust. 1 pkt 3 i § 35 pkt 3 rozp. poz. 845): także 300 zł (art. 111
+  ust. 6kb i art. 145a ust. 10a, dodane 2026/1270)
 
 ⭐ ODPOWIEDZIALNOŚĆ KARNOSKARBOWA:
   □ sprzedaż z pominięciem kasy albo niewydanie paragonu: **art. 62 § 4 KKS** — grzywna do 180

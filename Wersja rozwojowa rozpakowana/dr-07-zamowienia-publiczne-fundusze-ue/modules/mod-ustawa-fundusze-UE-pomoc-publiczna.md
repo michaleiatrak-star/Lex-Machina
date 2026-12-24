@@ -137,7 +137,9 @@ WYJĄTKI:
       rozp. (UE) 2023/2832 art. 3 ust. 2 (to NIE jest rozporządzenie rolne)
     Transport: brak odrębnego pułapu — ogólne 300 000 EUR (2023/2831 art. 3 ust. 2)
     (EUR-Lex/Cellar 2026-12-03; poprawione — zgł. #168)
-  → GBER (rozp. (UE) nr 651/2014, stosowane do 31.12.2026 — art. 59; dalszą podstawę sprawdź w EUR-Lex;
+  → GBER (rozp. (UE) nr 651/2014, stosowane do 31.12.2026 — art. 59; od 1.01.2027 nowy GBER — rozp. Komisji
+    (UE) 2026/2814 z 16.12.2026, przepisy przejściowe w art. 86, m.in. dla pomocy indywidualnej z programów
+    wyłączonych wg 651/2014 i funduszy w zarządzaniu dzielonym 2021–2027; numery artykułów sprawdź w EUR-Lex;
     rozp. 2022/2472 dotyczy rolnictwa, leśnictwa i obszarów wiejskich):
     Wyłączenia blokowe dla wybranych kategorii (B+R, MŚP, inwestycje, szkolenia)
   → Pomoc indywidualna: notyfikacja KE i zatwierdzenie przed udzieleniem
@@ -189,7 +191,7 @@ Instrumenty realizacji:
 |---|---|---|---|---|---|
 | Kwalifikowalność wydatku | Faktura + dowód zapłaty + protokół odbioru | projekt | wysoka | brak protokołu | uzupełnij dokumentację |
 | Naruszenie PZP w projekcie | Dokumentacja postępowania przetargowego | projekt | wysoka | brak protokołu KIO | wyjaśnienia do IZ |
-| Limit de minimis nieprzekroczony | Zaświadczenia z SUDOP / oświadczenie (art. 37 ust. 1 i 2 UPSPP — do 2027-12-31) · [OD 2028-01-01: 2026/1605] art. 37 ust. 1 pkt 1 i ust. 2 pkt 1–2 UPSPP uchylone — weryfikacja w rejestrach z art. 39a; wnioski złożone i nierozpatrzone przed 2028-01-01 — przepisy dotychczasowe, brak zaświadczeń/oświadczeń nie jest brakiem formalnym (art. 23 ustawy 2026/1605) | SUDOP / CRPP | wysoka | brak danych histor. | weryfikacja w SUDOP / CRPP |
+| Limit de minimis nieprzekroczony | Zaświadczenia od podmiotów udzielających pomocy (art. 5 ust. 3 UPSPP; SUDOP — tylko wgląd) / oświadczenie (art. 37 ust. 1 i 2 UPSPP — do 2027-12-31) · [OD 2028-01-01: 2026/1605] art. 37 ust. 1 pkt 1 i ust. 2 pkt 1–2 UPSPP uchylone — weryfikacja w rejestrach z art. 39a; wnioski złożone i nierozpatrzone przed 2028-01-01 — przepisy dotychczasowe, brak zaświadczeń/oświadczeń nie jest brakiem formalnym (art. 23 ustawy 2026/1605) | SUDOP / CRPP | wysoka | brak danych histor. | weryfikacja w SUDOP / CRPP |
 | Trwałość projektu | Dokumenty własności / użytkowania majątku | projekt | wysoka | zmiana przeznaczenia | wyjaśnienia |
 
 ---

@@ -9161,7 +9161,7 @@
    "wartosci": 32
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-PrRestr-dzial-V-pomoc-publiczna.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/533": [
      "10a",
@@ -9182,7 +9182,8 @@
      "165",
      "204",
      "3",
-     "35"
+     "35",
+     "85"
     ]
    },
    "odczyt": {
@@ -9305,7 +9306,7 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "df010dfda20b",
+   "sha": "e3a27b4a90a8",
    "wartosci": 26
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-PrRestr-dzial-VI-uklad.md": {
@@ -13559,7 +13560,7 @@
    "wartosci": 2
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-transakcje-handlowe-opoznienia.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2023/1790": [
      "10",
@@ -13637,7 +13638,7 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "a8de70d2bafa",
+   "sha": "c682f5a2d76a",
    "wartosci": 17
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ubezwlasnowolnienie-opieka-kuratela.md": {
@@ -34928,6 +34929,7 @@
     "DU/2026/1263": [
      "109",
      "33a",
+     "6",
      "66",
      "86",
      "99"
@@ -34935,18 +34937,25 @@
     "DU/2026/1492": [
      "109",
      "33a",
+     "6",
      "86",
      "99"
     ],
     "DU/2026/554": [
+     "27a",
+     "6",
      "9"
     ],
     "DU/2026/592": [
-     "24a"
+     "24a",
+     "27a",
+     "6"
     ],
     "DU/2026/622": [
      "109",
+     "193a",
      "33a",
+     "6",
      "86",
      "99"
     ]
@@ -35035,7 +35044,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "c325ad6b9e5c",
+   "sha": "8aeb7bcfd631",
    "wartosci": 12
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-KAS-kontrola-celno-skarbowa.md": {
@@ -37165,7 +37174,7 @@
    "wartosci": 37
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-import-towarow-i-zwolnienia-importowe.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2023/2151": [
      "1",
@@ -37413,7 +37422,7 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "450c4d000758",
+   "sha": "b5920b3f4edb",
    "wartosci": 22
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md": {
@@ -37934,7 +37943,7 @@
    "wartosci": 28
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-platnicy-egzekucja-kasy-trojstronne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1263": [
      "106b",
@@ -38060,7 +38069,7 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "049a6258e342",
+   "sha": "c3da93dd010a",
    "wartosci": 23
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-podatek-od-towarow-i-uslug.md": {
@@ -38529,7 +38538,7 @@
    },
    "otwarte": 0,
    "porownane": 10,
-   "sha": "8d81406db839",
+   "sha": "e2fd69d493b0",
    "wartosci": 56
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-transakcje-fakturowanie.md": {
@@ -39062,6 +39071,7 @@
    "mechaniczna": {
     "DU/2026/1263": [
      "113",
+     "13",
      "28m",
      "3",
      "5",
@@ -39069,30 +39079,36 @@
     ],
     "DU/2026/143": [
      "113",
+     "13",
      "14a",
      "3",
      "5"
     ],
     "DU/2026/1492": [
      "113",
+     "13",
      "3",
      "5"
     ],
     "DU/2026/191": [
+     "13",
      "3",
      "5"
     ],
     "DU/2026/412": [
      "113",
+     "13",
      "3",
      "5"
     ],
     "DU/2026/522": [
+     "13",
      "3",
      "5"
     ],
     "DU/2026/554": [
      "11a",
+     "13",
      "14a",
      "16k",
      "19",
@@ -39110,13 +39126,15 @@
      "3",
      "30ca",
      "30cb",
-     "5"
+     "5",
+     "5b"
     ],
     "DU/2026/622": [
      "113",
      "119w",
      "119zb",
      "119zc",
+     "13",
      "14a",
      "14b",
      "14d",
@@ -39250,9 +39268,9 @@
     "sha": "f7b5255163e0"
    },
    "otwarte": 0,
-   "porownane": 15,
-   "sha": "14e2850b3c49",
-   "wartosci": 29
+   "porownane": 18,
+   "sha": "b68025d0b1d6",
+   "wartosci": 33
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-kasy-rejestrujace-fiskalizacja.md": {
    "data": "2026-12-24",
@@ -39261,6 +39279,7 @@
      "111",
      "112b",
      "145a",
+     "145b",
      "145n",
      "19a"
     ],
@@ -39329,9 +39348,9 @@
     "sha": "504e788d9005"
    },
    "otwarte": 0,
-   "porownane": 2,
-   "sha": "bb2e26b5b05f",
-   "wartosci": 27
+   "porownane": 3,
+   "sha": "78dc5069bd70",
+   "wartosci": 30
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-limit-platnosci-gotowkowych.md": {
    "data": "2026-12-24",
@@ -40198,7 +40217,7 @@
    "wartosci": 0
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-AML-instytucje-obowiazkowe.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/644": [
      "139",
@@ -40209,6 +40228,7 @@
      "16",
      "17",
      "2",
+     "3",
      "33",
      "58",
      "60",
@@ -40216,7 +40236,9 @@
      "61",
      "67",
      "74",
-     "86"
+     "86",
+     "89",
+     "90"
     ]
    },
    "odczyt": {
@@ -40305,7 +40327,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "0a895ab8ac3c",
+   "sha": "a434816cfbd1",
    "wartosci": 16
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-OKI-osobiste-konta-inwestycyjne.md": {
@@ -42151,8 +42173,8 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "2711a70f3909",
-   "wartosci": 17
+   "sha": "0aa8e8e12097",
+   "wartosci": 20
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-akcyzowa-clo/part-03-taksonomia-zakres.md": {
    "data": "2026-12-23",
@@ -44398,7 +44420,7 @@
    "wartosci": 14
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-dzial-II-kwalifikacja-kryteria-uniewaznienie.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1688": [
      "16",
@@ -44499,7 +44521,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "c829ec2051e3",
+   "sha": "910dafecb719",
    "wartosci": 5
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-dzial-IV-szczegolne-instrumenty.md": {
@@ -44733,7 +44755,7 @@
    "wartosci": 11
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-fundusze-UE-podwojny-rezim.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1733": [
      "27"
@@ -44802,7 +44824,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "516f8530c665",
+   "sha": "fde782296b8b",
    "wartosci": 10
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-opis-przedmiotu-zakaz-znakow-towarowych.md": {
@@ -44846,7 +44868,7 @@
    "wartosci": 0
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-otwarcie-badanie-ofert-przebieg-KIO.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/769": [
      "33"
@@ -44862,6 +44884,7 @@
      "33",
      "491",
      "508",
+     "527",
      "531",
      "534",
      "535",
@@ -44952,7 +44975,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "92a9e0a1f4a8",
+   "sha": "e8c14233bec0",
    "wartosci": 2
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-uzupelnienie-pokrycia-2026.md": {
@@ -45116,14 +45139,16 @@
    "wartosci": 0
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-wykonanie-umowy-compliance.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1235": [
      "14",
      "42"
     ],
     "DU/2026/793": [
+     "109",
      "11",
+     "118",
      "120",
      "124",
      "125",
@@ -45142,7 +45167,9 @@
      "99"
     ],
     "DU/2026/795": [
+     "118",
      "120",
+     "124",
      "138",
      "14",
      "42",
@@ -45202,8 +45229,8 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "424e382ba973",
-   "wartosci": 15
+   "sha": "c426e64ba122",
+   "wartosci": 18
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-zamowienia-publiczne-KIO.md": {
    "data": "2026-12-24",
@@ -45244,6 +45271,7 @@
      "275",
      "297",
      "301",
+     "305",
      "34",
      "398_5",
      "454",
@@ -45294,6 +45322,7 @@
      "275",
      "297",
      "301",
+     "305",
      "34",
      "439",
      "454",
@@ -45345,6 +45374,7 @@
      "275",
      "297",
      "301",
+     "305",
      "34",
      "454",
      "455",
@@ -45474,8 +45504,8 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "2d6c47d7c4d2",
-   "wartosci": 57
+   "sha": "fc187dbc56ad",
+   "wartosci": 59
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PrNotariat-notariat-rejestry.md": {
    "data": "2026-12-24",
@@ -46011,7 +46041,7 @@
    "wartosci": 2
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-ustawa-RIO-regionalne-izby.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1484": [
      "1",
@@ -46036,6 +46066,17 @@
      "11",
      "12",
      "18",
+     "7",
+     "89",
+     "9",
+     "91"
+    ],
+    "DU/2026/1447": [
+     "1",
+     "11",
+     "12",
+     "18",
+     "238",
      "7",
      "89",
      "9",
@@ -46103,7 +46144,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "b75243d83cd6",
+   "sha": "13c4235e19f0",
    "wartosci": 2
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-ustawa-arbitraz-mediacja.md": {
@@ -46387,10 +46428,10 @@
      "32",
      "5",
      "56",
-     "59",
      "63",
      "73",
      "74",
+     "86",
      "9"
     ],
     "DU/2022/623": [
@@ -46399,10 +46440,10 @@
      "32",
      "5",
      "56",
-     "59",
      "63",
      "73",
      "74",
+     "86",
      "9"
     ],
     "DU/2023/702": [
@@ -46427,12 +46468,12 @@
      "32",
      "5",
      "56",
-     "59",
      "63",
      "64",
      "73",
      "74",
      "8",
+     "86",
      "9"
     ],
     "DU/2025/7": [
@@ -46456,10 +46497,10 @@
      "32",
      "5",
      "56",
-     "59",
      "63",
      "73",
      "74",
+     "86",
      "9"
     ],
     "DU/2026/500": [
@@ -46477,10 +46518,10 @@
      "32",
      "5",
      "56",
-     "59",
      "63",
      "73",
      "74",
+     "86",
      "9"
     ]
    },
@@ -46572,7 +46613,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "b645d7440c38",
+   "sha": "f0afab935c0c",
    "wartosci": 24
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa.md": {

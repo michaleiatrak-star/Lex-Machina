@@ -7,7 +7,7 @@
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Weryfikacja:** snapshot PDF 04.10.2026 (SHA-256 zgodny z `references/prrestr/metadata.json`); status t.j. „obowiązuje” potwierdzony w ELI 08.10.2026 ✅ [VER: isap_lookup DU/2015/978 → DU/2026/533, 2026-10-08]
 **Zmiany po t.j. w tym zakresie:** brak. Wprowadzenie do wyliczenia art. 140 ust. 1 w brzmieniu DU/2025/1085 — ujęte w t.j.
-**ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 141 --verify-online`. Akty UE, do których odsyła dział (rozp. KE 651/2014 — definicje MŚP i grupy; rozp. Rady 659/1999 — decyzje KE; uchylone, odesłania czyta się jako odesłania do rozp. 2015/1589), oraz aktualne wytyczne KE odczytaj z EUR-Lex przed zastosowaniem; kurs EUR — średni kurs NBP z dnia złożenia planu (148), nie z pamięci.
+**ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 141 --verify-online`. Akty UE, do których odsyła dział (rozp. KE 651/2014 — definicje MŚP i grupy, od 1.01.2027 zastąpione przez (UE) 2026/2814 (art. 85), czego odesłania PrRestr jeszcze nie uwzględniają; rozp. Rady 659/1999 — decyzje KE; uchylone, odesłania czyta się jako odesłania do rozp. 2015/1589), oraz aktualne wytyczne KE odczytaj z EUR-Lex przed zastosowaniem; kurs EUR — średni kurs NBP z dnia złożenia planu (148), nie z pamięci.
 
 ---
 

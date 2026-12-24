@@ -27,7 +27,8 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
 
 ⭐ RZĄD WIELKOŚCI RÓŻNICY (art. 89 ust. 1, t.j. Dz.U. 2026 poz. 412; ⚠️ przed cytowaniem
   sprawdź zmiany po t.j. i obniżki czasowe):
-  → Olej napędowy (cel napędowy): 1160 zł/1000 l akcyzy, do tego OPŁATA PALIWOWA
+  → Olej napędowy (cel napędowy): 1160 zł/1000 l akcyzy (3.10–31.12.2026: 880 zł — Dz.U. 2026 poz. 1289),
+    do tego OPŁATA PALIWOWA
   → Olej napędowy PRZEZNACZONY do celów OPAŁOWYCH (zabarwiony na CZERWONO i oznaczony
     znacznikiem): 232 zł/1000 l; tak samo oleje opałowe destylujące w ≥ 30% przy 350°C LUB o gęstości
     < 890 kg/m³; pozostałe oleje opałowe (niebarwione): 69 zł/1000 kg
@@ -56,6 +57,8 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
     (ustawa z 9.03.2017), (3) nabywca oświadczył, że zużyje albo sprzeda wyrób do celów
     opałowych — treść oświadczenia podaje ustawa, (4) nabywca uzupełnił zgłoszenie o to
     oświadczenie
+  → zamiast (3)–(4): oświadczenie w okresowej umowie sprzedawcy z nabywcą (ust. 5e–5f; nie dla osób
+    fizycznych nieprowadzących działalności) — na warunkach tam podanych, m.in. faktura na każdą sprzedaż
   → drobna sprzedaż detaliczna (opakowania do 30 kg / 30 l, jednorazowo do 100 kg / 100 l):
     rejestr nabywców (art. 138ta) i faktura z klauzulą o przeznaczeniu (ust. 5a)
   → dawny model „papierowe oświadczenie + miesięczne zestawienie” stosuj tylko do zdarzeń
@@ -71,7 +74,9 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
       → ZASTOSOWANIE (art. 89 ust. 4 pkt 1 i ust. 16): (a) użycie do napędu silników, (b) użycie oleju wadliwie
         oznaczonego lub zabarwionego, (c) posiadanie w zbiorniku podłączonym do odmierzacza paliw albo sprzedaż
         z niego, (d) niespełnienie warunków z ust. 5–5f lub ust. 10 pkt 3 — już SAMO uchybienie formalne
-      → OBRONA przy (d), gdy olej zużyto do celów OPAŁOWYCH (ust. 20): podmiot, który zapłacił — wniosek
+      → OBRONA przy (d), gdy olej zużyto do celów OPAŁOWYCH (ust. 20) — TYLKO przy nieuzupełnieniu zgłoszenia
+        (ust. 5 pkt 4, ust. 5c pkt 4, ust. 5d) albo naruszeniu ust. 5a, 5e, 5f i ust. 10 pkt 3; ⛔ nie przy braku
+        zgłoszenia przez sprzedawcę ani gdy nabywca nie jest podmiotem olejowym: podmiot, który zapłacił — wniosek
         o ZWROT w rok od końca roku, w którym upłynął termin płatności; brak deklaracji ze stawką
         sankcyjną — postępowania się nie wszczyna, a wszczęte UMARZA
       → Spóźnione uzupełnienie zgłoszenia SENT przez nabywcę, lecz przed terminem z art. 11 ust. 1 ustawy
@@ -264,7 +269,10 @@ tematu akcyzy paliwowej)
   → VAT: 8% na benzyny, oleje napędowe i biokomponenty stanowiące samoistne paliwa od 3.10.2026 do
     31.12.2026 (§ 11c rozporządzenia o obniżonych stawkach, dodany Dz.U. 2026 poz. 1288); wcześniejsze
     okresy nie są ciągłe (np. § 11b: 17–31.08.2026) — ustal stawkę na datę WYKONANIA dostawy (art. 41 ust. 14a VAT)
-  → AKCYZA: upoważnienie do obniżek (art. 164c) wygasło 30.06.2026 — potem stawki z art. 89 ust. 1
+  → AKCYZA: upoważnienie z art. 164c wygasło 30.06.2026, ale od 3.10.2026 do 31.12.2026 stawki są znów
+    obniżone na nowej podstawie (art. 11 ustawy Dz.U. 2026 poz. 1287; § 1 rozp. Dz.U. 2026 poz. 1289): benzyny
+    1239 zł/1000 l, oleje napędowe i biokomponenty stanowiące samoistne paliwa 880 zł/1000 l; poza okresami
+    obniżek — stawki z art. 89 ust. 1
   → Od 1.01.2027 — sprawdź w ELI, czy ogłoszono kolejne przedłużenie
 
 Potwierdzone w 6+ zgodnych źródłach, w tym e-petrol.pl [×2, portal

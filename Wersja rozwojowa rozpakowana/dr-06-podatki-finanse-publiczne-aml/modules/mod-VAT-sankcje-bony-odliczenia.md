@@ -646,6 +646,8 @@ zdrowia, edukacja, finanse, NGO, spółdzielnie)
       administracyjnych jest tu w znacznej części KORZYSTNA dla gmin
     ⚠️ [SPRAWDŹ AKTUALNĄ LINIĘ ORZECZNICZĄ przed sporządzeniem pisma —
        użyj skilla orzeczenia-sadowe-v2; NIE powołuj sygnatur z pamięci]
+  □ Dane SZACUNKOWE do prewspółczynnika (art. 86 ust. 2e–2f): zawiadom naczelnika
+    US do 25. dnia miesiąca po miesiącu pierwszego zastosowania
   □ Korekta roczna prewspółczynnika: art. 90c (odesłanie do art. 91 ust.
     2–9); ust. 3 art. 90c ⭐ POZWALA przy korekcie przyjąć INNY sposób
     określania proporcji niż przyjęty na dany rok, jeżeli byłby bardziej

@@ -89,8 +89,10 @@ Orzecznictwo KIO — zasada neutralności opisu: weryfikuj na orzeczenia.uzp.gov
 
 ```
 OBOWIĄZKI WYKONAWCY:
-  □ Wskazanie podwykonawców w ofercie (jeśli znani)
-  □ Zgłoszenie podwykonawcy do zamawiającego przed przystąpieniem do prac
+  □ Wskazanie w ofercie części powierzanych podwykonawcom i ich nazw (jeśli znani) — gdy zamawiający
+     tego zażąda (art. 462 ust. 2)
+  □ Podanie danych podwykonawców przed przystąpieniem do wykonania: roboty budowlane i usługi w miejscu
+     pod bezpośrednim nadzorem zamawiającego (ust. 3); przy pozostałych — na jego żądanie (ust. 4)
   → Podstawy wykluczenia wobec podwykonawcy: zamawiający może je badać, jeżeli
      przewidział to w dokumentach zamówienia; gdy zachodzą — żąda zastąpienia
      podwykonawcy w wyznaczonym terminie (art. 462 ust. 3, 5–6)
@@ -101,6 +103,10 @@ OBOWIĄZKI WYKONAWCY:
      brak zastrzeżeń / sprzeciwu w terminie = akceptacja (ust. 4 i 7)
   → Termin zapłaty podwykonawcy w umowie o podwykonawstwo: najwyżej 30 dni od
      doręczenia faktury lub rachunku (art. 464 ust. 2)
+  → Roboty budowlane — także umowy o podwykonawstwo na DOSTAWY lub USŁUGI: kopia w 7 dni od
+     zawarcia, poza umowami poniżej 0,5 % wartości umowy i o przedmiocie wskazanym w dokumentach
+     zamówienia; wyłączenie nie działa powyżej 50 000 zł, a zamawiający może określić niższą wartość
+     (art. 464 ust. 8)
   (Poprawione 2026-12-03, zgł. #168: wcześniej „sprzeciw 14 dni (art. 464)”.)
 
 BEZPOŚREDNIA ZAPŁATA ZAMAWIAJĄCEGO NA RZECZ PODWYKONAWCY (art. 465 PZP):
@@ -115,7 +121,8 @@ BEZPOŚREDNIA ZAPŁATA ZAMAWIAJĄCEGO NA RZECZ PODWYKONAWCY (art. 465 PZP):
 
 UDOSTĘPNIENIE ZASOBÓW przez podmioty trzecie (art. 118–123 PZP):
   → Wykonawca może polegać na zdolnościach podmiotu trzeciego
-  → Wymaga: pisemnego zobowiązania podmiotu trzeciego
+  → Wymaga: zobowiązania podmiotu trzeciego albo innego podmiotowego środka dowodowego, że wykonawca
+    będzie dysponował zasobami — składanych z wnioskiem albo ofertą (art. 118 ust. 3)
   → Podmiot trzeci odpowiada solidarnie z wykonawcą za SZKODĘ zamawiającego wskutek
     nieudostępnienia zasobów (sytuacja finansowa lub ekonomiczna), chyba że bez winy (art. 120)
     (KOREKTA 2026-12-23: było „solidarnie za wykonanie”; t.j. 2026/793)
@@ -172,7 +179,8 @@ CO TO JEST:
 
 KORZYŚCI:
   Certyfikat zastępuje podmiotowe środki dowodowe w swoim zakresie (art. 124 ust. 2 PZP),
-  nie JEDZ / oświadczenie z art. 125 ust. 1 PZP
+  nie JEDZ / oświadczenie z art. 125 ust. 1 PZP; co do art. 109 ust. 1 pkt 1 PZP (podatki, składki)
+  zamawiający może mimo certyfikatu żądać środków dowodowych (art. 124 ust. 4)
   Wielokrotne użycie w różnych postępowaniach
 
 PODMIOTY CERTYFIKUJĄCE:

@@ -20,7 +20,7 @@ f1a9a7ed5a3f17f9e445651e37cedb400a5eed9f6eb5305c101f1f624a00c0af  ./references/C
 2efd55dbc611204a517f0bec3a2e90087f6ffb7c1ab7da72926d75e572a71f92  ./references/FORMAT-RAPORTU-ROZNIC.md
 81bd5703506a077e4297d684c41d5f83d89310d4437b5ca057a51183d24e507d  ./references/HARMONOGRAM-CRON.md
 3e942ed743bd772dc42b93bff517a69ca72b1121f9a70575853b1384c9382307  ./references/HISTORIA-ZMIAN-PLIKOW.md
-69cf791ae17c8b41b8c5840b0d20d05f9c1c4a3ef1e7f0d6abfb3aacf840ce3c  ./references/KONTROLA-TRESCI.json
+e2588c4070ea568090e6bc83f05cc57784056b4322e35a12d186eb4ca56f3510  ./references/KONTROLA-TRESCI.json
 7eb91dc85010789ce36c2dab5e1856c9ea35b7bcb7b417b730803ad2950b64cc  ./references/METODYKA-MODULY-DR.md
 51eb171184ccb5b1a915258215d13c45835ce7d5f1007f98cec53a32e83b4ba3  ./references/PAMIEC-TRWALA-ROUTER.md
 130d83bf178bce74155d999e5569e344dd2c454fc8e21e311ece0f7f97e599ae  ./references/PLAN-POMIARU-BRAMEK-UNIWERSALNY.md
@@ -37,7 +37,7 @@ f1a9a7ed5a3f17f9e445651e37cedb400a5eed9f6eb5305c101f1f624a00c0af  ./references/C
 82a72e5ef250fdbbbd184bd943bfc2a408d5b6a459a8a3d913624c48573dc4b9  ./references/SYNC-DZU-AUTOMATYCZNY.md
 1b20d639ccf17f4214d6fd3381f508ea1323718016c48c4f4b39f5510c10d8c0  ./references/WARN-OTWARTE.md
 786be38a3d79433e7fa07b3d2f5b7bfcab40f094c6910f501040b242400ae219  ./references/mapa_dzu_2026-08-28.md
-123e2295873fd6a3761acb5f3c360717f5d347a8a60bf82bc4869658bbde899c  ./references/mapa_dzu_2026-10-04.md
+5ae46f08233dcdc380ad494abaf8abc28ac4130ff6c787be1de0804fd0c649e5  ./references/mapa_dzu_2026-10-04.md
 739de991711f7fce2ef84d99cbf0bbe7cb670ba00040d72bb19cd105d611560d  ./references/migracja-jurysdykcji/E2-MD5-terminy.tsv
 5b1d6e4358b01de702cc9dc8c84aacf043cd1958c360f7c84d4f828f75577f6a  ./references/migracja-jurysdykcji/E4-SPN-wypowiedzenie.tsv
 01110c2ef0f7d07cb42e26b649640ce0f89bc30753cd1903e238829563e69f36  ./references/migracja-jurysdykcji/E4-analiza-sadowa.tsv

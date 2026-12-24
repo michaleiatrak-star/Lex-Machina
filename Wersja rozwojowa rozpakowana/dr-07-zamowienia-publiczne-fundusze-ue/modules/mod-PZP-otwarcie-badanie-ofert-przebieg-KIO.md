@@ -267,7 +267,7 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
 ```
 
 ### 9. POWAGA RZECZY OSĄDZONEJ — UCZESTNICTWO W POSTĘPOWANIU (uwaga
-praktyczna z orzecznictwa, nie z jednego konkretnego przepisu)
+praktyczna z orzecznictwa; podstawa ustawowa: art. 527 i art. 528 pkt 5 PZP)
 
 ```
 ⭐⭐ jeżeli wykonawca (przystępujący) NIE ZGADZAŁ SIĘ z zarzutami innego

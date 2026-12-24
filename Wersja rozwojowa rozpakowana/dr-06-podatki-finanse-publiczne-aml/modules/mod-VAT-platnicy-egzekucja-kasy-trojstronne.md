@@ -381,14 +381,10 @@ RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 p
 RZĄD 2 — struktura i brzmienie: lexlege.pl / arslege.pl (stan 12.08.2026)
 RZĄD 2 — praktyka art. 18/106c: prawo.pl (01.2026), poradnikprzedsiebiorcy.pl
   (04.2026 i 03.2026 — wątek KSeF a komornik), porozmawiajmyopodatkach.pl,
-  interpretacje KIS (m.in. 0114-KDIP1-3.4012.200.2019.2.JF — ⛔⛔ SPRAWDZONE
-  2026-08-19 (F-19), NIE POTWIERDZONE: wielokrotne zapytania (dokładna
-  sygnatura, warianty numeru) NIE zwróciły tej pozycji w żadnym z
-  sip.lex.pl/OpenLEX, interpretacje.gofin.pl, inforlex.pl — zwracane były
-  WYŁĄCZNIE sąsiednie numery z tej samej serii 2019 r. (170, 233, 315,
-  394...). WYSOKIE ryzyko, że sygnatura jest BŁĘDNA lub nieistniejąca.
-  ⛔ USUNIĘTE Z UŻYCIA — NIE POWOŁYWAĆ w żadnym piśmie. Jeśli teza jest
-  potrzebna merytorycznie, znaleźć odpowiednik od nowa przez EUREKA)
+  interpretacje KIS (m.in. 0114-KDIP1-3.4012.200.2019.2.JF z 7.08.2019 —
+  potwierdzona w EUREKA 2026-12-24, status aktualna: nabywca ciągnika od
+  komornika NIE odliczy VAT z faktury (art. 88 ust. 3a pkt 2), gdy dostawa
+  powinna korzystać u dłużnika ze zwolnienia z art. 113 ust. 1)
 RZĄD 2 — kasy: prawo.pl (10.2025), gofin.pl (obowiązek zwrotu ulgi),
   ifirma.pl (art. 111 ust. 6ka), infor.pl; rozporządzenie Dz.U. 2019 poz. 820
 RZĄD 2 — trójstronne: interpretacja KIS 0114-KDIP1-2.4012.141.2025.1.RM

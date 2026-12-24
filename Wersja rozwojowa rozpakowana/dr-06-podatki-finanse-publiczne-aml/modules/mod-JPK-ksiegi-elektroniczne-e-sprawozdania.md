@@ -198,6 +198,9 @@ STRUKTURY ZASTĄPIONE PRZEZ JPK_V7: deklaracja VAT-7/VAT-7K, plik
   □ ETAP 3 (OD roku PODATKOWEGO rozpoczynającego się PO 31.12.2026 r.):
     POZOSTALI podatnicy CIT (CI, którzy NIE składają JPK_VAT ALBO
     składają go KWARTALNIE) — ⭐ OSTATNIA grupa
+  ⛔ BEZ obowiązku przesyłania (art. 9 ust. 1d CIT): zwolnieni na podstawie
+    art. 6 ust. 1 (z wyjątkiem fundacji rodzinnych), podatnicy z art. 27a
+    oraz prowadzący uproszczoną ewidencję przychodów i kosztów
 
 ⭐⭐⭐ WYDŁUŻENIE TERMINU — ROZPORZĄDZENIE MFiG Z 16.02.2026 R. (Dz.U.
   2026 poz. 188, OPUBLIKOWANE 19.02.2026 r.): TERMIN przesyłania
@@ -219,8 +222,8 @@ ROZSZERZONY ZAKRES DANYCH (od 2026 r., DLA lat podatkowych
   w formacie JPK_CIT MUSZĄ być UZUPEŁNIONE o:
   1) dane IDENTYFIKACYJNE kontrahenta PODATNIKA (m.in. NIP, NAZWA
      lub imię i NAZWISKO)
-  2) numer IDENTYFIKUJĄCY fakturę W Krajowym Systemie e-FAKTUR (o
-     ILE został nadany DO dnia złożenia KSIĄG)
+  2) numer IDENTYFIKUJĄCY fakturę W Krajowym Systemie e-FAKTUR — gdy
+     fakturę wystawiono przy użyciu KSeF (Dz.U. 2025 poz. 1828)
   3) dane POTWIERDZAJĄCE nabycie, WYTWORZENIE lub wykreślenie Z
      ewidencji ŚRODKA trwałego LUB wartości niematerialnej I prawnej
   4) DANE dotyczące różnic MIĘDZY wynikiem BILANSOWYM a podatkowym
@@ -275,11 +278,17 @@ MECHANIZM: PO zakończeniu roku PODATKOWEGO, w TERMINIE do UPŁYWU
   naczelnikowi urzędu SKARBOWEGO księgę W formie USTRUKTURYZOWANEJ
   (JPK_PKPIR) — WYNIKA z art. 24a UST. 1e pkt 1 ustawy o PIT
 
+⭐ RYCZAŁT (JPK_EWP): ewidencja przychodów i wykaz środków trwałych też
+  w programie komputerowym i przesyłane naczelnikowi US do terminu
+  złożenia zeznania rocznego (art. 15 ust. 12 ustawy o ryczałcie, Dz.U.
+  2025 poz. 843); ten sam harmonogram: za 2026 r. — składający JPK_VAT
+  miesięcznie, za 2027 r. — pozostali (art. 66 ust. 1 ustawy z 29.10.2021)
+
 ⚠️ [ZAKRES OGRANICZONY W TEJ SESJI] dokładna STRUKTURA techniczna
   pliku JPK_PKPIR (nazwa węzłów XML, SCHEMAT XSD) NIE była przedmiotem
   ODRĘBNEJ, pogłębionej weryfikacji W tej sesji — sprawdź WZÓR
   struktury logicznej BEZPOŚREDNIO w rozporządzeniu (Dz.U. 2025 poz.
-  1299) LUB na PUESC przy konkretnej sprawie.
+  1299) LUB w BIP Ministerstwa Finansów (art. 193a § 2 OP).
 
 POWIĄZANE ROZPORZĄDZENIE Z DANYMI DODATKOWYMI: rozporządzenie MFiG z
   6.09.2025 r. W sprawie DODATKOWYCH danych, o KTÓRE należy uzupełnić

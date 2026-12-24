@@ -41,10 +41,13 @@ i `mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md`.
   ⭐ WSZYSTKIE warunki MUSZĄ być ZWIĄZANE z przedmiotem zamówienia i
   PROPORCJONALNE do niego (odesłanie do zasad ogólnych z art. 16,
   już opisanych w module Działu I)
+  ⭐ Zdolność techniczna lub zawodowa (art. 112 ust. 3): stosuje się poziomy z rozporządzeń do ustawy
+  o certyfikacji, chyba że nie pozwala na to charakter zamówienia albo poziomów nie określono (wskazać
+  w SWZ / dokumentach); roboty budowlane — Dz.U. 2026 poz. 1393 [OD 2027-01-01: 2026/1393]
 
 ⭐⭐⭐ ART. 112 (zasada CIĄGŁOŚCI, potwierdzona orzecznictwem TSUE) —
   wykonawca MUSI SPEŁNIAĆ warunki PRZEZ CAŁY CZAS trwania postępowania
-  — OD WSZCZĘCIA AŻ DO ZAWARCIA UMOWY, nie tylko w chwili składania
+  — OD DNIA SKŁADANIA WNIOSKÓW / OFERT DO ZAWARCIA UMOWY, nie tylko w chwili składania
   oferty (⭐⭐ konsekwencja: jeśli zamawiający ma UZASADNIONE podstawy
   sądzić, że złożone wcześniej podmiotowe środki dowodowe NIE SĄ już
   aktualne — MOŻE w KAŻDYM CZASIE wezwać wykonawcę do ich ponownego
@@ -94,6 +97,9 @@ mechanizm dwuetapowy, praktycznie kluczowy
      (art. 266) i zamawiający tylko MOŻE ich żądać (art. 273 ust. 1)
   2) potwierdzające SPEŁNIANIE warunków/kryteriów selekcji —
      zamawiający MOŻE (nie musi) ich żądać
+  CERTYFIKAT (postępowania wszczęte od 12.07.2026): wykonawca może złożyć go zamiast środków
+     (art. 124 ust. 2); w zakresie certyfikatu zamawiający NIE MOŻE żądać innych środków (ust. 3),
+     z wyjątkiem podstawy z art. 109 ust. 1 pkt 1 (ust. 4) — `mod-ustawa-PZP-certyfikacja-wykonawcow.md`
 
 ⭐⭐⭐ MECHANIZM DWUETAPOWY W PRAKTYCE (⭐ synteza art. 125+126+128):
   KROK 1 — na etapie składania ofert: TYLKO oświadczenie JEDZ/własne
@@ -236,7 +242,7 @@ mechanizm dwuetapowy, praktycznie kluczowy
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
 - Procedura OTWARCIA i BADANIA ofert krok po kroku (poza samymi
-  kryteriami oceny) — nadal bez systematycznej treści.
+  kryteriami oceny) — `mod-PZP-otwarcie-badanie-ofert-przebieg-KIO.md`.
 - [zamknięte 2026-12-23] art. 243, 255 i 256 odczytane w ELI.
 - Dział IV — szczególne instrumenty (umowa ramowa, DSZ, konkurs,
-  partnerstwo innowacyjne) — nadal poza zakresem, tylko nazwy.
+  partnerstwo innowacyjne) — `mod-PZP-dzial-IV-szczegolne-instrumenty.md`.

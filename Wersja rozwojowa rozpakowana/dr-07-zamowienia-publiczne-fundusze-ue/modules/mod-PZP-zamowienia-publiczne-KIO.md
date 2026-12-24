@@ -134,6 +134,8 @@ WPIS OD ODWOŁANIA (art. 517 ust. 2 PZP; ⛔ poprzednio błędnie „art. 519" �
      • 10 000 zł — roboty budowlane poniżej progów unijnych
      • 15 000 zł — dostawy/usługi lub konkurs na poziomie progów unijnych lub powyżej
      • 20 000 zł — roboty budowlane na poziomie progów unijnych lub powyżej
+     • zaniechanie przeprowadzenia postępowania lub konkursu: 7 500 zł (dostawy/usługi, konkurs) albo
+       10 000 zł (roboty) bez względu na wartość (§ 2 ust. 4)
   → Konto UZP: uzp.gov.pl/kio (rachunek podany na stronie UZP)
   ⚠️ Wpis musi być UISZCZONY najpóźniej do upływu terminu wniesienia odwołania (art. 517 ust. 2 PZP).
   ⚠️ 3-dniowe wezwanie z art. 518 PZP służy poprawieniu/uzupełnieniu braków albo złożeniu DOWODU uiszczenia wpisu w terminie; nie tworzy dodatkowego terminu na spóźnioną zapłatę.
@@ -194,7 +196,7 @@ TRYBY NEGOCJACYJNE:
   Negocjacje bez ogłoszenia (art. 209 ust. 1; poniżej progów UE art. 301) — zamknięty
     katalog przesłanek (m.in. brak wniosków/ofert w przetargu, pilna potrzeba
     niezawiniona przez zamawiającego)
-  Zamówienie z wolnej ręki (art. 214) — katalog ZAMKNIĘTY; weryfikuj przesłanki!
+  Zamówienie z wolnej ręki (art. 214; poniżej progów UE art. 305) — katalog ZAMKNIĘTY; weryfikuj przesłanki!
 
 UPROSZCZONE / SZCZEGÓLNE:
   Partnerstwo innowacyjne (art. 189; poniżej progów UE odesłanie w art. 297)
@@ -252,7 +254,7 @@ SELF-CLEANING (art. 110 PZP):
   Tylko przy art. 108 ust. 1 pkt 1, 2 i 5 oraz art. 109 ust. 1 pkt 2–5 i 7–10 (nie przy zaległościach
   podatkowych, zakazie ubiegania się o zamówienia ani konflikcie interesów); wykonawca udowadnia
   ŁĄCZNIE (ust. 2):
-  □ Naprawienie szkody / zapłatę odszkodowania
+  □ Naprawienie szkody albo ZOBOWIĄZANIE się do jej naprawienia, w tym zadośćuczynienie pieniężne
   □ Wyczerpujące wyjaśnienie faktów i aktywna współpraca z organami albo zamawiającym
   □ Środki techniczne, organizacyjne, kadrowe zapobiegające w przyszłości
   Zamawiający ocenia indywidualnie i uzasadnia odmowę self-cleaning

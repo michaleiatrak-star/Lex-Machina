@@ -80,9 +80,9 @@
   procedury z art. 33a.
 
 ⭐ art. 33 ust. 2–3 — organ celny OKREŚLA podatek w drodze decyzji,
-  gdy kwota w zgłoszeniu jest nieprawidłowa.
-  [OD 2027-01-01: 2026/1270] ust. 2 — tylko gdy organ stwierdzi to PRZED
-  zwolnieniem towaru; ust. 1 pkt 3 — przy uproszczeniach z art. 166
+  gdy kwota w zgłoszeniu jest nieprawidłowa: stwierdzona PRZED zwolnieniem
+  towaru — ust. 2, PO zwolnieniu — ust. 2a (decyzja co do różnicy).
+  [OD 2027-01-01: 2026/1270] ust. 1 pkt 3 — przy uproszczeniach z art. 166
   i 182 UKC podatek wykazuje się w zgłoszeniu uzupełniającym.
 ⭐ art. 33b — DEKLARACJA IMPORTOWA przy odprawie scentralizowanej;
   w brzmieniu od 2026-11-18 (2026/1446): ust. 1a — przy zgłoszeniu przez
@@ -235,7 +235,9 @@
   opisujące ten próg pochodzą sprzed reformy i są mylące.
   ⭐ W miejsce zniesionego zwolnienia weszła **IOSS** dla przesyłek
   ≤150 EUR → `mod-VAT-podatek-od-towarow-i-uslug.md` (OSS/IOSS)
-  oraz art. 138a–138h.
+  oraz art. 138a–138h. Bez IOSS: art. 138i — zgłaszający operator pocztowy
+  lub AEO może pobrać VAT od odbiorcy najpóźniej przy doręczeniu i wpłacić
+  go do 16. dnia następnego miesiąca.
 
 ⚠️ art. 52 — przesyłki OD OSOBY FIZYCZNEJ DO OSOBY FIZYCZNEJ
   (równowartość **45 EUR**), przy ŁĄCZNYCH warunkach: brak przeznaczenia

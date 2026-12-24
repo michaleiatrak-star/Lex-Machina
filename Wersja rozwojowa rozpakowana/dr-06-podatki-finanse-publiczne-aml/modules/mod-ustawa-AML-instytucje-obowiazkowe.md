@@ -10,6 +10,10 @@
   VER: isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20250000644 [2026-05-31]
 - Strategia RM: uchwala Nr 75 RM z 10.02.2026 (M.P. poz. 247, ogloszona 26.02.2026)
 
+- [OD 2027-07-10] obowiazki instytucji obowiazanych wprost z rozporzadzenia (UE) 2024/1624
+  (AMLR, art. 90; podmioty z art. 3 pkt 3 lit. n i o - od 10.07.2029) - zob. DR-15
+  `mod-AML-nadzor-finansowy-instytucje`
+
 **Weryfikacja w ELI (RZĄD 1) przed kazdy cytowaniem.**
 
 ## Instytucje obowiazane (art. 2 ust. 1) - wyb.
@@ -37,13 +41,16 @@ Podmioty obslugujace kredyty (pkt 27, od 19.02.2025 - 2025/146)
 3. Informacje do GIIF o transakcjach PRZEKRACZAJACYCH 15 000 EUR (art. 72: wplata/wyplata,
    transfer srodkow, kupno/sprzedaz wartosci dewizowych) - w 7 dni (ust. 5); ust. 1 NIE
    dotyczy m.in. kantorow, notariuszy, adwokatow, radcow, doradcow podatkowych, bieglych
-   i posrednikow nieruchomosci (pkt 11, 13-15a, 18), ale notariusz zglasza czynnosci
-   z pkt 13 ponad 15 000 EUR (ust. 4) (KOREKTA 2026-12-16: bylo
+   i posrednikow nieruchomosci (pkt 11, 13-15a, 18), ale kupno/sprzedaz wartosci
+   dewizowych ponad 15 000 EUR zglasza KAZDA instytucja, takze kantor (ust. 3), a
+   notariusz czynnosci z pkt 13 ponad 15 000 EUR (ust. 4) (KOREKTA 2026-12-16: bylo
    „Rejestracja transakcji gotowkowych >= 15 000 EUR”; t.j. 2025/644)
 4. Raportowanie do GIIF (STR): okolicznosci wskazujace na podejrzenie - niezwlocznie,
    najpozniej 2 dni robocze od potwierdzenia podejrzenia (art. 74); uzasadnione
    podejrzenie co do transakcji lub wartosci - niezwlocznie, i wstrzymanie transakcji
-   do 24 h (art. 86 ust. 1, 4)
+   do 24 h (art. 86 ust. 1, 4). Podejrzenie INNEGO przestepstwa lub przestepstwa
+   skarbowego - zawiadomienie PROKURATORA, wstrzymanie do 96 h (art. 89 ust. 1, 3;
+   nie dotyczy bankow i SKOK - te: art. 106a Prawa bankowego i przepisy o SKOK)
 5. Przechowywanie dokumentow (5 lat)
 6. Wyznaczenie AML Compliance Officera
 7. Szkolenia pracownikow

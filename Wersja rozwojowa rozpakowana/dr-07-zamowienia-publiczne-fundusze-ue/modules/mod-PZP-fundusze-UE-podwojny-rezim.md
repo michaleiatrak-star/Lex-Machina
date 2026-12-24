@@ -64,6 +64,7 @@ identyczny proceduralnie z PZP.
 o wartości > 80 000 zł netto (Wytyczne dotyczące kwalifikowalności wydatków
 na lata 2021–2027 w brzmieniu z 25.03.2025, sekcja 3.2.1; wcześniej 50 000 zł);
 poniżej progu — zasady z umowy o dofinansowanie / regulaminu wyboru projektów.
+⚠️ Nowsza wersja: MFiPR/2021–2027/9(3), komunikat M.P. 2026 poz. 523 (ogłoszony 25.05.2026).
 ⚠️ [DO WERYFIKACJI] Wytyczne nie są aktem w ELI; sprawdź brzmienie i datę
 stosowania w aktualnej wersji Wytycznych (funduszeeuropejskie.gov.pl) przed
 powołaniem kwoty (2026-12-03: strona dokumentu niedostępna z narzędzia).
@@ -105,9 +106,11 @@ KATEGORIA 1 — Ogłoszenie o zamówieniu oraz OPIS PRZEDMIOTU ZAMÓWIENIA
     art. 99 ust. 4 PZP jest JEDNOCZEŚNIE naruszeniem kwalifikującym się
     do korekty finansowej przy zamówieniach z UE)
 
-KATEGORIA 2 — Warunki udziału NIEPROPORCJONALNE do przedmiotu zamówienia
+  □ Warunki udziału NIEPROPORCJONALNE do przedmiotu zamówienia
 
-KATEGORIA 3 — Błędy w OCENIE OFERT
+KATEGORIA 2 — Kwalifikacja oferentów i OCENA OFERT
+
+KATEGORIA 3 — REALIZACJA ZAMÓWIENIA (m.in. zmiany umowy)
 ```
 
 **Dodatkowy, częsty obszar:** NIEPEŁNE stosowanie zasady konkurencyjności
@@ -168,7 +171,7 @@ usługi) lub ≥20 mln EUR (roboty budowlane), niezwłocznie PO wydaniu
 przez KIO wyroku/postanowienia kończącego postępowanie odwoławcze
 (dotyczącego wyboru najkorzystniejszej oferty), albo po upływie terminu
 do wniesienia odwołania, a PRZED zawarciem umowy — zamawiający jest
-zobowiązany BEZ WEZWANIA przekazać Prezesowi UZP, w formie pisemnej, kopię
+zobowiązany BEZ WEZWANIA przekazać Prezesowi UZP, w formie pisemnej albo elektronicznej, kopię
 dokumentacji postępowania potwierdzoną za zgodność z oryginałem (art. 615
 ust. 1 PZP). ⛔ Do doręczenia informacji o wyniku kontroli NIE WOLNO zawrzeć
 umowy (art. 616 ust. 4); wynik w 14 dni, w sprawach szczególnie
@@ -192,8 +195,9 @@ na wniosek instytucji zarządzającej Prezes UZP może odstąpić od kontroli
 □ Czy opis przedmiotu zamówienia mógłby ograniczać konkurencję (Kategoria
   1 taryfikatora)? → sprawdź łącznie z `mod-PZP-opis-przedmiotu-zakaz-
   znakow-towarowych.md`
-□ Czy warunki udziału są PROPORCJONALNE do przedmiotu (Kategoria 2)?
-□ Czy ocena ofert była prawidłowa i udokumentowana (Kategoria 3)?
+□ Czy warunki udziału są PROPORCJONALNE do przedmiotu (Kategoria 1)?
+□ Czy ocena ofert była prawidłowa i udokumentowana (Kategoria 2)?
+□ Czy umowę realizowano i zmieniano zgodnie z PZP (Kategoria 3)?
 □ Jeśli już doszło do naruszenia — czy wniosek o płatność został już
   ZATWIERDZONY? (wpływa na możliwość kompensacji innymi wydatkami)
 □ Czy istnieje ryzyko kwalifikacji jako "nadużycie finansowe/celowe

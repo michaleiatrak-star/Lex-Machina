@@ -334,6 +334,8 @@ MAŁY PODATNIK CIT/PIT (weryfikuj aktualne progi — ZMIENIAJĄ SIĘ):
   → Stawka CIT: 9% — mały podatnik (lub rozpoczynający działalność), gdy także przychody roku bieżącego
     ≤ 2 mln EUR; nie dotyczy zysków kapitałowych; wyłączenia po przekształceniach i podziałach
     (art. 19 ust. 1a–1d CIT); w pozostałych wypadkach 19%
+  → WYJĄTEK od 2026 r.: banki i pozostałe podmioty z art. 19 ust. 1 pkt 3–5 CIT — 23%, 21% albo 11%,
+    a przejściowo stawki z art. 38aa–38ac (np. bank 30% za 2026 r.)
 
 PODMIOT POWIĄZANY (art. 11a CIT — weryfikuj):
   → Udział ≥ 25% w kapitale, prawach głosu, udziale w zysku LUB
@@ -348,10 +350,13 @@ STAŁY ZAKŁAD (permanent establishment) dla potrzeb CIT/UPO:
   → Weryfikuj: web_search "stały zakład praca zdalna nierezydent Polska 2024 2025 NSA KIS"
 
 PRZYCHÓD Z DZIAŁALNOŚCI WYKONYWANEJ OSOBIŚCIE vs. B2B (art. 13 PIT):
-  → Kryterium: umowa B2B z kontraktorem IT = działalność gosp. lub "umowa o świadczenie usług
-    w warunkach art. 13 pkt 9 PIT"?
-  → Linia organów: samozatrudniony wykonujący te same zadania co pracownik = ryzyko
-    przekwalifikowania na stosunek pracy (art. 22 §1 KP / art. 13 pkt 9 PIT)
+  → Kryterium: art. 5b ust. 1 PIT — to NIE działalność gospodarcza, gdy ŁĄCZNIE: (1) odpowiedzialność
+    wobec osób trzecich za rezultat i wykonanie ponosi zlecający, (2) czynności wykonuje się pod jego
+    kierownictwem, w miejscu i czasie przez niego wyznaczonych, (3) wykonujący nie ponosi ryzyka
+    gospodarczego. Art. 13 pkt 9 dotyczy tylko zarządzania przedsiębiorstwem, kontraktów
+    menedżerskich i umów podobnych — nie zwykłego kontraktu IT
+  → Ryzyko przekwalifikowania na stosunek pracy (art. 22 § 1 KP); od 8.07.2026 może go stwierdzić
+    decyzją okręgowy inspektor pracy po niewykonaniu polecenia (Dz.U. 2026 poz. 473)
   → Weryfikuj: web_search "B2B przekwalifikowanie stosunek pracy KIS interpretacja 2024 2025"
 ```
 

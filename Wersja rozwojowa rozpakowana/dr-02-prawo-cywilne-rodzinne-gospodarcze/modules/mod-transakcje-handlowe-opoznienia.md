@@ -50,6 +50,8 @@ Nieznanej dacie/statusowi nadaj **NIEUSTALONE**, nie przyjmuj ich domyślnie.
 3. Status publiczny ustal przez art. 4 pkt 2 i właściwe odesłanie do PZP.
    Status MŚP/dużego przedsiębiorcy wymaga kryteriów wskazanego w art. 4
    załącznika I do rozporządzenia 651/2014; sam wpis CEIDG/KRS nie wystarcza.
+   Od 1.01.2027 to rozporządzenie zastępuje (UE) 2026/2814 (art. 85), a ustawa nadal odsyła do 651/2014 —
+   przed zastosowaniem sprawdź, czy odesłanie zmieniono, i odczytaj definicję MŚP w obu załącznikach I.
    Nie wyliczaj progów ani powiązań z pamięci — odczytaj załącznik.
 4. Niższa stopa dotyczy wyłącznie dłużnika **publicznego będącego podmiotem
    leczniczym** w ustawowym rozumieniu art. 4 pkt 4. Inny publiczny dłużnik
