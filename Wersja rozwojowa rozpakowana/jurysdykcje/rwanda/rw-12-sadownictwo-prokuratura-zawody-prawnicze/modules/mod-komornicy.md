@@ -70,6 +70,11 @@ Doręczenia, zajęcia i licytacje może wykonać tylko osoba uprawniona według 
 
 - Każdą czynność egzekucyjną komornik wpisuje do systemu w 2 dni robocze [KT art. 2]. Zajęcia i licytacje prowadzi na urzędowych formularzach [KT art. 3–4]; ich wzory są w załącznikach.
 
+## Wykaz komorników
+
+- Komornicy zawodowi: lista izby (Professional Bailiffs Association), https://www.pba-co.org, zakładka „Bailiffs”; w aplikacji `country_professional` (dystrykt albo nazwisko).
+- Przed zleceniem sprawdź adnotację: zawieszony, wniosek o wydalenie, brak dostępu do IECMS, praktykant. Po dacie listy sprawdź odwołania w Official Gazette.
+
 ## Dostęp do zawodu
 
 - Obywatel państwa East African Community, 21 lat, licencjat prawa, niekaralność w zakresie 6 miesięcy lub więcej, egzamin [KM art. 25].
