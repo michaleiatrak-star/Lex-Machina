@@ -237,13 +237,28 @@ dyrektor RDLP, Dyrektor Generalny PGL LP, minister). Oznacza to:
 - brak wymogu formy DECYZJI ADMINISTRACYJNEJ w rozumieniu KPA (ustawa
   posługuje się własnym trybem odwoławczym z art. 8a ust. 15-16 i art. 8c
   ust. 8, NIE trybem odwołania z art. 127 i n. KPA);
-- ⚠️ **NIEUSTALONE w tym module:** czy mimo wyłączenia KPA, po wyczerpaniu
-  odwołania wewnętrznego (do dyrektora RDLP / Dyrektora Generalnego PGL LP
-  / ministra) przysługuje skarga do WSA. Orzecznictwo NSA dot. charakteru
-  prawnego zatwierdzenia RPŁ jako aktu z zakresu administracji publicznej
-  w rozumieniu art. 3 § 2 pkt 4 PPSA — **do zweryfikowania w sesji
-  dedykowanej orzecznictwu (F-13 lub odrębna flaga), styk z dr-05 (PPSA)**.
-  Nie zgadywać w piśmie procesowym bez tej weryfikacji.
+- ⚠️ **BEZ ORZECZENIA WPROST (stan 2026-12-24):** czy po wyczerpaniu odwołania
+  z art. 8a ust. 15 przysługuje skarga do WSA. Przeszukano orzeczenia o łowiectwie
+  od 1.04.2018 (część zbioru); rozstrzygnięcia nie znaleziono. Ustalono:
+  - art. 8d wyłącza KPA, a o PPSA milczy; dodano go ustawą z 22.03.2018
+    (Dz.U. 2018 poz. 651). Gdy ustawodawca wyłącza także sąd administracyjny,
+    pisze to wprost (np. art. 14 ustawy o KZN, Dz.U. 2026 poz. 1299);
+  - art. 3 § 2 pkt 4 PPSA obejmuje inne niż decyzje akty z zakresu administracji
+    publicznej dotyczące uprawnień lub obowiązków wynikających z przepisów prawa;
+  - WSA w Bydgoszczy 13.10.2015, II SA/Bd 764/15 (PRZED art. 8d): uchylił odmowę
+    zatwierdzenia RPŁ; wskutek zatwierdzenia dzierżawca „zyskuje prawo do
+    prowadzenia gospodarki łowieckiej”;
+  - WSA w Gdańsku 23.01.2020, III SA/Gd 766/19 (NA TLE art. 8d): rolnik nie ma
+    prawa udziału w ustalaniu RPŁ — „Ustawa nie kształtuje prawa czy obowiązku
+    dla podmiotów nie wymienionych w art. 8a ust. 9, ust. 10”; o skardze na samą
+    odmowę zatwierdzenia nie rozstrzygał.
+  Oba wyroki prawomocne [pełny tekst: anylawyer.com, 2026-12-24].
+  - **Koło po odmowie (wykładnia, nie linia orzecznicza):** najpierw odwołanie
+    z art. 8a ust. 15, potem ostrożnościowo skarga w 30 dni (art. 52 i 53 PPSA)
+    z podstawy art. 3 § 2 pkt 4; uprzedź o ryzyku odrzucenia (art. 58 § 1 PPSA).
+  - **Rolnik, organizacja społeczna:** pozycja słaba; ustawa daje odwołanie tylko
+    od odmowy. Argument z wyroku TSUE C-432/21 dotyczy planów urządzenia lasu
+    (analogia, dla planów łowieckich niepotwierdzona).
 - metryka KPA w treści art. 8d (t.j. Dz.U. 2025 poz. 539) to Dz.U. 2024 poz. 572;
   aktualny t.j. KPA to Dz.U. 2025 poz. 1691 — jego powoływać w piśmie.
 
@@ -492,11 +507,9 @@ Sprawa dotyczy planu łowieckiego (rocznego)?
 
 ## Punkty ⚠️ NIEWERYFIKOWANE (5)
 
-1. Czy od odmowy zatwierdzenia RPŁ/WŁPH, po wyczerpaniu odwołania
-   wewnętrznego przewidzianego w art. 8a ust. 15 i art. 8c ust. 8,
-   przysługuje skarga do WSA mimo wyłączenia KPA z art. 8d — brak
-   ustalonego orzecznictwa w tym module, styk z dr-05 (PPSA), możliwy
-   temat sesji dedykowanej (F-13 lub nowa flaga).
+1. Czy od odmowy zatwierdzenia RPŁ/WŁPH, po wyczerpaniu odwołania z art. 8a
+   ust. 15 i art. 8c ust. 8, przysługuje skarga do WSA mimo art. 8d — brak
+   orzeczenia wprost; argumenty i orzeczenia pośrednie: sekcja 6 (2026-12-24).
 2. ✅ **ZWERYFIKOWANE (2026-08-18, F-91 pkt 13):** oznaczenie Dz.U. KPA w
    art. 8d — **AKTUALNE, było nowelizowane**: źródło aktualnej t.j. ustawy
    (prawo.pl, treść Dz.U. 2025 poz. 539 t.j.) cytuje wewnątrz art. 8d oznaczenie
