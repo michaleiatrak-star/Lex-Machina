@@ -81,7 +81,7 @@ DOCHÓD — SPOSÓB LICZENIA (art. 8 ust. 3 i n.): suma miesięcznych
   alimenty świadczone na rzecz innych osób; nie wlicza się świadczeń z ust. 4
   (m.in. świadczenie wychowawcze, zasiłek celowy)
 
-FORMY POMOCY (art. 15-16): świadczenia PIENIĘŻNE (zasiłki stały,
+FORMY POMOCY (art. 36): świadczenia PIENIĘŻNE (zasiłki stały,
   okresowy, celowy — m.in. na żywność, leki, ogrzewanie, pogrzeb) oraz
   NIEPIENIĘŻNE (praca socjalna, usługi opiekuńcze, interwencja
   kryzysowa, schronienie, posiłki, poradnictwo specjalistyczne,
@@ -91,9 +91,11 @@ FORMY POMOCY (art. 15-16): świadczenia PIENIĘŻNE (zasiłki stały,
 
 ⚠️ KONTEKST DODATKOWY: t.j. 2026.639 uwzględnia m.in. ustawę z
   23.01.2026 r. o WYGASZENIU rozwiązań pomocy obywatelom Ukrainy
-  w związku z konfliktem zbrojnym (Dz.U. 2026 poz. 203) — WPŁYW na
-  krąg cudzoziemców uprawnionych do świadczeń NIE zbadany w tej sesji,
-  wymaga odrębnej weryfikacji przy sprawie dotyczącej obywatela Ukrainy.
+  w związku z konfliktem zbrojnym (Dz.U. 2026 poz. 203) — beneficjent
+  ochrony czasowej z numerem PESEL ze statusem UKR dostaje świadczenia na zasadach ustawy o pomocy
+  społecznej (art. 112a ustawy o udzielaniu cudzoziemcom ochrony na terytorium RP), a jej art. 5 pkt 2
+  określa zakres dla poszczególnych tytułów pobytu (dla części tylko schronienie, posiłek, niezbędne
+  ubranie i zasiłek celowy) — ustal tytuł pobytu przed oceną.
 ```
 
 ## WALIDACJA

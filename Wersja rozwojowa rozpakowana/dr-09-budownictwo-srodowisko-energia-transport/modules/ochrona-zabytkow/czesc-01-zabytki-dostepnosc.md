@@ -24,6 +24,9 @@ KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
   1) prace konserwatorskie/restauratorskie/roboty budowlane PRZY
      zabytku wpisanym do rejestru (W TYM usunięcie drzewa/krzewu z
      wpisanego do rejestru parku/ogrodu/zaprojektowanej zieleni)
+  1a) roboty GÓRNICZE przy zabytku wpisanym do rejestru
+  1b) usunięcie drzewa/krzewu z takiego parku/ogrodu/zieleni w celu
+     innym niż objęty pkt 1
   2) (uchylony) — roboty budowlane W OTOCZENIU zabytku, zmiana
      przeznaczenia LUB sposobu korzystania, reklamy/urządzenia
      techniczne i inne działania mogące zmienić wygląd wymagają od
@@ -48,6 +51,9 @@ KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
     się do zgłoszenia
   → Obszar (nie sam obiekt) wpisany do rejestru zabytków → wymaga
     ZGŁOSZENIA (art. 29 ust. 7 pkt 2 PrBud)
+  → Obiekt spoza rejestru, ujęty w GMINNEJ EWIDENCJI zabytków → pozwolenie
+    na budowę lub rozbiórkę organ wydaje W UZGODNIENIU z WKZ (art. 39 ust. 3
+    PrBud); brak stanowiska WKZ w **30 DNI** = brak zastrzeżeń (ust. 4)
   → Do wniosku/zgłoszenia dołącza się pozwolenie WKZ ALBO — od 3.06.2026
     (Dz.U. 2025 poz. 1673 art. 2) — zaświadczenie WKZ o zgłoszeniu robót
     do konserwatora, wobec którego nie wniósł sprzeciwu (art. 29 ust. 7
@@ -167,8 +173,8 @@ EGZEKWOWANIE — DWA MECHANIZMY:
     braki: miejsca parkingowe dla niepełnosprawnych, dostęp na wyższe
     kondygnacje, przestrzeń manewrowa w pomieszczeniach
     higienicznosanitarnych)
-  → WNIOSEK PRAKTYCZNY: mimo BEZWZGLĘDNEGO charakteru wymogu
-    prawnego (bez możliwości odstępstwa), RZECZYWISTE wdrożenie w
+  → WNIOSEK PRAKTYCZNY: mimo SUROWEGO charakteru wymogu
+    prawnego (odstępstwo nie może ograniczyć dostępności), RZECZYWISTE wdrożenie w
     terenie jest DALEKIE od pełnej zgodności — warto to odnotować
     przy doradzaniu inwestorom/zarządcom, że sam PRZEPIS nie
     gwarantuje automatycznie zgodności w PRAKTYCE, i że odbiory mogą

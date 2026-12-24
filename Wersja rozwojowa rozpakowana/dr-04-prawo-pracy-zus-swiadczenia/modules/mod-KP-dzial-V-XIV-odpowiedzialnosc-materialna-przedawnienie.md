@@ -164,7 +164,8 @@ KROK 3: Czy mienie powierzono WSPÓLNIE kilku pracownikom?
 **Roszczenia ze stosunku pracy ulegają przedawnieniu z upływem 3 LAT
 od dnia, w którym roszczenie stało się WYMAGALNE.** To dotyczy WIĘKSZOŚCI
 roszczeń pracowniczych: o wynagrodzenie, dodatek za nadgodziny, ekwiwalent
-za urlop, odszkodowanie za niezgodne z prawem rozwiązanie umowy itd.
+za urlop, odprawę itd. ⚠️ Odszkodowanie lub przywrócenie za niezgodne z prawem
+wypowiedzenie albo rozwiązanie umowy: pozew w 21 dni (art. 264), nie w 3 lata.
 
 ### ⭐ Wyjątek — roszczenie PRACODAWCY o naprawienie szkody (art. 291 §2)
 
@@ -221,8 +222,11 @@ sugerowano.
 
 ```
 □ Czy roszczenie dotyczy PRACOWNIKA wobec pracodawcy (wynagrodzenie,
-  nadgodziny, urlop, odszkodowanie za zwolnienie)? → 3 lata od
+  nadgodziny, urlop, dodatki, świadczenia)? → 3 lata od
   wymagalności (art. 291 §1) — ZASADA DOMYŚLNA
+□ Czy pracownik kwestionuje wypowiedzenie lub zwolnienie dyscyplinarne (przywrócenie,
+  odszkodowanie)? → pozew w 21 DNI od doręczenia pisma (art. 264 §1–2); przywrócenie
+  terminu — wniosek w 7 dni od ustania przyczyny (art. 265)
 □ Czy roszczenie dotyczy PRACODAWCY o naprawienie szkody wyrządzonej
   przez pracownika? → art. 291 §2: 1 ROK od wiadomości o szkodzie, nie później niż
   3 LATA od jej wyrządzenia; szkoda umyślna → KC (§3)

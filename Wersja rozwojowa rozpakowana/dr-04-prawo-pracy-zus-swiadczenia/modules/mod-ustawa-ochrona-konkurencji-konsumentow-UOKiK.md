@@ -38,6 +38,8 @@ UOKiK (Urząd Ochrony Konkurencji i Konsumentów), praktyki naruszające zbiorow
 □ Jaki status stron: konsument / przedsiębiorca / prosument* / platforma?
   * „prosument” (przedsiębiorca na prawach konsumenta) = os. fizyczna z JDG, gdy umowa JEST bezpośrednio
     związana z dz. gosp., lecz nie ma dla niej charakteru zawodowego (art. 7aa u.p.k., art. 385⁵ KC);
+    ochrona tylko z rozdz. 4, 5a i 5b u.p.k. oraz art. 385¹–385³ KC — art. 7a (reklamacja 14 dni),
+    10 i 17 u.p.k. jej nie obejmują;
     umowa niezwiązana bezpośrednio z działalnością = zwykły konsument
 □ Jaka data czynności: przed czy po 01.01.2023 (reforma konsumencka)?
 □ Naruszenie indywidualne (roszczenie cywilne) czy zbiorowe (UOKiK)?
@@ -144,6 +146,8 @@ UOKiK wszczyna postępowanie w sprawach zbiorowych (nie indywidualnych)
 
 Kary:
   → Do 10% obrotu w roku poprzednim (naruszenia zbiorowych interesów — art. 106 ust. 1 pkt 4)
+  → Osoba zarządzająca, która umyślnie dopuściła do naruszenia art. 23a lub 24: do 2 000 000 zł,
+    w podmiotach rynku finansowego do 5 000 000 zł (art. 106b)
   → DSA (od 6.11.2026, 2026/1296): Prezes UOKiK właściwy dla obowiązków platform
     internetowych wobec konsumentów (rozdz. III sekcja 4 DSA) i innych naruszeń DSA
     godzących w interesy konsumentów (art. 29 ust. 2b, art. 31 pkt 7ba UOKiK); kary

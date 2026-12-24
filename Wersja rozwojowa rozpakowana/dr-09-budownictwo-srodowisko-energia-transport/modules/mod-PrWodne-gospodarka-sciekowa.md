@@ -88,7 +88,7 @@ KONTROLE GMINNE (obowiązek od nowelizacji 2022 r.): gminy mają
 
 SANKCJE:
   → Gmina (za niedopełnienie obowiązku nadzoru/kontroli) — kara
-    administracyjna do **50 000 zł**
+    administracyjna **10 000–50 000 zł** (art. 9z ust. 7 ucpg)
   → Mieszkaniec (za brak umowy/dowodów wywozu, nieprawidłowości) —
     kara do **5 000 zł** (grzywna na zasadach KW, wymierzana w
     postępowaniu mandatowym lub przed sądem)
@@ -109,8 +109,10 @@ BUDOWA SZAMBA (zbiornika bezodpływowego) — WYMOGI FORMALNE:
     (od 1.12.2026; sprawy sprzed – § 394); przejściowo art. 102a–102b PrBud,
     Dz.U. 2026 poz. 1161 → `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a):
     § 29 WT, liczone od pokrywy i wylotu wentylacji zbiornika do 15 m³:
-    ZASADA min. **15 M** od okien pomieszczeń na pobyt ludzi i drzwi
-    zewnętrznych budynku oraz min. **7,5 M** od granicy działki, drogi lub ciągu
+    ZASADA min. **15 M** od okien pomieszczeń na pobyt ludzi, okien pomieszczeń
+    produkcji lub magazynowania
+    artykułów spożywczych lub farmaceutycznych oraz drzwi zewnętrznych
+    budynku z takimi pomieszczeniami oraz min. **7,5 M** od granicy działki, drogi lub ciągu
     pieszego (ust. 1 pkt 1); WYJĄTEK dla zabudowy jednorodzinnej, zagrodowej
     i budynku rekreacji indywidualnej: min. **5 M** i **2 M** (ust. 2);
     zbiorniki powyżej 15 do 50 m³ — 30 m, 7,5 m od granicy i 10 m od
@@ -183,7 +185,9 @@ ustawy, infor.pl, witrynawiejska.org.pl [12.05.2026], raport NIK
 ```
 
 ## 2. Zakres spraw
-- pozwolenie wodnoprawne
+- pozwolenie wodnoprawne (organ: Wody Polskie — dyrektor zarządu zlewni albo RZGW
+  wg podziału z art. 397 ust. 3 Prawa wodnego, a gdy wnioskodawcą są Wody Polskie —
+  minister właściwy do spraw gospodarki wodnej)
 - zgłoszenie wodnoprawne
 - opłaty za usługi wodne
 - kary

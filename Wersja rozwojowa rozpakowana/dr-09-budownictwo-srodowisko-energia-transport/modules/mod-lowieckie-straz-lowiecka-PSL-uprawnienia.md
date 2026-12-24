@@ -378,9 +378,9 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
      osobie, która nie porzuca broni lub niebezpiecznego przedmiotu na wezwanie
      albo usiłuje bezprawnie odebrać broń; NIE obejmuje ochrony mienia czy
      obiektów (pkt 1 lit. b i c, do których PSŁ nie ma dostępu).
-   - **Art. 47** (przesłanki WYKORZYSTANIA broni palnej — czyli strzał NIE
-     w kierunku osoby/zwierzęcia w celu obezwładnienia, tylko np.
-     ostrzegawczy) — katalog 7-punktowy, od 4.07.2026 **8-punktowy**
+   - **Art. 47** (przesłanki WYKORZYSTANIA broni palnej — czyli strzał
+     w kierunku zwierzęcia, przedmiotu albo innym kierunku niestwarzającym
+     zagrożenia dla OSOBY; strzał do osoby to UŻYCIE — art. 45) — katalog 7-punktowy, od 4.07.2026 **8-punktowy**
      (dodany pkt 8: „zniszczenia albo unieruchomienia bezzałogowego obiektu
      lądowego w przypadkach, o których mowa w art. 11 pkt 17." — zm. Dz.U.
      2026 poz. 815, od 4.07.2026; poza odesłaniem PSŁ): zatrzymanie pojazdu zagrażającego

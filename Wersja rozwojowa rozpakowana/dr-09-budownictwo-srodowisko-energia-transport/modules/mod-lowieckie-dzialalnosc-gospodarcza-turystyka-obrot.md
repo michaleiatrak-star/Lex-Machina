@@ -34,7 +34,10 @@ lexlege.pl, lowiecki.pl (art. 18 dosłownie).
 > polowań jako odrębna instytucja już NIE ISTNIEJE w aktualnym stanie
 > prawnym**; działalność turystyczna obejmująca polowania jest dziś
 > regulowana WYŁĄCZNIE przez art. 18 i n. (obowiązek warunków +
-> zabezpieczenia majątkowego), BEZ odrębnego rejestru. Art. 17, 19
+> zabezpieczenia majątkowego), BEZ odrębnego rejestru polowań. Gdy polowanie
+> łączone jest z noclegiem, przewozem lub inną usługą w IMPREZĘ TURYSTYCZNĄ,
+> potrzebny jest wpis do rejestru organizatorów turystyki (art. 22 ust. 2 i art. 23
+> ustawy o imprezach turystycznych, t.j. Dz.U. 2026 poz. 925). Art. 17, 19
 > i 20 uchylił od 1.07.2011 art. 14 ustawy z 25.03.2011 r. o ograniczaniu barier
 > administracyjnych dla obywateli i przedsiębiorców (Dz.U. 2011 nr 106 poz. 622).
 

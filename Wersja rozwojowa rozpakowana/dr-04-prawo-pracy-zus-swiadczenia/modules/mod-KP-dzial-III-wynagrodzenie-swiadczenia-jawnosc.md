@@ -32,6 +32,8 @@ Rozdział Ia  — Wynagrodzenie za pracę (78-83)
 Rozdział II  — Ochrona wynagrodzenia za pracę (84-91)
 Rozdział III — Świadczenia przysługujące w okresie czasowej
                niezdolności do pracy (92)
+Rozdział IIIa — Odprawa rentowa lub emerytalna (92¹)
+Rozdział IV  — Odprawa pośmiertna (93)
 ```
 
 ---

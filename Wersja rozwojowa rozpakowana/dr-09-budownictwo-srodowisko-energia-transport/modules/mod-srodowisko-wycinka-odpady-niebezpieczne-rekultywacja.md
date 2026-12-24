@@ -44,6 +44,9 @@ WYJĄTEK od wymogu zgody właściciela (art. 83 ust. 2-3): wniosek
   nieruchomości o nieuregulowanym stanie prawnym
   ALE spółdzielnia i zarząd wspólnoty informują wcześniej o zamiarze,
   z co najmniej 30-dniowym terminem na uwagi (art. 83 ust. 4)
+ORGAN (art. 83a ust. 1, art. 90): wójt/burmistrz/prezydent; nieruchomość
+  GMINY — STAROSTA, a w mieście na prawach powiatu MARSZAŁEK WOJEWÓDZTWA;
+  teren wpisany do rejestru zabytków — WOJEWÓDZKI KONSERWATOR ZABYTKÓW
 ```
 
 ### 2. ⭐ ZWOLNIENIA Z OBOWIĄZKU ZEZWOLENIA (art. 83f) — progi obwodu pnia
@@ -66,7 +69,7 @@ sprzeciw decyzją w 14 dni od oględzin (ust. 8); braki — uzupełnienie w 7 dn
     lub na terenach zieleni
 ✅ [VER: ELI DU/2026/1315 art. 83f, RZĄD 1, 2026-11-14] (poprzednio: progi
    przypisane tylko osobie fizycznej, brak obowiązku zgłoszenia, pkt 8 zamiast 5)
-  □ ROLNICY — usuwanie drzew/krzewów w celu PRZYWRÓCENIA gruntów
+  □ KAŻDY (nie tylko rolnik) — usuwanie drzew/krzewów w celu PRZYWRÓCENIA gruntów
     NIEUŻYTKOWANYCH do użytkowania ROLNICZEGO (art. 83f ust. 1 pkt 3b,
     dodane nowelizacją z 16.12.2016) — dotyczy gruntów zarośniętych,
     które wcześniej były rolne
@@ -81,7 +84,8 @@ sprzeciw decyzją w 14 dni od oględzin (ust. 8); braki — uzupełnienie w 7 dn
 
 ```
 Ustawa NIE zawiera ogólnego zakazu wycinki od 1 marca do 15 października.
-  Ograniczenie wynika z ZAKAZÓW GATUNKOWYCH (art. 52 ust. 1, m.in.
+  Ograniczenie wynika z ZAKAZÓW GATUNKOWYCH (art. 52 ust. 1 + rozporządzenie
+  z art. 49, dla zwierząt t.j. Dz.U. 2022 poz. 2380, m.in.
   niszczenie siedlisk i gniazd, płoszenie w okresie lęgowym) i działa
   przez CAŁY ROK, jeżeli w drzewie są gatunki chronione.
   □ Okres 16 października – koniec lutego dotyczy ODSTĘPSTWA na USUWANIE
@@ -109,7 +113,9 @@ Ustawa NIE zawiera ogólnego zakazu wycinki od 1 marca do 15 października.
 □ REDUKCJA KORONY ponad 30% — USZKODZENIE drzewa (kara: opłata × 0,6),
   ponad 50% — ZNISZCZENIE (kara: co do zasady dwukrotność opłaty) (art. 87a ust. 4-5,
   art. 89 ust. 1-2); wyjątki: gałęzie obumarłe/nadłamane, utrzymanie
-  formowanej korony, przywrócenie statyki z dokumentacją (ust. 2-3)
+  formowanej korony, przywrócenie statyki z dokumentacją (ust. 2-3);
+  limit 30% nie dotyczy drzew z art. 83f ust. 1 (art. 87a ust. 6), a kary —
+  drzew z art. 83f ust. 1 pkt 1–3 i 3b–15 (art. 88 ust. 10)
 ```
 
 ### 5. Procedura — zgłoszenie vs zezwolenie (dla osób fizycznych poza progami art. 83f)
@@ -123,6 +129,8 @@ Ustawa NIE zawiera ogólnego zakazu wycinki od 1 marca do 15 października.
   z art. 83 ust. 1 (art. 83f ust. 16)
 □ TERMIN WYKONANIA przy braku sprzeciwu: 6 MIESIĘCY OD OGLĘDZIN; po tym
   terminie usunięcie wymaga PONOWNEGO ZGŁOSZENIA (art. 83f ust. 13)
+□ Wniosek o pozwolenie na BUDOWĘ związaną z działalnością gospodarczą
+  w ciągu 5 LAT od oględzin → OPŁATA za usunięte drzewo (art. 83f ust. 17)
 ```
 
 ### 6. Kary za nielegalną wycinkę
@@ -137,7 +145,7 @@ Ustawa NIE zawiera ogólnego zakazu wycinki od 1 marca do 15 października.
   kara obniżona o 50% (art. 89 ust. 6); stan wyższej konieczności —
   bez kary (ust. 7)
 □ MOŻLIWA RÓWNOLEGLE odpowiedzialność KARNA — jeśli dotyczy gatunku
-  chronionego → art. 181 KK (patrz `mod-KK-art181-188a-przeciwko-
+  chronionego i powoduje ISTOTNĄ SZKODĘ → art. 181 KK (patrz `mod-KK-art181-188a-przeciwko-
   srodowisku.md`, DR-03 — NIE duplikuj, tylko odsyłaj)
 □ NASADZENIA ZASTĘPCZE — warunek ZEZWOLENIA na usunięcie (art. 83c
   ust. 3), NIE zamiennik kary za usunięcie nielegalne
@@ -151,7 +159,10 @@ Ustawa NIE zawiera ogólnego zakazu wycinki od 1 marca do 15 października.
 
 ```
 □ Czy drzewo mieści się w progu obwodu pnia z art. 83f (wg gatunku) —
-  jeśli TAK, brak formalności bez względu na cel (ust. 1 pkt 3)
+  jeśli TAK, brak zezwolenia i zgłoszenia bez względu na cel (ust. 1
+  pkt 3); w parku, ogrodzie lub innej zieleni wpisanej do rejestru
+  zabytków nadal potrzebne POZWOLENIE WKZ (art. 36 ust. 1 pkt 1 i 1b
+  ustawy o ochronie zabytków)
 □ Czy to drzewo OWOCOWE — sprawdź wyjątek dla terenów zieleni/zabytków
 □ Czy działka jest ROLNA i drzewo/krzew zarosło ją wtórnie — sprawdź
   wyjątek dla rolników (art. 83f ust. 1 pkt 3b)
@@ -332,6 +343,10 @@ SCENARIUSZ C (odpowiedzialność SOLIDARNA) — jeżeli zanieczyszczenie
   "wybielić" samą wiedzą o cudzym zanieczyszczeniu, jeśli na nie
   przyzwolił)
 
+ZWOLNIENIE (art. 101p ust. 2): gdy ocena nie wykaże ZNACZĄCEGO ZAGROŻENIA
+  dla zdrowia ludzi lub środowiska, RDOŚ może decyzją zwolnić z obowiązku
+  remediacji
+
 DODATKOWO (art. 101i) — RDOŚ SAM przeprowadza remediację (zwrot
   kosztów: od władającego w przypadku pkt 4, od wykazanego innego
   sprawcy — art. 101k ust. 2-3; przedawnienie 5 lat — ust. 5), gdy:
@@ -427,7 +442,8 @@ figuruje na WYKAZIE NSP (rozporządzenie) — jeśli TAK, odpowiedzialność
 KARNA (art. 62b); jeśli substancja działa psychoaktywnie, ale NIE jest
 jeszcze wpisana na wykaz (nowa, jeszcze nierozpoznana pochodna
 chemiczna) — WCIĄŻ może być "środkiem zastępczym" w rozumieniu
-definicji OTWARTEJ, ale wtedy WYŁĄCZNIE reżim ADMINISTRACYJNY.
+definicji OTWARTEJ, ale wtedy reżim ADMINISTRACYJNY i możliwy art. 165
+§ 1 pkt 2 KK (brak typu karnego w samej ustawie).
 
 ### 19. Art. 62b — pełna treść (posiadanie NSP)
 
@@ -496,9 +512,9 @@ państwowy inspektor sanitarny właściwy wg miejsca wytwarzania/obrotu.
   TAK → reżim KARNY (art. 62b) — sprawdź ilość (znaczna → do 3 lat;
         nieznaczna na własny użytek → możliwe umorzenie)
   NIE → sprawdź, czy mimo to spełnia OTWARTĄ definicję "środka
-        zastępczego" (art. 4 pkt 27) — jeśli TAK, WYŁĄCZNIE reżim
-        ADMINISTRACYJNY (kara pieniężna 20 000-1 000 000 zł), NIE
-        odpowiedzialność karna
+        zastępczego" (art. 4 pkt 27) — jeśli TAK, reżim
+        ADMINISTRACYJNY (kara pieniężna 20 000-1 000 000 zł); przy obrocie
+        sprawdź art. 165 § 1 pkt 2 KK (sekcja 18)
 □ Czy doszło do ZATRUCIA wymagającego zgłoszenia przez podmiot leczniczy
   w ciągu 48 godzin (Rozdział 4a)?
 □ Czy reklama/promocja produktu SUGERUJE działanie psychoaktywne —

@@ -30,7 +30,7 @@ odpowiedzialność karna za przestępstwa przeciwko środowisku (KK art. 181–1
    - Wymagana przed wydaniem m.in. pozwolenia na budowę, decyzji WZ dla przedsięwzięć
      mogących znacząco oddziaływać na środowisko (grupy I i II — Rozporządzenie OOŚ)
    - Organ: wójt / burmistrz / prezydent (wyjątki: art. 75 ust. 1 pkt 1 UOOŚ — RDOŚ, m.in. drogi mogące zawsze znacząco oddziaływać na środowisko, linie kolejowe, elektrownie wiatrowe, tereny zamknięte MON)
-   - Odwołanie → SKO (14 dni) → WSA → NSA
+   - Odwołanie (14 dni) → SKO, a od decyzji RDOŚ → GDOŚ → WSA → NSA
 2. **UDZIAŁ SPOŁECZEŃSTWA:** W postępowaniu OOŚ każdy może złożyć uwagi i wnioski
    (art. 29 UOOŚiS — Dz.U. 2026 poz. 670 t.j.). Organizacje ekologiczne działające statutowo w ochronie środowiska lub przyrody co najmniej
    12 miesięcy przed wszczęciem mają prawa strony w postępowaniach wymagających udziału społeczeństwa (art. 44 ust. 1) — mogą zaskarżyć decyzję do WSA.
@@ -52,7 +52,7 @@ odpowiedzialność karna za przestępstwa przeciwko środowisku (KK art. 181–1
    ⚠️ Weryfikuj aktualne brzmienie w ISAP — artykuły KK były nowelizowane (nowelizacja 2022 r. znacznie zaostrzała kary).
 5. **TERMINY ODWOŁAŃ:**
    - Odwołanie od decyzji środowiskowej → **14 dni** od doręczenia (KPA)
-   - Skarga do WSA → **30 dni** od decyzji organu II inst.
+   - Skarga do WSA → **30 dni** od doręczenia decyzji organu II inst.
    - Dla organizacji ekologicznych: te same terminy; odwołanie i skargę może wnieść także organizacja, która nie brała udziału w postępowaniu (UOOŚ art. 44 ust. 2–3 — tylko postępowanie wymagające udziału społeczeństwa, zgodnie z celami statutowymi)
 
 ---
@@ -115,7 +115,7 @@ Nakaz usunięcia odpadów: wójt / burmistrz / prezydent (UOdp art. 26 ust. 2) �
 Kontrola WIOŚ → mandat / zarządzenie pokontrolne / wstrzymanie działalności
     ↓ od decyzji WIOŚ: odwołanie do Głównego Inspektora Ochrony Środowiska (GIOŚ)
     ↓ skarga do WSA
-Roszczenie cywilne: odszkodowanie od sprawcy (art. 415 KC + ustawa o szk. środ.)
+Roszczenie cywilne: odszkodowanie od sprawcy (art. 322–327 POŚ w zw. z KC, m.in. art. 415 i 435 KC) i roszczenia prewencyjne (art. 323 POŚ)
 ```
 
 ### Ochrona przyrody — Natura 2000

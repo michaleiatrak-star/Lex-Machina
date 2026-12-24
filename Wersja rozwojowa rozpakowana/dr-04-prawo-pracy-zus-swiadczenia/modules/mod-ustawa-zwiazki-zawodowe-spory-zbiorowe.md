@@ -118,7 +118,8 @@ Procedura:
    na wniosek strony, art. 11)
 3. ARBITRAŻ (dobrowolny, z inicjatywy strony pracowniczej: spór zakładowy — kolegium przy sądzie okręgowym,
    wielozakładowy — Kolegium przy SN; orzeczenie wiąże, chyba że strona wcześniej postanowi inaczej, art. 16)
-4. STRAJK (ostateczność; bez wyczerpania procedury tylko w wypadkach z art. 17 ust. 2)
+4. STRAJK (ostateczność; bez wyczerpania procedury tylko w wypadkach z art. 17 ust. 2;
+   wyjątek: w toku mediacji jednorazowy strajk ostrzegawczy do 2 godzin, art. 12)
    → Zgoda WIĘKSZOŚCI głosujących przy udziale co najmniej 50% pracowników zakładu (art. 20 ust. 1)
    → Ogłoszenie co najmniej 5 dni przed rozpoczęciem (art. 20 ust. 3) i nie wcześniej niż 14 dni
      od zgłoszenia sporu (art. 7 ust. 2)
@@ -146,7 +147,7 @@ Procedura:
 ### Perspektywa działacza ZZ
 
 1. Sprawdź czy ZOZ wyrażała/odmawiała zgody na zwolnienie na piśmie.
-2. Jeśli pracodawca zwolnił bez zgody → roszczenie o przywrócenie (art. 45 KP + ochrona z ustawy o ZZ).
+2. Jeśli pracodawca zwolnił bez zgody → roszczenie o przywrócenie albo odszkodowanie (art. 45, 56 KP + ochrona z ustawy o ZZ); pozew do sądu pracy w 21 dni od doręczenia pisma (art. 264 § 1–2 KP).
 3. Dokumentuj każde przejawy dyskryminacji za działalność związkową.
 
 ### Perspektywa pracodawcy

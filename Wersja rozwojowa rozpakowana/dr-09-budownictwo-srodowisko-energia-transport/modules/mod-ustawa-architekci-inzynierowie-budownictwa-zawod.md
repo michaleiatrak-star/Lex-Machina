@@ -250,7 +250,10 @@ Właściwy organ: organy izby (okręgowa/krajowa) / PINB-WINB / sąd cywilny /
   → Krajowa Komisja Kwalifikacyjna w 14 dni, potem WSA w 30 dni (art. 24 ust. 2,
   art. 36 ust. 3); orzeczenie dyscyplinarne → Krajowy Sąd Dyscyplinarny w 14 dni,
   potem sąd apelacyjny – sąd pracy i ubezpieczeń społecznych w 14 dni (art. 54
-  ust. 3–4) / odwołanie administracyjne / pozew cywilny
+  ust. 3–4); UWAGA: droga do sądu apelacyjnego dotyczy tylko
+  odpowiedzialności DYSCYPLINARNEJ — w sprawie odpowiedzialności ZAWODOWEJ
+  w budownictwie zapada DECYZJA (art. 99 PrBud): odwołanie do Krajowego Sądu
+  Dyscyplinarnego, potem WSA / odwołanie administracyjne / pozew cywilny
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
 ```

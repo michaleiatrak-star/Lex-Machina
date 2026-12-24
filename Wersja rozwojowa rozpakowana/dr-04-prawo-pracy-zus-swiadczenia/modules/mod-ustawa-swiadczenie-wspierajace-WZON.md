@@ -174,6 +174,8 @@ Renta socjalna = 100% najniższej renty z tytułu całkowitej niezdolności do p
 ```
 Warunki ŁĄCZNE:
   □ Ukończone 18 lat
+  □ Obywatelstwo polskie albo cudzoziemiec z kręgu art. 2 ust. 1 pkt 2 (m.in. UE/EOG/Szwajcaria,
+    wskazane zezwolenia na pobyt, karta pobytu „dostęp do rynku pracy”) — sprawdź tytuł pobytu
   □ Zamieszkanie na terytorium RP
   □ Posiadanie OSTATECZNEJ decyzji WZON z poziomem ≥ 70 punktów
   □ Brak pobytu w DPS, ZOL, zakładzie całodobowej opieki
@@ -208,7 +210,8 @@ Cechy świadczenia:
   □ Nie może być zajęte przez komornika
   □ Czas: jak ważność decyzji WZON — na okres orzeczenia o niepełnosprawności, najwyżej 7 lat
     (art. 6b^5 ust. 3 ustawy o rehabilitacji; art. 26 ust. 5); kolejny wniosek do WZON najwcześniej
-    3 miesiące przed upływem ważności (art. 6b^3 ust. 2)
+    3 miesiące przed upływem ważności (art. 6b^3 ust. 2), ale przy zmianie zdolności do samodzielnego
+    funkcjonowania — w każdym czasie (art. 6b^6 ust. 1)
 ```
 
 ---

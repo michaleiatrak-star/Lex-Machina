@@ -25,6 +25,7 @@ Limit 18/36:   Pracownik tymczasowy może być kierowany do tego samego PU max:
                - Limit wiąże też PU (ust. 3) i liczy się łącznie z umowami cywilnoprawnymi (ust. 2, 4)
                  - Wyjątek: zastępstwo nieobecnego pracownika — do 36 miesięcy ciągle (ust. 5); ponownie
                    u tego samego PU nie wcześniej niż po 36 miesiącach (ust. 6)
+                 - Limitów z ust. 1, 3 i 5 nie stosuje się przy przedłużeniu umowy do dnia porodu (ust. 9)
                  - Ustawa nie przewiduje automatycznego przekształcenia w umowę na czas nieokreślony
 Zakazy (art. 8): praca szczególnie niebezpieczna; stanowisko strajkującego pracownika PU; praca
                  tego samego rodzaju co zwolnionego w ostatnich 3 miesiącach z przyczyn niedotyczących pracowników

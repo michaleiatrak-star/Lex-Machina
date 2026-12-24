@@ -59,7 +59,7 @@ ta sama klasa co rozjazd nagłówek/treść z AUDYT-2026-09-10h.
 | Cecha | Mobbing (art. 94³ KP) | Dyskryminacja (art. 18³a KP) | Molestowanie seksualne (art. 18³a §6 KP) |
 |---|---|---|---|
 | Cecha chroniona | NIE | TAK (płeć, wiek, religia, niepełnosprawność itd.) | TAK |
-| Powtarzalność | ⚠️ **OD 5.11.2026**: "nawracający, powtarzający się lub stały" charakter, BEZ WZGLĘDU na skutki/motywacje (dawniej: uporczywe + długotrwałe, OBA łącznie) — patrz prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md | NIE — jednorazowe wystarczy | NIE |
+| Powtarzalność | ⚠️ **OD 5.11.2026**: powtarzalne, nawracające lub stałe nękanie (art. 94³), BEZ WZGLĘDU na skutki/motywacje (dawniej: uporczywe + długotrwałe, OBA łącznie) — patrz prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md | NIE — jednorazowe wystarczy | NIE |
 | Ciężar dowodu | **Pracownik — przez cały proces** | Pracownik uprawdopodabnia → ciężar PRZESUWA SIĘ na pracodawcę | Pracodawca NIE może uzasadnić obiektywnie |
 | Min. zadośćuczynienie / odszkodowanie | ⚠️ **OD 5.11.2026**: zadośćuczynienie **≥ 6× minimalne wynagrodzenie** — ⛔ kwota złotowa zależy od minimalnego wynagrodzenia w dacie orzekania, sprawdzić w rozporządzeniu RM; odszkodowanie bez minimum (§ 11); do 4.11.2026: zadośćuczynienie bez minimum (§ 3), odszkodowanie ≥ minimalne wynagrodzenie (§ 4) | **OD 5.11.2026**: zadośćuczynienie ≥ minimalne wynagrodzenie, przy wielokrotnym naruszeniu ≥ 3×; odszkodowanie bez minimum (art. 18³d); do 4.11.2026: odszkodowanie ≥ minimalne wynagrodzenie | jak przy dyskryminacji |
 
@@ -85,7 +85,7 @@ linia orzecznicza SN (przesłanki sporne: długotrwałość, uporczywość, wzor
 ```
 □ Dziennik mobbingu — data, godzina, opis, świadkowie, reakcja (prowadzić na bieżąco)
 □ Screenshoty e-maili / SMS / komunikatorów (nie wysyłaj dokumentów z tajemnicą pracodawcy na prywatny adres — art. 100 § 2 pkt 4 KP; ograniczaj się do treści o mobbingu)
-□ Nagrania własnych rozmów z przełożonym (LEGALNE w Polsce jako dowód)
+□ Nagrania własnych rozmów z przełożonym (nagranie rozmówcy nie jest z góry wyłączone jako dowód; sąd ocenia je według art. 45 i 47 Konstytucji — SN II CSK 478/15; cudzej rozmowy NIE nagrywaj — art. 267 § 3 KK)
 □ Dokumentacja medyczna — zaświadczenia, historia leczenia, psychiatra
 □ Skargi złożone do pracodawcy + odpowiedzi
 □ Protokół PIP z kontroli (jeśli złożono skargę)

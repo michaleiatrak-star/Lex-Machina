@@ -64,7 +64,7 @@ Rozgraniczenie od TYPU 1: brak bezpośredniego związku przyczynowego
 ### TYP 3 — Wypadek przy pracy JUŻ ZAISTNIAŁY (skutek nastąpił)
 ```
 Charakter: zdarzenie, nie samo "naruszenie" w sensie przygotowawczym
-Obowiązek PRACODAWCY: zawiadomić właściwe organy o wypadku ŚMIERTELNYM, CIĘŻKIM
+Obowiązek PRACODAWCY: niezwłocznie zawiadomić okręgowego inspektora pracy I prokuratora o wypadku ŚMIERTELNYM, CIĘŻKIM
   lub ZBIOROWYM (art. 234 §2 KP) — NIEZAWIADOMIENIE to OSOBNE
   przestępstwo (art. 221 KK)
 Adresat (dla pracownika/świadka zgłaszającego, jeśli pracodawca tego
@@ -124,7 +124,9 @@ Charakter: wielowymiarowe — administracyjne (PIP), ubezpieczeniowe
   (ZUS), podatkowe (KAS)
 Adresat — WSZYSTKIE TRZY RÓWNOLEGLE, każdy dla swojego aspektu:
   (a) PIP — legalność zatrudnienia, warunki pracy faktycznie
-      wykonywanej mimo braku formalnej umowy
+      wykonywanej mimo braku formalnej umowy; od 8.07.2026 okręgowy inspektor pracy, po niewykonaniu
+      polecenia, stwierdza decyzją istnienie stosunku pracy (art. 11 ust. 1 pkt 7a ustawy o PIP);
+      umowa cywilnoprawna w warunkach etatu to wykroczenie (art. 281 § 1 pkt 1 KP)
   (b) ZUS — zaległe składki, brak zgłoszenia do ubezpieczeń
   (c) KAS — aspekt podatkowy (niezgłoszony przychód, unikanie PIT/
       składek zdrowotnych)

@@ -38,6 +38,11 @@ SEKTOR PUBLICZNY — zakazy USTAWOWE (nie tylko regulaminowe):
     kurateli NIE MOGĄ być zatrudnieni, jeżeli powstałaby BEZPOŚREDNIA podległość służbowa
   □ Służba cywilna (art. 79 ustawy, t.j. Dz.U. 2026 poz. 590): ten sam krąg — w urzędzie nie
     może powstać stosunek podległości służbowej (także pośredniej)
+  □ Uczelnie (art. 118 Prawa o szkolnictwie wyższym i nauce, t.j. Dz.U. 2026 poz. 1362): bez bezpośredniej podległości
+    między małżonkami, osobami we wspólnym gospodarstwie domowym, krewnymi, powinowatymi do 2. stopnia oraz w stosunku
+    przysposobienia, opieki lub kurateli; nie dotyczy rektorów
+  □ Urzędy państwowe poza służbą cywilną (art. 9 ustawy o pracownikach urzędów państwowych, t.j. Dz.U. 2025 poz. 1459):
+    małżonkowie, krewni do 2. stopnia i powinowaci 1. stopnia nie mogą pracować w jednym urzędzie przy podległości służbowej
   □ Zajęcia dodatkowe: art. 30 ustawy o pracownikach samorządowych (stanowiska urzędnicze, w tym kierownicze: zakaz zajęć wywołujących
     podejrzenie o stronniczość lub interesowność; naruszenie → niezwłoczne rozwiązanie
     stosunku pracy), art. 80 ustawy o służbie cywilnej (pisemna zgoda dyrektora generalnego)
@@ -114,8 +119,8 @@ wagi przywiązywanej do uczciwości.
 ```
 □ MECHANIZMY KONTROLI I AUDYTÓW — monitorowanie procesów zatrudniania/
   awansów przez NIEZALEŻNE jednostki lub zewnętrzne audyty
-□ OGRANICZENIE NADZORU nad członkami rodziny — w samorządzie i służbie cywilnej to zakaz
-  USTAWOWY (sekcja 1); w pozostałych podmiotach — polityka wewnętrzna
+□ OGRANICZENIE NADZORU nad członkami rodziny — w samorządzie, służbie cywilnej, uczelniach i urzędach
+  państwowych to zakaz USTAWOWY (sekcja 1); w pozostałych podmiotach — polityka wewnętrzna (sprawdź przepisy odrębne)
 □ KANAŁY DLA SYGNALISTÓW — bezpieczne, anonimowe kanały zgłaszania
   przypadków nepotyzmu bez obawy o represje — bezpośrednie powiązanie z
   `mod-ustawa-sygnalisci.md` (DR-05/DR-15) i `mod-KP-naduzycia-
@@ -169,7 +174,7 @@ zależy od tego, KTO ponosi ryzyko decyzji kadrowej:
   dział kadr + bezpośredni przełożony, nie jednoosobowo)?
 □ Czy istnieje BEZPOŚREDNIA relacja podległości służbowej między
   krewnymi? Jeśli TAK — rozważ przeniesienie jednej z osób na inne
-  stanowisko; w samorządzie i służbie cywilnej podległość jest ZAKAZANA ustawą (sekcja 1)
+  stanowisko; w samorządzie, służbie cywilnej, uczelniach i urzędach państwowych podległość jest ZAKAZANA ustawą (sekcja 1)
 □ Czy wynagrodzenie/zakres obowiązków krewnego jest PROPORCJONALNY do
   analogicznych stanowisk zajmowanych przez osoby niepowiązane?
 □ Czy istnieje bezpieczny kanał zgłaszania podejrzeń nepotyzmu (ochrona

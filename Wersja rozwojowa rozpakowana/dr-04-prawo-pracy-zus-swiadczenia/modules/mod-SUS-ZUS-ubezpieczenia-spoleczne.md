@@ -24,7 +24,7 @@
 | **L4 z jednego tytułu (praca u drugiego płatnika)** | **OGŁOSZONY — wchodzi 01.01.2027** — art. 17 ust. 1d–1e i art. 9 ust. 4 ustawy zasiłkowej. ⛔ Tekst jest JUŻ w t.j. 2026/854 z przypisem „wejdzie w życie z dniem 1 stycznia 2027 r." — NIE stosować do zwolnień przed tą datą | Dz.U. 2026 poz. 26, art. 13 pkt 1 i 2 lit. b, art. 43 pkt 3 ✅ [VER: api.sejm.gov.pl/eli DU/2026/854 text.pdf, przypis 7, 2026-09-22] |
 | **"Wakacje składkowe" JDG** (KOREKTA 2026-12-16: brak wskazania reformy) | **OBOWIĄZUJE od 1.11.2024** — zwolnienie z opłacenia składek emerytalnej, rentowych i wypadkowej (oraz dobrowolnej chorobowej przy spełnieniu ust. 3) za 1 wskazany miesiąc w roku; warunki: ≤10 ubezpieczonych w miesiącu poprzedzającym wniosek, przychód ≤ równowartość 2 mln euro (w co najmniej jednym z 2 lat), brak pracy na rzecz byłego pracodawcy, podleganie ubezpieczeniom z działalności; pomoc de minimis (art. 17b ust. 2); wniosek w miesiącu poprzedzającym (art. 36d ust. 1); podstawa = najniższa (art. 18d) | Dz.U. 2024 poz. 863 — art. 17a–17b, 18d, 36d–36e SUS (t.j. 2026/1474) |
 | **Emerytury czerwcowe 2009–2019** | **PRZELICZONE Z URZĘDU** przez ZUS, zakończone marzec 2026; średnia podwyżka ~163 zł/mies., wyrównanie od 01.01.2026 | Dz.U. 2025 poz. 1169 |
-| **Wyrok TK SK 140/20 z 4.06.2024** | ZUS odmawia przeliczenia (wyrok niepublikowany w Dz.U.) → sądy masowo nakazują przeliczenie | — |
+| **Wyrok TK SK 140/20 z 4.06.2024** | ZUS odmawia przeliczenia (wyrok niepublikowany w Dz.U.) → orzecznictwo SO ROZBIEŻNE (niżej, sekcja o SK 140/20) | — |
 
 ---
 
@@ -141,7 +141,8 @@ Emerytura = Podstawa obliczenia ÷ Średnie dalsze trwanie życia (tablice GUS)
 Podstawa obliczenia:
   + Zwaloryzowane składki na koncie ZUS (od 1999 r.)
   + Zwaloryzowany kapitał początkowy (za okresy przed 1999 r.)
-  + Środki z OFE (po przekształceniu)
+  + Środki zewidencjonowane na subkoncie w ZUS (art. 40a ustawy o SUS)
+  − Suma pobranych wcześniejszych emerytur (art. 25 ust. 1b; zob. wyrok TK SK 140/20 niżej)
 ```
 
 ### Typowe przyczyny zaniżonej emerytury
@@ -170,7 +171,9 @@ Kogo dotyczy:
 Status: ZUS odmawia (wyrok TK niepublikowany w Dz.U.)
 Tryb: wniosek o wznowienie postępowania (art. 190 ust. 4 Konstytucji)
       lub odwołanie od decyzji odmownej do SO
-      sądy masowo zasądzają przeliczenie — weryfikuj aktualną linię SN
+      ⚠️ wyroki SO są ROZBIEŻNE i zależą od stanu faktycznego: przeliczenie — IV U 1074/24 (SO Toruń, 17.12.2024),
+      VI U 1784/24 (SO Szczecin, 10.01.2025); oddalenie — III U 368/24 (SO Łomża, 31.10.2024), VI U 1627/24
+      (SO Bydgoszcz, 5.12.2024) — sentencje odczytane w SAOS; aktualną linię SA i SN sprawdź przed oceną szans
 ```
 
 ---
@@ -288,7 +291,7 @@ web_search: "renta niezdolność do pracy biegły sądowy orzecznictwo SN sn.pl"
 ## ŹRÓDŁA ONLINE
 
 - Ustawa SUS: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001474
-- Ustawa FUS: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001749
+- Ustawa FUS: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001533
 - ZUS (wnioski): https://www.zus.pl
 - SN (orzeczenia): https://www.sn.pl
 
@@ -310,6 +313,10 @@ Przesłanka 2: Wymagany staż ubezpieczeniowy
   22–25 lat:      3 lata
   25–30 lat:      4 lata
   Powyżej 30 lat: 5 lat w ostatnim 10-leciu przed wnioskiem lub niezdolnością
+  ⚠️ WYJĄTKI (art. 58): 10-lecia nie stosuje się przy okresie SKŁADKOWYM ≥ 25 lat (kobieta) / ≥ 30 lat
+     (mężczyzna) i CAŁKOWITEJ niezdolności (ust. 4); krótszy staż wystarcza, gdy zgłoszenie do ubezpieczenia
+     nastąpiło przed 18. r.ż. albo w 6 miesięcy po ukończeniu szkoły, a do niezdolności nie było przerw
+     dłuższych niż 6 miesięcy (ust. 3)
 
 Przesłanka 3: Niezdolność powstała w OKRESIE SKŁADKOWYM / NIESKŁADKOWYM
               lub w ciągu 18 miesięcy po ich ustaniu
@@ -382,8 +389,8 @@ REKOMENDACJA: □ Odwołanie do sądu  □ Wniosek o przeliczenie  □ Biegły l
 □ UPRAWNIONY: WYŁĄCZNIE przedsiębiorca, we WŁASNEJ sprawie
 □ OPŁATA: 40 zł za KAŻDY stan faktyczny/zdarzenie przyszłe, płatne w
   7 dni od złożenia
-□ WŁAŚCIWOŚĆ SZCZEGÓLNA: WYŁĄCZNIE 2 oddziały ZUS w Polsce — GDAŃSK i
-  LUBLIN (wg lokalizacji działalności, sprawdź wyszukiwarkę PRZED
+□ WŁAŚCIWOŚĆ SZCZEGÓLNA: oddział ZUS wskazany przez Zakład (praktyka: GDAŃSK i
+  LUBLIN — nie wynika z ustawy, sprawdź na zus.pl PRZED
   złożeniem)
 □ TERMIN: 30 dni od wpływu KOMPLETNEGO i OPŁACONEGO wniosku
 □ ⭐ MILCZĄCA ZGODA: brak wydania w terminie = UZNAJE SIĘ za wydaną

@@ -55,7 +55,8 @@ narasta miesięcznie).
 
 **Urlop u KOLEJNEGO pracodawcy** (w tym samym roku): ustala się
 PROPORCJONALNIE do okresu pozostałego do końca roku (albo okresu zatrudnienia, gdy
-krótszy) — art. 155¹ §1 pkt 2; niepełny dzień zaokrągla się w górę (art. 155³).
+krótszy) — art. 155¹ §1 pkt 2; gdy u poprzedniego pracodawcy wykorzystano więcej niż wymiar proporcjonalny —
+odpowiednio mniej (art. 155¹ §2); niepełny dzień zaokrągla się w górę (art. 155³).
 
 ---
 

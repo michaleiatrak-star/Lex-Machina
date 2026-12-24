@@ -77,7 +77,8 @@ strukturze, kompetencjach i uprawnieniach kontrolnych.
 
 ## 3. UPRAWNIENIA KONTROLNE INSPEKTORA — CO MOŻE ZROBIĆ PRZY KONTROLI
 
-✅ **ZWERYFIKOWANE (2026-08-19, F-42)** — pełny katalog z art. 9
+✅ **ZWERYFIKOWANE (2026-08-19, F-42)** — główne uprawnienia z art. 9, 10b i 12 (nie
+pełny katalog: poza nimi m.in. żądanie dokumentów, w tym finansowych — art. 9)
 ustawy o Inspekcji Ochrony Środowiska (Dz.U. 2024 poz. 425 t.j.):
 
 ```
@@ -106,7 +107,8 @@ Inspektor IOŚ przy wykonywaniu kontroli jest UPRAWNIONY do:
   7) NAKŁADANIA GRZYWIEN w postępowaniu mandatowym za wykroczenia
   8) dokonywania OGLĘDZIN pomieszczeń i innych miejsc — TYLKO art. 10b
   9) zatrzymywania lub przeszukiwania POJAZDÓW przewożących towary +
-     kontroli dokumentów przewozowych — TYLKO art. 10b
+     kontroli dokumentów przewozowych — TYLKO art. 10b i tylko gdy
+     zachodzi podejrzenie przewożenia ODPADÓW
   10) żądania od kierownika zakładu przeprowadzenia POSTĘPOWANIA
       SŁUŻBOWEGO przeciw osobom winnym uchybień + informacji o wynikach
       (uprawnienie WIOŚ — art. 12 ust. 3)
@@ -155,16 +157,17 @@ oficjalna strona WIOŚ), okieminspektora.pl.
   uchylenie w 7 dni od uprawomocnienia (art. 101 § 1 KPW, wąskie przesłanki)
 □ ODWOŁANIE od decyzji WIOŚ → do GŁÓWNEGO INSPEKTORA OCHRONY
   ŚRODOWISKA (GIOŚ, II INSTANCJA)
-□ ⭐ W STRUKTURZE GIOŚ funkcjonuje DEPARTAMENT INSPEKCJI, który PEŁNI
-  ROLĘ organu DRUGIEJ INSTANCJI w sprawach rozstrzyganych przez WIOŚ —
-  W SZCZEGÓLNOŚCI w sprawach dotyczących EMISJI GAZÓW i PYŁÓW do
+□ ⭐ W STRUKTURZE GIOŚ funkcjonuje DEPARTAMENT INSPEKCJI, który obsługuje
+  odwołania od decyzji WIOŚ (organem II instancji jest GIOŚ, nie
+  departament) — W SZCZEGÓLNOŚCI w sprawach dotyczących EMISJI GAZÓW i PYŁÓW do
   powietrza
 □ Po wyczerpaniu II instancji — SKARGA do WSA (sądowa kontrola
   administracyjna)
 □ Pełna ścieżka (już opisana w `mod-POS-prawo-ochrony-srodowiska.md`,
   BEZ duplikacji tutaj): zawiadomienie do WIOŚ/RDOŚ → kontrola WIOŚ →
   odwołanie do GIOŚ → skarga do WSA → RÓWNOLEGLE możliwe roszczenie
-  CYWILNE (art. 415 KC + ustawa o szkodach w środowisku)
+  CYWILNE (art. 322–327 POŚ w zw. z KC, m.in. art. 415 i 435 KC); ustawa o
+  szkodach w środowisku nie daje odszkodowania poszkodowanemu
 ```
 
 ---

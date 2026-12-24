@@ -47,7 +47,8 @@ UŁATWIENIE LOKALIZACYJNE (§ 20 WT 2002 od 1.08.2024, obecnie § 17
   nowych WT): MAKSYMALNA liczba miejsc
   MOGĄCYCH korzystać z UŁATWIENIA lokalizacyjnego (patrz niżej) —
   **6%** ogólnej liczby wymaganych stanowisk, ALE NIE MNIEJ niż **1**
-  — przy niepełnym wyniku obliczeń: ZAOKRĄGLENIE W GÓRĘ
+  — przepis nie przewiduje zaokrąglania w górę: to limit, którego nie
+  wolno przekroczyć
   ⭐ WYJAŚNIENIE MECHANIZMU: przed 2024 r. miejsca DLA
   niepełnosprawnych mogły być lokalizowane BLISKO OKIEN budynków BEZ
   ograniczeń odległościowych (w przeciwieństwie do zwykłych miejsc
@@ -162,6 +163,13 @@ DWA ODRĘBNE MECHANIZMY PRAWNE, ZALEŻNIE OD ETAPU INWESTYCJI:
   częściach wspólnych. ⚠️ Projekt NIE precyzuje jeszcze DOKŁADNYCH
   granic pojęcia "zmiana przeznaczenia" — SPRAWDŹ status legislacyjny
   na ISAP/Sejm przed poleganiem na tym mechanizmie w konkretnej sprawie
+  ⚠️ ODRĘBNIE — NAJEM KRÓTKOTERMINOWY: ustawa z druku sejmowego 2865
+  (zmiana ustawy o usługach hotelarskich) jest UCHWALONA i podpisana
+  11.12.2026, na 24.12.2026 jeszcze nieogłoszona w Dz.U. Według tekstu po
+  III czytaniu (przed poprawkami Senatu) wspólnota lub spółdzielnia może
+  UCHWAŁĄ ZAKAZAĆ świadczenia usług hotelarskich w lokalach — od
+  1.01.2028; zakaz nie obejmuje sklepów, gabinetów ani kancelarii.
+  Brzmienie i daty sprawdź po ogłoszeniu
 
 MECHANIZM RYZYKA DLA KUPUJĄCEGO MIESZKANIE NA WYŻSZYM PIĘTRZE:
   □ Na etapie ZAKUPU (umowa deweloperska): kupujący WIDZI w
@@ -180,6 +188,10 @@ MECHANIZM RYZYKA DLA KUPUJĄCEGO MIESZKANIE NA WYŻSZYM PIĘTRZE:
     sąsiedniego lokalu na sklep po fakcie" — TO ODRĘBNE zagadnienie
     prawne, wymagające INDYWIDUALNEJ analizy czy naruszono KONKRETNE
     zapewnienia z umowy deweloperskiej
+  □ ODSTĄPIENIE (art. 43 ust. 1 pkt 1–5 i ust. 2 ustawy deweloperskiej, t.j.
+    Dz.U. 2026 poz. 880): m.in. gdy umowa jest niezgodna z prospektem
+    lub prospekt nie zawiera wymaganych albo prawdziwych danych — **30 DNI**
+    od zawarcia umowy → DR-02 `mod-ustawa-deweloperska.md`
   □ PRAKTYCZNA obrona: PISMO do organu administracji architektoniczno-
     -budowlanej z argumentami za wniesieniem przez NIEGO sprzeciwu
     (jeśli sąsiad/wspólnota dowie się O ZGŁOSZENIU w porę — 30 dni od
@@ -196,6 +208,11 @@ MECHANIZM RYZYKA DLA KUPUJĄCEGO MIESZKANIE NA WYŻSZYM PIĘTRZE:
   rezygnuje: w UMOWIE PRZENIESIENIA WŁASNOŚCI umieszczana jest
   KLAUZULA O ZRZECZENIU SIĘ ROSZCZEŃ, którą klienci PODPISUJĄ, MYLNIE
   sądząc że akt notarialny NIE MOŻE zawierać niekorzystnych zapisów
+  OCHRONA (ustawa deweloperska): przy opóźnieniu nabywca wyznacza
+  **120-DNIOWY** termin na przeniesienie własności, a po jego upływie może
+  odstąpić i ZACHOWUJE karę umowną za opóźnienie (art. 43 ust. 3);
+  postanowienia umów objętych ustawą mniej korzystne niż ustawa są
+  NIEWAŻNE (art. 42)
 
 Potwierdzone w 7+ zgodnych źródłach 2018-2026 (money.pl [BARDZO
 ŚWIEŻE], rp.pl, poradnikprzedsiebiorcy.pl — orzecznictwo NSA,
