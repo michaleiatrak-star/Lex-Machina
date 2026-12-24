@@ -1,5 +1,6 @@
 # CHANGELOG — dr-05-prawo-administracyjne-sadowoadministracyjne
 
+- 3.77 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 3.76 (2026-12-24): Wiersz aktu: ustawa o skardze na przewlekłość (2023/1725)
 
 - 3.76 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)

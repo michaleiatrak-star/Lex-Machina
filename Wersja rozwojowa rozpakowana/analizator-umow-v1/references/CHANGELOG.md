@@ -1,5 +1,6 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.69 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 1.68 (2026-12-22): Porządki licencyjne: NOTICE (własna adaptacja commercial-legal-pl, ustalenia o API z prawo-pl-eli), teksty licencji Apache-2.0 i MIT, uzupełniona atrybucja
 - 1.67 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
 - 1.66 (2026-12-20): AKTUALNOŚĆ: rejestr zmian prawa 2023–2026 dla umów (praca, B2B, B2C i nieruchomości, IT/IP; ELI 2026-12-20), terminologia stara → obecna, korekta przesłanek użytkownika, zakaz orzeczeń z pamięci — JUR:umowy-aktualnosc

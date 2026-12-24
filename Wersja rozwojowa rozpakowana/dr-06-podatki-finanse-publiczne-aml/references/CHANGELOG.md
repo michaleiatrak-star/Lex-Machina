@@ -1,5 +1,6 @@
 # CHANGELOG — dr-06-podatki-finanse-publiczne-aml
 
+- 3.99.60 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 3.99.59 (2026-12-24): 2026/1762 przeczytana dla modułów podatkowych; wiersz Prawa dewizowego (zmiana od 2027-01-11)
 
 - 3.99.59 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)

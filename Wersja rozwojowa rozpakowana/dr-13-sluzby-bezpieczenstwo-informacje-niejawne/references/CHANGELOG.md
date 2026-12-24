@@ -1,5 +1,6 @@
 # CHANGELOG — dr-13-sluzby-bezpieczenstwo-informacje-niejawne
 
+- 3.54 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 3.53 (2026-12-24): Ustawa o SOP: t.j. 2026/1761 (tekst z ELI, test różnicowy z 2025/34)
 
 - 3.53 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
