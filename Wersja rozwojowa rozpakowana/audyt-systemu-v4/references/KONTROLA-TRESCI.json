@@ -20704,7 +20704,7 @@
    "wartosci": 6
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KPK-wspolpraca-miedzynarodowa-karna.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/633": [
      "20",
@@ -20796,7 +20796,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "dfa1a4e16e2b",
+   "sha": "9f8c8bb82ef5",
    "wartosci": 4
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KPW-kodeks-postepowania-w-sprawach-o-wykroczenia.md": {
@@ -20924,7 +20924,7 @@
    "wartosci": 5
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-KPW-framework-szczegolowy.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1336": [
      "1",
@@ -21199,7 +21199,7 @@
    },
    "otwarte": 0,
    "porownane": 18,
-   "sha": "f63351b9d9b3",
+   "sha": "f37d3e5acc2c",
    "wartosci": 70
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art1-48-czesc-ogolna.md": {
@@ -22546,7 +22546,7 @@
    "wartosci": 57
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-PRD-prawo-jazdy-punkty-karne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1251": [
      "135",
@@ -22814,7 +22814,7 @@
    },
    "otwarte": 0,
    "porownane": 18,
-   "sha": "56eea690e8f3",
+   "sha": "8e3a9baba87a",
    "wartosci": 64
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-czynny-zal-KK-KKS-samooskarzenie.md": {
@@ -23647,12 +23647,13 @@
    "wartosci": 16
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-podmiana-czesci-naprawa-oszustwo.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1342": [
      "284",
      "286",
      "37a",
+     "43a",
      "46"
     ]
    },
@@ -23686,7 +23687,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "f3dfa01eabbd",
+   "sha": "7db820f2d49c",
    "wartosci": 18
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-poreczenie-majatkowe-kaucja-karna.md": {
@@ -24139,8 +24140,17 @@
    "wartosci": 11
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-swiadek-koronny-duzy-maly.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
+    "DU/2016/1197": [
+     "1",
+     "10",
+     "11",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
     "DU/2025/633": [
      "1",
      "10",
@@ -24231,7 +24241,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "d4cf491f1de2",
+   "sha": "16c54bae4f25",
    "wartosci": 8
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-tajemnica-zawodowa-poufnosc.md": {

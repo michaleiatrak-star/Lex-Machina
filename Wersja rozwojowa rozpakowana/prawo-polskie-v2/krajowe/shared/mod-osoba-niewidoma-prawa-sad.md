@@ -61,11 +61,11 @@ KRYTERIA KWALIFIKACJI do stopni niepełnosprawności (§ 32 ust. 1 pkt 4 rozp.):
        po wyrównaniu wady wzroku szkłami korekcyjnymi, LUB
     b) ograniczenia pola widzenia do przestrzeni ≤ 30 stopni
 
-STOPNIE wg PZN i VademecumKadrowego.pl (wykładnia rozporządzenia):
+STOPNIE wg PZN i VademecumKadrowego.pl (PRAKTYKA — progów 0,05 / 0,1 / 20°
+ani definicji „niewidomego” § 32 rozporządzenia nie zawiera; nie powołuj ich jako przepisu):
 
-  ZNACZNY stopień + 04-O = "osoba niewidoma" w rozumieniu prawa polskiego:
+  ZNACZNY stopień + 04-O = "osoba niewidoma" (w praktyce):
     ostrość wzroku 0–0,05 (5/50 lub gorzej) LUB pole widzenia ≤ 20 stopni
-    → "Niewidomy" w znaczeniu prawnym = znaczny stopień z 04-O
     → Osoba widząca z 5 m to, co osoba pełnowidząca widzi z 50 m
 
   UMIARKOWANY stopień + 04-O = "słabowidząca":
@@ -78,7 +78,7 @@ STOPNIE wg PZN i VademecumKadrowego.pl (wykładnia rozporządzenia):
   PRAWIE NIEWIDOMA (definicja funkcjonalna — nie prawna):
     ostrość ≤ 0,1 LUB pole ≤ 20 stopni niezależnie od ostrości
 
-WERYFIKUJ AKTUALNIE: ELI (RZĄD 1) → rozp. MGPiPS 15.07.2003
+WERYFIKUJ AKTUALNIE: ELI (RZĄD 1) → rozp. MGPiPS 15.07.2003, t.j. Dz.U. 2026 poz. 677
   → web_search: "§ 32 rozporządzenie orzekanie niepełnosprawności
     stopień wzrok 04-O aktualny tekst 2025 2026"
 ```

@@ -98,7 +98,7 @@ STAN OBECNY (do czasu nowelizacji KC — weryfikuj!):
 UBEZWŁASNOWOLNIENIE CAŁKOWITE (art. 13 KC):
   Przesłanki ŁĄCZNIE:
   → Osoba ukończyła 13 lat
-  → Wskutek choroby psychicznej, NIEDOROZWOŁU UMYSŁOWEGO lub innego
+  → Wskutek choroby psychicznej, NIEDOROZWOJU UMYSŁOWEGO lub innego
     rodzaju zaburzeń psychicznych (pijaństwo, narkomania)
   → NIE JEST W STANIE KIEROWAĆ SWOIM POSTĘPOWANIEM
 

@@ -149,6 +149,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | DU/1999/931 | — (+6 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2001/1149 | — (+2 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2016/325 | — | — | 1 |
+| DU/2016/1197 | — | — | 1 |
 | DU/2023/123 | — | — | 1 |
 | DU/2023/1331 | DU/2026/1746 (od 2026-12-26) | — | 1 |
 | DU/2023/1939 | DU/2026/1004 (od 2026-08-27) | — | 2 |

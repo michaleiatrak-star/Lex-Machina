@@ -46,13 +46,13 @@ STOPIEŃ ZNACZNY (dawna I grupa):
     stałej lub długotrwałej opieki i pomocy z powodu niezdolności do samodzielnej egzystencji
     (art. 4 ust. 1 ustawy o rehabilitacji — warunki łączne)
   → Typowo: całkowita ślepota lub ostrość wzroku ≤ 0,05 w lepszym oku (z korekcją)
-    lub pole widzenia ≤ 20°
+    lub pole widzenia ≤ 20° [praktyka; progi NIE wynikają z rozp. Dz.U. 2026 poz. 677: § 32 podaje tylko 0,3 i 30°]
   → Pełny katalog uprawnień (karta parkingowa, ulgi, świadczenia)
 
 STOPIEŃ UMIARKOWANY (dawna II grupa):
   → Osoba niezdolna do pracy lub wymagająca warunków pracy chronionej
   → LUB wymagająca czasowej pomocy innych w pełnieniu ról społecznych
-  → Typowo: ostrość wzroku 0,05–0,1 lub ograniczone pole widzenia 20°–30°
+  → Typowo: ostrość wzroku 0,05–0,1 lub ograniczone pole widzenia 20°–30° [praktyka, jw.]
   → Karta parkingowa: TYLKO gdy 04-O + "znacznie ograniczone możliwości samodzielnego poruszania się"
   → Ulga komunikacyjna: 37% na przejazdy PKP/PKS (Dz.U. — weryfikuj aktualne)
 
