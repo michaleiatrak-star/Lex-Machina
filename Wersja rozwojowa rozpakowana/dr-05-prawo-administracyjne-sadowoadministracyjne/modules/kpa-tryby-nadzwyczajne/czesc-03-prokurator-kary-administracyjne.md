@@ -1,7 +1,7 @@
 # KPA — część 3: udział prokuratora, kary administracyjne
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy i progi porównane z t.j.).
 
 > Część modułu `mod-KPA-tryby-nadzwyczajne-i-strategia.md` (podział
@@ -46,7 +46,7 @@ nieobecne
     własnej WINY nie brała udziału W postępowaniu (art. 145 §1
     pkt 4) — wniesienie SPRZECIWU wymaga ZGODY strony
   → ⭐⭐⭐ WAŻNE orzecznictwo (wyrok NSA Z 23.05.2017, sygn. I OSK
-    2133/15; potwierdzone wtórnie: rp.pl, 2026-12-23; CBOSA niedostępna): prokurator NIE jest UPRAWNIONY do wniesienia
+    2133/15; pełny tekst: anylawyer.com, 2026-12-24): prokurator NIE jest UPRAWNIONY do wniesienia
     sprzeciwu OD postanowienia — sprzeciw PROKURATORA może
     DOTYCZYĆ TYLKO decyzji (⭐ powiązanie Z rozróżnieniem decyzja
     vs postanowienie, mod-KPA-decyzja-i-odwolanie.md)
@@ -74,7 +74,7 @@ tekst art. 182-189 (e-prawnik.pl [×2], lexlege.pl, arslege.pl,
 przepisy.gofin.pl), rp.pl [Z cytowanym wyrokiem NSA
 z 23.05.2017, I OSK 2133/15: sprzeciw prokuratora dotyczy tylko decyzji,
 nie postanowień; tak też artykuł w Repozytorium UWr, który wskazuje
-odmienne wyroki WSA; tekstu wyroku nie odczytano 2026-12-23],
+odmienne wyroki WSA; pełny tekst wyroku odczytano 2026-12-24],
 infor.pl [Z omówieniem statusu "podmiotu na prawach strony"],
 edukacjaprawnicza.pl, adwokat-sewielski.pl, gov.pl [Rząd 1,
 materiał szkoleniowy].

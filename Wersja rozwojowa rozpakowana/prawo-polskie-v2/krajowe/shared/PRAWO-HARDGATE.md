@@ -358,6 +358,9 @@ KROK 4: Sprawdź datę "stan na dzień" — czy obowiązuje w dacie zdarzenia?
   zdarzenia z 2024 r. i opisano starym t.j.):
   - przepis materialny rozstrzygający zdarzenie → brzmienie z dnia TEGO zdarzenia;
     kilka zdarzeń w różnych datach → osobna data dla każdego;
+    ⛔ WYJĄTEK — czyn zabroniony: porównaj brzmienie z dnia czynu i z dnia orzekania; stosuje się ustawę
+    nową, chyba że poprzednia jest względniejsza dla sprawcy (art. 4 § 1 KK; tak samo art. 2 KW i art. 2
+    KKS; administracyjna kara pieniężna: art. 189c KPA);
   - przepis procesowy o czynności dokonywanej teraz (KPC, KPK, KPA, PPSA, KPW, procedura
     KKS; terminy, forma i treść pisma, wnioski dowodowe, właściwość) → brzmienie z dnia
     czynności (aktualne), chyba że przepisy przejściowe ustawy zmieniającej stanowią

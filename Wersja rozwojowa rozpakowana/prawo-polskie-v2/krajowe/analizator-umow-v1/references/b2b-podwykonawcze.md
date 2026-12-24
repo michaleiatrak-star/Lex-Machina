@@ -74,6 +74,9 @@ BEZ POŚREDNICTWA sądu. Kluczowe dla OCENY RYZYKA w tym module:
     inspektora usunięcia nieprawidłowości — czyli podmiot DOSTAJE
     najpierw szansę na dobrowolną korektę (patrz G.1B niżej — jak
     faktycznie skorygować, nie deklaratywnie)
+  □ OKNO 12 MIESIĘCY (do 8.07.2027): kto dobrowolnie zawrze umowę o pracę z osobą zatrudnioną przed
+    8.07.2026 na umowie cywilnoprawnej, nie odpowiada z art. 281 § 1 pkt 1 KP (art. 16 ustawy z Dz.U.
+    2026 poz. 473) — dotyczy tylko tej odpowiedzialności, nie zaległych składek ani roszczeń
   □ TO OZNACZA: raport z tego testu, przy wyniku 5-8 cech, MUSI teraz
     informować klienta o RYZYKU ADMINISTRACYJNYM (szybszym, bez etapu
     sądowego) obok dotychczasowego ryzyka sądowego/ZUS-owego
@@ -434,6 +437,8 @@ PROBLEM: "Wykonawca przenosi na Zamawiającego wszelkie majątkowe prawa autorsk
           → brak wynagrodzenia za przeniesienie → art. 43 PrAut: jeśli z umowy nie wynika
             nieodpłatność, twórcy należy się wynagrodzenie "godziwe i odpowiednie" (ust. 1–2);
             art. 43 nie stosuje się do programów komputerowych (art. 77 ust. 1 PrAut)
+          → umowa bez formy pisemnej (np. mailem) → przeniesienie praw NIEWAŻNE (art. 53 PrAut);
+            ta sama forma dla licencji wyłącznej (art. 67 ust. 5)
 
 WERYFIKUJ: ELI (RZĄD 1) → ustawa z 4.02.1994 o prawie autorskim → art. 41, 43, 45, 65
 
@@ -575,6 +580,7 @@ PROBLEM: "Zamawiający może rozwiązać Umowę ze skutkiem natychmiastowym
 
 WERYFIKUJ: ELI (RZĄD 1) → KC → art. 746 (umowa zlecenia) lub art. 644 (dzieło)
            Czy klauzula nie wyłącza prawa do wynagrodzenia za częściowe wykonanie?
+           Wypowiedzenia zlecenia z WAŻNYCH POWODÓW nie można się z góry zrzec (art. 746 § 3 KC)
 
 REKOMENDACJA:
   „§X. Zamawiający może rozwiązać Umowę ze skutkiem natychmiastowym wyłącznie

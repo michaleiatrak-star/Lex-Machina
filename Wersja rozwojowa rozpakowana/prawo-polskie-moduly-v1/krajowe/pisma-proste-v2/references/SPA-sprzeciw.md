@@ -64,7 +64,8 @@ doręczonego pozwanemu w dniu [data doręczenia].
 1. Zaskarżam nakaz zapłaty w całości [ewentualnie: w części — wskazać jakiej].
 2. Oddalenie powództwa w całości [ewentualnie: w zaskarżonej części]
    [w EPU pominąć — sąd umarza postępowanie, art. 505³⁶ KPC].
-3. Zasądzenie od powoda na rzecz pozwanego kosztów postępowania
+3. [w EPU pominąć — przy umorzeniu każda strona ponosi swoje koszty,
+   art. 505³⁷ § 1 KPC] Zasądzenie od powoda na rzecz pozwanego kosztów postępowania
    według norm przepisanych.
 
                        UZASADNIENIE

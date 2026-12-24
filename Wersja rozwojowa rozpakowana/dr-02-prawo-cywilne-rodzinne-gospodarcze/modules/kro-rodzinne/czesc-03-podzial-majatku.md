@@ -30,6 +30,9 @@ Majątek osobisty (art. 33 KRO — weryfikuj w ELI (RZĄD 1)):
   + prawa niezbywalne
 
 Termin na podział: brak — można żądać w każdym czasie po ustaniu wspólności
+  ⚠️ W TEJ SAMEJ sprawie zgłoś: nierówne udziały (art. 43 § 2 KRO) i zwrot wydatków/nakładów
+    (art. 45 KRO) — art. 567 § 1 KPC; po prawomocnym podziale nie można ich już dochodzić
+    (art. 618 § 3 w zw. z art. 688 i 567 § 3 KPC)
   ⚠️ Nieruchomości → podział w formie aktu notarialnego lub przez sąd
 ```
 
@@ -107,7 +110,8 @@ podział majątku
   Generalnego KOWR na nabycie NIE jest potrzebna przy zniesieniu współwłasności, podziale majątku
   wspólnego po ustaniu małżeństwa i dziale spadku (art. 2a ust. 3 pkt 10 UKUR); sprawdź natomiast
   obowiązek prowadzenia gospodarstwa i zakaz zbycia lub oddania w posiadanie przez 5 lat
-  (art. 2b UKUR, z wyjątkami) oraz uprawnienie KOWR do nabycia (art. 4 UKUR, z wyjątkami)
+  (art. 2b UKUR; nie dotyczy nabycia z podziału majątku, gdy nieruchomość była w majątku wspólnym
+  co najmniej 5 lat przed nabyciem — ust. 4 pkt 6) oraz uprawnienie KOWR do nabycia (art. 4 UKUR, z wyjątkami)
 
 ⭐ BRAK PRZEDAWNIENIA: roszczenie O zniesienie współwłasności NIE
   ulega PRZEDAWNIENIU — analogicznie WNIOSEK o podział MAJĄTKU

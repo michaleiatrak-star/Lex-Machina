@@ -133,7 +133,7 @@ Nie mają obowiązku uiszczenia **kosztów sądowych** (opłaty + wydatki):
 | 1 | strona dochodząca **ustalenia ojcostwa lub macierzyństwa** oraz roszczeń z tym związanych |
 | 2 | strona dochodząca **roszczeń alimentacyjnych** oraz pozwana w sprawie o **obniżenie** alimentów |
 | 3 | strona wnosząca o **uznanie postanowień umownych za niedozwolone** |
-| 4 | **pracownik** wnoszący powództwo lub wniosek (z zastrzeżeniem art. 35 ust. 1 zd. 2) albo strona wnosząca **odwołanie do sądu pracy i ubezpieczeń społecznych** |
+| 4 | **pracownik** wnoszący powództwo lub wniosek (z zastrzeżeniem art. 35 ust. 1 zd. 2) albo strona wnosząca **odwołanie do sądu pracy i ubezpieczeń społecznych**; ⚠️ odwołanie od interpretacji indywidualnej GIP (art. 14b ust. 8 ustawy o PIP) ma opłatę stałą **200 zł** — art. 36a KSCU (od 8.07.2026) |
 | 5 | **kurator** wyznaczony przez sąd orzekający lub opiekuńczy dla danej sprawy |
 | 6 | prokurator, **RPO**, Rzecznik Praw Dziecka, Rzecznik Praw Pacjenta, Rzecznik Finansowy, Rzecznik MŚP |
 | 7, 11 | **powiatowy (miejski) rzecznik konsumentów** — praktyki ograniczające konkurencję i naruszające zbiorowe interesy (pkt 7) oraz ochrona interesów indywidualnych (pkt 11) |

@@ -1,7 +1,7 @@
 # Moduł — KPA: decyzja administracyjna i odwołanie (elementy, procedura, postanowienia, zażalenia)
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -143,7 +143,7 @@ opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
   → ⭐⭐⭐ WAŻNE ograniczenie: uprawnienie TO NIE przysługuje
     organowi ODWOŁAWCZEMU — WYŁĄCZNIE organowi I instancji
     (potwierdzone WYROKIEM WSA Bydgoszcz Z 18.12.2007, sygn.
-    II SA/Bd 449/07; potwierdzone wtórnie: rp.pl, 2026-12-23; CBOSA niedostępna)
+    II SA/Bd 449/07; pełny tekst: anylawyer.com, 2026-12-24)
   → ZWROT akt sprawy organowi I INSTANCJI w NASTĘPSTWIE uchylenia
     decyzji (PRZEZ organ odwoławczy LUB sąd administracyjny) — NIE
     powoduje REAKTYWOWANIA uprawnienia DO autokontroli
@@ -329,6 +329,7 @@ rp.pl [Z cytowanym wyrokiem WSA Warszawa], przepisy.gofin.pl
 
 - **Treść (art. 128):** nie wymaga szczegółowego uzasadnienia — wystarczy niezadowolenie; przepisy szczególne mogą wymagać więcej (sprawdź ustawę materialną: podatkowe, budowlane, środowiskowe). Praktyka (P9): przy sprawach złożonych formułuj zarzuty precyzyjnie, bo wyznaczają kierunek kontroli i przyszłą skargę do WSA.
 - **Droga i termin (art. 129):** do organu odwoławczego za pośrednictwem organu, który wydał decyzję; 14 dni od doręczenia (od ogłoszenia — decyzja ustna). Częsty błąd: złożenie wprost do organu wyższego stopnia (P10) — organ przekazuje pismo (art. 65 § 1 KPA), a podanie wniesione do organu niewłaściwego przed upływem terminu uważa się za wniesione w terminie (art. 65 § 2) — ale przekazanie wydłuża sprawę; wnoś za pośrednictwem organu I instancji i zachowaj dowód nadania (P9). Uchybienie terminu: prośba o przywrócenie w 7 dni od ustania przyczyny z dopełnieniem czynności (art. 58 § 1–2); o przywróceniu terminu do odwołania postanawia ostatecznie organ odwoławczy (art. 59 § 2).
+- **Uzupełnienie decyzji (art. 111):** w 14 dni od doręczenia lub ogłoszenia strona może żądać uzupełnienia rozstrzygnięcia albo pouczenia lub sprostowania pouczenia; organ rozstrzyga postanowieniem i dopiero od jego doręczenia lub ogłoszenia biegnie termin odwołania, powództwa lub skargi (§ 1b i 2).
 - **Autokontrola (art. 132):** organ I instancji może uwzględnić odwołanie w całości, gdy wniosły je wszystkie strony albo pozostałe się zgodziły; inaczej przekazuje akta w 7 dni (art. 133).
 - **Postępowanie wyjaśniające w II instancji (art. 136 § 2–3):** na zgodny wniosek wszystkich stron zawarty w odwołaniu (albo wniosek jednej i zgoda pozostałych w 14 dni od zawiadomienia o odwołaniu) organ odwoławczy przeprowadza je sam zamiast kasacji, chyba że byłoby to nadmiernie utrudnione (§ 4) — rozważ ten wniosek, gdy zależy na czasie.
 - **Rozstrzygnięcia (art. 138):** utrzymanie, uchylenie i orzeczenie co do istoty, umorzenie; kasacja tylko przy naruszeniu procedury i istotnym zakresie do wyjaśnienia (§ 2), z wytycznymi wykładni (§ 2a).

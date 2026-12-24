@@ -157,6 +157,9 @@ KLAUZULE RYZYKOWNE W UMOWACH CYFROWYCH:
 KIEDY PRZYSŁUGUJE:
   □ Umowa zawarta na odległość (internet, telefon, mail)
   □ Umowa zawarta poza lokalem przedsiębiorcy
+  NIE DOTYCZY umów wyłączonych z ustawy (art. 3 i 4 PK), m.in.: poza lokalem do 50 zł, przewóz osób
+    (poza nielicznymi przepisami), imprezy turystyczne, gry hazardowe, automaty, usługi socjalne,
+    nabycie nieruchomości, najem mieszkalny — SPRAWDŹ te listy przed art. 27
 
 TERMIN PODSTAWOWY: 14 dni bez podawania przyczyny
   □ Sprzedaż towaru: od dnia odbioru towaru
@@ -229,7 +232,8 @@ Najczęściej identyfikowane w umowach:
 
 PROCEDURA WERYFIKACJI:
   KROK 1: art. 385¹ §1 KC + art. 385³ KC → przesłanki abuzywności tej klauzuli (podstawa zawsze)
-  KROK 2: uokik.gov.pl → decyzja Prezesa UOKiK (art. 23a–23d ustawy o ochronie konkurencji i konsumentów);
+  KROK 2: uokik.gov.pl → decyzja Prezesa UOKiK (art. 23a–23d ustawy o ochronie konkurencji i konsumentów;
+          prawomocna wiąże tylko wobec TEGO przedsiębiorcy i jego konsumentów z danego wzorca, art. 23d);
           wiąże wobec przedsiębiorcy, którego dotyczy
   KROK 3: rejestr.uokik.gov.pl i wyroki XVII AmC SOKiK (orzeczenia.ms.gov.pl) → analogia; rejestr
           od 18.04.2026 tylko materiał historyczny (art. 9 i 12 ustawy Dz.U. 2015 poz. 1634)
@@ -335,6 +339,7 @@ FORMAT OCENY KLAUZULI (B2C):
 
 *Moduł J8 — Umowy Konsumenckie (B2C)*
 *Podstawa: ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), KC art. 22¹, 385¹–385³*
-*Dyrektywy UE: 93/13/EWG, 2019/771 (SGD — towarowa), 2019/770 (DCD — cyfrowa)*
+*Od 27.09.2027 nowe obowiązki informacyjne w art. 8 i 12 PK (Dz.U. 2026 poz. 1353: m.in. informacja o gwarancji zgodności i trwałości)*
+*Dyrektywy UE: 93/13/EWG, 2019/771 (SGD — towarowa), 2019/770 (DCD — cyfrowa); 2023/2673 — funkcja „odstąp od umowy tutaj” w sprzedaży internetowej, stosowanie od 19.06.2026; w t.j. PK (poz. 1244) brak wdrożenia — SPRAWDŹ stan*
 *Weryfikacja: ELI (RZĄD 1) · uokik.gov.pl (decyzje) · orzeczenia.ms.gov.pl · rejestr.uokik.gov.pl (historyczny)*
 *Wersja: 1.0 (2026-06-03) — weryfikacja online przeprowadzona przy tworzeniu*

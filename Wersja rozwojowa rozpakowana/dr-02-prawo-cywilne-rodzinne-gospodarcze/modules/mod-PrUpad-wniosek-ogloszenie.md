@@ -160,6 +160,10 @@ Brak odpowiedzialności, gdy obowiązek powstał w czasie egzekucji przez zarzą
 
 **Treść wniosku (art. 22) — checklista:**
 ```
+□ FORMA: wyłącznie formularz w KRZ, z podpisem kwalifikowanym, zaufanym lub osobistym
+  (art. 216a ust. 1–1a w zw. z art. 35); pismo papierowe NIE wywołuje skutków, więc nie
+  zachowuje 30 dni z art. 21; wyjątki: art. 216aa (m.in. pracownicy, alimenty, renty), 216ab
+□ opłata stała 1000 zł (art. 74 pkt 1 KSCU) — obok zaliczki z art. 22a
 □ dłużnik: imię i nazwisko / nazwa, PESEL / KRS (brak → inne dane z ust. 4: paszport,
   karta pobytu, zagraniczny rejestr, zagraniczny NIP), firma, miejsce zamieszkania /
   siedziba, adres; reprezentanci i likwidatorzy z PESEL / KRS; przy spółce osobowej —

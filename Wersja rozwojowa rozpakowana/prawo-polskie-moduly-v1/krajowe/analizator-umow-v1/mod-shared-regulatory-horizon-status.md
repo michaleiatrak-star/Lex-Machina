@@ -139,5 +139,5 @@ DOTYCZY: przedsiębiorstwa z UE zatrudniające średnio ponad 5 000 pracowników
   przychody netto w skali światowej ponad 1 500 000 000 EUR (art. 2 ust. 1 lit. a);
   jednostki dominujące najwyższego szczebla grup, które osiągnęły te progi (lit. b); franczyza
   i licencje w Unii: opłaty licencyjne ponad 75 000 000 EUR i przychody ponad 275 000 000 EUR (lit. c);
-  dla przedsiębiorstw z państw trzecich — progi art. 2 ust. 2
+  dla przedsiębiorstw z państw trzecich — progi art. 2 ust. 2; w obu przypadkach warunki muszą być spełnione w dwóch kolejnych latach obrotowych (art. 2 ust. 5)
 ```

@@ -326,7 +326,7 @@ hipotez: "to ten sam podmiot" lub "to inny podmiot". Obie są błędem procesowy
 
 - "Ten sam podmiot" (KRS identyczny) → atak 🔴 gdy KRS faktycznie należy do innej spółki
 - "Inny podmiot" (formalna odrębność) → pomija koncepcję pracodawcy rzeczywistego
-  i art. 23¹ KP, które są kluczem do wygranej
+  (warstwy 1–3); art. 23¹ KP tylko przy faktycznym przejściu zakładu (ZAKAZ-R2)
 
 **Prawidłowa sekwencja:** (1) przyznaj formalną odrębność, (2) zidentyfikuj pracodawcę
 rzeczywistego przez kryteria faktyczne, (3) powołaj orzecznictwo SN.

@@ -1,7 +1,7 @@
 # KPA — część 1: tryby nadzwyczajne, dodatkowe instytucje proceduralne
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 
 > Część modułu `mod-KPA-tryby-nadzwyczajne-i-strategia.md` (podział
@@ -32,6 +32,7 @@ Podstawy (art. 145 §1 KPA):
 Bariera (art. 146 § 1): uchylenie niedopuszczalne po 10 latach (pkt 1–2) albo 5 latach (pozostałe
   podstawy)
 
+Tryb (art. 147): z urzędu lub na żądanie strony; przy pkt 4 i art. 145a–145b TYLKO na żądanie strony
 Termin: 1 miesiąc od dowiedzenia się o podstawie wznowienia, a przy pkt 4 — o DECYZJI (art. 148 KPA)
 Podanie SKŁADA SIĘ do organu, który wydał decyzję w PIERWSZEJ instancji (art. 148 § 1)
 ROZSTRZYGA organ, który wydał decyzję w OSTATNIEJ instancji (art. 150 § 1); gdy przyczyną wznowienia
@@ -54,7 +55,9 @@ LIMITY CZASOWE (nowelizacja — Dz.U. 2021 poz. 1491, w życie 16.09.2021):
   Stwierdzenie nieważności WYŁĄCZONE po 10 latach od doręczenia/ogłoszenia ALBO gdy decyzja
     wywołała nieodwracalne skutki prawne (art. 156 § 2)
                   → stwierdza się tylko wydanie z naruszeniem prawa (art. 158 § 2)
-                  → podstawa roszczenia odszkodowawczego (art. 417¹ § 2 KC)
+                  → podstawa roszczenia odszkodowawczego (art. 417¹ § 2 KC; przy decyzji ostatecznej
+                    sprzed 1.09.2004 — dawny art. 160 KPA, przedawnienie 3 lata od ostateczności
+                    decyzji nadzorczej)
   Po 30 latach → zakaz wszczęcia postępowania nieważnościowego (art. 158 §3 KPA)
 ```
 

@@ -1,7 +1,7 @@
 # mod-UDIP-dostep-informacji-publicznej
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Akt:** UDIP (ustawa o dostępie do informacji publicznej) — t.j. Dz.U. 2022 poz. 902 (zm. 2025/1844 od 2026-07-01 — art. 10).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -36,11 +36,16 @@ Wniosek o udostępnienie informacji publicznej, odmowa udostępnienia (decyzja a
 □ Czy adresat jest podmiotem zobowiązanym (organ władzy publicznej, podmiot
   wykonujący zadania publiczne)?
 □ Czy żądana informacja jest informacją publiczną?
+□ Czy inna ustawa nie określa odmiennego trybu (art. 1 ust. 2 UDIP)? Wtedy stosuje się ją, nie UDIP, np.:
+  informacja o środowisku → ustawa OOŚ (Dz.U. 2026 poz. 670) art. 8–20: miesiąc, do 2 miesięcy
+  w sprawie skomplikowanej (art. 14), odmowa decyzją (art. 20) —
+  `dr-09` → `mod-ustawa-OOS-oceny-srodowiskowe.md`; strona chce akt swojej sprawy → art. 73 KPA
 □ Czy informacja jest prosta czy przetworzona?
 □ Czy wystąpiła odmowa, milczenie, czy częściowe udostępnienie?
 □ Jaka data złożenia wniosku i jaka data decyzji/milczenia?
 □ Czy organ powołał wyłączenie: prywatność / tajemnica / ochrona danych?
-□ Czy jest interes prywatny czy zbiorowy (wpływ na tryb skargi)?
+□ Czy organ żąda wykazania interesu? Nie wolno (art. 2 ust. 2), poza szczególną istotnością dla interesu
+  publicznego przy informacji przetworzonej (art. 3 ust. 1 pkt 1)
 □ Termin udzielenia odpowiedzi — czy organ jest w zwłoce?
 ```
 
@@ -125,7 +130,8 @@ JEST informacją publiczną:
   □ Treść decyzji administracyjnych (w tym dane stron, gdy uzasadnia to interes publiczny)
   □ Dokumenty urzędowe — każdy sporządzony przez organ w zakresie jego zadań
   □ Dane o wydatkach publicznych
-  □ Umowy zawarte przez organ z podmiotami zewnętrznymi
+  □ Umowy zawarte przez organ z podmiotami zewnętrznymi (od 1.07.2026 umowy udostępnionej w Centralnym
+    Rejestrze Umów JSFP szukaj w rejestrze — wniosek służy, gdy jej tam nie ma, art. 10 ust. 1)
   □ Wynagrodzenia urzędników (imiennie — kontrowersyjne; weryfikuj orzecznictwo NSA)
   □ Dane o działalności organów (struktura, majątek, polityki)
 

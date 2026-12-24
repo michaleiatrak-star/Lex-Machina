@@ -47,6 +47,7 @@ wygasłe, w którym nie ma progu „powyżej 15 lat".
 | grzywna **obok** kary pozbawienia wolności | **20 %** wymierzonej grzywny | art. 3 ust. 1 |
 | grzywna z art. 71 § 1 KK | 10 %, nie mniej niż 30 zł | art. 3 ust. 2 |
 | **warunkowe umorzenie** postępowania | **60–100 zł** | art. 7 |
+| **odstąpienie od wymierzenia kary** (także z samym środkiem karnym) albo środek wychowawczy lub poprawczy zamiast kary | **30 zł** | art. 5 |
 | skazanie na karę aresztu albo ograniczenia wolności **za wykroczenie** | **30 zł** | art. 21 pkt 2 lit. a |
 
 ### Postępowanie odwoławcze i wnioski
@@ -54,7 +55,8 @@ wygasłe, w którym nie ma progu „powyżej 15 lat".
 | Sytuacja | Opłata | Podstawa |
 |---|---|---|
 | nieuwzględniona apelacja oskarżonego co do winy lub kary zasadniczej | jak w I instancji, wg zaskarżonej kary | art. 8 |
-| apelacja wniesiona **wyłącznie przez oskarżyciela publicznego**; nieuwzględniona **kasacja** | **bez opłaty** | art. 9 |
+| nieuwzględniona apelacja wniesiona **wyłącznie przez oskarżyciela publicznego**; nieuwzględniona **kasacja** | **bez opłaty** z tej ustawy | art. 9 |
+| ⛔ **wniesienie kasacji przez stronę** (nie prokuratora) | opłata sądowa z góry, dowód uiszczenia dołącza się do kasacji: **450 zł** (w I instancji wyrok SR) albo **750 zł** (wyrok SO); osoba pozbawiona wolności nie uiszcza jej przy wnoszeniu | art. 527 KPK; § 1 rozp. MS z 14.05.2003 (`Dz.U. 2003 nr 97 poz. 886`) |
 | sąd odwoławczy zmienia karę albo skazuje dopiero w II instancji | **jedna** opłata za obie instancje, wg kary orzeczonej przez ten sąd | art. 10 |
 | nieuwzględniona apelacja oskarżonego **nie** dotycząca winy ani kary zasadniczej | **30 zł** | art. 11 |
 | oskarżyciel prywatny, a posiłkowy **tylko gdy był wyłącznym oskarżycielem** — uniewinnienie; oskarżyciel posiłkowy lub prywatny — nieuwzględnienie jego środka odwoławczego | **60–240 zł** | art. 13 |

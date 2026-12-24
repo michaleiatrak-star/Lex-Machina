@@ -74,6 +74,8 @@ WYJĄTKI (brak prawa odstąpienia) — weryfikuj aktualny katalog w ustawie:
     odstąpienie możliwe, zapłata za część wykonaną na żądanie (art. 35)
   → Produkty szybko psujące się
   → Produkty indywidualnie dopasowane
+  ⚠️ Nieumówiona wizyta w domu / wycieczka: wyjątków z art. 38 ust. 1 pkt 1–3 i 5 (m.in. usługa w pełni wykonana,
+    towar na indywidualne zamówienie) NIE stosuje się — prawo odstąpienia pozostaje (art. 38 ust. 2)
   → i inne — weryfikuj w ELI (RZĄD 1)
 ```
 
@@ -93,7 +95,8 @@ KONSUMENCI (od 01.01.2023 — nowe przepisy):
   Termin na reklamację: bez specjalnego terminu (tylko termin 2-letni)
   Odpowiedź na reklamację: 14 dni od otrzymania; brak odpowiedzi = uznanie reklamacji (art. 7a ust. 1–2)
 
-PRZEDSIĘBIORCY (kodeksowa rękojmia — art. 556 i n. KC):
+PRZEDSIĘBIORCY oraz KONSUMENT KUPUJĄCY NIERUCHOMOŚĆ (kodeksowa rękojmia — art. 556 i n. KC;
+  „towar” w UPK to rzecz ruchoma — art. 2 pkt 4a UPK):
   Termin: 2 lata od wydania (5 lat — nieruchomości)
   Terminy na zawiadomienie: weryfikuj aktualny art. 563 KC w ELI (RZĄD 1)
 

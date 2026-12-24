@@ -68,9 +68,12 @@ Rejestr:         sądy rejonowe (sądy gospodarcze) — art. 36 ust. 2
 Jawność:         Rejestr jawny — każdy może sprawdzić (rzs.ms.gov.pl)
 
 Wykonanie zastawu:
-  → Przez komornika (sprzedaż publiczna)
-  → Pozaegzekucyjne (wariant umowny — gdy strony tak zastrzegły)
-  → Przejęcie na własność zastawnika (gdy umowa tak stanowi)
+  → Egzekucja sądowa — zasada (art. 21)
+  → Przetarg publiczny notariusza lub komornika w 14 dni od wniosku (gdy umowa tak stanowi, art. 24)
+  → Przejęcie na własność zastawnika — tylko gdy umowa tak stanowi i dla przedmiotów z art. 22 ust. 1
+  ⚠️ Przed przejęciem i przetargiem: PISEMNE zawiadomienie zastawcy (art. 25 ust. 1); zastawca ma 7 DNI na
+    zaspokojenie albo powództwo o ustalenie, że wierzytelność nie istnieje lub nie jest wymagalna (ust. 2);
+    po terminie nie można zabezpieczyć roszczenia (ust. 3)
 
 Wygaśnięcie:
   → wygaśnięcie wierzytelności, z wyjątkiem z art. 18 ust. 2 (art. 18)

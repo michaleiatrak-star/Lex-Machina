@@ -134,6 +134,10 @@ Załączniki:
   dłuższy — dwa tygodnie** (nie tydzień), liczone od dnia ukończenia opisu, a gdy nie ukończono go
   w terminie z zawiadomienia — od doręczenia zawiadomienia o ukończeniu (art. 950 KPC) — sprawdź, czy zaskarżona czynność
   nie mieści się w tym wyjątku.
+- **Licytacja — skarga ustna, od razu:** w toku licytacji nieruchomości skargę zgłasza się ustnie
+  sędziemu lub referendarzowi nadzorującemu licytację, aż do zamknięcia przetargu (art. 986 KPC);
+  skargę na udzielenie przybicia ruchomości zgłasza się do protokołu licytacji (art. 870 §1 KPC).
+  Pismo złożone później w terminie tygodniowym jej nie zastąpi.
 - Odrzucenie skargi przez sąd (spóźniona / nieopłacona / niedopuszczalna)
   podlega **zażaleniu** (art. 767³ §1 KPC) — rozpoznaje je
   sąd, który wydał postanowienie, w składzie trzech sędziów (art. 767⁴ §1¹ KPC), a nie sąd wyższej

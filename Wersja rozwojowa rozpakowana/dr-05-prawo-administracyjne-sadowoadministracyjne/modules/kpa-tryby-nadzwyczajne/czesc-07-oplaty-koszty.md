@@ -50,7 +50,8 @@ pierwotnie zasygnalizowanych luk W CAŁEJ rodzinie plików KPA
 
 ⭐ ART. 263 — KATALOG kosztów (OTWARTY, §2 pozwala NA rozszerzenie):
   §1: koszty PODRÓŻY i inne NALEŻNOŚCI świadków I biegłych oraz
-  STRON (w przypadkach Z art. 56 — zwrot KOSZTÓW stawiennictwa),
+  STRON (w przypadkach Z art. 56 — zwrot KOSZTÓW stawiennictwa; żądanie
+  zgłoś organowi PRZED wydaniem decyzji, inaczej roszczenie PRZEPADA — art. 56 § 2),
   koszty spowodowane OGLĘDZINAMI na miejscu, koszty DORĘCZENIA
   stronom pism URZĘDOWYCH, a TAKŻE koszty MEDIACJI (⭐ powiązanie
   Z ugodą/mediacją, JUŻ opisaną W sekcji 4a innego pliku rodziny; W

@@ -34,7 +34,7 @@ Zawiadomienie o nieprawidłowościach może złożyć każdy (art. 17). Decyzje 
 - Sprzedaż na odległość: kontrola zdalna, zakup kontrolny utrwalany obrazem lub dźwiękiem (art. 30–39).
 - Postępowanie w sprawie ogólnego bezpieczeństwa produktu przed Prezesem UOKiK: wszczęcie z urzędu (art. 40–41), czynności (art. 42), strona (art. 43), decyzje — produkt niebezpieczny lub niezgodny (art. 48), umorzenie (art. 49), obciążenia strony po decyzji (art. 50), odpowiednio KPA (art. 51).
 - Natychmiastowa wykonalność: decyzja z art. 48, gdy stwierdzono poważne ryzyko (art. 48 ust. 5); zakaz udostępniania wydany po kontroli i jego przedłużenie (art. 27 ust. 3); decyzje wobec platformy (art. 52 ust. 1) i dostawcy usług (art. 53 ust. 1) — art. 54.
-- Platformy internetowe i dostawcy usług społeczeństwa informacyjnego — oddział 5 (art. 55 i nast.).
+- Platformy internetowe i dostawcy usług społeczeństwa informacyjnego — oddział 5 (art. 52–55).
 
 ## 4. Kary pieniężne (art. 60–88)
 

@@ -47,7 +47,7 @@ REKOMENDACJA:
 ```
 PRAWO: KC art. 637 (uchylony) → nowe: art. 638 KC odsyła do rękojmi przy sprzedaży
   Rękojmia: 2 lata od wydania dzieła (art. 568 KC stosowany odpowiednio); wady nieruchomości: 5 lat
-  ⚠️ KONSUMENT zamawiający dzieło będące towarem: nie rękojmia KC, lecz
+  ⚠️ KONSUMENT (oraz JDG przy umowie bez charakteru zawodowego, art. 7aa PK) zamawiający dzieło będące towarem: nie rękojmia KC, lecz
   niezgodność towaru z umową (art. 43a i n. ustawy o prawach konsumenta)
   Strony w B2B mogą ograniczyć lub wyłączyć rękojmię (art. 558 §1 KC)
   — bezskutecznie, gdy wadę podstępnie zatajono (§2)
@@ -87,6 +87,7 @@ PRAWO: ustawa o minimalnym wynagrodzeniu za pracę → minimalna stawka godzinow
   → WERYFIKUJ aktualne stawki wyłącznie urzędowo: ISAP + gov.pl/rodzina lub właściwe rozporządzenie w Dzienniku Ustaw
   → Sposób potwierdzania liczby godzin w umowie; bez zapisu przyjmujący przedkłada
     informację o godzinach przed terminem wypłaty (art. 8b); dokumenty: 3 lata (art. 8c)
+  → WYJĄTKI (art. 8d): m.in. gdy przyjmujący sam decyduje o miejscu i czasie I ma wyłącznie prowizję
   → Zrzeczenie się stawki niedopuszczalne; umowa dłuższa niż miesiąc: wypłata co najmniej
     raz w miesiącu (art. 8a ust. 4 i 6)
   → Penalizacja: zleceniodawca odpowiada za wypłatę stawki minimalnej (grzywna 1000–30 000 zł, art. 8e)

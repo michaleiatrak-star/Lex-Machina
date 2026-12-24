@@ -74,7 +74,7 @@ Jeden fakt może należeć do wielu dziedzin jednocześnie. Przykłady:
 Fakt: pracodawca nagrywa pracownika bez zgody
   → [PRAC-DOK] dokumentacja pracownicza
   → [CYBER] art. 267 KK — dostęp do urządzeń
-  → [RODO] przetwarzanie danych bez podstawy
+  → [RODO] przetwarzanie danych: podstawą monitoringu nie jest zgoda, lecz warunki art. 22²–22³ KP (cel, ustalenie w regulaminie, informacja 2 tygodnie przed uruchomieniem)
   → [KARNE-ZN] potencjalny czyn zabroniony
   Działanie: MD3b (obowiązkowy) + MP11 + kwalifikator karny
 

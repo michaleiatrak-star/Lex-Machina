@@ -135,7 +135,9 @@ Forma i doręczenie:
 Tytuł wykonawczy = tytuł egzekucyjny + klauzula wykonalności (art. 776 KPC)
 
 Wniosek o klauzulę (art. 781 KPC):
-  → Sąd I instancji, w którym sprawa się toczyła
+  → Tytuł sądowy: sąd I instancji, w którym sprawa się toczyła (§ 1); tytuł NIEsądowy
+    (np. akt notarialny z art. 777 KPC) i tytuł sądu administracyjnego: sąd rejonowy
+    właściwości ogólnej DŁUŻNIKA (§ 2)
   → Opłata: ⚠️ UZUPEŁNIONE 2026-07-27 (FAZA 3E/ZASADA 14) — poprzednia
     wersja mylnie sugerowała ryczałt 50 zł dla WSZYSTKICH wniosków.
     W RZECZYWISTOŚCI (art. 71 KSCU, potwierdzone w 6+ źródłach):

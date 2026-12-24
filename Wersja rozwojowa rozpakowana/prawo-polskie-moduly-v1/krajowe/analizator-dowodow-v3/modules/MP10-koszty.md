@@ -61,7 +61,8 @@ Czy sprawa pracownicza: tak / nie
     (art. 96 ust. 1 pkt 4 KSCU). Art. 35 ust. 1 KSCU reguluje co innego:
     opłatę podstawową 30 zł od pracodawcy za apelację/zażalenie/skargę
     kasacyjną, a jego zdanie drugie uruchamia przy WPS ponad 50 000 zł
-    opłatę OD APELACJI (nie od pozwu) dla obu stron
+    opłatę OD APELACJI (nie od pozwu) dla obu stron, liczoną tylko
+    od nadwyżki WPS ponad 50 000 zł (na zasadach z art. 13)
 Czy sprawa konsumencka: tak / nie
 Czy strona korzysta ze zwolnienia podmiotowego: tak / nie
 Podstawa zwolnienia:
@@ -132,7 +133,8 @@ Stawka minimalna z rozporządzenia:
      ojcostwo 480 zł (par. 4); prawo pracy — 360 zł za przywrócenie do pracy,
      75 % stawki z par. 2 za wynagrodzenie (par. 9); sprawy karne — własne
      kwoty z par. 11, do których par. 10 NIE ma zastosowania
-  ⛔ par. 17: rozprawa dłużej niż jeden dzień — +20 % za każdy następny dzień;
+  ⛔ par. 17 (tylko sprawy z par. 11-13: karne, wykroczeniowe, wykonawcze,
+     nieletnich): rozprawa dłużej niż jeden dzień — +20 % za każdy następny dzień;
      obrona kilku osób — opłata od każdej z nich
 WPS / kategoria sprawy:
 Stawka minimalna dla tej sprawy:

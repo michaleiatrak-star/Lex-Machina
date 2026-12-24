@@ -65,7 +65,7 @@ tryb — art. 480³ KPC.
 **Uwaga:** zawiadomienie ≠ akt oskarżenia — prokuratura bada, czy wszcząć postępowanie.
 - Zażalenie przysługuje na postanowienie o odmowie wszczęcia (art. 306 § 1 KPK) i o umorzeniu (art. 306 § 1a KPK) — do sądu właściwego do rozpoznania sprawy (art. 465 § 2 KPK), nie do prokuratora nadrzędnego; wyjątek: w sprawach z oskarżenia prywatnego przy odmowie lub umorzeniu z powodu braku interesu społecznego — prokurator nadrzędny (art. 465 § 2a KPK)
 - Ponowna odmowa lub umorzenie po uchyleniu przez sąd: zażalenie tylko do prokuratora nadrzędnego; po utrzymaniu w mocy pokrzywdzony, który co najmniej dwukrotnie skorzystał z zażalenia, może wnieść akt oskarżenia (art. 330 § 2 KPK)
-- Umorzenie dochodzenia z wpisem do rejestru przestępstw: zażalenie do prokuratora nadzorującego dochodzenie (art. 325e § 4 KPK)
+- Umorzenie dochodzenia z wpisem do rejestru przestępstw: zażalenie do prokuratora nadzorującego dochodzenie, który, jeżeli się do niego nie przychyli, kieruje je do sądu (art. 325e § 4 KPK)
 - Termin: 7 dni od doręczenia postanowienia (art. 460 KPK)
 - Brak powiadomienia w ciągu 6 tygodni o wszczęciu albo odmowie wszczęcia — zażalenie do prokuratora nadrzędnego albo nadzorującego (art. 306 § 3 KPK)
 - (KOREKTA 2026-12-16: MOD-SZABLONY podawał „art. 306 §1a KPK, termin 7 dni” jako jedną podstawę; silniki pleading-engine-v8 i prosecution-complaint-engine-v8 podawały „sąd rejonowy — art. 306 §2 KPK” — art. 306 § 2 jest UCHYLONY, adresat to sąd właściwy do rozpoznania sprawy; t.j. 2026/490)

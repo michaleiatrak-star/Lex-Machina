@@ -21,7 +21,8 @@ potrzebę weryfikacji gdy zachodzi ryzyko nowelizacji.
 |-----|-----------|---------------------|
 | **Zawity** | Termin prawa materialnego lub procesowego, po upływie którego uprawnienie wygasa | Wygaśnięcie roszczenia / uprawnienia |
 | **Przedawnienie** | Termin po upływie którego zobowiązany może uchylić się od zaspokojenia roszczenia | Możliwość podniesienia zarzutu; wobec konsumenta roszczenia nie można dochodzić, sąd uwzględnia to bez zarzutu (art. 117 § 2¹ KC; wyjątek: art. 117¹ KC) |
-| **Procesowy instrukcyjny** | Termin wyznaczony przez sąd lub przepis; przekroczenie powoduje skutki przewidziane przepisem | Prekluzja / spóźnienie / oddalenie |
+| **Procesowy (dla strony)** | Termin ustawowy albo wyznaczony przez sąd lub przewodniczącego; skutek określa przepis | Bezskuteczność czynności / odrzucenie / pominięcie twierdzeń i dowodów; możliwy wniosek o przywrócenie terminu, gdy przepisy go przewidują |
+| **Instrukcyjny (dla organu)** | Termin, w którym sąd albo organ ma podjąć czynność | Czynność po terminie jest co do zasady ważna; zwłoka → skarga na przewlekłość albo ponaglenie |
 | **Urzędowy** | Termin wyznaczony przez organ administracji | Decyzja / bezskuteczność / milczące załatwienie |
 | **Umowny** | Termin wynikający z umowy lub ugody | Skutki kontraktowe |
 
@@ -120,7 +121,7 @@ Odwołanie od wypowiedzenia umowy o pracę:
   [ALERT: termin zawity]
 
 Odwołanie od rozwiązania umowy bez wypowiedzenia:
-  art. 264 § 2 KP — 21 dni od doręczenia pisma o rozwiązaniu
+  art. 264 § 2 KP — 21 dni od doręczenia pisma o rozwiązaniu bez wypowiedzenia lub od dnia wygaśnięcia umowy
   [ALERT: termin zawity]
 
 Żądanie nawiązania stosunku pracy (przy odmowie zatrudnienia):

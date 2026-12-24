@@ -616,6 +616,14 @@
    "wiersz": "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-podatek-od-towarow-i-uslug.md: faktura ≤ 450 zł”; t.j. Dz.U. 2026 poz. 1263, art. 145m)",
    "wynik": "zgodne"
   },
+  "43b0889fee9f3e89": {
+   "brzmienie": "b59a273fde31",
+   "data": "2026-12-24",
+   "przepis": "DU/2025/1691 art. 160 ust./§ 6",
+   "uwaga": "przeczytane: wartość albo jednostka z innego aktu lub ustępu powołanego w wierszu",
+   "wiersz": "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-zaskarzanie-decyzji-wlasnosci.md: decyzja nadzorcza stała się ostateczna (art. 160 § 6)",
+   "wynik": "zgodne"
+  },
   "44e75c3b4a5bd3ea": {
    "brzmienie": "729db0006ff6",
    "data": "2026-12-22",
@@ -1766,6 +1774,14 @@
    "przepis": "DU/2024/1822 art. 7a, art. 4a: 10000 zł",
    "uwaga": "ustawa o odpowiedzialnosci podmiotow zbiorowych art. 7a",
    "wiersz": "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md: Kara pieniężna — art. 7a:    10 000 zł – 5 000 000 zł (przypadek z art. 4a)",
+   "wynik": "zgodne"
+  },
+  "f00931860b04d3a7": {
+   "brzmienie": "e3b0c44298fc",
+   "data": "2026-12-24",
+   "przepis": "DU/2026/236 art. 618 → art. 61_8",
+   "uwaga": "przeczytane: wartość albo jednostka z innego aktu lub ustępu powołanego w wierszu",
+   "wiersz": "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-03-podzial-majatku.md: (art. 618 § 3 w zw. z art. 688 i 567 § 3 KPC)",
    "wynik": "zgodne"
   },
   "f0a0c96721e2b792": {
@@ -3140,8 +3156,13 @@
    "wartosci": 6
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-umowy-nazwane/czesc-03-komis-przewoz-spedycja-przechowanie-sklad.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
+    "DU/2024/1262": [
+     "75",
+     "76",
+     "77"
+    ],
     "DU/2026/795": [
      "765",
      "766",
@@ -3263,8 +3284,8 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "6f47e32d4558",
-   "wartosci": 11
+   "sha": "c5a7e3b72c59",
+   "wartosci": 12
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-umowy-nazwane/czesc-04-poreczenie-darowizna-renta-dozywocie-ugoda.md": {
    "data": "2026-12-23",
@@ -3615,7 +3636,7 @@
    "wartosci": 27
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-02-skarga-paulianska.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/468": [
      "316",
@@ -3625,6 +3646,7 @@
      "997"
     ],
     "DU/2026/795": [
+     "1024",
      "527",
      "528",
      "529",
@@ -3674,9 +3696,9 @@
     "sha": "6bea5d6342ec"
    },
    "otwarte": 0,
-   "porownane": 1,
-   "sha": "6bea5d6342ec",
-   "wartosci": 3
+   "porownane": 2,
+   "sha": "556ecee1abc4",
+   "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-03-dowody-strategia-referencje.md": {
    "data": "2026-12-23",
@@ -4271,10 +4293,12 @@
    "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-03-podzial-majatku.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/236": [
      "33",
+     "43",
+     "45",
      "52",
      "53"
     ]
@@ -4337,8 +4361,8 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "4e07f7a3a07a",
-   "wartosci": 6
+   "sha": "80b64d8eb534",
+   "wartosci": 7
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-04-alimenty.md": {
    "data": "2026-12-23",
@@ -4758,7 +4782,7 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1228": [
      "118"
@@ -4824,8 +4848,8 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "380b23b445b1",
-   "wartosci": 7
+   "sha": "5c65f3790e4e",
+   "wartosci": 8
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-dobra-osobiste.md": {
    "data": "2026-12-24",
@@ -5015,7 +5039,7 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "43d76a881ba1",
+   "sha": "bc793dce1b76",
    "wartosci": 19
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-kredyty-frankowe.md": {
@@ -6246,7 +6270,7 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-egzekucja-windykacja.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/377": [
      "10",
@@ -6586,7 +6610,7 @@
    },
    "otwarte": 0,
    "porownane": 25,
-   "sha": "27f283b627bc",
+   "sha": "84c7fe674da4",
    "wartosci": 42
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-nieproces-czesc-ogolna.md": {
@@ -10974,7 +10998,7 @@
    "wartosci": 27
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-PrUpad-podzial-335-360.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/913": [
      "230",
@@ -11064,7 +11088,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "479ff6802fad",
+   "sha": "6ea9e7316559",
    "wartosci": 20
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-PrUpad-postepowania-odrebne-426-491-38.md": {
@@ -11906,7 +11930,7 @@
    "wartosci": 19
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-PrUpad-wniosek-ogloszenie.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/913": [
      "10",
@@ -11922,6 +11946,7 @@
      "2",
      "20",
      "21",
+     "216a",
      "216aa",
      "217",
      "22",
@@ -12092,9 +12117,9 @@
     "sha": "3f9f7b229d62"
    },
    "otwarte": 0,
-   "porownane": 28,
-   "sha": "3f9f7b229d62",
-   "wartosci": 40
+   "porownane": 29,
+   "sha": "c7d26332dea2",
+   "wartosci": 42
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-PrUpad-zakonczenie-zakaz-karne.md": {
    "data": "2026-12-23",
@@ -15172,7 +15197,7 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-ogolne-bezpieczenstwo-produktow.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1826": [
      "17",
@@ -15188,7 +15213,6 @@
      "50",
      "52",
      "53",
-     "55",
      "6",
      "60",
      "64",
@@ -15291,7 +15315,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "63173908727e",
+   "sha": "3a6a0090ec97",
    "wartosci": 1
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-podmioty-obslugujace-kredyty-nabywcy.md": {
@@ -16036,6 +16060,9 @@
      "18a",
      "19",
      "2",
+     "21",
+     "22",
+     "24",
      "25",
      "28",
      "3",
@@ -16122,9 +16149,9 @@
     "sha": "e45b3b7e5d94"
    },
    "otwarte": 0,
-   "porownane": 4,
-   "sha": "58c5754793ab",
-   "wartosci": 4
+   "porownane": 6,
+   "sha": "2ee972ba6323",
+   "wartosci": 6
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-ubezpieczenia-obowiazkowe-UFG-PBUK.md": {
    "data": "2026-12-24",
@@ -30593,7 +30620,7 @@
    "wartosci": 1
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/kpa-tryby-nadzwyczajne/czesc-01-tryby-nadzwyczajne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "10",
@@ -30606,10 +30633,12 @@
      "145",
      "145b",
      "146",
+     "147",
      "148",
      "150",
      "156",
      "158",
+     "160",
      "227",
      "229",
      "231",
@@ -30626,6 +30655,7 @@
      "119",
      "121",
      "146",
+     "147",
      "148",
      "150",
      "156",
@@ -30698,11 +30728,11 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "d8be202ef3e3",
-   "wartosci": 10
+   "sha": "d6ddffe7847b",
+   "wartosci": 11
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/kpa-tryby-nadzwyczajne/czesc-02-bezczynnosc-europejska-wspolpraca.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "149",
@@ -30756,7 +30786,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "a275b2e3192c",
+   "sha": "b2c2afe767c8",
    "wartosci": 6
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/kpa-tryby-nadzwyczajne/czesc-03-prokurator-kary-administracyjne.md": {
@@ -30833,7 +30863,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "32da33914f91",
+   "sha": "98520c68125e",
    "wartosci": 9
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/kpa-tryby-nadzwyczajne/czesc-04-uproszczone-wspoldzialanie.md": {
@@ -30901,7 +30931,7 @@
    "wartosci": 2
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/kpa-tryby-nadzwyczajne/czesc-05-wlasciwosc-organow.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "15",
@@ -30936,11 +30966,11 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "3a76b8f918ca",
+   "sha": "ac9f8f79c18b",
    "wartosci": 0
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/kpa-tryby-nadzwyczajne/czesc-06-skarga-wsa-dowody.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "138",
@@ -31002,11 +31032,11 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "3ed4b866626e",
+   "sha": "8b8d4bf73f01",
    "wartosci": 4
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/kpa-tryby-nadzwyczajne/czesc-07-oplaty-koszty.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "141",
@@ -31049,7 +31079,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "f810a4e66073",
+   "sha": "0321010f936e",
    "wartosci": 3
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/kpa-tryby-nadzwyczajne/czesc-08-strategia-orzecznictwo-referencje.md": {
@@ -31089,11 +31119,11 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "2bb348c7c240",
+   "sha": "a74497b268e7",
    "wartosci": 5
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-current-state-COV.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "122a"
@@ -31190,15 +31220,16 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "07b673ea8730",
+   "sha": "475fa87ec2d1",
    "wartosci": 1
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-decyzja-i-odwolanie.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "106",
      "107",
+     "111",
      "112",
      "123",
      "124",
@@ -31236,6 +31267,7 @@
     "DU/2026/143": [
      "106",
      "107",
+     "111",
      "123",
      "124",
      "125",
@@ -31383,9 +31415,9 @@
     "sha": "c5309e0308bd"
    },
    "otwarte": 0,
-   "porownane": 4,
-   "sha": "c5309e0308bd",
-   "wartosci": 8
+   "porownane": 5,
+   "sha": "811d1fab2eeb",
+   "wartosci": 9
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-mechanizmy-w-toku-sprawy.md": {
    "data": "2026-12-24",
@@ -31649,7 +31681,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "582abda68700",
+   "sha": "1d1ff1c7d9b3",
    "wartosci": 14
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md": {
@@ -31865,11 +31897,11 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "3c5b405930bd",
+   "sha": "9e2fddcf8cc4",
    "wartosci": 30
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-tryby-nadzwyczajne-i-strategia.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "106",
@@ -31914,7 +31946,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "c0fa28a03f78",
+   "sha": "1df6b698e653",
    "wartosci": 0
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-orzeczenia-sadowe-rozdzial-10.md": {
@@ -31992,11 +32024,11 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "0cc85b6ff932",
+   "sha": "3aa3c3c4bf24",
    "wartosci": 5
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-posiedzenia-sadowe-rozdzial-7.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "100",
@@ -32178,7 +32210,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "83988de83eea",
+   "sha": "c5f78254b0f6",
    "wartosci": 10
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md": {
@@ -32494,11 +32526,11 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "a5b3df16a342",
+   "sha": "13a5ad00b1e2",
    "wartosci": 29
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-uzupelnienie-pokrycia-2026.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/143": [
      "286",
@@ -32616,42 +32648,58 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "390af330ce13",
+   "sha": "a39d4140eaea",
    "wartosci": 0
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-UDIP-dostep-informacji-publicznej.md": {
    "data": "2026-12-24",
    "mechaniczna": {
     "DU/2022/902": [
+     "1",
+     "10",
      "13",
+     "14",
      "16",
      "17",
      "18",
      "19",
+     "2",
+     "20",
      "21",
+     "3",
      "4",
      "5"
     ],
     "DU/2025/1691": [
+     "10",
      "127",
      "13",
+     "14",
      "17",
      "18",
      "19",
+     "2",
+     "20",
+     "3",
      "37",
      "4",
      "40",
      "41",
      "43",
      "5",
-     "52"
+     "52",
+     "73"
     ],
     "DU/2026/143": [
+     "10",
      "13",
+     "14",
      "17",
      "177",
      "18",
      "19",
+     "2",
+     "20",
      "3",
      "4",
      "40",
@@ -32728,11 +32776,11 @@
    },
    "otwarte": 0,
    "porownane": 8,
-   "sha": "41d4a340b47d",
-   "wartosci": 20
+   "sha": "f164ad09ec91",
+   "wartosci": 21
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-UPEA-egzekucja-administracyjna.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "121",
@@ -32895,7 +32943,7 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "c35ddb44b760",
+   "sha": "8df145a73d1d",
    "wartosci": 30
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-przepisy-wprowadzajace-DR05.md": {
@@ -32978,7 +33026,7 @@
    "wartosci": 1
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-RPD.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2023/292": [
      "10",
@@ -33021,7 +33069,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "10297f921ff3",
+   "sha": "8779a31727e9",
    "wartosci": 2
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-RPO.md": {
@@ -33160,7 +33208,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "f3d8e69d523e",
+   "sha": "51900d67a26e",
    "wartosci": 10
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-cudzoziemcy-zatrudnianie.md": {
@@ -33904,11 +33952,11 @@
    },
    "otwarte": 0,
    "porownane": 40,
-   "sha": "bf5d65ef1777",
+   "sha": "4dc253704d24",
    "wartosci": 85
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-dostepnosc-niepelnosprawni.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1411": [
      "29",
@@ -33962,7 +34010,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "862864b50656",
+   "sha": "3afb1aefb3fc",
    "wartosci": 8
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-karta-polaka.md": {
@@ -33972,18 +34020,23 @@
      "12",
      "13",
      "16",
+     "17",
      "19",
      "2",
+     "20",
      "21",
      "6",
+     "8a",
      "9"
     ],
     "DU/2026/90": [
      "12",
      "13",
      "16",
+     "17",
      "19",
      "2",
+     "20",
      "21",
      "6",
      "9"
@@ -34027,9 +34080,9 @@
     "sha": "f0fddb7c3c8a"
    },
    "otwarte": 0,
-   "porownane": 3,
-   "sha": "aaf5485e97a0",
-   "wartosci": 4
+   "porownane": 9,
+   "sha": "6d04a0321ea2",
+   "wartosci": 10
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-kontrola-administracji.md": {
    "data": "2026-12-23",
@@ -34170,6 +34223,7 @@
      "13",
      "15",
      "3",
+     "58",
      "6",
      "7"
     ]
@@ -34218,7 +34272,7 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "81a5a83df682",
+   "sha": "02b6ceea6485",
    "wartosci": 11
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-skargi-przewleklosc-dostep-sadu.md": {
@@ -34312,7 +34366,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "04e0b5d64dd3",
+   "sha": "9b34b1126aa5",
    "wartosci": 12
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-sygnalisci.md": {
@@ -34404,7 +34458,7 @@
    "wartosci": 3
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-wojewoda-administracja-rzadowa.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "2",
@@ -34454,7 +34508,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "38a1e1b9dba2",
+   "sha": "9c025b9b7b5f",
    "wartosci": 0
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-zaskarzanie-decyzji-wlasnosci.md": {
@@ -34511,8 +34565,8 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "bf32346c534b",
-   "wartosci": 13
+   "sha": "a6d93b13ebf0",
+   "wartosci": 16
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawy-Eurodac-EES-systemy-UE-granica.md": {
    "data": "2026-12-24",
@@ -47302,7 +47356,7 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "b4b1e0696c21",
+   "sha": "f19153572c23",
    "wartosci": 11
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-lokalne-podatki-oplaty-taryfy.md": {
@@ -67047,7 +67101,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "a6f946518828",
+   "sha": "8e63aa1a4548",
    "wartosci": 19
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-SKW-SWW.md": {

@@ -18,7 +18,8 @@
 #### H.4.1 Rękojmia vs gwarancja — systematyka 2023+
 
 ```
-RĘKOJMIA (art. 556–576 KC — B2B, a w B2C nieruchomości i inne rzeczy niebędące towarem;
+RĘKOJMIA (art. 556–576 KC — B2B, sprzedaż MIĘDZY OSOBAMI PRYWATNYMI i sprzedaż przez konsumenta
+  przedsiębiorcy, a w B2C nieruchomości i inne rzeczy niebędące towarem;
   art. 43a–43q u.p.k. — towary oraz treści i usługi cyfrowe w B2C od 2023):
   = ustawowa odpowiedzialność SPRZEDAWCY za wady fizyczne i prawne rzeczy
   → W B2C od 01.01.2023: przepisy o TOWARACH przeniesione do ustawy o prawach konsumenta

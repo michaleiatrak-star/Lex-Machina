@@ -537,8 +537,7 @@ GRUPA 3 — INNE PRZYCZYNY (art. 273):
       dowodowych, które MOGŁYBY mieć wpływ na wynik sprawy, a z których
       strona NIE MOGŁA skorzystać w poprzednim postępowaniu — ⭐⭐
       POTWIERDZONE ORZECZNICTWEM (WSA Lublin, 30.01.2024, II SA/Lu 1150/23;
-      teza redakcyjna i początek wyroku w inforlex.pl, 2026-12-23; całości
-      uzasadnienia nie odczytano, CBOSA niedostępna):
+      pełny tekst: anylawyer.com, 2026-12-24):
       okoliczności/dowody MUSZĄ być RZECZYWISTE w chwili wydania
       zaskarżonego orzeczenia — skarżący musi wykazać, że ISTNIAŁY W
       DNIU WYDANIA orzeczenia (nie powstały PÓŹNIEJ) i miały WPŁYW na

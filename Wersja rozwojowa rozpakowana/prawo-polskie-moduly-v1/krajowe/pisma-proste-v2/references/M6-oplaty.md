@@ -205,7 +205,7 @@ Poniżej wyłącznie pozycje najczęstsze w pismach prostych.
 - uznanie postanowień umownych za niedozwolone — pkt 3
 - **pracownik** wnoszący powództwo lub wniosek oraz strona wnosząca **odwołanie** do sądu pracy i ubezpieczeń społecznych — pkt 4 (z zastrzeżeniem art. 35 ust. 1 zd. 2)
 - Główny Inspektor Pracy, okręgowy inspektor pracy i związki zawodowe w sprawach z zakresu prawa pracy — pkt 8
-- osoba doznająca **przemocy domowej** — pkt 15
+- osoba doznająca **przemocy domowej**, tylko w sprawach z zakresu przeciwdziałania przemocy domowej (nie np. w rozwodzie) — pkt 15
 - pozew o **rentę** z art. 444 § 2 lub 446 § 2 KC — pkt 16
 
 **Przedmiotowe — art. 95 KSCU (nie pobiera się opłaty od pisma, niezależnie od

@@ -60,7 +60,8 @@ DO 10 LAT od doręczenia decyzji:
 PO 10 LATACH od doręczenia decyzji:
   → NIE stwierdza się nieważności decyzji (każdej, z każdej przyczyny z art. 156 § 1; art. 156 § 2 KPA)
   → Możliwe wyłącznie: stwierdzenie wydania decyzji z naruszeniem prawa
-  → Skutek: podstawa roszczenia odszkodowawczego (art. 417¹ § 2 KC)
+  → Skutek: podstawa roszczenia odszkodowawczego (decyzja sprzed 1.09.2004 — dawny art. 160 KPA,
+    3 lata od ostateczności decyzji nadzorczej; późniejsza — art. 417¹ § 2 KC)
 
 PO 30 LATACH od doręczenia decyzji:
   → ZAKAZ wszczęcia postępowania nieważnościowego (art. 158 §3 KPA)
@@ -85,10 +86,14 @@ Komisja ds. reprywatyzacji nieruchomości warszawskich:
 
 Dawni właściciele / następcy prawni:
   → Po 30 latach od decyzji wywłaszczeniowej: brak drogi do stwierdzenia jej wadliwości (art. 158 § 3 KPA)
-  → Odszkodowanie: art. 417¹ § 2 KC (szkoda wyrządzona decyzją — po stwierdzeniu jej
-    nieważności albo wydania z naruszeniem prawa); przedawnienie — art. 442¹ KC
-    ⛔ art. 160 KPA jest UCHYLONY (✅ [VER] RZĄD 1 2026-09-16m) — nie powołuj go jako podstawy ani terminu;
-    dla decyzji sprzed jego uchylenia — przepisy przejściowe, odczyt przy sprawie
+  → Odszkodowanie po stwierdzeniu nieważności decyzji albo wydania jej z naruszeniem prawa — podstawa
+    zależy od daty, w której WADLIWA decyzja stała się ostateczna:
+    • decyzja ostateczna wydana PRZED 1.09.2004 (typowe wywłaszczenie, nacjonalizacja) → dawny
+      art. 160 § 1, 2, 3 i 6 KPA, choć UCHYLONY (art. 5 ustawy z 17.06.2004, Dz.U. 2004 poz. 1692;
+      uchwała pełnego składu Izby Cywilnej SN z 31.03.2011, III CZP 112/10): tylko rzeczywista szkoda
+      (przy decyzji sprzed 17.10.1997 bez utraconych korzyści); PRZEDAWNIENIE 3 LATA od dnia, w którym
+      decyzja nadzorcza stała się ostateczna (art. 160 § 6)
+    • decyzja późniejsza → art. 417¹ § 2 KC; przedawnienie — art. 442¹ KC
 ```
 
 ---
@@ -109,7 +114,7 @@ Data decyzji wywłaszczeniowej / nacjonalizacyjnej: [___]
 
 ## 5. STRATEGIA, DOWODY, QUALITY GATE, OUTPUT
 
-**Strategia:** Przed wszczęciem postępowania — oblicz terminy z art. 156 §2 i art. 158 §3 KPA. Przy upływie 10 lat — wniosek o stwierdzenie naruszenia prawa + odszkodowanie z art. 417¹ § 2 KC. Dla spraw warszawskich — sprawdź czy komisja reprywatyzacyjna ma właściwość.
+**Strategia:** Przed wszczęciem postępowania — oblicz terminy z art. 156 §2 i art. 158 §3 KPA. Przy upływie 10 lat — wniosek o stwierdzenie naruszenia prawa + odszkodowanie (decyzja sprzed 1.09.2004 — dawny art. 160 KPA, pozew w 3 lata od ostateczności decyzji nadzorczej; późniejsza — art. 417¹ § 2 KC). Dla spraw warszawskich — sprawdź czy komisja reprywatyzacyjna ma właściwość.
 
 **Dowody:** Data doręczenia decyzji (potwierdzenie z akt archiwalnych) + dokumenty własności + dokumenty nacjonalizacji/wywłaszczenia + wycena nieruchomości (przy odszkodowaniu).
 

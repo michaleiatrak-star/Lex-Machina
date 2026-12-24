@@ -134,7 +134,7 @@ Priorytety:
 
 ## 10. Orzecznictwo
 Nie wpisuj fikcyjnych sygnatur. Szukaj tylko realnych orzeczeń w:
-- CBOSA (WSA/NSA — szczególnie liczne orzeczenia ws. art. 124j i dopuszczalności skargi po karze upomnienia, np. linia utrwalona po uchwale NSA w składzie 7 sędziów),
+- CBOSA (WSA/NSA — szczególnie liczne orzeczenia ws. art. 124j i dopuszczalności skargi po karze upomnienia, uchwała 7 sędziów NSA z 10.01.2011, I OPS 4/10),
 - Portalu Orzeczeń Sądów Powszechnych,
 - SN — w zakresie odpowiedzialności cywilnej za szkodę pożarową,
 - LEX/Legalis pomocniczo.
@@ -182,7 +182,7 @@ Ustawa o Państwowej Straży Pożarnej: Dz.U. 2026 poz. 1473 t.j. (ustawa z 24.0
     -> odwołanie: rozpoznanie przez odwoławczą komisję w 7 dni od wpływu (art. 124f); terminu WNIESIENIA ustawa nie
        określa — pouczenie i KPK odpowiednio (art. 124n; por. art. 445 § 1 KPK: 14 dni od doręczenia z uzasadnieniem)
     -> skarga do sądu administracyjnego na orzeczenie kończące postępowanie w II instancji
-       (art. 124j) — linia orzecznicza NSA (uchwała 7 sędziów) potwierdza dopuszczalność
+       (art. 124j) — uchwała 7 sędziów NSA z 10.01.2011, I OPS 4/10, potwierdza dopuszczalność
        również dla trybu uproszczonego z art. 118
     -> KPK stosowany odpowiednio (art. 124n)
     -> wznowienie na niekorzyść ukaranego: gdy umorzenie/orzeczenie zapadło wskutek przestępstwa ALBO gdy w ciągu 10 lat

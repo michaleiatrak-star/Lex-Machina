@@ -27,7 +27,7 @@ Cel: ochrona wierzyciela przed uszczupleniem przez dłużnika majątku nadające
 Przesłanki (wszystkie łącznie):
   [A] Wierzytelność wierzyciela wobec dłużnika istnieje; wierzyciel PRZYSZŁY — gdy dłużnik działał w ZAMIARZE
       pokrzywdzenia, a przy czynności odpłatnej osoba trzecia o tym zamiarze WIEDZIAŁA (art. 530 KC)
-  [B] Dłużnik dokonał czynności prawnej z osobą trzecią
+  [B] Dłużnik dokonał czynności prawnej, wskutek której osoba trzecia uzyskała KORZYŚĆ MAJĄTKOWĄ
   [C] Czynność krzywdzi wierzycieli (art. 527 §2 KC: dłużnik stał się
       niewypłacalny lub pogłębił niewypłacalność)
   [D] Dłużnik działał ze świadomością pokrzywdzenia wierzycieli
@@ -42,6 +42,8 @@ Domniemania odwracalne (dłużnik / os. trzecia musi obalić):
   → Przedsiębiorca w stałym stosunku gosp. → wiedza domniemana (art. 527 §4 KC)
 
 Termin prekluzji: 5 lat od daty pokrzywdzającej czynności (art. 534 KC)
+  WYJĄTEK — odrzucenie spadku przez dłużnika: 6 miesięcy od dowiedzenia się o odrzuceniu,
+  najpóźniej 3 lata od odrzucenia (art. 1024 § 2 KC)
   ⚠️ Biegnie od czynności, NIE od dowiedzenia się wierzyciela!
 Powództwo: przeciwko osobie trzeciej (nie dłużnikowi)
 Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela

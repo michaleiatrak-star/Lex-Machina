@@ -109,7 +109,7 @@ PRAWO: OPL rozdział 2a — najem okazjonalny:
               (art. 19a ust. 2 pkt 1)
           (4) wskazanie lokalu do zamieszkania na wypadek egzekucji
               (art. 19a ust. 2 pkt 2) + oświadczenie właściciela tego lokalu
-              o zgodzie na zamieszkanie (art. 19a ust. 2 pkt 3)
+              lub osoby z tytułem prawnym do niego o zgodzie na zamieszkanie (art. 19a ust. 2 pkt 3)
           (5) zgłoszenie zawarcia umowy naczelnikowi urzędu skarbowego
               w terminie 14 dni od dnia rozpoczęcia najmu (art. 19b ust. 1)
   (KOREKTA 2026-12-16: było „zgłoszenie do US w terminie 14 dni od zawarcia”;

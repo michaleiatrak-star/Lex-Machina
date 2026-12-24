@@ -166,7 +166,8 @@ i chce go przywrócić (art. 168 KPC).*
 ```
 1. BRAK WINY STRONY — strona nie mogła dokonać czynności z powodu
    okoliczności od niej niezależnych (np. nagła choroba, hospitalizacja,
-   zdarzenie losowe, błąd poczty, nieprawidłowe doręczenie).
+   zdarzenie losowe, błąd poczty).
+   Doręczenie wadliwe: najpierw podnieś, że termin nie zaczął biec; wniosek o przywrócenie złóż ostrożnościowo.
 
 2. WNIOSEK W TERMINIE — złożony w ciągu 7 dni od ustania przeszkody
    (art. 169 §1 KPC).

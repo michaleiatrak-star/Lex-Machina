@@ -45,7 +45,7 @@ Symbol orzeczenia: 01-U
 ┌─────────────────────────────┬──────────────┬────────────────────────────────┐
 │ STOPIEŃ NI                  │ IQ (Wechsler)│ ODPOWIEDNIK ORZECZNICZY PL     │
 ├─────────────────────────────┼──────────────┼────────────────────────────────┤
-│ Lekki (F70/DSM-5 mild)      │ 55–69        │ Stopień lekki (01-U)           │
+│ Lekki (F70/DSM-5 mild)      │ 55–69        │ brak symbolu 01-U (niżej)      │
 │ Umiarkowany (F71 moderate)  │ 35–54        │ Stopień umiarkowany/znaczny    │
 │ Znaczny (F72 severe)        │ 20–34        │ Stopień znaczny                │
 │ Głęboki (F73 profound)      │ < 20         │ Stopień znaczny + niesamodzielny│
@@ -54,6 +54,8 @@ Symbol orzeczenia: 01-U
 CHARAKTERYSTYKA FUNKCJONALNA:
 
 LEKKI (IQ 55–69):
+  → Orzeczenie: symbol 01-U dopiero od NI umiarkowanej (§ 32 ust. 1 pkt 1 rozp., Dz.U. 2026 poz. 677);
+    stopień możliwy z innej przyczyny lub przy sprzężeniach
   → Mowa komunikatywna; zdolności do prostej pracy zawodowej
   → Może zawierać umowy (zdolność do czynności prawnych zachowana!)
   → Samodzielność w czynnościach dnia codziennego
@@ -331,8 +333,9 @@ PROBLEM 2: "GŁUCHY ROZUMIE POLSKIE PISMO"
   Skutek: podpisany protokół przez Głuchego bez tłumacza = WADLIWY
 
 PROBLEM 3: WSKAZANIE TŁUMACZA przez osobę Głuchą
-  Prawo o notariacie: analogicznie jak dla niewidomego —
-  notariusz może przywołać biegłego (tłumacza PJM), gdy osoba jest głucha
+  Prawo o notariacie, art. 87 § 1 pkt 2–3 (t.j. Dz.U. 2026 poz. 614): notariusz MUSI się przekonać,
+  że treść czynności jest głuchemu dokładnie znana i zrozumiała (może przywołać biegłego),
+  a NA ŻYCZENIE tej osoby powinien przywołać wskazaną przez nią zaufaną osobę — ZGŁOŚ ŻYCZENIE
 
 PROBLEM 4: KONTAKT Z OBROŃCĄ
   Sąd I instancji bezprawnie odmówił pokrycia tłumacza przy kontakcie
@@ -381,11 +384,21 @@ Organ przyznający: ZUS (wniosek WYŁĄCZNIE elektronicznie — PUE ZUS)
 Organ ustalający punkty: WZON (Wojewódzki Zespół ds. Orzekania o NP)
   → wniosek do WZON: papierowy lub elektroniczny + kwestionariusz samooceny
   → decyzja WZON: do 3 miesięcy; ważna na okres orzeczenia, max 7 lat
-  → odwołanie od decyzji WZON: do sądu pracy i ubezpieczeń społecznych, NIE do WSA
+  → od decyzji WZON najpierw wniosek o PONOWNE ROZPATRZENIE do WZON w 14 dni od doręczenia (art. 6b[5] ust. 5)
+  → następnie odwołanie: do sądu pracy i ubezpieczeń społecznych, NIE do WSA
     (art. 6c ust. 8 ustawy o rehabilitacji, t.j. Dz.U. 2026 poz. 884); wnosi się do WZON
     w terminie miesiąca od doręczenia (art. 477^9 § 1 KPC)
 
 web_search: "świadczenie wspierające kwoty 2025 2026 aktualne tabela"
+```
+
+### IV.1a Asystencja osobista — ustawa z 22.10.2026 r. (Dz.U. 2026 poz. 1556, w życie 10.12.2026)
+
+```
+KTO (art. 3 ust. 3): 18–65 lat z ostateczną decyzją WZON ≥ 80 pkt; 13–18 lat na warunkach pkt 2.
+PRAWO przyznaje Zespół decyzją (art. 9); KPA, skarga do WSA wg miejsca zamieszkania osoby (art. 4).
+WNIOSKI (art. 120): ≥ 90 pkt po 12 mies. od ogłoszenia (25.11.2026), od pierwszego dnia kolejnego miesiąca;
+  ≥ 85 pkt po 17 mies.; ≥ 80 pkt od 1.09.2028; 13–18 lat od 1.05.2029. Wcześniejszy wniosek jest przedwczesny.
 ```
 
 ### IV.2 Dofinansowanie do wynagrodzenia pracodawcy (PFRON)
