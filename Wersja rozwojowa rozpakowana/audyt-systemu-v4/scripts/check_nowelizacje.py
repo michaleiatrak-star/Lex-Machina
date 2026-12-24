@@ -280,6 +280,17 @@ def update_registry(path: Path, upcoming: dict, scopes: dict, today: str, cache:
     return found, errors
 
 
+def marker_owner(scope: str, at: int, acts, default: tuple) -> tuple:
+    """Akt, do którego należy znacznik na pozycji `at`: ostatni zadeklarowany t.j. przed nim w tym samym wierszu
+    (wiersz z kilkoma aktami nie przypisuje znacznika każdemu z nich)."""
+    segment = scope[scope.rfind("\n", 0, at) + 1:at]
+    best = (-1, default)
+    for year, pos in (a for a in acts if a):
+        for m in re.finditer(rf"\b{year}\s*poz\.\s*{pos}\b|(?<![\d/]){year}/{pos}\b", segment):
+            best = max(best, (m.start(), (year, pos)))
+    return best[1]
+
+
 def collective_until(scope: str, changes: list) -> str:
     """Akt bez t.j. zapisany zbiorczo „(N zmian; … ELI RRRR-MM-DD)”: data odczytu, jeżeli N zgadza się z ELI
     (zmiany ogłoszone przed tą datą); przy innej liczbie "" — każda niewymieniona zmiana jest znaleziskiem."""
@@ -425,7 +436,7 @@ def main() -> int:
             # aktu bez t.j. — z samych znaczników nagłówka.
             for zm in STAGE_RE.finditer(scope):
                 date, cid = zm.group(1), f"DU/{zm.group(2)}/{zm.group(3)}"
-                if date <= args.dzis:
+                if date <= args.dzis or marker_owner(scope, zm.start(), acts, (year, pos)) != (year, pos):
                     continue
                 try:
                     title = titles.get(cid) or eli_json(cid, args.cache).get("title", "")

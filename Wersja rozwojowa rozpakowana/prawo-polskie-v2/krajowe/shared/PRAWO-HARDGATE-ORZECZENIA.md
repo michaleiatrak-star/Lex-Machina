@@ -412,7 +412,7 @@ mimo to WPROWADZAĆ W BŁĄD co do tego, KTO faktycznie tak twierdzi.
 
 > ⭐⭐⭐ PRECEDENS UZASADNIAJĄCY SCENARIUSZ C (dodano 2026-08-14, na
 > żądanie użytkownika) — postanowienie NSA z 23.06.2026, sygn.
-> **I FZ 104/26** (skład: SSNSA Sylwester Marciniak), ✅ zweryfikowane
+> **I FZ 104/26**, ✅ zweryfikowane
 > 8+ zgodnych źródeł (rp.pl, infor.pl, inforlex.pl [pełny tekst],
 > gazetaprawna.pl, lex.media.pl, forsal.pl, taxbooster.pl, telko.in).
 >

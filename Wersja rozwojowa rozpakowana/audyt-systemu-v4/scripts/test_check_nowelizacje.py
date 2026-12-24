@@ -10,7 +10,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 SCRIPT = Path(__file__).resolve().parent / "check_nowelizacje.py"
 sys.path.insert(0, str(SCRIPT.parent))
-from check_nowelizacje import collective_until  # noqa: E402
+from check_nowelizacje import collective_until, marker_owner  # noqa: E402
 
 ACTS = {
     "DU/2024/1221": {"title": "Ustawa A", "promulgation": "2024-08-12", "references": {"Akty zmieniające": [
@@ -52,6 +52,14 @@ class OriginalActTest(unittest.TestCase):
                        "2025/1734 [OD 2027-01-18: 2025/1734] — art. 72a (dodany), 73).")
         self.assertIn("ZNALEZISKA=0", out)
         self.assertRegex(reg, r"\| 2027-01-18 \| 2025/1734 — Druga ustawa o zmianie A \| 2024/1221 \| art\. 72a \(dodany\), 73 \|")
+
+    def test_marker_belongs_to_nearest_act(self):
+        line = "A — t.j. Dz.U. 2026 poz. 10 (zm. 2026/50 [OD 2027-01-01: 2026/50]); B — t.j. Dz.U. 2026 poz. 20 (zm. 2026/60 [OD 2027-02-01: 2026/60])"
+        acts = [("2026", "10"), ("2026", "20")]
+        first, second = line.index("[OD 2027-01"), line.index("[OD 2027-02")
+        for default in acts:
+            self.assertEqual(marker_owner(line, first, acts, default), ("2026", "10"))
+            self.assertEqual(marker_owner(line, second, acts, default), ("2026", "20"))
 
     def test_collective_count_must_match(self):
         changes = [("DU/2025/637", "", "2025-05-15", ""), ("DU/2025/1734", "", "2025-12-09", "")]
