@@ -116,7 +116,10 @@ Kwalifikacja: postępowanie przed UP RP / skarga do WSA / postępowanie
 Właściwy organ: UP RP / WSA w Warszawie (z zasady dla decyzji UP RP) /
   sąd dyscyplinarny PIRP / sąd cywilny
   ↓
-Środek: odwołanie / skarga do WSA (30 dni od doręczenia uchwały KRRP — art. 23a ust. 4) /
+Środek: decyzja UP RP w sprawie własności przemysłowej — wniosek o ponowne
+  rozpatrzenie, 2 miesiące od doręczenia, przy postanowieniu 1 miesiąc (art. 244
+  ust. 1 i 4 PWP, t.j. Dz.U. 2023 poz. 1170), skarga do sądu administracyjnego
+  (art. 248 PWP) / skarga do WSA (30 dni od doręczenia uchwały KRRP — art. 23a ust. 4) /
   pozew / odwołanie dyscyplinarne
   ↓
 Walidacja formalna: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md

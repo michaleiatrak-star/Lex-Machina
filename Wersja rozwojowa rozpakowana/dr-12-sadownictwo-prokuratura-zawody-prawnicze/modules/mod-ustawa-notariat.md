@@ -43,7 +43,8 @@ Postępowanie dyscyplinarne notariuszy — Prawo o notariacie, Rozdział 6
   → wniosek o wszczęcie: Minister Sprawiedliwości lub rada właściwej izby
     notarialnej (art. 58); rzecznicy sądów dyscyplinarnych izb i Wyższego Sądu
     Dyscyplinarnego — notariusze z wyboru (art. 55); odwołanie — 14 dni od
-    otrzymania orzeczenia z uzasadnieniem (art. 63 § 1); przedawnienie — 5 lat (art. 52)
+    otrzymania orzeczenia z uzasadnieniem (art. 63 § 1); przedawnienie — 5 lat,
+    a przy znamionach przestępstwa nie wcześniej niż karne (art. 52 § 1–2)
   → Pomocniczo stosuje się przepisy postępowania karnego
   → Kasacja do Sądu Najwyższego możliwa w określonych przypadkach (art. 63a-63c)
   ✅ VER: 2026-07-02 (zadanie specjalne, na żądanie użytkownika)

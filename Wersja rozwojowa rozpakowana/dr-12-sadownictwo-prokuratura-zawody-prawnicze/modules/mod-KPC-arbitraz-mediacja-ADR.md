@@ -141,8 +141,8 @@ PODSTAWA PRAWNA (KPC art. 183² i n., Dz.U. 2026 poz. 468 t.j.):
 ⚡ NOWOŚĆ — Dz.U. 2025 poz. 1172 (ustawa z 5.08.2025, zmiana Prawa o
 ustroju sądów powszechnych, w życie 1.03.2026):
   → nowy art. 157b § 4 USP: stały mediator MA OBOWIĄZEK posiadania konta
-    w portalu informacyjnym sądów (ten sam portal, który dla rzeczników
-    patentowych wprowadziła nowelizacja Dz.U. 2025 poz. 1679 — patrz
+    w portalu informacyjnym sądów (art. 53e USP; Dz.U. 2025 poz. 1679
+    dodała tylko numer PESEL do listy rzeczników patentowych — patrz
     DR-12/mod-ustawa-rzecznicy-patentowi-zawod)
   → ✅ VER: komunikat Sądu Okręgowego w Łodzi, 2026-06-15
 
@@ -244,7 +244,8 @@ Przed końcową odpowiedzią sprawdź:
   (przestępstwo, dokument podrobiony lub przerobiony, prawomocny wyrok w tej
   samej sprawie) termin 2 miesięcy liczy się od dowiedzenia się o podstawie,
   nie później niż 5 LAT od doręczenia wyroku stronie (art. 1208 § 2).
-  Uznanie i stwierdzenie wykonalności: na wniosek strony (art. 1213 § 1).
+  Uznanie i stwierdzenie wykonalności: na wniosek strony (art. 1213 § 1)
+  do sądu apelacyjnego (art. 1213¹ § 1).
 □ Czy uwzględniono skutki dla biegu przedawnienia?
 □ Czy sprawdzono skutki podatkowe, ubezpieczeniowe i kosztowe ugody?
 □ Jeśli sprawa dotyczy STATUSU mediatora — czy rozróżniono mediatora

@@ -88,7 +88,7 @@ przedłużającej okres obowiązywania).
 |---|---|---|
 | specustawa drogowa | z 10.04.2003 o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych | Decyzja ZRID zastępująca kilka odrębnych decyzji administracyjnych; wywłaszczenia pod drogi |
 | specustawa mieszkaniowa | z 5.07.2018 o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących | Uproszczona procedura lokalizacyjna dla inwestycji mieszkaniowych, z pominięciem MPZP. **Wygasła 1.09.2026** (art. 59 tej ustawy w brzmieniu DU/2026/781; ELI DU/2018/1496: wygaśnięcie aktu); uchwały i sprawy w toku — przepisy przejściowe ustawy 2023/1688 (art. 70, 75–76) i 2026/781 (art. 13) (KOREKTA 2026-12-16: brak wskazania wygaśnięcia) |
-| specustawa koronawirusowa | z 2.03.2020 o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19... | Szeroki pakiet odstępstw międzybranżowych (terminy, zamówienia, praca zdalna) |
+| specustawa koronawirusowa | z 2.03.2020 o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19... | Szeroki pakiet odstępstw międzybranżowych (terminy, zamówienia, praca zdalna). **W tej części w większości wygasła**: art. 3 (praca zdalna), 15zzr i 15zzs (terminy) uchylone, art. 6 ust. 1–2 (zamówienia) utraciły moc; stan epidemii odwołany 16.05.2022. Przed użyciem sprawdź każdy artykuł w t.j. (Dz.U. 2025 poz. 764 ze zm.) |
 | specustawa o pomocy obywatelom Ukrainy | z 12.03.2022 o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa | Do 4.03.2026: legalizacja pobytu, świadczenia, rynek pracy — odstępstwo od ogólnego reżimu cudzoziemskiego. **Od 5.03.2026 w tej części wygaszona** (DU/2026/203, art. 17 i 54; m.in. uchylone art. 1–4a i 6–12b): legalność pobytu beneficjentów ochrony czasowej — art. 106 ustawy z 13.06.2003 o udzielaniu cudzoziemcom ochrony; świadczenia i praca — ustawy przedmiotowe. W ustawie (t.j. DU/2026/1293) pozostały m.in. karta pobytu dla osób ze statusem UKR (art. 42c–42x) i Fundusz Pomocy |
 | specustawa EURO 2012 | z 7.09.2007 o przygotowaniu finałowego turnieju UEFA EURO 2012 | Wzorzec dla późniejszych specustaw "wydarzeniowych" (ŚDM Kraków i in.) |
 | specustawa stoczniowa | z 19.12.2008 o postępowaniu kompensacyjnym w podmiotach o szczególnym znaczeniu dla przemysłu stoczniowego | Sektorowa, restrukturyzacyjna |
@@ -224,8 +224,8 @@ KROK G5 — Zapisz graf jako tabelę w analizie sprawy (nie jako oddzielny
 | Akt ogólny wyłączany | Zakres wyłączenia | Klauzula |
 |---|---|---|
 | KPA (art. 156–158) | Brak stwierdzenia nieważności ostatecznej decyzji ZRID, gdy wniosek złożono po 60 dniach od ostateczności, a budowę rozpoczęto (wyjątki: art. 31 ust. 2a). Art. 31 § 3 KPA nie jest tu wyłączony — KPA stosuje się z zastrzeżeniem przepisów ustawy (art. 11c) | Wprost (art. 31 ust. 1) |
-| Ustawa o gospodarce nieruchomościami | Standardowa procedura wywłaszczenia zastąpiona przez ZRID | Wprost |
-| Prawo budowlane | Odrębne decyzje (lokalizacyjna, podziałowa) zastąpione jedną decyzją ZRID | Wprost |
+| Ustawa o gospodarce nieruchomościami | Standardowa procedura wywłaszczenia zastąpiona przez ZRID; w sprawach nieuregulowanych w rozdziale o nabywaniu nieruchomości ustawę stosuje się (art. 23), odszkodowanie — odpowiednio (art. 12 ust. 5) | Wprost |
+| Prawo budowlane | Nie jest wyłączone: w sprawach nieuregulowanych stosuje się je odpowiednio, z wyjątkiem art. 28 ust. 2. ZRID zatwierdza podział nieruchomości oraz projekt zagospodarowania i projekt architektoniczno-budowlany (art. 11f ust. 1 pkt 5 i 7) | Wprost (art. 11i ust. 1) |
 | Ustawa o planowaniu i zagospodarowaniu przestrzennym | Przepisów o planowaniu nie stosuje się w ogóle do spraw zezwolenia na realizację inwestycji drogowej (zgodności z MPZP nie bada się) | Wprost (art. 11i ust. 2) |
 
 ⛔ Tabela ilustracyjna — każdy wiersz wymaga potwierdzenia aktualnego brzmienia

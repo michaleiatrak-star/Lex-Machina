@@ -62,6 +62,12 @@ tylko na podstawie ustawy, w drodze rozporządzenia podawanego dodatkowo do
 publicznej wiadomości; ustawa określa zasady działania organów i zakres
 ograniczeń praw/wolności; działania muszą być proporcjonalne do zagrożenia
 i zmierzać do jak najszybszego przywrócenia normalnego funkcjonowania państwa.
+Straty majątkowe z ograniczeń w czasie stanu nadzwyczajnego: ustawa z 22.11.2002
+(Dz.U. 2002 nr 233 poz. 1955) — odszkodowanie od Skarbu Państwa bez utraconych
+korzyści (art. 2–3), wniosek do wojewody (art. 4), decyzja ostateczna w 3 miesiące
+(art. 5), powództwo w 30 dni od doręczenia decyzji (art. 6), przedawnienie: rok od
+dowiedzenia się o stracie, najpóźniej 3 lata od zniesienia stanu (art. 8). Nie dotyczy
+stanu epidemii.
 
 **Art. 232 (najistotniejszy dla klęsk żywiołowych/katastrof):** w celu
 zapobieżenia skutkom katastrof naturalnych lub awarii technicznych
@@ -165,7 +171,8 @@ z tej samej rodziny zagadnień co MOD-SPECUSTAWY sekcja 5 (graf zależności)
 
 ### 3.3 Stan zagrożenia epidemicznego / stan epidemii (ustawa z 5.12.2008)
 
-Ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi —
+Ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi
+(t.j. Dz.U. 2025 poz. 1675 ze zm.) —
 art. 46, 46a, 46b (art. 46a–46b dodane od 8.03.2020) — wprowadza WŁASNE
 "stany": **stan zagrożenia epidemicznego** i **stan epidemii**: na obszarze
 województwa lub jego części ogłasza je WOJEWODA (na wniosek państwowego
@@ -321,7 +328,12 @@ KROK 1 — Czy zagrożenie ma charakter katastrofy naturalnej lub awarii
 
 KROK 2 — Czy rząd FAKTYCZNIE wprowadził stan klęski żywiołowej?
   TAK → stosuj reżim art. 228 ust. 3-5 Konstytucji + ustawę o stanie
-        klęski żywiołowej wprost.
+        klęski żywiołowej wprost. Granica: w stanie klęski żywiołowej wolno
+        ograniczyć tylko prawa wymienione w art. 233 ust. 3 Konstytucji
+        (art. 22, art. 41 ust. 1, 3 i 5, art. 50, art. 52 ust. 1, art. 59
+        ust. 3, art. 64, art. 65 ust. 1, art. 66); w żadnym stanie wyłącznie
+        z powodu rasy, płci, języka, wyznania lub jego braku, pochodzenia
+        społecznego, urodzenia oraz majątku (art. 233 ust. 2).
   NIE → zagrożenie jest zarządzane na OSI B (zarządzanie kryzysowe /
         ochrona ludności) — ALE sprawdź, czy ograniczenia praw i wolności
         wprowadzone w tym trybie mają podstawę USTAWOWĄ (art. 31 ust. 3
@@ -343,7 +355,10 @@ KROK 4 — Czy zagrożenie ma charakter wojenny lub godzi w porządek
          epidemiologiczne)?
   TAK → możliwy stan wojenny lub stan wyjątkowy (Prezydent RP na wniosek RM,
         kontrola Sejmu w 48h) → OŚ A, inna procedura wprowadzenia niż stan
-        klęski żywiołowej.
+        klęski żywiołowej. Także wtedy nie wolno ograniczyć praw z art. 233
+        ust. 1 Konstytucji (m.in. godność, życie, humanitarne traktowanie,
+        odpowiedzialność karna, sąd, dobra osobiste, sumienie i religia,
+        petycje, rodzina i dziecko).
   NIE → zwykłe środki konstytucyjne i ustawowe, brak podstaw do sięgania po
         którykolwiek z powyższych reżimów nadzwyczajnych.
 ```

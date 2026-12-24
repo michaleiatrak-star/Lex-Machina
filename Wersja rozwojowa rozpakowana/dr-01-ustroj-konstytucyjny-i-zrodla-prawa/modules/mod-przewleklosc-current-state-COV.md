@@ -19,7 +19,7 @@ Przed analizą ustal:
 2. organ prowadzący/nadzorujący;
 3. kto jest uprawniony do wniesienia skargi;
 4. sąd właściwy do jej rozpoznania;
-5. żądanie stwierdzenia przewlekłości i ewentualne żądanie odpowiedniej sumy pieniężnej;
+5. żądanie stwierdzenia przewlekłości i przytoczenie okoliczności je uzasadniających (art. 6 ust. 2 — ich brak oznacza odrzucenie skargi bez wezwania do uzupełnienia, art. 9 ust. 1) oraz ewentualne żądanie odpowiedniej sumy pieniężnej;
 6. związek z postępowaniem głównym i dalszymi roszczeniami.
 
 Ocena przewlekłości nie jest mechanicznym liczeniem czasu. Zawsze odczytaj aktualne ustawowe kryteria i uwzględnij charakter sprawy, stopień zawiłości, znaczenie sprawy dla strony oraz zachowanie organów i uczestników.

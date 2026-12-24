@@ -624,6 +624,14 @@
    "wiersz": "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-zaskarzanie-decyzji-wlasnosci.md: decyzja nadzorcza stała się ostateczna (art. 160 § 6)",
    "wynik": "zgodne"
   },
+  "44c03d963a25b25a": {
+   "brzmienie": "39ae687c69ed",
+   "data": "2026-12-24",
+   "przepis": "DU/2026/143 art. 244: 2 m",
+   "uwaga": "przeczytane: wartość albo jednostka z innego aktu lub ustępu powołanego w wierszu",
+   "wiersz": "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-rzecznicy-patentowi-zawod.md: rozpatrzenie, 2 miesiące od doręczenia, przy postanowieniu 1 miesiąc (art. 244",
+   "wynik": "zgodne"
+  },
   "44e75c3b4a5bd3ea": {
    "brzmienie": "729db0006ff6",
    "data": "2026-12-22",
@@ -2211,10 +2219,11 @@
    "wartosci": 3
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-ZTP-przepisy-przejsciowe-doktryna.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1342": [
      "165",
+     "2",
      "4",
      "5"
     ]
@@ -2248,7 +2257,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "83d2f638f9fc",
+   "sha": "b6acf9f771c5",
    "wartosci": 0
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-mandat-posla-senatora-current-state-COV.md": {
@@ -2414,11 +2423,13 @@
    "wartosci": 1
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-przewleklosc-current-state-COV.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2023/1725": [
      "2",
-     "5"
+     "5",
+     "6",
+     "9"
     ]
    },
    "odczyt": {
@@ -2441,11 +2452,11 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "bdffbf24b37d",
+   "sha": "d6a28aceb034",
    "wartosci": 0
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-specustawy-lex-specialis-graf-zaleznosci.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {},
    "odczyt": {
     "akty": {
@@ -2499,42 +2510,58 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "a3ccd0301b67",
+   "sha": "5a6ae2f2cd71",
    "wartosci": 0
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-stany-nadzwyczajne-sytuacje-kryzysowe.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2017/1928": [
      "1",
      "15",
+     "22",
      "27",
      "3",
-     "5"
+     "4",
+     "5",
+     "6",
+     "8"
     ],
     "DU/2025/112": [
      "1",
      "15",
+     "22",
      "27",
      "3",
-     "5"
+     "4",
+     "5",
+     "6",
+     "8"
     ],
     "DU/2026/1543": [
      "1",
      "15",
+     "22",
      "27",
      "3",
      "31",
      "38",
-     "5"
+     "4",
+     "5",
+     "6",
+     "8"
     ],
     "DU/2026/574": [
      "1",
      "15",
+     "22",
      "27",
      "3",
      "31",
-     "5"
+     "4",
+     "5",
+     "6",
+     "8"
     ]
    },
    "odczyt": {
@@ -2610,12 +2637,12 @@
     "sha": "de7b48762c57"
    },
    "otwarte": 0,
-   "porownane": 0,
-   "sha": "de7b48762c57",
-   "wartosci": 9
+   "porownane": 2,
+   "sha": "7f0e190ad487",
+   "wartosci": 12
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-ustawa-KRS-i-ustroj-wladzy.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {},
    "odczyt": {
     "akty": {
@@ -2704,12 +2731,16 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "61e7cb81c4db",
-   "wartosci": 4
+   "sha": "0ed5dfd87a12",
+   "wartosci": 5
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-ustawa-SN-sad-najwyzszy.md": {
-   "data": "2026-12-22",
-   "mechaniczna": {},
+   "data": "2026-12-24",
+   "mechaniczna": {
+    "DU/2024/622": [
+     "95"
+    ]
+   },
    "odczyt": {
     "akty": {
      "DU/2024/622": [
@@ -2728,9 +2759,9 @@
     "sha": "73ca5f0ae704"
    },
    "otwarte": 0,
-   "porownane": 0,
-   "sha": "73ca5f0ae704",
-   "wartosci": 0
+   "porownane": 1,
+   "sha": "5e9f28133789",
+   "wartosci": 1
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-ustawa-partie-polityczne-referendum.md": {
    "data": "2026-12-24",
@@ -2740,8 +2771,10 @@
      "11",
      "13",
      "2",
+     "20",
      "4",
-     "5"
+     "5",
+     "6"
     ],
     "DU/2023/1215": [
      "11",
@@ -2763,12 +2796,14 @@
      "38c",
      "38d",
      "4",
-     "5"
+     "5",
+     "63"
     ],
     "DU/2025/300": [
      "11",
      "13",
      "2",
+     "20",
      "23",
      "24",
      "25",
@@ -2778,14 +2813,18 @@
      "4",
      "5",
      "55",
+     "56",
      "61",
+     "63",
      "66",
-     "67"
+     "67",
+     "77"
     ],
     "DU/2025/472": [
      "11",
      "13",
      "2",
+     "20",
      "23",
      "24",
      "25",
@@ -2794,7 +2833,10 @@
      "38",
      "4",
      "5",
-     "55"
+     "55",
+     "56",
+     "63",
+     "66"
     ]
    },
    "odczyt": {
@@ -2913,9 +2955,9 @@
     "sha": "4506c1b04468"
    },
    "otwarte": 0,
-   "porownane": 12,
-   "sha": "7dbd55c64dab",
-   "wartosci": 20
+   "porownane": 13,
+   "sha": "11751669462e",
+   "wartosci": 22
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-umowy-nazwane/czesc-01-sprzedaz-rekojmia-zamiana-dostawa.md": {
    "data": "2026-12-24",
@@ -63826,12 +63868,14 @@
    "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/334": [
-     "157b"
+     "157b",
+     "53e"
     ],
     "DU/2026/468": [
      "1206",
      "1208",
      "1213",
+     "1213_1",
      "1215",
      "183_2"
     ]
@@ -63944,7 +63988,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "d037acad1c7d",
+   "sha": "1f296b3d93be",
    "wartosci": 9
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-KPC-biegli-sadowi-opinie.md": {
@@ -64391,6 +64435,7 @@
      "4c",
      "5",
      "6",
+     "68",
      "7",
      "75a",
      "77",
@@ -64413,6 +64458,7 @@
      "49",
      "5",
      "6",
+     "68",
      "7",
      "75a",
      "77",
@@ -64428,6 +64474,7 @@
      "49",
      "5",
      "6",
+     "68",
      "7",
      "77"
     ],
@@ -64445,6 +64492,7 @@
      "49a",
      "5",
      "6",
+     "68",
      "7",
      "77",
      "85",
@@ -64462,6 +64510,7 @@
      "49",
      "5",
      "6",
+     "68",
      "7",
      "750",
      "77",
@@ -64502,6 +64551,7 @@
      "49",
      "5",
      "6",
+     "68",
      "7",
      "77",
      "85",
@@ -64600,8 +64650,8 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "6d415359b571",
-   "wartosci": 5
+   "sha": "1532fde97c50",
+   "wartosci": 6
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-komornicy-sadowi-zawod.md": {
    "data": "2026-12-24",
@@ -64612,6 +64662,7 @@
      "27",
      "28",
      "29",
+     "30",
      "34",
      "36",
      "41",
@@ -64623,6 +64674,7 @@
      "27",
      "28",
      "29",
+     "30",
      "34",
      "36",
      "41",
@@ -64634,6 +64686,7 @@
      "27",
      "28",
      "29",
+     "30",
      "34",
      "36",
      "41",
@@ -64647,6 +64700,7 @@
      "27",
      "28",
      "29",
+     "30",
      "34",
      "36",
      "41",
@@ -64662,6 +64716,7 @@
      "27",
      "28",
      "29",
+     "30",
      "34",
      "36",
      "41",
@@ -64677,6 +64732,7 @@
      "27",
      "28",
      "29",
+     "30",
      "34",
      "36",
      "37",
@@ -64784,9 +64840,9 @@
     "sha": "c71f58b761f1"
    },
    "otwarte": 0,
-   "porownane": 11,
-   "sha": "7acdc2e48f22",
-   "wartosci": 21
+   "porownane": 12,
+   "sha": "be0f8b731481",
+   "wartosci": 23
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-lekarz-sadowy.md": {
    "data": "2026-12-23",
@@ -65140,7 +65196,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "cb5e63904343",
+   "sha": "91fa3f38c815",
    "wartosci": 3
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow.md": {
@@ -65153,10 +65209,12 @@
      "122"
     ],
     "DU/2026/143": [
-     "121"
+     "121",
+     "122"
     ],
     "DU/2026/881": [
      "121",
+     "122",
      "252"
     ]
    },
@@ -65325,11 +65383,11 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "11473b8972d7",
+   "sha": "f27a14e878ee",
    "wartosci": 8
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-radcowie-prawni.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1564": [
      "3",
@@ -65343,7 +65401,6 @@
      "8"
     ],
     "DU/2026/143": [
-     "12a",
      "168",
      "169",
      "171",
@@ -65484,8 +65541,8 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "d95d8ff1e866",
-   "wartosci": 1
+   "sha": "0b32fd336abf",
+   "wartosci": 2
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF.md": {
    "data": "2026-12-23",
@@ -65585,7 +65642,7 @@
    "wartosci": 3
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-rzecznicy-patentowi-zawod.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1564": [
      "25",
@@ -65604,12 +65661,14 @@
      "66"
     ],
     "DU/2026/143": [
+     "244",
      "25",
      "63",
      "66"
     ],
     "DU/2026/490": [
      "23a",
+     "244",
      "25"
     ],
     "DU/2026/778": [
@@ -65708,9 +65767,9 @@
     "sha": "c9b3a7cb4910"
    },
    "otwarte": 0,
-   "porownane": 1,
-   "sha": "c9b3a7cb4910",
-   "wartosci": 7
+   "porownane": 3,
+   "sha": "623d222cccc7",
+   "wartosci": 9
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-sedziowie-referendarze-kuratorzy.md": {
    "data": "2026-12-23",

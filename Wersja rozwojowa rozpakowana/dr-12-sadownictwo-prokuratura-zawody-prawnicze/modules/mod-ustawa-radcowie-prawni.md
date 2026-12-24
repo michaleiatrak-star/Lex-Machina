@@ -56,11 +56,11 @@ Nowelizacja obejmuje m.in.:
 - model obowiązkowego ubezpieczenia OC i zadania Krajowej Izby Radców Prawnych;
 - zadania i kompetencje organów samorządu;
 - uprawnienia KIRP w postępowaniach cywilnych, karnych, administracyjnych i sądowoadministracyjnych przez nowy art. 60a;
-- zmianę katalogu podmiotów uprawnionych do kasacji od prawomocnego orzeczenia Wyższego Sądu Dyscyplinarnego;
+- przedmiot kasacji do SN: prawomocne orzeczenie WSD kończące postępowanie w drugiej instancji (uprawnieni: strony, MS, RPO, Prezes KRRP); uchylono wstrzymanie wykonania orzeczenia do czasu kasacji;
 - odpowiedzialność dyscyplinarną związaną z obowiązkiem ubezpieczeniowym;
 - nowy rozdział 6a i art. 74² penalizujący nieuprawnione posługiwanie się tytułem „radca prawny” lub oznaczeniem kancelarii.
 - **art. 12 ust. 1** (ust. 2 uchylony): „Radca prawny podczas wykonywania czynności zawodowych lub w związku z ich wykonywaniem korzysta z ochrony przysługującej funkcjonariuszowi publicznemu na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny” ✅ [VER] RZĄD 1 2026-10-09 (ELI DU/2026/731 text.pdf). Ustawa nie zmienia KK (art. 115 § 13): radca korzysta z ochrony, nie jest funkcjonariuszem publicznym. Kwalifikacja czynu przeciwko radcy → DR-03 `mod-KK-art222-226-ochrona-funkcjonariusza`. Analogiczna ochrona adwokata od 17.10.2026 (Dz.U. 2026 poz. 1290) → `mod-ustawa-adwokatura.md` sekcja 8a;
-- **art. 12a** — strój urzędowy radcy prawnego (toga z żabotem i wypustką koloru ciemnoniebieskiego; rozporządzenie MS);
+- **art. 12a** — strój urzędowy radcy prawnego (toga z żabotem i wypustką koloru ciemnoniebieskiego; rozporządzenie MS: Dz.U. 2026 poz. 1623, od 18.12.2026);
 - **art. 8a** — ochrona oznaczeń „kancelaria radcy prawnego” i „kancelaria radców prawnych”.
 
 **HARD GATE:** gdy sprawa dotyczy zdarzenia sprzed 18.06.2026, sprawdź przepisy przejściowe nowelizacji; w szczególności ustawa zawiera osobne reguły dla części spraw dyscyplinarnych i danych.
@@ -94,7 +94,7 @@ Nie zastępuj KERP stanowiskiem komisji etyki ani opracowaniem prasowym. Stanowi
 
 ## 7. OC i opłaty
 
-Po nowelizacji 2026 szczególnie uważnie sprawdzaj aktualny model OC w ustawie i aktach wykonawczych. Kwot, sum gwarancyjnych i stawek nie utrwalaj w module.
+Po nowelizacji 2026 szczególnie uważnie sprawdzaj aktualny model OC w ustawie i aktach wykonawczych. Umowę zawiera KIRP na rachunek radców; rezygnacja z dowodem własnej umowy — do dziekana w 14 dni od udostępnienia informacji o umowie albo od uzyskania prawa wykonywania zawodu (art. 22⁷ ust. 3, 5, 7). Zakres i suma: rozporządzenie Dz.U. 2026 poz. 1652, od 19.12.2026 (poprzednie, 2003 poz. 2135, straciło moc; umowy wcześniejsze trwają do końca swojego okresu — § 5). Kwot, sum gwarancyjnych i stawek nie utrwalaj w module.
 
 Aktualne rozporządzenie o opłatach za czynności radców prawnych ma tekst jednolity ogłoszony w **Dz.U. 2026 poz. 118**. Koszty pomocy prawnej z urzędu mają odrębny obowiązujący akt — weryfikuj go osobno w ELI.
 

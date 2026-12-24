@@ -63,7 +63,8 @@ KPC — skarga na czynności komornika:
 1. Komornik = funkcjonariusz publiczny działający przy sądzie rejonowym.
 2. Wybór komornika: tylko na obszarze APELACJI, w której ma siedzibę komornik właściwy wg KPC,
    z pisemnym oświadczeniem przy wniosku; NIE w egzekucji z nieruchomości, wydaniu
-   nieruchomości, wprowadzeniu w posiadanie i opróżnieniu pomieszczeń (art. 10 ust. 1–3).
+   nieruchomości, wprowadzeniu w posiadanie, opróżnieniu pomieszczeń ani tam, gdzie przepisy
+   o egzekucji z nieruchomości stosuje się odpowiednio (art. 10 ust. 1–3).
    Komornik z wyboru odmawia przy zaległości lub wpływie ponad progi z ust. 4.
 3. Odpowiedzialność za szkodę: komornik za niezgodne z prawem działanie lub zaniechanie, a Skarb
    Państwa SOLIDARNIE z nim (art. 36 ust. 1–2) — pozywaj obu.
@@ -72,16 +73,18 @@ KPC — skarga na czynności komornika:
    doręczenia zawiadomienia o wszczęciu (ust. 2). Umorzenie na wniosek wierzyciela lub z art. 824
    § 1 pkt 4 KPC: 5% pozostałej kwoty od wierzyciela; dłużnika obciąża opłata, gdy spełnił
    świadczenie lub zawarł porozumienie w miesiąc od zawiadomienia (5%) albo później (10%)
-   (art. 29 ust. 1); wniosek przed doręczeniem zawiadomienia — 100 zł (ust. 2).
+   (art. 29 ust. 1); wniosek przed doręczeniem zawiadomienia — 100 zł (ust. 2). Przy świadczeniach
+   powtarzających się (np. alimenty) 5% w tych wypadkach umorzenia obciąża dłużnika, nie wierzyciela (ust. 3).
    Suma opłat stosunkowych w sprawie: 150–50 000 zł (art. 25 ust. 1); opłata minimalna przy świadczeniach
    pieniężnych: 150, 200 albo 300 zł zależnie od sposobu i terminu wyegzekwowania (art. 28). Umorzenie z innych
    przyczyn (np. bezskuteczność): 150 zł od wierzyciela, z wyjątkami (art. 29 ust. 4–5).
+   Wszczęcie oczywiście niecelowe albo wskazanie osoby niebędącej dłużnikiem: 10% od wierzyciela (art. 30).
 5. OC: obowiązkowe (art. 37 UKS); minimalna suma gwarancyjna: równowartość 100 000 euro na zdarzenie
    (§ 4 rozp. Ministra Finansów z 25.06.2019, Dz.U. 2019 poz. 1321).
 6. Skarga na czynności komornika: art. 767 KPC — wnosi się ją DO KOMORNIKA, który dokonał czynności lub jej
    zaniechał (§ 5); rozpoznaje sąd rejonowy wg siedziby kancelarii (§ 1). Termin tygodniowy (§ 4): od czynności,
    gdy skarżący był obecny lub zawiadomiony o jej terminie; inaczej od zawiadomienia o dokonaniu, a bez niego
-   od powzięcia wiadomości. Nie przysługuje m.in. na wezwanie do usunięcia braków i zawiadomienie o terminie (§ 1¹).
+   od powzięcia wiadomości; na zaniechanie — od dowiedzenia się, że czynność miała być dokonana. Nie przysługuje m.in. na wezwanie do usunięcia braków i zawiadomienie o terminie (§ 1¹).
    Wniesienie nie wstrzymuje egzekucji, chyba że sąd postanowi inaczej (art. 767² § 2).
 
 ## WALIDACJA INTAKE

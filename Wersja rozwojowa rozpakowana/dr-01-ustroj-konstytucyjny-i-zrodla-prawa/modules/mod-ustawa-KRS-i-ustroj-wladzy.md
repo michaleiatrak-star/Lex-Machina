@@ -96,7 +96,7 @@ WŁADZA SĄDOWNICZA (art. 10 ust. 2, art. 173 Konstytucji):
 | Wniosek do Prezydenta o powołanie sędziego | KRS przedstawia kandydaturę; Prezydent powołuje | art. 179 Konstytucji |
 | Opiniowanie projektów aktów prawnych | Opinie do projektów dot. sądownictwa | ustawa o KRS — weryfikuj w ELI (RZĄD 1) |
 | Wniosek do TK | O zgodność aktów normatywnych z Konstytucją — tylko w zakresie niezależności sądów i niezawisłości sędziów | art. 186 ust. 2 Konstytucji |
-| Postępowania dyscyplinarne | Uczestnictwo w trybie dyscyplinarnym sędziów | ustawa o KRS — weryfikuj w ELI (RZĄD 1) |
+| Postępowania dyscyplinarne | Żądanie podjęcia czynności wyjaśniających przez rzecznika dyscyplinarnego; odwołanie od wyroku sądu dyscyplinarnego I instancji w 30 dni od doręczenia | art. 114 § 1 i art. 121 § 1 PUSP (sędziowie sądów powszechnych) |
 
 **Zaskarżenie uchwały KRS:**
 ```

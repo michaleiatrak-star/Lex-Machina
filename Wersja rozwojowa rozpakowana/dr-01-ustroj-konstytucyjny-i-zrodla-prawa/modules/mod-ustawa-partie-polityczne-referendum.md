@@ -125,9 +125,9 @@ Partie odwołujące się w swoich programach do totalitarnych metod i praktyk dz
 
 | Rodzaj | Organ zarządzający | Tryb |
 |---|---|---|
-| Zarządzane przez Sejm: z własnej inicjatywy albo na wniosek Senatu, RM lub obywateli (500 000 podpisów, art. 61, 63 URef) | Sejm (uchwała bezwzgl. większością w obecności ≥ połowy ustawowej liczby posłów) | art. 125 ust. 2 Konstytucji |
+| Zarządzane przez Sejm: z własnej inicjatywy albo na wniosek Senatu, RM lub obywateli (500 000 podpisów, art. 61, 63 URef; wniosek obywateli nie może dotyczyć wydatków i dochodów, w szczególności podatków i innych danin, obronności państwa ani amnestii — art. 63 ust. 2) | Sejm (uchwała bezwzgl. większością w obecności ≥ połowy ustawowej liczby posłów) | art. 125 ust. 2 Konstytucji |
 | Za zgodą Senatu — zarządza Prezydent | Prezydent + zgoda Senatu (bezwzgl. większością) | art. 125 ust. 2 Konstytucji |
-| Zatwierdzające zmianę Konstytucji (rozdz. I, II, XII) | na żądanie podmiotów z art. 235 ust. 1 (1/5 posłów, Senat, Prezydent) w 45 dni od uchwalenia przez Senat; zarządza Marszałek Sejmu w ciągu 60 dni | art. 235 ust. 6 Konstytucji |
+| Zatwierdzające zmianę Konstytucji (rozdz. I, II, XII) | na żądanie podmiotów z art. 235 ust. 1 (1/5 posłów, Senat, Prezydent) w 45 dni od uchwalenia przez Senat; zarządza niezwłocznie Marszałek Sejmu, a referendum odbywa się w ciągu 60 dni od złożenia wniosku (art. 77 ust. 3–4 URef) | art. 235 ust. 6 Konstytucji |
 
 ### Wiążący charakter wyniku
 
@@ -162,9 +162,12 @@ Zarządzenie:
   → Odwołanie organu stanowiącego: wyłącznie na wniosek mieszkańców; wójta — także z inicjatywy rady gminy (art. 5)
   → Wniosek mieszkańców o odwołanie: po 10 miesiącach od wyboru organu albo ostatniego referendum odwoławczego
     i nie później niż 8 miesięcy przed końcem kadencji (art. 5 ust. 2); zarządza komisarz wyborczy (art. 23)
+  → Odrzucenie wniosku mieszkańców (uchwałą organu albo postanowieniem komisarza) lub niedotrzymanie terminu:
+    skarga inicjatora do sądu administracyjnego w 14 dni; skarga kasacyjna też w 14 dni (art. 20, 26)
 
 Ważność: udział co najmniej 30% uprawnionych (art. 55 ust. 1 URefLok)
   Odwołanie organu z wyborów bezpośrednich: ważne przy udziale nie mniejszym niż 3/5 liczby biorących udział w wyborze odwoływanego organu (art. 55 ust. 2)
+Wynik rozstrzygający: więcej niż połowa ważnych głosów za jednym z rozwiązań; samoopodatkowanie mieszkańców — co najmniej 2/3 (art. 56)
 
 ⚠️ Progi i warunki mogą ulec zmianie — weryfikuj aktualny t.j. w ELI (RZĄD 1).
 ```
@@ -175,6 +178,7 @@ Ważność: udział co najmniej 30% uprawnionych (art. 55 ust. 1 URefLok)
 
 ```
 Liczba podpisów: 100 000 obywateli uprawnionych do głosowania
+Przed zbiórką właściwą: komitet co najmniej 15 osób (art. 5 ust. 2 UInic) i zawiadomienie Marszałka Sejmu z projektem i 1000 podpisów wliczanych do 100 000 (art. 6 UInic)
 Procedura: Ustawa o wykonywaniu inicjatywy ustawodawczej przez obywateli
   → t.j. Dz.U. 2018 poz. 2120
 Termin na zebranie podpisów i wniesienie projektu: 3 miesiące od postanowienia Marszałka o przyjęciu zawiadomienia albo SN (art. 10 ust. 2 UInic)
@@ -190,7 +194,7 @@ Złożenie: Marszałek Sejmu; projekt niezakończony w kadencji jest rozpatrywan
 |---|---|---|---|---|---|
 | Naruszenie zakazu finansowania | Dokumenty finansowe / sprawozdanie / wyciągi | PKW / dokumenty partii | wysoka | dostęp do ksiąg | wniosek dowodowy |
 | Niezgodność programu z art. 13 Konstytucji | Program / statut / uchwały organów partii | dokumenty partii / media | średnia | interpretacja | opinia biegłego |
-| Nieważność referendum (procedura) | Uchwała zarządzająca / protokoły PKW / wyniki | PKW / Dz.U. | wysoka | termin zaskarżenia | sprawdź tryb |
+| Nieważność referendum (procedura) | Uchwała zarządzająca / protokoły PKW / wyniki | PKW / Dz.U. | wysoka | termin zaskarżenia: 7 dni | ogólnokrajowe — protest do SN od ogłoszenia wyniku w Dz.U. (art. 33–34 URef); lokalne — protest do sądu okręgowego od podania wyników do publicznej wiadomości (art. 66 URefLok) |
 
 ---
 

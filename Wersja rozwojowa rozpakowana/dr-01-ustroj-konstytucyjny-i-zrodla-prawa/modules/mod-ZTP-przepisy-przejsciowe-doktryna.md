@@ -78,7 +78,7 @@ trwale zachowane, ewentualnie z korzystniejszą procedurą dostosowawczą.
 | Orzeczenia o niepełnosprawności (nowelizacja 2024/2025) | C (+ rozszerzenie ochronne) | przepisy przejściowe objęły też sprawy w toku, na korzyść strony |
 | Bezterminowe prawo jazdy (nowelizacja 2013) | B, ograniczone do formy dokumentu | uprawnienie materialne zachowane, zmienia się tylko nośnik/termin dokumentu |
 | Kara śmierci (amnestia 1989 + KK 1997) | Wyjątek szczególny — favor rei (pkt 4) | ustawodawca świadomie złamał kontynuację na korzyść skazanego |
-| Postępowania w toku (reguła ogólna) | A (reguła domyślna w praktyce legislacyjnej) | wyraźna klauzula w przepisach końcowych ustawy zmieniającej |
+| Postępowania w toku (reguła ogólna) | A — tylko gdy ustawodawca wyraźnie to zastrzegł (§ 31 ust. 1 ZTP); przy milczeniu B | wyraźna klauzula w przepisach końcowych ustawy zmieniającej |
 
 ---
 
@@ -150,8 +150,11 @@ KROK 2 — Czy sprawa/postępowanie było wszczęte i niezakończone przed wejś
   NIE → KROK 3.
 
 KROK 3 — Czy sprawa dotyczy odpowiedzialności karnej / sankcji?
-  TAK → zbadaj art. 4 KK (favor rei) — jeśli nowe prawo jest względniejsze,
-        stosuje się WSTECZ mimo ogólnej zasady nieretroakcji. → STOP.
+  TAK → zbadaj właściwą regułę ustawy względniejszej: przestępstwo — art. 4 KK,
+        wykroczenie — art. 2 KW, przestępstwo lub wykroczenie skarbowe — art. 2
+        § 2–6 KKS, administracyjna kara pieniężna — art. 189c KPA (nie art. 4 KK).
+        Jeśli nowe prawo jest względniejsze, stosuje się WSTECZ mimo ogólnej
+        zasady nieretroakcji. → STOP.
   NIE → KROK 4.
 
 KROK 4 — Czy chodzi o uprawnienie/ekspektatywę już nabytą (dokument,
