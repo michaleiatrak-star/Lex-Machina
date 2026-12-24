@@ -17,7 +17,9 @@ lub EUR-Lex. Interpretacje organu nadzorczego (UODO) sprawdzaj na uodo.gov.pl.
 
 ```text
 Typ zdarzenia:
-  ☐ Przetwarzanie bez podstawy prawnej (art. 6 RODO)
+  ☐ Przetwarzanie bez podstawy prawnej (art. 6 RODO); przez Policję, prokuraturę
+    lub inny właściwy organ w celu zwalczania czynów zabronionych — nie RODO,
+    lecz ustawa z 14.12.2018 (Dz.U. 2023 poz. 1206)
   ☐ Naruszenie ochrony danych osobowych (art. 33–34 RODO)
   ☐ Nieuprawniony dostęp do systemu (art. 267 KK)
   ☐ Niszczenie / usuwanie danych (art. 268 i 268a KK)
@@ -90,7 +92,7 @@ Wymagania formalne art. 22²–22³ KP:
   □ Monitoring uwzględniony w układzie zbiorowym lub regulaminie pracy albo w obwieszczeniu (gdy brak układu i obowiązku regulaminu)
   □ Pracownicy poinformowani co najmniej 2 tygodnie przed uruchomieniem
   □ Oznaczenia wizualne (kamery) / informacje w systemie
-  □ Zakres monitoringu proporcjonalny do celu
+  □ Zakres monitoringu proporcjonalny do celu; bez pomieszczeń udostępnianych zakładowej organizacji związkowej (§ 1¹); sanitariaty, szatnie, stołówki, palarnie — tylko gdy niezbędne i bez naruszenia godności, sanitariaty także za uprzednią zgodą związku albo przedstawicieli pracowników (§ 2)
   □ Nagrania obrazu: przechowywane najwyżej 3 miesiące, dłużej tylko gdy stanowią lub mogą stanowić dowód w postępowaniu (art. 22² § 3–4 KP) — niezwłocznie zawiadom pracodawcę, że nagranie jest dowodem
 
 Naruszenia formalne:
@@ -117,7 +119,8 @@ Znamiona:
   § 2: Dostęp bez uprawnienia do całości lub części systemu informatycznego
        (przełamanie zabezpieczenia nie jest wymagane)
   § 3: Zakładanie lub użycie urządzenia podsłuchowego, wizualnego albo innego
-       urządzenia lub oprogramowania w celu uzyskania informacji
+       urządzenia lub oprogramowania w celu uzyskania informacji,
+       do której sprawca nie jest uprawniony (nie: nagranie własnej rozmowy)
   § 4: Ujawnienie innej osobie informacji uzyskanej w sposób z § 1–3
   § 5: Ściganie czynów z § 1–4 na wniosek pokrzywdzonego
 

@@ -13,7 +13,7 @@
 □ TAJEMNICE ZAWODOWE:
   adwokacka (art. 6 PrAdw) · lekarska (art. 40 UZL) · obrończa (art. 178 pkt 1 KPK) i spowiedzi (art. 178 pkt 2 KPK) — zakaz bezwzględny; pozostałe zawodowe: przesłuchanie tylko za zgodą sądu, art. 180 §2 KPK
 
-□ PREKLUZJA: ⛔ **art. 207 §6 KPC UCHYLONY 7.11.2019** — aktualna podstawa ogólna: **art. 205¹² KPC** (§1 gdy wyznaczono posiedzenie przygotowawcze — do zatwierdzenia planu rozprawy; §2 gdy nie wyznaczono — do zamknięcia rozprawy); postęp. gosp.: **art. 458⁵ KPC** (NIE 458¹ — 458¹ definiuje sprawę gospodarczą, 458¹¹ dotyczy wykazywania czynności dokumentem). ✅ VER 2026-08-22
+□ PREKLUZJA: ⛔ **art. 207 §6 KPC UCHYLONY 7.11.2019** — aktualna podstawa ogólna: **art. 205¹² KPC** (§1 gdy wyznaczono posiedzenie przygotowawcze — do zatwierdzenia planu rozprawy; §2 gdy nie wyznaczono — do zamknięcia rozprawy); sprawy z udziałem konsumentów: przedsiębiorca — wszystko w pozwie albo odpowiedzi na pozew (**art. 458¹⁵ KPC**); postęp. gosp.: **art. 458⁵ KPC** (NIE 458¹ — 458¹ definiuje sprawę gospodarczą, 458¹¹ dotyczy wykazywania czynności dokumentem). ✅ VER 2026-08-22
 
 □ OGRANICZENIE art. 246–247 KPC: zeznania świadków lub stron zamiast / przeciw dokumentowi, między uczestnikami czynności — z wyjątkami (dokument zagubiony, zniszczony lub zabrany; art. 74 §2–4 KC, w tym obrót między przedsiębiorcami; art. 247 — szczególne okoliczności). NIE stosuje się w sprawach z zakresu prawa pracy i ubezpieczeń społecznych (art. 473 §1 KPC)
 ```
@@ -26,7 +26,7 @@ z obowiązującym przepisem prawa. Weryfikuj online w ELI (RZĄD 1) przed wystaw
 **Lista kontrolna:**
 ```
 □ Klauzule umowne sprzeczne z przepisami bezwzględnie obowiązującymi (ius cogens)?
-  → np. wyłączenie odpowiedzialności wbrew art. 473 §2 KC, kara umowna rażąco wygórowana (nie nieważność, lecz zmniejszenie na żądanie dłużnika, art. 484 §2 KC)
+  → np. wyłączenie odpowiedzialności wbrew art. 473 §2 KC, kara umowna rażąco wygórowana (nie nieważność, lecz zmniejszenie na żądanie dłużnika, art. 484 §2 KC; wobec konsumenta — klauzula niewiążąca, art. 385¹ §1 i art. 385³ pkt 17 KC)
 □ Postanowienia naruszające przepisy ochronne (art. 385¹ KC — klauzule abuzywne)?
 □ Treść niezgodna z normą wynikającą z przepisu KP / KPC / KPK / KPA?
 □ Opis zdarzenia sprzeczny z definicją ustawową (np. „wypowiedzenie" bez zachowania formy z art. 30 §3 KP)?

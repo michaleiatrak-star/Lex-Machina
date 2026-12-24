@@ -141,12 +141,14 @@ ZASADA: Zmiana umowy PZP wymaga podstawy prawnej z art. 455 PZP.
 
 DOPUSZCZALNE ZMIANY (art. 455 PZP — weryfikuj aktualne brzmienie):
   □ Zmiany przewidziane w SWZ i umowie (klauzule przeglądowe)
-  □ Dodatkowe usługi/dostawy od dotychczasowego wykonawcy (max 50% wartości)
+  □ Dodatkowe dostawy, usługi lub roboty budowlane od dotychczasowego wykonawcy — łącznie: są niezbędne, zmiana wykonawcy niemożliwa
+    z powodów ekonomicznych lub technicznych i powodowałaby istotną niedogodność lub znaczne zwiększenie kosztów,
+    wzrost ceny każdej kolejnej zmiany max 50% wartości pierwotnej umowy (ust. 1 pkt 3)
   □ Niemożliwe do przewidzenia okoliczności (siła wyższa, zmiana prawa)
   □ Zmiana wykonawcy tylko w przypadkach z art. 455 ust. 1 pkt 2 (klauzula w umowie, sukcesja, przejęcie zobowiązań
     wobec podwykonawców); zmiana podwykonawcy — art. 462 (gdy użyczał zasobów: następca musi je mieć w stopniu nie mniejszym, ust. 7)
   □ Zmiana niskiej wartości: progi art. 455 ust. 2 PZP — 10% dla dostaw/usług, 15% dla robót budowlanych, przy zachowaniu limitów unijnych i braku zmiany ogólnego charakteru umowy
-    → Kumulatywnie: wielokrotne de minimis może naruszyć zasady — ostrożność
+    → Liczy się ŁĄCZNA wartość wszystkich takich zmian: musi być niższa niż 10%/15% wartości pierwotnej umowy I mniejsza niż progi unijne
 
 NIEDOPUSZCZALNE ZMIANY:
   → Zmiana istotna (essential change): zmiana zakresu, charakteru, stron
@@ -225,7 +227,8 @@ KONTRAKTY FIDIC (Fédération Internationale des Ingénieurs-Conseils):
 
 KLUCZOWE RÓŻNICE FIDIC 2017 vs 1999:
   Czerwona Książka 2017:
-  □ Inżynier Kontraktu: role zmienione — nie jest "neutral adjudicator"
+  □ Inżynier Kontraktu: przy uzgodnieniu lub ustaleniu z subklauzuli 3.7 ma działać neutralnie ("neutrally") i nie uważa się go wtedy
+    za działającego w imieniu Zamawiającego
   □ DAAB (Dispute Avoidance/Adjudication Board): obowiązkowe przy kontraktach >
     [wartość progowa z SWZ] zamiast DAB
   □ Subklauzula 20.2: 28-dniowy termin na Notice of Claim (w wersji 1999 był już w subklauzuli 20.1 dla Wykonawcy;
@@ -272,6 +275,7 @@ FIDIC-4 — Podstawowe dokumenty hierarchii:
 
 ```
 PRAWO (art. 505–590 PZP — weryfikuj w ELI (RZĄD 1)):
+  Wykonawca z państwa trzeciego niebędącego stroną umów międzynarodowych nie ma środków ochrony prawnej (art. 505 ust. 1a).
   Środki ochrony prawnej: odwołanie do KIO; od orzeczenia Izby skarga do Sądu Okręgowego w Warszawie — sądu zamówień
   publicznych, za pośrednictwem Prezesa Izby, w 14 dni od doręczenia orzeczenia (art. 580 ust. 1–2).
   Spór z wykonywania umowy: sąd powszechny albo mediacja/inne polubowne rozwiązanie (art. 591–595).
@@ -293,7 +297,9 @@ TREŚĆ ODWOŁANIA (art. 516 PZP):
   □ Zwięzłe przedstawienie zarzutów
   □ Żądanie co do sposobu rozstrzygnięcia odwołania
   □ Dowody na poparcie zarzutów
-  □ Podpis i adres; załączniki: dowód uiszczenia wpisu, dowód przekazania odwołania zamawiającemu, pełnomocnictwo (ust. 2)
+  □ Podpis i adres; załączniki: dowód uiszczenia wpisu, dowód przekazania odwołania zamawiającemu, pełnomocnictwo,
+    dowody na poparcie (ust. 2); dowody najpóźniej w dniu poprzedzającym rozprawę lub posiedzenie — później prawo do nich przepada
+    (art. 535 ust. 1)
   Złożenie: do Prezesa KIO; odwołanie albo kopię przekazać zamawiającemu
   PRZED upływem terminu (art. 514 ust. 2) — inaczej odrzucenie (art. 528 pkt 6)
 

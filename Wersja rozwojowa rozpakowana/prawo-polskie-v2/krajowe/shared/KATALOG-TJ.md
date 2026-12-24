@@ -2545,7 +2545,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Timeshare — o timeshare | Dz.U. 2011 poz. 1370 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
 | u.KRS — o Krajowym Rejestrze Sądowym | Dz.U. 2026 poz. 1505 t.j. | DR-02 | nagłówek modułu |
 | UABW — o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu | Dz.U. 2026 poz. 937 t.j.; zm. po t.j.: 2026/1003 od 2026-10-28, 2026/1281 od 2026-10-31, 2026/1123 [OD 2028-01-01: 2026/1123] | DR-13 | nagłówek modułu |
-| UAktRodz — o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - "Aktywny rodzic" | Dz.U. 2026 poz. 532 t.j.; zm. po t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | DR-04 | nagłówek modułu |
+| UAktRodz — o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - "Aktywny rodzic" | Dz.U. 2026 poz. 532 t.j.; zm. po t.j.: 2026/1123 od 2026-09-09, 2026/1123 [OD 2028-01-01: 2026/1123] | DR-04 | nagłówek modułu |
 | UAnt — o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | Dz.U. 2026 poz. 1705 t.j. | DR-15 | nagłówek modułu |
 | UARiMR — o Agencji Restrukturyzacji i Modernizacji Rolnictwa | Dz.U. 2026 poz. 942 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] | DR-10 | nagłówek modułu |
 | UbezpObow — o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych | Dz.U. 2026 poz. 783 t.j. | DR-02 | nagłówek modułu |
@@ -2645,7 +2645,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UOZE — o odnawialnych źródłach energii | Dz.U. 2026 poz. 68 t.j.; zm. po t.j.: 2026/516 od 2026-04-30, 2026/900 od 2026-07-21, 2026/912 od 2026-07-31, 2026/1347 od 2026-10-17, 2026/1347 od 2026-10-19, 2026/1347 od 2026-12-01, 2026/1347 [OD 2027-01-17: 2026/1347], 2026/1347 [OD 2027-02-17: 2026/1347] | DR-09 | nagłówek modułu |
 | UOZP — o ochronie zdrowia psychicznego | Dz.U. 2024 poz. 917 t.j.; zm. po t.j.: 2026/187 [OD 2028-05-19: 2026/187] | DR-10 | nagłówek modułu |
 | UOZw — o ochronie zwierząt | Dz.U. 2026 poz. 1485 t.j.; przyszłe ujęte w t.j.: 2026/1005 [OD 2027-07-28: 2026/1005], 2026/755 [OD 2028-06-11: 2026/755] | DR-10 | nagłówek modułu |
-| UOZZw — o wymaganiach weterynaryjnych przy przemieszczaniu w celach niehandlowych zwierząt domowych towarzyszących podróżnym i zwierząt cyrkowych oraz o stosowaniu substancji o działaniu hormonalnym, tyreostatycznym i beta- -agonistycznym | Dz.U. 2023 poz. 1075 t.j.; zm. po t.j.: 2025/1795 od 2026-03-18 | DR-10 | nagłówek modułu |
+| UOZZ — o wymaganiach weterynaryjnych przy przemieszczaniu w celach niehandlowych zwierząt domowych towarzyszących podróżnym i zwierząt cyrkowych oraz o stosowaniu substancji o działaniu hormonalnym, tyreostatycznym i beta- -agonistycznym | Dz.U. 2023 poz. 1075 t.j.; zm. po t.j.: 2025/1795 od 2026-03-18 | DR-10 | nagłówek modułu |
 | UPB — o produktach biobójczych | Dz.U. 2026 poz. 1502 t.j.; przyszłe ujęte w t.j.: 2025/1716 [OD 2031-01-01: 2025/1716] | DR-10 | nagłówek modułu |
 | UPEA — o postępowaniu egzekucyjnym w administracji | Dz.U. 2026 poz. 1311 t.j. | DR-03, DR-05, DR-08 | nagłówek modułu |
 | UPGRP — o Prokuratorii Generalnej Rzeczypospolitej Polskiej | Dz.U. 2024 poz. 1192 t.j.; zm. po t.j.: 2025/1172 od 2026-03-01, 2026/370 od 2026-04-03 | DR-07 | nagłówek modułu |

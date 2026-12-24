@@ -238,7 +238,17 @@ Kluczowe sprawy SG:
     → Decyzja przy granicy (pilna) → prawo do tłumacza i pełnomocnika
     → Odwołanie do Komendanta Głównego SG (art. 33 ust. 2 UCudz; decyzja natychmiast wykonalna — ust. 3) → WSA
   Push-back (zawracanie na granicy):
-    → ETPC: M.K. i inni p. Polsce, skargi 40503/17, 42902/17 i 43643/17, wyrok z 23.07.2020 (art. 3, 13, 34 EKPC, art. 4 Protokołu nr 4) → weryfikuj aktualną linię ETPC
+    → ETPC: M.K. i inni p. Polsce, skargi 40503/17, 42902/17 i 43643/17, wyrok z 23.07.2020 (art. 3, 13, 34 EKPC, art. 4 Protokołu nr 4)
+    → Nowsza linia: Wielka Izba, A.R. i inni p. Polsce, skarga 42120/21, 24.11.2026 — przy instrumentalizacji migracji
+      przez państwo trzecie samo wydalenie do tego państwa nie narusza art. 3 EKPC; organ musi jednak wykryć osoby:
+      (1) o widocznej szczególnej wrażliwości (wiek, choroba, niepełnosprawność) albo (2) które wykażą prima facie
+      konkretną podstawę realnego i bezpośredniego zagrożenia życia lub ciężkiego złego traktowania. W tej sprawie:
+      naruszenie art. 3 i art. 34 (niewykonanie środka tymczasowego z reguły 39: wydalenie i brak dostępu pełnomocników);
+      art. 13 EKPC i art. 4 Protokołu nr 4 bez odrębnego badania (streszczenie prawne HUDOC 002-14740; wyrok 001-253949)
+    → Granica z Białorusią: czasowe ograniczenie prawa do wniosku o ochronę (art. 33a–33b ustawy z 13.06.2003, t.j. Dz.U. 2026
+      poz. 862; Dz.U. 2026 poz. 1501 — 60 dni od 17.11.2026, sprawdź przedłużenie): SG nie przyjmuje wniosku, z wyjątkiem osób
+      z art. 33b ust. 2 (małoletni bez opieki, kobieta ciężarna, osoba wymagająca szczególnego traktowania, realne ryzyko
+      poważnej krzywdy, obywatel państwa instrumentalizującego); wyjątków nie stosuje się przy przekroczeniu z użyciem przemocy (ust. 3)
 ```
 
 ---

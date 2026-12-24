@@ -144,7 +144,9 @@ Załączniki:
   powód może zająć majątek na zabezpieczenie. Egzekucja przed prawomocnością jest możliwa
   tylko z nakazu z weksla lub czeku (art. 492 § 3 KPC).
 - W zarzutach od weksla → wskaż zarzuty wekslowe (wypełnienie niezgodne z porozumieniem,
-  zarzut ze stosunku podstawowego — art. 10 prawa wekslowego).
+  zarzut ze stosunku podstawowego — art. 10 i 17 prawa wekslowego; wobec dalszego posiadacza
+  weksla tylko wtedy, gdy nabył go świadomie na szkodę dłużnika, a przy wekslu in blanco
+  uzupełnionym niezgodnie z porozumieniem — w złej wierze lub z rażącym niedbalstwem).
 - Zarzuty muszą być **kompletne** — zarzuty, które trzeba zgłosić przed wdaniem się w spór, przepadają, jeśli nie podniesiesz ich w tym piśmie; wskaż też, czy zaskarżasz nakaz w całości czy w części (art. 480³ § 2 KPC), a fakty i dowody podaje się w zarzutach (art. 493 § 2 KPC).
 
 ---

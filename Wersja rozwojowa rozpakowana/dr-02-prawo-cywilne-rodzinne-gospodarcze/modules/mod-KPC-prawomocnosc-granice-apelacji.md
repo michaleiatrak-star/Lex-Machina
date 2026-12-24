@@ -260,7 +260,8 @@ ROZPOZNANIE: posiedzenie niejawne; rozprawa, gdy występuje istotne zagadnienie 
   granice zaskarżenia i podstaw, z urzędu tylko nieważność (art. 398¹³ § 1)
 WYNIK: oddalenie także mimo błędnego uzasadnienia, gdy orzeczenie odpowiada prawu
   (art. 398¹⁴); uchylenie i przekazanie, innemu składowi (art. 398¹⁵); orzeczenie co do
-  istoty na WNIOSEK, gdy oczywiście uzasadnione jest naruszenie prawa materialnego
+  istoty na WNIOSEK, gdy oczywiście uzasadnione jest naruszenie prawa materialnego, a skargi
+  nie oparto też na naruszeniu przepisów postępowania albo ta podstawa jest nieuzasadniona
   (art. 398¹⁶); wykładnia SN wiąże w tej sprawie (art. 398²⁰)
 OPŁATA: jak od pozwu, od wartości przedmiotu zaskarżenia (art. 3 ust. 2 pkt 3,
   art. 13 KSCU); opłaty szczególne i zwolnienia — moduł KSCU
@@ -275,7 +276,7 @@ do upływu terminu do wniesienia skargi (§ 3).
 |---|---|---|---|---|
 | wyrok sądu I instancji (cywilny) | apelacja | sąd II instancji, wnoszona do sądu, który wydał wyrok | 2 tygodnie od doręczenia wyroku z uzasadnieniem; 3 tygodnie przy przedłużonym terminie uzasadnienia; NAJPIERW wniosek o doręczenie wyroku z uzasadnieniem — tydzień od ogłoszenia, a gdy wyrok doręcza się z urzędu, od doręczenia (art. 328 § 1–2) | KPC art. 367 § 1–2, art. 369 § 1–1¹; art. 369 § 3 — termin zachowany także przy wniesieniu wprost do sądu II instancji |
 | postanowienie kończące postępowanie i katalog art. 394 § 1 | zażalenie (pionowe) | sąd II instancji | tydzień od doręczenia postanowienia z uzasadnieniem | KPC art. 394 § 1–3 |
-| postanowienia z katalogu art. 394¹a § 1 (m.in.: zwolnienie od kosztów, koszty pomocy prawnej z urzędu, wynagrodzenie biegłego, grzywna, wyłączenie sędziego, rygor natychmiastowej wykonalności; koszty procesu między stronami — zażalenie pionowe, art. 394 § 1 pkt 6, tylko gdy strona nie składa środka co do istoty) | zażalenie poziome | inny skład sądu I instancji (3 sędziów) | jak art. 394 § 2 (odesłanie w art. 394¹a § 2) | KPC art. 394¹a § 1, § 1², § 2, § 3 |
+| postanowienia z katalogu art. 394¹a § 1 (m.in.: odmowa zwolnienia od kosztów lub cofnięcie zwolnienia, koszty pomocy prawnej z urzędu, wynagrodzenie biegłego, grzywna, oddalenie wniosku o wyłączenie sędziego, rygor natychmiastowej wykonalności; koszty procesu między stronami — zażalenie pionowe, art. 394 § 1 pkt 6, tylko gdy strona nie składa środka co do istoty) | zażalenie poziome | inny skład sądu I instancji (3 sędziów) | jak art. 394 § 2 (odesłanie w art. 394¹a § 2) | KPC art. 394¹a § 1, § 1², § 2, § 3 |
 | przepis szczególny daje zażalenie, nie wskazując sądu | zażalenie | sąd II instancji | art. 394 § 2 | KPC art. 394 § 4 |
 
 ### SO-1 — Apelacja cywilna

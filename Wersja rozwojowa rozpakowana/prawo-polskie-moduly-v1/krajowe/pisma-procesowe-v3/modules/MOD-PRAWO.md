@@ -91,6 +91,8 @@ Najczęściej stosowane przepisy wg dziedzin (ORIENTACYJNIE — weryfikuj online
 - art. 306 § 1 i § 1a — zażalenie na postanowienie o odmowie wszczęcia i o umorzeniu. **Adresat:
   sąd właściwy do rozpoznania sprawy** (art. 465 § 2 KPK — zasada dla postanowień prokuratora);
   wyjątek: oskarżenie prywatne i brak interesu społecznego — prokurator nadrzędny (art. 465 § 2a).
+  Postanowienie Policji lub innego organu niebędącego prokuratorem — prokurator nadzorujący
+  (art. 465 § 3), w tym umorzenie dochodzenia z wpisem do rejestru przestępstw (art. 325e § 4).
   Ponowne umorzenie lub odmowa po uchyleniu przez sąd — tylko prokurator nadrzędny (art. 330 § 2).
   Termin 7 dni (art. 460). Art. 306 § 2 KPK jest uchylony — nie powołuj. KPK t.j. Dz.U. 2026 poz. 490
   (ELI 2026-12-16) — patrz też `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md`.

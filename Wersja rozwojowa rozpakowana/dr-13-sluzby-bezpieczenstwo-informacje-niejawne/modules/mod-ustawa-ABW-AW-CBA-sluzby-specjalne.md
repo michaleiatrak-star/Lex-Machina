@@ -195,8 +195,10 @@ Kontrola operacyjna — postanowienie sądu:
     brak zgody sądu w 5 dni → wstrzymanie i zniszczenie materiałów (UABW art. 27 ust. 3, UCBA art. 17 ust. 3)
   → Termin: do 3 miesięcy + JEDNORAZOWO do 3 miesięcy; dalej tylko przy nowych okolicznościach, na kolejne okresy
     (UABW art. 27 ust. 8–9; UCBA art. 17 ust. 8–9 i USOP art. 44 — łącznie do 12 miesięcy)
-  → Materiały z kontroli niezgodnej z prawem: niedopuszczalne jako dowód
-  → Zniszczenie zebranych materiałów gdy nie użyto w postępowaniu
+  → Materiały z kontroli niezgodnej z prawem: niedopuszczalność NIE jest automatyczna — art. 168a KPK (samo naruszenie
+    procedury lub czyn zabroniony nie wystarcza, z wyjątkami tam wskazanymi); inne przestępstwo lub inna osoba — art. 168b KPK
+  → Zniszczenie materiałów: gdy nie potwierdzają przestępstwa, a w ABW także gdy nie są istotne dla bezpieczeństwa państwa
+    (UABW art. 27 ust. 16, UCBA art. 17 ust. 16)
   → Od 31.10.2026 (Dz.U. 2026 poz. 1281): nadzór sądu i prokuratora nad kontrolą operacyjną — informacja w toku, zakończenie kontroli z urzędu, uzasadnienie postanowień, terminy niszczenia materiałów; tabela przepisów i art. 11 (kontrola zarządzona przed 31.10.2026) → `mod-ustawa-sluzby-operacyjne-retencja-danych`, sekcja „KONTROLA OPERACYJNA — NADZÓR SĄDU I PROKURATORA”.
     ABW art. 27, CBA art. 17, SOP art. 42–54 (w tym nowy art. 49a).
 

@@ -148,7 +148,7 @@ art. 10 ust. 3 — CO JEST „WAŻNĄ PRZYCZYNĄ" dla danego celu:
   7) szkoleniowe → uprawnienia do prowadzenia szkoleń strzeleckich +
      zarejestrowana działalność gospodarcza w tym zakresie
 
-art. 10 ust. 3a — ODRĘBNA ważna przyczyna dla ochrony osobistej: zadeklarowana
+art. 10 ust. 3a — ODRĘBNA ważna przyczyna dla ochrony osobistej, osób i mienia: zadeklarowana
   chęć WZMOCNIENIA POTENCJAŁU OBRONNEGO RP przez funkcjonariusza formacji
   uzbrojonej / żołnierza zawodowego z bronią służbową, a także osobę pełniącą
   terytorialną służbę wojskową co najmniej 2 lata.
@@ -473,7 +473,7 @@ Pozwolenia NIE WYMAGA m.in.:
     STRZELNICY działającej na podstawie zezwolenia
   □ posiadanie broni palnej POZBAWIONEJ CECH UŻYTKOWYCH (ale karta rejestracyjna
     i wiek 18 lat — art. 13 ust. 6)
-  □ posiadanie BRONI PNEUMATYCZNEJ (karta rejestracyjna; 18 lat, orzeczenia
+  □ posiadanie BRONI PNEUMATYCZNEJ (energia pocisku ponad 17 J, art. 8; karta rejestracyjna; 18 lat, orzeczenia
     z art. 15 ust. 3 oraz zaświadczenie z KRK — art. 13 ust. 7)
   □ paralizatory o średnim prądzie ≤ 10 mA; ręczne miotacze gazu obezwładniającego
   □ broń palna rozdzielnego ładowania wytworzona PRZED 1885 r. i jej repliki

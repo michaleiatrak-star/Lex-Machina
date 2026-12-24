@@ -32,7 +32,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - dyscyplina wojskowa
 - postępowania służbowe
 - odpowiedzialność odszkodowawcza
-- kontrola legalności czynności
+- kontrola legalności czynności (legitymowanie, sprawdzenie prewencyjne i inne z art. 17 ust. 1 pkt 1, 2, 12–14 i 16 ustawy o ŻW: zażalenie do prokuratora do spraw wojskowych, 7 dni od dokonania czynności — art. 24)
 
 ## 3. Intake
 Ustal obowiązkowo:

@@ -35,6 +35,9 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 ✅ PODSTAWA, od której składki są obliczane
 
 ❌ ZUS ODMÓWI wydania interpretacji, gdy wniosek dotyczy:
+   — PODLEGANIA ubezpieczeniu ZDROWOTNEMU (samego objęcia, nie obliczania
+     składki) — to sprawa Prezesa NFZ (art. 109 ust. 1 ustawy o świadczeniach
+     opieki zdrowotnej, t.j. Dz.U. 2025 poz. 1461)
    — ustalenia WŁAŚCIWEGO USTAWODAWSTWA w zakresie zabezpieczenia
      społecznego (np. praca w Polsce + planowana działalność za
      granicą — pytanie, KTÓRY kraj/system ma zastosowanie) — to
@@ -142,8 +145,9 @@ STOSUNKU PRACY (patrz test G.1 w `prawo-polskie-v2/krajowe/analizator-umow-v1/re
 b2b-podwykonawcze.md`, DR-analizator) — WARTO ROZWAŻYĆ RÓWNOLEGŁE złożenie
 DWÓCH wniosków do DWÓCH RÓŻNYCH organów:
   1) Interpretacja ZUS (art. 34 Prawa przedsiębiorców) — TEN schemat
-  2) Interpretacja GIP (Głównego Inspektora Pracy) — ODRĘBNA podstawa
-     prawna, ⚠️ NIE opracowana w tym schemacie, punkt startowy
+  2) Interpretacja GIP (Głównego Inspektora Pracy) — art. 14b ustawy
+     o Państwowej Inspekcji Pracy (Dz.U. 2026 poz. 473), schemat
+     `pisma-proste-v2/references/SPL-interpretacja-GIP.md`
 
 ⭐ WAŻNA ZALEŻNOŚĆ: wydana interpretacja GIP jest z MOCY USTAWY
 NIEZWŁOCZNIE PRZEKAZYWANA RÓWNIEŻ do ZUS oraz Krajowej Administracji

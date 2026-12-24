@@ -23,6 +23,9 @@
 
 ```text
 □ odrębna własność lokalu → ustawa o własności lokali + KC + KW/H
+□ odrębna własność lokalu w budynku spółdzielni mieszkaniowej → najpierw art. 27 ustawy o spółdzielniach mieszkaniowych
+  (Dz.U. 2026 poz. 889): zarząd wykonuje spółdzielnia, przepisów o wspólnocie mieszkaniowej i zebraniu właścicieli nie stosuje się,
+  chyba że właściciele podjęli uchwałę z art. 24¹ albo wyodrębniono wszystkie lokale (art. 26; możliwa uchwała z art. 26 ust. 2)
 □ spółdzielcze własnościowe prawo do lokalu → ustawa o spółdzielniach mieszkaniowych
 □ spółdzielcze lokatorskie prawo do lokalu → ustawa o spółdzielniach mieszkaniowych
 □ najem → KC + ustawa o ochronie praw lokatorów
@@ -43,7 +46,7 @@ Przy każdym sporze ustal:
 ```text
 □ kto jest właścicielem lokalu i jaki ma udział
 □ co jest częścią lokalu, a co nieruchomością wspólną
-□ jaki model zarządu obowiązuje
+□ jaki model zarządu obowiązuje (umowa z art. 18; do trzech lokali łącznie, wyodrębnionych i niewyodrębnionych — art. 19: przepisy KC i KPC o współwłasności; powyżej trzech — zarząd z art. 20)
 □ czy dana czynność jest zwykłym zarządem czy przekracza jego zakres
 □ jak obliczana jest większość w konkretnej uchwale
 □ czy uchwała została skutecznie podjęta i zakomunikowana

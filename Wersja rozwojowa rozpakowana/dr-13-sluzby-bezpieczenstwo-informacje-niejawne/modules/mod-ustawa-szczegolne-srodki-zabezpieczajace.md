@@ -28,7 +28,8 @@ Osoby (art. 1, łącznie): odbywają karę pozbawienia wolności w systemie TERA
 kary stwierdzono upośledzenie umysłowe, zaburzenie osobowości lub preferencji seksualnych; co
 najmniej wysokie prawdopodobieństwo czynu z przemocą lub groźbą przeciw życiu, zdrowiu lub
 wolności seksualnej, zagrożonego karą o górnej granicy co najmniej 10 lat. Wniosek składa WYŁĄCZNIE
-dyrektor zakładu karnego (art. 9); orzeka sąd w składzie 3 sędziów zawodowych (art. 15).
+dyrektor zakładu karnego (art. 9); orzeka sąd okręgowy właściwy dla siedziby zakładu karnego (art. 2 ust. 1 i 2)
+w składzie 3 sędziów zawodowych (art. 15), w trybie nieprocesowym KPC stosowanym odpowiednio (art. 2 ust. 3).
 
 Środki (art. 14; oba orzeka się bez określenia terminu — ust. 4): (1) nadzór prewencyjny — przy WYSOKIM
    prawdopodobieństwie czynu (ust. 2); (2) umieszczenie w Krajowym Ośrodku Zapobiegania Zachowaniom

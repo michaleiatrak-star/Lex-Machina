@@ -70,7 +70,7 @@ rp.pl, prawo.pl, money.pl).
 | Zakaz zeznań obrońcy | art. 178 pkt 1 KPK | niska |
 | Zakaz zeznań mediatora | art. 178a KPK | średnia |
 | Odczytanie wcześniejszych zeznań (nie: osoby, która skorzystała z prawa odmowy zeznań — art. 186 § 1 KPK) | art. 391 KPK | wysoka |
-| Konfrontacja świadków | art. 172 KPK | niska |
+| Konfrontacja świadków | art. 172 KPK (niedopuszczalna przy świadku anonimowym z art. 184) | niska |
 | Przesłuchanie świadka incognito | art. 184 KPK | średnia |
 
 ⚡ PRZYPIS 2026-07-30 (potwierdzenie trafności flagi "wysokie ryzyko"
@@ -139,7 +139,7 @@ Odesłanie do KPK (art. 39, 41 KPW) — weryfikuj zakres odesłania aktualnym br
 |---|---|
 | Termin na złożenie wniosku dowodowego | KPC art. 205³ § 2, art. 205¹²; KPK art. 170 § 1 pkt 6 i § 1a (termin zakreślony przez organ i wyjątki), art. 338 § 1 (7 dni od doręczenia aktu oskarżenia) — weryfikuj |
 | Prekluzja dowodowa | KPC art. 205¹² (ogólna), **art. 458⁵** (gospodarcza) — ⛔ POPRAWIONE 2026-08-22: było 458¹¹, który dotyczy wykazywania czynności DOKUMENTEM, nie prekluzji — weryfikuj |
-| Pismo procesowe zawierające wniosek dowodowy | KPC art. 127, 128 — weryfikuj |
+| Pismo procesowe zawierające wniosek dowodowy | KPC art. 235¹ (oznaczenie dowodu i wyszczególnienie faktów; brak nieusunięty mimo wezwania — pominięcie, art. 235² § 1 pkt 6), art. 127, 128 — weryfikuj |
 
 ---
 

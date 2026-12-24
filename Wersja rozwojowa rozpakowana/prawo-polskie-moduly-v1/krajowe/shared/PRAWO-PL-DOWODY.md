@@ -180,7 +180,7 @@ Dz.U. 2026 poz. 795; KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j. — nie obejmują
 (brak nowelizacji po t.j.); KPA t.j. Dz.U. 2025 poz. 1691 (brak); PPSA t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 — art. 53
 i 264, nie art. 83); KPK t.j. Dz.U. 2026 poz. 490 (zm. po t.j. — nie obejmują art. 123); KRO t.j. Dz.U. 2026 poz. 236 (brak);
 ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych t.j. Dz.U. 2023 poz. 1790 (brak); UKSC t.j. Dz.U.
-2025 poz. 1228 (zm. po t.j.: 2026/473, 1003 — nie obejmują art. 13, 18, 19, 21); ustawa o dniach wolnych od pracy t.j. Dz.U.
+2025 poz. 1228 (zm. po t.j.: 2026/346, 473, 1003 — nie obejmują art. 13, 18, 19, 21); ustawa o dniach wolnych od pracy t.j. Dz.U.
 2025 poz. 296 (brak). Korekta 2026-12-16: źródło podawało starsze t.j. (KP 2023/1465, KPA 2024/572, PPSA 2024/935, KPK 2024/37).*
 
 | Rodzaj | Podstawa liczenia |
@@ -191,7 +191,7 @@ ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych t.
 | `wynagrodzenie` | art. 85 § 2 KP — wypłata nie później niż w ciągu pierwszych 10 dni następnego miesiąca; § 3 — dzień wolny: wypłata w dniu poprzedzającym; przedawnienie: art. 291 § 1 KP — z upływem 3 lat od wymagalności |
 | `alimenty_zalegle` | odsetki za opóźnienie od każdej raty; przedawnienie: art. 137 § 1 KRO — z upływem lat trzech; wobec rodzica bieg nie rozpoczyna się, a rozpoczęty jest zawieszony przez czas trwania władzy rodzicielskiej (art. 121 pkt 1 KC) |
 | `alimenty_podzial` | art. 135 § 1–2 KRO (potrzeby i możliwości; osobiste starania), art. 129 § 2 KRO (krewni w tym samym stopniu — w częściach odpowiadających możliwościom) |
-| `oplata` | art. 13, 18, 19, 21 UKSC; art. 13 ust. 2 UKSC — opłata stosunkowa 5%, nie więcej niż 100 000 zł dla pism wniesionych od 23.09.2025 (Dz.U. 2025 poz. 1157, art. 2–3); WPS w górę do złotego (art. 126¹ § 3 KPC), końcówka opłaty w górę (art. 21 UKSC) |
+| `oplata` | art. 13, 18, 19, 21 UKSC; art. 13 ust. 2 UKSC — opłata stosunkowa 5% przy wartości ponad 20 000 zł (do 20 000 zł opłaty stałe z ust. 1), nie więcej niż 100 000 zł dla pism wniesionych od 23.09.2025 (Dz.U. 2025 poz. 1157, art. 2–3); WPS w górę do złotego (art. 126¹ § 3 KPC), końcówka opłaty w górę (art. 21 UKSC) |
 | `przedawnienie` | art. 118 KC — sześć lat, a dla świadczeń okresowych i roszczeń związanych z działalnością gospodarczą trzy lata; koniec terminu na ostatni dzień roku kalendarzowego, chyba że termin krótszy niż dwa lata; art. 120 § 1 KC — bieg od wymagalności; przepisy szczególne mają pierwszeństwo (np. art. 442¹ KC — czyn niedozwolony; art. 125 § 1 KC — roszczenie stwierdzone orzeczeniem lub ugodą sądową); zawieszenie i przerwanie: art. 121, 123 KC |
 | `zachowek` | art. 991 § 1 KC — dwie trzecie udziału (uprawniony trwale niezdolny do pracy albo małoletni zstępny), w innych wypadkach połowa; § 2 — roszczenie o zapłatę |
 | `stopa` | stopa obowiązująca w dniu z rejestru (obwieszczenia MS w M.P. — art. 359 § 4 i art. 481 § 2⁴ KC) |

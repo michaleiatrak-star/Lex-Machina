@@ -40,8 +40,10 @@ schematu, który budujesz.*
 ### SEKCJA SPD — Wniosek o Wszczęcie Postępowania Egzekucyjnego
 #### Podstawa prawna
 
-- **art. 797 KPC** — wniosek o wszczęcie egzekucji
-- **art. 799 KPC** — wskazanie sposobu egzekucji
+- **art. 797 KPC** — wniosek o wszczęcie egzekucji; gdy z tytułu wynika upływ przedawnienia — także dokument
+  o przerwaniu jego biegu (§ 1¹)
+- **art. 799 KPC** — wniosek pozwala prowadzić egzekucję wszystkimi sposobami poza egzekucją z nieruchomości;
+  z nieruchomości tylko na wyraźny wniosek wierzyciela (§ 1)
 - **art. 7 ustawy o kosztach komorniczych** — zaliczka na wydatki egzekucyjne; art. 8 — wydatki komornika wybranego
   przez wierzyciela poza rewirem obciążają wierzyciela
   (KOREKTA 2026-12-16: było „art. 8 ust. 1 — zaliczka 10% egzekwowanego świadczenia, nie mniej niż 200 zł
@@ -191,7 +193,8 @@ schematu, który budujesz.*
 
 ### PODSTAWA PRAWNA
 
-- **art. 14b-14p Ordynacji podatkowej** — przepis centralny
+- **art. 14b-14p Ordynacji podatkowej** — przepis centralny; podatki lokalne (np. od nieruchomości): interpretację
+  wydaje wójt, burmistrz, prezydent miasta, starosta lub marszałek, nie Dyrektor KIS (art. 14j § 1)
 - Pełna mapa systemu interpretacji (indywidualna/ogólna/objaśnienia/
   opinia zabezpieczająca/WIS/WIA) → 
   `dr-06-podatki-finanse-publiczne-aml/modules/mod-interpretacje-definicje-podatkowe.md` sekcja 1 (NIE duplikowana tutaj)
@@ -264,7 +267,7 @@ i o zmianie Kodeksu cywilnego (u.o.p.l.) — t.j. Dz. U. z 2023 r. poz. 725 (ELI
 | agencyjna, bez terminu | art. 764² KC | niewykonanie obowiązków w całości lub znacznej części albo nadzwyczajne okoliczności, także przy umowie na czas oznaczony; strona odpowiedzialna naprawia szkodę |
 | agencyjna — skutek | art. 764³–764⁴ KC | świadczenie wyrównawcze agenta (żądanie przed upływem roku od rozwiązania); wyłączenia z art. 764⁴ — uwzględnij przy wyborze podstawy |
 | pożyczka bez oznaczonego terminu zwrotu | art. 723 KC | zwrot w ciągu sześciu tygodni po wypowiedzeniu przez dającego pożyczkę |
-| rachunek bankowy, czas nieoznaczony | art. 730 KC | każda strona w każdym czasie; bank tylko z ważnych powodów |
+| rachunek bankowy, czas nieoznaczony | art. 730 KC; umowa ramowa o usługi płatnicze (konto osobiste, karta) — art. 35 ustawy o usługach płatniczych (t.j. Dz. U. z 2026 r. poz. 623) | KC: każda strona w każdym czasie; bank tylko z ważnych powodów. Umowa ramowa: klient w każdym czasie ze skutkiem natychmiastowym, umowny okres najwyżej 1 miesiąc; dostawca — co najmniej 2 miesiące wypowiedzenia; opłata od klienta tylko w pierwszych 6 miesiącach, jeżeli przewiduje ją umowa |
 | ubezpieczenie osobowe | art. 830 § 1 KC | ubezpieczający w każdym czasie z terminem z umowy lub OWU, w braku — ze skutkiem natychmiastowym |
 | ubezpieczenie zawarte na czas określony (wypowiedzenie przez ubezpieczyciela) | art. 812 § 5 KC | tylko w przypadkach ustawowych i z ważnych powodów z umowy lub OWU. Odstąpienie ubezpieczającego (30 dni / 7 dni) — art. 812 § 4 (tylko umowa na okres dłuższy niż 6 miesięcy; konsument niepouczony — 30 dni od powzięcia wiadomości o tym prawie), to nie wypowiedzenie. Ubezpieczenia obowiązkowe (np. OC posiadacza pojazdu) — ustawa szczególna, odczytaj w ELI |
 | licencja autorska, czas nieoznaczony | art. 68 ust. 1–2 ustawy o prawie autorskim i prawach pokrewnych (t.j. Dz. U. z 2025 r. poz. 24) | twórca: terminy umowne, w ich braku na rok naprzód na koniec roku kalendarzowego; licencja ponad 5 lat — po upływie 5 lat jak na czas nieoznaczony. Zmiany po t.j. (Dz. U. z 2026 r. poz. 1296 i 1477) nie obejmują art. 68 (ELI 2026-12-16) |
@@ -343,7 +346,7 @@ Ustawa z dnia 30 maja 2014 r. o prawach konsumenta (u.p.k.) — t.j. Dz. U. z 20
 
 | Przepis | Co rozstrzyga |
 |---|---|
-| art. 27 | umowa na odległość lub poza lokalem: odstąpienie w 14 dni bez podania przyczyny; 30 dni przy nieumówionej wizycie lub wycieczce |
+| art. 27 | umowa na odległość lub poza lokalem: odstąpienie w 14 dni bez podania przyczyny; 30 dni przy nieumówionej wizycie lub wycieczce. Nie dotyczy umów wyłączonych w art. 3 i 4 (m.in. przewóz osób, impreza turystyczna, najem mieszkania i umowy o nieruchomości, umowa poza lokalem do 50 zł). Usługi finansowe na odległość — art. 40 (14 dni, ubezpieczenie 30 dni); kredyt konsumencki — art. 53 ustawy o kredycie konsumenckim (14 dni) |
 | art. 28 | początek biegu: towar — od objęcia w posiadanie (partie: ostatnia; dostawy regularne: pierwsza); inne umowy — od zawarcia |
 | art. 29 | brak pouczenia o prawie odstąpienia: prawo wygasa dopiero po 12 miesiącach od upływu terminu z art. 27; pouczenie w tym czasie — 14 dni (30 dni w przypadku z art. 27 ust. 2) od udzielenia informacji |
 | art. 30 | oświadczenie (może być na formularzu z załącznika nr 2); do zachowania terminu wystarczy wysłanie |

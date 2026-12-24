@@ -31,7 +31,7 @@ współżycia społecznego); art. 58 § 3 KC — nieważność części czynnoś
 | powierzyć przetwarzanie danych osobowych **bez umowy powierzenia** (art. 28 RODO) | „Wykonawca może przetwarzać dane w dowolnym celu" / trenowanie modelu AI na danych klienta bez podstawy |
 | ukształtować stosunek sprzecznie z **zasadami współżycia społecznego** (art. 353¹ + 58 § 2 KC) | rażąca, jednostronna asymetria bez uzasadnienia gospodarczego |
 
-**B2B vs konsument:** rękojmię **można** w B2B umownie rozszerzyć, ograniczyć lub wyłączyć (art. 558 § 1 zd. 1 KC); wobec
+**B2B vs konsument:** (towar sprzedany konsumentowi: zamiast rękojmi KC — niezgodność z umową, art. 43a ust. 1 u.p.k.) rękojmię **można** w B2B umownie rozszerzyć, ograniczyć lub wyłączyć (art. 558 § 1 zd. 1 KC); wobec
 konsumenta ograniczenie lub wyłączenie tylko w przypadkach określonych w przepisach szczególnych (art. 558 § 1 zd. 2 KC);
 wyłączenie bezskuteczne, gdy sprzedawca podstępnie zataił wadę (art. 558 § 2 KC).
 

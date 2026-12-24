@@ -217,10 +217,10 @@ Odpowiedzialność odszkodowawcza Skarbu Państwa za działania Policji:
     i osobie zobowiązanej, najpóźniej 10 lat od zdarzenia (art. 442(1) § 1 KC; wyjątki — § 2–4)
 
 Zażalenia (pilnuj terminu — przed skargą):
-  □ Zatrzymanie → sąd rejonowy (art. 246 KPK)
+  □ Zatrzymanie → sąd rejonowy (art. 246 KPK), 7 DNI (art. 460 w zw. z art. 467 § 1 KPK)
   □ Kontrola osobista, przeglądanie bagażu/ładunku → sąd rejonowy miejsca czynności, 7 DNI od jej dokonania
     (art. 15d ust. 11, art. 15e ust. 11 ustawy o Policji)
-  □ Sposób prowadzenia innych czynności, np. legitymowania → prokurator (art. 15 ust. 7 ustawy o Policji)
+  □ Sposób prowadzenia innych czynności, np. legitymowania → prokurator (art. 15 ust. 7 ustawy o Policji; tylko czynności z ust. 1 pkt 1–4a, 5a–7 i 10)
 
 Skargi na funkcjonariuszy Policji:
   □ Skarga do przełożonego (art. 227 KPA + przepisy wewn.)

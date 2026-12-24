@@ -47,12 +47,13 @@ orzeczenie.
 ## Status interpretacji vs orzecznictwo
 
 - Interpretacja indywidualna (podatkowa, ZUS, GIP) → nie wiąże wnioskodawcy, lecz go chroni:
-  zastosowanie się do niej nie może mu szkodzić (art. 14k § 1 OP; art. 14b ust. 16–17 ustawy o PIP —
-  wiąże organy PIP); ogólne stanowisko organu (np. PIP, GIS) ma charakter informacyjny.
+  zastosowanie się do niej nie może mu szkodzić (art. 14k § 1 OP; art. 35 ust. 1 Prawa przedsiębiorców — ZUS;
+  art. 14b ust. 16–17 ustawy o PIP — wiąże organy PIP); interpretacja podatkowa nie zwalnia jednak z zapłaty podatku,
+  gdy skutki podatkowe zdarzenia powstały przed jej doręczeniem (art. 14l OP); ogólne stanowisko organu (np. PIP, GIS) ma charakter informacyjny.
 - Rozstrzygnięcie nadzorcze RIO/wojewody → wiążące dla aktu JST, zaskarżalne do WSA.
 - Decyzja regulatora → akt administracyjny, zaskarżalny, ale różną drogą:
-  Prezes UOKiK, URE, UKE → odwołanie do Sądu Okręgowego w Warszawie – sądu ochrony
-  konkurencji i konsumentów (art. 479²⁸, 479⁴⁶, 479⁵⁷ KPC), NIE skarga do WSA;
+  Prezes UOKiK, URE, UKE, UTK → odwołanie do Sądu Okręgowego w Warszawie – sądu ochrony
+  konkurencji i konsumentów (art. 479²⁸, 479⁴⁶, 479⁵⁷, 479⁶⁸ KPC), NIE skarga do WSA;
   UKE: tak tylko w sprawach z art. 440 Prawa komunikacji elektronicznej, pozostałe decyzje → WSA;
   Prezes UODO → skarga do WSA (postępowanie jednoinstancyjne); KNF → sprawdź tryb
   w ustawie, na podstawie której wydano decyzję.

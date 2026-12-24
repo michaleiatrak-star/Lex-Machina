@@ -305,8 +305,10 @@ CO TO OZNACZA W PRAKTYCE: przedsiębiorstwa przesyłowe (energetyczne,
   właścicieli działek ARGUMENTEM: "nabyliśmy prawo do korzystania z
   Twojej działki PRZEZ ZASIEDZENIE (30 lat), więc NIE MUSIMY płacić
   wynagrodzenia ani zawierać umowy" — TEN ARGUMENT TK UZNAŁ ZA
-  NIEKONSTYTUCYJNY dla przypadków SPRZED 2008 r. — przedsiębiorstwa
-  NIE MOGĄ już SKUTECZNIE się na niego powoływać
+  NIEKONSTYTUCYJNY dla przypadków SPRZED 2008 r. ⛔ SN w 2026 r. jest PODZIELONY:
+  zasiedzenie wykluczają m.in. postanowienia z 19.03.2026, II CSKP 1045/24, i z 11.06.2026,
+  II CSKP 85/23; dopuszcza je nadal postanowienie z 23.04.2026, II CSKP 1042/23 (wyrok TK
+  uznany za niewywołujący skutków) — zarzut zasiedzenia może więc zostać uwzględniony
 
 ⭐ REALNE, JUŻ ZACHODZĄCE SKUTKI (potwierdzone w 6+ źródłach z 2026 r.):
   → WZNOWIENIA POSTĘPOWAŃ: właściciele, którzy PRZEGRALI wcześniej

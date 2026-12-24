@@ -102,13 +102,14 @@ KTÓRY próbuje wyeliminować NIECHCIANEGO lokatora POZA drogą sądową):
 ```
 ⭐⭐⭐ ISTOTA: ODRĘBNY typ przestępstwa ZMUSZANIA (art. 191 §1a KK) —
   penalizuje SZCZEGÓLNE postaci UTRUDNIANIA innej osobie
-  KORZYSTANIA z zajmowanego LOKALU mieszkalnego, ukierunkowane NA
-  zmuszenie jej DO opuszczenia lokalu — KARA: pozbawienie WOLNOŚCI
-  DO 3 LAT
+  KORZYSTANIA z zajmowanego LOKALU mieszkalnego, podejmowane w celu
+  zmuszenia do określonego działania, zaniechania lub znoszenia (np. opuszczenia
+  lokalu, ale też zapłaty) — KARA: pozbawienie WOLNOŚCI DO 3 LAT;
+  ściganie NA WNIOSEK pokrzywdzonego (art. 191 § 3 KK)
 
 ⭐⭐ PRZYKŁADOWE ZACHOWANIA obejmowane przepisem (potwierdzone W
   praktyce ORZECZNICZEJ: SR w Nowym Dworze Maz. z 22.11.2018, II K 292/18, SAOS 372751;
-  SO w Piotrkowie Tryb. z 28.08.2020, IV Ka 332/20, SAOS 424038):
+  SO w Piotrkowie Tryb. z 9.09.2020, IV Ka 332/20, SAOS 424038):
   WYŁĄCZANIE prądu LUB ogrzewania, ODCINANIE dostępu DO wody,
   DEMONTAŻ okien, ZAMUROWYWANIE wejścia, ⭐⭐⭐ WYMIANA ZAMKÓW BEZ
   ZGODY lokatora — ⭐ WŁADZTWO faktyczne NAD mieszkaniem NALEŻY DO

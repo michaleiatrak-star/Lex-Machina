@@ -123,7 +123,7 @@ Kontakty (art. 113 i n. KRO — weryfikuj w ELI (RZĄD 1)):
   zapłatą oznaczonej sumy za każde naruszenie) → **art. 598¹⁶ KPC**
   (nakazanie zapłaty należnej sumy, gdy zagrożenie nie poskutkowało).
   ⛔ ⚠️ art. 598¹⁵ §1 KPC **CZĘŚCIOWO NIEKONSTYTUCYJNY** — wyrok TK
-  z 23.06.2022, sygn. SK 3/20, utracił moc z dniem 30.06.2022 w zakresie,
+  z 22.06.2022, sygn. SK 3/20, utracił moc z dniem 30.06.2022 w zakresie,
   w jakim obejmuje sytuacje, gdy niewłaściwe wykonywanie lub niewykonywanie
   obowiązków związane jest z zachowaniem SAMEGO DZIECKA, niewywołanym
   przez osobę sprawującą pieczę. Sąd musi ustalić z urzędu, czy brak
@@ -149,7 +149,9 @@ rozróżnienia PODSTAW i PRAKTYCZNYCH konsekwencji)
     przedstawili PISEMNE, ZGODNE z dobrem DZIECKA porozumienie O wykonywaniu
     władzy i utrzymywaniu kontaktów — §2: W BRAKU porozumienia — sąd, UWZGLĘDNIAJĄC prawo
     DZIECKA do wychowania PRZEZ oboje rodziców, ROZSTRZYGA o
-    sposobie WSPÓLNEGO wykonywania — ⭐ TU NIE chodzi O zagrożenie
+    sposobie WSPÓLNEGO wykonywania; MOŻE też powierzyć wykonywanie władzy JEDNEMU z rodziców,
+    ograniczając władzę drugiego do określonych obowiązków i uprawnień, jeżeli przemawia za tym
+    dobro dziecka — ⭐ TU NIE chodzi O zagrożenie
     dobra DZIECKA, TYLKO o PRAKTYCZNE uregulowanie opieki PRZY
     ROZDZIELONYCH rodzicach
   → ART. 109 KRO — ZAGROŻENIE dobra DZIECKA: sąd wydaje

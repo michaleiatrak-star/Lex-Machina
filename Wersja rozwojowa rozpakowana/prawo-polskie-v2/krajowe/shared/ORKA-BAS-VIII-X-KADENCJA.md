@@ -57,9 +57,10 @@ Weryfikuj aktualną linię przez: web_search "limit godzin nadliczbowych 2025 ar
 Przepis: art. 67¹⁸ i 67³³ KP (od 07.04.2023 r. — Dz.U. 2023 poz. 240)
 
 Definicja: PRACA ZDALNA (art. 67¹⁸ KP):
-  "Wykonywanie pracy całkowicie lub częściowo w miejscu wskazanym przez
-  pracownika (w tym pod adresem zamieszkania) i każdorazowo uzgodnionym
-  z pracodawcą."
+  "Praca może być wykonywana całkowicie lub częściowo w miejscu wskazanym przez
+  pracownika i każdorazowo uzgodnionym z pracodawcą, w tym pod adresem zamieszkania
+  pracownika, w szczególności z wykorzystaniem środków bezpośredniego porozumiewania
+  się na odległość (praca zdalna)."
   Formy: całkowita, hybrydowa
 
 PRACA ZDALNA OKAZJONALNA (art. 67³³ §1 KP):
@@ -163,7 +164,7 @@ poz. 1757) — nowe definicje budynku i budowli w upol!
 ### BAS-W07 — "Grunty zajęte na prowadzenie działalności" — upol (NSA 2023)
 ```
 Źródło: NSA wyrok z 6.09.2023 r. sygn. III FSK 530/23 (cytowany w interpelacjach X kad.;
-  potwierdzone wtórnie: poradnikprzedsiebiorcy.pl, 2026-12-23; CBOSA niedostępna)
+  pełny tekst: anylawyer.com, 2026-12-24)
 Przepis: art. 2 i 5 upol
 
 Definicja orzecznicza (NSA):
@@ -175,8 +176,8 @@ Definicja orzecznicza (NSA):
 Reguła: Sama własność gruntu przez przedsiębiorcę ≠ "zajęcie na DG".
 Wymagane faktyczne wykonywanie czynności DG na gruncie.
 Kryterium „zajęcia” dotyczy użytków rolnych i lasów (art. 2 ust. 2 upol) oraz części budynków mieszkalnych (art. 5 ust. 1
-pkt 2 lit. b). Pozostałe grunty podlegają stawce dla DG już wtedy, gdy są „związane” z DG, tj. w posiadaniu przedsiębiorcy
-(art. 1a ust. 1 pkt 3, wyłączenia w ust. 2a).
+pkt 2 lit. b). Pozostałe grunty podlegają stawce dla DG, gdy są „związane” z DG (art. 1a ust. 1 pkt 3, wyłączenia w ust. 2a);
+samo posiadanie przez przedsiębiorcę nie wystarcza (wyrok TK z 24.02.2021, SK 39/19, Dz.U. 2021 poz. 401).
 Przy budynkach mieszkalnych wynajmowanych przez przedsiębiorcę decyduje, czy
 służą potrzebom mieszkaniowym najemców (uchwała III FPS 2/24 — BAS-W06).
 ```
@@ -197,10 +198,9 @@ STAN AKTUALNY (od 20.03.2026):
   geodezyjnym i kartograficznym.
 
   PARAMETRY PROJEKTU:
-  → Dotyczy właścicieli ≥3 lokali mieszkalnych (1. i 2. mieszkanie WYŁĄCZONE)
-  → Stawka: 0,5% wartości rocznie przez pierwsze 5 lat, docelowo 1,5%
-  → Przykład: mieszkanie 500 tys. zł → 2 500 zł/rok (pierwsze 5 lat),
-    7 500 zł/rok po dekadzie
+  → Druk nr 2848 (tekst wniesiony): 1. i 2. dom/lokal — 0,02% wartości; 3. i kolejne — 0,5% wartości w pierwszym roku,
+    potem +0,1 pkt proc. rocznie do maks. 1,5%
+  → Przykład: trzecie mieszkanie 500 tys. zł → 2 500 zł w pierwszym roku, 7 500 zł/rok przy stawce maksymalnej
   → Cel deklarowany: ograniczenie "spekulacji mieszkaniowej", zwiększenie
     dostępności mieszkań
 
@@ -213,8 +213,8 @@ STAN AKTUALNY (od 20.03.2026):
   3. Kompromis — opodatkowanie od 4. mieszkania + ulgi
 
 REGUŁA PROCESOWA: "podatek katastralny" w Polsce — stan na 06.2026:
-  NIE OBOWIĄZUJE. Projekt na etapie wniesienia do Sejmu (brak pierwszego
-  czytania na dzień aktualizacji). Argumentacja "MF nie planuje" (BAS-W08
+  NIE OBOWIĄZUJE. Projekt (druk nr 2848) skierowany 27.07.2026 do pierwszego
+  czytania na posiedzeniu Sejmu. Argumentacja "MF nie planuje" (BAS-W08
   historyczne) jest CZĘŚCIOWO NIEAKTUALNA — MF nie planuje, ale Sejm
   PRACUJE nad poselskim projektem.
   web_search: "podatek katastralny projekt Lewica Sejm 2026 pierwsze czytanie"
@@ -241,9 +241,11 @@ Definicja (art. 48 PrBud — brak def. legalnej, wykładnia z art. 48):
 ZMIANY (ustawa z 13.02.2020 r., Dz.U. 2020 poz. 471, stosowana od 19.09.2020):
   → "Abolicja budowlana": uproszczona legalizacja ponad 20-letnich samowoli
     bez opłat legalizacyjnych (art. 49f i n. PrBud) — weryfikuj warunki
-  → Wniosek o legalizację: 30 dni od doręczenia postanowienia o wstrzymaniu budowy (art. 48a ust. 1); bez wniosku
+  → Wniosek o legalizację: 30 dni od doręczenia postanowienia o wstrzymaniu budowy (art. 48a ust. 1), a po zażaleniu — od dnia, gdy
+    postanowienie stało się ostateczne (ust. 2); bez wniosku
     w terminie organ wydaje decyzję o rozbiórce (art. 49e pkt 1)
-  → Uproszczona legalizacja wyłączona, gdy przed 19.09.2020 wydano nakaz rozbiórki (art. 32 ustawy z 13.02.2020)
+  → Uproszczona legalizacja wyłączona, gdy przed 19.09.2020 wydano nakaz rozbiórki (art. 32 ustawy z 13.02.2020) albo gdy 20 lat
+    upłynęło dopiero po wydaniu postanowienia o wstrzymaniu budowy (art. 49f)
   → Po uiszczeniu opłaty legalizacyjnej organ wydaje decyzję o legalizacji (art. 49 ust. 4) — brak milczącej zgody
   → Nadzór GINB: od 2022 r. wzrost zalegalizowanych obiektów (527 → 1208/rok)
 
@@ -266,8 +268,9 @@ Definicja ustawowa (art. 3 pkt 3a PrBud — weryfikuj aktualne brzmienie):
   umieszczona bezpośrednio w ziemi, podziemna, wał przeciwpowodziowy,
   kanalizacja kablowa.
 
-  ⚠️ KLUCZOWE WYŁĄCZENIE: "kable w kanalizacji kablowej zainstalowane nie stanowią
-  obiektu budowlanego lub jego części ani urządzenia budowlanego."
+  ⚠️ KLUCZOWE WYŁĄCZENIE: "kable zainstalowane w kanalizacji kablowej, kable zainstalowane w kanale
+  technologicznym oraz kable telekomunikacyjne dowieszone do już istniejącej linii kablowej nadziemnej nie stanowią
+  obiektu budowlanego lub jego części ani urządzenia budowlanego"
   → To definicja z PrBud. O podatku od nieruchomości od 1.01.2025 decyduje wykaz budowli w załączniku nr 4 do upol
     (art. 1a ust. 1 pkt 2 upol), nie art. 3 pkt 3a PrBud.
 
@@ -351,10 +354,12 @@ Definicja po reformie 2023:
 
   TERMINY:
   → Domniemanie niezgodności: 2 lata od dostarczenia, także dla towarów używanych (art. 43c ust. 1)
-  → Odpowiedzialność przedsiębiorcy: brak ujawniony w ciągu 2 lat od dostarczenia towaru
+  → Odpowiedzialność przedsiębiorcy: brak ujawniony w ciągu 2 lat od dostarczenia towaru, chyba że określony przez przedsiębiorcę
+    termin przydatności jest dłuższy; na upływ terminu nie może się powołać, gdy brak podstępnie zataił (art. 43c)
 
-Reguła ORKA-REG-01: B2B (przedsiębiorca-przedsiębiorca) = nadal KC art. 556–576
-B2C (konsument) = ustawa o prawach konsumenta art. 43a–43n; tak samo osoba fizyczna, której umowa jest związana z jej
+Reguła ORKA-REG-01: B2B (przedsiębiorca-przedsiębiorca) = nadal KC art. 556–576; tak samo nieruchomość kupiona przez konsumenta
+(rękojmia, wady w ciągu 5 lat — art. 568 § 1 KC) i sprzedaż między osobami prywatnymi
+B2C (konsument), towar = rzecz ruchoma (art. 2 pkt 4a) = ustawa o prawach konsumenta art. 43a–43g, treści i usługi cyfrowe art. 43h i n.; tak samo osoba fizyczna, której umowa jest związana z jej
 działalnością gospodarczą, ale nie ma dla niej charakteru zawodowego (art. 7aa). NIE MIESZAĆ!
 ```
 
@@ -407,6 +412,7 @@ Definicja (art. 235(1) KP):
 DWIE PRZESŁANKI ŁĄCZNIE:
   1. Choroba ujęta w WYKAZIE chorób zawodowych (rozp. RM — lista zamknięta!)
   2. Związek z narażeniem zawodowym ("bezspornie lub z wysokim prawdopodobieństwem")
+  Po ustaniu pracy w narażeniu dodatkowo: udokumentowane objawy w okresie ustalonym w wykazie (art. 235² KP)
 
 Tryb stwierdzania:
   → Decyzję wydaje INSPEKTOR SANITARNY na podstawie orzeczenia lekarskiego
@@ -499,10 +505,9 @@ Weryfikacja: PZP (**Dz.U. 2026 poz. 793 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ze 
 Status: BRAK definicji legalnej w ustawie PZP (art. 224 nie definiuje)
 
 Definicja orzecznicza KIO (utrwalona linia):
-  "Cena, za którą nie da się prawidłowo wykonać zamówienia zgodnie
-  z wymaganiami SWZ i przepisami prawa — w szczególności gdy nie
-  pokrywa średniego jednostkowego kosztu zmiennego wykonania."
-  (KIO 488/22 z 14.03.2022, KIO 2315/19 z 02.12.2019)
+  "co do zasady rażąco niską będzie cena niepokrywająca średniego jednostkowego
+  kosztu zmiennego wykonania, czyli pogarszająca wynik finansowy przedsiębiorstwa"
+  (KIO 488/22 z 14.03.2022; podobnie wskazywano KIO 2315/19 z 02.12.2019 — ⚠️ tekst niesprawdzony)
 
 Czynniki oceny (art. 224 ust. 3 PZP — weryfikuj):
   → oszczędność metody wykonania
@@ -609,6 +614,8 @@ NARUSZENIE PRAWA (przedmiot zgłoszenia):
     SP, JST i UE, konstytucyjne wolności i prawa, usługi finansowe, AML, ochrona środowiska, zdrowie publiczne,
     bezpieczeństwo żywności, cyberbezpieczeństwo, ochrona konsumentów,
     ochrona prywatności i danych osobowych, prawo konkurencji
+  → Ustawy nie stosuje się m.in. do informacji niejawnych, tajemnicy zawodowej zawodów medycznych i prawniczych, tajemnicy
+    narady sędziowskiej i postępowania przygotowawczego (art. 5)
 
 Kanały zgłoszeń:
   → wewnętrzny (u podmiotu prawnego — obowiązek, gdy pracę zarobkową wykonuje co najmniej 50 osób, także poza stosunkiem pracy, art. 23;
@@ -731,8 +738,11 @@ HARMONOGRAM WEJŚCIA W ŻYCIE (rozporządzenie weszło w życie 01.08.2024,
   02.08.2025 — przepisy o organach nadzoru rynku, modele AI ogólnego
     przeznaczenia (GPAI), system kar
   02.08.2026 — ogólna data stosowania (pozostałe przepisy, m.in. art. 50)
+  02.12.2026 — nowe zakazy z art. 5 ust. 1 akapit pierwszy lit. ba) i bb) oraz art. 5 ust. 1a i 1b
   ⚠️ 02.12.2027 — SYSTEMY WYSOKIEGO RYZYKA (Annex III) — PEŁNE OBOWIĄZKI
   02.08.2028 — systemy wysokiego ryzyka jako komponenty produktów (Annex I)
+  Systemy wprowadzone wcześniej: obowiązki operatorów dopiero po istotnych zmianach projektu; systemy przeznaczone dla organów
+  publicznych — do 02.08.2030 (art. 111 ust. 2)
   (art. 113 po zmianie rozporządzeniem (UE) 2026/1744 z 8.07.2026) ✅ [VER: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02024R1689-20260727, 2026-11-27]
 
 DEFINICJA — SYSTEM AI WYSOKIEGO RYZYKA (art. 6 + Annex III):
@@ -765,7 +775,8 @@ OBOWIĄZKI DOSTAWCY systemu wysokiego ryzyka:
 
 OBOWIĄZKI UŻYTKOWNIKA (np. pracodawca wdrażający system rekrutacyjny AI):
   → stosowanie zgodnie z instrukcją dostawcy
-  → monitorowanie działania + zgłaszanie incydentów organom nadzoru
+  → monitorowanie działania; o poważnym incydencie natychmiast informuje się najpierw dostawcę, potem importera lub dystrybutora
+    i organy nadzoru rynku (art. 26 ust. 5)
   → zapewnienie zgodności z RODO + prawem pracy + zasadami niedyskryminacji
   → OCENA WPŁYWU NA PRAWA PODSTAWOWE (FRIA — Fundamental Rights Impact
     Assessment) — OBOWIĄZKOWA dla określonych użytkowników (podmioty
@@ -794,7 +805,7 @@ PRAKTYCZNE ZASTOSOWANIE — PYTANIA DLA KLIENTA (DR-04 intake):
     z elementami AI (np. analiza produktywności, keystroke logging z ML)?
   → Jeśli TAK: od 02.12.2027 pracodawca jako podmiot stosujący system wysokiego ryzyka
     ma obowiązki z art. 26: nadzór ludzki, stosowanie zgodnie z instrukcją, informowanie
-    pracowników; FRIA (art. 27): podmioty publiczne, prywatne świadczące usługi publiczne oraz stosujące systemy
+    pracowników i ich przedstawicieli przed użyciem w miejscu pracy (ust. 7) oraz osób, których dotyczą decyzje, także kandydatów (ust. 11); FRIA (art. 27): podmioty publiczne, prywatne świadczące usługi publiczne oraz stosujące systemy
     z załącznika III pkt 5 lit. b i c
   → Pracownik dotknięty decyzją AI: prawo do informacji o logice działania
     systemu + prawo do interwencji ludzkiej (art. 22 RODO — tylko decyzje oparte wyłącznie na automatyzacji);

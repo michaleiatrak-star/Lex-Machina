@@ -1,7 +1,7 @@
 2fb83195b00b808d71d06030de9f15a253d12d052081599511b7123ca19fb3c5  ./JURYSDYKCJA.md
 6253be0043954c57e488b901bca7bd6d99380d324a38610baa0db18b6d0f37a4  ./NOTICE
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
-2578f937c113a860e43ee466d7e719fde4b66973fc7397c8b19b52e003485eb1  ./ROUTING-MAP.md
+7636195ea24f75605c4defa28d0a02d24761bfb577d0301826ac94ecb43207a2  ./ROUTING-MAP.md
 bfbdecd6f663b3ff876ce122f69ad8593a3401e62568895d37f65b339c3d542e  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
@@ -14,7 +14,7 @@ b1cb9bb93a07df8ea374b745c11bf242a6b750b478134e9f19122da441300a58  ./krajowe/anal
 5544ccd30b2f48a747c6a704490e48bd5f84f6427c54e7bff6a3fcdd7c59a42f  ./krajowe/analizator-umow-v1/references/mod-J21-rodo-archiwizacja-regulaminy.md
 64d061a3ee772ec6c977e2640b6882d95c3edd1f39ed01d745f5e59d11e55b0b  ./krajowe/analizator-umow-v1/references/mod-J4-finansowanie.md
 0424593d51798dfe668ab03eebc7ddc1e200bdc499e3322d126c9014148d77b6  ./krajowe/analizator-umow-v1/references/mod-J5-umowy-wykonawcze.md
-3eb002e961e1477d10f9fd721d3614c8e97d1b5ed9946ef954f72c71dd6c0140  ./krajowe/analizator-umow-v1/references/mod-J7-pzp.md
+7f835344c419f34a084b5f0c0611422530dc57cc35c57518dbc9521219ce8fef  ./krajowe/analizator-umow-v1/references/mod-J7-pzp.md
 2b0ec7e00aa2e8b1d380334fea9c7aeaab79263f50bb642fcc6df261055007e1  ./krajowe/analizator-umow-v1/references/mod-J8-b2c.md
 ec60a236d40d571d3979f944b5ff782a2329c14f8df69c8a136e2b66f6e104fa  ./krajowe/analizator-umow-v1/references/mod-J9a-kod-ai.md
 2e78cb4c435948b18df7dd11cd91716983598cc5142c2289ab9859fd91467ea5  ./krajowe/analizator-umow-v1/references/mod-MA-transakcje.md
@@ -29,16 +29,16 @@ c1841ad6f5a9ea2320c2d44e2d491832925ac598877cf3891c1f710811cbcd99  ./krajowe/shar
 898de966e6e57ae0ed52896437fe39bc4dd2697507b49922e14a796a5d3fbd4f  ./krajowe/shared/FORMAL-CHECK.md
 1bfe93669d93f94b3ae9c6294895e2c6bf18971ceeb378a1256550e850d7e179  ./krajowe/shared/FORMAT-CYTOWANIA.md
 97f983dd3e1eb6462cafd25f41d767254dc43ced8f380335f23f6920defd5b5c  ./krajowe/shared/HIERARCHIA-ZRODEL.md
-b1bb74e3353585f520067a935b560923648e40bad5fd1c7888410f73bfda53df  ./krajowe/shared/INTERPRETACJE-URZEDOWE.md
+cb06c7f06d3ae4c56a0a0548592be53b6b5b04719ec1c3a2a8cd16ffbc369542  ./krajowe/shared/INTERPRETACJE-URZEDOWE.md
 3e4514b4acb7e8c2c819170273fdf09541bf3264d4607a4228bf51bd99c0a98f  ./krajowe/shared/ISAP-METRYKI-AKTOW.md
-f421eb9135aba8a40c0e3865bf07f4f93437daeed665844e8f0e11fbe71dcef3  ./krajowe/shared/KATALOG-TJ.md
+77c9c2da3b41b6bfcb650921cb4592a5075d09cf3541ef763ff3ff7e1adc881b  ./krajowe/shared/KATALOG-TJ.md
 df82047619819ad2c7a552f4206ee63d4d75f536b9feabdf47ffe695f9dcaaae  ./krajowe/shared/KONFLIKT-DZIEDZIN.md
 40b5cad9dc36841cd8f9c9a00ac1fad46ba29ba0eacbf85e5fcd86635de6e4b3  ./krajowe/shared/KOREKTY-ELI.md
 6ebf0ef91c5550cc948cae4dd275302fef17e2bf7677909b72c33a2775b852d6  ./krajowe/shared/LEGAL-REGISTRY.md
 f4af6860bf0ec4474142702626f4be2ef10305d11de54debb37938c6d8fc42f6  ./krajowe/shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md
 b111ffe1f6b2a8ad7b1fa87415b9f80435e9a76a5dbe10c184c5c93b5fe7377e  ./krajowe/shared/MODULE-STANDARD-POLISH-LAW.md
 9e60defee80fd2959cd04525ec5a64267b83cf85de403aad56f7454b3a1b4dd9  ./krajowe/shared/NAZEWNICTWO-STRON.md
-e3ab7b49525615058f55b2c0028d8a4bd340be6c6e89d0e81392e45d4facb035  ./krajowe/shared/ORKA-BAS-VIII-X-KADENCJA.md
+e690635405aed141dac633511c29708b7ad7aad8a1bac6362b5f71c41a0b4c37  ./krajowe/shared/ORKA-BAS-VIII-X-KADENCJA.md
 bf77cf5b6729b39528bad9c06e6364efb1c5059b36f5a2f4fbc94fb00da14d0e  ./krajowe/shared/ORZECZENIA-HIERARCHIA.md
 9e90fcd27d043ddfe21eef4877211a072c3eceba5ff6c310431269fd3751d8aa  ./krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md
 6fdb3b6237d30b28da973edefb5cdbcc8bca800e873198e23117d8006caf50b8  ./krajowe/shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md

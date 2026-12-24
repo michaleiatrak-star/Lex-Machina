@@ -163,7 +163,7 @@ istotny kontekst przy ocenie WIARYGODNOŚCI dowodowej działań
 prowadzonych w ramach takiej operacji oraz przy analizie ewentualnych
 zarzutów PROWOKACJI (art. 19a ustawy o Policji: czynność ma sprawdzać
 uzyskaną WCZEŚNIEJ wiarygodną informację o przestępstwie; w ustawach o ABW —
-art. 29 ust. 3 — i o CBA — art. 19 ust. 4 — wprost zakaz kierowania działaniami
+art. 29 ust. 3 — o CBA — art. 19 ust. 4 — o SKW oraz SWW — art. 33 ust. 3 — i o KAS — art. 119 ust. 10 — wprost zakaz kierowania działaniami
 wyczerpującymi znamiona czynu zabronionego. ⚠️ Granice z orzecznictwa zweryfikuj
 przy konkretnej sprawie, zwłaszcza pod kątem linii obrony powołującej
 się na PRZEKROCZENIE granic dozwolonej czynności operacyjnej).
