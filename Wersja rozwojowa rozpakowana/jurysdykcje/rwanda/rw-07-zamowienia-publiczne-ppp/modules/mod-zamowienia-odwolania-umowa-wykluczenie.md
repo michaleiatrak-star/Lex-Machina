@@ -154,6 +154,28 @@ Decyzja działa od wydania aż do uchylenia przez sąd albo odbycia sankcji [ZP 
 
 Sankcja administracyjna nie wyklucza odpowiedzialności karnej [ZP art. 162].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kiedy klient poznał decyzję? 7 dni [ZP art. 48], [ZP-MO art. 173].
+- Jakie zarzuty zgłosił zamawiającemu? Nowych panel nie zbada [ZP-MO art. 177].
+- Czy umowa jest już podpisana?
+
+**Zbierz:**
+
+- ogłoszenie, dokumentacja, protokół lub zawiadomienie o wyniku.
+- skarga do zamawiającego z datą i odpowiedź.
+- dowód opłaty przy odwołaniu od wyniku oceny [ZP-MO art. 174]; w trakcie umowy zgłoszenie roszczenia w 7 dni [ZP art. 87].
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| zarzut jest nowy | pokaż, że był w skardze do zamawiającego [ZP-MO art. 177] |
+| odwołanie spóźnione | udowodnij datę odebrania wiadomości [ZP-MO art. 173] |
+| brakuje elementu odwołania | sprawdź listę przed wniesieniem [ZP-MO art. 175–176] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - **Trzy różne terminy 7 dni następują po sobie:** skarga, odpowiedź zamawiającego, odwołanie do panelu [ZP art. 48]. Milczenie zamawiającego nie daje wygranej; trzeba iść do panelu.

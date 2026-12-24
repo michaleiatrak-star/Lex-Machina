@@ -158,6 +158,29 @@ Zwolnienie: podejrzany albo obrońca może wnosić o nie na każdym etapie; sęd
 - **Prezydent, przewodniczący izb parlamentu, prezes Supreme Court, premier:** sprawę prowadzi Prosecutor General osobiście [KPK art. 170].
 - **Członek parlamentu:** zgoda izby większością 2/3 obecnych, poza schwytaniem przy felony na gorącym uczynku; odpowiedź izby w 15 dni [KPK art. 172].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Godzina i miejsce zatrzymania, kto zatrzymał? [KPK art. 65–66]
+- Jaki czyn i jakie zagrożenie karą? [KPK art. 66]
+- Czy pouczono o zarzutach i obrońcy, kiedy pierwszy raz rozmawiał z obrońcą? [KPK art. 68]
+- Stałe miejsce pobytu, praca, rodzina, zdrowie, osoby gotowe poręczyć.
+
+**Zbierz:**
+
+- protokół zatrzymania i pouczenia; wniosek o areszt [KPK art. 74].
+- dowody stałego adresu, pracy i leczenia.
+- świadkowie godziny zatrzymania; nagrania.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| podejrzany ucieknie albo wpłynie na świadków | przedstaw adres, pracę i propozycję łagodniejszego środka [KPK art. 66, 81] |
+| zatrzymano na gorącym uczynku | sprawdź 72 godziny i 5 dni [KPK art. 65] |
+| są poważne podstawy | żądaj opisania ich osobno dla tego podejrzanego [KPK art. 74] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Tekst z 2019 r. dopuszczał mediację prokuratora tylko przy zagrożeniu do 2 lat [KPK art. 24]. Od 2023 r. granicą jest 5 lat [KPK-2023 art. 5].

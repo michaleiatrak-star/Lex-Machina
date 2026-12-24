@@ -20,6 +20,8 @@
 
 ## Kolejność kwalifikacji karnej
 
+Drzewa decyzyjne według czynu: `JUR:kwalifikator-karny`.
+
 1. Czyn, data, miejsce, sprawca; zakaz analogii [PK art. 3, 4].
 2. Ustawa szczególna przed kodeksem [PK art. 5]: cyber, dzieci, korupcja, narkotyki, pranie, podatki, terroryzm.
 3. Znamiona dosłownie z przepisu po zmianach z 2019 i 2023 r.; potem kara, tryb, sąd, przedawnienie [KPK art. 6].

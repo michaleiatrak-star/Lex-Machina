@@ -14,6 +14,8 @@ Pakiet łączy role `prawo-polskie-v2` (fasada, manifest) i `prawo-polskie-modul
 | `waluta` | `RWF` | kwoty i opłaty (w aktach: FRW) |
 | `dziedziny` | `prawo-rwandyjskie/ROUTING-MAP.md` | skille dziedzinowe (rw-*) |
 | `prefiks-dziedzin` | `rw` | prefiks skilli dziedzinowych (`rw-02-…`) |
+| `siatka-dziedzin` | `dr` | numery dziedzin te same co w pakiecie polskim: aplikacja używa też polskich słów i reguł routingu |
+| `siatka-inaczej` | `09: MPZP, miejscowy plan, plan miejscowy, warunki zabudowy, renta planistyczna, odszkodowanie planistyczne, uchwała krajobrazowa, droga powiatowa, droga gminna; 12: egzekucja komornicza` | tematy, które w Rwandzie należą do innej dziedziny niż w Polsce |
 | `weryfikacja-przepisow` | `rw-amategeko` | teksty Official Gazette z portalu amategeko.gov.rw |
 | `hierarchia-zrodel` | `JUR:hierarchia-zrodel` | kolejność źródeł (moduł klucza) |
 | `orzecznictwo` | `rw-amategeko` | orzeczenia i Rwanda Law Reports z tego samego portalu |
@@ -203,6 +205,8 @@ brak i nie używa w zamian polskich. Dane spółki: `krajowe/portale.md`, „Cze
 | `JUR:polish-law-completeness-matrix` | `prawo-rwandyjskie/INDEKS-AKTOW.md` | wykaz wszystkich aktów portalu |
 | `JUR:router-routing-bj-bw` | `prawo-rwandyjskie/ROUTING-MAP.md` | temat → ustawa → moduł, organy i zawody |
 | `JUR:orka-bas-viii-x-kadencja` | `rw-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-parlament-proces-ustawodawczy.md` | Parlament i proces ustawodawczy |
+| `JUR:kwalifikator-karny` | `rw-03-prawo-karne-postepowanie-wykonanie-kar/modules/mod-KK-kwalifikator-karnomaterialny.md` | kwalifikator karnomaterialny: drzewa decyzyjne, kary, linia obrony, test P1–P5 |
+| `JUR:kontroler-kompletnosci` | `prawo-rwandyjskie/krajowe/kontroler-kompletnosci.md` | kontrola kompletności odpowiedzi z prawa Rwandy |
 
 ## Klucze bez odpowiednika
 

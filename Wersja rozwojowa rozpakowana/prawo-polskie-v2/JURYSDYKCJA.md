@@ -222,6 +222,8 @@ Wygenerowana z `audyt-systemu-v4/scripts/mapa_jurysdykcji.py` (klasa MODUŁ PL) 
 | `JUR:shared-graf-przypisanie` | `prawo-polskie-moduly-v1/krajowe/shared/PRAWO-PL-DOWODY.md` | akty i przepisy (KC art. 6, 361, 362, 441; KK art. 2; KPK art. 5; KPC art. 231–232); E4: wydzielone z `shared/MOD-GRAF-PRZYCZYNOWY.md` (2026-12-16), sekcja „MOD-GRAF-PRZYCZYNOWY.md — przypisanie prawne skutku i standard dowodu” |
 | `JUR:shared-kalkulatory-podstawy` | `prawo-polskie-moduly-v1/krajowe/shared/PRAWO-PL-DOWODY.md` | akty i przepisy, terminy, odsetki, opłaty, dni wolne; E4: wydzielone z `shared/MOD-KALKULATORY.md` (2026-12-16), sekcja „MOD-KALKULATORY.md — podstawy prawne rodzajów obliczeń” |
 | `JUR:shared-anomalie-regon` | `prawo-polskie-moduly-v1/krajowe/shared/PRAWO-PL-DOWODY.md` | rejestry (format numeru REGON); E4: wydzielone z `shared/MOD-DOKUMENT-ANOMALIE_v1.1.0.md` (2026-12-16), sekcja „MOD-DOKUMENT-ANOMALIE_v1.1.0.md — format numeru REGON” |
+| `JUR:kwalifikator-karny` | `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md` | kwalifikacja karnomaterialna czynu: znamiona, zbieg, wyłączenia |
+| `JUR:kontroler-kompletnosci` | `dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-narzedzie-kontroler-kompletnosci.md` | kontrola kompletności odpowiedzi z prawa krajowego |
 
 Zasady:
 - Jeden klucz = jeden moduł. Klucz nie zmienia znaczenia; zmienia się tylko moduł, na który wskazuje.

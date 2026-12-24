@@ -128,6 +128,28 @@ Wszystkie poniższe wydano przed ustawą SZ; ich dalsze stosowanie jest nieustal
   Sąd przyznał 35 000 000 FRW przy trwałej niezdolności 50%. Kosztów leczenia, które placówka sama pokryła, nie odliczono. Ubezpieczyciel odpowiadał tylko do sumy z polisy.
   **W pozwie** wykaż procent niezdolności opinią, opisz skutki na całe życie i pozwij także ubezpieczyciela.
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kiedy leczono, a kiedy pacjent odkrył skutek? 5 lat od wykrycia [SZ art. 107].
+- Czego chce: pieniędzy, ukarania, dokumentów czy zwrotu? [SZ art. 61, 92, 106–107]
+- Co wyjaśniono przed zabiegiem i kto podpisał zgodę? Samodzielna zgoda od 15 lat [SZ art. 2].
+
+**Zbierz:**
+
+- pełna dokumentacja medyczna z placówki [SZ art. 61].
+- formularz zgody, rachunki, recepty, zdjęcia.
+- opinia niezależnego lekarza o błędzie i skutku; dane ubezpieczyciela [SZ art. 81].
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| to było zwykłe powikłanie | pytaj biegłego o standard postępowania i związek ze skutkiem |
+| pacjent się zgodził | sprawdź zakres wyjaśnień i wiek [SZ art. 2] |
+| roszczenie przedawnione | udowodnij datę wykrycia skutku [SZ art. 107] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Ustawa o ubezpieczeniu odpowiedzialności z 2013 r. jest nadal w wykazie obowiązujących na portalu, ale została uchylona [SZ art. 110]; jej terminów i komitetów nie stosuj do nowych zdarzeń.

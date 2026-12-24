@@ -124,6 +124,29 @@ Zawłaszczanie gruntu państwowego jest zakazane [GR art. 34] i karalne [GR art.
 - Osoba prawna: grzywna razy 10, zarówno za użycie niezgodne z planem [GR art. 78], jak i za przestępstwa [GR art. 83].
 - Grzywny nakładają instytucja zarządzania gruntami, Kigali i dystrykty [GR art. 77]. Osobnego trybu odwołania od grzywny ustawa nie podaje; stosuj ogólny: `rw-05-prawo-administracyjne-cudzoziemcy-sluzba-publiczna`.
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kto jest wpisany w rejestrze i od kiedy? [GR art. 24]
+- Czy sprzedający był w małżeństwie i czy podpisali oboje? [GR art. 22]
+- Jaki jest tytuł i ile zostało do końca dzierżawy? [GR art. 9–10]
+- Do czego grunt jest przeznaczony? [GR art. 61, 63]
+
+**Zbierz:**
+
+- aktualny wypis z rejestru i numer działki (UPI).
+- umowa, dowód zapłaty, zgody współuprawnionych.
+- akt stanu cywilnego z ustrojem majątkowym; granice: plan i świadkowie.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| kupujący nie jest wpisany | bez wpisu prawo nie przeszło; dochodź wykonania umowy [GR art. 24] |
+| mam certyfikat | pierwszeństwo ma rejestr [REJ art. 8] |
+| małżonek nie był wpisany | jego zgoda i tak była potrzebna [GR art. 22] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - „Własność” gruntu to najczęściej dzierżawa wieczysta od państwa; kupujący nabywa pozostały okres i jego warunki [GR art. 9–10].

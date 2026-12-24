@@ -1,13 +1,14 @@
 ---
 name: prawo-rwandyjskie
-version: "1.3"
+version: "1.4"
 type: domain-router
 description: "Fasada routingu prawa Rwandy: wybiera jedną z dziedzin RW-01–RW-16 i przekazuje sprawę do jej modułów; źródło: Official Gazette (amategeko.gov.rw)."
 dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.3 (2026-12-24): pełne rzędy źródeł i kolejność E-1…E-5, serwisy z komentarzami, okno źródła dla serwisów za weryfikacją, nowsze dokumenty, zawody zaufania publicznego, dostawca semantyki, droga do danych spółki
+  Wersja bieżąca: 1.4 (2026-12-24): klucze `JUR:kwalifikator-karny` (rw-03) i `JUR:kontroler-kompletnosci`
+  Poprzednio: 1.3 (2026-12-24): pełne rzędy źródeł i kolejność E-1…E-5, serwisy z komentarzami, okno źródła dla serwisów za weryfikacją, nowsze dokumenty, zawody zaufania publicznego, dostawca semantyki, droga do danych spółki
   Poprzednio: 1.2 (2026-12-23): wykaz świąt, rozbieżność w liczeniu dni, źródła celne RRA, dostawca bazy sądów
   Poprzednio: 1.1 (2026-12-23): moduły `krajowe/` dla narzędzi wykonawczych (umowy, pisma, dowody, orzecznictwo, obliczenia); 174 klucze `JUR:`
   Poprzednia: 1.0 (2026-12-23): pierwsze wydanie pakietu prawa Rwandy, teksty z Official Gazette (amategeko.gov.rw)

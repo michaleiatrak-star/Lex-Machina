@@ -19,6 +19,10 @@ import re
 import sys
 from pathlib import Path
 
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from mapy_aktow_kraju import check as check_act_maps  # noqa: E402
+
 HERE = Path(__file__).resolve()
 ROOT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else HERE.parents[2]
 KEY_ROW = re.compile(r"^\|\s*`JUR:([a-z0-9-]+)`\s*\|\s*`([^`]+)`\s*\|", re.M)
@@ -172,7 +176,7 @@ def main():
     errors, modules = [], 0
     for country in countries:
         found, count = check_country(country, polish, used)
-        errors += found
+        errors += found + check_act_maps(country)
         modules += count
     print(f"T61: kraje {len(countries)}, moduły {modules}, wywoływane sekcje {sum(map(len, used.values()))}")
     for error in errors:

@@ -18,6 +18,7 @@
 | DZIED | Law n° 28/2016 of 22/7/2016 on the preservation of cultural heritage and traditional knowledge | 2016-08-15 | obowiązuje | https://www.amategeko.gov.rw/view/doc/4175/4345 |
 | RCHA | Presidential Order n° 082/01 of 28/08/2020 establishing the Rwanda Cultural Heritage Academy | 2020-09-04 | obowiązuje | https://www.amategeko.gov.rw/view/doc/4214/4384 |
 | IP | Organic Law n° 001/2020.OL establishing general provisions governing public institutions | 2020-06-08 | obowiązuje | https://www.amategeko.gov.rw/view/doc/4151/4321 |
+| ABI | Law n° 052/2023 of 11/09/2023 establishing the African Biomanufacturing Institute | 2023-09-15 | obowiązuje; uczelnia wyższa kształcąca kadry do produkcji szczepionek i leków, nadzór ministra edukacji [ABI art. 2, 4, 7] | https://www.amategeko.gov.rw/view/doc/4119/4288 |
 | RALC | Law n° 011/2020 of 28/08/2020 (likwidacja Rwanda Academy of Language and Culture) | 2020-09-04 | obowiązuje; uchyliła ustawę n° 01/2010 | https://www.amategeko.gov.rw/view/doc/4050/4226 |
 | SPORT | Law n° 32/2017 of 03/08/2017 governing organisation of sport, games and leisure | 2017-08-18 | obowiązuje; uchyliła ustawę n° 05/1987 | https://www.amategeko.gov.rw/view/doc/4078/4252 |
 | STAT | Law n° 45/2013 of 16/06/2013 on statistical activities | 2013-06-16 | obowiązuje | https://www.amategeko.gov.rw/view/doc/4139/4308 |

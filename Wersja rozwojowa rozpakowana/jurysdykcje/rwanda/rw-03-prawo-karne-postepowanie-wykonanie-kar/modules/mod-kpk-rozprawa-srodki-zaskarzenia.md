@@ -171,6 +171,28 @@ Wyrok obcy może być wykonany na wniosek prokuratury albo pokrzywdzonego [KPK a
 - **Obraza sądu.** Supreme Court, 07.03.2025, RS/INCONST/SPEC 00005/2023/SC (https://www.amategeko.gov.rw/view/doc/9886/10389): natychmiastowe ukaranie bez zawiadomienia o zarzucie i możliwości obrony narusza Konstytucję.
   Wyrok dotyczył procedury cywilnej; sąd ma odroczyć sprawę, spisać protokół, zawiadomić i wysłuchać obwinionego z obrońcą. Sędzia, wobec którego doszło do obrazy, może orzekać.
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kiedy ogłoszono wyrok i czy klient znał termin? 30 dni [KPK art. 181].
+- Czy był na rozprawie? Sprzeciw i apelacja się wykluczają [KPK art. 194].
+- Których dowodów sąd nie omówił?
+
+**Zbierz:**
+
+- akt oskarżenia, protokoły rozpraw, wyrok z dowodem doręczenia.
+- dowody na niewinność i świadkowie obrony z tematem zeznań.
+- przy wznowieniu: dowód nowego zdarzenia i jego data [KPK art. 203].
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| oskarżony nie wykazał niewinności | ciężar dowodu ma prokuratura [KPK art. 107], a wątpliwość prowadzi do uniewinnienia [KPK art. 111] |
+| świadek ma poniżej 14 lat | potrzebne jest inne potwierdzenie [KPK-2023 art. 6] |
+| apelacja spóźniona | sprawdź, od czego biegł termin [KPK art. 181, 262] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Termin apelacji biegnie od ogłoszenia także dla strony, która znała dzień ogłoszenia i nie przyszła [KPK art. 181].

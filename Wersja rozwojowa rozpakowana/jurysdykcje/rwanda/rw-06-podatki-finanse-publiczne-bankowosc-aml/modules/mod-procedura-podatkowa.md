@@ -159,6 +159,28 @@ Dobrowolne ujawnienie znosi odsetki i kary tylko dla niezarejestrowanych albo dl
 - **Nagroda za zgłoszenie uchylania się:** 5% odzyskanego podatku, najwyżej 10 000 000 FRW [EFD art. 12].
 - **Wymiana informacji o rachunkach:** instytucja finansowa składa raport do 30 kwietnia za poprzedni rok, także zerowy [AEOI art. 4]; kara 1 000 000–2 000 000 FRW [AEOI art. 11]; odwołanie w 30 dni [AEOI art. 15].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kiedy i jak doręczono pismo? [PP art. 6, 8]
+- Co klient przedstawił w kontroli, a czego nie? Później tylko z ważnego powodu [PP art. 57].
+- Jaka część podatku jest niesporna i czy ją zapłacono? [PP art. 51]
+
+**Zbierz:**
+
+- zawiadomienie o kontroli, projekt, protokół, decyzja.
+- księgi, faktury elektroniczne, wyciągi bankowe i mobile money.
+- odwołanie z dowodem złożenia w 30 dni [PP art. 51].
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| dokumentu nie było w kontroli | wykaż ważny powód [PP art. 57] |
+| pismo doręczono na znany adres | sprawdź zgłoszenie zmiany adresu [PP art. 5–6] |
+| nie zapłacono części niespornej | bez tego pobór trwa; zapłać i wykaż [PP art. 51] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - **Angielski tekst kary za zapłatę w dniach 31–60 ma błąd:** “twenty percent (10%)” [PP art. 82]. Wersje kinyarwanda i francuska podają 10%.

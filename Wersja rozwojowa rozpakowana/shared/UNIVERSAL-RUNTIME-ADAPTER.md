@@ -108,6 +108,10 @@ jurysdykcji nierozwiązany`; nie zastępuj go pamięcią modelu **ani modułem i
 prawo tylko z odczytu źródeł urzędowych tego kraju (`prawny-router-v3`, UP-5).
 Sprawa dotyczy dwóch krajów → dwa osobne odczyty i dwie oznaczone części odpowiedzi, bez mieszania przepisów.
 
+**Moduł dziedzinowy innego kraju.** Ścieżka `dr-NN-…/modules/…` w skillu wykonawczym to przykład polski. Przy innej
+jurysdykcji czytaj dziedzinę o tym samym numerze z jej pakietu (`dr-03` → `rw-03`), moduł według jej ROUTING-MAP;
+brak odpowiednika → napisz „nie dotyczy”. Aplikacja podstawia dziedzinę sama i podaje `counterpartOf`.
+
 ## 2. Operacje semantyczne
 
 Nazwy odziedziczone z wcześniejszych runtime są semantyką, nie wymaganiem API:

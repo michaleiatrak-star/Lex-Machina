@@ -117,6 +117,29 @@ Punkt pierwszy jest bardzo szeroki: “the processing of personal data is carrie
 - Na sankcję administracyjną przysługuje wniosek do właściwego sądu [DO art. 54]; terminu ustawa nie podaje — zob. `rw-05…/mod-postepowanie-przed-administracja-skarga`.
 - Odszkodowanie: sąd, przy poważnej szkodzie (“serious damage”); administrator zwalnia się, gdy udowodni brak odpowiedzialności za szkodę [DO art. 65].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kto decydował o celu danych, a kto tylko je przetwarzał? [DO art. 3–4]
+- Czy obie strony są zarejestrowane? [DO art. 29]
+- Kiedy wykryto naruszenie? 48 i 72 godziny [DO art. 43–44]
+- Czy dane są poza Rwandą? [DO art. 48–50]
+
+**Zbierz:**
+
+- certyfikat rejestracji, umowa z podmiotem przetwarzającym [DO art. 4].
+- rejestr czynności, dziennik operacji, ocena skutków [DO art. 16–17, 38].
+- zrzuty ekranu i logi z godziną wykrycia; treść zgody.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| osoba wyraziła zgodę | sprawdź zakres i osobną podstawę dla danych wrażliwych [DO art. 10, 46] |
+| mieliśmy uzasadniony interes | nie wystarcza przy danych wrażliwych [DO art. 10, 46] |
+| zawinił podwykonawca | pokaż umowę i role stron [DO art. 3–4] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - To nie jest RODO: przestępstwem zagrożonym więzieniem jest już samo udostępnienie danych sprzeczne z ustawą [DO art. 56], a rejestracja jest obowiązkowa dla każdego administratora [DO art. 29].

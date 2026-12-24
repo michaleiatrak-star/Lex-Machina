@@ -122,6 +122,27 @@ Skarżący nie dostał w miesiąc odpowiedzi na odwołanie od odmowy dopuszczeni
 - W pozostałych sprawach milczenie nadal oznacza zgodę.
 - W tej sprawie sąd zbadał prawo merytorycznie i odmówił, bo skarżący był wcześniej zwolniony ze służby za poważne naruszenia (akapity 46–57).
 - Sprawa po milczeniu rady izby adwokackiej należała do High Court na podstawie ustawy o właściwości sądów (akapit 5).
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Jaka decyzja, kto ją wydał i kiedy klient ją dostał?
+- Czy było odwołanie do bezpośrednio wyższego organu, kiedy i co odpowiedział? [KPC art. 178]
+- Co klient straci, zanim sąd rozstrzygnie? Od tego zależy wniosek o wstrzymanie.
+
+**Zbierz:**
+
+- decyzja z dowodem doręczenia.
+- odwołanie wstępne z potwierdzeniem złożenia i odpowiedź [KPC art. 177].
+- dowody pilnej, nieodwracalnej szkody; wyliczenie odszkodowania [KPC art. 180].
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| skarga niedopuszczalna bez odwołania wstępnego | okaż potwierdzenie złożenia; przy samym odszkodowaniu przepis nie stawia tego warunku wprost [KPC art. 178, 180] |
+| skarga po terminie | licz od odpowiedzi albo od końca czasu na nią [KPC art. 178] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Nie obiecuj klientowi, że milczenie organu wygrywa sprawę. Sam tekst ustawy to sugeruje, ale Supreme Court wyłączył większość typowych decyzji.
