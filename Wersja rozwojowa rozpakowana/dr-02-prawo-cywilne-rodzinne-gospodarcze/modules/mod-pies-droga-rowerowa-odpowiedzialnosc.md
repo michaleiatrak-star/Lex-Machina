@@ -84,6 +84,10 @@ ZAKRES ROSZCZEŃ poszkodowanego rowerzysty: zwrot KOSZTÓW LECZENIA,
   TO NIEZALEŻNY, równoległy tor odpowiedzialności (publicznoprawny,
   z możliwością mandatu/grzywny), NIEZALEŻNY od cywilnego
   odszkodowania na rzecz poszkodowanego
+  ŹRÓDŁO obowiązku kontroli psa: art. 10a ust. 3 ustawy o ochronie zwierząt (zakaz puszczania
+  psa bez możliwości kontroli i bez oznakowania; wyjątek — ust. 4) oraz regulamin utrzymania
+  czystości i porządku danej gminy (art. 4 ust. 2 pkt 6 ustawy o utrzymaniu czystości i porządku
+  w gminach) — sprawdź, czy nakazuje smycz lub kaganiec
 ```
 
 ## 2. PRZYCZYNIENIE SIĘ POSZKODOWANEGO — GDY DYSTANS/REAKCJA
@@ -171,8 +175,8 @@ to wyjaśniać dopiero po interwencji dziennikarskiej):
 
   ✅ ROZSTRZYGNIĘTE 2026-08-04 (na żądanie użytkownika, FLAGA F-15
     ZAMKNIĘTA) — na podstawie DOSŁOWNEGO TEKSTU rozporządzenia ws.
-    znaków i sygnałów drogowych (Dz.U. 2019 poz. 2310 t.j., § dot. znaków
-    nakazu, ust. 2, potwierdzone bezpośrednio przez arslege.pl):
+    znaków i sygnałów drogowych (Dz.U. 2019 poz. 2310 t.j., § 40
+    ust. 2, potwierdzone bezpośrednio przez arslege.pl):
     "Umieszczone na jednej tarczy symbole znaków C-13 i C-16
     oddzielone kreską PIONOWĄ oznaczają DROGĘ DLA ROWERÓW I DROGĘ DLA
     PIESZYCH POŁOŻONE OBOK SIEBIE, odpowiednio po stronach wskazanych

@@ -1069,9 +1069,9 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-24 | 31 | 58 | 0 |
 | dr-04-prawo-pracy-zus-swiadczenia | 2026-12-24 | 46 | 43 | 0 |
 | dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-24 | 24 | 6 | 0 |
-| dr-06-podatki-finanse-publiczne-aml | 2026-12-24 | 50 | 124 | 0 |
+| dr-06-podatki-finanse-publiczne-aml | 2026-12-24 | 49 | 124 | 0 |
 | dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-24 | 19 | 24 | 0 |
-| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-24 | 34 | 38 | 0 |
+| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-24 | 33 | 38 | 0 |
 | dr-09-budownictwo-srodowisko-energia-transport | 2026-12-24 | 55 | 78 | 0 |
 | dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-24 | 56 | 64 | 0 |
 | dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-24 | 25 | 30 | 0 |

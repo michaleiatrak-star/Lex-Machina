@@ -380,7 +380,7 @@ KWOTY od 01.03.2026 r. (renta socjalna = 1 978,49 zł; kwotę bazową sprawdź w
   Zaokrąglenie do pełnych złotych W GÓRĘ — art. 4 ust. 2 ustawy o świadczeniu wspierającym
   (t.j. Dz.U. 2026 poz. 873).
 
-Organ przyznający: ZUS (wniosek WYŁĄCZNIE elektronicznie — PUE ZUS)
+Organ przyznający: ZUS (wniosek WYŁĄCZNIE elektronicznie — eZUS, dawniej PUE)
 Organ ustalający punkty: WZON (Wojewódzki Zespół ds. Orzekania o NP)
   → wniosek do WZON: papierowy lub elektroniczny + kwestionariusz samooceny
   → decyzja WZON: do 3 miesięcy; ważna na okres orzeczenia, max 7 lat

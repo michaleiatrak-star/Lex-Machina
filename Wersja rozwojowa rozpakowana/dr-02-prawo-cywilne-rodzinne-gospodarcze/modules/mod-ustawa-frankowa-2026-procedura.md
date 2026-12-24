@@ -151,7 +151,7 @@ POZOSTAŁE: II instancja — co do zasady 1 sędzia, z zastrzeżeniem art. 367¹
   NIE ZACHODZI potrzeba wykładni PRZEPISÓW budzących poważne wątpliwości
   ani ROZBIEŻNOŚĆ w orzecznictwie sądów albo gdy nie występuje już istotne zagadnienie prawne,
   a zarazem nie zachodzi nieważność postępowania ani oczywista zasadność skargi (art. 20 ust. 1) (⭐ czyli standardowe przesłanki
-  przedsądu kasacyjnego z art. 3989 KPC, ale z możliwością REWIZJI
+  przedsądu kasacyjnego z art. 398⁹ KPC, ale z możliwością REWIZJI
   wcześniejszej, już pozytywnej decyzji o przyjęciu — to jest ELEMENT
   NOWY, epizodyczny, dotyczący WYŁĄCZNIE spraw frankowych)
 

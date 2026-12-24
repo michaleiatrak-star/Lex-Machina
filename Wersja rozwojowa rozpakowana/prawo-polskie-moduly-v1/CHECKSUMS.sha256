@@ -16,7 +16,7 @@ a3476139bbeffdd0606b9c813f7045e5634628cd1887b53b94c9d7d8804de76c  ./krajowe/anal
 82d57d2bde62aaf108503d8428645b3a9ef50e417cfb1aaac5e9ea819f0cf5ce  ./krajowe/analizator-umow-v1/mod-J1-najem-przepisy.md
 70133ba7fc877b37820743f277747dd334e69a8afc0c2af7fb49bad2766fa6c1  ./krajowe/analizator-umow-v1/mod-J22-kc-umowy-nazwane.md
 be140b8e0c5cb5ab3988999c7393615044db8dcc062493f9733abb7200cd208c  ./krajowe/analizator-umow-v1/mod-J9-ip-prawa-autorskie-przepisy.md
-96711fbff19b7fa976fa6f756f81d743ba7e3ac9883bc085f3c7307dbca04683  ./krajowe/analizator-umow-v1/mod-aktualnosc-rejestr.md
+d45616ef383f343b7612fd496216bde0b2dff13a7b8fe93138277d81be10c445  ./krajowe/analizator-umow-v1/mod-aktualnosc-rejestr.md
 94eaf29851a6b7462af1698b03f34ff3c279b9c8f642b395a99b6008194c4aa2  ./krajowe/analizator-umow-v1/mod-shared-ius-cogens-katalog.md
 9e96aad78c877c13bf0d9fc81cfb316adc7720ddeebc3b4c14c49860f6b5f317  ./krajowe/analizator-umow-v1/mod-shared-regulatory-horizon-status.md
 820f838e34e994072e6839eccae4c60945d98d34121b167cf5fe7bbc86ffa209  ./krajowe/analizator-umow-v1/poufnosc-nda-podstawy.md
@@ -28,7 +28,7 @@ fa695e838f2f7d79297085120ed293d9de9b82c2247a403668af18c9eebefa6f  ./krajowe/anal
 db6ab682c521c71080e3010491e89ea6c85fe647960dd72d72d33b08d1282e51  ./krajowe/pisma-procesowe-v3/PRAWO-PL.md
 3f192de140b9f92020c839023629cc13f6e9298a2ed7ae904482c2937adbde03  ./krajowe/pisma-procesowe-v3/SZABLONY-PODSTAWY.md
 47a921166db888f315512eb4255cfd09598440ea618d96d7294447a9d6e3be20  ./krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md
-6a229c42b2223f2b6be2931dbdff13a9153c3d530955185237262eef4fa3d90e  ./krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
+a6bc143aea9105d49fef80b15fe92909a12d38493190a8336975bbe8b6b6451e  ./krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
 f162e83f09b6cce86c3426bebb86d73fa136dd94cf3f36aef06e7cb6063e88ed  ./krajowe/pisma-procesowe-v3/modules/MOD-PRAWO.md
 6a450c15027a29c72890548faf583294ca507c767043b315c4764f57a3f1fd83  ./krajowe/pisma-procesowe-v3/references/W3-PODMIOT-GATE.md
 48f20c998423d2adbbe5892c2984cbbe91b661120fbd4077bd53fbf368b81fc5  ./krajowe/pisma-proste-v2/PRAWO-PL.md
@@ -38,7 +38,7 @@ bc71899c8487dce76a08bf4eaa0f760967d2bb377eaafda9f9c05fae66c8cf3a  ./krajowe/pism
 559ba7f64494bc4ce1cf47be40104618e6db8346bc35f7e528d8b1e654787680  ./krajowe/pisma-proste-v2/references/SPB-zarzuty.md
 97641d5b46bb27f68b31dce4774d04fed5afff5e08e25a4a628a73d8ca399486  ./krajowe/pisma-proste-v2/references/SPF-SPG.md
 55e2b40ccf50f1040e115ac473259fbeb22807735b2e9b91692c138f64ebf396  ./krajowe/pisma-proste-v2/references/SPH-inne.md
-e4a637414f428bcecbfb7c2ecc6a05f70597fedd04cf1f47c43f73b3ec1a7208  ./krajowe/pisma-proste-v2/references/SPJ-interpretacja-zus.md
+2daa0f60d7add556297d6618a33ede082a0aa62dfec1aa91fc79e9fb74c8fd75  ./krajowe/pisma-proste-v2/references/SPJ-interpretacja-zus.md
 5555d6ec2c82eb4e08d156e01a9775dec38f5498164eb684effb63147d421843  ./krajowe/pisma-proste-v2/references/SPL-skarga-komornik.md
 d0bb907cf0c9e31d2414c2e825dd1a89a2083d8088610dc44585e9e8dc54c9b0  ./krajowe/przesluchanie-swiadkow-v2-min90/PRAWO-PL.md
 de20c73303f016bee1d40a11fb61443f50f02ff509cc5d8626eae6966cae2151  ./krajowe/przesluchanie-swiadkow-v2-min90/references/PRAWO-HARDGATE-WITNESS.md

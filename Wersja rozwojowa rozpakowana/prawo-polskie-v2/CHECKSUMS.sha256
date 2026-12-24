@@ -1,8 +1,8 @@
-2fb83195b00b808d71d06030de9f15a253d12d052081599511b7123ca19fb3c5  ./JURYSDYKCJA.md
+43cffddd91b01e54a9f95261f47d4f6d1883bfb9e10cfa33030860d1d984707a  ./JURYSDYKCJA.md
 6253be0043954c57e488b901bca7bd6d99380d324a38610baa0db18b6d0f37a4  ./NOTICE
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
-7636195ea24f75605c4defa28d0a02d24761bfb577d0301826ac94ecb43207a2  ./ROUTING-MAP.md
-bfbdecd6f663b3ff876ce122f69ad8593a3401e62568895d37f65b339c3d542e  ./SKILL.md
+3f4a83a9b75c67e57653c2b7c6035da92da884540d011fecfbe4851d922c5fc7  ./ROUTING-MAP.md
+3cb5f91a938eb24ae20d8bf192311741cc98d2214181f4593310d08555a0bf80  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 5f4522dba2e1f44005d6d75b215bed3b5bf1bafcb4e0a9ed09b19c90be895b6f  ./krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md
@@ -42,7 +42,7 @@ e690635405aed141dac633511c29708b7ad7aad8a1bac6362b5f71c41a0b4c37  ./krajowe/shar
 bf77cf5b6729b39528bad9c06e6364efb1c5059b36f5a2f4fbc94fb00da14d0e  ./krajowe/shared/ORZECZENIA-HIERARCHIA.md
 9e90fcd27d043ddfe21eef4877211a072c3eceba5ff6c310431269fd3751d8aa  ./krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md
 6fdb3b6237d30b28da973edefb5cdbcc8bca800e873198e23117d8006caf50b8  ./krajowe/shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md
-7fe768b464190b6828a9bbbb056ecda89db6e60c47e42a2d5664e3a25d58d8af  ./krajowe/shared/PORTALE-BRANZOWE-RZAD-2B.md
+b442fe83a41852b772098fe620c69bf2266721ca9b112d4bf6fd1bbe140b608f  ./krajowe/shared/PORTALE-BRANZOWE-RZAD-2B.md
 5c539c438b7222e454b99662462d653ee88b64c40ba044260cbb3d0483cdacc8  ./krajowe/shared/PRAWO-HARDGATE-BLOKADA.md
 1b81b6393dc0cc1ec5b74b1f23f3e95af36490826bcbdaa55a99013ed28da603  ./krajowe/shared/PRAWO-HARDGATE-ORZECZENIA.md
 205dd5d19f91aa6e86103ce7156c1f172e09a94f91ef8e44626d9a508e74cbe0  ./krajowe/shared/PRAWO-HARDGATE.md
@@ -73,7 +73,7 @@ b8c4738e78e0bb9d94e459105f8bf36b73175d86d6353b380339f501e40ade80  ./krajowe/shar
 c262cb4421539b4ce6a4e76dac4abb08ca5f21a14bc2ac93c32ae010488b7207  ./krajowe/shared/definicje/DEF-PODMIOTY-WLASNOSC.md
 161e3329d0d00eeaeabe2f7336af450d63bc783c282ae16036f1a85197ea4902  ./krajowe/shared/definicje/DEF-PRACA.md
 b8c1d833f08a7f1b21b5c01c9f0e55cf987d751aff575384e3625245ee3e5c5e  ./krajowe/shared/definicje/DEF-PROCEDURA.md
-1ed7902621eeb9061f8153609749c341df2ac5de47ca6dd6be72bfcc9370dc1a  ./krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md
+2a0df9f5d7f95b5829fdb965a87dd7f3f0b4d8bbada373cf25cebc7242fd2ada  ./krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md
 17b1b925922c5a5e09efce5ed66f881b08a77bf895769123fd8c01ac43e309c1  ./krajowe/shared/mod-niewidomy-prawa-prawne.md
 6e13ab2f208378280fe39468db898ac5503abe34b0ecd61c23e6d9bcf7b50c74  ./krajowe/shared/mod-osoba-niewidoma-prawa-sad.md
 5563d75c9d5edf207cf4e52f9e8803f56bcf51418954e4a5883c64c521e7fd69  ./krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md

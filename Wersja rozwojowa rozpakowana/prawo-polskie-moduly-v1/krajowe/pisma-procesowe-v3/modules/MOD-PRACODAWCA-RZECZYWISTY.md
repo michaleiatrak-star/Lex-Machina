@@ -173,7 +173,7 @@ WARSTWA 3 — Venire contra factum proprium (art. 8 k.p.)
 
 WARSTWA 4 — Dowody tożsamości operacyjnej (wnioski dowodowe)
   Żądaj od pozwanej / wnioskuj do sądu o zobowiązanie do przedłożenia:
-  □ Historia zgłoszeń ZUS (PUE ZUS) per NIP per miesiąc — który NIP płacił składki?
+  □ Historia zgłoszeń ZUS (eZUS, dawniej PUE) per NIP per miesiąc — który NIP płacił składki?
   □ PIT-11 za lata sporne — który NIP wystawił?
   □ Dane nadawcy przelewów wynagrodzenia — z konta którego NIP?
   □ Wnioski WnD/INF-D-P do PFRON — który NIP wnioskował za pracownika?

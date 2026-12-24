@@ -309,5 +309,5 @@ web_search: "ustawa świadczenie wspierające Dz.U. 2023 poz. 1429 isap.sejm.gov
 
 - Ustawa o świadczeniu wspierającym: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001429
 - Ustawa o rehabilitacji (art. 4b — ocena potrzeby wsparcia): https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000884
-- ZUS (wniosek PUE ZUS): https://www.zus.pl
+- ZUS (wniosek eZUS, dawniej PUE): https://www.zus.pl
 - Aktualne kwoty: web_search: "świadczenie wspierające kwoty 2026 tabela"

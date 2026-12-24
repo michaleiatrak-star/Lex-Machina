@@ -3769,6 +3769,8 @@
      "30",
      "305_1",
      "305_2",
+     "305_3",
+     "305_4",
      "33",
      "408",
      "49",
@@ -3859,7 +3861,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "eb9a8f09b5b9",
+   "sha": "b393074a660a",
    "wartosci": 14
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-05-aneks-e-wywlaszczenie.md": {
@@ -4158,9 +4160,10 @@
    "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-01-malzenstwo-ustroj-konkubinat.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/236": [
+     "21",
      "23",
      "24",
      "25",
@@ -4168,6 +4171,7 @@
      "27",
      "28",
      "29",
+     "31",
      "33",
      "47",
      "47_1",
@@ -4175,6 +4179,7 @@
      "51_1",
      "52",
      "53",
+     "54",
      "62"
     ]
    },
@@ -4222,7 +4227,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "5c9412a9434f",
+   "sha": "2e69e6a6a7c9",
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-02-rozwod-separacja-eksmisja.md": {
@@ -7449,7 +7454,7 @@
    "wartosci": 3
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KSH-organy-spolki-zoo.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/18": [
      "17",
@@ -7780,11 +7785,11 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "adf26cddd410",
+   "sha": "672391726d0c",
    "wartosci": 21
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KSH-spolki-handlowe.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/18": [
      "106",
@@ -8229,7 +8234,7 @@
    },
    "otwarte": 0,
    "porownane": 14,
-   "sha": "a2c5964368a5",
+   "sha": "a188698ee479",
    "wartosci": 24
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KSH-spolki-osobowe-rada-nadzorcza.md": {
@@ -12795,7 +12800,7 @@
    "wartosci": 28
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-pies-droga-rowerowa-odpowiedzialnosc.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/795": [
      "362",
@@ -12834,7 +12839,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "f88cd848982c",
+   "sha": "80194f787f97",
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-prawo-przedsiebiorcow.md": {
@@ -13257,7 +13262,7 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-reklama-wobec-nieletnich.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2022/1722": [
      "16b",
@@ -13315,7 +13320,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "289ddb5354cd",
+   "sha": "d577d1efe204",
    "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-rzeczy-znalezione-zasiedzenie.md": {
@@ -14401,9 +14406,11 @@
    "wartosci": 40
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-deweloperska.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/880": [
+     "3",
+     "4",
      "41",
      "76"
     ]
@@ -14447,9 +14454,9 @@
     "sha": "343ae6e1a346"
    },
    "otwarte": 0,
-   "porownane": 1,
-   "sha": "343ae6e1a346",
-   "wartosci": 3
+   "porownane": 2,
+   "sha": "fdbaefb7ecc9",
+   "wartosci": 7
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-doradca-restrukturyzacyjny-zawod.md": {
    "data": "2026-12-23",
@@ -14566,7 +14573,7 @@
    "wartosci": 6
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-frankowa-2026-procedura.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/985": [
      "1",
@@ -14618,7 +14625,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "a82a9db65c4d",
+   "sha": "abb563d3cbcb",
    "wartosci": 14
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-fundacja-rodzinna.md": {
@@ -14767,7 +14774,7 @@
    "wartosci": 6
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-fundacje-stowarzyszenia.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2020/2261": [
      "42"
@@ -14814,7 +14821,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "95d92e96509d",
+   "sha": "7fdd74900c02",
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-hipoteczny.md": {
@@ -15319,7 +15326,7 @@
    "wartosci": 1
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-podmioty-obslugujace-kredyty-nabywcy.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/146": [
      "14",
@@ -15408,7 +15415,7 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "9febc6a04952",
+   "sha": "a8057e4c5993",
    "wartosci": 6
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-pomoc-ratowanie-restrukturyzacja-przedsiebiorcow.md": {
@@ -29859,7 +29866,7 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "dd331c2f4ad0",
+   "sha": "090d9f01d8ca",
    "wartosci": 45
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-swiadczenie-wychowawcze-800plus.md": {
@@ -48580,6 +48587,7 @@
    "mechaniczna": {
     "DU/2024/1194": [
      "14",
+     "15",
      "19",
      "20",
      "23",
@@ -48587,6 +48595,7 @@
     ],
     "DU/2024/1907": [
      "14",
+     "15",
      "19",
      "20",
      "23",
@@ -48594,6 +48603,7 @@
     ],
     "DU/2025/112": [
      "14",
+     "15",
      "19",
      "20",
      "23",
@@ -48601,6 +48611,7 @@
     ],
     "DU/2025/1691": [
      "14",
+     "15",
      "19",
      "20",
      "23",
@@ -48608,6 +48619,7 @@
     ],
     "DU/2025/428": [
      "14",
+     "15",
      "19",
      "20",
      "23",
@@ -48615,6 +48627,7 @@
     ],
     "DU/2026/1206": [
      "14",
+     "15",
      "19",
      "20",
      "23",
@@ -48622,6 +48635,7 @@
     ],
     "DU/2026/574": [
      "14",
+     "15",
      "19",
      "20",
      "23",
@@ -48633,6 +48647,7 @@
     ],
     "DU/2026/815": [
      "14",
+     "15",
      "19",
      "20",
      "23",
@@ -48710,7 +48725,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "0c5fb76e0da4",
+   "sha": "54fa6b01d010",
    "wartosci": 5
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-wojewoda-administracja-rzadowa-current-state-COV.md": {
@@ -70557,7 +70572,7 @@
    "wartosci": 2
   },
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-narzedzie-kalkulatory.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1696": [
      "25",
@@ -70683,7 +70698,7 @@
    },
    "otwarte": 0,
    "porownane": 16,
-   "sha": "27a834168990",
+   "sha": "db67582eedbc",
    "wartosci": 52
   },
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-narzedzie-kontroler-kompletnosci.md": {

@@ -142,5 +142,5 @@ EMERYTURA POMOSTOWA:
   → Wykaz prac szczególnych: Ustawa o emeryturach pomostowych Dz.U. 2024 poz. 1696 t.j. ✅ VER: 2026-12-18
     (pierwotnie Dz.U. 2008 nr 237 poz. 1656; aktualny t.j. Dz.U. 2024 poz. 1696 — sprawdzone w ELI 2026-12-18)
 
-UWAGA: Dokładne wyliczenie wymaga danych z konta ZUS (PUE ZUS: pue.zus.pl)
+UWAGA: Dokładne wyliczenie wymaga danych z konta ZUS (eZUS, dawniej PUE ZUS)
 ```

@@ -91,13 +91,13 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 DWA oddziały ZUS w całej Polsce — Oddział w GDAŃSKU i Oddział w
 LUBLINIE (NIE oddział właściwy dla siedziby przedsiębiorcy!) —
 KONKRETNY oddział zależy od lokalizacji prowadzonej działalności
-(sprawdź wyszukiwarkę właściwości na PUE ZUS/stronie ZUS PRZED
+(sprawdź wyszukiwarkę właściwości na eZUS (dawniej PUE) lub stronie ZUS PRZED
 złożeniem)
 
 FORMY ZŁOŻENIA:
   □ Osobiście
   □ Listownie (pocztą)
-  □ PRZEZ PUE ZUS (elektronicznie — najwygodniejsze, umożliwia też
+  □ PRZEZ eZUS (dawniej PUE) (elektronicznie — najwygodniejsze, umożliwia też
     prawidłowe zaadresowanie do właściwego oddziału)
 ```
 
@@ -190,7 +190,7 @@ GWARANTUJE identycznego rozstrzygnięcia w INNYM.
   forma decyzji).
 - infakt.pl — opłata 40 zł, wyłączenia zakresowe, zwrot opłaty.
 - sdworx.pl — właściwość WYŁĄCZNIE oddziałów Gdańsk/Lublin, forma
-  złożenia (PUE ZUS).
+  złożenia (eZUS, dawniej PUE).
 - ziemskibiznes.pl — kontekst historyczny (ustawa o swobodzie
   działalności gospodarczej → Prawo przedsiębiorców, "Konstytucja dla
   Biznesu" od 30.04.2018).

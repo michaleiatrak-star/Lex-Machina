@@ -40,6 +40,9 @@
 
 ```
 Odbiór lokalu → protokół odbioru (sporządzić na piśmie!)
+  ⚠️ Zwykła umowa sprzedaży gotowego lokalu (art. 3 — od dewelopera; art. 4 — od innego
+  przedsiębiorcy): stosuje się tylko art. 41 ust. 1–3; terminy 14 i 30 dni, milczące uznanie
+  wad i odstąpienie z dalszych ustępów nie działają — zostaje rękojmia z KC
   → wpisać wszystkie wady do protokołu
   ↓
 Deweloper: 14 DNI na pisemne uznanie LUB odrzucenie zgłoszonych wad
@@ -61,6 +64,11 @@ Odmowa odbioru: tylko wada ISTOTNA, której deweloper odmówił uznania w protok
 Wada istotna uznana i nieusunięta w nowym terminie → odstąpienie od umowy (ust. 11)
 Powtórny odbiór i ponowna odmowa: opinia rzeczoznawcy budowlanego (ust. 12–13)
          
+ODSTĄPIENIE NABYWCY (art. 43) — termin zależy od podstawy:
+• braki lub niezgodność umowy albo prospektu (ust. 1 pkt 1–5): 30 dni od zawarcia umowy (ust. 2)
+• nieprzeniesienie własności w terminie (pkt 6): najpierw wyznacz deweloperowi 120 dni, odstąpienie
+  dopiero po bezskutecznym upływie; kara umowna za opóźnienie pozostaje (ust. 3)
+• brak zgody wierzyciela hipotecznego (pkt 8): 60 dni od zawarcia umowy (ust. 5)
 ⚠️ Terminy i procedury — weryfikuj aktualne przepisy ustawy w ELI (RZĄD 1).
 ```
 

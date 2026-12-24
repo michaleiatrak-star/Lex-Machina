@@ -16,6 +16,7 @@ source_policy: "RZĄD 1 only"
 
 - Działalność w zakresie obsługi praw kredytodawcy z nieobsługiwanych umów o kredyt (NPL), prawa i obowiązki podmiotów obsługujących, dostawców usług obsługi, nabywców i przedstawicieli, nadzór KNF (art. 1).
 - Wyłączenia podmiotowe, m.in. banki krajowe, instytucje kredytowe i ich oddziały, wskazane fundusze i ich zarządzający, systemy ochrony, SKOK, instytucje pożyczkowe, a także czynności adwokatów, radców prawnych i komorników (art. 2). Definicje — art. 3.
+- Umowa o kredyt w rozumieniu ustawy to tylko finansowanie udzielone przez bank krajowy, instytucję kredytową lub jej oddział (art. 3); wierzytelność z pożyczki firmy pozabankowej nie podlega tej ustawie — oceniaj ją według KC i ustawy o kredycie konsumenckim.
 
 ## 2. Zezwolenie i rejestr
 

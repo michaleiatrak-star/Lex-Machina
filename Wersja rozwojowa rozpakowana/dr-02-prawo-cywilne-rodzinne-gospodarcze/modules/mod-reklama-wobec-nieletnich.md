@@ -34,7 +34,8 @@ listopad 2025).
 ## 2. ⭐ ZAKAZ PODSTAWOWY (ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym)
 
 ```
-ZAKAZANE: umieszczanie w reklamie BEZPOŚREDNIEGO WEZWANIA dzieci do:
+ZAKAZANE (art. 9 pkt 5 — praktyka agresywna w każdych okolicznościach):
+umieszczanie w reklamie BEZPOŚREDNIEGO WEZWANIA dzieci do:
   a) NABYCIA reklamowanych produktów, LUB
   b) NAKŁONIENIA rodziców lub innych dorosłych do kupienia im
      reklamowanych produktów

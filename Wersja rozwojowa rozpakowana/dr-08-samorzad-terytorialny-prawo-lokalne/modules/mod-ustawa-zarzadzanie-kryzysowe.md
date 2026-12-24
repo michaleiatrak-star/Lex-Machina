@@ -24,7 +24,7 @@ Zarządzanie kryzysowe na szczeblu gminnym, powiatowym i wojewódzkim: centrum z
 
 | Akt | Dz.U. |
 |---|---|
-| Ustawa o zarządzaniu kryzysowym | **Dz.U. 2026 poz. 574 t.j.** ✅ [VER] RZĄD 1 2026-09-10c — obwieszczenie Marszałka Sejmu z 21.04.2026. ⛔ KROK 2C (ELI 2026-10-09): nowelizacje po tekście jednolitym — ustawa z 29.05.2026 (Dz.U. 2026 poz. 815, w mocy 4.07.2026) i art. 15 ustawy Dz.U. 2026 poz. 1206 (załącznik — sektor bankowy, od 11.01.2027), więc tekst jednolity NIE oddaje stanu bieżącego. Definicja infrastruktury krytycznej: art. 3 pkt 2. ⛔ **BŁĄD SKORYGOWANY:** dotychczasowy `Dz.U. 2024 poz. 1194` to obwieszczenie o tekście jednolitym ustawy o **dozorze technicznym** — inny akt (klasa F-149/3) |
+| Ustawa o zarządzaniu kryzysowym | **Dz.U. 2026 poz. 574 t.j.** ✅ [VER] RZĄD 1 2026-09-10c — obwieszczenie Marszałka Sejmu z 21.04.2026. ⛔ KROK 2C (ELI 2026-10-09): zmiany po t.j.: Dz.U. 2026 poz. 815 (ustawa z 29.05.2026, w mocy 4.07.2026), Dz.U. 2026 poz. 1206 art. 15 (załącznik — sektor bankowy, od 11.01.2027), więc tekst jednolity NIE oddaje stanu bieżącego. Definicja infrastruktury krytycznej: art. 3 pkt 2. ⛔ **BŁĄD SKORYGOWANY:** dotychczasowy `Dz.U. 2024 poz. 1194` to obwieszczenie o tekście jednolitym ustawy o **dozorze technicznym** — inny akt (klasa F-149/3) |
 | Ustawa z 5.12.2024 o ochronie ludności i obronie cywilnej | Dz.U. 2024 poz. 1907 (brak t.j.); zm.: Dz.U. 2026 poz. 646 (w mocy 29.05.2026, z wyjątkami art. 14), 2026 poz. 815 (w mocy 4.07.2026); ⏳ 2025 poz. 1705 (od 1.01.2027). ✅ [VER] RZĄD 1 2026-10-09 (ELI). ⛔ BŁĄD SKORYGOWANY: było „ustawa z 2022 r.” |
 
 ---

@@ -84,7 +84,7 @@ planowanie przestrzenne; Prawo budowlane i spółdzielnie (nowele 2025-12-04); n
 **IT, SaaS, dane, IP** → `JUR:umowy-zmiany-it-ip`: DSA w u.ś.u.d.e. (2026-11-06); prawo autorskie DSM — wynagrodzenie twórców
 (2024-09-20), TDM i opt-out maszynowy; sygnaliści a umowy B2B; Prawo komunikacji elektronicznej (2024-11-10); dostępność EAA
 (2025-06-28; umowy sprzed — do 2030-06-28); e-Doręczenia; treści i usługi cyfrowe B2C (2023-01-01); zarządzanie danymi DGA
-(2026-07-23); Data Act — ustawa krajowa PROJEKT (u Prezydenta); KSC — dostawca wysokiego ryzyka w Pzp; certyfikacja cyberbezpieczeństwa
+(2026-07-23); Data Act — ustawa krajowa podpisana 2026-12-22, bez ogłoszenia w Dz.U. (stan 2026-12-24); KSC — dostawca wysokiego ryzyka w Pzp; certyfikacja cyberbezpieczeństwa
 (2025-08-28); ustawa o systemach AI — daty szczególne (2026-07-28, 2026-10-28). Akty UE (AI Act, Data Act, DORA, CRA, NIS2…):
 `JUR:umowy-regulatory-horizon-status`.
 

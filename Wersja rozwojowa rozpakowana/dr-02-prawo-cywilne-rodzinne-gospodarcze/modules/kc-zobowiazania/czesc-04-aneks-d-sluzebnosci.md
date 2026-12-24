@@ -107,7 +107,7 @@ odesłanie bez treści art. 305²-3054):
       najczęściej wykorzystywana ścieżka przez właścicieli działek ze
       słupami, którzy chcą wymusić formalizację i wynagrodzenie, gdy
       przedsiębiorca zwleka lub odmawia rozmów.
-  □ **Art. 3053 — NASTĘPSTWO PRAWNE i WYGAŚNIĘCIE:**
+  □ **Art. 305³ — NASTĘPSTWO PRAWNE i WYGAŚNIĘCIE:**
     - §1: służebność przechodzi AUTOMATYCZNIE na nabywcę przedsiębiorstwa
       lub nabywcę samych urządzeń (art. 49 §1) — zbycie sieci energetycznej
       innemu operatorowi NIE wymaga ponownego ustanawiania służebności.
@@ -123,9 +123,9 @@ odesłanie bez treści art. 305²-3054):
       znaczenie: właściciel NIE MOŻE automatycznie żądać fizycznego
       usunięcia słupa po wygaśnięciu służebności, jeśli koszt/trudność
       demontażu jest nieproporcjonalny — może dostać "tylko" odszkodowanie.
-  □ **Art. 3054 — ODESŁANIE:** do służebności przesyłu stosuje się
+  □ **Art. 305⁴ — ODESŁANIE:** do służebności przesyłu stosuje się
     ODPOWIEDNIO przepisy o SŁUŻEBNOŚCIACH GRUNTOWYCH (art. 285-295 KC) w
-    zakresie NIEUREGULOWANYM przepisami szczególnymi 305¹-3053 —
+    zakresie NIEUREGULOWANYM przepisami szczególnymi 305¹–305³ —
     obejmuje m.in. przesłanki ZNIESIENIA służebności (art. 294 — za
     wynagrodzeniem, gdy służebność stała się dla właściciela SZCZEGÓLNIE
     UCIĄŻLIWA, a NIE jest konieczna do właściwego korzystania z
@@ -134,7 +134,7 @@ odesłanie bez treści art. 305²-3054):
     treści/sposobu wykonywania (art. 291 — gdy zmiana stosunków, patrz
     analogiczny mechanizm opisany wyżej dla służebności drogi koniecznej).
   □ ⚠️ **Termin przedawnienia roszczenia o wynagrodzenie za bezumowne
-    korzystanie (art. 224-225 KC w zw. z art. 3054)** — ogólny termin z
+    korzystanie (art. 224-225 KC w zw. z art. 305⁴)** — ogólny termin z
     art. 118 KC: **6 lat**, a dla świadczeń okresowych i roszczeń związanych z
     działalnością gospodarczą **3 lata** — koniec na ostatni dzień roku kalendarzowego; roszczenia
     przeciw samoistnemu posiadaczowi przedawniają się najpóźniej z upływem ROKU od ZWROTU rzeczy
@@ -150,7 +150,7 @@ przepisy.gofin.pl, arslege.pl — t.j. Dz.U. 2026 poz. 795 aktualny).
 
 ⭐⭐⭐ **KLUCZOWE ZASTRZEŻENIE (2026-08-19, na żądanie użytkownika — "co
 z innymi firmami służebności jak słupy?"): TELEKOMUNIKACJA MA INNY
-REŻIM niż elektryczność/gaz/woda — powyższy opis (KC, art. 305¹-3054)
+REŻIM niż elektryczność/gaz/woda — powyższy opis (KC, art. 305¹–305⁴)
 STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
 
 □ **Dla przedsiębiorców TELEKOMUNIKACYJNYCH konkretnie** — DWIE
@@ -228,7 +228,7 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
 □ **⛔ CZY ISTNIEJĄ "INNE RODZAJE" SŁUŻEBNOŚCI PRZESYŁU (jako odrębne
   instytucje prawne)? — ✅ ROZSTRZYGNIĘTE 2026-08-19b: NIE.** Kodeks
   cywilny przewiduje JEDNĄ, jednolitą instytucję "służebności przesyłu"
-  (art. 305¹-3054) — powyższy katalog to różne RODZAJE INFRASTRUKTURY
+  (art. 305¹–305⁴) — powyższy katalog to różne RODZAJE INFRASTRUKTURY
   (mediów) objęte TĄ SAMĄ instytucją prawną, nie odrębne typy służebności
   z różnym reżimem. Jedyna faktyczna dywersyfikacja reżimu prawnego
   dotyczy TELEKOMUNIKACJI (przez Megaustawę, opisaną wyżej) — dla

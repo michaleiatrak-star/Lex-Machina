@@ -17,6 +17,8 @@
 | Organ podstawowy | zarząd wymagany ustawą/statutem | walne zebranie/delegaci + zarząd i organ kontroli wewnętrznej według ustawy/statutu |
 | Nadzór | według ustawy o fundacjach i właściwości organu | Rozdział 3 Prawa o stowarzyszeniach |
 
+**Fundacja rodzinna** (majątek i świadczenia dla beneficjentów, bez wymogu celu społecznie użytecznego) to odrębna instytucja — ustawa z 26.01.2023 (Dz.U. 2023 poz. 326), `mod-ustawa-fundacja-rodzinna`; nie stosuj do niej ustawy o fundacjach.
+
 ## 2. Fundacje — mapa operacyjna
 
 Przed utworzeniem lub oceną fundacji ustal:

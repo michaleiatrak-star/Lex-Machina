@@ -61,7 +61,7 @@ Powiązane moduły: organy sp. z o.o. `mod-KSH-organy-spolki-zoo`; spółki osob
 |---|---|
 | art. 205 § 1 (sp. z o.o.), art. 373 § 1 (S.A.) | zarząd wieloosobowy, umowa/statut milczy → **dwóch członków zarządu łącznie albo członek z prokurentem** (nie każdy członek samodzielnie) |
 | art. 205 § 2, 373 § 2 | oświadczenia i doręczenia **do** spółki — wobec jednego członka zarządu lub prokurenta |
-| art. 17 § 1–3 | czynność bez **wymaganej ustawą uchwały** organu — nieważna (zgoda do 2 mies. po czynności, § 2); wymóg tylko z umowy/statutu — czynność ważna, odpowiedzialność zarządu (§ 3); **wyjątek sp. z o.o.:** rozporządzenie lub zobowiązanie do świadczenia o wartości dwukrotnie przewyższającej kapitał zakładowy wymaga uchwały wspólników, ale art. 17 § 1 się nie stosuje (art. 230) |
+| art. 17 § 1–3 | czynność bez **wymaganej ustawą uchwały** organu — nieważna (zgoda do 2 mies. po czynności, § 2); wymóg tylko z umowy/statutu — czynność ważna, odpowiedzialność zarządu (§ 3); **wyjątek sp. z o.o.:** rozporządzenie lub zobowiązanie do świadczenia o wartości dwukrotnie przewyższającej kapitał zakładowy wymaga uchwały wspólników, chyba że umowa spółki stanowi inaczej; brak uchwały nie powoduje nieważności — art. 17 § 1 się nie stosuje (art. 230) |
 | KC art. 109¹ | prokura — pełnomocnictwo przedsiębiorcy podlegającego obowiązkowi wpisu do CEIDG/KRS; forma pisemna pod rygorem nieważności (art. 109²) |
 | KC art. 109³ | wymagane pełnomocnictwo do poszczególnej czynności: zbycie przedsiębiorstwa, oddanie go do czasowego korzystania, zbywanie i obciążanie nieruchomości |
 | KC art. 109⁴–109⁶ | prokura łączna (także z członkiem zarządu — § 1¹), oddziałowa; prokury nie można przenieść |

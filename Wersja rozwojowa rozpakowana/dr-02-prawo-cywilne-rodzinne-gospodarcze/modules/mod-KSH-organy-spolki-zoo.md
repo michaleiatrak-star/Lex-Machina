@@ -59,7 +59,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | Przepis | Kwalifikator |
 |---|---|
 | art. 212 § 1 | prawo kontroli każdego wspólnika: księgi, dokumenty, bilans dla swego użytku, wyjaśnienia zarządu — w każdym czasie, także z upoważnioną osobą |
-| art. 212 § 2–4 | odmowa: uzasadniona obawa wykorzystania sprzecznego z interesem spółki i znacznej szkody; wspólnik → uchwała w ciągu miesiąca → wniosek do sądu rejestrowego w **7 dni** |
+| art. 212 § 2–4 | odmowa: uzasadniona obawa wykorzystania sprzecznego z interesem spółki i znacznej szkody; wspólnik → uchwała w ciągu miesiąca → wniosek do sądu rejestrowego w **7 dni** od zawiadomienia o uchwale albo — gdy zawiadomienia nie było — od upływu miesiąca od żądania uchwały |
 | art. 213 § 1–3 | RN lub komisja rewizyjna fakultatywne; **obowiązkowe** przy kapitale > 500 000 zł **i** > 25 wspólnikach (kumulatywnie); umowa może wyłączyć lub ograniczyć kontrolę indywidualną (art. 212) |
 | art. 214 § 1–3 | niepołączalność z członkostwem w RN/KR: członek zarządu, prokurent, likwidator, kierownik oddziału lub zakładu, zatrudniony główny księgowy, radca prawny, adwokat; osoby podległe bezpośrednio członkowi zarządu lub likwidatorowi; członkowie zarządu i likwidatorzy spółki lub spółdzielni zależnej |
 | art. 214¹ | staranność zawodowa, lojalność i tajemnica członka RN/KR |
