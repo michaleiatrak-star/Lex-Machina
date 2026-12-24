@@ -17,6 +17,7 @@
 | Sędziowie i personel sądowy: status, etyka, dyscyplina. Skarga na zachowanie sędziego lub registrara; zarzut konfliktu interesów; rozróżnienie skargi dyscyplinarnej od środka zaskarżenia. Warunki powołania, kadencja, zawieszenie, przejście w stan spoczynku, areszt sędziego. | `mod-sedziowie-etyka` |
 | Ustrój sądów. Skład sądu był zgodny z ustawą? Czy sąd mógł orzekać poza siedzibą? Kto zarządza sądem i komu złożyć skargę na jego działanie? Skąd biorą się wytyczne i instrukcje Prezesa Supreme Court i czy wiążą. | `mod-ustroj-sadow` |
 | Właściwość sądów. Do którego sądu złożyć pozew, wniosek, skargę administracyjną albo apelację; który sąd sądzi przestępstwo. Czy przysługuje druga apelacja; wzruszenie prawomocnego wyroku „dotkniętego niesprawiedliwością”. | `mod-wlasciwosc-sadow` |
+| Zawody zaufania publicznego. Czy zawód jest regulowany, kto prowadzi rejestr, kto karze i dokąd się odwołać; odpowiednik polskiej izby zawodowej. | `mod-zawody-zaufania-publicznego` |
 
 ### Konstytucja i ustawy (25)
 

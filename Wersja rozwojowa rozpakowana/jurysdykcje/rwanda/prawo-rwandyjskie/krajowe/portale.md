@@ -30,6 +30,32 @@ Adres daje urząd, nie treść prawa. Regulację organu odczytaj na jego stronie
 | 14 | African Legal Information Institute | https://africanlii.org | odpowiada; przed automatycznym odczytem sprawdź zasady serwisu |
 | Statystyka | National Institute of Statistics | https://www.statistics.gov.rw | odpowiada |
 
+## Nowsze dokumenty i luki
+
+| Potrzeba | Droga |
+|---|---|
+| Akty od 2024 r. do dziś | https://www.amategeko.gov.rw; 2026-12-24 najnowszy z 2026-12-09, z lat 2024–2026 jest 246 aktów |
+| Kopia numeru gazety | https://www.minijust.gov.rw/official-gazette, tylko do 2023 r.; nowszych tam nie ma |
+| Orzeczenia | portal: najnowsze z 2026-01-23, Rwanda Law Reports z 2026-07-30; nowsze: odpis od strony lub z https://iecms.gov.rw (logowanie) |
+| Rwanda Law Reports, drugi serwis | https://decisia.lexum.com/rlr/kn/nav.do, wskazany przez ministerstwo; tylko w przeglądarce |
+| Instrukcje sądów z lat 2025–2026 | https://www.judiciary.gov.rw/laws, zwykle w kinyarwanda |
+| Regulacje i zasady podatkowe | strona RRA, tabela wyżej |
+
+Gazettes.Africa zakończyło działalność w 2026 r., a jego archiwum odmawia dostępu: nie odsyłaj tam.
+
+## Komentarze i omówienia
+
+Odpowiednika LEX ani Legalis, czyli komentarza artykuł po artykule, nie znaleziono. Pogląd przytaczaj z datą i porównaj z ustawą.
+
+| Rząd | Serwis | Do czego | Dostęp |
+|---|---|---|---|
+| 2B | Rwanda Law Journal (Institute of Legal Practice and Development z University of Rwanda), https://library.ilpd.ac.rw, https://www.ajol.info/index.php/rlj | recenzowane artykuły i glosy | bezpłatnie w przeglądarce; programom nie odpowiada |
+| 2B | GlobaLex, NYU: Rwanda’s Legal System and Legal Materials, https://www.nyulawglobal.org/globalex/rwanda1.html | przewodnik po źródłach | przeglądarka; programom odmawia |
+| 2B | PwC Worldwide Tax Summaries, https://taxsummaries.pwc.com/rwanda/corporate; EY, https://globaltaxnews.ey.com | podatki, ostatnie zmiany | publiczne |
+| 2B | Chambers Practice Guides, https://practiceguides.chambers.com | spółki, praca, górnictwo | publiczne; autorami są kancelarie |
+| 3 | Mondaq, Legal500, alerty kancelarii (np. ENS) | sygnał, że prawo się zmieniło | publiczne |
+| 3 | The New Times, dział prawny, https://www.newtimes.co.rw | informacja o wyroku lub projekcie | publiczne |
+
 ## Czego szukać u organu
 
 | Potrzeba | Gdzie |

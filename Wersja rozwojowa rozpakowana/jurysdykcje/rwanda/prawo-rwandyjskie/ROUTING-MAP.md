@@ -181,6 +181,7 @@ Skill: `rw-12-sadownictwo-prokuratura-zawody-prawnicze`
 | Sędziowie i personel sądowy: status, etyka, dyscyplina | 09/2004 Relating to the code of ethics for the judiciary; 012/2018 Determining the organization and functioning of the judiciary; 014/2021 Determining statute of judges and judicial personnel; 22/2018 Relating to the civil, commercial, labour and administrative procedure | `rw-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-sedziowie-etyka.md` |
 | Ustrój sądów | 012/2018 Determining the organization and functioning of the judiciary; 002/2018.OL Establishing the court of appeal; 014/2021 Determining statute of judges and judicial personnel; 074/2024 Amending law n° 012/2018 of 04/04/2018 determining the organization an | `rw-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustroj-sadow.md` |
 | Właściwość sądów | 30/2018 Determining the jurisdiction of courts; 041/2024 Amending law n° 30/2018 of 02/06/2018 determining the jurisdiction of | `rw-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-wlasciwosc-sadow.md` |
+| Zawody zaufania publicznego: odpowiedniki polskich samorządów | 83/2013 Establishing the bar association; 12/2013 Governing the bailiff function; 11/2008 Institute of certified public accountants; 023/2025 Architecture, engineering and quantity surveying | `rw-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-zawody-zaufania-publicznego.md` |
 
 ## RW-13 — Służby, obrona, policja i bezpieczeństwo
 

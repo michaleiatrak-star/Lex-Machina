@@ -1,13 +1,14 @@
 ---
 name: rw-12-sadownictwo-prokuratura-zawody-prawnicze
-version: "1.1"
+version: "1.2"
 description: "Sądy, prokuratura i zawody prawnicze Rwandy: właściwość sądów, Abunzi, RIB, adwokaci, notariusze, komornicy, arbitraż."
 dependencies:
   requires:
     - shared
     - prawo-rwandyjskie
 changelog: |
-  Wersja bieżąca: 1.1 (2026-12-23): sąd według sektora i dystryktu (załączniki ustawy nr 30/2018)
+  Wersja bieżąca: 1.2 (2026-12-24): zawody zaufania publicznego, porównanie z polskimi samorządami
+  Poprzednio: 1.1 (2026-12-23): sąd według sektora i dystryktu (załączniki ustawy nr 30/2018)
   Poprzednio: 1.0 (2026-12-23): pierwsze wydanie pakietu prawa Rwandy, teksty z Official Gazette (amategeko.gov.rw)
 ---
 
@@ -23,7 +24,7 @@ o treści rozstrzyga odczyt. Bez odczytu oznacz „niezweryfikowane” i nie pod
 
 Przed wysłaniem odpowiedzi: `view shared/SELF-CHECK-ANTY-FASADA.md`.
 
-## Moduły (9)
+## Moduły (10)
 
 | Moduł | Zakres |
 |---|---|
@@ -36,6 +37,7 @@ Przed wysłaniem odpowiedzi: `view shared/SELF-CHECK-ANTY-FASADA.md`.
 | `modules/mod-sedziowie-etyka.md` | Sędziowie i personel sądowy: status, etyka, dyscyplina |
 | `modules/mod-ustroj-sadow.md` | Ustrój sądów |
 | `modules/mod-wlasciwosc-sadow.md` | Właściwość sądów |
+| `modules/mod-zawody-zaufania-publicznego.md` | Zawody zaufania publicznego: odpowiedniki polskich samorządów zawodowych |
 
 ## Jak pracować
 

@@ -89,7 +89,8 @@ Wyłączne dla brzmienia przepisu.
 **2B, redakcyjne.** Pogląd albo trop, nigdy brzmienie ani dowód istnienia orzeczenia: 📚 [ŹRÓDŁO POMOCNICZE — RZĄD 2: nazwa, data].
 
 - RwandaLII, AfricanLII: bazy prowadzone poza urzędem. RwandaLII odmawia programom: podaj adres użytkownikowi, nie czytaj automatycznie.
-- Komentarze wydawnictw i czasopisma prawnicze z redakcją.
+- Komentarze wydawnictw i czasopisma prawnicze z redakcją, przede wszystkim Rwanda Law Journal.
+- Serwisy podatkowe i przewodniki z datą aktualizacji (PwC, EY, Chambers). Lista i ograniczenia: `portale.md`, „Komentarze i omówienia”.
 
 Portale według dziedzin: `portale.md`.
 
