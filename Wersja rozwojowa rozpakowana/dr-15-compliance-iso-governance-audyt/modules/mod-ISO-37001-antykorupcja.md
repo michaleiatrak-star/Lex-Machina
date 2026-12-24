@@ -44,7 +44,7 @@ Dla norm ISO: sprawdź aktualną wersję i datę publikacji na iso.org lub pkn.p
 - Ocena ryzyka łapówkarstwa (bribery risk assessment) w organizacji
 - Due diligence kontrahentów i partnerów biznesowych (third-party due diligence)
 - Polityki, procedury i kontrole antykorupcyjne
-- Poufny kanał zgłoszeń naruszeń (whistleblowing; przyjmowanie zgłoszeń anonimowych fakultatywne, art. 7 ustawy o sygnalistach) — element ABMS + ustawa o sygnalistach
+- Poufny kanał zgłoszeń naruszeń (whistleblowing; przyjmowanie zgłoszeń anonimowych fakultatywne, art. 7 ustawy o sygnalistach; w instytucji obowiązanej AML procedura anonimowa jest OBOWIĄZKOWA, art. 53 ustawy AML, Dz.U. 2025 poz. 644) — element ABMS + ustawa o sygnalistach
 - Dochodzenia wewnętrzne (internal investigations) w przypadku podejrzenia korupcji
 - Obrona w postępowaniu karnym lub regulacyjnym — ABMS jako evidence of compliance
 - Wymagania przetargowe / inwestorskie dotyczące certyfikacji ISO 37001
@@ -106,7 +106,7 @@ Due diligence kontrahentów i partnerów biznesowych
 Kontrole finansowe (przegląd transakcji, limity zatwierdzeń)
 Prezenty, gościnność, darowizny, sponsoring — polityki i rejestry
 Konflikty interesów — deklaracje i zarządzanie
-Kanał zgłoszeń (whistleblowing) — poufny, chroniony (anonimowość opcjonalna)
+Kanał zgłoszeń (whistleblowing) — poufny, chroniony (anonimowość opcjonalna, poza instytucjami obowiązanymi AML)
 Dochodzenia wewnętrzne — procedura i niezależność
 Działania naprawcze i korygujące
 ```
@@ -142,7 +142,7 @@ Zgłoszenie (kanał whistleblowing / bezpośrednie) →
 → Dochodzenie (niezależne, poufne, udokumentowane) →
 → Raport do zarządu i rady nadzorczej →
 → [RÓWNOLEGLE, nie na końcu] Decyzja o zawiadomieniu organów ścigania: niekaralność wręczającego (art. 229 § 6,
-   art. 296a § 5 KK) działa tylko, gdy zawiadomi, ZANIM organ dowiedział się o czynie →
+   art. 230a § 3, art. 296a § 5 KK) działa tylko, gdy zawiadomi i ujawni wszystkie istotne okoliczności, ZANIM organ dowiedział się o czynie →
 → Działania dyscyplinarne / naprawcze →
 → Aktualizacja oceny ryzyka i kontroli
 ```

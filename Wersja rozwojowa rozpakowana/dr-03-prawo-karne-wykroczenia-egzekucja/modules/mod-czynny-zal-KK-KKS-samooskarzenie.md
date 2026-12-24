@@ -119,7 +119,7 @@ lub PRZYSPIESZENIE, nie o CAŁKOWITE uniknięcie odpowiedzialności)
 > ✅ [VER] RZĄD 1 2026-09-16g — KKS t.j. `Dz.U. 2025 poz. 633`; nowelizacje po t.j.
 > (`2026/347`, `421`, `846`, `901`) nie zmieniają art. 16 ani 16a. ⚠️ `2026/846` **uchyla
 > art. 16b** (niepodleganie karze przy zeznaniu PIT przygotowanym przez organ — błędy z winy
-> organu lub płatnika) z dniem **1.10.2026**.
+> organu lub płatnika) z dniem **1.10.2026**; do czynów sprzed tej daty sprawdź ustawę względniejszą (art. 2 § 2 KKS).
 
 ```
 □ NIE PODLEGA KARZE za przestępstwo/wykroczenie SKARBOWE sprawca,
@@ -260,7 +260,8 @@ TYLKO CZĘŚCIĄ wymogu, NIE całością
   art. 16 i 16a KKS.
 - akademialtca.pl — kluczowe ustalenie: czynny żal NIE jest tylko
   samo-donosem, wymóg ujawnienia współdziałających.
-- pwrz.pl — komentarz praktyczny (odpowiednie stosowanie do usiłowania,
+- pwrz.pl — komentarz praktyczny (tezy o odpowiednim stosowaniu do
+  usiłowania nie przyjmuj — zob. sekcja 2;
   brak znaczenia wysokości grożącej kary, wyłączenie dla art. 79
   ustawy o rachunkowości, ścieżka apelacyjna/kasacyjna).
 - gazetaprawna.pl — rozróżnienie dwóch form czynnego żalu w KK (art.

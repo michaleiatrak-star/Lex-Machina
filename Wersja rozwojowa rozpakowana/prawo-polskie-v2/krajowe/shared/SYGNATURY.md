@@ -49,9 +49,9 @@ Przykład: IX 2 GC 24/22 → Wydział IX, sekcja 2, repertorium GC (gospodarcze)
 | GC | Gospodarcze — procesy | SR wyspecjalizowane, SO |
 | Ns-Rej | Rejestrowe (KRS) | SR |
 | GU | Upadłościowe | SR |
-| GRp | Restrukturyzacyjne | SR |
+| GRp, GRu, GRs | Restrukturyzacyjne: przyspieszone układowe, układowe, sanacyjne | SR |
 | Cps | Cywilna pomoc sądowa | SR |
-| RC | Rodzinne i opiekuńcze | SR (wydz. rodzinny) |
+| RC, RNs, Nsm | Rodzinne: procesy (RC), nieprocesowe (RNs), małoletni (Nsm) | SR (wydz. rodzinny) |
 | Nkd | Nieletni — czyn karalny lub demoralizacja | SR |
 | Nmo | Nieletni i małoletni — pisma niepodlegające wpisowi do repertoriów | SR |
 | U | Ubezpieczenia społeczne | SO, SR (zasiłki, wypadki — art. 477⁸ § 2 KPC) |
@@ -272,8 +272,8 @@ Powyższa redakcja V-SYG-0.4 wyrównuje ten rozjazd.
 | Repertorium sygnatury | Baza właściwa | Kanał |
 |---|---|---|
 | C, Ns, Nc, Co, Ca, Cz, K, Ko, Kp, Ka, Kz, W, GC, GU, GRp, RC, U, P, ACa, ACz, AKa, AKz, APa, AUa, AGa | `orzeczenia.ms.gov.pl` | GET po sygnaturze |
-| CSK, CSKP, PSK, PSKP, USK, USKP, NSK, NSKP, KK, KA, PK, UK, NSNc, NKRS, CNP, CNPP, CO (SN), SDI, ZK | `repozytorium2.sn.pl/api/v1/orzeczenia` (JSON), zapasowo `sn.pl` (snproxy) | GET, UA neutralny; przy obu niedostępnych (403 WAF) → sesja użytkownika / SAOS sprzed 2017 / plik (`DOSTEP-MASZYNOWY-API.md` §1), bez podmiany UA |
-| SA/{siedziba}, SAB/{siedziba}, FSK, OSK, GSK, FSN, ONSA | `orzeczenia.nsa.gov.pl` (CBOSA) | **fresh-probe → V-SYG-0.7 DIRECT-CBOSA**; gdy direct zawiedzie → **V-SYG-0.5 fallback indeksowy** |
+| CZP, KZP, PZP, UZP (uchwały), CSK, CSKP, PSK, PSKP, USK, USKP, NSK, NSKP, KK, KA, PK, UK, NSNc, NKRS, CNP, CNPP, CO (SN), SDI, ZK | `repozytorium2.sn.pl/api/v1/orzeczenia` (JSON), zapasowo `sn.pl` (snproxy) | GET, UA neutralny; przy obu niedostępnych (403 WAF) → sesja użytkownika / SAOS sprzed 2017 / plik (`DOSTEP-MASZYNOWY-API.md` §1), bez podmiany UA |
+| SA/{siedziba}, SAB/{siedziba}, FSK, OSK, GSK, FPS, OPS, GPS (uchwały NSA) | `orzeczenia.nsa.gov.pl` (CBOSA) | **fresh-probe → V-SYG-0.7 DIRECT-CBOSA**; gdy direct zawiedzie → **V-SYG-0.5 fallback indeksowy** |
 | K, P, SK, U, Kpt, Kp (TK) | `ipo.trybunal.gov.pl`, `otkzu.trybunal.gov.pl` | ⛔ brak kontroli po sygnaturze |
 | KIO | `orzeczenia.uzp.gov.pl` | ⛔ brak filtra po sygnaturze |
 | dowolne, gdy rocznik mieści się w oknie | `saos.org.pl` `caseNumber=` | kontrola krzyżowa |
@@ -511,9 +511,10 @@ V-SYG-1: Czy sygnatura pochodzi od użytkownika lub z narzędzia wyszukiwania?
 
 V-SYG-2: Sprawdź format — czy repertorium pasuje do sądu?
           ACa/AKa/APa/AUa → musi być SA (nie SN, nie SO)
-          CSK/CSKP, PSK/PSKP, USK/USKP, KK, NSNc, ZK → SN
+          CSK/CSKP, PSK/PSKP, USK/USKP, KK, NSNc, ZK → SN; uchwały: CZP, KZP, PZP, UZP → SN
+          (lista przykładowa: przed uznaniem błędu formatu sprawdź tabelę ROUTING BAZ)
           C/K/Nc/GC → SR lub SO
-          SA/Bk/Wa/Wr... → WSA; FSK/OSK/GSK → NSA
+          SA/Bk/Wa/Wr... → WSA; FSK/OSK/GSK oraz uchwały FPS/OPS/GPS → NSA
           NIE pasuje → ⛔ BŁĄD FORMATU: poinformuj użytkownika
 
 V-SYG-3: Czy sygnatura ma być cytowana jako realne orzeczenie?

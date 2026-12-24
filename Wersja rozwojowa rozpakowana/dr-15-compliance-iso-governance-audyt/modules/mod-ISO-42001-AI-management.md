@@ -15,7 +15,8 @@ Weryfikuj aktualne wymagania AI Act w eur-lex.europa.eu oraz wytycznych Urzędu 
 - AI Act — Rozporządzenie (UE) 2024/1689 z 13.06.2024
   [VER: eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32024R1689]
   Stosowanie etapami:
-  → 02.02.2025: zakazy systemów AI o niedopuszczalnym ryzyku (Rozdz. II)
+  → 02.02.2025: zakazy systemów AI o niedopuszczalnym ryzyku (Rozdz. II) i środki wspierające kompetencje AI
+    personelu — każdy dostawca i podmiot stosujący (art. 4)
   → 02.08.2025: obowiązki dla GPAI (modeli ogólnego przeznaczenia) + organy nadzorcze
   → 02.08.2026: ogólna data stosowania (pozostałe przepisy)
   → 02.12.2027: systemy wysokiego ryzyka z zał. III; 02.08.2028: z zał. I
@@ -114,7 +115,8 @@ Obowiązki DOSTAWCY (Provider) — art. 16 AI Act:
 
 Obowiązki DEPLOYERA (Deployer/User) — art. 26 AI Act:
 → Środki techniczne i organizacyjne dla nadzoru ludzkiego
-→ Monitorowanie działania systemu
+→ Monitorowanie działania systemu; poważny incydent — natychmiast dostawcy, potem importerowi lub dystrybutorowi
+  i organowi nadzoru rynku (ust. 5); logi co najmniej 6 miesięcy (ust. 6)
 → FRIA (art. 27) — podmioty prawa publicznego, prywatne świadczące usługi publiczne oraz
   zał. III pkt 5 lit. b i c (scoring kredytowy, ubezpieczenia); wyjątek: infrastruktura krytyczna
 → Informowanie pracowników i osób dotkniętych systemem
@@ -130,7 +132,7 @@ Systemy emocji: obowiązek informowania
 
 ### Poziom 4 — Minimalne ryzyko
 ```
-Brak szczególnych obowiązków AI Act
+Brak szczególnych obowiązków AI Act poza kompetencjami AI personelu (art. 4)
 (np. filtry antyspamowe, gry AI)
 ```
 
@@ -172,7 +174,7 @@ Identyfikacja systemu AI →
 → Klasyfikacja ryzyka (AI Act + czy zakaz?) →
 → [wysokie ryzyko] Ocena zgodności: dokumentacja techniczna + system zarządzania ryzykiem →
 → [GPAI] Weryfikacja obowiązków dla modeli GPAI →
-→ DPIA (jeśli przetwarzanie danych osobowych) →
+→ DPIA (przetwarzanie danych osobowych z prawdopodobnym wysokim ryzykiem, art. 35 RODO) →
 → FRIA (podmioty z art. 27 ust. 1) →
 → Rejestracja w EU AI database (systemy wysokiego ryzyka) →
 → Wdrożenie + monitoring + logi
@@ -222,7 +224,9 @@ Priorytety:
 
 1. Zawsze zaczynaj od klasyfikacji ryzyka — determinuje cały zakres obowiązków,
 2. Zakazy AI (art. 5) obowiązują od 02.02.2025 — wszelkie wdrożenia z tym ryzykiem: natychmiast audytuj,
-3. Systemy wysokiego ryzyka: pełne obowiązki od 02.12.2027 (zał. III) i 02.08.2028 (zał. I) — przygotuj się wcześniej,
+3. Systemy wysokiego ryzyka: pełne obowiązki od 02.12.2027 (zał. III) i 02.08.2028 (zał. I) — przygotuj się wcześniej;
+   system wprowadzony przed tą datą podlega im tylko po istotnej zmianie projektu, a przeznaczony dla organów
+   publicznych — do 02.08.2030 (art. 111 ust. 2),
 4. GPAI (LLM, modele fundamentalne): obowiązki od 08.2025 — monitruj wytyczne EU AI Office,
 5. Dla deployerów: FRIA i monitoring są tak samo ważne jak obowiązki dostawcy,
 6. ISO 42001 jako rama zarządcza — uzupełnia AI Act, nie zastępuje go,

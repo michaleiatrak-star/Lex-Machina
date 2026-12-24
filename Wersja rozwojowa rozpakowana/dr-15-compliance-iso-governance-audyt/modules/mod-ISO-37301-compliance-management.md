@@ -161,7 +161,7 @@ REGULATORY UNI: Nie tylko KNF/UODO — regulatory universe musi obejmować wszys
 - **mod-AML-nadzor-finansowy-instytucje** — AML jako obligatoryjny element regulatory universe sektora finansowego
 - **mod-ustawa-sygnalisci** (DR-15) — kanał zgłoszeń w CMS = wymóg ustawy
 - **mod-RODO-GDPR-2016-679** (DR-11) — RODO = standardowy element regulatory universe
-- **mod-KSC-NIS2-cyberbezpieczenstwo-telekom** (DR-11) — KSC OUK: compliance IT/security
+- **mod-KSC-NIS2-cyberbezpieczenstwo-telekom** (DR-11) — KSC (podmioty kluczowe i ważne, dawni OUK są podmiotami kluczowymi): compliance IT/security
 
 ## 9. Strategia wdrożenia CMS (etapy)
 

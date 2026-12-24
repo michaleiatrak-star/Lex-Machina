@@ -140,7 +140,7 @@ Kierowca w OKRESIE PRÓBNYM (2–3 lata): próg 12 pkt (szkolenie) + bezwzględn
 NOWY OKRES PRÓBNY stosowany od 04.09.2026 (pj od 17 lat — Dz.U. 2025 poz. 1676):
   → Czas: 3 lata, najdłużej do ukończenia 20 lat (co nastąpi WCZEŚNIEJ)
   → Obowiązki przez pierwsze 6 mies. lub do 18 r.ż.: jazda TYLKO z osobą towarzyszącą
-    (ukończone 25 lat, ≥5 lat pj, brak zakazu, trzeźwość)
+    (ukończone 25 lat, ≥5 lat pj, brak zakazu w okresie ostatnich 5 lat, trzeźwość)
   → Dwa wykroczenia z katalogu → przedłużenie okresu próbnego; trzy wykroczenia albo
     przestępstwo drogowe → cofnięcie (art. 92 ust. 1, art. 103 ust. 1 pkt 3 u.k.p.)
 
@@ -163,17 +163,18 @@ OKRES PRÓBNY — art. 91–92 u.k.p. (stosowane od 4.09.2026):
   → Przekroczenie 12 PUNKTÓW w okresie próbnym → obowiązkowe PRAKTYCZNE SZKOLENIE
     w zakresie zagrożeń w ruchu drogowym przed upływem 12 miesięcy od naruszenia
     (ust. 6); gdy rozstrzygnięcie uprawomocniło się po 9 miesiącach — 3 miesiące od
-    uprawomocnienia (ust. 7). Opłata za szkolenie — rozporządzenie (nie ustawa)
+    uprawomocnienia (ust. 7). Opłata za szkolenie — 500 zł (rozporządzenie Dz.U. 2026 poz. 1118, § 4)
   → Dwa wykroczenia przeciwko bezpieczeństwu w komunikacji (katalog art. 92 ust. 5)
     stwierdzone prawomocnie → decyzja starosty: przedłużenie okresu próbnego o 2 lata
     albo uzupełniający okres próbny 2 lata (art. 92 ust. 1)
   → Cofnięcie uprawnień kat. B w okresie próbnym kończy okres próbny (art. 91 ust. 3a)
   → Intertemporalnie: do osób, które uzyskały prawo jazdy kat. B przed 4.09.2026 —
     rozdział 14 w brzmieniu dotychczasowym (art. 16a ustawy 1676, dodany przez 2026/982); postępowania w sprawie zatrzymania
-    PJ/cofnięcia uprawnień wszczęte przed tą datą — przepisy dotychczasowe (art. 14)
-  → [NIEWERYFIKOWANE] wcześniejsze twierdzenia o „1 godzinie / 300 zł” i o
-    zatrudnianiu kierowców 18+ kat. D od 3.09.2026 — nie wynikają z art. 91–92 u.k.p.;
-    przed użyciem sprawdź w ELI (ustawa o transporcie drogowym po zm. 1676, art. 3)
+    PJ/cofnięcia uprawnień wszczęte i niezakończone przed wejściem ustawy w życie (3.03.2026) — przepisy
+    dotychczasowe (art. 14)
+  → Szkolenie praktyczne trwa 1 godzinę (art. 94 ust. 3 u.k.p.). Kat. D od 18 lat, gdy przewóz jest wykonywany
+    na liniach regularnych na terytorium RP o trasie do 50 km — art. 9 u.k.p. w brzmieniu
+    od 3.09.2026 (ustawa 1676, art. 4); pozostałe warunki czytaj w przepisie
 
 Weryfikuj aktualne limity: web_search "limit punktów karnych 2026 art 98a ukp"
 ```
@@ -229,7 +230,7 @@ Alkohol / środki podobne:
 
 Wyprzedzanie na przejściu dla pieszych: 15 pkt (B 02)
 Nieustąpienie pierwszeństwa pieszemu na przejściu: 15 pkt (B 03); przy skręcie 12 (B 05), przy cofaniu 10 (B 06)
-Celowy drift (art. 86c KW — od 29.01.2026): 10 pkt (A 10), z zagrożeniem 12 pkt (A 11) + grzywna min. 1 500 zł
+Celowy drift (art. 86c KW — od 29.01.2026): 10 pkt (A 10), grzywna min. 1 500 zł; z zagrożeniem 12 pkt (A 11), grzywna min. 2 500 zł
   + od 30.03.2026: zatrzymanie PJ na 3 mies.
 ```
 
@@ -261,7 +262,7 @@ PODSTAWY ZATRZYMANIA — najważniejsze (weryfikuj aktualną listę w ELI (RZĄD
     do kontynuowania jazdy po drugiej stronie ✅ [VER: ELI DU/2026/1466 text.pdf, RZĄD 1, 2026-12-16]
   ⛔ Brak krajowego pj przy sobie NIE jest podstawą zatrzymania (art. 38 ust. 1 pkt 1 PRD)
 
-SKUTEK: pokwitowanie UPRAWNIA jeszcze do jazdy: 7 dni (upływ ważności pj; podstawa
+SKUTEK: pokwitowanie UPRAWNIA jeszcze do jazdy: 7 dni (upływ ważności pj; przekroczenie 24 pkt — art. 16a ustawy Dz.U. 2018 poz. 957; podstawa
   fakultatywna z pkt 3) albo 24 godziny (pkt 1 lit. c i f, pkt 2 i 2a); przy alkoholu,
   lit. d i e — od razu brak uprawnienia (art. 135 ust. 4–5 PRD)
   Prowadzenie mimo zatrzymania → art. 94 § 1 KW oraz cofnięcie uprawnień na 5 lat (art. 103
@@ -346,7 +347,8 @@ Wyrok nakazowy                      Sprzeciw                SR             7 dni
 Decyzja starosty (art. 102/103)     Odwołanie               SKO            14 dni od doręczenia
 Decyzja SKO                         Skarga                  WSA            30 dni od doręczenia
 Sądowy zakaz prow. poj.             Apelacja/kasacja        SO/SN          KPK/KPW terminy
-  (w sprawach o wykroczenia kasację wnosi tylko PG lub RPO — art. 110 § 1 KPW)
+  (w sprawach o wykroczenia kasację wnosi tylko PG lub RPO, w sprawach praw dziecka także RPD, w sprawach
+   podległych sądom wojskowym także Zastępca PG ds. Wojskowych — art. 110 § 1 KPW)
 ──────────────────────────────────────────────────────────────────────────────────
 
 ⚠️ PRZY DECYZJI STAROSTY: sprawdź, czy nadano rygor natychmiastowej wykonalności.
@@ -365,7 +367,8 @@ Drift/wyścig/brawurowa jazda → ścieżki i linie obrony:
 OD DECYZJI STAROSTY (zatrzymanie/cofnięcie uprawnień):
   1. Błędy formalne decyzji (brak uzasadnienia, zły organ, naruszenie KPA)
   2. Punkty już skasowane / błędnie naliczone → wniosek o aktualizację CEPiK
-  3. Zdarzenie na drodze niepublicznej (droga wewnętrzna ≠ droga publiczna)
+  3. Zdarzenie na drodze niepublicznej (droga wewnętrzna ≠ droga publiczna) — nie w strefie
+     zamieszkania ani strefie ruchu (art. 1 PRD); poza nimi sprawdź art. 1 ust. 2
   4. Wadliwość pomiaru prędkości (brak aktualnego świadectwa legalizacji radaru) —
      art. 8a ust. 1 ustawy Prawo o miarach (t.j. Dz.U. 2022 poz. 2063): przyrządy
      pomiarowe podlegające prawnej kontroli metrologicznej mogą być użytkowane tylko,

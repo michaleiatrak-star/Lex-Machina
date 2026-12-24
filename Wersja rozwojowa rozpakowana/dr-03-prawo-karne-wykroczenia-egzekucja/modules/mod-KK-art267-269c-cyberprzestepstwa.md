@@ -20,7 +20,8 @@ online), naruszenie wizerunku, fałszywe profile, procedury dowodowe dla cyberpr
 
 1. **DOWODY CYFROWE NISZCZONE SZYBKO** → zabezpiecz natychmiast: screenshoty z URL i datą,
    eksport danych, hash pliku. Platformy usuwają treści nawet po zgłoszeniu.
-2. **LOGI OPERATORA / IP SPRAWCY** → tylko prokuratura / policja może je uzyskać (art. 218 KPK).
+2. **LOGI OPERATORA / IP SPRAWCY** → operator wydaje je tylko sądowi lub prokuratorowi, na żądanie
+   zawarte w postanowieniu (art. 218 § 1 KPK).
    Osoba prywatna nie ma do nich dostępu. Dlatego zawiadomienie karne jest konieczne nawet
    gdy celem jest wyłącznie sprawa cywilna.
 3. **TRYBY ŚCIGANIA — KLUCZOWA RÓŻNICA (szczegóły w tabeli poniżej):**
@@ -131,7 +132,8 @@ Przestępstwo z urzędu (269 §1–2 = infrastruktura krytyczna, 269a = DDoS, 26
 Przestępstwo wnioskowe (267 §1–4 = hacking, 268, 268a, 190a §2):
   → Zawiadomienie MUSI zawierać wyraźny WNIOSEK O ŚCIGANIE
   → Bez wniosku — organy nie mogą wszcząć postępowania (art. 17 §1 pkt 10 KPK)
-  → Wniosek można cofnąć tylko za zgodą prokuratora (w pp) lub sądu (w ps)
+  → Wniosek można cofnąć tylko za zgodą prokuratora (w pp) lub sądu (w ps — do zamknięcia
+    przewodu sądowego na pierwszej rozprawie głównej); ponowne złożenie niedopuszczalne (art. 12 § 3 KPK)
 
 Prywatno-skargowe (212, 216 — zniesławienie/zniewaga online):
   → Prywatny akt oskarżenia bezpośrednio do sądu rejonowego

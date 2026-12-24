@@ -157,7 +157,8 @@ w mediacji przed wytoczeniem powództwa.
 
 ⛔ **Nie istnieje w KSCU „opłata w sprawach gospodarczych 5 % z capem 20 000 zł".**
 Sprawy gospodarcze podlegają art. 13 na zasadach ogólnych, chyba że wchodzi
-przepis szczególny z tabeli wyżej. Twierdzenie o odrębnym capie 20 000 zł
+przepis szczególny z tabeli wyżej albo z art. 29–34 KSCU (np. **5000 zł** od pozwu o uchylenie
+lub stwierdzenie nieważności uchwały wspólników, art. 29). Twierdzenie o odrębnym capie 20 000 zł
 zostało w tej sesji **sprawdzone w treści aktu i nie znalazło podstawy**.
 
 ---
@@ -241,7 +242,7 @@ pkt 4 i art. 14 ust. 3.
 | **WPS ponad 50 000 zł** — apelacja pracownika **i** pracodawcy | opłata wg art. 13, liczona **od nadwyżki ponad 50 000 zł** | art. 35 ust. 1 zd. 2 |
 | pracodawca w sprawie o ustalenie istnienia lub treści stosunku pracy z powództwa **okręgowego inspektora pracy** | opłata podstawowa od pism z ust. 1 | art. 35 ust. 2 |
 | **ubezpieczenia społeczne** i odwołania rozpoznawane przez sąd pracy i ubezpieczeń społecznych | opłata podstawowa **wyłącznie** od apelacji, zażalenia, skargi kasacyjnej i skargi o stwierdzenie niezgodności z prawem | art. 36 ust. 1 |
-| strona wnosząca **odwołanie** do sądu pracy i ubezpieczeń społecznych | art. 36 ust. 1 **nie ma zastosowania** — odwołanie, a także jej apelacja, zażalenie i skarga kasacyjna bez opłaty podstawowej; wyjątek: odwołanie od decyzji w sprawie interpretacji indywidualnej GIP (art. 14b ust. 8 ustawy o PIP), apelacja i skarga w takiej sprawie — **200 zł** | art. 36 ust. 2 w zw. z art. 96 ust. 1 pkt 4; art. 36a |
+| strona wnosząca **odwołanie** do sądu pracy i ubezpieczeń społecznych | art. 36 ust. 1 **nie ma zastosowania** — odwołanie, a także jej apelacja, zażalenie i skarga kasacyjna bez opłaty podstawowej; wyjątek: odwołanie od decyzji w sprawie interpretacji indywidualnej GIP (art. 14b ust. 8 ustawy o PIP), apelacja i skarga o stwierdzenie niezgodności z prawem prawomocnego orzeczenia w takiej sprawie — **200 zł** | art. 36 ust. 2 w zw. z art. 96 ust. 1 pkt 4; art. 36a |
 | **Główny Inspektor Pracy, okręgowy inspektor pracy i związki zawodowe** w sprawach z zakresu prawa pracy | bez obowiązku uiszczenia kosztów sądowych | art. 96 ust. 1 pkt 8 |
 | ochrona roszczeń pracowniczych przy niewypłacalności pracodawcy | bez obowiązku uiszczenia kosztów sądowych | art. 96 ust. 1 pkt 14 |
 

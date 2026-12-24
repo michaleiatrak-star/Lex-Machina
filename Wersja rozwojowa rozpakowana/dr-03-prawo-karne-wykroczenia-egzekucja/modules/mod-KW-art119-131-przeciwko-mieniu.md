@@ -203,7 +203,10 @@ KROK 2 — (tylko kradzież/przywłaszczenie, art. 119; dla art. 120 tylko
 
 KROK 3 — Jaka jest wartość mienia (kradzież/przywłaszczenie/zniszczenie)
          lub próg paserstwa?
-  ≤800 zł → wykroczenie z odpowiedniego artykułu Rozdz. XIV KW
+  ≤800 zł → wykroczenie z odpowiedniego artykułu Rozdz. XIV KW; ALE dwa lub więcej
+            umyślnych wykroczeń przeciwko mieniu w krótkich odstępach czasu z wykorzystaniem tej
+            samej albo takiej samej sposobności lub w podobny sposób, o łącznej wartości >800 zł → jeden
+            czyn zabroniony jako przestępstwo (art. 12 § 2 KK)
   >800 zł → przestępstwo z odpowiedniego artykułu Rozdz. XXXV KK
             (patrz BLOK A/L kwalifikatora karnomaterialnego)
 

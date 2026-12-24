@@ -46,6 +46,8 @@ DEFINICJA / PRZESŁANKI (art. 172 §1–3 KC):
      → 20 lat — jeżeli uzyskał posiadanie w DOBREJ WIERZE
      → 30 lat — choćby uzyskał posiadanie w ZŁEJ WIERZE
   2. Jako POSIADACZ SAMOISTNY (art. 336 KC: włada jak właściciel)
+  Zmiana posiadacza lub dziedziczenie: dolicza się czas posiadania poprzednika; gdy poprzednik uzyskał posiadanie w złej
+  wierze — tylko jeżeli łącznie wychodzi co najmniej 30 lat (art. 176 KC)
 
 POSIADACZ SAMOISTNY vs ZALEŻNY (art. 336 KC):
   Samoistny = włada rzeczą jak właściciel (płaci podatki, uprawia, remontuje)
@@ -99,7 +101,7 @@ CECHY HIPOTEKI:
   → Wpis do KW: konieczny do powstania (art. 67 u.k.w.h.)
 
 RODZAJE:
-  Umowna — ustanawiana umową dłużnika z wierzycielem
+  Umowna — ustanawiana przez WŁAŚCICIELA nieruchomości, który nie musi być dłużnikiem osobistym (zarzuty: art. 73)
   Przymusowa — na podstawie tytułu wykonawczego (art. 109), a także m.in. postanowienia
     o zabezpieczeniu lub decyzji administracyjnej (art. 110; tu należności publicznoprawne)
   Hipoteki z mocy prawa (bez wpisu) ustawa nie przewiduje — wpis jest niezbędny (art. 67)

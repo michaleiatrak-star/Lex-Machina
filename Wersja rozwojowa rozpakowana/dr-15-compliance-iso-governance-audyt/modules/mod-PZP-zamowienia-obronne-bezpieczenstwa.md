@@ -40,7 +40,14 @@ Ustal obowiązkowo:
 7. czy zachodzi ryzyko prekluzji, przedawnienia, bezczynności albo bezskuteczności środka.
 
 ## 4. Mapa proceduralna
-Stosuj ścieżkę:
+Spór o udzielenie zamówienia (PZP, Dz.U. 2026 poz. 793) — nie ścieżka KPA:
+
+- zamówienia w dziedzinach obronności i bezpieczeństwa podlegają ustawie od progów unijnych (art. 2 ust. 1 pkt 3);
+- odwołanie do KIO (art. 513) — 10 dni od informacji o czynności przekazanej elektronicznie, inaczej 15 dni; wobec ogłoszenia lub dokumentów zamówienia 10 dni od publikacji (art. 515 ust. 1 pkt 1, ust. 2 pkt 1; pozostałe przypadki ust. 3–4);
+- skarga do Sądu Okręgowego w Warszawie — sądu zamówień publicznych, za pośrednictwem Prezesa KIO, w 14 dni od doręczenia orzeczenia (art. 580);
+- skarga kasacyjna do SN (art. 590).
+
+Pozostałe sprawy — stosuj ścieżkę:
 
 `zdarzenie/czynność → kwalifikacja prawna → właściwość organu → środek zwykły → środek nadzwyczajny → kontrola sądowa → wykonanie rozstrzygnięcia → odpowiedzialność odszkodowawcza/dyscyplinarna`
 

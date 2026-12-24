@@ -36,7 +36,7 @@ artykułu ustal: akt i Dz.U., status obowiązywania, wersję temporalną na dzie
 wersję na dzień sporządzania pisma, przepisy przejściowe, właściwy organ i tryb zaskarżenia.
 
 ## 2. Zakres spraw (compliance)
-- Obowiązek wdrożenia wewnętrznego kanału zgłoszeń (podmioty ≥ 50 pracowników)
+- Obowiązek wdrożenia wewnętrznego kanału zgłoszeń (podmioty, na rzecz których pracę zarobkową wykonuje ≥ 50 osób, także poza stosunkiem pracy)
 - Procedura przyjmowania i rozpatrywania zgłoszeń wewnętrznych
 - Projekt i wdrożenie procedury whistleblowing przez pracodawcę
 - Konsultacje z pracownikami / związkami zawodowymi przy wdrożeniu
@@ -56,7 +56,7 @@ wersję na dzień sporządzania pisma, przepisy przejściowe, właściwy organ i
 4. Czy doszło już do działania odwetowego — jakiego rodzaju i kiedy?
 5. Czy sygnalista zgłosił wewnętrznie, zewnętrznie (RPO) czy publicznie?
 6. Czy pracodawca ma wdrożony kanał zgłoszeń i procedurę?
-7. Ile pracowników zatrudnia podmiot (próg 50 — obowiązek kanału wewnętrznego)?
+7. Ile osób wykonuje pracę zarobkową na rzecz podmiotu — etaty i inne podstawy (próg 50 — obowiązek kanału wewnętrznego)?
 8. Czy zachodzi ryzyko przedawnienia roszczenia lub prekluzji?
 9. Czy sygnalista ujawnił dane osobowe osób trzecich — ryzyko RODO?
 
@@ -175,9 +175,11 @@ Art. 9 § 3 KKS: za przestępstwa/wykroczenia skarbowe odpowiada JAK
   "O zajmowaniu się sprawami gospodarczymi z pewnością można mówić wobec osoby,
   która ma pewną swobodę w podejmowaniu decyzji i ich realizacji").
 
-⚠️ WNIOSEK PRAKTYCZNY: pracownik NIE MOŻE skutecznie bronić się
-  argumentem "wykonywałem tylko polecenie przełożonego/politykę
-  firmy" — art. 9 § 3 KKS ustanawia ODPOWIEDZIALNOŚĆ OSOBISTĄ,
+⚠️ WNIOSEK PRAKTYCZNY: samo polecenie przełożonego nie zwalnia
+  z odpowiedzialności, ale pracownik odpowiada tylko przy winie
+  umyślnej (nieumyślnie — gdy kodeks tak stanowi, art. 4 § 1 KKS);
+  nieświadomość okoliczności czynu wyłącza umyślność (art. 10 § 1
+  KKS) — art. 9 § 3 KKS ustanawia ODPOWIEDZIALNOŚĆ OSOBISTĄ,
   niezależną od tego, czy działanie było "firmową procedurą".
   Jednocześnie osoba WYDAJĄCA takie polecenie RÓWNIEŻ odpowiada
   (art. 9 § 1 KKS) — obie osoby mogą ponieść odpowiedzialność
@@ -233,7 +235,10 @@ Taki pracownik ma do wyboru RÓWNOLEGLE (nie wykluczające się):
    nielegalne polecenie (np. pod presją, przed uzyskaniem porady
    prawnej) — możliwość UNIKNIĘCIA KARY przez zawiadomienie organu
    ścigania/KAS o popełnieniu czynu zabronionego, zanim organ sam się
-   o tym dowie (zob. `dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ordynacja-podatkowa.md`
+   o tym dowie; warunek: zapłata całej uszczuplonej należności w terminie
+   wyznaczonym przez organ (§ 2); nie działa po rozpoczęciu czynności
+   zmierzających do ujawnienia czynu (§ 5) ani wobec przełożonego, który
+   polecił czyn, wykorzystując uzależnienie (§ 6) (zob. `dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ordynacja-podatkowa.md`
    sekcja KKS/czynny żal, jeśli istnieje — WERYFIKUJ dokładne warunki
    skuteczności czynnego żalu przed poradą).
 
@@ -284,7 +289,7 @@ wobec tej poprawki). PRAKTYCZNE KONSEKWENCJE:
 | # | Dziedzina (art. 3 ust. 1) | Organ właściwy (przykładowy, WERYFIKUJ każdorazowo) |
 |---|---|---|
 | 1 | Korupcja | CBA / Policja / Prokuratura |
-| 2 | Zamówienia publiczne | Prezes UZP / KIO (⚠️ NIEZWERYFIKOWANE wprost w tej sesji jako organ ds. sygnalistów) |
+| 2 | Zamówienia publiczne | Prezes UZP; nie KIO, która rozpoznaje odwołania (art. 473 PZP) (⚠️ NIEZWERYFIKOWANE wprost w tej sesji jako organ ds. sygnalistów) |
 | 3 | Usługi, produkty i rynki finansowe | **KNF** (✅ zweryfikowane wprost — knf.gov.pl) |
 | 4 | Przeciwdziałanie praniu pieniędzy i finansowaniu terroryzmu | KNF (podmioty rynku finansowego) / GIIF (ogólnie) |
 | 5 | Bezpieczeństwo produktów i ich zgodność z wymogami | UOKiK / właściwy organ nadzoru rynku |
@@ -312,7 +317,7 @@ bip.brpo.gov.pl.
 RPO PEŁNI DWIE FUNKCJE, NIE JEDNĄ:
   1) KOORDYNACYJNA/TRIAGE (dla WSZYSTKICH dziedzin) — przyjmuje
      zgłoszenia niezależnie od dziedziny, weryfikuje, PRZEKAZUJE do
-     organu właściwego (art. 34 ustawy)
+     organu właściwego w 14 dni (art. 31 ust. 1 pkt 2, art. 32 ust. 2)
   2) MERYTORYCZNA (WYŁĄCZNIE pkt 17) — rozpatruje SAMODZIELNIE, TYLKO
      gdy żaden inny organ nie jest właściwy (art. 31 ust. 1 pkt 3)
 
@@ -402,7 +407,7 @@ Działanie odwetowe →
 
 | Obowiązek | Termin / warunek | Podstawa |
 |---|---|---|
-| Obowiązek procedury zgłoszeń wewnętrznych | ≥ **50 osób** wykonujących pracę zarobkową **według stanu na 1 stycznia albo 1 lipca** danego roku (pracownicy w pełnych etatach + osoby na innej podstawie, jeśli nie zatrudniają innych do tej pracy); podmioty z sektora usług finansowych, AML, bezpieczeństwa transportu i ochrony środowiska objęte aktami UE z części I.B i II załącznika do dyrektywy 2019/1937 — bez progu (ust. 3) (⛔ nie „przed zatrudnieniem 50. pracownika") | art. 23 ust. 1–3 |
+| Obowiązek procedury zgłoszeń wewnętrznych | ≥ **50 osób** wykonujących pracę zarobkową **według stanu na 1 stycznia albo 1 lipca** danego roku (pracownicy w pełnych etatach + osoby na innej podstawie, jeśli nie zatrudniają innych do tej pracy); podmioty z sektora usług finansowych, AML, bezpieczeństwa transportu i ochrony środowiska objęte aktami UE z części I.B i II załącznika do dyrektywy 2019/1937 — bez progu (ust. 3); rozdziału 3 nie stosuje się do jednostek organizacyjnych gminy lub powiatu liczących mniej niż 10 000 mieszkańców (ust. 5) (⛔ nie „przed zatrudnieniem 50. pracownika") | art. 23 ust. 1–3 |
 | Ustalenie procedury | po **konsultacjach** z zakładową organizacją związkową albo przedstawicielami osób wykonujących pracę; konsultacje **5–10 dni** od przedstawienia projektu; wejście w życie **7 dni** po podaniu do wiadomości | art. 24 ust. 1, 3–5 |
 | Potwierdzenie przyjęcia zgłoszenia wewnętrznego | **7 dni** od otrzymania (chyba że brak adresu do kontaktu) | art. 25 ust. 1 pkt 5 (⛔ nie art. 12) |
 | Informacja zwrotna | maks. **3 miesiące** od potwierdzenia; bez potwierdzenia — 3 miesiące od upływu 7 dni od zgłoszenia | art. 25 ust. 1 pkt 7 (⛔ nie art. 12) |
@@ -420,7 +425,8 @@ w metryce ELI). Zgłoszenie zewnętrzne: potwierdzenie **7 dni** (art. 37), prze
 3 lata po zakończeniu roku, w którym zakończono działania następcze lub wszczęte nimi postępowania (ust. 5).
 
 **Uwaga:** Podmioty sektora finansowego — obowiązek kanału zgłoszeń niezależnie od liczby
-pracowników (wynika z regulacji sektorowych: AML, MAR). Sprawdź aktualne przepisy sektorowe.
+pracowników (wynika z regulacji sektorowych: AML, MAR). Instytucja obowiązana AML musi mieć procedurę ANONIMOWEGO
+zgłaszania (art. 53 ustawy AML, Dz.U. 2025 poz. 644) — tu anonimowość nie jest fakultatywna. Sprawdź aktualne przepisy sektorowe.
 
 ## 8. Zasady absolutne
 ```
@@ -457,7 +463,7 @@ KATALOG:        Ochrona dotyczy tylko naruszeń z katalogu ustawy — nie każde
 | Zgłoszenie poza katalogiem ustawy | Weryfikuj zakres katalogu — interpretować szeroko; ustawa UE jako wytyczna |
 | Sygnalista działał w złej wierze | Liczą się uzasadnione podstawy w chwili zgłoszenia (art. 6), nie motywacja; nieprawdziwość zgłoszenia sama w sobie nie niweluje ochrony |
 | Naruszenie przez sygnalistę tajemnicy przedsiębiorstwa | Art. 16 ust. 1: brak odpowiedzialności, gdy były uzasadnione podstawy sądzić, że zgłoszenie jest niezbędne do ujawnienia naruszenia; nie dotyczy tajemnic z art. 5 ani uzyskania informacji czynem zabronionym (ust. 3) |
-| Procedura kanału niezachowana | Naruszenie procedury przez sygnalistę nie pozbawia ochrony materialnoprawnej |
+| Procedura kanału niezachowana | Uchybienie wewnętrznej procedurze samo nie pozbawia ochrony, ale zgłoszenie musi być przekazane zgodnie z wymogami ustawy (art. 2 pkt 15) |
 
 ## 11. Odpowiedzialność karna
 ```
@@ -477,7 +483,7 @@ Weryfikuj: web_search "ustawa sygnaliści odpowiedzialność karna art. Dz.U. 20
 |---|---|---|
 | Przedawnienie roszczenia | Roszczenia pracownicze — krótkie terminy KP | Działać bezzwłocznie po odwecie |
 | Brak dowodu zgłoszenia | Ustne zgłoszenie trudne do udowodnienia | Zawsze kanał pisemny / potwierdzenie |
-| Zgłoszenie poza katalogiem | Brak ochrony ustawowej | Weryfikacja katalogu przed zgłoszeniem |
+| Zgłoszenie poza katalogiem | Brak ochrony ustawowej, chyba że procedura wewnętrzna obejmuje też regulacje wewnętrzne lub standardy etyczne (art. 3 ust. 2 — bez rozdz. 4 i 5) | Weryfikacja katalogu przed zgłoszeniem |
 | Ujawnienie tożsamości przez organ | Możliwe przy postępowaniu karnym | Poinformować sygnalistę o ryzykach |
 | RODO — dane w rejestrze zgłoszeń | Naruszenie przy nieprawidłowej retencji | Polityka retencji + DPIA |
 | Zarzut nadużycia (SLAPP) | Pracodawca pozywa sygnalistę | Art. 16 ust. 1–2 ustawy (brak odpowiedzialności, wniosek o umorzenie postępowania); dyrektywa anty-SLAPP UE 2024/1069 |

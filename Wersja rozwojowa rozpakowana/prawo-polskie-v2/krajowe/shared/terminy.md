@@ -79,6 +79,7 @@ ręcznie — nie ma testu, który by tego pilnował.
 | **tydzień** | **Skarga na czynności komornika** — od dokonania czynności, gdy skarżący był przy niej obecny lub zawiadomiony o jej terminie; w innych wypadkach od zawiadomienia o dokonaniu, a w jego braku od powzięcia wiadomości; przy zaniechaniu — od dowiedzenia się, że czynność miała być dokonana | art. 767 § 4 KPC |
 | **3 miesiące** | Skarga o **wznowienie** postępowania cywilnego — od dowiedzenia się o podstawie, a przy pozbawieniu możności działania lub braku należytej reprezentacji — o wyroku; po orzeczeniu TK — od jego wejścia w życie (§ 2); ⛔ po **10 latach** od uprawomocnienia niedopuszczalna, z wyjątkiem nieważności z tych dwóch przyczyn (art. 408) | art. 407 § 1 KPC |
 | **2 miesiące** | Skarga kasacyjna (cywilna) — od doręczenia orzeczenia z uzasadnieniem | art. 398⁵ § 1 KPC |
+| **6 miesięcy** | Skarga kasacyjna (cywilna) Prokuratora Generalnego, RPO, RPD — od uprawomocnienia, a gdy strona zażądała uzasadnienia, od doręczenia jej orzeczenia | art. 398⁵ § 2 KPC |
 | **7 dni** | Zażalenie / sprzeciw w postępowaniu karnym — od ogłoszenia postanowienia, a gdy ustawa nakazuje doręczenie — od doręczenia | **art. 460 KPK** |
 | **30 dni** | **Kasacja** karna strony — od doręczenia orzeczenia z uzasadnieniem; ⛔ wcześniej wniosek o to doręczenie w **zawitym terminie 7 dni** od ogłoszenia orzeczenia, a gdy ustawa przewiduje jego doręczenie — od doręczenia (zd. 2) | **art. 524 § 1 KPK** |
 | **7 dni** (zawity) | Sprzeciw od wyroku nakazowego (karne) — od doręczenia wyroku | **art. 506 § 1 KPK** |
@@ -146,7 +147,7 @@ ręcznie — nie ma testu, który by tego pilnował.
 >   (uchwała SN z 20.06.1969, III CZP 33/69; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: I ACa 522/24 (SAOS), 2026-12-23).
 > Przed sporządzeniem zażalenia **zawsze ustal, którego postanowienia
 > dotyczy** i sprawdź właściwy przepis (art. 394 §1 / 394¹ᵃ §1 / 394² §1
-> KPC) zamiast zakładać domyślnie sąd wyższej instancji.
+> KPC; zażalenie do SN — art. 394¹ KPC) zamiast zakładać domyślnie sąd wyższej instancji.
 >
 > **Brak opłaty od zażalenia / środka (dodane 2026-10-31):** zanim ocenisz, czy
 > „sąd powinien był wezwać do opłaty”, ustal, kto wniósł pismo. Strona działająca
@@ -263,7 +264,7 @@ egzekucyjnego; wstrzymanie jest fakultatywne i z urzędu.
 | **30 dni** | **skarga kasacyjna** do NSA — od doręczenia odpisu orzeczenia z uzasadnieniem | art. 177 § 1 PPSA |
 | **7 dni** | **zażalenie** do NSA — od doręczenia postanowienia | art. 194 § 2 PPSA |
 | **7 dni** | wniosek o **przywrócenie terminu** — od ustania przyczyny; ⛔ równocześnie dokonać czynności (§ 4); po roku tylko w wypadkach wyjątkowych (§ 5) | art. 87 § 1 PPSA |
-| **3 miesiące** | skarga o **wznowienie postępowania** — od dnia, w którym strona dowiedziała się o podstawie wznowienia | art. 277 PPSA |
+| **3 miesiące** | skarga o **wznowienie postępowania** — od dnia, w którym strona dowiedziała się o podstawie wznowienia, a przy pozbawieniu możności działania lub braku należytej reprezentacji — o orzeczeniu; po orzeczeniu TK — od jego wejścia w życie, a TSUE — od publikacji sentencji w Dz.Urz. UE (art. 272 § 2–2a) | art. 277, art. 272 § 2–2a PPSA |
 | **5 lat** | ⛔ granica bezwzględna wznowienia od uprawomocnienia orzeczenia — z wyjątkiem pozbawienia możności działania i braku należytej reprezentacji | art. 278 PPSA |
 
 ⛔ **Uzasadnienie wyroku WSA: dwa różne reżimy w jednym artykule.** Gdy skargę
@@ -475,6 +476,7 @@ Prawo restrukturyzacyjne `Dz.U. 2026 poz. 533`.
 | **30 dni** | ⛔ **obowiązek dłużnika** zgłoszenia wniosku o ogłoszenie upadłości — od dnia, w którym **wystąpiła podstawa** do ogłoszenia upadłości | **art. 21 ust. 1 PrUp** |
 | **30 dni** | jw. przy **zarządzie sukcesyjnym** — jeżeli podstawa wystąpiła wcześniej, termin biegnie **od ustanowienia zarządu** | art. 21 ust. 2a PrUp |
 | **30 dni** | **zgłoszenie wierzytelności** — od **obwieszczenia** postanowienia o ogłoszeniu upadłości w Rejestrze | **art. 51 ust. 1 pkt 4 w zw. z art. 236 ust. 1 PrUp** |
+| **2 tygodnie** | **sprzeciw** do listy wierzytelności w **upadłości** (uznanie albo odmowa uznania; także upadły) — od obwieszczenia z art. 255 ust. 2, do sędziego-komisarza | **art. 256 ust. 1–2 PrUp** |
 | **2 tygodnie** | **sprzeciw** co do umieszczenia albo pominięcia wierzytelności w spisie — w postępowaniu **układowym i sanacyjnym**, od obwieszczenia z art. 89 ust. 2 | **art. 91 ust. 1 i ust. 2 PrRestr** |
 
 ### Przesłanki, które wyglądają jak terminy — a są domniemaniami
@@ -754,7 +756,7 @@ zob. sekcję RODO w tym pliku.
 | **miesiąc** / **dwa miesiące** (sprawa szczególnie skomplikowana) od wszczęcia | załatwienie sprawy wszczętej skargą do Prezesa UODO | art. 35 § 3 KPA w zw. z art. 7 ust. 1 u.o.d.o. |
 | **30 dni** od doręczenia decyzji | ⛔ **skarga do sądu administracyjnego** — postępowanie **jednoinstancyjne**, bez odwołania | art. 7 ust. 2 u.o.d.o., art. 53 § 1 PPSA |
 | — | na postanowienia, na które KPA daje zażalenie — **skarga** do sądu administracyjnego | art. 7 ust. 3–4 u.o.d.o. |
-| do **3 miesięcy** | czas obowiązywania środka tymczasowego (art. 70) | art. 75 ust. 2 u.o.d.o. |
+| do **3 miesięcy** | czas obowiązywania środka tymczasowego w przypadkach z art. 61 ust. 8, art. 62 ust. 7 i art. 66 ust. 1 RODO; zwykłe ograniczenie przetwarzania — najdłużej do dnia wydania decyzji kończącej postępowanie (art. 70) | art. 70, art. 75 ust. 2 u.o.d.o. |
 | **7 dni** – **30 dni** od doręczenia zawiadomienia | przeprowadzenie czynności sprawdzających (po 30 dniach — ponowne zawiadomienie) | art. 24 ust. 3 u.o.d.o. |
 | **7 dni** od przedstawienia protokołu | podpisanie protokołu kontroli albo zastrzeżenia | art. 88 ust. 4 u.o.d.o. |
 | do **30 dni** od okazania upoważnienia | czas trwania kontroli | art. 89 ust. 1 u.o.d.o. |
@@ -860,7 +862,7 @@ działów rodzinnych).
 | **24 godziny** od wysłuchania pracownika socjalnego | orzeczenie o umieszczeniu dziecka w pieczy zastępczej po odebraniu (ustawa o przeciwdziałaniu przemocy domowej) | art. 579¹ KPC |
 | **7 dni** od wpływu | sąd **rozpoznaje** wniosek o wyznaczenie reprezentanta dziecka (art. 99 KRO) — termin sądu, nie strony | art. 583¹ § 1 KPC |
 | **tydzień** od doręczenia postanowienia | wniosek o zwolnienie od obowiązku objęcia opieki | art. 592 KPC |
-| **tydzień** od ogłoszenia lub doręczenia | sprzeciw wobec skierowania do mediacji (milczenie nie blokuje mediacji) | art. 183⁸ § 2 KPC |
+| **tydzień** od ogłoszenia lub doręczenia | sprzeciw wobec skierowania do mediacji (milczenie nie blokuje mediacji; bezskuteczny po wcześniejszej zgodzie na mediację) | art. 183⁸ § 2 KPC |
 | do **3 miesięcy** | czas trwania mediacji (przedłużenie — zgodny wniosek lub ważne powody) | art. 183¹⁰ § 1 KPC |
 | **2 tygodnie** od uprawomocnienia | termin wydania dziecka w sprawie z konwencji haskiej z 1980 r. (nie dłuższy) | art. 598⁵ KPC |
 

@@ -103,9 +103,11 @@ Metodologia TLPT: TIBER-EU — weryfikuj aktualne wytyczne EBA/ECB
 
 ### Filar 4 — Ryzyko dostawców ICT (art. 28–44)
 ```
-Rejestr dostawców ICT: obowiązkowy dla wszystkich podmiotów
+Rejestr dostawców ICT: obowiązkowy dla wszystkich podmiotów; co najmniej raz w roku informacje o nowych ustaleniach
+  dla KNF, pełny rejestr na żądanie (art. 28 ust. 3)
 Due diligence przed zawarciem umowy; o planowanej umowie na usługi wspierające krytyczne lub istotne funkcje
-  KNF informuje się najpóźniej 14 dni przed związaniem się nią (art. 28 ust. 3 DORA, art. 18zi ust. 1 pkt 2 UNRF)
+  KNF informuje się najpóźniej 14 dni przed związaniem się nią (art. 28 ust. 3 DORA, art. 18zi ust. 1 pkt 2 UNRF);
+  gdy funkcja z istniejącej umowy stała się krytyczna lub istotna — 14 dni od tego dnia
 Klauzule obowiązkowe w umowach (art. 30: ust. 2 — każda umowa ICT; ust. 3 — dodatkowo przy funkcjach krytycznych
 lub istotnych: m.in. pełny audyt, strategia wyjścia, udział w TLPT):
   - opis usług, SLA, lokalizacja przetwarzania danych
@@ -117,7 +119,8 @@ Nadzór nad krytycznymi dostawcami ICT (CTPP): przez ESAs bezpośrednio
 
 ### Filar 5 — Wymiana informacji (art. 45)
 ```
-Dobrowolne uczestnictwo w platformach wymiany informacji o cyber-zagrożeniach
+Dobrowolne uczestnictwo w platformach wymiany informacji o cyber-zagrożeniach, ale o przystąpieniu i ustaniu
+członkostwa trzeba powiadomić KNF (art. 45 ust. 3 DORA, art. 18zj UNRF)
 Warunek: poufność, ochrona danych, bez uszczerbku dla postępowań
 ```
 

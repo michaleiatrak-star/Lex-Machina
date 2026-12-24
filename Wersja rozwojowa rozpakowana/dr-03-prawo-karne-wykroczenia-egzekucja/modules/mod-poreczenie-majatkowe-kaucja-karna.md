@@ -28,7 +28,7 @@ tymczasowego aresztowania), dotąd całkowita luka.
   w wyznaczonym terminie; sprzeciw prokuratora wstrzymuje zmianę do
   uprawomocnienia, §3) — "kaucja" pozwalająca uniknąć/zakończyć areszt
 □ PÓŹNIEJ: wniosek o zmianę środka w KAŻDYM czasie (art. 254 §1,
-  rozstrzygnięcie do 3 dni); zażalenie na odmowę tylko, gdy wniosek
+  do 3 dni rozstrzyga prokurator, a po wniesieniu aktu oskarżenia sąd); zażalenie na odmowę tylko, gdy wniosek
   złożono po co najmniej 3 miesiącach od postanowienia w przedmiocie
   środka (§2)
 ```
@@ -89,7 +89,7 @@ Przedmiot poręczenia majątkowego NIE MOŻE pochodzić z PRZYSPORZENIA
 kwotowe — organ procesowy (sąd/prokurator) ustala kwotę INDYWIDUALNIE
 w KAŻDEJ sprawie, kierując się SWOBODNĄ OCENĄ, z uwzględnieniem:
   □ SYTUACJI MAJĄTKOWEJ oskarżonego (i/lub składającego poręczenie)
-  □ STOPNIA zagrożenia/wagi zarzucanego czynu
+  □ WYSOKOŚCI wyrządzonej szkody oraz CHARAKTERU popełnionego czynu (art. 266 §2)
   □ RYZYKA utrudniania postępowania przez oskarżonego
   □ KONIECZNOŚCI zrównoważenia KORZYŚCI, jaką oskarżony MÓGŁBY
     odnieść naruszając warunki środka zapobiegawczego (np. uciekając)
@@ -144,6 +144,11 @@ MOŻLIWY CZĘŚCIOWY PRZEPADEK (art. 268 §1a): sąd MOŻE orzec CZĘŚCIOWY
 OBOWIĄZEK POUCZENIA: osobę składającą poręczenie NALEŻY UPRZEDZIĆ o
   treści art. 268 (przepadek) ORAZ art. 269 (ustanie/cofnięcie) — brak
   takiego pouczenia to potencjalny błąd proceduralny
+
+TRYB (art. 270): o przepadku orzeka z urzędu sąd, przed którym toczy się postępowanie, a w postępowaniu
+  przygotowawczym — na wniosek prokuratora — sąd właściwy do rozpoznania sprawy; oskarżony,
+  poręczający i prokurator mogą wziąć udział w posiedzeniu lub złożyć wyjaśnienia na
+  piśmie; na postanowienie przysługuje zażalenie
 
 PRZEZNACZENIE przepadniętych wartości (art. 269 §1): przekazuje się/
   przelewa NA RZECZ SKARBU PAŃSTWA — ALE POKRZYWDZONY ma

@@ -144,7 +144,8 @@ dane Europolu], adwokaci-kmp.pl [sierpień 2025], csp.edu.pl
 ```
 Świadek koronny — odrębna ustawa (nie KK) — całkowite zwolnienie z
   odpowiedzialności karnej w zamian za ujawnienie istotnych informacji
-  o grupie/związku; wąski zakres zastosowania, postanowienie sądu
+  o grupie/związku; nie dla sprawcy zabójstwa (także usiłowania i współdziałania), nakłaniającego do czynu w celu
+  skierowania postępowania karnego przeciw innej osobie ani kierującego grupą/związkiem (art. 4); postanowienie sądu
   okręgowego na wniosek prokuratora za zgodą Prokuratora Generalnego lub jego zastępcy (art. 5) — sprawdź aktualny tekst ustawy w ELI (RZĄD 1), nie cytuj z pamięci.
 Mały świadek koronny (art. 60 §3-4 KK) — na wniosek prokuratora nadzwyczajne złagodzenie kary
   (§ 3 — obligatoryjne, § 4 — fakultatywne)
@@ -301,7 +302,7 @@ START: W jakim CELU wykorzystano deepfake/klonowanie głosu/manipulację
 │    z art. 190a § 2. ⚠️ Objęcie tym przepisem obrazu wygenerowanego (deepfake)
 │    jest SPORNE — ustawa nie wspomina o wizerunku sztucznym, sprawdź orzecznictwo
 │  → MAŁOLETNI: treść pornograficzna z wytworzonym albo przetworzonym wizerunkiem
-│    małoletniego → art. 202 § 4b KK (do 3 lat, z urzędu) — obejmuje deepfake wprost
+│    małoletniego uczestniczącego w czynności seksualnej → art. 202 § 4b KK (do 3 lat, z urzędu) — obejmuje deepfake wprost
 │
 └─ CYBERATAK/PHISHING z użyciem generowanych przez AI treści
    → sprawdź `mod-KK-art267-269c-cyberprzestepstwa.md` /
@@ -322,7 +323,8 @@ podszycia się pod konkretną, zidentyfikowaną osobę.
 
 Od **2 sierpnia 2026 r.** obowiązują wymogi przejrzystości wynikające z
 unijnego AI Act — treści wygenerowane/zmanipulowane przez AI (obraz,
-dźwięk, wideo) muszą być OZNACZONE jako takie. **Deepfake NIE STAJE SIĘ
+dźwięk, wideo) muszą być OZNACZONE jako takie (deepfake ujawnia podmiot stosujący system AI — art. 50 ust. 4;
+nie dotyczy osoby fizycznej w czysto osobistej działalności pozazawodowej — art. 2 ust. 10). **Deepfake NIE STAJE SIĘ
 przez to automatycznie nielegalny** — to obowiązek oznaczenia, nie zakaz
 tworzenia. Wyjątek od 2.12.2026: zakazane jest wykorzystywanie AI do generowania realistycznych materiałów
 intymnych lub seksualnych z możliwą do zidentyfikowania osobą bez jej zgody (art. 5 ust. 1 lit. ba AI Act)

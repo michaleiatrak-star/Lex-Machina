@@ -98,8 +98,8 @@ ELEMENTY DODATKOWE WYMAGANE PRZY OKREŚLONYCH TYPACH UMÓW:
   zastępstwie, pracy sezonowej, kadencji i obiektywnych przyczynach także ten cel lub przyczyny
   (art. 29 § 1¹); limity liczby umów i łącznego czasu trwania (art. 25¹ KP)
 □ Praca zdalna → dodatkowe ustalenia zgodnie z rozdziałem KP o pracy zdalnej
-□ Niepełny etat → informacja o zasadach wykonywania pracy w godzinach
-  nadliczbowych (jeśli dotyczy)
+□ Niepełny etat → w umowie liczba godzin ponad umówiony wymiar, po której przekroczeniu
+  należy się dodatek jak za nadgodziny (art. 151 § 5 KP)
 ```
 
 ---
@@ -211,7 +211,8 @@ PUŁAPKA DLA PRACODAWCY:
   → Pracownik może żądać wyrównania jeśli ryczałt zaniżony
   → Weryfikuj: sn.pl → ryczałt za nadgodziny zaniżony
 
-REKOMENDACJA DLA PRACOWNIKA:
+REKOMENDACJA DLA PRACOWNIKA (tylko gdy stale pracuje poza zakładem pracy, art. 151¹ § 4 KP;
+  w innym wypadku nie wpisuj ryczałtu, a prawo do wyrównania pozostaje):
   „§X. Strony zgodnie ustalają, że wynagrodzenie za pracę w godzinach
   nadliczbowych wynikające z systemu zadaniowego wynosi [X] zł miesięcznie.
   Jeżeli Pracownik udowodni, że faktyczna liczba godzin nadliczbowych
@@ -299,7 +300,8 @@ CZĘSTE UCHYBIENIA PRACODAWCY:
 □ Ogólnikowa przyczyna ("utrata zaufania" bez wskazania konkretnego zdarzenia)
 □ Przekroczenie miesięcznego terminu od powzięcia wiadomości
 □ Brak konsultacji ze związkami zawodowymi
-□ Naruszenie przepisów o ochronie szczególnej (ciąża, przedemerytalny, urlop)
+□ Naruszenie przepisów o ochronie szczególnej: ciąża i urlopy z art. 177 KP, działacz związkowy
+  (art. 32 ustawy o ZZ); art. 39 i 41 KP zakazują tylko wypowiedzenia, nie dyscyplinarki
 
 OCHRONA PRACOWNIKA:
   → 21 dni od doręczenia na złożenie pozwu o przywrócenie do pracy lub odszkodowanie (art. 264 §2 KP)
@@ -394,7 +396,8 @@ WERYFIKUJ: ELI (RZĄD 1) → KP (tekst jednolity, aktualny rok)
 OCHRONA PRZED WYPOWIEDZENIEM (nie jest bezwzględna: art. 41 nie wyłącza rozwiązania bez
 wypowiedzenia; art. 177 § 1 i 186⁸ § 2 dopuszczają je z winy pracownika, przy ciąży i urlopach
 z art. 177 za zgodą organizacji związkowej; upadłość lub likwidacja — art. 41¹, 177 § 4, 186⁸ § 2):
-□ Ciąża i urlop macierzyński — art. 177 KP
+□ Ciąża, urlop macierzyński, uzupełniający macierzyński, ojcowski i rodzicielski (od złożenia wniosku,
+  najwcześniej w terminach z § 1¹) — art. 177 KP
 □ Urlop wychowawczy — art. 186⁸ KP
 □ Urlop wypoczynkowy — art. 41 KP
 □ Nieobecność usprawiedliwiona (choroba do określonego limitu) — art. 41 KP
@@ -424,7 +427,7 @@ PUŁAPKA PRACODAWCY: Wypowiedzenie pracownicy w ciąży = wadliwe, ale skuteczne
 □ Czy data rozwiązania jest korzystna dla pracownika? (porozumienie stron: zasiłek dla
   bezrobotnych dopiero po 90 dniach od rejestracji, chyba że zawarto je z powodu zmiany miejsca
   zamieszkania, upadłości, likwidacji lub zmniejszenia zatrudnienia z przyczyn dotyczących zakładu
-  pracy — wpisz tę przyczynę do porozumienia; art. 220 ustawy o rynku pracy, Dz.U. 2025 poz. 620)
+  pracy — wpisz tę przyczynę do porozumienia; art. 220 ustawy o rynku pracy, Dz.U. 2026 poz. 1575 t.j.)
 □ Czy wymieniono wszystkie roszczenia objęte porozumieniem?
 □ Czy zawarto klauzulę o referencjach / świadectwie pracy?
 □ Czy BRAK klauzuli o "braku wzajemnych roszczeń" lub jest ograniczona?
@@ -507,8 +510,9 @@ PRAWO DO SĄDU: Sąd Pracy może nakazać sprostowanie (art. 97 §2¹ KP)
    b) komputerowy — obejmujący aktywność na służbowych urządzeniach
       elektronicznych w zakresie: [przeglądarka służbowa / e-mail służbowy];
    c) GPS — obejmujący lokalizację służbowych pojazdów.
-2. Cel monitoringu: [bezpieczeństwo mienia / kontrola czasu pracy / ochrona
-   informacji poufnych].
+2. Cel monitoringu: wizyjnego — [bezpieczeństwo pracowników / ochrona mienia / kontrola
+   produkcji / zachowanie tajemnicy informacji] (art. 22² § 1 KP); pozostałego — [pełne
+   wykorzystanie czasu pracy / właściwe użytkowanie narzędzi pracy] (art. 22³ § 1 i 4 KP).
 3. Dane z monitoringu przechowywane są przez [3] miesiące, a następnie niszczone.
    Wyjątek: dane stanowiące dowód naruszenia — do czasu prawomocnego zakończenia
    postępowania.

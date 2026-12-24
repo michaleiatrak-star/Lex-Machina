@@ -12,6 +12,9 @@
 | adwokaci | `Dz.U. 2026 poz. 215 t.j.` | ✅ [VER] RZĄD 1 2026-09-10t — obwieszczenie MS z 12.02.2026, najnowszy t.j., **zero nowelizacji po nim** |
 | radcowie prawni | `Dz.U. 2026 poz. 118 t.j.` | ✅ [VER] RZĄD 1 2026-09-10t — obwieszczenie MS z 23.01.2026, najnowszy t.j., **zero nowelizacji po nim** |
 
+⚠️ Pełnomocnik **z urzędu**: koszty od Skarbu Państwa albo JST według odrębnych rozporządzeń —
+`Dz.U. 2026 poz. 87 t.j.` (adwokat), `Dz.U. 2026 poz. 136 t.j.` (radca prawny).
+
 ### Stawki od wartości przedmiotu sprawy (§ 2 obu rozporządzeń)
 
 ✅ [VER] RZĄD 1 2026-09-10v — odczyt treści obu aktów. **Tabele są identyczne

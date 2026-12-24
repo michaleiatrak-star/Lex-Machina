@@ -133,8 +133,7 @@ przedawnienia karalności, gdzie ukrywanie się sprawcy PRZED wszczęciem
 postępowania nie wstrzymuje biegu terminu z art. 101 (termin biegnie
 mimo ukrywania się — to częsty błąd w ocenie spraw, gdzie klient liczy,
 że "przeczeka" — ukrywanie się NIE zatrzymuje zegara przedawnienia
-karalności, chyba że doszło do zawieszenia postępowania z przyczyn
-faktycznych; art. 102 dot. tylko WSZCZĘCIA, nie zawieszenia z powodu
+karalności, także gdy postępowanie z tego powodu zawieszono; art. 102 dot. tylko WSZCZĘCIA, nie zawieszenia z powodu
 nieobecności sprawcy; art. 104 §1 zawiesza bieg tylko wtedy, gdy PRZEPIS
 USTAWY nie pozwala wszcząć lub prowadzić postępowania — patrz niżej).
 

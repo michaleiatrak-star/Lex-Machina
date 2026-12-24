@@ -246,8 +246,8 @@ PODSTAWA: PPSA (**Dz.U. 2026 poz. 143 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ K
 
 → Posiedzenia mogą odbywać się poza budynkiem sądowym gdy:
   "czynności sądowe muszą być wykonane w innym miejscu albo gdy
-   odbycie posiedzenia poza budynkiem przyczynia się znacznie do
-   zaoszczędzenia kosztów" — podstawa dla niewidomego do wniosku
+   odbycie posiedzenia poza budynkiem sądowym ułatwia przeprowadzenie sprawy
+   lub przyczynia się znacznie do zaoszczędzenia kosztów" (art. 94 § 1) — podstawa dla niewidomego do wniosku
 
 → Pełnomocnik z urzędu: PRAWO POMOCY (art. 243–246 PPSA), nie art. 117 KPC — wniosek na urzędowym
   formularzu (art. 252 § 2), z wykazaniem sytuacji majątkowej (art. 246 § 1)
@@ -286,11 +286,15 @@ SKUTEK PRAWNY:
 STAWKA DLA NIEWIDOMYCH (art. 26a ust. 1 i 1b ustawy o rehabilitacji, Dz.U. 2026 poz. 884):
   Podstawowa: znaczny 2 760 zł, umiarkowany 1 550 zł, lekki 575 zł/mies.
   Zwiększenie dla niewidomych: znaczny +1 380 zł, umiarkowany +1 035 zł, lekki +690 zł
-  Razem: znaczny 4 140 zł, umiarkowany 2 585 zł, lekki 1 265 zł/mies.
+  Razem: znaczny 4 140 zł, umiarkowany 2 585 zł, lekki 1 265 zł/mies. — kwoty MAKSYMALNE przy pełnym etacie: proporcjonalnie
+  do wymiaru czasu pracy (ust. 6), nie więcej niż 90 % faktycznych kosztów płacy, a u pracodawcy wykonującego działalność
+  gospodarczą 75 % (ust. 4)
   → web_search: "PFRON dofinansowanie wynagrodzenie niewidomy 2025 2026 kwota"
   → Weryfikuj: pfron.org.pl
 
-WARUNKI: pracownik niewidomy z orzeczonym stopniem znacznym, umiarkowanym lub lekkim
+WARUNKI: pracownik niewidomy z orzeczonym stopniem znacznym, umiarkowanym lub lekkim, ujęty w ewidencji PFRON;
+  pracodawca zatrudniający co najmniej 25 pracowników (w etatach) musi mieć wskaźnik zatrudnienia osób niepełnosprawnych co najmniej 6 %
+  (ust. 1a); nie przysługuje m.in. na pracownika ze stopniem umiarkowanym lub lekkim i ustalonym prawem do emerytury
 ```
 
 ### III.2 Ulgi i uprawnienia osoby niewidomej
@@ -359,7 +363,8 @@ WERYFIKUJ: pzn.org.pl/baza-wiedzy/ulgi-i-przywileje
    → Art. 13: żądanie dostosowań proceduralnych
    → Brak dostępności → wniosek i skarga z ustawy o zapewnianiu dostępności (art. 30 i 32);
      PRZEWLEKŁOŚĆ to odrębna skarga z ustawy z 17.06.2004 r. (Dz.U. 2023 poz. 1725), wnoszona
-     do sądu, przed którym toczy się postępowanie (art. 5)
+     do sądu, przed którym toczy się postępowanie (art. 5 ust. 2), a w postępowaniu przygotowawczym — do prokuratora,
+     który je prowadzi lub nadzoruje (art. 5 ust. 4)
 ```
 
 ---

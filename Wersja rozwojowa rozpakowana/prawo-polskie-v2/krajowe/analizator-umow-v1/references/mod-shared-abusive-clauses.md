@@ -119,15 +119,20 @@ Dyrektywa 2019/2161 z 27.11.2019 r.
 
 NOWE OBOWIĄZKI INFORMACYJNE (klauzule ryzyka):
   □ Obowiązek podania NAJNIŻSZEJ CENY z ostatnich 30 dni przed obniżką
+     → podstawa: art. 4 ust. 2 ustawy o informowaniu o cenach towarów i usług (Dz.U. 2023 poz. 168); towar w ofercie
+       krócej niż 30 dni i szybko psujący się: art. 4 ust. 3–4; dotyczy też reklamy z ceną (ust. 5)
      → brak informacji = klauzula wprowadzająca w błąd
   □ Zakaz FAŁSZYWYCH OPINII w marketplace: tylko od osób, które produktu używały lub go nabyły
   □ UJAWNIENIE PŁATNEGO PLASOWANIA wyników wyszukiwania
   □ Przejrzystość ALGORYTMÓW cenowych (dynamiczne ceny)
   □ Marketplace: ujawnienie czy sprzedawca jest przedsiębiorcą czy prywatną osobą
 
-SANKCJE (Omnibus — weryfikuj w ustawie o prawach konsumenta i PNPU):
+SANKCJE (Omnibus — weryfikuj w ustawie o prawach konsumenta, PNPU i ustawie o informowaniu o cenach):
+  → Najniższa cena z 30 dni: kara do 20 000 zł, a przy co najmniej 3 naruszeniach w 12 miesięcy do 40 000 zł;
+    decyzja wojewódzkiego inspektora Inspekcji Handlowej (art. 6 ustawy o informowaniu o cenach)
   → Kara dla przedsiębiorcy: do 10% obrotu z roku poprzedniego (art. 106 ustawy o ochronie konkurencji i konsumentów; Prezes UOKiK)
-  → Naruszenia unijne (ECCP): do 4% rocznego obrotu UE
+  → Naruszenia unijne (CPC): dyrektywa wymaga, by maksymalna grzywna wynosiła CO NAJMNIEJ 4% rocznego obrotu w państwach,
+    których dotyczy naruszenie; w Polsce stosuje się pułap 10% z wiersza wyżej
   → Weryfikuj aktualne kwoty: web_search "Omnibus kara UOKiK 2024 2025 ustawa"
 
 KLAUZULE SZCZEGÓLNEGO RYZYKA (Omnibus × KC):
@@ -163,6 +168,8 @@ KLAUZULE SZCZEGÓLNEGO RYZYKA (Omnibus × KC):
         rażące naruszenie interesów konsumenta) — a gdy umowa
         na CZAS OZNACZONY przedłuża się, o ile konsument nie złoży sprzeciwu
         w rażąco krótkim terminie — WPROST art. 385³ pkt 18 KC
+    (2a) INFORMACJA PRZED UMOWĄ NA ODLEGŁOŚĆ LUB POZA LOKALEM: art. 12 ust. 1 pkt 16 u.p.k. —
+        sposób i przesłanki wypowiedzenia umowy, która ma ulegać automatycznemu przedłużeniu
     (3) ⭐ PRAWO TELEKOMUNIKACYJNE — SPECYFICZNY, WĘŻSZY, ALE
         NAJMOCNIEJSZY reżim DLA USŁUG TELEKOMUNIKACYJNYCH: automatyczne
         przedłużenie jest dopuszczalne, ale abonent może wtedy wypowiedzieć
@@ -199,7 +206,8 @@ Rozporządzenie (UE) 2022/2065 z 19.10.2022
 
 DOTYCZY REGULAMINÓW I UMÓW:
   PLATFORMY POŚREDNIE (hosting, marketplace, sieci społecznościowe):
-  □ Warunki korzystania MUSZĄ być czytelne, jasne, dostępne dla nieletnich
+  □ Warunki korzystania MUSZĄ być jasne i zrozumiałe (art. 14 ust. 1 DSA); wyjaśnienie zrozumiałe dla małoletnich — gdy
+    usługa jest skierowana przede wszystkim do nich lub korzystają z niej głównie oni (ust. 3)
   □ OBOWIĄZEK UZASADNIENIA moderacji treści — klauzule "według uznania" → ryzyko
   □ System skarg i środków odwoławczych (art. 17–20 DSA) → brak = naruszenie
   □ Przejrzystość reklam: zakaz targetowania na nieletnych, zakaz profilowania danych wrażliwych
@@ -240,7 +248,7 @@ KLAUZULE KONTRAKTOWE RYZYKA (kto zawiera umowę z gatekeeperem):
 KLAUZULE DO SPRAWDZENIA W UMOWACH Z PLATFORMAMI:
   ⚠️ "Obowiązujesz się oferować nas cenę nie niższą niż u innych dostawców" → DMA zakazane
   ⚠️ "Używasz wyłącznie naszych usług płatniczych" → art. 5(7) DMA
-  ⚠️ "Zakaz pobierania własnych danych po zakończeniu umowy" → art. 6(9) DMA
+  ⚠️ "Zakaz pobierania własnych danych po zakończeniu umowy" → art. 6(9) DMA (użytkownik końcowy), art. 6(10) (użytkownik biznesowy)
 
 Gatekeeperzy wyznaczeni (weryfikuj aktualną listę):
   → web_search: "DMA gatekeeper designated companies 2025 2026 list"

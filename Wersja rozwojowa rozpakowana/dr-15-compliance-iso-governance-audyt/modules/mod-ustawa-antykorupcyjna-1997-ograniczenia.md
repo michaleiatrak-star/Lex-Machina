@@ -41,7 +41,11 @@ katalog w ustawie o wynagrodzeniu, nie zakładaj z pamięci).
 KATEGORIE ROZSZERZONE (art. 2): m.in. pracownicy urzędów państwowych
 na stanowiskach kierowniczych (dyrektor generalny, dyrektor departamentu
 i zastępca, naczelnik wydziału — w urzędach centralnych; analogiczne
-stanowiska w urzędach terenowych), pracownicy samorządowi na
+stanowiska w urzędach terenowych), a niezależnie od stanowiska: członkowie
+korpusu służby cywilnej w urzędzie ministra finansów i w KAS (pkt 2a, 2b),
+pracownicy NIK nadzorujący lub wykonujący kontrole (pkt 3), osoby
+wydające decyzje w imieniu wójta, starosty lub marszałka (pkt 6–6b),
+pracownicy samorządowi na
 stanowiskach kierowniczych, wójtowie i członkowie zarządów powiatów i
 województw, osoby zarządzające i członkowie organów zarządzających
 komunalnymi osobami prawnymi (pkt 6–6b), prezesi, wiceprezesi i
@@ -71,7 +75,8 @@ przykładowy, sprawdź pełną listę w ustawie):
   z innymi osobami**, zarządzać taką działalnością lub być
   pełnomocnikiem/przedstawicielem w jej prowadzeniu (wyjątek: działalność
   wytwórcza w rolnictwie — produkcja roślinna/zwierzęca, gospodarstwo
-  rodzinne),
+  rodzinne — oraz funkcja członka zarządu na podstawie umowy o świadczenie
+  usług zarządzania z ustawy z 9.06.2016 r.),
 - być członkiem zarządów, rad nadzorczych spółdzielni (z wyjątkiem rad
   nadzorczych spółdzielni mieszkaniowych),
 - być członkiem zarządów fundacji prowadzących działalność gospodarczą,
@@ -91,13 +96,13 @@ Wybór lub powołanie do władz wbrew art. 4 i 7 jest z mocy prawa NIEWAŻNE (ar
 ## 4. OŚWIADCZENIA MAJĄTKOWE I ROCZNY ZAKAZ ZATRUDNIENIA
 
 - Osoby z art. 1 oraz art. 2 pkt 1–2a, 3–5, 6d i 7–11 składają **oświadczenia o swoim stanie
-  majątkowym** (art. 10; samorządowcy z pkt 6–6c — na podstawie ustaw samorządowych) — organ odbierający oświadczenie dokonuje analizy
+  majątkowym** (art. 10; przed objęciem stanowiska, co roku do 31 marca i w dniu opuszczenia stanowiska, ust. 4; samorządowcy z pkt 6–6c — na podstawie ustaw samorządowych) — organ odbierający oświadczenie dokonuje analizy
   danych i może porównać treść z oświadczeniami złożonymi wcześniej.
 - Nieprawda w oświadczeniu — PW do 5 lat (art. 14; wypadek mniejszej wagi — do roku).
 - **Roczny zakaz zatrudnienia** (art. 7; tylko osoby z art. 1 oraz art. 2 pkt 1–3 i 6–6c) — przez ROK od zaprzestania funkcji u przedsiębiorcy,
   wobec którego osoba brała udział w rozstrzygnięciu indywidualnym; nie dotyczy wymiaru
   podatków i opłat lokalnych (poza ulgami i zwolnieniami). Zgodę na wcześniejsze zatrudnienie
-  może dać komisja przy Prezesie RM (decyzja w 30 dni).
+  może dać komisja przy Prezesie RM (decyzja w 30 dni) — nie dotyczy osób z art. 8 ust. 3 i 4 (art. 7 ust. 7).
 
 ---
 
@@ -110,7 +115,9 @@ NIE KARNY:
 ART. 5 — wg grupy: pracownicy urzędów itd. → odpowiedzialność dyscyplinarna lub rozwiązanie
 bez wypowiedzenia z winy pracownika; prezesi/członkowie SKO i in. → odwołanie; wójt
 (burmistrz, prezydent) → WYGAŚNIĘCIE MANDATU; pozostali samorządowi → odwołanie albo
-rozwiązanie umowy w miesiąc od informacji.
+rozwiązanie umowy w miesiąc od informacji. Członek zarządu województwa, powiatu lub związku
+metropolitalnego ma 3 miesiące od wyboru na usunięcie wcześniejszej kolizji; odwołanie dopiero
+potem, w miesiąc (ust. 4–5).
 
 PRZEPISY KARNE: art. 14 — fałszywe oświadczenie (PRZESTĘPSTWO, do 5 lat);
 art. 15 — zatrudnienie wbrew art. 7 → areszt albo grzywna (dotyczy ZATRUDNIAJĄCEGO).

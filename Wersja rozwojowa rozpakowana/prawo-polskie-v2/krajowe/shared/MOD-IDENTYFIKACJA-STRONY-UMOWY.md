@@ -250,7 +250,7 @@ KLASYFIKACJA BŁĘDÓW PESEL → ANOMALIE MOD-DOKUMENT-ANOMALIE
   ERR-CK (błąd sumy kontrolnej) → ANOMALIA KLASA III
     → PESEL statystycznie nie może być przypadkowo błędny na P11
     → Wniosek: przepisanie z błędem lub podanie nieprawidłowego PESEL
-    → Rozważ wniosek o ustalenie numeru PESEL pozwanego przez sąd (art. 208¹ KPC)
+    → Numer PESEL pozwanego (osoby fizycznej) ustala sąd z urzędu (art. 208¹ KPC); podaj mu dane, które to umożliwią
 
   ERR-F (błąd formatu) → ANOMALIA KLASA I
     → Braki cyfr, spacje, litery = błąd maszynowy/edycyjny
@@ -320,8 +320,8 @@ python3 shared/tools/adapter_krs_vat.py krs {numer_KRS}
 python3 shared/tools/adapter_krs_vat.py wl {NIP} --data {data_dokumentu_lub_transakcji}
 ```
 
-- **FOUND, zgodne z dokumentem** → dodaj do karty ISU-1 wiersz `E09 |
-  Rejestr (KRS/WL) | zgodny | A/B` i podnieś pewność elementów E01-E03 dla
+- **FOUND, zgodne z dokumentem** → dodaj do karty ISU-1 wiersz `Rejestr |
+  KRS albo wykaz podatników VAT | zgodny | A/B` i podnieś pewność elementów E01-E03 dla
   wskazanego podmiotu — nie zmienia to progu 60% z ISU-2, tylko wzmacnia
   ocenę, którego elementu dotyczy REGUŁA-BŁĄD-PISARSKI (ISU-3).
 - **FOUND, NIEZGODNE z dokumentem** (np. NIP z dokumentu istnieje w

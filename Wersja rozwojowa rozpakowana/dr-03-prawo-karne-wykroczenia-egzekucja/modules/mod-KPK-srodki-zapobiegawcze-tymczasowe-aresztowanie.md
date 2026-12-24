@@ -62,8 +62,9 @@ zapobieżenia nowemu ciężkiemu przestępstwu.
 
 - Prokurator niezwłocznie udostępnia podejrzanemu i obrońcy część akt
   zawierającą treść dowodów **dołączonych do wniosku** o zastosowanie albo
-  przedłużenie TA. Wyjątek dotyczy zeznań świadka, którego danych nie
-  ujawnia się na podstawie art. 184 § 1 KPK (art. 250 § 2b).
+  przedłużenie TA. Wyjątek: przy uzasadnionej obawie niebezpieczeństwa dla
+  życia, zdrowia albo wolności świadka lub osoby dla niego najbliższej prokurator
+  dołącza dowody z jego zeznań w wyodrębnionym zbiorze (art. 250 § 2b).
 - Podstawę orzeczenia o zastosowaniu albo przedłużeniu TA mogą stanowić
   ustalenia oparte na dowodach jawnych dla oskarżonego i obrońcy, z
   wyjątkiem dowodów z art. 250 § 2b (art. 249a § 1).
@@ -128,7 +129,8 @@ zastosowaniu TA”, jeżeli sąd w rzeczywistości odmówił zastosowania środk
 - Art. 252 § 3: sąd rozpoznaje zażalenie dotyczące TA nie później niż w
   ciągu 7 dni od przekazania go wraz z niezbędnymi aktami.
 - Art. 254: oskarżony może w każdym czasie żądać uchylenia lub zmiany
-  środka; rozstrzygnięcie w ciągu 3 dni (§ 1); nowe okoliczności należy
+  środka; rozstrzyga najpóźniej w ciągu 3 dni prokurator, a po wniesieniu aktu
+  oskarżenia sąd (§ 1); nowe okoliczności należy
   udokumentować. Zażalenie na rozstrzygnięcie wniosku TYLKO, gdy wniosek
   złożono po co najmniej 3 miesiącach od postanowienia w przedmiocie środka
   (§ 2); na postanowienie sądu rozpoznaje je ten sam sąd w składzie trzech

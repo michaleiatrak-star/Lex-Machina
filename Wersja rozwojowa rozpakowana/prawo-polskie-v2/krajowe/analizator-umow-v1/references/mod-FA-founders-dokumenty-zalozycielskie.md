@@ -96,9 +96,12 @@ umieszczać w jawnym dokumencie złożonym do KRS).
    □ okres vestingu (typowo 4 lata) + cliff (typowo 1 rok)?
    □ harmonogram: liniowy / milestone-based / mieszany?
    □ REVERSE VESTING: co się dzieje z NIEnabytymi udziałami przy odejściu
-     foundera przed końcem vestingu — odkupienie przez spółkę/pozostałych
-     wspólników po jakiej cenie (nominalna? rynkowa?)? Zbycie udziałów sp. z o.o.
-     wymaga podpisów notarialnie poświadczonych (art. 180 §1 KSH)
+     foundera przed końcem vestingu — odkupienie przez pozostałych wspólników
+     po jakiej cenie (nominalna? rynkowa?)? UWAGA: spółka z o.o. co do zasady NIE może nabywać
+     własnych udziałów; dopuszczalne jest m.in. nabycie w celu umorzenia (art. 200 §1 KSH);
+     S.A. i PSA — tylko w wypadkach z art. 362 i art. 300⁴⁷ KSH. Zbycie udziałów sp. z o.o.
+     wymaga podpisów notarialnie poświadczonych (art. 180 §1 KSH), a w spółce z wzorca S24
+     możliwe jest także na wzorcu w systemie (art. 180 §2 KSH)
    □ GOOD LEAVER / BAD LEAVER: czy rozróżniono powody odejścia (np. choroba
      vs naruszenie umowy) i różne konsekwencje dla każdego?
 
@@ -295,8 +298,10 @@ sp. z o.o., art. 304 KSH dla S.A., odpowiednio dla PSA/S.K.A.):
 □ wysokość kapitału zakładowego (sp. z o.o.: min. 5 000 zł; S.A.:
   min. 100 000 zł; S.K.A.: min. 50 000 zł — art. 126 §2 KSH); PSA: kapitał akcyjny
   min. 1 zł, jego wysokości nie określa się w umowie (art. 300³ §1–2 KSH)
-□ sp. z o.o.: liczba i wartość nominalna udziałów objętych przez każdego wspólnika;
-  S.A./S.K.A.: wartość nominalna i liczba akcji (art. 304 §1 pkt 5 KSH); PSA: akcje
+□ sp. z o.o.: czy wspólnik może mieć więcej niż jeden udział (art. 157 §1 pkt 4 KSH) oraz liczba
+  i wartość nominalna udziałów objętych przez każdego wspólnika;
+  S.A./S.K.A.: wartość nominalna i liczba akcji (art. 304 §1 pkt 5, art. 130 pkt 5 KSH), a w S.A. także
+  kwota wpłacona przed zarejestrowaniem, założyciele oraz liczba członków zarządu i RN (art. 304 §1 pkt 4, 7 i 8 KSH); PSA: akcje
   NIE mają wartości nominalnej (art. 300² §3 KSH)
 □ czas trwania spółki (jeśli określony)
 □ organy spółki — system dualistyczny (zarząd + RN) vs MONISTYCZNY
@@ -344,7 +349,7 @@ REGULAMIN RADY NADZORCZEJ / RADY DYREKTORÓW:
   progów — weryfikuj art. 213 KSH)
 □ S.A.: RN OBLIGATORYJNA (art. 381 i n. KSH)
 □ S.K.A.: RN obligatoryjna przy >25 akcjonariuszach (weryfikuj art. 142 KSH)
-□ PSA — WYBÓR SYSTEMU w statucie:
+□ PSA — WYBÓR SYSTEMU w umowie spółki (PSA nie ma statutu):
   - ZARZĄD, a RN tylko gdy przewiduje ją umowa spółki (art. 300⁵² §1–2 KSH)
   - MONISTYCZNY: rada dyrektorów łącząca funkcje zarządcze i nadzorcze
     (art. 300⁷³ i n. KSH) — regulamin rady dyrektorów określa podział
@@ -381,7 +386,8 @@ sprawdź DODATKOWO:
 
 □ FORMA: czy zastosowano wymaganą formę (akt notarialny / pisemna /
   S24-wzorzec) dla DANEJ formy spółki — niezgodność formy = nieważność
-  (art. 73 KC w zw. z przepisami szczególnymi KSH)
+  (art. 73 KC w zw. z przepisami szczególnymi KSH); po wpisie spółki kapitałowej do rejestru
+  braki umowy prowadzą najwyżej do rozwiązania spółki przez sąd, w wypadkach i terminie z art. 21 KSH
 □ SPÓJNOŚĆ MIĘDZY DOKUMENTAMI: jeśli istnieje więcej niż jeden dokument
   (umowa spółki + founders' agreement + regulaminy) — czy są SPÓJNE
   (brak postanowień wzajemnie sprzecznych)? W razie kolizji który ma

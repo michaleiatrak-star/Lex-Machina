@@ -220,8 +220,8 @@ Fikcyjna reprezentacja może ZBIEGAĆ SIĘ z odpowiedzialnością karną, gdy:
   ZAKAZU prowadzenia działalności/pełnienia funkcji orzeczonego przez
   sąd (np. zakaz z art. 41 §1 KK lub art. 373-374 Prawa upadłościowego)
   → możliwe naruszenie art. 244 KK (niezastosowanie się do orzeczonego
-  środka karnego) — ⚠️ NIE zweryfikowano wprost w tej sesji, sprawdź
-  przy konkretnej sprawie, gdzie słup jest używany WŁAŚNIE do obejścia
+  przez sąd zakazu m.in. zajmowania stanowiska lub prowadzenia działalności),
+  gdy słup jest używany WŁAŚNIE do obejścia
   zakazu orzeczonego wobec realnego decydenta
 ```
 

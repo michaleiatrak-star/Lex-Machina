@@ -99,8 +99,9 @@ Definicja: Roczny plan dochodów i wydatków oraz przychodów i rozchodów jedno
   uchwalany przez organ stanowiący JST (radę gminy/powiatu/sejmik województwa).
 Podstawa: art. 211 ustawy o finansach publicznych (**Dz.U. 2026 poz. 1447 t.j.** ✅ [VER] RZĄD 1 ELI 2026-11-11 (obwieszczenie 2.10.2026, stan na 27.09.2026; obejmuje m.in. 2025/1846, 2026/426, 635, 680, 912))
 Reguła: Budżet JST jest częścią uchwały budżetowej (art. 211 ust. 5 UFP), odrębnej od Wieloletniej
-  Prognozy Finansowej (WPF); wartości w obu muszą być zgodne (art. 229 UFP) —
-  wydatki majątkowe wymagają pokrycia w WPF co najmniej przez okres realizacji.
+  Prognozy Finansowej (WPF); wartości w obu powinny być zgodne co najmniej w zakresie wyniku budżetu,
+  przychodów i rozchodów oraz długu (art. 229 UFP); wydatki na przedsięwzięcia z WPF uchwała budżetowa określa
+  w wysokości umożliwiającej ich terminowe zakończenie (art. 231 ust. 2).
 ```
 
 ### BAS-023 / BAS-096 — Dług Skarbu Państwa
@@ -131,8 +132,8 @@ Weryfikacja: ustawa o finansach publicznych art. 226–232 (**Dz.U. 2026 poz. 14
 Definicja: Instrument wieloletniego planowania finansowego JST,
   uchwalany na co najmniej 4 lata, obejmujący dochody, wydatki i zadania inwestycyjne.
 Podstawa: art. 226–232 ustawy o finansach publicznych
-Reguła: WPF jest wiążąca dla budżetu JST w zakresie wydatków majątkowych —
-  projekt budżetu musi być spójny z WPF. Zmian w WPF dokonuje zarząd JST, a zmiany limitów
+Reguła: WPF i budżet JST powinny być zgodne co najmniej w zakresie wyniku budżetu, przychodów i rozchodów
+  oraz długu (art. 229); wydatki na przedsięwzięcia z WPF ujmuje się w kwocie pozwalającej je terminowo zakończyć (art. 231 ust. 2). Zmian w WPF dokonuje zarząd JST, a zmiany limitów
   zobowiązań i kwot wydatków na przedsięwzięcia — organ stanowiący lub zarząd z jego upoważnienia (art. 232 ust. 1–2).
 ```
 
@@ -161,7 +162,8 @@ Reguła: Mierniki mają wartość bazową i docelową; są podstawą ewaluacji p
 ### BAS-059 — Klasyfikacja budżetowa
 ```
 Weryfikacja: rozp. MF ws. szczegółowej klasyfikacji dochodów, wydatków
-  (od 2026 r.: rozp. z 20.04.2026, Dz.U. 2026 poz. 582; wcześniejsze rozp. z 2.03.2010, Dz.U. 2010 poz. 207, uchylone)
+  (rozp. z 20.04.2026, Dz.U. 2026 poz. 582 — pierwszy raz do planowania budżetów na 2027 r., § 4; do sprawozdań
+  z wykonania budżetów za 2026 r. — przepisy dotychczasowe, § 5: rozp. z 2.03.2010, Dz.U. 2010 poz. 207, t.j. 2022 poz. 513 ze zm.)
 Definicja: System systematyzowania dochodów i wydatków budżetowych według działów,
   rozdziałów i paragrafów, określony rozporządzeniem ministra finansów.
 Podstawa: rozporządzenie MF ws. szczegółowej klasyfikacji dochodów, wydatków,
@@ -182,7 +184,7 @@ Podstawa: art. 126 TFUE + rozporządzenie 1467/97 (Pakt Stabilności i Wzrostu)
 Reguła: EDP → Komisja sporządza sprawozdanie i opinię → Rada na wniosek Komisji stwierdza nadmierny deficyt (art. 126
   ust. 6; samo przekroczenie progu nie wystarcza — wyjątki w ust. 2) i wydaje zalecenia (ust. 7) →
   sankcje finansowe możliwe przy niewykonaniu. Polska była objęta EDP 2009–2015 i została nią objęta
-  ponownie w lipcu 2024 r.
+  ponownie w lipcu 2024 r.; po ocenie Komisji z 3.06.2026 procedura wobec Polski jest zawieszona (nie zakończona)
   ⚠️ Weryfikuj aktualny status: web_search "Polska procedura nadmiernego deficytu 2025 2026 EDP"
 ```
 
@@ -235,7 +237,7 @@ KATALOG (gmina): udziały w PIT/CIT, podatek od nieruchomości, podatek rolny,
   leśny, transportowy, karta podatkowa, opłaty lokalne, dochody z majątku
 Reguła: Dochody własne + subwencja + dotacje celowe = trzy filary finansowania JST.
   Im wyższy udział dochodów własnych, tym większa samodzielność finansowa JST.
-  NSA: gmina nie może zrzec się dochodów własnych wynikających z ustaw.
+  Teza o NSA (gmina nie może zrzec się dochodów własnych z ustaw) — bez sygnatury, nie cytuj bez wyszukania orzeczenia.
 ```
 
 ### BAS-086 / BAS-087 — Dochody bieżące i majątkowe JST
@@ -301,7 +303,7 @@ Podstawa: ustawa o poręczeniach i gwarancjach udzielanych przez SP
 ```
 Weryfikacja: ustawa z 13.06.2003 r. o zatrudnieniu socjalnym art. 2 pkt 1a
   (**Dz.U. 2025 poz. 1718 t.j.** ✅ [VER] RZĄD 1 2026-09-10n — weryfikuj aktualne Dz.U.)
-  + nowelizacja 2024 (Sejm X kad.) — podniesienie świadczenia integracyjnego do 120%
+  + nowelizacja z 13.01.2022 (Dz.U. 2022 poz. 218, Sejm IX kad.) — świadczenie integracyjne 120%, z mocą od 1.01.2022
 
 Definicja ustawowa (art. 2 pkt 1a):
   "Absolwent CIS = osoba, która przez okres nie krótszy niż 6 miesięcy
@@ -314,7 +316,7 @@ Skutki prawne statusu absolwenta CIS:
   → Może założyć spółdzielnię socjalną z innymi absolwentami CIS/KIS
   → Po upływie 6 miesięcy — status absolwenta wygasa
 
-Zmiana 2024: likwidacja przesłanki ubóstwa przy kierowaniu do CIS;
+Zmiana z 2022 r. (Dz.U. 2022 poz. 218, w mocy od 15.02.2022), m.in.:
   świadczenie integracyjne: 120% zasiłku dla bezrobotnych (było 100%)
   Skrócenie okresu zatrudnienia wspieranego: z 12 do 6 miesięcy
 ```
@@ -367,8 +369,9 @@ Weryfikacja: ustawa z 15.06.2012 r. o skutkach powierzania wykonywania pracy
 
 Definicja: Powierzenie cudzoziemcowi wykonywania pracy bez wymaganego:
   a) tytułu pobytowego uprawniającego do wykonywania pracy, LUB
-  b) zezwolenia na pracę / oświadczenia o powierzeniu pracy, LUB
-  c) przy pracy niezgodnej z warunkami zezwolenia
+  b) zezwolenia na pracę / oświadczenia o powierzeniu pracy (gdy są wymagane), LUB
+  c) przy pracy niezgodnej z warunkami zezwolenia lub oświadczenia, także zezwolenia na pobyt czasowy (chyba że przepis dopuszcza zmianę), LUB
+  d) bez zawarcia umowy w formie PISEMNEJ (wyjątek: funkcje z art. 6 ust. 1 pkt 2, np. członek zarządu, prokurent)
 
 Sankcje dla pracodawcy:
   → Grzywna od 3 000 zł do 50 000 zł, nie mniej niż 3 000 zł za KAŻDEGO cudzoziemca (art. 84 ust. 1 i 13 ustawy o warunkach dopuszczalności powierzania
@@ -378,11 +381,13 @@ Sankcje dla pracodawcy:
   → Po skazaniu za te przestępstwa sąd MOŻE orzec zakaz dostępu do środków z art. 5 ust. 3 pkt 1 i 4 UFP (1–5 lat) i zwrot równowartości
     środków z 12 miesięcy przed wyrokiem (art. 12 ustawy z 2012 r.)
   → Solidarnie za zaległe wynagrodzenie odpowiadają główny wykonawca i pośredniczący podwykonawcy, jeżeli wiedzieli
-    o powierzeniu pracy cudzoziemcowi bez dokumentu pobytowego (art. 7 ustawy z 2012 r.)
+    o powierzeniu pracy cudzoziemcowi bez dokumentu pobytowego, a podmiot powierzający jest niewypłacalny, egzekucja przeciw niemu
+    jest bezskuteczna lub przemawia za tym szczególnie ważny interes cudzoziemca; zwalnia należyta staranność z art. 6 ust. 2
+    (art. 7 ustawy z 2012 r.)
 
 Reguła: "Nielegalna praca" cudzoziemca ≠ "nielegalne zatrudnienie" z BAS-002
-  (to drugie: art. 2 pkt 14 ustawy o rynku pracy i służbach zatrudnienia — brak pisemnej umowy lub zgłoszenia do ZUS).
-  Dwie odrębne podstawy prawne.
+  (to drugie: art. 2 pkt 14 ustawy o rynku pracy i służbach zatrudnienia — brak pisemnego potwierdzenia umowy lub zgłoszenia do ZUS).
+  Dwie odrębne podstawy prawne; wobec cudzoziemca brak umowy pisemnej narusza też ustawę z 20.03.2025 r. o powierzaniu pracy (lit. d wyżej).
 ```
 
 ### BAS-125 — CRU JSFP — Centralny Rejestr Umów

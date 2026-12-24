@@ -12,7 +12,7 @@
 ## §1 REGULAMIN ŚWIADCZENIA USŁUG DROGĄ ELEKTRONICZNĄ (art. 8 u.ś.u.d.e.)
 
 **Podstawa:** art. 8 ustawy z 18.07.2002 r. o świadczeniu usług drogą elektroniczną
-(t.j. Dz.U. 2024 poz. 1513) [VER: isap/arslege, zob. R1 przy użyciu].
+(t.j. Dz.U. 2024 poz. 1513, zm. Dz.U. 2026 poz. 1296 — art. 8 bez zmian) [VER: isap/arslege, zob. R1 przy użyciu].
 
 **Essentialia minimalne (art. 8 ust. 3):**
 1. rodzaje i zakres usług świadczonych drogą elektroniczną;
@@ -129,7 +129,8 @@ nieskuteczne dla tej czynności, niezależnie od intencji stron. Ustal w wywiadz
    sformułowań blankietowych typu „wszelkie sprawy” przy pełnomocnictwie
    rodzajowym — to zaciera granicę z ogólnym i bywa kwestionowane);
 4. ewentualne umocowanie do udzielania dalszych pełnomocnictw (substytucja) —
-   wymaga wyraźnego zapisu, nie domniemywa się;
+   musi wynikać z treści pełnomocnictwa, ustawy lub stosunku podstawowego (art. 106 KC); bez zapisu nie zakładaj go,
+   a gdy klient substytucji nie chce, wyłącz ją wprost;
 5. czas trwania / warunek wygaśnięcia — jeśli inny niż ustawowy (śmierć
    mocodawcy/pełnomocnika, odwołanie — art. 101 § 2 KC), zapisz to wprost, bo
    ograniczenie musi wynikać z treści stosunku prawnego będącego podstawą

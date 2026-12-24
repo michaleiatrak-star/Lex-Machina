@@ -20,9 +20,9 @@ source_policy: "RZĄD 1 only"
 
 | Przepis | Treść | Kwalifikator |
 |---|---|---|
-| art. 8 | oddanie innej osoby w stan niewolnictwa albo handel niewolnikami — pozbawienie wolności na czas nie krótszy od lat 3 | samodzielny typ czynu zabronionego poza KK: kwalifikacja „art. 8 ustawy — Przepisy wprowadzające Kodeks karny”; zbieg z przepisami KK o handlu ludźmi — ustal przepis w t.j. KK w brzmieniu na dzień czynu |
+| art. 8 | oddanie osoby w stan niewolnictwa, utrzymywanie jej w tym stanie albo handel niewolnikami — pozbawienie wolności od lat 3 do 20 (od 1.10.2023, Dz.U. 2022 poz. 2600 art. 11; wcześniej na czas nie krótszy od lat 3, bez „utrzymywania”) | samodzielny typ czynu zabronionego poza KK: kwalifikacja „art. 8 ustawy — Przepisy wprowadzające Kodeks karny”; zbieg z przepisami KK o handlu ludźmi — ustal przepis w t.j. KK w brzmieniu na dzień czynu |
 | art. 9 | bieg przedawnienia umyślnych przestępstw przeciwko życiu, zdrowiu, wolności lub wymiarowi sprawiedliwości, zagrożonych karą powyżej 3 lat, popełnionych przez funkcjonariuszy publicznych w latach 1944–1989 w związku z funkcją — od 1.01.1990; bez art. 4 § 1 KK | przestępstwa funkcjonariuszy z lat 1944–1989 |
-| art. 11 | grzywny z ustaw szczególnych wymierza się według zasad KK, chyba że ustawa określa grzywnę KWOTOWO (§ 2) | ustawy pozakodeksowe |
+| art. 11 | grzywny z ustaw szczególnych wymierza się według zasad KK, chyba że ustawa określa grzywnę KWOTOWO (§ 2) — wtedy z uwzględnieniem dochodów, warunków osobistych, stosunków majątkowych i możliwości zarobkowych (§ 3), a brak dolnej granicy = 100 zł (§ 4) | ustawy pozakodeksowe |
 | art. 12 | odesłania do uchylonego KK z 1969 r. = przepisy KK z 1997 r. | wykładnia odesłań |
 | art. 13–14 | kara śmierci w utrzymanych przepisach i niewykonanych wyrokach → dożywotnie pozbawienie wolności | historyczne |
 | art. 15 | do czynów sprzed wejścia w życie KK przepisy KK o przedawnieniu i zatarciu skazania, chyba że przedawnienie już upłynęło | intertemporalne |

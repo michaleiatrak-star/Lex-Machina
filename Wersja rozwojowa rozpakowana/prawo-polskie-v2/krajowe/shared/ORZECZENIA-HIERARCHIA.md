@@ -11,7 +11,7 @@ Nie wolno tworzyć sygnatur ani cytatów z pamięci. Każde orzeczenie musi być
 | uchwała SN w składzie 7 sędziów / zasada prawna | bardzo wysoka |
 | uchwała SN | wysoka |
 | wyrok SN | wysoka |
-| wyrok NSA / uchwała NSA | wysoka w sprawach administracyjnych |
+| wyrok NSA / uchwała NSA | wysoka w sprawach administracyjnych; uchwała wiąże składy ogólnie, dopóki nowa uchwała jej nie zmieni (art. 269 § 1 PPSA) |
 | wyrok SA / WSA | średnia-wysoka |
 | wyrok SO | średnia |
 | wyrok SR | pomocnicza |

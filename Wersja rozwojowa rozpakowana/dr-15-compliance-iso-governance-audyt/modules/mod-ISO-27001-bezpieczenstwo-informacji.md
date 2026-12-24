@@ -130,7 +130,8 @@ Wykrycie incydentu → Klasyfikacja (czy incydent poważny wg KSC?) →
   art. 11 KSC (art. 8i KSC; mod-DORA-compliance-sektor-finansowy) →
 → [incydent poważny] art. 11 ust. 1 KSC w brzmieniu nowelizacji Dz.U. 2026 poz. 252
   (ELI 2026-12-03), do właściwego CSIRT MON / NASK / GOV — a do CSIRT sektorowego od dnia
-  następującego po komunikacie o jego zdolności operacyjnej (art. 44 ustawy 2026/252):
+  następującego po komunikacie o jego zdolności operacyjnej (art. 44 ustawy 2026/252); gdy zespół sektorowy
+  powołano przed 2025 r. — od razu do CSIRT sektorowego (art. 44 ust. 3):
     pkt 4  — WCZESNE OSTRZEŻENIE: niezwłocznie, najpóźniej w 24 h od wykrycia
     pkt 4a — ZGŁOSZENIE incydentu poważnego: niezwłocznie, najpóźniej w 72 h od wykrycia
     pkt 4b — sprawozdanie okresowe na wniosek CSIRT sektorowego
@@ -174,7 +175,7 @@ Sprawdź:
 - wersję certyfikatu (2013 po 31.10.2025 nieważny),
 - czy incydent bezpieczeństwa dotknął dane osobowe (równoległy obowiązek RODO),
 - właściwy CSIRT dla danego podmiotu (GOV / MON / NASK; CSIRT sektorowy po komunikacie o jego
-  zdolności operacyjnej — art. 44 ustawy 2026/252),
+  zdolności operacyjnej, a gdy zespół sektorowy powołano przed 2025 r. — od razu; art. 44 ustawy 2026/252),
 - nakładanie DORA (sektor finansowy) — DORA zastępuje przepisy KSC o SZBI i zgłaszaniu poważnych incydentów
   (art. 8i KSC, art. 1 ust. 2 DORA); nie wybiera się reżimu surowszego,
 - zakres ISMS — czy obejmuje procesy i systemy dotknięte sprawą.
@@ -193,7 +194,7 @@ Sprawdź:
 
 | Zarzut | Kontrargument |
 |---|---|
-| Certyfikat ISO 27001 nie zwalnia z KSC | Prawidłowe — ISO 27001 jest akceptowaną metodą wykazania zgodności, nie zwolnieniem |
+| Certyfikat ISO 27001 nie zwalnia z KSC | Prawidłowe — certyfikat jest tylko dowodem pomocniczym, KSC nie wiąże z nim domniemania zgodności; wykazać SZBI według art. 8 KSC, a podmiot kluczowy także audyt co najmniej raz na 3 lata (art. 15 ust. 1; pierwszy w 24 miesiące od wejścia w życie ustawy 2026/252, art. 33 ust. 2) |
 | ISMS papierowy — brak wdrożenia | Wykazać audyty wewnętrzne, obsłużone incydenty, testy BCP |
 | Opóźnione zgłoszenie incydentu do CSIRT | Termin 24 h / 72 h biegnie od WYKRYCIA incydentu poważnego (art. 11 ust. 1 pkt 4–4a KSC), nie od klasyfikacji; wykazać chwilę wykrycia i przyczyny zwłoki |
 | Brak testów BCP/DRP | Przeprowadzić natychmiast; wykazać harmonogram i historię testów |

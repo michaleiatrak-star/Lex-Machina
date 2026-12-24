@@ -16,7 +16,7 @@ source_policy: "RZĄD 1 ELI / tekst ujednolicony"
 ## 1. Baza
 
 **Kodeks wykroczeń:** t.j. Dz.U. 2026 poz. 1372 (obwieszczenie 2.10.2026, ogł. 21.10.2026, stan 23.09.2026; ujmuje 2025 poz. 1676, 1814, 1818, 1872; po t.j. brak aktów zmieniających wg ELI 2026-10-22)
-ELI wskazuje akty zmieniające po tekście jednolitym; konkretny artykuł,
+Przed użyciem sprawdź w ELI, czy po tej dacie nie ogłoszono zmian; konkretny artykuł,
 sankcja, kwota i data wejścia w życie zawsze wymagają fresh/temporal gate.
 
 - https://eli.gov.pl/eli/DU/2026/1372/ogl
