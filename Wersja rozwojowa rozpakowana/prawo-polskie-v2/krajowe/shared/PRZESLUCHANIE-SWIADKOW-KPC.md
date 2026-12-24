@@ -70,11 +70,12 @@ Technika: Dokument PRZED pytaniem o zaprzeczenie
   przesłanka niemożności bycia świadkiem) — W POSTĘPOWANIU CYWILNYM
   BRAK JEST wyraźnego, odrębnego przepisu zakazującego pytań
   sugerujących — jedynie art. 271 §1 KPC reguluje OGÓLNY tryb
-  składania zeznań (świadek najpierw mówi swobodnie, DOPIERO potem
+  składania zeznań (świadek najpierw odpowiada na pytania przewodniczącego, co i z
+  jakiego źródła wiadomo mu w sprawie, DOPIERO potem
   sędziowie/strony zadają pytania) — zakaz pytań sugerujących
   WYNIKA z DOKTRYNY i ORZECZNICTWA (przewodniczący uchyla pytania
-  sugerujące, nieistotne lub niewłaściwe — na zasadzie OGÓLNEGO
-  kierowania rozprawą), NIE z odrębnego przepisu ustawowego jak w
+  sugerujące, nieistotne lub niewłaściwe — podstawa: art. 155 § 2
+  KPC, uchylenie pytania niewłaściwego lub zbytecznego), NIE z odrębnego przepisu ustawowego jak w
   KPK — potwierdzone w 6+ zgodnych źródłach (standardyprawa.pl,
   gasiorowska.eu: "w postępowaniu cywilnym nie jest to nawet
   określone [w przepisach]... doktryna i orzecznictwo wskazują

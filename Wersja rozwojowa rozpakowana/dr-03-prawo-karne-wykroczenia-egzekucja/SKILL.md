@@ -96,7 +96,7 @@ najpierw indeks, potem WYŁĄCZNIE właściwy plik części wg tabeli. Ścieżka
 ## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (bezpośrednie, lazy loading per temat)
 
 - `prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md` — termin zawity vs przedawnienie vs instrukcyjny
-  (KRYTYCZNE: terminy zawite w KPK — apelacje, zażalenia 14 dni)
+  (KRYTYCZNE: terminy zawite w KPK — apelacja 14 dni, zażalenie 7 dni)
 - `prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md` — niealimentacja (art. 209 KK) — sekcja dolna pliku
 
 - `prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — ⚠️ NOWE: świadek a interes
@@ -109,7 +109,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-013 Treści pornograficzne (art. 202 KK — brak definicji legalnej, ocenne)
 - BAS-103 Uprawdopodobnienie (≠ udowodnienie — ORKA-REG-02)
 - BAS-114 Mobbing a prawo karne (zbieg z art. 190/191/216/217/218 KK)
-- BAS-118 Mowa nienawiści (art. 256-257 KK — brak definicji + zmiana 2024/2025)
+- BAS-118 Mowa nienawiści (art. 256-257 KK — brak definicji; rozszerzenie z 2025 r. nie weszło w życie)
 - BAS-121 Handel ludźmi (art. 115 §22 KK — zgoda ofiary irrelewantna)
 - BAS-129 Recydywa szczególna i multirecydywa (art. 64 KK — przesłanki łączne)
 - BAS-130 Warunkowe umorzenie (art. 66 KK — 6 przesłanek + wykluczenia)
@@ -306,7 +306,7 @@ AUDIT-JOURNAL.md`.
                najgorszy wynik pokrycia z 13 zbadanych aktów w raporcie
                zewnętrznym. Dodano sekcję 0: warunkowe przedterminowe
                zwolnienie [159-163, w tym kluczowy art. 161 §3-4 —
-               karencja 3/6 mies. wg wymiaru kary, bezpośrednio
+               karencja 6 mies. (kara do 5 lat) albo rok (ponad 5 lat), bezpośrednio
                wykorzystuje doświadczenie kancelaryjne sprawy klienta], odroczenie/przerwa wykonania kary [150-158a,
                rozróżnienie odroczenie vs przerwa, obligatoryjne vs
                fakultatywne], dozór elektroniczny [43a-43zf, 3 formy,
@@ -335,13 +335,14 @@ AUDIT-JOURNAL.md`.
                nieletni, art. 71-73a dorośli sprawcy przestępstw; wcześniej
                temat całkowicie nieobecny)
   [✓] NOWY  mod-KPK-wspolpraca-miedzynarodowa-karna
-              (utworzony 2026-07-15; ENA — KPK rozdz. 65a-65d; EPPO —
+              (utworzony 2026-07-15; ENA — KPK rozdz. 65a-65b; EPPO —
                Dział XIIa KPK, Polska przystąpiła po pierwotnym opt-out;
                Europol/Eurojust — rola pomocnicza, nie śledcza; Konwencja
                Palermska Dz.U. 2005 nr 18 poz. 158)
   [✓] OK    mod-KW-KPW-framework-szczegolowy
               (nowe art. 86c KW — celowy drift/poślizg od 29.01.2026; zloty bez zgłoszenia;
-               taryfikator: rozp. Dz.U. 2026 poz. 724 — weryfikuj kody)
+               mandaty: rozp. PRM z 24.11.2003, t.j. Dz.U. 2013 poz. 1624 ze zm.;
+               punkty karne: rozp. Dz.U. 2026 poz. 724 — weryfikuj kody)
   [✓] OK    mod-KW-kodeks-wykroczen
   [✓] OK    mod-KW-art1-48-czesc-ogolna
               (dodany 2026-08-14, F-67: pierwszy systematyczny moduł części
@@ -507,8 +508,8 @@ AUDIT-JOURNAL.md`.
                broni palnej i amunicji bez zezwolenia. Pułapki: broń
                gazowa/alarmowa >6mm = broń palna (uchwała SN I KZP 39/03),
                istotne części traktowane jak cała broń, jeden czyn dla
-               długotrwałego posiadania, obligatoryjna grzywna 5000/
-               10000 zł. Odpowiedź na pytanie o handel/wyrób broni)
+               długotrwałego posiadania, obligatoryjne świadczenie pieniężne min. 5000/
+               10000 zł (art. 43a KK). Odpowiedź na pytanie o handel/wyrób broni)
               (dodany 2026-07-17: odpowiedzialność karna "słupów" jako
                prezesów/wspólników — współsprawstwo/pomocnictwo art. 18,
                rozbieżność orzecznictwa co do świadomości, powiązanie z

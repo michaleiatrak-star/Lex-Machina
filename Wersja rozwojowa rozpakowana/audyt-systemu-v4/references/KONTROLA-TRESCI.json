@@ -3426,7 +3426,7 @@
    "wartosci": 2
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-04-aneks-d-sluzebnosci.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/468": [
      "124",
@@ -3551,7 +3551,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "536b01881b85",
+   "sha": "4c2ac7cac5d1",
    "wartosci": 14
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-05-aneks-e-wywlaszczenie.md": {
@@ -4542,7 +4542,7 @@
    "wartosci": 7
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-konsumenckie.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1362": [
      "29",
@@ -4652,7 +4652,7 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "5ad5b7d65e54",
+   "sha": "ae3e5976bdf6",
    "wartosci": 19
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-kredyty-frankowe.md": {
@@ -4705,7 +4705,7 @@
    "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-spadki-dlugi-umowy-transgraniczne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/468": [
      "10",
@@ -4888,7 +4888,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "23572f82889d",
+   "sha": "64f57fa2da50",
    "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-spadki-zachowek-dzial-rozrzadzenia.md": {
@@ -5120,7 +5120,7 @@
    "wartosci": 6
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-spadki.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/468": [
      "101",
@@ -5267,11 +5267,11 @@
    },
    "otwarte": 0,
    "porownane": 8,
-   "sha": "857cd8513e0e",
+   "sha": "66d69835d5f5",
    "wartosci": 21
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-ubezpieczenia.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/783": [
      "118",
@@ -5397,7 +5397,7 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "7d43396128b6",
+   "sha": "bb5c31dc0db6",
    "wartosci": 37
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-umowy-nazwane.md": {
@@ -6835,7 +6835,7 @@
    "wartosci": 2
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KRO-rodzinne.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/236": [
      "59"
@@ -6852,7 +6852,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "a7c9f81a59d4",
+   "sha": "2f3a45844402",
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KRO-zawarcie-malzenstwa-bigamia-transgraniczne.md": {
@@ -16679,7 +16679,7 @@
    "wartosci": 25
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-07-kontratypy-zbieg-sankcje.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1342": [
      "106",
@@ -16769,7 +16769,7 @@
    },
    "otwarte": 0,
    "porownane": 11,
-   "sha": "83d8f02cc27d",
+   "sha": "4a5d5565555b",
    "wartosci": 39
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-08-referencje-master-lista.md": {
@@ -22977,7 +22977,7 @@
    "wartosci": 13
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-grzywny-mandaty-szczegolowe.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "1",
@@ -23414,7 +23414,7 @@
    },
    "otwarte": 0,
    "porownane": 37,
-   "sha": "7f5af7024f80",
+   "sha": "84c08e6873c5",
    "wartosci": 111
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-lincz-ochrona-swiadkow-lowcy-pedofili.md": {
@@ -24647,7 +24647,7 @@
    "wartosci": 12
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-oplaty-w-sprawach-karnych.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2022/2600": [
      "1",
@@ -24666,6 +24666,7 @@
      "21",
      "3",
      "4",
+     "5",
      "6",
      "7",
      "8",
@@ -24688,10 +24689,20 @@
      "21",
      "3",
      "4",
+     "5",
      "6",
      "7",
      "8",
      "9"
+    ],
+    "DU/2023/403": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
     ],
     "DU/2025/633": [
      "1",
@@ -24710,6 +24721,7 @@
      "21",
      "3",
      "4",
+     "5",
      "6",
      "7",
      "8",
@@ -24733,6 +24745,7 @@
      "21",
      "3",
      "4",
+     "5",
      "6",
      "7",
      "8",
@@ -24755,6 +24768,7 @@
      "21",
      "3",
      "4",
+     "5",
      "6",
      "7",
      "8",
@@ -24777,6 +24791,7 @@
      "21",
      "3",
      "4",
+     "5",
      "6",
      "7",
      "8",
@@ -24799,6 +24814,7 @@
      "21",
      "3",
      "4",
+     "5",
      "6",
      "7",
      "8",
@@ -24821,6 +24837,7 @@
      "21",
      "3",
      "4",
+     "5",
      "6",
      "616",
      "617",
@@ -24898,8 +24915,8 @@
     "sha": "b76f5ea7ecfc"
    },
    "otwarte": 0,
-   "porownane": 39,
-   "sha": "b76f5ea7ecfc",
+   "porownane": 36,
+   "sha": "ba0135b9f304",
    "wartosci": 49
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-BHP-ogolne-oswietlenie-monitory.md": {
@@ -29968,7 +29985,7 @@
    "wartosci": 6
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/kpa-tryby-nadzwyczajne/czesc-03-prokurator-kary-administracyjne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "145",
@@ -30041,7 +30058,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "f5c09efe4393",
+   "sha": "32da33914f91",
    "wartosci": 9
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/kpa-tryby-nadzwyczajne/czesc-04-uproszczone-wspoldzialanie.md": {
@@ -31125,7 +31142,7 @@
    "wartosci": 0
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-orzeczenia-sadowe-rozdzial-10.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "133",
@@ -31199,7 +31216,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "30b8d287f9c1",
+   "sha": "0cc85b6ff932",
    "wartosci": 5
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-posiedzenia-sadowe-rozdzial-7.md": {
@@ -31389,7 +31406,7 @@
    "wartosci": 10
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "10",
@@ -31701,7 +31718,7 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "38a1564697ce",
+   "sha": "a5b3df16a342",
    "wartosci": 29
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-uzupelnienie-pokrycia-2026.md": {
@@ -31827,7 +31844,7 @@
    "wartosci": 0
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-UDIP-dostep-informacji-publicznej.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2022/902": [
      "13",
@@ -31935,7 +31952,7 @@
    },
    "otwarte": 0,
    "porownane": 8,
-   "sha": "c115cbe4d293",
+   "sha": "248bc0bf23ab",
    "wartosci": 20
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-UPEA-egzekucja-administracyjna.md": {
@@ -33317,7 +33334,7 @@
    "wartosci": 5
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-petycje.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2018/870": [
      "10",
@@ -33393,7 +33410,7 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "8003032e7914",
+   "sha": "81a5a83df682",
    "wartosci": 11
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-skargi-przewleklosc-dostep-sadu.md": {
@@ -34316,7 +34333,7 @@
    "wartosci": 11
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-dzial-IV-rozdzial-11-dowody.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1492": [
      "180",
@@ -34384,7 +34401,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "7f0ffcbaf58f",
+   "sha": "cc0269d8f797",
    "wartosci": 1
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-kontrola-podatkowa-dzial-VI.md": {
@@ -35021,7 +35038,7 @@
    "wartosci": 83
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ulgi-w-splacie-dzial-III-rozdzial-7a.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1263": [
      "1",
@@ -35188,7 +35205,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "cad975e8f79b",
+   "sha": "afc62818d4ae",
    "wartosci": 8
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-uzupelnienie-pokrycia-2026.md": {
@@ -35318,7 +35335,7 @@
    "wartosci": 0
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-PIT-podatek-dochodowy-fizyczne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1263": [
      "11",
@@ -35506,7 +35523,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "a74bc78b56c1",
+   "sha": "fe25b323afc3",
    "wartosci": 74
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-PKPiR-ewidencje-uproszczone.md": {
@@ -36466,7 +36483,7 @@
    "wartosci": 22
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2023/2151": [
      "41"
@@ -36525,8 +36542,8 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "8c9e03b4c47b",
-   "wartosci": 66
+   "sha": "68307eb402f0",
+   "wartosci": 68
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-kursy-walut-rachunek-VAT-tax-free.md": {
    "data": "2026-12-23",
@@ -37459,7 +37476,7 @@
    "wartosci": 29
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-sankcje-bony-odliczenia.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1263": [
      "103",
@@ -37572,7 +37589,7 @@
    },
    "otwarte": 0,
    "porownane": 10,
-   "sha": "638d5bcb01b2",
+   "sha": "8d81406db839",
    "wartosci": 56
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-transakcje-fakturowanie.md": {
@@ -38093,7 +38110,7 @@
    "wartosci": 28
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-interpretacje-definicje-podatkowe.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "113",
@@ -38285,7 +38302,7 @@
    },
    "otwarte": 0,
    "porownane": 15,
-   "sha": "f7b5255163e0",
+   "sha": "3d6acf13598b",
    "wartosci": 29
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-kasy-rejestrujace-fiskalizacja.md": {
@@ -38452,7 +38469,7 @@
    "wartosci": 19
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-odliczenia-uzytek-mieszany-firma-prywatny-KUP.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1263": [
      "12",
@@ -38520,7 +38537,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "aa44e43cf397",
+   "sha": "3431bb46a052",
    "wartosci": 50
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md": {
@@ -40072,7 +40089,7 @@
    "wartosci": 7
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-podatek-nieruchomosci-i-lokalne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1344": [
      "1",
@@ -40190,7 +40207,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "5a8df0d3e039",
+   "sha": "83396fecddd9",
    "wartosci": 37
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-podatek-wydobycie-kopalin.md": {
@@ -41042,12 +41059,14 @@
    "wartosci": 24
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-akcyzowa-clo/part-02-olej-automaty-oplata.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1214": [
+     "14",
      "2"
     ],
     "DU/2026/1263": [
+     "14",
      "2",
      "41",
      "89",
@@ -41055,6 +41074,7 @@
     ],
     "DU/2026/412": [
      "138ta",
+     "14",
      "2",
      "89",
      "99"
@@ -41139,7 +41159,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "272573277309",
+   "sha": "2711a70f3909",
    "wartosci": 17
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-akcyzowa-clo/part-03-taksonomia-zakres.md": {
@@ -42839,7 +42859,7 @@
    "wartosci": 17
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-05-grupa-srednia.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/644": [
      "1",
@@ -43038,7 +43058,7 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "ee18f4aeb148",
+   "sha": "c91ce41d40ed",
    "wartosci": 20
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md": {
@@ -48863,7 +48883,7 @@
    "wartosci": 19
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PrBud-prawo-budowlane.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1411": [
      "1",
@@ -49339,7 +49359,7 @@
    },
    "otwarte": 0,
    "porownane": 15,
-   "sha": "e9a21e0d3da5",
+   "sha": "a0c6c79ff2ec",
    "wartosci": 50
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PrBud-uzupelnienie-pokrycia-2026.md": {
@@ -50345,7 +50365,7 @@
    "wartosci": 2
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-PZL-kola-nadzor-ministra.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "127",
@@ -50356,6 +50376,7 @@
      "35",
      "38",
      "39",
+     "45",
      "46",
      "5",
      "8"
@@ -50369,6 +50390,7 @@
      "35",
      "38",
      "39",
+     "45",
      "46",
      "5",
      "8"
@@ -50396,6 +50418,7 @@
      "39",
      "42d",
      "42da",
+     "45",
      "46",
      "46c",
      "5",
@@ -50411,6 +50434,7 @@
      "35a",
      "38",
      "39",
+     "45",
      "46",
      "5",
      "8",
@@ -50425,14 +50449,137 @@
      "35",
      "38",
      "39",
+     "45",
      "46",
      "5",
      "8"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2024/1907": [
+      "17",
+      "5"
+     ],
+     "DU/2025/1691": [
+      "127"
+     ],
+     "DU/2025/539": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "16a",
+      "17",
+      "18",
+      "2",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "26a",
+      "27",
+      "27a",
+      "28",
+      "3",
+      "32",
+      "32a",
+      "32b",
+      "33",
+      "33a",
+      "33b",
+      "33c",
+      "33d",
+      "33e",
+      "34",
+      "35",
+      "35a",
+      "35b",
+      "35c",
+      "35d",
+      "35e",
+      "35f",
+      "35g",
+      "35h",
+      "35i",
+      "35j",
+      "35k",
+      "35l",
+      "35m",
+      "35n",
+      "35o",
+      "35p",
+      "35r",
+      "35s",
+      "35t",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "42a",
+      "42aa",
+      "42b",
+      "42c",
+      "42d",
+      "42da",
+      "43",
+      "44",
+      "44a",
+      "45",
+      "46",
+      "46a",
+      "46c",
+      "46d",
+      "46e",
+      "46f",
+      "46g",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "59",
+      "6",
+      "7",
+      "8",
+      "8a",
+      "8b",
+      "8c",
+      "8d",
+      "8e",
+      "9",
+      "9a"
+     ],
+     "DU/2026/143": [
+      "3",
+      "52"
+     ],
+     "DU/2026/815": [
+      "27"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "TK K 21/11 (sentencja, IPO)"
+    ],
+    "sha": "9aaa5f1b5a07"
+   },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "2def17f53154",
+   "sha": "9aaa5f1b5a07",
    "wartosci": 11
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-dzialalnosc-gospodarcza-turystyka-obrot.md": {
@@ -51193,7 +51340,7 @@
    "wartosci": 21
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-zasady-gospodarki-lowieckiej-plany.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "10",
@@ -51286,10 +51433,139 @@
      "9"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2005/981": [
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4",
+      "§ 5"
+     ],
+     "DU/2021/36": [
+      "2"
+     ],
+     "DU/2023/1589": [
+      "2"
+     ],
+     "DU/2025/1691": [
+      "106"
+     ],
+     "DU/2025/1795": [
+      "1",
+      "107",
+      "2"
+     ],
+     "DU/2025/539": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "16a",
+      "17",
+      "18",
+      "2",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "26a",
+      "27",
+      "27a",
+      "28",
+      "3",
+      "32",
+      "32a",
+      "32b",
+      "33",
+      "33a",
+      "33b",
+      "33c",
+      "33d",
+      "33e",
+      "34",
+      "35",
+      "35a",
+      "35b",
+      "35c",
+      "35d",
+      "35e",
+      "35f",
+      "35g",
+      "35h",
+      "35i",
+      "35j",
+      "35k",
+      "35l",
+      "35m",
+      "35n",
+      "35o",
+      "35p",
+      "35r",
+      "35s",
+      "35t",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "42a",
+      "42aa",
+      "42b",
+      "42c",
+      "42d",
+      "42da",
+      "43",
+      "44",
+      "44a",
+      "45",
+      "46",
+      "46a",
+      "46c",
+      "46d",
+      "46e",
+      "46f",
+      "46g",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "59",
+      "6",
+      "7",
+      "8",
+      "8a",
+      "8b",
+      "8c",
+      "8d",
+      "8e",
+      "9",
+      "9a"
+     ]
+    },
+    "data": "2026-12-24",
+    "nieodczytane": [
+     "orzecznictwo o kontroli WSA nad rocznym planem łowieckim (art. 8d): CBOSA HTTP 503, próby w watpliwosci-11a.txt"
+    ],
+    "sha": "3fa70583a736"
+   },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "fdb3806c68b1",
-   "wartosci": 17
+   "sha": "3fa70583a736",
+   "wartosci": 18
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowiectwo-klusownictwo.md": {
    "data": "2026-12-23",
@@ -51611,101 +51887,323 @@
    "wartosci": 2
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2020/2187": [
      "20",
+     "21",
+     "3",
      "4",
      "5",
+     "7",
      "8"
     ],
     "DU/2024/1292": [
      "20",
+     "21",
+     "3",
      "4",
+     "44",
+     "45",
      "5",
+     "52",
+     "56",
+     "7",
      "8",
-     "83"
+     "83",
+     "85",
+     "88",
+     "89"
     ],
     "DU/2025/539": [
      "20",
+     "21",
+     "3",
      "4",
+     "44",
+     "45",
      "5",
+     "52",
      "62",
+     "7",
      "8"
     ],
     "DU/2025/733": [
+     "3",
      "4",
      "5",
+     "7",
      "8"
     ],
     "DU/2026/1315": [
      "20",
+     "21",
+     "3",
      "4",
+     "44",
+     "45",
      "5",
+     "52",
+     "52a",
+     "56",
      "62",
+     "7",
      "8",
      "83",
-     "83f"
+     "83c",
+     "83f",
+     "85",
+     "87a",
+     "88",
+     "89"
     ],
     "DU/2026/1324": [
      "20",
+     "21",
+     "3",
      "4",
+     "44",
+     "45",
      "5",
+     "52",
+     "56",
      "62",
+     "7",
      "8"
     ],
     "DU/2026/1328": [
      "20",
+     "21",
+     "3",
      "4",
+     "44",
+     "45",
      "5",
+     "52",
+     "56",
      "62",
+     "7",
      "8",
-     "83"
+     "83",
+     "85",
+     "88",
+     "89"
     ],
     "DU/2026/1342": [
+     "165",
      "181",
      "183",
      "20",
+     "21",
+     "3",
      "4",
-     "44b",
+     "44",
+     "45",
      "5",
+     "52",
+     "56",
      "62",
+     "7",
      "8",
-     "83"
+     "83",
+     "85",
+     "88",
+     "89"
     ],
     "DU/2026/1453": [
      "101d",
+     "101f",
      "101h",
+     "101k",
      "101l",
      "101m",
+     "101o",
+     "3",
      "4",
      "5",
+     "7",
      "8",
-     "83"
+     "83",
+     "85",
+     "88",
+     "89"
     ],
     "DU/2026/670": [
      "20",
+     "21",
+     "3",
      "4",
+     "44",
+     "45",
      "5",
+     "52",
+     "56",
      "62",
      "62a",
+     "7",
      "8",
-     "83"
+     "83",
+     "85",
+     "88",
+     "89"
     ],
     "DU/2026/795": [
      "20",
+     "21",
+     "3",
      "4",
+     "44",
+     "45",
      "49",
      "5",
+     "52",
+     "56",
      "62",
+     "7",
      "8",
-     "83"
+     "83",
+     "85",
+     "88",
+     "89"
     ]
    },
-   "otwarte": 0,
-   "porownane": 2,
-   "sha": "655d9f17dbe7",
-   "wartosci": 18
+   "odczyt": {
+    "akty": {
+     "DU/2016/2249": [
+      "1"
+     ],
+     "DU/2019/1839": [
+      "§ 2",
+      "§ 3"
+     ],
+     "DU/2020/2187": [
+      "1",
+      "13",
+      "17",
+      "2",
+      "22",
+      "28",
+      "35",
+      "5",
+      "6",
+      "9"
+     ],
+     "DU/2023/1939": [
+      "20",
+      "30a",
+      "4",
+      "44b",
+      "44c",
+      "44d",
+      "44e",
+      "44f",
+      "52a",
+      "52b",
+      "52c",
+      "52d",
+      "52e",
+      "55",
+      "56",
+      "59",
+      "62",
+      "62a",
+      "62b",
+      "70a"
+     ],
+     "DU/2026/1004": [
+      "1"
+     ],
+     "DU/2026/1315": [
+      "118",
+      "131",
+      "34",
+      "44",
+      "45",
+      "52",
+      "6",
+      "83",
+      "83a",
+      "83b",
+      "83c",
+      "83d",
+      "83e",
+      "83f",
+      "84",
+      "85",
+      "86",
+      "87",
+      "87a",
+      "88",
+      "89",
+      "90"
+     ],
+     "DU/2026/1324": [
+      "56",
+      "57"
+     ],
+     "DU/2026/1328": [
+      "21",
+      "4",
+      "41",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "DU/2026/1342": [
+      "106",
+      "165",
+      "181",
+      "182",
+      "183",
+      "188"
+     ],
+     "DU/2026/1453": [
+      "101",
+      "101a",
+      "101b",
+      "101c",
+      "101d",
+      "101e",
+      "101f",
+      "101g",
+      "101h",
+      "101i",
+      "101j",
+      "101k",
+      "101l",
+      "101m",
+      "101n",
+      "101o",
+      "101p",
+      "101q",
+      "101r",
+      "3",
+      "335d",
+      "340",
+      "343",
+      "344",
+      "361"
+     ],
+     "DU/2026/795": [
+      "49",
+      "55_2"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "CELEX 32014R1357 i 32017R0997 (tylko istnienie, tytuł, status)"
+    ],
+    "nieodczytane": [
+     "treść rozporządzeń UE 1357/2014 i 2017/997 (załącznik III, HP1-HP15): sprawdzono tylko istnienie i status, brzmienia nie czytano",
+     "POŚ art. 3 przeczytano częściowo (pkt 5a); ochrona przyrody art. 118 i UZSS art. 13 częściowo; rozp. 2019/1839 tylko § 2 ust. 1 pkt 41-47 i § 3 ust. 1 pkt 82-83; ustawa zmieniająca 2026/1004 przeszukana pod kątem powołanych artykułów, nie czytana w całości"
+    ],
+    "sha": "aa9ea3a45ec8"
+   },
+   "otwarte": 3,
+   "porownane": 8,
+   "sha": "aa9ea3a45ec8",
+   "wartosci": 30
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-system-kaucyjny-opakowania.md": {
    "data": "2026-12-23",
@@ -52072,7 +52570,7 @@
    "wartosci": 12
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-Krajowy-Zasob-Nieruchomosci.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1691": [
      "1",
@@ -52420,10 +52918,122 @@
      "9"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2026/1299": [
+      "1",
+      "10",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "11",
+      "12",
+      "13",
+      "136",
+      "13a",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "18a",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "22a",
+      "22b",
+      "23",
+      "24",
+      "24a",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "30a",
+      "30b",
+      "30c",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "49a",
+      "49b",
+      "5",
+      "51",
+      "51a",
+      "51b",
+      "52",
+      "52a",
+      "52b",
+      "53",
+      "54",
+      "55",
+      "6",
+      "61",
+      "62",
+      "65",
+      "65a",
+      "65b",
+      "66",
+      "66a",
+      "7",
+      "7a",
+      "7b",
+      "8",
+      "9",
+      "96",
+      "97",
+      "98",
+      "99"
+     ],
+     "DU/2026/1542": [
+      "18",
+      "29",
+      "30"
+     ],
+     "DU/2026/399": [
+      "63",
+      "64",
+      "65",
+      "66"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "metadane ELI: DU/2022/2837, DU/2019/2382, DU/2019/2300, DU/2017/2061"
+    ],
+    "sha": "4de92d7e70bc"
+   },
    "otwarte": 0,
-   "porownane": 33,
-   "sha": "a17df92bd9b3",
-   "wartosci": 45
+   "porownane": 34,
+   "sha": "4de92d7e70bc",
+   "wartosci": 47
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-OOS-oceny-srodowiskowe.md": {
    "data": "2026-12-23",
@@ -52968,7 +53578,7 @@
    "wartosci": 4
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-obszary-morskie-administracja-morska.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2023/1309": [
      "11",
@@ -53009,6 +53619,7 @@
     "DU/2025/1691": [
      "11",
      "12",
+     "127",
      "13",
      "18",
      "19",
@@ -53641,10 +54252,150 @@
      "9"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2025/1691": [
+      "127"
+     ],
+     "DU/2026/1305": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "13a",
+      "13b",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "24a",
+      "24b",
+      "25",
+      "26",
+      "27",
+      "27a",
+      "27b",
+      "27c",
+      "27d",
+      "27e",
+      "27f",
+      "27g",
+      "27h",
+      "27i",
+      "27j",
+      "27k",
+      "27l",
+      "27m",
+      "27n",
+      "27o",
+      "27p",
+      "27q",
+      "27r",
+      "27s",
+      "27t",
+      "28",
+      "29",
+      "3",
+      "30",
+      "30a",
+      "31",
+      "32",
+      "32a",
+      "32b",
+      "32c",
+      "32d",
+      "33",
+      "34",
+      "35",
+      "35a",
+      "35b",
+      "36",
+      "37",
+      "37_1",
+      "37a",
+      "37b",
+      "37c",
+      "37d",
+      "37e",
+      "37f",
+      "37g",
+      "37h",
+      "37i",
+      "37j",
+      "37k",
+      "38",
+      "39",
+      "3a",
+      "3b",
+      "4",
+      "40",
+      "41",
+      "41a",
+      "41b",
+      "41c",
+      "41ca",
+      "41d",
+      "41e",
+      "42",
+      "42a",
+      "42b",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "56a",
+      "56b",
+      "56c",
+      "57",
+      "58",
+      "59",
+      "6",
+      "60",
+      "60a",
+      "60b",
+      "60c",
+      "60ca",
+      "60d",
+      "66a",
+      "67",
+      "69",
+      "7",
+      "70",
+      "71",
+      "8",
+      "9"
+     ],
+     "DU/2026/143": [
+      "52"
+     ]
+    },
+    "data": "2026-12-24",
+    "sha": "5b5d58fd7ec8"
+   },
    "otwarte": 0,
-   "porownane": 37,
-   "sha": "860ab911934e",
-   "wartosci": 57
+   "porownane": 38,
+   "sha": "5b5d58fd7ec8",
+   "wartosci": 58
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-odpadach-gospodarka-komunalna.md": {
    "data": "2026-12-23",
@@ -54142,17 +54893,17 @@
    "wartosci": 33
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-wielkoobszarowe-tereny-zdegradowane.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2023/1719": [
      "1",
      "10",
+     "11",
      "16",
      "17",
      "18",
      "19",
      "2",
-     "20",
      "3",
      "4",
      "5",
@@ -54162,10 +54913,44 @@
      "9"
     ]
    },
-   "otwarte": 0,
-   "porownane": 2,
-   "sha": "800f0247ffa2",
-   "wartosci": 2
+   "odczyt": {
+    "akty": {
+     "DU/2023/1719": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    },
+    "data": "2026-12-24",
+    "sha": "33960e75e98d"
+   },
+   "otwarte": 1,
+   "porownane": 4,
+   "sha": "33960e75e98d",
+   "wartosci": 4
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-wsparcie-energochlonnych-2027.md": {
    "data": "2026-12-23",
@@ -54293,7 +55078,7 @@
    "wartosci": 3
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/ochrona-zabytkow/czesc-01-zabytki-dostepnosc.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1292": [
      "107d",
@@ -54389,7 +55174,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "026ec4d26ba0",
+   "sha": "d36822444c8f",
    "wartosci": 10
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/ochrona-zabytkow/czesc-02-kategorie-apteka-zaklady.md": {
@@ -54687,7 +55472,7 @@
    "wartosci": 17
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1251": [
      "71",
@@ -54748,18 +55533,21 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "e2fe5626ecde",
+   "sha": "8bedc16a6637",
    "wartosci": 16
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-GIF-GIS-nadzor-farmaceutyczny-sanitarny.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1620": [
      "1",
+     "101",
      "103",
      "104",
+     "107",
      "108",
      "12",
+     "127",
      "16",
      "2",
      "25",
@@ -54768,7 +55556,10 @@
      "28",
      "29",
      "3",
-     "88"
+     "74",
+     "88",
+     "94",
+     "99"
     ],
     "DU/2024/416": [
      "1",
@@ -54806,14 +55597,18 @@
      "27",
      "28",
      "29",
-     "3"
+     "3",
+     "46b"
     ],
     "DU/2025/1795": [
      "1",
+     "101",
      "103",
      "104",
+     "107",
      "108",
      "12",
+     "127",
      "16",
      "2",
      "25",
@@ -54822,7 +55617,10 @@
      "28",
      "29",
      "3",
-     "88"
+     "74",
+     "88",
+     "94",
+     "99"
     ],
     "DU/2026/1502": [
      "1",
@@ -54838,8 +55636,10 @@
     ],
     "DU/2026/156": [
      "1",
+     "101",
      "103",
      "104",
+     "107",
      "108",
      "12",
      "16",
@@ -54850,7 +55650,10 @@
      "28",
      "29",
      "3",
-     "88"
+     "74",
+     "88",
+     "94",
+     "99"
     ],
     "DU/2026/253": [
      "1",
@@ -54862,14 +55665,18 @@
      "27",
      "28",
      "29",
-     "3"
+     "3",
+     "74"
     ],
     "DU/2026/612": [
      "1",
+     "101",
      "103",
      "104",
+     "107",
      "108",
      "12",
+     "127",
      "16",
      "2",
      "25",
@@ -54878,29 +55685,154 @@
      "28",
      "29",
      "3",
+     "74",
+     "86a",
      "88",
-     "94a"
+     "94",
+     "94a",
+     "99"
     ]
    },
-   "otwarte": 0,
-   "porownane": 2,
-   "sha": "dfb365e954d8",
-   "wartosci": 19
+   "odczyt": {
+    "akty": {
+     "DU/2024/416": [
+      "1",
+      "10",
+      "12",
+      "2",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "29a",
+      "3",
+      "30",
+      "31",
+      "31a",
+      "37",
+      "4"
+     ],
+     "DU/2025/1691": [
+      "127",
+      "129",
+      "5"
+     ],
+     "DU/2025/1693": [
+      "45",
+      "46",
+      "46b",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "62",
+      "63",
+      "64"
+     ],
+     "DU/2025/608": [
+      "1",
+      "4"
+     ],
+     "DU/2026/1079": [
+      "2"
+     ],
+     "DU/2026/143": [
+      "13",
+      "52",
+      "53"
+     ],
+     "DU/2026/1518": [
+      "1",
+      "2",
+      "3"
+     ],
+     "DU/2026/253": [
+      "37",
+      "41",
+      "42",
+      "43",
+      "46",
+      "47",
+      "49",
+      "50",
+      "53",
+      "6",
+      "7",
+      "8"
+     ],
+     "DU/2026/612": [
+      "101",
+      "103",
+      "104",
+      "106",
+      "107",
+      "109",
+      "112",
+      "115",
+      "119a",
+      "122",
+      "127",
+      "129b",
+      "18a",
+      "19",
+      "28",
+      "29",
+      "33",
+      "7",
+      "74",
+      "86a",
+      "88",
+      "8a",
+      "94a",
+      "95",
+      "99"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "CELEX 62024CJ0200 (sentencja)"
+    ],
+    "nieodczytane": [
+     "DU/2026/612 art. 94, 100, 108 — przeczytane częściowo (długie); art. 121 pobrany, nieprzeczytany",
+     "DU/2026/612 art. 37j, 37k, 37n — brak w t.j.; art. 37l, 37m niesprawdzone",
+     "DU/2026/253 art. 9 — częściowo",
+     "DU/2026/605 art. 2 — tylko pkt 1–5"
+    ],
+    "sha": "f990e0668bac"
+   },
+   "otwarte": 1,
+   "porownane": 4,
+   "sha": "f990e0668bac",
+   "wartosci": 29
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-PrFarm-prawo-farmaceutyczne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1620": [
      "1",
      "101",
      "103",
      "104",
+     "107",
      "108",
      "127",
      "128",
+     "15",
      "16",
      "2",
      "3",
+     "38",
+     "48",
      "53",
      "54",
      "55",
@@ -54909,14 +55841,19 @@
      "62",
      "70",
      "71",
+     "74",
+     "81",
      "88"
     ],
     "DU/2024/581": [
      "1",
      "108",
+     "15",
      "16",
      "2",
      "3",
+     "38",
+     "48",
      "53",
      "54",
      "55",
@@ -54931,12 +55868,18 @@
      "101",
      "103",
      "104",
+     "107",
      "108",
      "127",
      "128",
+     "15",
      "16",
      "2",
      "3",
+     "38",
+     "43a",
+     "43b",
+     "48",
      "53",
      "54",
      "55",
@@ -54945,13 +55888,18 @@
      "62",
      "70",
      "71",
+     "74",
+     "81",
      "88"
     ],
     "DU/2025/1693": [
      "1",
+     "15",
      "16",
      "2",
      "3",
+     "38",
+     "48",
      "53",
      "54",
      "55",
@@ -54967,9 +55915,12 @@
      "104",
      "127",
      "128",
+     "15",
      "16",
      "2",
      "3",
+     "38",
+     "48",
      "53",
      "54",
      "55",
@@ -54978,13 +55929,17 @@
      "62",
      "70",
      "71",
+     "74",
+     "81",
      "88"
     ],
     "DU/2026/1502": [
      "1",
+     "15",
      "16",
      "2",
      "3",
+     "38",
      "53",
      "54",
      "55",
@@ -54996,10 +55951,14 @@
      "101",
      "103",
      "104",
+     "107",
      "108",
+     "15",
      "16",
      "2",
      "3",
+     "38",
+     "48",
      "53",
      "54",
      "55",
@@ -55008,33 +55967,47 @@
      "62",
      "70",
      "71",
+     "74",
+     "81",
      "88"
     ],
     "DU/2026/253": [
      "1",
+     "15",
      "16",
      "2",
      "3",
+     "38",
+     "38a",
+     "48",
      "53",
      "54",
      "55",
      "70",
-     "71"
+     "71",
+     "74",
+     "81"
     ],
     "DU/2026/612": [
      "1",
      "101",
      "103",
      "104",
+     "107",
      "108",
      "127",
      "127b",
      "127c",
      "128",
+     "129a",
      "129b",
+     "15",
      "16",
      "2",
      "3",
+     "38",
+     "38a",
+     "48",
      "53",
      "54",
      "55",
@@ -55043,16 +56016,224 @@
      "62",
      "70",
      "71",
+     "74",
      "78b",
+     "81",
      "86a",
      "88",
      "94a"
     ]
    },
-   "otwarte": 0,
-   "porownane": 8,
-   "sha": "71bebdfdd63c",
-   "wartosci": 55
+   "odczyt": {
+    "akty": {
+     "DU/2023/1648": [
+      "§ 1",
+      "§ 10",
+      "§ 11",
+      "§ 12",
+      "§ 13",
+      "§ 14",
+      "§ 15",
+      "§ 16",
+      "§ 17",
+      "§ 2",
+      "§ 3",
+      "§ 4",
+      "§ 5",
+      "§ 6",
+      "§ 7",
+      "§ 8",
+      "§ 9"
+     ],
+     "DU/2025/1461": [
+      "43a",
+      "43b"
+     ],
+     "DU/2025/1691": [
+      "108",
+      "127",
+      "129",
+      "130",
+      "135",
+      "5"
+     ],
+     "DU/2025/1693": [
+      "21",
+      "25",
+      "27",
+      "28",
+      "32",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65"
+     ],
+     "DU/2026/143": [
+      "13",
+      "141",
+      "173",
+      "177",
+      "52",
+      "53",
+      "61"
+     ],
+     "DU/2026/1518": [
+      "1",
+      "2",
+      "3"
+     ],
+     "DU/2026/253": [
+      "14",
+      "15",
+      "2",
+      "24",
+      "32",
+      "33",
+      "37",
+      "40",
+      "43",
+      "44",
+      "45",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "52a",
+      "53",
+      "54",
+      "6",
+      "7",
+      "8"
+     ],
+     "DU/2026/612": [
+      "101",
+      "103",
+      "104",
+      "104a",
+      "107",
+      "108",
+      "109",
+      "112",
+      "115",
+      "119",
+      "120",
+      "121",
+      "121a",
+      "122",
+      "124",
+      "124b",
+      "125",
+      "126",
+      "126a",
+      "126b",
+      "126c",
+      "127",
+      "127a",
+      "127b",
+      "127c",
+      "128",
+      "129",
+      "129a",
+      "129b",
+      "130",
+      "2",
+      "21",
+      "29",
+      "3",
+      "33",
+      "36z",
+      "37a",
+      "37at",
+      "37av",
+      "37azg",
+      "38",
+      "38a",
+      "39",
+      "4",
+      "40",
+      "48",
+      "4a",
+      "4c",
+      "4d",
+      "51b",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "7",
+      "70",
+      "71",
+      "72",
+      "74",
+      "75",
+      "77",
+      "78b",
+      "86a",
+      "87",
+      "88",
+      "94",
+      "94a",
+      "95",
+      "96",
+      "97",
+      "99"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "CELEX 62024CJ0200 (metadane)",
+     "Dz.U. 2026/910 (całość)",
+     "rozporządzenie (WE) nr 726/2004 art. 3"
+    ],
+    "nieodczytane": [
+     "załącznik do rozp. 726/2004 — tylko odesłanie w module",
+     "wytyczne GDP 52013XC1123(01) — sprawdzono istnienie aktu, treści nie czytano",
+     "art. 37am PrFarm — przeczytany tylko początek"
+    ],
+    "sha": "a0f25ed1896b"
+   },
+   "otwarte": 2,
+   "porownane": 10,
+   "sha": "a0f25ed1896b",
+   "wartosci": 61
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-PrFarm-refundacja-nadzor-sankcje.md": {
    "data": "2026-12-23",
@@ -55392,10 +56573,11 @@
    "wartosci": 9
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-REACH-CLP-chemikalia.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2022/1816": [
      "29",
+     "31",
      "35",
      "36",
      "37",
@@ -55404,10 +56586,12 @@
      "46",
      "49",
      "52",
-     "54"
+     "54",
+     "64"
     ],
     "DU/2024/416": [
      "29",
+     "31",
      "35",
      "36",
      "37",
@@ -55415,6 +56599,7 @@
     ],
     "DU/2026/1502": [
      "29",
+     "31",
      "35",
      "36",
      "37",
@@ -55426,6 +56611,7 @@
     ],
     "DU/2026/612": [
      "29",
+     "31",
      "35",
      "36",
      "37",
@@ -55434,13 +56620,76 @@
      "46",
      "49",
      "52",
-     "54"
+     "54",
+     "64"
     ]
+   },
+   "odczyt": {
+    "akty": {
+     "DU/2022/1816": [
+      "21",
+      "26",
+      "27",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "7"
+     ],
+     "DU/2026/1342": [
+      "160",
+      "164"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "CELEX 32006R1907 art. 2, 5, 6, 7, 31, 33, 37, 38, 39, 59 (konsolidacja 2026-06-22)",
+     "CELEX 32008R1272 art. 4 i zał. I tab. 3.1.1",
+     "CELEX 32014D0955 (tytuł)",
+     "CELEX 32020R0878 art. 1–3"
+    ],
+    "nieodczytane": [
+     "REACH art. 56–58, załączniki XIV i XVII, CLP poza art. 4 — nieczytane; DU/2026/1342 art. 163, 165, 182 — obejrzane bez ostatnich paragrafów; DU/2022/1816 art. 29 bez końca pkt 5"
+    ],
+    "sha": "8e510732df15"
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "ff6902075a3f",
-   "wartosci": 7
+   "sha": "8e510732df15",
+   "wartosci": 12
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-prawa-ucznia.md": {
    "data": "2026-12-23",
@@ -56009,57 +57258,263 @@
    "wartosci": 1
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-bezpieczenstwo-zywnosci.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2023/1980": [
+     "15a",
+     "2",
      "24",
+     "31",
+     "39",
+     "40a",
+     "47",
+     "48",
      "59"
     ],
     "DU/2024/12": [
-     "24"
+     "2",
+     "24",
+     "31",
+     "39"
     ],
     "DU/2024/416": [
-     "24"
+     "2",
+     "24",
+     "31",
+     "39"
+    ],
+    "DU/2025/1424": [
+     "2"
     ],
     "DU/2025/1675": [
+     "2",
      "24",
-     "64"
+     "31",
+     "39",
+     "40a",
+     "47",
+     "48",
+     "52",
+     "64",
+     "7",
+     "8"
     ],
     "DU/2025/1795": [
+     "100",
+     "101",
      "103",
+     "104",
+     "2",
      "24",
+     "31",
+     "39",
+     "47",
+     "48",
+     "52",
+     "56",
      "59",
-     "64"
+     "60",
+     "61",
+     "63",
+     "64",
+     "76"
     ],
     "DU/2026/1399": [
+     "100",
+     "101",
      "103",
+     "104",
+     "2",
      "24",
+     "31",
+     "39",
+     "47",
+     "48",
+     "52",
+     "56",
      "59",
-     "64"
+     "60",
+     "61",
+     "63",
+     "64",
+     "76"
     ],
     "DU/2026/1462": [
+     "100",
+     "101",
      "103",
+     "104",
+     "2",
      "24",
+     "31",
+     "39",
+     "47",
+     "48",
+     "52",
+     "56",
      "59",
-     "64"
+     "60",
+     "61",
+     "63",
+     "64",
+     "76"
+    ],
+    "DU/2026/149": [
+     "18d",
+     "2"
     ],
     "DU/2026/612": [
+     "100",
+     "101",
      "103",
+     "104",
+     "2",
      "24",
+     "31",
+     "39",
+     "47",
+     "48",
+     "52",
+     "56",
      "59",
-     "64"
+     "60",
+     "61",
+     "63",
+     "64",
+     "76"
     ],
     "DU/2026/942": [
-     "24"
+     "2",
+     "24",
+     "31",
+     "39",
+     "47",
+     "48"
     ],
     "DU/2026/981": [
-     "24"
+     "2",
+     "24",
+     "39"
     ]
    },
-   "otwarte": 0,
-   "porownane": 2,
-   "sha": "049bc35dd5d7",
-   "wartosci": 71
+   "odczyt": {
+    "akty": {
+     "DU/2023/1980": [
+      "15a"
+     ],
+     "DU/2023/588": [
+      "31",
+      "38",
+      "56"
+     ],
+     "DU/2024/416": [
+      "23",
+      "25",
+      "38"
+     ],
+     "DU/2025/1675": [
+      "10",
+      "6",
+      "7",
+      "8"
+     ],
+     "DU/2026/1123": [
+      "14"
+     ],
+     "DU/2026/1399": [
+      "101",
+      "103",
+      "104",
+      "24",
+      "52",
+      "59",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "72",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "96",
+      "97",
+      "98",
+      "99"
+     ],
+     "DU/2026/1462": [
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "60",
+      "61",
+      "62",
+      "82"
+     ],
+     "DU/2026/1484": [
+      "45",
+      "47",
+      "57",
+      "59",
+      "61",
+      "62",
+      "65"
+     ],
+     "DU/2026/149": [
+      "12o",
+      "12p",
+      "12q",
+      "18d",
+      "18e"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "CELEX 02000L0036-20131118 (całość)",
+     "CELEX 02002R0178-20260101 art. 19",
+     "CELEX 02011R1169-20250401 art. 22, 24, zał. X",
+     "CELEX 02016R2031-20260706 art. 43, 73",
+     "CELEX 02017R0625-20250105 art. 9, 47, 56",
+     "CELEX 32003R1831 art. 11",
+     "CELEX 32013R1308 zał. IV i VII cz. VI (fragmenty)",
+     "CELEX 32019R2072 zał. XI cz. C",
+     "CELEX 32023R0334 art. 1–2, motywy 3–5",
+     "CELEX 32023R0905 art. 1, 3–8 (fragmenty)",
+     "CELEX 32023R2465 art. 4–9 (początki)",
+     "CELEX 32024R1143 art. 26, 39, 46, 53 (początki)",
+     "DU/2023/2233",
+     "DU/2024/547",
+     "DU/2024/998 § 1–8 (częściowo zał.)",
+     "DU/2025/965",
+     "DU/2026/1154 (art. 15a, 40a UJHAR)",
+     "DU/2026/472 § 1–5",
+     "DU/2026/629"
+    ],
+    "nieodczytane": [
+     "DU/2026/1399 art. 73, 100 (długie, bez końca)",
+     "DU/2026/1484 art. 48 (ucięty po ust. 11 pkt 15)",
+     "DU/2026/1336 art. 96 (początek)",
+     "DU/2023/1980 art. 40, 40a (bez końca)",
+     "DU/2015/29 i zmiany 2016/2019, 2017/2150, 2017/2461, 2019/754, 2020/1149, 2022/2114, 2024/217, 2025/1574 — przeszukane pod kątem szynki/wędliny/kiełbasy, nie czytane w całości",
+     "DU/2002/1813 — początek zał. 1",
+     "rozp. 1333/2008 zał. V, rozp. 853/2004",
+     "dyr. 96/22/WE art. 2–7 (początki)"
+    ],
+    "sha": "e57f9414f51b"
+   },
+   "otwarte": 2,
+   "porownane": 5,
+   "sha": "e57f9414f51b",
+   "wartosci": 90
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-diagnostyka-laboratoryjna.md": {
    "data": "2026-12-23",
@@ -56144,172 +57599,429 @@
    "wartosci": 1
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-edukacja-specjalna-dostepnosc.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2019/1026": [
      "29",
-     "31"
+     "30",
+     "31",
+     "34",
+     "7"
     ],
     "DU/2024/1411": [
      "29",
-     "31"
+     "30",
+     "31",
+     "34",
+     "7"
     ],
     "DU/2026/1362": [
+     "127",
      "29",
-     "31"
+     "30",
+     "31",
+     "34",
+     "7"
     ],
     "DU/2026/820": [
      "127",
      "29",
-     "31"
+     "30",
+     "31",
+     "34",
+     "7"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2023/1440": [
+      "18"
+     ],
+     "DU/2024/1411": [
+      "1",
+      "2",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "DU/2026/143": [
+      "13"
+     ],
+     "DU/2026/428": [
+      "§ 1",
+      "§ 10",
+      "§ 11",
+      "§ 12",
+      "§ 13",
+      "§ 14",
+      "§ 15",
+      "§ 16",
+      "§ 17",
+      "§ 18",
+      "§ 19",
+      "§ 2",
+      "§ 20",
+      "§ 21",
+      "§ 22",
+      "§ 23",
+      "§ 24",
+      "§ 25",
+      "§ 26",
+      "§ 27",
+      "§ 28",
+      "§ 29",
+      "§ 3",
+      "§ 30",
+      "§ 31",
+      "§ 32",
+      "§ 33",
+      "§ 34",
+      "§ 35",
+      "§ 36",
+      "§ 4",
+      "§ 5",
+      "§ 6",
+      "§ 7",
+      "§ 8",
+      "§ 9"
+     ],
+     "DU/2026/820": [
+      "127"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "DU/2020/1309 § 1–5"
+    ],
+    "nieodczytane": [
+     "DU/2020/1309 § 6 i dalsze",
+     "DU/2026/820 art. 4, 31 — czytane fragmentami"
+    ],
+    "sha": "87692b51bce4"
+   },
    "otwarte": 0,
-   "porownane": 2,
-   "sha": "862aa58da64a",
-   "wartosci": 11
+   "porownane": 4,
+   "sha": "87692b51bce4",
+   "wartosci": 16
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-hodowla-zdrowie-zwierzat.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2021/1342": [
-     "10",
      "114",
      "12",
+     "17",
      "18",
      "19",
      "2",
      "20",
+     "25",
      "26",
      "28",
      "3",
+     "34",
+     "35",
+     "37",
+     "39",
+     "4",
      "44",
+     "45",
+     "47",
+     "5",
      "55",
      "56",
      "6",
-     "9"
+     "9",
+     "98"
     ],
     "DU/2021/36": [
-     "10",
      "12",
+     "17",
      "18",
      "19",
      "2",
      "20",
+     "25",
      "26",
      "28",
      "3",
+     "34",
+     "35",
+     "37",
+     "39",
+     "4",
      "44",
+     "45",
+     "47",
+     "5",
      "55",
      "56",
      "6",
      "9"
     ],
     "DU/2024/12": [
-     "10",
      "12",
+     "17",
      "18",
      "19",
      "2",
      "20",
+     "25",
      "3",
+     "34",
+     "35",
+     "37",
+     "39",
+     "4",
+     "5",
      "6",
      "9"
     ],
     "DU/2024/416": [
-     "10",
      "12",
+     "17",
      "18",
      "19",
      "2",
      "20",
+     "25",
      "26",
      "28",
      "3",
+     "34",
+     "35",
+     "37",
+     "39",
+     "4",
+     "5",
      "6",
      "9"
     ],
     "DU/2025/1675": [
-     "10",
      "12",
+     "17",
      "18",
      "19",
      "2",
      "20",
+     "25",
      "26",
      "28",
      "3",
+     "34",
+     "35",
+     "37",
+     "39",
+     "4",
      "44",
+     "45",
+     "47",
+     "5",
      "6",
      "9"
     ],
     "DU/2025/1795": [
-     "10",
      "114",
      "12",
+     "17",
      "18",
      "19",
      "2",
      "20",
+     "25",
      "26",
      "28",
      "3",
+     "34",
+     "35",
+     "37",
+     "39",
+     "4",
      "44",
+     "45",
+     "47",
+     "5",
      "55",
      "56",
      "6",
-     "9"
+     "9",
+     "98"
     ],
     "DU/2026/1462": [
-     "10",
      "114",
      "12",
+     "17",
      "18",
      "19",
      "2",
      "20",
+     "25",
      "26",
      "28",
      "3",
+     "34",
+     "35",
+     "37",
+     "39",
+     "4",
      "44",
+     "45",
+     "47",
+     "5",
      "55",
      "56",
      "6",
-     "9"
+     "9",
+     "98"
     ],
     "DU/2026/1485": [
-     "10",
      "12",
+     "17",
      "18",
      "2",
+     "25",
      "26",
      "3",
+     "34",
+     "35",
+     "37",
+     "39",
+     "4",
      "44",
+     "5",
      "6",
      "9"
     ],
     "DU/2026/942": [
-     "10",
      "12",
+     "17",
      "18",
      "19",
      "2",
      "20",
+     "25",
      "26",
      "28",
      "3",
+     "39",
+     "4",
      "44",
+     "45",
+     "47",
+     "5",
      "6",
      "9"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2025/1696": [
+      "1",
+      "10",
+      "11",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "DU/2025/1795": [
+      "10",
+      "100",
+      "101",
+      "102",
+      "114",
+      "12",
+      "18",
+      "19",
+      "20",
+      "26",
+      "27",
+      "3",
+      "44",
+      "45",
+      "47",
+      "55",
+      "56",
+      "57",
+      "6",
+      "9",
+      "98",
+      "99"
+     ],
+     "DU/2026/1462": [
+      "41",
+      "42"
+     ],
+     "DU/2026/1485": [
+      "12",
+      "34",
+      "35",
+      "37",
+      "9",
+      "9a"
+     ],
+     "DU/2026/755": [
+      "1",
+      "10",
+      "17",
+      "18",
+      "19",
+      "20",
+      "22",
+      "23",
+      "24",
+      "25",
+      "27",
+      "28",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "CELEX 31999L0074 art. 4–6",
+     "CELEX 32007L0043 art. 3, zał. I pkt 6–7",
+     "CELEX 32009R1099 art. 4",
+     "CELEX 32016R0429 art. 18, 84, 85",
+     "CELEX 32016R1012 art. 2",
+     "CELEX 32020R0687 art. 21, 27, 28, 39, 42, 43, 55, zał. V, X, XI",
+     "CELEX 32022R1345 art. 3",
+     "CELEX 32023R0594 art. 2, 3, 5–7, 9–12, 14",
+     "CELEX 32025R1422 art. 1–2",
+     "DU/2026/1005 (całość)",
+     "DU/2026/1043 § 3, 4, 7 ust. 8–9, 8 i załącznik ze stawkami (fragmenty)",
+     "DU/2026/1634 § 1–3, 5, 27–38 (fragmenty)",
+     "DU/2026/292 § 1–4",
+     "DU/2026/341 § 1–4",
+     "DU/2026/344 § 1–13"
+    ],
+    "nieodczytane": [
+     "DU/2026/755 art. 2 i 26 ust. 13, DU/2025/1795 art. 28, 141–144, DU/2026/1485 art. 6, DU/2021/36 art. 2 — czytane bez końcówek lub tylko w wyszukiwaniu; rozp. 2026/1043 i 2026/1634 — tylko fragmenty dotyczące modułu",
+     "CELEX 31998L0058 — nieczytana (moduł tylko ją wymienia)"
+    ],
+    "sha": "5b80db16878f"
+   },
    "otwarte": 0,
-   "porownane": 1,
-   "sha": "97e41b8e1e19",
-   "wartosci": 39
+   "porownane": 3,
+   "sha": "5b80db16878f",
+   "wartosci": 55
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-hodowla-zezwolenia-gatunki.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/12": [
      "10",
@@ -56514,14 +58226,16 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "4adbdec5c197",
+   "sha": "63b32e041680",
    "wartosci": 12
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-inspekcja-weterynaryjna.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2023/1075": [
      "11",
+     "27",
+     "28",
      "4",
      "45",
      "47",
@@ -56532,6 +58246,7 @@
     ],
     "DU/2024/12": [
      "11",
+     "3",
      "4",
      "9"
     ],
@@ -56540,6 +58255,8 @@
     ],
     "DU/2025/1675": [
      "11",
+     "27",
+     "28",
      "4",
      "45",
      "47",
@@ -56566,6 +58283,7 @@
      "18",
      "25",
      "27",
+     "28",
      "4",
      "43",
      "44",
@@ -56587,19 +58305,154 @@
      "11",
      "11b",
      "11c",
+     "27",
      "4",
      "9"
     ],
     "DU/2026/981": [
      "11",
      "11b",
+     "27",
+     "28",
      "4",
      "9"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2023/1075": [
+      "1",
+      "11",
+      "12",
+      "42",
+      "44",
+      "45",
+      "46",
+      "47",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "56",
+      "58",
+      "6",
+      "62",
+      "77",
+      "78",
+      "81",
+      "85"
+     ],
+     "DU/2024/12": [
+      "1",
+      "12",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "DU/2025/1795": [
+      "10",
+      "100",
+      "101",
+      "102",
+      "11",
+      "114",
+      "12",
+      "126",
+      "127",
+      "129",
+      "141",
+      "142",
+      "145",
+      "146",
+      "147",
+      "18",
+      "25",
+      "27",
+      "28",
+      "29",
+      "4",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "6",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "98",
+      "99"
+     ],
+     "DU/2026/1485": [
+      "11",
+      "11a",
+      "11b",
+      "11c",
+      "4",
+      "9",
+      "9a"
+     ],
+     "DU/2026/1649": [
+      "§ 1",
+      "§ 10",
+      "§ 11",
+      "§ 12",
+      "§ 13",
+      "§ 14",
+      "§ 15",
+      "§ 16",
+      "§ 17",
+      "§ 2",
+      "§ 3",
+      "§ 4",
+      "§ 5",
+      "§ 6",
+      "§ 7",
+      "§ 8",
+      "§ 9"
+     ],
+     "DU/2026/981": [
+      "21f",
+      "21g",
+      "21h",
+      "21i",
+      "21j"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "CELEX 32016R0429 art. 18"
+    ],
+    "nieodczytane": [
+     "art. 1 i 113 ustawy 2025/1795 — część wydruku (zakres ustawy, zmiany UIW do art. 24a)",
+     "art. 52a–52c dawnej ustawy 2023/1075 — nie czytano"
+    ],
+    "sha": "df7e4ea9433e"
+   },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "d47691960765",
+   "sha": "df7e4ea9433e",
    "wartosci": 16
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-jakosc-opieka-zdrowotna.md": {
@@ -56747,14 +58600,17 @@
    "wartosci": 2
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-medyczne-szczegolowy.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2021/1342": [
      "13",
      "20",
      "23",
+     "26",
      "27",
      "28",
+     "53",
+     "64",
      "68",
      "69",
      "9"
@@ -56764,8 +58620,11 @@
      "20",
      "20a",
      "23",
+     "26",
      "27",
      "28",
+     "53",
+     "67q",
      "67s",
      "67t",
      "67x",
@@ -56776,11 +58635,14 @@
      "9"
     ],
     "DU/2025/1461": [
+     "109",
      "13",
      "20",
      "23",
+     "26",
      "27",
      "28",
+     "53",
      "68",
      "69",
      "9"
@@ -56789,8 +58651,10 @@
      "13",
      "20",
      "23",
+     "26",
      "27",
      "28",
+     "53",
      "68",
      "69",
      "9"
@@ -56800,8 +58664,10 @@
      "20",
      "20a",
      "23",
+     "26",
      "27",
      "28",
+     "53",
      "68",
      "69",
      "9"
@@ -56810,7 +58676,9 @@
      "13",
      "20",
      "23",
+     "26",
      "27",
+     "278",
      "28",
      "415",
      "430",
@@ -56819,15 +58687,111 @@
      "445",
      "446",
      "471",
+     "53",
      "68",
      "69",
      "9"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2021/1342": [
+      "53",
+      "54",
+      "63",
+      "64",
+      "67",
+      "68",
+      "76",
+      "77",
+      "83",
+      "89",
+      "95"
+     ],
+     "DU/2024/581": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "20a",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "50",
+      "52",
+      "53",
+      "54",
+      "59",
+      "6",
+      "61",
+      "64",
+      "65",
+      "67",
+      "67q",
+      "67r",
+      "67s",
+      "67t",
+      "67v",
+      "67w",
+      "67x",
+      "67y",
+      "67z",
+      "67za",
+      "67zb",
+      "67zc",
+      "67zd",
+      "67ze",
+      "67zf",
+      "67zi",
+      "68",
+      "69",
+      "7",
+      "8",
+      "9"
+     ],
+     "DU/2025/1461": [
+      "109"
+     ],
+     "DU/2026/468": [
+      "16",
+      "17",
+      "231",
+      "245",
+      "27",
+      "278",
+      "278_1",
+      "290",
+      "30",
+      "35"
+     ],
+     "DU/2026/795": [
+      "361",
+      "415",
+      "430",
+      "441",
+      "442_1",
+      "444",
+      "445",
+      "446",
+      "471"
+     ]
+    },
+    "data": "2026-12-24",
+    "sha": "1e3fe85fc5c0"
+   },
    "otwarte": 0,
-   "porownane": 9,
-   "sha": "8cfad6ce7be6",
-   "wartosci": 31
+   "porownane": 13,
+   "sha": "1e3fe85fc5c0",
+   "wartosci": 33
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne.md": {
    "data": "2026-12-23",
@@ -57065,45 +59029,55 @@
    "wartosci": 6
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-prawa-pacjenta-framework.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2021/1342": [
      "17",
      "29",
+     "3",
+     "64",
      "83"
     ],
     "DU/2023/1692": [
      "17",
-     "29"
+     "29",
+     "3"
     ],
     "DU/2024/581": [
      "17",
      "29",
+     "3",
      "67v",
      "67w",
      "67zc",
      "67ze"
     ],
     "DU/2025/1461": [
+     "109",
      "17",
-     "29"
+     "29",
+     "3"
     ],
     "DU/2026/156": [
      "17",
-     "29"
+     "29",
+     "3"
     ],
     "DU/2026/1628": [
      "17",
-     "29"
+     "29",
+     "3"
     ],
     "DU/2026/37": [
      "17",
      "29",
+     "3",
      "7a"
     ],
     "DU/2026/795": [
      "17",
      "29",
+     "3",
      "361",
      "415",
      "430",
@@ -57114,10 +59088,109 @@
      "446"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2021/1342": [
+      "53",
+      "54",
+      "63",
+      "64",
+      "67",
+      "68",
+      "76",
+      "77",
+      "83",
+      "89",
+      "95"
+     ],
+     "DU/2023/1675": [
+      "1"
+     ],
+     "DU/2024/581": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "20a",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "4",
+      "50",
+      "52",
+      "53",
+      "54",
+      "59",
+      "6",
+      "61",
+      "64",
+      "65",
+      "67",
+      "67q",
+      "67r",
+      "67s",
+      "67t",
+      "67v",
+      "67w",
+      "67x",
+      "67y",
+      "67z",
+      "67za",
+      "67zb",
+      "67zc",
+      "67zd",
+      "67ze",
+      "67zf",
+      "67zi",
+      "68",
+      "69",
+      "7",
+      "8",
+      "9"
+     ],
+     "DU/2025/1228": [
+      "13",
+      "13a",
+      "13b",
+      "13c",
+      "13d",
+      "13e",
+      "13f"
+     ],
+     "DU/2025/1461": [
+      "109"
+     ],
+     "DU/2026/468": [
+      "17",
+      "231"
+     ],
+     "DU/2026/795": [
+      "361",
+      "415",
+      "430",
+      "441",
+      "442_1",
+      "444",
+      "445",
+      "446"
+     ]
+    },
+    "data": "2026-12-24",
+    "sha": "222f35742f84"
+   },
    "otwarte": 0,
-   "porownane": 8,
-   "sha": "d42dcf6154e1",
-   "wartosci": 39
+   "porownane": 12,
+   "sha": "222f35742f84",
+   "wartosci": 44
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-produkty-biobojcze.md": {
    "data": "2026-12-23",
@@ -57251,11 +59324,12 @@
    "wartosci": 2
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-psycholog-zawod.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2019/1026": [
      "13",
      "16",
+     "17",
      "18",
      "3",
      "4",
@@ -57264,6 +59338,7 @@
     "DU/2021/1342": [
      "13",
      "16",
+     "17",
      "18",
      "3",
      "4",
@@ -57274,6 +59349,7 @@
     "DU/2024/917": [
      "13",
      "16",
+     "17",
      "18",
      "3",
      "4",
@@ -57281,7 +59357,12 @@
     ],
     "DU/2025/1461": [
      "13",
+     "130",
+     "147",
+     "150",
      "16",
+     "161",
+     "17",
      "18",
      "3",
      "4",
@@ -57291,7 +59372,12 @@
     ],
     "DU/2026/1362": [
      "13",
+     "130",
+     "147",
+     "150",
      "16",
+     "161",
+     "17",
      "18",
      "3",
      "4",
@@ -57301,7 +59387,12 @@
     ],
     "DU/2026/795": [
      "13",
+     "130",
+     "147",
+     "150",
      "16",
+     "161",
+     "17",
      "18",
      "3",
      "4",
@@ -57310,10 +59401,74 @@
      "94"
     ]
    },
-   "otwarte": 0,
-   "porownane": 1,
-   "sha": "872b83227e15",
-   "wartosci": 7
+   "odczyt": {
+    "akty": {
+     "DU/2019/1026": [
+      "1",
+      "11",
+      "12",
+      "13",
+      "14",
+      "16",
+      "19",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "8",
+      "9"
+     ],
+     "DU/2026/187": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "126",
+      "127",
+      "128",
+      "129",
+      "13",
+      "130",
+      "139",
+      "14",
+      "144",
+      "145",
+      "147",
+      "148",
+      "149",
+      "15",
+      "150",
+      "151",
+      "16",
+      "160",
+      "161",
+      "17",
+      "18",
+      "2",
+      "23",
+      "24",
+      "3",
+      "4",
+      "5",
+      "87",
+      "9",
+      "94"
+     ],
+     "DU/2026/515": [
+      "1"
+     ]
+    },
+    "data": "2026-12-24",
+    "nieodczytane": [
+     "Status faktyczny samorządu i Komitetu (strona gov.pl/web/rodzina) — nie sprawdzano; art. 17 ust. 9 i art. 5 ust. 6–7 ustawy 2026/187 obejrzane częściowo"
+    ],
+    "sha": "e98d82bf4e58"
+   },
+   "otwarte": 2,
+   "porownane": 5,
+   "sha": "e98d82bf4e58",
+   "wartosci": 15
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-rolne-zywnosc-weterynaria.md": {
    "data": "2026-12-23",
@@ -57464,7 +59619,7 @@
    "wartosci": 9
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-system-informacji-ochrona-zdrowia-SIOZ.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1620": [
      "1",
@@ -57479,6 +59634,7 @@
      "20",
      "24",
      "26",
+     "3",
      "35",
      "37",
      "38",
@@ -57508,6 +59664,7 @@
      "24",
      "26",
      "29",
+     "3",
      "35",
      "37",
      "38",
@@ -57537,6 +59694,7 @@
      "20",
      "24",
      "26",
+     "3",
      "31b",
      "31d",
      "35",
@@ -57573,6 +59731,7 @@
      "20",
      "24",
      "26",
+     "3",
      "35",
      "37",
      "38",
@@ -57612,6 +59771,7 @@
      "20",
      "24",
      "26",
+     "3",
      "31b",
      "31d",
      "35",
@@ -57647,6 +59807,7 @@
      "20",
      "24",
      "26",
+     "3",
      "35",
      "37",
      "38",
@@ -57661,6 +59822,13 @@
      "6",
      "7"
     ],
+    "DU/2026/1607": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
     "DU/2026/1628": [
      "1",
      "10",
@@ -57674,6 +59842,7 @@
      "20",
      "24",
      "26",
+     "3",
      "35",
      "37",
      "38",
@@ -57701,6 +59870,7 @@
      "20",
      "24",
      "26",
+     "3",
      "35",
      "37",
      "38",
@@ -57729,6 +59899,7 @@
      "20",
      "24",
      "26",
+     "3",
      "35",
      "37",
      "38",
@@ -57754,6 +59925,7 @@
      "20",
      "24",
      "26",
+     "3",
      "35",
      "37",
      "38",
@@ -57787,6 +59959,7 @@
      "20",
      "24",
      "26",
+     "3",
      "35",
      "37",
      "38",
@@ -57806,9 +59979,108 @@
      "8a"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2024/581": [
+      "23",
+      "24",
+      "26",
+      "29",
+      "9"
+     ],
+     "DU/2025/1461": [
+      "59aa"
+     ],
+     "DU/2025/1705": [
+      "3",
+      "5"
+     ],
+     "DU/2026/1304": [
+      "1",
+      "10",
+      "11",
+      "11a",
+      "11b",
+      "11c",
+      "11d",
+      "11e",
+      "12",
+      "13a",
+      "13b",
+      "15",
+      "16",
+      "17",
+      "17a",
+      "17c",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "5",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "5a",
+      "6",
+      "7",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "8c",
+      "8d",
+      "9a",
+      "9b"
+     ],
+     "DU/2026/1607": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "DU/2026/37": [
+      "41a",
+      "42"
+     ]
+    },
+    "data": "2026-12-24",
+    "nieodczytane": [
+     "art. 95l u.ś. — przeczytany początek (poziomy szpitali), moduł tylko odsyła",
+     "rozporządzenia wykonawcze do USIOZ — moduł sam zaznacza, że ich nie czytano"
+    ],
+    "sha": "1c7e02c8ca89"
+   },
    "otwarte": 0,
    "porownane": 13,
-   "sha": "e79400437bcf",
+   "sha": "1c7e02c8ca89",
    "wartosci": 20
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-zawod-lekarza.md": {
@@ -60516,7 +62788,7 @@
    "wartosci": 5
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-adwokatura.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2020/823": [
      "1",
@@ -60544,6 +62816,7 @@
      "85",
      "91",
      "91a",
+     "91d",
      "95j"
     ],
     "DU/2024/334": [
@@ -60654,18 +62927,109 @@
      "91"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2020/823": [
+      "10"
+     ],
+     "DU/2024/1564": [
+      "1",
+      "3",
+      "37a",
+      "4",
+      "49",
+      "4b",
+      "4c",
+      "6",
+      "64",
+      "66",
+      "7",
+      "75a",
+      "75e",
+      "77",
+      "78a",
+      "79",
+      "81",
+      "82",
+      "83",
+      "85",
+      "86",
+      "88",
+      "88a",
+      "89",
+      "91",
+      "91a",
+      "91b",
+      "91c",
+      "91d",
+      "93",
+      "95j"
+     ],
+     "DU/2025/383": [
+      "115",
+      "212",
+      "216",
+      "217"
+     ],
+     "DU/2026/1290": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "DU/2026/143": [
+      "9"
+     ],
+     "DU/2026/468": [
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "8"
+     ],
+     "DU/2026/490": [
+      "178",
+      "180",
+      "90"
+     ],
+     "DU/2026/795": [
+      "118",
+      "471",
+      "750"
+     ],
+     "DU/2026/846": [
+      "2",
+      "35"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "Dz.U. 2016/1430 (status w ELI)"
+    ],
+    "nieodczytane": [
+     "uchwała NRA nr 174/2026 — nie otwierano strony samorządu",
+     "ustawa 2026/731 art. 1 — tylko nowe brzmienie art. 12 ust. 1 URP",
+     "art. 213–215 KK — tylko odesłanie zakresem"
+    ],
+    "sha": "6d415359b571"
+   },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "e2302a86b511",
+   "sha": "6d415359b571",
    "wartosci": 5
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-komornicy-sadowi-zawod.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1564": [
      "10",
      "25",
      "27",
+     "28",
      "29",
      "34",
      "36",
@@ -60676,6 +63040,7 @@
      "10",
      "25",
      "27",
+     "28",
      "29",
      "34",
      "36",
@@ -60686,6 +63051,7 @@
      "10",
      "25",
      "27",
+     "28",
      "29",
      "34",
      "36",
@@ -60698,18 +63064,22 @@
      "25",
      "252",
      "27",
+     "28",
      "29",
      "34",
      "36",
      "41",
      "44",
      "767",
+     "767_2",
+     "767_4",
      "824"
     ],
     "DU/2026/614": [
      "10",
      "25",
      "27",
+     "28",
      "29",
      "34",
      "36",
@@ -60718,21 +63088,124 @@
     ],
     "DU/2026/881": [
      "10",
+     "175",
      "227",
+     "228",
      "25",
      "252",
      "27",
+     "28",
      "29",
      "34",
      "36",
+     "37",
      "41",
      "44"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2019/1321": [
+      "§ 4"
+     ],
+     "DU/2024/377": [
+      "18",
+      "19",
+      "20",
+      "21",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "34",
+      "41",
+      "44",
+      "45",
+      "47"
+     ],
+     "DU/2025/1228": [
+      "25"
+     ],
+     "DU/2026/468": [
+      "767",
+      "767_1",
+      "767_2",
+      "767_3",
+      "767_4",
+      "768",
+      "824"
+     ],
+     "DU/2026/881": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "165",
+      "166",
+      "175",
+      "19",
+      "2",
+      "222",
+      "223",
+      "224",
+      "225",
+      "226",
+      "227",
+      "228",
+      "229",
+      "230",
+      "231",
+      "232",
+      "233",
+      "234",
+      "235",
+      "236",
+      "237",
+      "238",
+      "239",
+      "240",
+      "241",
+      "242",
+      "243",
+      "244",
+      "245",
+      "246",
+      "247",
+      "248",
+      "249",
+      "250",
+      "251",
+      "252",
+      "253",
+      "254",
+      "255",
+      "256",
+      "257",
+      "258",
+      "259",
+      "260",
+      "3",
+      "35",
+      "36",
+      "37",
+      "4",
+      "5",
+      "8",
+      "9"
+     ]
+    },
+    "data": "2026-12-24",
+    "nieodczytane": [
+     "DU/2019/1321 § 1–2 — wydruk końcowej części (§ 2 ust. 4–5, § 3–6)"
+    ],
+    "sha": "c71f58b761f1"
+   },
    "otwarte": 0,
-   "porownane": 10,
-   "sha": "cddb72778a29",
-   "wartosci": 19
+   "porownane": 11,
+   "sha": "c71f58b761f1",
+   "wartosci": 21
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-lekarz-sadowy.md": {
    "data": "2026-12-23",
@@ -61774,7 +64247,7 @@
    "wartosci": 1
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-BronAmunU-pozwolenia-cofniecie-strzelnice.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/485": [
      "10",
@@ -61816,6 +64289,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
@@ -61824,6 +64298,9 @@
     ],
     "DU/2025/1691": [
      "10",
+     "122a",
+     "122c",
+     "122f",
      "13",
      "137",
      "15",
@@ -61857,10 +64334,12 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
      "7",
+     "7a",
      "9"
     ],
     "DU/2025/34": [
@@ -61898,6 +64377,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
@@ -61942,6 +64422,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
@@ -61982,6 +64463,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
@@ -62026,6 +64508,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
@@ -62066,6 +64549,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
@@ -62105,6 +64589,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "7",
@@ -62144,6 +64629,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
@@ -62187,6 +64673,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
@@ -62228,6 +64715,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
@@ -62269,6 +64757,7 @@
      "47",
      "48",
      "49",
+     "5",
      "50",
      "51",
      "54",
@@ -62276,10 +64765,175 @@
      "9"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2023/364": [
+      "§ 1",
+      "§ 10",
+      "§ 11",
+      "§ 12",
+      "§ 13",
+      "§ 14",
+      "§ 2",
+      "§ 3",
+      "§ 4",
+      "§ 5",
+      "§ 6",
+      "§ 7",
+      "§ 8",
+      "§ 9"
+     ],
+     "DU/2024/1673": [
+      "11aa",
+      "9g"
+     ],
+     "DU/2024/485": [
+      "1",
+      "10",
+      "10a",
+      "10b",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "15a",
+      "15b",
+      "15c",
+      "15d",
+      "15e",
+      "15f",
+      "15g",
+      "15h",
+      "15i",
+      "15j",
+      "15k",
+      "15l",
+      "16",
+      "17",
+      "18",
+      "19",
+      "19a",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "44a",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "6",
+      "7",
+      "8",
+      "8a",
+      "9"
+     ],
+     "DU/2024/503": [
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4"
+     ],
+     "DU/2025/1691": [
+      "107",
+      "122a",
+      "122c",
+      "122d",
+      "122e",
+      "122f",
+      "127",
+      "128",
+      "129",
+      "17",
+      "7",
+      "77",
+      "7a",
+      "8",
+      "80"
+     ],
+     "DU/2025/1795": [
+      "109"
+     ],
+     "DU/2025/539": [
+      "42",
+      "54"
+     ],
+     "DU/2025/636": [
+      "15aa",
+      "15aaa",
+      "6",
+      "6a"
+     ],
+     "DU/2026/1342": [
+      "106",
+      "263"
+     ],
+     "DU/2026/143": [
+      "177",
+      "53"
+     ],
+     "DU/2026/159": [
+      "18a",
+      "18aa",
+      "6"
+     ],
+     "DU/2026/1646": [
+      "5"
+     ],
+     "DU/2026/187": [
+      "137",
+      "161",
+      "5"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "metadane ELI: DU/1999/549, DU/2012/213 (uchylone przez DU/2024/503)"
+    ],
+    "nieodczytane": [
+     "DU/2024/485 art. 56 — czytaj.py go nie wyświetla",
+     "DU/2024/1673 art. 11a — odczytany do ust. 6",
+     "orzeczenia NSA/WSA z sekcji 3 — CBOSA HTTP 503; II OSK 1097/11 nieznalezione w innych źródłach"
+    ],
+    "sha": "4847e58b4e16"
+   },
    "otwarte": 0,
    "porownane": 11,
-   "sha": "7f9ba69aeafa",
-   "wartosci": 37
+   "sha": "4847e58b4e16",
+   "wartosci": 38
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-przepisy-wprowadzajace-DR13.md": {
    "data": "2026-12-23",
@@ -62478,88 +65132,124 @@
    "wartosci": 3
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1907": [
      "106",
+     "116",
      "118",
      "119",
      "12",
+     "13",
      "14fa",
      "15",
+     "17",
+     "18",
      "27",
+     "29",
      "3",
      "31",
+     "36",
      "38",
      "4",
      "5",
      "7",
      "74",
+     "8",
      "82",
      "93"
     ],
     "DU/2025/1691": [
      "106",
+     "116",
      "118",
      "119",
      "12",
+     "13",
      "15",
+     "17",
+     "18",
      "27",
+     "29",
      "3",
      "31",
+     "36",
      "38",
      "4",
      "5",
      "7",
      "74",
+     "7a",
      "7b",
+     "8",
      "82",
      "93"
     ],
     "DU/2025/188": [
      "12",
+     "13",
      "14fa",
      "15",
+     "17",
+     "18",
      "27",
+     "29",
      "3",
      "31",
+     "36",
      "38",
      "4",
      "5",
      "7",
-     "7b"
+     "7a",
+     "7b",
+     "8"
     ],
     "DU/2025/244": [
      "12",
+     "13",
      "15",
+     "17",
+     "18",
      "27",
+     "29",
      "3",
      "31",
      "35",
+     "36",
      "4",
      "5",
-     "7"
+     "7",
+     "8"
     ],
     "DU/2025/712": [
      "106",
+     "116",
      "118",
      "119",
      "12",
+     "13",
      "15",
+     "17",
+     "18",
      "27",
+     "29",
      "3",
      "31",
+     "36",
      "38",
      "4",
      "5",
      "7",
      "74",
+     "8",
      "82",
      "93"
     ],
     "DU/2026/1473": [
      "105e",
      "106",
+     "116",
      "118",
      "119",
      "12",
@@ -62571,81 +65261,332 @@
      "124j",
      "124k",
      "124n",
+     "13",
      "15",
+     "17",
+     "18",
      "27",
+     "29",
      "3",
      "31",
+     "36",
      "37r",
      "38",
      "4",
      "5",
      "7",
      "74",
+     "74c",
+     "8",
      "82",
      "93"
     ],
     "DU/2026/490": [
      "106",
+     "116",
      "118",
      "119",
      "12",
      "124a",
+     "13",
      "15",
+     "17",
+     "18",
      "27",
+     "29",
      "3",
      "31",
+     "36",
      "38",
      "4",
+     "445",
      "5",
      "7",
      "74",
+     "8",
      "82",
      "93"
     ],
     "DU/2026/574": [
      "12",
+     "13",
      "15",
+     "17",
+     "18",
      "27",
+     "29",
      "3",
      "31",
      "4",
      "5",
      "7",
-     "7b"
+     "7a",
+     "7b",
+     "8"
     ],
     "DU/2026/815": [
      "12",
+     "13",
      "15",
+     "17",
+     "18",
      "27",
+     "29",
      "3",
      "31",
+     "36",
      "38",
      "4",
      "5",
-     "7"
+     "7",
+     "8"
     ],
     "DU/2026/937": [
      "106",
+     "116",
      "118",
      "119",
      "12",
+     "13",
      "15",
+     "17",
+     "18",
      "27",
+     "29",
      "3",
      "31",
+     "36",
      "38",
      "4",
      "5",
      "7",
      "74",
+     "8",
      "82",
      "93"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/1997/968": [
+      "§ 1",
+      "§ 10",
+      "§ 2",
+      "§ 3",
+      "§ 4",
+      "§ 5",
+      "§ 6",
+      "§ 7",
+      "§ 8",
+      "§ 9"
+     ],
+     "DU/2020/2261": [
+      "10",
+      "25",
+      "28",
+      "29",
+      "30",
+      "38",
+      "8"
+     ],
+     "DU/2024/1907": [
+      "5"
+     ],
+     "DU/2025/1366": [
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+     ],
+     "DU/2025/188": [
+      "1",
+      "14",
+      "14fa",
+      "14g",
+      "15",
+      "16",
+      "17",
+      "2",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "7a",
+      "7b"
+     ],
+     "DU/2025/244": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "DU/2025/900": [
+      "1",
+      "2",
+      "3"
+     ],
+     "DU/2026/1159": [
+      "1",
+      "2"
+     ],
+     "DU/2026/1372": [
+      "82"
+     ],
+     "DU/2026/143": [
+      "53"
+     ],
+     "DU/2026/1473": [
+      "105b",
+      "105e",
+      "106",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "124a",
+      "124b",
+      "124c",
+      "124d",
+      "124e",
+      "124f",
+      "124g",
+      "124h",
+      "124i",
+      "124j",
+      "124k",
+      "124l",
+      "124m",
+      "124n",
+      "13",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "37r",
+      "37u",
+      "74",
+      "74a",
+      "74b",
+      "74c",
+      "75",
+      "76",
+      "80",
+      "80a",
+      "80b",
+      "80c",
+      "81",
+      "81a",
+      "82",
+      "82a",
+      "83",
+      "93",
+      "97g"
+     ],
+     "DU/2026/1579": [
+      "§ 220",
+      "§ 238",
+      "§ 303",
+      "§ 304",
+      "§ 305",
+      "§ 306",
+      "§ 307",
+      "§ 308",
+      "§ 309",
+      "§ 310",
+      "§ 311",
+      "§ 312",
+      "§ 313",
+      "§ 314",
+      "§ 315",
+      "§ 316",
+      "§ 318",
+      "§ 319",
+      "§ 394",
+      "§ 395"
+     ],
+     "DU/2026/468": [
+      "189"
+     ],
+     "DU/2026/490": [
+      "422",
+      "445"
+     ],
+     "DU/2026/795": [
+      "415",
+      "435"
+     ],
+     "DU/2026/815": [
+      "27",
+      "5"
+     ]
+    },
+    "data": "2026-12-24",
+    "nieodczytane": [
+     "DU/2026/1579 § 317 — odczytany do ust. 1 pkt 3 lit. b (moduł powołuje tylko zakres §§ 311–319)",
+     "ustawa z 4.04.2014 o świadczeniach odszkodowawczych i ustawa z 30.10.2002 — moduł odsyła do nich bez treści",
+     "uchwała NSA I OPS 4/10 — CBOSA HTTP 503, dostępne tylko streszczenie z cytatem sentencji (lexfire.pl)"
+    ],
+    "sha": "a6f946518828"
+   },
    "otwarte": 0,
-   "porownane": 5,
-   "sha": "20d85b6689e3",
-   "wartosci": 17
+   "porownane": 4,
+   "sha": "a6f946518828",
+   "wartosci": 19
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-SKW-SWW.md": {
    "data": "2026-12-23",
@@ -62799,42 +65740,51 @@
    "wartosci": 3
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-informacje-niejawne.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/1209": [
      "21",
      "22",
      "23",
      "29",
+     "3",
+     "33",
      "35",
      "36",
      "37",
      "38",
      "39",
-     "7"
+     "4",
+     "7",
+     "72"
     ],
     "DU/2025/1691": [
      "21",
      "22",
      "23",
      "29",
+     "33",
      "35",
      "36",
      "37",
      "38",
      "39",
-     "7"
+     "4",
+     "7",
+     "72"
     ],
     "DU/2026/157": [
      "21",
      "22",
      "23",
      "29",
+     "33",
      "35",
      "36",
      "37",
      "38",
      "39",
+     "4",
      "7"
     ],
     "DU/2026/937": [
@@ -62842,21 +65792,55 @@
      "22",
      "23",
      "29",
+     "33",
      "35",
      "36",
      "37",
      "38",
      "39",
-     "7"
+     "4",
+     "7",
+     "72"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2025/1209": [
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "5",
+      "72"
+     ]
+    },
+    "data": "2026-12-24",
+    "sha": "06d5ce557d41"
+   },
    "otwarte": 0,
-   "porownane": 3,
-   "sha": "ea441bd26be6",
-   "wartosci": 5
+   "porownane": 6,
+   "sha": "06d5ce557d41",
+   "wartosci": 9
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-obrona-ojczyzny-mobilizacja.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2022/655": [
      "34",
@@ -62934,10 +65918,82 @@
      "84"
     ]
    },
-   "otwarte": 0,
-   "porownane": 5,
-   "sha": "36115273417d",
-   "wartosci": 8
+   "odczyt": {
+    "akty": {
+     "DU/2024/1354": [
+      "zał. nr 3",
+      "§ 1",
+      "§ 3"
+     ],
+     "DU/2025/1691": [
+      "127",
+      "127a",
+      "129"
+     ],
+     "DU/2026/1730": [
+      "31",
+      "32",
+      "33",
+      "34",
+      "40",
+      "48a",
+      "59",
+      "60",
+      "616",
+      "617",
+      "618",
+      "619",
+      "62",
+      "620",
+      "621",
+      "622",
+      "623",
+      "624",
+      "625",
+      "626",
+      "627",
+      "628",
+      "629",
+      "63",
+      "630",
+      "631",
+      "632",
+      "633",
+      "634",
+      "635",
+      "636",
+      "637",
+      "638",
+      "639",
+      "64",
+      "640",
+      "641",
+      "650",
+      "777",
+      "82",
+      "824",
+      "84"
+     ],
+     "DU/2026/1733": [
+      "36",
+      "39"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "DU/2024/1184 i DU/2024/1387: pouczenia we wzorach decyzji"
+    ],
+    "nieodczytane": [
+     "KPK, KK i ustawa o zarządzaniu kryzysowym w nagłówku: sprawdzone tylko numery zmienianych artykułów i daty wejścia w życie w aktach zmieniających; moduł nie opisuje treści tych przepisów",
+     "listy artykułów „przyszłe ujęte w t.j.” z 2020/2320: porównane częściowo (maszynowo)",
+     "art. 70, 71, 276, 279, 525 UOO: pobrane, sprawdzone jedynie przez treść nowelizacji"
+    ],
+    "sha": "324ebd68c1e1"
+   },
+   "otwarte": 1,
+   "porownane": 6,
+   "sha": "324ebd68c1e1",
+   "wartosci": 10
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-policja.md": {
    "data": "2026-12-23",
@@ -64445,13 +67501,14 @@
    "wartosci": 0
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-maly-ruch-graniczny.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/1997/483": [
      "1",
      "10",
      "2",
      "3",
+     "33",
      "4",
      "47",
      "5",
@@ -64477,6 +67534,21 @@
      "10",
      "2",
      "3",
+     "33",
+     "4",
+     "47",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "DU/2026/862": [
+     "1",
+     "10",
+     "2",
+     "3",
+     "33",
      "4",
      "47",
      "5",
@@ -64486,9 +67558,76 @@
      "9"
     ]
    },
+   "odczyt": {
+    "akty": {
+     "DU/2025/1079": [
+      "302",
+      "303",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "434",
+      "44",
+      "45",
+      "46",
+      "465",
+      "47",
+      "48"
+     ],
+     "DU/2025/876": [
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4"
+     ],
+     "DU/2026/1253": [
+      "§ 1",
+      "§ 2"
+     ],
+     "DU/2026/413": [
+      "§ 1",
+      "§ 2"
+     ],
+     "DU/2026/862": [
+      "106",
+      "109a",
+      "109b",
+      "110a"
+     ],
+     "DU/2026/919": [
+      "17a"
+     ]
+    },
+    "data": "2026-12-24",
+    "inne": [
+     "CELEX 32006R1931 art. 1-21 i załącznik",
+     "CELEX 32007D0801 art. 1",
+     "CELEX 32011R1342 art. 1-2 i załącznik",
+     "CELEX 32017R0850 art. 1-2",
+     "CELEX 32018R1806 zał. II (Ukraina, przypis 13)",
+     "DU/2009/859",
+     "DU/2016/665",
+     "MP/2009/785",
+     "MP/2009/786"
+    ],
+    "nieodczytane": [
+     "Konstytucja i ustawa o umowach międzynarodowych: tylko w nagłówku, moduł nie powołuje ich artykułów; sprawdzone metadane ELI",
+     "treść umów z Czechami, Słowacją i Niemcami oraz umowy z Białorusią: tylko metadane ELI (umowy wzmiankowane historycznie)",
+     "umowa PL–Ukraina: załączniki 1–4 w wersji polskiej (listy miejscowości, organy, dokumenty)"
+    ],
+    "sha": "249ed20c5c59"
+   },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "f2d62750eeed",
+   "sha": "249ed20c5c59",
    "wartosci": 20
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-rejestr-zrodla-prawa-lifecycle.md": {

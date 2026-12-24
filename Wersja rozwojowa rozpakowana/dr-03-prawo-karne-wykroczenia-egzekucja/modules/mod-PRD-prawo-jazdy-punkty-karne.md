@@ -14,8 +14,8 @@
 
 | Akt | Dz.U. | Status | Uwaga |
 |---|---|---|---|
-| Prawo o ruchu drogowym (PRD) | Dz.U. 2024 poz. 1251 t.j. ze zm. | ze zm. po t.j. (ELI 2026-10-09): Dz.U. 2025 poz. 820, 1006, 1676, 1734, 1843, 1872, Dz.U. 2026 poz. 180, 982; zapowiedź Dz.U. 2026 poz. 875 (01.01.2027), 1073 (11.05.2027) | Weryfikuj aktualny t.j. i brzmienie art. — ELI (RZĄD 1) |
-| Ustawa o kierujących pojazdami (u.k.p.) | Dz.U. 2025 poz. 1226 t.j. ze zm. | ze zm. po t.j. (ELI 2026-10-09): Dz.U. 2025 poz. 1676, 1872, Dz.U. 2026 poz. 180, 982; zapowiedź Dz.U. 2026 poz. 187 (19.05.2028) | Aktualny t.j. i brzmienie art. — weryfikuj ELI |
+| Prawo o ruchu drogowym (PRD) | Dz.U. 2024 poz. 1251 t.j. ze zm. | ze zm. po t.j. (ELI 2026-10-09): Dz.U. 2025 poz. 820, 1006, 1676, 1734, 1843, 1872, Dz.U. 2026 poz. 180, 982, 1466, 1646; zapowiedź Dz.U. 2026 poz. 875 (01.01.2027), 1073 (11.05.2027) | Weryfikuj aktualny t.j. i brzmienie art. — ELI (RZĄD 1) |
+| Ustawa o kierujących pojazdami (u.k.p.) | Dz.U. 2025 poz. 1226 t.j. ze zm. | ze zm. po t.j. (ELI 2026-10-09): Dz.U. 2025 poz. 1676, 1872, Dz.U. 2026 poz. 180, 982, 1466; zapowiedź Dz.U. 2026 poz. 187 (19.05.2028) | Aktualny t.j. i brzmienie art. — weryfikuj ELI |
 | Ustawa o zmianie PRD (BRD I) | Dz.U. 2025 poz. 1676 | Ogł. 2.12.2025; zasadniczo od 3.03.2026 (okres próbny, art. 91–92 u.k.p., oraz art. 103 ust. 1 pkt 3 i 6 u.k.p. stosowane dopiero od 4.09.2026: art. 9 ust. 1, zm. 2026/180); część od 3.12.2025, 17.12.2025, 3.06.2026 i 3.09.2026 (art. 22) ✅ [VER: ELI DU/2025/1676 text.pdf, RZĄD 1, 2026-10-20] | Prawo jazdy od 17 lat, cofnięcie za jazdę po zatrzymaniu |
 | Ustawa o poprawie BRD (BRD II) | Dz.U. 2025 poz. 1872 | W życie 29.01.2026; PRD art. 60 ust. 5, 135, 135a i u.k.p. art. 102 od 30.03.2026 (art. 9) ✅ [VER: ELI DU/2025/1872 text.pdf, RZĄD 1, 2026-10-20] | Nielegalne wyścigi, drift, brawurowa jazda — KK i KW |
 | Rozp. MSWiA ws. ewidencji kierujących | Dz.U. 2026 poz. 724 (nowe) | W życie 03.06.2026 | **ZASTĄPIONE**: Dz.U. 2023 poz. 1897 ze zm. Dz.U. 2026 poz. 144 → nowe rozporządzenie 29.05.2026 |

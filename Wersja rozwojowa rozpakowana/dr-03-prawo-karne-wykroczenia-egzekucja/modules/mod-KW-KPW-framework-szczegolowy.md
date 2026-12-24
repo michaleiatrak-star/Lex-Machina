@@ -201,7 +201,7 @@ ART. 86c KW (NOWY — od 29.01.2026) — CELOWY DRIFT / POŚLIZG:
   ⚠️ KLUCZOWY ELEMENT ZNAMION: CELOWOŚĆ — niezamierzony poślizg ≠ wykroczenie z art. 86c
 
 ORGANIZOWANIE SPOTKAŃ MOTORYZACYJNYCH BEZ ZGŁOSZENIA:
-  → ≥10 pojazdów = obowiązek zgłoszenia organowi gminy
+  → więcej niż 10 pojazdów = obowiązek zgłoszenia organowi gminy
   → Art. 52aa KW (od 29.01.2026): organizator / przewodniczący spotkania bez wymaganego
     zawiadomienia (art. 65ja PRD) — kara ograniczenia wolności albo grzywny NIE NIŻSZEJ
     niż 2 000 zł (§ 1); umyślny uczestnik — grzywna (§ 2); nie-kierujący uczestnik

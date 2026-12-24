@@ -32,6 +32,8 @@ uczestniczących państw.
   dzień akcesji Polski do UE)
 - Rozporządzenie Rady (UE) 2017/1939 (ustanowienie EPPO — wzmocniona
   współpraca)
+- Rozporządzenie (UE) 2018/1805 — wzajemne uznawanie nakazów zabezpieczenia
+  i nakazów konfiskaty; stosowane wprost od 19.12.2020
 
 ## Struktura KPK Dział XIII — mapa rozdziałów
 
@@ -39,7 +41,8 @@ uczestniczących państw.
 Rozdz. 61 — Immunitety dyplomatyczne/konsularne (art. 578-584)
 Rozdz. 62 — Pomoc prawna i doręczenia (art. 585-589f; wspólny zespół
   śledczy: art. 589b-589f)
-Rozdz. 62a-62b — Zatrzymanie dowodów i zabezpieczenie mienia w UE (od art. 589g)
+Rozdz. 62a-62b — Zatrzymanie dowodów i zabezpieczenie mienia w UE (od art. 589g);
+  mienie wobec państw związanych rozp. (UE) 2018/1805 — to rozporządzenie
 Rozdz. 62c-62d — EUROPEJSKI NAKAZ DOCHODZENIOWY (END) — dowód w innym
   państwie UE uzyskuje się END, nie wnioskiem o pomoc prawną (PL wydaje:
   od art. 589w; wykonanie w PL: od art. 589ze)

@@ -195,7 +195,10 @@ KROK 3 — DWIE RÓWNOLEGŁE ŚCIEŻKI, NIEWYKLUCZAJĄCE się wzajemnie:
     to zwykle UMOWA O DZIEŁO, art. 627 i n. KC w zw. z art. 638) —
     żądanie: usunięcia wady (ponowna, prawidłowa naprawa NA KOSZT
     warsztatu), obniżenia ceny, LUB odstąpienia od umowy (przy
-    wadzie istotnej) + ODSZKODOWANIE za szkodę (np. jeśli
+    wadzie istotnej); KONSUMENT przy umowie przenoszącej własność
+    towaru (np. część z warsztatu, dzieło będące towarem): zamiast
+    rękojmi KC rozdz. 5a ustawy o prawach konsumenta (art. 43a i n.,
+    Dz.U. 2026 poz. 1244 t.j.) + ODSZKODOWANIE za szkodę (np. jeśli
     zamontowana używana/podrobiona część spowodowała DALSZĄ awarię)
 
 ⚠️ NIE PODEJMUJ SAMODZIELNYCH DZIAŁAŃ "śledczych" (nie demontuj/nie

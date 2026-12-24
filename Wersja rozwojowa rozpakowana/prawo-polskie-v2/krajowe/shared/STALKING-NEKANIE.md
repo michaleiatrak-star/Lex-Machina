@@ -3,9 +3,10 @@
 ## TRZY ZNAMIONA ART. 190a §1 KK — WSZYSTKIE ŁĄCZNIE
 ```
 1. UPORCZYWE NĘKANIE (wielokrotne, powtarzalne, mimo sprzeciwu)
-2. CEL/SKUTEK: poczucie zagrożenia / poniżenia / udręczenia
-              LUB istotne naruszenie prywatności
-3. OBIEKTYWNE UZASADNIENIE (test przeciętnej rozsądnej osoby)
+2. SKUTEK: poczucie zagrożenia / poniżenia / udręczenia
+              LUB istotne naruszenie prywatności (cel sprawcy nie jest znamieniem § 1)
+3. UZASADNIENIE OKOLICZNOŚCIAMI — dotyczy tylko poczucia zagrożenia / poniżenia /
+   udręczenia (test przeciętnej rozsądnej osoby); nie dotyczy naruszenia prywatności
 ```
 
 ## ZNAMIONA SZCZEGÓŁOWE
@@ -24,7 +25,8 @@ Brak dolnej granicy liczbowej — ważna intensywność i kontekst relacji.
 - Podszywanie się (§2): fałszywe konta ze zdjęciami ofiary → szkoda osobista / majątkowa
 
 ## ŚCIGANIE NA WNIOSEK
-Bez formalnego wniosku o ściganie → policja nie wszczyna postępowania.
+Bez wniosku o ściganie → policja nie prowadzi postępowania, ale do czasu jego złożenia
+  dokonuje czynności niecierpiących zwłoki, by zabezpieczyć ślady i dowody (art. 17 § 2 KPK).
 ⚠️ §3 (ofiara targnie się na życie) — ściganie Z URZĘDU: art. 190a §4 KK
   zastrzega wniosek pokrzywdzonego tylko dla czynów z §1 i §2.
 
@@ -70,10 +72,10 @@ Krok 4: ŚRODKI OCHRONY
 | Czyn | Przepis | Tryb | Kluczowe znamię |
 |---|---|---|---|
 | Stalking | 190a §1 KK | karny, na wniosek | uporczywość |
-| Groźba karalna | 190 KK | karny, na wniosek | groźba (jednokrotna wystarczy) |
+| Groźba karalna | 190 KK | karny, na wniosek; wyjątkowo bez wniosku — obawa odwetu lub interes społeczny (art. 12 § 4 KPK) | groźba (jednokrotna wystarczy) |
 | Zniesławienie | 212 KK | prywatny | pomówienie o fakt |
 | Naruszenie dóbr os. | 23–24 KC | cywilny | bezprawność |
-| Przemoc domowa | 207 KK | z urzędu | relacja rodzinna |
+| Przemoc domowa | 207 KK | z urzędu | znęcanie się nad osobą najbliższą, zależną od sprawcy lub nieporadną |
 
 ## CYBERSTALKING — DOWODY ELEKTRONICZNE
 Najsilniejsze: logi operatora (przez prokuraturę), metadane e-maili, logi serwera platformy.

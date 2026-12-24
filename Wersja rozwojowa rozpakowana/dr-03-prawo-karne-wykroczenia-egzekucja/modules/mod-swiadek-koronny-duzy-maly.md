@@ -11,8 +11,8 @@
 (przestępczość zorganizowana) o pełne opracowanie — odpowiedź na
 wyraźne żądanie użytkownika ("mały i duży świadek koronny").
 
-> ⛔ HARDGATE — zweryfikuj aktualny t.j. ustawy o świadku koronnym
-> (25.06.1997) na ISAP.
+> **Akt:** ustawa z 25.06.1997 r. o świadku koronnym — t.j. Dz.U. 2016 poz. 1197.
+> ⛔ HARDGATE — sprawdź w ELI, czy nie ma nowszego t.j. lub zmian.
 
 ---
 

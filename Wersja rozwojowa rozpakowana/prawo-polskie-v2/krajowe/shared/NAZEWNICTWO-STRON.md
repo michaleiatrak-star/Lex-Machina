@@ -53,7 +53,7 @@
 | Postępowanie z oskarżenia prywatnego | **Oskarżony** | **Oskarżyciel prywatny** | Tryb prywatnoskargowy | art. 59 KPK |
 | Postępowanie wykonawcze | **Skazany** | — | — | KKW |
 
-**Uwaga krytyczna:** Używanie "oskarżony" zamiast "podejrzany" w piśmie do prokuratury = błąd etapu postępowania. Używanie "pokrzywdzony" zamiast "oskarżyciel posiłkowy" w piśmie do sądu = błąd statusu procesowego.
+**Uwaga krytyczna:** Używanie "oskarżony" zamiast "podejrzany" w piśmie do prokuratury = błąd etapu postępowania. Używanie "pokrzywdzony" zamiast "oskarżyciel posiłkowy" w piśmie do sądu = błąd statusu procesowego, ale dopiero po złożeniu oświadczenia z art. 54 § 1 KPK (wcześniej pokrzywdzony pozostaje pokrzywdzonym).
 
 ---
 
@@ -63,7 +63,7 @@
 |---|---|---|---|
 | Czynności wyjaśniające | **Osoba, co do której istnieje podstawa do wniosku** | **Organ ścigania** | art. 54 KPW |
 | Postępowanie sądowe | **Obwiniony** | **Oskarżyciel** (Policja, inspekcja, prokurator) | art. 20 KPW |
-| Postępowanie sądowe (pokrzywdzony aktywny) | **Obwiniony** | **Oskarżyciel posiłkowy** | art. 27 KPW |
+| Postępowanie sądowe (pokrzywdzony aktywny) | **Obwiniony** | **Oskarżyciel posiłkowy** | art. 26 § 3 KPW (obok oskarżyciela publicznego — oświadczenie w 7 dni od zawiadomienia) / art. 27 KPW (samodzielny wniosek o ukaranie) |
 
 ---
 
@@ -204,6 +204,8 @@ Elementy **obligatoryjne** w każdym piśmie:
 [WSA-7]  Podpis
 [WSA-8]  Odpis skargi dla organu
 TERMIN: 30 dni od doręczenia decyzji (art. 53 §1 PPSA) ⚠
+        Bezczynność / przewlekłość: w każdym czasie, po wniesieniu ponaglenia (art. 53 §2b PPSA)
+        Sprzeciw od decyzji kasacyjnej (art. 138 §2 KPA): 14 dni (art. 64c §1 PPSA)
 ```
 
 ---
