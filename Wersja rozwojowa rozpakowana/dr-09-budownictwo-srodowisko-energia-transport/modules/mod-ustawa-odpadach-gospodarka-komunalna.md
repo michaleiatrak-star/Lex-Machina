@@ -14,6 +14,7 @@ Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źr
 - Ustawa o odpadach
 - ustawa o utrzymaniu czystości i porządku w gminach
 - Prawo ochrony środowiska
+- przemieszczanie odpadów przez granicę: rozp. (UE) 2024/1157 (stosowane od 21.05.2026, wyjątki w art. 86) i ustawa o międzynarodowym przemieszczaniu odpadów (t.j. Dz.U. 2024 poz. 746)
 - KPA/PPSA
 
 Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. Przed użyciem artykułu ustal:
@@ -29,7 +30,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - BDO; autoryzowany przedstawiciel zagranicznego wprowadzającego pojazdy, baterie lub produkty w opakowaniach **[OD 2027-01-01: 2026/1754]**: wpis i dane w rejestrze (UOdp art. 50 ust. 5b–5d, art. 52, 53), wykreślenie krajowego wprowadzającego na wniosek (art. 60 ust. 1b–1d), sprawozdania roczne z wykazem (art. 73, 74)
 - zezwolenia odpadowe
 - kary WIOŚ
-- odpady komunalne
+- odpady komunalne; opłata za gospodarowanie odpadami komunalnymi: Ordynacja podatkowa, nie KPA (UCPG art. 6q ust. 1) → DR-08 `mod-ustawa-komunalne-wod-kan-transport-czystosc`
 - decyzje gminne
 - rekultywacja
 - dowody środowiskowe

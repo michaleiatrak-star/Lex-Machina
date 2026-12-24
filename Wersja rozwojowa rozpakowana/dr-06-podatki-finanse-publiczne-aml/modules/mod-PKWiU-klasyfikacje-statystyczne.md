@@ -73,7 +73,8 @@ NOMENKLATURA SCALONA (CN):
 | Temat | Skill / Moduł |
 |---|---|
 | Stawki VAT, WIS, split payment | `mod-VAT-podatek-od-towarow-i-uslug` |
-| Ryczałt ewidencjonowany, IP Box | `mod-PIT-podatek-dochodowy-fizyczne` |
+| Ryczałt ewidencjonowany | `mod-ustawa-ryczalt-przychody` |
+| IP Box | `mod-PIT-podatek-dochodowy-fizyczne` |
 | Amortyzacja (KŚT) | `mod-CIT-podatek-dochodowy-prawne` |
-| Podatek od nieruchomości (PKOB) | `dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-lokalne-podatki-oplaty-taryfy.md` |
+| Podatek od nieruchomości (PKOB) | `mod-ustawa-podatek-nieruchomosci-i-lokalne` |
 | Interpretacje i definicje podatkowe ogólne | `mod-interpretacje-definicje-podatkowe.md` |

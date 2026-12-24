@@ -46,6 +46,8 @@ Plan Ogólny Gminy (POG):  ZASTAPIL Studium Uwarunkowan i Kierunkow Zagospodarow
   
 Miejscowy Plan Zagospodarowania Przestrzennego (MPZP): akt prawa miejscowego (art. 14 ust. 8); po reformie musi być
   zgodny z planem ogólnym (art. 20 ust. 1 i 3), a wyłożenie i dyskusję zastąpiły konsultacje społeczne (art. 8i–8k, 17 pkt 11–13)
+  Elektrownia wiatrowa: ustawa szczególna (t.j. Dz.U. 2024 poz. 317) — lokalizacja wyłącznie w MPZP (art. 3), odległość od budynku
+  mieszkalnego min. 10H, chyba że plan określa inną, nie mniej niż 700 m (art. 4 ust. 1); budynek mieszkalny od wiatraka — ust. 4
 
 Nowe: Zintegrowany Plan Inwestycyjny (ZPI, art. 37ea–37eg; od 24.09.2023). Specustawa 'lex deweloper' (DU/2018/1496) wygasła 1.09.2026 (art. 59 tej ustawy w brzmieniu DU/2026/781; ELI) (KOREKTA 2026-12-16: było „Zastąpił specustawa 'lex deweloper'”)
   ZPI: wniosek inwestora (art. 37ea ust. 1) -> zgoda rady na przystąpienie (art. 37ec ust. 1) -> negocjacje, umowa urbanistyczna

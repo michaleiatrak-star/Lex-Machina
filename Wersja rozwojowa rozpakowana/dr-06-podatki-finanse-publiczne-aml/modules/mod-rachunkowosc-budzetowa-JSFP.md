@@ -296,7 +296,7 @@ JĘZYK I WALUTA: KSIĘGI rachunkowe PROWADZI się w JĘZYKU polskim i w
 □ mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md — obowiązki
   raportowania elektronicznego dotyczące również jednostek sektora
   publicznego
-□ mod-dr-08-samorzad-terytorialny-prawo-lokalne (DR-08) — ⚠️ SPRAWDŹ
+□ dr-08 → mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa — ⚠️ SPRAWDŹ
   powiązanie z tamtym DR-działem dla pełnego kontekstu ustrojowego
   JST, jeśli sprawa dotyczy szerzej niż samej rachunkowości
 ```

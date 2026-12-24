@@ -25,6 +25,11 @@ morski (Kodeks morski, reguły haskie z protokołami). Poza zakresem: licencje i
 w transporcie (`mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski`), umowa spedycji (KC art. 794 i nast. —
 DR-02), podatkowe znaczenie listu CMR (DR-06).
 
+Prawa pasażera (opóźnienie, odwołanie, reklamacja) — rozporządzenia UE stosowane bezpośrednio: kolej
+(UE) 2021/782 (odszkodowanie: art. 19), autobus (UE) 181/2011, morze i żegluga śródlądowa (UE) 1177/2010,
+lot (WE) 261/2004 (`mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski`); zmiany z rozp. (UE) 2026/2704
+od 23.10.2027.
+
 ## 2. ZASADY ABSOLUTNE — KOLEJNOŚĆ STOSOWANIA
 
 1. **Umowa międzynarodowa przed ustawą.** Prawo przewozowe stosuje się do przewozów międzynarodowych,

@@ -38,6 +38,7 @@ compatibility:
 | Taryfa celna UE | Rozp. (EWG) 2658/87 + Zał. I | Nomenklatura Scalona CN |
 | Rozp. delegowane UCC | (UE) 2015/2446 | Przepisy uzupełniające |
 | Rozp. wykonawcze UCC | (UE) 2015/2447 | Procedury celne (szczegóły) |
+| Prawo celne (ustawa z 19.03.2004) | Dz.U. 2024 poz. 1373 t.j. | Uzupełnienie UCC: organy i odwołania (art. 69–70), odpowiednie stosowanie Ordynacji podatkowej (art. 73), powiadomienie o długu do 5 lat (art. 56) |
 
 > ⚠ Taryfy celne zmieniają się — weryfikuj zawsze przed powołaniem.
 
@@ -213,7 +214,7 @@ Naczelny Sąd Administracyjny (NSA)
   na całym obszarze celnym UE. Odwołanie: 14 dni od doręczenia, do
   Dyrektora KIS przez PUESC (elektronicznie, plik PDF)
 
-> Naruszenia celne (KKS), czynny żal, kwalifikator karny: `mod-ustawa-akcyzowa-i-clo-UCC.md` sekcja 6.
+> Naruszenia celne (KKS), czynny żal, kwalifikator karny: `ustawa-akcyzowa-clo/part-06-clo-naruszenia-organy-weryfikacja.md` sekcja 3 oraz `ustawa-akcyzowa-clo/part-07-klasyfikacja-CN-strategia.md` sekcja 4a.
 
 ---
 

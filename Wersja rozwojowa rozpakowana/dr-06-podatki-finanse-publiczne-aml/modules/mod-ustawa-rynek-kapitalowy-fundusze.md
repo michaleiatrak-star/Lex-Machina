@@ -139,7 +139,7 @@ wyłączeniem tajemnicy zawodowej.
 
 **Output:** Kwalifikacja (typ funduszu / instrument) → wymogi regulacyjne → nadzór KNF → ryzyka → rekomendacja.
 
-**Powiązania:** `mod-prawo-bankowe-KNF-BFG` | `mod-ustawa-AML-instytucje-obowiazkowe` | `dr-11` → `mod-AI-Act-framework`
+**Powiązania:** `mod-prawo-bankowe-KNF-BFG` | `mod-ustawa-AML-instytucje-obowiazkowe` | `dr-11` → `mod-DORA-eIDAS-cyfrowe-finanse`, `mod-MiCA-kryptoaktywa`
 
 **Źródła:**
 - Fundusze: https://eli.gov.pl/eli/DU/2026/1665/ogl

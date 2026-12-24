@@ -84,6 +84,8 @@ Programy komputerowe mają szczególny reżim ustawowy (art. 74–77²). Nie sto
 
 ## Naruszenie i roszczenia
 
+Sąd: sąd okręgowy jako sąd własności intelektualnej (art. 479⁸⁹–479⁹⁰ KPC); programy komputerowe — wyłącznie SO w Warszawie (art. 479⁹⁰ § 2); przymus adwokata, radcy prawnego lub rzecznika patentowego, gdy wartość sporu przekracza 20 000 zł (art. 87² KPC).
+
 ### Prawa osobiste
 
 W przypadku zagrożenia lub naruszenia praw osobistych ustal roszczenia z aktualnego art. 78, charakter naruszenia, winę oraz sposób usunięcia skutków.

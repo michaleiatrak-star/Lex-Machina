@@ -11,8 +11,9 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 
 - **art. 34 ustawy z 6.03.2018 r. — Prawo przedsiębiorców** — przepis
   centralny (⚠️ zweryfikuj aktualny t.j. na ISAP)
-- **Dział II Rozdział 8a KPA** — stosowany ODPOWIEDNIO do postępowania
-  w sprawie wydania interpretacji
+- **art. 83d ustawy o systemie ubezpieczeń społecznych** — zakres interpretacji ZUS i wyłączenia
+- **Dział II Rozdział 8a KPA** — stosuje się przy milczącym wydaniu
+  interpretacji (art. 34 ust. 12)
 
 ## KTO MOŻE ZŁOŻYĆ
 
@@ -39,7 +40,10 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
      granicą — pytanie, KTÓRY kraj/system ma zastosowanie) — to
      WYMAGA odrębnej procedury koordynacyjnej (rozporządzenia UE
      883/2004/987/2009), NIE trybu interpretacyjnego z art. 34
-   — sprawy SPORNEJ/konkretnej decyzji już wydanej (interpretacja NIE
+   — elementów stanu faktycznego, które w dniu złożenia wniosku są objęte
+     TOCZĄCYM SIĘ postępowaniem wyjaśniającym lub KONTROLĄ (art. 83d ust. 2
+     ustawy o systemie ubezpieczeń społecznych)
+   — sprawy rozstrzygniętej już decyzją ZUS (art. 83d ust. 2; interpretacja NIE
      ZASTĘPUJE odwołania od decyzji ZUS)
 □ Jeśli ZUS uzna się za NIEWŁAŚCIWY — wydaje DECYZJĘ o ODMOWIE wydania
   interpretacji ALBO przekazuje sprawę do organu właściwego (informując
@@ -72,7 +76,7 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 □ TERMIN wniesienia opłaty: 7 DNI od dnia złożenia wniosku
 □ BRAK opłaty = wezwanie do uzupełnienia w 7 dni, potem pozostawienie wniosku
   bez rozpatrzenia (postanowienie, na które służy zażalenie — art. 34 ust. 7)
-□ Opłata stanowi DOCHÓD BUDŻETU PAŃSTWA (nie samego ZUS)
+□ Opłata stanowi odpowiednio dochód budżetu państwa, NFZ albo JST (art. 34 ust. 9)
 □ ZWROT opłaty tylko przy: wycofaniu wniosku (w całości lub części) przed
   rozpatrzeniem, nadpłacie, pozostawieniu bez rozpatrzenia (art. 34 ust. 10)
 ```
@@ -122,7 +126,8 @@ klientowi PRZED złożeniem wniosku
   zaskarżenia
 □ ⭐ MOC OCHRONNA: zastosowanie się przez przedsiębiorcę do wydanej
   interpretacji NIE MOŻE mu szkodzić — CHRONI przed obciążeniem
-  składkami/odsetkami za okres, którego dotyczyła interpretacja, JEŚLI
+  sankcjami, karami i składkami wyższymi niż wynikające z interpretacji
+  (art. 35 ust. 1 Prawa przedsiębiorców; ZUS jest nią związany — ust. 2), JEŚLI
   stan faktyczny FAKTYCZNY odpowiadał DOKŁADNIE opisowi z wniosku
 □ ⚠️ ZUS, wydając interpretację, NIE ROZSTRZYGA konkretnej SPORNEJ
   sprawy administracyjnej — to INSTRUMENT PREWENCYJNY (przed

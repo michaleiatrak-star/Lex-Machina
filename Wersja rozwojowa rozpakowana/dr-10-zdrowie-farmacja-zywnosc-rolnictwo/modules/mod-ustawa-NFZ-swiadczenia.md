@@ -55,6 +55,14 @@ Terminy:            ustawa nie gwarantuje maksymalnego terminu dla AOS - kolejno
                   (art. 20 ust. 1-2)
 ```
 
+## Spory i leczenie za granica
+```
+Objecie ubezpieczeniem, prawo do swiadczen: decyzja Prezesa NFZ (art. 109 ust. 1, 4) jest ostateczna -
+                  nie ma odwolania, przysluguje skarga do sadu administracyjnego (art. 109 ust. 5)
+Leczenie w UE/EOG: zwrot kosztow swiadczenia gwarantowanego (art. 42b) albo przepisy o koordynacji,
+                  rozp. (WE) 883/2004 (art. 42a pkt 2); zgoda Prezesa NFZ - art. 42i, 42j
+```
+
 ## Weryfikacja online
 ```
 web_search: "ustawa NFZ swiadczenia Dz.U. 2025 poz. 1461 isap t.j."

@@ -102,6 +102,7 @@ PRZEKRACZA:
   □ 300 EURO — transport LĄDOWY (samochód, autobus, pociąg)
   □ 430 EURO — transport LOTNICZY lub MORSKI (prywatny lot/rejs rekreacyjny — 300 EUR)
   Wartości JEDNEGO towaru nie wolno dzielić (art. 56 ust. 3 i 7 ustawy o VAT)
+  Podstawa zwolnienia z CŁA: art. 41 rozp. Rady (WE) nr 1186/2009 (o ile towar jest zwolniony z VAT)
 
 ⭐ Limit ten NIE OBEJMUJE: produktów LECZNICZYCH, paliwa w BAKU/kanistrze,
 wyrobów TYTONIOWYCH i alkoholu — TE mają WŁASNE, ODRĘBNE normy

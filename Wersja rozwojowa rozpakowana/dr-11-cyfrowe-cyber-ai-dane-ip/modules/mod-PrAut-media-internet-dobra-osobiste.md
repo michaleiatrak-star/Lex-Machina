@@ -12,10 +12,11 @@
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
-- Prawo autorskie
+- Prawo autorskie — wizerunek: art. 81 (zezwolenie osoby przedstawionej, wyjątki w ust. 2)
 - Prawo własności przemysłowej
 - ustawa o świadczeniu usług drogą elektroniczną
-- KC — dobra osobiste
+- KC — dobra osobiste (art. 23–24); pozew: sąd okręgowy (art. 17 pkt 1 KPC)
+- Prawo prasowe — sprostowanie (21 dni, art. 31a ust. 3), roszczenia prasowe: sąd okręgowy (art. 17 pkt 3 KPC) → `dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-ustawa-prawo-prasowe-media.md`
 - DSA/akty UE stosowane w Polsce — hosting: wyłączenie odpowiedzialności art. 6 DSA (art. 12–15 USUDE uchylone od 2026-11-06), zgłoszenie treści art. 16 DSA; organy: Prezes UKE (koordynator), Prezes UOKiK, Przewodniczący KRRiT (art. 15a–15b USUDE)
 
 Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. Przed użyciem artykułu ustal:

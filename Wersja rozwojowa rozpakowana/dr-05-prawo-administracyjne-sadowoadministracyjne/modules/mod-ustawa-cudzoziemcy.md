@@ -336,6 +336,10 @@ OCHRONA PRZED WYDALENIEM:
 ## 6. OCHRONA MIĘDZYNARODOWA
 
 ```
+⚠ NAJPIERW DATA WNIOSKU: złożony po 12.06.2026 → procedura z rozporządzenia (UE) 2024/1348 (art. 79 ust. 3),
+  a przesłanki ochrony z rozporządzenia (UE) 2024/1347 (stosowanego od 12.06.2026, art. 42); wniosek wcześniejszy →
+  dyrektywa 2013/32/UE i ustawa krajowa. Terminy z ustawy podane niżej porównaj z ramami art. 67 ust. 7
+  rozporządzenia 2024/1348, zanim podasz je dla wniosku po tej dacie.
 Organ: Szef Urzędu ds. Cudzoziemców (SZUSC)
 Formy ochrony:
   → Status uchodźcy (Konwencja Genewska 1951)

@@ -185,7 +185,7 @@ PRZEGLĄDY TECHNICZNE: obowiązkowe CO 2 LATA (⭐ potwierdzone
   taxmachine.pl) — ⭐⭐ POWIĄZANIE Z sankcjami: BRAK terminowego
   przeglądu SKUTKUJE karą 300 ZŁ (patrz mod-VAT-podatek-od-towarow-
   i-uslug.md, sekcja o KASACH fiskalnych W rdzeniu VAT, ORAZ mod-
-  podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md —
+  VAT-platnicy-egzekucja-kasy-trojstronne.md, sekcja 7b —
   ⚠️ SPRAWDŹ oba te moduły DLA pełnego omówienia SANKCJI, TA sekcja
   jest wyłącznie SYGNALIZACYJNA)
 
@@ -240,7 +240,7 @@ RELACJA Z KSEF — ZMIANA OD 1.01.2027: podatnicy obowiązani do faktur ustruktu
   obowiązku z art. 111 ustawy o VAT ("KASY FISKALNE — OBOWIĄZEK
   EWIDENCJONOWANIA" w rdzeniu modułu), ulga na zakup kasy, kara
   300 zł za brak przeglądu, sankcja 30% z art. 111 ust. 2
-□ mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md —
+□ mod-VAT-platnicy-egzekucja-kasy-trojstronne.md —
   powiązane omówienie art. 111 w kontekście płatników/komornika jako
   płatnika VAT
 □ mod-VAT-transakcje-fakturowanie.md — faktury uproszczone (paragon

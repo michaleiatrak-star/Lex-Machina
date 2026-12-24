@@ -96,6 +96,8 @@ Art. 68 ust. 2 Prawa oświatowego — dyrektor MOŻE skreślić ucznia z
 Art. 70 ust. 1 pkt 5 Prawa oświatowego — kompetencja rady pedagogicznej
 Art. 104 KPA — decyzja o skreśleniu to DECYZJA ADMINISTRACYJNA,
   wymaga zgodności z KPA (uzasadnienie, pouczenie o odwołaniu itd.)
+  Odwołanie: do KURATORA OŚWIATY (organ wyższego stopnia wobec dyrektora szkoły —
+  art. 51 ust. 1 pkt 4 lit. b Prawa oświatowego), wnoszone za pośrednictwem dyrektora; potem skarga do WSA
 
 ⚠️ WYJĄTEK (art. 68 ust. 3): skreślenie NIE dotyczy ucznia objętego OBOWIĄZKIEM SZKOLNYM (do ukończenia
 szkoły podstawowej, nie dłużej niż do 18 lat) — takiego ucznia na wniosek dyrektora może PRZENIEŚĆ

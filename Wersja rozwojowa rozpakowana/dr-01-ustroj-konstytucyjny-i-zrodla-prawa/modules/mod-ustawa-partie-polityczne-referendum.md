@@ -58,6 +58,7 @@ Partie polityczne (rejestracja, finanse, subwencja, sprawozdania, delegalizacja)
 ```
 DOPUSZCZALNE ŹRÓDŁA FINANSOWANIA:
   □ Składki członkowskie
+  □ Darowizny, spadki i zapisy (art. 24 ust. 1 UPP) — od osób spełniających warunek z art. 25 ust. 1
   □ Wpłaty obywateli polskich stale zamieszkałych w RP — łącznie do 15-krotności minimalnego
     wynagrodzenia rocznie od osoby (art. 25 ust. 1 i 4 UPP; odrębnie Fundusz Wyborczy
     i składki do kwoty minimalnego wynagrodzenia)
@@ -215,7 +216,7 @@ Nie twórz fikcyjnych sygnatur. Źródła: trybunal.gov.pl, sn.pl, nsa.gov.pl.
 web_search: "ustawa partie polityczne Dz.U. 2023 poz. 1215 isap.sejm.gov.pl"
 web_search: "referendum ogólnokrajowy art 125 Konstytucja frekwencja wiążący TK"
 web_search: "delegalizacja partii art 13 Konstytucja TK orzecznictwo"
-web_search: "subwencja partyjna PKW odrzucenie sprawozdanie orzecznictwo SN NSA"
+web_search: "subwencja partyjna PKW odrzucenie sprawozdanie orzecznictwo SN"
 ```
 
 ---
@@ -245,7 +246,7 @@ web_search: "subwencja partyjna PKW odrzucenie sprawozdanie orzecznictwo SN NSA"
 | Finanse partii — podatki, dotacje publiczne | `dr-06` |
 | Ustrój władzy (KRS, RM, Prezydent) | `mod-ustawa-KRS-i-ustroj-wladzy` |
 | Pismo procesowe | `pisma-procesowe-v3` |
-| Orzecznictwo NSA (rejestracja, finanse) | `orzeczenia-sadowe-v2` |
+| Orzecznictwo: SN (skargi na odrzucenie sprawozdania i informacji), SO w Warszawie i sąd apelacyjny (ewidencja) | `orzeczenia-sadowe-v2` |
 
 ## ŹRÓDŁA ONLINE
 

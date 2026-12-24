@@ -136,6 +136,9 @@ Rozporządzenia UE kolizyjne — eur-lex.europa.eu:
       wyjątki ust. 4 (m.in. usługi wyłącznie w innym państwie, przewóz, nieruchomości)
     Ochrona pracownika (art. 8): min. standard z prawa państwa, w którym (z którego) pracę ZAZWYCZAJ się świadczy;
       tymczasowe zatrudnienie za granicą go nie zmienia (ust. 2), ściślejszy związek przeważa (ust. 4)
+  Sprzedaż towarów między przedsiębiorcami z różnych państw: Konwencja wiedeńska z 11.04.1980 (CISG, Dz.U. 1997 nr 45
+    poz. 286) — norma materialna stosowana, gdy oba państwa są stronami albo norma kolizyjna wskazuje prawo państwa-strony
+    (art. 1 ust. 1); nie do zakupów na użytek osobisty (art. 2 lit. a); sprawdź wyłączenie w umowie (art. 6)
   Rzym II (864/2007) — prawo właściwe dla deliktów (lex loci damni; najpierw wspólny zwykły pobyt stron,
     art. 4 ust. 2, i wyjątek ściślejszego związku, ust. 3)
     WYPADKI DROGOWE: Konwencja haska z 4.05.1971 (Dz.U. 2003 poz. 585), nie Rzym II (art. 34 PPM)
@@ -149,7 +152,10 @@ Rozporządzenia UE kolizyjne — eur-lex.europa.eu:
 Konwencje haskie — hcch.net:
   Haga 1980 — uprowadzenie dziecka (szybki powrót; weryfikuj art. 13b)
   Haga 1996 — władza rodzicielska i ochrona dzieci
-  Haga 2007 — alimenty transgraniczne
+  Alimenty w UE: rozporządzenie (WE) 4/2009 (art. 63 PPM) — jurysdykcja m.in. sądu zwykłego pobytu pozwanego albo
+    wierzyciela (art. 3), prawo właściwe wg Protokołu haskiego z 23.11.2007 (art. 15); orzeczenie z państwa UE będącego
+    stroną tego Protokołu to tytuł wykonawczy bez exequatur (art. 17; art. 1153¹⁴ pkt 5 KPC); Bruksela Ia i IIb alimentów nie obejmują
+  Haga 2007 — alimenty transgraniczne poza UE (konwencja o dochodzeniu alimentów)
   Apostille (1961) — uwierzytelnianie dokumentów urzędowych
 
 ⚠️ Rozp. spadkowe: zwykłe miejsce pobytu ≠ obywatelstwo. Testamentowy wybór prawa

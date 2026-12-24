@@ -102,7 +102,7 @@ Sprawdź status i treść w źródłach oficjalnych przed każdym powołaniem. B
 | TSUE C-744/24 (23.04.2026) | dyrektywa 2008/48 stoi na przeszkodzie warunkom stosującym stopę oprocentowania także do kwot na pokrycie kosztów kredytu | sentencja sprawdzona (Cellar) 2026-12-23 |
 | TSUE C-472/23 (13.02.2025) | sankcja przy naruszeniu, które mogło podważyć zdolność konsumenta do oceny zakresu zobowiązania; argument banków | treść sentencji |
 | TSUE C-377/14 | wcześniejsza linia dot. informacji o kosztach | — |
-| TSUE C-828/25 (SR Tomaszów Maz., I C 1048/24) | m.in. początek terminu z art. 45 ust. 5, odsetki od prowizji, RRSO | czy zapadł wyrok |
+| TSUE C-828/25 (SR Tomaszów Maz., I C 1048/24) | m.in. początek terminu z art. 45 ust. 5, odsetki od prowizji, RRSO | wykreślona 12.08.2026 bez rozstrzygnięcia (postanowienie Prezesa TSUE); nie powołuj jako sprawy w toku |
 | TSUE C-831/24 (17.12.2026) | sąd bada Z URZĘDU także naruszenia (informacje z art. 10 ust. 2 dyrektywy 2008/48) niewskazane przez konsumenta, jeżeli też uruchamiają SKD; umowa ma jasno opisywać procedurę przedterminowej spłaty (art. 30 ust. 1 pkt 16); jednolita sankcja dopuszczalna, o ile naruszenie może podważyć wykonanie prawa do tej spłaty | sentencja sprawdzona (Cellar) 2026-12-23 |
 | TSUE C-753/24 (16.04.2026) | NIE dotyczy SKD: dyrektywa 93/13, przedawnienie roszczeń banku po nieważności umowy | używaj w sprawach o abuzywność (→ `mod-KC-kredyty-frankowe`) |
 | TSUE C-684/25, C-763/25 | proporcjonalność, terminy | brak orzeczenia w EUR-Lex 2026-12-23 |
@@ -115,7 +115,7 @@ Sprawdź status i treść w źródłach oficjalnych przed każdym powołaniem. B
 
 Rekomendacja intake: kredyt w spłacie → przy wykładni (b) termin nie biegnie; spłata < 12 mies. → termin zachowany tylko przy wykładni (b); bezpiecznie przy obu — wyłącznie gdy od WYPŁATY minęło < 12 mies.; wypłata i spłata > 12 mies. → wysokie ryzyko; rozważ wniosek o zawieszenie do rozstrzygnięcia TSUE (KPC — brzmienie z ELI).
 
-Wyszukiwanie aktualności (kanał hosta): „sankcja kredytu darmowego C-828/25 wyrok”, „III CZP 15/25 uchwała”, „ustawa o kredycie konsumenckim CCD2 Dziennik Ustaw”.
+Wyszukiwanie aktualności (kanał hosta): „sankcja kredytu darmowego wyrok TSUE termin z art. 45 ust. 5”, „III CZP 15/25 uchwała”, „ustawa o kredycie konsumenckim CCD2 Dziennik Ustaw”.
 
 ---
 

@@ -31,11 +31,12 @@ compatibility:
 
 ## TYPOWE SPRAWY
 
-- odwołanie od skreślenia z listy studentów,
-- odwołanie od decyzji stypendialnej,
+- skreślenie z listy studentów (decyzja, art. 108 ust. 3 PSWN) — nie odwołanie, lecz wniosek o ponowne rozpatrzenie sprawy do rektora (art. 23 ust. 4), potem WSA,
+- odwołanie od decyzji stypendialnej (decyzja komisji stypendialnej → odwoławcza komisja stypendialna, art. 86 ust. 3 PSWN; decyzja rektora → wniosek o ponowne rozpatrzenie; potem WSA),
 - skarga na bezczynność uczelni,
 - zawieszenie kształcenia i stypendium doktoranta — PSWN art. 204, 209, 216a **[OD 2027-09-22: 2026/1752]** (kwalifikatory: `dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-nauczyciele-uczelnie.md`),
 - sprawy kuratoryjne,
+- wynik matury i egzaminu ósmoklasisty — ustawa o systemie oświaty (Dz.U. 2025 poz. 881 t.j. ze zm.), art. 44zzz: wgląd do pracy w 6 miesięcy; wniosek o weryfikację sumy punktów w 2 dni robocze od wglądu (dyrektor OKE); od wyniku weryfikacji części pisemnej matury — odwołanie do Kolegium Arbitrażu Egzaminacyjnego,
 - odpowiedzialność dyscyplinarna nauczyciela/studenta,
 - dostęp do dokumentacji i uzasadnienia ocen.
 

@@ -20,7 +20,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | egzekucja transgraniczna KPC | `mod-KPC-egzekucja-transgraniczna-UE` | 🟡 |
 | Rzym I / Rzym II / PPM | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢/🟡 B+ |
 | rozporządzenie spadkowe 650/2012 | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟡 |
-| Bruksela IIb 2019/1111 | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟡 |
+| Bruksela IIb 2019/1111 | `mod-KPC-egzekucja-transgraniczna-UE` | 🟡 |
 | Haga 1980 / Haga 2007 | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟡 |
 | MPPOiP / MPPGSiK / CRPD | `mod-ONZ-pakty-prawa-czlowieka` | 🟡 |
 | NATO / SOFA NATO / pobyt wojsk obcych | `mod-NATO-umowy-miedzynarodowe` | 🟡 |

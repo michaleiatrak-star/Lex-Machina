@@ -28,6 +28,7 @@ Podstawą jest ISAP. Brzmienie przepisu, Dz.U., status aktu, tekst jednolity, no
 - ustawy sektorowe przewidujące mediację lub ADR;
 - regulaminy stałych sądów polubownych;
 - Konwencja nowojorska i przepisy międzynarodowe — kontrola oficjalnych źródeł;
+- ustawa z 23.09.2016 o pozasądowym rozwiązywaniu sporów konsumenckich (Dz.U. 2016 poz. 1823);
 - ustawa o kosztach sądowych i przepisy wykonawcze.
 
 ## Zakres spraw

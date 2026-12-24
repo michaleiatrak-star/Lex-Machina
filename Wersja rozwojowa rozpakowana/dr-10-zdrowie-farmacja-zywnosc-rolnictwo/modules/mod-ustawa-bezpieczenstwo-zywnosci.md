@@ -838,6 +838,8 @@ zgodne źródła.
 ```
 Podstawa: Wspólna Polityka Rolna 2023-2027, Plan Strategiczny WPR.
   Organ: ARiMR, system: aplikacja eWniosekPlus (WYŁĄCZNIE elektronicznie)
+  Decyzja: kierownik biura powiatowego ARiMR (art. 65 ust. 1 UPSWPR) → odwołanie do dyrektora
+  oddziału regionalnego (art. 10 ust. 2 ustawy o ARiMR, Dz.U. 2026 poz. 942) → skarga do WSA
 
 TERMINY KAMPANII 2026:
   → Ustawowo 15 MARCA — 15 MAJA (art. 60 ust. 1 UPSWPR); w 2026 r.

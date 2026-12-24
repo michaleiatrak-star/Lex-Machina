@@ -8,7 +8,7 @@
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
-- ustawa AML
+- ustawa AML; od 10.07.2027 obowiązki instytucji obowiązanych wprost z rozporządzenia (UE) 2024/1624 (art. 90)
 - ustawa o nadzorze nad rynkiem finansowym
 - ustawy sektorowe rynku kapitałowego i bankowego
 - KPA/PPSA

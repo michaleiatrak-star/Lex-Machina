@@ -35,6 +35,8 @@ Obowiazkowe informacje (art. 5): adresy elektroniczne; imie i nazwisko/firma, si
   (gdy wymagane); zawody regulowane — dodatkowo ust. 5. Brak lub nieprawda — grzywna (art. 23).
   NIP, KRS, dane administratora danych — z innych ustaw i RODO, nie z art. 5
 Regulamin: Art. 8 - obowiazkowy regulamin uslug elektronicznych
+  sklep sprzedajacy konsumentom: dodatkowo ustawa o prawach konsumenta (Dz.U. 2026 poz. 1244: art. 12 informacje, art. 27
+  odstapienie 14 dni) -> dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-prawa-konsumenta.md
 Zgoda na marketing: art. 398 ust. 1-3 Prawa komunikacji elektronicznej (Dz.U. 2024 poz. 1221) - opt-in;
   art. 10 USUDE uchylony (art. 26 pkt 3 ustawy Dz.U. 2024 poz. 1222) - ELI 2026-11-13
 ```

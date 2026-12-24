@@ -36,4 +36,4 @@ Uchylenie ustawy z 1960 r. o orderach i odznaczeniach (art. 2); Tymczasowa Rada 
 
 ## 4. Powiązania
 
-Doktryna przepisów przejściowych — `mod-ZTP-przepisy-przejsciowe-doktryna`; TK — `mod-TK-organizacja-postepowanie-current-state-COV`, `mod-Konstytucja-TK-skarga-konstytucyjna`; wybory — moduły DR-01.
+Doktryna przepisów przejściowych — `mod-ZTP-przepisy-przejsciowe-doktryna`; TK — `mod-TK-organizacja-postepowanie-current-state-COV`, `mod-Konstytucja-TK-skarga-konstytucyjna`; wybory — brak modułu: Kodeks wyborczy t.j. Dz.U. 2026 poz. 1261 w ELI.

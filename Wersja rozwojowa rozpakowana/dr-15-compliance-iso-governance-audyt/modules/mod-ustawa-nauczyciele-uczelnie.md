@@ -54,7 +54,11 @@ Ustal obowiązkowo:
 7. czy zachodzi ryzyko prekluzji, przedawnienia, bezczynności albo bezskuteczności środka.
 
 ## 4. Mapa proceduralna
-Stosuj ścieżkę:
+Dyscyplinarne — droga właściwa (nie sąd administracyjny):
+- nauczyciel (KN): komisja dyscyplinarna przy wojewodzie, a w szkołach z art. 1 ust. 2 pkt 1a przy ministrze (art. 77 ust. 1 pkt 1) → odwołanie do komisji odwoławczej przy ministrze w 14 dni od doręczenia (art. 85k ust. 1) → odwołanie do sądu apelacyjnego, sądu pracy wg miejsca zamieszkania obwinionego, w 14 dni, za pośrednictwem tej komisji; bez skargi kasacyjnej (art. 85m);
+- nauczyciel akademicki (PSWN): komisja uczelniana albo przy RGNiSW, zależnie od żądanej kary (art. 279 pkt 1) → odwołanie do komisji przy ministrze w 14 dni (art. 295 ust. 1) → odwołanie do Sądu Apelacyjnego w Warszawie, Sądu Pracy; bez skargi kasacyjnej (art. 295 ust. 2).
+
+Pozostałe sprawy — stosuj ścieżkę:
 
 `zdarzenie/czynność → kwalifikacja prawna → właściwość organu → środek zwykły → środek nadzwyczajny → kontrola sądowa → wykonanie rozstrzygnięcia → odpowiedzialność odszkodowawcza/dyscyplinarna`
 

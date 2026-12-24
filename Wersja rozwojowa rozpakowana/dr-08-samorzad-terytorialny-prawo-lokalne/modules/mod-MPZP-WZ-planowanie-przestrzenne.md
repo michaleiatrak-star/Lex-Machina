@@ -356,4 +356,4 @@ ODSZKODOWANIE (art. 36 ust. 1–3 u.p.z.p. — weryfikuj w ELI (RZĄD 1)):
 
 **Powiązania:** `mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa` | `dr-05` → `mod-ustawa-SKO` | `dr-09` (pozwolenie na budowę) | `pisma-procesowe-v3`
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241130 | https://dziennikiurzedowe.gov.pl
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000538 | https://dziennikiurzedowe.gov.pl

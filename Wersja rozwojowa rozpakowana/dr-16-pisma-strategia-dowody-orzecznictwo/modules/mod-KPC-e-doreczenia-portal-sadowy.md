@@ -48,7 +48,7 @@ Dowody: potwierdzenia z Portalu Informacyjnego, koperty, UPO, zarządzenia, adno
 Strategia: w pierwszej kolejności zabezpieczyć ślad terminu i doręczenia. Nie mieszać skargi administracyjnej z zarzutem procesowym, jeśli potrzebny jest środek zaskarżenia. Przy przewlekłości wykazać ciąg okresów bezczynności i wpływ na sprawę.
 
 ## Ryzyka
-Ryzyka: organ uzna zarzut za polemikę z orzeczeniem; skarga trafi do niewłaściwego trybu; brak dowodu doręczenia; Portal nie jest tożsamy z doręczeniem w każdej procedurze; skarga na sekretariat nie przywraca terminu automatycznie.
+Ryzyka: organ uzna zarzut za polemikę z orzeczeniem; skarga trafi do niewłaściwego trybu; brak dowodu doręczenia; Portal nie jest tożsamy z doręczeniem w każdej procedurze, ale w KPC umieszczenie pisma w portalu JEST doręczeniem dla adwokata, radcy prawnego, rzecznika patentowego, prokuratora, a od 1.06.2026 także komornika, stałego mediatora i strony, która wybrała ten sposób; bez potwierdzenia skutek po 14 dniach od umieszczenia (art. 131¹ᵃ § 1–2 KPC); skarga na sekretariat nie przywraca terminu automatycznie.
 
 ## Orzecznictwo i praktyka
 Orzecznictwo: SN/NSA/SA w zakresie doręczeń i skutków terminów, ETPC w zakresie prawa do sądu i przewlekłości, TK przy gwarancjach prawa do sądu. Cytuj tylko sprawdzone sygnatury.

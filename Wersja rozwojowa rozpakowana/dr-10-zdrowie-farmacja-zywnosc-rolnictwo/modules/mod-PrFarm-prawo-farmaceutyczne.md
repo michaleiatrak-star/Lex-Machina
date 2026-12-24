@@ -474,7 +474,7 @@ REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymani
 | Analiza szans odwołania | `analiza-sadowa-v6` |
 | Orzecznictwo NSA / WSA / TSUE | `orzeczenia-sadowe-v2` |
 
-*PF: Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026) + nowelizacje Dz.U. 2025 poz. 924, 1416, 1537*
+*PF: Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026) + nowelizacje po t.j.: Dz.U. 2026 poz. 791, 1004, 1079, 1518*
 *URPL: urpl.gov.pl | GIF: gif.gov.pl | NIA: nia.org.pl*
 *Projekt UDER114: legislacja.rcl.gov.pl | TSUE C-200/24: curia.europa.eu*
 *Weryfikacja: 22.05.2026 — zakaz cytowania przepisów z pamięci*
@@ -501,8 +501,8 @@ Produkt leczniczy = substancja lub mieszanina substancji, o właściwościach:
 Kategorie:
   • Produkt leczniczy wydawany na receptę (Rx)
   • Produkt leczniczy wydawany bez recepty (OTC)
-  • Produkt leczniczy weterynaryjny
-  • Badany produkt leczniczy (w badaniu klinicznym)
+  • Produkt leczniczy weterynaryjny — dopuszczenie do obrotu: rozp. (UE) 2019/6 (art. 5), stosowane bezpośrednio
+  • Badany produkt leczniczy (w badaniu klinicznym) — ustawa o badaniach klinicznych (Dz.U. 2026 poz. 2 t.j.) + rozp. (UE) 536/2014, nie PF
   • Immunologiczny produkt leczniczy (szczepionki)
   • Radiofarmaceutyk
   • Lek recepturowy i apteczny

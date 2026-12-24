@@ -8,7 +8,7 @@
 ## Akt prawny / źródło
 - Cyber Resilience Act (CRA) — Rozp. (UE) 2024/2847
   Dz.Urz. UE L 2024/2847, wejście w życie: 10.12.2024 (dwudziesty dzień po publikacji z 20.11.2024, art. 71 ust. 1)
-  Stosowanie: stopniowe do 11.12.2027
+  Stosowanie: stopniowe, pełne od 11.12.2027
   Harmonogram (art. 71 ust. 2, art. 69):
     • od 11.06.2026 — rozdział IV (art. 35–51, notyfikacja jednostek) — STOSUJE SIĘ
     • **od 11.09.2026 — art. 14: zgłaszanie aktywnie wykorzystywanych podatności

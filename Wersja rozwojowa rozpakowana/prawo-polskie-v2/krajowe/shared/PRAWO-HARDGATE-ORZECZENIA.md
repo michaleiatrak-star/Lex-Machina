@@ -130,9 +130,13 @@ KROK 1: Wyszukaj sygnaturę WYŁĄCZNIE w oficjalnej bazie:
     Kasacja / odwołanie → publiczna baza wg zawodu:
       adwokat, radca prawny, lekarz, notariusz, rzecznik patentowy, sędzia →
         sn.pl (Sąd Najwyższy, Izba Odpowiedzialności Zawodowej — dawniej Izba
-        Dyscyplinarna; sygnatury SDI dla notariusza/rzecznika patentowego)
+        Dyscyplinarna; kasacje obecnie sygn. ZK, SDI to sygnatura dawna). Sędzia:
+        kasacja nie przysługuje (art. 122 § 1 USP) — SN rozpoznaje odwołanie jako
+        II instancja, a część spraw także w I instancji (art. 110 § 1 USP)
       komornik sądowy → orzeczenia.ms.gov.pl (JEDYNY z tej grupy, gdzie
-        II instancja to sąd apelacyjny, nie sąd korporacyjny)
+        II instancja to sąd apelacyjny, nie sąd korporacyjny); kasację do SN może
+        wnieść wyłącznie Prokurator Generalny i RPO (art. 253 ustawy o komornikach
+        sądowych)
     Pełny opis, tabela i zastrzeżenia: dr-12 →
       mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow.md, sekcja
       "Orzecznictwo dyscyplinarne — instancje i bazy".

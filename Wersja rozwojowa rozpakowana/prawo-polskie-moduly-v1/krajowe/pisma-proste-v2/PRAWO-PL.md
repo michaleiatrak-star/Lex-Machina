@@ -37,7 +37,9 @@ KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.).*
 
 - Tytuł wykonawczy = tytuł egzekucyjny zaopatrzony w klauzulę wykonalności, chyba że ustawa stanowi inaczej (art. 776 KPC).
 - Sąd właściwy: tytułowi pochodzącemu od sądu — sąd pierwszej instancji, w którym sprawa się toczyła lub toczy; sąd drugiej
-  instancji, dopóki akta sprawy są w tym sądzie (art. 781 § 1 KPC). Tytułom innym (w tym akt notarialny z art. 777 § 1 pkt 4–6) —
+  instancji, dopóki akta sprawy są w tym sądzie, ale nie Sąd Najwyższy i nie w przypadkach z art. 778¹–778³, 786–789 (art. 781 § 1 KPC).
+  Nakaz z EPU — klauzula z urzędu po uprawomocnieniu (art. 782 § 2); w przypadkach z art. 778¹–778³, 787–789 — sąd rejonowy
+  właściwości ogólnej dłużnika (art. 781 § 1²). Tytułom innym (w tym akt notarialny z art. 777 § 1 pkt 4–6) —
   sąd rejonowy właściwości ogólnej dłużnika; gdy jej nie można ustalić — sąd rejonowy, w którego okręgu ma być wszczęta egzekucja
   (art. 781 § 2 KPC). Klauzulę nadaje sąd na wniosek wierzyciela (art. 782 § 1 KPC).
   (KOREKTA 2026-12-16: źródło podawało „sąd, który wydał orzeczenie w I instancji (art. 782 §1 KPC)” — właściwość wynika z art. 781 § 1,
@@ -46,8 +48,8 @@ KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.).*
 - Termin rozpoznania wniosku: niezwłocznie, nie później niż w terminie 3 dni od dnia złożenia (art. 781¹ KPC).
   (KOREKTA 2026-12-16: źródło podawało „zazwyczaj w ciągu 2–4 tygodni”.)
 - Opłata: 50 zł (art. 71 pkt 1–4 KSCU) od wniosku o nadanie klauzuli tytułowi innemu niż orzeczenie sądu, ugoda sądowa, nakaz
-  zapłaty albo ugoda przed mediatorem zawarta w mediacji ze skierowania sądu, a także przeciwko małżonkowi dłużnika, następcy
-  prawnemu, wspólnikowi odpowiadającemu całym majątkiem. Pierwszy wniosek strony, która wszczęła postępowanie, o wydanie odpisu
+  zapłaty albo ugoda przed mediatorem zawarta w mediacji ze skierowania sądu, a także przeciwko małżonkowi dłużnika, przeciwko
+  następcy prawnemu lub na jego rzecz, przeciwko wspólnikowi odpowiadającemu całym majątkiem. Pierwszy wniosek strony, która wszczęła postępowanie, o wydanie odpisu
   orzeczenia kończącego postępowanie z klauzulą wykonalności — bez opłaty (art. 77a KSCU). Tabela opłat: `JUR:pisma-proste-m6-oplaty`.
   (KOREKTA 2026-12-16: wzór w źródle podawał „50 zł — art. 71 KSCU” także przy wyroku, nakazie i ugodzie sądowej.)
 
@@ -66,7 +68,8 @@ KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.).*
   apelacyjnego, w którym jest siedziba kancelarii komornika właściwego według KPC — z wyjątkiem egzekucji z nieruchomości, wydania
   nieruchomości, wprowadzenia w posiadanie, opróżnienia pomieszczeń i spraw, w których stosuje się odpowiednio przepisy o egzekucji
   z nieruchomości (art. 10 ust. 1 u.k.s.); wybierając, wierzyciel składa wraz z wnioskiem pisemne oświadczenie o skorzystaniu
-  z prawa wyboru (art. 10 ust. 3); wybrany komornik może odmówić wszczęcia w przypadkach z art. 10 ust. 4.
+  z prawa wyboru (art. 10 ust. 3); wybrany komornik odmawia wszczęcia w przypadkach z art. 10 ust. 4
+  (zaległość, wpływ spraw), a może odmówić, gdy w danym roku wpłynęło od tego wierzyciela ponad 100 wniosków (art. 10 ust. 8).
   (KOREKTA 2026-12-16: źródło podawało „dowolnego komornika z rewiru właściwego dla miejsca zamieszkania/siedziby dłużnika lub
   miejsca położenia majątku (art. 10 u.k.s.)”.)
 - Koszty: komornik uzależnia czynność powodującą wydatki od zaliczki strony, która o nią wnosi (art. 7 ust. 1 u.k.kom.); zaliczka na
@@ -78,9 +81,10 @@ KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.).*
 
 ### SPE — wezwanie do zapłaty
 
-- Odsetki ustawowe za opóźnienie od dnia wymagalności (art. 481 § 1–2 KC; wysokość — sekcja M3 wyżej); przy świadczeniu bez
+- Odsetki ustawowe za opóźnienie za czas opóźnienia, czyli od dnia następującego po terminie płatności (art. 481 § 1–2 KC; wysokość — sekcja M3 wyżej); przy świadczeniu bez
   oznaczonego terminu wymagalność po wezwaniu (art. 455 KC). Między przedsiębiorcami — odsetki w transakcjach handlowych
-  (art. 7 ust. 1 u.p.n.o.; sekcja M3).
+  (art. 7 ust. 1 u.p.n.o.; sekcja M3); gdy umowa nie określa terminu zapłaty — bez wezwania po upływie 30 dni od spełnienia świadczenia
+  przez wierzyciela (art. 6 ust. 1 u.p.n.o.), a nie dopiero po wezwaniu.
 - Doręczenie przez komornika z art. 139¹ KPC i art. 3 ust. 4 pkt 1 u.k.s. dotyczy pism sądowych i procesowych w toku sprawy (na
   zlecenie sądu albo wniosek powoda zobowiązanego przez sąd), nie przedsądowego wezwania do zapłaty.
   (KOREKTA 2026-12-16: źródło zalecało doręczenie wezwania „przez komornika (art. 139¹ KPC)”.)
@@ -124,7 +128,7 @@ KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j. nie obejmują art. 185–186).*
   sprzeciw lub zarzuty, koszty próby uwzględnia się w orzeczeniu kończącym sprawę.
   (KOREKTA 2026-12-16: źródło podawało „art. 185 §3 KPC … nawet jeśli w postępowaniu merytorycznym taka strona wygra sprawę” — art. 185 § 3
   dotyczy protokołu i osnowy ugody; skutek kosztowy i jego przesłanki — art. 186; zob. też `JUR:pisma-proste-spi-podstawy`.)
-- Przerwa biegu przedawnienia (art. 123 § 1 pkt 1 KC) — `JUR:pisma-proste-spi-podstawy`; ocena skutku kolejnego zawezwania tylko
+- Przedawnienie: zawezwanie zawiesza bieg na czas postępowania pojednawczego (art. 121 pkt 6 KC), nie przerywa go — `JUR:pisma-proste-spi-podstawy`; ocena skutku kolejnego zawezwania tylko
   przez `orzeczenia-sadowe-v2`.
 
 ## references/SPK-skarga-do-UODO.md — termin administratora, opłata, zaskarżenie
@@ -140,8 +144,8 @@ nie załącznik cz. IV); PPSA t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 �
   i przyczynach w terminie miesiąca (art. 12 ust. 3 RODO).
 - Opłata: skarga osoby, której dane dotyczą — bez opłaty. Złożenie dokumentu pełnomocnictwa (jego odpisu, wypisu lub kopii) — opłata
   skarbowa 17 zł od każdego stosunku pełnomocnictwa (załącznik do u.o.s., cz. IV), ze zwolnieniami wskazanymi w kolumnie 4.
-- Termin załatwienia sprawy przez Prezesa UODO (art. 35 § 3 KPA w zw. z art. 7 ust. 1 u.o.d.o.) i 3 miesiące z art. 78 ust. 2 RODO —
-  brzmienie i relacja tych terminów: `JUR:pisma-proste-spk-podstawy`.
+- Termin załatwienia sprawy przez Prezesa UODO: 3 miesiące z art. 78 ust. 2 RODO jako termin szczególny w rozumieniu art. 35 § 4 KPA
+  (NSA III OSK 1959/22), nie miesiąc lub dwa z art. 35 § 3 KPA — `JUR:pisma-proste-spk-podstawy`.
 - Od decyzji Prezesa UODO — skarga do sądu administracyjnego w terminie 30 dni od doręczenia rozstrzygnięcia (art. 53 § 1 PPSA);
   odwołania brak — postępowanie jednoinstancyjne (art. 7 ust. 2 u.o.d.o.).
 - Właściwość organu nadzorczego w sprawie transgranicznej (zwykły pobyt, miejsce pracy, miejsce naruszenia): art. 77 ust. 1 RODO —
@@ -154,13 +158,14 @@ Stan ELI 2026-12-16: u.PIP (ustawa z 13.04.2007 r. o Państwowej Inspekcji Pracy
 2026/160, 2026/473 — art. 11 ust. 1 pkt 7a, art. 11 ust. 2, art. 14b, art. 34 ust. 2a–2l i 5a dodane/zmienione ustawą 2026/473, w życie
 2026-07-08); Prawo przedsiębiorców t.j. Dz.U. 2026 poz. 1484 (zm. po t.j.: 2026/1542 [OD 2027-01-01] — nie obejmuje art. 34).*
 
-- Decyzja stwierdzająca istnienie stosunku pracy: inspektor pracy w drodze decyzji stwierdza istnienie stosunku pracy, gdy zawarto
+- Decyzja stwierdzająca istnienie stosunku pracy: okręgowy inspektor pracy (art. 19 ust. 1 pkt 4, art. 33a u.PIP) może w drodze decyzji stwierdzić istnienie stosunku pracy, gdy zawarto
   umowę cywilnoprawną lub osoba faktycznie świadczy pracę w warunkach z art. 22 § 1 KP; warunkiem wydania decyzji jest niewykonanie
   polecenia z art. 11 ust. 2 pkt 2 (art. 11 ust. 1 pkt 7a u.PIP).
 - Skutki i wykonalność: decyzja od dnia wydania wywołuje skutki stwierdzenia stosunku pracy na gruncie prawa pracy, podatkowego,
   ubezpieczeń społecznych i zdrowotnego (art. 34 ust. 2j); staje się wykonalna z dniem następującym po upływie terminu do odwołania,
   z dniem prawomocnego orzeczenia sądu albo z dniem nadania rygoru natychmiastowej wykonalności (art. 34 ust. 2k); odwołanie od decyzji
-  i zażalenie na postanowienie o rygorze — na zasadach KPC (art. 34 ust. 5a).
+  i zażalenie na postanowienie o rygorze — na zasadach KPC (art. 34 ust. 5a): odwołanie za pośrednictwem okręgowego inspektora pracy
+  w terminie miesiąca od doręczenia (art. 477⁷ᵇ § 1 KPC), zażalenie w terminie tygodnia (art. 477⁷ᶠ § 3 KPC).
   (KOREKTA 2026-12-16: źródło podawało „art. 10 ust. 1 pkt 7a ustawy o PIP … decyzja jest NATYCHMIAST wykonalna „na przyszłość” (BEZ
   wstrzymania przez odwołanie do sądu pracy)” — t.j. 2024/1712 ze zm. 2026/473: art. 11 ust. 1 pkt 7a; wykonalność — art. 34 ust. 2k.)
 - Interpretacja indywidualna (art. 14b u.PIP): wydaje Główny Inspektor Pracy na wniosek podmiotu z art. 13 pkt 1–6 (ust. 1); nie wydaje
@@ -182,8 +187,12 @@ Stan ELI 2026-12-16: OP t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/825 — art.
 2026/875, 1098, 1154, 1206, 1542 — nie obejmują art. 14b–14o ani 119zb–119zc); PPSA t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 —
 art. 53 § 1 rozszerzony o art. 3 § 2 pkt 4b; termin 30 dni bez zmian).*
 
-- Wnioskodawca: zainteresowany, w jego indywidualnej sprawie; organ — Dyrektor Krajowej Informacji Skarbowej (art. 14b § 1 OP);
-  wniosek może dotyczyć zaistniałego stanu faktycznego lub zdarzeń przyszłych (art. 14b § 2); wyłączenia przedmiotowe — art. 14b § 1a, § 2a.
+- Wnioskodawca: zainteresowany, w jego indywidualnej sprawie; organ — Dyrektor Krajowej Informacji Skarbowej (art. 14b § 1 OP),
+  a w podatkach należących do właściwości organów samorządowych (np. od nieruchomości) — wójt, burmistrz (prezydent miasta), starosta
+  lub marszałek województwa (art. 14j § 1);
+  wniosek może dotyczyć zaistniałego stanu faktycznego lub zdarzeń przyszłych (art. 14b § 2); wyłączenia przedmiotowe — art. 14b § 1a, § 2a;
+  do wniosku należy oświadczenie pod rygorem odpowiedzialności karnej, że sprawa nie jest przedmiotem toczącego się postępowania
+  lub kontroli ani nie została rozstrzygnięta (art. 14b § 4).
 - Opłata: 40 zł, płatna w terminie 7 dni od dnia złożenia wniosku (art. 14f § 1 OP), od każdego odrębnego stanu faktycznego lub
   zdarzenia przyszłego (art. 14f § 2); zwrot — art. 14f § 2a–2b.
 - Termin wydania (art. 14d § 1 OP): bez zbędnej zwłoki, nie później niż w terminie 3 miesięcy od dnia otrzymania wniosku;

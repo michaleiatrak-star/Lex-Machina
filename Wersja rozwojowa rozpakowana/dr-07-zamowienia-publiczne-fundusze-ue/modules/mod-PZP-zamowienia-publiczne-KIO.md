@@ -361,6 +361,10 @@ Zakres: przepisy KPC o apelacji stosuje się odpowiednio (art. 579 ust. 2); uwzg
 ## 9. ZMIANA UMOWY O ZAMÓWIENIE (art. 454–455 PZP)
 
 ```
+WALORYZACJA (art. 439 PZP): umowa na roboty budowlane, dostawy lub usługi zawarta na
+  dłużej niż 6 miesięcy musi zawierać zasady zmiany wynagrodzenia przy zmianie cen
+  materiałów lub kosztów.
+
 ZAKAZ ZMIAN ISTOTNYCH (art. 454 PZP):
   Zmiana istotna = bezprawna = wymagałoby nowego postępowania
   Istotna gdy zmienia: charakter / zakres świadczeń w sposób znaczny / równowagę

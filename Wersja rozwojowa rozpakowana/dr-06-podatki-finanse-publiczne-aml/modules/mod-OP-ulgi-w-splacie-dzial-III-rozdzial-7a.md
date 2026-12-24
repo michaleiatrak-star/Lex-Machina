@@ -488,9 +488,9 @@ ROZDZIAŁU)
 | Przedawnienie zobowiązania, nadpłata, odpowiedzialność osób trzecich, GAAR | `mod-OP-ordynacja-podatkowa.md` (dr-06) |
 | Postępowanie dowodowe przy wykazywaniu sytuacji majątkowej | `mod-OP-dzial-IV-rozdzial-11-dowody.md` (dr-06) |
 | Kontrola podatkowa / czynności sprawdzające jako źródło zaległości | `mod-OP-kontrola-podatkowa-dzial-VI.md`, `mod-OP-czynnosci-sprawdzajace-dzial-V.md` (dr-06) |
-| Egzekucja administracyjna zaległości, koszty upomnienia | dr-03 (egzekucja) — sprawdź moduł właściwy przez `MAPA-AKTOW.md` |
+| Egzekucja administracyjna zaległości, koszty upomnienia | dr-05 (`mod-UPEA-egzekucja-administracyjna`) |
 | Skarga do WSA na decyzję odmowną, zakres kontroli uznania | dr-05 (`mod-PPSA-*`) |
-| Podatki i opłaty lokalne, uchwały rady gminy | dr-08 (prawo lokalne) |
+| Podatki i opłaty lokalne; uchwały rady gminy | `mod-ustawa-podatek-nieruchomosci-i-lokalne.md` (dr-06); uchwały: dr-08 (`mod-lokalne-podatki-oplaty-taryfy`) |
 | Upadłość/restrukturyzacja jako alternatywa wobec ulgi | dr-02 (`mod-PrUpad-*`, `mod-PrRestr-*`) |
 
 ---

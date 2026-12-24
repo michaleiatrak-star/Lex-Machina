@@ -7,7 +7,7 @@
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
-- Prawo zamówień publicznych
+- Prawo zamówień publicznych — definicja art. 7 pkt 36, wyłączenia art. 12 i 13, tryby: dział VI; sektorowe: dział V. Pełna treść: `dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna.md`
 - ustawy obronne i bezpieczeństwa
 - ustawa o zarządzaniu kryzysowym
 - akty dotyczące infrastruktury krytycznej

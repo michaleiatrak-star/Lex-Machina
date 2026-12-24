@@ -1,7 +1,7 @@
 # mod-ustawa-PPP-i-koncesja
 
 **Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
-**Akt:** UKonc (ustawa o umowie koncesji na roboty budowlane lub usługi) — t.j. Dz.U. 2025 poz. 1688.
+**Akt:** UKonc (ustawa o umowie koncesji na roboty budowlane lub usługi) — t.j. Dz.U. 2025 poz. 1688 (zm.: 2025/1173 od 2026-01-01 — art. 4).
 **Akt:** PPP (ustawa o partnerstwie publiczno-prywatnym) — t.j. Dz.U. 2023 poz. 1637 (zm. po t.j.: 2026/426 od 2026-04-14 — art. 7).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -58,7 +58,7 @@ Procedura wyboru partnera:
     przy PZP stosuje się też art. 6 i 45 ustawy koncesyjnej)
   → gdy nie stosuje się żadnej z tych ustaw: tryb zapewniający uczciwą i wolną konkurencję, równe traktowanie,
     przejrzystość i proporcjonalność; wkład własny w nieruchomości — także ugn (art. 4 ust. 3)
-  → ustawę koncesyjną stosuje się od szacunkowej wartości 130 000 zł (jej art. 4)
+  → ustawę koncesyjną stosuje się od szacunkowej wartości 170 000 zł (jej art. 4 w brzmieniu Dz.U. 2025 poz. 1173 art. 6; postępowania wszczęte przed 1.01.2026 — próg 130 000 zł, art. 10 ust. 1; t.j. 2025/1688 drukuje jeszcze starą kwotę)
 Umowa PPP: nie stosuje się m.in. art. 437–440, 443, 447, 452–453 i 463–465 PZP (art. 7 ust. 3a i 4 uPPP)
 ```
 

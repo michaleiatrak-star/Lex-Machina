@@ -15,9 +15,9 @@ Podstawą jest ISAP. Brzmienie przepisu, Dz.U., status aktu, tekst jednolity, no
 
 ### Akty do sprawdzenia
 - ustawa o sporcie;
-- ustawy i akty wykonawcze dotyczące bezpieczeństwa imprez masowych;
+- ustawa o bezpieczeństwie imprez masowych — t.j. Dz.U. 2023 poz. 616 — i akty wykonawcze;
 - regulaminy polskich związków sportowych;
-- przepisy antydopingowe i regulacje międzynarodowe — oficjalne źródła;
+- ustawa o zwalczaniu dopingu w sporcie — t.j. Dz.U. 2022 poz. 1258 (czyny: art. 3; Panel Dyscyplinarny orzeka w obu instancjach wg Światowego Kodeksu Antydopingowego: art. 35) — i regulacje międzynarodowe;
 - KPC/KPA/PPSA/Karne zależnie od trybu.
 
 ## Zakres spraw

@@ -340,7 +340,10 @@ PIT-36: JDG na zasadach ogólnych / inne przychody
 PIT-36L: JDG podatek liniowy
 PIT-38: Zyski kapitałowe (giełda); dywidendy krajowe rozlicza płatnik, wykazuje się
         m.in. zagraniczne (art. 30a ust. 11)
-PIT-39: Sprzedaż nieruchomości
+PIT-39: Sprzedaż nieruchomości poza działalnością gospodarczą, przed upływem 5 lat od końca roku
+        nabycia lub wybudowania (art. 10 ust. 1 pkt 8; przy spadku okres liczy się od nabycia przez
+        SPADKODAWCĘ — ust. 5); 19% dochodu (art. 30e); ulga mieszkaniowa: wydatkowanie przychodu
+        na własne cele mieszkaniowe w 3 lata od końca roku sprzedaży (art. 21 ust. 1 pkt 131)
 
 Termin: do 30 KWIETNIA roku następnego
 Usługa Twój e-PIT: preuzupełniona przez KAS — weryfikuj i zatwierdź/koryguj; brak reakcji

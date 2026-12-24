@@ -107,7 +107,8 @@ Załączniki:
 - Sąd może cofnąć zwolnienie jeśli okaże się, że okoliczności uzasadniające
   zwolnienie nie istniały lub ustały (art. 110 KSCU).
 - Odmowa zwolnienia → zażalenie w terminie 7 dni od doręczenia postanowienia
-  z uzasadnieniem. ⚠️ **Adresat: zażalenie POZIOME** — do innego składu
+  z uzasadnieniem. Gdy odmówił referendarz — nie zażalenie, lecz skarga w tydzień (SPH-E).
+  ⚠️ **Adresat: zażalenie POZIOME** — do innego składu
   **tego samego sądu**, który wydał postanowienie (art. 394¹ᵃ §1 pkt 1 KPC),
   **NIE** do sądu wyższej instancji. Pismo składa się (za pośrednictwem/wprost)
   w sądzie, który wydał zaskarżone postanowienie — sąd ten przekazuje je do
@@ -131,7 +132,8 @@ i chce go przywrócić (art. 168 KPC).*
 ## PODSTAWA PRAWNA
 
 - **art. 168 §1 KPC** — przesłanki przywrócenia terminu (brak winy strony)
-- **art. 169 §1 KPC** — termin 7 dni od ustania przeszkody na złożenie wniosku
+- **art. 169 §1 KPC** — termin 7 dni od ustania przeszkody na złożenie wniosku; wniosek do sądu,
+  w którym czynność miała być dokonana
 - **art. 169 §2 KPC** — uprawdopodobnienie okoliczności uzasadniających wniosek
 - **art. 169 §3 KPC** — obowiązek jednoczesnego dokonania czynności procesowej
 - **art. 169 §4 KPC** — po roku od uchybionego terminu tylko w wypadkach wyjątkowych
@@ -311,7 +313,8 @@ Jednocześnie wnoszę o:
   następujących dokumentów z akt sprawy: [wymienić dokumenty lub wskazać
   „całości akt" / „tomu [nr]"]
 
-Wniosek nie podlega opłacie (art. 9 KPC).
+Wniosek o wgląd nie podlega opłacie [przy żądaniu odpisów lub kopii: opłata z art. 77 ust. 1
+albo art. 78 KSCU w kwocie [X] zł].
 
                         [Miejscowość], dnia [data]
                         ___________________________
@@ -392,7 +395,7 @@ W wykonaniu zobowiązania sądu z dnia [data], doręczonego mi dnia [data]
 (art. 139¹ §1 KPC), wnoszę o osobiste doręczenie [nazwanego pisma — np. odpisu pozwu wraz
 z odpisem nakazu zapłaty / wezwania na rozprawę] pozwanemu:
 
-[Imię i nazwisko / Nazwa firmy Pozwanego]
+[Imię i nazwisko Pozwanego — tylko osoba fizyczna]
 [Ostatni znany adres: ____________]
 
                        UZASADNIENIE
@@ -412,8 +415,9 @@ Opłatę w kwocie 60 zł uiszczono (art. 41 ust. 1 ustawy o kosztach
 komorniczych).
 
 Załączniki:
-1. Koperta zwrócona z adnotacją poczty o dwukrotnym awizowaniu.
-2. [Pismo do doręczenia — jeśli sąd wymaga złożenia egzemplarza]
+1. Zobowiązanie sądu do doręczenia przez komornika (art. 139¹ §1 KPC) — obowiązkowe.
+2. Odpis pisma do doręczenia otrzymany z sądu.
+3. Dowód uiszczenia opłaty.
 
                         [Miejscowość], dnia [data]
                         ___________________________

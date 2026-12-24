@@ -20,6 +20,8 @@ Mapa runtime pokazuje wyłącznie bieżący stan aktu → moduł. Historia korek
 | Prawo o notariacie | Dz.U. 2026 poz. 614 t.j. | `mod-PrNotariat-notariat-rejestry` | 🟢 operacyjny |
 | Ustawa o NIK | Dz.U. 2022 poz. 623 t.j. ze zm. | `mod-ustawa-NIK` | 🟢 operacyjny; aktualność konkretnej jednostki fresh gate |
 | Partnerstwo publiczno-prywatne | Dz.U. 2023 poz. 1637 t.j. | `mod-ustawa-PPP-i-koncesja` | 🟢 operacyjny |
+| Umowa koncesji na roboty budowlane lub usługi | Dz.U. 2025 poz. 1688 t.j.; zm. 2025/1173 art. 6 (art. 4 — próg 170 000 zł od 1.01.2026) | `mod-ustawa-PPP-i-koncesja` | 🟢 operacyjny |
+| Postępowanie w sprawach dotyczących pomocy publicznej | Dz.U. 2026 poz. 500 t.j. | `mod-ustawa-fundusze-UE-pomoc-publiczna` | 🟢 operacyjny |
 | Certyfikacja wykonawców zamówień publicznych | Dz.U. 2025 poz. 1235 | `mod-ustawa-PZP-certyfikacja-wykonawcow` | 🟢 operacyjny |
 | Prokuratoria Generalna RP | Dz.U. 2024 poz. 1192 t.j. | `mod-ustawa-Prokuratorii-Generalnej` | 🟢 operacyjny |
 | Regionalne izby obrachunkowe | Dz.U. 2025 poz. 7 t.j. | `mod-ustawa-RIO-regionalne-izby` | 🟢 operacyjny |

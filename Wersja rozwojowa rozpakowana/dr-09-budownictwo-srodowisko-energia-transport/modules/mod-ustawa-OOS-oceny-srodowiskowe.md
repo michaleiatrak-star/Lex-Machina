@@ -77,7 +77,7 @@ DŚU wydana przez RDOŚ:
 ## Quality gate
 
 - [ ] Aktualny t.j. UOOŚiS zweryfikowany w ISAP (Dz.U. 2026 poz. 670)?
-- [ ] Czy przedsięwzięcie I czy II grupy? (weryfikuj rozporządzenie RM)
+- [ ] Czy przedsięwzięcie I czy II grupy? (rozp. RM z 10.09.2019, Dz.U. 2019 poz. 1839, zm. 2022/1071, 2023/1724, 2026/706, 2026/1185: § 2 — zawsze, § 3 — potencjalnie znacząco oddziałujące; przepisy przejściowe w aktach zmieniających)
 - [ ] Organ właściwy dla DŚU ustalony?
 - [ ] Termin z art. 72 ust. 3–4b policzony od ostateczności DŚU?
 - [ ] Udział organizacji ekologicznych uwzględniony?

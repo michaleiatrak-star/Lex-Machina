@@ -26,7 +26,7 @@ compatibility:
 |---|---|
 | Ustawa o imprezach turystycznych | biura podróży, reklamacje, TFG |
 | Ustawa o bezpieczeństwie imprez masowych | zezwolenia, organizator, policja/PSP |
-| Ustawa o sporcie | kluby, związki, licencje |
+| Ustawa o sporcie | kluby, związki, licencje; ostateczna decyzja dyscyplinarna polskiego związku sportowego → skarga do Trybunału Arbitrażowego do Spraw Sportu w 14 dni (art. 45a ust. 3, art. 45c ust. 2), potem skarga kasacyjna do SN (art. 45d ust. 2) |
 | KC | odpowiedzialność odszkodowawcza |
 
 ## IMPREZA TURYSTYCZNA — ANALIZA

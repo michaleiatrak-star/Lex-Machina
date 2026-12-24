@@ -14,7 +14,7 @@ Mapa runtime pokazuje wyłącznie bieżący stan akt → moduł. Historia weryfi
 | Rzym I 593/2008 + Rzym II 864/2007 | EUR-Lex | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
 | Prawo prywatne międzynarodowe | Dz.U. 2023 poz. 503 t.j. | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
 | Rozporządzenie spadkowe 650/2012 | EUR-Lex | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
-| Bruksela IIb 2019/1111 | EUR-Lex | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
+| Bruksela IIb 2019/1111 | EUR-Lex | `mod-KPC-egzekucja-transgraniczna-UE` | 🟢 operacyjny |
 | Konwencja haska 1980 — uprowadzenie dziecka | HCCH | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
 | Konwencja haska 2007 — alimenty transgraniczne | HCCH | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
 | MPPOiP | Dz.U. 1977 nr 38 poz. 167 | `mod-ONZ-pakty-prawa-czlowieka` | 🟢 operacyjny |

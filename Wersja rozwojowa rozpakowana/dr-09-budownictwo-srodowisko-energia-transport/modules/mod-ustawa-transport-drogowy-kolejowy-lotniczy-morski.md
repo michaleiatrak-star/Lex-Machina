@@ -52,7 +52,8 @@ Licencje i zezwolenia:
   → Podstawa działalności przewoźnika: zezwolenie na wykonywanie zawodu
     przewoźnika drogowego (art. 5)
   → Transport międzynarodowy w UE i kabotaż: licencja wspólnotowa
-  → ADR: zezwolenie na przewóz materiałów niebezpiecznych
+  → ADR: ustawa o przewozie towarów niebezpiecznych (t.j. Dz.U. 2024 poz. 643) — kierowca: zaświadczenie ADR
+    (art. 20, ważne 5 lat — art. 23)
 ```
 
 ### Kary ITD (weryfikuj aktualne stawki w ustawie i rozporządzeniach w ELI (RZĄD 1))
@@ -60,6 +61,8 @@ Licencje i zezwolenia:
 ```
 Kara administracyjna: decyzja → odwołanie do GITD (14 dni) → WSA (30 dni)
 Typowe naruszenia: czas jazdy/odpoczynku (tachograf), przekroczenie masy, brak dokumentów
+Normy czasu jazdy i tachografu: rozp. (WE) 561/2006 (od 1.07.2026 także rzeczy w przewozie międzynarodowym
+  i kabotażu powyżej 2,5 t), rozp. (UE) 165/2014, ustawa o czasie pracy kierowców (t.j. Dz.U. 2026 poz. 477)
 Kara pieniężna (art. 92a): 50–12 000 zł za każde naruszenie, łącznie do
   12 000 zł przy jednej kontroli drogowej; wyższe limity przy kontroli w
   przedsiębiorstwie i dla pośredników przewozu osób — odczytaj ust. 1 i 3–6;
@@ -218,7 +221,8 @@ Naruszenie warunków strefy geograficznej: administracyjna kara pieniężna
 ### Prawa pasażera lotniczego
 
 ```
-Rozporządzenie UE 261/2004 (odszkodowania za opóźnienia/odwołania):
+Rozporządzenie UE 261/2004 (odszkodowania za opóźnienia/odwołania; zmiany z rozp. (UE) 2026/2202 stosuje się
+  od 23.10.2027 — do tej daty reguły poniżej):
   → Opóźnienie ≥ 3 h lub odwołanie → odszkodowanie 250/400/600 EUR (zależnie od dystansu)
   → Wyłączenie: nadzwyczajne okoliczności (weryfikuj orzecznictwo TSUE)
   → Brak odszkodowania za odwołanie m.in. przy informacji co najmniej 2 tygodnie
@@ -292,7 +296,9 @@ Problem → kwalifikacja trybu:
   Odmowa licencji transportowej → decyzja → odwołanie → WSA
   Szkoda z dziury w drodze → pozew do sądu cywilnego (art. 415 KC)
   ZRID (budowa drogi) → odwołanie → Wojewoda/Minister → WSA (nie wstrzymuje, gdy nadano rygor — art. 17)
-  Odmowa dostępu do torów → Prezes UTK → WSA
+  Odmowa przydzielenia zdolności przepustowej → skarga do Prezesa UTK (art. 30a) → decyzja → WSA
+  Decyzje Prezesa UTK z art. 29e ust. 3, 30d ust. 3, 33 ust. 15 oraz kary z art. 66 ust. 1, 2, 2aa i 3 (ustawa
+    o transporcie kolejowym) → odwołanie do SO w Warszawie — SOKiK, 14 dni (art. 13b ust. 2), nie WSA
   Dron w zakazanej strefie → kara pieniężna (art. 209un PrLot) lub sprawa karna
   Opóźnienie lotu → reklamacja do przewoźnika → Rzecznik Praw Pasażerów lub pozew (1 rok!)
 ```

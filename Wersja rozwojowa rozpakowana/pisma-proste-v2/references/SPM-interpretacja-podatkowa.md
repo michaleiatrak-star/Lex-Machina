@@ -7,6 +7,9 @@ faktycznym LUB zdarzeniu przyszłym).*
 
 ---
 
+**Podatki lokalne:** w podatkach należących do organów samorządowych (np. od nieruchomości) interpretację wydaje
+wójt, burmistrz (prezydent miasta), starosta lub marszałek województwa, a nie Dyrektor KIS (art. 14j § 1 OP).
+
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spm-podatkowa-podstawy` (sekcja „SPM — Wniosek o Interpretację Indywidualną Podatkową (KIS) — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;

@@ -21,12 +21,9 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - właściwy organ i tryb zaskarżenia.
 
 ## 2. Zakres spraw
-- pytanie prejudycjalne
-- uznawanie orzeczeń
-- europejski nakaz zapłaty
-- pomoc publiczna
-- skargi do KE
-- wykonanie prawa UE przez organ krajowy
+- uznawanie i wykonywanie orzeczeń
+- europejski nakaz zapłaty, europejski tytuł egzekucyjny, drobne roszczenia, zabezpieczenie na rachunku
+- poza modułem: pytanie prejudycjalne, skargi do KE i wykonanie prawa UE przez organ krajowy → `mod-TFUE-TUE-prawo-pierwotne-UE.md`; pomoc publiczna → DR-07
 
 ## 3. Intake
 Ustal obowiązkowo:
@@ -182,6 +179,9 @@ Rozporządzenia UE — egzekucja i procedury transgraniczne:
   ENZ 1896/2006 — europejski nakaz zapłaty
   ESCP 861/2007 — europejskie postępowanie w sprawie drobnych roszczeń
     (do 5 000 EUR bez kosztów i odsetek; formularz A: osobiście, pocztą lub elektronicznie; wyłączenia art. 2, m.in. prawo pracy)
+  ETE 805/2004 — europejski tytuł egzekucyjny dla roszczeń bezspornych: zaświadczenie zamiast exequatur (art. 5)
+  Rozp. 655/2014 — europejski nakaz zabezpieczenia na rachunku bankowym dłużnika w innym państwie UE
+  Rozp. 4/2009 — alimenty, uznanie i wykonanie (tytuł wykonawczy: art. 1153¹⁴ pkt 5 KPC)
   Rozp. 2020/1784 — doręczenia zagraniczne (od 01.07.2022 zastąpiło 1393/2007)
   ✅ VER: eur-lex.europa.eu 2026-06-07
 

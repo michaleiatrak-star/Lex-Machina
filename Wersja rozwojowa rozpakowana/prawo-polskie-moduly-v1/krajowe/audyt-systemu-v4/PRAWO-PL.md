@@ -12,6 +12,6 @@ w odesłaniu. Brzmienie przepisów cytuj z ELI, nie z modułu.*
 - Opłata: art. 14b ust. 6 — 40 zł, od każdego odrębnego stanu faktycznego lub zdarzenia przyszłego (art. 14b ust. 10).
 - Termin wydania: art. 14b ust. 4 — bez zbędnej zwłoki, nie później niż 30 dni od otrzymania kompletnego wniosku.
 - Braki wniosku: art. 14b ust. 7 — wezwanie do usunięcia w terminie 7 dni pod rygorem pozostawienia bez rozpoznania.
-- Forma i zaskarżenie: art. 14b ust. 8 — decyzja; odwołanie na zasadach KPC (tor sądu pracy, nie sądu administracyjnego).
+- Forma i zaskarżenie: art. 14b ust. 8 — decyzja; odwołanie na zasadach KPC (tor sądu pracy, nie sądu administracyjnego): miesiąc od doręczenia, za pośrednictwem organu, do sądu okręgowego (art. 477⁷ʲ w zw. z art. 477⁷ᵇ §1 oraz art. 461 §1² KPC).
 - Granica ochrony: art. 14b ust. 5 — interpretacja nie wyłącza oceny rzeczywistego charakteru stosunku w kontroli, gdy stan faktyczny różni się od opisanego; art. 14b ust. 16 — niewiążąca dla wnioskodawcy, ale chroni przed sankcjami w zakresie zastosowania się do niej (porada inspektora pracy tej ochrony nie daje).
 - Publikacja: art. 14b ust. 15 — GIP niezwłocznie zamieszcza interpretację w BIP urzędu obsługującego GIP, po usunięciu danych identyfikujących.

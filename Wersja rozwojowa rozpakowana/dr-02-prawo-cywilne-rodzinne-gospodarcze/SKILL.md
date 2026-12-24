@@ -275,7 +275,7 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
                użytkownika: Sankcja Kredytu Darmowego, art. 45 u.k.k.
                — katalog naruszeń art. 30/29/31-33/33a/36a-36c, spór
                o "wykonanie umowy" art. 45 ust. 5 [TSUE C-744/24
-               — wyrok 23.04.2026, C-828/25 w toku], procedura 2-etapowa oświadczenie+pozew,
+               — wyrok 23.04.2026, C-828/25 wykreślona 12.08.2026 bez rozstrzygnięcia], procedura 2-etapowa oświadczenie+pozew,
                integracja z pisma-proste-v2 [SPM], analizator-umow-v1
                [J4] i analizator-dowodow-v3 [MX KREDYT-SKD]. AUDYT
                DODATKOWY: naprawiono phantom mapping w ROUTING-MAP.md —

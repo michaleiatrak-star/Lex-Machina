@@ -56,6 +56,8 @@ KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
     art. 39 ust. 4 dotyczy stanowiska WKZ w 30 dni dla obiektów z gminnej
     ewidencji; brak wskazania ścieżki zgłoszeniowej do WKZ; t.j. 2026/524)
 
+ŚRODEK ZASKARŻENIA: odwołanie do ministra właściwego ds. kultury i ochrony
+  dziedzictwa narodowego (art. 93 ust. 1 ustawy o ochronie zabytków), potem WSA
 DECYZJA WKZ JEST UZNANIOWA: organ opiera się na WŁASNEJ ocenie
   merytorycznej (nie jest sztywno związany przepisami określającymi
   jednoznaczne kryteria) — ALE musi uwzględnić ustalenia MPZP, jeśli

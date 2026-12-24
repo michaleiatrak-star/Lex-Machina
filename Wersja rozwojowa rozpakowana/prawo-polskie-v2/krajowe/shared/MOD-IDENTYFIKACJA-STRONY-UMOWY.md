@@ -100,8 +100,9 @@ NIE AKTYWUJ gdy:
 │ E02 │ Pełna nazwa rejestrowa (firma)   │ ★★★★   │ Z KRS — nie skrót handlowy   │
 │ E03 │ KRS (Numer Rej. Sądowy)          │ ★★★    │ Silny, ale podatny na błąd   │
 │     │                                  │        │ kopiowania z wzorca           │
-│ E04 │ REGON                            │ ★★★    │ 9 cyfr dla sp.; błąd formatu │
-│     │                                  │        │ (14 cyfr) = anomalia Klasy I  │
+│ E04 │ REGON                            │ ★★★    │ 9 cyfr = podmiot; 14 cyfr =  │
+│     │                                  │        │ jednostka lokalna (9 pierwszych│
+│     │                                  │        │ = REGON podmiotu), nie anomalia│
 │ E05 │ Adres siedziby rejestrowej       │ ★★★    │ Z KRS; zmiana bez aktualizacji│
 │     │                                  │        │ = wskazówka na "stary wzorzec"│
 │ E06 │ Imię i nazwisko podpisującego    │ ★★     │ Kto podpisał — czy Prezes     │
@@ -391,6 +392,8 @@ REGUŁA-FAKTUROWA-NIP:
   → BŁĄD PISARSKI; PODMIOT WSKAZANY = ten z prawidłowej nazwy/adresu
   → Efekt VAT: faktura z oczywistą omyłką pisarską nie pozbawia prawa do
     odliczenia podatku — WERYFIKUJ w orzecznictwie NSA/TSUE przed powołaniem.
+  → Naprawa: faktura korygująca wystawcy (art. 106j ust. 1 pkt 5 ustawy o VAT);
+    noty korygującej nabywcy już nie ma (art. 106k uchylony).
 ```
 
 ### ISU-4 — ROZSTRZYGANIE UZUPEŁNIAJĄCE (gdy ISU-2 niejednoznaczny lub E01/E02 niezgodne)
@@ -573,6 +576,10 @@ WYNIK ISU-2 per umowę:
 ├───────────────────────┼──────────────────────────────┼───────────────────────┤
 │ Postępowanie          │ Błędna firma dłużnika        │ Właściwy dłużnik z    │
 │ egzekucyjne           │ w tytule egzekucyjnym        │ danych większościowych│
+│                       │                              │ — ale komornik związa-│
+│                       │                              │ ny tytułem; najpierw  │
+│                       │                              │ sprostowanie orzecze- │
+│                       │                              │ nia (art. 350 KPC)    │
 ├───────────────────────┼──────────────────────────────┼───────────────────────┤
 │ Spór o dostawę        │ Błędny adres dostawy         │ Odbiorca z całości    │
 │ (zamówienie)          │ przy prawidłowym NIP         │ dokumentu i zachowania│

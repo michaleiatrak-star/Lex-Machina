@@ -11,7 +11,8 @@ Status: moduł prawa polskiego klasy wzorcowej. Część metodyczna (sekcje 2–
 
 ## 1. Akty i źródła do weryfikacji
 - Prawo prasowe
-- ustawa o radiofonii i telewizji
+- ustawa o radiofonii i telewizji — t.j. Dz.U. 2022 poz. 1722
+- Europejski akt o wolności mediów — rozporządzenie (UE) 2024/1083, stosowane bezpośrednio od 8.08.2025 (art. 29); ochrona źródeł dziennikarskich: art. 4
 - KC/KPC
 - prawo autorskie
 

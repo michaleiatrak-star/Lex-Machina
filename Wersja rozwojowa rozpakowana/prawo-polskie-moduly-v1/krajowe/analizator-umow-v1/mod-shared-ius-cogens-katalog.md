@@ -22,7 +22,7 @@ współżycia społecznego); art. 58 § 3 KC — nieważność części czynnoś
 | zastrzec karę umowną za zobowiązanie **pieniężne** (art. 483 § 1 KC — kara tylko za zobowiązanie niepieniężne) | „kara umowna za opóźnienie w zapłacie" (należą się odsetki, nie kara) |
 | pozbawić dłużnika prawa żądania **miarkowania** kary (art. 484 § 2 KC: wykonanie w znacznej części lub kara rażąco wygórowana) | „Strony wyłączają możliwość miarkowania kary umownej" |
 | umownie skrócić/wydłużyć **terminy przedawnienia** (art. 119 KC) | „roszczenia przedawniają się po 6 miesiącach", gdy ustawa daje dłużej |
-| zbyć/zrzec się **autorskich praw osobistych** — niezbywalne, nieograniczone w czasie (art. 16 PrAut) | „przenosi wszelkie prawa autorskie, w tym osobiste" (można zobowiązać do niewykonywania, nie przenieść) |
+| zbyć/zrzec się **autorskich praw osobistych** — niezbywalne, nieograniczone w czasie (art. 16 PrAut; przy programach komputerowych tylko autorstwo i oznaczenie, pkt 3–5 wyłączone — art. 77 ust. 1) | „przenosi wszelkie prawa autorskie, w tym osobiste" (można zobowiązać do niewykonywania, nie przenieść) |
 | przenieść praw majątkowych **bez wskazania pól eksploatacji** (art. 41 ust. 2 PrAut: umowa obejmuje pola wyraźnie wymienione; ust. 4: tylko pola znane w chwili zawarcia) | „przenosi wszelkie prawa bez ograniczeń" — brak katalogu pól = brak skutku rozporządzającego |
 | przenieść praw do **wszystkich przyszłych utworów** twórcy (art. 41 ust. 3 PrAut — nieważność w tej części) | „przenosi prawa do wszystkich utworów, które powstaną" |
 | ustalić **termin zapłaty B2B** ponad 60 dni od doręczenia faktury bez wyraźnego ustalenia lub z rażącą nieuczciwością wobec wierzyciela (art. 7 ust. 2 ustawy o przeciwdziałaniu nadmiernym opóźnieniom) | „termin płatności 120 dni" bez uzasadnienia |
@@ -51,4 +51,4 @@ udostępnionego na podstawie przepisów o CEIDG. Przesłanki łącznie:
 § 1¹: gdy z treści umowy nie wynika, czy ma ona charakter zawodowy, osoba ta najpóźniej w chwili zawarcia może złożyć
 **oświadczenie**, że umowa ma albo nie ma dla niej charakteru zawodowego; druga strona nie może uzależnić zawarcia umowy od
 złożenia oświadczenia. W audycie sprawdź, czy takie oświadczenie jest w umowie lub załączniku i czy nie zostało wymuszone
-(warunek zawarcia = flaga). Zakres: tylko art. 385¹–385³ KC (nie cała ochrona konsumencka).
+(warunek zawarcia = flaga). Zakres art. 385⁵: tylko art. 385¹–385³ KC. Równolegle takiej osobie służą: przepisy konsumenckie o rękojmi bez art. 558 § 1 zd. 2 (art. 556⁴ KC), wyłączenie art. 563 i 567 § 2 (art. 556⁵ KC) oraz rozdz. 4, 5a i 5b u.p.k., w tym prawo odstąpienia (art. 7aa u.p.k.).

@@ -55,7 +55,7 @@ Użytkownik może pisać starym lub potocznym terminem. Przetłumacz go na obecn
 | rejestr klauzul niedozwolonych UOKiK | skutki wpisów do rejestru wygasły | 2026-04-17 | art. 9 ustawy Dz.U. 2015 poz. 1634 |
 | WIBOR / WIRON w nowej umowie | POLSTR (harmonogram KNF/NGR — NIEZWERYFIKOWANE, sprawdź knf.gov.pl) | 2027-01-01 (oczekiwanie KNF) | BMR 2016/1011 |
 | list polecony do spółki/urzędu | e-Doręczenia (adres do doręczeń elektronicznych) | KRS 2025-04-01; CEIDG do 2026-09-30 | wpis it-ip / b2b |
-| faktura „doręczona” mailem/papierem | faktura w KSeF otrzymana z dniem nadania numeru KSeF | 2026-02-01 / 2026-04-01 / 2027-01-01 | art. 106na ust. 3 u.VAT (wpis b2b) |
+| faktura „doręczona” mailem/papierem | faktura w KSeF otrzymana z dniem nadania numeru KSeF; nabywca z art. 106gb ust. 4 (m.in. zagraniczny, konsument) — udostępniona poza KSeF: dzień faktycznego otrzymania (art. 106na ust. 4) | 2026-02-01 / 2026-04-01 / 2027-01-01 | art. 106na ust. 3 u.VAT (wpis b2b) |
 
 ## AKT.4 Indeks zmian według typu umowy
 

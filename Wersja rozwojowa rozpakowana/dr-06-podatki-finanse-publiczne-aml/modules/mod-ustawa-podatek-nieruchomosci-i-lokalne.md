@@ -43,7 +43,7 @@ Podatek od nieruchomości (budynki, budowle, grunty), podatek rolny, podatek le�
 |---|---|---|
 | Ustawa o podatkach i opłatach lokalnych | **Dz.U. 2025 poz. 707 t.j.**; ⚡ zm. po t.j.: **Dz.U. 2026 poz. 1354** (ustawa z 18.09.2026, ogł. 19.10.2026; art. 1 — u.p.o.l. — w mocy 1.01.2027; nowy art. 17 — opłata miejscowa i uzdrowiskowa, sekcja 6a) ✅ [VER: ELI DU/2026/1354 text.pdf, RZĄD 1, 2026-10-20] | NOWA REFORMA od 01.01.2025; zmiana od 1.01.2027 |
 | Ustawa o podatku rolnym | Dz.U. 2025 poz. 1344 t.j. | |
-| Ustawa o podatku leśnym | weryfikuj aktualny t.j. w ELI (RZĄD 1) | |
+| Ustawa o podatku leśnym | Dz.U. 2025 poz. 176 t.j. | |
 
 ---
 

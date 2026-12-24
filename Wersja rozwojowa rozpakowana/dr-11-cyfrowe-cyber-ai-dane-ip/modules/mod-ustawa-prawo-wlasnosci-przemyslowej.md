@@ -21,11 +21,17 @@
 **Znaki towarowe:** Ochrona oznaczeń odróżniających (słownych, graficznych, 3D, dźwiękowych).
 Rejestracja UPRP (Polska) lub EUIPO (UE). Czas: 10 lat (odnawialny).
 
-**Wzory przemysłowe:** Ochrona wyglądu produktu (5 × 5 = do 25 lat). Wzory użytkowe: 10 lat.
+**Wzory przemysłowe:** Ochrona wyglądu produktu (5 × 5 = do 25 lat). Wzory użytkowe: 10 lat. Wzór unijny (EUIPO): rozp. (UE) 2026/715 (od 1.07.2026; zastąpiło rozp. (WE) 6/2002).
 
 **Naruszenie IP:**
+- Sąd: sprawy własności intelektualnej — sąd okręgowy (art. 479⁹⁰ § 1 KPC); wynalazki, wzory użytkowe, programy komputerowe — wyłącznie SO w Warszawie (§ 2); przymus adwokata, radcy lub rzecznika patentowego powyżej 20 000 zł (art. 87² KPC)
 - Roszczenia cywilne: patent — art. 287, znak towarowy — art. 296 p.w.p. (zaniechanie, wydanie korzyści, przy winie odszkodowanie na zasadach ogólnych albo opłata licencyjna)
 - Odpowiedzialność karna: art. 303–310 p.w.p.; podrabianie znaków — art. 305 (do 2 lat; surowiej przy stałym źródle dochodu lub znacznej wartości, ust. 3); art. 303, 304, 305 ust. 1–2 ścigane na wniosek (art. 310 ust. 1)
+
+**Postępowanie przed UPRP:**
+- Sprzeciw wobec zgłoszenia znaku: 3 miesiące od ogłoszenia, termin nieprzywracalny (art. 152¹⁷ ust. 1 p.w.p.)
+- Decyzja UPRP: wniosek o ponowne rozpatrzenie w 2 miesiące, postanowienie — 1 miesiąc (art. 244 ust. 4), potem skarga do WSA (art. 248)
+- Unieważnienie i wygaśnięcie prawa: UPRP w postępowaniu spornym (art. 255)
 
 ## Zasady absolutne
 ```

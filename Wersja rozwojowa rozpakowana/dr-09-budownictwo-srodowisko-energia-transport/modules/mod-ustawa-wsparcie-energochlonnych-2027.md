@@ -38,4 +38,4 @@ Nabór ogłaszany przez ministra (art. 11), wniosek (art. 10), braki formalne (a
 
 ## 5. Powiązania
 
-Rekompensaty kosztów pośrednich emisji — moduły energetyczne DR-09; pomoc publiczna — DR-07; CIT — DR-06.
+Rekompensaty kosztów pośrednich emisji — ustawa o systemie rekompensat dla sektorów i podsektorów energochłonnych (t.j. Dz.U. 2026 poz. 807; brak modułu, czytaj w ELI); pomoc publiczna — DR-07; CIT — DR-06.

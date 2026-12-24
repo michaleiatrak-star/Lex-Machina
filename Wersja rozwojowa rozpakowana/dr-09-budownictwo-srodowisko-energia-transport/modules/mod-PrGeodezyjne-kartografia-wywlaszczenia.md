@@ -113,7 +113,8 @@ PIERWOKUP KODEKSOWY (ogólny, art. 596-602 KC):
     umowa ważna, a sprzedawca odpowiada za SZKODĘ (§ 1)
 
 PIERWOKUP NIERUCHOMOŚCI ROLNEJ (ustawa z 11.04.2003 o kształtowaniu
-  ustroju rolnego, art. 3-9) — HIERARCHIA UPRAWNIONYCH:
+  ustroju rolnego, t.j. Dz.U. 2026 poz. 941, art. 3-9) — HIERARCHIA UPRAWNIONYCH:
+  ⛔ Najpierw art. 2a: nabywcą co do zasady tylko rolnik indywidualny; wyjątki w ust. 3 i nast.
   1) DZIERŻAWCA nieruchomości rolnej — TYLKO gdy ŁĄCZNIE spełnione:
      a) umowa dzierżawy w FORMIE PISEMNEJ z DATĄ PEWNĄ,
      b) wykonywana NIEPRZERWANIE CO NAJMNIEJ 3 LATA licząc od daty pewnej,
@@ -178,9 +179,8 @@ KLUCZOWE ODRĘBNOŚCI od najmu:
   (rolnych/gruntowych) I POWIĄZANIA Z PIERWOKUPEM — pełna, systematyczna
   analiza dzierżawy jako TYPU UMOWY CYWILNEJ (dzierżawa
   przedsiębiorstwa, dzierżawa praw, szczegóły przedawnienia roszczeń
-  z czynszu itd.) NIE była dotąd opracowana w żadnym module DR-02 —
-  ODNOTOWANE JAKO TODO na przyszłość, jeśli potrzebne pełne pokrycie
-  cywilnoprawne dzierżawy poza kontekstem nieruchomości rolnych.
+  z czynszu itd.) → DR-02 `kc-umowy-nazwane/czesc-02-dzierzawa-uzyczenie-rachunek-bankowy.md`
+  (art. 693–709 KC).
 ```
 
 ## Organy i ścieżki instancyjne

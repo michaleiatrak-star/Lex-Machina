@@ -67,5 +67,5 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 1. PUSP, Prawo o prokuraturze, KSCU, Prawo o adwokaturze i ustawa o radcach prawnych mają bieżące B+/COV, ale nie status `FULL` artykuł-po-artykule.
 2. Prawo o notariacie i pozostałe akty ustrojowe/zawodowe wymagają dalszego audytu rozdziałowego.
 3. Kodeksy etyki i uchwały zawodowe należy pobierać z oficjalnych stron właściwego samorządu, nie ze źródeł wtórnych.
-4. Zmian z Dz.U. 2026 poz. 846, zasadniczo wchodzących 1.10.2026, nie stosuje się przed ich wejściem w życie.
+4. Zmiany z Dz.U. 2026 poz. 846 obowiązują zasadniczo od 1.10.2026 (tajemnica zawodowa: art. 6 ust. 4 Prawa o adwokaturze).
 5. Przy kolizji zakresów DR-12 korzysta z DR-01 dla ustroju oraz DR-02/03/05 dla właściwej procedury.

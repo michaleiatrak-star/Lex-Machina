@@ -224,6 +224,8 @@ Dz.U. 2024 poz. 416 t.j. ze zm. — VER ELI 2026-08-28.
 I instancji. Najpierw ustal rzeczową i miejscową właściwość konkretnego
 państwowego inspektora oraz przepis szczególny (żywność, choroby zakaźne,
 chemikalia, kosmetyki, działalność lecznicza itd.).
+Obowiązkowe szczepienia, kwarantanna, izolacja: ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób
+zakaźnych u ludzi (Dz.U. 2025 poz. 1675 t.j. ze zm., art. 5 i 17).
 
 ---
 
@@ -462,7 +464,7 @@ REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymani
 | Analiza szans odwołania | `analiza-sadowa-v6` |
 | Orzecznictwo NSA / WSA / TSUE | `orzeczenia-sadowe-v2` |
 
-*PF: Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026) + nowelizacje Dz.U. 2025 poz. 924, 1416, 1537*
+*PF: Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026) + nowelizacje po t.j.: Dz.U. 2026 poz. 791, 1004, 1079, 1518*
 ✅ FAZA 3E ZAMKNIĘTA 2026-08-21 (F-45): numer t.j. i lista nowelizacji
 POTWIERDZONE jako aktualne i kompletne — zweryfikowane bezpośrednim
 cytatem obwieszczenia (api.sejm.gov.pl/eli, Rząd 1) + infor.pl, oia.koszalin.pl:

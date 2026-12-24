@@ -47,6 +47,7 @@ Perspektywa finansowa UE 2021–2027 (EFRR, EFS+, Fundusz Spójności, FST), ins
 
 ```
 □ Perspektywa finansowa: 2021–2027 (aktualna) czy 2014–2020 (rozliczana)?
+  → dla 2014–2020: ustawa z 11.07.2014, Dz.U. 2020 poz. 818 t.j., nie ustawa wdrożeniowa 2021–2027
 □ Etap: nabór wniosków / ocena / umowa / realizacja / kontrola / zwrot?
 □ Czy jest decyzja o naborze, umowa dofinansowania lub decyzja o zwrocie?
 □ Data doręczenia decyzji → termin odwołania!

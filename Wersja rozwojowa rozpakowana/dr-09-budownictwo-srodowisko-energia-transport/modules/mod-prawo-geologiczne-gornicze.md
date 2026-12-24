@@ -26,7 +26,12 @@
 ## Zakres
 Reguluje poszukiwanie, rozpoznawanie i wydobywanie kopalin ze złóż, podziemne
 bezzbiornikowe magazynowanie substancji, podziemne składowanie odpadów, roboty
-geologiczne.
+geologiczne, a także odpowiedzialność za szkody górnicze (art. 144–152).
+
+Szkoda górnicza: odpowiada przedsiębiorca prowadzący ruch zakładu (art. 146; gdy go nie ma — Skarb Państwa,
+ust. 4); najpierw postępowanie ugodowe (odmowa ugody albo 30 dni od zgłoszenia roszczenia, chyba że
+poszkodowany wyznaczy dłuższy termin), dopiero potem sąd (art. 151); przedawnienie: 5 lat od dowiedzenia się
+o szkodzie (art. 149). To droga cywilna, nie skarga do organu nadzoru górniczego.
 
 Koncesje (art. 22): minister właściwy ds. środowiska — kopaliny z art. 10 ust. 1 (m.in. węglowodory,
 węgiel, rudy metali), obszary morskie, magazynowanie i składowanie podziemne; starosta — wydobycie, gdy

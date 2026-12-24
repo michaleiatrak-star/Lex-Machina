@@ -49,9 +49,9 @@ oraz samorządzie zawodowym psychologów (Dz.U. 2026 poz. 187, w życie co do za
 wykonywania przez samorząd obowiązków ustawowych — co sugeruje, że liczba "16-17
 samorządów" bywa niejednolicie liczona w zależności od tego, czy wlicza się
 psychologów jako w pełni funkcjonujący samorząd, czy nie. **Nadal nieustalone:
-które inne zawody odpowiadają za pozostałą rozbieżność** (możliwe kandydaci:
-ratownik medyczny wg innych źródeł 2023, lub sposób liczenia weterynarii/
-aptekarzy jako oddzielnych pozycji). **Przed sporządzeniem PEŁNEGO wykazu w
+które inne zawody odpowiadają za pozostałą rozbieżność** (ratownicy medyczni
+mają samorząd z obowiązkową przynależnością — art. 117 ustawy, Dz.U. 2026
+poz. 1422; możliwy też sposób liczenia weterynarii/aptekarzy jako oddzielnych pozycji). **Przed sporządzeniem PEŁNEGO wykazu w
 piśmie — zweryfikuj aktualną liczbę i skład wprost na ISAP / stronie
 samorządu, nie poprzestawaj na tym pliku.**
 
@@ -127,6 +127,7 @@ cytowaniem w piśmie):
 | Pielęgniarka/położna | Naczelna Izba Pielęgniarek i Położnych (NIPiP) | `nipip.pl` | Kodeks Etyki Zawodowej Pielęgniarki i Położnej RP (uchwała Nr 18 VIII Krajowego Zjazdu Pielęgniarek i Położnych, 17.05.2023) | ✅ VER 2026-07-17 (potwierdzone bezpośrednim fetch: nipip.pl) |
 | Diagnosta laboratoryjny | Krajowa Izba Diagnostów Laboratoryjnych (KIDL) | `kidl.org.pl` | Kodeks Etyki Diagnosty Laboratoryjnego (pierwotnie uchwalony 11.12.2004 na II KZDL, obecna wersja od grudnia 2022, VI KZDL) — rozbudowana sekcja "Legislacja" z uchwałami wg kadencji KRDL/PKRDL/KZDL | ✅ VER 2026-07-17 (potwierdzone bezpośrednim fetch: kidl.org.pl) |
 | Fizjoterapeuta | Krajowa Izba Fizjoterapeutów (KIF) | `kif.info.pl` | Zasady Etyki Zawodowej Fizjoterapeuty (uchwała Nr 25/II KZF/2022, 28.05.2022) | ✅ VER 2026-07-17 (potwierdzone bezpośrednim fetch: kif.info.pl) |
+| Ratownik medyczny | Krajowa Izba Ratowników Medycznych (KIRM); organ rejestrowy: Krajowa Rada Ratowników Medycznych | do ustalenia | do ustalenia u samorządu; podstawa: ustawa o zawodzie ratownika medycznego oraz samorządzie ratowników medycznych, Dz.U. 2026 poz. 1422 t.j., art. 117 (przynależność obowiązkowa) | ustrój ✅ VER 2026-12-24 (ELI); strona i kodeks ⚠️ do weryfikacji |
 | Psycholog | ⚠️ **SAMORZĄD NIEUTWORZONY OPERACYJNIE** — ustawa z 2001 r. (Dz.U. 2019 poz. 1026) obowiązuje do 18.05.2028; samorząd (Krajową Izbę i co najmniej cztery regionalne izby) tworzy ustawa z 23.01.2026 (Dz.U. 2026 poz. 187), w życie co do zasady od 19.05.2028, z przepisami organizacyjnymi obowiązującymi wcześniej (art. 161) | brak funkcjonującego portalu dokumentów | ✅ USTALONE 2026-07-17: status niejednoznaczny/przejściowy, NIE zakładaj istnienia w pełni funkcjonującego samorządu bez odrębnej weryfikacji aktualnego stanu |
 
 ### 3.1 Lekarze dentyści — CZY MAJĄ ODRĘBNĄ RADĘ? (zbadane na wniosek użytkownika, 2026-07-17)

@@ -18,7 +18,7 @@ zgody marketingowe, monitoring pracowników, administrator vs. podmiot przetwarz
 3. **Prawo do usunięcia danych ("bycia zapomnianym")** → art. 17 RODO — nie jest bezwzględne
    (wyjątki: interes publiczny, obowiązki prawne, roszczenia).
 4. **Monitoring pracowników** → wymaga: podstawy prawnej + poinformowania pracownika + proporcjonalności.
-5. **Zgoda marketingowa** → musi być dobrowolna, konkretna, świadoma i jednoznaczna (art. 4 pkt 11 i art. 7 RODO).
+5. **Zgoda marketingowa** → musi być dobrowolna, konkretna, świadoma i jednoznaczna (art. 4 pkt 11 i art. 7 RODO). Kanał (telefon, SMS, e-mail) wymaga odrębnie uprzedniej zgody z art. 398 Prawa komunikacji elektronicznej (Dz.U. 2024 poz. 1221).
 6. **Naruszenie ochrony danych** → administrator zgłasza bez zbędnej zwłoki, w miarę możliwości nie później niż w 72 h **po stwierdzeniu** naruszenia (art. 33 ust. 1 RODO); bez zgłoszenia, gdy ryzyko mało prawdopodobne. ✅ [VER] RZĄD 1 2026-09-17q — EUR-Lex, tekst skonsolidowany 02016R0679
 
 ---
@@ -27,6 +27,7 @@ zgody marketingowe, monitoring pracowników, administrator vs. podmiot przetwarz
 
 - Rozporządzenie RODO (UE) 2016/679 → eur-lex.europa.eu
 - Ustawa o ochronie danych osobowych (UODO) → isap.sejm.gov.pl
+- Dane przetwarzane przez Policję i inne organy do zwalczania przestępczości lub wykonywania kar — RODO się nie stosuje (art. 2 ust. 2 lit. d), lecz ustawa z 14.12.2018 (Dz.U. 2023 poz. 1206 t.j.); skarga do Prezesa UODO w 30 dni (art. 50 ust. 1)
 - Kodeks pracy — monitoring (art. 22²–22³ KP) → isap.sejm.gov.pl
 
 ⚠️ RODO to rozporządzenie UE — tekst weryfikuj w EUR-LEX, nie tylko ISAP.
