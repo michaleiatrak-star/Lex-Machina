@@ -9,7 +9,7 @@ source_policy: "RZĄD 1 only"
 # Obrót ziemią rolną — ustawa o kształtowaniu ustroju rolnego
 
 **Akt:** UKUR (ustawa z 11.04.2003 o kształtowaniu ustroju rolnego) — t.j. Dz.U. 2026 poz. 941 (stan t.j.: 7.07.2026; ujęte w t.j. od 2026-09-01: 2023/1688 — art. 1b i 9a (uchylone), 2a ust. 4d pkt 3).
-**Akt:** KC — t.j. Dz.U. 2026 poz. 795 (art. 598–599: skutki i termin pierwokupu).
+**Akt:** KC — t.j. Dz.U. 2026 poz. 795 (2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4; art. 598–599: skutki i termin pierwokupu).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24.
 **Stan prawny na dzień:** 2026-12-24 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Hasła spraw:** kupno działki rolnej, sprzedaż ziemi, rolnik indywidualny, zgoda KOWR, pierwokup, dzierżawca, spadek z gospodarstwem, zakaz sprzedaży przez 5 lat, udziały w spółce z ziemią.

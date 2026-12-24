@@ -2,6 +2,7 @@
 
 **Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 29 ust. 1 pkt 41–44 (dodane), 30 ust. 2a pkt 5, 41 ust. 4, 42 ust. 1 pkt 2 lit. b, 43 ust. 1 pkt 2, 62 ust. 2 pkt 2 lit. b; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
 **Akt:** UOD3 (ustawa o opiece nad dziećmi w wieku do lat 3) — t.j. Dz.U. 2025 poz. 798 (zm. po t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — przebudowa ustawy, m.in. art. 2, 2a, 9c, 13, 15, 18a, 19, 22, 25, 25b, rozdz. 3, 4a, 4b, 6a).
+**Akt:** rozporządzenie o lokalu żłobka i klubu dziecięcego (wymagania lokalowe i sanitarne) — t.j. Dz.U. 2019 poz. 72 (2026/1726 [OD 2027-06-01: 2026/1726] — § 2a–2d: temperatura w pomieszczeniach).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej.md`
@@ -19,8 +20,8 @@ typu obiektu z odrębnymi, szczegółowymi wymogami)
 ```
 ⭐ OFICJALNA BAZA: rozporządzenie ws. wymagań lokalowych i sanitarnych
   dotyczących żłobków i klubów dziecięcych (wykonawcze do ustawy z
-  4.02.2011 o opiece nad dziećmi w wieku do lat 3) — t.j. Dz.U. 2019
-  poz. 72 ([OD 2027-06-01: 2026/1726] § 2a–2d: temperatura w salach), dostępny na isap.sejm.gov.pl; DLA PRZEDSZKOLI: Prawo
+  4.02.2011 o opiece nad dziećmi w wieku do lat 3) — t.j.
+  Dz.U. 2019 poz. 72 ([OD 2027-06-01: 2026/1726] § 2a–2d: temperatura w salach), dostępny na isap.sejm.gov.pl; DLA PRZEDSZKOLI: Prawo
   budowlane + rozp. ws. warunków technicznych budynków + rozp. MEN
   ws. bezpieczeństwa i higieny w szkołach/placówkach (31.12.2002)
   (rozp. WT budynków — stan od 20.09.2026: patrz alert w sekcji 7

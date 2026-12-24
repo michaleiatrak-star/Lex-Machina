@@ -96,6 +96,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
 | DU/2001/1546 | — | — | 1 |
+| DU/2019/72 | DU/2026/1726 (od 2027-06-01) | — | 1 |
 | DU/2020/1339 | — | — | 1 |
 | DU/2020/2187 | — | — | 4 |
 | DU/2023/87 | — | — | 1 |

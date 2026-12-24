@@ -2702,7 +2702,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | USKZ — o stanie klęski żywiołowej | Dz.U. 2025 poz. 112 t.j. | DR-01 | nagłówek modułu |
 | USM — o spółdzielniach mieszkaniowych | Dz.U. 2026 poz. 889 t.j. | DR-02 | nagłówek modułu |
 | USN — o Sądzie Najwyższym | Dz.U. 2024 poz. 622 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26], 2026/1123 [OD 2028-01-01: 2026/1123] | DR-01 | nagłówek modułu |
-| USOP — o Służbie Ochrony Państwa | Dz.U. 2026 poz. 1761 t.j. | DR-13 | nagłówek modułu |
+| USOP — o Służbie Ochrony Państwa | Dz.U. 2026 poz. 1761 t.j.; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | DR-13 | nagłówek modułu |
 | USOZ — o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych | Dz.U. 2025 poz. 1461 t.j.; zm. po t.j.: 2025/1537 od 2026-01-01, 2025/1739 od 2026-01-01, 2026/203 od 2026-03-05, 2025/1537 od 2026-07-01, 2026/791 od 2026-07-01, 2026/972 od 2026-08-05, 2026/986 od 2026-08-07, 2026/1007 od 2026-08-11, 2026/1556 od 2026-12-10, 2026/1618 od 2026-12-19, 2026/1713 [OD 2026-12-31: 2026/1713], 2026/26 [OD 2027-01-01: 2026/26], 2026/1540 [OD 2027-01-01: 2026/1540], 2026/1542 [OD 2027-01-01: 2026/1542], 2026/986 [OD 2027-02-08: 2026/986], 2026/1703 [OD 2027-06-01: 2026/1703], 2026/1733 [OD 2027-06-19: 2026/1733], 2026/1713 [OD 2027-09-17: 2026/1713], 2026/1713 [OD 2027-12-17: 2026/1713] | DR-10 | nagłówek modułu |
 | USP — o samorządzie powiatowym | Dz.U. 2025 poz. 1684 t.j.; zm. po t.j.: 2026/252 od 2026-04-03, 2026/912 od 2026-07-31 | DR-08 | nagłówek modułu |
 | USPB — o środkach przymusu bezpośredniego i broni palnej | Dz.U. 2026 poz. 244 t.j.; zm. po t.j.: 2026/737 od 2026-06-23, 2026/815 od 2026-07-04 | DR-13 | nagłówek modułu |
