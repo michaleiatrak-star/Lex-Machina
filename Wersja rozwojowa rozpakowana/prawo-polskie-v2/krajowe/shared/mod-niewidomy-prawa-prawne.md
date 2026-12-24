@@ -6,7 +6,7 @@ sądowym (KPK, KPC, Prawo o notariacie), ulgi i świadczenia, interpelacje posel
 
 > ⛔ HARD GATE: świadczenia i kwoty zmieniają się co roku (waloryzacja).
 > Weryfikuj przed powołaniem: web_search "niewidomy [temat] 2026 kwota przepisy"
-> + isap.sejm.gov.pl → ustawa rehabilitacyjna **Dz.U. 2026 poz. 884 t.j.** ✅ [VER] RZĄD 1 2026-09-10l, zero nowelizacji po nim (⛔ poprzedni zapis `2024 poz. 44` — wygaśnięcie aktu)
+> + isap.sejm.gov.pl → ustawa rehabilitacyjna **Dz.U. 2026 poz. 884 t.j.** ✅ [VER] RZĄD 1 2026-09-10l, po t.j.: 2026/1556 od 2026-12-10, 2026/1102 od 2029-01-01 (⛔ poprzedni zapis `2024 poz. 44` — wygaśnięcie aktu)
 
 ---
 

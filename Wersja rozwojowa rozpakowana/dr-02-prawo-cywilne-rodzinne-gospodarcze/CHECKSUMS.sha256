@@ -6,7 +6,7 @@ f0788ab9dfa002a056a2cca92a423346ec82dc5fa80b04de425a5fae2484aa08  ./SKILL.md
 0baa594d1d7b9e3a7ebfd6215e04a074f84a227c71d02a1abe051e5e107a8341  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
-73239d2aeb7f751a8a8303485426e155ad1cd88eae815253172607ac9a72dad6  ./modules/kc-umowy-nazwane/czesc-01-sprzedaz-rekojmia-zamiana-dostawa.md
+d7623a94a9b9533b595a9b5e4d79485261579883d19739070657b2642cc3546f  ./modules/kc-umowy-nazwane/czesc-01-sprzedaz-rekojmia-zamiana-dostawa.md
 31357ec730242fb1018d6fcfb36c5ba79108e8fe17d029e148a5acd45416ba46  ./modules/kc-umowy-nazwane/czesc-02-dzierzawa-uzyczenie-rachunek-bankowy.md
 c5a7e3b72c596bf9fbd59559d3ceb75170ddc3886d9126908cb61fa45ee44b94  ./modules/kc-umowy-nazwane/czesc-03-komis-przewoz-spedycja-przechowanie-sklad.md
 47030d5da52a545c26a1a76c82d7ee4a7be2e0ca068cfd9f87529d2c7745a4fb  ./modules/kc-umowy-nazwane/czesc-04-poreczenie-darowizna-renta-dozywocie-ugoda.md
@@ -88,8 +88,8 @@ f0488d90e0129eebfea6b95ecc549f58bcbc2b0b3e26259dd79c0859b8dd14b4  ./modules/mod-
 2614bc964a04ea800edb3ba859aa9146d3c443fe1084f52f034d93d53e8ab146  ./modules/mod-piecza-zastepcza-rodzina-zastepcza.md
 80194f787f972c9a5eca248b6913743b7289d1b451d7e8cdaac303db19e0ed4d  ./modules/mod-pies-droga-rowerowa-odpowiedzialnosc.md
 be48e5967971707cf02df4f70f1d7893c08ac5844fbaea21e01be937bd99b35c  ./modules/mod-prawo-przedsiebiorcow.md
-b927f5416e1b10d9ae0a69bddb61f0ccd6da8060ae3b0b69dc04d5f6f2823770  ./modules/mod-prawo-spoldzielcze.md
-0f183f3f9f1097f371e39f9466aa253df425af11126af50aa8f1a66005375c2b  ./modules/mod-prawo-wekslowe-czekowe.md
+557af0de94210609c260a2730ebc9baccc09f3f47c9ad87dddf8f9170565b703  ./modules/mod-prawo-spoldzielcze.md
+4fd0522029cb5da2d623da6f5e3c7e8dd1c0695eede329202a7dcdaf2cb26bb9  ./modules/mod-prawo-wekslowe-czekowe.md
 cef6f9a238b0cf0bc1e5affca60f078ad62cbda12d3c536f23f265120b498f21  ./modules/mod-przepisy-wprowadzajace-DR02.md
 d577d1efe204c5b82d99a93ef9661cda37f0402c69efc86d2b5a134b5360786b  ./modules/mod-reklama-wobec-nieletnich.md
 44d395ca1ec4c4c2d280e5563067da7ab50d7cbeb08586c7b002b95fa3228648  ./modules/mod-rzeczy-znalezione-zasiedzenie.md
@@ -101,9 +101,9 @@ b07f5c8f4f442b757fd66a2bf14800d5633e22b7800c951ce5679eb85fc28cf0  ./modules/mod-
 09b59b3359112803a0ac485bfd86c9ab86cf6a939d79a87396bcfead4f5f68b8  ./modules/mod-ustawa-UOKIK-antymonopolowe.md
 7fbbb13a0dfa1457bf7d55d4ca1e54a3f42ee08f5ef53d988b02cb49a4d69e5c  ./modules/mod-ustawa-UZNK-nieuczciwa-konkurencja.md
 c6e856d6087663577c80db86eb741a29947074740cdda11b51e0af7bf2a193d1  ./modules/mod-ustawa-anty-SLAPP-debata-publiczna.md
-da75a3870e6748ed0210d1ba196aa9e144caf3c9d4156b41f89bb50fa1d1f80a  ./modules/mod-ustawa-cudzoziemcy.md
+44a1b91da977586141bbdc98c16640641e99316b9a43b905fbde41e31e1635f6  ./modules/mod-ustawa-cudzoziemcy.md
 fdbaefb7ecc9a9c0c5b3bffdf8309f35962ecb5abe7dc8b8c2ff9b94667a79cb  ./modules/mod-ustawa-deweloperska.md
-5ea5e03ac4f5de3918b499c97ce9e661c54b7ecbb87bf8684f2574ac57a38588  ./modules/mod-ustawa-doradca-restrukturyzacyjny-zawod.md
+0abe09a5868257ea664e75207d7e52ac7198990f7b1426d23516cda22c1afdf6  ./modules/mod-ustawa-doradca-restrukturyzacyjny-zawod.md
 abb563d3cbcb0d2eb447c8b98d1281c612619c29b86da1dd32604b65aa99c3ee  ./modules/mod-ustawa-frankowa-2026-procedura.md
 2f41aa7b4a3f41609e4286bc9a85fbc7901b0ccdcc0dec692643b1ca1bca02c0  ./modules/mod-ustawa-fundacja-rodzinna.md
 7fdd74900c0276919d3e1916bf43a389e76c4aa06b0895e99f8ad4160e33bb66  ./modules/mod-ustawa-fundacje-stowarzyszenia.md
@@ -120,7 +120,7 @@ cb99a96e7feeacac0c4179171cbd2783344ec0fd820b27eed29ecb4a3d99c202  ./modules/mod-
 12d27c8a045ae423fd69834c5b51574e6e8e6bb7af2853c575259ae0def9022a  ./modules/mod-ustawa-reklamacje-rynek-finansowy-rzecznik-finansowy.md
 96bd36e73a823c30da60e9d4869d18131a8b9680036b6fa0f4f80433b56bb02c  ./modules/mod-ustawa-renta-UFG-wyczerpanie-sumy-gwarancyjnej.md
 a93b8c0a937db2e28db06156295f29a5aa55278c9825e28529329f7e30bffb2d  ./modules/mod-ustawa-rodzinne-ogrody-dzialkowe.md
-7a608d51dfaa31c8e64946229033d66bc8a8816e1dc4162c914fb3b4f8e4d2b8  ./modules/mod-ustawa-spoldzielnie-mieszkaniowe.md
+da88dd4a1aac533caf745f5200883144495a3a595c25850b20165cdaa526ae9f  ./modules/mod-ustawa-spoldzielnie-mieszkaniowe.md
 e9fa3b2c05e806c03c771a58496d8d3345122062956036511a15a66e7a52ae2d  ./modules/mod-ustawa-spoldzielnie-wlasnosc-lokali.md
 2ee972ba63230301349f1dff41e241c5da2f52e586daa9a2b818507dc7d67cae  ./modules/mod-ustawa-timeshare-zastaw-rejestrowy.md
 4eddffa704dc68b0a27c9d9ca824e91078bf3ad6f5817de00c6322ad1e3f3ede  ./modules/mod-ustawa-ubezpieczenia-obowiazkowe-UFG-PBUK.md

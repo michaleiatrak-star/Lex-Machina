@@ -172,12 +172,15 @@ DOPROWADZONO CZŁOWIEKA DO STANU NIEPRZYTOMNOŚCI LUB BEZBRONNOŚCI?
 │   (przemoc = narzędzie do kradzieży)
 │   └─ → ART. 280 §1 KK — ROZBÓJ
 │        Kara: 2–15 lat pozbawienia wolności
-│        Czy użyto broni / noża / działania zagrażającego życiu?
+│        Czy użyto broni palnej / noża / podobnie niebezpiecznego przedmiotu / środka
+│        obezwładniającego albo działania bezpośrednio zagrażającego życiu — także przez
+│        inną osobę, z którą sprawca działa wspólnie?
 │        ├─ TAK → ART. 280 §2 KK — ROZBÓJ KWALIFIKOWANY
 │        │   ⚠️ „inne podobnie niebezpieczne narzędzie" — ocenia sąd
 │        │   Weryfikuj aktualną linię SN: sn.pl
 │        │   Kara: 3–20 lat pozbawienia wolności
-│        └─ NIE → pozostaje §1 (2–15 lat)
+│        └─ NIE → pozostaje §1 (2–15 lat); wypadek mniejszej wagi (art. 283 KK,
+│            także przy §1): 3 miesiące – 5 lat PW
 │
 ├─ PO zaborze, cel: UTRZYMANIE SIĘ W POSIADANIU zabranej rzeczy
 │   (przemoc = reakcja na próbę odebrania / zatrzymania)
@@ -250,7 +253,7 @@ Sprawdź WSZYSTKIE jednocześnie:
 │
 ├─ WSZYSTKIE TAK → SUMUJ WARTOŚCI
 │   Suma > 800 zł → art. 278 §1 KK (PRZESTĘPSTWO)
-│   Suma ≤ 800 zł → art. 119 §1 KW (WYKROCZENIE, choć ciągłe)
+│   Suma ≤ 800 zł → art. 119 §1 KW (WYKROCZENIE; czyn ciągły z art. 12 KK nie dotyczy wykroczeń — zbieg: art. 9 KW)
 │
 └─ KTÓRAKOLWIEK NIE → brak czynu ciągłego z § 1; sprawdź art. 12 § 2 KK:
     ≥2 umyślne wykroczenia przeciwko mieniu w krótkich odstępach czasu,

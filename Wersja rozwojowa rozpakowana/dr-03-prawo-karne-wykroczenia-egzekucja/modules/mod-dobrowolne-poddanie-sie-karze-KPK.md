@@ -171,7 +171,8 @@ w zależności od ETAPU postępowania:
 □ Czy dowody są NA TYLE mocne/jednoznaczne, że WINA nie budzi
   wątpliwości — bez TEGO sąd NIE uwzględni wniosku
 □ Czy klient ROZUMIE, że traci PRAWO zaskarżenia ustaleń
-  faktycznych/wysokości kary (poza uchybieniami PROCEDURALNYMI)
+  faktycznych/wysokości kary związanych z treścią porozumienia (zostają: obraza
+  prawa MATERIALNEGO i przepisów POSTĘPOWANIA — art. 447 § 5)
 □ Czy WARTO negocjować z PROKURATOREM PRZED formalnym złożeniem
   wniosku (art. 335) — CZĘSTO korzystniejsze niż czekanie na etap
   sądowy
@@ -181,6 +182,10 @@ w zależności od ETAPU postępowania:
   sprzeciwu — WARUNEK konieczny w każdym trybie (art. 387 § 2; art. 343 § 2)
 □ Czy sprawa dotyczy ZBRODNI lub przestępstwa ZAGROŻONEGO wysoką karą
   — jeśli TAK, tryb może być NIEDOPUSZCZALNY
+□ Czy to PRZESTĘPSTWO lub WYKROCZENIE SKARBOWE — sprawdź ODRĘBNĄ instytucję:
+  dobrowolne poddanie się odpowiedzialności (art. 17–18, 142–149 KKS; do wniesienia
+  aktu oskarżenia; bez wpisu do KRK; nie przy przestępstwach skarbowych
+  zagrożonych ograniczeniem lub pozbawieniem wolności) → `mod-KKS-karny-skarbowy-i-AML.md`
 □ ⭐ NIE MYLIĆ z czynnym żalem (`mod-czynny-zal-KK-KKS-samooskarzenie.md`,
   DR-03) — DPK działa PO wszczęciu postępowania (skraca/łagodzi), NIE
   PRZED wykryciem czynu (co mogłoby PROWADZIĆ do CAŁKOWITEGO uniknięcia

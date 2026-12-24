@@ -1,7 +1,7 @@
 43cffddd91b01e54a9f95261f47d4f6d1883bfb9e10cfa33030860d1d984707a  ./JURYSDYKCJA.md
 6253be0043954c57e488b901bca7bd6d99380d324a38610baa0db18b6d0f37a4  ./NOTICE
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
-3f4a83a9b75c67e57653c2b7c6035da92da884540d011fecfbe4851d922c5fc7  ./ROUTING-MAP.md
+8ef206a53855caac5a2684b9144f0aee415dc4247bfe11a7f03364c855ae5761  ./ROUTING-MAP.md
 3cb5f91a938eb24ae20d8bf192311741cc98d2214181f4593310d08555a0bf80  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
@@ -74,7 +74,7 @@ c262cb4421539b4ce6a4e76dac4abb08ca5f21a14bc2ac93c32ae010488b7207  ./krajowe/shar
 161e3329d0d00eeaeabe2f7336af450d63bc783c282ae16036f1a85197ea4902  ./krajowe/shared/definicje/DEF-PRACA.md
 b8c1d833f08a7f1b21b5c01c9f0e55cf987d751aff575384e3625245ee3e5c5e  ./krajowe/shared/definicje/DEF-PROCEDURA.md
 2a0df9f5d7f95b5829fdb965a87dd7f3f0b4d8bbada373cf25cebc7242fd2ada  ./krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md
-17b1b925922c5a5e09efce5ed66f881b08a77bf895769123fd8c01ac43e309c1  ./krajowe/shared/mod-niewidomy-prawa-prawne.md
+f1fecd9ca1957c1ccac6b4e27d3f97c54490586d674ba26e00c6e32164707c54  ./krajowe/shared/mod-niewidomy-prawa-prawne.md
 6e13ab2f208378280fe39468db898ac5503abe34b0ecd61c23e6d9bcf7b50c74  ./krajowe/shared/mod-osoba-niewidoma-prawa-sad.md
 5563d75c9d5edf207cf4e52f9e8803f56bcf51418954e4a5883c64c521e7fd69  ./krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md
 a106daf89dc50245da11d90d29831a5615f4674f68c07573817d65e21c654d95  ./krajowe/shared/oplaty/01-KSCU-cywilne-rodzinne-pracownicze.md

@@ -113,7 +113,7 @@ oraz wysokość i sposób wnoszenia opłaty za jego wydanie
    → pozytywny wynik egzaminu przed Komisją Egzaminacyjną (pkt 10)
    → brak wpisu w rejestrze dłużników niewypłacalnych KRS i braku
      ujawnienia w Krajowym Rejestrze Zadłużonych (art. 2 ust. 1 ustawy
-     o KRZ — **Dz.U. 2025 poz. 1584 t.j.** ✅ [VER] RZĄD 1 2026-09-10o, zero nowelizacji po nim; poprzedni zapis `2021 poz. 1909` — wygaśnięcie aktu)
+     o KRZ — **Dz.U. 2025 poz. 1584 t.j.** ✅ [VER] RZĄD 1 2026-09-10o, po t.j.: 2025/1792 od 2027-06-17; poprzedni zapis `2021 poz. 1909` — wygaśnięcie aktu)
 
 4. NADZÓR: Minister Sprawiedliwości nadzoruje działalność osób
    posiadających licencję (art. 20b), bez wkraczania w czynności polecone lub

@@ -168,7 +168,7 @@ formalne zatrudnienie).
 **Znaczenie praktyczne w obecnym kontekście:** §2 oznacza, że polskie
 prawo karne może ścigać SZPIEGOSTWO i ZAMACH STANU wymierzone w PAŃSTWO
 SOJUSZNICZE (np. inne państwo NATO) na takich samych zasadach jak wobec
-RP — pod warunkiem wzajemności traktatowej. To bezpośrednio istotne przy
+RP — pod warunkiem, że państwo to zapewnia wzajemność (umowa nie jest wymagana). To bezpośrednio istotne przy
 sprawach o charakterze transgranicznym związanych z konfliktem na
 Wschodzie (np. działalność wywiadowcza wymierzona w państwo sojusznicze
 prowadzona z terytorium lub przy udziale osób w Polsce).
@@ -190,8 +190,10 @@ aktualność na isap.sejm.gov.pl przed użyciem w piśmie.
 
 ```
 START: Czy działanie jest wymierzone w niepodległość/integralność
-       terytorialną/ustrój konstytucyjny RP (przemoc jest znamieniem tylko
-       przy zmianie ustroju; art. 127 §1 wymaga też porozumienia z innymi)?
+       terytorialną/ustrój konstytucyjny RP (w art. 127 przemoc jest
+       znamieniem tylko przy zmianie ustroju, a § 1 wymaga też porozumienia z innymi;
+       w art. 128 § 1 celem jest usunięcie organu PRZEMOCĄ, § 3 — przemoc lub groźba
+       bezprawna)?
   TAK → art. 127 (zamach stanu) lub 128 (zamach na organ konstytucyjny)
   NIE → KROK 2
 
@@ -219,7 +221,7 @@ KROK 5: Czy dotyczy znieważenia Narodu/RP/Prezydenta/przedstawiciela
 
 KROK 6: Czy poszkodowanym jest PAŃSTWO SOJUSZNICZE (nie RP)?
   TAK → sprawdź art. 138 §2 — możliwe odpowiednie zastosowanie
-        art. 127/128/130/131 pod warunkiem wzajemności traktatowej
+        art. 127/128/130/131, jeżeli państwo to zapewnia wzajemność
 ```
 
 ---

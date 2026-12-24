@@ -343,8 +343,11 @@ sytuacji obrońcy wobec WŁASNEGO klienta
 
 ```
 □ Czy przestępstwo, o KTÓRYM klient wiedział, MIEŚCI SIĘ w ZAMKNIĘTYM
-  katalogu art. 240 §1 — jeśli NIE (np. zwykła kradzież), BRAK
-  obowiązku prawnego (może istnieć WYŁĄCZNIE moralny)
+  katalogu art. 240 §1 — jeśli NIE (np. zwykła kradzież), osoba prywatna
+  ma tylko obowiązek SPOŁECZNY, bez sankcji (art. 304 § 1 KPK)
+□ Czy klient działa za INSTYTUCJĘ państwową lub samorządową — ta MA
+  obowiązek niezwłocznego zawiadomienia o KAŻDYM przestępstwie ściganym
+  z urzędu, o którym dowiedziała się w związku z działalnością (art. 304 § 2 KPK)
 □ Czy klient MIAŁ podstawy przypuszczać, że organy JUŻ WIEDZĄ (np.
   zdarzenie publiczne) — jeśli TAK, obowiązek NIE POWSTAJE
 □ Czy klient DZIAŁAŁ z OBAWY przed odpowiedzialnością WŁASNĄ/

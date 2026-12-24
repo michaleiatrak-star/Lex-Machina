@@ -140,6 +140,10 @@ nadzwyczajne złagodzenie kary (art. 19 §2) — nie dotyczy podżegacza. Gdy
 czynu głównego nawet nie usiłowano, obie formy korzystają z art. 22 §2
 (złagodzenie albo odstąpienie od wymierzenia kary).
 
+**Czynny żal współdziałającego (art. 23 KK):** kto dobrowolnie ZAPOBIEGŁ dokonaniu
+czynu — nie podlega karze (§1); kto tylko dobrowolnie STARAŁ SIĘ zapobiec — sąd MOŻE
+zastosować nadzwyczajne złagodzenie (§2). Nie dotyczy prowokatora (art. 24 KK).
+
 ---
 
 ## 5. TABELA SZYBKIEGO ODCZYTU

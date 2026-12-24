@@ -20,7 +20,7 @@ Sprzedaż konsumencka (niezgodność towaru z umową, UPK) → `mod-KC-konsumenc
 | art. 550 | klauzula wyłączności (dostawy lub odsprzedaży) wiąże sprzedawcę w jej zakresie |
 | art. 551 | zwłoka kupującego z odbiorem: przechowanie na jego koszt; sprzedaż na jego rachunek po wyznaczeniu terminu |
 | art. 552 | zwłoka z zapłatą za część / wątpliwa wypłacalność → wstrzymanie dalszych dostaw, żądanie zabezpieczenia |
-| art. 554 | **przedawnienie 2 lata** roszczeń ze sprzedaży w zakresie przedsiębiorstwa sprzedawcy, rzemieślników, rolników (płody) |
+| art. 554 | **przedawnienie 2 lata** roszczeń ze sprzedaży w zakresie przedsiębiorstwa sprzedawcy, rzemieślników, rolników (płody); koniec terminu — 31 grudnia (art. 118 zd. 2) |
 | art. 555 | odpowiednio do sprzedaży energii, praw i wody |
 
 ## 2. Rękojmia za wady (art. 556–576)

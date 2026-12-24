@@ -50,7 +50,9 @@ aktualne t.j. każdego z nich osobno):**
 ```
 WYRABIANIE = WSZELKIE formy wytwarzania broni — obejmuje zarówno
   produkcję na większą skalę, JAK I pojedyncze egzemplarze (w tym
-  działalność rusznikarska)
+  działalność rusznikarska); wyrobem jest też PRZERÓBKA broni zmieniająca
+  rodzaj, kaliber lub przeznaczenie, np. alarmowej lub gazowej na strzelającą
+  pociskiem (art. 6 BrońAmunU)
 HANDLOWANIE = wszelkie zachowania prowadzące do PRZENIESIENIA
   własności/posiadania w formie sprzedaży — WYSTARCZY JEDNORAZOWA
   transakcja co do JEDNEJ sztuki broni/amunicji, by uznać czyn za
@@ -132,6 +134,8 @@ potrzebna karta rejestracyjna — art. 9 ust. 2).
 § 4 — WYŁĄCZNIE NIEUMYŚLNE spowodowanie utraty (np. kradzież broni na
       skutek niedbałego przechowywania) — najłagodniejszy z czterech
       typów, odzwierciedla mniejszą winę przy braku zamiaru
+⚠️ PORZUCENIE broni lub amunicji (umyślne pozbycie się) — odrębne przestępstwo z art. 50
+      BrońAmunU (do 2 lat); niezawiadomienie Policji o utracie — art. 51 ust. 2 pkt 2
 ```
 
 ---

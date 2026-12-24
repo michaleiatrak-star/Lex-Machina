@@ -40,7 +40,8 @@ NUMERY ALARMOWE — PODAJ NATYCHMIAST GDY SYTUACJA NAGŁA:
    → art. 15aa: nakaz natychmiastowego opuszczenia mieszkania i zakaz zbliżania się do niego
      (każdy lokal mieszkalny, ust. 6)
    → art. 15aaa: zakaz zbliżania do osoby (w metrach), zakaz kontaktowania, zakaz wstępu
-     do szkoły / pracy / obiektu sportowego
+     do szkoły / pracy / obiektu sportowego (nie obejmuje miejsca, w którym sprawca sam
+     pracuje lub się uczy — ust. 2)
    → wydanie: podczas interwencji albo po zgłoszeniu (art. 15ab); także pod nieobecność sprawcy
    → traci moc po 14 dniach, chyba że sąd przedłużył go zabezpieczeniem; także przy tymczasowym
      aresztowaniu (art. 15ak) — przedłużenie: wniosek do sądu cywilnego (art. 560² i n., 755² KPC)
@@ -119,6 +120,9 @@ ZAWIADOMIENIE O PRZESTĘPSTWIE:
     zawiadomienia
   → Brak zawiadomienia o wszczęciu albo odmowie w 6 tygodni → zażalenie do prokuratora
     nadrzędnego albo nadzorującego (art. 306 § 3 KPK)
+  → Ochrona w toku sprawy karnej: środek zapobiegawczy — nakaz opuszczenia wspólnego
+    lokalu lub zakaz zbliżania się (art. 275a KPK; z urzędu lub na wniosek Policji, do
+    3 miesięcy, sąd może przedłużać na wniosek prokuratora)
 ```
 
 ### POSTĘPOWANIE CYWILNE / RODZINNE

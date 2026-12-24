@@ -58,6 +58,8 @@ JAK POWAŻNY JEST USZCZERBEK?
 │   └─ → ART. 157 §1 KK — ŚREDNI USZCZERBEK
 │        Kara: 3 miesiące – 5 lat PW
 │        Tryb: z urzędu
+│        Nieumyślnie (§1 lub §2) → art. 157 §3: grzywna / ograniczenie wolności / do roku PW;
+│        osoba najbliższa — ściganie §3 na jej wniosek (§5)
 │
 └─ Ciężki uszczerbek (utrata zmysłu, kalectwo, choroba nieuleczalna, zagrożenie życia)
     └─ → ART. 156 §1 KK — CIĘŻKI USZCZERBEK

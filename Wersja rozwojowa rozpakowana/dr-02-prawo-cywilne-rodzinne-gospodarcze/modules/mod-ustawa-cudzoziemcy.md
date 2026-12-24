@@ -35,11 +35,11 @@
 | Typ | Okres | Praca | Podstawowe warunki (orientacyjne) |
 |---|---|---|---|
 | Wiza Schengen (C) | max 90 dni / 180 dni | Zależy od celu wizy (jak przy wizie D) | Turystyka, odwiedziny — zakaz pracy; wiza wydana w celu pracy (art. 60 ust. 1 pkt 5, 5a, 6) + zezwolenie/oświadczenie — praca legalna |
-| Wiza krajowa (D) | do 1 roku | Zależy od celu: z zezwoleniem/oświadczeniem TAK przy pkt 3–10, 12–13b, 17–21, 23–24b (UPPC art. 3 ust. 3 pkt 1); NIE przy pkt 1, 2, 11, 14, 15, 16, 22, 25 (ochrona czasowa — wolny dostęp z innej podstawy) | 25 celów; studia/badania/praca/łączenie rodzin; weryfikuj art. 60 u.c. |
+| Wiza krajowa (D) | do 1 roku | Zależy od celu: z zezwoleniem/oświadczeniem TAK przy pkt 3–10, 12–13b, 17–21, 23–24b (UPPC art. 3 ust. 3 pkt 1); BEZ zezwolenia przy pkt 13 (badania naukowe, prace rozwojowe — art. 3 ust. 1 pkt 14); NIE przy pkt 1, 2, 11, 14, 15, 16, 22, 25 (ochrona czasowa — wolny dostęp z innej podstawy) | 25 celów; studia/badania/praca/łączenie rodzin; weryfikuj art. 60 u.c. |
 | Pobyt czasowy — praca (jednolite) | do 3 lat | TAK (u wskazanego pracodawcy) | Wniosek składa CUDZOZIEMIEC (UCudz art. 105 ust. 1), pracodawca wypełnia załącznik; art. 114 u.c.; nowa ustawa Dz.U. 2025 poz. 621 |
 | Pobyt czasowy — studia (art. 144) | pierwsze: 15 mies. (programy UE/wielostronne 2 lata, szkoła doktorska 2 lata 6 mies.); kolejne: okres studiów + 3 mies. (doktoranci + 6), do 3 lat (art. 145) | TAK, wolny dostęp (UPPC art. 3 ust. 1 pkt 14) | Zaświadczenie z uczelni; reforma Dz.U. 2025 poz. 622 |
 | Pobyt czasowy — Niebieska Karta UE (art. 127) | do 3 lat (art. 98 ust. 2) | TAK — praca w zawodzie wymagającym wysokich kwalifikacji za wynagrodzeniem nie niższym niż z decyzji (art. 137); zmiana podmiotu lub utrata pracy — zawiadomienie wojewody w 15 dni roboczych (art. 134) | Umowa ≥ 6 mies.; studia wyższe LUB doświadczenie zawodowe z art. 3 pkt 6a (3 lata — zawody z wykazu z art. 138a, inne 5 lat); wynagrodz. ≥ 150% przeciętnego |
-| Pobyt czasowy — ICT | do 3 lat | TAK (jednostka przyjmująca) | Przeniesienie wewnątrz przedsięb. z kraju poza UE; art. 139a u.c. |
+| Pobyt czasowy — ICT | do 3 lat (stażysta: 1 rok) | TAK (jednostka przyjmująca) | Przeniesienie wewnątrz przedsięb. z kraju poza UE; art. 139a u.c. |
 | Pobyt czasowy — łączenie rodzin | do 3 lat | TAK | Sponsor z tytułem pobytowym; dochód; ubezpieczenie |
 | Pobyt stały | Bezterminowy | TAK (pełny dostęp) | art. 195 ust. 1 u.c. — m.in.: dziecko obywatela PL (pkt 2); polskie pochodzenie (pkt 3); małżonek obywatela PL: ≥ 3 lata małżeństwa **i** ≥ 2 lata nieprzerwanego pobytu na zezwoleniu z tego tytułu (pkt 4); 5 lat ze statusem uchodźcy/ochroną uzupełniającą/zgodą humanitarną, 10 lat zgody tolerowanej, 4 lata z art. 114 ust. 1a (pkt 6); Karta Polaka (pkt 9). Brak ogólnej ścieżki „5 lat pobytu” — to rezydent UE (art. 211) |
 | Rezydent długoterminowy UE | Bezterminowy | TAK (pełny dostęp + mobilność UE) | 5 lat ciągłego pobytu; dochód; ubezpieczenie; j. polski; art. 211 u.c. |
@@ -91,6 +91,9 @@ Zwolnienie z zezwolenia na pracę:
 Decyzja Urzędu Wojewódzkiego (UW)
   ↓ Odwołanie — TERMIN: 14 dni od doręczenia (art. 129 §2 KPA)
     → Za pośrednictwem Wojewody do SZUSC
+    ⚠️ ZEZWOLENIE NA PRACĘ / OŚWIADCZENIE o powierzeniu pracy: organ wyższego stopnia — minister
+       właściwy do spraw pracy, nie SZUSC (UPPC art. 7 ust. 3, art. 67 ust. 5); środek zaskarżenia
+       wyłącznie przez system teleinformatyczny, inaczej niedopuszczalny (art. 8 ust. 4, art. 67 ust. 3)
     ⚠️ Gdy WNIOSEK o pobyt złożono w czasie legalnego pobytu i bez braków → POBYT LEGALNY do
        ostatecznej decyzji (UCudz art. 108, 206, 222a; od 27.04.2026 zaświadczenie, nie stempel);
        samo odwołanie nie legalizuje pobytu

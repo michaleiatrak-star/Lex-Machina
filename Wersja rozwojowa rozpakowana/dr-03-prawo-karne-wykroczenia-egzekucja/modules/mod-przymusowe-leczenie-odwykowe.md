@@ -159,6 +159,9 @@ Art. 72 §1 pkt 6 KK: sąd, zawieszając wykonanie kary, MOŻE zobowiązać
   psychoterapii lub psychoedukacji (oba wymagają ZGODY skazanego — art. 74 §1 KK).
   Stosuje się to NIEZALEŻNIE od tego, czy przestępstwo dotyczyło
   narkotyków czy alkoholu — to ogólne narzędzie probacyjne KK.
+  BEZ ZGODY: środek zabezpieczający — terapia uzależnień (art. 93a § 1 pkt 3,
+  art. 93c pkt 5 KK) — oraz leczenie skazanego w zakładzie karnym na podstawie
+  orzeczenia sądu penitencjarnego (art. 117 § 2 KKW).
 ```
 
 ## PRZYMUS BEZPOŚREDNI — POWIĄZANIE Z OCHRONĄ ZDROWIA PSYCHICZNEGO
@@ -168,8 +171,10 @@ Gdy uzależnienie współwystępuje z zaburzeniem psychicznym uzasadniającym
   przyjęcie bez zgody do szpitala psychiatrycznego — patrz
   dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-zdrowie-psychiczne.md (art. 22-24, 45-46a ustawy o
   ochronie zdrowia psychicznego) — INNA podstawa prawna, INNA procedura
-  (nie GKRPA/sąd rodzinny, lecz przyjęcie szpitalne + kontrola sądowa
-  następcza).
+  (nie GKRPA: przyjęcie szpitalne + następcza kontrola sądu opiekuńczego
+  albo — art. 29 — UPRZEDNIE orzeczenie tego sądu na wniosek małżonka,
+  krewnych w linii prostej, rodzeństwa, przedstawiciela ustawowego lub
+  faktycznego opiekuna).
 ```
 
 ## Powiązania z innymi modułami

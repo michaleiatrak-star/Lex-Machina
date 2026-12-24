@@ -55,7 +55,7 @@ Weksel i czek są odrębnymi papierami wartościowymi regulowanymi odrębnymi us
 | Przepis | Kwalifikator |
 |---|---|
 | art. 1–2 PrCzek | cechy czeku (nazwa „czek”, bezwarunkowe polecenie zapłaty, trasat, miejsce płatności, data i miejsce wystawienia, podpis); brak cechy → nie jest czekiem, z wyjątkami z art. 2 |
-| art. 3 PrCzek | czek na bankiera, który ma fundusze wystawcy na podstawie umowy; dokument wystawiony inaczej pozostaje ważny jako czek; dla czeków wystawionych i płatnych w Polsce — krąg trasatów wg zdania dalszego (pobierz brzmienie) |
+| art. 3 PrCzek | czek na bankiera, który ma fundusze wystawcy na podstawie umowy; dokument wystawiony inaczej pozostaje ważny jako czek; wyjątek: czek wystawiony i płatny w Polsce — trasatem tylko bankier, inaczej czek nieważny |
 | art. 4 PrCzek | czek nie podlega przyjęciu; wzmianka o przyjęciu — za nienapisaną |
 | art. 28 PrCzek | płatny za okazaniem; wzmianka przeciwna — za nienapisaną; czek przedstawiony przed datą wystawienia płatny w dniu przedstawienia |
 | art. 29 PrCzek | termin przedstawienia: **10 dni** (ten sam kraj); 20 albo 70 dni (inny kraj, wg położenia) |

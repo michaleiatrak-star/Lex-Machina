@@ -118,8 +118,10 @@ jobs:
           python3 "$S/roznice_artykulow.py" --sprawdz-eli --zapisz-czyste > "$RUNNER_TEMP/roznice.txt" 2>&1
           python3 "$S/kontrola_tresci.py" --sprawdz-eli --zapisz > "$RUNNER_TEMP/tresc.txt" 2>&1
           python3 "$S/kontrola_odwrotna.py" > "$RUNNER_TEMP/odwrotna.txt" 2>&1
+          python3 "$S/check_nowelizacje.py" --root "Wersja rozwojowa rozpakowana" --brak-zmian > "$RUNNER_TEMP/brakzmian.txt" 2>&1
           for P in "roznice|Test różnicowy artykułów (W-10): wiersze do przeczytania" \
-                   "tresc|Kontrola treści (W-9)" "odwrotna|Kontrola odwrotna: nowe ustawy bez śladu w modułach"; do
+                   "tresc|Kontrola treści (W-9)" "odwrotna|Kontrola odwrotna: nowe ustawy bez śladu w modułach" \
+                   "brakzmian|Nieaktualne zapisy „brak zmian po t.j.”"; do
             { echo; echo "## ${P#*|}"; echo; echo '```'; tail -1 "$RUNNER_TEMP/${P%%|*}.txt"
               head -60 "$RUNNER_TEMP/${P%%|*}.txt" | cut -c1-300; echo '```'; } >> "$RUNNER_TEMP/raport.md"
           done

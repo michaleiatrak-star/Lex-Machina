@@ -74,8 +74,10 @@ Najpoważniejsza nowelizacja: ustawa z 22.07.2006
 ### 4. Skutek — NIEPODLEGANIE KARZE + PROGRAM OCHRONY
 
 ```
-□ Świadek koronny NIE PODLEGA KARZE za przestępstwa, które UJAWNIŁ —
-  to jest IMMUNITET, nie tylko złagodzenie
+□ Świadek koronny NIE PODLEGA KARZE TYLKO za przestępstwa OKREŚLONE W ART. 1
+  ustawy, w których UCZESTNICZYŁ i które ujawnił w tym trybie (art. 9 ust. 1) —
+  to jest IMMUNITET, nie tylko złagodzenie; inne ujawnione czyny (spoza grupy
+  i katalogu z art. 1 ust. 2) podlegają karze na zasadach ogólnych
 □ Świadek koronny NIE MA prawa ODMOWY składania zeznań (w przeciwieństwie
   do zwykłych świadków w niektórych sytuacjach)
 □ PROGRAM OCHRONY — może obejmować: NOWĄ TOŻSAMOŚĆ, OCHRONĘ POLICYJNĄ,
@@ -218,9 +220,10 @@ WSZYSTKICH istotnych informacji; wyłączenia (m.in. kierujący) w §4.
 □ Jeśli klient JEST już świadkiem koronnym (dużym) — czy w ciągu 5 lat
   od umorzenia NIE popełnił nowego przestępstwa umyślnego (ryzyko
   wznowienia)?
-□ Rozważ złożenie WYJAŚNIEŃ w tzw. trybie "na próbę" jeśli klient NIE
-  WIE, jaki materiał dowodowy mają już organy — strategiczna decyzja,
-  nie automatyzm
+□ NIE MA trybu wyjaśnień "na próbę": przy małym świadku koronnym wyjaśnienia
+  pozostają dowodem także po odwołaniu (odczytanie — art. 389 § 1 KPK); zakaz ich użycia
+  działa tylko przy dużym, gdy prokurator nie wystąpił z wnioskiem albo sąd
+  odmówił (art. 6 ustawy) — PRZED złożeniem wyjaśnień ustal stanowisko prokuratora
 ```
 
 ---

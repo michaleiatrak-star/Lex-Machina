@@ -189,8 +189,10 @@ DWIE ŚCIEŻKI FORMALNE (zależnie od charakteru pojazdu):
 
 (B) NADANIE CECHY IDENTYFIKACYJNEJ (numeru VIN/nadwozia) — dla
     pojazdów BEZ numeru identyfikacyjnego nadanego przez producenta
-    (jak właśnie pojazdy "SAM", ORAZ analogicznie pojazdy zabytkowe z
-    zatartym numerem):
+    (jak właśnie pojazdy "SAM", ORAZ pojazdy zabytkowe, w których
+    cechy nie umieszczono; numer ZATARTY lub sfałszowany — tylko w
+    wypadkach z art. 66a ust. 2 pkt 3–5 PRD, skorodowany albo
+    zniszczony w wypadku lub naprawie — pkt 6):
     → Organ: STAROSTA (na WNIOSEK właściciela)
     → DODATKOWY WYMÓG dla pojazdu "SAM": OŚWIADCZENIE, że pojazd
       JEST pojazdem marki "SAM"
@@ -217,9 +219,12 @@ WYJĄTKI OD OBOWIĄZKU ŚWIADECTWA HOMOLOGACJI (art. 13 ust. 4 ustawy
 
 ⚠️ ROZRÓŻNIENIE OD ZWYKŁEJ MODYFIKACJI pojazdu JUŻ zarejestrowanego
   (np. montaż haka holowniczego, instalacja LPG): TE zmiany NIE
-  wymagają PONOWNEJ homologacji typu — WYSTARCZY DODATKOWE badanie
-  techniczne w stacji kontroli pojazdów (SKP) — mniej sformalizowana
-  ścieżka niż przy budowie pojazdu OD PODSTAW
+  wymagają PONOWNEJ homologacji typu — przy zmianie danych w dowodzie
+  rejestracyjnym WYSTARCZY DODATKOWE badanie techniczne w stacji kontroli
+  pojazdów (SKP) — mniej sformalizowana ścieżka niż przy budowie pojazdu OD
+  PODSTAW. WYJĄTEK: montaż instalacji GAZOWEJ nie wymaga dodatkowego badania
+  (art. 81 ust. 11 pkt 3 PRD); zmianę danych z dowodu rejestracyjnego zgłoś
+  staroście w 30 dni (art. 78 ust. 2 pkt 2 PRD)
 
 Potwierdzone w 6+ zgodnych źródłach, w tym BEZPOŚREDNIO biznes.gov.pl
 (Rząd 1, oficjalny portal usług administracyjnych — dwie odrębne
@@ -311,9 +316,10 @@ DRABINA KAR (Polska, po nowelizacji ustawy o transporcie drogowym z
   6.09.2001 r. — kwoty ZAKTUALIZOWANE, WYŻSZE niż historyczne):
   → KARA DLA PRZEWOŹNIKA: **10 000 ZŁ** za KAŻDE stwierdzone
     naruszenie (podniesiona z wcześniejszych 6000 zł)
-  → OBOWIĄZKOWE SKIEROWANIE pojazdu do SPECJALISTYCZNEGO WARSZTATU
-    celem usunięcia niedozwolonego urządzenia — NA KOSZT
-    PRZEWOŹNIKA, do **15 000 ZŁ**
+  → MOŻLIWE SKIEROWANIE pojazdu do ZATWIERDZONEGO WARSZTATU na dodatkowe
+    badania tachografu przy podejrzeniu manipulacji (uprawnienie
+    kontrolera — art. 38 ust. 2 rozp. (UE) nr 165/2014); koszt nie jest
+    karą z ustawy o transporcie drogowym
   → KARA DLA OSOBY ZARZĄDZAJĄCEJ TRANSPORTEM (menedżer transportu):
     **2 000 ZŁ** osobiście
   → LIMIT: suma kar dla przewoźnika za naruszenia z JEDNEJ kontroli

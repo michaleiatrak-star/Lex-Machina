@@ -31,6 +31,11 @@ wiersza skrypt czyta nowelizację z ELI (artykuł zmieniający akt, przepisy prz
 do niego, przepis o wejściu w życie z wyjątkami) i dopisuje wiersz „DO POTWIERDZENIA”
 (W4_DO_POTWIERDZENIA, dopóki człowiek albo model nie zatwierdzi wyniku po odczycie).
 
+--brak-zmian: zamiast modułów sprawdza we wszystkich plikach .md twierdzenia „brak zmian po t.j.”,
+„zero nowelizacji po …” wobec ELI. BRAK_ZMIAN_NIEAKTUALNE: po t.j. najbliższym przed twierdzeniem są nowelizacje,
+których wiersz nie wymienia. (Dodane 2026-12-24: monitoring czytał tylko nagłówki modułów, więc takie zapisy
+w mapach i treści starzały się niezauważone.)
+
 Kod wyjścia: 0 brak znalezisk, 1 znaleziska, 2 błąd ELI.
 Użycie: check_nowelizacje.py --root "Wersja rozwojowa rozpakowana" [--skill dr-02-…]
         [--tylko-wskazania] [--raport plik.md] [pliki…]
@@ -313,6 +318,48 @@ def short(act_id: str) -> str:
     return f"{year}/{pos}"
 
 
+NO_CHANGES_RE = re.compile(r"(?:brak|zero|bez) (?:zmian|nowelizacji) po (?:t\.\s?j\.|tekście jednolitym|nim\b|niej\b)"
+                           r"|po (?:t\.\s?j\.|tekście jednolitym) (?:brak|zero) (?:zmian|nowelizacji)", re.I)
+ACT_ANY_RE = re.compile(r"\b((?:19|20)\d{2})(?:\s*poz\.\s*|/)(\d{1,4})\b(?!/)")
+# Zapis historyczny („ELI 2026-10-20”) mówi o stanie na tę datę, ale bez późniejszych zmian wprowadza w błąd — też zgłaszany.
+NO_CHANGES_SKIP = {"CHANGELOG.md", "AUDIT-JOURNAL.md", "HISTORIA-ZMIAN-PLIKOW.md"}
+
+
+def stale_no_change_claims(root: Path, cache: Path, report) -> tuple[int, int]:
+    """Twierdzenia o braku nowelizacji sprzeczne z ELI: (znaleziska, błędy ELI)."""
+    found = errors = 0
+    for path in sorted(root.rglob("*.md")):
+        if path.name in NO_CHANGES_SKIP or path.name.startswith("mapa_dzu") or "audyt-systemu-v4" in path.parts:
+            continue
+        for no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            for m in NO_CHANGES_RE.finditer(line):
+                if re.match(r"\s*(?:w tych|w powołan)", line[m.end():]) or line.endswith(m.group(0) + " w tych"):
+                    continue  # twierdzenie tylko o wskazanych przepisach
+                named = {f"{a.group(1)}/{a.group(2)}" for a in ACT_ANY_RE.finditer(line)}
+                info = tj = None
+                # Najbliższa przed twierdzeniem pozycja, która jest t.j. (nie nowelizacją objętą t.j.).
+                for a in reversed(list(ACT_ANY_RE.finditer(line, 0, m.start()))):
+                    if re.search(r"poprzedni\w*[^;)]{0,30}$|zastąpił[^;)]{0,20}$", line[:a.start()]):
+                        continue
+                    act_id = f"DU/{a.group(1)}/{a.group(2)}"
+                    try:
+                        if "jednolitego tekstu" in (eli_json(act_id, cache).get("title") or ""):
+                            tj, info = act_id, changes_after(act_id, cache)
+                            break
+                    except Exception as exc:  # fail-closed
+                        errors += 1
+                        report(f"ELI_ERROR\t{path.relative_to(root)}:{no}\t{act_id}\t{exc}")
+                        break
+                if not info:
+                    continue
+                missing = [f"{short(cid)} od {date}" for cid, date, _, _ in info["changes"] if short(cid) not in named]
+                if missing or info["newer_tj"]:
+                    found += 1
+                    newer = f"; nowszy t.j. {', '.join(info['newer_tj'])}" if info["newer_tj"] else ""
+                    report(f"BRAK_ZMIAN_NIEAKTUALNE\t{path.relative_to(root)}:{no}\t{short(tj)}\tpo t.j.: {', '.join(missing) or '—'}{newer}")
+    return found, errors
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--root", type=Path, required=True)
@@ -320,11 +367,16 @@ def main() -> int:
     ap.add_argument("--tylko-wskazania", action="store_true", help="tylko moduły w formacie wskazanie + kwalifikator albo z „Przegląd METODYKA” (W-2/W-4)")
     ap.add_argument("--raport", type=Path)
     ap.add_argument("--rejestr", type=Path, help="REJESTR-ZMIAN-W-CZASIE.md do aktualizacji")
+    ap.add_argument("--brak-zmian", action="store_true", help="twierdzenia „brak zmian po t.j.” wobec ELI, wszystkie pliki .md")
     ap.add_argument("--dzis", default=dt.date.today().isoformat())
     ap.add_argument("--cache", type=Path, default=Path(tempfile.gettempdir()) / "eli-json-cache")
     ap.add_argument("pliki", nargs="*", type=Path)
     args = ap.parse_args()
     args.cache.mkdir(parents=True, exist_ok=True)
+    if args.brak_zmian:
+        n, bad = stale_no_change_claims(args.root, args.cache, lambda line: print(line, flush=True))
+        print(f"TWIERDZENIA_NIEAKTUALNE={n} BLEDY_ELI={bad}")
+        return 2 if bad else 1 if n else 0
     files = list(args.pliki)
     for skill in args.skill or ([] if files else [d.name for d in sorted(args.root.glob("dr-*"))]):
         files += sorted((args.root / skill / "modules").rglob("*.md"))
