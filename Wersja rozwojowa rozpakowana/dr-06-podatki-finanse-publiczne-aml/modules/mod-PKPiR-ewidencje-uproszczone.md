@@ -157,8 +157,8 @@ ZAŁOŻENIE KSIĘGI: na dzień 1 STYCZNIA każdego roku podatkowego (DLA
 
 FORMA KSIĘGI — ZMIANA OD 1.01.2026 R. ETAPAMI: ⭐⭐⭐ obowiązek
   prowadzenia przy UŻYCIU programów komputerowych dotyczy za 2026 r. tylko
-  podatników obowiązanych przesyłać JPK_VAT (art. 109 ust. 3b VAT),
-  pozostałych od roku podatkowego 2027 (art. 66 ust. 1 ustawy Dz.U. 2021
+  podatników przesyłających JPK_VAT MIESIĘCZNIE (art. 109 ust. 3b VAT),
+  pozostałych (także kwartalnych — ust. 3c) od roku podatkowego 2027 (art. 66 ust. 1 ustawy Dz.U. 2021
   poz. 2105). Księga PAPIEROWA nadal możliwa, dopóki obowiązek nie objął
   podatnika — zbroszurowana, z ponumerowanymi kartami (§ 5 rozporządzenia).
   ⭐ Ewidencja środków trwałych i WNiP: zwolnienie z programów
@@ -302,7 +302,7 @@ ZEZNANIE ROCZNE: sporządzane NA podstawie zapisów W księdze — TERMIN
   mechanizm DO obowiązków JPK_KR W pełnej księgowości (patrz
   mod-ustawa-rachunkowosci.md ORAZ ⚠️ powiązanie z modułem
   mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md — patrz SEKCJA 8
-  niżej, moduł NA razie tylko SZKICOWY)
+  niżej, sekcja 4 tamtego modułu: JPK_PKPIR)
 
 PRZECHOWYWANIE KSIĘGI I DOWODÓW: OBOWIĄZEK wynika Z art. 86 Ordynacji
   podatkowej — DO czasu upływu OKRESU przedawnienia zobowiązania
@@ -368,9 +368,7 @@ USUNIĘTE OBOWIĄZKI (nowelizacja 2026, § 8 ust. 3-5 STAREGO
   przychodów ewidencjonowanych, KTÓRZY NIE prowadzą PKPiR, lecz
   ODRĘBNĄ ewidencję przychodów — patrz ROZPORZĄDZENIE MFiG z
   6.09.2025 r. (Dz.U. 2025 poz. 1294), SEKCJA 1 tego modułu
-□ ⚠️ mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md — NA razie moduł
-  wyłącznie SZKICOWY (patrz odrębny wpis W tej samej sesji
-  uzupełniania luk) — DOTYCZY szczegółowo MECHANIZMU przesyłania
+□ ⚠️ mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md — DOTYCZY szczegółowo MECHANIZMU przesyłania
   JPK_PKPIR/JPK_KR wskazanego W sekcji 6 wyżej
 □ mod-OP-ordynacja-podatkowa.md — art. 86 OP jako PODSTAWA obowiązku
   przechowywania KSIĄG i dowodów

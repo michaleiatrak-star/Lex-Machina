@@ -114,14 +114,19 @@ UPROSZCZONA kategoria licencyjna
   PŁATNICZYCH (art. 117g UUP) — POSTĘPOWANIE rejestrowe, ZNACZĄCO
   KRÓTSZE i PROSTSZE niż LICENCYJNE — KNF dokonuje WPISU W TERMINIE
   **3 MIESIĘCY** OD wpływu WNIOSKU/jego uzupełnienia — dzień
-  ROZPOCZĘCIA działalności = dzień DOKONANIA wpisu
+  ROZPOCZĘCIA działalności = dzień DOKONANIA wpisu; wnioski złożone
+  od 1.01.2027: brak wpisu i odmowy KNF w terminie = start z dniem po
+  upływie 4 miesięcy od wpływu kompletnego wniosku (art. 117k ust. 2a;
+  wcześniejsze — po staremu, art. 19 pkt 2 Dz.U. 2026 poz. 875)
 
 ⭐⭐ UŁATWIENIA WZGLĘDEM KIP:
   → BRAK wymogu MINIMALNEGO kapitału ZAKŁADOWEGO
   → BRAK wymogu SZCZEGÓLNEJ formy PRAWNEJ — MOŻE być JDG, sp. Z
     o.o., S.A. — DOWOLNA forma
   → Osoby ZARZĄDZAJĄCE — JEDYNY wymóg: NIEKARALNOŚĆ, BEZ dodatkowych
-    kwalifikacji formalnych
+    kwalifikacji formalnych; sama MIP musi jednak mieć rozwiązania AML,
+    program i plan finansowy na 12 miesięcy oraz procedurę zarządzania
+    ryzykiem (art. 117h ust. 1 pkt 1, ust. 2)
   → MOŻNA łączyć Z działalnością NIEFINANSOWĄ (⭐ PRZYKŁAD Z
     praktyki: sklep Z elektroniką LUB marketplace, KTÓRY posiada
     WŁASNY system PŁATNOŚCI wewnętrznych, MOŻE mieć STATUS MIP
@@ -171,8 +176,13 @@ Nieautoryzowana transakcja:        Zwrot do konca nastepnego dnia roboczego od s
 Odpowiedzialnosc platnika:         Do rownowartosci 50 EUR, gdy uzyto utraconego, skradzionego lub
                                    przywlaszczonego instrumentu (art. 46 ust. 2, wyjatki ust. 2a)
 Pelna odpowiedzialnosc platnika:   Umyslnosc albo razace niedbalstwo w naruszeniu art. 42 (ust. 3);
-                                   bez SCA po stronie banku — tylko umyslnosc (ust. 4a)
-Wygasniecie roszczen:              13 miesiecy bez powiadomienia dostawcy (art. 44 ust. 2)
+                                   bez SCA po stronie banku — tylko umyslnosc (ust. 4a);
+                                   po zgloszeniu utraty/kradziezy — tylko umyslnosc (ust. 4)
+Ciezar dowodu:                     Autoryzacje, umyslnosc i razace niedbalstwo wykazuje DOSTAWCA;
+                                   sam zapis uzycia instrumentu nie wystarcza (art. 45 ust. 1-2)
+Wygasniecie roszczen:              13 miesiecy od obciazenia rachunku bez powiadomienia dostawcy
+                                   (art. 44 ust. 2); nie dziala, gdy dostawca nie udostepnil
+                                   informacji o transakcji (ust. 4)
 ```
 
 ## Open Banking (PSD2/PSD3)

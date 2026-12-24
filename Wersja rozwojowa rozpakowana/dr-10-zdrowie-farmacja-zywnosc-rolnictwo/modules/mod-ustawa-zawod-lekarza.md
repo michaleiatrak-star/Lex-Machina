@@ -35,8 +35,11 @@ Tajemnica lekarska: Art. 40 — NIE jest bezwzgledna; wyjatki w ust. 2 (m.in. us
 Zgoda pacjenta:     Obowiazkowa (art. 32) - swiadoma, bez przymusu; PISEMNA przy operacji i metodzie
                     podwyzszonego ryzyka (art. 34); maloletni: przedstawiciel ustawowy,
                     od 16 lat takze pacjent, w razie sporu sad opiekunczy
-Badanie: bez zgody tylko, gdy LACZNIE: potrzebna niezwloczna pomoc, pacjent nie moze wyrazic
+Badanie: bez zgody, gdy LACZNIE: potrzebna niezwloczna pomoc, pacjent nie moze wyrazic
         zgody i nie ma kontaktu z przedstawicielem lub opiekunem (art. 33)
+Zabieg i metoda podwyzszonego ryzyka: bez zgody przedstawiciela lub sadu, gdy zwloka grozi utrata zycia,
+        ciezkim uszkodzeniem ciala lub ciezkim rozstrojem zdrowia; w miare mozliwosci opinia drugiego
+        lekarza, niezwloczne zawiadomienie (art. 34 ust. 7); zmiana zakresu w trakcie zabiegu (art. 35)
 Dokumentacja medyczna: ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) —
   było błędnie "Art. 41" (ustawy o zawodach lekarza). Ten przepis
   (dawny art. 41 ust. 7 ustawy o zawodach lekarza) został UCHYLONY —

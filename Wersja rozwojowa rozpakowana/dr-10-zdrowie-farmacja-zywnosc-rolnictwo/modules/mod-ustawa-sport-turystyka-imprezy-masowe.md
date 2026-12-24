@@ -26,7 +26,7 @@ compatibility:
 |---|---|
 | Ustawa o imprezach turystycznych | biura podróży, reklamacje, TFG |
 | Ustawa o bezpieczeństwie imprez masowych | zezwolenia, organizator, policja/PSP |
-| Ustawa o sporcie | kluby, związki, licencje; ostateczna decyzja dyscyplinarna polskiego związku sportowego → skarga do Trybunału Arbitrażowego do Spraw Sportu w 14 dni (art. 45a ust. 3, art. 45c ust. 2), potem skarga kasacyjna do SN (art. 45d ust. 2) |
+| Ustawa o sporcie | kluby, związki, licencje; ostateczna decyzja dyscyplinarna polskiego związku sportowego → skarga do Trybunału Arbitrażowego do Spraw Sportu w 14 dni (art. 45a ust. 3, art. 45c ust. 2), potem skarga kasacyjna do SN tylko przy rażącym naruszeniu prawa lub oczywistej niesłuszności orzeczenia, w 30 dni od doręczenia orzeczenia z uzasadnieniem, za pośrednictwem Trybunału (art. 45d ust. 2–3) |
 | KC | odpowiedzialność odszkodowawcza |
 
 ## IMPREZA TURYSTYCZNA — ANALIZA
@@ -60,9 +60,9 @@ Kolejność analizy sporu: kwalifikacja (impreza vs powiązane usługi vs sam pr
 
 ## IMPREZA MASOWA — CHECKLISTA
 
-- kwalifikacja imprezy (art. 3 UBIM: progi 1000 miejsc na stadionie lub terenie; w hali lub budynku 500 — artystyczno-rozrywkowa, 300 — sportowa; wyłączenia w pkt 1, m.in. teatry, kina, szkoły),
+- kwalifikacja imprezy (art. 3 UBIM: progi 1000 miejsc na stadionie lub terenie; w hali lub budynku 500 — artystyczno-rozrywkowa, 300 — sportowa; wyłączenia w pkt 1, m.in. teatry, kina, szkoły — tylko gdy rodzaj imprezy odpowiada przeznaczeniu obiektu lub terenu),
 - zezwolenie wójta/burmistrza/prezydenta miasta — wniosek najpóźniej 30 dni przed imprezą (wyjątkowo 14 — art. 25 ust. 1a); odwołanie nie wstrzymuje wykonania (art. 24, 25, 29),
-- opinie policji/PSP/dysponenta zespołów ratownictwa medycznego/sanepidu — wnioski w tym samym terminie 30 dni; od 2027-01-01 sprawdź art. 25a dla imprez artystyczno-rozrywkowych (2026/875),
+- opinie policji/PSP/dysponenta zespołów ratownictwa medycznego/sanepidu — wnioski w tym samym terminie 30 dni; same opinie dołącza się najpóźniej 14 dni przed imprezą (art. 26 ust. 2), ich brak oznacza odmowę (art. 29 ust. 4 pkt 1); od 2027-01-01 sprawdź art. 25a i 29a (milczące zezwolenie) dla imprez artystyczno-rozrywkowych (2026/875),
 - regulamin,
 - zabezpieczenie medyczne,
 - odpowiedzialność organizatora.

@@ -174,7 +174,9 @@ Użytkownik końcowy (nie DU)
 | **Państwowa Inspekcja Sanitarna** (i Wojskowa) | Nadzór ogólny nad ustawą oraz REACH/CLP (art. 29) |
 | **Inspekcja Ochrony Środowiska** | Zagrożenia dla środowiska: SDS (uwolnienie, magazynowanie, odpady, informacje ekologiczne), warunki zezwoleń, ograniczenia (art. 29 pkt 1) |
 | **Państwowa Inspekcja Pracy** | Zakres swoich kompetencji — środowisko pracy (art. 29 pkt 2) |
-| **Inspekcja Handlowa** | Rejestracja substancji i dostarczenie SDS (art. 29 pkt 3) |
+| **Inspekcja Handlowa** | Rejestracja substancji i dostarczenie SDS, ograniczenia, oznakowanie i pakowanie CLP w handlu (art. 29 pkt 3) |
+| **Państwowa Straż Pożarna** | Oznakowanie miejsc składowania (art. 29 pkt 4) |
+| **Organy celno-skarbowe** | Przywóz i wywóz chemikaliów, zakazy i ograniczenia importu (art. 29 pkt 5) |
 
 ### Sankcje (ustawa o substancjach chemicznych i ich mieszaninach)
 

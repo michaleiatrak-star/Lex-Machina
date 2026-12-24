@@ -266,7 +266,8 @@ Odpowiedzialność zawodowa farmaceuty:              wszczęcie do 3 lat od czyn
 ```
 GIF (Główny Inspektor Farmaceutyczny):
   → Organ II inst. od decyzji WIF
-  → Organ I inst. dla hurtowni farmaceutycznych (zezwolenie, zmiana, cofnięcie — art. 74 ust. 1–2) i wytwórców
+  → Organ I inst. dla hurtowni farmaceutycznych (zezwolenie, zmiana, cofnięcie — art. 74 ust. 1–2) i wytwórców;
+    hurtownie weterynaryjnych produktów leczniczych: Główny Lekarz Weterynarii (art. 74 ust. 3)
   → Postępowanie w sprawie wycofania produktu z obrotu
 
 WIF (Wojewódzki Inspektor Farmaceutyczny):
@@ -310,6 +311,9 @@ PRZESŁANKI ODMOWY I KRYTERIA (art. 99 PF — t.j. Dz.U. 2026 poz. 612):
     (w linii prostej, między wejściami do izb ekspedycyjnych) od najbliższej apteki; liczba mieszkańców wg GUS (ust. 3c)
   → ust. 3d: wyłączenie ograniczeń z ust. 3b m.in. przy odległości co najmniej 1000 m (pkt 1) i nabyciu apteki od spadkobiercy pod tym samym adresem (pkt 2)
   → ust. 3e–3h: Minister Zdrowia może zgodzić się na pominięcie ust. 3b; wymagane pozytywne opinie WIF i wójta (burmistrza, prezydenta) — brak opinii w 30 dni = negatywna
+  → art. 101 (odmowa obligatoryjna): cofnięte w ostatnich 3 latach zezwolenie na wytwarzanie, import, aptekę lub hurtownię
+    (pkt 2); hurtownia, wytwarzanie, pośrednictwo lub działalność lecznicza, także sam wniosek (pkt 3); brak rękojmi (pkt 4);
+    kara z art. 127, 127b lub 127c w ostatnich 3 latach (pkt 5); skazanie z art. 126b lub 126c (pkt 7)
   ✅ [VER: ELI DU/2026/612 art. 88, 99, RZĄD 1, 2026-11-14] (poprzednio błędnie: „art. 104”, „art. 99 ust. 3a pkt 3b”,
      „brak ustawowego kryterium odległości”)
 ```
@@ -407,7 +411,8 @@ TRYBY:
   D. Procedura centralna (EMA) — pozwolenie EU-wide (lek innowacyjny, biologiczny)
 
 POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat (art. 7 ust. 3 PF) → przedłużenie na czas nieokreślony na wniosek złożony co najmniej 9 miesięcy przed upływem ważności, weterynaryjne 6 miesięcy (art. 29 ust. 2)
-(Zezwolenie na aptekę: bezterminowe — do cofnięcia przez organ; patrz art. 103 PF)
+(Zezwolenie na aptekę: bezterminowe — do cofnięcia (art. 103 PF) albo wygaśnięcia, m.in. przez śmierć, rezygnację lub
+ likwidację (art. 104 ust. 1); po śmierci właściciela następcy spełniający warunki: 12 miesięcy na wniosek o zmianę, inaczej wygasa (ust. 1a–1b))
 ZMIANA WARUNKÓW: CharPL, SPC — decyzja URPL; duże/małe zmiany (wg rozporządzeń)
 COFNIĘCIE POZWOLENIA: gdy lek nieskuteczny, szkodliwy lub fałszywych danych
 

@@ -36,7 +36,7 @@ compatibility:
 - skarga na bezczynność uczelni,
 - zawieszenie kształcenia i stypendium doktoranta — PSWN art. 204, 209, 216a **[OD 2027-09-22: 2026/1752]** (kwalifikatory: `dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-nauczyciele-uczelnie.md`),
 - sprawy kuratoryjne,
-- wynik matury i egzaminu ósmoklasisty — ustawa o systemie oświaty (Dz.U. 2025 poz. 881 t.j. ze zm.), art. 44zzz: wgląd do pracy w 6 miesięcy; wniosek o weryfikację sumy punktów w 2 dni robocze od wglądu (dyrektor OKE); od wyniku weryfikacji części pisemnej matury — odwołanie do Kolegium Arbitrażu Egzaminacyjnego,
+- wynik matury i egzaminu ósmoklasisty — ustawa o systemie oświaty (Dz.U. 2025 poz. 881 t.j. ze zm.), art. 44zzz: wgląd do pracy w 6 miesięcy; wniosek o weryfikację sumy punktów w 2 dni robocze od wglądu (dyrektor OKE); od wyniku weryfikacji części pisemnej matury — odwołanie do Kolegium Arbitrażu Egzaminacyjnego w 7 dni od otrzymania informacji o wyniku, za pośrednictwem dyrektora OKE (ust. 7); rozstrzygnięcie ostateczne, bez skargi do sądu administracyjnego (ust. 18),
 - odpowiedzialność dyscyplinarna nauczyciela/studenta,
 - dostęp do dokumentacji i uzasadnienia ocen.
 
@@ -53,9 +53,8 @@ Ustal, czy akt jest decyzją administracyjną, czynnością wewnętrzną, uchwa�
 > Ten moduł (dr-10) pozostaje właściwy dla szerszego kontekstu
 > administracyjnego (kuratorium, skreślenia, decyzje uczelni, KPA/PPSA).
 > ⚠️ **Elementy PRACOWNICZE Karty Nauczyciela** (wynagrodzenie, urlopy,
-> czas pracy, ZFŚS) — BRAK substantywnej treści w całym systemie poza
-> jednolinijkową wzmianką w `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-ZFSS.md` — do
-> rozbudowy, jeśli temat stanie się aktywny (patrz WARN-OTWARTE.md).
+> czas pracy, ZFŚS) →
+> `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-karta-nauczyciela-pracownicze.md`.
 
 ---
 

@@ -278,7 +278,7 @@ Od nowelizacji Dz.U. 2026 poz. 1296 u.ś.u.d.e. reguluje też krajowe wykonanie 
 ## mod-shared-esg.md — antykorupcja i transpozycja ESG w Polsce
 
 *Moduł `JUR:umowy-esg-antykorupcja` — wydzielone 2026-12-16 z `analizator-umow-v1/references/mod-shared-esg.md` (metoda zostaje w narzędziu).
-Stan ELI 2026-12-16: KK t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 — art. 42, 84, 102 i in., nie obejmuje art. 228–230a, 296a);
+Stan ELI 2026-12-16: KK t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 — art. 42 i 84, nie obejmuje art. 228–230a, 296a);
 ustawa o CBA t.j. Dz.U. 2025 poz. 712 (zm. 2025/718, 2026/1123, 2026/1281 — powołana bez jednostek); CSRD — ustawa z 6.12.2024
 (Dz.U. 2024 poz. 1863) i ustawa z 9.07.2025 (Dz.U. 2025 poz. 1020); wyszukiwanie ELI 2026-12-16: brak ustawy transponującej CSDDD.*
 

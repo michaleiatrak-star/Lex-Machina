@@ -30,7 +30,7 @@ Przerwa w zawodzie: ponad 5 lat lacznie w ostatnich 6 latach -> PRZED podjeciem 
 
 ## Uprawnienia pielegniarki i poloznej
 ```
-Wystawianie recept:  Tak, po kursie specjalistycznym (art. 15a): samodzielnie leki z wykazu — magister lub
+Wystawianie recept:  Tak, po kursie specjalistycznym, chyba ze te wiedze dalo ksztalcenie lub specjalizacja (art. 15a): samodzielnie leki z wykazu — magister lub
                      specjalista (ust. 1); kontynuacja leczenia — takze licencjat (ust. 2). NIE: leki
                      bardzo silnie dzialajace, srodki odurzajace i psychotropowe
 Zlecenia:           Realizuje zlecenia lekarskie ZAPISANE w dokumentacji, poza stanami naglymi (art. 15);

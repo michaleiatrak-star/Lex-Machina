@@ -4,6 +4,8 @@
 **Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
 **Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
+**Akt:** KKS (Kodeks karny skarbowy) — t.j. Dz.U. 2025 poz. 633 (zm. po t.j.: 2026/347 od 2026-03-18, 2026/421 od 2026-04-14, 2026/901 od 2026-07-21, 2026/846 od 2026-10-01 — nie zmieniają art. 85–92).
+**Akt:** Prawo celne — t.j. Dz.U. 2024 poz. 1373; UKC — rozp. (UE) 952/2013.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 
 > Część modułu `mod-ustawa-akcyzowa-i-clo-UCC.md` (podział 2026-08-20,
@@ -37,7 +39,10 @@ NARZĘDZIE OCHRONNE: Wiążąca Informacja Taryfowa (WIT) — decyzja Dyrektora
   informacja stawkowa VAT, WIA — akcyzowa)
 Odpowiedzialność za poprawność kodu CN spoczywa na ZGŁASZAJĄCYM, nawet
   jeśli zlecił zgłoszenie agencji celnej — przeniesienie czynności NIE
-  zwalnia z odpowiedzialności
+  zwalnia z odpowiedzialności; przedstawiciel, który składa zgłoszenie,
+  odpowiada za jego prawidłowość TAKŻE sam (art. 15 ust. 2 UKC), a przy
+  przedstawicielstwie POŚREDNIM jest zgłaszającym i dłużnikiem obok
+  osoby, na której rzecz działa (art. 77 ust. 3 UKC)
 Powiadomienie o długu celnym po kontroli postimportowej — do 3 LAT od dnia
   powstania długu (art. 103 ust. 1 UKC); do 5 LAT, gdy dług powstał wskutek
   czynu podlegającego postępowaniu karnemu (art. 103 ust. 2 UKC, art. 56
@@ -66,7 +71,7 @@ ART. 87 KKS — OSZUSTWO CELNE: towar ZOSTAŁ ZGŁOSZONY, ale ma INNE CECHY
       — wystarczy samo naruszenie reguł obrotu (np. ominięcie kontyngentu)
   §3: mała wartość (5-200-krotność minimalnego wynagrodzenia) — łagodniej
   §4: poniżej progu ustawowego — wykroczenie skarbowe
-  "Narażenie na uszczuplenie" (SN, 28.01.2005, V KK 377/04): stworzenie wysokiego
+  "Narażenie na uszczuplenie" (definicja: art. 53 § 28 KKS; SN, 28.01.2005, V KK 377/04): stworzenie wysokiego
     stopnia prawdopodobieństwa, że należność nie zostanie pobrana albo zostanie
     uiszczona w kwocie niższej; skutek nie musi nastąpić (tekstu brak w bazie SN;
     potwierdza II K 525/12, SAOS, 2026-12-23)
@@ -80,8 +85,10 @@ ART. 87 KKS — OSZUSTWO CELNE: towar ZOSTAŁ ZGŁOSZONY, ale ma INNE CECHY
   zgłoszony do odprawy, ale miał inne cechy niż zadeklarowane — to
   klasyczny przypadek art. 87, NIE art. 86 (przemyt wymaga braku
   jakiegokolwiek zgłoszenia). Pomylenie tych dwóch przepisów jest częste
-  i ma realne skutki (np. na przedawnienie, bo terminy/opisy czynu różnią
-  się między przepisami).
+  i ma skutki dla opisu czynu i zarzutu (zagrożenie karą i termin
+  przedawnienia są w § 1 obu przepisów TAKIE SAME: PW do 5 lat — art. 27
+  § 1 KKS, 10 lat — art. 44 § 1 pkt 2 KKS; karalność ustaje też z
+  przedawnieniem należności — art. 44 § 2).
 
 ROZRÓŻNIENIE OD OSZUSTWA Z KK (art. 286 KK):
   Zaniżenie należności celnej/podatkowej to NIE "niekorzystne rozporządzenie
@@ -91,9 +98,10 @@ ROZRÓŻNIENIE OD OSZUSTWA Z KK (art. 286 KK):
   potwierdzone też dla podatków w art. 56 KKS — patrz mod-KKS-karny-skarbowy-
   i-AML.md). Wyjątek: WYŁUDZENIE nienależnego zwrotu (np. VAT) MOŻE
   wypełniać znamiona art. 286 KK w określonych układach faktycznych — SN,
-  V KK 248/03 — ale tylko gdy dochodzi do faktycznego "rozporządzenia
-  mieniem" przez organ (wypłata/zaliczenie zwrotu), nie przy samym
-  zaniżeniu zobowiązania.
+  post. z 1.03.2004, V KK 248/03: gdy sprawca FINGUJE istnienie obowiązku
+  podatkowego (upozorowana transakcja, fikcyjne dokumenty) wyłącznie dla
+  korzyści z majątku Skarbu Państwa; nie przy samym nierzetelnym
+  zgłoszeniu przedmiotu opodatkowania.
 
 DODATKOWE PRZESTĘPSTWA W ROZDZIALE 7 KKS (przeciwko obowiązkom celnym):
   Art. 85 — wyłudzenie pozwolenia lub podobnego dokumentu obrotu z zagranicą przez

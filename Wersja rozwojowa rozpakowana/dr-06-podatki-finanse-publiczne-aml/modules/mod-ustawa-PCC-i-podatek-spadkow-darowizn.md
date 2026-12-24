@@ -29,11 +29,14 @@
 ```
 2%:    Sprzedaż nieruchomości i RZECZY RUCHOMYCH (np. auto), użytkowania wieczystego,
        własnościowego prawa do lokalu; tak samo zamiana, dożywocie, dział spadku,
-       zniesienie współwłasności, darowizna (art. 7 ust. 1 pkt 1 lit. a, pkt 2 lit. a)
+       zniesienie współwłasności, darowizna (art. 7 ust. 1 pkt 1 lit. a, pkt 2 lit. a);
+       ⛔ darowizna podlega PCC tylko w części PRZEJĘTYCH długów i ciężarów, dział spadku
+       i zniesienie współwłasności tylko w części SPŁAT LUB DOPŁAT (art. 1 ust. 1 pkt 1 lit. d, f)
 1%:    Sprzedaż innych praw majątkowych (np. udziałów, akcji, wierzytelności);
        odpłatne użytkowanie i służebność
 0,5%:  Umowa spółki i jej zmiana (podwyższenie kapitału, dopłaty)
-0,5%:  Pożyczka — niezależnie od tego, kim są strony (zwolnienia: art. 9 pkt 10)
+0,5%:  Pożyczka — niezależnie od tego, kim są strony (zwolnienia: art. 9 pkt 10, m.in. pożyczka
+       wspólnika dla spółki KAPITAŁOWEJ — lit. i)
 0,1%:  Hipoteka na wierzytelność istniejącą; 19 zł na wierzytelność o wysokości nieustalonej
 ```
 
@@ -78,8 +81,9 @@ sankcji)
      WYSTARCZY dla kwot POWYŻEJ limitu
 
 ⭐⭐⭐ SANKCJA — STAWKA KARNA 20%: STOSOWANA, GDY podatnik NIE
-  zapłacił PCC W terminie, A NASTĘPNIE POWOŁAŁ SIĘ na FAKT zawarcia
-  umowy pożyczki PRZED organem PODATKOWYM (W toku czynności
+  zapłacił należnego PCC i POWOŁAŁ SIĘ na FAKT zawarcia umowy pożyczki
+  (zapłata po terminie, lecz przed powołaniem się, wyłącza 20%; art. 7
+  ust. 5 pkt 1) PRZED organem PODATKOWYM (W toku czynności
   sprawdzających, kontroli PODATKOWEJ, postępowania PODATKOWEGO LUB
   kontroli CELNO-SKARBOWEJ) — RÓWNIEŻ dotyczy sytuacji, GDY
   podatnik POWOŁUJE się NA zwolnienie rodzinne, ALE NIE
@@ -117,7 +121,8 @@ DRUGIE i kolejne mieszkanie z rynku wtórnego: zwykła stawka 2% (NIE 6%)
 ### Wyłączenia (nie podlega PCC)
 
 ```
-□ Czynności podlegające VAT (zasada konkurencji VAT/PCC)
+□ Czynności podlegające VAT (zasada konkurencji VAT/PCC) — NIE dotyczy umowy spółki i jej
+  zmian, te podlegają PCC zawsze (art. 2 pkt 4)
   Poza PCC także czynność, w której choć jedna strona jest ZWOLNIONA z VAT z tytułu jej
   dokonania; WYJĄTKI (podlegają PCC): nieruchomości, użytkowanie wieczyste, prawa do lokali
   i miejsc postojowych oraz udziały i akcje (art. 2 pkt 4 lit. b); lokale z art. 7a (6%)
@@ -144,8 +149,9 @@ INTERTEMPORALNIE: do czynności dokonanych przed 3.11.2026 — przepisy
 
 ```
 PCC-3: W terminie 14 dni od powstania obowiązku podatkowego — zwykle od zawarcia umowy (gdy bez
-       notariusza); przy co najmniej 3 czynnościach w miesiącu możliwa zbiorcza PCC-4 do 7. dnia
-       następnego miesiąca (art. 10 ust. 1a). Powołanie się na niezgłoszoną czynność po 5 latach od
+       notariusza); przy co najmniej 3 czynnościach w miesiącu (tylko pożyczki albo sprzedaż rzeczy
+       ruchomych lub praw majątkowych, ostatnia przed upływem 14 dni od pierwszej) możliwa zbiorcza
+       PCC-4 do 7. dnia następnego miesiąca (art. 10 ust. 1a). Powołanie się na niezgłoszoną czynność po 5 latach od
        końca roku upływu terminu płatności rodzi obowiązek NA NOWO (art. 3 ust. 1 pkt 4)
 Opłata: samoobliczenie i zapłata równocześnie ze złożeniem deklaracji
 Notariusz: pobiera PCC i odprowadza za podatnika
@@ -160,7 +166,11 @@ Notariusz: pobiera PCC i odprowadza za podatnika
 ```
 GRUPA 0 (zwolniona — art. 4a SD):
   Małżonek, zstępni, wstępni, pasierb, rodzeństwo, ojczym, macocha
-  → PEŁNE ZWOLNIENIE przy zgłoszeniu SD-Z2 w terminie 6 miesięcy
+  → PEŁNE ZWOLNIENIE przy zgłoszeniu SD-Z2 w terminie 6 miesięcy; w chwili nabycia nabywca musi
+    mieć obywatelstwo polskie, UE lub EFTA-EOG albo miejsce zamieszkania w RP lub takim państwie
+    (art. 4 ust. 4)
+  ⛔ ZASIEDZENIE: 7%, bez kwoty wolnej (art. 15 ust. 2) i bez zwolnienia grupy 0 (art. 4a ust. 1
+    pkt 1 nie obejmuje art. 6 ust. 1 pkt 6)
 
 GRUPA I:
   Małżonek, zstępni, wstępni, pasierb, zięć, synowa, rodzeństwo, ojczym, macocha, teściowie

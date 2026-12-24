@@ -149,7 +149,8 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
    Biegły sądowy z zakresu danej specjalizacji → podstawa wyroku
    Można zlecić prywatną opinię przed złożeniem pozwu (jako dowód inicjalny)
 
-ODPOWIEDZIALNOŚĆ SOLIDARNA: szpital + lekarz (art. 441 KC)
+ODPOWIEDZIALNOŚĆ SOLIDARNA: szpital + lekarz na kontrakcie lub z praktyką (art. 441 KC)
+   ⛔ Lekarz zatrudniony na umowie o pracę: wobec pacjenta odpowiada WYŁĄCZNIE pracodawca (art. 120 § 1 KP)
    Szpital odpowiada za personel na zasadzie art. 430 KC (zwierzchnik za podwładnego)
    Prywatny lekarz: odpowiada osobistym majątkiem
 ```

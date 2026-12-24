@@ -57,11 +57,13 @@ KONTROLI PODATKOWEJ
     zamkniętym katalogiem uprawnień kontrolera
   - ⭐⭐⭐ NAJWAŻNIEJSZA RÓŻNICA PRAKTYCZNA: w trakcie czynności
     sprawdzających podatnik MOŻE złożyć KOREKTĘ deklaracji ze
-    SKUTKIEM PRAWNYM — w trakcie kontroli podatkowej korekta w zakresie
-    objętym kontrolą JEST ZAWIESZONA (nie wywołuje skutków prawnych,
+    SKUTKIEM PRAWNYM — w trakcie kontroli podatkowej LUB POSTĘPOWANIA
+    PODATKOWEGO korekta w zakresie nimi objętym JEST ZAWIESZONA (art. 81b) (nie wywołuje skutków prawnych,
     dopóki kontrola trwa). To czyni czynności sprawdzające
     "łagodniejszym" etapem — podatnik zachowuje możliwość samodzielnej
-    naprawy błędu
+    naprawy błędu. ⛔ WYJĄTEK — pożyczka niezgłoszona do PCC: zapłata 2%
+    po pierwszej czynności sprawdzającej nie chroni przed stawką 20%
+    (art. 7 ust. 5 ustawy o PCC; NSA II FSK 985/15)
   - Okres oczekiwania na wynik czynności sprawdzających NIE WLICZA SIĘ
     do czasu trwania równoległej kontroli podatkowej ani nie wymaga jej
     zawieszenia
@@ -95,9 +97,10 @@ KWOTOWY
   §3: podatnik NIEZGADZAJĄCY SIĘ na korektę MOŻE WNIEŚĆ SPRZECIW do
     organu, który jej dokonał — TERMIN 14 DNI od doręczenia
     informacji z §2; do 30.09.2026: od doręczenia uwierzytelnionej
-    kopii (⭐⭐⭐ po jego upływie korekta wywołuje skutki; uchybiony bez winy
-    termin można przywrócić — wniosek w 7 dni od ustania przyczyny,
-    z jednoczesnym wniesieniem sprzeciwu, art. 162 w zw. z art. 280 OP)
+    kopii (⭐⭐⭐ po jego upływie korekta wywołuje skutki; NIE zakładaj
+    przywrócenia terminu — art. 280 OP nie odsyła do rozdz. 7 działu IV
+    (art. 162); wniosek z art. 162 składaj tylko ostrożnościowo, a wynik
+    podważaj własną korektą deklaracji, art. 81 OP)
   §3 zd. 2: WNIESIENIE SPRZECIWU ANULUJE korektę dokonaną przez organ (⭐
     skutek radykalny — korekta organu przestaje istnieć, sprawa wraca
     do stanu sprzed korekty)
@@ -123,7 +126,7 @@ KWOTOWY
   czynności sprawdzających; na to postanowienie SŁUŻY ZAŻALENIE
   (7 dni od doręczenia — art. 236 § 2 pkt 1 OP)
 
-⭐⭐⭐ ART. 274a §1 — NIEZŁOŻENIE deklaracji mimo obowiązku: organ MOŻE
+⭐⭐⭐ ART. 274a §1 — NIEZŁOŻENIE deklaracji lub sprawozdania finansowego mimo obowiązku: organ MOŻE
   ZAŻĄDAĆ złożenia WYJAŚNIEŃ w sprawie przyczyn niezłożenia LUB WEZWAĆ
   do jej ZŁOŻENIA
 
@@ -142,7 +145,8 @@ KWOTOWY
 ⭐⭐ ART. 275 §1 — jeżeli z deklaracji WYNIKA, że podatnik SKORZYSTAŁ z
   ULGI PODATKOWEJ (definicja ulgi: art. 3 pkt 6 Op — zwolnienia,
   odliczenia, obniżki, zmniejszenia obniżające podstawę/wysokość
-  podatku, Z WYJĄTKIEM odliczenia VAT naliczonego od należnego) — organ
+  podatku, Z WYJĄTKIEM odliczenia VAT naliczonego od należnego i innych
+  odliczeń stanowiących element konstrukcji VAT) — organ
   MOŻE zwrócić się o OKAZANIE dokumentów LUB złożenie FOTOKOPII
   dokumentów, których posiadania w OKREŚLONYM CZASIE wymaga przepis
   prawa
@@ -171,11 +175,14 @@ KWOTOWY
   czynnościami sprawdzającymi!), może ZAŻĄDAĆ od KONTRAHENTÓW podatnika
   wykonujących DZIAŁALNOŚĆ GOSPODARCZĄ przedstawienia dokumentów, w
   zakresie OBJĘTYM kontrolą/postępowaniem, w celu sprawdzenia ich
-  PRAWIDŁOWOŚCI i RZETELNOŚCI
+  PRAWIDŁOWOŚCI i RZETELNOŚCI, oraz wyciągu z ksiąg w formacie JPK, na
+  własny koszt kontrahenta (pkt 2, §1b). ⛔ Dotyczy to też podmiotów
+  POŚREDNICH w łańcuchu dostaw tego samego towaru lub usługi, ale tylko
+  co do dokumentów tej dostawy lub usługi (§1c)
 
 ⭐⭐⭐ KLUCZOWA PUŁAPKA PRAKTYCZNA (⭐⭐⭐ potwierdzona wprost orzecznictwem
-  — WSA Warszawa 20.11.2018, III SA/Wa 1251/18 [potwierdzone wtórnie:
-  poradnikprzedsiebiorcy.pl, 2026-12-23; CBOSA niedostępna]): mimo że art. 274c formalnie
+  — WSA Warszawa 20.11.2018, III SA/Wa 1251/18, prawomocny [pełny tekst:
+  anylawyer.com, 2026-12-24; postępowanie kasacyjne umorzone, I FSK 1261/19]): mimo że art. 274c formalnie
   MIEŚCI SIĘ w Dziale V ("Czynności sprawdzające"), sama kontrola
   krzyżowa NIE JEST DOPUSZCZALNA, jeżeli u podatnika A prowadzone są
   WYŁĄCZNIE czynności sprawdzające (bez równoległej kontroli podatkowej

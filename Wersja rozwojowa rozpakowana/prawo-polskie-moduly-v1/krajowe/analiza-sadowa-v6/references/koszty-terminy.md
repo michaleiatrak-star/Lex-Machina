@@ -143,7 +143,7 @@ Opłata zależy od **rodzaju i wymiaru kary**, nie od WPS, i powstaje co do zasa
 **w orzeczeniu kończącym** (art. 16). Pozbawienie wolności: 60 / 120 / 180 / 300 /
 400 / 600 / 1000 zł wg progów art. 2 ust. 1 pkt 1–7; grzywna — 10 % (20 % obok
 kary pozbawienia wolności), art. 3; warunkowe umorzenie 60–100 zł, art. 7;
-wykroczenia — 30 zł, art. 21 pkt 2 lit. a. Wnioski wykonawcze: art. 15.
+wykroczenia — areszt albo ograniczenie wolności 30 zł (art. 21 pkt 2 lit. a), grzywna wg art. 3 w zw. z art. 21. Wnioski wykonawcze: art. 15.
 ⛔ Koszty procesu karnego (wydatki, zryczałtowane równowartości) to **art. 616
 i n. KPK** — odrębny akt i odrębna tabela.
 
@@ -266,7 +266,7 @@ obrona kilku osób w tym samym postępowaniu → opłata **od każdej z nich**.
 | brak zwrotu od pozwanego, który nie dał powodu do wytoczenia sprawy i uznał żądanie przy pierwszej czynności | art. 101 KPC |
 | **zasada słuszności** — sąd może nie obciążyć przegrywającego kosztami w ogóle albo w części | **art. 102 KPC** |
 | koszty wywołane niesumiennym lub oczywiście niewłaściwym postępowaniem | art. 103 KPC |
-| postępowanie nieprocesowe — każdy uczestnik ponosi koszty swojego udziału | art. 520 KPC |
+| postępowanie nieprocesowe — co do zasady każdy uczestnik ponosi koszty swojego udziału (§ 1); przy różnym stopniu zainteresowania wynikiem albo sprzecznych interesach sąd może koszty rozdzielić stosunkowo lub włożyć na jednego uczestnika w całości (§ 2), a przy sprzecznych interesach i oddaleniu lub odrzuceniu wniosków albo niesumiennym lub oczywiście niewłaściwym postępowaniu — zasądzić ich zwrot (§ 3) | art. 520 KPC |
 
 ⛔ **Art. 102 KPC ≠ art. 102 KSCU.** Pierwszy to zasada słuszności przy zwrocie
 kosztów, drugi — zwolnienie od kosztów sądowych na wniosek osoby fizycznej.

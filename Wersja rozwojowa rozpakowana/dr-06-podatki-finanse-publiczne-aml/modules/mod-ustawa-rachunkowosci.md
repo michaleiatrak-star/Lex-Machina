@@ -55,7 +55,9 @@ CEL USTAWY (art. 1): określa ZASADY rachunkowości ORAZ zasady
   osób fizycznych, spółek JAWNYCH osób fizycznych, spółek PARTNERSKICH i
   przedsiębiorstw W SPADKU, KTÓRYCH przychody NETTO ze sprzedaży towarów i
   produktów za POPRZEDNI rok obrotowy WYNIOSŁY co najmniej równowartość
-  **2 500 000 EURO** (pozostałe podmioty — bez progu, niżej)
+  **2 500 000 EURO** (pozostałe podmioty — bez progu, niżej; ⛔ także
+  przedsiębiorstwo w spadku, jeżeli w przeddzień otwarcia spadku
+  prowadzono księgi — bez względu na przychody, ust. 1 pkt 2a)
   — ⭐ próg obowiązuje od roku obrotowego rozpoczynającego się PO 31.12.2024 r.
   (Dz.U. 2024 poz. 1863, art. 14 ust. 1); wcześniej **2 000 000 EURO**, z
   przychodami z operacji finansowych (Dz.U. 2023 poz. 120). Poniżej progu —

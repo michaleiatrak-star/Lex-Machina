@@ -34,7 +34,7 @@ VAT — podatek od towarów i usług; BAZA WERYFIKACJI STAWEK (sekcja 3: ISAP/za
 □ Rok podatkowy i okres rozliczeniowy?
 □ Czy spór z organem (decyzja US) czy optymalizacja?
 □ Data decyzji → termin 14 dni!
-□ Czy operator KSeF jest wdrożony? (dla firm od 01.02.2026 lub 01.04.2026; do 31.12.2026 faktury poza KSeF tylko przy sprzedaży fakturowanej do 10 000 zł miesięcznie — art. 145m)
+□ Czy operator KSeF jest wdrożony? (dla firm od 01.02.2026 lub 01.04.2026; do 31.12.2026 faktury poza KSeF przy sprzedaży fakturowanej do 10 000 zł miesięcznie — art. 145m; na stałe poza obowiązkiem KSeF m.in. faktury dla konsumentów i podatników bez siedziby i stałego miejsca w kraju — art. 106ga ust. 2)
 □ Czy split payment był stosowany dla transakcji z zał. 15?
 □ Czy kontrahent figuruje na białej liście w dacie transakcji?
 ```
@@ -166,7 +166,8 @@ C1. EUREKA — SYSTEM INFORMACYJNY MF/KIS
 ┌─ POZIOM D — OCHRONA INDYWIDUALNA (gdy stawka jest sporna) ──────────┐
 
 D1. WIS — WIĄŻĄCA INFORMACJA STAWKOWA (art. 42a-42i ustawy VAT)
-    Wniosek do Dyrektora Krajowej Informacji Skarbowej.
+    Wniosek do Dyrektora Krajowej Informacji Skarbowej; wnioskodawca musi
+    mieć konto w e-Urzędzie Skarbowym (art. 42b ust. 1a).
     ⭐ PODSTAWOWY instrument dający OCHRONĘ PRAWNĄ co do stawki (obok
       ochrony z art. 42c ust. 3: opublikowana cudza WIS, własna WIA)
     ⛔ NIE WYDAJE SIĘ WIS, gdy w dniu wniosku ten sam zakres jest
@@ -206,7 +207,9 @@ KROK 2 — USTAL DATĘ CZYNNOŚCI. Gdy stawka się zmieniła, dla czynności
 KROK 3 — USTAL KOD: CN (towar) w ISZTAR4 albo PKWiU 2015 (usługa)
 
 KROK 4 — SPRAWDŹ KOD W ŹRÓDŁACH POZIOMU A: załącznik 3, załącznik 10,
-  art. 83, rozporządzenie Dz.U. 2023 poz. 2670 w wersji ujednoliconej
+  ⛔ stawkę 8% SPOZA załączników — gastronomia PKWiU 56 (art. 41 ust. 12f,
+  z wyjątkami pkt 1–3) i budownictwo społeczne (art. 41 ust. 12–12c: limity
+  300 m² dom / 150 m² lokal, PKOB) — oraz art. 83, rozporządzenie Dz.U. 2023 poz. 2670 w wersji ujednoliconej
 
 KROK 5 — SPRAWDŹ PRZEPISY EPIZODYCZNE (art. 146x ustawy + Rozdz. 4
   rozporządzenia). ⛔ NIE POMIJAJ TEGO KROKU — to tutaj mieszkają

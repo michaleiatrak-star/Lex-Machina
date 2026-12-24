@@ -185,7 +185,8 @@ web_search: "PIT skala 2025 2026 progi kwota wolna MF podatki.gov.pl"
 Do 120 000 zł podstawy:    12%
 Powyżej 120 000 zł:        32%
 Kwota wolna od podatku:    30 000 zł (kwota zmniejszająca podatek: 3 600 zł)
-Danina solidarnościowa:    4% od dochodu powyżej 1 000 000 zł (art. 30h PIT)
+Danina solidarnościowa:    4% od dochodu powyżej 1 000 000 zł (art. 30h PIT); odrębna deklaracja
+                           i wpłata do 30 kwietnia (ust. 4)
   [OD 2027-01-01: 2026/1585] art. 30h ust. 2–2a — nowy katalog dochodów i dopuszczalnych
   pomniejszeń podstawy; stosowany po raz pierwszy do daniny płatnej 2028-05-02 (art. 4 ust. 1 pkt 4 noweli)
 ```
@@ -343,13 +344,17 @@ PIT-38: Zyski kapitałowe (giełda); dywidendy krajowe rozlicza płatnik, wykazu
 PIT-39: Sprzedaż nieruchomości poza działalnością gospodarczą, przed upływem 5 lat od końca roku
         nabycia lub wybudowania (art. 10 ust. 1 pkt 8; przy spadku okres liczy się od nabycia przez
         SPADKODAWCĘ — ust. 5); 19% dochodu (art. 30e); ulga mieszkaniowa: wydatkowanie przychodu
-        na własne cele mieszkaniowe w 3 lata od końca roku sprzedaży (art. 21 ust. 1 pkt 131)
+        na własne cele mieszkaniowe w 3 lata od końca roku sprzedaży (art. 21 ust. 1 pkt 131);
+        przy wydaniu części przychodu zwolniona jest proporcjonalna część dochodu
 
 Termin: do 30 KWIETNIA roku następnego
 Usługa Twój e-PIT: preuzupełniona przez KAS — weryfikuj i zatwierdź/koryguj; brak reakcji
                    oznacza złożenie zeznania TYLKO u podatnika bez innych dochodów niż
                    wykazane przez płatników (art. 45cd ust. 4) — pozostali (np. JDG) muszą
-                   zaakceptować zeznanie
+                   zaakceptować zeznanie. ⚡ Od 1.01.2027 (także zeznania za 2026 r.):
+                   automatyczna akceptacja obejmuje KAŻDE pismo udostępnione w e-US, wypełnione danymi
+                   pozwalającymi obliczyć podatek, chyba że podatnik złożył lub odrzucił
+                   je wcześniej (art. 35ca ust. 4–6 ustawy o KAS, Dz.U. 2026 poz. 1098)
 ```
 
 ---

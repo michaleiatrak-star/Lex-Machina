@@ -129,7 +129,7 @@ Wynik pracy modułu powinien mieć strukturę: stan faktyczny → kwalifikacja p
 Przed wygenerowaniem pisma lub analizy odpowiedz na każde pytanie:
 
 - [ ] Jaki jest tryb i organ (NIK / RIO / postępowanie dyscyplinarne / WSA)?
-- [ ] Jaki jest termin (zastrzeżenia do wystąpienia: NIK 21 dni, RIO 14 dni / środek zaskarżenia w postęp. dyscyplinarnym 14 dni od doręczenia, art. 138 ust. 3)?
+- [ ] Jaki jest termin (zastrzeżenia do wystąpienia: NIK 21 dni, RIO 14 dni / środek zaskarżenia w postęp. dyscyplinarnym 14 dni od doręczenia, art. 138 ust. 3 ustawy o odpowiedzialności za naruszenie dyscypliny; WYJĄTEK 7 dni: zażalenie na karę porządkową — art. 91b ust. 4, na zarządzenie o zwrocie wniosku o ukaranie — art. 112 ust. 3)?
 - [ ] Jakie przepisy zastosowane — zweryfikowane w ISAP?
 - [ ] Czy brzmienie przepisu jest aktualne na dzień czynności i orzekania?
 - [ ] Jakie fakty są udowodnione, a jakie tylko twierdzeniami strony?
@@ -170,7 +170,8 @@ CAŁYM module, mimo że tytuł modułu OBIECUJE "NIK-RIO")
 ⭐⭐ WYSTĄPIENIE POKONTROLNE RIO (NIE mylić z trybem NIK z sekcji 11):
   zastrzeżenia do kolegium za pośrednictwem prezesa izby w **14 DNI** od
   otrzymania, tylko z zarzutem naruszenia prawa (błędna wykładnia lub
-  zastosowanie); odpowiedź o wykonaniu wniosków — **30 DNI** (art. 9)
+  zastosowanie); odpowiedź o wykonaniu wniosków — **30 DNI** (art. 9); zastrzeżenie
+  zawiesza ten termin tylko co do wniosków nim objętych (ust. 5)
 ⭐ ROZSTRZYGNIĘCIE NADZORCZE wobec gminy: skarga do WSA w **30 DNI** od
   doręczenia (art. 98 ustawy o samorządzie gminnym)
 
@@ -192,8 +193,8 @@ CAŁYM module, mimo że tytuł modułu OBIECUJE "NIK-RIO")
   → ⭐ ZAWIESZENIE terminu: WSKAZANIE nieprawidłowości ZAWIESZA bieg
     **30-DNIOWEGO** terminu Z art. 91 ustawy O samorządzie gminnym
     (analogicznie art. 79 ustawy O samorządzie powiatowym, art. 82
-    ustawy O samorządzie województwa) — dotyczącego SKUTKÓW
-    sprzeczności uchwał Z prawem
+    ustawy O samorządzie województwa) na orzeczenie o nieważności
+    uchwały — na okres NIE DŁUŻSZY niż 30 dni (art. 12 ust. 4 ustawy o RIO)
 
 ⭐⭐⭐ NAJMOCNIEJSZE UPRAWNIENIE ZASTĘPCZE — USTALENIE BUDŻETU PRZEZ
   IZBĘ ZAMIAST JST:
@@ -297,13 +298,14 @@ całości albo zmienionego wystąpienia). Sztywnego terminu „30 dni” ustawa 
 przewiduje (ksiegowosc.infor.pl — błędnie). (Rozbieżność zamknięta — zgł. #168.)
 
 □ NIEZALEŻNIE od dokładnego terminu — MECHANIZM jest JASNY: kierownik
-  jednostki kontrolowanej (lub organ, KTÓREMU przekazano wystąpienie)
-  jest OBOWIĄZANY poinformować NIK o SPOSOBIE wykorzystania uwag i
+  jednostki kontrolowanej (a jednostka nadrzędna lub właściwy organ
+  powiadomiony przez Prezesa NIK — w terminie przez niego wyznaczonym,
+  min. 14 dni, art. 62a) jest OBOWIĄZANY poinformować NIK o SPOSOBIE wykorzystania uwag i
   WYKONANIA wniosków ORAZ o PODJĘTYCH działaniach LUB przyczynach ICH
   NIEPODJĘCIA
 □ ⭐ JEŚLI zgłoszono zastrzeżenia — TERMIN na tę informację LICZY SIĘ
-  DOPIERO od dnia OTRZYMANIA OSTATECZNEJ uchwały komisji/Kolegium (NIE
-  od pierwotnego doręczenia wystąpienia)
+  DOPIERO od dnia OTRZYMANIA uchwały o ODDALENIU zastrzeżeń w całości
+  albo ZMIENIONEGO wystąpienia (NIE od pierwotnego doręczenia wystąpienia)
 ```
 
 ### 11.4 Rodzaje kontroli NIK (kontekst dla oceny sprawy)

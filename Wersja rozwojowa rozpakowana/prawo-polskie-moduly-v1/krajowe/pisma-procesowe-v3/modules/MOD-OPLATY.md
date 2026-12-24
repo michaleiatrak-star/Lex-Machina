@@ -12,7 +12,7 @@ view prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md
 ```
 
 ⛔ **Pytanie o zwolnienie poprzedza pytanie o kwotę.** Trzy niezależne warstwy:
-podmiotowa z mocy ustawy (art. 96 ust. 1 KSCU — 18 kategorii), przedmiotowa
+podmiotowa z mocy ustawy (art. 96 ust. 1 KSCU — pkt 1–18 oraz 7a i 9a), przedmiotowa
 (art. 95 — „nie pobiera się opłat od…", niezależnie od tego, kto wnosi),
 na wniosek (art. 100–103). Czwarte pytanie: czy opłata **wróci** (art. 79 — OP-2a).
 

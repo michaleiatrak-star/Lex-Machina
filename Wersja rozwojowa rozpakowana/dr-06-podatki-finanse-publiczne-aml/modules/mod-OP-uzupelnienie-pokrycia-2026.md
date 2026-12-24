@@ -36,7 +36,9 @@ DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 
 powołaniem któregokolwiek z tych przepisów odczytaj brzmienie z aktu
 zmieniającego i sprawdź datę zdarzenia względem kolumny „Wejście w życie".
 Art. 67a jest zmieniany DWUKROTNIE (846 od 1.10.2026, 875 od 1.01.2027) —
-trzy wersje czasowe.
+trzy wersje czasowe. Od 1.01.2027 dochodzi milczące załatwienie wniosku o
+umorzenie po 60 dniach — do kwoty minimalnego wynagrodzenia w roku
+podatkowym (§ 4); nie działa m.in. po wezwaniu z art. 155 § 1 lub 169 § 1 (§ 5).
 
 - https://eli.gov.pl/eli/DU/2026/622/ogl
 
@@ -102,7 +104,7 @@ Przy fuzji, podziale, przekształceniu, spadku lub przejęciu majątku ustal
 rodzaj sukcesji i datę zdarzenia; połącz z KSH/KC.
 
 ### Odpowiedzialność osób trzecich
-Wymaga konkretnej podstawy ustawowej i co do zasady decyzji. Przy członku
+Wymaga konkretnej podstawy ustawowej i zawsze decyzji (art. 108 § 1); egzekucja z niej dopiero po bezskuteczności egzekucji z majątku podatnika lub w innych wypadkach z art. 108 § 4. Przy członku
 zarządu użyj pełnego aktualnego art. 116, nie skrótu z KSH.
 
 ## 9. STIR — art. 119zg–119zzk
@@ -111,7 +113,9 @@ Przy blokadzie rachunku:
 - ustal organ i podstawę ryzyka;
 - rodzaj blokady i jej czas;
 - rachunek/podmiot kwalifikowany;
-- środek zaskarżenia i terminy;
+- środek zaskarżenia i terminy: żądanie blokady na 72 h (art. 119zv) bez
+  zażalenia; postanowienie o przedłużeniu do 3 miesięcy (art. 119zw) —
+  zażalenie, 7 dni (art. 119zzb, 236 § 2), rozpatrywane w 7 dni;
 - relację bank–KAS–podatnik.
 
 To środek o natychmiastowym skutku; terminy muszą pochodzić ze świeżego tekstu.

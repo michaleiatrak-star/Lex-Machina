@@ -25,6 +25,7 @@ KROK P1 — IDENTYFIKACJA REJESTRU:
       sprawdź każdego w CEIDG (osoba fizyczna) albo w KRS (spółka)
     → osoba fizyczna prowadząca działalność → CEIDG
     → fundacja / stowarzyszenie rejestrowe → KRS
+    → fundacja rodzinna → rejestr fundacji rodzinnych (Sąd Okręgowy w Piotrkowie Trybunalskim), nie KRS
     → stowarzyszenie zwykłe → ewidencja organu nadzorującego, nie KRS
     → osoba fizyczna (konsument / pracownik) → brak rejestru → dane z akt/umów
     → organ publiczny (urząd, sąd, prokuratura) → BIP / oficjalna strona

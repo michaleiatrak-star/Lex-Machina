@@ -45,6 +45,23 @@ jest SPRZECZNY z art. 53 Konstytucji RP (wolność sumienia i religii)
 Statut szkoły NIE MOŻE wprowadzać postanowień dot. wyglądu uczniów,
 które naruszają przyrodzone prawa i wolności.
 
+### Telefony i urządzenia elektroniczne w szkole (od 1.09.2026)
+Prawo oświatowe art. 98 ust. 1 pkt 17a, art. 98a–98d, 102a (dodane Dz.U. 2026 poz. 1036):
+
+```
+□ SZKOŁA PODSTAWOWA — zakaz ustawowy: podczas pobytu w szkole w związku z zajęciami i na zajęciach poza szkołą
+  (art. 98a ust. 1; przedszkola — art. 102a)
+□ INNE SZKOŁY — warunki albo zakaz określa STATUT (art. 98 ust. 1 pkt 17a)
+□ WYJĄTKI (art. 98a ust. 2): zgoda nauczyciela (program nauczania, sprawdzenie wiedzy, nagły kontakt z rodzicami);
+  zgoda dyrektora na wniosek — choroba, niepełnosprawność, szczególne potrzeby (odmowa z pisemnym
+  uzasadnieniem); bezpośrednie zagrożenie zdrowia, życia lub mienia
+□ WYCIECZKI — zakazu ustawowego nie stosuje się, warunki określa statut (ust. 3)
+□ PRZECHOWYWANIE (art. 98b): dyrektor za zgodą rady pedagogicznej i rady rodziców, po opinii samorządu;
+  ochrona prywatności — zawartości nie wolno przeglądać osobom nieuprawnionym
+□ NARUSZENIE (art. 98d): działania wychowawcze lub kary ze statutu (art. 98 ust. 1 pkt 19)
+```
+✅ [VER: ELI DU/2026/1036, 2026-12-24]
+
 ### Nadzór pedagogiczny nad przestrzeganiem praw ucznia
 Prawo oświatowe wprost wyszczególnia jako OBSZAR NADZORU
 PEDAGOGICZNEGO: przestrzeganie praw dziecka i praw ucznia oraz

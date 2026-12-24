@@ -78,7 +78,8 @@ sprawdzaj oba źródła.
 | ⛔ **termin zwrotu** | **5 lat od końca roku**, w którym zapłacono — po upływie zwrot nie przysługuje | art. 9 ust. 3 |
 
 ⚠️ Zwrot przewidziano tylko w dwóch sytuacjach z art. 9 ust. 1 — **opłata od pełnomocnictwa**
-nie jest tam wymieniona.
+nie jest tam wymieniona. Opłata zapłacona **nienależnie lub za wysoka** (np. mimo zwolnienia) to
+odrębny tryb: nadpłata i wniosek o jej stwierdzenie (art. 72 § 1 pkt 1, art. 75 w zw. z art. 3 pkt 3 lit. c OP).
 
 ## 5. Organ i kontrola (art. 11–12)
 
