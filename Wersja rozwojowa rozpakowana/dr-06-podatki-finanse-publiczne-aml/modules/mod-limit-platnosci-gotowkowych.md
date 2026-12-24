@@ -121,7 +121,8 @@ Podstawa: unijne rozporządzenie AML (pakiet AML 2024, w tym
   Rozporządzenie (UE) 2024/1624)
 Limit: 10 000 EUR (art. 80) — płatności gotówkowe za towary lub usługi u osób handlujących towarami
   lub świadczących usługi, RÓWNIEŻ od KONSUMENTÓW; nie dotyczy płatności między osobami
-  fizycznymi niedziałającymi zawodowo
+  fizycznymi niedziałającymi zawodowo ani wpłat i płatności w lokalach banków, dostawców
+  pieniądza elektronicznego i usług płatniczych (ponad limit — zgłoszenie do FIU; art. 80 ust. 4)
 Stosowanie: od 10.07.2027 (art. 90) — rozporządzenie działa BEZPOŚREDNIO, bez implementacji
 NIŻSZE limity krajowe NADAL obowiązują (art. 80 ust. 2–3) — polski limit B2B 15 000 zł pozostaje,
   dopóki ustawodawca go nie zmieni

@@ -60,6 +60,10 @@ OKRESY TRWANIA (art. 43 KK):
     → 1–10 lat
   Zakazy pkt 2–2b i zakaz prowadzenia pojazdów (pkt 3):
     → 1–15 lat
+    ⛔ zakaz prowadzenia pojazdów: co najmniej 3 lata przy nietrzeźwości, środku odurzającym lub ucieczce
+      (art. 42 § 2), a w wypadkach z art. 42 § 3–4 DOŻYWOTNIO
+    ⛔ zakazy z art. 41 § 1a (małoletni): także dożywotnio; przy ponownym skazaniu w warunkach
+      § 1a lub 1aa — dożywotnio obligatoryjnie (§ 1b)
   Zakaz wstępu na imprezy masowe (pkt 2c):
     → 2–6 lat
 
@@ -191,6 +195,8 @@ TERMINY — z mocy prawa (automatycznie, bez wniosku):
 
   KARA Z WARUNKOWYM ZAWIESZENIEM (art. 76 § 1):
   → Jeśli nie zarządzono wykonania: 1 rok od zakończenia okresu próby (art. 76 § 1 KK)
+  → ⛔ nie przed wykonaniem, darowaniem albo przedawnieniem wykonania orzeczonej grzywny, środka karnego,
+    przepadku lub środka kompensacyjnego ani przed wykonaniem środka zabezpieczającego (art. 76 § 2 KK)
   ⚠️ CZĘSTY BŁĄD: nie po zakończeniu próby, lecz rok PO jej zakończeniu!
 
   WARUNKOWE UMORZENIE (art. 66–68 KK; art. 14 ustawy o KRK):

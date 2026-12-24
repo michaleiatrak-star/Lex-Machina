@@ -220,12 +220,19 @@ art. 187 § 2 KC (zm. 2026/184): zabytek / materiał archiwalny → SKARB
 | Ruchomość, DOBRA WIARA | 3 lata (art. 174 KC) |
 | Ruchomość, ZŁA WIARA | zasiedzenie NIEMOŻLIWE (art. 174 § 1); dobra wiara potrzebna przez CAŁE 3 lata („chyba że posiada w złej wierze”), nie tylko w chwili objęcia; wyłączone rzeczy z krajowego rejestru utraconych dóbr kultury (§ 2) |
 
+**Posiadanie sprzed 1.10.1990 (Dz.U. 1990 nr 55 poz. 321, art. 9–10):** do zasiedzenia będącego w toku
+w tym dniu stosuje się nowe przepisy (terminy 20/30 lat); jeżeli wcześniej zasiedzenie było wyłączone
+(np. nieruchomość państwowa), biegnie dopiero od 1.10.1990, a termin skraca się o czas wcześniejszego
+posiadania, najwyżej o POŁOWĘ. Zasiedzenie zakończone przed tą datą — brzmienie historyczne KC.
+
 ### 9. Dobra wiara vs zła wiara — kryterium oceny
 
 ```
 □ DOBRA WIARA: posiadacz ma OBIEKTYWNIE USPRAWIEDLIWIONE przekonanie,
   że przysługuje mu prawo własności (np. kupił nieruchomość w
-  przeświadczeniu, że transakcja była ważna, mimo wady prawnej)
+  przeświadczeniu, że transakcja była ważna, mimo wady prawnej); objęcie
+  na podstawie umowy BEZ AKTU NOTARIALNEGO — co do zasady ZŁA wiara, czyli
+  30 lat (SN, II CSK 95/12, 26.09.2012)
 □ ZŁA WIARA: posiadacz WIE (lub przy dołożeniu należytej staranności
   powinien wiedzieć), że nieruchomość do niego nie należy
 □ MOMENT OCENY (NIERUCHOMOŚCI; ruchomości — sekcja 8): dobra/zła wiara ocenia się na CHWILĘ OBJĘCIA
@@ -283,7 +290,8 @@ jednostkę uchyloną jako obowiązującą — błąd.
 - Ograniczenia nabycia nieruchomości rolnych: ustawa o kształtowaniu ustroju rolnego — brzmienie i stan
   prawny z ELI, nie z tego modułu.
 - Zasiedzenie następuje z mocy prawa w dniu upływu terminu: przy terminie, który upłynął, gdy § 3 obowiązywał,
-  stosuj brzmienie historyczne KC z ELI na tę datę (W-1, W-4 METODYKA-MODULY-DR).
+  stosuj brzmienie historyczne KC z ELI na tę datę (W-1, W-4 METODYKA-MODULY-DR); § 3 obejmuje tylko
+  zasiedzenie, które skończyłoby się nie wcześniej niż 30.04.2019 (art. 14 ustawy Dz.U. 2016 poz. 585).
 
 ### 13. Współwłasność — pułapka praktyczna
 
@@ -303,8 +311,10 @@ do zasiedzenia jego udziału przez drugiego.
   złożyć KAŻDY ZAINTERESOWANY; bez wskazania innych zainteresowanych —
   orzeczenie dopiero po OGŁOSZENIU (art. 609 § 2)
 □ Po prawomocnym postanowieniu — ODRĘBNY wniosek do KSIĘGI WIECZYSTEJ
-  o wykreślenie dotychczasowego wpisu własności i innych obciążeń
-  (hipotek), oraz wpisanie nowego właściciela
+  o wpis nowego właściciela. Zasiedzenie NIE wygasza hipoteki ani innych
+  ograniczonych praw rzeczowych — obciążeń nie wykreśla się na podstawie
+  samego postanowienia o zasiedzeniu (hipotekę wpisaną po dacie zasiedzenia
+  przeciw poprzedniemu właścicielowi oceń osobno — art. 10 u.k.w.h.)
 □ Warto sprawdzić RÓWNIEŻ z przeciwnej strony: czy wobec NALEŻĄCEJ do
   klienta nieruchomości NIE BIEGNIE aktualnie zasiedzenie na rzecz innej
   osoby — bierność właściciela przez wiele lat może działać na jego
@@ -324,7 +334,9 @@ do zasiedzenia jego udziału przez drugiego.
   próg 30 lat, gdy poprzednik był w złej wierze (sekcja 10)
 □ Czy przedmiotem jest NIERUCHOMOŚĆ ROLNA — art. 172 § 3 KC uchylony od
   5.10.2023 (Dz.U. 2023 poz. 1933); wymóg „rolnik indywidualny / 300 ha”
-  tylko dla terminu, który upłynął przed tą datą (sekcja 12); posiadacz
+  tylko dla terminu, który upłynął od 30.04.2019 do 4.10.2023 (§ 3 dodany
+  od 30.04.2016 nie działał, gdy zasiedzenie kończyło się w ciągu 3 lat —
+  art. 14 ustawy Dz.U. 2016 poz. 585; sekcja 12); posiadacz
   inny niż rolnik indywidualny w dniu 5.10.2023 — art. 10 tej ustawy
   (KOREKTA 2026-12-16: było „sprawdź czy wnioskodawca jest rolnikiem
   indywidualnym i czy nie przekracza limitu 300 ha łącznie”)

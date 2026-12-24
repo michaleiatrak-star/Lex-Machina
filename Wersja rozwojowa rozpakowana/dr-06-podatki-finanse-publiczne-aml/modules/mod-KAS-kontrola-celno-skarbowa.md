@@ -61,7 +61,7 @@ Kontrola podatkowa (US) i kontrola celno-skarbowa (UCS/KAS), uprawnienia funkcjo
 | Podstawa | Op dział VI (art. 281–292a) | Ustawa o KAS |
 | Wszczęcie | Zawiadomienie (co do zasady) | Upoważnienie (bez obowiązku wcześniejszego zawiadomienia) |
 | Wynik | Protokół kontroli | Wynik kontroli celno-skarbowej |
-| Po doręczeniu | zastrzeżenia do protokołu w 14 dni (art. 291 § 1 Op); korekta deklaracji po zakończeniu kontroli dopuszczalna (art. 81b § 1 pkt 2 lit. a Op) | deklaracja lub korekta w 14 dni od doręczenia wyniku, przy zgodzie z ustaleniami w całości albo w części (art. 82 ust. 3 UKAS); złożona później, przed postanowieniem o przekształceniu — bez skutków prawnych (art. 82 ust. 3 zd. 2); korekta cofająca ustalenia kontroli — bezskuteczna (art. 83 ust. 1c) |
+| Po doręczeniu | zastrzeżenia do protokołu w 14 dni (art. 291 § 1 Op); korekta deklaracji po zakończeniu kontroli dopuszczalna (art. 81b § 1 pkt 2 lit. a Op) | deklaracja lub korekta w 14 dni od doręczenia wyniku, przy zgodzie z ustaleniami w całości albo w części (art. 82 ust. 3 UKAS); złożona później, przed postanowieniem o przekształceniu — bez skutków prawnych (art. 82 ust. 3 zd. 2); korekta cofająca ustalenia kontroli — bezskuteczna (art. 83 ust. 1c; wyjątki po zakończeniu kontroli zawiadomieniem o uwzględnieniu: orzeczenie wpływające na ustalenia, orzeczenie TK, uniknięcie podwójnego opodatkowania — ust. 1d) |
 | Skutek braku korekty | Postępowanie podatkowe (wszczęcie) | Przekształcenie kontroli w postępowanie podatkowe postanowieniem bez zażalenia (art. 83 ust. 1 i 3 UKAS), dalej decyzja naczelnika UCS (art. 83 ust. 4) |
 | Odwołanie | Do DIAS w 14 dniach | Do DIAS w 14 dniach |
 
@@ -124,9 +124,12 @@ nieobecny, kluczowy element proceduralny)
   4) TERMIN przekształcenia: art. 83 UKAS (t.j. 2026/1492) NIE
      zawiera terminu 6 miesięcy, ale termin wynika z odesłania: art. 94
      ust. 1 pkt 1 UKAS nakazuje odpowiednio stosować art. 165b Ordynacji
-     podatkowej. NSA 3.03.2022, I FSK 1264/21: przekształcenie najpóźniej
-     6 miesięcy od zakończenia kontroli celno-skarbowej [potwierdzone
-     wtórnie: rachunkowosc.com.pl, 2026-12-23; CBOSA niedostępna]
+     podatkowej. NSA 3.03.2022, I FSK 1264/21 (pkt 5.7): przekształcenie
+     najpóźniej 6 miesięcy od zakończenia kontroli celno-skarbowej, ale
+     termin NIE jest bezwzględny — po jego upływie możliwe w wypadkach
+     z art. 165b § 3 Op (ponowna korekta nieuwzględniająca nieprawidłowości;
+     informacje od organów podatkowych lub innych organów uzasadniające
+     wszczęcie) [pełny tekst: anylawyer.com, 2026-12-24]
   5) PRZEKSZTAŁCENIE NASTĘPUJE Z DNIEM doręczenia POSTANOWIENIA o
      przekształceniu — NA TO postanowienie RÓWNIEŻ NIE SŁUŻY
      zażalenie
@@ -164,13 +167,14 @@ Prawo wstępu do pomieszczeń i obiektów kontrolowanego
 Żądanie okazania dokumentów, ksiąg i ewidencji
 Dostęp do JPK (struktur plików kontrolnych) w formacie elektronicznym
 Przesłuchanie stron, świadków, biegłych
-PRZESZUKANIE LOKALI (art. 77 UKAS):
+PRZESZUKANIE LOKALI MIESZKALNYCH (art. 77 UKAS; inne lokale, pomieszczenia
+i rzeczy — art. 64 ust. 1 pkt 6 UKAS, art. 77 zgody prokuratora tam nie wymaga):
   → po zgodzie właściwego prokuratora rejonowego (postanowienie okazuje się
     kontrolowanemu); KPK o przeszukaniu (Policja) stosuje się odpowiednio
   → w przypadkach niecierpiących zwłoki — bez uprzedniej zgody, z następczym
     zatwierdzeniem przez prokuratora rejonowego (ust. 2–3); odmowa
     zatwierdzenia → zebrane materiały nie są dowodem (ust. 5)
-BLOKADA RACHUNKU (STIR — art. 119zv–119zb Op):
+BLOKADA RACHUNKU (STIR — art. 119zv–119zzb Op):
   → żądanie Szefa KAS do 72 godzin (art. 119zv § 1 Op) — przy ryzyku
     wykorzystania rachunku do wyłudzeń skarbowych (nie tylko VAT)
   → przedłużenie postanowieniem Szefa KAS do 3 miesięcy (art. 119zw § 1),

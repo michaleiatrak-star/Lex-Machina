@@ -33,7 +33,10 @@ a) bez wymaganego pozwolenia na budowę, LUB
 b) bez wymaganego zgłoszenia, LUB
 c) pomimo wniesionego sprzeciwu
 → Prawo budowlane: isap.sejm.gov.pl → budowa obiektu lub jego części: art. 48 i nast. PrBud;
-  inne roboty budowlane: art. 50–51 PrBud; gdy od zakończenia budowy minęło co najmniej 20 lat:
+  inne roboty budowlane: art. 50–51 PrBud, a gdy od zakończenia tych robót minęło co najmniej 10 lat —
+  art. 50 ust. 6: tylko kontrola zagrożenia dla życia lub zdrowia ludzi (art. 51 ust. 1 pkt 1 lub 2), a przy
+  istotnym odstąpieniu od pozwolenia lub projektu odpowiednio art. 49f–49i;
+  gdy od zakończenia budowy minęło co najmniej 20 lat:
   uproszczone postępowanie legalizacyjne (art. 49f i nast. PrBud)
 ⚠️ Patrz też BAS-W09 (prawo-polskie-v2/krajowe/shared/ORKA-BAS-VIII-X-KADENCJA.md) — abolicja budowlana 2023,
   brak przedawnienia samowoli
@@ -94,7 +97,8 @@ SAMOWOLA BUDOWLANA — wykładnia ministerialna + orzecznicza:
   a) bez wymaganego pozwolenia na budowę, LUB
   b) bez wymaganego zgłoszenia (gdy wymagane), LUB
   c) pomimo sprzeciwu wniesionego przez organ
-  → Procedura legalizacyjna: art. 48 i nast. (obiekt lub jego część), art. 50–51 (inne roboty),
+  → Procedura legalizacyjna: art. 48 i nast. (obiekt lub jego część), art. 50–51 (inne roboty;
+    zakończone co najmniej 10 lat temu — art. 50 ust. 6),
     art. 49f i nast. Prawa budowlanego (budowa zakończona co najmniej 20 lat temu)
 ```
 

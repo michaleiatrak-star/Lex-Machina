@@ -23,8 +23,9 @@ source_policy: "RZĄD 1 only"
 
 ## 2. Kogo dotyczy
 
-- Jednostki składowe grup, których skonsolidowany przychód wynosił co najmniej 750 000 000 euro w co najmniej 2 z 4 lat poprzedzających (art. 4 ust. 1–2); zasady ustalania progu (art. 4 ust. 3); lokalizacja jednostki i stałego zakładu (art. 7–9). Poza ustawą są jednostki wyłączone, m.in. rządowe, nienastawione na zysk, fundusze emerytalne i część funduszy inwestycyjnych (art. 5). Grupa krajowa podlega tylko krajowemu podatkowi wyrównawczemu (art. 6 ust. 1) i nie oblicza go za pierwsze 5 lat (art. 129 ust. 3).
+- Jednostki składowe grup, których skonsolidowany przychód wynosił co najmniej 750 000 000 euro w co najmniej 2 z 4 lat poprzedzających (art. 4 ust. 1–2); zasady ustalania progu (art. 4 ust. 3); lokalizacja jednostki i stałego zakładu (art. 7–9). Poza ustawą są jednostki wyłączone, m.in. rządowe, nienastawione na zysk, fundusze emerytalne i część funduszy inwestycyjnych (art. 5). Grupa krajowa podlega tylko krajowemu podatkowi wyrównawczemu (art. 6 ust. 1) i nie oblicza go za pierwsze 5 lat (art. 129 ust. 3). Grupa międzynarodowa w początkowym okresie działalności (najwyżej 6 jurysdykcji i do 50 000 000 euro rzeczowych aktywów trwałych poza jurysdykcją o najwyższej ich wartości — art. 128 ust. 1) nie oblicza za pierwsze 5 lat podatku krajowego i od niedostatecznie opodatkowanych zysków (art. 129 ust. 1), z wyjątkiem podatku krajowego, gdy jednostka dominująca stosuje kwalifikowaną zasadę włączenia dochodu (ust. 2). Początek biegu 5 lat dla grup objętych regułami już od 2024 r. — art. 160.
 - Minimalna stawka podatkowa 15% (definicja w art. 2).
+- Rok podatkowy inny niż kalendarzowy, rozpoczęty przed 1.01.2025 i kończący się po 31.12.2024: ustawę stosuje się dopiero od pierwszego roku rozpoczynającego się po 1.01.2025, chyba że dokonano wyboru z art. 154 ust. 1 (art. 159).
 
 ## 3. Mapa działów
 

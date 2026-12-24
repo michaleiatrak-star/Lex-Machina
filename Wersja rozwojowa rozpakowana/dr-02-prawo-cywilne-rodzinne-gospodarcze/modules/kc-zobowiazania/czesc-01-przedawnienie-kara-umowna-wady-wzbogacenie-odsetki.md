@@ -68,7 +68,7 @@ ODSZKODOWANIE PONAD KARĘ: niedopuszczalne, chyba że strony tak postanowiły (a
 | Wada | Art. KC | Skutek | Termin uprawnienia |
 |---|---|---|---|
 | Brak świadomości lub swobody | art. 82 | Bezwzględna nieważność | Brak — nieważne z mocy prawa |
-| Pozorność | art. 83 | Bezwzględna nieważność | Brak — nieważne z mocy prawa |
+| Pozorność | art. 83 | Bezwzględna nieważność; czynność UKRYTĄ ocenia się według jej właściwości (§ 1 zd. 2) | Brak — nieważne z mocy prawa; nie szkodzi osobie trzeciej, która w dobrej wierze nabyła prawo czynnością odpłatną (§ 2) |
 | Błąd co do treści | art. 84 | Wzruszalność — błąd istotny (§ 2), a przy oświadczeniu złożonym innej osobie: przez nią wywołany, znany jej lub łatwy do zauważenia (nie dotyczy czynności nieodpłatnej) | 1 rok od wykrycia (art. 88 § 2); oświadczenie na piśmie (art. 88 § 1) |
 | Podstęp | art. 86 | Wzruszalność | 1 rok od wykrycia błędu (art. 88 § 2); oświadczenie na piśmie (art. 88 § 1) |
 | Groźba | art. 87 | Wzruszalność | 1 rok od ustania obawy (art. 88 § 2); oświadczenie na piśmie (art. 88 § 1) |

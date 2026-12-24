@@ -215,11 +215,14 @@ zgodnie z METODOLOGIĄ już zastosowaną przy Dziale VII/VIII rozdz. 3
 ścieżkę dotarcia zamiast pełnego opracowania NA zapas (ZASADA lazy
 loading):
 
-□ Art. 108c-108g (Rozdział 1a — mechanizm PODZIELONEJ płatności,
-  dalsza część) — KONTYNUACJA regulacji MPP z art. 108a-108b (JUŻ
-  opracowanych we WCZEŚNIEJSZYCH iteracjach) — DOTYCZY szczegółów
-  technicznych rachunku VAT PRZY MPP, mniejszy PRIORYTET praktyczny
-  niż już OPRACOWANE mechanizmy podstawowe
+□ Art. 108c-108f (Rozdział 1a — mechanizm PODZIELONEJ płatności,
+  dalsza część) — KONTYNUACJA regulacji MPP z art. 108a-108b, m.in.
+  wyłączenie sankcji z art. 112b-112c przy zapłacie w MPP (art. 108c)
+  i obowiązek posiadania rachunku rozliczeniowego (art. 108e)
+□ ⭐⭐ Art. 108g (ODRĘBNY rozdział 1b) — czynny podatnik płacący innemu
+  czynnemu podatnikowi za faktury z KSeF musi podać w płatności numer
+  KSeF faktury albo identyfikator zbiorczy; stosuje się do płatności
+  OD 1.01.2027 (ustawa zm. 2025/1203)
 
 □ Art. 92 (Dział IX rozdz. 2) — tylko upoważnienia do rozporządzeń
   (zwrot podatku naliczonego jednostce nabywającej; ograniczenia

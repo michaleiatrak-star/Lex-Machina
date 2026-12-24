@@ -25,7 +25,7 @@ ust. 1 KSCU**, bo to opłata sądowa, nie komornicza.
 | zasada | **10 %** wartości wyegzekwowanego świadczenia, **od dłużnika** | art. 27 ust. 1 |
 | ⛔ dłużnik wpłaca komornikowi w **terminie miesiąca** od doręczenia zawiadomienia o wszczęciu egzekucji | **3 %** od kwoty wpłaconej w ten sposób | art. 27 ust. 2 |
 | kwota wpłacona **wierzycielowi** przez dłużnika | **nie jest** świadczeniem wyegzekwowanym | art. 27 ust. 3 |
-| umorzenie na wniosek wierzyciela albo z art. 824 § 1 pkt 4 KPC | **5 %** pozostałego świadczenia — **obciąża wierzyciela**; obciąża **dłużnika**, jeżeli wierzyciel wykaże, że przyczyną było spełnienie świadczenia lub porozumienie **w terminie miesiąca**; po tym terminie dłużnika obciąża **10 %**. ⛔ **Świadczenia powtarzające się** (np. alimenty): 5 % obciąża **dłużnika**, nie wierzyciela (ust. 3) | art. 29 ust. 1 i 3 |
+| umorzenie na wniosek wierzyciela albo z art. 824 § 1 pkt 4 KPC | **5 %** pozostałego świadczenia — **obciąża wierzyciela**; obciąża **dłużnika**, jeżeli wierzyciel wykaże, że przyczyną było spełnienie świadczenia lub porozumienie **w terminie miesiąca**; po tym terminie dłużnika obciąża **10 %**. ⛔ **Świadczenia powtarzające się** (np. alimenty): 5 % obciąża **dłużnika**, nie wierzyciela (ust. 3). ⛔ Wierzyciela będącego **jednostką samorządu terytorialnego** opłata 5 % nie obciąża (ust. 6) | art. 29 ust. 1, 3 i 6 |
 | wniosek o umorzenie **przed** doręczeniem dłużnikowi zawiadomienia o wszczęciu | **100 zł** | art. 29 ust. 2 |
 | umorzenie z innych przyczyn (m.in. bezskuteczność) | **150 zł** od wierzyciela, pomniejszone o opłaty ściągnięte od dłużnika | art. 29 ust. 4 |
 | ⛔ **oczywiście niecelowe wszczęcie** egzekucji albo wskazanie osoby **niebędącej dłużnikiem** | **10 % od WIERZYCIELA**; opłatę pobraną od dłużnika komornik zwraca | art. 30 |
@@ -45,6 +45,7 @@ egzekucyjnego**. Ten warunek czasowy jest pomijany najczęściej.
 | dłużnik zapłacił w trybie art. 27 ust. 2 | minimum **150 zł** | art. 28 ust. 1 |
 | egzekucja wyłącznie z wierzytelności, rachunku bankowego, wynagrodzenia lub świadczeń z zabezpieczenia społecznego, albo wpłata po terminie miesiąca | minimum **200 zł** | art. 28 ust. 2 |
 | inny sposób wyegzekwowania | minimum **300 zł** | art. 28 ust. 3 |
+| umorzenie z art. 29 ust. 1 | minimum **200 zł** | art. 28 ust. 4 |
 | obniżenie opłaty na wniosek dłużnika (albo wierzyciela w wypadkach art. 29/30) | nie niżej niż **1/3** opłaty należnej i nie niżej niż **200 zł**; wniosek w **7 dni** od doręczenia postanowienia; **wniosek, zażalenie i skarga nie podlegają opłacie sądowej** | art. 48 |
 
 ### Opłaty stałe — świadczenia niepieniężne i pozostałe czynności

@@ -42,7 +42,7 @@ GENEZA I PODSTAWA: NOWY Rozdział 6c ustawy O rachunkowości —
      terminy RAPORTOWANIA o 2 LATA dla jednostek, które jeszcze nie raportowały
   3) Ustawa Z 27.02.2026 r. (Dz.U. 2026 poz. 333, W życie OD 14.03.2026
      r.) — CZĘŚCIOWE wdrożenie pakietu OMNIBUS I (dyrektywa UE
-     2026/470 z 26.02.2026 r.) — DALSZE ZAWĘŻENIE kręgu podmiotów
+     2026/470 z 24.02.2026 r.) — DALSZE ZAWĘŻENIE kręgu podmiotów
      objętych OBOWIĄZKIEM, WYŻSZE progi, DODATKOWE zwolnienia
 
 ⭐⭐⭐ HARMONOGRAM OBOWIĄZKU RAPORTOWANIA (stan PO ustawie stop-the-
@@ -93,7 +93,10 @@ ATESTACJA: sprawozdawczość ZR PODLEGA obowiązkowej ATESTACJI przez
   sporządzenia sprawozdawczości ZR grupy KAPITAŁOWEJ po łącznym spełnieniu
   WŁASNYCH warunków art. 63z (nie tych z art. 56): ujęcie grupy w
   sprawozdawczości ZR jednostki wyższego szczebla oraz ujawnienie zwolnienia,
-  danych tej jednostki i adresu strony w sprawozdaniu z działalności
+  danych tej jednostki i adresu strony w sprawozdaniu z działalności.
+  Art. 63z dotyczy jednostki wyższego szczebla z EOG; gdy jest ona SPOZA EOG,
+  stosuje się art. 63za — dodatkowo kierownik jednostki dominującej składa jej
+  sprawozdawczość ZR w rejestrze sądowym w 12 MIESIĘCY od dnia bilansowego
 
 ⭐ POWIĄZANE DYREKTYWY DO ODRÓŻNIENIA: CSRD (sprawozdawczość) NIE
   jest TYM SAMYM co CSDDD (Corporate Sustainability DUE Diligence
@@ -173,9 +176,11 @@ RÓŻNICE KURSOWE Z WYCENY (art. 30 ust. 4): RÓŻNICE kursowe POWSTAŁE
 ✅ DOMKNIĘTE 2026-08-13 — dotąd zasygnalizowane JAKO "punkt startowy"
 w cross-referencjach sekcji 5 (sankcje), TERAZ opracowane.
 
-⚠️ ZASTRZEŻENIE STRUKTURALNE: TA odpowiedzialność NIE wynika Z SAMEJ
-ustawy o rachunkowości, LECZ z Kodeksu SPÓŁEK handlowych (KSH) — jest
-TO odrębna, RÓWNOLEGŁA warstwa odpowiedzialności OBOK sankcji
+⚠️ ZASTRZEŻENIE STRUKTURALNE: odpowiedzialność wobec spółki wynika
+ZARÓWNO z ustawy o rachunkowości (art. 4a ust. 2: kierownik jednostki i
+członkowie organu nadzoru odpowiadają SOLIDARNIE za szkodę z naruszenia
+obowiązku zapewnienia zgodności sprawozdań z ustawą), JAK I z Kodeksu SPÓŁEK
+handlowych (KSH), omówionego niżej — jest TO odrębna, RÓWNOLEGŁA warstwa odpowiedzialności OBOK sankcji
 karnych/karnoskarbowych Z sekcji 5 tego modułu.
 
 PODSTAWA PRAWNA — DWA RÓWNOLEGŁE PRZEPISY:

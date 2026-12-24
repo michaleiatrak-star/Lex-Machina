@@ -117,7 +117,7 @@ KOSZTY POMOCY PRAWNEJ Z URZĘDU:
 
 ### BAS-W30 — Dowód z dokumentu — moc dowodowa (KPC art. 243–250)
 ```
-Weryfikacja: KPC art. 243–2432 (Dz.U. 2026 poz. 468 t.j.)
+Weryfikacja: KPC art. 243–243² (Dz.U. 2026 poz. 468 t.j.)
 
 PODZIAŁ DOKUMENTÓW (KPC):
 
@@ -171,7 +171,7 @@ w sprawach przeciwko konsumentom — art. 31 §2):
   → Delikt (czyn niedozwolony): sąd miejsca ZDARZENIA (art. 35)
   → Roszczenia ze stosunku pracy: sąd ogólnie właściwy dla pozwanego albo sąd, w którego obszarze praca jest, była lub miała
     być wykonywana (art. 461 §1)
-  → Sprawa o alimenty, ustalenie ojcostwa: sąd miejsca zamieszkania POWODA (art. 32)
+  → Ustalenie pochodzenia dziecka i związane z tym roszczenia: sąd miejsca zamieszkania osoby UPRAWNIONEJ (art. 32)
 
 WŁAŚCIWOŚĆ WYŁĄCZNA (art. 38–42 KPC — niepodlegająca zmianie przez strony):
   → Nieruchomości: sąd miejsca POŁOŻENIA nieruchomości — tylko prawa rzeczowe, posiadanie i roszczenia z art. 224–228, 230
@@ -179,6 +179,9 @@ WŁAŚCIWOŚĆ WYŁĄCZNA (art. 38–42 KPC — niepodlegająca zmianie przez st
   → Powództwa z tytułu dziedziczenia, zachowku, zapisu, polecenia (postępowanie spadkowe — art. 628): sąd ostatniego MIEJSCA ZWYKŁEGO
     POBYTU spadkodawcy, a gdy nie da się go ustalić w Polsce — miejsca położenia
     majątku spadkowego lub jego części (art. 39)
+  → Stosunek członkostwa spółdzielni, spółki, stowarzyszenia: sąd ich SIEDZIBY (art. 40)
+  → Stosunek małżeństwa (np. rozwód): sąd OSTATNIEGO WSPÓLNEGO miejsca zamieszkania małżonków, jeżeli choć jedno nadal
+    w tym okręgu mieszka lub zwykle przebywa; inaczej — pozwanego, a w braku i tego — powoda (art. 41)
   → Sprawy o ubezwłasnowolnienie: sąd miejsca zamieszkania OSOBY (art. 544)
 
 KLAUZULA PROROGACYJNA (art. 46 KPC):
@@ -366,7 +369,8 @@ art. 480[3] KPC — tryb; ⛔ art. 503 KPC UCHYLONY):
           (art. 480[2] § 2 pkt 1-2 i 4 KPC)
   ⛔ ZARZUTY od nakazu NAKAZOWEGO: MIESIĄC przy doręczeniu na terytorium UE,
           w tym w Polsce (art. 480[2] § 2 pkt 3 KPC)
-  Charakter: TERMIN ZAWITY (wygaśnięcie prawa po upływie)
+  Charakter: termin USTAWOWY PROCESOWY — spóźniony sprzeciw podlega odrzuceniu, ale przy uchybieniu bez winy
+    można wnosić o PRZYWRÓCENIE TERMINU w ciągu tygodnia od ustania przyczyny, dołączając sprzeciw (art. 168–169 KPC)
   Skutek sprzeciwu: nakaz traci moc W CZĘŚCI ZASKARŻONEJ (art. 505 §2 KPC);
   w części niezaskarżonej staje się prawomocny
   → Sprawa toczy się dalej jako zwykłe postępowanie procesowe
@@ -381,8 +385,10 @@ NAKAZ ZAPŁATY W POSTĘPOWANIU NAKAZOWYM (art. 485 KPC):
   3/4 opłaty od pozwu (art. 19 ust. 4 KSCU), od konsumenta najwyżej 750 zł
   Skutek: nakaz nie traci mocy z chwilą wniesienia zarzutów (inaczej niż przy sprzeciwie); sąd wyrokiem utrzymuje go w mocy
   w całości lub części albo UCHYLA i orzeka o żądaniu pozwu (art. 493 §4 KPC)
+  ⛔ Z chwilą wydania nakaz jest TYTUŁEM ZABEZPIECZENIA wykonalnym bez klauzuli (art. 492 § 1 KPC) — same zarzuty
+  nie chronią przed zajęciem; pozwany może wnosić o ograniczenie zabezpieczenia (§ 2)
 
-NAKAZ ZAPŁATY W EPU (e-Sąd, art. 50528 KPC):
+NAKAZ ZAPŁATY W EPU (e-Sąd, art. 505²⁸ KPC):
   Elektroniczne Postępowanie Upominawcze — wyłącznie roszczenia pieniężne
   Wyłączenia: roszczenie inne niż pieniężne; roszczenie wymagalne dawniej niż 3 lata przed wniesieniem pozwu (art. 505²⁹ᵃ);
   doręczenie nakazu poza granicami kraju

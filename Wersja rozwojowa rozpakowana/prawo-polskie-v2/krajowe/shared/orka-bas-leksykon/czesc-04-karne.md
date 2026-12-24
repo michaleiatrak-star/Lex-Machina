@@ -30,7 +30,8 @@ Przepisy KK: art. 256 § 1 (publiczne propagowanie ustroju totalitarnego lub naw
   na tle różnic narodowościowych, etnicznych, rasowych, wyznaniowych albo ze względu na bezwyznaniowość),
   § 1a (propagowanie ideologii), § 2 (m.in. wytwarzanie, posiadanie, przesyłanie treści lub symboli
   w celu rozpowszechniania); art. 257 (publiczne znieważenie grupy ALBO poszczególnej osoby z tych powodów,
-  także naruszenie nietykalności); art. 119 (przemoc lub groźba z tych powodów)
+  także naruszenie nietykalności); art. 119 (przemoc lub groźba z tych powodów, a także z powodu
+  przynależności politycznej)
 ⚠️ Ustawa z 6.03.2025 r. rozszerzająca art. 53, 119, 256 i 257 KK o niepełnosprawność, wiek,
   płeć i orientację seksualną NIE weszła w życie — wyrok TK z 30.09.2025 r., Kp 3/25
   (niezgodność z Konstytucją)
@@ -44,11 +45,11 @@ Weryfikacja: KK + KP (weryfikuj aktualne brzmienia w ELI (RZĄD 1))
 Status: Mobbing SENSU STRICTO nie jest przestępstwem KK — odpowiedzialność wyłącznie
 pracownicza (KP art. 94³) i cywilna (KC).
 Ale mobbingowe zachowania mogą JEDNOCZEŚNIE wyczerpywać znamiona:
-  → art. 190 KK (groźba karalna)
+  → art. 190 KK (groźba karalna; ściganie na wniosek pokrzywdzonego)
   → art. 190a KK (uporczywe nękanie; ściganie § 1 i 2 na wniosek pokrzywdzonego)
   → art. 191 KK (zmuszanie)
-  → art. 216 KK (zniewaga)
-  → art. 217 KK (naruszenie nietykalności cielesnej)
+  → art. 216 KK (zniewaga; ściganie z oskarżenia prywatnego)
+  → art. 217 KK (naruszenie nietykalności cielesnej; ściganie z oskarżenia prywatnego)
   → art. 218 § 1a KK (złośliwe lub uporczywe naruszanie praw pracownika)
 Reguła: Jeden czyn mobbingowy może prowadzić do odpowiedzialności zarówno
 z KP jak i z KK — zbieg odpowiedzialności dopuszczalny.

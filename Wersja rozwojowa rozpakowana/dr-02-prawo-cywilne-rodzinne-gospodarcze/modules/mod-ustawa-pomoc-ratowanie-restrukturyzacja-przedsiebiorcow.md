@@ -129,7 +129,9 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
   decyzji ministra — 30 dni od doręczenia (art. 21 ust. 1), ale na odrzucenie
   wniosku za braki tylko 7 dni (art. 20 ust. 3-4); w 4 miesiące od zatwierdzenia
   przez KE, a w sytuacji z art. 11 ust. 2 od udzielenia pomocy, plan
-  restrukturyzacji lub likwidacji albo oświadczenie o spłacie (art. 24).
+  restrukturyzacji lub likwidacji albo oświadczenie o spłacie (art. 24); MŚP
+  ubiegający się o tymczasowe wsparcie — uproszczony plan restrukturyzacji
+  (art. 24 ust. 2 pkt 1 lit. a).
 ```
 
 ---
@@ -214,8 +216,8 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
 ```
 ⭐⭐⭐ ART. 50 — uchyla ART. 139a Prawa restrukturyzacyjnego (⭐⭐⭐ to
   JEST łącznik formalny z `mod-PrRestr-dzial-V-pomoc-publiczna.md` —
-  materia dawnego art. 139a PrRestr [pomoc publiczna udzielana W TRAKCIE
-  postępowania restrukturyzacyjnego, poza reżimem wierzycielskim] została
+  materia dawnego art. 139a PrRestr [pomoc publiczna na restrukturyzację oraz — PRZED wszczęciem
+  postępowania restrukturyzacyjnego — na ratowanie i tymczasowe wsparcie] została
   PRZENIESIONA do TEJ ustawy jako odrębny, kompletny akt sektorowy)
 
 ⭐ ART. 51 — przepisy EPIZODYCZNE związane z COVID-19 (rozszerzenie

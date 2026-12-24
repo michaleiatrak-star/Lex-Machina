@@ -76,7 +76,7 @@ Pułapka praktyczna: termin zawity + wątpliwość co do statusu operatora → n
 | Przepis | Kwalifikator | Pułapki |
 |---|---|---|
 | UDP art. 16a ust. 1 | Polskiej Wytwórni Papierów Wartościowych S.A. („wytwórca wyłączny”) powierza się prawo wyłączne z art. 17 dla niektórych dokumentów z art. 5 ust. 2 — ze względu na bezpieczeństwo państwa i porządek publiczny | dodany ustawą z 4.12.2025 (Dz.U. 2025 poz. 1881), w życie od 31.12.2025 — nie jest już projektem |
-| UDP art. 16a ust. 2 | wykaz dokumentów objętych prawem wyłącznym — rozporządzenie Rady Ministrów | sprawdź aktualne rozporządzenie w ELI |
+| UDP art. 16a ust. 2 | wykaz dokumentów objętych prawem wyłącznym — rozporządzenie Rady Ministrów | rozporządzenie z 13.07.2026 (Dz.U. 2026 poz. 957, w mocy od 1.08.2026): m.in. dowód osobisty, paszport, dokumenty cudzoziemców, prawo jazdy, dowód rejestracyjny (§ 2) — zmiany sprawdź w ELI |
 | UDP art. 17 ust. 1 | prawo wyłączne: wytwarzanie blankietów dokumentów z art. 5 ust. 2 pkt 16, 17, 19 i 32 lit. a–e, g, h, m oraz z rozporządzenia; może obejmować indywidualizację i personalizację w procesie wytwarzania | ust. 2–3: certyfikat ISO 14298, świadectwo bezpieczeństwa przemysłowego („tajne”); ust. 4–5: odpłatnie, cena w umowie z emitentem; ust. 6: niektóre dokumenty z pkt 32 może wytwarzać ABW |
 | UDP art. 18 | dokumenty z art. 5 ust. 3 i 4 — wytwórca wyłączny **albo** inne podmioty spełniające wymogi bezpieczeństwa | tu brak wyłączności |
 

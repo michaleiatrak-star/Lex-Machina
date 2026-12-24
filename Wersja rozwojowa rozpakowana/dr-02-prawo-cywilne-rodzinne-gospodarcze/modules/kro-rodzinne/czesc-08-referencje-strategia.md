@@ -106,7 +106,7 @@ Wynik pracy modułu:
 
 1. Zakwestionuj trwałość rozkładu pożycia jeśli możliwe.
 2. Wniosek o zaniechanie orzekania o winie (jeśli obu stronom zależy na szybkim rozwodzie bez kosztów).
-3. Zgłoś wniosek o OZSS (Opiniodawczy Zespół Specjalistów Sądowych) jeśli sporna jest kwestia władzy rodzicielskiej lub kontaktów — zob. sekcję "OPINIA OZSS — ROZSZERZONE".
+3. Zgłoś wniosek o OZSS (opiniodawczy zespół sądowych specjalistów, art. 290¹ KPC) jeśli sporna jest kwestia władzy rodzicielskiej lub kontaktów — zob. sekcję "OPINIA OZSS — ROZSZERZONE".
 4. Rozważ wniosek o skierowanie do mediacji (art. 445² KPC; art. 436 § 1 KPC tylko przy widokach na utrzymanie małżeństwa) — zwłaszcza gdy spór dotyczy głównie kwestii majątkowych/opiekuńczych, a nie samego faktu rozstania — zob. sekcję "MEDIACJA W SPRAWACH ROZWODOWYCH".
 5. Przy świadkach strony przeciwnej: wywołaj `shared/MOD-ATAK-NA-SWIADKA.md` (SW-DETECT → profil → wektory ataku) i sekcję "ŚWIADKOWIE W SPRAWACH ROZWODOWYCH" tego modułu dla specyfiki dziedzinowej.
 
@@ -117,7 +117,7 @@ Wynik pracy modułu:
 | Brak dowodów winy | Twierdzenia nieudowodnione | Dokumenty, świadkowie, e-maile, nagrania |
 | Negatywna opinia OZSS | Biegły niekorzystny dla strony | Wniosek o uzupełnienie / inny biegły — zob. "OPINIA OZSS — ROZSZERZONE" |
 | Przewlekłość | Sprawy rodzinne trwają długo | Wniosek o zabezpieczenie na czas trwania (alimenty: art. 753 KPC; piecza i kontakty: art. 755 § 1 pkt 4 KPC); rozważ mediację dla kwestii ugodowych |
-| Ukrycie majątku przez dru. stronę | Zaniżenie majątku wspólnego | Zobowiązanie do złożenia dokumentów (art. 248 KPC), informacje z ZUS/US i banków; wyjawienie majątku (art. 913 KPC) dopiero w egzekucji |
+| Ukrycie majątku przez dru. stronę | Zaniżenie majątku wspólnego | Zobowiązanie do złożenia dokumentów (art. 248 KPC), informacje z ZUS/US i banków; wyjawienie majątku (art. 913 KPC) dopiero po uzyskaniu tytułu — w egzekucji, a na warunkach § 2 także przed jej wszczęciem |
 | Upływ terminu na zaprzeczenie ojcostwa | Termin zawity — niemożność przywrócenia | Prokurator (art. 86 KRO) jako ścieżka pomocnicza |
 | Stronniczy/niewiarygodny świadek strony przeciwnej | Świadek rodzinny/bliski, wiedza "ze słyszenia" | `shared/MOD-ATAK-NA-SWIADKA.md` (SW-A1/SW-A3) + sekcja ŚWIADKOWIE (S1-S4) tego modułu; formuła zarzutu wg art. 233 §1 KPC (S2) |
 | Podejrzenie fałszywych zeznań świadka | Zeznanie sprzeczne z dowodami | Rozważ S3 — metodyczne podważenie wiarygodności (S2) często skuteczniejsze procesowo niż zawiadomienie z art. 233 KK |

@@ -61,7 +61,10 @@ TERMIN I DEKLARACJA (art. 106):
   □ WNT: deklaracja uproszczona AKC-U/S w 14 DNI, zapłata w 30 DNI od
     powstania obowiązku podatkowego — ⭐⭐ obie NIE PÓŹNIEJ NIŻ W DNIU
     REJESTRACJI samochodu (ust. 2–3)
-  □ przeróbka i posiadanie (art. 100 ust. 1a): także 14 i 30 dni (ust. 3b–3c)
+  □ przeróbka i posiadanie (art. 100 ust. 1a): także 14 i 30 dni (ust. 3b–3c),
+    ⭐⭐ ale przeróbka NIE PÓŹNIEJ NIŻ W DNIU złożenia zawiadomienia o zmianach
+    konstrukcyjnych, a przy wcześniejszej sprzedaży — w dniu sprzedaży; posiadanie
+    NIE PÓŹNIEJ NIŻ W DNIU rejestracji
   □ SPRZEDAŻ krajowa: deklaracja i zapłata MIESIĘCZNIE, do 25. dnia
     następnego miesiąca (ust. 1)
   □ IMPORT: w trybie zgłoszenia celnego
@@ -80,13 +83,16 @@ PODSTAWA OPODATKOWANIA PRZY POJAZDACH USZKODZONYCH: PRZY samochodzie
   (art. 110b): samochód przeznaczony do BADAŃ lub PRAC ROZWOJOWYCH, najwyżej
   18 MIESIĘCY od powstania obowiązku podatkowego, WPISANY do wykazu
   pojazdów; w 14 DNI po tym okresie — wywóz, demontaż albo zwrot
-  producentowi. Naruszenie warunków = obowiązek zapłaty. ⛔ Nie jest to
+  producentowi; dokumenty potwierdzające to przedstawia się naczelnikowi US w
+  30 DNI od upływu okresu (ust. 7), inaczej akcyzę trzeba zapłacić (ust. 8).
+  Naruszenie warunków = obowiązek zapłaty. ⛔ Nie jest to
   zwolnienie dla zwykłych jazd próbnych u dealera
 
 ZWROT AKCYZY (art. 107): przy DOSTAWIE wewnątrzwspólnotowej lub
   EKSPORCIE samochodu, OD którego akcyza ZOSTAŁA już ZAPŁACONA w
   Polsce — o ZWROT występuje do naczelnika US ten, kto NABYŁ PRAWO
-  rozporządzania samochodem niezarejestrowanym w kraju jak właściciel i
+  rozporządzania samochodem niezarejestrowanym w kraju (albo zarejestrowanym
+  czasowo w celu wywozu lub profesjonalnie do jazd testowych, ust. 1a) jak właściciel i
   dokonał dostawy lub eksportu, w ciągu ROKU, z dowodem ZAPŁATY akcyzy i
   dokumentami dostawy (ust. 3–4); brak zwrotu poniżej kwoty minimalnej
   (ust. 2) i przy ponownej rejestracji w kraju w ciągu roku (ust. 1b); od

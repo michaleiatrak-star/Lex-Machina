@@ -160,7 +160,7 @@ MIN. ZADOŚĆUCZYNIENIE — POTWIERDZONA OSTATECZNA KWOTA:
     PRACĘ (1-krotność; przy wielokrotnym naruszeniu 3-krotność — art. 18³d § 1–2 KP)
 
 OBOWIĄZEK REGULAMINU ANTYMOBBINGOWEGO: pracodawca zatrudniający ≥10
-  OSÓB (⚠️ POPRAWIONE 2026-08-08, FAZA 3E/ZASADA 14: poprzednia wersja
+  PRACOWNIKÓW (⚠️ POPRAWIONE 2026-08-08, FAZA 3E/ZASADA 14: poprzednia wersja
   podawała "≥9" — TO był próg z WCZEŚNIEJSZEGO PROJEKTU rządowego
   [Rada Ministrów, 17.02.2026] — PODCZAS prac legislacyjnych PRÓG
   ZMIENIONO na 10 w OSTATECZNEJ, PODPISANEJ ustawie z 19.06.2026 [art.
@@ -317,6 +317,9 @@ ODWRÓCONY CIĘŻAR DOWODU (art. 18³f § 1–2 KP, od 5.11.2026; zob. też art.
 
 ROSZCZENIA (art. 18³d KP, od 5.11.2026): zadośćuczynienie nie niższe niż minimalne
   wynagrodzenie (przy wielokrotnym naruszeniu — nie niższe niż jego trzykrotność) lub odszkodowanie
+  → naruszenia zakończone przed 5.11.2026: odszkodowanie nie niższe niż minimalne wynagrodzenie
+    (dawne brzmienie; nowe stosuje się do wielokrotnych naruszeń trwających po tej dacie — art. 3
+    ustawy Dz.U. 2026 poz. 1046)
 ```
 
 ---

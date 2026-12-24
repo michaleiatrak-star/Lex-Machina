@@ -52,7 +52,8 @@ BAS-119  Przedsiębiorca
 
 BAS-120  Powierzenie cudzoziemcowi nielegalnego wykonywania pracy
   Kierunek: ustawa z 20.03.2025 o warunkach dopuszczalności powierzania pracy cudzoziemcom (t.j. Dz.U. 2026
-  poz. 1603): definicja art. 2 pkt 2, grzywna 3000–50 000 zł art. 84 ust. 1; dla cudzoziemca bez ważnego
+  poz. 1603): definicja art. 2 pkt 2, grzywna 3000–50 000 zł art. 84 ust. 1,
+  nie mniej niż 3000 zł za jednego cudzoziemca (ust. 13); dla cudzoziemca bez ważnego
   dokumentu pobytowego dodatkowo ustawa o skutkach powierzania pracy (t.j. Dz.U. 2025 poz. 1567)
   web_search: "powierzenie pracy cudzoziemcowi nielegalna ustawa definicja sankcje 2025"
 
@@ -103,7 +104,9 @@ ZATARCIE SKAZANIA (art. 106–107 KK) — terminy z mocy prawa:
   pozbawienie w.  → 10 lat od wykonania (skrócenie do 5 lat na wniosek, kara ≤ 3 lat)
   dożywocie       → 10 lat od darowania (brak skrócenia!)
 
-  ⚠️ BLOKADA: środek karny niewykonany blokuje zatarcie (art. 107 §6 KK)
+  ⚠️ BLOKADA: niewykonany środek karny, przepadek, środek kompensacyjny (np. obowiązek naprawienia szkody)
+    lub środek zabezpieczający blokuje zatarcie (art. 107 §6 KK), a przy karze w zawieszeniu także
+    niewykonana grzywna (art. 76 §2 KK)
   ⚠️ BRAK ZATARCIA: art. 106a KK — kara pozbawienia wolności BEZ warunkowego zawieszenia za przestępstwo
     przeciwko wolności seksualnej i obyczajności, gdy pokrzywdzony miał mniej niż 15 lat
 

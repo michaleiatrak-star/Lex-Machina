@@ -67,7 +67,9 @@ FORMA: do dyrektora IZBY administracji skarbowej przez PUESC (art. 16
   ⭐ ODRĘBNE od samego NIEZAPŁACENIA akcyzy — sama LUKA rejestracyjna
   jest SAMODZIELNYM czynem ZABRONIONYM
   ⭐⭐ CZYNNY ŻAL (art. 16 KKS): zawiadomienie z ujawnieniem ISTOTNYCH
-  okoliczności czynu ORAZ niezwłoczna zaległa rejestracja — ⛔ BEZSKUTECZNY,
+  okoliczności czynu, w tym osób WSPÓŁDZIAŁAJĄCYCH (§ 1), ORAZ zapłata całej
+  uszczuplonej należności w terminie wyznaczonym przez organ (§ 2); zaległą
+  rejestrację i tak trzeba złożyć — ⛔ BEZSKUTECZNY,
   jeżeli organ ma już wyraźnie UDOKUMENTOWANĄ wiadomość o czynie albo
   rozpoczął czynność lub KONTROLĘ zmierzającą do jego ujawnienia (art. 16
   § 5 KKS)

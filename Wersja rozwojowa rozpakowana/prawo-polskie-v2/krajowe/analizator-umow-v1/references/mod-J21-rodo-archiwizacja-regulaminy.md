@@ -9,7 +9,8 @@
 > wynagradzania, regulamin ZFŚS, regulamin korzystania ze sprzętu służbowego/
 > poczty/Internetu, procedura zgłaszania naruszeń ochrony danych (J21.3).
 > Procedura zgłoszeń wewnętrznych sygnalistów (ustawa z 14.06.2024, Dz.U. 2024
-> poz. 928; od 50 osób, konsultacje 5–10 dni) → DR-15/mod-ustawa-sygnalisci.md.
+> poz. 928; od 50 osób, a w usługach finansowych, AML, bezpieczeństwie transportu
+> i ochronie środowiska bez progu — art. 23 ust. 3; konsultacje 5–10 dni) → DR-15/mod-ustawa-sygnalisci.md.
 >
 > **Status:** moduł NOWY — utworzony 2026-06-15, kontynuacja serii J20
 > (dokumenty założycielskie). ✅ VER online 2026-06-15.
@@ -135,8 +136,9 @@ dokładne brzmienie):
 stosuje się art. 14 z DODATKOWYMI elementami: KATEGORIE DANYCH (ust. 1 lit. d)
 oraz ŹRÓDŁO POCHODZENIA DANYCH i informacja, czy pochodzą ze źródeł publicznie
 dostępnych (ust. 2 lit. f). Terminy
-poinformowania osoby — odrębne dla art. 14 (zwykle 1 miesiąc — weryfikuj
-art. 14 ust. 3).
+poinformowania osoby — odrębne dla art. 14 ust. 3: najpóźniej w ciągu miesiąca,
+a gdy dane służą do kontaktu z osobą — najpóźniej przy pierwszej komunikacji; gdy mają być
+ujawnione innemu odbiorcy — najpóźniej przy pierwszym ujawnieniu.
 
 PUŁAPKI:
 □ polityka prywatności "kopiuj-wklej" z innej firmy — często nieaktualne
@@ -281,8 +283,8 @@ TERMINY (✅ VER eur-lex.europa.eu, RODO art. 33):
   zwłoki)
 □ wyjątek: jeśli naruszenie nie skutkuje ryzykiem dla praw/wolności osób —
   zgłoszenie do UODO NIE jest wymagane (ale UDOKUMENTUJ tę ocenę!)
-□ zawiadomienie osób (art. 34): jeśli naruszenie powoduje WYSOKIE ryzyko —
-  bez zbędnej zwłoki
+□ zawiadomienie osób (art. 34): jeśli naruszenie MOŻE POWODOWAĆ WYSOKIE ryzyko —
+  bez zbędnej zwłoki (wyjątki: art. 34 ust. 3, np. dane skutecznie zaszyfrowane)
 
 ELEMENTY PROCEDURY WEWNĘTRZNEJ:
 □ kto przyjmuje zgłoszenie wewnętrzne (pierwszy punkt kontaktu)
@@ -355,7 +357,8 @@ brzmienie po nowelizacji, część przepisów zmieniona z "na piśmie" na
   (pkt 10), chyba że wydano odrębny regulamin z art. 94³ᵃ KP — ten obowiązkowy już
   od 10 pracowników, uzgadniany z ZZ albo przedstawicielami pracowników;
   dostosowanie w 6 miesięcy od wejścia ustawy w życie (art. 4 ustawy)
-□ uzgodnienie z zakładową organizacją związkową (art. 104² KP); wejście w życie po
+□ uzgodnienie z zakładową organizacją związkową; gdy jej nie ma albo treści nie uzgodniono
+  w ustalonym przez strony terminie, regulamin ustala pracodawca (art. 104² KP); wejście w życie po
   2 tygodniach od podania do wiadomości (art. 104³ KP)
 □ ⚡ FORMA SKŁADANIA WNIOSKÓW (po Dz.U. 2026/25): regulamin powinien
   odzwierciedlać, że dla wielu czynności (monitoring — art. 22² §8,
@@ -386,7 +389,8 @@ czy wydano nowszy t.j. po tej nowelizacji)
 OBOWIĄZEK TWORZENIA ZFŚS: pracodawcy ≥50 pracowników w przeliczeniu na
 pełne etaty (próg ISTNIEJĄCY już wcześniej, NIE zmieniony przez tę
 nowelizację; 20–49 — na wniosek zakładowej organizacji związkowej, art. 3
-ust. 1c UZFŚS; progi regulaminu pracy/wynagradzania również nie zmienione —
+ust. 1c UZFŚS; jednostki budżetowe i samorządowe zakłady budżetowe — bez względu na liczbę
+pracowników, art. 3 ust. 2; progi regulaminu pracy/wynagradzania również nie zmienione —
 KOREKTA 2026-12-16: było „który DOPIERO TERAZ zrównano na 50”)
 
 ⚡ ZMIANA — REPREZENTACJA ZAŁOGI PRZY UZGADNIANIU REGULAMINU ZFŚS W BRAKU

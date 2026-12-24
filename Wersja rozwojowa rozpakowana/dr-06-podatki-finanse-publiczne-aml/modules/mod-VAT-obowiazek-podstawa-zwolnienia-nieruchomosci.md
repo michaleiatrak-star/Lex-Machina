@@ -344,8 +344,9 @@ zidentyfikowanej w audycie pokrycia DR-06 (dotąd CAŁKOWICIE nieobecne
 ⭐⭐ ZWIĘKSZENIE PODSTAWY — KOREKTA IN PLUS (ust. 17) — ODMIENNE
   zasady TIMING niż PRZY in minus:
   □ JEŻELI przyczyną korekty jest BŁĄD w fakturze PIERWOTNEJ →
-    księgowanie NASTĘPUJE wstecz, W okresie wystawienia FAKTURY
-    pierwotnej (KOREKTA "historyczna")
+    księgowanie NASTĘPUJE wstecz, W okresie, w którym rozliczono (należało
+    rozliczyć) sprzedaż PIERWOTNĄ, bo wtedy istniała już PRZYCZYNA zwiększenia
+    — NIE według daty wystawienia faktury (KOREKTA "historyczna")
   □ JEŻELI przyczyną jest NOWE zdarzenie (np. PODWYŻSZENIE ceny po
     fakcie, dodatkowe usługi DOLICZONE później) → korektę UJMUJE się
     za okres, W KTÓRYM zaistniała PRZYCZYNA zwiększenia (NIE według

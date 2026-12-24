@@ -70,7 +70,9 @@ CEL USTAWOWY POWIĄZANIA: ustawa o wspieraniu rodziny WPROST wskazuje,
 FORMA RODZINNA (preferowana ustawowo, ma mieć "szczególne miejsce"):
   □ RODZINA ZASTĘPCZA SPOKREWNIONA — TYLKO WSTĘPNI (np. dziadkowie) i RODZEŃSTWO
     dziecka (art. 41 ust. 2) — to OPIEKA, nie adopcja. Wujostwo i inni krewni mogą
-    być wyłącznie rodziną NIEZAWODOWĄ albo zawodową (inne świadczenia!)
+    być wyłącznie rodziną NIEZAWODOWĄ albo zawodową (inne świadczenia!); brak
+    szkolenia nie zamyka drogi — sąd może tymczasowo, do 6 MIESIĘCY, powierzyć im
+    funkcję rodziny zastępczej (KRO art. 112⁵ § 2) — w tym czasie ukończyć szkolenie
   □ RODZINA ZASTĘPCZA NIEZAWODOWA — osoby niebędące wstępnymi ani rodzeństwem dziecka;
     niezawodowa i zawodowa: łącznie NIE WIĘCEJ NIŻ 3 dzieci i pełnoletnich wychowanków
     (art. 53 ust. 1; wyjątek dla rodzeństwa — ust. 2)
@@ -103,8 +105,9 @@ FORMA INSTYTUCJONALNA (ELI, t.j. Dz.U. 2026 poz. 980):
   □ Placówki OPIEKUŃCZO-WYCHOWAWCZE (socjalizacyjne, interwencyjne, specjalistyczno-
     terapeutyczne) — dzieci POWYŻEJ 10. roku życia; młodsze tylko wyjątkowo (art. 95 ust. 1–2:
     rodzic w placówce, stan zdrowia, rodzeństwo); łącznie nie więcej niż 14 dzieci (art. 95); typ
-    RODZINNY — do 8 (art. 95 ust. 4); interwencyjna — pobyt do 3 miesięcy, dziecko przed 10.
-    rokiem życia niezwłocznie do pieczy rodzinnej (art. 103 ust. 6, 9)
+    RODZINNY — do 8 (art. 95 ust. 4); interwencyjna — pobyt do 3 miesięcy, w szczególnie
+    uzasadnionych przypadkach do zakończenia postępowania sądowego, dziecko przed 10.
+    rokiem życia niezwłocznie do pieczy rodzinnej (art. 103 ust. 6, 7, 9)
   □ REGIONALNE placówki opiekuńczo-terapeutyczne — dzieci wymagające szczególnej opieki ze
     względu na stan zdrowia; nie więcej niż 30 dzieci (art. 109 ust. 2; za zezwoleniem wojewody do 45 — ust. 3)
   □ INTERWENCYJNE ośrodki preadopcyjne — dzieci do 1. roku życia, nie więcej niż 20 (art. 111)
@@ -135,7 +138,8 @@ jednej "krajowej" kwoty do zacytowania.
     (4 100 zł), lokalnie może być znacznie wyższe (potwierdzony
     przykład: 9 136 zł)
 Świadczenie na utrzymanie dziecka (art. 80 ust. 1) — kwoty bazowe 660 zł (rodzina spokrewniona) i
-  1000 zł (niezawodowa, zawodowa, RDD) miesięcznie, WALORYZOWANE (⚠️ aktualne kwoty — obwieszczenie)
+  1000 zł (niezawodowa, zawodowa, RDD) miesięcznie, WALORYZOWANE: od 1.06.2026 nie mniej niż
+  1075 zł i 1628 zł (M.P. 2026 poz. 341) — kolejne obwieszczenia sprawdź w ELI
 ```
 
 ---

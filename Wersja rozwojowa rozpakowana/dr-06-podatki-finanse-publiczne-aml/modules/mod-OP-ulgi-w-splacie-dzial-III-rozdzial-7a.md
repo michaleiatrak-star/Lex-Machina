@@ -186,7 +186,10 @@ REŻIMY POMOCOWE
   ⛔ ODWROTNIE TEŻ: powołanie art. 67b § 1 pkt 2 NIE ZWALNIA organu z
   obowiązku zbadania przesłanek „ważnego interesu podatnika" i „interesu
   publicznego" — reżim pomocowy dokłada warunek, nie zastępuje przesłanek
-  z art. 67a [RZĄD 2 — lex.pl; tak też WSA w Szczecinie, I SA/Sz 395/18].
+  z art. 67a [RZĄD 2 — lex.pl; we wskazaniach co do dalszego postępowania
+  tak też WSA w Szczecinie, I SA/Sz 395/18 (najpierw art. 67b, potem kryteria
+  z art. 67a), choć w wywodzie sąd stwierdził, że przy pomocy de minimis
+  z art. 67b nie wynika obowiązek badania przesłanek z art. 67a].
   ⚠️ Orzecznictwo NIEJEDNOLITE: III FSK 4790/21 w pkt 3.5 powtarza ten
   pogląd za II FSK 297/19, ale w pkt 3.6 stwierdza, że z art. 67b nie wynika
   obowiązek analizowania przesłanek z art. 67a.
@@ -255,7 +258,8 @@ REŻIMY POMOCOWE
      upomnienia w postępowaniu egzekucyjnym;
   3) kwota zaległości nie została zaspokojona w zakończonym lub umorzonym
      postępowaniu likwidacyjnym lub upadłościowym albo sąd oddalił
-     wniosek o ogłoszenie upadłości;
+     wniosek o ogłoszenie upadłości — ale tylko, gdy umorzenie nie będzie
+     pomocą publiczną albo będzie pomocą de minimis (§ 4);
   4) podatnik zmarł, nie pozostawiając żadnego majątku lub pozostawił
      ruchomości niepodlegające egzekucji na podstawie odrębnych przepisów
      albo przedmioty codziennego użytku domowego o łącznej wartości do
@@ -289,7 +293,8 @@ ROZDZIAŁU)
   ustawy o finansach publicznych do działu III Op.) [RZĄD 2 —
   inforfk.pl, prawo.pl; RZĄD 3 — podatkowyreferat.online].
   ⛔ Konsekwencja dla praktyki: pisma i wzory powołujące „art. 259 Op."
-  w kontekście wygaśnięcia decyzji ratalnej są NIEAKTUALNE.
+  w kontekście wygaśnięcia decyzji ratalnej są NIEAKTUALNE, chyba że
+  decyzję wydano przed 25.03.2024 (przepis przejściowy — niżej, § 2).
 
 ⭐⭐⭐ § 1 — w razie niedotrzymania terminu płatności odroczonego podatku
   lub zaległości ALBO terminu płatności KTÓREJKOLWIEK z rat — następuje
@@ -307,7 +312,10 @@ ROZDZIAŁU)
   raty. Po zmianie wystarczą trzy raty — NIEKONIECZNIE następujące po
   sobie. Cel: przeciwdziałanie taktyce pomijania co drugiej raty.
   To najczęściej przeoczana zmiana w całym rozdziale — klient, który
-  „zawsze łapał się na dwie zaległe raty", po 25.03.2024 traci układ.
+  „zawsze łapał się na dwie zaległe raty", po trzeciej traci układ.
+  ⚠️ PRZEPIS PRZEJŚCIOWY: do wygaśnięcia decyzji wydanych PRZED 25.03.2024
+  stosuje się nadal dawny art. 259 § 1a (trzy KOLEJNE raty) — art. 18 ust. 1
+  ustawy z 9.03.2023 (Dz.U. 2023 poz. 556).
 
 ⭐⭐ § 3 — przepisy § 1 i 2 stosuje się ODPOWIEDNIO do odroczonych lub
   rozłożonych na raty należności innych podmiotów (płatnicy, inkasenci,
@@ -361,7 +369,8 @@ ROZDZIAŁU)
     sprawach ulg w podatku od nieruchomości.
   ⭐ Wzorzec z orzecznictwa potwierdza układ: NSA III FSK 4790/21 —
   organ I instancji: burmistrz, podatek od nieruchomości, podstawa
-  art. 67b § 1 pkt 2 w zw. z art. 18 ust. 1 ustawy o dochodach JST.
+  art. 67b § 1 pkt 2 w zw. z art. 18 ust. 1 dawnej ustawy o dochodach JST
+  z 13.11.2003 (nie ustawy z 1.10.2024, gdzie art. 18 dotyczy opłaty skarbowej).
 ```
 
 ---
@@ -462,9 +471,10 @@ ROZDZIAŁU)
 2. Cytowanie zakresu rozdziału jako „67a–67e" — pomija art. 67da
    (nagłówek modułu).
 3. Powoływanie art. 259 Op. przy wygaśnięciu decyzji ratalnej — materia
-   przeniesiona do art. 67da od 25.03.2024 (sekcja 6).
-4. „Trzy KOLEJNE raty" — po nowelizacji wystarczą trzy raty niekoniecznie
-   następujące po sobie (sekcja 6).
+   przeniesiona do art. 67da od 25.03.2024; art. 259 § 1a tylko dla decyzji
+   wydanych wcześniej (sekcja 6).
+4. „Trzy KOLEJNE raty" — przy decyzjach od 25.03.2024 wystarczą trzy raty
+   niekoniecznie następujące po sobie (sekcja 6).
 5. Powoływanie rozp. 1407/2013 dla pomocy de minimis — od 1.01.2024
    obowiązuje 2023/2831, limit 300 000 EUR (sekcja 3).
 6. Odwołanie do dyrektora IAS w sprawie podatku od nieruchomości —

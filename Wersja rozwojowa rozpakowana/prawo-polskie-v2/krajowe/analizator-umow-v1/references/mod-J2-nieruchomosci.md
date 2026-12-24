@@ -205,7 +205,7 @@ PRAWO (art. 20–22 UUDE i załącznik — wzór prospektu; weryfikuj w ELI (RZ�
   □ Wzór umowy deweloperskiej
 
 WERYFIKACJA OBOWIĄZKOWA PRZED PODPISANIEM:
-  □ Kto jest właścicielem działki? → odpis z KW (ekw.ms.gov.pl — bezpłatnie)
+  □ Kto jest właścicielem działki? → przeglądanie KW po numerze (ekw.ms.gov.pl — bezpłatnie; odpis wydaje na wniosek Centralna Informacja KW)
   □ Czy działka ma obciążenia (hipoteka banku developera)?
     → TAK: czy jest umowa z bankiem o bezobciążeniowe wyodrębnienie lokalu?
     → BEZ zgody (art. 25 ust. 1 UUDE): nabywca może odstąpić w 60 dni od zawarcia umowy
@@ -284,7 +284,7 @@ PUŁAPKA: "opłata rezerwacyjna bezzwrotna" lub wyższa niż 1% → sprzeczna z 
 
 ```
 PRZED PODPISANIEM — checklist nabywcy:
-  □ Zamów odpis z KW przez ekw.ms.gov.pl (bezpłatnie) → sprawdź obciążenia
+  □ Przejrzyj KW po numerze na ekw.ms.gov.pl (bezpłatnie; odpis z mocą dokumentu sądowego — na wniosek do Centralnej Informacji KW) → sprawdź obciążenia
   □ Sprawdź na stronie internetowej dewelopera prospekt i historię cen (art. 19a UUDE)
   □ Sprawdź dewelopera: KRS.gov.pl → finanse, historia
   □ Wyślij projekt umowy do prawnika PRZED podpisaniem

@@ -30,7 +30,7 @@ Powiązane: skład sądu `mod-sklad-sadu-liczba-sedziow`; koszty i pełnomocnik 
 | art. 87 § 1 | zamknięty katalog osób: adwokat, radca prawny, rzecznik patentowy (własność intelektualna), doradca restrukturyzacyjny (restrukturyzacja i upadłość), zarządca majątku/interesów, stały zleceniobiorca, współuczestnik, małżonek, rodzeństwo, zstępni, wstępni, przysposobienie | katalog wymienia osoby, nie spółki — umocuj konkretnego adwokata/radcę, nie kancelarię |
 | art. 87 § 2–5 | dodatkowo: pracownik osoby prawnej/przedsiębiorcy; przedstawiciel organu pomocy społecznej lub organizacji (pochodzenie dziecka, alimenty); organizacja rolników; organizacja konsumencka | § 6 uchylony; poza art. 87 dalsze kategorie zna art. 465 (prawo pracy i ubezpieczenia społeczne): pracownik lub ubezpieczony — także przedstawiciel związku zawodowego, inspektor pracy, pracownik zakładu pracy mocodawcy (§ 1); pracodawca i organ rentowy — § 1¹; PIP — § 1² |
 | art. 87¹ § 1–3 | przymus adwokacko-radcowski przed SN (także czynności przed sądem niższej instancji związane z postępowaniem przed SN) | § 2 wyjątki (zwolnienie od kosztów, ustanowienie pełnomocnika, sędzia/prokurator/notariusz/profesor, dr hab. nauk prawnych itd.); to wymóg kwalifikacji, nie limit liczby |
-| art. 88 | pełnomocnictwo procesowe (ogólne lub do sprawy) albo do poszczególnych czynności; § 2 pełnomocnik do doręczeń — każda osoba fizyczna | |
+| art. 88 | pełnomocnictwo procesowe (ogólne lub do sprawy) albo do niektórych tylko czynności; § 2 pełnomocnik do doręczeń — każda osoba fizyczna | § 2: pełnomocnictwo do niektórych czynności może obejmować WYŁĄCZNIE odbiór pism sądowych — nie udzielaj go np. do udziału w jednej rozprawie |
 | art. 89 § 1 | przy pierwszej czynności — pełnomocnictwo lub wierzytelny odpis (+ odpis dla przeciwnika); profesjonalista sam uwierzytelnia; zbędne, gdy sąd sprawdzi umocowanie w rejestrze elektronicznym | § 1¹ uchylony od 1.03.2026; § 1² — forma elektroniczna: podpis kwalifikowany, zaufany albo osobisty; § 2 ustnie do protokołu; § 3 uchylony |
 | art. 91 | zakres ustawowy pełnomocnictwa procesowego (pkt 1–5) | pkt 3: substytucja wyłącznie na rzecz adwokata lub radcy prawnego — aplikant nie jest substytutem; pkt 4: ugoda/zrzeczenie/uznanie, chyba że wyłączone |
 | art. 94 | wypowiedzenie: skutek wobec sądu z zawiadomieniem, wobec przeciwnika z doręczeniem | § 2: adwokat/radca działa jeszcze 2 tygodnie, chyba że zwolniony |
@@ -40,7 +40,7 @@ Powiązane: skład sądu `mod-sklad-sadu-liczba-sedziow`; koszty i pełnomocnik 
 
 Wielu pełnomocników: brak podziału zadań w pełnomocnictwie = każdy ma pełny zakres z art. 91.
 
-**KPK (porównanie):** art. 77 — oskarżony może mieć jednocześnie nie więcej niż trzech obrońców. To limit dla obrońców w procesie karnym; w KPC odpowiednika brak.
+**KPK (porównanie):** art. 77 — oskarżony może mieć jednocześnie nie więcej niż trzech obrońców. Limit stosuje się odpowiednio do PEŁNOMOCNIKÓW w procesie karnym, np. pokrzywdzonego lub oskarżyciela posiłkowego (art. 88 § 1 KPK); w KPC odpowiednika brak.
 
 ---
 
