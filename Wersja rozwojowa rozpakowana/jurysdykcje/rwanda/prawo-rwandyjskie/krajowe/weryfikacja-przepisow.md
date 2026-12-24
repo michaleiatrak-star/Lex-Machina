@@ -14,7 +14,7 @@
 | 1 | `https://www.eac.int` (EAC Gazette) | prawo Wspólnoty Wschodnioafrykańskiej; programom odmawia, tekst z kopii RRA (2A) |
 | 2B, 3 | prywatne bazy i opracowania kancelarii | tylko wskazówka, czego szukać; nie podstawa powołania |
 
-RwandaLII odmawia dostępu programom: nie czytaj go automatycznie i nie obchodź blokady. Adres możesz podać użytkownikowi.
+RwandaLII: tylko pojedynczy dokument na żądanie użytkownika, przez okno źródła (`portale.md`). To baza spoza urzędu: przepis potwierdź na portalu.
 
 Pełne reguły rzędów i kolejność E-1…E-5: `view prawo-rwandyjskie/krajowe/hierarchia-zrodel.md`.
 

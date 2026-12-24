@@ -16,7 +16,7 @@
 ## Źródła i kolejność
 
 1. Aplikacja: narzędzia bazy rwandyjskiej (wyszukiwanie orzeczeń, potem odczyt tekstu). 2. `https://www.amategeko.gov.rw`, zakładki Judgments i Law Reports. 3. Odpis od użytkownika.
-RwandaLII zakazuje dostępu programom: można tylko podać użytkownikowi adres. Polskie bazy (SAOS, CBOSA, SN) nie zawierają orzeczeń rwandyjskich; ich wynik „brak” nic nie znaczy.
+RwandaLII: pojedyncze orzeczenie na żądanie użytkownika, przez okno źródła (`portale.md`); nie kopiuj zbioru. Polskie bazy (SAOS, CBOSA, SN) nie zawierają orzeczeń rwandyjskich; ich wynik „brak” nic nie znaczy.
 
 ## Wynik sprawdzenia sygnatury
 
