@@ -81,8 +81,9 @@ DRABINA KAR:
 
 ⚠️ OBRONA KONIECZNA NIE DZIAŁA dla kogoś, kto PRZYŁĄCZA SIĘ do
   trwającej bójki, by pomóc "swojej" stronie — TAKA osoba
-  AUTOMATYCZNIE staje się uczestnikiem bójki i SAMA odpowiada z art.
-  158 KK — obrona konieczna DZIAŁA natomiast wobec osoby, która
+  staje się uczestnikiem bójki i SAMA odpowiada z art.
+  158 KK (inaczej, gdy tylko odpiera bezpośredni, bezprawny zamach na
+  napadniętego — broni się także cudzego dobra, art. 25 § 1 KK) — obrona konieczna DZIAŁA natomiast wobec osoby, która
   ZDECYDOWANIE zrezygnowała z dalszego udziału LUB stała się
   niezdolna do walki wskutek przebiegu zdarzenia
 
@@ -107,7 +108,9 @@ oznaczają COŚ PRZECIWNEGO):
     państwa/niepodległość, piractwo, użycie broni palnej/materiałów
     wybuchowych
   → DECYDUJE: komisja penitencjarna, z OBOWIĄZKOWĄ weryfikacją NIE
-    RZADZIEJ niż co **3 MIESIĄCE**
+    RZADZIEJ niż co **3 MIESIĄCE** (wyjątek: po co najmniej dwóch
+    negatywnych weryfikacjach skazanego z art. 88a § 1 pkt 3 lit. b i c KKW — po
+    12 miesiącach, art. 76 § 1a KKW)
   → SKUTKI: izolacja od innych osadzonych, obostrzenia w poruszaniu
     się/kontroli osobistej/spacerach/widzeniach, charakterystyczny
     CZERWONY STRÓJ ("enka")
@@ -160,7 +163,7 @@ trojmiasto.pl, ebos.pl, CEJSH [badanie naukowe 2014-2017], rm.coe.int
 ```
 ⭐ KLUCZOWE ROZRÓŻNIENIE: SAMO MILCZENIE (odmowa współpracy,
   odmowa zeznań) TO CO DO ZASADY NIE PRZESTĘPSTWO z art. 233 KK —
-  naraża WYŁĄCZNIE na KARY PORZĄDKOWE (grzywna, areszt) na gruncie
+  naraża WYŁĄCZNIE na KARY PORZĄDKOWE (kara pieniężna do 3000 zł, przy uporczywym uchylaniu się aresztowanie do 30 dni — art. 285 § 1, art. 287 § 1–2 KPK) na gruncie
   procedury karnej, NIE na odpowiedzialność KARNĄ za fałszywe zeznania
   ⛔ WYJĄTEK — art. 240 KK: kto ma wiarygodną wiadomość m.in. o zabójstwie (art. 148), ciężkim
   uszczerbku (art. 156) lub pozbawieniu wolności (art. 189) i nie zawiadamia niezwłocznie organów
@@ -212,9 +215,11 @@ DOTYCZY WIELU RODZAJÓW POSTĘPOWAŃ, nie tylko karnego: cywilne (świadek: art.
   pouczenie i sankcja
 
 KONTEKST PRAKTYCZNY "ZMOWY MILCZENIA" w przestępczości zorganizowanej:
-  świadkowie/członkowie grupy odmawiający zeznań (art. 182-183 KPK
-  dają PRAWO odmowy w określonych sytuacjach — np. groźba
-  samooskarżenia LUB oskarżenia osoby najbliższej) — TO PRAWO, nie
+  świadkowie/członkowie grupy odmawiający zeznań (art. 182 KPK: odmowa
+  ZEZNAŃ — osoba najbliższa dla oskarżonego albo oskarżony o współudział
+  w innej toczącej się sprawie; art. 183 § 1 KPK: tylko uchylenie się od
+  odpowiedzi na PYTANIE grożące odpowiedzialnością karną świadkowi
+  lub osobie najbliższej) — TO PRAWO, nie
   przestępstwo, choćby motywowane lojalnością grupową — GRANICA:
   MOMENT gdy świadek ZACZYNA aktywnie kłamać/zaprzeczać znanym
   faktom zamiast po prostu MILCZEĆ

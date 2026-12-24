@@ -93,7 +93,7 @@ ZAKRES CZASOWY (art. 79 §3):
 KONSEKWENCJA BRAKU OBROŃCY (art. 439 §1 pkt 10 KPK):
   = bezwzględna przyczyna odwoławcza (uchybienie fundamentalne)
   → Sąd odwoławczy uwzględnia Z URZĘDU niezależnie od granic zaskarżenia
-  → Wyrok może być uchylony z powodu braku obrońcy
+  → Sąd uchyla wyrok z powodu braku obrońcy, bez badania wpływu uchybienia na treść orzeczenia
 
 SPÓR DOKTRYNALNY — zakres "niewidomy":
   → Pogląd 1: nie tylko całkowicie niewidomy, ale każdy kto z powodu dysfunkcji wzroku
@@ -137,12 +137,13 @@ PEŁNOMOCNIK Z URZĘDU DLA POKRZYWDZONEGO NIEWIDOMEGO:
   → Dla POKRZYWDZONEGO niewidomego: brak analogicznego przepisu obligatoryjnego!
   → Pokrzywdzony: może wnioskować o pełnomocnika z urzędu na zasadach ogólnych
     (art. 88 § 1 w zw. z art. 78 KPK — weryfikuj: web_search "pełnomocnik z urzędu pokrzywdzony KPK 2025 2026")
-  → Organizacje społeczne: mogą ubiegać się o udział w postępowaniu karnym gdy
-    zachodzi potrzeba ochrony interesu społecznego lub ważnego interesu indywidualnego
+  → Organizacje społeczne: mogą zgłosić udział w postępowaniu sądowym, gdy zachodzi potrzeba ochrony interesu
+    społecznego lub indywidualnego objętego ich zadaniami statutowymi; sąd dopuszcza je, jeżeli zgodzi się
+    choć jedna strona albo leży to w interesie wymiaru sprawiedliwości (art. 90 KPK)
 
 UPRAWNIENIA PROCESOWE PRZEZ OPIEKUNA:
-  → Gdy niewidomy jest pod czyjąś pieczą: uprawnienia procesowe mogą wykonywać
-    osoby sprawujące pieczę (monitoringobywatelski.firr.org.pl)
+  → Tylko gdy pokrzywdzony jest osobą nieporadną (wiek, stan zdrowia): jego prawa może wykonywać osoba,
+    pod której pieczą pozostaje (art. 51 § 3 KPK); sama utrata wzroku nie wystarcza
 ```
 
 ---
@@ -272,7 +273,9 @@ Symbol 04-O + stopień umiarkowany:
   Dzieci i młodzież z niepełnosprawnością: 78% na dojazdy m.in. do szkoły i szkoły wyższej (art. 2 ust. 5)
   → web_search: "ulga komunikacyjna niewidomy 04-O PKP PKS 2025 2026"
 
-WAŻNE: ulga NIE obejmuje wszystkich pociągów i nie jest automatyczna
+Przewodnik lub opiekun towarzyszący niewidomemu: 95% ulgi, bilety jednorazowe, kolej i autobus (art. 2 ust. 3)
+
+WAŻNE: ulga 37% z art. 4 ust. 3 obejmuje wszystkie kategorie pociągów, ale nie jest automatyczna
   → Wymagany dokument ulgi + legitymacja osoby niepełnosprawnej
 ```
 
@@ -280,8 +283,11 @@ WAŻNE: ulga NIE obejmuje wszystkich pociągów i nie jest automatyczna
 
 ```
 PRZY STOPNIU UMIARKOWANYM (art. 15, 17, 19 i 20 ustawy rehabilitacyjnej):
-  → Czas pracy: max 7 godz./dobę i 35 godz./tydz. (przy pełnym wynagrodzeniu)
-  → Dodatkowy urlop: 10 dni roboczych rocznie (po roku od dnia uzyskania stopnia)
+  → Czas pracy: max 7 godz./dobę i 35 godz./tydz. (przy pełnym wynagrodzeniu); zakaz pracy w nocy i nadgodzin
+    ⚠️ WYJĄTEK (art. 16; także przy stopniu znacznym): norm i zakazów nie stosuje się przy pilnowaniu oraz gdy
+    na wniosek pracownika zgodzi się lekarz przeprowadzający badania profilaktyczne lub sprawujący opiekę
+  → Dodatkowy urlop: 10 dni roboczych rocznie (po roku od dnia uzyskania stopnia); nie przysługuje przy urlopie
+    wypoczynkowym ponad 26 dni ani przy urlopie dodatkowym z odrębnych przepisów (art. 19 ust. 2)
   → Przerwa: 15 min. na gimnastykę/wypoczynek — wlicza się do czasu pracy
   → Zwolnienie celowe: do 21 dni roboczych na turnus (raz w roku; łącznie z urlopem dodatkowym max 21 dni);
     badania i zabiegi — bez limitu dni, gdy nie można ich wykonać poza godzinami pracy
@@ -294,7 +300,8 @@ PRZY STOPNIU ZNACZNYM:
 
 DOFINANSOWANIE DO WYNAGRODZENIA (art. 26a ustawy rehabilitacyjnej):
   Pracodawca może otrzymać z PFRON (2026 — weryfikuj kwoty!):
-  → Stopień znaczny + 04-O (niewidomy): podwyższone dofinansowanie
+  → Niewidomy przy każdym stopniu niepełnosprawności: podwyższone dofinansowanie
+    Nie przysługuje pracodawcy zatrudniającemu co najmniej 25 pracowników (etaty), który nie osiąga wskaźnika 6% (ust. 1a)
     (ustawa przewiduje wzrost kwoty dla niewidomych — art. 26a ust. 1b)
   → web_search: "PFRON dofinansowanie wynagrodzenie niewidomy 04-O kwota 2026"
 ```

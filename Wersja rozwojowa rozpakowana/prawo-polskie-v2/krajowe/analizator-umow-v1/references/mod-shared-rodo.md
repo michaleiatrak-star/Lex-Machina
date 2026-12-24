@@ -30,7 +30,8 @@ KLUCZOWY PRZEPIS — Art. 28 ust. 3 RODO:
   □ Charakter i cel przetwarzania
   □ Rodzaj danych osobowych i kategorie osób, których dane dotyczą
   □ Obowiązki i prawa administratora
-  □ Zakaz przetwarzania danych w innym celu niż wskazany przez administratora
+  □ Przetwarzanie wyłącznie na udokumentowane polecenie administratora, także co do przekazywania danych
+    do państwa trzeciego (lit. a) — sam zakaz przetwarzania w innym celu nie wystarcza
   □ Zobowiązanie do poufności osób przetwarzających dane
   □ Obowiązek wdrożenia środków bezpieczeństwa (art. 32 RODO)
   □ Warunki korzystania z podprocesora (podpowierzenie)
@@ -271,7 +272,8 @@ PUŁAPKA RO-5 — Brak prawa do audytu (MEDIUM RISK)
    f) niezwłocznego, nie później niż w terminie [24] godzin, powiadamiania
       Administratora o wszelkich naruszeniach bezpieczeństwa danych osobowych;
    g) po zakończeniu Umowy: usunięcia lub zwrotu wszystkich danych na wybór
-      Administratora, z pisemnym potwierdzeniem w terminie [14] dni;
+      Administratora oraz usunięcia istniejących kopii, chyba że prawo Unii lub państwa członkowskiego
+      nakazuje przechowywanie danych, z pisemnym potwierdzeniem w terminie [14] dni;
    h) udostępnienia Administratorowi wszelkich informacji niezbędnych do
       wykazania zgodności z art. 28 RODO oraz umożliwienia przeprowadzenia
       audytów, z [14]-dniowym uprzedzeniem.

@@ -103,6 +103,8 @@ Podstawa: art. 189a KK
   § 1 — handel ludźmi (werbowanie, transport, przekazywanie,
        przyjmowanie osoby w celu jej wykorzystania) — ZBRODNIA,
        od 3 do 20 lat
+       Znamiona (art. 115 § 22 KK): wymaga środka działania (m.in. przemoc, uprowadzenie, podstęp, wykorzystanie krytycznego
+       położenia); zgoda ofiary jest bez znaczenia, a wobec małoletniego środek nie jest wymagany
   § 2 — PRZYGOTOWANIE do handlu ludźmi — 3 miesiące do 5 lat
   Ściganie: Z URZĘDU, niezależnie od woli pokrzywdzonego
 

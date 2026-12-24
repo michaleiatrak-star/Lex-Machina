@@ -186,7 +186,7 @@ PROCEDURA: (1) skierowanie od pracodawcy → (2) badanie kału na
   nosicielstwo Salmonella/Shigella (3 próbki z 3 kolejnych dni,
   bezpłatne pojemniczki ze stacji sanepid) → (3) konsultacja z
   lekarzem medycyny pracy ALBO lekarzem POZ (art. 7 ust. 1 UZChZ);
-  koszt ponosi pracodawca/zlecający (art. 8 ust. 4 UZChZ) → (4) wydanie orzeczenia (2 egzemplarze:
+  koszt ponosi pracodawca/zlecający (art. 8 ust. 4 UZChZ), a przy badaniu na własny wniosek (art. 6 ust. 2a) — wnioskujący (ust. 4a) → (4) wydanie orzeczenia (2 egzemplarze:
   o zdolności DO pracy LUB o przeciwwskazaniach)
 
 WAŻNOŚĆ: NIE JEST określona ustawowo — zależy od DECYZJI LEKARZA
@@ -286,7 +286,8 @@ JEDYNE ilościowe odniesienie w tej materii to Polska Norma (PN) dla
 OCHRONA KONSUMENTA — jedyne twarde wymogi: (1) lista składników W
   KOLEJNOŚCI MALEJĄCEJ wagowo (pierwszy = najwięcej), (2) obowiązek
   wskazania kraju pochodzenia świeżego/schłodzonego/mrożonego mięsa
-  (rozp. wykonawcze UE 1337/2013), (3) przy nazwach złożonych (np.
+  (wieprzowina, baranina, kozina, drób — rozp. wykonawcze UE 1337/2013;
+  wołowina ma odrębne przepisy), (3) przy nazwach złożonych (np.
   "kiełbasa...z serem") — obowiązek podania procentowej zawartości
   KAŻDEGO wyróżnionego składnika (zasada QUID, rozp. UE 1169/2011)
 
@@ -579,8 +580,9 @@ SKALA DLA TRZODY CHLEWNEJ (wg % zawartości chudego mięsa w tuszy,
   (dane orientacyjne, zmienne rynkowo)
 
 TERMINY: klasa jakości handlowej MUSI być ustalona w ciągu **45
-  MINUT** od rozpoczęcia czynności ubojowych dla tusz WIEPRZOWYCH;
-  w ciągu **1 GODZINY** dla tusz WOŁOWYCH
+  MINUT** od kłucia zwierzęcia dla tusz WIEPRZOWYCH;
+  w ciągu **1 GODZINY** od kłucia dla tusz WOŁOWYCH (termin ważenia, w którym
+  dokonuje się klasyfikacji — art. 7 ust. 1 i 3 rozp. UE 2017/1182)
 
 TUSZE WOŁOWE: inna metoda — OCENA WIZUALNA przez rzeczoznawcę
   (klasyfikacja automatyczna NIE stosowana w Polsce, brak
@@ -917,7 +919,7 @@ CAŁKOWICIE nieobecny temat)
   sprzedawca NIE MOŻE sprzedać napoju
 
 ⭐⭐⭐ SANKCJE — DWA POZIOMY, ZNACZĄCO różna SUROWOŚĆ:
-  → SPRZEDAWCA (sprzedaż nieletnim W szkołach/automatach): grzywna
+  → SPRZEDAWCA (sprzedaż nieletnim gdziekolwiek, a komukolwiek na terenie szkół lub w automatach — art. 12p ust. 1): grzywna
     DO **2000 ZŁ** — ⭐ STOSUNKOWO NISKA sankcja; tak samo KIEROWNIK
     zakładu handlowego lub gastronomicznego za brak nadzoru (art. 18d
     ust. 2); sąd może orzec PRZEPADEK napojów (ust. 3)

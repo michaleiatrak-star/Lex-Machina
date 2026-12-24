@@ -53,6 +53,9 @@ Ochrona zabytków (formy ochrony, rejestr zabytków WUOZ, obowiązki właścicie
 □ Niezależnie: pozwolenie na budowę albo zgłoszenie do organu administracji architektoniczno-budowlanej
   (nie PINB) — dopiero po pozwoleniu WKZ albo zgłoszeniu bez sprzeciwu (art. 36 ust. 8, art. 36aa ust. 15,
   art. 39 ust. 1 Prawa budowlanego)
+□ Obiekt tylko w gminnej ewidencji zabytków (poza rejestrem): pozwolenie na budowę lub rozbiórkę wydaje organ
+  architektoniczno-budowlany w uzgodnieniu z WKZ; brak stanowiska w 30 dni = brak zastrzeżeń
+  (art. 39 ust. 3–4 Prawa budowlanego)
 □ Odkrycie przy robotach: wstrzymaj roboty, zabezpiecz, zawiadom WKZ (gdy niemożliwe — wójta); oględziny w 5 dni
   od przyjęcia zawiadomienia, a gdy WKZ ich nie dokona, roboty wolno kontynuować (art. 32)
 ```
@@ -87,7 +90,8 @@ GPR (Gminny Program Rewitalizacji):
 
 Specjalna Strefa Rewitalizacji (SSR):
   → Ustanowienie: uchwała rady gminy na wniosek wójta (max 10 lat, bez przedłużenia — art. 25)
-  → Prawo pierwokupu gminy do nieruchomości w SSR
+  → Prawo pierwokupu gminy do nieruchomości w SSR; pierwokup i zakaz WZ rada może ustanowić już w uchwale
+    o obszarze rewitalizacji (art. 11 ust. 5) — tracą moc, gdy uchwała o SSR nie wejdzie w życie w 2 lata (ust. 6)
   → Wywłaszczenie: tylko na cel publiczny; w SSR jest nim także społeczne budownictwo czynszowe przewidziane w GPR
     jako przedsięwzięcie podstawowe (art. 27 ust. 1), nie każde przedsięwzięcie GPR
   → W uchwale o SSR można zakazać wydawania WZ (art. 30)

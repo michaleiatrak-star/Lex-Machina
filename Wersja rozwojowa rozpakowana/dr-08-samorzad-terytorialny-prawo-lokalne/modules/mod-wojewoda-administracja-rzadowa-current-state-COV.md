@@ -67,7 +67,7 @@ Rozdział 6 jest odrębną bramką dla aktów prawa miejscowego wojewody i organ
 3. granice delegacji;
 4. tryb ogłoszenia;
 5. wejście w życie;
-6. dostępne środki kontroli sądowej.
+6. dostępne środki kontroli: skarga do sądu administracyjnego (art. 63) i uchylenie przez Prezesa Rady Ministrów w trybie nadzoru (art. 61).
 
 Nie mieszaj tej podstawy z kompetencjami prawotwórczymi organów JST.
 

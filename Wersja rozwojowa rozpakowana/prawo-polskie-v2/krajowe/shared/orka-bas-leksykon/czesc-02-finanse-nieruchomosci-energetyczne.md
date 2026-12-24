@@ -146,7 +146,7 @@ web_search: "instalacja fotowoltaiczna wolnostojąca pozwolenie zgłoszenie 2025
 
 ### BAS-108 — Odbiorca wrażliwy
 ```
-Weryfikacja online: Prawo energetyczne art. 3 pkt 13c (**Dz.U. 2026 poz. 43 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 3 nowelizacji po tekście jednolitym ze zm.)
+Weryfikacja online: Prawo energetyczne art. 3 pkt 13c (**Dz.U. 2026 poz. 43 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 5 obowiązujących nowelizacji po tekście jednolitym — poz. 516, 607, 900, 1347, 1348; od 31.12.2026 także poz. 1709)
 Definicja (art. 3 pkt 13c PE — ZWERYFIKOWANO):
   Odbiorca wrażliwy energii elektrycznej = osoba, której przyznano DODATEK
   MIESZKANIOWY (art. 2 ust. 1 ustawy o dodatkach mieszkaniowych), będąca stroną
@@ -154,7 +154,7 @@ Definicja (art. 3 pkt 13c PE — ZWERYFIKOWANO):
   dostarczania. (Paliwa gazowe: ryczałt na zakup opału — art. 3 pkt 13d PE.)
 ⚠️ ZMIANA 2026: ustawa z 13.03.2026 (Dz.U. 2026 poz. 516) nie zmieniła definicji z art. 3 pkt 13c,
   ale rozszerzyła art. 5ga ust. 2: program wsparcia także dla gospodarstwa dotkniętego ubóstwem
-  energetycznym (oraz osoby wentylowanej mechanicznie w domu), a w art. 5gb określiła przesłanki ubóstwa
+  energetycznym (oraz osoby wentylowanej mechanicznie w domu), a w art. 5gb zmieniła definicję ubóstwa i dodała kryteria dla sprzedawcy (ust. 3–5); do wniosku dołącza się oświadczenie i dokumenty z art. 5ga ust. 2
 Reguła: Odbiorca wrażliwy energii elektrycznej ma szczególne prawa: zakaz wstrzymania
 dostaw od 1 listopada do 31 marca oraz w soboty, dni wolne od pracy i dni je
 poprzedzające (art. 6b ust. 3d; także odbiorca z art. 5ga ust. 2). Zakaz jest rozwiązaniem

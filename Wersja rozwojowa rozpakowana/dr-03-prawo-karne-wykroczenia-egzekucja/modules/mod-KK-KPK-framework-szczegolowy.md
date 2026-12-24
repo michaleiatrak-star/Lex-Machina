@@ -18,6 +18,7 @@ OD CHWILI ZATRZYMANIA — ŻĄDAJ NATYCHMIAST:
   □ Prawo do powiadomienia osoby bliskiej lub pracodawcy (art. 245 §3 w zw. z art. 261 KPK) — na żądanie
   □ Prawo do tłumacza (art. 72 KPK) — gdy nie władasz językiem polskim
   □ Prawo do lekarza (gdy stan zdrowia wymaga)
+  □ Zażalenie do sądu na zatrzymanie: zasadność, legalność, prawidłowość (art. 246 §1 KPK)
 
 CZEGO NIE ROBIĆ:
   → NIE składaj wyjaśnień bez adwokata — nawet „niewinne" słowa szkodzą
@@ -62,7 +63,7 @@ POSTĘPOWANIE SĄDOWE:
 ## WARUNKOWE UMORZENIE (art. 66–68 KK) — STRATEGIA OBRONY
 ```
 WARUNKI ŁĄCZNIE (wszystkie muszą być spełnione):
-  □ Wina i społeczna szkodliwość czynu nieznaczne
+  □ Wina i społeczna szkodliwość czynu nie są znaczne
   □ Okoliczności popełnienia czynu nie budzą wątpliwości
   □ Sprawca niekarany za przestępstwo umyślne
   □ Postawa, właściwości i warunki osobiste sprawcy rokują przestrzeganie prawa
@@ -98,6 +99,8 @@ Występek zagroż. > 5 lat PW:      15 lat                 ⚠️ (dodany próg)
 Występek zagroż. > 3 lat PW:      10 lat
 Pozostałe występki:                 5 lat
 Prywatnoskargowe (§2):             1 rok od wiedzy / max 3 lata od czynu
+Na szkodę małoletniego (§4):        czyny wymienione w §4 (m.in. rozdział XXV KK) — nie wcześniej niż
+                                    z ukończeniem przez pokrzywdzonego 40. roku życia
 Wykroczenia:                        1 rok; gdy w tym czasie wszczęto — jeszcze 2 lata od końca tego roku (art. 45 §1 KW)
 
 Przedłużenie po wszczęciu (art. 102 KK): +10 lat dla przestępstw z §1 / +5 lat dla pozostałych
@@ -146,9 +149,10 @@ zakazu prowadzenia pojazdów mechanicznych orzeczonego w związku ze skazaniem z
 ### STRATEGIA OBRONY art. 178a
 ```
 □ Weryfikuj stężenie alkoholu — błąd pomiaru (urządzenie, kalibracja, choroba)
-□ Sprawdź czy to droga publiczna / strefa ruchu / teren zabudowany
+□ Sprawdź, czy prowadzono pojazd MECHANICZNY w ruchu lądowym, wodnym lub powietrznym (droga publiczna
+  ani strefa ruchu nie są znamieniem art. 178a §1 — inaczej niż w art. 87 KW)
 □ Warunkowe umorzenie: MOŻLIWE przy §1, niekaralność, niska szkodliwość
-  → wymaga: wina i szkodliwość nieznaczne + zagrożenie ≤ 5 lat ✓ + brak skazania za umyślne
+  → wymaga: wina i szkodliwość nie są znaczne + zagrożenie ≤ 5 lat ✓ + brak skazania za umyślne
 □ Blokada alkoholowa (art. 182a KKW) — wniosek po ½ zakazu prowadzenia; przy zakazie z art. 42 §3 lub 4 KK
   (dożywotni) dopiero po 10 latach
 □ Przepadek pojazdu: skarżyć wartość, żądać wyceny rynkowej

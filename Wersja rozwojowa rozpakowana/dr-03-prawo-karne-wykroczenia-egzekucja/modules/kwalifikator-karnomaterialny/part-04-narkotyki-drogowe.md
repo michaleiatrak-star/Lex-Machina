@@ -43,10 +43,12 @@ CO ROBIŁ SPRAWCA?
 │   ├─ Odpłatnie małoletniemu → ART. 59 ust. 2 (3–20 lat PW)
 │   ├─ Wprowadzanie do obrotu / udział w obrocie → ART. 56 ust. 1
 │   │  (grzywna i 6 miesięcy–8 lat PW)
-│   └─ Znaczna ilość w obrocie → ART. 56 ust. 3
-│      (grzywna i 2–12 lat PW)
+│   ├─ Znaczna ilość w obrocie → ART. 56 ust. 3
+│   │  (grzywna i 2–12 lat PW)
+│   └─ Wypadek mniejszej wagi → ART. 56 ust. 2 (grzywna, ogr. wolności
+│      albo PW do roku) / ART. 59 ust. 3 (grzywna, ogr. wolności albo PW do 2 lat)
 │
-└─ UPRAWIAŁ (mak / konopie)
+└─ UPRAWIAŁ (mak poza niskomorfinowym / konopie poza włóknistymi / krzew koki)
     └─ → ART. 63 ust. 1 ustawy PN (do 3 lat PW)
          Uprawa mogąca dostarczyć znacznej ilości → 6 miesięcy–8 lat PW
 
@@ -87,6 +89,8 @@ CZY KIEROWCA BYŁ POD WPŁYWEM SUBSTANCJI?
 │   │      bez zmian w zakresie art. 19, 87 §1 i obecności art. 87 §1 w art. 24 §1a]
 │   └─ > 0,5‰ (lub > 0,25 mg/dm³ w wydychanym powietrzu)
 │       → ART. 178a §1 KK — PRZESTĘPSTWO (jazda „w stanie nietrzeźwości")
+│       ⛔ Tylko pojazd MECHANICZNY; rower lub inny pojazd niemechaniczny →
+│          wykroczenie z art. 87 §1a KW
 │       Kara: POZBAWIENIE WOLNOŚCI DO LAT 3 — sankcja JEDNORODNA
 │       ⛔ W sankcji art. 178a §1 NIE MA już grzywny ani ograniczenia
 │          wolności jako kar samoistnych (stan po nowelizacji obowiązującej
@@ -147,7 +151,8 @@ CZY KIEROWCA BYŁ POD WPŁYWEM SUBSTANCJI?
 │           zakaz prowadzenia, chyba że zachodzi wyjątkowy wypadek
 │           uzasadniony szczególnymi okolicznościami; świadczenie z
 │           art. 43a § 3 — co najmniej 10 000 zł
-│       ⚠️ Weryfikuj progi: ustawa o wychowaniu w trzeźwości, art. 46 ust. 2-3
+│       ⚠️ Progi: stan nietrzeźwości — art. 115 §16 KK; stan po użyciu alkoholu
+│          — ustawa o wychowaniu w trzeźwości, art. 46 ust. 2
 │
 └─ Wypadek drogowy (niezależnie od alkoholu):
     CZY NASTĄPIŁ SKUTEK?

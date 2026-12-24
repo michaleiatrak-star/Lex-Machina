@@ -27,8 +27,8 @@ przepisem z tego modułu.
 
 ## 1. PODSTAWA PRAWNA — ART. 23a KPK
 
-Mediacja trafiła do polskiego procesu karnego na mocy **art. 23a Kodeksu
-postępowania karnego z 6.06.1997 r.**, wprowadzonego w życie **1.07.2003 r.**
+Mediację przewidywał już pierwotny art. 320 KPK z 6.06.1997 r. (postępowanie przygotowawcze);
+**art. 23a KPK** wprowadzono od **1.07.2003 r.**
 Od **1.07.2015 r.** postępowanie mediacyjne jest możliwe również **w
 sprawach o wykroczenia** (odpowiednie stosowanie art. 23a KPK w postępowaniu
 w sprawach o wykroczenia, KPSW).
@@ -136,8 +136,9 @@ odrębnej, aktualnej weryfikacji orzecznictwa/doktryny online.
   również w mediacji karnej — ten moduł dostarcza wyłącznie specyfikę
   karnoprawną (podstawa ustawowa, przesłanki, poufność/art. 178a).
 - **`dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-KPC-arbitraz-mediacja-ADR.md`** — status mediatora
-  (zwykły/stały/KRM) dotyczy również mediatorów w sprawach karnych —
-  nie duplikuj, odsyłaj tam.
+  CYWILNEGO (zwykły/stały/KRM). ⛔ W sprawach karnych obowiązuje odrębny reżim: rozp. MS z 7.05.2015
+  (Dz.U. 2015 poz. 716) — wykaz instytucji i osób prowadzony w sądzie okręgowym (§ 2); spoza wykazu
+  tylko wyjątkowo (§ 8 ust. 2).
 - **`mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md`** — ugoda z
   mediacji karnej bywa istotną okolicznością przy orzekaniu o warunkowym
   zawieszeniu/umorzeniu — sprawdź powiązanie przy analizie konkretnej sprawy.

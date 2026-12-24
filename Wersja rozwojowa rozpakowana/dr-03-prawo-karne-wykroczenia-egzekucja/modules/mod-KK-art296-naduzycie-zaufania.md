@@ -15,7 +15,7 @@
 ## DRZEWO N.1 — NADUŻYCIE ZAUFANIA (art. 296 KK)
 
 ```
-START: Czy sprawca jest OBOWIĄZANY na podstawie przepisu prawa, decyzji
+START: Czy sprawca jest OBOWIĄZANY na podstawie przepisu ustawy, decyzji
 właściwego organu, umowy do zajmowania się SPRAWAMI MAJĄTKOWYMI lub
 DZIAŁALNOŚCIĄ GOSPODARCZĄ innej osoby fizycznej, prawnej albo jednostki
 organizacyjnej niemającej osobowości prawnej?
@@ -32,7 +32,7 @@ organizacyjnej niemającej osobowości prawnej?
    ├─ Działanie W CELU OSIĄGNIĘCIA KORZYŚCI MAJĄTKOWEJ (art. 296 §2)
    │  → 6 m-cy – 8 lat (typ kwalifikowany podmiotowo — motyw korzyści)
    │
-   ├─ Szkoda WIELKIEJ WARTOŚCI (art. 296 §3, w zw. z art. 115 §6) →
+   ├─ Szkoda W WIELKICH ROZMIARACH, ponad 1 000 000 zł (art. 296 §3, w zw. z art. 115 §7a i §6) →
    │  1-10 lat
    │
    ├─ Typ NIEUMYŚLNY — do czynu z §1 lub §3 (art. 296 §4) → do 3 lat
@@ -72,8 +72,8 @@ art. 296a (dwa różne dobra chronione: majątek zarządzanego podmiotu
 ORAZ uczciwość obrotu gospodarczego).
 
 ⚠️ **"Znaczna szkoda" — próg kwotowy** (art. 115 §7 w zw. z §5 KK) —
-sprawdzaj aktualną wartość progową (indeksowaną), nie zakładaj z
-pamięci — częsty błąd w kwalifikacji, bo próg bywa zmieniany.
+ponad 200 000 zł w czasie popełnienia czynu; próg jest kwotą stałą z ustawy,
+nie podlega indeksacji.
 
 ---
 

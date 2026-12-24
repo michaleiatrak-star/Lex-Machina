@@ -129,7 +129,7 @@ nagana; osoba, pod której nadzór odpowiedzialny oddano nieletniego — surowie
 ### Art. 106 — zagrożenie małoletniego do lat 7
 
 Obowiązany do opieki lub nadzoru nad małoletnim DO LAT 7 albo inną osobą
-niezdolną rozpoznać niebezpieczeństwo dopuszcza do jej przebywania w
+niezdolną rozpoznać niebezpieczeństwo lub obronić się przed nim dopuszcza do jej przebywania w
 okolicznościach niebezpiecznych dla zdrowia → grzywna albo nagana.
 
 ### ⭐ Art. 107 — ZŁOŚLIWE NIEPOKOJENIE (przepis CENTRALNY, jeden z najczęściej stosowanych w praktyce)
@@ -195,10 +195,13 @@ niespełniającej norm sanitarnych i jej zanieczyszczanie.
 ### Art. 110-114 (przegląd skrócony, ⚠️ dokładna treść częściowo potwierdzona)
 
 ```
-110 — zatrudnianie na stanowisku nieodpowiednim ze względu na stan zdrowia
+110 — zatrudnianie przy pracy grożącej przeniesieniem zakażenia na inne osoby kogoś,
+      kto ze względu na stan zdrowia nie może jej wykonywać albo utrzymać higieny
 111 — niedopełnienie obowiązku zapewnienia stanu sanitarnego w produkcji/
       obrocie środkami spożywczymi
-113 — niezachowanie należytej czystości przy świadczeniu usług
+113 — niezachowanie należytej czystości przy świadczeniu usług w żywieniu zbiorowym,
+      kąpieliskach, zakładach fryzjerskich, kosmetycznych, pralniczych lub noclegowych
+      albo dopuszczenie do nich osoby dotkniętej chorobą zakaźną
 114 — odmowa udzielenia wyjaśnień organowi służby zdrowia
 ```
 

@@ -93,7 +93,8 @@ Kwotę ogłasza **minister właściwy do spraw gospodarki** w Monitorze Polskim
 | równa lub wyższa od 50 000 zł | **100 EUR** | art. 10 ust. 1 pkt 3 |
 
 ⚠️ Przysługuje **bez wezwania**, od dnia nabycia uprawnienia do odsetek, i **od
-każdej transakcji** (ust. 3). Przeliczenie po **średnim kursie euro NBP
+każdej transakcji** (ust. 3; przy świadczeniu spełnianym częściami — od każdej niezapłaconej części, art. 11 ust. 2 pkt 2).
+Przeliczenie po **średnim kursie euro NBP
 z ostatniego dnia roboczego miesiąca poprzedzającego** miesiąc wymagalności
 (ust. 1a) — nie po kursie z dnia zapłaty. Obok rekompensaty przysługuje zwrot
 kosztów **przewyższających** tę kwotę w uzasadnionej wysokości (ust. 2).
@@ -193,8 +194,7 @@ powoływać **art. 27 ust. 1** i kwotę zmniejszającą.
 
 ⚠️ Po tekście jednolitym `Dz.U. 2026 poz. 592` ogłoszono nowelizację
 `Dz.U. 2026 poz. 779` (ustawa z 15.05.2026 o zmianie ustawy o PIT, CIT
-i o zryczałtowanym podatku dochodowym) — ⛔ **przy sprawie sprawdzić, czy dotknęła
-art. 27**; ta sesja odczytała skalę z tekstu jednolitego.
+i o zryczałtowanym podatku dochodowym) — **art. 27 nie zmieniła**; późniejsze nowelizacje sprawdzić przy sprawie.
 
 ⛔ Progi VAT (zwolnienie podmiotowe, mały podatnik), limity ryczałtu, stawki CIT
 i danina solidarnościowa **nie są tu przepisywane** — dziedzina

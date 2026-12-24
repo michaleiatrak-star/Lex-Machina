@@ -22,6 +22,7 @@ biurach związków JST i jednostek administracyjnych JST.
 
 **Poza ustawą:** pracownicy spółek komunalnych (np. sp. z o.o. gminy) – spółka nie jest jednostką z art. 2 UPS;
 stosunek pracy wyłącznie wg Kodeksu pracy (ew. ustawa kominowa / o zasadach kształtowania wynagrodzeń dla zarządu).
+Pracownicy jednostek z art. 2, których status określają odrębne przepisy (np. nauczyciele – Karta Nauczyciela), także są poza UPS (art. 3).
 Członkowie zarządu gminnej osoby prawnej składają jednak oświadczenia majątkowe (art. 24h ust. 1 USG).
 
 ## Podstawy zatrudnienia (art. 4 ust. 1 UPS)

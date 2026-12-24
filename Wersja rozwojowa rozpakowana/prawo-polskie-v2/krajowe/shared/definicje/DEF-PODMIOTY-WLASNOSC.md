@@ -46,6 +46,7 @@ DEFINICJA USTAWOWA (art. 4 ust. 1 Prawa przedsiębiorców):
 DZIAŁALNOŚĆ NIEEWIDENCJONOWANA (art. 5 Prawa przedsiębiorców):
   Nie jest działalnością gosp. gdy przychód ≤ 225% min. wynagrodzenia w kwartale
   + nie wykonywała działalności w ostatnich 60 miesiącach
+  Nie dotyczy działalności wykonywanej w ramach umowy spółki cywilnej (art. 5 ust. 5)
   → weryfikuj: web_search "działalność nieewidencjonowana limit 2025 2026"
 
 MIKRO/MAŁY/ŚREDNI PRZEDSIĘBIORCA (art. 7 Prawa przedsiębiorców):

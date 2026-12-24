@@ -67,8 +67,9 @@ pełnieniem obowiązków?
 ## DRZEWO F.3 — CZYNNA NAPAŚĆ NA FUNKCJONARIUSZA (art. 223 KK)
 
 ```
-START: Czy naruszenie nietykalności (art. 222) połączone było z
-DZIAŁANIEM WSPÓLNYM Z INNĄ OSOBĄ lub UŻYCIEM BRONI PALNEJ, NOŻA lub
+START: Czy sprawca dopuścił się CZYNNEJ NAPAŚCI na funkcjonariusza lub osobę
+przybraną (skutek w postaci naruszenia nietykalności NIE jest wymagany),
+działając WSPÓLNIE I W POROZUMIENIU Z INNĄ OSOBĄ lub z UŻYCIEM BRONI PALNEJ, NOŻA lub
 INNEGO PODOBNIE NIEBEZPIECZNEGO PRZEDMIOTU albo ŚRODKA OBEZWŁADNIAJĄCEGO?
 │
 └─ TAK → art. 223 §1 KK → od roku do 10 lat (typ kwalifikowany względem
@@ -86,7 +87,7 @@ INNEGO PODOBNIE NIEBEZPIECZNEGO PRZEDMIOTU albo ŚRODKA OBEZWŁADNIAJĄCEGO?
 ```
 START: Czy sprawca przemocą lub groźbą bezprawną wywierał wpływ na
 czynności urzędowe funkcjonariusza (zmuszał do przedsięwzięcia lub
-zaniechania prawnej czynności) LUB stawiał OPÓR czynności służbowej?
+zaniechania prawnej czynności)? Sam bierny opór, bez przemocy lub groźby, nie wypełnia art. 224.
 │
 ├─ Wpływ przemocą lub groźbą na czynności urzędowe organu (art. 224 §1)
 │  → do 3 lat

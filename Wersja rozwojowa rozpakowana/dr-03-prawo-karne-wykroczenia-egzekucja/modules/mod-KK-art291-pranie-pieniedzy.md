@@ -35,7 +35,9 @@ Art. 294 § 1:  art. 291 § 1 przy mieniu znacznej wartości — 1–10 lat (art
 ## Pranie pieniędzy (art. 299 KK)
 ```
 Art. 299 § 1:  Przyjmowanie, posiadanie, używanie, przekazywanie, wywożenie za granicę,
-               pomaganie w przeniesieniu własności — środków z przestępstwa — 6 miesięcy–8 lat
+               pomaganie w przeniesieniu własności, ukrywanie, transfer lub konwersja albo inne czynności
+               mogące udaremnić lub znacznie utrudnić stwierdzenie przestępnego pochodzenia
+               — mienia z korzyści związanych z popełnieniem czynu zabronionego — 6 miesięcy–8 lat
 Art. 299 § 2:  ⚠️ POPRAWKA 2026-07-26b (FAZA 3E/ZASADA 14 — korekta
                WŁASNEGO błędu z poprzedniej edycji tej samej sesji:
                pomylono treść §2 z §5). §2 dotyczy PRACOWNIKA lub osoby
@@ -167,10 +169,10 @@ poprawności samej faktury.
   przepływy dla zatarcia śladu)
 □ MIESZANIE legalnych i nielegalnych przychodów w RAMACH tej samej
   działalności (utrudnia rozdzielenie w toku kontroli)
-□ Wykorzystanie KRYPTOWALUT — obszar SŁABIEJ uregulowany, sygnalizowany
-  przez KNF jako obszar podwyższonego ryzyka nadużyć (⚠️ zweryfikuj
-  aktualny stan regulacji AML dla kryptoaktywów — MICA/pakiet unijny —
-  przy konkretnej sprawie, dynamicznie zmieniające się otoczenie prawne)
+□ Wykorzystanie KRYPTOWALUT — obszar UREGULOWANY: rozporządzenie (UE) 2023/1114 (MiCA)
+  stosuje się od 30.12.2024, a podmioty prowadzące wymianę, pośrednictwo lub rachunki walut
+  wirtualnych są instytucjami obowiązanymi (art. 2 ust. 1 pkt 12 ustawy AML, t.j. Dz.U. 2025
+  poz. 644) — szczegóły: `dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-MiCA-kryptoaktywa.md`
 ```
 
 ### Ryzyko dla członków zarządu/pełnomocników "nieświadomych"
@@ -216,7 +218,8 @@ Czynny żal (art. 299 § 8): dobrowolne ujawnienie osób i okoliczności, jeżel
   przestępstwu — przepis nie wymaga ujawnienia przed wszczęciem postępowania
 Przepadek: obligatoryjny (art. 299 § 7); nie orzeka się go w całości lub części, gdy przedmiot,
   korzyść lub równowartość podlega zwrotowi pokrzywdzonemu lub innemu podmiotowi
-Przestępstwo bazowe: wystarczy, że środki pochodzą z JAKIEGOKOLWIEK przestępstwa
+Czyn bazowy: wystarczy, że mienie pochodzi z korzyści związanych z popełnieniem JAKIEGOKOLWIEK
+  czynu zabronionego (ustawa nie mówi „przestępstwa”)
 ```
 
 ## Weryfikacja online

@@ -27,11 +27,13 @@ ELEMENTY OBLIGATORYJNE (art. 107 §1 KPA — weryfikuj aktualne):
   4. Powołanie podstawy prawnej
   5. ROZSTRZYGNIĘCIE
   6. Uzasadnienie faktyczne i prawne
-  7. Pouczenie (środki zaskarżenia)
+  7. Pouczenie o odwołaniu oraz o prawie do zrzeczenia się odwołania i skutkach zrzeczenia
+     (+ pkt 9: o powództwie, sprzeciwie lub skardze do sądu, opłacie i prawie pomocy, gdy przysługują)
   8. Podpis z podaniem imienia, nazwiska, stanowiska
 
-BRAK UZASADNIENIA lub BRAKI ISTOTNE = wada decyzji → odwołanie (art. 127 § 1 KPA); organ II instancji może uchylić i przekazać sprawę (art. 138 § 2 KPA), a na taką decyzję służy SPRZECIW do WSA w 14 dni, nie skarga (art. 64a, 64c § 1 PPSA)
+BRAK UZASADNIENIA lub BRAKI ISTOTNE = wada decyzji → odwołanie (art. 127 § 1 KPA); organ II instancji może uchylić i przekazać sprawę tylko przy naruszeniu przepisów postępowania, gdy ponadto konieczny do wyjaśnienia zakres sprawy ma istotny wpływ na rozstrzygnięcie (art. 138 § 2 KPA; inaczej orzeka sam, § 1), a na taką decyzję służy SPRZECIW do WSA w 14 dni, nie skarga (art. 64a, 64c § 1 PPSA)
   WYJĄTEK: od uzasadnienia można odstąpić, gdy decyzja uwzględnia w całości żądanie strony — ale nie przy spornych interesach stron ani w decyzji wydanej na skutek odwołania (art. 107 § 4 KPA)
+  ⚠️ Decyzja I instancji bez uzasadnienia z powodu uwzględnienia całego żądania jest od razu OSTATECZNA (art. 127 § 1a KPA)
   Organ odwoławczy może uchylić i przekazać do ponownego rozpatrzenia
 ```
 
@@ -49,9 +51,10 @@ BRAK UZASADNIENIA lub BRAKI ISTOTNE = wada decyzji → odwołanie (art. 127 § 1
 ```
 WYKONALNOŚĆ vs OSTATECZNOŚĆ DECYZJI:
   Decyzja WYKONALNA = decyzja nadająca się do egzekucji
-    (może nie być ostateczna — gdy jest zgodna z żądaniem wszystkich stron albo wszystkie
-    strony zrzekły się odwołania, art. 130 § 4 KPA; gdy nadano jej rygor albo podlega wykonaniu
-    z mocy ustawy, § 3)
+    (może nie być ostateczna — gdy jest zgodna z żądaniem wszystkich stron, art. 130 § 4 KPA;
+    gdy nadano jej rygor albo podlega wykonaniu z mocy ustawy, § 3)
+    ⚠️ Zrzeczenie się odwołania przez wszystkie strony: z dniem doręczenia organowi oświadczenia ostatniej z nich
+    decyzja jest OSTATECZNA I PRAWOMOCNA (art. 127a § 2 KPA), więc odpada też skarga do WSA
   Decyzja OSTATECZNA = nie służy od niej odwołanie w toku instancji ani wniosek
     o ponowne rozpatrzenie sprawy (art. 16 § 1 KPA)
   

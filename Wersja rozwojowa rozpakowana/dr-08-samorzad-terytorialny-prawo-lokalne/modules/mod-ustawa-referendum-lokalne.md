@@ -15,10 +15,12 @@ Przedmiot: odwołanie organu JST (rada gminy, rada powiatu, sejmik województwa;
 tylko wójt, burmistrz, prezydent miasta — art. 2),
 samoopodatkowanie mieszkańców, inne ważne sprawy.
 
-Inicjatorzy: organ stanowiący JST (bezwzględna większość) lub mieszkańcy
+Inicjatorzy: organ stanowiący JST (bezwzględna większość; przy odwołaniu wójta z przyczyny innej niż brak absolutorium
+lub wotum zaufania — co najmniej 3/5 ustawowego składu rady, art. 28b ust. 4 USG) lub mieszkańcy
 (10% uprawnionych do głosowania w gminie/powiecie, 5% w województwie).
 Odwołanie organu stanowiącego: wyłącznie na wniosek mieszkańców; odwołanie wójta: także z inicjatywy
-rady gminy w trybie art. 28a albo 28b USG (art. 5 ust. 1–1c). Wniosek mieszkańców o odwołanie można złożyć
+rady gminy w trybie art. 28a albo 28b USG (art. 5 ust. 1–1c), a także po nieudzieleniu wotum zaufania w dwóch
+kolejnych latach (art. 28aa ust. 10 USG). Wniosek mieszkańców o odwołanie można złożyć
 po upływie 10 miesięcy od wyboru organu albo od ostatniego referendum odwoławczego i nie później niż
 8 miesięcy przed końcem kadencji (art. 5 ust. 2).
 
@@ -36,6 +38,8 @@ Decyzja o wniosku:     art. 18 / 24: co do zasady 30 dni dla organu stanowiąceg
                         albo komisarza wyborczego, zależnie od trybu
 Skarga inicjatora:     art. 20 / 26: do sądu administracyjnego w 14 dni od doręczenia odrzucenia
                         (także na bezczynność po 30 dniach); skarga kasacyjna w 14 dni
+Skarga rady gminy:     art. 24a ust. 3: na rozstrzygnięcie wojewody unieważniające uchwałę
+                        o referendum ws. odwołania wójta — 14 dni; skarga kasacyjna w 14 dni
 Protest:               art. 66: 7 dni od ogłoszenia wyniku w wojewódzkim dzienniku urzędowym,
                         rozpatruje sąd okręgowy
 Dzień referendum:      art. 21 / 27: dzień wolny od pracy, najpóźniej w 50. dniu
@@ -44,6 +48,9 @@ Dzień referendum:      art. 21 / 27: dzień wolny od pracy, najpóźniej w 50. 
 Odwołanie organu:      wniosek mieszkańców rozpoznaje komisarz wyborczy; uchwałę
                         rady gminy o referendum ws. odwołania wójta przewodniczący
                         przekazuje komisarzowi (art. 22-24a)
+Skutek dla rady:       art. 67 ust. 3: w ważnym referendum z inicjatywy rady (przyczyna inna niż
+                        brak absolutorium) ponad połowa głosów przeciw odwołaniu wójta
+                        = działalność rady kończy się z mocy prawa
 ```
 
 ## Weryfikacja online

@@ -29,6 +29,8 @@
 **Błędna kwalifikacja:** art. 278 §1 KK
 **Prawidłowa kwalifikacja:** art. 119 §1 KW
 **Klucz:** Próg 800 zł od 01.10.2023 r. — weryfikuj zawsze w ELI (RZĄD 1).
+⛔ Bez względu na wartość przestępstwo: kradzież szczególnie zuchwała lub z włamaniem (art. 130 §2 KW),
+a także kradzież broni, amunicji, materiałów lub przyrządów wybuchowych (art. 130 §1 KW).
 **Pułapka:** Kartka z obliczeniami wartości = potencjalny dowód czynu ciągłego.
 
 ---
@@ -132,7 +134,7 @@ AKTY PRAWNE (weryfikuj aktualność przed użyciem):
 
 | Czyn | Przepis | Tryb | Min. | Max. |
 |---|---|---|---|---|
-| Kradzież — wykroczenie (≤800 zł) | art. 119 §1 KW | z urzędu | — | areszt 30 dni |
+| Kradzież — wykroczenie (≤800 zł) | art. 119 §1 KW | z urzędu; na szkodę osoby najbliższej — na żądanie (§ 3) | — | areszt 30 dni |
 | Kradzież (>800 zł) | art. 278 §1 KK | z urzędu; na szkodę osoby najbliższej — na wniosek (§ 4) | 3 m-ce | 5 lat |
 | Kradzież z włamaniem | art. 279 §1 KK | z urzędu; na szkodę osoby najbliższej — na wniosek (§ 2) | 1 rok | 10 lat |
 | Rozbój | art. 280 §1 KK | z urzędu | 2 lata | 15 lat |

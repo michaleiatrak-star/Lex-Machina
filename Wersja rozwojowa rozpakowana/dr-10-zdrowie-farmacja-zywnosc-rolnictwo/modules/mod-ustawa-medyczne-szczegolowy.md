@@ -24,10 +24,11 @@ Wniosek do FKZM (Fundusz Kompensacyjny Zdarzeń Medycznych) — art. 67t ust. 3 
 (t.j. `Dz.U. 2024 poz. 581`, ✅ RZĄD 1 2026-09-16f; poprzednio błędnie „ust. 8"):
   → rok od dowiedzenia się o zakażeniu, uszkodzeniu ciała, rozstroju zdrowia albo śmierci
   → nie dłużej niż 3 lata od zdarzenia; opłata od wniosku — art. 67t ust. 4–6 (waloryzowana)
+  → w czasie postępowania przedawnienie roszczeń cywilnych nie biegnie (art. 67w ust. 2)
 Decyzja Prezesa NFZ (objęcie ubezpieczeniem, prawo do świadczeń — art. 109 USOZ):
   → ostateczna, bez odwołania; skarga do WSA 30 dni od doręczenia (art. 109 ust. 5 USOZ, art. 53 §1 PPSA)
 Skarga do RPP:                   brak terminu zawitego
-Skarga do rzecznika odpowiedzialności zawodowej: wszczęcie do 3 lat od czynu, karalność 5 lat (art. 64 UIL)
+Skarga do rzecznika odpowiedzialności zawodowej: wszczęcie do 3 lat od czynu, karalność 5 lat, a gdy czyn jest też przestępstwem — nie krócej niż karalność przestępstwa (art. 64 ust. 1, 3 i 4 UIL); bieg terminu na wszczęcie przerywa każda czynność rzecznika (ust. 2)
 ```
 
 ## FAZA 0 — INTAKE
@@ -71,7 +72,7 @@ PROCEDURA:
   → po prawomocności: 30 dni na oświadczenie o przyjęciu lub rezygnacji (art. 67zc); milczenie = utrata świadczenia (ust. 3)
 
 ⚠️ PRZYJĘCIE ŚWIADCZENIA Z FKZM = ZAMKNIĘCIE ŚCIEŻKI SĄDOWEJ dla szkód ujawnionych do dnia wniosku (art. 67zc ust. 2)
-  Rozważ dokładnie przed akceptacją — toczący się lub prawomocnie zakończony proces cywilny wyklucza FKZM (art. 67v)
+  Rozważ dokładnie przed akceptacją — FKZM wyklucza (art. 67v): proces cywilny w toku lub prawomocnie osądzony, uzyskane już odszkodowanie, renta lub zadośćuczynienie od odpowiedzialnego (także z jego OC) oraz orzeczony na rzecz wnioskodawcy obowiązek naprawienia szkody, zadośćuczynienie lub nawiązka
 ```
 
 ### B. POZEW CYWILNY
@@ -82,6 +83,8 @@ PODSTAWY PRAWNE:
   → Art. 444 KC (odszkodowanie za szkodę na osobie)
   → Art. 445 KC (zadośćuczynienie za doznaną krzywdę)
   → Art. 446 KC (roszczenia po śmierci pacjenta — bliscy)
+  → Art. 4 ust. 1 u.p.p. w zw. z art. 448 KC (zadośćuczynienie za zawinione naruszenie praw pacjenta,
+    np. brak zgody; wyłączenia w ust. 3, m.in. dostęp do dokumentacji)
   → Art. 471 KC (nienależyte wykonanie umowy — odpow. kontraktowa)
 
 CIĘŻAR DOWODU:

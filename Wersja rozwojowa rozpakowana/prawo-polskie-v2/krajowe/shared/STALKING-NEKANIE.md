@@ -55,6 +55,9 @@ Krok 4: ŚRODKI OCHRONY
   → Natychmiastowe: dozór Policji z zakazem kontaktowania się i zbliżania (art. 275 §2 KPK);
     nakaz opuszczenia lokalu / zakaz zbliżania z art. 275a KPK — tylko przy przemocy wobec
     osoby wspólnie zamieszkującej
+  → Sprawca przemocy domowej (także były partner), zagrożenie życia lub zdrowia: Policja sama wydaje nakaz opuszczenia
+    mieszkania i zakaz zbliżania się do niego (art. 15aa ustawy o Policji) oraz zakaz zbliżania się do osoby, kontaktowania
+    się lub wstępu do szkoły/pracy (art. 15aaa) — wspólne zamieszkiwanie nie jest warunkiem zakazów z art. 15aaa
   → Przez sąd (w wyroku): zakaz zbliżania/kontaktowania (art. 41a KK) + elektroniczny dozór
   → Cywilne (równoległe): pozew o ochronę dóbr osobistych + zabezpieczenie (art. 755 KPC)
 ```

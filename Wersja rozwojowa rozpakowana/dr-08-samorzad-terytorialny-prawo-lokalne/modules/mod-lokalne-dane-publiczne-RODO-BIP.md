@@ -41,7 +41,7 @@ Ustal:
 - Ograniczenia: tajemnice ustawowo chronione (art. 5 ust. 1 UDIP), prywatność osoby fizycznej i tajemnica przedsiębiorcy (art. 5 ust. 2). Prywatność NIE chroni osób pełniących funkcje publiczne w zakresie związanym z funkcją ani osoby, która z prawa zrezygnowała.
 - Sesje rady gminy, rady powiatu i sejmiku: transmisja i nagranie, nagranie w BIP i na stronie jednostki (art. 20 ust. 1b USG, art. 15 ust. 1a USP, art. 21 ust. 1a USW). Obywatel ma wstęp na sesje i posiedzenia komisji oraz dostęp do protokołów (art. 11b ust. 2 USG).
 - Oświadczenia majątkowe: jawne i publikowane w BIP, Z WYŁĄCZENIEM adresu zamieszkania i miejsca położenia nieruchomości (art. 24i USG, art. 25d USP, art. 27d USW).
-- Umowy: informacje o umowach będących zamówieniami w rozumieniu PZP, zawartych co najmniej w formie dokumentowej, kierownik jednostki wpisuje do Centralnego Rejestru Umów JSFP (art. 34a ust. 1 UFP; wyłączenia w ust. 5).
+- Umowy: informacje o umowach będących zamówieniami w rozumieniu PZP, zawartych co najmniej w formie dokumentowej, kierownik jednostki wpisuje do Centralnego Rejestru Umów JSFP (art. 34a ust. 1 UFP; wyłączenia w ust. 5), w 30 dni od zawarcia lub zmiany (ust. 10). Dotyczy to tylko umów zawartych od 1.07.2026; informację o wcześniejszych uzyskuje się z BIP albo na wniosek.
 
 ## Kwalifikacja: dane osobowe w publikacji
 1. Podstawą publikacji przez organ jest obowiązek prawny albo zadanie publiczne (art. 6 ust. 1 lit. c i e RODO), określone w prawie UE lub krajowym (art. 6 ust. 3). Organ w ramach swoich zadań NIE powołuje się na prawnie uzasadniony interes (art. 6 ust. 1 akapit drugi).

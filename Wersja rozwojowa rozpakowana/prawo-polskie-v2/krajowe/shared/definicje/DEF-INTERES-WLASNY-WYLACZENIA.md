@@ -81,6 +81,8 @@ WYŁĄCZENIE Z MOCY USTAWY (art. 48 KPC, "iudex inhabilis") — 6 przesłanek:
      w których występował jako prokurator
   6. Sprawy o odszkodowanie za szkodę z wydania prawomocnego orzeczenia,
      jeśli sędzia brał udział w jego wydaniu
+  Ponadto (art. 48 § 3): sędzia, który brał udział w wydaniu orzeczenia objętego skargą o wznowienie
+  lub skargą nadzwyczajną, nie może orzekać co do tej skargi
 
   → Wyłączenie z mocy ustawy = AUTOMATYCZNE, nie wymaga wniosku;
     rozpoznanie sprawy przez sędziego podlegającego wyłączeniu = NIEWAŻNOŚĆ POSTĘPOWANIA
@@ -123,7 +125,7 @@ WYŁĄCZENIE NA WNIOSEK (art. 49 KPC, "iudex suspectus"):
   Uchwała RM nr 162 z 18.12.2024 r. FORMALIZUJE tę praktykę (uzasadnienie:
   RM uznaje obecny skład TK za "niezdolny do wykonywania zadań" — kryzys
   konstytucyjny dot. statusu samego TK).
-  TK (wyrok 23.09.2025 + postanowienie SK 34/24 z 15.07.2025 + wyrok P 3/25):
+  TK (postanowienie SK 34/24 z 15.07.2025 + wyrok P 3/25 z 23.09.2025):
   publikacja w Dz.U. to czynność TECHNICZNA — wyrok wiąże OD OGŁOSZENIA na
   sali rozpraw, niezależnie od (nie)publikacji. TK: "sententia non existens"
   nie istnieje w polskim porządku — żaden organ nie może "unieważnić" wyroku

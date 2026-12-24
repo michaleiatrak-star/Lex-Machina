@@ -86,7 +86,7 @@ Protokoły sesji:
 
 ## 4. QUALITY GATE / OUTPUT
 
-**Quality gate:** Statut uchwalony i opublikowany? Quorum zachowane? Inicjatywa uchwałodawcza — próg z ustawy (gmina: art. 41a ust. 2 USG; województwo: 1000 osób, art. 89a ust. 2 USW)?
+**Quality gate:** Statut uchwalony i opublikowany? Quorum zachowane? Inicjatywa uchwałodawcza — próg z ustawy (gmina: art. 41a ust. 2 USG; powiat: 300 osób do 100 000 mieszkańców, 500 powyżej, art. 42a ust. 2 USP; województwo: 1000 osób, art. 89a ust. 2 USW)?
 
 **Output:** Kwalifikacja procedury → podstawa prawna → naruszenie → środek → rekomendacja.
 

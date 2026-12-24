@@ -20,7 +20,7 @@
 ## 1. CORE
 
 ### Zakres
-Skarga na uchwałę lub zarządzenie JST naruszające interes prawny skarżącego (art. 101 USG / art. 87 USP / art. 90 USW — ten ostatni tylko na przepis aktu prawa miejscowego), skarga na bezczynność w podjęciu uchwały (art. 101a USG / art. 88 USP / art. 91 USW), termin i tryb wniesienia (bez wezwania — uchylone), właściwość WSA, skutki wyroku stwierdzającego nieważność; granica roku z art. 94 USG.
+Skarga na uchwałę lub zarządzenie JST naruszające interes prawny skarżącego (art. 101 USG / art. 87 USP / art. 90 USW — ten ostatni tylko na przepis aktu prawa miejscowego; na przepis prawa miejscowego wojewody lub organu niezespolonej administracji rządowej — art. 63 UWoj), skarga na bezczynność w podjęciu uchwały (art. 101a USG / art. 88 USP / art. 91 USW), termin i tryb wniesienia (bez wezwania — uchylone), właściwość WSA, skutki wyroku stwierdzającego nieważność; granica roku z art. 94 USG.
 
 ⛔ **Poprawione 2026-12-03 (zgł. #168, ELI):** wezwanie do usunięcia naruszenia przed skargą NIE obowiązuje — art. 101 ust. 3 USG i art. 52 § 4 PPSA są uchylone; skargę wnosi się za pośrednictwem organu (art. 54 § 1 PPSA), a nie bezpośrednio do WSA.
 
@@ -72,7 +72,8 @@ SKARGA DO WSA — w każdym czasie (art. 53 § 2a PPSA)
   → Nie przysługuje, jeżeli w sprawie orzekał już sąd i skargę oddalił (art. 101 ust. 2)
 
 WSA może:
-  → Stwierdzić nieważność aktu (całość lub część)
+  → Stwierdzić nieważność aktu (całość lub część); decyzje wydane na jego podstawie nie upadają same —
+    podlegają wzruszeniu w trybie KPA albo szczególnym (art. 147 § 2 PPSA)
   → Stwierdzić niezgodność z prawem (gdy nie można stwierdzić nieważności)
   → Oddalić skargę
 

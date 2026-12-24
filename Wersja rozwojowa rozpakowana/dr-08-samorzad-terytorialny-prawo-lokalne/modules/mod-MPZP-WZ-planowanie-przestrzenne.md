@@ -98,8 +98,9 @@ PROCEDURA (skrócona względem zwykłego MPZP):
      „sprawdza wymogi formalne … z 3 do 14 dni roboczych”; DU/2026/781
      art. 1 pkt 8 lit. c; wnioski sprzed 1.07.2026 — art. 10 ust. 3 tej ustawy)
   2a. Rada gminy MOŻE wyrazić zgodę na przystąpienie (art. 37ec ust. 1); bez
-     zgody procedura nie rusza (wyjątek: ZPI tylko dla OZE innych niż
-     elektrownie wiatrowe — ust. 6 pkt 1).
+     zgody procedura nie rusza (wyjątek: inwestycja główna to
+     wyłącznie OZE inne niż elektrownie wiatrowe, a ZPI nie dotyczy
+     warunków z art. 27b ust. 2 — ust. 6 pkt 1).
   3. NEGOCJACJE z inwestorem nad treścią UMOWY URBANISTYCZNEJ — organ
      MOŻE odstąpić od negocjacji w każdej chwili, informując radę gminy.
   4. Równoległe (nie sekwencyjne, jak w zwykłym MPZP) opiniowanie,
@@ -123,8 +124,11 @@ PROCEDURA (skrócona względem zwykłego MPZP):
      (art. 37ec ust. 1a); WSA rozpoznaje skargę na ZPI w 2 mies.
      (art. 37efa); sprawy w toku — art. 10 ust. 3–4 ustawy 2026/781.
 
-HIERARCHIA ZGODNOŚCI (obowiązkowa): ZPI musi być zgodny z (1) strategią
-  rozwoju gminy, (2) strategią ponadlokalną, (3) planem ogólnym gminy.
+HIERARCHIA ZGODNOŚCI (obowiązkowa): ZPI musi być zgodny z planem ogólnym
+  gminy (art. 20 ust. 1), a politykę przestrzenną ze strategii rozwoju
+  gminy lub ponadlokalnej uwzględnia się (art. 15 ust. 1), o ile gmina ma
+  strategię, której opracowanie wszczęto od 24.09.2023 (art. 51 ust. 2
+  ustawy 2023/1688).
   Studia utraciły moc najpóźniej z upływem 31.08.2026 (art. 65 ust. 1
   ustawy 2023/1688 w brzmieniu DU/2026/781); od utraty mocy studium
   uchwalenie planu miejscowego, w tym ZPI (art. 37n ust. 2), wymaga planu
@@ -156,10 +160,13 @@ Główne, UDOKUMENTOWANE wzorce:
    Przykład realny (prawo.pl, listopad 2025): Wojewoda Opolski
    unieważnił W CAŁOŚCI uchwałę o przystąpieniu do ZPI dla elektrowni
    wiatrowych w Korfantowie — uznano, że planem objęto TERENY
-   NIEZWIĄZANE ani z inwestycją główną, ani z uzupełniającą. ZPI MOŻE
-   obejmować WYŁĄCZNIE obszar SŁUŻĄCY realizacji inwestycji — próba
-   "przemycenia" szerszego przeznaczenia terenu pod pretekstem
-   pojedynczej inwestycji jest nadużyciem wykrywanym przez nadzór.
+   NIEZWIĄZANE ani z inwestycją główną, ani z uzupełniającą. ⛔ NIEAKTUALNE: NSA
+   uchylił to rozstrzygnięcie i wyrok WSA (15.04.2026, II OSK 7/26):
+   elektrownie wiatrowe można lokalizować w ZPI, a obszar inwestycji
+   głównej określa się z uwzględnieniem art. 7 ust. 1 pkt 2 ustawy
+   o inwestycjach w zakresie elektrowni wiatrowych. Od 1.07.2026 ZPI
+   obejmuje „co najmniej” obszar obu inwestycji (art. 37ea ust. 2,
+   DU/2026/781; także wnioski wcześniejsze — art. 10 ust. 3 tej ustawy).
 
 2) ⭐⭐⭐ WYŻSZY WSKAŹNIK ZABUDOWY NIŻ DOZWOLONY W STUDIUM/PLANIE
    OGÓLNYM — kluczowy, najczęściej wskazywany problem (norekwspolnicy.pl):
@@ -211,8 +218,8 @@ Główne, UDOKUMENTOWANE wzorce:
    OSŁABIA kontrolę demokratyczną: rada NIE MOŻE wprowadzić poprawek do
    już wynegocjowanego przez wójta/prezydenta projektu — może TYLKO
    przyjąć w całości lub odrzucić. W praktyce oznacza to, że
-   NEGOCJACJE z inwestorem (prowadzone przez organ WYKONAWCZY, nie
-   uchwałodawczy) faktycznie PRZESĄDZAJĄ treść planu, a rola rady
+   NEGOCJACJE z inwestorem (prowadzone przez organ WYKONAWCZY, z udziałem
+   osoby wyznaczonej przez radę albo jej przewodniczącego — art. 37ee) faktycznie PRZESĄDZAJĄ treść planu, a rola rady
    sprowadza się do formalnej ratyfikacji lub odrzucenia w całości —
    przy dużych, kosztownych projektach RADA MOŻE być pod PRESJĄ, by nie
    "wywalać" wielomiesięcznych negocjacji przez odrzucenie, nawet gdy
@@ -236,9 +243,9 @@ Główne, UDOKUMENTOWANE wzorce:
 inwestycji/mieszkańca):**
 ```
 DLA STRONY KWESTIONUJĄCEJ ZPI (mieszkaniec, konkurent, organizacja
-  społeczna): sprawdź w PIERWSZEJ kolejności — (a) czy obszar objęty ZPI
-  nie wykracza poza teren służący inwestycji głównej/uzupełniającej
-  (wzorzec 1); (b) czy wskaźniki zabudowy w ZPI mieszczą się w
+  społeczna): sprawdź w PIERWSZEJ kolejności — (a) czy ZPI obejmuje co najmniej
+  obszar inwestycji głównej i uzupełniającej (art. 37ea ust. 2–2a; samo
+  objęcie szerszego terenu nie jest już wadą — wzorzec 1); (b) czy wskaźniki zabudowy w ZPI mieszczą się w
   parametrach studium/planu ogólnego (wzorzec 2 — NAJCZĘSTSZY punkt
   zaczepienia w rozstrzygnięciach nadzorczych); (c) czy konsultacje
   społeczne faktycznie umożliwiły realny udział (godziny, forma,

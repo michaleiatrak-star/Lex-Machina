@@ -42,8 +42,8 @@ Opłata parkingowa i opłata dodatkowa za postój w SPP/ŚSPP:
 LINIA NSA (konsekwentna — weryfikuj orzeczenia.nsa.gov.pl):
   → Wyrok WSA Białystok II SA/Bk 159/24 z 28.05.2024: nie ma przepisu umożliwiającego
     skarżenie działalności zarządcy drogi w zakresie pobierania opłaty dodatkowej art. 13f UDP;
-    kwestionowanie możliwe WYŁĄCZNIE w postępowaniu egzekucyjnym (parafraza, nie cytat;
-    potwierdzone wtórnie: infor.pl, 2026-12-23; CBOSA niedostępna)
+    skarga na niedopuszczalność zażalenia oddalona; kwestionowanie dopiero w postępowaniu
+    egzekucyjnym (parafraza, nie cytat; pełny tekst: kopia anylawyer.com, 2026-12-24; CBOSA niedostępna)
   → Obrona: ZARZUT w sprawie egzekucji, do WIERZYCIELA przez organ egzekucyjny (art. 33 § 1 UPEA);
     wniesiony w ciągu 7 dni od doręczenia odpisu TW ZAWIESZA egzekucję (art. 35 § 1 UPEA)
 
@@ -204,7 +204,7 @@ POPULARNE SCHEMATY PRYWATNYCH PARKINGOW:
 ## 4. KARTA PARKINGOWA
 
 ```
-Podstawa: art. 8 ust. 1–1b Prawo o ruchu drogowym (weryfikuj w ELI (RZĄD 1) — Dz.U. 2024 poz. 1251)
+Podstawa: art. 8 ust. 1–4 Prawo o ruchu drogowym (weryfikuj w ELI (RZĄD 1) — Dz.U. 2024 poz. 1251)
 Organ wydający: przewodniczący powiatowego zespołu ds. orzekania o niepełnosprawności (art. 8 ust. 4 PRD)
 
 UPRAWNIENIA Z KARTY PARKINGOWEJ:
@@ -213,7 +213,7 @@ UPRAWNIENIA Z KARTY PARKINGOWEJ:
   → Opłata w SPP/ŚSPP: zwolnienie tylko, gdy przewiduje je uchwała rady gminy (sprawdź warunki:
     koperta, widoczność karty)
   ⚠️ Karta nie zwalnia z parkowania w miejscach zabronionych (bezwzględny zakaz)
-  ⚠️ Karta za szybą — musi być czytelna dla kontrolera (wyrok WSA Białystok 2024)
+  ⚠️ Karta za przednią szybą — widoczne zabezpieczenia, numer i data ważności muszą dać się odczytać (art. 8 ust. 3 PRD)
 
 ODMOWA UZNANIA KARTY przez zarządcę:
   → Najpierw: dokumentacja fotograficzna karty w pojeździe (własne zdjęcia)

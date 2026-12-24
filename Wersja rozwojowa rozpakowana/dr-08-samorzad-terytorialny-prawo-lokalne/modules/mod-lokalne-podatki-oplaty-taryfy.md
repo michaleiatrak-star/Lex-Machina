@@ -39,7 +39,10 @@ Taryfy wod-kan (zatwierdzane przez Wody Polskie, nie gminę):
 ### Stawki lokalne — mechanizm
 
 ```
-STAWKI UCHWALANE PRZEZ RADĘ GMINY w granicach maksymalnych z obwieszczenia MF:
+PODATEK ROLNY I LEŚNY: stawki ustawowe; rada może tylko obniżyć cenę żyta albo drewna z komunikatu Prezesa GUS
+  (art. 6 ust. 3 ustawy o podatku rolnym, t.j. Dz.U. 2025 poz. 1344; art. 4 ust. 5 ustawy o podatku leśnym, t.j. Dz.U. 2025 poz. 176)
+
+STAWKI UCHWALANE PRZEZ RADĘ GMINY (podatki i opłaty z UPOL) w granicach maksymalnych z obwieszczenia MF:
   → Obwieszczenie MF: co roku (weryfikuj aktualne!):
     web_search: "stawki maksymalne podatek nieruchomości 2026 MF obwieszczenie"
   → Uchwała rady: przed początkiem roku podatkowego, z ogłoszeniem i co do zasady 14 dniami vacatio (ustawa nie

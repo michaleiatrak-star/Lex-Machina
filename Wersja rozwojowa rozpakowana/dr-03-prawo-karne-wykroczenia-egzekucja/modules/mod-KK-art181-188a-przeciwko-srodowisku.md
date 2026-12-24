@@ -34,8 +34,11 @@ przedsiębiorców, gospodarka odpadami/BDO).
 ⚠️ **Reforma 2022:** ustawa z 22.07.2022 r. o zmianie niektórych ustaw w
 celu przeciwdziałania przestępczości środowiskowej (Dz.U. 2022 poz. 1726)
 — znacząco zaostrzyła i uporządkowała ten rozdział. Zweryfikuj przy
-konkretnej sprawie, czy stan faktyczny sprzed/po tej dacie wpływa na
-kwalifikację (art. 4 §1 KK — ustawa względniejsza).
+konkretnej sprawie, czy czyn popełniono przed 1.09.2022 (wejście w życie: 14 dni od
+ogłoszenia 17.08.2022; 22.07.2022 to tylko data uchwalenia) — art. 4 §1 KK, ustawa względniejsza.
+
+**Nawiązka na NFOŚiGW (art. 47 §2 KK):** 10 000–10 000 000 zł; przy przestępstwie umyślnym sąd
+orzeka ją OBLIGATORYJNIE, przy nieumyślnym — fakultatywnie; niżej tylko w wypadkach z §4.
 
 ---
 

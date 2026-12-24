@@ -17,7 +17,7 @@
 - Ustawa z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim — **Dz.U. 2025 poz. 186 t.j.**; po t.j. zmieniona art. 81 ustawy 2026/912 (od 31.07.2026). ✅ [VER: ELI DU/2017/730 references, 2026-11-11]
 - Rozporządzenie RM z dnia 26 czerwca 2017 r. w sprawie utworzenia w województwie śląskim związku metropolitalnego — **Dz.U. 2017 poz. 1290** (akt wykonawczy ustawy śląskiej, obowiązujący). ✅ [VER: ELI DU/2017/730 references, 2026-11-11]
 
-**Stan na 2026-11-11:** związek pomorski **nie został jeszcze utworzony** — ELI nie wykazuje aktu wykonawczego do ustawy 2026/912 (rozporządzenia RM z art. 5 ust. 1 pkt 1). Ustawa obowiązuje, ale związek powstaje dopiero z dniem wejścia w życie rozporządzenia (art. 10 ust. 1).
+**Stan na 2026-11-11:** związek pomorski **nie został jeszcze utworzony** — ELI nie wykazuje rozporządzenia RM z art. 5 ust. 1 pkt 1 ustawy 2026/912 (jedyny wykazany akt wykonawczy, Dz.U. 2026 poz. 1750, to wzór formularza oświadczenia). Ustawa obowiązuje, ale związek powstaje dopiero z dniem wejścia w życie rozporządzenia (art. 10 ust. 1).
 
 **Weryfikacja:** ELI (RZĄD 1) przed każdym cytowaniem; przy pytaniu o istnienie, skład lub zadania związku pomorskiego — najpierw sprawdzić w ELI, czy rozporządzenie RM zostało wydane (fresh gate).
 
@@ -119,7 +119,7 @@ ELI: https://api.sejm.gov.pl/eli/acts/DU/2017/730 (t.j. i zmiany po t.j.)
 
 - [ ] Czy związek pomorski został utworzony (rozporządzenie RM w ELI) na dzień zdarzenia?
 - [ ] Aktualny tekst ustawy zweryfikowany w ELI (dla śląskiej: brzmienie po 2026/912)?
-- [ ] Zadanie należy do zakresu art. 13 ust. 1 albo wynika ze statutu (ust. 2)?
+- [ ] Zadanie należy do zakresu art. 13 ust. 1 albo wynika ze statutu (ust. 2) lub porozumienia (art. 14)?
 - [ ] Uchwała zgromadzenia spełnia podwójną większość (art. 33 ust. 1)?
 - [ ] Właściwy organ nadzoru wskazany (art. 25)?
 - [ ] Brzmienie przepisów ze źródeł, nie z pamięci modelu?

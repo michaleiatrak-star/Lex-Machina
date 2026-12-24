@@ -46,8 +46,12 @@ Art. 62a u.p.n.: Posiadanie nieznacznej ilości na własny użytek — MOŻLIWE 
 Art. 62a:  Prokurator/sąd MOŻE umorzyć postępowanie o posiadanie nieznacznej ilości
            na własny użytek — orzecznictwo: do ok. 1 g marihuany / 0,5 g amfetaminy
            (wartości orientacyjne — weryfikuj aktualne orzecznictwo!)
-Art. 72:   Zawieszenie postępowania karnego wobec uzależnionego na czas terapii
-           Warunek: poddanie się leczeniu w podmiocie leczniczym
+Art. 72:   Prokurator MOŻE zawiesić postępowanie na czas terapii (w sądzie — do zamknięcia
+           przewodu sądowego, art. 73). Warunki: osoba uzależniona LUB używająca szkodliwie;
+           czyn związany z używaniem, zagrożony karą NIEPRZEKRACZAJĄCĄ 5 LAT (odpadają m.in.
+           art. 56 ust. 1, art. 59 ust. 1, art. 62 ust. 2); poddanie się leczeniu, rehabilitacji lub programowi
+           edukacyjno-profilaktycznemu. Potem: dalsze postępowanie (zażalenie, ust. 3) albo
+           wniosek o warunkowe umorzenie — także mimo uprzedniej karalności (ust. 4)
 ```
 
 ## Listy substancji zakazanych
@@ -134,8 +138,8 @@ CENTRALNY WYKAZ — mechanizm zapobiegania nadużyciom:
   KBPN/Centrum prowadzi CENTRALNY WYKAZ OSÓB OBJĘTYCH LECZENIEM
   SUBSTYTUCYJNYM — CEL: wykluczenie udziału TEGO SAMEGO pacjenta W
   TYM SAMYM CZASIE w WIĘCEJ NIŻ JEDNYM programie — podmiot leczniczy
-  MA OBOWIĄZEK niezwłocznego zgłaszania zakwalifikowania/wyłączenia/
-  zakończenia udziału pacjenta
+  MA OBOWIĄZEK zgłoszenia rozpoczęcia, wyłączenia i zakończenia leczenia pacjenta
+  niezwłocznie, najpóźniej w DNIU NASTĘPNYM (art. 28g ust. 18–19, od 27.08.2026)
 
 WYJĄTKOWE WYDANIE ŚRODKA DO SAMODZIELNEGO PRZYJĘCIA (poza zakładem):
   (art. 28d, od 27.08.2026)
@@ -200,8 +204,9 @@ ZAKRES ZMIAN — POTWIERDZONY (Rząd 1: orka.sejm.gov.pl, tekst ustawy):
     Prowadzony w systemie teleinformatycznym. Kierownik programu
     (lub upoważniony lekarz) składa wniosek o dostęp w terminie
     7 DNI od uzyskania zezwolenia na prowadzenie leczenia
-    substytucyjnego; wnioski o dostęp przyjmowane najwcześniej po 6 miesiącach od wejścia
-    w życie noweli, tj. po 27.02.2027 (art. 9 noweli).
+    substytucyjnego (ust. 4). Tylko wnioski LEKARZY w ramach ordynacji lekarskiej (ust. 5)
+    można składać najwcześniej po upływie 6 miesięcy od wejścia w życie noweli (art. 9 noweli)
+    — kierownika programu to odroczenie NIE dotyczy.
   □ ZMIANA USTAWY O POLICJI — nowy art. 15h: Komendant CBŚP (lub
     osoba upoważniona) potwierdza rejestrację statku podnoszącego
     polską banderę na prośbę państwa-strony Konwencji wiedeńskiej
@@ -250,8 +255,9 @@ startowy).
   kat. 3 do kat. 1:
   - **Kategoria 3** (np. kwas chlorowodorowy, kwas siarkowy, eter
     dietylowy, aceton, keton metylowo-etylowy) — najniższy rygor:
-    obowiązek dokumentacji transakcji, informowanie PPIS TYLKO na
-    żądanie organów (nie okresowo).
+    art. 5 rozp. 273/2004 (dokumentacja transakcji) obejmuje tylko kat. 1 i 2; dokumentacja
+    kat. 3 jest wymagana przy przywozie, wywozie i pośrednictwie z państwami trzecimi
+    (art. 3 rozp. 111/2005); informowanie PPIS TYLKO na żądanie organów (nie okresowo).
   - **Kategoria 2** (dzieli się dalej na podkategorie 2A/2B) — rygor
     pośredni: obowiązkowa REJESTRACJA w Biurze ds. Substancji Chemicznych
     (organ: Prezes Biura ds. Substancji Chemicznych, na podstawie art. 44

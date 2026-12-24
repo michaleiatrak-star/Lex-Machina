@@ -43,6 +43,7 @@ KLUCZOWE AKTY PRAWNE (weryfikuj aktualne teksty w ELI (RZĄD 1)):
      w rejestrze akcjonariuszy (art. 300³⁷ § 1)
    → art. 337: zbywalność i ograniczenia statutowe; art. 338: ograniczenia umowne
      (do 5 lat; pierwokup/pierwszeństwo do 10 lat); art. 339 uchylony
+     ⚠️ od 18.02.2027 zmiany m.in. art. 328⁹, 300³⁷ i 337 (Dz.U. 2026 poz. 176) — closing po tej dacie: odczytaj nowe brzmienie
 
 2. Kodeks cywilny:
    → art. 535: sprzedaż (SPA = umowa sprzedaży udziałów)
@@ -498,6 +499,15 @@ PRZED CLOSINGIEM:
     do decyzji lub upływu terminu NIE WOLNO dokonać koncentracji, art. 97 — SPA zawieraj pod tym warunkiem)
   □ Spółka (lub jej spółka zależna) ma co najmniej 5 ha nieruchomości rolnych → prawo pierwokupu udziałów/akcji KOWR,
     więc najpierw umowa warunkowa i zawiadomienie; KOWR ma 2 miesiące (art. 3a ustawy o kształtowaniu ustroju rolnego)
+  □ Kontrola inwestycji (ustawa o kontroli niektórych inwestycji, Dz.U. 2026 poz. 47): gdy spółka jest podmiotem objętym
+    ochroną (art. 12d: spółka publiczna, infrastruktura krytyczna, oprogramowanie dla usług kluczowych, chmura, energia,
+    paliwa, telekomunikacja i in.), a nabywca pochodzi spoza UE/EOG/OECD (art. 12a, 12c) i osiąga ≥ 20% albo dominację —
+    zawiadomienie organu PRZED zawarciem umowy zobowiązującej (art. 12f ust. 5), nie dopiero przed closingiem;
+    spółki z wykazu — art. 5, bez względu na pochodzenie nabywcy. Brak zawiadomienia = nabycie nieważne (art. 12 ust. 1, 12k ust. 1)
+  □ Nabywca cudzoziemiec, a spółka (lub spółka od niej zależna) ma własność lub użytkowanie wieczyste nieruchomości w Polsce →
+    zezwolenie ministra spraw wewnętrznych, gdy spółka staje się kontrolowana albo już nią jest, a nabywca nie jest wspólnikiem
+    (art. 3e ustawy o nabywaniu nieruchomości przez cudzoziemców); bez zezwolenia: obywatele i przedsiębiorcy EOG
+    i Szwajcarii (art. 8 ust. 2), akcje na rynku regulowanym. Brak zezwolenia = nabycie nieważne (art. 6)
   □ Zgody korporacyjne (zgromadzenie wspólników jeśli umowa spółki wymaga)
   □ Waivery change of control od kluczowych kontrahentów
   □ Certyfikaty podatkowe (brak zaległości US + ZUS)
@@ -514,6 +524,8 @@ NA CLOSING:
 
 PO CLOSINGU:
   □ Wniosek do KRS w terminie 7 dni od zdarzenia uzasadniającego wpis (art. 22 ust. 1 ustawy o KRS)
+  □ Kupujący będący spółką handlową, który uzyskał dominację nad spółką kapitałową: zawiadom ją w 2 tygodnie od powstania dominacji —
+    inaczej zawieszone jest prawo głosu z udziałów/akcji ponad 33% kapitału, a uchwały mogą być nieważne (art. 6 § 1 i 3 KSH)
   □ PCC: kupujący udziały/akcje płaci 1% wartości rynkowej i składa deklarację w 14 dni
     (art. 4 pkt 1, art. 7 ust. 1 pkt 1 lit. b, art. 10 ust. 1 ustawy o PCC; zwolnienia i wyłączenia — art. 2 i 9)
   □ CRBR: aktualizacja beneficjenta rzeczywistego w 14 dni (bez sobót i dni wolnych); kara do 1 000 000 zł

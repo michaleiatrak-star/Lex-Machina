@@ -35,7 +35,8 @@ Zarządzanie kryzysowe na szczeblu gminnym, powiatowym i wojewódzkim: centrum z
 
 ```
 □ Kierowanie działaniami w zakresie zarządzania kryzysowego na terenie gminy
-□ Wydawanie poleceń kierownikom gminnych jednostek organizacyjnych
+□ Wydawanie poleceń kierownikom gminnych jednostek organizacyjnych (w stanie klęski żywiołowej także organom jednostek
+  pomocniczych i kierownikom jednostek ochrony przeciwpożarowej – art. 9 ust. 2 ustawy o stanie klęski żywiołowej, t.j. Dz.U. 2025 poz. 112)
 □ Może wnioskować o pomoc wojska i policji do Wojewody
 □ Gminny zespół zarządzania kryzysowego — organ pomocniczy powoływany przez wójta (art. 19 ust. 4);
   gminne centrum zarządzania kryzysowego — fakultatywne (art. 20 ust. 2), ale całodobowe alarmowanie
@@ -64,6 +65,8 @@ Obowiązki osób fizycznych i podmiotów:
   → Podstawa: ustawa o obronie Ojczyzny (t.j. Dz.U. 2026 poz. 1730), art. 618–641
   → Decyzja: wyłącznie wójt (burmistrz, prezydent miasta) na wniosek uprawnionych organów i jednostek
     (art. 620, 621, 630, 640); starosta i wojewoda decyzji nie wydają
+  → W stanie klęski żywiołowej odrębnie: ustawa o stanie klęski żywiołowej (t.j. Dz.U. 2025 poz. 112), art. 22–23 –
+    świadczenia wprowadza też starosta lub wojewoda; odwołanie w 3 dni, wykonanie natychmiastowe (art. 23 ust. 4)
   → Należności: ryczałt godzinowy albo utracone wynagrodzenie (art. 622), ryczałt za używanie rzeczy (art. 634);
     szkoda w przedmiocie świadczenia: roszczenie do biorącego przedawnia się po roku od zwrotu (art. 633)
   → Zaskarżenie: odwołanie do WOJEWODY (nie SKO): 7 dni od decyzji o nałożeniu świadczenia osobistego

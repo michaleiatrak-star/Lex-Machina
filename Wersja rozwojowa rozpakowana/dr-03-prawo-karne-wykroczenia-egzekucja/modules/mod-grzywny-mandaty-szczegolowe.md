@@ -84,7 +84,9 @@ TYP B — MANDAT KARNY (KPSW art. 95–102):
     terminie (art. 98 § 4–5 KPSW)
   → ODMOWA mandatu → organ kieruje wniosek o ukaranie do SR
   → UCHYLENIE prawomocnego: art. 101 KPSW — 7 dni ZAWITY (patrz sekcja 3)
-  → EGZEKUCJA nieopłaconego: UPEA / US jako organ egzekucyjny
+  → EGZEKUCJA nieopłaconego kredytowanego: UPEA / US jako organ egzekucyjny
+  → NIEOPŁACONY ZAOCZNY: nie staje się prawomocny, brak egzekucji — organ występuje do sądu
+    z wnioskiem o ukaranie (art. 99 KPSW)
 
 TYP C — ADMINISTRACYJNA KARA PIENIĘŻNA (KPA Dział IVa — art. 189a–189k):
   → Nakładana w trybie administracyjnym decyzją organu administracji
@@ -95,7 +97,7 @@ TYP C — ADMINISTRACYJNA KARA PIENIĘŻNA (KPA Dział IVa — art. 189a–189k)
   → Kara NIE MOŻE ZOSTAĆ NAŁOŻONA po 5 latach od naruszenia albo wystąpienia jego skutków
     (art. 189g § 1 KPA) — chyba że przepis odrębny przewiduje termin wszczęcia (§ 2)
   → Kara nie podlega egzekucji po 5 latach od dnia, w którym powinna być wykonana (§ 3) — ✅ [VER] RZĄD 1 2026-09-16m
-  → Tryb: postanowienie/decyzja → odwołanie do organu II stopnia → SKO lub organ wyższy → WSA → NSA
+  → Tryb: decyzja (art. 189b KPA) → odwołanie do organu II stopnia → SKO lub organ wyższy → WSA → NSA
   → Odstąpienie i pouczenie: art. 189f KPA; ulgi w wykonaniu (odroczenie, raty, umorzenie
     kary lub odsetek) na wniosek: art. 189k KPA
   → Weryfikuj: ELI (RZĄD 1) → KPA → Dział IVa (art. 189a–189k)

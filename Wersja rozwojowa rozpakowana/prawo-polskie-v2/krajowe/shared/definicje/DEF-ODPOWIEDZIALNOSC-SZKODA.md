@@ -30,7 +30,8 @@ SKŁADNIKI SZKODY MAJĄTKOWEJ (art. 361 §2 KC):
      Zmniejszenie aktywów LUB zwiększenie pasywów poszkodowanego.
      → Uszkodzenie maszyny: koszt naprawy = damnum emergens
      → Koszty leczenia, pochówku, odszkodowania dla pracowników
-     → Wymagalne w chwili zdarzenia
+     → Wymagalność roszczenia o naprawienie szkody: co do zasady niezwłocznie po wezwaniu dłużnika (art. 455 KC),
+       nie z samą chwilą zdarzenia; dlatego wzywaj do zapłaty z terminem
 
   2. UTRACONE KORZYŚCI (lucrum cessans):
      Korzyści, które poszkodowany MÓGŁBY osiągnąć, gdyby szkody nie doznał.
@@ -47,7 +48,8 @@ SKŁADNIKI SZKODY MAJĄTKOWEJ (art. 361 §2 KC):
 
 SZKODA NIEMAJĄTKOWA (krzywda):
   = uszczerbek w dobrach osobistych (zdrowie, wolność, cześć, wizerunek)
-  → Naprawiana przez zadośćuczynienie (art. 445, 448 KC)
+  → Naprawiana przez zadośćuczynienie (art. 445, 448 KC; najbliżsi członkowie rodziny: śmierć — art. 446 § 4,
+    ciężkie i trwałe uszkodzenie uniemożliwiające więź rodzinną — art. 446² KC)
   → Brak arytmetycznej miary — "odpowiednia suma" oceniania ad casum
 
 ODSZKODOWANIE = naprawienie szkody majątkowej: według wyboru poszkodowanego przywrócenie stanu
@@ -90,6 +92,9 @@ ODPOWIEDZIALNOŚĆ KONTRAKTOWA (ex contractu):
   Przedawnienie: ogólne art. 118 KC — 6 lat (ogólny) / 3 lata (świadczenia okresowe i roszc.
     związane z DG); koniec terminu na ostatni dzień roku kalendarzowego, chyba że termin
     jest krótszy niż 2 lata
+    ⛔ Przepis szczególny ma pierwszeństwo, m.in. 2 lata: umowa o dzieło od oddania dzieła (art. 646),
+    sprzedaż w zakresie działalności przedsiębiorstwa sprzedawcy (art. 554), wynagrodzenie i wydatki osób trudniących się
+    zawodowo czynnościami, np. zlecenie i usługi (art. 751 KC)
     ⚠️ Weryfikuj aktualny art. 118 KC w ELI (RZĄD 1)
 
 ADEKWATNY ZWIĄZEK PRZYCZYNOWY (art. 361 §1 KC):

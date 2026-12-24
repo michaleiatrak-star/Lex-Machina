@@ -41,7 +41,7 @@ z tamtej tabeli zostały w tej sesji sprawdzone w treści aktu i nie odpowiadaj�
 żadnej jednostce redakcyjnej.
 
 ⚠️ § 2 ust. 2 przewiduje wpisy stałe **500–10 000 zł** (pkt 1–27) dla skarg dotyczących
-m.in. koncesji i zezwoleń w sektorach regulowanych; w innych sprawach zob. ust. 3 i 6,
+m.in. koncesji i zezwoleń w sektorach regulowanych; w innych sprawach zob. ust. 3–6 (ust. 4 — wykonywanie zawodu, ust. 5 — wznowienie postępowania i inne tryby nadzwyczajne),
 a przy skardze kasacyjnej § 3. Przy takiej sprawie odczytać ustęp w całości.
 
 ---

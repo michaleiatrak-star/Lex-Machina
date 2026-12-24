@@ -289,8 +289,8 @@ z jawną etykietą stanu weryfikacji:
 > Dodano: 2026-06-14 (na podstawie AUDYT-2026-06-13, korekta TK P 10/19).
 > Od marca 2024 r. (formalizowane uchwałą RM nr 162 z 18.12.2024) rząd nie
 > publikuje wyroków TK w Dz.U., argumentując niewłaściwym składem TK.
-> TK utrzymuje (m.in. wyrok 23.09.2025, postanowienie SK 34/24, wyrok P 3/25),
-> że publikacja jest "czynnością techniczną" i wyroki wiążą od ogłoszenia.
+> TK utrzymuje, że publikacja jest "czynnością techniczną" (wyrok z 23.09.2025, P 3/25), a wyrok wiąże i obala domniemanie
+> konstytucyjności od publicznego ogłoszenia na sali (postanowienie z 15.07.2025, SK 34/24).
 > Skutek: orzeczenia TK z tego okresu formalnie NIE SĄ w Dz.U., a ich
 > "obowiązywanie" jest przedmiotem spornej oceny — część sądów je stosuje,
 > część ignoruje.

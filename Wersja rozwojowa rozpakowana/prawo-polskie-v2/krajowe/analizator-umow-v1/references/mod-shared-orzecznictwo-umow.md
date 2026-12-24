@@ -144,6 +144,8 @@ LINIA SN — zakaz konkurencji B2B:
   Zakaz konkurencji w umowie B2B → art. 353¹ KC (wolność umów)
   Ograniczenia: zbyt długi czas, zbyt szeroki zakres → nieważność (art. 58 KC)
   Brak wynagrodzenia: w B2B nie jest wymagane (inaczej niż KP) — ale może wpłynąć na ważność
+  ⚠️ WYJĄTEK — umowa agencyjna (art. 764⁶ KC): forma pisemna pod rygorem nieważności, najwyżej 2 lata po umowie,
+  odpowiednia suma pieniężna dla agenta, chyba że umowa stanowi inaczej lub rozwiązano ją z przyczyn go obciążających
   → weryfikuj: web_search "SN zakaz konkurencji B2B bez wynagrodzenia 2023 2024 2025"
 
 LINIA SN — pracowniczy (art. 101¹–101⁴ KP):

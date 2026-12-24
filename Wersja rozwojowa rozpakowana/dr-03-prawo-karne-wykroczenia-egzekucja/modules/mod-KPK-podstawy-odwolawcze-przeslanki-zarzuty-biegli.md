@@ -51,7 +51,7 @@
 
 **Rozróżnienie doktrynalne:** przesłanki BEZWZGLĘDNE (nieusuwalne, np. śmierć oskarżonego) vs WZGLĘDNE (usuwalne, np. brak zezwolenia na ściganie — jego uzyskanie pozwala kontynuować).
 
-**Zastosowanie praktyczne:** podstawa do wniosku o umorzenie w piśmie procesowym (skarga na akt oskarżenia, wniosek obrony); postanowienie o umorzeniu zaskarżalne zażaleniem w terminie 7 dni (art. 460): śledztwo i dochodzenie — art. 306 § 1a, art. 465; postanowienie sądu — art. 459 § 1.
+**Zastosowanie praktyczne:** podstawa do wniosku o umorzenie w piśmie procesowym (odpowiedź na akt oskarżenia — 7 dni od doręczenia, art. 338 § 2; wniosek obrony o umorzenie na posiedzeniu, art. 339 § 3 pkt 1–2). Po rozpoczęciu przewodu sądowego sąd orzeka WYROKIEM: umarza, a przy pkt 1 i 2 uniewinnia, chyba że sprawca był niepoczytalny (art. 414 § 1) — środkiem jest wtedy apelacja, nie zażalenie. Postanowienie o umorzeniu zaskarżalne zażaleniem w terminie 7 dni (art. 460): śledztwo i dochodzenie — art. 306 § 1a, art. 465; postanowienie sądu — art. 459 § 1.
 
 ---
 
@@ -110,7 +110,7 @@ Sąd NIE MA uprawnień do zastępowania treści opinii własnymi przemyśleniami
 **§3:** Do udziału w wydaniu opinii w zakresie zaburzeń preferencji seksualnych — powołuje się biegłego lekarza SEKSUOLOGA (obligatoryjnie w tym zakresie).
 **§4:** Biegli NIE MOGĄ pozostawać ze sobą w związku małżeńskim ani innym stosunku mogącym wywołać uzasadnioną wątpliwość co do ich SAMODZIELNOŚCI (gwarancja niezależności dwóch opinii).
 **§5:** Opinia biegłych powinna zawierać stwierdzenia dot. poczytalności W CHWILI czynu ORAZ aktualnego stanu zdrowia psychicznego — zwłaszcza czy stan ten pozwala na udział w postępowaniu i prowadzenie obrony samodzielnie i rozsądnie, a w razie potrzeby także co do okoliczności z art. 93b KK (środek zabezpieczający).
-⚠️ Naruszenie art. 202 §3 (niepowołanie z urzędu seksuologa mimo przesłanek) bywa podnoszone jako zarzut apelacyjny — potwierdzone przywołaniem w wyroku SN III KK 181/14.
+⚠️ Naruszenie art. 202 §3 (niepowołanie z urzędu seksuologa mimo przesłanek) jest skutecznym zarzutem — z tego powodu SN uchylił wyrok sądu odwoławczego (wyrok z 20.01.2015 r., III KK 181/14).
 
 ### Art. 203 — Obserwacja w zakładzie leczniczym
 **§1:** W razie zgłoszenia przez biegłych TAKIEJ KONIECZNOŚCI, badanie stanu zdrowia psychicznego może być połączone z obserwacją w zakładzie leczniczym TYLKO gdy zebrane dowody wskazują na DUŻE PRAWDOPODOBIEŃSTWO, że oskarżony popełnił przestępstwo. Odpowiednio stosuje się art. 259 §2 (obserwacji nie zarządza się, gdy można przewidywać karę pozbawienia wolności w zawieszeniu lub łagodniejszą albo gdy obserwacja przekroczyłaby przewidywaną karę), CHYBA że oskarżony sam wnosi o poddanie go obserwacji.

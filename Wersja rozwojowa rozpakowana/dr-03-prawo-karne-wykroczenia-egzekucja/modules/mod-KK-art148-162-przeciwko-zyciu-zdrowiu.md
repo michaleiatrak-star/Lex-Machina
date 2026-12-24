@@ -250,8 +250,8 @@ lexlege.pl, inforlex.pl):**
 □ Art. 161 §4 — TRYB ŚCIGANIA: NA WNIOSEK pokrzywdzonego TYLKO czyn
   z §1; typ z §3 (wiele osób) — Z URZĘDU.
 ```
-⚠️ **Historia zmian (dla spraw o zdarzenia sprzed nowelizacji — stan
-prawny w dacie czynu, nie w dacie orzekania, jest kluczowy):** źródła
+⚠️ **Historia zmian (dla spraw o zdarzenia sprzed nowelizacji — stosuje się
+ustawę z daty orzekania, chyba że poprzednia jest względniejsza dla sprawcy, art. 4 § 1 KK):** źródła
 wskazują na wcześniejszą wersję z odrębnymi §1 (HIV, do lat 3 pierwotnie,
 później podniesione do lat 8 przez tarczę antykryzysową z 31.03.2020) i
 §2 (inne choroby, grzywna/ograniczenie wolności/do roku) — **dokładne

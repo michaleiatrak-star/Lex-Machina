@@ -62,7 +62,8 @@ ROZSTRZYGNIĘCIE NADZORCZE stwierdzające nieważność:
      po terminie do skargi albo z oddaleniem / odrzuceniem skargi (art. 98 ust. 5)
   → Utrata mocy dopiero z dniem orzeczenia dotyczy wyroku sądu o niezgodności z prawem po roku od podjęcia
      aktu, który nie jest prawem miejscowym i był przedłożony w terminie (art. 94)
-  → JST może zaskarżyć rozstrzygnięcie do WSA: 30 dni od doręczenia
+  → JST może zaskarżyć rozstrzygnięcie do WSA: 30 dni od doręczenia; WYJĄTEK — uchwała rady gminy o referendum
+     w sprawie odwołania wójta: 14 dni (art. 24a ust. 3 ustawy o referendum lokalnym, t.j. Dz.U. 2025 poz. 472)
   → WSA bada wyłącznie LEGALNOŚĆ (nie celowość, nie zasadność)
 
 Po upływie 30-dniowego terminu nadzorczego:

@@ -212,7 +212,7 @@ z tą instytucją (sprawa klienta — art. 161 § 4, ryzyko
   ustanowiony przedstawiciel w imieniu skazanego — art. 42)
   ⛔ KTO ROZPOZNAJE: kara do 4 miesięcy i skazany już w ZK → WYŁĄCZNIE
   komisja penitencjarna (art. 43lla, decyzja w 14 dni, karencja po
-  odmowie 1 miesiąc); pozostałe → sąd penitencjarny (30 dni — art. 43ld
+  odmowie 1 miesiąc; na odmowę — skarga do sądu w 7 dni, art. 7, nie zażalenie); pozostałe → sąd penitencjarny (30 dni — art. 43ld
   §4; karencja po odmowie 3 miesiące — art. 43ll; odmowa: zażalenie,
   art. 43lk)
 
@@ -700,7 +700,9 @@ poniżej bez zmian jako warstwa uzupełniająca do sekcji 0 powyżej
 - Ustawa o Służbie Więziennej
 - Kodeks karny wykonawczy
 - akty wykonawcze Ministra Sprawiedliwości
-- KPA/PPSA w sprawach administracyjnych osadzonych
+- decyzje dyrektora ZK/AŚ i komisji penitencjarnej dotyczące odbywania kary: skarga do SĄDU
+  PENITENCJARNEGO w 7 dni przez organ, który wydał decyzję (art. 7 KKW) — NIE odwołanie z KPA ani
+  skarga do WSA; KPA/PPSA tylko w sprawach, które ustawa poddaje postępowaniu administracyjnemu
 
 Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. Przed użyciem artykułu ustal:
 

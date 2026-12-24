@@ -219,8 +219,9 @@ START: Czy zachowanie dotyczy hałasu/krzyku/alarmu/zgorszenia w miejscu
 ├─ TAK → art. 51 §1 → KROK 2: czy sprawca był pod wpływem alkoholu/
 │        środka odurzającego, LUB czyn ma charakter chuligański
 │        (publicznie + bez powodu/z błahego powodu)?
-│        TAK → §2, areszt/ogr. wolności/grzywna ≥1000 zł, wyklucz naganę, brak zawieszenia
-│              aresztu, możliwa nawiązka
+│        TAK → §2, areszt/ogr. wolności/grzywna ≥1000 zł; TYLKO przy charakterze
+│              chuligańskim także: brak nagany (art. 36 §2), co do zasady brak zawieszenia
+│              aresztu (art. 43 pkt 2), możliwa nawiązka przy szkodzie (art. 37)
 │        NIE → §1, kara w zwykłych granicach
 │        DODATKOWO: czy miejsce to zakład leczniczy/akcja medyczna/
 │        siedziba organu władzy? → §2a, ta sama podwyższona kara

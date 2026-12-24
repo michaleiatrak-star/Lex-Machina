@@ -34,7 +34,7 @@ sn.pl → fraza "zakaz konkurencji" → aktualna linia orzecznicza
 | Pracownik–Pracodawca (po UoP) | art. 101² KP | **min. 25% wynagrodzenia — obligatoryjne** | pisemna rygor nieważności | kara umowna zasadniczo dopuszczalna wobec byłego pracownika; ustanie zakazu/zwolnienie tylko według ustawy albo wyraźnego mechanizmu umownego |
 | B2B Wykonawca–Zamawiający | KC art. 353¹ | brak wymogu ustawowego | dowolna (pisemna rekomendowana) | kara umowna + odszkodowanie |
 | Sprzedaż przedsiębiorstwa / udziałów | KC art. 353¹, 55¹, 55², 555, 58; KSH art. 180 (udziały sp. z o.o.); pomocniczo UZNK art. 3, 11, 15 i 18 gdy zakaz służy czynom nieuczciwej konkurencji | brak wymogu ustawowego | zależna od czynności głównej | kara umowna / odszkodowanie / roszczenia UZNK |
-| Umowa franczyzy | KC art. 353¹; ustawa o ochronie konkurencji i konsumentów art. 6–8 i rozporządzenie RM (Dz.U. 2023 poz. 1033) §12: porozumienie wertykalne — zakaz konkurowania nabywcy najwyżej 5 lat, a po umowie najwyżej rok, tylko lokal/teren nabywcy i ochrona know-how | brak wymogu | zwykle pisemna | kara umowna |
+| Umowa franczyzy | KC art. 353¹; ustawa o ochronie konkurencji i konsumentów art. 6–8 i rozporządzenie RM (Dz.U. 2023 poz. 1033) §12: porozumienie wertykalne — zakaz konkurowania nabywcy najwyżej 5 lat (dłużej tylko, gdy sprzedaje w lokalu lub na terenie dostawcy — do czasu zajmowania), a po umowie najwyżej rok, tylko lokal/teren nabywcy i ochrona know-how | brak wymogu | zwykle pisemna | kara umowna |
 | Umowa agencyjna | KC art. 764⁶–764⁸ | odpowiednia suma pieniężna, chyba że umowa stanowi inaczej albo rozwiązanie nastąpiło z przyczyn obciążających agenta | pisemna pod rygorem nieważności | kara umowna / roszczenia z umowy |
 
 > **KRYTYCZNY ALERT:** Zakaz po ustaniu zatrudnienia (UoP) bez ustalonego odszkodowania
@@ -71,7 +71,8 @@ brak ekwiwalentu:
   ustaniu umowy) zabezpieczony karą umowną.
 - SA Łódź, wyrok z 10.08.2017, I ACa 1755/16 — zweryfikowano na SAOS. Analogiczne
   rozstrzygnięcie przy umowie sprzedaży nieruchomości z zakazem konkurencji bez
-  wynagrodzenia.
+  wynagrodzenia. ⚠️ Wyrok UCHYLONY przez SN 5.03.2019, II CSK 58/18 (SN dopuścił zakaz bez odrębnego
+  wynagrodzenia, ale wymagał oceny, czy czas, zasięg i sankcja nie są nadmierne) — powołuj wyrok SN, nie SA.
 - SA Kraków, wyrok z 24.04.2019, I ACa 467/18 — zweryfikowano na
   orzeczenia.krakow.sa.gov.pl. ⚠️ UWAGA PRZY CYTOWANIU: w tej konkretnej sprawie sąd
   stanął po stronie NURTU SUROWSZEGO: podzielił w pełni pogląd z III CKN 579/01 i uznał
@@ -314,6 +315,8 @@ SYTUACJA:
 ANALIZA:
   Zakaz konkurencji ≠ zakaz pracy → pracownik może pracować u niebędącego konkurentem
   Zasiłek: PUP może uznać, że pracownik "jest dostępny na rynku pracy" mimo zakazu
+  ⚠️ Odszkodowanie karencyjne to przychód: gdy przekracza miesięcznie połowę minimalnego wynagrodzenia, wyłącza
+  status bezrobotnego, a z nim zasiłek (art. 2 ustawy o rynku pracy i służbach zatrudnienia, Dz.U. 2026 poz. 1575)
   → Weryfikuj urzędowo: ISAP + praca.gov.pl / właściwy urząd pracy; nie opieraj się na poradnikach prywatnych
 
 PUŁAPKA: Pracodawca stosuje zakaz jako "karę" po zwolnieniu, by utrudnić znalezienie pracy

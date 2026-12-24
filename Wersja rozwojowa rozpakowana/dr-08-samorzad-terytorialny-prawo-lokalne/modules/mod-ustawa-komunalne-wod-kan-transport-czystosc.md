@@ -84,7 +84,8 @@ Terminy pierwszych dokumentów (przepisy przejściowe):
   → ocena w obiekcie priorytetowym: do 30.06.2028; obiekt oddany później: 6 miesięcy (605 art. 9 ust. 1 i 7)
 
 Odstępstwo od wymagań CHEMICZNYCH (art. 13c–13e): decyzja inspektora sanitarnego, gdy zgodności nie da się
-  przywrócić w 30 dni i nie ma zagrożenia dla zdrowia; najkrótszy możliwy okres, najwyżej 3 lata (art. 13c ust. 2–5)
+  przywrócić w 30 dni i nie ma zagrożenia dla zdrowia, tylko w przypadkach z art. 13c ust. 4 (nowy obszar
+  zasilania, nowe źródło zanieczyszczenia lub nowo wykryte parametry, sytuacja nieprzewidziana i wyjątkowa); najkrótszy możliwy okres, najwyżej 3 lata (art. 13c ust. 2–5)
 
 Kary pieniężne (art. 29 ust. 3b–3d, wysokość ust. 6 pkt 4–6), decyzja:
   → dostawca wody: 100–60 000 zł; za spóźnione oceny ryzyka 10 zł za każdy dzień, najwyżej za 365 dni

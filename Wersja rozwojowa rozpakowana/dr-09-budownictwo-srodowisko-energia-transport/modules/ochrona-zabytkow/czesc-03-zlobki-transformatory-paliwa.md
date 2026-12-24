@@ -1,7 +1,7 @@
 # Ochrona zabytków / obiekty użyteczności publicznej — część 3: żłobki/przedszkola, stacje transformatorowe, stacje paliw
 
 **Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 29 ust. 1 pkt 41–44 (dodane), 30 ust. 2a pkt 5, 41 ust. 4, 42 ust. 1 pkt 2 lit. b, 43 ust. 1 pkt 2, 62 ust. 2 pkt 2 lit. b; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
-**Akt:** UOD3 (ustawa o opiece nad dziećmi w wieku do lat 3) — t.j. Dz.U. 2025 poz. 798 (zm. po t.j.: 2026/1123 [OD 2027-01-01: 2026/1123] — art. 25 ust. 4–7 (dodane); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 2, 2a (dodany), 25 ust. 2a–2c, rozdz. 3 (uchylony), 4a–4b (dodane); pozostałe jednostki i daty: art. 48 noweli).
+**Akt:** UOD3 (ustawa o opiece nad dziećmi w wieku do lat 3) — t.j. Dz.U. 2025 poz. 798 (zm. po t.j.: 2026/1123 [OD 2027-01-01: 2026/1123] — art. 25 ust. 4–7 (dodane), m.in. art. 13–16, 18a, 19, 39, rozdz. 6a (dodany); 2026/1123 [OD 2027-09-01: 2026/1123] — art. 6e, 9c (dodane), 22 (uchylony); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 2, 2a (dodany), 25 ust. 2a–2c, rozdz. 3 (uchylony), 4a–4b (dodane); pozostałe jednostki i daty: art. 48 noweli).
 **Akt:** RZlob (rozporządzenie w sprawie wymagań lokalowych i sanitarnych dotyczących żłobków i klubów dziecięcych) — t.j. Dz.U. 2019 poz. 72 (zm. po t.j.: 2026/1726 [OD 2027-06-01: 2026/1726] — § 2a–2d (dodane)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j.).
 
