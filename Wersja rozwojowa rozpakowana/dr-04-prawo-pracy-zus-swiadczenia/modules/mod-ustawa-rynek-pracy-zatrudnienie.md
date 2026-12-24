@@ -1,8 +1,10 @@
 # Moduł — Rynek pracy i służby zatrudnienia
 
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** URP (ustawa o rynku pracy i służbach zatrudnienia) — t.j. Dz.U. 2026 poz. 1575 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 138 ust. 8 pkt 1 (uchylony); 2026/1728 [OD 2028-01-01: 2026/1728] — art. 290 ust. 1; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — art. 153 ust. 3, art. 154 ust. 2 pkt 1, art. 155 ust. 1, art. 156 ust. 1–2, art. 172 ust. 4 pkt 1, art. 182 ust. 4, art. 292 ust. 1).
+**Akt:** UPPC (ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom) — t.j. Dz.U. 2026 poz. 1603.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-24 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 

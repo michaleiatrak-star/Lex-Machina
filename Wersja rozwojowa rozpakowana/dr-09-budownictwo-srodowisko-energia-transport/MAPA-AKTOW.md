@@ -91,11 +91,12 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-23 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-23 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-24 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-24 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
 | DU/2001/1546 | — | — | 1 |
+| DU/2019/72 | DU/2026/1726 (od 2027-06-01) | — | 1 |
 | DU/2020/1339 | — | — | 1 |
 | DU/2020/2187 | — | — | 4 |
 | DU/2023/87 | — | — | 1 |
@@ -114,6 +115,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2025/539 | DU/2025/1795 (od 2026-03-18) | — | 16 |
 | DU/2025/553 | — | — | 1 |
 | DU/2025/733 | DU/2026/912 (od 2026-07-31) | — | 3 |
+| DU/2025/798 | DU/2026/1123 (od 2028-01-01) | — | 1 |
 | DU/2025/889 | DU/2026/815 (od 2026-07-04), DU/2026/982 (od 2026-09-21) | — | 2 |
 | DU/2025/1490 | DU/2025/1843 (od 2026-01-01), DU/2025/1676 (od 2026-03-03), DU/2025/1795 (od 2026-03-18), DU/2026/982 (od 2026-08-06), DU/2026/875 (od 2027-01-01) | — | 1 |
 | DU/2025/1691 | — | — | 18 |

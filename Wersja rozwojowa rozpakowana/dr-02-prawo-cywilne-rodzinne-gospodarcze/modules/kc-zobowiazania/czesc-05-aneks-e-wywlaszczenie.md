@@ -2,7 +2,9 @@
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
 **Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
+**Akt:** UBPow (ustawa o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych) — t.j. Dz.U. 2026 poz. 104 (zm. po t.j.: 2026/436 od 2026-05-01 — art. 1a (dodany), art. 6 ust. 1a (dodany)).
+**Akt:** UCPK (ustawa o Centralnym Porcie Komunikacyjnym) — t.j. Dz.U. 2026 poz. 1433 (obejmuje 2025/1531 od 2025-11-08; zm. po t.j.: 2026/1514 od 2026-11-18 — art. 28 ust. 3 pkt 1; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 99 ust. 5 pkt 5 lit. f (uchylona)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
 
 > Część modułu `mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md`
 > (podział 2026-08-20, naprawa F-78 — plik źródłowy przekroczył 1300
@@ -30,7 +32,8 @@ WIELOŚĆ SPECUSTAW — KAŻDA Z WŁASNYMI ZASADAMI (⚠️ NIE ISTNIEJE JEDNA,
 ⛔ NIE MA jednej „procedury ogólnej” dla specustaw — terminy i organ ustalaj z tej ustawy,
    na podstawie której wydano decyzję:
   1) Tryb ogólny (UGN): wywłaszczenie poprzedzają ROKOWANIA o nabycie w drodze umowy
-  2) Specustawa PRZECIWPOWODZIOWA (t.j. Dz.U. 2026 poz. 104, zm. 2026/436): wysokość
+  2) Specustawa PRZECIWPOWODZIOWA (t.j. Dz.U. 2026 poz. 104, zm. 2026/436 —
+     od 1.05.2026 także remont i przebudowa istniejących budowli, art. 1a): wysokość
      odszkodowania uzgadnia się PISEMNIE pod rygorem nieważności; brak uzgodnienia w ciągu
      **2 MIESIĘCY** od ostateczności decyzji o pozwoleniu na realizację inwestycji →
      ustala je WOJEWODA decyzją (art. 20)

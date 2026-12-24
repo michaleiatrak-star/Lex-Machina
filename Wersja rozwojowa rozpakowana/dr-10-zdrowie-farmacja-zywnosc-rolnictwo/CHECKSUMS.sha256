@@ -1,8 +1,8 @@
 70f5eb285fb4ede10d2c3d9d047f8bf920854d189fbb7e899a5582773117e849  ./KATALOG-TJ.md
-4e55ebd865d6a808d02318500ed4121a6e5c28caa367d349097139c114a91058  ./MAPA-AKTOW.md
+e901a77b5600eff51ad25ab2aa400d9b6504805bdb3df6107299e2470ea6842a  ./MAPA-AKTOW.md
 3f9cf7cd239729f3105feb60e002df6239a889656d7d1752de5d6ff60bd14d63  ./MAPA-POKRYCIA.md
 93c70aa27ded8dd55a23051bde455f08453fa3d966b2b0d6bfde845a27df6de1  ./PORTABILITY-MANIFEST.md
-a6af2bbd6d111e4d818c158f193fdce4e13b2463a38b02ff0cae2fd310d61ed1  ./SKILL.md
+b354bbc9e27996d9971bc9b5a29bd0626cc1de68b53c905cd9e79da98cd3d312  ./SKILL.md
 a382d8462c2c8582cc67f736e5750f5cd6e641f3cd25e5b907e9d1b93e7609d9  ./WZORY-URZEDOWE.md
 ee2f304c7b47b9ae45e7c4a708348f6be9a5d29f60faa1b3f15124ea502375ea  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -17,14 +17,14 @@ afbebd385913382ccf5637e9a04c92bc96266f43e76577ec720e443b0e969a7c  ./modules/mod-
 4fb92ff6b64f19eb81b8175a735caf616f13c05f8987ff397e1d009ab49fd732  ./modules/mod-rzecznik-praw-pacjenta-RPP.md
 5e1e1eeadfad9c09b4e602ebc8156c6012e15aa23268a837fc4cb71e253b42e9  ./modules/mod-ustawa-Krajowa-Siec-Kardiologiczna.md
 7ef87485b5b7ea49fa2967e88b1c098c69373d37a72695dc81aa30f17a5f158f  ./modules/mod-ustawa-NFZ-swiadczenia.md
-9d25ebf5c8d4c0f79a2237ff20ccca1b44de0017f54e662ccc6e688eacc0ecbd  ./modules/mod-ustawa-aptekarz-zawod.md
+20bc0f68aa6c858ab60033bbb870cd8af95183fb2cee0105bdf81c965f381f55  ./modules/mod-ustawa-aptekarz-zawod.md
 049bc35dd5d7fab223adcdedfd1947bd8c867221c69a630867dfed6c271ae301  ./modules/mod-ustawa-bezpieczenstwo-zywnosci.md
 d5b1098cf318096d17b373e8d31e8e4ac8b04eb30f0ea88207b48b006ce94284  ./modules/mod-ustawa-diagnostyka-laboratoryjna.md
 7f5664ae24c0825dbd203e7b29e93e1784fd632c994cc98ad8894636644ab733  ./modules/mod-ustawa-dzialalnosc-lecznicza-pacjent.md
 7d7ee3ffdbd4c075eb1d52ca159938727aaa3f726aae210933c9a538d907f9d0  ./modules/mod-ustawa-edukacja-specjalna-dostepnosc.md
 67c0964d69b2191759aa322f93fa29b2367a1b2283cdb53d8b8470c7c68a2826  ./modules/mod-ustawa-hodowla-zdrowie-zwierzat.md
 8e60b4c0849e341ca4f5a0601835a8a885da4a6eb506dfd9867c5a3189f08a77  ./modules/mod-ustawa-hodowla-zezwolenia-gatunki.md
-ebb5c377a72f692021052f7c4ac6a4ba7c7ecc3f0f0214095d4b419a220e6b05  ./modules/mod-ustawa-inspekcja-weterynaryjna.md
+0ba0a9e99e733e0cdd4101a57440f1fa1a3e63c326549494c2da40d09050f8b2  ./modules/mod-ustawa-inspekcja-weterynaryjna.md
 ac8be7e2bff3a8cfa7ddd5fa1e1a376e364de61d90c1e82a25f8ee4efbeb0bcc  ./modules/mod-ustawa-jakosc-opieka-zdrowotna.md
 fd1adcae04f9d9b513db2a7ece0e59f1f9f5326164137234ebff742ceaeb46f2  ./modules/mod-ustawa-lekarz-weterynarii-zawod.md
 0798cb89c34c144cee2af7d5cfc591a82d97d6ef9029cd5215c81ebc448adc97  ./modules/mod-ustawa-medyczne-szczegolowy.md
@@ -42,5 +42,5 @@ a36fc18f2a065bc46077c5077074feac58a60f817e7042ea0dc88d95563eb613  ./modules/mod-
 271d6f3b461927ac736debd4306cf7fa9071eb37b3df74096a44541e0fcd86de  ./modules/mod-ustawa-zawody-prawnicze-pokrewne.md
 e4e063b99d984ec510dc398cd1fefa0690b23266a1bb6e2a77aa823f07c45847  ./modules/mod-ustawa-zdrowie-psychiczne.md
 ed887524a474b7537b0efd4765ed855482968adeb821c97567ef13663b51c6ea  ./modules/mod-wyroby-medyczne.md
-1679d0d57e7d146747d1431e9edc6429569ba694477824a0965a7cd255495f75  ./references/CHANGELOG.md
+cc737f0a9c1db471f5e317f255b14f36df79aa9d1da39f15241c9f39c873bc7c  ./references/CHANGELOG.md
 855248345d0da0b0116e7414a8819b5e9c8ce4113495cb3b8388e40ac593d670  ./references/HISTORIA-ZMIAN-PLIKOW.md

@@ -78,7 +78,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-23 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-23 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-24 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-24 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -91,6 +91,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2023/2151 | DU/2026/875 (od 2027-01-01), DU/2026/1703 (od 2027-06-01) | — | 10 |
 | DU/2023/2774 | — | — | 1 |
 | DU/2024/722 | DU/2024/1863 (od 2025-01-01), DU/2025/146 (od 2025-02-19), DU/2025/820 (od 2025-07-25), DU/2025/923 (od 2025-07-25), DU/2025/1069 (od 2025-08-07), DU/2025/1014 (od 2025-08-12), DU/2025/1216 (od 2025-09-18), DU/2025/1556 (od 2025-11-29), DU/2026/340 (od 2026-03-31), DU/2026/484 (od 2026-04-23), DU/2026/644 (od 2026-05-29), DU/2026/1206 (od 2026-09-29), DU/2026/846 (od 2026-10-01), DU/2026/1098 (od 2027-01-01), DU/2026/1074 (od 2027-02-11), DU/2026/176 (od 2027-02-18) | — | 1 |
+| DU/2024/1131 | DU/2026/1206 (od 2027-01-11) | — | 1 |
 | DU/2024/1685 | DU/2026/347 (od 2026-03-18) | — | 1 |
 | DU/2025/592 | DU/2026/644 (od 2026-05-29), DU/2026/1034 (od 2026-08-18), DU/2026/1206 (od 2027-01-11), DU/2026/1074 (od 2027-02-11), DU/2026/176 (od 2027-02-18) | — | 1 |
 | DU/2025/595 | DU/2026/1040 (od 2027-01-01), DU/2026/1206 (od 2027-01-11), DU/2026/176 (od 2027-02-18) | — | 1 |
