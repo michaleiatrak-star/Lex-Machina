@@ -207,12 +207,12 @@ Dz.U. 2024 poz. 416 t.j. ze zm. — VER ELI 2026-08-28.
   wymagają porozumienia z właściwym przedstawicielem dyplomatycznym.
 - **art. 27 ust. 1:** przy naruszeniu wymagań higienicznych/zdrowotnych
   inspektor nakazuje decyzją usunięcie uchybień w terminie.
-- **art. 27 ust. 2:** przy bezpośrednim zagrożeniu życia lub zdrowia może
-  nakazać m.in. unieruchomienie zakładu/części, zamknięcie obiektu,
-  wyłączenie środka transportu albo wycofanie produktu z obrotu; przy
-  konkretnej decyzji sprawdź aktualny pełny katalog i rygor wykonalności.
-- **art. 28:** sprzeciw wobec uruchomienia obiektu / technologii może
-  wstrzymać dalsze działania do rozstrzygnięcia przez organ wyższego stopnia.
+- **art. 27 ust. 2:** gdy naruszenie spowodowało bezpośrednie zagrożenie życia lub
+  zdrowia ludzi, inspektor nakazuje (obowiązek, nie uznanie) m.in. unieruchomienie
+  zakładu/części, zamknięcie obiektu, wyłączenie środka transportu albo wycofanie
+  produktu z obrotu; decyzja podlega natychmiastowemu wykonaniu z mocy ustawy.
+- **art. 28:** sprzeciw wobec uruchomienia obiektu / technologii
+  wstrzymuje dalsze działania do wydania decyzji przez inspektora wyższego stopnia (ust. 2).
 - **art. 29:** zabezpieczenie pomieszczeń, urządzeń, produktów i substancji;
   w nieuregulowanym zakresie odwołanie do egzekucji administracyjnej.
 - **art. 29a:** informacje objęte prawnie chronioną tajemnicą kontrolowanego
@@ -233,13 +233,14 @@ chemikalia, kosmetyki, działalność lecznicza itd.).
 
 ## TERMINY — SPRAWDŹ JAKO PIERWSZE
 ```
-Odwołanie od decyzji GIF / WIF:                    14 dni (art. 129 §2 KPA)
-Skarga do WSA:                                     30 dni od decyzji II inst.
+Odwołanie od decyzji WIF (do GIF):                 14 dni (art. 129 §2 KPA)
+Decyzja GIF w I instancji (np. hurtownie, art. 74): wniosek o ponowne rozpatrzenie, 14 dni (art. 127 §3 w zw. z art. 5 §2 pkt 4 KPA)
+Skarga do WSA:                                     30 dni od doręczenia rozstrzygnięcia (art. 53 §1 PPSA)
 Cofnięcie zezwolenia na prowadzenie apteki:        postępowanie KPA — 14 dni na odwołanie
-Sprzeciw WIF wobec uruchomienia apteki:            30 dni od zgłoszenia
+Sprzeciw WIF wobec zmiany kierownika apteki:       30 dni od złożenia wniosku (art. 88 ust. 2d PF); apteka wymaga zezwolenia WIF, nie zgłoszenia
 Pozwolenie na dopuszczenie do obrotu (rejestracja): URPL — weryfikuj aktualny termin
 Termin na uzupełnienie braków formalnych:          wyznaczony przez organ
-Odpowiedzialność zawodowa farmaceuty:              brak terminu zawitego na skargę
+Odpowiedzialność zawodowa farmaceuty:              wszczęcie do 3 lat od czynu, karalność 5 lat; przy przestępstwie nie wcześniej niż przedawnienie karne (art. 56 ustawy o izbach aptekarskich, Dz.U. 2025 poz. 1693)
 ```
 
 ## FAZA 0 — INTAKE
@@ -256,19 +257,19 @@ Odpowiedzialność zawodowa farmaceuty:              brak terminu zawitego na sk
   → kwestia refundacji / cenowa
   → sprawa dyscyplinarna farmaceuty
 □ Jaka data decyzji / zdarzenia? (termin odwołania)
-□ Czy sprawa dotyczy obrotu produktami z art. 37j–37n PF (hurtownie)?
+□ Czy sprawa dotyczy obrotu hurtowego (hurtownie — art. 74 i nast. PF)?
 ```
 
 ## MAPA ORGANÓW I KOMPETENCJI
 ```
 GIF (Główny Inspektor Farmaceutyczny):
   → Organ II inst. od decyzji WIF
-  → Nadzór nad hurtowniami ogólnopolskimi i wytwórcami
-  → Rejestr aptek szpitalnych / zakładowych
+  → Organ I inst. dla hurtowni farmaceutycznych (zezwolenie, zmiana, cofnięcie — art. 74 ust. 1–2) i wytwórców
   → Postępowanie w sprawie wycofania produktu z obrotu
 
 WIF (Wojewódzki Inspektor Farmaceutyczny):
   → Organ I inst. dla aptek ogólnodostępnych
+  → Rejestry zezwoleń na apteki, także szpitalne i zakładowe (art. 107 ust. 1)
   → Kontrola aptek (KPA — wszczyna z urzędu lub na wniosek)
   → Decyzje o cofnięciu / zawieszeniu zezwolenia
 
@@ -290,12 +291,12 @@ NIA (Naczelna Izba Aptekarska):
 
 ### Warunki uzyskania (art. 99 PF)
 ```
-□ Podmiot: wyłącznie farmaceuta (osoba fizyczna) lub spółka jawna/partnerska
+□ Podmiot: farmaceuta z prawem wykonywania zawodu (jednoosobowa działalność), spółka jawna/partnerska wyłącznie farmaceutów i wyłącznie do prowadzenia aptek albo uczelnia kształcąca na kierunku farmacja (ust. 4 pkt 1–3; uczelnia — jedna apteka, ust. 3i)
   → Zakaz: sieci apteczne (>1% aptek w woj.), hurtownie, producenci, sklepy ogólne
   → "Apteka dla aptekarza": zasada z nowelizacji 2017 r. — weryfikuj aktualne wyjątki
 □ Lokal: spełnia wymagania architektoniczne i sanitarne (rozporządzenie MZ)
 □ Kierownik apteki (art. 88 ust. 2 PF): 5 lat stażu w aptece ogólnodostępnej albo specjalizacja + 2 lata stażu
-□ Godziny otwarcia: min. 8h/dobę, w woj. i powiatach wg rozporządzenia
+□ Godziny otwarcia: brak ustawowego minimum godzin; rozkład dostosowany do potrzeb ludności powiatu, przekazywany zarządowi powiatu do 30 września na rok następny (art. 94 ust. 1–2)
 □ Przynależność do izby aptekarskiej
 □ Brak przesłanek odmowy z art. 99 ust. 3 i 3a PF (niżej)
 
@@ -305,7 +306,8 @@ PRZESŁANKI ODMOWY I KRYTERIA (art. 99 PF — t.j. Dz.U. 2026 poz. 612):
   → ust. 3a: wnioskodawca/wspólnik prowadzi (sam lub przez spółki/podmioty kontrolowane/grupę) co najmniej 4 apteki
   → ust. 3b: DEMOGRAFIA I ODLEGŁOŚĆ — co najmniej 3000 mieszkańców gminy na 1 aptekę ORAZ co najmniej 500 m
     (w linii prostej, między wejściami do izb ekspedycyjnych) od najbliższej apteki; liczba mieszkańców wg GUS (ust. 3c)
-  → ust. 3d: wyłączenie ograniczeń z ust. 3b m.in. przy odległości co najmniej 1000 m (pkt 1) — pozostałe wyjątki odczytaj
+  → ust. 3d: wyłączenie ograniczeń z ust. 3b m.in. przy odległości co najmniej 1000 m (pkt 1) i nabyciu apteki od spadkobiercy pod tym samym adresem (pkt 2)
+  → ust. 3e–3h: Minister Zdrowia może zgodzić się na pominięcie ust. 3b; wymagane pozytywne opinie WIF i wójta (burmistrza, prezydenta) — brak opinii w 30 dni = negatywna
   ✅ [VER: ELI DU/2026/612 art. 88, 99, RZĄD 1, 2026-11-14] (poprzednio błędnie: „art. 104”, „art. 99 ust. 3a pkt 3b”,
      „brak ustawowego kryterium odległości”)
 ```
@@ -313,9 +315,12 @@ PRZESŁANKI ODMOWY I KRYTERIA (art. 99 PF — t.j. Dz.U. 2026 poz. 612):
 ### Cofnięcie zezwolenia (art. 103 PF)
 ```
 OBLIGATORYJNE COFNIĘCIE gdy:
-  → Apteka rażąco narusza przepisy PF (po wcześniejszym wezwaniu do usunięcia)
-  → Przestała spełniać warunki wymagane przy udzieleniu zezwolenia
-  → Farmaceuta-właściciel utracił prawo wykonywania zawodu
+  → Obrót produktami niedopuszczonymi do obrotu (ust. 1 pkt 1)
+  → Naruszenie art. 86a (ust. 1 pkt 2) — WIF może odstąpić przy znikomej wadze (ust. 1b)
+  → Utrata prawa wykonywania zawodu przez farmaceutę lub wspólnika, gdy uniemożliwia prowadzenie apteki (ust. 1 pkt 3)
+  → Okoliczność z art. 101 pkt 3, np. prowadzenie hurtowni (ust. 1a); przejęcie kontroli wbrew art. 99 ust. 3aa (ust. 2a)
+FAKULTATYWNE (ust. 2: WIF „może”): m.in. nieusunięcie w terminie uchybień wskazanych w decyzji, utrudnianie
+  kontroli mimo uprzedzenia, nieuruchomienie apteki w 4 miesiące lub 6 miesięcy przerwy, niewykonanie decyzji z art. 94a ust. 3
 
 TRYB:
   Kontrola WIF → protokół → decyzja WIF
@@ -383,7 +388,7 @@ OBWIESZCZENIE MZ: aktualizacja co 3 miesiące (1 styczeń, kwiecień, lipiec, pa
 DECYZJA REFUNDACYJNA:
   → Podmiot odpowiedzialny składa wniosek refundacyjny do MZ
   → Negocjacje z Komisją Ekonomiczną MZ
-  → Decyzja MZ → odwołanie do MZ (III KPA) → skarga do WSA
+  → Decyzja MZ → wniosek o ponowne rozpatrzenie sprawy do MZ (art. 127 §3 KPA) albo od razu skarga do WSA (art. 52 §3 PPSA)
 
 CENY LEKÓW REFUNDOWANYCH:
   → Urzędowe ceny zbytu dla refundowanych — ustalane decyzją MZ
@@ -399,7 +404,7 @@ TRYBY:
   C. Procedura wzajemnego uznania (MRP) — rozszerzenie istniejącego pozwolenia
   D. Procedura centralna (EMA) — pozwolenie EU-wide (lek innowacyjny, biologiczny)
 
-POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat → odnowienie (art. 28 PF)
+POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat (art. 7 ust. 3 PF) → przedłużenie na czas nieokreślony na wniosek złożony co najmniej 9 miesięcy przed upływem ważności, weterynaryjne 6 miesięcy (art. 29 ust. 2)
 (Zezwolenie na aptekę: bezterminowe — do cofnięcia przez organ; patrz art. 103 PF)
 ZMIANA WARUNKÓW: CharPL, SPC — decyzja URPL; duże/małe zmiany (wg rozporządzeń)
 COFNIĘCIE POZWOLENIA: gdy lek nieskuteczny, szkodliwy lub fałszywych danych
@@ -417,7 +422,7 @@ KARY: upomnienie / nagana / zawieszenie prawa wykonywania (do 3 lat) / pozbawien
 
 PODSTAWY:
   → Naruszenie zasad etyki farmaceutycznej
-  → Naruszenie przepisów o wykonywaniu zawodu
+  → Naruszenie przepisów o wykonywaniu zawodu (ustawa o zawodzie farmaceuty, Dz.U. 2025 poz. 608 t.j.; moduł `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-aptekarz-zawod.md`)
   → Rażące błędy zawodowe
 
 TRYB: skarga do OIA → postępowanie wyjaśniające → rozprawa → orzeczenie
@@ -443,14 +448,14 @@ BENCHMARKING:
   ⚠️ NIEZWERYFIKOWANE — wyszukaj URL przed powołaniem
 
 REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymanie decyzji
-              □ Argumentacja z wyroku TSUE  □ Skarga do sądu aptekarskiego
+              □ Argumentacja z wyroku TSUE  □ Skarga do rzecznika odpowiedzialności zawodowej (OIA); po orzeczeniu Naczelnego Sądu Aptekarskiego: kasacja do SN, 2 mies. (art. 46b UIA)
 ```
 
 ## ŁĄCZ Z
 | Sytuacja | Skill |
 |---|---|
 | Odwołanie od decyzji WIF/GIF | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` + `pisma-procesowe-v3` |
-| Skarga do WSA | `pisma-procesowe-v3` + `kpa-admin.md` |
+| Skarga do WSA (30 dni od doręczenia, art. 53 §1 PPSA) | `pisma-procesowe-v3` + `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md` |
 | Błąd medyczny / prawa pacjenta | `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-prawa-pacjenta-framework.md` + `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-medyczne-szczegolowy.md` |
 | Naruszenie przepisów — odpow. karna | `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-KPK-framework-karne.md` + `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md` |
 | Umowa z hurtownią / dystrybucja | `analizator-umow-v1` |

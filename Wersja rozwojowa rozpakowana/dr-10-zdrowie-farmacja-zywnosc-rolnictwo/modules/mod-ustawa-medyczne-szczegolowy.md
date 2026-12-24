@@ -24,10 +24,10 @@ Wniosek do FKZM (Fundusz Kompensacyjny Zdarzeń Medycznych) — art. 67t ust. 3 
 (t.j. `Dz.U. 2024 poz. 581`, ✅ RZĄD 1 2026-09-16f; poprzednio błędnie „ust. 8"):
   → rok od dowiedzenia się o zakażeniu, uszkodzeniu ciała, rozstroju zdrowia albo śmierci
   → nie dłużej niż 3 lata od zdarzenia; opłata od wniosku — art. 67t ust. 4–6 (waloryzowana)
-Odwołanie od decyzji NFZ (odmowa świadczenia):
-  → 14 dni (KPA) lub 30 dni (PPSA) — zależnie od trybu
+Decyzja Prezesa NFZ (objęcie ubezpieczeniem, prawo do świadczeń — art. 109 USOZ):
+  → ostateczna, bez odwołania; skarga do WSA 30 dni od doręczenia (art. 109 ust. 5 USOZ, art. 53 §1 PPSA)
 Skarga do RPP:                   brak terminu zawitego
-Skarga do sądu lekarskiego:      brak terminu zawitego (ale wpływa na dowody)
+Skarga do rzecznika odpowiedzialności zawodowej: wszczęcie do 3 lat od czynu, karalność 5 lat (art. 64 UIL)
 ```
 
 ## FAZA 0 — INTAKE
@@ -53,7 +53,7 @@ Skarga do sądu lekarskiego:      brak terminu zawitego (ale wpływa na dowody)
 
 ### A. FUNDUSZ KOMPENSACYJNY ZDARZEŃ MEDYCZNYCH (FKZM)
 ```
-ZAKRES: Zdarzenia medyczne w szpitalach (hospitalizations) od 06.09.2023
+ZAKRES: Zdarzenia medyczne w szpitalach przy świadczeniach finansowanych ze środków publicznych (art. 67q), od 06.09.2023
   → Zakażenie pacjenta biologicznym czynnikiem chorobotwórczym
   → Uszkodzenie ciała lub rozstrój zdrowia pacjenta
   → Śmierć pacjenta — roszczenia bliskich
@@ -68,10 +68,10 @@ PROCEDURA:
   od kompletnego i opłaconego wniosku (art. 67za ust. 3)
   → odwołanie do Komisji Odwoławczej przy RPP (art. 67ze), opłata od 06.09.2026: 241 zł;
     brak opłaty → wezwanie, 14 dni na uzupełnienie (ust. 4); potem skarga do sądu administracyjnego
-  → po prawomocności: 30 dni na oświadczenie o przyjęciu lub rezygnacji (art. 67zc)
+  → po prawomocności: 30 dni na oświadczenie o przyjęciu lub rezygnacji (art. 67zc); milczenie = utrata świadczenia (ust. 3)
 
-⚠️ PRZYJĘCIE ŚWIADCZENIA Z FKZM = ZAMKNIĘCIE ŚCIEŻKI SĄDOWEJ
-  Rozważ dokładnie przed akceptacją — nie łącz z pozwem cywilnym
+⚠️ PRZYJĘCIE ŚWIADCZENIA Z FKZM = ZAMKNIĘCIE ŚCIEŻKI SĄDOWEJ dla szkód ujawnionych do dnia wniosku (art. 67zc ust. 2)
+  Rozważ dokładnie przed akceptacją — toczący się lub prawomocnie zakończony proces cywilny wyklucza FKZM (art. 67v)
 ```
 
 ### B. POZEW CYWILNY
@@ -87,7 +87,7 @@ PODSTAWY PRAWNE:
 CIĘŻAR DOWODU:
   → Poszkodowany: szkoda + zdarzenie + związek przyczynowy
   → Domniemanie winy w organizacji (szpital): można zastosować w pewnych przypadkach
-  → KLUCZOWY DOWÓD: opinia biegłego sądowego (obligatoryjny w sprawach med.)
+  → KLUCZOWY DOWÓD: opinia biegłego sądowego (potrzebna w wypadkach wymagających wiadomości specjalnych, art. 278 §1 KPC)
 
 SĄD WŁAŚCIWY:
   → SR: do 100 000 zł (próg od 01.07.2023 na mocy ustawy z 9.03.2023, Dz.U. 2023 poz. 614, art. 1 pkt 1 — KPC art. 17 pkt 4; ELI 2026-10-09)
@@ -107,6 +107,7 @@ ZAKRES RPP:
 
 PROCEDURA: bezpłatna; pisemna skarga → RPP bada → wystąpienie do kierownika placówki
   → RPP może wydać stanowisko; nie przyznaje odszkodowania
+  → przy niestwierdzeniu naruszenia: wniosek o ponowne rozpatrzenie, potem skarga do sądu administracyjnego (art. 53 ust. 3–3a)
   → Kara pieniężna do 500 000 zł za niewykonanie w terminie działań z decyzji RPP o praktyce naruszającej zbiorowe prawa pacjentów (art. 68 w zw. z art. 64 ust. 1 u.p.p.), do 50 000 zł za nieprzekazanie dokumentów i informacji (art. 69)
 ```
 
@@ -143,13 +144,13 @@ PRAWO DO KOPII (art. 27 u.p.p.):
 
 PRAWO DO WGLĄDU (art. 23 u.p.p.):
   → Na miejscu, z możliwością sporządzenia notatek lub ZDJĘĆ (art. 27 ust. 1 pkt 1)
-  → Reprezentacja przez pełnomocnika (pisemne pełnomocnictwo)
+  → Także przez osobę upoważnioną przez pacjenta (art. 26 ust. 1); po śmierci pacjenta — osoba bliska, o ile nie ma sprzeciwu (ust. 2)
 ```
 
 ## OPINIA BIEGŁEGO — STRATEGIA
 ```
 BIEGŁY SĄDOWY (art. 278–291 KPC):
-  → Obowiązkowy w sprawach błędów medycznych
+  → Gdy potrzebne są wiadomości specjalne (art. 278 §1), czyli z reguły przy błędach medycznych; wniosek składa strona
   → Sąd powołuje — ale strona może wnosić o konkretnego eksperta
   → Biegły z listy: sądy okręgowe (biegły-lekarz.pl — nieoficjalne, weryfikuj)
 
@@ -191,7 +192,7 @@ REKOMENDACJA: □ FKZM (do 239 131 zł od 06.09.2026, szybciej)  □ Pozew cywil
 | Analiza szans — błąd medyczny | `analiza-sadowa-v6` |
 | Analiza umowy z kliniką / OWU ubezpieczyciela | `analizator-umow-v1` |
 | Orzecznictwo SN / SA (błędy medyczne) | `orzeczenia-sadowe-v2` |
-| Odmowa świadczenia przez NFZ | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` |
+| Odmowa świadczenia przez NFZ — sprawa indywidualna z art. 109 USOZ: decyzja Prezesa NFZ ostateczna, skarga do WSA w 30 dni | `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-NFZ-swiadczenia.md` + `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md` |
 | Śmierć pacjenta — roszczenia rodziny | `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md` (art. 446 KC) |
 
 *Ustawa o pr. pacjenta (u.p.p.): Dz.U. 2024 poz. 581 t.j. | KC: Dz.U. 2026 poz. 795 t.j.*

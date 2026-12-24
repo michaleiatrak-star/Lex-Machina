@@ -46,6 +46,8 @@ NOWA USTAWA (UCHWALONA, częściowo w życie, większość przepisów →
   → WYJĄTEK: przepisy o Komitecie Organizacyjnym Izb Psychologów weszły
     w życie po 14 dniach od ogłoszenia (czyli już w marcu 2026) —
     "pierwsze przepisy nowej ustawy weszły w życie 5.03.2026"
+  → POZOSTAŁE WYJĄTKI (art. 161): art. 145 (standard kształcenia) po 12 miesiącach
+    od ogłoszenia; art. 17 ust. 3 (kto może być opiekunem) po 5 latach i 3 miesiącach
 ```
 
 ---
@@ -125,6 +127,13 @@ Dostęp do zawodu: prawo wykonywania zawodu i wpis do Rejestru (art. 5, 9; wnios
   z art. 13 ust. 1); obowiązkowa przynależność do jednej izby regionalnej (art. 16)
 Po wpisie: współpraca z opiekunem — 150 godzin, w tym co najmniej 75 stacjonarnie (art. 17 ust. 7, Dz.U. 2026 poz. 187);
   opiekuna wskazuje regionalna rada w 30 dni od wpisu (art. 18 ust. 1). To wymóg PO wpisie, nie przed.
+
+⚠️ PSYCHOLODZY Z DYPLOMEM SPRZED WEJŚCIA USTAWY W ŻYCIE (art. 147, 150):
+  → wniosek o wpis do Rejestru w ciągu 2 LAT od wejścia w życie; przez ten czas można wykonywać
+    zawód bez wpisu, a po złożeniu wniosku — do doręczenia ostatecznej uchwały (ust. 1, 3, 4)
+  → zwolnienie ze współpracy z opiekunem: co najmniej 2 lata praktyki w ostatnich 10 latach
+    i oświadczenie w 14 dni od doręczenia uchwały o wpisie (ust. 5)
+  → brak wniosku w terminie albo ostateczna odmowa = WYGAŚNIĘCIE stosunku pracy psychologa (art. 150)
 ```
 
 ---
@@ -149,9 +158,9 @@ Po wpisie: współpraca z opiekunem — 150 godzin, w tym co najmniej 75 stacjon
 4. Psycholog szkolny (nauczyciel-psycholog): przepisy przejściowe nowej
    ustawy (2026/187) zmieniają Kartę Nauczyciela w zakresie wymogów wobec
    nauczycieli-psychologów (rejestr, zawieszenie/ograniczenie prawa
-   wykonywania zawodu jako przesłanka w prawie oświatowym) — WERYFIKUJ
-   aktualny harmonogram wejścia w życie tych konkretnych przepisów
-   (mogą wchodzić wcześniej niż 2028 — sprawdź przepisy przejściowe).
+   wykonywania zawodu jako przesłanka zatrudnienia, art. 130 i 144) —
+   wchodzą w życie razem z ustawą 19.05.2028; art. 161 nie przewiduje
+   dla nich wcześniejszego terminu.
 
 5. Reakcje środowiska: organizacje zawodowe (Ogólnopolski Związek Zawodowy
    Psychologów, Polskie Towarzystwo Psychologiczne) POPARŁY ustawę jako
@@ -195,10 +204,10 @@ PRZED 19.05.2028: brak sądu dyscyplinarnego/izby — odpowiedzialność
   Karta Nauczyciela; pracownik NFZ — przepisy o zawodach medycznych jeśli
   dotyczy)
   ↓
-PO 19.05.2028 (lub wcześniej dla przepisów przejściowych dot. nauczycieli):
+PO 19.05.2028 (także dla nauczycieli-psychologów, art. 130 i 161):
   → odpowiedzialność dyscyplinarna wg nowej ustawy (art. 87, 94) przed
     organami samorządu psychologów
-  → rejestr psychologów jako przesłanka formalna zatrudnienia
+  → rejestr psychologów jako przesłanka formalna zatrudnienia (dotychczasowi psycholodzy: 2 lata na wniosek, art. 147 i 150)
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
   + ZAWSZE web_search aktualnego stanu wdrożenia przed finalną odpowiedzią
@@ -213,8 +222,7 @@ Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUT
 □ prawidłowa podstawa odpowiedzialności dla danego okresu (KC ogólne vs
   nowy reżim dyscyplinarny)
 □ jeśli sprawa nauczyciela-psychologa — sprawdzono przepisy przejściowe
-  Karty Nauczyciela wprowadzone przez ustawę 2026/187 (mogą mieć własny,
-  wcześniejszy termin wejścia w życie)
+  Karty Nauczyciela wprowadzone przez ustawę 2026/187 (art. 130, od 19.05.2028)
 □ kontrola ISAP na dzień zdarzenia i na dzień odpowiedzi (TEMPORAL-LAW-CHECK
   jest TUTAJ SZCZEGÓLNIE WAŻNY ze względu na 2-letnie vacatio legis)
 ```
@@ -263,7 +271,7 @@ web_search: "odpowiedzialność cywilna psychologa błąd terapeutyczny orzeczni
 | Sytuacja | Skill / Moduł |
 |---|---|
 | Odpowiedzialność cywilna psychologa (droga ogólna do 2028) | DR-02 → moduły zobowiązań/odpowiedzialności |
-| Nauczyciel-psycholog — Karta Nauczyciela | DR-04 → moduły prawa pracy w edukacji (jeśli istnieją) |
+| Nauczyciel-psycholog — Karta Nauczyciela | `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-karta-nauczyciela-pracownicze.md` |
 | Ochrona zdrowia psychicznego (pacjent) | DR-10/`mod-ustawa-zdrowie-psychiczne` |
 | Dokumentacja psychologiczna — RODO | DR-11 → moduły RODO |
 | Pismo: pozew / odwołanie | `pisma-procesowe-v3` albo `pisma-proste-v2` |

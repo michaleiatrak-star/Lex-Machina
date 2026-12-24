@@ -344,8 +344,8 @@ sąsiedniej gminie, art. 3 ust. 1, 4, 5 i 7 UKUR; podział gospodarstwa w dziale
 NABYWA własność z chwilą otwarcia spadku (z zastrzeżeniem prawa nabycia KOWR), ale przy PODZIALE fizycznym gospodarstwa
 lub jego SPRZEDAŻY może napotkać te odrębne ograniczenia.
 □ Powiązanie z ustawą o kształtowaniu ustroju rolnego (ograniczenia
-  obrotu ziemią rolną, patrz `mod-ustawa-lesna-lowiecka-ochrona-
-  przyrody.md` sekcja o zasiedzeniu nieruchomości rolnych, DR-09/DR-02)
+  obrotu ziemią rolną, Dz.U. 2026 poz. 941 t.j. — brzmienie z ELI; zasiedzenie:
+  `mod-rzeczy-znalezione-zasiedzenie.md`)
   — samo powołanie do spadku ocenia się wg KC, ale prawo nabycia KOWR
   może objąć także nieruchomość odziedziczoną (art. 4 UKUR)
 

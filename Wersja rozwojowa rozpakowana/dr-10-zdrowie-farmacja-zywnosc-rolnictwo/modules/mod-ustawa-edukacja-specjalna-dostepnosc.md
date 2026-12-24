@@ -50,7 +50,7 @@ Dla każdego używanego przepisu wygeneruj tabelę:
 | Rozp. MEN ws. orzeczeń PPP | Dz.U. 2026 poz. 428 (rozporządzenie z 2.03.2026 — ⚡ ZASTĘPUJE dawne rozp. z 7.09.2017, Dz.U. 2017 poz. 1743, JUŻ NIEOBOWIĄZUJĄCE) | całość | tryb wniosku, skład zespołu orzekającego, katalog przesłanek (niepełnosprawności, niedostosowanie społeczne, zagrożenie niedostosowaniem) | tryb i forma orzeczenia | podstawa odwołania/skargi na orzeczenie |
 | Ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami | Dz.U. 2024 poz. 1411 t.j. (pierwotnie: Dz.U. 2019 poz. 1696) | art. 4-7 | obowiązek podmiotu publicznego: uniwersalne projektowanie lub racjonalne usprawnienia | przesłanka obowiązku dostępności | podstawa wniosku o zapewnienie dostępności |
 | tamże | tamże | art. 30-31 | wniosek o zapewnienie dostępności — dla osoby ze szczególnymi potrzebami po wykazaniu interesu faktycznego; termin 14 dni od złożenia (art. 31 ust. 1), wydłużalny najwyżej do 2 mies. od złożenia (art. 31 ust. 2); art. 29 — samo poinformowanie o braku dostępności, przez każdego, bez interesu | tryb wnioskowy | punkt startowy przed skargą |
-| tamże | tamże | art. 32-33 | skarga na brak dostępności do Prezesa Zarządu PFRON, termin 30 dni od upływu terminu na wniosek/odmowy; postępowanie JEDNOINSTANCYJNE, decyzja nakazowa z terminem realizacji (min. 30 dni, w sprawach skomplikowanych 60 dni) | tryb skargowy | egzekucja przez grzywnę w celu przymuszenia (UPEA) |
+| tamże | tamże | art. 32-33 | skarga na brak dostępności do Prezesa Zarządu PFRON, termin 30 dni od upływu terminu na wniosek/odmowy; postępowanie JEDNOINSTANCYJNE, decyzja nakazowa z terminem realizacji (min. 30 dni, w sprawach skomplikowanych 60 dni) | tryb skargowy | egzekucja przez grzywnę w celu przymuszenia (art. 34, UPEA; organ: naczelnik urzędu skarbowego) |
 
 ⚠️ Weryfikuj każdorazowo, czy nie ukazał się nowszy t.j. ustawy o dostępności
 (2024.1411 może już nie być najnowszym — sprawdź ELI (RZĄD 1) na dzień
@@ -81,15 +81,16 @@ specjalną; dr-05 — kąt administracyjno-proceduralny, eskalacja do WSA.
 
 **A. ORZECZENIE O POTRZEBIE KSZTAŁCENIA SPECJALNEGO**
 ```
-KTO WYDAJE (dwutorowo, zależnie od rodzaju niepełnosprawności):
-  → publiczna poradnia psychologiczno-pedagogiczna WŁAŚCIWA dla siedziby
-    przedszkola/szkoły — dla: niepełnosprawności ruchowej (w tym afazja),
-    niepełnosprawności intelektualnej (lekka/umiarkowana/znaczna)
-  → publiczna poradnia SPECJALISTYCZNA wskazana przez KURATORA OŚWIATY
-    — dla: niesłyszący, słabosłyszący, niewidomi, słabowidzący, autyzm
-    (w tym zespół Aspergera), niepełnosprawność sprzężona
-  → RÓWNIEŻ dla: niedostosowania społecznego, zagrożenia niedostosowaniem
-    społecznym
+KTO WYDAJE (§ 3 rozp. Dz.U. 2026 poz. 428):
+  → zespół w publicznej poradni psychologiczno-pedagogicznej, na której terenie
+    działania ma SIEDZIBĘ przedszkole/szkoła/ośrodek dziecka (ust. 1); dziecko
+    nieuczęszczające — poradnia wg miejsca ZAMIESZKANIA (ust. 3)
+  → zasada obejmuje także niesłyszących, słabosłyszących, niewidomych,
+    słabowidzących i autyzm: poradnie wskazane dawniej przez kuratora działały
+    według starej właściwości tylko do 31.08.2026 (§ 32 ust. 3)
+  → w poradni specjalistycznej może działać zespół dla danego rodzaju
+    niepełnosprawności lub niedostosowania; właściwość określa wtedy ORGAN
+    PROWADZĄCY (ust. 4–5)
 
 KTO SKŁADA WNIOSEK: rodzice, opiekun prawny, podmiot sprawujący pieczę
 zastępczą, LUB pełnoletni uczeń. ⛔ SZKOŁA/PRZEDSZKOLE (dyrektor,
@@ -99,18 +100,24 @@ w praktyce, wart odnotowania przy doradzaniu rodzicom.
 PROCEDURA: wniosek pisemny do zespołu orzekającego + dokumentacja
 (opinie/zaświadczenia specjalistów, wyniki badań psychologicznych/
 pedagogicznych/lekarskich). Zespół może zwrócić się do placówki o opinię
-o uczniu (termin 7 dni). Wnioskodawca ma PRAWO uczestniczyć w posiedzeniu
+o uczniu (termin 10 dni od otrzymania prośby, § 7 ust. 3). Wnioskodawca ma PRAWO uczestniczyć w posiedzeniu
 zespołu i przedstawić stanowisko. Przy nieuwzględnieniu wniosku — zespół
 wydaje orzeczenie o BRAKU potrzeby kształcenia specjalnego (nie milczy —
 wydaje formalny akt, który można zaskarżyć).
+ODWOŁANIE od orzeczenia: do KURATORA OŚWIATY za pośrednictwem zespołu, w 14 dni
+od doręczenia (§ 31 ust. 1; art. 127 ust. 12 Prawa oświatowego).
 
 PODSTAWA PRAWNA PROCEDURY: rozporządzenie MEN z 2.03.2026 r. (Dz.U. 2026
 poz. 428) — ⚡ ZASTĘPUJE dawne rozporządzenie z 7.09.2017 r. (Dz.U. 2017 poz. 1743),
 które wciąż pojawia się w wielu materiałach online jako aktualna podstawa —
 NIE JEST już aktualne, sprawdzaj datę źródła przed cytowaniem.
 
+REALIZACJA ORZECZENIA — odrębne rozporządzenie MEN z 9.08.2017 (Dz.U. 2020 poz. 1309 t.j.): szkoła lub przedszkole
+zapewnia realizację zaleceń z orzeczenia, sprzęt i środki dydaktyczne, zajęcia specjalistyczne i rewalidacyjne (§ 5).
+
 WIEK: dokument może być wydany od ok. 2,5-3 roku życia do ukończenia
-nauki w placówce ponadpodstawowej.
+nauki w placówce ponadpodstawowej; kształcenie najdłużej do końca roku szkolnego w roku ukończenia 20 lat
+(szkoła podstawowa) albo 24 lat (ponadpodstawowa) — § 4 rozp. Dz.U. 2020 poz. 1309.
 
 ⭐ Kształcenie specjalne może być realizowane w: przedszkolu/szkole
 ogólnodostępnej, integracyjnej, specjalnej — wybór miejsca nauczania
@@ -136,9 +143,11 @@ TRYB TRÓJSTOPNIOWY (⭐⭐ kluczowy dla praktyki — kolejność ma znaczenie):
    terminie i przyczynach
 3) SKARGA do PREZESA ZARZĄDU PFRON — gdy podmiot NIE zapewnił
    dostępności w terminie/sposobie LUB odmówił. Termin: 30 DNI, liczony
-   od: (a) upływu 14 dni od doręczenia wniosku [brak reakcji], (b) upływu
+   od: (a) upływu 14 dni od złożenia wniosku [brak reakcji], (b) upływu
    terminu wskazanego w powiadomieniu o wydłużeniu, LUB (c) otrzymania
    zawiadomienia o braku możliwości zapewnienia dostępności.
+   Prezes PFRON odmówi nakazu, gdy podmiot wykaże przeszkody techniczne lub prawne
+   i zapewnił dostęp alternatywny z art. 7 (art. 32 ust. 6).
    Postępowanie przed Prezesem PFRON jest JEDNOINSTANCYJNE — decyzja
    NAKAZOWA wskazuje sposób zapewnienia dostępności i termin realizacji
    (min. 30 dni, w sprawach skomplikowanych min. 60 dni)
@@ -149,13 +158,15 @@ PFRON — SKARGA DO WOJEWÓDZKIEGO SĄDU ADMINISTRACYJNEGO W WARSZAWIE
 ⚠️ częsty błąd, sprawdź przed wniesieniem skargi, do którego WSA).
 
 EGZEKUCJA: jeśli podmiot publiczny NIE wykona nakazu mimo decyzji —
-Prezes PFRON stosuje przepisy UPEA o grzywnie w celu przymuszenia;
+stosuje się przepisy UPEA o grzywnie w celu przymuszenia, a organem
+egzekucyjnym jest NACZELNIK URZĘDU SKARBOWEGO właściwy dla podmiotu (art. 34 ust. 1–2);
 środki z grzywien trafiają do Funduszu Dostępności.
 
-⭐ Ustawa NIE obejmuje wyłącznie dostępności cyfrowej — w tym zakresie
-subsydiarnie stosuje się ustawę o dostępności cyfrowej stron
+⭐ Wniosek (art. 30) i skarga do Prezesa PFRON (art. 32) dotyczą WYŁĄCZNIE dostępności
+architektonicznej i informacyjno-komunikacyjnej; dla dostępności cyfrowej stosuje się ustawę o dostępności cyfrowej stron
 internetowych i aplikacji mobilnych podmiotów publicznych (odrębny akt,
-4.04.2019, poza szczegółowym zakresem tego modułu).
+4.04.2019, Dz.U. 2023 poz. 1440 t.j.): żądanie do podmiotu publicznego (art. 18 ust. 1),
+realizacja do 7 dni, najdłużej 2 mies. (ust. 3–4); po odmowie skarga do TEGO podmiotu (ust. 7), dział VIII KPA (ust. 8).
 ```
 
 ---

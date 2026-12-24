@@ -134,7 +134,7 @@ web_search: "rejestr klauzul niedozwolonych UOKiK rejestr.uokik.gov.pl"
 
 ## ŹRÓDŁA ONLINE
 
-- KC: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001071
+- KC: https://eli.gov.pl/eli/DU/2026/795/ogl
 - Ustawa o prawach konsumenta: https://eli.gov.pl/eli/DU/2026/1244/ogl
 - Ustawa o kredycie konsumenckim: https://eli.gov.pl/eli/DU/2025/1362/ogl
 - Rejestr klauzul UOKiK: https://rejestr.uokik.gov.pl

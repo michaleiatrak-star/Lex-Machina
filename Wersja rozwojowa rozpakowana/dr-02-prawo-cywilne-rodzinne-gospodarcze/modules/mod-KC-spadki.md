@@ -127,7 +127,7 @@ sekcji, pogrupowane tematycznie tak blisko systematyki KC, jak pozwala zastany u
 | Umowy w spadku (np. dożywocie) | `analizator-umow-v1` |
 | Wycena majątku, dowody | `analizator-dowodow-v3` |
 | Gmina jako spadkobierca ostateczny (art. 935 KC) — aspekt samorządowy | DR-08 (`mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa`) |
-| Nieruchomości rolne — ograniczenia obrotu (kontekst dla dziedziczenia gospodarstw rolnych) | `mod-ustawa-lesna-lowiecka-ochrona-przyrody.md` (DR-09) |
+| Nieruchomości rolne — ograniczenia obrotu (kontekst dla dziedziczenia gospodarstw rolnych) | ustawa o kształtowaniu ustroju rolnego (Dz.U. 2026 poz. 941 t.j. — brzmienie z ELI); zarys: `mod-KC-spadki-dlugi-umowy-transgraniczne.md` |
 | Podatek od spadków i darowizn | DR-06 (`mod-ustawa-PCC-i-podatek-spadkow-darowizn`) |
 
 ---

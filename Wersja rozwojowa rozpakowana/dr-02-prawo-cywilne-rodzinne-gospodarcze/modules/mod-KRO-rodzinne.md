@@ -37,6 +37,7 @@ Ten plik jest indeksem operacyjnym KRO. Treść szczegółowa jest podzielona na
 4. Ustal stan prawny na datę zdarzenia oraz stan aktualny.
 5. Jeżeli sprawa dotyczy dziecka, jawnie oceń dobro dziecka w zakresie wymaganym przez właściwy przepis.
 6. Przy przemocy domowej dołącz DR-03 i właściwe ustawy ochronne; nie zakładaj mediacji jako rozwiązania domyślnego.
+7. Element zagraniczny (dziecko wywiezione lub zatrzymane za granicą, małżonkowie w różnych państwach): najpierw DR-14 `mod-PMPP-prawo-prywatne-miedzynarodowe` (Konwencja haska 1980, rozp. 2019/1111); sąd w sprawie o powrót dziecka przebywającego w Polsce — art. 569¹ KPC.
 ```
 
 ## Twarde bramki

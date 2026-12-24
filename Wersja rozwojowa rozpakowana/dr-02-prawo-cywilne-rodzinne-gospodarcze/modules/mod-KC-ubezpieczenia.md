@@ -124,7 +124,7 @@ Wniosek o polubowne postępowanie przy RF
 ## WERYFIKACJA ONLINE
 
 ```
-web_search: "OC komunikacyjne ustawa ubezpieczenia obowiązkowe isap.sejm.gov.pl Dz.U. 2025 poz. 367"
+web_search: "OC komunikacyjne ustawa ubezpieczenia obowiązkowe isap.sejm.gov.pl Dz.U. 2026 poz. 783"
 web_search: "amortyzacja części OC komunikacyjne orzecznictwo SN 2025 2026"
 web_search: "zadośćuczynienie wypadek komunikacyjny kryteria SN orzecznictwo"
 web_search: "Rzecznik Finansowy reklamacja ubezpieczenie rf.gov.pl"
@@ -145,8 +145,8 @@ web_search: "Rzecznik Finansowy reklamacja ubezpieczenie rf.gov.pl"
 
 ## ŹRÓDŁA ONLINE
 
-- KC: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001071
-- Ustawa o ubezpieczeniach obowiązkowych: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000367
+- KC: https://eli.gov.pl/eli/DU/2026/795/ogl
+- Ustawa o ubezpieczeniach obowiązkowych: https://eli.gov.pl/eli/DU/2026/783/ogl
 - Rzecznik Finansowy: https://rf.gov.pl
 - UFG (fundusz gwarancyjny): https://www.ufg.pl
 

@@ -30,7 +30,7 @@ ustawa o jakości w opiece zdrowotnej; NFZ — odmowy.
 ## ⚡ KRYTYCZNA ZMIANA — KOZM ZLIKWIDOWANE, DZIAŁA FKZM
 
 **KOZM (Komisje Wojewódzkie ds. Zdarzeń Medycznych) — ZLIKWIDOWANE z dniem 1 lipca 2024 r.**
-Rozdział 13a ustawy o prawach pacjenta (art. 67a–67o) — **UCHYLONY od 20.05.2024.**
+Rozdział 13a ustawy o prawach pacjenta (art. 67a–67o) — **UCHYLONY od 06.09.2023** (ustawa Dz.U. 2023 poz. 1675, art. 1 pkt 10).
 Ostatnie wnioski do KOZM można było złożyć w terminie 3 miesięcy od wejścia w życie nowelizacji.
 
 **ZASTĄPIONE przez: Fundusz Kompensacyjny Zdarzeń Medycznych (FKZM)**
@@ -45,14 +45,14 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
    - FKZM — pozasądowa, bez udowodnienia winy (wniosek do RPP)
    - Skarga do RPP — bezpłatna
    - Zawodowa (izba lekarska) — niezależna od cywilnej
-   ⚠️ Przyjęcie świadczenia z FKZM = **zrzeczenie się roszczeń** z tego zdarzenia w zakresie szkód ujawnionych do dnia złożenia wniosku (art. 67zc ust. 2); oświadczenie w 30 dni od prawomocności decyzji.
+   ⚠️ Przyjęcie świadczenia z FKZM = **zrzeczenie się roszczeń** z tego zdarzenia w zakresie szkód ujawnionych do dnia złożenia wniosku (art. 67zc ust. 2); oświadczenie w 30 dni od prawomocności decyzji — jego niezłożenie = utrata świadczenia (ust. 3).
 
 2. **FKZM — KLUCZOWE PARAMETRY (stan na 22.05.2026):**
    - Wniosek: do RPP (nie do sądu, nie do szpitala)
    - Termin: **1 rok od dowiedzenia się** o zdarzeniu, max **3 lata od zdarzenia**
    - Zdarzenia objęte: od 06.09.2023 r. (lub wcześniejsze — jeśli dowiedziano się po tej dacie)
    - Tylko zdarzenia w ramach **świadczeń finansowanych przez NFZ w szpitalu**
-   - Nie wymaga udowodnienia winy — wystarczy wykazanie, że zdarzenia można było uniknąć
+   - Nie wymaga udowodnienia winy — wystarczy wykazanie, że zdarzenia z wysokim prawdopodobieństwem można było uniknąć (art. 3 ust. 1 pkt 11)
    - Kwoty (waloryzowane co roku w dniu 6 września — ZAWSZE weryfikuj na rpp.gov.pl):
      - Stan od **06.09.2026** (potwierdzone na stronie Rzecznika Praw Pacjenta 2026-12-23: https://www.gov.pl/web/rpp/wysokosc-swiadczenia-kompensacyjnego):
      - Zakażenie, uszkodzenie ciała, rozstrój zdrowia: **2 393–239 131 zł**
@@ -76,7 +76,7 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
 
 5. **DOKUMENTACJA MEDYCZNA** → prawo dostępu na żądanie (art. 26 ustawy o prawach pacjenta).
    Odmowa lub zwłoka → skarga do RPP lub sąd.
-   Przechowywanie: 20 lat od końca roku ostatniego wpisu; zgon wskutek uszkodzenia ciała lub zatrucia i dane o krwi 30 lat; zdjęcia RTG poza dokumentacją 10 lat (art. 29 ust. 1).
+   Przechowywanie: 20 lat od końca roku ostatniego wpisu; dokumentacja dzieci do ukończenia 2. roku życia 22 lata; zgon wskutek uszkodzenia ciała lub zatrucia i dane o krwi 30 lat; zdjęcia RTG poza dokumentacją 10 lat (art. 29 ust. 1).
 
 ---
 
@@ -102,7 +102,7 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
     Pozew cywilny:
         SO — gdy WPS > 100 000 PLN
         SR — gdy WPS ≤ 100 000 PLN
-    Opłata: 5% WPS (min. 30 zł, max 200 000 zł)
+    Opłata: WPS do 20 000 zł — stała 30–1000 zł; powyżej — 5% WPS, max 100 000 zł od 23.09.2025 (art. 13 UKSC)
     Kluczowe roszczenia:
         art. 444 KC: koszty leczenia, renta, przygotowanie do innego zawodu
         art. 445 KC: zadośćuczynienie za doznaną krzywdę
@@ -125,7 +125,7 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
     [Ścieżka C nie wyklucza A — ale FKZM i ścieżka A są wzajemnie wykluczające po przyjęciu]
 
 ŚCIEŻKA D — IZBA LEKARSKA (odpowiedzialność zawodowa)
-    Skarga do Okręgowej Rady Lekarskiej → Rzecznik Odpowiedzialności Zawodowej
+    Skarga do Okręgowego Rzecznika Odpowiedzialności Zawodowej; wszczęcie do 3 lat od czynu, karalność 5 lat (art. 64 UIL)
         ↓ postępowanie wyjaśniające
     Okręgowy Sąd Lekarski:
         Kary (art. 83 UIL): upomnienie / nagana / kara pieniężna / zakaz funkcji kierowniczych (1–5 lat) /
@@ -166,7 +166,7 @@ ODPOWIEDZIALNOŚĆ SOLIDARNA: szpital + lekarz (art. 441 KC)
 | Roszczenia z przestępstwa | **20 lat** od popełnienia przestępstwa | art. 442¹ §2 KC |
 | Szkoda na osobie małoletniego | Nie wcześniej niż **2 lata** po pełnoletności | art. 442¹ §4 KC |
 | Dostęp do dokumentacji medycznej | Na żądanie — bez zbędnej zwłoki | art. 26 ustawy o pr. pac. |
-| Przechowywanie dokumentacji | **20 lat** od końca roku ostatniego wpisu (wyjątki: 30, 10, 5 lat) | art. 29 ustawy o pr. pac. |
+| Przechowywanie dokumentacji | **20 lat** od końca roku ostatniego wpisu (wyjątki: 30, 22, 10, 5 i 2 lata) | art. 29 ustawy o pr. pac. |
 
 ---
 
@@ -220,7 +220,7 @@ OBIE ŚCIEŻKI JEDNOCZEŚNIE: NIE — tocząca się sprawa cywilna blokuje FKZM 
 | Analiza szans — błąd medyczny | `analiza-sadowa-v6` |
 | Analiza dokumentacji / OWU ubezpieczyciela | `analizator-umow-v1` |
 | Orzecznictwo SN / SA (błędy medyczne) | `orzeczenia-sadowe-v2` |
-| Odmowa świadczenia przez NFZ | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` |
+| Odmowa świadczenia przez NFZ — sprawa indywidualna z art. 109 USOZ: decyzja Prezesa NFZ ostateczna, skarga do WSA w 30 dni | `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-NFZ-swiadczenia.md` + `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md` |
 | Śmierć pacjenta — roszczenia rodziny | `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md` (art. 446 KC) |
 
 ---
