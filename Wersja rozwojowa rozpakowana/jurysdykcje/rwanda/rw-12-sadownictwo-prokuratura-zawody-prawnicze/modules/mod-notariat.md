@@ -86,6 +86,10 @@
 - Oryginały aktów przechowuje w kancelarii, stronom daje odpisy [NP art. 14]. Gdy zaginął i akt, i rejestr, istnienie aktu potwierdza sąd [NP art. 15]. Po śmierci, zawieszeniu lub odwołaniu akty przejmuje notariusz publiczny [NP art. 16].
 - Brak identyfikacji klienta i beneficjenta rzeczywistego to delikt dyscyplinarny [NP art. 22]. Najcięższe kary: zawieszenie do 6 miesięcy i wydalenie [NP art. 20]. Na komisję wzywa się z co najmniej 7 dniami wyprzedzenia [NP art. 27].
 
+## Wykaz notariuszy
+
+- Notariusze prywatni: rejestr ministerstwa, https://jrlos.gov.rw/notary-registry/index.html, z osobną listą ukaranych; w aplikacji `country_professional`. Notariuszy publicznych tam nie ma.
+
 ## Dokument z zagranicy
 
 1. **Apostille** organu państwa strony konwencji: akt przyjmuje się w Rwandzie [NT-2023 art. 6].

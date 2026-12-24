@@ -1,13 +1,14 @@
 ---
 name: rw-03-prawo-karne-postepowanie-wykonanie-kar
-version: "1.0"
+version: "1.1"
 description: "Prawo karne Rwandy: przestępstwa i kary, postępowanie karne, areszt, korupcja, ludobójstwo, handel ludźmi, narkotyki, wykonanie kar, ekstradycja."
 dependencies:
   requires:
     - shared
     - prawo-rwandyjskie
 changelog: |
-  Wersja bieżąca: 1.0 (2026-12-23): pierwsze wydanie pakietu prawa Rwandy, teksty z Official Gazette (amategeko.gov.rw)
+  Wersja bieżąca: 1.1 (2026-12-24): kwalifikator karnomaterialny (indeks i 8 części, bloki jak w polskim) pod `JUR:kwalifikator-karny`
+  Poprzednio: 1.0 (2026-12-23): pierwsze wydanie pakietu prawa Rwandy, teksty z Official Gazette (amategeko.gov.rw)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md`.
@@ -22,10 +23,11 @@ o treści rozstrzyga odczyt. Bez odczytu oznacz „niezweryfikowane” i nie pod
 
 Przed wysłaniem odpowiedzi: `view shared/SELF-CHECK-ANTY-FASADA.md`.
 
-## Moduły (11)
+## Moduły (12)
 
 | Moduł | Zakres |
 |---|---|
+| `modules/mod-KK-kwalifikator-karnomaterialny.md` | Kwalifikacja czynu krok po kroku: drzewa, kary, linia obrony; części w `modules/kwalifikator-karnomaterialny/` |
 | `modules/mod-ekstradycja-pomoc-prawna.md` | Ekstradycja, pomoc prawna i przekazanie spraw |
 | `modules/mod-kk-czesc-ogolna.md` | Prawo karne: część ogólna, kary, przedawnienie, recydywa |
 | `modules/mod-kk-mienie-dokumenty-porzadek.md` | Przestępstwa przeciwko mieniu, dokumentom, wymiarowi sprawiedliwości i państwu |
@@ -40,6 +42,7 @@ Przed wysłaniem odpowiedzi: `view shared/SELF-CHECK-ANTY-FASADA.md`.
 
 ## Jak pracować
 
+0. Pytanie o czyn, zarzut albo karę: najpierw kwalifikator (`JUR:kwalifikator-karny`), potem właściwa jego część i test P1–P5.
 1. Wybierz moduł z tabeli; akt bez modułu znajdź w `rw-03-prawo-karne-postepowanie-wykonanie-kar/MAPA-AKTOW.md` i odczytaj z portalu.
 2. Sprawdź ustawy zmieniające w sekcji „Akty” modułu: portal nie ma tekstów jednolitych.
 3. Ustal datę zdarzenia i przepisy przejściowe, jeżeli akt jest z lat 2024–2026.

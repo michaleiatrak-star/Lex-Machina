@@ -1,5 +1,7 @@
 # CHANGELOG — dr-13-sluzby-bezpieczenstwo-informacje-niejawne
 
+- 3.53 (2026-12-24): Ustawa o SOP: t.j. 2026/1761 (tekst z ELI, test różnicowy z 2025/34)
+
 - 3.53 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 3.52 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 - 3.51 (2026-12-23): W-6: 2026/1646 (USGr, PRD, UBiA, UCudz) w mocy od 2026-12-23; inspekcja dzienna jako podgląd w otwartych PR

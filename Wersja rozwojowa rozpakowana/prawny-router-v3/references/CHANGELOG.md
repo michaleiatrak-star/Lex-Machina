@@ -1,5 +1,7 @@
 # CHANGELOG — prawny-router-v3
 
+- 3.91 (2026-12-24): Kwalifikator karny i kontroler kompletności przez klucze JUR:, więc wybrany kraj podstawia swój moduł
+- 3.90 (2026-12-23): Kontrola pakietu PL-2 tylko przy jurysdykcji polskiej; klucze JUR: według jurysdykcji aktywnej
 - 3.89 (2026-12-23): Pakiet prawa Rwandy (jurysdykcje/rwanda): router UP-5 wskazuje pakiet kraju, test T61 kontroluje pakiety innych krajów
 - 3.88 (2026-12-23): Wyłączenie dostępu dla Fundacji Siepomaga i kont w domenie siepomaga.pl (początek sekcji ŁADOWANE ZAWSZE)
 - 3.87 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika

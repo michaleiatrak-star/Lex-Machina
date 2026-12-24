@@ -103,6 +103,28 @@ Uznanie za zmarłego i powrót: [OR art. 33–35] (`mod-osoby-i-rodzina.md`).
 
 - **Konkubinat.** Supreme Court (Sąd Najwyższy), 4.10.2019, RS/INCONST/SPEC 00002/2019/SC, „Re. GLIHD”: osoby żyjące jak mąż i żona bez ślubu dzielą po rozstaniu majątek, który nabyły lub posiadały razem, bez względu na przyczynę rozstania; samo wspólne życie nie wystarcza, trzeba wykazać wspólne nabycie lub współwłasność. Skargę na przepis ustawy z 2008 r. oddalono. Precedensy Supreme Court wiążą inne sądy. https://www.amategeko.gov.rw/view/doc/9971/10478
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Data ślubu, wybrany ustrój, data śmierci [OR art. 208, 401].
+- Co należało do zmarłego przed ślubem, a co kupiono wspólnie?
+- Czy ktoś wzywał klienta do oświadczenia o spadku? Milczenie oznacza wejście w długi [OR art. 390].
+- Czy były darowizny lub testament i kto je podpisał?
+
+**Zbierz:**
+
+- akt małżeństwa z ustrojem, akt zgonu, testament.
+- wypis z rejestru gruntów; pamiętaj, że wpis na jedno z małżonków nie przesądza [OR art. 155].
+- lista długów i majątku z datami nabycia.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| testament rozporządza zbyt wiele | to podstawa zmniejszenia, nie upadku całości [OR art. 193, 400] |
+| grunt jest wyłączną własnością wpisanego | powołaj ustrój wspólności [OR art. 155] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Rozporządzenie ponad jedną piątą lub jedną trzecią nie upada w całości automatycznie; najpierw sprawdź tryb zmniejszenia [OR art. 193, 400].

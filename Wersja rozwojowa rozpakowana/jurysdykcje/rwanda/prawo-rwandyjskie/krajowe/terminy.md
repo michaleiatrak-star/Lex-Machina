@@ -32,6 +32,15 @@
 - Terminy z aktów podustawowych bez własnej reguły liczenia to kolejne dni kalendarzowe: Court of Appeal, 14.10.2022, RCOMAA 00090/2022/CA (https://www.amategeko.gov.rw/view/doc/9884/10386) — instrukcje Registrar General o hipotece.
 - Przykłady: apelacja cywilna, wiedza o ogłoszeniu 10 marca → ostatni dzień 9 kwietnia (termin w miesiącach). Tryb pilny, ogłoszenie w piątek 20.12.2024 → 3 dni robocze → wtorek 24.12.2024 (RCOMAA 00007/2025/CA, https://www.amategeko.gov.rw/view/doc/11021/11596).
 
+### Święta
+
+Presidential Order n° 062/01 of 19/10/2022, art. 27–28 (https://www.amategeko.gov.rw/view/doc/8898/9241):
+1 i 2 stycznia, 1 lutego, Wielki Piątek, Poniedziałek Wielkanocny, 7 kwietnia, 1 maja, 1 i 4 lipca, piątek pierwszego tygodnia sierpnia (Umuganura), 15 sierpnia, 25 i 26 grudnia, Eid al-Fitr i Eid al-Adha (ogłaszane co roku).
+
+- Święto w weekend: wolny jest następny dzień roboczy, poza 7 kwietnia. Dwa kolejne święta w weekend dają jeden dzień. Zbieg dwóch świąt: wolny następny dzień roboczy.
+- W aplikacji `country_deadline` liczy termin z tymi świętami. Gdy blisko jest Eid, sprawdź ogłoszenie.
+- **Rozbieżność:** art. 275 KPC pomija dzień zdarzenia, a w RCOMAA 00007/2025/CA sąd policzył dzień ogłoszenia (piątek 20.12.2024) jako pierwszy z 3 dni. Przy terminach w dniach składaj według ostrożniejszego liczenia.
+
 ## 2. Terminy cywilne — wszczęcie i pierwsza instancja
 
 | Czynność | Termin | Skutek lub uwaga | Podstawa |

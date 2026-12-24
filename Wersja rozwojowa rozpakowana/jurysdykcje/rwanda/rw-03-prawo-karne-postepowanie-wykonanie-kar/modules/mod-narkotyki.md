@@ -99,6 +99,28 @@
 4. Sankcje: zawieszenie [KONOPIE art. 18], cofnięcie [KONOPIE art. 19] (odwołanie w 1 miesiąc) i grzywna administracyjna 1 000 000–50 000 000 FRW, podwajana przy recydywie [KONOPIE art. 20].
 5. Transport tylko przez operatora albo firmę zatwierdzoną przez policję [KONOPIE art. 21].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Jaka substancja, ile i gdzie ją znaleziono?
+- Czy klient ma receptę albo zezwolenie? [LISTA art. 7], [NARK art. 7]
+- Kto miał dostęp do miejsca i do rzeczy?
+- Czy w sprawie jest dziecko albo przewóz przez granicę? [PK-2019 art. 11]
+
+**Zbierz:**
+
+- opinia laboratorium: rodzaj i ilość.
+- protokół przeszukania i zatrzymania rzeczy, kto był obecny.
+- recepta, zaświadczenie lekarza, opakowanie leku.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| przechowywał, czyli handlował | wskaż ilość, brak śladów sprzedaży i własny użytek; granica jest nieustalona [PK-2019 art. 11] |
+| substancja jest na liście | sprawdź kategorię i załącznik [LISTA art. 2, 7] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Posiadanie przy sobie jest karane od nowelizacji z 2019 r. wprost [PK-2019 art. 11]; tekst z 2018 r. mówił tylko o użyciu [PK art. 263].

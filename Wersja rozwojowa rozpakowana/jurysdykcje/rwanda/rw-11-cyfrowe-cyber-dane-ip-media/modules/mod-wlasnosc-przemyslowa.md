@@ -141,6 +141,28 @@ Powództwo: sąd właściwy, także o samo zaprzestanie [IP art. 277].
 
 Osoba prawna płaci grzywnę dziesięciokrotnie wyższą [IP art. 381]. Sąd może też nakazać zajęcie, zniszczenie lub przepadek rzeczy użytych do czynu [IP art. 382].
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Czy prawo jest zarejestrowane, na kogo i w jakich klasach? [IP art. 253]
+- Kto zgłosił pierwszy i czy jest pierwszeństwo? [IP art. 255, 264]
+- Czy znak był używany i od kiedy? [IP art. 204]
+
+**Zbierz:**
+
+- świadectwo i dowód opłat utrzymania.
+- zarejestrowana cesja lub licencja [IP art. 42, 207].
+- zakup kontrolny, zdjęcia towaru, faktury, materiały reklamowe z datami.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| licencja nie jest wpisana | bez rejestracji nie działa [IP art. 44, 209]; uzupełnij wpis przed sporem |
+| znak nie był używany | przedstaw dowody używania albo przyczyny [IP art. 204] |
+| zgłosiliśmy pierwsi | sprawdź pierwszeństwo [IP art. 255 ust. 3] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - **Niezarejestrowana cesja lub licencja nie działa**, choćby była podpisana i opłacona [IP art. 42, 44, 207, 209].

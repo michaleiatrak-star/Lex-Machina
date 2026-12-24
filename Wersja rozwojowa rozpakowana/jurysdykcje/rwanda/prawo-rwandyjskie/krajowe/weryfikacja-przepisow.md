@@ -7,13 +7,16 @@
 
 | Rząd | Źródło | Do czego |
 |---|---|---|
-| 1 | Portal urzędowy `https://www.amategeko.gov.rw` (Official Gazette, trzy języki) | ustawy, rozporządzenia, umowy międzynarodowe, orzeczenia, Rwanda Law Reports |
-| 1 | `https://www.minijust.gov.rw`, `https://www.judiciary.gov.rw` | numery Official Gazette, komunikaty, sądy |
-| 1 | strona organu, który wydał akt (np. RRA, BNR, RPPA, RURA) | regulacje i formularze organu, gdy portal ich nie ma |
-| 1 | `https://www.eac.int`, `https://www.eacj.org` | prawo Wspólnoty Wschodnioafrykańskiej |
-| 2 | prywatne bazy i opracowania kancelarii | tylko wskazówka, czego szukać; nie podstawa powołania |
+| 1 | Portal urzędowy `https://www.amategeko.gov.rw` (Official Gazette, trzy języki) | ustawy, rozporządzenia, umowy międzynarodowe |
+| 2A | ten sam portal, zakładki Judgments i Law Reports; `https://www.judiciary.gov.rw`, `https://www.eacj.org` | orzeczenia |
+| 1 | `https://www.minijust.gov.rw` | pliki numerów Official Gazette |
+| 2A | strona organu, który wydał akt (np. RRA, BNR, RPPA, RURA) | regulacje i formularze organu, gdy portal ich nie ma |
+| 1 | `https://www.eac.int` (EAC Gazette) | prawo Wspólnoty Wschodnioafrykańskiej; programom odmawia, tekst z kopii RRA (2A) |
+| 2B, 3 | prywatne bazy i opracowania kancelarii | tylko wskazówka, czego szukać; nie podstawa powołania |
 
-RwandaLII odmawia dostępu programom: nie czytaj go automatycznie i nie obchodź blokady. Adres możesz podać użytkownikowi.
+RwandaLII: tylko pojedynczy dokument na żądanie użytkownika, przez okno źródła (`portale.md`). To baza spoza urzędu: przepis potwierdź na portalu.
+
+Pełne reguły rzędów i kolejność E-1…E-5: `view prawo-rwandyjskie/krajowe/hierarchia-zrodel.md`.
 
 ## Odczyt aktu
 
@@ -50,3 +53,51 @@ błąd składu w kolumnie angielskiej (zły numer, ucięte zdanie) wyjaśnij wer
 
 - Odczytano: podaj akt, artykuł, adres i datę odczytu.
 - Nie odczytano: „niezweryfikowane” i nazwa źródła, które nie odpowiedziało. Nie podawaj brzmienia z pamięci.
+
+## Sekcje wywoływane przez narzędzia
+
+Nazwy sekcji są stałe we wszystkich krajach, bo wskazują je narzędzia. „NIE DOTYCZY” oznacza, że instytucji nie ma: napisz to i nie szukaj polskiego przepisu.
+
+### ZASADA ABSOLUTNA
+
+Bez odczytu w tej samej odpowiedzi nie ma numeru artykułu, kwoty, terminu ani cytatu.
+
+### KROK 1 — odczyt aktu
+
+Sekcja „Odczyt aktu” wyżej. API ELI i ISAP: NIE DOTYCZY.
+
+### KROK 2B — WERYFIKACJA PRZEDMIOTU AKTU
+
+Tytuł w pliku musi odpowiadać sprawie; sam numer dokumentu portalu nie wystarcza.
+
+### KROK 2C — SPRAWDZENIE AKTUALNOŚCI
+
+Sekcja „Czy przepis obowiązuje” wyżej. Tekst jednolity: NIE DOTYCZY; złóż brzmienie z ustawy i jej zmian.
+
+### KROK 5A — zapis śladu
+
+Akt, artykuł, adres, data odczytu, wersja językowa.
+
+### KROK 5B — status sporny
+
+Orzeczenie o niekonstytucyjności: `orzecznictwo.md`, „KROK 5B”.
+
+### BRAMKA ANTY-FASADOWA
+
+Nie pisz „zweryfikowano”, gdy narzędzie nie zwróciło tekstu. Podaj, co odpowiedziało, a co nie.
+
+### KOTWICA URZĘDOWA
+
+Gdy treści nie da się pobrać, podaj urzędowy adres aktu z modułu i oznacz przepis jako niezweryfikowany.
+
+### KROK G — blokada
+
+Brak odczytu przepisu, od którego zależy wynik: nie wydawaj gotowego pisma; opisz brak i poproś o tekst.
+
+### KROK DODATKOWY — WERYFIKACJA ROLI CYTOWANEGO FRAGMENTU
+
+`orzecznictwo.md`, sekcja o tej samej nazwie.
+
+### §8 — cytaty z dokumentów sprawy
+
+Cytat z dokumentu strony porównuje się z dokumentem, nie z portalem.

@@ -1,6 +1,6 @@
 ---
 name: prawny-router-v3
-version: "3.89"
+version: "3.91"
 type: orchestration
 status: production
 entrypoint: SKILL.md
@@ -114,13 +114,14 @@ required_modules:
                             # w ogole placi (art. 94-103 KSCU)
   - references/PROFIL-LEKKI.md
   - references/ZRODLA-AKTOW-FALLBACK.md
-  - dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-narzedzie-kontroler-kompletnosci.md
+  - JUR:kontroler-kompletnosci
   - references/AUDYT-KLUCZA-ODPOWIEDZI.md
   - shared/MOD-CN-GATE.md
   - shared/MOD-REM-GATE.md
-  - dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
+  - JUR:kwalifikator-karny
 changelog: |
-  Wersja bieżąca: 3.89 (2026-12-23): Pakiet prawa Rwandy (jurysdykcje/rwanda): router UP-5 wskazuje pakiet kraju, test T61 kontroluje pakiety innych krajów
+  Wersja bieżąca: 3.91 (2026-12-24): Kwalifikator karny i kontroler kompletności przez klucze JUR:, więc wybrany kraj podstawia swój moduł
+  3.90 (2026-12-23): Kontrola pakietu PL-2 tylko przy jurysdykcji polskiej; klucze JUR: według jurysdykcji aktywnej
   3.88 (2026-12-23): Wyłączenie dostępu dla Fundacji Siepomaga i kont w domenie siepomaga.pl (początek sekcji ŁADOWANE ZAWSZE)
   3.87 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
   3.86 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
@@ -132,7 +133,6 @@ changelog: |
   3.80 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
   3.79 (2026-11-13): UP-5: kanał prawa UE = eurlex_tekst / Cellar REST (Accept xhtml, pol); eur-lex.europa.eu w kanale kodu daje HTTP 202 i 0 B (pomiar 2026-11-13) — usunięto sprzeczne zdanie „curl działa dla eur-lex”.
   3.78 (2026-11-09): UP-5 — rodzina prawa nordyckiego: shared/RODZINA-PRAWA-NORDYCKIE.md (NR-1…NR-6: państwo i UE/EOG, ustawy wspólne a krajowe, nauka o źródłach, orzecznictwo bez stare decisis, brak kodeksu cywilnego, forma)
-  3.77 (2026-11-08): UP-5 — rodzina common law i systemy mieszane: shared/RODZINA-PRAWA-COMMON-LAW.md (CL-1…CL-7: jurysdykcja, moc wiążąca, ratio, losy precedensu, ustawa a precedens, odróżnienie, forma pisma)
   Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 
@@ -143,7 +143,7 @@ changelog: |
 Od 2026-12-16 część modułów prawa polskiego (klucze `JUR:` z `prawo-polskie-v2/JURYSDYKCJA.md`) leży
 w osobnym skillu `prawo-polskie-moduly-v1`. Kto zaktualizował skille bez niego, traci te moduły po cichu.
 
-**Sprawdzenie (każda sprawa z prawem polskim, przed routingiem):** `view prawo-polskie-moduly-v1/SKILL.md`
+**Sprawdzenie (każda sprawa z prawem polskim, przed routingiem; przy innej jurysdykcji aktywnej pomiń):** `view prawo-polskie-moduly-v1/SKILL.md`
 tą samą ścieżką co inne skille pakietu (albo skill widoczny na liście dostępnych skilli).
 Obecny → nic nie wyświetlaj. **Brak → nie blokuj pracy;** na początku KAŻDEJ odpowiedzi wyświetl:
 
@@ -238,8 +238,8 @@ UP-2: ELI PIERWSZY — kanon E-1…E-5 (JUR:hierarchia-zrodel):
           (ELI ani ISAP: awaria serwera, timeout, blokada) — wtedy obowiązkowo;
       E-5 ⚠️ [NIEWERYFIKOWANE]. Szczegóły: references/ZRODLA-AKTOW-FALLBACK.md.
       Weryfikuj KAŻDE powołanie online; nigdy z pamięci.
-UP-3: Sprawy karne → KROK1-detekcja.md kieruje do dr-03; kwalifikacja przez
-         view dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
+UP-3: Sprawy karne → KROK1-detekcja.md kieruje do dziedziny 03 wybranego kraju (PL: dr-03);
+         kwalifikacja przez view JUR:kwalifikator-karny
 UP-4: HYBRID-VALIDATION przed każdym .docx
 UP-5: Zagraniczne → pomiń prawo-polskie-v2 + ISAP; jest pakiet kraju (`jurysdykcje/<kraj>/`; Rwanda → `prawo-rwandyjskie/SKILL.md`) → wczytaj jego fasadę, dziedzinę i moduł (rodzina common law / system mieszany: także shared/RODZINA-PRAWA-COMMON-LAW.md, CL-1…CL-7; rodzina nordycka: shared/RODZINA-PRAWA-NORDYCKIE.md, NR-1…NR-6); wczytaj
          shared/MIEDZYNARODOWE-GATES.md + shared/HIERARCHIA-ZRODEL-MIEDZYNARODOWE.md;

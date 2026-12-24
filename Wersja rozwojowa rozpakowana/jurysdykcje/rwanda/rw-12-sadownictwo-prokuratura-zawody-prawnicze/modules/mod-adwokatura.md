@@ -39,6 +39,8 @@
 - Odmowa wpisu: najpierw skarga do Council of the Bar Association, potem sąd [ADW art. 13].
 - Listę adwokatów i aplikantów ogłasza się do 31 stycznia i wywiesza w każdym sądzie [ADW art. 9]. Kto nie jest wpisany, nie może używać tytułu [ADW art. 5].
 
+- Wyszukiwarka adwokatów ze statusem i numerem wpisu: https://rbamis.rwandabar.rw/external-search, bez logowania, ale programom odmawia. `country_professional` daje gotowy adres; wynik odczytuje użytkownik.
+
 **Zakaz łączenia**: sędzia, prokurator, registrar, urzędnik, komornik, przedsiębiorca, płatna praca dla państwa lub prywatnego podmiotu. Dozwolone: notariusz prywatny i wykładowca [ADW art. 38].
 
 ## Prawa adwokata

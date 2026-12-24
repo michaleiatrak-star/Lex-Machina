@@ -177,6 +177,29 @@ Spółka może ograniczyć prawa z udziałów albo je umorzyć wspólnikowi, kt�
 | Nadużycie lub zniszczenie mienia spółki; prowadzenie działalności na szkodę wierzycieli; oszukańcze czynności dyrektora | 1 000 000–10 000 000 FRW, niezależnie od prawa karnego | [SP art. 349–351] |
 | Ujawnienie informacji zagrażających śledztwu przez sekretarza | 6 miesięcy–1 rok i 500 000–2 000 000 FRW | [SP art. 353] |
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Typ spółki i treść articles of association [SP art. 5, 21].
+- Kto poniósł szkodę: spółka czy wspólnik? [SP art. 228, 231]
+- Kto podpisał umowę i co kontrahent wiedział o ograniczeniach? [SP art. 28, 47]
+- Czy wspólnicy jednomyślnie wyłączyli wymogi ustawy? [SP art. 209]
+
+**Zbierz:**
+
+- aktualny wypis z rejestru, memorandum, articles, dane beneficjenta.
+- protokoły zgromadzeń i rady, zawiadomienia o nich.
+- sprawozdania, przelewy, umowy z podmiotami powiązanymi.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| dyrektor nie miał umocowania | wobec kontrahenta w dobrej wierze to nie działa [SP art. 28] |
+| wspólnik nie może pozwać za szkodę spółki | powództwo pochodne wymaga zgody sądu [SP art. 231] |
+| działał zgodnie z articles | umowa spółki nie znosi obowiązków z ustawy [SP art. 21] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Kara za fałszywe dane o udziałach w tekście z 2021 r. (1–2 lata) [SP art. 352] jest nieaktualna; od 2023 r. wynosi 3–5 lat [SP-2023 art. 21].

@@ -180,8 +180,10 @@ Ustawa o CBA: Dz.U. 2025 poz. 712 t.j. (obwieszczenie Marszałka Sejmu z 10.04.2
   — poprzedni t.j. Dz.U. 2024 poz. 184 NIEAKTUALNY, zastąpiony przez t.j. 2025.712 (⛔ KOREKTA 2026-10-09: było „2024 poz. 1392” — w ELI to rozporządzenie RM o stanie klęski żywiołowej)
   ✅ VER: isap.sejm.gov.pl (WDU20250000712), infor.pl, lexlege.pl 2026-08-14 (F-57)
 Ustawa o SOP: Dz.U. 2026 poz. 1761 t.j. (poprzedni: 2025 poz. 34)
-  → Dz.U. 2025 poz. 1366 — zakwaterowanie funkcjonariuszy SOP
-  ⏳ Po POPRZEDNIM t.j. (2025 poz. 34): Dz.U. 2025 poz. 179, 718, 1366, 1823; 2026 poz. 646, 815 (od 4.07.2026 — art. 19: nowe brzmienie art. 37 ust. 1–2 [katalog ŚPB i broni palnej] i art. 39 ust. 1 [urządzenia uniemożliwiające telekomunikację]), 821, 1123, 1281
+  → t.j. (stan na 8.11.2026) obejmuje: Dz.U. 2024 poz. 1871; 2025 poz. 718, 1366 (zakwaterowanie), 1823;
+    2026 poz. 646, 815 (art. 37 ust. 1–2: środki przymusu bezpośredniego i broń palna; art. 39 ust. 1: urządzenia
+    uniemożliwiające telekomunikację), 821, 1123 (art. 194, 198 — dopiero od 1.01.2028), 1281 (kontrola operacyjna)
+    ✅ [VER] RZĄD 1 2026-12-24 (tekst obwieszczenia)
 Ustawa o działaniach antyterrorystycznych: **Dz.U. 2025 poz. 194 t.j.** ✅ [VER] RZĄD 1 2026-09-10c (F-148a; poprzednio błędnie 2024/1474 — obwieszczenie MS o t.j. ROZPORZĄDZENIA, inny akt; ⛔ KROK 2C: nowelizacja po tekście jednolitym, Dz.U. 2026 poz. 815 (od 4.07.2026 — art. 17: uchylony art. 2 pkt 3; nowe brzmienie art. 4, art. 12 ust. 1 pkt 1–2 i ust. 2, dodane art. 12 ust. 3–4; zm. art. 5 ust. 1, 15 ust. 9, 16 ust. 1 pkt 4, 17) — akt zmieniający) t.j. — weryfikuj
   ✅ VER: isap.sejm.gov.pl 2026-06-05 (poz. ABW/AW/SOP/antyterrorystyczna nie objęte
     weryfikacją F-57 — dotyczyła wyłącznie CBA)

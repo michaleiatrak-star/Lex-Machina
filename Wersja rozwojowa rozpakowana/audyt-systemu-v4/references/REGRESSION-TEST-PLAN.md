@@ -1434,6 +1434,8 @@ lex-runtime `independent-review.test.ts`. Mutacja w T49: usunięta reguła „ni
 
 | Test | Co sprawdza | Waga | Uruchomienie |
 |---|---|---|---|
-| T61 | (A) fasada z `JURYSDYKCJA.md`: pola dostawcy, klucze o nazwach z manifestu PL, moduły na dysku, prefiks dziedzin; (B) każdy skill: frontmatter i do 200 plików; (C) dziedzina: mapa aktów, rejestr modułów zgodny z katalogiem, moduł do 1000 wierszy; (D) moduł: tabela „Akty” z adresem źródła i skrót każdego odwołania; (E) brak polskich źródeł i skilli `dr-NN` w pakiecie innego kraju; (F) istniejące ścieżki do modułów | WYSOKI (BLOKER) | `python3 scripts/check_jurysdykcje_krajow.py [katalog_skilli]` |
+| T61 | (A) fasada z `JURYSDYKCJA.md`: pola dostawcy, klucze o nazwach z manifestu PL, moduły na dysku, prefiks dziedzin; (B) każdy skill: frontmatter i do 200 plików; (C) dziedzina: mapa aktów, rejestr modułów zgodny z katalogiem, moduł do 1000 wierszy; (D) moduł: tabela „Akty” z adresem źródła i skrót każdego odwołania; (E) brak polskich źródeł i skilli `dr-NN` w pakiecie innego kraju; (F) istniejące ścieżki do modułów; (G) schemat sekcji: nagłówek dla każdej sekcji, do której odsyłają skille wykonawcze (`JUR:klucz`, sekcja „X”) | WYSOKI (BLOKER) | `python3 scripts/check_jurysdykcje_krajow.py [katalog_skilli]` |
 
-Kontrola jest offline: nie porównuje przepisów ze źródłem. Mutacje w T49: odwołanie do aktu spoza tabeli i klucz `JUR:` bez modułu.
+(E) mapa aktów dziedziny w układzie polskim i zgodna z modułami (`mapy_aktow_kraju.py`; zapis map: `--kraj <kraj> --baza law.sqlite`).
+
+Kontrola jest offline: nie porównuje przepisów ze źródłem. Mutacje w T49: odwołanie do aktu spoza tabeli, klucz `JUR:` bez modułu i usunięta sekcja wywoływana przez narzędzia.

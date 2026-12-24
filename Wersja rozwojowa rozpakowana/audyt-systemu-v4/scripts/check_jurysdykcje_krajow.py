@@ -9,13 +9,19 @@ Prawo polskie ma własne kontrole (mapy Dz.U., ELI); pakiet innego kraju — tę
   C. skill dziedzinowy: MAPA-AKTOW.md, każdy moduł w rejestrze SKILL.md i odwrotnie, moduł do 1000 wierszy;
   D. moduł: tabela „Akty” z adresem źródła, każde odwołanie [SKRÓT art. N] ma swój skrót w tabeli;
   E. żadnych polskich źródeł i skilli dziedzinowych (dr-NN, Dz.U., ISAP) w pakiecie innego kraju;
-  F. ścieżki do modułów istnieją.
+  F. ścieżki do modułów istnieją;
+  G. schemat sekcji: gdy skill wykonawczy odsyła do sekcji modułu krajowego (`JUR:klucz`, sekcja „X”),
+     moduł kraju ma nagłówek o tym samym kodzie albo nazwie; brak instytucji = treść „NIE DOTYCZY”.
 
 Użycie: check_jurysdykcje_krajow.py [katalog_skilli]
 """
 import re
 import sys
 from pathlib import Path
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from mapy_aktow_kraju import check as check_act_maps  # noqa: E402
 
 HERE = Path(__file__).resolve()
 ROOT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else HERE.parents[2]
@@ -24,6 +30,55 @@ FIELD_ROW = re.compile(r"^\|\s*`([a-z][a-z0-9-]*)`\s*\|\s*`([^`]+)`\s*\|", re.M)
 FIELDS = ("kraj", "nazwa", "jezyk", "waluta", "dziedziny", "prefiks-dziedzin", "weryfikacja-przepisow", "hierarchia-zrodel", "orzecznictwo")
 REFERENCE = re.compile(r"\[([^\[\]|]{1,40}?) art\. [^\[\]]+\]")
 POLISH = re.compile(r"\bdr-\d\d-[a-z]|\bDz\. ?U\.|\bisap\.sejm|api\.sejm\.gov\.pl", re.I)
+
+
+TOOLS = ("shared", "prawny-router-v3", "analiz*", "pisma-*", "przes*", "orzecz*", "przew*", "raport*", "chron*")
+SECTION = re.compile(r"JUR:([a-z0-9-]+)`?[\s,(→]{0,6}\(?(sekcja |§ ?)([^\n]*)")
+CODE = re.compile(r"(?=\S*\d)[A-Z][A-Z0-9.\-]*[a-z]?$")
+
+
+def section_name(raw):
+    """Stała część nazwy sekcji: kod (SZ1, IP-2, OEK.3a), nazwa pliku albo tekst przed nawiasem i myślnikiem."""
+    name = re.split(r" — | – |[(:]", raw.strip())[0].strip().rstrip(".,")
+    first = name.split(" ")[0]
+    return first if CODE.match(first) else name
+
+
+def used_sections():
+    """{klucz: {(sekcja, punkt wewnątrz): plik:wiersz}} ze skilli wykonawczych, wspólnych dla wszystkich krajów."""
+    used = {}
+    for pattern in TOOLS:
+        for path in sorted(p for d in ROOT.glob(pattern) for p in d.rglob("*.md")):
+            if "CHANGELOG" in path.name or "archiw" in path.as_posix().lower():
+                continue
+            for number, line in enumerate(read(path).splitlines(), 1):
+                for match in SECTION.finditer(line):
+                    rest = re.sub(r"\(„[^”]*”\)", "", match.group(3).split("JUR:")[0])
+                    quoted = re.match(r"((?:[„\"][^”\"]+”?[, ]*)+)", rest)
+                    if quoted:
+                        names = re.findall(r"„([^”„]+)", rest[:quoted.end()])
+                    elif match.group(2)[0] == "§":
+                        names = [("" if n[0].isalpha() else "§") + n for n in re.findall(r"^([A-Z]*[\d.]*\d[a-z]?)", rest)]
+                    else:
+                        names = [n for n in re.findall(r"^([A-Z]+[\d.-]*[a-z]?)\b", rest) if CODE.match(n) or n.startswith("SP")]
+                    for place, name in enumerate(names):
+                        # pierwsza nazwa to nagłówek, kolejne to punkty w jego treści
+                        used.setdefault(match.group(1), {}).setdefault((section_name(name), place > 0), f"{path.relative_to(ROOT).as_posix()}:{number}")
+    return used
+
+
+def missing_sections(keys, target, used):
+    errors = []
+    for key, sections in sorted(used.items()):
+        if key not in keys or not target(keys[key]).is_file():
+            continue
+        text = read(target(keys[key]))
+        heads = re.findall(r"^#{1,6} (.+)$", text, re.M)
+        for (section, inside), where in sorted(sections.items()):
+            wanted = re.compile(r"(?:^|(?<=[\s(/]))" + (r"(?:§ ?)?" + re.escape(section[1:]) if section[0] == "§" else re.escape(section)) + r"(?!\w)", re.I)
+            if not any(wanted.search(head) for head in ([text] if inside else heads)):
+                errors.append(f"G: JUR:{key} → {keys[key]}: brak sekcji „{section}” (odsyła {where})")
+    return errors
 
 
 def read(path):
@@ -35,7 +90,7 @@ def frontmatter(text):
     return dict(re.findall(r'^(name|version|description):\s*"?(.*?)"?\s*$', match.group(1), re.M)) if match else {}
 
 
-def check_country(country, polish_keys):
+def check_country(country, polish_keys, used):
     errors = []
     skills = {p.name: p for p in sorted(country.iterdir()) if p.is_dir()}
     facades = [p for p in skills.values() if (p / "JURYSDYKCJA.md").is_file()]
@@ -58,6 +113,8 @@ def check_country(country, polish_keys):
             errors.append(f"A: JUR:{key}: nazwy nie ma w manifeście PL")
         if not target(module).is_file():
             errors.append(f"A: JUR:{key} → {module}: brak modułu")
+
+    errors += missing_sections(keys, target, used)
 
     prefix = fields.get("prefiks-dziedzin", "??")
     modules = {m.name for p in skills.values() for m in p.glob("*/*.md")}
@@ -115,12 +172,13 @@ def main():
     polish = {k for k, _ in KEY_ROW.findall(read(ROOT / "prawo-polskie-v2" / "JURYSDYKCJA.md"))}
     base = ROOT / "jurysdykcje"
     countries = sorted(p for p in base.iterdir() if p.is_dir()) if base.is_dir() else []
+    used = used_sections()
     errors, modules = [], 0
     for country in countries:
-        found, count = check_country(country, polish)
-        errors += found
+        found, count = check_country(country, polish, used)
+        errors += found + check_act_maps(country)
         modules += count
-    print(f"T61: kraje {len(countries)}, moduły {modules}")
+    print(f"T61: kraje {len(countries)}, moduły {modules}, wywoływane sekcje {sum(map(len, used.values()))}")
     for error in errors:
         print("  ✗ " + error)
     print("WYNIK T61: " + ("FAIL" if errors else "PASS"))

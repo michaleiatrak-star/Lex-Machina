@@ -1,5 +1,7 @@
 # CHANGELOG — dr-06-podatki-finanse-publiczne-aml
 
+- 3.99.59 (2026-12-24): 2026/1762 przeczytana dla modułów podatkowych; wiersz Prawa dewizowego (zmiana od 2027-01-11)
+
 - 3.99.59 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 3.99.58 (2026-12-23): Uzupełnienia modułów: KRUS art. 16, podmioty zbiorowe art. 4a, sygnaliści, zdrowie zwierząt i schroniska, sumy kontrolne
 - 3.99.57 (2026-12-23): Uzupełnienia: FKZM (kwoty od 6.09.2026 u źródła), AMLR art. 19 (3000 EUR), bezczynność przy petycjach, nowela o wodociągach 2026/605, znaki drogowe, KRUS art. 5a–46

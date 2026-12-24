@@ -59,6 +59,8 @@ Spółki: `mod-spolki.md`. Organizacje pozarządowe i wyznaniowe: `mod-organizac
 
 ## Spółdzielnie
 
+Spór członka, walne, kontrola, likwidacja, kary: `mod-spoldzielnie-czlonek-organy.md`.
+
 **Założenie.** Co najmniej 10 osób; spółdzielnia osób z niepełnosprawnościami — 5 [KO art. 9]. Członek ma co najmniej 16 lat, składa pisemny wniosek, opłaca udział i nie prowadzi działalności zagrażającej spółdzielni [KO art. 11]. Union: co najmniej 2 spółdzielnie z tego samego łańcucha wartości [KO art. 12].
 
 **Droga rejestracji.** Sector → District → National Agency, po 5 dni roboczych na każdym szczeblu [KO art. 68–69]. Najpierw certyfikat tymczasowy na 12 miesięcy, potem ostateczny po raporcie District [KO art. 69].

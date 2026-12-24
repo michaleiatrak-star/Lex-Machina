@@ -109,6 +109,27 @@ Wysokość GRWM trzeba udowodnić osobno; nieustalone, jaką wartość przyjmuj�
 - Supreme Court, wyrok z 14 marca 2025 r., RS/INJUST/RC 00006/2024/SC: odszkodowanie za szkodę zawodową (career damage) wymaga dowodu wcześniejszej pracy i wpływu wypadku na nią. Dowodem może być zaświadczenie władz lokalnych, zeznanie pracodawcy lub współpracownika, wydruk wpłat z telefonu. https://www.amategeko.gov.rw/view/doc/10309/10855
 - Oba wyroki z 2025 r. zapadły na podstawie ustawy z 2001 r. lub zarządzenia z 2003 r.; jak sądy przeniosą je na nową ustawę: nieustalone.
 
+## Pytania, dowody, druga strona
+
+**Zapytaj klienta:**
+
+- Kiedy był wypadek i kiedy akta trafiły do ubezpieczyciela lub funduszu? Od wpływu akt zależy ustawa [OW art. 15].
+- Czy pojazd jest znany i ubezpieczony? [OW art. 9]
+- Komu i kiedy zgłoszono wypadek? 7 dni, a do funduszu 2 miesiące lub 2 lata [OW art. 9 ust. 2]
+
+**Zbierz:**
+
+- notatka policji albo potwierdzenie zgłoszenia władzom sektora.
+- dokumentacja medyczna i orzeczenie o niepełnosprawności, rachunki.
+- po śmierci: akt zgonu i dokumenty pokrewieństwa [OW art. 2–3]; dowód dochodów.
+
+| Druga strona powie | Odpowiedź |
+|---|---|
+| zgłoszenie po terminie | termin dotyczy funduszu, nie roszczenia wobec sprawcy; siła wyższa usprawiedliwia [OW art. 9] |
+| zdarzenie nie jest wypadkiem | wykaż nagłość i udział pojazdu albo zwierzęcia z ustawy [OW art. 2] |
+
+Moc dowodów i ciężar dowodu: `rw-16-pisma-dowody-orzecznictwo`, `mod-dowody.md`.
+
 ## Pułapki
 
 - Fundusz nie płaci z urzędu: najpierw zgłoszenie w 7 dni, potem osobne zgłoszenie do funduszu [OW art. 9 ust. 2].

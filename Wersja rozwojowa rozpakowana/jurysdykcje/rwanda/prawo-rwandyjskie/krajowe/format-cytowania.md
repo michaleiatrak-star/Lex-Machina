@@ -29,3 +29,23 @@ Budowa sygnatur: `view rw-16-pisma-dowody-orzecznictwo/modules/mod-orzecznictwo-
 
 Kwoty: „FRW 10,000” w piśmie angielskim, „10 000 FRW” po polsku. Sądy i organy: nazwa oficjalna (Supreme Court, Court of Appeal,
 High Court, Commercial High Court, Intermediate Court, Commercial Court, Primary Court), bez polskich odpowiedników typu „sąd rejonowy”.
+
+## Sekcje wywoływane przez narzędzia
+
+Nazwy sekcji są stałe we wszystkich krajach, bo wskazują je narzędzia. „NIE DOTYCZY” oznacza, że instytucji nie ma: napisz to i nie szukaj polskiego przepisu.
+
+### 1. Pierwsze powołanie aktu
+
+Tabela „Akty” wyżej.
+
+### 2. Zakazy
+
+Bez skrótów modułów w piśmie, bez polskiego publikatora i bez polskich nazw sądów.
+
+### 3. Jednostki redakcyjne
+
+Article, paragraph, item według zapisu w samym akcie.
+
+### 5. Metryka a zapis w piśmie
+
+Adres i data odczytu zostają w śladzie weryfikacji, nie w piśmie.
