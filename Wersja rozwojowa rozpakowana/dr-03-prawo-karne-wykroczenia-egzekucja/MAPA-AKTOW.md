@@ -66,6 +66,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | Poręczenie majątkowe | `mod-poreczenie-majatkowe-kaucja-karna` | ✅ aktywny |
 | Podstawy procesowe / dowody biegłych / odwoławcze / postępowania szczególne | `mod-KPK-podstawy-odwolawcze-przeslanki-zarzuty-biegli` | ✅ aktywny; fresh gate |
 | Współpraca międzynarodowa karna / ENA / ekstradycja / EPPO | `mod-KPK-wspolpraca-miedzynarodowa-karna` | ✅ aktywny; fresh gate |
+| Zażalenie na odmowę wszczęcia i umorzenie / subsydiarny akt oskarżenia / wyrok nakazowy / odszkodowanie za niesłuszne skazanie i areszt | `mod-KPK-zazalenie-umorzenie-subsydiarny-nakazowe-odszkodowanie` | ✅ aktywny; fresh gate |
 
 ### Kodeks karny wykonawczy
 
@@ -108,6 +109,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | Odpowiedzialność podmiotów zbiorowych | Dz.U. 2024 poz. 1822 t.j. ze zm. | `mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych` | ✅ aktywny |
 | Nielegalny pobór mediów — kwalifikacja karna / cywilna / sektorowa | właściwe bieżące przepisy KK, Prawa energetycznego i ustaw sektorowych | `mod-nielegalny-pobor-mediow` | ✅ aktywny; fresh gate |
 | Komornicy sądowi — routing wykonawczy | aktualna ustawa o komornikach sądowych | DR-12 `mod-ustawa-komornicy-sadowi-zawod` | 🔗 routing DR-12 |
+| Krajowy Rejestr Karny (zaświadczenie o niekaralności) | Dz.U. 2024 poz. 276 t.j. (zm. po t.j.: 2026/252 od 2026-04-03, 2026/421 od 2026-04-14, 2026/760 od 2026-06-12, 2025/1235 od 2026-07-12) ✅ [VER] ELI 2026-12-24 | `mod-ustawa-KRK-rejestr-karny` | 🟢 B; fresh gate |
 
 ### Ruch drogowy i bezpieczeństwo ruchu
 

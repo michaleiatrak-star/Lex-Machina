@@ -31,6 +31,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | KPC — nieproces, część ogólna | `mod-KPC-nieproces-czesc-ogolna` | ✅ aktywny |
 | KPC — uzupełnienie pokrycia | `mod-KPC-uzupelnienie-pokrycia-2026` | 🟡 B+ |
 | Pełnomocnicy / aplikanci / skład sądu | `mod-liczba-pelnomocnikow-strona-samodzielna.md` + `mod-sklad-sadu-liczba-sedziow.md` | ✅ aktywny; fresh gate |
+| Dobra osobiste (art. 23, 24, 43, 445, 446², 448 KC) — roszczenia, przedawnienie, właściwość, opłata | `mod-KC-dobra-osobiste` | 🟢 B; fresh gate |
 
 ### Rodzina i piecza
 
@@ -103,6 +104,8 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Transakcje handlowe / opóźnienia | Dz.U. 2023 poz. 1790 t.j. ze zm. | `mod-transakcje-handlowe-opoznienia` | 🟢 B+/COV |
 | Cudzoziemcy — routing gospodarczy/cywilny | Dz.U. 2025 poz. 1079 t.j. ze zm. | `mod-ustawa-cudzoziemcy` | 🔗 routing DR-05 |
 | Ustawa frankowa 2026 — procedura | Dz.U. 2026 poz. 985 | `mod-ustawa-frankowa-2026-procedura.md` | ✅ aktywny; fresh gate |
+| Kredyt hipoteczny (konsument, pośrednicy kredytu hipotecznego) | Dz.U. 2025 poz. 720 t.j. (zm. 2026/1206 [OD 2027-01-11: 2026/1206]) ✅ [VER] ELI 2026-12-24 | `mod-ustawa-kredyt-hipoteczny` | 🟢 B; fresh gate |
+| Kształtowanie ustroju rolnego (obrót nieruchomościami rolnymi, KOWR) | Dz.U. 2026 poz. 941 t.j. ✅ [VER] ELI 2026-12-24 | `mod-ustawa-ksztaltowanie-ustroju-rolnego` | 🟢 B; fresh gate |
 
 ### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
 

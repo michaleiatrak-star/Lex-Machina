@@ -122,7 +122,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   prawo-polskie-v2/krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (73 łącznie — ✓ 73 OK, ☐ 0 STUB; 1 przeniesiony do shared/)
+## Moduły (75 łącznie — ✓ 75 OK, ☐ 0 STUB; 1 przeniesiony do shared/)
 
   [✓] OK    mod-KK-current-state-COV
   [✓] OK    mod-KKW-current-state-COV
@@ -522,6 +522,10 @@ AUDIT-JOURNAL.md`.
                istniał wcześniej)
   [✓] NOWY  mod-ustawa-ochrona-pokrzywdzonego-swiadka
               (ochrona i pomoc dla pokrzywdzonego i świadka Dz.U. 2026 poz. 1306: środki ochrony, wniosek do komendanta wojewódzkiego Policji, 14 dni, ponowne rozpatrzenie 7 dni)
+  [✓] NOWY  mod-KPK-zazalenie-umorzenie-subsydiarny-nakazowe-odszkodowanie
+              (zażalenie na odmowę wszczęcia i umorzenie art. 306, 325e, 330; subsydiarny akt oskarżenia art. 55 — miesiąc, przymus adwokacki; wyrok nakazowy i sprzeciw 7 dni art. 500–507; odszkodowanie za niesłuszne skazanie, areszt, zatrzymanie art. 552–558 — rok)
+  [✓] NOWY  mod-ustawa-KRK-rejestr-karny
+              (Krajowy Rejestr Karny Dz.U. 2024 poz. 276 ze zm. 2026: zaświadczenie o niekaralności, opłata 30/20 zł, usunięcie wpisu, ECRIS, żądanie pracodawcy)
   [✓] NOWY  mod-przepisy-wprowadzajace-DR03
               (przepisy wprowadzające (DR-03): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```

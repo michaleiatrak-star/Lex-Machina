@@ -30,7 +30,7 @@ Kolejność przeglądu dla każdego typu: (1) kwalifikacja — czy nazwa odpowia
 | Obowiązki dzierżawcy | prawidłowa gospodarka, przeznaczenie, naprawy niezbędne; poddzierżawa tylko za zgodą | 696–698 |
 | Czynsz | termin płatności (inaczej z dołu, półrocznie); obniżenie przy znacznym spadku przychodu | 699, 700 |
 | Wypowiedzenie | zwłoka ≥ 2 pełne okresy płatności (czynsz roczny — ponad 3 miesiące) + dodatkowy 3-miesięczny termin; okresy ustawowe (grunt rolny rok na koniec roku dzierżawnego) | 703, 704 |
-| Grunt rolny | sprawdź ustawę o kształtowaniu ustroju rolnego, t.j. Dz.U. 2026 poz. 941: pierwokup dzierżawcy przy umowie pisemnej z datą pewną, wykonywanej co najmniej 3 lata, gdy grunt wchodzi w skład jego gospodarstwa rodzinnego; w braku — KOWR (przepis czytaj z ELI, DR-10 nie ma modułu tej ustawy) | 3 ust. 1 i 4 u.k.u.r. |
+| Grunt rolny | sprawdź ustawę o kształtowaniu ustroju rolnego, t.j. Dz.U. 2026 poz. 941: pierwokup dzierżawcy przy umowie pisemnej z datą pewną, wykonywanej co najmniej 3 lata, gdy grunt wchodzi w skład jego gospodarstwa rodzinnego; w braku — KOWR (przepis czytaj z ELI, moduł w DR-02: mod-ustawa-ksztaltowanie-ustroju-rolnego) | 3 ust. 1 i 4 u.k.u.r. |
 | Użyczenie | zwrot przed terminem, gdy rzecz potrzebna użyczającemu z przyczyn nieprzewidzianych; roszczenia — 1 rok od zwrotu | 716, 719 |
 
 ### B.1 Udostępnienie lokalu w umowie głównej (delegowanie, biuro dla wykonawcy) — dodane 2026-12-21

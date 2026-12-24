@@ -123,7 +123,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W35 Nakaz zapłaty: sprzeciw vs zarzuty vs EPU (różne terminy/skutki)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (97 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
+## Moduły (100 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
 
   [✓] OK    mod-KC-current-state-COV
   [✓] OK    mod-KPC-current-state-COV
@@ -634,6 +634,12 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
               (reklamacje na rynku finansowym i Rzecznik Finansowy Dz.U. 2026 poz. 823: reklamacja 30/60 dni, fikcja uwzględnienia, postępowanie pozasądowe RF, wniosek o interwencję)
   [✓] NOWY  mod-ustawa-rodzinne-ogrody-dzialkowe
               (ROD Dz.U. 2021 poz. 1073: dzierżawa działkowa, wypowiedzenie i powództwo 30 dni, podwyżka opłat 2 mies., śmierć działkowca)
+  [✓] NOWY  mod-KC-dobra-osobiste
+              (dobra osobiste art. 23, 24, 43, 445, 446², 448 KC: przeprosiny, zadośćuczynienie, cel społeczny, ciężar dowodu bezprawności, przedawnienie 442¹, sąd okręgowy, opłata 600 zł, zakaz publikacji; prasa, RODO, anty-SLAPP)
+  [✓] NOWY  mod-ustawa-kredyt-hipoteczny
+              (kredyt hipoteczny konsumenta Dz.U. 2025 poz. 720: decyzja kredytowa 21/14 dni, odstąpienie 14 dni, wcześniejsza spłata i rekompensata, restrukturyzacja, wypowiedzenie, 6 miesięcy na sprzedaż)
+  [✓] NOWY  mod-ustawa-ksztaltowanie-ustroju-rolnego
+              (obrót ziemią rolną Dz.U. 2026 poz. 941: rolnik indywidualny, zgoda Dyrektora Generalnego KOWR, pierwokup dzierżawcy i KOWR, prawo nabycia, udziały w spółkach, zakaz zbycia 5 lat, nieważność)
   [✓] NOWY  mod-przepisy-wprowadzajace-DR02
               (przepisy wprowadzające (DR-02): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
