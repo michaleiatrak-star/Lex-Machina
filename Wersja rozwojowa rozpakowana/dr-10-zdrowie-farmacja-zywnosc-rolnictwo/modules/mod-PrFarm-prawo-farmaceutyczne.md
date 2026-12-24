@@ -247,6 +247,8 @@ Przed końcową odpowiedzią sprawdź:
 Odwołanie od decyzji WIF do GIF:                   14 dni (art. 112 ust. 3 PF, art. 129 § 2 KPA)
 Decyzja GIF lub MZ wydana w I instancji:           wniosek o ponowne rozpatrzenie, 14 dni (art. 127 § 3 KPA)
                                                    ALBO od razu skarga do WSA (art. 52 § 3 PPSA)
+Sprzeciw GIF wobec zamiaru wywozu lub zbycia:      wniosek o ponowne rozpatrzenie, 7 dni od publikacji sprzeciwu
+                                                   (art. 37av ust. 7 PF)
 Skarga do WSA:                                     30 dni od doręczenia rozstrzygnięcia (art. 53 § 1 PPSA)
 Cofnięcie zezwolenia na prowadzenie apteki:        postępowanie KPA — 14 dni na odwołanie
 Sprzeciw WIF wobec zmiany kierownika apteki:       30 dni od złożenia wniosku (art. 88 ust. 2d PF);
@@ -329,7 +331,8 @@ PRZESŁANKI ODMOWY I KRYTERIA (art. 99 PF — t.j. Dz.U. 2026 poz. 612):
 ### Cofnięcie zezwolenia (art. 103 PF)
 ```
 OBLIGATORYJNE (ust. 1, 1a): obrót produktami niedopuszczonymi; naruszenie art. 86a; utrata prawa
-  wykonywania zawodu uniemożliwiająca prowadzenie apteki; okoliczność z art. 101 pkt 3
+  wykonywania zawodu uniemożliwiająca prowadzenie apteki; okoliczność z art. 101 pkt 3; przejęcie kontroli
+  wbrew art. 99 ust. 3aa (ust. 2a)
 FAKULTATYWNE (ust. 2): nieusunięte uchybienia z decyzji WIF, utrudnianie kontroli, uporczywe
   niezaspokajanie potrzeb, nieuruchomienie w 4 mies. lub przerwa co najmniej 6 mies. i dalsze punkty
 
@@ -416,8 +419,10 @@ TRYBY:
   D. Procedura centralna (EMA) — pozwolenie EU-wide (lek innowacyjny, biologiczny)
 
 POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat → przedłużenie na czas nieokreślony na wniosek co najmniej 9 miesięcy przed upływem
-  (weterynaryjne 6 miesięcy; art. 29 ust. 2 PF)
-(Zezwolenie na aptekę: bezterminowe — do cofnięcia przez organ; patrz art. 103 PF)
+  (art. 29 ust. 2 PF); weterynaryjne: pozwolenie ważne bezterminowo, bez przedłużania (art. 5 ust. 2 rozp. (UE) 2019/6)
+(Zezwolenie na aptekę: bezterminowe — do cofnięcia (art. 103 PF) albo wygaśnięcia (art. 104 PF): rezygnacja, likwidacja,
+  przekształcenie albo śmierć, chyba że następca spełnia warunki z ust. 1a; taki spadkobierca lub małżonek składa do WIF wniosek o zmianę zezwolenia
+  w 12 miesięcy od śmierci, inaczej wygasa — ust. 1a–1b)
 ZMIANA WARUNKÓW: CharPL, SPC — decyzja URPL; duże/małe zmiany (wg rozporządzeń)
 COFNIĘCIE POZWOLENIA: gdy lek nieskuteczny, szkodliwy lub fałszywych danych
 
@@ -544,7 +549,11 @@ Dopuszczenie do obrotu bez pozwolenia dla:
   → wyłączenia (ust. 3): odmowa lub cofnięcie pozwolenia; dostępny odpowiednik (ta sama
     substancja, dawka i postać)
 Klęska żywiołowa / inne zagrożenie: czasowe dopuszczenie przez ministra zdrowia (ust. 8)
-Organ właściwy: minister zdrowia, NIE Prezes URPL; tryb elektroniczny (SOID) — sprawdź komunikat MZ
+Samo sprowadzenie: recepta i potwierdzone zapotrzebowanie — art. 4 ust. 1–2 nie przewiduje decyzji ministra ani
+  Prezesa URPL; obsługa elektroniczna (SOID) — sprawdź komunikat MZ
+REFUNDACJA takiego leku (osobno): wniosek pacjenta do ministra zdrowia, zgoda w 30 dni, zawieszenie na czas
+  rekomendacji Prezesa AOTMiT; po zgodzie opłata ryczałtowa za opakowanie (art. 39 ust. 1–3a ustawy refundacyjnej,
+  Dz.U. 2026 poz. 253)
 ```
 
 ---
@@ -600,8 +609,9 @@ DEFINICJA REKLAMY (art. 52 ust. 1 PF — weryfikuj):
 NIE JEST REKLAMĄ (art. 52 ust. 3 PF):
   → oznakowanie opakowania i ulotka dla pacjenta
   → korespondencja z odpowiedzią na pytanie o konkretny produkt
-  → informacje o cenach i wykazach zamieszczone w hurtowniach/aptekach
-  → ostrzeżenia zdrowotne i kampanie zdrowotne
+  → katalogi handlowe i listy cenowe zawierające WYŁĄCZNIE nazwę, dawkę, postać i cenę, bez treści o właściwościach
+    i wskazaniach (pkt 4)
+  → informacje o zdrowiu i chorobach, jeżeli nie odnoszą się nawet pośrednio do produktów leczniczych (pkt 5)
 ```
 
 ### Reklama kierowana do publiczności (OTC)
@@ -646,7 +656,8 @@ ZAKAZ: reklamy produktów w trakcie badań klinicznych (bez zatwierdzonego pozwo
 ### Nadzór nad reklamą
 
 ```
-Organ nadzoru: Główny Inspektor Farmaceutyczny (GIF) — art. 62 PF
+Organ nadzoru: Główny Inspektor Farmaceutyczny (GIF), dla produktów weterynaryjnych Główny Lekarz
+  Weterynarii — art. 62 ust. 1 PF
 Decyzje (art. 62 ust. 2): zaprzestanie reklamy, publikacja decyzji i sprostowania, usunięcie
   naruszeń; pkt 1 i 3 z rygorem natychmiastowej wykonalności (ust. 3)
 Sankcje: GRZYWNA KARNA — art. 128 (korzyści wbrew art. 58), art. 129 (reklama nieuprawniona,
@@ -685,7 +696,8 @@ KRYTERIA GEOGRAFICZNO-DEMOGRAFICZNE (art. 99 ust. 3b i 3d PF):
   → zezwolenie wydaje się, gdy ŁĄCZNIE: co najmniej 3000 mieszkańców gminy na aptekę I co najmniej
     500 m do najbliższej apteki (niespełnienie JEDNEGO warunku = odmowa)
   → nie stosuje się przy odległości co najmniej 1000 m, przy nabyciu całej apteki od SPADKOBIERCY podmiotu z zezwoleniem
-    i dla apteki uczelni (ust. 3d); zwykły zakup apteki od żyjącego właściciela nie zwalnia
+    i dla apteki uczelni (ust. 3d); nabywca od żyjącego właściciela nie korzysta z tego wyjątku,
+    ale może wnosić o PRZENIESIENIE zezwolenia (art. 104a), które tych kryteriów nie bada
 
 PRZENIESIENIE ZEZWOLENIA (art. 104a PF):
   → możliwe przy sprzedaży całej apteki (zorganizowana część przedsiębiorstwa)
@@ -702,7 +714,8 @@ TRYB ODWOŁAWCZY: odwołanie do GIF → skarga do WSA → NSA
 ```
 WIF COFA (obligatoryjnie, ust. 1): obrót produktami niedopuszczonymi; naruszenie art. 86a
   (znikoma waga — można odstąpić, ust. 1b); utrata prawa wykonywania zawodu przez farmaceutę
-  uniemożliwiająca prowadzenie apteki. Także ust. 1a (art. 101 pkt 3).
+  uniemożliwiająca prowadzenie apteki. Także ust. 1a (art. 101 pkt 3) i ust. 2a (przejęcie kontroli wbrew
+  art. 99 ust. 3aa).
 WIF MOŻE COFNĄĆ (ust. 2), m.in.:
   → nieusunięcie uchybień wskazanych w decyzji; utrudnianie kontroli; uporczywe niezaspokajanie potrzeb
   → nieuruchomienie w 4 miesiące od zezwolenia albo przerwa co najmniej 6 miesięcy (pkt 4)
@@ -768,7 +781,7 @@ LISTA LEKÓW REFUNDOWANYCH:
 POZIOMY ODPŁATNOŚCI PACJENTA:
   → bezpłatny (0 zł) — do ukończenia 18. roku życia i po ukończeniu 65. roku życia (art. 43a USOZ), w ciąży
     i połogu (art. 43b USOZ); tylko pozycje z wykazu refundacyjnego i recepta osoby uprawnionej
-  → ryczałtowy (3,20 zł / weryfikuj aktualną kwotę)
+  → ryczałtowy (3,20 zł za opakowanie do 30 DDD, większe proporcjonalnie / weryfikuj aktualną kwotę)
   → 50% limitu finansowania
   → 30% limitu finansowania
   → pełna odpłatność poza limitem
@@ -845,7 +858,7 @@ WSA → skarga kasacyjna do NSA
 Wniosek o zawieszenie wykonania decyzji (art. 135 KPA):
   → potrzebny tylko przy decyzji natychmiast wykonalnej (rygor art. 108 KPA albo art. 108 ust. 4 PF); w innym
     wypadku samo odwołanie w terminie wstrzymuje wykonanie (art. 130 § 2 KPA)
-  → po skardze: wniosek do WSA z art. 61 § 3 PPSA; ⛔ WYŁĄCZONY m.in. przy natychmiast wykonalnym cofnięciu
+  → po skardze: wniosek do WSA z art. 61 § 3 PPSA; ⛔ WYŁĄCZONY m.in. przy karach z art. 127b ust. 1 (art. 127b ust. 4 PF) i przy cofnięciu
     zezwolenia z art. 103 ust. 1 pkt 2 i ust. 2 pkt 3 oraz art. 81 ust. 1 pkt 2 i ust. 2 pkt 4a (art. 108 ust. 4a PF)
 ```
 
@@ -889,10 +902,12 @@ Podstawy (t.j. 2026/612):
   → brak informacji o dokonanym wywozie → 10 000 zł (art. 127b ust. 3)
   → odmowa zbycia produktu na terytorium RP → 50 000–100 000 zł (art. 127b ust. 2 pkt 2)
   → nieprzekazanie dokumentacji na wezwanie → 10 000–50 000 zł (art. 127b ust. 1b)
-  → hurtownia: brak danych do ZSMOPL → do 50 000 zł (art. 127c)
+  → hurtownia, podmiot odpowiedzialny, apteka, punkt apteczny, szpital z apteką lub działem farmacji: brak danych
+    do ZSMOPL → do 50 000 zł (art. 127c ust. 1–3)
   → reklama apteki z naruszeniem art. 94a ust. 1a lub 1b → do 1 000 000 zł (art. 129b, od 2026-12-03)
 
-Organ nakładający: GIF lub WIF (zależnie od rodzaju naruszenia)
+Organ nakładający: GIF — art. 127, 127b–127ca, 127cb ust. 1–3, 127cc, także wobec apteki (art. 127d ust. 1);
+  WIF — art. 127cb ust. 4, 127cd (art. 127d ust. 2) i 129b
 Kara WIF: odwołanie do GIF; kara GIF w I instancji: wniosek o ponowne rozpatrzenie albo od razu skarga do WSA
 ```
 

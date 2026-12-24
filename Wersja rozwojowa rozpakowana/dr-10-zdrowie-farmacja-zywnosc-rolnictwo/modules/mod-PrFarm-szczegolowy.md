@@ -74,7 +74,11 @@ Dopuszczenie do obrotu bez pozwolenia dla:
   → wyłączenia (ust. 3): odmowa lub cofnięcie pozwolenia; dostępny odpowiednik (ta sama
     substancja, dawka i postać)
 Klęska żywiołowa / inne zagrożenie: czasowe dopuszczenie przez ministra zdrowia (ust. 8)
-Organ właściwy: minister zdrowia, NIE Prezes URPL; tryb elektroniczny (SOID) — sprawdź komunikat MZ
+Samo sprowadzenie: recepta i potwierdzone zapotrzebowanie — art. 4 ust. 1–2 nie przewiduje decyzji ministra ani
+  Prezesa URPL; obsługa elektroniczna (SOID) — sprawdź komunikat MZ
+REFUNDACJA takiego leku (osobno): wniosek pacjenta do ministra zdrowia, zgoda w 30 dni, zawieszenie na czas
+  rekomendacji Prezesa AOTMiT; po zgodzie opłata ryczałtowa za opakowanie (art. 39 ust. 1–3a ustawy refundacyjnej,
+  Dz.U. 2026 poz. 253)
 ```
 
 ---
@@ -143,8 +147,10 @@ DOPUSZCZALNA TYLKO DLA: produktów leczniczych wydawanych bez recepty (OTC)
 OBLIGATORYJNE ELEMENTY reklamy (rozporządzenie MZ na podst. art. 59 pkt 2 PF; art. 53 określa
 zasady: niewprowadzanie w błąd, zakaz korzyści za nabycie, zakaz kierowania do dzieci):
   → nazwa produktu leczniczego
-  → wskazania terapeutyczne (ogólne)
-  → wymagane ostrzeżenie: "Przed użyciem zapoznaj się z ulotką..." (dokładne brzmienie weryfikuj)
+  → nazwa powszechnie stosowana substancji czynnej, dawka lub stężenie, postać farmaceutyczna, wskazania
+    terapeutyczne, podmiot odpowiedzialny (§ 6 rozp. Dz.U. 2023 poz. 1648 ze zm. 2026/910)
+  → ostrzeżenie "To jest lek. Dla bezpieczeństwa stosuj go zgodnie z ulotką dołączoną do opakowania. …" w jednym
+    z trzech wariantów, zmienianym przy każdej nowej reklamie (§ 7–9); dawna formuła "Przed użyciem…" nieaktualna
 
 BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
   → sugerowanie że produkt jest suplementem diety lub kosmetykiem
@@ -165,7 +171,8 @@ DOPUSZCZALNA DLA: leków Rx i OTC, kierowana WYŁĄCZNIE do osób uprawnionych d
 
 WYMOGI (art. 56–58 PF — weryfikuj):
   → informacja zgodna z ChPL (Charakterystyką Produktu Leczniczego)
-  → nazwa produktu, ChPL, data zatwierdzenia, data reklamy
+  → nazwa produktu, ChPL, data zatwierdzenia, data reklamy; kategoria dostępności, a dla leków refundowanych
+    cena urzędowa detaliczna i maksymalna dopłata pacjenta (art. 54 ust. 1)
   → zakaz korzyści, prezentów i wycieczek; wyjątek: przedmioty do 100 zł związane z praktyką,
     ze znakiem firmy lub produktu (art. 58 ust. 1 i 3)
   → zakaz uzależniania korzyści od ilości przepisywanych recept

@@ -99,7 +99,9 @@ w praktyce, wart odnotowania przy doradzaniu rodzicom.
 
 PROCEDURA: wniosek pisemny do zespołu orzekającego + dokumentacja
 (opinie/zaświadczenia specjalistów, wyniki badań psychologicznych/
-pedagogicznych/lekarskich). Zespół może zwrócić się do placówki o opinię
+pedagogicznych/lekarskich). Podpisy OBOJGA rodziców albo dokument lub oświadczenie wyjaśniające brak drugiego
+(§ 6 ust. 1 pkt 13, ust. 3–4) oraz zgoda na przesłanie orzeczenia do szkoły lub przedszkola — bez niej wniosek
+pozostaje bez rozpoznania (§ 6 ust. 2 pkt 4). Zespół może zwrócić się do placówki o opinię
 o uczniu (termin 10 dni od otrzymania prośby, § 7 ust. 3). Wnioskodawca ma PRAWO uczestniczyć w posiedzeniu
 zespołu i przedstawić stanowisko. Przy nieuwzględnieniu wniosku — zespół
 wydaje orzeczenie o BRAKU potrzeby kształcenia specjalnego (nie milczy —

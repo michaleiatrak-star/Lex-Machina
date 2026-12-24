@@ -205,7 +205,8 @@ psychiatryczna).
 
 | Rozstrzygnięcie | Kto ponosi koszty | Podstawa |
 |---|---|---|
-| skazanie | oskarżony | art. 627 KPK |
+| skazanie, oskarżenie publiczne (także warunkowe umorzenie — art. 629) | oskarżony | art. 627 KPK |
+| skazanie, oskarżenie prywatne (także warunkowe umorzenie — art. 629) | oskarżony: koszty procesu na rzecz oskarżyciela prywatnego oraz niepokryte wydatki na rzecz Skarbu Państwa | art. 628 KPK |
 | uniewinnienie / umorzenie, **oskarżenie prywatne** | oskarżyciel prywatny; przy pojednaniu — każdy w swoim zakresie, o ile ugoda nie stanowi inaczej | art. 632 pkt 1 KPK |
 | uniewinnienie / umorzenie, **oskarżenie publiczne** | Skarb Państwa, z wyjątkiem należności pełnomocnika pokrzywdzonego lub oskarżyciela posiłkowego | art. 632 pkt 2 KPK |
 | wypadki wyjątkowe przy umorzeniu | sąd może obciążyć oskarżonego | art. 632a § 1 KPK |

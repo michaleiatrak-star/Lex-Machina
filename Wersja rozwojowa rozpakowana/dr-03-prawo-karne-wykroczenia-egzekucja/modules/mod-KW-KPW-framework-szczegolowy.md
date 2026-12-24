@@ -105,7 +105,8 @@ Inne granice (art. 124 KW):
 1. Brak znamion wykroczenia (czy czyn wyczerpuje opis przepisu?)
 2. Okoliczności wyłączające winę: wyższa konieczność (art. 16 KW),
    niepoczytalność (art. 17 KW), błąd co do faktu (art. 7 KW)
-3. Znikomość szkodliwości społecznej (art. 1 §1 KW) → nagana lub umorzenie
+3. Szkodliwość społeczna: jej BRAK → nie ma wykroczenia (art. 1 §1 KW); KW nie zna „znikomości” —
+   stopień niski daje najwyżej łagodniejszą karę, naganę (art. 36 KW) lub odstąpienie (art. 39 KW)
 4. Przedawnienie karalności (1 rok od czynu; gdy w tym roku wszczęto postępowanie — jeszcze 2 lata od jego końca, art. 45 §1 KW)
 5. Okoliczności łagodzące: naprawienie szkody, dobra opinia, trudna sytuacja
    + błędy proceduralne (np. brak uprzedzenia o prawie odmowy mandatu)
@@ -140,7 +141,7 @@ Zatarcie ukarania:         2 lata od wykonania kary / grzywny / środka
 |---|---|
 | Odmowa mandatu | W chwili wręczenia — na miejscu |
 | Mandat zaoczny | 14 dni na zapłatę; prawomocny dopiero z chwilą uiszczenia (art. 98 § 5 KPW) |
-| Uchylenie prawomocnego mandatu | **7 dni** od uprawomocnienia (ZAWITY) |
+| Uchylenie prawomocnego mandatu | **7 dni** od uprawomocnienia (ZAWITY); mandat kredytowany jest prawomocny już z chwilą pokwitowania odbioru, gotówkowy — z chwilą zapłaty (art. 98 § 2–3 KPW) |
 | Sprzeciw od wyroku nakazowego | **7 dni** od doręczenia (ZAWITY) |
 | Wniosek o uzasadnienie wyroku SR | **7 dni** od ogłoszenia |
 | Apelacja od wyroku SR | **7 dni** od doręczenia z uzasadnieniem |

@@ -127,12 +127,17 @@ Dostęp do zawodu: prawo wykonywania zawodu i wpis do Rejestru (art. 5, 9; wnios
   z art. 13 ust. 1); obowiązkowa przynależność do jednej izby regionalnej (art. 16)
 Po wpisie: współpraca z opiekunem — 150 godzin, w tym co najmniej 75 stacjonarnie (art. 17 ust. 7, Dz.U. 2026 poz. 187);
   opiekuna wskazuje regionalna rada w 30 dni od wpisu (art. 18 ust. 1). To wymóg PO wpisie, nie przed.
+  Do pozytywnej opinii końcowej opiekuna nie wolno udzielać świadczeń z art. 23 ust. 2 na potrzeby postępowania
+  przygotowawczego, sądowego, administracyjnego i rekrutacji do organów publicznych i służb (art. 17 ust. 9)
 
 ⚠️ PSYCHOLODZY Z DYPLOMEM SPRZED WEJŚCIA USTAWY W ŻYCIE (art. 147, 150):
   → wniosek o wpis do Rejestru w ciągu 2 LAT od wejścia w życie; przez ten czas można wykonywać
     zawód bez wpisu, a po złożeniu wniosku — do doręczenia ostatecznej uchwały (ust. 1, 3, 4)
   → zwolnienie ze współpracy z opiekunem: co najmniej 2 lata praktyki w ostatnich 10 latach
     i oświadczenie w 14 dni od doręczenia uchwały o wpisie (ust. 5)
+  → kto do dnia wejścia ustawy w życie tylko ROZPOCZĄŁ studia II stopnia na psychologii (po innym licencjacie) albo
+    jednolite z psychologii zdrowia: po magisterium wniosek w ciągu 4 LAT od wejścia w życie, współpraca
+    z opiekunem obowiązkowa (art. 148)
   → brak wniosku w terminie albo ostateczna odmowa = WYGAŚNIĘCIE stosunku pracy psychologa (art. 150)
 ```
 

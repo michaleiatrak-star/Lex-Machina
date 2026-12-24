@@ -126,7 +126,7 @@ Europol (Agencja UE ds. Współpracy Organów Ścigania) — wymiana informacji
   wywiadowczych/analitycznych między policjami krajowymi, WSPARCIE
   śledztw — NIE prowadzi własnych postępowań karnych, nie ma uprawnień
   śledczych na terytorium państw członkowskich.
-Eurojust (Europejska Jednostka Współpracy Sądowej) — koordynacja
+Eurojust (Agencja UE ds. Współpracy Wymiarów Sprawiedliwości w Sprawach Karnych) — koordynacja
   współpracy prokuratur/sądów w sprawach transgranicznych, ułatwianie
   wykonania ENA i wniosków o pomoc prawną — również BEZ własnych uprawnień
   śledczych/oskarżycielskich (w odróżnieniu od EPPO, która TAKIE

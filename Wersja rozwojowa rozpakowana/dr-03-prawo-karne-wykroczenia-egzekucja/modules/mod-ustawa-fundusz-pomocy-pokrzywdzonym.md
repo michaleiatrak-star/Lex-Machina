@@ -21,7 +21,8 @@
 ## Zakres — Kompensata państwowa
 Ofiara może otrzymać kompensatę od Skarbu Państwa gdy:
 1. Na skutek czynu zabronionego poniosła śmierć (uprawniona jest wtedy osoba najbliższa) albo doznała ciężkiego uszczerbku na zdrowiu,
-   naruszenia czynności narządu ciała lub rozstroju zdrowia trwających dłużej niż 7 dni (art. 2) — ustawa nie wymaga umyślności ani przemocy
+   naruszenia czynności narządu ciała lub rozstroju zdrowia trwających dłużej niż 7 dni (art. 2) — ustawa nie wymaga umyślności ani przemocy;
+   czyn popełniono na terytorium RP na szkodę osoby ze stałym pobytem w RP lub innym państwie UE (art. 4)
 2. Nie może uzyskać pokrycia strat od sprawcy, z ubezpieczenia ani ze środków pomocy społecznej — kompensata przysługuje tylko
    w tej części i niezależnie od tego, czy sprawcę ustalono (art. 5)
 3. Wniosek złożono w TERMINIE PODWÓJNYM (⚠️ POPRAWKA 2026-07-27,
@@ -36,13 +37,15 @@ zarobki lub inne środki utrzymania, koszty leczenia i rehabilitacji oraz koszty
 
 ## Fundusz Sprawiedliwości
 Fundusz celowy, którego dysponentem jest Minister Sprawiedliwości (art. 43 § 2 KKW), finansuje:
-- Pomoc pokrzywdzonym i świadkom (prawna, psychologiczna, materialna)
+- Pomoc pokrzywdzonym i ich najbliższym (m.in. medyczna, psychologiczna, rehabilitacyjna, prawna, materialna — art. 43 § 8 pkt 1 KKW)
+- Pomoc psychologiczną świadkom i ich najbliższym (art. 43 § 8 pkt 2a KKW)
 - Instytucje Centrum Pomocy Rodzinom i Osobom Pokrzywdzonym Przestępstwem
 - Pomoc postpenitencjarną dla byłych skazanych
 
 ## Zasady absolutne
 ```
-Kompensata: Subsydiarna — po wyczerpaniu innych źródeł odszkodowania
+Kompensata: Subsydiarna — w zakresie, w jakim NIE MOŻNA uzyskać pokrycia z innych źródeł (art. 5);
+  nie trzeba wcześniej wyczerpać dróg wobec sprawcy ani czekać na jego ustalenie — pilnuj terminu
 Termin: PODWÓJNY — 3 lata od ujawnienia się skutków, max 5 lat od czynu (prekluzja!)
 Wniosek: Sąd rejonowy miejsca stałego pobytu osoby uprawnionej (art. 8 ust. 1; gdy go brak albo jest w innym państwie UE — sąd miejsca czynu, ust. 2)
 ```

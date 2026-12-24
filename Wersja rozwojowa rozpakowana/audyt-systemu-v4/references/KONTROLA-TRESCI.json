@@ -17105,7 +17105,7 @@
    "wartosci": 32
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-05-wolnosc-seksualne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1342": [
      "1",
@@ -17127,7 +17127,8 @@
      "203",
      "204",
      "205",
-     "21"
+     "21",
+     "280"
     ]
    },
    "odczyt": {
@@ -17182,8 +17183,8 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "850bf0684a5d",
-   "wartosci": 41
+   "sha": "45fb97639e4a",
+   "wartosci": 42
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-06-zorganizowana-nienawisc-deepfake.md": {
    "data": "2026-12-24",
@@ -17524,16 +17525,18 @@
    "wartosci": 127
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-KPK-framework-karne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/633": [
      "101",
+     "102",
      "156",
      "157",
      "191"
     ],
     "DU/2026/1307": [
      "101",
+     "102",
      "156",
      "157",
      "191",
@@ -17543,9 +17546,11 @@
     "DU/2026/1342": [
      "10",
      "101",
+     "102",
      "148",
      "15",
      "156",
+     "156a",
      "157",
      "160",
      "177",
@@ -17570,6 +17575,7 @@
     ],
     "DU/2026/1372": [
      "101",
+     "102",
      "119",
      "121",
      "156",
@@ -17578,6 +17584,7 @@
     "DU/2026/490": [
      "12",
      "156",
+     "156a",
      "157",
      "175",
      "190",
@@ -17674,9 +17681,9 @@
     "sha": "aa72291823db"
    },
    "otwarte": 0,
-   "porownane": 11,
-   "sha": "aa72291823db",
-   "wartosci": 38
+   "porownane": 13,
+   "sha": "649e9bca7289",
+   "wartosci": 40
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-KPK-framework-szczegolowy.md": {
    "data": "2026-12-24",
@@ -17843,7 +17850,7 @@
    "wartosci": 53
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art10-odpowiedzialnosc-nieletnich.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1342": [
      "1",
@@ -17966,7 +17973,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "4668ec09cd1e",
+   "sha": "faa46f538c99",
    "wartosci": 12
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art101-105-przedawnienie-karalnosci.md": {
@@ -19358,7 +19365,7 @@
    "wartosci": 11
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art64-recydywa.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1307": [
      "115",
@@ -19394,11 +19401,11 @@
    },
    "otwarte": 0,
    "porownane": 11,
-   "sha": "8d2a8eac702a",
+   "sha": "f594a0797650",
    "wartosci": 14
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1307": [
      "159",
@@ -19414,7 +19421,9 @@
      "75",
      "77",
      "78",
+     "79",
      "80",
+     "81",
      "82",
      "83"
     ],
@@ -19433,7 +19442,9 @@
      "75",
      "77",
      "78",
+     "79",
      "80",
+     "81",
      "82",
      "83",
      "84",
@@ -19494,9 +19505,9 @@
     "sha": "96da31e1a9a5"
    },
    "otwarte": 0,
-   "porownane": 5,
-   "sha": "96da31e1a9a5",
-   "wartosci": 16
+   "porownane": 7,
+   "sha": "78e3c5700096",
+   "wartosci": 23
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-current-state-COV.md": {
    "data": "2026-12-23",
@@ -19594,7 +19605,7 @@
    "wartosci": 4
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-cyberprzestepstwa-szczegolowy.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1342": [
      "1",
@@ -19603,6 +19614,7 @@
      "109",
      "110",
      "111",
+     "112",
      "117",
      "159",
      "165",
@@ -19615,6 +19627,7 @@
      "268a",
      "269a",
      "269b",
+     "269c",
      "286",
      "287",
      "34",
@@ -19699,7 +19712,7 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "21033687e100",
+   "sha": "d450005d9c8c",
    "wartosci": 25
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kodeks-karny.md": {
@@ -21418,7 +21431,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "9f8c8bb82ef5",
+   "sha": "99cc39921f51",
    "wartosci": 4
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KPK-zazalenie-umorzenie-subsydiarny-nakazowe-odszkodowanie.md": {
@@ -21646,7 +21659,9 @@
      "16",
      "17",
      "24",
+     "36",
      "38",
+     "39",
      "45",
      "5",
      "52aa",
@@ -21875,11 +21890,11 @@
    },
    "otwarte": 0,
    "porownane": 18,
-   "sha": "f37d3e5acc2c",
+   "sha": "7207e6785312",
    "wartosci": 70
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art1-48-czesc-ogolna.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1336": [
      "1",
@@ -22114,7 +22129,7 @@
    },
    "otwarte": 0,
    "porownane": 27,
-   "sha": "e88b9c6b5795",
+   "sha": "cef2c437845e",
    "wartosci": 38
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art119-131-przeciwko-mieniu.md": {
@@ -22213,10 +22228,11 @@
    "wartosci": 32
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art132-166-pozostale-rozdzialy.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1342": [
      "119",
+     "12",
      "122",
      "123",
      "13",
@@ -22242,11 +22258,13 @@
      "164",
      "165",
      "166",
+     "24",
      "53"
     ],
     "DU/2026/1372": [
      "107",
      "119",
+     "12",
      "120",
      "122",
      "123",
@@ -22274,6 +22292,7 @@
      "164",
      "165",
      "166",
+     "24",
      "53",
      "63a"
     ]
@@ -22362,7 +22381,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "01e5f030846c",
+   "sha": "a0e95db0ca66",
    "wartosci": 22
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art49-64-porzadek-publiczny.md": {
@@ -25133,10 +25152,11 @@
    "wartosci": 20
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-fundusz-pomocy-pokrzywdzonym.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2016/325": [
      "3",
+     "4",
      "5",
      "8"
     ]
@@ -25175,7 +25195,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "b35b2e2946f2",
+   "sha": "325dabcc1ed4",
    "wartosci": 8
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-narkomania.md": {
@@ -25646,6 +25666,8 @@
      "618",
      "621",
      "627",
+     "628",
+     "629",
      "632",
      "632a",
      "7",
@@ -25718,7 +25740,7 @@
    },
    "otwarte": 0,
    "porownane": 36,
-   "sha": "ba0135b9f304",
+   "sha": "cf98a34ac7c3",
    "wartosci": 49
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-BHP-ogolne-oswietlenie-monitory.md": {
@@ -57308,6 +57330,7 @@
      "2",
      "3",
      "38",
+     "4",
      "48",
      "5",
      "53",
@@ -57320,7 +57343,8 @@
      "71",
      "74",
      "81",
-     "88"
+     "88",
+     "99"
     ],
     "DU/2024/581": [
      "1",
@@ -57330,6 +57354,7 @@
      "2",
      "3",
      "38",
+     "4",
      "48",
      "5",
      "53",
@@ -57355,6 +57380,7 @@
      "2",
      "3",
      "38",
+     "4",
      "43a",
      "43b",
      "48",
@@ -57369,7 +57395,8 @@
      "71",
      "74",
      "81",
-     "88"
+     "88",
+     "99"
     ],
     "DU/2025/1693": [
      "1",
@@ -57378,6 +57405,7 @@
      "2",
      "3",
      "38",
+     "4",
      "48",
      "5",
      "53",
@@ -57400,6 +57428,7 @@
      "2",
      "3",
      "38",
+     "4",
      "48",
      "5",
      "53",
@@ -57412,7 +57441,8 @@
      "71",
      "74",
      "81",
-     "88"
+     "88",
+     "99"
     ],
     "DU/2026/1502": [
      "1",
@@ -57421,6 +57451,7 @@
      "2",
      "3",
      "38",
+     "4",
      "5",
      "53",
      "54",
@@ -57440,6 +57471,7 @@
      "2",
      "3",
      "38",
+     "4",
      "48",
      "5",
      "53",
@@ -57452,7 +57484,8 @@
      "71",
      "74",
      "81",
-     "88"
+     "88",
+     "99"
     ],
     "DU/2026/253": [
      "1",
@@ -57462,6 +57495,7 @@
      "3",
      "38",
      "38a",
+     "4",
      "48",
      "5",
      "53",
@@ -57477,11 +57511,14 @@
      "101",
      "103",
      "104",
+     "104a",
      "107",
      "108",
      "127",
      "127b",
      "127c",
+     "127cb",
+     "127d",
      "128",
      "129a",
      "129b",
@@ -57491,6 +57528,7 @@
      "3",
      "38",
      "38a",
+     "4",
      "48",
      "5",
      "53",
@@ -57506,7 +57544,8 @@
      "81",
      "86a",
      "88",
-     "94a"
+     "94a",
+     "99"
     ]
    },
    "odczyt": {
@@ -57717,11 +57756,11 @@
    },
    "otwarte": 0,
    "porownane": 10,
-   "sha": "55b9a6db1443",
-   "wartosci": 61
+   "sha": "091350f28027",
+   "wartosci": 63
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-PrFarm-refundacja-nadzor-sankcje.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2024/1620": [
      "115",
@@ -57730,7 +57769,8 @@
      "2",
      "37",
      "48",
-     "6"
+     "6",
+     "81"
     ],
     "DU/2024/581": [
      "2",
@@ -57747,20 +57787,23 @@
      "43a",
      "43b",
      "48",
-     "6"
+     "6",
+     "81"
     ],
     "DU/2026/253": [
      "14",
      "2",
      "37",
      "48",
-     "6"
+     "6",
+     "81"
     ],
     "DU/2026/612": [
      "115",
      "120",
      "127",
      "127b",
+     "127cb",
      "127cc",
      "127cd",
      "127d",
@@ -57770,6 +57813,7 @@
      "37av",
      "48",
      "6",
+     "81",
      "86a",
      "94a"
     ],
@@ -57877,7 +57921,7 @@
    },
    "otwarte": 0,
    "porownane": 11,
-   "sha": "ebb591abc5ce",
+   "sha": "23a30d082e40",
    "wartosci": 38
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-PrFarm-szczegolowy.md": {
@@ -57890,6 +57934,7 @@
      "2",
      "3",
      "38",
+     "4",
      "5",
      "52",
      "53",
@@ -57910,6 +57955,7 @@
      "2",
      "3",
      "38",
+     "4",
      "5",
      "52",
      "53",
@@ -57930,6 +57976,7 @@
      "2",
      "3",
      "38",
+     "4",
      "5",
      "52",
      "53",
@@ -57947,6 +57994,7 @@
      "2",
      "3",
      "38",
+     "4",
      "5",
      "52",
      "53",
@@ -57960,6 +58008,7 @@
      "2",
      "3",
      "38",
+     "4",
      "5",
      "52",
      "53",
@@ -57977,6 +58026,7 @@
      "2",
      "3",
      "38",
+     "4",
      "5",
      "52",
      "53",
@@ -57993,6 +58043,7 @@
      "2",
      "3",
      "38",
+     "4",
      "5",
      "52",
      "53",
@@ -58011,6 +58062,7 @@
      "2",
      "3",
      "38",
+     "4",
      "5",
      "52",
      "53",
@@ -58029,6 +58081,7 @@
     "DU/2026/791": [
      "2",
      "3",
+     "4",
      "5"
     ]
    },
@@ -58078,8 +58131,8 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "b0e334ea7c72",
-   "wartosci": 9
+   "sha": "809927f84da6",
+   "wartosci": 10
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-REACH-CLP-chemikalia.md": {
    "data": "2026-12-24",
@@ -58404,7 +58457,7 @@
    "wartosci": 13
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-rzecznik-praw-pacjenta-RPP.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2021/1342": [
      "52",
@@ -58537,12 +58590,12 @@
     "sha": "fcd3fb3f4e91"
    },
    "otwarte": 0,
-   "porownane": 4,
-   "sha": "fcd3fb3f4e91",
-   "wartosci": 8
+   "porownane": 6,
+   "sha": "493ea0758ac8",
+   "wartosci": 10
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-Krajowa-Siec-Kardiologiczna.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2025/779": [
      "10",
@@ -58637,7 +58690,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "b3f19635b717",
+   "sha": "d1eecd18337b",
    "wartosci": 8
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-NFZ-swiadczenia.md": {
@@ -58647,9 +58700,11 @@
      "109",
      "2",
      "20",
+     "23",
      "32a",
      "42a",
      "42b",
+     "42d",
      "42i",
      "47c",
      "57",
@@ -58657,6 +58712,7 @@
      "66",
      "75",
      "79",
+     "79a",
      "81",
      "86"
     ]
@@ -58683,9 +58739,9 @@
     "sha": "9f97e877810d"
    },
    "otwarte": 0,
-   "porownane": 2,
-   "sha": "2342a87384f9",
-   "wartosci": 3
+   "porownane": 5,
+   "sha": "abf2d4453421",
+   "wartosci": 6
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-aptekarz-zawod.md": {
    "data": "2026-12-24",
@@ -59243,7 +59299,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "87692b51bce4",
+   "sha": "ba0b05b95ad4",
    "wartosci": 16
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-hodowla-zdrowie-zwierzat.md": {
@@ -59551,7 +59607,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "5b80db16878f",
+   "sha": "981161fff409",
    "wartosci": 55
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-hodowla-zezwolenia-gatunki.md": {
@@ -60077,7 +60133,7 @@
    "wartosci": 6
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-lekarz-weterynarii-zawod.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2021/1342": [
      "10",
@@ -60091,7 +60147,10 @@
      "10",
      "3",
      "3a",
-     "46b"
+     "3b",
+     "46b",
+     "46d",
+     "46e"
     ],
     "DU/2026/37": [
      "10",
@@ -60130,7 +60189,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "8a97a132d486",
+   "sha": "d1c8f9f77f44",
    "wartosci": 2
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-medyczne-szczegolowy.md": {
@@ -60744,13 +60803,14 @@
    "wartosci": 44
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-produkty-biobojcze.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "mechaniczna": {
     "DU/2026/1502": [
      "17",
      "19",
      "3",
      "41",
+     "45",
      "45a",
      "6",
      "6a"
@@ -60785,9 +60845,9 @@
     "sha": "b5875212081e"
    },
    "otwarte": 0,
-   "porownane": 2,
-   "sha": "b5875212081e",
-   "wartosci": 2
+   "porownane": 3,
+   "sha": "e95df73d0ce6",
+   "wartosci": 3
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-produkty-kosmetyczne.md": {
    "data": "2026-12-23",
@@ -60882,6 +60942,7 @@
      "16",
      "17",
      "18",
+     "23",
      "3",
      "4",
      "5"
@@ -60891,6 +60952,7 @@
      "16",
      "17",
      "18",
+     "23",
      "3",
      "4",
      "5",
@@ -60902,6 +60964,7 @@
      "16",
      "17",
      "18",
+     "23",
      "3",
      "4",
      "5"
@@ -60910,11 +60973,13 @@
      "13",
      "130",
      "147",
+     "148",
      "150",
      "16",
      "161",
      "17",
      "18",
+     "23",
      "3",
      "4",
      "5",
@@ -60925,11 +60990,13 @@
      "13",
      "130",
      "147",
+     "148",
      "150",
      "16",
      "161",
      "17",
      "18",
+     "23",
      "3",
      "4",
      "5",
@@ -60940,11 +61007,13 @@
      "13",
      "130",
      "147",
+     "148",
      "150",
      "16",
      "161",
      "17",
      "18",
+     "23",
      "3",
      "4",
      "5",
@@ -61018,8 +61087,8 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "e98d82bf4e58",
-   "wartosci": 15
+   "sha": "df546d77ec92",
+   "wartosci": 16
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-rolne-zywnosc-weterynaria.md": {
    "data": "2026-12-24",

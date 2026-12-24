@@ -147,7 +147,8 @@ ZAJĘTYM stanowisku
     albo świadczenia kompensacyjnego (art. 67z ust. 1 pkt 2) — art. 69; nie obejmuje żądania z art. 52
   □ ŚWIADCZENIE KOMPENSACYJNE z Funduszu Kompensacyjnego Zdarzeń Medycznych (art. 67q–67zf): tylko szpital
     i świadczenia finansowane ze środków publicznych; wniosek w ROK od dowiedzenia się, najdalej 3 LATA od
-    zdarzenia, opłata 300 zł (waloryzowana; art. 67t); odwołanie do Komisji Odwoławczej (art. 67ze)
+    zdarzenia, opłata 300 zł (waloryzowana; art. 67t); odwołanie do Komisji Odwoławczej, opłata 200 zł
+    (waloryzowana; art. 67ze ust. 2–3)
 □ W sprawach CYWILNYCH o naruszenie praw pacjenta działa na prawach prokuratora (art. 55)
 □ Postępowanie przed Rzecznikiem jest NIEZALEŻNE i RÓWNOLEGŁE wobec:
   postępowania CYWILNEGO (odszkodowanie/zadośćuczynienie za błąd
@@ -155,8 +156,10 @@ ZAJĘTYM stanowisku
   zawodowego, oraz kontroli NFZ/GIS/GIF — Rzecznik MOŻE, ale NIE MUSI,
   przekazać sprawę do TYCH organów zamiast/obok własnego postępowania
 ⛔ WYJĄTEK — świadczenie kompensacyjne: nie przysługuje, gdy toczy się lub zakończył proces cywilny o odszkodowanie,
-  rentę lub zadośćuczynienie albo wypłacono je z OC (art. 67v); przyjęcie świadczenia = zrzeczenie się tych
-  roszczeń co do szkód ujawnionych do dnia złożenia wniosku (art. 67zc ust. 2)
+  rentę lub zadośćuczynienie, wypłaciła je osoba odpowiedzialna (także z OC) albo sąd karny orzekł naprawienie
+  szkody, zadośćuczynienie lub nawiązkę (art. 67v); przyjęcie świadczenia = zrzeczenie się tych
+  roszczeń co do szkód ujawnionych do dnia złożenia wniosku (art. 67zc ust. 2); oświadczenie o przyjęciu składa
+  się w 30 DNI od prawomocności decyzji, jego brak = zrzeczenie się świadczenia (art. 67zc ust. 1 i 3)
 ```
 
 ---
@@ -169,7 +172,8 @@ ZAJĘTYM stanowisku
   oznaczenia wnioskodawcy/pacjenta
 □ Czy sprawa dotyczy JEDNEGO pacjenta czy WIĘKSZEJ LICZBY — jeśli
   druga sytuacja, sprawdź czy KWALIFIKUJE się jako praktyka
-  naruszająca ZBIOROWE prawa pacjentów (odrębny reżim)
+  naruszająca ZBIOROWE prawa pacjentów (odrębny reżim); sama liczba pacjentów nie wystarcza — suma praw
+  indywidualnych nie jest prawem zbiorowym, trzeba bezprawnych, zorganizowanych działań lub zaniechań (art. 59 ust. 1)
 □ Czy klient OCZEKUJE, że Rzecznik "UKARZE" placówkę — w sprawie indywidualnej tylko wystąpienie i żądanie
   postępowania dyscyplinarnego; kary pieniężne dotyczą praktyk zbiorowych oraz nieprzekazania dokumentów
   w sprawie praktyk zbiorowych lub świadczenia kompensacyjnego (art. 68–69)

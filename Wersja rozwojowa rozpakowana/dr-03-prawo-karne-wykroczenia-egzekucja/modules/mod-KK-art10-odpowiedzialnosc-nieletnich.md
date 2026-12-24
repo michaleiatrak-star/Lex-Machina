@@ -70,8 +70,9 @@ START: Czy sprawca miał w chwili czynu ukończone 15 lat (a nie ukończone
    │  — POMINIĘTE w poprzedniej wersji, to ODRĘBNA pozycja od art. 163
    ├─ Zgwałcenie — ⚠️ ROZSZERZONE (poprzednia wersja miała TYLKO §3/§4,
    │  kwalifikowane): OD NOWELIZACJI z 1.10.2023 r. katalog obejmuje
-   │  TAKŻE §1 (typ PODSTAWOWY zgwałcenia), §1a (wykorzystanie
-   │  bezradności/niepełnosprawności), §3, §4 ORAZ §5 (zgwałcenie ze
+   │  TAKŻE §1 (typ PODSTAWOWY zgwałcenia), a dopiero od 13.02.2025 r.
+   │  (Dz.U. 2024 poz. 1228) §1a (wykorzystanie braku możliwości rozpoznania
+   │  znaczenia czynu lub pokierowania postępowaniem), §3, §4 ORAZ §5 (zgwałcenie ze
    │  skutkiem śmiertelnym) — czyli PRAWIE CAŁY art. 197, nie tylko
    │  warianty kwalifikowane
    ├─ ⚠️ DODANE: Czynna napaść na funkcjonariusza publicznego ze skutkiem

@@ -54,8 +54,11 @@ Ten moduł obejmuje 5 pozostałych rozdziałów: XV (konsumenci), XVI
 ```
 
 **Powiązanie:** przy naruszeniach zbiorowych interesów konsumentów
-(nie jednostkowych) sprawdź UOKiK/ustawę o przeciwdziałaniu nieuczciwym
-praktykom rynkowym — odrębny reżim administracyjny, nie wykroczeniowy.
+(nie jednostkowych) sprawdź ustawę o ochronie konkurencji i konsumentów
+(art. 24 — postępowanie przed Prezesem UOKiK, reżim administracyjny).
+Ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym daje roszczenia
+cywilne (art. 12), a agresywna praktyka rynkowa podlega grzywnie w trybie
+KPW (art. 15).
 
 ---
 

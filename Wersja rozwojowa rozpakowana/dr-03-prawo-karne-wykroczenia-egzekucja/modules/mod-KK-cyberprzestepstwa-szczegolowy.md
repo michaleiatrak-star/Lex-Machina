@@ -15,7 +15,7 @@ Przedawnienie karalności (art. 101 KK) — zależne od zagrożenia:
   Po wszczęciu w tym okresie (art. 102 §1): +10 lat dla przestępstw z art. 101 §1, +5 lat dla pozostałych (prywatnoskargowych)
 Zawiadomienie o przestępstwie:    brak terminu zawitego (ale jak najszybciej)
 Zabezpieczenie dowodów cyfrowych: NATYCHMIAST — dane mogą być usunięte w godzinach
-Pozew cywilny (dobra osobiste):   art. 442_1 KC — 3 lata od dowiedzenia się o szkodzie I o osobie obowiązanej, max 10 lat od zdarzenia; szkoda ze zbrodni lub występku — 20 lat od popełnienia (§ 2); art. 118 KC — 6 lat (ogólny termin; ⛔ art. 117 § 1 mówi tylko, ŻE roszczenia majątkowe się przedawniają — korekta 2026-09-16f)
+Pozew cywilny (dobra osobiste):   art. 442_1 KC — 3 lata od dnia, w którym poszkodowany dowiedział się ALBO przy należytej staranności MÓGŁ się dowiedzieć o szkodzie I o osobie obowiązanej, max 10 lat od zdarzenia; szkoda ze zbrodni lub występku — 20 lat od popełnienia (§ 2); art. 118 KC — 6 lat (ogólny termin; ⛔ art. 117 § 1 mówi tylko, ŻE roszczenia majątkowe się przedawniają — korekta 2026-09-16f)
 ```
 
 ## FAZA 0 — INTAKE
@@ -42,7 +42,7 @@ Pozew cywilny (dobra osobiste):   art. 442_1 KC — 3 lata od dowiedzenia się o
 | Podsłuch / przechwyt danych | art. 267 §3 KK | grzywna, ogr. wolności albo do 2 lat (jak §1) | na wniosek (§5) |
 | Naruszenie integralności zapisu informacji | art. 268 KK | grzywna, ogr. wolności albo do 2 lat (§1); do 3 lat — zapis na informatycznym nośniku (§2); 3 m–5 lat — znaczna szkoda majątkowa (§3) | na wniosek (§4) |
 | Naruszenie integralności danych informatycznych | art. 268a KK | do 3 lat (§1); 3 m–5 lat — znaczna szkoda majątkowa (§2) | na wniosek (§3) |
-| Zakłócenie pracy systemu (DDoS) | art. 269a KK | 3 m–5 lat | z urzędu |
+| Zakłócenie pracy systemu (DDoS) | art. 269a KK | 3 m–5 lat; art. 269c — nie podlega karze (także za art. 267 §2) działający wyłącznie w celu zabezpieczenia systemu, jeżeli niezwłocznie powiadomił dysponenta, nie naruszył interesu i nie wyrządził szkody | z urzędu |
 | Wytwarzanie/obrót narzędziami hakerskimi (katalog: art. 165 §1 pkt 4, 267 §1–3, 268a, 269, 269a, 270 §1, 270a §1) | art. 269b §1 KK | 3 m–5 lat; §1a — działanie wyłącznie w celu zabezpieczenia systemu | z urzędu |
 | Oszustwo komputerowe (phishing tylko wtedy, gdy spełnia znamiona przepisu) | art. 287 KK | 3 miesiące–5 lat (§ 1); wypadek mniejszej wagi: grzywna, ograniczenie wolności albo do roku (§ 2) | na wniosek, gdy czyn popełniono na szkodę osoby najbliższej (art. 287 § 3 KK) |
 | Kradzież tożsamości / podszywanie się | art. 190a §2 KK | 6 m–8 lat | na wniosek |
@@ -114,7 +114,8 @@ WŁAŚCIWOŚĆ (art. 5–6 KK):
   → KK stosuje się do czynów popełnionych na terytorium PL
   → Czyn skierowany do PL: także gdy skutek nastąpił lub miał nastąpić w PL (art. 6 §2 KK)
   → Czyn za granicą: obywatel PL jako SPRAWCA — art. 109 KK; cudzoziemiec przeciwko obywatelowi
-    lub podmiotowi PL — art. 110 §1 KK; warunek: podwójna karalność (art. 111 §1 KK)
+    lub podmiotowi PL — art. 110 §1 KK; warunek: podwójna karalność (art. 111 §1 KK),
+    chyba że zachodzi wypadek z art. 112 KK (m.in. korzyść majątkowa osiągnięta choćby pośrednio w PL)
   → Platforma za granicą + skutek w PL → właściwość polskich organów
 
 WSPÓŁPRACA MIĘDZYNARODOWA:

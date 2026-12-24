@@ -75,8 +75,8 @@ zwykle NIE są podobne (różny rodzaj, brak wspólnego kryterium z art. 115 §3
 ## DRZEWO R.2 — RECYDYWA WIELOKROTNA / MULTIRECYDYWA (art. 64 §2 KK)
 
 ```
-START: Czy sprawca spełnia przesłanki recydywy z §1 (patrz DRZEWO R.1)
-       ORAZ dodatkowo:
+START: Czy spełniono ŁĄCZNIE poniższe przesłanki (samodzielne wobec §1 —
+       nowy czyn nie musi być podobny; liczy się WCZEŚNIEJSZE skazanie w warunkach §1 lub art. 64a):
 │
 ├─ Był już WCZEŚNIEJ skazany w warunkach §1 lub art. 64a
 │

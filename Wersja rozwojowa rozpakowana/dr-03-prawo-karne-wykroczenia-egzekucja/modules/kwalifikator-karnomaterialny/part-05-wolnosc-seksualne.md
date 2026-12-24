@@ -63,7 +63,7 @@ START: Jaki był charakter działania sprawcy?
 │       Kara: do 3 lat PW
 │       §2 (w celu wymuszenia zwrotu wierzytelności): 3 miesiące – 5 lat PW
 │       Tryb: §1 i 1a na wniosek (§3), §2 z urzędu
-│       ⚠️ WĘZEŁ 191 vs 282: cel — wymuszenie zachowania (191) vs zabranie mienia (282)
+│       ⚠️ WĘZEŁ 191 vs 282: cel — wymuszenie zachowania (191) vs doprowadzenie w celu korzyści majątkowej do rozporządzenia mieniem albo zaprzestania/ograniczenia działalności gospodarczej (282); zabór mienia przemocą to art. 280
 │
 └─ POZBAWIENIE WOLNOŚCI (fizyczne)
     └─ → ART. 189 §1 KK — POZBAWIENIE WOLNOŚCI
@@ -120,7 +120,8 @@ BEZ ważnej zgody osoby pokrzywdzonej?
 │     2025 — wcześniej kwalifikowane łagodniej z art. 198)
 │
 ├─ OGRANICZONA (nie całkowita) zdolność rozpoznania znaczenia czynu z
-│  powodu upośledzenia umysłowego lub choroby psychicznej, LUB bezradność
+│  powodu upośledzenia umysłowego, choroby psychicznej lub innego zakłócenia
+│  czynności psychicznych, LUB bezradność
 │   → ART. 198 KK — seksualne wykorzystanie niepoczytalności/bezradności
 │     (⚠️ rozgraniczenie od 197 §1a: tu zdolność jest OGRANICZONA, nie
 │     całkowicie zniesiona)
@@ -245,7 +246,9 @@ Trzy odrębne bazy: (1) Rejestr z dostępem ograniczonym (organy ścigania,
 
 Obowiązek pracodawców/organizatorów działalności z dziećmi (wychowanie,
   edukacja, wypoczynek, leczenie, poradnictwo, sport) — weryfikacja Rejestru
-  PRZED zatrudnieniem/dopuszczeniem do działalności (art. 21).
+  PRZED zatrudnieniem/dopuszczeniem do działalności (art. 21 ust. 2) ORAZ odebranie
+  od tej osoby informacji z KRK (ust. 3), a przy obcym obywatelstwie lub zamieszkiwaniu
+  za granicą w ostatnich 20 latach — także informacji z rejestrów karnych tych państw (ust. 4–7).
 
 Krajowy Plan Przeciwdziałania Przemocy na Szkodę Małoletnich + Krajowy Plan
   Przeciwdziałania Przestępstwom Przeciwko Wolności Seksualnej i Obyczajności

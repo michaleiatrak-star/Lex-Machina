@@ -48,8 +48,9 @@ WARUNKI UZYSKANIA (zwierzęta — Interwencja 6):
   □ MINIMALNA liczba zwierząt określona w rozporządzeniu (np. 10 loch rasy puławskiej, 8 loch
     złotnickiej, 4 krowy, 2 klacze, 3 kozy; owce 10–30 zależnie od rasy)
   □ Rejestracja zwierząt w systemie IRZplus
-  □ Plan działalności rolno-środowiskowej + dokumentacja hodowlana
-    przez CAŁY okres zobowiązania
+  □ Wpis zwierząt do księgi hodowlanej (§ 10 ust. 1) + dokumentacja hodowlana
+    przez CAŁY okres zobowiązania; plan działalności rolnośrodowiskowej nie jest tu wymagany, dotyczy
+    m.in. Interwencji 5 (§ 5 ust. 1 pkt 1 lit. b)
   □ Oświadczenie POTWIERDZONE przez Instytut Zootechniki
 
 CZAS TRWANIA ZOBOWIĄZANIA: **5 LAT**, płatność COROCZNA w formie
@@ -387,7 +388,8 @@ PODSTAWA PRAWNA: ustawa z 21.11.2025 o zdrowiu zwierząt + rozp.
   MRiRW z 12.03.2026 ws. środków zwalczania ASF (Dz.U. 2026 poz. 344; oba akty zastąpiły
   starsze przepisy) + stosowane wprost rozp. UE: 2016/429, 2020/687 (obszary wokół ogniska) i 2023/594
   (obszary I–III). ⚠️ Bioasekuracja z § 1 rozporządzenia (maty, rejestry wejść i pojazdów, spis świń) obowiązuje
-  w CAŁYM kraju, nie tylko w strefach
+  w CAŁYM kraju, nie tylko w strefach; rejestry i spis nie dotyczą zakładów utrzymujących świnie wyłącznie na mięso
+  na użytek własny (§ 1 ust. 4)
 
 ⭐⭐ DWA RÓWNOLEGŁE SYSTEMY KLASYFIKACJI — NIE MYLIĆ:
 

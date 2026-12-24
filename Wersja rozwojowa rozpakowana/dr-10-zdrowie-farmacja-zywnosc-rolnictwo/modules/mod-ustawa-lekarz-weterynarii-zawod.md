@@ -123,7 +123,8 @@ Powiązane (kontekst — patrz mod-ustawa-inspekcja-weterynaryjna dla treści):
 
 ```
 Uchwała izby (przyznanie/odmowa/zawieszenie/pozbawienie prawa wykonywania
-zawodu, tytuł specjalisty) lub orzeczenie sądu lekarsko-weterynaryjnego
+zawodu) lub uchwała Komisji do spraw Specjalizacji Lekarzy Weterynarii, nie izby
+(tytuł specjalisty — art. 3b ust. 1 pkt 5) lub orzeczenie sądu lekarsko-weterynaryjnego
 (odpowiedzialność zawodowa) lub spór z klientem (błąd weterynaryjny)
   ↓
 Kwalifikacja: postępowanie korporacyjne (izba) / sądownictwo
@@ -136,7 +137,8 @@ Właściwy organ: okręgowa izba / Krajowa Rada Lekarsko-Weterynaryjna /
   ↓
 Środek: odwołanie korporacyjne / odwołanie w sądownictwie
   lekarsko-weterynaryjnym / od prawomocnego orzeczenia Krajowego Sądu
-  Lekarsko-Weterynaryjnego kasacja do SN w 2 miesiące od doręczenia (art. 46b) /
+  Lekarsko-Weterynaryjnego kasacja do SN w 2 miesiące od doręczenia (art. 46b), za pośrednictwem
+  tego sądu (art. 46d), sporządzona i podpisana przez adwokata albo radcę prawnego (art. 46e ust. 2) /
   skarga WSA / pozew cywilny
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md

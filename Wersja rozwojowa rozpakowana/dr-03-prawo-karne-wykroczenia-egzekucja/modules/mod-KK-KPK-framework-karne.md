@@ -44,7 +44,9 @@ kuratora, zakaz prowadzenia pojazdów, przestępstwa przeciwko mieniu, zdrowiu.
    | Występek zagrożony >5 lat PW | **15 lat** |
    | Występek zagrożony >3 lat PW | 10 lat |
    | Pozostałe występki | 5 lat |
-   | Prywatnoskargowe (§2) | 1 rok od wiedzy / max 3 lata od czynu |
+   | Prywatnoskargowe (§2) | 1 rok od wiedzy o osobie sprawcy / max 3 lata od czynu |
+   | Wszczęcie postępowania w tym okresie (art. 102 §1) | +10 lat od końca okresu (przestępstwa z art. 101 §1), +5 lat w pozostałych wypadkach |
+   | Małoletni pokrzywdzony (art. 101 §4: m.in. rozdz. XXV, art. 156a, 191b) | nie wcześniej niż ukończenie przez niego 40. roku życia |
 
 ---
 
@@ -193,6 +195,7 @@ Art. 296 KK — NADUŻYCIE ZAUFANIA (MENEDŻERSKIE):
   → Zagrożenie: 3 mies.–5 lat (§ 1); w celu osiągnięcia korzyści majątkowej 6 mies.–8 lat (§ 2);
     szkoda w wielkich rozmiarach (> 1 000 000 zł) rok–10 lat (§ 3); > 5 / > 10 mln zł — art. 306b
   → Typ nieumyślny (art. 296 §4): do 3 lat
+  → Nie podlega karze, kto PRZED wszczęciem postępowania dobrowolnie naprawił w całości szkodę (§ 5)
   → Ściganie z urzędu; na wniosek TYLKO § 1a, gdy pokrzywdzonym nie jest Skarb Państwa (§ 4a:
     pokrzywdzony, wspólnik, akcjonariusz, udziałowiec, członek spółdzielni)
 

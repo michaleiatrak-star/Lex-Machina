@@ -91,7 +91,8 @@ seksualnych oraz przemocy na szkodę osoby wspólnie zamieszkującej (§2).
   UPOMNIENIU kuratora, chyba że przemawiają przeciw temu szczególne względy (§2a).
 - **FAKULTATYWNIE** — gdy skazany rażąco narusza porządek prawny (inny
   niż w §1) albo uchyla się od dozoru/obowiązków/naprawienia szkody
-  (art. 75 §2).
+  (art. 75 §2), albo rażąco naruszył porządek po wyroku, a przed jego uprawomocnieniem (§3).
+  W obu wypadkach sąd może SKRÓCIĆ karę, najwyżej o połowę (§3a) — złóż taki wniosek ewentualny.
 - Zarządzenie wykonania nie może nastąpić później niż w ciągu **roku**
   od zakończenia okresu próby (art. 75 §4).
 
@@ -115,6 +116,11 @@ START: Ile kary skazany faktycznie odbył?
    co najmniej 30 lat kary; ⛔ sprawdź w wyroku ZAKAZ warunkowego zwolnienia (art. 77 §3–4)
    — także surowsze progi wyznaczone przez sąd na podstawie art. 77 §2
 
+KILKA KAR odbywanych kolejno (art. 79) → progi z art. 78 §1 i 2 liczy się od SUMY kar; próg
+z §2 działa, gdy choć jedno przestępstwo popełniono w warunkach art. 64 lub 64a; niezależnie
+od progów zwolnienie jest możliwe po 25 latach (§2). Po ODWOŁANIU zwolnienia: ponowne
+najwcześniej po roku od osadzenia, przy dożywociu po 5 latach (art. 81)
+
 PRZESŁANKA MATERIALNA (art. 77 §1): pozytywna prognoza kryminologiczna
 — postawa, właściwości, warunki osobiste, okoliczności popełnienia
 przestępstwa oraz zachowanie po jego popełnieniu i w czasie odbywania
@@ -125,7 +131,9 @@ przestrzegał porządku prawnego.
 ⚠️ **Organ właściwy:** sąd penitencjarny (nie sąd, który wydał wyrok
 skazujący) — właściwość miejscowa wg miejsca odbywania kary. Wniosek
 może złożyć skazany, jego obrońca, dyrektor zakładu karnego, prokurator
-lub sądowy kurator zawodowy (art. 161 KKW).
+lub sądowy kurator zawodowy (art. 161 KKW). ⛔ Po odmowie ponownego wniosku
+skazanego lub obrońcy nie rozpoznaje się przed upływem 6 miesięcy od postanowienia,
+a gdy kara lub suma kar przekracza 5 lat — przed upływem roku (art. 161 §3–4 KKW).
 
 ### 2.2 — OKRES PRÓBY I ODWOŁANIE (art. 80-82 KK)
 
@@ -168,7 +176,7 @@ popełnienia przestępstwa podobnego. Art. 84a jest uchylony.
 | Instytucja | Przesłanka formalna | Organ | Okres próby |
 |---|---|---|---|
 | Zawieszenie wykonania kary poz. wolności | kara ≤1 rok + brak wcześniejszego skazania na PW w chwili czynu | sąd orzekający (w wyroku) | 1-3 lata; 2-5 dla młodocianego lub sprawcy przemocy wobec osoby wspólnie zamieszkującej |
-| Warunkowe zwolnienie — podstawowe | odbyto ≥1/2 kary | sąd penitencjarny | 2-5 lat |
+| Warunkowe zwolnienie — podstawowe | odbyto ≥1/2 kary; przy karze ≥25 lat: ≥15 lat | sąd penitencjarny | 2-5 lat; przy karze ≥25 lat: 10 lat |
 | Warunkowe zwolnienie — recydywa 64§1 | odbyto ≥2/3 kary | sąd penitencjarny | 2-5 lat |
 | Warunkowe zwolnienie — recydywa 64§2 lub 64a | odbyto ≥3/4 kary | sąd penitencjarny | 3-5 lat |
 | Warunkowe zwolnienie — dożywocie | odbyto ≥30 lat | sąd penitencjarny | dożywotni |

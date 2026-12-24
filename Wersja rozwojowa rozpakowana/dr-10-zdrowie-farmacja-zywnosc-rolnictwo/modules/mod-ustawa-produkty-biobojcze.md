@@ -23,7 +23,8 @@ Produkty biobojcze = produkty aktywne przeciwko organizmom szkodliwym:
 Wydaje: Prezes URPL (Urzad Rejestracji Produktow Leczniczych, Wyrobow Med. i Produktow Biobojczych)
         - organ wlasciwy wg art. 81 ust. 1 rozp. 528/2012 (art. 3 ustawy)
 Typy:   Pozwolenie krajowe (Prezes URPL), unijne (wniosek do ECHA, wydaje Komisja - art. 41, 44 ust. 5
-        rozp. 528/2012), wzajemne uznanie, handel rownolegly; krajowe pozwolenie na obrot dla substancji
+        rozp. 528/2012), wzajemne uznanie, uproszczone (tylko substancje z zal. I i dalsze warunki
+        art. 25; art. 25-27 rozp. 528/2012), handel rownolegly; krajowe pozwolenie na obrot dla substancji
         czynnych jeszcze niezatwierdzonych (art. 16-20 ustawy; 6 miesiecy od kompletnego wniosku)
 Warunek: substancja czynna w unijnym wykazie zatwierdzonych (art. 9 ust. 2 rozp. 528/2012) albo w zal. I
         (art. 19 ust. 1 lit. a); pozwolenie na okres do 10 lat (art. 17 ust. 4)
@@ -39,7 +40,10 @@ Fumigacja:    Produkty do fumigacji z substancjami z wykazu (art. 25 ust. 7 usta
               ochrony roslin) - sprzedaz i stosowanie tylko przez osoby po szkoleniu z art. 64
               ust. 1a pkt 3 tej ustawy, z zaswiadczeniem; sprzedawca: faktura z danymi nabywcy
               i ewidencja nabywcow przez 5 lat; ZAKAZ sprzedazy na odleglosc (art. 6a ust. 4);
-              naruszenie - grzywna do 30 000 zl (art. 45a) (brzmienie po 2025/1709)
+              naruszenie przez udostepniajacego - grzywna do 30 000 zl (art. 45a,
+              nie obejmuje samego stosowania) (brzmienie po 2025/1709); udostepnianie jakiegokolwiek
+              produktu bez pozwolenia lub od dostawcy spoza wykazu z art. 95 rozp. 528/2012 -
+              przestepstwo, do 2 lat pozbawienia wolnosci (art. 45)
               KOREKTA 2026-11-19: bylo "Deratyzacja - kwalifikacje (art. 3 ust. 3)"; art. 3 ma jeden
               ustep (organ wlasciwy), ustawa nie wprowadza odrebnych kwalifikacji do deratyzacji
 SDS:          Karta charakterystyki (Safety Data Sheet) - w odpowiednich przypadkach, wg

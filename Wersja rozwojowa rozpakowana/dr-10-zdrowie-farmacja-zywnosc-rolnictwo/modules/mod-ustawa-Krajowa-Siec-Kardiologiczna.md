@@ -15,7 +15,7 @@ source_policy: "RZĄD 1 only"
 ## 1. Struktura
 
 - KSK: podmioty lecznicze zakwalifikowane przez Prezesa NFZ na jeden z trzech poziomów zabezpieczenia opieki kardiologicznej (art. 3, 13); zakres świadczeń poziomów I–III (art. 7–9); elektrofizjologia i elektroterapia (art. 10, w życie po 36 miesiącach od wejścia w życie ustawy — art. 58); ośrodek koordynujący — Narodowy Instytut Kardiologii (art. 11, 23).
-- Kwalifikacja przez Prezesa NFZ przez ogłoszenie wykazu w BIP na 2 lata, pierwszy na 3 lata (art. 13 ust. 3–4, art. 47 ust. 3); warunki (art. 16). Brak kwalifikacji lub zły poziom: **protest do Prezesa NFZ w 14 dni od dnia, w którym wykaz stał się obowiązujący** → decyzja w 21 dni → odwołanie do ministra (art. 14). Wykreślenie — decyzją (art. 15, odwołanie do ministra); weryfikacja (art. 17); warunkowa kwalifikacja na wniosek (art. 18).
+- Kwalifikacja przez Prezesa NFZ przez ogłoszenie wykazu w BIP na 2 lata, pierwszy na 3 lata (art. 13 ust. 3–4, art. 47 ust. 3); warunki (art. 16). Brak kwalifikacji lub zły poziom: **protest do Prezesa NFZ w 14 dni od dnia, w którym wykaz stał się obowiązujący**, tylko elektronicznie, z podpisem kwalifikowanym, zaufanym albo osobistym (tak samo odwołanie — art. 14 ust. 2 i 4) → decyzja w 21 dni → odwołanie do ministra (art. 14). Wykreślenie — decyzją (art. 15, odwołanie do ministra); weryfikacja (art. 17); warunkowa kwalifikacja na wniosek (art. 18).
 - Koordynator opieki kardiologicznej informuje pacjenta i zapewnia ciągłość opieki (art. 6); obowiązek wyznaczenia na poziomach II i III (art. 4 ust. 3 pkt 1; w 6 miesięcy od ogłoszenia pierwszego wykazu — art. 46).
 
 ## 2. Jakość i finansowanie

@@ -54,7 +54,8 @@ POZIOMY ODPŁATNOŚCI PACJENTA:
   → bezpłatny (0 zł) — leki z art. 14 ust. 1 pkt 1 URef; ponadto z odrębnych części wykazu: osoby po ukończeniu
     65. roku życia i do ukończenia 18. roku życia (art. 43a USOZ), kobiety w ciąży i połogu (art. 43b USOZ —
     recepta z miesięcznym terminem realizacji); lek spoza tych części wykazu jest odpłatny
-  → ryczałtowy (✅ POTWIERDZONE 2026-07-30: 3,20 zł — STAŁA kwota
+  → ryczałtowy (✅ POTWIERDZONE 2026-07-30: 3,20 zł za opakowanie do 30 DDD, przy większym
+    proporcjonalnie więcej — art. 6 ust. 3; STAŁA kwota
     ustawowa, art. 6 ust. 6 ustawy o refundacji leków, NIE
     zmienia się z waloryzacją minimalnego wynagrodzenia jak niektóre
     inne opłaty farmaceutyczne — potwierdzone w 8+ zgodnych źródłach,
@@ -136,7 +137,7 @@ WIF (I instancja) → odwołanie do GIF (II instancja)
 GIF (II instancja) → skarga do WSA w Warszawie
   → termin: 30 dni od doręczenia decyzji GIF
 
-GIF (I instancja, art. 115 ust. 1 pkt 8–9 — wytwarzanie, hurtownie, reklama leków, kary z art. 127–127cc)
+GIF (I instancja, art. 115 ust. 1 pkt 8–9 — wytwarzanie, hurtownie, reklama leków, kary z art. 127–127cc, bez art. 127cb ust. 4)
   → wniosek o ponowne rozpatrzenie do GIF w 14 dni (art. 127 § 3 KPA) albo od razu skarga do WSA
 
 WSA → skarga kasacyjna do NSA
@@ -146,7 +147,7 @@ Wykonanie decyzji:
   → odwołanie wniesione w terminie WSTRZYMUJE wykonanie z mocy prawa (art. 130 § 2 KPA) — apteka działa dalej;
     wyjątek: rygor natychmiastowej wykonalności (§ 3), wtedy wniosek do GIF o wstrzymanie (art. 135 KPA)
   → skarga do WSA NIE wstrzymuje wykonania; wniosek o wstrzymanie do organu lub sądu (art. 61 § 2–3 PPSA)
-  → ⛔ sąd NIE może wstrzymać cofnięcia zezwolenia za naruszenie art. 86a ani za uporczywe niezaspokajanie
+  → ⛔ sąd NIE może wstrzymać cofnięcia zezwolenia (apteki; hurtowni — art. 81 ust. 1 pkt 2 i ust. 2 pkt 4a) za naruszenie art. 86a ani za uporczywe niezaspokajanie
     potrzeb ludności, ani kar z art. 127b ust. 1 (art. 108 ust. 4a, 127b ust. 4 PF)
 ```
 
@@ -202,9 +203,11 @@ Podstawy kar (kwoty sprawdź w aktualnym t.j.):
     odrębnie za każdą aptekę; tyle samo za niewykonanie nakazu (art. 129b w brzmieniu od 3.12.2026)
   → reklama aptek nie jest już zakazana co do zasady: zakazane są formy z art. 94a ust. 1a–1b (m.in. korzyść za
     zakup, reklama porównawcza, kierowana do osób poniżej 18 lat, wizerunek medyka lub osoby znanej);
-    niezakończone sprawy z dawnego zakazu umarza się (Dz.U. 2026 poz. 1518 art. 2)
+    niezakończone sprawy z dawnego zakazu umarza się (Dz.U. 2026 poz. 1518 art. 2 ust. 1); wyjątek: reklama
+    placówek obrotu pozaaptecznego dotycząca produktów leczniczych — dalej wg dawnych przepisów (ust. 2)
 
-Organ nakładający: GIF (art. 127, 127b–127cc — art. 127d ust. 1); WIF (reklama aptek — art. 129b, przejęcie
+Organ nakładający: GIF (art. 127, 127b–127ca, 127cb ust. 1–3, 127cc — art. 127d ust. 1); WIF (apteka bez
+  weryfikacji zabezpieczeń leku — art. 127cb ust. 4; reklama aptek — art. 129b; przejęcie
   kontroli nad apteką — art. 127cd: 50 000–5 000 000 zł)
 Od decyzji WIF: odwołanie do GIF; od decyzji GIF: wniosek o ponowne rozpatrzenie albo skarga do WSA
 ```
