@@ -110,7 +110,7 @@ Szara lista (art. 385³ KC): katalog postanowień domniemanych jako abuzywne
 
 Decyzja Prezesa UOKiK o uznaniu postanowienia wzorca za niedozwolone (art. 23a–23b UOKiK) działa wobec
 przedsiębiorcy, którego dotyczy, i jego konsumentów (art. 23d).
-Rejestr klauzul niedozwolonych (dawne wyroki SOKiK; materiał porównawczy, nie wiąże wobec innych firm):
+Dawny rejestr klauzul (wyroki SOKiK; od 18.04.2026 tylko materiał historyczny (art. 9 i 12 ustawy Dz.U. 2015 poz. 1634), nie wiąże wobec innych firm):
   → https://rejestr.uokik.gov.pl
 ```
 
@@ -193,7 +193,7 @@ Decyzja UOKiK:
 ## 10. ORZECZNICTWO
 
 ```
-web_search: "klauzula abuzywna rejestr UOKiK decyzja rejestr.uokik.gov.pl"
+web_search: "klauzula abuzywna decyzja Prezesa UOKiK uokik.gov.pl"
 web_search: "nieuczciwa praktyka rynkowa dark pattern UOKiK decyzja 2025 2026"
 web_search: "Omnibus cena referencyjna 30 dni art. 4 ust. 2 ustawa o informowaniu o cenach towarów i usług"
 web_search: "DSA platforma cyfrowa obowiązki Polska 2025 2026"
@@ -232,6 +232,6 @@ web_search: "DSA platforma cyfrowa obowiązki Polska 2025 2026"
 
 - Ustawa o ochronie konkurencji: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001714
 - Ustawa o prawach konsumenta: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001244
-- Rejestr klauzul UOKiK: https://rejestr.uokik.gov.pl
+- Dawny rejestr klauzul (historyczny od 18.04.2026): https://rejestr.uokik.gov.pl
 - UOKiK (decyzje): https://uokik.gov.pl/decyzje.php
 - ECK Polska (spory transgraniczne): https://konsument.gov.pl

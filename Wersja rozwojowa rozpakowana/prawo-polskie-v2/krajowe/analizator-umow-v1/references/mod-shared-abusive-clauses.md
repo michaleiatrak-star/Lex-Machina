@@ -341,7 +341,8 @@ TRIGGERY AUTOMATYCZNE (skanuj zawsze gdy wykryto):
   "wyłączny dostawca danych" → AB.7 (Data Act art. 4–5)
 
 WERYFIKACJA ONLINE — OBOWIĄZKOWA PRZY KAŻDYM WYNIKU:
-  → rejestr.uokik.gov.pl: szukaj fraz klauzuli (zakaz cytowania numeru z pamięci)
+  → uokik.gov.pl: decyzje Prezesa UOKiK o tej lub podobnej klauzuli (art. 23a–23d ustawy o ochronie konkurencji i konsumentów)
+  → rejestr.uokik.gov.pl: pomocniczo, jako analogia (materiał historyczny; zakaz cytowania numeru z pamięci)
   → eur-lex.europa.eu: weryfikuj przywołany artykuł dyrektywy
   → curia.europa.eu: weryfikuj sygnatury TSUE przed powołaniem
   → sn.pl + orzeczenia.ms.gov.pl: weryfikuj krajowe orzeczenia
@@ -353,7 +354,7 @@ WERYFIKACJA ONLINE — OBOWIĄZKOWA PRZY KAŻDYM WYNIKU:
 
 ```
 isap.sejm.gov.pl → KC → art. 385¹–385³ + ustawa o prawach konsumenta
-rejestr.uokik.gov.pl       → rejestr klauzul niedozwolonych (PL)
+rejestr.uokik.gov.pl       → dawny rejestr klauzul niedozwolonych (PL) — od 18.04.2026 tylko historyczny
 uokik.gov.pl/decyzje       → decyzje administracyjne UOKiK
 eur-lex.europa.eu          → dyrektywy 93/13, 2019/770, 2019/771, 2019/2161, 2022/2065, 2022/1925, 2023/2854
 curia.europa.eu            → orzeczenia TSUE (weryfikuj sygnatury)
@@ -370,4 +371,4 @@ web_search wygeneruj:
 
 *prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md · Analizator Umów v1 · Wczytaj: view prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md*
 *Podstawy: KC art. 385¹–385³ (isap) · 93/13/EWG · Omnibus 2019/2161 · DSA 2022/2065 · DMA 2022/1925 · Data Act 2023/2854 · Dir. 2019/770*
-*Weryfikuj zawsze przed użyciem: rejestr.uokik.gov.pl · eur-lex.europa.eu · curia.europa.eu*
+*Weryfikuj zawsze przed użyciem: ELI (RZĄD 1) · uokik.gov.pl (decyzje) · eur-lex.europa.eu · curia.europa.eu*

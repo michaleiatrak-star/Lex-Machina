@@ -2,7 +2,7 @@ e089bbda971fc3c008be93f36d91adc4336262db1220e358d0d56ea5699d008d  ./JURYSDYKCJA.
 6253be0043954c57e488b901bca7bd6d99380d324a38610baa0db18b6d0f37a4  ./NOTICE
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 1c9fd2a7ba665f3b15df02260794ac74d66de3cd062c410b48ad8f14dd834e61  ./ROUTING-MAP.md
-510ccb297033882164c2306b36e87f5d22f43884668b9fc9fe4c50d02036ea35  ./SKILL.md
+e1119e23c23f265cc151419f3682e1f1469d654994187922b4832fc3a0ab48dc  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 65e9667edbb853f41a50a7d5b9bd0148f8495f3c27811abdc1ba629ea0070a73  ./krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md
@@ -15,10 +15,10 @@ b1cb9bb93a07df8ea374b745c11bf242a6b750b478134e9f19122da441300a58  ./krajowe/anal
 64d061a3ee772ec6c977e2640b6882d95c3edd1f39ed01d745f5e59d11e55b0b  ./krajowe/analizator-umow-v1/references/mod-J4-finansowanie.md
 0424593d51798dfe668ab03eebc7ddc1e200bdc499e3322d126c9014148d77b6  ./krajowe/analizator-umow-v1/references/mod-J5-umowy-wykonawcze.md
 3eb002e961e1477d10f9fd721d3614c8e97d1b5ed9946ef954f72c71dd6c0140  ./krajowe/analizator-umow-v1/references/mod-J7-pzp.md
-efc6cc1e3ec5548e90568dccd3305306ee787bf8f076476fc22b6418d626012b  ./krajowe/analizator-umow-v1/references/mod-J8-b2c.md
+2b0ec7e00aa2e8b1d380334fea9c7aeaab79263f50bb642fcc6df261055007e1  ./krajowe/analizator-umow-v1/references/mod-J8-b2c.md
 ec60a236d40d571d3979f944b5ff782a2329c14f8df69c8a136e2b66f6e104fa  ./krajowe/analizator-umow-v1/references/mod-J9a-kod-ai.md
 b6d520518cf6324b53811dc34cf05cd61a3216da9f3c1822f68c515b4eac1758  ./krajowe/analizator-umow-v1/references/mod-MA-transakcje.md
-50d391d0befe6498b70d51cecc03e05254919410836f6a8fb2321b19e7fd0926  ./krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md
+fb8c1c4ebf1b599b0e87384547af908fe2d89c30b6c9e8321bfe0e7b5f622fe6  ./krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md
 f3d81a15b07b55c92b1972e7521e3b408e484ff43ee35bbc18b3e9c69ef82c4e  ./krajowe/analizator-umow-v1/references/mod-shared-fm-hardship.md
 1707a9370bcc56723073ce3dc64cf580c01560eacebe3588cf3a7830b593427f  ./krajowe/analizator-umow-v1/references/mod-shared-orzecznictwo-umow.md
 b255651bbefefe9eb1aac84c18e600f568ca22c5ade3987d4a17b8cade0ee1b0  ./krajowe/analizator-umow-v1/references/mod-shared-rodo.md
@@ -50,7 +50,7 @@ c75c50c4292a5f1e1ae40a27d6422d378e4218bec3876548a99e93b91289b583  ./krajowe/shar
 a28de5f241597822bdb14f9b6e035a59585e77df4945bf0c871361397a34d996  ./krajowe/shared/PREKLUZJA-DOWODOWA.md
 6cfb0ca8d596650e1e3c83d03c18a833ec4cba76730b61da4cd39eef5ffff827  ./krajowe/shared/PROJEKTY-W-TOKU.md
 2d9e50107e44075cfc2620bfa7bccc631245452ca76921b6f756059daf1e4dc9  ./krajowe/shared/PRZESLUCHANIE-SWIADKOW-KPC.md
-8c68169cb84340249a0bc72a34804350eb40bce445526c303bc58d8c6c47fab3  ./krajowe/shared/REJESTR-ZMIAN-W-CZASIE.md
+5399b636dbe0b72642ff354984082d6e5324ad1dc5a118f8bc265200e54da8bd  ./krajowe/shared/REJESTR-ZMIAN-W-CZASIE.md
 bf0b9bcb50353ef6f6904ad377a9d1117c50dcc5f6bc3f783c982da297ae87eb  ./krajowe/shared/RYZYKO-DEZAKTUALIZACJI.md
 38905a8a3a173f885c846d1ad1f3ec16527b88f048701b1bbf43c37be8e5757f  ./krajowe/shared/SAMORZADY-ZAWODOWE-DOKUMENTY.md
 c6ea6ab51e0c7e076cc451896371345aa9e0e6f98a17b91067c8a10f447e1af0  ./krajowe/shared/STALKING-NEKANIE.md

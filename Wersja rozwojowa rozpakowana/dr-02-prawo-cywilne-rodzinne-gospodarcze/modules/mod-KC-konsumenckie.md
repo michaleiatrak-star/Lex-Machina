@@ -48,8 +48,8 @@ Szara lista (art. 385³ KC):
   → Katalog postanowień uważanych za abuzywne „w razie wątpliwości” (reguła interpretacyjna, nie zakaz bezwzględny)
   → Weryfikuj aktualny art. 385³ KC w ELI (RZĄD 1) — lista może być rozszerzana
 
-Rejestr klauzul niedozwolonych UOKiK:
-  → https://rejestr.uokik.gov.pl
+Decyzje Prezesa UOKiK o klauzulach (art. 23a–23d ustawy o ochronie konkurencji i konsumentów): https://uokik.gov.pl
+Dawny rejestr klauzul (https://rejestr.uokik.gov.pl): od 18.04.2026 tylko materiał historyczny (art. 9 i 12 ustawy Dz.U. 2015 poz. 1634)
 ```
 
 ---
@@ -116,7 +116,7 @@ JDG NA PRAWACH KONSUMENTA (np. używane auto kupione przez przedsiębiorcę do c
 web_search: "klauzule abuzywne art 385 KC orzecznictwo SN TSUE 2025 2026"
 web_search: "prawo odstąpienia umowa odległość 14 dni ustawa prawa konsumenta isap 2026 poz. 1244"
 web_search: "rękojmia niezgodność towaru konsument 2023 nowe przepisy orzecznictwo"
-web_search: "rejestr klauzul niedozwolonych UOKiK rejestr.uokik.gov.pl"
+web_search: "decyzja Prezesa UOKiK klauzula niedozwolona [branża] uokik.gov.pl"
 ```
 
 ---
@@ -137,7 +137,7 @@ web_search: "rejestr klauzul niedozwolonych UOKiK rejestr.uokik.gov.pl"
 - KC: https://eli.gov.pl/eli/DU/2026/795/ogl
 - Ustawa o prawach konsumenta: https://eli.gov.pl/eli/DU/2026/1244/ogl
 - Ustawa o kredycie konsumenckim: https://eli.gov.pl/eli/DU/2025/1362/ogl
-- Rejestr klauzul UOKiK: https://rejestr.uokik.gov.pl
+- Dawny rejestr klauzul (historyczny od 18.04.2026): https://rejestr.uokik.gov.pl
 
 ---
 

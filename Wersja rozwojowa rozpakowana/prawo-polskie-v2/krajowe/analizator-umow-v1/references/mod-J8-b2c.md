@@ -12,7 +12,8 @@
 > ⛔ HARD GATE — przed podaniem art. ustawy o prawach konsumenta (PK), KC, terminów weryfikuj:
 > isap.sejm.gov.pl → ustawa z 30.05.2014 r. o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)
 > isap.sejm.gov.pl → KC → art. 22¹ (definicja konsumenta), art. 385¹–385³ (klauzule abuzywne)
-> rejestr.uokik.gov.pl → numer wpisu dla każdej klauzuli niedozwolonej (zakaz cytowania z pamięci)
+> rejestr.uokik.gov.pl → od 18.04.2026 tylko materiał historyczny (art. 9 i 12 ustawy Dz.U. 2015 poz. 1634);
+>   pomocniczo jako analogia, numer wpisu tylko odczytany (zakaz cytowania z pamięci)
 > orzeczenia.ms.gov.pl → XVII AmC (SOKiK) — orzecznictwo abuzywne
 > uokik.gov.pl → decyzje Prezesa UOKiK (od 17.04.2016 — nowy tryb administracyjny)
 > eur-lex.europa.eu → Dyrektywa 93/13/EWG, Dyrektywa 2019/771 (towarowa), 2019/770 (cyfrowa)
@@ -227,9 +228,11 @@ Najczęściej identyfikowane w umowach:
   pkt 22 — obowiązek wykonania przez konsumenta mimo niewykonania przez kontrahenta
 
 PROCEDURA WERYFIKACJI:
-  KROK 1: rejestr.uokik.gov.pl → wyszukaj frazę z klauzuli → numer wpisu
-  KROK 2: orzeczenia.ms.gov.pl → XVII AmC SOKiK → treść wyroku
-  KROK 3: jeśli brak wpisu → art. 385¹ §1 KC + art. 385³ KC + uzasadnienie analogią
+  KROK 1: art. 385¹ §1 KC + art. 385³ KC → przesłanki abuzywności tej klauzuli (podstawa zawsze)
+  KROK 2: uokik.gov.pl → decyzja Prezesa UOKiK (art. 23a–23d ustawy o ochronie konkurencji i konsumentów);
+          wiąże wobec przedsiębiorcy, którego dotyczy
+  KROK 3: rejestr.uokik.gov.pl i wyroki XVII AmC SOKiK (orzeczenia.ms.gov.pl) → analogia; rejestr
+          od 18.04.2026 tylko materiał historyczny (art. 9 i 12 ustawy Dz.U. 2015 poz. 1634)
   ⛔ ZAKAZ podawania numeru wpisu z pamięci
 ```
 
@@ -333,5 +336,5 @@ FORMAT OCENY KLAUZULI (B2C):
 *Moduł J8 — Umowy Konsumenckie (B2C)*
 *Podstawa: ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), KC art. 22¹, 385¹–385³*
 *Dyrektywy UE: 93/13/EWG, 2019/771 (SGD — towarowa), 2019/770 (DCD — cyfrowa)*
-*Weryfikacja: ELI (RZĄD 1) · rejestr.uokik.gov.pl · orzeczenia.ms.gov.pl · uokik.gov.pl*
+*Weryfikacja: ELI (RZĄD 1) · uokik.gov.pl (decyzje) · orzeczenia.ms.gov.pl · rejestr.uokik.gov.pl (historyczny)*
 *Wersja: 1.0 (2026-06-03) — weryfikacja online przeprowadzona przy tworzeniu*

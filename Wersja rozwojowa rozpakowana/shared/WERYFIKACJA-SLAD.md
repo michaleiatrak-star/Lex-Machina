@@ -385,7 +385,8 @@ KROK W-2: Dla każdego elementu → wywołaj narzędzie:
       Kanał web_fetch: URL konstruowany na api.sejm.gov.pl jest odrzucany
       (PERMISSIONS_ERROR) → sekwencja dwukrokowa B-1/B-2 wg PRAWO-HARDGATE.md.
   Orzeczenie SN/SA → web_search: "[sygnatura]" + web_fetch: sn.pl lub orzeczenia.ms.gov.pl
-  Rejestr UOKiK → web_fetch: rejestr.uokik.gov.pl
+  Klauzula niedozwolona → decyzje Prezesa UOKiK (uokik.gov.pl); rejestr.uokik.gov.pl —
+      od 18.04.2026 tylko materiał historyczny (art. 9 i 12 ustawy Dz.U. 2015 poz. 1634)
 
 KROK W-3: Przypisz znacznik do każdego elementu:
   Narzędzie zwróciło wynik → ✅ [VER: URL, data]

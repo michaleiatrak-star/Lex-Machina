@@ -188,7 +188,7 @@ Parking na terenie galerii, osiedla, centrum handlowego = NIE podlega UDP
   → Zasady określone w regulaminie parkingu (tabela/tablice)
   → Spór: droga cywilna (sąd powszechny) lub ADR
   → KLAUZULE ABUZYWNE: jeśli stawka kary nieproporcjonalna (art. 385¹ KC)
-  → Rejestr klauzul niedozwolonych: rejestr.uokik.gov.pl
+  → Dawny rejestr klauzul (rejestr.uokik.gov.pl): od 18.04.2026 tylko materiał historyczny (art. 9 i 12 ustawy Dz.U. 2015 poz. 1634)
   → Decyzje UOKiK ws. parkingów: uokik.gov.pl
 
 POPULARNE SCHEMATY PRYWATNYCH PARKINGOW:
