@@ -24,7 +24,9 @@ Katalog zwolnień jest szeroki i obejmuje trzy niezależne warstwy:
   ustalenie ojcostwa, **pracownik**, **osoba doznająca przemocy domowej**,
   ubezwłasnowolniony, renta z art. 444 § 2 / 446 § 2 KC, szkody górnicze),
 - **przedmiotowe** (art. 95 — „nie pobiera się opłat od…", niezależnie od tego,
-  kto wnosi; m.in. zażalenia i skargi **dotyczące samych kosztów**),
+  kto wnosi; m.in. zażalenia i skargi w sprawie **zwolnienia od kosztów**,
+  ustanowienia pełnomocnika oraz wysokości opłaty lub wydatków; zażalenie na
+  rozstrzygnięcie o kosztach procesu jest płatne),
 - **na wniosek** (art. 100–103 — w całości albo w części).
 
 ⛔⛔ **Art. 104a KSCU — warstwa czwarta, wyłączająca.** W **elektronicznym
@@ -98,9 +100,8 @@ Skarga kasacyjna: wg tabeli od pozwu (art. 18 ust. 2 KSCU); przy nieprzyjęciu
 Zarzuty od nakazu nakazowego: 3/4 opłaty; pozwany konsument — max 750 zł
   (art. 19 ust. 4 KSCU)
 Skarga na czynności komornika: 50 zł (art. 25 ust. 1 KSCU)
-Wniosek o wyłączenie sędziego: opłata podstawowa 30 zł, o ile przepis
-  szczególny nie stanowi inaczej (art. 14 ust. 1 i 3 KSCU) — ⛔ zweryfikuj
-  w treści przy sprawie
+Wniosek o wyłączenie sędziego: bez opłaty — KSCU nie przewiduje jej pobrania
+  (art. 3 ust. 1); zażalenie na oddalenie wniosku: 100 zł (art. 22 pkt 1 KSCU)
 Inne:
 ```
 
@@ -125,7 +126,9 @@ Stawka minimalna z rozporządzenia:
   radcowie: Dz.U. 2026 poz. 118 t.j. (obwieszczenie MS z 23.01.2026) ✅ VER RZĄD 1: 2026-09-12
   ⛔ par. 2, 3, 9, 10, 11 i 17 mają w obu aktach IDENTYCZNE brzmienie
      (porównane odczytem treści 2026-09-12, nie założone)
-  ⛔ kategoria sprawy bywa ważniejsza niż WPS: alimenty 240 zł, rozwód 720 zł,
+  ⛔ kategoria sprawy bywa ważniejsza niż WPS: alimenty 240 zł (gdy zwrot kosztów
+     obciąża zobowiązanego do alimentów — od wartości przedmiotu sprawy,
+     par. 4 ust. 4), rozwód 720 zł,
      ojcostwo 480 zł (par. 4); prawo pracy — 360 zł za przywrócenie do pracy,
      75 % stawki z par. 2 za wynagrodzenie (par. 9); sprawy karne — własne
      kwoty z par. 11, do których par. 10 NIE ma zastosowania
@@ -244,7 +247,8 @@ Oznacz jeżeli zachodzi:
 
 ```text
 Koszty sądowe w sprawie karnej (art. 616 KPK):
-  — koszty procesu (art. 618 KPK): opłaty, koszty doręczeń, biegłych, tłumaczy
+  — koszty procesu: opłaty i wydatki Skarbu Państwa (doręczenia, biegli,
+    tłumacze — art. 618 KPK) oraz uzasadnione wydatki stron (art. 616 KPK)
   — opłaty (ustawa z 23.06.1973 o opłatach w sprawach karnych, t.j.
     Dz.U. 2023 poz. 123): pozbawienie wolności 60/120/180/300/400/600/1000 zł
     wg progów art. 2 ust. 1 pkt 1-7; ograniczenie wolności — progi pkt 1-4
@@ -257,27 +261,38 @@ Koszty sądowe w sprawie karnej (art. 616 KPK):
   — postępowanie odwoławcze: art. 8-11 (m.in. 30 zł, gdy apelacja oskarżonego
     nie dotyczy winy ani kary zasadniczej — art. 11); brak opłaty przy apelacji
     wyłącznie oskarżyciela publicznego i przy nieuwzględnionej kasacji (art. 9)
+  — ⛔ KASACJA: strona dołącza dowód opłaty sądowej 450 zł (I instancja — sąd
+    rejonowy) albo 750 zł (sąd okręgowy) — art. 527 par. 1 KPK, rozp. MS
+    z 14.05.2003, Dz.U. 2003 nr 97 poz. 886; nie uiszcza jej prokurator ani przy
+    wnoszeniu osoba pozbawiona wolności (par. 2); zwrot przy uwzględnieniu choćby
+    w części albo cofnięciu (par. 4)
   — wnioski wykonawcze: odroczenie 80 zł, przerwa 60 zł, warunkowe
     przedterminowe zwolnienie 45 zł, zatarcie skazania 45 zł, wznowienie
     150 zł (art. 15 ust. 1)
   — opłata kancelaryjna: 6 zł za stronę (art. 19 ust. 1 tej ustawy)
     ⛔ w sprawach CYWILNYCH jest inaczej: 20 zł za 10 stron (art. 77 ust. 1 KSCU)
-  — oskarżyciel posiłkowy/prywatny: 60-240 zł przy uniewinnieniu albo
-    nieuwzględnieniu jego środka (art. 13); instytucje państwowe i społeczne
+  — oskarżyciel prywatny albo posiłkowy, który stał się wyłącznym oskarżycielem:
+    60-240 zł przy uniewinnieniu; każdy oskarżyciel posiłkowy lub prywatny:
+    60-240 zł przy nieuwzględnieniu jego środka odwoławczego (art. 13); instytucje państwowe i społeczne
     nie ponoszą opłat (art. 14)
   — zwolnienie: art. 17 odsyła ODPOWIEDNIO do przepisów o zwolnieniu od kosztów
     postępowania karnego (KPK), NIE do art. 96-103 KSCU
-  — przy skazaniu: obowiązek poniesienia kosztów przez skazanego (art. 627 KPK)
-  — przy uniewinnieniu: koszty na Skarb Państwa (art. 632 KPK)
+  — przy skazaniu: koszty od skazanego (oskarżenie publiczne art. 627 KPK,
+    prywatne art. 628 KPK)
+  — przy uniewinnieniu: oskarżenie publiczne — Skarb Państwa, prywatne —
+    oskarżyciel prywatny (art. 632 KPK), z wyjątkami z art. 632a
   — zryczałtowana równowartość wydatków przy oskarżeniu prywatnym (art. 621
     par. 1 KPK): ⛔ 1000 zł od 1.07.2025 (rozp. MS z 10.06.2025,
     Dz.U. 2025 poz. 770 par. 1), które UCHYLIŁO rozporządzenie z 2003 r.
     przewidujące 300 zł. Obowiązek powstały przed 1.07.2025 — kwota
     dotychczasowa (par. 2). Ryczałt nie obejmuje kosztów z art. 618 par. 1
     pkt 5 i 11
-  — kto ponosi koszty: skazanie — oskarżony (art. 627 KPK); uniewinnienie
+  — kto ponosi koszty: skazanie — oskarżony (art. 627 i 628 KPK); uniewinnienie
     lub umorzenie — oskarżyciel prywatny albo Skarb Państwa (art. 632);
-    wyjątki przy umorzeniu (art. 632a)
+    wyjątki obciążające oskarżonego (art. 632a): sąd MOŻE przy umorzeniu
+    (par. 1 i 3), a ORZEKA także przy uniewinnieniu, gdy skierował podejrzenie
+    na siebie, ukrywaniem się przyczynił się do przedawnienia albo umorzono
+    na podstawie art. 11 par. 1 (par. 2)
 ```
 
 ### Postępowanie administracyjne / sądowoadministracyjne
@@ -291,12 +306,20 @@ Wpis do WSA — rozp. RM z 16.12.2003, t.j. Dz.U. 2021 poz. 535 (art. 233 PPSA):
     decyzji, zażalenie na postanowienie WSA; 200 zł — akty i czynności co do
     uprawnień lub obowiązków; 300 zł — akty prawa miejscowego, inne akty
     organów JST, akty nadzoru
+  stały wg przedmiotu (par. 2 ust. 3, poza wpisem stosunkowym): budownictwo,
+    zagospodarowanie przestrzenne, podatki, cło — 500 zł; gospodarka wodna,
+    cudzoziemcy — 300 zł; nieruchomości, środowisko, rolnictwo — 200 zł;
+    ewidencja ludności, stan cywilny, obywatelstwo, kombatanci — 100 zł;
+    własność przemysłowa — 1000 zł; koncesje i zezwolenia 500-10 000 zł (ust. 2);
+    tryby nadzwyczajne (ust. 5) i sprawy niewymienione (ust. 6) — 200 zł
   ⛔ NIE ma tabeli ryczałtowej 200/500/1000/2000 zł — to była wartość bez
     podstawy, obalona 2026-09-12 odczytem treści
-Wpis od skargi kasacyjnej do NSA: [⛔ odczytaj par. 3 tego rozporządzenia]
+Wpis od skargi kasacyjnej do NSA i skargi o wznowienie: połowa wpisu od skargi
+  albo sprzeciwu, nie mniej niż 100 zł (par. 3 tego rozporządzenia)
 Prawo pomocy w PPSA (odpowiednik zwolnienia): art. 243-262 PPSA — ⛔ INNY
   reżim niż art. 100-103 KSCU, nie mieszać
-Wynagrodzenie pełnomocnika: par. 14 rozporządzeń o taksach — [odczytaj]
+Wynagrodzenie pełnomocnika w I instancji (par. 14 ust. 1 pkt 1 rozporządzeń
+  o taksach): należność pieniężna — stawka z par. 2; inna sprawa — 480 zł
 ```
 
 ### Postępowanie egzekucyjne
@@ -310,12 +333,16 @@ Opłata stosunkowa od wyegzekwowanego świadczenia: 10 % (art. 27 ust. 1);
 Widełki: nie niżej niż 150 zł, nie wyżej niż 50 000 zł (art. 25 ust. 1)
 Opłaty minimalne: 150 / 200 / 300 zł zależnie od sposobu zaspokojenia
   (art. 28 ust. 1-3)
-Umorzenie na wniosek wierzyciela: 5 % pozostałego świadczenia; obciąża
-  dłużnika przy spełnieniu w terminie miesiąca, po tym terminie 10 %
-  (art. 29 ust. 1); przed doręczeniem zawiadomienia — 100 zł (ust. 2);
+Umorzenie na wniosek wierzyciela albo z powodu jego bezczynności (art. 824
+  par. 1 pkt 4 KPC): 5 % pozostałego świadczenia OD WIERZYCIELA (art. 29 ust. 1;
+  nie dotyczy JST — ust. 6); dłużnika obciąża, gdy wierzyciel wykaże spełnienie
+  lub porozumienie w miesiąc od doręczenia zawiadomienia, a po tym terminie
+  dłużnik płaci 10 %; świadczenia powtarzające się (np. alimenty) — 5 % od
+  DŁUŻNIKA (ust. 3); wniosek przed doręczeniem zawiadomienia — 100 zł (ust. 2);
   umorzenie z innych przyczyn — 150 zł od wierzyciela (ust. 4), z katalogiem
-  zwolnień z ust. 5 (m.in. roszczenia pracownicze, JST) pod warunkiem
-  wszczęcia w 2 lata od powstania tytułu
+  zwolnień z ust. 5: osoby fizyczne z roszczeniami pracowniczymi lub
+  odszkodowawczymi, JST, a także wierzyciele spoza sektora finansowego
+  i finansowi pierwotni — tylko ci z warunkiem wszczęcia w 2 lata od tytułu
 ⛔ Oczywiście niecelowe wszczęcie albo wskazanie osoby niebędącej dłużnikiem:
   10 % OD WIERZYCIELA (art. 30) — pozycja ryzyka, nie koszt planowany
 Eksmisja: 1500 zł (lokal mieszkalny dłużnika) / 2000 zł (inny) + 1000 zł

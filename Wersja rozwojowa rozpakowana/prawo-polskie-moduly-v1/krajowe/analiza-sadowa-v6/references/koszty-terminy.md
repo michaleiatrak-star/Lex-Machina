@@ -30,6 +30,7 @@
 |----------|--------|--------|----------|----------------------|
 | ⛔ Zarzuty od nakazu w post. **NAKAZOWYM**, doręczenie na terytorium UE (w tym w Polsce) | **MIESIĄC** | ZAWITY | **art. 480² § 2 pkt 3 KPC** | Nakaz ma skutki prawomocnego wyroku (art. 480² § 4 KPC) |
 | Sprzeciw od nakazu **upominawczego**, doręczenie w kraju | **2 tygodnie** | ZAWITY | art. 480² § 2 pkt 1 KPC | jw. |
+| Sprzeciw od nakazu **upominawczego**, doręczenie poza krajem na terytorium UE | **miesiąc** | ZAWITY | art. 480² § 2 pkt 2 KPC | jw. |
 | Zaskarżenie nakazu — doręczenie poza terytorium UE | **3 miesiące** | ZAWITY | art. 480² § 2 pkt 4 KPC | jw. |
 | Skarga na czynności komornika | **7 dni** | ZAWITY | art. 767 §4 KPC | Niedopuszczalna |
 | Skarga kasacyjna (cywilna) | **2 miesiące** | ZAWITY | art. 398⁵ §1 KPC | Niedopuszczalna |
@@ -39,14 +40,14 @@
 | Czynność | Termin | Rodzaj | Podstawa |
 |----------|--------|--------|----------|
 | Zażalenie | **7 dni** | ZAWITY | art. 460 KPK |
-| Kasacja | **30 dni** od doręczenia orzeczenia | ZAWITY | art. 524 §1 KPK |
+| Kasacja | **30 dni** od doręczenia orzeczenia z uzasadnieniem; wniosek o to doręczenie w terminie zawitym **7 dni** od ogłoszenia (gdy ustawa przewiduje doręczenie orzeczenia — od doręczenia) | ZAWITY | art. 524 §1 KPK |
 | Wniosek o wznowienie | Bez terminu; z urzędu na niekorzyść oskarżonego — do roku od uprawomocnienia | — | art. 542 KPK (§ 5) |
 
 ### KPW — pozycje uzupełniające
 
 | Czynność | Termin | Rodzaj | Podstawa |
 |----------|--------|--------|----------|
-| Sprzeciw od wyroku nakazowego | **7 dni** | ZAWITY | art. 506 §1 KPK w zw. z KPW |
+| Sprzeciw od wyroku nakazowego | **7 dni** | ZAWITY | art. 506 § 1 KPK w zw. z art. 94 § 1 KPW |
 
 ### KPA / PPSA — pozycje uzupełniające
 
@@ -62,7 +63,7 @@
 | Żądanie przywrócenia / odszkodowania (rozwiązanie bez wypowiedzenia) | **21 dni** | ZAWITY | art. 264 §2 KP | ⚠ ROSZCZENIE WYGASA |
 | Odwołanie od wypowiedzenia umowy na czas określony | **21 dni** | ZAWITY | art. 264 §1 KP | |
 
-> **⚠ UWAGA:** Terminy zawite w prawie pracy są bezwzględne — sąd może je przywrócić tylko wyjątkowo (art. 265 KP), gdy strona nie ponosi winy za przekroczenie.
+> **⚠ UWAGA:** Terminy zawite w prawie pracy są bezwzględne — na wniosek pracownika złożony w 7 dni od ustania przyczyny sąd pracy przywraca termin, gdy uchybienie nastąpiło bez jego winy (art. 265 KP) — przy braku winy to obowiązek sądu, nie uznanie.
 
 > **⚠ ODPOWIEDŹ NA POZEW:** termin sądowy wyznaczany przez przewodniczącego, nie krótszy niż
 > dwa tygodnie (art. 205¹ § 1 KPC); odpowiedź złożona z uchybieniem terminu podlega ZWROTOWI
@@ -115,7 +116,7 @@ szczególny z art. 13a–13f.
 | pracodawca — apelacja, zażalenie, skarga kasacyjna, skarga o stwierdzenie niezgodności z prawem | opłata podstawowa **30 zł** | art. 35 ust. 1 zd. 1 w zw. z art. 14 ust. 3 KSCU |
 | WPS ponad 50 000 zł — **apelacja** pracownika i pracodawcy | wg art. 13, od **nadwyżki** ponad 50 000 zł | art. 35 ust. 1 zd. 2 KSCU |
 | ubezpieczenia społeczne — apelacja, zażalenie, skarga kasacyjna | opłata podstawowa 30 zł | art. 36 ust. 1 KSCU |
-| odwołanie do sądu pracy i ubezpieczeń społecznych | brak | art. 36 ust. 2 KSCU |
+| odwołanie do sądu pracy i ubezpieczeń społecznych | brak; wyjątek od 8.07.2026: odwołanie od decyzji w sprawie interpretacji indywidualnej PIP (art. 14b ust. 8 ustawy o PIP), apelacja i skarga w takiej sprawie — **200 zł** | art. 36 ust. 2 i art. 36a KSCU |
 
 ⛔ **Obalone 2026-09-12:** „5 % WPS, nie mniej niż 30 zł i nie więcej niż 1 000 zł
 (art. 13 ust. 1 KSCU)" — taka norma **nie występuje** w obowiązującym tekście.
@@ -162,7 +163,14 @@ Wpis stały (§ 2 ust. 1): 100 zł — skargi na postanowienia, na bezczynność
 sprzeciw od decyzji, zażalenie na postanowienie WSA; 200 zł — akty i czynności
 dotyczące uprawnień lub obowiązków; 300 zł — akty prawa miejscowego, inne akty
 organów JST, akty nadzoru. § 2 ust. 2: 500–10 000 zł w sprawach koncesji
-i zezwoleń, zależnie od branży.
+i zezwoleń, zależnie od branży. § 2 ust. 3 (skargi nieobjęte wpisem stosunkowym,
+wg przedmiotu): budownictwo i zagospodarowanie przestrzenne 500 zł; zobowiązania
+podatkowe i prawo celne 500 zł; gospodarka wodna 300 zł; cudzoziemcy, paszporty
+i wizy 300 zł; nieruchomości, środowisko, rolnictwo 200 zł; ewidencja ludności,
+stan cywilny, obywatelstwo, kombatanci 100 zł; własność przemysłowa 1000 zł.
+Tryby nadzwyczajne (wznowienie, nieważność, uchylenie lub zmiana, wygaśnięcie)
+200 zł bez względu na przedmiot (ust. 5); sprawy niewymienione 200 zł (ust. 6).
+Skarga kasacyjna: połowa wpisu od skargi, nie mniej niż 100 zł (§ 3).
 
 ⛔ **Obalone 2026-09-12:** tabela „do 10 000 → 200 zł; 10–50 tys. → 500 zł;
 50–100 tys. → 1 000 zł; powyżej 100 tys. → 2 000 zł" **nie odpowiada żadnej
@@ -197,7 +205,8 @@ zaskarżonego aktu**, nie od wartości.
 2 000 000 zł — 15 000 zł" i **gubiła próg 5 000 000 zł oraz stawkę 25 000 zł**.
 
 ⚠️ **§ 3:** postępowanie upominawcze, EPU, nakazowe i europejskie nakazowe mają
-**własną, niższą tabelę** — nie stosować § 2.
+**własną, niższą tabelę** — nie stosować § 2, chyba że skutecznie wniesiono
+sprzeciw lub zarzuty: wtedy opłatę ustala się na zasadach ogólnych (§ 3 ust. 2).
 
 ### Mnożniki instancyjne — § 10
 
@@ -240,7 +249,7 @@ i 240 zł to **podłogi kwotowe** z § 10, nie stawki.
 
 ⛔ **Obalone 2026-09-12:** „sprawy karne — I instancja 840 zł, apelacja 420 zł".
 Apelacja karna to **840 zł** (SO) albo **1 200 zł** (SA); liczba 420 zł nie ma
-podstawy. Procenty instancyjne z § 10 ust. 1 **nie mają zastosowania** do spraw
+podstawy jako stawka za apelację. Procenty instancyjne z § 10 ust. 1 **nie mają zastosowania** do spraw
 z § 11.
 
 ⚠️ **§ 17:** rozprawa dłużej niż jeden dzień → **+20 % za każdy następny dzień**;
@@ -301,4 +310,4 @@ Koszty przeciwnika:   zastępstwo procesowe przeciwnika (stawka min.)
 - Przekroczenie z powodu nieznajomości prawa
 - Celowe opóźnienie działania
 
-> Przywrócenie terminu w sprawach pracowniczych (art. 265 KP): sąd może przywrócić termin na wniosek złożony w terminie 7 dni od ustania przyczyny uchybienia, jeżeli strona nie ponosi winy.
+> Przywrócenie terminu w sprawach pracowniczych (art. 265 KP): sąd przywraca termin na wniosek pracownika złożony w terminie 7 dni od ustania przyczyny uchybienia, jeżeli uchybienie nastąpiło bez jego winy; we wniosku trzeba uprawdopodobnić okoliczności.
