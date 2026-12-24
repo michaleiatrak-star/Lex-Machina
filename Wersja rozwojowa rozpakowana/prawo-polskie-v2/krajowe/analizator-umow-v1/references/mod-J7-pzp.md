@@ -8,7 +8,8 @@
 > ⛔ HARD GATE — przed podaniem art. PZP weryfikuj w ELI (RZĄD 1).
 > isap.sejm.gov.pl → Prawo zamówień publicznych z 11.09.2019 → tekst ujednolicony Kancelarii Sejmu.
 > Nie opieraj się na samej metryce „t.j.” bez sprawdzenia tekstu ujednoliconego, bo ISAP może zawierać późniejsze zmiany w wersji ujednoliconej.
-> Dla stanu na 03.06.2026 weryfikacja bazowa: PZP — tekst ujednolicony Kancelarii Sejmu, oprac. 2026-05-27.
+> Weryfikacja bazowa: PZP t.j. Dz.U. 2026 poz. 793; zm. po t.j.: 2026/1347 od 1.12.2026 (art. 214, 364)
+> i 2026/1542 od 1.01.2027 (art. 11 ust. 5 pkt 9) — nie dotyczą przepisów tego modułu.
 > Oficjalny portal UZP: uzp.gov.pl · KIO: uzp.gov.pl/kio
 
 ---
@@ -19,7 +20,7 @@
 KLUCZOWE AKTY (weryfikuj aktualne teksty):
   ustawa z 11.09.2019 Prawo zamówień publicznych (PZP)
   Tekst ujednolicony Kancelarii Sejmu — weryfikuj: ELI (RZĄD 1).
-  Dla stanu na 03.06.2026: plik ujednolicony PZP oprac. 2026-05-27.
+  Aktualny t.j.: Dz.U. 2026 poz. 793 ze zm.
   → ZAWSZE sprawdź metrykę aktu i tekst ujednolicony; nie kopiuj nieaktualnych list nowelizacji.
   → Pomocniczo: uzp.gov.pl → „Prawo zamówień publicznych" → aktualna wersja/komunikaty.
   
@@ -99,7 +100,8 @@ UWAGA ART. 439 PZP (roboty budowlane, dostawy i usługi, umowy >6 miesięcy):
   Obowiązkowa klauzula waloryzacji w przypadku zmian cen materiałów i kosztów.
   Klauzula musi zawierać:
   □ Poziom zmiany uprawniający do waloryzacji (próg)
-  □ Termin od kiedy stosuje się zmianę
+  □ Termin od kiedy stosuje się zmianę (umowa zawarta po 180 dniach od upływu terminu składania ofert —
+    co najmniej od dnia otwarcia ofert, ust. 3) i okresy, w których może następować zmiana
   □ Wskaźnik GUS lub inny obiektywny miernik
   □ Maksymalną wartość zmiany wynagrodzenia dopuszczalną wskutek waloryzacji
   Weryfikuj wskaźniki: stat.gov.pl → GUS (wskaźnik CPI lub prod. budowlanej)
@@ -133,13 +135,16 @@ REKOMENDACJA:
 
 ```
 ZASADA: Zmiana umowy PZP wymaga podstawy prawnej z art. 455 PZP.
-  Bezprawna zmiana = obowiązek zwrotu dofinansowania UE, odpowiedzialność za naruszenie PZP.
+  Zmiana z naruszeniem art. 454–455 PODLEGA UNIEWAŻNIENIU, a stosuje się postanowienie sprzed zmiany (art. 458);
+  zamawiający może odstąpić od umowy w tej części (art. 456 ust. 1 pkt 2 lit. a i ust. 2), Prezes UZP może wystąpić
+  do sądu przez 4 lata (art. 459). Możliwe też korekty dofinansowania UE.
 
 DOPUSZCZALNE ZMIANY (art. 455 PZP — weryfikuj aktualne brzmienie):
   □ Zmiany przewidziane w SWZ i umowie (klauzule przeglądowe)
   □ Dodatkowe usługi/dostawy od dotychczasowego wykonawcy (max 50% wartości)
   □ Niemożliwe do przewidzenia okoliczności (siła wyższa, zmiana prawa)
-  □ Zmiana wykonawcy/podwykonawcy tylko w granicach art. 455 i dokumentów zamówienia — każdorazowo weryfikuj podstawę
+  □ Zmiana wykonawcy tylko w przypadkach z art. 455 ust. 1 pkt 2 (klauzula w umowie, sukcesja, przejęcie zobowiązań
+    wobec podwykonawców); zmiana podwykonawcy — art. 462 (gdy użyczał zasobów: następca musi je mieć w stopniu nie mniejszym, ust. 7)
   □ Zmiana niskiej wartości: progi art. 455 ust. 2 PZP — 10% dla dostaw/usług, 15% dla robót budowlanych, przy zachowaniu limitów unijnych i braku zmiany ogólnego charakteru umowy
     → Kumulatywnie: wielokrotne de minimis może naruszyć zasady — ostrożność
 
@@ -160,7 +165,7 @@ PUŁAPKA PZP-2: Zamawiający proponuje aneks przekraczający limity art. 455
 PRAWO (art. 439 PZP):
   Strony (także zamawiający, przy spadku cen) mogą żądać zmiany wynagrodzenia, gdy:
   (a) zmieniły się ceny materiałów/kosztów o więcej niż [poziom z umowy]
-  (b) zmiana nastąpiła po terminie składania ofert
+  (b) zmianę liczy się względem ceny/kosztu przyjętego w ofercie, od terminu początkowego z umowy (ust. 2 pkt 1, ust. 3–4)
   (c) złożono wniosek o waloryzację z dokumentacją
 
 PROCEDURA (typowa, sprawdź SWZ):
@@ -186,7 +191,10 @@ PRAWO (art. 462–465 PZP — weryfikuj w ELI (RZĄD 1)):
 
   □ Wykonawca może powierzyć podwykonawcy część zamówienia
   □ Wskazanie w ofercie części dla podwykonawców — gdy zamawiający tego żąda (art. 462 ust. 2)
-  □ OBOWIĄZEK: zawarcie umowy z podwykonawcą w formie pisemnej
+  □ OBOWIĄZEK: zawarcie umowy z podwykonawcą w formie pisemnej (art. 7 pkt 27)
+  □ Kary umowne i warunki zapłaty nie mogą być dla podwykonawcy mniej korzystne niż dla wykonawcy (art. 463)
+  □ Roboty budowlane: termin zapłaty podwykonawcy najwyżej 30 dni od doręczenia faktury (art. 464 ust. 2); projekt umowy
+    o roboty przedkłada się zamawiającemu przed zawarciem, a kopię zawartej umowy w 7 dni (ust. 1 i 5)
   □ Roboty budowlane: zamawiający zgłasza zastrzeżenia do projektu lub sprzeciw do umowy
     o podwykonawstwo w terminie określonym w umowie; brak reakcji = akceptacja (art. 464)
   
@@ -220,7 +228,8 @@ KLUCZOWE RÓŻNICE FIDIC 2017 vs 1999:
   □ Inżynier Kontraktu: role zmienione — nie jest "neutral adjudicator"
   □ DAAB (Dispute Avoidance/Adjudication Board): obowiązkowe przy kontraktach >
     [wartość progowa z SWZ] zamiast DAB
-  □ Subklauzula 20: nowy 28-dniowy termin na Notice of Claim (kluczowe!)
+  □ Subklauzula 20.2: 28-dniowy termin na Notice of Claim (w wersji 1999 był już w subklauzuli 20.1 dla Wykonawcy;
+    w 2017 wiąże obie strony) i odrębny termin na szczegółowe roszczenie (kluczowe!)
   □ Subklauzula 3.7: nowe procedury uzgodnienia sporów
 
 PUŁAPKI FIDIC:
@@ -242,9 +251,10 @@ FIDIC-2 — Zmiany projektowe (subklauzula 13 — FIDIC 2017):
   → Bez Contemporary Records → wycena tylko na podstawie twierdzeń wykonawcy
 
 FIDIC-3 — Siła wyższa / Exceptional Events (subklauzula 18):
-  Poszerzony zakres "Exceptional Events" w FIDIC 2017 (m.in. pandemie).
-  PUŁAPKA: Wykonawca musi złożyć zawiadomienie jak najszybciej — brak terminu,
-  ale "unreasonable delay" pozbawia ochrony.
+  Katalog zdarzeń jest otwarty, ale epidemii/pandemii nie wymienia — trzeba wykazać ogólną definicję (18.1);
+  braki kadr i towarów wskutek epidemii: subklauzula 8.5.
+  PUŁAPKA: zawiadomienie w 14 DNI od uzyskania wiedzy o zdarzeniu (18.2; w wersji 1999: 19.2);
+  przy zdarzeniu ciągłym kolejne zawiadomienia co 28 dni (2017).
 
 FIDIC-4 — Podstawowe dokumenty hierarchii:
   1. Kontrakt (Szczegółowe Warunki Kontraktu — PZP SWZ)
@@ -261,8 +271,10 @@ FIDIC-4 — Podstawowe dokumenty hierarchii:
 ## J7.6 ODWOŁANIE DO KIO — PROCEDURA
 
 ```
-PRAWO (art. 513–598 PZP — weryfikuj w ELI (RZĄD 1)):
-  Środki ochrony prawnej: odwołanie do KIO, skarga do sądu.
+PRAWO (art. 505–590 PZP — weryfikuj w ELI (RZĄD 1)):
+  Środki ochrony prawnej: odwołanie do KIO; od orzeczenia Izby skarga do Sądu Okręgowego w Warszawie — sądu zamówień
+  publicznych, za pośrednictwem Prezesa Izby, w 14 dni od doręczenia orzeczenia (art. 580 ust. 1–2).
+  Spór z wykonywania umowy: sąd powszechny albo mediacja/inne polubowne rozwiązanie (art. 591–595).
 
 TERMINY ODWOŁANIA (art. 515 PZP) — ✅ RZĄD 1 2026-09-16j:
   Od przekazania informacji o czynności zamawiającego:
@@ -281,7 +293,7 @@ TREŚĆ ODWOŁANIA (art. 516 PZP):
   □ Zwięzłe przedstawienie zarzutów
   □ Żądanie co do sposobu rozstrzygnięcia odwołania
   □ Dowody na poparcie zarzutów
-  □ Podpis i adres
+  □ Podpis i adres; załączniki: dowód uiszczenia wpisu, dowód przekazania odwołania zamawiającemu, pełnomocnictwo (ust. 2)
   Złożenie: do Prezesa KIO; odwołanie albo kopię przekazać zamawiającemu
   PRZED upływem terminu (art. 514 ust. 2) — inaczej odrzucenie (art. 528 pkt 6)
 
@@ -303,6 +315,6 @@ ZAKAZ ZAWARCIA UMOWY (⛔ nie „wstrzymanie postępowania"):
 
 *← Powrót do routingu: `view prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J0-routing.md`*
 *Podstawa prawna: PZP t.j. Dz.U. 2026 poz. 793 (✅ RZĄD 1 2026-09-16e) — isap.sejm.gov.pl*
-*Weryfikacja PZP: ISAP → tekst ujednolicony Kancelarii Sejmu; dla stanu na 03.06.2026 bazowo oprac. 2026-05-27.*
+*Weryfikacja PZP: ELI/ISAP → t.j. i ustawy zmieniające po nim (2026/1347, 2026/1542).*
 *Portal UZP: uzp.gov.pl · KIO: uzp.gov.pl/kio*
 *Wskaźniki GUS: stat.gov.pl · FIDIC: fidic.org*

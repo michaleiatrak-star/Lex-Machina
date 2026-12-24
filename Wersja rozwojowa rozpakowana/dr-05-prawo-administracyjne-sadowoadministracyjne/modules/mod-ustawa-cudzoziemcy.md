@@ -42,7 +42,7 @@ Rosją/Białorusią, aktualny status obowiązywania/zawieszenia) →
 ## 1. CORE
 
 ### Zakres modułu
-Tytuły pobytowe (wiza, karta pobytu, pobyt stały, rezydent długoterminowy UE), zezwolenie na pracę, ochrona międzynarodowa (uchodźcy, ochrona uzupełniająca), wydalenie / zobowiązanie do powrotu, ścieżka odwoławcza (UW → SZUSC → WSA → NSA), detencja, obywatelstwo polskie.
+Tytuły pobytowe (wiza, karta pobytu, pobyt stały, rezydent długoterminowy UE), zezwolenie na pracę, ochrona międzynarodowa (uchodźcy, ochrona uzupełniająca), wydalenie / zobowiązanie do powrotu, ścieżka odwoławcza (UW → SZUSC → WSA → NSA), detencja. Obywatelstwo polskie: `dr-16` → `mod-ustawa-obywatelstwo-paszporty-ewidencja`.
 
 ### Akty i źródła kontrolne
 
@@ -50,7 +50,8 @@ Tytuły pobytowe (wiza, karta pobytu, pobyt stały, rezydent długoterminowy UE)
 |---|---|
 | Ustawa o cudzoziemcach | Dz.U. 2025 poz. 1079 t.j. ze zm. |
 | Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom | Dz.U. 2025 poz. 621 (t.j. Dz.U. 2026 poz. 1603, ELI 2026-12-16) |
-| Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP | weryfikuj aktualny t.j. w ELI (RZĄD 1) |
+| Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP | Dz.U. 2026 poz. 862 t.j. |
+| Rozporządzenia UE stosowane bezpośrednio od 12.06.2026: 2024/1348 (procedura azylowa), 2024/1347 (kwalifikowanie), 2024/1351 (państwo odpowiedzialne) | EUR-Lex; pierwszeństwo przed ustawą; 2024/1348 — do wniosków złożonych po 12.06.2026 (art. 79 ust. 3) |
 | Konwencja Genewska 1951 (status uchodźcy) | ratyfikowana przez Polskę — ✅ warstwa traktatowa [definicja uchodźcy, non-refoulement, art. 31/32/33] opracowana 2026-08-20 (F-61) w `dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-konwencja-genewska-uchodzcy-1951-protokol-1967.md`, NIE duplikować tutaj |
 | KPA | Dz.U. 2025 poz. 1691 t.j. |
 | PPSA | Dz.U. 2026 poz. 143 t.j. |
@@ -343,8 +344,13 @@ Formy ochrony:
   → Poza tą procedurą: zgoda na pobyt humanitarny lub tolerowany (art. 348, 351 u.c.) — organ: Straż Graniczna (art. 355)
 
 Procedura: brak terminu na wniosek — złóż jak najszybciej po przybyciu, za pośrednictwem Straży Granicznej
+  ⚠️ Granica z Białorusią: czasowe ograniczenie prawa do złożenia wniosku (art. 33a), przedłużone od 17.11.2026 na
+  60 dni (Dz.U. 2026 poz. 1501; dalsze przedłużenia sprawdź w ELI); SG wniosku nie przyjmuje, z wyjątkiem osób
+  z art. 33b ust. 2 (m.in. małoletni bez opieki, kobieta ciężarna, osoba zagrożona poważną krzywdą)
 Odwołanie od odmowy: do RADY DO SPRAW UCHODŹCÓW (art. 89p) w 14 dni; w trybie przyspieszonym 7 dni
   (art. 39 ust. 2 pkt 3), a od umorzenia po wycofaniu wniosku 5 dni (art. 40 ust. 5); potem skarga do WSA
+  Wnioski złożone po 12.06.2026: sprawdź też rozporządzenie (UE) 2024/1348 — czas rozpatrzenia (art. 35: 6 miesięcy,
+  tryb przyspieszony 3 miesiące) i widełki terminu na środek zaskarżenia (art. 67 ust. 7: 5–10 dni albo 2 tygodnie–miesiąc)
 ```
 
 ### 6A. DOKUMENT TYMCZASOWY W TRAKCIE PROCEDURY: TZTC (dodano 2026-07-27,
@@ -469,7 +475,7 @@ web_search: "ustawa praca cudzoziemców Dz.U. 2025 poz. 621 elektronizacja isap"
 | Sytuacja | Skill / Moduł |
 |---|---|
 | Zezwolenia na pracę cudzoziemców (typy A-S, matryca dokument→praca) | `mod-ustawa-cudzoziemcy-zatrudnianie.md` |
-| Prawo pracy cudzoziemców (szczegóły) | `dr-04` → `mod-ustawa-cudzoziemcy` |
+| Prawo pracy cudzoziemców (umowa, zwolnienie, wynagrodzenie) | `dr-04` → `mod-KP-prawo-pracy` |
 | KPA (odwołanie od decyzji administracyjnej) | `dr-05` → `mod-KPA-postepowanie-administracyjne` |
 | Prawa człowieka (ETPC art. 3 i 8) | `dr-14` → `mod-EKPC-ETPC-prawa-czlowieka` |
 | Pismo: odwołanie / skarga do WSA | `pisma-procesowe-v3` |

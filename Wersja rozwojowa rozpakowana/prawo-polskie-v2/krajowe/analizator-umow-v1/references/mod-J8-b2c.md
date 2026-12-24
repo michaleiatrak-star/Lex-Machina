@@ -11,7 +11,7 @@
 
 > ⛔ HARD GATE — przed podaniem art. ustawy o prawach konsumenta (PK), KC, terminów weryfikuj:
 > isap.sejm.gov.pl → ustawa z 30.05.2014 r. o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)
-> isap.sejm.gov.pl → KC → art. 221 (definicja konsumenta), art. 385¹–385³ (klauzule abuzywne)
+> isap.sejm.gov.pl → KC → art. 22¹ (definicja konsumenta), art. 385¹–385³ (klauzule abuzywne)
 > rejestr.uokik.gov.pl → numer wpisu dla każdej klauzuli niedozwolonej (zakaz cytowania z pamięci)
 > orzeczenia.ms.gov.pl → XVII AmC (SOKiK) — orzecznictwo abuzywne
 > uokik.gov.pl → decyzje Prezesa UOKiK (od 17.04.2016 — nowy tryb administracyjny)
@@ -32,7 +32,11 @@ PRZEDSIĘBIORCA INDYWIDUALNY — ochrona konsumencka OD 01.01.2021:
     □ ochrony przed klauzulami abuzywnymi (art. 385¹ KC)
     □ rękojmi/niezgodności z umową
     □ prawa odstąpienia 14 dni (umowy zdalne/poza lokalem)
-  NIE korzysta z: szczególnych uprawnień dot. cen, wyceny usług.
+  Podstawa: art. 385⁵ KC (klauzule) i art. 7aa PK (tylko rozdz. 4, 5a i 5b).
+  NIE korzysta z przepisów PK poza tymi rozdziałami, m.in. z 14-dniowego terminu odpowiedzi
+  na reklamację (art. 7a) i obowiązków informacyjnych z rozdz. 2–3.
+  Gdy charakter umowy nie wynika z jej treści, może złożyć oświadczenie o charakterze umowy
+  najpóźniej w chwili jej zawarcia; nie wolno uzależnić od niego zawarcia umowy (art. 7aa ust. 2).
 
 TEST ZAWODOWOŚCI:
   Czy umowa wpisuje się w PKD/profil działalności przedsiębiorcy?
@@ -54,7 +58,9 @@ UMOWY SPRZEDAŻY TOWARU:
 
 UMOWY O TREŚCI/USŁUGI CYFROWE:
   PO 01.01.2023  → art. 43h–43q PK (rozdział 5b)
-  PRZED 01.01.2023 → rękojmia KC
+  PRZED 01.01.2023 → też rozdział 5b, jeżeli dostarczanie miało nastąpić lub nastąpiło po tym dniu,
+                   ale bez art. 43p–43q (art. 4 ust. 2 ustawy, Dz.U. 2022 poz. 2337);
+                   w pozostałych przypadkach przepisy dotychczasowe
 
 UMOWY USŁUGOWE (nie-towarowe, nie-cyfrowe):
   Wciąż → rękojmia KC (art. 638, 471 i nast.) + przepisy ogólne PK
@@ -171,6 +177,12 @@ WYJĄTKI — BRAK PRAWA ODSTĄPIENIA (art. 38 PK):
   □ Treść cyfrowa niedostarczana na nośniku: spełnienie świadczenia za zgodą konsumenta
     Z POTWIERDZENIEM przyjęcia do wiadomości utraty prawa (warunek kumulatywny!)
   □ Dzienniki, periodyki, czasopisma (wyjątek: prenumerata); książki tego wyjątku nie mają
+  □ Zakwaterowanie inne niż mieszkalne, przewóz towarów, najem samochodów, gastronomia, wypoczynek,
+    wydarzenia — gdy umowa oznacza dzień lub okres świadczenia (pkt 12)
+  □ Pilna naprawa lub konserwacja na wezwanie (pkt 8), aukcja publiczna (pkt 11), towary nierozłącznie
+    połączone z innymi (pkt 6), cena zależna od wahań rynku finansowego (pkt 2); pełna lista w art. 38
+  ⚠ Pkt 1–3 i 5 nie działają przy nieumówionej wizycie w domu i wycieczce (art. 38 ust. 2)
+  Usługi finansowe na odległość: odrębnie art. 40 PK (14 dni, ubezpieczenia 30 dni)
 
 KLAUZULE NIEDOZWOLONE DOT. ODSTĄPIENIA:
 ❌ "Zwracamy pieniądze tylko w formie bonu/kredytu" → naruszenie art. 32 ust. 2 PK (zwrot tą samą metodą)
@@ -240,7 +252,7 @@ PROCEDURA WERYFIKACJI:
 
 □ DATA ZAWARCIA:
   [ ] Po 01.01.2023 → nowy reżim niezgodności
-  [ ] Przed 01.01.2023 → rękojmia KC
+  [ ] Przed 01.01.2023 → towar: rękojmia KC; treść/usługa cyfrowa dostarczana później: rozdz. 5b PK (J8.2)
 
 □ KANAŁ ZAWARCIA:
   [ ] Internet / mail / telefon → prawo odstąpienia 14 dni
@@ -260,7 +272,8 @@ PROCEDURA WERYFIKACJI:
 ## J8.8 REDAKCJA WZORCA B2C — CHECKLISTA PRZEDSIĘBIORCY
 
 ```
-OBOWIĄZKOWE ELEMENTY OWU / REGULAMINU (art. 12 PK + przepisy szczególne):
+OBOWIĄZKOWE ELEMENTY OWU / REGULAMINU (umowa na odległość lub poza lokalem: art. 12 PK; inne: art. 8 PK
++ przepisy szczególne):
   □ Dane identyfikacyjne przedsiębiorcy (pełna nazwa, adres, KRS/NIP, email, telefon)
   □ Opis towaru/usługi + cena całkowita + składniki ceny
   □ Sposób i termin zapłaty

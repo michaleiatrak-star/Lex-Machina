@@ -35,7 +35,8 @@ KLUCZOWY PRZEPIS — Art. 28 ust. 3 RODO:
   □ Obowiązek wdrożenia środków bezpieczeństwa (art. 32 RODO)
   □ Warunki korzystania z podprocesora (podpowierzenie)
   □ Pomoc administratorowi w realizacji praw osób fizycznych
-  □ Pomoc przy naruszeniach bezpieczeństwa danych (art. 33–34 RODO)
+  □ Pomoc w wywiązaniu się z obowiązków z art. 32–36 RODO (bezpieczeństwo, naruszenia,
+    ocena skutków, uprzednie konsultacje — lit. f)
   □ Usunięcie lub zwrot danych po zakończeniu przetwarzania
   □ Udostępnienie wszelkich niezbędnych informacji + prawo do audytu
   
@@ -131,7 +132,9 @@ PUŁAPKA RO-2 — Brak klauzuli podpowierzenia (HIGH RISK)
   → Ryzyko: dane trafiają do krajów trzecich bez standardowych klauzul (SCC)
   REKOMENDACJA:
     "§X. Procesor może korzystać z usług podprocesora wyłącznie za uprzednią
-     pisemną / ogólną zgodą Administratora. Lista zatwierdzonych podprocesora
+     [szczegółową / ogólną] pisemną zgodą Administratora. [Przy zgodzie ogólnej: Procesor
+     informuje o każdej zamierzonej zmianie podprocesorów z [14]-dniowym wyprzedzeniem,
+     a Administrator może wyrazić sprzeciw.] Lista zatwierdzonych podprocesora
      stanowi Załącznik nr [Y]. Procesor zobowiązuje każdego podprocesora do
      zachowania obowiązków ochrony danych co najmniej równoważnych niniejszej
      Umowie. Za działania podprocesora Procesor odpowiada jak za własne."
@@ -163,7 +166,8 @@ PUŁAPKA RO-2 — Brak klauzuli podpowierzenia (HIGH RISK)
 PUŁAPKA RO-3 — Termin powiadomienia o naruszeniu dłuższy niż 72h (CRITICAL)
   PROBLEM: "Procesor powiadomi Administratora o naruszeniu w terminie 7 dni."
   → Art. 33 ust. 1 RODO: zgłoszenie bez zbędnej zwłoki, w miarę możliwości nie później niż 72 h po STWIERDZENIU naruszenia; brak obowiązku przy mało prawdopodobnym ryzyku (✅ [VER] RZĄD 1 2026-09-17q — EUR-Lex, tekst skonsolidowany 02016R0679)
-  → Jeśli Procesor powiadamia po 7 dniach → Administrator nie zdąży z notyfikacją
+  → Art. 33 ust. 2 RODO: procesor zgłasza naruszenie administratorowi BEZ ZBĘDNEJ ZWŁOKI (nie ma
+    własnych 72 h) → termin 7 dni jest z tym sprzeczny i opóźnia ochronę osób oraz notyfikację
   REKOMENDACJA:
     "§X. Procesor zgłasza Administratorowi każde naruszenie bezpieczeństwa
      danych osobowych nie później niż w terminie 24 godzin od powzięcia
@@ -187,7 +191,8 @@ PUŁAPKA RO-5 — Brak prawa do audytu (MEDIUM RISK)
   REKOMENDACJA:
     "§X. Administrator jest uprawniony do przeprowadzenia audytu lub inspekcji
      przetwarzania danych przez Procesora, z zachowaniem [14]-dniowego terminu
-     powiadomienia, nie częściej niż raz w roku, w godzinach pracy Procesora.
+     powiadomienia, w godzinach pracy Procesora, planowo raz w roku, a ponadto w razie
+     naruszenia, uzasadnionego podejrzenia niezgodności lub żądania organu nadzorczego.
      Procesor zapewnia wszelką niezbędną pomoc przy audycie."
 ```
 
@@ -250,14 +255,19 @@ PUŁAPKA RO-5 — Brak prawa do audytu (MEDIUM RISK)
    d) Czas przetwarzania: przez czas trwania Umowy.
 
 2. OBOWIĄZKI PROCESORA. Procesor zobowiązuje się do:
-   a) przetwarzania danych wyłącznie na udokumentowane polecenie Administratora;
+   a) przetwarzania danych wyłącznie na udokumentowane polecenie Administratora,
+      także co do przekazywania do państwa trzeciego, chyba że obowiązek nakłada prawo
+      Unii lub państwa członkowskiego (wtedy Procesor uprzedza Administratora, o ile prawo
+      tego nie zabrania), oraz niezwłocznego informowania, że polecenie narusza RODO;
    b) zapewnienia, że osoby upoważnione do przetwarzania danych zobowiązały się
       do zachowania tajemnicy lub podlegają stosownym ustawowym obowiązkom
       zachowania tajemnicy;
    c) wdrożenia i utrzymania środków bezpieczeństwa zgodnie z art. 32 RODO;
-   d) poinformowania Administratora przed udzieleniem upoważnienia do korzystania
-      z usług podprocesora — wymagana [ogólna / uprzednia pisemna] zgoda;
-   e) udzielania Administratorowi pomocy przy realizacji praw osób fizycznych;
+   d) korzystania z usług podprocesora wyłącznie za uprzednią [szczegółową / ogólną]
+      pisemną zgodą Administratora; przy zgodzie ogólnej — informowania o każdej
+      zamierzonej zmianie z [14]-dniowym wyprzedzeniem, z prawem Administratora do sprzeciwu;
+   e) udzielania Administratorowi pomocy przy realizacji praw osób fizycznych oraz
+      wywiązywaniu się z obowiązków z art. 32–36 RODO;
    f) niezwłocznego, nie później niż w terminie [24] godzin, powiadamiania
       Administratora o wszelkich naruszeniach bezpieczeństwa danych osobowych;
    g) po zakończeniu Umowy: usunięcia lub zwrotu wszystkich danych na wybór

@@ -20,7 +20,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 | Ustawa o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego | Dz.U. 2023 poz. 1524 t.j. ze zm. | `mod-UDIP-dostep-informacji-publicznej` | ✅ aktywny |
 | Ustawa o cudzoziemcach | Dz.U. 2025 poz. 1079 t.j. ze zm. | `mod-ustawa-cudzoziemcy` | ✅ aktywny; fresh gate |
 | Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom | Dz.U. 2026 poz. 1603 t.j. (akt pierwotny Dz.U. 2025 poz. 621; ELI 2026-12-16) | `mod-ustawa-cudzoziemcy-zatrudnianie` | ✅ aktywny; fresh gate |
-| Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP | Dz.U. 2026 poz. 862 t.j. ze zm. | `mod-ustawa-cudzoziemcy` | ✅ aktywny; fresh gate |
+| Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP + rozporządzenia (UE) 2024/1348, 2024/1347, 2024/1351 (stosowane od 12.06.2026) | Dz.U. 2026 poz. 862 t.j.; EUR-Lex | `mod-ustawa-cudzoziemcy` | ✅ aktywny; fresh gate |
 | Reżim ochrony czasowej obywateli Ukrainy po zmianach z 2026 r. | ustawy właściwe dla ochrony cudzoziemców i pracy cudzoziemców; temporalność sprawdzana na dzień zdarzenia | `mod-ustawa-cudzoziemcy` + `mod-ustawa-cudzoziemcy-zatrudnianie` | ✅ routing aktualny; fresh gate |
 | Ustawa o skardze na naruszenie prawa strony do rozpoznania sprawy bez nieuzasadnionej zwłoki | Dz.U. 2023 poz. 1725 t.j. | `mod-ustawa-skargi-przewleklosc-dostep-sadu` + DR-01 `mod-przewleklosc-current-state-COV.md` | 🟢 B+/COV |
 | Ustawa o Rzeczniku Praw Obywatelskich | Dz.U. 2024 poz. 1264 t.j. | `mod-ustawa-RPO` | 🟢 B+/COV |

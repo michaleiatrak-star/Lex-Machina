@@ -55,6 +55,9 @@ SKALA RYZYKA:
 > Weryfikuj: ELI (RZĄD 1) → KC Dz.U. 2026 poz. 795 t.j. ze zm.
 
 ### Definicja klauzuli abuzywnej (art. 385¹ §1 KC)
+> Art. 385¹–385³ KC stosuje się też do osoby fizycznej zawierającej umowę związaną z jej
+> działalnością gospodarczą, gdy z treści umowy wynika brak charakteru zawodowego (art. 385⁵ KC;
+> przepisy konsumenckie rozdz. 4, 5a i 5b u.p.k.: art. 7aa). Nie odrzucaj takiej umowy jako „B2B”.
 ```
 Postanowienie umowne nieuzgodnione indywidualnie = ABUZYWNE gdy:
   (1) kształtuje prawa i obowiązki konsumenta SPRZECZNIE Z DOBRYMI OBYCZAJAMI
@@ -79,6 +82,7 @@ Najczęstsze w SaaS/marketplace/e-commerce:
   pkt 16 → zapłata przez wyłącznie konsumenta sumy na wypadek rezygnacji z umowy
   pkt 17 → rażąco wygórowana kara umowna lub odstępne
   pkt 21 → uzależnienie odpowiedzialności od osób trzecich lub uciążliwych formalności
+  pkt 18 → automatyczne przedłużenie umowy na czas oznaczony przy rażąco krótkim terminie na sprzeciw
   
 → Weryfikuj numery pkt. w aktualnym tekście KC!
 ```
@@ -92,7 +96,7 @@ Dyrektywa Rady 93/13/EWG z 5 kwietnia 1993 r.
   → eur-lex.europa.eu → CELEX:31993L0013
 
 Aneks 1: wzorcowa lista klauzul potencjalnie abuzywnych (nie wiążąca)
-Zasada skutku bezpośredniego: sąd MUSI badać abuzywność z urzędu (TSUE C-618/10)
+Obowiązek badania z urzędu: sąd MUSI badać abuzywność z urzędu (TSUE C-618/10)
 
 Kluczowe wyroki TSUE — weryfikuj na curia.europa.eu:
   C-618/10 Banco Español:   sąd bada abuzywność z urzędu
@@ -116,7 +120,7 @@ Dyrektywa 2019/2161 z 27.11.2019 r.
 NOWE OBOWIĄZKI INFORMACYJNE (klauzule ryzyka):
   □ Obowiązek podania NAJNIŻSZEJ CENY z ostatnich 30 dni przed obniżką
      → brak informacji = klauzula wprowadzająca w błąd
-  □ Zakaz FAŁSZYWYCH OPINII w marketplace: tylko od faktycznych nabywców
+  □ Zakaz FAŁSZYWYCH OPINII w marketplace: tylko od osób, które produktu używały lub go nabyły
   □ UJAWNIENIE PŁATNEGO PLASOWANIA wyników wyszukiwania
   □ Przejrzystość ALGORYTMÓW cenowych (dynamiczne ceny)
   □ Marketplace: ujawnienie czy sprzedawca jest przedsiębiorcą czy prywatną osobą
@@ -156,8 +160,9 @@ KLAUZULE SZCZEGÓLNEGO RYZYKA (Omnibus × KC):
         automatycznego przedłużenia BEZ odpowiedniego uprzedzenia
         MOŻE być RÓWNOLEGLE zakwalifikowana jako niedozwolone
         postanowienie umowne (sprzeczność z dobrymi obyczajami,
-        rażące naruszenie interesów konsumenta) — TO OGÓLNY
-        mechanizm, NIE przepis SZCZEGÓLNIE dedykowany subskrypcjom
+        rażące naruszenie interesów konsumenta) — a gdy umowa
+        na CZAS OZNACZONY przedłuża się, o ile konsument nie złoży sprzeciwu
+        w rażąco krótkim terminie — WPROST art. 385³ pkt 18 KC
     (3) ⭐ PRAWO TELEKOMUNIKACYJNE — SPECYFICZNY, WĘŻSZY, ALE
         NAJMOCNIEJSZY reżim DLA USŁUG TELEKOMUNIKACYJNYCH: automatyczne
         przedłużenie jest dopuszczalne, ale abonent może wtedy wypowiedzieć
@@ -171,8 +176,8 @@ KLAUZULE SZCZEGÓLNEGO RYZYKA (Omnibus × KC):
       TELEKOMUNIKACYJNYCH (wtedy stosuj SUROWSZY reżim z pkt 3) —
       DLA POZOSTAŁYCH branż (streaming, siłownie, prasa itd.) —
       OPIERAJ SIĘ na KOMBINACJI pkt 1 (ryzyko UOKiK) i pkt 2 (ryzyko
-      abuzywności) — NIE MA jednego "magicznego numeru artykułu" do
-      zacytowania
+      abuzywności; umowa na czas oznaczony i rażąco krótki termin na
+      sprzeciw: art. 385³ pkt 18 KC)
 
     Potwierdzone w 6+ zgodnych źródłach (poradnikprzedsiebiorcy.pl,
     czasopismo.legeartis.org, um.warszawa.pl [Rząd 1-adjacent —
@@ -189,7 +194,8 @@ KLAUZULE SZCZEGÓLNEGO RYZYKA (Omnibus × KC):
 Rozporządzenie (UE) 2022/2065 z 19.10.2022
   → eur-lex.europa.eu → CELEX:32022R2065
   → Pełne stosowanie od 17.02.2024
-  → Organ: Prezes UKE (Polska) + Komisja Europejska (VLOP/VLOSE)
+  → Organ: Prezes UKE (koordynator), Prezes UOKiK (m.in. platformy B2C, interesy konsumentów)
+    i Przewodniczący KRRiT (ustawa z 4.09.2026, Dz.U. poz. 1296) + Komisja Europejska (VLOP/VLOSE)
 
 DOTYCZY REGULAMINÓW I UMÓW:
   PLATFORMY POŚREDNIE (hosting, marketplace, sieci społecznościowe):
@@ -203,6 +209,8 @@ KLAUZULE RYZYKA W REGULAMINACH (DSA):
   ⚠️ Brak mechanizmu odwołania od decyzji moderacyjnej → naruszenie art. 20 DSA
   ⚠️ Reklama targetowana bez ujawnienia sponsora → naruszenie art. 26 DSA
   ⚠️ Brak systemu raportowania nielegalnych treści → naruszenie art. 16 DSA
+  WYJĄTEK: art. 20, 26 i 28 DSA nie dotyczą platform mikro- i małych przedsiębiorstw (art. 19);
+  art. 14, 16 i 17 stosuje się także do nich
   ⚠️ Klauzule "warunki mogą ulec zmianie bez powiadomienia" dla platform → DSA wymaga powiadomienia
 
 VLOP/VLOSE (platformy bardzo duże — >45 mln użytkowników UE):
@@ -222,7 +230,8 @@ Rozporządzenie (UE) 2022/1925 z 14.09.2022
 KLAUZULE KONTRAKTOWE RYZYKA (kto zawiera umowę z gatekeeperem):
   □ Klauzule MFN (Most Favoured Nation) / parytet cenowy — ZAKAZANE (art. 5(3) DMA)
   → "Nie możesz oferować niższej ceny na innych platformach"
-  ⚠️ RYZYKO: 100/100 dla gatekeeperów + potencjalne dla wszystkich B2B
+  ⚠️ RYZYKO: 100/100 dla gatekeeperów (DMA wiąże tylko wyznaczonych); u pozostałych oceń
+     art. 6–8 ustawy o ochronie konkurencji i konsumentów
 
   □ Self-preferencing: gatekeeper nie może faworyzować własnych usług
   □ Bundling: zakaz wiązania produktów/usług (art. 5(8) DMA)
@@ -247,7 +256,8 @@ Gatekeeperzy wyznaczeni (weryfikuj aktualną listę):
 ```
 Rozporządzenie (UE) 2023/2854 z 13.12.2023
   → eur-lex.europa.eu → CELEX:32023R2854
-  → Stosowanie od: 12.09.2025 (nowe umowy zawarte po tej dacie)
+  → Stosowanie od: 12.09.2025, także do umów zawartych wcześniej; data umowy ma znaczenie
+    tylko dla rozdziału IV (art. 50)
   → Rozdział IV (nieuczciwe postanowienia B2B): umowy po 12.09.2025 lub od 12.09.2027
 
 KLUCZOWE ZAKAZY KONTRAKTOWE (art. 13 Data Act — postanowienia B2B narzucone jednostronnie):
@@ -268,6 +278,7 @@ OBOWIĄZKI DOSTAWCÓW USŁUG CHMUROWYCH (rozdział VI):
 KLAUZULE RYZYKA DATA ACT (najczęstsze w SaaS/cloud/IoT):
   ⚠️ "Dane wytworzone przez urządzenie/usługę są własnością wyłącznie dostawcy" → art. 4 Data Act
   ⚠️ "Zakaz przenoszenia danych do innego dostawcy" lub opłaty transferowe zaporowe → art. 23 i 25 (umowa o zmianie dostawcy), opłaty: art. 29
+     (do 12.01.2027 najwyżej koszty zmiany, od 12.01.2027 zakaz wszelkich opłat za zmianę)
   ⚠️ "Dostawca może zmienić format danych bez powiadomienia" → naruszenie interoperacyjności
   ⚠️ Brak klauzuli exit/switching w umowie chmurowej → niezgodność od 12.09.2025
   ⚠️ IoT: brak dostępu użytkownika do danych z własnego urządzenia → art. 4–5 Data Act
@@ -325,7 +336,7 @@ TRIGGERY AUTOMATYCZNE (skanuj zawsze gdy wykryto):
   "dane urządzenia / dane generowane" → AB.7 (Data Act)
   "sąd właściwy: [miasto siedziby firmy]" → AB.2 (pkt 23)
   "zakaz transferu do konkurencji" → AB.6 (DMA pkt 3)
-  "automatyczne odnowienie" → AB.4 (Omnibus)
+  "automatyczne odnowienie" → AB.2 (art. 385³ pkt 18) + AB.4
   "opinie zweryfikowane" → AB.4 (Omnibus)
   "wyłączny dostawca danych" → AB.7 (Data Act art. 4–5)
 

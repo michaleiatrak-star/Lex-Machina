@@ -14,7 +14,7 @@ WŁASNEGO, szczegółowego mechanizmu klasyfikacji)
 > źródłach). Naruszenia opisane w tym module NIE korzystają z trybu/
 > ochrony tej ustawy (chyba że pracodawca fakultatywnie objął je
 > WŁASNĄ procedurą wewnętrzną) — ochrona przed odwetem istnieje na
-> ODRĘBNEJ podstawie (nowelizacja KP z 21.11.2008 r.).
+> ODRĘBNEJ podstawie (art. 18³ᵉ KP).
 
 ## Akt prawny
 Zweryfikowano 2026-07-27 (ZASADA 14): Rząd 1 — pip.gov.pl (kilka

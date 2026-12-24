@@ -61,8 +61,8 @@ podstawy składek, nadużywanie L4, praca "na czarno" przy świadczeniach)
 □ ZANIŻANIE podstawy wymiaru składek (część wynagrodzenia "pod
   stołem", zwłaszcza przy minimalnym wynagrodzeniu jako oficjalnej
   podstawie + dopłata gotówkowa) — RYZYKO: domiar ZUS z odsetkami,
-  odpowiedzialność z art. 98 usus i art. 219 KK (karna skarbowa — co do
-  zaliczek na podatek)
+  odpowiedzialność z art. 98 usus i art. 219 KK (nieprawdziwe dane do
+  ubezpieczeń); zaniżone zaliczki na podatek — art. 78 KKS
 ```
 
 ## 3. MECHANIZMY OBCHODZENIA PRZEZ PRACOWNIKÓW — KATALOG
@@ -92,7 +92,7 @@ BARDZO ŚWIEŻA sprawa z czerwca 2026 r.)
 
 ```
 KONTEKST: podstawa zakazu — ustawa z 10.01.2018 o ograniczeniu handlu
-  w niedziele i święta oraz w niektóre inne dni — CEL ustawy to OCHRONA
+  w niedziele i święta oraz w niektóre inne dni (t.j. Dz.U. 2025 poz. 301) — CEL ustawy to OCHRONA
   PRACOWNIKÓW HANDLU (prawo do niedzielnego odpoczynku), stąd
   umieszczenie tego mechanizmu w module o obchodzeniu PRAWA PRACY, nie
   wyłącznie prawa handlowego

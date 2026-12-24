@@ -53,7 +53,7 @@ walnego zgromadzenia S.A./P.S.A., wraz z protokołami.
 **Tryby zwołania/podjęcia (rozróżnij w wywiadzie — kluczowe dla essentialia):**
 - **Tryb formalny** — zwołanie zgodnie ze statutem/umową spółki (zaproszenia,
   terminy, porządek obrad) → protokół musi stwierdzać prawidłowość zwołania.
-- **Tryb art. 240 KSH (odformalizowany)** — dopuszczalny, gdy cały kapitał
+- **Tryb art. 240 KSH (odformalizowany; w S.A. art. 405 KSH)** — dopuszczalny, gdy cały kapitał
   zakładowy jest reprezentowany i nikt z obecnych nie zgłasza sprzeciwu co do
   odbycia zgromadzenia lub wniesienia spraw do porządku obrad; **nie wymaga**
   formalnego zwołania, ale protokół musi wprost stwierdzić spełnienie tych
@@ -71,12 +71,18 @@ walnego zgromadzenia S.A./P.S.A., wraz z protokołami.
 4. lista obecności z podpisami (załącznik), ew. pełnomocnictwa dołączone do
    księgi protokołów — **członek zarządu i pracownik spółki nie mogą być
    pełnomocnikami na zgromadzeniu wspólników** (art. 243 § 3 KSH) — sprawdź to
-   w wywiadzie, zanim wygenerujesz pełnomocnictwo na zgromadzenie;
+   w wywiadzie, zanim wygenerujesz pełnomocnictwo na zgromadzenie; forma: sp. z o.o. i PSA — od
+   3.12.2026 dokumentowa, chyba że umowa spółki przewiduje surowsze wymogi (art. 243 § 2 i art. 300⁹⁵ § 2 KSH,
+   zm. Dz.U. 2026 poz. 1440; do pełnomocnictw udzielonych wcześniej — przepisy dotychczasowe); S.A.
+   niepubliczna — pisemna pod rygorem nieważności (art. 412¹ § 1 KSH);
 5. treść każdej podjętej uchwały (numer, przedmiot, dokładna treść — bez skrótów);
-6. liczba głosów oddanych za/przeciw/wstrzymujących się przy każdej uchwale;
+6. liczba głosów oddanych za/przeciw/wstrzymujących się przy każdej uchwale; przy wyborach, odwołaniu
+   członków organów i w sprawach osobowych — zapis o głosowaniu tajnym (art. 247 § 2 KSH);
 7. zgłoszone sprzeciwy (kto, do czego);
 8. podpisy: obecnych, lub co najmniej przewodniczącego i osoby sporządzającej
-   protokół (minimalny wymóg art. 248 § 1 KSH).
+   protokół (minimalny wymóg art. 248 § 1 KSH — tylko sp. z o.o.). PROTOKÓŁ NOTARIALNY jest potrzebny
+   dla uchwał walnego zgromadzenia S.A. (art. 421 § 1 KSH), zmiany umowy sp. z o.o. (art. 255 § 3;
+   wyjątek: wzorzec S24, § 4) i zmiany umowy PSA (art. 300¹⁰⁰ § 2) — nie generuj wtedy zwykłego protokołu;
 9. wpis do księgi protokołów — odnotuj to jako czynność następczą, poza samym
    dokumentem uchwały.
 

@@ -265,7 +265,7 @@ Złożenie po 3 miesiącach:
 ## 11. ORZECZNICTWO
 
 ```
-web_search: "WZON odwołanie punkty świadczenie wspierające sąd okręgowy ubezpieczeń 2025 2026"
+web_search: "WZON odwołanie punkty świadczenie wspierające sąd rejonowy ubezpieczeń 2025 2026"
 web_search: "świadczenie wspierające ZUS decyzja odmowna odwołanie SO 2025 2026"
 web_search: "ustawa świadczenie wspierające Dz.U. 2023 poz. 1429 isap.sejm.gov.pl"
 ```

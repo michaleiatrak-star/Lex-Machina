@@ -88,7 +88,11 @@ MECHANIZM 2 — HARDSHIP (nadzwyczajna zmiana stosunków):
   
   SKUTEK: sąd MOŻE (nie musi) → modyfikacja umowy, zmiana wysokości, rozwiązanie
   TRYB: wymaga pozwu (nie działa automatycznie)
+  RYCZAŁT PRZY DZIELE: stosuj art. 632 §2 KC (rażąca strata przyjmującego zamówienie →
+  sąd może podwyższyć ryczałt lub rozwiązać umowę)
   PREFERENCJA SN: sąd dąży do modyfikacji > rozwiązania
+  INFLACJA: waloryzacja sądowa to art. 358¹ §3 KC, ale strona prowadząca przedsiębiorstwo nie może
+  jej żądać, gdy świadczenie wiąże się z tym przedsiębiorstwem (§4)
 
 MECHANIZM 3 — NIEMOŻLIWOŚĆ ŚWIADCZENIA:
   Podstawa: KC art. 475, 495
@@ -178,6 +182,8 @@ EGZONERACJA ART. 471 KC:
 
 ART. 357¹ KC (hardship — wymaga pozwu):
   → Dostępny zawsze z mocy ustawy — klauzula umowna jest opcjonalna
+  → WYJĄTEK, zamówienie publiczne: umowa na ponad 6 miesięcy MUSI zawierać zasady zmiany
+    wynagrodzenia (art. 439 PZP); zmiana umowy tylko w granicach art. 455 PZP
   → RÓŻNICA: FM = zwolnienie z odpowiedzialności
              Hardship = prawo żądania modyfikacji umowy przez sąd
 

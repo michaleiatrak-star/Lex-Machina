@@ -91,8 +91,12 @@ zawarcia umowy o pracę]")):
   umowy — oceniaj je osobno w raporcie.
 
 ELEMENTY DODATKOWE WYMAGANE PRZY OKREŚLONYCH TYPACH UMÓW:
-□ Umowa na okres próbny → maksymalny czas trwania (weryfikuj aktualny limit w KP)
-□ Umowa na czas określony → limity liczby umów i łącznego czasu trwania (art. 25¹ KP)
+□ Umowa na okres próbny → czas trwania lub dzień zakończenia oraz, w przypadkach z art. 25 § 2²,
+  okres planowanej umowy terminowej (art. 29 § 1 pkt 6 KP); limit 3 miesiące, a przy planowanej
+  umowie krótszej niż 6 miesięcy — 1 miesiąc, od 6 do poniżej 12 miesięcy — 2 miesiące
+□ Umowa na czas określony → czas trwania lub dzień zakończenia (art. 29 § 1 pkt 7 KP), a przy
+  zastępstwie, pracy sezonowej, kadencji i obiektywnych przyczynach także ten cel lub przyczyny
+  (art. 29 § 1¹); limity liczby umów i łącznego czasu trwania (art. 25¹ KP)
 □ Praca zdalna → dodatkowe ustalenia zgodnie z rozdziałem KP o pracy zdalnej
 □ Niepełny etat → informacja o zasadach wykonywania pracy w godzinach
   nadliczbowych (jeśli dotyczy)
@@ -159,6 +163,8 @@ WERYFIKUJ: ELI (RZĄD 1) → KP art. 101² §2 i §3
 BEZWZGLĘDNE WYMOGI ART. 101² KP:
 □ Forma pisemna pod rygorem nieważności
 □ Odszkodowanie min. 25% wynagrodzenia za każdy miesiąc zakazu
+□ Pracownik ma dostęp do szczególnie ważnych informacji, których ujawnienie mogłoby narazić
+  pracodawcę na szkodę (§ 1) — bez tego nie ma podstawy do zakazu po ustaniu zatrudnienia
 □ Okres obowiązywania zakazu i wysokość odszkodowania (§ 1); zakres przedmiotowy, terytorialny — zalecany
 
 PEŁNA ANALIZA (pułapki zwolnienia z zakazu, miarkowanie kary, matryca reżimów):
@@ -176,8 +182,9 @@ WERYFIKUJ: ELI (RZĄD 1) → KP art. 114–122 (mienie powierzone, szkoda)
 
 HIERARCHIA ODPOWIEDZIALNOŚCI KP:
   Wina nieumyślna → max 3 wynagrodzenia miesięczne (art. 119 KP)
-  Wina umyślna → pełna odpowiedzialność, do wysokości rzeczywistej szkody (art. 122 KP)
-  Mienie powierzone → odpowiedzialność w pełnej wysokości za szkodę w tym mieniu (art. 124 KP)
+  Wina umyślna → naprawienie szkody w pełnej wysokości (art. 122 KP)
+  Mienie powierzone → odpowiedzialność w pełnej wysokości za szkodę w tym mieniu (art. 124 KP),
+    chyba że pracownik wykaże, że szkoda powstała z przyczyn od niego niezależnych (§ 3)
   Mienie powierzone przez niedbałość → pracownik może wnioskować o miarkowanie
 
 KLAUZULA NIEWAŻNA (bezwzględnie):
@@ -198,7 +205,8 @@ PROBLEM: "Pracownik pracuje w systemie zadaniowym" → pracodawca myśli: brak n
 WERYFIKUJ: ELI (RZĄD 1) → KP art. 129, 135, 140, 151
 
 PUŁAPKA DLA PRACODAWCY:
-  "Zryczałtowane wynagrodzenie za godziny nadliczbowe" → dozwolone, ale:
+  "Zryczałtowane wynagrodzenie za godziny nadliczbowe" → tylko dla pracowników wykonujących
+  stale pracę poza zakładem pracy (art. 151¹ § 4 KP); wtedy:
   → Ryczałt musi być adekwatny do faktycznej liczby nadgodzin
   → Pracownik może żądać wyrównania jeśli ryczałt zaniżony
   → Weryfikuj: sn.pl → ryczałt za nadgodziny zaniżony
@@ -239,7 +247,7 @@ PROBLEM: "Strony potwierdzają, że wszelkie roszczenia wynikające ze stosunku 
             nadgodzin, premii, urlopów, mobbingu, dyskryminacji
 
 WERYFIKUJ: ELI (RZĄD 1) → KP art. 84 (zakaz zrzeczenia się wynagrodzenia)
-           isap.sejm.gov.pl → KC art. 917-919 (ugoda)
+           isap.sejm.gov.pl → KC art. 917–918 (ugoda)
 
 GRANICA LEGALNA:
   Art. 84 KP: ZAKAZ zrzeczenia się wynagrodzenia → klauzula nieważna w tym zakresie
@@ -260,7 +268,8 @@ PROBLEM: Pracodawca proponuje "aneks" zmieniający wynagrodzenie, stanowisko, lo
 
 RÓŻNICA KLUCZOWA:
   Wypowiedzenie zmieniające (art. 42 KP):
-  → Pracownik ma prawo odmówić przyjęcia nowych warunków
+  → Pracownik ma prawo odmówić przyjęcia nowych warunków, ale tylko przed upływem połowy okresu
+    wypowiedzenia; brak oświadczenia = zgoda (bez pouczenia w piśmie: do końca okresu, art. 42 § 3)
   → Odmowa = rozwiązanie UoP z przyczyn leżących po stronie pracodawcy
   → Przysługuje odprawa (jeśli spełnione warunki) i prawo do zasiłku
 
@@ -280,7 +289,8 @@ REKOMENDACJA: Jeśli pracodawca proponuje gorsze warunki:
 ```
 PROBLEM: Pracodawca wręcza "dyscyplinarkę" (art. 52 KP) bez zachowania procedury
          → Miesięczny termin od dowiedzenia się o naruszeniu
-         → Konsultacja ze związkami zawodowymi (jeśli pracownik jest członkiem)
+         → Zasięgnięcie opinii zakładowej organizacji związkowej reprezentującej pracownika
+           (członka albo osoby, której obrony się podjęła); opinia w 3 dni
          → Forma pisemna z podaniem przyczyny (konkretnej i prawdziwej)
 
 WERYFIKUJ: ELI (RZĄD 1) → KP art. 52 (przyczyny), art. 53, art. 55
@@ -292,7 +302,7 @@ CZĘSTE UCHYBIENIA PRACODAWCY:
 □ Naruszenie przepisów o ochronie szczególnej (ciąża, przedemerytalny, urlop)
 
 OCHRONA PRACOWNIKA:
-  → 21 dni od doręczenia na złożenie odwołania do Sądu Pracy (art. 264 §1 KP)
+  → 21 dni od doręczenia na złożenie pozwu o przywrócenie do pracy lub odszkodowanie (art. 264 §2 KP)
   → Weryfikuj: ELI (RZĄD 1) → KP art. 264 → AKTUALNY termin (zmieniał się!)
   → Sąd Pracy: przywrócenie do pracy lub odszkodowanie w wysokości wynagrodzenia za okres wypowiedzenia (art. 58 KP)
 ```
@@ -308,6 +318,8 @@ OBOWIĄZUJĄCE LIMITY (weryfikuj online — ulegały zmianom!):
   □ Max 3 umowy terminowe LUB
   □ Max łączny czas 33 miesiące
   → Przekroczenie = automatyczne przekształcenie w umowę na czas nieokreślony
+  → WYJĄTKI (§ 4): zastępstwo, praca dorywcza lub sezonowa, kadencja, obiektywne przyczyny po stronie
+    pracodawcy (o tych zawiadomienie okręgowego inspektora pracy w 5 dni roboczych, § 5)
 
 PUŁAPKA: przerwa między umowami NIE odnawia limitu — liczy się łączny okres i liczba umów między tymi samymi stronami
   Schemat 33 miesiące → przerwa → nowe 33 miesiące jest niezgodny z art. 25¹ KP
@@ -336,8 +348,9 @@ WYMOGI LEGALNE MONITORINGU:
 □ Monitoring GPS — tylko pojazd służbowy, nie prywatny
 
 REKOMENDACJA:
-  Klauzula UoP musi precyzować: co jest monitorowane, jak długo dane przechowywane,
-  kto ma dostęp. Blanketowa zgoda na "wszelki monitoring" = niezgodna z RODO.
+  Cele, zakres i sposób monitoringu ustala się w układzie zbiorowym, regulaminie pracy albo
+  obwieszczeniu (art. 22² § 6 KP) — sama klauzula UoP nie wystarcza; może tylko powtórzyć
+  te informacje (co jest monitorowane, jak długo dane przechowywane, kto ma dostęp). Blanketowa zgoda na "wszelki monitoring" = niezgodna z RODO.
 ```
 
 ### PUŁAPKA P-12 — Szkolenia z obowiązkiem zwrotu kosztów (MEDIUM RISK)
@@ -350,7 +363,11 @@ WERYFIKUJ: ELI (RZĄD 1) → KP art. 103¹ do 103⁶
 
 LIMITY OBOWIĄZKU ZWROTU:
 □ Max proporcjonalny zwrot (nie pełny koszt po 2 latach z 3-letniego zobowiązania)
-□ Brak obowiązku zwrotu jeśli pracodawca wypowiedział umowę (chyba że wina pracownika)
+□ Brak obowiązku zwrotu, jeśli pracodawca wypowiedział umowę (także z przyczyn dotyczących pracownika);
+  zwrot tylko przy rozwiązaniu BEZ wypowiedzenia z winy pracownika (art. 103⁵ pkt 2)
+□ Szkolenia obowiązkowe (z przepisów, układu, regulaminu, umowy) lub na polecenie przełożonego
+  odbywają się na koszt pracodawcy (art. 94¹³ KP) — klauzula zwrotu takich kosztów jest nieważna
+  (art. 18 § 2 KP)
 □ Brak obowiązku jeśli pracodawca nie wykonał swoich obowiązków szkoleniowych
 
 SCHEMAT MIARKOWANIA:
@@ -362,7 +379,7 @@ REKOMENDACJA:
   „§X. Obowiązek zwrotu kosztów szkolenia zmniejsza się proporcjonalnie
   o [1/n] za każdy rok przepracowany po ukończeniu szkolenia, gdzie n = liczba lat z umowy, najwyżej 3 (art. 103⁵ KP).
   Pracownik nie jest zobowiązany do zwrotu w przypadku rozwiązania umowy
-  przez Pracodawcę z przyczyn niezawinionych przez Pracownika."
+  przez Pracodawcę, chyba że nastąpiło ono bez wypowiedzenia z winy Pracownika."
 ```
 
 ---
@@ -374,21 +391,27 @@ REKOMENDACJA:
 ```
 WERYFIKUJ: ELI (RZĄD 1) → KP (tekst jednolity, aktualny rok)
 
-OCHRONA BEZWZGLĘDNA (zakaz wypowiedzenia i rozwiązania):
+OCHRONA PRZED WYPOWIEDZENIEM (nie jest bezwzględna: art. 41 nie wyłącza rozwiązania bez
+wypowiedzenia; art. 177 § 1 i 186⁸ § 2 dopuszczają je z winy pracownika, przy ciąży i urlopach
+z art. 177 za zgodą organizacji związkowej; upadłość lub likwidacja — art. 41¹, 177 § 4, 186⁸ § 2):
 □ Ciąża i urlop macierzyński — art. 177 KP
 □ Urlop wychowawczy — art. 186⁸ KP
 □ Urlop wypoczynkowy — art. 41 KP
 □ Nieobecność usprawiedliwiona (choroba do określonego limitu) — art. 41 KP
-□ Członkowie zarządu związku zawodowego — ustawa o związkach zawodowych
 
 OCHRONA Z WYJĄTKAMI LUB ZA ZGODĄ (sprawdź przepis przy każdej grupie):
 □ 4 lata przed emeryturą — zakaz wypowiedzenia, art. 39 KP (wyjątek: art. 40 KP)
-□ Działacze związkowi — wymagana zgoda zarządu organizacji, art. 32 ustawy o ZZ
-□ Inspektor pracy — ustawa o PIP
+□ Działacze związkowi wskazani uchwałą zarządu — wymagana zgoda zarządu organizacji; brak odpowiedzi
+  w 14 dni roboczych (wypowiedzenie) lub 7 dni roboczych (rozwiązanie) = zgoda, art. 32 ustawy o ZZ
+□ Społeczny inspektor pracy — w czasie mandatu i rok po nim; wyjątek: przyczyny rozwiązania bez
+  wypowiedzenia i zgoda organizacji związkowej (art. 13 ustawy o społecznej inspekcji pracy,
+  Dz.U. 2015 poz. 567)
 □ Powołani do zasadniczej lub terytorialnej służby wojskowej — art. 303–306 ustawy o obronie Ojczyzny
 
-PUŁAPKA PRACODAWCY: Wypowiedzenie pracownikowi w ciąży = nieważne
-  + obowiązek przywrócenia + odszkodowanie + składki za cały okres
+PUŁAPKA PRACODAWCY: Wypowiedzenie pracownicy w ciąży = wadliwe, ale skuteczne, dopóki sąd nie
+  orzeknie inaczej → odwołanie w 21 dni (art. 264 KP); sąd orzeka o bezskuteczności, przywróceniu
+  do pracy ALBO odszkodowaniu (art. 45 KP); po przywróceniu i podjęciu pracy wynagrodzenie za cały
+  czas pozostawania bez pracy (art. 47 KP)
 ```
 
 ---
@@ -398,7 +421,10 @@ PUŁAPKA PRACODAWCY: Wypowiedzenie pracownikowi w ciąży = nieważne
 ### H.4.1 Porozumienie rozwiązujące — pułapki
 
 ```
-□ Czy data rozwiązania jest korzystna dla pracownika? (prawo do zasiłku po 90 dniach)
+□ Czy data rozwiązania jest korzystna dla pracownika? (porozumienie stron: zasiłek dla
+  bezrobotnych dopiero po 90 dniach od rejestracji, chyba że zawarto je z powodu zmiany miejsca
+  zamieszkania, upadłości, likwidacji lub zmniejszenia zatrudnienia z przyczyn dotyczących zakładu
+  pracy — wpisz tę przyczynę do porozumienia; art. 220 ustawy o rynku pracy, Dz.U. 2025 poz. 620)
 □ Czy wymieniono wszystkie roszczenia objęte porozumieniem?
 □ Czy zawarto klauzulę o referencjach / świadectwie pracy?
 □ Czy BRAK klauzuli o "braku wzajemnych roszczeń" lub jest ograniczona?
@@ -425,7 +451,7 @@ Obowiązkowe elementy (weryfikuj rozporządzenie w sprawie świadectwa pracy):
 □ Rodzaj pracy (stanowisko)
 □ Tryb rozwiązania umowy (ważne: "za porozumieniem" vs "wypowiedzenie pracodawcy")
 □ Urlop wypoczynkowy (ile wykorzystano, ile ekwiwalentu)
-□ Wynagrodzenie dla ZUS / okresy nieskładkowe
+□ Okresy nieskładkowe; wysokość i składniki wynagrodzenia tylko na żądanie pracownika
 □ Informacja o zajęciu komorniczym (jeśli dotyczy)
 
 PRAWO DO SPROSTOWANIA: 14 dni od otrzymania świadectwa na wniosek; po odmowie 14 dni do sądu pracy
@@ -462,11 +488,11 @@ PRAWO DO SĄDU: Sąd Pracy może nakazać sprostowanie (art. 97 §2¹ KP)
 2. Pracownik zobowiązuje się do przepracowania co najmniej [36] miesięcy
    od ukończenia szkolenia.
 3. W przypadku rozwiązania stosunku pracy przez Pracownika lub przez Pracodawcę
-   z winy Pracownika przed upływem okresu wskazanego w ust. 2,
+   bez wypowiedzenia z winy Pracownika przed upływem okresu wskazanego w ust. 2,
    Pracownik zwróci koszty szkolenia proporcjonalnie:
    koszty × (liczba nieprzepracowanych miesięcy ÷ liczba miesięcy z ust. 2).
-4. Obowiązek zwrotu nie powstaje w przypadku rozwiązania umowy przez Pracodawcę
-   z przyczyn niedotyczących Pracownika lub wygaśnięcia umowy, ani gdy Pracownik
+4. Obowiązek zwrotu nie powstaje w przypadku wypowiedzenia umowy przez Pracodawcę
+   lub wygaśnięcia umowy, ani gdy Pracownik
    rozwiązał umowę z przyczyn określonych w art. 94³ KP albo zasadnie na podstawie
    art. 55 KP (art. 103⁵ pkt 3–4 KP).
 ```
@@ -474,9 +500,10 @@ PRAWO DO SĄDU: Sąd Pracy może nakazać sprostowanie (art. 97 §2¹ KP)
 ### Szablon: Monitoring w miejscu pracy (zgodny z KP i RODO)
 ```
 §[X]. MONITORING
-1. Pracodawca informuje, że w miejscu pracy stosowany jest monitoring:
+1. Pracodawca informuje, że na zasadach ustalonych w [regulaminie pracy / układzie zbiorowym /
+   obwieszczeniu] (art. 22² § 6 KP) w miejscu pracy stosowany jest monitoring:
    a) wizyjny — obejmujący: [wskazane pomieszczenia, z wyłączeniem:
-      pomieszczeń sanitarnych, szatni, stołówki, pomieszczeń związkowych];
+      pomieszczeń sanitarnych, szatni, stołówki, palarni, pomieszczeń związkowych];
    b) komputerowy — obejmujący aktywność na służbowych urządzeniach
       elektronicznych w zakresie: [przeglądarka służbowa / e-mail służbowy];
    c) GPS — obejmujący lokalizację służbowych pojazdów.

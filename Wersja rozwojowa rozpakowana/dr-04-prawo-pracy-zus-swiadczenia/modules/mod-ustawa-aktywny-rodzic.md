@@ -8,7 +8,7 @@
 
 ## Akt prawny
 **Ustawa z 15.05.2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka — „Aktywny Rodzic"**
-- **Dz.U. 2024 poz. 858** (weszła w życie 01.10.2024)
+- **t.j. Dz.U. 2026 poz. 532**; akt pierwotny Dz.U. 2024 poz. 858 (weszła w życie 01.10.2024)
   ✅ VER: isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000858 [2026-05-31]
 
 **Weryfikacja w ELI (RZĄD 1) przed każdym cytowaniem.**
@@ -59,6 +59,7 @@ Wykluczenia: „w pracy” nie przysługuje na dziecko objęte opieką żłobka,
 Jedno ze świadczeń wyłącznie: Nie można łączyć wariantów na to samo dziecko
 Opodatkowanie: Świadczenia ZWOLNIONE z PIT
 Organ: ZUS (postępowanie i wypłata, art. 23 ust. 1); opiekuna przy babciowym nie rejestruje się w gminie
+Odmowa: odwołanie do Prezesa ZUS (KPA, 14 dni), potem skarga do WSA miejsca zamieszkania (art. 54 ust. 1 i 3) — nie sąd pracy i ubezpieczeń
 Niania: Może być niezatrudniona formalnie — świadczenie możliwe
 ```
 

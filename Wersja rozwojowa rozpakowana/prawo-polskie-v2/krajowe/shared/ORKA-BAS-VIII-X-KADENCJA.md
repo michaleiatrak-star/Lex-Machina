@@ -44,7 +44,8 @@ Definicja ministerialna:
 
 Reguła: Stałe braki kadrowe ≠ "szczególne potrzeby" — planowanie nadgodzin
 z wyprzedzeniem jako stały element organizacji pracy jest sprzeczne z przepisem.
-Limit ustawowy: 150 godz./rok (art. 151 §3 KP) — rozszerzalny wewnątrzz. do max
+Limit ustawowy: 150 godz./rok (art. 151 §3 KP, szczególne potrzeby pracodawcy); inną liczbę można ustalić w układzie
+zbiorowym lub regulaminie pracy, a gdy ich nie ma — w umowie o pracę (art. 151 §4 KP) — do max
 ~384–376 godz. (MPiPS) — NIE DO 416 (rozbieżne opinie MPiPS vs GIP: 376/384 vs 416).
 Weryfikuj aktualną linię przez: web_search "limit godzin nadliczbowych 2025 art 151 KP"
 ```
@@ -53,15 +54,15 @@ Weryfikuj aktualną linię przez: web_search "limit godzin nadliczbowych 2025 ar
 ```
 Źródło: Odpowiedź MRiPS na interpelację nr 38835 (IX kadencja) + odpowiedź MRiPS
   z 23.02.2023 r. + MRiPS z 13.06.2023 r. w sprawie nowelizacji KP (pracy zdalnej)
-Przepis: art. 6718 i 6733 KP (od 07.04.2023 r. — Dz.U. 2023 poz. 240)
+Przepis: art. 67¹⁸ i 67³³ KP (od 07.04.2023 r. — Dz.U. 2023 poz. 240)
 
-Definicja: PRACA ZDALNA (art. 6718 KP):
+Definicja: PRACA ZDALNA (art. 67¹⁸ KP):
   "Wykonywanie pracy całkowicie lub częściowo w miejscu wskazanym przez
   pracownika (w tym pod adresem zamieszkania) i każdorazowo uzgodnionym
   z pracodawcą."
   Formy: całkowita, hybrydowa
 
-PRACA ZDALNA OKAZJONALNA (art. 6733 §1 KP):
+PRACA ZDALNA OKAZJONALNA (art. 67³³ §1 KP):
   Max 24 dni w roku kalendarzowym, na wniosek pracownika.
   "Założeniem było umożliwienie pracownikowi złożenia wniosku w sytuacjach
   uzasadnionych wyłącznie interesem (potrzebą) tego pracownika, np.
@@ -103,9 +104,11 @@ Systematyka ochrony szczególnej (stanowisko ministerialne):
   → poseł/senator podczas kadencji
   → inne funkcje w organach władzy samorządowej/zawodowej
 
-Reguła: Ochrona szczególna ma charakter bezwzględny w zakresie wypowiedzenia —
-naruszenie = roszczenie o przywrócenie do pracy (bez prawa wyboru odszkodowania
-przez pracodawcę, z wyjątkami art. 45 § 3 KP).
+Reguła: Ochrona szczególna nie jest bezwzględna. Przy upadłości lub likwidacji pracodawcy nie stosuje się art. 38, 39 i 41
+ani przepisów szczególnych (art. 41¹ §1 KP); art. 39 nie chroni osoby z prawem do renty z tytułu całkowitej niezdolności
+do pracy (art. 40 KP). Przy naruszeniu PRACOWNIK wybiera: bezskuteczność wypowiedzenia / przywrócenie do pracy albo
+odszkodowanie (art. 45 §1 KP); sąd nie może zamienić przywrócenia na odszkodowanie, z wyjątkiem przypadków z art. 41¹ KP
+(art. 45 §3 KP).
 ```
 
 ### BAS-W05 — Urlop wypoczynkowy — definicja funkcjonalna (MRiPS 2023)
@@ -121,7 +124,7 @@ Definicja:
 
 Reguła: Urlop wypoczynkowy jest PRAWEM, nie przywilejem — pracodawca musi go
 udzielić, nie może odmówić bezterminowo. Urlop na żądanie (art. 167(2) KP):
-4 dni w roku — pracownik wnioskuje w dniu jego rozpoczęcia.
+4 dni w roku — pracownik zgłasza żądanie najpóźniej w dniu rozpoczęcia urlopu.
 ```
 
 ---
@@ -171,6 +174,9 @@ Definicja orzecznicza (NSA):
 
 Reguła: Sama własność gruntu przez przedsiębiorcę ≠ "zajęcie na DG".
 Wymagane faktyczne wykonywanie czynności DG na gruncie.
+Kryterium „zajęcia” dotyczy użytków rolnych i lasów (art. 2 ust. 2 upol) oraz części budynków mieszkalnych (art. 5 ust. 1
+pkt 2 lit. b). Pozostałe grunty podlegają stawce dla DG już wtedy, gdy są „związane” z DG, tj. w posiadaniu przedsiębiorcy
+(art. 1a ust. 1 pkt 3, wyłączenia w ust. 2a).
 Przy budynkach mieszkalnych wynajmowanych przez przedsiębiorcę decyduje, czy
 służą potrzebom mieszkaniowym najemców (uchwała III FPS 2/24 — BAS-W06).
 ```
@@ -232,10 +238,12 @@ Definicja (art. 48 PrBud — brak def. legalnej, wykładnia z art. 48):
 
   Dotyczy: zarówno obiektów w trakcie budowy jak i wybudowanych.
 
-ZMIANY 2022–2023 (nowelizacja PrBud, weszła w życie 01.2023):
+ZMIANY (ustawa z 13.02.2020 r., Dz.U. 2020 poz. 471, stosowana od 19.09.2020):
   → "Abolicja budowlana": uproszczona legalizacja ponad 20-letnich samowoli
     bez opłat legalizacyjnych (art. 49f i n. PrBud) — weryfikuj warunki
-  → Uchylono: możliwość przedawnienia samowoli budowlanej (samowola nie przedawnia się)
+  → Wniosek o legalizację: 30 dni od doręczenia postanowienia o wstrzymaniu budowy (art. 48a ust. 1); bez wniosku
+    w terminie organ wydaje decyzję o rozbiórce (art. 49e pkt 1)
+  → Uproszczona legalizacja wyłączona, gdy przed 19.09.2020 wydano nakaz rozbiórki (art. 32 ustawy z 13.02.2020)
   → Po uiszczeniu opłaty legalizacyjnej organ wydaje decyzję o legalizacji (art. 49 ust. 4) — brak milczącej zgody
   → Nadzór GINB: od 2022 r. wzrost zalegalizowanych obiektów (527 → 1208/rok)
 
@@ -253,14 +261,15 @@ Przepis: art. 3 pkt 3a PrBud (dodany w 2010 r.)
 Definicja ustawowa (art. 3 pkt 3a PrBud — weryfikuj aktualne brzmienie):
   Obiekt liniowy = obiekt budowlany, którego charakterystycznym parametrem
   jest DŁUGOŚĆ, w szczególności:
-  droga wraz ze zjazdami, linia kolejowa, wodociąg, kanał, gazociąg, ciepłociąg,
+  droga wraz ze zjazdami, droga kolejowa, wodociąg, kanał, gazociąg, ciepłociąg,
   rurociąg, linia i trakcja elektroenergetyczna, linia kablowa nadziemna i
   umieszczona bezpośrednio w ziemi, podziemna, wał przeciwpowodziowy,
   kanalizacja kablowa.
 
   ⚠️ KLUCZOWE WYŁĄCZENIE: "kable w kanalizacji kablowej zainstalowane nie stanowią
   obiektu budowlanego lub jego części ani urządzenia budowlanego."
-  → Kable NIE są opodatkowane podatkiem od nieruchomości jako budowla osobno.
+  → To definicja z PrBud. O podatku od nieruchomości od 1.01.2025 decyduje wykaz budowli w załączniku nr 4 do upol
+    (art. 1a ust. 1 pkt 2 upol), nie art. 3 pkt 3a PrBud.
 
 Reguła: Obiekt liniowy = jeden obiekt budowlany jako całość (droga, linia itd.),
 nie suma jego elementów. Kable w kanalizacji = nie odrębny obiekt.
@@ -286,7 +295,7 @@ Definicja ministerialna:
     które były już omówione w decyzji I instancji.
   → Pominięcie argumentów strony w decyzji II instancji = naruszenie art. 15 KPA.
 
-Reguła: Zasada dwuinstancyjności jest NACZELNĄ zasadą KPA. Organ odwoławczy
+Reguła: Zasada dwuinstancyjności jest NACZELNĄ zasadą KPA, chyba że przepis szczególny stanowi inaczej (art. 15 KPA). Organ odwoławczy
 musi dokonać własnej, merytorycznej oceny — nie może ograniczyć się do
 kontroli legalności decyzji I instancji. Wyrok WSA uchylający decyzję II
 instancji za niedostateczne uzasadnienie jest właściwą sankcją.
@@ -309,8 +318,8 @@ Nowa definicja (od 25.03.2024 — art. 1a pkt 17 UPEA — weryfikuj t.j.):
   lub wygaśnięcia stosunku pracy.
 
 Zmiana: Rozszerzono o zasiłki chorobowe i macierzyńskie wypłacane przez pracodawcę
-+ objęto ochroną przez 12 miesięcy po ustaniu zatrudnienia.
-Reguła procesowa: Komornik egzekucyjny może teraz zajmować szersze kategorie
++ objęto pojęciem wynagrodzenia także świadczenia wypłacane przez 12 miesięcy po ustaniu zatrudnienia.
+Reguła procesowa: Organ egzekucyjny (np. naczelnik urzędu skarbowego, nie komornik sądowy) może teraz zajmować szersze kategorie
 świadczeń; zakres egzekucji z tych świadczeń określają przepisy o emeryturach
 i rentach z FUS, a nie limity z KP (art. 9 § 5 UPEA).
 ```
@@ -336,14 +345,17 @@ Definicja po reformie 2023:
   UPRAWNIENIA KONSUMENTA (art. 43c–43e u.p.k.):
   → żądanie NAPRAWY lub WYMIANY towaru (wybiera konsument; przedsiębiorca może zmienić sposób tylko przy niemożliwości
     lub nadmiernych kosztach — art. 43d ust. 1–2)
-  → żądanie OBNIŻENIA CENY lub ODSTĄPIENIA od umowy (po bezskutecznej naprawie)
+  → oświadczenie o OBNIŻENIU CENY lub ODSTĄPIENIU (art. 43e ust. 1): gdy przedsiębiorca odmówił albo nie doprowadził
+    towaru do zgodności, brak zgodności trwa mimo próby naprawy ALBO jest na tyle istotny, że wcześniejsza naprawa nie jest
+    potrzebna; odstąpić nie można przy braku nieistotnym (ust. 4 — istotność się domniemywa)
 
   TERMINY:
   → Domniemanie niezgodności: 2 lata od dostarczenia, także dla towarów używanych (art. 43c ust. 1)
   → Odpowiedzialność przedsiębiorcy: brak ujawniony w ciągu 2 lat od dostarczenia towaru
 
 Reguła ORKA-REG-01: B2B (przedsiębiorca-przedsiębiorca) = nadal KC art. 556–576
-B2C (konsument) = ustawa o prawach konsumenta art. 43a–43n. NIE MIESZAĆ!
+B2C (konsument) = ustawa o prawach konsumenta art. 43a–43n; tak samo osoba fizyczna, której umowa jest związana z jej
+działalnością gospodarczą, ale nie ma dla niej charakteru zawodowego (art. 7aa). NIE MIESZAĆ!
 ```
 
 ---
@@ -385,7 +397,7 @@ web_search: "reforma podatek od nieruchomości 2025 budowla definicja TK SK 14/2
 Weryfikacja online: KP art. 235(1) + rozp. RM z 30.06.2009 ws. chorób zawodowych
   (Dz.U. 2026 poz. 1297 t.j. ✅ [VER] RZĄD 1 2026-10-09 (ELI); poprzedni t.j. 2022 poz. 1836 — wygaśnięcie aktu)
 
-Definicja (art. 235(1) §1 KP):
+Definicja (art. 235(1) KP):
   "Za chorobę zawodową uważa się chorobę wymienioną w wykazie chorób zawodowych,
   jeżeli w wyniku oceny warunków pracy można stwierdzić bezspornie lub z wysokim
   prawdopodobieństwem, że została ona spowodowana działaniem czynników szkodliwych
@@ -398,8 +410,10 @@ DWIE PRZESŁANKI ŁĄCZNIE:
 
 Tryb stwierdzania:
   → Decyzję wydaje INSPEKTOR SANITARNY na podstawie orzeczenia lekarskiego
-  → Jednostki orzecznicze I stopnia: lekarze medycyny pracy
-  → Jednostki orzecznicze II stopnia: instytuty naukowo-badawcze
+  → Jednostki orzecznicze I stopnia: m.in. poradnie chorób zawodowych wojewódzkich ośrodków medycyny pracy, kliniki
+    i poradnie uczelni medycznych (§ 5 ust. 2 rozp.)
+  → Jednostki orzecznicze II stopnia: instytuty badawcze w dziedzinie medycyny pracy; wniosek o ponowne badanie w terminie
+    14 dni od otrzymania orzeczenia, za pośrednictwem jednostki I stopnia (§ 7 ust. 1–2 rozp.)
   → Długotrwałość postępowań: problem systemowy (RPO/MZ — 2024)
 
 Roszczenia pracownicze: jednorazowe odszkodowanie ZUS + roszczenia KC od pracodawcy
@@ -416,11 +430,12 @@ Definicja:
 
 Pensum: różne dla różnych stanowisk (art. 42 ust. 3 KN), np.:
   Nauczyciel szkoły podst./ponadpodst.: 18 godz. tygodniowo
-  Nauczyciel przedszkola: 25 godz.
-  Pedagog/psycholog szkolny: 22 godz.
+  Nauczyciel przedszkola: 25 godz. (grupy dzieci 6-letnich: 22 godz.)
+  Pedagog/psycholog szkolny: wymiar ustala organ prowadzący, najwyżej 22 godz. (art. 42 ust. 7)
 
 Limit godzin ponadwymiarowych: max 1/4 tygodniowego pensum; za zgodą nauczyciela do 1/2
-  (art. 35 ust. 1 KN); nauczyciele zawodu za zgodą także powyżej 1/2 (ust. 1a)
+  (art. 35 ust. 1 KN); nauczyciele zawodu za zgodą także powyżej 1/2 (ust. 1a);
+  kobieta w ciąży i osoba wychowująca dziecko do lat 4 — wyłącznie za zgodą (ust. 4)
 
 MRiPS X kadencja: 24 dni okazjonalnej pracy zdalnej dla nauczycieli —
   nie proporcjonalne do wymiaru etatu.
@@ -497,7 +512,9 @@ Czynniki oceny (art. 224 ust. 3 PZP — weryfikuj):
   → legalność zatrudnienia i obowiązki publicznoprawne
   → pomoc publiczna
 
-Tryb: zamawiający WZYWA do wyjaśnień — brak wyjaśnień LUB wyjaśnienia
+Tryb: zamawiający WZYWA do wyjaśnień, gdy cena budzi wątpliwości (ust. 1), a gdy jest niższa o co najmniej 30% od wartości
+zamówienia z VAT lub średniej ofert — obowiązkowo, chyba że rozbieżność jest oczywista (ust. 2 pkt 1); że cena nie jest
+rażąco niska, wykazuje wykonawca (ust. 5) — brak wyjaśnień LUB wyjaśnienia
 niewystarczające → odrzucenie oferty (art. 226 ust. 1 pkt 8 i art. 224 ust. 6 PZP)
 
 UWAGA: do średniej wlicza się oferty niepodlegające odrzuceniu na podstawie
@@ -594,16 +611,20 @@ NARUSZENIE PRAWA (przedmiot zgłoszenia):
     ochrona prywatności i danych osobowych, prawo konkurencji
 
 Kanały zgłoszeń:
-  → wewnętrzny (u podmiotu prawnego — obowiązek, gdy pracę zarobkową wykonuje co najmniej 50 osób, także poza stosunkiem pracy, art. 23)
+  → wewnętrzny (u podmiotu prawnego — obowiązek, gdy pracę zarobkową wykonuje co najmniej 50 osób, także poza stosunkiem pracy, art. 23;
+    próg nie dotyczy podmiotów z sektora finansowego, AML, bezpieczeństwa transportu i ochrony środowiska objętych aktami UE
+    — ust. 3; z obowiązku zwolnione są jednostki gmin i powiatów poniżej 10 000 mieszkańców — ust. 5)
   → zewnętrzny (Rzecznik Praw Obywatelskich + organy branżowe)
   → publiczne ujawnienie (warunki szczególne)
 
 Ochrona sygnalisty:
-  → zakaz działań odwetowych (wykazywalnych lub grożących)
+  → zakaz działań odwetowych oraz ich prób i gróźb (art. 11)
+  → warunek: uzasadnione podstawy, by sądzić, że informacja jest prawdziwa i dotyczy naruszenia prawa (art. 6)
   → ciężar dowodu: pracodawca musi wykazać brak związku działania odwetowego
     ze zgłoszeniem (odwrócony ciężar dowodu — art. 12 ustawy)
 
-Reguła: RPO = Centralny Organ Zewnętrzny w Polsce (art. 30 ust. 2 i art. 31 ustawy)
+Reguła: zgłoszenie zewnętrzne nie wymaga uprzedniego wewnętrznego (art. 30 ust. 1). RPO przyjmuje je i przekazuje właściwemu
+organowi; sam rozpatruje tylko sprawy z art. 3 ust. 1 pkt 17, gdy inny organ nie jest właściwy (art. 31 ust. 1 pkt 2–3)
 Weryfikuj: ELI (RZĄD 1) → Dz.U. 2024 poz. 928 (nowelizacje 2025?)
 ```
 
@@ -625,6 +646,9 @@ PODSTAWA: art. 6 ust. 1 lit. f RODO:
   wobec tych interesów mają interesy lub podstawowe prawa i wolności osoby,
   której dane dotyczą [...], w szczególności gdy osoba, której dane dotyczą,
   jest dzieckiem."
+
+WYŁĄCZENIE: lit. f nie stosuje się do przetwarzania przez organy publiczne w ramach realizacji ich zadań (art. 6 ust. 1
+  akapit drugi RODO)
 
 TEST 3-ETAPOWY (LIA — Legitimate Interest Assessment):
   Etap 1: CZY ISTNIEJE UZASADNIONY INTERES?
@@ -661,8 +685,10 @@ DECYZJE UODO — PRZYKŁADY (zweryfikowane):
     → Bank przetwarza dane w związku z umową po jej wygaśnięciu
       (dochodzenie/obrona roszczeń)
     → Monitoring wizyjny w celach bezpieczeństwa (przy proporcjonalności)
-    → Retencja danych kandydatów do pracy 3 lata (NSA III OSK 2700/22, 20.02.2024)
-    → Marketing bezpośredni wobec klientów (istniejąca relacja — motyw 47)
+    → Retencja danych kandydata na wypadek roszczeń z rekrutacji, do ich przedawnienia (NSA III OSK 2700/22, 20.02.2024;
+      3 lata to okres z polityki spółki, nie ogólna norma)
+    → Marketing bezpośredni wobec klientów (istniejąca relacja — motyw 47); po sprzeciwie trzeba zaprzestać bez ważenia
+      interesów (art. 21 ust. 3 RODO)
 
   ❌ NIEDOPUSZCZALNE:
     → Udostępnienie danych osoby w upadłości z MSG gdy "negatywnie wpływa na
@@ -711,8 +737,9 @@ HARMONOGRAM WEJŚCIA W ŻYCIE (rozporządzenie weszło w życie 01.08.2024,
 
 DEFINICJA — SYSTEM AI WYSOKIEGO RYZYKA (art. 6 + Annex III):
   System AI uznaje się za system wysokiego ryzyka, jeżeli jest przeznaczony
-  do użycia w jednym z obszarów Annex III, CHYBA ŻE nie ma znaczącego wpływu
-  na wynik procesu decyzyjnego (wyjątek z art. 6 ust. 3).
+  do użycia w jednym z obszarów Annex III, CHYBA ŻE spełnia jeden z warunków
+  a–d z art. 6 ust. 3 i nie stwarza znaczącego ryzyka szkody. System profilujący osoby fizyczne jest ZAWSZE systemem
+  wysokiego ryzyka (art. 6 ust. 3 akapit ostatni).
 
   ⚠️⚠️ NAJWAŻNIEJSZE DLA DR-04 (PRAWO PRACY) — Annex III pkt 4:
   Systemy AI przeznaczone do:
@@ -767,13 +794,16 @@ PRAKTYCZNE ZASTOSOWANIE — PYTANIA DLA KLIENTA (DR-04 intake):
     z elementami AI (np. analiza produktywności, keystroke logging z ML)?
   → Jeśli TAK: od 02.12.2027 pracodawca jako podmiot stosujący system wysokiego ryzyka
     ma obowiązki z art. 26: nadzór ludzki, stosowanie zgodnie z instrukcją, informowanie
-    pracowników; FRIA (art. 27) tylko podmioty publiczne i prywatne świadczące usługi publiczne
+    pracowników; FRIA (art. 27): podmioty publiczne, prywatne świadczące usługi publiczne oraz stosujące systemy
+    z załącznika III pkt 5 lit. b i c
   → Pracownik dotknięty decyzją AI: prawo do informacji o logice działania
-    systemu + prawo do interwencji ludzkiej (art. 22 RODO + AI Act)
+    systemu + prawo do interwencji ludzkiej (art. 22 RODO — tylko decyzje oparte wyłącznie na automatyzacji);
+    prawo do wyjaśnienia roli systemu w decyzji: art. 86 AI Act
 
 REGUŁA PROCESOWA: spór o zwolnienie/nieawansowanie z udziałem systemu AI
   od 02.12.2027 — pracownik może żądać: (1) informacji czy w procesie decyzyjnym
-  użyto systemu wysokiego ryzyka, (2) dokumentacji FRIA, gdy pracodawca podlega art. 27, (3) wykazania
+  użyto systemu wysokiego ryzyka, (2) wyjaśnienia roli systemu w decyzji (art. 86 AI Act; wyniki FRIA zgłasza się organowi nadzoru rynku,
+  art. 27 ust. 3 — pracownik nie ma z tego przepisu prawa do dokumentacji), (3) wykazania
   nadzoru ludzkiego nad decyzją. Brak tych elementów = naruszenie AI Act,
   możliwy argument o wadliwości procedury (KP) + naruszeniu art. 22 RODO.
 

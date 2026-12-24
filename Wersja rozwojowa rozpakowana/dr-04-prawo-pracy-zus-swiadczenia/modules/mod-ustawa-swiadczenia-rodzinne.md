@@ -148,7 +148,7 @@ doradzaniem klientowi w oparciu o te liczby.
 
 ---
 
-## ⭐ USTAWA "ZA ŻYCIEM" (ustawa z 4.11.2016 o wsparciu kobiet w ciąży i rodzin) — dodane 2026-07-20
+## ⭐ USTAWA "ZA ŻYCIEM" (ustawa z 4.11.2016 o wsparciu kobiet w ciąży i rodzin, t.j. Dz.U. 2024 poz. 1829) — dodane 2026-07-20
 
 ```
 □ PRZEDMIOT: jednorazowe świadczenie 4000 ZŁ z tytułu URODZENIA

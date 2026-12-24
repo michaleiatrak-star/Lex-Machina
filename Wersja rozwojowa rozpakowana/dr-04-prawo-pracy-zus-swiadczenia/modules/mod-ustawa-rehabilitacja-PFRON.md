@@ -147,12 +147,12 @@ Stosuj bezwzględnie `shared/DISABILITY-FUNCTIONAL-ASSESSMENT.md`.
 ### Akty do kontroli ISAP
 
 - ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych;
-- rozporządzenie w sprawie orzekania o niepełnosprawności i stopniu niepełnosprawności;
+- rozporządzenie w sprawie orzekania o niepełnosprawności i stopniu niepełnosprawności (t.j. Dz.U. 2026 poz. 677);
 - ustawa o świadczeniu wspierającym;
 - akty PFRON;
 - ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami;
 - KPA, jeżeli procedura administracyjna;
-- KPC, jeżeli odwołanie do sądu pracy i ubezpieczeń społecznych.
+- KPC przy orzeczeniach o niepełnosprawności: powiatowy zespół → wojewódzki zespół (art. 6 ust. 1) → odwołanie do sądu pracy i ubezpieczeń społecznych (art. 6c ust. 8), sąd rejonowy (art. 477⁸ § 2 pkt 4 KPC), miesiąc od doręczenia (art. 477⁹ § 1 KPC) — nie WSA.
 
 ### Matryca funkcjonalna
 

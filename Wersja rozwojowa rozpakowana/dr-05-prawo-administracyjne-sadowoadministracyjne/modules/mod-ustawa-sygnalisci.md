@@ -54,7 +54,7 @@ Ochrona sygnalisty zgłaszającego naruszenia: dobór kanału zgłoszenia (wewn�
   to ZNACZY: pracownik zgłaszający WYŁĄCZNIE naruszenie prawa pracy/BHP
   (bez elementu z innej dziedziny katalogu, np. korupcji) NIE korzysta
   z trybu/ochrony TEJ ustawy — ma inną, wcześniejszą podstawę ochrony
-  przed odwetem (nowelizacja KP z 21.11.2008), oraz zwykłą skargę
+  przed odwetem (art. 18³ᵉ KP), oraz zwykłą skargę
   pracowniczą do PIP (NIE tryb "sygnalisty")
 □ Czy naruszenie mieści się w zakresie dyrektywy/ustawy (katalog art. 3 —
   BEZ prawa pracy/BHP, patrz wyżej)?

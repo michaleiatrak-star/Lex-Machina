@@ -4,7 +4,7 @@
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 2, 6, 8, 9, 13, 16, 19, 21, 22).
 **Stan prawny na dzień:** 2026-12-19 (zmiany późniejsze sprawdź w ELI).
 
-Pobyt stały na podstawie Karty Polaka (UoC) i repatriacja → `mod-ustawa-cudzoziemcy.md`.
+Pobyt stały na podstawie Karty Polaka (UoC) i wiza w celu repatriacji → `mod-ustawa-cudzoziemcy.md`. Nabycie obywatelstwa i pomoc dla repatrianta: ustawa o repatriacji, t.j. Dz.U. 2026 poz. 90 (bez modułu — czytaj w ELI).
 
 ## Kwalifikatory
 
