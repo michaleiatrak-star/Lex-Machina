@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.75 (2026-12-25): MOD-OPLATY wczytywany przy pozwie i środkach zaskarżenia; zasada doliczania do WPS odsetek od innej kwoty niż dochodzona (art. 19-21 KPC, SN II CZ 13/10)
 - 5.74 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 - 5.73 (2026-12-22): Wyróżnienia w uzasadnieniu: każdy punkt zaczyna się numerem i krótką wytłuszczoną tezą, bez wytłuszczeń wewnątrz zdań (FORMAL-CHECK, MOD-SZABLONY, M4-struktura)
 - 5.72 (2026-12-22): Jedna odpowiedź użytkownika zamyka zatrzymanie: PRE-W2 GATE-STOP i CHECKPOINT-W2 nie zadają tego samego pytania drugi raz

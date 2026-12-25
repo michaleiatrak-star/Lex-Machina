@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-ef958e520993120e3bb1b802cf7a9c1b4aff23af829df669b80e21ddf7d407fc  ./SKILL.md
+b30d480b876655027c63739f40a741329e28a4e13e919dda5714df37d8d30456  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 7a2d94df22a28c3594c7a21b2360e3d2d4db5bd486a60aa9bd358fc17da42059  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -27,7 +27,7 @@ d45616ef383f343b7612fd496216bde0b2dff13a7b8fe93138277d81be10c445  ./krajowe/anal
 0ffed6e729de6728dc38e806f23d7b39fcfe0ecebae45c1ff5b0e408bad166ab  ./krajowe/audyt-systemu-v4/PRAWO-PL.md
 4e80c91611b0edf3da5163919def8b2e417efcdbcf80d81d8b5ea25d767ab922  ./krajowe/pisma-procesowe-v3/PRAWO-PL.md
 146ca5dbe125be22d25b1d237c9dc74f8334ae000aa1ba513cc36228b84a6cc0  ./krajowe/pisma-procesowe-v3/SZABLONY-PODSTAWY.md
-86eebcf1d37eeb773d8f1da5b467855be6937806ab59680e9637811b0a459cdc  ./krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md
+2f718d4b134d638adab815f0de85bdaab892eabf59c48a6db4a72a2db63ffa6a  ./krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md
 e6972d0a8a463154d3d215535e87acb702cbf09813d6bf5296632b7540a24cf2  ./krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
 f162e83f09b6cce86c3426bebb86d73fa136dd94cf3f36aef06e7cb6063e88ed  ./krajowe/pisma-procesowe-v3/modules/MOD-PRAWO.md
 6a450c15027a29c72890548faf583294ca507c767043b315c4764f57a3f1fd83  ./krajowe/pisma-procesowe-v3/references/W3-PODMIOT-GATE.md
@@ -60,4 +60,4 @@ a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-4589e59de1b0dbc5043dbd60985185728873612d930d5c6dfd0b0eefbab7c758  ./references/CHANGELOG.md
+87d755bd9af8c66536d5ea6c9392acae08eefb910a2db2fd5ebab295fd9a4564  ./references/CHANGELOG.md

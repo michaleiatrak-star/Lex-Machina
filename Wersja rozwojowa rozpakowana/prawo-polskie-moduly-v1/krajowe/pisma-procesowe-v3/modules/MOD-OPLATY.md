@@ -30,6 +30,17 @@ na wniosek**. Porada „proszę wnieść o zwolnienie" jest tam sprzeczna z usta
 satelicką** (rejestr: `prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md` sekcja 7); w razie rozbieżności
 wiąże plik kanoniczny, a nad nim treść przepisu.
 
+### WPS przed opłatą — art. 19–21 KPC (`Dz.U. 2026 poz. 468`)
+
+✅ [VER] RZĄD 1 2026-12-25 — odczyt treści art. 19, 20 i 21 KPC.
+
+1. Roszczenie pieniężne: WPS = podana kwota (art. 19 § 1). Kilka roszczeń: zlicz ich wartość (art. 21).
+2. Odsetki żądane obok roszczenia głównego, od kwoty dochodzonej w pozwie: poza WPS (art. 20).
+3. ⛔ **Odsetki od innej kwoty niż dochodzona** (najczęściej od części zapłaconej z opóźnieniem przed pozwem)
+   to samodzielne roszczenie: ich wartość **dolicz do WPS**, bez względu na to, czy żądasz ich sumą, czy przez kwotę,
+   okres i stopę (postanowienie SN z 22.04.2010, II CZ 13/10, odczytane w karcie sn.pl 2026-12-25).
+4. W pozwie pokaż składniki WPS, potem licz opłatę. Kolejność działań: WPS → próg albo 5 % → ułamek z art. 19 KSCU.
+
 ### Progi WPS — art. 13 ust. 1 i 2 KSCU
 
 ⛔ **Naprawa 2026-09-12.** Poprzednia wersja tej tabeli wiązała progi
