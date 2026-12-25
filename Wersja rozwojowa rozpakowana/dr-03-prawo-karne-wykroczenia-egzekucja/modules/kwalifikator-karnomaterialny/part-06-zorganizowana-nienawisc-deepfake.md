@@ -151,6 +151,9 @@ Mały świadek koronny (art. 60 §3-4 KK) — na wniosek prokuratora nadzwyczajn
   (§ 3 — obligatoryjne, § 4 — fakultatywne)
   (nie pełne zwolnienie) w zamian za ujawnienie informacji organom
   ścigania — dostępny szerzej niż "duży" świadek koronny.
+Niekaralność z art. 259 KK — nie podlega karze za art. 258, kto dobrowolnie odstąpił od udziału
+  w grupie/związku i ujawnił organowi ścigania WSZYSTKIE istotne okoliczności czynu albo zapobiegł
+  popełnieniu zamierzonego przestępstwa; sprawdź przed art. 60 i świadkiem koronnym.
 Rozszerzona konfiskata (art. 45 §2 KK) — domniemanie, że mienie objęte we władanie
   w okresie 5 LAT przed czynem (do wyroku) pochodzi z przestępstwa, chyba że sprawca lub
   zainteresowany obali domniemanie. Warunek: korzyść znacznej wartości ALBO przestępstwo,
@@ -235,6 +238,7 @@ START: Czy wypowiedź/zachowanie dotyczy narodowości/etniczności/rasy/
 │  → przemoc lub groźba bezprawna z powodu przynależności POLITYCZNEJ → art. 119 KK
 │  → w pozostałych wypadkach: poza zakresem art. 256/257 → rozważ art. 212 KK
 │    (zniesławienie, prywatnoskargowe) lub art. 216 KK (zniewaga)
+│    przy groźbie lub przemocy: art. 190 KK (na wniosek), art. 157, 217 KK
 │
 └─ TAK → KROK 2: Czy doszło do PRZEMOCY lub GROŹBY BEZPRAWNEJ (nie tylko
          słów)?

@@ -20,7 +20,7 @@
 
 ## Ustanowienie
 
-Art. 2 ust. 1 — do ustanowienia wymagane są umowa zastawnicza (zastawca uprawniony do rozporządzania — zastawnik) **i** wpis do rejestru zastawów; ust. 2 — przedmiot może pozostać u zastawcy lub osoby trzeciej. Sama umowa nie tworzy zastawu.
+Art. 2 ust. 1 — do ustanowienia wymagane są umowa zastawnicza (zastawca uprawniony do rozporządzania — zastawnik) **i** wpis do rejestru zastawów; ust. 2 — przedmiot może pozostać u zastawcy lub osoby trzeciej. Sama umowa nie tworzy zastawu; umowa wymaga formy pisemnej pod rygorem nieważności (art. 3 ust. 1).
 
 ## Przedmiot zabezpieczenia
 

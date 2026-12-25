@@ -10,7 +10,7 @@
 ## PRAWA ZATRZYMANEGO — ABSOLUTNY PRIORYTET
 ```
 OD CHWILI ZATRZYMANIA — ŻĄDAJ NATYCHMIAST:
-  □ Prawo do kontaktu z adwokatem (art. 245 §1 KPK) — ZANIM zeznasz
+  □ Prawo do kontaktu z adwokatem lub radcą prawnym (art. 245 §1 KPK) — ZANIM zeznasz
   □ Prawo do informacji o przyczynie zatrzymania (art. 244 §2 KPK)
     [OD 2027-03-01: 2026/1657] pouczenie z § 2 obejmie też prawo i termin dochodzenia
     odszkodowania i zadośćuczynienia za niewątpliwie niesłuszne zatrzymanie (do 2027-02-28 — bez tego elementu)
@@ -19,6 +19,7 @@ OD CHWILI ZATRZYMANIA — ŻĄDAJ NATYCHMIAST:
   □ Prawo do tłumacza (art. 72 KPK) — gdy nie władasz językiem polskim
   □ Prawo do lekarza (gdy stan zdrowia wymaga)
   □ Zażalenie do sądu na zatrzymanie: zasadność, legalność, prawidłowość (art. 246 §1 KPK)
+    termin 7 dni (art. 460 KPK); sąd rejonowy miejsca zatrzymania lub prowadzenia postępowania (art. 246 §2)
 
 CZEGO NIE ROBIĆ:
   → NIE składaj wyjaśnień bez adwokata — nawet „niewinne" słowa szkodzą

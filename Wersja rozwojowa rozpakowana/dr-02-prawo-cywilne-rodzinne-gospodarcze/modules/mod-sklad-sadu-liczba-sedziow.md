@@ -71,15 +71,19 @@ ZASADA (art. 47 §1 KPC): w PIERWSZEJ instancji sąd rozpoznaje sprawy
   ⚠️ ZAŻALENIA „POZIOME” — TRZECH SĘDZIÓW: do innego składu sądu I
     instancji (art. 394¹ᵃ §1²), do innego składu sądu II instancji
     (art. 394² §1³), w egzekucji do sądu, który wydał postanowienie
-    (art. 767⁴ §1¹); odrzucenie takiego zażalenia z art. 394¹ᵃ i 394² — 1 sędzia
+    (art. 767⁴ §1¹; wyjątki z §1² i §1³ — sąd II instancji, 1 sędzia, §1⁴); odrzucenie takiego zażalenia z art. 394¹ᵃ i 394² — 1 sędzia
   ⭐ WYJĄTEK: TRZECH SĘDZIÓW w apelacji (art. 367¹ §1): pkt 1 — prawa
     majątkowe, gdy wartość przedmiotu zaskarżenia choćby w jednej
     apelacji przekracza milion złotych; pkt 2 — sprawy rozpoznawane w I
-    instancji przez sąd okręgowy jako właściwy rzeczowo; pkt 3 — sprawy
+    instancji przez sąd okręgowy jako właściwy rzeczowo, z uwzględnieniem
+    pkt 1 (o prawa majątkowe z zaskarżeniem do 1 mln zł — 1 sędzia); pkt 3 — sprawy
     rozpoznane w I instancji w składzie trzech sędziów (art. 47 §4);
     §2 — w tych sprawach na posiedzeniu niejawnym 1 sędzia, z wyjątkiem
     postanowienia z art. 224 §3 i wyroku; §3 — prezes może zarządzić
     skład trzech sędziów w sprawie jednoosobowej
+  ⚠️ KREDYTY CHF: apelację rozpoznaje 1 sędzia bez względu na wartość, każde zażalenie — 1 sędzia
+    (art. 11 ustawy z 29.05.2026, Dz.U. 2026 poz. 985; skład 3 wyznaczony wcześniej orzeka nadal, art. 17 ust. 1)
+    → `mod-ustawa-frankowa-2026-procedura.md`
   ⭐ DODATKOWA MOŻLIWOŚĆ ROZSZERZENIA składu — PREZES SĄDU decyduje:
     jeżeli USTAWA przewiduje rozpoznanie sprawy w II instancji w
     składzie JEDNEGO sędziego — PREZES SĄDU MOŻE mimo to ZARZĄDZIĆ
@@ -205,7 +209,7 @@ Potwierdzone w 8+ zgodnych, jednolitych źródłach (arslege.pl
 | KPC zażalenie | Zasada ogólna (art. 397 §1)                 | 1 sędzia                 |
 | KPC zażalenie | „Poziome” (art. 394¹ᵃ, 394², 767⁴ §1¹)      | 3 sędziów                |
 | KPC apelacja | Zasada ogólna (po reformie art. 367¹)        | 1 sędzia                 |
-| KPC apelacja | art. 367¹ §1 pkt 1–3 (WPZ > 1 mln zł, SO w I inst., art. 47 §4) | 3 sędziów |
+| KPC apelacja | art. 367¹ §1 pkt 1–3 (prawa majątkowe z WPZ > 1 mln zł; SO w I inst. — majątkowe tylko powyżej tej kwoty; art. 47 §4) | 3 sędziów |
 | KPC apelacja | Decyzja prezesa sądu (zawiłość/precedens)     | 3 sędziów (uznaniowo)    |
 | SN kasacja   | Przedsąd (przyjęcie do rozpoznania)           | 1 sędzia                 |
 | SN kasacja   | Rozpoznanie merytoryczne                      | 3 sędziów                |

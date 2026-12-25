@@ -49,6 +49,9 @@ Przy zarzucie dotyczącym legalności wykonywania kary odróżnij:
 
 Nie kieruj każdej skargi bezpośrednio do sądu penitencjarnego bez ustalenia
 właściwego trybu z KKW.
+Skarga na decyzję z powodu niezgodności z prawem: 7 dni od ogłoszenia lub doręczenia,
+za pośrednictwem organu, który ją wydał (art. 7 § 1 i 3 KKW); inna skarga: 7 dni od dowiedzenia
+się o zdarzeniu (art. 6 § 4 KKW).
 
 ## 4. Art. 37 i uczestnictwo społeczeństwa — art. 38–43
 

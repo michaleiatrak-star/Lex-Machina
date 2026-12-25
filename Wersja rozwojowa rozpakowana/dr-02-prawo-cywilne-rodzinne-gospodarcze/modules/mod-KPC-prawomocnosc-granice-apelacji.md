@@ -287,6 +287,7 @@ do upływu terminu do wniesienia skargi (§ 3).
 - § 1²: nowe fakty i dowody — uprawdopodobnienie, że nie mogły być powołane w I instancji albo potrzeba wynikła później.
 - § 1³: fakt z nagrania — wskazać część zapisu.
 - § 2: sprawy majątkowe — wartość przedmiotu zaskarżenia.
+- art. 374: chcesz rozprawy — wniosek zgłoś w apelacji albo w odpowiedzi na apelację (2 tygodnie od doręczenia odpisu, art. 373¹); bez niego sąd może rozpoznać sprawę na posiedzeniu niejawnym.
 
 #### Granice i skutki
 - art. 378 § 1: sąd II instancji rozpoznaje sprawę w granicach apelacji; z urzędu tylko nieważność w granicach zaskarżenia. Zarzuty procesowe wiążą sąd, więc niepodniesionych nie zbada; prawo materialne stosuje z urzędu, nie jest związany zarzutami (uchwała 7 sędziów SN, zasada prawna, 31.01.2008, III CZP 49/07).
@@ -304,7 +305,7 @@ do upływu terminu do wniesienia skargi (§ 3).
 4. **Rozdziel błąd subsumcji od błędu ustaleń.** Przed zarzutem prawa materialnego sprawdź, czy sąd nie zastosował prawa poprawnie do błędnie ustalonych faktów — wtedy właściwy jest zarzut ustaleń (art. 368 § 1¹), a zarzut materialny jest wtórny (P1, P3).
 5. **Zarzut prawa materialnego wskazuje skutek dla rozstrzygnięcia** (jaki wynik przy prawidłowej wykładni/zastosowaniu) (P1).
 6. **Typowe błędy (P1):** nieważność bez podstaw (np. powaga rzeczy osądzonej bez wskazania sprawy i sygnatury); zarzut pominięcia dowodu bez wykazania jego istotności; błędne przypisanie przyznania faktu (art. 229); błędne przytoczenie treści zeznań lub dokumentu; zarzut wobec opinii biegłego bez wskazania wewnętrznej sprzeczności i bez wniosku o opinię uzupełniającą.
-7. **Nowe dowody w apelacji (P2):** apelacja nie służy powtórzeniu postępowania; art. 381 KPC „nie wyklucza uwzględnienia przez sąd drugiej instancji nowych faktów, choćby strona mogła je powołać” wcześniej (wyrok SN z 12.09.2000, I PKN 28/00; [VER] SAOS 79910, 2026-12-23); brak adwokata w I instancji nie jest samodzielną podstawą powołania nowych faktów (SN V CKN 1269/00, 16.05.2002; tekstu brak w bazie SN, potwierdza SN V CSK 192/16, 2026-12-23). Uprawdopodobnienie z art. 368 § 1² w samej apelacji, z dowodem na brak winy.
+7. **Nowe dowody w apelacji (P2):** apelacja nie służy powtórzeniu postępowania; art. 381 KPC „nie wyklucza uwzględnienia przez sąd drugiej instancji nowych faktów, choćby strona mogła je powołać” wcześniej (wyrok SN z 12.09.2000, I PKN 28/00; [VER] SAOS 79910, 2026-12-23); brak adwokata w I instancji nie jest samodzielną podstawą powołania nowych faktów (SN V CKN 1269/00, 16.05.2002; tekstu brak w bazie SN; SN V CSK 192/16 powołuje ten wyrok tylko ogólnie przy art. 381, tezy o braku adwokata nie przytacza — sprawdź przed powołaniem). Uprawdopodobnienie z art. 368 § 1² w samej apelacji, z dowodem na brak winy.
 8. **Postanowienia niezaskarżalne:** gdy wpływały na wynik (np. oddalenie wniosku dowodowego), wniosek z art. 380 w apelacji; bez niego sąd ich nie bada. Strona z zawodowym pełnomocnikiem traci zarzut uchybienia procesowego, jeżeli nie zgłosiła zastrzeżenia do protokołu najpóźniej na kolejnym posiedzeniu (art. 162; wyjątki § 3) → `mod-KPC-art162-zastrzezenie-protokol.md`.
 
 ### SO-2 — Zażalenie cywilne (pionowe i poziome)

@@ -59,13 +59,13 @@ Inne moduły (nie powtarzaj):
 
 | Roszczenie | Termin | Przepis |
 |---|---|---|
-| sprzedaż w zakresie działalności przedsiębiorstwa sprzedawcy (cena) | 2 lata | art. 554 |
+| sprzedaż w zakresie działalności przedsiębiorstwa sprzedawcy (cena) | 2 lata, koniec na ostatni dzień roku kalendarzowego (art. 118 zd. 2) | art. 554 |
 | rękojmia: stwierdzenie wady | 2 lata ruchomość / 5 lat nieruchomość od wydania | art. 568 § 1 |
 | rękojmia: usunięcie wady / wymiana | 1 rok od stwierdzenia wady (konsument: nie przed upływem terminów z § 1) | art. 568 § 2 |
 | użyczenie (szkoda, nakłady) | 1 rok od zwrotu rzeczy | art. 719 |
 | rachunek bankowy | 2 lata (poza zwrotem wkładów oszczędnościowych) | art. 731 |
-| przewóz osób / rzeczy | 1 rok | art. 778, 792 |
+| przewóz osób / rzeczy | 1 rok; gdy stosuje się Prawo przewozowe (Dz.U. 2024 poz. 1262): 1 rok, a zwłoka bez ubytku lub uszkodzenia przesyłki — 2 miesiące od wydania; przed pozwem reklamacja lub wezwanie do zapłaty | art. 778, 792; Prawo przewozowe art. 75, 77 |
 | kontraktacja | 2 lata od spełnienia (lub terminu) świadczenia producenta | art. 624 |
-| spedycja | 1 rok | art. 803 |
+| spedycja | 1 rok; roszczenia spedytora do przewoźników i dalszych spedytorów — 6 miesięcy od naprawienia szkody albo wytoczenia przeciwko niemu powództwa | art. 803, 804 |
 | hotel (rzeczy wniesione) | 6 miesięcy od dowiedzenia się o szkodzie, najpóźniej rok od końca korzystania z usług | art. 848 |
 | odwołanie darowizny (niewdzięczność) | 1 rok od dowiedzenia się (zawity) | art. 899 § 3 |

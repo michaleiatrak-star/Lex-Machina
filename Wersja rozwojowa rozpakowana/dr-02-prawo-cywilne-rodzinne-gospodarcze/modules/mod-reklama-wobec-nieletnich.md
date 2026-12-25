@@ -69,7 +69,11 @@ MECHANIZM NARUSZENIA zidentyfikowany przez UOKiK: budowanie ATMOSFERY
   → może spełniać przesłanki AGRESYWNEJ PRAKTYKI RYNKOWEJ naruszającej
   ZBIOROWE INTERESY KONSUMENTÓW
 
-SANKCJA GROŻĄCA: kara do 10% ROCZNEGO OBROTU podmiotu
+STAN: w lipcu 2026 Prezes UOKiK wszczął postępowania i postawił zarzuty
+  obu influencerom (komunikat UOKiK z 15.07.2026)
+
+SANKCJA GROŻĄCA: kara do 10% ROCZNEGO OBROTU podmiotu; osoba zarządzająca,
+  która umyślnie dopuściła do naruszenia — do 2 000 000 zł (art. 106b uokik)
 ```
 
 **Znaczenie praktyczne:** to POKAZUJE, że zakaz NIE ogranicza się do
@@ -110,8 +114,10 @@ ORGAN: Krajowa Rada Radiofonii i Telewizji (KRRiT) — kontroluje media
 ## 4. PRZEPISY BRANŻOWE DODATKOWE (sprawdź przy konkretnym produkcie)
 
 ```
-□ Ustawa o bezpieczeństwie żywności i żywienia — szczególne zasady dla
-  reklamy ŻYWNOŚCI kierowanej do dzieci
+□ Ustawa o bezpieczeństwie żywności i żywienia — w jednostkach systemu oświaty zakaz reklamy
+  i promocji ŻYWNOŚCI spoza grup dopuszczonych tam do sprzedaży (art. 52c ust. 2); reklama
+  preparatów do początkowego żywienia niemowląt tylko w publikacjach popularnonaukowych
+  o opiece nad dzieckiem lub naukowych (art. 25)
 □ Prawo farmaceutyczne — reklama LEKU nie może być kierowana do dzieci (art. 53 ust. 3)
 □ Ustawa o wychowaniu w trzeźwości (t.j. Dz.U. 2023 poz. 2151, art. 13¹) — zakaz reklamy ALKOHOLU
   z WYJĄTKIEM PIWA: jego reklama jest dozwolona warunkowo (m.in. nie może być kierowana do
@@ -137,8 +143,9 @@ WYKRACZAJĄCE POZA ustawowe minimum:
 □ Zakaz kierowania przekazu, że produkt zapewni dziecku PRZEWAGĘ nad
   rówieśnikami (psychologiczną lub społeczną)
 □ Zakaz PODWAŻANIA autorytetu DOROSŁYCH
-□ Zakaz PROMOWANIA nadmiernej konsumpcji wśród dzieci
-□ Ograniczenie EKSPOZYCJI aktorów dziecięcych w reklamach do zakresu
+□ Zakaz PROMOWANIA nadmiernej konsumpcji wśród dzieci (nie rozdz. IV, lecz
+  Załącznik nr 3 „Karta Ochrony Dzieci w Reklamie”, art. 5)
+□ Ograniczenie EKSPOZYCJI aktorów dziecięcych w reklamach (Załącznik nr 3, art. 3) do zakresu
   UZASADNIONEGO naturą produktu/koncepcją przekazu (nie nadużywanie
   "uroczości" dzieci ponad potrzebę)
 □ Wartość produktu w reklamie NIE MOŻE być przedstawiana w sposób
@@ -176,6 +183,9 @@ ktoś inny.
 □ Czy medium to TV/radio (dodatkowo KRRiT, art. 16b/53 uRTV), VOD (art. 16b ust. 1–3a przez
   art. 47k), platforma udostępniania wideo — przekazy jej dostawcy (art. 16b ust. 1–3 przez
   art. 47q), czy inne treści w internecie (głównie UOKiK, UPNPR)?
+□ Czy reklama na platformie internetowej opiera się na PROFILOWANIU — platforma nie może
+  jej prezentować, gdy wie z wystarczającą pewnością, że odbiorca jest MAŁOLETNI
+  (art. 28 ust. 2 rozporządzenia 2022/2065, DSA)
 □ Czy produkt podlega DODATKOWYM ograniczeniom branżowym (żywność,
   leki, alkohol, tytoń)?
 □ Czy twórca treści to INFLUENCER — sprawdź, czy treść "rozrywkowa"

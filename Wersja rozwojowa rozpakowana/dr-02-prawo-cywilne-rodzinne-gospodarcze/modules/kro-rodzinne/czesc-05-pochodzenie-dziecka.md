@@ -178,10 +178,15 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
    □ MOŻLIWE PRZED URODZENIEM dziecka już POCZĘTEGO (art. 75 KRO);
      NIEDOPUSZCZALNE po osiągnięciu przez dziecko pełnoletności
      (art. 76 § 1) i gdy toczy się sprawa o ustalenie ojcostwa (art. 72 § 2)
+   □ Uznający lub matka od 16 lat bez pełnej zdolności do czynności
+     prawnych — oświadczenie TYLKO przed sądem opiekuńczym (art. 77)
    □ BEZPŁATNE (opłata sądowa dotyczy TYLKO ścieżki sądowej)
    □ Szczególny wariant przy PROKREACJI MEDYCZNIE WSPOMAGANEJ z użyciem
      komórek/zarodka od ANONIMOWEGO DAWCY — mężczyzna może oświadczyć
-     PRZED poczęciem, że będzie ojcem, z potwierdzeniem kobiety
+     TYLKO przed kierownikiem USC i PRZED przeniesieniem komórek/zarodka
+     do organizmu kobiety, że będzie ojcem; kobieta potwierdza
+     jednocześnie albo w 3 MIESIĄCE; skuteczne, gdy dziecko urodziło się
+     w ciągu 2 LAT od oświadczenia mężczyzny (art. 75¹)
 
 3. SĄDOWE USTALENIE OJCOSTWA (art. 84-86 KRO) — gdy NIE DOSZŁO do
    uznania (spór/odmowa/brak porozumienia):
@@ -285,6 +290,9 @@ BEZSKUTECZNOŚĆ UZNANIA OJCOSTWA:
     urodzenia. Art. 64–65 odpowiednio.
   Matka, która potwierdziła (art. 79): odpowiednio jak mężczyzna.
   Po pełnoletności dziecka — ani matka, ani uznający (art. 80).
+  Po śmierci dziecka — niedopuszczalne, chyba że zmarło po wszczęciu
+    postępowania (art. 83 § 1); wyjątki: uznanie po śmierci dziecka
+    (art. 83 § 2) i prokurator (art. 86).
   Dziecko (art. 81 § 2): po pełnoletności — ROK od dowiedzenia się; gdy
     wcześniej — rok od pełnoletności.
   Procedura medycznie wspomaganej prokreacji (art. 81¹): bezskuteczność
@@ -307,10 +315,12 @@ kobieta, która je URODZIŁA (surogatka), niezależnie od materiału
 genetycznego — rodzice INTENCJONALNI nie mają automatycznego statusu.
 
 SKUTKI: umowa o macierzyństwo zastępcze — wg dominującego poglądu
-BEZWZGLĘDNIE NIEWAŻNA (art. 58 §1 KC). Możliwy zbieg z art. 211a §2 KK
-("nielegalna adopcja") — głównie przy surogacji KOMERCYJNEJ; surogacja
-ALTRUISTYCZNA (bez korzyści majątkowej) prawdopodobnie poza tym
-przepisem. Surogacja dobrowolna NIE mieści się, wg dominującego
+BEZWZGLĘDNIE NIEWAŻNA (art. 58 §1 KC). Możliwy zbieg z art. 211a KK
+("nielegalna adopcja"): zgoda rodzica na adopcję w celu korzyści
+majątkowej LUB OSOBISTEJ zatajonym przed sądem (§ 2 pkt 1) albo
+Z POMINIĘCIEM postępowania o przysposobienie, także BEZ korzyści
+(§ 2 pkt 2); tak samo karany jest przyjmujący dziecko (§ 3). Surogacja
+ALTRUISTYCZNA nie jest więc wyłączona z tego przepisu. Surogacja dobrowolna NIE mieści się, wg dominującego
 poglądu, w definicji handlu ludźmi (art. 115 §22 KK).
 
 PRAKTYCZNE KONSEKWENCJE: OJCIEC biologiczny MOŻE ustalić ojcostwo

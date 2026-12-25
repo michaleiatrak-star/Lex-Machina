@@ -118,7 +118,7 @@ obowiązująca jest względniejsza dla sprawcy — wtedy stosuje się tę poprze
 
 Art. 4 KK zawiera też mechanizmy następcze, gdy nowa ustawa złagodziła
 odpowiedzialność już PO prawomocnym wyroku: obniżenie wymierzonej kary do
-górnej granicy przewidzianej w nowej ustawie (§ 2), zamianę kary pozbawienia
+wysokości najsurowszej kary możliwej do orzeczenia na podstawie nowej ustawy (§ 2), zamianę kary pozbawienia
 wolności na grzywnę/ograniczenie wolności, gdy nowa ustawa nie przewiduje już
 pozbawienia wolności za dany czyn (§ 3), oraz zatarcie skazania z mocy prawa,
 gdy czyn przestał być zabroniony (§ 4).
@@ -159,7 +159,8 @@ KROK 3 — Czy sprawa dotyczy odpowiedzialności karnej / sankcji?
 
 KROK 4 — Czy chodzi o uprawnienie/ekspektatywę już nabytą (dokument,
          świadczenie, prawo majątkowe)?
-  TAK → sprawdź orzecznictwo TK nt. ochrony praw nabytych / ekspektatywy
+  TAK → milczenie ustawy oznacza co do zasady zachowanie uprawnień (§ 30
+        ust. 2 pkt 3 ZTP); sprawdź orzecznictwo TK nt. ochrony praw nabytych / ekspektatywy
         maksymalnie ukształtowanej (art. 2 Konstytucji) — zweryfikuj online.
   NIE → KROK 5.
 

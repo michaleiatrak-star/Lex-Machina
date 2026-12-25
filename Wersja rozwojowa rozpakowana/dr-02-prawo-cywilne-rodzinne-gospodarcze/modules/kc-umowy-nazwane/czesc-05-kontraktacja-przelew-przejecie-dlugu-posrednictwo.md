@@ -21,7 +21,7 @@ Sprzedaż płodów rolnych (przedawnienie 2 lata, art. 554) → część 1; poda
 | art. 621 | rękojmia jak przy sprzedaży; odstąpienie przy wadzie fizycznej **tylko gdy wada jest istotna** |
 | art. 622 | niemożność dostarczenia wskutek okoliczności, za które żadna ze stron nie odpowiada (szerzej niż siła wyższa) → producent zwraca tylko zaliczki i kredyty bankowe; § 2 — umowa może być korzystniejsza dla producenta |
 | art. 623 | jeżeli umowa nakłada obowiązek zgłoszenia niemożności dostarczenia w określonym terminie: producent, który z własnej winy go nie dopełnił, nie może się na nią powołać (wyjątki: kontraktujący wiedział, okoliczność powszechnie znana) |
-| art. 624 | **przedawnienie 2 lata** od spełnienia świadczenia przez producenta albo od dnia, w którym miało być spełnione; przy świadczeniu częściowym — od ostatniej części |
+| art. 624 | **przedawnienie 2 lata** od spełnienia świadczenia przez producenta albo od dnia, w którym miało być spełnione; przy świadczeniu częściowym — od ostatniej części; koniec terminu 31 grudnia (art. 118 zd. 2) |
 | art. 625 | obowiązki przechodzą na nowego posiadacza gospodarstwa; wyjątek — nabywca odpłatny, który przy należytej staranności nie wiedział o umowie |
 | art. 626 | wniesienie gospodarstwa do rolniczej spółdzielni produkcyjnej → spółdzielnia wstępuje w umowę albo umowa wygasa |
 
@@ -39,7 +39,7 @@ Umowy dostaw produktów rolnych i nieuczciwe praktyki w łańcuchu dostaw — pr
 | art. 512 | do zawiadomienia przez zbywcę zapłata do rąk zbywcy zwalnia dłużnika, chyba że wiedział o przelewie |
 | art. 513 § 1 | dłużnik zachowuje zarzuty przeciw zbywcy z chwili powzięcia wiadomości o przelewie |
 | art. 513 § 2 | potrącenie wierzytelności wobec zbywcy także wymagalnej po zawiadomieniu — **nie**, gdy stała się wymagalna później niż wierzytelność przelana |
-| art. 514 | zakaz przelewu w wierzytelności stwierdzonej pismem skuteczny wobec nabywcy tylko przy wzmiance w piśmie albo wiedzy nabywcy |
+| art. 514 | zakaz przelewu w wierzytelności stwierdzonej pismem skuteczny wobec nabywcy tylko przy wzmiance w piśmie albo wiedzy nabywcy; w transakcji handlowej dłużnik duży przedsiębiorca – wierzyciel MŚP zakaz jest **bezskuteczny**, gdy zapłata nie nastąpiła w terminie (art. 9a ustawy o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych; nie dotyczy dłużnika publicznego) |
 | art. 515 | dłużnik, który zapłacił nabywcy po pisemnym zawiadomieniu zbywcy, chroniony przed zarzutem nieważności przelewu (chyba że ją znał) |
 | art. 516 | zbywca odpowiada za istnienie wierzytelności (veritas); za wypłacalność dłużnika (bonitas) — tylko gdy to przyjął |
 | art. 517 | papiery na okaziciela i indosowe — nie przelew, lecz przeniesienie dokumentu |
@@ -69,7 +69,7 @@ Test: czy dłużnik pierwotny zostaje zwolniony? Tak → art. 519 (i zgoda drugi
 
 | Przepis | Kwalifikator |
 |---|---|
-| UGN art. 179 | uchylony — pośrednictwo jest działalnością wolną (brak licencji) |
+| UGN art. 179 | uchylony — brak licencji, ale wymagana **niekaralność** za przestępstwa z art. 180a ust. 1: osoby fizycznej, wspólników prowadzących sprawy spółki, reprezentantów i członków zarządu, a także osób kierujących czynnościami i beneficjenta rzeczywistego (ust. 2) |
 | UGN art. 180 ust. 3 | zakres czynności określa umowa pośrednictwa; **forma pisemna lub elektroniczna pod rygorem nieważności** |
 | UGN art. 181 ust. 3 | obowiązkowe ubezpieczenie OC pośrednika (także za osoby działające pod jego nadzorem) |
 | UGN art. 181 ust. 3a | kopia dokumentu ubezpieczenia aktualnego na dzień zawarcia umowy — **załącznik do umowy**; obowiązek informowania o zmianach |

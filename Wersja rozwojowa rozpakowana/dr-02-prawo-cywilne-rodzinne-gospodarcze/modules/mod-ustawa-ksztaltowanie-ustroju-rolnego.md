@@ -18,7 +18,7 @@ source_policy: "RZĄD 1 only"
 
 ```
 □ Czy nieruchomość jest rolna w rozumieniu art. 2 pkt 1 (plan miejscowy na cele inne niż rolne wyłącza ustawę)?
-□ Powierzchnia użytków rolnych: poniżej 0,3 ha / 0,3 do poniżej 1 ha / 1 ha i więcej
+□ Dwa progi liczone inaczej: użytki rolne poniżej 0,3 ha (art. 1a pkt 1 lit. b); cała nieruchomość rolna poniżej 1 ha (art. 2a ust. 3 pkt 1a)
 □ Kto nabywa: rolnik indywidualny, osoba bliska zbywcy, inna osoba, spółka
 □ Tytuł nabycia: sprzedaż / darowizna / spadek / sąd / egzekucja / udziały w spółce
 □ Czy jest dzierżawca z umową pisemną i datą pewną, wykonywaną co najmniej 3 lata?

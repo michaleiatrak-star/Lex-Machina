@@ -18,7 +18,7 @@ kuratora, zakaz prowadzenia pojazdów, przestępstwa przeciwko mieniu, zdrowiu.
 ## ZASADY ABSOLUTNE
 
 1. **PRAWO DO OBROŃCY OD ZATRZYMANIA** (art. 245 §1 KPK). Żądaj kontaktu
-   z adwokatem niezwłocznie. Policja MUSI umożliwić kontakt przed przesłuchaniem.
+   z adwokatem lub radcą prawnym niezwłocznie. Policja MUSI umożliwić kontakt przed przesłuchaniem.
 
 2. **PRAWO DO MILCZENIA** (art. 175 KPK). Podejrzany może odmówić odpowiedzi
    na każde pytanie bez podania przyczyny. **To prawo, nie obowiązek.**
@@ -186,6 +186,7 @@ Art. 286 KK — OSZUSTWO:
   → UWAGA: oszustwo NIE ma progu 800 zł — próg z art. 119 § 1 KW dotyczy kradzieży i przywłaszczenia;
     wykroczeniem jest tylko szalbierstwo (art. 121 KW: przejazd, posiłek, impreza, automat); drobna kwota
     → wypadek mniejszej wagi (art. 286 § 3)
+  → Tryb: z urzędu; na wniosek pokrzywdzonego, gdy czyn popełniono na szkodę osoby najbliższej (§ 4)
 
 Art. 296 KK — NADUŻYCIE ZAUFANIA (MENEDŻERSKIE):
   → Podmiot: osoba obowiązana na podst. ustawy, decyzji właściwego organu lub umowy

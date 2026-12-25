@@ -101,7 +101,8 @@ WŁADZA SĄDOWNICZA (art. 10 ust. 2, art. 173 Konstytucji):
 **Zaskarżenie uchwały KRS:**
 ```
 Odwołanie uczestnika postępowania do SĄDU NAJWYŻSZEGO z powodu sprzeczności uchwały z prawem
-(art. 44 ust. 1 ustawy o KRS); 2 tygodnie od doręczenia uchwały z uzasadnieniem, za
+(art. 44 ust. 1 ustawy o KRS); 2 tygodnie od doręczenia uchwały z uzasadnieniem
+(sędziowie sądów powszechnych: w systemie teleinformatycznym, skutek z chwilą zalogowania albo po 14 dniach od umieszczenia pisma, art. 32 ust. 1a), za
 pośrednictwem Przewodniczącego KRS (ust. 2); stosuje się przepisy KPC o skardze kasacyjnej
 bez przymusu adwokacko-radcowskiego z art. 87¹ KPC (ust. 3).
 Wyłączone: sprawy indywidualne powołania na sędziego SN (ust. 1 zd. 2) — tu sprawdź

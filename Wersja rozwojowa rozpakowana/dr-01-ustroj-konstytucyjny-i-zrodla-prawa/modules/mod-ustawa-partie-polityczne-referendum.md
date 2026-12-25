@@ -194,7 +194,7 @@ Złożenie: Marszałek Sejmu; projekt niezakończony w kadencji jest rozpatrywan
 |---|---|---|---|---|---|
 | Naruszenie zakazu finansowania | Dokumenty finansowe / sprawozdanie / wyciągi | PKW / dokumenty partii | wysoka | dostęp do ksiąg | wniosek dowodowy |
 | Niezgodność programu z art. 13 Konstytucji | Program / statut / uchwały organów partii | dokumenty partii / media | średnia | interpretacja | opinia biegłego |
-| Nieważność referendum (procedura) | Uchwała zarządzająca / protokoły PKW / wyniki | PKW / Dz.U. | wysoka | termin zaskarżenia: 7 dni | ogólnokrajowe — protest do SN od ogłoszenia wyniku w Dz.U. (art. 33–34 URef); lokalne — protest do sądu okręgowego od podania wyników do publicznej wiadomości (art. 66 URefLok) |
+| Nieważność referendum (procedura) | Uchwała zarządzająca / protokoły PKW / wyniki | PKW / Dz.U. | wysoka | termin zaskarżenia: 7 dni | ogólnokrajowe — protest do SN od ogłoszenia wyniku w Dz.U. (art. 33–34 URef); lokalne — protest do sądu okręgowego od ogłoszenia protokołu wyniku w wojewódzkim dzienniku urzędowym (art. 66 ust. 1 w zw. z art. 63 ust. 2 URefLok), nie od wywieszenia przez komisję |
 
 ---
 

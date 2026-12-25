@@ -105,9 +105,9 @@ CZY roszczenie pieniężne, dłużnik w Polsce, max 3-letnie?
 
 | Tryb | Warunki | Środek dłużnika | Termin | Skutek |
 |---|---|---|---|---|
-| Nakazowy (art. 485 KPC) | Dokumenty z art. 485 §1–2¹ | **Zarzuty** (art. 493) | **miesiąc** od doręczenia w UE, 3 miesiące poza UE (art. 480² § 2 pkt 3–4) | Sprawa na rozprawę; nakaz nie traci mocy automatycznie |
+| Nakazowy (art. 485 KPC) | Dokumenty z art. 485 §1–2¹ i wniosek powoda zgłoszony w pozwie (art. 484¹) | **Zarzuty** (art. 493) | **miesiąc** od doręczenia w UE, 3 miesiące poza UE (art. 480² § 2 pkt 3–4) | Sprawa na rozprawę; nakaz nie traci mocy automatycznie |
 | Upominawczy | Roszczenie pieniężne, niebudzące wątpliwości | **Sprzeciw** (art. 505) | 2 tygodnie od doręczenia w kraju; miesiąc w innym państwie UE; 3 miesiące poza UE (art. 480² § 2 pkt 1, 2, 4) | Nakaz traci moc w części zaskarżonej (art. 505 § 2); sprawa według przepisów ogólnych (art. 480¹ § 2) |
-| EPU | Roszczenie wymagalne w ciągu 3 lat przed wniesieniem pozwu (art. 505²⁹ᵃ) | **Sprzeciw** | jak w upominawczym (art. 480² § 2) | Nakaz traci moc; sąd **umarza** postępowanie w tym zakresie (art. 505³⁶) — powód wnosi pozew w zwykłym trybie |
+| EPU | Roszczenie wymagalne w ciągu 3 lat przed wniesieniem pozwu (art. 505²⁹ᵃ), tylko pieniężne i z doręczeniem nakazu w kraju (art. 505²⁸ § 2) | **Sprzeciw** | 2 tygodnie od doręczenia (art. 480² § 2 pkt 1) | Nakaz traci moc; sąd **umarza** postępowanie w tym zakresie (art. 505³⁶) — powód wnosi pozew w zwykłym trybie |
 
 > ⚠️ Terminy ZAWITE — niedotrzymanie = utrata prawa do zaskarżenia. Weryfikuj art. 480¹–505 KPC w ELI (RZĄD 1).
 
@@ -196,6 +196,11 @@ Formy zabezpieczenia roszczeń pieniężnych:
 Termin na wniesienie pozwu, gdy zabezpieczenia udzielono przed wszczęciem sprawy: wyznacza sąd, najwyżej 2 tygodnie
 (art. 733 § 1 KPC) — może być krótszy, sprawdź postanowienie
   → Po upływie: zabezpieczenie upada
+
+⚠️ PO WYGRANEJ zabezpieczenie też upada (art. 754¹ KPC): po 2 MIESIĄCACH od uprawomocnienia się
+orzeczenia uwzględniającego roszczenie, chyba że uprawniony wniósł o czynności egzekucyjne (§ 1);
+przy zajęciu i zarządzie przymusowym (art. 747 pkt 1 i 6), gdy w ciągu MIESIĄCA nie wniósł
+o dalsze czynności egzekucyjne (§ 2)
 
 ⚠️ Weryfikuj art. 730–757 KPC w ELI (RZĄD 1).
 ```

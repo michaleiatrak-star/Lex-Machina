@@ -78,7 +78,7 @@ Kary pieniężne zależą od rodzaju naruszenia, podmiotu, podstawy ustawowej i 
 - szkoda wyrządzona naruszeniem prawa konkurencji (kartel, nadużycie pozycji) → ustawa z 21.04.2017 r. (Dz.U. 2017 poz. 1132), przed ogólnymi regułami KC: przedawnienie 5 lat, bieg nie rusza w czasie naruszenia (art. 9), domniemanie szkody (art. 7), sąd okręgowy (art. 11), związanie prawomocną decyzją Prezesa UOKiK (art. 30);
 - zmowa przetargowa / odpowiedzialność karna → DR-03;
 - prawo konkurencji UE → art. 101/102 TFUE i właściwe akty UE w DR-14;
-- odwołanie od decyzji Prezesa UOKiK → sąd ochrony konkurencji i konsumentów (SO w Warszawie), miesiąc od doręczenia; zażalenie na postanowienie: tydzień (art. 81 ust. 1 i 5) — nie skarga do WSA; pismo: DR-16.
+- odwołanie od decyzji Prezesa UOKiK → sąd ochrony konkurencji i konsumentów (SO w Warszawie), miesiąc od doręczenia, wnoszone za pośrednictwem Prezesa UOKiK (art. 479²⁸ § 2 KPC); zażalenie na postanowienie: tydzień, też za jego pośrednictwem (art. 81 ust. 1 i 5; art. 479³² KPC) — nie skarga do WSA; pismo: DR-16.
 
 ## Fresh gate
 

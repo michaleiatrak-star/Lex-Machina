@@ -123,6 +123,7 @@ source_policy: "RZĄD 1 only"
 | rzeczowa | sąd okręgowy: prawa niemajątkowe i łącznie z nimi dochodzone roszczenia majątkowe | art. 17 pkt 1 KPC |
 | rzeczowa, samo żądanie pieniężne | sąd rejonowy, a powyżej 100 000 zł sąd okręgowy; roszczenia z Prawa prasowego — sąd okręgowy | art. 17 pkt 3–4 KPC |
 | rzeczowa, odszkodowanie z rozdz. 4e ustawy o usługach elektronicznych | sąd okręgowy, od 6.11.2026 | art. 17 pkt 4⁶ KPC |
+| sprawa własności intelektualnej: dobro osobiste użyte do indywidualizacji, reklamy lub promocji przedsiębiorcy, towarów lub usług albo naruszenie w związku z działalnością naukową lub wynalazczą | tylko wyznaczony sąd okręgowy, bez względu na wartość: Gdańsk, Katowice, Lublin, Poznań, Warszawa (Dz.U. 2022 poz. 1398); powyżej 20 000 zł obowiązkowe zastępstwo adwokata, radcy prawnego lub rzecznika patentowego | art. 479⁸⁹ § 2 pkt 2–3, art. 479⁹⁰ § 1, art. 87² KPC |
 | miejscowa ogólna | sąd miejsca zamieszkania albo siedziby pozwanego | art. 27, 30 KPC |
 | miejscowa przemienna | sąd miejsca zdarzenia (czyn niedozwolony) | art. 35 KPC |
 | środki masowego przekazu | także sąd miejsca zamieszkania albo siedziby powoda | art. 35¹ KPC |

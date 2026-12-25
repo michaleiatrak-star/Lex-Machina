@@ -56,7 +56,7 @@ CAŁKOWITE (art. 124¹-125¹ KRO) — NAJDALEJ IDĄCA forma:
     albo na wniosek PRZYSPOSOBIONEGO, który osiągnął PEŁNOLETNOŚĆ (art. 71,
     73 PASC, Dz.U. 2026 poz. 393). Nowy akt możliwy też przy PEŁNYM —
     na wniosek, postanowieniem sądu (art. 72 ust. 2 PASC)
-  □ NIEDOPUSZCZALNE: uznanie przysposobionego, unieważnienie uznania,
+  □ NIEDOPUSZCZALNE: uznanie ojcostwa, ustalenie bezskuteczności uznania,
     sądowe ustalenie/zaprzeczenie jego POCHODZENIA (art. 124¹ KRO) —
     tajemnica pochodzenia jest CHRONIONA silniej niż przy pozostałych
     formach
@@ -96,7 +96,8 @@ CAŁKOWITE (art. 124¹-125¹ KRO) — NAJDALEJ IDĄCA forma:
   porozumienie z nimi napotyka trudne do przezwyciężenia przeszkody (art. 119 § 1); mimo braku
   zgody rodziców o OGRANICZONEJ zdolności do czynności prawnych — wyjątkowo sąd (art. 119 § 2);
   NIE WCZEŚNIEJ niż po 6 TYGODNIACH od urodzenia dziecka (art. 119²); zgodę blankietową można
-  odwołać przed sądem tylko do WSZCZĘCIA sprawy o przysposobienie (art. 119¹ § 1)
+  odwołać przed sądem tylko do WSZCZĘCIA sprawy o przysposobienie (art. 119¹ § 1);
+  po niej rodzicom nie przysługuje władza rodzicielska ani prawo do kontaktów
 □ ZGODA OPIEKUNA, jeżeli dziecko pozostaje pod OPIEKĄ — sąd może ją wyjątkowo pominąć (art. 120)
 □ ADOPCJA ZE WSKAZANIEM (art. 119¹a): rodzice mogą przed sądem wskazać przysposabiającego, ale
   WYŁĄCZNIE krewnego rodziców dziecka (za jego zgodą) albo małżonka jednego z rodziców — osoby obcej
@@ -250,8 +251,8 @@ usunięta).
 Konwencja haska SWOIM ZAKRESEM PODMIOTOWYM OBEJMUJE RÓWNIEŻ
 przysposobienie PASIERBA przez OJCZYMA/MACOCHĘ w kontekście
 transgranicznym (art. 2 ust. 1 Konwencji — "po jego przysposobieniu w
-państwie pochodzenia przez małżonków lub osobę mających w państwie
-przyjmującym zwykły pobyt") — PROCEDURA rozpoczyna się OD ORGANU
+państwie pochodzenia przez małżonków lub osobę na stałe zamieszkałych
+w państwie przyjmującym") — PROCEDURA rozpoczyna się OD ORGANU
 CENTRALNEGO PAŃSTWA PRZYJMUJĄCEGO (gdzie mieszka przysposabiający), tak
 samo jak przy zwykłym przysposobieniu międzynarodowym (art. 14
 Konwencji) — NIE jest to automatycznie wyłączone z reżimu konwencyjnego

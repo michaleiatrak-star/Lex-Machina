@@ -334,7 +334,8 @@ KROK 2 — Czy rząd FAKTYCZNIE wprowadził stan klęski żywiołowej?
         ust. 3, art. 64, art. 65 ust. 1, art. 66); w żadnym stanie wyłącznie
         z powodu rasy, płci, języka, wyznania lub jego braku, pochodzenia
         społecznego, urodzenia oraz majątku (art. 233 ust. 2).
-  NIE → zagrożenie jest zarządzane na OSI B (zarządzanie kryzysowe /
+  NIE → przy chorobie zakaźnej sprawdź też KROK 3; poza tym zagrożenie
+        jest zarządzane na OSI B (zarządzanie kryzysowe /
         ochrona ludności) — ALE sprawdź, czy ograniczenia praw i wolności
         wprowadzone w tym trybie mają podstawę USTAWOWĄ (art. 31 ust. 3
         Konstytucji), nie tylko w rozporządzeniu — jeśli nie, możliwy

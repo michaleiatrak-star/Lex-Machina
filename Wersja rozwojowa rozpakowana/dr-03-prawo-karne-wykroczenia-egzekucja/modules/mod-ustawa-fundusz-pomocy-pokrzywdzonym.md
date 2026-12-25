@@ -46,6 +46,8 @@ Fundusz celowy, którego dysponentem jest Minister Sprawiedliwości (art. 43 § 
 ```
 Kompensata: Subsydiarna — w zakresie, w jakim NIE MOŻNA uzyskać pokrycia z innych źródeł (art. 5);
   nie trzeba wcześniej wyczerpać dróg wobec sprawcy ani czekać na jego ustalenie — pilnuj terminu
+Wyłączenia (art. 7a): brak kompensaty, gdy ofiara była współsprawcą albo godziła się na ryzyko skutków,
+  a także gdy czynu nie popełniono; przyczynienie się ofiary → odmowa albo proporcjonalne zmniejszenie
 Termin: PODWÓJNY — 3 lata od ujawnienia się skutków, max 5 lat od czynu (prekluzja!)
 Wniosek: Sąd rejonowy miejsca stałego pobytu osoby uprawnionej (art. 8 ust. 1; gdy go brak albo jest w innym państwie UE — sąd miejsca czynu, ust. 2)
 ```

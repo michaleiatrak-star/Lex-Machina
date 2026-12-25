@@ -196,7 +196,9 @@ sygn. **III CZP 60/19**)
   ⭐⭐ MECHANIZM: wierzyciel może CAŁY CZAS wytoczyć/popierać sprawę
   pauliańską, ryzykując jedynie, że syndyk W KTÓRYMŚ MOMENCIE wstąpi do
   procesu W JEGO MIEJSCE (wtedy wierzyciel traci samodzielność, a
-  ewentualny sukces zasila masę upadłości). JEŚLI syndyk NIE wstąpi
+  ewentualny sukces zasila masę upadłości). Syndyk może żądać uznania
+  czynności za bezskuteczną tylko w 2 LATA od ogłoszenia upadłości, chyba
+  że podnosi to zarzutem (art. 132 ust. 3 PrUpad). JEŚLI syndyk NIE wstąpi
   (np. brak środków, odmienna ocena szans) — wierzyciel, który wygra
   sprawę, wygrywa ją DLA SIEBIE indywidualnie, ze skutkami OGRANICZONYMI
   do art. 532 KC (tylko względem SIEBIE, NIE względem masy upadłości).

@@ -68,6 +68,9 @@ Małżonek nie dziedziczy z ustawy: (1) pozostający w SEPARACJI (art. 935¹);
 NIEWAŻNOŚĆ TESTAMENTU:
   → Własnoręczny spisany przez inną osobę (nie odręcznie przez spadkodawcę)
   → Brak podpisu
+  → Sporządzony przez osobę bez PEŁNEJ zdolności do czynności prawnych albo przez
+    przedstawiciela (art. 944)
+  → Wspólny — rozrządzenia więcej niż jednego spadkodawcy (art. 942)
   → Sporządzony w warunkach wyłączających świadome / swobodne powzięcie decyzji
   → Pod wpływem istotnego błędu lub groźby (art. 945 § 1)
   ⚠️ Na wadę z art. 945 § 1 można się powołać tylko w ciągu 3 LAT od

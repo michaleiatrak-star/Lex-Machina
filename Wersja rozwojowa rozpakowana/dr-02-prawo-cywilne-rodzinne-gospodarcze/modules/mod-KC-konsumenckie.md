@@ -204,7 +204,8 @@ Odwołanie lotu: zwrot ceny biletu lub zmiana trasy ZAWSZE; odszkodowanie j.w., 
 
 Wyjątek: nadzwyczajne okoliczności, których nie dało się uniknąć mimo wszelkich racjonalnych środków —
   dowodzi przewoźnik, ocena w konkretnej sprawie (np. burza, strajk ATC)
-  — awaria techniczna NIE jest nadzwyczajną okolicznością!
+  — awaria techniczna co do zasady NIE jest nadzwyczajną okolicznością; wyjątek: ukryta wada
+  konstrukcyjna (TSUE C-411/23 — wada silnika), nadal z wymogiem wszelkich racjonalnych środków
 
 PRZED POZWEM obowiązkowa reklamacja u przewoźnika (30 dni; brak odpowiedzi = uznanie) — art. 205c ust. 1, 2, 6 PrLot
 Termin roszczenia: 1 rok od dnia lotu (art. 205c ust. 7 PrLot) — zawieszony na czas reklamacji (ust. 8)

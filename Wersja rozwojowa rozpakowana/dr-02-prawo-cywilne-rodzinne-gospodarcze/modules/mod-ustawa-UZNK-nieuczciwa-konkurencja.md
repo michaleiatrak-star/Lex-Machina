@@ -65,7 +65,7 @@
 | art. 20 | przedawnienie | ust. 1: 3 lata, osobno dla każdego naruszenia; ust. 2: szkoda → art. 442¹ KC; ust. 3: prawo konkurencji; ust. 4: tajemnica + przestępstwo — szkoda najpóźniej 20 lat od przestępstwa, bez art. 442¹ § 2 KC |
 | art. 22 | oczywiście bezzasadne powództwo — oświadczenie i szkoda pozwanego | instrument obrony pozwanego |
 
-Sąd: sprawy z UZNK są sprawami własności intelektualnej (KPC art. 479⁸⁹ § 2 pkt 1) — sąd okręgowy bez względu na wartość (art. 479⁹⁰ § 1); tajemnice przedsiębiorstwa o charakterze technicznym — wyłącznie SO w Warszawie (§ 2); przy wartości powyżej 20 000 zł obowiązkowe zastępstwo adwokata, radcy prawnego lub rzecznika patentowego (art. 87²).
+Sąd: sprawy z UZNK są sprawami własności intelektualnej (KPC art. 479⁸⁹ § 2 pkt 1) — sąd okręgowy bez względu na wartość (art. 479⁹⁰ § 1), ale tylko wyznaczony: Gdańsk, Katowice, Lublin, Poznań, Warszawa (Dz.U. 2022 poz. 1398, § 1 — przypisanie okręgów); tajemnice przedsiębiorstwa o charakterze technicznym — wyłącznie SO w Warszawie (§ 2); przy wartości powyżej 20 000 zł obowiązkowe zastępstwo adwokata, radcy prawnego lub rzecznika patentowego (art. 87²).
 Zabezpieczenie roszczeń: KPC art. 730 i n. (brzmienie z ELI); wykonanie — `mod-KPC-egzekucja-windykacja`.
 
 ---

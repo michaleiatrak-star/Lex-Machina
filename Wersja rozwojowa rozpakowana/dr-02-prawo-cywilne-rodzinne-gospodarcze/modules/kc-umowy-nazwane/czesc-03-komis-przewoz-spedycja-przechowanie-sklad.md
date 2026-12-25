@@ -41,6 +41,7 @@ Pierwszeństwo przepisów szczególnych: przewóz krajowy drogowy i kolejowy —
 | art. 798 | obowiązek zabezpieczenia praw dającego zlecenie wobec przewoźnika |
 | art. 799 | odpowiedzialność za przewoźników i dalszych spedytorów — chyba że brak winy w wyborze |
 | art. 800 | spedytor przewożący sam — prawa i obowiązki przewoźnika |
+| art. 801 | odszkodowanie za utratę, ubytek lub uszkodzenie przesyłki — do jej zwykłej wartości; za pieniądze, kosztowności, papiery wartościowe i rzeczy szczególnie cenne tylko, gdy podano właściwości przesyłki przy zawarciu umowy; oba ograniczenia odpadają przy winie umyślnej lub rażącym niedbalstwie |
 | art. 802 | ustawowe prawo zastawu spedytora |
 | art. 803 | **przedawnienie 1 rok**; bieg: uszkodzenie/ubytek — od dostarczenia; utrata/opóźnienie — od dnia planowanego; inne — od wykonania zlecenia; regres spedytora do przewoźników i dalszych spedytorów — **6 miesięcy** od naprawienia szkody albo wytoczenia powództwa (art. 804) |
 
@@ -67,6 +68,6 @@ Pierwszeństwo przepisów szczególnych: przewóz krajowy drogowy i kolejowy —
 | art. 855 | odpowiedzialność od przyjęcia do wydania, chyba że mimo należytej staranności nie mógł zapobiec; konserwacja obowiązkowa (przeciwne postanowienie nieważne); limit do zwykłej wartości (bez winy umyślnej / rażącego niedbalstwa) |
 | art. 856–858 | ubezpieczenie tylko na zlecenie; zabezpieczenie przy podejrzeniu szkody; zawiadamianie |
 | art. 859–859¹ | sprzedaż rzeczy narażonej na zepsucie; dostęp składającego |
-| art. 859³–859⁵ | ustawowe prawo zastawu; umowa na czas oznaczony przedłuża się na nieoznaczony, gdy na 14 dni przed terminem nie zażądano odbioru; wypowiedzenie umowy na czas nieoznaczony — miesiąc, nie wcześniej niż po 2 miesiącach od złożenia |
+| art. 859³–859⁵ | ustawowe prawo zastawu; umowa na czas oznaczony przedłuża się na nieoznaczony, gdy na 14 dni przed terminem przedsiębiorca składowy nie zażądał odbioru listem poleconym albo na adres do doręczeń elektronicznych; wypowiedzenie umowy na czas nieoznaczony (w tej samej formie) — miesiąc, nie wcześniej niż po 2 miesiącach od złożenia |
 | art. 859⁸ | **odbiór bez zastrzeżeń i zapłata wszystkich należności → wygaśnięcie roszczeń**; wyjątek: niewidoczne uszkodzenia zgłoszone w ciągu 7 dni od odbioru; nie przy winie umyślnej / rażącym niedbalstwie |
 | art. 859⁹ | **przedawnienie 1 rok** |

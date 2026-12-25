@@ -60,7 +60,7 @@ Weksel i czek są odrębnymi papierami wartościowymi regulowanymi odrębnymi us
 | art. 28 PrCzek | płatny za okazaniem; wzmianka przeciwna — za nienapisaną; czek przedstawiony przed datą wystawienia płatny w dniu przedstawienia |
 | art. 29 PrCzek | termin przedstawienia: **10 dni** (ten sam kraj); 20 albo 70 dni (inny kraj, wg położenia) |
 | art. 32 PrCzek | odwołanie czeku skuteczne dopiero po upływie terminu przedstawienia (wyjątek dla czeku przesłanego bezpośrednio trasatowi) |
-| art. 40 PrCzek | regres po nieopłaceniu czeku przedstawionego w terminie; odmowę stwierdza protest albo oświadczenie trasata lub izby rozrachunkowej — przed upływem terminu przedstawienia (art. 41) |
+| art. 40 PrCzek | regres po nieopłaceniu czeku przedstawionego w terminie; odmowę stwierdza protest albo oświadczenie trasata lub izby rozrachunkowej — przed upływem terminu przedstawienia, a gdy czek przedstawiono w ostatnim dniu terminu — także w pierwszym następnym dniu powszednim (art. 41) |
 | art. 52 PrCzek | przedawnienie regresu: **6 miesięcy** od końca terminu przedstawienia; między dłużnikami — od wykupu lub pozwania |
 | art. 59 PrCzek | po przedawnieniu lub zaniedbaniu — roszczenie z niesłusznego wzbogacenia tylko przeciw **wystawcy**; przedawnienie 3 lata od wygaśnięcia zobowiązania czekowego |
 | art. 62 PrCzek | zdolność czekowa wg prawa ojczystego (kolizja ustaw) |

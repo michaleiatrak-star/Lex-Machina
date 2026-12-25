@@ -84,7 +84,7 @@ TO ODPOWIADA WPROST NA WĄTPLIWOŚĆ UŻYTKOWNIKA ("czy naprawdę złapie
 
 ```
 ⭐⭐ ART. 3 — AUTOMATYCZNE WSTRZYMANIE SPŁAT: z chwilą DORĘCZENIA
-  POZWU bankowi, obowiązek spłaty RAT KAPITAŁOWO-ODSETKOWYCH ULEGA
+  bankowi POZWU albo POZWU WZAJEMNEGO konsumenta obowiązek spłaty RAT KAPITAŁOWO-ODSETKOWYCH ULEGA
   WSTRZYMANIU Z MOCY PRAWA — konsument NIE MUSI składać ODRĘBNEGO
   wniosku o zabezpieczenie (co WCZEŚNIEJ wydłużało procedurę,
   zwłaszcza gdy wniosek przechodził przez DWIE instancje)
@@ -134,6 +134,7 @@ REFERENDARZE SĄDOWI: mogą UMORZYĆ postępowanie po cofnięciu pozwu przed wyd
   (art. 9) oraz po cofnięciu apelacji (art. 14)
 
 POZOSTAŁE: II instancja — co do zasady 1 sędzia, z zastrzeżeniem art. 367¹ § 3 KPC (art. 11);
+  w sprawie w toku, w której przed 7.08.2026 wyznaczono skład 3 sędziów, orzeka ten skład (art. 17 ust. 1);
   właściwość (art. 15); sprawy w toku (art. 17); powiadomienie rejestrów (art. 18)
 
 ⭐ ZACHĘTA FINANSOWA do KOŃCZENIA sporów: jeśli kredytobiorca COFNIE
@@ -145,7 +146,7 @@ POZOSTAŁE: II instancja — co do zasady 1 sędzia, z zastrzeżeniem art. 367¹
   przez gov.pl/Ministerstwo Sprawiedliwości (Rząd 1) + forsal.pl,
   prawo.pl (Rząd 2B):
 
-⭐⭐⭐ MECHANIZM: ustawa pozwala Sądowi Najwyższemu **ZMIENIĆ już wydane
+⭐⭐⭐ MECHANIZM (tylko skargi przyjęte przed 7.08.2026): ustawa pozwala Sądowi Najwyższemu **ZMIENIĆ już wydane
   postanowienie o PRZYJĘCIU do rozpoznania** skargi kasacyjnej BANKU w
   sprawie frankowej i **ODMÓWIĆ jej przyjęcia**, JEŻELI okaże się, że
   NIE ZACHODZI potrzeba wykładni PRZEPISÓW budzących poważne wątpliwości

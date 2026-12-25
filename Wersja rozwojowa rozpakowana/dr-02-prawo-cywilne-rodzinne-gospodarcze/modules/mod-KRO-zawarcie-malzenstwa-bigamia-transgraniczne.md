@@ -52,6 +52,7 @@ Konstytucja art. 18 — ochrona małżeństwa jako związku kobiety i mężczyzn
 | art. 13 | pozostawanie w związku małżeńskim (bigamia) | nie | **każdy, kto ma interes prawny** (§ 2) | poprzednie małżeństwo ustało lub unieważnione — chyba że ustało przez śmierć osoby, która zawarła ponowne małżeństwo (§ 3) |
 | art. 14 | pokrewieństwo w linii prostej, rodzeństwo; powinowactwo w linii prostej | tylko przy powinowactwie (§ 1 zd. 2) | pokrewieństwo — każdy z interesem prawnym (§ 2); powinowactwo — każdy z małżonków (§ 3) | |
 | art. 15 | przysposobienie | nie | każdy z małżonków | stosunek przysposobienia ustał (§ 3) |
+| art. 15¹ | wady oświadczenia: stan wyłączający świadome wyrażenie woli, błąd co do tożsamości drugiej strony, bezprawna groźba (§ 1) | — | małżonek, który złożył oświadczenie dotknięte wadą (§ 2) | po **6 miesiącach** od ustania stanu, wykrycia błędu lub ustania obawy, w każdym wypadku po **3 latach** od zawarcia małżeństwa (§ 3) |
 | art. 16 | pełnomocnik bez zezwolenia sądu / pełnomocnictwo nieważne lub odwołane | — | mocodawca | podjęcie wspólnego pożycia |
 
 Pułapki:

@@ -33,8 +33,10 @@ online), naruszenie wizerunku, fałszywe profile, procedury dowodowe dla cyberpr
    - Art. 269b KK (narzędzia hakerskie) → **Z URZĘDU**
    - Art. 287 KK (oszustwo komputerowe) → **Z URZĘDU**; wyjątek: osoba najbliższa → **na wniosek** (§3)
      ✅ [VER: ELI DU/2025/383 (obecny t.j. Dz.U. 2026 poz. 1342) text.pdf; art. 287 ma § 1–3 — „§ 4” nie istnieje; nowelizacje po t.j. bez zmian art. 287; odczyt 2026-10-04]
-4. **JURYSDYKCJA** → cyberprzestępstwo może być popełnione z zagranicy → MLAT (pomoc prawna
-   międzynarodowa) przez prokuraturę. Efekty bardzo powolne.
+4. **JURYSDYKCJA** → cyberprzestępstwo może być popełnione z zagranicy → poza UE MLAT (pomoc prawna
+   międzynarodowa) przez prokuraturę, efekty bardzo powolne; dowód w państwie UE → europejski nakaz
+   dochodzeniowy (art. 589w KPK); dane od usługodawcy działającego w UE → europejski nakaz wydania
+   dowodów (rozp. (UE) 2023/1543, stosowane od 18.08.2026): co do zasady 10 dni, w sytuacji wyjątkowej 8 godzin (art. 10).
 5. **PLATFORMY ZAGRANICZNE** → zgłoszenie do platformy (Facebook, Google, X) nie zastępuje
    zawiadomienia o przestępstwie. Obie ścieżki mogą i powinny być równoległe.
 6. **KLAUZULA WHITE-HAT** (art. 269b §1a + art. 269c KK — Dz.U. 2026 poz. 1342):
@@ -89,8 +91,8 @@ online), naruszenie wizerunku, fałszywe profile, procedury dowodowe dla cyberpr
 | Wyłudzenie na Allegro / OLX | Art. 286 §1 KK (zwykłe oszustwo) | **Z urzędu** (lub wniosek gdy osoba bliska) | Zawiadomienie karne |
 | Szpiegowanie komputera (keylogger, RAT) | Art. 267 §3 KK | **Na wniosek** | Zawiadomienie karne + wniosek o ściganie |
 | Ransomware | Art. 268a + 287 KK | **Z urzędu** (287) / na wniosek (268a) | Zawiadomienie karne |
-| Wyciek danych z firmy przez pracownika | Art. 266 §1 KK (ujawnienie informacji poznanej w związku z pracą); dane osobowe: art. 107 ustawy o ochronie danych osobowych; 267 §4 tylko, gdy informację uzyskano w sposób z §1–3; RODO art. 83 | Na wniosek (266 §3) + z urzędu (art. 107) | Karne + zgłoszenie do UODO |
-| Deepfake / intymny wizerunek bez zgody | Art. 191a KK (rozpowszechnianie bez zgody; samo utrwalenie karalne tylko przy przemocy, groźbie bezprawnej lub podstępie) + art. 23 KC | Na wniosek (191a §2) | Karne + cywilne |
+| Wyciek danych z firmy przez pracownika | Art. 266 §1 KK (ujawnienie informacji poznanej w związku z pracą); dane osobowe: art. 107 ustawy o ochronie danych osobowych; 267 §4 tylko, gdy informację uzyskano w sposób z §1–3; RODO art. 83 | Na wniosek (266 §3) + z urzędu (art. 107) | Karne + zgłoszenie do UODO przez administratora do 72 h od stwierdzenia naruszenia (art. 33 ust. 1 RODO) |
+| Deepfake / intymny wizerunek bez zgody | Art. 191a KK (rozpowszechnianie bez zgody; samo utrwalenie karalne tylko przy przemocy, groźbie bezprawnej lub podstępie) + art. 23 KC | Na wniosek (191a §2); małoletni — art. 202 §4b KK (wizerunek wytworzony albo przetworzony), z urzędu | Karne + cywilne |
 
 ---
 
@@ -109,6 +111,7 @@ NATYCHMIAST (zanim platforma usunie):
 
 ADRES IP SPRAWCY:
   → Tylko policja/prokuratura uzyska go od platformy/operatora (art. 218 KPK)
+  → Ryzyko utraty danych: wnioskuj, by prokurator lub sąd zażądał ich zabezpieczenia do 90 dni (art. 218a KPK)
   → Dlatego zawiadomienie karne = warunek ustalenia tożsamości anonimowego sprawcy; przy czynach
     prywatnoskargowych (212, 216) → skarga ustna lub pisemna na Policji, która zabezpiecza dowody
     i przesyła ją sądowi (art. 488 KPK)
@@ -137,7 +140,8 @@ Przestępstwo wnioskowe (267 §1–4 = hacking, 268, 268a, 190a §2):
 
 Prywatno-skargowe (212, 216 — zniesławienie/zniewaga online):
   → Prywatny akt oskarżenia bezpośrednio do sądu rejonowego
-  → Wyjątek: prokurator może wstąpić do sprawy (art. 60 §1 KPK — interes społeczny)
+  → Przedawnienie: rok od dowiedzenia się o osobie sprawcy, najpóźniej 3 lata od czynu (art. 101 §2 KK)
+  → Wyjątek: prokurator może wszcząć postępowanie albo wstąpić do sprawy (art. 60 §1 KPK — praworządność lub interes społeczny)
 ```
 
 ---

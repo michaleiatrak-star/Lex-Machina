@@ -62,13 +62,17 @@ Deweloper: 30 dni na usunięcie UZNANYCH wad od podpisania protokołu
 Nabywca: wyznacza nowy termin, a po nim może usunąć wady NA KOSZT DEWELOPERA (ust. 8)
 Odmowa odbioru: tylko wada ISTOTNA, której deweloper odmówił uznania w protokole (ust. 9)
 Wada istotna uznana i nieusunięta w nowym terminie → odstąpienie od umowy (ust. 11)
-Powtórny odbiór i ponowna odmowa: opinia rzeczoznawcy budowlanego (ust. 12–13)
+Powtórny odbiór i ponowna odmowa: opinia rzeczoznawcy budowlanego (ust. 12–13) — wniosek
+  o opinię w terminie miesiąca od odmowy; opinia stwierdza wadę istotną → odstąpienie (ust. 15)
          
-ODSTĄPIENIE NABYWCY (art. 43) — termin zależy od podstawy:
+ODSTĄPIENIE NABYWCY (art. 43) — termin zależy od podstawy (niżej główne; ponadto ust. 1 pkt 7 i 9 — zmiana
+banku lub kasy prowadzących MRP, pkt 10–11 — wada istotna, pkt 12 — syndyk zażądał wykonania umowy):
 • braki lub niezgodność umowy albo prospektu (ust. 1 pkt 1–5): 30 dni od zawarcia umowy (ust. 2)
 • nieprzeniesienie własności w terminie (pkt 6): najpierw wyznacz deweloperowi 120 dni, odstąpienie
   dopiero po bezskutecznym upływie; kara umowna za opóźnienie pozostaje (ust. 3)
 • brak zgody wierzyciela hipotecznego (pkt 8): 60 dni od zawarcia umowy (ust. 5)
+⚠️ FORMA (art. 45 ust. 1): oświadczenie nabywcy jest skuteczne tylko na piśmie z podpisem notarialnie
+  poświadczonym i ze zgodą na wykreślenie jego roszczeń z księgi wieczystej
 ⚠️ Terminy i procedury — weryfikuj aktualne przepisy ustawy w ELI (RZĄD 1).
 ```
 

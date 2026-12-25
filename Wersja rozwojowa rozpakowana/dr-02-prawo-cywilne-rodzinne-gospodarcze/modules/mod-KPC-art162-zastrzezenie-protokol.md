@@ -151,10 +151,12 @@ jest zerowy, koszt jego pominięcia przy niekorzystnej linii
 orzeczniczej to utrata zarzutu.
 
 **Adresat przepisu — sąd pierwszej instancji** (wyrok SN III UK 7/19):
-przepis art. 162 odnosi się do uchybień sądu I instancji; zastrzeżenie
-zgłasza się na posiedzeniu, na którym doszło do uchybienia, a nie
-dopiero po jego zamknięciu (w obecnym brzmieniu § 1: najpóźniej na
-kolejnym posiedzeniu).
+przepis art. 162 odnosi się do uchybień sądu I instancji. W tej sprawie
+(dawne brzmienie) SN przyjął, że strona NIEOBECNA na rozprawie, na której
+sąd oddalił jej wniosek dowodowy i zamknął rozprawę, NIE traci zarzutu —
+pod warunkiem wniosku z art. 380 KPC w apelacji. W obecnym brzmieniu
+zastrzeżenie zgłasza się najpóźniej na kolejnym posiedzeniu (§ 1), a brak
+winy wyłącza rygor (§ 3).
 
 **Cel instytucji** (wyrok SN IV CSK 340/06): aktywne współdziałanie stron
 w eliminacji uchybień bez przenoszenia ich do instancji nadrzędnej,

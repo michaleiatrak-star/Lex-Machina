@@ -56,6 +56,7 @@ Tabela kanoniczna: `prawo-polskie-v2/krajowe/shared/terminy.md`, sekcja KKS.
 | ≤ **5-krotność** minimalnego wynagrodzenia | **ustawowy próg** — granica wykroczenia skarbowego | art. 53 § 3, § 6 KKS |
 | ≤ **200-krotność** / > **500-krotności** / > **1000-krotności** | **mała** / **duża** / **wielka** wartość (w czasie czynu) | art. 53 § 14–16 KKS |
 | **5 dni – 5 lat** | kara pozbawienia wolności, jeżeli kodeks nie stanowi inaczej | art. 27 § 1 KKS |
+| **7 dni** od przyjęcia mandatu | zapłata mandatu **kredytowanego**; wniosek o **uchylenie** prawomocnego mandatu (nie dotyczy wznowieniowych podstaw z art. 140 § 1b — w każdym czasie) | art. 138 § 5, art. 140 § 1 i 1b KKS |
 | ⏳ **14 dni** od doręczenia mandatu | **mandat karny zaoczny** — zapłata; prawomocność z chwilą zapłaty w terminie; wpłata po terminie — zabezpieczenie, jeżeli postępowanie wszczęto w 14 dni od wpłaty, inaczej zwrot | art. 138 § 1 pkt 3, § 4 pkt 3, § 5a–5b KKS **w brzmieniu od 26.12.2026** (`Dz.U. 2026 poz. 846`) |
 
 ⛔ **Kwoty „krotności" liczy się według minimalnego wynagrodzenia z CZASU CZYNU**
@@ -106,7 +107,7 @@ Kodeks zawiera własne reguły procesowe i odpowiednio odsyła do KPK, jeżeli K
 - postępowanie nakazowe;
 - postępowanie w stosunku do nieobecnych.
 
-Art. 113 §1 ustanawia zasadę odpowiedniego stosowania KPK, jeżeli KKS nie stanowi inaczej. Dlatego każde zagadnienie proceduralne należy najpierw sprawdzić w KKS, a dopiero następnie uzupełnić KPK.
+Art. 113 §1 ustanawia zasadę odpowiedniego stosowania KPK, jeżeli KKS nie stanowi inaczej. Wyłączone są m.in. przepisy KPK o pokrzywdzonym i mediacji (§ 2 pkt 1), a w sprawach o wykroczenia skarbowe także o środkach zapobiegawczych (§ 3 pkt 1). Dlatego każde zagadnienie proceduralne należy najpierw sprawdzić w KKS, a dopiero następnie uzupełnić KPK.
 
 ### Tytuł III — Postępowanie wykonawcze
 
