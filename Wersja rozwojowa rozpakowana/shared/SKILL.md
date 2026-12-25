@@ -1,6 +1,6 @@
 ---
 name: shared
-version: "3.99.99"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+version: "3.100.0"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
                   # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
                   # dla każdego narzędzia porównującego liczbowo. Wykryte
                   # testem T12 (check_wersje_changelog.py), 2026-08-20z.
@@ -49,7 +49,8 @@ limitations:
 required_modules: []
   # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
 changelog: |
-  Wersja bieżąca: 3.99.99 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
+  Wersja bieżąca: 3.100.0 (2026-12-25): drugi i trzeci przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
+  3.99.99 (2026-12-25): zgodnosc_pliku.py: spis załączników pod nagłówkiem markdown (## ZAŁĄCZNIKI) liczony; zgodny plik nie jest odrzucany
   3.99.98 (2026-12-24): Moduł dziedzinowy innego kraju: ścieżka dr-NN prowadzi do dziedziny o tym samym numerze w pakiecie wybranego kraju, brak odpowiednika oznacza „nie dotyczy”
   3.99.95 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
   3.99.94 (2026-12-23): walidator_odczytu.py: jeden wątek na proces OCR (strony idą równolegle), krótszy odczyt skanów przy obciążeniu, tekst bez zmian

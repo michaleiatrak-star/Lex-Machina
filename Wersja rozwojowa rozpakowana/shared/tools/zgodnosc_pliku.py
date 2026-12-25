@@ -54,7 +54,8 @@ DATA_CYFRY = re.compile(r"(?<!\d)(\d{1,2})\.(\d{1,2})\.(\d{4})(?!\d)")
 DATA_SLOWNA = re.compile(r"(?<!\d)(\d{1,2})\s+(" + "|".join(MIESIACE) + r")\s+(\d{4})(?!\d)", re.IGNORECASE)
 DATA_ISO = re.compile(r"(?<![\d-])(\d{4})-(\d{2})-(\d{2})(?![\d-])")
 
-NAGLOWEK_ZALACZNIKOW = re.compile(r"^\s*(?:\*\*)?\s*za[łl]ącznik(?:i|ów)?\s*(?:\*\*)?\s*:?\s*(?:\*\*)?\s*$", re.IGNORECASE)
+# Także jako nagłówek markdown: „## ZAŁĄCZNIKI” dawało 0 załączników w projekcie i odrzucało zgodny plik.
+NAGLOWEK_ZALACZNIKOW = re.compile(r"^\s*(?:#{1,6}\s+)?(?:\*\*)?\s*za[łl]ącznik(?:i|ów)?\s*(?:\*\*)?\s*:?\s*(?:\*\*)?\s*$", re.IGNORECASE)
 POZYCJA = re.compile(r"^\s*(?:(\d+)\s*[.)]|[-–•*])\s+(.+?)\s*$")
 ODWOLANIE = re.compile(r"\bzał(?:ącznik(?:i|u|iem|a)?|\.)\s*(?:nr\.?\s*)?(\d+)", re.IGNORECASE)
 
