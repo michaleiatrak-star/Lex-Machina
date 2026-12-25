@@ -46,7 +46,7 @@ Dla każdej sprawy ustal osobno:
 4. podstawę proceduralną konkretnego środka w KPC, KPK albo innej właściwej ustawie;
 5. stan ustawy o SN na datę czynności.
 
-Ustawa o SN nie zastępuje kodeksu proceduralnego przy badaniu dopuszczalności skargi kasacyjnej, kasacji, skargi nadzwyczajnej ani innego środka.
+Ustawa o SN nie zastępuje kodeksu proceduralnego przy badaniu dopuszczalności skargi kasacyjnej ani kasacji. Wyjątek: skarga nadzwyczajna — podstawy, zamknięty krąg wnoszących, termin (5 lat od uprawomocnienia, a po kasacji albo skardze kasacyjnej rok od jej rozpoznania) i wyłączenia określa sama ustawa o SN (art. 89–90); KPC i KPK stosuje się tylko w zakresie nieuregulowanym (art. 95).
 
 ## Dyscyplinarne
 

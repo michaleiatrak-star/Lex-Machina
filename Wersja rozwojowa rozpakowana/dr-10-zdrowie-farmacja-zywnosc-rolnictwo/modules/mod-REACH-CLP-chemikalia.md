@@ -22,9 +22,9 @@ compatibility:
 
 # mod-AC — Chemikalia: REACH / CLP / Karta Charakterystyki (SDS)
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37av, 37ava, 42, 70, 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
 **Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 2, 2b, 3, 4, 4c, 4d, 4e, 4g, 4j, 4k, 4m, 4n, 4p, 8, 11, 13, 13a, 13d, 13e, 20).
-**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19).
+**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19; przyszłe ujęte w t.j.: 2025/1716 [OD 2031-01-01: 2025/1716] — art. 17 ust. 2 pkt 3 (uchylony), 17 ust. 4 (uchylony), 20 ust. 2a (dodany), 43).
 **Akt:** USCh (ustawa o substancjach chemicznych i ich mieszaninach) — t.j. Dz.U. 2022 poz. 1816.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -36,7 +36,7 @@ compatibility:
 | Rozporządzenie REACH | (WE) nr 1907/2006 | Rejestracja, ocena, udzielanie zezwoleń |
 | Rozporządzenie CLP | (WE) nr 1272/2008 | Klasyfikacja, oznakowanie, pakowanie |
 | Ustawa o substancjach chem. | Dz.U. 2022 poz. 1816 t.j. | Przepisy krajowe, sankcje, nadzór |
-| Rozporządzenie delegowane | (UE) 2020/878 | Aktualna struktura SDS (16 sekcji) |
+| Rozporządzenie Komisji (zmienia zał. II REACH) | (UE) 2020/878 | Aktualna struktura SDS (16 sekcji) |
 | Rozporządzenie Biobójcze | (UE) nr 528/2012 | Produkty biobójcze |
 
 > ⚠ Zawsze weryfikuj aktualność przepisów: https://echa.europa.eu i https://ELI (RZĄD 1)
@@ -53,13 +53,19 @@ SDS jest **obowiązkowa** dla:
 2. **Substancji** trwałych, bioakumulujących i toksycznych (PBT) lub vPvB
 3. **Substancji** z listy SVHC kandydackiej (art. 59 REACH)
 4. **Mieszanin** sklasyfikowanych jako niebezpieczne (CLP)
-5. **Mieszanin** niesklasyfikowanych, ale zawierających:
-   - substancję SVHC > 0,1% w/w — SDS na żądanie odbiorcy; ⚠️ DODANE
+5. **Mieszanin** niesklasyfikowanych — SDS na żądanie odbiorcy (art. 31 ust. 3), gdy zawierają:
+   - co najmniej 1% wag. (gazy: 0,2% obj.) substancji stwarzającej zagrożenie dla zdrowia lub środowiska (lit. a)
+   - co najmniej 0,1% wag. substancji rakotwórczej kat. 2, szkodliwej na rozrodczość albo uczulającej kat. 1 (lit. b)
+   - substancję z unijnym najwyższym dopuszczalnym stężeniem w środowisku pracy (lit. c)
+   - substancję SVHC ≥ 0,1% w/w — SDS na żądanie odbiorcy; ⚠️ DODANE
      2026-07-30: dla WYROBU (nie mieszaniny) — dostawca ma **45 DNI**
      na udzielenie informacji o bezpiecznym stosowaniu NA ŻĄDANIE
      konsumenta (art. 33 ust. 2 REACH), bezpłatnie — potwierdzone w
      7+ zgodnych źródłach (ekotox.pl, anwil.orlen.pl)
-   - substancję PBT/vPvB > 0,1% w/w — SDS na żądanie odbiorcy
+   - substancję PBT/vPvB ≥ 0,1% w/w — SDS na żądanie odbiorcy
+
+Wyjątek: przy sprzedaży ogółowi społeczeństwa SDS nie jest konieczna, jeżeli towarzyszy jej dostateczna informacja
+o bezpieczeństwie, chyba że zażąda jej dalszy użytkownik lub dystrybutor (art. 31 ust. 4).
 
 > **Uwaga:** Od 01.01.2023 r. format SDS oparty wyłącznie na rozp. 2020/878 (Annex II REACH zmieniony).
 
@@ -89,13 +95,13 @@ SEKCJA  9 — Właściwości fizyczne i chemiczne
 SEKCJA 10 — Stabilność i reaktywność
 SEKCJA 11 — Informacje toksykologiczne
 SEKCJA 12 — Informacje ekologiczne (trwałość, bioakumulacja, ekotoksyczność)
-SEKCJA 13 — Postępowanie z odpadami (kody odpadów z rozp. 2014/955/UE)
+SEKCJA 13 — Postępowanie z odpadami (kody odpadów z decyzji 2014/955/UE)
 SEKCJA 14 — Informacje dotyczące transportu (ADR/RID/IMDG/IATA)
 SEKCJA 15 — Informacje dotyczące przepisów prawnych
 SEKCJA 16 — Inne informacje (data sporządzenia, zmiany)
 ```
 
-**Język SDS:** Musi być w języku oficjalnym państwa, w którym jest używana (w Polsce — **po polsku**, art. 31 ust. 5 REACH).
+**Język SDS:** W języku urzędowym państwa, na którego terytorium substancja lub mieszanina jest wprowadzana do obrotu (w Polsce — **po polsku**, art. 31 ust. 5 REACH).
 
 ---
 
@@ -111,14 +117,14 @@ SEKCJA 16 — Inne informacje (data sporządzenia, zmiany)
 | GHS04 | 🔴 | Gazy pod ciśnieniem |
 | GHS05 | ⚗️ | Działanie żrące (skóra, metal) |
 | GHS06 | ☠️ | Toksyczność ostra (kat. 1–3) |
-| GHS07 | ⚠️ | Szkodliwe, drażniące (kat. 4–5) |
-| GHS08 | ❗ | Działanie szkodliwe na org. (CMR, PBT) |
+| GHS07 | ⚠️ | Szkodliwe (toksyczność ostra kat. 4), drażniące, uczulające na skórę |
+| GHS08 | ❗ | Działanie szkodliwe na org. (CMR; PBT/vPvB nie mają piktogramu, tylko zwroty EUH440/EUH441) |
 | GHS09 | 🌿 | Środowisko wodne |
 
 ### Zwroty H i P
 - **Zwroty H** (Hazard statements) — opis zagrożenia np. H225 „Wysoce łatwopalna ciecz i pary"
 - **Zwroty P** (Precautionary statements) — środki ostrożności
-- Pełna lista: Annex III CLP (rozp. 1272/2008)
+- Pełna lista: zwroty H — Annex III, zwroty P — Annex IV CLP (rozp. 1272/2008)
 
 ---
 
@@ -151,7 +157,8 @@ Dystrybutor
   ↓  przekazuje SDS bez zmian; może dodać sekcje jeśli jest dalszym użytkownikiem
 Dalszy Użytkownik (DU)
   ↓  sprawdza zastosowanie na liście scenariuszy narażenia (ES)
-  ↓  jeśli zastosowanie poza ES → powiadomienie ECHA lub własna ocena CSA/CSR
+  ↓  jeśli zastosowanie poza ES → własny raport CSR (12 mies.) ORAZ zgłoszenie do ECHA (6 mies. od otrzymania numeru rejestracji)
+  ↓  zwolnienia z raportu: art. 37 ust. 4 lit. a–f, m.in. < 1 t/rok — przy lit. c i f nadal zgłoszenie do ECHA (art. 38 ust. 1 lit. b, art. 39)
 Użytkownik końcowy (nie DU)
      przechowuje SDS, stosuje środki ochrony z sekcji 8
 ```
@@ -167,11 +174,13 @@ Użytkownik końcowy (nie DU)
 | **Państwowa Inspekcja Sanitarna** (i Wojskowa) | Nadzór ogólny nad ustawą oraz REACH/CLP (art. 29) |
 | **Inspekcja Ochrony Środowiska** | Zagrożenia dla środowiska: SDS (uwolnienie, magazynowanie, odpady, informacje ekologiczne), warunki zezwoleń, ograniczenia (art. 29 pkt 1) |
 | **Państwowa Inspekcja Pracy** | Zakres swoich kompetencji — środowisko pracy (art. 29 pkt 2) |
-| **Inspekcja Handlowa** | Rejestracja substancji i dostarczenie SDS (art. 29 pkt 3) |
+| **Inspekcja Handlowa** | Rejestracja substancji i dostarczenie SDS, ograniczenia, oznakowanie i pakowanie CLP w handlu (art. 29 pkt 3) |
+| **Państwowa Straż Pożarna** | Oznakowanie miejsc składowania (art. 29 pkt 4) |
+| **Organy celno-skarbowe** | Przywóz i wywóz chemikaliów, zakazy i ograniczenia importu (art. 29 pkt 5) |
 
 ### Sankcje (ustawa o substancjach chemicznych i ich mieszaninach)
 
-Rozdział 7 przewiduje kary KARNE (grzywna orzekana przez sąd), nie kary administracyjne GIOŚ:
+Rozdział 7 przewiduje kary KARNE (grzywna orzekana przez sąd), nie kary administracyjne GIOŚ; czyny z art. 35, 41–49 i 52–63 rozpoznaje się w trybie kodeksu postępowania w sprawach o wykroczenia (art. 64):
 
 - Niedostarczenie SDS zgodnej z załącznikiem II REACH albo SDS niezaktualizowana: **grzywna** (art. 52)
 - Produkcja lub obrót bez rejestracji (art. 5 REACH): **grzywna do 200 000 zł** (art. 49 ust. 1); brak aktualizacji rejestracji: do 50 000 zł (ust. 2)
@@ -181,7 +190,7 @@ Rozdział 7 przewiduje kary KARNE (grzywna orzekana przez sąd), nie kary admini
 - Brak informacji o SVHC w wyrobie, także na żądanie konsumenta: grzywna (art. 54)
 - Art. 35 dotyczy wyłącznie oznakowania detergentów
 
-> **Kwalifikator karny:** Jeśli naruszenie stwarza bezpośrednie zagrożenie dla zdrowia/życia → rozważ art. 163 §1 KK (sprowadzenie niebezpieczeństwa powszechnego) lub art. 182 KK (zanieczyszczenie środowiska).
+> **Kwalifikator karny:** Jeśli naruszenie stwarza bezpośrednie zagrożenie dla zdrowia/życia → rozważ art. 164 KK (bezpośrednie niebezpieczeństwo zdarzenia z art. 163 §1, np. rozprzestrzeniania się substancji trujących; art. 163 §1 dopiero, gdy zdarzenie nastąpi), art. 165 §1 pkt 2 KK (wprowadzanie do obrotu szkodliwych substancji) lub art. 182 KK (zanieczyszczenie środowiska).
 
 ---
 

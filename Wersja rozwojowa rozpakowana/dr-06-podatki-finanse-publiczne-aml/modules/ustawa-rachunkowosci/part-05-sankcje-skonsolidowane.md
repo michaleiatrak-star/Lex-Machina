@@ -140,7 +140,7 @@ SKŁAD skonsolidowanego sprawozdania: skonsolidowany BILANS,
   □ PRZED wyłączeniami konsolidacyjnymi: 48 mln zł (suma AKTYWÓW),
     96 mln zł (przychody NETTO ze sprzedaży), 250 OSÓB (średnioroczne
     zatrudnienie)
-  □ PO wyłączeniach konsolidacyjnych: 40 mln zł (suma AKTYWÓW), 80 mln
+  □ ALBO (wariant do wyboru) PO wyłączeniach konsolidacyjnych: 40 mln zł (suma AKTYWÓW), 80 mln
     zł (przychody NETTO ze sprzedaży), 250 OSÓB
   ✅ Kwoty zgodne z art. 56 ust. 1 (t.j. 2026/522, ELI 2026-12-23); niższe
   kwoty w źródłach wtórnych (38,4 mln / 76,8 mln zł) — stan dawny.
@@ -166,7 +166,7 @@ SKŁAD skonsolidowanego sprawozdania: skonsolidowany BILANS,
   miała siedzibę W Polsce — DZIŚ obejmuje RÓWNIEŻ jednostki Z siedzibą
   w CAŁYM EOG
 
-METODY KONSOLIDACJI (art. 58–61):
+METODY KONSOLIDACJI (art. 59–61, 63):
   □ METODA KONSOLIDACJI PEŁNEJ (art. 60) — ZASADA dla jednostek
     ZALEŻNYCH: sumowanie W PEŁNEJ wartości POSZCZEGÓLNYCH pozycji
     odpowiednich SPRAWOZDAŃ jednostki dominującej I zależnych,
@@ -189,9 +189,11 @@ WYŁĄCZENIE JEDNOSTKI ZALEŻNEJ SPOD KONSOLIDACJI (art. 57): KONKRETNE
   portfelowych nabywanych "NA wyjście") — pozostałe
   przesłanki: poważne DŁUGOTERMINOWE ograniczenia kontroli (pkt 2),
   niewspółmierne koszty lub zwłoka w uzyskaniu danych (pkt 3) oraz
-  NIEISTOTNOŚĆ danych jednostki (art. 58)
+  NIEISTOTNOŚĆ danych jednostki (art. 58 ust. 1; NIE, gdy dane kilku
+  takich jednostek są łącznie istotne — ust. 2)
 
-DECYZJA O STOSOWANIU MSR: skonsolidowane sprawozdania JEDNOSTEK
+MSR OBOWIĄZKOWE dla skonsolidowanych sprawozdań emitentów i banków
+  (art. 55 ust. 5); DECYZJA O STOSOWANIU MSR: skonsolidowane sprawozdania JEDNOSTEK
   dominujących NIŻSZEGO szczebla, WCHODZĄCYCH w skład GRUPY, W której
   jednostka WYŻSZEGO szczebla sporządza SPRAWOZDANIE zgodnie z MSR —
   MOGĄ być SPORZĄDZANE zgodnie Z MSR — DECYZJĘ podejmuje ORGAN
@@ -200,9 +202,10 @@ DECYZJA O STOSOWANIU MSR: skonsolidowane sprawozdania JEDNOSTEK
 
 ⭐ POWIĄZANIE Z ESG/CSRD: zwolnienie Z obowiązku sporządzenia
   sprawozdania Z DZIAŁALNOŚCI grupy kapitałowej STOSUJE się, JEŻELI
-  spełnione SĄ warunki Z art. 63z — zwolnienie jednostki DOMINUJĄCEJ
-  Z obowiązku sporządzenia SPRAWOZDAWCZOŚCI zrównoważonego rozwoju
-  grupy kapitałowej (patrz SEKCJA 5c niżej) — DWA reżimy zwolnień SĄ
+  sprawozdanie z działalności grupy jednostki dominującej wyższego
+  szczebla jest sporządzane wg prawa państwa EOG (art. 56 ust. 2c), a w
+  jednostce objętej sprawozdawczością ZR grupy (art. 63x ust. 1) —
+  dodatkowo, gdy spełnione SĄ warunki Z art. 63z (patrz SEKCJA 5c niżej) — DWA reżimy zwolnień SĄ
   ZE SOBĄ POWIĄZANE proceduralnie.
 ```
 

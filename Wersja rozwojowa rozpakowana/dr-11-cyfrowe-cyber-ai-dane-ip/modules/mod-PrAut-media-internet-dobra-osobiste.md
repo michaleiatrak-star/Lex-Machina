@@ -1,4 +1,4 @@
-# mod-CZ-ip-media-internet-dobra-osobiste.md — IP, media, Internet, dobra osobiste i platformy
+# mod-PrAut-media-internet-dobra-osobiste.md — IP, media, Internet, dobra osobiste i platformy
 
 **Akt:** USUDE (ustawa o świadczeniu usług drogą elektroniczną) — t.j. Dz.U. 2024 poz. 1513 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 1, 2, 3, 12–15 (uchylone), 15a–15f (dodane), 22a–22zzs (dodane)).
 **Akt:** PrAut (ustawa o prawie autorskim i prawach pokrewnych) — t.j. Dz.U. 2025 poz. 24 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 22¹ ust. 3; 2026/1477 od 2026-11-10 — art. 35¹, 127² (dodany)).
@@ -12,11 +12,12 @@
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
-- Prawo autorskie
+- Prawo autorskie — wizerunek: art. 81 (zezwolenie osoby przedstawionej, wyjątki w ust. 2); roszczenia: art. 78 ust. 1 w zw. z art. 83 (do 20 lat od śmierci tej osoby)
 - Prawo własności przemysłowej
 - ustawa o świadczeniu usług drogą elektroniczną
-- KC — dobra osobiste
-- DSA/akty UE stosowane w Polsce
+- KC — dobra osobiste (art. 23–24); pozew: sąd okręgowy (art. 17 pkt 1 KPC); wykorzystanie dobra w reklamie lub promocji przedsiębiorcy, towarów, usług — sprawa własności intelektualnej (art. 479⁸⁹ § 2 pkt 2 KPC): przymus adwokata, radcy lub rzecznika patentowego powyżej 20 000 zł (art. 87² KPC)
+- Prawo prasowe — sprostowanie (21 dni, art. 31a ust. 3), roszczenia prasowe: sąd okręgowy (art. 17 pkt 3 KPC) → `dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-ustawa-prawo-prasowe-media.md`
+- DSA/akty UE stosowane w Polsce — hosting: wyłączenie odpowiedzialności art. 6 DSA (art. 12–15 USUDE uchylone od 2026-11-06), zgłoszenie treści art. 16 DSA; organy: Prezes UKE (koordynator), Prezes UOKiK, Przewodniczący KRRiT (art. 15a–15b USUDE)
 
 Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. Przed użyciem artykułu ustal:
 

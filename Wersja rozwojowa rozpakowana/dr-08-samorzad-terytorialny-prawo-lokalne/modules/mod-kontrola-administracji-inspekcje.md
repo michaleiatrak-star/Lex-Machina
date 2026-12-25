@@ -1,11 +1,12 @@
 # mod-DA-procedury-kontrolne-inspekcje.md — Procedury kontrolne inspekcji i organów administracji
 
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66).
+**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66; 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Akt:** UKAR (ustawa o kontroli w administracji rządowej) — t.j. Dz.U. 2026 poz. 158.
 **Akt:** UDIP (ustawa o dostępie do informacji publicznej) — t.j. Dz.U. 2022 poz. 902 (zm. po t.j.: 2025/1844 od 2026-07-01 — art. 10).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PrPrzeds (Prawo przedsiębiorców) — t.j. Dz.U. 2026 poz. 1484 (stan 2026-10-28; obejmuje 2025/1795, 2025/1826 i 2026/507 — art. 5 ust. 2, art. 17 ust. 1 w brzmieniu od 2026-10-14; zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542] — art. 47 ust. 1c (dod.: bez okresowej analizy prawdopodobieństwa naruszenia prawa przy kontroli warunków decyzji o wsparciu z ustawy o wspieraniu nowych inwestycji); ELI 2026-12-16).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-25 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; nowelizacje po t.j. — 2026-12-25, PrPrzeds: art. 48 i 59 bez zmian po t.j.).
+**Stan prawny na dzień:** 2026-12-25 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł prawa polskiego klasy wzorcowej. **RZĄD 1 VER 2026-08-28:** ustawa z 15.07.2011 r. o kontroli w administracji rządowej — **Dz.U. 2026 poz. 158 t.j.**, stan t.j. 06.02.2026; uwzględnia m.in. cyfryzację trybu kontroli.
 
@@ -19,12 +20,13 @@ Status: moduł prawa polskiego klasy wzorcowej. **RZĄD 1 VER 2026-08-28:** usta
 - **art. 6:** ustawa określa organy uprawnione do kontroli w strukturze administracji rządowej;
 - **art. 11:** kontrolę prowadzi się w trybie zwykłym albo uproszczonym;
 - **art. 13:** w sprawach nieuregulowanych odpowiednio stosuje się wskazane przepisy KPA dotyczące m.in. doręczeń, terminów i protokołów;
-- **art. 16:** kontroler wykonuje czynności na podstawie imiennego upoważnienia i po okazaniu dokumentu tożsamości / właściwym uwierzytelnieniu.
+- **art. 16:** kontroler wykonuje czynności na podstawie imiennego upoważnienia i po okazaniu dokumentu tożsamości / właściwym uwierzytelnieniu;
+- **art. 40-42, 48, 52 (reakcja kontrolowanego):** umotywowane pisemne zastrzeżenia do PROJEKTU wystąpienia pokontrolnego — 7 dni roboczych od otrzymania projektu (art. 40 ust. 1), z możliwością przedłużenia na wniosek złożony przed upływem terminu (ust. 2); na odrzucenie zastrzeżeń — odwołanie do kierownika jednostki kontrolującej w 5 dni roboczych (art. 42 ust. 4); w trybie uproszczonym tylko stanowisko do sprawozdania — 3 dni robocze (art. 52 ust. 5); od samego wystąpienia pokontrolnego środki odwoławcze NIE przysługują (art. 48), więc zastrzeżeń nie wolno odkładać.
 
 ⛔ Ten akt **nie jest uniwersalną ustawą o wszystkich inspekcjach**. Dla PIP, KAS, Inspekcji Sanitarnej, WIOŚ, ITD, UDT, PSP itd. najpierw stosuj ich ustawy ustrojowe i proceduralne; ustawę o kontroli w administracji rządowej stosuj tylko w jej zakresie podmiotowym/przedmiotowym.
 
 ## 1a. Akty branżowe do weryfikacji
-- Prawo przedsiębiorców
+- Prawo przedsiębiorców (t.j. Dz.U. 2026 poz. 1484) — kontrola działalności gospodarczej: zawiadomienie (art. 48), sprzeciw do organu kontroli w 3 dni robocze od wszczęcia kontroli lub wystąpienia przesłanki (art. 59)
 - KPA
 - ustawy inspekcyjne: PIP, UDT, PSP, Sanepid, WIOŚ, ITD, UOKiK, KAS
 - PPSA

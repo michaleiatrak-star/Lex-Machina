@@ -6,7 +6,7 @@
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i wartości zgodne z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Weryfikacja:** snapshot PDF 04.10.2026 (SHA-256 zgodny z `references/prrestr/metadata.json`); status t.j. „obowiązuje” potwierdzony w ELI 08.10.2026 ✅ [VER: isap_lookup DU/2015/978 → DU/2026/533, 2026-10-08]
-**Zmiany po t.j. w tym zakresie:** brak. Art. 180 ust. 5 dodany i art. 186 uchylony przez DU/2025/1085 — ujęte w t.j.; dla spraw sprzed 23.08.2025 → `mod-PrRestr-zrodla-i-wersje`.
+**Zmiany po t.j. w tym zakresie:** brak. Art. 180 ust. 5 dodany, art. 181 i 186 uchylone przez DU/2025/1085 — ujęte w t.j.; dla spraw sprzed 23.08.2025 → `mod-PrRestr-zrodla-i-wersje`.
 **ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 183 --verify-online`. Układ częściowy — **tylko w PZU i PPU** (182 ust. 1). Większości — art. 119 (art. 186 uchylony).
 
 ---

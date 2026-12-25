@@ -25,8 +25,11 @@ STATUS (art. 113 po zmianie rozporządzeniem 2026/1744, w życie 27.07.2026):
   Przejrzystość (art. 50): od 02.08.2026; systemy generujące treści syntetyczne wprowadzone
     przed 02.08.2026 — zgodność z art. 50 ust. 2 do 02.12.2026 (art. 111 ust. 4)
   Modele GPAI wprowadzone przed 02.08.2025 — zgodność do 02.08.2027 (art. 111 ust. 3)
+  Systemy wysokiego ryzyka sprzed daty stosowania rozdz. III — rozporządzenie tylko po istotnej zmianie
+    projektu; przeznaczone dla organów publicznych — zgodność do 02.08.2030 (art. 111 ust. 2)
   Wytyczne Komisji ws. klasyfikacji (art. 6 ust. 5) — sprawdź stan publikacji przy każdym użyciu
-  PL: ustawa z 3.07.2026 o systemach sztucznej inteligencji, Dz.U. 2026 poz. 1003 (w życie 11.08.2026)
+  PL: ustawa z 3.07.2026 o systemach sztucznej inteligencji, Dz.U. 2026 poz. 1003 (w życie 11.08.2026;
+    art. 8–18 oraz rozdz. 3–5, 8 i 9, w tym kontrola i kary, od 28.10.2026 — art. 127)
   → Weryfikuj: eur-lex.europa.eu → 2024/1689 (tekst skonsolidowany) oraz 2026/1744; ELI → DU/2026/1003
 
 HORYZONT:
@@ -44,7 +47,9 @@ STATUS (art. 50):
   Rozdział IV (nieuczciwe warunki umowne B2B): umowy zawarte po 12.09.2025; od 12.09.2027 także
     umowy zawarte do 12.09.2025, jeżeli są na czas nieokreślony lub wygasają co najmniej 10 lat
     po 11.01.2024
-  Rozdział VI (zmiana dostawcy usług przetwarzania danych / cloud switching): od 12.09.2025
+  Rozdział VI (zmiana dostawcy usług przetwarzania danych / cloud switching): od 12.09.2025;
+    opłaty za zmianę dostawcy: do 12.01.2027 tylko obniżone (do wysokości kosztów), od 12.01.2027
+    zakazane (art. 29 ust. 1–3)
   → eur-lex.europa.eu → 2023/2854
 
 HORYZONT:
@@ -64,6 +69,9 @@ STATUS:
     w terminie 12 miesięcy (do 03.04.2027) — art. 33 ust. 1 ustawy z 2026 poz. 252
   Podmioty kluczowe: pierwszy audyt (art. 15 ust. 1 KSC) w terminie 24 miesięcy (do 03.04.2028)
     — art. 33 ust. 2 ustawy z 2026 poz. 252
+  Wcześniej: wniosek o wpis do wykazu wg harmonogramu ministra (art. 33 ust. 3, art. 34 ust. 3 pkt 1);
+    dawni operatorzy usług kluczowych — zgłaszanie incydentów poważnych na nowych zasadach
+    w terminie 6 miesięcy (do 03.10.2026, art. 33 ust. 4)
   → Weryfikuj: ELI → DU/2018/1560 (KSC) i DU/2026/252
 
 HORYZONT:
@@ -129,5 +137,7 @@ STATUS (po zmianach dyrektywami 2025/794 i 2026/470):
 
 DOTYCZY: przedsiębiorstwa z UE zatrudniające średnio ponad 5 000 pracowników i osiągające
   przychody netto w skali światowej ponad 1 500 000 000 EUR (art. 2 ust. 1 lit. a);
-  dla przedsiębiorstw z państw trzecich — progi art. 2 ust. 2
+  jednostki dominujące najwyższego szczebla grup, które osiągnęły te progi (lit. b); franczyza
+  i licencje w Unii: opłaty licencyjne ponad 75 000 000 EUR i przychody ponad 275 000 000 EUR (lit. c);
+  dla przedsiębiorstw z państw trzecich — progi art. 2 ust. 2; w obu przypadkach warunki muszą być spełnione w dwóch kolejnych latach obrotowych (art. 2 ust. 5)
 ```

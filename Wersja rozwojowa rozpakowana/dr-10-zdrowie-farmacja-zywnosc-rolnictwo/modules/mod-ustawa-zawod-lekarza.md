@@ -19,18 +19,27 @@ ksztalcenie, obowiazki i prawa lekarza, tajemnica lekarska, odpowiedzialnosc.
 
 ## Prawo wykonywania zawodu (PWZ)
 ```
-Wymagania: dyplom lekarza + staaz podyplomowy 13 miesiecy + zdanie LEK/LEP (egzamin)
-Organ:     Okregowa Izba Lekarska lub Naczelna Izba Lekarska
-Ograniczone PWZ: Dla cudzoziemcow i absolwentow spoza UE - ograniczone miejsce pracy
-Zawieszenie:     Przez sad (art. 19) lub Izbe Lekarska (postep. dyscypl.)
+Wymagania: dyplom lekarza + staz podyplomowy (nie krotszy niz 12 miesiecy, art. 15 ust. 7) + LEK albo LDEK
+Organ:     okregowa RADA lekarska (art. 5 ust. 1), nie izba
+Ograniczone PWZ: kwalifikacje spoza UE, za zgoda ministra zdrowia: okreslony zakres czynnosci,
+                 okres i miejsce zatrudnienia (art. 7 ust. 2a-2b)
+Zawieszenie:     okregowa RADA lekarska uchwala (uchylanie sie od przeszkolenia — art. 11 ust. 4;
+                 stan zdrowia — art. 12); sad LEKARSKI jako kara (art. 83 ustawy o izbach
+                 lekarskich) lub tymczasowo do roku (art. 77 tej ustawy)
 ```
 
 ## Kluczowe obowiazki lekarza
 ```
 Udzielenie pomocy: Obowiazek nawet bez skierowania (nagly przypadek)
 Tajemnica lekarska: Art. 40 — NIE jest bezwzgledna; wyjatki w ust. 2 (m.in. ustawa, badanie na zadanie organu, niebezpieczenstwo dla zycia lub zdrowia, zgoda)
-Zgoda pacjenta:     Obowiazkowa (art. 32) - swiadoma, bez przymusu
-Badanie: Tylko za zgoda z wyjatkiem stanow naglych (art. 33)
+Zgoda pacjenta:     Obowiazkowa (art. 32) - swiadoma, bez przymusu; PISEMNA przy operacji i metodzie
+                    podwyzszonego ryzyka (art. 34); maloletni: przedstawiciel ustawowy,
+                    od 16 lat takze pacjent, w razie sporu sad opiekunczy
+Badanie: bez zgody, gdy LACZNIE: potrzebna niezwloczna pomoc, pacjent nie moze wyrazic
+        zgody i nie ma kontaktu z przedstawicielem lub opiekunem (art. 33)
+Zabieg i metoda podwyzszonego ryzyka: bez zgody przedstawiciela lub sadu, gdy zwloka grozi utrata zycia,
+        ciezkim uszkodzeniem ciala lub ciezkim rozstrojem zdrowia; w miare mozliwosci opinia drugiego
+        lekarza, niezwloczne zawiadomienie (art. 34 ust. 7); zmiana zakresu w trakcie zabiegu (art. 35)
 Dokumentacja medyczna: ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) —
   było błędnie "Art. 41" (ustawy o zawodach lekarza). Ten przepis
   (dawny art. 41 ust. 7 ustawy o zawodach lekarza) został UCHYLONY —
@@ -50,10 +59,11 @@ Dokumentacja medyczna: ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) —
 Akt: Ustawa z dnia 2 grudnia 2009 r. o izbach lekarskich — Dz.U. 2021 poz. 1342
   t.j. (obwieszczenie 25.06.2021), nadal aktualny [VER: 2026-07-15]. Rozdział 5
   "Odpowiedzialność zawodowa" — art. 53-112 — to źródłowa podstawa całej
-  poniższej procedury (organy, kary, przedawnienie, postępowanie mediacyjne).
+  poniższej procedury (organy, kary, przedawnienie; mediacja: Rozdział 6, art. 113).
   ⚠️ Weryfikuj w ELI (RZĄD 1) przed każdym cytowaniem konkretnego artykułu.
 
-Organ: Okregowy Sad Lekarski -> Naczelny Sad Lekarski -> SN (kasacja, 2 miesiace — art. 95)
+Organ: Okregowy Sad Lekarski -> Naczelny Sad Lekarski -> SN (kasacja, 2 miesiace od doreczenia — art. 95, przez NSL, adwokat albo radca — art. 97, 98);
+      odwolanie do NSL: 14 dni od doreczenia, przez sad I instancji (art. 90)
 Kary (art. 83): upomnienie, nagana, kara pieniezna, zakaz funkcji kierowniczych (1-5 lat),
       ograniczenie czynnosci (6 miesiecy - 2 lata), zawieszenie PWZ (1-5 lat), pozbawienie PWZ
 Przedawnienie (art. 64): wszczecie — 3 lata od CZYNU (nie od dowiedzenia sie izby), przerywa kazda

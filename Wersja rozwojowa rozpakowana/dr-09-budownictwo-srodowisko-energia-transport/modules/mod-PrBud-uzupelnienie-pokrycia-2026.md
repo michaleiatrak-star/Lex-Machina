@@ -124,7 +124,9 @@ Ustal:
 - czy osoba wykonuje samodzielną funkcję techniczną;
 - czyn kwalifikowany przez ustawę;
 - właściwy organ samorządu zawodowego;
-- przedawnienie i procedurę;
+- przedawnienie (art. 100: 6 miesięcy od powzięcia wiadomości o czynie przez
+  organy nadzoru budowlanego, najpóźniej 3 lata od zakończenia robót,
+  zawiadomienia o zakończeniu budowy lub pozwolenia na użytkowanie) i procedurę;
 - możliwe kary i wpływ na uprawnienia.
 
 Rozdziel odpowiedzialność zawodową od karnej, cywilnej i dyscyplinarnej
@@ -142,8 +144,10 @@ w samorządzie zawodowym.
 - **art. 99 ust. 1a** (nowy) — odpis ostatecznej decyzji (1) o zakazie
   wykonywania samodzielnej funkcji z art. 96 ust. 1 pkt 3, (2)
   stwierdzającej utratę uprawnień z art. 96 ust. 6 — doręcza się
-  NIEZWŁOCZNIE właściwej okręgowej radzie izby (skutek korporacyjny:
-  zawieszenie / skreślenie wg art. 42 ustawy o samorządach).
+  NIEZWŁOCZNIE właściwej okręgowej radzie izby (skutek korporacyjny wg
+  art. 42 ustawy o samorządach: zawieszenie — gdy zakaz obejmuje WSZYSTKIE
+  funkcje, do których ukarany był uprawniony; skreślenie — gdy utracił
+  WSZYSTKIE uprawnienia budowlane).
 - **Intertemporalnie (art. 3 nowelizacji):** postępowania w sprawie
   odpowiedzialności zawodowej wszczęte i niezakończone przed 2.10.2026
   — przepisy dotychczasowe.

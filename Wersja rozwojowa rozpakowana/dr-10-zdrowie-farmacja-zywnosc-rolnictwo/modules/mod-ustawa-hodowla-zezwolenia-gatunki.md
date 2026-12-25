@@ -32,9 +32,10 @@ PODSTAWA PRAWNA (ustawa o ochronie zwierząt, t.j. Dz.U. 2026 poz. 1485):
   □ art. 10b — zakaz NABYWANIA także dla KUPUJĄCEGO: na targowiskach, targach i giełdach oraz poza
     miejscem chowu lub hodowli (wyjątek: schroniska, organizacje ochrony zwierząt)
 
-⚡ POWIĄZANIE Z NOWĄ USTAWĄ O ZDROWIU ZWIERZĄT (patrz sekcja wyżej):
-  każda hodowla psów/kotów RASOWYCH musi być ZGŁOSZONA/ZATWIERDZONA
-  przez powiatowego lekarza weterynarii (PIW) — art. 55 ustawy,
+⚡ POWIĄZANIE Z USTAWĄ O ZDROWIU ZWIERZĄT (moduł mod-ustawa-hodowla-zdrowie-zwierzat):
+  KAŻDY zakład utrzymujący psy, koty lub fretki W CELACH HODOWLANYCH (nie tylko rasowe) podlega
+  REJESTRACJI u powiatowego lekarza weterynarii PRZED rozpoczęciem działalności — art. 84 rozp.
+  2016/429, art. 55 i 57 ustawy; zwolnienia z Dz.U. 2026 poz. 292 nie obejmują takich hodowli;
   otrzymuje WETERYNARYJNY NUMER IDENTYFIKACYJNY (wni). To NOWY,
   DODATKOWY wymóg OBOK rejestracji w organizacji kynologicznej —
   pseudohodowcy z definicji OMIJAJĄ OBA te systemy jednocześnie
@@ -54,7 +55,9 @@ JAK ODRÓŻNIĆ (sygnały ostrzegawcze):
 
 GDZIE ZGŁOSIĆ podejrzenie pseudohodowli:
   1) POWIATOWY INSPEKTORAT WETERYNARII (PIW) właściwy dla lokalizacji
-     — GŁÓWNY adresat, ma uprawnienia do KONTROLI i NAŁOŻENIA KARY
+     — GŁÓWNY adresat, nadzór i KONTROLA (art. 34a UOZw); za naruszenie
+     art. 10a ust. 1–3 areszt albo grzywnę orzeka SĄD (art. 37), znęcanie się (art. 35 ust. 1a) zgłoś
+     Policji lub prokuratorowi
   2) Lokalne organizacje prozwierzęce/fundacje rasowe (wsparcie,
      nagłośnienie, ale BEZ uprawnień kontrolnych)
   3) ⚠️ ISTOTNE ZASTRZEŻENIE: legalne STOWARZYSZENIE zrzeszające
@@ -76,9 +79,10 @@ ZASADA OGÓLNA: większość TYPOWYCH zwierząt domowych (psy ras
   NIEUZNANYCH za agresywne, koty, gryzonie domowe, ptaki niebędące
   gatunkiem chronionym/CITES, popularne akwaria) — NIE WYMAGA
   żadnego zezwolenia na samo POSIADANIE, TYLKO:
-  □ obowiązkowe szczepienie psa przeciw wściekliźnie (patrz wyżej)
-  □ jeśli HODOWLA rasowa (nie tylko posiadanie) — zgłoszenie do PIW
-    (nowy wymóg 2026, patrz wyżej) + rejestracja w organizacji
+  □ obowiązkowe szczepienie psa przeciw wściekliźnie: w 30 dni od ukończenia 3. miesiąca życia,
+    potem co najmniej raz na 12 miesięcy (art. 44 UZZw)
+  □ jeśli HODOWLA psów, kotów lub fretek (nie tylko posiadanie) — zgłoszenie do rejestracji u
+    powiatowego lekarza weterynarii przed jej rozpoczęciem + rejestracja w organizacji
     kynologicznej/felinologicznej (dla obrotu handlowego)
 
 ⚠️ NIE MYL: brak zezwolenia na POSIADANIE ≠ brak WSZELKICH
@@ -115,25 +119,30 @@ PODSTAWA: Rozporządzenie MSWiA z 28.04.2003 r. (Dz.U. 2003 nr 77
 
 PROCEDURA (art. 10): wniosek do WÓJTA/BURMISTRZA/PREZYDENTA MIASTA właściwego dla PLANOWANEGO miejsca
   utrzymywania psa lub hodowli składa osoba ZAMIERZAJĄCA go utrzymywać — zezwolenie trzeba mieć
-  PRZED nabyciem psa. Organ WYDA ODMOWĘ, jeśli pies byłby utrzymywany w
-  warunkach stanowiących zagrożenie — z tych samych względów MOŻE
-  COFNĄĆ już wydane zezwolenie. Brak zezwolenia = WYKROCZENIE
-  (grzywna, w skrajnych przypadkach PRZEPADEK psa)
+  PRZED nabyciem psa. Organ ODMAWIA, a wydane zezwolenie COFA (bez uznania), jeśli pies
+  będzie lub jest utrzymywany w sposób zagrażający ludziom lub zwierzętom (art. 10 ust. 2); zmiana
+  miejsca utrzymywania wymaga zmiany zezwolenia (ust. 2b). Brak zezwolenia = WYKROCZENIE
+  (areszt lub grzywna, w razie ukarania można orzec PRZEPADEK psa — art. 37a)
 ⚠️ SPÓR PRAKTYCZNY (nieprawomocny wyrok WSA w Łodzi, 19.02.2026,
-  II SAB/Łd 188/25): czy urząd MOŻE żądać sprecyzowania danych psa
-  (np. imienia) na etapie, gdy wnioskodawca DOPIERO ZAMIERZA go
-  nabyć — kwestia NIEROZSTRZYGNIĘTA ostatecznie na dzień weryfikacji
+  II SAB/Łd 188/25): czy urząd MOŻE żądać danych psa (np. imienia,
+  metryki) na etapie, gdy wnioskodawca DOPIERO ZAMIERZA go nabyć — sąd uznał,
+  że NIE: wniosek bez tych danych spełnia wymogi, a pozostawienie go bez
+  rozpoznania to BEZCZYNNOŚĆ (wg omówienia: czasopismo.legeartis.org, 2026-12-23;
+  tekstu wyroku nie odczytano, prawomocności nie ustalono)
 
 (B) GATUNKI CHRONIONE/EGZOTYCZNE — KONWENCJA WASZYNGTOŃSKA (CITES):
 
 PODSTAWA: Rozp. Rady (WE) 338/97 + Konwencja Waszyngtońska (Polska
   stroną). OK. 30 000-40 000 gatunków objętych (10 000 zwierząt),
   podzielonych na ZAŁĄCZNIKI A/B/C/D (malejący rygor):
-  □ Załącznik A — NAJBARDZIEJ zagrożone — zezwolenie WYDAWANE
-    SPORADYCZNIE, ścisła kontrola obrotu
-  □ Załącznik B — wymaga UNIJNEGO zezwolenia importowego
-  □ Załączniki C/D — wystarczy FORMULARZ ZGŁOSZENIA importu, BEZ
-    potrzeby uzyskiwania pełnego zezwolenia
+  □ Załącznik A — NAJBARDZIEJ zagrożone — zezwolenie na przywóz nie do celów głównie handlowych;
+    ZAKAZ kupna, sprzedaży i wykorzystania dla zysku bez świadectwa zwalniającego (art. 8 ust. 1 i 3
+    rozp. 338/97, także dla okazów urodzonych w niewoli)
+  □ Załącznik B — wymaga UNIJNEGO zezwolenia importowego; zakup i sprzedaż tylko z dowodem legalnego
+    pozyskania lub wprowadzenia (art. 8 ust. 5)
+  □ Załącznik C — zawiadomienie o przywozie ORAZ zezwolenie na wywóz albo świadectwo powrotnego
+    wywozu lub pochodzenia z kraju wywozu (art. 4 ust. 3)
+  □ Załącznik D — samo zawiadomienie o przywozie (art. 4 ust. 4)
 
 ⭐ OFICJALNE BAZY DO WYKORZYSTANIA:
   □ gov.pl/web/klimat/konwencja-waszyngtonska-cites — Ministerstwo
@@ -143,9 +152,10 @@ PODSTAWA: Rozp. Rady (WE) 338/97 + Konwencja Waszyngtońska (Polska
     Warszawa) — wzór wg zał. I rozp. wykonawczego KE 792/2012
   □ REJESTR LOKALNY (dla przetrzymywania/hodowli w Polsce): prowadzi
     STAROSTA właściwy dla miejsca przetrzymywania — obowiązek
-    wynika z art. 64 ustawy o ochronie przyrody (t.j. Dz.U. 2026 poz. 1315). Do rejestracji:
-    świadectwo legalnego przywozu LUB zaświadczenie weterynarza o
-    urodzeniu w niewoli
+    wynika z art. 64 ustawy o ochronie przyrody (t.j. Dz.U. 2026 poz. 1315): płazy, gady, ptaki i
+    ssaki z załączników A i B; wniosek w 14 DNI od nabycia, zbycia, przywozu, wywozu, utraty lub
+    śmierci zwierzęcia (ust. 5). Do rejestracji kopia: zezwolenia na import ALBO na schwytanie ALBO
+    dokumentu powiatowego lekarza weterynarii o urodzeniu w hodowli ALBO innego dowodu legalności
   ⚠️ ZMIANA: nowy obowiązek rejestracji DODATKOWO dla hodowców
     gatunków z ZAŁĄCZNIKA I CITES (odrębny od rejestru starosty) —
     sprawdź aktualny komunikat na gov.pl/klimat przed poleceniem
@@ -153,10 +163,16 @@ PODSTAWA: Rozp. Rady (WE) 338/97 + Konwencja Waszyngtońska (Polska
     obowiązek" bez podanej precyzyjnej daty w źródle
   □ WYŁĄCZENIA z obowiązku rejestracji: podmioty gospodarcze
     uprawnione do handlu żywymi zwierzętami chronionymi (odrębny
-    reżim), czasowe przetrzymywanie w celu leczenia/rehabilitacji
+    reżim), ogrody zoologiczne, Centralny Azyl dla Zwierząt, czasowe przetrzymywanie w celu
+    leczenia/rehabilitacji (art. 64 ust. 2)
 
-SANKCJE za brak dokumentacji: kara WIĘZIENIA, kara pieniężna, ORAZ
-  KONFISKATA przewożonych/posiadanych okazów — dotyczy TAKŻE
+(C) GATUNKI NIEBEZPIECZNE DLA ŻYCIA I ZDROWIA LUDZI (art. 73 ustawy o ochronie przyrody):
+  ZAKAZ posiadania, sprowadzania i zbywania podmiotom nieuprawnionym; kategoria I — bez możliwości
+  zezwolenia dla osób prywatnych, kategoria II — zezwolenie RDOŚ (zaświadczenie powiatowego lekarza
+  weterynarii) i rejestr u starosty. Naruszenie: 3 miesiące–5 lat pozbawienia wolności (art. 128 pkt 3)
+
+SANKCJE: przewóz przez granicę UE bez dokumentu i nielegalny obrót — pozbawienie wolności od 3
+  MIESIĘCY do 5 LAT (art. 128, 128a ustawy o ochronie przyrody) — dotyczy TAKŻE
   pozornie niewinnych "pamiątek" z zagranicznych wakacji (wyroby z
   kości słoniowej, skór gadów, koralowców, piór ptaków drapieżnych)
 
@@ -172,12 +188,11 @@ Podstawa: Rozp. UE 1143/2014 + polska ustawa o gatunkach obcych (t.j. Dz.U. 2023
   (u.g.o.) + rozporządzenie wykonawcze (weszło w życie, "lista
   polska" uzupełniająca listę unijną)
 
-⭐ POŁĄCZENIE Z WCZEŚNIEJSZYM ZNALEZISKIEM (sekcja "Zwierzęta
-futerkowe" wyżej) — PRZYKŁAD MODELOWY: NORKA AMERYKAŃSKA stała się
+⭐ POŁĄCZENIE Z ZAKAZEM HODOWLI NA FUTRA (mod-ustawa-hodowla-zdrowie-zwierzat) — PRZYKŁAD MODELOWY: NORKA AMERYKAŃSKA stała się
 gatunkiem inwazyjnym w Polsce W ZNACZNEJ MIERZE PRZEZ UCIECZKI Z
 FERM FUTRZARSKICH (zwierzęta "często uciekały z ferm lub były
 wypuszczane celowo") — to BEZPOŚREDNIO tłumaczy, DLACZEGO norka
-trafiła na unijną listę inwazyjną (7.08.2025) RÓWNOLEGLE z
+trafiła na unijną listę inwazyjną (rozp. wykonawcze 2025/1422 — ze skutkiem OD 7.08.2027) RÓWNOLEGLE z
 uchwaleniem zakazu hodowli na futra — DWIE STRONY TEGO SAMEGO
 PROBLEMU: hodowla stworzyła gatunek inwazyjny, zakaz hodowli ma
 ograniczyć DALSZE ryzyko ucieczek
@@ -185,15 +200,18 @@ ograniczyć DALSZE ryzyko ucieczek
 DWA POZIOMY LIST — nie mylić:
   □ LISTA UNIJNA — powielana z rozporządzenia Komisji Europejskiej,
     jednolita dla całej UE
-  □ LISTA POLSKA — DODATKOWA, krajowy wkład legislatora (m.in.
-    barszcz Mantegazziego, barszcz Sosnowskiego, niecierpek
-    gruczołowaty, jenot, piżmak, szop pracz)
+    (m.in. barszcz Mantegazziego, barszcz Sosnowskiego, niecierpek gruczołowaty, rdestowce, jenot,
+    piżmak, szop pracz, żółw ozdobny)
+  □ LISTA POLSKA — DODATKOWA, 14 gatunków (m.in. bernikla kanadyjska, bizon, bóbr kanadyjski — do
+    6.08.2027, żółw malowany, jaszczurowaty i ostrogrzbiety, kolczurka klapowana, sumik karłowaty)
+  Obie listy: Dz.U. 2022 poz. 2649 w brzmieniu od 18.12.2026 (Dz.U. 2026 poz. 1725)
   Każda z LIST dzieli się na: "gatunki podlegające SZYBKIEJ ELIMINACJI"
     (małe, izolowane populacje — obowiązek czynnej likwidacji) vs
     "gatunki ROZPRZESTRZENIONE na szeroką skalę" (populacja zbyt
     duża do pełnej eliminacji — zarządzanie/ograniczanie)
 
-ZAKRES ZAKAZU (art. 7 u.g.o., dla gatunków na liście) — SZEROKI
+ZAKRES ZAKAZU (gatunki z listy unijnej — art. 7 ust. 1 rozp. 1143/2014; z listy polskiej — art. 7
+  ust. 2 u.g.o.; wprowadzanie do środowiska KAŻDEGO gatunku obcego — art. 7 ust. 1 u.g.o.) — SZEROKI
   KATALOG obejmujący: wprowadzanie do środowiska, przemieszczanie w
   środowisku, przywóz/wywóz z Polski, TRANSPORT (wyjątek: transport
   do obiektu w celu eliminacji), PRZETRZYMYWANIE (wyjątek: Centralny
@@ -202,30 +220,32 @@ ZAKRES ZAKAZU (art. 7 u.g.o., dla gatunków na liście) — SZEROKI
 
 ⚡ SANKCJE KARNE (art. 34 ustawy o gatunkach obcych) — SUROWSZE NIŻ
   NIEKTÓRE NARKOTYKI:
-  → UMYŚLNE naruszenie zakazów (art. 7 ust. 2): kara POZBAWIENIA
+  → UMYŚLNE naruszenie zakazów (art. 7 ust. 2 u.g.o. i art. 7 ust. 1 rozp. 1143/2014), a także
+    warunków zezwolenia: kara POZBAWIENIA
     WOLNOŚCI od **3 MIESIĘCY DO 5 LAT** (art. 34 ust. 1) — dla
     porównania: WYŻSZA niż górna granica za uprawę marihuany/koki/maku
     w niektórych konfiguracjach — potwierdzone przez Fundację Niezłe
     Chwasty jako świadomie prowokacyjne porównanie edukacyjne
   → NIEUMYŚLNE naruszenie: grzywna, kara ograniczenia wolności ALBO
     pozbawienia wolności DO 2 LAT (art. 34 ust. 2)
-  → ADMINISTRACYJNA kara pieniężna: do **1 000 000 ZŁ** za
-    niedostosowanie się do przepisów po dodaniu gatunku do listy
+  → ADMINISTRACYJNA kara pieniężna: do **1 000 000 ZŁ** za naruszenie tych zakazów — RDOŚ (art. 33)
 
 OKRESY PRZEJŚCIOWE dla POSIADACZY zwierząt domowych z gatunku
-  DOPIERO co dodanego do listy (np. norka amerykańska po 7.08.2025):
-  → Posiadacze NIEKOMERCYJNI (zwierzę domowe): termin **DO 7 LUTEGO
-    2026 R.** na wystąpienie o zezwolenie zatrzymania — warunek:
-    OZNAKOWANIE (czipowanie) LUB udokumentowanie cech indywidualnych
-  → Podmioty KOMERCYJNE: rok (do **7 SIERPNIA 2026 R.**) na sprzedaż
-    zapasów podmiotom niekomercyjnym, LUB dwa lata (do **7 SIERPNIA
-    2027 R.**) na przekazanie np. placówkom naukowym
-  → Zezwolenia na odstępstwa (badania naukowe, ochrona ex situ)
-    wydaje GDOŚ lub RDOŚ
+  DOPIERO co dodanego do listy — liczone OD DNIA UMIESZCZENIA NA LIŚCIE (gatunki dodane do listy
+  unijnej 7.08.2025, np. jeleń sika, majna czubata; norka amerykańska i bóbr kanadyjski: 7.08.2027):
+  → Posiadacze NIEKOMERCYJNI (zwierzę domowe trzymane przed wpisem): **6 MIESIĘCY** na wniosek o
+    zezwolenie ALBO przekazanie zwierzęcia uprawnionemu podmiotowi lub azylowi ALBO uśmiercenie; po
+    ostatecznej odmowie 90 dni (art. 11 u.g.o.); obiekt izolowany, brak rozmnażania, oznakowanie (art. 14)
+  → Podmioty KOMERCYJNE: **ROK** na sprzedaż zapasów podmiotom niekomercyjnym, **DWA LATA** na
+    przekazanie np. placówkom naukowym — nabywca musi mieć zezwolenie; niesprzedane zwierzęta trzeba
+    uśmiercić (art. 32 rozp. 1143/2014, art. 12 u.g.o.)
+  → Zezwolenia na odstępstwa: gatunki z listy unijnej — GDOŚ; z listy polskiej — RDOŚ, a przy
+    przywozie lub wywozie GDOŚ (art. 8 u.g.o.)
 
 OBOWIĄZEK ZGŁOSZENIA: KAŻDY, kto stwierdzi OBECNOŚĆ w środowisku
-  gatunku z listy, MUSI zgłosić to WÓJTOWI/BURMISTRZOWI, który
-  przekazuje informację DALEJ do GDOŚ
+  gatunku z listy, MUSI niezwłocznie zgłosić to WÓJTOWI/BURMISTRZOWI/PREZYDENTOWI
+  MIASTA, pisemnie lub elektronicznie (art. 15), który przekazuje zgłoszenie do RDOŚ (park narodowy —
+  dyrektorowi parku, pas techniczny — urzędowi morskiemu; art. 16)
 
 ⭐ NARZĘDZIE PRAKTYCZNE (baza do wykorzystania): Fundacja Niezłe
   Chwasty prowadzi WYSZUKIWARKĘ pozwalającą sprawdzić, czy dany

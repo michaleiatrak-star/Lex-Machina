@@ -134,7 +134,7 @@ sąd rejonowy (powództwo o prawa stanu, art. 17 pkt 1 KPC).
 ```
 
 ⚠️ **KONTEKST AKTUALNY (do dalszego śledzenia, POZA zakresem tej naprawy):**
-wyrok ETPC z 7.10.2025 r. (A.W. p. Polsce, skarga 1307/21) dotyczący
+wyrok ETPC z 9.10.2025 r. (A.W. p. Polsce, skarga 1307/21; ostateczny 9.01.2026) dotyczący
 nieprawidłowości w postępowaniach o ustalenie pochodzenia dziecka;
 Komisja Kodyfikacyjna Prawa Rodzinnego wydała stanowisko 18.03.2026 r.
 sygnalizujące możliwą potrzebę zmian ustawowych lub wytycznych
@@ -178,10 +178,15 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
    □ MOŻLIWE PRZED URODZENIEM dziecka już POCZĘTEGO (art. 75 KRO);
      NIEDOPUSZCZALNE po osiągnięciu przez dziecko pełnoletności
      (art. 76 § 1) i gdy toczy się sprawa o ustalenie ojcostwa (art. 72 § 2)
+   □ Uznający lub matka od 16 lat bez pełnej zdolności do czynności
+     prawnych — oświadczenie TYLKO przed sądem opiekuńczym (art. 77)
    □ BEZPŁATNE (opłata sądowa dotyczy TYLKO ścieżki sądowej)
    □ Szczególny wariant przy PROKREACJI MEDYCZNIE WSPOMAGANEJ z użyciem
      komórek/zarodka od ANONIMOWEGO DAWCY — mężczyzna może oświadczyć
-     PRZED poczęciem, że będzie ojcem, z potwierdzeniem kobiety
+     TYLKO przed kierownikiem USC i PRZED przeniesieniem komórek/zarodka
+     do organizmu kobiety, że będzie ojcem; kobieta potwierdza
+     jednocześnie albo w 3 MIESIĄCE; skuteczne, gdy dziecko urodziło się
+     w ciągu 2 LAT od oświadczenia mężczyzny (art. 75¹)
 
 3. SĄDOWE USTALENIE OJCOSTWA (art. 84-86 KRO) — gdy NIE DOSZŁO do
    uznania (spór/odmowa/brak porozumienia):
@@ -201,7 +206,8 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
      (art. 84 § 2); dziecko — bez terminu (inaczej niż przy
      zaprzeczeniu — patrz różnica niżej)
    □ TRYB: procesowy, sąd REJONOWY (wydział rodzinny) właściwy dla
-     miejsca zamieszkania dziecka
+     pozwanego albo — do wyboru — dla miejsca zamieszkania osoby
+     uprawnionej (art. 32 KPC)
    □ OPŁATA: strona dochodząca USTALENIA ojcostwa ZWOLNIONA od kosztów
      (art. 96 ust. 1 pkt 1 KSCU); 200 zł — przy ZAPRZECZENIU (art. 27 KSCU)
 ```
@@ -255,6 +261,9 @@ Domniemanie ojcostwa (art. 62 KRO):
 
 WSZYSTKIE TERMINY BIEGNĄ OD DOWIEDZENIA SIĘ — NIE OD URODZENIA.
 
+⛔ Zaprzeczenie NIEDOPUSZCZALNE, gdy dziecko urodziło się w następstwie procedury medycznie
+  wspomaganej prokreacji, na którą mąż matki wyraził zgodę (art. 68).
+
 TERMINY NA ZAPRZECZENIE:
   Mąż matki (art. 63): ROK od dowiedzenia się, że dziecko od niego nie
     pochodzi; nie później niż do pełnoletności dziecka.
@@ -281,6 +290,9 @@ BEZSKUTECZNOŚĆ UZNANIA OJCOSTWA:
     urodzenia. Art. 64–65 odpowiednio.
   Matka, która potwierdziła (art. 79): odpowiednio jak mężczyzna.
   Po pełnoletności dziecka — ani matka, ani uznający (art. 80).
+  Po śmierci dziecka — niedopuszczalne, chyba że zmarło po wszczęciu
+    postępowania (art. 83 § 1); wyjątki: uznanie po śmierci dziecka
+    (art. 83 § 2) i prokurator (art. 86).
   Dziecko (art. 81 § 2): po pełnoletności — ROK od dowiedzenia się; gdy
     wcześniej — rok od pełnoletności.
   Procedura medycznie wspomaganej prokreacji (art. 81¹): bezskuteczność
@@ -303,10 +315,12 @@ kobieta, która je URODZIŁA (surogatka), niezależnie od materiału
 genetycznego — rodzice INTENCJONALNI nie mają automatycznego statusu.
 
 SKUTKI: umowa o macierzyństwo zastępcze — wg dominującego poglądu
-BEZWZGLĘDNIE NIEWAŻNA (art. 58 §1 KC). Możliwy zbieg z art. 211a §2 KK
-("nielegalna adopcja") — głównie przy surogacji KOMERCYJNEJ; surogacja
-ALTRUISTYCZNA (bez korzyści majątkowej) prawdopodobnie poza tym
-przepisem. Surogacja dobrowolna NIE mieści się, wg dominującego
+BEZWZGLĘDNIE NIEWAŻNA (art. 58 §1 KC). Możliwy zbieg z art. 211a KK
+("nielegalna adopcja"): zgoda rodzica na adopcję w celu korzyści
+majątkowej LUB OSOBISTEJ zatajonym przed sądem (§ 2 pkt 1) albo
+Z POMINIĘCIEM postępowania o przysposobienie, także BEZ korzyści
+(§ 2 pkt 2); tak samo karany jest przyjmujący dziecko (§ 3). Surogacja
+ALTRUISTYCZNA nie jest więc wyłączona z tego przepisu. Surogacja dobrowolna NIE mieści się, wg dominującego
 poglądu, w definicji handlu ludźmi (art. 115 §22 KK).
 
 PRAKTYCZNE KONSEKWENCJE: OJCIEC biologiczny MOŻE ustalić ojcostwo

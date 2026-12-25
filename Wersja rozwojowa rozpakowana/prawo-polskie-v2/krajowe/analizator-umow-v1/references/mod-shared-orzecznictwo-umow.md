@@ -53,7 +53,8 @@ Katalog triggerów (wykryj słowo kluczowe w klauzuli):
 ### Linia dominująca SN
 ```
 TEZA DOMINUJĄCA:
-  Kara umowna może być miarkowana przez sąd gdy rażąco wygórowana (art. 484 §2 KC).
+  Kara umowna może być miarkowana przez sąd na żądanie dłużnika, gdy zobowiązanie wykonano w znacznej części ALBO
+  kara jest rażąco wygórowana (art. 484 §2 KC). Karę można zastrzec tylko dla zobowiązań niepieniężnych (art. 483 §1).
   Kryteria miarkowania: stosunek kary do wartości umowy, wina dłużnika,
   interes wierzyciela, zakres wykonania zobowiązania.
 
@@ -106,7 +107,7 @@ TSUE (B2C):
   → curia.europa.eu — weryfikuj tezy dot. dir. 2019/770
 
 RYZYKA:
-  ⚠️ "Odpowiedzialność wyłączona w całości" → nieważna (art. 473 §2 KC przy winie umyślnej)
+  ⚠️ "Odpowiedzialność wyłączona w całości" → nieważna w zakresie szkody wyrządzonej umyślnie (art. 473 §2 KC)
   ⚠️ "Odpowiedzialność ograniczona do kwoty ubezpieczenia" → ryzyko gdy brak polisy
   ⚠️ Brak górnego limitu → nieograniczona ekspozycja (→ OEK.3 kalkulator)
 ```
@@ -143,11 +144,15 @@ LINIA SN — zakaz konkurencji B2B:
   Zakaz konkurencji w umowie B2B → art. 353¹ KC (wolność umów)
   Ograniczenia: zbyt długi czas, zbyt szeroki zakres → nieważność (art. 58 KC)
   Brak wynagrodzenia: w B2B nie jest wymagane (inaczej niż KP) — ale może wpłynąć na ważność
+  ⚠️ WYJĄTEK — umowa agencyjna (art. 764⁶ KC): forma pisemna pod rygorem nieważności, najwyżej 2 lata po umowie,
+  odpowiednia suma pieniężna dla agenta, chyba że umowa stanowi inaczej lub rozwiązano ją z przyczyn go obciążających
   → weryfikuj: web_search "SN zakaz konkurencji B2B bez wynagrodzenia 2023 2024 2025"
 
 LINIA SN — pracowniczy (art. 101¹–101⁴ KP):
   Brak określenia odszkodowania → umowa ważna, należy się minimum 25% wynagrodzenia (uchwała SN III PZP 16/03)
-  Czas: po ustaniu stosunku pracy max wynagrodzenie × czas → weryfikuj KP
+  Czas zakazu określa umowa (KP nie ustala maksimum); odszkodowanie min. 25% wynagrodzenia za okres odpowiadający
+  okresowi zakazu; forma pisemna pod rygorem nieważności (art. 101² § 1 i 3, art. 101³ KP)
+  Brak wypłaty odszkodowania → zakaz przestaje obowiązywać (art. 101² § 2 KP)
 
 TSUE:
   Brak zweryfikowanego wyroku o pracowniczym zakazie konkurencji — szukaj w curia.europa.eu
@@ -191,7 +196,8 @@ LINIA SN (brak orzecznictwa wprost — analogia z odpowiedzialnością umowną):
   Miarkowalne kary SLA: tak, na zasadach art. 484 §2 KC
 
 TSUE (usługi cyfrowe):
-  Dir. 2019/770: sprzedawca odpowiada za niezgodność usługi z umową przez cały czas
+  Tylko B2C. Dir. 2019/770 (w Polsce art. 43k–43l u.p.k.): przy dostarczaniu ciągłym przedsiębiorca odpowiada za
+  niezgodność przez cały umówiony czas; przy jednorazowym — ujawnioną w 2 lata od dostarczenia
   → curia.europa.eu — weryfikuj orzeczenia dot. usług cyfrowych
 
 RYZYKA:
@@ -213,7 +219,8 @@ ORP.8 WYNAGRODZENIE/CENA:
 
 ORP.9 PRAWA AUTORSKIE/IP:
   Ryzyka: przeniesienie praw na nieznane pola eksploatacji → nieważne (art. 41 ust. 4 PrAut)
-  Wynagrodzenie oddzielne dla każdego pola → art. 45 PrAut
+  Wynagrodzenie oddzielne dla każdego pola → art. 45 PrAut, tylko jeżeli umowa nie stanowi inaczej
+  Przeniesienie praw bez formy pisemnej → nieważne (art. 53 PrAut)
   Weryfikuj: ELI (RZĄD 1) → PrAut → art. 41–45
 
 ORP.10 RODO/DPA:
@@ -227,13 +234,17 @@ ORP.11 GWARANCJA/RĘKOJMIA:
   Weryfikuj: ELI (RZĄD 1) → KC → art. 556–576
 
 ORP.12 ZABEZPIECZENIA:
-  Weksel In blanco: wymogi formalne, zakaz weksla w obrocie konsumenckim
-  Poręczenie: art. 876 KC — akcesoryjność
+  Weksel in blanco: wymogi formalne (art. 10 i 101 PrWeksl); weksel wręczony przedsiębiorcy z umowy z konsumentem NIE jest
+  zakazany, ale powinien zawierać klauzulę „nie na zlecenie” (art. 11a PrWeksl); bez niej przedsiębiorca, który weksel
+  przeniósł, naprawia wystawcy szkodę
+  Poręczenie: art. 876 KC — akcesoryjność; oświadczenie poręczyciela na piśmie pod rygorem nieważności (§ 2)
   Weryfikuj: ELI (RZĄD 1) → KC + Prawo wekslowe
 
 ORP.13 KLAUZULE ABUZYWNE:
   → Rozwinięcie pełne w prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md
-  Weryfikuj: rejestr.uokik.gov.pl + orzeczenia XVII AmC SOKiK
+  Weryfikuj: decyzje Prezesa UOKiK (art. 23a–23d ustawy o ochronie konkurencji i konsumentów); wyroki SOKiK XVII AmC
+  i rejestr.uokik.gov.pl — materiał historyczny (kontrola abstrakcyjna przed sądem dla powództw sprzed 17.04.2016,
+  przepisy o rejestrze stosowano najdłużej do 18.04.2026)
 ```
 
 ---
@@ -264,7 +275,7 @@ Po wygenerowaniu sekcji → WYWOŁAJ orzeczenia-sadowe-v2:
 
 ```
 sn.pl                             → wyroki, uchwały SN (w tym zasady prawne)
-orzeczenia.ms.gov.pl              → XVII AmC (SOKiK), sądy apelacyjne
+orzeczenia.ms.gov.pl              → SOKiK (odwołania od decyzji UOKiK; XVII AmC — historyczne); sądy apelacyjne
 saos.org.pl                       → open data baza orzeczeń
 curia.europa.eu                   → TSUE (wyszukaj: C-XXX/YY lub teza)
 orzeczenia.nsa.gov.pl             → sprawy administracyjne/podatkowe

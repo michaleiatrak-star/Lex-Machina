@@ -28,15 +28,19 @@ Osoby (art. 1, łącznie): odbywają karę pozbawienia wolności w systemie TERA
 kary stwierdzono upośledzenie umysłowe, zaburzenie osobowości lub preferencji seksualnych; co
 najmniej wysokie prawdopodobieństwo czynu z przemocą lub groźbą przeciw życiu, zdrowiu lub
 wolności seksualnej, zagrożonego karą o górnej granicy co najmniej 10 lat. Wniosek składa WYŁĄCZNIE
-dyrektor zakładu karnego (art. 9); orzeka sąd w składzie 3 sędziów zawodowych (art. 15).
+dyrektor zakładu karnego (art. 9); orzeka sąd okręgowy właściwy dla siedziby zakładu karnego (art. 2 ust. 1 i 2)
+w składzie 3 sędziów zawodowych (art. 15), w trybie nieprocesowym KPC stosowanym odpowiednio (art. 2 ust. 3).
 
-Środki: (1) nadzór prewencyjny, (2) umieszczenie w Krajowym Ośrodku Zapobiegania
-   Zachowaniom Dyssocjalnym (KOZZD, Gostynin) — bezterminowo.
+Środki (art. 14; oba orzeka się bez określenia terminu — ust. 4): (1) nadzór prewencyjny — przy WYSOKIM
+   prawdopodobieństwie czynu (ust. 2); (2) umieszczenie w Krajowym Ośrodku Zapobiegania Zachowaniom
+   Dyssocjalnym (KOZZD, Gostynin) — tylko gdy NIEZBĘDNE ze względu na BARDZO WYSOKIE prawdopodobieństwo (ust. 3).
 
 ## Zasady absolutne
 ```
 KOZZD:     Umieszczenie bezterminowe; sąd bada niezbędność pobytu co najmniej raz na 6 miesięcy
            (art. 46; TK K 6/14 — opinia tylko jednego psychiatry niekonstytucyjna)
+Wniosek osoby umieszczonej o ustalenie potrzeby dalszego pobytu: W KAŻDYM CZASIE (art. 32 ust. 1; zażalenie
+           na oddalenie — gdy od orzeczenia o poprzednim wniosku minęło co najmniej 6 miesięcy); wypisanie — art. 47
 Pełnomocnik: udział prokuratora i PEŁNOMOCNIKA na rozprawie jest obowiązkowy (art. 15 ust. 1)
 To nie kara ani środek zabezpieczający z KK; granice retroakcji oceniaj wg K 6/14 i orzecznictwa ETPC
 ```

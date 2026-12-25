@@ -4,8 +4,8 @@
 **Akt:** PrAdw (Prawo o adwokaturze) — t.j. Dz.U. 2024 poz. 1564 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 4, 37d; 2026/370 od 2026-04-03 — art. 66, 78a; 2026/846 od 2026-10-01 — art. 6; 2026/1290 od 2026-10-17 — art. 1, 1a (dodany), 3, 4, 4b, 4c, 4ca (dodany), 7, 8a, 10, 11, 12, 16a, 16b, 16c, 16d, 16e (dodane), 40, 42, 44, 45, 48, 49, 49a (dodany), 51, 54, 58, 58a, 59, 63, 63a, 64, 68, 68a (dodany), 69, 69a, 70, 71, 72, 73, 75, 77, 79, 81, 85 (uchylony), 91, 91a, 91d, 93, 93a, 93b, 93c (dodany), 95a, 95b, 95j, 95l, 95ł, 95ła (dodany), 95o–95q (dodane, dział VIIIa), załącznik (dodany); 2026/1290 [OD 2027-01-01: 2026/1290] — art. 37a, 75a, 75e).
 **Akt:** UKS (ustawa o komornikach sądowych) — t.j. Dz.U. 2026 poz. 881 (przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 19 ust. 1 pkt 1, art. 26, art. 97 ust. 2, art. 141, art. 144 ust. 1 pkt 3).
 **Akt:** UKSC (ustawa o kosztach sądowych w sprawach cywilnych) — t.j. Dz.U. 2025 poz. 1228 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 35, 36a (dodany), 96; 2026/1003 od 2026-10-28 — art. 3, 32; 2026/346 [OD 2028-09-30: 2026/346] — art. 52, 53, 55).
-**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
-**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
+**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66; 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; USP w brzmieniu 2026/1621 od 2026-12-19 — art. 5, 157, 175da poza zakresem modułu; zmiany późniejsze sprawdź w ELI).
 
@@ -94,7 +94,8 @@ Przy wniosku ustal:
 - osoba fizyczna czy osoba prawna/jednostka organizacyjna;
 - zakres żądanego zwolnienia;
 - aktualne ustawowe przesłanki;
-- wymagane oświadczenia, dokumenty i formularze;
+- wymagane oświadczenia, dokumenty i formularze (wniosek strony reprezentowanej przez adwokata lub radcę prawnego bez oświadczenia z art. 102 ust. 2 podlega zwrotowi bez wzywania — art. 102 ust. 4);
+- termin opłaty po oddaleniu wniosku: gdy pismo z opłatą stałą lub stosunkową wniósł pełnomocnik zawodowy, tydzień biegnie bez wezwania od doręczenia albo ogłoszenia postanowienia, a po zażaleniu w terminie — od postanowienia oddalającego zażalenie (art. 112 ust. 3); ponowny wniosek na tych samych okolicznościach nie ma wpływu (ust. 4);
 - czy sąd może zwolnić częściowo;
 - właściwy środek zaskarżenia od odmowy według aktualnego KPC/KSCU.
 

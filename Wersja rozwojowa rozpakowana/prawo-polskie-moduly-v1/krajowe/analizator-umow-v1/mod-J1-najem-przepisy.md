@@ -32,6 +32,10 @@ PUŁAPKA: "kaucja w wysokości X" bez wskazania co wchodzi w kaucję
     wynajmującemu w dniu opróżnienia lokalu (art. 6 ust. 1 i 4 OPL);
     najemca nie odpowiada za zużycie rzeczy będące następstwem
     prawidłowego używania (art. 675 § 1 KC)
+  → WYJĄTEK dla lokali z OPL: po zakończeniu najmu najemca odnawia lokal, wykonuje obciążające
+    go naprawy i zwraca równowartość zużytych elementów z art. 6b ust. 2 pkt 4 (m.in. urządzenia
+    sanitarne i kuchenne) — art. 6e ust. 1 OPL; poza publicznym zasobem umowa może to ustalić
+    odmiennie (art. 6f); podstawą rozliczeń jest protokół wydania (art. 6c)
     (KOREKTA 2026-12-16: było „OPL art. 6d” — art. 6d dotyczy ulepszeń
     lokalu za zgodą wynajmującego; t.j. Dz.U. 2023 poz. 725, KC t.j. 2026/795)
 TERMIN ZWROTU: 1 MIESIĄC od opróżnienia lokalu (art. 6 ust. 4) —
@@ -54,7 +58,7 @@ PRAWO: OPL art. 11 ust. 1 → właściciel może wypowiedzieć TYLKO z przyczyn
   Art. 11 ust. 2 — nie później niż na miesiąc naprzód, na koniec miesiąca
   kalendarzowego, gdy lokator:
   (1) pomimo pisemnego upomnienia używa lokalu sprzecznie z umową /
-      niszczy / rażąco narusza porządek domowy
+      niszczy / rażąco lub uporczywie wykracza przeciwko porządkowi domowemu
   (2) jest w zwłoce z zapłatą czynszu lub innych opłat za co najmniej
       trzy pełne okresy płatności, pomimo uprzedzenia na piśmie
       o zamiarze wypowiedzenia i wyznaczenia dodatkowego, miesięcznego
@@ -62,10 +66,17 @@ PRAWO: OPL art. 11 ust. 1 → właściciel może wypowiedzieć TYLKO z przyczyn
   (3) wynajął, podnajął lub oddał lokal do bezpłatnego używania bez
       wymaganej pisemnej zgody właściciela
   (4) używa lokalu wymagającego opróżnienia z powodu rozbiórki/remontu
+      (lokator ma prawo do lokalu zamiennego — ust. 9)
+  Art. 11 ust. 3 — najem: 6 miesięcy, gdy najemca nie zamieszkuje przez ponad 12 miesięcy;
+  miesiąc na koniec miesiąca kalendarzowego, gdy ma tytuł do innego lokalu w tej samej lub pobliskiej
+  miejscowości, może go używać i lokal spełnia warunki lokalu zamiennego
+  Art. 11 ust. 10 — inne ważne przyczyny: tylko powództwo o rozwiązanie stosunku i opróżnienie
   Art. 11 ust. 4 — własna potrzeba właściciela: nie później niż na pół roku naprzód,
   na koniec miesiąca kalendarzowego, gdy lokator ma tytuł do innego lokalu
   w warunkach jak lokal zamienny albo właściciel dostarczy lokal zamienny;
   Art. 11 ust. 5 — bez lokalu zamiennego: nie później niż na 3 lata naprzód
+  (lokator ponad 75 lat bez innego lokalu i osób zobowiązanych do alimentacji — skutek dopiero
+  z chwilą śmierci, ust. 12)
   (KOREKTA 2026-12-16: było „zaległości czynszowe ≥ 3 miesiące (po wezwaniu
   z 1-miesięcznym terminem)” oraz „własna potrzeba (min. 6-miesięczne
   wypowiedzenie + lokal zamienny)” bez wariantu 3-letniego z ust. 5;
@@ -81,7 +92,8 @@ PUŁAPKA 2: Umowa na czas określony → OPL nie pozwala na wypowiedzenie
   w trybie OPL (por. też art. 673 § 3 KC — wypowiedzenie najmu na czas
   oznaczony tylko w wypadkach określonych w umowie)
   Najem okazjonalny: z art. 11 stosuje się tylko ust. 2 pkt 1–3 (art. 19e),
-  pod warunkiem zgłoszenia z art. 19b ust. 1.
+  a ponadto wypowiedzenie z co najmniej 7-dniowym okresem, gdy najemca nie wskazał nowego lokalu (art. 19d ust. 5),
+  pod warunkiem zgłoszenia z art. 19b ust. 1. Najem instytucjonalny: tak samo ust. 2 pkt 1–3 (art. 19j).
 ```
 
 ## NM-4 — najem okazjonalny (OPL art. 19a–19e)
@@ -98,7 +110,8 @@ PRAWO: OPL rozdział 2a — najem okazjonalny:
               (art. 19a ust. 2 pkt 1)
           (4) wskazanie lokalu do zamieszkania na wypadek egzekucji
               (art. 19a ust. 2 pkt 2) + oświadczenie właściciela tego lokalu
-              o zgodzie na zamieszkanie (art. 19a ust. 2 pkt 3)
+              lub osoby z tytułem prawnym do niego o zgodzie na zamieszkanie (art. 19a ust. 2 pkt 3;
+              na żądanie wynajmującego z podpisem notarialnie poświadczonym)
           (5) zgłoszenie zawarcia umowy naczelnikowi urzędu skarbowego
               w terminie 14 dni od dnia rozpoczęcia najmu (art. 19b ust. 1)
   (KOREKTA 2026-12-16: było „zgłoszenie do US w terminie 14 dni od zawarcia”;

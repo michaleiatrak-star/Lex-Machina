@@ -19,18 +19,22 @@ służbowych?
 ├─ TAK → art. 226 §1 KK → grzywna, ograniczenie wolności lub do roku
 │  — ⚠️ ŚCIGANIE Z URZĘDU (różnica kluczowa od art. 216 — zniewaga
 │  "zwykła" jest prywatnoskargowa, TU ściganie z urzędu ze względu na
-│  ochronę autorytetu instytucji publicznych, nie tylko czci osoby)
+│  ochronę autorytetu instytucji publicznych, nie tylko czci osoby);
+│  czyn wywołany niewłaściwym zachowaniem funkcjonariusza → sąd MOŻE
+│  nadzwyczajnie złagodzić karę lub odstąpić od niej (§2 w zw. z art. 222 §2)
 │
 └─ Znieważenie konstytucyjnego organu RP (Sejm, Senat, Prezydent, Rada
    Ministrów, Trybunał Konstytucyjny, Sąd Najwyższy, Naczelny Sąd
-   Administracyjny, sądy, Trybunał Stanu) w związku z jego działalnością
+   Administracyjny, sądy, Trybunał Stanu) lub jego poniżenie — PUBLICZNIE
    → art. 226 §3 KK → grzywna, ograniczenie wolności lub do 2 lat
    (surowsze niż §1 — ochrona godności URZĘDU jako instytucji, nie
    konkretnej osoby piastującej stanowisko)
 ```
 
 ⚠️ **Znieważenie POZA pełnieniem obowiązków** (np. funkcjonariusz
-prywatnie, nie w mundurze/na służbie) → wraca do reżimu ogólnego z
+prywatnie, nie w mundurze/na służbie) → najpierw art. 231a KK: ochrona
+funkcjonariusza działa także, gdy zamach podjęto z powodu wykonywanego
+zawodu lub zajmowanego stanowiska; dopiero bez tego związku — reżim ogólny z
 art. 216 KK (prywatnoskargowy) — patrz `mod-KK-art212-216-przeciwko-czci.md`.
 
 ---
@@ -63,8 +67,9 @@ pełnieniem obowiązków?
 ## DRZEWO F.3 — CZYNNA NAPAŚĆ NA FUNKCJONARIUSZA (art. 223 KK)
 
 ```
-START: Czy naruszenie nietykalności (art. 222) połączone było z
-DZIAŁANIEM WSPÓLNYM Z INNĄ OSOBĄ lub UŻYCIEM BRONI PALNEJ, NOŻA lub
+START: Czy sprawca dopuścił się CZYNNEJ NAPAŚCI na funkcjonariusza lub osobę
+przybraną (skutek w postaci naruszenia nietykalności NIE jest wymagany),
+działając WSPÓLNIE I W POROZUMIENIU Z INNĄ OSOBĄ lub z UŻYCIEM BRONI PALNEJ, NOŻA lub
 INNEGO PODOBNIE NIEBEZPIECZNEGO PRZEDMIOTU albo ŚRODKA OBEZWŁADNIAJĄCEGO?
 │
 └─ TAK → art. 223 §1 KK → od roku do 10 lat (typ kwalifikowany względem
@@ -82,7 +87,7 @@ INNEGO PODOBNIE NIEBEZPIECZNEGO PRZEDMIOTU albo ŚRODKA OBEZWŁADNIAJĄCEGO?
 ```
 START: Czy sprawca przemocą lub groźbą bezprawną wywierał wpływ na
 czynności urzędowe funkcjonariusza (zmuszał do przedsięwzięcia lub
-zaniechania prawnej czynności) LUB stawiał OPÓR czynności służbowej?
+zaniechania prawnej czynności)? Sam bierny opór, bez przemocy lub groźby, nie wypełnia art. 224.
 │
 ├─ Wpływ przemocą lub groźbą na czynności urzędowe organu (art. 224 §1)
 │  → do 3 lat
@@ -194,7 +199,9 @@ podlega karze pozbawienia wolności OD 3 MIESIĘCY DO 5 LAT
 
 Checklist praktyczny:
 □ Czy pokrzywdzony był OSOBĄ PRYWATNĄ (nie funkcjonariuszem) podejmującą
-  INTERWENCJĘ — jeśli TAK, sprawdź TEN przepis, nie art. 222-224
+  INTERWENCJĘ — jeśli TAK, sprawdź TEN przepis, nie art. 222-224; WYJĄTEK: w obronie
+  koniecznej cudzego dobra (art. 231b § 1) — ochrona jak funkcjonariusza,
+  czyli art. 222-224 i 226
 □ Czy doszło do NARAŻENIA na bezpośrednie niebezpieczeństwo
   utraty życia/ciężkiego uszczerbku — jeśli TAK, kwalifikacja z NOWEGO
   §2 (3 m-ce–5 lat), nie z §1 (do 2 lat)

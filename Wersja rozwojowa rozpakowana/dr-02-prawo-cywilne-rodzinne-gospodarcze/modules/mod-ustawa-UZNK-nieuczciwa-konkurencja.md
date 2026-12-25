@@ -59,12 +59,13 @@
 | art. 18 ust. 1 pkt 1–6 | zaniechanie, usunięcie skutków, oświadczenie, szkoda, korzyści, suma na cel społeczny | pkt 4–5 „na zasadach ogólnych” (KC); pkt 6 tylko przy czynie zawinionym |
 | art. 18 ust. 1a | szkoda z naruszenia prawa konkurencji → ustawa z 21.04.2017 | nie pkt 4 |
 | art. 18 ust. 2 | orzeczenie o wyrobach, opakowaniach, materiałach (np. zniszczenie) | na wniosek uprawnionego |
-| art. 18 ust. 3–5 | tajemnica przedsiębiorstwa: publikacja wyroku, wynagrodzenie zamiast zakazu, ryczałt licencyjny | ust. 4 — przesłanki kumulatywne |
+| art. 18 ust. 3–5 | tajemnica przedsiębiorstwa: publikacja wyroku, wynagrodzenie zamiast zakazu, ryczałt licencyjny | ust. 3 i 5 — na wniosek/żądanie uprawnionego; ust. 4 — tylko na wniosek POZWANEGO (instrument obrony), przesłanki kumulatywne |
 | art. 18a | odwrócony ciężar dowodu prawdziwości oznaczeń i reklamy | przy czynach „wprowadzenia w błąd” (art. 10, 14, 16) |
-| art. 19 | poza poszkodowanym przedsiębiorcą roszczenia z art. 18 ust. 1 pkt 1–3 i 6 ma **wyłącznie** krajowa lub regionalna organizacja przedsiębiorców (ust. 1 pkt 2) | ust. 1 pkt 1, 3, 4 uchylone — Prezes UOKiK, rzecznik konsumentów i inni **nie mają** tej legitymacji; ust. 2: brak legitymacji organizacji przy art. 5–7, 11, 14, 15a, 17h; ust. 3: art. 17h (zaniechanie) i lista ministra art. 19a–19e |
-| art. 20 | przedawnienie | ust. 1: 3 lata, osobno dla każdego naruszenia; ust. 2: szkoda → art. 442¹ KC; ust. 3: prawo konkurencji; ust. 4: tajemnica + przestępstwo |
+| art. 19 | poza poszkodowanym przedsiębiorcą roszczenia z art. 18 ust. 1 pkt 1–3 i 6 ma **wyłącznie** krajowa lub regionalna organizacja przedsiębiorców (ust. 1 pkt 2) | ust. 1 pkt 1, 3, 4 uchylone — Prezes UOKiK, rzecznik konsumentów i inni **nie mają** tej legitymacji; ust. 2: brak legitymacji organizacji przy art. 5–7, 11, 14, 15a, 17h; ust. 3: przy art. 17h tylko zaniechanie — organizacja z ust. 1 pkt 2 spełniająca art. 14 ust. 3 rozp. 2019/1150 albo podmiot z wykazu w Dz.Urz. UE; lista ministra (art. 19a–19e) to etap przed tym wykazem |
+| art. 20 | przedawnienie | ust. 1: 3 lata, osobno dla każdego naruszenia; ust. 2: szkoda → art. 442¹ KC; ust. 3: prawo konkurencji; ust. 4: tajemnica + przestępstwo — szkoda najpóźniej 20 lat od przestępstwa, bez art. 442¹ § 2 KC |
 | art. 22 | oczywiście bezzasadne powództwo — oświadczenie i szkoda pozwanego | instrument obrony pozwanego |
 
+Sąd: sprawy z UZNK są sprawami własności intelektualnej (KPC art. 479⁸⁹ § 2 pkt 1) — sąd okręgowy bez względu na wartość (art. 479⁹⁰ § 1), ale tylko wyznaczony: Gdańsk, Katowice, Lublin, Poznań, Warszawa (Dz.U. 2022 poz. 1398, § 1 — przypisanie okręgów); tajemnice przedsiębiorstwa o charakterze technicznym — wyłącznie SO w Warszawie (§ 2); przy wartości powyżej 20 000 zł obowiązkowe zastępstwo adwokata, radcy prawnego lub rzecznika patentowego (art. 87²).
 Zabezpieczenie roszczeń: KPC art. 730 i n. (brzmienie z ELI); wykonanie — `mod-KPC-egzekucja-windykacja`.
 
 ---
@@ -89,7 +90,7 @@ Kwalifikacja i proces karny: DR-03.
 1. Przyporządkuj fakty do czynu z katalogu; gdy brak — art. 3 ust. 1.
 2. Pobierz z ELI brzmienie przepisu czynu, art. 18, 20 (i 19, gdy powodem jest organizacja).
 3. Ustal datę każdego naruszenia → art. 20.
-4. Dobierz roszczenia z art. 18 ust. 1 do celu klienta; przy tajemnicy — ust. 3–5.
+4. Dobierz roszczenia z art. 18 ust. 1 do celu klienta; przy tajemnicy — ust. 3 i 5 (ust. 4 to wniosek pozwanego).
 5. Rozważ zabezpieczenie i art. 18a (ciężar dowodu).
 6. Wątek karny: art. 23–27 + DR-03.
 

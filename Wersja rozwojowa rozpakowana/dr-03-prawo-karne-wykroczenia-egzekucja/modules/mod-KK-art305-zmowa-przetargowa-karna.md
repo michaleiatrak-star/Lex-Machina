@@ -134,17 +134,18 @@ WYŁĄCZNIE sprawcy czynu z §1 lub §2.
 
 | Sytuacja | Właściwy przepis/tryb | Moduł |
 |---|---|---|
-| Odszkodowanie za szkodę wyrządzoną zmową (droga cywilna, niezależnie od odpowiedzialności karnej) | art. 415 KC; unieważnienie umowy zawartej w aukcji/przetargu — art. 70⁵ KC (art. 305 KC dotyczy służebności, nie zmowy) | `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md` |
+| Odszkodowanie za szkodę wyrządzoną zmową (droga cywilna, niezależnie od odpowiedzialności karnej) | zmowa naruszająca zakaz porozumień (art. 6 uokik / art. 101 TFUE): ustawa z 21.04.2017 o roszczeniach o naprawienie szkody wyrządzonej przez naruszenie prawa konkurencji (Dz.U. 2017 poz. 1132) — domniemanie winy (art. 3) i szkody (art. 7), przedawnienie 5 lat, bez biegu w czasie trwania naruszenia (art. 9); w pozostałych wypadkach art. 415 KC; unieważnienie umowy zawartej w aukcji/przetargu — art. 70⁵ KC, TERMIN: miesiąc od dowiedzenia się o przyczynie, najpóźniej rok od zawarcia umowy (art. 305 KC dotyczy służebności, nie zmowy) | `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md` |
 | Wykluczenie wykonawcy z postępowania o zamówienie publiczne za zmowę | Prawo zamówień publicznych, przesłanki wykluczenia | `dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-zamowienia-publiczne-KIO.md` |
-| Naruszenie zakazu porozumień ograniczających konkurencję (prawo antymonopolowe, niezależnie od odpowiedzialności karnej konkretnej osoby) | ustawa o ochronie konkurencji i konsumentów, UOKiK | poza zakresem dr-03 — kandydat do dr-02/dr-16 |
+| Naruszenie zakazu porozumień ograniczających konkurencję (prawo antymonopolowe, niezależnie od odpowiedzialności karnej konkretnej osoby) | ustawa o ochronie konkurencji i konsumentów, UOKiK | `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-UOKIK-antymonopolowe.md` |
 | Łapówka wręczona urzędnikowi prowadzącemu przetarg (a nie konkurentowi) | art. 228/229/230 KK | `mod-KK-art228-231-korupcja-urzednicza.md` |
 | Eskalacja zbrodniowa przy bardzo dużych kwotach mienia | art. 306b KK NIE obejmuje art. 305 (ELI, KK 2026/1342) — kara jak w typie z art. 305 | `mod-KK-art296-naduzycie-zaufania.md` (opis mechanizmu 306b) |
 
 ⚠️ **NAJCZĘSTSZY BŁĄD:** art. 305 KC i art. 305 KK to DWA RÓŻNE PRZEPISY
 w dwóch różnych kodeksach o identycznym numerze — zawsze precyzuj w
 piśmie, o który kodeks chodzi (KK — udaremnienie przetargu jako
-przestępstwo, vs KC — odpowiedzialność odszkodowawcza uczestnika
-przetargu wobec organizatora).
+przestępstwo, vs KC — służebność osobista wniesiona jako wkład do
+rolniczej spółdzielni produkcyjnej; roszczenia cywilne ze zmowy:
+art. 70⁵ i 415 KC).
 
 ---
 

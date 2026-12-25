@@ -36,8 +36,8 @@ START: Czy sprawca umyślnie spowodował śmierć człowieka?
    ├─ Typ KWALIFIKOWANY (art. 148 §2) — jeśli sprawca działał:
    │  ze szczególnym okrucieństwem / w związku z wzięciem zakładnika,
    │  zgwałceniem, rozbojem / w wyniku motywacji zasługującej na
-   │  szczególne potępienie / z użyciem broni palnej lub materiałów
-   │  wybuchowych → 15-30 lat lub dożywocie (⚠️ POPRAWKA 2026-07-26:
+   │  szczególne potępienie / z użyciem materiałów wybuchowych (użycie
+   │  broni palnej NIE jest znamieniem §2) → 15-30 lat lub dożywocie (⚠️ POPRAWKA 2026-07-26:
    │  było błędnie "12-30 lat, 25 lat" — dolna granica to 15 lat, nie
    │  12, i bez odrębnej kary 25 lat; potwierdzone dosłownym brzmieniem
    │  w lexlege.pl i arslege.pl: "podlega karze pozbawienia wolności na
@@ -45,9 +45,15 @@ START: Czy sprawca umyślnie spowodował śmierć człowieka?
    │
    ├─ Typ SZCZEGÓLNIE KWALIFIKOWANY (art. 148 §3) — zabójstwo więcej niż
    │  jednej osoby jednym czynem, LUB sprawca był wcześniej prawomocnie
-   │  skazany za zabójstwo → 15-30 lat lub dożywocie (⚠️ ta sama
+   │  skazany za zabójstwo, LUB ofiarą jest funkcjonariusz publiczny
+   │  podczas lub w związku z obowiązkami ochrony bezpieczeństwa ludzi
+   │  albo porządku publicznego → 15-30 lat lub dożywocie (⚠️ ta sama
    │  poprawka co §2 — §3 KK odsyła wprost do zagrożenia z §2, "karze
    │  określonej w §2 podlega...")
+   │
+   ├─ PRZYGOTOWANIE do czynu z §1–3 (art. 148 §5) → 2-15 lat; PRZYJĘCIE
+   │  ZLECENIA zabójstwa za korzyść (art. 148a §1) → 2-15 lat (niekaralność
+   │  po ujawnieniu zlecających przed wszczęciem postępowania — §2)
    │
    ├─ Typ UPRZYWILEJOWANY — DZIECIOBÓJSTWO (art. 149 KK): matka zabija
    │  dziecko w okresie porodu, POD WPŁYWEM JEGO PRZEBIEGU → 3 m-ce –
@@ -85,9 +91,11 @@ START: Jaki był SKUTEK zdrowotny?
 │
 ├─ CIĘŻKI uszczerbek (art. 156 §1) — katalog zamknięty: pozbawienie
 │  wzroku/słuchu/mowy/zdolności płodzenia, inne ciężkie kalectwo,
-│  choroba realnie zagrażająca życiu, choroba psychiczna trwale
-│  nieuleczalna, całkowita/znaczna trwała niezdolność do pracy,
-│  trwałe, istotne zeszpecenie/zniekształcenie → 3-20 lat
+│  ciężka choroba nieuleczalna lub długotrwała, choroba realnie
+│  zagrażająca życiu, trwała choroba psychiczna, całkowita/znaczna
+│  trwała niezdolność do pracy w zawodzie, trwałe, istotne
+│  zeszpecenie/zniekształcenie ciała, okaleczenie żeńskiego narządu
+│  płciowego (pkt 3) → 3-20 lat
 │  (umyślnie; art. 156 § 1 w brzmieniu obowiązującym od 1.10.2023);
 │  §2 (nieumyślnie) → do 3 lat
 │  │
@@ -103,10 +111,15 @@ START: Jaki był SKUTEK zdrowotny?
 │  Z URZĘDU
 │
 └─ LEKKI uszczerbek (art. 157 §2) — naruszenie/rozstrój ≤7 dni →
-   do 2 lat, ŚCIGANIE PRYWATNOSKARGOWE (§4) — WYJĄTEK: jeśli
+   grzywna, ograniczenie wolności albo do 2 lat, ŚCIGANIE
+   PRYWATNOSKARGOWE (§4) — WYJĄTEK: jeśli
    pokrzywdzonym jest osoba najbliższa wspólnie zamieszkująca ze
    sprawcą → ściganie z urzędu (§ 4, kontekst przemocy domowej —
    patrz mod-KK-art207-przemoc-domowa.md)
+
+NIEUMYŚLNIE (art. 157 §3, średni lub lekki) → grzywna, ograniczenie
+   wolności albo do roku; ≤7 dni — prywatnoskargowo (§4), >7 dni —
+   z urzędu; pokrzywdzony = osoba najbliższa → NA WNIOSEK (§5)
 ```
 
 ⚠️ **Próg 7 dni jest kryterium MEDYCZNYM** (czas trwania naruszenia
@@ -128,11 +141,12 @@ strony konfliktu, z których KAŻDA liczy min. 1 osobę, ŁĄCZNIE min. 3)?
 ├─ BÓJKA (art. 158 §1) — starcie WZAJEMNE, gdzie KAŻDY z uczestników
 │  jest JEDNOCZEŚNIE napastnikiem i broniącym się (role NIEROZRÓŻNIALNE)
 │  → udział w bójce, w KTÓREJ naraża się człowieka na bezpośrednie
-│     niebezpieczeństwo utraty życia/ciężkiego uszczerbku → do 3 lat
+│     niebezpieczeństwo utraty życia albo skutku z art. 156 §1 LUB
+│     art. 157 §1 (uszczerbek >7 dni) → 3 m-ce – 5 lat
 │
 ├─ POBICIE (art. 158 §1, forma alternatywna) — JEDNA strona wyraźnie
 │  NAPADA, DRUGA broni się (role ROZRÓŻNIALNE — napastnicy vs ofiara)
-│  → TA SAMA sankcja co bójka (do 3 lat) — ustawa TRAKTUJE oba warianty
+│  → TA SAMA sankcja co bójka (3 m-ce – 5 lat) — ustawa TRAKTUJE oba warianty
 │     ŁĄCZNIE w jednym przepisie
 │
 ├─ TYP KWALIFIKOWANY — SKUTEK w postaci CIĘŻKIEGO uszczerbku (art. 158
@@ -143,7 +157,7 @@ strony konfliktu, z których KAŻDA liczy min. 1 osobę, ŁĄCZNIE min. 3)?
 └─ TYP KWALIFIKOWANY — SKUTEK śmiertelny (art. 158 §3) → OD LAT 2 DO 15
    ⛔ NIE „1-10 lat" — jw., wartość sprzed 1.10.2023. Dolna granica 2 lata
       ma znaczenie procesowe: wyklucza warunkowe zawieszenie bez
-      nadzwyczajnego złagodzenia i przesuwa ocenę przesłanek TA.
+      nadzwyczajnego złagodzenia i przesuwa ocenę przesłanek TA (art. 69 §1 KK: kara do roku).
    ✅ [VER: arslege.pl/udzial-w-bojce-lub-pobiciu + inforlex (przypis
       nowelizacyjny [108]-[110] do art. 158), odczyt 2026-08-25]
    ⚠️ Typ podstawowy §1: od 3 miesięcy do lat 5 (też podniesiony tą samą
@@ -188,7 +202,7 @@ utraty życia albo CIĘŻKIEGO uszczerbku na zdrowiu?
 ├─ ⭐⭐ TYP KWALIFIKOWANY PRZEZ GWARANTA (art. 160 §2) — sprawca ma
 │  PRAWNY, SZCZEGÓLNY obowiązek TROSKI o narażoną osobę (np. LEKARZ
 │  pełniący DYŻUR/przyjmujący pacjenta, RODZIC wobec dziecka,
-│  OPIEKUN) → do 5 lat
+│  OPIEKUN) → 3 m-ce – 5 lat
 │  ⭐⭐⭐ TO KLUCZOWE ROZRÓŻNIENIE od art. 162 (nieudzielenie pomocy,
 │  patrz DRZEWO Z.6 niżej): art. 162 dotyczy POWSZECHNEGO,
 │  "ludzkiego" obowiązku solidarności (KAŻDY przechodzień), art. 160
@@ -200,9 +214,11 @@ utraty życia albo CIĘŻKIEGO uszczerbku na zdrowiu?
 ├─ NIEUMYŚLNE narażenie (art. 160 §3) → grzywna/ograniczenie
 │  wolności/do roku
 │
+├─ NIEKARALNOŚĆ (art. 160 §4): sprawca czynu z §1–3 dobrowolnie
+│  uchylił grożące niebezpieczeństwo
+│
 └─ ⭐ TRYB ŚCIGANIA: art. 160 §1 i §2 — Z URZĘDU; art. 160 §3
-   (NIEUMYŚLNE) — ⚠️ WYŁĄCZNIE NA WNIOSEK pokrzywdzonego (⚠️
-   zweryfikuj dokładny tryb na ISAP — częsty punkt sporny)
+   (NIEUMYŚLNE) — ⚠️ WYŁĄCZNIE NA WNIOSEK pokrzywdzonego (§5)
 ```
 
 ---
@@ -231,11 +247,11 @@ lexlege.pl, inforlex.pl):**
   relikt numeracji sprzed nowelizacji.
 □ Art. 161 §3 — typ KWALIFIKOWANY: narażenie WIELU osób → od roku do
   lat 10.
-□ Art. 161 §4 — TRYB ŚCIGANIA: NA WNIOSEK pokrzywdzonego (potwierdzone
-  wprost, nie wymaga dalszej weryfikacji).
+□ Art. 161 §4 — TRYB ŚCIGANIA: NA WNIOSEK pokrzywdzonego TYLKO czyn
+  z §1; typ z §3 (wiele osób) — Z URZĘDU.
 ```
-⚠️ **Historia zmian (dla spraw o zdarzenia sprzed nowelizacji — stan
-prawny w dacie czynu, nie w dacie orzekania, jest kluczowy):** źródła
+⚠️ **Historia zmian (dla spraw o zdarzenia sprzed nowelizacji — stosuje się
+ustawę z daty orzekania, chyba że poprzednia jest względniejsza dla sprawcy, art. 4 § 1 KK):** źródła
 wskazują na wcześniejszą wersję z odrębnymi §1 (HIV, do lat 3 pierwotnie,
 później podniesione do lat 8 przez tarczę antykryzysową z 31.03.2020) i
 §2 (inne choroby, grzywna/ograniczenie wolności/do roku) — **dokładne
@@ -276,9 +292,10 @@ Odpowiedzialności karnej PODLEGA ten, kto:
 
 ```
 NIE POPEŁNIA przestępstwa, kto NIE UDZIELA pomocy, DO KTÓREJ:
-  1) KONIECZNE jest poddanie się ZABIEGOWI LEKARSKIEMU (np. laik NIE
-     MA obowiązku wykonywać czynności WYMAGAJĄCYCH wiedzy/uprawnień
-     medycznych)
+  1) KONIECZNE jest PODDANIE SIĘ przez pomagającego ZABIEGOWI
+     LEKARSKIEMU. NIE chodzi o brak
+     wiedzy medycznej — laik nadal musi pomóc w miarę możliwości
+     (choćby wezwać służby)
   2) MOŻLIWA jest NIEZWŁOCZNA pomoc ze strony INSTYTUCJI lub osoby DO
      TEGO POWOŁANEJ (np. na miejscu JEST już RATOWNIK/lekarz/służby —
      dublowanie działań przez przypadkowego świadka NIE jest wymagane)
@@ -314,7 +331,7 @@ Checklist praktyczny:
   156 §1) — jeśli NIE, brak obowiązku z art. 162 w OGÓLE
 □ Czy klient MÓGŁ pomóc BEZ narażenia SIEBIE lub INNYCH — kluczowa
   przesłanka WYŁĄCZAJĄCA odpowiedzialność
-□ Czy pomoc WYMAGAŁA zabiegu LEKARSKIEGO (poza możliwościami LAIKA) —
+□ Czy pomoc WYMAGAŁA, by pomagający SAM PODDAŁ SIĘ zabiegowi lekarskiemu —
   kontratyp z §2
 □ Czy NA MIEJSCU była już OBECNA osoba/instytucja POWOŁANA do
   udzielenia pomocy (ratownik, lekarz, służby) — kontratyp z §2

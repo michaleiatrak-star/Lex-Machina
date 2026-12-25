@@ -3,13 +3,13 @@
 **Akt:** UABW (ustawa o ABW oraz AW) — t.j. Dz.U. 2026 poz. 937 (zm. po t.j.: 2026/1003 od 2026-10-28 — art. 7; 2026/1281 od 2026-10-31 — art. 27; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 136b, 136e).
 **Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 102b, 102e).
 **Akt:** USKW (ustawa o SKW oraz SWW) — t.j. Dz.U. 2026 poz. 157 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 31).
-**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a; przyszłe ujęte w t.j.: 2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany)).
 **Akt:** USGr (ustawa o Straży Granicznej) — t.j. Dz.U. 2026 poz. 367 (zm. po t.j.: 2026/646 od 2026-06-01 — art. 41i; 2026/821 od 2026-06-23 — art. 37b, 37c, 55, 90a; 2026/815 od 2026-07-04 — art. 10e, 23; 2026/864 od 2026-10-01 — art. 20a–20n (dodane), 30, 30a, 30b (dodane), 34a, 76; 2026/1281 od 2026-10-31 — art. 9e; 2026/1646 od 2026-12-23 — art. 1, 3a, 5b, 10a, 20a, 40, 89d, 117a, 147o, 147p, 147pa–147pb (dodane), 147r; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 125b, 125e; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 31 ust. 20a i 20b (dodane), art. 39b ust. 3a (dodany)).
 **Akt:** UZW (ustawa o Żandarmerii Wojskowej i wojskowych organach porządkowych) — t.j. Dz.U. 2026 poz. 159 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 42, 51; 2026/1281 od 2026-10-31 — art. 31).
 **Akt:** USOP (ustawa o Służbie Ochrony Państwa) — t.j. Dz.U. 2026 poz. 1761 (stan prawny na 8.11.2026; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — art. 194, 198).
 **Akt:** UOIN (ustawa o ochronie informacji niejawnych) — t.j. Dz.U. 2025 poz. 1209.
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -45,7 +45,7 @@ Zdarzenie przed 31.10.2026 → brzmienie dotychczasowe; kontrola zarządzona prz
 | Żandarmeria Wojskowa | art. 31 ust. 1a, 11, 15, 15a, 16j, 18–19 | art. 4 |
 | ABW | art. 27 ust. 1a, 10, 11a, 14, 14a, 15l, 16, 16a | art. 5 |
 | CBA | art. 17 ust. 1a, 10, 14, 14a, 15j, 16–17 | art. 6 |
-| SKW / SWW | art. 31 ust. 1a, 8, 10, 13, 13a, 14j, 15, 15a | art. 7 |
+| SKW (nie SWW) | art. 31 ust. 1a, 8, 10, 13, 13a, 14j, 15, 15a | art. 7 |
 | KAS | art. 118 ust. 2, 8, 13, 13a, 16; art. 122 ust. 4; art. 123 ust. 1a, 3, 4 | art. 9 |
 | SOP | art. 42 ust. 3, art. 46 ust. 1, art. 49 ust. 2, art. 49a (nowy), art. 50, 53, 54 | art. 10 |
 | Prokuratura | art. 11 § 1 Prawa o prokuraturze (roczna informacja PG — nowe kategorie) | art. 8 |
@@ -63,6 +63,9 @@ Wspólny model zmian (na przykładzie Policji, art. 19 — brzmienie z art. 1 us
 - **zniszczenie materiałów:** w ciągu 3 miesięcy od zarządzenia sądu, w szczególnie uzasadnionych
   przypadkach + 3 miesiące; niezwłoczna informacja dla sądu i prokuratora (ust. 15j); informacja o zniszczeniu
   materiałów z ust. 17 — najpóźniej w 14 dni od wykonania zarządzenia, sądowi i prokuratorowi (ust. 17a);
+  materiały zbędne: ŻW, ABW, CBA, SKW, KAS i SOP — niezwłocznie, najpóźniej 3 miesiące od zakończenia kontroli,
+  wyjątkowo + 3 miesiące (art. 31 ust. 18 ŻW, art. 27 ust. 16 ABW, art. 17 ust. 16 CBA, art. 31 ust. 15 SKW,
+  art. 123 ust. 1a KAS, art. 53 SOP); w Policji i SG ustawa mówi tylko „niezwłocznie”;
 - **zażalenie:** na postanowienia z ust. 1, 3, 8 i 9 — prokuratorowi i organowi, który złożył wniosek (ust. 20).
 
 Właściwy sąd i prokurator różnią się między służbami — np. SKW: Wojskowy Sąd Okręgowy w Warszawie i Pierwszy
@@ -92,16 +95,25 @@ Treść pozostałych ustępów — każdorazowo z t.j. i ELI aktu zmienianego, n
 ### Podstawa prawna (rozproszona w ustawach ustrojowych poszczególnych służb)
 
 ```
-□ Art. 19a ustawy o Policji — działania POLICJANTA POD PRZYKRYCIEM
-  (wnikanie w struktury przestępcze)
-□ Art. 20a-20b ustawy o Policji — posługiwanie się DOKUMENTAMI
-  PUBLICZNYMI uniemożliwiającymi ustalenie tożsamości funkcjonariusza
-  oraz ŚRODKAMI IDENTYFIKACJI ELEKTRONICZNEJ z danymi innymi niż
-  rzeczywiste — obejmuje to również MOŻLIWOŚĆ TWORZENIA/POSŁUGIWANIA
-  SIĘ podmiotem gospodarczym (firmą) jako elementem "legalizacji"
-□ Analogiczne przepisy w ustawach ustrojowych: ABW/AW (art. 21-27,
-  patrz `mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md` — NIE duplikuj,
-  tylko odsyłaj), Straż Graniczna, CBA, Żandarmeria Wojskowa
+□ Art. 19a ustawy o Policji — ZAKUP KONTROLOWANY i kontrolowane wręczenie
+  lub przyjęcie KORZYŚCI MAJĄTKOWEJ (także złożenie propozycji, ust. 2):
+  tylko do sprawdzenia UZYSKANYCH WCZEŚNIEJ WIARYGODNYCH informacji
+  o przestępstwie z art. 19 ust. 1; zarządza organ Policji po pisemnej
+  zgodzie prokuratora okręgowego (ust. 3), do 3 miesięcy + jednorazowo
+  3 miesiące, dalej wyjątkowo (ust. 4–5)
+□ Art. 19b — niejawne nadzorowanie przemieszczania i obrotu przedmiotami
+  przestępstwa (zawiadamia się prokuratora okręgowego)
+□ Art. 20a ust. 2–3a ustawy o Policji — posługiwanie się DOKUMENTAMI
+  uniemożliwiającymi ustalenie danych policjanta oraz ŚRODKAMI
+  IDENTYFIKACJI ELEKTRONICZNEJ z innymi danymi. ⚠️ Przepis NIE wspomina
+  o zakładaniu firmy — nie powołuj go jako wprost wyrażonej podstawy
+  „firmy przykrywkowej"
+□ Art. 20b — kiedy wolno UDZIELIĆ INFORMACJI o czynnościach operacyjnych
+  (m.in. żądanie sądu lub prokuratora, tryb art. 20ba)
+□ Analogiczne przepisy w ustawach ustrojowych: SG art. 9f–9g, CBA art. 19,
+  ŻW art. 32, SKW art. 33, KAS art. 119, ABW art. 29–30 i 35 (art. 27 =
+  kontrola operacyjna; patrz `mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md`
+  — NIE duplikuj, tylko odsyłaj)
 ```
 
 ### Typologia metod pracy operacyjnej (doktryna, J. Widacki)
@@ -152,9 +164,10 @@ wielotygodniowe SZKOLENIA (manipulacja, podstawy psychologii, zajęcia
 zdemaskowania i związaną z tym bezwzględność środowisk przestępczych —
 istotny kontekst przy ocenie WIARYGODNOŚCI dowodowej działań
 prowadzonych w ramach takiej operacji oraz przy analizie ewentualnych
-zarzutów PROWOKACJI (art. 24 ustawy o Policji dot. zakupu kontrolowanego/
-kombinacji operacyjnej — ⚠️ dokładna treść i granice dopuszczalnej
-prowokacji NIE zostały w pełni zbadane w tej sesji, zweryfikuj na ISAP
+zarzutów PROWOKACJI (art. 19a ustawy o Policji: czynność ma sprawdzać
+uzyskaną WCZEŚNIEJ wiarygodną informację o przestępstwie; w ustawach o ABW —
+art. 29 ust. 3 — o CBA — art. 19 ust. 4 — o SKW oraz SWW — art. 33 ust. 3 — i o KAS — art. 119 ust. 10 — wprost zakaz kierowania działaniami
+wyczerpującymi znamiona czynu zabronionego. ⚠️ Granice z orzecznictwa zweryfikuj
 przy konkretnej sprawie, zwłaszcza pod kątem linii obrony powołującej
 się na PRZEKROCZENIE granic dozwolonej czynności operacyjnej).
 
@@ -164,8 +177,9 @@ się na PRZEKROCZENIE granic dozwolonej czynności operacyjnej).
 □ Czy działanie funkcjonariusza/informatora mieściło się w granicach
   ustawowego umocowania (art. 19a i n. ustawy o Policji lub odpowiednik
   w ustawie właściwej służby), czy przekroczyło je (PROWOKACJA)?
-□ Czy dokumentacja/zgoda na czynność (np. zgoda sądu/prokuratora na
-  kontrolę operacyjną, jeśli wymagana dla danej metody) była PRAWIDŁOWA
+□ Czy dokumentacja/zgoda na czynność (kontrola operacyjna — postanowienie
+  sądu, art. 19; zakup kontrolowany — zarządzenie organu po pisemnej zgodzie
+  prokuratora okręgowego, art. 19a ust. 3) była PRAWIDŁOWA
   i aktualna w chwili działania?
 □ Czy "firma przykrywkowa" była wykorzystana WYŁĄCZNIE do celów
   operacyjnych, czy wykroczyła poza nie (np. rzeczywista działalność

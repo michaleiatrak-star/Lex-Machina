@@ -84,7 +84,7 @@ TO ODPOWIADA WPROST NA WĄTPLIWOŚĆ UŻYTKOWNIKA ("czy naprawdę złapie
 
 ```
 ⭐⭐ ART. 3 — AUTOMATYCZNE WSTRZYMANIE SPŁAT: z chwilą DORĘCZENIA
-  POZWU bankowi, obowiązek spłaty RAT KAPITAŁOWO-ODSETKOWYCH ULEGA
+  bankowi POZWU albo POZWU WZAJEMNEGO konsumenta obowiązek spłaty RAT KAPITAŁOWO-ODSETKOWYCH ULEGA
   WSTRZYMANIU Z MOCY PRAWA — konsument NIE MUSI składać ODRĘBNEGO
   wniosku o zabezpieczenie (co WCZEŚNIEJ wydłużało procedurę,
   zwłaszcza gdy wniosek przechodził przez DWIE instancje)
@@ -101,7 +101,11 @@ TO ODPOWIADA WPROST NA WĄTPLIWOŚĆ UŻYTKOWNIKA ("czy naprawdę złapie
     należności, jeśli chce
   → W czasie wstrzymania bank nie może wypowiedzieć umowy ani zgłaszać zaległości do rejestrów
     (art. 3 ust. 3–4); nie może odmówić przyjęcia świadczenia, gdy suma spłat jest niższa od
-    kwoty kredytu (ust. 6). Ustawa dotyczy TYLKO kredytów powiązanych z CHF (art. 1)
+    kwoty kredytu (ust. 6). Ustawa dotyczy TYLKO kredytów powiązanych z CHF (art. 1); NIE stosuje się
+    jej do postępowań grupowych, upadłościowych i restrukturyzacyjnych, do spraw o pozbawienie
+    wykonalności tytułu ani o uzgodnienie treści księgi wieczystej (art. 2 ust. 2–3)
+  → Gdy pozew doręczono przed 7.08.2026, wstrzymanie działa od 7.08.2026 (art. 17 ust. 2), a wszczęte
+    postępowania o zabezpieczenie w tym zakresie umorzono z mocy prawa (art. 17 ust. 3)
 
 ⭐⭐ ART. 4 — POSIEDZENIA NIEJAWNE JAKO NOWA NORMA: sąd I instancji
   MOŻE rozpoznać sprawę na posiedzeniu NIEJAWNYM (bez rozprawy) —
@@ -130,10 +134,11 @@ REFERENDARZE SĄDOWI: mogą UMORZYĆ postępowanie po cofnięciu pozwu przed wyd
   (art. 9) oraz po cofnięciu apelacji (art. 14)
 
 POZOSTAŁE: II instancja — co do zasady 1 sędzia, z zastrzeżeniem art. 367¹ § 3 KPC (art. 11);
+  w sprawie w toku, w której przed 7.08.2026 wyznaczono skład 3 sędziów, orzeka ten skład (art. 17 ust. 1);
   właściwość (art. 15); sprawy w toku (art. 17); powiadomienie rejestrów (art. 18)
 
-⭐ ZACHĘTA FINANSOWA do KOŃCZENIA sporów: jeśli kredytobiorca COFNIE
-  pozew ALBO ZREZYGNUJE z apelacji W CIĄGU 6 MIESIĘCY od wejścia
+⭐ ZACHĘTA FINANSOWA do KOŃCZENIA sporów (art. 16): jeśli powód COFNIE
+  pozew ALBO strona (kredytobiorca lub bank) COFNIE apelację W CIĄGU 6 MIESIĘCY od wejścia
   przepisów w życie — sąd Z URZĘDU (bez wniosku) ZWRACA **50%**
   opłaty od pozwu/apelacji
 
@@ -141,12 +146,13 @@ POZOSTAŁE: II instancja — co do zasady 1 sędzia, z zastrzeżeniem art. 367¹
   przez gov.pl/Ministerstwo Sprawiedliwości (Rząd 1) + forsal.pl,
   prawo.pl (Rząd 2B):
 
-⭐⭐⭐ MECHANIZM: ustawa pozwala Sądowi Najwyższemu **ZMIENIĆ już wydane
+⭐⭐⭐ MECHANIZM (tylko skargi przyjęte przed 7.08.2026): ustawa pozwala Sądowi Najwyższemu **ZMIENIĆ już wydane
   postanowienie o PRZYJĘCIU do rozpoznania** skargi kasacyjnej BANKU w
   sprawie frankowej i **ODMÓWIĆ jej przyjęcia**, JEŻELI okaże się, że
   NIE ZACHODZI potrzeba wykładni PRZEPISÓW budzących poważne wątpliwości
-  ani ROZBIEŻNOŚĆ w orzecznictwie sądów (⭐ czyli standardowe przesłanki
-  przedsądu kasacyjnego z art. 3989 KPC, ale z możliwością REWIZJI
+  ani ROZBIEŻNOŚĆ w orzecznictwie sądów albo gdy nie występuje już istotne zagadnienie prawne,
+  a zarazem nie zachodzi nieważność postępowania ani oczywista zasadność skargi (art. 20 ust. 1) (⭐ czyli standardowe przesłanki
+  przedsądu kasacyjnego z art. 398⁹ KPC, ale z możliwością REWIZJI
   wcześniejszej, już pozytywnej decyzji o przyjęciu — to jest ELEMENT
   NOWY, epizodyczny, dotyczący WYŁĄCZNIE spraw frankowych)
 
@@ -236,8 +242,8 @@ doświadczenia użytkownika)
 
 ⭐⭐ WERSJA OGŁOSZONA (Dz.U. 2026 poz. 985) NIE przejęła krytykowanych rozwiązań o skutkach
   materialnych potrącenia, ALE nadal reguluje potrącenie w **art. 5 i 19** — wyłącznie co do
-  KOSZTÓW PROCESU: gdy bank podniósł zarzut potrącenia po wytoczeniu powództwa, a konsument go
-  nie kwestionował, koszty ponosi bank. Nie pisz, że ustawa „w ogóle nie zawiera” przepisów o
+  KOSZTÓW PROCESU: gdy bank złożył oświadczenie o potrąceniu po wytoczeniu powództwa, a konsument
+  go nie kwestionował, bank ponosi koszty w części, w jakiej powództwo oddalono wskutek potrącenia. Nie pisz, że ustawa „w ogóle nie zawiera” przepisów o
   potrąceniu; odsetki za opóźnienie oceniaj na zasadach ogólnych KC
 
 Potwierdzone w 8+ zgodnych, szczegółowych źródłach z maja-sierpnia

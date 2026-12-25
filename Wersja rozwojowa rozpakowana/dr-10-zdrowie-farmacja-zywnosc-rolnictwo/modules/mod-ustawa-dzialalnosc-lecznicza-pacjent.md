@@ -12,7 +12,7 @@ compatibility:
 
 # mod-AO — Prawo Medyczne / Prawa Pacjenta / Błąd Medyczny
 
-**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27).
+**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
 **Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
 **Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 2, 4, 7, 7a, 19a, 20, 22, 23, 23b, 23c, 23e, 23h, 30, 31d, 40, 42d, 42f, 42i, 42j, 47c; 2025/1739 od 2026-01-01 — art. 97, 116, 132d (dodany); 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a; 2026/986 [OD 2027-02-08: 2026/986] — art. 189b (dodany); 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 od 2026-12-19 — art. 48, 97; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 97, 131d; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97; 2026/1713 [OD 2026-12-31: 2026/1713] — art. 3, 11, 12, 15 (ust. 2a uchyl.), 31da (uchyl.), 31ha, 31t, 42b, 42d ust. 3, 4, 4a, 4b (dod.), 17, 18, 42f, 42h (uchyl.), 42i, 44, 47j–47r (dod.: OECR), 50a, 54, 61i, 66, 67, 72, 73, 75, 77, 97, 102, 108, 118, 123, 132, 138, 149, 159, 159a, 188c; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 47c ust. 1 pkt 16–17 (dodane); 2026/1713 [OD 2027-09-17: 2026/1713] — art. 81; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 42d ust. 5 pkt 3, ust. 25 (uchyl.), 42ia (dod.: refundacja wg koordynacji); przejściowe art. 7–10 ustawy 2026/1713).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
@@ -49,7 +49,7 @@ ustawy o działalności leczniczej. KROK 2C (nowelizacje po t.j.) — przy spraw
 2. Chronologia leczenia.
 3. Identyfikacja punktu decydującego.
 4. Konsultacja prywatna/opinia wstępna.
-5. Wybór ścieżki: reklamacja, RPP, NFZ, komisja, sąd, prokuratura.
+5. Wybór ścieżki: reklamacja, RPP (w tym świadczenie kompensacyjne za zdarzenie medyczne w szpitalu przy leczeniu ze środków publicznych — wniosek w terminie roku od dowiedzenia się o szkodzie, najdłużej 3 lata od zdarzenia, art. 67q–67t UPP; nie wszczyna się go m.in. przy toczącym się procesie cywilnym, art. 67v), NFZ, sąd, prokuratura. Wojewódzkie komisje ds. zdarzeń medycznych zlikwidowano 1.07.2024 → `mod-ustawa-prawa-pacjenta-framework.md`.
 
 ---
 

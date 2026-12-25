@@ -11,8 +11,9 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 
 - **art. 34 ustawy z 6.03.2018 r. — Prawo przedsiębiorców** — przepis
   centralny (⚠️ zweryfikuj aktualny t.j. na ISAP)
-- **Dział II Rozdział 8a KPA** — stosowany ODPOWIEDNIO do postępowania
-  w sprawie wydania interpretacji
+- **art. 83d ustawy o systemie ubezpieczeń społecznych** — zakres interpretacji ZUS i wyłączenia
+- **Dział II Rozdział 8a KPA** — stosuje się przy milczącym wydaniu
+  interpretacji (art. 34 ust. 12)
 
 ## KTO MOŻE ZŁOŻYĆ
 
@@ -28,22 +29,28 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 ## ZAKRES — CO MOŻNA, A CZEGO NIE MOŻNA ZAPYTAĆ
 
 ```
-✅ Obowiązek opłacania składek na: ubezpieczenia SPOŁECZNE,
+✅ Obowiązek podlegania ubezpieczeniom SPOŁECZNYM oraz opłacania składek na: ubezpieczenia SPOŁECZNE,
    ubezpieczenie ZDROWOTNE, Fundusz Pracy (FP), Fundusz Solidarnościowy, Fundusz Gwarantowanych
    Świadczeń Pracowniczych (FGŚP), Fundusz Emerytur Pomostowych (FEP)
 ✅ PODSTAWA, od której składki są obliczane
 
 ❌ ZUS ODMÓWI wydania interpretacji, gdy wniosek dotyczy:
+   — PODLEGANIA ubezpieczeniu ZDROWOTNEMU (samego objęcia, nie obliczania
+     składki) — to sprawa Prezesa NFZ (art. 109 ust. 1 ustawy o świadczeniach
+     opieki zdrowotnej, t.j. Dz.U. 2025 poz. 1461)
    — ustalenia WŁAŚCIWEGO USTAWODAWSTWA w zakresie zabezpieczenia
      społecznego (np. praca w Polsce + planowana działalność za
      granicą — pytanie, KTÓRY kraj/system ma zastosowanie) — to
      WYMAGA odrębnej procedury koordynacyjnej (rozporządzenia UE
      883/2004/987/2009), NIE trybu interpretacyjnego z art. 34
-   — sprawy SPORNEJ/konkretnej decyzji już wydanej (interpretacja NIE
+   — elementów stanu faktycznego, które w dniu złożenia wniosku są objęte
+     TOCZĄCYM SIĘ postępowaniem wyjaśniającym lub KONTROLĄ (art. 83d ust. 2
+     ustawy o systemie ubezpieczeń społecznych)
+   — sprawy rozstrzygniętej już decyzją ZUS (art. 83d ust. 2; interpretacja NIE
      ZASTĘPUJE odwołania od decyzji ZUS)
-□ Jeśli ZUS uzna się za NIEWŁAŚCIWY — wydaje DECYZJĘ o ODMOWIE wydania
-  interpretacji ALBO przekazuje sprawę do organu właściwego (informując
-  wnioskodawcę)
+□ Jeśli ZUS uzna się za NIEWŁAŚCIWY — niezwłocznie przekazuje wniosek organowi
+  właściwemu i zawiadamia o tym wnioskodawcę z uzasadnieniem (art. 65 § 1 KPA
+  w zw. z art. 34 ust. 16 Prawa przedsiębiorców)
 ```
 
 ## ELEMENTY WNIOSKU
@@ -72,7 +79,7 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 □ TERMIN wniesienia opłaty: 7 DNI od dnia złożenia wniosku
 □ BRAK opłaty = wezwanie do uzupełnienia w 7 dni, potem pozostawienie wniosku
   bez rozpatrzenia (postanowienie, na które służy zażalenie — art. 34 ust. 7)
-□ Opłata stanowi DOCHÓD BUDŻETU PAŃSTWA (nie samego ZUS)
+□ Opłata stanowi odpowiednio dochód budżetu państwa, NFZ albo JST (art. 34 ust. 9)
 □ ZWROT opłaty tylko przy: wycofaniu wniosku (w całości lub części) przed
   rozpatrzeniem, nadpłacie, pozostawieniu bez rozpatrzenia (art. 34 ust. 10)
 ```
@@ -84,13 +91,13 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 DWA oddziały ZUS w całej Polsce — Oddział w GDAŃSKU i Oddział w
 LUBLINIE (NIE oddział właściwy dla siedziby przedsiębiorcy!) —
 KONKRETNY oddział zależy od lokalizacji prowadzonej działalności
-(sprawdź wyszukiwarkę właściwości na PUE ZUS/stronie ZUS PRZED
+(sprawdź wyszukiwarkę właściwości na eZUS (dawniej PUE) lub stronie ZUS PRZED
 złożeniem)
 
 FORMY ZŁOŻENIA:
   □ Osobiście
   □ Listownie (pocztą)
-  □ PRZEZ PUE ZUS (elektronicznie — najwygodniejsze, umożliwia też
+  □ PRZEZ eZUS (dawniej PUE) (elektronicznie — najwygodniejsze, umożliwia też
     prawidłowe zaadresowanie do właściwego oddziału)
 ```
 
@@ -122,7 +129,8 @@ klientowi PRZED złożeniem wniosku
   zaskarżenia
 □ ⭐ MOC OCHRONNA: zastosowanie się przez przedsiębiorcę do wydanej
   interpretacji NIE MOŻE mu szkodzić — CHRONI przed obciążeniem
-  składkami/odsetkami za okres, którego dotyczyła interpretacja, JEŚLI
+  sankcjami, karami i składkami wyższymi niż wynikające z interpretacji
+  (art. 35 ust. 1 Prawa przedsiębiorców; ZUS jest nią związany — ust. 2), JEŚLI
   stan faktyczny FAKTYCZNY odpowiadał DOKŁADNIE opisowi z wniosku
 □ ⚠️ ZUS, wydając interpretację, NIE ROZSTRZYGA konkretnej SPORNEJ
   sprawy administracyjnej — to INSTRUMENT PREWENCYJNY (przed
@@ -137,8 +145,9 @@ STOSUNKU PRACY (patrz test G.1 w `prawo-polskie-v2/krajowe/analizator-umow-v1/re
 b2b-podwykonawcze.md`, DR-analizator) — WARTO ROZWAŻYĆ RÓWNOLEGŁE złożenie
 DWÓCH wniosków do DWÓCH RÓŻNYCH organów:
   1) Interpretacja ZUS (art. 34 Prawa przedsiębiorców) — TEN schemat
-  2) Interpretacja GIP (Głównego Inspektora Pracy) — ODRĘBNA podstawa
-     prawna, ⚠️ NIE opracowana w tym schemacie, punkt startowy
+  2) Interpretacja GIP (Głównego Inspektora Pracy) — art. 14b ustawy
+     o Państwowej Inspekcji Pracy (Dz.U. 2026 poz. 473), schemat
+     `pisma-proste-v2/references/SPL-interpretacja-GIP.md`
 
 ⭐ WAŻNA ZALEŻNOŚĆ: wydana interpretacja GIP jest z MOCY USTAWY
 NIEZWŁOCZNIE PRZEKAZYWANA RÓWNIEŻ do ZUS oraz Krajowej Administracji
@@ -181,7 +190,7 @@ GWARANTUJE identycznego rozstrzygnięcia w INNYM.
   forma decyzji).
 - infakt.pl — opłata 40 zł, wyłączenia zakresowe, zwrot opłaty.
 - sdworx.pl — właściwość WYŁĄCZNIE oddziałów Gdańsk/Lublin, forma
-  złożenia (PUE ZUS).
+  złożenia (eZUS, dawniej PUE).
 - ziemskibiznes.pl — kontekst historyczny (ustawa o swobodzie
   działalności gospodarczej → Prawo przedsiębiorców, "Konstytucja dla
   Biznesu" od 30.04.2018).

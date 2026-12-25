@@ -63,7 +63,7 @@ Mapa:
 Nie utożsamiaj jawności protokołu z bezwarunkowym ujawnieniem tajemnicy
 przedsiębiorstwa.
 
-## 6. Wybór oferty — art. 244–265
+## 6. Wybór oferty — art. 245–265
 
 Po ocenie kryteriów wykonaj osobny etap:
 - ustalenie oferty najkorzystniejszej;
@@ -96,6 +96,9 @@ Przed mediacją/koncyliacją:
 - właściwy podmiot prowadzący postępowanie;
 - dobrowolność i granice ugody;
 - zgodność proponowanej ugody z PZP i finansami publicznymi.
+
+Pozew albo odpowiedź na pozew zamawiającego musi zawierać informację o próbie mediacji lub innego
+polubownego rozwiązania sporu albo o przyczynach jej braku (art. 593 ust. 1).
 
 ADR nie może legalizować niedopuszczalnej zmiany umowy.
 

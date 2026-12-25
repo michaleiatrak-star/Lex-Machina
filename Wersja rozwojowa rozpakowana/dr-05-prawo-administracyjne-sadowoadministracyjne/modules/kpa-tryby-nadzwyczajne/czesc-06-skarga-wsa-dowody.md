@@ -1,7 +1,7 @@
 # KPA — część 6: skarga do WSA, dowody
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 
 > Część modułu `mod-KPA-tryby-nadzwyczajne-i-strategia.md` (podział
@@ -20,6 +20,8 @@
   poza sprawami cudzoziemców u ministra ds. zagranicznych i konsula)
 □ Składana ZA POŚREDNICTWEM organu II instancji (NIE bezpośrednio do WSA)
 □ Termin: 30 dni od doręczenia decyzji II inst. (art. 53 §1 PPSA)
+  WYJĄTEK: od decyzji kasacyjnej (art. 138 § 2 KPA) skarga NIE przysługuje — SPRZECIW w 14 dni
+  (art. 64a, 64c § 1 PPSA)
 □ WSA bada WYŁĄCZNIE zgodność z prawem — nie zastępuje organu merytoryczne
 □ Wpis sądowy: zależny od rodzaju sprawy — art. 230–233 PPSA i rozp. RM wydane na
   podstawie art. 233 (KSCU nie ma tu zastosowania) — weryfikuj w ELI

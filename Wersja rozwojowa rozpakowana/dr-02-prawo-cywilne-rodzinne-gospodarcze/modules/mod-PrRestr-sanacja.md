@@ -24,7 +24,7 @@
 □ Pracownicy: skutki jak upadłość, uprawnienia syndyka wykonuje zarządca (300); plan musi wskazać zasady zwolnień (314)
 □ Czynności z roku przed wnioskiem: nieekwiwalentne, zabezpieczenia, wynagrodzenia zarządu (304–305) — powództwo w roku od otwarcia (306)
 □ Egzekucje: zawieszenie z mocy prawa, zakaz nowych, wyjątki alimentacyjne (312)
-□ Plan w 30 dni (≤ 3 mies.); spis w 30 dni; głosowanie przed upływem 12 mies. od otwarcia (313, 320, 321)
+□ Plan w 30 dni (≤ 3 mies.); spis w 30 dni; zwołanie zgromadzenia przed upływem 12 mies. od otwarcia (313, 320, 321)
 □ Majątek obronny → zawiadomienie MON i prawo wykupu (323 ust. 2–2d)
 ```
 
@@ -109,7 +109,7 @@
 
 ## H. Spis, zgromadzenie, sprzedaż (art. 320–323)
 
-- **Art. 320:** **spis wierzytelności** w **30 dni** od otwarcia (ust. 1); co najmniej **30 dni** przed głosowaniem: **test zaspokojenia** (10a ust. 1), **opinia o wykonalności** (art. 155), **test prywatnego wierzyciela/inwestora** (140), **sprawozdanie z wykonania planu** i działania po układzie (ust. 2); zastrzeżenia w **2 tygodnie**, odpowiedź zarządcy w 2 tygodnie, bez wpływu na termin głosowania (ust. 3).
+- **Art. 320:** **spis wierzytelności** w **30 dni** od otwarcia (ust. 1); co najmniej **30 dni** przed dniem **zwołania zgromadzenia** albo rozpoczęcia głosowania wyłącznie w systemie (art. 110 ust. 7): **test zaspokojenia** (10a ust. 1; nie sporządza się u mikroprzedsiębiorcy — ust. 4), **opinia o wykonalności** (art. 155), **test prywatnego wierzyciela/inwestora** (140), **sprawozdanie z wykonania planu** i działania po układzie (ust. 2); zastrzeżenia w **2 tygodnie**, odpowiedź zarządcy w 2 tygodnie, bez wpływu na termin głosowania (ust. 3).
 - **Art. 321:** zgromadzenie niezwłocznie po wykonaniu planu przewidzianego na czas sanacji, **najpóźniej przed upływem 12 miesięcy** od otwarcia (ust. 1); gdy spis niezatwierdzony lub procedura pomocy publicznej niezakończona — niezwłocznie po tych zdarzeniach (ust. 2).
 - **Art. 322:** zawiadomienia — art. 264 ust. 1 (ust. 1); wierzyciel z **nierozpoznanym sprzeciwem** — jak sporny (ust. 2).
 - **Art. 323:** **zbycie** mienia masy oraz składników z art. 307 ust. 1 przez zarządcę **za zgodą sędziego-komisarza**, który określa warunki; art. 73 (majątek wspólny) (ust. 1). **Prawo wykupu Skarbu Państwa (MON)** składników służących obronności (ust. 2): zawiadomienie MON — **opinia w tydzień**, **oświadczenie o wykupie w 30 dni** (ust. 2a); cena z **opinii biegłego**, nie niższa niż kwota z likwidacji upadłościowej pomniejszona o koszty; koszt opinii — SP (ust. 2b); zażalenie MON, wierzycieli, dłużnika (ust. 2c); przy zastawie rejestrowym — art. 311 ust. 1ad PrUp (ust. 2d). Sprzedaż i wykup mają **skutki sprzedaży przez syndyka** (ust. 3); **odrębny plan podziału** sum z przedmiotów obciążonych według PrUp (ust. 4); nie dotyczy zbycia w **zwykłym zarządzie** w ramach działalności (ust. 5).
@@ -132,13 +132,13 @@
 | 30 dni (do 3 mies.) | plan restrukturyzacyjny | art. 313 |
 | 3 dni | zakaz działań przed zatwierdzeniem planu | art. 317 |
 | 30 dni | spis wierzytelności | art. 320 ust. 1 |
-| ≥ 30 dni przed głosowaniem; 2 tyg. | testy, opinia, sprawozdanie; zastrzeżenia | art. 320 ust. 2–3 |
+| ≥ 30 dni przed zwołaniem zgromadzenia (lub głosowaniem z art. 110 ust. 7); 2 tyg. | testy, opinia, sprawozdanie; zastrzeżenia | art. 320 ust. 2–3 |
 | < 12 mies. od otwarcia | zwołanie zgromadzenia | art. 321 |
 | tydzień / 30 dni | opinia MON / oświadczenie o wykupie | art. 323 ust. 2a |
 
 ## PUŁAPKI
 
-- Standardem jest odebranie zarządu; zwykły zarząd dłużnika tylko na podstawie zezwolenia sądu (288 ust. 3), cofanego przy przesłankach art. 239 ust. 1.
+- Standardem jest odebranie zarządu; zwykły zarząd dłużnika tylko na podstawie zezwolenia sądu: przy otwarciu (288 ust. 3), cofanego przy przesłankach art. 239 ust. 1, albo na skutek uchwały rady wierzycieli (133 ust. 1).
 - Prokura i pełnomocnictwa wygasają z otwarciem (293) — sprawdź umocowanie pełnomocników procesowych i bankowych.
 - Odstąpienie od umowy wymaga zgody sędziego-komisarza (298) — bez niej oświadczenie zarządcy nie ma podstawy; żądanie kontrahenta uruchamia 2-tygodniowy termin z prekluzją.
 - Wierzytelność kontrahenta po odstąpieniu (298 ust. 7) nie jest objęta układem; wierzytelność z art. 307 ust. 6 — jest.
@@ -161,4 +161,4 @@
 
 ## WYNIK
 
-Legitymacja i wniosek (283–284) → zabezpieczenie (286) → otwarcie z zarządcą (288) → przejęcie majątku i dokumentów, wygaśnięcie pełnomocnictw (291–293) → skład masy w 30 dni (296) → narzędzia sanacyjne: odstąpienie od umów (298), zwolnienia (300), bezskuteczność w roku od otwarcia (304–308), zbycie za zgodą (323) → plan w 30 dni / 3 mies. z elementami z art. 314, zatwierdzenie po opinii rady (313–315) → spis w 30 dni i dokumenty 30 dni przed głosowaniem (320) → zgromadzenie przed upływem 12 mies. (321).
+Legitymacja i wniosek (283–284) → zabezpieczenie (286) → otwarcie z zarządcą (288) → przejęcie majątku i dokumentów, wygaśnięcie pełnomocnictw (291–293) → skład masy w 30 dni (296) → narzędzia sanacyjne: odstąpienie od umów (298), zwolnienia (300), bezskuteczność w roku od otwarcia (304–308), zbycie za zgodą (323) → plan w 30 dni / 3 mies. z elementami z art. 314, zatwierdzenie po opinii rady (313–315) → spis w 30 dni i dokumenty 30 dni przed zwołaniem zgromadzenia lub głosowaniem z art. 110 ust. 7 (320) → zgromadzenie przed upływem 12 mies. (321).

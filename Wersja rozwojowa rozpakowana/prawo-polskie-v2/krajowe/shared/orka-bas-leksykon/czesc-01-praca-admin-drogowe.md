@@ -55,8 +55,10 @@ Definicja: Praca spełniająca przesłanki ustawowe: kwalifikacje lub możliwoś
 przeszkolenia, stan zdrowia, dojazd w limicie ustawowym (3 godziny łącznie
 środkami transportu zbiorowego) oraz wynagrodzenie co najmniej minimalne
 w przeliczeniu na pełny etat, podlegające ubezpieczeniom społecznym.
-Reguła: Urząd pracy może pozbawić statusu bezrobotnego wyłącznie gdy zaproponowana
-praca spełnia WSZYSTKIE przesłanki jednocześnie.
+Reguła (od 1.06.2025): art. 65 ust. 1 wymienia podstawy pozbawienia statusu, m.in. niepodjęcie
+lub przerwanie z własnej winy formy pomocy (pkt 2), odmowę bez uzasadnionej przyczyny prac społecznie
+użytecznych (pkt 3), brak kontaktu z PUP co najmniej raz na 90 dni (pkt 11), odmowę lub przerwanie
+IPD (pkt 12). Odmowy przyjęcia „odpowiedniej pracy” wśród nich nie ma.
 Podstawa: definicja historyczna — obecna ustawa jej nie zawiera; pozbawienie statusu: art. 65 (Dz.U. 2026 poz. 1575)
 ```
 
@@ -64,7 +66,7 @@ Podstawa: definicja historyczna — obecna ustawa jej nie zawiera; pozbawienie s
 ```
 Weryfikacja: ✅ ZAKTUALIZOWANO 2026-06-12 — definicja PRZENIESIONA do art. 2 pkt 1
   ustawy o rynku pracy i służbach zatrudnienia (Dz.U. 2026 poz. 1575), z odesłaniem
-  do art. 1 ust. 3 pkt 1 lub 2 lit. a-l, n, p (katalog kategorii bezrobotnych)
+  do art. 1 ust. 3 pkt 1 lub 2 lit. a-l, n, p albo pkt 3, 5 lub 6 (katalog kategorii bezrobotnych)
 
 ⚠️ ROZSZERZENIE ZAKRESU (nowość 01.06.2025):
   → Rolnicy: art. 2 pkt 1 nie zawiera progu hektarów, a podleganie ubezpieczeniu
@@ -81,7 +83,9 @@ wyłączających status bezrobotnego.
 Podstawa: art. 2 pkt 1 w zw. z art. 1 ust. 3 ustawy o rynku pracy i służbach
   zatrudnienia (Dz.U. 2026 poz. 1575)
 Reguła: Status bezrobotnego jest wieloprzesłankowy — utrata jednej przesłanki
-powoduje utratę statusu. Niezdolność do pracy wyłącza status bezrobotnego.
+powoduje utratę statusu. Choroba nie odbiera statusu od razu:
+  następuje to po nieprzerwanych 180 dniach niezdolności do pracy (art. 65 ust. 1 pkt 7). Status
+  przysługuje co do zasady 3 lata od rejestracji (art. 63 ust. 1).
   Przy sprawach rolników po 01.06.2025 — sprawdź brak stałego źródła dochodu;
   próg 2 ha przeliczeniowych już nie obowiązuje.
 ```
@@ -118,7 +122,7 @@ Weryfikuj: aktualne art. KPA, KPC, KPK w ELI (RZĄD 1) → różne wymagania per
 ### BAS-008 — Mienie komunalne
 ```
 Weryfikacja: ustawa o samorządzie gminnym art. 43 (Dz.U. 2026 poz. 662 t.j.)
-  ZWERYFIKOWANO — definicja bez zmian, aktualny t.j. 2025
+  ZWERYFIKOWANO — definicja bez zmian, aktualny t.j. 2026 poz. 662
 Definicja: Własność i inne prawa majątkowe należące do gmin, związków gmin
 oraz innych gminnych osób prawnych.
 Podstawa: art. 43 ustawy o samorządzie gminnym (weryfikuj Dz.U. 2026 poz. 662 t.j.)
@@ -135,8 +139,9 @@ Definicja: Kategoria z ustawy o gospodarce nieruchomościami obejmująca ustawow
 określone zadania i inwestycje służące interesowi publicznemu.
 Podstawa: art. 6 ustawy o gospodarce nieruchomościami (**Dz.U. 2026 poz. 399 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 1 nowelizacji po tekście jednolitym — weryfikuj)
 Reguła: Katalog celów publicznych z art. 6 ugn jest ZAMKNIĘTY — nie można
-rozszerzać go analogią. Inwestycja niezaliczona expressis verbis do art. 6 ugn
-nie uprawnia do wywłaszczenia ani przymusu sprzedaży.
+rozszerzać go analogią, ale pkt 10 obejmuje też inne cele publiczne określone w odrębnych
+ustawach. Inwestycja niewymieniona ani w art. 6 ugn, ani w ustawie odrębnej jako cel publiczny
+nie uprawnia do wywłaszczenia.
 ```
 
 ---
@@ -150,11 +155,13 @@ nie uprawnia do wywłaszczenia ani przymusu sprzedaży.
 ```
 Weryfikacja: ustawa o drogach publicznych art. 4 pkt 1
   (Dz.U. 2025 poz. 889 t.j. ze zm. 2026 poz. 815, 982 — art. 4 nie zmieniony) — ZWERYFIKOWANO
-Definicja: Wydzielony liniami granicznymi grunt wraz z przestrzenią nad i pod
-powierzchnią, obejmujący drogę oraz urządzenia związane z ruchem i zarządzaniem drogą.
+Definicja: Wydzielony liniami rozgraniczającymi grunt wraz z przestrzenią nad i pod jego
+powierzchnią, w którym jest lub będzie usytuowana droga.
 Podstawa: art. 4 pkt 1 ustawy o drogach publicznych (Dz.U. 2025 poz. 889 t.j. ze zm.)
 Reguła: Pas drogowy obejmuje nie tylko nawierzchnię, ale całą przestrzeń
-pionową. Zajęcie pasa drogowego bez zezwolenia → opłata + kara (art. 40 UDP).
+pionową. Zajęcie pasa drogowego za zezwoleniem → opłata; bez
+zezwolenia → kara pieniężna w wysokości 10-krotności opłaty (art. 40 ust. 12 UDP). Przy usuwaniu
+awarii urządzenia obcego zezwolenie nie jest potrzebne, ale zarządcę drogi trzeba niezwłocznie zawiadomić (ust. 14).
 ```
 
 ### BAS-101 — Strefa zamieszkania
@@ -168,7 +175,8 @@ szczególne zasady ruchu drogowego, a wjazdy i wyjazdy oznaczone są odpowiednim
 znakami drogowymi (D-40, D-41).
 Skutki prawne:
   → Pieszy może poruszać się całą szerokością drogi
-  → Pieszy ma pierwszeństwo przed pojazdem BEZWZGLĘDNE
+  → Pieszy ma pierwszeństwo przed pojazdem (art. 11 ust. 5); nadal nie wolno mu wejść
+    bezpośrednio przed jadący pojazd (art. 14 pkt 1 lit. a)
   → Prędkość: 20 km/h (bez możliwości zmiany znakami)
   → Dziecko do 7 lat może korzystać z drogi bez opieki osoby co najmniej 10-letniej
   → Postój: wyłącznie w miejscach wyznaczonych
@@ -185,8 +193,9 @@ Definicja ustawowa (art. 8 ust. 1 UDP):
   Definicja negatywna: każda droga niepubliczna i niezlokalizowana w pasie
   drogi publicznej.
 Skutki prawne:
-  → Zarząd i utrzymanie: zarządca terenu (nie gmina/powiat/województwo/GDDKiA)
-  → Finansowanie: zarządca terenu lub właściciel
+  → Zarząd i utrzymanie: zarządca terenu, a gdy go brak — właściciel terenu (art. 8 ust. 2);
+    może nim być także gmina. Oznakowanie połączeń z drogą publiczną: zarządca drogi publicznej (ust. 4)
+  → Finansowanie: zarządca terenu, a gdy go brak — właściciel (art. 8 ust. 3)
   → Mandat policyjny: poza strefą ruchu i strefą zamieszkania tylko, gdy chodzi o zagrożenie
     bezpieczeństwa osób albo naruszenie znaków i sygnałów (art. 1 ust. 2 PRD)
   → WYJĄTEK: właściciel może ustanowić strefę ruchu (D-52/D-53) lub strefę zamieszkania
@@ -194,7 +203,7 @@ Skutki prawne:
   → Przecięcie z drogą publiczną NIE jest skrzyżowaniem w rozumieniu PRD!
     → Wjazd z drogi wewnętrznej na publiczną = włączanie się do ruchu (pierwszeństwo!)
   → Dostęp do drogi publicznej przez drogę wewnętrzną: wystarczający dla celów
-    budowlanych wg NSA (II OSK 1163/07 z 08.10.2008; tak samo powołany w orzeczeniu I Ns 106/21,
+    budowlanych wg NSA (II OSK 1163/07 z 08.10.2008; tak samo powołany w postanowieniu SR w Świnoujściu z 13.12.2022, I Ns 106/21,
     SAOS, 2026-12-23) — orzecznictwo niejednolite, CBOSA niedostępna
 Reguła ORKA-REG-07: przepisy BRD stosuje się na drogach wewnętrznych inaczej niż
 na publicznych — brak automatycznego mandatowania.

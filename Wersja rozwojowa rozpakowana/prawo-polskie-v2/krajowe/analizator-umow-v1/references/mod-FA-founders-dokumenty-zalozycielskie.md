@@ -82,9 +82,9 @@ umieszczać w jawnym dokumencie złożonym do KRS).
 
 2. WKŁADY WSPÓLNIKÓW
    □ pieniężne / niepieniężne (aport) / praca-usługi?
-   ⚠️ PSA dopuszcza wkład w postaci pracy/usług na kapitał akcyjny —
-     sp. z o.o./S.A. NIE (art. 14 §1 KSH — zakaz aportu w postaci pracy/
-     usług dla sp. z o.o. i S.A.; weryfikuj aktualne brzmienie i wyjątki)
+   ⚠️ PSA: pracą/usługami można pokryć AKCJE (art. 300² §2 KSH), ale taki wkład
+     NIE może być przeznaczony na kapitał akcyjny; w sp. z o.o./S.A. praca/usługi
+     w ogóle nie mogą być wkładem (art. 14 §1 KSH)
    □ wycena wkładów niepieniężnych — kto i jak wycenia?
 
 3. ROLE I OBOWIĄZKI FOUNDERÓW
@@ -96,8 +96,12 @@ umieszczać w jawnym dokumencie złożonym do KRS).
    □ okres vestingu (typowo 4 lata) + cliff (typowo 1 rok)?
    □ harmonogram: liniowy / milestone-based / mieszany?
    □ REVERSE VESTING: co się dzieje z NIEnabytymi udziałami przy odejściu
-     foundera przed końcem vestingu — odkupienie przez spółkę/pozostałych
-     wspólników po jakiej cenie (nominalna? rynkowa?)?
+     foundera przed końcem vestingu — odkupienie przez pozostałych wspólników
+     po jakiej cenie (nominalna? rynkowa?)? UWAGA: spółka z o.o. co do zasady NIE może nabywać
+     własnych udziałów; dopuszczalne jest m.in. nabycie w celu umorzenia (art. 200 §1 KSH);
+     S.A. i PSA — tylko w wypadkach z art. 362 i art. 300⁴⁷ KSH. Zbycie udziałów sp. z o.o.
+     wymaga podpisów notarialnie poświadczonych (art. 180 §1 KSH), a w spółce z wzorca S24
+     możliwe jest także na wzorcu w systemie (art. 180 §2 KSH)
    □ GOOD LEAVER / BAD LEAVER: czy rozróżniono powody odejścia (np. choroba
      vs naruszenie umowy) i różne konsekwencje dla każdego?
 
@@ -107,7 +111,8 @@ umieszczać w jawnym dokumencie złożonym do KRS).
    SPÓŁKĘ, spółka może nie mieć praw do własnego produktu!
    □ czy jest klauzula przeniesienia praw autorskich (pola eksploatacji —
      art. 41 PrAut, weryfikuj) z momentu powstania utworu, nie tylko "na
-     żądanie"?
+     żądanie"? Forma pisemna pod rygorem nieważności (art. 53 PrAut); klauzula
+     o WSZYSTKICH przyszłych utworach jest w tej części nieważna (art. 41 ust. 3)
    □ czy uregulowano IP wytworzone PRZED założeniem spółki (tzw.
      pre-existing IP)?
    → przy złożonym IP wczytaj RÓWNIEŻ `mod-J9-ip-prawa-autorskie.md`
@@ -157,7 +162,8 @@ SPÓŁKI CYWILNEJ (art. 860 KC), niezależnie od nazwy/intencji strony.
 
 SKUTKI niezamierzonej kwalifikacji:
 → SOLIDARNA odpowiedzialność wspólników całym majątkiem (art. 864 KC)
-→ każdy "founder" staje się przedsiębiorcą (obowiązek CEIDG, ZUS, VAT)
+→ każdy "founder" prowadzący działalność w spółce staje się przedsiębiorcą (CEIDG, ZUS);
+  podatnikiem VAT jest sama spółka cywilna, nie wspólnicy (art. 15 ust. 1 ustawy o VAT)
 → rozwiązanie "spółki cywilnej" wymaga odpowiednich czynności (rozliczenie
   wkładów, majątku wspólnego)
 
@@ -205,7 +211,8 @@ CHECKLIST OBLIGATORYJNA:
 □ WKŁADY każdego wspólnika — pieniężne / rzeczy / świadczenie usług —
   wycena
 □ UDZIAŁ W ZYSKACH I STRATACH (art. 867-868 KC) — domyślnie równy, ale
-  można uregulować odmiennie
+  można uregulować odmiennie i zwolnić wspólnika od strat; NIE można wyłączyć go
+  od udziału w zyskach (art. 867 §1 KC)
 □ PROWADZENIE SPRAW SPÓŁKI (art. 865 KC) — domyślnie każdy wspólnik ma
   prawo i obowiązek; czy umowa to modyfikuje (np. tylko jeden wspólnik
   prowadzi sprawy)?
@@ -215,14 +222,18 @@ CHECKLIST OBLIGATORYJNA:
   jej wyłączyć wobec osób trzecich (skutek erga omnes ograniczeń
   wewnętrznych — tylko między wspólnikami)
 □ WYSTĄPIENIE WSPÓLNIKA / ROZWIĄZANIE SPÓŁKI (art. 869-875 KC) — termin
-  wypowiedzenia, rozliczenie wkładu, podział majątku wspólnego
+  wypowiedzenia (spółka bezterminowa: 3 miesiące na koniec roku obrachunkowego; z ważnych
+  powodów bez terminu, czego umowa nie może wyłączyć — art. 869), rozliczenie wkładu,
+  podział majątku wspólnego
 
 ⚠️ PUŁAPKA — PRZEKSZTAŁCENIE: gdy biznes rośnie i wspólnicy chcą
 ograniczyć odpowiedzialność, częste przekształcenie spółki cywilnej w
 spółkę jawną (fakultatywnie, zgłoszenie przez wszystkich wspólników — art. 26 §4 KSH;
 ustawa nie przewiduje progu przychodów ani obowiązku przekształcenia) lub w sp. z o.o. — sprawdź czy umowa spółki cywilnej zawiera
-postanowienia ułatwiające taką transformację (np. zgoda z góry większości
-na przekształcenie).
+postanowienia ułatwiające taką transformację. Zgoda większości NIE wystarcza:
+zgłoszenia do rejestru dokonują wszyscy wspólnicy (art. 26 §4 KSH), a za przekształceniem
+w spółkę kapitałową muszą się wypowiedzieć wszyscy (art. 571 w zw. z art. 551 §3 KSH) —
+można jedynie zobowiązać wspólników do współdziałania.
 ```
 
 ---
@@ -270,14 +281,15 @@ podział we wszystkich klauzulach (reprezentacja, podział zysków, wkłady).
 
 ---
 
-## J20.5 UMOWA SPÓŁKI Z O.O. / STATUT (PSA, S.A., S.K.A.) — AKT ZAŁOŻYCIELSKI
+## J20.5 UMOWA SPÓŁKI Z O.O. I PSA / STATUT (S.A., S.K.A.) — AKT ZAŁOŻYCIELSKI
 
 ```
 PODSTAWA: KSH ✅ VER 2026-06-15
 
-FORMA: AKT NOTARIALNY (art. 157 §2 KSH dla sp. z o.o. — weryfikuj) ALBO
-system S24 (wzorzec uproszczony, podpis elektroniczny — ograniczona
-elastyczność treści, ale szybsza i tańsza rejestracja)
+FORMA: AKT NOTARIALNY (art. 157 §2 KSH dla sp. z o.o., art. 301 §2 dla S.A.) ALBO
+system S24 — TYLKO sp. z o.o. (art. 157¹) i PSA (art. 300⁷), nie S.A./S.K.A.
+(wzorzec uproszczony, podpis elektroniczny; na start wyłącznie wkłady pieniężne —
+przy aporcie lub wkładzie z pracy potrzebny akt notarialny)
 
 CHECKLIST OBLIGATORYJNA — elementy minimalne (weryfikuj art. 157 KSH dla
 sp. z o.o., art. 304 KSH dla S.A., odpowiednio dla PSA/S.K.A.):
@@ -286,8 +298,11 @@ sp. z o.o., art. 304 KSH dla S.A., odpowiednio dla PSA/S.K.A.):
 □ wysokość kapitału zakładowego (sp. z o.o.: min. 5 000 zł; S.A.:
   min. 100 000 zł; S.K.A.: min. 50 000 zł — art. 126 §2 KSH); PSA: kapitał akcyjny
   min. 1 zł, jego wysokości nie określa się w umowie (art. 300³ §1–2 KSH)
-□ liczba i wartość nominalna udziałów/akcji objętych przez każdego
-  wspólnika/akcjonariusza
+□ sp. z o.o.: czy wspólnik może mieć więcej niż jeden udział (art. 157 §1 pkt 4 KSH) oraz liczba
+  i wartość nominalna udziałów objętych przez każdego wspólnika;
+  S.A./S.K.A.: wartość nominalna i liczba akcji (art. 304 §1 pkt 5, art. 130 pkt 5 KSH), a w S.A. także
+  kwota wpłacona przed zarejestrowaniem, założyciele oraz liczba członków zarządu i RN (art. 304 §1 pkt 4, 7 i 8 KSH); PSA: akcje
+  NIE mają wartości nominalnej (art. 300² §3 KSH)
 □ czas trwania spółki (jeśli określony)
 □ organy spółki — system dualistyczny (zarząd + RN) vs MONISTYCZNY
   (rada dyrektorów — TYLKO PSA, art. 300⁷³ i n. KSH)
@@ -303,11 +318,12 @@ POSTANOWIENIA FAKULTATYWNE — WARTE ROZWAŻENIA PRZY REDAKCJI:
   majątku likwidacyjnego)
 □ kadencja i sposób powołania/odwołania członków zarządu/RN
 □ wkłady niepieniężne (aport) — opis i wycena; PAMIĘTAJ: sp. z o.o./S.A.
-  NIE dopuszczają aportu w postaci pracy/usług (art. 14 §1 KSH — weryfikuj
-  wyjątki), PSA — dopuszcza na kapitał akcyjny
+  NIE dopuszczają aportu w postaci pracy/usług (art. 14 §1 KSH); PSA — praca/usługi
+  mogą pokryć akcje (art. 300² §2 KSH), ale nie na kapitał akcyjny (art. 14 §1 KSH)
 
-⚠️ ZMIANA UMOWY/STATUTU wymaga AKTU NOTARIALNEGO (art. 255 §3 KSH dla
-sp. z o.o., art. 430 §1 KSH dla S.A. — weryfikuj) + odpowiedniej większości
+⚠️ ZMIANA UMOWY/STATUTU wymaga PROTOKOŁU NOTARIALNEGO (art. 255 §3 KSH dla
+sp. z o.o., art. 421 §1 KSH dla S.A., art. 300¹⁰⁰ §2 KSH dla PSA; wyjątek: umowa
+sp. z o.o. z wzorca S24 — uchwała na wzorcu, art. 255 §4) + odpowiedniej większości
 na zgromadzeniu + wpisu zmiany do KRS (zmiana umowy/statutu zawsze wymaga
 uchwały i wpisu do rejestru — art. 255 §1, art. 430 §1 KSH).
 ```
@@ -333,7 +349,7 @@ REGULAMIN RADY NADZORCZEJ / RADY DYREKTORÓW:
   progów — weryfikuj art. 213 KSH)
 □ S.A.: RN OBLIGATORYJNA (art. 381 i n. KSH)
 □ S.K.A.: RN obligatoryjna przy >25 akcjonariuszach (weryfikuj art. 142 KSH)
-□ PSA — WYBÓR SYSTEMU w statucie:
+□ PSA — WYBÓR SYSTEMU w umowie spółki (PSA nie ma statutu):
   - ZARZĄD, a RN tylko gdy przewiduje ją umowa spółki (art. 300⁵² §1–2 KSH)
   - MONISTYCZNY: rada dyrektorów łącząca funkcje zarządcze i nadzorcze
     (art. 300⁷³ i n. KSH) — regulamin rady dyrektorów określa podział
@@ -341,12 +357,16 @@ REGULAMIN RADY NADZORCZEJ / RADY DYREKTORÓW:
 □ typowa treść regulaminu RN: tryb posiedzeń, kworum, kompetencje
   nadzorcze (zatwierdzanie określonych czynności zarządu — lista czynności
   wymagających zgody RN), delegowanie członków RN do indywidualnego
-  nadzoru, zasady wynagradzania członków RN (jeśli nie w statucie)
+  nadzoru; wynagrodzenia członków RN regulamin nie ustala — określa je umowa/statut albo
+  uchwała wspólników/walnego zgromadzenia (art. 222¹ §1, art. 392 §1 KSH)
 
 REGULAMIN WALNEGO ZGROMADZENIA (S.A., PSA z walnym):
-□ zwykle fakultatywny — organizacja obrad, sposób głosowania (w tym zdalne/
-  korespondencyjne, jeśli statut to dopuszcza), prowadzenie protokołu,
+□ zwykle fakultatywny — organizacja obrad, sposób głosowania, prowadzenie protokołu,
   porządek obrad
+□ udział zdalny: w S.A. możliwy z mocy ustawy, chyba że statut stanowi inaczej, a zasady
+  OBOWIĄZKOWO określa regulaminem RN (art. 406⁵ §1 i 3 KSH); w PSA — gdy dopuszcza go umowa
+  spółki (art. 300⁹² §1 KSH); głos korespondencyjny — tylko spółka publiczna, jeżeli
+  przewiduje to regulamin WZ (art. 411¹ §1 KSH)
 
 QUALITY GATE DLA REGULAMINÓW:
 □ czy regulamin jest sprzeczny z umową/statutem (np. inny tryb reprezentacji,
@@ -366,15 +386,19 @@ sprawdź DODATKOWO:
 
 □ FORMA: czy zastosowano wymaganą formę (akt notarialny / pisemna /
   S24-wzorzec) dla DANEJ formy spółki — niezgodność formy = nieważność
-  (art. 73 KC w zw. z przepisami szczególnymi KSH)
+  (art. 73 KC w zw. z przepisami szczególnymi KSH); po wpisie spółki kapitałowej do rejestru
+  braki umowy prowadzą najwyżej do rozwiązania spółki przez sąd, w wypadkach i terminie z art. 21 KSH
 □ SPÓJNOŚĆ MIĘDZY DOKUMENTAMI: jeśli istnieje więcej niż jeden dokument
   (umowa spółki + founders' agreement + regulaminy) — czy są SPÓJNE
   (brak postanowień wzajemnie sprzecznych)? W razie kolizji który ma
   pierwszeństwo (zwykle: umowa/statut > founders' agreement w zakresie
   korporacyjnym, ale founders' agreement > umowa/statut w zakresie
   zobowiązań WYŁĄCZNIE między stronami, nieujawnianych w KRS)?
-□ REJESTRACJA: czy dokument wymaga wpisu do KRS (umowa/statut — TAK; zmiana
-  niektórych postanowień skuteczna z dniem wpisu)? Founders' agreement i
+□ REJESTRACJA: czy dokument wymaga wpisu do KRS (umowa/statut — TAK; każda
+  zmiana umowy/statutu spółki kapitałowej wymaga wpisu — art. 255 §1, art. 430 §1 KSH)? TERMINY zgłoszenia:
+  nowa sp. z o.o. — 6 miesięcy od zawarcia umowy, z wzorca S24 — 7 dni, potem umowa ulega rozwiązaniu (art. 169 KSH);
+  zmiana umowy sp. z o.o. i PSA — 6 miesięcy od uchwały (art. 256 §3 w zw. z art. 169, art. 300¹⁰² §2 KSH); zmiana
+  statutu S.A. — 3 miesiące, przy podwyższeniu kapitału co do zasady 6 (art. 430 §2, art. 431 §4 KSH). Founders' agreement i
   regulaminy — NIE wpisuje się do KRS (dokumenty wewnętrzne)
 □ PODATKI PRZY ZAŁOŻENIU: PCC od umowy spółki (stawka i podstawa — weryfikuj
   aktualne przepisy o PCC w DR-06), opłaty notarialne i sądowe (KRS)

@@ -19,17 +19,17 @@ Stan ELI 2026-12-16: KC t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/
 
 ### LC.3 Wezwanie a przedawnienie; kara umowna a odszkodowanie
 
-- Przedawnienie: art. 123 § 1 KC — bieg przerywa (pkt 1) czynność przed sądem lub innym organem powołanym do rozpoznawania spraw, egzekwowania roszczeń albo przed sądem polubownym, przedsięwzięta bezpośrednio w celu dochodzenia, ustalenia, zaspokojenia lub zabezpieczenia roszczenia, oraz (pkt 2) uznanie roszczenia przez zobowiązanego. **Samo pisemne wezwanie do naprawy lub zapłaty nie przerywa biegu przedawnienia** (dowodzi doręczenia i stawia w zwłoce). Umowa o mediację — zawieszenie biegu przez czas trwania mediacji (art. 121 pkt 5 KC). Terminy przedawnienia nie mogą być skracane ani przedłużane czynnością prawną (art. 119 KC).
+- Przedawnienie: art. 123 § 1 KC — bieg przerywa (pkt 1) czynność przed sądem lub innym organem powołanym do rozpoznawania spraw, egzekwowania roszczeń albo przed sądem polubownym, przedsięwzięta bezpośrednio w celu dochodzenia, ustalenia, zaspokojenia lub zabezpieczenia roszczenia, oraz (pkt 2) uznanie roszczenia przez zobowiązanego. **Samo pisemne wezwanie do naprawy lub zapłaty nie przerywa biegu przedawnienia** (dowodzi doręczenia i stawia w zwłoce). Umowa o mediację — zawieszenie biegu przez czas trwania mediacji (art. 121 pkt 5 KC); wniosek o zawezwanie do próby ugodowej — także tylko zawieszenie, przez czas postępowania pojednawczego (art. 121 pkt 6 KC), nie przerwanie. Terminy przedawnienia nie mogą być skracane ani przedłużane czynnością prawną (art. 119 KC).
 - Kara umowna: art. 484 § 1 zd. 1 KC — kara należy się w zastrzeżonej wysokości bez względu na wysokość szkody; zd. 2 — żądanie odszkodowania przenoszącego wysokość kary **nie jest dopuszczalne, chyba że strony inaczej postanowiły**. Gdy umowa nie zastrzega kary — odszkodowanie na zasadach ogólnych (art. 471 KC).
 
 ### LC.4 Odstąpienie i prowizja agenta po rozwiązaniu
 
-- Odstąpienie ustawowe od umowy wzajemnej: art. 491 § 1 KC (zwłoka — wyznaczenie odpowiedniego dodatkowego terminu z zagrożeniem odstąpienia), art. 492 KC (termin ściśle określony — bez terminu dodatkowego), art. 492¹ KC (oświadczenie, że świadczenie nie zostanie spełnione), art. 493 KC (niemożliwość świadczenia z przyczyn obciążających dłużnika).
+- Odstąpienie ustawowe od umowy wzajemnej: art. 491 § 1 KC (zwłoka — wyznaczenie odpowiedniego dodatkowego terminu z zagrożeniem odstąpienia), art. 492 KC (bez terminu dodatkowego — tylko gdy uprawnienie do odstąpienia zastrzeżono na wypadek niewykonania w terminie ściśle określonym albo świadczenie po terminie nie miałoby znaczenia ze względu na właściwości zobowiązania lub cel umowy znany stronie w zwłoce), art. 492¹ KC (oświadczenie, że świadczenie nie zostanie spełnione), art. 493 KC (niemożliwość świadczenia z przyczyn obciążających dłużnika).
 - Umowa agencyjna: prowizja od umów zawartych po rozwiązaniu — art. 761¹ § 1–2 KC; świadczenie wyrównawcze po rozwiązaniu — art. 764³ KC; art. 764² KC dotyczy wypowiedzenia bez zachowania terminów z ważnych przyczyn (niewykonanie obowiązków, nadzwyczajne okoliczności) i obowiązku naprawienia szkody.
 
 ### LC.5 Klauzule waloryzacyjne
 
-- art. 358¹ § 1 KC — zasada nominalizmu; § 2 — strony mogą zastrzec, że wysokość świadczenia pieniężnego zostanie ustalona według innego niż pieniądz miernika wartości (klauzula waloryzacyjna); § 3 — waloryzacja sądowa przy istotnej zmianie siły nabywczej pieniądza.
+- art. 358¹ § 1 KC — zasada nominalizmu; § 2 — strony mogą zastrzec, że wysokość świadczenia pieniężnego zostanie ustalona według innego niż pieniądz miernika wartości (klauzula waloryzacyjna); § 3 — waloryzacja sądowa przy istotnej zmianie siły nabywczej pieniądza; § 4 — nie może jej żądać strona prowadząca przedsiębiorstwo, jeżeli świadczenie pozostaje w związku z jego prowadzeniem (dla niej: klauzula umowna z § 2 albo art. 357¹ KC).
 
 Podstawa prawna modułu LIFECYCLE: KC art. 111–115, 119, 121, 123, 358¹, 471, 484, 491–493, 761¹, 764²–764³.
 
@@ -52,6 +52,8 @@ DSA art. 14 ust. 1: informacje w warunkach korzystania z usług formułuje się 
   → warunki wyjaśnione w sposób zrozumiały dla małoletnich
 
 OMNIBUS (2019/2161): wymóg przejrzystości algorytmów, opinii, cen
+  → PL: obniżka ceny — obok niej najniższa cena z 30 dni przed obniżką (art. 4 ust. 2 ustawy
+    o informowaniu o cenach towarów i usług, t.j. Dz.U. 2023 poz. 168)
   → Opisy cenowe muszą być zrozumiałe dla przeciętnego konsumenta
 
 KC art. 385 § 2: wzorzec umowy powinien być sformułowany jednoznacznie i w sposób zrozumiały;
@@ -72,15 +74,15 @@ art. 29 § 1, 67¹⁸–67³⁴, 101¹–101² odczytane).*
 
 ### MCD.3 B2C (e-commerce, regulamin)
 
-- Prawo odstąpienia od umowy zawartej na odległość lub poza lokalem: 14 dni bez podania przyczyny (art. 27 ust. 1 u.p.k.); 30 dni przy umowie zawartej podczas nieumówionej wizyty lub wycieczki (art. 27 ust. 2 u.p.k.).
+- Prawo odstąpienia od umowy zawartej na odległość lub poza lokalem: 14 dni bez podania przyczyny (art. 27 ust. 1 u.p.k.); 30 dni przy umowie zawartej podczas nieumówionej wizyty lub wycieczki (art. 27 ust. 2 u.p.k.); brak pouczenia o tym prawie — wygasa dopiero po 12 miesiącach od upływu terminu z art. 27 (art. 29 ust. 1), a przy późniejszym pouczeniu — po 14 albo 30 dniach od niego (art. 29 ust. 2); umowy bez prawa odstąpienia — art. 38.
 - Informacja przedkontraktowa: art. 12 ust. 1 u.p.k. (katalog pkt 1–21 z pkt 3a i 5a; od 27.09.2027 dodatkowo pkt 8a, 14a, 20a, 22 i 23 — Dz.U. 2026 poz. 1353).
 - Dane identyfikujące przedsiębiorcę (firma, organ rejestrowy, numer wpisu): art. 12 ust. 1 pkt 2 u.p.k.
-- Odpowiedź na reklamację konsumenta: art. 7a ust. 1 u.p.k. — w terminie 14 dni od otrzymania; brak odpowiedzi w terminie = uznanie reklamacji (ust. 2); odpowiedź na papierze lub innym trwałym nośniku (ust. 3).
+- Odpowiedź na reklamację konsumenta: art. 7a ust. 1 u.p.k. — w terminie 14 dni od otrzymania, jeżeli przepisy odrębne nie stanowią inaczej; brak odpowiedzi w terminie = uznanie reklamacji (ust. 2); odpowiedź na papierze lub innym trwałym nośniku (ust. 3).
 
 ### MCD.6 Umowa o pracę
 
 - Treść umowy o pracę: art. 29 § 1 KP (strony, adres siedziby pracodawcy, rodzaj umowy, data zawarcia, rodzaj pracy, miejsce pracy, wynagrodzenie ze składnikami, wymiar czasu pracy, dzień rozpoczęcia pracy; przy okresie próbnym i czasie określonym — czas trwania lub dzień zakończenia).
-- Zakaz konkurencji: art. 101¹ KP (w czasie zatrudnienia), art. 101² KP (po ustaniu stosunku pracy — odszkodowanie nie niższe od 25% wynagrodzenia, art. 101² § 3 KP).
+- Zakaz konkurencji: art. 101¹ KP (w czasie zatrudnienia), art. 101² KP (po ustaniu stosunku pracy — tylko z pracownikiem mającym dostęp do szczególnie ważnych informacji; umowa określa okres zakazu i odszkodowanie, § 1; odszkodowanie nie niższe od 25% wynagrodzenia otrzymanego przed ustaniem stosunku pracy przez okres odpowiadający okresowi zakazu, § 3); obie umowy na piśmie pod rygorem nieważności (art. 101³ KP).
 - Praca zdalna: art. 67¹⁸–67³⁴ KP (art. 67⁵ KP o telepracy nie obowiązuje).
 
 ## mod-shared-ryzyko-kwant.md — kara umowna, zakres odszkodowania, odsetki (KC)
@@ -119,7 +121,9 @@ ODSETKI USTAWOWE (weryfikuj ZAWSZE aktualną stopę referencyjną NBP):
 Odsetki w transakcjach handlowych (B2B):
   Ustawa z 8.03.2013 o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych,
   t.j. Dz.U. 2023 poz. 1790 — art. 7 ust. 1 (odsetki ustawowe za opóźnienie w transakcjach
-  handlowych, bez wezwania)
+  handlowych, bez wezwania); dłużnik publiczny — art. 8; brak terminu w umowie — po 30 dniach (art. 6)
+  Wysokość (art. 4 pkt 3): stopa referencyjna NBP + 10 pp; dłużnik publiczny podmiot leczniczy: + 8 pp
+  Do transakcji handlowych NIE stosuje się art. 481 § 2 KC (art. 4a)
 ```
 
 ## mod-shared-wykladnia.md — podstawa prawna wykładni umów (art. 65 i 385 § 2 KC)
@@ -164,7 +168,7 @@ art. 13–14 — brzmienie z EUR-Lex (PL).*
 
 ### Ścieżka A — regulamin pracy
 
-- Obowiązek regulaminu pracy (art. 104 KP): co najmniej 50 pracowników — obowiązek (§ 1¹); 20–49 pracowników — obowiązek, jeżeli wystąpi z wnioskiem zakładowa organizacja związkowa (§ 3); poniżej 50 — fakultatywnie (§ 2); zawsze z wyjątkiem materii uregulowanej układem zbiorowym pracy.
+- Obowiązek regulaminu pracy (art. 104 KP): co najmniej 50 pracowników — obowiązek (§ 1¹); 20–49 pracowników — obowiązek, jeżeli wystąpi z wnioskiem zakładowa organizacja związkowa (§ 3); poniżej 50 — fakultatywnie (§ 2); zawsze z wyjątkiem materii uregulowanej układem zbiorowym pracy. Od 10 pracowników obowiązkowy jest jednak regulamin z art. 94³ᵃ KP (dobra osobiste, równe traktowanie, dyskryminacja, mobbing), jeżeli tych reguł nie ma w układzie lub regulaminie pracy; dostosowanie w 6 miesięcy od 2026-11-05 (art. 4 ustawy Dz.U. 2026 poz. 1046). Tryb regulaminu z art. 94³ᵃ: uzgodnienie ze związkami, a gdy ich nie ma — z przedstawicielami pracowników; pracodawca ustala go sam dopiero przy braku uzgodnienia w 30 dni od przedstawienia projektu (§ 2–5).
 - Tryb ustalenia (art. 104² KP): w uzgodnieniu z zakładową organizacją związkową; przy nieuzgodnieniu w ustalonym terminie lub braku organizacji — ustala pracodawca. Wejście w życie po 2 tygodniach od podania do wiadomości pracowników (art. 104³ § 1 KP).
 - Szkielet wg katalogu otwartego art. 104¹ § 1 KP:
 

@@ -28,7 +28,7 @@ Stosunki pracy, roszczenia, szkody lub okresy zatrudnienia sprzed 1.01.1975 (art
 | Okresy zatrudnienia do urlopu | wliczane według przepisów dotychczasowych | art. XVII |
 | Szkody wyrządzone przez pracowników przed 1975 | KP, także w sprawach wszczętych | art. XVIII |
 | Komisje rozjemcze, kolegia orzekające | przekształcenie i likwidacja (historyczne) | art. XIX–XX |
-| Przedawnienie roszczeń nieprzedawnionych 1.01.1975 | KP, z ograniczeniami co do początku, zawieszenia i przerwania biegu przed 1975 | art. XXII |
+| Przedawnienie roszczeń nieprzedawnionych 1.01.1975 | KP, z ograniczeniami co do początku, zawieszenia i przerwania biegu przed 1975 oraz krótszego terminu z KP (biegnie od 1.01.1975, chyba że dawny termin upłynąłby wcześniej) | art. XXII |
 | Praca nakładcza | do czasu przepisów z art. 303 § 1 KP | art. XXIII |
 | Przepisy wykonawcze | dawne do czasu wydania nowych | art. XXIV |
 

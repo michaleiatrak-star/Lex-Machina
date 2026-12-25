@@ -44,20 +44,30 @@ Plan Ogólny Gminy (POG):  ZASTAPIL Studium Uwarunkowan i Kierunkow Zagospodarow
             w ciągu roku pokazuje, że kolejne przesunięcie jest możliwe.
   Zawartosc: Strefy planistyczne (zamknięty katalog 13 stref — art. 13c ust. 2; KOREKTA 2026-12-16: było „min. 13 typow”), zasady ograniczen
   
-Miejscowy Plan Ogólny (MPZP): Bez zmian (akt pr. miejscowego)
-Miejscowy Plan Zagospodarowania Przestrzennego (MPZP): Jak dotad
+Miejscowy Plan Zagospodarowania Przestrzennego (MPZP): akt prawa miejscowego (art. 14 ust. 8); po reformie musi być
+  zgodny z planem ogólnym (art. 20 ust. 1 i 3), a wyłożenie i dyskusję zastąpiły konsultacje społeczne (art. 8i–8k, 17 pkt 11–13)
+  Elektrownia wiatrowa: ustawa szczególna (t.j. Dz.U. 2024 poz. 317) — lokalizacja wyłącznie w MPZP (art. 3), odległość od budynku
+  mieszkalnego min. 10H, chyba że plan określa inną, nie mniej niż 700 m (art. 4 ust. 1); budynek mieszkalny od wiatraka — ust. 4
 
 Nowe: Zintegrowany Plan Inwestycyjny (ZPI, art. 37ea–37eg; od 24.09.2023). Specustawa 'lex deweloper' (DU/2018/1496) wygasła 1.09.2026 (art. 59 tej ustawy w brzmieniu DU/2026/781; ELI) (KOREKTA 2026-12-16: było „Zastąpił specustawa 'lex deweloper'”)
-  ZPI: Inicjuje deweloper + gmina -> uchwala rady gminy po negocjacjach
+  ZPI: wniosek inwestora (art. 37ea ust. 1) -> zgoda rady na przystąpienie (art. 37ec ust. 1) -> negocjacje, umowa urbanistyczna
+  w formie aktu notarialnego (art. 37ed ust. 9) -> uchwala rady gminy w 2 miesiące od przedstawienia projektu (art. 37eea);
+  zgodę na przystąpienie rada może wycofać do zawarcia umowy (art. 37ec ust. 1a) — od 1.07.2026, Dz.U. 2026 poz. 781
   Zawartosc: Warunki inwestycji + zobowiązania dewelopera (infrastruktura, mieszkania)
 ```
 
 ## WZ (Warunki Zabudowy) po reformie
 ```
 WZ możliwe: na wniosek złożony od 1.09.2026 tylko w gminie z POG (art. 59 ust. 3 ustawy 2023/1688 w brzmieniu 2026/781); teren w obszarze uzupełnienia zabudowy z POG (art. 61 ust. 1 pkt 1a; wyjątki ust. 1a, 3); sprawy wszczęte przed utratą mocy studium — bez pkt 1a (art. 59 ust. 2 ustawy 2023/1688) (KOREKTA 2026-12-16: było „Tylko jesli POG danej gminy uchwala taka możliwość (strefa uzupelnienia zabudowy)”)
+WZ wnioskodawca: do 31.12.2026 — każdy, bez tytułu do terenu (art. 63 ust. 1, 4); [OD 2027-01-01: 2026/781] tylko mający prawo do
+            dysponowania nieruchomością na cele budowlane, z oświadczeniem pod rygorem odpowiedzialności karnej (art. 63 ust. 1a–1b);
+            sprawy wszczęte wcześniej — art. 63 dotychczasowy (art. 12 ustawy 2026/781)
+WZ niedopuszczalne (wymagany MPZP): handel powyżej 2000 m2 sprzedaży; OZE poza budynkiem na użytkach kl. I–III i gruntach leśnych,
+            na kl. IV ponad 150 kW lub do działalności gospodarczej, na pozostałych ponad 1000 kW (art. 14 ust. 6a)
 WZ termin:  wygasa po 5 latach od uprawomocnienia (art. 64c); obszar uzupełnienia zabudowy — art. 61 ust. 1 pkt 1a
             art. 64c nie dotyczy WZ prawomocnych przed 1.01.2026 ani wydanych w sprawach wszczętych przed 16.10.2025 (art. 62 ustawy 2023/1688 w brzmieniu DU/2025/1668) (KOREKTA 2026-12-16: brak przepisu przejściowego)
-WZ wygasniecie: Przy uchwaleniu MPZP obejmujacego teren
+WZ wygasniecie: organ stwierdza wygaśnięcie (art. 65), gdy uchwalono MPZP o ustaleniach INNYCH niż w decyzji (nie, gdy jest ostateczne
+            pozwolenie na budowę albo skuteczne zgłoszenie — ust. 2) lub gdy inny wnioskodawca uzyskał pozwolenie na budowę
 ```
 
 ## Uchwała krajobrazowa (reklamowa) — art. 37a–37e

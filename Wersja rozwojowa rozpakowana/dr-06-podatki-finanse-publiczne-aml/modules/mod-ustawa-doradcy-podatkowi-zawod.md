@@ -23,9 +23,7 @@ w isap.sejm.gov.pl przed każdym powołaniem.
 Ustawa o doradztwie podatkowym (z 5.07.1996):
   Aktualny t.j.: Dz.U. 2026 poz. 1274 ✅ [VER] RZĄD 1 2026-10-09 (ELI): najnowszy t.j. aktu
   DU/1996/475, brak nowelizacji po t.j. Poprzedni: Dz.U. 2021 poz. 2117 (wygaśnięcie aktu)
-  ⚠️ MOŻLIWY NOWSZY T.J. — ustawa była nowelizowana po 2021 r. (patrz
-  nowelizacja 2025 poniżej). Sprawdź na ELI (RZĄD 1), czy istnieje
-  nowszy tekst jednolity przed cytowaniem numeracji artykułów.
+  T.j. obejmuje nowelizację 2025 poz. 1882 (poniżej) i Dz.U. 2026 poz. 846.
 
 ⚡ NOWELIZACJA Dz.U. 2025 poz. 1882 — Ustawa z 4.12.2025 o zmianie ustawy
 o doradztwie podatkowym oraz ustawy — Prawo o postępowaniu przed sądami
@@ -35,9 +33,9 @@ administracyjnymi
   → Prezydent podpisał ustawę (artykuł KIDP, ok. 18.12.2025) — ROZSZERZA
     zakres czynności doradztwa podatkowego. Dokładny zakres rozszerzenia
     → WERYFIKUJ w ELI (RZĄD 1) (treść ustawy + uzasadnienie projektu)
-  → Zmienia RÓWNIEŻ Prawo o postępowaniu przed sądami administracyjnymi
-    (PPSA) — możliwy wpływ na zastępstwo procesowe doradców podatkowych
-    przed WSA/NSA — WERYFIKUJ zakres
+  → Zmienia RÓWNIEŻ art. 175 § 3 pkt 1 PPSA: doradca podatkowy sporządza
+    skargę kasacyjną w sprawach obowiązków z art. 2 ust. 1 pkt 1 i 3a ustawy
+    o doradztwie — także opłat, do których stosuje się OP
 
 ⭐⭐⭐ KONKRETNE SZCZEGÓŁY reformy (dodano 2026-08-12, na żądanie
 użytkownika — wypełnienie WCZEŚNIEJ jawnie oznaczonej luki "WERYFIKUJ
@@ -48,24 +46,26 @@ dokładny zakres"):
     OD 1.03.2026 doradcy PODATKOWI MOGĄ świadczyć usługi RÓWNIEŻ w
     sprawach OPŁAT, do KTÓRYCH stosuje się PRZEPISY Ordynacji
     podatkowej — KONKRETNE przykłady: OPŁATA CUKROWA (już opisana W
-    dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-akcyzowa-i-clo-UCC.md, sekcja o alkoholu/cukrze
+    dr-06-podatki-finanse-publiczne-aml/modules/mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md
     — POWIĄZANIE między modułami), opłata "OD MAŁPEK" (⭐ potoczna
     nazwa OPŁATY od małych, MINIATUROWYCH butelek alkoholu, do 300 ml)
   → ⭐ NOWA PODSTAWA świadczenia usług: MOŻLIWOŚĆ wykonywania czynności
     doradztwa PODATKOWEGO NA PODSTAWIE umowy CYWILNOPRAWNEJ (NIE
-    WYŁĄCZNIE dotychczasowej formy)
-  → ⭐ WYMÓG "TOGI" — obowiązek NOSZENIA togi PRZY określonych
-    czynnościach (⚠️ dokładny ZAKRES sytuacji wymagających togi NIE
-    w pełni zweryfikowany W tej sesji — wymaga DALSZEGO sprawdzenia)
+    WYŁĄCZNIE dotychczasowej formy); przy umowie ze zwykłym przedsiębiorcą
+    — tylko na rzecz drugiej strony tej umowy (art. 27 ust. 4)
+  → ⭐ WYMÓG "TOGI" — na ROZPRAWACH SĄDOWYCH, przeprowadzanych od 1.01.2027 (art. 38a;
+    art. 26 noweli; wzór: Dz.U. 2026 poz. 658)
   → ⭐⭐ PRZEPIS PRZEJŚCIOWY: podmioty INNE niż uprawnione do
-    zawodowego wykonywania NOWO objętych czynności (reprezentacja W
-    sprawach z ROZSZERZONEGO katalogu) MOGĄ JE nadal WYKONYWAĆ przez
+    zawodowego wykonywania NOWO objętych czynności (porady co do opłat i
+    reprezentacja W sprawach z ROZSZERZONEGO katalogu, art. 3 noweli) MOGĄ JE nadal WYKONYWAĆ przez
     OKRES nie DŁUŻSZY niż **12 MIESIĘCY** od dnia wejścia W życie
     nowelizacji — OKRES przystosowawczy DLA rynku
   → REFORMA Komisji Egzaminacyjnej: 70 CZŁONKÓW powoływanych PRZEZ
     ministra ds. finansów PUBLICZNYCH — Z WYMOGIEM co NAJMNIEJ
-    5-LETNIEGO doświadczenia W zawodzie DLA części składu, ORAZ
-    zakazem jednoczesnego ZATRUDNIENIA W administracji SKARBOWEJ
+    5-LETNIEGO doświadczenia W zawodzie DLA części składu; zakaz
+    jednoczesnego ZATRUDNIENIA W MF lub KAS dotyczy tylko nauczycieli
+    akademickich i delegatów KIDP — 22 członków to przedstawiciele ministra
+    (art. 22 ust. 3)
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO ISAP (Rząd 1,
 dosłowny tekst ustawy) i przepisy.gofin.pl/prawo.pl [z dosłownym
@@ -99,22 +99,33 @@ doradcę podatkowego
 
 3. ⚠️ KRĄG UPRAWNIONYCH DO DORADZTWA PODATKOWEGO jest SZERSZY niż tylko
    doradcy podatkowi — art. 3-4 ustawy wymieniają również: adwokatów,
-   radców prawnych, biegłych rewidentów (w określonym zakresie),
-   organizacje zawodowe. NIE zakładaj monopolu doradców podatkowych —
+   radców prawnych, biegłych rewidentów (porady i audyt funkcji podatkowej,
+   ale NIE reprezentacja przed organami i sądami — art. 3 ust. 2), firmy
+   audytorskie, spółki doradztwa z rejestru, organizacje zawodowe (tylko
+   wpisane do rejestru na 1.03.2026 i na rzecz członków). Zastrzeżone są
+   tylko porady, reprezentacja i audyt funkcji podatkowej (art. 2 ust. 1 pkt 1, 4
+   i 5 w zw. z ust. 2); księgi i deklaracje (pkt 2, 3) oraz raportowanie (pkt 3a)
+   może prowadzić każdy. Naruszenie wyłączności: grzywna do 100 000 zł (art. 81).
+   NIE zakładaj monopolu doradców podatkowych —
    WERYFIKUJ aktualny katalog podmiotów uprawnionych.
 
 4. Tajemnica doradcy podatkowego — własny reżim, analogiczny funkcjonalnie
    do tajemnicy adwokackiej/radcowskiej w zakresie doradztwa podatkowego,
-   ale z odrębnymi wyłączeniami (np. AML/GIIF, MDR — Ordynacja podatkowa
-   rozdz. dot. schematów podatkowych). WERYFIKUJ aktualny zakres.
+   ale z odrębnym wyłączeniem dla AML/GIIF (art. 37 ust. 4). Od 1.10.2026
+   przepis NIE wyłącza już tajemnicy dla MDR (schematów podatkowych) — zmiana
+   Dz.U. 2026 poz. 846 art. 6; zwolnienie od zeznań: art. 37 ust. 2.
 
-5. Odpowiedzialność dyscyplinarna: sąd dyscyplinarny KIDP. OC obowiązkowe.
-   WERYFIKUJ aktualną procedurę i wysokość sum gwarancyjnych OC w aktualnym
-   rozporządzeniu.
+5. Odpowiedzialność dyscyplinarna: Sąd Dyscyplinarny → odwołanie do Wyższego
+   Sądu Dyscyplinarnego w 14 dni (art. 73) → odwołanie do sądu apelacyjnego —
+   sądu pracy i ubezpieczeń społecznych w 14 dni, bez kasacji (art. 75); NIE do
+   WSA. OC obowiązkowe (art. 44; bez polisy zakaz wykonywania czynności, art.
+   44b). Sumy (Dz.U. 2026 poz. 239): do 31.12.2026 — 10 000 euro; od 1.01.2027 —
+   50 000, 60 000 albo 75 000 euro na zdarzenie, zależnie od formy (§ 4 i 6).
 
-6. Skreślenie z listy / zawieszenie prawa wykonywania zawodu — WERYFIKUJ
-   aktualną procedurę i tryb zaskarżenia (WSA?) w ISAP — może być objęte
-   nowelizacją PPSA (Dz.U. 2025 poz. 1882).
+6. Wpis na listę i skreślenie — decyzja administracyjna Krajowej Rady; wniosek
+   o ponowne rozpatrzenie sprawy (art. 13 ust. 3, art. 127 § 3 KPA), potem skarga
+   do WSA. Wyjątek: skreślenie po dyscyplinarnym pozbawieniu prawa wykonywania
+   zawodu (art. 13 ust. 4) — bez tego trybu.
 ```
 
 ---
@@ -145,7 +156,8 @@ Kwalifikacja: postępowanie dyscyplinarne KIDP / spór cywilny (odpowiedzialnoś
   administracyjne (wpis na listę) → możliwa kontrola WSA/NSA (sprawdź
   nowelizację PPSA 2025/1882)
   ↓
-Środek: odwołanie dyscyplinarne / skarga do WSA / pozew cywilny
+Środek: odwołanie dyscyplinarne (WSD, potem sąd apelacyjny) / wniosek o ponowne
+  rozpatrzenie i skarga do WSA (lista doradców) / pozew cywilny
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
 ```

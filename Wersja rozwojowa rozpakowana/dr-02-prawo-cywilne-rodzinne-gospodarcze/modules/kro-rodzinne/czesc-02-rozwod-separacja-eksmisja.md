@@ -147,7 +147,9 @@ T2 — WINA ROZKŁADU POŻYCIA:
   dowodowe: świadkowie, korespondencja, nagrania), koszt psychologiczny stron.
   Zaradczo: rozważ z klientem realny bilans zysk/strata orzeczenia o winie
   (skutek: art. 60 §2 KRO) vs. czas/koszt/eskalacja. SN: obowiązek wszechstronnego
-  wyjaśnienia przyczyn rozkładu niezależnie od stanowiska stron co do winy
+  wyjaśnienia przyczyn rozkładu niezależnie od stanowiska stron co do winy (ale przy uznaniu
+  pozwu i braku wspólnych małoletnich dzieci sąd może ograniczyć dowody do przesłuchania stron —
+  art. 442 KPC)
   (uchwała SN z 18.03.1968 r., III CZP 70/66 — istnienie i datę potwierdza III CZP 72/11; brzmienie sprawdź w OSNCP 1968/5/77) — nawet zgodny
   wniosek bez orzekania o winie NIE zwalnia sądu z tego obowiązku dowodowego.
 
@@ -242,7 +244,7 @@ ZNIESIENIE SEPARACJI (art. 61⁶ KRO):
     normalnego funkcjonowania)
   □ WYJĄTEK: sąd ROZSTRZYGA PRZY ZNOSZENIU o władzy rodzicielskiej nad
     wspólnym małoletnim dzieckiem — TO NIE ustaje automatycznie
-  □ Na ZGODNY wniosek małżonków, znosząc separację, sąd MOŻE orzec o
+  □ Na ZGODNY wniosek małżonków, znosząc separację, sąd ORZEKA o
     UTRZYMANIU rozdzielności majątkowej (mimo zniesienia separacji) —
     kolejny wyjątek od zasady automatycznego powrotu do stanu sprzed
     separacji
@@ -290,6 +292,8 @@ BEZPOŚREDNIO dosłowny tekst art. 567¹ KPC (sip.lex.pl, arslege.pl).
 □ Klient NIE JEST pewien, czy rozpad jest OSTATECZNY (możliwość pojednania)
 □ Klient ma powody RELIGIJNE/ŚWIATOPOGLĄDOWE przeciw rozwodowi, ale
   potrzebuje formalnego rozdzielenia majątkowego/uregulowania sytuacji
+  ⚠️ Pozew o separację nie chroni przed rozwodem: gdy drugi małżonek zażąda ROZWODU i żądanie jest
+  uzasadnione, sąd orzeka ROZWÓD (art. 61² § 1 KRO)
 □ Klient jest WYŁĄCZNIE WINNY rozkładu i obawia się, że przy rozwodzie
   drugi małżonek mógłby (choć to rzadkie) skutecznie się sprzeciwić —
   przy separacji ten dodatkowy "bufor" nie istnieje
@@ -315,9 +319,10 @@ PRZESŁANKA EKSMISJI (art. 58 §2 zd. 2, wąska/wyjątkowa):
   □ Gdy JEDEN z małżonków SWOIM RAŻĄCO NAGANNYM POSTĘPOWANIEM
     UNIEMOŻLIWIA wspólne zamieszkiwanie
 
-⭐ ZAKRES (SN, wyrok II CKN 670/2000): przepis obejmuje WSZYSTKIE
-przypadki takiego zachowania i NIE UZALEŻNIA eksmisji od TYTUŁU
-PRAWNEGO do lokalu — można eksmitować NAWET współwłaściciela mieszkania.
+⭐ ZAKRES: art. 58 § 2 KRO nie uzależnia eksmisji od TYTUŁU PRAWNEGO do
+WSPÓLNEGO mieszkania — można eksmitować także współwłaściciela, ale nie małżonka
+wyłącznie uprawnionego (III CZP 73/08, niżej). ⛔ Wyroku II CKN 670/2000, dawniej tu
+powołanego, nie ma w bazie sn.pl ani w SAOS (2026-12-24) — nie powołuj.
 
 DOWODY KLUCZOWE: Niebieska Karta, notatki policyjne, zeznania świadków
 — BEZ tego sąd zwykle uznaje sprawę za "słowo przeciwko słowu" i oddala
@@ -325,9 +330,14 @@ wniosek.
 
 DWIE ŚCIEŻKI:
   WOLNA — eksmisja W WYROKU ROZWODOWYM — trwa tyle co cały proces
-  SZYBKA — zabezpieczenie w toku sprawy LUB ustawa antyprzemocowa
+  SZYBKA — zabezpieczenie w toku sprawy LUB wniosek do sądu o zobowiązanie
+    do opuszczenia mieszkania (art. 11a ustawy o przeciwdziałaniu przemocy
+    domowej, t.j. Dz.U. 2024 poz. 1673; postępowanie nieprocesowe, także bez
+    sprawy rozwodowej; sąd orzeka w miesiąc, art. 560⁵ KPC) LUB droga policyjna
     (Policja/ŻW może wydać natychmiastowy nakaz opuszczenia + zakaz
-    zbliżania się na 14 dni, przy zagrożeniu życia/zdrowia)
+    zbliżania się na 14 dni, przy zagrożeniu życia/zdrowia; po 14 dniach
+    traci moc, chyba że sąd przedłuży go zabezpieczeniem — złóż wniosek
+    przed upływem terminu, art. 755² KPC)
 
 SKUTEK przy WSPÓŁWŁASNOŚCI lokalu: eksmisja NIE POZBAWIA wyeksmitowanego
 tytułu prawnego (nadal współwłaściciel) — dotyczy WYŁĄCZNIE fizycznego
@@ -337,9 +347,12 @@ korzystania, nie własności.
 eksmisja PO rozwodzie NIE POWINNA zastępować rozstrzygnięcia z
 ODRĘBNEGO postępowania o PODZIAŁ MAJĄTKU — inaczej grozi niespójność
 orzeczeń.
-W wyroku rozwodowym NIE MOŻNA orzec eksmisji małżonka, którego
+W wyroku rozwodowym NIE MOŻNA orzec eksmisji małżonka WYŁĄCZNIE
+uprawnionego do mieszkania: ani wyłącznego WŁAŚCICIELA, ani tego, którego
 lokatorskie spółdzielcze prawo do lokalu jest MAJĄTKIEM OSOBISTYM
-(uchwała SN z 23.07.2008, III CZP 73/08).
+(uchwała SN z 23.07.2008, III CZP 73/08) — wyjątek od zasady „bez względu
+na tytuł prawny” wyżej. Przy przemocy zostaje wniosek z art. 11a ustawy
+o przeciwdziałaniu przemocy domowej.
 
 ALTERNATYWA: na zgodny wniosek stron, sąd może zamiast eksmisji orzec o
 FIZYCZNYM PODZIALE mieszkania lub przyznaniu go jednemu małżonkowi

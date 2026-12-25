@@ -20,9 +20,13 @@ DLA KAŻDEGO PODMIOTU OZNACZONEGO ⚠️POD:
 
 KROK P1 — IDENTYFIKACJA REJESTRU:
   Podmiot prowadzący działalność:
-    → spółka (sp. z o.o., S.A., sp.k., sp.j., SKA, P.SA, sp. cyw.) → KRS
+    → spółka (sp. z o.o., S.A., sp.k., sp.j., sp.p., SKA, P.SA) → KRS
+    → spółka cywilna → NIE ma jej w KRS; przedsiębiorcami i stronami są wspólnicy:
+      sprawdź każdego w CEIDG (osoba fizyczna) albo w KRS (spółka)
     → osoba fizyczna prowadząca działalność → CEIDG
-    → fundacja / stowarzyszenie → KRS
+    → fundacja / stowarzyszenie rejestrowe → KRS
+    → fundacja rodzinna → rejestr fundacji rodzinnych (Sąd Okręgowy w Piotrkowie Trybunalskim), nie KRS
+    → stowarzyszenie zwykłe → ewidencja organu nadzorującego, nie KRS
     → osoba fizyczna (konsument / pracownik) → brak rejestru → dane z akt/umów
     → organ publiczny (urząd, sąd, prokuratura) → BIP / oficjalna strona
 
@@ -44,8 +48,9 @@ KROK P2 — WERYFIKACJA ONLINE:
                       danego typu sprawy (cywilny/pracy/gospodarczy/
                       karny/rodzinny), oraz że to faktycznie sąd
                       WŁAŚCIWY MIEJSCOWO i RZECZOWO dla sprawy (nie tylko
-                      że istnieje) — błędny wydział lub sąd niewłaściwy
-                      to wada formalna pisma, nie tylko błąd adresowy.
+                      że istnieje) — sąd niewłaściwy
+                      przekaże sprawę właściwemu (art. 200 § 1⁴ KPC),
+                      co wydłuża postępowanie.
          Dla prokuratury: https://www.gov.pl/web/pk — analogicznie
                       (jednostka właściwa + adres).
 
@@ -60,7 +65,7 @@ KROK P4 — UPRASZCZANIE NAGŁÓWKA (po potwierdzeniu):
   Reguła: w nagłówku pisma i miejscach oznaczenia stron stosuj WYŁĄCZNIE:
     → pełna firma (nazwa rejestrowa) z rejestru
     → forma prawna zgodna z rejestrem (nie skróty nieformalne)
-    → NIP (zawsze) + KRS (dla spółek) + REGON (gdy wymagany)
+    → osoba fizyczna: PESEL lub NIP; podmiot z KRS: numer KRS (art. 126 § 2 pkt 2–3 KPC), pomocniczo NIP + REGON (gdy wymagany)
     → aktualny adres siedziby z rejestru (nie adres kancelarii)
   Reguła upraszczania: jeśli pełna nazwa jest długa, stosuj skrót TYLKO
     gdy jest zarejestrowany (np. "[SPÓŁKA-B] sp. z o.o." tylko gdy taki skrót

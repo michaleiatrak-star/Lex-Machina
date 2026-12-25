@@ -26,14 +26,17 @@ web_search: "treści pornograficzne art 202 KK definicja orzecznictwo SN 2024 20
 ```
 Weryfikacja online: KK art. 256–257 (Dz.U. 2026 poz. 1342 t.j.)
 Status: BRAK legalnej definicji "mowy nienawiści" w polskim prawie karnym
-Przepisy KK: art. 256 (publiczne propagowanie totalitaryzmu, nawoływanie do
-  nienawiści z powodów rasowych, etnicznych, religijnych), art. 257 (publiczne
-  znieważanie grupy z tych powodów)
+Przepisy KK: art. 256 § 1 (publiczne propagowanie ustroju totalitarnego lub nawoływanie do nienawiści
+  na tle różnic narodowościowych, etnicznych, rasowych, wyznaniowych albo ze względu na bezwyznaniowość),
+  § 1a (propagowanie ideologii), § 2 (m.in. wytwarzanie, posiadanie, przesyłanie treści lub symboli
+  w celu rozpowszechniania); art. 257 (publiczne znieważenie grupy ALBO poszczególnej osoby z tych powodów,
+  także naruszenie nietykalności); art. 119 (przemoc lub groźba z tych powodów, a także z powodu
+  przynależności politycznej)
 ⚠️ Ustawa z 6.03.2025 r. rozszerzająca art. 53, 119, 256 i 257 KK o niepełnosprawność, wiek,
   płeć i orientację seksualną NIE weszła w życie — wyrok TK z 30.09.2025 r., Kp 3/25
   (niezgodność z Konstytucją)
-Reguła: Wymagane jest "publiczne" głoszenie + skutek nawołujący/propagujący;
-nie każda wypowiedź obraźliwa wypełnia znamiona.
+Reguła: Znamieniem art. 256 § 1 i 1a jest publiczne propagowanie lub nawoływanie; skutek (np. wywołanie
+nienawiści) nie jest wymagany. Nie każda wypowiedź obraźliwa wypełnia znamiona.
 ```
 
 ### BAS-114 — Mobbing a prawo karne
@@ -42,11 +45,12 @@ Weryfikacja: KK + KP (weryfikuj aktualne brzmienia w ELI (RZĄD 1))
 Status: Mobbing SENSU STRICTO nie jest przestępstwem KK — odpowiedzialność wyłącznie
 pracownicza (KP art. 94³) i cywilna (KC).
 Ale mobbingowe zachowania mogą JEDNOCZEŚNIE wyczerpywać znamiona:
-  → art. 190 KK (groźba karalna)
-  → art. 191 KK (zmuszanie)
-  → art. 216 KK (zniewaga)
-  → art. 217 KK (naruszenie nietykalności cielesnej)
-  → art. 218 KK (złośliwe naruszanie praw pracownika)
+  → art. 190 KK (groźba karalna; ściganie na wniosek pokrzywdzonego)
+  → art. 190a KK (uporczywe nękanie; ściganie § 1 i 2 na wniosek pokrzywdzonego)
+  → art. 191 KK (zmuszanie; ściganie § 1 i 1a na wniosek pokrzywdzonego)
+  → art. 216 KK (zniewaga; ściganie z oskarżenia prywatnego)
+  → art. 217 KK (naruszenie nietykalności cielesnej; ściganie z oskarżenia prywatnego)
+  → art. 218 § 1a KK (złośliwe lub uporczywe naruszanie praw pracownika)
 Reguła: Jeden czyn mobbingowy może prowadzić do odpowiedzialności zarówno
 z KP jak i z KK — zbieg odpowiedzialności dopuszczalny.
 ```
@@ -56,11 +60,13 @@ z KP jak i z KK — zbieg odpowiedzialności dopuszczalny.
 Weryfikacja online: KK art. 115 §22 (Dz.U. 2026 poz. 1342 t.j.) + Palermo Protocol
 Definicja ustawowa (art. 115 §22 KK — weryfikuj!):
   Werbowanie, transport, dostarczanie, przekazywanie, przechowywanie lub
-  przyjmowanie osoby z zastosowaniem: przemocy, groźby, podstępu, nadużycia
-  stosunku zależności, wprowadzenia w błąd, wyzysku bezradności — w celu
+  przyjmowanie osoby z zastosowaniem: przemocy lub groźby bezprawnej, uprowadzenia, podstępu,
+  wprowadzenia w błąd albo wyzyskania błędu, nadużycia stosunku zależności, wykorzystania krytycznego
+  położenia lub stanu bezradności, udzielenia albo przyjęcia korzyści — w celu
   wykorzystania, nawet za zgodą ofiary.
+  ⚠️ MAŁOLETNI: czyn stanowi handel ludźmi nawet bez użycia tych metod lub środków.
 Kara: 3 lata – 20 lat (art. 189a § 1 KK); przygotowanie: 3 miesiące – 5 lat (§ 2)
-Reguła: Zgoda ofiary jest IRRELEWANTNA gdy zastosowano środki z art. 115 §22 KK.
+Reguła: Zgoda ofiary jest IRRELEWANTNA gdy zastosowano środki z art. 115 §22 KK, a przy małoletnim zawsze.
 ```
 
 ---
@@ -99,7 +105,7 @@ MULTIRECYDYWA (art. 64 §2 KK):
   Skutek: kara poz. wolności od DOLNEJ granicy zwiększonej o połowę do GÓRNEJ granicy
   zwiększonej o połowę (§3: podwyższenie górnej granicy nie dotyczy zbrodni)
   Multirecydywa WYKLUCZA: warunkowe umorzenie postępowania (art. 66 §1 KK)
-  Warunkowe zwolnienie: po odbyciu ¾ kary (nie po ½)
+  Warunkowe zwolnienie (art. 78 § 2 KK): po ¾ kary; przy recydywie z art. 64 § 1 — po ⅔ (nie po ½)
 
 BRAK RECYDYWY OGÓLNEJ: polskie KK nie zna "recydywy ogólnej" — tylko szczególna
 Obowiązek wskazania w wyroku: gdy zachodzą przesłanki art. 64 — musi znaleźć
@@ -118,7 +124,7 @@ Weryfikacja: KK art. 66–68 (Dz.U. 2026 poz. 1342 t.j.)
 DEFINICJA (art. 66 §1 KK):
   Sąd może warunkowo umorzyć postępowanie karne, jeżeli ŁĄCZNIE:
   1. WINA nie jest znaczna
-  2. SPOŁECZNA SZKODLIWOŚĆ czynu nie jest znaczna (> znikoma, < rażąca)
+  2. SPOŁECZNA SZKODLIWOŚĆ czynu nie jest znaczna (więcej niż znikoma)
   3. Okoliczności popełnienia czynu nie BUDZĄ WĄTPLIWOŚCI
   4. Sprawca NIE BYŁ KARANY za przestępstwo umyślne
   5. PROGNOZA kryminologiczna pozytywna (postawa, właściwości, sposób życia)
@@ -132,14 +138,17 @@ STOPIEŃ SZKODLIWOŚCI SPOŁECZNEJ:
   waga naruszonych obowiązków, postać zamiaru, motywacja, rodzaj reguł ostrożności
 
 SKUTKI WARUNKOWEGO UMORZENIA:
-  → Brak wpisu do Krajowego Rejestru Karnego jako skazanie
+  → Nie jest skazaniem, ale dane TRAFIAJĄ do Krajowego Rejestru Karnego (art. 1 ust. 2 pkt 2 ustawy o KRK,
+    Dz.U. 2024 poz. 276); usuwa się je po upływie terminu z art. 68 § 4 KK (art. 14 ust. 1a)
   → Sąd stwierdza winę, ale nie wymierza kary
   → Okres próby: 1–3 lata (art. 67 §1 KK)
   → Sąd NAKŁADA obowiązek naprawienia szkody albo nawiązkę; może orzec zakaz prowadzenia
     pojazdów do 2 lat, świadczenie pieniężne, obowiązki z art. 72 § 1 KK (art. 67 § 3)
   → Podjęcie postępowania: OBLIGATORYJNIE przy skazaniu za przestępstwo umyślne popełnione
     w okresie próby (art. 68 § 1); fakultatywnie: gdy sprawca rażąco narusza porządek prawny
-    w okresie próby lub uchyla się od nałożonych obowiązków (art. 68 KK)
+    w okresie próby lub uchyla się od nałożonych obowiązków (art. 68 § 2 KK); gdy zdarzy się to po
+    pisemnym upomnieniu kuratora — OBLIGATORYJNIE, chyba że przemawiają przeciw temu szczególne
+    względy (§ 2a). Podjęcie najpóźniej 6 miesięcy od zakończenia okresu próby (§ 4)
 
 PUŁAPKA PROCESOWA: brak wątpliwości co do okoliczności czynu wymaga
 często od oskarżonego przyznania się. Sąd może odmówić, gdy okoliczności

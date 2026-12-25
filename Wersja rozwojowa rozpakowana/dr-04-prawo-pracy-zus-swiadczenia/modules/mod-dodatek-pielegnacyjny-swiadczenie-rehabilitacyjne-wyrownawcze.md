@@ -1,7 +1,7 @@
 # mod-dodatek-pielegnacyjny-swiadczenie-rehabilitacyjne-wyrownawcze
 
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
-**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci)).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, a jako brzmienie przyszłe t.j. drukuje [OD 2027-01-01: 2026/26] art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-12-18; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -36,7 +36,7 @@ konkretnej osoby:
   sprawdź tam szczegóły kwotowe)
 □ DOFINANSOWANIE do ZAOPATRZENIA w PRZEDMIOTY ORTOPEDYCZNE/środki
   pomocnicze (NFZ + PFRON) — inny mechanizm, sprzętowy nie pieniężny
-□ DODATEK PIELĘGNACYJNY (ZUS) — patrz sekcja 2 — MOŻLIWE pomylenie
+□ DODATEK PIELĘGNACYJNY (ZUS) — patrz sekcja 1 — MOŻLIWE pomylenie
   nazw ("pielęgnacyjny"/"rehabilitacyjny" bywają mylone potocznie)
 ```
 
@@ -47,7 +47,7 @@ istnienie nieznanego świadczenia.
 
 ---
 
-## 1. ⭐⭐ DODATEK PIELĘGNACYJNY (art. 75-76 ustawy emerytalnej, ZUS) — dodane 2026-07-20
+## 1. ⭐⭐ DODATEK PIELĘGNACYJNY (art. 75 ustawy emerytalnej, ZUS) — dodane 2026-07-20
 
 > Odpowiedź na pytanie użytkownika — dotąd CAŁKOWITA luka, mimo
 > istnienia od dawna w systemie emerytalno-rentowym.
@@ -56,7 +56,7 @@ istnienie nieznanego świadczenia.
 
 ```
 ⭐ DODATEK pielęgnacyjny (ZUS/KRUS) i ZASIŁEK pielęgnacyjny (gmina/OPS,
-patrz sekcja 4) to DWIE RÓŻNE instytucje o PODOBNEJ nazwie:
+patrz sekcja 2) to DWIE RÓŻNE instytucje o PODOBNEJ nazwie:
   □ DODATEK — dla osób UPRAWNIONYCH DO EMERYTURY LUB RENTY (z FUS lub
     KRUS) — wypłaca ZUS/KRUS WRAZ z tym świadczeniem
   □ ZASIŁEK — dla osób z ORZECZENIEM o niepełnosprawności/niezdolności
@@ -80,12 +80,12 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
 □ AUTOMATYCZNIE, BEZ WNIOSKU — osoby, które UKOŃCZYŁY 75 LAT — ZUS
   przyznaje "z urzędu" i przelewa WRAZ z emeryturą/rentą
 □ PRZED 75. rokiem życia — WYMAGANY WNIOSEK, przyznawany gdy LEKARZ
-  ORZECZNIK ZUS (komisja lekarska) stwierdzi w orzeczeniu:
+  ORZECZNIK ZUS (po sprzeciwie do 2026-12-31 komisja lekarska) stwierdzi w orzeczeniu:
   CAŁKOWITĄ niezdolność DO PRACY ORAZ do SAMODZIELNEJ EGZYSTENCJI
   (łącznie — obie przesłanki)
 □ DOKUMENTACJA: zaświadczenie o stanie zdrowia na druku OL-9,
-  wypełnione przez lekarza prowadzącego NIE PÓŹNIEJ niż na MIESIĄC
-  przed złożeniem wniosku
+  wystawione przez lekarza prowadzącego NIE WCZEŚNIEJ niż MIESIĄC
+  przed złożeniem wniosku (formularz EDP)
 □ TA SAMA zasada dla świadczeń z KRUS (rolnicy)
 ```
 
@@ -95,16 +95,20 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
 □ KWOTA (stan orientacyjny 2024-2026, ⚠️ zweryfikuj aktualną —
   podlega corocznej waloryzacji od 1 marca): ok. 330-366 zł miesięcznie
 □ WYŁĄCZENIE: dodatek NIE PRZYSŁUGUJE, jeśli emeryt/rencista przebywa
-  w zakładzie OPIEKUŃCZO-LECZNICZYM lub PIELĘGNACYJNO-OPIEKUŃCZYM
-  DŁUŻEJ niż określony czas (⚠️ dokładny okres niepotwierdzony w pełni
-  w tej sesji — zweryfikuj)
+  w zakładzie OPIEKUŃCZO-LECZNICZYM lub PIELĘGNACYJNO-OPIEKUŃCZYM,
+  chyba że przebywa POZA placówką dłużej niż 2 tygodnie w miesiącu
+  (art. 75 ust. 4)
 □ ⭐ WYŁĄCZENIE dla RENTY SOCJALNEJ: osoby pobierające RENTĘ SOCJALNĄ
-  (finansowaną z BUDŻETU PAŃSTWA, nie z FUS) NIE MOGĄ otrzymać dodatku
-  pielęgnacyjnego z ZUS — przysługuje im WYŁĄCZNIE zasiłek
-  pielęgnacyjny z gminy/OPS
+  (finansowaną z BUDŻETU PAŃSTWA, nie z FUS) NIE MOGĄ z jej tytułu otrzymać dodatku
+  pielęgnacyjnego z ZUS (chyba że mają też prawo do renty rodzinnej z FUS — art. 75 ust. 1 ustawy o FUS) — przysługuje im zasiłek pielęgnacyjny
+  z gminy, a przy niezdolności do samodzielnej egzystencji także DODATEK
+  DOPEŁNIAJĄCY z ZUS (art. 6a ustawy o rencie socjalnej, t.j. 2026/377)
 □ ODWOŁANIE od niekorzystnego orzeczenia lekarza orzecznika: SPRZECIW
-  do komisji lekarskiej ZUS, następnie ODWOŁANIE do SĄDU (wydział
-  pracy i ubezpieczeń społecznych)
+  w 14 dni od doręczenia — do 2026-12-31 do komisji lekarskiej ZUS
+  (art. 14 ust. 2a FUS), od 2027-01-01 do ZUS, sprawę rozpatruje
+  ponownie inny lekarz orzecznik (art. 85f SUS; dotyczy też spraw
+  w toku — art. 38 ust. 1 ustawy 2026/26); następnie ODWOŁANIE do
+  SĄDU (wydział pracy i ubezpieczeń społecznych)
 ```
 
 ---
@@ -121,19 +125,17 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
 □ UPRAWNIENI (katalog z art. 16):
   1) Dziecko NIEPEŁNOSPRAWNE (orzeczenie o niepełnosprawności)
   2) Osoba niepełnosprawna POWYŻEJ 16. roku życia — legitymująca się
-     orzeczeniem o ZNACZNYM stopniu niepełnosprawności ALBO
-     orzeczeniem o niepełnosprawności ŁĄCZNIE ze wskazaniami:
-     konieczności STAŁEJ/DŁUGOTRWAŁEJ opieki + konieczności STAŁEGO
-     WSPÓŁUDZIAŁU opiekuna w LECZENIU/REHABILITACJI/EDUKACJI
+     orzeczeniem o ZNACZNYM stopniu niepełnosprawności
   3) Osoba, która UKOŃCZYŁA 75 LAT
-  4) Osoba ze ZNACZNYM stopniem niepełnosprawności, gdy
-     NIEPEŁNOSPRAWNOŚĆ powstała DO UKOŃCZENIA 21. roku życia (przy
-     UMIARKOWANYM stopniu, z tym samym warunkiem wieku powstania)
-□ PODWYŻSZENIE przy opiece nad WIĘCEJ niż jedną osobą — analogicznie
-  do mechanizmu przy świadczeniu pielęgnacyjnym (patrz `mod-ustawa-
-  swiadczenia-rodzinne.md`)
-□ WYŁĄCZENIE: NIE PRZYSŁUGUJE, jeśli osobie za granicą przysługują
-  świadczenia NA POKRYCIE wydatków związanych z PIELĘGNACJĄ — chyba
+  4) Osoba powyżej 16. roku życia z UMIARKOWANYM stopniem
+     niepełnosprawności, jeżeli niepełnosprawność powstała DO UKOŃCZENIA
+     21. roku życia (przy stopniu znacznym wiek powstania bez znaczenia)
+□ BEZ podwyższenia przy opiece nad kilkoma osobami — zasiłek przysługuje
+  każdej uprawnionej osobie z osobna
+□ WYŁĄCZENIE: umieszczenie w instytucji zapewniającej całodobowe
+  utrzymanie (ust. 5) oraz dodatek pielęgnacyjny (ust. 6)
+□ WYŁĄCZENIE: NIE PRZYSŁUGUJE, jeśli CZŁONKOM RODZINY przysługują za granicą
+  świadczenia NA POKRYCIE wydatków związanych z PIELĘGNACJĄ tej osoby (ust. 5a) — chyba
   że przepisy o KOORDYNACJI systemów zabezpieczenia społecznego lub
   dwustronne umowy stanowią inaczej
 □ PROCEDURA: wniosek do OPS z dołączoną KOPIĄ orzeczenia o
@@ -160,13 +162,17 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
   pracy, MAKSYMALNIE 12 MIESIĘCY (⚠️ zweryfikuj aktualny limit na
   ISAP — bywał przedmiotem zmian)
 □ WYSOKOŚĆ: procent PODSTAWY WYMIARU (analogicznej do zasiłku
-  chorobowego) — ⚠️ dokładne stawki procentowe wg okresu
-  niepotwierdzone w pełni w tej sesji, zweryfikuj na zus.pl
+  chorobowego): 90% przez pierwsze 3 miesiące, 75% za dalszy okres,
+  100% w ciąży (art. 19 ust. 1); z ubezpieczenia WYPADKOWEGO zawsze 100%
+  (art. 9 ust. 1 ustawy wypadkowej, t.j. Dz.U. 2025 poz. 1644)
+□ NIE PRZYSŁUGUJE m.in. uprawnionym do emerytury, renty z tytułu
+  niezdolności do pracy, zasiłku dla bezrobotnych, świadczenia
+  przedemerytalnego i urlopu dla poratowania zdrowia (art. 18 ust. 7)
 □ ORZEKA: lekarz ORZECZNIK ZUS, na podstawie WNIOSKU złożonego
-  NAJPÓŹNIEJ na 30 DNI przed zakończeniem okresu zasiłkowego
-  (formularz OL-6)
-□ ODWOŁANIE: analogicznie do dodatku pielęgnacyjnego — sprzeciw do
-  komisji lekarskiej ZUS, następnie sąd pracy i ubezpieczeń społecznych
+  co najmniej 6 TYGODNI przed zakończeniem okresu zasiłkowego
+  (formularz ZNp-7 z zaświadczeniem OL-9)
+□ ODWOŁANIE: analogicznie do dodatku pielęgnacyjnego — sprzeciw
+  w 14 dni (komisja lekarska tylko do 2026-12-31), następnie sąd pracy i ubezpieczeń społecznych
 ```
 
 ---
@@ -184,13 +190,12 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
   emerytura dla opiekuna dziecka niepełnosprawnego — instytucja
   HISTORYCZNA, dotycząca głównie osób, które nabyły uprawnienia PRZED
   zmianami systemu emerytalnego)
-□ ISTOTA: WYRÓWNANIE różnicy między świadczeniem WCZEŚNIEJSZYM a
-  poziomem, jaki przysługiwałby WG innych zasad — mechanizm
-  KOMPENSACYJNY
-□ ⚠️ Dokładne warunki, wysokość i krąg uprawnionych NIE zostały w
-  pełni zweryfikowane w tej sesji — PUNKT STARTOWY, temat NISZOWY
-  (dotyczy zamkniętej, historycznej grupy uprawnionych), wymaga
-  pogłębienia przy KONKRETNEJ sprawie
+□ ISTOTA: dopłata do kwoty ŚWIADCZENIA PIELĘGNACYJNEGO (różnica między
+  nim a pobieraną emeryturą/rentą brutto, bez dodatku pielęgnacyjnego)
+□ WARUNKI (ustawa z 29.10.2021, Dz.U. 2021 poz. 2314, art. 2–3):
+  wcześniejsza emerytura na podstawie rozporządzenia z 15.05.1989,
+  niższa od świadczenia pielęgnacyjnego, i DALSZE sprawowanie opieki nad
+  tym dzieckiem; wniosek do ZUS lub organu wypłacającego emeryturę
 ```
 
 ### Wariant 2 — dla działaczy opozycji antykomunistycznej (NIEZWIĄZANE z niepełnosprawnością)
@@ -198,8 +203,8 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
 ```
 □ UPRAWNIENI: osoby posiadające STATUS działacza OPOZYCJI
   ANTYKOMUNISTYCZNEJ lub osoby REPRESJONOWANE z powodów politycznych
-  (odrębna ustawa, ⚠️ dokładny tytuł i numer Dz.U. niepotwierdzony w
-  tej sesji)
+  (ustawa z 20.03.2015 o działaczach opozycji antykomunistycznej oraz
+  osobach represjonowanych, t.j. Dz.U. 2026 poz. 1053, art. 10a–10g)
 □ ISTOTA: dopłata WYRÓWNUJĄCA emeryturę/rentę do OKREŚLONEGO minimum,
   dla tej konkretnej, HISTORYCZNIE zdefiniowanej grupy uprawnionych
 □ ⚠️ TEN wariant NIE DOTYCZY niepełnosprawności jako takiej — odnotowany
@@ -217,7 +222,7 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
 Świadczenie wspierające (WZON, system punktowy) | mod-ustawa-swiadczenie-wspierajace-WZON.md (DR-04)
 Świadczenie pielęgnacyjne (dla opiekuna, reforma 2024) | mod-ustawa-swiadczenia-rodzinne.md (DR-04)
 Świadczenie uzupełniające (500+ dla niepełnosprawnych) | mod-ustawa-rehabilitacja-PFRON.md ANEKS (DR-04)
-Renta socjalna | mod-ustawa-swiadczenie-wspierajace-WZON.md (DR-04) — sprawdź głębokość, ⚠️ możliwy punkt do pogłębienia w przyszłości
+Renta socjalna i dodatek dopełniający | mod-ustawa-renta-socjalna.md (DR-04)
 Dofinansowanie PFRON (turnus rehabilitacyjny, sprzęt, likwidacja barier) | mod-ustawa-rehabilitacja-PFRON.md (DR-04)
 Wypożyczalnia PFRON (aktualna sytuacja likwidacyjna) | mod-ustawa-rehabilitacja-PFRON.md ANEKS (DR-04)
 Ustawa "za życiem" (4000 zł jednorazowo) | mod-ustawa-swiadczenia-rodzinne.md (DR-04)
@@ -242,7 +247,7 @@ Karta parkingowa dla niepełnosprawnych | mod-UDP-strefy-platnego-parkowania.md 
 □ Czy klient mówiąc o "dodatku rehabilitacyjnym" ma na myśli
   ŚWIADCZENIE REHABILITACYJNE (po zasiłku chorobowym) czy coś innego —
   DOPYTAJ o kontekst (czy był na zwolnieniu chorobowym, ile dni)
-□ Czy klient pobiera RENTĘ SOCJALNĄ — jeśli tak, NIE przysługuje mu
+□ Czy klient pobiera RENTĘ SOCJALNĄ — jeśli tak i nie ma prawa do renty rodzinnej z FUS, NIE przysługuje mu
   dodatek pielęgnacyjny z ZUS, tylko zasiłek pielęgnacyjny z gminy
 □ Czy sprawa dotyczy "świadczenia wyrównawczego" — USTAL, KTÓRY z
   DWÓCH niezwiązanych ze sobą wariantów ma zastosowanie (opiekun

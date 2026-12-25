@@ -21,7 +21,8 @@ na iso.org lub PKN (pkn.pl). Powiązane akty prawne weryfikuj w ELI (RZĄD 1).
   antykorupcyjna, konflikt interesów, układ zgodny z ISO 37301
 - Ustawa o ochronie sygnalistów — Dz.U. 2024 poz. 928 ze zm.
   [WYMAGA WERYFIKACJI RZĄD 1: isap.sejm.gov.pl — kanał zgłoszeń jako element ABMS]
-- Kodeks karny — art. 228–231 (łapownictwo, płatna protekcja, nadużycie funkcji)
+- Kodeks karny — art. 228–231 (łapownictwo, płatna protekcja, nadużycie funkcji) oraz art. 296a
+  (łapownictwo gospodarcze: sektor prywatny, czynne i bierne)
   t.j. Dz.U. 2026 poz. 1342
 - Ustawa o odpowiedzialności podmiotów zbiorowych — t.j. Dz.U. 2024 poz. 1822
 - Ustawa o ograniczeniu prowadzenia działalności gospodarczej przez osoby
@@ -43,7 +44,7 @@ Dla norm ISO: sprawdź aktualną wersję i datę publikacji na iso.org lub pkn.p
 - Ocena ryzyka łapówkarstwa (bribery risk assessment) w organizacji
 - Due diligence kontrahentów i partnerów biznesowych (third-party due diligence)
 - Polityki, procedury i kontrole antykorupcyjne
-- Anonimowy kanał zgłoszeń naruszeń (whistleblowing) — element ABMS + ustawa o sygnalistach
+- Poufny kanał zgłoszeń naruszeń (whistleblowing; przyjmowanie zgłoszeń anonimowych fakultatywne, art. 7 ustawy o sygnalistach; w instytucji obowiązanej AML procedura anonimowa jest OBOWIĄZKOWA, art. 53 ustawy AML, Dz.U. 2025 poz. 644) — element ABMS + ustawa o sygnalistach
 - Dochodzenia wewnętrzne (internal investigations) w przypadku podejrzenia korupcji
 - Obrona w postępowaniu karnym lub regulacyjnym — ABMS jako evidence of compliance
 - Wymagania przetargowe / inwestorskie dotyczące certyfikacji ISO 37001
@@ -57,7 +58,8 @@ Dla norm ISO: sprawdź aktualną wersję i datę publikacji na iso.org lub pkn.p
 2. Jaki jest sektor i wielkość organizacji? Czy działa transgranicznie (ryzyka międzynarodowe)?
 3. Czy organizacja jest już certyfikowana ISO 37001 lub ISO 37301?
 4. Czy posiada dział compliance / CCO / Anti-Bribery Compliance Officer?
-5. Czy istnieje lub jest wymagany kanał zgłoszeń (ustawa o sygnalistach ≥ 50 pracowników)?
+5. Czy istnieje lub jest wymagany kanał zgłoszeń (ustawa o sygnalistach, art. 23: ≥ 50 osób wykonujących pracę
+   zarobkową na 1 stycznia lub 1 lipca, nie tylko pracowników; bez progu m.in. w usługach finansowych i AML)?
 6. Czy toczy się lub grozi postępowanie karne / regulacyjne za korupcję?
 7. Czy kontrahent lub partner wymaga certyfikacji ISO 37001 (PZP, przetarg, umowa)?
 8. Czy ABMS jest certifikowany przez jednostkę akredytowaną przez PCA?
@@ -104,7 +106,7 @@ Due diligence kontrahentów i partnerów biznesowych
 Kontrole finansowe (przegląd transakcji, limity zatwierdzeń)
 Prezenty, gościnność, darowizny, sponsoring — polityki i rejestry
 Konflikty interesów — deklaracje i zarządzanie
-Kanał zgłoszeń (whistleblowing) — anonimowy, chroniony
+Kanał zgłoszeń (whistleblowing) — poufny, chroniony (anonimowość opcjonalna, poza instytucjami obowiązanymi AML)
 Dochodzenia wewnętrzne — procedura i niezależność
 Działania naprawcze i korygujące
 ```
@@ -139,7 +141,8 @@ Zgłoszenie (kanał whistleblowing / bezpośrednie) →
 → Decyzja o wszczęciu dochodzenia wewnętrznego →
 → Dochodzenie (niezależne, poufne, udokumentowane) →
 → Raport do zarządu i rady nadzorczej →
-→ [jeśli uzasadnione] Dobrowolne zawiadomienie prokuratury →
+→ [RÓWNOLEGLE, nie na końcu] Decyzja o zawiadomieniu organów ścigania: niekaralność wręczającego (art. 229 § 6,
+   art. 230a § 3, art. 296a § 5 KK) działa tylko, gdy zawiadomi i ujawni wszystkie istotne okoliczności, ZANIM organ dowiedział się o czynie →
 → Działania dyscyplinarne / naprawcze →
 → Aktualizacja oceny ryzyka i kontroli
 ```
@@ -148,7 +151,8 @@ Zgłoszenie (kanał whistleblowing / bezpośrednie) →
 ```
 Zarzuty → ABMS jako dowód należytej staranności (due diligence defence) →
 → Wykazanie: polityka + szkolenia + kontrole + dochodzenie →
-→ Ocena odpowiedzialności podmiotów zbiorowych →
+→ Ocena odpowiedzialności podmiotów zbiorowych: przesłanki to prawomocne orzeczenie wobec osoby fizycznej (art. 4 UOPZ)
+   oraz brak należytej staranności w wyborze lub nadzorze albo wadliwa organizacja (art. 5 UOPZ) — tu działa ABMS →
 → Obrona / negocjacja porozumienia (jeśli prawo krajowe dopuszcza)
 ```
 
@@ -171,7 +175,7 @@ Sprawdź:
 | Ocena ryzyka przeprowadzona | Raport bribery risk assessment | Wewnętrzny / zewnętrzny | Wysoka | Niepokrycie sektorów wysokiego ryzyka | Luka w defensie |
 | Due diligence kontrahentów | Raporty DD, rejestry weryfikacji | Dział compliance | Średnia | Brak DD dla starszych kontrahentów | Ryzyko retroaktywne |
 | Szkolenia przeprowadzone | Rejestry szkoleń + testy | HR / Compliance | Wysoka | Brak szkolenia zarządu | Luka tone-from-top |
-| Kanał zgłoszeń funkcjonuje | Procedura + rejestr zgłoszeń | Compliance | Wysoka | Brak anonimowości | Naruszenie ustawy sygnaliści |
+| Kanał zgłoszeń funkcjonuje | Procedura + rejestr zgłoszeń | Compliance | Wysoka | Brak poufności tożsamości sygnalisty | Naruszenie art. 8 ustawy o sygnalistach |
 | Certyfikat ISO 37001 | Certyfikat + raporty nadzorcze | Jednostka certyfikująca | Wysoka | Certyfikat wygasły | Brak obrony |
 
 ## 8. Typowe zarzuty i kontrargumenty

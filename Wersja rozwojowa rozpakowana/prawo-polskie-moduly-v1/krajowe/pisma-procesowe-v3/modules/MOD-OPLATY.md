@@ -12,7 +12,7 @@ view prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md
 ```
 
 ⛔ **Pytanie o zwolnienie poprzedza pytanie o kwotę.** Trzy niezależne warstwy:
-podmiotowa z mocy ustawy (art. 96 ust. 1 KSCU — 18 kategorii), przedmiotowa
+podmiotowa z mocy ustawy (art. 96 ust. 1 KSCU — pkt 1–18 oraz 7a i 9a), przedmiotowa
 (art. 95 — „nie pobiera się opłat od…", niezależnie od tego, kto wnosi),
 na wniosek (art. 100–103). Czwarte pytanie: czy opłata **wróci** (art. 79 — OP-2a).
 
@@ -55,7 +55,7 @@ niesie dwa brzmienia art. 13 ust. 2 obok siebie — odczyt bez odnośników daje
 wygasłe 200 000 zł.
 
 ⛔ **Przed art. 13 sprawdź przepis szczególny:** art. 13a (czynności bankowe,
-konsument, WPS ponad 20 000 zł — 1000 zł), 13b (roszczenia z art. 36 u.p.z.p.,
+konsument lub osoba fizyczna prowadząca gospodarstwo rodzinne, WPS ponad 20 000 zł — 1000 zł), 13b (roszczenia z art. 36 u.p.z.p.,
 WPS ponad 20 000 zł — 1000 zł), 13c (niezgodność
 KW / pozbawienie wykonalności / zwolnienie od egzekucji przy WPS ponad 40 000 zł
 — 2000 zł), 13d (postępowanie grupowe — połowa, 100 zł–200 000 zł), 13f (skarga
@@ -87,7 +87,7 @@ konsumenckiego.
 | wniosek o zabezpieczenie (udzielenie, zmiana, uchylenie) | 100 zł | **art. 68 pkt 1 KSCU** |
 | wniosek o zabezpieczenie roszczenia **pieniężnego przed** pismem wszczynającym | 1/4 opłaty od pozwu | art. 69 ust. 1 KSCU |
 | wniosek o wyjawienie majątku / wykonanie zastępcze / ukaranie grzywną dłużnika | 200 zł | art. 70 KSCU |
-| wniosek o klauzulę wykonalności (tytuł pozasądowy, małżonek, następca, wspólnik) | **50 zł** | art. 71 pkt 1–6 KSCU |
+| wniosek o klauzulę wykonalności (tytuł pozasądowy, małżonek, następca, wspólnik) | **50 zł** | art. 71 pkt 1–4 KSCU |
 | odpis / wypis / wyciąg / zaświadczenie z akt | **20 zł za każde rozpoczęte 10 stron** | art. 77 ust. 1 KSCU |
 | pierwszy wniosek strony wszczynającej o odpis orzeczenia kończącego z klauzulą | bez opłaty | art. 77a KSCU |
 | opłata podstawowa (brak stałej, stosunkowej, tymczasowej) | **30 zł**, minimalna opłata od pisma | art. 14 ust. 1 i 3 KSCU |
@@ -97,6 +97,7 @@ konsumenckiego.
 | separacja na zgodne żądanie / zniesienie separacji | 100 zł | art. 37 pkt 3 i 4 KSCU |
 | podział majątku wspólnego (ze zgodnym projektem) | 1000 zł (300 zł) | art. 38 ust. 1 i 2 KSCU |
 | pozew pracownika | brak — zwolnienie ustawowe | art. 96 ust. 1 pkt 4 KSCU |
+| odwołanie od decyzji w sprawie interpretacji indywidualnej PIP (art. 14b ust. 8 ustawy o PIP), apelacja i skarga o stwierdzenie niezgodności z prawem prawomocnego orzeczenia w takiej sprawie | **200 zł** (od 8.07.2026) | art. 36a KSCU |
 | **apelacja** w sprawie pracowniczej przy WPS ponad 50 000 zł | wg art. 13 od **nadwyżki** ponad 50 000 zł | art. 35 ust. 1 zd. 2 KSCU |
 | pracodawca — apelacja, zażalenie, skarga kasacyjna | opłata podstawowa 30 zł | art. 35 ust. 1 zd. 1 w zw. z art. 14 ust. 3 KSCU |
 | apelacja karna oskarżonego | brak opłaty przy wniesieniu; opłata powstaje w orzeczeniu | art. 8–11 i art. 16 ustawy z 23.06.1973 o opłatach w sprawach karnych |
@@ -117,8 +118,8 @@ z 23.06.1973 i powstają one w orzeczeniu kończącym.
 | Rodzina | Akt ustanawiający | Punkty zapalne |
 |---|---|---|
 | **komornicze** | ustawa z 28.02.2018 o kosztach komorniczych, t.j. `Dz.U. 2024 poz. 377` | 10 % / **3 %** przy wpłacie w terminie miesiąca (art. 27); widełki 150–50 000 zł (art. 25 ust. 1); eksmisja 1500/2000 zł (art. 34); doręczenie 60 zł (art. 41 ust. 1); ⛔ art. 47 — zwolnienie **nie zwalnia** z opłaty egzekucyjnej |
-| **skarbowe** | ustawa z 16.11.2006 o opłacie skarbowej, t.j. `Dz.U. 2026 poz. 1395` | pełnomocnictwo **17 zł od każdego stosunku**; ⛔ art. 2 ust. 1 wyłącza całe kategorie spraw (alimentacyjne, pracy, pomoc społeczna, ubezpieczenia) |
-| **notarialne** | rozp. MS, t.j. `Dz.U. 2024 poz. 1566` | stawki **MAKSYMALNE**, nie minimalne (§ 3); § 4 — bez odliczania obciążeń |
+| **skarbowe** | ustawa z 16.11.2006 o opłacie skarbowej, t.j. `Dz.U. 2026 poz. 1395` | pełnomocnictwo **17 zł od każdego stosunku** (bez opłaty m.in. dla małżonka, wstępnego, zstępnego, rodzeństwa); ⛔ art. 2 ust. 1 wyłącza całe kategorie spraw (alimentacyjne, pracy, pomoc społeczna, ubezpieczenia) |
+| **notarialne** | rozp. MS, t.j. `Dz.U. 2024 poz. 1566`, zm. `Dz.U. 2026 poz. 1370` od 5.11.2026 | stawki **MAKSYMALNE**, nie minimalne (§ 3); § 4 — bez odliczania obciążeń |
 | **karne — koszty procesu** | KPK `Dz.U. 2026 poz. 490` art. 616–632a | ⛔ zryczałtowana równowartość wydatków przy oskarżeniu prywatnym: **1000 zł od 1.07.2025** (`Dz.U. 2025 poz. 770`), nie 300 zł |
 | **wieczystoksięgowe** | KSCU art. 42–48 | wpis 200 zł / udział min. 100 zł / dziedziczenie 150 zł; wykreślenie — **połowa** (art. 46); ⛔ brak opłaty podstawowej (art. 14 ust. 5) |
 
@@ -155,12 +156,18 @@ zwolnienia; pisma nieletniego; zażalenie na policyjny nakaz opuszczenia mieszka
 (ust. 3a); skarga i zażalenie w EPU (ust. 4); wniosek o doręczenie orzeczenia
 z uzasadnieniem, gdy strona nie ma obowiązku opłaty od środka zaskarżenia (ust. 5).
 
-⛔ **Zaskarżenie rozstrzygnięcia o kosztach samo nie kosztuje** (art. 95 ust. 2).
+⛔ **Bez opłaty jest tylko zaskarżenie odmowy lub cofnięcia zwolnienia, odmowy
+ustanowienia pełnomocnika oraz wysokości opłaty lub wydatków** (art. 95 ust. 2).
+Zażalenie na **koszty procesu** jest płatne: 1/5 opłaty, nie mniej niż 30 zł
+(art. 19 ust. 3 pkt 2, art. 20 ust. 1), a na wynagrodzenie biegłego, tłumacza lub kuratora — 100 zł
+(art. 22 pkt 4).
 
 **C. Na wniosek — art. 102–103 KSCU:** osoba fizyczna — oświadczenie o niemożności
 poniesienia kosztów bez uszczerbku utrzymania koniecznego (ust. 1) + **oświadczenie
 na urzędowym wzorze** (ust. 2); osoba prawna — wykazanie braku dostatecznych
-środków, spółka handlowa dodatkowo brak środków wspólników (art. 103).
+środków, a **spółka osobowa** dodatkowo brak środków wspólników odpowiadających za jej
+zobowiązania (art. 103 ust. 2 od 23.09.2025; wymóg nie dotyczy już spółek z o.o. i akcyjnych;
+do wniosków sprzed tej daty — przepisy dotychczasowe).
 
 ⛔ **Art. 102 ust. 4 — wniosek strony reprezentowanej przez adwokata lub radcę
 BEZ oświadczenia przewodniczący ZWRACA BEZ WEZWANIA** do uzupełnienia. Rozpoznanie
@@ -176,9 +183,10 @@ ponowić go na tych samych okolicznościach.
 notarialnym — przed zawarciem aktu); wniosek o wpis w **3 miesiące** od doręczenia
 postanowienia, pod rygorem **upadku zwolnienia**.
 
-**D. Organizacje — art. 104:** organizacje pożytku publicznego i stowarzyszenia
-ogrodowe — bez opłat, **z wyjątkiem spraw ich działalności gospodarczej**; inne
-organizacje pozarządowe — zwolnienie **uznaniowe** (ust. 2).
+**D. Organizacje — art. 104:** organizacje pożytku publicznego — bez opłat,
+**z wyjątkiem spraw ich działalności gospodarczej**; stowarzyszenia ogrodowe — bez
+opłat; organizacje pozarządowe w sprawach o realizację **zleconego zadania
+publicznego** — bez opłat (ust. 1), w innych sprawach — zwolnienie **uznaniowe** (ust. 2).
 
 ⛔⛔ **E. Art. 104a — wyłączenie zwolnień.** W **EPU** i przy rejestracji spółki
 **S24** nie stosuje się art. 96 ust. 1 pkt 10, art. 100–103, art. 104 ust. 2
@@ -231,11 +239,11 @@ art. 102 **KSCU** — przy cytowaniu zawsze dopisuj akt.
 | Zaskarżenie nakazu — doręczenie **poza terytorium UE** | **3 miesiące** | doręczenia nakazu | art. 480² § 2 pkt 4 KPC | jw. |
 | Wniosek o uzasadnienie wyroku | **tydzień** | ogłoszenia wyroku (a gdy wyrok doręcza się z urzędu — doręczenia, § 2) | **art. 328 § 1 KPC** | Brak możliwości wniesienia apelacji |
 | Apelacja cywilna | 14 dni (3 tygodnie, gdy przedłużono termin sporządzenia uzasadnienia — § 1¹) | doręczenia wyroku z uzasadnieniem | art. 369 § 1–1¹ KPC | Wyrok prawomocny |
-| Zażalenie | 7 dni | doręczenia postanowienia | art. 394 §2 KPC | Postanowienie prawomocne |
+| Zażalenie | tydzień | doręczenia postanowienia z uzasadnieniem (gdy sąd odstąpił od uzasadnienia — ogłoszenia, a przy doręczanym postanowieniu — doręczenia) | art. 394 §2 KPC | Postanowienie prawomocne |
 | Skarga na orzeczenie referendarza | 7 dni | doręczenia | art. 398²² KPC | Orzeczenie prawomocne |
 | Odwołanie od wypowiedzenia (KP) | 21 dni | doręczenia wypowiedzenia | art. 264 §1 KP | Utrata roszczenia |
 | Odwołanie od rozwiązania bez wypow. | 21 dni | doręczenia zawiadomienia o rozwiązaniu bez wypowiedzenia albo dnia wygaśnięcia umowy | art. 264 § 2 KP | Utrata roszczenia |
-| Przywrócenie terminu | tydzień | ustania przyczyny uchybienia | art. 168–169 § 1 KPC | Niedopuszczalność |
+| Przywrócenie terminu | tydzień | ustania przyczyny uchybienia | art. 168–169 § 1 KPC; terminy z art. 264 KP — 7 dni, art. 265 KP | Niedopuszczalność |
 | Skarga kasacyjna (cywilna) | 2 miesiące | doręczenia orzeczenia z uzasadnieniem | art. 398⁵ § 1 KPC | Niedopuszczalna |
 | Zażalenie pokrzywdzonego na odmowę wszczęcia śledztwa | 7 dni | doręczenia postanowienia | art. 306 § 1 i art. 460 KPK | — |
 
@@ -245,7 +253,11 @@ art. 102 **KSCU** — przy cytowaniu zawsze dopisuj akt.
 
 ```
 KROK 1: Ustal datę doręczenia pisma/orzeczenia
-KROK 2: Dodaj liczbę dni (7, 14 lub 21)
+KROK 2: Termin w dniach (7, 14, 21): dodaj liczbę dni, nie licząc dnia
+         zdarzenia (art. 111 KC). Termin w tygodniach lub miesiącach (np. zarzuty —
+         miesiąc, skarga kasacyjna — 2 miesiące): kończy się w dniu, który nazwą
+         lub datą odpowiada dniowi początkowemu, a gdy go brak — w ostatnim dniu
+         miesiąca (art. 112 KC w zw. z art. 165 § 1 KPC)
 KROK 3: Jeśli ostatni dzień to sobota lub niedziela → termin przesuwa
          się na najbliższy dzień roboczy (art. 165 §1 KPC, art. 115 KC)
 KROK 4: Jeśli ostatni dzień to ustawowy dzień wolny od pracy →
@@ -259,6 +271,11 @@ KROK 5: Data ZŁOŻENIA pisma = data nadania w placówce pocztowej
          lub operator bez usług powszechnych nie daje tego skutku.
          Praktycznie: pisma z terminem zawitym nadawaj w Poczcie Polskiej
          listem poleconym — bez sporu o status operatora.
+         ⛔ OD 1.03.2027 adwokat, radca prawny, rzecznik patentowy, prokurator
+         i Prokuratoria Generalna wnoszą m.in. apelację, zażalenie, skargę na
+         referendarza i wniosek o uzasadnienie przez PORTAL INFORMACYJNY
+         (art. 125¹ § 2 KPC; nie dotyczy pism do SN); data wniesienia =
+         elektroniczne potwierdzenie (art. 165 § 4 KPC)
          Patrz też
          `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-monopole-panstwowe.md` sekcja o operatorze
          wyznaczonym (Poczta Polska) dla szerszego kontekstu.
@@ -284,6 +301,9 @@ Jeśli termin już upłynął: ⛔ TERMIN UPŁYNĄŁ — oceń możliwość przy
    - Dostępne dla wybranych sądów
 
 4. **W kasie sądu** — w dniu składania pisma
+
+⛔ **EPU i rejestracja spółki S24:** opłatę uiszcza się **wyłącznie** przez system
+teleinformatyczny obsługujący postępowanie (§ 5 ust. 1 i 2 tego rozporządzenia).
 
 > Po uiszczeniu opłaty: wskaż w piśmie "Opłata sądowa uiszczona w kwocie
 > [X] zł, dowód w załączniku nr [Y]."

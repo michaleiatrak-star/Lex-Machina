@@ -31,8 +31,13 @@
  uchylony przez 2023/240 art. 1 pkt 2 lit. a); praca zdalna = rozdział IIc,
  art. 67¹⁸–67³⁴ KP, t.j. 2026/1245)
 Art. 67¹⁸ KP — definicja pracy zdalnej
-Art. 67¹⁹ KP — uzgodnienie / polecenie pracy zdalnej; § 6–7 wnioski
-               uprzywilejowane
+Art. 67¹⁹ KP — uzgodnienie; POLECENIE tylko w stanie nadzwyczajnym, zagrożenia epidemicznego lub
+               epidemii (i 3 mies. po) albo przy sile wyższej, po oświadczeniu pracownika
+               o warunkach lokalowych i technicznych (§ 3); § 6–7 wnioski uprzywilejowane
+Art. 67²² KP — wiążący wniosek każdej ze stron o powrót do poprzednich warunków, gdy pracę zdalną
+               uzgodniono w trakcie zatrudnienia (najpóźniej po 30 dniach); wobec pracowników
+               z art. 67¹⁹ § 6–7 pracodawca tylko, gdy dalsza praca zdalna nie jest możliwa
+Art. 67²³ KP — odmowa zgody, wniosek uprzywilejowany i powrót nie uzasadniają wypowiedzenia
 Art. 67²⁰ KP — zasady pracy zdalnej (układ/porozumienie z ZZ/regulamin;
                w brzmieniu od 13.12.2025 — 2025/1661 art. 40 pkt 3)
 Art. 67²⁴ KP — koszty (materiały, narzędzia, energia, internet; ekwiwalent,
@@ -45,7 +50,10 @@ Art. 67³³ KP — praca zdalna okazjonalna (max 24 dni w roku kalendarzowym)
 ### Kluczowe obowiązki
 ```
 PRACODAWCA MUSI:
-  □ Określić zasady pracy zdalnej (regulamin LUB porozumienie z ZZ LUB indywidualnie)
+  □ Określić zasady pracy zdalnej — NIE do wyboru, lecz w kolejności z art. 67²⁰ KP: układ zbiorowy albo
+    porozumienie z ZZ; regulamin — po 30 dniach bez porozumienia albo, gdy nie ma ZZ, po konsultacji
+    z przedstawicielami pracowników; dopiero w braku tych aktów — porozumienie z pracownikiem albo
+    treść polecenia (§ 5)
   □ Zapewnić/pokryć koszty: sprzęt, materiały, instalacja, serwis, energia, internet
     (lub ekwiwalent/ryczałt — ustalony w regulaminie)
   □ BHP: przekazać pracownikowi informacje o BHP dla pracy zdalnej;
@@ -67,7 +75,8 @@ BHP PRZY PRACY ZDALNEJ (art. 67³¹ KP):
     uniwersalna ocena dla grup stanowisk) + informacja BHP (§ 5)
   → Wyłączone obowiązki działu X: art. 208 § 1, 209¹, 212 pkt 1 i 4, 213,
     214, 232, 233 (§ 1); szkolenie wstępne stanowisk administracyjno-
-    biurowych może być w całości zdalne (§ 2)
+    biurowych może być w całości zdalne, gdy pracę zdalną uzgodniono przy
+    zawieraniu umowy (§ 2 w zw. z art. 67¹⁹ § 1 pkt 1)
   → Wypadek przy pracy zdalnej: art. 234 + przepisy z art. 237 § 1 pkt 1–2
     odpowiednio; oględziny w terminie uzgodnionym (§ 9–10)
   (KOREKTA 2026-12-16: było „Nie stosuje się obowiązku oceny ryzyka …

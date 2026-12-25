@@ -17,7 +17,10 @@ lub EUR-Lex. Interpretacje organu nadzorczego (UODO) sprawdzaj na uodo.gov.pl.
 
 ```text
 Typ zdarzenia:
-  ☐ Przetwarzanie bez podstawy prawnej (art. 6 RODO)
+  ☐ Przetwarzanie bez podstawy prawnej (art. 6 RODO); przez Policję, prokuraturę
+    lub inny właściwy organ w celu zwalczania czynów zabronionych — nie RODO,
+    lecz ustawa z 14.12.2018 (Dz.U. 2023 poz. 1206); nie obejmuje ona danych w aktach
+    spraw prowadzonych m.in. na podstawie KPK, KPW i KKW (art. 3 pkt 1)
   ☐ Naruszenie ochrony danych osobowych (art. 33–34 RODO)
   ☐ Nieuprawniony dostęp do systemu (art. 267 KK)
   ☐ Niszczenie / usuwanie danych (art. 268 i 268a KK)
@@ -30,8 +33,8 @@ Typ zdarzenia:
     który WPROWADZIŁ art. 22²/22³ DO Kodeksu pracy), NIE samodzielny
     artykuł Kodeksu pracy — potwierdzone w 6+ zgodnych źródłach,
     w tym PARP i edukacjaprawnicza.pl)
-  ☐ Nieuprawnione utrwalenie rozmowy / wizerunku (art. 267 KK, art. 81 PrAut)
-  ☐ Phishing / oszustwo cybernetyczne (art. 286 KK)
+  ☐ Podsłuch cudzej rozmowy (art. 267 § 3 KK) / rozpowszechnianie wizerunku bez zezwolenia (art. 81 PrAut); wizerunek nagiej osoby: art. 191a KK
+  ☐ Phishing / oszustwo cybernetyczne (art. 286 KK; oszustwo komputerowe: art. 287 KK; podszywanie się: art. 190a § 2 KK)
   ☐ Naruszenie tajemnicy korespondencji (art. 267 KK, art. 23 KC)
   ☐ Wyciek danych klientów / pracowników
   ☐ Niezgodne z RODO profilowanie
@@ -57,7 +60,7 @@ Dane objęte sprawą (kategorie):
   ☐ Dane szczególnej kategorii (art. 9 RODO): zdrowie / pochodzenie rasowe lub etniczne / religia / seksualność lub orientacja seksualna / inne
   ☐ Dane dotyczące wyroków i naruszeń prawa (art. 10 RODO)
 
-Podstawa przetwarzania wskazana przez administratora:
+Podstawa przetwarzania wskazana przez administratora (przy danych szczególnej kategorii potrzebny jest ponadto warunek z art. 9 ust. 2 RODO; lit. f nie dla organów publicznych realizujących swoje zadania):
   ☐ Zgoda (art. 6 ust. 1 lit. a) — czy dobrowolna / świadoma / odwołalna?
   ☐ Umowa (art. 6 ust. 1 lit. b)
   ☐ Obowiązek prawny (art. 6 ust. 1 lit. c) — jaka podstawa?
@@ -90,7 +93,8 @@ Wymagania formalne art. 22²–22³ KP:
   □ Monitoring uwzględniony w układzie zbiorowym lub regulaminie pracy albo w obwieszczeniu (gdy brak układu i obowiązku regulaminu)
   □ Pracownicy poinformowani co najmniej 2 tygodnie przed uruchomieniem
   □ Oznaczenia wizualne (kamery) / informacje w systemie
-  □ Zakres monitoringu proporcjonalny do celu
+  □ Zakres monitoringu proporcjonalny do celu; bez pomieszczeń udostępnianych zakładowej organizacji związkowej (§ 1¹); sanitariaty, szatnie, stołówki, palarnie — tylko gdy niezbędne i bez naruszenia godności, sanitariaty także za uprzednią zgodą związku albo przedstawicieli pracowników (§ 2)
+  □ Nagrania obrazu: przechowywane najwyżej 3 miesiące, dłużej tylko gdy stanowią lub mogą stanowić dowód w postępowaniu (art. 22² § 3–4 KP) — niezwłocznie zawiadom pracodawcę, że nagranie jest dowodem
 
 Naruszenia formalne:
 Status monitoringu: legalny / częściowo nielegalny / nielegalny
@@ -116,7 +120,8 @@ Znamiona:
   § 2: Dostęp bez uprawnienia do całości lub części systemu informatycznego
        (przełamanie zabezpieczenia nie jest wymagane)
   § 3: Zakładanie lub użycie urządzenia podsłuchowego, wizualnego albo innego
-       urządzenia lub oprogramowania w celu uzyskania informacji
+       urządzenia lub oprogramowania w celu uzyskania informacji,
+       do której sprawca nie jest uprawniony (nie: nagranie własnej rozmowy)
   § 4: Ujawnienie innej osobie informacji uzyskanej w sposób z § 1–3
   § 5: Ściganie czynów z § 1–4 na wniosek pokrzywdzonego
 
@@ -193,10 +198,12 @@ Czy nagrywany wiedział: tak / nie
 Czy wymagana zgoda: [analiza art. 267 KK, art. 11¹ KP, art. 47 Konstytucji]
 
 Dopuszczalność w postępowaniu cywilnym:
-  → Sądy dopuszczają dowód z nagrania bez zgody nagranego, gdy:
-    (a) strona nagrywała własną rozmowę,
-    (b) brak innej możliwości udowodnienia faktu,
-    (c) treść nie jest poufna co do istoty.
+  → Przy braku zgody nagranego sąd ocenia (SN II CSK 478/15, 22.04.2016):
+    (a) czy strona nagrywała własną rozmowę (nie podsłuch z art. 267 KK),
+    (b) czy treść i sposób uzyskania nie naruszają prywatności (art. 47 Konstytucji), a jeśli tak,
+        czy uzasadnia to prawo innej osoby do sprawiedliwego procesu (art. 45 Konstytucji),
+    (c) czy okoliczności nagrania nie naruszają poważnie zasad współżycia społecznego
+        (np. wykorzystanie trudnego położenia lub stanu psychicznego rozmówcy).
   → Kluczowe orzeczenia: [weryfikacja przez orzeczenia-sadowe-v2]
   → Ryzyko pominięcia z art. 235² § 1 KPC (pkt 2 — fakt bezsporny, nieistotny lub udowodniony; pkt 5 — zwłoka)
 
@@ -227,7 +234,7 @@ Klasyfikacja naruszenia:
   ☐ Dostępność (utrata / zniszczenie)
 
 Obowiązek zgłoszenia do UODO (art. 33 RODO):
-  Termin: 72 godziny od stwierdzenia naruszenia
+  Termin: bez zbędnej zwłoki, w miarę możliwości do 72 godzin od stwierdzenia naruszenia; później — z wyjaśnieniem przyczyn opóźnienia. Wyjątek: ryzyko naruszenia praw lub wolności osób mało prawdopodobne (art. 33 ust. 1)
   Czy zgłoszono: tak / nie / przekroczono termin
   Skutki braku zgłoszenia: [kara administracyjna art. 83 ust. 4 RODO — do 10 000 000 EUR, a w przypadku przedsiębiorstwa do 2 % rocznego światowego obrotu, zastosowanie ma kwota wyższa]
 
@@ -236,9 +243,9 @@ Obowiązek zawiadomienia osób (art. 34 RODO):
   Czy zawiadomiono osoby: tak / nie
 
 Odpowiedzialność administratora:
-  Kara: do 20 000 000 EUR, a w przypadku przedsiębiorstwa do 4 % całkowitego rocznego ŚWIATOWEGO obrotu z poprzedniego roku obrotowego — **zastosowanie ma kwota WYŻSZA** (art. 83 ust. 5 RODO; naruszenia m.in. zasad z art. 5–7 i 9 oraz praw osób z art. 12–22). Kara za nieprzestrzeganie nakazu organu — ten sam pułap (ust. 6). ✅ [VER] RZĄD 1 2026-09-17u — Cellar (Urząd Publikacji UE), polska wersja CELEX 32016R0679
+  Kara: do 20 000 000 EUR, a w przypadku przedsiębiorstwa do 4 % całkowitego rocznego ŚWIATOWEGO obrotu z poprzedniego roku obrotowego — **zastosowanie ma kwota WYŻSZA** (art. 83 ust. 5 RODO; naruszenia m.in. zasad z art. 5–7 i 9 oraz praw osób z art. 12–22). Kara za nieprzestrzeganie nakazu organu — ten sam pułap (ust. 6). Sektor publiczny — niższy pułap (art. 102 ustawy z 10.05.2018 o ochronie danych osobowych): do 100 000 zł (jednostki z art. 9 pkt 1–12 i 14 ustawy o finansach publicznych, instytuty badawcze, NBP), do 10 000 zł (jednostki z art. 9 pkt 13). ✅ [VER] RZĄD 1 2026-09-17u — Cellar (Urząd Publikacji UE), polska wersja CELEX 32016R0679
   Odszkodowanie (art. 82 RODO): majątkowe + niemajątkowe
-  Odpowiedzialność karna (ustawa z 10.05.2018 o ochronie danych): [weryfikacja]
+  Odpowiedzialność karna (ustawa z 10.05.2018 o ochronie danych osobowych): art. 107 — niedopuszczalne lub nieuprawnione przetwarzanie, do 2 lat (dane szczególne: do 3 lat); art. 108 — udaremnianie lub utrudnianie kontroli, do 2 lat
 ```
 
 ---
@@ -256,9 +263,12 @@ Ograniczenie przetwarzania (art. 18) | | | bez zbędnej zwłoki, najpóźniej 1 
 Przenoszenie danych (art. 20) | | | 1 miesiąc |
 Sprzeciw (art. 21) | | | bez zbędnej zwłoki, najpóźniej 1 miesiąc |
 
+Termin z tabeli: administrator może go przedłużyć o kolejne dwa miesiące, o czym informuje w ciągu miesiąca od żądania, z podaniem przyczyn (art. 12 ust. 3 RODO).
+
 Tryb skargi do UODO:
   Art. 77 RODO — prawo wniesienia skargi
-  Art. 78–79 RODO — prawo do sądu
+  Art. 78 RODO — przeciwko Prezesowi UODO: skarga do WSA, 30 dni od doręczenia decyzji (art. 53 § 1 PPSA), bez odwołania (postępowanie jednoinstancyjne, art. 7 ust. 2 ustawy o ochronie danych osobowych)
+  Art. 79 i 82 RODO — przeciwko administratorowi lub podmiotowi przetwarzającemu: pozew do sądu okręgowego (art. 93 tej ustawy)
   Art. 80 RODO — reprezentacja przez organizację
 ```
 

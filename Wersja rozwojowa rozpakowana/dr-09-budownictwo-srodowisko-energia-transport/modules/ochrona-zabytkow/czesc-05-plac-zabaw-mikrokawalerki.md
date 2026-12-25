@@ -81,6 +81,15 @@ DODATKOWE WYMOGI wprowadzone TĄ SAMĄ nowelizacją (uzupełniająco):
     stropodachu
   → ZAKAZ lokalizacji na stropodachu powyżej **5 M** nad poziomem
     terenu
+  → Nowe WT (Dz.U. 2026 poz. 1579), wymogi nieobecne w § 40 WT 2002: sezonowe
+    (1 maja – 30 września) elementy ZACIENIAJĄCE min. **20%** powierzchni
+    placu, chyba że tyle daje zacienienie naturalne (§ 33 ust. 4)
+  → ZESPÓŁ budynków >20 mieszkań: oprócz placu zabaw także MIEJSCE
+    REKREACYJNE dostępne dla osób ze szczególnymi potrzebami, min. 30%
+    biologicznie czynne (§ 33 ust. 2; WT 2002, § 40 ust. 2)
+  → Odległość placu od linii rozgraniczających ulicę, drogę, ciąg
+    pieszo-jezdny i od okien pomieszczeń na stały pobyt ludzi: min.
+    **10 M** (§ 34 ust. 1; WT 2002, § 40 ust. 4)
   → Min. **2 GODZINY** nasłonecznienia (dni równonocy, WT 2002:
     10:00-16:00; nowe WT: 4 godziny przed i 4 po górowaniu Słońca) dla
     min. 50% powierzchni placu; zabudowa śródmiejska — 1 godzina
@@ -150,7 +159,12 @@ SZERSZY MECHANIZM ANALOGICZNY — ZPI (Zintegrowany Plan Inwestycyjny,
   odgórnie wzorem
 
 ⚠️ ODRĘBNY, KONTROWERSYJNY MECHANIZM — "UMOWY DROGOWE" (art. 16
-  ustawy o drogach publicznych): gminy CZASEM wymuszają na
+  ustawy o drogach publicznych). ⛔ Sam obowiązek jest USTAWOWY: budowa
+  lub przebudowa drogi publicznej SPOWODOWANA inwestycją niedrogową
+  należy do inwestora (ust. 1), a szczegółowe warunki określa umowa
+  z zarządcą drogi (ust. 2). Kwestionować można brak tego związku albo
+  świadczenia wykraczające poza drogę (np. place zabaw), nie samą
+  zasadę. Praktyka sporna: gminy CZASEM wymuszają na
   deweloperach WIELOMILIONOWE opłaty/budowę infrastruktury (drogi,
   chodniki, ścieżki rowerowe, place zabaw) POD GROŹBĄ odmowy decyzji
   "zjazdowej" (zjazd z drogi publicznej) — co BLOKUJE całą inwestycję
@@ -173,7 +187,7 @@ użytkownika — analogiczne zbadanie mechanizmu obejścia)
 ⛔ KOREKTA 2026-10-04 (stan RZĄD 1): zapowiadane na wrzesień 2026 r.
 nowe WT ogłoszono dopiero 30.11.2026 (Dz.U. 2026 poz. 1579, w mocy
 od 1.12.2026; aktualizacja 2026-12-08), a dotychczasowe rozp. z 12.04.2002 utraciło moc
-z upływem 19.09.2026 (art. 66 ustawy o zapewnianiu dostępności, t.j.
+z dniem 21.09.2026 (przypis do WT z Dz.U. 2026 poz. 1579; art. 66 ustawy o zapewnianiu dostępności, t.j.
 Dz.U. 2024 poz. 1411 — 84 mies.; ELI DU/2002/690 NOT_IN_FORCE).
 Ustawa Dz.U. 2026 poz. 1161 dodała okres przejściowy: przez 18 mies.
 od 20.09.2026 inwestor może — po oświadczeniu — projektować wg dawnych
@@ -182,7 +196,9 @@ WT (art. 102a–102c PrBud; `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a).
 2002 (Dz.U. 2023 poz. 2442, zm. 2024 poz. 474), od 1.12.2026 § 52 WT z
 Dz.U. 2026 poz. 1579. WYJĄTKI: lokal na pierwszej LUB drugiej
 kondygnacji nadziemnej z bezpośrednim dostępem z zewnątrz; budynki
-jednorodzinne; budynki z pozwoleniem/zgłoszeniem sprzed 1.08.2024.
+jednorodzinne; budynki z pozwoleniem/zgłoszeniem sprzed 1.08.2024;
+budynki zamieszkania zbiorowego — tylko wg § 56a WT 2002, nowy § 52 WT
+tego wyjątku nie ma.
 
 (Pierwotny zapis 2026-07-30: „nowelizacja rozporządzenia ws. warunków
 technicznych budynków wchodzi w życie WE WRZEŚNIU 2026 R.” — nie

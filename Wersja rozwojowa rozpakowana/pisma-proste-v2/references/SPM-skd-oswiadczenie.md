@@ -47,7 +47,8 @@ PRZED redagowaniem pisma ustal z użytkownikiem:
      poinformuj użytkownika o ryzyku i zawrzyj w piśmie argumentację
      za wykładnią liczącą termin od pełnego wykonania umowy przez OBIE
      strony (patrz moduł DR-02 SKD, sekcja "SPÓR O WYKONANIE UMOWY")
-  5. web_search aktualnego stanu orzecznictwa TSUE C-828/25 przed
+  5. web_search aktualnego stanu orzecznictwa SN i TSUE (C-828/25
+     wykreślona 12.08.2026 bez rozstrzygnięcia) przed
      sformułowaniem argumentacji o terminie — stan zmienia się szybko
 ```
 

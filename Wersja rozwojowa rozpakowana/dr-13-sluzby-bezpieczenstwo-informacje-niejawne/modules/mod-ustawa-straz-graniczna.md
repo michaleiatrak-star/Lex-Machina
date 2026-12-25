@@ -1,12 +1,12 @@
 # mod-BY-straz-graniczna-procedury.md — Straż Graniczna — czynności, cudzoziemcy, granica i dyscyplinarki
 
-**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a; przyszłe ujęte w t.j.: 2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany)).
 **Akt:** USGr (ustawa o Straży Granicznej) — t.j. Dz.U. 2026 poz. 367 (zm. po t.j.: 2026/646 od 2026-06-01 — art. 41i; 2026/821 od 2026-06-23 — art. 37b, 37c, 55, 90a; 2026/815 od 2026-07-04 — art. 10e, 23; 2026/864 od 2026-10-01 — art. 20a–20n (dodane), 30, 30a, 30b (dodane), 34a, 76; 2026/1281 od 2026-10-31 — art. 9e; 2026/1646 od 2026-12-23 — art. 1, 3a, 5b, 10a, 20a, 40, 89d, 117a, 147o, 147p, 147pa–147pb (dodane), 147r; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 125b, 125e; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 31 ust. 20a i 20b (dodane), art. 39b ust. 3a (dodany)).
 **Akt:** UOIN (ustawa o ochronie informacji niejawnych) — t.j. Dz.U. 2025 poz. 1209.
 **Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. po t.j.: 2025/1794 od 2026-01-01 — art. 2, 24, 58a–58b (dodane), 299, 300, 302, 303, 314a (dodany), 334a, 397, 428 ust. 1 pkt 6a, ust. 2, 429 ust. 1 pkt 4, 430 ust. 8a, 449; 2025/1794 od 2026-04-01 — art. 226, 227, 228 pkt 1 lit. a, 229, 231, 235, 237, 281a–281c (dodane), 428 ust. 1 pkt 2 lit. ia, 429 ust. 1 pkt 3a, 430 ust. 2 pkt 3a, 464; 2025/1794 od 2026-04-27 — art. 3, 7, 13, 64a, 99, 104, 105, 106, 106a, 106b–106l (dodane), 107, 108, 112a, 114, 120a, 131, 139i (uchylony), 139l, 139t, 139u, 144, 148a (uchylony), 148b, 168, 168a, 196, 202, 203, 203a–203i (dodane), 204, 206, 210, 213, 218a (dodany), 219, 219a–219i (dodane), 222, 222a–222g (dodane), 223 (uchylony), 225a–225i (dodane, dział VIA), 228 pkt 2, 244, 246, 248, 279, 282; 2026/203 od 2026-03-05 — art. 25a (dodany), 60, 77d (dodany), 87a (dodany), 113c (dodany), 120c (dodany), 207b (dodany), 223a (dodany), 299, 334, 449, 450, 451; 2026/1646 od 2026-12-23 — art. 3, 329b (dodany)).
 **Akt:** UOchr (ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP) — t.j. Dz.U. 2026 poz. 862.
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -32,7 +32,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - przepisy przejściowe,
 - właściwy organ i tryb zaskarżenia.
 
-- ⚡ **Kontrola operacyjna od 31.10.2026** — Straż Graniczna: art. 9e (zmiany: art. 2 ustawy 2026/1281; nowy ust. 21 — roczna informacja MSWiA dla Sejmu i Senatu, pierwsza do 30.06.2027): sąd i prokurator mogą żądać informacji w toku i zakończyć kontrolę z urzędu, sąd uzasadnia postanowienia, materiały niszczy się w 3 miesiące; kontrola zarządzona przed 31.10.2026 → art. 11 ustawy 2026/1281. Szczegóły: `mod-ustawa-sluzby-operacyjne-retencja-danych`. ✅ [VER: ELI DU/2026/1281, RZĄD 1, 2026-11-04]
+- ⚡ **Kontrola operacyjna od 31.10.2026** — Straż Graniczna: art. 9e (zmiany: art. 2 ustawy 2026/1281; nowy ust. 21 — roczna informacja MSWiA dla Sejmu i Senatu, pierwsza do 30.06.2027): sąd i prokurator mogą żądać informacji w toku i zakończyć kontrolę z urzędu, sąd uzasadnia postanowienia, materiały niedopuszczalne w procesie niszczy się w 3 miesiące od zarządzenia sądu (ust. 16j), a zbędne dowodowo — niezwłocznie (ust. 18); kontrola zarządzona przed 31.10.2026 → art. 11 ustawy 2026/1281. Szczegóły: `mod-ustawa-sluzby-operacyjne-retencja-danych`. ✅ [VER: ELI DU/2026/1281, RZĄD 1, 2026-11-04]
 
 ## 2. Zakres spraw
 - kontrola graniczna
@@ -214,25 +214,41 @@ Kluczowe sprawy SG:
       strzeżonym ośrodku lub zastosowanie aresztu dla cudzoziemców
     → Sąd w postanowieniu wskazuje okres pobytu: NIE DŁUŻSZY niż
       3 MIESIĄCE (nie "14 dni" jak błędnie wcześniej), z możliwością
-      przedłużania do 6 miesięcy, a w uzasadnionych przypadkach
-      maksymalnie do 12 miesięcy łącznie
+      przedłużania do 6 miesięcy (art. 403 ust. 3 UCudz), a gdy cudzoziemiec
+      nie współpracuje albo opóźniają się dokumenty z państwa trzeciego —
+      o KOLEJNE do 12 miesięcy (ust. 3a), czyli łącznie do 18; każde
+      postanowienie na max 3 miesiące. Wnioskodawca ochrony
+      międzynarodowej: do 60 dni, łącznie max 6 miesięcy (art. 89 ust. 1, 5 UOchr)
     → Prawo do adwokata z urzędu
     → ZAŻALENIE na postanowienie sądu: 7 DNI od doręczenia postanowienia
-      (nie "skarga do WSA w 14 dni" — to ZAŻALENIE do SĄDU REJONOWEGO
-      za pośrednictwem Straży Granicznej, ŚCIEŻKA SĄDÓW POWSZECHNYCH,
+      (nie "skarga do WSA w 14 dni" — to ZAŻALENIE do SĄDU OKRĘGOWEGO,
+      art. 403 ust. 8 UCudz; do sądu rejonowego za pośrednictwem SG idzie
+      tylko zażalenie na odmowę ZWOLNIENIA z ośrodka — art. 406 ust. 2,
+      wniosek po min. 1 miesiącu, ust. 3; ŚCIEŻKA SĄDÓW POWSZECHNYCH,
       analogiczna do KPK, NIE ścieżka sądowoadministracyjna jak przy
       zobowiązaniu do powrotu/odmowie wjazdu poniżej). Sąd rozpoznaje
       zażalenie również w terminie 7 dni.
     → Odszkodowanie/zadośćuczynienie od Skarbu Państwa możliwe, jeśli
-      zatrzymanie/umieszczenie okazało się nieuzasadnione
+      zatrzymanie/umieszczenie było niesłuszne (art. 407 UCudz — tryb KPK,
+      przedawnienie ROCZNE: art. 555 KPK)
   Zobowiązanie do powrotu:
-    → Decyzja SG → odwołanie do Komendanta Głównego SG (14 dni)
+    → Decyzja SG → odwołanie do Komendanta Głównego SG (7 DNI od doręczenia — art. 321 ust. 2 UCudz)
     → Skarga do WSA → NSA
   Odmowa wjazdu:
     → Decyzja przy granicy (pilna) → prawo do tłumacza i pełnomocnika
-    → Zaskarżenie do komendanta nadrzędnego → WSA
+    → Odwołanie do Komendanta Głównego SG (art. 33 ust. 2 UCudz; decyzja natychmiast wykonalna — ust. 3) → WSA
   Push-back (zawracanie na granicy):
-    → ETPC: wyrok pilot Hudorovič + inne → weryfikuj aktualną linię ETPC
+    → ETPC: M.K. i inni p. Polsce, skargi 40503/17, 42902/17 i 43643/17, wyrok z 23.07.2020 (art. 3, 13, 34 EKPC, art. 4 Protokołu nr 4)
+    → Nowsza linia: Wielka Izba, A.R. i inni p. Polsce, skarga 42120/21, 24.11.2026 — przy instrumentalizacji migracji
+      przez państwo trzecie samo wydalenie do tego państwa nie narusza art. 3 EKPC; organ musi jednak wykryć osoby:
+      (1) o widocznej szczególnej wrażliwości (wiek, choroba, niepełnosprawność) albo (2) które wykażą prima facie
+      konkretną podstawę realnego i bezpośredniego zagrożenia życia lub ciężkiego złego traktowania. W tej sprawie:
+      naruszenie art. 3 i art. 34 (niewykonanie środka tymczasowego z reguły 39: wydalenie i brak dostępu pełnomocników);
+      art. 13 EKPC i art. 4 Protokołu nr 4 bez odrębnego badania (streszczenie prawne HUDOC 002-14740; wyrok 001-253949)
+    → Granica z Białorusią: czasowe ograniczenie prawa do wniosku o ochronę (art. 33a–33b ustawy z 13.06.2003, t.j. Dz.U. 2026
+      poz. 862; Dz.U. 2026 poz. 1501 — 60 dni od 17.11.2026, sprawdź przedłużenie): SG nie przyjmuje wniosku, z wyjątkiem osób
+      z art. 33b ust. 2 (małoletni bez opieki, kobieta ciężarna, osoba wymagająca szczególnego traktowania, realne ryzyko
+      poważnej krzywdy, obywatel państwa instrumentalizującego); wyjątków nie stosuje się przy przekroczeniu z użyciem przemocy (ust. 3)
 ```
 
 ---
@@ -261,28 +277,30 @@ Kluczowe sprawy SG:
 ### 2. Tryb kontroli — ZA ZAWIADOMIENIEM lub BEZ (analogia do Prawa przedsiębiorców)
 
 ```
-□ NA PODSTAWIE ZAWIADOMIENIA: funkcjonariusze INFORMUJĄ pracodawcę o
-  ZAMIARZE kontroli — PO DORĘCZENIU zawiadomienia, kontrola MOŻE
+□ ZASADA dla SG: kontroli legalności pracy cudzoziemców (art. 1 ust. 2
+  pkt 13a ustawy o SG) NIE POPRZEDZA SIĘ zawiadomieniem — art. 48 ust. 11
+  pkt 15 Prawa przedsiębiorców (PIP w takiej kontroli — pkt 16)
+□ Jeżeli mimo to zawiadomiono (reguła ogólna, inne kontrole): PO DORĘCZENIU zawiadomienia, kontrola MOŻE
   rozpocząć się NIE WCZEŚNIEJ niż po 7 DNIACH i NIE PÓŹNIEJ niż w
   CIĄGU 30 DNI (⭐ MECHANIZM IDENTYCZNY jak ogólne zasady kontroli
   przedsiębiorcy z Rozdziału 5 Prawa przedsiębiorców, patrz
   `mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md` (DR-02) cz. B — PO upływie 30 dni
   zawiadomienie WYGASA, wymaga PONOWNEGO doręczenia)
-□ BEZ zawiadomienia — w określonych, WYJĄTKOWYCH okolicznościach
-  (⚠️ dokładny katalog wyjątków analogiczny do ogólnych zasad Prawa
-  przedsiębiorców, NIE potwierdzony w pełni w tej sesji dla SG
-  konkretnie)
-□ Kontrolę PRZEPROWADZA WYŁĄCZNIE osoba posiadająca stosowne
-  UPOWAŻNIENIE wydane przez KOMENDANTA właściwej placówki SG
+□ Kontrolę prowadzi się na podstawie UPOWAŻNIENIA właściwego komendanta,
+  okazanego przed rozpoczęciem (art. 10d ust. 2 ustawy o SG); przy
+  podejrzeniu naruszeń i potrzebie niezwłocznego działania — na podstawie
+  LEGITYMACJI, a upoważnienie doręcza się do 7 DNI od podjęcia (ust. 4);
+  przedsiębiorcy — do 3 DNI ROBOCZYCH (art. 49 ust. 1 Prawa przedsiębiorców)
 ```
 
 ### 3. Przebieg kontroli i PROTOKÓŁ
 
 ```
-□ Z kontroli SPORZĄDZA SIĘ PROTOKÓŁ zawierający USTALENIA
+□ PROTOKÓŁ sporządza się, gdy stwierdzono NIEPRAWIDŁOWOŚCI; w innym razie —
+  notatkę służbową (art. 10d ust. 14 ustawy o SG)
 □ ⭐ KONTROLOWANY MA PRAWO zgłosić PRZED podpisaniem protokołu
-  ZASTRZEŻENIA do ustaleń — w TERMINIE 7 DNI od dnia OTRZYMANIA KOPII
-  protokołu
+  ZASTRZEŻENIA do ustaleń — NA PIŚMIE w TERMINIE 7 DNI od dnia PRZEDSTAWIENIA
+  protokołu (art. 10d ust. 17)
 □ Organ kontrolujący MA OBOWIĄZEK NIEZWŁOCZNEGO ustosunkowania się do
   zastrzeżeń oraz PRZEKAZANIA kontrolowanemu NA PIŚMIE informacji o
   sposobie ich ROZPATRZENIA
@@ -297,9 +315,12 @@ Kluczowe sprawy SG:
   MECHANIZMU już opisanego w `mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md` (DR-02) cz. B
   (DR-02) dla kontroli WIOŚ/innych organów — TEN SAM instrument
   proceduralny, TERAZ potwierdzony jako STOSOWANY RÓWNIEŻ wobec SG
-□ PRZYKŁADOWE podstawy sprzeciwu: BRAK zawiadomienia kontrolowanego o
-  ZAMIARZE wszczęcia kontroli; podjęcie kontroli BEZ okazania
-  LEGITYMACJI służbowej i UPOWAŻNIENIA
+□ TERMIN: 3 DNI ROBOCZE od wszczęcia kontroli lub wystąpienia przesłanki;
+  na piśmie, z UZASADNIENIEM, do organu kontroli + pisemne zawiadomienie
+  kontrolującego (art. 59 ust. 1, 3, 4)
+□ PODSTAWY: tylko naruszenie przepisów wymienionych w art. 59 ust. 1, np.
+  art. 49 (upoważnienie/legitymacja). BRAK zawiadomienia NIE jest podstawą
+  przy kontroli SG z art. 1 ust. 2 pkt 13a (art. 48 ust. 11 pkt 15)
 ```
 
 ### 5. ⭐⭐ OBOWIĄZKI ZGŁOSZENIOWE PRACODAWCY — CO SPRAWDZA SG
@@ -309,14 +330,17 @@ Kluczowe sprawy SG:
   przedstawienia WAŻNEGO dokumentu uprawniającego do POBYTU w Polsce
   (art. 4 ust. 2 ustawy o warunkach dopuszczalności powierzania pracy
   cudzoziemcom) — I PRZECHOWYWAĆ KOPIĘ tych dokumentów przez CAŁY
-  okres zatrudnienia
+  okres pracy ORAZ 2 LATA od końca roku, w którym ustał stosunek prawny
+  (art. 4 ust. 4 i 6)
 □ ⭐ "BEZPIECZNA PRZYSTAŃ": pracodawca, KTÓRY wypełnił ten obowiązek
-  (zażądał i przechowuje kopię), NIE PODLEGA karze za wykroczenie
+  (zażądał i przechowuje kopię) I ŁĄCZNIE zgłosił cudzoziemca do
+  UBEZPIECZEŃ SPOŁECZNYCH, o ile musiał (art. 85), NIE PODLEGA karze za wykroczenie
   powierzenia pracy cudzoziemcowi BEZ ważnej wizy/dokumentu — CHYBA że
   WIEDZIAŁ, że dokument był SFAŁSZOWANY
 □ OBOWIĄZEK INFORMACYJNY o PODJĘCIU LUB NIEPODJĘCIU pracy przez
   cudzoziemca NA PODSTAWIE OŚWIADCZENIA o powierzeniu wykonywania
-  pracy — ⭐ TEN konkretny obowiązek KIERUJE SIĘ do URZĘDU PRACY
+  pracy: podjęcie — 7 DNI, niepodjęcie — 14 DNI od dnia rozpoczęcia pracy
+  (z oświadczenia), przez system teleinformatyczny (art. 70 ust. 1 i 3) — ⭐ TEN konkretny obowiązek KIERUJE SIĘ do URZĘDU PRACY
   (starosty), NIE bezpośrednio do SG — ALE SG WERYFIKUJE PRZY KONTROLI,
   czy pracodawca TEGO dopełnił — BRAK dopełnienia = RYZYKO przy
   kontroli SG, mimo że adresatem zgłoszenia jest inny organ
@@ -353,12 +377,13 @@ Kluczowe sprawy SG:
 □ Czy DOPEŁNIONO obowiązku informacyjnego wobec URZĘDU PRACY
   (podjęcie/niepodjęcie pracy z oświadczenia) — SG to WERYFIKUJE, mimo
   że adresatem jest inny organ
-□ Czy KONTROLA SG odbyła się ZA ZAWIADOMIENIEM (sprawdź termin 7-30
-  dni) czy BEZ NIEGO — jeśli za zawiadomieniem, sprawdź czy ZACHOWANO
-  wymogi formalne
+□ Czy przed KONTROLĄ SG okazano UPOWAŻNIENIE albo LEGITYMACJE (wtedy
+  upoważnienie doręczone w terminie — pkt 2) — zawiadomienia o zamiarze kontroli
+  ustawa tu NIE wymaga
 □ Czy warto złożyć SPRZECIW wobec czynności kontrolnych (art. 59 Prawa
   przedsiębiorców) — sprawdź, czy zaszła KTÓRAKOLWIEK z przesłanek
-  (brak zawiadomienia, brak legitymacji/upoważnienia)
+  (np. brak legitymacji/upoważnienia; NIE brak zawiadomienia) i czy nie
+  minęły 3 DNI ROBOCZE
 □ Czy KLIENT (cudzoziemiec) ma WĄTPLIWOŚCI co do WŁASNYCH dokumentów —
   rozważ DOBROWOLNE zgłoszenie się do najbliższej jednostki SG,
   ZAMIAST czekania na przypadkową kontrolę

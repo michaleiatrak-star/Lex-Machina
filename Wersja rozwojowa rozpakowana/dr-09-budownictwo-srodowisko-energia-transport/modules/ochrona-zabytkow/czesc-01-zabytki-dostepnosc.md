@@ -24,6 +24,9 @@ KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
   1) prace konserwatorskie/restauratorskie/roboty budowlane PRZY
      zabytku wpisanym do rejestru (W TYM usunięcie drzewa/krzewu z
      wpisanego do rejestru parku/ogrodu/zaprojektowanej zieleni)
+  1a) roboty GÓRNICZE przy zabytku wpisanym do rejestru
+  1b) usunięcie drzewa/krzewu z takiego parku/ogrodu/zieleni w celu
+     innym niż objęty pkt 1
   2) (uchylony) — roboty budowlane W OTOCZENIU zabytku, zmiana
      przeznaczenia LUB sposobu korzystania, reklamy/urządzenia
      techniczne i inne działania mogące zmienić wygląd wymagają od
@@ -34,7 +37,9 @@ KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
   3) badania konserwatorskie zabytku wpisanego do rejestru
   4) badania architektoniczne zabytku wpisanego do rejestru
   ...oraz dalsze pozycje katalogu (badania archeologiczne,
-  poszukiwania ukrytych/porzuconych zabytków ruchomych i in.)
+  poszukiwania ukrytych/porzuconych zabytków ruchomych — do
+  31.12.2026; od 1.01.2027 pkt 12 uchylony, zamiast pozwolenia zgłoszenie
+  do rejestru poszukiwań, art. 36b — i in.)
 
 ⚠️ KLUCZOWE — PODWÓJNY WYMÓG, NIE ALTERNATYWA: pozwolenie WKZ na
   roboty budowlane NIE ZWALNIA z RÓWNOLEGŁEGO obowiązku uzyskania
@@ -46,6 +51,9 @@ KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
     się do zgłoszenia
   → Obszar (nie sam obiekt) wpisany do rejestru zabytków → wymaga
     ZGŁOSZENIA (art. 29 ust. 7 pkt 2 PrBud)
+  → Obiekt spoza rejestru, ujęty w GMINNEJ EWIDENCJI zabytków → pozwolenie
+    na budowę lub rozbiórkę organ wydaje W UZGODNIENIU z WKZ (art. 39 ust. 3
+    PrBud); brak stanowiska WKZ w **30 DNI** = brak zastrzeżeń (ust. 4)
   → Do wniosku/zgłoszenia dołącza się pozwolenie WKZ ALBO — od 3.06.2026
     (Dz.U. 2025 poz. 1673 art. 2) — zaświadczenie WKZ o zgłoszeniu robót
     do konserwatora, wobec którego nie wniósł sprzeciwu (art. 29 ust. 7
@@ -54,21 +62,28 @@ KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
     art. 39 ust. 4 dotyczy stanowiska WKZ w 30 dni dla obiektów z gminnej
     ewidencji; brak wskazania ścieżki zgłoszeniowej do WKZ; t.j. 2026/524)
 
+ŚRODEK ZASKARŻENIA: odwołanie do ministra właściwego ds. kultury i ochrony
+  dziedzictwa narodowego (art. 93 ust. 1 ustawy o ochronie zabytków), potem WSA
 DECYZJA WKZ JEST UZNANIOWA: organ opiera się na WŁASNEJ ocenie
   merytorycznej (nie jest sztywno związany przepisami określającymi
   jednoznaczne kryteria) — ALE musi uwzględnić ustalenia MPZP, jeśli
   ten SZCZEGÓŁOWO reguluje zakres/sposoby ochrony konkretnego zabytku
   (wtedy zakres ingerencji WKZ zawężony do minimum — potwierdzone
   wyrokiem NSA z 26.06.2013, II OSK 2736/12; orzecznictwo niejednolite,
-  odmiennie WSA w Warszawie z 27.02.2015, VII SA/Wa 1655/14)
+  odmiennie WSA w Warszawie z 27.02.2015, VII SA/Wa 1655/14,
+  utrzymany przez NSA 24.01.2017, II OSK 1541/15)
 
 OCHRONA TYMCZASOWA W TRAKCIE POSTĘPOWANIA O WPIS: od dnia WSZCZĘCIA
   postępowania w sprawie wpisu do rejestru DO DNIA, gdy decyzja
   stanie się OSTATECZNA — zakaz prowadzenia PRAC/ROBÓT/działań MOGĄCYCH
   prowadzić do naruszenia substancji lub zmiany wyglądu zabytku —
-  automatyczna ochrona, NIEZALEŻNA od formalnego wpisu
+  automatyczna ochrona, NIEZALEŻNA od formalnego wpisu; zakaz obejmuje TAKŻE
+  roboty objęte już pozwoleniem na budowę, zgłoszeniem lub inną decyzją
+  (art. 10a ust. 2)
 
-SANKCJE ZA NARUSZENIE (dwustopniowa procedura):
+SANKCJE ZA NARUSZENIE (dwustopniowa procedura; NIEZALEŻNIE od niej kara
+500–500 000 zł za działania z art. 36 ust. 1 pkt 1–1b i 3–5 bez pozwolenia
+lub niezgodnie z nim — art. 107d):
 
   KROK 1 — WSTRZYMANIE (art. 43): jeśli prace/roboty/badania
     wykonywane BEZ pozwolenia LUB niezgodnie z jego zakresem — WKZ
@@ -109,7 +124,7 @@ przepisy.gofin.pl).
 PODSTAWA: art. 5 ust. 1 pkt 4 + art. 9 ust. 1 Prawa budowlanego +
   Rozp. Ministra Infrastruktury z 12.04.2002 ws. warunków
   technicznych, jakim powinny odpowiadać budynki i ich usytuowanie
-  ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 20.09.2026
+  ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 21.09.2026
   (art. 66 ustawy o dostępności, 84 mies.; ELI DU/2002/690 NOT_IN_FORCE);
   nowe WT: Dz.U. 2026 poz. 1579 (w mocy od 1.12.2026; sprawy sprzed 1.12.2026 – § 394: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe) [VER: ELI DU/2026/1579, 2026-12-08]; dawne WT tylko w trybie
   art. 102a–102c PrBud (Dz.U. 2026 poz. 1161, 18 mies., oświadczenie
@@ -118,11 +133,11 @@ PODSTAWA: art. 5 ust. 1 pkt 4 + art. 9 ust. 1 Prawa budowlanego +
 
 ⚠️ ZASADA ABSOLUTNA (art. 9 ust. 1 PrBud): w przeciwieństwie do
   INNYCH wymogów techniczno-budowlanych (od których MOŻNA uzyskać
-  ODSTĘPSTWO w uzasadnionych przypadkach) — NIE MA MOŻLIWOŚCI
-  odstępstwa od przepisów zapewniających dostępność dla osób
-  niepełnosprawnych w obiektach użyteczności publicznej i
-  budownictwie wielorodzinnym — to NAJBARDZIEJ rygorystyczny wymóg
-  w całym Prawie budowlanym, bez wyjątków
+  ODSTĘPSTWO w szczególnie uzasadnionych przypadkach) — odstępstwo NIE
+  MOŻE powodować OGRANICZENIA DOSTĘPNOŚCI dla osób ze szczególnymi
+  potrzebami w obiektach użyteczności publicznej i budownictwie
+  wielorodzinnym; zakaz dotyczy SKUTKU, nie samego wniosku o odstępstwo
+  z rozwiązaniem zamiennym, które dostępności nie ogranicza
 
 KONKRETNE PARAMETRY TECHNICZNE (przykładowe, z rozporządzenia):
   □ Utwardzone dojście do wejść: WT 2002 — min. **150 CM**; nowe WT
@@ -158,8 +173,8 @@ EGZEKWOWANIE — DWA MECHANIZMY:
     braki: miejsca parkingowe dla niepełnosprawnych, dostęp na wyższe
     kondygnacje, przestrzeń manewrowa w pomieszczeniach
     higienicznosanitarnych)
-  → WNIOSEK PRAKTYCZNY: mimo BEZWZGLĘDNEGO charakteru wymogu
-    prawnego (bez możliwości odstępstwa), RZECZYWISTE wdrożenie w
+  → WNIOSEK PRAKTYCZNY: mimo SUROWEGO charakteru wymogu
+    prawnego (odstępstwo nie może ograniczyć dostępności), RZECZYWISTE wdrożenie w
     terenie jest DALEKIE od pełnej zgodności — warto to odnotować
     przy doradzaniu inwestorom/zarządcom, że sam PRZEPIS nie
     gwarantuje automatycznie zgodności w PRAKTYCE, i że odbiory mogą

@@ -20,7 +20,7 @@
 
 ## Ustanowienie
 
-Art. 2 ust. 1 — do ustanowienia wymagane są umowa zastawnicza (zastawca uprawniony do rozporządzania — zastawnik) **i** wpis do rejestru zastawów; ust. 2 — przedmiot może pozostać u zastawcy lub osoby trzeciej. Sama umowa nie tworzy zastawu.
+Art. 2 ust. 1 — do ustanowienia wymagane są umowa zastawnicza (zastawca uprawniony do rozporządzania — zastawnik) **i** wpis do rejestru zastawów; ust. 2 — przedmiot może pozostać u zastawcy lub osoby trzeciej. Sama umowa nie tworzy zastawu; umowa wymaga formy pisemnej pod rygorem nieważności (art. 3 ust. 1).
 
 ## Przedmiot zabezpieczenia
 
@@ -47,11 +47,12 @@ Przy wielu obciążeniach nie stosuj uproszczenia „pierwszy wierzyciel = pierw
 - przeniesienie zastawu rejestrowego jest związane z przeniesieniem wierzytelności zabezpieczonej i wymaga skutków rejestrowych wskazanych w ustawie;
 - art. 18 ust. 1 — wygaśnięcie wierzytelności → wygaśnięcie zastawu; ust. 2 — wyjątek, gdy umowa wskazuje stosunek prawny nowej wierzytelności, termin jego powstania (najwyżej **6 miesięcy** od wygaśnięcia) i najwyższą sumę (nie wyższą od ujawnionej w rejestrze);
 - art. 18a — wygaśnięcie i wykreślenie z urzędu po **20 latach** od wpisu, chyba że strony przedłużą (najwyżej o 10 lat) zmianą umowy złożoną do rejestru (brzmienie zmienia 2026/1073 od 2027-05-11);
+- art. 13 — **zbycie przedmiotu** wygasza zastaw, gdy nabywca nie wiedział i przy należytej staranności nie mógł wiedzieć o zastawie, albo gdy rzecz zwykle zbywana w działalności zastawcy została wydana nabywcy (chyba że nabył ją w celu pokrzywdzenia zastawnika);
 - po wygaśnięciu sprawdź podstawę i dokumenty wymagane do wykreślenia z rejestru.
 
 ## Zaspokojenie zastawnika
 
-Art. 21 — zasadą jest sądowe postępowanie egzekucyjne, o ile ustawa nie stanowi inaczej; art. 22 — przejęcie na własność tylko w przypadkach z ust. 1 i gdy przewiduje to umowa. Ustawa przewiduje też inne szczególne sposoby zaspokojenia, jeżeli spełniono ich ustawowe i umowne warunki. Przed użyciem przejęcia na własność, sprzedaży lub innego trybu pobierz aktualny Rozdział 6 oraz treść umowy zastawniczej.
+Art. 21 — zasadą jest sądowe postępowanie egzekucyjne, o ile ustawa nie stanowi inaczej; art. 22 — przejęcie na własność tylko w przypadkach z ust. 1 i gdy przewiduje to umowa. Przed trybem z art. 22 i 24 zastawnik zawiadamia zastawcę na piśmie; zastawca ma **7 dni** na zaspokojenie albo powództwo o ustalenie (po terminie nie uzyska zabezpieczenia) i od zawiadomienia nie rozporządza przedmiotem bez zgody zastawnika (art. 25). Ustawa przewiduje też inne szczególne sposoby zaspokojenia, jeżeli spełniono ich ustawowe i umowne warunki. Przed użyciem przejęcia na własność, sprzedaży lub innego trybu pobierz aktualny Rozdział 6 oraz treść umowy zastawniczej.
 
 ## Rejestr i postępowanie
 

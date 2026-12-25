@@ -19,7 +19,7 @@ Kolejność przeglądu dla każdego typu: (1) kwalifikacja — czy nazwa odpowia
 | Raty (osoba fizyczna) | natychmiastowa wymagalność tylko na piśmie przy zawarciu, zwłoka ≥ 2 raty i > 1/5 ceny; gorsze postanowienia nieważne | 583, 586, 587 |
 | Pierwokup / odkup | pierwokup: postanowienia udaremniające bezskuteczne wobec uprawnionego; odkup maks. 5 lat | 593, 600 |
 | Dostawa | forma pisemna dowodowa; kontrola produkcji; odstąpienie przy opóźnieniu rozpoczęcia | 606, 608, 610–611 |
-| Przedawnienie ceny | 2 lata (sprzedawca w zakresie przedsiębiorstwa) | 554 |
+| Przedawnienie ceny | 2 lata (sprzedawca w zakresie przedsiębiorstwa), z końcem na ostatni dzień roku kalendarzowego | 554, 118 zd. 2 |
 
 ## B. Dzierżawa, użyczenie (art. 693–719)
 
@@ -30,7 +30,7 @@ Kolejność przeglądu dla każdego typu: (1) kwalifikacja — czy nazwa odpowia
 | Obowiązki dzierżawcy | prawidłowa gospodarka, przeznaczenie, naprawy niezbędne; poddzierżawa tylko za zgodą | 696–698 |
 | Czynsz | termin płatności (inaczej z dołu, półrocznie); obniżenie przy znacznym spadku przychodu | 699, 700 |
 | Wypowiedzenie | zwłoka ≥ 2 pełne okresy płatności (czynsz roczny — ponad 3 miesiące) + dodatkowy 3-miesięczny termin; okresy ustawowe (grunt rolny rok na koniec roku dzierżawnego) | 703, 704 |
-| Grunt rolny | sprawdź ustawę o kształtowaniu ustroju rolnego (pierwokup dzierżawcy, KOWR) → DR-10 | — |
+| Grunt rolny | sprawdź ustawę o kształtowaniu ustroju rolnego, t.j. Dz.U. 2026 poz. 941: pierwokup dzierżawcy przy umowie pisemnej z datą pewną, wykonywanej co najmniej 3 lata, gdy grunt wchodzi w skład jego gospodarstwa rodzinnego; w braku — KOWR (przepis czytaj z ELI, moduł w DR-02: mod-ustawa-ksztaltowanie-ustroju-rolnego) | 3 ust. 1 i 4 u.k.u.r. |
 | Użyczenie | zwrot przed terminem, gdy rzecz potrzebna użyczającemu z przyczyn nieprzewidzianych; roszczenia — 1 rok od zwrotu | 716, 719 |
 
 ### B.1 Udostępnienie lokalu w umowie głównej (delegowanie, biuro dla wykonawcy) — dodane 2026-12-21
@@ -58,9 +58,9 @@ Przed powołaniem przepisu w umowie lub opinii pobierz brzmienie z ELI na dzień
 |---|---|---|
 | Komis | w imieniu własnym na rachunek komitenta; cena minimalna — różnica obciąża komisanta; prowizja z chwilą otrzymania rzeczy albo ceny | 765, 768, 772 |
 | Przewóz | odszkodowanie do zwykłej wartości; rzeczy cenne — tylko gdy podano właściwości; zapłata należności przewoźnika i przyjęcie bez zastrzeżeń wygaszają roszczenia (niewidoczne uszkodzenia — zawiadomienie w tydzień); ograniczenia nie działają przy winie umyślnej / rażącym niedbalstwie | 788, 791 |
-| Przewóz — prawo szczególne | krajowy drogowy: Prawo przewozowe; międzynarodowy: CMR; KC subsydiarnie | — |
+| Przewóz — prawo szczególne | krajowy odpłatny drogowy, kolejowy i in. (bez morskiego, lotniczego i konnego): Prawo przewozowe, t.j. Dz.U. 2024 poz. 1262 — przed pozwem reklamacja albo wezwanie do zapłaty (75), utrata roszczeń z ubytku lub uszkodzenia przy przyjęciu bez zastrzeżeń (76), z wyjątkami, m.in. szkoda niewidoczna z zewnątrz: w 7 dni od odbioru zażądać ustalenia stanu przesyłki, przedawnienie 1 rok, zwłoka bez ubytku i uszkodzenia 2 miesiące (77); międzynarodowy drogowy: CMR; KC subsydiarnie | 1, 75–77 Pr.przew. |
 | Spedycja | odpowiedzialność za przewoźników — chyba że brak winy w wyborze; spedytor przewożący sam = przewoźnik | 799, 800 |
-| Przedawnienie | przewóz osób i rzeczy, spedycja — 1 rok (różny początek biegu) | 778, 792, 803 |
+| Przedawnienie | przewóz osób i rzeczy, spedycja — 1 rok (różny początek biegu); skład — 1 rok; rzeczy wniesione do hotelu — 6 miesięcy od wiedzy o szkodzie, najwyżej rok od końca korzystania z usług, i niezwłoczne zawiadomienie pod rygorem wygaśnięcia | 778, 792, 803, 859⁹, 847, 848 |
 | Przechowanie | zakaz używania i oddania innej osobie; depozyt nieprawidłowy → pożyczka | 839–841, 845 |
 | Skład | konserwacja obowiązkowa (przeciwne postanowienie nieważne); limit do zwykłej wartości, chyba że wina umyślna / rażące niedbalstwo; ubezpieczenie tylko na zlecenie | 855, 856 |
 | Hotel | wyłączenie odpowiedzialności umową lub ogłoszeniem bezskuteczne; należności hotelu i gastronomii — 2 lata | 846 § 5, 851 |

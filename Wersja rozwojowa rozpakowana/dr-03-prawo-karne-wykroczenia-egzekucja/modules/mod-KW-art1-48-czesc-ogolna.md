@@ -11,7 +11,7 @@ NAJPILNIEJSZĄ pozostałą po F-67 lukę pokrycia Kodeksu wykroczeń — częś�
 ogólna (art. 1–48) była CAŁKOWICIE nieobecna jako osobny, systematyczny
 moduł, mimo że stanowi podstawę kwalifikacji dla KAŻDEJ sprawy
 wykroczeniowej (rekomendacja priorytetowa #2 raportu pokrycia KW,
-`references/raporty-pokrycia-2026-08-13/raport-pokrycia-KW.md`).
+`audyt-systemu-v4/references/raporty-pokrycia-2026-08-13/raport-pokrycia-KW.md`).
 
 > ⛔ NIE DUBLUJ: część szczególną (rozdziały VIII-XIX) — patrz
 > `mod-KW-art49-64-porzadek-publiczny.md`, `mod-KW-art70-118-bezpieczenstwo-osoba-zdrowie.md`,
@@ -57,10 +57,7 @@ do 5000 zł** lub nagany.
 można mu przypisać winy** w czasie czynu.
 ⚠️ W przeciwieństwie do KK (art. 1 §2 — "znikoma szkodliwość" jako odrębna
 przesłanka wyłączająca), **KW nie zawiera wprost przesłanki znikomej
-szkodliwości** jako wyłączającej odpowiedzialność — TK w postanowieniu
-z 1.03.2017 r. umorzył postępowanie ws. zbadania tej luki (formalne
-umorzenie, NIE rozstrzygnięcie merytoryczne — nie traktować jako
-potwierdzenia zgodności z Konstytucją). W praktyce orzeczniczej niska
+szkodliwości** jako wyłączającej odpowiedzialność. W praktyce orzeczniczej niska
 szkodliwość społeczna czynu bywa uwzględniana przy wymiarze kary (art. 33)
 lub jako podstawa odstąpienia od ukarania, nie jako odrębny kontratyp.
 
@@ -80,8 +77,12 @@ wolności = grzywna 10–250 zł, jeśli ustawa nie przewiduje aresztu ani
 ograniczenia wolności za ten czyn).
 
 ### Art. 3–6 — miejsce i czas popełnienia, obowiązywanie w czasie
-Zasady analogiczne do KK — czyn uważa się za popełniony w czasie, w którym
-sprawca działał lub zaniechał działania, do którego był obowiązany.
+Czyn uważa się za popełniony w czasie, w którym sprawca działał lub
+zaniechał działania, do którego był obowiązany (art. 4 § 1). Za wykroczenie
+popełnione ZA GRANICĄ odpowiada się tylko, gdy przepis szczególny tak
+stanowi (art. 3 § 2).
+⚠️ Art. 5 — odwrotnie niż w KK: wykroczenie można popełnić umyślnie LUB
+NIEUMYŚLNIE, chyba że ustawa przewiduje odpowiedzialność tylko za umyślne.
 
 ### Art. 7 — błąd (kontratyp)
 §1: nieświadomość, że czyn jest zagrożony karą, NIE wyłącza
@@ -226,6 +227,10 @@ aktualny katalog w §1a na ISAP przed każdym wymiarem grzywny w sprawie
 komunikacyjnej.
 
 ### Art. 25–27 — wykonanie grzywny, przeszkody w orzekaniu aresztu
+Art. 25: przy bezskutecznej egzekucji grzywny sąd może zamienić ją na pracę
+społecznie użyteczną (tydzień – 2 miesiące); zastępczy areszt dopiero, gdy
+ukarany nie wyraża zgody lub uchyla się od pracy albo zamiana jest niemożliwa
+lub niecelowa (1 dzień = 20–150 zł, najwyżej 30 dni); służy zażalenie (§ 4).
 Art. 26: nie można wymierzyć aresztu (ani zastępczego), jeżeli warunki
 osobiste sprawcy UNIEMOŻLIWIAJĄ odbycie tej kary. Art. 27: od zastępczej
 kary aresztu sprawca może być UWOLNIONY w każdym czasie przez wpłacenie
@@ -254,7 +259,9 @@ OBLIGATORYJNY, § 3; przy § 1a i 2 — fakultatywny, inne pojazdy, § 4).
 §1: obejmuje narzędzia lub inne przedmioty, które SŁUŻYŁY lub były
 PRZEZNACZONE do popełnienia wykroczenia, a jeżeli przepis szczególny tak
 stanowi — także przedmioty pochodzące BEZPOŚREDNIO lub POŚREDNIO z
-wykroczenia.
+wykroczenia. §2: przedmioty NIEBĘDĄCE własnością sprawcy — tylko, gdy
+przepis szczególny tak stanowi. §5: nie orzeka się przy niewspółmierności
+do wagi czynu (wyjątek: przedmiot pochodzący bezpośrednio z wykroczenia).
 
 ### Art. 31 — podanie orzeczenia do publicznej wiadomości
 Orzeka się, gdy może to mieć ZNACZENIE WYCHOWAWCZE — ogłoszenie w zakładzie
@@ -340,6 +347,8 @@ całości. Art. 43: nie stosuje się do karanego w ciągu 2 lat za podobny czyn 
 przy czynie chuligańskim, chyba że zachodzą wyjątkowe okoliczności. Art. 44:
 podobne przestępstwo lub wykroczenie w okresie próby — OBLIGATORYJNE
 zarządzenie wykonania, inne — fakultatywne; na postanowienie zażalenie.
+Brak zarządzenia w okresie próby i 2 dalszych miesiącach → ukaranie uważa
+się za niebyłe (art. 44 § 3).
 
 ---
 

@@ -1,6 +1,10 @@
 # CHANGELOG — dr-10-zdrowie-farmacja-zywnosc-rolnictwo
 
+- 3.99 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
+- 3.98 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 3.97 (2026-12-24): Wiersze aktów: zawód farmaceuty (2025/608), dawna ustawa o ochronie zdrowia zwierząt (2023/1075)
+
+- 3.97 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 3.96 (2026-12-23): Uzupełnienia modułów: KRUS art. 16, podmioty zbiorowe art. 4a, sygnaliści, zdrowie zwierząt i schroniska, sumy kontrolne
 - 3.95 (2026-12-23): Uzupełnienia: FKZM (kwoty od 6.09.2026 u źródła), AMLR art. 19 (3000 EUR), bezczynność przy petycjach, nowela o wodociągach 2026/605, znaki drogowe, KRUS art. 5a–46
 - 3.94 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury

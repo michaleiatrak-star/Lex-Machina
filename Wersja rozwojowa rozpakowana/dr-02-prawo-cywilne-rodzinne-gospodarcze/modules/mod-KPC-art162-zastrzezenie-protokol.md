@@ -8,7 +8,7 @@ data: 2026-08-22
 
 # KPC art. 162 — ZASTRZEŻENIE DO PROTOKOŁU (PREKLUZJA ZARZUTÓW PROCESOWYCH)
 
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468.
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1; poprawka: pouczenie strony niezastępowanej — art. 210 § 2¹, nie art. 172). **Zmiany KPC po t.j. 2026/468 (ELI 2026-12-16; w mocy, o ile nie oznaczono [OD …]):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). **Przyszła:** 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.) — przejściowy art. 2: sprawy, w których odwołanie wniesiono przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się. Brzmienie po zmianie: tekst nowelizacji w ELI.
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -109,7 +109,7 @@ to najsilniejszy element podobieństwa między obiema procedurami.
   jeśli dopuszczalne w danej kategorii spraw) — rygoru § 2 NIE
   stosuje się wprost do niej; ⭐ ale sąd ma **obowiązek pouczenia** tej
   strony o treści art. 162 § 1 na podstawie art. 210 § 2¹ KPC
-  (przepis wprowadzony tą samą nowelą — pouczenie obejmuje łącznie
+  (przepis zmieniony tą samą nowelą — pouczenie obejmuje łącznie
   art. 162 § 1, art. 205¹² § 2, art. 229 i art. 230 KPC).
 - ⭐⭐ **Pułapka zmiany pełnomocnika w toku sprawy:** jeśli strona była
   reprezentowana w chwili uchybienia, a następnie pełnomocnictwo
@@ -151,10 +151,12 @@ jest zerowy, koszt jego pominięcia przy niekorzystnej linii
 orzeczniczej to utrata zarzutu.
 
 **Adresat przepisu — sąd pierwszej instancji** (wyrok SN III UK 7/19):
-przepis art. 162 odnosi się do uchybień sądu I instancji; zastrzeżenie
-zgłasza się na posiedzeniu, na którym doszło do uchybienia, a nie
-dopiero po jego zamknięciu (w obecnym brzmieniu § 1: najpóźniej na
-kolejnym posiedzeniu).
+przepis art. 162 odnosi się do uchybień sądu I instancji. W tej sprawie
+(dawne brzmienie) SN przyjął, że strona NIEOBECNA na rozprawie, na której
+sąd oddalił jej wniosek dowodowy i zamknął rozprawę, NIE traci zarzutu —
+pod warunkiem wniosku z art. 380 KPC w apelacji. W obecnym brzmieniu
+zastrzeżenie zgłasza się najpóźniej na kolejnym posiedzeniu (§ 1), a brak
+winy wyłącza rygor (§ 3).
 
 **Cel instytucji** (wyrok SN IV CSK 340/06): aktywne współdziałanie stron
 w eliminacji uchybień bez przenoszenia ich do instancji nadrzędnej,
@@ -194,7 +196,8 @@ mechanizmu opisanego dla art. 380 KPC w module
 `mod-KPC-prawomocnosc-granice-apelacji.md` w kontekście przywrócenia
 terminu — ⭐ to ten sam wzorzec proceduralny co luka SPH-B naprawiona
 w F-13, sesja 2026-08-21). Zgłoszenie prawidłowego zastrzeżenia z
-art. 162 jest **warunkiem wstępnym** skuteczności takiego wniosku o
+art. 162 jest — dla strony zastępowanej przez zawodowego pełnomocnika
+(art. 162 § 2) — **warunkiem wstępnym** skuteczności takiego wniosku o
 kontrolę na podstawie art. 380 — brak zastrzeżenia zamyka tę drogę
 razem z bezpośrednim zarzutem apelacyjnym.
 

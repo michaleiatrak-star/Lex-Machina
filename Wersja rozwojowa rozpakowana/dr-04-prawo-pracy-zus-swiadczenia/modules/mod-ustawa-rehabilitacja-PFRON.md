@@ -147,12 +147,12 @@ Stosuj bezwzględnie `shared/DISABILITY-FUNCTIONAL-ASSESSMENT.md`.
 ### Akty do kontroli ISAP
 
 - ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych;
-- rozporządzenie w sprawie orzekania o niepełnosprawności i stopniu niepełnosprawności;
+- rozporządzenie w sprawie orzekania o niepełnosprawności i stopniu niepełnosprawności (t.j. Dz.U. 2026 poz. 677);
 - ustawa o świadczeniu wspierającym;
 - akty PFRON;
 - ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami;
 - KPA, jeżeli procedura administracyjna;
-- KPC, jeżeli odwołanie do sądu pracy i ubezpieczeń społecznych.
+- KPC przy orzeczeniach o niepełnosprawności: powiatowy zespół → wojewódzki zespół (art. 6 ust. 1; odwołanie w 14 dni od doręczenia, za pośrednictwem powiatowego zespołu — § 16 ust. 1 rozporządzenia) → odwołanie do sądu pracy i ubezpieczeń społecznych (art. 6c ust. 8), sąd rejonowy (art. 477⁸ § 2 pkt 4 KPC), miesiąc od doręczenia (art. 477⁹ § 1 KPC) — nie WSA.
 
 ### Matryca funkcjonalna
 
@@ -212,8 +212,10 @@ web_search: "świadczenie uzupełniające 500+ kwota kryterium dochodowe 2025 20
 ```
 □ Ukończone 18 lat
 □ Orzeczenie o niezdolności do samodzielnej egzystencji
-  LUB o całkowitej niezdolności do pracy i niezdolności do samodzielnej egzystencji
-□ Łączna wysokość świadczeń emerytalno-rentowych ≤ kryterium dochodowego
+  LUB o całkowitej niezdolności do pracy (także w gospodarstwie rolnym) albo do służby — każdorazowo
+  wraz z niezdolnością do samodzielnej egzystencji
+□ Brak świadczeń pieniężnych ze środków publicznych ALBO ich suma (o charakterze innym niż jednorazowe, brutto,
+  z emeryturą i rentą zagraniczną; bez m.in. zasiłku pielęgnacyjnego i świadczenia wspierającego — art. 2 ust. 2) ≤ kryterium
   (kryterium: weryfikuj aktualną kwotę przez web_search — zmienia się rokrocznie)
 ```
 
@@ -222,9 +224,12 @@ web_search: "świadczenie uzupełniające 500+ kwota kryterium dochodowe 2025 20
 ```
 Świadczenie uzupełniające: max 500 zł miesięcznie
 Zasada złotówka za złotówkę: przekroczenie kryterium → redukcja o kwotę przekroczenia
-Organ: ZUS (ubezpieczeni) / KRUS (rolnicy)
+Organ: ten, który wypłaca świadczenie emerytalno-rentowe albo rentę socjalną (ZUS, KRUS, organ mundurowy); pozostali — ZUS (art. 3 ust. 1); przy zbiegu świadczeń — organ, który wypłaca dodatek pielęgnacyjny (art. 5)
 Wniosek: formularz ZUS SU lub KRUS SU
-Odwołanie: do SO wydziału pracy i ubezpieczeń społecznych (przez ZUS) — termin 1 miesiąc
+Odwołanie: do SO wydziału pracy i ubezpieczeń społecznych (przez organ, który wydał decyzję) — termin 1 miesiąc;
+  wcześniej wnieś w 14 dni sprzeciw od orzeczenia lekarza orzecznika (do 2026-12-31 rozpatruje komisja lekarska,
+  od 2027-01-01 inny lekarz orzecznik — art. 85f SUS) — sąd odrzuci odwołanie oparte
+  wyłącznie na zarzutach do niezaskarżonego orzeczenia (art. 477⁹ § 3¹ KPC)
 ```
 
 ---
@@ -233,6 +238,8 @@ Odwołanie: do SO wydziału pracy i ubezpieczeń społecznych (przez ZUS) — te
 
 > ⛔ TEMAT BARDZO ŚWIEŻY I W TOKU — sytuacja rozwija się w czasie
 > rzeczywistym (ostatnie źródła sprzed ~4-7 dni w chwili tej sesji).
+> ⚡ AKTUALIZACJA 2026-12-23: przepisy uchwalono — ustawa z 17.07.2026, Dz.U. 2026 poz. 1102, w mocy od
+> 19.08.2026 (sekcja 3, status nowelizacji).
 > ZWERYFIKUJ AKTUALNY STAN przed każdym użyciem — poniższy opis to
 > ZDJĘCIE SYTUACJI na 20.07.2026, NIE ostateczny stan prawny.
 
@@ -266,7 +273,7 @@ Odwołanie: do SO wydziału pracy i ubezpieczeń społecznych (przez ZUS) — te
 FORMALNIE należy do SKARBU PAŃSTWA — PFRON NIE MÓGŁ go po prostu
 PRZEKAZAĆ osobom z niepełnosprawnością bez PODSTAWY PRAWNEJ do
 NIEODPŁATNEGO przekazania mienia będącego rezerwą strategiczną —
-STĄD konieczność UCHWALENIA nowych przepisów przez Sejm
+podstawę dał dopiero art. 2 ustawy Dz.U. 2026 poz. 1102 (od 19.08.2026)
 ```
 
 ### 3. ⭐⭐ "REAKTYWACJA LIKWIDACYJNA" — mechanizm od 10.06.2026 r.
@@ -309,12 +316,14 @@ STĄD konieczność UCHWALENIA nowych przepisów przez Sejm
   ANEKSOWAĆ umowy DO KOŃCA 2028 r. i w tym okresie PRZEJĄĆ sprzęt na
   własność, analogicznie do nowych beneficjentów
 
-□ STATUS NOWELIZACJI (druk 2701): ⚠️ NA DZIEŃ TEJ SESJI (20.07.2026)
-  — projekt WCIĄŻ PROCEDOWANY w Sejmie, NIE uchwalony — WEDŁUG
-  zapowiedzi ma zostać uchwalony DO KOŃCA 2027 r. (⚠️ inne źródło
-  wskazuje termin "do końca 2026 r." dla WYGASZENIA programu — MOŻLIWA
-  ROZBIEŻNOŚĆ dat między "wygaszeniem" a "uchwaleniem przepisów
-  likwidacyjnych" — te to DWA RÓŻNE terminy, NIE mylić)
+□ STATUS NOWELIZACJI (druk 2701): UCHWALONA — ustawa z 17.07.2026, Dz.U. 2026 poz. 1102, w mocy od 19.08.2026:
+  → do 31.12.2028 PFRON może nieodpłatnie przekazywać osobom niepełnosprawnym i rodzinom z taką osobą sprzęt
+    z udostępnionej mu rezerwy strategicznej (art. 2 ust. 1)
+  → podstawa: decyzja Prezesa Zarządu PFRON, do której nie stosuje się KPA (ust. 2); sprzeciw ministra właściwego
+    do spraw wewnętrznych w 14 dni ją blokuje (ust. 6)
+  → pisemna umowa o nieodpłatnym przekazaniu (ust. 8), bez danin publicznych (ust. 9)
+  → ustawa nie przewiduje kaucji ani warunku 12 miesięcy — to zasady programu PFRON
+  → art. 47a–47b ustawy o rehabilitacji uchylone od 1.01.2029
 
 □ WYPOŻYCZANIE W PIERWSZEJ KOLEJNOŚCI: wózki o napędzie RĘCZNYM
   (rozważano też uruchomienie wypożyczania wózków/skuterów/napędów
@@ -335,9 +344,8 @@ STĄD konieczność UCHWALENIA nowych przepisów przez Sejm
 □ Czy klient ma ZEPSUTY sprzęt z wcześniejszej partii (ryzyko
   akumulatorów) — ustal czy to jego sprzęt jest objęty ryzykiem
   wskazanym w informacji sejmowej (80% niesprawnych bez wymiany baterii)
-□ ZAWSZE zweryfikuj AKTUALNY status legislacyjny druku 2701 PRZED
-  doradzaniem klientowi w oparciu o mechanizm "reaktywacji
-  likwidacyjnej" — sytuacja jest W TOKU i może się zmienić
+□ Czy klient chce przejąć sprzęt NA WŁASNOŚĆ — podstawą jest art. 2 ustawy Dz.U. 2026 poz. 1102 (do 31.12.2028):
+  decyzja Prezesa Zarządu PFRON i pisemna umowa o nieodpłatnym przekazaniu; warunki naboru sprawdź w PFRON
 ```
 
 ### 5. Literatura i źródła (zweryfikowane online 2026-07-20)

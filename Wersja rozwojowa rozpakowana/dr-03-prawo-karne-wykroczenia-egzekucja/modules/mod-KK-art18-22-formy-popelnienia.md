@@ -63,6 +63,11 @@ niespodziewanie używa przemocy) — pozostali odpowiadają TYLKO za
 uzgodniony zakres, chyba że eksces był OBJĘTY ICH ŚWIADOMOŚCIĄ jako
 możliwy wariant przebiegu zdarzenia (dolus eventualis co do ekscesu).
 
+⚠️ **Okoliczność osobista będąca znamieniem (art. 21 § 2 KK)** — np. szczególna
+właściwość sprawcy przy przestępstwie indywidualnym: współdziałający odpowiada
+za ten czyn, jeżeli o okoliczności WIEDZIAŁ, choć go nie dotyczy; sąd może
+zastosować nadzwyczajne złagodzenie kary (§ 3).
+
 ---
 
 ## DRZEWO F.2 — PODŻEGANIE (art. 18 §2 KK)
@@ -134,6 +139,10 @@ Sąd wymierza karę w granicach zagrożenia przewidzianego za sprawstwo
 nadzwyczajne złagodzenie kary (art. 19 §2) — nie dotyczy podżegacza. Gdy
 czynu głównego nawet nie usiłowano, obie formy korzystają z art. 22 §2
 (złagodzenie albo odstąpienie od wymierzenia kary).
+
+**Czynny żal współdziałającego (art. 23 KK):** kto dobrowolnie ZAPOBIEGŁ dokonaniu
+czynu — nie podlega karze (§1); kto tylko dobrowolnie STARAŁ SIĘ zapobiec — sąd MOŻE
+zastosować nadzwyczajne złagodzenie (§2). Nie dotyczy prowokatora (art. 24 KK).
 
 ---
 

@@ -17,7 +17,8 @@ Znaleziska (do odczytu przepisu, nie automatycznej poprawki):
 Decyzja po odczycie: `--potwierdz PLIK --zapisz` → rejestr `references/KONTROLA-TRESCI.json`, pole `decyzje`
 (klucz = skrót wiersza, akt i artykuł). Zmiana wiersza, tekstu jednolitego albo brzmienia artykułu unieważnia decyzję — wiersz wraca do odczytu.
 Zgodność wartości nie dowodzi, że moduł poprawnie opisuje przesłanki: poziom `odczyt` w rejestrze ma tylko
-artykuł przeczytany w całości, poziom `mechaniczna` — porównany skryptem.
+artykuł przeczytany w całości, poziom `mechaniczna` — porównany skryptem. `odczyt`: data, sha modułu po odczycie,
+akty z artykułami, inne źródła, pozycje nieodczytane; `--sprawdz` podaje liczbę modułów z odczytem.
 Kod wyjścia: 0 brak, 1 znaleziska/FAIL, 2 błąd ELI.
 """
 from __future__ import annotations
@@ -489,6 +490,9 @@ def sprawdz_offline(root: Path, rej: dict) -> int:
             zle += 1
     art = sum(len(v) for m in rej["moduly"].values() for v in m["mechaniczna"].values())
     print(f"MODULY={len(rej['moduly'])} ARTYKULY={art} DECYZJE={len(rej['decyzje'])} OTWARTE={zle} DO_KONTROLI={uwagi}")
+    odcz = {k: m for k, m in rej["moduly"].items() if m.get("odczyt")}
+    po = sum(m["odczyt"].get("sha") != m["sha"] for m in odcz.values())
+    print(f"ODCZYT_W_CALOSCI={len(odcz)}/{len(rej['moduly'])} ZMIENIONE_PO_ODCZYCIE={po}")
     return 1 if zle else 0
 
 

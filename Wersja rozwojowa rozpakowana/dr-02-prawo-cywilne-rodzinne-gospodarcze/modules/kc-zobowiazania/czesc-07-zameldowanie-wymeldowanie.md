@@ -1,7 +1,8 @@
 # KC — część 7: zameldowanie i wymeldowanie
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
+**Akt:** UEL (ustawa o ewidencji ludności) — t.j. Dz.U. 2026 poz. 384 (przyszłe: 2026/1206 [OD 2027-01-11: 2026/1206] — art. 23m ust. 1 pkt 3, 49a ust. 1; 2026/1656 [OD 2027-01-12: 2026/1656] — art. 49a (nowe brzmienie; udostępnianie z rejestru PESEL danych dowodów osobistych bankom, SKOK, firmom inwestycyjnym, TFI, zakładom ubezpieczeń); 2026/1733 [OD 2027-06-19: 2026/1733] — art. 46 ust. 1 pkt 2); sprawdzone z t.j. w ELI 2026-12-22.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
 
 > Część modułu `mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md`
@@ -18,7 +19,9 @@ wymeldowania NIŻEJ, ta sama tematyka od strony "wejścia", nie
 "wyjścia")
 
 ```
-PODSTAWA: ustawa z 24.09.2010 o ewidencji ludności, art. 24/27/28/33
+PODSTAWA: ustawa z 24.09.2010 o ewidencji ludności (t.j. Dz.U. 2026 poz. 384),
+  art. 24/25/27/28/33/35/41; pobyt CZASOWY obywatela polskiego podlega
+  meldunkowi dopiero, gdy trwa ponad 3 miesiące (art. 25 ust. 4)
 
 OBOWIĄZEK I TERMIN: KAŻDA osoba przebywająca w Polsce (obywatel PL
   lub cudzoziemiec z UE/EFTA/Szwajcarii) musi zameldować się
@@ -33,8 +36,8 @@ OBOWIĄZEK I TERMIN: KAŻDA osoba przebywająca w Polsce (obywatel PL
 
 ⭐⭐ KLUCZOWA ASYMETRIA — KTO MOŻE ZAMELDOWAĆ KOGO (odpowiedź na
   pytanie "czy zameldowanie wymaga zgody właściciela"):
-  → WŁAŚCICIEL: najszersze uprawnienia — może zameldować SIEBIE i
-    DOWOLNĄ inną osobę, BEZ ograniczeń pokrewieństwa
+  → WŁAŚCICIEL: melduje SIEBIE i potwierdza pobyt DOWOLNEJ osoby, która
+    faktycznie mieszka w lokalu, bez ograniczeń pokrewieństwa
   → NAJEMCA: może zameldować SIEBIE SAMEGO na podstawie SAMEJ umowy
     najmu — ⚠️ ZGODA WŁAŚCICIELA DO WŁASNEGO ZAMELDOWANIA NAJEMCY
     NIE JEST WYMAGANA (wystarczy sama umowa jako dokument
@@ -42,25 +45,30 @@ OBOWIĄZEK I TERMIN: KAŻDA osoba przebywająca w Polsce (obywatel PL
     umowa najmu (np. umowa na 12 miesięcy = zameldowanie na pobyt
     czasowy na rok, WYGASA automatycznie z końcem tego okresu, BEZ
     odrębnej procedury wymeldowania)
-  → ABY najemca zameldował KOGOŚ INNEGO (np. członka rodziny,
-    partnera) — WYMAGANA jest PISEMNA ZGODA WŁAŚCICIELA lokalu —
-    TU zgoda JEST konieczna, w przeciwieństwie do zameldowania
-    samego najemcy
+  → Osoba BEZ własnego tytułu (np. partner, członek rodziny najemcy):
+    potrzebne POTWIERDZENIE POBYTU właściciela ALBO innego podmiotu z
+    tytułem prawnym do lokalu — może nim być NAJEMCA (art. 28 ust. 2);
+    ustawa meldunkowa nie wymaga dodatkowej zgody właściciela, ale umowa
+    najmu może ograniczać wprowadzanie innych osób
   → PEŁNOMOCNIK: może dokonać zameldowania W IMIENIU osoby
     zameldowanej LUB w imieniu osoby potwierdzającej pobyt
     (właściciela), na podstawie PISEMNEGO pełnomocnictwa
-    obejmującego WPROST czynność meldunkową
+    obejmującego WPROST czynność meldunkową; WYJĄTEK: cudzoziemiec
+    bez numeru PESEL, niewymieniony w art. 41 ust. 1–2a i nieobjęty
+    Umową o wystąpieniu Zjednoczonego Królestwa z UE, musi stawić się
+    OSOBIŚCIE (art. 40 ust. 3)
 
 DOKUMENTY: dowód osobisty/paszport + formularz zgłoszenia + DOKUMENT
   POTWIERDZAJĄCY TYTUŁ PRAWNY do lokalu (akt notarialny, umowa
   najmu, umowa użyczenia) — POTWIERDZENIE POBYTU przez
-  właściciela/uprawnionego: czytelny podpis z datą (na formularzu
-  LUB dokumencie odrębnym) — BEZ OBOWIĄZKU osobistego stawiennictwa
+  właściciela/uprawnionego: podpis na formularzu (wersja papierowa) albo
+  załączone oświadczenie elektroniczne, z dokumentem tytułu prawnego — BEZ OBOWIĄZKU osobistego stawiennictwa
   właściciela w urzędzie
 
 KOSZT: SAMO zameldowanie jest BEZPŁATNE — opłata pojawia się
   WYŁĄCZNIE przy wydaniu ZAŚWIADCZENIA na WNIOSEK: **17 ZŁ** opłaty
-  skarbowej za zaświadczenie o zameldowaniu na pobyt CZASOWY;
+  skarbowej za zaświadczenie o zameldowaniu na pobyt CZASOWY (pobrane
+  przy zameldowaniu przez e-usługę — bezpłatne, art. 32 ust. 8);
   zaświadczenie o zameldowaniu na pobyt STAŁY — urząd wydaje Z
   URZĘDU, BEZPŁATNIE
 

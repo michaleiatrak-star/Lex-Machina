@@ -1,7 +1,7 @@
 # Moduł — Kontrola podatkowa (Dział VI Ordynacji podatkowej)
 
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -30,7 +30,7 @@ PORÓWNAWCZA
 | Wszczęcie | PO 7 dniach, PRZED 30 dniem OD doręczenia zawiadomienia | Z CHWILĄ doręczenia UPOWAŻNIENIA |
 | SPRZECIW przedsiębiorcy | ⭐⭐⭐ MOŻLIWY (3 dni ROBOCZE; art. 59 Prawa przedsiębiorców) | BRAK tego mechanizmu (art. 65 pkt 2 Prawa przedsiębiorców) |
 | Cel (W ZAŁOŻENIU) | STANDARDOWA weryfikacja | WYKRYWANIE poważnych uchybień (karuzele VAT) |
-| Zakończenie | PROTOKÓŁ kontroli | WYNIK kontroli |
+| Zakończenie | PROTOKÓŁ kontroli (kontrola kończy się w dniu jego doręczenia; zastrzeżenia lub wyjaśnienia z wnioskami dowodowymi — 14 dni od doręczenia, brak = przyjęcie, że ustaleń się nie kwestionuje; art. 291 § 1, 3 i 4 OP) | WYNIK kontroli |
 
 ⭐ PODMIOT kontrolowany: kontrola PODATKOWA MOŻE być przeprowadzana
   U KAŻDEGO przedsiębiorcy — POWÓD wszczęcia NIE MUSI być
@@ -66,7 +66,9 @@ PORÓWNAWCZA
 ⭐ MIEJSCE prowadzenia CZYNNOŚCI: siedziba KONTROLOWANEGO, miejsce
   przechowywania DOKUMENTACJI, miejsca PROWADZENIA działalności —
   MOŻLIWE RÓWNIEŻ W siedzibie ORGANU podatkowego, ALE TYLKO za
-  ZGODĄ podatnika (⚠️ RÓŻNICA względem kontroli celno-skarbowej,
+  ZGODĄ podatnika (art. 285b OP; wyjątek: u MIKROprzedsiębiorcy, po czynnościach
+  na miejscu, analiza dokumentów i protokół bez zgody — art. 55 ust. 6a
+  Prawa przedsiębiorców) (⚠️ RÓŻNICA względem kontroli celno-skarbowej,
   gdzie TAKA zgoda NIE jest wymagana)
 
 ⭐ WYJĄTEK — kontrola BEZ uprzedniego zawiadomienia: katalog w
@@ -93,6 +95,11 @@ PORÓWNAWCZA
 ⭐⭐ PODSTAWA: tylko naruszenie przepisów wymienionych w art. 59 ust. 1
   (art. 48 ust. 1–11, art. 49, 50 ust. 1 i 5, 51 ust. 1, 54 ust. 1,
   55 ust. 1 i 2, 55a, 58), nie sama niezgoda na kontrolę
+  ⛔ Art. 55a (częstotliwość kontroli według kategorii ryzyka) NIE dotyczy
+  kontroli organów KAS, w tym naczelnika US (art. 55a ust. 3 pkt 1)
+  Limit z art. 55 ust. 1 (kontrole organu w roku kalendarzowym, dni robocze):
+  mikro 6, mały 18, średni 24, pozostali 48; wyjątki w ust. 2, wydłużenie
+  do dwukrotności w ust. 4–6a
 
 ⭐ WYMOGI FORMALNE: sprzeciw MUSI zawierać STOSOWNE uzasadnienie —
   PRZEDSIĘBIORCA MUSI RÓWNIEŻ ZAWIADOMIĆ NA PIŚMIE kontrolujących O
@@ -133,11 +140,15 @@ DEREGULACYJNY (BRZOSKI)
      terminu do dnia zakończenia kontroli (art. 54 § 1 pkt 7c; wyłączenia
      z terminu: art. 54 § 2a OP) — ⭐ ISTOTNA
      OCHRONA podatnika PRZED przewlekłością POSTĘPOWANIA
-     kontrolnego — DOTYCZY OBU typów kontroli
+     kontrolnego — DOTYCZY OBU typów kontroli; do kontroli wszczętych
+     przed 4.11.2025 tylko, gdy wszczęto je w okresie 6 miesięcy przed
+     tym dniem i nie zakończono przed nim (art. 2 ustawy Dz.U. 2025 poz. 1414)
   2) ZASADA rozstrzygania NIEDAJĄCYCH się usunąć WĄTPLIWOŚCI co DO
      stanu FAKTYCZNEGO na KORZYŚĆ podatnika — ZASTOSOWANIE W
-     postępowaniach WSZCZYNANYCH z URZĘDU — OGRANICZONA licznymi
-     WYJĄTKAMI (m.in. interes PUBLICZNY, obowiązek DOWODOWY strony)
+     postępowaniach WSZCZYNANYCH z URZĘDU (art. 122 § 2 OP), TAKŻE
+     wszczętych i niezakończonych przed 4.11.2025 (art. 2 ustawy Dz.U.
+     2025 poz. 1417) — OGRANICZONA
+     WYJĄTKAMI (m.in. strony o SPORNYCH interesach, ważny interes PUBLICZNY, obowiązek DOWODOWY strony)
      — ⚠️ NIE jest to ZASADA bezwzględna, WYMAGA oceny W
      konkretnych OKOLICZNOŚCIACH
 

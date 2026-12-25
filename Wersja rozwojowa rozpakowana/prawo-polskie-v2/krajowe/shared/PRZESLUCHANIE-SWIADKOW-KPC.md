@@ -70,18 +70,23 @@ Technika: Dokument PRZED pytaniem o zaprzeczenie
   przesłanka niemożności bycia świadkiem) — W POSTĘPOWANIU CYWILNYM
   BRAK JEST wyraźnego, odrębnego przepisu zakazującego pytań
   sugerujących — jedynie art. 271 §1 KPC reguluje OGÓLNY tryb
-  składania zeznań (świadek najpierw mówi swobodnie, DOPIERO potem
+  składania zeznań (świadek najpierw odpowiada na pytania przewodniczącego, co i z
+  jakiego źródła wiadomo mu w sprawie, DOPIERO potem
   sędziowie/strony zadają pytania) — zakaz pytań sugerujących
   WYNIKA z DOKTRYNY i ORZECZNICTWA (przewodniczący uchyla pytania
-  sugerujące, nieistotne lub niewłaściwe — na zasadzie OGÓLNEGO
-  kierowania rozprawą), NIE z odrębnego przepisu ustawowego jak w
+  sugerujące, nieistotne lub niewłaściwe — podstawa: art. 155 § 2
+  KPC, uchylenie pytania niewłaściwego lub zbytecznego), NIE z odrębnego przepisu ustawowego jak w
   KPK — potwierdzone w 6+ zgodnych źródłach (standardyprawa.pl,
   gasiorowska.eu: "w postępowaniu cywilnym nie jest to nawet
   określone [w przepisach]... doktryna i orzecznictwo wskazują
   jedynie, iż przewodniczący uchyla pytania sugerujące")
 - Konfrontacja z wcześniejszymi zeznaniami: pytania w trybie art. 271 § 1 KPC / art. 391 KPK (art. 272 KPC — konfrontacja świadków między sobą)
-- Prawo do odmowy odpowiedzi: art. 183 KPK / art. 261 KPC
-- Świadek koronny / tajny: odrębne przepisy — weryfikuj KPK
+- Prawo do odmowy odpowiedzi: art. 183 KPK (odpowiedzialność za przestępstwo) / art. 261 § 2 KPC (szerzej: odpowiedzialność
+  karna, hańba, dotkliwa i bezpośrednia szkoda majątkowa, istotna tajemnica zawodowa)
+- Prawo do odmowy zeznań w całości: osoba najbliższa oskarżonego (art. 182 KPK) oraz świadek oskarżony w innej toczącej się sprawie o współudział
+  w tym samym przestępstwie (art. 182 § 3 KPK); małżonek, wstępni, zstępni, rodzeństwo,
+  powinowaci w tej samej linii lub stopniu, przysposobieni (art. 261 § 1 KPC; nie w sprawach o prawa stanu, z wyjątkiem rozwodu)
+- Świadek koronny: ustawa z 25.06.1997 o świadku koronnym (Dz.U. 2016 poz. 1197 t.j.), nie KPK; świadek anonimowy: art. 184 KPK
 
 ## MOWA KOŃCOWA — CO ZABRAĆ Z PRZESŁUCHANIA
 - Przyznania wrogich świadków (mały krok)

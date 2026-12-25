@@ -19,7 +19,7 @@
 □ Lista wierzytelności zatwierdzona w całości / częściowo (sprzeciwy nierozpoznane → rezerwy, 337 ust. 1a)?
 □ Koszty postępowania i inne zobowiązania masy (art. 230) — zaspokojone na bieżąco (343)?
 □ Kategoria każdej należności (342) — rozbij zgłoszenie na kapitał, odsetki, składki (3 lata?), kary
-□ Pożyczki wspólników spółki kapitałowej z 5 lat przed upadłością — kategoria IV i wyjątki (342 ust. 4–6)
+□ Pożyczki wspólników spółki kapitałowej z 5 lat przed upadłością — kategoria IV i wyjątki (342 ust. 5–6)
 □ Upadły osoba fizyczna z mieszkaniem w masie → kwota na najem (342a)
 □ Nieruchomość: alimenty, renty, wynagrodzenia pracowników z 3 miesięcy przed sprzedażą (346)
 □ Wierzytelności warunkowe, niewymagalne, z poręczeniem (355–356)
@@ -148,6 +148,7 @@ Nieruchomość / użytkowanie wieczyste / spółdzielcze prawo / statek — PRZE
 - Pożytki przedmiotu obciążonego idą do funduszów masy, nie do zabezpieczonego (336 ust. 3).
 - Zabezpieczony rzeczowo uczestniczy w planie ogólnym tylko z niedoborem (340).
 - Rozbij zgłoszenie: kapitał w kategorii I/II, odsetki w III, składki starsze niż 3 lata w II.
+- Odsetki: z masy tylko za okres do dnia ogłoszenia upadłości; odsetki od wierzytelności zabezpieczonych rzeczowo — wyłącznie z przedmiotu zabezpieczenia (art. 92), nie w kategorii III.
 - Kategoria IV dotyczy tylko spółek kapitałowych i pożyczek z 5 lat; sprawdź wyjątki z ust. 5.
 - Ostateczny plan obwieszcza się dopiero po prawomocnym wynagrodzeniu ostatecznym syndyka (349 ust. 2).
 - Wykonanie planu nie przed prawomocnością postanowienia o ogłoszeniu (352 ust. 1).

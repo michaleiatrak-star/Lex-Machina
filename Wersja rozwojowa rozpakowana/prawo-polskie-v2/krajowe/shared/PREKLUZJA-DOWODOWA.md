@@ -30,6 +30,7 @@ Dla każdego dowodu ustal:
 - dowód bez tezy dowodowej,
 - dowód na fakt bez znaczenia prawnego,
 - dowód możliwy do powołania wcześniej,
+- w sprawie gospodarczej: nowy dowód powołany po **2 tygodniach** od dnia, w którym stało się to możliwe lub wynikła potrzeba (art. 458⁵ § 4 KPC); wyjątek: na wniosek nieprzedsiębiorcy lub przedsiębiorcy będącego osobą fizyczną, złożony w terminie tygodnia od pouczenia (gdy pouczenia nie trzeba doręczać, bo strona ma zawodowego pełnomocnika — w pozwie albo pierwszym piśmie procesowym pozwanego), sąd pomija przepisy działu o sprawach gospodarczych (art. 458⁶ KPC),
 - dowód z dokumentu znanego stronie od początku,
 - próba obejścia koncentracji materiału procesowego.
 

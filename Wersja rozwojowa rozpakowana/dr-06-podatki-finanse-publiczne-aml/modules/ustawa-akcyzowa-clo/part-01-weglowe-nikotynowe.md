@@ -31,9 +31,12 @@ tematu akcyzy)
   Zbrojnych RP, podmioty systemu oświaty, żłobki/kluby dziecięce
 
 ⭐ WARUNKI FORMALNE zwolnienia (WAŻNE dla osób fizycznych):
-  → przy zakupie WĘGLA: obowiązek OKAZANIA sprzedawcy dowodu
-    osobistego/innego dokumentu tożsamości — ODMOWA okazania
-    dokumentu = sprzedawca MUSI doliczyć akcyzę
+  → przy zakupie WĘGLA: OŚWIADCZENIE nabywcy o przeznaczeniu do celów
+    zwolnionych (dane, PESEL, ilość i rodzaj wyrobu — art. 31a ust. 3
+    pkt 1 i ust. 3c) + faktura sprzedawcy + OKAZANIE dokumentu
+    tożsamości (ust. 3g). ODMOWA okazania, oświadczenie niekompletne,
+    nieczytelne lub niezgodne z dokumentem albo inna ilość lub rodzaj
+    wyrobu = sprzedawca MUSI zastosować stawkę akcyzy (ust. 3j)
   → przy zakupie GAZU: do limitów z art. 31b (grupa E: 10 m³/h i 8000 m³
     rocznie; zaazotowany: 25 m³/h i 10 650 m³) oświadczenie nie jest
     potrzebne; POWYŻEJ limitów wymagane OŚWIADCZENIE nabywcy, że NIE używa
@@ -66,9 +69,12 @@ TERMIN POWSTANIA OBOWIĄZKU PODATKOWEGO (gdy akcyza JEST należna, bo
   PRZEDSIĘBIORCÓW, NIE gospodarstw domowych): podmiot wykorzystujący
   wyroby gazowe MOŻE kwalifikować się do zwolnienia jako "zakład
   energochłonny" — z WYMOGIEM, aby zakup wyrobów gazowych
-  stanowił co najmniej 5% wartości produkcji sprzedanej, oraz wdrożonego
-  systemu ochrony środowiska lub efektywności energetycznej; podmiot
-  ROZPOCZYNAJĄCY działalność, który nie osiągnie progu na koniec roku —
+  stanowił co najmniej 5% wartości produkcji sprzedanej w roku poprzednim
+  (art. 31b ust. 10; dla wyrobów WĘGLOWYCH próg to 10% — art. 31a ust. 7), oraz wdrożonego
+  systemu ochrony środowiska lub efektywności energetycznej; warunek przy
+  sprzedaży gazu: umowa sprzedawcy z nabywcą określa użycie do celów zwolnionych
+  (art. 31b ust. 5); podmiot ROZPOCZYNAJĄCY działalność (lub uruchamiający nową
+  instalację) składa naczelnikowi US oświadczenie (ust. 10a), a gdy nie osiągnie progu na koniec roku —
   obowiązek ZAPŁATY akcyzy w I KWARTALE KOLEJNEGO roku, WRAZ Z
   ODSETKAMI
 
@@ -90,7 +96,7 @@ badania pełnego pokrycia akcyzy)
   wprowadzaną ETAPOWO na przestrzeni 2025-2027 ("mapa akcyzowa"),
   BYŁA CAŁKOWICIE NIEOBECNA
 
-PODSTAWA PRAWNA: art. 99ca-99cc ustawy akcyzowej (nowe przepisy,
+PODSTAWA PRAWNA: art. 99b-99cd ustawy akcyzowej (nowe przepisy,
   Dz.U. 2026 poz. 412 t.j., Dział 4 rozdz. 3) — potwierdzone BEZPOŚREDNIO
   dosłownym tekstem (OpenLEX/sip.lex.pl)
 
@@ -98,10 +104,14 @@ PODSTAWA PRAWNA: art. 99ca-99cc ustawy akcyzowej (nowe przepisy,
   aktualnego stanu):
   → Urządzenia do waporyzacji + płyn w JEDNORAZOWYCH e-papierosach:
     obowiązek oznaczania znakami akcyzy OD 1.07.2025 r., z okresem
-    PRZEJŚCIOWYM na wyprzedaż zapasów NIEOZNACZONYCH do **31.08.2025**
+    PRZEJŚCIOWYM na wyprzedaż zapasów NIEOZNACZONYCH URZĄDZEŃ do **31.08.2025**
+    (potem znaki legalizacyjne); płyn w jednorazowych: znaki z rokiem 2025 naniesione
+    przed 1.07.2025 ważne do 31.08.2025 (Dz.U. 2025 poz. 340, art. 6 ust. 6 i 9)
   → Saszetki nikotynowe + inne wyroby nikotynowe + BEZTYTONIOWE
-    wyroby nowatorskie: okres przejściowy do **30.04.2026** — TA
-    KATEGORIA MIAŁA więc DŁUŻSZY czas na dostosowanie
+    wyroby nowatorskie: akcyza i oznaczanie OD 1.08.2025 r.; okres
+    przejściowy na zapasy sprzed tej daty do **30.04.2026** — po nim
+    sprzedaż tylko z legalizacyjnymi znakami akcyzy (Dz.U. 2025
+    poz. 340, art. 7 ust. 1 i 6)
 
 STAWKI (odczyt ELI 2026-12-22: u.p.a. t.j. Dz.U. 2026 poz. 412 i nowelizacja 2026/1398; dla 2026 r.
 stosuj art. 165a–165c, nie samą stawkę z art. 99b–99cd):
@@ -131,12 +141,17 @@ NOWELIZACJA 2026/1398 (w życie 7.11.2026, ale stosowana po upływie 3 miesięcy
 z wyjątkiem stawki płynu od 1.01.2027): nowe definicje papierosów elektronicznych (art. 2 ust. 1
 pkt 34–34bb, 34e) — „wielorazowe na wymienne wkłady”, „pozostałe”, „wkłady”; skutki dla
 urządzeń, które przestają być urządzeniami do waporyzacji: art. 2 ust. 3 i n. noweli.
+⛔ Od 8.02.2027 takich urządzeń oznaczonych dotychczasowymi znakami NIE WOLNO wprowadzać do
+sprzedaży (ust. 12). Kto zaczyna obrót urządzeniami dopiero teraz objętymi — zgłoszenie
+rejestracyjne albo jego zmiana najpóźniej 7.02.2027 (ust. 4–5); nieoznaczone zapasy do sprzedaży
+po upływie 2 miesięcy — legalizacyjne znaki akcyzy (ust. 9).
 
 ⭐ DEFINICJA "WYROBÓW NOWATORSKICH" — ROZSZERZONA nowelizacją: NIE
-  TYLKO wyroby ZAWIERAJĄCE tytoń (jak w poprzednim stanie prawnym) —
-  TERAZ OBEJMUJE również produkty dostarczające AEROZOL powstający z
-  PODGRZEWANIA tytoniu BEZ spalania w specjalnie dostosowanych
-  urządzeniach — ROZSZERZENIE miało na celu OBJĄĆ nowe produkty
+  TYLKO mieszaniny ZAWIERAJĄCE tytoń lub susz (lit. a) — TERAZ OBEJMUJE
+  również mieszaniny BEZ tytoniu, z nikotyną lub bez niej (lit. b), poza
+  płynem do e-papierosów i wyrobami wyłącznie medycznymi; lit. c to te
+  mieszaniny z odrębnym płynem. Warunek wspólny: po PODGRZANIU dostarczają
+  AEROZOL bez spalania mieszaniny (art. 2 ust. 1 pkt 36) — ROZSZERZENIE miało na celu OBJĄĆ nowe produkty
   rynkowe, które WCZEŚNIEJ mogły UMYKAĆ dotychczasowej, węższej
   definicji
 
@@ -146,10 +161,10 @@ urządzeń, które przestają być urządzeniami do waporyzacji: art. 2 ust. 3 i
   RETORYKA analogiczna do uzasadnienia wcześniej opisanych w tym
   systemie regulacji zdrowia publicznego
 
-⭐ OBOWIĄZEK SKŁADU PODATKOWEGO: dla NIEKTÓRYCH podmiotów
-  (SZCZEGÓLNIE producentów wyrobów nowatorskich i innych NOWYCH
-  kategorii) wprowadzono WYMÓG prowadzenia działalności W SKŁADZIE
-  PODATKOWYM — dodatkowy, ISTOTNY obowiązek organizacyjny/
+⭐ OBOWIĄZEK SKŁADU PODATKOWEGO: PRODUKCJA wszystkich tych wyrobów co do
+  zasady WYŁĄCZNIE W SKŁADZIE PODATKOWYM (art. 47 ust. 1); wyjątki m.in.:
+  wyroby, od których zapłacono przedpłatę akcyzy (pkt 5), i zestawy
+  części do urządzeń do waporyzacji (pkt 10) — dodatkowy, ISTOTNY obowiązek organizacyjny/
   proceduralny dla przedsiębiorców z tej branży
 
 Potwierdzone w 8+ zgodnych źródłach 2025-2026 (OpenLEX/sip.lex.pl

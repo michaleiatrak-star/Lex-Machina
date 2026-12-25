@@ -85,39 +85,45 @@ i nie ma go w tej mapie z założenia. Ścieżka odczytu: `prawo-polskie-v2/kraj
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-23 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-23 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-25 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-25 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
 | DU/1990/191 | — (+14 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/1998/872 | DU/2024/1572 (od 2024-10-25) (+14 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2019/1461 | DU/2026/912 (od 2026-07-31) | — | 8 |
+| DU/2019/1781 | DU/2026/252 (od 2026-04-03), DU/2026/548 (od 2026-07-23), DU/2026/1003 (od 2026-10-28) | — | 1 |
 | DU/2022/902 | DU/2025/1844 (od 2026-07-01) | — | 8 |
 | DU/2024/278 | DU/2026/912 (od 2026-07-31) | — | 1 |
 | DU/2024/757 | DU/2026/605 (od 2026-05-21) | — | 3 |
 | DU/2024/1135 | — | — | 1 |
 | DU/2024/1194 | DU/2026/252 (od 2026-04-03) | — | 1 |
 | DU/2024/1292 | DU/2025/1168 (od 2026-02-26), DU/2026/483 (od 2026-04-16), DU/2025/1673 (od 2026-06-03), DU/2024/1907 (od 2027-01-01), DU/2026/875 (od 2027-01-01) | — | 1 |
+| DU/2024/1638 | DU/2025/702 (od 2025-06-14), DU/2025/1260 (od 2025-10-07), DU/2026/246 (od 2026-03-17) | — | 1 |
 | DU/2024/1907 | DU/2026/646 (od 2026-05-29), DU/2026/815 (od 2026-07-04), DU/2025/1705 (od 2027-01-01) | — | 3 |
 | DU/2025/7 | — | — | 7 |
+| DU/2025/112 | — | — | 1 |
+| DU/2025/176 | — | — | 1 |
 | DU/2025/186 | DU/2026/912 (od 2026-07-31) | — | 1 |
 | DU/2025/428 | — | — | 12 |
 | DU/2025/472 | — | — | 1 |
 | DU/2025/707 | DU/2026/1354 (od 2027-01-01), DU/2026/1542 (od 2027-12-31) | — | 2 |
 | DU/2025/733 | DU/2026/912 (od 2026-07-31) | — | 2 |
 | DU/2025/889 | DU/2026/815 (od 2026-07-04), DU/2026/982 (od 2026-09-21) | — | 1 |
+| DU/2025/1344 | DU/2026/875 (od 2027-01-01) | — | 1 |
 | DU/2025/1590 | — | — | 1 |
-| DU/2025/1684 | DU/2026/252 (od 2026-04-03), DU/2026/912 (od 2026-07-31) | — | 5 |
-| DU/2025/1691 | — | — | 6 |
-| DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 4 |
+| DU/2025/1684 | DU/2026/252 (od 2026-04-03), DU/2026/912 (od 2026-07-31) | — | 7 |
+| DU/2025/1691 | — | — | 7 |
+| DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 5 |
 | DU/2026/158 | — | — | 2 |
 | DU/2026/538 | DU/2026/781 (od 2026-07-01), DU/2026/912 (od 2026-07-31), DU/2026/864 (od 2026-10-01) | — | 3 |
 | DU/2026/574 | DU/2026/815 (od 2026-07-04), DU/2026/1206 (od 2027-01-11) | — | 3 |
 | DU/2026/662 | DU/2026/912 (od 2026-07-31), DU/2026/1273 (od 2027-03-30) | — | 10 |
-| DU/2026/720 | — | — | 7 |
-| DU/2026/815 | — | — | 1 |
+| DU/2026/720 | — | — | 8 |
 | DU/2026/1231 | — | — | 1 |
 | DU/2026/1252 | — | — | 3 |
 | DU/2026/1311 | — | — | 1 |
 | DU/2026/1372 | — | — | 1 |
+| DU/2026/1447 | DU/2026/1556 (od 2026-12-10), DU/2026/1590 (od 2027-01-01) | — | 1 |
+| DU/2026/1484 | DU/2026/1542 (od 2027-01-01) | — | 1 |
 <!-- migawka:koniec -->

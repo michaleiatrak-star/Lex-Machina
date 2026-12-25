@@ -107,7 +107,7 @@ Oddalenie wniosku (ust. 3): upadły CELOWO doprowadził do niewypłacalności lu
 | wina umyślna / rażące niedbalstwo | **36–84 miesiące** (ust. 2) |
 | spłata ≥ 70% listy (plany podziału + plan spłaty) | maks. **1 rok** (ust. 3) |
 | spłata ≥ 50% listy | maks. **2 lata** (ust. 4) |
-| zaliczenie | okres od upływu **6 miesięcy od ogłoszenia** do zakończenia; nie wlicza się okresu warunkowego umorzenia (ust. 5) |
+| zaliczenie | do okresów z **ust. 2–4** (nie do planu z ust. 1): okres od upływu **6 miesięcy od ogłoszenia** do zakończenia; nie wlicza się okresu warunkowego umorzenia (ust. 5) |
 | syndyk | na żądanie sądu w **14 dni** opis przyczyn niewypłacalności (ust. 6) |
 | koszty i zobowiązania masy | w planie w pełnej wysokości, chyba że możliwości zarobkowe i utrzymanie nie pozwalają (ust. 7) |
 | swoboda sądu | niezwiązany stanowiskami; bierze pod uwagę możliwości zarobkowe, utrzymanie, potrzeby mieszkaniowe, wysokość niezaspokojonych wierzytelności, stopień zaspokojenia (ust. 8); art. 336 i 340–346 odpowiednio (ust. 9) |
@@ -209,7 +209,7 @@ Powiązane: KSH art. 586 i KK art. 302 (zweryfikowane w ELI — zob. `mod-PrUpad
 | 10 lat przed wnioskiem | prowadzenie wcześniejszej upadłości z umorzeniem zobowiązań — przesłanka oddalenia | art. 369 ust. 3 pkt 2 |
 | 36 / 36–84 mies. | okres planu spłaty (zwykły / przy winie) | art. 370a ust. 1–2 |
 | 1 rok / 2 lata | maks. plan przy spłacie ≥ 70% / ≥ 50% | art. 370a ust. 3–4 |
-| 6 mies. od ogłoszenia | początek zaliczania okresu do planu | art. 370a ust. 5 |
+| 6 mies. od ogłoszenia | początek zaliczania okresu do planu (okresy z ust. 2–4) | art. 370a ust. 5 |
 | 14 dni | opis przyczyn niewypłacalności przez syndyka | art. 370a ust. 6 |
 | 18 mies. | maks. przedłużenie planu | art. 370d ust. 1 |
 | 30 dni | odstąpienie od umów syndyka po uchyleniu postępowania | art. 372 ust. 2 pkt 2 |

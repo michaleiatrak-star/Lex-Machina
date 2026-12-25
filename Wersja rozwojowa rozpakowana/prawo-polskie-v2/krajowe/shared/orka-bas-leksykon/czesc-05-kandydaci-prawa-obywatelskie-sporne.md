@@ -16,7 +16,9 @@ Poniższe rekordy zinwentaryzowane — do weryfikacji przez:
   + ręczne kopiowanie treści odpowiedzi
 
 BAS-109  Względy techniczne w podatku od nieruchomości
-  Kierunek: ustawa o podatkach i opłatach lokalnych art. 1a ust. 1 pkt 3 (stan "złego stanu technicznego")
+  Kierunek: ustawa o podatkach i opłatach lokalnych art. 1a ust. 2a pkt 3 (t.j. Dz.U. 2025 poz. 707):
+  „względów technicznych” już nie ma; wyłączenie wymaga ostatecznej decyzji nadzoru budowlanego z art. 67
+  ust. 1 Prawa budowlanego albo nadzoru górniczego, trwale wyłączającej obiekt z użytkowania
   web_search: "względy techniczne podatek od nieruchomości interpretacja art 1a upol 2025"
 
 BAS-110  Absolwent centrum integracji społecznej
@@ -25,6 +27,9 @@ BAS-110  Absolwent centrum integracji społecznej
 
 BAS-111  Strona postępowania w sprawach WZ
   Kierunek: UPZP + KPA art. 28; NSA linia: właściciel nieruchomości sąsiedniej = strona
+  WYJĄTKI (lex specialis, UPZP t.j. Dz.U. 2026 poz. 538): art. 64a ust. 1 — obiekt z art. 29 ust. 1 pkt 1a
+  Prawa budowlanego, stroną jest wnioskodawca; art. 64aa ust. 1 — biogazownia rolnicza, zamknięty krąg stron
+  (nie dotyczy większych instalacji, m.in. ponad 1 MW mocy elektrycznej lub 3 MW cieplnej — ust. 5)
   web_search: "strona postępowania WZ nieruchomość sąsiednia NSA 2024 2025"
 
 BAS-113  Płeć społeczno-kulturowa (gender)
@@ -42,25 +47,31 @@ BAS-117  Godziny ponadwymiarowe nauczycieli
 
 BAS-119  Przedsiębiorca
   Kierunek: Prawo przedsiębiorców art. 4 (Dz.U. 2026 poz. 1484 t.j.) — ZDEFINIOWANY
-  Definicja: osoba fizyczna, prawna lub JONIOPO wykonująca działalność gospodarczą
-  → patrz: shared/DEFINICJE-KLUCZOWE.md Blok A.2
+  Definicja: osoba fizyczna, prawna lub JONIOPO wykonująca działalność gospodarczą; także wspólnicy
+  spółki cywilnej w zakresie swojej działalności (ust. 2)
+  → patrz: prawo-polskie-v2/krajowe/shared/definicje/DEF-PODMIOTY-WLASNOSC.md Blok A.2
 
 BAS-120  Powierzenie cudzoziemcowi nielegalnego wykonywania pracy
-  Kierunek: ustawa o skutkach powierzania pracy cudzoziemcom (t.j. Dz.U. 2025 poz. 1567)
+  Kierunek: ustawa z 20.03.2025 o warunkach dopuszczalności powierzania pracy cudzoziemcom (t.j. Dz.U. 2026
+  poz. 1603): definicja art. 2 pkt 2, grzywna 3000–50 000 zł art. 84 ust. 1,
+  nie mniej niż 3000 zł za jednego cudzoziemca (ust. 13); dla cudzoziemca bez ważnego
+  dokumentu pobytowego dodatkowo ustawa o skutkach powierzania pracy (t.j. Dz.U. 2025 poz. 1567)
   web_search: "powierzenie pracy cudzoziemcowi nielegalna ustawa definicja sankcje 2025"
 
 BAS-122  Żołnierz (definicja ustawowa)
-  Kierunek: ustawa o obronie Ojczyzny art. 2 pkt 39 i 40 (**Dz.U. 2026 poz. 1730 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 7 nowelizacji po tekście jednolitym (ELI 2026-10-12: Dz.U. 2025 poz. 1014, 1080; 2026 poz. 26, 426, 635, 815 — od 4.07.2026, zmienia tylko art. 650; 1123) — weryfikuj)
+  Kierunek: ustawa o obronie Ojczyzny art. 2 pkt 39 i 40 (**Dz.U. 2026 poz. 1730 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: stan t.j. na 23.11.2026; po nim zmiana 2026 poz. 1733, od 2.01.2027 i 19.06.2027 — weryfikuj)
   web_search: "żołnierz definicja ustawa o obronie ojczyzny 2025"
 
 BAS-123  Choroba zawodowa
-  Kierunek: KP art. 235 + rozp. RM ws. chorób zawodowych (Dz.U. 2026 poz. 1297 t.j. ✅ [VER] RZĄD 1 2026-10-09 (ELI); poprzedni t.j. 2022 poz. 1836 — wygaśnięcie aktu)
-  Definicja robocza: choroba ujęta w wykazie chorób zawodowych, jeżeli stwierdzono
-  jej związek z narażeniem zawodowym.
+  Kierunek: KP art. 235¹ (definicja; art. 235 — zgłaszanie i obowiązki pracodawcy) + rozp. RM ws. chorób zawodowych (Dz.U. 2026 poz. 1297 t.j. ✅ [VER] RZĄD 1 2026-10-09 (ELI); poprzedni t.j. 2022 poz. 1836 — wygaśnięcie aktu)
+  Definicja: choroba wymieniona w wykazie chorób zawodowych, jeżeli w wyniku oceny warunków pracy można
+  stwierdzić bezspornie lub z wysokim prawdopodobieństwem, że spowodowało ją narażenie zawodowe.
   web_search: "choroba zawodowa wykaz rozporządzenie 2025 definicja warunki"
 
 BAS-125  CRU JSFP — definicja jednostki w centralnym rejestrze umów
-  Kierunek: ustawa o finansach publicznych art. 34a (weryfikuj nowelizację 2025)
+  Kierunek: ustawa o finansach publicznych art. 34a (t.j. Dz.U. 2026 poz. 1447; obowiązuje od 1.07.2026):
+  informacje o umowach stanowiących zamówienie, zawartych w formie pisemnej, dokumentowej, elektronicznej
+  lub innej szczególnej, wpisuje kierownik jednostki sektora fin. publ. w 30 dni (ust. 1 i 10)
   web_search: "centralny rejestr umów jednostki sektora finansów publicznych CRU 2025"
 ```
 
@@ -84,7 +95,8 @@ POZBAWIENIE PRAW PUBLICZNYCH (art. 40 KK):
   Kiedy: skazanie na ≥ 3 lata poz. wolności za przestępstwo z motywacji
     zasługującej na szczególne potępienie albo za przestępstwa z § 2 pkt 2 (fakultatywnie);
     art. 130 § 1–5 lub 7–9 KK — obligatoryjnie (§ 3)
-  Czas trwania: 1–10 lat (nie biegnie podczas odbywania kary więzienia!)
+  Czas trwania: 1–10 lat (nie biegnie podczas odbywania
+    kary pozbawienia wolności za TO przestępstwo — art. 43 § 2b KK)
 
 ZATARCIE SKAZANIA (art. 106–107 KK) — terminy z mocy prawa:
   grzywna         → 1 rok od wykonania
@@ -93,8 +105,11 @@ ZATARCIE SKAZANIA (art. 106–107 KK) — terminy z mocy prawa:
   pozbawienie w.  → 10 lat od wykonania (skrócenie do 5 lat na wniosek, kara ≤ 3 lat)
   dożywocie       → 10 lat od darowania (brak skrócenia!)
 
-  ⚠️ BLOKADA: środek karny niewykonany blokuje zatarcie (art. 107 §6 KK)
-  ⚠️ BRAK ZATARCIA: art. 106a KK — przestępstwa seksualne vs małoletni < 15 lat
+  ⚠️ BLOKADA: niewykonany środek karny, przepadek, środek kompensacyjny (np. obowiązek naprawienia szkody)
+    lub środek zabezpieczający blokuje zatarcie (art. 107 §6 KK), a przy karze w zawieszeniu także
+    niewykonana grzywna (art. 76 §2 KK)
+  ⚠️ BRAK ZATARCIA: art. 106a KK — kara pozbawienia wolności BEZ warunkowego zawieszenia za przestępstwo
+    przeciwko wolności seksualnej i obyczajności, gdy pokrzywdzony miał mniej niż 15 lat
 
 CO NIE WRACA z zatarciem: stanowiska, odznaczenia, stopień wojskowy, uprawnienia
   zawodowe regulowane (lekarz, adwokat, notariusz) — wymagają odrębnych czynności
@@ -134,11 +149,11 @@ INFORMACJA PRZETWORZONA = jakościowo nowa informacja, nieistniejąca dotychczas
   → Prawo do niej: TYLKO gdy "szczególna istotność dla interesu publicznego"
 
 "SZCZEGÓLNA ISTOTNOŚĆ DLA INTERESU PUBLICZNEGO" (art. 3 ust. 1 pkt 1 UDIP):
-  NSA I OSK 1870/10 (27.01.2011): dotyczyć musi "spraw związanych z
-  funkcjonowaniem państwa oraz innych ciał publicznych jako prawnej całości"
-  NSA I OSK 416/12 (17.05.2012): wnioskodawca musi wykazać indywidualne,
-  realne i konkretne możliwości WPŁYNIĘCIA NA FUNKCJONOWANIE organów
-  i przez to ochronę interesu publicznego
+  NSA I OSK 416/12 (17.05.2012, pełny tekst): interes publiczny odnosi się do "spraw związanych z
+  funkcjonowaniem państwa oraz innych ciał publicznych jako prawnej całości"; wnioskodawca powinien
+  wykazać, że informacja jest ważna dla dużego kręgu odbiorców i że jej uzyskanie stwarza realną
+  możliwość wykorzystania danych dla poprawy funkcjonowania organów i lepszej ochrony interesu publicznego
+  NSA I OSK 1870/10 (27.01.2011): sygnatura powoływana w orzecznictwie, treść niezweryfikowana
 
   Przykłady spełnienia: dziennikarz śledczy, poseł, RPO, organizacja strażnicza
   Przykłady niespełnienia: prywatny interes, spory sąsiedzkie, osobista ciekawość
@@ -146,7 +161,9 @@ INFORMACJA PRZETWORZONA = jakościowo nowa informacja, nieistniejąca dotychczas
 REGUŁA PROCESOWA: organ odmawiający udostępnienia informacji przetworzonej
   musi uzasadnić dlaczego wymaga "przetworzenia" — BRAK UZASADNIENIA = wada decyzji.
   NSA wielokrotnie uchylał decyzje odmowne za nieuzasadnione kwalifikowanie
-  informacji prostych jako przetworzonych (poszukiwanie i zebranie = prosta!).
+  informacji prostych jako przetworzonych. Uwaga: suma informacji prostych może być przetworzona —
+  w I OSK 416/12 NSA uznał za przetworzenie przejrzenie akt osobowych 28 prokuratorów i uporządkowanie
+  danych według sześciu kryteriów.
 ```
 
 ### BAS-W22 — Czyn ciągły i "z góry powzięty zamiar" (art. 12 §1 KK)
@@ -188,7 +205,7 @@ DEFINICJE USTAWOWE (art. 115 §5–6 KK):
   Mienie WIELKIEJ wartości = powyżej 1 000 000 zł
 
 ⚠️ ALERT — ZAMROŻONE OD 2010 r. — POTWIERDZONE 2026-06-12:
-  Kwoty NIEZMIENIONE od nowelizacji KK w 2010 r. (Dz.U. 2010 poz. 625)
+  Kwoty NIEZMIENIONE od nowelizacji KK w 2010 r. (ustawa z 5.11.2009, Dz.U. 2009 poz. 1589, w życie 8.06.2010)
   200 000 zł w 2010 = ~152× minimalne wynagrodzenie (1 317 zł)
   200 000 zł w 2026 ≈ 41,6× minimalne wynagrodzenie (**4 806 zł**, rozp. RM Dz.U. 2025 poz. 1242 — ⛔ poprzedni zapis „~4 750 zł" był błędny)
   → Realna wartość progów radykalnie spadła; coraz więcej spraw
@@ -208,7 +225,9 @@ DEFINICJE USTAWOWE (art. 115 §5–6 KK):
 
 Skutki kwalifikacji:
   → Mienie znacznej wartości: surowsza kara (np. art. 294 KK)
-  → Mienie wielkiej wartości: jeszcze surowsza kara
+  → Mienie wielkiej wartości (> 1 mln zł): sam próg nie podnosi kary w art. 294 KK; surowsze zagrożenie
+    dopiero powyżej 5-krotności tej kwoty (> 5 mln zł: 3–20 lat, § 3) i 10-krotności (> 10 mln zł:
+    5–25 lat, § 4). Odpowiednio „szkoda w wielkich rozmiarach” (art. 115 § 7a) — np. art. 296 § 3 KK
   → Próg 800 zł: granica wykroczenie (art. 119 KW) / przestępstwo (art. 278 KK)
 
 REGUŁA: przy sprawach granicznych (okolice 200 000 / 1 000 000 zł)

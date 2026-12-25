@@ -24,13 +24,19 @@
 
 ## Zakres
 Reguluje swiadczenie uslug droga elektroniczna (e-uslugi) przez dostawcow
-majacych siedzibe w Polsce (lub swiadczacych uslugi dla polskich uzytkownikow).
+majacych siedzibe lub miejsce zamieszkania w Polsce. Uslugodawca z innego panstwa UE/EOG podlega prawu
+swojego panstwa, takze gdy kieruje uslugi do Polski (art. 3a ust. 1); wyjatki w ust. 2, m.in. umowy
+z konsumentami, prawa autorskie, spam.
 
 ## Definicje i obowiazki informacyjne
 ```
 Usluga droga elektroniczna: Realizowana bez jednoczesnej obecnosci stron przez systemy IT
-Obowiazkowe informacje (art. 5): Nazwa, adres, kontakt, NIP, KRS, UODO
+Obowiazkowe informacje (art. 5): adresy elektroniczne; imie i nazwisko/firma, siedziba i adres; zezwolenie i organ
+  (gdy wymagane); zawody regulowane — dodatkowo ust. 5. Brak lub nieprawda — grzywna (art. 23).
+  NIP, KRS, dane administratora danych — z innych ustaw i RODO, nie z art. 5
 Regulamin: Art. 8 - obowiazkowy regulamin uslug elektronicznych
+  sklep sprzedajacy konsumentom: dodatkowo ustawa o prawach konsumenta (Dz.U. 2026 poz. 1244: art. 12 informacje, art. 27
+  odstapienie 14 dni) -> dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-prawa-konsumenta.md
 Zgoda na marketing: art. 398 ust. 1-3 Prawa komunikacji elektronicznej (Dz.U. 2024 poz. 1221) - opt-in;
   art. 10 USUDE uchylony (art. 26 pkt 3 ustawy Dz.U. 2024 poz. 1222) - ELI 2026-11-13
 ```
@@ -40,9 +46,12 @@ Zgoda na marketing: art. 398 ust. 1-3 Prawa komunikacji elektronicznej (Dz.U. 20
 ⛔ OD 6.11.2026 rozdział 3 ustawy (art. 12–15) UCHYLONY (Dz.U. 2026 poz. 1296 art. 1 pkt 5).
    Wyłączenia odpowiedzialności pośredników — bezpośrednio art. 4–8 DSA:
      art. 4 „mere conduit”, art. 5 caching, art. 6 hosting (brak wiedzy o nielegalnej
-     treści albo niezwłoczne usunięcie po uzyskaniu wiedzy), art. 8 brak ogólnego
+     treści albo niezwłoczne usunięcie po uzyskaniu wiedzy; wyłączenie nie chroni platformy handlowej
+     przed odpowiedzialnością konsumencką, gdy przeciętny konsument może uznać, że to ona lub podmiot
+     pod jej kontrolą sprzedaje — ust. 3), art. 8 brak ogólnego
      obowiązku monitorowania.
-   Do zdarzeń sprzed 6.11.2026 — art. 12–15 w brzmieniu dotychczasowym (temporal gate).
+   Temporal gate: od 17.02.2024 stosuje się bezpośrednio art. 4–8 DSA (art. 89, 93 DSA), mimo że art. 12–15
+   formalnie uchylono dopiero 6.11.2026; same art. 12–15 — do zdarzeń sprzed 17.02.2024.
    Art. 6 DSA nie stosuje się m.in. do art. 22¹ prawa autorskiego (art. 4 ustawy 1296)
    i do rozdziału o platformach wideo w ustawie o RTV (art. 47t ust. 8).
 ```

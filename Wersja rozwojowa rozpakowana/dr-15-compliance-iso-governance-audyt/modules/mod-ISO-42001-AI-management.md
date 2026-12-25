@@ -8,14 +8,15 @@
 Status: moduł norm ISO i regulacji UE klasy wzorcowej. Stan metodyczny: 2026-06-07.
 ISO 42001 jest normą dobrowolną — weryfikuj aktualność na iso.org lub PKN (pkn.pl).
 AI Act (Rozp. UE 2024/1689) jest aktem obowiązkowym — stosowany etapami od 02.2025.
-Weryfikuj aktualne wymagania AI Act w eur-lex.europa.eu oraz wytycznych EAIA (EU AI Office).
+Weryfikuj aktualne wymagania AI Act w eur-lex.europa.eu oraz wytycznych Urzędu ds. AI (AI Office) w Komisji Europejskiej.
 
 ## 1. Akty i źródła do weryfikacji
 
 - AI Act — Rozporządzenie (UE) 2024/1689 z 13.06.2024
   [VER: eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32024R1689]
   Stosowanie etapami:
-  → 02.02.2025: zakazy systemów AI o niedopuszczalnym ryzyku (Rozdz. II)
+  → 02.02.2025: zakazy systemów AI o niedopuszczalnym ryzyku (Rozdz. II) i środki wspierające kompetencje AI
+    personelu — każdy dostawca i podmiot stosujący (art. 4)
   → 02.08.2025: obowiązki dla GPAI (modeli ogólnego przeznaczenia) + organy nadzorcze
   → 02.08.2026: ogólna data stosowania (pozostałe przepisy)
   → 02.12.2027: systemy wysokiego ryzyka z zał. III; 02.08.2028: z zał. I
@@ -27,9 +28,9 @@ Weryfikuj aktualne wymagania AI Act w eur-lex.europa.eu oraz wytycznych EAIA (EU
 - ISO/IEC TR 24368 — AI. Overview of ethical and societal concerns
 - Rozporządzenie RODO — Rozp. (UE) 2016/679 (systemy AI przetwarzające dane osobowe)
   [WYMAGA WERYFIKACJI: eur-lex.europa.eu]
-- Dyrektywa o odpowiedzialności za AI — projekt COM(2022) 496 WYCOFANY przez KE (C/2025/5423, 6.10.2025), nie powołuj; odpowiedzialność za produkt: dyrektywa (UE) 2024/2853
-- Krajowa implementacja — organ nadzorczy ds. AI dla Polski:
-  [WYMAGA WERYFIKACJI: sprawdź web_search — organ wyznaczony / w toku wyznaczania]
+- Dyrektywa o odpowiedzialności za AI — projekt COM(2022) 496 WYCOFANY przez KE (C/2025/5423, 6.10.2025), nie powołuj; odpowiedzialność za produkt: dyrektywa (UE) 2024/2853 — tylko produkty wprowadzone do obrotu po 8.12.2026 (art. 2 ust. 1 po sprostowaniu), starsze: dotychczasowe przepisy KC
+- Krajowa implementacja — ustawa o systemach sztucznej inteligencji, Dz.U. 2026 poz. 1003: organem nadzoru
+  rynku jest Komisja Rozwoju i Bezpieczeństwa Sztucznej Inteligencji (art. 5)
 
 Nie cytuj literalnego brzmienia przepisu ani klauzuli normy bez aktualnego sprawdzenia źródła.
 AI Act stosowany etapami — zawsze weryfikuj, które przepisy już obowiązują na dzień sprawy.
@@ -57,7 +58,7 @@ AI Act stosowany etapami — zawsze weryfikuj, które przepisy już obowiązują
 3. Jaka jest klasyfikacja ryzyka: niedopuszczalne / wysokie / ograniczone / minimalne?
 4. Czy system jest GPAI (model ogólnego przeznaczenia, np. LLM)?
 5. Czy system wchodzi w zakres zakazów AI (art. 5 AI Act) — czy zakaz już obowiązuje?
-6. Czy system jest wymieniony w Aneksie III AI Act (systemy wysokiego ryzyka)?
+6. Czy system jest wymieniony w Aneksie III AI Act (systemy wysokiego ryzyka) i czy nie działa wyjątek z art. 6 ust. 3?
 7. Jakie dane osobowe przetwarza system — czy wymagane DPIA (RODO)?
 8. Czy toczy się lub grozi postępowanie nadzorcze krajowego organu ds. AI / KE?
 9. Jaki jest cel: compliance gap analysis / certyfikacja ISO 42001 / obrona w postępowaniu
@@ -70,19 +71,26 @@ AI Act stosowany etapami — zawsze weryfikuj, które przepisy już obowiązują
 ⛔ ZAKAZANE bezwzględnie:
 - Scoring społeczny — także podmiotów prywatnych (lit. c)
 - Wnioskowanie o emocjach w miejscu pracy i edukacji (wyjątek: względy medyczne lub bezpieczeństwa, lit. f)
-- Kategoryzacja biometryczna na podstawie cech chronionych
+- Kategoryzacja biometryczna w celu wywnioskowania rasy, poglądów politycznych, przynależności związkowej,
+  religii, światopoglądu lub seksualności (lit. g; poza etykietowaniem zbiorów i ściganiem przestępstw)
 - Przewidywanie przestępczości wyłącznie z profilowania (lit. d); bazy twarzy z nieukierunkowanego
-  scrapingu (lit. e); intymne deepfake'i bez zgody i materiały z art. 2 dyr. 2011/93 (lit. ba, bb — 2026/1744)
+  scrapingu (lit. e); intymne deepfake'i bez zgody i materiały z art. 2 dyr. 2011/93 (lit. ba, bb — 2026/1744; dopiero od 02.12.2026,
+  zakres w ust. 1a)
 - Manipulacja podprogowa lub techniki eksploatujące podatności
 - Biometria zdalna w czasie rzeczywistym w przestrzeni publicznej
-  (z wyjątkami: terroryzm, zaginięcie dziecka, ściganie karne art. 5 ust. 1 lit. h)
+  do ścigania przestępstw (lit. h; wyjątki: poszukiwanie ofiar uprowadzeń, handlu ludźmi, wykorzystywania
+  seksualnego i osób zaginionych, zagrożenie życia lub zamach, podejrzani o przestępstwa z zał. II zagrożone
+  co najmniej 4 latami — za uprzednim zezwoleniem i na podstawie prawa krajowego, ust. 2–5)
 
 ✅ [VER] RZĄD 1 2026-12-23, CELEX 02024R1689-20260727, art. 5. Profilowanie reklam dzieci — DSA, nie AI Act
-Kara: do 35 mln EUR lub 7% rocznego obrotu globalnego
+Kara: do 35 mln EUR lub 7% rocznego obrotu globalnego — kwota wyższa, a dla MŚP niższa (art. 99 ust. 3, 6)
 ```
 
 ### Poziom 2 — Wysokie ryzyko (Aneks III — obowiązki od 02.12.2027, art. 113 po zmianie 2026/1744)
 ```
+⚠️ Wyjątek (art. 6 ust. 3): system z zał. III bez znaczącego ryzyka (wąskie zadanie proceduralne, poprawa wyniku
+pracy człowieka, wykrywanie wzorców, zadanie przygotowawcze) nie jest systemem wysokiego ryzyka, chyba że
+profiluje osoby; ocenę trzeba udokumentować przed wprowadzeniem i system zarejestrować (art. 6 ust. 4)
 Sektory wysokiego ryzyka (Aneks III AI Act):
 0. Biometria (w Aneksie III jako pkt 1; dalsza numeracja modułu jest skrótowa)
 1. Infrastruktura krytyczna
@@ -92,7 +100,7 @@ Sektory wysokiego ryzyka (Aneks III AI Act):
 5. Egzekwowanie prawa
 6. Zarządzanie migracją, azylem, kontrola graniczna
 7. Wymiar sprawiedliwości i procesy demokratyczne
-8. Urządzenia medyczne (Aneks I — nakłada się z prawem medycznym)
+Poza Aneksem III: produkty objęte Aneksem I (np. wyroby medyczne) — art. 6 ust. 1, obowiązki od 02.08.2028
 
 Obowiązki DOSTAWCY (Provider) — art. 16 AI Act:
 → System zarządzania ryzykiem (art. 9)
@@ -103,11 +111,12 @@ Obowiązki DOSTAWCY (Provider) — art. 16 AI Act:
 → Nadzór ludzki (art. 14)
 → Dokładność, solidność, cyberbezpieczeństwo (art. 15)
 → Ocena zgodności przed wprowadzeniem na rynek (art. 43)
-→ Rejestracja w EU AI database (art. 71)
+→ Rejestracja w EU AI database (art. 49, baza: art. 71; infrastruktura krytyczna — rejestracja krajowa)
 
 Obowiązki DEPLOYERA (Deployer/User) — art. 26 AI Act:
 → Środki techniczne i organizacyjne dla nadzoru ludzkiego
-→ Monitorowanie działania systemu
+→ Monitorowanie działania systemu; poważny incydent — natychmiast dostawcy, potem importerowi lub dystrybutorowi
+  i organowi nadzoru rynku (ust. 5); logi co najmniej 6 miesięcy (ust. 6)
 → FRIA (art. 27) — podmioty prawa publicznego, prywatne świadczące usługi publiczne oraz
   zał. III pkt 5 lit. b i c (scoring kredytowy, ubezpieczenia); wyjątek: infrastruktura krytyczna
 → Informowanie pracowników i osób dotkniętych systemem
@@ -116,13 +125,14 @@ Obowiązki DEPLOYERA (Deployer/User) — art. 26 AI Act:
 ### Poziom 3 — Ograniczone ryzyko (obowiązki transparentności)
 ```
 Chatboty: obowiązek informowania, że użytkownik rozmawia z AI
-Deepfake: oznaczanie treści generowanych przez AI
+Deepfake: oznaczanie treści generowanych przez AI (art. 50, od 02.08.2026; systemy generujące wprowadzone
+  wcześniej — art. 50 ust. 2 od 02.12.2026)
 Systemy emocji: obowiązek informowania
 ```
 
 ### Poziom 4 — Minimalne ryzyko
 ```
-Brak szczególnych obowiązków AI Act
+Brak szczególnych obowiązków AI Act poza kompetencjami AI personelu (art. 4)
 (np. filtry antyspamowe, gry AI)
 ```
 
@@ -164,7 +174,7 @@ Identyfikacja systemu AI →
 → Klasyfikacja ryzyka (AI Act + czy zakaz?) →
 → [wysokie ryzyko] Ocena zgodności: dokumentacja techniczna + system zarządzania ryzykiem →
 → [GPAI] Weryfikacja obowiązków dla modeli GPAI →
-→ DPIA (jeśli przetwarzanie danych osobowych) →
+→ DPIA (przetwarzanie danych osobowych z prawdopodobnym wysokim ryzykiem, art. 35 RODO) →
 → FRIA (podmioty z art. 27 ust. 1) →
 → Rejestracja w EU AI database (systemy wysokiego ryzyka) →
 → Wdrożenie + monitoring + logi
@@ -172,11 +182,12 @@ Identyfikacja systemu AI →
 
 ### Ścieżka — postępowanie nadzorcze za naruszenie AI Act
 ```
-Wszczęcie przez krajowy organ ds. AI / KE →
+Wszczęcie przez Komisję Rozwoju i Bezpieczeństwa Sztucznej Inteligencji / KE (modele GPAI) →
 → Żądanie informacji i dokumentacji →
 → Prawo do bycia wysłuchanym →
 → Decyzja + sankcja finansowa →
-→ Odwołanie (krajowa ścieżka / TSUE dla decyzji KE)
+→ Odwołanie: od decyzji polskiej Komisji do Sądu Okręgowego w Warszawie – SOKiK, za jej pośrednictwem
+  (art. 65 ust. 2, art. 109 ustawy Dz.U. 2026 poz. 1003); od decyzji KE — skarga do sądu UE
 ```
 
 ### Ścieżka — szkoda wyrządzona przez system AI
@@ -201,9 +212,9 @@ Szkoda → Identyfikacja dostawcy i deployera →
 
 | Zarzut | Kontrargument |
 |---|---|
-| System objęty zakazem AI Act | Weryfikuj: czy zakaz już obowiązuje (02.02.2025); czy wyjątek z art. 5 |
+| System objęty zakazem AI Act | Weryfikuj: czy zakaz już obowiązuje (02.02.2025; lit. ba i bb od 02.12.2026); czy wyjątek z art. 5 |
 | Brak oceny zgodności (Aneks IV) | Wykazać dokumentację techniczną — jeśli brak, natychmiast opracować |
-| GPAI bez wymaganych dokumentacji | Od 08.2025: wykazać compliance lub plan naprawczy |
+| GPAI bez wymaganych dokumentacji | Od 08.2025: wykazać compliance lub plan naprawczy; model wprowadzony do obrotu przed 02.08.2025 ma czas do 02.08.2027 (art. 111 ust. 3) |
 | Brak rejestracji w EU AI database | Pilna rejestracja; wykazać dobrą wiarę i działania naprawcze |
 | System AI wyrządził szkodę | Ocena łańcucha odpowiedzialności: dostawca / deployer / użytkownik |
 
@@ -213,7 +224,9 @@ Priorytety:
 
 1. Zawsze zaczynaj od klasyfikacji ryzyka — determinuje cały zakres obowiązków,
 2. Zakazy AI (art. 5) obowiązują od 02.02.2025 — wszelkie wdrożenia z tym ryzykiem: natychmiast audytuj,
-3. Systemy wysokiego ryzyka: pełne obowiązki od 02.12.2027 (zał. III) i 02.08.2028 (zał. I) — przygotuj się wcześniej,
+3. Systemy wysokiego ryzyka: pełne obowiązki od 02.12.2027 (zał. III) i 02.08.2028 (zał. I) — przygotuj się wcześniej;
+   system wprowadzony przed tą datą podlega im tylko po istotnej zmianie projektu, a przeznaczony dla organów
+   publicznych — do 02.08.2030 (art. 111 ust. 2),
 4. GPAI (LLM, modele fundamentalne): obowiązki od 08.2025 — monitruj wytyczne EU AI Office,
 5. Dla deployerów: FRIA i monitoring są tak samo ważne jak obowiązki dostawcy,
 6. ISO 42001 jako rama zarządcza — uzupełnia AI Act, nie zastępuje go,
@@ -224,8 +237,8 @@ Priorytety:
 AI Act stosowany od 02.2025 — orzecznictwo sądowe w toku kształtowania się.
 Szukaj w:
 - Wytycznych EU AI Office (ai-office.ec.europa.eu),
-- Stanowiskach EAIA (European AI Agency),
-- Decyzjach krajowych organów ds. AI (Polska — weryfikuj wyznaczony organ),
+- Stanowiskach Europejskiej Rady ds. Sztucznej Inteligencji (art. 65 AI Act),
+- Decyzjach krajowych organów ds. AI (Polska — Komisja Rozwoju i Bezpieczeństwa Sztucznej Inteligencji),
 - Opiniach UODO dot. AI i RODO,
 - TSUE — przy sporach o stosowanie rozporządzenia UE.
 
@@ -237,7 +250,7 @@ Szukaj w:
 |---|---|---|
 | System AI zakwalifikowany jako zakazany | Natychmiastowe zaprzestanie + sankcja do 35 mln EUR | Audyt klasyfikacji PRZED wdrożeniem |
 | Brak oceny zgodności systemu wysokiego ryzyka | Naruszenie AI Act; blokada rynkowa | Gap analysis + plan naprawczy |
-| GPAI bez wymagań od 08.2025 | Naruszenie AI Act; kara do 15 mln EUR lub 3% obrotu | Monitorować wytyczne EU AI Office |
+| GPAI bez wymagań od 08.2025 | Naruszenie AI Act; kara KE do 15 mln EUR lub 3% obrotu (art. 101, stosowany od 02.08.2026) | Monitorować wytyczne EU AI Office |
 | Biometryczne naruszenie zakazu | Najsurowsza kategoria kar | Sprawdź art. 5 ust. 1 lit. g–h przed wdrożeniem |
 | Brak DPIA dla systemu AI przetwarzającego dane os. | Naruszenie RODO | DPIA jako element standardowej oceny AI |
 | Odpowiedzialność za szkody AI niejasna | Łańcuch: dostawca → deployer → użytkownik | Klauzule umowne regulujące odpowiedzialność |

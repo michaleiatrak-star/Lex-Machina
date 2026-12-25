@@ -2,7 +2,7 @@ name: Wzory urzędowe — kontrola zmian (co tydzień)
 
 # Co tydzień: ELI (wzory z rozporządzeń) i urzędy (crawlery) — zmienione, uchylone i nowe wzory.
 # Zmiana albo kontrola starsza niż 21 dni -> odświeżenie rejestru, indeksów dziedzin, paczek,
-# regresja i PR na gałęzi auto/wzory-urzedowe (scalenie ręczne). Raport jest artefaktem przebiegu.
+# regresja i PR na gałęzi auto/wzory-urzedowe (wersja robocza, scalenie ręczne; nigdy zapis do main). Raport jest artefaktem przebiegu.
 
 on:
   schedule:
@@ -116,6 +116,6 @@ jobs:
           if gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
             gh pr edit "$BRANCH" --title "Wzory urzędowe ($DZIEN)" --body-file "$RUNNER_TEMP/opis.md"
           else
-            gh pr create --base main --head "$BRANCH" --title "Wzory urzędowe ($DZIEN)" --body-file "$RUNNER_TEMP/opis.md" \
+            gh pr create --draft --base main --head "$BRANCH" --title "Wzory urzędowe ($DZIEN)" --body-file "$RUNNER_TEMP/opis.md" \
               || echo "::warning::PR nie utworzony; gałąź $BRANCH wypchnięta"
           fi

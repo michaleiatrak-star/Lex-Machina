@@ -114,8 +114,10 @@ WARIANT 2 (§2) — dla DOKONANEGO art. 128 §2, 129, 130 §3/6/8:
 **Znaczenie strategiczne:** to jeden z NIEWIELU sposobów uniknięcia
 odpowiedzialności w tym rozdziale — kluczowe narzędzie dla obrony przy
 wczesnym etapie postępowania (przed pełnym wdrożeniem działalności
-szpiegowskiej). Wymaga ŁĄCZNEGO spełnienia obu przesłanek (zaniechanie +
-ujawnienie), nie wystarczy samo przerwanie działania.
+szpiegowskiej). Wymaga ŁĄCZNEGO spełnienia wszystkich przesłanek (§1: zaniechanie +
+ujawnienie; §2: także istotne starania o zapobieżenie), nie wystarczy samo
+przerwanie działania. Dokonany czyn z art. 130 §1, 2, 4, 5, 7 i 9 NIE jest
+objęty.
 
 ---
 
@@ -166,7 +168,7 @@ formalne zatrudnienie).
 **Znaczenie praktyczne w obecnym kontekście:** §2 oznacza, że polskie
 prawo karne może ścigać SZPIEGOSTWO i ZAMACH STANU wymierzone w PAŃSTWO
 SOJUSZNICZE (np. inne państwo NATO) na takich samych zasadach jak wobec
-RP — pod warunkiem wzajemności traktatowej. To bezpośrednio istotne przy
+RP — pod warunkiem, że państwo to zapewnia wzajemność (umowa nie jest wymagana). To bezpośrednio istotne przy
 sprawach o charakterze transgranicznym związanych z konfliktem na
 Wschodzie (np. działalność wywiadowcza wymierzona w państwo sojusznicze
 prowadzona z terytorium lub przy udziale osób w Polsce).
@@ -188,7 +190,10 @@ aktualność na isap.sejm.gov.pl przed użyciem w piśmie.
 
 ```
 START: Czy działanie jest wymierzone w niepodległość/integralność
-       terytorialną/ustrój konstytucyjny RP z użyciem/groźbą przemocy?
+       terytorialną/ustrój konstytucyjny RP (w art. 127 przemoc jest
+       znamieniem tylko przy zmianie ustroju, a § 1 wymaga też porozumienia z innymi;
+       w art. 128 § 1 celem jest usunięcie organu PRZEMOCĄ, § 3 — przemoc lub groźba
+       bezprawna)?
   TAK → art. 127 (zamach stanu) lub 128 (zamach na organ konstytucyjny)
   NIE → KROK 2
 
@@ -197,8 +202,9 @@ KROK 2: Czy sprawca ma formalne upoważnienie do reprezentowania RP
   TAK → art. 129 (zdrada dyplomatyczna)
   NIE → KROK 3
 
-KROK 3: Czy działanie wiąże się z OBCYM wywiadem działającym PRZECIWKO RP
-        (udział, wiadomości, organizacja, przygotowanie)?
+KROK 3: Czy działanie wiąże się z OBCYM wywiadem — przeciwko RP (udział,
+        wiadomości, organizacja, przygotowanie, dywersja, dezinformacja) albo
+        nieskierowanym przeciwko RP, lecz bez zgody na jej terytorium (§6)?
   TAK → art. 130 (szpiegostwo) — dobierz § wg tabeli sekcji 2, sprawdź
         czynny żal z art. 131 jeśli sprawca dobrowolnie zaprzestał
   NIE → KROK 4
@@ -215,7 +221,7 @@ KROK 5: Czy dotyczy znieważenia Narodu/RP/Prezydenta/przedstawiciela
 
 KROK 6: Czy poszkodowanym jest PAŃSTWO SOJUSZNICZE (nie RP)?
   TAK → sprawdź art. 138 §2 — możliwe odpowiednie zastosowanie
-        art. 127/128/130/131 pod warunkiem wzajemności traktatowej
+        art. 127/128/130/131, jeżeli państwo to zapewnia wzajemność
 ```
 
 ---

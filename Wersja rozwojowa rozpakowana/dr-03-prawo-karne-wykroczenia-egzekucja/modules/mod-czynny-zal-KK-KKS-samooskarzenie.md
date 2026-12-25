@@ -1,7 +1,7 @@
 # mod-czynny-zal-KK-KKS-samooskarzenie
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 122; 2026/846 od 2026-10-01 — art. 16b (uchylony), 80f, 133, 140; 2026/846 [OD 2026-12-26: 2026/846] — art. 137, 138, 140 § 1 zd. 1 (art. 35 pkt 2 ustawy 2026/846); przyszłe: 2026/1509 [OD 2029-07-01: 2026/1509] — art. 53 § 30c, uchylenie art. 80g; do czynów sprzed 2029-07-01 brzmienie dotychczasowe — art. 6 ustawy 2026/1509).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -25,17 +25,24 @@ niewystępujące — wymaga UCZCIWEGO wyjaśnienia terminologicznego.
   "samooskarżenie" jako TAKA — to POTOCZNE określenie, które w
   ZALEŻNOŚCI od kontekstu odnosi się do JEDNEJ z poniższych,
   RZECZYWIŚCIE istniejących instytucji:
-  1) CZYNNY ŻAL (art. 15 KK / art. 16-16a KKS) — dobrowolne
-     ZAWIADOMIENIE organu O WŁASNYM czynie zabronionym, PRZED jego
-     wykryciem — patrz sekcje 1-2 niżej
+  1) CZYNNY ŻAL — dwa różne mechanizmy (sekcje 1-2 niżej):
+     art. 16 KKS — ZAWIADOMIENIE organu O WŁASNYM czynie SKARBOWYM
+     przed jego udokumentowaniem; art. 15 KK — dobrowolne ODSTĄPIENIE
+     od usiłowania lub zapobieżenie skutkowi, BEZ zawiadamiania organu
   2) PRZYZNANIE SIĘ DO WINY w toku JUŻ TOCZĄCEGO się postępowania —
      element FAKTYCZNY, brany pod uwagę przy wymiarze kary (art. 53
-     §2 KK — właściwości i warunki osobiste sprawcy, jego zachowanie
+     §2b pkt 8 KK — dobrowolne UJAWNIENIE własnego przestępstwa organowi
+     ścigania jest ustawową okolicznością ŁAGODZĄCĄ; §2 — właściwości i warunki osobiste sprawcy, jego zachowanie
      PO popełnieniu czynu), ale NIE ODRĘBNA instytucja proceduralna
   3) DOBROWOLNE PODDANIE SIĘ KARZE (art. 335/387 KPK) — MECHANIZM
      KONSENSUALNY zakończenia postępowania JUŻ WSZCZĘTEGO, gdzie
      akceptacja odpowiedzialności jest ELEMENTEM ugody z organem —
-     patrz sekcja 3-4 niżej
+     patrz `mod-dobrowolne-poddanie-sie-karze-KPK.md`; w sprawach
+     SKARBOWYCH odrębna instytucja: dobrowolne poddanie się
+     odpowiedzialności (art. 17-18 KKS) — zezwolenie sądu po zapłacie
+     należności, kwoty grzywny i kosztów, bez wpisu do KRK; wyłączone,
+     gdy przestępstwo skarbowe zagrożone jest karą ograniczenia lub
+     pozbawienia wolności
 
 ⭐ KLUCZOWA RÓŻNICA: czynny żal działa PRZED wykryciem czynu przez
 organy (PREWENCYJNIE, można UNIKNĄĆ kary CAŁKOWICIE) — dobrowolne
@@ -63,6 +70,8 @@ lub PRZYSPIESZENIE, nie o CAŁKOWITE uniknięcie odpowiedzialności)
   już do DOKONANIA innego, odrębnego przestępstwa (np. przy nieudanym
   zabójstwie sprawca ZDĄŻYŁ spowodować uszczerbek na zdrowiu PRZED
   odstąpieniem) — za TO odrębne przestępstwo sprawca NADAL odpowiada
+□ NIESKUTECZNE staranie o zapobieżenie skutkowi (art. 15 §2 KK) → sąd
+  MOŻE zastosować nadzwyczajne złagodzenie kary
 □ ✅ **art. 17 KK — ZWERYFIKOWANE (2026-08-18, F-26):** analogiczna
   instytucja dla PRZYGOTOWANIA. **§1:** nie podlega karze za przygotowanie,
   kto DOBROWOLNIE od niego odstąpił, w szczególności zniszczył
@@ -110,7 +119,7 @@ lub PRZYSPIESZENIE, nie o CAŁKOWITE uniknięcie odpowiedzialności)
 > ✅ [VER] RZĄD 1 2026-09-16g — KKS t.j. `Dz.U. 2025 poz. 633`; nowelizacje po t.j.
 > (`2026/347`, `421`, `846`, `901`) nie zmieniają art. 16 ani 16a. ⚠️ `2026/846` **uchyla
 > art. 16b** (niepodleganie karze przy zeznaniu PIT przygotowanym przez organ — błędy z winy
-> organu lub płatnika) z dniem **1.10.2026**.
+> organu lub płatnika) z dniem **1.10.2026**; do czynów sprzed tej daty sprawdź ustawę względniejszą (art. 2 § 2 KKS).
 
 ```
 □ NIE PODLEGA KARZE za przestępstwo/wykroczenie SKARBOWE sprawca,
@@ -193,7 +202,9 @@ TYLKO CZĘŚCIĄ wymogu, NIE całością
   jeśli DOTYCZY — patrz zastrzeżenie WYŻEJ)
 □ Art. 16 KKS MOŻE być PODSTAWĄ apelacji — jeśli SĄD I instancji
   BŁĘDNIE nie uwzględnił skuteczności czynnego żalu; W OSTATECZNOŚCI
-  możliwa SKARGA kasacyjna
+  możliwa KASACJA (art. 519 KPK; na korzyść tylko przy karze pozbawienia
+  wolności bez zawieszenia, chyba że uchybienie z art. 439 — art. 523 KPK);
+  w sprawie o WYKROCZENIE skarbowe kasację wnosi wyłącznie PG albo RPO (art. 167a KKS)
 □ ⭐ WYŁĄCZENIE zakresowe: PRZEPISEM tym NIE SĄ objęte zachowania z
   art. 79 ustawy o RACHUNKOWOŚCI — TE NIE SĄ ani przestępstwami
   skarbowymi, ani wykroczeniami skarbowymi (KKS dotyczy WYŁĄCZNIE
@@ -250,7 +261,8 @@ TYLKO CZĘŚCIĄ wymogu, NIE całością
   art. 16 i 16a KKS.
 - akademialtca.pl — kluczowe ustalenie: czynny żal NIE jest tylko
   samo-donosem, wymóg ujawnienia współdziałających.
-- pwrz.pl — komentarz praktyczny (odpowiednie stosowanie do usiłowania,
+- pwrz.pl — komentarz praktyczny (tezy o odpowiednim stosowaniu do
+  usiłowania nie przyjmuj — zob. sekcja 2;
   brak znaczenia wysokości grożącej kary, wyłączenie dla art. 79
   ustawy o rachunkowości, ścieżka apelacyjna/kasacyjna).
 - gazetaprawna.pl — rozróżnienie dwóch form czynnego żalu w KK (art.

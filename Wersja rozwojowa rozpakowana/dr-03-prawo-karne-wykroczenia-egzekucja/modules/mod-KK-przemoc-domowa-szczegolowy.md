@@ -1,8 +1,8 @@
 # Przemoc Domowa — Szczegółowy Framework
 
-**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a; przyszłe ujęte w t.j.: 2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany)).
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -40,7 +40,8 @@ NUMERY ALARMOWE — PODAJ NATYCHMIAST GDY SYTUACJA NAGŁA:
    → art. 15aa: nakaz natychmiastowego opuszczenia mieszkania i zakaz zbliżania się do niego
      (każdy lokal mieszkalny, ust. 6)
    → art. 15aaa: zakaz zbliżania do osoby (w metrach), zakaz kontaktowania, zakaz wstępu
-     do szkoły / pracy / obiektu sportowego
+     do szkoły / pracy / obiektu sportowego (nie obejmuje miejsca, w którym sprawca sam
+     pracuje lub się uczy — ust. 2)
    → wydanie: podczas interwencji albo po zgłoszeniu (art. 15ab); także pod nieobecność sprawcy
    → traci moc po 14 dniach, chyba że sąd przedłużył go zabezpieczeniem; także przy tymczasowym
      aresztowaniu (art. 15ak) — przedłużenie: wniosek do sądu cywilnego (art. 560² i n., 755² KPC)
@@ -74,13 +75,14 @@ NUMERY ALARMOWE — PODAJ NATYCHMIAST GDY SYTUACJA NAGŁA:
 | art. 3 ust. 1 | bezpłatna pomoc: poradnictwo, interwencja kryzysowa, schronienie, zaświadczenie lekarskie, pomoc w uzyskaniu mieszkania |
 | art. 11a ust. 1–2 | **sąd (nieproces)**: zobowiązanie sprawcy do opuszczenia mieszkania lub zakaz zbliżania się — gdy przemoc czyni wspólne zamieszkiwanie szczególnie uciążliwym; także gdy ofiara lub sprawca już się wyprowadzili |
 | art. 11a ust. 3 | osoba pozostająca w mieszkaniu ponosi opłaty (media, czynsz), chyba że sprawca jest wobec niej zobowiązany alimentacyjnie |
-| art. 11a ust. 5–8 | wykonanie jak opróżnienie lokalu; zabranie rzeczy tylko przy Policji, maks. 2 razy |
+| art. 11a ust. 5–8 | wykonanie jak opróżnienie lokalu; zabranie rzeczy tylko za zgodą osoby doznającej przemocy i przy Policji albo ŻW, maks. 2 razy |
 | art. 12 | obowiązek zawiadomienia Policji / prokuratora przez osoby, które w pracy powzięły podejrzenie przestępstwa ściganego z urzędu |
 
 ### POSTĘPOWANIE KARNE
 ```
 PODSTAWOWE PRZEPISY:
-  Art. 207 KK — znęcanie fizyczne lub psychiczne nad osobą bliską
+  Art. 207 KK — znęcanie fizyczne lub psychiczne nad osobą najbliższą albo inną osobą
+    w stałym lub przemijającym stosunku zależności
     §1:    kara pozbawienia wolności od 3 miesięcy do 5 lat
     §1a:   wobec osoby nieporadnej ze względu na wiek/stan — **6 miesięcy do 8 lat**
     §2:    ze szczególnym okrucieństwem — 1–10 lat
@@ -88,7 +90,9 @@ PODSTAWOWE PRZEPISY:
   TRYB ŚCIGANIA: z urzędu (Policja działa bez wniosku)
 
   Art. 190 KK — groźba karalna (np. groźby SMS, poczta głosowa)
-    §1: do 3 lat | TRYB: na wniosek (§2) — ZŁÓŻ WNIOSEK PISEMNIE
+    §1: do 3 lat | TRYB: na wniosek (§2) — ZŁÓŻ WNIOSEK PISEMNIE; bez wniosku można
+    ścigać, gdy brak wniosku wynika z obawy przed odwetem albo wymaga tego interes
+    społeczny (art. 12 § 4 KPK)
 
   Art. 190a KK — stalking / cyberstalking (często łącznie z art. 207)
     §1/§2: **6 miesięcy – 8 lat** (Dz.U. 2026 poz. 1342)
@@ -111,28 +115,37 @@ PODSTAWOWE PRZEPISY:
 ZAWIADOMIENIE O PRZESTĘPSTWIE:
   → Pisemne lub ustne do protokołu na Policji / w prokuraturze
   → Brak formularza — wystarczy opis zdarzenia
-  → Policja ma obowiązek przyjąć i nadać bieg (art. 304 §2 KPK)
+  → Organ musi niezwłocznie wydać postanowienie o wszczęciu albo odmowie (art. 305 § 1
+    KPK); art. 304 § 2 KPK nakłada na instytucje państwowe i samorządowe obowiązek
+    zawiadomienia
   → Brak zawiadomienia o wszczęciu albo odmowie w 6 tygodni → zażalenie do prokuratora
     nadrzędnego albo nadzorującego (art. 306 § 3 KPK)
+  → Ochrona w toku sprawy karnej: środek zapobiegawczy — nakaz opuszczenia wspólnego
+    lokalu lub zakaz zbliżania się (art. 275a KPK; z urzędu lub na wniosek Policji, do
+    3 miesięcy, sąd może przedłużać na wniosek prokuratora)
 ```
 
 ### POSTĘPOWANIE CYWILNE / RODZINNE
 ```
 NAKAZ OPUSZCZENIA LOKALU — SĄDOWY (art. 11a ustawy o przeciwdziałaniu przemocy):
   → Wniosek do sądu rejonowego (wydział cywilny)
-  → Możliwy nakaz kontaktu z małoletnimi dziećmi / zakaz zbliżania
+  → Możliwy zakaz zbliżania się do osoby i zakaz kontaktowania się z nią oraz zakaz
+    wstępu do szkoły / pracy (art. 11aa) — gdy zagrożone jest życie lub zdrowie;
+    zakaz kontaktowania także przy nękaniu środkami komunikacji elektronicznej
   → Niezależny od postępowania karnego
 
 ROZDZIELNOŚĆ MAJĄTKOWA (przemoc ekonomiczna):
-  → Wniosek do SR — z ważnych powodów (art. 52 KRO)
-  → Skutek od daty pozwu (co do zasady) — możliwe wstecz
+  → Pozew do SR — z ważnych powodów (art. 52 KRO)
+  → Skutek od dnia oznaczonego w wyroku; dzień wcześniejszy niż wytoczenie
+    powództwa tylko w wyjątkowych wypadkach, zwłaszcza przy życiu w rozłączeniu (§ 2)
 
 ALIMENTY ZABEZPIECZAJĄCE (art. 753 KPC — wystarczy uprawdopodobnić istnienie roszczenia):
   → Wniosek łącznie z pozwem o alimenty
   → SR w trybie natychmiastowym — bez rozprawy jeśli pilne
 
 WŁADZA RODZICIELSKA / KONTAKTY:
-  → Sąd może zakazać kontaktów sprawcy z dziećmi (art. 113⁶ KRO)
+  → Sąd zakaże kontaktów, gdy poważnie zagrażają dobru dziecka lub je naruszają
+    (art. 113³ KRO); może je ograniczyć (art. 113² KRO)
   → Wniosek o ograniczenie władzy rodzicielskiej — art. 109 KRO
   → Tryb zabezpieczający — możliwy przed złożeniem pozwu
 ```
@@ -174,7 +187,8 @@ IN MINUS: brak dokumentacji, odwołanie zeznań przez ofiarę (możliwe — ale
 BENCHMARKING:
   → Wywołaj orzeczenia-sadowe-v2 z frazą:
     "art. 207 KK znęcanie znamiona SN wyrok"
-    "nakaz opuszczenia lokalu naruszenie art. 244 KK"
+    "nakaz opuszczenia lokalu naruszenie art. 66b KW" (art. 244 KK tylko przy zakazach
+     orzeczonych przez sąd karny)
   ⚠️ NIEZWERYFIKOWANE — wyszukaj URL przed powołaniem: sn.pl / orzeczenia.ms.gov.pl
 
 REKOMENDACJA: □ Nakaz natychmiastowy  □ Zawiadomienie karne  □ Nakaz sądowy  □ Alimenty

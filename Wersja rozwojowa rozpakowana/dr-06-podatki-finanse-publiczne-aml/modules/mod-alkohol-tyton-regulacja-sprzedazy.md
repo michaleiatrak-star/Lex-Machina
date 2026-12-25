@@ -21,8 +21,8 @@ zmian, potwierdzone przy tym audycie.
 > ⚡ **2026-09-16h:** ustawa o ochronie zdrowia przed następstwami używania tytoniu
 > i wyrobów tytoniowych — **nowy t.j. `Dz.U. 2026 poz. 1214`** (obwieszczenie z 1.09.2026,
 > ogłoszone 16.09.2026; ✅ status i metryka z ELI). Poprzedni t.j. `2024 poz. 1162` —
-> wygasły. ⚠️ Tekst obwieszczenia nie był jeszcze dostępny w ELI — zakres włączonych
-> nowelizacji (m.in. `2025/427`, `2025/799`) potwierdź odczytem przy sprawie.
+> wygasły. ✅ Tekst obwieszczenia dostępny w ELI (2026-12-23); obejmuje m.in. zmiany
+> dotyczące woreczków nikotynowych i sprzedaży na odległość (art. 6, 7f, 11ha, 11hb).
 
 ---
 
@@ -54,7 +54,8 @@ zmian, potwierdzone przy tym audycie.
 > - art. 12 ust. 4 — rada gminy może ograniczyć sprzedaż na wynos między 21.00–22.00
 >   lub 6.00–9.00; art. 11¹ ust. 2, 5 — wyższe opłaty minimalne i procentowe (od 2028 r.,
 >   art. 5 noweli); art. 9³ — 6% na Fundusz Zajęć Sportowych dla Uczniów;
-> - kary: art. 45² ust. 1 (grzywna 30 000–1 000 000 zł albo ograniczenie wolności),
+> - kary: art. 45² ust. 1 (grzywna 30 000–1 000 000 zł albo ograniczenie wolności, albo obie
+>   kary łącznie),
 >   art. 45⁴, 45⁵; art. 46 ust. 1 — definicja napoju alkoholowego.
 > Sekcja „DO MONITOROWANIA” poniżej opisuje stan projektów z 20.07.2026 — HISTORYCZNA;
 > obowiązujące rozstrzygnięcie to Dz.U. 2026 poz. 1703.
@@ -138,7 +139,13 @@ TRZY ODRĘBNE kategorie zezwoleń (wydawane OSOBNO dla każdej):
   zezwolenie NIE obejmuje automatycznie pozostałych kategorii
 
 WARUNEK proceduralny: zezwolenia wydaje się po uzyskaniu POZYTYWNEJ
-  OPINII gminnej komisji rozwiązywania problemów alkoholowych
+  OPINII gminnej komisji rozwiązywania problemów alkoholowych — wyłącznie
+  o zgodności LOKALIZACJI punktu z uchwałami rady gminy z art. 12
+  ust. 1–3 (art. 18 ust. 3a)
+[OD 2027-01-01: 2026/875] art. 18 ust. 3aa — komisja wydaje opinię w 30 dni
+  od żądania; brak opinii w terminie = opinia POZYTYWNA; w sprawach
+  o zezwolenie wszczętych i niezakończonych przed 1.01.2027 — przepisy
+  dotychczasowe, bez tego skutku (art. 18 pkt 1 noweli 875)
 ```
 
 ### 2. Czas trwania zezwolenia
@@ -150,18 +157,21 @@ WARUNEK proceduralny: zezwolenia wydaje się po uzyskaniu POZYTYWNEJ
   (sklep)
 ```
 
-### 3. Obrót HURTOWY — odrębny reżim (art. 9, 91-96)
+### 3. Obrót HURTOWY — odrębny reżim (art. 9, 9¹–9⁶)
 
 ```
 □ Obrót HURTOWY napojami o zawartości POWYŻEJ 18% alkoholu — WYŁĄCZNIE
   na podstawie zezwolenia MINISTRA właściwego ds. gospodarki (nie
-  gminy!)
-□ Zezwolenia (art. 91) wydaje się OSOBNO na poszczególne RODZAJE
+  gminy!) — art. 9 ust. 1
+□ Obrót HURTOWY napojami DO 18% alkoholu (w tym piwem) — zezwolenie
+  MARSZAŁKA WOJEWÓDZTWA właściwego dla siedziby (art. 9 ust. 2–3)
+□ Zezwolenia (art. 9¹) wydaje się OSOBNO na poszczególne RODZAJE
   napojów alkoholowych w obrocie hurtowym
 □ Zezwolenie na obrót hurtowy jest COFANE przez ministra/marszałka
   województwa w określonych przypadkach — przedsiębiorca, któremu
   COFNIĘTO zezwolenie, MOŻE wystąpić o PONOWNE wydanie NIE WCZEŚNIEJ
-  niż PO UPŁYWIE 3 LAT od cofnięcia
+  niż PO UPŁYWIE 3 LAT od dnia wydania decyzji o cofnięciu (art. 9⁵
+  ust. 5)
 □ SPRZEDAŻ DETALICZNA napojów >4,5% (poza piwem) do spożycia POZA
   miejscem sprzedaży — WYŁĄCZNIE w określonych PUNKTACH SPRZEDAŻY
   (art. 96 = art. 9⁶ w t.j.; [OD 2027-06-01: 2026/1703] art. 9⁶ ust. 1 —
@@ -179,8 +189,7 @@ Organ COFA zezwolenie w przypadku:
   1) NIEPRZESTRZEGANIA zasad sprzedaży, w SZCZEGÓLNOŚCI:
      a) sprzedaży/podawania alkoholu OSOBOM NIELETNIM, NIETRZEŹWYM,
         NA KREDYT lub POD ZASTAW
-     b) naruszenia zakazów z art. 14 (miejsca/okoliczności zakazanej
-        sprzedaży)
+     b) naruszenia zakazów z art. 14 UST. 3 i 4
   2) NIEPRZESTRZEGANIA warunków sprzedaży określonych w ustawie
   3) POWTARZAJĄCEGO SIĘ CO NAJMNIEJ DWUKROTNIE w okresie 6 MIESIĘCY
      zakłócania porządku publicznego W ZWIĄZKU ze sprzedażą alkoholu w
@@ -188,9 +197,23 @@ Organ COFA zezwolenie w przypadku:
      organów ochrony porządku
   4) Wprowadzenia do sprzedaży alkoholu z NIELEGALNYCH ŹRÓDEŁ
   5) PRZEDSTAWIENIA FAŁSZYWYCH DANYCH w oświadczeniu dot. opłaty za
-     korzystanie z zezwolenia (art. 111)
+     korzystanie z zezwolenia (art. 11¹ ust. 4)
+  6) popełnienia PRZESTĘPSTWA w celu osiągnięcia korzyści majątkowej
+     przez osobę odpowiedzialną za działalność przedsiębiorcy
+  7) orzeczenia wobec przedsiębiorcy (osoby fizycznej) lub tej osoby
+     ZAKAZU prowadzenia działalności objętej zezwoleniem
+SKUTEK: ponowny wniosek nie wcześniej niż po 3 LATACH od wydania
+  decyzji o cofnięciu (ust. 11)
 
-⭐ POTWIERDZONE PRZEZ TRYBUNAŁ KONSTYTUCYJNY: przepis WYKLUCZAJĄCY
+⛔ WYGAŚNIĘCIE za uchybienie terminom (art. 18 ust. 12 pkt 5, ust. 12a–13):
+  brak oświadczenia o wartości sprzedaży do 31 STYCZNIA albo raty opłaty
+  (31 stycznia, 31 maja, 30 września — art. 11¹ ust. 4, 7). RATUNEK:
+  w 30 dni od upływu terminu złożyć oświadczenie z opłatą dodatkową 30%
+  albo wpłacić ratę powiększoną o 30%; inaczej zezwolenie wygasa, a nowy
+  wniosek — nie wcześniej niż po 6 MIESIĄCACH od decyzji o wygaśnięciu
+
+⭐ POTWIERDZONE PRZEZ TRYBUNAŁ KONSTYTUCYJNY (wyrok z 5.04.2011,
+  P 26/09): przepis WYKLUCZAJĄCY
   możliwość powołania się przez przedsiębiorcę na to, że DOPEŁNIŁ
   wszystkich obowiązków wobec PRACOWNIKÓW (szkolenia, procedury) w
   celu zapewnienia przestrzegania zakazu sprzedaży nieletnim — JEST
@@ -201,6 +224,12 @@ Organ COFA zezwolenie w przypadku:
   przedsiębiorcy — TO OZNACZA: odpowiedzialność przedsiębiorcy za
   sprzedaż nieletniemu jest PRAKTYCZNIE OBIEKTYWNA (surowsza niż przy
   zwykłej "należytej staranności" biznesowej)
+
+⭐ ODPOWIEDZIALNOŚĆ KARNA (niezależnie od cofnięcia zezwolenia): sprzedaż
+  lub podanie alkoholu wbrew zakazowi (np. nieletniemu), bez zezwolenia
+  albo wbrew jego warunkom — PRZESTĘPSTWO, grzywna; odpowiada też
+  kierownik zakładu za brak nadzoru; możliwy przepadek alkoholu i zakaz
+  działalności (art. 43 ust. 1–4)
 ```
 
 ### 5. Ograniczenia godzinowe i lokalne (art. 12 ust. 4)
@@ -231,7 +260,12 @@ Rada GMINY MOŻE, w drodze UCHWAŁY, ustalić dla terenu gminy (lub
 ### 6. Zakaz sprzedaży osobom niepełnoletnim (art. 6)
 
 ```
-□ ZAKAZ sprzedaży wyrobów tytoniowych OSOBOM PONIŻEJ 18. ROKU ŻYCIA
+□ ZAKAZ UDOSTĘPNIANIA (nie tylko sprzedaży) wyrobów tytoniowych OSOBOM
+  PONIŻEJ 18. ROKU ŻYCIA; w punkcie detalicznym obowiązkowa INFORMACJA
+  o treści z art. 6 ust. 1 (jej brak — grzywna z art. 13 ust. 1 pkt 1)
+□ ZAKAZ sprzedaży w AUTOMATACH (ust. 4), w systemie SAMOOBSŁUGOWYM poza
+  sklepami wolnocłowymi (ust. 6) oraz papierosów luzem i w paczkach
+  poniżej 20 sztuk (ust. 5)
 □ ROZSZERZENIE (nowelizacja z 5.07.2025 r.) — TEN SAM zakaz obejmuje
   RÓWNIEŻ: papierosy elektroniczne (E-PAPIEROSY) — W TYM
   BEZNIKOTYNOWE, pojemniki zapasowe, WORECZKI NIKOTYNOWE — WSZYSTKIE
@@ -258,9 +292,10 @@ NOWE OBOWIĄZKI od 5.07.2025:
   □ CAŁKOWITY zakaz reklamy i promocji e-papierosów/pojemników
     zapasowych — ZARÓWNO w mediach, JAK i w PUNKTACH SPRZEDAŻY —
     NIEZALEŻNIE od zawartości nikotyny
-  □ Rozszerzony zakaz sprzedaży NA ODLEGŁOŚĆ (w tym przez INTERNET) —
-    dla wariantów BEZNIKOTYNOWYCH
-  □ Zakaz sprzedaży w AUTOMATACH
+  □ Zakaz sprzedaży NA ODLEGŁOŚĆ (w tym przez INTERNET i transgranicznej)
+    — WSZYSTKICH wyrobów tytoniowych, e-papierosów i pojemników
+    zapasowych oraz ich części, a także woreczków nikotynowych (art. 7f)
+  □ Zakaz sprzedaży w AUTOMATACH — tych samych wyrobów (art. 6 ust. 4)
   □ OBOWIĄZKOWE OSTRZEŻENIA na opakowaniach:
     - "Wyrób zawiera nikotynę, która powoduje szybkie uzależnienie" —
       dla produktów Z nikotyną
@@ -284,12 +319,17 @@ Zakaz PALENIA (w tym wyrobów NOWATORSKICH i papierosów ELEKTRONICZNYCH)
   □ Jednostki organizacyjne SYSTEMU OŚWIATY oraz POMOCY SPOŁECZNEJ
   □ Środki PASAŻERSKIEGO TRANSPORTU PUBLICZNEGO i obiekty służące
     obsłudze podróżnych
-  □ (pełny katalog obszerniejszy — sprawdź art. 5 ust. 1 pkt 1-7+ na
-    ISAP dla KOMPLETNEJ listy)
+  □ (pełny katalog obszerniejszy — sprawdź art. 5 ust. 1 pkt 1–11 w
+    ELI dla KOMPLETNEJ listy)
 
-WYJĄTEK: lekarz PROWADZĄCY LECZENIE może w SZCZEGÓLNYCH przypadkach
-  zezwolić PACJENTOWI przebywającemu w zakładzie opieki zdrowotnej na
-  ODSTĘPSTWO od zakazu palenia
+WYJĄTKI (art. 5a; odstępstwa za zgodą lekarza prowadzącego ustawa już NIE
+  przewiduje — art. 5 ust. 2–3 uchylone): właściciel/zarządzający może
+  wyłączyć pokoje w obiektach mieszkalnych (ust. 1), wyznaczyć PALARNIĘ
+  w DPS i domach spokojnej starości, całodobowych oddziałach
+  psychiatrycznych (bez wzmocnionego i maksymalnego zabezpieczenia),
+  hotelach, obiektach obsługi podróżnych, na uczelni, w zakładzie pracy,
+  w lokalu gastronomiczno-rozrywkowym (ust. 3), a w lokalu z co najmniej
+  dwiema salami — wyłączyć jedną zamkniętą salę (ust. 4)
 
 KOMPETENCJA LOKALNA: rada GMINY MOŻE uchwałą ustalić DODATKOWE, inne
   niż ustawowe miejsca jako "strefy wolne od dymu tytoniowego"
@@ -317,13 +357,16 @@ KOMPETENCJA RESORTOWA: Minister Obrony Narodowej, MSWiA, Minister
 ### 10. Sankcje (art. 12-13 ustawy tytoniowej)
 
 ```
-□ Kara OGRANICZENIA WOLNOŚCI lub GRZYWNY do 25 000 ZŁ — za: produkcję/
-  sprzedaż wyrobów z NADMIERNĄ zawartością substancji szkodliwych,
-  wprowadzanie do obrotu wyrobów BEZDYMNYCH, brak WYMAGANYCH informacji
-  na opakowaniu, REKLAMĘ wbrew zakazom
-□ Kara GRZYWNY (tryb WYKROCZENIOWY, przepisy o postępowaniu w sprawach
-  o wykroczenia) — za: sprzedaż wbrew zakazom z art. 6 (w tym
-  nieletnim), PALENIE w miejscach objętych zakazem z art. 5
+□ GRZYWNA do 200 000 ZŁ albo OGRANICZENIE WOLNOŚCI, albo obie kary
+  łącznie (art. 12, 12a, 12c) — m.in. za: reklamę, promocję i sponsoring
+  wbrew art. 8; produkcję lub wprowadzanie tytoniu do stosowania
+  DOUSTNEGO; opakowania bez ostrzeżeń; przekroczenie poziomów
+  substancji w dymie; sprzedaż NA ODLEGŁOŚĆ (art. 12c pkt 5)
+□ GRZYWNA do 500 000 ZŁ albo ograniczenie wolności, albo obie — dodatki
+  zwiększające właściwości uzależniające (art. 12b)
+□ Kara GRZYWNY (tryb WYKROCZENIOWY, art. 13) — do 2000 ZŁ: sprzedaż
+  wbrew art. 6 ust. 1, 3–6 (w tym nieletnim), brak informacji o zakazie
+  sprzedaży lub palenia; do 500 ZŁ: PALENIE wbrew art. 5
 ```
 
 ---
@@ -340,10 +383,7 @@ KOMPETENCJA RESORTOWA: Minister Obrony Narodowej, MSWiA, Minister
 □ WYRÓB alkoholu etylowego (w tym jego SKAŻANIE, OCZYSZCZANIE,
   ODWADNIANIE) to działalność WYMAGAJĄCA WPISU do REJESTRU prowadzonego
   przez Dyrektora Generalnego Krajowego Ośrodka Wsparcia Rolnictwa
-  (KOWR) — ⚠️ część źródeł wskazuje "ministra właściwego ds. rynków
-  rolnych" jako organ zezwalający — możliwa ROZBIEŻNOŚĆ terminologiczna
-  między starszym a aktualnym stanem prawnym, ZWERYFIKUJ dokładny,
-  AKTUALNY organ na ISAP przy konkretnej sprawie
+  (KOWR) — art. 3 ust. 1, art. 4
 □ Legalny producent MUSI dodatkowo: wdrożyć system WEWNĘTRZNEJ
   KONTROLI, dysponować PLANEM ZAKŁADU (pomieszczenia produkcyjne/
   magazynowe/socjalne/sanitarne), wyznaczyć osobę odpowiedzialną za
@@ -370,62 +410,42 @@ SKUTEK PRAKTYCZNY: w polskim prawie NIE ISTNIEJE kategoria "legalny
   komercjalizacji, (c) faktu że produkt jest przeznaczony wyłącznie
   na spożycie WE WŁASNYM gospodarstwie domowym
 
-⚠️ UWAGA PRAKTYCZNA (kontekst pozaprawny, ale istotny dla oceny
-sprawy): komentatorzy wskazują, że NIE PAMIĘTAJĄ przypadku skazania w
-Polsce po 1989 r. WYŁĄCZNIE za produkcję bimbru na własny użytek bez
-elementu handlowego — w PRAKTYCE ściganie koncentruje się na
-przypadkach o WIĘKSZEJ skali (jak w przykładzie z Jastrzębia-Zdroju:
-~450 litrów gotowego alkoholu) — ALE brak precedensu skazania nie
-oznacza braku RYZYKA prawnego, zwłaszcza przy większych ilościach
+⚠️ UWAGA PRAKTYCZNA: sądy stosują art. 12a także przy produkcji na
+  własny użytek, np. SO w Piotrkowie Trybunalskim, 7.06.2013, IV Ka 296/13
+  (ok. 72 l — grzywna, utrzymany wyrok sądu I instancji) i SR w Nowym Sączu, 25.05.2023,
+  II K 953/22 (ok. 20 l — występek, postępowanie WARUNKOWO UMORZONE; własny
+  użytek obniża tylko stopień społecznej szkodliwości). Obrona: art. 66 KK,
+  nie brak znamion.
 ```
 
 ### 14. Sankcje (art. 12a)
 
 ```
-⚠️ ROZBIEŻNOŚĆ ŹRÓDEŁ co do GÓRNEJ GRANICY kary w typie podstawowym —
-UZUPEŁNIONE 2026-08-12 (na żądanie użytkownika, kontynuacja badania):
-TO NIE przypadkowa rozbieżność, TYLKO ODZWIERCIEDLENIE rzeczywistego,
-WIELOETAPOWEGO procesu LEGISLACYJNEGO podnoszenia kary — ALE źródła
-SĄ SPRZECZNE co do TEGO, KTÓRY etap jest AKTUALNIE obowiązujący:
-  → Historycznie (2001-2006 r., potwierdzone UCHWAŁĄ SN I KZP 23/04
-    z 2004 r. i wielokrotnie cytowanym art. 44 ustawy z 2006 r.):
-    kara PODSTAWOWA wynosiła "DO ROKU"
-  → ŹRÓDŁO prasowe z 2022 R. (farmer.pl, wrzesień 2022, relacja Z
-    UCHWALENIA nowelizacji przez Sejm) twierdzi, że "OBECNA kara —
-    TO maksymalnie 3 LATA więzienia", A nowelizacja MIAŁA podnieść
-    JĄ DALEJ do 8 LAT
-  → ⭐ ALE dokument RZĄDOWY (gov.pl/premier, projekt USTAWY, Rząd 1)
-    OPISUJE propozycję ODWROTNIE: "będzie PODLEGAŁ... karze...
-    pozbawienia wolności DO LAT 3 (OBECNIE do ROKU)" — SUGERUJĄC, że
-    stan PRZED TĄ konkretną nowelizacją TO WCIĄŻ "do roku", NIE "do 3 lat"
-  → ⚠️⚠️ TE DWA źródła SĄ WZAJEMNIE SPRZECZNE co do TEGO, jaki był
-    stan "PRZED" konkretną nowelizacją — MOŻLIWE wyjaśnienia: (a)
-    opisują RÓŻNE, KOLEJNE nowelizacje w RÓŻNYCH momentach czasu
-    (najpierw 1→3, POTEM osobno 3→8, LUB odwrotna KOLEJNOŚĆ), (b)
-    JEDNO źródło ZAWIERA błąd dziennikarski/redakcyjny
-  → NIE WYBRANO arbitralnie JEDNEJ wersji — ZWERYFIKUJ DOKŁADNE,
-    AKTUALNE brzmienie art. 12a §1 NA ISAP przed zastosowaniem W
-    konkretnej sprawie — SPRAWDŹ RÓWNIEŻ, czy PRZEPIS nie ZOSTAŁ
-    PRZENIESIONY z ustawy z 2001 r. DO nowszej ustawy z 2006 R. o
-    wyrobie napojów spirytusowych (art. 44), GDZIE RÓWNIEŻ toczyły
-    SIĘ prace nad ZAOSTRZENIEM (do 8 LAT dla typu KWALIFIKOWANEGO —
-    "stałe źródło DOCHODU" — art. 14 nowszej ustawy)
+✅ ROZSTRZYGNIĘTE z t.j. Dz.U. 2025 poz. 1893 (ELI, 2026-12-23): kara
+podstawowa z art. 12a ust. 1 to pozbawienie wolności DO LAT 3 (granica
+„do roku” jest nieaktualna). Odrębny typ: art. 44 ustawy z 18.10.2006 o wyrobie
+napojów spirytusowych (t.j. Dz.U. 2025 poz. 1756) — wyrób lub rozlew NAPOJÓW
+SPIRYTUSOWYCH bez wpisu: do roku, przy znacznej wartości do lat 2; nie
+zastępuje art. 12a.
 
-□ TYP PODSTAWOWY (art. 12a §1): grzywna, kara ograniczenia wolności
-  ALBO pozbawienia wolności — górna granica ⚠️ do weryfikacji (1 lub 3
-  lata, patrz zastrzeżenie wyżej — MOŻLIWE, że OBIE wartości BYŁY
-  poprawne W RÓŻNYCH momentach W CZASIE, wskutek KOLEJNYCH nowelizacji)
-□ TYP KWALIFIKOWANY (art. 12a §2) — gdy alkohol etylowy ZNACZNEJ
-  WARTOŚCI: grzywna, ograniczenie wolności albo pozbawienie wolności
-  do 2 LAT
+□ TYP PODSTAWOWY (art. 12a ust. 1): grzywna, ograniczenie wolności
+  ALBO pozbawienie wolności DO LAT 3
+□ TYP KWALIFIKOWANY (art. 12a ust. 2) — alkohol etylowy ZNACZNEJ
+  WARTOŚCI: pozbawienie wolności od 6 MIESIĘCY do LAT 5 (bez grzywny
+  i ograniczenia wolności w sankcji)
+□ ODKAŻANIE skażonego alkoholu (art. 13): do lat 3
+□ STAŁE ŹRÓDŁO DOCHODU z czynów z art. 12a lub 13 (art. 14): od lat 3
+  do lat 8
 □ ŚRODEK KARNY: przepadek APARATURY wykorzystywanej do nielegalnej
-  destylacji — na podstawie przepisów KK o przepadku — dotyczy
-  ZARÓWNO osób fizycznych, JAK i przedsiębiorstw
+  destylacji i samego alkoholu — FAKULTATYWNY, na podstawie art. 14a
+  tej ustawy, także gdy rzeczy NIE są własnością sprawcy
 □ ZBIEG z KKS: Kodeks karny skarbowy PRZEWIDUJE RÓWNOLEGLE sankcje za
   produkcję/przechowywanie/obrót alkoholem etylowym Z NARUSZENIEM
   wymogów AKCYZOWYCH — możliwy ZBIEG kwalifikacji (ustawa 2001 + KKS)
-  dla TEGO SAMEGO czynu — sprawdź RÓWNOLEGLE `mod-ustawa-akcyzowa-i-
-  clo-UCC.md` (art. 86 i n. KKS)
+  dla TEGO SAMEGO czynu — przede wszystkim art. 69a KKS (produkcja
+  wyrobów akcyzowych poza składem podatkowym), ponadto art. 54, 63, 65
+  KKS; art. 86 KKS (przemyt celny) dotyczy przywozu i wywozu, nie
+  domowej produkcji. Sprawdź RÓWNOLEGLE `mod-ustawa-akcyzowa-i-clo-UCC.md`
 ```
 
 ### 15. Co jest LEGALNE — rozróżnienie od bimbrownictwa
@@ -437,10 +457,15 @@ SĄ SPRZECZNE co do TEGO, KTÓRY etap jest AKTUALNIE obowiązujący:
   wpisu do rejestru
 □ Prawo DOPUSZCZA wytwarzanie na własny użytek NIEKTÓRYCH produktów
   fermentowanych o niskiej zawartości alkoholu BEZ wymogu rejestracji
-  (⚠️ dokładny katalog — np. wino domowe/piwo domowe w określonych
-  granicach — NIE zweryfikowany w pełni w tej sesji, sprawdź na ISAP
-  — to PRAWDOPODOBNIE dotyczy PROSTEJ FERMENTACJI, nie DESTYLACJI,
+  (piwo, wino i napoje fermentowane, wytwarzane domowym sposobem przez
+  osobę fizyczną na własny użytek i nie na sprzedaż — poza obowiązkiem
+  produkcji w składzie podatkowym, art. 47 ust. 1 pkt 3 ustawy o podatku
+  akcyzowym; dotyczy to FERMENTACJI, nie DESTYLACJI,
   która jest tym, co odróżnia bimber od wina/piwa domowego)
+□ NALEWKI i inne napoje spirytusowe wytworzone domowym sposobem, na własny
+  użytek i nieprzeznaczone do obrotu — poza ustawą z 2006 r. (art. 1
+  ust. 2), ale NIE mogą powstać bezpośrednio przez destylację po
+  fermentacji (ust. 3)
 ```
 
 ### 16. Kontekst historyczny (dla pełności, nie dla praktycznego zastosowania)
@@ -469,13 +494,13 @@ Historyczne uzasadnienie: MONOPOL Skarbu Państwa na produkcję wyrobów
   prawną czynu)
 □ Czy zachodzi ZBIEG z KKS (naruszenie wymogów akcyzowych) —
   analizuj RÓWNOLEGLE oba reżimy
-□ Czy przedmiotem sprawy jest PRZEPADEK aparatury — sprawdź podstawę
-  w KK i zakres (czy dotyczy też osób trzecich będących właścicielami
-  sprzętu, analogicznie do mechanizmów opisanych w innych miejscach
+□ Czy przedmiotem sprawy jest PRZEPADEK aparatury — podstawa
+  to art. 14a ustawy z 2001 r.; może objąć sprzęt osób trzecich
+  (por. mechanizmy opisane w innych miejscach
   systemu, np. `mod-lowiectwo-klusownictwo.md` DR-09 dla przepadku
   broni myśliwskiej)
-□ ZWERYFIKUJ dokładną, AKTUALNĄ górną granicę kary w typie podstawowym
-  na ISAP — odnotowana rozbieżność źródeł (1 vs 3 lata)
+□ Ustal WARTOŚĆ alkoholu i czy sprawca uczynił sobie stałe źródło dochodu —
+  decyduje o zagrożeniu: do lat 3 / 6 miesięcy–5 lat / 3–8 lat
 ```
 
 ---
@@ -491,13 +516,14 @@ Historyczne uzasadnienie: MONOPOL Skarbu Państwa na produkcję wyrobów
   obiektywna
 □ Czy klient sprzedaje e-papierosy (w tym BEZNIKOTYNOWE) — sprawdź
   zgodność z NOWELIZACJĄ z 5.07.2025 (zakaz reklamy całkowity, zakaz
-  sprzedaży internetowej/w automatach, zakaz sprzedaży nieletnim
+  sprzedaży internetowej/w automatach — także tradycyjnych wyrobów
+  tytoniowych, zakaz sprzedaży nieletnim
   rozszerzony na warianty bez nikotyny)
 □ Czy lokalna GMINA wprowadziła własne ograniczenia godzin nocnej
   sprzedaży alkoholu lub dodatkowe strefy wolne od dymu — sprawdź
   KONKRETNĄ uchwałę, nie zakładaj jednolitych zasad krajowych
-□ Czy sprawa dotyczy obrotu HURTOWEGO alkoholu >18% — właściwy organ
-  to MINISTER (nie gmina), sprawdź odrębną procedurę
+□ Czy sprawa dotyczy obrotu HURTOWEGO alkoholu — organem jest MINISTER
+  (>18%) albo MARSZAŁEK WOJEWÓDZTWA (do 18%), nie gmina
 □ Czy zachodzi zbieg z KKS (przemyt/nielegalne źródła alkoholu/tytoniu)
   — patrz `mod-ustawa-akcyzowa-i-clo-UCC.md` (art. 86 vs 87 KKS,
   rozróżnienie już dobrze opracowane, NIE duplikuj tutaj)
@@ -537,7 +563,7 @@ Historyczne uzasadnienie: MONOPOL Skarbu Państwa na produkcję wyrobów
 
 ## 13. LITERATURA I ŹRÓDŁA (zweryfikowane online 2026-07-19)
 
-- lexlege.pl (2×), isap.sejm.gov.pl — pełna treść art. 9, 18, 91-96
+- lexlege.pl (2×), isap.sejm.gov.pl — pełna treść art. 9, 9¹–9⁶, 18
   ustawy o wychowaniu w trzeźwości (zezwolenia, kategorie, cofnięcie,
   obrót hurtowy).
 - senat.gov.pl — kompetencje rady gminy (art. 12 ust. 4), kontekst
@@ -556,5 +582,5 @@ Historyczne uzasadnienie: MONOPOL Skarbu Państwa na produkcję wyrobów
   pasternaklegal.pl, power10.pl — pełna treść art. 12a ustawy z 2001 r.
   o wyrobie alkoholu etylowego, uchwała SN I KZP 23/04 (bimber na
   własny użytek jako przestępstwo), wymogi rejestracyjne (KOWR),
-  kontekst historyczny (od 1926 r.), odnotowana rozbieżność źródeł co
-  do górnej granicy kary (1 vs 3 lata).
+  kontekst historyczny (od 1926 r.). Wysokość kar — wyłącznie z t.j.
+  Dz.U. 2025 poz. 1893 (ELI).

@@ -34,7 +34,7 @@ KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 2026
 - [OD-2] NARUSZENIE ZASADY RÓWNEGO TRAKTOWANIA / DYSKRYMINACJA — art. 18³ᶠ § 1–2 KP (od 2026-11-05): osoba zarzucająca naruszenie
   uprawdopodobnia fakt naruszenia; w razie uprawdopodobnienia pracodawca jest obowiązany wykazać, że nie dopuścił się
   naruszenia. Zob. też art. 18³ᵇ § 1 KP („chyba że pracodawca udowodni, że kierował się obiektywnymi powodami”).
-- [OD-3] / [OD-4] ROZWIĄZANIE I WYPOWIEDZENIE UMOWY O PRACĘ — art. 30 § 4 KP: w oświadczeniu pracodawcy powinna być wskazana
+- [OD-3] / [OD-4] ROZWIĄZANIE I WYPOWIEDZENIE UMOWY O PRACĘ — art. 30 § 4 KP: w oświadczeniu pracodawcy (wypowiedzenie umowy na czas określony lub nieokreślony albo rozwiązanie bez wypowiedzenia; nie: wypowiedzenie umowy na okres próbny) powinna być wskazana
   przyczyna uzasadniająca wypowiedzenie lub rozwiązanie umowy; prawdziwość i konkretność przyczyny wykazuje pracodawca,
   który wywodzi z niej skutki (art. 6 KC w zw. z art. 300 KP); merytoryczne podstawy — art. 45 i art. 52 KP.
 - [OD-5] / [OD-6] DOMNIEMANIE FAKTYCZNE — art. 231 KPC: sąd może uznać za ustalone fakty mające istotne znaczenie dla
@@ -57,7 +57,7 @@ KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 2026
 - art. 233 § 2 KPC — sąd ocenia znaczenie odmowy przedstawienia przez stronę dowodu lub przeszkód stawianych przez nią
   w jego przeprowadzeniu „wbrew postanowieniu sądu”.
 - art. 248 § 1–2 KPC — obowiązek przedstawienia na zarządzenie sądu dokumentu stanowiącego dowód faktu istotnego; wyjątki
-  (informacje niejawne; podstawy odmowy zeznań — § 2).
+  (informacje niejawne; podstawy odmowy zeznań — § 2). Strona nie może odmówić z powodu szkody polegającej na przegraniu procesu, a podstawa odmowy odpada m.in. wobec dokumentu wystawionego w interesie strony żądającej dowodu (§ 2 zd. 2–3).
 - art. 251 KPC — grzywna za nieuzasadnioną odmowę przedstawienia dokumentu przez osobę trzecią. Korekta 2026-12-16: źródło
   (N12) wskazywało art. 276 KPC jako „kary za utrudnianie postępowania” — art. 276 dotyczy grzywny i aresztu świadka za
   nieuzasadnioną odmowę zeznań lub przyrzeczenia; wobec strony skutek odmowy ocenia się z art. 233 § 2 KPC.
@@ -116,13 +116,13 @@ EUR-Lex, konsolidacja 2016-05-04 (art. 5–6).*
   - art. 168a KPK — dowodu nie można uznać za niedopuszczalny wyłącznie na tej podstawie, że został uzyskany z naruszeniem
     przepisów postępowania lub za pomocą czynu zabronionego, chyba że dowód został uzyskany w związku z pełnieniem przez
     funkcjonariusza publicznego obowiązków służbowych w wyniku zabójstwa, umyślnego spowodowania uszczerbku na zdrowiu lub
-    pozbawienia wolności. Korekta 2026-12-16: źródło opisywało art. 168a KPK jako „zakaz bezwzględny dowodu z przestępstwa”
+    pozbawienia wolności. Odrębnie art. 171 § 5 i 7 KPK: wyjaśnienia, zeznania i oświadczenia wymuszone albo złożone w warunkach wyłączających swobodę wypowiedzi nie mogą stanowić dowodu. Korekta 2026-12-16: źródło opisywało art. 168a KPK jako „zakaz bezwzględny dowodu z przestępstwa”
     — przepis stanowi regułę odwrotną (dopuszczalność z wąskim wyjątkiem).
   - KPC nie zawiera odpowiednika; dopuszczalność ocenia sąd (art. 233 § 1 KPC; pominięcie dowodu, którego przeprowadzenie
     wyłącza przepis kodeksu — art. 235² § 1 pkt 1 KPC).
 - ZD-2 TAJEMNICA ADWOKACKA I RADCOWSKA:
   - art. 6 ust. 1 i 3 Prawa o adwokaturze; art. 3 ust. 3 i 5 ustawy o radcach prawnych — obowiązek tajemnicy; nie można
-    zwolnić z tajemnicy co do faktów, o których adwokat/radca dowiedział się, udzielając pomocy prawnej lub prowadząc sprawę.
+    zwolnić z tajemnicy co do faktów, o których adwokat/radca dowiedział się, udzielając pomocy prawnej lub prowadząc sprawę. W sprawie karnej przesłuchanie co do tych faktów jest jednak możliwe za zgodą sądu, gdy jest niezbędne dla dobra wymiaru sprawiedliwości, a okoliczności nie da się ustalić innym dowodem (art. 180 § 2 KPK; nie dotyczy obrońcy — art. 178 pkt 1).
   - art. 178 pkt 1 KPK — nie wolno przesłuchiwać jako świadka obrońcy albo adwokata lub radcy prawnego działającego na
     podstawie art. 245 § 1 KPK co do faktów, o których dowiedział się, udzielając porady prawnej lub prowadząc sprawę.
   - art. 261 § 2 KPC — świadek może odmówić odpowiedzi na pytanie, gdy zeznanie miałoby być połączone z pogwałceniem
@@ -137,7 +137,7 @@ EUR-Lex, konsolidacja 2016-05-04 (art. 5–6).*
 - ZD-5 DANE OSOBOWE:
   - art. 5 RODO (zasady przetwarzania) i art. 6 ust. 1 RODO (podstawy zgodności przetwarzania z prawem).
   - art. 22¹ KP — zamknięty zakres danych, których pracodawca żąda od kandydata (§ 1) i pracownika (§ 3), poza danymi
-    niezbędnymi do realizacji uprawnienia lub obowiązku z przepisu prawa (§ 4).
+    niezbędnymi do realizacji uprawnienia lub obowiązku z przepisu prawa (§ 4). Inne dane można przetwarzać za zgodą (art. 22¹ᵃ KP, z wyjątkiem danych z art. 10 RODO), a dane z art. 9 ust. 1 RODO za zgodą tylko z inicjatywy tej osoby (art. 22¹ᵇ § 1 KP).
 - ZD-6 KORESPONDENCJA UZYSKANA BEZPRAWNIE:
   - art. 267 § 1–4 KK — bezprawne uzyskanie informacji (§ 1–3) i ujawnienie innej osobie informacji tak uzyskanej (§ 4);
     ściganie na wniosek (§ 5). Korekta 2026-12-16: źródło przypisywało „bezprawne ujawnienie” do § 3 (§ 3 dotyczy
@@ -180,19 +180,19 @@ Dz.U. 2026 poz. 795; KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j. — nie obejmują
 (brak nowelizacji po t.j.); KPA t.j. Dz.U. 2025 poz. 1691 (brak); PPSA t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 — art. 53
 i 264, nie art. 83); KPK t.j. Dz.U. 2026 poz. 490 (zm. po t.j. — nie obejmują art. 123); KRO t.j. Dz.U. 2026 poz. 236 (brak);
 ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych t.j. Dz.U. 2023 poz. 1790 (brak); UKSC t.j. Dz.U.
-2025 poz. 1228 (zm. po t.j.: 2026/473, 1003 — nie obejmują art. 13, 18, 19, 21); ustawa o dniach wolnych od pracy t.j. Dz.U.
+2025 poz. 1228 (zm. po t.j.: 2026/346, 473, 1003 — nie obejmują art. 13, 18, 19, 21); ustawa o dniach wolnych od pracy t.j. Dz.U.
 2025 poz. 296 (brak). Korekta 2026-12-16: źródło podawało starsze t.j. (KP 2023/1465, KPA 2024/572, PPSA 2024/935, KPK 2024/37).*
 
 | Rodzaj | Podstawa liczenia |
 |---|---|
 | `termin` | art. 111–115 KC (KPC: art. 165 § 1 — terminy według prawa cywilnego; KP: art. 300 — odesłanie do KC); art. 57 KPA; art. 83 PPSA; art. 123 KPK |
 | `odsetki` | art. 359 § 2 KC — odsetki ustawowe: stopa referencyjna NBP + 3,5 punktów procentowych; art. 481 § 2 KC — odsetki za opóźnienie: stopa referencyjna NBP + 5,5 punktów procentowych; § 2¹ — maksymalne; art. 4 pkt 3, art. 7–8 ustawy o przeciwdziałaniu nadmiernym opóźnieniom (odsetki handlowe: stopa referencyjna NBP + 8 pp. — dłużnik podmiot leczniczy będący podmiotem publicznym; + 10 pp. — pozostali) |
-| `okresowe` | wpłata najpierw na należności uboczne, potem na najdawniej wymagalny dług (art. 451 § 1 zd. 2 i § 3 KC) |
+| `okresowe` | dług wskazany przez dłużnika (art. 451 § 1 zd. 1 KC), w jego ramach najpierw należności uboczne; bez wskazania dłużnika lub wierzyciela — najdawniej wymagalny dług (art. 451 § 1 zd. 2 i § 3 KC) |
 | `wynagrodzenie` | art. 85 § 2 KP — wypłata nie później niż w ciągu pierwszych 10 dni następnego miesiąca; § 3 — dzień wolny: wypłata w dniu poprzedzającym; przedawnienie: art. 291 § 1 KP — z upływem 3 lat od wymagalności |
-| `alimenty_zalegle` | odsetki za opóźnienie od każdej raty; przedawnienie: art. 137 § 1 KRO — z upływem lat trzech |
+| `alimenty_zalegle` | odsetki za opóźnienie od każdej raty; przedawnienie: art. 137 § 1 KRO — z upływem lat trzech; wobec rodzica bieg nie rozpoczyna się, a rozpoczęty jest zawieszony przez czas trwania władzy rodzicielskiej (art. 121 pkt 1 KC) |
 | `alimenty_podzial` | art. 135 § 1–2 KRO (potrzeby i możliwości; osobiste starania), art. 129 § 2 KRO (krewni w tym samym stopniu — w częściach odpowiadających możliwościom) |
-| `oplata` | art. 13, 18, 19, 21 UKSC; art. 13 ust. 2 UKSC — opłata stosunkowa 5%, nie więcej niż 100 000 zł dla pism wniesionych od 23.09.2025 (Dz.U. 2025 poz. 1157, art. 2–3); WPS w górę do złotego (art. 126¹ § 3 KPC), końcówka opłaty w górę (art. 21 UKSC) |
-| `przedawnienie` | art. 118 KC — sześć lat, a dla świadczeń okresowych i roszczeń związanych z działalnością gospodarczą trzy lata; koniec terminu na ostatni dzień roku kalendarzowego, chyba że termin krótszy niż dwa lata; art. 120 § 1 KC — bieg od wymagalności |
+| `oplata` | art. 13, 18, 19, 21 UKSC; art. 13 ust. 2 UKSC — opłata stosunkowa 5% przy wartości ponad 20 000 zł (do 20 000 zł opłaty stałe z ust. 1), nie więcej niż 100 000 zł dla pism wniesionych od 23.09.2025 (Dz.U. 2025 poz. 1157, art. 2–3); WPS w górę do złotego (art. 126¹ § 3 KPC), końcówka opłaty w górę (art. 21 UKSC) |
+| `przedawnienie` | art. 118 KC — sześć lat, a dla świadczeń okresowych i roszczeń związanych z działalnością gospodarczą trzy lata; koniec terminu na ostatni dzień roku kalendarzowego, chyba że termin krótszy niż dwa lata; art. 120 § 1 KC — bieg od wymagalności; przepisy szczególne mają pierwszeństwo (np. art. 442¹ KC — czyn niedozwolony; art. 125 § 1 KC — roszczenie stwierdzone orzeczeniem lub ugodą sądową); zawieszenie i przerwanie: art. 121, 123 KC |
 | `zachowek` | art. 991 § 1 KC — dwie trzecie udziału (uprawniony trwale niezdolny do pracy albo małoletni zstępny), w innych wypadkach połowa; § 2 — roszczenie o zapłatę |
 | `stopa` | stopa obowiązująca w dniu z rejestru (obwieszczenia MS w M.P. — art. 359 § 4 i art. 481 § 2⁴ KC) |
 

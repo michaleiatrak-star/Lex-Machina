@@ -2,7 +2,7 @@
 
 **Akt:** UOPŚ (ustawa o ochronie i pomocy dla pokrzywdzonego i świadka) — t.j. Dz.U. 2026 poz. 1306.
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (zm. po t.j.: 2026/1592 [OD 2027-06-03: 2026/1592] — art. 43la § 1 pkt 1, § 6; wnioski złożone i nierozpoznane przed tą datą — przepisy dotychczasowe, art. 2 ustawy 2026/1592).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -81,8 +81,9 @@ DRABINA KAR:
 
 ⚠️ OBRONA KONIECZNA NIE DZIAŁA dla kogoś, kto PRZYŁĄCZA SIĘ do
   trwającej bójki, by pomóc "swojej" stronie — TAKA osoba
-  AUTOMATYCZNIE staje się uczestnikiem bójki i SAMA odpowiada z art.
-  158 KK — obrona konieczna DZIAŁA natomiast wobec osoby, która
+  staje się uczestnikiem bójki i SAMA odpowiada z art.
+  158 KK (inaczej, gdy tylko odpiera bezpośredni, bezprawny zamach na
+  napadniętego — broni się także cudzego dobra, art. 25 § 1 KK) — obrona konieczna DZIAŁA natomiast wobec osoby, która
   ZDECYDOWANIE zrezygnowała z dalszego udziału LUB stała się
   niezdolna do walki wskutek przebiegu zdarzenia
 
@@ -107,7 +108,9 @@ oznaczają COŚ PRZECIWNEGO):
     państwa/niepodległość, piractwo, użycie broni palnej/materiałów
     wybuchowych
   → DECYDUJE: komisja penitencjarna, z OBOWIĄZKOWĄ weryfikacją NIE
-    RZADZIEJ niż co **3 MIESIĄCE**
+    RZADZIEJ niż co **3 MIESIĄCE** (wyjątek: po co najmniej dwóch
+    negatywnych weryfikacjach skazanego z art. 88a § 1 pkt 3 lit. b i c KKW — po
+    12 miesiącach, art. 76 § 1a KKW)
   → SKUTKI: izolacja od innych osadzonych, obostrzenia w poruszaniu
     się/kontroli osobistej/spacerach/widzeniach, charakterystyczny
     CZERWONY STRÓJ ("enka")
@@ -131,7 +134,8 @@ oznaczają COŚ PRZECIWNEGO):
     zorganizowanej grupie
   → PODSTAWA: nowelizacja KKW, w życie od **26 MARCA 2011 R.**
   → DECYDUJE: DYREKTOR zakładu karnego (nie komisja penitencjarna)
-  → OCHRONA: NA CZAS OKREŚLONY — wnioskodawca musi wskazać
+  → OCHRONA: NA CZAS OKREŚLONY (skazany do 6 miesięcy — art. 88d § 3–4 KKW;
+    tymczasowo aresztowany do 3 miesięcy — art. 212ba) — wnioskodawca musi wskazać
     PRZEWIDYWANY czas ochrony + przyczyny; MOŻLIWE przedłużenie wg
     tej samej procedury; OBOWIĄZKOWE cofnięcie po ustaniu przyczyn
   → ELEMENTY OCHRONY: zwiększona izolacja i zabezpieczenie, kontrola
@@ -159,8 +163,12 @@ trojmiasto.pl, ebos.pl, CEJSH [badanie naukowe 2014-2017], rm.coe.int
 ```
 ⭐ KLUCZOWE ROZRÓŻNIENIE: SAMO MILCZENIE (odmowa współpracy,
   odmowa zeznań) TO CO DO ZASADY NIE PRZESTĘPSTWO z art. 233 KK —
-  naraża WYŁĄCZNIE na KARY PORZĄDKOWE (grzywna, areszt) na gruncie
+  naraża WYŁĄCZNIE na KARY PORZĄDKOWE (kara pieniężna do 3000 zł, przy uporczywym uchylaniu się aresztowanie do 30 dni — art. 285 § 1, art. 287 § 1–2 KPK) na gruncie
   procedury karnej, NIE na odpowiedzialność KARNĄ za fałszywe zeznania
+  ⛔ WYJĄTEK — art. 240 KK: kto ma wiarygodną wiadomość m.in. o zabójstwie (art. 148), ciężkim
+  uszczerbku (art. 156) lub pozbawieniu wolności (art. 189) i nie zawiadamia niezwłocznie organów
+  ścigania → do 3 lat; nie dotyczy m.in. pokrzywdzonego (§ 2a) i obawy przed
+  odpowiedzialnością karną własną lub najbliższych (§ 3)
 
 CO JEST PRZESTĘPSTWEM (art. 233 KK) — TYLKO gdy świadek FAKTYCZNIE
   ZEZNAJE, ale:
@@ -188,8 +196,8 @@ DRABINA KAR (art. 233 KK):
   kłamstwa" wobec innych — TO WCIĄŻ jest przestępstwo, jeśli
   fałszywe zeznanie OBCIĄŻA kogoś innego
 
-WARUNEK ODPOWIEDZIALNOŚCI: organ MUSI uprzedzić świadka o
-  odpowiedzialności karnej za zeznanie nieprawdy lub zatajenie prawdy PRZED
+WARUNEK ODPOWIEDZIALNOŚCI (art. 233 § 2 KK): przyjmujący zeznanie uprzedził świadka o
+  odpowiedzialności karnej ALBO odebrał od niego przyrzeczenie; obowiązek uprzedzenia PRZED
   rozpoczęciem przesłuchania (art. 190 § 1 KPK; w postępowaniu
   przygotowawczym świadek podpisuje oświadczenie — art. 190 § 2);
   art. 300 § 3 KPK to odrębne ogólne pouczenie o uprawnieniach i obowiązkach
@@ -201,15 +209,17 @@ WARUNEK ODPOWIEDZIALNOŚCI: organ MUSI uprzedzić świadka o
   art. 183 § 1, art. 185, art. 192a § 1 i 2, art. 285–287 KPK, pełnomocniku
   z urzędu, zwrocie kosztów, środkach ochrony; wręczane na piśmie, świadek potwierdza podpisem
 
-DOTYCZY WIELU RODZAJÓW POSTĘPOWAŃ, nie tylko karnego: cywilne (art.
-  304 KPC), z zakresu prawa pracy, ubezpieczeń, ADMINISTRACYJNE,
+DOTYCZY WIELU RODZAJÓW POSTĘPOWAŃ, nie tylko karnego: cywilne (świadek: art.
+  266 § 1 KPC; strona: odpowiedzialność dopiero po uprzedzeniu i przyrzeczeniu, art. 304 KPC), z zakresu prawa pracy, ubezpieczeń, ADMINISTRACYJNE,
   PODATKOWE, DYSCYPLINARNE — WSZĘDZIE tam obowiązuje analogiczne
   pouczenie i sankcja
 
 KONTEKST PRAKTYCZNY "ZMOWY MILCZENIA" w przestępczości zorganizowanej:
-  świadkowie/członkowie grupy odmawiający zeznań (art. 182-183 KPK
-  dają PRAWO odmowy w określonych sytuacjach — np. groźba
-  samooskarżenia LUB oskarżenia osoby najbliższej) — TO PRAWO, nie
+  świadkowie/członkowie grupy odmawiający zeznań (art. 182 KPK: odmowa
+  ZEZNAŃ — osoba najbliższa dla oskarżonego albo oskarżony o współudział
+  w innej toczącej się sprawie; art. 183 § 1 KPK: tylko uchylenie się od
+  odpowiedzi na PYTANIE grożące odpowiedzialnością karną świadkowi
+  lub osobie najbliższej) — TO PRAWO, nie
   przestępstwo, choćby motywowane lojalnością grupową — GRANICA:
   MOMENT gdy świadek ZACZYNA aktywnie kłamać/zaprzeczać znanym
   faktom zamiast po prostu MILCZEĆ
@@ -240,8 +250,9 @@ RYZYKO PRAWNE PO STRONIE "ZŁOWIONEGO" (osoby sprowokowanej):
   → Prowokacja "łowców" dotyczy zwykle art. 200a §1-2 KK
     (grooming) — ALE część doktryny (M. Małecki, cytowany wielokrotnie)
     ARGUMENTUJE: prowokacja obywatelska zatrzymuje się na etapie
-    PRZYGOTOWANIA, i to PRZYGOTOWANIA NIEUDOLNEGO — art. 16 §2 KK
-    WPROST WYŁĄCZA karalność przygotowania nieudolnego — WNIOSEK
+    PRZYGOTOWANIA, i to PRZYGOTOWANIA NIEUDOLNEGO — art. 16 §2 KK:
+    przygotowanie jest karalne tylko, gdy ustawa tak stanowi (o nieudolnym przepis nie mówi;
+    karalne jest natomiast USIŁOWANIE nieudolne — art. 13 §2) — WNIOSEK
     tej części doktryny: "złowiona" osoba MOŻE w wielu przypadkach
     NIE POPEŁNIAĆ ŻADNEGO przestępstwa w sensie prawnym (choć
     ETYCZNIE jej intencje mogą być jednoznaczne)
@@ -263,7 +274,7 @@ RYZYKO PRAWNE PO STRONIE "ŁOWCY" — KATALOG POTENCJALNYCH PRZESTĘPSTW
      — prowadzenie z zatrzymanym rozmowy w świetle kamer w sposób
      PROWOKACYJNY/PONIŻAJĄCY
   4) ⚠️ TEORETYCZNE ryzyko z art. 151 KK (doprowadzenie do targnięcia
-     się na życie namową lub pomocą, kara **6 miesięcy — 5 lat**) —
+     się na życie namową lub pomocą, kara **3 miesiące — 5 lat**) —
      JEŚLI osoba "złowiona" i upubliczniona popełnia samobójstwo po
      transmisji — PRZEDMIOT dyskusji doktrynalnej, NIE potwierdzone
      jednolitym orzecznictwem, ALE regularnie podnoszone jako
@@ -275,8 +286,9 @@ RYZYKO PRAWNE PO STRONIE "ŁOWCY" — KATALOG POTENCJALNYCH PRZESTĘPSTW
   publikowania wizerunku/danych osobowych osób, przeciwko którym
   toczy się postępowanie przygotowawcze/sądowe — TO NIE JEST
   sporne, tylko jasno ustalone. Jeśli "łowcy" chcą LEGALNIE nagrywać
-  i upubliczniać rozmowę z podejrzanym — MUSZĄ zwrócić się do
-  ORGANÓW PROCESOWYCH o zgodę na filmowanie
+  i upubliczniać rozmowę z podejrzanym — potrzebna jest zgoda
+  TEJ OSOBY (art. 13 ust. 2 Prawa prasowego) albo zezwolenie prokuratora lub sądu na ujawnienie
+  wizerunku ze względu na ważny interes społeczny (ust. 3; zażalenie — ust. 4)
 
 ⭐⭐ NAJWAŻNIEJSZE, PRAKTYCZNE RYZYKO — SAMOSĄD: upublicznienie
   wizerunku PODEJRZANEGO (jeszcze niewinnego w świetle prawa) to

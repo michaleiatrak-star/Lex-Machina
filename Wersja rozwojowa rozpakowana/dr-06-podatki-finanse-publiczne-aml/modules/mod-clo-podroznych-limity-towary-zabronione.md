@@ -1,6 +1,6 @@
 # mod-clo-podroznych-limity-towary-zabronione
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
 **Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
@@ -33,7 +33,9 @@ towary zakazane) była CAŁKOWITĄ LUKĄ.
 □ PRÓG: 10 000 EURO (lub RÓWNOWARTOŚĆ w innej walucie) — od TEJ kwoty
   WZWYŻ powstaje OBOWIĄZEK zgłoszenia
 □ ⭐ ŚRODEK LOKOMOCJI NIE MA ZNACZENIA — obowiązek dotyczy KAŻDEGO
-  sposobu przekraczania granicy (samochód, samolot, pociąg, pieszo)
+  sposobu przekraczania granicy (samochód, samolot, pociąg, pieszo),
+  ale TYLKO przy WJEŹDZIE do UE lub WYJEŹDZIE z UE (art. 3 ust. 1 rozp. 2018/1672) — nie w podróży
+  między państwami UE
 ```
 
 ### 2. Rozszerzona definicja "środków pieniężnych" (kluczowe dla praktyki)
@@ -58,7 +60,7 @@ złota i platyny dewizowej „bez względu na ilość” NIE MA w obowiązujący
 
 ```
 □ FORMA: pisemna deklaracja, składana WŁAŚCIWYM organom — w Polsce:
-  Służba Celno-Skarbowa (KAS) LUB Straż Graniczna
+  organom celnym — naczelnik urzędu celno-skarbowego (art. 33 ust. 1 pkt 6a ustawy o KAS)
 □ OBOWIĄZEK przedstawienia deklarowanych środków DO KONTROLI na
   żądanie organu
 □ MOŻLIWOŚĆ zgłoszenia ELEKTRONICZNEGO PRZED przekroczeniem granicy —
@@ -69,8 +71,8 @@ złota i platyny dewizowej „bez względu na ilość” NIE MA w obowiązujący
   UJAWNIENIA środków pieniężnych — w tym wariancie TERMIN na złożenie
   to 30 DNI (odmienny od zgłoszenia przy fizycznym przekraczaniu granicy)
 □ PRZELICZANIE walut obcych na EUR: wg KURSU ŚREDNIEGO NBP z DNIA
-  POPRZEDZAJĄCEGO przywóz/wywóz (dla walut innych niż dolar — dwuetapowe
-  przeliczenie: waluta → PLN → EUR, wg kursów z tego samego dnia)
+  POPRZEDZAJĄCEGO przywóz/wywóz (każda waluta inna niż euro, także dolar — dwuetapowe
+  przeliczenie: waluta → PLN → EUR, wg kursów z tego samego dnia; art. 2 ust. 3 Prawa dewizowego)
 ```
 
 ### 5. Konsekwencje niezgłoszenia lub nieujawnienia
@@ -81,6 +83,9 @@ złota i platyny dewizowej „bez względu na ilość” NIE MA w obowiązujący
 □ Okres zatrzymania: do 30 DNI, przedłużany w uzasadnionych przypadkach do łącznie 90 DNI
 □ Organy MOGĄ przeprowadzić KONTROLĘ bagażu, pojazdu ORAZ kontrolę
   OSOBISTĄ w celu weryfikacji wykonania obowiązku zgłoszenia
+□ ⭐ ODPOWIEDZIALNOŚĆ KARNA SKARBOWA: niezgłoszenie środków lub podanie nieprawdy w zgłoszeniu —
+  grzywna do 720 stawek dziennych, przy małej wartości grzywna za wykroczenie skarbowe
+  (art. 106f KKS); nieprzedstawienie środków na żądanie — wykroczenie skarbowe (art. 106h KKS)
 ```
 
 ---
@@ -95,7 +100,9 @@ CHARAKTERZE NIEHANDLOWYM (na własny użytek, użytek rodziny, lub jako
 prezenty) — ZWOLNIONE z cła, VAT i akcyzy, JEŻELI łączna wartość NIE
 PRZEKRACZA:
   □ 300 EURO — transport LĄDOWY (samochód, autobus, pociąg)
-  □ 430 EURO — transport LOTNICZY lub MORSKI
+  □ 430 EURO — transport LOTNICZY lub MORSKI (prywatny lot/rejs rekreacyjny — 300 EUR)
+  Wartości JEDNEGO towaru nie wolno dzielić (art. 56 ust. 3 i 7 ustawy o VAT)
+  Podstawa zwolnienia z CŁA: art. 41 rozp. Rady (WE) nr 1186/2009 (o ile towar jest zwolniony z VAT)
 
 ⭐ Limit ten NIE OBEJMUJE: produktów LECZNICZYCH, paliwa w BAKU/kanistrze,
 wyrobów TYTONIOWYCH i alkoholu — TE mają WŁASNE, ODRĘBNE normy
@@ -129,17 +136,20 @@ MOŻLIWA KOMBINACJA proporcjonalna: różne wyroby tytoniowe MOŻNA łączyć,
   wartości procentowych z poszczególnych zwolnień NIE PRZEKRACZA 100%
   (PRZYKŁAD: 0,5 litra wódki [50% limitu mocnego alkoholu] + 1 litr
   likieru [50% limitu słabszego alkoholu] = łącznie 100%, dopuszczalne)
+⚠️ VAT — NIŻSZE normy (art. 56 ust. 9 ustawy o VAT) dla mieszkańca strefy nadgranicznej, pracownika
+  tam zatrudnionego i członka załogi środka transportu: 0,5 l mocnego ALBO 0,5 l do 22%, 0,5 l wina
+  niemusującego i 2 l piwa; wyjątki — ust. 10 (np. udowodniony wyjazd poza strefę)
 ```
 
 ### 9. Odrębne zwolnienie akcyzowe dla e-papierosów i wyrobów nowatorskich
 
 ```
 Z AKCYZY (nie z cła) zwolnione DODATKOWO:
-  □ Płyny do papierosów ELEKTRONICZNYCH — do 50 ML
-  □ Wyroby NOWATORSKIE (np. podgrzewacze tytoniu) — do 0,04 KG wagi
-  ⚠️ Dotyczy TYLKO przywozu drogą LOTNICZĄ (⚠️ dokładny zakres
-  transportowy niepotwierdzony w pełni — zweryfikuj przy konkretnej
-  sprawie)
+  (art. 36 ust. 1 pkt 5–8 ustawy o podatku akcyzowym; podróżny, który ukończył 17 lat)
+  □ Płyny do papierosów ELEKTRONICZNYCH — do 50 ML (lotniczy/morski), 10 ML (inny transport)
+  □ Wyroby NOWATORSKIE — do 0,04 KG (lotniczy/morski), 0,008 KG (inny transport)
+  □ SASZETKI NIKOTYNOWE i INNE WYROBY NIKOTYNOWE — po 0,04 KG (lotniczy/morski), 0,004 KG (inny)
+  □ URZĄDZENIA do waporyzacji — 2 sztuki
   Możliwa KOMBINACJA proporcjonalna analogiczna do alkoholu/tytoniu
 ```
 
@@ -149,8 +159,15 @@ Z AKCYZY (nie z cła) zwolnione DODATKOWO:
 □ Żywność POCHODZENIA NIEZWIERZĘCEGO — MOŻNA przywieźć na teren UE BEZ
   granicznej kontroli sanitarnej, WYŁĄCZNIE na WŁASNE potrzeby, w
   ilościach NIEHANDLOWYCH
-□ ⭐ Żywność POCHODZENIA ZWIERZĘCEGO (mięso, wędliny, nabiał) — PRZYWÓZ
-  CAŁKOWICIE ZAKAZANY, NAWET w niewielkich ilościach — uzasadnienie:
+  ⚠️ Świeże OWOCE, WARZYWA i inne rośliny co do zasady wymagają ŚWIADECTWA FITOSANITARNEGO także
+  w bagażu; bez niego m.in. ananas, kokos, durian, banan, daktyle (art. 11 i zał. XI cz. C rozp.
+  2019/2072). Zwolnienie bagażowe z art. 75 rozp. 2016/2031 działa tylko dla roślin z wykazu Komisji
+□ ⭐ MIĘSO, WĘDLINY, MLEKO i NABIAŁ — PRZYWÓZ ZAKAZANY, NAWET w niewielkich ilościach.
+  WYJĄTKI (art. 7 i zał. I rozp. 2019/2122), na własny użytek: mleko i żywność dla niemowląt oraz
+  żywność i karma specjalna ze względów medycznych — do 2 kg w kategorii (na warunkach zał. I);
+  RYBY i ich przetwory — do 20 kg albo jedna ryba; inne produkty zwierzęce (np. miód, jaja) —
+  łącznie do 2 kg; towary z Andory, Islandii, Liechtensteinu, Norwegii, San Marino i Szwajcarii —
+  bez limitu wagi; z Wysp Owczych i Grenlandii — do 10 kg (ryby bez limitu). Uzasadnienie zakazu:
   ryzyko PATOGENÓW wywołujących choroby zakaźne zwierząt — takie
   produkty NALEŻY oddać na granicy/wyrzucić do specjalnego pojemnika
 ```
@@ -162,6 +179,8 @@ Przywóz leków przez podróżnego WYŁĄCZNIE na WŁASNE potrzeby lecznicze,
 w liczbie NIEPRZEKRACZAJĄCEJ 5 NAJMNIEJSZYCH OPAKOWAŃ — NIE WOLNO
 przesyłać leków w PACZKACH ani LISTACH (odrębny, bardziej restrykcyjny
 reżim dla przesyłek pocztowych niż dla bagażu osobistego)
+⚠️ Limit 5 opakowań NIE DOTYCZY środków odurzających i substancji psychotropowych (art. 68 ust. 6
+Prawa farmaceutycznego) — potrzebne dokumenty z art. 37 ust. 10 i 12 ustawy o przeciwdziałaniu narkomanii
 ```
 
 ---
@@ -180,7 +199,11 @@ reżim dla przesyłek pocztowych niż dla bagażu osobistego)
   chroniony
 □ LEGALNY przywóz MOŻLIWY WYŁĄCZNIE na podstawie odpowiednich
   ZEZWOLEŃ i ŚWIADECTW CITES (wydawanych przez organy administracyjne
-  CITES odpowiednich państw)
+  CITES odpowiednich państw; w Polsce — minister właściwy do spraw środowiska)
+  WYJĄTEK — dobra osobiste w bagażu, bez celu handlowego (art. 7 ust. 3 rozp. 338/97, art. 57 rozp.
+  865/2006); bez dokumentów m.in. (zał. B, na osobę): oznakowany kawior jesiotra do 125 g, przetworzone
+  okazy krokodyli do 4 szt., muszle Strombus gigas do 3 szt., martwe koniki morskie do 4 szt.
+  Nie obejmuje pierwszego przywozu okazów z zał. A przez mieszkańca UE
 □ ⭐ SANKCJA KARNA: art. 128 ustawy o ochronie przyrody (t.j. Dz.U. 2026 poz. 1315) — przewóz przez
   granicę Unii okazów bez wymaganego dokumentu: od 3 MIESIĘCY DO 5 LAT; handel większą liczbą
   okazów — art. 128a
@@ -189,7 +212,9 @@ reżim dla przesyłek pocztowych niż dla bagażu osobistego)
 ### 13. Środki odurzające i substancje psychotropowe
 
 ```
-CAŁKOWITY ZAKAZ przewozu BEZ specjalnego zezwolenia — patrz pełne
+CAŁKOWITY ZAKAZ przewozu BEZ specjalnego zezwolenia; WYJĄTEK: przywóz/wywóz na WŁASNE POTRZEBY
+  LECZNICZE na podstawie dokumentów z art. 37 ust. 10 i 12 ustawy o przeciwdziałaniu narkomanii
+  (t.j. Dz.U. 2023 poz. 1939) — patrz pełne
   opracowanie karne w `mod-ustawa-narkomania.md` i BLOK D
   `mod-KK-kwalifikator-karnomaterialny.md` (DR-03) — TEN moduł
   sygnalizuje TYLKO aspekt GRANICZNY/celny, pełna kwalifikacja karna
@@ -204,8 +229,17 @@ CAŁKOWITY ZAKAZ przewozu BEZ specjalnego zezwolenia — patrz pełne
   materialnoprawnego posiadania/handlu — TEN moduł nie duplikuje,
   tylko sygnalizuje aspekt graniczny)
 □ ZABYTKI i DOBRA KULTURY — wywóz z Polski może wymagać POZWOLENIA
-  (ustawa o ochronie zabytków) — ⚠️ dokładna procedura NIE zweryfikowana
-  w pełni w tej sesji
+  (ustawa o ochronie zabytków, t.j. Dz.U. 2024 poz. 1292 ze zm.): kategorie wg wieku i wartości —
+  art. 51; ⛔ zabytków z rejestru, z Listy Skarbów Dziedzictwa, ze zbiorów publicznych, z inwentarza muzeum
+  i narodowego zasobu bibliotecznego NIE wolno wywozić na stałe (wyjątki: art. 26 i 42 ustawy o restytucji),
+  tylko czasowo za pozwoleniem (art. 51 ust. 3–4); jednorazowe pozwolenie na stały wywóz wydaje minister właściwy do spraw kultury, wniosek
+  przez wojewódzkiego konserwatora zabytków — art. 52; brak wymogu i dokumenty, które to
+  potwierdzają — art. 59; wywóz bez pozwolenia: 3 miesiące–5 lat — art. 109
+  PRZYWÓZ dóbr kultury spoza UE (rozp. 2019/880): zakaz, gdy wywieziono je z kraju pochodzenia
+  nielegalnie (art. 3 ust. 1); znaleziska archeologiczne i części zabytków starsze niż 250 lat —
+  POZWOLENIE ministra właściwego do spraw kultury bez względu na wartość (art. 4; art. 61a ustawy);
+  inne z cz. C zał. starsze niż 200 lat i od 18 000 EUR — oświadczenie importera (art. 5).
+  Przywóz bez pozwolenia: do 2 lat i możliwy przepadek (art. 108b ustawy)
 □ PODRÓBKI/TOWARY NARUSZAJĄCE PRAWA WŁASNOŚCI INTELEKTUALNEJ — ✅
   **ZWERYFIKOWANE (2026-08-19, F-35):** organy celne UPRAWNIONE do
   zatrzymania towarów podejrzanych o naruszenie praw IP na podstawie
@@ -221,17 +255,24 @@ CAŁKOWITY ZAKAZ przewozu BEZ specjalnego zezwolenia — patrz pełne
      **IPEP** (Intellectual Property Enforcement Portal, prowadzony przez
      EUIPO, powiązany z systemem COPIS). W Polsce rozpatruje go **Dyrektor
      Izby Administracji Skarbowej w Warszawie**. Po uwzględnieniu wniosku
-     ("decyzja ochronna") — trafia do organów celnych wszystkich państw UE.
+     ("decyzja ochronna") — przy wniosku UNIJNYM trafia do organów celnych wskazanych w nim państw
+     UE, przy wniosku KRAJOWYM działa tylko w jednym państwie (art. 2 pkt 10–11).
   2) **Z urzędu** — organy celne mogą działać BEZ wcześniejszego wniosku;
-     w takim wypadku zawieszenie zwolnienia/zatrzymanie trwa **4 dni
-     robocze**, w czasie których posiadacz praw musi zdążyć złożyć
-     formalny wniosek — jeśli nie złoży, towar zostaje zwolniony.
+     w takim wypadku posiadacz praw ma **4 dni robocze** od powiadomienia
+     (art. 5 ust. 3, art. 18) na formalny wniosek — jeśli nie złoży, towar
+     zostaje zwolniony. Tryb nie dotyczy towarów łatwo psujących się.
+  **⚠️ TERMIN IMPORTERA (art. 23):** na pisemny SPRZECIW wobec zniszczenia
+  jest **10 dni roboczych** (towary łatwo psujące się — 3) od powiadomienia
+  o zatrzymaniu; MILCZENIE organ może uznać za ZGODĘ na zniszczenie, bez
+  ustalania, czy doszło do naruszenia. Po sprzeciwie posiadacz decyzji musi
+  w tym samym terminie wszcząć postępowanie (przedłużenie maks. o 10 dni
+  roboczych), inaczej towar jest zwalniany.
   **Standard dowodowy — kluczowe dla obrony importera:** wystarczające
-  jest samo **PODEJRZENIE** naruszenia (zgłoszone przez posiadacza praw,
-  NIE przez organ celny z własnej inicjatywy co do MERITUM sprawy) —
-  procedura NIE rozstrzyga, czy naruszenie faktycznie miało miejsce, to
-  wyłącznie **czasowe zabezpieczenie** towaru do czasu podjęcia dalszych
-  działań (np. postępowania cywilnego) przez posiadacza praw. Organ celny
+  jest samo **PODEJRZENIE** naruszenia (uzasadnione przesłanki wskazujące
+  prima facie na naruszenie — art. 2 pkt 7; także z własnej inicjatywy organu) —
+  procedura NIE rozstrzyga, czy naruszenie faktycznie miało miejsce, ale może
+  skończyć się ZNISZCZENIEM towaru (art. 23), a nie tylko **czasowym
+  zabezpieczeniem** do czasu postępowania wszczętego przez posiadacza praw. Organ celny
   nie jest sądem rozstrzygającym spór. **Wyłączenia z zakresu 608/2013
   (potwierdzone, uprp.gov.pl):** NIE stosuje się do (a) PODRÓŻNYCH
   przewożących ilości niehandlowe w granicach dozwolonego limitu, (b)
@@ -276,9 +317,10 @@ CAŁKOWITY ZAKAZ przewozu BEZ specjalnego zezwolenia — patrz pełne
     W BŁĄD co do POCHODZENIA (ukraińskie, NIE podlegające unijnym
     normom produkcji/transportu) i RZECZYWISTEGO przeznaczenia
     towaru — sami byli STRONĄ POKRZYWDZONĄ, NIE sprawcami
-  → KWALIFIKACJA PRAWNA: OSZUSTWO WIELKIEJ WARTOŚCI (art. 286 §1 w
-    zw. z art. 294 KK) + OSZUSTWA CELNE — zagrożenie KARĄ DO 10 LAT
-    pozbawienia wolności
+  → KWALIFIKACJA PRAWNA: OSZUSTWO wobec MIENIA ZNACZNEJ WARTOŚCI (art. 286 §1 w
+    zw. z art. 294 §1 KK) + OSZUSTWA CELNE — zagrożenie KARĄ OD ROKU DO 10 LAT
+    pozbawienia wolności; przy wartości ponad 5- i 10-krotność „wielkiej wartości”
+    odpowiednio 3–20 i 5–25 lat (art. 294 §3–4 KK)
 
 ⭐⭐⭐ PRZYKŁAD 2 — "AFERA DROBIOWA" (2022, tłuszcze techniczne →
   pasza): SCHEMAT: TECHNICZNE kwasy tłuszczowe (przeznaczone do
@@ -370,17 +412,17 @@ Dz.Urz.UE C 2021/528], tvn24.pl.
 ## 15. CHECKLIST ZBIORCZY
 
 ```
-□ Czy klient przewozi środki pieniężne ≥10 000 EUR (złoto z zał. I rozp. 2018/1672 wlicza się
+□ Czy klient WJEŻDŻA do UE lub WYJEŻDŻA z UE ze środkami pieniężnymi ≥10 000 EUR (złoto z zał. I rozp. 2018/1672 wlicza się
   do progu) — jeśli TAK, wymagane zgłoszenie
   (rozważ WCZEŚNIEJSZE wypełnienie przez PUESC/Cyfrowa Granica)
 □ Czy wartość towarów w bagażu PRZEKRACZA 300/430 EUR (zależnie od
   środka transportu) — jeśli TAK, obowiązek zgłoszenia przy kontroli
 □ Czy klient przewozi alkohol/tytoń — sprawdź KONKRETNE normy ilościowe
   i możliwość PROPORCJONALNEGO łączenia różnych kategorii
-□ Czy klient przewozi ŻYWNOŚĆ POCHODZENIA ZWIERZĘCEGO — CAŁKOWITY zakaz,
-  niezależnie od ilości
+□ Czy klient przewozi ŻYWNOŚĆ — mięso i nabiał: zakaz niezależnie od ilości; ryby, miód, jaja,
+  żywność medyczna: limity z sekcji 10; świeże owoce i warzywa: świadectwo fitosanitarne
 □ Czy klient przewozi LEKI — limit 5 najmniejszych opakowań, TYLKO na
-  własny użytek, zakaz przesyłania pocztą
+  własny użytek, zakaz przesyłania pocztą; leki odurzające/psychotropowe — dokumenty (sekcja 11)
 □ Czy przedmiotem podróży/przesyłki są OKAZY roślin/zwierząt lub
   wyroby z gatunków chronionych — sprawdź wymóg świadectwa CITES,
   pamiętając o SUROWEJ sankcji karnej za naruszenie

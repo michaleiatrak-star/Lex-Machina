@@ -144,23 +144,25 @@ Brak definicji ustawowej „wrogiego przejęcia” (sekcja 1) nie zmienia tego, 
 | art. 337 § 3–4 KSH | zgoda na przeniesienie — zarząd, pisemnie pod rygorem nieważności (chyba że statut inaczej); odmowa zgody → spółka wskazuje innego nabywcę na warunkach ze statutu; bez nich akcja zbywalna bez ograniczeń |
 | art. 351 § 1–2 KSH | akcje uprzywilejowane (głos, dywidenda, majątek likwidacyjny); uprzywilejowanie co do głosu **nie dotyczy spółki publicznej**; [OD 2027-02-18: 2026/176] — oznaczenie w statucie liczbą i odrębnym oznaczeniem; § 5 — zamiana na nieuprzywilejowane na żądanie akcjonariusza |
 | art. 352 KSH | najwyżej **dwa głosy** na akcję; uprzywilejowanie wygasa przy zamianie na okaziciela albo zbyciu wbrew warunkom; [OD 2027-02-18: 2026/176] — tylko przy zbyciu wbrew warunkom |
-| art. 353 § 3 KSH | akcje **nieme**: wobec akcji uprzywilejowanej co do dywidendy można wyłączyć prawo głosu (dywidenda wyższa najwyżej o połowę — § 1) |
+| art. 353 § 3 KSH | akcje **nieme**: wobec akcji uprzywilejowanej co do dywidendy można wyłączyć prawo głosu (limit dywidendy „o połowę” z § 1 i brak pierwszeństwa zaspokojenia z § 2 nie dotyczą akcji niemych; limit z § 1 obowiązuje jednak przy zaliczkach) |
 | art. 362 § 1 pkt 1, 8, § 2 KSH | zakaz nabywania akcji własnych z wyjątkami: zapobieżenie bezpośrednio zagrażającej poważnej szkodzie (pkt 1), upoważnienie walnego do 5 lat z limitem liczby i ceny (pkt 8); dla pkt 1, 2, 8 — akcje w pełni pokryte, łącznie do 20% kapitału i dalsze warunki z § 2 |
 | art. 483 § 1 KSH | odpowiedzialność członka zarządu i rady wobec spółki za szkodę z działania sprzecznego z prawem lub statutem (wina) — granica obrony „dla utrzymania stanowisk” (sekcja 5) |
+| art. 393 pkt 3–4, art. 17 § 1 KSH | sprzedaż „klejnotów koronnych”: zbycie lub wydzierżawienie przedsiębiorstwa albo jego zorganizowanej części wymaga **uchwały walnego**, tak samo zbycie nieruchomości (chyba że statut stanowi inaczej); bez uchwały czynność **nieważna** |
+| art. 433 § 2 KSH | emisja skierowana do białego rycerza wymaga pozbawienia akcjonariuszy **prawa poboru**: interes spółki, uchwała większością **4/5 głosów**, zapowiedź w porządku obrad, pisemna opinia zarządu |
 
 ### Przejęcie spółki publicznej (OfPubl)
 
 | Przepis | Kwalifikator |
 |---|---|
-| art. 69 OfPubl | zawiadomienie KNF i spółki o osiągnięciu/przekroczeniu albo zejściu poniżej progów 5, 10, 15, 20, 25, 33, 33⅓, 50, 75, 90% głosów — w 4 dni robocze |
+| art. 69 OfPubl | zawiadomienie KNF i spółki o osiągnięciu/przekroczeniu albo zejściu poniżej progów 5, 10, 15, 20, 25, 33, 33⅓, 50, 75, 90% głosów — w 4 dni robocze od dowiedzenia się o zmianie, a przy transakcji na rynku regulowanym lub w ASO — w 6 dni sesyjnych od jej zawarcia; także zmiana udziału ponad 10% o co najmniej 2% (rynek oficjalnych notowań) albo 5% (inny rynek, ASO) i udziału ponad 33% o co najmniej 1% (ust. 2) |
 | art. 72a OfPubl | **wezwanie dobrowolne** na wszystkie pozostałe akcje (spółka na rynku regulowanym), z możliwymi zastrzeżeniami (ust. 2) |
-| art. 73 OfPubl | przekroczenie **50%** głosów → **wezwanie obowiązkowe** na wszystkie pozostałe akcje w 3 miesiące; zwolnienie, gdy udział spadnie do 50% w tym terminie (podwyższenie kapitału, zmiana statutu, wygaśnięcie uprzywilejowania — ust. 2); art. 74 uchylony |
+| art. 73 OfPubl | przekroczenie **50%** głosów → **wezwanie obowiązkowe** na wszystkie pozostałe akcje w 3 miesiące; zwolnienie, gdy udział spadnie do 50% w tym terminie (podwyższenie kapitału, zmiana statutu, wygaśnięcie uprzywilejowania — ust. 2); obowiązek nie powstaje, gdy próg przekroczono w wyniku **wezwania dobrowolnego** (ust. 5); art. 74 uchylony |
 | art. 77 OfPubl | ogłoszenie wezwania po zabezpieczeniu 100% wartości akcji; przez podmiot pośredniczący |
 | art. 79, 79a OfPubl | cena minimalna w wezwaniu (średnie kursy 3 i 6 miesięcy, najwyższa cena zapłacona przez wzywającego; nabycie pośrednie w 12 miesiącach) |
 | art. 80 OfPubl | **stanowisko zarządu** w 14 dni od ogłoszenia wezwania: wpływ na interes spółki i zatrudnienie, plany wzywającego — przekazywane KNF, publicznie i pracownikom; podstawa dla zarządu wspierającego białego rycerza |
-| art. 80a OfPubl | statut może wymagać **uprzedniej zgody walnego** na czynności zarządu i rady mające udaremnić ogłoszone wezwanie — ogranicza obronę reaktywną (sekcja 2B) |
+| art. 80a OfPubl | statut może wymagać **uprzedniej zgody walnego** na czynności zarządu i rady mające udaremnić ogłoszone wezwanie — ogranicza obronę reaktywną (sekcja 2B); **nie może** obejmować szukania białego rycerza, tj. doprowadzenia do konkurencyjnego wezwania na te same akcje (ust. 2) |
 | art. 80b OfPubl | statut może wyłączyć w odpowiedzi na wezwanie statutowe i umowne **ograniczenia zbywalności** akcji (art. 80a ust. 3 pkt 1) — neutralizuje obronę prewencyjną (sekcja 2A) |
-| art. 82 OfPubl | przymusowy wykup (squeeze-out) w spółce publicznej: **95% głosów** (z dominującymi, zależnymi i stronami porozumienia), w 3 miesiące; cena wg art. 79 |
+| art. 82 OfPubl | przymusowy wykup (squeeze-out) w spółce publicznej: **95% głosów** (z dominującymi, zależnymi i stronami porozumienia), w 3 miesiące; cena wg art. 79 i 79a (ASO: także art. 91 ust. 6–8), a gdy 95% osiągnięto w wyniku wezwania na wszystkie pozostałe akcje — nie niższa niż w tym wezwaniu (ust. 2a) |
 | art. 83 OfPubl | przymusowy odkup (sell-out): akcjonariusz żąda wykupu od posiadacza **95% głosów**, na piśmie w 3 miesiące |
 | art. 87 ust. 1 OfPubl | obowiązki z rozdziału o znacznych pakietach także na stronach porozumienia i podmiotach powiązanych (działanie w porozumieniu — także „biały rycerz” z zarządem) |
 
@@ -204,17 +206,16 @@ Kontrola koncentracji (UOKiK) — `mod-ustawa-UOKIK-antymonopolowe.md`; kontrola
 
 ## 6. INTEGRACJA Z SYSTEMEM
 
-- **`mod-KSH-spolki-handlowe.md`** (istniejący, DR-02) — szczegółowa
-  procedura KSH dot. wezwań, squeeze-out/sell-out — ten moduł dostarcza
-  WYŁĄCZNIE strategię obrony, nie duplikuje przepisów proceduralnych.
+- **`mod-KSH-spolki-handlowe.md`** (istniejący, DR-02) — ogólne
+  przepisy KSH o spółkach; wezwania oraz przymusowy wykup i odkup w spółce
+  publicznej (OfPubl) są w sekcji 4 tego modułu.
 - **`mod-ustawa-UOKIK-antymonopolowe.md`** (nowy moduł, ta sama sesja)
   — kontrola koncentracji jako ograniczenie prawne dla KAŻDEGO scenariusza
   przejęcia (wrogiego, przyjaznego, białego rycerza).
 - **`mod-inwestycje-transgraniczne-FDI-BIT.md`** (DR-14) — jeśli agresor
   LUB biały rycerz jest podmiotem ZAGRANICZNYM, dodatkowo sprawdź
   kontrolę inwestycji zagranicznych.
-- **`analizator-umow-v1/references/mod-FA-founders-dokumenty-
-  zalozycielskie.md`** — zapisy statutowe/umowy wspólników jako
+- **`prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-FA-founders-dokumenty-zalozycielskie.md`** — zapisy statutowe/umowy wspólników jako
   prewencyjne narzędzie obrony (sekcja 2A tego modułu).
 
 ---

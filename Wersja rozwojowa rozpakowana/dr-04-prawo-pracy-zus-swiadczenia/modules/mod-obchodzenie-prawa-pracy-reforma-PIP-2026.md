@@ -1,7 +1,7 @@
 # Obchodzenie prawa pracy — mechanizmy, ryzyko, reforma PIP 2026
 
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci)).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 v1.1.0 (dodany 2026-07-30, rozbudowany o mechanizm "sklep-czytelnia" tego samego dnia — na żądanie użytkownika)
@@ -20,11 +20,12 @@ BARDZIEJ SZCZEGÓŁOWEJ i precyzyjnej, w:**
 
 📌 **`mod-ustawa-PIP-inspekcja-pracy.md` (dr-04), sekcja 5-6** — tam
 znajduje się KANONICZNY opis: dokładne numery nowych przepisów (art.
-14b i art. 10 ust. 1 pkt 7a ustawy o PIP, zmiany w art. 631-632 i art.
+14b i art. 11 ust. 1 pkt 7a ustawy o PIP, zmiany w art. 63¹–63² i art.
 398² §2 KPC), pełna procedura (polecenie → decyzja → odwołanie do sądu
-pracy), oraz PRECYZYJNE rozróżnienie skutków czasowych (decyzja działa
-"na przyszłość" natychmiast, ale wykonanie w zakresie ZALEGŁYCH
-zobowiązań jest wstrzymane do prawomocności — z odrębną, RÓWNOLEGŁĄ
+pracy), oraz PRECYZYJNE rozróżnienie skutków czasowych (decyzja wywołuje
+skutki od dnia wydania, ale WYKONALNA jest dopiero po upływie terminu
+odwołania albo prawomocnym wyroku, chyba że nadano rygor — tylko dla osób
+szczególnie chronionych, art. 33a ust. 5 i art. 34 ust. 2j–2k — z odrębną, RÓWNOLEGŁĄ
 ścieżką ZUS sięgającą 5 lat wstecz niezależnie od tego mechanizmu).
 
 **Usunięto z TEGO modułu zduplikowaną treść** (była mniej precyzyjna
@@ -47,7 +48,8 @@ podstawy składek, nadużywanie L4, praca "na czarno" przy świadczeniach)
 □ DZIELENIE ETATU na kilka mniejszych umów cywilnoprawnych z RÓŻNYMI
   podmiotami (spółki-córki/podwykonawcy) — by ominąć progi ilościowe
   (np. próg 20 zatrudnionych dla zwolnień grupowych, próg 50
-  pracowników dla obowiązku ustawy o sygnalistach)
+  osób wykonujących pracę zarobkową, także na umowach cywilnoprawnych,
+  dla obowiązku ustawy o sygnalistach)
 □ ŁAŃCUSZEK umów na czas określony — już ograniczone limitem 3
   umów/33 miesiące (art. 25¹ KP, zob. `mod-KP-naduzycia-pracodawcy-
   limity-kary-degradacja.md`)
@@ -59,7 +61,8 @@ podstawy składek, nadużywanie L4, praca "na czarno" przy świadczeniach)
 □ ZANIŻANIE podstawy wymiaru składek (część wynagrodzenia "pod
   stołem", zwłaszcza przy minimalnym wynagrodzeniu jako oficjalnej
   podstawie + dopłata gotówkowa) — RYZYKO: domiar ZUS z odsetkami,
-  odpowiedzialność karna skarbowa
+  odpowiedzialność z art. 98 usus i art. 219 KK (nieprawdziwe dane do
+  ubezpieczeń); zaniżone zaliczki na podatek — art. 78 KKS
 ```
 
 ## 3. MECHANIZMY OBCHODZENIA PRZEZ PRACOWNIKÓW — KATALOG
@@ -89,7 +92,7 @@ BARDZO ŚWIEŻA sprawa z czerwca 2026 r.)
 
 ```
 KONTEKST: podstawa zakazu — ustawa z 10.01.2018 o ograniczeniu handlu
-  w niedziele i święta oraz w niektóre inne dni — CEL ustawy to OCHRONA
+  w niedziele i święta oraz w niektóre inne dni (t.j. Dz.U. 2025 poz. 301) — CEL ustawy to OCHRONA
   PRACOWNIKÓW HANDLU (prawo do niedzielnego odpoczynku), stąd
   umieszczenie tego mechanizmu w module o obchodzeniu PRAWA PRACY, nie
   wyłącznie prawa handlowego
@@ -132,7 +135,9 @@ MECHANIZM: utworzenie w sklepie "KĄCIKA CZYTELNICZEGO" +
   czytelniczego (na dzień weryfikacji)
 
 SANKCJE: mandat karny → w razie skierowania sprawy do sądu — grzywna
-  do **100 000 ZŁ** (dolna granica: 1 000 zł) — ⚠️ ODNOTOWANA KRYTYKA
+  do **100 000 ZŁ** (dolna granica: 1 000 zł); powierzanie pracy w niedziele
+  ZŁOŚLIWIE LUB UPORCZYWIE to już PRZESTĘPSTWO (art. 218a KK: grzywna
+  albo ograniczenie wolności) — ⚠️ ODNOTOWANA KRYTYKA
   ZWIĄZKÓW ZAWODOWYCH (przewodniczący handlowej Solidarności, Alfred
   Bujara): "W Polsce bardziej opłaca się naginać przepisy niż ich
   przestrzegać. Kary za otwieranie sklepu w niehandlowe niedziele są

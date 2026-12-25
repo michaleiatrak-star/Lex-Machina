@@ -173,7 +173,7 @@ WARSTWA 3 — Venire contra factum proprium (art. 8 k.p.)
 
 WARSTWA 4 — Dowody tożsamości operacyjnej (wnioski dowodowe)
   Żądaj od pozwanej / wnioskuj do sądu o zobowiązanie do przedłożenia:
-  □ Historia zgłoszeń ZUS (PUE ZUS) per NIP per miesiąc — który NIP płacił składki?
+  □ Historia zgłoszeń ZUS (eZUS, dawniej PUE) per NIP per miesiąc — który NIP płacił składki?
   □ PIT-11 za lata sporne — który NIP wystawił?
   □ Dane nadawcy przelewów wynagrodzenia — z konta którego NIP?
   □ Wnioski WnD/INF-D-P do PFRON — który NIP wnioskował za pracownika?
@@ -189,15 +189,18 @@ Gdy KAT-II i obie spółki aktywne → rekomenduj użytkownikowi:
 
 OPCJA A: Pozwanie obu podmiotów jako współpozwanych (art. 72 §1 pkt 1 KPC)
   → eliminuje ryzyko zarzutu "niewłaściwy pozwany"; w sprawach pracowniczych
-    powód zwolniony z opłat sądowych; ryzyko zwrotu kosztów zastępstwa niesłusznie pozwanego (art. 98 § 1 KPC) pozostaje
+    powód zwolniony z kosztów sądowych (wyjątek: opłata od apelacji od WPS ponad 50 000 zł, art. 35 ust. 1 i art. 96 ust. 1 pkt 4 KSCU); ryzyko zwrotu kosztów zastępstwa niesłusznie pozwanego (art. 98 § 1 KPC) pozostaje
   REKOMENDACJA DOMYŚLNA gdy obie spółki aktywne.
 
 OPCJA B: Wezwanie drugiego podmiotu (art. 194 KPC)
   → pasywne; sąd może wezwać z urzędu tylko w sprawie z powództwa pracownika (art. 477 KPC), poza nią na wniosek
+  ⛔ pozwanie drugiego podmiotu zastępuje dopiero wezwanie dokonane przez sąd (art. 198 § 1 KPC) —
+     termin z art. 264 KP i przedawnienie wobec niego licz osobno; przy biegnącym terminie OPCJA A
 
 OPCJA C: Jeden pozwany (faktyczny pracodawca)
   → ryzyko zarzutu niewłaściwego pozwanego
-  Stosuj tylko gdy drugi podmiot jest wykreślony / w likwidacji.
+  Stosuj tylko gdy drugi podmiot jest wykreślony z rejestru. Spółka w likwidacji
+  zachowuje osobowość prawną (art. 274 § 3 KSH) — można ją pozwać, wtedy OPCJA A.
 ```
 
 ### R5 — RAPORT PODMIOTOWY
@@ -325,7 +328,7 @@ hipotez: "to ten sam podmiot" lub "to inny podmiot". Obie są błędem procesowy
 
 - "Ten sam podmiot" (KRS identyczny) → atak 🔴 gdy KRS faktycznie należy do innej spółki
 - "Inny podmiot" (formalna odrębność) → pomija koncepcję pracodawcy rzeczywistego
-  i art. 23¹ KP, które są kluczem do wygranej
+  (warstwy 1–3); art. 23¹ KP tylko przy faktycznym przejściu zakładu (ZAKAZ-R2)
 
 **Prawidłowa sekwencja:** (1) przyznaj formalną odrębność, (2) zidentyfikuj pracodawcę
 rzeczywistego przez kryteria faktyczne, (3) powołaj orzecznictwo SN.
@@ -345,7 +348,7 @@ Pierwszym krokiem jest ZAWSZE wyraźne przyznanie, że:
 Wzór zdania otwierającego:
 "[Podmiot A] i [Podmiot B] to dwa formalnie odrębne podmioty prawne.
 Powód jest tego świadomy i nie kwestionuje ich odrębności rejestrowej.
-Niniejszy argument oparty jest na utrwalonej koncepcji pracodawcy rzeczywistego
+Niniejszy argument oparty jest na koncepcji pracodawcy rzeczywistego
 i zmierza do wykazania, który z tych podmiotów był faktycznym pracodawcą powoda."
 
 ⛔ ZAKAZ: NIE twierdzić jednocześnie "to ten sam podmiot" I "to odrębne podmioty"
@@ -422,7 +425,8 @@ ORZECZENIE PR-O2: SN I PK 179/14 z 17 marca 2015 r.
   Teza (opis): ocena, czy umowę zlecenia ze spółką zależną zawarto w celu obejścia prawa
   (art. 58 § 1 KC w zw. z art. 300 KP), może wymagać wykładni art. 3 i art. 22 § 1 KP
   z uwzględnieniem „przebicia zasłony korporacyjnej”. ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
-  Kiedy powołać: gdy argument oparty na kierownictwie jednej osoby fizycznej.
+  Kiedy powołać: gdy obok umowy o pracę zawarto zlecenie ze spółką zależną, a praca w obu
+  spółkach była wspólnie planowana i nadzorowana przez tego samego przełożonego.
 
 ORZECZENIE PR-O3: SN II PK 170/11 z 13 marca 2012 r.
   Teza (opis): w jednym stosunku pracy pracodawcą jest tylko jeden podmiot z art. 3 KP;

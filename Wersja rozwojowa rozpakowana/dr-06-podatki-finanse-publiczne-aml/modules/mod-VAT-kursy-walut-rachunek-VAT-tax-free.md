@@ -1,14 +1,14 @@
 # Moduł — VAT: przeliczanie walut obcych (art. 31a–31b), rachunek VAT i uwolnienie środków (art. 108b), system zwrotu podatku podróżnym TAX FREE (art. 126–130)
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
-**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 14, 22p, 23q, 23zf; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 [OD 2027-01-01: 2026/1270] — m.in. art. 105a, 113, 113a, 128 ust. 3, 130 ust. 1, [OD 2028-07-01: 2026/1270] — art. 128 ust. 3a, 130 ust. 5; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
 **Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-24).
 **Stan prawny na dzień:** 2026-12-24 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**.
-> ⚠️ t.j. 2026/1263 OBEJMUJE Dz.U. 2025 poz. 894, 896, 1203, 1541, 1811; Dz.U. 2026 poz. 507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 846. ⏳ Po t.j.: Dz.U. 2026 poz. 1270 [OD 2027-01-01: 2026/1270] — sprawdź w ELI przed każdym powołaniem.
+> ⚠️ Ten tekst jednolity obejmuje nowele 2025/894, 2025/896, 2025/1203, 2025/1541, 2025/1811, 2026/507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 2026/846. ⏳ Zmiany po t.j. — wiersz „Akt: VAT” powyżej; każdą sprawdź w ELI przed powołaniem.
 >
 > ⛔ **HARD GATE — `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`.**
 >
@@ -167,8 +167,9 @@
 ⭐⭐ RACHUNEK TECHNICZNY (art. 108b ust. 10–15) — sytuacja po zamknięciu
   rachunku rozliczeniowego:
   gdy na dzień rozwiązania umowy rachunku rozliczeniowego podatnik
-  ma środki na rachunku VAT i ich nie przeniósł ani nie wystąpił
-  o uwolnienie — bank przeksięgowuje je na wyodrębniony **RACHUNEK
+  ma środki na rachunku VAT i nie wskazał innego swojego rachunku VAT
+  w tym banku, a bank nie ma informacji o postanowieniu z art. 108b ust. 4
+  (sam złożony wniosek nie wystarcza) — bank przeksięgowuje je na wyodrębniony **RACHUNEK
   TECHNICZNY** (art. 62e Prawa bankowego).
   □ ust. 10 — podatnik może wystąpić o zgodę na WYPŁATĘ tych środków,
   □ ust. 11 — we wniosku wskazuje numer rachunku VAT, z którego
@@ -214,11 +215,16 @@
     PODMIOTOWEGO (art. 113 ust. 1 i 9, art. 113a ust. 1) — ⭐ próg: do 31.12.2025 — 200 000 zł,
     **od 1.01.2026 — 240 000 zł** (zgodne z nowelizacją Dz.U. 2025
     poz. 896; → `mod-VAT-miejsce-swiadczenia-zwolnienia.md`)
-  □ obowiązek stosowania **KASY FISKALNEJ ONLINE**
-    → `mod-VAT-platnicy-egzekucja-kasy-trojstronne.md`, sekcja 7b
+  □ rejestracja jako podatnik VAT i ewidencja sprzedaży na **KASIE
+    REJESTRUJĄCEJ** (art. 127 ust. 1 pkt 1–2; ustawa nie wymaga tu kasy
+    online) → `mod-VAT-platnicy-egzekucja-kasy-trojstronne.md`, sekcja 7b
+  □ ⛔ UMOWA z podmiotem dokonującym zwrotu, CHYBA ŻE sprzedawca sam
+    zwraca podatek (ust. 1 pkt 3, ust. 2); pisemna informacja w 4 językach
+    (PL, EN, DE, RU) i oznaczenie punktu sprzedaży (ust. 4 pkt 2–3)
   □ rejestracja na **PUESC** i w systemie TAX FREE — ⭐ od 1.01.2022
     dokumenty TAX FREE wystawia się WYŁĄCZNIE ELEKTRONICZNIE
-  □ ewidencja TAX FREE — ⭐ pole w JPK_V7
+  □ ewidencja TAX FREE — prowadzona elektronicznie W SYSTEMIE TAX FREE
+    (art. 109 ust. 11f), niezależnie od wykazania w JPK_V7
     → `mod-VAT-ewidencja-deklaracje.md`
 
 ⭐⭐ STAWKA 0% U SPRZEDAWCY (art. 129): sprzedawca stosuje
@@ -230,8 +236,9 @@
     (zwrot gotówkowy — czytelny podpis; bezgotówkowy — potwierdzenie
     określone odrębnymi przepisami).
 
-⭐⭐ TERMIN NAPRAWCZY: otrzymanie dokumentów potwierdzających wywóz
-  w terminie PÓŹNIEJSZYM — nie później jednak niż przed upływem
+⭐⭐ TERMIN NAPRAWCZY: otrzymanie dokumentu potwierdzającego wywóz albo
+  podpisanego przez podróżnego pokwitowania zwrotu gotówkowego (art. 129
+  ust. 2) w terminie PÓŹNIEJSZYM — nie później jednak niż przed upływem
   **10 MIESIĘCY**, licząc od końca miesiąca, w którym dokonano
   dostawy — uprawnia do KOREKTY podatku należnego.
   ⭐ To jest realna ścieżka ratunkowa przy opóźnionych potwierdzeniach.
@@ -265,7 +272,8 @@
 □ RACHUNEK VAT przy likwidacji: sprawdzono rachunek TECHNICZNY
   (art. 108b ust. 10–15)?
 □ TAX FREE: sprzedawca NIE korzysta ze zwolnienia z art. 113
-  (próg 240 000 zł od 2026) i ma kasę ONLINE?
+  (próg 240 000 zł od 2026), ma kasę rejestrującą i umowę z podmiotem
+  zwracającym (albo sam zwraca podatek)?
 □ TAX FREE: przy braku potwierdzenia wywozu — czy 10-miesięczne okno
   korekty jeszcze biegnie?
 □ Każda kwota/termin zweryfikowane w ISAP na datę czynności?
@@ -283,8 +291,8 @@
   na 60 dni przed; art. 106j — korekty)
 - DR-06/`mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja` (⭐ dodaj
   rachunek techniczny do checklisty likwidacyjnej)
-- DR-06/`mod-VAT-platnicy-egzekucja-kasy-trojstronne` (kasa online jako
-  warunek TAX FREE)
+- DR-06/`mod-VAT-platnicy-egzekucja-kasy-trojstronne` (kasa rejestrująca
+  jako warunek TAX FREE)
 - DR-06/`mod-VAT-miejsce-swiadczenia-zwolnienia` (art. 113 — próg 240 000 zł
   od 2026, wyłącza sprzedawcę z TAX FREE)
 - DR-06/`mod-VAT-ewidencja-deklaracje` (pole TAX FREE w JPK_V7)

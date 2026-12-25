@@ -116,7 +116,7 @@ uzyskany dla pojedynczej klauzuli w B.1, raport musi to wprost odnotować
 KROK 1: Wypisz klauzulę dosłownie (cytat z dokumentu)
 KROK 2: Zakwalifikuj:
          □ Neutralna / Korzystna [A/B] / Niekorzystna [A/B]
-         □ Klauzula niedozwolona → rejestr.uokik.gov.pl
+         □ Klauzula niedozwolona → art. 385¹–385³ KC, decyzje Prezesa UOKiK
          □ Sprzeczna z bezwzględnie wiążącym przepisem → nieważna
          □ Obchodzi prawo (art. 58 §1 KC)
 KROK 3: Wskaż podstawę prawną (weryfikowaną w ELI (RZĄD 1))
@@ -183,7 +183,7 @@ KROK 3: Porównaj klauzulę z normą:
   □ Norma dyspozytywna → strony mogą zmienić → ocena celowości
   □ Norma bezwzględna → naruszenie = nieważność lub bezskuteczność
   □ Norma semiimperatywna → można zmieniać tylko na korzyść chronionej strony
-KROK 4: Przy klauzulach B2C → rejestr.uokik.gov.pl → szukaj analogii
+KROK 4: Przy klauzulach B2C → decyzje Prezesa UOKiK (uokik.gov.pl); rejestr.uokik.gov.pl tylko jako analogia (historyczny)
 KROK 5: Oznacz: ✅ [VER: isap.sejm.gov.pl, data] lub ⚠️ [NIEWERYFIKOWANE]
 ```
 
@@ -598,8 +598,8 @@ na żądanie         → zawsze F.1 niezależnie od kwoty
 | Priorytet | Źródło | URL | Zakres |
 |---|---|---|---|
 | 1 | ISAP — tekst jednolity | isap.sejm.gov.pl | Każdy akt PL |
-| 2 | Rejestr klauzul UOKiK | rejestr.uokik.gov.pl | Klauzule abuzywne |
-| 3 | Decyzje UOKiK | uokik.gov.pl | Decyzje administracyjne od 2016 |
+| 2 | Dawny rejestr klauzul (historyczny od 18.04.2026) | rejestr.uokik.gov.pl | Klauzule abuzywne — tylko analogia |
+| 3 | Decyzje Prezesa UOKiK | uokik.gov.pl | Klauzule abuzywne od 17.04.2016 — źródło właściwe |
 | 4 | EUR-Lex | eur-lex.europa.eu | RODO, dyrektywy UE |
 | 5 | Sąd Najwyższy | sn.pl | Linia orzecznicza |
 | 6 | Portal Orzeczeń MS | orzeczenia.ms.gov.pl | SOKiK XVII AmC |

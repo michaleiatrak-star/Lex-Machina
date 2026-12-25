@@ -36,7 +36,7 @@ Przed analizą ustal rodzaj prawa do lokalu: lokatorskie, własnościowe, odręb
 Dla członkostwa, dokumentów i walnego zgromadzenia używaj rozdz. 1–1¹. Dla lokatorskiego prawa — rozdz. 2; dla własnościowego — rozdz. 2¹; dla odrębnej własności — rozdz. 3 wraz z ustawą o własności lokali.
 
 ## Relacje
-- Prawo spółdzielcze — lex generalis w zakresie nieuregulowanym;
+- Prawo spółdzielcze — lex generalis w zakresie nieuregulowanym, z wyjątkiem przepisów o wystąpieniu, wykluczeniu i wykreśleniu członka oraz o udziałach, wpisowym i deklaracji członkowskiej — tych nie stosuje się (USM art. 1 ust. 7–9; członkostwo: art. 3);
 - własność lokali — odrębna własność i nieruchomość wspólna;
 - KC + KW/H — obrót i skutki rzeczowe;
 - KPC — spory cywilne;

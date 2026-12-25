@@ -43,7 +43,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | art. 207 | ograniczenia wobec spółki: ustawa, umowa, uchwały wspólników (chyba że umowa stanowi inaczej) — skutek tylko wewnętrzny (art. 204 § 2) |
 | art. 208 § 2–4 | prowadzenie spraw: każdy członek w zwykłych czynnościach bez uchwały; sprzeciw innego członka albo czynność ponad zwykły zarząd → uprzednia uchwała zarządu |
 | art. 208 § 5–5³ | uchwały: wszyscy prawidłowo zawiadomieni, bezwzględna większość; posiedzenie i uchwały zdalnie lub pisemnie oraz głos przez innego członka — chyba że umowa wyłącza |
-| art. 208 § 6–8 | prokura: powołanie — zgoda wszystkich członków zarządu, odwołanie — każdy; głos prezesa przy równości — tylko gdy przewiduje umowa |
+| art. 208 § 6–8 | (§ 2–8 — gdy umowa nie stanowi inaczej, § 1) prokura: powołanie — zgoda wszystkich członków zarządu, odwołanie — każdy; głos prezesa przy równości — tylko gdy przewiduje umowa |
 | art. 208¹ | protokół uchwał zarządu (porządek, obecni, głosy, zdanie odrębne, podpis prowadzącego) |
 | art. 209 | sprzeczność interesów (członek, małżonek, krewni i powinowaci do II stopnia, osoby powiązane osobiście): obowiązek ujawnienia i **wstrzymania się** od rozstrzygania; może żądać zaznaczenia w protokole |
 | art. 209¹ § 1–2 | staranność zawodowa i lojalność; tajemnica spółki także po wygaśnięciu mandatu |
@@ -59,7 +59,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | Przepis | Kwalifikator |
 |---|---|
 | art. 212 § 1 | prawo kontroli każdego wspólnika: księgi, dokumenty, bilans dla swego użytku, wyjaśnienia zarządu — w każdym czasie, także z upoważnioną osobą |
-| art. 212 § 2–4 | odmowa: uzasadniona obawa wykorzystania sprzecznego z interesem spółki i znacznej szkody; wspólnik → uchwała w ciągu miesiąca → wniosek do sądu rejestrowego w **7 dni** |
+| art. 212 § 2–4 | odmowa: uzasadniona obawa wykorzystania sprzecznego z interesem spółki i znacznej szkody; wspólnik → uchwała w ciągu miesiąca → wniosek do sądu rejestrowego w **7 dni** od zawiadomienia o uchwale albo — gdy zawiadomienia nie było — od upływu miesiąca od żądania uchwały |
 | art. 213 § 1–3 | RN lub komisja rewizyjna fakultatywne; **obowiązkowe** przy kapitale > 500 000 zł **i** > 25 wspólnikach (kumulatywnie); umowa może wyłączyć lub ograniczyć kontrolę indywidualną (art. 212) |
 | art. 214 § 1–3 | niepołączalność z członkostwem w RN/KR: członek zarządu, prokurent, likwidator, kierownik oddziału lub zakładu, zatrudniony główny księgowy, radca prawny, adwokat; osoby podległe bezpośrednio członkowi zarządu lub likwidatorowi; członkowie zarządu i likwidatorzy spółki lub spółdzielni zależnej |
 | art. 214¹ | staranność zawodowa, lojalność i tajemnica członka RN/KR |
@@ -79,7 +79,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | art. 222 § 1–4³ | kworum: połowa członków + zaproszenie wszystkich; zdalnie, pisemnie, głos przez innego członka (nie w sprawach wprowadzonych na posiedzeniu); jawność; bezwzględna większość; art. 209 odpowiednio |
 | art. 222 § 6–7 | regulamin RN — ZW albo RN z upoważnienia; § 1–6 odpowiednio do KR |
 | art. 222¹ | wynagrodzenie RN — umowa lub uchwała; zwrot kosztów |
-| art. 223–226 | rewident do spraw szczególnych: żądanie wspólników z ≥ 1/10 kapitału → sąd rejestrowy wyznacza firmę audytorską; koszty ponosi żądający, zwrot przy wykazaniu nadużycia (art. 226 § 3) |
+| art. 223–226 | rewident do spraw szczególnych: żądanie wspólników z ≥ 1/10 kapitału → sąd rejestrowy wyznacza firmę audytorską; koszty ponosi żądający, zwrot, gdy badanie wykaże nadużycie, działanie niekorzystne dla spółki lub rażące naruszenie prawa bądź umowy (art. 226 § 3) |
 
 ---
 
@@ -117,7 +117,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | art. 247 | jawność; tajne przy wyborach, odwołaniu, odpowiedzialności, sprawach osobowych i na żądanie choćby jednego wspólnika |
 | art. 248 | księga protokołów; treść protokołu (prawidłowość zwołania, uchwały, głosy, sprzeciwy, lista obecności) |
 | art. 249 § 1–2 | powództwo o **uchylenie**: sprzeczność z umową lub dobrymi obyczajami **i** godzenie w interes spółki albo cel pokrzywdzenia wspólnika; nie wstrzymuje postępowania rejestrowego |
-| art. 250 pkt 1–5 | legitymacja: organy i ich członkowie; wspólnik głosujący przeciw ze sprzeciwem do protokołu; niedopuszczony; nieobecny — tylko wadliwe zwołanie lub sprawa poza porządkiem; przy głosowaniu pisemnym — sprzeciw w 2 tygodnie |
+| art. 250 pkt 1–5 | legitymacja: organy i ich członkowie; wspólnik głosujący przeciw ze sprzeciwem do protokołu; niedopuszczony; nieobecny — tylko wadliwe zwołanie lub sprawa poza porządkiem; przy głosowaniu pisemnym — wspólnik pominięty, niezgadzający się na ten tryb albo głosujący przeciw, który zgłosił sprzeciw w 2 tygodnie od wiadomości o uchwale |
 | art. 251 | termin: **miesiąc** od wiadomości, nie później niż **6 miesięcy** od powzięcia |
 | art. 252 § 1–4 | powództwo o **stwierdzenie nieważności** uchwały sprzecznej z ustawą (legitymacja z art. 250; art. 189 KPC wyłączony); **6 miesięcy** od wiadomości, nie później niż **3 lata** od powzięcia; zarzut nieważności bez terminu |
 | art. 253 | pozwaną spółkę reprezentuje zarząd albo pełnomocnik z uchwały; brak obu → kurator wyznaczony przez sąd |

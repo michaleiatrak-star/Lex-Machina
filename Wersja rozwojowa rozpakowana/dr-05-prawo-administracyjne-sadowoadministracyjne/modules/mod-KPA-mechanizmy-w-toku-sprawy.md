@@ -1,7 +1,7 @@
 # Moduł — KPA: mechanizmy w toku sprawy (zawieszenie, dowody, rozprawa)
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -74,6 +74,9 @@ niepokryta w poprzedniej rundzie audytu — dotąd CAŁKOWICIE nieobecne
   aktach W formie ADNOTACJI podpisanej przez PRACOWNIKA, KTÓRY
   dokonał tych CZYNNOŚCI (⭐ "niższy" stopień UTRWALENIA niż
   protokół — DLA czynności mniejszej WAGI)
+
+⛔ §5: w sprawach prostych i powtarzalnych wskazanych w rozporządzeniu
+  metryki się NIE prowadzi — sprawdź to przed zarzutem jej braku
 
 ⭐⭐ PRAKTYCZNE znaczenie: BRAK metryki LUB jej NIEAKTUALNOŚĆ może
   być PODNOSZONY jako zarzut NARUSZENIA przepisów postępowania —
@@ -205,6 +208,9 @@ omówieniem art. 74a jako przepisu łączącego z RODO]).
     szkodą SPOŁECZNĄ — organ ZAŁATWIA sprawę SAM, rozstrzygając
     zagadnienie WSTĘPNE we WŁASNYM zakresie (BEZ czekania na inny
     organ/sąd)
+  → §3: TAK SAMO, gdy strona mimo wezwania NIE wystąpiła o
+    rozstrzygnięcie zagadnienia albo gdy zawieszenie groziłoby
+    NIEPOWETOWANĄ szkodą dla STRONY (wtedy organ może żądać zabezpieczenia)
 
 ⭐⭐ ART. 101 — PROCEDURA: §1 — o postanowieniu W sprawie
   zawieszenia/PODJĘCIA organ ZAWIADAMIA strony — §3: NA
@@ -245,7 +251,8 @@ checklistem, BEZ samej materialnej TREŚCI przepisów
   dokumenty urzędowe sporządzone W przepisanej FORMIE przez
   powołane DO tego organy PAŃSTWOWE (W ich zakresie DZIAŁANIA) —
   STANOWIĄ dowód TEGO, co ZOSTAŁO w NICH urzędowo STWIERDZONE — ⭐
-  SZCZEGÓLNA moc dowodowa, WYŻSZA niż dowody "zwykłe"
+  SZCZEGÓLNA moc dowodowa, WYŻSZA niż dowody "zwykłe"; §3: domniemanie
+  jest WZRUSZALNE — dopuszczalny dowód przeciwko treści dokumentu
 
 ⭐⭐⭐ ART. 77 §1 — CIĘŻAR DOWODU — KLUCZOWA, ODWROTNA zasada
   względem PRAWA cywilnego: organ MA obowiązek W sposób
@@ -260,6 +267,10 @@ checklistem, BEZ samej materialnej TREŚCI przepisów
   FAKTU wywodzi SKUTKI prawne (art. 6 KC)" — ⭐ FUNDAMENTALNA
   różnica względem PROCESU cywilnego, GDZIE to STRONA musi
   UDOWODNIĆ swoje twierdzenia
+  ⚠️ Granica: przepisy odrębne mogą wymagać od STRONY wykazania faktów
+  (art. 81a §2 pkt 2), a w sprawie na JEJ żądanie organ przed decyzją
+  wskazuje przesłanki zależne od strony, niespełnione lub niewykazane —
+  strona może wtedy złożyć dodatkowe dowody (art. 79a)
 
 ⭐ ART. 78 — WNIOSKI dowodowe stron: §1 żądanie STRONY dotyczące
   przeprowadzenia DOWODU — NALEŻY uwzględnić, JEŻELI przedmiotem
@@ -299,9 +310,14 @@ checklistem, BEZ samej materialnej TREŚCI przepisów
   informacji NIEJAWNYCH (chyba że ZWOLNIONE), (3) DUCHOWNI co do
   faktów OBJĘTYCH tajemnicą spowiedzi
 
+⭐ ART. 83 — PRAWO ODMOWY: zeznań — małżonek, wstępni, zstępni, rodzeństwo
+  i powinowaci I stopnia strony, osoby związane przysposobieniem, opieką
+  lub kuratelą (§1); odpowiedzi na pytanie — §2
+
 ⭐ POZOSTAŁE instytucje: art. 84 (BIEGŁY), art. 85 (OGLĘDZINY), art.
-  86 (PRZESŁUCHANIE strony), art. 87 (ZLECENIE przeprowadzenia
-  postępowania DOWODOWEGO innemu organowi), art. 88 (kara GRZYWNY
+  86 (PRZESŁUCHANIE strony), art. 87 (organ KOLEGIALNY może zlecić
+  postępowanie DOWODOWE swojemu CZŁONKOWI lub pracownikowi; pomoc innego
+  organu — art. 52), art. 88 (kara GRZYWNY
   dla świadka/biegłego ZA nieusprawiedliwione niestawiennictwo/
   odmowę zeznań)
 
@@ -385,10 +401,11 @@ zasygnalizowanych luk W tym module, dotąd CAŁKOWICIE nieobecna
   SPORZĄDZA protokół Z każdej czynności POSTĘPOWANIA mającej
   ISTOTNE znaczenie — MUSI wynikać KTO/kiedy/gdzie/JAKICH
   czynności DOKONAŁ — protokół ODCZYTUJE się WSZYSTKIM obecnym,
-  KTÓRZY powinni GO podpisać — ⭐ POTWIERDZONE wyrokiem WSA
-  Gorzów Wlkp. (27.02.2019, sygn. II SA/Go 755/18; potwierdzone wtórnie:
-  adwokat-sobolewski.pl, 2026-12-23; CBOSA niedostępna): ODMOWA lub
-  BRAK podpisu JAKIEJKOLWIEK osoby — NALEŻY omówić W protokole
+  KTÓRZY powinni GO podpisać — ODMOWĘ lub BRAK podpisu
+  KTÓREJKOLWIEK osoby NALEŻY omówić W protokole (art. 68 § 2); notatka
+  przedstawicieli jednej strony NIE zastępuje protokołu podpisanego przez
+  wszystkich uczestników (WSA Gorzów Wlkp., 27.02.2019, II SA/Go 755/18;
+  pełny tekst: anylawyer.com, 2026-12-25)
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 89-96 (e-prawnik.pl, lexlege.pl, arslege.pl,
@@ -552,7 +569,7 @@ postepowanie-administracyjne.md zawierał TYLKO terminy KONKRETNYCH
   ⭐ WAŻNE zastrzeżenie ORZECZNICZE: nadanie ZA pośrednictwem
     operatora INNEGO niż wyznaczony (np. KURIER prywatny, NIE
     Poczta Polska) — zachowanie TERMINU ocenia się WEDŁUG daty
-    WPŁYWU do organu, NIE według daty NADANIA (NSA 21.09.2017)
+    WPŁYWU do organu, NIE według daty NADANIA (wynika z art. 57 § 5 pkt 2 KPA)
 
 ⭐⭐⭐ ART. 58 — PRZYWRÓCENIE terminu:
   §1: PRZESŁANKA — na PROŚBĘ zainteresowanego, JEŻELI uprawdopodobni,
@@ -598,9 +615,10 @@ postepowanie-administracyjne.md zawierał TYLKO terminy KONKRETNYCH
 
 Potwierdzone w 7+ zgodnych źródeł, w tym KRZYŻOWO w Rządzie 2
 (arslege.pl, lexlege.pl, przepisy.gofin.pl [z historią zmian I
-zastrzeżeniem TK Dz.U. 2019 poz. 2196 co DO art. 57 §5 pkt 2],
+wyrokiem TK P 1/18, Dz.U. 2019 poz. 2196, co DO art. 57 §5 pkt 2 w
+brzmieniu do 2.07.2019 — obecnego brzmienia NIE dotyczy],
 e-prawnik.pl [×2], dlajurysty.pl) oraz dodatkowo doktryną i
-orzecznictwem (uchwała NSA I OPS 1/11, NSA 21.09.2017, WSA Kielce
+orzecznictwem (uchwała NSA I OPS 1/11, WSA Kielce
 I SA/Ke 670/17 [⚠️ nie znaleziono poza modułem 2026-12-23 (CBOSA
 niedostępna) — sprawdź przed powołaniem], lublinadwokaci.pl).
 ```

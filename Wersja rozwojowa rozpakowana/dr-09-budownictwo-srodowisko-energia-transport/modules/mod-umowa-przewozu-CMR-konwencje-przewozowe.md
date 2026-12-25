@@ -4,6 +4,7 @@
 **Akt:** KM (Kodeks morski) — t.j. Dz.U. 2023 poz. 1309 (zm. po t.j.: 2026/1004 od 2026-08-27 — art. 37a (dodany)).
 **Akt:** PrPrzew (Prawo przewozowe) — t.j. Dz.U. 2024 poz. 1262 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 15, 16, 34a).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
+**Akt:** PrPoczt (Prawo pocztowe) — t.j. Dz.U. 2026 poz. 558.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -25,6 +26,11 @@ morski (Kodeks morski, reguły haskie z protokołami). Poza zakresem: licencje i
 w transporcie (`mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski`), umowa spedycji (KC art. 794 i nast. —
 DR-02), podatkowe znaczenie listu CMR (DR-06).
 
+Prawa pasażera (opóźnienie, odwołanie, reklamacja) — rozporządzenia UE stosowane bezpośrednio: kolej
+(UE) 2021/782 (odszkodowanie: art. 19), autobus (UE) 181/2011, morze i żegluga śródlądowa (UE) 1177/2010,
+lot (WE) 261/2004 (`mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski`); zmiany z rozp. (UE) 2026/2704
+od 23.10.2027.
+
 ## 2. ZASADY ABSOLUTNE — KOLEJNOŚĆ STOSOWANIA
 
 1. **Umowa międzynarodowa przed ustawą.** Prawo przewozowe stosuje się do przewozów międzynarodowych,
@@ -33,10 +39,16 @@ DR-02), podatkowe znaczenie listu CMR (DR-06).
 2. **Ustawa szczególna przed KC.** Przepisy KC o umowie przewozu (art. 774–793) stosuje się do przewozu
    w poszczególnych rodzajach transportu „tylko o tyle, o ile przewóz ten nie jest uregulowany odrębnymi
    przepisami” (KC art. 775 — t.j. Dz.U. 2026 poz. 795, ELI DU/2026/795).
+   Przesyłka pocztowa, w tym kurierska, przyjęta przez operatora pocztowego — odrębny reżim: Prawo pocztowe
+   art. 87–92 (t.j. Dz.U. 2026 poz. 558): limity odszkodowania art. 88, reklamacja do 12 miesięcy od nadania
+   (art. 92 ust. 3), KC tylko uzupełniająco; najpierw ustal, czy umowa jest usługą pocztową, czy przewozem
+   rzeczy innych niż korespondencja na podstawie odrębnych przepisów (art. 2 ust. 2 pkt 2).
 3. **Zakres CMR — test z art. 1 ust. 1.** CMR stosuje się do każdej umowy odpłatnego przewozu drogowego
    towarów pojazdami, gdy miejsce przyjęcia towaru i miejsce przewidziane do dostawy, określone w umowie,
    leżą w dwóch różnych państwach, z których co najmniej jedno jest stroną konwencji — niezależnie od
    miejsca zamieszkania i obywatelstwa stron (CMR, art. 1 ust. 1 — tekst autentyczny, UNTS t. 399, nr 5742).
+   Nie stosuje się (art. 1 ust. 4) do przewozu na podstawie międzynarodowych konwencji pocztowych,
+   przewozu zwłok i przesiedleń (przeprowadzek).
 4. **Klauzule sprzeczne z CMR są nieważne.** Z zastrzeżeniem art. 40 nieważne jest postanowienie, które
    bezpośrednio lub pośrednio odstępuje od konwencji; nieważność nie obejmuje reszty umowy (CMR, art. 41 ust. 1).
 5. Brzmienie i kwoty — zawsze z aktu obowiązującego w chwili miarodajnej (OŚ-GATE): protokoły zmieniły
@@ -65,7 +77,7 @@ DR-02), podatkowe znaczenie listu CMR (DR-06).
 
 ```
 RODZAJ PRZEWOZU: drogowy / kolejowy / lotniczy / morski / śródlądowy / multimodalny
-TRASA: miejsce przyjęcia → miejsce dostawy (państwa) — test zakresu (CMR art. 1, KM art. 1 MTL)
+TRASA: miejsce przyjęcia → miejsce dostawy (państwa) — test zakresu (CMR art. 1, Konwencja montrealska art. 1)
 STRONY: nadawca / przewoźnik umowny / przewoźnik faktyczny / odbiorca / spedytor
 DOKUMENT: list przewozowy (CMR / e-CMR) / list lotniczy / list CIM / konosament
 SZKODA: utrata całkowita / częściowa / uszkodzenie / opóźnienie / szkoda osobowa
@@ -83,9 +95,10 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
 | Zakres | art. 1 ust. 1–2 | przewóz odpłatny pojazdami, dwa państwa, co najmniej jedno strona |
 | Odpowiedzialność | art. 17 ust. 1 | za utratę całkowitą lub częściową i uszkodzenie od przyjęcia do dostawy oraz za opóźnienie |
 | Zwolnienia | art. 17 ust. 2 i 4, art. 18 | m.in. wina uprawnionego, jego instrukcje, wada własna towaru, okoliczności, których przewoźnik nie mógł uniknąć — ciężar dowodu na przewoźniku (art. 18 ust. 1); przy szczególnych ryzykach z art. 17 ust. 4 — domniemanie (art. 18 ust. 2) |
-| Wysokość odszkodowania | art. 23 | według wartości towaru w miejscu i czasie przyjęcia do przewozu; górna granica od masy brutto brakującej — jednostka i kwota w brzmieniu Protokołu z 1978 r. (Dz.U. 2011 poz. 382) |
+| Wysokość odszkodowania | art. 23 | według wartości towaru w miejscu i czasie przyjęcia do przewozu; górna granica 8,33 SDR za kilogram brakującej masy brutto (art. 23 ust. 3 w brzmieniu Protokołu z 1978 r., Dz.U. 2011 poz. 382); opóźnienie: szkoda udowodniona, najwyżej do kwoty przewoźnego (ust. 5); ponad limit tylko przy deklaracji wartości lub interesu specjalnego (ust. 6, art. 24, 26) |
 | Odsetki | art. 27 ust. 1 | 5% w stosunku rocznym od dnia pisemnej reklamacji albo wszczęcia postępowania |
 | Utrata limitów | art. 29 | umyślne złe postępowanie przewoźnika (wilful misconduct) lub wina, którą prawo sądu orzekającego uznaje za równoważną; także jego pracowników i osób, którymi się posługuje |
+| Opóźnienie — zastrzeżenie | art. 30 ust. 3 | na piśmie w ciągu 21 dni od postawienia towaru do dyspozycji odbiorcy; bez niego brak odszkodowania za opóźnienie |
 | Zastrzeżenia przy odbiorze | art. 30 ust. 1 | szkody widoczne — najpóźniej przy dostawie; niewidoczne — w ciągu 7 dni (bez niedziel i świąt), na piśmie; brak zastrzeżeń = domniemanie zgodności ze stanem z listu |
 | Właściwość sądu | art. 31 ust. 1 | sąd państwa-strony wybrany przez strony oraz sądy państwa: siedziby/zwykłego pobytu pozwanego (lub oddziału, przez który zawarto umowę) albo miejsca przyjęcia lub dostawy — „i żadne inne” |
 | Przedawnienie | art. 32 ust. 1–2 | rok; przy umyślnym złym postępowaniu lub winie równoważnej — trzy lata; początek biegu zależnie od rodzaju szkody; pisemna reklamacja zawiesza bieg do pisemnego odrzucenia i zwrotu dokumentów |
@@ -100,8 +113,8 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
 | Odpowiedzialność za przesyłkę | PrPrzew art. 65 ust. 1–2 | od przyjęcia do wydania oraz za opóźnienie; zwolnienie: przyczyny po stronie nadawcy lub odbiorcy, właściwości towaru, siła wyższa — dowód na przewoźniku |
 | Reklamacja przed pozwem | PrPrzew art. 75 ust. 1–2 | droga sądowa po bezskutecznym wyczerpaniu reklamacji (bezskuteczna: brak zapłaty w 3 miesiące od doręczenia) |
 | Przyjęcie bez zastrzeżeń | PrPrzew art. 76 | wygaśnięcie roszczeń o ubytek lub uszkodzenie, z wyjątkami (m.in. szkoda niewidoczna zgłoszona w 7 dni, wina umyślna lub rażące niedbalstwo przewoźnika) |
-| Przedawnienie | PrPrzew art. 77 | co do zasady rok; zwłoka bez ubytku lub uszkodzenia — 2 miesiące od wydania; początek biegu według ust. 3 |
-| Wysokość odszkodowania | PrPrzew art. 80 | odczytaj z t.j. |
+| Przedawnienie | PrPrzew art. 77 | co do zasady rok; zwłoka bez ubytku lub uszkodzenia — 2 miesiące od wydania; początek biegu według ust. 3; reklamacja zawiesza bieg najwyżej na okres przewidziany do jej załatwienia (ust. 4) |
+| Wysokość odszkodowania | PrPrzew art. 80, 81, 83 | utrata lub ubytek: art. 80; uszkodzenie: art. 81; zwłoka w przewozie: art. 83, do podwójnej kwoty przewoźnego za szkodę inną niż w przesyłce, a szkoda w przesyłce — niezależnie, według art. 81 (ust. 2); ograniczenia te odpadają przy winie umyślnej lub rażącym niedbalstwie przewoźnika (art. 86) |
 | KC — zakres | KC art. 774–775 | definicja umowy przewozu; stosowanie, o ile przewóz nie jest uregulowany odrębnie |
 | KC — przewóz osób | KC art. 778 | przedawnienie roku od wykonania przewozu (albo od dnia, kiedy miał być wykonany) |
 | KC — regres między przewoźnikami | KC art. 793 | sześć miesięcy od naprawienia szkody albo wytoczenia powództwa przeciw przewoźnikowi |
@@ -114,7 +127,7 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
 | Szkoda w towarze | art. 18 |
 | Opóźnienie | art. 19 |
 | Granice odpowiedzialności | art. 21–22 — kwoty w SDR podlegają przeglądowi (art. 24): odczytaj obowiązującą wysokość, nie z pamięci |
-| Terminy zgłoszenia szkody | art. 31 |
+| Terminy zgłoszenia szkody | art. 31 — na piśmie: uszkodzenie bagażu 7 dni, towaru 14 dni od odbioru, opóźnienie 21 dni od oddania do dyspozycji; po terminie powództwo wyłączone, chyba że przewoźnik dopuścił się oszustwa |
 | Właściwość sądów | art. 33 |
 | Wygaśnięcie prawa do odszkodowania | art. 35 — powództwo w ciągu dwóch lat od przybycia do miejsca przeznaczenia (lub dnia, w którym statek powinien był przybyć) albo przerwania przewozu |
 
@@ -135,7 +148,8 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
    pisemnie i zwróci dokumenty (art. 32 ust. 2).
 3. Przedawnienie liczone od właściwego zdarzenia (CMR art. 32 ust. 1 lit. a–c; PrPrzew art. 77 ust. 3).
 4. Sąd właściwy według konwencji (CMR art. 31 — katalog zamknięty; Montreal art. 33).
-5. Limit odszkodowania i przesłanki jego utraty (CMR art. 23, 29; Montreal art. 22).
+5. Limit odszkodowania i przesłanki jego utraty (CMR art. 23, 29; Montreal art. 22 —
+   umyślność lub lekkomyślność znosi tylko limity z ust. 1 i 2, NIE limit dla towaru z ust. 3).
 
 ## 7. MATRYCA DOWODOWA
 

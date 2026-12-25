@@ -15,67 +15,51 @@ motoryzacyjne, rp.pl, forsal.pl, biznes.gov.pl (Rząd 1), policja.gov.pl
 
 Ustawa z dnia 20 czerwca 1997 r. — Prawo o ruchu drogowym, **t.j. Dz.U. 2024
 poz. 1251** (obwieszczenie Marszałka Sejmu z 21.06.2024), ze zm. licznymi
-nowelizacjami do Dz.U. 2026 poz. 982 (ustawa z 29.05.2026 — uwaga: to
-NOWELIZACJA, nie nowy t.j.).
+nowelizacjami, ostatnio: Dz.U. 2026 poz. 982; poz. 1466 od 21.11.2026
+(art. 135, 135a — zatrzymanie prawa jazdy, bez wpływu na przeróbki);
+poz. 1646 od 23.12.2026 (m.in. art. 66a ust. 2: decyzję o nadaniu cech
+identyfikacyjnych wydaje starosta albo organy z art. 73 ust. 3 i 3b —
+dla zwykłego właściciela nadal starosta). Przyszłe: poz. 875 od 1.01.2027
+(art. 53), Dz.U. 2025 poz. 1734 od 18.01.2027, Dz.U. 2026 poz. 1073
+od 11.05.2027 (art. 80b, 80ba). To NOWELIZACJE, nie nowy t.j.
 ✅ VER: isap.sejm.gov.pl, przepisy.gofin.pl (skorowidz pełnej listy zmian),
 ppiop.rcl.gov.pl — 2026-08-14 (F-77)
 ⚠️ akt bardzo często nowelizowany — zweryfikuj ponownie na ISAP przed
 każdym użyciem w piśmie, zwłaszcza w kontekście świeżo aktywnego wątku
-hulajnóg/UTO (sekcja 1 poniżej, flaga F-14)
+hulajnóg/UTO (sekcja 1 poniżej)
 
 ---
 
-## 1. ⚡ ODBLOKOWANIE HULAJNÓG/ROWERÓW ELEKTRYCZNYCH — BARDZO ŚWIEŻY,
-AKTYWNY PROCES LEGISLACYJNY
+## 1. ⚡ ODBLOKOWANIE HULAJNÓG/ROWERÓW ELEKTRYCZNYCH
 
 ```
-⚠️⚡ FLAGA OTWARTA F-14 — patrz `audyt-systemu-v4/references/WARN-OTWARTE.md`
-  FLAGA-01 (dodana 2026-08-04) — TEN projekt jest ŚLEDZONY jako
-  otwarta flaga wymagająca ponownej weryfikacji przy KAŻDYM
-  następnym użyciu tej sekcji — sprawdź TAM instrukcję web_search i
-  status przed cytowaniem
-⚠️ STATUS: PROJEKT USTAWY Ministerstwa Infrastruktury — NA DZIEŃ TEJ
-  WERYFIKACJI (04.08.2026) publikacje datowane na "3 tygodnie temu"/
-  "1 miesiąc temu" (lipiec 2026) — SPRAWDŹ AKTUALNY STATUS
-  legislacyjny przed cytowaniem jako obowiązującego prawa, część
-  poniższych punktów MOŻE być jeszcze PROJEKTEM, nie ustawą
+STAN OBOWIĄZUJĄCY:
+  → HULAJNOGA ELEKTRYCZNA i UTO — konstrukcja MUSI ograniczać prędkość do
+    **20 KM/H** (§ 55d rozporządzenia o warunkach technicznych pojazdów,
+    t.j. Dz.U. 2024 poz. 502)
+  → ROWER ze wspomaganiem — napęd uruchamiany naciskiem na pedały, do 48 V
+    i 250 W mocy ciągłej, wyłączający się po przekroczeniu **25 KM/H**
+    (art. 2 pkt 47 PRD)
 
-STAN OBECNIE OBOWIĄZUJĄCY (od maja 2021): max **20 KM/H** dla
-  hulajnóg elektrycznych, max **25 KM/H** wspomagania dla rowerów
-  elektrycznych (pedelec) — TE limity SĄ już prawem, nie projektem
+⭐ ODBLOKOWANIE OGRANICZNIKA — pojazd przestaje spełniać powyższe warunki.
+  Przepisu karzącego WPROST za samo zdjęcie blokady NIE ustalono; do
+  rozważenia art. 96 § 1 pkt 5 KW (dopuszczenie do jazdy pojazdu nienależycie
+  wyposażonego), a przy rowerze bez cech z art. 2 pkt 47 — kwalifikacja jako
+  motorower lub inny pojazd wymagający rejestracji, OC i uprawnień.
+  ⛔ Nie przesądzaj w piśmie bez orzecznictwa.
 
-⭐ ODBLOKOWANIE OGRANICZNIKA PRĘDKOŚCI — JUŻ TERAZ NIELEGALNE dla
-  UŻYTKOWNIKA: zdjęcie fabrycznej blokady prędkości, umożliwiające
-  jazdę powyżej 20 km/h, jest NIELEGALNE i wiąże się z konsekwencjami
-  — potwierdzone w wielu źródłach, choć KONKRETNY przepis
-  penalizujący SAMEGO użytkownika (a nie tylko sprzedawcę) wymaga
-  DODATKOWEJ weryfikacji w ELI (RZĄD 1)
-
-⭐ PROJEKTOWANE ZAOSTRZENIA (Ministerstwo Infrastruktury, projekt z
-  lipca 2026, dyrektor: Dariusz Klimczak):
-  → KARY ADMINISTRACYJNE dla PODMIOTÓW GOSPODARCZYCH (sprzedawców,
-    importerów) wprowadzających do obrotu hulajnogi NIESPEŁNIAJĄCE
-    wymogów technicznych LUB umożliwiające zwiększenie prędkości
-    powyżej 20 km/h poprzez INGERENCJĘ w mechanizm napędowy
-  → SAMO ZDJĘCIE blokady — nawet NA CHWILĘ, bez faktycznego
-    przekraczania mocy — MA STAĆ SIĘ nielegalne
-  → NADZÓR RYNKU: Dyrektor Transportowego Dozoru Technicznego (TDT)
-    ma otrzymać narzędzia do kontroli pojazdów/części wprowadzanych
-    do obrotu w Polsce, W TYM przez sklepy internetowe
-  → STRAŻ MIEJSKA ma otrzymać UPRAWNIENIA do kontroli prędkości i
-    MOCY hulajnóg elektrycznych BEZPOŚREDNIO na drodze
-  → OBOWIĄZEK PARKOWANIA hulajnóg WSPÓŁDZIELONYCH (wypożyczalni,
-    NIE prywatnych) wyłącznie w miejscach wyznaczonych przez
-    zarządcę drogi
-  → GŁÓWNY URZĄD MIAR pracuje nad METODYKĄ weryfikacji prędkości
-    konstrukcyjnej pojazdu
+PROJEKT ZAOSTRZEŃ (zapowiedź Ministerstwa Infrastruktury z lipca 2026: kary dla
+  sprzedawców i importerów, nadzór TDT, kontrole straży miejskiej) — NIE JEST
+  PRAWEM. Na 2026-12-23 brak takiej ustawy w ELI, a druki sejmowe z 2026 r. o zmianie
+  PRD (3037, 3101, 3362, 3491) hulajnóg nie dotyczą. Sprawdź stan w ELI przed użyciem.
 
 ⭐ JUŻ OBOWIĄZUJĄCE (od 03.06.2026, POTWIERDZONE jako uchwalone —
   ODRĘBNE od projektu opisanego wyżej):
-  → Obowiązek KASKÓW dla dzieci do 16. roku życia na rowerach i
-    hulajnogach elektrycznych
-  → Podniesienie MINIMALNEGO WIEKU na hulajnogę elektryczną: z 10
-    do 13 lat
+  → Obowiązek KASKÓW dla dzieci do 16. roku życia na rowerach,
+    hulajnogach elektrycznych i urządzeniach transportu osobistego
+  → Od 03.03.2026: podniesienie MINIMALNEGO WIEKU na hulajnogę elektryczną i UTO: z 10
+    do 13 lat (art. 33d ust. 1 PRD); młodsze dziecko — tylko w strefie zamieszkania
+    i pod opieką osoby dorosłej (ust. 2)
 
 TARYFIKATOR MANDATÓW (rozp. PRM z 24.11.2003, tabela B w brzmieniu Dz.U. 2021
   poz. 2484, cz. III lit. I — rowery, hulajnogi elektryczne, UTO; NIEZALEŻNY od
@@ -94,8 +78,8 @@ TARYFIKATOR MANDATÓW (rozp. PRM z 24.11.2003, tabela B w brzmieniu Dz.U. 2021
     — lp. 233: **1 000 zł**; nietrzeźwość (art. 87 § 1a KW) — lp. 232: **2 500 zł**
     (zastosowanie do hulajnogi elektrycznej / UTO zależy od definicji w art. 2
     PRD — odczytaj w ELI przed powołaniem)
-  → „Przewożenie drugiej osoby hulajnogą elektryczną” — w tabeli B BRAK
-    odrębnego wiersza (poprzedni zapis „300 zł” bez podstawy — korekta
+  → „Przewożenie drugiej osoby hulajnogą elektryczną” — ZAKAZANE (art. 33a ust. 3
+    pkt 2 PRD); w tabeli B BRAK odrębnego wiersza (poprzedni zapis „300 zł” bez podstawy — korekta
     AUDYT-2026-10-04f); granica mandatu: art. 96 § 1ad KPW
   ✅ [VER: ELI DU/2021/2484 załącznik, tabela B; DU/2023/1256 — bez zmian w tej
      części; odczyt 2026-10-04]
@@ -116,13 +100,13 @@ telepolis.pl, superbiz.se.pl, antyweb.pl, ecorajd.pl).
 ## 2. PRZYCIEMNIANIE SZYB SAMOCHODOWYCH — DOPUSZCZALNE PROGI
 
 ```
-⭐ OFICJALNA BAZA: § 8 ust. 4 Rozporządzenia Ministra Infrastruktury
+⭐ OFICJALNA BAZA: § 8 ust. 5 pkt 4 Rozporządzenia Ministra Infrastruktury
   ws. warunków technicznych pojazdów oraz zakresu ich niezbędnego
   wyposażenia — + art. 66 ust. 1 pkt 5 ustawy Prawo o ruchu drogowym
   (ogólny wymóg "dostatecznego pola widzenia kierowcy")
 
 PROGI PRZEPUSZCZALNOŚCI ŚWIATŁA (VLT — visible light transmission):
-  → SZYBA CZOŁOWA (przednia): min. **75%**
+  → SZYBA CZOŁOWA (przednia): min. **70%**
   → SZYBY PRZEDNIE BOCZNE (kierowca/pasażer): min. **70%**
   → SZYBY TYLNE BOCZNE + SZYBA TYLNA: BEZ OGRANICZEŃ — mogą być
     przyciemnione DOWOLNIE, nawet CAŁKOWICIE nieprzejrzyste
@@ -198,19 +182,22 @@ DWIE ŚCIEŻKI FORMALNE (zależnie od charakteru pojazdu):
       **2 MIESIĘCY**, z informacją o przyczynie)
     → ODWOŁANIE od decyzji: **14 DNI** od doręczenia, do Ministra
       Infrastruktury ZA POŚREDNICTWEM Dyrektora TDT
+    → DWA RODZAJE świadectw (art. 60 ust. 1 ustawy z 14.04.2023 o systemach
+      homologacji, Dz.U. 2023 poz. 919): UNIJNE i KRAJOWE
     → ZASIĘG: UNIJNE indywidualne dopuszczenie — obowiązuje we
       WSZYSTKICH krajach UE, DLA kategorii M1/N1 oraz pojazdów
       specjalnych (M/N/O)
-    → KOSZT: opłata za wydanie świadectwa homologacji typu (⚠️
-      TERMINOLOGIA źródeł BYWA niespójna między "dopuszczeniem
-      jednostkowym" a "homologacją typu" — sprawdź dokładnie, która
-      procedura dotyczy KONKRETNEGO przypadku): **1600 ZŁ**; opłata
-      za ZMIANĘ świadectwa: **400 ZŁ**; pełnomocnictwo +17 zł
+    → KOSZT: świadectwo indywidualnego dopuszczenia (krajowe lub unijne) —
+      nie więcej niż **800 ZŁ** (art. 69 ust. 2 pkt 9 i 11 ustawy); kwoty
+      do 1600 zł (wydanie) i 400 zł (zmiana) dotyczą świadectwa HOMOLOGACJI TYPU
+      pojazdu; pełnomocnictwo +17 zł
 
 (B) NADANIE CECHY IDENTYFIKACYJNEJ (numeru VIN/nadwozia) — dla
     pojazdów BEZ numeru identyfikacyjnego nadanego przez producenta
-    (jak właśnie pojazdy "SAM", ORAZ analogicznie pojazdy zabytkowe z
-    zatartym numerem):
+    (jak właśnie pojazdy "SAM", ORAZ pojazdy zabytkowe, w których
+    cechy nie umieszczono; numer ZATARTY lub sfałszowany — tylko w
+    wypadkach z art. 66a ust. 2 pkt 3–5 PRD, skorodowany albo
+    zniszczony w wypadku lub naprawie — pkt 6):
     → Organ: STAROSTA (na WNIOSEK właściciela)
     → DODATKOWY WYMÓG dla pojazdu "SAM": OŚWIADCZENIE, że pojazd
       JEST pojazdem marki "SAM"
@@ -228,16 +215,21 @@ DWIE ŚCIEŻKI FORMALNE (zależnie od charakteru pojazdu):
   skonstruowanej ramie) NAPOTYKAJĄ realne bariery formalne mimo
   formalnej dopuszczalności takich pojazdów przez prawo
 
-WYJĄTKI OD OBOWIĄZKU ŚWIADECTWA HOMOLOGACJI (mimo zmian
-  konstrukcyjnych): pojazdy PRZEZNACZONE DO ZAWODÓW SPORTOWYCH,
-  pojazdy PRZYSTOSOWANE dla osób niepełnosprawnych — NIE muszą
-  ubiegać się o pełne świadectwo homologacji
+WYJĄTKI OD OBOWIĄZKU ŚWIADECTWA HOMOLOGACJI (art. 13 ust. 4 ustawy
+  Dz.U. 2023 poz. 919 w zw. z art. 2 ust. 3 rozp. (UE) 2018/858): wskazane tam
+  pojazdy, m.in. budowlane i dla służb; pojazdy wyłącznie do WYŚCIGÓW — poza
+  zakresem rozp. 2018/858 (art. 2 ust. 4), producent MOŻE wystąpić o krajowe
+  dopuszczenie indywidualne (art. 59 ust. 4 ustawy). Pojazdów PRZYSTOSOWANYCH dla
+  osób niepełnosprawnych przepisy te NIE wymieniają — nie zakładaj zwolnienia
 
 ⚠️ ROZRÓŻNIENIE OD ZWYKŁEJ MODYFIKACJI pojazdu JUŻ zarejestrowanego
   (np. montaż haka holowniczego, instalacja LPG): TE zmiany NIE
-  wymagają PONOWNEJ homologacji typu — WYSTARCZY DODATKOWE badanie
-  techniczne w stacji kontroli pojazdów (SKP) — mniej sformalizowana
-  ścieżka niż przy budowie pojazdu OD PODSTAW
+  wymagają PONOWNEJ homologacji typu — przy zmianie danych w dowodzie
+  rejestracyjnym WYSTARCZY DODATKOWE badanie techniczne w stacji kontroli
+  pojazdów (SKP) — mniej sformalizowana ścieżka niż przy budowie pojazdu OD
+  PODSTAW. WYJĄTEK: montaż instalacji GAZOWEJ nie wymaga dodatkowego badania
+  (art. 81 ust. 11 pkt 3 PRD); zmianę danych z dowodu rejestracyjnego zgłoś
+  staroście w 30 dni (art. 78 ust. 2 pkt 2 PRD)
 
 Potwierdzone w 6+ zgodnych źródłach, w tym BEZPOŚREDNIO biznes.gov.pl
 (Rząd 1, oficjalny portal usług administracyjnych — dwie odrębne
@@ -255,14 +247,14 @@ LIMIT KATEGORII A2: max moc **35 kW** (47,6 KM), stosunek mocy do
   masy własnej NIE WIĘKSZY niż **0,2 kW/kg** — DODATKOWO: uprawnia
   do trójkołowców do 15 kW oraz pojazdów kat. AM
 
-⭐⭐ KLUCZOWA, PRECYZYJNA ZASADA — "REGUŁA PODWÓJNEJ MOCY": motocykla
-  NIE MOŻNA zdławić (zablokować elektronicznie/mechanicznie) do
-  poziomu A2, jeśli jego ORYGINALNA (fabryczna, homologacyjna) moc
-  PRZEKRACZA **DWUKROTNOŚĆ** limitu A2, czyli **70 kW (~95,2 KM)**
-  → PRAKTYCZNY WNIOSEK: motocykl o mocy fabrycznej powyżej 95,2 KM
-    NIE MOŻE zostać LEGALNIE zarejestrowany na kategorię A2, choćby
-    fizycznie dało się go zdławić technicznie do 47,5 KM — PRAWO
-    ZAKAZUJE takiej rejestracji NIEZALEŻNIE od możliwości technicznej
+⭐⭐ KLUCZOWA, PRECYZYJNA ZASADA — "REGUŁA PODWÓJNEJ MOCY" (art. 6 ust. 1
+  pkt 3 lit. a ustawy o kierujących pojazdami): prawo jazdy A2 NIE uprawnia do
+  kierowania motocyklem powstałym przez zmiany w pojeździe o mocy
+  PRZEKRACZAJĄCEJ **DWUKROTNOŚĆ MOCY TEGO (zdławionego) motocykla**
+  → PRAKTYCZNY WNIOSEK: przy zdławieniu do 35 kW moc pierwotna max 70 kW
+    (~95,2 KM); przy zdławieniu do 28 kW — max 56 kW, NIE 70 kW
+  → to warunek UPRAWNIENIA kierującego, nie zakaz rejestracji: zarejestrowany
+    motocykl spoza reguły nadal wymaga kategorii A
   → WZÓR do sprawdzenia dopuszczalności: masa motocykla [kg] × 0,2 =
     max moc [kW] dla DANEGO egzemplarza (np. motocykl 140 kg → max
     28 kW / 38 KM)
@@ -282,11 +274,11 @@ LIMIT KATEGORII A2: max moc **35 kW** (47,6 KM), stosunek mocy do
   że posiadacz kategorii A2 porusza się motocyklem NIELEGALNIE
 
 KONSEKWENCJE JAZDY ZBYT MOCNYM/ODBLOKOWANYM MOTOCYKLEM NA KAT. A2:
-  → MANDAT KARNY (wysoki, potwierdzony realny przypadek z 2025 r. —
-    dotkliwy mandat po kontroli) — kwalifikacja: art. 94 § 1 KW (pojazd
+  → ODPOWIEDZIALNOŚĆ ZA WYKROCZENIE — kwalifikacja: art. 94 § 1 KW (pojazd
     mechaniczny bez wymaganych uprawnień): areszt, ograniczenie wolności albo
-    grzywna nie niższa niż 1 500 zł; tabela B nie ma wiersza dla art. 94 § 1,
-    granica mandatu — art. 96 § 1ad KPW (5 000 zł). ✅ [VER: ELI DU/2025/734
+    grzywna nie niższa niż 1 500 zł; mandatu NIE nakłada się, bo sąd
+    obligatoryjnie orzeka zakaz prowadzenia pojazdów (art. 94 § 3 KW, art. 96 § 2
+    KPW) — sprawa trafia do sądu. ✅ [VER: ELI DU/2025/734
     art. 94, DU/2026/1336 art. 96, 2026-10-17]
   → ⭐ REGRES UBEZPIECZENIOWY — w razie KOLIZJI/WYPADKU:
     ubezpieczyciel MOŻE żądać ZWROTU wypłaconego odszkodowania od
@@ -319,32 +311,39 @@ MECHANIZM: manipulacja polega na ZAKŁÓCENIU pracy CZUJNIKA/
 
 ⭐ KLUCZOWA ZASADA UNIJNA: SAMA OBECNOŚĆ w pojeździe urządzenia
   MOGĄCEGO służyć do manipulacji tachografem/wykresówką/kartą
-  kierowcy jest WYSTARCZAJĄCA do nałożenia kary — NIE MUSI ono być
-  FAKTYCZNIE UŻYWANE w momencie kontroli — SAMO POSIADANIE (np.
-  magnesu, niepodłączonego pendrive'a ze spreparowanym
-  oprogramowaniem) rodzi odpowiedzialność
+  kierowcy jest ZAKAZANA (art. 32 ust. 3 rozp. (UE) nr 165/2014) — także
+  bez faktycznego użycia. ⚠️ Polska kara 10 000 zł (lp. 6.1.3 zał. nr 3
+  ustawy o transporcie drogowym) dotyczy jednak PODŁĄCZENIA urządzenia
+  lub przedmiotu do tachografu albo KORZYSTANIA z niego — przy samym
+  posiadaniu sprawdź, czy organ wykazał te znamiona
 
 DRABINA KAR (Polska, po nowelizacji ustawy o transporcie drogowym z
   6.09.2001 r. — kwoty ZAKTUALIZOWANE, WYŻSZE niż historyczne):
   → KARA DLA PRZEWOŹNIKA: **10 000 ZŁ** za KAŻDE stwierdzone
     naruszenie (podniesiona z wcześniejszych 6000 zł)
-  → OBOWIĄZKOWE SKIEROWANIE pojazdu do SPECJALISTYCZNEGO WARSZTATU
-    celem usunięcia niedozwolonego urządzenia — NA KOSZT
-    PRZEWOŹNIKA, do **15 000 ZŁ**
+  → MOŻLIWE SKIEROWANIE pojazdu do ZATWIERDZONEGO WARSZTATU na dodatkowe
+    badania tachografu przy podejrzeniu manipulacji (uprawnienie
+    kontrolera — art. 38 ust. 2 rozp. (UE) nr 165/2014); koszt nie jest
+    karą z ustawy o transporcie drogowym
   → KARA DLA OSOBY ZARZĄDZAJĄCEJ TRANSPORTEM (menedżer transportu):
     **2 000 ZŁ** osobiście
-  → ŁĄCZNY MAKSYMALNY koszt jednego incydentu dla firmy: BLISKO
-    **25 000 ZŁ** (suma powyższych)
+  → LIMIT: suma kar dla przewoźnika za naruszenia z JEDNEJ kontroli
+    drogowej — max **12 000 ZŁ** (art. 92a ust. 3 ustawy o transporcie
+    drogowym; pośrednictwo i przewozy z art. 5b ust. 1 — wyższe limity);
+    przy kontroli w przedsiębiorstwie — limity z ust. 5; koszt warsztatu osobno
   → MANDAT KARNY DLA KIEROWCY na miejscu: potwierdzony realny
     przykład **2 000 ZŁ** (mandat kredytowany, do zapłaty w
     terminie) — to górna granica z art. 96 § 1a pkt 2 KPW (naruszenia
     z zał. nr 1 ustawy o transporcie drogowym, ITD/Policja/KAS/SG)
     ✅ [VER: ELI DU/2026/1336 art. 96 § 1a pkt 2, 2026-10-17]
+  → ZATRZYMANIE PRAWA JAZDY kierowcy za korzystanie z niedozwolonego
+    urządzenia: Policja — art. 135 ust. 1 pkt 2a lit. c PRD; decyzja starosty
+    na 3 miesiące — art. 102 ust. 1 pkt 7 lit. c i ust. 1c ustawy o kierujących
   → ⭐ PROCEDURA OCENY "DOBREJ REPUTACJI" PRZEWOŹNIKA: jazda na
     magnesie KWALIFIKOWANA JEST jako NAJPOWAŻNIEJSZE naruszenie —
     MOŻE skutkować wszczęciem procedury dot. dobrej reputacji, CO
-    MOŻE PROWADZIĆ DO UTRATY LICENCJI na wykonywanie transportu
-    drogowego — TO NAJPOWAŻNIEJSZA, EGZYSTENCJALNA konsekwencja dla
+    MOŻE PROWADZIĆ DO ZAWIESZENIA ZEZWOLENIA na wykonywanie zawodu
+    przewoźnika drogowego (art. 7d ust. 6 pkt 2 ustawy) — TO NAJPOWAŻNIEJSZA, EGZYSTENCJALNA konsekwencja dla
     firmy transportowej
 
 ⭐⭐ ODPOWIEDZIALNOŚĆ KARNA (nie tylko administracyjna): w praktyce

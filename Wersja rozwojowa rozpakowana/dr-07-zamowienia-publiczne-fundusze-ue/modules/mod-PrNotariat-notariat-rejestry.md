@@ -1,7 +1,7 @@
 # mod-PrNotariat-notariat-rejestry
 
-**Akt:** PrNot (Prawo o notariacie) — t.j. Dz.U. 2026 poz. 614 (zm. po t.j.: 2026/1099 od 2026-11-19 — art. 92a; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 90a § 1 zdanie pierwsze; 2026/26 [OD 2027-01-01: 2026/26] — art. 16 § 1 pkt 2).
-**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
+**Akt:** PrNot (Prawo o notariacie) — t.j. Dz.U. 2026 poz. 614 (zm. po t.j.: 2026/1099 od 2026-11-19 — art. 92a; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 90a § 1 zdanie pierwsze; 2026/26 [OD 2027-01-01: 2026/26] — art. 16 § 1 pkt 2; ujęte w t.j., w mocy od 2026-12-02: 2025/1669 — art. 37a, 41a).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -92,7 +92,9 @@ CYWILNA (art. 49 PrNot):
   Za szkodę wyrządzoną przy wykonywaniu czynności notarialnych
   Ubezpieczenie OC notariusza: obowiązkowe
   Roszczenie: pozew do sądu cywilnego + ewentualnie do ubezpieczyciela
-  Przedawnienie: 3 lata od dowiedzenia się o szkodzie (art. 442¹ KC — weryfikuj)
+  Przedawnienie: 3 lata od dowiedzenia się (albo gdy przy należytej staranności można się było
+  dowiedzieć) o szkodzie i osobie zobowiązanej, najwyżej 10 lat od zdarzenia; szkoda z przestępstwa —
+  20 lat od jego popełnienia (art. 442¹ § 1–2 KC)
 
 DYSCYPLINARNA:
   Organy: sąd dyscyplinarny izby notarialnej, w II instancji Wyższy Sąd Dyscyplinarny (art. 53 PrNot)
@@ -111,7 +113,8 @@ oraz rada izby notarialnej (art. 44 § 1 PrNot)
 
 ```
 Centralne Repozytorium Elektronicznych Wypisów Aktów Notarialnych (art. 92a PrNot):
-  prowadzi Krajowa Rada Notarialna; elektroniczne wypisy i wyciągi z aktów; dostęp:
+  prowadzi Krajowa Rada Notarialna; elektroniczne wypisy i wyciągi z aktów, a od 2026-11-19 także
+  inne elektroniczne dokumenty (2026/1099); dostęp:
   notariusze, sądy i uprawnione organy państwowe
 Rejestr Spadkowy (art. 95h–95ha PrNot): wpis aktu poświadczenia dziedziczenia niezwłocznie
   po jego sporządzeniu; obejmuje też postanowienia o stwierdzeniu nabycia spadku
@@ -178,12 +181,15 @@ Przewiduj:
 
 ```
 Sprawa CYWILNA:
-  → Zakwestionowanie ważności aktu notarialnego (powództwo do SO)
+  → Zakwestionowanie ważności czynności z aktu notarialnego: o prawa majątkowe do SR, a powyżej
+    100 000 zł wartości przedmiotu sporu do SO (art. 16 i 17 pkt 4 KPC)
   → Odpowiedzialność odszkodowawcza notariusza (pozew cywilny)
 
 Sprawa ADMINISTRACYJNA / REJESTROWA:
   → Zaskarżenie odmowy dokonania czynności (zażalenie do SO, art. 83 PrNot)
-  → Wpisy i odmowy wpisów do KRS, CEIDG, KW (SR rejestrowy)
+  → Wpisy i odmowy wpisów: KRS — sąd rejestrowy; księgi wieczyste — SR prowadzący księgi (art. 23
+    UKWH); CEIDG prowadzi minister właściwy do spraw gospodarki, nie sąd — wykreślenie z urzędu
+    decyzją administracyjną (art. 29 ust. 1 ustawy o CEIDG, Dz.U. 2026 poz. 30)
 
 Sprawa DYSCYPLINARNA:
   → Skarga na notariusza do rady izby notarialnej / sąd dyscyplinarny izby

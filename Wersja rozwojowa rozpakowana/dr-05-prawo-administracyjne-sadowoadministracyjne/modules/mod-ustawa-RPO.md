@@ -69,7 +69,7 @@ Organy, organizacje i instytucje, do których zwraca się RPO, mają obowiązek 
 
 ## 8. Równe traktowanie / dane / sygnaliści
 
-Ustawa zawiera szczególne zadania RPO w obszarze równego traktowania oraz przetwarzania danych przy wykonywaniu zadań ustawowych. Jeżeli sprawa dotyczy zgłoszenia zewnętrznego sygnalisty, dołącz aktualną ustawę o ochronie sygnalistów i nie przenoś jej mechaniki do ustawy o RPO bez odczytu obu aktów.
+Ustawa zawiera szczególne zadania RPO w obszarze równego traktowania oraz przetwarzania danych przy wykonywaniu zadań ustawowych. W sporze o równe traktowanie między podmiotami prywatnymi (np. pracownik — pracodawca, klient — usługodawca) RPO może tylko wskazać wnioskodawcy przysługujące mu środki działania (art. 11 ust. 2 w zw. z ust. 1 pkt 2). Jeżeli sprawa dotyczy zgłoszenia zewnętrznego sygnalisty, dołącz aktualną ustawę o ochronie sygnalistów i nie przenoś jej mechaniki do ustawy o RPO bez odczytu obu aktów.
 
 ## 9. Strategia kancelaryjna
 

@@ -18,7 +18,7 @@
 ✅ DOMKNIĘTE 2026-08-13 — dotąd W module TYLKO jeden WIERSZ stawki
 w tabeli głównej, BEZ mechaniki proceduralnej.
 
-PRZEDMIOT OPODATKOWANIA (art. 100 ust. 1): CZTERY kategorie ZDARZEŃ:
+PRZEDMIOT OPODATKOWANIA (art. 100): główne kategorie ZDARZEŃ (ust. 1):
   1) IMPORT samochodu osobowego NIEZAREJESTROWANEGO wcześniej NA
      terytorium kraju (Z WYŁĄCZENIEM przypadków, GDY dług CELNY
      wygasł NA podstawie art. 124 UKC ust. 1 lit. e-g LUB k)
@@ -27,17 +27,20 @@ PRZEDMIOT OPODATKOWANIA (art. 100 ust. 1): CZTERY kategorie ZDARZEŃ:
   3) PIERWSZA sprzedaż NA terytorium kraju samochodu NIEZAREJESTROWANEGO,
      a) WYPRODUKOWANEGO w Polsce, LUB b) OD którego NIE zapłacono
      akcyzy Z tytułu pkt 1 ALBO 2
-  ⭐ DODATKOWO (art. 100 ust. 2): DOKONANIE W pojeździe SAMOCHODOWYM
+  ⭐ DODATKOWO: KOLEJNA sprzedaż, gdy akcyzy wcześniej NIE zapłacono (art. 100
+  ust. 2); samo NABYCIE lub POSIADANIE niezarejestrowanego samochodu, gdy nie
+  da się ustalić wcześniejszego podatnika, a podatku nie zapłacono (ust. 1a
+  pkt 2); PRZERÓBKA (ust. 1a pkt 1): DOKONANIE W pojeździe SAMOCHODOWYM
   innym NIŻ osobowy (np. CIĘŻAROWYM z homologacją), ZAREJESTROWANYM
   W Polsce, ZMIAN konstrukcyjnych ZMIENIAJĄCYCH rodzaj TEGO pojazdu
   NA samochód OSOBOWY — ⭐⭐ ISTOTNE dla PRAKTYKI: "przeróbka" pojazdu
-  DOSTAWCZEGO na OSOBOWY (np. usunięcie PRZEGRODY/dodatkowych siedzeń)
+  DOSTAWCZEGO na OSOBOWY (np. usunięcie PRZEGRODY i montaż dodatkowych siedzeń)
   RODZI OBOWIĄZEK zapłaty AKCYZY, ANALOGICZNIE do PIERWOTNEGO nabycia
   samochodu OSOBOWEGO
 
-WYŁĄCZENIE Z OBOWIĄZKU (art. 101): OBOWIĄZEK podatkowy Z tytułu WNT
-  albo SPRZEDAŻY niezarejestrowanego samochodu NIE powstaje, JEŻELI
-  samochód ZOSTAŁ dostarczony wewnątrzwspólnotowo LUB wyeksportowany
+WYŁĄCZENIE Z OBOWIĄZKU (art. 101 ust. 2a): OBOWIĄZEK podatkowy Z tytułu WNT
+  albo pierwszej SPRZEDAŻY samochodu WYPRODUKOWANEGO W KRAJU NIE powstaje,
+  JEŻELI samochód ZOSTAŁ dostarczony wewnątrzwspólnotowo LUB wyeksportowany
   W terminie 30 DNI od dnia nabycia/sprzedaży (FAKT dostawy/eksportu
   POTWIERDZANY dokumentami z art. 107 ust. 3) — ⭐ ISTOTNE dla
   POŚREDNIKÓW handlowych W samochodach: krótkie "OKNO" 30-dniowe na
@@ -54,34 +57,47 @@ STAWKI (art. 105, t.j. Dz.U. 2026 poz. 412):
   ⭐ ZWROT akcyzy przy WDT lub eksporcie samochodu: wniosek w ciągu ROKU od dostawy albo eksportu
     (art. 107)
 
-TERMIN I DEKLARACJA: NA opłacenie akcyzy — 30 DNI od SPROWADZENIA
-  pojazdu (LUB innego zdarzenia RODZĄCEGO obowiązek); NA złożenie
-  deklaracji AKC-U/S — 14 DNI od sprowadzenia — ⭐⭐ DWA RÓŻNE terminy
-  W TYM SAMYM postępowaniu, ŁATWO pomylić: krótszy TERMIN deklaracji
-  (14 dni) I dłuższy TERMIN zapłaty (30 dni)
+TERMIN I DEKLARACJA (art. 106):
+  □ WNT: deklaracja uproszczona AKC-U/S w 14 DNI, zapłata w 30 DNI od
+    powstania obowiązku podatkowego — ⭐⭐ obie NIE PÓŹNIEJ NIŻ W DNIU
+    REJESTRACJI samochodu (ust. 2–3)
+  □ przeróbka i posiadanie (art. 100 ust. 1a): także 14 i 30 dni (ust. 3b–3c),
+    ⭐⭐ ale przeróbka NIE PÓŹNIEJ NIŻ W DNIU złożenia zawiadomienia o zmianach
+    konstrukcyjnych, a przy wcześniejszej sprzedaży — w dniu sprzedaży; posiadanie
+    NIE PÓŹNIEJ NIŻ W DNIU rejestracji
+  □ SPRZEDAŻ krajowa: deklaracja i zapłata MIESIĘCZNIE, do 25. dnia
+    następnego miesiąca (ust. 1)
+  □ IMPORT: w trybie zgłoszenia celnego
 
 PODSTAWA OPODATKOWANIA PRZY POJAZDACH USZKODZONYCH: PRZY samochodzie
   uszkodzonym STOSUJE się TE SAME stawki PROCENTOWE, jednak WARTOŚĆ
   bazowa (CENA transakcyjna Z dokumentu ZAKUPU) jest NIŻSZA — WYMAGA
   udokumentowania USZKODZEŃ (dokumentacja TECHNICZNA) I wskazania
-  NIŻSZEJ ceny NA umowie — organ MA obowiązek UWZGLĘDNIĆ tę OKOLICZNOŚĆ,
-  jeśli jest ONA odpowiednio WYKAZANA
+  NIŻSZEJ ceny NA umowie — gdy podstawa ZNACZNIE odbiega od średniej
+  wartości rynkowej, organ WZYWA do jej zmiany lub uzasadnienia; brak
+  odpowiedzi = organ sam OKREŚLA podstawę (art. 104 ust. 8–9)
 
 ⭐⭐ ZMIANY OD 1.04.2025 R. (ustawa z 20.02.2025 r.): wprowadzono
   NOWĄ kategorię ZWOLNIENIA DLA samochodów osobowych REJESTROWANYCH
   PROFESJONALNIE na terytorium KRAJU w CELU wykonywania jazd TESTOWYCH
-  — ⚠️ [WYMAGA DODATKOWEJ WERYFIKACJI] dokładne WARUNKI tego zwolnienia
-  (adresaci, ZAKRES czasowy, dodatkowe WYTYCZNE) NIE były PRZEDMIOTEM
-  pogłębionej analizy W tej sesji — sprawdź PRZY konkretnej sprawie
-  z branży MOTORYZACYJNEJ/dealerskiej
+  (art. 110b): samochód przeznaczony do BADAŃ lub PRAC ROZWOJOWYCH, najwyżej
+  18 MIESIĘCY od powstania obowiązku podatkowego, WPISANY do wykazu
+  pojazdów; w 14 DNI po tym okresie — wywóz, demontaż albo zwrot
+  producentowi; dokumenty potwierdzające to przedstawia się naczelnikowi US w
+  30 DNI od upływu okresu (ust. 7), inaczej akcyzę trzeba zapłacić (ust. 8).
+  Naruszenie warunków = obowiązek zapłaty. ⛔ Nie jest to
+  zwolnienie dla zwykłych jazd próbnych u dealera
 
 ZWROT AKCYZY (art. 107): przy DOSTAWIE wewnątrzwspólnotowej lub
   EKSPORCIE samochodu, OD którego akcyza ZOSTAŁA już ZAPŁACONA w
-  Polsce — PODATNIK może UBIEGAĆ się o ZWROT, potwierdzając transakcję
-  odpowiednimi DOKUMENTAMI; od 1.10.2026 za zwrot po terminie należy się
-  OPROCENTOWANIE (art. 107 ust. 5d–5e, 2026/846) (⚠️ [NIEWERYFIKOWANE W PEŁNI] dokładna
-  procedura I termin WNIOSKU o zwrot WYMAGAJĄ pogłębienia PRZY
-  konkretnej sprawie)
+  Polsce — o ZWROT występuje do naczelnika US ten, kto NABYŁ PRAWO
+  rozporządzania samochodem niezarejestrowanym w kraju (albo zarejestrowanym
+  czasowo w celu wywozu lub profesjonalnie do jazd testowych, ust. 1a) jak właściciel i
+  dokonał dostawy lub eksportu, w ciągu ROKU, z dowodem ZAPŁATY akcyzy i
+  dokumentami dostawy (ust. 3–4); brak zwrotu poniżej kwoty minimalnej
+  (ust. 2) i przy ponownej rejestracji w kraju w ciągu roku (ust. 1b); od
+  1.10.2026 za zwrot po terminie należy się OPROCENTOWANIE (art. 107
+  ust. 5d–5e, 2026/846)
 ```
 
 ### 1a.7. Dział VI — Znaki akcyzy (art. 114–138)
@@ -100,7 +116,7 @@ ZAKRES PRZEDMIOTOWY (art. 114): obowiązkowi OZNACZANIA znakami
   względu NA kod CN), napoje ALKOHOLOWE (poz. 2 I n.), PŁYN do
   papierosów ELEKTRONICZNYCH (poz. 12, bez WZGLĘDU na kod CN)
 
-DWA RODZAJE ZNAKÓW (art. 2 pkt 17):
+DWA RODZAJE ZNAKÓW (art. 2 ust. 1 pkt 17):
   □ PODATKOWE znaki akcyzy (potocznie "BANDEROLE podatkowe") —
     POTWIERDZENIE wpłaty KWOTY stanowiącej WARTOŚĆ tych znaków —
     obowiązek OZNACZANIA ciąży NA zarejestrowanym (zgodnie Z art. 16)
@@ -115,26 +131,36 @@ DWA RODZAJE ZNAKÓW (art. 2 pkt 17):
     ust. 3) — OBOWIĄZEK naniesienia CIĄŻY na POSIADACZU wyrobów (art.
     116 ust. 4) — ⭐⭐ ISTOTNE: DOTYCZY RÓWNIEŻ przypadku, GDY podatkowe
     znaki akcyzy UTRACIŁY ważność (WYGASŁ okres ich OBOWIĄZYWANIA) —
-    wyroby Z NIEWAŻNYMI już banderolami TRAKTOWANE są JAK nieoznaczone
+    wyroby Z NIEWAŻNYMI już banderolami TRAKTOWANE są JAK nieoznaczone.
+    Ważność kończy się 12 miesięcy po zmianie WZORU znaku (art. 134 ust. 2),
+    a na tytoniu (poza cygarami), płynie i wyrobach nowatorskich z OSTATNIM
+    DNIEM LUTEGO następnego roku (art. 136 ust. 6). POSIADACZ sporządza SPIS
+    i przedstawia go naczelnikowi UCS (art. 116 ust. 5)
 
 TERMIN NANIESIENIA (art. 117 ust. 1): wyroby AKCYZOWE podlegające
   OBOWIĄZKOWI oznaczania POWINNY być prawidłowo OZNACZONE przed
   ZAKOŃCZENIEM procedury zawieszenia POBORU akcyzy (a WIĘC PRZED
-  wprowadzeniem do OBROTU/konsumpcji)
+  wprowadzeniem do OBROTU/konsumpcji); przy produkcji POZA składem — przed
+  sprzedażą lub przekazaniem do magazynu, a przy IMPORCIE i WNT co do
+  zasady już przed wprowadzeniem na terytorium kraju (ust. 1 i 2)
 
 PROCEDURA UZYSKANIA (Rozdz. 3, art. 125-129): WNIOSEK o wydanie
   banderol PODATKOWYCH LUB o sprzedaż BANDEROL legalizacyjnych,
   składany DO właściwego naczelnika US W sprawach ZNAKÓW akcyzy —
   DO wniosku ZAŁĄCZA się DOKUMENTY potwierdzające DANE (chyba że
-  naczelnik JUŻ nimi dysponuje) — legalizacyjne ZNAKI akcyzy SĄ
-  ODPŁATNE, wpłatę NALEŻY dokonać PRZED wydaniem decyzji O sprzedaży
-  (art. 126 ust. 3 pkt 2)
+  naczelnik JUŻ nimi dysponuje) — OBA rodzaje SĄ ODPŁATNE, wpłata PRZED
+  wydaniem decyzji: podatkowe — wartość znaków i koszty wytworzenia,
+  legalizacyjne — należność za sprzedaż (art. 126 ust. 3)
 
 ZWROT/WYMIANA ZNAKÓW W RAZIE STRAT (art. 138; od 8.02.2027 art. 137a,
   a delegacje do rozporządzeń w art. 137b [OD 2027-02-08: 2026/1398]): W razie strat ZNAKÓW
   wskutek UTRATY/uszkodzenia/zniszczenia W procesie OZNACZANIA, W
-  GRANICACH dopuszczalnej NORMY strat — PRZYSŁUGUJE zwrot WPŁACONYCH
-  kwot LUB prawo do OTRZYMANIA nowych ZNAKÓW W zamian
+  GRANICACH dopuszczalnej NORMY strat — PRZYSŁUGUJE zwrot kwot
+  stanowiących WARTOŚĆ znaków podatkowych LUB prawo do nowych ZNAKÓW — tylko
+  podmiotom z ust. 1 (skład podatkowy, właściciel wyrobów z art. 13 ust. 3,
+  podmiot z art. 116 ust. 1 pkt 7, producent poza składem z art. 47 ust. 1
+  pkt 1, 2, 4, 5) i pod WARUNKIEM przedstawienia protokołu strat oraz zwrotu
+  lub zniszczenia znaków (ust. 3)
 
 ⭐ POWIĄZANIE Z KKS: BRAK oznaczenia znakami AKCYZY lub UŻYCIE znaków
   PODROBIONYCH/nieprawidłowych to NAJCZĘSTSZY samodzielny zarzut W
@@ -156,8 +182,8 @@ ZASADA OGÓLNA: różne KATEGORIE podmiotów PROWADZĄ różne, WYSPECJALIZOWANE
   odrębnych OBOWIĄZKÓW ewidencyjnych:
   □ art. 138a — PODMIOT prowadzący skład PODATKOWY prowadzi
     ewidencję WYROBÓW akcyzowych; OPERATOR logistyczny PROWADZĄCY
-    skład podatkowy DODATKOWO prowadzi EWIDENCJĘ wyrobów NALEŻĄCYCH
-    do innych PODMIOTÓW
+    skład podatkowy DODATKOWO prowadzi EWIDENCJĘ wyrobów NIEBĘDĄCYCH
+    wyrobami akcyzowymi (ust. 2)
   □ art. 138e — EWIDENCJA dokumentów HANDLOWYCH towarzyszących
     PRZEMIESZCZANIU wyrobów (INNYCH niż z załącznika NR 2, objętych
     stawką INNĄ niż zerowa) — PROWADZONA przez podmiot ZE składu
@@ -193,8 +219,9 @@ mimo iż TO ODRĘBNY od KKS, ADMINISTRACYJNY mechanizm SANKCYJNY
 sądu karnego).
 
 PRZYKŁADOWA KONSTRUKCJA (art. 138u) — kara ZA naruszenia PROCEDURALNE
-  związane z SYSTEMEM (EMCS): W przypadku GDY podmiot ODBIERAJĄCY,
-  będący UŻYTKOWNIKIEM Systemu, NIE SPORZĄDZI projektu RAPORTU
+  związane z SYSTEMEM (EMCS): W przypadku GDY podmiot ODBIERAJĄCY
+  z art. 2 ust. 1 pkt 32 lit. b (wyroby zwolnione ze względu na przeznaczenie
+  albo z zerową stawką, poza procedurą zawieszenia), będący UŻYTKOWNIKIEM Systemu, NIE SPORZĄDZI projektu RAPORTU
   odbioru ALBO nie PRZEDSTAWI naczelnikowi DOKUMENTU zastępującego
   raport ODBIORU w terminie Z art. 46i ust. 2 — NAKŁADA się KARĘ
   pieniężną w WYSOKOŚCI 5000 zł.
@@ -203,7 +230,9 @@ MECHANIZM ŁAGODZĄCY: naczelnik ODSTĘPUJE od NAŁOŻENIA kary I
   POPRZESTAJE na pouczeniu, JEŻELI waga NARUSZENIA jest ZNIKOMA A
   podmiot ZAPRZESTAŁ naruszania PRAWA — ⭐ analogiczny MECHANIZM do
   "znikomej SZKODLIWOŚCI" znanej Z prawa karnego/wykroczeń, ale W
-  RAMACH postępowania ADMINISTRACYJNEGO
+  RAMACH postępowania ADMINISTRACYJNEGO; niezależnie od tego naczelnik MOŻE,
+  także na WNIOSEK, odstąpić od kary ze względu na WAŻNY INTERES podmiotu
+  lub interes PUBLICZNY (art. 138u ust. 2)
 
 TRYB: kara NAKŁADANA W drodze DECYZJI przez WŁAŚCIWEGO naczelnika US
   (LUB naczelnika urzędu CELNO-SKARBOWEGO, w ZALEŻNOŚCI od PODSTAWY —

@@ -58,7 +58,8 @@ od pozwanego konsumenta **nie więcej niż 750 zł** (art. 19 ust. 4 KSCU).*
 ## KALKULACJA OPŁATY
 
 ```
-WPS (wartość przedmiotu sporu) = kwota z nakazu
+WPS (wartość przedmiotu sporu) = należność główna z nakazu, bez odsetek i kosztów
+  żądanych obok niej (art. 20 KPC); przy zaskarżeniu części — wartość tej części (art. 126¹ § 2 KPC)
 Opłata od pozwu wg art. 13 ust. 1 i 2 KSCU:
   do 500 zł    →  30 zł
   do 1 500 zł  → 100 zł
@@ -67,9 +68,9 @@ Opłata od pozwu wg art. 13 ust. 1 i 2 KSCU:
   do 10 000 zł → 500 zł
   do 15 000 zł → 750 zł
   do 20 000 zł → 1 000 zł
-  > 20 000 zł  → 5% WPS, max 100 000 zł (⚠️ POPRAWKA 2026-07-27: było błędnie "200 000 zł", obniżone reformą z 25.07.2025)
+  > 20 000 zł  → 5% WPS, max 100 000 zł (⚠️ POPRAWKA 2026-07-27: było błędnie "200 000 zł", obniżone ustawą z 25.07.2025, od 23.09.2025)
 
-Opłata od zarzutów = 3/4 × opłata podstawowa
+Opłata od zarzutów = 3/4 × opłata podstawowa; konsument — nie więcej niż 750 zł (art. 19 ust. 4 KSCU)
 Weryfikuj w aktualnej wersji KSCU na ELI (RZĄD 1).
 ```
 
@@ -113,7 +114,7 @@ brak wymaganych dokumentów z art. 485 KPC, niewłaściwość sądu]
 
 [ZARZUTY MERYTORYCZNE]
 [Opis: dlaczego roszczenie nie jest zasadne — spełnienie zobowiązania,
-potrącenie (art. 498 KC), nieważność dokumentu, przedawnienie,
+potrącenie (art. 498 KC, tylko w granicach art. 203¹ KPC), nieważność dokumentu, przedawnienie,
 brak podstawy prawnej, zapłata częściowa, etc.]
 
 [OCENA PRAWNA]
@@ -143,8 +144,10 @@ Załączniki:
   powód może zająć majątek na zabezpieczenie. Egzekucja przed prawomocnością jest możliwa
   tylko z nakazu z weksla lub czeku (art. 492 § 3 KPC).
 - W zarzutach od weksla → wskaż zarzuty wekslowe (wypełnienie niezgodne z porozumieniem,
-  zarzut ze stosunku podstawowego — art. 10 prawa wekslowego).
-- Zarzuty muszą być **kompletne** — zarzuty zgłaszane przed wdaniem się w spór przepadają (art. 480³ § 2 KPC), a fakty i dowody podaje się w zarzutach (art. 493 § 2 KPC).
+  zarzut ze stosunku podstawowego — art. 10 i 17 prawa wekslowego; wobec dalszego posiadacza
+  weksla tylko wtedy, gdy nabył go świadomie na szkodę dłużnika, a przy wekslu in blanco
+  uzupełnionym niezgodnie z porozumieniem — w złej wierze lub z rażącym niedbalstwem).
+- Zarzuty muszą być **kompletne** — zarzuty, które trzeba zgłosić przed wdaniem się w spór, przepadają, jeśli nie podniesiesz ich w tym piśmie; wskaż też, czy zaskarżasz nakaz w całości czy w części (art. 480³ § 2 KPC), a fakty i dowody podaje się w zarzutach (art. 493 § 2 KPC).
 
 ---
 
@@ -154,4 +157,5 @@ Eskaluj gdy:
 - konieczna analiza prawa wekslowego lub czekowego w zakresie wykraczającym poza
   proste zarzuty ze stosunku podstawowego,
 - potrzeba wielu orzeczeń SN lub analiza linii orzeczniczej,
-- sprawa ma wątek wzajemny.
+- pozwany ma własne roszczenie wobec powoda: w postępowaniu po zarzutach powództwo wzajemne jest
+  niedopuszczalne (art. 493 § 3 pkt 2 KPC) — zostaje potrącenie albo odrębny pozew.

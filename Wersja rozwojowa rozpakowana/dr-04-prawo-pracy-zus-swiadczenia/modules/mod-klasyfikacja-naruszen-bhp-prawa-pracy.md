@@ -14,7 +14,7 @@ WŁASNEGO, szczegółowego mechanizmu klasyfikacji)
 > źródłach). Naruszenia opisane w tym module NIE korzystają z trybu/
 > ochrony tej ustawy (chyba że pracodawca fakultatywnie objął je
 > WŁASNĄ procedurą wewnętrzną) — ochrona przed odwetem istnieje na
-> ODRĘBNEJ podstawie (nowelizacja KP z 21.11.2008 r.).
+> ODRĘBNEJ podstawie (art. 18³ᵉ KP).
 
 ## Akt prawny
 Zweryfikowano 2026-07-27 (ZASADA 14): Rząd 1 — pip.gov.pl (kilka
@@ -64,7 +64,7 @@ Rozgraniczenie od TYPU 1: brak bezpośredniego związku przyczynowego
 ### TYP 3 — Wypadek przy pracy JUŻ ZAISTNIAŁY (skutek nastąpił)
 ```
 Charakter: zdarzenie, nie samo "naruszenie" w sensie przygotowawczym
-Obowiązek PRACODAWCY: zawiadomić właściwe organy o wypadku ŚMIERTELNYM, CIĘŻKIM
+Obowiązek PRACODAWCY: niezwłocznie zawiadomić okręgowego inspektora pracy I prokuratora o wypadku ŚMIERTELNYM, CIĘŻKIM
   lub ZBIOROWYM (art. 234 §2 KP) — NIEZAWIADOMIENIE to OSOBNE
   przestępstwo (art. 221 KK)
 Adresat (dla pracownika/świadka zgłaszającego, jeśli pracodawca tego
@@ -85,7 +85,8 @@ Adresat (dla pracownika/świadka zgłaszającego, jeśli pracodawca tego
 Charakter: może być WYŁĄCZNIE cywilne (zwykłe opóźnienie) LUB
   przestępstwo, jeśli ZŁOŚLIWE LUB UPORCZYWE (art. 218 § 1a KK)
 Adresat:
-  (a) PIP — skarga pracownicza, kontrola, może nałożyć mandat/
+  (a) PIP — skarga pracownicza, kontrola, może NAKAZAĆ wypłatę należnego
+      wynagrodzenia (art. 11 ust. 1 pkt 7 ustawy o PIP), nałożyć mandat/
       wystąpić z wnioskiem o ukaranie za wykroczenie (art. 282 KP; grzywny z art. 281–283 KP
       wynoszą 2000–60 000 zł)
   (b) Sąd pracy — ROSZCZENIE CYWILNE o zapłatę zaległego
@@ -103,8 +104,8 @@ Charakter: cywilnoprawne (roszczenie odszkodowawcze) + administracyjne
   (kontrola PIP); może też wyczerpać znamiona art. 218 § 1a KK (uporczywe naruszanie praw
   pracownika) albo art. 207 KK (znęcanie się nad osobą w stosunku zależności)
 Adresat:
-  (a) PIP — kontrola, może stwierdzić naruszenie w decyzji
-      pokontrolnej (BEZ własnego trybu odszkodowawczego — PIP nie
+  (a) PIP — kontrola, może stwierdzić naruszenie w wystąpieniu lub
+      poleceniu (art. 11 ust. 1 pkt 8 ustawy o PIP), nie w decyzji (BEZ własnego trybu odszkodowawczego — PIP nie
       zasądza odszkodowania)
   (b) Sąd pracy — WYŁĄCZNA droga dochodzenia ODSZKODOWANIA/
       ZADOŚĆUCZYNIENIA (art. 94³ KP dla mobbingu, art. 18³ᵈ KP dla
@@ -123,7 +124,9 @@ Charakter: wielowymiarowe — administracyjne (PIP), ubezpieczeniowe
   (ZUS), podatkowe (KAS)
 Adresat — WSZYSTKIE TRZY RÓWNOLEGLE, każdy dla swojego aspektu:
   (a) PIP — legalność zatrudnienia, warunki pracy faktycznie
-      wykonywanej mimo braku formalnej umowy
+      wykonywanej mimo braku formalnej umowy; od 8.07.2026 okręgowy inspektor pracy, po niewykonaniu
+      polecenia, stwierdza decyzją istnienie stosunku pracy (art. 11 ust. 1 pkt 7a ustawy o PIP);
+      umowa cywilnoprawna w warunkach etatu to wykroczenie (art. 281 § 1 pkt 1 KP)
   (b) ZUS — zaległe składki, brak zgłoszenia do ubezpieczeń
   (c) KAS — aspekt podatkowy (niezgłoszony przychód, unikanie PIT/
       składek zdrowotnych)
@@ -141,8 +144,9 @@ Wskaźniki: zatrzymanie dokumentów tożsamości, izolacja, długi za
 Adresat: ESKALACJA NATYCHMIASTOWA do Policji/Prokuratury/Straży
   Granicznej — zob. `prawo-polskie-v2/krajowe/shared/ZAWIADOMIENIA-KRZYZOWE.md` sekcja "HANDEL
   LUDŹMI" dla pełnej procedury, numerów kontaktowych i podstawy
-  prawnej (art. 189a KK, art. 240 KK — wzmocniony obowiązek
-  zawiadomienia). PIP NIE jest tu adresatem docelowym, tylko
+  prawnej (art. 189a KK, art. 304 KPK; art. 189a NIE jest w katalogu
+  art. 240 § 1 KK — samo niezawiadomienie nie jest przestępstwem, chyba
+  że czyn wypełnia też znamiona z katalogu, np. art. 189 KK). PIP NIE jest tu adresatem docelowym, tylko
   POŚREDNIM ogniwem zawiadamiającym (art. 304 §2 KPK), jeśli sama
   natrafi na te wskaźniki w toku zwykłej kontroli warunków pracy.
 ```
@@ -171,7 +175,7 @@ Adresat: jeśli naruszenie ma ZNAMIONA KORUPCJI (np. żądanie łapówki
 | Mobbing/dyskryminacja | Cywilne (odszkodowanie) | Sąd pracy | PIP (kontrola, bez odszkodowania) |
 | Praca "na czarno" | Wielowymiarowe | PIP + ZUS + KAS równolegle | — |
 | Wskaźniki handlu ludźmi/pracy przymusowej | Zbrodnia | Policja/Prokuratura/SG | KCIK (wsparcie ofiary) |
-| Korupcja w zatrudnieniu (administracja) | Przestępstwo, W KATALOGU sygnalisty | CBA/Policja | Tryb sygnalisty dostępny (korupcja = pkt 16) |
+| Korupcja w zatrudnieniu (administracja) | Przestępstwo, W KATALOGU sygnalisty | CBA/Policja | Tryb sygnalisty dostępny (korupcja: art. 3 ust. 1 pkt 1 ustawy) |
 
 ---
 

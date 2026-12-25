@@ -21,7 +21,8 @@ Stosowanie: instytucje UE + państwa członkowskie przy wykonywaniu prawa UE
 I. Godność (art. 1–5): godność, życie, integralność, zakaz tortur, zakaz niewolnictwa
 II. Wolności (art. 6–19): wolność, prywatność, ochrona danych, wolność wypowiedzi
 III. Równość (art. 20–26)
-IV. Solidarność (art. 27–38): prawa pracownicze, ochrona socjalna
+IV. Solidarność (art. 27–38): prawa pracownicze, ochrona socjalna; postanowienia zawierające ZASADY
+    (nie prawa) powołasz w sądzie tylko do wykładni i kontroli legalności aktów je wykonujących (art. 52 ust. 5)
 V. Prawa obywatelskie (art. 39–46)
 VI. Wymiar sprawiedliwości (art. 47–50): prawo do sądu, domniemanie niewinności, ne bis in idem
 VII. Postanowienia ogólne (art. 51–54): zakres stosowania, nadużycie praw
@@ -30,8 +31,10 @@ VII. Postanowienia ogólne (art. 51–54): zakres stosowania, nadużycie praw
 ```
 Art. 47:   Prawo do skutecznego środka prawnego — bezpośrednia skuteczność
 Art. 50:   Zakaz podwójnego karania (ne bis in idem) — orzecznictwo TSUE
-Art. 7 i 8: Prywatność i ochrona danych — podstawa dla RODO
-Zakres:    KPP stosuje się WYŁĄCZNIE gdy państwo wdraża prawo UE
+Art. 7 i 8: Prywatność i ochrona danych — podstawa dla RODO; NIE są absolutne: ograniczenie dopuszczalne,
+           gdy jest przewidziane ustawą, szanuje istotę prawa i jest proporcjonalne (art. 52 ust. 1)
+Zakres:    instytucje i organy UE — zawsze; państwa członkowskie wyłącznie, gdy STOSUJĄ prawo Unii
+           (art. 51 ust. 1; nie tylko transpozycja dyrektywy)
 ```
 
 ## Weryfikacja online

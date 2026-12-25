@@ -2,7 +2,7 @@
 
 **Akt:** RozpMandSkarb (rozporządzenie RM o mandatach za wykroczenia skarbowe) — t.j. Dz.U. 2023 poz. 1331 (zm. po t.j.: 2026/1746 [OD 2026-12-26: 2026/1746] — § 5, 7, 8, 9, 11, 12 i wzór formularza; dawny formularz do 2028-12-31, § 2 zmiany).
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 122; 2026/846 od 2026-10-01 — art. 16b (uchylony), 80f, 133, 140; 2026/846 [OD 2026-12-26: 2026/846] — art. 137, 138, 140 § 1 zd. 1 (art. 35 pkt 2 ustawy 2026/846); przyszłe: 2026/1509 [OD 2029-07-01: 2026/1509] — art. 53 § 30c, uchylenie art. 80g; do czynów sprzed 2029-07-01 brzmienie dotychczasowe — art. 6 ustawy 2026/1509).
 **Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (zm. po t.j.: 2026/1592 [OD 2027-06-03: 2026/1592] — art. 43la § 1 pkt 1, § 6; wnioski złożone i nierozpoznane przed tą datą — przepisy dotychczasowe, art. 2 ustawy 2026/1592).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. — W-2/W-5; W-1: zagrożenia karą i terminy porównane z t.j. 2026-12-18).
@@ -49,18 +49,21 @@ Tabela kanoniczna: `prawo-polskie-v2/krajowe/shared/terminy.md`, sekcja KKS.
 | **rok** od popełnienia; **+2 lata** po wszczęciu postępowania | karalność **wykroczenia** skarbowego | art. 51 § 1–2 KKS |
 | **3 lata** od uprawomocnienia | niewykonanie kary za wykroczenie skarbowe | art. 51 § 3 KKS |
 | niezwłocznie, **najpóźniej w terminie wyznaczonym** przez finansowy organ postępowania przygotowawczego | zapłata należności przy **korekcie** (art. 16a); przy **czynnym żalu** (art. 16) — w terminie wyznaczonym przez uprawniony organ | art. 16 § 2, art. 16a § 2 KKS |
-| ⛔ do **wniesienia aktu oskarżenia** | wniosek o **dobrowolne poddanie się odpowiedzialności** (w postępowaniu finansowego organu) | art. 142 § 1 KKS |
-| ⛔ **nie przed upływem miesiąca** od złożenia; ponowny wniosek — niedopuszczalny | cofnięcie wniosku o dobrowolne poddanie się | art. 144 § 1–2 KKS |
+| ⛔ do **wniesienia aktu oskarżenia** | wniosek o **dobrowolne poddanie się odpowiedzialności** (w postępowaniu finansowego organu); **niedopuszczalne**, gdy przestępstwo skarbowe zagrożone jest ograniczeniem albo pozbawieniem wolności, przy warunkach z art. 37 § 1 lub art. 38 § 2 oraz przy niecofniętej interwencji | art. 142 § 1, art. 17 § 2 KKS |
+| ⛔ **nie przed upływem miesiąca** od złożenia ani po wniesieniu przez organ do sądu wniosku o zezwolenie; ponowny wniosek — niedopuszczalny | cofnięcie wniosku o dobrowolne poddanie się | art. 144 § 1–2 KKS |
 | ≥ **1/3** minimalnego wynagrodzenia (wykroczenie: ≥ **1/10**) | kwota tytułem grzywny przy wniosku o dobrowolne poddanie się | art. 143 § 1 pkt 2 KKS |
 | od **1/10** do **20-krotności** minimalnego wynagrodzenia; mandat ≤ **5-krotności**; wyrok nakazowy ≤ **10-krotności** | kara grzywny za wykroczenie skarbowe | art. 48 § 1–3 KKS |
 | ≤ **5-krotność** minimalnego wynagrodzenia | **ustawowy próg** — granica wykroczenia skarbowego | art. 53 § 3, § 6 KKS |
 | ≤ **200-krotność** / > **500-krotności** / > **1000-krotności** | **mała** / **duża** / **wielka** wartość (w czasie czynu) | art. 53 § 14–16 KKS |
 | **5 dni – 5 lat** | kara pozbawienia wolności, jeżeli kodeks nie stanowi inaczej | art. 27 § 1 KKS |
+| **7 dni** od przyjęcia mandatu | zapłata mandatu **kredytowanego**; wniosek o **uchylenie** prawomocnego mandatu (nie dotyczy wznowieniowych podstaw z art. 140 § 1b — w każdym czasie) | art. 138 § 5, art. 140 § 1 i 1b KKS |
 | ⏳ **14 dni** od doręczenia mandatu | **mandat karny zaoczny** — zapłata; prawomocność z chwilą zapłaty w terminie; wpłata po terminie — zabezpieczenie, jeżeli postępowanie wszczęto w 14 dni od wpłaty, inaczej zwrot | art. 138 § 1 pkt 3, § 4 pkt 3, § 5a–5b KKS **w brzmieniu od 26.12.2026** (`Dz.U. 2026 poz. 846`) |
 
 ⛔ **Kwoty „krotności" liczy się według minimalnego wynagrodzenia z CZASU CZYNU**
 (art. 53 § 3, § 14–16) — nie z dnia orzekania. Kotwica kwotowa: `prawo-polskie-v2/krajowe/shared/oplaty/04-wartosci-powtarzalne-kotwice.md`.
-⛔ **Art. 16 § 5:** czynny żal jest bezskuteczny po rozpoczęciu przeszukania, **czynności
+⛔ **Art. 16 § 5–6:** czynny żal jest bezskuteczny, gdy organ ścigania miał już **wyraźnie
+udokumentowaną wiadomość** o czynie (pkt 1), i nie chroni m.in. kierującego wykonaniem czynu
+ani polecającego go osobie zależnej (§ 6); bezskuteczny jest też po rozpoczęciu przeszukania, **czynności
 sprawdzającej** lub kontroli zmierzającej do ujawnienia czynu (chyba że nie dała podstaw do
 wszczęcia postępowania). **Art. 16a § 3:** korekta nie działa po wszczęciu postępowania
 przygotowawczego albo ujawnieniu czynu w jego toku.
@@ -104,7 +107,7 @@ Kodeks zawiera własne reguły procesowe i odpowiednio odsyła do KPK, jeżeli K
 - postępowanie nakazowe;
 - postępowanie w stosunku do nieobecnych.
 
-Art. 113 §1 ustanawia zasadę odpowiedniego stosowania KPK, jeżeli KKS nie stanowi inaczej. Dlatego każde zagadnienie proceduralne należy najpierw sprawdzić w KKS, a dopiero następnie uzupełnić KPK.
+Art. 113 §1 ustanawia zasadę odpowiedniego stosowania KPK, jeżeli KKS nie stanowi inaczej. Wyłączone są m.in. przepisy KPK o pokrzywdzonym i mediacji (§ 2 pkt 1), a w sprawach o wykroczenia skarbowe także o środkach zapobiegawczych (§ 3 pkt 1). Dlatego każde zagadnienie proceduralne należy najpierw sprawdzić w KKS, a dopiero następnie uzupełnić KPK.
 
 ### Tytuł III — Postępowanie wykonawcze
 

@@ -152,7 +152,7 @@ odsyła); opłaty **rejestrowe w KRS** poza art. 95 KSCU; pełny załącznik do
 ustawy o opłacie skarbowej (setki pozycji — sekcja 6c podaje wyłącznie trzy
 najczęstsze) oraz katalog zwolnień z art. 7 tej ustawy; rozporządzenia
 o **wydatkach w postępowaniu karnym** i należnościach biegłych, świadków
-i tłumaczy; opłaty w postępowaniu **upadłościowym i restrukturyzacyjnym**;
+i tłumaczy; opłaty w postępowaniu **upadłościowym i restrukturyzacyjnym** (też w KSCU: art. 74 — 1000 zł, art. 76 — 100 zł);
 opłaty **administracyjne** inne niż skarbowa; koszty w **postępowaniu
 sądowoadministracyjnym** poza wpisem (prawo pomocy — art. 243–262 PPSA, odrębny
 reżim). Każda z nich ma własny akt ustanawiający — ta sama reguła kolejności,

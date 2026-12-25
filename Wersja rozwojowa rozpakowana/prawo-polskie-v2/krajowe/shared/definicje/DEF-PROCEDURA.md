@@ -32,17 +32,22 @@ TRZY FUNDAMENTALNIE RÓŻNE INSTYTUCJE — najczęstszy błąd prawnika:
   → Upływ = roszczenie staje się NIEZUPEŁNYM (naturalnym)
   → Dłużnik MOŻE uchylić się od zaspokojenia (zarzut przedawnienia)
   → ALE: roszczenie NIE wygasa — bez zarzutu dłużnik nadal zobowiązany
-  → Sąd nie bierze pod uwagę z URZĘDU (w sprawach między przedsiębiorcami)
+  → Sąd nie bierze pod uwagę z URZĘDU — z WYJĄTKIEM roszczeń przeciwko KONSUMENTOWI: po upływie
+    terminu nie można domagać się ich zaspokojenia (art. 117 § 2¹ KC); sąd wyjątkowo może
+    nie uwzględnić upływu terminu ze względów słuszności (art. 117¹ KC)
   → Można go zawiesić, przerwać (art. 121–124 KC)
-  → Terminy: ogólny 6 lat; świadczenia okresowe/DG → 3 lata (art. 118 KC)
+  → Terminy: ogólny 6 lat; świadczenia okresowe/DG → 3 lata; koniec na ostatni dzień roku
+    kalendarzowego, chyba że termin jest krótszy niż 2 lata (art. 118 KC)
   → Bieg: od wymagalności roszczenia
 
   TERMIN ZAWITY (prekluzyjny):
   → Upływ = prawo/uprawnienie WYGASA z mocy prawa
   → Sąd bierze pod uwagę z URZĘDU (bez zarzutu strony!)
   → NIE można go zawiesić ani przerwać (wyjątki: wyraźne w ustawie)
-  → Nie podlega przywróceniu na zasadach ogólnych KPC
-  → Przykłady zawite w KC: art. 568 §1 (rękojmia — 2 lata)
+  → Terminy zawite prawa MATERIALNEGO nie podlegają przywróceniu na zasadach ogólnych KPC;
+    terminy PROCESOWE podlegają: KPA art. 58 (7 dni od ustania przyczyny), KPK art. 126 § 1 (7 dni),
+    KPC art. 168–169 (tydzień)
+  → Przykłady zawite w KC: art. 568 § 1 (rękojmia — 2 lata, nieruchomości 5 lat)
   → Przykłady w KPA: art. 129 § 2 KPA — odwołanie (14 dni); art. 141 § 2 — zażalenie (7 dni)
     ⛔ KOREKTA 2026-09-16m: poprzednio „art. 128 KPA — odwołanie" (art. 128 dotyczy treści
     odwołania) i „art. 33 UPEA — zarzuty 7 dni" (taki termin nie istnieje — terminy

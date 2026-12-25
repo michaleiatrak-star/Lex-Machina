@@ -23,6 +23,7 @@
 ## Temperatura — zmiana 2026/927 [OD 2027-01-11: 2026/927]
 | Przepis | Funkcja |
 |---|---|
+| § 30 | dolna granica temperatury: w pomieszczeniach pracy nie mniej niż 14 °C (chyba że względy technologiczne na to nie pozwalają); lekka praca fizyczna i biura nie mniej niż 18 °C |
 | § 30a ust. 1–2 [OD 2027-01-11: 2026/927] | górna granica temperatury: w pomieszczeniach pracy 35 °C; na otwartej przestrzeni przy pracy z wydatkiem energetycznym powyżej progów z ust. 1 — 32 °C (oba: chyba że względy technologiczne na to nie pozwalają); prac nie wykonuje się, gdy temperatura z uwagi na warunki atmosferyczne przekracza próg |
 | § 30a ust. 3–4 [OD 2027-01-11: 2026/927] | obowiązki pracodawcy powyżej 28 °C w pomieszczeniu (25 °C przy wysiłku powyżej progów) — rozwiązania techniczne lub organizacyjne; na otwartej przestrzeni powyżej 25 °C — rozwiązania organizacyjne |
 | § 30a ust. 5–7 [OD 2027-01-11: 2026/927] | rozwiązania organizacyjne po konsultacji w komisji bhp (art. 237¹² KP), a bez komisji — w trybie art. 237¹¹ᵃ KP i po opinii lekarza profilaktyka; informacja dla pracowników |
@@ -33,6 +34,7 @@ Do 2027-01-10 § 30a nie obowiązuje (dotychczasowe brzmienie rozporządzenia ni
 ## Monitory ekranowe (t.j. 2025/58; wdraża dyr. 90/270/EWG)
 | Przepis | Funkcja |
 |---|---|
+| § 2 pkt 4 | rozporządzenie chroni osobę używającą monitora co najmniej przez połowę dobowego wymiaru czasu pracy (także praktykanta i stażystę) |
 | § 7 pkt 1 | przemienne łączenie pracy przy monitorze z innymi pracami, bez przekraczania godziny nieprzerwanej pracy |
 | § 7 pkt 2 | lub co najmniej 5-minutowa przerwa wliczana do czasu pracy po każdej godzinie |
 | § 8 ust. 1 | profilaktyczna opieka zdrowotna |

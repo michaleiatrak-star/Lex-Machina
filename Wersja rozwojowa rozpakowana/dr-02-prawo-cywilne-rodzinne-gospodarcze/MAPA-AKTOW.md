@@ -31,6 +31,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | KPC — nieproces, część ogólna | `mod-KPC-nieproces-czesc-ogolna` | ✅ aktywny |
 | KPC — uzupełnienie pokrycia | `mod-KPC-uzupelnienie-pokrycia-2026` | 🟡 B+ |
 | Pełnomocnicy / aplikanci / skład sądu | `mod-liczba-pelnomocnikow-strona-samodzielna.md` + `mod-sklad-sadu-liczba-sedziow.md` | ✅ aktywny; fresh gate |
+| Dobra osobiste (art. 23, 24, 43, 445, 446², 448 KC) — roszczenia, przedawnienie, właściwość, opłata | `mod-KC-dobra-osobiste` | 🟢 B; fresh gate |
 
 ### Rodzina i piecza
 
@@ -103,6 +104,8 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Transakcje handlowe / opóźnienia | Dz.U. 2023 poz. 1790 t.j. ze zm. | `mod-transakcje-handlowe-opoznienia` | 🟢 B+/COV |
 | Cudzoziemcy — routing gospodarczy/cywilny | Dz.U. 2025 poz. 1079 t.j. ze zm. | `mod-ustawa-cudzoziemcy` | 🔗 routing DR-05 |
 | Ustawa frankowa 2026 — procedura | Dz.U. 2026 poz. 985 | `mod-ustawa-frankowa-2026-procedura.md` | ✅ aktywny; fresh gate |
+| Kredyt hipoteczny (konsument, pośrednicy kredytu hipotecznego) | Dz.U. 2025 poz. 720 t.j. (zm. 2026/1206 [OD 2027-01-11: 2026/1206]) ✅ [VER] ELI 2026-12-24 | `mod-ustawa-kredyt-hipoteczny` | 🟢 B; fresh gate |
+| Kształtowanie ustroju rolnego (obrót nieruchomościami rolnymi, KOWR) | Dz.U. 2026 poz. 941 t.j. ✅ [VER] ELI 2026-12-24 | `mod-ustawa-ksztaltowanie-ustroju-rolnego` | 🟢 B; fresh gate |
 
 ### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
 
@@ -111,7 +114,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Anty-SLAPP — ochrona uczestników debaty publicznej w postępowaniu cywilnym | Dz.U. 2026 poz. 830 (akt pierwotny, w życie 8.07.2026) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-anty-SLAPP-debata-publiczna` | 🟢 B; fresh gate |
 | Ogólne bezpieczeństwo produktów (GPSR) — nadzór, kontrola IH, kary | Dz.U. 2025 poz. 1826 (akt pierwotny, w życie 3.01.2026; uchyliła ustawę z 2003 r.) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-ogolne-bezpieczenstwo-produktow` | 🟢 B; fresh gate |
 | Renta z UFG po wyczerpaniu sumy gwarancyjnej (umowy OC sprzed 2006 r.) | Dz.U. 2019 poz. 1631 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-renta-UFG-wyczerpanie-sumy-gwarancyjnej` | 🟢 FULL |
-| Zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa (1990) — historyczna | Dz.U. 1990 poz. 255 (akt pierwotny; termin z art. 2 upłynął 23.07.1991) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990` | 🟡 historyczna; brak nowych roszczeń |
+| Zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa (1990) — historyczna | Dz.U. 1990 poz. 255 (akt pierwotny; zm. 1991/331, 1993/67 i 1993/647 — termin z art. 2 ust. 1 skreślony od 1.01.1994, powództwo bez terminu) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990` | 🟡 rzadko stosowana |
 | Podmioty obsługujące kredyty i nabywcy kredytów (NPL) | Dz.U. 2025 poz. 146 (akt pierwotny, w życie 19.02.2025) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-podmioty-obslugujace-kredyty-nabywcy` | 🟢 B; fresh gate |
 | OIPE / PEPP — ogólnoeuropejski indywidualny produkt emerytalny | Dz.U. 2023 poz. 1843 (akt pierwotny); zm. 2026/1206 [OD 2027-01-11: 2026/1206] (art. 39 — art. 9) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-OIPE-PEPP` | 🟢 B; fresh gate |
 | Ustawa o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej | Dz.U. 2026 poz. 823 t.j. (zm. po t.j.: 2026/1098 [OD 2027-01-01], 2026/1206 [OD 2027-01-11]) ✅ [VER] ELI 2026-12-19 | `mod-ustawa-reklamacje-rynek-finansowy-rzecznik-finansowy` | ✅ aktywny; kwalifikatory |
@@ -152,7 +155,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-24 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-24 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-25 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-25 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -165,8 +168,10 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2016/462 | — | — | 2 |
 | DU/2016/2260 | — (+3 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2018/650 | — | — | 1 |
+| DU/2018/1914 | — | — | 1 |
 | DU/2018/2017 | DU/2026/1073 (od 2027-05-11), DU/2025/1792 (od 2027-06-17) | — | 2 |
 | DU/2019/1631 | — | — | 1 |
+| DU/2019/1781 | DU/2026/252 (od 2026-04-03), DU/2026/548 (od 2026-07-23), DU/2026/1003 (od 2026-10-28) | — | 1 |
 | DU/2019/2310 | DU/2021/433 (od 2021-03-13), DU/2021/2065 (od 2021-12-02), DU/2022/2372 (od 2022-12-06), DU/2026/133 (od 2026-02-19) | — | 1 |
 | DU/2020/2261 | DU/2026/316 (od 2026-03-27), DU/2026/346 (od 2028-09-30) | — | 1 |
 | DU/2021/1073 | — | — | 1 |
@@ -186,14 +191,19 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2024/377 | — | — | 1 |
 | DU/2024/499 | DU/2025/1172 (od 2026-03-01), DU/2026/370 (od 2026-04-03), DU/2026/731 (od 2026-06-18), DU/2026/846 (od 2026-10-01) | — | 1 |
 | DU/2024/1111 | DU/2026/875 (od 2027-01-01), DU/2026/1206 (od 2027-01-11) | — | 1 |
+| DU/2024/1199 | — | — | 1 |
+| DU/2024/1262 | DU/2026/912 (od 2026-07-31) | — | 1 |
+| DU/2024/1385 | DU/2026/635 (od 2026-05-27), DU/2026/1206 (od 2027-01-11) | — | 1 |
+| DU/2024/1464 | — | — | 1 |
 | DU/2024/1564 | DU/2025/1172 (od 2026-03-01), DU/2026/370 (od 2026-04-03), DU/2026/846 (od 2026-10-01), DU/2026/1290 (od 2026-10-17) | — | 1 |
 | DU/2025/146 | — | — | 1 |
 | DU/2025/592 | DU/2026/644 (od 2026-05-29), DU/2026/1034 (od 2026-08-18), DU/2026/1206 (od 2027-01-11), DU/2026/1074 (od 2027-02-11), DU/2026/176 (od 2027-02-18) | — | 1 |
 | DU/2025/595 | DU/2026/1040 (od 2027-01-01), DU/2026/1206 (od 2027-01-11), DU/2026/176 (od 2027-02-18) | — | 1 |
 | DU/2025/621 | akt bazowy — t.j. DU/2026/1603 | — | 1 |
+| DU/2025/720 | DU/2026/1206 (od 2027-01-11) | — | 1 |
 | DU/2025/1079 | DU/2025/1794 (od 2026-01-01), DU/2026/203 (od 2026-03-05), DU/2026/1646 (od 2026-12-23) | — | 1 |
-| DU/2025/1228 | DU/2026/473 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/346 (od 2028-09-30) | — | 3 |
-| DU/2025/1362 | DU/2026/1206 (od 2027-01-11) | — | 3 |
+| DU/2025/1228 | DU/2026/473 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/346 (od 2028-09-30) | — | 4 |
+| DU/2025/1362 | DU/2026/1206 (od 2027-01-11) | — | 4 |
 | DU/2025/1584 | DU/2025/1792 (od 2027-06-17) | — | 1 |
 | DU/2025/1714 | DU/2026/1296 (od 2026-11-06) | — | 2 |
 | DU/2025/1826 | — | — | 1 |
@@ -202,21 +212,23 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/113 | — | — | 1 |
 | DU/2026/232 | — | — | 1 |
 | DU/2026/236 | — | — | 13 |
+| DU/2026/384 | DU/2026/1206 (od 2027-01-11), DU/2026/1656 (od 2027-01-12), DU/2026/1733 (od 2027-06-19) | — | 1 |
 | DU/2026/393 | — | — | 1 |
 | DU/2026/399 | DU/2026/912 (od 2026-07-31), DU/2026/875 (od 2027-01-01), DU/2026/1542 (od 2027-01-01) | — | 1 |
-| DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | — | 24 |
+| DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | — | 25 |
 | DU/2026/490 | DU/2026/421 (od 2026-04-14), DU/2026/638 (od 2026-05-28), DU/2026/760 (od 2026-06-12), DU/2026/882 (od 2026-07-16), DU/2026/901 (od 2026-07-21), DU/2026/1600 (od 2026-12-18), DU/2026/1657 (od 2027-03-01) | — | 2 |
 | DU/2026/521 | — | — | 1 |
 | DU/2026/533 | DU/2026/1206 (od 2027-01-11), DU/2026/1605 (od 2028-01-01) | — | 16 |
 | DU/2026/558 | — | — | 1 |
 | DU/2026/783 | — | — | 2 |
-| DU/2026/795 | — | — | 30 |
+| DU/2026/795 | — | — | 32 |
 | DU/2026/823 | DU/2026/1098 (od 2027-01-01), DU/2026/1206 (od 2027-01-11) | — | 1 |
 | DU/2026/830 | — | — | 1 |
 | DU/2026/880 | DU/2026/1077 (od 2026-11-11) | — | 2 |
 | DU/2026/881 | — | — | 1 |
 | DU/2026/889 | — | — | 1 |
 | DU/2026/913 | DU/2026/1206 (od 2027-01-11) | — | 16 |
+| DU/2026/941 | — | — | 1 |
 | DU/2026/980 | — | — | 1 |
 | DU/2026/985 | — | — | 1 |
 | DU/2026/1066 | — | — | 1 |

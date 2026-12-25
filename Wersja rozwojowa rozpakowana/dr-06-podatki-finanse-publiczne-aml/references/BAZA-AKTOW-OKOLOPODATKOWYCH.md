@@ -62,19 +62,19 @@ z shared w 3.19; priorytety kontroli — `prawo-polskie-v2/krajowe/shared/ISAP-M
 
 | Akt | Oznaczenie w MAPA-AKTOW / ROUTING-MAP | ✅ Wynik weryfikacji (2026-08-11) | Status |
 |---|---|---|---|
-| Ustawa o VAT | Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263) t.j. | ✅ ZGODNE (obwieszczenie 21.05.2025) — ⚠️ brakowało odnotowania nowelizacji po t.j.: Dz.U. 2025 poz. 1811 (7.11.2025), Dz.U. 2026 poz. 507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować; zawarte w t.j. 2026/1263), **Dz.U. 2026 poz. 846 (⛔ w życie 1.10.2026 — do tej daty NIE stosować)** (29.05.2026, zmiana Ordynacji podatkowej i "niektórych innych ustaw" — obejmuje też VAT) | ✅ t.j. aktualny / dodano nowelizacje |
-| Ustawa o PIT | Dz.U. 2026 poz. 592 t.j. | ✅ ZGODNE (obwieszczenie 17.04.2026) — ⚠️ brakowało: Dz.U. 2026 poz. 779 (15.06.2026, ustawa zmieniająca jednocześnie PIT/CIT/ryczałt), **Dz.U. 2026 poz. 846 (⛔ w życie 1.10.2026 — do tej daty NIE stosować)** | ✅ t.j. aktualny / dodano nowelizacje |
-| Ustawa o CIT | Dz.U. 2026 poz. 554 t.j. | ✅ ZGODNE (obwieszczenie 27.03.2026) — ⚠️ brakowało: Dz.U. 2026 poz. 779, **Dz.U. 2026 poz. 846 (⛔ w życie 1.10.2026 — do tej daty NIE stosować)** | ✅ t.j. aktualny / dodano nowelizacje |
-| Ordynacja podatkowa | Dz.U. 2026 poz. 622 t.j. | ✅ ZGODNE (obwieszczenie 22.04.2026, publ. 11.05.2026) — ⚠️ brakowało: **Dz.U. 2026 poz. 846 (⛔ w życie 1.10.2026 — do tej daty NIE stosować)** (29.05.2026 — ustawa MACIERZYSTA tej nowelizacji, zmienia OP i "niektóre inne ustawy" — stąd pojawia się we wszystkich powyższych wierszach) | ✅ t.j. aktualny / dodano nowelizację |
+| Ustawa o VAT | Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263) t.j. | ✅ ZGODNE (obwieszczenie 21.05.2025) — ⚠️ brakowało odnotowania nowelizacji po t.j.: Dz.U. 2025 poz. 1811 (7.11.2025), Dz.U. 2026 poz. 507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować; zawarte w t.j. 2026/1263), **Dz.U. 2026 poz. 846 (w życie od 1.10.2026, wyjątki: art. 35)** (29.05.2026, zmiana Ordynacji podatkowej i "niektórych innych ustaw" — obejmuje też VAT) | ✅ t.j. aktualny / dodano nowelizacje |
+| Ustawa o PIT | Dz.U. 2026 poz. 592 t.j. | ✅ ZGODNE (obwieszczenie 17.04.2026) — ⚠️ brakowało: Dz.U. 2026 poz. 779 (15.06.2026, ustawa zmieniająca jednocześnie PIT/CIT/ryczałt), **Dz.U. 2026 poz. 846 (w życie od 1.10.2026, wyjątki: art. 35)** | ✅ t.j. aktualny / dodano nowelizacje |
+| Ustawa o CIT | Dz.U. 2026 poz. 554 t.j. | ✅ ZGODNE (obwieszczenie 27.03.2026) — ⚠️ brakowało: Dz.U. 2026 poz. 779, **Dz.U. 2026 poz. 846 (w życie od 1.10.2026, wyjątki: art. 35)** | ✅ t.j. aktualny / dodano nowelizacje |
+| Ordynacja podatkowa | Dz.U. 2026 poz. 622 t.j. | ✅ ZGODNE (obwieszczenie 22.04.2026, publ. 11.05.2026) — ⚠️ brakowało: **Dz.U. 2026 poz. 846 (w życie od 1.10.2026, wyjątki: art. 35)** (29.05.2026 — ustawa MACIERZYSTA tej nowelizacji, zmienia OP i "niektóre inne ustawy" — stąd pojawia się we wszystkich powyższych wierszach) | ✅ t.j. aktualny / dodano nowelizację |
 | Ustawa o KAS | Dz.U. 2026 poz. 1492 t.j. | ✅ ZGODNE (obwieszczenie 22.10.2026, ELI 2026-11-14; zastępuje 2025/1131, obejmuje zmiany 2026/415, 483, 846, 1281) | po t.j.: 2026/1098 od 2027-01-01 |
 
 ⚠️ **Wspólny mianownik:** ustawa z 29 maja 2026 r. o zmianie ustawy —
-Ordynacja podatkowa oraz niektórych innych ustaw (Dz.U. 2026 poz. 846 (⛔ w życie 1.10.2026 — do tej daty NIE stosować))
+Ordynacja podatkowa oraz niektórych innych ustaw (Dz.U. 2026 poz. 846 (w życie od 1.10.2026, wyjątki: art. 35))
 jest nowelizacją PRZEKROJOWĄ, dotykającą co najmniej VAT, PIT, CIT,
 Ordynacji podatkowej i KAS jednocześnie — nie została jeszcze
 uwzględniona w żadnym z pięciu t.j. powyżej (bo weszła w życie już po
 nich). **Przy każdej sprawie dotykającej tych pięciu aktów sprawdź, czy
-art., którego używasz, nie został zmieniony przez Dz.U. 2026 poz. 846 (⛔ w życie 1.10.2026 — do tej daty NIE stosować)**
+art., którego używasz, nie został zmieniony przez Dz.U. 2026 poz. 846 (w życie od 1.10.2026, wyjątki: art. 35)**
 — zakres tej nowelizacji nie został szczegółowo zbadany w tej sesji
 (poza zakresem żądania), tylko odnotowany jako punkt do sprawdzenia
 przy najbliższej sprawie, której dotyczy.
@@ -117,5 +117,5 @@ Ryczałt          → mod-ustawa-ryczalt-przychody.md
 
 Żaden z powyższych modułów nie był w tej sesji otwierany do weryfikacji
 TREŚCI (tylko metryki Dz.U. na poziomie aktu) — jeśli któryś cytuje
-konkretny artykuł zmieniony przez Dz.U. 2026 poz. 846 (⛔ w życie 1.10.2026 — do tej daty NIE stosować), wymaga to
+konkretny artykuł zmieniony przez Dz.U. 2026 poz. 846 (w życie od 1.10.2026, wyjątki: art. 35), wymaga to
 osobnego przebiegu KROK 2C przy najbliższym użyciu.

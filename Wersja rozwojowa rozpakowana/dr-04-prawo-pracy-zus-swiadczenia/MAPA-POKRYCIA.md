@@ -76,7 +76,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 |---|---|
 | zwolnienia grupowe | 🟢 B+ / COV; `mod-zwolnienia-grupowe-current-state-COV.md` mapuje art. 1–12 i 28–30 |
 | ustawa zasiłkowa | 🟢 B+ / COV; `mod-ustawa-zasilkowa-current-state-COV.md` mapuje wszystkie 13 rozdziałów |
-| handel w niedziele | 🟢/🟡; bieżąca metryka w MAPA-AKTOW |
+| handel w niedziele | 🟢/🟡; t.j. Dz.U. 2025 poz. 301, `mod-obchodzenie-prawa-pracy-reforma-PIP-2026` |
 | „Za życiem” i świadczenia szczególne | 🟢/🟡; bieżące metryki w MAPA-AKTOW |
 
 ## Akty spoza map — uzupełnienie 2026-12

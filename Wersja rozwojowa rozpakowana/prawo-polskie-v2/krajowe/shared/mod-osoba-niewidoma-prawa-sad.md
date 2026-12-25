@@ -61,11 +61,11 @@ KRYTERIA KWALIFIKACJI do stopni niepełnosprawności (§ 32 ust. 1 pkt 4 rozp.):
        po wyrównaniu wady wzroku szkłami korekcyjnymi, LUB
     b) ograniczenia pola widzenia do przestrzeni ≤ 30 stopni
 
-STOPNIE wg PZN i VademecumKadrowego.pl (wykładnia rozporządzenia):
+STOPNIE wg PZN i VademecumKadrowego.pl (PRAKTYKA — progów 0,05 / 0,1 / 20°
+ani definicji „niewidomego” § 32 rozporządzenia nie zawiera; nie powołuj ich jako przepisu):
 
-  ZNACZNY stopień + 04-O = "osoba niewidoma" w rozumieniu prawa polskiego:
+  ZNACZNY stopień + 04-O = "osoba niewidoma" (w praktyce):
     ostrość wzroku 0–0,05 (5/50 lub gorzej) LUB pole widzenia ≤ 20 stopni
-    → "Niewidomy" w znaczeniu prawnym = znaczny stopień z 04-O
     → Osoba widząca z 5 m to, co osoba pełnowidząca widzi z 50 m
 
   UMIARKOWANY stopień + 04-O = "słabowidząca":
@@ -78,7 +78,7 @@ STOPNIE wg PZN i VademecumKadrowego.pl (wykładnia rozporządzenia):
   PRAWIE NIEWIDOMA (definicja funkcjonalna — nie prawna):
     ostrość ≤ 0,1 LUB pole ≤ 20 stopni niezależnie od ostrości
 
-WERYFIKUJ AKTUALNIE: ELI (RZĄD 1) → rozp. MGPiPS 15.07.2003
+WERYFIKUJ AKTUALNIE: ELI (RZĄD 1) → rozp. MGPiPS 15.07.2003, t.j. Dz.U. 2026 poz. 677
   → web_search: "§ 32 rozporządzenie orzekanie niepełnosprawności
     stopień wzrok 04-O aktualny tekst 2025 2026"
 ```
@@ -141,7 +141,7 @@ PODSTAWA: KPC (Dz.U. 2026 poz. 468 t.j. — weryfikuj)
 A. ZAPIS DŹWIĘKU Z AKT (art. 9 §2 KPC — KLUCZOWE DLA NIEWIDOMYCH):
    "Strony i uczestnicy postępowania mają prawo do otrzymania z akt
    sprawy zapisu dźwięku albo obrazu i dźwięku, chyba że protokół
-   sporządzony wyłącznie pisemnie."
+   został sporządzony wyłącznie pisemnie."
    → Osoba niewidoma: prawo do zapisu DŹWIĘKU protokołu z każdej
      rozprawy — kluczowe wobec braku możliwości czytania akt
    → Przewodniczący wydaje zapis dźwięku jeśli wydaniu zapisu
@@ -160,7 +160,9 @@ C. BRAK PODPISU — DORĘCZENIE (art. 142 § 2 KPC):
    → Doręczenie skuteczne mimo braku podpisu osoby niewidomej
 
 D. PEŁNOMOCNIK Z URZĘDU (art. 117 KPC):
-   → Brak odrębnej regulacji jak w KPK
+   → Brak odrębnej regulacji jak w KPK; sama niepełnosprawność nie wystarcza
+   → WARUNEK MAJĄTKOWY: zwolnienie od kosztów albo oświadczenie, że strona nie poniesie kosztów
+     pełnomocnika bez uszczerbku utrzymania koniecznego dla siebie i rodziny (art. 117 § 1 i 2)
    → Sąd uwzględni wniosek, jeżeli udział pełnomocnika w sprawie
      uzna za potrzebny (art. 117 § 5)
    → Osoba niewidoma powinna złożyć wniosek wskazując na utrudnienia
@@ -171,6 +173,9 @@ E. WGLĄD DO AKT — DOSTOSOWANIE (Regulamin MS):
    → Wniosek do przewodniczącego wydziału o przesłanie akt do SR
      właściwego dla miejsca zamieszkania (ułatwienie przejrzenia akt)
    → Portal informacyjny sądów — elektroniczny dostęp do akt
+   → Wniosek o komunikację z sądem w formie dostępnej (np. brajl, audio): art. 6 pkt 3 lit. d i art. 30
+     ustawy o zapewnianiu dostępności (Dz.U. 2024 poz. 1411); 14 dni (art. 31), skarga do Prezesa
+     Zarządu PFRON w 30 dni (art. 32). Moduł: `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-dostepnosc-niepelnosprawni.md`
 
 F. PROTOKÓŁ DŹWIĘKOWY (zasada — art. 157 §1 KPC):
    Z przebiegu posiedzenia jawnego: protokół utrwala przebieg za pomocą
@@ -201,7 +206,7 @@ C. PROTOKÓŁ ODCZYTYWANY:
 
 D. OŚWIADCZENIE ZAMIAST ZAŚWIADCZENIA (art. 75 §2 KPA):
    Gdy przepis nie wymaga urzędowego potwierdzenia faktów,
-   organ odbiera od strony OŚWIADCZENIE pod rygorem odpowiedzialności
+   organ odbiera od strony, NA JEJ WNIOSEK, OŚWIADCZENIE pod rygorem odpowiedzialności
    za fałszywe zeznania (ułatwia działanie bez pisemnych dokumentów)
 ```
 
@@ -213,9 +218,9 @@ PODSTAWA: Prawo o notariacie (Dz.U. 2026 poz. 614 t.j. — weryfikuj)
 OSOBA NIEWIDOMA PRZY CZYNNOŚCIACH NOTARIALNYCH:
 
 A. PRAWO DO OSOBY ZAUFANEJ (art. 87 § 1 pkt 3):
-   "Jeżeli osoba biorąca udział w czynnościach jest niewidoma,
-   notariusz NA ŻYCZENIE TAKIEJ OSOBY POWINIEN PRZYWOŁAĆ DO CZYNNOŚCI
-   WSKAZANĄ PRZEZ NIĄ ZAUFANĄ OSOBĘ."
+   Jeżeli osoba biorąca udział w czynnościach "jest niewidoma, głucha, niema
+   lub głuchoniema, notariusz na życzenie takiej osoby powinien przywołać
+   do czynności wskazaną przez nią zaufaną osobę"
    → Notariusz powinien uprzedzić o tym osoby zainteresowane
    → Osoba zaufana: wskazana przez niewidomego, niekoniecznie notariusz
 
@@ -241,10 +246,11 @@ PODSTAWA: PPSA (**Dz.U. 2026 poz. 143 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ K
 
 → Posiedzenia mogą odbywać się poza budynkiem sądowym gdy:
   "czynności sądowe muszą być wykonane w innym miejscu albo gdy
-   odbycie posiedzenia poza budynkiem przyczynia się znacznie do
-   zaoszczędzenia kosztów" — podstawa dla niewidomego do wniosku
+   odbycie posiedzenia poza budynkiem sądowym ułatwia przeprowadzenie sprawy
+   lub przyczynia się znacznie do zaoszczędzenia kosztów" (art. 94 § 1) — podstawa dla niewidomego do wniosku
 
-→ Pełnomocnik z urzędu: analogicznie jak KPC (na wniosek)
+→ Pełnomocnik z urzędu: PRAWO POMOCY (art. 243–246 PPSA), nie art. 117 KPC — wniosek na urzędowym
+  formularzu (art. 252 § 2), z wykazaniem sytuacji majątkowej (art. 246 § 1)
 ```
 
 ### II.6 Konwencja ONZ o prawach osób niepełnosprawnych — art. 13
@@ -280,11 +286,15 @@ SKUTEK PRAWNY:
 STAWKA DLA NIEWIDOMYCH (art. 26a ust. 1 i 1b ustawy o rehabilitacji, Dz.U. 2026 poz. 884):
   Podstawowa: znaczny 2 760 zł, umiarkowany 1 550 zł, lekki 575 zł/mies.
   Zwiększenie dla niewidomych: znaczny +1 380 zł, umiarkowany +1 035 zł, lekki +690 zł
-  Razem: znaczny 4 140 zł, umiarkowany 2 585 zł, lekki 1 265 zł/mies.
+  Razem: znaczny 4 140 zł, umiarkowany 2 585 zł, lekki 1 265 zł/mies. — kwoty MAKSYMALNE przy pełnym etacie: proporcjonalnie
+  do wymiaru czasu pracy (ust. 6), nie więcej niż 90 % faktycznych kosztów płacy, a u pracodawcy wykonującego działalność
+  gospodarczą 75 % (ust. 4)
   → web_search: "PFRON dofinansowanie wynagrodzenie niewidomy 2025 2026 kwota"
   → Weryfikuj: pfron.org.pl
 
-WARUNKI: pracownik niewidomy z orzeczonym stopniem znacznym, umiarkowanym lub lekkim
+WARUNKI: pracownik niewidomy z orzeczonym stopniem znacznym, umiarkowanym lub lekkim, ujęty w ewidencji PFRON;
+  pracodawca zatrudniający co najmniej 25 pracowników (w etatach) musi mieć wskaźnik zatrudnienia osób niepełnosprawnych co najmniej 6 %
+  (ust. 1a); nie przysługuje m.in. na pracownika ze stopniem umiarkowanym lub lekkim i ustalonym prawem do emerytury
 ```
 
 ### III.2 Ulgi i uprawnienia osoby niewidomej
@@ -295,7 +305,8 @@ KOMUNIKACJA:
     w komunikacji zwykłej) i 51% (pozostałe); pozostali niewidomi: 37%
     (art. 4 ust. 1a, 2a i 3 ustawy o uprawnieniach do ulgowych przejazdów, Dz.U. 2024 poz. 380)
   → Ulga 95% (nie przejazd bezpłatny) dla przewodnika, opiekuna lub asystenta osobistego (art. 2 ust. 3)
-  → Pies przewodnik: prawo wstępu do obiektów użyteczności publicznej
+  → Pies przewodnik (asystujący): prawo wstępu do obiektów użyteczności publicznej i transportu, pod
+    warunkiem uprzęży, certyfikatu i zaświadczenia o szczepieniach (art. 20a ustawy o rehabilitacji)
 
 PODATKOWE:
   → Ulga rehabilitacyjna w PIT
@@ -344,12 +355,16 @@ WERYFIKUJ: pzn.org.pl/baza-wiedzy/ulgi-i-przywileje
    → Może odbyć się w miejscu pobytu osoby niewidomej
 
 3. DOKUMENTY:
-   → Akta: zapis dźwięku na wniosek (analogia z KPC)
+   → Akta: kopia zapisu obrazu lub dźwięku z rozprawy — art. 147 § 4 KPK (odpłatnie, jedna kopia; nie
+     z rozprawy z wyłączoną jawnością ani z postępowania przygotowawczego); dostęp do akt — art. 156 KPK
    → Doręczenia: bez wymogu podpisu
 
 4. POWOŁANIE NA KONWENCJĘ:
    → Art. 13: żądanie dostosowań proceduralnych
-   → Naruszenie → zażalenie na przewlekłość / skarga na postępowanie
+   → Brak dostępności → wniosek i skarga z ustawy o zapewnianiu dostępności (art. 30 i 32);
+     PRZEWLEKŁOŚĆ to odrębna skarga z ustawy z 17.06.2004 r. (Dz.U. 2023 poz. 1725), wnoszona
+     do sądu, przed którym toczy się postępowanie (art. 5 ust. 2), a w postępowaniu przygotowawczym — do prokuratora,
+     który je prowadzi lub nadzoruje (art. 5 ust. 4)
 ```
 
 ---

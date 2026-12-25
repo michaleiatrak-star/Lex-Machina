@@ -1,7 +1,7 @@
 # KC — część 2: skarga pauliańska
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
 
 > Część modułu `mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md`
@@ -25,8 +25,9 @@ Cel: ochrona wierzyciela przed uszczupleniem przez dłużnika majątku nadające
      się do egzekucji
 
 Przesłanki (wszystkie łącznie):
-  [A] Wierzytelność wierzyciela wobec dłużnika istnieje
-  [B] Dłużnik dokonał czynności prawnej z osobą trzecią
+  [A] Wierzytelność wierzyciela wobec dłużnika istnieje; wierzyciel PRZYSZŁY — gdy dłużnik działał w ZAMIARZE
+      pokrzywdzenia, a przy czynności odpłatnej osoba trzecia o tym zamiarze WIEDZIAŁA (art. 530 KC)
+  [B] Dłużnik dokonał czynności prawnej, wskutek której osoba trzecia uzyskała KORZYŚĆ MAJĄTKOWĄ
   [C] Czynność krzywdzi wierzycieli (art. 527 §2 KC: dłużnik stał się
       niewypłacalny lub pogłębił niewypłacalność)
   [D] Dłużnik działał ze świadomością pokrzywdzenia wierzycieli
@@ -35,10 +36,14 @@ Przesłanki (wszystkie łącznie):
 
 Domniemania odwracalne (dłużnik / os. trzecia musi obalić):
   → Czynność nieodpłatna → wiedza os. trzeciej BEZ ZNACZENIA — skarga nawet, gdy nie wiedziała i nie mogła się dowiedzieć (art. 528 KC; to nie domniemanie)
+  → Darowizna przy niewypłacalności dłużnika (istniejącej lub nią wywołanej) → domniemana świadomość pokrzywdzenia
+    po stronie DŁUŻNIKA (art. 529 KC)
   → Osoba bliska dłużnika → wiedza domniemana (art. 527 §3 KC)
   → Przedsiębiorca w stałym stosunku gosp. → wiedza domniemana (art. 527 §4 KC)
 
 Termin prekluzji: 5 lat od daty pokrzywdzającej czynności (art. 534 KC)
+  WYJĄTEK — odrzucenie spadku przez dłużnika: 6 miesięcy od dowiedzenia się o odrzuceniu,
+  najpóźniej 3 lata od odrzucenia (art. 1024 § 2 KC)
   ⚠️ Biegnie od czynności, NIE od dowiedzenia się wierzyciela!
 Powództwo: przeciwko osobie trzeciej (nie dłużnikowi)
 Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
@@ -109,8 +114,8 @@ Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
   § 2 KC).
   ⚠️ Orzeczenie NIE ma charakteru uchwały — NIE zamyka innych
   interpretacji. Istnieje starszy wyrok (sygn. II CSK 448/11, 12.04.2012
-  — potwierdzone niezależnie), wskazujący zaskarżenie PIERWSZEJ czynności
-  z udziałem osoby czwartej. Z ostrożności procesowej REKOMENDACJA:
+  — potwierdzone w SN 2026-12-23): także w pozwie przeciwko dalszemu nabywcy zaskarża się
+  czynność DŁUŻNIKA; bezskuteczność samej ostatniej czynności nie wystarcza do egzekucji. Z ostrożności procesowej REKOMENDACJA:
   żądaniem pozwu objąć zarówno czynność dłużnik-osoba trzecia, JAK I
   czynność osoba trzecia-osoba czwarta.
 ```
@@ -191,7 +196,9 @@ sygn. **III CZP 60/19**)
   ⭐⭐ MECHANIZM: wierzyciel może CAŁY CZAS wytoczyć/popierać sprawę
   pauliańską, ryzykując jedynie, że syndyk W KTÓRYMŚ MOMENCIE wstąpi do
   procesu W JEGO MIEJSCE (wtedy wierzyciel traci samodzielność, a
-  ewentualny sukces zasila masę upadłości). JEŚLI syndyk NIE wstąpi
+  ewentualny sukces zasila masę upadłości). Syndyk może żądać uznania
+  czynności za bezskuteczną tylko w 2 LATA od ogłoszenia upadłości, chyba
+  że podnosi to zarzutem (art. 132 ust. 3 PrUpad). JEŚLI syndyk NIE wstąpi
   (np. brak środków, odmienna ocena szans) — wierzyciel, który wygra
   sprawę, wygrywa ją DLA SIEBIE indywidualnie, ze skutkami OGRANICZONYMI
   do art. 532 KC (tylko względem SIEBIE, NIE względem masy upadłości).

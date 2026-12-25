@@ -45,7 +45,12 @@ DEFINICJA / PRZESŁANKI (art. 172 §1–3 KC):
   1. POSIADA nieruchomość NIEPRZERWANIE przez:
      → 20 lat — jeżeli uzyskał posiadanie w DOBREJ WIERZE
      → 30 lat — choćby uzyskał posiadanie w ZŁEJ WIERZE
+     → posiadanie sprzed 1.10.1990, gdy dawne przepisy wyłączały zasiedzenie danej nieruchomości: bieg
+       dopiero od 1.10.1990, z zaliczeniem wcześniejszego posiadania do najwyżej połowy terminu
+       (art. 10 ustawy z 28.07.1990, Dz.U. 1990 nr 55 poz. 321)
   2. Jako POSIADACZ SAMOISTNY (art. 336 KC: włada jak właściciel)
+  Zmiana posiadacza lub dziedziczenie: dolicza się czas posiadania poprzednika; gdy poprzednik uzyskał posiadanie w złej
+  wierze — tylko jeżeli łącznie wychodzi co najmniej 30 lat (art. 176 KC)
 
 POSIADACZ SAMOISTNY vs ZALEŻNY (art. 336 KC):
   Samoistny = włada rzeczą jak właściciel (płaci podatki, uprawia, remontuje)
@@ -63,7 +68,8 @@ SZCZEGÓLNY PRZYPADEK: nieruchomość rolna — art. 172 § 3 KC UCHYLONY od 5.1
     rolnik indywidualny posiadający w dniu 5.10.2023 — terminy z art. 172 § 1–2 z doliczeniem
     posiadania sprzed tej daty (art. 10 ustawy 2023/1933)
   → skutki nabycia nieruchomości rolnej przez zasiedzenie na gruncie ustawy o kształtowaniu
-    ustroju rolnego (zmienionej tą samą ustawą 2023/1933) — brzmienie z ELI
+    ustroju rolnego: uprawnienie KOWR do nabycia nieruchomości nie przysługuje przy nabyciu przez
+    zasiedzenie (art. 4 ust. 4 pkt 2 lit. m, t.j. Dz.U. 2026 poz. 941)
   (KOREKTA 2026-12-16: było „Zasiedzieć może WYŁĄCZNIE rolnik indywidualny … + nabycie nie
   przekracza łącznie 300 ha użytków rolnych”)
 
@@ -87,7 +93,7 @@ DEFINICJA USTAWOWA (art. 65 ust. 1 u.k.w.h.):
   "W celu zabezpieczenia oznaczonej wierzytelności wynikającej z określonego
   stosunku prawnego można nieruchomość obciążyć prawem, na mocy którego
   wierzyciel może dochodzić zaspokojenia z nieruchomości bez względu na to,
-  czyją stała się własnością i z pierwszeństwem przed wierzycielami osobistymi
+  czyją stała się własnością, i z pierwszeństwem przed wierzycielami osobistymi
   właściciela nieruchomości."
 
 CECHY HIPOTEKI:
@@ -98,7 +104,7 @@ CECHY HIPOTEKI:
   → Wpis do KW: konieczny do powstania (art. 67 u.k.w.h.)
 
 RODZAJE:
-  Umowna — ustanawiana umową dłużnika z wierzycielem
+  Umowna — ustanawiana przez WŁAŚCICIELA nieruchomości, który nie musi być dłużnikiem osobistym (zarzuty: art. 73)
   Przymusowa — na podstawie tytułu wykonawczego (art. 109), a także m.in. postanowienia
     o zabezpieczeniu lub decyzji administracyjnej (art. 110; tu należności publicznoprawne)
   Hipoteki z mocy prawa (bez wpisu) ustawa nie przewiduje — wpis jest niezbędny (art. 67)
@@ -131,15 +137,18 @@ DEFINICJA USTAWOWA (art. 405 KC):
 SZCZEGÓLNY PRZYPADEK — NIENALEŻNE ŚWIADCZENIE (art. 410 KC):
   → Świadczono w wykonaniu nieważnej czynności prawnej
   → Świadczono w celu, który nie został osiągnięty; podstawa świadczenia odpadła (causa finita)
-  → Świadczono pod przymusem
-  → Wiedza o braku zobowiązania wyklucza condictio (art. 411 pkt 1 KC)
+  → Świadczący nie był w ogóle zobowiązany albo nie był zobowiązany względem odbiorcy
+  → Wiedza o braku zobowiązania wyklucza zwrot (art. 411 pkt 1 KC), CHYBA ŻE świadczono z zastrzeżeniem
+    zwrotu, w celu uniknięcia przymusu lub w wykonaniu nieważnej czynności prawnej
+  → Zwrotu nie można żądać także w wypadkach z art. 411 pkt 2–4 (m.in. roszczenie przedawnione)
 
 WAŻNA REGUŁA (art. 409 KC):
   Obowiązek zwrotu odpada, gdy wzbogacony wyzbył się korzyści lub ją utracił,
   a nie powinien był liczyć się z obowiązkiem zwrotu (bona fides)
 
-TERMIN PRZEDAWNIENIA: 6 lat (ogólny z art. 118 KC), a w przypadku roszczeń
-o świadczenia okresowe — 3 lata (weryfikuj aktualny stan przez web_search)
+TERMIN PRZEDAWNIENIA (art. 118 KC): 6 lat, a dla roszczeń związanych z prowadzeniem działalności
+gospodarczej i o świadczenia okresowe — 3 lata; koniec terminu przypada na ostatni dzień roku
+kalendarzowego
 
 ODRÓŻNIENIE od odpowiedzialności kontraktowej i deliktowej:
   → BW = brak umowy i brak winy (tylko fakt bezpodstawnego uzyskania korzyści)
@@ -171,8 +180,10 @@ Weryfikacja: MPiPS interp. nr 5781/6.11.2008 + ustawa o rehabilitacji
   (Dz.U. 2026 poz. 884 t.j.) + ORKA-META-01 — ZWERYFIKOWANO
 Źródło: odpowiedź MPiPS na interpelację nr 5781, 6.11.2008
 Teza: Przy realizacji zadań finansowanych ze środków PFRON stosuje się definicję
-organizacji pozarządowej z ustawy o rehabilitacji, a NIE automatycznie definicję
-z ustawy o działalności pożytku publicznego.
+organizacji pozarządowej z ustawy o rehabilitacji. Obecnie jej art. 2 pkt 3 obejmuje organizacje
+pozarządowe ORAZ podmioty z art. 3 ust. 3 ustawy o działalności pożytku publicznego (m.in. osoby
+prawne kościelne, stowarzyszenia JST, spółdzielnie socjalne) — teza z 2008 r. o odrębności obu
+definicji nie oddaje obecnego brzmienia.
 Reguła (ORKA-META-01): Definicja legalna ma charakter sektorowy — obowiązuje
 w zakresie aktu, dla którego została ustanowiona. Nie przenosi się automatycznie.
 ```
@@ -184,7 +195,8 @@ Definicja: Naruszenie sprawności organizmu w stopniu powodującym konieczność
 stałej lub długotrwałej opieki i pomocy innej osoby w zaspokajaniu podstawowych
 potrzeb życiowych.
 ⚠️ RÓŻNICA: całkowita niezdolność do pracy ≠ niezdolność do samodzielnej egzystencji
-Skutki: renta z tytułu niezdolności do pracy + dodatek pielęgnacyjny
+Skutki: dodatek pielęgnacyjny do emerytury lub renty (art. 75 ust. 1), gdy osobę uznano za całkowicie
+niezdolną do pracy ORAZ do samodzielnej egzystencji (albo ukończyła 75 lat); sama renta wymaga odrębnych przesłanek
 Podstawa: art. 13 ust. 5 ustawy emerytalno-rentowej + orzecznictwo SN
 web_search: "niezdolność do samodzielnej egzystencji definicja SN 2024 2025 kryteria"
 ```
@@ -204,11 +216,12 @@ STATUS DEFINICJI:
   Każda ustawa stosuje własne kryteria (ORKA-REG-01).
 
 DEFINICJA OPERACYJNA (§ 32 rozp. MGPiPS 15.07.2003 t.j. Dz.U. 2026 poz. 677):
-  Symbol 04-O (choroby narządu wzroku):
-  → Znaczny stopień + 04-O = NIEWIDOMY w prawie polskim
-    (ostrość wzroku ≤ 0,05 w oku lepszym z korekcją LUB pole widzenia ≤ 20°)
-  → Umiarkowany stopień + 04-O = SŁABOWIDZĄCA
-    (ostrość 0,05–0,1 LUB pole ~30°)
+  Symbol 04-O (choroby narządu wzroku, ust. 2 pkt 4). Przy kwalifikowaniu do stopnia uwzględnia się
+  obniżenie ostrości wzroku w oku lepszym do 0,3 (Snellen, po korekcji) lub ograniczenie pola widzenia
+  do 30 stopni (ust. 1 pkt 4).
+  → § 32 NIE definiuje „niewidomego” ani „słabowidzącego” i nie zawiera progów 0,05 / 0,1 / 20°;
+    podział znaczny = niewidomy (≤ 0,05 lub ≤ 20°), umiarkowany = słabowidzący — tylko praktyka
+    (niezweryfikowane)
 
   ⚠️ INTERPELACJA 08DCC4D1 (orka2.sejm.gov.pl/INT7.nsf) — NIEDOSTĘPNA
   Sprawdzone przez: web.archive.org, archive.today, Google cache,
@@ -220,7 +233,7 @@ KLUCZOWE PRAWO PROCESOWE:
   → Bez wyjątków, bez wniosku stron
   → Brak obrońcy = bezwzględna przyczyna odwoławcza (art. 439 §1 pkt 10 KPK)
 
-  KPC art. 9 §2: prawo do ZAPISU DŹWIĘKU z akt sprawy
+  KPC art. 9 §2: prawo do ZAPISU DŹWIĘKU z akt sprawy (chyba że protokół sporządzono wyłącznie pisemnie)
   → Kluczowe dla niewidomego, który nie może czytać akt pisemnych
 
   Prawo o notariacie: obowiązek przywołania OSOBY ZAUFANEJ na życzenie niewidomego
@@ -244,12 +257,15 @@ PEŁNA TREŚĆ:
 ```
 Weryfikacja: → prawo-polskie-v2/krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md (2026-06-11)
   ⚠️⚠️ ALERT 02.06.2026: projekt likwidacji ubezwłasnowolnienia w Sejmie
-Symbol orzeczenia: 01-U (choroby umysłowe / niepełnosprawność intelektualna)
+Symbol orzeczenia: 01-U (upośledzenie umysłowe, czyli niepełnosprawność intelektualna);
+  choroby psychiczne mają odrębny symbol 02-P
 
 Stopnie: lekki (IQ 55–69), umiarkowany (35–54), znaczny (20–34), głęboki (<20)
 Kluczowa granica prawna:
-  → Umiarkowany/znaczny/głęboki → możliwe ubezwłasnowolnienie (KC art. 13/16)
-  → Ubezwłasnowolnienie całkowite: brak zdolności do czynności prawnych, brak prawa wyborczego
+  → Ubezwłasnowolnienie (KC art. 13/16) zależy od niezdolności kierowania postępowaniem albo potrzeby
+    pomocy w prowadzeniu spraw, nie od samego stopnia NI; całkowite od 13 lat, częściowe od pełnoletności
+  → Ubezwłasnowolnienie całkowite: brak zdolności do czynności prawnych
+  → Ubezwłasnowolnienie całkowite I częściowe: brak prawa wybierania (art. 62 ust. 2 Konstytucji)
   → Niepoczytalność: art. 31 §1 KK (ocena biegłych psychiatrów — nie stopień NI!)
 
 Obrona obligatoryjna:
@@ -257,7 +273,8 @@ Obrona obligatoryjna:
   → Każde uzasadnione podejrzenie NI trigguje obowiązek opinii psychiatrycznej
 
 ⚠️⚠️ ALERT 02.06.2026: Rząd PRZYJĄŁ projekt ustawy likwidującej ubezwłasnowolnienie
-  (projekt w Sejmie). Ubezwłasnowolnienie NADAL OBOWIĄZUJE do uchwalenia ustawy.
+  (druk sejmowy nr 2645, wpłynął 3.06.2026; I czytanie 17.06.2026, dalej prace w komisji). Do wejścia
+  ustawy w życie ubezwłasnowolnienie NADAL OBOWIĄZUJE (KC art. 13 i 16).
   → web_search: "likwidacja ubezwłasnowolnienia ustawa Sejm 2026 pierwsze czytanie"
 
 PEŁNA TREŚĆ:

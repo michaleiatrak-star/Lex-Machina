@@ -2,7 +2,7 @@
 
 **Akt:** RozpSkł (rozporządzenie o zasadach ustalania podstawy wymiaru składek) — t.j. Dz.U. 2025 poz. 316 (po t.j. bez zmian, ELI 2026-12-22).
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci)).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -115,7 +115,7 @@ przez ten punkt przepuścić**.
 | 13 | jazdy lokalne pojazdem niebędącym własnością pracodawcy | ryczałt albo stawka za 1 km + **ewidencja przebiegu** | ❌ |
 | 14 | zwrot kosztów przeniesienia służbowego | do kwoty zwolnionej z PIT | ❌ |
 | 15 | diety i należności z podróży służbowej | do wysokości z przepisów o sferze budżetowej | ❌ |
-| 16 | praca za granicą u polskiego pracodawcy | równowartość diety, **PODŁOGA: nie niżej niż przeciętne wynagrodzenie (art. 19 ust. 1 usus)** | ⚠️ tylko delegowanie |
+| 16 | praca za granicą u polskiego pracodawcy | równowartość diety — **tylko gdy przychód pracownika jest wyższy niż przeciętne wynagrodzenie**; przy niższym wyłączenie nie działa (nie dotyczy też osób z art. 18 ust. 12 usus); **PODŁOGA: nie niżej niż przeciętne wynagrodzenie (art. 19 ust. 1 usus)** | ⚠️ tylko delegowanie |
 | 16a | dodatek walutowy nauczycieli za granicą | podmiotowo wąskie | ❌ |
 | 17 | dodatki dewizowe marynarzy | **75 %** dodatków | ❌ |
 | 18 | dodatek za rozłąkę, strawne | do wysokości diet krajowych | ❌ |
@@ -309,7 +309,8 @@ składkowy:
 
 ```
 [1] SKŁADKOWA
-    art. 24 ust. 4 usus  → przedawnienie 5 LAT od wymagalności
+    art. 24 ust. 4 usus  → przedawnienie 5 LAT od wymagalności (bieg zawiesza m.in.
+                           wszczęcie postępowania o wydanie decyzji, ust. 5f)
                            ⇒ ZUS rekonstruuje 5 lat naraz
     odsetki za zwłokę    → z mocy prawa, brak instytucji „czynnego żalu"
     art. 24 ust. 1a usus → DODATKOWA OPŁATA do 100% nieopłaconych składek

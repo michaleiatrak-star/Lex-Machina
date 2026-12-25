@@ -1,4 +1,4 @@
-# mod-CW-zamowienia-obronne-bezpieczenstwa.md — Zamówienia obronne, bezpieczeństwa i infrastruktura krytyczna
+# Zamówienia obronne, bezpieczeństwa i infrastruktura krytyczna
 
 **Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
@@ -7,7 +7,7 @@
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
-- Prawo zamówień publicznych
+- Prawo zamówień publicznych — definicja art. 7 pkt 36, wyłączenia art. 12 i 13, tryby: dział VI; sektorowe: dział V. Pełna treść: `dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna.md`
 - ustawy obronne i bezpieczeństwa
 - ustawa o zarządzaniu kryzysowym
 - akty dotyczące infrastruktury krytycznej
@@ -40,7 +40,14 @@ Ustal obowiązkowo:
 7. czy zachodzi ryzyko prekluzji, przedawnienia, bezczynności albo bezskuteczności środka.
 
 ## 4. Mapa proceduralna
-Stosuj ścieżkę:
+Spór o udzielenie zamówienia (PZP, Dz.U. 2026 poz. 793) — nie ścieżka KPA:
+
+- zamówienia w dziedzinach obronności i bezpieczeństwa podlegają ustawie od progów unijnych (art. 2 ust. 1 pkt 3);
+- odwołanie do KIO (art. 513) — 10 dni od informacji o czynności przekazanej elektronicznie, inaczej 15 dni; wobec ogłoszenia lub dokumentów zamówienia 10 dni od publikacji (art. 515 ust. 1 pkt 1, ust. 2 pkt 1; pozostałe przypadki ust. 3–4);
+- skarga do Sądu Okręgowego w Warszawie — sądu zamówień publicznych, za pośrednictwem Prezesa KIO, w 14 dni od doręczenia orzeczenia (art. 580);
+- skarga kasacyjna do SN (art. 590).
+
+Pozostałe sprawy — stosuj ścieżkę:
 
 `zdarzenie/czynność → kwalifikacja prawna → właściwość organu → środek zwykły → środek nadzwyczajny → kontrola sądowa → wykonanie rozstrzygnięcia → odpowiedzialność odszkodowawcza/dyscyplinarna`
 

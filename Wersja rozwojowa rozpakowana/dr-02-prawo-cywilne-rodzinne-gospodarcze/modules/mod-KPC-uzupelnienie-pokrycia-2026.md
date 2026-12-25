@@ -37,7 +37,8 @@ Nie przenoś zasad z postępowania gospodarczego na zwykły proces.
 - art. 350: sprostowanie dotyczy omyłek/błędów tego rodzaju, nie zmiany
   merytorycznego rozstrzygnięcia;
 - art. 351: uzupełnienie służy brakującej części rozstrzygnięcia w granicach
-  ustawowych i ma własny termin;
+  ustawowych; termin: DWA TYGODNIE od ogłoszenia wyroku, a gdy doręcza się go
+  z urzędu — od doręczenia;
 - art. 352: wykładnia usuwa wątpliwości co do treści wyroku.
 
 Przed wnioskiem rozdziel: **omyłka → sprostowanie; brak rozstrzygnięcia
@@ -50,14 +51,21 @@ Mapa podstaw:
 - podstawa konstytucyjna wskazana w art. 401¹;
 - ustawowo określone podstawy restytucyjne z art. 403.
 
-Dopuszczalność i termin wymagają pełnego odczytu Tytułu VI. Nie traktuj
+Terminy: TRZY MIESIĄCE od dowiedzenia się o podstawie, przy pozbawieniu
+możności działania lub braku należytej reprezentacji — od dowiedzenia się o
+WYROKU, a przy art. 401¹ — od wejścia w życie orzeczenia TK (art. 407); granica 10 lat od uprawomocnienia,
+z wyjątkiem pozbawienia możności działania lub braku należytej reprezentacji
+(art. 408). Postanowienie kończące sprawę — tylko na podstawie art. 401¹
+(art. 399 § 2). Dopuszczalność wymaga pełnego odczytu Tytułu VI. Nie traktuj
 wznowienia jako „kolejnej apelacji”.
 
 ## 5. Sprawy gospodarcze — art. 458¹–458¹³
 
 Ustal:
 - czy sprawa kwalifikuje się do postępowania gospodarczego;
-- czy strona może żądać pominięcia tego reżimu w przypadkach ustawowych;
+- czy strona może żądać pominięcia tego reżimu (art. 458⁶: nieprzedsiębiorca albo
+  przedsiębiorca będący osobą fizyczną) — wniosek w TYDZIEŃ od doręczenia pouczeń,
+  a gdy pouczeń nie wymagano — w pozwie lub pierwszym piśmie pozwanego;
 - obowiązki koncentracji twierdzeń i dowodów;
 - ograniczenia dowodowe/umowne właściwe temu postępowaniu;
 - relację do postępowania zwykłego.
@@ -77,7 +85,7 @@ Odwołanie od decyzji ZUS ma szczególny tor. Ustal:
 - organ, przez który wnosi się odwołanie;
 - termin i możliwe wyjątki;
 - zakres samokontroli organu;
-- możliwe rozstrzygnięcia sądu, w tym art. 477¹⁴; § 2¹ (uchylenie decyzji i przekazanie sprawy organowi rentowemu) — do 2027-01-02: obowiązkowo, tylko gdy decyzja nakładająca zobowiązanie, ustalająca jego wymiar lub obniżająca świadczenie wydana z rażącym naruszeniem przepisów o postępowaniu; **[OD 2027-01-03: 2026/1608]** fakultatywnie („sąd może”), gdy decyzja inna niż rozstrzygająca o prawie do świadczenia po raz pierwszy wydana z rażącym naruszeniem tych przepisów (sąd wskazuje okoliczności do wzięcia pod uwagę); nowe § 2² (decyzja nierozstrzygająca co do istoty, a kończąca postępowanie — uchylenie i przekazanie) i § 2³ (przesłanki umorzenia przed organem — uchylenie i umorzenie); art. 2 nowelizacji: odwołanie wniesione przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się.
+- możliwe rozstrzygnięcia sądu, w tym art. 477¹⁴; § 2¹ (uchylenie decyzji i przekazanie sprawy organowi rentowemu) — do 2027-01-02: obowiązkowo, tylko gdy decyzja nakładająca zobowiązanie, ustalająca jego wymiar lub obniżająca świadczenie wydana z rażącym naruszeniem przepisów o postępowaniu; **[OD 2027-01-03: 2026/1608]** fakultatywnie („sąd może”), gdy decyzja inna niż rozstrzygająca o prawie do świadczenia po raz pierwszy wydana z rażącym naruszeniem tych przepisów (sąd wskazuje okoliczności do wzięcia pod uwagę); nowe § 2² (decyzja nierozstrzygająca co do istoty, a kończąca postępowanie — uchylenie i przekazanie) i § 2³ (przesłanki umorzenia przed organem — uchylenie i umorzenie), oba też fakultatywne („sąd może”); art. 2 nowelizacji: odwołanie wniesione przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się.
 
 Połącz z DR-04; nie stosuj wyłącznie ogólnej apelacyjnej logiki KPC.
 
@@ -98,7 +106,8 @@ Połącz z DR-04; nie stosuj wyłącznie ogólnej apelacyjnej logiki KPC.
   według przepisów dotychczasowych (ust. 2).
 
 **Sprawy z zakresu prawa pracy — zmiany 2026 (w mocy):**
-- ustalenie istnienia lub treści stosunku pracy: posiedzenie niejawne i wyrok wstępny (art. 477¹ᶜ),
+- ustalenie istnienia lub treści stosunku pracy: posiedzenie niejawne (po uprzedzeniu stron, min. 7 dni
+  na stanowisko) i wyrok wstępny co do istnienia stosunku pracy (art. 477¹ᶜ),
   termin posiedzenia ≤ miesiąc od pozwu (art. 477¹ᵈ); powództwo i udział okręgowego inspektora pracy
   (art. 63¹–63²); zabezpieczenie trwałości umowy (art. 755⁶) — w brzmieniu od 2026-07-08 (2026/473);
 - odwołanie od decyzji okręgowego inspektora pracy stwierdzającej stosunek pracy (art. 477⁷ᵇ–477⁷ʲ,
@@ -120,7 +129,8 @@ Sztucznej Inteligencji (art. 479⁸⁸ᵃ i n.); brzmienie z ustawy 2026/1003 w 
 SOKiK (SO w Warszawie) — odwołania od decyzji i zażalenia na postanowienia Prezesa UKE (art. 479⁵⁷). Odwołanie
 od decyzji wnosi się za pośrednictwem Prezesa UKE w terminie **miesiąca** od doręczenia decyzji (art. 479⁵⁸ § 1;
 w brzmieniu od 2024-11-10, 2024/1222 art. 2 pkt 3; wcześniej termin dwutygodniowy); spóźnione lub niedopuszczalne
-odwołanie oraz nieuzupełnione braki — odrzucenie (§ 2). Przejściowy art. 98 ustawy 2024/1222: postępowania
+odwołanie oraz nieuzupełnione braki — odrzucenie (§ 2). ⛔ Kara pieniężna z Prawa pocztowego: **14 dni** od
+doręczenia (art. 129 ust. 2, Dz.U. 2026 poz. 558 — przepis szczególny wobec art. 479⁵⁸ § 1). Przejściowy art. 98 ustawy 2024/1222: postępowania
 sądowe wszczęte odwołaniem od decyzji Prezesa UKE i niezakończone przed 2024-11-10 — przepisy dotychczasowe.
 
 ## 8. Ograniczenia egzekucji — art. 829 i 833
@@ -179,12 +189,13 @@ reguły dokumentów i kognicji sądu wieczystoksięgowego.
 ## 13. Prokurator i organizacje — art. 55–63
 
 Przed wejściem podmiotu publicznego/organizacji do sprawy ustal:
-- ustawową legitymację;
+- ustawową legitymację (prokurator: w niemajątkowych sprawach rodzinnych powództwo tylko w
+  wypadkach wskazanych w ustawie, art. 7; organizacja: katalog spraw i PISEMNA zgoda osoby, art. 61);
 - czy działa na rzecz oznaczonej osoby, interesu społecznego czy własnego;
 - zakres uprawnień procesowych;
 - ograniczenia wynikające z rodzaju sprawy.
 
-## 14. Jurysdykcja krajowa — art. 1097–1116 i dalsze
+## 14. Jurysdykcja krajowa i immunitety — art. 1097–1115 (art. 1100 i 1116 uchylone)
 
 Przy elemencie zagranicznym przed właściwością miejscową ustal najpierw
 jurysdykcję międzynarodową, a następnie sprawdź pierwszeństwo prawa UE i umów

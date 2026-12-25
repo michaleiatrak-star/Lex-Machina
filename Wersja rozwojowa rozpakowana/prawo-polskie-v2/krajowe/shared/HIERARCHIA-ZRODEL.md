@@ -374,8 +374,7 @@ medialna + praktyka regularnej aktualizacji treści po zmianach przepisów →
 niższe ryzyko dezaktualizacji niż Rząd 3, ale nadal NIE jest to wykładnia
 wiążąca — zawsze 📚, nigdy ✅ [VER].
 
-Ten rząd dotyczy WYŁĄCZNIE brzmienia przepisu — obowiązuje tu
-`prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` bez wyjątków.
+Ten rząd NIGDY nie służy do ustalenia brzmienia przepisu — do tego wyłącznie RZĄD 1.
 
 ## RZĄD 3 — TRZECIORZĘDNE (WYSOKIE RYZYKO DEZAKTUALIZACJI)
 

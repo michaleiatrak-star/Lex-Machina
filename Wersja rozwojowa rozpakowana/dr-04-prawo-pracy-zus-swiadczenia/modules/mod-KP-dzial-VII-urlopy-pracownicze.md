@@ -20,7 +20,7 @@ najczęstsza kategoria sporów/pytań pracowniczych.
 ```
 Rozdział I   — Urlopy wypoczynkowe (152-173)
 Rozdział Ia  — Urlop opiekuńczy
-Rozdział II  — Urlopy bezpłatne (174-175¹)
+Rozdział II  — Urlopy bezpłatne (174-174¹; art. 175 uchylony)
 ```
 
 ---
@@ -55,7 +55,8 @@ narasta miesięcznie).
 
 **Urlop u KOLEJNEGO pracodawcy** (w tym samym roku): ustala się
 PROPORCJONALNIE do okresu pozostałego do końca roku (albo okresu zatrudnienia, gdy
-krótszy) — art. 155¹ §1 pkt 2; niepełny dzień zaokrągla się w górę (art. 155³).
+krótszy) — art. 155¹ §1 pkt 2; gdy u poprzedniego pracodawcy wykorzystano więcej niż wymiar proporcjonalny —
+odpowiednio mniej (art. 155¹ §2); niepełny dzień zaokrągla się w górę (art. 155³).
 
 ---
 
@@ -134,7 +135,7 @@ aktualną treść przy wyliczeniach).
 
 ---
 
-## 6. URLOPY BEZPŁATNE (Rozdział II, art. 174-175¹)
+## 6. URLOPY BEZPŁATNE (Rozdział II, art. 174-174¹)
 
 Na wniosek pracownika w postaci papierowej lub elektronicznej pracodawca MOŻE udzielić urlopu
 bezpłatnego (art. 174 §1); nie wlicza się on do okresu pracy, od którego zależą uprawnienia (§2);

@@ -31,13 +31,16 @@ ART. 231 — NADUŻYCIE FUNKCJI PUBLICZNEJ (przekroczenie uprawnień/
 ## DRZEWO K.1 — ŁAPOWNICTWO BIERNE (art. 228 KK)
 
 ```
-START: Czy sprawca PEŁNI FUNKCJĘ PUBLICZNĄ (definicja art. 115 §13 KK —
-katalog szeroki: funkcjonariusz publiczny, ale też np. osoba zatrudniona
-w jednostce dysponującej środkami publicznymi, w zakresie w jakim ma
-prawo wydawać decyzje administracyjne)?
+START: Czy sprawca PEŁNI FUNKCJĘ PUBLICZNĄ (definicja art. 115 §19 KK —
+katalog szeroki: funkcjonariusz publiczny z §13, członek organu samorządowego,
+osoba zatrudniona w jednostce dysponującej środkami publicznymi, chyba że
+wykonuje wyłącznie czynności usługowe, oraz inna osoba, której uprawnienia
+i obowiązki w działalności publicznej określa ustawa lub umowa międzynarodowa)?
 │
-├─ NIE → rozważ art. 296a (korupcja w sektorze prywatnym, patrz osobny
-│  moduł) zamiast art. 228
+├─ NIE → funkcja publiczna w państwie obcym lub organizacji
+│  międzynarodowej: art. 228 § 6 i art. 229 § 5 KK (kary jak w § 1–5a
+│  i § 1–4a); poza tym rozważ art. 296a (korupcja w sektorze prywatnym,
+│  patrz osobny moduł) zamiast art. 228
 │
 └─ TAK → czy PRZYJĄŁ korzyść majątkową lub OSOBISTĄ (albo ich obietnicę)
    W ZWIĄZKU Z PEŁNIENIEM FUNKCJI?
@@ -46,11 +49,11 @@ prawo wydawać decyzje administracyjne)?
    │
    ├─ Wypadek mniejszej wagi (art. 228 §2) → do 2 lat
    │
-   ├─ Korzyść ZNACZNEJ WARTOŚCI (art. 228 §5, w zw. z art. 115 §5-6 —
-   │  próg kwotowy weryfikuj aktualnie, indeksowany do minimalnego
-   │  wynagrodzenia) → 2-15 lat
+   ├─ Korzyść ZNACZNEJ WARTOŚCI (art. 228 §5, w zw. z art. 115 §5 —
+   │  ponad 200 000 zł; kwota stała, nieindeksowana) → 2-15 lat
    │
-   ├─ Korzyść WIELKIEJ WARTOŚCI (art. 228 §5a) → 3-20 lat
+   ├─ Korzyść WIELKIEJ WARTOŚCI (art. 228 §5a; ponad 1 000 000 zł — art. 115 §6)
+   │  → 3-20 lat
    │
    └─ TYP KWALIFIKOWANY — korzyść PRZYJĘTA ZA ZACHOWANIE STANOWIĄCE
       NARUSZENIE PRZEPISÓW PRAWA (art. 228 §3) → 1-10 lat — ⚠️
@@ -78,8 +81,8 @@ tej funkcji?
 │
 ├─ Wypadek mniejszej wagi (art. 229 §2) → do 2 lat
 │
-├─ Korzyść w celu SKŁONIENIA do naruszenia przepisów (art. 229 §3) →
-│  1-10 lat
+├─ Korzyść w celu SKŁONIENIA do naruszenia przepisów prawa albo ZA ich
+│  naruszenie (art. 229 §3) → 1-10 lat
 │
 ├─ Korzyść ZNACZNEJ WARTOŚCI (art. 229 §4) → 2-15 lat
 │
@@ -110,7 +113,9 @@ tej samej bezkarności co przy art. 229.
 
 ```
 START: Czy sprawca POWOŁUJE SIĘ NA WPŁYWY w instytucji państwowej,
-samorządowej, międzynarodowej lub krajowej organizacji, lub WZBUDZA
+samorządowej, międzynarodowej lub krajowej organizacji, jednostce dysponującej
+środkami publicznymi, przedsiębiorstwie państwowym lub spółce handlowej z
+udziałem Skarbu Państwa, samorządu lub państwowej osoby prawnej, lub WZBUDZA
 PRZEKONANIE o istnieniu takich wpływów (niekoniecznie prawdziwych)?
 │
 ├─ ...i podejmuje się (za korzyść majątkową/osobistą lub jej obietnicę)
@@ -121,11 +126,12 @@ PRZEKONANIE o istnieniu takich wpływów (niekoniecznie prawdziwych)?
 │
 ├─ Wypadek mniejszej wagi (art. 230 §2) → do 2 lat
 │
-└─ ODWROTNA STRONA — UDZIELENIE korzyści osobie powołującej się na
-   wpływy (art. 230a KK, "czynne" płatna protekcja) → 6 m-cy – 8 lat
-   (§1), typ mniejszej wagi (§2) do 2 lat, ZE ZBLIŻONYM czynnym żalem
-   jak przy art. 229 §6 (art. 230a §3 — analogiczny mechanizm, weryfikuj
-   dokładne brzmienie)
+└─ ODWROTNA STRONA — UDZIELENIE lub obietnica korzyści za pośrednictwo
+   (art. 230a KK, "czynna" płatna protekcja), ale TYLKO gdy ma ono polegać na
+   BEZPRAWNYM wywarciu wpływu na osobę pełniącą funkcję publiczną → 6 m-cy –
+   8 lat (§1), typ mniejszej wagi (§2) do 2 lat; czynny żal jak w art. 229 §6
+   (art. 230a §3: korzyść lub obietnicę przyjęto, zawiadomienie i ujawnienie
+   wszystkich istotnych okoliczności, zanim organ się dowiedział)
 ```
 
 ⚠️ **Płatna protekcja a łapownictwo — różnica testowa:** jeśli osoba
@@ -148,8 +154,9 @@ lub prywatnego?
 │
 ├─ Typ podstawowy — umyślny (art. 231 §1) →
 │  do 3 lat — ⚠️ NIE WYMAGA korzyści majątkowej jako znamienia (różnica
-│  od 228-230) — wystarczy sama szkoda wynikająca z przekroczenia
-│  uprawnień/zaniechania obowiązków
+│  od 228-230) — wystarczy konkretne niebezpieczeństwo szkody w interesie
+│  publicznym lub prywatnym wskutek przekroczenia uprawnień/niedopełnienia
+│  obowiązków; sama szkoda nie musi nastąpić (SN I KZP 24/12)
 │
 ├─ Działanie W CELU OSIĄGNIĘCIA KORZYŚCI MAJĄTKOWEJ LUB OSOBISTEJ
 │  (art. 231 §2) → od roku do 10 lat (surowszy niż §1 — tu KORZYŚĆ jest
@@ -182,6 +189,19 @@ potwierdzenia na isap.sejm.gov.pl przed użyciem w piśmie (PRAWO-HARDGATE).
 
 ---
 
+## 6. ZAKAZ PRACY W SEKTORZE PUBLICZNYM (art. 41 §1aa–1b KK)
+
+- Osoba pełniąca funkcję publiczną skazana z art. 228 §1 i 3–6, art. 230 §1
+  albo art. 230a §1 → sąd OBLIGATORYJNIE orzeka zakaz zajmowania stanowisk,
+  wykonywania zawodów lub pracy (także na zleceniu lub umowie o dzieło) w organach
+  i instytucjach państwowych i samorządowych oraz w spółkach z co najmniej 10%
+  udziałem Skarbu Państwa lub samorządu (§1aa).
+- Inna osoba skazana z art. 229 §1 i 3–5, art. 230 §1 albo art. 230a §1 →
+  taki sam zakaz FAKULTATYWNIE (§1ab).
+- Ponowne skazanie w warunkach §1aa → zakaz DOŻYWOTNI (§1b).
+
+---
+
 ## CROSS-REFERENCJE
 
 - Korupcja w sektorze prywatnym (menadżer/pracownik spółki, art. 296a)
@@ -189,9 +209,7 @@ potwierdzenia na isap.sejm.gov.pl przed użyciem w piśmie (PRAWO-HARDGATE).
 - Zmowa przetargowa jako odrębne przestępstwo (art. 305) →
   `mod-KK-art305-zmowa-przetargowa-karna.md`.
 - Odpowiedzialność podmiotów zbiorowych za czyny korupcyjne popełnione
-  przez osoby działające w ich imieniu → `mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md`
-  (⚠️ ten moduł obecnie NIE wymienia art. 228-231 wprost — do
-  uzupełnienia w przyszłej sesji jako cross-ref zwrotny).
+  przez osoby działające w ich imieniu → `mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md`.
 - Perspektywa compliance/prewencyjna (ABMS, ISO 37001, due diligence) →
   `dr-15-compliance-iso-governance-audyt/modules/mod-ISO-37001-antykorupcja.md`
   (ten moduł dr-03 dostarcza analizę ZNAMION przestępstwa, tamten —

@@ -16,10 +16,10 @@ Stosuje rozporządzenie (WE) nr 1223/2009 — tam są obowiązki materialne (oso
 
 ## 1. Obowiązki krajowe (rozdział 2)
 
-- Dokumentacja produktu dostępna dla organów (art. 3).
+- Dokumentacja produktu udostępniana organom — po polsku lub angielsku; część B raportu bezpieczeństwa tylko po polsku (art. 3; kara — art. 45).
 - Oznakowanie w języku polskim; produkty nieopakowane lub pakowane w miejscu sprzedaży — informacje na pojemniku lub opakowaniu ekspozycyjnym (art. 4).
 - Obrót tylko do upływu daty minimalnej trwałości (art. 5).
-- Wykaz zakładów wytwarzających — prowadzi państwowy powiatowy inspektor sanitarny; wytwórca składa wniosek o wpis (art. 6–7).
+- Wykaz zakładów wytwarzających — prowadzi państwowy powiatowy inspektor sanitarny; wytwórca składa wniosek o wpis w 30 dni od rozpoczęcia działalności w zakładzie, zmianę danych zgłasza w 30 dni (art. 6 ust. 4 i 7, art. 7; kara — art. 43).
 
 ## 2. Ciężkie działania niepożądane (rozdział 3)
 

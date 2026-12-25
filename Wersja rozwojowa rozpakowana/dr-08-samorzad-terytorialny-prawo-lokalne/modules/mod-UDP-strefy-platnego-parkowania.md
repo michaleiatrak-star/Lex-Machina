@@ -18,7 +18,7 @@
 |---|---|---|---|
 | Ustawa o drogach publicznych (UDP) | **Dz.U. 2025 poz. 889 t.j.** ze zm. Dz.U. 2026 poz. 815 (od 4.07.2026), 982 (od 21.09.2026) | art. 13, 13b, 13f | Aktualny t.j. — weryfikuj ELI (RZĄD 1). Poz. 815 dodała wyłącznie art. 20i (czasowe ograniczenia ruchu w sytuacji kryzysowej) — bez wpływu na SPP/ŚSPP |
 | Ustawa o postępowaniu egzekucyjnym w administracji (UPEA) | Dz.U. 2026 poz. 1311 t.j. | art. 33 (zarzuty) | Obrona w egzekucji |
-| KW | Dz.U. 2026 poz. 1372 t.j. | art. 92 §1 | Wykroczenie — brak biletu |
+| KW | Dz.U. 2026 poz. 1372 t.j. | art. 92 §1 | Niezastosowanie się do znaku drogowego (np. zakaz postoju); sam brak opłaty w SPP/ŚSPP nie jest tym wykroczeniem — skutkiem jest opłata dodatkowa (art. 13f UDP) |
 | KPA | Dz.U. 2025 poz. 1691 | art. 189a i n. | Nie dotyczy bezpośrednio opł. park. |
 
 ```
@@ -42,8 +42,8 @@ Opłata parkingowa i opłata dodatkowa za postój w SPP/ŚSPP:
 LINIA NSA (konsekwentna — weryfikuj orzeczenia.nsa.gov.pl):
   → Wyrok WSA Białystok II SA/Bk 159/24 z 28.05.2024: nie ma przepisu umożliwiającego
     skarżenie działalności zarządcy drogi w zakresie pobierania opłaty dodatkowej art. 13f UDP;
-    kwestionowanie możliwe WYŁĄCZNIE w postępowaniu egzekucyjnym (parafraza, nie cytat;
-    potwierdzone wtórnie: infor.pl, 2026-12-23; CBOSA niedostępna)
+    skarga na niedopuszczalność zażalenia oddalona; kwestionowanie dopiero w postępowaniu
+    egzekucyjnym (parafraza, nie cytat; pełny tekst: kopia anylawyer.com, 2026-12-24; CBOSA niedostępna)
   → Obrona: ZARZUT w sprawie egzekucji, do WIERZYCIELA przez organ egzekucyjny (art. 33 § 1 UPEA);
     wniesiony w ciągu 7 dni od doręczenia odpisu TW ZAWIESZA egzekucję (art. 35 § 1 UPEA)
 
@@ -82,13 +82,14 @@ SPP — Strefa Płatnego Parkowania (art. 13b ust. 1 UDP):
   → Decyzja: uchwała rady gminy na wniosek wójta/burmistrza/prezydenta
 
 ŚSPP — Śródmiejska Strefa Płatnego Parkowania (art. 13b ust. 1a + 2a UDP):
-  → Postój TAKŻE w WEEKENDY i święta (NIE tylko dni robocze)
+  → Opłata w określone dni lub codziennie — uchwała MOŻE objąć także weekendy i święta (sprawdź uchwałę)
   → Obszar: "zgrupowanie intensywnej zabudowy funkcjonalnego śródmieścia"
   → Stawki: wyższe (do 0,45% płacy min. za pierwszą godzinę = 3× max SPP)
   → Uzdrowiska: strefa A i B
 
 KTO USTANAWIA:
-  → Rada gminy (rada miasta) uchwałą na wniosek wójta/burmistrza/prezydenta
+  → Rada gminy (rada miasta) uchwałą na wniosek wójta/burmistrza/prezydenta, zaopiniowany przez organy
+    zarządzające drogami i ruchem na drogach (art. 13b ust. 3); ŚSPP: uprzednia analiza rotacji (ust. 2b)
   → Uchwała = akt prawa miejscowego (art. 87 ust. 2 Konstytucji)
   → Uchwała musi określać: granice, wysokość opłat, zasady pobierania,
     ewentualne abonamentowe/zerowe stawki, opłatę dodatkową
@@ -109,8 +110,7 @@ OPŁATA DODATKOWA (art. 13f UDP):
   → Za NIEUISZCZENIE opłaty za postój
   → Określa: RADA GMINY uchwałą
   → Max (art. 13f ust. 2): 10% płacy min. — 2026: 480,60 zł; 2027: 495,00 zł (2025: 466,60 zł)
-  → UPRAWNIENIE do ulgowej stawki: gdy zapłacono za SPP zamiast ŚSPP
-    (niektóre gminy stosują 50% opłaty dodatkowej — weryfikuj lokalną uchwałę)
+  → Niższa opłata dodatkowa (np. za szybką zapłatę) tylko, gdy przewiduje ją uchwała; ustawa ulg nie zna
 
 ZWOLNIENIA OD OPŁAT (art. 13 ust. 3 UDP — weryfikuj pełną listę):
   → Pojazdy Sił Zbrojnych RP / sił zbrojnych obcych (gdy umowa)
@@ -172,7 +172,7 @@ NAJSKUTECZNIEJSZE ARGUMENTY w sprawach parkingowych:
   □ Pojazd był uprawniony do zwolnienia z mocy prawa (służby ratownicze itp.)
   □ Brak właściwego oznakowania (znak D-44/D-44b) w miejscu postoju
   □ Uchwała gminy wadliwa (niezgodna z UDP) — argument do zaskarżenia uchwały
-  □ Przedawnienie — art. 40d ust. 3 UDP (nie art. 70 OP)
+  □ Przedawnienie — 5 lat od końca roku, w którym opłata powinna być uiszczona (art. 40d ust. 3 UDP, nie art. 70 OP)
 
 ORGAN ROZPATRUJĄCY ZARZUTY:
   → WIERZYCIEL (zarząd / zarządca drogi) — organ egzekucyjny tylko przekazuje zarzut (art. 34 § 1–2 UPEA)
@@ -188,7 +188,7 @@ Parking na terenie galerii, osiedla, centrum handlowego = NIE podlega UDP
   → Zasady określone w regulaminie parkingu (tabela/tablice)
   → Spór: droga cywilna (sąd powszechny) lub ADR
   → KLAUZULE ABUZYWNE: jeśli stawka kary nieproporcjonalna (art. 385¹ KC)
-  → Rejestr klauzul niedozwolonych: rejestr.uokik.gov.pl
+  → Dawny rejestr klauzul (rejestr.uokik.gov.pl): od 18.04.2026 tylko materiał historyczny (art. 9 i 12 ustawy Dz.U. 2015 poz. 1634)
   → Decyzje UOKiK ws. parkingów: uokik.gov.pl
 
 POPULARNE SCHEMATY PRYWATNYCH PARKINGOW:
@@ -204,7 +204,7 @@ POPULARNE SCHEMATY PRYWATNYCH PARKINGOW:
 ## 4. KARTA PARKINGOWA
 
 ```
-Podstawa: art. 8 ust. 1–1b Prawo o ruchu drogowym (weryfikuj w ELI (RZĄD 1) — Dz.U. 2024 poz. 1251)
+Podstawa: art. 8 ust. 1–4 Prawo o ruchu drogowym (weryfikuj w ELI (RZĄD 1) — Dz.U. 2024 poz. 1251)
 Organ wydający: przewodniczący powiatowego zespołu ds. orzekania o niepełnosprawności (art. 8 ust. 4 PRD)
 
 UPRAWNIENIA Z KARTY PARKINGOWEJ:
@@ -213,7 +213,7 @@ UPRAWNIENIA Z KARTY PARKINGOWEJ:
   → Opłata w SPP/ŚSPP: zwolnienie tylko, gdy przewiduje je uchwała rady gminy (sprawdź warunki:
     koperta, widoczność karty)
   ⚠️ Karta nie zwalnia z parkowania w miejscach zabronionych (bezwzględny zakaz)
-  ⚠️ Karta za szybą — musi być czytelna dla kontrolera (wyrok WSA Białystok 2024)
+  ⚠️ Karta za przednią szybą — widoczne zabezpieczenia, numer i data ważności muszą dać się odczytać (art. 8 ust. 3 PRD)
 
 ODMOWA UZNANIA KARTY przez zarządcę:
   → Najpierw: dokumentacja fotograficzna karty w pojeździe (własne zdjęcia)
@@ -234,7 +234,8 @@ KTO MOŻE ZASKARŻYĆ:
 
 PODSTAWY ZASKARŻENIA:
   □ Stawki powyżej maksimum z UDP (art. 13b ust. 4)
-  □ Strefa ustalona bez wymaganej analizy ruchu/deficytu miejsc
+  □ ŚSPP ustalona bez uprzedniej analizy rotacji (art. 13b ust. 2b — wymóg tylko dla ŚSPP); SPP lub ŚSPP bez
+    znacznego deficytu miejsc postojowych (ust. 2, 2a) albo bez opinii zarządzających drogami i ruchem (ust. 3)
   □ Brak wymaganych elementów uchwały
   □ Uchwała wprowadzona bez zachowania wymaganej procedury
 

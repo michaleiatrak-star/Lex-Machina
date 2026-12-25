@@ -28,15 +28,16 @@ source_policy: "RZĄD 1 only"
 ## 3. Porozumienie albo zasady standardowe
 
 - Porozumienie w formie pisemnej lub elektronicznej pod rygorem nieważności, treść minimalna (art. 27–28).
-- Standardowe zasady uczestnictwa — w przypadkach z art. 31 (m.in. uchwała organów o bezpośrednim podleganiu zasadom standardowym), od dnia przekształcenia, połączenia albo podziału w rozumieniu KSH; szczególne warunki dla połączenia (art. 32); informacja dla pracowników (art. 33); art. 30, 34–35. Zespół przedstawicielski dzieli miejsca w radzie (art. 36–44).
+- Standardowe zasady uczestnictwa — w przypadkach z art. 31 (m.in. uchwała organów o bezpośrednim podleganiu zasadom standardowym), od dnia przekształcenia, połączenia albo podziału w rozumieniu KSH; szczególne warunki dla połączenia (art. 32); informacja dla pracowników (art. 33); art. 30, 35. Wyjątek: gdy w żadnej ze spółek nie stosowano form uczestnictwa, nie ma obowiązku przyjęcia zasad standardowych; organ niezwłocznie informuje o tym pracowników z uzasadnieniem (art. 34). Zespół przedstawicielski dzieli miejsca w radzie (art. 36–44).
 - Przedstawiciele pracowników z Polski w radzie — art. 45–46.
 
 ## 4. Ochrona i sankcje
 
-- Poufność (art. 47–50; spory o tajemnicę — sąd, odpowiednio KPC).
-- Ochrona stosunku pracy członków SZN, zespołu przedstawicielskiego i przedstawicieli w radzie: bez zgody zarządu zakładowej organizacji związkowej albo okręgowego inspektora pracy pracodawca nie może wypowiedzieć, rozwiązać ani niekorzystnie zmienić warunków (art. 51); zwolnienie od pracy z zachowaniem wynagrodzenia jak członek zarządu zakładowej organizacji związkowej (art. 52).
+- Poufność (art. 47–50; zwolnienie z poufności — wniosek do sądu rejonowego – sądu gospodarczego, art. 47 ust. 3; odpowiednio KPC).
+- Ochrona stosunku pracy członków SZN, zespołu przedstawicielskiego i przedstawicieli w radzie: bez zgody zarządu zakładowej organizacji związkowej albo okręgowego inspektora pracy pracodawca nie może wypowiedzieć, rozwiązać ani niekorzystnie zmienić warunków (art. 51 ust. 1); na zgodę lub odmowę 14 dni od pisemnego zawiadomienia z przyczyną, a milczenie oznacza zgodę TYLKO zarządu organizacji związkowej, nie inspektora (ust. 2–3); zwolnienie od pracy z zachowaniem wynagrodzenia jak członek zarządu zakładowej organizacji związkowej (art. 52).
 - Informacja dla ministra właściwego do spraw pracy w 30 dni od przekształcenia, połączenia albo podziału (art. 54).
-- Odpowiedzialność karna za utrudnianie utworzenia lub działania zespołów i dyskryminację ich członków (art. 55).
+- Grzywna albo ograniczenie wolności za utrudnianie utworzenia lub działania zespołów, dyskryminację ich członków i przedstawicieli w radzie oraz nieprzekazanie informacji z art. 54; tryb wykroczeniowy, oskarżycielem jest inspektor pracy (art. 55).
+- Uczestnictwo chronione przy kolejnych przekształceniach, połączeniach i podziałach przez 4 lata (art. 53).
 
 ## 5. Powiązania
 

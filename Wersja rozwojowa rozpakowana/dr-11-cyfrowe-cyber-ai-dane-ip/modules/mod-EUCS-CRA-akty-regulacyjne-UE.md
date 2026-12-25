@@ -8,17 +8,21 @@
 ## Akt prawny / źródło
 - Cyber Resilience Act (CRA) — Rozp. (UE) 2024/2847
   Dz.Urz. UE L 2024/2847, wejście w życie: 10.12.2024 (dwudziesty dzień po publikacji z 20.11.2024, art. 71 ust. 1)
-  Stosowanie: stopniowe do 11.12.2027
+  Stosowanie: stopniowe, pełne od 11.12.2027
   Harmonogram (art. 71 ust. 2, art. 69):
     • od 11.06.2026 — rozdział IV (art. 35–51, notyfikacja jednostek) — STOSUJE SIĘ
     • **od 11.09.2026 — art. 14: zgłaszanie aktywnie wykorzystywanych podatności
-      i poważnych incydentów (wczesne ostrzeżenie w 24 godziny) — STOSUJE SIĘ,
+      i poważnych incydentów (wczesne ostrzeżenie w 24 godziny, zgłoszenie w 72 godziny,
+      sprawozdanie końcowe: podatność — 14 dni od udostępnienia środka naprawczego,
+      incydent — miesiąc od zgłoszenia) — STOSUJE SIĘ,
       także do produktów wprowadzonych do obrotu przed 11.12.2027 (art. 69 ust. 3)**
     • 11.12.2027 — pełne stosowanie (CE marking, ocena zgodności); produkty
       wprowadzone wcześniej — tylko po istotnej modyfikacji (art. 69 ust. 2)
   Sankcje (art. 64 CRA): do 15 mln EUR/2,5% obrotu (wymagania
     zasadnicze z zał. I oraz art. 13 i 14), do 10 mln EUR/2% (inne obowiązki), do 5 mln
-    EUR/1% (błędne informacje dla organów)
+    EUR/1% (błędne informacje dla organów) — w przedsiębiorstwie decyduje kwota wyższa.
+    Bez kary (art. 64 ust. 10): mikro- i mali producenci za niedotrzymanie terminu 24 godzin;
+    opiekunowie oprogramowania otwartego
   ✅ [VER: eur-lex.europa.eu, 2026-05-31; terminy pośrednie 2026-07-27]
 - Data Governance Act (DGA) — Rozp. (UE) 2022/868
   Stosowane od 24.09.2023
@@ -31,20 +35,24 @@
 
 ## Zakres
 **CRA (Cyber Resilience Act):** Wymagania cyberbezpieczeństwa dla produktów z elementami
-cyfrowymi (IoT, oprogramowanie komercyjne) — klasy I, II i krytyczne. CE marking
+cyfrowymi (IoT, oprogramowanie komercyjne) — klasy I, II i krytyczne; wyłączenia
+w art. 2 ust. 2–7 (m.in. wyroby medyczne, pojazdy, lotnictwo). CE marking
 w zakresie cyberbezpieczeństwa. Producenci i importerzy odpowiadają przez cały cykl życia.
 
 **Data Governance Act:** Reguluje ponowne wykorzystanie danych sektora publicznego,
 pośredników danych i altruizm danych (organizacje udostępniające dane dobrowolnie).
 
 **Data Act:** Prawo dostępu do danych generowanych przez produkty (IoT) dla użytkowników,
-obowiązki producentów urządzeń, umowy B2B dotyczące danych, przenoszenie danych do chmury.
+obowiązki producentów urządzeń (rozdział II co do zasady nie obejmuje produktów i usług mikro- i małych
+przedsiębiorstw — art. 7 ust. 1), umowy B2B dotyczące danych, przenoszenie danych do chmury.
 
 ## Zasady absolutne
 ```
 CRA:  Dotyczy produktów wprowadzanych do obrotu w UE od 11.12.2027; art. 14 (zgłaszanie) — wszystkich już od 11.09.2026
-DA:   Stosowany od 12.09.2025 — umowy na dane IoT wymagają weryfikacji pod kątem DA
-DGA:  Pośrednicy danych: rejestracja w organie krajowym (UKE / MC)
+DA:   Stosowany od 12.09.2025 — umowy na dane IoT wymagają weryfikacji pod kątem DA;
+      wyjątki czasowe z art. 50: projektowanie produktu (art. 3 ust. 1) — produkty wprowadzone po 12.09.2026;
+      nieuczciwe warunki umowne (rozdział IV) — umowy zawarte po 12.09.2025, a niektóre starsze od 12.09.2027
+DGA:  Pośrednicy danych: zgłoszenie do Prezesa UODO przed rozpoczęciem działalności (art. 11 DGA, art. 19 Dz.U. 2026 poz. 548)
 ```
 
 ## Połącz z

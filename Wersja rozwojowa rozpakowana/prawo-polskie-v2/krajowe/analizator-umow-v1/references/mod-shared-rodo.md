@@ -30,16 +30,19 @@ KLUCZOWY PRZEPIS — Art. 28 ust. 3 RODO:
   □ Charakter i cel przetwarzania
   □ Rodzaj danych osobowych i kategorie osób, których dane dotyczą
   □ Obowiązki i prawa administratora
-  □ Zakaz przetwarzania danych w innym celu niż wskazany przez administratora
+  □ Przetwarzanie wyłącznie na udokumentowane polecenie administratora, także co do przekazywania danych
+    do państwa trzeciego (lit. a) — sam zakaz przetwarzania w innym celu nie wystarcza
   □ Zobowiązanie do poufności osób przetwarzających dane
   □ Obowiązek wdrożenia środków bezpieczeństwa (art. 32 RODO)
   □ Warunki korzystania z podprocesora (podpowierzenie)
   □ Pomoc administratorowi w realizacji praw osób fizycznych
-  □ Pomoc przy naruszeniach bezpieczeństwa danych (art. 33–34 RODO)
+  □ Pomoc w wywiązaniu się z obowiązków z art. 32–36 RODO (bezpieczeństwo, naruszenia,
+    ocena skutków, uprzednie konsultacje — lit. f)
   □ Usunięcie lub zwrot danych po zakończeniu przetwarzania
   □ Udostępnienie wszelkich niezbędnych informacji + prawo do audytu
+  □ Forma pisemna, w tym elektroniczna (ust. 9)
   
-  SANKCJA za brak DPA: art. 83 ust. 4 RODO → do 10 000 000 EUR, a w przypadku przedsiębiorstwa do 2 % całkowitego rocznego światowego obrotu z poprzedniego roku obrotowego, **kwota wyższa** (obowiązki z art. 8, 11, 25–39, 42 i 43). ⚠️ Przy kilku naruszeniach w tych samych lub powiązanych operacjach — łączna kara nie przekracza pułapu za najpoważniejsze naruszenie (ust. 3). ✅ [VER] RZĄD 1 2026-09-17u — Cellar (Urząd Publikacji UE), polska wersja CELEX 32016R0679
+  SANKCJA za brak DPA: art. 83 ust. 4 RODO → do 10 000 000 EUR, a w przypadku przedsiębiorstwa do 2 % całkowitego rocznego światowego obrotu z poprzedniego roku obrotowego, **kwota wyższa** (obowiązki z art. 8, 11, 25–39, 42 i 43). ⚠️ Przy kilku naruszeniach w tych samych lub powiązanych operacjach — łączna kara nie przekracza pułapu za najpoważniejsze naruszenie (ust. 3). Jednostki sektora finansów publicznych, instytuty badawcze i NBP: do 100 000 zł, a jednostki z art. 9 pkt 13 ustawy o finansach publicznych: do 10 000 zł (art. 102 ust. 1 i 2 ustawy o ochronie danych osobowych). ✅ [VER] RZĄD 1 2026-09-17u — Cellar (Urząd Publikacji UE), polska wersja CELEX 32016R0679
   Przykłady kar UODO za brak/wadliwą umowę powierzenia — zweryfikuj aktualne decyzje: uodo.gov.pl/pl/decyzje-prezesa-uodo
 ```
 
@@ -67,10 +70,9 @@ TEST: Czy w związku z wykonaniem umowy głównej kontrahent będzie przetwarza�
 ALERT: Brak DPA przy faktycznym przetwarzaniu = naruszenie art. 28 RODO
   → Kara UODO + odpowiedzialność cywilna wobec osób których dane dotyczą
 
-STAWKA BŁĘDU (dodane 2026-07-30): udokumentowane przypadki kar administracyjnych
-rzędu ponad 1 mln EUR dotyczyły NIE TYLKO braku umowy powierzenia w ogóle, ale
-też przypadków gdzie umowa formalnie istniała, lecz nie odzwierciedlała faktycznego
-zakresu przetwarzania (np. nie wymieniała rzeczywiście używanych podprocesorów).
+STAWKA BŁĘDU: naruszenie art. 28 RODO zagrożone jest karą do 10 mln EUR albo 2% obrotu
+(art. 83 ust. 4 lit. a RODO), także gdy umowa formalnie istnieje, lecz nie odzwierciedla faktycznego
+zakresu przetwarzania (np. nie wymienia rzeczywiście używanych podprocesorów).
 Wniosek praktyczny: sama obecność klauzuli odsyłającej do "Załącznika DPA" w umowie
 głównej NIE jest wystarczająca — przy audycie zawsze weryfikuj, czy załącznik
 FAKTYCZNIE istnieje i pokrywa wszystkie elementy z checklisty RO.3 KROK 3, oraz czy
@@ -126,12 +128,14 @@ PUŁAPKA RO-1 — Klauzula "zgodności z RODO" bez treści (CRITICAL)
 
 PUŁAPKA RO-2 — Brak klauzuli podpowierzenia (HIGH RISK)
   PROBLEM: Umowa milczy o podprocesorach.
-  → Procesor może korzystać z sub-procesora (np. AWS, Google Cloud) bez zgody
+  → Milczenie umowy nie jest zgodą: procesor nie może korzystać z sub-procesora (np. AWS, Google Cloud); gdy mimo to z niego korzysta, administrator nie ma nad tym kontroli
   → Naruszenie art. 28 ust. 2 RODO
   → Ryzyko: dane trafiają do krajów trzecich bez standardowych klauzul (SCC)
   REKOMENDACJA:
     "§X. Procesor może korzystać z usług podprocesora wyłącznie za uprzednią
-     pisemną / ogólną zgodą Administratora. Lista zatwierdzonych podprocesora
+     [szczegółową / ogólną] pisemną zgodą Administratora. [Przy zgodzie ogólnej: Procesor
+     informuje o każdej zamierzonej zmianie podprocesorów z [14]-dniowym wyprzedzeniem,
+     a Administrator może wyrazić sprzeciw.] Lista zatwierdzonych podprocesora
      stanowi Załącznik nr [Y]. Procesor zobowiązuje każdego podprocesora do
      zachowania obowiązków ochrony danych co najmniej równoważnych niniejszej
      Umowie. Za działania podprocesora Procesor odpowiada jak za własne."
@@ -163,7 +167,8 @@ PUŁAPKA RO-2 — Brak klauzuli podpowierzenia (HIGH RISK)
 PUŁAPKA RO-3 — Termin powiadomienia o naruszeniu dłuższy niż 72h (CRITICAL)
   PROBLEM: "Procesor powiadomi Administratora o naruszeniu w terminie 7 dni."
   → Art. 33 ust. 1 RODO: zgłoszenie bez zbędnej zwłoki, w miarę możliwości nie później niż 72 h po STWIERDZENIU naruszenia; brak obowiązku przy mało prawdopodobnym ryzyku (✅ [VER] RZĄD 1 2026-09-17q — EUR-Lex, tekst skonsolidowany 02016R0679)
-  → Jeśli Procesor powiadamia po 7 dniach → Administrator nie zdąży z notyfikacją
+  → Art. 33 ust. 2 RODO: procesor zgłasza naruszenie administratorowi BEZ ZBĘDNEJ ZWŁOKI (nie ma
+    własnych 72 h) → termin 7 dni jest z tym sprzeczny i opóźnia ochronę osób oraz notyfikację
   REKOMENDACJA:
     "§X. Procesor zgłasza Administratorowi każde naruszenie bezpieczeństwa
      danych osobowych nie później niż w terminie 24 godzin od powzięcia
@@ -187,7 +192,8 @@ PUŁAPKA RO-5 — Brak prawa do audytu (MEDIUM RISK)
   REKOMENDACJA:
     "§X. Administrator jest uprawniony do przeprowadzenia audytu lub inspekcji
      przetwarzania danych przez Procesora, z zachowaniem [14]-dniowego terminu
-     powiadomienia, nie częściej niż raz w roku, w godzinach pracy Procesora.
+     powiadomienia, w godzinach pracy Procesora, planowo raz w roku, a ponadto w razie
+     naruszenia, uzasadnionego podejrzenia niezgodności lub żądania organu nadzorczego.
      Procesor zapewnia wszelką niezbędną pomoc przy audycie."
 ```
 
@@ -250,18 +256,24 @@ PUŁAPKA RO-5 — Brak prawa do audytu (MEDIUM RISK)
    d) Czas przetwarzania: przez czas trwania Umowy.
 
 2. OBOWIĄZKI PROCESORA. Procesor zobowiązuje się do:
-   a) przetwarzania danych wyłącznie na udokumentowane polecenie Administratora;
+   a) przetwarzania danych wyłącznie na udokumentowane polecenie Administratora,
+      także co do przekazywania do państwa trzeciego, chyba że obowiązek nakłada prawo
+      Unii lub państwa członkowskiego (wtedy Procesor uprzedza Administratora, o ile prawo
+      tego nie zabrania), oraz niezwłocznego informowania, że polecenie narusza RODO;
    b) zapewnienia, że osoby upoważnione do przetwarzania danych zobowiązały się
       do zachowania tajemnicy lub podlegają stosownym ustawowym obowiązkom
       zachowania tajemnicy;
    c) wdrożenia i utrzymania środków bezpieczeństwa zgodnie z art. 32 RODO;
-   d) poinformowania Administratora przed udzieleniem upoważnienia do korzystania
-      z usług podprocesora — wymagana [ogólna / uprzednia pisemna] zgoda;
-   e) udzielania Administratorowi pomocy przy realizacji praw osób fizycznych;
+   d) korzystania z usług podprocesora wyłącznie za uprzednią [szczegółową / ogólną]
+      pisemną zgodą Administratora; przy zgodzie ogólnej — informowania o każdej
+      zamierzonej zmianie z [14]-dniowym wyprzedzeniem, z prawem Administratora do sprzeciwu;
+   e) udzielania Administratorowi pomocy przy realizacji praw osób fizycznych oraz
+      wywiązywaniu się z obowiązków z art. 32–36 RODO;
    f) niezwłocznego, nie później niż w terminie [24] godzin, powiadamiania
       Administratora o wszelkich naruszeniach bezpieczeństwa danych osobowych;
    g) po zakończeniu Umowy: usunięcia lub zwrotu wszystkich danych na wybór
-      Administratora, z pisemnym potwierdzeniem w terminie [14] dni;
+      Administratora oraz usunięcia istniejących kopii, chyba że prawo Unii lub państwa członkowskiego
+      nakazuje przechowywanie danych, z pisemnym potwierdzeniem w terminie [14] dni;
    h) udostępnienia Administratorowi wszelkich informacji niezbędnych do
       wykazania zgodności z art. 28 RODO oraz umożliwienia przeprowadzenia
       audytów, z [14]-dniowym uprzedzeniem.

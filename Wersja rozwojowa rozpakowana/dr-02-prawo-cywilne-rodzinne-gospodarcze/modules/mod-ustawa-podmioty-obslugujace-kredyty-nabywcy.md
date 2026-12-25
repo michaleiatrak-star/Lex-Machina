@@ -15,26 +15,28 @@ source_policy: "RZĄD 1 only"
 ## 1. Zakres
 
 - Działalność w zakresie obsługi praw kredytodawcy z nieobsługiwanych umów o kredyt (NPL), prawa i obowiązki podmiotów obsługujących, dostawców usług obsługi, nabywców i przedstawicieli, nadzór KNF (art. 1).
-- Wyłączenia podmiotowe, m.in. banki krajowe, instytucje kredytowe i ich oddziały, wskazane fundusze i systemy ochrony, SKOK (art. 2). Definicje — art. 3.
+- Wyłączenia podmiotowe, m.in. banki krajowe, instytucje kredytowe i ich oddziały, wskazane fundusze i ich zarządzający, systemy ochrony, SKOK, instytucje pożyczkowe, a także czynności adwokatów, radców prawnych i komorników (art. 2). Definicje — art. 3.
+- Umowa o kredyt w rozumieniu ustawy to tylko finansowanie udzielone przez bank krajowy, instytucję kredytową lub jej oddział (art. 3); wierzytelność z pożyczki firmy pozabankowej nie podlega tej ustawie — oceniaj ją według KC i ustawy o kredycie konsumenckim.
 
 ## 2. Zezwolenie i rejestr
 
 - Obsługa kredytów wymaga zezwolenia KNF (art. 4 ust. 1; rozdział 2).
 - Rejestr podmiotów obsługujących kredyty prowadzony przez KNF i publikowany na stronie KNF (art. 9–10).
 - Działalność transgraniczna i oddziały w UE (rozdział 4, art. 14 i nast.).
-- Nabywca z państwa członkowskiego wyznacza do obsługi NPL wobec konsumenta bank krajowy, oddział instytucji kredytowej albo podmiot obsługujący kredyty (art. 20 ust. 1); nabywca z państwa trzeciego — przedstawiciel (art. 24).
+- Nabywca z państwa członkowskiego wyznacza do obsługi NPL wobec konsumenta bank krajowy, oddział instytucji kredytowej albo podmiot obsługujący kredyty (art. 20 ust. 1); nabywca spoza UE ustanawia przedstawiciela w Polsce (art. 24), a ten wyznacza obsługującego także przy kredytach mikro-, małych i średnich przedsiębiorców (art. 20 ust. 2); zbycie NPL przez nabywcę bez przedstawiciela jest nieważne (art. 24 ust. 3).
 - Powierzenie czynności dostawcy usług — umowa pisemna (art. 23).
 
 ## 3. Kredytobiorca (najczęstsze pytania)
 
 - Wobec kredytobiorcy: dobra wiara, uczciwość, profesjonalizm; jasne i zgodne z prawdą informacje; ochrona danych; komunikacja bez nękania, przymusu i bezprawnego nacisku (art. 26 ust. 1).
-- Obowiązki informacyjne przy przeniesieniu praw kredytodawcy — art. 26 ust. 2 i rozdział 8.
+- Informacja o przeniesieniu praw kredytodawcy — bezpłatnie w 21 dni od przeniesienia i przed pierwszą czynnością obsługi, także na żądanie kredytobiorcy (art. 26 ust. 2–3); zawiera m.in. kwotę z podziałem na kapitał, odsetki i koszty oraz rachunek do wpłat.
+- Podmiot obsługujący kredyty nie może przyjmować ani przechowywać środków od kredytobiorców (art. 18) — wpłata tylko na rachunek wskazany w informacji.
 - Informacje dla potencjalnego nabywcy w negocjacjach (art. 72 KC) na trwałym nośniku (art. 25).
 - Zarzuty kredytobiorcy wobec nabywcy (abuzywność, przedawnienie, wysokość długu) oceniaj według KC i ustawy o kredycie konsumenckim — ustawa nie zmienia treści stosunku kredytowego.
 
 ## 4. Nadzór i sankcje
 
-- Nadzór KNF: środki nadzorcze i kary (art. 30–38), kontrola (art. 39–41), współpraca z organami UE (art. 33–34, 42–43); cofnięcie zezwolenia (art. 35).
+- Nadzór KNF: środki nadzorcze i kary (art. 30–38), kontrola (art. 39–41), współpraca z organami UE (art. 33–34, 42–43); cofnięcie zezwolenia: na wniosek podmiotu (art. 35), za naruszenia (art. 31 ust. 3, art. 36); wygaśnięcie (art. 8).
 - Informowanie KNF przez nabywcę o pierwszym nabyciu i zbyciu ostatniego NPL — 7 dni (art. 27 ust. 1).
 - Opłaty na nadzór (art. 44 i nast.), tajemnica zawodowa (art. 49).
 - Karne: działalność bez zezwolenia — grzywna do 5 000 000 zł albo pozbawienie wolności od 3 miesięcy do lat 5 (art. 50); ujawnienie tajemnicy (art. 51); dokumentacja (art. 52).

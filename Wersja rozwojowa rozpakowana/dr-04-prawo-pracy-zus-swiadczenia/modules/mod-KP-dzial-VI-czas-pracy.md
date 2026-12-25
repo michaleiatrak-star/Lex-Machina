@@ -47,7 +47,8 @@ pracowników mogą mieć różne "doby pracownicze").
 
 **System równoważnego czasu pracy:** dobowy wymiar może być WYDŁUŻONY
 (nawet do 12, a w niektórych systemach do 24 godzin) w zamian za
-dodatkowe dni wolne lub krótsze inne dni robocze — łączny czas pracy
+dodatkowe dni wolne lub krótsze inne dni robocze, w okresie rozliczeniowym co do zasady
+do 1 miesiąca (art. 135–137; dłuższy: art. 135 § 2–3 i art. 129 § 2) — łączny czas pracy
 w okresie rozliczeniowym musi pozostać zgodny z normami art. 129.
 
 ---
@@ -87,6 +88,8 @@ nadliczbowych.
    ZAKOŃCZENIU okresu rozliczeniowego (praca >40h w danym tygodniu
    NIE zawsze jest nadgodziną — zależy od bilansu całego okresu)
 ```
+Niepełny etat: godziny ponad wymiar z umowy dają dodatek dopiero po przekroczeniu liczby godzin
+ustalonej w umowie o pracę (art. 151 § 5).
 
 ⚠️ **Zasada zapobiegania podwójnemu naliczeniu:** przekroczenie obu norm
 w tym samym okresie NIE skutkuje naliczeniem dwóch dodatków za te same
@@ -126,7 +129,10 @@ ok. 8h nadgodzin/tydzień × liczba tygodni w okresie, z korektą o urlopy).
 
 **Ograniczenia podmiotowe:**
 ```
-□ Pracownicy w CIĄŻY — nadgodziny i praca nocna BEZWZGLĘDNIE zakazane (art. 178 §1)
+□ Pracownicy w CIĄŻY — nadgodziny i praca nocna BEZWZGLĘDNIE zakazane (art. 178 §1);
+  także w systemach przedłużonych (np. równoważnym 12 h) najwyżej 8 h na dobę, z zachowaniem
+  wynagrodzenia (art. 148 pkt 2); tak samo stanowiska z przekroczeniem NDS/NDN (pkt 1)
+□ MŁODOCIANI — nadgodziny i praca nocna zakazane (art. 203 §1)
 □ Pracownik wychowujący dziecko do ukończenia 8 LAT — nadgodziny, praca nocna
   WYŁĄCZNIE za ZGODĄ (art. 178 §2); próg 4 lat dotyczy tylko dobowej normy 8 h
   w systemach przedłużonych (art. 148 pkt 3)
@@ -154,6 +160,13 @@ BEZ WNIOSKU pracownika (z inicjatywy pracodawcy) — czas wolny w wymiarze
   wolnego), udzielany W TYM SAMYM okresie rozliczeniowym
 ```
 
+⚠️ **Bez wynagrodzenia i dodatku (art. 151⁴):** pracownicy zarządzający zakładem w imieniu
+pracodawcy i kierownicy wyodrębnionych komórek za pracę w razie konieczności poza normalnymi
+godzinami; kierownikom komórek należą się za niedzielę i święto, jeżeli nie dostali dnia wolnego.
+
+**Praca w dniu wolnym z pięciodniowego tygodnia (np. w sobotę):** inny DZIEŃ WOLNY do końca okresu
+rozliczeniowego, w terminie uzgodnionym z pracownikiem (art. 151³).
+
 Pracownikom pracującym STALE poza zakładem pracy wynagrodzenie z dodatkiem za
 nadgodziny można zastąpić RYCZAŁTEM (art. 151¹ §4). Art. 151⁵ dotyczy DYŻURU:
 nie wlicza się do czasu pracy, jeżeli pracownik nie pracował; poza dyżurem domowym
@@ -180,7 +193,8 @@ pracownicze.md`).
   3 h na dobę lub 1/4 czasu pracy w okresie rozliczeniowym (§2).
 - Dodatek nocny: 20% stawki godzinowej z minimalnego wynagrodzenia (art. 151⁸ §1).
 - Niedziela: dzień wolny w 6 dni przed lub po, inaczej do końca okresu rozliczeniowego, a w
-  braku — dodatek 100% za godzinę; święto: dzień wolny w okresie rozliczeniowym (art. 151¹¹).
+  braku — dodatek 100% za godzinę; święto: dzień wolny w okresie rozliczeniowym, w braku — też
+  dodatek 100% (art. 151¹¹ § 1–3).
 
 ---
 
@@ -201,7 +215,7 @@ pracownicze.md`).
 □ Ustal, czy pracownik dostał dodatek (50%/100%) czy czas wolny —
   i czy proporcja czasu wolnego (1:1 na wniosek, 1:1,5 z inicjatywy
   pracodawcy) była prawidłowa
-□ Sprawdź ograniczenia podmiotowe (ciąża, dziecko do 8 lat, niepełnosprawność)
+□ Sprawdź ograniczenia podmiotowe (ciąża, młodociany, dziecko do 8 lat, niepełnosprawność)
 □ Sprawdź PRZEDAWNIENIE roszczenia o dodatek za nadgodziny — 3 lata,
   patrz `mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie.md`
 ```
@@ -217,8 +231,8 @@ pracownicze.md`).
 - **`mod-ustawa-rehabilitacja-PFRON.md`** — ograniczenia nadgodzin dla
   pracowników z niepełnosprawnością.
 - **`mod-ustawa-PIP-inspekcja-pracy.md`** — kontrola PIP w zakresie
-  czasu pracy; podwyższone kary (do 90 000 zł) po reformie 2026 za
-  naruszenia przepisów o czasie pracy.
+  czasu pracy; grzywna za naruszenie przepisów o czasie pracy: od 2000 zł do
+  60 000 zł (art. 281 § 1 pkt 5 KP; 90 000 zł dotyczy tylko wypadku z § 2).
 
 ---
 

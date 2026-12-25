@@ -16,11 +16,12 @@
 ## OBIEKT LINIOWY (Prawo budowlane, wykładnia IZ6)
 ```
 = obiekt budowlany, którego charakterystycznym parametrem jest długość,
-w szczególności droga, linia kolejowa, wodociąg, kanał, gazociąg, ciepłociąg,
+w szczególności droga wraz ze zjazdami, droga kolejowa, wodociąg, kanał, gazociąg, ciepłociąg,
 rurociąg, linia i trakcja elektroenergetyczna, linia kablowa nadziemna
 i umieszczona bezpośrednio w ziemi, podziemna, wał przeciwpowodziowy,
-kanalizacja kablowa — PRZY CZYM kable w niej zainstalowane NIE stanowią
-obiektu budowlanego (orka2.sejm.gov.pl/IZ6.nsf/main/5A306280)
+kanalizacja kablowa — PRZY CZYM kable w niej zainstalowane, kable w kanale technologicznym
+i kable telekomunikacyjne dowieszone do istniejącej linii kablowej nadziemnej NIE stanowią
+obiektu budowlanego ani jego części (art. 3 pkt 3a PrBud; orka2.sejm.gov.pl/IZ6.nsf/main/5A306280)
 → Weryfikuj aktualne Prawo budowlane: ELI (RZĄD 1)
 ⚠️ Patrz też BAS-W10 (prawo-polskie-v2/krajowe/shared/ORKA-BAS-VIII-X-KADENCJA.md) — pełna wersja zweryfikowana
 ```
@@ -31,7 +32,12 @@ obiektu budowlanego (orka2.sejm.gov.pl/IZ6.nsf/main/5A306280)
 a) bez wymaganego pozwolenia na budowę, LUB
 b) bez wymaganego zgłoszenia, LUB
 c) pomimo wniesionego sprzeciwu
-→ Prawo budowlane: isap.sejm.gov.pl → procedura legalizacyjna art. 48 PrBud
+→ Prawo budowlane: isap.sejm.gov.pl → budowa obiektu lub jego części: art. 48 i nast. PrBud;
+  inne roboty budowlane: art. 50–51 PrBud, a gdy od zakończenia tych robót minęło co najmniej 10 lat —
+  art. 50 ust. 6: tylko kontrola zagrożenia dla życia lub zdrowia ludzi (art. 51 ust. 1 pkt 1 lub 2), a przy
+  istotnym odstąpieniu od pozwolenia lub projektu odpowiednio art. 49f–49i;
+  gdy od zakończenia budowy minęło co najmniej 20 lat:
+  uproszczone postępowanie legalizacyjne (art. 49f i nast. PrBud)
 ⚠️ Patrz też BAS-W09 (prawo-polskie-v2/krajowe/shared/ORKA-BAS-VIII-X-KADENCJA.md) — abolicja budowlana 2023,
   brak przedawnienia samowoli
 ```
@@ -60,8 +66,8 @@ DEDYKOWANY MODUŁ:
 OBIEKT BUDOWLANY (art. 3 pkt 1 Prawa budowlanego — weryfikuj aktualne brzmienie):
   Po nowelizacji z 20.02.2015 r. (Dz.U. poz. 443):
   "Obiekt budowlany to budynek, budowla bądź obiekt małej architektury,
-  wraz z instalacjami zapewniającymi możliwość użytkowania obiektu budowlanego
-  zgodnie z jego przeznaczeniem"
+  wraz z instalacjami zapewniającymi możliwość użytkowania obiektu
+  zgodnie z jego przeznaczeniem, wzniesiony z użyciem wyrobów budowlanych"
   → Weryfikuj: ELI (RZĄD 1) → Prawo budowlane Dz.U. 2026 poz. 524 art. 3
 
 BUDYNEK (def. z u.p.o.l. dla celów podatkowych — INT7.nsf/568AC194):
@@ -79,10 +85,11 @@ BUDOWLA (u.p.o.l. — dla celów podatku od nieruchomości):
 
 OBIEKT LINIOWY (interpelacja IZ6.nsf/5A306280):
   = obiekt budowlany o charakterystycznym parametrze długości:
-  droga + zjazdy, linia kolejowa, wodociąg, kanał, gazociąg, ciepłociąg, rurociąg,
+  droga wraz ze zjazdami, droga kolejowa, wodociąg, kanał, gazociąg, ciepłociąg, rurociąg,
   linia i trakcja elektroenergetyczna, linia kablowa nadziemna i w ziemi,
   wał przeciwpowodziowy, kanalizacja kablowa
-  ⚠️ KABLE zainstalowane w kanalizacji kablowej = NIE są obiektem budowlanym
+  ⚠️ KABLE w kanalizacji kablowej (także w kanale technologicznym i telekomunikacyjne dowieszone
+  do istniejącej linii nadziemnej) = NIE są obiektem budowlanym (art. 3 pkt 3a PrBud)
   → Nie wlicza się do wartości budowli dla celów podatku od nieruchomości
 
 SAMOWOLA BUDOWLANA — wykładnia ministerialna + orzecznicza:
@@ -90,7 +97,9 @@ SAMOWOLA BUDOWLANA — wykładnia ministerialna + orzecznicza:
   a) bez wymaganego pozwolenia na budowę, LUB
   b) bez wymaganego zgłoszenia (gdy wymagane), LUB
   c) pomimo sprzeciwu wniesionego przez organ
-  → Procedura legalizacyjna: art. 48 Prawa budowlanego
+  → Procedura legalizacyjna: art. 48 i nast. (obiekt lub jego część), art. 50–51 (inne roboty;
+    zakończone co najmniej 10 lat temu — art. 50 ust. 6),
+    art. 49f i nast. Prawa budowlanego (budowa zakończona co najmniej 20 lat temu)
 ```
 
 #### H.2.2 Decyzja o warunkach zabudowy (INT7.nsf/main/3E927897 — Ministerstwo)
@@ -99,19 +108,27 @@ SAMOWOLA BUDOWLANA — wykładnia ministerialna + orzecznicza:
 CHARAKTER PRAWNY decyzji WZ (art. 59–63 UPZP — wyjaśnienie ministerialne):
   "Decyzja o warunkach zabudowy NIE rodzi praw do terenu oraz nie narusza prawa
   własności i uprawnień osób trzecich."
-  → Organ właściwy: wójt, burmistrz, prezydent miasta
+  → Organ właściwy: wójt, burmistrz, prezydent miasta; na terenach zamkniętych wojewoda
+    (art. 60 ust. 1 i 3 UPZP)
+  → [OD 2027-01-01: 2026/781] decyzję WZ wydaje się tylko wnioskodawcy z prawem do dysponowania
+    nieruchomością na cele budowlane; do wniosku oświadczenie pod rygorem odpowiedzialności karnej
+    (art. 63 ust. 1a–1d UPZP); sprawy wszczęte i niezakończone wcześniej — art. 63 dotychczasowy
+    (art. 12 ustawy Dz.U. 2026 poz. 781)
   
   ANALIZA URBANISTYCZNA — obowiązkowy załącznik:
   → Organ wyznacza obszar analizowany wokół działki i przeprowadza analizę funkcji
     i cech zabudowy
-  → Wyniki = integralny załącznik do decyzji WZ
+  → Wyniki = załącznik do decyzji WZ z częścią tekstową i graficzną (§ 11 rozporządzenia,
+    Dz.U. 2024 poz. 1116 — zastąpiło rozporządzenie z 26.08.2003; dawne stosuje się tylko
+    według przepisu przejściowego tego rozporządzenia)
   → Brak wyników = wadliwe wydanie decyzji
   
 DECYZJA O POZWOLENIU NA BUDOWĘ — wykonalność (INT7.nsf):
   → Po wykreśleniu wyrazu "ostatecznej" możliwe rozpoczęcie na podstawie
     decyzji WYKONALNEJ (nie ostatecznej) gdy jedyną stroną jest inwestor
-  → Gdy więcej stron: decyzja musi mieć przymiot OSTATECZNOŚCI
-  → Weryfikuj: ELI (RZĄD 1) → Prawo budowlane art. 36 + KPA art. 130
+  → Gdy więcej stron: decyzja co do zasady musi mieć przymiot OSTATECZNOŚCI, chyba że jest zgodna
+    z żądaniem wszystkich stron albo wszystkie strony zrzekły się prawa do odwołania
+  → Weryfikuj: ELI (RZĄD 1) → Prawo budowlane art. 28 ust. 1 + KPA art. 130 § 4
 ```
 
 ---

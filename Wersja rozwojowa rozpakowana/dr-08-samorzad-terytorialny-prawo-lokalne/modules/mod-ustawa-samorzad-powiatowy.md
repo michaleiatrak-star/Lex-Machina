@@ -76,7 +76,7 @@ Rozdział 8 reguluje nadzór nad działalnością powiatu. Przy kontroli legalno
 
 ## 9. Miasto na prawach powiatu
 
-Miasto na prawach powiatu jest jedną JST wykonującą zadania gminy i powiatu. Nie traktuj go jako dwóch odrębnych osób prawnych.
+Miasto na prawach powiatu jest jedną JST (gminą) wykonującą zadania gminy i powiatu. Funkcje organów powiatu sprawują rada miasta i prezydent miasta (art. 92 ust. 1), a ustrój, działanie organów i nadzór określa USG, nie USP (art. 92 ust. 3). Nie traktuj go jako dwóch odrębnych osób prawnych.
 
 ## 10. Quality gate
 

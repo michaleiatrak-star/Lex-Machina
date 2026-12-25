@@ -40,7 +40,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | Inspekcja Weterynaryjna | `mod-ustawa-inspekcja-weterynaryjna` | 🟡 |
 | izby aptekarskie / zawód farmaceuty | `mod-ustawa-aptekarz-zawod` | 🟡 |
 | lekarz weterynarii / samorząd | `mod-ustawa-lekarz-weterynarii-zawod` | 🟡 |
-| psycholog / samorząd psychologów | moduł zawodów medycznych / psychologicznych | 🟡; wymaga kontroli temporalnej nowej ustawy 2026 |
+| psycholog / samorząd psychologów | `mod-ustawa-psycholog-zawod` | 🟡; wymaga kontroli temporalnej nowej ustawy 2026 |
 | ochrona zwierząt / hodowla | `mod-ustawa-hodowla-zdrowie-zwierzat` | 🟢/🟡 B+ |
 
 ## Akty spoza map — uzupełnienie 2026-12

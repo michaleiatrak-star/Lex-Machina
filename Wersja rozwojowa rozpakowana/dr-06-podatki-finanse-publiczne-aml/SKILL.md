@@ -1,6 +1,6 @@
 ---
 name: dr-06-podatki-finanse-publiczne-aml
-version: "3.99.59"
+version: "3.99.61"
 description: "Podatki, finanse publiczne i AML: Ordynacja podatkowa, PIT, CIT, VAT, akcyza, cło, KAS, finanse publiczne i obowiązki przeciwdziałania praniu pieniędzy."
 dependencies:
   requires:
@@ -99,7 +99,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   (jednostki budżetowe, IGB, fundusze celowe, klasyfikacja budżetowa) —
   weryfikuj aktualną treść tych rekordów przy sprawach JST
 - BAS-110 Absolwent CIS (ustawa o zatrudnieniu socjalnym, zmiana 2024)
-- BAS-125 ⚠️ CRU JSFP — Centralny Rejestr Umów (wejście 01.07.2026, brak progu kwotowego!)
+- BAS-125 ⚠️ CRU JSFP — Centralny Rejestr Umów (art. 34a–34b UFP; umowy będące zamówieniem, zawarte od 01.07.2026; 30 dni; brak progu kwotowego!)
 - BAS-W08 ⚠️⚠️ Podatek katastralny — NOWY projekt poselski Lewicy w Sejmie
   (20.03.2026): ≥3 lokale, stawka 0,5%→1,5% wartości. Stan: złożony, brak
   pierwszego czytania (06.2026). MF: brak prac rządowych, ale Sejm pracuje.
@@ -177,9 +177,9 @@ uzupełniania VAT):** w rdzeniu dodano Sekcję 7, domykającą CESOP
 (art. 110a-110e — próg 25 płatności transgranicznych/kwartał wobec
 tego samego odbiorcy, obowiązki dostawców usług płatniczych,
 powiązanie z wykrywalnością nieprawidłowości w e-commerce), wyroby
-medyczne (art. 145c-145d — WAŻNE ODKRYCIE: przepis przejściowy
-wygasł 27.05.2025 r., dziś ma charakter w większości historyczny —
-relewantny wyłącznie dla okresów rozliczeniowych sprzed tej daty),
+medyczne (art. 145c-145d — obowiązują bez daty końcowej w brzmieniu
+Dz.U. 2025 poz. 222: stawka obniżona dla wyrobów dawnego typu
+udostępnianych wg art. 120 ust. 4 MDR / art. 110 ust. 4 IVDR),
 centralizację VAT jednostek samorządu terytorialnego (WAŻNE ODKRYCIE
 STRUKTURALNE: to nie luka w samej ustawie o VAT, lecz odrębna ustawa
 z 2016 r. — geneza z wyroku TSUE C-276/14 Gmina Wrocław i uchwały NSA
@@ -535,8 +535,8 @@ przez cross-reference, bez duplikacji treści).
   [✓] NOWY  mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja
               (dodany 2026-08-12, iteracja VI audytu pokrycia VAT
                działami: art. 96-98 rejestracja/wykreślenie/przywrócenie,
-               art. 103-105d zapłata + pakiet paliwowy 5 dni + kaucja
-               gwarancyjna, art. 21 metoda kasowa, art. 14 remanent
+               art. 103-105a zapłata + pakiet paliwowy 5 dni [kaucja
+               gwarancyjna z art. 105b-105d UCHYLONA], art. 21 metoda kasowa, art. 14 remanent
                likwidacyjny — WSZYSTKIE dotąd nieobecne)
   [✓] NOWY  mod-VAT-platnicy-egzekucja-kasy-trojstronne
               (dodany 2026-08-12, iteracja VI: art. 18 + 106c komornik
@@ -598,8 +598,9 @@ przez cross-reference, bez duplikacji treści).
                sprzedaży detalicznej [W PEŁNI — potwierdzona ciągłość
                obowiązywania od 2021, PSD-1, właściwość organów, próg
                17 mln zł, stawki 0,8%/1,4%] W PEŁNI opracowane.
-               Podatek od gier i podatek tonażowy NADAL punkt
-               startowy — do kolejnego etapu)
+               Podatek od gier i podatek tonażowy: opracowane
+               2026-08-13 [ETAP 3]; część F: podatek od nadzwyczajnych
+               zysków ze zbycia paliw [Dz.U. 2026 poz. 1287])
   [✓] OK    mod-ustawa-ryczalt-przychody
               (2026-07-19: dodano logikę decyzyjną "ryczałt zamiast
                podatku" [kiedy się opłaca vs skala/liniowy] oraz
@@ -653,10 +654,9 @@ przez cross-reference, bez duplikacji treści).
                się 1.07.2023 r. z Dyrektora IAS Wrocław na Dyrektora
                KIS, poprzednia wersja podawała nieaktualny organ)
   [✓] OK    mod-alkohol-tyton-regulacja-sprzedazy
-              (v1.2, 2026-07-20: dodano sekcję DO MONITOROWANIA — 4
-               równoległe, konkurencyjne projekty zmian ustawy
-               alkoholowej [PSL, Lewica, Polska 2050, rządowy UD 147],
-               ŻADEN jeszcze nie jest prawem. Plus Część C —
+              (v1.2, 2026-07-20: dodano sekcję DO MONITOROWANIA — projekty zmian
+               ustawy alkoholowej, dziś HISTORYCZNA: zmianę uchwalono
+               [Dz.U. 2026 poz. 1703, od 1.06.2027 z wyjątkami]. Plus Część C —
                bimbrownictwo)
               (v1.1, 2026-07-20: dodano Część C — BIMBROWNICTWO [art.
                12a ustawy 2001 — KLUCZOWE: uchwała SN I KZP 23/04,
@@ -671,12 +671,12 @@ przez cross-reference, bez duplikacji treści).
                zrównane z tytoniem]. Przemyt/kontrabanda potwierdzone
                jako już dobrze pokryte, bez zmian. Odpowiedź na
                pytanie użytkownika)
-              (podatek akcyzowy, WIA, KKS celno-akcyzowe — Dz.U. 2025 poz. 126)
+              (podatek akcyzowy, WIA, KKS celno-akcyzowe — Dz.U. 2026 poz. 412 t.j.)
   [✓] NOWY  mod-UCC-clo-taryfa-celna
   [✓] OK    mod-clo-podroznych-limity-towary-zabronione
               (dodany 2026-07-19: strona KONSUMENCKA cła — limit
-               gotówki 10 000 EUR [rozporządzenie UE 2018/1672, złoto/
-               platyna BEZ progu], zwolnienia dla podróżnych [300/430
+               gotówki 10 000 EUR [rozporządzenie UE 2018/1672; złoto z zał. I
+               wlicza się do tego progu], zwolnienia dla podróżnych [300/430
                EUR, normy alkohol/tytoń], CITES [sankcja karna 3
                miesiące-5 lat]. Odpowiedź na pytanie użytkownika)
               (wydzielony 2026-06-14 z mod-ustawa-akcyzowa-i-clo-UCC: Nomenklatura

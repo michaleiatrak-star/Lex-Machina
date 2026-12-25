@@ -1,7 +1,7 @@
 # mod-KPA-postepowanie-administracyjne
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -60,7 +60,8 @@ Postępowanie administracyjne ogólne (KPA), odwołania od decyzji, tryby nadzwy
 |---|---|---|
 | Kodeks postępowania administracyjnego (KPA) | Dz.U. 2025 poz. 1691 t.j. | |
 | Prawo o postępowaniu przed sądami adm. (PPSA) | Dz.U. 2026 poz. 143 t.j. | |
-| Ustawa o kosztach sądowych w sprawach cywilnych (KSCU) | Dz.U. 2025 poz. 1228 t.j. | Opłaty od skarg do WSA |
+| Rozporządzenie RM w sprawie wpisu przed sądami administracyjnymi | Dz.U. 2021 poz. 535 t.j. | Wpis od skarg do WSA (art. 230–233 PPSA) |
+| Ustawa o kosztach sądowych w sprawach cywilnych (KSCU) | Dz.U. 2025 poz. 1228 t.j. | Tylko sprawy cywilne — nie dotyczy skarg do WSA |
 
 ---
 
@@ -72,9 +73,11 @@ Kodeksu
 ```
 ⭐⭐⭐ ZNACZENIE: normy Z Rozdziału 2 Działu I (art. 6-16) — DYREKTYWY
   interpretacyjne WOBEC pozostałych przepisów KODEKSU — NIEZASTOSOWANIE
-  bądź NIEPRAWIDŁOWE zastosowanie zasad STANOWI rażące NARUSZENIE
-  przepisów postępowania ADMINISTRACYJNEGO (⭐ podstawa DO uchylenia
-  decyzji/wznowienia — powiązanie Z sekcją 4 NIŻEJ)
+  bądź NIEPRAWIDŁOWE zastosowanie zasad STANOWI NARUSZENIE
+  przepisów postępowania ADMINISTRACYJNEGO (⭐ zarzut odwołania; w WSA
+  podstawa uchylenia, gdy mogło mieć istotny wpływ NA wynik — art. 145 §1
+  pkt 1 lit. c PPSA; ⛔ samo w sobie NIE jest podstawą WZNOWIENIA — ta
+  musi mieścić się W art. 145–145b KPA, np. brak udziału strony BEZ jej winy)
 
 ⭐⭐⭐ DWANAŚCIE ZASAD (KATALOG PEŁNY):
 
@@ -91,6 +94,11 @@ Kodeksu
    sprawy, MAJĄC na WZGLĘDZIE interes SPOŁECZNY i SŁUSZNY interes
    OBYWATELI — organ MUSI wyczerpująco ZEBRAĆ i rozpatrzyć CAŁY
    materiał DOWODOWY
+   ⭐⭐ ART. 7a — wątpliwości co do TREŚCI NORMY rozstrzyga się na KORZYŚĆ
+   strony, gdy chodzi o nałożenie obowiązku albo ograniczenie/odebranie
+   uprawnienia (chyba że sprzeciwiają się temu sporne interesy stron lub
+   osób trzecich; wyłączenia §2: ważny interes publiczny, sprawy osobowe
+   funkcjonariuszy i żołnierzy); stan FAKTYCZNY — art. 81a
 
 3) ART. 8 — POGŁĘBIANIE zaufania OBYWATELI do władzy PUBLICZNEJ
    (+ zasada RÓWNEGO traktowania)
@@ -120,7 +128,7 @@ Kodeksu
 
 9) ART. 14 — PISEMNOŚĆ (Z wyjątkami DLA formy ustnej/ELEKTRONICZNEJ)
 
-10) ART. 15 — DWUINSTANCYJNOŚĆ
+10) ART. 15 — DWUINSTANCYJNOŚĆ (CHYBA że przepis szczególny stanowi inaczej)
 
 11) ⭐⭐⭐ ART. 16 — TRWAŁOŚĆ decyzji OSTATECZNYCH: §1 — decyzje, OD
     których NIE służy odwołanie W administracyjnym TOKU instancji
@@ -165,6 +173,12 @@ w postępowaniu
   przepisu PRAWA), NIE wystarczy interes WYŁĄCZNIE faktyczny —
   przypadkowy OBSERWATOR zdarzenia, LUB osoba Z ogólnym,
   niesprecyzowanym ZAINTERESOWANIEM sprawą — NIE jest STRONĄ
+  ⚠️ WYJĄTEK — POZWOLENIE NA BUDOWĘ (art. 28 ust. 2–4 Prawa budowlanego,
+  Dz.U. 2026 poz. 524 t.j.): stronami są TYLKO inwestor oraz właściciele,
+  użytkownicy wieczyści i zarządcy nieruchomości w obszarze oddziaływania
+  obiektu, a art. 31 KPA (organizacja społeczna) NIE ma zastosowania;
+  wyjątków tych nie stosuje się, gdy sprawa wymaga udziału społeczeństwa
+  według ustawy z 3.10.2008 (ocena oddziaływania na środowisko)
 
 ⭐ ART. 29: stronami MOGĄ być OSOBY fizyczne I osoby PRAWNE, a GDY
   chodzi o PAŃSTWOWE/samorządowe jednostki ORGANIZACYJNE oraz
@@ -190,6 +204,7 @@ w postępowaniu
     DOPUSZCZENIA jej DO udziału w POSTĘPOWANIU — JEŻELI jest to
     UZASADNIONE celami STATUTOWYMI i GDY przemawia ZA tym interes
     SPOŁECZNY
+  → §2: na ODMOWĘ wszczęcia lub dopuszczenia SŁUŻY zażalenie
   → §3: organizacja SPOŁECZNA dopuszczona DO udziału UCZESTNICZY W
     postępowaniu NA prawach STRONY — ⭐ PEŁNE uprawnienia
     PROCESOWE, NIE ograniczone
@@ -198,7 +213,7 @@ w postępowaniu
     MOŻE ona być ZAINTERESOWANA
   → §5: organizacja, KTÓRA NIE uczestniczy NA prawach strony, MOŻE
     za ZGODĄ organu przedstawić SWÓJ pogląd (wyrażony W uchwale
-    organu STATUTOWEGO) — zgoda WYRAŻANA w FORMIE postanowienia,
+    organu STATUTOWEGO albo jego oświadczeniu) — zgoda WYRAŻANA w FORMIE postanowienia,
     NA które NIE przysługuje ZAŻALENIE
   → ⭐ CIEKAWY, PRAKTYCZNY case Z orzecznictwa (wyrok NSA Z
     24.05.2018, sygn. II OSK 1621/16; potwierdzone wtórnie:
@@ -232,10 +247,11 @@ prawo.uwr.edu.pl [materiał akademicki].
 ```
 □ Co posiada klient:
   Decyzja I instancji → odwołanie (14 dni)
-  Decyzja II instancji → skarga do WSA (30 dni)
+  Decyzja II instancji → skarga do WSA (30 dni); decyzja KASATORYJNA
+    (art. 138 § 2 KPA) → SPRZECIW do WSA (14 dni, art. 64a i 64c PPSA)
   Decyzja ostateczna → tryby nadzwyczajne (wznowienie / nieważność)
   Brak decyzji (milczenie organu) → ponaglenie + skarga na bezczynność
-  Decyzja ZUS/KRUS → sąd pracy i ubezpieczeń społecznych (SO albo SR), NIE WSA (art. 477⁸–477⁹ KPC)
+  Decyzja ZUS/KRUS → sąd pracy i ubezpieczeń społecznych (SO albo SR), NIE WSA (art. 477⁸–477⁹ KPC); wyjątki: art. 83 ust. 4 ustawy systemowej — sekcja 3
 □ Termin upływa: [oblicz natychmiast od daty doręczenia]
 □ Stan prawny na dzień zdarzenia, decyzji i wniesienia środka
 □ Organ I instancji i organ odwoławczy (SKO / Wojewoda / organ wyższy)
@@ -262,7 +278,8 @@ nieobecne
   3) osoby ZWIĄZANEJ z NIM tytułem przysposobienia, OPIEKI lub
      kurateli
   4) sprawy, W KTÓREJ był ŚWIADKIEM/biegłym albo BYŁ/jest
-     przedstawicielem JEDNEJ ze stron
+     przedstawicielem JEDNEJ ze stron, ALBO W której przedstawicielem
+     strony jest osoba Z pkt 2 lub 3 (bliscy pracownika)
   5) sprawy, W której BRAŁ udział W WYDANIU zaskarżonej DECYZJI
   6) sprawy, Z powodu KTÓREJ wszczęto PRZECIWKO niemu dochodzenie
      służbowe/dyscyplinarne/KARNE
@@ -271,6 +288,9 @@ nieobecne
   → §2: powody wyłączenia TRWAJĄ TAKŻE PO ustaniu małżeństwa/
     przysposobienia/opieki/kurateli (⭐ NIE ustają AUTOMATYCZNIE
     wraz Z rozwodem/zakończeniem relacji)
+  → ⭐⭐ §3: INNE okoliczności mogące wywołać wątpliwość co do
+    bezstronności — wystarczy je UPRAWDOPODOBNIĆ; przełożony wyłącza
+    pracownika na żądanie strony, pracownika albo z urzędu
 
 ⭐⭐ ART. 25 — WYŁĄCZENIE CAŁEGO ORGANU (nie tylko pracownika): organ
   PODLEGA wyłączeniu OD załatwienia SPRAWY dotyczącej interesów
@@ -283,21 +303,22 @@ nieobecne
   → PRACOWNIK: bezpośredni PRZEŁOŻONY wyznacza INNEGO pracownika
   → ORGAN: sprawę PRZEJMUJE organ WYŻSZEGO stopnia (art. 25 §1
     pkt 1) LUB analogicznie DLA przypadku Z pkt 2
-  → CZŁONEK organu KOLEGIALNEGO: o WYŁĄCZENIU postanawia
+  → CZŁONEK organu KOLEGIALNEGO: w przypadkach art. 24 §1 podlega
+    wyłączeniu wprost z art. 27 §1; o wyłączeniu z art. 24 §3 postanawia
     PRZEWODNICZĄCY organu kolegialnego LUB organu WYŻSZEGO stopnia
   → ⭐ CZŁONEK samorządowego kolegium ODWOŁAWCZEGO (SKO): PODLEGA
     wyłączeniu OD udziału w postępowaniu W SPRAWIE wniosku o
     PONOWNE rozpatrzenie sprawy, JEŻELI brał UDZIAŁ w wydaniu
-    decyzji OBJĘTEJ wnioskiem (POTWIERDZONE uchwałą 7 sędziów NSA
-    z 2007 r.; ⚠️ [NIEWERYFIKOWANE] data i sygnatura — sprawdź w CBOSA przed powołaniem)
+    decyzji OBJĘTEJ wnioskiem (art. 27 §1a KPA; tak też wcześniej uchwała 7 sędziów NSA
+    z 22.02.2007, II GPS 2/06; potwierdzone wtórnie: SAOS, I CSK 142/13)
 
 ⭐⭐⭐ KONSEKWENCJE PROCESOWE — KLUCZOWE powiązanie: JEŻELI decyzja
   ZOSTAŁA wydana przez PRACOWNIKA lub ORGAN podlegający WYŁĄCZENIU
   na PODSTAWIE art. 24/25/27 — TO PODSTAWA do WZNOWIENIA
   postępowania (art. 145 KPA — patrz sekcja 4 NIŻEJ) — RÓWNIEŻ MOŻE
   być PODNIESIONE W skardze do sądu ADMINISTRACYJNEGO jako
-  "naruszenie PRZEPISÓW procesowych mających ISTOTNY wpływ NA
-  wynik sprawy"
+  naruszenie prawa DAJĄCE PODSTAWĘ do wznowienia (art. 145 §1 pkt 1
+  lit. b PPSA — bez wykazywania wpływu NA wynik, inaczej niż przy lit. c)
 
 ⭐ ŚWIEŻE POTWIERDZENIE orzecznicze: wyrok NSA Z **1.04.2025 R.**
   (sygn. II OSK 253/25; potwierdzone wtórnie: jklaw.pl, 2026-12-23; CBOSA niedostępna;
@@ -341,7 +362,9 @@ Z NAJCZĘŚCIEJ praktycznie ISTOTNYCH mechanizmów proceduralnych
     że w PODANIU wskazały JEDNĄ jako upoważnioną DO odbioru
   → ⭐⭐ §4: strona BEZ miejsca zamieszkania/siedziby W RP/UE/
     Szwajcarii/EFTA — MUSI wskazać PEŁNOMOCNIKA do doręczeń W
-    Polsce (CHYBA że doręczenie ELEKTRONICZNE)
+    Polsce (CHYBA że doręczenie ELEKTRONICZNE), JEŻELI nie ustanowiła
+    pełnomocnika do sprawy zamieszkałego W RP I nie działa przez
+    konsula RP
   → §5: BRAK wskazania takiego pełnomocnika — pisma POZOSTAWIA
     się W AKTACH sprawy ZE SKUTKIEM doręczenia — strona MUSI być
     O TYM pouczona PRZY pierwszym doręczeniu
@@ -368,6 +391,11 @@ Z NAJCZĘŚCIEJ praktycznie ISTOTNYCH mechanizmów proceduralnych
     wskazanie W powtórnym zawiadomieniu INNEGO terminu (np. GDY
     drugie awizo ZŁOŻONO po 8 dniach OD pierwszego — NIE oznacza
     to DODATKOWYCH 7 dni OD tej nowej daty)
+
+⭐⭐⭐ FIKCJA przy e-DORĘCZENIU: pismo organu nieodebrane na adresie do
+  doręczeń elektronicznych uznaje się za doręczone w dniu następującym PO
+  upływie 14 dni od wpłynięcia (art. 41 ust. 1 pkt 3 i art. 42 ust. 2
+  ustawy o doręczeniach elektronicznych, Dz.U. 2026 poz. 3) — bez awizo
 
 Potwierdzone w 8+ zgodnych, BARDZO aktualnych źródeł (legalnabudowa.pl
 [maj 2025, Z pełnym omówieniem FIKCJI doręczenia], lexlege.pl [×3,
@@ -439,7 +467,10 @@ etap każdej sprawy administracyjnej
     pozostawienie BEZ rozpoznania NIE następuje W FORMIE decyzji
     ani POSTANOWIENIA — to CZYNNOŚĆ materialno-techniczna, o
     KTÓREJ trzeba TYLKO POINFORMOWAĆ stronę (⭐ BRAK zwykłego środka
-    zaskarżenia typu ODWOŁANIE/zażalenie — inny TRYB kwestionowania)
+    zaskarżenia typu ODWOŁANIE/zażalenie; właściwa droga: PONAGLENIE
+    z art. 37 KPA, potem skarga na BEZCZYNNOŚĆ do WSA — art. 53 § 2b PPSA;
+    sąd, uznając pozostawienie za niezasadne, zobowiązuje organ do
+    rozstrzygnięcia — NSA 3.08.2012, II OSK 826/11)
   ⭐⭐ Dzień WSZCZĘCIA postępowania (dla LICZENIA terminów) to dzień
     DORĘCZENIA PIERWSZEGO podania w SPRAWIE, NIE dzień, W KTÓRYM
     uzupełniono BRAKI formalne (doktryna, komentarz KPA)
@@ -451,10 +482,9 @@ etap każdej sprawy administracyjnej
   ⭐ Zawiadomienie O przekazaniu NIE ma CECH postanowienia — NIE
     przysługuje NA nie zażalenie (WSA Gliwice 20.03.2019, I SA/Gl
     1313/18)
-  §2: GDY podania NIE MOŻNA ustalić organu WŁAŚCIWEGO na PODSTAWIE
-    danych podania, ALBO gdy Z podania WYNIKA, że właściwy JEST SĄD
-    powszechny → organ ZWRACA podanie WNOSZĄCEMU (zamiast
-    przekazywać DALEJ)
+  ⭐⭐⭐ §2: podanie WNIESIONE do organu niewłaściwego PRZED upływem
+    terminu uważa się za wniesione z ZACHOWANIEM terminu (zwrot podania
+    reguluje art. 66 §3, niżej)
 
 ⭐⭐ ART. 66 — PODANIE dotyczące KILKU spraw dla RÓŻNYCH organów:
   §1: organ ROZPOZNAJE sprawy NALEŻĄCE do JEGO właściwości ORAZ
@@ -468,7 +498,9 @@ etap każdej sprawy administracyjnej
   §3: GDY podanie wniesiono DO organu niewłaściwego, A organu
     właściwego NIE można ustalić na PODSTAWIE danych podania, ALBO
     z podania WYNIKA właściwość SĄDU powszechnego — organ ZWRACA
-    je wnoszącemu
+    je wnoszącemu POSTANOWIENIEM, na które SŁUŻY zażalenie; nie może
+    zwrócić z powodu właściwości sądu powszechnego, jeżeli sąd uznał się
+    już za niewłaściwy (§4)
 
 ⭐⭐ PRAKTYCZNA CHECKLISTA — kontrola FORMALNA nowego podania:
 □ Forma zgodna z art. 63 §1 (pisemnie/faksem/ustnie do protokołu/adres do doręczeń
@@ -499,9 +531,13 @@ Odwołanie od decyzji:             14 dni od doręczenia (art. 129 §2 KPA)
 Zażalenie na postanowienie:        7 dni od doręczenia (art. 141 §2 KPA)
 Wniosek o ponowne rozpatrzenie:   14 dni (gdy organ naczelny/minister/SKO — art. 127 §3 KPA)
 Skarga do WSA:                    30 dni od doręczenia decyzji II inst. (art. 53 §1 PPSA)
+Sprzeciw od decyzji kasatoryjnej:  14 dni od doręczenia (art. 138 § 2 KPA; art. 64a i 64c PPSA) — zamiast skargi
+Wniosek o uzasadnienie wyroku WSA: 7 dni od ogłoszenia / doręczenia odpisu sentencji, gdy skargę ODDALONO (art. 141 §2 PPSA)
 Skarga kasacyjna NSA:             30 dni od doręczenia wyroku WSA z uzasadnieniem (art. 177 §1 PPSA)
-Wznowienie postępowania:           1 miesiąc od dowiedzenia się o podstawie (art. 148 KPA)
-⚠️ Wszystkie terminy ZAWITE — po upływie: decyzja prawomocna lub środek niedopuszczalny
+Wznowienie postępowania:           1 miesiąc od dowiedzenia się o podstawie, a przy braku udziału strony — o decyzji (art. 148 KPA)
+⚠️ Po upływie środek jest niedopuszczalny, a decyzja OSTATECZNA — ale przy uchybieniu BEZ winy
+   możliwe PRZYWRÓCENIE terminu: wniosek w 7 dni od ustania przyczyny + dokonanie czynności
+   (art. 58 KPA; w sądzie art. 86–87 PPSA)
 ```
 
 ### Mapa postępowania — droga zwykła
@@ -523,7 +559,11 @@ Wyrok WSA
 ### Szczególna ścieżka ZUS — UWAGA KRYTYCZNA
 
 ```
-⚠️ NIE MA WSA W SPRAWACH ZUS/KRUS
+⚠️ CO DO ZASADY NIE MA WSA W SPRAWACH ZUS/KRUS
+⛔ WYJĄTEK — odwołanie do sądu ubezpieczeń NIE przysługuje (art. 83 ust. 4 ustawy systemowej,
+  Dz.U. 2026 poz. 1474): świadczenie w drodze wyjątku, umorzenie należności z tytułu składek na
+  ubezpieczenia społeczne, wykreślenie zastawu skarbowego → wniosek do Prezesa ZUS o ponowne
+  rozpatrzenie (14 dni) albo od razu skarga do WSA (art. 52 § 3 PPSA)
 Decyzja ZUS/KRUS → odwołanie do SĄDU OKRĘGOWEGO, a w sprawach z art. 477⁸ § 2 KPC (m.in. zasiłki
   chorobowe, macierzyńskie, opiekuńcze, odszkodowania wypadkowe) — do SĄDU REJONOWEGO
   Wydział pracy i ubezpieczeń społecznych

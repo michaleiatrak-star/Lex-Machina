@@ -29,13 +29,17 @@ Ustawa z 20.07.2000 r. o ogłaszaniu aktów normatywnych i niektórych innych ak
 ```
 OBOWIĄZKOWO w dzienniku urzędowym województwa (akty prawa miejscowego):
   □ Uchwały rad gmin, powiatów, sejmiku województwa stanowiące prawo miejscowe
-  □ Rozporządzenia porządkowe Wojewody
+  □ Akty prawa miejscowego wojewody i administracji niezespolonej, w tym rozporządzenia porządkowe
+  □ Przepisy porządkowe gminy i powiatu — ogłaszane też obwieszczeniem (art. 14); dzień ogłoszenia
+    to dzień wskazany w obwieszczeniu
   □ Statut gminy, powiatu, województwa
+  □ Uchwała budżetowa i sprawozdanie z wykonania budżetu JST, porozumienia w sprawie wykonywania
+    zadań publicznych, rozstrzygnięcia nadzorcze dotyczące aktów prawa miejscowego (art. 13 pkt 6–8a)
 
 WYŁĄCZNIE w BIP (akty wewnętrzne, nieobowiązujące powszechnie):
   □ Zarządzenia wewnętrzne organów wykonawczych
   □ Uchwały niepowszechnego zastosowania
-  □ Protokoły sesji, sprawozdania, informacje
+  □ Protokoły sesji, sprawozdania (poza sprawozdaniem z wykonania budżetu), informacje
 
 Portal: https://dziennikiurzedowe.gov.pl — portal wszystkich dzienników urzędowych woj.
 Konektor `lex-dzu` (pakiet prawo-polskie-v2, 2026-12-08): `dzu_szukaj` + `dzu_akt` — wyszukiwanie w roczniku dziennika,
@@ -119,10 +123,13 @@ urzędowy jeszcze NIE opublikował aktu (opóźnienie publikacyjne).
 ```
 Zasada: 14 dni od ogłoszenia w dzienniku urzędowym województwa
   Wyjątki:
-  □ Akt wymaga wcześniejszego wejścia w życie z uwagi na ważny interes publiczny
-    → możliwe krótsze vacatio legis lub natychmiastowe wejście w życie
-    → wymaga uzasadnienia
-  □ Uchwała budżetowa: wchodzi w życie z dniem podjęcia z mocą od 1 stycznia
+  □ Uzasadniony przypadek → termin krótszy niż 14 dni; wejście w życie z DNIEM OGŁOSZENIA tylko, gdy
+    wymaga tego ważny interes państwa i nie sprzeciwiają się zasady demokratycznego państwa prawnego
+    (art. 4 ust. 2)
+  □ Przepisy PORZĄDKOWE: po 3 dniach od ogłoszenia; w uzasadnionych przypadkach krócej, a przy groźbie
+    nieodwracalnych szkód lub poważnych zagrożeń życia, zdrowia lub mienia — z dniem ogłoszenia (art. 4 ust. 3)
+  □ Uchwała budżetowa: termin odczytaj z samej uchwały (podejmowana przed rokiem budżetowym,
+    wyjątkowo do 31 stycznia — art. 239 ustawy o finansach publicznych, t.j. Dz.U. 2026 poz. 1447)
 
 Błąd: akt podjęty ale niepublikowany → NIE wchodzi w życie!
 ```

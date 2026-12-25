@@ -1,9 +1,9 @@
 # JPK — Jednolity Plik Kontrolny: księgi elektroniczne i
 
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
-**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 14, 22p, 23q, 23zf; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-24).
 **Stan prawny na dzień:** 2026-12-24 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -77,10 +77,13 @@ DWA WARIANTY WEDŁUG OKRESU ROZLICZENIOWEGO:
   □ JPK_V7K — DLA podatników rozliczających VAT KWARTALNIE (⭐ dostęp
     DO rozliczenia kwartalnego MAJĄ MALI podatnicy zarejestrowani DO
     VAT PRZEZ okres DŁUŻSZY niż 12 MIESIĘCY — status "małego
-    podatnika" NA gruncie VAT: obrót W ciągu roku PODATKOWEGO NIE
-    przekraczający 1 200 000 EUR — ⭐ ANALOGICZNY, choć NIE identyczny
-    próg DO progu 2,5 mln EUR z u.o.r./PKPiR — NIE MYLIĆ progów Z
-    różnych reżimów)
+    podatnika" NA gruncie VAT: sprzedaż Z podatkiem w POPRZEDNIM roku
+    podatkowym do 2 000 000 EUR — art. 2 pkt 25 lit. a ustawy o VAT;
+    podatnicy ryczałtu od dochodów spółek — do 4 000 000 EUR, art. 99
+    ust. 3 pkt 2; wymagane ZAWIADOMIENIE naczelnika US do 25. dnia
+    drugiego miesiąca kwartału; WYŁĄCZENIA — art. 99 ust. 3a, m.in.
+    towary z zał. nr 15 ponad 50 000 zł, import rozliczany wg art. 33a,
+    brak płatności bezgotówkowych)
 
 STRUKTURA PLIKU (4 GŁÓWNE węzły W formacie XML): Naglowek, Podmiot1,
   Deklaracja, Ewidencja
@@ -105,8 +108,9 @@ WARIANTY SKŁADANIA DLA JPK_V7K (kwartalne): ⭐ ASYMETRIA między
 
 TERMIN: DO 25. dnia MIESIĄCA następującego PO miesiącu, KTÓREGO
   dotyczy ROZLICZENIE (⭐ ten SAM termin dla JPK_V7M co MIESIĄC oraz
-  DLA JPK_V7K ZA trzeci miesiąc kwartału, obejmujący DEKLARACJĘ
-  kwartalną)
+  DLA JPK_V7K: ewidencja ZA pierwszy i drugi miesiąc kwartału — po
+  każdym z nich, ZA trzeci — razem z DEKLARACJĄ kwartalną; art. 109
+  ust. 3b–3c ustawy o VAT)
 
 ⭐⭐ OBOWIĄZEK "ZEROWEGO" JPK_VAT: GDY W ewidencji I deklaracji ZA
   dany miesiąc/KWARTAŁ podatnik NIE wykonał ŻADNEJ transakcji
@@ -116,7 +120,10 @@ TERMIN: DO 25. dnia MIESIĄCA następującego PO miesiącu, KTÓREGO
   LiczbaWierszyZakupow wykazuje "0", W elementach PodatekNalezny
   oraz PodatekNaliczony wykazuje "0.00" — ⭐ obowiązek TEN NIE ZNIKA
   wyłącznie DLATEGO, że NIE było TRANSAKCJI — BRAK złożenia
-  ZEROWEGO pliku JEST samodzielnym naruszeniem
+  ZEROWEGO pliku JEST samodzielnym naruszeniem. WYJĄTEK: okres
+  ZAWIESZENIA działalności — deklaracji nie składa się (art. 99
+  ust. 7a ustawy o VAT), chyba że zachodzi przypadek z ust. 7b (m.in.
+  WNT, import usług, zawieszenie nieobejmujące całego okresu)
 
 FORMA I AUTORYZACJA: WYŁĄCZNIE elektronicznie (E-Urząd Skarbowy,
   Portal Podatkowy, PROGRAMY FK/ERP) — metody AUTORYZACJI: podpis
@@ -129,20 +136,28 @@ FORMA I AUTORYZACJA: WYŁĄCZNIE elektronicznie (E-Urząd Skarbowy,
   WERYFIKACJI PRZY KONKRETNEJ SPRAWIE] sprawdź, CZY nie WPROWADZONO
   KOLEJNEJ wersji struktury PO tej dacie
 
-KOREKTY: PO 1.10.2020 r., KOREKTA poprzednich EWIDENCJI odbywa się
-  NA "starych zasadach" (⚠️ [WYMAGA DOPRECYZOWANIA] — DOKŁADNY
-  mechanizm KOREKTY struktury JPK_V7 NIE był przedmiotem POGŁĘBIONEJ
-  weryfikacji W tej sesji, poza OGÓLNYM stwierdzeniem że KOREKTA
-  odbywa SIĘ przez korektę DEKLARACJI VAT/korektę JPK)
+KOREKTY: ewidencję z JPK_V7 koryguje się, przesyłając ją na zasadach
+  z art. 99 ust. 11c ustawy o VAT, w 14 dni od stwierdzenia błędu albo
+  zmiany danych (art. 109 ust. 3e). Część deklaracyjna: prawo do korekty
+  deklaracji jest ZAWIESZONE na czas kontroli podatkowej lub postępowania
+  podatkowego w ich zakresie, a korekta złożona w tym czasie nie wywołuje
+  skutków prawnych (art. 81b § 1 pkt 1 i § 2 OP); po kontroli prawo wraca,
+  po postępowaniu — w zakresie nieobjętym decyzją (§ 1 pkt 2)
 
-MOMENT UJĘCIA DOKUMENTU: podatnicy W ewidencji UJMUJĄ faktury I
+MOMENT UJĘCIA DOKUMENTU: faktury ZAKUPU — w okresie odliczenia, nie
+  wcześniej niż za okres otrzymania faktury (art. 86 ust. 10b pkt 1
+  ustawy o VAT); w części SPRZEDAŻOWEJ podatnicy UJMUJĄ faktury I
   dokumenty WEDŁUG DATY POWSTANIA OBOWIĄZKU PODATKOWEGO (⛔ NIE wg
   daty WYSTAWIENIA faktury, daty OTRZYMANIA zaliczki, daty ZAPŁATY
   ani innej DATY, jeśli W tym TERMINIE nie powstaje OBOWIĄZEK
   podatkowy) — ⭐ ISTOTNE rozróżnienie, ŹRÓDŁO częstych BŁĘDÓW w
   ewidencjonowaniu
 
-SANKCJE ZA BŁĘDY: DO 500 ZŁ za KAŻDY błąd LUB brak W ewidencji
+SANKCJE ZA BŁĘDY: 500 ZŁ za KAŻDY błąd uniemożliwiający weryfikację
+  transakcji — dopiero po WEZWANIU i bezskutecznym upływie 14 DNI na
+  korektę lub wyjaśnienia; nie dotyczy osoby fizycznej prowadzącej
+  działalność, która za ten czyn odpowiada z KKS (art. 109 ust. 3f–3i).
+  Błąd wykryty samodzielnie: korekta w 14 dni (art. 109 ust. 3e)
   (⚠️ [WYMAGA POWIĄZANIA] — patrz mod-VAT-podatek-od-towarow-i-uslug.md
   sekcja o EWIDENCJACH/JPK_V7 W rdzeniu VAT DLA pełnego omówienia
   ART. 109/109a/110 ustawy O VAT i sankcji 500 ZŁ oraz 100% — TA
@@ -178,13 +193,16 @@ STRUKTURY ZASTĄPIONE PRZEZ JPK_V7: deklaracja VAT-7/VAT-7K, plik
     (data upływu TERMINU złożenia zeznania CIT ZA rok podatkowy 2025)
   □ ETAP 2 (OD roku PODATKOWEGO rozpoczynającego się PO 31.12.2025 r.,
     a WIĘC OD 2026 r.): pozostali PODATNICY CIT obowiązani DO
-    składania ewidencji JPK_VAT (JPK_V7M/V7K) — ⭐ PODATNICY Z
+    składania ewidencji JPK_VAT MIESIĘCZNIE (JPK_V7M; kwartalni — ETAP 3) — ⭐ PODATNICY Z
     przychodem PONIŻEJ 50 mln EUR, jeśli ROK podatkowy JEST tożsamy
     Z kalendarzowym, PRZESYŁAJĄ pierwszy plik JPK_KR_PD ZA rok 2026
     do 31.07.2027 r.
   □ ETAP 3 (OD roku PODATKOWEGO rozpoczynającego się PO 31.12.2026 r.):
     POZOSTALI podatnicy CIT (CI, którzy NIE składają JPK_VAT ALBO
     składają go KWARTALNIE) — ⭐ OSTATNIA grupa
+  ⛔ BEZ obowiązku przesyłania (art. 9 ust. 1d CIT): zwolnieni na podstawie
+    art. 6 ust. 1 (z wyjątkiem fundacji rodzinnych), podatnicy z art. 27a
+    oraz prowadzący uproszczoną ewidencję przychodów i kosztów
 
 ⭐⭐⭐ WYDŁUŻENIE TERMINU — ROZPORZĄDZENIE MFiG Z 16.02.2026 R. (Dz.U.
   2026 poz. 188, OPUBLIKOWANE 19.02.2026 r.): TERMIN przesyłania
@@ -206,27 +224,27 @@ ROZSZERZONY ZAKRES DANYCH (od 2026 r., DLA lat podatkowych
   w formacie JPK_CIT MUSZĄ być UZUPEŁNIONE o:
   1) dane IDENTYFIKACYJNE kontrahenta PODATNIKA (m.in. NIP, NAZWA
      lub imię i NAZWISKO)
-  2) numer IDENTYFIKUJĄCY fakturę W Krajowym Systemie e-FAKTUR (o
-     ILE został nadany DO dnia złożenia KSIĄG)
+  2) numer IDENTYFIKUJĄCY fakturę W Krajowym Systemie e-FAKTUR — gdy
+     fakturę wystawiono przy użyciu KSeF (Dz.U. 2025 poz. 1828)
   3) dane POTWIERDZAJĄCE nabycie, WYTWORZENIE lub wykreślenie Z
      ewidencji ŚRODKA trwałego LUB wartości niematerialnej I prawnej
   4) DANE dotyczące różnic MIĘDZY wynikiem BILANSOWYM a podatkowym
   ⭐ WYJĄTEK PRZEJŚCIOWY: GDY rok podatkowy (obrotowy) ROZPOCZYNA się
   W trakcie 2025 r. — KSIĘGI NIE muszą zawierać DODATKOWYCH danych z
-  PUNKTÓW 1, 2 i 4 (⚠️ [NIEJEDNOZNACZNE] jeden Z przeszukanych źródeł
-  wymienia RÓWNIEŻ punkt "5", INNY tylko 1/2/4 — ROZBIEŻNOŚĆ MIĘDZY
-  ŹRÓDŁAMI, sprawdź dokładny KATALOG wyłączeń przejściowych PRZY
-  konkretnej sprawie)
+  PUNKTÓW 1–4 powyżej (§ 5 ust. 1 rozporządzenia Dz.U. 2024 poz. 1314:
+  wyłączone są pkt 1, 2, 4 i 5 z § 2 ust. 1, pozostają tylko ZNACZNIKI
+  kont z pkt 3)
 
-⭐ ROZPORZĄDZENIE MF Z 13.12.2024 R. — ODROCZENIE JPK_ST_KR: obowiązek
-  RAPORTOWANIA danych z EWIDENCJI środków trwałych/wartości
-  niematerialnych ZOSTAŁ przesunięty O ROK — PIERWSZYM rokiem
-  podatkowym, za KTÓRY ma być PRZESŁANA struktura JPK_ST_KR JEST rok
-  podatkowy ROZPOCZYNAJĄCY się 1.01.2026 r. LUB później — TERMIN na
-  WYSYŁKĘ tego pliku DLA podmiotów, u KTÓRYCH rok podatkowy POKRYWA
-  się z kalendarzowym: DO KOŃCA marca 2027 r. — ⭐ TO PRZESUNIĘCIE
-  dotyczyło WYŁĄCZNIE największych podmiotów, PIERWOTNIE zobowiązanych
-  do wysyłki JUŻ za 2025 r.
+⭐ ZWOLNIENIE Z JPK_ST_KR DO KOŃCA 2028 R.: rozporządzenie z 13.12.2024
+  (Dz.U. 2024 poz. 1861) zwolniło za rok 2025, a rozporządzenie MFiG
+  z 29.10.2026 (Dz.U. 2026 poz. 1444, w mocy od 3.11.2026) — za lata
+  podatkowe (obrotowe) rozpoczynające się po 31.12.2025, a przed 1.01.2029.
+  Zwolnienie obejmuje prowadzenie programem i przesyłanie ksiąg w części
+  dotyczącej ewidencji środków trwałych oraz wartości niematerialnych
+  i prawnych, we wszystkich grupach podatników CIT i spółek. Za 2026 r. pliku JPK_ST_KR
+  się NIE wysyła; pierwszy rok to rok rozpoczynający się po 31.12.2028.
+  Podatnicy PIT prowadzący księgi rachunkowe — takie samo zwolnienie za
+  lata 2026–2028 (Dz.U. 2026 poz. 1695). JPK_KR_PD bez zmian.
 
 ⭐ UŁATWIENIE PRZEJŚCIOWE (transza 2025): PODMIOTY zobowiązane DO
   złożenia JPK_KR_PD ZA 2025 r. MOGĄ uwzględnić W strukturze
@@ -239,11 +257,10 @@ ROZSZERZONY ZAKRES DANYCH (od 2026 r., DLA lat podatkowych
   SPRZED obowiązkowego raportowania W formie JPK_KR_PD, oraz JAKO
   struktura PRZESYŁANA na ŻĄDANIE organu (patrz SEKCJA 5)
 
-⚠️ TRWAJĄ PRACE LEGISLACYJNE mające NA celu PRZEDŁUŻENIE i
-  ujednolicenie TERMINÓW dla KOLEJNYCH grup podatników, ABY dostosować
-  termin SKŁADANIA JPK_CIT do PROCESU przygotowywania i ZATWIERDZANIA
-  sprawozdań finansowych — ⚠️ [MONITORUJ] SPRAWDŹ najnowszy stan
-  PRZED konkretną sprawą, temat W TOKU zmian
+⭐ TERMIN dla WSZYSTKICH grup ujednolicono: do końca siódmego miesiąca
+  po zakończeniu roku (art. 9 ust. 1c i 1e CIT, Dz.U. 2026 poz. 779, od
+  1.07.2026). Podatnicy PIT prowadzący KSIĘGI RACHUNKOWE — do 31 LIPCA
+  (art. 24a ust. 1e pkt 2 PIT)
 ```
 
 ---
@@ -251,20 +268,31 @@ ROZSZERZONY ZAKRES DANYCH (od 2026 r., DLA lat podatkowych
 ## 4. JPK_PKPIR
 
 ```
-✅ NOWY obowiązek OD 2026 r. DLA podatników PROWADZĄCYCH podatkową
-  księgę PRZYCHODÓW i rozchodów (patrz mod-PKPiR-ewidencje-
+✅ NOWY obowiązek DLA podatników PROWADZĄCYCH podatkową
+  księgę PRZYCHODÓW i rozchodów: ZA rok 2026 — składający JPK_VAT
+  MIESIĘCZNIE, ZA rok 2027 — POZOSTALI, m.in. kwartalni i zwolnieni z
+  VAT (art. 66 ust. 1 ustawy z 29.10.2021, zm. Dz.U. 2023 poz. 1059)
+  (patrz mod-PKPiR-ewidencje-
   uproszczone.md, sekcja 6, DLA pełnego omówienia OD strony PKPiR).
 
 MECHANIZM: PO zakończeniu roku PODATKOWEGO, w TERMINIE do UPŁYWU
   terminu ZŁOŻENIA zeznania rocznego, PODATNIK przesyła WŁAŚCIWEMU
   naczelnikowi urzędu SKARBOWEGO księgę W formie USTRUKTURYZOWANEJ
-  (JPK_PKPIR) — WYNIKA z NOWEGO art. 24a UST. 7 ustawy o PIT
+  (JPK_PKPIR) — WYNIKA z art. 24a UST. 1e pkt 1 ustawy o PIT.
+  Ewidencja środków trwałych (art. 22n ust. 2 PIT) — zwolniona z prowadzenia
+  programem i z przesyłania za lata 2026–2028 (Dz.U. 2026 poz. 1695)
+
+⭐ RYCZAŁT (JPK_EWP): ewidencja przychodów też w programie
+  komputerowym i przesyłana naczelnikowi US do terminu złożenia zeznania
+  rocznego (art. 15 ust. 12 ustawy o ryczałcie, Dz.U. 2025 poz. 843);
+  wykaz środków trwałych — zwolniony za lata 2026–2028 (Dz.U. 2026 poz. 1697); ten sam harmonogram: za 2026 r. — składający JPK_VAT
+  miesięcznie, za 2027 r. — pozostali (art. 66 ust. 1 ustawy z 29.10.2021)
 
 ⚠️ [ZAKRES OGRANICZONY W TEJ SESJI] dokładna STRUKTURA techniczna
   pliku JPK_PKPIR (nazwa węzłów XML, SCHEMAT XSD) NIE była przedmiotem
   ODRĘBNEJ, pogłębionej weryfikacji W tej sesji — sprawdź WZÓR
   struktury logicznej BEZPOŚREDNIO w rozporządzeniu (Dz.U. 2025 poz.
-  1299) LUB na PUESC przy konkretnej sprawie.
+  1299) LUB w BIP Ministerstwa Finansów (art. 193a § 2 OP).
 
 POWIĄZANE ROZPORZĄDZENIE Z DANYMI DODATKOWYMI: rozporządzenie MFiG z
   6.09.2025 r. W sprawie DODATKOWYCH danych, o KTÓRE należy uzupełnić
@@ -336,13 +364,13 @@ ZIDENTYFIKOWANE LUKI DO DALSZEGO POGŁĘBIENIA:
   JPK_MAG, JPK_WB i inne)
 □ Procedura żądania JPK_KR przez organ (forma, terminy, sankcje
   za niezłożenie)
-□ Mechanizm korekty JPK_V7 ("stare zasady") — wymaga doprecyzowania
+□ Korekta JPK_V7: czy nie trwa kontrola podatkowa lub postępowanie podatkowe w tym zakresie (art. 81b OP)
 □ Aktualny stan prac legislacyjnych ws. ujednolicenia terminów
   JPK_CIT dla kolejnych grup podatników (temat w toku na dzień
   weryfikacji)
-□ Rozbieżność źródeł co do dokładnego katalogu wyłączeń przejściowych
-  dla JPK_CIT za lata rozpoczynające się w 2025 r. (punkty 1/2/4 vs
-  1/2/4/5)
+□ [ROZSTRZYGNIĘTE] Wyłączenia przejściowe dla JPK_CIT za lata
+  rozpoczynające się w 2025 r.: pkt 1, 2, 4 i 5 z § 2 ust. 1 (§ 5 ust. 1
+  rozporządzenia Dz.U. 2024 poz. 1314)
 
 ⚠️ [NIEWERYFIKOWANE BEZPOŚREDNIO NA ISAP] cała treść tego modułu —
 ISAP niedostępny do web_fetch w tej sesji. Przed pismem procesowym

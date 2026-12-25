@@ -4,6 +4,7 @@
 **Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
+**Akt:** UIT (ustawa o imprezach turystycznych i powiązanych usługach turystycznych) — t.j. Dz.U. 2026 poz. 925 (zm. po t.j.: 2026/1006 od 2026-08-11 — art. 47a, 47b (dodane: voucher turystyczny)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -34,7 +35,10 @@ lexlege.pl, lowiecki.pl (art. 18 dosłownie).
 > polowań jako odrębna instytucja już NIE ISTNIEJE w aktualnym stanie
 > prawnym**; działalność turystyczna obejmująca polowania jest dziś
 > regulowana WYŁĄCZNIE przez art. 18 i n. (obowiązek warunków +
-> zabezpieczenia majątkowego), BEZ odrębnego rejestru. Art. 17, 19
+> zabezpieczenia majątkowego), BEZ odrębnego rejestru polowań. Gdy polowanie
+> łączone jest z noclegiem, przewozem lub inną usługą w IMPREZĘ TURYSTYCZNĄ,
+> potrzebny jest wpis do rejestru organizatorów turystyki (art. 22 ust. 2 i art. 23
+> ustawy o imprezach turystycznych, t.j. Dz.U. 2026 poz. 925). Art. 17, 19
 > i 20 uchylił od 1.07.2011 art. 14 ustawy z 25.03.2011 r. o ograniczaniu barier
 > administracyjnych dla obywateli i przedsiębiorców (Dz.U. 2011 nr 106 poz. 622).
 
@@ -202,7 +206,7 @@ z 7.02.2005 r., Dz.U. 2005 nr 27 poz. 231.
 z art. 18 — usług turystycznych z polowaniami, NIE obrotu zwierzyną
 z art. 22):**
 
-1. **Etap 1 (ust. 1):** stwierdzenie naruszeń warunków z art. 18 ust. 1 →
+1. **Etap 1 (ust. 1):** stwierdzenie naruszeń warunków wymaganych do działalności z art. 18 ust. 1 →
    marszałek województwa **wzywa do usunięcia naruszeń** w wyznaczonym
    terminie (przepis nie precyzuje długości terminu — pozostawiony do
    uznania organu, ⚠️ NIEUSTALONE czy istnieje minimalny standard z Prawa
@@ -272,8 +276,8 @@ Sprawa dotyczy przedsiębiorcy oferującego USŁUGI TURYSTYCZNE z polowaniami
    OC przedsiębiorcy działalność gospodarcza w zakresie łowiectwa: **rozp.
    Ministra Finansów z 19.02.2005 r., Dz.U. 2005 nr 32 poz. 283**
    (potwierdzone zbieżnie: piu.org.pl, atea.pl, pzu.pl — minimalna suma
-   gwarancyjna m.in. 20 tys. euro / 10 tys. euro w zależności od zakresu
-   działalności). Drugi akt, do ust. 4 (minimalna
+   gwarancyjna 20 tys. / 15 tys. / 10 tys. euro w zależności od zakresu
+   działalności — § 5 rozporządzenia). Drugi akt, do ust. 4 (minimalna
    suma gwarancji bankowej lub ubezpieczeniowej) — rozp. Ministra Finansów
    z 19.02.2005 r., **Dz.U. 2005 nr 32 poz. 282**.
 3. ✅ **ZWERYFIKOWANE (2026-08-19, F-93):** rozbieżność rozstrzygnięta —

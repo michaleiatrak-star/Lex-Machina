@@ -7,6 +7,7 @@
 **Akt:** UOAN (ustawa o ogłaszaniu aktów normatywnych) — t.j. Dz.U. 2019 poz. 1461 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 13).
 **Akt:** UDIP (ustawa o dostępie do informacji publicznej) — t.j. Dz.U. 2022 poz. 902 (zm. po t.j.: 2025/1844 od 2026-07-01 — art. 10).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.
+**Akt:** USP (ustawa o samorządzie powiatowym) — t.j. Dz.U. 2025 poz. 1684 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 6a, 6b; 2026/912 od 2026-07-31 — art. 6b).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -31,12 +32,12 @@ Ustal:
 
 ## Procedura
 1. Zweryfikuj akt nadrzędny w ISAP.
-2. Ustal delegację ustawową.
+2. Ustal delegację ustawową. Przepisy porządkowe wolno wydać tylko w zakresie nieuregulowanym i gdy są niezbędne do ochrony dóbr wskazanych w ustawie: gmina — USG art. 40 ust. 3; powiat — USP art. 41 ust. 1 (przyczyny na obszarze więcej niż jednej gminy); wojewoda — rozporządzenie porządkowe, UWoj art. 60 ust. 1.
 3. Pobierz akt lokalny z dziennika wojewódzkiego lub BIP.
-4. Sprawdź publikację, vacatio legis i datę obowiązywania.
+4. Sprawdź publikację, vacatio legis i datę obowiązywania. Przepisy porządkowe: ogłoszenie obwieszczeniem i w dzienniku wojewódzkim, wejście w życie co do zasady po 3 dniach (UOAN art. 4 ust. 3, art. 14); wydane przez wójta (USG art. 41) albo zarząd powiatu (USP art. 42, t.j. Dz.U. 2025 poz. 1684) wymagają zatwierdzenia na najbliższej sesji rady, inaczej tracą moc.
 5. Sprawdź rozstrzygnięcia nadzorcze wojewody/RIO.
 6. Sprawdź orzecznictwo WSA/NSA dla podobnych aktów i tej samej delegacji.
-7. Oceń środek: wezwanie, skarga, wniosek do organu, skarga do WSA, zawiadomienie nadzorcze, skarga na bezczynność.
+7. Oceń środek: skarga na uchwałę lub zarządzenie wprost do WSA, bez uprzedniego wezwania do usunięcia naruszenia (USG art. 101; powiat — USP art. 87; akt wojewody lub organu niezespolonego — UWoj art. 63, a uchyla go też Prezes Rady Ministrów w nadzorze — art. 61; PPSA art. 53 § 2a — w każdym czasie), wniosek do organu, skarga do WSA, zawiadomienie nadzorcze, skarga na bezczynność.
 
 ## Dowody
 - tekst aktu z publikatora,

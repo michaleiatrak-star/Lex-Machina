@@ -1,7 +1,7 @@
 # Moduł — ISO 37301 — Compliance Management Systems
 
 **Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
-**Akt:** UNRF (ustawa o nadzorze nad rynkiem finansowym) — t.j. Dz.U. 2026 poz. 935 (zm. po t.j.: 2026/1206 od 2026-09-29 — art. 6b, 8, 9, 9a (dodany), 10, 12 ust. 2 pkt 1 lit. j, l, 14a (dodany), 15, 15a–15e (dodane), 17ca, 17g, 19c, 20; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 12 ust. 2 pkt 1 lit. d, m; 2026/1003 od 2026-10-28 — art. 17h (dodany); 2026/1098 [OD 2027-01-01: 2026/1098] — art. 1, 6, 6b).
+**Akt:** UNRF (ustawa o nadzorze nad rynkiem finansowym) — t.j. Dz.U. 2026 poz. 935 (zm. po t.j.: 2026/1206 od 2026-09-29 — art. 6b, 8, 9, 9a (dodany), 10, 12 ust. 2 pkt 1 lit. j, l, 14a (dodany), 15, 15a–15e (dodane), 17ca, 17g, 19c, 20; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 12 ust. 2 pkt 1 lit. d, m; 2026/1003 od 2026-10-28 — art. 17h (dodany); 2026/1098 [OD 2027-01-01: 2026/1098] — art. 1, 6, 6b; przyszłe ujęte w t.j.: 2026/644 [OD 2028-01-10: 2026/644] — art. 3aa pkt 1–4 (dodany), 3b; 2026/644 [OD 2030-01-10: 2026/644] — art. 3aa pkt 5–7 (dodane)).
 **Akt:** KSC (ustawa o krajowym systemie cyberbezpieczeństwa) — t.j. Dz.U. 2026 poz. 20 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 1, 2, 2a (dodany), 3, 3a (dodany), 4, 5, 5a (dodany), 6 (uchylony), 7, 7a–7m (dodane), 8, 8a–8j (dodane), 9, 10, 11, 12, 12a–12c (dodane), 13, 14, 15, 16, 16a (uchylony), 16b–16h (dodane, rozdz. 3a–3b), 17–25 (uchylone, rozdz. 4–5), 26, 26a–26d (dodane), 28, 29 (uchylony), 30, 31, 32, 33, 34, 35, 35a (dodany), 36, 36a–36d (dodane, rozdz. 6a), 37, 39, 40, 40a (dodany), 41, 41a (dodany), 42, 43, 44, 44a–44f (dodane), 45, 45a, 45b, 45c (dodane), 46, 46a, 46b (dodane), 47, 48, 49, 50, 51, 52, 52a–52h (dodane, rozdz. 10a–10c), 53, 53a–53f (dodane), 54, 56, 58, 59, 59a–59c (dodane), 61, 62, 62a (dodany), 64, 65, 65a (dodany), 66, 67a–67l (dodane, rozdz. 12a), 69, 70, 70a (dodany), 71, 72a–72f (dodane, rozdz. 13a), 73, 73a–73c (dodane), 74, 75–76 (uchylone), 76a–76e (dodane), 83, 93, załączniki nr 1–4; 2026/815 od 2026-07-04 — art. 15, 26, 46; 2026/1003 od 2026-10-28 — art. 26; 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
 **Akt:** UODO (ustawa o ochronie danych osobowych) — t.j. Dz.U. 2019 poz. 1781 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 104; 2026/548 od 2026-07-23 — art. 34; 2026/1003 od 2026-10-28 — art. 59a (dodany)).
 **Akt:** UOS (ustawa o ochronie sygnalistów) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 928.
@@ -50,7 +50,10 @@ akredytowane przy PCA (Polskie Centrum Akredytacji).
 4. Jakie regulacje sektorowe są obowiązujące (AML, RODO, KSC, AI Act, DORA, PZP, inne)?
 5. Czy jest postępowanie organu regulacyjnego (KNF, UOKiK, UODO, GIIF) lub toczące się dochodzenie?
 6. Czy doszło do naruszenia compliance (incydent) — jaki charakter, kiedy wykryty?
-7. Czy organizacja zatrudnia ≥ 50 pracowników (obowiązek ustawy o sygnalistach)?
+7. Czy na 1 stycznia lub 1 lipca pracę zarobkową na rzecz organizacji wykonuje ≥ 50 osób, wliczając zleceniobiorców i inne osoby
+   poza stosunkiem pracy (art. 23 ust. 1-2 ustawy o sygnalistach)? W usługach finansowych, AML, bezpieczeństwie transportu
+   i ochronie środowiska próg NIE obowiązuje, o ile działalność objęta jest aktami UE z części I.B i II załącznika do dyrektywy 2019/1937
+   (ust. 3); jednostek organizacyjnych gminy lub powiatu liczących mniej niż 10 000 mieszkańców rozdział nie obejmuje (ust. 5)
 8. Jaki jest cel zaangażowania: certyfikacja, doradztwo, obrona w postępowaniu, audyt?
 
 ## 3. Struktura ISO 37301 — elementy obowiązkowe (klauzule normy)
@@ -120,7 +123,8 @@ Wykrycie incydentu (własne, zgłoszenie, organ) →
 ```
 ZASTĄPIENIE:    ISO 19600 wycofana — nie powoływać w nowych dokumentach
 CERTYFIKACJA:   ISO 37301 jest certyfikowalna — ISO 19600 nie była
-SYGNALIŚCI:     Kanał zgłoszeń wymagany prawnie (≥ 50 pracowników) — ustawa o sygnalistach
+SYGNALIŚCI:     Kanał zgłoszeń wymagany prawnie (≥ 50 osób wykonujących pracę zarobkową, nie tylko
+                pracowników; bez progu m.in. w finansach i AML — art. 23 ustawy o sygnalistach)
 CCO:            Compliance officer ≠ prawnik wewnętrzny; niezależność funkcyjna kluczowa
 TONE TOP:       Bez zaangażowania zarządu CMS jest fasadą — norma wymaga dowodów
 DUE DILIGENCE:  Kontrahenci = ryzyko transferowane; trzeba mapować i dokumentować
@@ -144,7 +148,7 @@ REGULATORY UNI: Nie tylko KNF/UODO — regulatory universe musi obejmować wszys
 
 | Ryzyko | Skutek | Mitygacja |
 |---|---|---|
-| Brak kanału zgłoszeń (≥ 50 prac.) | Sankcja z ustawy o sygnalistach | Wdrożyć kanał + procedurę |
+| Brak kanału zgłoszeń (≥ 50 osób albo sektor bez progu, art. 23) | Grzywna dla osoby odpowiedzialnej za ustanowienie procedury (art. 58 ustawy o sygnalistach) | Wdrożyć kanał + procedurę |
 | CMS fasadowy (paper compliance) | Brak obrony w postępowaniu regulacyjnym | Dowody wdrożenia i szkoleń |
 | Przestarzały regulatory universe | Pominięcie nowych obowiązków | Przegląd kwartalny rejestru |
 | Brak niezależności CCO | Konflikt interesów, zakwestionowanie przez organ | Linia raportowania do rady nadzorczej |
@@ -158,7 +162,7 @@ REGULATORY UNI: Nie tylko KNF/UODO — regulatory universe musi obejmować wszys
 - **mod-AML-nadzor-finansowy-instytucje** — AML jako obligatoryjny element regulatory universe sektora finansowego
 - **mod-ustawa-sygnalisci** (DR-15) — kanał zgłoszeń w CMS = wymóg ustawy
 - **mod-RODO-GDPR-2016-679** (DR-11) — RODO = standardowy element regulatory universe
-- **mod-KSC-NIS2-cyberbezpieczenstwo-telekom** (DR-11) — KSC OUK: compliance IT/security
+- **mod-KSC-NIS2-cyberbezpieczenstwo-telekom** (DR-11) — KSC (podmioty kluczowe i ważne, dawni OUK są podmiotami kluczowymi): compliance IT/security
 
 ## 9. Strategia wdrożenia CMS (etapy)
 

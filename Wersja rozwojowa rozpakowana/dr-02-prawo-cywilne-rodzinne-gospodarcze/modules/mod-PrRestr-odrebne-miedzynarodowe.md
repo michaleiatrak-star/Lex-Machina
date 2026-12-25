@@ -120,7 +120,7 @@
 
 ## PUŁAPKI
 
-- Jurysdykcja wyłączna tylko przy COMI w PL (342 ust. 1); przy rozp. 2015/848 jego reguły mają pierwszeństwo (338).
+- Jurysdykcja wyłączna tylko przy COMI w PL (342 ust. 1); przy rozp. 2015/848 jego reguły mają pierwszeństwo (338): gdy COMI jest w innym państwie UE, sąd polski może wszcząć postępowanie tylko, jeżeli dłużnik ma w PL oddział (art. 3 ust. 2 rozp.) — sam majątek lub siedziba z art. 342 ust. 2 nie wystarcza.
 - Brak pełnomocnika do doręczeń = doręczenie przez pozostawienie w aktach (340 ust. 2) — dotyczy wierzycieli spoza UE.
 - Deweloper i emitent obligacji: PZU wyłączone, poza wąsko określonym układem częściowym (351, 362 ust. 3).
 - Głos nabywcy z zobowiązaniem do dopłaty = tytuł egzekucyjny (357) — ostrzeż klienta-nabywcę przed głosowaniem.

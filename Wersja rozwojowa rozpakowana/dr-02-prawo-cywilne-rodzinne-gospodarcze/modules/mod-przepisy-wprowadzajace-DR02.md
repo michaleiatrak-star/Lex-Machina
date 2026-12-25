@@ -37,11 +37,11 @@ Zdarzenie, stosunek prawny, postępowanie albo wpis sprzed wejścia w życie kod
 | Spadki | prawo z chwili śmierci spadkodawcy; testament, jego odwołanie i zrzeczenie się dziedziczenia — zdolność, forma i wady oświadczenia według prawa z chwili złożenia oświadczenia; zbycie spadku — prawo z chwili umowy; dział spadku — KC | art. LI–LIII |
 | Gospodarstwa rolne w spadkach | reguły szczególne (m.in. data 5.07.1963); art. LV, LVI i LVIII niezgodne z Konstytucją w sprawach spadkowych, w których orzeczenie zapada od 14.02.2001 (TK P 21/06, Dz.U. 2007 poz. 1205) | art. LV–LXIII |
 | Wątpliwość | KC | art. LXIV |
-| Odesłania i pojęcie „ustawy” | odesłania do uchylonych przepisów — do KC; „ustawa” = każdy obowiązujący przepis | art. XI, XVI |
+| Odesłania | odesłania do uchylonych przepisów — do KC (art. XVI o pojęciu „ustawy” skreślony w 1990 r., Dz.U. 1990 poz. 321) | art. XI |
 
 ## 2. Przepisy wprowadzające KPC (1964)
 
-Postępowania wszczęte przed 1.01.1965 — od tej chwili według KPC (art. XV); sprawy po orzeczeniu I instancji (art. XVI); sprawy spadkowe z gospodarstwem rolnym (art. XX); odesłania do uchylonych przepisów (art. X); „ustawa” = każdy obowiązujący przepis (art. XI).
+Postępowania wszczęte przed 1.01.1965 — od tej chwili według KPC (art. XV); sprawy po orzeczeniu I instancji (art. XVI); sprawy spadkowe z gospodarstwem rolnym (art. XX); odesłania do uchylonych przepisów (art. X). Art. XI („ustawa” = każdy obowiązujący przepis) skreślony w 1990 r. (Dz.U. 1990 poz. 318).
 
 ## 3. Przepisy wprowadzające KRO (1964)
 

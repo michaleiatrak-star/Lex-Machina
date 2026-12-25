@@ -1,7 +1,7 @@
 # mod-ustawa-sygnalisci.md — Ochrona sygnalistów [PERSPEKTYWA COMPLIANCE PRACODAWCY]
 
 **Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
-**Akt:** UNRF (ustawa o nadzorze nad rynkiem finansowym) — t.j. Dz.U. 2026 poz. 935 (zm. po t.j.: 2026/1206 od 2026-09-29 — art. 6b, 8, 9, 9a (dodany), 10, 12 ust. 2 pkt 1 lit. j, l, 14a (dodany), 15, 15a–15e (dodane), 17ca, 17g, 19c, 20; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 12 ust. 2 pkt 1 lit. d, m; 2026/1003 od 2026-10-28 — art. 17h (dodany); 2026/1098 [OD 2027-01-01: 2026/1098] — art. 1, 6, 6b).
+**Akt:** UNRF (ustawa o nadzorze nad rynkiem finansowym) — t.j. Dz.U. 2026 poz. 935 (zm. po t.j.: 2026/1206 od 2026-09-29 — art. 6b, 8, 9, 9a (dodany), 10, 12 ust. 2 pkt 1 lit. j, l, 14a (dodany), 15, 15a–15e (dodane), 17ca, 17g, 19c, 20; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 12 ust. 2 pkt 1 lit. d, m; 2026/1003 od 2026-10-28 — art. 17h (dodany); 2026/1098 [OD 2027-01-01: 2026/1098] — art. 1, 6, 6b; przyszłe ujęte w t.j.: 2026/644 [OD 2028-01-10: 2026/644] — art. 3aa pkt 1–4 (dodany), 3b; 2026/644 [OD 2030-01-10: 2026/644] — art. 3aa pkt 5–7 (dodane)).
 **Akt:** UODO (ustawa o ochronie danych osobowych) — t.j. Dz.U. 2019 poz. 1781 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 104; 2026/548 od 2026-07-23 — art. 34; 2026/1003 od 2026-10-28 — art. 59a (dodany)).
 **Akt:** UOS (ustawa o ochronie sygnalistów) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 928.
 **Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
@@ -19,12 +19,12 @@ Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-06-13.
 LEX/Legalis dopuszczalne pomocniczo.
 
 ## 1. Akty i źródła do weryfikacji
-- Ustawa o ochronie osób zgłaszających naruszenia prawa (ustawa o sygnalistach)
-  Dz.U. 2024 poz. 928 ze zm.
+- Ustawa z 14.06.2024 r. o ochronie sygnalistów
+  Dz.U. 2024 poz. 928 (akt pierwotny)
   [WYMAGA WERYFIKACJI RZĄD 1: ELI (RZĄD 1)/isap.nsf — sprawdź aktualny tekst jednolity]
 - Dyrektywa UE 2019/1937 (Whistleblower Directive) — podstawa implementacji
   [VER: eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32019L1937]
-- Kodeks pracy art. 11² (zakaz dyskryminacji) — Dz.U. 2025 poz. 277 ze zm.
+- Kodeks pracy art. 11³ (zakaz dyskryminacji), art. 11² (równe prawa) — Dz.U. 2026 poz. 1245
   [WYMAGA WERYFIKACJI RZĄD 1]
 - KK art. 218 (naruszenie praw pracowniczych), art. 231 (nadużycie uprawnień)
   Dz.U. 2025 poz. 383 (obecny t.j. Dz.U. 2026 poz. 1342) ze zm. [WYMAGA WERYFIKACJI RZĄD 1]
@@ -36,7 +36,7 @@ artykułu ustal: akt i Dz.U., status obowiązywania, wersję temporalną na dzie
 wersję na dzień sporządzania pisma, przepisy przejściowe, właściwy organ i tryb zaskarżenia.
 
 ## 2. Zakres spraw (compliance)
-- Obowiązek wdrożenia wewnętrznego kanału zgłoszeń (podmioty ≥ 50 pracowników)
+- Obowiązek wdrożenia wewnętrznego kanału zgłoszeń (podmioty, na rzecz których pracę zarobkową wykonuje ≥ 50 osób, także poza stosunkiem pracy)
 - Procedura przyjmowania i rozpatrywania zgłoszeń wewnętrznych
 - Projekt i wdrożenie procedury whistleblowing przez pracodawcę
 - Konsultacje z pracownikami / związkami zawodowymi przy wdrożeniu
@@ -56,26 +56,31 @@ wersję na dzień sporządzania pisma, przepisy przejściowe, właściwy organ i
 4. Czy doszło już do działania odwetowego — jakiego rodzaju i kiedy?
 5. Czy sygnalista zgłosił wewnętrznie, zewnętrznie (RPO) czy publicznie?
 6. Czy pracodawca ma wdrożony kanał zgłoszeń i procedurę?
-7. Ile pracowników zatrudnia podmiot (próg 50 — obowiązek kanału wewnętrznego)?
+7. Ile osób wykonuje pracę zarobkową na rzecz podmiotu — etaty i inne podstawy (próg 50 — obowiązek kanału wewnętrznego)?
 8. Czy zachodzi ryzyko przedawnienia roszczenia lub prekluzji?
 9. Czy sygnalista ujawnił dane osobowe osób trzecich — ryzyko RODO?
 
 ## 4. Podmioty uprawnione do zgłoszenia (sygnaliści)
 Ustawa obejmuje m.in.:
 - pracowników (umowa o pracę, mianowanie)
-- osoby na umowie zlecenia / o dzieło / B2B jeśli praca pod nadzorem
+- osoby na umowie zlecenia / o dzieło, przedsiębiorców (B2B — bez warunku pracy pod nadzorem),
+  prokurentów, członków organów, praktykantów, funkcjonariuszy i żołnierzy
 - byłych pracowników
 - kandydatów w procesie rekrutacji
 - akcjonariuszy / wspólników
 - wolontariuszy i stażystów
-- osoby ułatwiające zgłoszenie (pomocnicy sygnalisty)
-- osoby powiązane z sygnalistą (krewni, współpracownicy)
+
+Nie są sygnalistami, ale korzystają odpowiednio z tej samej ochrony (art. 21): osoba pomagająca
+w zgłoszeniu i osoba powiązana z sygnalistą (współpracownik, osoba najbliższa).
+
+Ustawy nie stosuje się do informacji niejawnych, objętych tajemnicą zawodową zawodów medycznych
+i prawniczych, tajemnicą narady sędziowskiej ani tajemnicą postępowania karnego (art. 5 ust. 1).
 
 **WYMAGA WERYFIKACJI RZĄD 1** — katalog może ulec zmianie; sprawdź aktualny art. 4 ustawy.
 
 ## 5. Katalog naruszeń objętych ochroną
 Ustawa obejmuje naruszenia m.in. w zakresie:
-- prawa pracy i BHP
+- korupcji
 - ochrony środowiska
 - ochrony zdrowia publicznego
 - bezpieczeństwa żywności
@@ -85,9 +90,8 @@ Ustawa obejmuje naruszenia m.in. w zakresie:
 - prywatności i bezpieczeństwa sieci
 - ochrony konsumentów
 - zamówień publicznych
-- prawa podatkowego (skarbowe)
-- prawa konkurencji i pomocy publicznej
-- interesów finansowych UE
+- opodatkowania osób prawnych (rynek wewnętrzny UE), prawa konkurencji i pomocy publicznej
+- interesów finansowych Skarbu Państwa, JST i UE
 - bezpieczeństwa transportu
 - ochrony środowiska
 
@@ -130,9 +134,10 @@ NIE wymaga wcześniejszego zgłoszenia wewnętrznego — patrz poprawka wyżej)
 sugerowała RPO jako JEDYNY adresat zgłoszenia zewnętrznego — to
 NIEPEŁNE. Zgodnie z art. 34 ustawy o ochronie sygnalistów, sygnalista
 MOŻE zgłosić się BEZPOŚREDNIO do WŁAŚCIWEGO ORGANU SEKTOROWEGO
-(publicznego), zależnie od DZIEDZINY naruszenia — RPO jest adresatem
-DOMYŚLNYM/UNIWERSALNYM (dla dziedzin bez własnego organu, art. 3 ust.
-1 pkt 17), NIE jedynym możliwym. Potwierdzone: orka.sejm.gov.pl
+(publicznego), zależnie od DZIEDZINY naruszenia — RPO przyjmuje
+zgłoszenia ze wszystkich dziedzin, ale sprawy z art. 3 ust. 1 pkt 1–16
+tylko wstępnie weryfikuje i przekazuje organowi właściwemu; sam rozpatruje
+jedynie pkt 17, gdy żaden inny organ nie jest właściwy (art. 31 ust. 1). Potwierdzone: orka.sejm.gov.pl
 (tekst ustawy), knf.gov.pl (przykład wdrożenia), Wolters Kluwer.
 
 ## PRACOWNIK POD PRESJĄ NIELEGALNYCH PROCEDUR FIRMY — INNY WYMIAR NIŻ SYGNALISTA
@@ -167,12 +172,14 @@ Art. 9 § 3 KKS: za przestępstwa/wykroczenia skarbowe odpowiada JAK
   swobody decyzyjnej — głównego księgowego, szefa działu prawnego,
   szefa HR, a nawet pracownika bez formalnego tytułu, jeśli faktycznie
   wykonuje takie funkcje (orzecznictwo: SA Wrocław II AKa 104/13 —
-  "o zajmowaniu się sprawami gospodarczymi można mówić wobec osoby,
+  "O zajmowaniu się sprawami gospodarczymi z pewnością można mówić wobec osoby,
   która ma pewną swobodę w podejmowaniu decyzji i ich realizacji").
 
-⚠️ WNIOSEK PRAKTYCZNY: pracownik NIE MOŻE skutecznie bronić się
-  argumentem "wykonywałem tylko polecenie przełożonego/politykę
-  firmy" — art. 9 § 3 KKS ustanawia ODPOWIEDZIALNOŚĆ OSOBISTĄ,
+⚠️ WNIOSEK PRAKTYCZNY: samo polecenie przełożonego nie zwalnia
+  z odpowiedzialności, ale pracownik odpowiada tylko przy winie
+  umyślnej (nieumyślnie — gdy kodeks tak stanowi, art. 4 § 1 KKS);
+  nieświadomość okoliczności czynu wyłącza umyślność (art. 10 § 1
+  KKS) — art. 9 § 3 KKS ustanawia ODPOWIEDZIALNOŚĆ OSOBISTĄ,
   niezależną od tego, czy działanie było "firmową procedurą".
   Jednocześnie osoba WYDAJĄCA takie polecenie RÓWNIEŻ odpowiada
   (art. 9 § 1 KKS) — obie osoby mogą ponieść odpowiedzialność
@@ -203,7 +210,7 @@ Taki pracownik ma do wyboru RÓWNOLEGLE (nie wykluczające się):
    do kanału wewnętrznego LUB bezpośrednio zewnętrznego (KNF/UOKiK/
    RPO/inny organ sektorowy zależnie od dziedziny naruszenia — patrz
    TABELA wyżej). ⚠️ UWAGA: jeśli naruszenie dotyczy STRICTE
-   podatkowej/celno-skarbowej dziedziny (pkt 15 z tabeli — rynek
+   podatkowej/celno-skarbowej dziedziny (pkt 16 z tabeli — rynek
    wewnętrzny UE / opodatkowanie osób prawnych) — zgłoszenie może iść
    do **Szefa KAS jako "Sygnalista Szef KAS"** (potwierdzone:
    gov.pl/web/kas/sygnalista-szef-kas — Szef KAS przyjmuje zgłoszenia
@@ -228,7 +235,10 @@ Taki pracownik ma do wyboru RÓWNOLEGLE (nie wykluczające się):
    nielegalne polecenie (np. pod presją, przed uzyskaniem porady
    prawnej) — możliwość UNIKNIĘCIA KARY przez zawiadomienie organu
    ścigania/KAS o popełnieniu czynu zabronionego, zanim organ sam się
-   o tym dowie (zob. `dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ordynacja-podatkowa.md`
+   o tym dowie; warunek: zapłata całej uszczuplonej należności w terminie
+   wyznaczonym przez organ (§ 2); nie działa po rozpoczęciu czynności
+   zmierzających do ujawnienia czynu (§ 5) ani wobec przełożonego, który
+   polecił czyn, wykorzystując uzależnienie (§ 6) (zob. `dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ordynacja-podatkowa.md`
    sekcja KKS/czynny żal, jeśli istnieje — WERYFIKUJ dokładne warunki
    skuteczności czynnego żalu przed poradą).
 
@@ -259,8 +269,8 @@ wobec tej poprawki). PRAKTYCZNE KONSEKWENCJE:
   pracownik zgłaszający naruszenie BHP nie ma w ogóle formalnej
   ścieżki "sygnalisty" w tym zakresie
 - OCHRONA PRZED ODWETEM za zgłoszenie naruszeń BHP/prawa pracy
-  ISTNIEJE NIEZALEŻNIE, ale na INNEJ podstawie — Kodeks pracy od
-  nowelizacji z 21.11.2008 r. (implementacja dyrektywy 89/391/EWG)
+  ISTNIEJE NIEZALEŻNIE, ale na INNEJ podstawie — Kodeks pracy
+  (art. 18³ᵉ, art. 210 § 2¹, art. 237¹¹ᵃ § 6)
   zakazuje pracodawcy działań odwetowych wobec pracownika
   egzekwującego swoje prawa pracownicze, w tym BHP — to ODRĘBNY
   mechanizm ochronny, NIE tożsamy ze statusem "sygnalisty" z ustawy
@@ -269,8 +279,8 @@ wobec tej poprawki). PRAKTYCZNE KONSEKWENCJE:
   RZECZYWISTA kompetencja — w przeciwieństwie do roli "organu
   publicznego" dla sygnalistów, gdzie PIP nie ma kompetencji
   merytorycznej w ŻADNEJ z 17 dziedzin, patrz sekcja wyżej) —
-  poprzez zwykłą SKARGĘ PRACOWNICZĄ do PIP (art. 663¹ i nast. KP,
-  ustawa o PIP), NIE przez tryb sygnalisty. 📌 Pełna klasyfikacja
+  poprzez zwykłą SKARGĘ PRACOWNICZĄ do PIP (ustawa o PIP: zadania
+  art. 10, tajemnica skargi art. 44 ust. 3), NIE przez tryb sygnalisty. 📌 Pełna klasyfikacja
   naruszeń BHP/prawa pracy WEDŁUG RODZAJU (8 typów, z właściwym
   adresatem dla każdego — PIP/sąd pracy/Policja/ZUS/KAS) →
   `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-klasyfikacja-naruszen-bhp-prawa-pracy.md`
@@ -278,22 +288,22 @@ wobec tej poprawki). PRAKTYCZNE KONSEKWENCJE:
 
 | # | Dziedzina (art. 3 ust. 1) | Organ właściwy (przykładowy, WERYFIKUJ każdorazowo) |
 |---|---|---|
-| 1 | Zamówienia publiczne | Prezes UZP / KIO (⚠️ NIEZWERYFIKOWANE wprost w tej sesji jako organ ds. sygnalistów) |
-| 2 | Usługi, produkty i rynki finansowe | **KNF** (✅ zweryfikowane wprost — knf.gov.pl) |
-| 3 | Przeciwdziałanie praniu pieniędzy i finansowaniu terroryzmu | KNF (podmioty rynku finansowego) / GIIF (ogólnie) |
-| 4 | Bezpieczeństwo produktów i ich zgodność z wymogami | UOKiK / właściwy organ nadzoru rynku |
-| 5 | Bezpieczeństwo transportu | Właściwy organ sektorowy (UTK — kolej; ULC — lotnictwo) |
-| 6 | Ochrona środowiska | GIOŚ |
-| 7 | Ochrona radiologiczna i bezpieczeństwo jądrowe | Prezes PAA |
-| 8 | Bezpieczeństwo żywności i pasz | GIS / IJHARS |
-| 9 | Zdrowie i dobrostan zwierząt | GIW |
-| 10 | Zdrowie publiczne | GIS / Minister Zdrowia |
-| 11 | Ochrona konsumentów | **UOKiK** — ⚠️ TYLKO interes zbiorowy/publiczny, NIE spory indywidualne (✅ zweryfikowane wprost) |
-| 12 | Ochrona prywatności i danych osobowych | **UODO** |
-| 13 | Bezpieczeństwo sieci i systemów teleinformatycznych | CSIRT właściwy / Minister Cyfryzacji (⚠️ NIEZWERYFIKOWANE wprost) |
-| 14 | Interesy finansowe Skarbu Państwa RP, JST oraz UE | ✅ NAJCZĘSTSZA dotąd kategoria zgłoszeń do RPO (patrz statystyki niżej) |
-| 15 | Rynek wewnętrzny UE (konkurencja, pomoc państwa, opodatkowanie osób prawnych) | UOKiK (pomoc państwa) / KAS (opodatkowanie) |
-| 16 | Korupcja | CBA / Policja / Prokuratura |
+| 1 | Korupcja | CBA / Policja / Prokuratura |
+| 2 | Zamówienia publiczne | Prezes UZP; nie KIO, która rozpoznaje odwołania (art. 473 PZP) (⚠️ NIEZWERYFIKOWANE wprost w tej sesji jako organ ds. sygnalistów) |
+| 3 | Usługi, produkty i rynki finansowe | **KNF** (✅ zweryfikowane wprost — knf.gov.pl) |
+| 4 | Przeciwdziałanie praniu pieniędzy i finansowaniu terroryzmu | KNF (podmioty rynku finansowego) / GIIF (ogólnie) |
+| 5 | Bezpieczeństwo produktów i ich zgodność z wymogami | UOKiK / właściwy organ nadzoru rynku |
+| 6 | Bezpieczeństwo transportu | Właściwy organ sektorowy (UTK — kolej; ULC — lotnictwo) |
+| 7 | Ochrona środowiska | GIOŚ |
+| 8 | Ochrona radiologiczna i bezpieczeństwo jądrowe | Prezes PAA |
+| 9 | Bezpieczeństwo żywności i pasz | GIS / IJHARS |
+| 10 | Zdrowie i dobrostan zwierząt | GIW |
+| 11 | Zdrowie publiczne | GIS / Minister Zdrowia |
+| 12 | Ochrona konsumentów | **UOKiK** — ⚠️ TYLKO interes zbiorowy/publiczny, NIE spory indywidualne (✅ zweryfikowane wprost) |
+| 13 | Ochrona prywatności i danych osobowych | **UODO** |
+| 14 | Bezpieczeństwo sieci i systemów teleinformatycznych | CSIRT właściwy / Minister Cyfryzacji (⚠️ NIEZWERYFIKOWANE wprost) |
+| 15 | Interesy finansowe Skarbu Państwa RP, JST oraz UE | ✅ NAJCZĘSTSZA dotąd kategoria zgłoszeń do RPO (patrz statystyki niżej) |
+| 16 | Rynek wewnętrzny UE (konkurencja, pomoc państwa, opodatkowanie osób prawnych) | UOKiK (pomoc państwa) / KAS (opodatkowanie) |
 | 17 | Konstytucyjne wolności i prawa człowieka i obywatela (RESIDUALNE) | **RPO** — WYŁĄCZNIE ta jedna dziedzina, i to TYLKO gdy żaden inny organ nie jest właściwy |
 
 ⚠️ Pozycje ✅ zweryfikowane bezpośrednio w tej sesji. Pozostałe to
@@ -307,7 +317,7 @@ bip.brpo.gov.pl.
 RPO PEŁNI DWIE FUNKCJE, NIE JEDNĄ:
   1) KOORDYNACYJNA/TRIAGE (dla WSZYSTKICH dziedzin) — przyjmuje
      zgłoszenia niezależnie od dziedziny, weryfikuje, PRZEKAZUJE do
-     organu właściwego (art. 34 ustawy)
+     organu właściwego w 14 dni (art. 31 ust. 1 pkt 2, art. 32 ust. 2)
   2) MERYTORYCZNA (WYŁĄCZNIE pkt 17) — rozpatruje SAMODZIELNIE, TYLKO
      gdy żaden inny organ nie jest właściwy (art. 31 ust. 1 pkt 3)
 
@@ -318,7 +328,7 @@ REALNE DANE OPERACYJNE (bip.brpo.gov.pl, raporty 2024-2025):
     przekazał innym organom — w PRAKTYCE RPO to głównie "punkt
     wejścia", nie ostateczny adresat większości spraw
   → NAJCZĘSTSZA dziedzina zgłoszeń: interesy finansowe SP/JST/UE
-    (pkt 14), NIE konstytucyjne prawa (pkt 17)
+    (pkt 15), NIE konstytucyjne prawa (pkt 17)
   → 2025 r.: 175 pism anonimowych, 72 zakwalifikowane, 54 przekazane
     dalej — RPO przyjmuje zgłoszenia anonimowe (ograniczony zakres)
 ```
@@ -351,8 +361,8 @@ zweryfikuj właściwość na podstawie art. 3 ustawy):
     konkurencji między przedsiębiorcami, naruszenie dóbr osobistych)
     — te wyłącznie na drogę sądową (potwierdzone: uokik.gov.pl/bip/
     sygnalisci-zewnetrzni)
-  → RPO — organ DOMYŚLNY dla dziedzin BEZ własnego organu sektorowego
-    (katalog otwarty z art. 3 ust. 1 pkt 17) + ogólny punkt informacyjny
+  → RPO — rozpatruje tylko art. 3 ust. 1 pkt 17 (gdy żaden inny organ nie jest
+    właściwy); pozostałe zgłoszenia weryfikuje i przekazuje w 14 dni (art. 32 ust. 2)
 
 MECHANIZM PRZEKIEROWANIA (art. 34 ustawy) — jeśli sygnalista trafi
 DO NIEWŁAŚCIWEGO organu:
@@ -370,23 +380,26 @@ DO NIEWŁAŚCIWEGO organu:
 ```
 → Organ (RPO lub sektorowy) przyjmuje zgłoszenie →
 → Weryfikacja właściwości (czy dziedzina należy do jego zakresu) →
-→ [NIE] → przekazanie do właściwego organu (14 dni, wyjątkowo 30) →
+→ [NIE] → przekazanie do właściwego organu (14 dni; wyjątkowo 30, ale tylko organ publiczny — nie RPO) →
 → [TAK] → rozpatruje, informacja zwrotna dla sygnalisty
 ```
 
 ### Ścieżka ujawnienia publicznego (ostateczność)
 Dopuszczalne tylko gdy:
-- zgłoszenie wewnętrzne i zewnętrzne nie przyniosło reakcji LUB
-- bezpośrednie zagrożenie interesu publicznego LUB
-- ryzyko działań odwetowych przy zgłoszeniu wewnętrznym/zewnętrznym
+- zgłoszenie wewnętrzne, a następnie zewnętrzne albo od razu zewnętrzne nie przyniosło w terminie
+  odpowiednich działań następczych ani informacji zwrotnej (art. 51 ust. 1) LUB
+- są uzasadnione podstawy sądzić, że (art. 51 ust. 2): istnieje bezpośrednie lub oczywiste zagrożenie
+  interesu publicznego; zgłoszenie ZEWNĘTRZNE narazi na odwet; albo zgłoszenie zewnętrzne ma
+  niewielkie szanse skuteczności (np. ukrycie dowodów, zmowa organu ze sprawcą)
+(przekazanie wprost do prasy — zamiast art. 51–52 stosuje się Prawo prasowe, art. 53)
 
 ### Ścieżka obrony sygnalisty przed odwetem
 ```
 Działanie odwetowe →
 → Dokumentacja (data, rodzaj, świadkowie, dowody) →
-→ Zgłoszenie do RPO (zewnętrzny kanał) →
-→ Powództwo cywilne (roszczenia odszkodowawcze) →
-→ Zawiadomienie o przestępstwie (art. KK — utrudnianie, działanie odwetowe) →
+→ Żądanie zaświadczenia o ochronie od organu publicznego (art. 38); porada i wsparcie RPO (art. 31 ust. 1 pkt 5–6) →
+→ Powództwo: odszkodowanie nie niższe niż przeciętne miesięczne wynagrodzenie z poprzedniego roku lub zadośćuczynienie (art. 14) →
+→ Zawiadomienie o przestępstwie (art. 54–56 ustawy — utrudnianie, odwet, ujawnienie tożsamości) →
 → Skarga do PIP (Państwowa Inspekcja Pracy) jeśli naruszenie KP
 ```
 
@@ -394,8 +407,10 @@ Działanie odwetowe →
 
 | Obowiązek | Termin / warunek | Podstawa |
 |---|---|---|
-| Obowiązek procedury zgłoszeń wewnętrznych | ≥ **50 osób** wykonujących pracę zarobkową **według stanu na 1 stycznia albo 1 lipca** danego roku (pracownicy w pełnych etatach + osoby na innej podstawie, jeśli nie zatrudniają innych do tej pracy); podmioty z sektora usług finansowych — bez progu (ust. 3) (⛔ nie „przed zatrudnieniem 50. pracownika") | art. 23 ust. 1–3 |
+| Obowiązek procedury zgłoszeń wewnętrznych | ≥ **50 osób** wykonujących pracę zarobkową **według stanu na 1 stycznia albo 1 lipca** danego roku (pracownicy w pełnych etatach + osoby na innej podstawie, jeśli nie zatrudniają innych do tej pracy); podmioty z sektora usług finansowych, AML, bezpieczeństwa transportu i ochrony środowiska objęte aktami UE z części I.B i II załącznika do dyrektywy 2019/1937 — bez progu (ust. 3); rozdziału 3 nie stosuje się do jednostek organizacyjnych gminy lub powiatu liczących mniej niż 10 000 mieszkańców (ust. 5) (⛔ nie „przed zatrudnieniem 50. pracownika") | art. 23 ust. 1–3 |
 | Ustalenie procedury | po **konsultacjach** z zakładową organizacją związkową albo przedstawicielami osób wykonujących pracę; konsultacje **5–10 dni** od przedstawienia projektu; wejście w życie **7 dni** po podaniu do wiadomości | art. 24 ust. 1, 3–5 |
+| Informacja dla kandydata | o procedurze zgłoszeń wewnętrznych — wraz z rozpoczęciem **rekrutacji lub negocjacji** poprzedzających umowę | art. 24 ust. 6 |
+| Osoby obsługujące zgłoszenia | wyłącznie z **pisemnym upoważnieniem**; obowiązek tajemnicy także po ustaniu stosunku prawnego | art. 27 ust. 2 |
 | Potwierdzenie przyjęcia zgłoszenia wewnętrznego | **7 dni** od otrzymania (chyba że brak adresu do kontaktu) | art. 25 ust. 1 pkt 5 (⛔ nie art. 12) |
 | Informacja zwrotna | maks. **3 miesiące** od potwierdzenia; bez potwierdzenia — 3 miesiące od upływu 7 dni od zgłoszenia | art. 25 ust. 1 pkt 7 (⛔ nie art. 12) |
 | Zgłoszenie ustne na spotkaniu | spotkanie w **14 dni** od wniosku sygnalisty | art. 26 |
@@ -407,15 +422,20 @@ Działanie odwetowe →
 w metryce ELI). Zgłoszenie zewnętrzne: potwierdzenie **7 dni** (art. 37), przekazanie przez RPO **14 dni**
 (art. 32 ust. 2), przez niewłaściwy organ **14 / 30 dni** (art. 34 ust. 1 pkt 4), informacja zwrotna
 **3 miesiące**, wyjątkowo **6 miesięcy** (art. 41), zaświadczenie o ochronie — **miesiąc** od żądania (art. 38).
-| Rejestr zgłoszeń wewnętrznych | Prowadzony na bieżąco | Art. 29 ustawy [WYMAGA WERYFIKACJI] |
+
+**Rejestr zgłoszeń wewnętrznych (art. 29):** prowadzi podmiot prawny; treść wpisu — ust. 4; dane przechowuje się
+3 lata po zakończeniu roku, w którym zakończono działania następcze lub wszczęte nimi postępowania (ust. 5).
 
 **Uwaga:** Podmioty sektora finansowego — obowiązek kanału zgłoszeń niezależnie od liczby
-pracowników (wynika z regulacji sektorowych: AML, MAR). Sprawdź aktualne przepisy sektorowe.
+pracowników (wynika z regulacji sektorowych: AML, MAR). Instytucja obowiązana AML musi mieć procedurę ANONIMOWEGO
+zgłaszania (art. 53 ustawy AML, Dz.U. 2025 poz. 644) — tu anonimowość nie jest fakultatywna. Sprawdź aktualne przepisy sektorowe.
 
 ## 8. Zasady absolutne
 ```
-ANONIMOWOŚĆ:    Tożsamość sygnalisty — dane osobowe szczególnej kategorii; ujawnienie = naruszenie
-DOBRA WIARA:    Ochrona przysługuje jeśli sygnalista działał w dobrej wierze (nie musiał mieć pewności)
+POUFNOŚĆ:       Tożsamości sygnalisty nie ujawnia się osobom nieupoważnionym bez jego wyraźnej zgody (art. 8 ust. 1;
+                wyjątek — ust. 2); ujawnienie wbrew ustawie = przestępstwo (art. 56)
+WARUNEK OCHRONY: uzasadnione podstawy sądzić, że informacja jest prawdziwa w chwili zgłoszenia i że stanowi
+                informację o naruszeniu prawa (art. 6); pewność nie jest potrzebna
 CIĘŻAR DOWODU:  Przeniesiony na pracodawcę — to pracodawca musi udowodnić, że działanie
                 nie było odwetowe (domniemanie odwetu)
 ZAKAZ ODWETU:   Każda niekorzystna zmiana sytuacji po zgłoszeniu = domniemanie odwetu
@@ -435,7 +455,7 @@ KATALOG:        Ochrona dotyczy tylko naruszeń z katalogu ustawy — nie każde
 | Działanie odwetowe | Wypowiedzenie, pismo, mail, świadkowie | Wysoka | Domniemanie odwetu od daty zgłoszenia |
 | Związek czasowy | Zestawienie: data zgłoszenia vs. data odwetu | Wysoka | Bliski związek czasowy = domniemanie |
 | Brak innych przyczyn odwetu | Pozytywne oceny, brak wcześniejszych ostrzeżeń | Pomocnicza | Obalenie twierdzeń pracodawcy |
-| Dobra wiara | Okoliczności powzięcia wiedzy, treść zgłoszenia | Średnia | Subiektywne przekonanie wystarczy |
+| Uzasadnione podstawy (art. 6) | Okoliczności powzięcia wiedzy, treść zgłoszenia, dokumenty | Średnia | Samo subiektywne przekonanie nie wystarczy |
 
 ## 10. Typowe zarzuty pracodawcy i kontrargumenty
 
@@ -443,17 +463,18 @@ KATALOG:        Ochrona dotyczy tylko naruszeń z katalogu ustawy — nie każde
 |---|---|
 | Zwolnienie z innej przyczyny (restructuryzacja) | Domniemanie odwetu — pracodawca musi obalić; sprawdź, czy inni pracownicy też zwolnieni |
 | Zgłoszenie poza katalogiem ustawy | Weryfikuj zakres katalogu — interpretować szeroko; ustawa UE jako wytyczna |
-| Sygnalista działał w złej wierze | Dobra wiara = subiektywne przekonanie; nieprawdziwość zgłoszenia sama w sobie nie niweluje ochrony |
-| Naruszenie przez sygnalistę tajemnicy przedsiębiorstwa | Ujawnienie chronione ustawą jeśli na potrzeby zgłoszenia naruszenia |
-| Procedura kanału niezachowana | Naruszenie procedury przez sygnalistę nie pozbawia ochrony materialnoprawnej |
+| Sygnalista działał w złej wierze | Liczą się uzasadnione podstawy w chwili zgłoszenia (art. 6), nie motywacja; nieprawdziwość zgłoszenia sama w sobie nie niweluje ochrony |
+| Naruszenie przez sygnalistę tajemnicy przedsiębiorstwa | Art. 16 ust. 1: brak odpowiedzialności, gdy były uzasadnione podstawy sądzić, że zgłoszenie jest niezbędne do ujawnienia naruszenia; nie dotyczy tajemnic z art. 5 ani uzyskania informacji czynem zabronionym (ust. 3) |
+| Procedura kanału niezachowana | Uchybienie wewnętrznej procedurze samo nie pozbawia ochrony, ale zgłoszenie musi być przekazane zgodnie z wymogami ustawy (art. 2 pkt 15) |
 
 ## 11. Odpowiedzialność karna
 ```
-Działanie odwetowe wobec sygnalisty:         [WYMAGA WERYFIKACJI RZĄD 1 — art. KK lub art. ustawy]
-Utrudnianie lub uniemożliwianie zgłoszenia:  [WYMAGA WERYFIKACJI RZĄD 1]
-Ujawnienie tożsamości sygnalisty:            [WYMAGA WERYFIKACJI RZĄD 1]
-Fałszywe zgłoszenie (celowo):                Odpowiedzialność karna lub cywilna sygnalisty
-                                              — brak ochrony przy złej wierze
+Działanie odwetowe wobec sygnalisty:         art. 55 — do 2 lat; uporczywie — do 3 lat
+                                              (także wobec osoby pomagającej lub powiązanej)
+Utrudnianie lub uniemożliwianie zgłoszenia:  art. 54 — do roku; przemoc, groźba bezprawna, podstęp — do 3 lat
+Ujawnienie tożsamości sygnalisty:            art. 56 — do roku
+Zgłoszenie z wiedzą, że naruszenia nie było: art. 57 — do 2 lat; odszkodowanie lub zadośćuczynienie — art. 15
+Brak procedury lub istotne jej wady:         art. 58 — grzywna (wykroczenie, tryb KPW, art. 59)
 
 Weryfikuj: web_search "ustawa sygnaliści odpowiedzialność karna art. Dz.U. 2024 poz. 928"
 ```
@@ -464,17 +485,18 @@ Weryfikuj: web_search "ustawa sygnaliści odpowiedzialność karna art. Dz.U. 20
 |---|---|---|
 | Przedawnienie roszczenia | Roszczenia pracownicze — krótkie terminy KP | Działać bezzwłocznie po odwecie |
 | Brak dowodu zgłoszenia | Ustne zgłoszenie trudne do udowodnienia | Zawsze kanał pisemny / potwierdzenie |
-| Zgłoszenie poza katalogiem | Brak ochrony ustawowej | Weryfikacja katalogu przed zgłoszeniem |
+| Zgłoszenie poza katalogiem | Brak ochrony ustawowej, chyba że procedura wewnętrzna obejmuje też regulacje wewnętrzne lub standardy etyczne (art. 3 ust. 2 — bez rozdz. 4 i 5) | Weryfikacja katalogu przed zgłoszeniem |
 | Ujawnienie tożsamości przez organ | Możliwe przy postępowaniu karnym | Poinformować sygnalistę o ryzykach |
 | RODO — dane w rejestrze zgłoszeń | Naruszenie przy nieprawidłowej retencji | Polityka retencji + DPIA |
-| Zarzut nadużycia (SLAPP) | Pracodawca pozywa sygnalistę | Dyrektywa anty-SLAPP UE 2024/1069 |
+| Zarzut nadużycia (SLAPP) | Pracodawca pozywa sygnalistę | Art. 16 ust. 1–2 ustawy (brak odpowiedzialności, wniosek o umorzenie postępowania); ustawa anty-SLAPP Dz.U. 2026 poz. 830 (sprawy wszczęte od 8.07.2026): kaucja od powoda na wniosek (art. 3), odrzucenie pozwu (art. 9), grzywna (art. 13), pełne koszty (art. 14) — dr-02 `mod-ustawa-anty-SLAPP-debata-publiczna`; dyrektywa UE 2024/1069 |
 
 ## 13. Strategia działania
 
 **Dla sygnalisty przed zgłoszeniem:**
 1. Udokumentuj naruszenie (kopie dokumentów, zdjęcia, screenshoty) ZANIM dokonasz zgłoszenia
 2. Zweryfikuj, czy naruszenie mieści się w katalogu ustawy
-3. Wybierz kanał: wewnętrzny → zewnętrzny (RPO) → publiczny (ostateczność)
+3. Wybierz kanał: wewnętrzny albo od razu zewnętrzny (RPO lub organ publiczny; art. 30 ust. 1); publiczny tylko
+   w przypadkach z art. 51
 4. Zachowaj potwierdzenie zgłoszenia
 5. Monitoruj i dokumentuj każdą zmianę swojej sytuacji po zgłoszeniu
 

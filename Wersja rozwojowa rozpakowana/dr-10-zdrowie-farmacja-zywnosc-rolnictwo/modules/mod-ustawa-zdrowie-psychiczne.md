@@ -23,7 +23,13 @@ bez zgody, opiekun prawny, rodzaje swiadczen.
 
 ## Przyjecie do szpitala psychiatrycznego
 ```
-Dobrowolne:      Na wniosek pacjenta z podpisana zgoda (art. 22)
+Za zgoda:        Pisemna zgoda + skierowanie (nagle - bez skierowania) i osobiste badanie lekarza (art. 22 ust. 1, 1a);
+                 niezdolny do wyrazenia zgody - zgoda sadu opiekunczego (ust. 2, nagle: ust. 2a-2b);
+                 maloletni / ubezwlasnowolniony calkowicie - zgoda przedstawiciela, a powyzej 16 r.z. lub zdolnego
+                 do zgody ubezwlasnowolnionego takze jego zgoda (ust. 3-4)
+Na wniosek:      Bez zgody, choc bez bezposredniego zagrozenia (znaczne pogorszenie zdrowia albo niezdolnosc do
+                 zaspokajania podstawowych potrzeb i rokowanie poprawy) - orzeka sad opiekunczy na wniosek rodziny,
+                 przedstawiciela lub opiekuna faktycznego, z orzeczeniem psychiatry nie starszym niz 14 dni (art. 29-30)
 Bez zgody:       Choroba psychiczna + bezposrednie zagrozenie WLASNEMU ZYCIU albo zyciu lub zdrowiu innych (art. 23 ust. 1)
                  ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — poprzednia
                  wersja mylnie łączyła to w jeden "termin sądu 48h".
@@ -36,15 +42,19 @@ Bez zgody:       Choroba psychiczna + bezposrednie zagrozenie WLASNEMU ZYCIU alb
                    4) 14 dni — pełna ROZPRAWA sądowa, licząc od wpływu
                       wniosku/zawiadomienia (art. 45)
 Policja:         Pomoc przy wykonaniu postanowien sadu i przymus — art. 18, 46a (nie jest to odrebny „tryb nagly” komendanta)
-Obserwacja:      Do 10 dni bez zgody (art. 24) — ✅ POTWIERDZONE, poprawne
+Obserwacja:      Do 10 dni bez zgody (art. 24), gdy zagrozenie, a watpliwe, czy osoba jest chora psychicznie; tryb jak
+                 w art. 23; bez leczenia przymusowego z art. 33 (art. 33 ust. 4)
+Wypis:           Wniosek w szpitalu w dowolnej formie; po odmowie - do sadu opiekunczego w 7 dni od powiadomienia
+                 o odmowie i o sposobie zlozenia wniosku (art. 36)
 ```
 
 ## Prawa pacjenta psychiatrycznego
 ```
 Informacja:      O stanie zdrowia, leczeniu, prawach
-Korespondencja:  Nieograniczone prawo do kontaktu z RPO, RPP, Sadem
-Adwokat:         Prawo do wyznaczenia pelnomocnika
-Visitacja:       Sad rejonowy kontroluje placowki (art. 45)
+Korespondencja:  Porozumiewanie sie bez ograniczen z rodzina i innymi osobami, korespondencja bez kontroli (art. 13);
+                 pomoc Rzecznika Praw Pacjenta Szpitala Psychiatrycznego, spotkanie w 7 dni (art. 10a-10b)
+Adwokat:         Przy przyjeciu lub pobycie bez zgody sad ustanawia adwokata lub radce prawnego z urzedu (art. 48 ust. 2)
+Wizytacja:       Sedzia wyznaczony przez prezesa sadu okregowego, co najmniej raz w roku (art. 43)
 ```
 
 ## Opieka srodowiskowa

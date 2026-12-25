@@ -26,9 +26,9 @@ DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 
 |---|---|---|
 | 2026/825 | art. 14i, 14j | 24.09.2026 |
 | 2026/846 art. 1 | m.in. art. 12, 14b, 17, 17a, 18c, 21, 52, 59–63, 67a, 67d, 73–81b, 86a–86i, 119m, 165 (szeroka nowelizacja) | 1.10.2026; art. 1 pkt 9 — od 26.06.2026 |
-| 2026/1154 art. 2 | art. 39k, 299 § 3 | 16.09.2026 (w mocy) |
-| 2026/875 [OD 2027-01-01: 2026/875] art. 6 | art. 13, 67a | ⏳ 1.01.2027 |
-| 2026/1098 [OD 2027-01-01: 2026/1098] art. 35 | m.in. art. 2, 3b, 13, 182, 297–299c, 306 (osobiste konta inwestycyjne) | ⏳ 1.01.2027 |
+| 2026/1154 art. 2 | art. 299 § 3 pkt 17 | 16.09.2026 (w mocy) |
+| 2026/875 [OD 2027-01-01: 2026/875] art. 6 | art. 67a | ⏳ 1.01.2027 |
+| 2026/1098 [OD 2027-01-01: 2026/1098] art. 35 | art. 3b, 297, 298, 299, 299c, 306 (osobiste konta inwestycyjne) | ⏳ 1.01.2027 |
 | 2026/1542 [OD 2027-01-01: 2026/1542] art. 9 | art. 299 § 3 pkt 22 (informacje dla ministra właściwego ds. gospodarki — wsparcie nowych inwestycji) | ⏳ 1.01.2027 |
 | 2026/1206 [OD 2027-01-11: 2026/1206] art. 3 | art. 119zg pkt 1 | ⏳ 11.01.2027 |
 
@@ -36,7 +36,11 @@ DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 
 powołaniem któregokolwiek z tych przepisów odczytaj brzmienie z aktu
 zmieniającego i sprawdź datę zdarzenia względem kolumny „Wejście w życie".
 Art. 67a jest zmieniany DWUKROTNIE (846 od 1.10.2026, 875 od 1.01.2027) —
-trzy wersje czasowe.
+trzy wersje czasowe. Od 1.01.2027 dochodzi milczące załatwienie wniosku o
+umorzenie po 60 dniach — do kwoty minimalnego wynagrodzenia w roku
+podatkowym (§ 4); nie działa m.in. po wezwaniu z art. 155 § 1 lub 169 § 1 (§ 5).
+Dotyczy tylko wniosków złożonych w roku podatkowym rozpoczynającym się od
+1.01.2027; wniosek z 2026 r. nie korzysta z § 3–15 (art. 20 noweli 875).
 
 - https://eli.gov.pl/eli/DU/2026/622/ogl
 
@@ -102,7 +106,7 @@ Przy fuzji, podziale, przekształceniu, spadku lub przejęciu majątku ustal
 rodzaj sukcesji i datę zdarzenia; połącz z KSH/KC.
 
 ### Odpowiedzialność osób trzecich
-Wymaga konkretnej podstawy ustawowej i co do zasady decyzji. Przy członku
+Wymaga konkretnej podstawy ustawowej i zawsze decyzji (art. 108 § 1); egzekucja z niej dopiero po bezskuteczności egzekucji z majątku podatnika lub w innych wypadkach z art. 108 § 4. Przy członku
 zarządu użyj pełnego aktualnego art. 116, nie skrótu z KSH.
 
 ## 9. STIR — art. 119zg–119zzk
@@ -111,12 +115,14 @@ Przy blokadzie rachunku:
 - ustal organ i podstawę ryzyka;
 - rodzaj blokady i jej czas;
 - rachunek/podmiot kwalifikowany;
-- środek zaskarżenia i terminy;
+- środek zaskarżenia i terminy: żądanie blokady na 72 h (art. 119zv) bez
+  zażalenia; postanowienie o przedłużeniu do 3 miesięcy (art. 119zw) —
+  zażalenie, 7 dni (art. 119zzb, 236 § 2), rozpatrywane w 7 dni;
 - relację bank–KAS–podatnik.
 
 To środek o natychmiastowym skutku; terminy muszą pochodzić ze świeżego tekstu.
 
-## 10. Postępowanie podatkowe — art. 120–177
+## 10. Postępowanie podatkowe — art. 120–179
 
 Uzupełnienie wejściowe:
 - zasady ogólne i wyłączenie pracownika/organu;

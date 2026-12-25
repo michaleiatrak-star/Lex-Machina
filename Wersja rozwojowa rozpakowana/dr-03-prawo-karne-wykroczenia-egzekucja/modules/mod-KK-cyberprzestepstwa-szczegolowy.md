@@ -1,7 +1,7 @@
 # Cyberprzestępczość — Szczegółowy Framework
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -11,10 +11,11 @@ Przedawnienie karalności (art. 101 KK) — zależne od zagrożenia:
   Zagrożenie do 3 lat (np. art. 267 §1 — do 2 lat): 5 lat (art. 101 §1 pkt 4)
   Powyżej 3 do 5 lat (np. art. 269a, 269b §1 — 3 mies.–5 lat): 10 lat (pkt 3)
   Powyżej 5 lat: 15 lat (pkt 2a); zbrodnia: 20 lat (pkt 2)
-  Po wszczęciu postępowania: +10 lat (art. 101 §1) albo +5 lat (art. 102 §1)
+  Zniesławienie i inne prywatnoskargowe (np. art. 212): ROK od poznania sprawcy, max 3 lata od czynu (art. 101 §2)
+  Po wszczęciu w tym okresie (art. 102 §1): +10 lat dla przestępstw z art. 101 §1, +5 lat dla pozostałych (prywatnoskargowych)
 Zawiadomienie o przestępstwie:    brak terminu zawitego (ale jak najszybciej)
 Zabezpieczenie dowodów cyfrowych: NATYCHMIAST — dane mogą być usunięte w godzinach
-Pozew cywilny (dobra osobiste):   art. 4421 KC — 3 lata od dowiedzenia się o szkodzie (delikt); art. 118 KC — 6 lat (ogólny termin; ⛔ art. 117 § 1 mówi tylko, ŻE roszczenia majątkowe się przedawniają — korekta 2026-09-16f)
+Pozew cywilny (dobra osobiste):   art. 442_1 KC — 3 lata od dnia, w którym poszkodowany dowiedział się ALBO przy należytej staranności MÓGŁ się dowiedzieć o szkodzie I o osobie obowiązanej, max 10 lat od zdarzenia; szkoda ze zbrodni lub występku — 20 lat od popełnienia (§ 2); art. 118 KC — 6 lat (ogólny termin; ⛔ art. 117 § 1 mówi tylko, ŻE roszczenia majątkowe się przedawniają — korekta 2026-09-16f)
 ```
 
 ## FAZA 0 — INTAKE
@@ -30,18 +31,19 @@ Pozew cywilny (dobra osobiste):   art. 4421 KC — 3 lata od dowiedzenia się o 
   → ściganie karne / usunięcie treści / odszkodowanie / identyfikacja sprawcy
 □ Czy sprawa ma wymiar transgraniczny (platforma lub sprawca za granicą)?
 □ Czy to zdarzenie jednorazowe czy trwające? (stalking online → art. 190a)
-□ Czy jest szkoda majątkowa? (phishing, ransomware, wyłudzenie → art. 287 KK)
-□ Czy sprawca to osoba bliska? (tryb wnioskowy dla art. 268, 268a, 287 §3 KK)
+□ Czy jest szkoda majątkowa? (wprowadzenie człowieka w błąd → art. 286 KK; ingerencja w dane → art. 287 KK)
+□ Czy sprawca to osoba bliska? (tryb wnioskowy dla art. 286 §4, 287 §3 KK; art. 267, 268, 268a są wnioskowe zawsze)
 ```
 
 ## MAPA PRZESTĘPSTW — KWALIFIKACJA
 | Czyn | Przepis | Zagrożenie | Tryb ścigania |
 |---|---|---|---|
-| Nielegalny dostęp do systemu | art. 267 §1 KK | do 2 lat | na wniosek |
+| Nielegalny dostęp do informacji (§1) lub systemu (§2) | art. 267 §1–2 KK | do 2 lat | na wniosek |
 | Podsłuch / przechwyt danych | art. 267 §3 KK | grzywna, ogr. wolności albo do 2 lat (jak §1) | na wniosek (§5) |
 | Naruszenie integralności zapisu informacji | art. 268 KK | grzywna, ogr. wolności albo do 2 lat (§1); do 3 lat — zapis na informatycznym nośniku (§2); 3 m–5 lat — znaczna szkoda majątkowa (§3) | na wniosek (§4) |
 | Naruszenie integralności danych informatycznych | art. 268a KK | do 3 lat (§1); 3 m–5 lat — znaczna szkoda majątkowa (§2) | na wniosek (§3) |
-| Zakłócenie pracy systemu (DDoS) | art. 269a KK | 3 m–5 lat | z urzędu |
+| Zakłócenie pracy systemu (DDoS) | art. 269a KK | 3 m–5 lat; art. 269c — nie podlega karze (także za art. 267 §2) działający wyłącznie w celu zabezpieczenia systemu, jeżeli niezwłocznie powiadomił dysponenta, nie naruszył interesu i nie wyrządził szkody | z urzędu |
+| Niszczenie lub zmiana danych o szczególnym znaczeniu dla obronności, bezpieczeństwa w komunikacji, administracji rządowej, organu lub instytucji państwowej albo samorządu, także zakłócenie ich przetwarzania | art. 269 KK | 6 m–8 lat | z urzędu |
 | Wytwarzanie/obrót narzędziami hakerskimi (katalog: art. 165 §1 pkt 4, 267 §1–3, 268a, 269, 269a, 270 §1, 270a §1) | art. 269b §1 KK | 3 m–5 lat; §1a — działanie wyłącznie w celu zabezpieczenia systemu | z urzędu |
 | Oszustwo komputerowe (phishing tylko wtedy, gdy spełnia znamiona przepisu) | art. 287 KK | 3 miesiące–5 lat (§ 1); wypadek mniejszej wagi: grzywna, ograniczenie wolności albo do roku (§ 2) | na wniosek, gdy czyn popełniono na szkodę osoby najbliższej (art. 287 § 3 KK) |
 | Kradzież tożsamości / podszywanie się | art. 190a §2 KK | 6 m–8 lat | na wniosek |
@@ -72,10 +74,11 @@ KROK 2 — Notarialne poświadczenie treści (opcjonalne, duże sprawy):
   → Akt notarialny stwierdzający treść strony internetowej / wiadomości
   → Walor dowodowy: dokument urzędowy (art. 244 KPC)
 
-KROK 3 — Wniosek do sądu o zabezpieczenie danych (art. 218 KPK):
-  → Sąd lub prokurator zarządza zatrzymanie danych u operatora
-  → Wymaga wszczętego postępowania karnego lub zgody prokuratora
-  → Termin: operator ma obowiązek natychmiastowej realizacji
+KROK 3 — Wniosek do prokuratora (w sądzie: do sądu) o zabezpieczenie i wydanie danych:
+  → ZABEZPIECZENIE danych u operatora, usługodawcy lub administratora treści: art. 218a KPK —
+    postanowienie, realizacja niezwłocznie, na czas oznaczony, najwyżej 90 dni (potem dane mogą zniknąć)
+  → WYDANIE korespondencji i danych telekomunikacyjnych: art. 218 KPK — postanowienie sądu lub
+    prokuratora, gdy dane mają znaczenie dla toczącego się postępowania
 ```
 
 ## IDENTYFIKACJA SPRAWCY — ŚCIEŻKI
@@ -100,16 +103,20 @@ C. CYWILNE ŻĄDANIE IDENTYFIKACJI / ZABEZPIECZENIA DANYCH:
      celu oraz właściwego trybu; sam pozew nie tworzy ogólnego obowiązku
      wydania danych abonenta.
 
-D. EUROPEJSKI NAKAZ ZACHOWANIA DANYCH (e-Evidence):
-   → Od 2026 r. wchodzi rozporządzenie UE e-Evidence — ułatwia trans-graniczne żądania
-   → Weryfikuj aktualny status wdrożenia: EUR-LEX
+D. EUROPEJSKI NAKAZ WYDANIA / ZABEZPIECZENIA DOWODÓW (e-Evidence, rozp. UE 2023/1543):
+   → Stosuje się od 18.08.2026 (art. 34); wydaje organ państwa członkowskiego w postępowaniu karnym
+     wprost do usługodawcy w innym państwie UE, bez względu na lokalizację danych (art. 1)
+   → Sam pokrzywdzony nakazu nie wydaje — sygnalizuj potrzebę prokuratorowi
 ```
 
 ## PRZESTĘPSTWA TRANSGRANICZNE — SPECYFIKA
 ```
 WŁAŚCIWOŚĆ (art. 5–6 KK):
   → KK stosuje się do czynów popełnionych na terytorium PL
-  → Także do czynów za granicą skierowanych przeciwko obywatelowi PL (art. 109 KK)
+  → Czyn skierowany do PL: także gdy skutek nastąpił lub miał nastąpić w PL (art. 6 §2 KK)
+  → Czyn za granicą: obywatel PL jako SPRAWCA — art. 109 KK; cudzoziemiec przeciwko obywatelowi
+    lub podmiotowi PL — art. 110 §1 KK; warunek: podwójna karalność (art. 111 §1 KK),
+    chyba że zachodzi wypadek z art. 112 KK (m.in. korzyść majątkowa osiągnięta choćby pośrednio w PL)
   → Platforma za granicą + skutek w PL → właściwość polskich organów
 
 WSPÓŁPRACA MIĘDZYNARODOWA:
@@ -134,8 +141,9 @@ PRAWO DO USUNIĘCIA TREŚCI:
   → DSA (Digital Services Act): procedury Notice & Action
 
 NARUSZENIE WIZERUNKU (art. 81 UPrAut + art. 23 KC):
-  → Wizerunek chroniony bez zgody
-  → Wyjątki: osoba publiczna w związku z pełnioną funkcją (wąsko interpretowane)
+  → Rozpowszechnianie wizerunku wymaga zezwolenia osoby przedstawionej
+  → Wyjątki: osoba powszechnie znana, wizerunek wykonany w związku z pełnieniem funkcji publicznych;
+    szczegół całości (zgromadzenie, krajobraz, impreza publiczna); umówiona zapłata za pozowanie bez zastrzeżenia
   → Intymny wizerunek (art. 191a KK): ścieżka karna + cywilna
 ```
 
@@ -175,5 +183,5 @@ REKOMENDACJA: □ Zawiadomienie karne  □ Pozew cywilny  □ Zgłoszenie platfo
 *Prawo komunikacji elektronicznej: Dz.U. 2024 poz. 1221 (akt pierwotny,
 nie t.j.); zm.: Dz.U. 2025 poz. 637, 820, Dz.U. 2026 poz. 252, 815 (od 4.07.2026), 1296 — weryfikuj w ELI/ISAP*
 *DSA (Rozp. UE 2022/2065): stosowany od 17.02.2024 dla wszystkich platform*
-*e-Evidence (Rozp. UE 2023/1543): wdrożenie transgraniczne — weryfikuj stan w EUR-LEX*
+*e-Evidence (Rozp. UE 2023/1543): stosowane od 18.08.2026*
 *Weryfikacja: 22.05.2026 — zakaz cytowania przepisów z pamięci*

@@ -1,9 +1,11 @@
 # Akcyza — część 7: klasyfikacja taryfowa CN i oszustwa celne, strategia procesowa, quality gate
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
 **Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
+**Akt:** KKS (Kodeks karny skarbowy) — t.j. Dz.U. 2025 poz. 633 (zm. po t.j.: 2026/347 od 2026-03-18, 2026/421 od 2026-04-14, 2026/901 od 2026-07-21, 2026/846 od 2026-10-01, 2026/846 [OD 2026-12-26: 2026/846] — art. 137, 138, 140 § 1; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 53 § 30c, 80g (uchylony); nie zmieniają art. 85–92).
+**Akt:** Prawo celne — t.j. Dz.U. 2024 poz. 1373; UKC — rozp. (UE) 952/2013.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 
 > Część modułu `mod-ustawa-akcyzowa-i-clo-UCC.md` (podział 2026-08-20,
@@ -37,8 +39,14 @@ NARZĘDZIE OCHRONNE: Wiążąca Informacja Taryfowa (WIT) — decyzja Dyrektora
   informacja stawkowa VAT, WIA — akcyzowa)
 Odpowiedzialność za poprawność kodu CN spoczywa na ZGŁASZAJĄCYM, nawet
   jeśli zlecił zgłoszenie agencji celnej — przeniesienie czynności NIE
-  zwalnia z odpowiedzialności
-Kontrola postimportowa KAS — możliwa do 3 LAT po odprawie
+  zwalnia z odpowiedzialności; przedstawiciel, który składa zgłoszenie,
+  odpowiada za jego prawidłowość TAKŻE sam (art. 15 ust. 2 UKC), a przy
+  przedstawicielstwie POŚREDNIM jest zgłaszającym i dłużnikiem obok
+  osoby, na której rzecz działa (art. 77 ust. 3 UKC)
+Powiadomienie o długu celnym po kontroli postimportowej — do 3 LAT od dnia
+  powstania długu (art. 103 ust. 1 UKC); do 5 LAT, gdy dług powstał wskutek
+  czynu podlegającego postępowaniu karnemu (art. 103 ust. 2 UKC, art. 56
+  Prawa celnego); bieg może być zawieszony, m.in. na czas odwołania (ust. 3)
 ```
 
 ### KWALIFIKACJA KARNOSKARBOWA BŁĘDNEJ KLASYFIKACJI — art. 86-87 KKS
@@ -50,7 +58,8 @@ ART. 86 KKS — PRZEMYT CELNY: towar PRZEWOŻONY POZA KONTROLĄ CELNĄ (brak
   zgłoszenia / brak przedstawienia towaru organowi celnemu w ogóle).
   §1: nieprzedstawienie towaru/zgłoszenia → narażenie należności celnej
   na uszczuplenie — grzywna do 720 stawek dziennych lub PW, albo obie
-  §3-4: mała wartość / poniżej progu ustawowego → wykroczenie skarbowe
+  §3: mała wartość → nadal PRZESTĘPSTWO skarbowe, grzywna do 720 stawek
+  §4: należność lub wartość towaru do ustawowego progu → wykroczenie skarbowe
 
 ART. 87 KKS — OSZUSTWO CELNE: towar ZOSTAŁ ZGŁOSZONY, ale ma INNE CECHY
   niż zadeklarowane (w tym: błędna klasyfikacja taryfowa/kod CN podany
@@ -62,7 +71,7 @@ ART. 87 KKS — OSZUSTWO CELNE: towar ZOSTAŁ ZGŁOSZONY, ale ma INNE CECHY
       — wystarczy samo naruszenie reguł obrotu (np. ominięcie kontyngentu)
   §3: mała wartość (5-200-krotność minimalnego wynagrodzenia) — łagodniej
   §4: poniżej progu ustawowego — wykroczenie skarbowe
-  "Narażenie na uszczuplenie" (SN, 28.01.2005, V KK 377/04): stworzenie wysokiego
+  "Narażenie na uszczuplenie" (definicja: art. 53 § 28 KKS; SN, 28.01.2005, V KK 377/04): stworzenie wysokiego
     stopnia prawdopodobieństwa, że należność nie zostanie pobrana albo zostanie
     uiszczona w kwocie niższej; skutek nie musi nastąpić (tekstu brak w bazie SN;
     potwierdza II K 525/12, SAOS, 2026-12-23)
@@ -76,26 +85,30 @@ ART. 87 KKS — OSZUSTWO CELNE: towar ZOSTAŁ ZGŁOSZONY, ale ma INNE CECHY
   zgłoszony do odprawy, ale miał inne cechy niż zadeklarowane — to
   klasyczny przypadek art. 87, NIE art. 86 (przemyt wymaga braku
   jakiegokolwiek zgłoszenia). Pomylenie tych dwóch przepisów jest częste
-  i ma realne skutki (np. na przedawnienie, bo terminy/opisy czynu różnią
-  się między przepisami).
+  i ma skutki dla opisu czynu i zarzutu (zagrożenie karą i termin
+  przedawnienia są w § 1 obu przepisów TAKIE SAME: PW do 5 lat — art. 27
+  § 1 KKS, 10 lat — art. 44 § 1 pkt 2 KKS; karalność ustaje też z
+  przedawnieniem należności — art. 44 § 2).
 
 ROZRÓŻNIENIE OD OSZUSTWA Z KK (art. 286 KK):
   Zaniżenie należności celnej/podatkowej to NIE "niekorzystne rozporządzenie
   mieniem" w rozumieniu art. 286 KK — to uniknięcie wydatku z własnego
   majątku kosztem uszczuplenia SPODZIEWANEGO dochodu Skarbu Państwa, więc
   NIE mieści się w znamionach oszustwa zwykłego (SA Katowice, II AKa 153/14;
-  potwierdzone też dla podatków w art. 56 KKS — patrz mod-KKS-karny-skarbowy-
-  i-AML.md). Wyjątek: WYŁUDZENIE nienależnego zwrotu (np. VAT) MOŻE
+  potwierdzone też dla podatków w art. 56 KKS — patrz
+  dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KKS-karny-skarbowy-i-AML.md). Wyjątek: WYŁUDZENIE nienależnego zwrotu (np. VAT) MOŻE
   wypełniać znamiona art. 286 KK w określonych układach faktycznych — SN,
-  V KK 248/03 — ale tylko gdy dochodzi do faktycznego "rozporządzenia
-  mieniem" przez organ (wypłata/zaliczenie zwrotu), nie przy samym
-  zaniżeniu zobowiązania.
+  post. z 1.03.2004, V KK 248/03: gdy sprawca FINGUJE istnienie obowiązku
+  podatkowego (upozorowana transakcja, fikcyjne dokumenty) wyłącznie dla
+  korzyści z majątku Skarbu Państwa; nie przy samym nierzetelnym
+  zgłoszeniu przedmiotu opodatkowania.
 
 DODATKOWE PRZESTĘPSTWA W ROZDZIALE 7 KKS (przeciwko obowiązkom celnym):
   Art. 85 — wyłudzenie pozwolenia lub podobnego dokumentu obrotu z zagranicą przez
     podstępne wprowadzenie w błąd — do 720 stawek dziennych lub do 2 lat PW, albo obie kary
   Art. 86 — przemyt (niedopełnienie zgłoszenia, nieprzedstawienie towaru)
-  Art. 88 — odprawa czasowa: brak powrotnego wywozu/zamknięcia procedury — do 720 stawek
+  Art. 88 — odprawa czasowa na podstawie zgłoszenia USTNEGO: brak powrotnego
+    wywozu/zamknięcia procedury i narażenie należności — do 720 stawek
   Art. 89 — zmiana celu lub przeznaczenia towaru zwolnionego z cła — do 720 stawek
   Art. 90 — usunięcie towaru spod dozoru, zniszczenie zamknięcia celnego — do 720 stawek
     lub do 3 lat PW, albo obie kary

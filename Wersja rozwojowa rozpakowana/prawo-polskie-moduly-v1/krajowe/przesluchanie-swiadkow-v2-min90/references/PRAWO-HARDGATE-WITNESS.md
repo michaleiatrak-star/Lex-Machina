@@ -30,7 +30,7 @@ przepisy lub orzeczenia. Każdy obszar wymaga weryfikacji w ELI (RZĄD 1) przed 
 | Prawo do odmowy zeznań (osoba najbliższa) | art. 182 KPK | niska |
 | Prawo do odmowy odpowiedzi na pytanie | art. 183 KPK | niska |
 | Zakaz zastępowania zeznań notatkami | art. 174 KPK | niska |
-| Dowody uzyskane z naruszeniem przepisów — dowodu NIE uznaje się za niedopuszczalny wyłącznie z tego powodu, poza wyjątkami (zabójstwo, umyślny uszczerbek, pozbawienie wolności przez funkcjonariusza) | art. 168a KPK ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2026/490/text.pdf, 2026-11-27]; bez zmian w nowelizacjach 2026/421, 638, 760, 882, 901 | wysoka (historia 2026 — przypis niżej) |
+| Dowody uzyskane z naruszeniem przepisów — dowodu NIE uznaje się za niedopuszczalny wyłącznie z tego powodu, poza wyjątkami (zabójstwo, umyślny uszczerbek, pozbawienie wolności przez funkcjonariusza) | art. 168a KPK ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2026/490/text.pdf, 2026-11-27]; bez zmian w nowelizacjach 2026/421, 638, 760, 882, 901, 1600, 1657; odrębny zakaz: art. 171 § 5 i 7 KPK (zeznania wymuszone lub w warunkach wyłączających swobodę wypowiedzi nie są dowodem) | wysoka (historia 2026 — przypis niżej) |
 
 ⚡ POTWIERDZONE 2026-07-30 (na żądanie użytkownika) — FLAGA "WYSOKIE
 RYZYKO" PRZY ART. 168a OKAZAŁA SIĘ TRAFNA. Złożona historia
@@ -43,12 +43,12 @@ legislacyjna 2026 r.:
    (obecnie dopuszczające dowód, chyba że uzyskany w związku z
    zabójstwem/uszkodzeniem ciała/pozbawieniem wolności)
 2) Prezydent Karol Nawrocki ZAWETOWAŁ tę nowelizację
-3) Sejm PRÓBOWAŁ odrzucić weto (~21.04.2026) — NIE UDAŁO SIĘ (244
+3) Sejm PRÓBOWAŁ odrzucić weto (27.03.2026) — NIE UDAŁO SIĘ (244
    głosów za odrzuceniem, potrzebne 264 — zabrakło 20 głosów)
 4) Prezydent złożył WŁASNY, ALTERNATYWNY projekt (z wyjątkami dla
-   bezpieczeństwa państwa/ochrony dzieci) — STATUS tego projektu
-   NIEZWERYFIKOWANY na dzień 30.07.2026 (3+ miesiące po wecie —
-   MOŻLIWE, że coś się zmieniło od kwietnia)
+   bezpieczeństwa państwa/ochrony dzieci) — druk sejmowy 3066;
+   I czytanie 18.09.2026, skierowany do komisji (stan 2026-12-24:
+   nieuchwalony); proponuje zakaz dowodu z czynu zabronionego
 
 ✅ 2026-11-27: t.j. KPK Dz.U. 2026 poz. 490 i późniejsze nowelizacje (2026/421, 638, 760, 882,
 901) — art. 168a w brzmieniu permisywnym (jak wyżej w tabeli). Notatka poniżej jest historyczna.
@@ -56,8 +56,8 @@ legislacyjna 2026 r.:
 ⭐ WNIOSEK NA DZIEŃ WERYFIKACJI (2026-07-30): skoro reforma z lutego NIE WESZŁA W
 ŻYCIE (weto utrzymane) — STARA, PERMISYWNA wersja z 2016 r.
 (dopuszczająca dowód z naruszeniem prawa, poza wąskimi wyjątkami)
-PRAWDOPODOBNIE POZOSTAJE W MOCY. ALE sytuacja jest AKTYWNA i
-NIEROZSTRZYGNIĘTA (prezydencki projekt alternatywny w toku) —
+POZOSTAJE W MOCY (t.j. 2026/490, stan 2026-12-24). Sytuacja jest AKTYWNA
+(prezydencki projekt, druk 3066, w toku) —
 BEZWZGLĘDNIE zweryfikuj AKTUALNY status na ISAP przed każdym użyciem
 tego przepisu w piśmie procesowym, NIE polegaj na tej notatce dłużej
 niż kilka tygodni.
@@ -69,8 +69,8 @@ rp.pl, prawo.pl, money.pl).
 | Zakaz zeznań duchownego ze spowiedzi | art. 178 pkt 2 KPK | niska |
 | Zakaz zeznań obrońcy | art. 178 pkt 1 KPK | niska |
 | Zakaz zeznań mediatora | art. 178a KPK | średnia |
-| Odczytanie zeznań z postępowania przygotowawczego | art. 391 KPK | wysoka |
-| Konfrontacja świadków | art. 172 KPK | niska |
+| Odczytanie wcześniejszych zeznań (nie: osoby, która skorzystała z prawa odmowy zeznań — art. 186 § 1 KPK) | art. 391 KPK | wysoka |
+| Konfrontacja świadków | art. 172 KPK (niedopuszczalna przy świadku anonimowym z art. 184) | niska |
 | Przesłuchanie świadka incognito | art. 184 KPK | średnia |
 
 ⚡ PRZYPIS 2026-07-30 (potwierdzenie trafności flagi "wysokie ryzyko"
@@ -87,20 +87,19 @@ PRÓBA REFORMY (przywrócenie ZAKAZU "owoców zatrutego drzewa" — wersja
   → Sejm UCHWALIŁ nowelizację przywracającą surowszy, pierwotny
     zakaz (27.02.2026)
   → Prezydent Karol Nawrocki ZAWETOWAŁ ustawę
-  → Sejm PRÓBOWAŁ odrzucić weto (~21.04.2026) — GŁOSOWANIE NIEUDANE,
+  → Sejm PRÓBOWAŁ odrzucić weto (27.03.2026) — GŁOSOWANIE NIEUDANE,
     zabrakło ok. 20 głosów do wymaganej większości 3/5 (244 głosów
     "za" przy potrzebnych 264)
   → SKUTEK: reforma NIE WESZŁA W ŻYCIE — STARA, PERMISYWNA wersja z
     2016 r. POZOSTAJE OBOWIĄZUJĄCA
   → Prezydent NASTĘPNIE złożył WŁASNY, ALTERNATYWNY projekt (z
     węższymi wyjątkami dot. bezpieczeństwa państwa/ochrony dzieci) —
-    STATUS tego projektu NA DZIEŃ TEJ WERYFIKACJI (30.07.2026)
-    NIEZNANY — minęły ponad 3 miesiące od jego złożenia, MOŻLIWE że
-    proces legislacyjny POSTĄPIŁ dalej
+    druk sejmowy 3066, po I czytaniu 18.09.2026 w komisji
+    (stan 2026-12-24: nieuchwalony)
 
 ⚠️ WNIOSEK PRAKTYCZNY: art. 168a KPK w BRZMIENIU PERMISYWNYM (z 2016
-  r., z wąskim wyjątkiem) NAJPRAWDOPODOBNIEJ WCIĄŻ OBOWIĄZUJE na
-  dzień tej weryfikacji, ALE temat jest AKTYWNY POLITYCZNIE i
+  r., z wąskim wyjątkiem) OBOWIĄZUJE (t.j. 2026/490, stan
+  2026-12-24), ALE temat jest AKTYWNY POLITYCZNIE i
   legislacyjnie — SPRAWDŹ BEZWZGLĘDNIE aktualny status w ELI (RZĄD 1)
   PRZED każdym użyciem tego przepisu w konkretnej sprawie, ZWŁASZCZA
   jeśli sprawa dotyczy dowodów zdobytych z naruszeniem prawa przez
@@ -138,9 +137,9 @@ Odesłanie do KPK (art. 39, 41 KPW) — weryfikuj zakres odesłania aktualnym br
 
 | Zagadnienie | Przykładowe przepisy (orientacyjne — weryfikuj) |
 |---|---|
-| Termin na złożenie wniosku dowodowego | KPC art. 205¹², KPK art. 167 — weryfikuj |
+| Termin na złożenie wniosku dowodowego | KPC art. 205³ § 2, art. 205¹²; KPK art. 170 § 1 pkt 6 i § 1a (termin zakreślony przez organ i wyjątki), art. 338 § 1 (7 dni od doręczenia aktu oskarżenia) — weryfikuj |
 | Prekluzja dowodowa | KPC art. 205¹² (ogólna), **art. 458⁵** (gospodarcza) — ⛔ POPRAWIONE 2026-08-22: było 458¹¹, który dotyczy wykazywania czynności DOKUMENTEM, nie prekluzji — weryfikuj |
-| Pismo procesowe zawierające wniosek dowodowy | KPC art. 127, 128 — weryfikuj |
+| Pismo procesowe zawierające wniosek dowodowy | KPC art. 235¹ (oznaczenie dowodu i wyszczególnienie faktów; brak nieusunięty mimo wezwania — pominięcie, art. 235² § 1 pkt 6), art. 127, 128 — weryfikuj |
 
 ---
 
@@ -186,8 +185,8 @@ Pole `DOPUSZCZ.` w bramce QUESTION-ADMISSIBILITY-GATE powinno zawierać:
 
 ```
 # Wzorzec poprawny:
-DOPUSZCZ.: niedopuszczalne — pytanie sugestywne przy przesłuchaniu bezpośrednim
-           ✅ [VER: art. 271 KPC, ISAP 2026-06-03]
+DOPUSZCZ.: niedopuszczalne — pytanie sugerujące treść odpowiedzi (sprawa karna)
+           ✅ [VER: art. 171 § 4 KPK, ELI DU/2026/490, 2026-12-24]
 
 # Wzorzec z ostrzeżeniem:
 DOPUSZCZ.: warunkowo dopuszczalne — tylko po impeachmencie przez odczytanie protokołu

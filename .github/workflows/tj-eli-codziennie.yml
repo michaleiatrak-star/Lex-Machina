@@ -2,7 +2,8 @@ name: Teksty jednolite z ELI (codziennie)
 
 # Raz dziennie: nieaktualne numery t.j. -> najnowsze z ELI, podbicie wersji,
 # przepakowanie ZIP-ów, pełna regresja. Wynik trafia do PR na gałęzi
-# auto/tj-eli; scalenie zawsze ręczne. PR utworzony tokenem GITHUB_TOKEN nie
+# auto/tj-eli jako wersja robocza (draft) do sprawdzenia; workflow nigdy nie zapisuje
+# do main, scalenie zawsze ręczne. PR utworzony tokenem GITHUB_TOKEN nie
 # uruchamia innych workflow, dlatego regresja biegnie tutaj, a jej wynik
 # jest w opisie PR.
 
@@ -118,8 +119,10 @@ jobs:
           python3 "$S/roznice_artykulow.py" --sprawdz-eli --zapisz-czyste > "$RUNNER_TEMP/roznice.txt" 2>&1
           python3 "$S/kontrola_tresci.py" --sprawdz-eli --zapisz > "$RUNNER_TEMP/tresc.txt" 2>&1
           python3 "$S/kontrola_odwrotna.py" > "$RUNNER_TEMP/odwrotna.txt" 2>&1
+          python3 "$S/check_nowelizacje.py" --root "Wersja rozwojowa rozpakowana" --brak-zmian > "$RUNNER_TEMP/brakzmian.txt" 2>&1
           for P in "roznice|Test różnicowy artykułów (W-10): wiersze do przeczytania" \
-                   "tresc|Kontrola treści (W-9)" "odwrotna|Kontrola odwrotna: nowe ustawy bez śladu w modułach"; do
+                   "tresc|Kontrola treści (W-9)" "odwrotna|Kontrola odwrotna: nowe ustawy bez śladu w modułach" \
+                   "brakzmian|Nieaktualne zapisy „brak zmian po t.j.”"; do
             { echo; echo "## ${P#*|}"; echo; echo '```'; tail -1 "$RUNNER_TEMP/${P%%|*}.txt"
               head -60 "$RUNNER_TEMP/${P%%|*}.txt" | cut -c1-300; echo '```'; } >> "$RUNNER_TEMP/raport.md"
           done
@@ -206,7 +209,7 @@ jobs:
           echo "kod=$?" >> "$GITHUB_OUTPUT"
           tail -40 "$RUNNER_TEMP/regresja.txt"
 
-      - name: PR do akceptacji
+      - name: Wersja robocza do sprawdzenia (draft PR, nigdy main)
         if: steps.zm.outputs.zmiany == '1'
         shell: bash
         run: |
@@ -242,7 +245,7 @@ jobs:
           git push --force origin "$BRANCH"
           if gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
             gh pr edit "$BRANCH" --title "Teksty jednolite z ELI ($DZIEN)" --body-file "$RUNNER_TEMP/opis.md"
-          elif ! gh pr create --base main --head "$BRANCH" \
+          elif ! gh pr create --draft --base main --head "$BRANCH" \
               --title "Teksty jednolite z ELI ($DZIEN)" --body-file "$RUNNER_TEMP/opis.md" 2> "$RUNNER_TEMP/pr-blad.txt"; then
             cat "$RUNNER_TEMP/pr-blad.txt" >&2
             # Ustawienie repo "Allow GitHub Actions to create and approve pull requests" wyłączone:
@@ -251,7 +254,7 @@ jobs:
             URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/main...${BRANCH}?expand=1"
             TYT="Teksty jednolite z ELI: gałąź ${BRANCH} do scalenia"
             { echo "Akcja nie może założyć PR (Settings > Actions > General > Workflow permissions > Allow GitHub Actions to create and approve pull requests)."
-              echo; echo "Załóż PR ręcznie: $URL"; echo; cat "$RUNNER_TEMP/opis.md"; } > "$RUNNER_TEMP/zgl-pr.md"
+              echo; echo "Załóż PR ręcznie (jako wersję roboczą): $URL"; echo; cat "$RUNNER_TEMP/opis.md"; } > "$RUNNER_TEMP/zgl-pr.md"
             NR=$(gh issue list --state open --search "\"$TYT\" in:title" --json number -q '.[0].number' 2>/dev/null || true)
             if [ -n "$NR" ]; then
               gh issue edit "$NR" --body-file "$RUNNER_TEMP/zgl-pr.md"

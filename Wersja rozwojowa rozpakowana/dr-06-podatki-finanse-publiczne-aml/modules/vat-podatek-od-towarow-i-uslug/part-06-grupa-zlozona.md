@@ -1,6 +1,6 @@
 # VAT — część 6: grupa złożona — CESOP, wyroby medyczne, centralizacja JST, rolnik ryczałtowy
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 
@@ -28,15 +28,19 @@ DEFINICJE (art. 110a) — KLUCZOWE pojęcia: AKCEPTANT (odbiorca
   płatności w rozumieniu ustawy O usługach płatniczych), BIC, DOSTAWCA
   usług płatniczych (odesłanie DO art. 4 ust. 2 pkt 1-6 i 9 ustawy O
   usługach płatniczych — a WIĘC KATALOG szerszy niż WYŁĄCZNIE banki:
-  obejmuje TAKŻE instytucje płatnicze, MAŁE instytucje płatnicze,
-  instytucje PIENIĄDZA elektronicznego), IBAN.
+  obejmuje TAKŻE instytucje płatnicze, instytucje PIENIĄDZA
+  elektronicznego i SKOK, ale NIE małe instytucje płatnicze ani biura
+  usług płatniczych — to pkt 11 i 10, poza odesłaniem), IBAN.
 
 ⭐⭐⭐ PRÓG OBOWIĄZKOWEGO RAPORTOWANIA (art. 110b): raportowanie CESOP
   jest OBLIGATORYJNE, jeśli dostawca usług PŁATNICZYCH przeprowadzi
   W danym PAŃSTWIE członkowskim WIĘCEJ niż 25 PŁATNOŚCI transgranicznych
   W trakcie KWARTAŁU wobec TEGO SAMEGO odbiorcy (akceptanta). Płatność
-  TRANSGRANICZNA = płatnik ZNAJDUJE SIĘ w UE, a ODBIORCA płatności —
-  W UE LUB w państwie TRZECIM.
+  TRANSGRANICZNA = płatnik ZNAJDUJE SIĘ w jednym państwie członkowskim,
+  a ODBIORCA płatności — w INNYM państwie członkowskim LUB w państwie
+  TRZECIM (ust. 2). Dostawca PŁATNIKA nie prowadzi ewidencji, gdy choć
+  jeden dostawca odbiorcy znajduje się w państwie członkowskim, ale
+  wlicza te płatności do progu (ust. 5).
 
 OBOWIĄZKI DOSTAWCY USŁUG PŁATNICZYCH:
   □ prowadzenie EWIDENCJI odbiorców płatności ORAZ płatności
@@ -128,9 +132,10 @@ JEDNOSTKI ORGANIZACYJNE OBJĘTE CENTRALIZACJĄ:
     budżetowe
   □ utworzone PRZEZ JST (lub ZWIĄZKI JST) samorządowe ZAKŁADY
     budżetowe
-  ⭐ centralizacji PODLEGAJĄ RÓWNIEŻ związki MIĘDZYGMINNE, związki
-  POWIATÓW i związki POWIATOWO-GMINNE, PRZEJMUJĄCE na PODSTAWIE
-  ustaw prawa I obowiązki JST
+  ⚠️ ustawa centralizacyjna mówi TYLKO o JST i jednostkach utworzonych
+  przez JST (art. 2 pkt 1, art. 3); związków MIĘDZYGMINNYCH, związków
+  POWIATÓW i związków POWIATOWO-GMINNYCH NIE wymienia — ich rozliczenia
+  ustal odrębnie, nie wywodź obowiązku z tej ustawy
 
 ⛔ ZASADA "WSZYSTKO ALBO NIC": centralizacji NIE MOŻNA dokonać CZĘŚCIOWO
   — NIE MOŻNA rozliczać SIĘ w sposób SCENTRALIZOWANY tylko W wybranych
@@ -150,8 +155,8 @@ PRAKTYCZNE ZNACZENIE PROCESOWE: NIK w kontroli (przywołanej W
   centralizacji CZĘSTO wymagają WIELOLETNIEGO horyzontu procesowego,
   co WARTO komunikować klientowi NA wczesnym etapie
 
-⭐ POWIĄZANIE Z GRUPĄ VAT: centralizacja JST i GRUPA VAT (sekcja
-  wyżej w TYM module) TO DWIE ODRĘBNE instytucje O odmiennej
+⭐ POWIĄZANIE Z GRUPĄ VAT: centralizacja JST i GRUPA VAT
+  (`part-03-bialalista-wnt-oss-wis-grupaVAT.md`) TO DWIE ODRĘBNE instytucje O odmiennej
   PODSTAWIE prawnej — centralizacja JST jest OBOWIĄZKOWA i wynika Z
   odrębnej ustawy, GRUPA VAT jest FAKULTATYWNA i wynika Z samej
   ustawy o VAT — NIE MYLIĆ obu mechanizmów, mimo iż OBA prowadzą DO
@@ -165,11 +170,13 @@ MECHANIZM (art. 43 ust. 3): rolnik RYCZAŁTOWY dokonujący dostawy
   produktów ROLNYCH lub świadczący USŁUGI rolnicze, ZWOLNIONE na
   podstawie art. 43 ust. 1 pkt 3, MOŻE zrezygnować Z tego zwolnienia
   POD warunkiem DOKONANIA zgłoszenia rejestracyjnego Z art. 96 ust.
-  1 i 2 (formularz VAT-R) — ⭐ UPROSZCZENIE od 1.04.2011 r.: dawniej
+  1 i 2 (formularz VAT-R; od 1.01.2027 tylko ust. 1, bo ust. 2 uchyla
+  2026/1270) — ⭐ UPROSZCZENIE od 1.04.2011 r.: dawniej
   (do 31.03.2011 r.) wymagany BYŁ DODATKOWO próg WARTOŚCI sprzedaży
   W poprzednim roku PODATKOWYM przekraczający 20 000 zł — TEN
   dodatkowy WARUNEK ZOSTAŁ zniesiony, DZIŚ wystarcza SAMO zgłoszenie
-  rejestracyjne, BEZ progu kwotowego
+  rejestracyjne, BEZ progu kwotowego; termin: PRZED początkiem miesiąca,
+  w którym rolnik rezygnuje ze zwolnienia (art. 96 ust. 5 pkt 3)
 
 SKUTKI REZYGNACJI: rolnik STAJE SIĘ czynnym PODATNIKIEM VAT W
   zakresie prowadzonej DZIAŁALNOŚCI rolniczej — konsekwencje:
@@ -180,6 +187,10 @@ SKUTKI REZYGNACJI: rolnik STAJE SIĘ czynnym PODATNIKIEM VAT W
     usługi remontowe, INWESTYCJE w gospodarstwo) — ⭐ TO jest
     GŁÓWNA praktyczna KORZYŚĆ rezygnacji, zwłaszcza PRZY znaczących
     inwestycjach W gospodarstwie
+
+⚠️ [OD 2027-01-01: 2026/1270] WSPÓLNE GOSPODARSTWO kilku odrębnych podatników: gdy choć
+  jeden zrezygnował ze zwolnienia, WSZYSCY prowadzą ewidencję (dostawy i usługi rolnicze,
+  nabycia, kontrahenci, dowody) i przechowują ją 5 lat od końca roku transakcji (art. 117 ust. 2–4)
 
 POWRÓT DO ZWOLNIENIA (art. 43 ust. 5): MOŻLIWY DOPIERO po UPŁYWIE 3
   LAT od DATY rezygnacji — POD warunkiem PISEMNEGO zawiadomienia
@@ -209,17 +220,19 @@ zgodnie z METODOLOGIĄ już zastosowaną przy Dziale VII/VIII rozdz. 3
 ścieżkę dotarcia zamiast pełnego opracowania NA zapas (ZASADA lazy
 loading):
 
-□ Art. 108c-108g (Rozdział 1a — mechanizm PODZIELONEJ płatności,
-  dalsza część) — KONTYNUACJA regulacji MPP z art. 108a-108b (JUŻ
-  opracowanych we WCZEŚNIEJSZYCH iteracjach) — DOTYCZY szczegółów
-  technicznych rachunku VAT PRZY MPP, mniejszy PRIORYTET praktyczny
-  niż już OPRACOWANE mechanizmy podstawowe
+□ Art. 108c-108f (Rozdział 1a — mechanizm PODZIELONEJ płatności,
+  dalsza część) — KONTYNUACJA regulacji MPP z art. 108a-108b, m.in.
+  wyłączenie sankcji z art. 112b-112c przy zapłacie w MPP (art. 108c)
+  i obowiązek posiadania rachunku rozliczeniowego (art. 108e)
+□ ⭐⭐ Art. 108g (ODRĘBNY rozdział 1b) — czynny podatnik płacący innemu
+  czynnemu podatnikowi za faktury z KSeF musi podać w płatności numer
+  KSeF faktury albo identyfikator zbiorczy; stosuje się do płatności
+  OD 1.01.2027 (ustawa zm. 2025/1203)
 
-□ Art. 92-95 (Dział IX rozdz. 2 — DALSZA część odliczania częściowego
-  i KOREKTY podatku naliczonego) — UZUPEŁNIENIE już OPRACOWANEJ
-  proporcji/prewspółczynnika Z art. 90/90a-90c/91 (patrz MAPA-AKTOW,
-  wcześniejsze ITERACJE) — dotyczy SZCZEGÓŁOWYCH przypadków korekty
-  wieloletniej
+□ Art. 92 (Dział IX rozdz. 2) — tylko upoważnienia do rozporządzeń
+  (zwrot podatku naliczonego jednostce nabywającej; ograniczenia
+  odliczenia w działalności rolniczej); art. 93-95 są UCHYLONE.
+  Korekta wieloletnia: art. 90a-91
 
 □ Art. 112-112aa (Rozdział 4 — TERMINY przechowywania dokumentów) —
   temat TECHNICZNY, względnie NISKIE ryzyko sporne, WYSOKI priorytet
@@ -243,9 +256,9 @@ loading):
   tego zakresu, sprawdź NAJPIERW ten moduł, GDYŻ może JUŻ zawierać
   wystarczające OMÓWIENIE nawigacyjne
 
-□ Art. 106a/106d/106f/106l/106m-106q (SZCZEGÓŁOWE elementy systematyki
+□ Art. 106a/106d/106f/106l/106m/106o-106q (SZCZEGÓŁOWE elementy systematyki
   fakturowania, poza JUŻ opracowanymi w iteracji III art. 106b/106e/
-  106i/106j/106k) — DROBNE, techniczne PRZEPISY o zakresie STOSOWANIA
+  106i/106j; art. 106k i 106n są UCHYLONE) — DROBNE, techniczne PRZEPISY o zakresie STOSOWANIA
   poszczególnych PRZEPISÓW faktur (np. faktury UPROSZCZONE, faktury
   wystawiane PRZEZ nabywcę — "self-billing", elementy FAKTUR w
   procedurach SZCZEGÓLNYCH) — NAJNIŻSZY priorytet W tej grupie, DO

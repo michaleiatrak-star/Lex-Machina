@@ -98,8 +98,12 @@ PRAWO (art. 44 ust. 1 PrAut, klauzula bestsellerowa): gdy wynagrodzenie twórcy 
   z OZZ ani niezależnym podmiotem zarządzającym).
   (KOREKTA 2026-12-16: było „w razie rażącej dysproporcji” — brzmienie sprzed
   nowelizacji z 26.07.2024; t.j. Dz.U. 2025 poz. 24)
-PRAWO (art. 47, 47¹ PrAut): przy wynagrodzeniu zależnym od przychodów — prawo twórcy
-  do informacji o przychodach.
+PRAWO (art. 47 PrAut): przy wynagrodzeniu zależnym od przychodów — prawo twórcy
+  do informacji i wglądu w dokumentację.
+PRAWO (art. 47¹ PrAut): BEZ WZGLĘDU na sposób wynagradzania — nabywca lub licencjobiorca
+  regularnie informuje twórcę o przychodach i należnym wynagrodzeniu, nie rzadziej niż raz
+  w roku i nie częściej niż raz na kwartał; wyjątki: ust. 4–6 (m.in. nieznaczący wkład,
+  umowa z OZZ, utwór pracowniczy nabyty na podst. art. 12).
 Programy komputerowe: art. 43, 44 i 47¹ nie stosuje się (art. 77 ust. 1) — zob. moduł J6.
 ```
 

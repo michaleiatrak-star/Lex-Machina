@@ -44,7 +44,7 @@ REŻIM 2 — Kłusownictwo RYBACKIE (ryby, organizmy wodne)
 
 REŻIM 3 — Zabijanie/chwytanie GATUNKÓW OBJĘTYCH OCHRONĄ (niezależnie
   od tego, czy to zwierzyna łowna czy nie)
-  Podstawa: Ustawa o ochronie przyrody z 16.04.2004 (art. 127, 131) ORAZ
+  Podstawa: Ustawa o ochronie przyrody z 16.04.2004 (art. 127, 127a, 131) ORAZ
   Kodeks karny art. 181 (patrz `mod-KK-art181-188a-przeciwko-
   srodowisku.md`, sekcja 6 tego modułu, już istniejąca w systemie — NIE
   duplikuj tutaj, tylko odsyłaj)
@@ -70,7 +70,7 @@ i o dużym znaczeniu praktycznym dla linii obrony:
 | Wariant | Definicja | Przykład |
 |---|---|---|
 | **A. Sposób niebędący polowaniem w ogóle** | działanie, które nigdy nie mieściłoby się w katalogu dozwolonych metod z art. 4 ust. 2, niezależnie od uprawnień sprawcy | sidła/wnyki, trucizna, sieci elektryczne, pojazdy silnikowe do pościgu — metody poza dozwolonym katalogiem |
-| **B. Polowanie z naruszeniem warunków dopuszczalności** | działanie MIEŚCI SIĘ formalnie w katalogu dozwolonych metod (np. strzelanie z broni myśliwskiej), ALE narusza warunek dopuszczalności określony gdzie indziej w ustawie | osoba bez uprawnień łowieckich strzela z broni myśliwskiej; polowanie poza okresem ochronnym; polowanie bez wymaganego upoważnienia z Rozdz. 8 |
+| **B. Polowanie z naruszeniem warunków dopuszczalności** | działanie MIEŚCI SIĘ formalnie w katalogu dozwolonych metod (np. strzelanie z broni myśliwskiej), ALE narusza warunek dopuszczalności określony gdzie indziej w ustawie | osoba bez uprawnień łowieckich strzela z broni myśliwskiej; polowanie w czasie ochronnym (poza okresem polowań); polowanie bez wymaganego upoważnienia z Rozdz. 8 |
 
 **⭐⭐ KLUCZOWE ZNACZENIE PRAKTYCZNE:** wariant B oznacza, że **każde
 naruszenie warunku formalnego** dopuszczalności polowania (brak
@@ -79,7 +79,7 @@ okresie ochronnym, brak upoważnienia dzierżawcy) **kwalifikuje czyn jako
 kłusownictwo w rozumieniu ustawy** — niezależnie od tego, czy sprawca
 jest doświadczonym, uprawnionym myśliwym. To pojęcie SZERSZE niż potoczne
 rozumienie "kłusownictwa" jako działania osoby całkowicie bez uprawnień
-(które odpowiada tylko wariantowi A). Sankcje karne/wykroczeniowe niżej w
+(osoba bez uprawnień używająca dozwolonej metody mieści się w wariancie B). Sankcje karne/wykroczeniowe niżej w
 tym module (art. 51-54) różnicowane są wg wagi naruszenia, ale PUNKT
 WYJŚCIA kwalifikacyjny jest zawsze w art. 4 ust. 3 — przy każdej sprawie
 najpierw ustalić, czy zarzucany czyn to wariant A czy B, bo determinuje to
@@ -89,9 +89,11 @@ formalnego, nie samego faktu wykonywania czynności łowieckiej).
 ### Kto może w ogóle legalnie polować
 
 ```
-□ WYŁĄCZNIE członkowie Polskiego Związku Łowieckiego (PZŁ)
-□ Wymogi: pozwolenie na broń MYŚLIWSKĄ, kilkuletni STAŻ w PZŁ, zdanie
-  SPECJALNEGO EGZAMINU
+□ Członkowie Polskiego Związku Łowieckiego (PZŁ) oraz cudzoziemcy z art. 42a
+  ust. 1 i art. 43 — za zgodą dzierżawcy lub zarządcy obwodu (art. 42 ust. 1)
+□ Uprawnienia podstawowe (art. 42 ust. 4–5): ROCZNY staż w kole łowieckim lub
+  ośrodku hodowli zwierzyny (zwolnienia w ust. 5), szkolenie PZŁ i EGZAMIN;
+  przy polowaniu z bronią także pozwolenie na broń MYŚLIWSKĄ
 □ Polowanie BEZ tych uprawnień (niezależnie od gatunku) = kłusownictwo
   (wariant A lub B w zależności od użytej metody — patrz wyżej)
 ```
@@ -191,16 +193,17 @@ SANKCJA: podlega karze POZBAWIENIA WOLNOŚCI DO LAT 5
 
 ```
 Art. 42aa zawiera 16 zakazów, których naruszenie jest następnie penalizowane
-w art. 51-53. Pokrywa się treściowo m.in. z: art. 52 pkt 1-2, 4-7 (zakazy
-1-7, 15-16), art. 53 pkt 1-6 (zakazy 8-13) oraz art. 53 pkt 4a (zakaz 14 —
+w art. 51-53. Pokrywa się treściowo m.in. z: art. 51 ust. 1 pkt 1 i 5 (zakazy
+13 i 1 — wykroczenia), art. 52 pkt 1, 2, 4–8 (zakazy 2-7, 15-16), art. 53 pkt 1–5 (zakazy 8-12) oraz art. 53 pkt 4a (zakaz 14 —
 zakładanie narzędzi do łowienia/chwytania/zabijania zwierzyny, Z WYJĄTKIEM
 odłowów z art. 44 ust. 3, art. 44a, art. 45, odłowów zgodnych z zatwierdzonym
 rocznym planem łowieckim oraz odłowów na podstawie ustawy z 21.11.2025
 o zdrowiu zwierząt).
-⚠️ Ustawa o zdrowiu zwierząt (21.11.2025) NIE MA jeszcze pozycji Dz.U.
-w rejestrach systemu — zweryfikuj i dopisz do mapy przy pierwszej sprawie.
-Zaczynaj kwalifikację OD art. 42aa: to on definiuje bezprawność, a przepisy
-karne wyłącznie dobierają do niej sankcję.
+Ustawa o zdrowiu zwierząt (21.11.2025): Dz.U. 2025 poz. 1795 (jej art. 107
+zmienił art. 42aa pkt 14 od 18.03.2026).
+Zaczynaj kwalifikację OD art. 42aa: to on określa bezprawność, a przepisy
+karne dobierają sankcję. Nie obejmuje jednak wszystkich czynów: art. 51 ust. 1 pkt 2–4, 6–7a,
+art. 52 pkt 3 i 9 oraz art. 53 pkt 6 mają znamiona poza art. 42aa.
 ```
 
 ### Środki dodatkowe — przepadek (art. 54 Prawa łowieckiego)
@@ -224,26 +227,29 @@ PRZEPADEK:
 ### Rozróżnienie: PRZESTĘPSTWO vs WYKROCZENIE — zależne od METODY
 
 ```
-WYKROCZENIE (grzywna albo NAGANA):
-  □ Brak KARTY WĘDKARSKIEJ
-  □ Łowienie bez zezwolenia (drobne naruszenia formalne)
-  □ Więcej niż 2 WĘDKI na osobę
-  □ Naruszenie wymiarów ochronnych ryb (zbyt mała ryba)
+WYKROCZENIE z art. 27a (grzywna albo NAGANA):
+  □ Brak KARTY WĘDKARSKIEJ przy sobie
+  □ Połów amatorski bez zezwolenia albo wbrew jego warunkom
+WYKROCZENIE z art. 27b (ograniczenie wolności albo grzywna nie niższa niż 200 zł):
+  □ Więcej niż 2 WĘDKI na osobę (łososiowate i lipienie — więcej niż jedna)
+  □ Naruszenie wymiaru, okresu ochronnego albo limitu połowu
+  □ Połów w wypadkach zakazanych przepisami o ochronie przyrody (art. 8 ust. 1 pkt 1)
 
 PRZESTĘPSTWO (art. 27c ust. 1 ustawy, t.j. Dz.U. 2022 poz. 883 — surowsze; art. 27a to wykroczenia):
-  □ Użycie SIECI rybackich (nielegalnych)
+  □ Połów SIECIĄ lub innym narzędziem rybackim przez osobę NIEUPRAWNIONĄ do rybactwa
   □ Użycie PRĄDU ELEKTRYCZNEGO
-  □ Użycie MATERIAŁÓW WYBUCHOWYCH lub TRUCIZN/środków odurzających
-  □ Łowienie w OBSZARACH CHRONIONYCH na dużą skalę
+  □ Użycie MATERIAŁÓW WYBUCHOWYCH lub TRUCIZN/środków odurzających, GŁUSZENIE ryb,
+    NARZĘDZIA KALECZĄCE (art. 8 ust. 1 pkt 8 — z wyjątkiem m.in. haczyka wędki i harpuna kuszy)
+  □ Połów w OBRĘBIE OCHRONNYM (art. 14 ust. 2) — niezależnie od skali
 ```
 
 **Kara za kłusownictwo rybackie zakazanymi metodami:** do **2 LAT**
 pozbawienia wolności, grzywna albo ograniczenie wolności (art. 27c ust. 1,
 ELI 2026-12-22; katalog czynów czytaj w pkt 1–7 — m.in. połów niezgodny
-z zezwoleniem i przegradzanie łożyska wody bez zezwolenia).
+z zezwoleniem z art. 17 ust. 1 lub 2 i przegradzanie łożyska wody bez zezwolenia).
 
-**Kryterium rozróżnienia przestępstwo/wykroczenie:** zależy od SKALI,
-METODY i INTENCJI sprawcy — proste naruszenie formalne (brak karty) =
+**Kryterium rozróżnienia przestępstwo/wykroczenie:** zależy od tego,
+KTÓRY ZAKAZ naruszono (katalogi art. 27a, 27b, 27c), nie od skali — proste naruszenie formalne (brak karty) =
 wykroczenie; użycie NARZĘDZI MASOWEGO/NIESELEKTYWNEGO odławiania
 (sieci, prąd, trucizny) = przestępstwo, niezależnie od faktycznie
 złowionej ilości.
@@ -254,16 +260,18 @@ złowionej ilości.
 
 Zabijanie/chwytanie zwierząt objętych OCHRONĄ GATUNKOWĄ (niezależnie od
 tego, czy są jednocześnie zwierzyną łowną) — podstawa: ustawa o ochronie
-przyrody (art. 127, 131) ORAZ **art. 181 KK** (już opracowany w
+przyrody (art. 127a — przestępstwo, od 3 miesięcy do 5 lat: wejście w posiadanie okazów w liczbie większej niż
+nieznaczna, z wpływem na właściwy stan ochrony gatunku; art. 131 pkt 14 — wykroczenie: naruszenie zakazów bez zezwolenia) ORAZ **art. 181 KK** (już opracowany w
 `mod-KK-art181-188a-przeciwko-srodowisku.md`, sekcja 6 tego modułu — w
 tym rozróżnienie §2 dla terenów chronionych i §3 dla samej ochrony
 gatunkowej niezależnie od miejsca) — **NIE duplikuj tej treści tutaj,
 tylko odsyłaj**.
 
 **Praktyczne połączenie z Reżimem 1:** polowanie na gatunek pod STAŁĄ
-OCHRONĄ (żubr, ryś, bocian, orzeł, wilk, niedźwiedź) narusza JEDNOCZEŚNIE
-art. 53 Prawa łowieckiego (Reżim 1) I art. 181 KK (Reżim 3) — możliwy
-ZBIEG kwalifikacji, wymaga analizy obu przepisów łącznie.
+OCHRONĄ (żubr, ryś, bocian, orzeł, wilk, niedźwiedź) NIE jest czynem z art. 53
+Prawa łowieckiego (przepis dotyczy zwierzyny — zob. sekcja 2); kwalifikacja:
+art. 181 KK (§3 — istotna szkoda), art. 127a albo art. 131 pkt 14 ustawy
+o ochronie przyrody.
 
 ---
 
@@ -273,20 +281,22 @@ ZBIEG kwalifikacji, wymaga analizy obu przepisów łącznie.
 START: Czy przedmiotem czynu jest RYBA lub inny organizm WODNY?
   TAK → REŻIM 2 (rybactwo śródlądowe) → KROK R2: czy użyto metod
         NIESELEKTYWNYCH/niebezpiecznych (sieci, prąd, trucizny,
-        materiały wybuchowe)?
-        TAK → przestępstwo, art. 27c ust. 1, do 2 lat
+        materiały wybuchowe, głuszenie, narzędzia kaleczące) albo łowiono w obrębie ochronnym (art. 14 ust. 2)?
+        TAK → przestępstwo, art. 27c ust. 1, do 2 lat (tak samo, bez względu
+              na metodę, połów raka szlachetnego lub błotnego bez uprawnienia — pkt 1)
         NIE → prawdopodobnie wykroczenie (brak karty, nadmiar wędek,
               wymiary ochronne)
   NIE → KROK 2
 
 KROK 2: Czy gatunek jest objęty OCHRONĄ GATUNKOWĄ (niezależnie od tego,
         czy to zwierzyna łowna)?
-  TAK → sprawdź RÓWNOLEGLE: art. 53 Prawa łowieckiego (jeśli dotyczy
-        też zwierzyny łownej pod stałą ochroną) ORAZ art. 181 KK
-        (`mod-KK-art181-188a-przeciwko-srodowisku.md`) — możliwy zbieg
+  TAK → REŻIM 3: art. 181 KK (`mod-KK-art181-188a-przeciwko-srodowisku.md`)
+        ORAZ art. 127a i 131 pkt 14 ustawy o ochronie przyrody. Zwierzę ŁOWNE
+        objęte całoroczną ochroną (np. łoś) to nadal zwierzyna → KROK 3
+        (art. 53 pkt 3 — czas ochronny)
   NIE → KROK 3
 
-KROK 3: Czy sprawca jest CZŁONKIEM PZŁ z aktualnymi uprawnieniami,
+KROK 3: Czy sprawca jest CZŁONKIEM PZŁ albo cudzoziemcem z art. 42a/43, z aktualnymi uprawnieniami,
         polującym w SEZONIE, dozwoloną metodą?
   NIE → REŻIM 1. Ustal STOPIEŃ:
       (a) brak uprawnień / czas ochronny / charty / pas nadmorski /
@@ -304,7 +314,10 @@ KROK 3: Czy sprawca jest CZŁONKIEM PZŁ z aktualnymi uprawnieniami,
           → ART. 51, WYKROCZENIE (grzywna, tryb KPW)
       + w wariantach (a) i (b) możliwy przepadek broni/pojazdów/narzędzi/
         psów/trofeów (art. 54)
-  TAK → polowanie LEGALNE, brak kłusownictwa
+  TAK → sprawdź jeszcze ZGODĘ dzierżawcy/zarządcy obwodu (art. 42 ust. 1)
+        i przy polowaniu indywidualnym PISEMNE UPOWAŻNIENIE (art. 42 ust. 8):
+        są → polowanie LEGALNE, brak kłusownictwa;
+        brak → polowanie NIELEGALNE, wariant B z sekcji 2
 
 DODATKOWO ZAWSZE SPRAWDŹ: czy samo POSIADANIE narzędzi do kłusownictwa
   (wnyki, sidła) jest już karalne z art. 52 Prawa łowieckiego,
@@ -378,6 +391,8 @@ Rozdz.  9 (46-50)    Szkody łowieckie, szacowanie, odszkodowanie        BRAK
 Rozdz. 10 (51-54)    Przepisy karne                                    PEŁNE
 Rozdz. 11 (55-64)    Przepisy przejściowe                               BRAK
 ```
+Pola „BRAK” oznaczają brak w TYM pliku. Rozdz. 1–9 i 11 mają osobne moduły DR-09:
+`mod-lowieckie-*.md` oraz `mod-szkody-lowieckie-szacowanie-odszkodowanie.md` — wczytaj właściwy.
 ⛔ Przy sprawie dotyczącej któregokolwiek z pól „BRAK" — NIE improwizuj z
 pamięci. Zweryfikuj przepis źródłowo i dopisz sekcję albo utwórz moduł.
 

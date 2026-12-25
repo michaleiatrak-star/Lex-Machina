@@ -63,10 +63,12 @@ zadania-osob.md`), skarga do UODO jest środkiem NASTĘPCZYM.
 
 ```
 □ PISEMNIE — listem na adres: Urząd Ochrony Danych Osobowych, ul.
-  Stawki 2, Warszawa (⚠️ zweryfikuj aktualny kod pocztowy/adres na
-  uodo.gov.pl)
-□ ELEKTRONICZNIE — przez Elektroniczną Skrzynkę Podawczą UODO (ESP),
-  wymaga podpisu kwalifikowanego lub profilu zaufanego/ePUAP
+  Stanisława Moniuszki 1A, 00-014 Warszawa (uodo.gov.pl/pl/p/kontakt,
+  odczyt 2026-12-24)
+□ ELEKTRONICZNIE — na adres do e-Doręczeń UODO (AE:PL-67085-31860-RWFHC-35;
+  art. 63 § 1 KPA) albo „pismem ogólnym” przez ePUAP lub biznes.gov.pl;
+  podpis kwalifikowany, zaufany lub osobisty. Zwykły E-MAIL pozostaje
+  BEZ ROZPOZNANIA
 □ USTNIE do PROTOKOŁU — w siedzibie UODO, WYMAGA wcześniejszego
   umówienia terminu telefonicznie
 ```

@@ -19,7 +19,7 @@
 ## 0. DWIE RÓŻNE INSTYTUCJE — NIE MYLIĆ
 
 ```
-WARUNKOWE ZAWIESZENIE WYKONANIA KARY (art. 69-75a KK)
+WARUNKOWE ZAWIESZENIE WYKONANIA KARY (art. 69-76 KK)
   → orzekane PRZEZ SĄD W WYROKU, PRZED wykonaniem kary. Kara zostaje
     orzeczona, ale jej wykonanie zawieszone na okres próby — jeśli
     skazany "zda egzamin", kara nie zostaje wykonana w ogóle.
@@ -78,18 +78,27 @@ z art. 72 §1; jeżeli orzeka środek karny, obowiązek może nałożyć
 fakultatywnie. Katalog obejmuje m.in. informowanie o przebiegu próby,
 przeproszenie pokrzywdzonego, wykonywanie ciążącego obowiązku
 łożenia na utrzymanie, powstrzymanie się od nadużywania alkoholu,
-naprawienie szkody, dozór kuratora (obowiązkowy wobec młodocianego —
-art. 73 §2).
+naprawienie szkody. Dozór (art. 73): fakultatywny; OBOWIĄZKOWY wobec młodocianego sprawcy
+przestępstwa umyślnego, sprawcy z art. 64 §2 lub 64a, czynu związanego z zaburzeniami preferencji
+seksualnych oraz przemocy na szkodę osoby wspólnie zamieszkującej (§2).
 
 **Zarządzenie wykonania kary (art. 75 KK):**
 - **OBLIGATORYJNIE** — gdy skazany w okresie próby popełnił podobne
   przestępstwo umyślne, za które orzeczono prawomocnie karę pozbawienia
-  wolności bez warunkowego zawieszenia (art. 75 §1).
+  wolności bez warunkowego zawieszenia (art. 75 §1);
+  gdy skazany za przemoc lub groźbę wobec osoby najbliższej lub małoletniego wspólnie
+  zamieszkujących ponownie ich używa wobec takiej osoby (§1a); gdy okoliczności z §2 zaistnieją po PISEMNYM
+  UPOMNIENIU kuratora, chyba że przemawiają przeciw temu szczególne względy (§2a).
 - **FAKULTATYWNIE** — gdy skazany rażąco narusza porządek prawny (inny
   niż w §1) albo uchyla się od dozoru/obowiązków/naprawienia szkody
-  (art. 75 §2).
+  (art. 75 §2), albo rażąco naruszył porządek po wyroku, a przed jego uprawomocnieniem (§3).
+  W obu wypadkach sąd może SKRÓCIĆ karę, najwyżej o połowę (§3a) — złóż taki wniosek ewentualny.
 - Zarządzenie wykonania nie może nastąpić później niż w ciągu **roku**
   od zakończenia okresu próby (art. 75 §4).
+- **Zatarcie:** z mocy prawa z upływem roku od zakończenia okresu próby (art. 76 §1),
+  lecz nie przed wykonaniem, darowaniem albo przedawnieniem wykonania grzywny, środka
+  karnego, przepadku lub środka kompensacyjnego ani przed wykonaniem środka
+  zabezpieczającego (art. 76 §2).
 
 ---
 
@@ -108,7 +117,13 @@ START: Ile kary skazany faktycznie odbył?
 │  wykonanie kary (art. 78 §2) → co najmniej 3/4 kary
 │
 └─ Skazany na dożywotnie pozbawienie wolności (art. 78 §3) →
-   co najmniej 30 lat kary
+   co najmniej 30 lat kary; ⛔ sprawdź w wyroku ZAKAZ warunkowego zwolnienia (art. 77 §3–4)
+   — także surowsze progi wyznaczone przez sąd na podstawie art. 77 §2
+
+KILKA KAR odbywanych kolejno (art. 79) → progi z art. 78 §1 i 2 liczy się od SUMY kar; próg
+z §2 działa, gdy choć jedno przestępstwo popełniono w warunkach art. 64 lub 64a; niezależnie
+od progów zwolnienie jest możliwe po 25 latach (§2). Po ODWOŁANIU zwolnienia: ponowne
+najwcześniej po roku od osadzenia, przy dożywociu po 5 latach (art. 81)
 
 PRZESŁANKA MATERIALNA (art. 77 §1): pozytywna prognoza kryminologiczna
 — postawa, właściwości, warunki osobiste, okoliczności popełnienia
@@ -120,15 +135,19 @@ przestrzegał porządku prawnego.
 ⚠️ **Organ właściwy:** sąd penitencjarny (nie sąd, który wydał wyrok
 skazujący) — właściwość miejscowa wg miejsca odbywania kary. Wniosek
 może złożyć skazany, jego obrońca, dyrektor zakładu karnego, prokurator
-lub sądowy kurator zawodowy (art. 161 KKW).
+lub sądowy kurator zawodowy (art. 161 KKW). ⛔ Po odmowie ponownego wniosku
+skazanego lub obrońcy nie rozpoznaje się przed upływem 6 miesięcy od postanowienia,
+a gdy kara lub suma kar przekracza 5 lat — przed upływem roku (art. 161 §3–4 KKW).
 
 ### 2.2 — OKRES PRÓBY I ODWOŁANIE (art. 80-82 KK)
 
-Okres próby: od 2 do 5 lat (art. 80 §1); przy zwolnieniu z kary
+Okres próby: czas pozostały do odbycia kary, nie krócej niż 2 i nie dłużej niż 5 lat (art. 80
+§1); wobec sprawcy z art. 64 §2 lub 64a co najmniej 3 lata (§2); przy zwolnieniu z kary
 pozbawienia wolności w wymiarze 25 lat lub surowszym wynosi 10 lat,
 a przy dożywociu trwa dożywotnio. Sąd może orzec dozór kuratora
-(obowiązkowo wobec młodocianego, recydywisty z art. 64 §2, sprawcy
-działającego w warunkach art. 65 — art. 159 KKW).
+(obowiązkowo wobec młodocianego sprawcy przestępstwa umyślnego, sprawcy z art. 64 §1 lub 2
+albo 64a, z art. 197–203 KK w związku z zaburzeniami preferencji seksualnych oraz skazanego
+na dożywocie — art. 159 §1 KKW; sprawcy z art. 65 KK jak z art. 64 §2).
 
 **Art. 82 KK** określa skutek pomyślnego okresu próby: jeżeli w okresie
 próby i w ciągu 6 miesięcy od jego zakończenia nie odwołano zwolnienia,
@@ -161,9 +180,9 @@ popełnienia przestępstwa podobnego. Art. 84a jest uchylony.
 | Instytucja | Przesłanka formalna | Organ | Okres próby |
 |---|---|---|---|
 | Zawieszenie wykonania kary poz. wolności | kara ≤1 rok + brak wcześniejszego skazania na PW w chwili czynu | sąd orzekający (w wyroku) | 1-3 lata; 2-5 dla młodocianego lub sprawcy przemocy wobec osoby wspólnie zamieszkującej |
-| Warunkowe zwolnienie — podstawowe | odbyto ≥1/2 kary | sąd penitencjarny | 2-5 lat |
+| Warunkowe zwolnienie — podstawowe | odbyto ≥1/2 kary; przy karze ≥25 lat: ≥15 lat | sąd penitencjarny | 2-5 lat; przy karze ≥25 lat: 10 lat |
 | Warunkowe zwolnienie — recydywa 64§1 | odbyto ≥2/3 kary | sąd penitencjarny | 2-5 lat |
-| Warunkowe zwolnienie — recydywa 64§2 | odbyto ≥3/4 kary | sąd penitencjarny | 2-5 lat |
+| Warunkowe zwolnienie — recydywa 64§2 lub 64a | odbyto ≥3/4 kary | sąd penitencjarny | 3-5 lat |
 | Warunkowe zwolnienie — dożywocie | odbyto ≥30 lat | sąd penitencjarny | dożywotni |
 | Zwolnienie od reszty kary ograniczenia wolności (art. 83) | odbyto ≥1/2 kary + warunki dodatkowe | sąd | fakultatywne, brak okresu próby |
 

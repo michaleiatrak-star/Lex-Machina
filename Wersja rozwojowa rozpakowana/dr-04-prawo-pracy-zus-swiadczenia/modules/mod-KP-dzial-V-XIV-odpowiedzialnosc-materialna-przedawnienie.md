@@ -164,7 +164,8 @@ KROK 3: Czy mienie powierzono WSPÓLNIE kilku pracownikom?
 **Roszczenia ze stosunku pracy ulegają przedawnieniu z upływem 3 LAT
 od dnia, w którym roszczenie stało się WYMAGALNE.** To dotyczy WIĘKSZOŚCI
 roszczeń pracowniczych: o wynagrodzenie, dodatek za nadgodziny, ekwiwalent
-za urlop, odszkodowanie za niezgodne z prawem rozwiązanie umowy itd.
+za urlop, odprawę itd. ⚠️ Odszkodowanie lub przywrócenie za niezgodne z prawem
+wypowiedzenie albo rozwiązanie umowy: pozew w 21 dni (art. 264), nie w 3 lata.
 
 ### ⭐ Wyjątek — roszczenie PRACODAWCY o naprawienie szkody (art. 291 §2)
 
@@ -211,6 +212,8 @@ patrz niżej) — moduł wcześniej zgadywał kierunek, teraz potwierdzone
   BEZPOŚREDNIO w celu dochodzenia, ustalenia, zaspokojenia lub zabezpieczenia
   roszczenia; (2) UZNANIE roszczenia. Samo wezwanie do zapłaty nie przerywa biegu.
   W wypadku z pkt 1 termin nie biegnie na nowo do zakończenia postępowania (§ 2).
+  Od 8.07.2026 bieg przedawnienia roszczeń pracowniczych przerywa też wszczęcie przez okręgowego inspektora
+  pracy postępowania o stwierdzenie istnienia stosunku pracy (art. 33a ust. 8 ustawy o PIP, dodany 2026/473).
 
 **Wniosek praktyczny:** checklist niżej pozostaje aktualny, ale punkt o
 "postępowaniu pojednawczym/wezwaniu przerywającym bieg" powinien
@@ -221,8 +224,11 @@ sugerowano.
 
 ```
 □ Czy roszczenie dotyczy PRACOWNIKA wobec pracodawcy (wynagrodzenie,
-  nadgodziny, urlop, odszkodowanie za zwolnienie)? → 3 lata od
+  nadgodziny, urlop, dodatki, świadczenia)? → 3 lata od
   wymagalności (art. 291 §1) — ZASADA DOMYŚLNA
+□ Czy pracownik kwestionuje wypowiedzenie lub zwolnienie dyscyplinarne (przywrócenie,
+  odszkodowanie)? → pozew w 21 DNI od doręczenia pisma (art. 264 §1–2); przywrócenie
+  terminu — wniosek w 7 dni od ustania przyczyny (art. 265)
 □ Czy roszczenie dotyczy PRACODAWCY o naprawienie szkody wyrządzonej
   przez pracownika? → art. 291 §2: 1 ROK od wiadomości o szkodzie, nie później niż
   3 LATA od jej wyrządzenia; szkoda umyślna → KC (§3)

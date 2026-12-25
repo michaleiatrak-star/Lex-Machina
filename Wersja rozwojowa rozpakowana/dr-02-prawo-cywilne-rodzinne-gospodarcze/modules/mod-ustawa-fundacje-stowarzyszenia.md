@@ -11,11 +11,13 @@
 
 | Cecha | Fundacja | Stowarzyszenie |
 |---|---|---|
-| Konstrukcja | majątek przeznaczony przez fundatora na prawnie dopuszczalny cel | dobrowolne, samorządne i trwałe zrzeszenie osób o celach niezarobkowych |
+| Konstrukcja | majątek przeznaczony przez fundatora na cel społecznie lub gospodarczo użyteczny, zgodny z podstawowymi interesami RP (art. 1) | dobrowolne, samorządne i trwałe zrzeszenie osób o celach niezarobkowych |
 | Akt założycielski | oświadczenie fundatora + statut | uchwała założycielska/statut lub regulamin przy stowarzyszeniu zwykłym |
 | Rejestr | KRS | stowarzyszenie rejestrowe — KRS; stowarzyszenie zwykłe — właściwa ewidencja |
 | Organ podstawowy | zarząd wymagany ustawą/statutem | walne zebranie/delegaci + zarząd i organ kontroli wewnętrznej według ustawy/statutu |
 | Nadzór | według ustawy o fundacjach i właściwości organu | Rozdział 3 Prawa o stowarzyszeniach |
+
+**Fundacja rodzinna** (majątek i świadczenia dla beneficjentów, bez wymogu celu społecznie użytecznego) to odrębna instytucja — ustawa z 26.01.2023 (Dz.U. 2023 poz. 326), `mod-ustawa-fundacja-rodzinna`; nie stosuj do niej ustawy o fundacjach.
 
 ## 2. Fundacje — mapa operacyjna
 
@@ -34,7 +36,7 @@ Przed utworzeniem lub oceną fundacji ustal:
 
 ### Aktualna zmiana 2026
 
-Dz.U. 2026 poz. 316 obowiązuje od 27.03.2026 i uchylił art. 5 ust. 1b ustawy o fundacjach. Nie odtwarzaj uchylonego obowiązku w checklistach statutu.
+Dz.U. 2026 poz. 316 obowiązuje od 27.03.2026 i uchylił art. 5 ust. 1b ustawy o fundacjach. Ust. 1b ograniczał głosowanie elektroniczne władz fundacji (ust. 1a) do stanu zagrożenia epidemicznego lub epidemii; po jego uchyleniu jest ono dostępne bez tego ograniczenia.
 
 ## 3. Prawo o stowarzyszeniach — aktualna struktura
 
@@ -58,7 +60,7 @@ Stowarzyszenie zwykłe ma odrębny reżim Rozdziału 6. Nie traktuj go jako „m
 
 ### Aktualne zmiany temporalne
 
-- Dz.U. 2026 poz. 316 obowiązuje od 27.03.2026 i uchylił art. 10 ust. 1e Prawa o stowarzyszeniach.
+- Dz.U. 2026 poz. 316 obowiązuje od 27.03.2026 i uchylił art. 10 ust. 1e Prawa o stowarzyszeniach — głosowanie elektroniczne władz (ust. 1a–1d) nie jest już ograniczone do stanu zagrożenia epidemicznego lub epidemii.
 - Dz.U. 2026 poz. 346 został ogłoszony 16.03.2026, lecz ma datę wejścia w życie 30.09.2028. Do spraw z 28.08.2026 używaj stanu **przed** wejściem tej nowelizacji w życie; można ją oznaczyć jedynie jako przyszłą zmianę wymagającą kontroli temporalnej.
 
 ## 4. Nadzór i ingerencja organu
@@ -74,7 +76,7 @@ Nie utożsamiaj nadzoru administracyjnego z prawem organu do dowolnego ingerowan
 
 ## 5. Majątek i działalność gospodarcza
 
-Dla obu form rozdziel:
+Stowarzyszenie zwykłe nie może prowadzić działalności gospodarczej ani odpłatnej działalności pożytku publicznego (art. 42 ust. 1 PrStow). Dla fundacji i stowarzyszenia rejestrowego rozdziel:
 1. działalność statutową nieodpłatną/odpłatną według właściwych ustaw szczególnych;
 2. działalność gospodarczą;
 3. podatki i rachunkowość;

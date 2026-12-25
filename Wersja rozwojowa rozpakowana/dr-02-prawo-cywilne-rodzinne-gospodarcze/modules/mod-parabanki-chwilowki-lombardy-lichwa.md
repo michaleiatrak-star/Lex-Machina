@@ -31,7 +31,8 @@ RÓŻNICA WOBEC BANKU: bank = instytucja ZAUFANIA PUBLICZNEGO,
 ⭐ NIELEGALNE PRZYJMOWANIE DEPOZYTÓW: parabanki NIE MAJĄ prawa
   przyjmować wkładów pieniężnych płatnych na żądanie/z nadejściem
   terminu (czyli działać JAK bank w zakresie GROMADZENIA oszczędności)
-  — TO zastrzeżone WYŁĄCZNIE dla banków (art. 5 Prawa bankowego) —
+  — TO zastrzeżone dla banków (art. 5 ust. 1 pkt 1 i ust. 4 Prawa bankowego)
+  i jednostek uprawnionych odrębną ustawą, np. SKOK (ust. 5) —
   podmiot, który TO ROBI bez licencji KNF, DZIAŁA NIELEGALNIE — art.
   171 ust. 1 Prawa bankowego (1997) penalizuje to jako PRZESTĘPSTWO
 
@@ -49,10 +50,16 @@ WYMOGI DLA "INSTYTUCJI POŻYCZKOWEJ" (po reformie):
     UDOKUMENTOWANYCH, "czystych" źródeł
 
 ⭐ TRZY NARZĘDZIA WERYFIKACJI DLA KONSUMENTA (2026):
-  1. REJESTR INSTYTUCJI POŻYCZKOWYCH KNF — jeśli firmy TAM NIE MA,
-     działa NIELEGALNIE
-  2. LISTA OSTRZEŻEŃ PUBLICZNYCH KNF — TRAFIAJĄ tam podmioty, wobec
-     których TOCZĄ SIĘ postępowania prokuratorskie
+  1. REJESTR INSTYTUCJI POŻYCZKOWYCH KNF — brak wpisu INSTYTUCJI
+     POŻYCZKOWEJ = działalność nielegalna (grzywna do 500 000 zł, art. 59h
+     ukk). Brak wpisu nic nie znaczy przy podmiotach spoza definicji: bank,
+     SKOK, sprzedawca na raty, instytucja płatnicza (art. 5 pkt 2a);
+     pośrednik i lombard mają ODRĘBNE rejestry; podmiot z EOG działa po
+     zawiadomieniu KNF (art. 59d)
+  2. LISTA OSTRZEŻEŃ PUBLICZNYCH KNF — podmioty, co do których złożono
+     ZAWIADOMIENIE o podejrzeniu przestępstwa (art. 6b ustawy o nadzorze
+     nad rynkiem finansowym); wpis nie oznacza skazania, a brak wpisu nie
+     potwierdza legalności
   3. Analiza RRSO (rzeczywista roczna stopa oprocentowania) —
      pokazuje CAŁKOWITY koszt pożyczki (w tym prowizje, ubezpieczenia)
 
@@ -71,10 +78,21 @@ PODSTAWA: art. 36a ustawy o kredycie konsumenckim (ukk) — WZÓR na
   → wzór (art. 36a ust. 1): MPKK = (K × 10%) + (K × n/R × 10%) dla okresu
     spłaty co najmniej 30 dni; krótszy niż 30 dni — MPKK = K × 5% (ust. 1a)
   → NIEZALEŻNIE od wzoru: pozaodsetkowe koszty NIE MOGĄ przekroczyć
-    **45%** CAŁKOWITEJ KWOTY KREDYTU (art. 36a ust. 2; dawne 100% — nieaktualne) — JEŚLI
+    **45%** CAŁKOWITEJ KWOTY KREDYTU (art. 36a ust. 2; umowy zawarte przed 18.12.2022 — dawny wzór 25% + 30% × n/R i pułap 100%, art. 10 ust. 1 Dz.U. 2022 poz. 2339) — JEŚLI
     umowa ZASTRZEGA koszty WYŻSZE — TA NADWYŻKA po prostu NIE NALEŻY
     SIĘ kredytodawcy (nieważność częściowa z mocy prawa, konsument
-    NIE MUSI jej płacić)
+    NIE MUSI jej płacić); naruszenie art. 36a–36c otwiera też SANKCJĘ
+    KREDYTU DARMOWEGO (art. 45; do roku od wykonania umowy)
+  → ROLOWANIE (art. 36b, 36c): odroczenie spłaty albo kolejne kredyty od
+    tego samego kredytodawcy lub podmiotu powiązanego w ciągu 120 DNI od
+    wypłaty pierwszego — koszty SUMUJE SIĘ, a limit liczy od kwoty
+    PIERWSZEGO kredytu
+  → WYŁĄCZENIA (art. 36d): kredyt w rachunku (ROR) banku/SKOK i karta kredytowa
+
+⚠️ POŻYCZKA SPOZA ukk (np. od osoby prywatnej, dla osoby fizycznej, cel
+  niezwiązany z działalnością): limit z art. 720² KC — K × n/R × 20%,
+  najwyżej 25% kwoty pożyczki, NIE art. 36a. Lombard: art. 13 ustawy o
+  konsumenckiej pożyczce lombardowej (sekcja 3)
 
 ⭐⭐ GRANICA KARNA (art. 304 §2 KK, patrz sekcja 4 — LICHWA): jeśli
   kredytodawca ŻĄDA kosztów pozaodsetkowych w wysokości CO NAJMNIEJ
@@ -103,11 +121,23 @@ UMOWA:
   → w razie wątpliwości co do charakteru umowy — reguła kwalifikacyjna z art. 5 (ważna przy
     „umowach kupna-sprzedaży z prawem odkupu”)
   → przedmiotem zabezpieczenia może być tylko rzecz ruchoma konsumenta; przedsiębiorca
-    zaspokaja się WYŁĄCZNIE z tego przedmiotu (art. 6)
+    zaspokaja się WYŁĄCZNIE z tego przedmiotu (art. 6), chyba że rzecz nie
+    należała do konsumenta lub brakło wymaganej zgody małżonka/współwłaściciela
+  → umowa na co najmniej 7 dni (art. 9); limit kosztów pozaodsetkowych:
+    KPL × 10% + KPL × n/R × 10%, najwyżej 45% (art. 13); odsetki — najwyżej
+    maksymalne (art. 14)
+  → SANKCJA (art. 15): naruszenie art. 10, art. 13 ust. 2 lub art. 14 — po
+    pisemnym oświadczeniu zwrot BEZ odsetek i kosztów; gdy umowę wykonano —
+    roszczenie o zwrot różnicy, przedawnienie ROK od wykonania
+  → WYKUP PO TERMINIE (art. 17): konsument ma 30 DNI od upływu terminu na
+    zapłatę zaległości powiększonej najwyżej o 20% i odzyskanie rzeczy
   → forma PISEMNA POD RYGOREM NIEWAŻNOŚCI (art. 8), treść obowiązkowa — art. 10,
-    informacje przed zawarciem — art. 7; umowy na odległość — art. 18–20
+    informacje przed zawarciem — art. 7; umowy na odległość — art. 18–24
+    (ODSTĄPIENIE w 7 dni od zawarcia, art. 22)
 
 SPRZEDAŻ ZASTAWU (art. 25–34):
+  → dopiero po upływie 30 dni z art. 17, a najpóźniej 60 dni od terminu
+    spłaty; można wydłużyć na wniosek konsumenta i za zgodą przedsiębiorcy o najwyżej kolejne 60 (art. 26 ust. 2)
   → AUKCJA ELEKTRONICZNA dla nieograniczonego kręgu, min. 5 dni — chyba że kwota pożyczki
     nie przekracza 500 zł (art. 27)
   → I aukcja: cena wywoławcza = wartość szacunkowa z umowy, a gdy całkowita kwota do spłaty
@@ -116,14 +146,15 @@ SPRZEDAŻ ZASTAWU (art. 25–34):
     min. 90% ceny z pierwszej (art. 32); potem sprzedaż bez aukcji (art. 33)
   → NADWYŻKA ponad całkowitą kwotę do spłaty należy do konsumenta — zwrot niezwłocznie, do
     7 dni; przedsiębiorca może potrącić najwyżej 20% nadwyżki (art. 34 ust. 2–3), a prawo to
-    traci przy naruszeniu terminów II aukcji (art. 31 ust. 2)
+    traci przy naruszeniu terminów z art. 26 (ust. 3) lub II aukcji (art. 31 ust. 2)
 
 ODPOWIEDZIALNOŚĆ (grzywny, tryb KPW — art. 45–50):
   → działalność bez wpisu: do 500 000 zł (art. 45); reklama z naruszeniem art. 44: do
     50 000 zł (art. 46); sprzedaż poza aukcją lub w złym terminie, wadliwa cena wywoławcza,
     brak zwrotu nadwyżki: do 100 000 zł (art. 47–49)
 
-NADZÓR: Inspekcja Handlowa kontroluje przestrzeganie ustawy (art. 3 ust. 1 ustawy o IH);
+NADZÓR: Inspekcja Handlowa kontroluje przestrzeganie ustawy (art. 43; art. 3 ust. 1
+  pkt 2j ustawy o IH); rejestr prowadzi KNF, jest jawny na jej stronie (art. 38);
   spory można kierować do Rzecznika Finansowego. Warunki wpisu do rejestru — odczytaj
   rozdział o działalności lombardowej w ELI
 ```
@@ -140,14 +171,15 @@ NIE jeden, jednolity przepis):
     niemającej osobowości prawnej, zawiera z nią umowę, nakładając
     na nią obowiązek świadczenia NIEWSPÓŁMIERNEGO ze świadczeniem
     wzajemnym" — kara do **3 LAT** — WYMAGA wykazania (a)
-    przymusowego położenia DRUGIEJ strony ORAZ (b) RAŻĄCEJ
-    dysproporcji świadczeń — OCENA SUBIEKTYWNA/kontekstowa, TRUDNIEJSZA
+    przymusowego położenia DRUGIEJ strony ORAZ (b) NIEWSPÓŁMIERNOŚCI
+    świadczeń (przepis nie mówi o „rażącej”) — OCENA SUBIEKTYWNA/kontekstowa, TRUDNIEJSZA
     do udowodnienia niż typy §2/§3
 
   § 2 — NADMIERNE KOSZTY POZAODSETKOWE (DODANY nowelizacją "Tarcza
-    3.0", 14.05.2020, w życie **16 MAJA 2020 R.**): żądanie kosztów
+    3.0", 14.05.2020, Dz.U. 2020 poz. 875, w życie **30 MAJA 2020 R.** —
+    po 14 dniach od ogłoszenia; wcześniejsze czyny NIEKARALNE z § 2–3): żądanie kosztów
     innych niż odsetki w kwocie CO NAJMNIEJ DWUKROTNIE przekraczającej
-    ustawowy limit MPKK (art. 36a ukk, sekcja 2 wyżej) — kara **3
+    ustawowy limit (art. 36a–36c ukk albo art. 720² KC, sekcja 2 wyżej) — kara **3
     miesiące — 5 lat** — TYP "TWARDSZY", łatwiejszy do udowodnienia
     (PROSTE porównanie liczb do progu ustawowego, BEZ potrzeby
     wykazywania subiektywnego "przymusowego położenia")
@@ -175,8 +207,9 @@ TRYB ŚCIGANIA: lichwa (WSZYSTKIE trzy typy) ŚCIGANA Z URZĘDU —
   otrzymaniu zawiadomienia — poszkodowany NIE MUSI składać
   prywatnego aktu oskarżenia
 
-⭐ RÓWNOLEGŁA ŚCIEŻKA CYWILNA — art. 388 KC (wyzysk): TA SAMA
-  konstrukcja co art. 304 §1 KK, ale NA GRUNCIE cywilnym — strona
+⭐ RÓWNOLEGŁA ŚCIEŻKA CYWILNA — art. 388 KC (wyzysk): PODOBNA
+  konstrukcja co art. 304 §1 KK, ale SZERSZA — poza przymusowym położeniem
+  także niedołęstwo, niedoświadczenie lub brak dostatecznego rozeznania — strona
   wyzyskana może żądać ZMNIEJSZENIA swojego świadczenia LUB
   ZWIĘKSZENIA należnego jej świadczenia ALBO UNIEWAŻNIENIA umowy (według swego wyboru).
   Dysproporcja musi być RAŻĄCA; domniemywa się ją, gdy świadczenie co najmniej DWUKROTNIE
@@ -192,9 +225,11 @@ TRYB ŚCIGANIA: lichwa (WSZYSTKIE trzy typy) ŚCIGANA Z URZĘDU —
     zasadami współżycia społecznego (szeroka, elastyczna podstawa,
     może obejmować SKRAJNIE niekorzystne umowy pożyczkowe NIEZALEŻNIE
     od formalnego przekroczenia limitów ustawowych)
-  → art. 484 §2 KC — MIARKOWANIE kar umownych (jeśli w umowie
-    zastrzeżono RAŻĄCO wygórowaną karę umowną za opóźnienie w
-    spłacie) — sąd MOŻE ją OBNIŻYĆ
+  → art. 483 §1 KC — kary umownej NIE MOŻNA zastrzec za opóźnienie w
+    SPŁACIE (zobowiązanie pieniężne): podnoś NIEWAŻNOŚĆ (art. 58 KC);
+    należą się tylko odsetki za opóźnienie do wysokości maksymalnych
+    (art. 481 §2¹). MIARKOWANIE (art. 484 §2) — wyłącznie kar za
+    zobowiązania NIEPIENIĘŻNE
 
 PRAKTYCZNA STRATEGIA DLA OFIARY LICHWY:
   KROK 1 — Zabezpiecz materiał: kopie umowy, aneksów, harmonogramu,
@@ -222,8 +257,8 @@ Potwierdzone w 6+ zgodnych źródłach 2025-2026 (lukaszoles.pl [luty
 ## CROSS-REFERENCJE
 - Sankcja Kredytu Darmowego (SKD), art. 45 ukk → `dr-02/modules/
   mod-ustawa-kredyt-konsumencki-SKD.md`
-- Odsetki maksymalne (art. 359 §2¹ KC), leasing → `analizator-umow-v1/
-  prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J4-finansowanie.md`
+- Odsetki maksymalne (art. 359 §2¹ KC), leasing →
+  `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J4-finansowanie.md`
 - Oszustwo (art. 286 KK) jako alternatywna/dodatkowa kwalifikacja przy
   szczególnie rażących przypadkach wprowadzenia w błąd co do
   warunków pożyczki → sprawdź moduły dr-03 dot. przestępstw

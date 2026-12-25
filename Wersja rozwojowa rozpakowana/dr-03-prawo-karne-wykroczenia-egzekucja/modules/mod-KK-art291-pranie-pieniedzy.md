@@ -35,7 +35,9 @@ Art. 294 § 1:  art. 291 § 1 przy mieniu znacznej wartości — 1–10 lat (art
 ## Pranie pieniędzy (art. 299 KK)
 ```
 Art. 299 § 1:  Przyjmowanie, posiadanie, używanie, przekazywanie, wywożenie za granicę,
-               pomaganie w przeniesieniu własności — środków z przestępstwa — do 8 lat
+               pomaganie w przeniesieniu własności, ukrywanie, transfer lub konwersja albo inne czynności
+               mogące udaremnić lub znacznie utrudnić stwierdzenie przestępnego pochodzenia
+               — mienia z korzyści związanych z popełnieniem czynu zabronionego — 6 miesięcy–8 lat
 Art. 299 § 2:  ⚠️ POPRAWKA 2026-07-26b (FAZA 3E/ZASADA 14 — korekta
                WŁASNEGO błędu z poprzedniej edycji tej samej sesji:
                pomylono treść §2 z §5). §2 dotyczy PRACOWNIKA lub osoby
@@ -82,7 +84,8 @@ Art. 299 § 7:  Przepadek przedmiotów/korzyści z przestępstwa (§1 lub 2) —
                prawo-pl.com, e-prawnik.pl — dosłowny cytat identyczny)
 Art. 299 § 8:  Czynny żal — brak kary, jeśli sprawca dobrowolnie ujawnił organowi
                ścigania informacje o osobach uczestniczących i okolicznościach,
-               zanim zapobiegło to popełnieniu innego przestępstwa
+               JEŻELI zapobiegło to popełnieniu innego przestępstwa; same starania
+               o ujawnienie → sąd STOSUJE nadzwyczajne złagodzenie kary
                (⚠️ POPRAWKA 2026-07-26b: BYŁO błędnie oznaczone jako "§6" —
                potwierdzone: materiały szkoleniowe B.J. Stefańskiej [gov.pl],
                adwokatdulniak.pl — "art. 299 § 8 in fine k.k.")
@@ -145,7 +148,8 @@ poprawności samej faktury.
 ```
 1. Wystawienie/posłużenie się fikcyjną fakturą → SAMODZIELNE
    przestępstwo (pomniejszenie podatku należnego o VAT z takiej
-   faktury — sprawdź `mod-KKS-karny-skarbowy-i-AML.md`)
+   faktury — art. 62 § 2 KKS, sprawdź `mod-KKS-karny-skarbowy-i-AML.md`; przy
+   łącznej kwocie znacznej wartości także art. 271a KK, 6 miesięcy–8 lat)
 2. PRZEPŁYW środków zapłaty za tę fakturę (przelew + wypłata) → ODRĘBNIE
    może wypełniać znamiona art. 299 KK (pranie pieniędzy)
 → To DWA RÓŻNE czyny/podstawy, mogące występować W ZBIEGU — nie
@@ -165,10 +169,10 @@ poprawności samej faktury.
   przepływy dla zatarcia śladu)
 □ MIESZANIE legalnych i nielegalnych przychodów w RAMACH tej samej
   działalności (utrudnia rozdzielenie w toku kontroli)
-□ Wykorzystanie KRYPTOWALUT — obszar SŁABIEJ uregulowany, sygnalizowany
-  przez KNF jako obszar podwyższonego ryzyka nadużyć (⚠️ zweryfikuj
-  aktualny stan regulacji AML dla kryptoaktywów — MICA/pakiet unijny —
-  przy konkretnej sprawie, dynamicznie zmieniające się otoczenie prawne)
+□ Wykorzystanie KRYPTOWALUT — obszar UREGULOWANY: rozporządzenie (UE) 2023/1114 (MiCA)
+  stosuje się od 30.12.2024, a podmioty prowadzące wymianę, pośrednictwo lub rachunki walut
+  wirtualnych są instytucjami obowiązanymi (art. 2 ust. 1 pkt 12 ustawy AML, t.j. Dz.U. 2025
+  poz. 644) — szczegóły: `dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-MiCA-kryptoaktywa.md`
 ```
 
 ### Ryzyko dla członków zarządu/pełnomocników "nieświadomych"
@@ -205,14 +209,17 @@ Część A, sekcja o rozbieżności orzecznictwa co do świadomości słupa).
 ## Powiązania z AML
 - GIIF (Generalny Inspektor Informacji Finansowej) — główny organ analityczny
 - Instytucje obowiązane — raportowanie podejrzanych transakcji
-- Powiązanie: KKS art. 37m–37n (karno-skarbowe pranie pieniędzy) i UZNK
+- Powiązanie: KKS (przestępstwa skarbowe jako czyny bazowe, np. art. 56, 62, 76; art. 37m–37n nie istnieją) i UZNK
 
 ## Zasady absolutne
 ```
 Pranie brudnych pieniędzy: przestępstwo umyślne (zamiar bezpośredni lub ewentualny)
-Czynny żal: skuteczny TYLKO gdy ujawnienie przed wszczęciem — art. 299 § 8
-Przepadek: obligatoryjny (art. 299 § 7) — nie można się zwolnić
-Przestępstwo bazowe: wystarczy, że środki pochodzą z JAKIEGOKOLWIEK przestępstwa
+Czynny żal (art. 299 § 8): dobrowolne ujawnienie osób i okoliczności, jeżeli zapobiegło innemu
+  przestępstwu — przepis nie wymaga ujawnienia przed wszczęciem postępowania
+Przepadek: obligatoryjny (art. 299 § 7); nie orzeka się go w całości lub części, gdy przedmiot,
+  korzyść lub równowartość podlega zwrotowi pokrzywdzonemu lub innemu podmiotowi
+Czyn bazowy: wystarczy, że mienie pochodzi z korzyści związanych z popełnieniem JAKIEGOKOLWIEK
+  czynu zabronionego (ustawa nie mówi „przestępstwa”)
 ```
 
 ## Weryfikacja online

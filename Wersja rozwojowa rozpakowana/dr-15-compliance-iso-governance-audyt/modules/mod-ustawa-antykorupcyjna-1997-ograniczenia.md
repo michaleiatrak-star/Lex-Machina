@@ -10,7 +10,7 @@
 > pokrycia w całym systemie. Umiejscowiony w dr-15 (compliance/
 > prewencja), NIE w dr-03 — bo sankcje mają charakter administracyjny/
 > ustrojowy (wygaśnięcie mandatu, odwołanie), nie karny (z wyjątkiem
-> wąskiego art. 15 dot. nielegalnego zatrudnienia).
+> art. 14 — fałszywe oświadczenie majątkowe, i art. 15 — zatrudnienie wbrew art. 7).
 > ⚠️ Zweryfikowane 2026-07-16 (isap.sejm.gov.pl, gofin.pl, trybunal.gov.pl)
 > — do potwierdzenia na isap.sejm.gov.pl przed użyciem w piśmie
 > (PRAWO-HARDGATE). Ustawa z 21.08.1997 r., Dz.U. 2026 poz. 1705 (t.j.)
@@ -35,21 +35,29 @@ publicznej z określoną działalnością gospodarczą.
 KATEGORIA PODSTAWOWA (art. 1): osoby zajmujące KIEROWNICZE STANOWISKA
 PAŃSTWOWE w rozumieniu ustawy o wynagrodzeniu osób zajmujących
 kierownicze stanowiska państwowe (np. Prezydent RP, Marszałkowie,
-ministrowie, wojewodowie, Prezes NBP, sędziowie TK/SN — sprawdź pełny
+ministrowie, wojewodowie, Prezes NBP — sprawdź pełny
 katalog w ustawie o wynagrodzeniu, nie zakładaj z pamięci).
 
 KATEGORIE ROZSZERZONE (art. 2): m.in. pracownicy urzędów państwowych
 na stanowiskach kierowniczych (dyrektor generalny, dyrektor departamentu
 i zastępca, naczelnik wydziału — w urzędach centralnych; analogiczne
-stanowiska w urzędach terenowych), pracownicy samorządowi na
-stanowiskach kierowniczych, członkowie zarządów/rad nadzorczych spółek
-z udziałem Skarbu Państwa/JST — ⚠️ WYMAGA precyzyjnego ustalenia
+stanowiska w urzędach terenowych), a niezależnie od stanowiska: członkowie
+korpusu służby cywilnej w urzędzie ministra finansów i w KAS (pkt 2a, 2b),
+pracownicy NIK nadzorujący lub wykonujący kontrole (pkt 3), osoby
+wydające decyzje w imieniu wójta, starosty lub marszałka (pkt 6–6b),
+pracownicy samorządowi na
+stanowiskach kierowniczych, wójtowie i członkowie zarządów powiatów i
+województw, osoby zarządzające i członkowie organów zarządzających
+komunalnymi osobami prawnymi (pkt 6–6b), prezesi, wiceprezesi i
+członkowie zarządu spółek, w których Skarb Państwa ma ponad 50% kapitału
+lub akcji, oraz spółek jednoosobowych SP (pkt 9; ustawa nie wymienia
+rad nadzorczych) — ⚠️ WYMAGA precyzyjnego ustalenia
 konkretnego stanowiska wobec listy ustawowej, nie działa "per analogiam".
 ```
 
-⚠️ **Spór konstytucyjny o zakres podmiotowy** — Trybunał Konstytucyjny
-wielokrotnie badał zgodność art. 2 pkt 2 z Konstytucją (m.in.
-postanowienia z 2015 i 2020) — sprawdzaj aktualne orzecznictwo TK przy
+⚠️ **Spór konstytucyjny o zakres podmiotowy** — sprawa art. 2 pkt 2 (TK,
+postanowienie z 12.05.2015, K 7/14) skończyła się umorzeniem, bez oceny
+zgodności z Konstytucją — sprawdzaj aktualne orzecznictwo TK przy
 wątpliwym przypadku granicznym.
 
 ---
@@ -67,12 +75,19 @@ przykładowy, sprawdź pełną listę w ustawie):
   z innymi osobami**, zarządzać taką działalnością lub być
   pełnomocnikiem/przedstawicielem w jej prowadzeniu (wyjątek: działalność
   wytwórcza w rolnictwie — produkcja roślinna/zwierzęca, gospodarstwo
-  rodzinne),
+  rodzinne — oraz funkcja członka zarządu na podstawie umowy o świadczenie
+  usług zarządzania z ustawy z 9.06.2016 r.),
 - być członkiem zarządów, rad nadzorczych spółdzielni (z wyjątkiem rad
   nadzorczych spółdzielni mieszkaniowych),
 - być członkiem zarządów fundacji prowadzących działalność gospodarczą,
 - być syndykiem, zastępcą syndyka, nadzorcą lub zarządcą (pkt 1a),
 - posiadać w spółce prawa handlowego więcej niż **10%** akcji lub udziałów (pkt 5).
+
+**Wyjątek (art. 6 ust. 1):** zakaz zasiadania we władzach spółek (art. 4 pkt 1) nie dotyczy osób z
+art. 2 pkt 1, 2, 3a, 3c i 6–10 wskazanych przez Skarb Państwa, inne państwowe osoby prawne, JST lub
+ich związki — najwyżej do dwóch spółek z udziałem wskazującego.
+**Zaostrzenie dla wójta (art. 4a):** nie może być zatrudniony ani wykonywać innych zajęć w spółkach,
+w których SP lub JST ma bezpośrednio lub pośrednio co najmniej 10% akcji lub udziałów.
 
 Wybór lub powołanie do władz wbrew art. 4 i 7 jest z mocy prawa NIEWAŻNE (art. 9).
 
@@ -80,14 +95,20 @@ Wybór lub powołanie do władz wbrew art. 4 i 7 jest z mocy prawa NIEWAŻNE (ar
 
 ## 4. OŚWIADCZENIA MAJĄTKOWE I ROCZNY ZAKAZ ZATRUDNIENIA
 
-- Osoby objęte ustawą składają **oświadczenia o swoim stanie
-  majątkowym** — organ odbierający oświadczenie dokonuje analizy
+- Osoby z art. 1 oraz art. 2 pkt 1–2a, 3–5, 6d i 7–11 składają **oświadczenia o swoim stanie
+  majątkowym** (art. 10; przed objęciem stanowiska, co roku do 31 marca i w dniu opuszczenia stanowiska, ust. 4; samorządowcy z pkt 6–6c — na podstawie ustaw samorządowych) — organ odbierający oświadczenie dokonuje analizy
   danych i może porównać treść z oświadczeniami złożonymi wcześniej.
 - Nieprawda w oświadczeniu — PW do 5 lat (art. 14; wypadek mniejszej wagi — do roku).
-- **Roczny zakaz zatrudnienia** (art. 7) — przez ROK od zaprzestania funkcji u przedsiębiorcy,
+- **Roczny zakaz zatrudnienia** (art. 7; tylko osoby z art. 1 oraz art. 2 pkt 1–3 i 6–6c) — przez ROK od zaprzestania funkcji u przedsiębiorcy,
   wobec którego osoba brała udział w rozstrzygnięciu indywidualnym; nie dotyczy wymiaru
   podatków i opłat lokalnych (poza ulgami i zwolnieniami). Zgodę na wcześniejsze zatrudnienie
-  może dać komisja przy Prezesie RM (decyzja w 30 dni).
+  może dać komisja przy Prezesie RM (decyzja w 30 dni) — nie dotyczy osób z art. 8 ust. 3 i 4 (art. 7 ust. 7).
+- **Rejestr Korzyści** (art. 12; jawny, prowadzi PKW) — członkowie RM, sekretarze i podsekretarze stanu, kierownicy
+  urzędów centralnych, wojewodowie i wicewojewodowie, członkowie zarządów województw i powiatów, wójtowie i ich zastępcy,
+  sekretarze i skarbnicy województw, powiatów i gmin, organy związku metropolitalnego (ust. 7); zgłoszenie obejmuje
+  korzyści własne i małżonka: płatne stanowiska i zajęcia, wsparcie działalności publicznej, darowizny ponad 25%
+  minimalnego wynagrodzenia, wyjazdy opłacone przez innych, udział w organach fundacji, spółek i spółdzielni
+  (także bezpłatny); zmiany w **30 dni** (ust. 6).
 
 ---
 
@@ -100,7 +121,9 @@ NIE KARNY:
 ART. 5 — wg grupy: pracownicy urzędów itd. → odpowiedzialność dyscyplinarna lub rozwiązanie
 bez wypowiedzenia z winy pracownika; prezesi/członkowie SKO i in. → odwołanie; wójt
 (burmistrz, prezydent) → WYGAŚNIĘCIE MANDATU; pozostali samorządowi → odwołanie albo
-rozwiązanie umowy w miesiąc od informacji.
+rozwiązanie umowy w miesiąc od informacji. Członek zarządu województwa, powiatu lub związku
+metropolitalnego ma 3 miesiące od wyboru na usunięcie wcześniejszej kolizji; odwołanie dopiero
+potem, w miesiąc (ust. 4–5).
 
 PRZEPISY KARNE: art. 14 — fałszywe oświadczenie (PRZESTĘPSTWO, do 5 lat);
 art. 15 — zatrudnienie wbrew art. 7 → areszt albo grzywna (dotyczy ZATRUDNIAJĄCEGO).

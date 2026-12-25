@@ -1,7 +1,7 @@
 # mod-FUS-zasilek-pogrzebowy-renta-rodzinna-waloryzacja
 
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci)).
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, a jako brzmienie przyszłe t.j. drukuje [OD 2027-01-01: 2026/26] art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -30,9 +30,11 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
   (2) osoby pobierającej emeryturę/rentę; (3) osoby, która w dniu
   śmierci NIE MIAŁA ustalonego prawa do emerytury/renty, LECZ
   SPEŁNIAŁA warunki do jej uzyskania i pobierania; (4) CZŁONKA
-  RODZINY osoby wymienionej w pkt 1-2 (⭐ definicja "członka rodziny"
-  — dzieci własne, dzieci drugiego małżonka, dzieci przysposobione,
-  dzieci przyjęte na wychowanie PRZED pełnoletnością)
+  RODZINY osoby wymienionej w pkt 1-2 (⭐ zamknięty katalog
+  w ust. 2: małżonek; rodzice, ojczym, macocha, osoby przysposabiające; dzieci
+  własne, małżonka, przysposobione i umieszczone w rodzinie zastępczej; inne
+  dzieci przyjęte na wychowanie PRZED pełnoletnością; rodzeństwo; dziadkowie;
+  wnuki; osoby pod opieką prawną)
   ⭐⭐ RÓWNIEŻ w razie śmierci ubezpieczonego PO USTANIU ubezpieczenia,
   JEŻELI śmierć nastąpiła w OKRESIE pobierania zasiłku chorobowego,
   świadczenia rehabilitacyjnego LUB zasiłku macierzyńskiego
@@ -65,16 +67,14 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
   ⭐ Jeśli koszty POKRYŁO KILKA osób/instytucji — zasiłek DZIELI SIĘ
     proporcjonalnie, każdy SKŁADA ODRĘBNY wniosek
 
-⭐⭐⭐ TERMIN (⚠️ dokładny numer artykułu regulującego termin NIE w
-  pełni zweryfikowany w tej sesji — praktyka: art. 81, ⭐ WYSOKA
-  pewność treści mimo to, potwierdzona 5+ zgodnymi źródłami): wniosek
-  NALEŻY złożyć w CIĄGU 12 MIESIĘCY od dnia ŚMIERCI osoby, po której
-  zasiłek przysługuje — PO tym terminie następuje PRZEDAWNIENIE
-  roszczenia (⭐⭐ termin PREKLUZYJNY, nie ulega przywróceniu na
-  zasadach ogólnych). WYJĄTEK: przy problemach z IDENTYFIKACJĄ zwłok —
-  termin liczy się od dnia POGRZEBU, nie śmierci — wymaga dodatkowego
-  dokumentu (zaświadczenie policji/prokuratury lub odpis zupełny aktu
-  zgonu)
+⭐⭐⭐ TERMIN (art. 81): wniosek NALEŻY złożyć w CIĄGU 12 MIESIĘCY od dnia
+  ŚMIERCI osoby, po której zasiłek przysługuje — po tym terminie prawo
+  do zasiłku WYGASA (ust. 1). WYJĄTEK (ust. 2): gdy zgłoszenie w terminie
+  było niemożliwe z powodu późniejszego odnalezienia zwłok lub
+  zidentyfikowania zmarłego ALBO z innych przyczyn całkowicie niezależnych
+  od uprawnionego — 12 miesięcy liczy się od dnia POGRZEBU. Dowód (ust. 3):
+  zaświadczenie Policji lub prokuratury, odpis zupełny aktu zgonu lub inny
+  dokument urzędowy
 
 ⭐ PROCEDURA: wniosek Z-12 (PUE/eZUS, osobiście, pocztą, lub przez
   ZAKŁAD POGRZEBOWY z upoważnieniem do wypłaty na jego konto). ZUS
@@ -93,7 +93,12 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
   ustalone prawo do EMERYTURY LUB RENTY z tytułu niezdolności do
   pracy, LUB SPEŁNIAŁA warunki WYMAGANE do uzyskania jednego z tych
   świadczeń (⭐ nie trzeba było FAKTYCZNIE POBIERAĆ świadczenia —
-  wystarczy SPEŁNIANIE warunków w chwili śmierci)
+  wystarczy SPEŁNIANIE warunków w chwili śmierci); przyjmuje się przy
+  tym, że zmarły był CAŁKOWICIE niezdolny do pracy (ust. 2) — nie odmawiaj
+  z powodu braku orzeczenia, badaj pozostałe warunki renty (staż — art. 57–58).
+  Renta rodzinna przysługuje TAKŻE po osobie pobierającej zasiłek lub
+  świadczenie przedemerytalne albo nauczycielskie świadczenie
+  kompensacyjne (art. 66)
 
 ⭐⭐⭐ ART. 67 §1 — KRĄG UPRAWNIONYCH członków rodziny (⭐ katalog
   zamknięty, cztery kategorie):
@@ -103,7 +108,8 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
      ramach RODZINY ZASTĘPCZEJ lub rodzinnego domu dziecka (⭐
      wyłączenie tej konkretnej kategorii formalnej pieczy zastępczej)
   3) MAŁŻONEK (wdowa/wdowiec)
-  4) RODZICE (⭐ za rodziców UWAŻA SIĘ RÓWNIEŻ ojczyma/macochę oraz
+  4) RODZICE — tylko gdy zmarły bezpośrednio przed śmiercią przyczyniał
+     się do ich utrzymania i spełniają warunki jak wdowa/wdowiec (art. 71) (⭐ za rodziców UWAŻA SIĘ RÓWNIEŻ ojczyma/macochę oraz
      osoby PRZYSPOSABIAJĄCE)
 
 ⭐⭐ ART. 68 — SZCZEGÓŁOWE PRZESŁANKI dla dzieci: (1) do ukończenia 16 lat;
@@ -126,11 +132,19 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
   chwili śmierci męża UKOŃCZYŁA 50 LAT LUB była NIEZDOLNA do pracy,
   LUB WYCHOWUJE co najmniej jedno z dzieci/wnuków/rodzeństwa
   uprawnionych do renty rodzinnej po zmarłym mężu, które NIE
-  UKOŃCZYŁO 16 lat (18 lat, jeśli się uczy) — ⭐ ALTERNATYWNIE: wdowa
+  UKOŃCZYŁO 16 lat (18 lat, jeśli się uczy), LUB sprawuje pieczę nad
+  dzieckiem całkowicie niezdolnym do pracy, uprawnionym do renty rodzinnej
+  (bez granicy wieku dziecka) — ⭐ ALTERNATYWNIE: wdowa
   NABYWA prawo, jeśli UKOŃCZYŁA 50 lat LUB STAŁA SIĘ niezdolna do
   pracy PO śmierci męża, NIE PÓŹNIEJ jednak niż w ciągu 5 LAT od jego
-  śmierci LUB od ZAPRZESTANIA wychowywania ww. osób. §5: te SAME
-  kryteria stosuje się ODPOWIEDNIO do WDOWCA
+  śmierci LUB od ZAPRZESTANIA wychowywania ww. osób.
+  ⚠️ Ust. 3: małżonka ROZWIEDZIONA albo wdowa, która do śmierci męża nie
+  pozostawała z nim we WSPÓLNOŚCI MAŁŻEŃSKIEJ, musi dodatkowo mieć w dniu
+  śmierci prawo do ALIMENTÓW z wyroku lub ugody sądowej (wobec rozwiedzionej
+  wymóg wyroku/ugody utracił moc 26.05.2014 — TK SK 61/13, Dz.U. 2014 poz. 683).
+  Ust. 4: wdowa bez niezbędnych źródeł utrzymania, niespełniająca warunków —
+  renta OKRESOWA (rok od śmierci; do 2 lat przy zorganizowanym szkoleniu).
+  Ust. 5: te SAME kryteria stosuje się ODPOWIEDNIO do WDOWCA
 
 ⭐⭐⭐ ART. 73 §1 — WYSOKOŚĆ (⭐⭐⭐ NAJWAŻNIEJSZY przepis praktyczny
   tej sekcji, zależna od LICZBY uprawnionych, NIE od stopnia
@@ -154,6 +168,10 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
   świadczenia (jak dotychczas): **100% JEDNEGO świadczenia + 15%
   DRUGIEGO do 31.12.2026 r., a od 1.01.2027 r. — 25%** (ustawa Dz.U. 2024 poz. 1243;
   wybór, które świadczenie w 100%, należy do uprawnionego)
+  ⚠️ WARUNKI ŁĄCZNE (art. 95a ust. 2 FUS): (1) osiągnięty wiek emerytalny
+  (60 K / 65 M); (2) wspólność małżeńska do dnia śmierci małżonka; (3) prawo do
+  renty rodzinnej nabyte nie wcześniej niż 5 lat przed osiągnięciem tego wieku.
+  Wypłata w zbiegu tylko NA WNIOSEK (art. 116b)
   ⭐⭐ LIMIT: suma świadczeń wypłacanych W ZBIEGU NIE MOŻE przekroczyć
   **3-KROTNOŚCI najniższej emerytury** (kwota zmienna, waloryzowana
   1 marca — na 1.03.2025 limit wynosił 5636,73 zł)
@@ -188,10 +206,11 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
     emerytów/rencistów, ALBO wskaźnik OGÓLNY, JEŻELI jest WYŻSZY (⭐
     zasada "korzystniejszy z dwóch" na rzecz świadczeniobiorcy)
 
-⭐⭐ ART. 90 §3 — PROCEDURA BRAKU KONSENSUSU: jeśli NIE NASTĄPI
-  uzgodnienie stanowiska Rady Dialogu Społecznego [dawniej: Trójstronnej
-  Komisji] — Rada Ministrów OKREŚLA wskaźnik waloryzacji W DRODZE
-  ROZPORZĄDZENIA, biorąc pod uwagę wskaźniki z art. 89
+⭐⭐ ART. 89 UST. 3–6 — PROCEDURA (art. 90 UCHYLONY): zwiększenie o co
+  najmniej 20% realnego wzrostu płac negocjuje Rada Dialogu Społecznego
+  (czerwiec roku poprzedzającego); przy braku uzgodnienia Rada Ministrów w
+  21 dni OKREŚLA rozporządzeniem WYSOKOŚĆ TEGO ZWIĘKSZENIA (nie wskaźnik).
+  Wskaźnik waloryzacji ogłasza w M.P. minister ds. zabezpieczenia społecznego
 
 ⭐ ART. 94 §1 — PUBLIKACJA: wskaźniki cen OGŁASZA w formie KOMUNIKATU
   w "Monitorze Polskim" PREZES GŁÓWNEGO URZĘDU STATYSTYCZNEGO
@@ -208,7 +227,7 @@ ubezpieczeniom.md` (kto podlega ubezpieczeniom). Zamyka F-72 w całości.
 |---|---|
 | Zasady podlegania ubezpieczeniom (kto jest ubezpieczony) | `mod-SUS-dzial-2-podleganie-ubezpieczeniom.md` |
 | Procedura odwoławcza od decyzji ZUS | `mod-SUS-ZUS-ubezpieczenia-spoleczne.md` |
-| Renta z tytułu NIEZDOLNOŚCI DO PRACY (Rozdział 1, art. 57-64, inna instytucja niż renta RODZINNA) | ⚠️ POZA zakresem tego modułu — punkt startowy |
+| Renta z tytułu NIEZDOLNOŚCI DO PRACY (Rozdział 1, art. 57-64, inna instytucja niż renta RODZINNA) | `mod-ustawa-FUS-renta-niezdolnosc-do-pracy.md` |
 | KRUS (rolnicze świadczenia rodzinne/rentowe) | `mod-KRUS-rolnicze-ubezpieczenia.md` — odrębny system |
 
 ## ŁĄCZ Z

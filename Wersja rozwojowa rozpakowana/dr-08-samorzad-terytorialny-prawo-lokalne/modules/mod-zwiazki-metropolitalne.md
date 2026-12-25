@@ -17,7 +17,7 @@
 - Ustawa z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim — **Dz.U. 2025 poz. 186 t.j.**; po t.j. zmieniona art. 81 ustawy 2026/912 (od 31.07.2026). ✅ [VER: ELI DU/2017/730 references, 2026-11-11]
 - Rozporządzenie RM z dnia 26 czerwca 2017 r. w sprawie utworzenia w województwie śląskim związku metropolitalnego — **Dz.U. 2017 poz. 1290** (akt wykonawczy ustawy śląskiej, obowiązujący). ✅ [VER: ELI DU/2017/730 references, 2026-11-11]
 
-**Stan na 2026-11-11:** związek pomorski **nie został jeszcze utworzony** — ELI nie wykazuje aktu wykonawczego do ustawy 2026/912 (rozporządzenia RM z art. 5 ust. 1 pkt 1). Ustawa obowiązuje, ale związek powstaje dopiero z dniem wejścia w życie rozporządzenia (art. 10 ust. 1).
+**Stan na 2026-11-11:** związek pomorski **nie został jeszcze utworzony** — ELI nie wykazuje rozporządzenia RM z art. 5 ust. 1 pkt 1 ustawy 2026/912 (jedyny wykazany akt wykonawczy, Dz.U. 2026 poz. 1750, to wzór formularza oświadczenia). Ustawa obowiązuje, ale związek powstaje dopiero z dniem wejścia w życie rozporządzenia (art. 10 ust. 1).
 
 **Weryfikacja:** ELI (RZĄD 1) przed każdym cytowaniem; przy pytaniu o istnienie, skład lub zadania związku pomorskiego — najpierw sprawdzić w ELI, czy rozporządzenie RM zostało wydane (fresh gate).
 
@@ -94,10 +94,10 @@ Wskaźnik długu:art. 91 — przez 7 lat po roku utworzenia odpowiednio
 ```
 
 ## Związek śląski (Dz.U. 2025 poz. 186 t.j. + 2026/912 art. 81)
-Związek istnieje (utworzony rozporządzeniem RM Dz.U. 2017 poz. 1290). Ustawa 2026/912 (art. 81, od 31.07.2026) zmienia m.in. art. 1, 3, 6, 7, 9, 12a (dodaje art. 12b), 13–19 (dodaje art. 16a), 21, 23, 24, 27, 41, 51 (dodaje art. 51a), 52 i 53 ustawy śląskiej — przed powołaniem tych przepisów odczytać brzmienie po zmianie w ELI (tekst jednolity 2025/186 jest sprzed zmian).
+Związek istnieje (utworzony rozporządzeniem RM Dz.U. 2017 poz. 1290). Ustawa 2026/912 (art. 81, od 31.07.2026) zmienia art. 1, 3, 4, 6, 7, 8, 9, 12 (nowy katalog zadań: obowiązkowe ust. 1, fakultatywne ze statutu ust. 2), 12a (dodaje art. 12b), 13–19 (dodaje art. 16a–16d), 21, 23, 24, 27, 41, 51 (dodaje art. 51a–51c), 52 i 53 ustawy śląskiej — przed powołaniem tych przepisów odczytać brzmienie po zmianie w ELI (tekst jednolity 2025/186 jest sprzed zmian).
 
 ## Zmiany w innych ustawach (art. 64–86 ustawy 2026/912, od 31.07.2026)
-Ustawa wprowadza związek metropolitalny m.in. do: Prawa przewozowego (art. 64), USG — art. 10b ust. 1, wspólna obsługa (art. 65), CIT — art. 17 ust. 1 pkt 4g, zwolnienie dochodów związków JST (art. 67), UGN — art. 10 ust. 2 (art. 69), ustawy o ogłaszaniu aktów normatywnych — art. 13 pkt 2a (art. 71), opłaty skarbowej — art. 7 pkt 3a, zwolnienie podmiotowe (art. 76), publicznego transportu zbiorowego — metropolitalne przewozy pasażerskie (art. 78), Prawa o szkolnictwie wyższym i nauce — federacje (art. 82), ustawy o centrach usług społecznych (art. 84). Teksty jednolite wydane po 31.07.2026 (np. UFP 2026/1447, POŚ 2026/1453, ochrona przyrody 2026/1315, opłata skarbowa 2026/1395, transport zbiorowy 2026/1231, transport kolejowy 2026/1324, PSWN 2026/1362) już obejmują te zmiany.
+Ustawa wprowadza związek metropolitalny m.in. do: Prawa przewozowego (art. 64), USG — art. 10b ust. 1, wspólna obsługa (art. 65), CIT — art. 17 ust. 1 pkt 4g, zwolnienie dochodów związków JST w części przeznaczonej dla tych jednostek (art. 67), UGN — art. 10 ust. 2 (art. 69), ustawy o ogłaszaniu aktów normatywnych — art. 13 pkt 2a (art. 71), opłaty skarbowej — art. 7 pkt 3a, zwolnienie podmiotowe (art. 76), publicznego transportu zbiorowego — metropolitalne przewozy pasażerskie (art. 78), Prawa o szkolnictwie wyższym i nauce — federacje (art. 82), ustawy o centrach usług społecznych (art. 84). Teksty jednolite wydane po 31.07.2026 (np. UFP 2026/1447, POŚ 2026/1453, ochrona przyrody 2026/1315, opłata skarbowa 2026/1395, transport zbiorowy 2026/1231, transport kolejowy 2026/1324, PSWN 2026/1362) już obejmują te zmiany.
 
 ## Zasady absolutne
 ```
@@ -119,7 +119,7 @@ ELI: https://api.sejm.gov.pl/eli/acts/DU/2017/730 (t.j. i zmiany po t.j.)
 
 - [ ] Czy związek pomorski został utworzony (rozporządzenie RM w ELI) na dzień zdarzenia?
 - [ ] Aktualny tekst ustawy zweryfikowany w ELI (dla śląskiej: brzmienie po 2026/912)?
-- [ ] Zadanie należy do zakresu art. 13 ust. 1 albo wynika ze statutu (ust. 2)?
+- [ ] Zadanie należy do zakresu art. 13 ust. 1 albo wynika ze statutu (ust. 2) lub porozumienia (art. 14)?
 - [ ] Uchwała zgromadzenia spełnia podwójną większość (art. 33 ust. 1)?
 - [ ] Właściwy organ nadzoru wskazany (art. 25)?
 - [ ] Brzmienie przepisów ze źródeł, nie z pamięci modelu?

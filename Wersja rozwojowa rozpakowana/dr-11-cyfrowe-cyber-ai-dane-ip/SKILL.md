@@ -1,6 +1,6 @@
 ---
 name: dr-11-cyfrowe-cyber-ai-dane-ip
-version: "3.66"
+version: "3.67"
 description: "Prawo cyfrowe, cyber, AI, dane i IP: RODO, KSC/NIS2, AI Act, usługi cyfrowe, prywatność, cyberbezpieczeństwo, prawo autorskie i własność intelektualna."
 dependencies:
   requires:
@@ -47,7 +47,7 @@ Kluczowe daty na 2026-06-05:
 - ✅ KSC nowelizacja NIS2: Dz.U. 2026 poz. 252, w życie 03.04.2026
 - ✅ DORA: obowiązuje od 17.01.2025
 - ✅ MiCA: w pełni od 30.12.2024
-- ⏳ CRA (Cyber Resilience Act): stosowanie do 11.12.2027
+- ⏳ CRA (Cyber Resilience Act): stosowanie od 11.12.2027; zgłaszanie (art. 14) już od 11.09.2026, rozdział IV od 11.06.2026 (art. 71 ust. 2)
 
 
 > ⛔ **SELF-CHECK ANTY-FASADA — obowiązkowy przed wysłaniem odpowiedzi/pisma**
@@ -87,18 +87,18 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   wysokiego ryzyka (art. 6 + Annex III). Pełny harmonogram wejścia w życie
   (02.2025/08.2025/08.2026 pozostałe przepisy/12.2027 zał. III/08.2028 zał. I), obowiązki dostawcy i użytkownika,
   FRIA vs DPIA (kumulacja z RODO), status polskiej ustawy wdrożeniowej
-  (Komisja Rozwoju i Bezpieczeństwa AI — projekt, brak uchwalenia 06.2026)
+  (Dz.U. 2026 poz. 1003, w mocy od 11.08.2026; organ: Komisja Rozwoju i Bezpieczeństwa Sztucznej Inteligencji)
 
 ## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (nieobecne — adnotacja audytowa 2026-06-14)
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Cyfrowe, cyberbezpieczeństwo, AI, dane, IP — definicje RODO (art. 4), AI Act i KSC/NIS2 są obszerne i sektorowe; pokryte wprost w modułach mod-RODO-GDPR-2016-679, mod-AI-Act, mod-KSC-NIS2 (każdy z własną sekcją definicji ustawowych). Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny bez duplikacji treści modułowej.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (24 łącznie — ✓ 23 OK, ☐ 1 STUB [certyfikacja])
+## Moduły (24 łącznie — ✓ 24 OK, ☐ 0 STUB)
 
 ```
 DANE OSOBOWE:
   [✓] OK    mod-ustawa-certyfikacja-cyberbezpieczenstwa
-              (☐ STUB — uczciwie oznaczony, świadomie odłożony do czasu wejścia przepisów w życie; akt bazowy Dz.U. 2025 poz. 1017 potwierdzony. ZAREJESTROWANY 2026-08-14e (F-77 rozszerzona) — domyka lit. (a) flagi F-48 w warstwie REJESTRACYJNEJ; rozbudowa treści pozostaje otwarta)
+              (krajowy system certyfikacji cyberbezpieczeństwa — Dz.U. 2025 poz. 1017, obowiązuje od 28.08.2025; opis w sekcji CYBERBEZPIECZEŃSTWO)
   [✓] OK    mod-RODO-GDPR-2016-679
               (RODO Rozp. 2016/679 — zakres, podstawy przetwarzania, prawa podmiotów;
                scalony z: mod-RODO-framework; + sekcja UODO/trzy warstwy ochrony)
@@ -139,14 +139,14 @@ CYBERBEZPIECZEŃSTWO I TELEKOMUNIKACJA:
   [✓] OK    mod-PrTelekom-poczta-UKE
               (Prawo komunikacji elektronicznej Dz.U. 2024 poz. 1221 (ELI 2026-10-09; brak t.j.;
                zm.: Dz.U. 2025 poz. 637, 820, Dz.U. 2026 poz. 252, 815 (od 4.07.2026 — uchyla art. 42), 1296); UKE; poczta)
-  [☐] STUB  mod-ustawa-certyfikacja-cyberbezpieczenstwa
+  [✓] OK    mod-ustawa-certyfikacja-cyberbezpieczenstwa
               (nowa ustawa Dz.U. 2025 poz. 1017 z 25.06.2025 — krajowy system certyfikacji;
-               STUB — wymaga rozbudowy po wejściu przepisów w pełni w życie)
+               obowiązuje od 28.08.2025, art. 41)
 
 AI I NOWE REGULACJE UE:
   [✓] OK    mod-AI-Act-framework
               (AI Act Rozp. 2024/1689; etapy stosowania; GPAI; zakazy od 02.02.2025;
-               polska ustawa o AI — projekt zatwierdzony 01.04.2026, przed Sejmem;
+               ustawa o systemach sztucznej inteligencji — Dz.U. 2026 poz. 1003, w mocy od 11.08.2026;
                KRiBSI jako organ krajowy)
   [✓] OK    mod-DORA-eIDAS-cyfrowe-finanse
               (DORA Rozp. 2022/2554 od 17.01.2025; eIDAS 2.0 Rozp. 2024/1183; EUDIW)
@@ -157,14 +157,14 @@ AKTY CYFROWE UE (osobne moduły):
   [✓] OK    mod-DMA-digital-markets-act
               (DMA Rozp. 2022/1925 — gatekeeperzy od 06.03.2024)
   [✓] OK    mod-EUCS-CRA-akty-regulacyjne-UE
-              (CRA Rozp. 2024/2847 — stosowanie do 11.12.2027; EUCS schematy certyfikacji)
+              (CRA Rozp. 2024/2847 — stosowanie od 11.12.2027, art. 14 od 11.09.2026; EUCS schematy certyfikacji)
   [✓] OK    mod-MiCA-kryptoaktywa
               (MiCA Rozp. 2023/1114 — w pełni od 30.12.2024; kryptoaktywa, stablecoiny)
 
 WŁASNOŚĆ INTELEKTUALNA I IP:
   [✓] OK    mod-PrAut-wlasnosc-intelektualna-IP
-              (prawo autorskie Dz.U. 2025 poz. 24 t.j. + własność przemysłowa
-               Dz.U. 2023 poz. 1170 — znaki towarowe, patenty, wzory;
+              (prawo autorskie Dz.U. 2025 poz. 24 t.j.; znaki towarowe,
+               patenty i wzory → mod-ustawa-prawo-wlasnosci-przemyslowej;
                scalony z: mod-PrAut-framework-IP)
   [✓] OK    mod-PrAut-media-internet-dobra-osobiste
               (media cyfrowe, internet, dobra osobiste online, DMCA, naruszenia IP w sieci)
@@ -174,11 +174,11 @@ WŁASNOŚĆ INTELEKTUALNA I IP:
 
 USŁUGI CYFROWE I ELEKTRONICZNE:
   [✓] OK    mod-ustawa-uslugi-elektroniczne
-              (usługi drogą elektroniczną Dz.U. 2024 poz. 1513 — częściowo deaktywowana przez DSA)
+              (usługi drogą elektroniczną Dz.U. 2024 poz. 1513 ze zm.; art. 12–15 uchylone od 6.11.2026 ustawą Dz.U. 2026 poz. 1296 → art. 4–8 DSA)
   [✓] OK    mod-ustawa-informatyzacja-podmiotow-publicznych
               (informatyzacja: Dz.U. 2026 poz. 1241 t.j.; e-Doręczenia; KSeF)
   [✓] OK    mod-ustawa-podpis-elektroniczny
-              (podpis elektroniczny: eIDAS 1.0 Rozp. 910/2014 + UZIE Dz.U. 2016 poz. 1579)
+              (podpis elektroniczny: eIDAS 1.0 Rozp. 910/2014 + UZIE Dz.U. 2024 poz. 1725 t.j., zm. 2026/252)
   [✓] OK    mod-ustawa-otwarte-dane
               (otwarte dane i re-use: Dz.U. 2023 poz. 1524 t.j.)
   [✓] NOWY  mod-ustawa-zarzadzanie-danymi-DGA

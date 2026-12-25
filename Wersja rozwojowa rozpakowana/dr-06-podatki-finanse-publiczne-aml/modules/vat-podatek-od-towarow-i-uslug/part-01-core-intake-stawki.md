@@ -1,6 +1,6 @@
 # VAT — część 1: CORE, INTAKE, stawki VAT (baza weryfikacyjna)
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Akt:** PCC (ustawa o podatku od czynności cywilnoprawnych) — t.j. Dz.U. 2026 poz. 191 (zm. po t.j.: 2026/1354 od 2026-11-03 — art. 9).
 **Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
@@ -17,7 +17,7 @@
 ## 1. CORE
 
 ### Zakres
-VAT — podatek od towarów i usług; BAZA WERYFIKACJI STAWEK (sekcja 3: ISAP/zał. 3 i 10 + rozp. Dz.U. 2023 poz. 2670, ISZTAR4 dla kodów CN z datą symulacji, PKWiU 2015 dla usług, EUREKA, WIS); rejestracja, odliczenie VAT naliczonego, zwrot VAT, JPK_V7M/K, split payment (MPP), WIS (wiążąca informacja stawkowa), biała lista podatników VAT, solidarna odpowiedzialność nabywcy, KSeF, grupa VAT (art. 8c-8e, 15a), miejsce świadczenia usług (art. 28a-28o, w tym FE/stałe miejsce prowadzenia działalności), obowiązek podatkowy — zasady ogólne (art. 19a), podstawa opodatkowania i faktury korygujące in minus/in plus (art. 29a), zwolnienia przedmiotowe (art. 43) i VAT a nieruchomości (pierwsze zasiedlenie, opcja opodatkowania, relacja z PCC), ulga na złe długi (art. 89a-89b), sankcje VAT — dodatkowe zobowiązanie podatkowe (art. 112b-112c), bony jednego i różnego przeznaczenia — SPV/MPV (art. 8a-8b, art. 2 pkt 41-45), pusta faktura i obowiązek zapłaty podatku z samej faktury (art. 108), wyłączenia prawa do odliczenia — katalog negatywny (art. 88), odliczenie częściowe: proporcja (art. 90), prewspółczynnik (art. 86 ust. 2a-2h) i korekta wieloletnia 5/10 lat (art. 91, 90a-90c), nieodpłatne przekazania i świadczenia oraz refakturowanie (art. 7 ust. 2-4 i 7, art. 8 ust. 2, 2a, 5), zwrot różnicy podatku i przedłużenie terminu weryfikacji (art. 87), ewidencja JPK_V7 i sankcje ewidencyjne (art. 109, 109a, 110), wyłączenie zbycia przedsiębiorstwa i ZCP (art. 6 pkt 1), miejsce dostawy towarów i transakcje łańcuchowe (art. 22 ust. 1-2d), organy władzy publicznej — imperium vs dominium (art. 15 ust. 6), deklaracje i informacje podsumowujące VAT-UE (art. 99-100), odwrotne obciążenie po reformie (art. 17 + rozdz. 1c: art. 145e-145k), systematyka fakturowania (art. 106b, 106e, 106i, 106j, 106k), procedury szczególne — turystyka (art. 119) i rolnik ryczałtowy (art. 115-118).
+VAT — podatek od towarów i usług; BAZA WERYFIKACJI STAWEK (sekcja 3: ISAP/zał. 3 i 10 + rozp. Dz.U. 2023 poz. 2670, ISZTAR4 dla kodów CN z datą symulacji, PKWiU 2015 dla usług, EUREKA, WIS); rejestracja, odliczenie VAT naliczonego, zwrot VAT, JPK_V7M/K, split payment (MPP), WIS (wiążąca informacja stawkowa), biała lista podatników VAT, solidarna odpowiedzialność nabywcy, KSeF, grupa VAT (art. 8c-8e, 15a), miejsce świadczenia usług (art. 28a-28o, w tym FE/stałe miejsce prowadzenia działalności), obowiązek podatkowy — zasady ogólne (art. 19a), podstawa opodatkowania i faktury korygujące in minus/in plus (art. 29a), zwolnienia przedmiotowe (art. 43) i VAT a nieruchomości (pierwsze zasiedlenie, opcja opodatkowania, relacja z PCC), ulga na złe długi (art. 89a-89b), sankcje VAT — dodatkowe zobowiązanie podatkowe (art. 112b-112c), bony jednego i różnego przeznaczenia — SPV/MPV (art. 8a-8b, art. 2 pkt 41-45), pusta faktura i obowiązek zapłaty podatku z samej faktury (art. 108), wyłączenia prawa do odliczenia — katalog negatywny (art. 88), odliczenie częściowe: proporcja (art. 90), prewspółczynnik (art. 86 ust. 2a-2h) i korekta wieloletnia 5/10 lat (art. 91, 90a-90c), nieodpłatne przekazania i świadczenia oraz refakturowanie (art. 7 ust. 2-4 i 7, art. 8 ust. 2, 2a, 5), zwrot różnicy podatku i przedłużenie terminu weryfikacji (art. 87), ewidencja JPK_V7 i sankcje ewidencyjne (art. 109, 109a, 110), wyłączenie zbycia przedsiębiorstwa i ZCP (art. 6 pkt 1), miejsce dostawy towarów i transakcje łańcuchowe (art. 22 ust. 1-2d), organy władzy publicznej — imperium vs dominium (art. 15 ust. 6), deklaracje i informacje podsumowujące VAT-UE (art. 99-100), odwrotne obciążenie po reformie (art. 17 + rozdz. 1c: art. 145e-145k), systematyka fakturowania (art. 106b, 106e, 106i, 106j; art. 106k uchylony), procedury szczególne — turystyka (art. 119) i rolnik ryczałtowy (art. 115-118).
 
 ### Akt
 
@@ -34,7 +34,7 @@ VAT — podatek od towarów i usług; BAZA WERYFIKACJI STAWEK (sekcja 3: ISAP/za
 □ Rok podatkowy i okres rozliczeniowy?
 □ Czy spór z organem (decyzja US) czy optymalizacja?
 □ Data decyzji → termin 14 dni!
-□ Czy operator KSeF jest wdrożony? (dla firm od 01.02.2026 lub 01.04.2026; do 31.12.2026 faktury poza KSeF tylko przy sprzedaży fakturowanej do 10 000 zł miesięcznie — art. 145m)
+□ Czy operator KSeF jest wdrożony? (dla firm od 01.02.2026 lub 01.04.2026; do 31.12.2026 faktury poza KSeF przy sprzedaży fakturowanej do 10 000 zł miesięcznie — art. 145m; na stałe poza obowiązkiem KSeF m.in. faktury dla konsumentów oraz faktury WYSTAWIANE PRZEZ podatników bez siedziby i stałego miejsca w kraju (nie faktury dla zagranicznych nabywców) — art. 106ga ust. 2)
 □ Czy split payment był stosowany dla transakcji z zał. 15?
 □ Czy kontrahent figuruje na białej liście w dacie transakcji?
 ```
@@ -166,8 +166,14 @@ C1. EUREKA — SYSTEM INFORMACYJNY MF/KIS
 ┌─ POZIOM D — OCHRONA INDYWIDUALNA (gdy stawka jest sporna) ──────────┐
 
 D1. WIS — WIĄŻĄCA INFORMACJA STAWKOWA (art. 42a-42i ustawy VAT)
-    Wniosek do Dyrektora Krajowej Informacji Skarbowej.
-    ⭐ TO JEDYNY instrument dający OCHRONĘ PRAWNĄ co do stawki
+    Wniosek do Dyrektora Krajowej Informacji Skarbowej; wnioskodawca musi
+    mieć konto w e-Urzędzie Skarbowym (art. 42b ust. 1a).
+    ⭐ PODSTAWOWY instrument dający OCHRONĘ PRAWNĄ co do stawki (obok
+      ochrony z art. 42c ust. 3: opublikowana cudza WIS, własna WIA)
+    ⛔ NIE WYDAJE SIĘ WIS, gdy w dniu wniosku ten sam zakres jest
+      przedmiotem postępowania podatkowego, kontroli podatkowej lub
+      celno-skarbowej albo został już rozstrzygnięty decyzją lub
+      postanowieniem (art. 42b ust. 8a)
     ⭐ WAŻNOŚĆ WIS: 5 LAT od dnia następującego po doręczeniu (art. 42ha
       ust. 1); wcześniej wygasa z mocy prawa, gdy zmiana przepisów czyni
       klasyfikację lub stawkę niezgodną (art. 42h ust. 1). PKWiU 2015 do
@@ -188,8 +194,12 @@ KROK 1 — USTAL PRZEDMIOT: czy to TOWAR, USŁUGA, czy ŚWIADCZENIE
   to samodzielny spór, nie formalność (patrz gastronomia/catering w
   `mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md`, sekcja 2.6)
 
-KROK 2 — USTAL DATĘ CZYNNOŚCI. Stawkę stosuje się wg stanu prawnego z
-  daty POWSTANIA OBOWIĄZKU PODATKOWEGO (art. 19a — pełna treść w
+KROK 2 — USTAL DATĘ CZYNNOŚCI. Gdy stawka się zmieniła, dla czynności
+  WYKONANEJ PRZED zmianą decyduje moment WYKONANIA, choćby obowiązek
+  podatkowy powstał później (art. 41 ust. 14a; okresy rozliczeniowe —
+  ust. 14c–14d); zapłata otrzymana przed zmianą zachowuje dawną stawkę
+  (ust. 14f); data obowiązku podatkowego decyduje przy imporcie i WNT
+  (ust. 14g). Obowiązek podatkowy ustal odrębnie (art. 19a — pełna treść w
   module siostrzanym `mod-VAT-obowiazek-podstawa-zwolnienia-
   nieruchomosci.md`, sekcja "4a. OBOWIĄZEK PODATKOWY — ZASADY OGÓLNE"),
   nie z dnia analizy. W ISZTAR4 wpisz tę datę jako „datę symulacji"
@@ -197,7 +207,9 @@ KROK 2 — USTAL DATĘ CZYNNOŚCI. Stawkę stosuje się wg stanu prawnego z
 KROK 3 — USTAL KOD: CN (towar) w ISZTAR4 albo PKWiU 2015 (usługa)
 
 KROK 4 — SPRAWDŹ KOD W ŹRÓDŁACH POZIOMU A: załącznik 3, załącznik 10,
-  art. 83, rozporządzenie Dz.U. 2023 poz. 2670 w wersji ujednoliconej
+  ⛔ stawkę 8% SPOZA załączników — gastronomia PKWiU 56 (art. 41 ust. 12f,
+  z wyjątkami pkt 1–3) i budownictwo społeczne (art. 41 ust. 12–12c: limity
+  300 m² dom / 150 m² lokal, PKOB) — oraz art. 83, rozporządzenie Dz.U. 2023 poz. 2670 w wersji ujednoliconej
 
 KROK 5 — SPRAWDŹ PRZEPISY EPIZODYCZNE (art. 146x ustawy + Rozdz. 4
   rozporządzenia). ⛔ NIE POMIJAJ TEGO KROKU — to tutaj mieszkają

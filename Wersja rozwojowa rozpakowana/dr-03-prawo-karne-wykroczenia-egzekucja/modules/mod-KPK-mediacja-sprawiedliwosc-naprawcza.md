@@ -1,7 +1,7 @@
 # mod-KPK-mediacja-sprawiedliwosc-naprawcza
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -27,8 +27,8 @@ przepisem z tego modułu.
 
 ## 1. PODSTAWA PRAWNA — ART. 23a KPK
 
-Mediacja trafiła do polskiego procesu karnego na mocy **art. 23a Kodeksu
-postępowania karnego z 6.06.1997 r.**, wprowadzonego w życie **1.07.2003 r.**
+Mediację przewidywał już pierwotny art. 320 KPK z 6.06.1997 r. (postępowanie przygotowawcze);
+**art. 23a KPK** wprowadzono od **1.07.2003 r.**
 Od **1.07.2015 r.** postępowanie mediacyjne jest możliwe również **w
 sprawach o wykroczenia** (odpowiednie stosowanie art. 23a KPK w postępowaniu
 w sprawach o wykroczenia, KPSW).
@@ -52,6 +52,12 @@ przepis był wielokrotnie nowelizowany od 2003 r.
 formalnie należy do ORGANU (sąd/referendarz/prokurator), a nie do stron —
 strony wyrażają jedynie zgodę lub same wnioskują o skierowanie; organ
 zachowuje uznaniowość ("**może**", nie "musi").
+
+**Skutki:** pozytywne wyniki mediacji sąd BIERZE pod uwagę przy wymiarze kary
+(art. 53 § 3 KK), pojednanie może uzasadniać nadzwyczajne złagodzenie (art. 60 § 2
+pkt 1 KK); ugodzie mediacyjnej nadaje się KLAUZULĘ WYKONALNOŚCI (art. 107 § 3 KPK),
+chyba że jest sprzeczna z prawem lub zasadami współżycia albo zmierza do obejścia
+prawa (§ 4).
 
 ---
 
@@ -130,8 +136,9 @@ odrębnej, aktualnej weryfikacji orzecznictwa/doktryny online.
   również w mediacji karnej — ten moduł dostarcza wyłącznie specyfikę
   karnoprawną (podstawa ustawowa, przesłanki, poufność/art. 178a).
 - **`dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-KPC-arbitraz-mediacja-ADR.md`** — status mediatora
-  (zwykły/stały/KRM) dotyczy również mediatorów w sprawach karnych —
-  nie duplikuj, odsyłaj tam.
+  CYWILNEGO (zwykły/stały/KRM). ⛔ W sprawach karnych obowiązuje odrębny reżim: rozp. MS z 7.05.2015
+  (Dz.U. 2015 poz. 716) — wykaz instytucji i osób prowadzony w sądzie okręgowym (§ 2); spoza wykazu
+  tylko wyjątkowo (§ 8 ust. 2).
 - **`mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md`** — ugoda z
   mediacji karnej bywa istotną okolicznością przy orzekaniu o warunkowym
   zawieszeniu/umorzeniu — sprawdź powiązanie przy analizie konkretnej sprawy.

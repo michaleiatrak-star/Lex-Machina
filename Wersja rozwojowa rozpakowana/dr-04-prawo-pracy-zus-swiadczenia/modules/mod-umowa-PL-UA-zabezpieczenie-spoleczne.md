@@ -1,8 +1,8 @@
 # Umowa RP–Ukraina o zabezpieczeniu społecznym (Kijów, 18.05.2012) v1.0.0 (dodany 2026-10-04i)
 
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci)).
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
-**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci)).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, a jako brzmienie przyszłe t.j. drukuje [OD 2027-01-01: 2026/26] art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
 **Akt:** UWyp (ustawa o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych) — t.j. Dz.U. 2025 poz. 1644 (zm. 2025/1083 od 2026-01-01 — art. 3, 5, 6; 2026/26 [OD 2027-01-01: 2026/26] — art. 2, 15, 16; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 9 ust. 3 pkt 2 (doktoranci)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -63,7 +63,7 @@ TRANSFER ŚWIADCZEŃ / eksport (art. 5 ust. 1)
 WYŁĄCZENIA OD EKSPORTU (art. 5 ust. 2)
   Ukraina — zasiłki z tytułu bezrobocia.
   RP      — zasiłki dla bezrobotnych ORAZ świadczenia przyznawane w szczególnym trybie
-            i w drodze wyjątku (w praktyce: świadczenia uznaniowe Prezesa ZUS / ministra).
+            i w drodze wyjątku (art. 82 ustawy o FUS — Prezes Rady Ministrów; art. 83 — Prezes ZUS).
 
 ZRÓWNANIE FAKTÓW I ZDARZEŃ (art. 14)
   Fakty i zdarzenia wpływające na nabycie prawa, zawieszenie lub wysokość emerytury/renty,
@@ -137,7 +137,7 @@ KROK 4 — obliczenie proporcjonalne (art. 16), gdy prawo powstało dzięki art.
 | Zasiłek dla bezrobotnych | art. 9 | Okresy drugiej Strony uwzględnia się, jeżeli to **niezbędne** i okresy się nie pokrywają — **pod warunkiem**, że zainteresowany ma okresy ubezpieczenia przebyte **bezpośrednio przed utratą pracy** wg ustawodawstwa tej drugiej (rozpatrującej) Strony. Okres wypłaty skraca się o okres, w którym pobierał taki zasiłek u drugiej Strony w ciągu ostatnich **12 miesięcy** przed złożeniem wniosku |
 | Choroba i macierzyństwo | art. 10–11 | Sumowanie okresów przy ustalaniu prawa i okresu przysługiwania (gdy się nie pokrywają); świadczenia przyznaje i wypłaca **na swój koszt** Strona, na której terytorium osoba jest ubezpieczona; wypłata za granicę — tylko jeżeli przewiduje to stosowane ustawodawstwo |
 | Wypadki przy pracy / choroby zawodowe | art. 17 | Prawo wg ustawodawstwa, któremu ubezpieczony podlegał **w chwili wypadku** albo podczas pracy, w wyniku której powstała choroba zawodowa. Jeżeli ustawodawstwo wymaga stwierdzenia choroby po raz pierwszy na swoim terytorium — warunek uważa się za spełniony także przy stwierdzeniu u drugiej Strony. Wymóg wykonywania pracy przez określony czas — uwzględnia się pracę tego samego rodzaju u drugiej Strony. Czasowa niezdolność do pracy z tych tytułów — odpowiednio art. 11 |
-| Pogłębienie choroby zawodowej | art. 18 | Instytucja pierwszej Strony wypłaca dalej świadczenie **bez uwzględnienia pogłębienia**, jeżeli osoba nie wykonywała u drugiej Strony pracy narażającej; gdy pogłębienie nastąpiło przy pracy u drugiej Strony mogącej je spowodować — instytucja drugiej Strony przyznaje świadczenie w wysokości **różnicy** między świadczeniem po pogłębieniu a przed pogłębieniem, wg własnego ustawodawstwa |
+| Pogłębienie choroby zawodowej | art. 18 | Jeżeli osoba **nie** wykonywała u drugiej Strony pracy narażającej — pogłębienie **pokrywa instytucja pierwszej Strony** (ust. 1). Gdy pogłębienie nastąpiło przy pracy u drugiej Strony mogącej je spowodować (ust. 2) — instytucja pierwszej Strony wypłaca dotychczasowe świadczenie **bez uwzględnienia pogłębienia**, a instytucja drugiej Strony przyznaje świadczenie w wysokości **różnicy** między świadczeniem po pogłębieniu a przed pogłębieniem, wg własnego ustawodawstwa |
 | Zasiłek pogrzebowy | art. 19 | Ustala instytucja tej Strony, której ustawodawstwo stosuje się do pracownika, osoby pracującej na własny rachunek, emeryta lub rencisty **w chwili śmierci**. Jeżeli zmarły pobierał świadczenie od obu Stron i prawo przysługuje wg obu — zasiłek przyznaje instytucja Strony **miejsca zamieszkania w chwili śmierci**. Stosuje się odpowiednio do osób z art. 3 pkt 2 |
 
 ## 6. PROCEDURA — CO WYKORZYSTAĆ W SPRAWIE (art. 20–27)
@@ -253,7 +253,7 @@ ust. 4  ⭐ Świadczenia przyznane PRZED wejściem Umowy w życie mogą być NA 
         ponownie ustalone wg Umowy, jeżeli zmiana wynika wyłącznie z jej postanowień. Jeżeli
         ponowne ustalenie spowodowałoby brak prawa lub OBNIŻENIE dotychczas wypłacanych świadczeń,
         polska instytucja właściwa zapewnia UZUPEŁNIENIE sumy wypłacanych świadczeń polskich
-        i ukraińskich do wysokości świadczeń wypłacanych wcześniej — pod warunkiem, że
+        i ukraińskich (albo samych ukraińskich, gdy prawo polskie odpadło) do wysokości świadczeń wypłacanych wcześniej — pod warunkiem, że
         świadczeniobiorca zamieszkuje na terytorium RP.
 ust. 5  Przy stosowaniu art. 7 do osób delegowanych przed wejściem Umowy w życie — okresy
         zatrudnienia z tego artykułu liczy się OD DATY wejścia Umowy w życie.
@@ -275,7 +275,7 @@ ust. 5  Przy stosowaniu art. 7 do osób delegowanych przed wejściem Umowy w ży
 □ Czy prawo powstaje bez sumowania (art. 15)? Jeśli tak — brak proporcji z art. 16
 □ Okresy ubezpieczenia: czy się POKRYWAJĄ (art. 12 ust. 1)? Czy jakiś okres < 12 miesięcy (art. 13)?
 □ Czy był okres w państwie trzecim związanym umową z obiema Stronami (art. 12 ust. 3)?
-□ Delegowanie: 24 miesiące, przedłużenie do 36 TYLKO za zgodą drugiej Strony (art. 7 ust. 1);
+□ Delegowanie: 24 miesiące, przedłużenie o kolejny okres do 36 miesięcy TYLKO za zgodą drugiej Strony (art. 7 ust. 1);
   samozatrudnienie — 24 miesiące bez przedłużenia (ust. 2)
 □ Termin odwołania — art. 24: złożenie u organu jednej Strony zachowuje termin u drugiej
 □ Czy organ żąda legalizacji/uwierzytelnienia dokumentów? art. 23 ust. 2 — nie wolno

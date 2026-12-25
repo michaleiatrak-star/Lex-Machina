@@ -14,7 +14,7 @@
 
 *Ładuj gdy: użytkownik nie może ponieść kosztów sądowych bez uszczerbku
 dla utrzymania siebie i rodziny (art. 102 ust. 1 KSCU).*
-*Brak opłaty od wniosku (art. 102 KSCU — sam wniosek jest zwolniony).*
+*Brak opłaty od wniosku (art. 3 ust. 1 KSCU — żaden przepis ustawy opłaty od niego nie przewiduje).*
 
 ---
 
@@ -85,7 +85,7 @@ i zobowiązań zawarte są w oświadczeniu majątkowym złożonym
 w załączeniu (art. 102 ust. 2 KSCU).
 
 Wniosek o zwolnienie od kosztów sądowych nie podlega opłacie
-(art. 102 KSCU).
+(art. 3 ust. 1 KSCU).
 
 Załączniki:
 1. Oświadczenie o stanie rodzinnym, majątku, dochodach
@@ -107,7 +107,10 @@ Załączniki:
 - Sąd może cofnąć zwolnienie jeśli okaże się, że okoliczności uzasadniające
   zwolnienie nie istniały lub ustały (art. 110 KSCU).
 - Odmowa zwolnienia → zażalenie w terminie 7 dni od doręczenia postanowienia
-  z uzasadnieniem. ⚠️ **Adresat: zażalenie POZIOME** — do innego składu
+  z uzasadnieniem; postanowienie z posiedzenia niejawnego sąd uzasadnia tylko na wniosek
+  złożony w tydzień od jego doręczenia (art. 357 § 2¹ KPC) — najpierw ten wniosek.
+  Odmówił sąd II instancji — inny skład tego sądu (art. 394² § 1¹ pkt 1 KPC). Gdy odmówił referendarz — nie zażalenie, lecz skarga w tydzień (SPH-E).
+  ⚠️ **Adresat: zażalenie POZIOME** — do innego składu
   **tego samego sądu**, który wydał postanowienie (art. 394¹ᵃ §1 pkt 1 KPC),
   **NIE** do sądu wyższej instancji. Pismo składa się (za pośrednictwem/wprost)
   w sądzie, który wydał zaskarżone postanowienie — sąd ten przekazuje je do
@@ -131,7 +134,8 @@ i chce go przywrócić (art. 168 KPC).*
 ## PODSTAWA PRAWNA
 
 - **art. 168 §1 KPC** — przesłanki przywrócenia terminu (brak winy strony)
-- **art. 169 §1 KPC** — termin 7 dni od ustania przeszkody na złożenie wniosku
+- **art. 169 §1 KPC** — termin 7 dni od ustania przeszkody na złożenie wniosku; wniosek do sądu,
+  w którym czynność miała być dokonana
 - **art. 169 §2 KPC** — uprawdopodobnienie okoliczności uzasadniających wniosek
 - **art. 169 §3 KPC** — obowiązek jednoczesnego dokonania czynności procesowej
 - **art. 169 §4 KPC** — po roku od uchybionego terminu tylko w wypadkach wyjątkowych
@@ -162,7 +166,8 @@ i chce go przywrócić (art. 168 KPC).*
 ```
 1. BRAK WINY STRONY — strona nie mogła dokonać czynności z powodu
    okoliczności od niej niezależnych (np. nagła choroba, hospitalizacja,
-   zdarzenie losowe, błąd poczty, nieprawidłowe doręczenie).
+   zdarzenie losowe, błąd poczty).
+   Doręczenie wadliwe: najpierw podnieś, że termin nie zaczął biec; wniosek o przywrócenie złóż ostrożnościowo.
 
 2. WNIOSEK W TERMINIE — złożony w ciągu 7 dni od ustania przeszkody
    (art. 169 §1 KPC).
@@ -234,18 +239,11 @@ Załączniki:
   wniosek nie spełnia wymogu z art. 169 §3 KPC i nie będzie skuteczny.
 - Sąd orzeka o wniosku **postanowieniem** — może wydać je niejawnie
   (bez rozprawy) lub na posiedzeniu.
-- Odmowa przywrócenia → **zażalenie** w terminie 7 dni od doręczenia
-  postanowienia. ⚠️ [NIEWERYFIKOWANE — SPORNE] Poprzednia wersja tej sekcji
-  wskazywała art. 394 §1 pkt 2 KPC, ale ten punkt katalogu dotyczy zwrotu
-  pozwu, nie przywrócenia terminu — cytat był błędny. Zaskarżalność odmowy
-  przywrócenia terminu zależy od tego, czy in concreto stanowi postanowienie
-  "kończące postępowanie w sprawie" (art. 394 §1 zdanie wstępne KPC) — kwestia
-  sporna w doktrynie/orzecznictwie. **Przed sporządzeniem pisma:**
-  web_search "zażalenie odmowa przywrócenia terminu KPC orzecznictwo
-  [aktualny rok]" i potwierdź zarówno dopuszczalność, jak i adresata
-  (sąd II instancji vs inny skład tego samego sądu) na gruncie najnowszego
-  orzecznictwa SN dla konkretnego rodzaju postanowienia, które uchybiona
-  czynność miała poprzedzać.
+- Odmowa przywrócenia (oddalenie wniosku) → **brak samodzielnego zażalenia**: tego postanowienia
+  nie ma w katalogach art. 394 § 1, art. 394¹ᵃ § 1 ani art. 394² KPC. Kontrola pośrednia: zaskarż
+  postanowienie o odrzuceniu spóźnionej czynności (np. zażaleniem na odrzucenie apelacji) i złóż
+  w tym środku wniosek o rozpoznanie odmowy przywrócenia terminu (art. 380 KPC). Tak SN,
+  postanowienie z 18.12.2024, III CZ 256/24 (skarga kasacyjna wniesiona po terminie).
 - Skuteczne przywrócenie terminu ma **moc wsteczną** — czynność uznaje się
   za dokonaną w terminie.
 
@@ -311,7 +309,8 @@ Jednocześnie wnoszę o:
   następujących dokumentów z akt sprawy: [wymienić dokumenty lub wskazać
   „całości akt" / „tomu [nr]"]
 
-Wniosek nie podlega opłacie (art. 9 KPC).
+Wniosek o wgląd nie podlega opłacie [przy żądaniu odpisów lub kopii: opłata z art. 77 ust. 1
+albo art. 78 KSCU w kwocie [X] zł].
 
                         [Miejscowość], dnia [data]
                         ___________________________
@@ -392,7 +391,7 @@ W wykonaniu zobowiązania sądu z dnia [data], doręczonego mi dnia [data]
 (art. 139¹ §1 KPC), wnoszę o osobiste doręczenie [nazwanego pisma — np. odpisu pozwu wraz
 z odpisem nakazu zapłaty / wezwania na rozprawę] pozwanemu:
 
-[Imię i nazwisko / Nazwa firmy Pozwanego]
+[Imię i nazwisko Pozwanego — tylko osoba fizyczna]
 [Ostatni znany adres: ____________]
 
                        UZASADNIENIE
@@ -412,8 +411,9 @@ Opłatę w kwocie 60 zł uiszczono (art. 41 ust. 1 ustawy o kosztach
 komorniczych).
 
 Załączniki:
-1. Koperta zwrócona z adnotacją poczty o dwukrotnym awizowaniu.
-2. [Pismo do doręczenia — jeśli sąd wymaga złożenia egzemplarza]
+1. Zobowiązanie sądu do doręczenia przez komornika (art. 139¹ §1 KPC) — obowiązkowe.
+2. Odpis pisma do doręczenia otrzymany z sądu.
+3. Dowód uiszczenia opłaty.
 
                         [Miejscowość], dnia [data]
                         ___________________________
@@ -550,6 +550,11 @@ Załączniki:
 
 - Skuteczna skarga powoduje **utratę mocy** orzeczenia referendarza — sprawę rozpoznaje
   sąd jako sąd pierwszej instancji (art. 398²² §3 i 5 KPC).
+- Wyjątek — postępowanie nieprocesowe (art. 518¹ KPC): skarga na wpis w księdze wieczystej,
+  KRS lub rejestrze zastawów nie odbiera wpisowi mocy (§ 3, § 3¹); skarga służy też tam, gdzie
+  na postanowienie sądu służyłaby apelacja (§ 1¹); termin tygodnia liczy się według § 4
+  (brak zawiadomienia — od dowiedzenia się; uczestnik, któremu nie doręcza się postanowienia
+  KRS — od daty wpisu).
 - Skarga na **postanowienie o kosztach** albo o odmowie pełnomocnika z urzędu nie
   odbiera mu mocy, tylko wstrzymuje wykonalność (art. 398²³ §1 KPC); wskaż konkretną
   pozycję, którą kwestionujesz.

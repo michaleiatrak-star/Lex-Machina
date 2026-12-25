@@ -1,9 +1,9 @@
 # Podatkowa Księga Przychodów i Rozchodów (PKPiR) i inne ewidencje
 
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
-**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 14, 22p, 23q, 23zf; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
 **Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
 **Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
@@ -35,20 +35,23 @@ pismem procesowym potwierdź brzmienie wprost na ISAP.
 
 ```
 USTAWA: art. 24a ustawy z 26.07.1991 r. o podatku dochodowym od osób
-  fizycznych (delegacja ustawowa dla rozporządzenia wykonawczego —
-  ust. 8)
+  fizycznych (delegacja ustawowa dla rozporządzenia w sprawie księgi —
+  ust. 7; ust. 8 — dodatkowe dane i zwolnienia z formy elektronicznej)
   ⚠️ NOWELIZACJA ART. 24a — DOPRECYZOWANA METRYKA (dopisane 2026-08-15x,
     audyt TRYB DZU / F-85): ustawa z 15.05.2026 r. o zmianie ustawy o PIT,
     ustawy o CIT oraz ustawy o zryczałtowanym podatku dochodowym —
     **Dz.U. 2026 poz. 779**, publikacja 15.06.2026, w życie **1.07.2026**
     (wyjątki: art. 1 pkt 7, art. 2 pkt 1 lit. c i art. 3 — dzień po
-    ogłoszeniu). Zmiana ma charakter TERMINOLOGICZNY, nie konstrukcyjny:
-    w ust. 1 skreślono skrót „zwaną dalej »księgą«", a w ust. 1a-1c wyrazy
-    „w prowadzonej księdze albo w prowadzonych księgach rachunkowych,
-    o których mowa w ust. 1" zastąpiono wyrazami „w podatkowej księdze
-    przychodów i rozchodów albo księgach rachunkowych". Przepisy
-    wykonawcze wydane na podstawie art. 24a ust. 8 ZACHOWUJĄ MOC — czyli
-    rozporządzenie z 6.09.2025 r. (niżej) pozostaje aktualne.
+    ogłoszeniu). Zmiana jest głównie terminologiczna (skreślony skrót
+    „zwaną dalej »księgą«", pełna nazwa „podatkowa księga przychodów
+    i rozchodów" w ust. 1a-1c), ale dwie zmiany są MERYTORYCZNE:
+    • ust. 1e — PKPiR i ewidencję środków trwałych przesyła się do upływu
+      terminu zeznania rocznego, a KSIĘGI RACHUNKOWE do 31 lipca;
+    • ust. 1g (dodany) — pełnomocnictwo do podpisywania e-deklaracji
+      obejmuje podpisywanie przesyłanych ksiąg i ewidencji.
+    Przepisy wykonawcze z art. 24a ust. 8 (Dz.U. 2025 poz. 1311) ZACHOWUJĄ
+    MOC (art. 4 noweli); ust. 7, podstawa rozporządzenia z 6.09.2025 r.
+    o księdze (niżej), nie był zmieniany.
     ⛔ SKUTEK PRAKTYCZNY DLA PISM: w powołaniach na art. 24a ust. 1a-1c
     NIE używać skrótu „księga" jako terminu ustawowego — od 1.07.2026
     ustawa posługuje się pełną nazwą „podatkowa księga przychodów
@@ -65,14 +68,13 @@ ROZPORZĄDZENIE WYKONAWCZE — ZMIANA OD 1.01.2026 R.:
     6.09.2025 r. w sprawie prowadzenia podatkowej księgi przychodów
     i rozchodów (Dz.U. 2025 poz. 1299) — ✅ POTWIERDZONE bezpośrednio
     na isap.sejm.gov.pl (WDU20250001299) i gov.pl/web/finanse
-  ⭐ PRZEPIS PRZEJŚCIOWY: do wniosków złożonych na podstawie starego
-    rozporządzenia (do 31.12.2025 r.) stosuje się przepisy
-    DOTYCHCZASOWE — sprawdź, czy sprawa nie dotyczy okresu przed
-    zmianą, zanim zastosujesz nowe rozporządzenie
+  ⭐ PRZEPIS PRZEJŚCIOWY (§ 23–24): do wniosków o zwolnienie z prowadzenia
+    księgi złożonych do 31.12.2025 r. stosuje się przepisy DOTYCHCZASOWE,
+    a zwolnienia już przyznane działają przez okres, na jaki je przyznano
 
 GENEZA NOWELIZACJI: dostosowanie do NOWEGO obowiązku (wprowadzanego
-  do ustawy o PIT) PROWADZENIA księgi WYŁĄCZNIE w postaci
-  ELEKTRONICZNEJ, przy użyciu PROGRAMÓW komputerowych, oraz
+  do ustawy o PIT ETAPAMI, patrz sekcja 3 i 6) PROWADZENIA księgi przy
+  użyciu PROGRAMÓW komputerowych oraz
   PRZESYŁANIA jej po ZAKOŃCZENIU roku podatkowego naczelnikowi
   urzędu skarbowego w formie USTRUKTURYZOWANEJ (JPK_PKPIR) — w
   terminie DO upływu terminu ZŁOŻENIA zeznania rocznego
@@ -108,9 +110,9 @@ PODMIOTY OBOWIĄZANE (art. 24a ust. 1-2 ustawy o PIT) — ŁĄCZNIE trzy
      i przedsiębiorstwo W SPADKU, spółka JAWNA osób fizycznych,
      spółka PARTNERSKA, przedsiębiorstwo W SPADKU
   3) PRÓG PRZYCHODÓW: przychody NETTO (bez VAT) z działalności
-     gospodarczej (LUB przychody spółki) NIE PRZEKROCZYŁY w
-     POPRZEDNIM roku 2,5 MLN EUR — ⭐ POTWIERDZONE bezpośrednio na
-     biznes.gov.pl (portal RZĄDOWY)
+     gospodarczej (LUB przychody spółki) były w POPRZEDNIM roku
+     podatkowym NIŻSZE niż równowartość 2,5 MLN EUR (równe progowi —
+     już księgi rachunkowe, art. 24a ust. 4)
 
 PODMIOTY DODATKOWE (poza katalogiem GŁÓWNYM z art. 24a):
   □ osoby PROWADZĄCE działy SPECJALNE produkcji ROLNEJ — JEŚLI
@@ -121,8 +123,8 @@ PODMIOTY DODATKOWE (poza katalogiem GŁÓWNYM z art. 24a):
     umów-ZLECEŃ zawartych na PODSTAWIE odrębnych przepisów
 
 ⭐⭐⭐ PRZEKROCZENIE PROGU 2,5 MLN EUR — OBOWIĄZEK PEŁNYCH KSIĄG:
-  jeżeli PRZYCHODY netto ze SPRZEDAŻY towarów, produktów I operacji
-  FINANSOWYCH za POPRZEDNI rok obrotowy OSIĄGNĘŁY LUB przekroczyły
+  jeżeli PRZYCHODY w rozumieniu art. 14 ustawy o PIT za POPRZEDNI rok
+  podatkowy WYNIOSŁY co najmniej (art. 24a ust. 4)
   RÓWNOWARTOŚĆ w walucie POLSKIEJ progu Z art. 2 ust. 1 pkt 2 ustawy
   o rachunkowości (2,5 mln EUR — patrz mod-ustawa-rachunkowosci.md,
   sekcja 2) — PODATNIK MUSI w KOLEJNYM roku prowadzić PEŁNĄ księgowość
@@ -134,17 +136,13 @@ PODMIOTY DODATKOWE (poza katalogiem GŁÓWNYM z art. 24a):
   roku POPRZEDZAJĄCEGO — patrz mechanizm szczegółowo omówiony w
   mod-ustawa-rachunkowosci.md sekcja 2, ta SAMA metodologia dotyczy
   progu Z ustawy o rachunkowości, DO którego odsyła art. 24a ust. 4
-  ustawy o PIT) — jeden z PRZESZUKANYCH przykładów wskazuje limit
-  10 646 500 zł ORIENTACYJNIE dla przeliczenia na 2026 r. (⚠️
-  [NIEWERYFIKOWANE BEZPOŚREDNIO] — POTWIERDŹ aktualny przelicznik
-  na dany rok PRZED zastosowaniem w konkretnej sprawie)
+  ustawy o PIT) — na 2026 r. limit wynosi 10 646 500 zł, na 2027 r.
+  (kurs NBP z 1.10.2026: 4,3770) 10 942 500 zł
 
-ZWOLNIENIE Z OBOWIĄZKU PKPiR (na WNIOSEK, wyjątkowe): MOŻLIWE ze
-  względu na SZCZEGÓLNE okoliczności (rodzaj DZIAŁALNOŚCI, stan
-  ZDROWIA, wiek podatnika) — WNIOSEK składa się DO właściwego
-  naczelnika URZĘDU skarbowego — ⚠️ [NIEWERYFIKOWANE W PEŁNI]
-  dokładna PODSTAWA prawna i PRZESŁANKI tego zwolnienia wymagają
-  POGŁĘBIENIA przy konkretnej sprawie
+ZWOLNIENIE Z OBOWIĄZKU PKPiR NA WNIOSEK (rodzaj działalności, stan
+  zdrowia, wiek): ⛔ rozporządzenie z 6.09.2025 r. już go NIE PRZEWIDUJE.
+  Rozpoznaje się tylko wnioski złożone do 31.12.2025 r. (§ 23), a dawne
+  zwolnienia działają do końca okresu, na jaki je przyznano (§ 24)
 ```
 
 ---
@@ -157,30 +155,27 @@ ZAŁOŻENIE KSIĘGI: na dzień 1 STYCZNIA każdego roku podatkowego (DLA
   W ciągu roku podatkowego (DLA nowych podmiotów) — KSIĘGA obejmuje
   DANY rok podatkowy, NIE MIESZA SIĘ zapisów Z różnych lat
 
-FORMA KSIĘGI — ZMIANA OD 1.01.2026 R.: ⭐⭐⭐ obowiązek PROWADZENIA
-  WYŁĄCZNIE w postaci ELEKTRONICZNEJ przy UŻYCIU programów
-  komputerowych — DOTYCHCZASOWA możliwość prowadzenia W formie
-  PAPIEROWEJ (zbroszurowanej, KOLEJNO ponumerowanej) BYŁA regułą
-  DO 31.12.2025 r., OD 1.01.2026 r. FORMA elektroniczna JEST
-  obowiązkowa — powiązanie Z Krajowym Systemem e-FAKTUR (KSeF)
+FORMA KSIĘGI — ZMIANA OD 1.01.2026 R. ETAPAMI: ⭐⭐⭐ obowiązek
+  prowadzenia przy UŻYCIU programów komputerowych dotyczy za 2026 r. tylko
+  podatników przesyłających JPK_VAT MIESIĘCZNIE (art. 109 ust. 3b VAT),
+  pozostałych (także kwartalnych — ust. 3c) od roku podatkowego 2027 (art. 66 ust. 1 ustawy Dz.U. 2021
+  poz. 2105). Księga PAPIEROWA nadal możliwa, dopóki obowiązek nie objął
+  podatnika — zbroszurowana, z ponumerowanymi kartami (§ 5 rozporządzenia).
+  ⭐ Ewidencja środków trwałych i WNiP: zwolnienie z programów
+  komputerowych i z przesyłania za lata 2026–2028 (Dz.U. 2026 poz. 1695)
 
-⭐⭐⭐ TERMINY DOKONYWANIA ZAPISÓW — DWA WARIANTY:
-  □ GDY podatnik prowadzi KSIĘGĘ samodzielnie: zapisy NA bieżąco,
-    RAZ dziennie PO zakończeniu dnia, NIE później niż PRZED
-    rozpoczęciem działalności W dniu NASTĘPNYM (⭐ WYJĄTEK: podatnicy
-    prowadzący sprzedaż NA kasach fiskalnych LUB prowadzący
-    ewidencję sprzedaży MAJĄ prawo DOKONYWANIA wpisów NA koniec
-    KAŻDEGO miesiąca — odpowiednio NA podstawie raportów MIESIĘCZNYCH
-    lub miesięcznego ZESTAWIENIA sprzedaży)
-  □ GDY KSIĘGĘ prowadzi BIURO rachunkowe: zapisów DOKONUJE się
-    CHRONOLOGICZNIE, na PODSTAWIE dokumentów DOSTARCZONYCH przez
-    klienta, W TERMINIE do 20. DNIA każdego miesiąca ZA miesiąc
-    poprzedni (⭐ TERMIN powiązany Z obowiązkiem obliczenia I wpłaty
-    zaliczki NA podatek dochodowy DO tego SAMEGO dnia — dane Z
-    księgi SĄ niezbędne DO tego wyliczenia) — GDY księgę prowadzi
-    biuro RACHUNKOWE, przedsiębiorca NIE dokonuje zapisów SAMODZIELNIE,
-    ale JEST zobowiązany DO prowadzenia EWIDENCJI dodatkowych
-    wskazanych W rozporządzeniu (np. ewidencji ŚRODKÓW trwałych)
+⭐⭐⭐ TERMINY DOKONYWANIA ZAPISÓW PRZYCHODÓW (od 1.01.2026 bez
+  rozróżnienia, czy księgę prowadzi podatnik, czy BIURO rachunkowe):
+  □ faktury sprzedaży i raporty fiskalne — do 20. DNIA następnego
+    miesiąca (§ 11 ust. 2); przy kasie zapis z raportów dobowych albo na
+    koniec miesiąca z raportu miesięcznego (§ 12)
+  □ sprzedaż bez faktury i kasy: DOWÓD WEWNĘTRZNY — raz dziennie po
+    zakończeniu dnia, najpóźniej przed rozpoczęciem działalności w dniu
+    następnym; albo ZESTAWIENIE SPRZEDAŻY — wpis do księgi do 20. dnia
+    następnego miesiąca (§ 11 ust. 3), ale samo zestawienie uzupełnia się
+    codziennie (§ 18)
+  □ pozostałe przychody — do 20. dnia następnego miesiąca (§ 14)
+  Termin 20. dnia zbiega się z terminem wpłaty zaliczki na podatek
 
 JĘZYK I WALUTA: zapisy DOKONYWANE w JĘZYKU polskim I walucie
   POLSKIEJ, w SPOSÓB staranny, CZYTELNY i trwały, NA podstawie
@@ -225,12 +220,11 @@ DOWODY KSIĘGOWE STANOWIĄCE PODSTAWĘ ZAPISÓW: faktury VAT (W TYM
   opisy/specyfikacje otrzymanych MATERIAŁÓW lub towarów HANDLOWYCH
   połączone Z późniejszą FAKTURĄ)
 
-WYMOGI FORMALNE DOWODU: wiarygodne OKREŚLENIE wystawcy LUB wskazanie
-  stron (NAZWĘ i adresy) UCZESTNICZĄCYCH w operacji GOSPODARCZEJ —
-  ⚠️ [NIEWERYFIKOWANE W PEŁNI] pełny katalog WYMOGÓW formalnych
-  analogiczny DO dowodów księgowych z USTAWY o rachunkowości (patrz
-  mod-ustawa-rachunkowosci.md sekcja 3a) — SPRAWDŹ tamtą sekcję DLA
-  pełnego obrazu wymogów dowodowych wspólnych DLA obu reżimów
+WYMOGI FORMALNE DOWODU (§ 6 ust. 3 pkt 3 rozporządzenia, innego niż
+  faktura): wiarygodne OKREŚLENIE wystawcy LUB wskazanie stron (NAZWĘ
+  i adresy); data wystawienia i data lub okres zdarzenia; przedmiot,
+  wartość i ilość; podpisy i dalsze elementy — sprawdź w § 6. Dowodów PKPiR
+  nie ocenia się według art. 21 ustawy o rachunkowości
 
 WYŁĄCZENIE Z ZAKRESU (nowelizacja 2026): dzienne ZESTAWIENIA dowodów
   (faktur DOTYCZĄCYCH sprzedaży) SPORZĄDZANYCH do ZAKSIĘGOWANIA ich
@@ -250,11 +244,12 @@ VAT JAKO SKŁADNIK ZAPISU: JEŻELI VAT jest DLA podatnika KOSZTEM
     I surowce podstawowe/POMOCNICZE, półwyroby, BRAKI i odpady
     użytkowe — ⛔ NIE obejmuje SKŁADNIKÓW majątku FIRMY, środków
     trwałych CZY wyposażenia (komputery, MEBLE, samochody)
-  □ NA koniec KAŻDEGO roku podatkowego (remanent ROCZNY, patrz też
-    mod-ustawa-rachunkowosci.md sekcja 3b DLA metodyki inwentaryzacji
-    ogólnie stosowanej TAKŻE analogicznie W praktyce PKPiR)
-  □ W RAZIE utraty W ciągu roku PODATKOWEGO prawa DO zryczałtowanego
-    opodatkowania podatkiem DOCHODOWYM
+  □ NA koniec KAŻDEGO roku podatkowego oraz na 1 STYCZNIA (chyba że
+    sporządzono spis na 31 grudnia — wtedy wpisuje się ten spis)
+  □ W RAZIE utraty W ciągu roku PODATKOWEGO prawa DO ryczałtu
+  □ W RAZIE zmiany WSPÓLNIKA, zmiany PROPORCJI UDZIAŁÓW wspólników LUB
+    LIKWIDACJI działalności (§ 20 ust. 1); spis obejmuje też wyroby
+    gotowe i produkcję w toku
   ⭐ ZEROWY spis Z natury: JEŻELI podatnik NIE posiada ŻADNYCH
   składników PODLEGAJĄCYCH ujęciu na DZIEŃ rozpoczęcia działalności
   — MUSI mimo TO przygotować spis Z natury o WARTOŚCI zerowej (NIE
@@ -266,15 +261,9 @@ VAT JAKO SKŁADNIK ZAPISU: JEŻELI VAT jest DLA podatnika KOSZTEM
 ## 5. STRUKTURA KSIĘGI — LICZBA KOLUMN (ZMIANA 2026)
 
 ```
-⭐⭐⭐ ZMIANA LICZBY KOLUMN OD 1.01.2026 R.: DO końca 2025 r. — 17
-  kolumn (WCZEŚNIEJ, historycznie, 16 kolumn — ⚠️ [NIEJEDNOZNACZNOŚĆ
-  MIĘDZY ŹRÓDŁAMI] część ŹRÓDEŁ podaje 16, część 17 kolumn DLA STANU
-  przed 2026 r. — RÓŻNICA prawdopodobnie WYNIKA z różnych momentów W
-  czasie, GDY poszczególne źródła BYŁY pisane — SPRAWDŹ dokładną
-  liczbę KOLUMN dla KONKRETNEGO roku podatkowego przy sprawie
-  dotyczącej OKRESU sprzed 2026 r.); OD 1.01.2026 r. — 19 KOLUMN,
-  zgodnych z WYMOGAMI struktury JPK_PKPIR (ustrukturyzowanego pliku
-  przesyłanego DO urzędu skarbowego)
+⭐⭐⭐ LICZBA KOLUMN: do 31.12.2025 r. — 17 (wzór z rozporządzenia Dz.U.
+  2019 poz. 2544); od 1.01.2026 r. — 19 KOLUMN, m.in. numer KSeF (3) i
+  identyfikator podatkowy kontrahenta (5)
 
 ⭐ CEL ZWIĘKSZENIA LICZBY KOLUMN: dostosowanie DO wymogów
   ustrukturyzowanego RAPORTOWANIA JPK_PKPIR — WIĘKSZA granularność
@@ -313,7 +302,7 @@ ZEZNANIE ROCZNE: sporządzane NA podstawie zapisów W księdze — TERMIN
   mechanizm DO obowiązków JPK_KR W pełnej księgowości (patrz
   mod-ustawa-rachunkowosci.md ORAZ ⚠️ powiązanie z modułem
   mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md — patrz SEKCJA 8
-  niżej, moduł NA razie tylko SZKICOWY)
+  niżej, sekcja 4 tamtego modułu: JPK_PKPIR)
 
 PRZECHOWYWANIE KSIĘGI I DOWODÓW: OBOWIĄZEK wynika Z art. 86 Ordynacji
   podatkowej — DO czasu upływu OKRESU przedawnienia zobowiązania
@@ -341,21 +330,19 @@ USUNIĘTE OBOWIĄZKI (nowelizacja 2026, § 8 ust. 3-5 STAREGO
 ```
 ⭐⭐ DWIE METODY ROZLICZANIA KOSZTÓW (WYBÓR podatnika, art. 22 ustawy
   o PIT — POWIĄZANIE z mod-PIT-podatek-dochodowy-fizyczne.md):
-  □ METODA KASOWA (UPROSZCZONA): za DZIEŃ poniesienia KOSZTU
-    PRZYJMUJE się dzień WYSTAWIENIA faktury (LUB innego dowodu
-    stanowiącego PODSTAWĘ zaksięgowania) — PROSTSZA, WIĘKSZOŚĆ
-    małych przedsiębiorców JĄ stosuje
-  □ METODA MEMORIAŁOWA: WYMAGA rozróżniania KOSZTÓW bezpośrednio i
-    pośrednio ZWIĄZANYCH z osiąganym PRZYCHODEM —
+  □ METODA UPROSZCZONA (nie mylić z „metodą kasową” z art. 14c ustawy
+    o PIT — tam przychód i koszt rozlicza się w dacie ZAPŁATY): koszt
+    potrąca się w roku PONIESIENIA, a za DZIEŃ poniesienia uważa się dzień
+    WYSTAWIENIA faktury lub innego dowodu (art. 22 ust. 4 i 6b)
+  □ METODA MEMORIAŁOWA (art. 22 ust. 5–5c i 6): tylko gdy księga STALE,
+    w każdym roku, pozwala wyodrębnić koszty tego roku. WYMAGA rozróżniania:
     • koszty BEZPOŚREDNIE (m.in. towary HANDLOWE, materiały do
       PRODUKCJI) — ujmowane W okresie, W KTÓRYM powstają ODPOWIADAJĄCE
       im przychody
-    • koszty POŚREDNIE (np. NAJEM, opłaty, PALIWO, wynagrodzenia) —
-      W dacie ich PONIESIENIA (dacie wystawienia DOKUMENTU księgowego
-      stanowiącego PODSTAWĘ zapisu) — ⭐ koszty POŚREDNIE przypadające
-      NA okres PRZEKRACZAJĄCY dany rok PODATKOWY podlegają
-      PROPORCJONALNEMU podziałowi na LATA (lub miesiące), KTÓRYCH
-      dotyczą
+    • koszty POŚREDNIE (np. NAJEM, opłaty, PALIWO) — W dacie ich
+      PONIESIENIA; ⭐ gdy dotyczą okresu PRZEKRACZAJĄCEGO rok, a nie da się
+      określić, jaka część przypada na dany rok — PROPORCJONALNIE do
+      długości okresu
 
 ⭐ MOMENT POWSTANIA PRZYCHODU: określony W samej ustawie O PIT (art.
   14), NIE w rozporządzeniu WYKONAWCZYM — zasada OGÓLNA: dzień
@@ -381,9 +368,7 @@ USUNIĘTE OBOWIĄZKI (nowelizacja 2026, § 8 ust. 3-5 STAREGO
   przychodów ewidencjonowanych, KTÓRZY NIE prowadzą PKPiR, lecz
   ODRĘBNĄ ewidencję przychodów — patrz ROZPORZĄDZENIE MFiG z
   6.09.2025 r. (Dz.U. 2025 poz. 1294), SEKCJA 1 tego modułu
-□ ⚠️ mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md — NA razie moduł
-  wyłącznie SZKICOWY (patrz odrębny wpis W tej samej sesji
-  uzupełniania luk) — DOTYCZY szczegółowo MECHANIZMU przesyłania
+□ ⚠️ mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md — DOTYCZY szczegółowo MECHANIZMU przesyłania
   JPK_PKPIR/JPK_KR wskazanego W sekcji 6 wyżej
 □ mod-OP-ordynacja-podatkowa.md — art. 86 OP jako PODSTAWA obowiązku
   przechowywania KSIĄG i dowodów
@@ -406,8 +391,8 @@ ZIDENTYFIKOWANE LUKI DO DALSZEGO POGŁĘBIENIA:
 □ Dokładna treść 19 kolumn PKPiR (numeracja, nazwy, przeznaczenie)
 □ [zamknięte 2026-12-23] próg błędów przy ocenie rzetelności: 0,5% przychodu
   (§ 4 ust. 4 pkt 1 rozp. Dz.U. 2025 poz. 1299)
-□ Dokładna podstawa prawna i przesłanki zwolnienia z obowiązku
-  PKPiR ze względu na szczególne okoliczności
+□ [zamknięte 2026-12-23] zwolnienie z obowiązku PKPiR na wniosek — brak
+  w rozporządzeniu Dz.U. 2025 poz. 1299 (§ 23–24: tylko przejściowo)
 □ Pełny katalog wymogów formalnych dowodu księgowego
 □ Przeliczenie progu 2,5 mln EUR na PLN dla konkretnych lat
   (mechanizm znany, konkretne kwoty wymagają weryfikacji rocznej)

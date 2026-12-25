@@ -34,7 +34,8 @@ listopad 2025).
 ## 2. ⭐ ZAKAZ PODSTAWOWY (ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym)
 
 ```
-ZAKAZANE: umieszczanie w reklamie BEZPOŚREDNIEGO WEZWANIA dzieci do:
+ZAKAZANE (art. 9 pkt 5 — praktyka agresywna w każdych okolicznościach):
+umieszczanie w reklamie BEZPOŚREDNIEGO WEZWANIA dzieci do:
   a) NABYCIA reklamowanych produktów, LUB
   b) NAKŁONIENIA rodziców lub innych dorosłych do kupienia im
      reklamowanych produktów
@@ -68,7 +69,11 @@ MECHANIZM NARUSZENIA zidentyfikowany przez UOKiK: budowanie ATMOSFERY
   → może spełniać przesłanki AGRESYWNEJ PRAKTYKI RYNKOWEJ naruszającej
   ZBIOROWE INTERESY KONSUMENTÓW
 
-SANKCJA GROŻĄCA: kara do 10% ROCZNEGO OBROTU podmiotu
+STAN: w lipcu 2026 Prezes UOKiK wszczął postępowania i postawił zarzuty
+  obu influencerom (komunikat UOKiK z 15.07.2026)
+
+SANKCJA GROŻĄCA: kara do 10% ROCZNEGO OBROTU podmiotu; osoba zarządzająca,
+  która umyślnie dopuściła do naruszenia — do 2 000 000 zł (art. 106b uokik)
 ```
 
 **Znaczenie praktyczne:** to POKAZUJE, że zakaz NIE ogranicza się do
@@ -86,12 +91,16 @@ Art. 16b ust. 2 — ZAKAZANE nadawanie przekazów handlowych:
   □ Nawołujących BEZPOŚREDNIO małoletnich do nabywania produktów/usług
   □ Zachęcających małoletnich do WYWIERANIA PRESJI na rodziców/inne
     osoby w celu nabycia reklamowanych produktów/usług
-    (⚠️ pełna lista przesłanek z art. 16b niepotwierdzona w całości w
-    tej sesji — zweryfikuj na ISAP)
+  □ Wykorzystujących zaufanie małoletnich do rodziców, nauczycieli i innych osób
+  □ W nieuzasadniony sposób ukazujących małoletnich w niebezpiecznych sytuacjach
+  □ Oddziałujących w sposób ukryty na podświadomość
+  Ust. 3a — audycjom dla dzieci nie powinny towarzyszyć przekazy o żywności i napojach
+  ze składnikami niewskazanymi w nadmiarze
 
-Art. 53 — reklamy TOWARZYSZĄCE AUDYCJOM DLA DZIECI — Przewodniczący
-  KRRiT MOŻE nałożyć KARĘ PIENIĘŻNĄ w drodze decyzji administracyjnej
-  za naruszenia w tym kontekście
+Art. 53 ust. 1 — naruszenie m.in. art. 16b ust. 1–3 i art. 18 — Przewodniczący
+  KRRiT WYDAJE decyzję nakładającą na nadawcę KARĘ PIENIĘŻNĄ (do 50% rocznej opłaty za
+  częstotliwość albo, gdy nadawca jej nie płaci, do 10% przychodu); nie po upływie roku
+  od naruszenia (ust. 4)
 
 ORGAN: Krajowa Rada Radiofonii i Telewizji (KRRiT) — kontroluje media
   TRADYCYJNE (TV/radio), w tym limity czasowe i zakazy emisji
@@ -105,11 +114,15 @@ ORGAN: Krajowa Rada Radiofonii i Telewizji (KRRiT) — kontroluje media
 ## 4. PRZEPISY BRANŻOWE DODATKOWE (sprawdź przy konkretnym produkcie)
 
 ```
-□ Ustawa o bezpieczeństwie żywności i żywienia — szczególne zasady dla
-  reklamy ŻYWNOŚCI kierowanej do dzieci
-□ Prawo farmaceutyczne — zakazy dot. reklamy LEKÓW
-□ Ustawa o wychowaniu w trzeźwości — ABSOLUTNY zakaz reklamy ALKOHOLU
-  (obejmuje NAWET reklamę piwa)
+□ Ustawa o bezpieczeństwie żywności i żywienia — w jednostkach systemu oświaty zakaz reklamy
+  i promocji ŻYWNOŚCI spoza grup dopuszczonych tam do sprzedaży (art. 52c ust. 2); reklama
+  preparatów do początkowego żywienia niemowląt tylko w publikacjach popularnonaukowych
+  o opiece nad dzieckiem lub naukowych (art. 25)
+□ Prawo farmaceutyczne — reklama LEKU nie może być kierowana do dzieci (art. 53 ust. 3)
+□ Ustawa o wychowaniu w trzeźwości (t.j. Dz.U. 2023 poz. 2151, art. 13¹) — zakaz reklamy ALKOHOLU
+  z WYJĄTKIEM PIWA: jego reklama jest dozwolona warunkowo (m.in. nie może być kierowana do
+  małoletnich ani ich przedstawiać; ograniczenia godzin i nośników — ust. 2). Od 1.06.2027 zakaz
+  obejmie także piwo, z reklamą piwa na dotychczasowych zasadach najdalej do 31.12.2027 (art. 6 ust. 1 ustawy 2026/1703)
 □ Ustawa o wyrobach tytoniowych — zakaz reklamy wyrobów TYTONIOWYCH
 ```
 
@@ -130,8 +143,9 @@ WYKRACZAJĄCE POZA ustawowe minimum:
 □ Zakaz kierowania przekazu, że produkt zapewni dziecku PRZEWAGĘ nad
   rówieśnikami (psychologiczną lub społeczną)
 □ Zakaz PODWAŻANIA autorytetu DOROSŁYCH
-□ Zakaz PROMOWANIA nadmiernej konsumpcji wśród dzieci
-□ Ograniczenie EKSPOZYCJI aktorów dziecięcych w reklamach do zakresu
+□ Zakaz PROMOWANIA nadmiernej konsumpcji wśród dzieci (nie rozdz. IV, lecz
+  Załącznik nr 3 „Karta Ochrony Dzieci w Reklamie”, art. 5)
+□ Ograniczenie EKSPOZYCJI aktorów dziecięcych w reklamach (Załącznik nr 3, art. 3) do zakresu
   UZASADNIONEGO naturą produktu/koncepcją przekazu (nie nadużywanie
   "uroczości" dzieci ponad potrzebę)
 □ Wartość produktu w reklamie NIE MOŻE być przedstawiana w sposób
@@ -166,8 +180,12 @@ ktoś inny.
   nakłonienia dorosłego — sprawdź KAŻDE zdanie, nawet jedno wystarczy
 □ Czy przekaz buduje sztuczną presję CZASOWĄ/DOSTĘPNOŚCIOWĄ ("póki są",
   "już wszyscy kupili") — to wzorzec z aktualnej sprawy UOKiK
-□ Czy medium to TV/radio (dodatkowo KRRiT, art. 16b/53 uRTV) czy
-  internet/media społecznościowe (głównie UOKiK, UPNPR)?
+□ Czy medium to TV/radio (dodatkowo KRRiT, art. 16b/53 uRTV), VOD (art. 16b ust. 1–3a przez
+  art. 47k), platforma udostępniania wideo — przekazy jej dostawcy (art. 16b ust. 1–3 przez
+  art. 47q), czy inne treści w internecie (głównie UOKiK, UPNPR)?
+□ Czy reklama na platformie internetowej opiera się na PROFILOWANIU — platforma nie może
+  jej prezentować, gdy wie z wystarczającą pewnością, że odbiorca jest MAŁOLETNI
+  (art. 28 ust. 2 rozporządzenia 2022/2065, DSA)
 □ Czy produkt podlega DODATKOWYM ograniczeniom branżowym (żywność,
   leki, alkohol, tytoń)?
 □ Czy twórca treści to INFLUENCER — sprawdź, czy treść "rozrywkowa"

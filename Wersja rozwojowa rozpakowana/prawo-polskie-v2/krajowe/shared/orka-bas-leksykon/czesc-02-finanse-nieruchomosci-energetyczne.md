@@ -19,7 +19,8 @@ pieniężne na rzecz Skarbu Państwa, województwa, powiatu lub gminy wynikając
 z ustawy podatkowej.
 Podstawa: art. 6 Ordynacji podatkowej (**Dz.U. 2026 poz. 622 t.j.** ✅ [VER] RZĄD 1 2026-09-10l)
 Reguła: Świadczenie spełniające wszystkie 5 cech = podatek, nawet gdy nazwany
-inaczej. "Opłata" o charakterze przymusowym i bezzwrotnym może być podatkiem.
+inaczej. "Opłata" przymusowa i bezzwrotna może być podatkiem, jeżeli jest też nieodpłatna
+(bez świadczenia wzajemnego) — ta cecha odróżnia podatek od opłaty.
 ```
 
 ### BAS-099 — VAT
@@ -40,7 +41,8 @@ Definicja: Podatek dochodowy od osób fizycznych — podatek bezpośredni od doc
 osób fizycznych, osiągany z różnych źródeł przychodów.
 Podstawa: ustawa o PIT (Dz.U. 2026 poz. 592 t.j. — POPRAWIONE 2026-08-08, było przestarzałe "2024 poz. 226" — weryfikuj)
 Reguła: Opodatkowaniu podlega DOCHÓD (przychód - KUP), nie sam przychód
-(z wyjątkami: ryczałt, podatek liniowy od dywidend itp.).
+(z wyjątkami: ryczałt od przychodów ewidencjonowanych, 19 % zryczałtowany podatek od dywidend
+z art. 30a ust. 1 pkt 4 itp.).
 ```
 
 ### BAS-104 — Stałe miejsce prowadzenia działalności VAT
@@ -73,7 +75,8 @@ Finanse publiczne (BAS-021, 064): system gromadzenia i wydatkowania środków pu
 Państwowy dług publiczny (BAS-043, 063): zadłużenie SFP wg metodologii krajowej
 Dług EDP/unijny (BAS-024, 044): dług sektora wg metodologii ESA (szerszy od PDP)
 Agencja wykonawcza (BAS-046, 057, 072): państwowa osoba prawna tworzona ustawą
-Wieloletni Plan Finansowy Państwa (BAS-047, 058): śr.ok. dokument planistyczny rządu
+Wieloletni Plan Finansowy Państwa (BAS-047, 058): pojęcie HISTORYCZNE — przepisów o nim nie ma w t.j.
+  2026/1447; obecnie średniookresowy plan budżetowo-strukturalny (art. 4a UFP, rozp. UE 2024/1263)
 Budżet zadaniowy (BAS-049, 051): planowanie budżetu wg celów, zadań i mierników
 Wydatki sztywne (BAS-042): wydatki ograniczające swobodę budżetową rządu
 Sektor finansów publicznych (BAS-091): wyodrębniony krąg podmiotów SFP (art. 9 UFP)
@@ -122,7 +125,10 @@ Weryfikacja: interpelacje ORKA2 + ustawa Prawo budowlane (Dz.U. 2026 poz. 524 t.
 Status prawny (Prawo budowlane, t.j. Dz.U. 2026 poz. 524):
   Urządzenia fotowoltaiczne ≤ 150 kW: ani pozwolenie, ani zgłoszenie (art. 29 ust. 4
     pkt 3 lit. c PrBud); powyżej 6,5 kW — uzgodnienie projektu z rzeczoznawcą
-    przeciwpożarowym i zawiadomienie Państwowej Straży Pożarnej
+    przeciwpożarowym i zawiadomienie Państwowej Straży Pożarnej o zakończeniu instalowania
+    i rozpoczęciu użytkowania
+  WYJĄTKI: pozwolenie, gdy wymagana jest ocena oddziaływania na środowisko lub Natura 2000 (art. 29
+    ust. 6) albo obiekt jest wpisany do rejestru zabytków; na obszarze wpisanym — zgłoszenie (ust. 7)
   Instalacja > 150 kW: pozwolenie na budowę
   Ogniwa PV na dachu lub ścianie budynku: nie są oddzielnym obiektem budowlanym
   Wolnostojące ogniwa PV na gruncie: urządzenie budowlane lub budowla (zależy od
@@ -140,19 +146,20 @@ web_search: "instalacja fotowoltaiczna wolnostojąca pozwolenie zgłoszenie 2025
 
 ### BAS-108 — Odbiorca wrażliwy
 ```
-Weryfikacja online: Prawo energetyczne art. 3 pkt 13c (**Dz.U. 2026 poz. 43 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 3 nowelizacji po tekście jednolitym ze zm.)
+Weryfikacja online: Prawo energetyczne art. 3 pkt 13c (**Dz.U. 2026 poz. 43 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 5 obowiązujących nowelizacji po tekście jednolitym — poz. 516, 607, 900, 1347, 1348; od 31.12.2026 także poz. 1709)
 Definicja (art. 3 pkt 13c PE — ZWERYFIKOWANO):
   Odbiorca wrażliwy energii elektrycznej = osoba, której przyznano DODATEK
   MIESZKANIOWY (art. 2 ust. 1 ustawy o dodatkach mieszkaniowych), będąca stroną
   umowy kompleksowej lub umowy sprzedaży energii i zamieszkująca w miejscu jej
   dostarczania. (Paliwa gazowe: ryczałt na zakup opału — art. 3 pkt 13d PE.)
-⚠️ ZMIANA 2025: ustawa wdrażająca dyrektywę 2024/1711 rozszerza/redefiniuje
-  "ubóstwo energetyczne" i prawa odbiorców wrażliwych — weryfikuj:
-  web_search: "odbiorca wrażliwy energia elektryczna definicja 2025 2026 zmiana"
-  isap.sejm.gov.pl → Prawo energetyczne ostatnie zmiany
+⚠️ ZMIANA 2026: ustawa z 13.03.2026 (Dz.U. 2026 poz. 516) nie zmieniła definicji z art. 3 pkt 13c,
+  ale rozszerzyła art. 5ga ust. 2: program wsparcia także dla gospodarstwa dotkniętego ubóstwem
+  energetycznym (oraz osoby wentylowanej mechanicznie w domu), a w art. 5gb zmieniła definicję ubóstwa i dodała kryteria dla sprzedawcy (ust. 3–5); do wniosku dołącza się oświadczenie i dokumenty z art. 5ga ust. 2
 Reguła: Odbiorca wrażliwy energii elektrycznej ma szczególne prawa: zakaz wstrzymania
 dostaw od 1 listopada do 31 marca oraz w soboty, dni wolne od pracy i dni je
-poprzedzające + obowiązki OSD wobec niego.
+poprzedzające (art. 6b ust. 3d; także odbiorca z art. 5ga ust. 2). Zakaz jest rozwiązaniem
+alternatywnym: na wniosek złożony w 14 dni od doręczenia powiadomienia (ust. 3c), raz w roku
+kalendarzowym (ust. 3e).
 ```
 
 ---

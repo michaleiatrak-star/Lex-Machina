@@ -56,9 +56,13 @@ jednolity niesie **dwa brzmienia art. 13 ust. 2 obok siebie**, rozróżnione
 wyłącznie odnośnikami — odczyt bez przypisów daje wygasłe 200 000 zł.
 
 ⛔ Przed zastosowaniem art. 13 sprawdź przepis szczególny: art. 13a (czynności
-bankowe — 1000 zł), 13b (planowanie przestrzenne — 1000 zł), 13c (niezgodność KW,
+bankowe — 1000 zł, tylko konsument lub osoba fizyczna prowadząca gospodarstwo
+rodzinne, wartość ponad 20 000 zł), 13b (roszczenia z art. 36 ustawy o planowaniu
+i zagospodarowaniu przestrzennym, ponad 20 000 zł — 1000 zł), 13c (niezgodność KW,
 pozbawienie wykonalności, zwolnienie od egzekucji przy WPS ponad 40 000 zł —
-2000 zł), 13d (postępowanie grupowe — połowa), 13f (skarga pauliańska — 1000 zł).
+2000 zł), 13d (postępowanie grupowe — połowa), 13f (skarga pauliańska —
+1000 zł, gdy wartość przekracza 20 000 zł, a roszczenie stwierdzono prawomocnym
+orzeczeniem lub ugodą).
 
 ⚠️ **Art. 13e — premia mediacyjna:** jeżeli powód przed wytoczeniem powództwa
 wziął udział w mediacji z umowy o mediację albo złożył wniosek o pozasądowe
@@ -86,7 +90,7 @@ o 400 zł**. Wymaga wykazania.
 | wniosek o **zabezpieczenie** roszczenia (udzielenie, zmiana, uchylenie) | 100 zł | **art. 68 pkt 1 KSCU** |
 | wniosek o zabezpieczenie roszczenia **pieniężnego przed** wniesieniem pozwu | 1/4 opłaty należnej od pozwu | art. 69 ust. 1 KSCU |
 | wniosek o wyjawienie majątku, wykonanie zastępcze, ukaranie grzywną dłużnika | 200 zł | art. 70 KSCU |
-| wniosek o **klauzulę wykonalności** (tytuł inny niż orzeczenie sądu / ugoda sądowa / nakaz zapłaty; przeciw małżonkowi; przeciw następcy; przeciw wspólnikowi) | **50 zł** | art. 71 pkt 1–6 KSCU |
+| wniosek o **klauzulę wykonalności** (tytuł inny niż orzeczenie sądu / ugoda sądowa / nakaz zapłaty; przeciw małżonkowi; przeciw następcy; przeciw wspólnikowi) | **50 zł** | art. 71 pkt 1–4 KSCU |
 | odpis, wypis, wyciąg, zaświadczenie z akt | **20 zł za każde rozpoczęte 10 stron** | art. 77 ust. 1 KSCU |
 | **pierwszy** wniosek strony wszczynającej o odpis orzeczenia kończącego z klauzulą | bez opłaty | art. 77a KSCU |
 | kopia dokumentu z akt | 20 zł za każde rozpoczęte 20 stron | art. 78 KSCU |
@@ -131,8 +135,8 @@ kosztem rozwodu z żądaniami dodatkowymi.
 | pracodawca — apelacja, zażalenie, skarga kasacyjna, skarga o stwierdzenie niezgodności z prawem | **opłata podstawowa 30 zł** | art. 35 ust. 1 zd. 1 w zw. z art. 14 ust. 3 KSCU |
 | **WPS ponad 50 000 zł** — **apelacja** pracownika i pracodawcy | opłata wg art. 13 od **nadwyżki ponad 50 000 zł** | art. 35 ust. 1 zd. 2 KSCU |
 | ubezpieczenia społeczne — apelacja, zażalenie, skarga kasacyjna | opłata podstawowa 30 zł | art. 36 ust. 1 KSCU |
-| **odwołanie** do sądu pracy i ubezpieczeń społecznych | bez opłaty | art. 36 ust. 2 w zw. z art. 96 ust. 1 pkt 4 KSCU |
-| inspektor pracy i związki zawodowe w sprawach z zakresu prawa pracy | brak obowiązku uiszczenia kosztów | art. 96 ust. 1 pkt 8 KSCU |
+| **odwołanie** do sądu pracy i ubezpieczeń społecznych | bez opłaty; wyjątek od 8.07.2026: odwołanie od decyzji w sprawie interpretacji indywidualnej PIP (art. 14b ust. 8 ustawy o PIP), apelacja i skarga w takiej sprawie — **200 zł** | art. 36 ust. 2 w zw. z art. 96 ust. 1 pkt 4 KSCU; art. 36a KSCU |
+| Główny Inspektor Pracy, okręgowy inspektor pracy i związki zawodowe w sprawach z zakresu prawa pracy | brak obowiązku uiszczenia kosztów | art. 96 ust. 1 pkt 8 KSCU |
 
 ⛔ **Naprawa 2026-09-12.** Wiersz „Pozew pracowniczy (WPS > 50 000 zł) — 5 %
 nadwyżki, art. 35 §1" był materialnie błędny: zdanie drugie art. 35 ust. 1 dotyczy
@@ -144,7 +148,7 @@ opłaty **od apelacji**, nie od pozwu. Pracownik wnoszący pozew pozostaje zwoln
 ⛔ Egzekucję obsługuje **ustawa z 28.02.2018 r. o kosztach komorniczych**
 (t.j. `Dz.U. 2024 poz. 377`), nie KSCU i nie ustawa o komornikach sądowych.
 Najczęstsze przy pismach prostych: opłata egzekucyjna **10 %**, a przy wpłacie
-dłużnika do rąk komornika **w terminie miesiąca** od zawiadomienia o wszczęciu —
+dłużnika do rąk komornika **w terminie miesiąca** od doręczenia mu zawiadomienia o wszczęciu —
 **3 %** (art. 27); poszukiwanie majątku **100 zł** (art. 44); doręczenie pism
 **60 zł** (art. 41 ust. 1); obniżenie opłaty na wniosek dłużnika w **7 dni**,
 przy czym **wniosek i zażalenie nie podlegają opłacie sądowej** (art. 48).
@@ -165,7 +169,8 @@ Najczęstsze pozycje przy pismach prostych: wniosek o **zatarcie skazania 45 zł
 (art. 15 ust. 1 pkt 8), o **odroczenie wykonania kary 80 zł** (pkt 1), o **przerwę
 w karze 60 zł** (pkt 2), o **warunkowe przedterminowe zwolnienie 45 zł** (pkt 3),
 o **wznowienie postępowania 150 zł** (pkt 10), opłata **kancelaryjna 6 zł za
-stronę** (art. 19 ust. 1).
+stronę** dokumentu wydanego z akt na wniosek (art. 19 ust. 1); zwykła kopia z akt sprawy karnej — **1 zł za
+stronę** (Dz.U. 2015 poz. 1566 § 2).
 
 ⛔ **Oskarżenie prywatne: zryczałtowana równowartość wydatków wynosi 1000 zł**
 od 1.07.2025 (rozp. MS z 10.06.2025, `Dz.U. 2025 poz. 770` § 1, wydane na
@@ -180,7 +185,17 @@ stosunkowy **4 % / 3 % / 2 % / 1 %** z podłogami 100 / 400 / 1500 / 2000 zł (�
 stały **100 zł** (postanowienia, bezczynność, sprzeciw od decyzji, zażalenie na
 postanowienie WSA), **200 zł** (akty i czynności dotyczące uprawnień lub
 obowiązków), **300 zł** (akty prawa miejscowego, akty organów JST, akty nadzoru)
-— § 2 ust. 1.
+— § 2 ust. 1. **Skargi na decyzje nieobjęte wpisem stosunkowym — wg przedmiotu
+(§ 2 ust. 3):** budownictwo, zagospodarowanie przestrzenne, podatki, cło — 500 zł;
+gospodarka wodna, cudzoziemcy, paszporty — 300 zł; nieruchomości, środowisko,
+rolnictwo — 200 zł; ewidencja ludności, stan cywilny, obywatelstwo, kombatanci —
+100 zł; własność przemysłowa — 1000 zł. Koncesje i zezwolenia 500–10 000 zł
+(ust. 2); tryby nadzwyczajne i sprawy niewymienione — 200 zł (ust. 5 i 6).
+Skarga kasacyjna — połowa wpisu, nie mniej niż 100 zł (§ 3).
+⛔ Bez wpisu i innych kosztów sądowych, z mocy ustawy: skarżący w sprawach pomocy
+społecznej, bezrobotnych, chorób zawodowych i świadczeń leczniczych, stosunków
+pracy i służbowych, ubezpieczeń społecznych, obrony Ojczyzny, ochrony
+cudzoziemców, dodatków mieszkaniowych (art. 239 § 1 pkt 1 PPSA).
 
 ---
 
@@ -194,14 +209,15 @@ Poniżej wyłącznie pozycje najczęstsze w pismach prostych.
 - **roszczenia alimentacyjne** oraz pozwany w sprawie o **obniżenie** alimentów — pkt 2
 - uznanie postanowień umownych za niedozwolone — pkt 3
 - **pracownik** wnoszący powództwo lub wniosek oraz strona wnosząca **odwołanie** do sądu pracy i ubezpieczeń społecznych — pkt 4 (z zastrzeżeniem art. 35 ust. 1 zd. 2)
-- inspektor pracy i związki zawodowe w sprawach z zakresu prawa pracy — pkt 8
-- osoba doznająca **przemocy domowej** — pkt 15
+- Główny Inspektor Pracy, okręgowy inspektor pracy i związki zawodowe w sprawach z zakresu prawa pracy — pkt 8
+- osoba doznająca **przemocy domowej**, tylko w sprawach z zakresu przeciwdziałania przemocy domowej (nie np. w rozwodzie) — pkt 15
 - pozew o **rentę** z art. 444 § 2 lub 446 § 2 KC — pkt 16
 
 **Przedmiotowe — art. 95 KSCU (nie pobiera się opłaty od pisma, niezależnie od
 tego, kto je wnosi):** m.in. wniosek o zabezpieczenie zgłoszony **w piśmie
-wszczynającym** postępowanie, wnioski opiekuńcze i o przysposobienie, pisma
-w sprawach nieletnich, **zażalenie na odmowę zwolnienia od kosztów**, zażalenie na
+wszczynającym** postępowanie, wnioski o przysposobienie, uznanie dziecka, nadanie nazwiska,
+odebranie dziecka i umieszczenie w pieczy zastępczej (**inne wnioski opiekuńcze —
+100 zł**, art. 23 pkt 1), wniosek, zażalenie i apelacja **nieletniego**, **zażalenie na odmowę zwolnienia od kosztów**, zażalenie na
 postanowienie o wysokości opłaty lub wydatków, wniosek o doręczenie orzeczenia
 z uzasadnieniem, gdy strona nie ma obowiązku uiszczenia opłaty od środka
 zaskarżenia (ust. 5).
@@ -211,6 +227,7 @@ Wniosek składamy wraz z pismem wszczynającym; obowiązkowe **oświadczenie na
 urzędowym wzorze** o stanie rodzinnym, majątku, dochodach i źródłach utrzymania
 (art. 102 ust. 2). Kryterium: niemożność poniesienia kosztów bez uszczerbku
 utrzymania koniecznego dla siebie i rodziny (art. 102 ust. 1).
+⛔ W **EPU** i przy rejestracji spółki **S24** zwolnienia na wniosek nie ma (art. 104a).
 
 ⛔ **Art. 102 ust. 4 — pułapka proceduralna:** wniosek strony reprezentowanej przez
 adwokata lub radcę **bez oświadczenia** przewodniczący **zwraca bez wezwania** do
@@ -235,6 +252,9 @@ zastępstwa procesowego przeciwnikowi w razie przegranej.
 3. **e-Płatności** (portal MS) — dla wybranych sądów
 
 4. **W kasie sądu** — w dniu składania pisma
+
+⛔ **EPU i rejestracja spółki S24:** opłatę uiszcza się **wyłącznie** przez system
+teleinformatyczny obsługujący postępowanie (§ 5 ust. 1 i 2 rozp. MS).
 
 > W treści pisma podaj: *„Opłata sądowa uiszczona w kwocie [X] zł,
 > dowód uiszczenia w załączniku nr [Y]."*

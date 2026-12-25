@@ -39,22 +39,25 @@ Przykład: IX 2 GC 24/22 → Wydział IX, sekcja 2, repertorium GC (gospodarcze)
 |---|---|---|
 | C | Cywilne — procesy | SR, SO |
 | Ns | Cywilne — nieprocesowe | SR, SO |
-| Nc | Nakazy zapłaty | SR |
+| Nc | Nakazy zapłaty (postępowanie nakazowe i upominawcze) | SR, SO |
 | Co | Cywilne — inne | SR, SO |
-| K | Karne | SR |
-| Ko | Karne — inne | SR |
-| Kp | Karne przygotowawcze | SR |
+| K | Karne | SR, SO |
+| Ko | Karne — inne | SR, SO |
+| Kp | Karne przygotowawcze | SR, SO |
 | W | Wykroczenia | SR |
 | Wo | Wykroczeniowe — inne | SR |
 | GC | Gospodarcze — procesy | SR wyspecjalizowane, SO |
 | Ns-Rej | Rejestrowe (KRS) | SR |
 | GU | Upadłościowe | SR |
-| GRp | Restrukturyzacyjne | SR |
-| Cps | Uproszczone | SR |
-| RC | Rodzinne i opiekuńcze | SR (wydz. rodzinny) |
-| Nmo | Nieletni | SR |
+| GRz, GRp, GRu, GRs | Restrukturyzacyjne: o zatwierdzenie układu, przyspieszone układowe, układowe, sanacyjne (wniosek o otwarcie: GR) | SR |
+| Cps | Cywilna pomoc sądowa | SR |
+| RC, RNs, Nsm | Rodzinne: procesy (RC), nieprocesowe (RNs), małoletni (Nsm) | SR (wydz. rodzinny) |
+| Nkd | Nieletni — czyn karalny lub demoralizacja | SR |
+| Nmo | Nieletni i małoletni — pisma niepodlegające wpisowi do repertoriów | SR |
 | U | Ubezpieczenia społeczne | SO, SR (zasiłki, wypadki — art. 477⁸ § 2 KPC) |
 | P | Pracownicze | SR, SO (wydz. pracy) |
+
+SO jako sąd II instancji: Ca (apelacje cywilne), Cz (zażalenia cywilne), Ka (apelacje karne), Kz (zażalenia karne).
 
 ### Sądy Apelacyjne (SA) — sprawy odwoławcze i inne
 
@@ -81,14 +84,15 @@ Przykład: IX 2 GC 24/22 → Wydział IX, sekcja 2, repertorium GC (gospodarcze)
 
 | Repertorium | Izba / Rodzaj |
 |---|---|
-| **I CSK / II CSK / III CSK / IV CSK / V CSK** | Izba Cywilna — skargi kasacyjne (przed 2021) |
+| **I CSK / II CSK / III CSK / IV CSK / V CSK** | Izba Cywilna — skargi kasacyjne; od 2021 przed przyjęciem do rozpoznania (także postanowienia o odmowie przyjęcia) |
 | **CSKP** | Izba Cywilna — po przyjęciu do rozpoznania (od 2021) |
 | **I KK / II KK / III KK / IV KK / V KK** | Izba Karna — kasacje karne |
 | **KK** | Izba Karna — kasacje (uproszczona forma) |
-| **NKK** | Izba Karna — nowe kasacje (od 2021) |
-| **I UK / II UK** | Izba Pracy i Ubezpieczeń Społecznych |
+| **PK, UK** | Izba Pracy i Ubezpieczeń Społecznych — skargi kasacyjne (przed 2021) |
+| **PSK, USK** | Izba Pracy i Ubezpieczeń Społecznych — przed przyjęciem do rozpoznania (od 2021) |
+| **PSKP, USKP** | Izba Pracy i Ubezpieczeń Społecznych — po przyjęciu do rozpoznania (od 2021) |
 | **I NSNc / II NSNc** | Izba Kontroli Nadzwyczajnej i Spraw Publicznych |
-| **I NKN / II NKN** | Sprawy dyscyplinarne |
+| **ZK** | Izba Odpowiedzialności Zawodowej — kasacje w sprawach dyscyplinarnych zawodów prawniczych (np. notariusza) |
 | **CNP / CNPP** | Skargi o stwierdzenie niezgodności z prawem |
 | **I CO / II CO** | Cywilne — inne |
 
@@ -267,9 +271,9 @@ Powyższa redakcja V-SYG-0.4 wyrównuje ten rozjazd.
 
 | Repertorium sygnatury | Baza właściwa | Kanał |
 |---|---|---|
-| C, Ns, Nc, Co, K, Ko, W, GC, GU, GRp, RC, U, P, ACa, ACz, AKa, AKz, APa, AUa, AGa | `orzeczenia.ms.gov.pl` | GET po sygnaturze |
-| CSK, CSKP, KK, NKK, UK, NSNc, NKN, CNP, CO (SN), SDI, ZK | `repozytorium2.sn.pl/api/v1/orzeczenia` (JSON), zapasowo `sn.pl` (snproxy) | GET, UA neutralny; przy obu niedostępnych (403 WAF) → sesja użytkownika / SAOS sprzed 2017 / plik (`DOSTEP-MASZYNOWY-API.md` §1), bez podmiany UA |
-| SA/{siedziba}, SAB/{siedziba}, FSK, OSK, GSK, FSN, ONSA | `orzeczenia.nsa.gov.pl` (CBOSA) | **fresh-probe → V-SYG-0.7 DIRECT-CBOSA**; gdy direct zawiedzie → **V-SYG-0.5 fallback indeksowy** |
+| C, Ns, Nc, Co, Ca, Cz, K, Ko, Kp, Ka, Kz, W, GC, GU, GRp, RC, U, P, ACa, ACz, AKa, AKz, APa, AUa, AGa | `orzeczenia.ms.gov.pl` | GET po sygnaturze |
+| CZP, KZP, PZP, UZP (uchwały), CSK, CSKP, PSK, PSKP, USK, USKP, NSK, NSKP, KK, KA, PK, UK, NSNc, NKRS, CNP, CNPP, CO (SN), SDI, ZK | `repozytorium2.sn.pl/api/v1/orzeczenia` (JSON), zapasowo `sn.pl` (snproxy) | GET, UA neutralny; przy obu niedostępnych (403 WAF) → sesja użytkownika / SAOS sprzed 2017 / plik (`DOSTEP-MASZYNOWY-API.md` §1), bez podmiany UA |
+| SA/{siedziba}, SAB/{siedziba}, FSK, OSK, GSK, FPS, OPS, GPS (uchwały NSA) | `orzeczenia.nsa.gov.pl` (CBOSA) | **fresh-probe → V-SYG-0.7 DIRECT-CBOSA**; gdy direct zawiedzie → **V-SYG-0.5 fallback indeksowy** |
 | K, P, SK, U, Kpt, Kp (TK) | `ipo.trybunal.gov.pl`, `otkzu.trybunal.gov.pl` | ⛔ brak kontroli po sygnaturze |
 | KIO | `orzeczenia.uzp.gov.pl` | ⛔ brak filtra po sygnaturze |
 | dowolne, gdy rocznik mieści się w oknie | `saos.org.pl` `caseNumber=` | kontrola krzyżowa |
@@ -507,9 +511,10 @@ V-SYG-1: Czy sygnatura pochodzi od użytkownika lub z narzędzia wyszukiwania?
 
 V-SYG-2: Sprawdź format — czy repertorium pasuje do sądu?
           ACa/AKa/APa/AUa → musi być SA (nie SN, nie SO)
-          CSK/KK → SN (stare), CSKP/NKK → SN (nowe od 2021)
+          CSK/CSKP, PSK/PSKP, USK/USKP, KK, NSNc, ZK → SN; uchwały: CZP, KZP, PZP, UZP → SN
+          (lista przykładowa: przed uznaniem błędu formatu sprawdź tabelę ROUTING BAZ)
           C/K/Nc/GC → SR lub SO
-          SA/Bk/Wa/Wr... → WSA lub NSA
+          SA/Bk/Wa/Wr... → WSA; FSK/OSK/GSK oraz uchwały FPS/OPS/GPS → NSA
           NIE pasuje → ⛔ BŁĄD FORMATU: poinformuj użytkownika
 
 V-SYG-3: Czy sygnatura ma być cytowana jako realne orzeczenie?
@@ -528,7 +533,8 @@ V-SYG-3: Czy sygnatura ma być cytowana jako realne orzeczenie?
           NIE (ilustracja formatu) → oznacz [PRZYKŁADOWA]
 
 V-SYG-4: Rok sygnatury vs rok reformy SN:
-          Rok ≥ 2021 + repertorium CSK → ⚠️ OSTRZEŻENIE: sprawdź czy nie powinno być CSKP
+          Rok ≥ 2021 + repertorium CSK → sygnatura poprawna przed przyjęciem skargi (zwykle
+          postanowienie o przyjęciu albo odmowie); powołany WYROK z takiego rocznika → sprawdź CSKP
 ```
 
 ---
@@ -538,10 +544,10 @@ V-SYG-4: Rok sygnatury vs rok reformy SN:
 | Błędna sygnatura | Problem | Korekta |
 |---|---|---|
 | II ACa 123/21 (dla SN) | ACa = SA, nie SN | Szukaj II CSK lub CSKP dla SN |
-| IV CSK 45/22 (po 2021) | Po 2021 SN przeszedł na nowe repertoria | Sprawdź czy nie jest to CSKP |
+| WYROK IV CSK 45/22 (po 2021) | Po przyjęciu skargi do rozpoznania sprawa ma sygnaturę CSKP; samo CSK oznacza etap przed przyjęciem | Sprawdź, czy nie jest to CSKP albo postanowienie |
 | I C 123/23 (dla SA) | C = SR/SO, nie SA | Dla SA: I ACa |
 | K 12/23 (dla SR) | K to repertorium SR, dla TK to K [numer]/[rok] | Rozróżniaj kontekst |
-| VKK bez numeru izby | V KK → Izba V SN Karna | Poprawna forma: V KK 234/22 |
+| VKK bez spacji | V KK → Wydział V Izby Karnej SN (cyfra oznacza wydział, nie izbę) | Poprawna forma: V KK 234/22 |
 
 ---
 

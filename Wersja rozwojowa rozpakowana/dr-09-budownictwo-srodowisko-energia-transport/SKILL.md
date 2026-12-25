@@ -1,6 +1,6 @@
 ---
 name: dr-09-budownictwo-srodowisko-energia-transport
-version: "3.102"
+version: "3.104"
 description: "Budownictwo, środowisko, energia i transport: prawo budowlane, planowanie, odpady, ochrona środowiska, energetyka, drogi i regulacje transportowe."
 dependencies:
   requires:
@@ -115,10 +115,11 @@ BUDOWNICTWO:
   [✓] NOWY  mod-PrBud-uzupelnienie-pokrycia-2026
               (funkcje techniczne, roboty, EDB/c-KOB, katastrofa, e-Budownictwo, organy i odpowiedzialność zawodowa;
                § 9a: WT po 19.09.2026 — art. 102a–102c PrBud, Dz.U. 2026 poz. 1161)
-              (samowola, PINB/WINB, pozwolenie, zgłoszenie, WZ/MPZP, umowa z wykonawcą,
-               uchwała NSA 7 sędziów luty 2026 — art. 49f i wcześniejszy nakaz rozbiórki)
+              (mod-PrBud-prawo-budowlane: samowola, PINB/WINB, pozwolenie, zgłoszenie, WZ/MPZP, umowa z wykonawcą,
+               wyrok NSA z 13.01.2026, II OSK 1860/23 — art. 49f i nakaz rozbiórki sprzed 19.09.2020 r.)
   [✓] OK    mod-UGN-gospodarka-nieruchomosciami
-              (deweloper, MRP, DFG, WM, najem, zasiedzenie, KW, służebności)
+              (nieruchomości Skarbu Państwa i JST, podziały, pierwokup, wywłaszczenie i zwrot, opłaty
+               adiacenckie, wycena; umowa deweloperska, najem, KW, zasiedzenie, służebności, WM → DR-02)
   [✓] OK    mod-PrGeodezyjne-kartografia-wywlaszczenia
               (ewidencja gruntów, podziały, wywłaszczenie, ZRID, specustawy)
   [✓] OK    mod-ustawa-planowanie-przestrzenne
@@ -157,9 +158,9 @@ BUDOWNICTWO:
   [✓] OK    mod-lowiectwo-klusownictwo
   [✓] OK    mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia
               (dodany 2026-07-18: zmiana sposobu użytkowania (art. 71/71a),
-               reforma "antypatodeweloperska" 2024 [odległość 5 m dla
-               budynków >4 kondygnacji, 30 m od przemysłu, tereny zielone
-               25%/20%], niewielkie obiekty (domy do 70 m² bez pozwolenia),
+               reforma "antypatodeweloperska" 2024 [dawne WT; WT 2026
+               (Dz.U. 2026 poz. 1579): budynki >4 kondygnacji — ściana 4 m, okno/drzwi 5 m (§ 11),
+               teren biologicznie czynny 30%/20%, plac >1000 m² 35% (§ 32)], niewielkie obiekty (domy do 70 m² bez pozwolenia),
                strefy ochronne linii wysokiego napięcia, obszary
                szczególnego zagrożenia powodzią (Prawo wodne art. 77))
   [✓] OK    mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja
@@ -177,7 +178,7 @@ BUDOWNICTWO:
                do 1l/szkło zwrotne do 1,5l, kaucja 0,50/1,00 zł, cele
                77%/90%, wyjątek dla browarów od lutego 2026]. Odpowiedź
                na pytanie użytkownika o "kaucję")
-              (dodany 2026-07-18, DOKOŃCZONY 2026-07-18: wycinka drzew
+              (mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja — dodany 2026-07-18, DOKOŃCZONY 2026-07-18: wycinka drzew
                [progi obwodu pnia, wyjątki rolnicy/drzewa owocowe, kary],
                odpady niebezpieczne [katalog odpadów, zakaz obchodzenia
                klasyfikacji przez rozcieńczanie], tereny skażone/
@@ -186,7 +187,7 @@ BUDOWNICTWO:
                dopalacze/NPS [kluczowe rozróżnienie: środek zastępczy =
                reżim administracyjny vs NSP na liście = reżim karny
                art. 62b])
-              (dodany 2026-07-18; KOREKTA 2.0 z 2026-08-16, F-91:
+              (mod-lowiectwo-klusownictwo — dodany 2026-07-18; KOREKTA 2.0 z 2026-08-16, F-91:
                kłusownictwo — TRZY odrębne reżimy (Prawo łowieckie
                art. 42aa + 51-54 z TRÓJSTOPNIOWĄ gradacją: art. 51
                WYKROCZENIE/grzywna/tryb KPW, art. 52 do ROKU, art. 53
@@ -196,8 +197,7 @@ BUDOWNICTWO:
                art. 27a, przestępstwo/wykroczenie wg metody; gatunki
                chronione — odesłanie do art. 181 KK, NIE do art. 53).
                Przepadek obejmujący też przedmioty osób trzecich.
-               Rozdz. 1-8 i 11 Prawa łowieckiego BEZ POKRYCIA — flaga F-91;
-               Rozdz. 9 pokryty od 2026-08-16 osobnym modułem niżej)
+               Pozostałe rozdziały Prawa łowieckiego: osobne moduły niżej)
   [✓] NOWY  mod-szkody-lowieckie-szacowanie-odszkodowanie
               (dodany 2026-08-16 — zamknięcie punktu 1 flagi F-91: temat
                ZADEKLAROWANY w mod-ustawa-lesna-lowiecka-ochrona-przyrody
@@ -525,7 +525,7 @@ TRANSPORT:
                terminy odszkodowania 30/60 dni; dodatek 10 000 zł dla
                zamieszkałych nieruchomości]. Odpowiedź na pytanie
                użytkownika)
-              (scalony kanceryjski: drogowy ITD, kolejowy UTK, lotniczy ULC, morski,
+              (mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski — scalony kanceryjski: drogowy ITD, kolejowy UTK, lotniczy ULC, morski,
                drogi publ., specustawa drogowa ZRID, elektromobilność, drony, pasażerowie)
   [✓] NOWY  mod-ustawa-kluczowe-inwestycje-infrastrukturalne
               (UKII Dz.U. 2026 poz. 1709 od 2026-12-31: zamknięty katalog art. 2 — porty, linie kolejowe,

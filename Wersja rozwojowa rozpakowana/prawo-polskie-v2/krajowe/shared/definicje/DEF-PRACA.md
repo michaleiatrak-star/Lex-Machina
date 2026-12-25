@@ -22,7 +22,10 @@ PRACOWNIK (art. 2 KP):
   "Pracownikiem jest osoba zatrudniona na podstawie umowy o pracę, powołania,
   wyboru, mianowania lub spółdzielczej umowy o pracę."
   → KP Dz.U. 2026 poz. 1245 t.j. (weryfikuj w ELI (RZĄD 1))
-  Minimalny wiek: 15 lat (młodociani art. 190 KP); zakaz pracy dzieci < 15 lat
+  Minimalny wiek: 15 lat (młodociani art. 190 KP); wyjątki od 15 lat: art. 191 § 2¹–2³ KP (rok
+    ukończenia 15 lat, przygotowanie zawodowe); dziecko do 16 lat — tylko działalność kulturalna,
+    artystyczna, sportowa lub reklamowa za zgodą opiekuna i zezwoleniem inspektora pracy
+    (art. 304⁵ KP)
 
 PRACODAWCA (art. 3 KP):
   "Pracodawcą jest jednostka organizacyjna, choćby nie posiadała osobowości prawnej,
@@ -91,7 +94,7 @@ rozstrzyga, który stan prawny stosuje się do zdarzenia.
 
 | Zdarzenie (mobbing, roszczenie) | Stan prawny |
 |---|---|
-| **zakończone przed 5.11.2026** (trwające po tym dniu → nowe brzmienie, art. 3 ustawy) | ⛔ **STARE** brzmienie art. 94³ KP — wymóg rozstroju zdrowia, brak minimum zadośćuczynienia, brak art. 477⁶ᵃ KPC |
+| **zakończone przed 5.11.2026** (trwające po tym dniu → nowe brzmienie, art. 3 ustawy) | ⛔ **STARE** brzmienie art. 94³ KP — zadośćuczynienie przy rozstroju zdrowia, brak jego minimum. ⚠️ Art. 477⁶ᵃ KPC: decyduje data wszczęcia POSTĘPOWANIA, nie data mobbingu (art. 5 ustawy) |
 | **od 5.11.2026** | nowe brzmienie opisane niżej |
 
 ⚠️ Data podpisania przez Prezydenta (30.07.2026) **nie jest** datą wejścia
@@ -157,7 +160,7 @@ MIN. ZADOŚĆUCZYNIENIE — POTWIERDZONA OSTATECZNA KWOTA:
     PRACĘ (1-krotność; przy wielokrotnym naruszeniu 3-krotność — art. 18³d § 1–2 KP)
 
 OBOWIĄZEK REGULAMINU ANTYMOBBINGOWEGO: pracodawca zatrudniający ≥10
-  OSÓB (⚠️ POPRAWIONE 2026-08-08, FAZA 3E/ZASADA 14: poprzednia wersja
+  PRACOWNIKÓW (⚠️ POPRAWIONE 2026-08-08, FAZA 3E/ZASADA 14: poprzednia wersja
   podawała "≥9" — TO był próg z WCZEŚNIEJSZEGO PROJEKTU rządowego
   [Rada Ministrów, 17.02.2026] — PODCZAS prac legislacyjnych PRÓG
   ZMIENIONO na 10 w OSTATECZNEJ, PODPISANEJ ustawie z 19.06.2026 [art.
@@ -173,12 +176,11 @@ OBOWIĄZEK REGULAMINU ANTYMOBBINGOWEGO: pracodawca zatrudniający ≥10
   przeciwdziałania mobbingowi w odrębnym regulaminie, układzie zbiorowym LUB regulaminie pracy,
   prowadzić działania profilaktyczne, reagować na zgłoszenia,
   zapewniać realne wsparcie. Mniejsi pracodawcy: BEZ obowiązku
-  formalnego regulaminu, ALE NADAL zobowiązani przeciwdziałać
+  formalnego regulaminu, ALE NADAL zobowiązani przeciwdziałać mobbingowi
   ⭐ TERMIN NA DOSTOSOWANIE — doprecyzowane 2026-08-08: 6 MIESIĘCY od
   WEJŚCIA W ŻYCIE (NIE od ogłoszenia) — co przy 3-miesięcznym vacatio
   legis DAJE ŁĄCZNIE **9 MIESIĘCY OD OGŁOSZENIA** w Dz.U. — potwierdzone
   BEZPOŚREDNIO gov.pl/web/rodzina (Rząd 1, MRPiPS)
-  mobbingowi
 
 PRAWO REGRESU PRACODAWCY: pracodawca, który wypłacił zadośćuczynienie,
   MOŻE dochodzić ZWROTU od SPRAWCY mobbingu — TERAZ SKODYFIKOWANE
@@ -203,10 +205,10 @@ PRZEPISY PRZEJŚCIOWE (art. 3 ustawy): nowe przepisy STOSUJE SIĘ
   ALE TRWAŁY PO tej dacie — częściowa retrospektywność dla zachowań
   CIĄGŁYCH
 
-ROZSZERZENIE DEFINICJI DYSKRYMINACJI: nowy typ zachowania —
-  ZACHĘCANIE innej osoby do naruszenia zasady równego traktowania
-  LUB NAKAZANIE jej takiego naruszenia — TERAZ SAMODZIELNIE stanowi
-  naruszenie (nie tylko samo działanie dyskryminujące bezpośrednio)
+ROZSZERZENIE DEFINICJI DYSKRYMINACJI (art. 18³ᵃ § 4¹ KP): dyskryminacja przez ZAŁOŻENIE
+  (przyczyna mylnie przypisana pracownikowi) i przez SKOJARZENIE (powiązanie z osobą, której
+  przyczyna dotyczy). Zachęcanie do naruszenia zasady równego traktowania lub nakazanie go
+  było dyskryminacją już przed reformą (§ 5 pkt 1)
 
 Potwierdzone w 9+ zgodnych, EKSTREMALNIE aktualnych źródłach
 (28-30.07.2026 — dosłownie dni/godziny przed tą weryfikacją), w tym
@@ -226,8 +228,8 @@ rozpoczętego wcześniej i trwającego po 5.11.2026 — art. 3 ustawy):
   Ciężar dowodu: PRACOWNIK (wykazuje mobbing; art. 18³f dotyczy tylko
   równego traktowania)
 DO 4.11.2026 (brzmienie dawne, art. 94³ § 3–4): zadośćuczynienie za
-  rozstrój zdrowia; odszkodowanie przy rozwiązaniu umowy — nie mniej niż
-  min. wynagrodzenie.
+  rozstrój zdrowia; odszkodowanie dla pracownika, który doznał mobbingu LUB wskutek mobbingu
+  rozwiązał umowę — nie mniej niż min. wynagrodzenie.
 (KOREKTA 2026-12-16: było „OBECNIE OBOWIĄZUJĄCE ROSZCZENIA (art. 94³ §3–4 KP)
 … po nowelizacji: planowane odejście od wymogu intencjonalności”; t.j. 2026/1245)
 
@@ -300,8 +302,9 @@ WAŻNA REGUŁA: Przepisy KP o mobbingu stosują się WYŁĄCZNIE do pracowników
 ```
 PODSTAWA: art. 18³a–18³g KP
 ZAKAZ DYSKRYMINACJI: bezpośrednia i pośrednia
-CECHY CHRONIONE: płeć, wiek, niepełnosprawność, rasa, religia, narodowość,
-  przekonania polityczne, przynależność zw. zawodowa, origine, orientacja seksualna,
+CECHY CHRONIONE (katalog otwarty, „w szczególności"): płeć, wiek, niepełnosprawność, rasa, religia,
+  narodowość, przekonania polityczne, przynależność związkowa, pochodzenie etniczne, wyznanie,
+  orientacja seksualna,
   forma zatrudnienia (umowa terminowa/nieterminowa, pełny/niepełny etat)
 
 DYSKRYMINACJA BEZPOŚREDNIA (art. 18³a §3): gorsza sytuacja z powodu cechy
@@ -314,6 +317,9 @@ ODWRÓCONY CIĘŻAR DOWODU (art. 18³f § 1–2 KP, od 5.11.2026; zob. też art.
 
 ROSZCZENIA (art. 18³d KP, od 5.11.2026): zadośćuczynienie nie niższe niż minimalne
   wynagrodzenie (przy wielokrotnym naruszeniu — nie niższe niż jego trzykrotność) lub odszkodowanie
+  → naruszenia zakończone przed 5.11.2026: odszkodowanie nie niższe niż minimalne wynagrodzenie
+    (dawne brzmienie; nowe stosuje się do wielokrotnych naruszeń trwających po tej dacie — art. 3
+    ustawy Dz.U. 2026 poz. 1046)
 ```
 
 ---
@@ -351,8 +357,9 @@ OBOWIĄZEK OBECNOŚCI (art. 22 §1 + art. 100 §2 pkt 1 KP):
   w dyspozycji pracodawcy w określonym miejscu i czasie (art. 22 §1 K.p.)"
   
   USPRAWIEDLIWIENIE NIEOBECNOŚCI:
-  → pracodawca powinien być uprzedzony (lub zawiadomiony podczas trwania) — zasada
-  → wymagają usprawiedliwienia (rozporządzenie MPiPS z 15 maja 1996 r., Dz.U. Nr 60 poz. 281)
+  → pracodawca powinien być uprzedzony, a gdy to niemożliwe — zawiadomiony niezwłocznie, nie później
+    niż w drugim dniu nieobecności (§ 2 rozporządzenia)
+  → wymagają usprawiedliwienia (rozporządzenie MPiPS z 15 maja 1996 r., t.j. Dz.U. 2014 poz. 1632)
   
   KONSEKWENCJE NIEUSPRAWIEDLIWIONEJ NIEOBECNOŚCI:
   → podstawa do rozwiązania stosunku pracy (art. 52 KP)
@@ -381,6 +388,8 @@ URLOP WYCHOWAWCZY (art. 186–186⁷ KP) — stanowisko ministerstwa:
   
   URLOP RODZICIELSKI (wg stanu z interpelacji INT7):
   → do 41 tygodni (jedno dziecko) albo 43 tygodni (poród mnogi); 65/67 tygodni przy zaświadczeniu z ustawy „Za życiem” (art. 182¹ᵃ § 1–2 KP)
+  → wymiar jest łączny dla obojga rodziców; każdy ma wyłączne prawo do 9 tygodni, których nie można przenieść
+    na drugiego (art. 182¹ᵃ § 3–4 KP)
   → można łączyć z pracą do 1/2 etatu
   ⚠️ Weryfikuj aktualne wymiary: ELI (RZĄD 1) → KP art. 182¹ᵃ–182¹ᵍ (liczne zmiany)
   web_search: "urlop rodzicielski wymiar aktualne 2026 art 182(1a) KP"
@@ -411,14 +420,18 @@ DEFINICJA USTAWOWA (art. 3 ust. 1 ustawy wypadkowej Dz.U. 2025 poz. 1644 t.j. �
 
 TYPY WYPADKÓW:
   Lekki: czasowa niezdolność do pracy
-  Ciężki: znaczne naruszenie funkcji organizmu (utrata wzroku, słuchu, zdolności do pracy)
+  Ciężki: ciężkie uszkodzenie ciała lub rozstrój zdrowia naruszający podstawowe funkcje organizmu
+    (np. utrata wzroku, słuchu, mowy), także choroba nieuleczalna lub zagrażająca życiu oraz
+    całkowita lub częściowa niezdolność do pracy w zawodzie (art. 3 ust. 5 ustawy wypadkowej)
   Śmiertelny: zgon w ciągu 6 miesięcy od zdarzenia
   Zbiorowy: ≥2 pracowników w tym samym zdarzeniu
 
 PROCEDURA PO WYPADKU:
   → Pracodawca zapewnia pierwszą pomoc i zabezpiecza miejsce wypadku
-  → Zespół powypadkowy: protokół w ciągu 14 dni (wzór z rozp. MRPiPS z 24.05.2019, Dz.U. 2019 poz. 1071)
-  → Weryfikuj: rozporządzenie RM z 2009 r. ws. ustalania okoliczności i przyczyn wypadków
+  → Wypadek ŚMIERTELNY, CIĘŻKI lub ZBIOROWY: niezwłoczne zawiadomienie okręgowego inspektora pracy
+    i prokuratora (art. 234 § 2 KP)
+  → Zespół powypadkowy: protokół w ciągu 14 dni od uzyskania zawiadomienia o wypadku (wzór z rozp. MRPiPS z 24.05.2019, Dz.U. 2019 poz. 1071)
+  → Weryfikuj: rozporządzenie RM z 1.07.2009 r. ws. ustalania okoliczności i przyczyn wypadków (Dz.U. 2009 nr 105 poz. 870)
 
 ŹRÓDŁO: pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy (organ kontroli)
 ```
@@ -433,13 +446,13 @@ PROCEDURA PO WYPADKU:
 ### H.6 ZASIŁKI I ŚWIADCZENIA — DEFINICJE ZUS I MF
 
 ```
-DOCHÓD DLA CELÓW ŚWIADCZEŃ RODZINNYCH (interpretacja MF/IZ4.nsf/1D1D3180):
-  Przy ryczałcie ewidencjonowanym: dochód = deklarowany w oświadczeniu
-  Minimalny dochód: 6× (zryczałtowany podatek + składka zdrowotna)
+DOCHÓD DLA CELÓW ŚWIADCZEŃ RODZINNYCH (art. 5 ust. 7a ustawy o świadczeniach rodzinnych, Dz.U. 2026 poz. 1240):
+  Przy ryczałcie ewidencjonowanym: dochód miesięczny = 1/12 dochodu ogłaszanego corocznie
+  w Monitorze Polskim przez ministra właściwego do spraw rodziny (nie dochód z oświadczenia)
   ⚠️ Weryfikuj aktualne progi dochodowe: web_search "świadczenia rodzinne dochód limit 2025 2026"
   
-NIEOBECNOŚĆ USPRAWIEDLIWIONA — elementy (rozp. MPiPS 1996, IZ6.nsf/5187F47C):
-  → Pracodawca musi być UPRZEDZONY lub ZAWIADOMIONY PODCZAS TRWANIA nieobecności
+NIEOBECNOŚĆ USPRAWIEDLIWIONA — elementy (rozp. MPiPS z 15.05.1996, t.j. Dz.U. 2014 poz. 1632; IZ6.nsf/5187F47C):
+  → Pracodawca musi być UPRZEDZONY lub ZAWIADOMIONY — najpóźniej w drugim dniu nieobecności (§ 2)
   → Nieobecność wymaga USPRAWIEDLIWIENIA zgodnie z rozporządzeniem
   → Zwolnienie chorobowe wystawione przez lekarza = standardowe usprawiedliwienie
   → Weryfikuj rozporządzenie w ELI (RZĄD 1) (kilkukrotnie zmieniane)

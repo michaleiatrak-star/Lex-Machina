@@ -23,10 +23,14 @@ pracodawca użytkownik (PU).
 Limit 18/36:   Pracownik tymczasowy może być kierowany do tego samego PU max:
                - 18 miesięcy w ciągu 36 kolejnych miesięcy (art. 20)
                - Limit wiąże też PU (ust. 3) i liczy się łącznie z umowami cywilnoprawnymi (ust. 2, 4)
-                 - Wyjątek: zastępstwo nieobecnego pracownika — do 36 miesięcy ciągle (ust. 5)
+                 - Wyjątek: zastępstwo nieobecnego pracownika — do 36 miesięcy ciągle (ust. 5); ponownie
+                   u tego samego PU nie wcześniej niż po 36 miesiącach (ust. 6)
+                 - Limitów z ust. 1, 3 i 5 nie stosuje się przy przedłużeniu umowy do dnia porodu (ust. 9)
                  - Ustawa nie przewiduje automatycznego przekształcenia w umowę na czas nieokreślony
 Zakazy (art. 8): praca szczególnie niebezpieczna; stanowisko strajkującego pracownika PU; praca
                  tego samego rodzaju co zwolnionego w ostatnich 3 miesiącach z przyczyn niedotyczących pracowników
+                 (jednostki PU w tej samej gminie, pkt 3); praca pracownika ochrony wymagająca broni palnej
+                 bojowej lub paralizatora na pozwolenie (pkt 4)
 Strajk/akcja protests.:          zakaz dotyczy stanowiska pracownika uczestniczącego w strajku (art. 8 pkt 2)
 ```
 
@@ -34,7 +38,8 @@ Strajk/akcja protests.:          zakaz dotyczy stanowiska pracownika uczestnicz�
 ```
 Informowanie:   PU informuje APT o istotnych warunkach zatrudnienia (BHP, wynagrodzenie)
 Wynagrodzenie: Nie może być niższe niż wynagrodzenie pracowników stałych na analogicznym stanowisku
-Urlop:         PU informuje o urlopie; urlop proporcjonalny
+Urlop:         APT i PU mogą uzgodnić wykorzystanie urlopu u PU; przy pracy u PU 6 miesięcy lub dłużej
+               PU MUSI umożliwić jego wykorzystanie (art. 10)
 BHP:           PU odpowiada za BHP w miejscu pracy
 ```
 

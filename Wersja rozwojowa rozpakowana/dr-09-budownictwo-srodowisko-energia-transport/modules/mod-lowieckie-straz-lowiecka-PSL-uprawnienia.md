@@ -179,8 +179,7 @@ ustawy w treści przepisu jest historyczna — aktualną ustalać z
   z ustawy o ŚPB i BP.
 
 ⛔ **HARDGATE:** powyższe to **odesłania do jednostek redakcyjnych innej
-ustawy**. Ich treści merytorycznej NIE ustalono w tej sesji.
-⚠️ [NIEWERYFIKOWANE] brzmienie art. 11, 12, 45 i 47 ustawy o ŚPB i BP —
+ustawy**. Treść art. 11, 12, 45 i 47 — zob. pkt 1 listy na końcu modułu;
 **przed sporządzeniem jakiegokolwiek pisma odczytać je ze źródła**
 (ustawa o środkach przymusu bezpośredniego i broni palnej, **Dz.U. 2026
 poz. 244** t.j.; ⏳ Po t.j.: Dz.U. 2026 poz. 737, 815 (od 4.07.2026) — zm.
@@ -207,8 +206,10 @@ sprawdzić przed powołaniem pkt 1; styk z
 Na **sposób przeprowadzenia czynności** z ust. 2 przysługuje **zażalenie do
 PROKURATORA**.
 
-To jedyna ścieżka kwestionowania czynności PSŁ przewidziana w tym rozdziale —
-**nie jest to zażalenie do sądu ani skarga administracyjna**. Wpisać do
+To jedyna ścieżka przewidziana W TYM ROZDZIALE i dotyczy SPOSOBU czynności.
+⛔ Nie zastępuje środków sądowych: na przeszukanie, zatrzymanie rzeczy i inne
+czynności — zażalenie do SĄDU REJONOWEGO (art. 236 § 1 KPK), na zatrzymanie
+osoby — do SĄDU (art. 246 KPK), mandat — uchylenie przez sąd (art. 101 KPW). Wpisać do
 kalendarza terminów natychmiast po przyjęciu sprawy.
 Termin: przepis go nie określa; przez ust. 1 przyjmować 7 dni (art. 460 KPK,
 art. 108 § 1 KPW) — zob. pkt 2 listy na końcu modułu.
@@ -299,8 +300,9 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
 - [ ] Czy strażnik był **umundurowany** (art. 38a) / nosił **odznakę**
       i okazał **legitymację** na żądanie (art. 40 ust. 2)?
 - [ ] ⏱️ Czy wniesiono **zażalenie do PROKURATORA** na sposób
-      przeprowadzenia czynności (art. 39 ust. 10)? — nie do sądu, nie skargę
-      administracyjną. Termin ⚠️ do ustalenia przed wniesieniem.
+      przeprowadzenia czynności (art. 39 ust. 10)? Przy przeszukaniu,
+      zatrzymaniu rzeczy lub osoby — RÓWNOLEGLE zażalenie do SĄDU (art. 236,
+      246 KPK). Termin: 7 dni (§ 4 i pkt 2 listy na końcu).
 - [ ] Jeśli użyto **środków przymusu lub broni palnej** — odczytać ze źródła
       art. 11/12/45/47 ustawy o ŚPB i BP i sprawdzić **dokumentację** użycia
       (art. 39 ust. 5).
@@ -353,9 +355,10 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
    bezpośredniego i broni palnej (Dz.U. aktualny t.j. 2026 poz. 244; ⏳ Po t.j.:
    Dz.U. 2026 poz. 737, 815 (od 4.07.2026)):
    - **Art. 11** (przesłanki użycia środków przymusu bezpośredniego) —
-     katalog otwiera m.in. "konieczność odparcia bezpośredniego,
-     bezprawnego zamachu na życie, zdrowie lub wolność uprawnionego lub
-     innej osoby" (pkt 1) — PSŁ ma odesłanie do pkt 1–3, 8 i 10–14
+     pkt 1: wyegzekwowanie wymaganego prawem zachowania zgodnie z wydanym
+     poleceniem; pkt 2: odparcie bezpośredniego, bezprawnego zamachu na
+     życie, zdrowie lub wolność; pkt 3: przeciwdziałanie czynnościom
+     zmierzającym bezpośrednio do takiego zamachu — PSŁ ma odesłanie do pkt 1–3, 8 i 10–14
      (ustalone w sesji wcześniejszej), więc dysponuje szerokim, ale nie
      pełnym katalogiem. ⚠️ KOREKTA: art. 11 liczył 15 punktów (nie 21);
      od 4.07.2026 liczy **17** — „w art. 11 w pkt 15 kropkę zastępuje się
@@ -375,9 +378,9 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
      osobie, która nie porzuca broni lub niebezpiecznego przedmiotu na wezwanie
      albo usiłuje bezprawnie odebrać broń; NIE obejmuje ochrony mienia czy
      obiektów (pkt 1 lit. b i c, do których PSŁ nie ma dostępu).
-   - **Art. 47** (przesłanki WYKORZYSTANIA broni palnej — czyli strzał NIE
-     w kierunku osoby/zwierzęcia w celu obezwładnienia, tylko np.
-     ostrzegawczy) — katalog 7-punktowy, od 4.07.2026 **8-punktowy**
+   - **Art. 47** (przesłanki WYKORZYSTANIA broni palnej — czyli strzał
+     w kierunku zwierzęcia, przedmiotu albo innym kierunku niestwarzającym
+     zagrożenia dla OSOBY; strzał do osoby to UŻYCIE — art. 45) — katalog 7-punktowy, od 4.07.2026 **8-punktowy**
      (dodany pkt 8: „zniszczenia albo unieruchomienia bezzałogowego obiektu
      lądowego w przypadkach, o których mowa w art. 11 pkt 17." — zm. Dz.U.
      2026 poz. 815, od 4.07.2026; poza odesłaniem PSŁ): zatrzymanie pojazdu zagrażającego

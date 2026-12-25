@@ -12,7 +12,7 @@
 ## §1 REGULAMIN ŚWIADCZENIA USŁUG DROGĄ ELEKTRONICZNĄ (art. 8 u.ś.u.d.e.)
 
 **Podstawa:** art. 8 ustawy z 18.07.2002 r. o świadczeniu usług drogą elektroniczną
-(t.j. Dz.U. 2024 poz. 1513) [VER: isap/arslege, zob. R1 przy użyciu].
+(t.j. Dz.U. 2024 poz. 1513, zm. Dz.U. 2026 poz. 1296 — art. 8 bez zmian) [VER: isap/arslege, zob. R1 przy użyciu].
 
 **Essentialia minimalne (art. 8 ust. 3):**
 1. rodzaje i zakres usług świadczonych drogą elektroniczną;
@@ -53,7 +53,7 @@ walnego zgromadzenia S.A./P.S.A., wraz z protokołami.
 **Tryby zwołania/podjęcia (rozróżnij w wywiadzie — kluczowe dla essentialia):**
 - **Tryb formalny** — zwołanie zgodnie ze statutem/umową spółki (zaproszenia,
   terminy, porządek obrad) → protokół musi stwierdzać prawidłowość zwołania.
-- **Tryb art. 240 KSH (odformalizowany)** — dopuszczalny, gdy cały kapitał
+- **Tryb art. 240 KSH (odformalizowany; w S.A. art. 405 KSH)** — dopuszczalny, gdy cały kapitał
   zakładowy jest reprezentowany i nikt z obecnych nie zgłasza sprzeciwu co do
   odbycia zgromadzenia lub wniesienia spraw do porządku obrad; **nie wymaga**
   formalnego zwołania, ale protokół musi wprost stwierdzić spełnienie tych
@@ -71,12 +71,18 @@ walnego zgromadzenia S.A./P.S.A., wraz z protokołami.
 4. lista obecności z podpisami (załącznik), ew. pełnomocnictwa dołączone do
    księgi protokołów — **członek zarządu i pracownik spółki nie mogą być
    pełnomocnikami na zgromadzeniu wspólników** (art. 243 § 3 KSH) — sprawdź to
-   w wywiadzie, zanim wygenerujesz pełnomocnictwo na zgromadzenie;
+   w wywiadzie, zanim wygenerujesz pełnomocnictwo na zgromadzenie; forma: sp. z o.o. i PSA — od
+   3.12.2026 dokumentowa, chyba że umowa spółki przewiduje surowsze wymogi (art. 243 § 2 i art. 300⁹⁵ § 2 KSH,
+   zm. Dz.U. 2026 poz. 1440; do pełnomocnictw udzielonych wcześniej — przepisy dotychczasowe); S.A.
+   niepubliczna — pisemna pod rygorem nieważności (art. 412¹ § 1 KSH);
 5. treść każdej podjętej uchwały (numer, przedmiot, dokładna treść — bez skrótów);
-6. liczba głosów oddanych za/przeciw/wstrzymujących się przy każdej uchwale;
+6. liczba głosów oddanych za/przeciw/wstrzymujących się przy każdej uchwale; przy wyborach, odwołaniu
+   członków organów i w sprawach osobowych — zapis o głosowaniu tajnym (art. 247 § 2 KSH);
 7. zgłoszone sprzeciwy (kto, do czego);
 8. podpisy: obecnych, lub co najmniej przewodniczącego i osoby sporządzającej
-   protokół (minimalny wymóg art. 248 § 1 KSH).
+   protokół (minimalny wymóg art. 248 § 1 KSH — tylko sp. z o.o.). PROTOKÓŁ NOTARIALNY jest potrzebny
+   dla uchwał walnego zgromadzenia S.A. (art. 421 § 1 KSH), zmiany umowy sp. z o.o. (art. 255 § 3;
+   wyjątek: wzorzec S24, § 4) i zmiany umowy PSA (art. 300¹⁰⁰ § 2) — nie generuj wtedy zwykłego protokołu;
 9. wpis do księgi protokołów — odnotuj to jako czynność następczą, poza samym
    dokumentem uchwały.
 
@@ -123,7 +129,8 @@ nieskuteczne dla tej czynności, niezależnie od intencji stron. Ustal w wywiadz
    sformułowań blankietowych typu „wszelkie sprawy” przy pełnomocnictwie
    rodzajowym — to zaciera granicę z ogólnym i bywa kwestionowane);
 4. ewentualne umocowanie do udzielania dalszych pełnomocnictw (substytucja) —
-   wymaga wyraźnego zapisu, nie domniemywa się;
+   musi wynikać z treści pełnomocnictwa, ustawy lub stosunku podstawowego (art. 106 KC); bez zapisu nie zakładaj go,
+   a gdy klient substytucji nie chce, wyłącz ją wprost;
 5. czas trwania / warunek wygaśnięcia — jeśli inny niż ustawowy (śmierć
    mocodawcy/pełnomocnika, odwołanie — art. 101 § 2 KC), zapisz to wprost, bo
    ograniczenie musi wynikać z treści stosunku prawnego będącego podstawą
@@ -138,7 +145,9 @@ nieskuteczne dla tej czynności, niezależnie od intencji stron. Ustal w wywiadz
 
 **Prokura (art. 109¹ i n. KC)** — odrębna instytucja, nie „zwykłe” pełnomocnictwo:
 udzielana przez przedsiębiorcę podlegającego wpisowi do CEIDG albo do rejestru przedsiębiorców KRS, obejmuje czynności
-sądowe i pozasądowe związane z prowadzeniem przedsiębiorstwa, wymaga formy
+sądowe i pozasądowe związane z prowadzeniem przedsiębiorstwa (zbycie lub oddanie przedsiębiorstwa do czasowego
+korzystania oraz zbycie i obciążenie nieruchomości — tylko z osobnym pełnomocnictwem do poszczególnej czynności,
+art. 109³ KC); prokurentem może być tylko osoba fizyczna z pełną zdolnością do czynności prawnych (art. 109² § 2 KC); wymaga formy
 pisemnej pod rygorem nieważności i zgłoszenia do CEIDG albo KRS (art. 109⁸ KC). Jeśli wywiad wskaże na prokurę,
 NIE stosuj tabeli essentialia powyżej wprost — dopytaj o rodzaj prokury
 (samoistna/łączna/oddziałowa) i zweryfikuj aktualne wymogi KRS przed generowaniem.

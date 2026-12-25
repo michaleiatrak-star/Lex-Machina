@@ -54,6 +54,8 @@ stosunek pracy RÓWNIEŻ się liczą, jeśli spełniają przesłanki ustawowe.
   kółek rolniczych (art. 302¹ § 2 pkt 4–5)
 □ Okres z art. 18 ust. 1 Prawa przedsiębiorców (start działalności bez
   ubezpieczeń emerytalnego i rentowych) (art. 302¹ § 4)
+□ NAKŁADANIE SIĘ okresów (także na stosunek pracy): nie sumują się —
+  wlicza się jeden, najkorzystniejszy dla pracownika (art. 302¹ § 10)
 ```
 
 ⚠️ **KRYTERIA (art. 302¹ KP, t.j. 2026/1245):** działalność gospodarcza
@@ -85,8 +87,10 @@ Dokumenty (art. 302¹ § 11–13, art. 302² KP): okresy z § 1, § 4 pkt 2,
   instytucji ubezpieczeniowej, inne dokumenty”; t.j. 2026/1245)
 
 TERMIN NA PRZEDŁOŻENIE DOKUMENTÓW: 24 MIESIĄCE od wejścia przepisów w
-  życie — PO UPŁYWIE tego terminu pracodawca NIE JEST zobowiązany do
-  uwzględnienia spóźnionych dokumentów
+  życie (art. 5 ustawy 2025/1423) — PO UPŁYWIE tego terminu pracodawca
+  okresów NIE WLICZA. Dotyczy TYLKO pracownika zatrudnionego u tego
+  pracodawcy w dniu wejścia przepisów w życie; zatrudnionych później
+  termin 24 miesięcy nie wiąże
 
 KTO OCENIA: pracodawca ocenia wiarygodność przedłożonych dokumentów i
   DECYDUJE o zaliczeniu.
@@ -101,9 +105,8 @@ umowy, potwierdzenia opłacania składek); (2) przy ODMOWIE pracodawcy —
 pracownik może skierować sprawę do **SĄDU PRACY**, który ROZSTRZYGA, czy
 dane okresy powinny być zaliczone. To zwykła droga sądowa znana z innych
 sporów pracowniczych (Dział XII KP), **nie szczególny, odrębny tryb
-administracyjny** — ⚠️ dokładna podstawa prawna tej drogi sądowej (czy to
-ogólny art. 476 §1 KPC, czy szczególny przepis nowelizacji) NIE odczytana
-źródłowo w pełni w tej sesji.
+administracyjny** — podstawa: sprawa o roszczenie ze
+stosunku pracy lub z nim związane (art. 476 § 1 pkt 1 KPC).
 ```
 
 ## 3. DWA RODZAJE STAŻU — ROZRÓŻNIENIE KLUCZOWE DLA PRAKTYKI
@@ -152,10 +155,12 @@ Staż ogólny PO reformie: 8+3 = 11 lat → PRZEKROCZENIE progu 10 lat
   ubezpieczeniom (§ 2) albo udokumentowany okres bez ubezpieczeń (§ 3)
 □ Rozróżniono staż OGÓLNY (urlop) od ZAKŁADOWEGO (wypowiedzenie/odprawa)
 □ Sprawdzono, czy termin 24 miesięcy na przedłożenie dokumentów
-  historycznych jeszcze nie upłynął (licząc od 1.01.2026 lub 1.05.2026
+  historycznych jeszcze nie upłynął (tylko pracownicy zatrudnieni w dniu
+  wejścia w życie; licząc od 1.01.2026 lub 1.05.2026
   zależnie od sektora)
-□ Zweryfikowano aktualny stan interpretacji ws. "zerowego ZUS" i trybu
-  sporu o zaliczenie okresu — NIEROZSTRZYGNIĘTE w tej sesji
+□ Okresy bez podlegania ubezpieczeniom ("zerowy ZUS", student do 26 lat)
+  oceniono według art. 302¹ § 3 i 4 KP (wliczane, jeśli udokumentowane);
+  spór o zaliczenie — sąd pracy
 ```
 
 ---

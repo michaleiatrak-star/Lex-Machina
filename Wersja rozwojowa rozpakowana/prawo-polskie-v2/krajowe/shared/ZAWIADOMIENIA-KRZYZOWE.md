@@ -81,7 +81,7 @@ ma jedynie SPOŁECZNY obowiązek (§1), bez sankcji za brak zgłoszenia,
 w przeciwieństwie do INSTYTUCJI (§2). To ważne rozróżnienie przy
 doradzaniu klientowi — indywidualna osoba fizyczna NIE ryzykuje
 sankcji za niezłożenie zawiadomienia (poza wąskimi wyjątkami z art.
-240 KK dla enumeratywnie wskazanych, najcięższych zbrodni).
+240 KK dla enumeratywnie wskazanych czynów, w tym niektórych występków).
 
 ### RELACJA DO ZGŁOSZEŃ SYGNALISTÓW (dodano 2026-07-27)
 Zgłoszenie sygnalisty do organu sektorowego (KNF, UOKiK) lub RPO
@@ -103,6 +103,8 @@ Podstawa: art. 189a KK
   § 1 — handel ludźmi (werbowanie, transport, przekazywanie,
        przyjmowanie osoby w celu jej wykorzystania) — ZBRODNIA,
        od 3 do 20 lat
+       Znamiona (art. 115 § 22 KK): wymaga środka działania (m.in. przemoc, uprowadzenie, podstęp, wykorzystanie krytycznego
+       położenia); zgoda ofiary jest bez znaczenia, a wobec małoletniego środek nie jest wymagany
   § 2 — PRZYGOTOWANIE do handlu ludźmi — 3 miesiące do 5 lat
   Ściganie: Z URZĘDU, niezależnie od woli pokrzywdzonego
 
@@ -127,7 +129,9 @@ ludźmi nie jest przestępstwem z art. 240. Katalog obejmuje jednak czyny,
 które często mu towarzyszą: art. 189 (pozbawienie wolności), art. 156,
 art. 197 § 3–5, art. 198, art. 200, art. 252 — wiarygodna wiadomość
 o ich karalnym przygotowaniu, usiłowaniu lub dokonaniu wymaga
-niezwłocznego zawiadomienia (do 3 lat pozbawienia wolności). Sprawdź
+niezwłocznego zawiadomienia (do 3 lat pozbawienia wolności). Nie podlega
+karze sam pokrzywdzony takim czynem (§ 2a) ani ten, kto milczał z obawy
+przed odpowiedzialnością karną własną lub najbliższych (§ 3). Sprawdź
 aktualny katalog przed poradą.
 
 POŁĄCZENIE Z PIP (kontrola krzyżowa — patrz cross-ref wyżej):
@@ -138,7 +142,7 @@ brak swobody rozwiązania umowy) — ma obowiązek zawiadomić
 Policję/prokuraturę na podstawie art. 304 §2 KPK (dla PIP jako
 instytucji); art. 240 KK dotyczy go osobiście tylko wtedy, gdy ma
 WIARYGODNĄ wiadomość o czynie z jego katalogu, np. z art. 189 KK (nie
-tylko o narušeniach BHP/prawa pracy, które są POZA katalogiem
+tylko o naruszeniach BHP/prawa pracy, które są POZA katalogiem
 sygnalisty, ale SĄ w kompetencji PIP wprost — patrz
 `mod-ustawa-sygnalisci.md`, korekta 2026-07-27b).
 ```

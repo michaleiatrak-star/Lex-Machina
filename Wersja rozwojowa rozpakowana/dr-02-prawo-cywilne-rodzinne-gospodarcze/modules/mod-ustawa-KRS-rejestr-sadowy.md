@@ -63,16 +63,16 @@ Zakres: przepisy ogólne, jawność, skutki wpisów, postępowanie rejestrowe, p
 |---|---|
 | art. 19 ust. 1 | wpis na wniosek, chyba że przepis przewiduje wpis z urzędu |
 | art. 19 ust. 2 | wnioski w rejestrze przedsiębiorców wyłącznie elektronicznie; [OD 2027-04-01: 2025/1556] — także w rejestrze stowarzyszeń i fundacji (ust. 3–4 o formularzu papierowym uchylone tego dnia); do 2027-03-31 formularz urzędowy albo system |
-| art. 19 ust. 5 | wniosek z opłatą sądową; brak opłaty → zwrot (ust. 7–10) |
+| art. 19 ust. 5 | wniosek z opłatą sądową; wniosek elektroniczny nieopłacony **nie wywołuje skutków** wniesienia, sąd o tym poucza (ust. 6); wniosek w innej formie nieopłacony → zwrot bez wezwania (ust. 7), ponowne złożenie w 7 dni od doręczenia zarządzenia zachowuje datę (ust. 10) |
 | art. 19a ust. 5 | do wniosku o wpis członków organu, likwidatorów, prokurentów — zgoda na powołanie i adres do doręczeń |
 | art. 19b–19d | spółka w organizacji i OPP — informacja o braku NIP/REGON; wnioski o wpis zmian wspólników; akt notarialny z Repozytorium — numer dokumentu |
 | art. 19e | sprawozdania i dokumenty finansowe — zgłoszenie przez system teleinformatyczny (Repozytorium Dokumentów Finansowych) |
 | art. 19f | dane do adresu do doręczeń elektronicznych przy wniosku o wpis |
-| art. 20 ust. 1–1b | wpis = wprowadzenie do systemu danych z postanowienia; skuteczny z chwilą zamieszczenia; ust. 1a (2025/1792) — NIP i REGON z „rejestru REGON”; [OD 2028-01-10: 2026/644] ust. 1ga — dokumenty finansowe przekazywane do ESAP |
+| art. 20 ust. 1–1b | wpis = wprowadzenie do systemu danych z postanowienia; dokonany z chwilą zamieszczenia (gdy postanowienie jest skuteczne dopiero z uprawomocnieniem — wzmianka o nieprawomocności, ust. 2); ust. 1a (2025/1792) — NIP i REGON z „rejestru REGON”; [OD 2028-01-10: 2026/644] ust. 1ga — dokumenty finansowe przekazywane do ESAP |
 | art. 20a | termin rozpoznania: 7 dni; spółka z wzorca — 1 dzień; po wezwaniu — 7 dni od usunięcia przeszkody; z rozprawą — miesiąc; [OD 2028-09-30: 2026/346] ust. 2 — także stowarzyszenie ze statutu-wzorca |
-| art. 20b | wpis zależny od zgody Prezesa UOKiK na koncentrację — na podstawie decyzji |
-| art. 20d | brak wniosku o wznowienie działalności po 24 miesiącach zawieszenia — skutki z urzędu |
-| art. 20e | (2025/1792, od 2025-12-31) zmiana PKD: po okresie równoczesnego stosowania automatyczna zamiana przedmiotu działalności według tabel relacji; wniosek w tym okresie bez opłaty |
+| art. 20b | wpis zależny od zgody Prezesa UOKiK na koncentrację — na podstawie decyzji albo oświadczenia przedsiębiorcy pod rygorem odpowiedzialności karnej, że zamiar nie podlegał zgłoszeniu |
+| art. 20d | brak wniosku o wznowienie działalności przed upływem 24 miesięcy zawieszenia — automatyczny wpis o **wznowieniu** następnego dnia po ich upływie |
+| art. 20e | (2025/1792, od 2025-12-31) zmiana PKD: po okresie równoczesnego stosowania automatyczna zamiana przedmiotu działalności według tabel relacji, a gdy relacji brak — automatyczne wykreślenie; nie dotyczy działalności pożytku publicznego (ust. 2); wniosek w tym okresie bez opłaty |
 | art. 20f | [OD 2027-06-17: 2025/1792] automatyczna aktualizacja nazw z rejestru TERYT |
 | art. 21 | obowiązek organów, sądów, banków, komorników i notariuszy zawiadomić sąd o zdarzeniach wpisywanych z urzędu; ust. 4 (2026/252) — informacje MS o zakazach pełnienia funkcji w podmiocie kluczowym (cyberbezpieczeństwo) |
 | art. 22 ust. 1 | wniosek **7 dni** od zdarzenia, chyba że przepis szczególny stanowi inaczej |
@@ -87,29 +87,29 @@ Zakres: przepisy ogólne, jawność, skutki wpisów, postępowanie rejestrowe, p
 | art. 24 ust. 1b–2 | pod rygorem grzywny wg KPC o egzekucji świadczeń niepieniężnych; grzywna ponawiana; art. 1053 KPC nie stosuje się |
 | art. 24 ust. 3 | odstąpienie od postępowania przymuszającego, gdy nie doprowadzi do skutku |
 | art. 25 | osobowa spółka handlowa mimo grzywien nie wykonuje obowiązków — sąd z urzędu może, z ważnych powodów, rozwiązać i ustanowić likwidatora |
-| art. 25a ust. 1 | przesłanki wszczęcia z urzędu postępowania o rozwiązanie **bez likwidacji**: oddalenie wniosku o upadłość / umorzenie (pkt 1–2), odstąpienie od przymuszenia lub jego umorzenie (pkt 3), brak sprawozdań za 2 kolejne lata (pkt 4), dwukrotne bezskuteczne wezwanie z art. 24 ust. 1 (pkt 5) |
-| art. 25b | zawiadomienie i ogłoszenie o wszczęciu; wezwanie do wykazania działalności i majątku w 14 dni |
+| art. 25a ust. 1 | przesłanki wszczęcia z urzędu postępowania o rozwiązanie **bez likwidacji**: oddalenie wniosku o upadłość / umorzenie (pkt 1–2), odstąpienie od przymuszenia lub jego umorzenie (pkt 3), niezłożenie mimo wezwania sądu sprawozdań za 2 kolejne lata (pkt 4), niewykonanie mimo dwukrotnego wezwania innych obowiązków z art. 24 ust. 1 (pkt 5) |
+| art. 25b | zawiadomienie i ogłoszenie o wszczęciu; wezwanie podmiotu do wykazania działalności i majątku w 14 dni od doręczenia; ogłoszenie w MSiG — osoby z uzasadnionym interesem (np. wierzyciele) zgłaszają sprzeciwiające się okoliczności w **3 miesiące** od ogłoszenia (ust. 3 pkt 2) |
 | art. 25c | sąd może żądać informacji o majątku i działalności |
-| art. 25d | brak zbywalnego majątku i działalności → rozwiązanie bez likwidacji i wykreślenie; niezaspokojone długi tego nie wyłączają; majątek lub działalność → umorzenie |
+| art. 25d | brak zbywalnego majątku i działalności → rozwiązanie bez likwidacji i wykreślenie; niezaspokojone długi tego nie wyłączają; majątek lub działalność albo inne istotne okoliczności, w szczególności uzasadnione interesem wierzyciela → umorzenie (ust. 3) |
 | art. 25da | [OD 2027-02-18: 2026/176] po rozwiązaniu S.K.A., PSA, S.A., SE — wezwanie prowadzącego rejestr akcjonariuszy / KDPW o wykaz akcjonariuszy (14 dni); sprawy wszczęte przed tą datą — tabela B (2026/176 art. 32) |
-| art. 25e | mienie pozostałe po wykreślonym podmiocie nabywa nieodpłatnie Skarb Państwa z chwilą wykreślenia; SP odpowiada z nabytego mienia; roszczenia wygasają po roku od nabycia |
+| art. 25e | mienie pozostałe po wykreślonym podmiocie nabywa nieodpłatnie Skarb Państwa z chwilą wykreślenia; SP odpowiada z nabytego mienia; roszczenia wygasają, jeżeli nie są dochodzone przeciwko SP w ciągu roku od nabycia (przy tytule egzekucyjnym — jeżeli w tym czasie nie złożono wniosku o egzekucję, ust. 4) |
 
 ## OZNACZENIA I DANE (art. 34–35)
 
 | Przepis | Kwalifikator |
 |---|---|
 | art. 34 | obowiązkowe dane w pismach do oznaczonych osób (firma, forma, siedziba i adres, NIP, sąd i numer KRS); grzywna do 5000 zł |
-| art. 35 | dane osób wpisywanych (PESEL albo data urodzenia; osoby prawne — nazwa i numer); pkt 3 zmieniony przez 2025/1792 („rejestr REGON”) |
+| art. 35 | dane osób wpisywanych (PESEL albo data urodzenia; osoby prawne — nazwa i numer); pkt 3 zmieniony przez 2025/1792 (adresy zgodnie z rejestrem TERYT) |
 
 ## REJESTR PRZEDSIĘBIORCÓW (rozdział 2, art. 36–48)
 
 | Przepis | Kwalifikator |
 |---|---|
 | art. 36 | katalog podmiotów (spółki handlowe, EZIG, spółdzielnie, przedsiębiorstwa państwowe, instytuty, TUW, oddziały przedsiębiorców zagranicznych i in.) |
-| art. 37–44 | działy rejestru: 1 — oznaczenie podmiotu (nazwa/firma, forma, siedziba, adres do doręczeń elektronicznych i dalsze dane wg typu; art. 38), 2 — organ reprezentacji, jego skład i sposób reprezentacji (art. 39), 3 — przedmiot działalności wg PKD (do 10 pozycji, jedna przeważająca) i dalsze dane (art. 40), 4 — zaległości podatkowe, celne i składkowe objęte egzekucją, niezapłacone w 60 dni (art. 41), 5 — kurator (art. 43), 6 — likwidacja, zarząd komisaryczny, przymusowa restrukturyzacja i inne zdarzenia z art. 44; [OD 2027-02-18: 2026/176] art. 38 — dane podmiotu prowadzącego rejestr akcjonariuszy / depozyt |
+| art. 37–44 | działy rejestru: 1 — oznaczenie podmiotu (nazwa/firma, forma, siedziba, adres do doręczeń elektronicznych i dalsze dane wg typu; art. 38), 2 — organ reprezentacji, jego skład i sposób reprezentacji (art. 39), 3 — przedmiot działalności wg PKD (do 10 pozycji, jedna przeważająca) i dalsze dane (art. 40), 4 — zaległości podatkowe, celne i składkowe objęte egzekucją, niezapłacone w 60 dni od jej wszczęcia, oraz wierzytelności z tytułu wykonawczego niezaspokojone w 30 dni od wezwania — na wniosek wierzyciela (art. 41 pkt 1–3, art. 45 ust. 3), 5 — kurator (art. 43), 6 — likwidacja, zarząd komisaryczny, przymusowa restrukturyzacja i inne zdarzenia z art. 44; [OD 2027-02-18: 2026/176] art. 38 — dane podmiotu prowadzącego rejestr akcjonariuszy / depozyt |
 | art. 42 | dane działu 4 nie są objęte domniemaniem z art. 17 ust. 1 (zwrot o MSiG skreślony przez 2025/1556) |
-| art. 45, 45a | wpisy z urzędu (upadłość, kurator, likwidacja); doręczenia postanowień |
-| art. 46 | wykreślenie danych działu 4 (należność nie istnieje, wygasła, tytuł pozbawiony wykonalności) |
+| art. 45, 45a | wpisy z urzędu (upadłość, restrukturyzacja, kurator); likwidacja z urzędu tylko, gdy likwidatora ustanowiono z urzędu (art. 45 ust. 4), inaczej na wniosek; postanowienia wymienione w art. 45a nie wymagają doręczenia i są niezaskarżalne |
+| art. 46 | wykreślenie danych działu 4 (należność nie istnieje, wygasła, tytuł pozbawiony wykonalności); automatycznie po 7 latach od wpisu (ust. 2) |
 | art. 47 | obowiązek zgłaszania danych i zmian (S.A. i S.K.A. — także adres strony internetowej) |
 | art. 47a | dobrowolne ogłoszenia w MSiG w języku UE; ust. 4 (2025/1556) — rozbieżność: treść ogłoszeń dobrowolnych nie może stanowić zarzutu wobec osób trzecich |
 
@@ -129,7 +129,7 @@ Zakres: przepisy ogólne, jawność, skutki wpisów, postępowanie rejestrowe, p
 |---|---|
 | art. 55–57 | **uchylone** — przepisy o dokonywaniu wpisów do rejestru dłużników niewypłacalnych; w rozdziale zostały art. 59–60 o wykreślaniu dawnych wpisów; obwieszczenia z KRZ trafiają do sądu rejestrowego przez art. 21c |
 | art. 58 | **uchylony** (2025/1556) |
-| art. 59 | wykreślenie z urzędu przy uchyleniu lub zmianie postanowienia; na wniosek — gdy należność nie istnieje lub wygasła; wpisy wykreślone nie podlegają ujawnieniu |
+| art. 59 | wykreślenie z urzędu przy uchyleniu lub zmianie postanowienia; z urzędu lub na wniosek — gdy należność nie istnieje lub wygasła (ust. 1a); wpisy wykreślone nie podlegają ujawnieniu |
 | art. 60 ust. 1 | automatyczne wykreślenie po 7 latach; zakaz prowadzenia działalności orzeczony przez sąd upadłościowy — po 10 latach (krótszy zakaz — na wniosek po jego upływie) |
 | art. 60a | (2025/1556, rozdział 4a) uzyskiwanie bez uprawnienia informacji z Rejestru przez usługi sieciowe — grzywna, ograniczenie wolności albo do 2 lat |
 

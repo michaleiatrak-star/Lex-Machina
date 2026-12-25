@@ -41,7 +41,9 @@ zgód korporacyjnych, spółki w organizacji lub stosunków dominacji.
 
 ### Dział IV — grupa spółek
 Art. 21¹–21¹⁶ tworzą szczególny reżim grupy spółek. Intake:
-1. czy spółka uczestniczy w grupie na podstawie wymaganej uchwały;
+1. czy spółka uczestniczy w grupie na podstawie wymaganej uchwały (3/4 głosów) i czy uczestnictwo
+   ujawniono w rejestrze — przed ujawnieniem nie stosuje się m.in. przepisów o wiążącym poleceniu
+   (art. 21¹ § 2–3 KSH);
 2. czy istnieje interes grupy;
 3. czy wydano wiążące polecenie i w jakiej formie;
 4. czy organ spółki zależnej może/musi odmówić wykonania;

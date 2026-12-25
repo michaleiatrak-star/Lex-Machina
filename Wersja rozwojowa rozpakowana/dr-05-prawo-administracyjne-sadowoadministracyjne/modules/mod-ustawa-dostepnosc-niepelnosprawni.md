@@ -1,6 +1,6 @@
 # mod-ustawa-dostepnosc-niepelnosprawni
 
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Akt:** UPEA (ustawa o postępowaniu egzekucyjnym w administracji) — t.j. Dz.U. 2026 poz. 1311 (stan 2026-08-31; zm. 2026/1003 od 2026-10-28 — art. 17).
 **Akt:** UDost (ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami) — t.j. Dz.U. 2024 poz. 1411 (zm. 2024/731 od 2025-06-28 — art. 13, 36).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
@@ -53,18 +53,23 @@ dostepnosc.md, sekcja B.
 
 INFORMACJA o braku dostępności (art. 29): każdy, bez interesu prawnego i faktycznego
 WNIOSEK O ZAPEWNIENIE DOSTĘPNOŚCI (art. 30–31) — architektonicznej lub informacyjno-komunikacyjnej;
-  dostępność CYFROWA ma odrębny tryb w ustawie z 4.04.2019 r.:
+  dostępność CYFROWA ma odrębny tryb w ustawie z 4.04.2019 r. (art. 18, t.j. Dz.U. 2023 poz. 1440: 7 dni, najdłużej 2 miesiące; skarga do tego samego podmiotu);
+  tryb architektoniczny i informacyjno-komunikacyjny:
   → Do podmiotu publicznego, przez osobę ze szczególnymi potrzebami LUB
     przedstawiciela ustawowego, po wykazaniu interesu FAKTYCZNEGO
   → Termin realizacji: 14 DNI od złożenia, najdłużej 2 MIESIĄCE od złożenia
     z powiadomieniem wnioskodawcy o nowym terminie i przyczynach
+  → Wyjątkowo: zawiadomienie o braku możliwości z uzasadnieniem + obowiązkowy dostęp ALTERNATYWNY
+    (art. 31 ust. 3–4, art. 7); od jego otrzymania biegnie 30 dni na skargę
 
 SKARGA DO PREZESA ZARZĄDU PFRON (art. 32-33 ustawy) — ⭐ OBOWIĄZKOWY
 ETAP POŚREDNI, pominięty w poprzedniej wersji tego modułu:
   → Termin: 30 dni od upływu terminu na wniosek/otrzymania odmowy
   → Postępowanie JEDNOINSTANCYJNE, decyzja nakazowa (min. 30/60 dni na
     realizację)
-  → Egzekucja: grzywna w celu przymuszenia (UPEA)
+  → Odmowa nakazu: gdy podmiot wykaże przeszkody techniczne lub prawne i zapewnił dostęp alternatywny albo
+    skarga jest bezzasadna (art. 32 ust. 6)
+  → Egzekucja nakazu: grzywna w celu przymuszenia (UPEA), organ — naczelnik urzędu skarbowego (art. 34)
 
 SKARGA DO WSA — dopiero PO decyzji Prezesa PFRON, nie zamiast niej:
   → Właściwość WYŁĄCZNA: Wojewódzki Sąd Administracyjny w WARSZAWIE
@@ -85,7 +90,7 @@ OBOWIĄZKI PODMIOTÓW PUBLICZNYCH (weryfikuj aktualne przepisy w ELI (RZĄD 1)):
 
 **Quality gate:** Podmiot publiczny? Wniosek złożony? Termin 14 dni/2 miesiące dotrzymany? Skarga do PFRON wniesiona PRZED WSA? Aktualne przepisy z ISAP?
 
-**Output:** Kwalifikacja → wniosek → (brak reakcji) → skarga do Prezesa PFRON → (brak wykonania nakazu) → skarga do WSA w Warszawie.
+**Output:** Kwalifikacja → wniosek → (brak reakcji) → skarga do Prezesa PFRON → (nakaz niewykonany) → egzekucja: grzywna w celu przymuszenia (art. 34) | (decyzja odmowna lub wadliwa) → skarga do WSA w Warszawie.
 
 **Powiązania:** `dr-04` → `mod-ustawa-rehabilitacja-PFRON` | `mod-ustawa-RPO` | `pisma-procesowe-v3` | `dr-10/mod-ustawa-edukacja-specjalna-dostepnosc` (pełne omówienie trybu + styk z edukacją specjalną)
 

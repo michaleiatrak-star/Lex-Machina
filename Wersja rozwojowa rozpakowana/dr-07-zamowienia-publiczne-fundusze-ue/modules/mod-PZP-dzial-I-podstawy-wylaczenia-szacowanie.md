@@ -1,7 +1,7 @@
 # mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie
 
 **Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
-**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -44,6 +44,8 @@ PRÓG PODSTAWOWY (zamawiający KLASYCZNI): 170 000 zł
   w życie 1.01.2026 — ✅ potwierdzone drugą weryfikacją 2026-07-18)
 PROGI UNIJNE — RÓŻNE dla różnych kategorii zamawiających:
   Zamawiający KLASYCZNI: niższy próg unijny
+  ⚠️ Zamówienia SEKTOROWE, w dziedzinach OBRONNOŚCI/BEZPIECZEŃSTWA oraz zamawiający SUBSYDIOWANI:
+    ustawę stosuje się DOPIERO od progów unijnych, nie od 170 000 zł (art. 2 ust. 1 pkt 2–4)
   Zamawiający SEKTOROWI oraz w dziedzinach OBRONNOŚCI/BEZPIECZEŃSTWA:
     WYŻSZY próg unijny (ten sam co dla siebie nawzajem — patrz
     `mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna.md`)
@@ -71,12 +73,14 @@ listę na ISAP przy konkretnej sprawie):
   (np. wynikającej z umowy międzynarodowej)
 □ Usługi PRAWNE wymienione w art. 11 ust. 1 pkt 2: zastępstwo procesowe adwokata/radcy
   prawnego/prawnika zagranicznego; doradztwo przy przygotowaniu takich postępowań lub gdy ich
-  wszczęcie jest wysoce prawdopodobne; czynności notarialne; usługi pełnomocnika lub doradcy
-  wyznaczonego przez sąd/organ; usługi związane z wykonywaniem władzy publicznej.
+  wszczęcie jest wysoce prawdopodobne; notarialne poświadczanie i uwierzytelnianie
+  dokumentów; usługi pełnomocnika lub doradcy wyznaczonego przez sąd lub trybunał albo z mocy prawa; usługi związane z wykonywaniem władzy publicznej.
   Zwykłe opinie prawne PODLEGAJĄ PZP
 □ Usługi Narodowego Banku Polskiego, usługi Banku Gospodarstwa Krajowego
   (określony zakres)
-□ Umowy z zakresu prawa pracy (art. 11 ust. 2 pkt 1), w tym zarządzanie PPK
+□ Umowy z zakresu prawa pracy (art. 11 ust. 2 pkt 1)
+□ Umowy o zarządzanie i o prowadzenie PPK — odrębne wyłączenie z art. 7 ust. 2a ustawy o PPK,
+  TYLKO gdy wartość zamówienia jest mniejsza niż progi unijne
 □ Nabycie WŁASNOŚCI NIERUCHOMOŚCI i innych praw do nieruchomości
   — ⚠️ KLUCZOWE ZASTRZEŻENIE (SN, wyrok z 16.09.2009, sygn. II CSK
   104/09): wyłączenie NIE OBEJMUJE nieruchomości, która JESZCZE NIE
@@ -91,8 +95,13 @@ listę na ISAP przy konkretnej sprawie):
   73000000-2–73120000-9, 73300000-5, 73420000-2 lub 73430000-5 I ŁĄCZNIE: (a) korzyści
   przypadają WYŁĄCZNIE zamawiającemu na potrzeby własnej działalności, (b) CAŁOŚĆ
   wynagrodzenia płaci zamawiający (wtedy ustawę stosuje się). Zakup aparatury to DOSTAWA —
-  wyłączenie jej nie obejmuje
-□ Usługi transportu pasażerskiego koleją lub metrem (określony zakres)
+  to wyłączenie jej nie obejmuje, ale poniżej progów unijnych ustawy nie stosuje się do dostaw
+  i usług służących wyłącznie pracom badawczym, eksperymentalnym, naukowym lub rozwojowym,
+  które nie służą produkcji masowej (art. 11 ust. 5 pkt 1)
+□ Transport pasażerski: PZP nie zawiera ogólnego wyłączenia dla kolei ani metra; operatora
+  publicznego transportu zbiorowego wybiera się wg art. 19 ustawy o publicznym transporcie
+  zbiorowym, a PZP nie stosuje się (poza art. 36) do bezpośredniego zawarcia umowy w przypadkach
+  z art. 22 ust. 1 tej ustawy (art. 22 ust. 9)
 ```
 
 **Zastosowanie praktyczne — checklist:**
@@ -135,8 +144,10 @@ wykonawcy, bez podatku VAT.
 
 **⭐ ZAKAZ DZIELENIA ZAMÓWIENIA (art. 29-30, częsty zarzut w praktyce):**
 zamawiający NIE MOŻE dzielić zamówienia na odrębne części/zamówienia
-CELEM UNIKNIĘCIA stosowania przepisów ustawy (np. by zejść poniżej progu
-170 000 zł lub progu unijnego). Kryteria oceny, czy doszło do
+jeżeli PROWADZI TO do niestosowania przepisów ustawy (np. zejścia poniżej
+170 000 zł lub progu unijnego), chyba że uzasadniają to obiektywne przyczyny
+(art. 29 ust. 2 — liczy się SKUTEK; zamiar uniknięcia ustawy jest przesłanką
+tylko przy zaniżaniu wartości i wyborze sposobu jej obliczania, ust. 1). Kryteria oceny, czy doszło do
 niedozwolonego podziału:
 ```
 □ Czy zamówienia dotyczą TEGO SAMEGO PRZEDMIOTU/rodzaju robót-dostaw-usług?
@@ -149,8 +160,9 @@ niedozwolonego podziału:
 ```
 **Konsekwencja stwierdzonego niedozwolonego podziału:** wartości
 zamówień SUMUJE SIĘ dla celu ustalenia właściwego progu/trybu — jeśli
-suma przekracza próg, którego zamawiający unikał, postępowanie może być
-unieważnione/zakwestionowane przez kontrolę Prezesa UZP (patrz
+suma przekracza próg, podział może zakwestionować Prezes UZP w kontroli
+(nie unieważnia postępowania: nakłada karę pieniężną albo występuje do sądu
+o unieważnienie umowy, art. 611; patrz
 `mod-PZP-dzial-XI-XII-kontrola-kary-UZP.md`) jako naruszenie mogące mieć
 wpływ na wynik.
 
@@ -159,6 +171,8 @@ zamówienia udzielanego w częściach to ŁĄCZNA wartość części. Wyjątek (
 części poniżej 80 000 euro (dostawy, usługi) albo 1 000 000 euro (roboty) można stosować
 przepisy właściwe dla jej wartości, jeżeli łączna wartość takich części nie przekracza 20%
 wartości zamówienia. Zamówienia powtarzające się i odnawialne — art. 35.
+Wartość ustala się najwcześniej 3 miesiące (dostawy, usługi) albo 6 miesięcy (roboty budowlane) przed
+wszczęciem postępowania, a przy zmianie okoliczności koryguje się ją przed wszczęciem (art. 36).
 
 ---
 
@@ -174,7 +188,7 @@ wartości zamówienia. Zamówienia powtarzające się i odnawialne — art. 35.
   spolki.md` (DR-03) przy problemach z umocowaniem pełnomocnika konsorcjum
 ```
 
-### ⭐⭐ 6.1 KONFLIKT INTERESÓW OSÓB PROWADZĄCYCH POSTĘPOWANIE (art. 56-57 PZP, dodane 2026-07-18)
+### ⭐⭐ 6.1 KONFLIKT INTERESÓW OSÓB PROWADZĄCYCH POSTĘPOWANIE (art. 56 PZP, dodane 2026-07-18)
 
 > Odpowiedź na pytanie użytkownika o pokrycie konfliktu interesów
 > (rodzina/pracownik) w KONTEKŚCIE PRZETARGÓW — dotąd nieobecne mimo że
@@ -211,7 +225,7 @@ PRZESŁANKA 2 (pkt 2) — ⭐ ASPEKT RODZINNY:
     stopnia — rodzice/dzieci/dziadkowie/wnuki)
   □ POKREWIEŃSTWA/POWINOWACTWA W LINII BOCZNEJ DO 2. STOPNIA (rodzeństwo,
     ⚠️ węższy zakres niż przy wyłączeniu SĘDZIEGO z art. 48 KPC, gdzie
-    linia boczna sięga do 4. stopnia — NIE MYL tych dwóch różnych
+    linia boczna sięga do 4. stopnia (krewni; powinowaci do 2.) — NIE MYL tych dwóch różnych
     zakresów pokrewieństwa w różnych kontekstach proceduralnych!)
   □ Więzi z tytułu PRZYSPOSOBIENIA, OPIEKI lub KURATELI
   □ WSPÓLNEGO POŻYCIA (konkubinat) z wykonawcą/jego przedstawicielem/
@@ -233,11 +247,13 @@ PRZESŁANKA ODRĘBNA, KARNA (art. 56 ust. 3) — PRAWOMOCNE SKAZANIE za przestę
 
 **Procedura (art. 56 ust. 4 i n.):**
 ```
-□ Osoby objęte art. 56 ust. 1 SKŁADAJĄ OŚWIADCZENIE dotyczące istnienia
+□ Osoby objęte art. 56 ust. 1 SKŁADAJĄ OŚWIADCZENIE (forma pisemna, pod
+  rygorem odpowiedzialności karnej za fałszywe oświadczenie) dotyczące istnienia
   albo BRAKU konfliktu interesów
-□ Termin: oświadczenie o BRAKU konfliktu — NIE PÓŹNIEJ niż przed
-  zakończeniem postępowania; oświadczenie dot. niekaralności (Przesłanka
-  4) — PRZED rozpoczęciem czynności w postępowaniu
+□ Termin: oświadczenie o ISTNIENIU konfliktu — NIEZWŁOCZNIE po powzięciu
+  wiadomości; o BRAKU konfliktu — NIE PÓŹNIEJ niż przed zakończeniem
+  postępowania; oświadczenie dot. niekaralności (przesłanka odrębna z
+  ust. 3) — PRZED rozpoczęciem czynności w postępowaniu
 □ Stwierdzenie konfliktu → WYŁĄCZENIE danej osoby z dokonywania czynności
   NIEZWŁOCZNIE po ustaleniu kręgu wykonawców i powzięciu wiadomości o
   podstawie wyłączenia
@@ -297,7 +313,7 @@ konkretnej, użytecznej treści:
   BEZPŁATNY dostęp do niego.
 □ Art. 65 — WYJĄTKI od elektronizacji: specjalistyczne narzędzia, formaty lub oprogramowanie
   niedostępne ogólnie, specjalistyczny sprzęt biurowy, modele i próbki, ochrona informacji
-  poufnych — katalog zamknięty (pkt 1–6), interpretowany wąsko.
+  poufnych, zamówienia placówek zagranicznych RP — katalog zamknięty (pkt 1–7), interpretowany wąsko.
 □ Art. 78¹ §1 KC (forma elektroniczna) — oświadczenie w postaci
   elektronicznej z kwalifikowanym podpisem elektronicznym wystarcza do
   zachowania formy elektronicznej wymaganej ustawą.
@@ -319,9 +335,11 @@ konkretnej, użytecznej treści:
   zamówienia i wskazanie OKOLICZNOŚCI uzasadniających jego zastosowanie
   (przy trybach niekonkurencyjnych — kluczowe dla kontroli legalności).
 □ Art. 74 — protokół jest JAWNY i udostępniany na wniosek; oferty z załącznikami — niezwłocznie
-  po otwarciu, nie później niż w 3 DNI; pozostałe załączniki — po wyborze oferty albo
+  po otwarciu, nie później niż w 3 DNI; wnioski o dopuszczenie — od dnia
+  poinformowania o wynikach ich oceny; pozostałe załączniki — po wyborze oferty albo
   unieważnieniu postępowania.
-□ Art. 78 — przechowywanie protokołu z załącznikami: 4 LATA od zakończenia postępowania.
+□ Art. 78 — przechowywanie protokołu z załącznikami: 4 LATA od zakończenia postępowania;
+  gdy umowa obowiązuje dłużej niż 4 lata — przez cały okres jej obowiązywania (ust. 4).
 ```
 
 ⚠️ Pozostaje do dociągnięcia przy konkretnej sprawie: pełna, szczegółowa
@@ -356,7 +374,7 @@ legalnabudowa.pl, przetargipubliczne.pl, gov.pl (opracowanie UZP).
   sądowego (art. 281 KPC) — dla porównania między reżimami proceduralnymi.
 - **`mod-KK-art228-231-korupcja-urzednicza.md`, `mod-KK-art296a-korupcja-
   sektor-prywatny.md`, `mod-KK-art270-310-falszerstwa-dokumentow.md`**
-  (DR-03) — przestępstwa z Przesłanki 4 (art. 56 ust. 3).
+  (DR-03) — przestępstwa z przesłanki odrębnej (art. 56 ust. 3).
 
 ---
 

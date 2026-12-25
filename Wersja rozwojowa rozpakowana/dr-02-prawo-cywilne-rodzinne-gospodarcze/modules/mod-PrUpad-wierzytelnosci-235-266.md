@@ -149,12 +149,12 @@ Rozpoznanie (259): s.-k. / zastępca / wyznaczony sędzia na NIEJAWNYM w 2 MIESI
 ## F. Zatwierdzenie i zmiany listy (art. 260–262)
 
 - **Art. 260:** po prawomocnym rozstrzygnięciu sprzeciwów s.-k. zmienia listę i ją **zatwierdza**; bez sprzeciwów — po upływie terminu na sprzeciw; możliwe **częściowe zatwierdzenie** w zakresie nieobjętym sprzeciwami; obwieszczenie zatwierdzenia.
-- **Art. 261:** s.-k. **z urzędu** zmienia listę, gdy umieszczono wierzytelności nieistniejące (w całości lub części) albo pominięto wierzytelności umieszczane z urzędu; obwieszczenie daty postanowienia; zażalenie; obwieszczenie prawomocności.
+- **Art. 261:** s.-k. **może z urzędu** zmienić listę, gdy umieszczono wierzytelności nieistniejące (w całości lub części) albo pominięto wierzytelności umieszczane z urzędu; obwieszczenie daty postanowienia; zażalenie; obwieszczenie prawomocności.
 - **Art. 262:** zgłoszone po terminie lub ujawnione później (niewymagające zgłoszenia) — **uzupełnienie listy**; sprostowanie stosownie do prawomocnych orzeczeń; **zmiana wysokości po ustaleniu listy** uwzględniana przy planie podziału albo głosowaniu; oczywiste omyłki — art. 350 i 353 KPC odpowiednio (s.-k. lub referendarz; skarga na referendarza nie wstrzymuje mocy; sąd jednoosobowo jako II instancja); obwieszczenie prawomocnego sprostowania (ust. 3 uchylony).
 
 ## G. Po ustaleniu listy i po zakończeniu (art. 263–266)
 
-- **Art. 263:** odmowa uznania nie zamyka drogi do dochodzenia we właściwym trybie — z uwzględnieniem art. 145 ust. 1 dopiero **po umorzeniu lub zakończeniu** upadłości.
+- **Art. 263:** odmowa uznania nie zamyka drogi do dochodzenia we właściwym trybie — z uwzględnieniem art. 145 ust. 1 dopiero **po umorzeniu lub zakończeniu** upadłości; wyjątek z art. 145 ust. 1: postępowanie wszczęte **przed ogłoszeniem** upadłości można podjąć przeciwko syndykowi już w jej toku, gdy po wyczerpaniu trybu ustawowego wierzytelności nie umieszczono na liście.
 - **Art. 264 — wyciąg z listy jako tytuł egzekucyjny:**
 ```
 Po zakończeniu / umorzeniu: wyciąg z zatwierdzonej listy (oznaczenie wierzytelności + suma

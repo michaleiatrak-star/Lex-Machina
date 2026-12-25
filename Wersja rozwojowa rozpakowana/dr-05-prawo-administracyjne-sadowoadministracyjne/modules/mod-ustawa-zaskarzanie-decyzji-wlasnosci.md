@@ -37,8 +37,9 @@ Art. 156 § 2 KPA — nie stwierdza się nieważności z przyczyn wymienionych w
 ```
 □ Kiedy została wydana i doręczona kwestionowana decyzja?
 □ Czy minęło 10 lat? (ograniczenie stwierdzenia nieważności)
-□ Czy minęło 30 lat? (całkowity zakaz nieważności — możliwe tylko odszkodowanie)
-□ Czy dotyczy nieruchomości (art. 156 §2 KPA) czy innej sprawy?
+□ Czy minęło 30 lat? (nie wszczyna się postępowania; brak też decyzji z art. 158 § 2, której wymaga
+  odszkodowanie z art. 417¹ § 2 KC)
+□ Czego dotyczy decyzja? (limity 10/30 lat obejmują każdą decyzję, nie tylko o nieruchomościach)
 □ Czy to sprawa warszawska (dekret Bieruta 1945)?
 □ Kto jest stroną: dawny właściciel / następca prawny / nabywca od gminy / inwestor?
 ```
@@ -47,23 +48,28 @@ Art. 156 § 2 KPA — nie stwierdza się nieważności z przyczyn wymienionych w
 
 ## 3. PROCEDURA
 
-### Ograniczenia nieważności decyzji dot. nieruchomości (art. 156 §2 KPA)
+### Ograniczenia nieważności decyzji (art. 156 §2 KPA)
 
 ```
 Nowelizacja KPA (Dz.U. 2021 poz. 1491 — w życie od 16.09.2021):
 
 DO 10 LAT od doręczenia decyzji:
-  → Stwierdzenie nieważności MOŻLIWE (art. 156 §1 KPA)
+  → Stwierdzenie nieważności MOŻLIWE (art. 156 §1 KPA), chyba że decyzja wywołała nieodwracalne
+    skutki prawne — wtedy tylko stwierdzenie naruszenia prawa (art. 156 § 2, art. 158 § 2)
 
 PO 10 LATACH od doręczenia decyzji:
   → NIE stwierdza się nieważności decyzji (każdej, z każdej przyczyny z art. 156 § 1; art. 156 § 2 KPA)
   → Możliwe wyłącznie: stwierdzenie wydania decyzji z naruszeniem prawa
-  → Skutek: podstawa roszczenia odszkodowawczego (art. 417¹ § 2 KC)
+  → Skutek: podstawa roszczenia odszkodowawczego (decyzja sprzed 1.09.2004 — dawny art. 160 KPA,
+    3 lata od ostateczności decyzji nadzorczej; późniejsza — art. 417¹ § 2 KC)
 
 PO 30 LATACH od doręczenia decyzji:
   → ZAKAZ wszczęcia postępowania nieważnościowego (art. 158 §3 KPA)
-  → Postępowania wszczęte po 30 latach umarza się z mocy prawa
-  → Możliwe wyłącznie: odszkodowanie z KC
+  → Z mocy prawa umorzono postępowania wszczęte po 30 latach i niezakończone ostatecznie przed
+    16.09.2021 (art. 2 ust. 2 ustawy zmieniającej); nowych się nie wszczyna
+  → Odszkodowanie z art. 417¹ § 2 KC wymaga wcześniejszego stwierdzenia niezgodności decyzji z prawem
+    „we właściwym postępowaniu”, a tą drogą już się go nie uzyska: uprzedź klienta i szukaj podstawy
+    w przepisach odrębnych
 
 ⚠️ Weryfikuj aktualne brzmienie art. 156 §2 i art. 158 §3 KPA w ELI (RZĄD 1).
 ```
@@ -73,15 +79,22 @@ PO 30 LATACH od doręczenia decyzji:
 ```
 Komisja ds. reprywatyzacji nieruchomości warszawskich:
   → Bada decyzje zwrotowe wydane na podstawie dekretu Bieruta (1945)
-  → Może uchylić decyzję zwrotową: w ciągu 5 lat od jej wydania
+  → Może decyzję reprywatyzacyjną uchylić, stwierdzić jej nieważność albo wydanie z naruszeniem prawa
+    (art. 29 ust. 1, przesłanki art. 30); działa z urzędu (art. 16 ust. 1); 10-letni limit z art. 156 § 2
+    KPA nie ma zastosowania (art. 38 ust. 1), wyjątkiem są nieodwracalne skutki prawne z art. 2 pkt 4
   → Dotyczy: nieruchomości na terenie m.st. Warszawy
 
 Dawni właściciele / następcy prawni:
-  → Po 30 latach od decyzji wywłaszczeniowej: wyłącznie odszkodowanie
-  → Odszkodowanie: art. 417¹ § 2 KC (szkoda wyrządzona decyzją — po stwierdzeniu jej
-    nieważności albo wydania z naruszeniem prawa); przedawnienie — art. 442¹ KC
-    ⛔ art. 160 KPA jest UCHYLONY (✅ [VER] RZĄD 1 2026-09-16m) — nie powołuj go jako podstawy ani terminu;
-    dla decyzji sprzed jego uchylenia — przepisy przejściowe, odczyt przy sprawie
+  → Po 30 latach od decyzji wywłaszczeniowej: brak drogi do stwierdzenia jej wadliwości (art. 158 § 3 KPA)
+  → Odszkodowanie po stwierdzeniu nieważności decyzji albo wydania jej z naruszeniem prawa — podstawa
+    zależy od daty, w której WADLIWA decyzja stała się ostateczna:
+    • decyzja ostateczna wydana PRZED 1.09.2004 (typowe wywłaszczenie, nacjonalizacja) → dawny
+      art. 160 § 1, 2, 3 i 6 KPA, choć UCHYLONY (art. 5 ustawy z 17.06.2004, Dz.U. 2004 poz. 1692;
+      uchwała pełnego składu Izby Cywilnej SN z 31.03.2011, III CZP 112/10): przy decyzji sprzed
+      17.10.1997 tylko rzeczywista szkoda, bez utraconych korzyści (pkt 2 uchwały); przy decyzji
+      z okresu 17.10.1997–31.08.2004 także utracone korzyści (wyrok TK z 23.09.2003, K 20/02); PRZEDAWNIENIE 3 LATA od dnia, w którym
+      decyzja nadzorcza stała się ostateczna (art. 160 § 6)
+    • decyzja późniejsza → art. 417¹ § 2 KC; przedawnienie — art. 442¹ KC
 ```
 
 ---
@@ -93,7 +106,7 @@ Data decyzji wywłaszczeniowej / nacjonalizacyjnej: [___]
                                                           ↓
 + 10 lat → [___] = ostatni dzień na stwierdzenie nieważności
 + 30 lat → [___] = ostatni dzień na wszczęcie postępowania nieważnościowego
-                    po tej dacie: wyłącznie odszkodowanie
+                    po tej dacie: brak prejudykatu do odszkodowania z art. 417¹ § 2 KC
 
 ⚠️ Sprawdź przepisy przejściowe ustawy z 2021 r. — weryfikuj ISAP.
 ```
@@ -102,7 +115,7 @@ Data decyzji wywłaszczeniowej / nacjonalizacyjnej: [___]
 
 ## 5. STRATEGIA, DOWODY, QUALITY GATE, OUTPUT
 
-**Strategia:** Przed wszczęciem postępowania — oblicz terminy z art. 156 §2 i art. 158 §3 KPA. Przy upływie 10 lat — wniosek o stwierdzenie naruszenia prawa + odszkodowanie z art. 417¹ § 2 KC. Dla spraw warszawskich — sprawdź czy komisja reprywatyzacyjna ma właściwość.
+**Strategia:** Przed wszczęciem postępowania — oblicz terminy z art. 156 §2 i art. 158 §3 KPA. Przy upływie 10 lat — wniosek o stwierdzenie naruszenia prawa + odszkodowanie (decyzja sprzed 1.09.2004 — dawny art. 160 KPA, pozew w 3 lata od ostateczności decyzji nadzorczej; późniejsza — art. 417¹ § 2 KC). Dla spraw warszawskich — sprawdź czy komisja reprywatyzacyjna ma właściwość.
 
 **Dowody:** Data doręczenia decyzji (potwierdzenie z akt archiwalnych) + dokumenty własności + dokumenty nacjonalizacji/wywłaszczenia + wycena nieruchomości (przy odszkodowaniu).
 
@@ -112,4 +125,4 @@ Data decyzji wywłaszczeniowej / nacjonalizacyjnej: [___]
 
 **Powiązania:** `dr-02` → `mod-KC-cywilne-zobowiazania-odpowiedzialnosc` (odszkodowanie z art. 417¹ § 2 KC) | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` | `pisma-procesowe-v3`
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251691 (KPA) | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210000795 (ustawa reprywatyzacyjna)
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001691 (KPA) | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210000795 (ustawa reprywatyzacyjna)

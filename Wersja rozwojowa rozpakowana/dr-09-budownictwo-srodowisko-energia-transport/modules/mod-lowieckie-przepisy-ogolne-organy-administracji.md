@@ -205,10 +205,10 @@ Minister środowiska, po zasięgnięciu opinii ministra rolnictwa, PROP
 listę gatunków zwierząt łownych z podziałem na: zwierzynę płową, grubą,
 drobną oraz drapieżniki.
 
-**⚠️ NIEUSTALONE w tym module:** aktualna metryka rozporządzenia
-wykonawczego do art. 5 oraz pełny, aktualny katalog gatunków na liście
-(w tym czy któryś gatunek został ostatnio dodany/usunięty z listy —
-znaczenie dla kwalifikacji odstrzału danego gatunku jako polowania albo
+**✅ Metryka rozporządzenia z art. 5:** t.j. Dz.U. 2023 poz. 2454, zm. Dz.U.
+2025 poz. 1286 — jarząbek, głowienka, czernica, słonka i łyska poza listą
+od 2.01.2026 (szczegóły: „Punkty ⚠️ NIEUSTALONE", pkt 2). Pełny katalog
+odczytaj z § 1 rozporządzenia (znaczenie dla kwalifikacji odstrzału danego gatunku jako polowania albo
 jako naruszenia ochrony gatunkowej wg ustawy o ochronie przyrody).
 Do ustalenia przy konkretnej sprawie dot. konkretnego gatunku.
 
@@ -248,12 +248,13 @@ gospodarcza w zakresie łowiectwa, poza zakresem tego modułu).
 art. 7 wyznacza kompetencję OGÓLNĄ/RESZTOWĄ. W wielu miejscach ustawa
 WYRAŹNIE przyznaje kompetencje innym organom (np. staroście — art. 10
 charty, art. 27b oświadczenie o zakazie polowania w module Rozdz. 5;
-nadleśniczemu PGL LP — art. 8a zatwierdzanie RPŁ w module Rozdz. 3;
+nadleśniczemu PGL LP — art. 8a ust. 9 zatwierdzanie RPŁ w module Rozdz. 3,
+a w obwodach wyłączonych z wydzierżawiania dyrektorowi RDLP — ust. 10;
 wojewodzie — art. 36 Rozdz. 7, PSŁ). **Przy każdej wątpliwości co do
 organu właściwego trzeba najpierw sprawdzić, czy konkretny przepis
-szczególny nie wyłącza reguły ogólnej z art. 7** — poszukiwanie kompetencji
-"od końca" (przepis szczególny → dopiero potem reguła ogólna) jest błędem
-metodologicznym częstym w pismach kwestionujących właściwość organu.
+szczególny nie wyłącza reguły ogólnej z art. 7** — poprzestanie na
+regule ogólnej z art. 7 bez sprawdzenia przepisu szczególnego jest błędem
+metodologicznym w pismach kwestionujących właściwość organu.
 
 **Zmiana brzmienia** z "wojewodowie" na "samorząd województwa" — art. 11 pkt 1
 ustawy z 29.07.2005 r. (Dz.U. 2005 nr 175 poz. 1462), od 1.01.2006 —
@@ -314,7 +315,7 @@ Sprawa dotyczy kwalifikacji czynu (polowanie legalne vs kłusownictwo)?
    obecnie gatunki istotne dla typowych sporów łowieckich (np. jenot,
    szop pracz) — pełny katalog listy krajowej poza zakresem tego modułu.
 
-## Zadanie propagacyjne (do wykonania w module kłusownictwo, Rozdz. 10)
+## Zadanie propagacyjne — ✅ WYKONANE 2026-08-18 (opis historyczny poniżej)
 
 `mod-lowiectwo-klusownictwo.md` opisuje kłusownictwo na podstawie art. 51-54
 (sankcje), ale nie odnosi się wprost do DWÓCH alternatywnych wariantów

@@ -2,7 +2,7 @@
 
 **Akt:** Konst (Konstytucja RP) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483 (zm.: 2006/1471 od 2006-11-07 — art. 55; 2009/946 od 2009-10-21 — art. 99).
 **Akt:** PPM (Prawo prywatne międzynarodowe) — t.j. Dz.U. 2023 poz. 503.
-**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — zakres: tekst nowelizacji w ELI; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — zakres: tekst nowelizacji w ELI; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -85,9 +85,9 @@ Ustal kolejno:
 | Mechanizm | Podstawa | Routing |
 |---|---|---|
 | skarga Komisji przeciw państwu członkowskiemu | art. 258 TFUE | DR-14 |
-| skarga państwa przeciw państwu | art. 259 TFUE | DR-14 |
-| kontrola legalności aktów UE | art. 263 TFUE | DR-14 / procedura TSUE |
-| bezczynność instytucji UE | art. 265 TFUE | DR-14 |
+| skarga państwa przeciw państwu (najpierw sprawa do Komisji; po 3 miesiącach bez opinii wolno skarżyć) | art. 259 TFUE | DR-14 |
+| kontrola legalności aktów UE: skarga w **2 miesiące** od publikacji lub notyfikacji, a dopiero w ich braku od powzięcia wiadomości; osoba prywatna wnosi ją do Sądu (art. 256 ust. 1), tylko na akt do niej skierowany, dotyczący jej bezpośrednio i indywidualnie albo regulacyjny, dotyczący jej bezpośrednio i bez środków wykonawczych | art. 263 TFUE | DR-14 / procedura TSUE |
+| bezczynność instytucji UE: najpierw **wezwanie do działania**; brak stanowiska przez 2 miesiące → skarga w następnych 2 miesiącach | art. 265 TFUE | DR-14 |
 | pytanie prejudycjalne | art. 267 TFUE | DR-14 + właściwy DR krajowy |
 | odpowiedzialność pozaumowna UE | art. 340 TFUE | DR-14 |
 

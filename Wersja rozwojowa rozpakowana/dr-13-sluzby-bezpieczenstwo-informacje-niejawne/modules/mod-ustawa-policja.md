@@ -4,12 +4,12 @@
 **Akt:** UABW (ustawa o ABW oraz AW) — t.j. Dz.U. 2026 poz. 937 (zm. po t.j.: 2026/1003 od 2026-10-28 — art. 7; 2026/1281 od 2026-10-31 — art. 27; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 136b, 136e).
 **Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 102b, 102e).
 **Akt:** USKW (ustawa o SKW oraz SWW) — t.j. Dz.U. 2026 poz. 157 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 31).
-**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a; przyszłe ujęte w t.j.: 2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany)).
 **Akt:** USOP (ustawa o Służbie Ochrony Państwa) — t.j. Dz.U. 2026 poz. 1761 (stan prawny na 8.11.2026; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — art. 194, 198).
 **Akt:** UOIN (ustawa o ochronie informacji niejawnych) — t.j. Dz.U. 2025 poz. 1209.
 **Akt:** UPSP (ustawa o Państwowej Straży Pożarnej) — t.j. Dz.U. 2026 poz. 1473 (przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — art. 105b ust. 2 pkt 5 lit. a, art. 105e ust. 8).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -30,7 +30,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - przepisy przejściowe,
 - właściwy organ i tryb zaskarżenia.
 
-- ⚡ **Kontrola operacyjna od 31.10.2026** — Policja: art. 19 (zmiany: art. 1 ustawy 2026/1281): sąd i prokurator mogą żądać informacji w toku i zakończyć kontrolę z urzędu, sąd uzasadnia postanowienia, materiały niszczy się w 3 miesiące; kontrola zarządzona przed 31.10.2026 → art. 11 ustawy 2026/1281. Szczegóły: `mod-ustawa-sluzby-operacyjne-retencja-danych`. ✅ [VER: ELI DU/2026/1281, RZĄD 1, 2026-11-04]
+- ⚡ **Kontrola operacyjna od 31.10.2026** — Policja: art. 19 (zmiany: art. 1 ustawy 2026/1281): sąd i prokurator mogą żądać informacji w toku i zakończyć kontrolę z urzędu, sąd uzasadnia postanowienia, materiały niedopuszczalne w procesie niszczy się w 3 miesiące od zarządzenia sądu (ust. 15j; przedłużenie o kolejne 3), a zbędne dowodowo — niezwłocznie (ust. 17); kontrola zarządzona przed 31.10.2026 → art. 11 ustawy 2026/1281. Szczegóły: `mod-ustawa-sluzby-operacyjne-retencja-danych`. ✅ [VER: ELI DU/2026/1281, RZĄD 1, 2026-11-04]
 
 ## 2. Zakres spraw
 - legitymowanie
@@ -211,9 +211,16 @@ Ustawa o środkach przymusu bezpośredniego i broni palnej:
 
 Odpowiedzialność odszkodowawcza Skarbu Państwa za działania Policji:
   → Art. 417 KC (delikt władzy publicznej)
-  → Art. 15e ustawy o Policji — odszkodowanie za bezprawne zatrzymanie
-  → Właściwy: sąd cywilny (nie WSA)
-  → Przedawnienie: 3 lata od dowiedzenia się o szkodzie (art. 4421 KC — weryfikuj)
+  → Niewątpliwie niesłuszne ZATRZYMANIE: art. 552 § 4 KPK — żądanie do SĄDU OKRĘGOWEGO miejsca zwolnienia
+    (art. 554 § 1 KPK); przedawnienie: ROK od daty zwolnienia (art. 555 KPK)
+  → Pozostałe szkody (art. 417 KC): sąd cywilny (nie WSA); przedawnienie 3 lata od dowiedzenia się o szkodzie
+    i osobie zobowiązanej, najpóźniej 10 lat od zdarzenia (art. 442(1) § 1 KC; wyjątki — § 2–4)
+
+Zażalenia (pilnuj terminu — przed skargą):
+  □ Zatrzymanie → sąd rejonowy (art. 246 KPK), 7 DNI (art. 460 w zw. z art. 467 § 1 KPK)
+  □ Kontrola osobista, przeglądanie bagażu/ładunku → sąd rejonowy miejsca czynności, 7 DNI od jej dokonania
+    (art. 15d ust. 11, art. 15e ust. 11 ustawy o Policji)
+  □ Sposób prowadzenia innych czynności, np. legitymowania → prokurator (art. 15 ust. 7 ustawy o Policji; tylko czynności z ust. 1 pkt 1–4a, 5a–7 i 10)
 
 Skargi na funkcjonariuszy Policji:
   □ Skarga do przełożonego (art. 227 KPA + przepisy wewn.)

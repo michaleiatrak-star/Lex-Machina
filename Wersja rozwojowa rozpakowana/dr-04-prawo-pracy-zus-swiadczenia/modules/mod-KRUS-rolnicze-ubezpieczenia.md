@@ -12,7 +12,7 @@ które zastąpiło 2024.90) ✅ VER: 2026-08-15 (FAZA 3E, naprawa F-28 pkt 1)
 poz. 621, zmiana Karty Nauczyciela poz. 1160) dotyczą definicji
 podmiotowych (rozszerzenie na obywateli UE/EFTA i określone kategorie
 cudzoziemców) oraz odesłań międzyustawowych — ŻADNA nie dotyka progu
-1 ha przeliczeniowego (art. 6 pkt 1), definicji wypadku przy pracy
+1 ha przeliczeniowego (art. 7 ust. 1 pkt 1, art. 16 ust. 1 pkt 1), definicji wypadku przy pracy
 rolniczej (art. 11) ani procedury odwoławczej (KPC art. 477⁸-477¹⁴)
 opisanych w tym module. Próg 1 ha przeliczeniowego potwierdzony jako
 nadal aktualny w 5+ niezależnych źródłach z 2026 r. (infor.pl, inEwi,
@@ -44,7 +44,8 @@ Ubezpieczenie społeczne rolników (emerytalno-rentowe, wypadkowe, chorobowe i m
 □ Czy rolnik podlega KRUS czy ZUS? → ustal warunki podlegania
 □ Jaki rodzaj świadczenia: emerytura rolnicza / renta rolnicza z tytułu niezdolności do pracy / zasiłek chorobowy / jednorazowe odszkodowanie za wypadek?
 □ Data doręczenia decyzji KRUS → OBLICZ TERMIN 1 MIESIĄCA na odwołanie
-□ Czy od orzeczenia lekarza rzeczoznawcy KRUS odwołano się do komisji lekarskiej (art. 46 ust. 1)?
+□ Czy od orzeczenia lekarza rzeczoznawcy KRUS odwołano się do komisji lekarskiej (art. 46 ust. 1)
+  w 14 dni od doręczenia wypisu orzeczenia (§ 15 ust. 1 rozporządzenia, Dz.U. 2005 poz. 46)?
   Bez tego sąd odrzuci odwołanie oparte tylko na zarzutach do orzeczenia (KPC art. 477⁹ § 3¹ i § 3³)
 □ Czy rolnik prowadzi jednocześnie działalność gospodarczą albo ma zlecenie? → art. 5a i 5b (sekcja 3)
 ```
@@ -82,6 +83,7 @@ Emerytalno-rentowe na wniosek (art. 16 ust. 2):
    z ubezpieczeń społecznych. Obejmuje ust. 1 oraz ust. 2 pkt 1 i 2; pkt 3 i 3a NIE
 
 Działalność gospodarcza a pozostanie w KRUS (art. 5a), warunki łączne:
+  ⛔ nie dotyczy wspólników spółek prawa handlowego ani wolnych zawodów (ust. 10): dla nich inne ubezpieczenie
   □ co najmniej 3 lata nieprzerwanego ubezpieczenia w pełnym zakresie z mocy ustawy
   □ oświadczenie do KRUS w 14 dni od rozpoczęcia działalności; dotyczy też wznowienia po zawieszeniu
     i zmiany przedmiotu działalności według PKD (ust. 2)
@@ -92,7 +94,7 @@ Działalność gospodarcza a pozostanie w KRUS (art. 5a), warunki łączne:
   □ co roku do 31 maja zaświadczenie lub oświadczenie o nieprzekroczeniu kwoty (ust. 4)
   Skutek uchybienia: ustanie ubezpieczenia (ust. 5–6); przywrócenie terminu tylko przy zdarzeniach losowych (ust. 7)
 
-Zlecenie lub rada nadzorcza (art. 5b): KRUS trwa, gdy przychód miesięczny nie przekracza minimalnego wynagrodzenia
+Zlecenie lub rada nadzorcza (art. 5b; tylko ubezpieczeni w pełnym zakresie Z MOCY USTAWY, nie na wniosek): KRUS trwa, gdy przychód miesięczny nie przekracza minimalnego wynagrodzenia
 ```
 
 ### Odwołanie od decyzji KRUS
@@ -104,7 +106,11 @@ Właściwy sąd (KPC art. 477⁸): SO w sprawach podlegania, składek, emerytur 
   SR w sprawach o zasiłek chorobowy i o odszkodowanie z tytułu wypadku przy pracy rolniczej (§ 2 pkt 1 i 3)
 Brak decyzji: odwołanie także przy niewydaniu decyzji (art. 36 ust. 3; KPC art. 477⁹ § 4 — po 2 miesiącach)
 Decyzja o podleganiu i składkach jest wykonalna mimo odwołania (art. 36 ust. 4)
-Tryb: KPC art. 477⁸–477¹⁴ — NIE tryb WSA
+Tryb: KPC art. 477⁸–477¹⁴ — NIE tryb WSA (sprawy z art. 36 ust. 1 pkt 1–9 i 12)
+WYJĄTEK — bez odwołania do sądu powszechnego (art. 36 ust. 1 pkt 10–11): ulgi i umorzenie należności (art. 41a),
+  świadczenie w drodze wyjątku (art. 55), przyznanie lub odmowa rodzicielskiego świadczenia uzupełniającego
+  → wniosek do Prezesa KRUS o ponowne rozpatrzenie, potem skarga do WSA (art. 52 ust. 1 w zw. z art. 83 ust. 4
+  ustawy o SUS; RSU — art. 5 ust. 4 ustawy t.j. Dz.U. 2025 poz. 1577)
 ```
 
 ---
@@ -118,6 +124,9 @@ z działalnością rolniczą albo w związku z nimi:
   → w drodze z mieszkania do gospodarstwa i z powrotem (pkt 2)
   → poza gospodarstwem, przy zwykłych czynnościach rolniczych, oraz w drodze do nich i z powrotem (pkt 3–4)
 
+Zgłoszenie wypadku do KRUS: bez zbędnej zwłoki, najpóźniej w 6 miesięcy (art. 45 ust. 1); zwłoka jest oceniana
+przy ustalaniu prawa do odszkodowania (ust. 3).
+
 Świadczenia z ubezpieczenia wypadkowego (art. 9): jednorazowe odszkodowanie i zasiłek chorobowy.
 Renta rolnicza i rodzinna należą do ubezpieczenia emerytalno-rentowego; przy wypadku wystarcza jakikolwiek
 okres ubezpieczenia obejmujący dzień wypadku (art. 21 ust. 4).
@@ -128,10 +137,10 @@ Jednorazowe odszkodowanie (art. 10, 13):
   → pogorszenie o co najmniej 10 punktów procentowych: dopłata za różnicę (ust. 7)
   → śmierć: małżonek lub dziecko jak za 100%, inny członek rodziny 50% tej kwoty (ust. 8–13)
   → odmowa: umyślność lub rażące niedbalstwo; nietrzeźwość lub środki odurzające, gdy ubezpieczony sam
-    znacznie przyczynił się do wypadku (art. 10 ust. 2)
+    znacznie przyczynił się do wypadku (art. 10 ust. 2 — dotyczy odszkodowania należnego UBEZPIECZONEMU, nie członkom rodziny po jego śmierci)
 
 Zasiłek chorobowy (art. 14): niezdolność do pracy nieprzerwanie co najmniej 30 dni; do 180 dni,
-  przedłużenie najwyżej o 360 dni przy rokowaniu odzyskania zdolności; 25 zł za dzień (Dz.U. 2026 poz. 469 § 2)
+  przedłużenie najwyżej o 360 dni przy rokowaniu odzyskania zdolności; nie po ustaniu ubezpieczenia (ust. 7 pkt 2); 25 zł za dzień (Dz.U. 2026 poz. 469 § 2)
 
 Rolnicza choroba zawodowa: z wykazu chorób zawodowych (art. 12); stwierdza ją powiatowy inspektor sanitarny (art. 46 ust. 5)
 ```

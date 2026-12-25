@@ -4,7 +4,7 @@
 **Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 122; 2026/846 od 2026-10-01 — art. 16b (uchylony), 80f, 133, 140; 2026/846 [OD 2026-12-26: 2026/846] — art. 137, 138, 140 § 1 zd. 1 (art. 35 pkt 2 ustawy 2026/846); przyszłe: 2026/1509 [OD 2029-07-01: 2026/1509] — art. 53 § 30c, uchylenie art. 80g; do czynów sprzed 2029-07-01 brzmienie dotychczasowe — art. 6 ustawy 2026/1509).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (obejmuje 2026/1281; zm. 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 6–8, art. 35ca–35cc (osobiste konta inwestycyjne); 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b (żądania informacji od banku w postępowaniu przygotowawczym); 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14 (opinia z art. 15a ustawy o wspieraniu nowych inwestycji); 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62 ust. 5 pkt 12 (uchylony; kontrole wszczęte przed 2029-07-01 — przepisy dotychczasowe, art. 7 noweli), art. 84 ust. 1 pkt 4; nie dotyczy przepisów powołanych w module).
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2025/1235 od 2026-07-12 — art. 306h; 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i–14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h (w module istotne: 81b § 2a, 86a–86o, 293–299k — tajemnica skarbowa); 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297–299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; z przepisów powołanych w module zmieniony tylko art. 81b — § 2a, nie § 1; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2026/846 od 2026-06-26 — art. 53 § 1 (odesłanie do art. 3 § 2 pkt 4b), art. 264 § 2; termin skargi 30 dni bez zmian; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2026/846 od 2026-06-26 — art. 53 § 1 (odesłanie do art. 3 § 2 pkt 4b), art. 264 § 2; termin skargi 30 dni bez zmian; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66; 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. 2026-12-16; poprawki: art. 63 ust. 2 — zawiadomienie pisemne, nie postanowienie; art. 77 — zgoda i zatwierdzenie prokuratora, nie sądu; art. 82 ust. 3 i art. 83 — skutki korekty; Op art. 291 § 1 i art. 81b — zastrzeżenia, nie korekta).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -61,7 +61,7 @@ Kontrola podatkowa (US) i kontrola celno-skarbowa (UCS/KAS), uprawnienia funkcjo
 | Podstawa | Op dział VI (art. 281–292a) | Ustawa o KAS |
 | Wszczęcie | Zawiadomienie (co do zasady) | Upoważnienie (bez obowiązku wcześniejszego zawiadomienia) |
 | Wynik | Protokół kontroli | Wynik kontroli celno-skarbowej |
-| Po doręczeniu | zastrzeżenia do protokołu w 14 dni (art. 291 § 1 Op); korekta deklaracji po zakończeniu kontroli dopuszczalna (art. 81b § 1 pkt 2 lit. a Op) | deklaracja lub korekta w 14 dni od doręczenia wyniku, przy zgodzie z ustaleniami w całości albo w części (art. 82 ust. 3 UKAS); złożona później, przed postanowieniem o przekształceniu — bez skutków prawnych (art. 82 ust. 3 zd. 2); korekta cofająca ustalenia kontroli — bezskuteczna (art. 83 ust. 1c) |
+| Po doręczeniu | zastrzeżenia do protokołu w 14 dni (art. 291 § 1 Op); korekta deklaracji po zakończeniu kontroli dopuszczalna (art. 81b § 1 pkt 2 lit. a Op) | deklaracja lub korekta w 14 dni od doręczenia wyniku, przy zgodzie z ustaleniami w całości albo w części (art. 82 ust. 3 UKAS); złożona później, przed postanowieniem o przekształceniu — bez skutków prawnych (art. 82 ust. 3 zd. 2); korekta cofająca ustalenia kontroli — bezskuteczna (art. 83 ust. 1c; wyjątki po zakończeniu kontroli zawiadomieniem o uwzględnieniu: orzeczenie wpływające na ustalenia, orzeczenie TK, uniknięcie podwójnego opodatkowania — ust. 1d) |
 | Skutek braku korekty | Postępowanie podatkowe (wszczęcie) | Przekształcenie kontroli w postępowanie podatkowe postanowieniem bez zażalenia (art. 83 ust. 1 i 3 UKAS), dalej decyzja naczelnika UCS (art. 83 ust. 4) |
 | Odwołanie | Do DIAS w 14 dniach | Do DIAS w 14 dniach |
 
@@ -69,7 +69,8 @@ Kontrola podatkowa (US) i kontrola celno-skarbowa (UCS/KAS), uprawnienia funkcjo
 
 ```
 Wszczęcie przez naczelnika UCS (upoważnienie)
-  ↓
+  ↓ [14 dni od doręczenia upoważnienia] DEKLARACJA / KOREKTA w zakresie kontroli (podatki —
+    art. 62 ust. 4); później, a przed końcem kontroli — bez skutków; uwzględnienie kończy kontrolę (ust. 4c)
 Czynności kontrolne (badanie JPK, dokumentów, rachunków, towarów)
   ↓ [doręczenie]
 Wynik kontroli celno-skarbowej
@@ -104,9 +105,9 @@ nieobecny, kluczowy element proceduralny)
     (art. 63 ust. 4)
   → obowiązek ZAWIADOMIENIA o przyczynach i nowym terminie JEST
     NIEZALEŻNY od tego, CZY opóźnienie WYNIKA z przyczyn LEŻĄCYCH po
-    stronie ORGANU, CZY przyczyn OBIEKTYWNYCH (NSA 5.11.2020,
-    I FSK 1087/20 [potwierdzone wtórnie: ordynacjapodatkowa.pl,
-    2026-12-23; CBOSA niedostępna])
+    stronie ORGANU, CZY przyczyn OBIEKTYWNYCH — dotyczy KAŻDEGO
+    przypadku niezakończenia w terminie (art. 63 ust. 2); NSA 5.11.2020,
+    I FSK 1087/20 tej tezy nie zawiera
 
 ⭐⭐⭐ ZAKOŃCZENIE i PRZEKSZTAŁCENIE (art. 83 ustawy o KAS):
   1) Kontrola KOŃCZY SIĘ doręczeniem WYNIKU kontroli LUB
@@ -123,9 +124,12 @@ nieobecny, kluczowy element proceduralny)
   4) TERMIN przekształcenia: art. 83 UKAS (t.j. 2026/1492) NIE
      zawiera terminu 6 miesięcy, ale termin wynika z odesłania: art. 94
      ust. 1 pkt 1 UKAS nakazuje odpowiednio stosować art. 165b Ordynacji
-     podatkowej. NSA 3.03.2022, I FSK 1264/21: przekształcenie najpóźniej
-     6 miesięcy od zakończenia kontroli celno-skarbowej [potwierdzone
-     wtórnie: rachunkowosc.com.pl, 2026-12-23; CBOSA niedostępna]
+     podatkowej. NSA 3.03.2022, I FSK 1264/21 (pkt 5.7): przekształcenie
+     najpóźniej 6 miesięcy od zakończenia kontroli celno-skarbowej, ale
+     termin NIE jest bezwzględny — po jego upływie możliwe w wypadkach
+     z art. 165b § 3 Op (ponowna korekta nieuwzględniająca nieprawidłowości;
+     informacje od organów podatkowych lub innych organów uzasadniające
+     wszczęcie) [pełny tekst: anylawyer.com, 2026-12-24]
   5) PRZEKSZTAŁCENIE NASTĘPUJE Z DNIEM doręczenia POSTANOWIENIA o
      przekształceniu — NA TO postanowienie RÓWNIEŻ NIE SŁUŻY
      zażalenie
@@ -146,7 +150,7 @@ nieobecny, kluczowy element proceduralny)
 
 ⭐ PRAWA PODATNIKA przy PRZEKROCZENIU terminu (⚠️ dotyczy głównie
   kontroli PODATKOWEJ, analogicznie ZASTOSOWANIE do celno-
-  skarbowej): PONAGLENIE do organu WYŻSZEJ instancji, NASTĘPNIE
+  skarbowej): PONAGLENIE do organu WYŻSZEJ instancji (art. 141 Op w zw. z art. 94 ust. 1 pkt 1 UKAS), NASTĘPNIE
   SKARGA na bezczynność/PRZEWLEKŁOŚĆ postępowania DO WSA
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
@@ -163,18 +167,22 @@ Prawo wstępu do pomieszczeń i obiektów kontrolowanego
 Żądanie okazania dokumentów, ksiąg i ewidencji
 Dostęp do JPK (struktur plików kontrolnych) w formacie elektronicznym
 Przesłuchanie stron, świadków, biegłych
-PRZESZUKANIE LOKALI (art. 77 UKAS):
+PRZESZUKANIE LOKALI MIESZKALNYCH (art. 77 UKAS; inne lokale, pomieszczenia
+i rzeczy — art. 64 ust. 1 pkt 6 UKAS, art. 77 zgody prokuratora tam nie wymaga):
   → po zgodzie właściwego prokuratora rejonowego (postanowienie okazuje się
     kontrolowanemu); KPK o przeszukaniu (Policja) stosuje się odpowiednio
   → w przypadkach niecierpiących zwłoki — bez uprzedniej zgody, z następczym
     zatwierdzeniem przez prokuratora rejonowego (ust. 2–3); odmowa
     zatwierdzenia → zebrane materiały nie są dowodem (ust. 5)
-BLOKADA RACHUNKU (STIR — art. 119zv–119zb Op):
+BLOKADA RACHUNKU (STIR — art. 119zv–119zzb Op):
   → żądanie Szefa KAS do 72 godzin (art. 119zv § 1 Op) — przy ryzyku
     wykorzystania rachunku do wyłudzeń skarbowych (nie tylko VAT)
   → przedłużenie postanowieniem Szefa KAS do 3 miesięcy (art. 119zw § 1),
-    m.in. przy obawie niewykonania zobowiązania > 10 000 euro
-  → Zaskarżenie do sądu administracyjnego
+    gdy zachodzi uzasadniona obawa niewykonania zobowiązania > 10 000 euro
+  → na postanowienie o przedłużeniu ZAŻALENIE (7 dni od doręczenia, art. 236 § 2 Op; rozpatrzenie
+    do 7 dni — art. 119zzb § 1–2), dopiero potem skarga do WSA (akta 7 dni, rozpatrzenie 30 dni — § 5)
+  → w trakcie blokady: wniosek o zgodę na wypłatę wynagrodzeń i alimentów (art. 119zy) oraz o zwolnienie
+    środków na podatki (art. 119zz, 119zza)
 ```
 
 ---
@@ -184,6 +192,7 @@ BLOKADA RACHUNKU (STIR — art. 119zv–119zb Op):
 ```
 ZANIM KONTROLA SIĘ ZACZNIE:
   □ Sprawdź upoważnienie — organ, zakres, okres, dane funkcjonariuszy
+  □ Oceń korektę w 14 dni od doręczenia upoważnienia (art. 62 ust. 4 UKAS)
   □ Upewnij się, że zakres kontroli jest precyzyjny
   □ Zabezpiecz własną dokumentację (kopia + data)
 
@@ -194,8 +203,10 @@ PODCZAS KONTROLI:
 
 PO WYNIKU KONTROLI:
   □ 14-dniowy termin na korektę: LICZY SIĘ od doręczenia wyniku
-  □ Ocena: korekta + czynny żal KKS vs odwołanie po decyzji?
-  □ Przy ryzyku karnym skarbowym: czynny żal ZANIM organ wszcznie postępowanie
+  □ Ocena: korekta vs odwołanie po decyzji?
+  □ Przy ryzyku karnym skarbowym: skuteczna korekta z zapłatą należności przed wszczęciem postępowania
+    przygotowawczego (art. 16a KKS); czynny żal (art. 16 KKS) po rozpoczęciu kontroli jest zwykle
+    bezskuteczny (§ 5)
 ```
 
 ---
@@ -217,18 +228,18 @@ PO WYNIKU KONTROLI:
 
 1. Upoważnienie do kontroli — sprawdź zakres: niedopuszczalne wychodzenie poza.
 2. 14-dniowy termin na korektę po wyniku — oblicz od daty doręczenia.
-3. Korekta + czynny żal może być korzystniejsza niż odwołanie przy jasnym stanie faktycznym.
-4. Przy ryzyku KKS: czynny żal przed wszczęciem postępowania przez organ.
-5. Przy blokadzie STIR — natychmiast do sądu administracyjnego.
+3. Korekta z zapłatą może być korzystniejsza niż odwołanie przy jasnym stanie faktycznym; wyłącza też karę z KKS (art. 16a KKS).
+4. Przy ryzyku KKS: czynny żal, zanim organ ścigania ma udokumentowaną wiadomość o czynie albo rozpocznie czynność służbową lub kontrolę (art. 16 § 5 KKS); później — korekta z art. 16a KKS.
+5. Przy blokadzie STIR — zażalenie na postanowienie o przedłużeniu blokady w 7 dni (art. 119zzb Op), potem skarga do WSA.
 
 ### Ryzyki
 
 | Ryzyko | Opis | Działanie zaradcze |
 |---|---|---|
 | Utrata terminu 14 dni na korektę | Automatyczne wszczęcie postępowania | Oblicz termin od doręczenia wyniku |
-| Przeniesienie ustaleń do KKS | Organ wszczyna postępowanie karno-skarbowe | Czynny żal przed wszczęciem |
-| Blokada rachunku STIR | Firma bez dostępu do środków | Zaskarżenie do sądu adm. w trybie pilnym |
-| Zbyt szeroki zakres kontroli | Organ bada okresy/podatki poza upoważnieniem | Zastrzeżenia + skarga do WSA |
+| Przeniesienie ustaleń do KKS | Organ wszczyna postępowanie karno-skarbowe | Prawnie skuteczna korekta i zapłata przed wszczęciem postępowania przygotowawczego (art. 16a KKS) |
+| Blokada rachunku STIR | Firma bez dostępu do środków | Zażalenie na postanowienie o przedłużeniu (7 dni), potem skarga do WSA |
+| Zbyt szeroki zakres kontroli | Organ bada okresy/podatki poza upoważnieniem | Uwagi do protokołów czynności, potem zarzut w odwołaniu od decyzji; odrębna skarga do WSA na czynności kontroli nie przysługuje (art. 3 § 2 pkt 4 PPSA) |
 
 ---
 

@@ -94,9 +94,10 @@ oraz wysokość i sposób wnoszenia opłaty za jego wydanie
      restrukturyzacyjnego
    → jeśli ustawa wymaga TYTUŁU KWALIFIKOWANEGO DORADCY
      RESTRUKTURYZACYJNEGO — analogiczny wymóg dla spółki
-   → syndyk będący osobą fizyczną = osoba prowadząca pozarolniczą
-     działalność w rozumieniu przepisów o ubezpieczeniach społecznych
-     i świadczeniach opieki zdrowotnej
+   → osoba fizyczna z licencją, która prowadzi pozarolniczą działalność gospodarczą, wykonuje powierzoną
+     funkcję w ramach tej działalności (art. 2 ust. 4 ustawy o licencji; art. 157 PrUp o tym nie stanowi)
+   → wyłączenia: art. 157a PrUp (m.in. wierzyciel, dłużnik, osoba bliska, były nadzorca lub zarządca
+     z wcześniejszej restrukturyzacji); nadzorca i zarządca — art. 24 PrRestr
 
 3. WARUNKI PRZYZNANIA LICENCJI (art. 3 ustawy o licencji — weryfikuj
    aktualne brzmienie, poniżej fragmenty potwierdzone ✅ VER 2026-06-15):
@@ -112,7 +113,7 @@ oraz wysokość i sposób wnoszenia opłaty za jego wydanie
    → pozytywny wynik egzaminu przed Komisją Egzaminacyjną (pkt 10)
    → brak wpisu w rejestrze dłużników niewypłacalnych KRS i braku
      ujawnienia w Krajowym Rejestrze Zadłużonych (art. 2 ust. 1 ustawy
-     o KRZ — **Dz.U. 2025 poz. 1584 t.j.** ✅ [VER] RZĄD 1 2026-09-10o, zero nowelizacji po nim; poprzedni zapis `2021 poz. 1909` — wygaśnięcie aktu)
+     o KRZ — **Dz.U. 2025 poz. 1584 t.j.** ✅ [VER] RZĄD 1 2026-09-10o, po t.j.: 2025/1792 od 2027-06-17; poprzedni zapis `2021 poz. 1909` — wygaśnięcie aktu)
 
 4. NADZÓR: Minister Sprawiedliwości nadzoruje działalność osób
    posiadających licencję (art. 20b), bez wkraczania w czynności polecone lub
@@ -125,13 +126,13 @@ oraz wysokość i sposób wnoszenia opłaty za jego wydanie
 5. ⚠️ BRAK SAMORZĄDU: w odróżnieniu od adwokata/radcy/notariusza/komornika,
    doradca restrukturyzacyjny NIE MA własnej izby/samorządu zawodowego —
    nadzór sprawuje organ państwowy (MS), nie korporacja. Nie ma
-   postępowania dyscyplinarnego: są decyzje MS → skarga do WSA (PPSA).
+   postępowania dyscyplinarnego: są decyzje MS → do wyboru wniosek o ponowne rozpatrzenie do MS w 14 dni
+   (art. 127 § 3 i art. 129 § 2 KPA) albo od razu skarga do WSA w 30 dni (art. 52 § 3 i art. 53 § 1 PPSA).
 
-6. ⚡ NOWELIZACJA 2025/1085 — KRZ/portal informacyjny: doradcy
-   restrukturyzacyjni mają obowiązek posiadania adresu do doręczeń
-   elektronicznych i jego zgłoszenia celem wpisania na listę osób
-   posiadających licencję — ✅ potwierdzone (komunikat SO Radom 2026-06).
-   Sprawdź dokładny termin i procedurę zgłoszenia w aktualnym t.j.
+6. ADRES DO DORĘCZEŃ ELEKTRONICZNYCH: obowiązek ma doradca restrukturyzacyjny wykonujący zawód
+   (art. 9 ust. 1 pkt 4 ustawy o doręczeniach elektronicznych, Dz.U. 2026 poz. 3 t.j.; nie przy zawieszeniu praw
+   z licencji, ust. 2). Adres jest objęty wpisem na listę (art. 17 ust. 2 pkt 5 ustawy o licencji), a zmianę danych
+   zgłasza się w 30 dni od jej powstania (art. 17 ust. 3). Nie wynika to z nowelizacji 2025/1085.
 ```
 
 ---
@@ -149,8 +150,8 @@ oraz wysokość i sposób wnoszenia opłaty za jego wydanie
   restrukturyzacja) — jeśli oba aspekty, rozdziel
 □ czy doradca działa jako osoba fizyczna czy w ramach spółki handlowej
   (różne wymogi — art. 157 ust. 1 vs ust. 2 Prawa upadłościowego)
-□ czy sprawa dotyczy obowiązku KRZ/adresu do doręczeń elektronicznych
-  (nowelizacja 2025/1085) — jeśli tak, web_search aktualny stan
+□ czy sprawa dotyczy adresu do doręczeń elektronicznych — jeśli tak, art. 9 ustawy
+  o doręczeniach elektronicznych i art. 17 ustawy o licencji (zasada 6)
 □ data decyzji MS / orzeczenia sądu i termin na środek
 ```
 
@@ -166,15 +167,16 @@ obowiązkom, szkoda) lub spór o wynagrodzenie
 Kwalifikacja: postępowanie administracyjne (licencja, nadzór MS) /
   odpowiedzialność cywilna (szkoda wyrządzona przy wykonywaniu czynności —
   KC + przepisy szczególne Prawa upadłościowego/restrukturyzacyjnego) /
-  zarzuty na czynności syndyka w postępowaniu (skarga do sądu
-  upadłościowego/restrukturyzacyjnego) / wynagrodzenie (ustalane przez sąd)
+  zarzuty na czynności syndyka: w upadłości konsumenckiej skarga do sądu upadłościowego w 7 dni,
+  wnoszona do syndyka (art. 491¹²ᵃ PrUp); poza nią nadzór sędziego-komisarza (art. 152, 169a, 170 PrUp)
+  / wynagrodzenie (ustalane przez sąd)
   ↓
 Właściwy organ: MS (licencja) / sąd upadłościowy-restrukturyzacyjny
   (zarzuty na czynności, odwołanie od ukonkretnych decyzji syndyka) /
   sąd cywilny (odpowiedzialność odszkodowawcza) / WSA (kontrola decyzji MS,
   jeśli administracyjna)
   ↓
-Środek: odwołanie od decyzji MS / zarzuty/zażalenie w postępowaniu
+Środek: od decyzji MS odwołanie nie służy — wniosek o ponowne rozpatrzenie albo skarga do WSA / zarzuty/zażalenie w postępowaniu
   upadłościowym-restrukturyzacyjnym / pozew cywilny / skarga WSA
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
@@ -190,11 +192,11 @@ Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUT
 □ prawidłowy organ (MS / sąd upadłościowy-restrukturyzacyjny / sąd cywilny /
   WSA)
 □ termin na środek — weryfikuj aktualny t.j. (Prawo upadłościowe 2026/913,
-  ustawa o licencji 2022/1007, Prawo restrukturyzacyjne 2026/533 — wszystkie potencjalnie zmienione przez 2025/1085)
+  ustawa o licencji 2022/1007, Prawo restrukturyzacyjne 2026/533)
 □ legitymacja: doradca restrukturyzacyjny / wierzyciel / dłużnik / MS
-□ kontrola ISAP na dzień zdarzenia i na dzień orzekania — TRZY akty
-  (licencja, Pr. upadłościowe, Pr. restrukturyzacyjne) zmieniane jedną
-  nowelizacją 2025/1085, sprawdź każdy odrębnie
+□ kontrola ISAP na dzień zdarzenia i na dzień orzekania — TRZY akty zmienione
+  nowelizacją 2025/1085 od 23.08.2025 (Pr. restrukturyzacyjne, Pr. upadłościowe, ustawa o KRZ) oraz
+  niezmieniona nią ustawa o licencji; sprawdź każdy odrębnie
 ```
 
 ---

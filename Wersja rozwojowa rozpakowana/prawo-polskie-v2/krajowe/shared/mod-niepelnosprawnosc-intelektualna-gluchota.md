@@ -5,8 +5,8 @@
 > — definicje prawne, granice, prawa procesowe, przywileje, uprawnienia.
 > Weryfikacja online: 2026-06-11 · isap.sejm.gov.pl + uodo.gov.pl + defensoriuris.pl
 >
-> ⚠️⚠️ ALERT LEGISLACYJNY 02.06.2026: Rząd PRZYJĄŁ projekt ustawy o instrumentach
-> wspieranego podejmowania decyzji — projekt skierowany do SEJMU.
+> ⚠️⚠️ ALERT LEGISLACYJNY (API Sejmu, odczyt 24.12.2026): rządowy projekt ustawy o instrumentach
+> wspieranego podejmowania decyzji (druk 2645) — ostatni etap: I czytanie 17.06.2026 i skierowanie do komisji; nieuchwalony.
 > Ubezwłasnowolnienie (KC art. 13–16) NADAL OBOWIĄZUJE do uchwalenia ustawy.
 > web_search: "likwidacja ubezwłasnowolnienia ustawa Sejm 2026 pierwsze czytanie"
 
@@ -45,7 +45,7 @@ Symbol orzeczenia: 01-U
 ┌─────────────────────────────┬──────────────┬────────────────────────────────┐
 │ STOPIEŃ NI                  │ IQ (Wechsler)│ ODPOWIEDNIK ORZECZNICZY PL     │
 ├─────────────────────────────┼──────────────┼────────────────────────────────┤
-│ Lekki (F70/DSM-5 mild)      │ 55–69        │ Stopień lekki (01-U)           │
+│ Lekki (F70/DSM-5 mild)      │ 55–69        │ brak symbolu 01-U (niżej)      │
 │ Umiarkowany (F71 moderate)  │ 35–54        │ Stopień umiarkowany/znaczny    │
 │ Znaczny (F72 severe)        │ 20–34        │ Stopień znaczny                │
 │ Głęboki (F73 profound)      │ < 20         │ Stopień znaczny + niesamodzielny│
@@ -54,6 +54,8 @@ Symbol orzeczenia: 01-U
 CHARAKTERYSTYKA FUNKCJONALNA:
 
 LEKKI (IQ 55–69):
+  → Orzeczenie: symbol 01-U dopiero od NI umiarkowanej (§ 32 ust. 1 pkt 1 rozp., Dz.U. 2026 poz. 677);
+    stopień możliwy z innej przyczyny lub przy sprzężeniach
   → Mowa komunikatywna; zdolności do prostej pracy zawodowej
   → Może zawierać umowy (zdolność do czynności prawnych zachowana!)
   → Samodzielność w czynnościach dnia codziennego
@@ -64,10 +66,13 @@ LEKKI (IQ 55–69):
 UMIARKOWANY (IQ 35–54):
   → Ograniczona mowa (krótkie zdania, gesty)
   → Wymaga nadzoru w czynnościach codziennych
-  → Zdolność do pracy: wyłącznie w warunkach chronionych (ZAZ, WTZ)
+  → Zdolność do pracy: często w warunkach chronionych (ZAZ), ale stopień umiarkowany ani znaczny
+    nie wyklucza pracy u zwykłego pracodawcy, gdy przystosuje on stanowisko lub praca jest
+    zdalna (art. 4 ust. 5 ustawy o rehabilitacji); WTZ to forma rehabilitacji, nie zatrudnienie
   → Zdolność do czynności prawnych: ograniczona lub brak
     (podstawa do ubezwłasnowolnienia)
-  → W procesie: obrona obligatoryjna (art. 79 §1 pkt 3/4 KPK)
+  → W procesie: obrona obligatoryjna, gdy zachodzi uzasadniona wątpliwość z art. 79 §1 pkt 3 lub 4
+    KPK (sam stopień NI jej nie przesądza)
   → Poziom umysłowy: ~6–9 rok życia
 
 ZNACZNY (IQ 20–34):
@@ -75,7 +80,8 @@ ZNACZNY (IQ 20–34):
   → Wymaga stałej opieki
   → Zdolność do pracy: proste czynności z intensywnym wsparciem
   → Całkowita niezdolność do samodzielnej egzystencji (prawo rentowe)
-  → W procesie: bezwzględna obrona obligatoryjna
+  → W procesie: co do zasady obrona obligatoryjna — przez uzasadnioną wątpliwość z art. 79 §1 pkt 3/4
+    KPK, a co najmniej z art. 79 §2
   → Poziom umysłowy: ~3–6 rok życia
 
 GŁĘBOKI (IQ < 20):
@@ -94,13 +100,13 @@ STAN OBECNY (do czasu nowelizacji KC — weryfikuj!):
 UBEZWŁASNOWOLNIENIE CAŁKOWITE (art. 13 KC):
   Przesłanki ŁĄCZNIE:
   → Osoba ukończyła 13 lat
-  → Wskutek choroby psychicznej, NIEDOROZWOŁU UMYSŁOWEGO lub innego
+  → Wskutek choroby psychicznej, NIEDOROZWOJU UMYSŁOWEGO lub innego
     rodzaju zaburzeń psychicznych (pijaństwo, narkomania)
   → NIE JEST W STANIE KIEROWAĆ SWOIM POSTĘPOWANIEM
 
   Skutek:
   → Brak zdolności do czynności prawnych (jak dziecko < 13 lat)
-  → Czynności prawne dokonuje OPIEKUN PRAWNY (wymaga zgody sądu opiek.)
+  → Czynności prawne dokonuje OPIEKUN PRAWNY (zezwolenie sądu opiek. — w ważniejszych sprawach, art. 156 w zw. z art. 175 KRO)
   → Testament: nieważny (art. 944 § 1 KC)
   → Prawo wyborcze: wyłączone (art. 62 ust. 2 Konstytucji)
   → Sąd okręgowy (art. 544 § 1 KPC), tryb nieprocesowy, obowiązkowe badanie przez biegłego
@@ -131,13 +137,15 @@ UBEZWŁASNOWOLNIENIE CZĘŚCIOWE (art. 16 KC):
   → Pełnomocnictwo rejestrowe: na wypadek przyszłej utraty zdolności
 
   STATUS OBECNY (06.2026): UBEZWŁASNOWOLNIENIE NADAL OBOWIĄZUJE (KC art. 13–16)
-  Projekt czeka na uchwalenie przez Sejm — nie jest jeszcze prawem.
+  Projekt (druk 2645) po I czytaniu 17.06.2026 skierowany do komisji (API Sejmu, odczyt 24.12.2026) — nie jest jeszcze prawem.
   web_search: "likwidacja ubezwłasnowolnienia ustawa Sejm 2026 pierwsze czytanie"
 
 WAŻNA REGUŁA (RPO):
   Brak rejestru osób ubezwłasnowolnionych! Fakt ubezwłasnowolnienia nie wynika
   z dowodu osobistego ani paszportu. Czynności prawne dokonane przez osobę
-  ubezwłasnowolnioną są NIEWAŻNE, ale nieważność ta musi być wykazana w sądzie.
+  ubezwłasnowolnioną CAŁKOWICIE są nieważne (art. 14 § 1 KC; wyjątek: wykonane umowy w drobnych
+  bieżących sprawach — § 2). Przy ubezwłasnowolnieniu CZĘŚCIOWYM umowa bez zgody kuratora
+  nie jest od razu nieważna — zależy od jego potwierdzenia (art. 18 § 1 KC).
 ```
 
 ---
@@ -172,7 +180,8 @@ NIEPOCZYTALNOŚĆ vs ZMNIEJSZONA POCZYTALNOŚĆ (art. 31 KK):
     czynu lub kierowania postępowaniem = brak przestępstwa → umorzenie
   Art. 31 §2 KK: znacznie ograniczona poczytalność = możliwe nadzwyczajne
     złagodzenie kary
-  Art. 31 §3 KK: wyłączenia — stan odurzenia + przewidywał wprowadzenie w stan
+  Art. 31 §3 KK: §1 i 2 nie stosuje się, gdy sprawca wprawił się w stan nietrzeźwości lub odurzenia,
+    który przewidywał albo mógł przewidzieć
 
   Dla NI: stopień lekki = zazwyczaj poczytalni; umiarkowany/znaczny = często
   art. 31 §1 lub §2 — ZAWSZE wymaga opinii biegłych psychiatrów!
@@ -226,10 +235,12 @@ ART. 31 §1 KK — NIEPOCZYTALNOŚĆ:
     → Zakaz zajmowania stanowisk, nakaz opuszczenia lokalu itp.
 
 ART. 93a §1 KK — ŚRODKI ZABEZPIECZAJĄCE:
-  Dla niepoczytalnych (art. 31 §1 KK): gdy zachodzi wysokie prawdopodobieństwo
-  ponownego popełnienia czynu zabronionego — sąd może orzec:
-  → pobyt w odpowiednim zakładzie psychiatrycznym (bezterminowo, kontrola sądu nie rzadziej niż co 6 miesięcy — art. 204 § 1 KKW)
-  → terapię, elektroniczny nadzór itp.
+  Dla niepoczytalnych (art. 31 §1 KK):
+  → pobyt w odpowiednim zakładzie psychiatrycznym — sąd ORZEKA, gdy istnieje wysokie
+    prawdopodobieństwo ponownego czynu o ZNACZNEJ społecznej szkodliwości w związku z chorobą
+    psychiczną lub upośledzeniem (art. 93g § 1 KK; bezterminowo, kontrola sądu nie rzadziej niż co 6 miesięcy — art. 204 § 1 KKW)
+  → terapię, elektroniczną kontrolę miejsca pobytu itp. — sąd MOŻE orzec, gdy to konieczne, a inne
+    środki prawne nie wystarczają (art. 93b § 1 KK)
 ```
 
 ---
@@ -273,8 +284,12 @@ USTAWA O JĘZYKU MIGOWYM art. 11 (Dz.U. 2023 poz. 20):
   → lub środków wspierających komunikowanie się
   Zgłoszenie: co najmniej 3 dni robocze przed zdarzeniem, z wyjątkiem sytuacji nagłych (art. 12 ust. 1)
   Bezpłatne: dla osoby z orzeczeniem o niepełnosprawności
-  Podmioty zobowiązane: organy adm. publ. + policja + PSP + straż gminna
-    + jednostki ratownictwa medycznego + podmioty lecznicze
+  Obowiązek zapewnienia tłumacza z art. 11: tylko organy administracji publicznej. Pozostałe podmioty
+    zobowiązane (art. 6: Policja, PSP, straż gminna, jednostki systemu, podmioty lecznicze) muszą
+    umożliwić skorzystanie z osoby przybranej i wybranego tłumacza (art. 7 i 10)
+  Sądy: nie wymienia ich ta ustawa, ale jako jednostki sektora finansów publicznych podlegają ustawie
+    z 19.07.2019 r. o zapewnianiu dostępności (Dz.U. 2024 poz. 1411; art. 3 pkt 1, art. 6 pkt 3 lit. a) —
+    `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-dostepnosc-niepelnosprawni.md`
 
 POSTĘPOWANIE KARNE — KPK art. 72 §2 (w zw. z art. 79 §1 pkt 2):
   Obrona obligatoryjna: "jest głuchy, niemy lub niewidomy"
@@ -289,8 +304,8 @@ POSTĘPOWANIE KARNE — KPK art. 72 §2 (w zw. z art. 79 §1 pkt 2):
     porozumienie się za pomocą pisma; brak tłumacza to zarzut obrazy przepisów
     postępowania (art. 438 pkt 2 KPK), nie bezwzględna przyczyna z art. 439 KPK
   → Koszt tłumacza: ponosi Skarb Państwa (nie strona)
-  → Kontakt z obrońcą przez tłumacza: obowiązek sądu, nie płatny przez
-    oskarżonego (wbrew błędnym praktykom sądów)
+  → Kontakt z obrońcą przez tłumacza: na WNIOSEK oskarżonego lub obrońcy, w związku z czynnością,
+    w której oskarżony może brać udział (art. 72 §2 zd. 2 KPK); nie płatny przez oskarżonego
 
 POSTĘPOWANIE CYWILNE — KPC art. 271 § 2:
   "Niemi i głusi składają zeznania na piśmie lub przy pomocy biegłego."
@@ -318,13 +333,15 @@ PROBLEM 2: "GŁUCHY ROZUMIE POLSKIE PISMO"
   Skutek: podpisany protokół przez Głuchego bez tłumacza = WADLIWY
 
 PROBLEM 3: WSKAZANIE TŁUMACZA przez osobę Głuchą
-  Prawo o notariacie: analogicznie jak dla niewidomego —
-  notariusz może przywołać biegłego (tłumacza PJM), gdy osoba jest głucha
+  Prawo o notariacie, art. 87 § 1 pkt 2–3 (t.j. Dz.U. 2026 poz. 614): notariusz MUSI się przekonać,
+  że treść czynności jest głuchemu dokładnie znana i zrozumiała (może przywołać biegłego),
+  a NA ŻYCZENIE tej osoby powinien przywołać wskazaną przez nią zaufaną osobę — ZGŁOŚ ŻYCZENIE
 
 PROBLEM 4: KONTAKT Z OBROŃCĄ
   Sąd I instancji bezprawnie odmówił pokrycia tłumacza przy kontakcie
   z adwokatem — Defensor Iuris: decyzja "całkowicie nieprawidłowa"
-  art. 72 §2 KPK zobowiązuje do tłumacza przy KAŻDEJ czynności
+  art. 72 §2 KPK: tłumacz przy każdej czynności z udziałem oskarżonego, a do rozmowy z obrońcą —
+  na wniosek oskarżonego lub obrońcy (ZŁÓŻ WNIOSEK)
 
 PROBLEM 5: ZUS / ORZECZNICTWO RENTOWE (luka systemowa 2025)
   Stowarzyszenie [SPÓŁKA-A] do MRiPS 2025: ZUS ocenia zdolność do pracy pomijając
@@ -346,6 +363,7 @@ Podstawa: ustawa z 7.07.2023 r. o świadczeniu wspierającym (t.j. Dz.U. 2026 po
 KTO: dorosłe osoby z niepełnosprawnościami (≥ 18 lat), zamieszkałe w Polsce,
   z decyzją WZON o poziomie potrzeby wsparcia ≥ 70 pkt.
   Dotyczy: NI (01-U), głuchota (03-L), i inne niepełnosprawności.
+  NIE przysługuje m.in. osobie umieszczonej w DPS, ZOL/ZPO, zakładzie karnym lub areszcie (art. 5 pkt 1).
 
 HARMONOGRAM DOSTĘPU (etapowe):
   2024: ≥ 87 pkt (lub ≥ 70 pkt gdy opiekun pobiera świadczenie opieki)
@@ -362,15 +380,25 @@ KWOTY od 01.03.2026 r. (renta socjalna = 1 978,49 zł; kwotę bazową sprawdź w
   Zaokrąglenie do pełnych złotych W GÓRĘ — art. 4 ust. 2 ustawy o świadczeniu wspierającym
   (t.j. Dz.U. 2026 poz. 873).
 
-Organ przyznający: ZUS (wniosek WYŁĄCZNIE elektronicznie — PUE ZUS)
+Organ przyznający: ZUS (wniosek WYŁĄCZNIE elektronicznie — eZUS, dawniej PUE)
 Organ ustalający punkty: WZON (Wojewódzki Zespół ds. Orzekania o NP)
   → wniosek do WZON: papierowy lub elektroniczny + kwestionariusz samooceny
   → decyzja WZON: do 3 miesięcy; ważna na okres orzeczenia, max 7 lat
-  → odwołanie od decyzji WZON: do sądu pracy i ubezpieczeń społecznych, NIE do WSA
+  → od decyzji WZON najpierw wniosek o PONOWNE ROZPATRZENIE do WZON w 14 dni od doręczenia (art. 6b[5] ust. 5)
+  → następnie odwołanie: do sądu pracy i ubezpieczeń społecznych, NIE do WSA
     (art. 6c ust. 8 ustawy o rehabilitacji, t.j. Dz.U. 2026 poz. 884); wnosi się do WZON
     w terminie miesiąca od doręczenia (art. 477^9 § 1 KPC)
 
 web_search: "świadczenie wspierające kwoty 2025 2026 aktualne tabela"
+```
+
+### IV.1a Asystencja osobista — ustawa z 22.10.2026 r. (Dz.U. 2026 poz. 1556, w życie 10.12.2026)
+
+```
+KTO (art. 3 ust. 3): 18–65 lat z ostateczną decyzją WZON ≥ 80 pkt; 13–18 lat na warunkach pkt 2.
+PRAWO przyznaje Zespół decyzją (art. 9); KPA, skarga do WSA wg miejsca zamieszkania osoby (art. 4).
+WNIOSKI (art. 120): ≥ 90 pkt po 12 mies. od ogłoszenia (25.11.2026), od pierwszego dnia kolejnego miesiąca;
+  ≥ 85 pkt po 17 mies.; ≥ 80 pkt od 1.09.2028; 13–18 lat od 1.05.2029. Wcześniejszy wniosek jest przedwczesny.
 ```
 
 ### IV.2 Dofinansowanie do wynagrodzenia pracodawcy (PFRON)
@@ -397,11 +425,11 @@ PODWYŻSZONA STAWKA dla "schorzeń szczególnych" (art. 26a ust. 1b):
 ```
 Podstawa: rozp. MPiPS z 25.06.2002 r. (Dz.U. 2015 poz. 926 — weryfikuj t.j.)
 
-Osoby z 03-L mogą ubiegać się o dofinansowanie ze środków PFRON usług tłumacza
+Osoby z niepełnosprawnością (nie tylko 03-L) mogą ubiegać się o dofinansowanie ze środków PFRON usług tłumacza
 PJM, SJM, SKOGN lub tłumacza-przewodnika (w tym podczas egzaminu na prawo jazdy),
 jeżeli jest to uzasadnione potrzebami wynikającymi z niepełnosprawności.
 
-Wymagane dokumenty: orzeczenie + zaświadczenie lekarskie + wpis tłumacza do rejestru
+Wymagane dokumenty: wniosek + kopia orzeczenia (§ 11 ust. 4 pkt 1 rozp.)
 Wniosek: do PCPR (Powiatowe Centrum Pomocy Rodzinie)
 ```
 
@@ -452,6 +480,8 @@ TESTAMENT (KC art. 945 §1 pkt 1):
   Nieważny gdy sporządzony w stanie wyłączającym świadome lub swobodne powzięcie
   decyzji i wyrażenie woli (np. głęboka NI w chwili sporządzenia)
   → Nie wymaga ubezwłasnowolnienia — wystarczy wykazanie stanu faktycznego
+  → TERMIN: 3 lata od dowiedzenia się o przyczynie nieważności, najpóźniej 10 lat od otwarcia
+    spadku (art. 945 § 2 KC)
 
 MAŁŻEŃSTWO (KRO art. 11 i 12):
   Nie może zawrzeć małżeństwa osoba ubezwłasnowolniona całkowicie (art. 11 § 1).

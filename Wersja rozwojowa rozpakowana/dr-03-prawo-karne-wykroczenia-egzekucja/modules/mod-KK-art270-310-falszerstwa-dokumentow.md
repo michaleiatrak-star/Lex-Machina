@@ -51,13 +51,16 @@ dokumentu jako autentycznego (niekoniecznie sam go fałszując)?
 │  autentyczny (np. żart, wzór szkoleniowy nigdy nie użyty) → BRAK
 │  przestępstwa z art. 270 (element celu jest znamieniem koniecznym —
 │  SN uchylał wyroki za pominięcie tego w opisie czynu)
+│  ⚠️ Wzór/żart o cechach dokumentu PUBLICZNEGO: wytworzenie, oferowanie, zbycie,
+│  przechowywanie w celu zbycia repliki → art. 58 ustawy o dokumentach publicznych
+│  (Dz.U. 2026 poz. 1208) — do 2 lat PW
 │
 └─ TAK → SPRAWDŹ WARIANT
    │
    ├─ Podrobienie/przerobienie DOKUMENTU ZWYKŁEGO (nie tożsamości) w celu
    │  użycia za autentyczny, LUB użycie takiego dokumentu
-   │   → ART. 270 §1 KK — grzywna, ograniczenie wolności albo pozbawienie
-   │     wolności OD 3 MIESIĘCY DO LAT 5
+   │   → ART. 270 §1 KK — pozbawienie wolności OD 3 MIESIĘCY DO LAT 5
+   │     (grzywna lub ograniczenie wolności: §2a — wypadek mniejszej wagi)
    │
    ├─ Wypełnienie BLANKIETU/WEKSLA IN BLANCO opatrzonego cudzym podpisem,
    │  NIEZGODNIE z wolą podpisanego i NA JEGO SZKODĘ (lub użycie takiego)
@@ -132,8 +135,9 @@ też warianty fakturowe 270a/271a/277a-d w mod-KKS-karny-skarbowy-i-AML.md.
 │   → ART. 274 KK — grzywna, ograniczenie wolności albo pozbawienie
 │     wolności DO LAT 2
 │
-├─ Sprawca POSŁUGUJE SIĘ dokumentem tożsamości innej osoby (lub jej
-│  prawami majątkowymi) ALBO taki dokument KRADNIE/PRZYWŁASZCZA
+├─ Sprawca POSŁUGUJE SIĘ dokumentem stwierdzającym tożsamość innej osoby
+│  albo jej prawa majątkowe (także bezprawnie wywozi/przesyła go za
+│  granicę — §2, ta sama kara) ALBO taki dokument KRADNIE/PRZYWŁASZCZA
 │   → ART. 275 §1 KK — grzywna, ograniczenie wolności albo pozbawienie
 │     wolności DO LAT 2
 │
@@ -172,6 +176,8 @@ uczestnictwo w spółce (akcja, obligacja, weksel, list zastawny)?
 │  przechowywanie/przewożenie/przesyłanie/pomoc w zbyciu lub ukryciu W TYM
 │  CELU
 │   → ART. 310 §2 KK — pozbawienie wolności OD ROKU DO LAT 10
+│   ⚠️ Sprawca sam otrzymał falsyfikat jako prawdziwy i puścił go w obieg
+│   → ART. 312 KK — grzywna / ograniczenie wolności / do roku PW
 │
 ├─ WYPADEK MNIEJSZEJ WAGI
 │   → ART. 310 §3 KK — sąd MOŻE zastosować nadzwyczajne złagodzenie kary
@@ -184,9 +190,9 @@ uczestnictwo w spółce (akcja, obligacja, weksel, list zastawny)?
 identyfikacyjnego, daty produkcji/przydatności towaru) — inny rozdział,
 inne dobro chronione (uczciwość obrotu gospodarczego, nie pieniądz).
 ⚠️ Pieniądz BEZGOTÓWKOWY (zapis na koncie) nie może być "podrobiony" w
-sensie fizycznym — przedmiotem czynu może być tu co najwyżej NOŚNIK
-(np. sfałszowana karta), co często prowadzi do kwalifikacji z innych
-przepisów (oszustwo komputerowe art. 287 KK, przestępstwa kartowe).
+sensie fizycznym — przedmiotem czynu może być tu co najwyżej NOŚNIK.
+Podrobiona lub przerobiona karta płatnicza to „inny środek płatniczy” z art. 310
+§1 KK (SN, V KK 39/03, 7.10.2003); inne czyny bez fałszu nośnika — m.in. art. 287 KK.
 ```
 
 ---
@@ -210,8 +216,10 @@ PODPIS FAKSYMILOWY (mechaniczne odwzorowanie podpisu — pieczątka, druk):
 
 KOPIA / REPRODUKCJA DOKUMENTU (skan, kserokopia, zdjęcie):
   → NIE ma mocy dokumentu urzędowego dopóki nie zostanie POŚWIADCZONA ZA
-    ZGODNOŚĆ Z ORYGINAŁEM (art. 129 §2 KPC) — przez notariusza, adwokata/
-    radcę prawnego w zakresie prowadzonej sprawy, lub organ.
+    ZGODNOŚĆ Z ORYGINAŁEM (art. 129 §2 KPC) — przez notariusza albo
+    występującego w sprawie pełnomocnika strony: adwokata, radcę
+    prawnego, rzecznika patentowego, albo radcę/referendarza Prokuratorii
+    Generalnej RP; na żądanie przeciwnika trzeba złożyć oryginał (§1).
   → NIEODPOWIEDNIO poświadczona reprodukcja to PROBLEM DOWODOWY (sąd może
     odmówić mocy dowodowej, żądać oryginału — art. 129 §4 KPC), nie
     automatycznie przestępstwo — ale jeśli ktoś świadomie przedstawia

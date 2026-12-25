@@ -1,7 +1,7 @@
 # mod-ustawa-petycje
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -38,7 +38,8 @@ Zakres: petycja do organu władzy publicznej w interesie publicznym lub własnym
 
 ```
 Wniesienie: pisemne lub elektronicznie (BIP organu / ePUAP)
-Termin rozpatrzenia: 3 miesiące od złożenia
+Termin rozpatrzenia: 3 miesiące od złożenia; gdy adresat przekazał petycję właściwemu podmiotowi
+  (ma na to 30 dni, art. 6 ust. 1) — od otrzymania jej przez ten podmiot (art. 10 ust. 2)
 Przedłużenie: okoliczności niezależne od rozpatrującego — do 3 miesięcy od upływu terminu (art. 10 ust. 3)
 Braki z art. 7 ust. 2: wezwanie w 30 dni od złożenia, uzupełnienie w 14 dni; termin biegnie od uzupełnienia
 Odpowiedź: pisemna lub elektronicznie — z uzasadnieniem sposobu rozpatrzenia
@@ -49,7 +50,8 @@ Jawność: organ publikuje petycje i odpowiedzi na BIP
 
 ```
 Gdy w ciągu MIESIĄCA od otrzymania petycji wpływają dalsze w tej samej sprawie (art. 11 ust. 1):
-→ Organ ogłasza na BIP oczekiwanie na dalsze petycje (nie dłużej niż 2 miesiące od ogłoszenia, art. 11 ust. 2)
+→ Organ MOŻE zarządzić łączne rozpatrywanie; wtedy ogłasza na swojej stronie internetowej okres oczekiwania
+  na dalsze petycje (nie dłuższy niż 2 miesiące od ogłoszenia, art. 11 ust. 2)
 → Następnie rozpatruje łącznie; termin 3 miesięcy biegnie od upływu okresu oczekiwania
 ```
 
@@ -58,7 +60,7 @@ Gdy w ciągu MIESIĄCA od otrzymania petycji wpływają dalsze w tej samej spraw
 ```
 PETYCJA: żądanie w interesie publicznym / własnym / innej osoby (za jej zgodą)
          → SPOSÓB ZAŁATWIENIA petycji nie może być przedmiotem skargi (art. 13 ust. 2)
-  → skarga do WSA na samą bezczynność: SPORNA, duże ryzyko odrzucenia (sekcja niżej)
+  → skarga do WSA na samą bezczynność: sądy ODRZUCAJĄ (sekcja niżej)
 
 SKARGA KPA (art. 221, 227): krytyka działania organu / zaniedbanie / naruszenie prawa
          → Tryb KPA; termin 1 miesiąc na rozpatrzenie
@@ -78,7 +80,8 @@ Przeciw dopuszczalności (orzecznictwo na tle działu VIII KPA i większość po
     ani obowiązkach, więc bezczynność nie mieści się w art. 3 § 2 pkt 8 PPSA
   → sądy odrzucały skargi na bezczynność w sprawach skarg i wniosków z działu VIII KPA
     (postanowienie NSA z 17.09.2001, II SAB/Wr 17/01: sąd „nie jest właściwy do rozpoznawania skarg
-    na bezczynność w zakresie skargi powszechnej”; dalej m.in. II OSK 2019/10, I OSK 318/13)
+    na bezczynność w zakresie skargi powszechnej”; dalej m.in. postanowienia NSA
+    z 14.10.2010, II OSK 2019/10, i z 12.03.2013, I OSK 318/13)
 
 Za dopuszczalnością:
   → art. 13 ust. 2 obejmuje treść odpowiedzi, a nie milczenie; bez drogi sądowej art. 63 Konstytucji
@@ -86,8 +89,9 @@ Za dopuszczalnością:
 ```
 
 ⚠️ Orzeczenia i poglądy podane za M. Bernaczykiem (Repozytorium UWr); dotyczą skarg i wniosków, sprzed
-stosowania ustawy o petycjach. Orzeczenia wydanego na tle ustawy o petycjach nie ustalono: CBOSA nie
-odpowiadała 2026-12-23. Przed skargą sprawdź CBOSA: „petycja” i „bezczynność”.
+stosowania ustawy o petycjach. Na tle ustawy o petycjach: WSA w Poznaniu, postanowienie z 23.03.2026,
+II SAB/Po 43/26 — skarga na bezczynność w rozpatrzeniu petycji ODRZUCONA (art. 58 § 1 pkt 1 PPSA), za
+postanowieniem NSA z 15.01.2025, III OSK 2878/24 (skarga na uchwałę o rozpatrzeniu petycji). Przed skargą sprawdź CBOSA: „petycja” i „bezczynność”.
 
 **Co zrobić zamiast skargi albo przed nią:** monit z powołaniem terminu 3 miesięcy (art. 10 ust. 1);
 ponaglenie z art. 37 KPA przez art. 15; skarga na działanie organu z art. 227 KPA do organu z art. 229 KPA.
@@ -96,7 +100,7 @@ ponaglenie z art. 37 KPA przez art. 15; skarga na działanie organu z art. 227 K
 
 ## 4. STRATEGIA, QUALITY GATE, OUTPUT
 
-**Strategia:** Petycja skuteczna przy kwestiach systemowych lub legislacyjnych — nie do rozstrzygnięcia indywidualnej sprawy. Przy braku odpowiedzi — monit; skarga na bezczynność (art. 3 § 2 pkt 8 PPSA) obarczona ryzykiem odrzucenia: uprzedź o nim klienta przed wniesieniem. Treści odpowiedzi nie da się zaskarżyć (art. 13 ust. 2).
+**Strategia:** Petycja skuteczna przy kwestiach systemowych lub legislacyjnych — nie do rozstrzygnięcia indywidualnej sprawy. Przy braku odpowiedzi — monit; skarga na bezczynność (art. 3 § 2 pkt 8 PPSA) jest odrzucana jako niedopuszczalna (WSA w Poznaniu, II SAB/Po 43/26): co do zasady nie wnoś jej. Treści odpowiedzi nie da się zaskarżyć (art. 13 ust. 2).
 
 **Quality gate:** Dane podmiotu wskazane (nie anonimowa)? Organ właściwy? Termin 3 miesięcy — czy minął?
 

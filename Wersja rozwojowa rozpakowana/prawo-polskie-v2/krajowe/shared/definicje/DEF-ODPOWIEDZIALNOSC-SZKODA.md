@@ -30,7 +30,8 @@ SKŁADNIKI SZKODY MAJĄTKOWEJ (art. 361 §2 KC):
      Zmniejszenie aktywów LUB zwiększenie pasywów poszkodowanego.
      → Uszkodzenie maszyny: koszt naprawy = damnum emergens
      → Koszty leczenia, pochówku, odszkodowania dla pracowników
-     → Wymagalne w chwili zdarzenia
+     → Wymagalność roszczenia o naprawienie szkody: co do zasady niezwłocznie po wezwaniu dłużnika (art. 455 KC),
+       nie z samą chwilą zdarzenia; dlatego wzywaj do zapłaty z terminem
 
   2. UTRACONE KORZYŚCI (lucrum cessans):
      Korzyści, które poszkodowany MÓGŁBY osiągnąć, gdyby szkody nie doznał.
@@ -47,10 +48,12 @@ SKŁADNIKI SZKODY MAJĄTKOWEJ (art. 361 §2 KC):
 
 SZKODA NIEMAJĄTKOWA (krzywda):
   = uszczerbek w dobrach osobistych (zdrowie, wolność, cześć, wizerunek)
-  → Naprawiana przez zadośćuczynienie (art. 445, 448 KC)
+  → Naprawiana przez zadośćuczynienie (art. 445, 448 KC; najbliżsi członkowie rodziny: śmierć — art. 446 § 4,
+    ciężkie i trwałe uszkodzenie uniemożliwiające więź rodzinną — art. 446² KC)
   → Brak arytmetycznej miary — "odpowiednia suma" oceniania ad casum
 
-ODSZKODOWANIE = pieniężne naprawienie szkody majątkowej
+ODSZKODOWANIE = naprawienie szkody majątkowej: według wyboru poszkodowanego przywrócenie stanu
+  poprzedniego albo zapłata sumy pieniężnej (art. 363 § 1 KC)
 ZADOŚĆUCZYNIENIE = pieniężne naprawienie krzywdy (niemajątkowej)
   ⚠️ Pojęcia NIE są synonimami — błąd ich mieszania = wadliwe żądanie
 
@@ -75,7 +78,8 @@ REGUŁA ADEKWATNEGO ZWIĄZKU (art. 361 §1 KC):
 ODPOWIEDZIALNOŚĆ DELIKTOWA (ex delicto):
   Podstawa: art. 415 KC — czyn niedozwolony
   Przesłanki: 1) zdarzenie (czyn/zaniechanie), 2) wina, 3) szkoda, 4) adekwatny związek
-  Przedawnienie: art. 442¹ KC — 3 lata od dowiedzenia się o szkodzie i sprawcy;
+  Przedawnienie: art. 442¹ KC — 3 lata od dnia, w którym poszkodowany dowiedział się ALBO przy
+    zachowaniu należytej staranności MÓGŁ SIĘ DOWIEDZIEĆ o szkodzie i osobie zobowiązanej;
     max 10 lat od zdarzenia (§ 1); 20 lat od popełnienia zbrodni lub występku (§ 2);
     ⛔ szkoda na osobie — nie kończy się wcześniej niż 3 lata od dowiedzenia się,
     granica 10 lat NIE obowiązuje (§ 3); małoletni — nie wcześniej niż 2 lata od
@@ -85,7 +89,12 @@ ODPOWIEDZIALNOŚĆ KONTRAKTOWA (ex contractu):
   Podstawa: art. 471 KC — niewykonanie/nienależyte wykonanie zobowiązania
   Przesłanki: 1) niewykonanie/nienależyte wyk., 2) wina dłużnika (domniemanie!),
     3) szkoda, 4) adekwatny związek
-  Przedawnienie: ogólne art. 118 KC — 6 lat (ogólny) / 3 lata (roszc. związane z DG)
+  Przedawnienie: ogólne art. 118 KC — 6 lat (ogólny) / 3 lata (świadczenia okresowe i roszc.
+    związane z DG); koniec terminu na ostatni dzień roku kalendarzowego, chyba że termin
+    jest krótszy niż 2 lata
+    ⛔ Przepis szczególny ma pierwszeństwo, m.in. 2 lata: umowa o dzieło od oddania dzieła (art. 646),
+    sprzedaż w zakresie działalności przedsiębiorstwa sprzedawcy (art. 554), wynagrodzenie i wydatki osób trudniących się
+    zawodowo czynnościami, np. zlecenie i usługi (art. 751 KC)
     ⚠️ Weryfikuj aktualny art. 118 KC w ELI (RZĄD 1)
 
 ADEKWATNY ZWIĄZEK PRZYCZYNOWY (art. 361 §1 KC):
@@ -185,7 +194,9 @@ PRZEPIS (art. 357¹ §1 KC):
      — ocena ad casum, zwykle przez porównanie wartości świadczeń przed/po
      zmianie okoliczności
 
-  4. NIEPRZEWIDYWALNOŚĆ przy zawarciu umowy — element subiektywno-obiektywny
+  4. NIEPRZEWIDYWALNOŚĆ przy zawarciu umowy — element subiektywno-obiektywny; odnosi się do
+     SKUTKÓW zmiany dla strony, nie do samego wystąpienia zmiany stosunków
+     (SN II CSK 191/14 z 19.11.2014)
 
 GRANICA — CZEGO SĄD NIE MOŻE:
   → Modyfikować postanowień wynikających z norm bezwzględnie obowiązujących

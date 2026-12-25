@@ -58,6 +58,10 @@ JAK POWAŻNY JEST USZCZERBEK?
 │   └─ → ART. 157 §1 KK — ŚREDNI USZCZERBEK
 │        Kara: 3 miesiące – 5 lat PW
 │        Tryb: z urzędu
+│        Nieumyślnie (§1 lub §2) → art. 157 §3: grzywna / ograniczenie wolności / do roku PW;
+│        osoba najbliższa — ściganie §3 na jej wniosek (§5)
+│        Skutek do 7 dni (§2 lub §3) → z oskarżenia prywatnego, chyba że pokrzywdzonym
+│        jest osoba najbliższa zamieszkująca wspólnie ze sprawcą (§4)
 │
 └─ Ciężki uszczerbek (utrata zmysłu, kalectwo, choroba nieuleczalna, zagrożenie życia)
     └─ → ART. 156 §1 KK — CIĘŻKI USZCZERBEK
@@ -133,7 +137,7 @@ START: Czy sprawca umyślnie (zamiar bezpośredni LUB ewentualny) pozbawił
     │       zastosować nadzwyczajne złagodzenie lub odstąpić od wymierzenia kary
     │
     └─ PRZYGOTOWANIE do zabójstwa (§1-3) → ART. 148 §5 KK — karalne
-        odrębnie od usiłowania (wprowadzone nowelizacją 2023)
+        odrębnie od usiłowania, od 2 do 15 lat (wprowadzone nowelizacją 2023)
 
 ⚠️ Sprawę o zabójstwo rozpoznaje SĄD OKRĘGOWY, w składzie z ławnikami przy
 zagrożeniu dożywociem (art. 28 §4 KPK) — nie ma w Polsce ławy przysięgłych.
@@ -153,8 +157,9 @@ osoby wzajemnie się atakowały bez podziału na ofiarę/napastnika?
 │  spowodowanie uszczerbku (art. 156/157) lub naruszenie nietykalności
 │  (art. 217)
 │
-├─ Narażenie na niebezpieczeństwo utraty życia LUB skutek z art. 156 §1
-│  (ciężki uszczerbek) lub art. 157 §1 (średni uszczerbek)
+├─ Narażenie człowieka na bezpośrednie niebezpieczeństwo utraty życia albo
+│  nastąpienia skutku z art. 156 §1 (ciężki uszczerbek) lub art. 157 §1
+│  (średni uszczerbek) — skutek NIE musi nastąpić, wystarcza narażenie
 │   → ART. 158 §1 KK — od 3 miesięcy do 5 lat
 │   ⚠️ Karalny jest sam UDZIAŁ w zdarzeniu — NIE trzeba dowieść, kto
 │   zadał decydujący cios; wystarczy świadomy, czynny udział, jeśli

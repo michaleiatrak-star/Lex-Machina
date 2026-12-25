@@ -6,7 +6,7 @@ Zidentyfikować wszystkie terminy mające wpływ na sprawę, ocenić ich status,
 wygenerować alerty krytyczne i kalendarz operacyjny.
 
 **Reguła bezwzględna:** terminy zawite i przedawnienia są weryfikowane
-przez `shared/HYBRID-VALIDATION` oraz moduł `shared/terminy` przed podaniem
+przez `shared/HYBRID-VALIDATION` oraz moduł `JUR:terminy-procesowe` przed podaniem
 użytkownikowi. Przy każdym terminie wskaż podstawę prawną i zweryfikuj
 ją w ISAP. Nie podawaj terminów z pamięci jako pewnych — zawsze wskaż
 potrzebę weryfikacji gdy zachodzi ryzyko nowelizacji.
@@ -20,8 +20,9 @@ potrzebę weryfikacji gdy zachodzi ryzyko nowelizacji.
 | Typ | Definicja | Skutek przekroczenia |
 |-----|-----------|---------------------|
 | **Zawity** | Termin prawa materialnego lub procesowego, po upływie którego uprawnienie wygasa | Wygaśnięcie roszczenia / uprawnienia |
-| **Przedawnienie** | Termin po upływie którego zobowiązany może uchylić się od zaspokojenia roszczenia | Możliwość podniesienia zarzutu |
-| **Procesowy instrukcyjny** | Termin wyznaczony przez sąd lub przepis; przekroczenie powoduje skutki przewidziane przepisem | Prekluzja / spóźnienie / oddalenie |
+| **Przedawnienie** | Termin po upływie którego zobowiązany może uchylić się od zaspokojenia roszczenia | Możliwość podniesienia zarzutu; wobec konsumenta roszczenia nie można dochodzić, sąd uwzględnia to bez zarzutu (art. 117 § 2¹ KC; wyjątek: art. 117¹ KC) |
+| **Procesowy (dla strony)** | Termin ustawowy albo wyznaczony przez sąd lub przewodniczącego; skutek określa przepis | Bezskuteczność czynności / odrzucenie / pominięcie twierdzeń i dowodów; możliwy wniosek o przywrócenie terminu, gdy przepisy go przewidują |
+| **Instrukcyjny (dla organu)** | Termin, w którym sąd albo organ ma podjąć czynność | Czynność po terminie jest co do zasady ważna; zwłoka → skarga na przewlekłość albo ponaglenie |
 | **Urzędowy** | Termin wyznaczony przez organ administracji | Decyzja / bezskuteczność / milczące załatwienie |
 | **Umowny** | Termin wynikający z umowy lub ugody | Skutki kontraktowe |
 
@@ -61,7 +62,7 @@ TERMINY PROCESOWE — do weryfikacji w aktualnym KPC (ISAP):
 Sprzeciw od nakazu zapłaty (postępowanie upominawcze):
   ⛔ art. 503 KPC UCHYLONY. Dopuszczalność: art. 505 § 1 KPC.
   Termin: art. 480[2] § 2 pkt 1 KPC — 2 tygodnie (doręczenie w kraju);
-          pkt 2 — miesiąc (doręczenie poza krajem na terytorium UE)
+          pkt 2 — miesiąc (doręczenie poza krajem na terytorium UE); pkt 4 — 3 miesiące (poza UE)
   [ALERT: brak sprzeciwu = prawomocność nakazu]
 
 Zarzuty od nakazu zapłaty (postępowanie nakazowe):
@@ -87,18 +88,21 @@ Wniosek o uzasadnienie wyroku:
   [ALERT: warunek konieczny do wniesienia apelacji]
 
 Zażalenie:
-  art. 394 § 2 KPC — 1 tydzień od doręczenia postanowienia
-  Uwaga: weryfikuj art. 394 i 394¹ — zakres zażalenia był wielokrotnie nowelizowany
+  art. 394 § 2 KPC — 1 tydzień od doręczenia postanowienia Z UZASADNIENIEM; gdy sąd odstąpił
+  od uzasadnienia — od ogłoszenia, a jeżeli podlegało doręczeniu, od doręczenia
+  [ALERT: najpierw wniosek o uzasadnienie — tydzień od ogłoszenia (art. 357 § 1 KPC) albo od
+   doręczenia postanowienia z posiedzenia niejawnego (§ 2¹), chyba że uzasadnienie doręczono z urzędu]
+  Uwaga: weryfikuj art. 394, 394¹ᵃ i 394² — zakres zażalenia był wielokrotnie nowelizowany
 
 Skarga kasacyjna:
   art. 398⁵ § 1 KPC — 2 miesiące od doręczenia wyroku z uzasadnieniem
-  Uwaga: przez adwokata / radcę prawnego / rzecznika patentowego / PG / RPO
+  Uwaga: przez adwokata / radcę prawnego, a w sprawach własności intelektualnej także rzecznika patentowego (art. 87¹ § 1 KPC); PG, RPO i RPD — 6 miesięcy od uprawomocnienia się orzeczenia (art. 398⁵ § 2)
 
 Skarga o wznowienie postępowania:
-  art. 407–408 KPC — 3 miesiące od dowiedzenia się o podstawie; 10 lat od uprawomocnienia (wyjątek: pozbawienie możności działania lub brak należytej reprezentacji)
+  art. 407–408 KPC — 3 miesiące od dowiedzenia się o podstawie; po orzeczeniu TK (art. 401¹) — 3 miesiące od wejścia w życie tego orzeczenia (art. 407 § 2); 10 lat od uprawomocnienia (wyjątek: pozbawienie możności działania lub brak należytej reprezentacji)
 
 Skarga na czynności komornika:
-  art. 767 § 4 KPC — 1 tydzień od dokonania czynności lub dowiedzenia się o niej
+  art. 767 § 4 KPC — 1 tydzień od dokonania czynności, gdy skarżący był obecny lub zawiadomiony o jej terminie; w innych wypadkach od zawiadomienia o dokonaniu, a w braku zawiadomienia od powzięcia wiadomości; wnosi się do komornika (§ 5)
 
 Wniosek o zabezpieczenie roszczenia:
   art. 730–730¹ KPC — przed lub w toku postępowania
@@ -117,7 +121,7 @@ Odwołanie od wypowiedzenia umowy o pracę:
   [ALERT: termin zawity]
 
 Odwołanie od rozwiązania umowy bez wypowiedzenia:
-  art. 264 § 2 KP — 21 dni od doręczenia pisma o rozwiązaniu
+  art. 264 § 2 KP — 21 dni od doręczenia pisma o rozwiązaniu bez wypowiedzenia lub od dnia wygaśnięcia umowy
   [ALERT: termin zawity]
 
 Żądanie nawiązania stosunku pracy (przy odmowie zatrudnienia):
@@ -136,18 +140,18 @@ Przywrócenie terminu (sprawy pracownicze):
 ```text
 TERMINY KARNE — do weryfikacji w aktualnym KPK (ISAP):
 
-Zawiadomienie o przestępstwie ściganym z oskarżenia prywatnego:
+Prywatny akt oskarżenia do sądu (nie zawiadomienie; można też złożyć skargę na Policji, która przesyła ją sądowi — art. 488 § 1 KPK):
   art. 101 § 2 KK — przedawnienie karalności: 1 rok od dowiedzenia się o sprawcy, nie później niż 3 lata od popełnienia czynu
   (dla czynów z art. 216, 217 KK i inne — weryfikacja szczegółowych przepisów)
 
 Subsydiarny akt oskarżenia:
-  art. 55 KPK — 1 miesiąc od doręczenia zawiadomienia o postanowieniu prokuratora nadrzędnego o utrzymaniu w mocy zaskarżonego postanowienia
+  art. 55 § 1 i art. 330 § 2 KPK — dopiero po co najmniej dwukrotnym zaskarżeniu; sporządza adwokat lub radca prawny (art. 55 § 2); 1 miesiąc od doręczenia zawiadomienia o postanowieniu prokuratora nadrzędnego o utrzymaniu w mocy zaskarżonego postanowienia
 
 Apelacja od wyroku:
   art. 445 KPK — 14 dni od doręczenia wyroku z uzasadnieniem
 
 Wniosek o uzasadnienie wyroku:
-  art. 422 KPK — 7 dni od ogłoszenia wyroku
+  art. 422 KPK — 7 dni od ogłoszenia wyroku; oskarżony pozbawiony wolności, bez obrońcy, niedoprowadzony mimo wniosku — od doręczenia wyroku (§ 2a)
   [ALERT: warunek do apelacji]
 
 Zażalenie:
@@ -155,6 +159,7 @@ Zażalenie:
 
 Kasacja:
   art. 524 § 1 KPK — 30 dni od doręczenia orzeczenia z uzasadnieniem
+  [ALERT: najpierw wniosek o doręczenie orzeczenia z uzasadnieniem — 7 dni zawitych od ogłoszenia, a gdy ustawa przewiduje doręczenie, od doręczenia]
 
 Przedawnienie karalności — typy:
   art. 101 § 1 KK — zależy od zagrożenia ustawowego; weryfikacja w ELI (RZĄD 1)
@@ -166,10 +171,10 @@ Przedawnienie karalności — typy:
 TERMINY ADMINISTRACYJNE — do weryfikacji w aktualnym KPA (ISAP):
 
 Odwołanie od decyzji administracyjnej:
-  art. 129 KPA — 14 dni od doręczenia decyzji
+  art. 129 § 2 KPA — 14 dni od doręczenia decyzji, a przy ogłoszeniu ustnym od ogłoszenia; przepisy szczególne mogą przewidywać inny termin (§ 3)
   [ALERT: termin zawity]
 
-Wniosek o ponowne rozpatrzenie sprawy (organy I inst. = II inst.):
+Wniosek o ponowne rozpatrzenie sprawy (decyzja ministra lub SKO w I instancji; skargę do WSA można co do zasady wnieść także bez niego — art. 52 § 3 PPSA):
   art. 127 § 3 KPA — 14 dni od doręczenia decyzji
 
 Skarga do WSA:
@@ -180,7 +185,10 @@ Skarga do WSA:
      terminów ustawa nie przewiduje
 
 Skarga kasacyjna do NSA:
-  art. 177 PPSA — 30 dni od doręczenia wyroku WSA z uzasadnieniem
+  art. 177 PPSA — 30 dni od doręczenia wyroku WSA z uzasadnieniem; sporządza adwokat lub radca prawny (art. 175 § 1 PPSA);
+  także doradca podatkowy (obowiązki podatkowe, celne i opłaty z Ordynacji podatkowej oraz ich egzekucja administracyjna) i rzecznik patentowy (własność przemysłowa) — § 3;
+  wyjątki od przymusu — § 2–2a
+  [ALERT: gdy skargę oddalono — najpierw wniosek o uzasadnienie w 7 dni od ogłoszenia wyroku albo doręczenia odpisu sentencji (art. 141 § 2 PPSA)]
 
 Ponaglenie (bezczynność / przewlekłość):
   art. 37 KPA — brak ustawowego terminu; złóż niezwłocznie po przekroczeniu
@@ -244,7 +252,7 @@ Termin:
 Kiedy upłynął:
 Powód uchybienia (wersja strony):
 Czy uchybienie niezawinione: tak / nie / wymaga analizy
-Podstawa do przywrócenia (art. 168 KPC / art. 265 KP / art. 126 KPK / art. 58 KPA):
+Podstawa do przywrócenia (art. 168 KPC / art. 265 KP / art. 126 KPK / art. 58 KPA / art. 86–87 PPSA):
   Warunki formalne wniosku:
   Termin na złożenie wniosku o przywrócenie:
   Szansa na uwzględnienie: wysoka / średnia / niska

@@ -22,6 +22,8 @@ Kryteria wyznaczenia (art. 3):
   w ostatnim roku, ta sama usluga w >= 3 panstwach (ust. 2 lit. a) - domniemanie wzruszalne (ust. 5)
   - >= 45 mln uzytkownikow koncowych miesiecznie + >= 10 000 uzytkownikow biznesowych rocznie w UE
   - Progi uzytkownikow osiagniete w kazdym z 3 ostatnich lat obrotowych
+  - Wszystkie progi spelnione: powiadomienie Komisji w 2 miesiace (ust. 3); brak - kara do 1% obrotu (art. 30 ust. 3)
+  - Komisja moze wskazac straznika takze ponizej progow (ust. 8)
 
 Wyznaczeni przez KE (stan 10.2026, zrodla wtorne - 7 podmiotow): Alphabet (Google/Android), Apple, Meta, Microsoft,
   Amazon, ByteDance (TikTok), Booking (od 13.05.2024); Samsung NIE jest straznikiem dostepu - AKTUALIZUJ:
@@ -31,9 +33,10 @@ Wyznaczeni przez KE (stan 10.2026, zrodla wtorne - 7 podmiotow): Alphabet (Googl
 ## Obowiazki gatekeeperow (art. 5-7)
 ```
 Zakazane:
-  - Samofaworyzowanie wlasnych uslug
+  - Samofaworyzowanie wlasnych uslug i produktow w plasowaniu, indeksowaniu i crawlingu (art. 6 ust. 5)
   - Laczenie danych bez zgody z roznych platform
-  - Wymuszanie wylacznosci deweloperow
+  - Zakaz innych cen lub warunkow poza platforma (art. 5 ust. 3) i przymus korzystania z uslugi
+    identyfikacyjnej, silnika przegladarki lub uslugi platniczej straznika (art. 5 ust. 7)
   - Blokowanie deinstalocji preinstalowanych aplikacji
 
 Wymagane:
@@ -46,7 +49,8 @@ Wymagane:
 ## Sankcje
 ```
 Za naruszenie: Do 10% globalnego obrotu
-Powtarzajace sie: Do 20% globalnego obrotu
+Powtarzajace sie: Do 20% globalnego obrotu - taki sam lub podobny sposob naruszenia przy tej samej
+                  podstawowej usludze platformowej, co w decyzji z ostatnich 8 lat (art. 30 ust. 2)
 Zakaz przejec:    systematyczne naruszenia (co najmniej 3 decyzje w 8 lat, art. 18 ust. 3) - na
                   OGRANICZONY okres, bez liczby lat w przepisie (art. 18 ust. 2)
 ```

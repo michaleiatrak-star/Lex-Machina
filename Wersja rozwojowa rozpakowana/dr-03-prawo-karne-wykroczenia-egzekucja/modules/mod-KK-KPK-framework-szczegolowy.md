@@ -1,7 +1,7 @@
 # Prawo Karne — Szczegółowy Framework
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (zm. po t.j.: 2026/1592 [OD 2027-06-03: 2026/1592] — art. 43la § 1 pkt 1, § 6; wnioski złożone i nierozpoznane przed tą datą — przepisy dotychczasowe, art. 2 ustawy 2026/1592).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
@@ -10,14 +10,16 @@
 ## PRAWA ZATRZYMANEGO — ABSOLUTNY PRIORYTET
 ```
 OD CHWILI ZATRZYMANIA — ŻĄDAJ NATYCHMIAST:
-  □ Prawo do kontaktu z adwokatem (art. 245 §1 KPK) — ZANIM zeznasz
+  □ Prawo do kontaktu z adwokatem lub radcą prawnym (art. 245 §1 KPK) — ZANIM zeznasz
   □ Prawo do informacji o przyczynie zatrzymania (art. 244 §2 KPK)
     [OD 2027-03-01: 2026/1657] pouczenie z § 2 obejmie też prawo i termin dochodzenia
     odszkodowania i zadośćuczynienia za niewątpliwie niesłuszne zatrzymanie (do 2027-02-28 — bez tego elementu)
   □ Prawo do milczenia (art. 175 §1 KPK) — na każde pytanie
-  □ Prawo do powiadomienia osoby bliskiej lub pracodawcy (art. 245 §2 KPK)
+  □ Prawo do powiadomienia osoby bliskiej lub pracodawcy (art. 245 §3 w zw. z art. 261 KPK) — na żądanie
   □ Prawo do tłumacza (art. 72 KPK) — gdy nie władasz językiem polskim
   □ Prawo do lekarza (gdy stan zdrowia wymaga)
+  □ Zażalenie do sądu na zatrzymanie: zasadność, legalność, prawidłowość (art. 246 §1 KPK)
+    termin 7 dni (art. 460 KPK); sąd rejonowy miejsca zatrzymania lub prowadzenia postępowania (art. 246 §2)
 
 CZEGO NIE ROBIĆ:
   → NIE składaj wyjaśnień bez adwokata — nawet „niewinne" słowa szkodzą
@@ -45,21 +47,25 @@ POSTĘPOWANIE PRZYGOTOWAWCZE:
       ↓
 POSTĘPOWANIE SĄDOWE:
   Rozprawa główna
-      ↓ [14 dni od wyroku] APELACJA → Sąd Okręgowy / Apelacyjny
-      ↓ [30 dni od SA] KASACJA do SN (przymus adwokacki)
+      ↓ [ZAWITE 7 dni od ogłoszenia wyroku] wniosek o uzasadnienie i jego doręczenie (art. 422 §1 KPK)
+      ↓ [14 dni od doręczenia wyroku Z UZASADNIENIEM] APELACJA → Sąd Okręgowy / Apelacyjny (art. 445 §1)
+      ↓ [ZAWITE 7 dni od ogłoszenia] wniosek o doręczenie wyroku sądu odwoławczego z uzasadnieniem
+      ↓ [30 dni od tego doręczenia] KASACJA do SN (art. 524 §1; adwokat lub radca prawny, art. 526 §2);
+        na korzyść co do zasady tylko przy karze PW bez zawieszenia (art. 523 §2)
 ```
 
 ## TRYBY ŚCIGANIA
 | Tryb | Przykłady | Jak wszcząć |
 |---|---|---|
-| Z urzędu | Zabójstwo, rozbój, przemoc domowa | Policja/Prokuratura działa sama |
-| Na wniosek | Stalking, gwałt, zniszczenie mienia | Wniosek pokrzywdzonego |
+| Z urzędu | Zabójstwo, rozbój, zgwałcenie, znęcanie się | Policja/Prokuratura działa sama |
+| Na wniosek | Stalking, groźba karalna, zniszczenie mienia | Wniosek pokrzywdzonego |
 | Prywatnoskargowy | Zniesławienie, naruszenie NTN | Prywatny akt oskarżenia |
 
 ## WARUNKOWE UMORZENIE (art. 66–68 KK) — STRATEGIA OBRONY
 ```
 WARUNKI ŁĄCZNIE (wszystkie muszą być spełnione):
-  □ Wina i społeczna szkodliwość czynu nieznaczne
+  □ Wina i społeczna szkodliwość czynu nie są znaczne
+  □ Okoliczności popełnienia czynu nie budzą wątpliwości
   □ Sprawca niekarany za przestępstwo umyślne
   □ Postawa, właściwości i warunki osobiste sprawcy rokują przestrzeganie prawa
   □ Zagrożenie do 5 lat pozbawienia wolności
@@ -79,9 +85,10 @@ STRATEGIA:
 KIEDY: Na każdym etapie postępowania (prokuratura + sąd)
 KTO: Mediator wpisany na listę Prezesa SO
 SKUTKI:
-  → Porozumienie z pokrzywdzonym → podstawa warunkowego umorzenia
+  → Ugoda z pokrzywdzonym → argument za warunkowym umorzeniem (przesłanki z art. 66 KK nadal wymagane)
   → Naprawienie szkody → nadzwyczajne złagodzenie kary
-  → Możliwe umorzenie postępowania (za zgodą prokuratora)
+  → Umorzenia z powodu samej ugody lub naprawienia szkody KK nie przewiduje (art. 59a uchylony);
+    przy czynach wnioskowych możliwe cofnięcie wniosku (art. 12 §3 KPK)
 WNIOSEK: pisemny do prokuratora / sądu — złóż jak najwcześniej
 ```
 
@@ -93,7 +100,9 @@ Występek zagroż. > 5 lat PW:      15 lat                 ⚠️ (dodany próg)
 Występek zagroż. > 3 lat PW:      10 lat
 Pozostałe występki:                 5 lat
 Prywatnoskargowe (§2):             1 rok od wiedzy / max 3 lata od czynu
-Wykroczenia:                        1 rok (2 lata gdy wszczęto)
+Na szkodę małoletniego (§4):        czyny wymienione w §4 (m.in. rozdział XXV KK) — nie wcześniej niż
+                                    z ukończeniem przez pokrzywdzonego 40. roku życia
+Wykroczenia:                        1 rok; gdy w tym czasie wszczęto — jeszcze 2 lata od końca tego roku (art. 45 §1 KW)
 
 Przedłużenie po wszczęciu (art. 102 KK): +10 lat dla przestępstw z §1 / +5 lat dla pozostałych
 ```
@@ -141,10 +150,12 @@ zakazu prowadzenia pojazdów mechanicznych orzeczonego w związku ze skazaniem z
 ### STRATEGIA OBRONY art. 178a
 ```
 □ Weryfikuj stężenie alkoholu — błąd pomiaru (urządzenie, kalibracja, choroba)
-□ Sprawdź czy to droga publiczna / strefa ruchu / teren zabudowany
+□ Sprawdź, czy prowadzono pojazd MECHANICZNY w ruchu lądowym, wodnym lub powietrznym (droga publiczna
+  ani strefa ruchu nie są znamieniem art. 178a §1 — inaczej niż w art. 87 KW)
 □ Warunkowe umorzenie: MOŻLIWE przy §1, niekaralność, niska szkodliwość
-  → wymaga: wina i szkodliwość nieznaczne + zagrożenie ≤ 5 lat ✓ + brak skazania za umyślne
-□ Blokada alkoholowa (art. 182a KKW) — wniosek po ½ zakazu prowadzenia
+  → wymaga: wina i szkodliwość nie są znaczne + zagrożenie ≤ 5 lat ✓ + brak skazania za umyślne
+□ Blokada alkoholowa (art. 182a KKW) — wniosek po ½ zakazu prowadzenia; przy zakazie z art. 42 §3 lub 4 KK
+  (dożywotni) dopiero po 10 latach
 □ Przepadek pojazdu: skarżyć wartość, żądać wyceny rynkowej
 ```
 
@@ -157,6 +168,7 @@ zakazu prowadzenia pojazdów mechanicznych orzeczonego w związku ze skazaniem z
         ⛔ nie podawaj samej górnej granicy bez dolnej — opis byłby niepełny
   + zakaz prowadzenia pojazdów OBLIGATORYJNY (art. 87 §3 KW)
 > 0,5‰ we krwi (lub > 0,25 mg/dm³ w powietrzu) → art. 178a §1 KK (PRZESTĘPSTWO)
+  tylko pojazd MECHANICZNY; rower i inny pojazd niemechaniczny → wykroczenie z art. 87 §1a KW
   Kara: POZBAWIENIE WOLNOŚCI DO LAT 3 (sankcja jednorodna, od 1.10.2023)
         + zakaz prowadzenia min. 3 lata (art. 42 §2 KK)
   ⛔ Znaczenie procesowe: 3 lata < 8 lat → art. 258 §2 KPK nie działa;
@@ -178,7 +190,8 @@ zakazu prowadzenia pojazdów mechanicznych orzeczonego w związku ze skazaniem z
 ### §2 — Tryb ścigania: NA WNIOSEK pokrzywdzonego
 - Brak wniosku = Policja nie wszczyna postępowania z urzędu
 - Wyjątek: prokurator może wszcząć bez wniosku gdy: duże prawdopodobieństwo że brak wniosku wynika z obawy przed odwetem LUB przemawia interes społeczny
-- Wycofanie wniosku: za zgodą prokuratora (etap przygotowawczy) lub sądu (do zamknięcia przewodu)
+- Cofnięcie wniosku: za zgodą prokuratora (etap przygotowawczy) lub sądu (do zamknięcia przewodu na PIERWSZEJ
+  rozprawie głównej; po rozpoczęciu przewodu wymaga braku sprzeciwu obecnego oskarżyciela publicznego); ponowny wniosek niedopuszczalny (art. 12 §3 KPK)
 
 ## 5 LINII OBRONY OSKARŻONEGO
 ```

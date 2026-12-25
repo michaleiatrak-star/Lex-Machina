@@ -39,13 +39,17 @@ KLUCZOWE AKTY PRAWNE (weryfikuj aktualne teksty w ELI (RZĄD 1)):
    
    Spółka akcyjna:
    → art. 328⁹: nabycie akcji następuje z chwilą wpisu w rejestrze akcjonariuszy
+   → PSA: zbycie akcji w formie dokumentowej pod rygorem nieważności (art. 300³⁶ § 4), nabycie z chwilą wpisu
+     w rejestrze akcjonariuszy (art. 300³⁷ § 1)
    → art. 337: zbywalność i ograniczenia statutowe; art. 338: ograniczenia umowne
      (do 5 lat; pierwokup/pierwszeństwo do 10 lat); art. 339 uchylony
+     ⚠️ od 18.02.2027 zmiany m.in. art. 328⁹, 300³⁷ i 337 (Dz.U. 2026 poz. 176) — closing po tej dacie: odczytaj nowe brzmienie
 
 2. Kodeks cywilny:
    → art. 535: sprzedaż (SPA = umowa sprzedaży udziałów)
    → art. 471–474: odpowiedzialność za niewykonanie (podstawa dla R&W)
-   → art. 556–576: rękojmia za wady (opcjonalnie stosowana przez analogię)
+   → art. 555 w zw. z art. 556–576: rękojmia stosuje się ODPOWIEDNIO do sprzedaży udziałów/akcji z mocy ustawy
+     (wada prawna, w tym nieistnienie prawa — art. 556³), chyba że strony ją wyłączą lub ograniczą (art. 558)
    → art. 353¹: swoboda kształtowania treści SHA
 
 3. Brak szczególnej regulacji R&W w prawie polskim:
@@ -65,7 +69,7 @@ FORMA UMOWY SPRZEDAŻY UDZIAŁÓW (SP. Z O.O.):
   → Ograniczenie: wyłącznie przez wzorzec systemu — bez własnych postanowień
   → Weryfikuj status spółki (S24 czy tradycyjnie): KRS → dane rejestrowe → tryb zawiązania
   
-  → Weryfikuj notariusza przez rejestr: krs.ms.gov.pl
+  → Notariusza sprawdź na liście Krajowej Rady Notarialnej (art. 41a Prawa o notariacie; KRS nie jest rejestrem notariuszy)
 ```
 
 ---
@@ -79,7 +83,8 @@ KLUCZOWE PYTANIE: Które klauzule są wiążące (binding), a które niewiążą
 TYPOWY PODZIAŁ:
   KLAUZULE WIĄŻĄCE (binding) — naruszenie = odpowiedzialność:
   □ Wyłączność negocjacyjna (exclusivity / lock-out): zakaz negocjacji z innymi przez X dni
-    → Naruszenie: odszkodowanie za szkodę rzeczywistą (damnum emergens)
+    → Naruszenie: odszkodowanie za straty I utracone korzyści (art. 471 w zw. z art. 361 § 2 KC), chyba że umowa je
+      ogranicza; w praktyce zastrzeż karę umowną
   □ Poufność (NDA/confidentiality)
   □ Zasady due diligence (dostęp do danych, zakres)
   □ Podział kosztów transakcji (kto płaci za prawników, audytorów)
@@ -186,7 +191,8 @@ TYP 4 — ESCROW (część ceny w depozycie):
 CHARAKTER PRAWNY W PRAWIE POLSKIM:
   R&W = klauzule umowne oparte na art. 353¹ KC (swoboda umów).
   Brak osobnej regulacji — strony modelują odpowiedzialność w umowie.
-  Naruszenie R&W → odpowiedzialność indemnifikacyjna (nie rękojmia z KC).
+  Naruszenie R&W → odpowiedzialność umowna/indemnifikacyjna; rękojmia z KC działa OBOK (art. 555, 556³), więc SPA
+  powinna wyraźnie ją wyłączyć albo utrzymać (art. 558 § 1); wyłączenie bezskuteczne przy podstępnym zatajeniu (§ 2).
 
 KATALOG R&W SPRZEDAJĄCEGO — minimalne pokrycie:
 
@@ -489,7 +495,22 @@ CHANGE OF CONTROL — FLAG (krytyczne!):
 ```
 PRZED CLOSINGIEM:
   □ Warunki zawieszające (CP) spełnione lub waived
-  □ Zgody regulatorów (UOKiK jeśli dotyczy — progi art. 13 ustawy o ochronie konkurencji)
+  □ Zgody regulatorów (UOKiK jeśli dotyczy — progi art. 13, wyłączenia art. 14 ustawy o ochronie konkurencji;
+    do decyzji lub upływu terminu NIE WOLNO dokonać koncentracji, art. 97 — SPA zawieraj pod tym warunkiem)
+  □ Spółka (lub jej spółka zależna) ma co najmniej 5 ha nieruchomości rolnych → prawo pierwokupu udziałów/akcji KOWR,
+    więc najpierw umowa warunkowa i zawiadomienie; KOWR ma 2 miesiące od wpływu zawiadomienia dokonanego przez
+    spółkę (art. 3a ust. 4 ustawy o kształtowaniu ustroju rolnego); wyłączenia, m.in. akcje spółek dopuszczone do obrotu
+    zorganizowanego i zbycie osobie bliskiej — ust. 2
+  □ Kontrola inwestycji (ustawa o kontroli niektórych inwestycji, Dz.U. 2026 poz. 47): gdy spółka jest podmiotem objętym
+    ochroną (art. 12d: spółka publiczna, infrastruktura krytyczna, oprogramowanie dla usług kluczowych, chmura, energia,
+    paliwa, telekomunikacja i in.) i miała w Polsce przychód ponad 10 mln EUR w którymkolwiek z dwóch lat obrotowych przed zgłoszeniem
+    (art. 12d ust. 4), a nabywca pochodzi spoza UE/EOG/OECD (art. 12a, 12c) i osiąga ≥ 20% albo dominację —
+    zawiadomienie organu PRZED zawarciem umowy zobowiązującej (art. 12f ust. 5), nie dopiero przed closingiem;
+    spółki z wykazu — art. 5, bez względu na pochodzenie nabywcy. Brak zawiadomienia = nabycie nieważne (art. 12 ust. 1, 12k ust. 1)
+  □ Nabywca cudzoziemiec, a spółka (lub spółka od niej zależna) ma własność lub użytkowanie wieczyste nieruchomości w Polsce →
+    zezwolenie ministra spraw wewnętrznych, gdy spółka staje się kontrolowana albo już nią jest, a nabywca nie jest wspólnikiem
+    (art. 3e ustawy o nabywaniu nieruchomości przez cudzoziemców); bez zezwolenia: obywatele i przedsiębiorcy EOG
+    i Szwajcarii (art. 8 ust. 2), akcje na rynku regulowanym. Brak zezwolenia = nabycie nieważne (art. 6)
   □ Zgody korporacyjne (zgromadzenie wspólników jeśli umowa spółki wymaga)
   □ Waivery change of control od kluczowych kontrahentów
   □ Certyfikaty podatkowe (brak zaległości US + ZUS)
@@ -505,7 +526,13 @@ NA CLOSING:
   □ Księga udziałów zaktualizowana, nowa lista wspólników podpisana przez zarząd do KRS (art. 188 KSH)
 
 PO CLOSINGU:
-  □ Wniosek do KRS w terminie [7] dni od Closingu
+  □ Wniosek do KRS w terminie 7 dni od zdarzenia uzasadniającego wpis (art. 22 ust. 1 ustawy o KRS)
+  □ Kupujący będący spółką handlową, który uzyskał dominację nad spółką kapitałową: zawiadom ją w 2 tygodnie od powstania dominacji —
+    inaczej zawieszone jest prawo głosu z udziałów/akcji ponad 33% kapitału, a uchwały mogą być nieważne (art. 6 § 1 i 3 KSH)
+  □ PCC: kupujący udziały/akcje płaci 1% wartości rynkowej i składa deklarację w 14 dni
+    (art. 4 pkt 1, art. 7 ust. 1 pkt 1 lit. b, art. 10 ust. 1 ustawy o PCC; zwolnienia i wyłączenia — art. 2 i 9)
+  □ CRBR: aktualizacja beneficjenta rzeczywistego w 14 dni (bez sobót i dni wolnych); kara do 1 000 000 zł
+    (art. 60 ust. 1a i 2, art. 153 ust. 1 ustawy AML)
   □ Notyfikacje kontrahentów (jeśli umowy wymagają)
   □ Notyfikacje pracowników (jeśli wymagane przez KP)
   □ Escrow otwarty / zdeponowany
@@ -517,5 +544,5 @@ PO CLOSINGU:
 *← Powrót do routingu: `view prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J0-routing.md`*
 *Podstawa prawna: KSH art. 180, 182, 328⁹, 337–338 — ELI (RZĄD 1) → weryfikuj aktualny t.j.*
 *KC art. 353¹, 471, 535 — isap.sejm.gov.pl*
-*Weryfikacja KRS spółki: krs.ms.gov.pl · Notariusze: krs.ms.gov.pl*
+*Weryfikacja KRS spółki: krs.ms.gov.pl · Notariusze: lista Krajowej Rady Notarialnej*
 *Kontrola koncentracji (UOKiK): uokik.gov.pl/kontrola_koncentracji.php*

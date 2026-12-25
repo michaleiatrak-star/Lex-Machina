@@ -10,7 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** UOSK (ustawa o opłatach w sprawach karnych) — t.j. Dz.U. 2023 poz. 123 (po t.j. bez zmian, ELI 2026-12-22).
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
 **Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 122; 2026/846 od 2026-10-01 — art. 16b (uchylony), 80f, 133, 140; 2026/846 [OD 2026-12-26: 2026/846] — art. 137, 138, 140 § 1 zd. 1 (art. 35 pkt 2 ustawy 2026/846); przyszłe: 2026/1509 [OD 2029-07-01: 2026/1509] — art. 53 § 30c, uchylenie art. 80g; do czynów sprzed 2029-07-01 brzmienie dotychczasowe — art. 6 ustawy 2026/1509).
@@ -29,7 +29,8 @@ status ELI: obowiązujący.
   https://eli.gov.pl/api/acts/DU/2023/123/text.html {RZĄD: 1}
 
 Tekst jednolity uwzględnia m.in. zmianę z Dz.U. 2022 poz. 2600, która dla
-art. 2 weszła w życie 14.03.2023. Wyszukiwanie ELI 27.08.2026 nie ujawniło
+art. 2 weszła w życie 1.10.2023 (pierwotny termin 14.03.2023 przesunął art. 5
+ustawy Dz.U. 2023 poz. 403; przypis t.j. tego nie uwzględnia). Wyszukiwanie ELI 27.08.2026 nie ujawniło
 późniejszej odrębnej nowelizacji tej ustawy.
 
 **HARD GATE:** każdą stawkę i podstawę ponownie odczytaj z ELI przed
@@ -62,7 +63,7 @@ KPK (koszty procesu) ani rozporządzeniami o wydatkach.
 > | Odnośnik | Brzmienie | Status |
 > |---|---|---|
 > | 2) | „do 15 lat **albo 25 lat** – 600 zł" | „obowiązuje **do wejścia w życie** zmiany z odnośnika 3" |
-> | 3) | „do 15 lat – 600 zł" (+ dodany pkt 7: powyżej 15 lat – 1000 zł, odnośnik 4) | ustalone ustawą z 7.07.2022 (`Dz.U. 2022 poz. 2600`), w życie **14.03.2023** |
+> | 3) | „do 15 lat – 600 zł" (+ dodany pkt 7: powyżej 15 lat – 1000 zł, odnośnik 4) | ustalone ustawą z 7.07.2022 (`Dz.U. 2022 poz. 2600`), w życie **1.10.2023** (termin z przypisu, 14.03.2023, przesunął art. 5 ustawy `Dz.U. 2023 poz. 403`) |
 >
 > **Obowiązuje wariant z odnośnika 3.** Odczyt tekstu jednolitego bez przypisów
 > daje brzmienie wygasłe, w którym **nie ma progu „powyżej 15 lat"**.
@@ -73,7 +74,7 @@ KPK (koszty procesu) ani rozporządzeniami o wydatkach.
 ✅ [VER] RZĄD 1 2026-09-12 — odczyt treści; wykaz aktów zmieniających akt bazowy
 (`DU/1973/152/references`) potwierdza **zero nowelizacji po tekście jednolitym**.
 
-Aktualne stawki po wejściu w życie zmiany z 14.03.2023:
+Aktualne stawki po wejściu w życie zmiany z 1.10.2023:
 
 | Kara | Opłata |
 |---|---:|
@@ -204,8 +205,9 @@ psychiatryczna).
 
 | Rozstrzygnięcie | Kto ponosi koszty | Podstawa |
 |---|---|---|
-| skazanie | oskarżony | art. 627 KPK |
-| uniewinnienie / umorzenie, **oskarżenie prywatne** | oskarżyciel prywatny; przy pojednaniu — każdy w swoim zakresie, o ile ugoda nie stanowi inaczej | art. 632 pkt 1 KPK |
+| skazanie, oskarżenie publiczne (także warunkowe umorzenie — art. 629) | oskarżony | art. 627 KPK |
+| skazanie, oskarżenie prywatne (także warunkowe umorzenie — art. 629) | oskarżony: koszty procesu na rzecz oskarżyciela prywatnego oraz niepokryte wydatki na rzecz Skarbu Państwa | art. 628 KPK |
+| uniewinnienie / umorzenie, **oskarżenie prywatne** | oskarżyciel prywatny; przy pojednaniu — każdy w swoim zakresie, o ile ugoda nie stanowi inaczej. Wyjątek: umorzenie z powodu znikomej społecznej szkodliwości czynu (art. 17 § 1 pkt 3 KPK) — odpowiednio jak przy skazaniu (art. 627–628 KPK) | art. 632 pkt 1, art. 629 KPK |
 | uniewinnienie / umorzenie, **oskarżenie publiczne** | Skarb Państwa, z wyjątkiem należności pełnomocnika pokrzywdzonego lub oskarżyciela posiłkowego | art. 632 pkt 2 KPK |
 | wypadki wyjątkowe przy umorzeniu | sąd może obciążyć oskarżonego | art. 632a § 1 KPK |
 | uniewinnienie lub umorzenie, gdy oskarżony skierował podejrzenie przeciwko sobie, ukrywaniem się przyczynił się do przedawnienia albo umorzono z art. 11 § 1 | sąd obciąża oskarżonego w całości lub w części | art. 632a § 2 KPK |
@@ -225,8 +227,11 @@ z 2003 r. zostało wprost uchylone (§ 3 nowego aktu). ⚠️ § 2 nowego
 rozporządzenia: jeżeli obowiązek uiszczenia **powstał przed** 1.07.2025, wpłaca
 się kwotę **dotychczasową** — decyduje data powstania obowiązku, nie data wpłaty.
 ⚠️ Ryczałt **nie obejmuje** kosztów z art. 618 § 1 pkt 5 i 11. ⚠️ Art. 622 KPK
-przewiduje zwrot przy pojednaniu przed wszczęciem przewodu sądowego — odczytać
-przy sprawie.
+przewiduje zwrot całości przy pojednaniu przed wszczęciem przewodu sądowego,
+warunkowym umorzeniu, umorzeniu z powodu niepoczytalności lub znikomej społecznej
+szkodliwości albo stwierdzenia znamion przestępstwa ściganego z urzędu oraz przy
+zmianie trybu ścigania po przyłączeniu się prokuratora; połowy — przy pojednaniu
+po rozpoczęciu przewodu.
 
 ## 11. Połączenia
 
@@ -244,7 +249,7 @@ przy sprawie.
 
 - [ ] odczytano bieżący tekst ELI Dz.U. 2023 poz. 123;
 - [ ] sprawdzono, czy po 2023 r. ogłoszono nowelizację;
-- [ ] użyto aktualnego wariantu art. 2 po 14.03.2023;
+- [ ] użyto aktualnego wariantu art. 2 od 1.10.2023;
 - [ ] ustalono etap i rodzaj postępowania;
 - [ ] nie pomylono opłaty z kosztami/wydatkami;
 - [ ] zweryfikowano zwolnienie i środek zaskarżenia;

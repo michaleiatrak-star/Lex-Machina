@@ -75,9 +75,9 @@
 | Sytuacja | Warunek | Kto składa |
 |---|---|---|
 | Śmierć przedsiębiorcy (art. 7) | wniosek w ciągu **roku od śmierci**; przy zarządzie sukcesyjnym także później, ale przed jego wygaśnięciem | wierzyciel, zarządca sukcesyjny, spadkobierca, małżonek, dzieci, rodzice (nawet niedziedziczący) |
-| Wykreślony przedsiębiorca (art. 8 ust. 1) | **rok od wykreślenia** z rejestru; tryb tytułu V cz. III | tylko wierzyciel |
+| Wykreślony przedsiębiorca (art. 8 ust. 1) | **rok od wykreślenia** z rejestru; tryb tytułu V cz. III | wierzyciel (termin wiąże tylko jego); dłużnik — wniosek konsumencki bez tego terminu (art. 491² ust. 3) |
 | Były wspólnik osobowej spółki (art. 8 ust. 2) | odpowiednio jak wyżej | wierzyciel |
-| Faktyczna działalność bez wpisu (art. 9) | **rok od zaprzestania**; tryb tytułu V cz. III | tylko wierzyciel |
+| Faktyczna działalność bez wpisu (art. 9) | **rok od zaprzestania**; tryb tytułu V cz. III | wierzyciel (termin wiąże tylko jego); dłużnik — jak wyżej |
 | Zarząd sukcesyjny (art. 11a) | niewypłacalność w zakresie czynności zarządcy sukcesyjnego; domniemanie 3 mies. stosuje się odpowiednio | — |
 
 **Zbieg z restrukturyzacją (art. 9a–9b) — kolejność:**
@@ -160,6 +160,10 @@ Brak odpowiedzialności, gdy obowiązek powstał w czasie egzekucji przez zarzą
 
 **Treść wniosku (art. 22) — checklista:**
 ```
+□ FORMA: wyłącznie formularz w KRZ, z podpisem kwalifikowanym, zaufanym lub osobistym
+  (art. 216a ust. 1–1a w zw. z art. 35); pismo papierowe NIE wywołuje skutków, więc nie
+  zachowuje 30 dni z art. 21; wyjątki: art. 216aa (m.in. pracownicy, alimenty, renty), 216ab
+□ opłata stała 1000 zł (art. 74 pkt 1 KSCU) — obok zaliczki z art. 22a
 □ dłużnik: imię i nazwisko / nazwa, PESEL / KRS (brak → inne dane z ust. 4: paszport,
   karta pobytu, zagraniczny rejestr, zagraniczny NIP), firma, miejsce zamieszkania /
   siedziba, adres; reprezentanci i likwidatorzy z PESEL / KRS; przy spółce osobowej —
@@ -204,7 +208,7 @@ Brak odpowiedzialności, gdy obowiązek powstał w czasie egzekucji przez zarzą
 | 29a | sąd może uznać **cofnięcie za niedopuszczalne**, gdy pokrzywdzałoby wierzycieli; spłata wnioskodawcy po złożeniu wniosku nie wpływa na bieg sprawy |
 | 30 | wysłuchanie dłużnika i wnioskodawcy w razie potrzeby; dłużnik — jak przesłuchanie strony po przyrzeczeniu; alternatywnie wyjaśnienia pisemne z podpisem notarialnie poświadczonym pod rygorem odpowiedzialności karnej (są dowodem); inne osoby — art. 217 |
 | 30a | **zakaz dowodu z opinii biegłego**, z wyjątkiem art. 56b ust. 1 (pre-pack dla podmiotów z art. 128) |
-| 32 | cofnięcie przez wierzyciela po spłacie przez dłużnika → koszty na dłużnika; oddalenie z art. 13 → koszty na dłużnika + zwrot kosztów wierzyciela; dodatkowa zaliczka pod rygorem odrzucenia, bez zażalenia, nie wstrzymuje rozpoznania; wydatki najpierw z zaliczki wnioskodawcy |
+| 32 | cofnięcie przez wierzyciela po spłacie przez dłużnika oraz oddalenie z art. 13 → w obu przypadkach koszty sądowe na dłużnika + zwrot kosztów wierzyciela; dodatkowa zaliczka pod rygorem odrzucenia, bez zażalenia, nie wstrzymuje rozpoznania; wydatki najpierw z zaliczki wnioskodawcy |
 | 33 | zażalenie: na postanowienie kończące postępowanie i w przypadkach ustawowych; skład inny tego sądu — **wyjątek**: kończące, warunki sprzedaży, zabezpieczenie, wynagrodzenie tymczasowego nadzorcy i zarządcy przymusowego → sąd II instancji w składzie 3 sędziów; **brak skargi kasacyjnej** i **skargi o stwierdzenie niezgodności z prawem** |
 | 34 | wniosek wierzyciela w **złej wierze**: przy oddaleniu koszty na wierzyciela, możliwe publiczne oświadczenie; roszczenie odszkodowawcze dłużnika i osoby trzeciej |
 | 35 | odpowiednio art. 216a–216ab, 219–221, 224, 228 ust. 1–3, 229 ust. 2 i księga I część I KPC — **bez** art. 130², 139¹, 205¹, 205², 205⁴–205¹², przepisów o zawieszeniu, wznowieniu i postępowaniu gospodarczym (od 10.09.2025 bez wyłączenia art. 130¹ᵃ — zmiana DU/2025/1172, przypis 5 t.j.) |

@@ -18,6 +18,7 @@ compatibility:
 **Akt:** UPPZ (ustawa o produktach pochodzenia zwierzęcego) — t.j. Dz.U. 2026 poz. 981.
 **Akt:** UARiMR (ustawa o Agencji Restrukturyzacji i Modernizacji Rolnictwa) — t.j. Dz.U. 2026 poz. 942 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 27a, 39a).
 **Akt:** UPSWPR (ustawa o Planie Strategicznym dla Wspólnej Polityki Rolnej 2023–2027) — t.j. Dz.U. 2026 poz. 1462.
+**Akt:** ustawa o rolnictwie ekologicznym i produkcji ekologicznej — t.j. Dz.U. 2023 poz. 1235.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -34,14 +35,15 @@ compatibility:
 | Rozp. 853/2004 | żywność pochodzenia zwierzęcego | rozporządzenie UE, stosowane bezpośrednio |
 | Ustawa o bezpieczeństwie żywności i żywienia | sanepid, produkcja, obrót | Dz.U. 2026 poz. 1399 t.j. — ⚠️ TREŚĆ SZCZEGÓŁOWA w dedykowanym module `mod-ustawa-bezpieczenstwo-zywnosci.md`, nie duplikuj tutaj |
 | Ustawa o jakości handlowej artykułów rolno-spożywczych | IJHARS | Dz.U. 2023 poz. 1980 t.j. (obwieszczenie 2.08.2023) |
-| Ustawa o Agencji Restrukturyzacji i Modernizacji Rolnictwa (ARiMR) | struktura, zadania, finansowanie agencji | **Dz.U. 2026 poz. 942 t.j.** ✅ [VER] RZĄD 1 2026-09-10o (poprzednio 2025 poz. 1363 — wygaśnięcie aktu) t.j. (obwieszczenie 26.09.2025) |
-| Ustawa o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023-2027 (WPR/PROW) | dopłaty bezpośrednie, płatności obszarowe, interwencje EFRG/EFRROW, kontrole, zwroty | Dz.U. 2026 poz. 1462 t.j. (obwieszczenie z 9.10.2026, stan prawny na 2026-10-07; obejmuje 2025/321 i 2026/305; poza t.j.: art. 4–6 ustawy 2025/321; ✅ ELI 2026-11-19; poprzednio t.j. 2024/1741) |
+| Ustawa o rolnictwie ekologicznym i produkcji ekologicznej + rozp. (UE) 2018/848 | nadzór nad produkcją ekologiczną i jednostkami certyfikującymi: Główny Inspektor JHARS (art. 3–4); odstępstwa dot. materiału rozmnożeniowego: WIORiN (art. 9) | Dz.U. 2023 poz. 1235 t.j. |
+| Ustawa o Agencji Restrukturyzacji i Modernizacji Rolnictwa (ARiMR) | struktura, zadania, finansowanie agencji | **Dz.U. 2026 poz. 942 t.j.** ✅ [VER] RZĄD 1 2026-09-10o (poprzednio 2025 poz. 1363 — wygaśnięcie aktu) (stan prawny t.j. na 2026-07-06) |
+| Ustawa o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023-2027 (WPR/PROW) | dopłaty bezpośrednie, płatności obszarowe, interwencje EFRG/EFRROW, kontrole, zwroty | Dz.U. 2026 poz. 1462 t.j. (obwieszczenie z 9.10.2026, stan prawny na 2026-10-07; obejmuje 2025/321 i 2026/305; poza t.j.: art. 4–6 ustawy 2025/321 i art. 2–5 ustawy 2026/305 — ⚠️ sprawy o pomoc z art. 20 pkt 1–4 wszczęte i niezakończone ostateczną decyzją przed 15.03.2026: przepisy dotychczasowe (art. 4 ustawy 2026/305, wyjątek: art. 105a ust. 4); ✅ ELI 2026-11-19; poprzednio t.j. 2024/1741) |
 
 ⚠️ **KOREKTA F-1 (2026-07-15):** poprzednia wersja tabeli nie zawierała żadnych
 numerów Dz.U. dla ARiMR i WPR/PROW, a numer "2024.1284" cytowany w
-MAPA-AKTOW.md dla tego zbiorczego wiersza faktycznie odnosi się do USTAWY O
-OCHRONIE ZDROWIA ZWIERZĄT, skatalogowanej i zweryfikowanej w osobnym module
-`mod-ustawa-inspekcja-weterynaryjna.md` — nie do żadnego aktu rolno-żywnościowego
+MAPA-AKTOW.md dla tego zbiorczego wiersza faktycznie odnosi się do rozporządzenia
+z 21.08.2024 o wzorach wniosków o wypłatę wyrównania (zdrowie zwierząt reguluje
+ustawa z 21.11.2025, Dz.U. 2025 poz. 1795 — `mod-ustawa-inspekcja-weterynaryjna.md`) — nie do żadnego aktu rolno-żywnościowego
 z tej tabeli. Ten moduł (mod-AH) pokrywa WYŁĄCZNIE: jakość handlowa (IJHARS),
 ARiMR (struktura agencji) i WPR/PROW (dopłaty) — bezpieczeństwo żywności i
 weterynaria mają własne, osobne moduły (patrz wiersz wyżej i SKILL.md).
@@ -53,6 +55,8 @@ weterynaria mają własne, osobne moduły (patrz wiersz wyżej i SKILL.md).
 2. Ustal rolę: producent, rolnik, RHD, przetwórca, dystrybutor, importer.
 3. Ustal organ: Sanepid, IW, IJHARS, ARiMR, KOWR.
 4. Ustal tryb: rejestracja, kontrola, decyzja, kara, cofnięcie płatności.
+   Płatności: kierownik biura powiatowego ARiMR → dyrektor oddziału regionalnego
+   (art. 10 ust. 2 ustawy o ARiMR) → WSA.
 5. Ustal dowody: protokół kontroli, próbki, etykiety, dokumentacja HACCP, księgi.
 ```
 
@@ -147,7 +151,7 @@ Typowe ryzyka i kontrargumenty:
 - brak identyfikowalności;
 - szybka wykonalność decyzji;
 - ryzyko wycofania produktu;
-- terminy odwołań;
+- terminy odwołań (decyzje GIS z art. 8a ust. 5 pkt 1 UPIS: tylko 2 dni robocze i natychmiastowa wykonalność — art. 8a ust. 6);
 
 ## 6. Strategia procesowa
 

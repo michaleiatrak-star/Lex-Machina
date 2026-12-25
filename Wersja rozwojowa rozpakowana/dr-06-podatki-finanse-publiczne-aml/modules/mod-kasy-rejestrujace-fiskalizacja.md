@@ -1,6 +1,6 @@
 # Kasy rejestrujące (kasy fiskalne) — obowiązek, zwolnienia,
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
 **Akt:** UTyt (ustawa o ochronie zdrowia przed następstwami używania tytoniu) — t.j. Dz.U. 2026 poz. 1214.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
@@ -99,13 +99,19 @@ WARUNKI SZCZEGÓŁOWE (§ 3 rozporządzenia):
     końca roku, JEŻELI okres wykonywania TYCH czynności jest
     KRÓTSZY niż 6 miesięcy)
 
+⭐⭐⭐ UTRATA ZWOLNIENIA (§ 5): przekroczenie 20 000 zł — kasa po upływie
+  DWÓCH MIESIĘCY następujących po miesiącu przekroczenia; wykonanie
+  czynności z § 4 ust. 1 — OD RAZU. Limitu nie stosuje się do tych,
+  którzy w poprzednim roku byli OBOWIĄZANI do ewidencji lub utracili
+  zwolnienie (§ 3 ust. 2 pkt 1)
+
 ⭐ OBLICZENIE WARTOŚCI SPRZEDAŻY: PRZY obliczaniu wartości SPRZEDAŻY
   dla celów progu 20 000 zł NIE uwzględnia się NALEŻNEGO podatku od
   towarów i usług (§ 3 ust. 3 pkt 2) — ⭐⭐ WYŁĄCZONE z TEJ sprzedaży
   SĄ RÓWNIEŻ: dostawa NIERUCHOMOŚCI, oraz dostawa TOWARÓW i
   świadczenie USŁUG zaliczanych PRZEZ podatnika DO środków trwałych/
-  wartości niematerialnych I prawnych PODLEGAJĄCYCH amortyzacji
-  (§ 3 ust. 3 pkt 1)
+  wartości niematerialnych I prawnych PODLEGAJĄCYCH amortyzacji, jeżeli
+  w całości udokumentowano je FAKTURĄ (§ 3 ust. 3 pkt 1, poz. 40 i 50 zał.)
 
 ⭐⭐⭐ ZWOLNIENIE PRZEDMIOTOWE (§ 2 + załącznik): NIEZALEŻNIE od progu
   20 000 zł — ZWALNIA się z OBOWIĄZKU prowadzenia ewidencji W danym
@@ -118,23 +124,34 @@ WARUNKI SZCZEGÓŁOWE (§ 3 rozporządzenia):
   pracodawcy oraz spółdzielni i wspólnot, i nowa poz. 59 — automaty na bilon bez stałego
   zasilania elektrycznego)
 
-⭐ PRZYKŁAD SZCZEGÓLNEGO WYŁĄCZENIA: dostawa WĘGLA, brykietów i
-  podobnych PALIW stałych wytwarzanych Z węgla/węgla BRUNATNEGO/
-  koksu/półkoksu, PRZEZNACZONYCH do celów OPAŁOWYCH, DOKONYWANA przez
-  PRZEDSIĘBIORSTWO górnicze (W TYM kopalnię) — jeśli DOSTAWA W CAŁOŚCI
-  ZOSTAŁA udokumentowana FAKTURĄ — objęta ZWOLNIENIEM od PIERWSZEJ
-  złotówki, BEZ konieczności spełnienia INNYCH warunków
+⭐ WĘGIEL OPAŁOWY: co do zasady KASA od pierwszej sprzedaży (§ 4 ust. 1
+  pkt 1 lit. u). WYJĄTEK: dostawa przez PRZEDSIĘBIORSTWO górnicze (W TYM
+  kopalnię) W CAŁOŚCI udokumentowana FAKTURĄ (§ 4 ust. 3 pkt 1 lit. c) —
+  znosi tylko bezwzględny obowiązek; zwolnienie nadal zależy od § 2 lub § 3
 
 ⭐⭐⭐ TOWARY I USŁUGI WYMAGAJĄCE KASY BEZWZGLĘDNIE (§ 4) — WYŁĄCZENIE
   ZE WSZYSTKICH ZWOLNIEŃ: NIEKTÓRE towary/usługi WYMAGAJĄ kasy
   fiskalnej ZAWSZE — bez WZGLĘDU na PRÓG 20 000 zł, status ZWOLNIENIA
   i STAŻ firmy. KATALOG (§ 4 ust. 1 pkt 1-2, potwierdzony W kilku
   źródłach) OBEJMUJE m.in.:
-  □ wyroby TYTONIOWE (papierosy, cygara, TYTOŃ, e-papierosy z
-    NIKOTYNĄ, podgrzewane wyroby TYTONIOWE)
-  □ napoje ALKOHOLOWE o zawartości POWYŻEJ 0,5% (Z WYŁĄCZENIEM
+  □ wyroby TYTONIOWE (papierosy, cygara, TYTOŃ) oraz wyroby z
+    CN 2404 i 8543 40 00 do palenia lub wdychania bez spalania —
+    podgrzewane i e-papierosy, TAKŻE bez nikotyny (lit. p, s)
+  □ napoje ALKOHOLOWE o zawartości POWYŻEJ 1,2%, a mieszaniny piwa z
+    napojami bezalkoholowymi — POWYŻEJ 0,5% (Z WYŁĄCZENIEM
     sprzedaży NA pokładzie samolotu)
   □ PERFUMY, wody TOALETOWE (Z analogicznym wyłączeniem POKŁADOWYM)
+  □ paliwa silnikowe, gaz płynny, węgiel opałowy, części do pojazdów,
+    elektronika i komputery, sprzęt fotograficzny (§ 4 ust. 1 pkt 1)
+  □ USŁUGI (§ 4 ust. 1 pkt 2): lekarskie i dentystyczne, prawnicze,
+    doradztwo podatkowe, fryzjerskie i kosmetyczne, gastronomia i
+    catering, naprawa pojazdów i wymiana opon, taksówki, mycie
+    samochodów, parkingi (wyjątki — § 4 ust. 2–3; m.in. porady
+    lekarskie, prawnicze i podatkowe wyłącznie na odległość, zapłacone
+    w całości przelewem — poz. 42 załącznika)
+  □ sprzedaż towarów i usług z AUTOMATÓW (§ 4 ust. 1 pkt 1 lit. w, pkt 2
+    lit. o) — z okresem przejściowym: zwolnienie DO 31.03.2027 r. (§ 8
+    ust. 4; nie dotyczy myjni — § 4 ust. 1 pkt 2 lit. m)
   ⭐ obowiązek instalacji KASY dotyczy TYCH towarów/usług JESZCZE
   PRZED dokonaniem PIERWSZEJ sprzedaży NA rzecz osób FIZYCZNYCH — NIE
   można "dorosnąć" DO progu, TRZEBA mieć KASĘ OD pierwszej transakcji
@@ -155,7 +172,12 @@ PODSTAWA: rozporządzenie MF z 25.06.2025 r. W sprawie kas
 ⭐⭐ CZTERY RODZAJE KAS (potwierdzone taxmachine.pl):
   1) KASY ONLINE — Z bezpośrednim POŁĄCZENIEM z Centralnym
      Repozytorium KAS (CRK), STANDARD dla nowych instalacji
-  2) KASY Z elektronicznym zapisem KOPII (EJ)
+  2) KASY Z elektronicznym zapisem KOPII (EJ) — też tylko KONTYNUACJA:
+     potwierdzenia GUM wygasły 31.12.2022 r. (specjalne: 31.12.2023 r.),
+     a używać wolno tylko kasy nabytej w okresie ważności potwierdzenia
+     (art. 145a ust. 7 i 12, art. 111 ust. 3c ustawy o VAT); w branżach z
+     art. 145b ust. 1 (m.in. gastronomia, fryzjer, lekarz, prawnik,
+     warsztat) wyłącznie kasa online
   3) KASY papierowe (⭐ STOPNIOWO wycofywane Z obrotu, tylko
      KONTYNUACJA istniejących instalacji)
   4) KASY wirtualne (aplikacja/oprogramowanie, DLA określonych
@@ -168,27 +190,30 @@ FISKALIZACJA: proces URUCHOMIENIA kasy REJESTRUJĄCEJ, W wyniku
   KTÓREGO zostaje ONA zaprogramowana DO trwałego zapisu DANYCH — OD
   MOMENTU fiskalizacji kasa PROWADZI ewidencję W sposób NIEODWRACALNY
 
-PRZEGLĄDY TECHNICZNE: obowiązkowe CO 2 LATA (⭐ potwierdzone
-  taxmachine.pl) — ⭐⭐ POWIĄZANIE Z sankcjami: BRAK terminowego
+PRZEGLĄDY TECHNICZNE: obowiązkowe nie rzadziej niż CO 2 LATA od
+  fiskalizacji (§ 55 ust. 1 i 3 rozp. Dz.U. 2025 poz. 845); TAKSÓWKI — w
+  terminie kolejnej legalizacji taksometru, najpóźniej co 25 miesięcy
+  (§ 55 ust. 2); nie w okresie zawieszenia działalności bez ewidencji
+  (§ 55 ust. 5) — ⭐⭐ POWIĄZANIE Z sankcjami: BRAK terminowego
   przeglądu SKUTKUJE karą 300 ZŁ (patrz mod-VAT-podatek-od-towarow-
   i-uslug.md, sekcja o KASACH fiskalnych W rdzeniu VAT, ORAZ mod-
-  podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md —
+  VAT-platnicy-egzekucja-kasy-trojstronne.md, sekcja 7b —
   ⚠️ SPRAWDŹ oba te moduły DLA pełnego omówienia SANKCJI, TA sekcja
   jest wyłącznie SYGNALIZACYJNA)
 
-⭐⭐ ULGA NA ZAKUP KASY: 90% ceny ZAKUPU, NIE więcej niż 700 ZŁ (art.
-  111a ustawy O VAT — ⭐ ZGODNE z już OPRACOWANĄ treścią w mod-VAT-
+⭐⭐ ULGA NA ZAKUP KASY: 90% ceny ZAKUPU netto, NIE więcej niż 700 ZŁ,
+  tylko kasa online, przy terminowym rozpoczęciu ewidencji i zakupie
+  do 6 miesięcy od jej rozpoczęcia; zwrot ulgi, gdy w 3 lata zakończono
+  działalność lub pominięto przegląd (art. 111 ust. 4 i 6 ustawy O VAT — ⭐ ZGODNE z już OPRACOWANĄ treścią w mod-VAT-
   podatek-od-towarow-i-uslug.md i mod-podatki-sektorowe-... — NIE
   duplikować szczegółowej analizy, TA sekcja TYLKO potwierdza
   spójność międzymodułową)
 
-OBOWIĄZEK TERMINALA PŁATNICZEGO: art. 19a ustawy z 6.03.2018 r. —
-  Prawo PRZEDSIĘBIORCÓW — obowiązek POSIADANIA terminala PŁATNICZEGO
-  OD 1.01.2022 r. — ⭐ POWIĄZANY, choć ODRĘBNY OD samego obowiązku
-  kasy FISKALNEJ — dotyczy MOŻLIWOŚCI przyjmowania PŁATNOŚCI
-  bezgotówkowych, NIE ewidencjonowania sprzedaży JAKO takiego —
-  ⚠️ [ZAKRES NIEOPRACOWANY SZCZEGÓŁOWO] dokładne WARUNKI i wyjątki
-  od TEGO obowiązku wymagają POGŁĘBIENIA przy konkretnej sprawie
+OBOWIĄZEK PŁATNOŚCI BEZGOTÓWKOWYCH: art. 19a ustawy z 6.03.2018 r. —
+  Prawo PRZEDSIĘBIORCÓW — przedsiębiorca zapewnia możliwość zapłaty
+  instrumentem PŁATNICZYM w każdym miejscu działalności; NIE dotyczy
+  przedsiębiorcy bez obowiązku kasy FISKALNEJ (ust. 2). Skutek w VAT:
+  utrata rozliczeń kwartalnych (art. 99 ust. 3a pkt 4 ustawy o VAT)
 
 PARAGON Z NIP JAKO FAKTURA: art. 106e ust. 5 pkt 3 ustawy o VAT — paragon z NIP nabywcy do
   450 zł brutto traktowany jest jak faktura
@@ -204,10 +229,15 @@ RELACJA Z KSEF — ZMIANA OD 1.01.2027: podatnicy obowiązani do faktur ustruktu
 ## 4. SANKCJE
 
 ```
-⭐ ART. 111 UST. 2 USTAWY O VAT — SANKCJA ZA BRAK KASY: naczelnik US ustala dodatkowe
+⭐ ART. 111 UST. 2 USTAWY O VAT — SANKCJA ZA BRAK KASY: naczelnik US lub UCS ustala dodatkowe
   zobowiązanie w wysokości **30% podatku naliczonego** przy nabyciu towarów i usług za okres
   bez ewidencji. Nie dotyczy osób fizycznych, które za ten sam czyn ponoszą odpowiedzialność z
   KKS. ⛔ Nie powołuj art. 112b — reguluje inne naruszenia (zaniżenie zobowiązania)
+⭐ BRAK PRZEGLĄDU W TERMINIE: kara 300 zł decyzją naczelnika US (art. 111 ust. 6ka; starsze kasy
+  bez połączenia z CRK — art. 145a ust. 10)
+⭐ [OD 2027-01-01] BRAK WNIOSKU O WYREJESTROWANIE KASY w terminie (5 dni od protokołu z
+  odczytu pamięci — § 32 ust. 1 pkt 3 i § 35 pkt 3 rozp. poz. 845): także 300 zł (art. 111
+  ust. 6kb i art. 145a ust. 10a, dodane 2026/1270)
 
 ⭐ ODPOWIEDZIALNOŚĆ KARNOSKARBOWA:
   □ sprzedaż z pominięciem kasy albo niewydanie paragonu: **art. 62 § 4 KKS** — grzywna do 180
@@ -225,7 +255,7 @@ RELACJA Z KSEF — ZMIANA OD 1.01.2027: podatnicy obowiązani do faktur ustruktu
   obowiązku z art. 111 ustawy o VAT ("KASY FISKALNE — OBOWIĄZEK
   EWIDENCJONOWANIA" w rdzeniu modułu), ulga na zakup kasy, kara
   300 zł za brak przeglądu, sankcja 30% z art. 111 ust. 2
-□ mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md —
+□ mod-VAT-platnicy-egzekucja-kasy-trojstronne.md —
   powiązane omówienie art. 111 w kontekście płatników/komornika jako
   płatnika VAT
 □ mod-VAT-transakcje-fakturowanie.md — faktury uproszczone (paragon
@@ -250,7 +280,6 @@ poz. 1902.
 ZIDENTYFIKOWANE LUKI DO DALSZEGO POGŁĘBIENIA:
 □ Pełna treść załącznika do rozporządzenia (katalog zwolnień
   przedmiotowych) — wymieniona tylko przykładowo
-□ Dokładny mechanizm i wysokość sankcji z art. 112b ustawy o VAT
 □ Różnice proceduralne między czterema rodzajami kas (online, EJ,
   papierowa, wirtualna)
 □ Dokładny mechanizm współistnienia kas fiskalnych z KSeF

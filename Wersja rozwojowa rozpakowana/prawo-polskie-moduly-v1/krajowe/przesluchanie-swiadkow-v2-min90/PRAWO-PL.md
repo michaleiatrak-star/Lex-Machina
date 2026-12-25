@@ -11,7 +11,7 @@ w odesłaniu. Brzmienie przepisów cytuj z ELI, nie z modułu.*
 ### Pytania sugerujące
 
 - KPK: zakaz pytań sugerujących osobie przesłuchiwanej treść odpowiedzi (art. 171 § 4); organ przesłuchujący uchyla je oraz pytania nieistotne (art. 171 § 6); na rozprawie przewodniczący uchyla pytania z art. 171 § 6 lub niestosowne (art. 370 § 4) — nigdy dopuszczalne.
-- KPC: brak wyraźnego zakazu; art. 271 § 1 nie zakazuje pytań sugerujących, przewodniczący może je uchylić w ramach kierowania rozprawą.
+- KPC: brak wyraźnego zakazu; art. 271 § 1 nie zakazuje pytań sugerujących, przewodniczący może uchylić pytanie, jeżeli uzna je za niewłaściwe lub zbyteczne (art. 155 § 2).
 
 ### KPC
 
@@ -23,16 +23,18 @@ w odesłaniu. Brzmienie przepisów cytuj z ELI, nie z modułu.*
 ### KPK
 
 - Zakaz pytań sugerujących treść odpowiedzi, uchylanie ich i pytań nieistotnych (art. 171 § 4, § 6; art. 370 § 4 KPK); pytania o życie seksualne świadka tylko gdy niezbędne (art. 171 § 4a)
-- Dowód uzyskany z naruszeniem przepisów NIE jest niedopuszczalny wyłącznie z tego powodu — poza wyjątkami (zabójstwo, umyślny uszczerbek, pozbawienie wolności przez funkcjonariusza przy pełnieniu obowiązków) (art. 168a KPK)
-- Tajemnica zawodowa/funkcyjna i niejawna „zastrzeżone”/„poufne” — zwolnienie przez sąd/prokuratora (art. 180 § 1); tajemnica notarialna, adwokacka, radcy prawnego, doradcy podatkowego, lekarska, dziennikarska, statystyczna, Prokuratorii Generalnej — przesłuchanie tylko gdy niezbędne dla dobra wymiaru sprawiedliwości i okoliczność nie może być ustalona innym dowodem (art. 180 § 2 KPK; od 19.05.2028 także tajemnica psychologa — Dz.U. 2026 poz. 187)
-- Zakaz przesłuchania: obrońca, adwokat/radca z art. 245 § 1, duchowny — spowiedź (art. 178 KPK); mediator (art. 178a KPK); oświadczenia oskarżonego wobec biegłego/lekarza (art. 199 KPK)
+- Dowód uzyskany z naruszeniem przepisów NIE jest niedopuszczalny wyłącznie z tego powodu — poza wyjątkami (zabójstwo, umyślny uszczerbek, pozbawienie wolności przez funkcjonariusza przy pełnieniu obowiązków) (art. 168a KPK). Odrębny zakaz: zeznania i wyjaśnienia złożone w warunkach wyłączających swobodę wypowiedzi albo uzyskane przymusem, groźbą bezprawną, hipnozą lub środkami z art. 171 § 5 nie mogą stanowić dowodu (art. 171 § 7 KPK)
+- Tajemnica zawodowa/funkcyjna i niejawna „zastrzeżone”/„poufne” — zwolnienie przez sąd/prokuratora (art. 180 § 1); tajemnica notarialna, adwokacka, radcy prawnego, doradcy podatkowego, lekarska, dziennikarska, statystyczna, Prokuratorii Generalnej — przesłuchanie tylko gdy niezbędne dla dobra wymiaru sprawiedliwości i okoliczność nie może być ustalona innym dowodem (art. 180 § 2 KPK; w postępowaniu przygotowawczym decyduje sąd na wniosek prokuratora; od 19.05.2028 także tajemnica psychologa — Dz.U. 2026 poz. 187); zwolnienie dziennikarza nie może objąć danych identyfikujących autora ani informatora, który zastrzegł ich nieujawnianie, chyba że informacja dotyczy przestępstwa z art. 240 § 1 KK (art. 180 § 3–4)
+- Informacje niejawne „tajne”/„ściśle tajne” — przesłuchanie tylko po zwolnieniu przez uprawniony organ przełożony (art. 179 § 1 KPK)
+- Pokrzywdzony poniżej 15 lat (przemoc, groźba, rozdz. XXIII, XXV, XXVI KK), świadek poniżej 15 lat (przemoc, groźba, tylko rozdz. XXV i XXVI KK; nie współdziałający w czynie — art. 185b § 3) oraz pokrzywdzony czynem z art. 197–199 KK: co do zasady jedno przesłuchanie, przez sąd na posiedzeniu z biegłym psychologiem; na rozprawie odtwarza się nagranie, ponowne pytania tylko w wypadkach z ustawy (art. 185a–185c KPK)
+- Zakaz przesłuchania: obrońca, adwokat/radca z art. 245 § 1, duchowny — spowiedź (art. 178 KPK); mediator, z wyłączeniem informacji o przestępstwach z art. 240 § 1 KK (art. 178a KPK); oświadczenia oskarżonego wobec biegłego/lekarza (art. 199 KPK)
 - Zakaz zastępowania zeznań pismami, zapiskami, notatkami urzędowymi (art. 174 KPK)
-- Odmowa zeznań osoby najbliższej (art. 182 KPK), odmowa odpowiedzi (art. 183 KPK), zwolnienie przy szczególnie bliskim stosunku (art. 185 KPK)
-- Odczytanie protokołów wcześniejszych zeznań, m.in. gdy świadek zeznaje odmiennie, odmawia zeznań lub nie pamięta (art. 391 § 1 KPK)
+- Odmowa zeznań osoby najbliższej oraz świadka oskarżonego w innej sprawie o współudział w tym przestępstwie (art. 182 § 1 i 3 KPK), odmowa odpowiedzi (art. 183 KPK), zwolnienie przy szczególnie bliskim stosunku (art. 185 KPK)
+- Odczytanie protokołów wcześniejszych zeznań, m.in. gdy świadek zeznaje odmiennie, bezpodstawnie odmawia zeznań lub nie pamięta (art. 391 § 1 KPK); gdy świadek skorzystał z prawa odmowy (art. 182) albo został zwolniony (art. 185), wcześniejsze zeznanie nie może być dowodem ani być odtworzone; oświadczenie najpóźniej przed rozpoczęciem pierwszego zeznania w postępowaniu sądowym (art. 186 § 1 KPK)
 
 ### KPW / KPA
 
-- KPW: przy wniosku dowodowym art. 169–170 KPK, przy przeprowadzaniu dowodu art. 171–173 KPK (art. 39 § 2 KPW); do świadka art. 177, 178, 178a, 182, 183, 185–190, 191 § 1–2, 192 KPK (art. 41 § 1 KPW)
+- KPW: przy wniosku dowodowym art. 169–170 KPK, przy przeprowadzaniu dowodu art. 171–173 KPK (art. 39 § 2 KPW); do świadka art. 177, 178, 178a, 182, 183, 185–190, 191 § 1–2, 192 KPK (art. 41 § 1 KPW); art. 180 KPK nie stosuje się — tajemnice reguluje art. 41 § 2–4 KPW: sąd nie może zwolnić z tajemnicy adwokata, radcy prawnego, lekarza, dziennikarza ani statystycznej (§ 4); zakaz zastępowania zeznań pismami i notatkami — art. 39 § 4 KPW
 - KPA: prawo odmowy zeznań (art. 83 § 1), odmowa odpowiedzi (art. 83 § 2), pouczenie (art. 83 § 3), mediator (art. 83 § 4); art. 86 to przesłuchanie strony
 
 ## CROSS-EXAMINATION-GATE.md — podstawy procesowe kontrprzesłuchania (KPC, KPK)
@@ -47,7 +49,7 @@ w odesłaniu. Brzmienie przepisów cytuj z ELI, nie z modułu.*
 
 ### Niespójność z dokumentem
 
-- KPK: ujawnienie dokumentów przez odczytanie — art. 393 § 1 (dokumenty urzędowe), § 3 (dokumenty prywatne powstałe poza postępowaniem); pytania — art. 171 § 1–2, kolejność na rozprawie art. 370 § 1–3.
+- KPK: ujawnienie dokumentów przez odczytanie — art. 393 § 1 (dokumenty urzędowe; nie wolno odczytywać notatek z czynności wymagających protokołu), § 3 (dokumenty prywatne powstałe poza postępowaniem); pytania — art. 171 § 1–2, kolejność na rozprawie art. 370 § 1–3.
 - KPC: pytania do świadka — art. 271 § 1.
   (KOREKTA 2026-12-16: było „KPC art. 272, KPK art. 173” — art. 173 KPK dotyczy okazania osoby, wizerunku lub rzeczy w celu rozpoznania, art. 272 KPC — konfrontacji świadków; żaden nie reguluje konfrontacji zeznania z dokumentem; KPK t.j. 2026/490, KPC t.j. 2026/468.)
 

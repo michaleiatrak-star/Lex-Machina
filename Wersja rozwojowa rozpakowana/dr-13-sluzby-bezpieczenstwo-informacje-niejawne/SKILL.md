@@ -1,6 +1,6 @@
 ---
 name: dr-13-sluzby-bezpieczenstwo-informacje-niejawne
-version: "3.53"
+version: "3.54"
 description: "Służby, bezpieczeństwo i informacje niejawne: Policja, ABW/AW i inne służby, obrona, ochrona informacji niejawnych oraz publicznoprawne ramy bezpieczeństwa."
 dependencies:
   requires:
@@ -40,7 +40,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 
 **Prawo służb mundurowych było wielokrotnie nowelizowane w 2024–2025.**
 Dz.U. 2025 poz. 1366 zmienia równocześnie: Policję, SG, PSP, ABW, AW, SKW, SWW, SOP.
-Ustawa o obronie Ojczyzny — t.j. Dz.U. 2026 poz. 1730 (✅ [VER] RZĄD 1 2026-09-16e; ⛔ poprzedni zapis „nie ma nowego t.j." był nieprawdziwy; akt pierwotny 2022 poz. 655) — ⏳ Po t.j.: Dz.U. 2025 poz. 1014, 1080; 2026 poz. 426, 635, 815 (od 4.07.2026 — art. 23: zm. art. 650); ⏳ 2026 poz. 26 (od 1.01.2027), 1123 (od 1.01.2028) — weryfikuj nowelizacje po t.j.
+Ustawa o obronie Ojczyzny — t.j. Dz.U. 2026 poz. 1730 (✅ [VER] RZĄD 1 2026-09-16e; ⛔ poprzedni zapis „nie ma nowego t.j." był nieprawdziwy; akt pierwotny 2022 poz. 655) — ⏳ Po t.j.: 2026/1733 (od 2.01.2027); ujęte w t.j. jako przyszłe: 2026/26 (od 1.01.2027), 2026/1123 (od 1.01.2028) — weryfikuj nowelizacje po t.j.
 
 
 > ⛔ **SELF-CHECK ANTY-FASADA — obowiązkowy przed wysłaniem odpowiedzi/pisma**
@@ -114,7 +114,6 @@ SŁUŻBY MUNDUROWE:
                czynności wobec żołnierzy, dyscyplina wojskowa, odpowiedzialność)
 
 SŁUŻBY SPECJALNE:
-  [✓] OK    mod-ustawa-ABW-AW-CBA-sluzby-specjalne
   [✓] NOWY  mod-ustawa-SKW-SWW
               (dodany 2026-08-13 — naprawa F-59: wojskowe odpowiedniki
                ABW/AW. Utworzenie i cele [art. 1-2, rozróżnienie
@@ -122,6 +121,7 @@ SŁUŻBY SPECJALNE:
                nadzór [art. 3/5/13/18, wieloetapowe powoływanie Szefów],
                współpraca międzynarodowa, uprawnienia operacyjne
                zasygnalizowane punktowo jako punkt startowy)
+  [✓] OK    mod-ustawa-ABW-AW-CBA-sluzby-specjalne
               (ABW i AW — Dz.U. 2026 poz. 937 t.j.; CBA — Dz.U. 2025 poz. 712 t.j. (ELI 2026-10-09); SOP;
                czynności operacyjno-rozpoznawcze, kontrola operacyjna z sądem,
                skargi: Kolegium/Sejm/RPO/ETPC; ustawa antyterrorystyczna Dz.U. 2025 poz. 194 t.j.;
@@ -133,16 +133,16 @@ SŁUŻBY SPECJALNE:
 
 INFORMACJE NIEJAWNE:
   [✓] OK    mod-ustawa-informacje-niejawne
-              (Dz.U. 2024 poz. 1612 ze zm.; klauzule ST/T/P/Z;
+              (Dz.U. 2025 poz. 1209 t.j.; klauzule ST/T/P/Z;
                postępowanie sprawdzające ABW/SKW, odmowa poświadczenia,
-               tryb zaskarżenia do WSA, cofnięcie poświadczenia)
+               odwołanie do Prezesa RM albo Szefa ABW/SKW (14 dni), dopiero
+               potem skarga do sądu administracyjnego (30 dni), cofnięcie poświadczenia)
 
 OBRONA I BEZPIECZEŃSTWO PAŃSTWA:
   [✓] OK    mod-ustawa-obrona-ojczyzny-mobilizacja
-              (t.j. Dz.U. 2026 poz. 1730, ze zm.: Dz.U. 2025 poz. 1014, 1080;
-               2026 poz. 426, 635, 815 (od 4.07.2026); ⏳ 2026 poz. 26, 1123;
-               obowiązek obrony, kwalifikacja wojskowa WKU/WKL,
-               WCR, mobilizacja, świadczenia na rzecz obrony, rekwizycja)
+              (t.j. Dz.U. 2026 poz. 1730; ⏳ zm. po t.j.: 2026 poz. 1733 od 2.01.2027;
+               obowiązek obrony, kwalifikacja wojskowa,
+               WCR i komisje lekarskie, mobilizacja, świadczenia na rzecz obrony, rekwizycja)
   [✓] OK    mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna
               (Dz.U. 2024 poz. 1907 ze zm.: Dz.U. 2025 poz. 1705 (⏳ od 1.01.2027); Dz.U. 2026 poz. 646;
                Dz.U. 2026 poz. 815 (od 4.07.2026 — art. 27: art. 5 ust. 2, 15, 38, 40, 44);
@@ -151,7 +151,7 @@ OBRONA I BEZPIECZEŃSTWO PAŃSTWA:
 
 SZCZEGÓLNE ŚRODKI ZABEZPIECZAJĄCE:
   [✓] OK    mod-ustawa-szczegolne-srodki-zabezpieczajace
-              (KOZZiD — Dz.U. 2020 poz. 2001 ze zm.;
+              (KOZZiD — Dz.U. 2022 poz. 1689 t.j. ze zm.;
                nadzór prewencyjny, izolacja sprawców najcięższych przestępstw)
 
 BROŃ CYWILNA — POZWOLENIA:

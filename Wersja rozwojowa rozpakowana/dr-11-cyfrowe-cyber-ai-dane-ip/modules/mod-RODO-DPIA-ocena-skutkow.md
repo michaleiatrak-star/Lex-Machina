@@ -27,11 +27,11 @@ WSPÓLNE ZASADY DLA MODUŁU:
 1. DPIA to proces zarządzania ryzykiem dla praw i wolności OSÓB, nie formularz do odhaczenia i nie ocena ryzyka biznesowego administratora.
 2. Wynik przesiewu progu podawaj deterministycznie: `WYMAGANA / ZALECANA / NIEWYMAGANA` + uzasadnienie per kryterium. Zakaz "raczej tak".
 3. Ryzyko szczątkowe WYSOKIE mimo środków = OBOWIĄZEK uprzednich konsultacji z UODO PRZED rozpoczęciem przetwarzania (art. 36 ust. 1).
-4. System AI wysokiego ryzyka: DPIA (RODO) i FRIA (art. 27 AI Act) NIE zastępują się wzajemnie — sprawdź kumulację obowiązków.
+4. System AI wysokiego ryzyka: DPIA (RODO) i FRIA (art. 27 AI Act) NIE zastępują się wzajemnie (w FRIA można odesłać do DPIA — art. 27 ust. 4). FRIA dotyczy tylko podmiotów publicznych, prywatnych świadczących usługi publiczne oraz systemów z zał. III pkt 5 lit. b i c; stosowana od 2.12.2027 (art. 113 lit. c).
 
 ## KROK 1 — PRÓG: CZY DPIA JEST WYMAGANA (art. 35 ust. 1, 3, 4)
 
-Trzy ścieżki — wystarczy jedna pozytywna:
+Trzy ścieżki — wystarczy jedna pozytywna. Wyjątek: przetwarzanie na podstawie przepisu prawa (art. 6 ust. 1 lit. c lub e), gdy DPIA wykonano już w ocenie skutków regulacji (art. 35 ust. 10); sprawdź też wykaz operacji zwolnionych, jeśli organ go wydał (ust. 5):
 
 ```
 Ś-1 WYKAZ UODO (art. 35 ust. 4): sprawdź AKTUALNY komunikat Prezesa UODO
@@ -76,7 +76,8 @@ Dodatkowo udokumentuj: opinię IOD (art. 35 ust. 2), konsultację z osobami, kt�
 Ryzyko szczątkowe (filar d) = WYSOKIE?
   TAK → ⛔ NIE ROZPOCZYNAJ przetwarzania. Przygotuj draft wystąpienia do
         Prezesa UODO (zakres informacji: art. 36 ust. 3 lit. a–f).
-        Wniosek SKŁADA administrator — nie moduł.
+        Wniosek SKŁADA administrator — nie moduł. Organ: do 8 tygodni od wpływu wniosku,
+        przedłużenie o 6 tygodni; bieg można zawiesić (art. 36 ust. 2).
   NIE → udokumentuj decyzję administratora o akceptacji ryzyka + datę przeglądu.
 ```
 

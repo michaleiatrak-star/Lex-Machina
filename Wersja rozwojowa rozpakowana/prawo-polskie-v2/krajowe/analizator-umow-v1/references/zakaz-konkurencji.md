@@ -13,6 +13,7 @@
 > ⛔ HARD GATE — przed podaniem art. KP lub KC dotyczących zakazu weryfikuj w ELI (RZĄD 1):
 > isap.sejm.gov.pl → Kodeks pracy (t.j. aktualny) → art. 101¹ i 101²
 > isap.sejm.gov.pl → Kodeks cywilny → art. 353¹, 483–484 (kary umowne), art. 5
+> isap.sejm.gov.pl → ustawa o ochronie konkurencji i konsumentów → art. 6–8 (zakaz między przedsiębiorcami)
 > Orzecznictwo SN dot. zakazu konkurencji: sn.pl — nie cytuj z pamięci.
 
 ## I.1 MAPA PRAWNA ZAKAZU KONKURENCJI
@@ -32,8 +33,9 @@ sn.pl → fraza "zakaz konkurencji" → aktualna linia orzecznicza
 | Pracownik–Pracodawca (podczas UoP) | art. 101¹ KP | brak wymogu | pisemna rygor nieważności | odpowiedzialność pracownika oceniaj przez reżim KP; nie zakładaj automatycznej skuteczności kary umownej wobec pracownika |
 | Pracownik–Pracodawca (po UoP) | art. 101² KP | **min. 25% wynagrodzenia — obligatoryjne** | pisemna rygor nieważności | kara umowna zasadniczo dopuszczalna wobec byłego pracownika; ustanie zakazu/zwolnienie tylko według ustawy albo wyraźnego mechanizmu umownego |
 | B2B Wykonawca–Zamawiający | KC art. 353¹ | brak wymogu ustawowego | dowolna (pisemna rekomendowana) | kara umowna + odszkodowanie |
+| Członek zarządu spółki (w czasie mandatu) | KSH art. 211 (sp. z o.o.), art. 380 (S.A.) — zakaz z mocy ustawy, bez umowy; obejmuje też co najmniej 10% udziałów lub akcji konkurenta; zgody udziela organ powołujący zarząd, chyba że umowa spółki lub statut stanowi inaczej | brak wymogu | nie dotyczy (zakaz ustawowy) | odszkodowanie; po ustaniu mandatu potrzebna umowa |
 | Sprzedaż przedsiębiorstwa / udziałów | KC art. 353¹, 55¹, 55², 555, 58; KSH art. 180 (udziały sp. z o.o.); pomocniczo UZNK art. 3, 11, 15 i 18 gdy zakaz służy czynom nieuczciwej konkurencji | brak wymogu ustawowego | zależna od czynności głównej | kara umowna / odszkodowanie / roszczenia UZNK |
-| Umowa franczyzy | KC art. 353¹ | brak wymogu | zwykle pisemna | kara umowna |
+| Umowa franczyzy | KC art. 353¹; ustawa o ochronie konkurencji i konsumentów art. 6–8 i rozporządzenie RM (Dz.U. 2023 poz. 1033) §12: porozumienie wertykalne — zakaz konkurowania nabywcy najwyżej 5 lat (dłużej tylko, gdy sprzedaje w lokalu lub na terenie dostawcy — do czasu zajmowania), a po umowie najwyżej rok, tylko lokal/teren nabywcy i ochrona know-how | brak wymogu | zwykle pisemna | kara umowna |
 | Umowa agencyjna | KC art. 764⁶–764⁸ | odpowiednia suma pieniężna, chyba że umowa stanowi inaczej albo rozwiązanie nastąpiło z przyczyn obciążających agenta | pisemna pod rygorem nieważności | kara umowna / roszczenia z umowy |
 
 > **KRYTYCZNY ALERT:** Zakaz po ustaniu zatrudnienia (UoP) bez ustalonego odszkodowania
@@ -70,15 +72,14 @@ brak ekwiwalentu:
   ustaniu umowy) zabezpieczony karą umowną.
 - SA Łódź, wyrok z 10.08.2017, I ACa 1755/16 — zweryfikowano na SAOS. Analogiczne
   rozstrzygnięcie przy umowie sprzedaży nieruchomości z zakazem konkurencji bez
-  wynagrodzenia.
+  wynagrodzenia. ⚠️ Wyrok UCHYLONY przez SN 5.03.2019, II CSK 58/18 (SN dopuścił zakaz bez odrębnego
+  wynagrodzenia, ale wymagał oceny, czy czas, zasięg i sankcja nie są nadmierne) — powołuj wyrok SN, nie SA.
 - SA Kraków, wyrok z 24.04.2019, I ACa 467/18 — zweryfikowano na
   orzeczenia.krakow.sa.gov.pl. ⚠️ UWAGA PRZY CYTOWANIU: w tej konkretnej sprawie sąd
-  orzekł na niekorzyść strony powołującej się na "ekwiwalent" (rabat zależny od
-  jednostronnie ustalanego cennika sprzedawcy — uznany za pozorny, nie realny
-  ekwiwalent), ALE sąd w uzasadnieniu SAM POTWIERDZA, że pogląd liberalny jest
-  "przeważający obecnie w judykaturze". Nie cytować tego wyroku jako reprezentanta
-  odrębnego, surowszego nurtu — to nieprecyzyjne uproszczenie spotykane we
-  wtórnych źródłach (poradnikach, blogach), niepotwierdzone pełną treścią orzeczenia.
+  stanął po stronie NURTU SUROWSZEGO: podzielił w pełni pogląd z III CKN 579/01 i uznał
+  trzyletni zakaz po ustaniu umowy o dzieło, z karą umowną, za NIEWAŻNY z braku realnego
+  ekwiwalentu (rabat od jednostronnie ustalanego cennika nie jest ekwiwalentem).
+  Nie cytować go na poparcie nurtu dopuszczającego zakaz nieodpłatny.
 
 **Granica obowiązująca niezależnie od odpłatności** — SN, wyrok z 5.03.2019, II CSK
 58/18. Fragment zweryfikowany bezpośrednio na sn.pl (pełna treść uzasadnienia, nie
@@ -103,9 +104,9 @@ odszkodowanie co najmniej w wysokości z art. 101² §3 KP należy się nawet be
 CAŁOŚCIOWA OCENA proporcjonalności z II CSK 58/18 (cztery czynniki wskazane powyżej,
 ocenione łącznie, nie pojedynczo) — a nie sama odpłatność. Brak ekwiwalentu w B2B jest
 dopuszczalny w świetle przeważającego nurtu orzeczniczego, o ile całościowa ocena nie
-wskazuje na "skutek dławiący" wobec strony zobowiązanej. Odrębny, starszy pogląd
-surowszy (SN III CKN 579/01 z 2003 r.) bywa przywoływany jako punkt odniesienia
-historyczny — traktować z ostrożnością jako samodzielną podstawę argumentacji.
+wskazuje na "skutek dławiący" wobec strony zobowiązanej. Pogląd surowszy (SN III CKN 579/01
+z 2003 r.: długi zakaz po ustaniu umowy bez ekwiwalentu jest nieważny) jest nadal
+stosowany (SA Kraków, I ACa 467/18, 2019) — wskaż klientowi to ryzyko.
 
 ---
 
@@ -114,6 +115,8 @@ historyczny — traktować z ostrożnością jako samodzielną podstawę argumen
 ```
 KROK 1 — FORMA:
   UoP: czy forma pisemna? (rygor nieważności art. 101³ KP)
+  UoP po ustaniu: czy pracownik miał dostęp do szczególnie ważnych informacji, których
+    ujawnienie mogłoby narazić pracodawcę na szkodę? (przesłanka z art. 101² §1 KP)
   B2B: forma dowolna, ale pisemna = dowód
 
 KROK 2 — ZAKRES PRZEDMIOTOWY:
@@ -137,10 +140,12 @@ KROK 3 — ZAKRES TERYTORIALNY:
 
 KROK 4 — CZAS TRWANIA:
   UoP: KP nie określa max — SN dopuszcza rozmaite okresy; oceniaj proporcjonalność
-  B2B: brak limitu ustawowego → granica: art. 5 KC i art. 353¹ KC
+  B2B: brak limitu w KC → granica: art. 5 i art. 353¹ KC oraz art. 6–8 ustawy o ochronie
+    konkurencji i konsumentów (nieważność bez uprzedniej decyzji Prezesa UOKiK, II CSK 58/18)
   Praktyka: 6–24 miesiące akceptowalne; powyżej 3 lat → ryzyko unieważnienia
   ⚠️ ODRĘBNY SCENARIUSZ (nie mylić z "zbyt długim"): BRAK wskazania
-  jakiegokolwiek okresu / zakaz "bezterminowy" → NIEWAŻNOŚĆ AUTOMATYCZNA,
+  jakiegokolwiek okresu / zakaz "bezterminowy" w UoP po ustaniu → NIEWAŻNOŚĆ AUTOMATYCZNA
+  (w B2B nie: zobowiązanie bezterminowe ciągłe wygasa po wypowiedzeniu, art. 365¹ KC),
   bez oceny proporcjonalności — patrz Pułapka ZK-9 (SN I PK 453/02)
 
 KROK 5 — ODSZKODOWANIE (zakaz post-contractual):
@@ -202,10 +207,10 @@ MECHANIZM:
 
 STAN PRAWNY (weryfikuj najpierw KP w ELI (RZĄD 1), a orzecznictwo wyłącznie w oficjalnych bazach SN/sądów):
   Zwolnienie z zakazu = pracodawca traci prawo do egzekwowania zakazu od dnia zwolnienia
-  ALE: Pracownik zachowuje prawo do odszkodowania za okres, w którym rzeczywiście
-  przestrzegał zakazu i poniósł straty (utracone szanse)
+  ALE: bez umownego prawa odstąpienia, wypowiedzenia lub warunku rozwiązującego jednostronne
+  zwolnienie nie zwalnia z zapłaty odszkodowania za cały umówiony okres (SN, uchwała III ZP 7/01)
   Orzecznictwo SN (szukaj w sn.pl: "zwolnienie z zakazu konkurencji odszkodowanie") — stosuj tylko po weryfikacji sygnatury i tezy:
-  pracownik może żądać odszkodowania za straty poniesione w okresie faktycznego przestrzegania
+  odszkodowanie nie zależy od wykazania szkody pracownika (SN, I PKN 402/00)
 
 REKOMENDACJA DLA PRACOWNIKA:
   „§X. Pracodawca może zwolnić Pracownika z zakazu konkurencji, jednak:
@@ -285,6 +290,10 @@ WYMOGI USTAWOWE (zakaz po ustaniu umowy agencyjnej):
   jeżeli nie określono wysokości, należy się suma odpowiednia do korzyści dającego
   zlecenie i utraconych możliwości zarobkowych agenta. Ustawa nie przewiduje
   sztywnego minimum 1/3 prowizji.
+□ Odwołanie zakazu: pisemnie, najpóźniej w dniu rozwiązania umowy; dający zlecenie jest
+  zwolniony z zapłaty dopiero po 6 miesiącach od odwołania (art. 764⁷ KC)
+□ Agent, który wypowiedział umowę z winy dającego zlecenie, zwalnia się z zakazu pisemnym
+  oświadczeniem przed upływem miesiąca od wypowiedzenia (art. 764⁸ KC)
 
 SKUTEK BRAKÓW:
   Brak formy pisemnej, przekroczenie 2 lat albo zbyt szeroki zakres → wysokie ryzyko
@@ -307,6 +316,8 @@ SYTUACJA:
 ANALIZA:
   Zakaz konkurencji ≠ zakaz pracy → pracownik może pracować u niebędącego konkurentem
   Zasiłek: PUP może uznać, że pracownik "jest dostępny na rynku pracy" mimo zakazu
+  ⚠️ Odszkodowanie karencyjne to przychód: gdy przekracza miesięcznie połowę minimalnego wynagrodzenia, wyłącza
+  status bezrobotnego, a z nim zasiłek (art. 2 ustawy o rynku pracy i służbach zatrudnienia, Dz.U. 2026 poz. 1575)
   → Weryfikuj urzędowo: ISAP + praca.gov.pl / właściwy urząd pracy; nie opieraj się na poradnikach prywatnych
 
 PUŁAPKA: Pracodawca stosuje zakaz jako "karę" po zwolnieniu, by utrudnić znalezienie pracy
@@ -396,6 +407,9 @@ ZASTOSOWANIE DO B2B (art. 353¹ KC):
   prawa zobowiązań, nie specyficzna dla zakazu konkurencji) — silny,
   ale odrębny argument od tego z UoP, wymaga own analizy przy
   konkretnej umowie B2B.
+  Podstawa wyjścia: art. 365¹ KC — zobowiązanie bezterminowe ciągłe można
+  wypowiedzieć w terminach umownych, ustawowych lub zwyczajowych,
+  a w ich braku wygasa niezwłocznie po wypowiedzeniu.
 
 DALEJ IDĄCE ORZECZENIE (KONTEKST NIESYMETRYCZNY B2B — dot. INNEGO
 aspektu, nie mylić z powyższym): orzecznictwo SN dot. NIESYMETRYCZNEGO
@@ -604,6 +618,8 @@ FORMA I ZAWARCIE:
   (Zawarta po = brak podstawy do zakazu za okres przed podpisaniem)
 
 TREŚĆ OBLIGATORYJNA:
+□ Dostęp pracownika do szczególnie ważnych informacji (art. 101² §1 KP) — wskazany w umowie
+  i możliwy do wykazania (tylko zakaz po ustaniu stosunku pracy)
 □ Definicja "działalności konkurencyjnej" — precyzyjna (ZK-1)
 □ Zakres terytorialny (Pułapka ZK-1)
 □ Czas obowiązywania zakazu (Pułapka ZK-1) — WSKAZANY WPROST, nie
@@ -670,7 +686,9 @@ a
 2. Za każdy miesiąc obowiązywania zakazu Pracodawca wypłaci Pracownikowi
    odszkodowanie w wysokości [X]% (nie mniej niż 25%) wynagrodzenia
    brutto otrzymywanego przez Pracownika przed ustaniem stosunku pracy,
-   uśrednionego z ostatnich [3/6] miesięcy.
+   uśrednionego z ostatnich [3/6] miesięcy, łącznie nie mniej niż 25% wynagrodzenia
+   otrzymanego przed ustaniem stosunku pracy przez okres odpowiadający
+   okresowi obowiązywania zakazu.
 3. Odszkodowanie płatne jest do [10] dnia każdego miesiąca kalendarzowego
    na rachunek bankowy Pracownika: [IBAN].
 
@@ -749,7 +767,7 @@ CZAS:
   ✅ Do 12 miesięcy (+)
   ⚠ 12–24 miesięcy (-)
   ❌ Powyżej 3 lat (ZAKWESTIONUJ)
-  ❌❌ Brak wskazanego okresu / "bezterminowo" (NIEWAŻNY AUTOMATYCZNIE —
+  ❌❌ Brak wskazanego okresu / "bezterminowo" (UoP po ustaniu: NIEWAŻNY AUTOMATYCZNIE; B2B: wypowiedz, art. 365¹ KC —
        ZK-9, silniejszy argument niż zwykłe "ZAKWESTIONUJ" powyżej)
 
 ODSZKODOWANIE (UoP zakaz post-contractual):
@@ -763,7 +781,8 @@ KARA UMOWNA:
 
 MOŻLIWOŚĆ ZWOLNIENIA:
   ✅ Zwolnienie = jednorazowe odszkodowanie za cały okres (+)
-  ❌ Zwolnienie = utrata odszkodowania od dnia zwolnienia (NEGOCJUJ)
+  ❌ Zwolnienie = utrata odszkodowania od dnia zwolnienia (NEGOCJUJ; bez wyraźnego zapisu w umowie
+     taki skutek nie następuje — III ZP 7/01)
 
 WYNIK OGÓLNY:
   4+ ✅ → zakaz akceptowalny
@@ -791,9 +810,13 @@ WYNIK OGÓLNY:
    zakaz przestaje obowiązywać (art. 101² §2 KP), a roszczenie o zapłatę zostaje.
 2. Nieograniczony zakres (przedmiotowy, terytorialny, czasowy) = zakaz
    nieważny lub bezskuteczny przy kontroli sądowej (art. 58 KC/art. 353¹
-   KC) — każdy z trzech wymiarów musi mieć wyraźną granicę. ⚠️ Rozróżnij:
+   KC) — każdy z trzech wymiarów musi mieć wyraźną granicę. Wyjątek B2B:
+   nadmierny zakaz swobodnie uzgodniony przez równorzędne strony sąd może
+   ograniczyć do dopuszczalnego zakresu (art. 58 §3 KC, SN II CSK 58/18), więc
+   nie zakładaj, że zakaz odpadnie w całości. ⚠️ Rozróżnij:
    zakaz ZBYT DŁUGI podlega OCENIE sędziowskiej proporcjonalności (wynik
-   niepewny), podczas gdy zakaz BEZTERMINOWY/BEZ WSKAZANEGO OKRESU jest
+   niepewny), podczas gdy zakaz BEZTERMINOWY/BEZ WSKAZANEGO OKRESU w UoP po ustaniu
+   (nie w B2B — tam art. 365¹ KC) jest
    NIEWAŻNY AUTOMATYCZNIE, z mocy samego prawa (SN I PK 453/02) — patrz
    Pułapka ZK-9, dodana 2026-07-17.
 3. Wyłączenie miarkowania nie działa: art. 484 §2 KC ma charakter

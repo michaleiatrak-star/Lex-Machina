@@ -110,7 +110,8 @@ duplikacji treści w tym module.
 Art. 27 KK — eksperyment (poznawczy, medyczny, techniczny, ekonomiczny) —
   dopuszczalny gdy spodziewana korzyść ma istotne znaczenie, a przewidywane
   osiągnięcie wyniku i celowość oraz sposób przeprowadzenia są zasadne w
-  świetle aktualnego stanu wiedzy
+  świetle aktualnego stanu wiedzy; bez zgody należycie poinformowanego
+  uczestnika eksperyment jest niedopuszczalny (§ 2)
 Zgoda pokrzywdzonego — kontratyp pozaustawowy (nieskodyfikowany wprost),
   uznawany w doktrynie/orzecznictwie dla dóbr, którymi dysponent może
   swobodnie rozporządzać (np. mienie) — NIE działa dla życia (zgoda na
@@ -122,6 +123,9 @@ Ryzyko sportowe/nowatorskie — kontratyp pozaustawowy, dla czynności
 ### FORMY WINY WYŁĄCZAJĄCE ODPOWIEDZIALNOŚĆ (art. 28-31 KK) ###
 Art. 28 — błąd co do okoliczności stanowiącej znamię czynu — sprawca nie
   popełnia przestępstwa, jeśli błąd jest usprawiedliwiony
+Art. 29 — usprawiedliwione błędne przekonanie, że zachodzi okoliczność
+  wyłączająca bezprawność albo winę — nie popełnia przestępstwa; przy błędzie
+  nieusprawiedliwionym sąd MOŻE nadzwyczajnie złagodzić karę
 Art. 30 — błąd co do bezprawności (usprawiedliwiona nieświadomość, że
   czyn jest zabroniony) — wyłącza winę, jeśli błąd usprawiedliwiony
 Art. 31 — niepoczytalność (§1, całkowite zniesienie zdolności rozpoznania
@@ -149,11 +153,14 @@ Art. 31 — niepoczytalność (§1, całkowite zniesienie zdolności rozpoznania
 ```
 START: Czy doszło do zaboru cudzej rzeczy ruchomej?
 │
-├─ NIE → Nie ma kradzieży jako podstawy. Sprawdź inne bloki.
+├─ NIE → Nie ma kradzieży jako podstawy. Wymuszenie wydania mienia przemocą lub
+│        groźbą → ART. 282 KK (poniżej); poza tym sprawdź inne bloki.
 │
 └─ TAK ↓
 
-CZY UŻYTO PRZEMOCY, GROŹBY LUB PODSTĘPU?
+CZY UŻYTO PRZEMOCY WOBEC OSOBY, GROŹBY JEJ NATYCHMIASTOWEGO UŻYCIA ALBO
+DOPROWADZONO CZŁOWIEKA DO STANU NIEPRZYTOMNOŚCI LUB BEZBRONNOŚCI?
+(sam podstęp to nie rozbój — sprawdź art. 286 KK)
 │
 ├─ NIE → przejdź do WĘZŁA WARTOŚCI [A.1-W]
 │
@@ -165,12 +172,15 @@ CZY UŻYTO PRZEMOCY, GROŹBY LUB PODSTĘPU?
 │   (przemoc = narzędzie do kradzieży)
 │   └─ → ART. 280 §1 KK — ROZBÓJ
 │        Kara: 2–15 lat pozbawienia wolności
-│        Czy użyto broni / noża / działania zagrażającego życiu?
+│        Czy użyto broni palnej / noża / podobnie niebezpiecznego przedmiotu / środka
+│        obezwładniającego albo działania bezpośrednio zagrażającego życiu — także przez
+│        inną osobę, z którą sprawca działa wspólnie?
 │        ├─ TAK → ART. 280 §2 KK — ROZBÓJ KWALIFIKOWANY
 │        │   ⚠️ „inne podobnie niebezpieczne narzędzie" — ocenia sąd
 │        │   Weryfikuj aktualną linię SN: sn.pl
 │        │   Kara: 3–20 lat pozbawienia wolności
-│        └─ NIE → pozostaje §1 (2–15 lat)
+│        └─ NIE → pozostaje §1 (2–15 lat); wypadek mniejszej wagi (art. 283 KK,
+│            także przy §1): 3 miesiące – 5 lat PW
 │
 ├─ PO zaborze, cel: UTRZYMANIE SIĘ W POSIADANIU zabranej rzeczy
 │   (przemoc = reakcja na próbę odebrania / zatrzymania)
@@ -183,9 +193,11 @@ CZY UŻYTO PRZEMOCY, GROŹBY LUB PODSTĘPU?
 │        │   → Kara: 3 miesiące – 5 lat PW
 │        └─ NIE → pozostaje 1–10 lat
 │
-└─ PO zaborze, cel: WYMUSZENIE rozporządzenia mieniem / zaprzestania działalności
+└─ Cel: WYMUSZENIE rozporządzenia mieniem / zaprzestania lub ograniczenia
+    działalności (zabór rzeczy NIE jest wymagany)
     └─ → ART. 282 KK — WYMUSZENIE ROZBÓJNICZE
-         Kara: 1–10 lat pozbawienia wolności
+         Kara: 1–10 lat pozbawienia wolności; wypadek mniejszej wagi
+         (art. 283 KK): 3 miesiące – 5 lat PW
          ⚠️ Źródło: Dz.U. 2026 poz. 1342 t.j. — weryfikuj w ELI (RZĄD 1)
          ⚠️ WĘZEŁ GRANICZNY 282 vs 191 §2 KK:
          → 282: żądanie mienia + przemoc/groźba
@@ -199,6 +211,10 @@ CZY UŻYTO PRZEMOCY, GROŹBY LUB PODSTĘPU?
 ### WĘZEŁ WARTOŚCI [A.1-W] — Kradzież bez przemocy
 
 ```
+NAJPIERW: czy kradzież była SZCZEGÓLNIE ZUCHWAŁA (art. 278 § 3a KK: 6 miesięcy –
+8 lat) albo przedmiotem była broń, amunicja, materiały lub przyrządy wybuchowe?
+→ TAK: art. 119 KW nie stosuje się bez względu na wartość (art. 130 § 1 pkt 2 i § 2 KW)
+
 JAKA JEST WARTOŚĆ SKRADZIONEGO MIENIA?
 ⚠️ Aktualny próg 800 zł obowiązuje od 01.10.2023 — re-ver F-135: ELI/API Sejmu, Dz.U. 2025 poz. 734, 2026-08-28; aktualny t.j. Dz.U. 2026 poz. 1372 — art. 119 § 1 (800 zł) potwierdzony 2026-10-31
 ⚠️ UWAGA art. 115 §5–6 KK: mienie znacznej wartości (>200 000 zł) i wielkiej wartości (>1 000 000 zł) — kwoty zamrożone od 2010 r., niezmienione w Dz.U. 2026 poz. 1342 — jednak realna siła nabywcza dramatycznie spadła (200k = 42x min. wynagrodzenie 2026 vs 152x w 2010). Przy sprawach granicznych zawsze weryfikuj w aktualnym t.j. KK.
@@ -217,6 +233,7 @@ JAKA JEST WARTOŚĆ SKRADZIONEGO MIENIA?
 └─ Kradzież z włamaniem (przełamano zabezpieczenie)?
     └─ → ART. 279 §1 KK — bez względu na wartość mienia
          Kara: 1–10 lat pozbawienia wolności
+         Wypadek mniejszej wagi (art. 283 KK): 3 miesiące – 5 lat PW
          BRAK PROGU PRZEPOŁOWIENIA — wartość mienia nieistotna dla kwalifikacji
 ```
 
@@ -238,7 +255,7 @@ Sprawdź WSZYSTKIE jednocześnie:
 │
 ├─ WSZYSTKIE TAK → SUMUJ WARTOŚCI
 │   Suma > 800 zł → art. 278 §1 KK (PRZESTĘPSTWO)
-│   Suma ≤ 800 zł → art. 119 §1 KW (WYKROCZENIE, choć ciągłe)
+│   Suma ≤ 800 zł → art. 119 §1 KW (WYKROCZENIE; czyn ciągły z art. 12 KK nie dotyczy wykroczeń — zbieg: art. 9 KW)
 │
 └─ KTÓRAKOLWIEK NIE → brak czynu ciągłego z § 1; sprawdź art. 12 § 2 KK:
     ≥2 umyślne wykroczenia przeciwko mieniu w krótkich odstępach czasu,
@@ -272,7 +289,7 @@ UWAGA KLUCZOWA:
 | Min. kara | 3 miesiące | brak (grzywna) | 2 lata | 1 rok | 1 rok |
 | Max. kara | 5 lat | areszt 30 dni | 15 lat | 10 lat | 10 lat |
 | KRK | TAK | NIE (chyba że skazanie na areszt) | TAK | TAK | TAK |
-| Czyn ciągły | TAK (art. 12 §1) | TAK (sumowanie) | NIE dotyczy | NIE dotyczy | NIE dotyczy |
+| Czyn ciągły | TAK (art. 12 §1) | TAK (sumowanie) | możliwy; bez sumowania wartości (brak progu); przy zamachu na dobro osobiste — tylko ten sam pokrzywdzony | jak art. 280 | jak art. 280 |
 
 ---
 
@@ -303,7 +320,7 @@ integralność/funkcjonalność CUDZEJ rzeczy?
    │  ⛔ ZAWSZE weryfikuj aktualny próg w ELI (RZĄD 1) przed sprawą, to "czyn
    │  przepołowiony" o historycznie zmiennej granicy)
    │   → WYKROCZENIE — ART. 124 §1 KW — areszt, ograniczenie wolności
-   │     albo grzywna. Ściganie NA WNIOSEK pokrzywdzonego. Karalne też
+   │     albo grzywna. Ściganie na ŻĄDANIE pokrzywdzonego (§ 3). Karalne też
    │     usiłowanie, podżeganie, pomocnictwo.
    │
    └─ Szkoda PRZEKRACZA 800 zł

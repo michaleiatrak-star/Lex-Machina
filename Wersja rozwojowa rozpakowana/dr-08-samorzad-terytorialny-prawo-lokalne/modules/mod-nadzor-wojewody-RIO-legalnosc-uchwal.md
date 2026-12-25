@@ -52,35 +52,49 @@ JST podjęła uchwałę/zarządzenie → doręczenie Wojewodzie
   ↓ [30 dni od doręczenia uchwały wojewodzie — art. 91 ust. 1 USG] Wojewoda może:
     A. Nie podjąć działań (milczenie = akceptacja)
     B. Wystąpić z wnioskiem o wyjaśnienia
-    C. Stwierdzić nieważność (całość / część) — ROZSTRZYGNIĘCIE NADZORCZE
+    C. Stwierdzić nieważność (całość / część) — ROZSTRZYGNIĘCIE NADZORCZE;
+       przy nieistotnym naruszeniu prawa — tylko wskazanie naruszenia, bez nieważności (art. 91 ust. 4)
       D. Wstrzymać wykonanie w toku postępowania nadzorczego (art. 91 ust. 2); po 30 dniach — tylko skarga do WSA (art. 93)
 
 ROZSTRZYGNIĘCIE NADZORCZE stwierdzające nieważność:
-  → Skutek: uchwała traci moc ze skutkiem ex tunc (od momentu podjęcia)
-     LUB ex nunc — zależy od orzeczenia (weryfikuj orzecznictwo)
-  → JST może zaskarżyć rozstrzygnięcie do WSA: 30 dni od doręczenia
+  → Skutek: wykonanie uchwały wstrzymane z mocy prawa z dniem doręczenia rozstrzygnięcia (art. 92 ust. 1);
+     uchwała sprzeczna z prawem jest nieważna (art. 91 ust. 1), a rozstrzygnięcie staje się prawomocne
+     po terminie do skargi albo z oddaleniem / odrzuceniem skargi (art. 98 ust. 5)
+  → Utrata mocy dopiero z dniem orzeczenia dotyczy wyroku sądu o niezgodności z prawem po roku od podjęcia
+     aktu, który nie jest prawem miejscowym i był przedłożony w terminie (art. 94)
+  → JST może zaskarżyć rozstrzygnięcie do WSA: 30 dni od doręczenia; WYJĄTEK — uchwała rady gminy o referendum
+     w sprawie odwołania wójta: 14 dni (art. 24a ust. 3 ustawy o referendum lokalnym, t.j. Dz.U. 2025 poz. 472)
   → WSA bada wyłącznie LEGALNOŚĆ (nie celowość, nie zasadność)
 
 Po upływie 30-dniowego terminu nadzorczego:
   → Uchwała staje się ostateczna w sferze nadzorczej
-  → Pozostaje skarga do WSA (art. 101 USG) na wniosek podmiotu z interesem prawnym
+  → Pozostaje skarga do WSA: organu nadzoru (art. 93 ust. 1 USG) albo podmiotu, którego interes prawny
+     lub uprawnienie naruszono (art. 101 USG; nie, gdy sąd już orzekał w sprawie i skargę oddalił)
 ```
 
 ### Nadzór RIO — zakres
 
 ```
 RIO sprawuje nadzór nad:
-  □ Uchwałami budżetowymi (projekt budżetu, budżet, zmiany)
+  (art. 11 ust. 1 ustawy o RIO)
+  □ Uchwałami budżetowymi (procedura uchwalania, budżet, zmiany)
   □ Wieloletnią Prognozą Finansową (WPF)
-  □ Uchwałami o zaciąganiu zobowiązań długoterminowych
-  □ Sprawozdaniami z wykonania budżetu
+  □ Zaciąganiem zobowiązań wpływających na dług publiczny JST i udzielaniem pożyczek
+  □ Zasadami i zakresem dotacji z budżetu JST
+  □ Uchwałami o podatkach i opłatach lokalnych, do których stosuje się Ordynację podatkową
+  □ Absolutorium
+  (projekt budżetu i sprawozdanie z wykonania budżetu RIO tylko opiniuje — art. 13 pkt 3 i 5)
 
 UCHWAŁA RIO stwierdzająca nieważność uchwały budżetowej:
   → JST zaskarża do sądu administracyjnego — WSA w I instancji (art. 98 ust. 1 USG; analogicznie USP, USW)
   → Termin: 30 dni od doręczenia (art. 98 ust. 1 USG)
+  → Wcześniej izba wskazuje nieprawidłowości i termin ich usunięcia; zawiesza to bieg 30 dni z art. 91 ust. 1 USG
+     na nie dłużej niż 30 dni, a nieważność orzeka się dopiero po bezskutecznym terminie (art. 12 ustawy o RIO)
 
 OPINIA RIO (obowiązkowa, niewiążąca):
-  → O projekcie budżetu, możliwości spłaty zadłużenia, emisji obligacji
+  → O projekcie budżetu i WPF, sprawozdaniu z wykonania budżetu, możliwości spłaty kredytu, pożyczki i wykupu
+     papierów wartościowych (art. 13 ustawy o RIO)
+  → Odwołanie od uchwały składu orzekającego: do kolegium izby w 14 dni od doręczenia (art. 20 ust. 1)
 ```
 
 ---

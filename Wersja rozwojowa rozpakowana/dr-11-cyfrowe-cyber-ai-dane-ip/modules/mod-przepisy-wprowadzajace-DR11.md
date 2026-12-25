@@ -14,21 +14,21 @@ source_policy: "RZĄD 1 only"
 
 ## Kiedy sięgać
 
-Umowy, reklamacje, postępowania, rezerwacje częstotliwości, numeracja albo pozwolenia radiowe sprzed wejścia w życie PKE (art. 1: po 3 miesiącach od ogłoszenia, z wyjątkami).
+Umowy, reklamacje, postępowania, rezerwacje częstotliwości, numeracja albo pozwolenia radiowe sprzed wejścia w życie PKE (10.11.2024 — art. 1: po upływie 3 miesięcy od ogłoszenia, z wyjątkami).
 
 ## Reguły
 
 | Kwestia | Reguła | Przepis |
 |---|---|---|
-| Uchylenie | Prawo telekomunikacyjne z 16.07.2004 | art. 68 |
+| Uchylenie | Prawo telekomunikacyjne z 16.07.2004; część przepisów (m.in. dział VIIa o bezpieczeństwie sieci) z wejściem w życie wdrożenia NIS 2, czyli od 3.04.2026 (2026/252, art. 21 uchylił ust. 3); obowiązki z działu VIIa przedsiębiorca telekomunikacyjny wykonuje na dotychczasowych zasadach do rozpoczęcia obowiązków z rozdz. 3 KSC (2026/252 art. 33 ust. 5) | art. 68 |
 | Opłata telekomunikacyjna, urządzenia radiowe | reguły przejściowe (urządzenia radiowe do 31.12.2035) | art. 69–71 |
-| Umowy o usługi telekomunikacyjne zawarte wcześniej | stosuje się PKE z wyłączeniami (m.in. art. 285–290, 293 PKE) | art. 80 |
+| Umowy o usługi telekomunikacyjne zawarte wcześniej | stosuje się PKE z wyłączeniami (art. 285–290, 293 PKE; przy wypowiedzeniu przed końcem okresu z winy abonenta lub przez abonenta także art. 304 i 309 — roszczenie według dawnej umowy, do wysokości ulgi pomniejszonej proporcjonalnie, ust. 4) | art. 80 |
 | Reklamacje | do zdarzeń sprzed wejścia w życie — przepisy dotychczasowe | art. 85 |
 | Przeniesienie numeru, wykaz połączeń | — | art. 82–83 |
 | Rejestry, analizy rynku, postępowania UKE | — | art. 75–79, 97–99, 107–109 |
 | Częstotliwości i numeracja | plany, rezerwacje, przetargi, przydziały | art. 86–90 |
 | Pozwolenia radiowe, świadectwa operatora | — | art. 91–95 |
-| Zgody na marketing (spam, urządzenia końcowe) | zebrane według przepisów dotychczasowych zachowują ważność pod warunkami z przepisu | art. 100 |
+| Zgody na marketing (spam, urządzenia końcowe) | zebrane według przepisów dotychczasowych zachowują ważność tylko, jeżeli pierwotny sposób wyrażenia zgody odpowiada warunkom PKE | art. 100 |
 
 ## Powiązania
 

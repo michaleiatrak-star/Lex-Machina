@@ -11,7 +11,8 @@
 > isap.sejm.gov.pl → Kodeks pracy (t.j. aktualny) → art. 22 §1, §1¹, §1² (test stosunku pracy
 >   + wprost wyrażony zakaz zastępowania umowy o pracę umową cywilnoprawną — patrz niżej)
 > isap.sejm.gov.pl → Kodeks cywilny → art. 66–70 (oferta i przyjęcie), 353¹, 734–751 (zlecenie), 627–646 (dzieło)
-> isap.sejm.gov.pl → ustawa o systemie ubezpieczeń społecznych → art. 8 ust. 2a (zbieg tytułów)
+> isap.sejm.gov.pl → ustawa o systemie ubezpieczeń społecznych → art. 6 ust. 1 pkt 1 i art. 8 ust. 1 (pracownik);
+>   art. 8 ust. 2a tylko przy umowie z własnym pracodawcą albo pracy na jego rzecz
 > Orzecznictwo SN dot. kwalifikacji: sn.pl / orzeczenia.ms.gov.pl — nie cytuj z pamięci.
 
 ## G.1 KWALIFIKACJA: B2B vs STOSUNEK PRACY
@@ -39,7 +40,7 @@ WYNIK TESTU:
   3–4 cechy → strefa szara — OSTRZEŻENIE; zidentyfikuj i rekomenduj korektę
   5–8 cech  → pseudosamozatrudnienie; ALERT KRYTYCZNY:
               → ryzyko: PIP/ZUS może zakwalifikować jako UoP
-              → skutki: zaległe składki ZUS za okres nieprzedawniony + odsetki + sankcje; termin przedawnienia weryfikuj w ustawie o SUS
+              → skutki: zaległe składki ZUS za okres nieprzedawniony + odsetki + sankcje; przedawnienie: 5 lat od wymagalności (art. 24 ust. 4 ustawy o SUS, z zastrzeżeniem ust. 5–6)
               → podstawa: art. 22 §1¹ KP (nazwa umowy nie decyduje o jej
                 charakterze) + art. 22 §1² KP (⭐ dodane 2026-09-27, FAZA
                 3E/F-205 — dotąd niecytowany w tym module mimo że to
@@ -48,7 +49,8 @@ WYNIK TESTU:
                 umowy o pracę umową cywilnoprawną przy zachowaniu
                 warunków wykonywania pracy, określonych w § 1” — ✅ [VER:
                 ELI (api.sejm.gov.pl), t.j. Dz.U. 2026 poz. 1245, art. 22
-                §1², 2026-09-27]) + art. 8 ust. 2a ustawy o SUS
+                §1², 2026-09-27]) + art. 6 ust. 1 pkt 1
+                i art. 8 ust. 1 ustawy o SUS (pracownik)
 
 ⭐⭐ AKTUALIZACJA STAWKI TESTU (od 08.07.2026, Dz.U. 2026 poz. 473) —
 dodane 2026-07-20: wynik ALERT KRYTYCZNY (5-8 cech) NIE OZNACZA już
@@ -72,6 +74,9 @@ BEZ POŚREDNICTWA sądu. Kluczowe dla OCENY RYZYKA w tym module:
     inspektora usunięcia nieprawidłowości — czyli podmiot DOSTAJE
     najpierw szansę na dobrowolną korektę (patrz G.1B niżej — jak
     faktycznie skorygować, nie deklaratywnie)
+  □ OKNO 12 MIESIĘCY (do 8.07.2027): kto dobrowolnie zawrze umowę o pracę z osobą zatrudnioną przed
+    8.07.2026 na umowie cywilnoprawnej, nie odpowiada z art. 281 § 1 pkt 1 KP (art. 16 ustawy z Dz.U.
+    2026 poz. 473) — dotyczy tylko tej odpowiedzialności, nie zaległych składek ani roszczeń
   □ TO OZNACZA: raport z tego testu, przy wyniku 5-8 cech, MUSI teraz
     informować klienta o RYZYKU ADMINISTRACYJNYM (szybszym, bez etapu
     sądowego) obok dotychczasowego ryzyka sądowego/ZUS-owego
@@ -80,7 +85,7 @@ BEZ POŚREDNICTWA sądu. Kluczowe dla OCENY RYZYKA w tym module:
 **Weryfikacja online obowiązkowa:**
 ```
 1. ELI (RZĄD 1) → Kodeks pracy → art. 22
-2. ELI (RZĄD 1) → ustawa z 13.10.1998 o systemie ubezpieczeń społecznych → art. 8 ust. 2a
+2. ELI (RZĄD 1) → ustawa z 13.10.1998 o systemie ubezpieczeń społecznych → art. 6 ust. 1 pkt 1, art. 8 ust. 1 i 2a, art. 24 ust. 4
 3. Oficjalnie: pip.gov.pl → aktualne stanowiska/komunikaty kontrolne; ISAP → art. 22 KP
 ```
 
@@ -229,6 +234,8 @@ PRÓBY OBEJŚCIA przepisów o CZASIE PRACY/nadgodzinach (nie tylko
 przepisów o stosunku pracy jako takim) — SANKCJA: grzywna od 2000 zł
 do 60 000 zł (art. 281 § 1 KP, t.j. Dz.U. 2026 poz. 1245; zob. sekcja 6.3
 mod-ustawa-PIP-inspekcja-pracy.md).
+SKŁADKI ZUS: wykonawca zlecenia lub dzieła zawartego z własnym pracodawcą (albo
+wykonywanego na jego rzecz) jest traktowany jak pracownik — art. 8 ust. 2a ustawy o SUS.
 ```
 
 ---
@@ -430,6 +437,8 @@ PROBLEM: "Wykonawca przenosi na Zamawiającego wszelkie majątkowe prawa autorsk
           → brak wynagrodzenia za przeniesienie → art. 43 PrAut: jeśli z umowy nie wynika
             nieodpłatność, twórcy należy się wynagrodzenie "godziwe i odpowiednie" (ust. 1–2);
             art. 43 nie stosuje się do programów komputerowych (art. 77 ust. 1 PrAut)
+          → umowa bez formy pisemnej (np. mailem) → przeniesienie praw NIEWAŻNE (art. 53 PrAut);
+            ta sama forma dla licencji wyłącznej (art. 67 ust. 5)
 
 WERYFIKUJ: ELI (RZĄD 1) → ustawa z 4.02.1994 o prawie autorskim → art. 41, 43, 45, 65
 
@@ -453,6 +462,8 @@ PROBLEM: Termin płatności powyżej 60 dni w transakcjach handlowych
          → TWARDY LIMIT 60 dni (bez wyjątku) gdy dłużnikiem jest DUŻE PRZEDSIĘBIORSTWO,
            a wierzycielem jest MŚP (art. 7 ust. 2a ustawy)
          → Strony B2B symetryczne mogą umówić >60 dni jeśli nie jest rażąco nieuczciwe
+         → DŁUŻNIK – PODMIOT PUBLICZNY: maks. 30 dni od doręczenia faktury,
+           podmiot leczniczy 60 dni (art. 8 ust. 2 ustawy)
 
 WERYFIKUJ:
   isap.sejm.gov.pl → ustawa 2013 przeciwdziałanie nadmiernym opóźnieniom (t.j. Dz.U.2023.1790) → art. 7, 8, 10
@@ -569,6 +580,7 @@ PROBLEM: "Zamawiający może rozwiązać Umowę ze skutkiem natychmiastowym
 
 WERYFIKUJ: ELI (RZĄD 1) → KC → art. 746 (umowa zlecenia) lub art. 644 (dzieło)
            Czy klauzula nie wyłącza prawa do wynagrodzenia za częściowe wykonanie?
+           Wypowiedzenia zlecenia z WAŻNYCH POWODÓW nie można się z góry zrzec (art. 746 § 3 KC)
 
 REKOMENDACJA:
   „§X. Zamawiający może rozwiązać Umowę ze skutkiem natychmiastowym wyłącznie
@@ -612,6 +624,13 @@ PROCEDURA:
 SKUTEK art. 647¹ KC:
   Inwestor odpowiada solidarnie z generalnym wykonawcą za zapłatę wynagrodzenia
   podwykonawcy — niezależnie od rozliczeń między inwestorem a GW.
+
+ZAMÓWIENIE PUBLICZNE — dodatkowo PZP (t.j. Dz.U. 2026 poz. 793) art. 463–465:
+  → kary umowne i warunki zapłaty nie mniej korzystne niż w umowie głównej (art. 463)
+  → projekt umowy na roboty do zamawiającego przed zawarciem; termin zapłaty maks. 30 dni
+    od doręczenia faktury (art. 464 ust. 1–2)
+  → bezpośrednia zapłata przez zamawiającego tylko przy umowie zaakceptowanej
+    (dostawy/usługi: przedłożonej), bez odsetek (art. 465 ust. 1–3)
 
 PUŁAPKI SPECYFICZNE DLA BUDOWNICTWA:
 ```
@@ -745,6 +764,8 @@ DODATKOWE DLA BUDOWLANYCH:
 □ Kaskada kar umownych (B-3)
 □ Kaucja gwarancyjna — warunki zwrotu (B-4)
 □ Rękojmia — termin i zakres (B-5)
+□ Gwarancja zapłaty od wykonawcy (art. 649¹–649⁵ KC): żądanie w każdym czasie, termin
+  min. 45 dni, brak gwarancji = prawo odstąpienia (art. 649⁴ § 1)
 
 DODATKOWE DLA IT:
   → OBOWIĄZKOWO wczytaj: view analizator-umow-v1/references/mod-J6-it-konsorcjum.md
@@ -756,8 +777,8 @@ DODATKOWE DLA IT:
 □ SLA / uptime → J6.3
 
 SCORING:
-□ Balans B2B — tabela D.1 (sekcja "MODUŁ D — BALANS DOKUMENTU" w SKILL.md)
-□ Raport końcowy — sekcja F.1 (sekcja "MODUŁ F — RAPORT KOŃCOWY" w SKILL.md)
+□ Balans B2B — D.1 (sekcja "MODUŁ D — OCENA BALANSU DOKUMENTU" w analizator-umow-v1/references/mod-core-checklist.md)
+□ Raport końcowy — F.1 (sekcja "MODUŁ F — RAPORT KOŃCOWY ANALIZY" w analizator-umow-v1/references/mod-core-checklist.md)
 ```
 
 ---
@@ -798,7 +819,9 @@ SCORING:
    c) materiałów chronionych prawem autorskim podmiotów trzecich.
 3. Wykonawca udziela Zamawiającemu nieodpłatnej, niewyłącznej licencji
    na elementy wymienione w ust. 2, w zakresie niezbędnym do korzystania
-   z Rezultatów zgodnie z ich przeznaczeniem.
+   z Rezultatów zgodnie z ich przeznaczeniem, na okres [okres] i na terytorium
+   [terytorium] (bez tego zapisu: 5 lat i państwo siedziby licencjobiorcy,
+   art. 66 ustawy o prawie autorskim).
 4. Wykonawca oświadcza, że Rezultaty nie naruszają praw osób trzecich.
    W razie naruszenia Wykonawca przejmie obronę prawną na swój koszt.
 ```

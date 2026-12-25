@@ -1,6 +1,6 @@
 # Modul - Uslugi platnicze (PSD2/PSD3)
 
-**Akt:** o usługach płatniczych — t.j. Dz.U. 2026 poz. 623 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 117b, 117k, 119a, 136, 136c, 136d; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4, 4a, 9a, 77, 78, 125, 132n; 2026/1074 [OD 2027-02-11: 2026/1074] — art. 61, 114, 115, 132zf, 132zg, 132zj, 139).
+**Akt:** o usługach płatniczych — t.j. Dz.U. 2026 poz. 623 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 117b, 117k, 119a, 136, 136c, 136d; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4, 4a, 9a, 77, 78, 125, 132n; 2026/1074 [OD 2027-02-11: 2026/1074] — art. 61, 114, 115, 132zf, 132zg, 132zj, 139; przyszłe ujęte w t.j.: 2026/340 [OD 2027-01-09: 2026/340] — art. 2 pkt 23a i 29b (dodane), 6f (dodany), 14 ust. 12–19 (dodane), 34c).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -98,7 +98,8 @@ UPROSZCZONA kategoria licencyjna
 ⭐⭐⭐ ISTOTA: MIP TO "LEKKA" alternatywa DLA pełnej LICENCJI KIP
   (Krajowej Instytucji PŁATNICZEJ) — POZWALA małym PODMIOTOM FinTech
   WEJŚĆ na RYNEK BEZ WIELOLETNIEGO postępowania LICENCYJNEGO i BEZ
-  progu KAPITAŁU założycielskiego 125 000 EUR (WYMAGANEGO dla KIP)
+  progu KAPITAŁU założycielskiego KIP (art. 64 ust. 1 pkt 1: 125 000 EUR —
+  usługi z art. 3 ust. 1 pkt 1–5; 50 000 EUR — PIS; 20 000 EUR — sam przekaz)
 
 ⭐⭐ PODSTAWA PRAWNA: art. 117f-117u UUP (DZIAŁ VIB, ustawa z
   19.08.2011)
@@ -113,14 +114,19 @@ UPROSZCZONA kategoria licencyjna
   PŁATNICZYCH (art. 117g UUP) — POSTĘPOWANIE rejestrowe, ZNACZĄCO
   KRÓTSZE i PROSTSZE niż LICENCYJNE — KNF dokonuje WPISU W TERMINIE
   **3 MIESIĘCY** OD wpływu WNIOSKU/jego uzupełnienia — dzień
-  ROZPOCZĘCIA działalności = dzień DOKONANIA wpisu
+  ROZPOCZĘCIA działalności = dzień DOKONANIA wpisu; wnioski złożone
+  od 1.01.2027: brak wpisu i odmowy KNF w terminie = start z dniem po
+  upływie 4 miesięcy od wpływu kompletnego wniosku (art. 117k ust. 2a;
+  wcześniejsze — po staremu, art. 19 pkt 2 Dz.U. 2026 poz. 875)
 
 ⭐⭐ UŁATWIENIA WZGLĘDEM KIP:
   → BRAK wymogu MINIMALNEGO kapitału ZAKŁADOWEGO
   → BRAK wymogu SZCZEGÓLNEJ formy PRAWNEJ — MOŻE być JDG, sp. Z
     o.o., S.A. — DOWOLNA forma
   → Osoby ZARZĄDZAJĄCE — JEDYNY wymóg: NIEKARALNOŚĆ, BEZ dodatkowych
-    kwalifikacji formalnych
+    kwalifikacji formalnych; sama MIP musi jednak mieć rozwiązania AML,
+    program i plan finansowy na 12 miesięcy oraz procedurę zarządzania
+    ryzykiem (art. 117h ust. 1 pkt 1, ust. 2)
   → MOŻNA łączyć Z działalnością NIEFINANSOWĄ (⭐ PRZYKŁAD Z
     praktyki: sklep Z elektroniką LUB marketplace, KTÓRY posiada
     WŁASNY system PŁATNOŚCI wewnętrznych, MOŻE mieć STATUS MIP
@@ -133,15 +139,20 @@ UPROSZCZONA kategoria licencyjna
      ODRĘBNEJ notyfikacji/licencji tamtejszego NADZORCY)
   2) ZAKRES USŁUG: MIP NIE MOŻE świadczyć usługi INICJOWANIA
      transakcji PŁATNICZEJ (PIS) ANI usługi DOSTĘPU do informacji O
-     rachunku (AIS) — TE usługi ZAREZERWOWANE WYŁĄCZNIE dla KIP
+     rachunku (AIS) — art. 2 pkt 17b. PIS wymaga zezwolenia (KIP) albo
+     statusu innego dostawcy (np. bank); samą AIS można świadczyć po
+     WPISIE do odrębnego rejestru KNF, bez zezwolenia KIP, z obowiązkowym
+     OC lub gwarancją (art. 117a–117b)
   3) LIMIT przechowywanych ŚRODKÓW: prowadzenie rachunków
      (przechowywanie środków) DO wysokości **2000 EUR** NA danego
      UŻYTKOWNIKA
 
-⭐⭐⭐ ZAKAZ ROZSZERZANIA ZAKRESU W TRAKCIE działania POD limitem: art.
-  117q ust. 4 UUP WPROST zakazuje DODANIA usług PIS/AIS W okresie,
-  W KTÓRYM podmiot DZIAŁA jako MIP POD limitem 1,5 mln EUR — CHĘĆ
-  świadczenia TYCH usług WYMAGA przejścia NA pełną licencję KIP
+⭐⭐⭐ PRZEKROCZENIE LIMITU 1,5 mln EUR (art. 117p, 117q):
+  → zgłoszenie KNF w 14 dni od upływu okresu (art. 117p ust. 1 i 3)
+  → w 30 dni: dostosowanie działalności do limitu ALBO wniosek
+    o zezwolenie KIP (art. 117q ust. 1)
+  → dopóki średnia przekracza limit, MIP nie może wnioskować
+    o rozszerzenie zakresu usług (art. 117q ust. 4)
 
 ⭐ PRZEKSZTAŁCENIE MIP → KIP: MOŻLIWE — TA SAMA ścieżka, KTÓRĄ
   przechodzą podmioty ROSNĄCE POZA limit 1,5 mln EUR LUB
@@ -165,19 +176,25 @@ Nieautoryzowana transakcja:        Zwrot do konca nastepnego dnia roboczego od s
 Odpowiedzialnosc platnika:         Do rownowartosci 50 EUR, gdy uzyto utraconego, skradzionego lub
                                    przywlaszczonego instrumentu (art. 46 ust. 2, wyjatki ust. 2a)
 Pelna odpowiedzialnosc platnika:   Umyslnosc albo razace niedbalstwo w naruszeniu art. 42 (ust. 3);
-                                   bez SCA po stronie banku — tylko umyslnosc (ust. 4a)
-Wygasniecie roszczen:              13 miesiecy bez powiadomienia dostawcy (art. 44 ust. 2)
+                                   bez SCA po stronie banku — tylko umyslnosc (ust. 4a);
+                                   po zgloszeniu utraty/kradziezy — tylko umyslnosc (ust. 4)
+Ciezar dowodu:                     Autoryzacje, umyslnosc i razace niedbalstwo wykazuje DOSTAWCA;
+                                   sam zapis uzycia instrumentu nie wystarcza (art. 45 ust. 1-2)
+Wygasniecie roszczen:              13 miesiecy od obciazenia rachunku bez powiadomienia dostawcy
+                                   (art. 44 ust. 2); nie dziala, gdy dostawca nie udostepnil
+                                   informacji o transakcji (ust. 4)
 ```
 
 ## Open Banking (PSD2/PSD3)
 ```
 PISP:  Payment Initiation Service Provider
 AISP:  Account Information Service Provider
-Dostep: Na zadanie klienta - bank musi udostepnic API
+Dostep: Za zgoda uzytkownika wyrazona wobec PISP/AISP (art. 59r, 59s),
+        gdy rachunek jest dostepny on-line; bank musi umozliwic dostep
 ```
 
 ## Weryfikacja online
 ```
-web_search: "uslugi platnicze ustawa Dz.U. 2025 poz. 611 isap PSD2"
+web_search: "uslugi platnicze ustawa Dz.U. 2026 poz. 623 isap PSD2"
 web_search: "PSD3 PSR publikacja Dziennik Urzedowy UE 2026 termin transpozycji"
 ```

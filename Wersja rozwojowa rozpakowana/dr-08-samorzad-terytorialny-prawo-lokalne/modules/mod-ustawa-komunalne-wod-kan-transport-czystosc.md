@@ -31,6 +31,12 @@ Organ regulacyjny: Wody Polskie (PGW) — NIE gmina
   → Wody Polskie zatwierdzają taryfę na 3 lata (lub odmawiają)
   → Odwołanie od decyzji dyrektora RZGW: do Prezesa Wód Polskich (organ wyższego stopnia)
   → Zaskarżenie do WSA: 30 dni
+  → Brak decyzji w 45 dni: taryfa wchodzi w życie po 120 dniach od doręczenia projektu z wnioskiem (art. 24f ust. 2)
+
+Spór odbiorcy z przedsiębiorstwem (odmowa zawarcia umowy, odcięcie wody lub ścieków, odmowa przyłączenia):
+  → decyzja dyrektora RZGW na wniosek strony (art. 27e)
+  → odwołanie do Sądu Okręgowego w Warszawie – SOKiK w 14 dni od doręczenia (art. 27f), NIE do Prezesa Wód
+    Polskich ani do WSA (art. 27c ust. 2 wyłącza te decyzje); zażalenie na postanowienie tymczasowe — 7 dni
 
 Umowa z odbiorcą:
   → Obowiązek zawarcia umowy przez przedsiębiorstwo
@@ -38,8 +44,11 @@ Umowa z odbiorcą:
   → Przyłącze: koszt po stronie właściciela nieruchomości
   → Wodomierz: przedsiębiorstwo zapewnia i kalibruje
 
-Prawo do niższej opłaty:
-  → Przy udokumentowanym przecieku za wodomierzem — weryfikuj przepisy w ELI (RZĄD 1)
+Wyciek za wodomierzem głównym:
+  → ustawa nie daje prawa do niższej opłaty: ilość wody ustala się według wodomierza głównego (art. 27 ust. 1),
+    a za instalację i przyłącze odpowiada odbiorca, chyba że umowa stanowi inaczej (art. 5 ust. 2)
+  → ścieki: wodę bezpowrotnie zużytą odlicza się tylko według dodatkowego wodomierza (art. 27 ust. 6);
+    obniżka może wynikać z umowy, regulaminu albo zgody przedsiębiorstwa
 ```
 
 ### Jakość wody i ocena ryzyka — nowela Dz.U. 2026 poz. 605 (od 2026-05-21)
@@ -50,6 +59,7 @@ T.j. 2024/757 tych zmian nie zawiera: czytaj go razem z nowelą (ELI DU/2026/605
 | Kto | Obowiązek | Podstawa |
 |---|---|---|
 | Dostawca wody | ocena ryzyka w obszarze zasilania ujęcia i w systemie zaopatrzenia; przegląd nie rzadziej niż co 6 lat | art. 4e |
+| Dostawca wody do 500 osób lub poniżej średnio 100 m³ na dobę | wyjątek: przepisów o ocenie ryzyka w systemie zaopatrzenia (art. 4g ust. 1–14) nie stosuje się, jeżeli monitoruje jakość wody według rozporządzenia z art. 13; ocena obszaru zasilania pozostaje | art. 4g ust. 15 |
 | Dostawca wody | przekazanie ocen dyrektorowi RZGW (obszar zasilania) i inspektorowi sanitarnemu; aktualizacje w 30 dni | art. 4h |
 | Dostawca wody | monitoring zgodności i operacyjny, działania naprawcze, bieżące informowanie | art. 4p |
 | Dostawca wody | coroczna informacja dla konsumentów: jakość, raport z oceny ryzyka, cena, zużycie; od 50 000 osób lub 10 000 m³ na dobę także struktura własnościowa i wycieki | art. 4q |
@@ -74,7 +84,10 @@ Terminy pierwszych dokumentów (przepisy przejściowe):
   → ocena w obiekcie priorytetowym: do 30.06.2028; obiekt oddany później: 6 miesięcy (605 art. 9 ust. 1 i 7)
 
 Odstępstwo od wymagań CHEMICZNYCH (art. 13c–13e): decyzja inspektora sanitarnego, gdy zgodności nie da się
-  przywrócić w 30 dni i nie ma zagrożenia dla zdrowia; najkrótszy możliwy okres, najwyżej 3 lata (art. 13c ust. 2–5)
+  przywrócić w 30 dni i nie ma zagrożenia dla zdrowia, tylko w przypadkach z art. 13c ust. 4 (nowy obszar
+  zasilania, nowe źródło zanieczyszczenia lub nowo wykryte parametry, sytuacja nieprzewidziana i wyjątkowa); najkrótszy możliwy okres, najwyżej 3 lata (art. 13c ust. 2–5);
+  druga zgoda, też do 3 lat, tylko przy nowym obszarze zasilania, nowym zanieczyszczeniu lub nowo wykrytych
+  parametrach — wniosek do wojewódzkiego inspektora sanitarnego przez powiatowego lub granicznego (art. 13e)
 
 Kary pieniężne (art. 29 ust. 3b–3d, wysokość ust. 6 pkt 4–6), decyzja:
   → dostawca wody: 100–60 000 zł; za spóźnione oceny ryzyka 10 zł za każdy dzień, najwyżej za 365 dni
@@ -100,7 +113,9 @@ Umowa: max 10 lat w transporcie drogowym, 15 lat w kolejowym i innym szynowym (a
 Plan transportowy (art. 9): m.in. gmina ≥ 50 000, powiat ≥ 80 000, związek międzygminny ≥ 80 000,
   związek powiatów ≥ 120 000 mieszkańców — gdy planuje się przewozy użyteczności publicznej
 
-Ulgi ustawowe: 20%, 37%, 49%, 78%, 100% — rekompensata z budżetu państwa
+Ulgi ustawowe (ustawa z 20.06.1992, t.j. Dz.U. 2024 poz. 380): od 33% do 100%, zależnie od osoby, środka transportu
+  i biletu; dopłata do utraconych przychodów z budżetu państwa (art. 55), osobna od rekompensaty (art. 50)
+  ⚠️ Nie dotyczą komunikacji miejskiej: tam ulgi ustala organizator, a dopłata nie przysługuje (art. 55 ust. 3)
   ⚠️ Weryfikuj aktualny katalog uprawnionych w ELI (RZĄD 1)
 ```
 
@@ -114,10 +129,12 @@ Frakcje: papier, metal/tworzywa/wielomateriałowe, szkło, bioodpady, zmieszane
 PSZOK (Punkt Selektywnej Zbiórki): gmina obowiązana do prowadzenia
 
 Opłata za GOCH:
-  → Uchwalana przez radę gminy (kryterium do wyboru: os./m²/gosp./ilość wody)
+  → Uchwalana przez radę gminy (kryterium do wyboru: os./m²/gosp./ilość wody — nieruchomości zamieszkane;
+    niezamieszkane: liczba pojemników lub worków × stawka, art. 6j ust. 3); stawki maksymalne: art. 6k ust. 2a
   → Stawka dla niesegregujących: od 2× do 4× stawki podstawowej (art. 6k ust. 3)
   → Uchybienie obowiązku selektywnej zbiórki → podwyższona opłata
-  → Decyzja o wymiarze → KPA → SKO → WSA
+  → Określenie opłaty: decyzja wójta (art. 6ka, 6o); stosuje się Ordynację podatkową, nie KPA (art. 6q ust. 1):
+    odwołanie do SKO w 14 dni (art. 223 § 2 OP), potem WSA
 
 Kary pieniężne — art. 9x i nast.:
   → art. 9x dotyczy przede wszystkim przedsiębiorców odbierających odpady

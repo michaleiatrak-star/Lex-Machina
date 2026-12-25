@@ -111,6 +111,7 @@ W świetle powyższego wnoszę jak na wstępie.
 
 Załączniki:
 1. Odpis skargi.
+   Dowód uiszczenia opłaty 50 zł.
 2. [dowody — np. protokół czynności, zawiadomienie, korespondencja z komornikiem]
 
                         [Miejscowość], dnia [data]
@@ -130,13 +131,24 @@ Załączniki:
   skarżącemu zależy na wstrzymaniu, złóż **odrębny wniosek** o wstrzymanie
   wraz ze skargą, z uzasadnieniem pilności.
 - Na zaskarżenie opisu i oszacowania nieruchomości termin jest **wyjątkowo
-  dłuższy — dwa tygodnie** (nie tydzień) — sprawdź, czy zaskarżona czynność
+  dłuższy — dwa tygodnie** (nie tydzień), liczone od dnia ukończenia opisu, a gdy nie ukończono go
+  w terminie z zawiadomienia — od doręczenia zawiadomienia o ukończeniu (art. 950 KPC) — sprawdź, czy zaskarżona czynność
   nie mieści się w tym wyjątku.
+- **Licytacja — skarga ustna, od razu:** w toku licytacji nieruchomości skargę zgłasza się ustnie
+  sędziemu lub referendarzowi nadzorującemu licytację, aż do zamknięcia przetargu (art. 986 KPC);
+  skargę na udzielenie przybicia ruchomości zgłasza się do protokołu licytacji (art. 870 §1 KPC).
+  Pismo złożone później w terminie tygodniowym jej nie zastąpi.
+- **Licytacja elektroniczna — skarga w 3 dni, nie ustna:** nieruchomość sprzedaje się elektronicznie, chyba że
+  wierzyciel zażąda licytacji publicznej (art. 952 § 2 KPC; egzekucje wszczęte wcześniej — art. 2 ustawy Dz.U. 2025
+  poz. 1518). Skarga na odmowę dopuszczenia do przetargu — 3 dni od odmowy, na przebieg przetargu — 3 dni od jego
+  zakończenia; licytant i osoba niedopuszczona składają ją wyłącznie przez system teleinformatyczny (art. 986⁸ KPC).
+  Ruchomości: tak samo (art. 879⁷ § 2 KPC), a wierzyciel lub dłużnik na udzielenie przybicia — 3 dni od
+  obwieszczenia o przybiciu (§ 3).
 - Odrzucenie skargi przez sąd (spóźniona / nieopłacona / niedopuszczalna)
-  podlega **zażaleniu** (art. 767³ §1 KPC) — ustal adresat zażalenia
-  odrębnie (weryfikuj: analogicznie do zażaleń poziomych/pionowych,
-  patrz `prawo-polskie-v2/krajowe/shared/terminy.md`, przypis o adresacie zażalenia), nie zakładaj
-  automatycznie sądu wyższej instancji.
+  podlega **zażaleniu** (art. 767³ §1 KPC) — rozpoznaje je
+  sąd, który wydał postanowienie, w składzie trzech sędziów (art. 767⁴ §1¹ KPC), a nie sąd wyższej
+  instancji; wyjątki — §1² i 1³. Gdy skargę odrzucił referendarz — skarga na jego postanowienie,
+  która nie odbiera mu mocy (art. 767³ᵃ KPC).
 - Skarga na czynność komornika nie jest tożsama z powództwem
   ekscydencyjnym (art. 841 KPC, zwolnienie od egzekucji) — to odrębny,
   niekonkurencyjny środek; nie sugeruj zastąpienia jednego drugim.

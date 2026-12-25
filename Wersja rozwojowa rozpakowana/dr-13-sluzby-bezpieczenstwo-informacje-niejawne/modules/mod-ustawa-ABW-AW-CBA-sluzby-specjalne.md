@@ -2,7 +2,7 @@
 
 **Akt:** UABW (ustawa o ABW oraz AW) — t.j. Dz.U. 2026 poz. 937 (zm. po t.j.: 2026/1003 od 2026-10-28 — art. 7; 2026/1281 od 2026-10-31 — art. 27; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 136b, 136e).
 **Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 102b, 102e).
-**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a; przyszłe ujęte w t.j.: 2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany)).
 **Akt:** USOP (ustawa o Służbie Ochrony Państwa) — t.j. Dz.U. 2026 poz. 1761 (stan prawny na 8.11.2026; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — art. 194, 198).
 **Akt:** UOIN (ustawa o ochronie informacji niejawnych) — t.j. Dz.U. 2025 poz. 1209.
 **Akt:** UDA (ustawa o działaniach antyterrorystycznych) — t.j. Dz.U. 2025 poz. 194 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 2, 4, 5, 12, 15, 16, 17; 2026/1517 od 2026-12-03 — art. 26i–26n (rozdz. 5b)).
@@ -189,15 +189,22 @@ Ustawa o działaniach antyterrorystycznych: **Dz.U. 2025 poz. 194 t.j.** ✅ [VE
     weryfikacją F-57 — dotyczyła wyłącznie CBA)
 
 Kontrola operacyjna — postanowienie sądu:
-  → Wymagana zgoda sądu okręgowego (na wniosek szefa służby + PG lub MS)
-  → Termin: 3 miesiące (przedłużalny)
-  → Materiały z kontroli niezgodnej z prawem: niedopuszczalne jako dowód
-  → Zniszczenie zebranych materiałów gdy nie użyto w postępowaniu
+  → Zarządza SĄD OKRĘGOWY W WARSZAWIE na pisemny wniosek Szefa ABW/CBA albo Komendanta SOP, po pisemnej zgodzie
+    Pierwszego Zastępcy PG Prokuratora Krajowego (UABW art. 27 ust. 1–2, UCBA art. 17 ust. 1–2, USOP art. 42)
+  → Niecierpiące zwłoki: zarządza szef służby za zgodą Prokuratora Krajowego i jednocześnie występuje do sądu;
+    brak zgody sądu w 5 dni → wstrzymanie i zniszczenie materiałów (UABW art. 27 ust. 3, UCBA art. 17 ust. 3)
+  → Termin: do 3 miesięcy + JEDNORAZOWO do 3 miesięcy; dalej tylko przy nowych okolicznościach, na kolejne okresy
+    (UABW art. 27 ust. 8–9; UCBA art. 17 ust. 8–9 i USOP art. 44 — łącznie do 12 miesięcy)
+  → Materiały z kontroli niezgodnej z prawem: niedopuszczalność NIE jest automatyczna — art. 168a KPK (samo naruszenie
+    procedury lub czyn zabroniony nie wystarcza, z wyjątkami tam wskazanymi); inne przestępstwo lub inna osoba — art. 168b KPK
+  → Zniszczenie materiałów: gdy nie potwierdzają przestępstwa, a w ABW także gdy nie są istotne dla bezpieczeństwa państwa
+    (UABW art. 27 ust. 16, UCBA art. 17 ust. 16)
   → Od 31.10.2026 (Dz.U. 2026 poz. 1281): nadzór sądu i prokuratora nad kontrolą operacyjną — informacja w toku, zakończenie kontroli z urzędu, uzasadnienie postanowień, terminy niszczenia materiałów; tabela przepisów i art. 11 (kontrola zarządzona przed 31.10.2026) → `mod-ustawa-sluzby-operacyjne-retencja-danych`, sekcja „KONTROLA OPERACYJNA — NADZÓR SĄDU I PROKURATORA”.
     ABW art. 27, CBA art. 17, SOP art. 42–54 (w tym nowy art. 49a).
 
 Skargi na działania służb:
-  → Skargi do Kolegium ds. Służb Specjalnych (przy Prezesie RM)
+  → Skarga na działalność Szefa ABW/AW/CBA → Prezes Rady Ministrów (art. 229 KPA; UABW art. 3, UCBA art. 5)
+    — NIE Kolegium ds. Służb Specjalnych: to organ opiniodawczo-doradczy przy Radzie Ministrów (UABW art. 11)
   → Sejmowa Komisja ds. Służb Specjalnych — kontrola parlamentarna
   → RPO — skargi na naruszenia praw obywatelskich
   → Sąd cywilny — odszkodowanie za bezprawne działania (art. 417 KC)

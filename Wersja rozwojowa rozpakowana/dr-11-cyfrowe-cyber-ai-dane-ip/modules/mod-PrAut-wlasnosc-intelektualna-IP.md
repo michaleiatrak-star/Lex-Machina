@@ -42,7 +42,7 @@ Przed analizą naruszenia odpowiedz kolejno:
 1. Czy istnieje rezultat działalności twórczej o indywidualnym charakterze?
 2. Czy został ustalony w jakiejkolwiek postaci?
 3. Co jest chronionym sposobem wyrażenia, a co tylko ideą, metodą, procedurą lub zasadą działania?
-4. Kto jest twórcą albo innym pierwotnym/uprawnionym podmiotem?
+4. Kto jest twórcą albo innym pierwotnym/uprawnionym podmiotem? Utwór pracowniczy: pracodawca, z chwilą przyjęcia utworu (art. 12), program komputerowy — z mocy art. 74 ust. 3, o ile umowa nie stanowi inaczej.
 5. Czy prawa majątkowe zostały przeniesione albo udzielono licencji?
 6. Jakie pola eksploatacji obejmuje umowa?
 7. Czy korzystanie mieści się w dozwolonym użytku albo innym ustawowym wyjątku?
@@ -70,8 +70,8 @@ Twarde reguły wejścia:
      twórcy), a art. 41 ust. 4 tylko, że umowa **„może dotyczyć tylko pól eksploatacji znanych w chwili jej zawarcia”** — nie nazywaj tego
      nieważnością ani bezskutecznością, napisz, że pól nieznanych umowa nie obejmuje.
    ✅ [VER: ELI DU/2025/24 (PA t.j.), art. 41 ust. 2–4; DU/2026/795 (KC t.j.), art. 65 — odczyt 2026-10-31, RZĄD 1]
-3. Kontroluj formę wymaganą ustawą dla danego rodzaju czynności.
-4. Aktualny tekst ustawy zawiera obowiązki dotyczące godziwego i odpowiedniego wynagrodzenia oraz mechanizmy korekty niewspółmiernie niskiego wynagrodzenia; przed zastosowaniem konkretnego roszczenia pobierz aktualne brzmienie właściwych artykułów z ELI. Kwalifikatory (brzmienie od 20.09.2024, wdrożenie dyrektywy DSM — 2024/1254; w t.j. 2025/24): art. 43 ust. 2 (wynagrodzenie godziwe i odpowiednie), ust. 3 (domniemanie dla wynagrodzenia proporcjonalnego), art. 44 (podwyższenie przez sąd), art. 57 (odstąpienie/wypowiedzenie przy braku rozpowszechnienia), art. 66 ust. 1 (licencja — 5 lat, terytorium siedziby licencjobiorcy). (KOREKTA 2026-12-16: brak wskazania jednostek po reformie DSM)
+3. Kontroluj formę wymaganą ustawą dla danego rodzaju czynności: przeniesienie praw majątkowych (art. 53) i licencja wyłączna (art. 67 ust. 5) — forma pisemna pod rygorem nieważności.
+4. Aktualny tekst ustawy zawiera obowiązki dotyczące godziwego i odpowiedniego wynagrodzenia oraz mechanizmy korekty niewspółmiernie niskiego wynagrodzenia; przed zastosowaniem konkretnego roszczenia pobierz aktualne brzmienie właściwych artykułów z ELI. Kwalifikatory (brzmienie od 20.09.2024, wdrożenie dyrektywy DSM — 2024/1254; w t.j. 2025/24): art. 43 ust. 2 (wynagrodzenie godziwe i odpowiednie), ust. 3 (domniemanie dla wynagrodzenia proporcjonalnego), art. 44 (podwyższenie przez sąd), art. 57 (odstąpienie/wypowiedzenie przy braku rozpowszechnienia — dopiero po bezskutecznym upływie dodatkowego terminu, co najmniej 6 miesięcy), art. 66 ust. 1 (licencja — 5 lat, terytorium siedziby licencjobiorcy, chyba że umowa stanowi inaczej). (KOREKTA 2026-12-16: brak wskazania jednostek po reformie DSM)
 5. Przy długotrwałej eksploatacji kontroluj ustawowe obowiązki informacyjne nabywcy/licencjobiorcy wobec twórcy, jeżeli znajdują zastosowanie — art. 47 i 47¹ (informacja nie rzadziej niż raz w roku, nie częściej niż raz na kwartał; wyłączenia w art. 47¹ ust. 4–6); wynagrodzenia za udostępnianie online — art. 21⁴, art. 70 ust. 2¹ pkt 5, art. 86¹ (2024/1254).
 
 ## Dozwolony użytek
@@ -80,9 +80,11 @@ Nie stosuj ogólnej etykiety „fair use”. W prawie polskim ustal konkretną p
 
 ## Programy komputerowe
 
-Programy komputerowe mają szczególny reżim ustawowy. Nie przenoś automatycznie wszystkich reguł dozwolonego użytku z innych kategorii utworów. Przed analizą kopii zapasowej, dekompilacji, interoperacyjności, modyfikacji lub reverse engineeringu sprawdź bezpośrednio właściwe przepisy działu dotyczącego programów komputerowych.
+Programy komputerowe mają szczególny reżim ustawowy (art. 74–77²). Nie stosuje się do nich m.in. art. 16 pkt 3–5, art. 23, 26², 43, 44, 47¹, 56 i 57 (art. 77), czyli także opisanych wyżej roszczeń o godziwe wynagrodzenie, jego podwyższenie i informację. Nie przenoś automatycznie wszystkich reguł dozwolonego użytku z innych kategorii utworów. Przed analizą kopii zapasowej, dekompilacji, interoperacyjności, modyfikacji lub reverse engineeringu sprawdź bezpośrednio właściwe przepisy działu dotyczącego programów komputerowych.
 
 ## Naruszenie i roszczenia
+
+Sąd: sąd okręgowy jako sąd własności intelektualnej (art. 479⁸⁹–479⁹⁰ KPC); programy komputerowe — wyłącznie SO w Warszawie (art. 479⁹⁰ § 2); przymus adwokata, radcy prawnego lub rzecznika patentowego, gdy wartość sporu przekracza 20 000 zł (art. 87² KPC).
 
 ### Prawa osobiste
 

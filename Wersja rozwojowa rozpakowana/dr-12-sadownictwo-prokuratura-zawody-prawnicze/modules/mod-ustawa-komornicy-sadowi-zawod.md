@@ -1,21 +1,21 @@
 # mod-KM — Komornik sądowy jako zawód (Ustawa o komornikach sądowych)
 
 **Akt:** PrAdw (Prawo o adwokaturze) — t.j. Dz.U. 2024 poz. 1564 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 4, 37d; 2026/370 od 2026-04-03 — art. 66, 78a; 2026/846 od 2026-10-01 — art. 6; 2026/1290 od 2026-10-17 — art. 1, 1a (dodany), 3, 4, 4b, 4c, 4ca (dodany), 7, 8a, 10, 11, 12, 16a, 16b, 16c, 16d, 16e (dodane), 40, 42, 44, 45, 48, 49, 49a (dodany), 51, 54, 58, 58a, 59, 63, 63a, 64, 68, 68a (dodany), 69, 69a, 70, 71, 72, 73, 75, 77, 79, 81, 85 (uchylony), 91, 91a, 91d, 93, 93a, 93b, 93c (dodany), 95a, 95b, 95j, 95l, 95ł, 95ła (dodany), 95o–95q (dodane, dział VIIIa), załącznik (dodany); 2026/1290 [OD 2027-01-01: 2026/1290] — art. 37a, 75a, 75e).
-**Akt:** PrNot (Prawo o notariacie) — t.j. Dz.U. 2026 poz. 614 (zm. po t.j.: 2026/1099 od 2026-11-19 — art. 92a; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 90a § 1 zdanie pierwsze; 2026/26 [OD 2027-01-01: 2026/26] — art. 16 § 1 pkt 2).
+**Akt:** PrNot (Prawo o notariacie) — t.j. Dz.U. 2026 poz. 614 (zm. po t.j.: 2026/1099 od 2026-11-19 — art. 92a; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 90a § 1 zdanie pierwsze; 2026/26 [OD 2027-01-01: 2026/26] — art. 16 § 1 pkt 2; ujęte w t.j., w mocy od 2026-12-02: 2025/1669 — art. 37a, 41a).
 **Akt:** UKS (ustawa o komornikach sądowych) — t.j. Dz.U. 2026 poz. 881 (przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 19 ust. 1 pkt 1, art. 26, art. 97 ust. 2, art. 141, art. 144 ust. 1 pkt 3).
 **Akt:** UKK (ustawa o kosztach komorniczych) — t.j. Dz.U. 2024 poz. 377.
 **Akt:** UKSC (ustawa o kosztach sądowych w sprawach cywilnych) — t.j. Dz.U. 2025 poz. 1228 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 35, 36a (dodany), 96; 2026/1003 od 2026-10-28 — art. 3, 32; 2026/346 [OD 2028-09-30: 2026/346] — art. 52, 53, 55).
-**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
-**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.MD`.
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 ---
 WSPÓLNE ZASADY DLA MODUŁU:
 - przed cytowaniem przepisu zastosuj `shared/ISAP-AUDIT-PROTOCOL.md`;
 - metryki aktów sprawdzaj w `prawo-polskie-v2/krajowe/shared/ISAP-METRYKI-AKTOW.md`;
 - jeżeli sprawa jest procesowa, uruchom `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md`, `shared/WARUNKI-SKUTECZNOSCI.md`, `prawo-polskie-v2/krajowe/shared/TERM-CALC.md`, `shared/RISK-ASSESSMENT.md`;
-- ⚠️ ZAKAZ podawania opłat egzekucyjnych z pamięci — weryfikuj w aktualnym rozp. MS.
+- ⚠️ ZAKAZ podawania opłat egzekucyjnych z pamięci — weryfikuj w ustawie o kosztach komorniczych (Dz.U. 2024 poz. 377).
 - Uwaga: ten moduł obejmuje komornika jako ZAWÓD i organ (status, odpowiedzialność,
   wybór, OC, skarga 767 KPC). Egzekucja jako TRYB proceduralny (KPC, UPEA) →
   DR-02/`mod-KPC-egzekucja-windykacja`. (2026-06-14: usunięto duplikat
@@ -63,7 +63,8 @@ KPC — skarga na czynności komornika:
 1. Komornik = funkcjonariusz publiczny działający przy sądzie rejonowym.
 2. Wybór komornika: tylko na obszarze APELACJI, w której ma siedzibę komornik właściwy wg KPC,
    z pisemnym oświadczeniem przy wniosku; NIE w egzekucji z nieruchomości, wydaniu
-   nieruchomości, wprowadzeniu w posiadanie i opróżnieniu pomieszczeń (art. 10 ust. 1–3).
+   nieruchomości, wprowadzeniu w posiadanie, opróżnieniu pomieszczeń ani tam, gdzie przepisy
+   o egzekucji z nieruchomości stosuje się odpowiednio (art. 10 ust. 1–3).
    Komornik z wyboru odmawia przy zaległości lub wpływie ponad progi z ust. 4.
 3. Odpowiedzialność za szkodę: komornik za niezgodne z prawem działanie lub zaniechanie, a Skarb
    Państwa SOLIDARNIE z nim (art. 36 ust. 1–2) — pozywaj obu.
@@ -72,11 +73,19 @@ KPC — skarga na czynności komornika:
    doręczenia zawiadomienia o wszczęciu (ust. 2). Umorzenie na wniosek wierzyciela lub z art. 824
    § 1 pkt 4 KPC: 5% pozostałej kwoty od wierzyciela; dłużnika obciąża opłata, gdy spełnił
    świadczenie lub zawarł porozumienie w miesiąc od zawiadomienia (5%) albo później (10%)
-   (art. 29 ust. 1); wniosek przed doręczeniem zawiadomienia — 100 zł (ust. 2).
-   Suma opłat stosunkowych w sprawie: 150–50 000 zł (art. 25 ust. 1).
-5. OC: obowiązkowe; suma gwarancyjna: weryfikuj aktualne rozp. MS.
-6. Skarga na czynności komornika: art. 767 KPC — termin 1 tydzień od czynności
-   (lub powzięcia wiadomości) — WERYFIKUJ aktualne brzmienie KPC.
+   (art. 29 ust. 1); wniosek przed doręczeniem zawiadomienia — 100 zł (ust. 2). Przy świadczeniach
+   powtarzających się (np. alimenty) 5% w tych wypadkach umorzenia obciąża dłużnika, nie wierzyciela (ust. 3).
+   Suma opłat stosunkowych w sprawie: 150–50 000 zł (art. 25 ust. 1); opłata minimalna przy świadczeniach
+   pieniężnych: 150, 200 albo 300 zł zależnie od sposobu i terminu wyegzekwowania (art. 28). Umorzenie z innych
+   przyczyn (np. bezskuteczność): 150 zł od wierzyciela, z wyjątkami (art. 29 ust. 4–5).
+   Wszczęcie oczywiście niecelowe albo wskazanie osoby niebędącej dłużnikiem: 10% od wierzyciela (art. 30).
+5. OC: obowiązkowe (art. 37 UKS); minimalna suma gwarancyjna: równowartość 100 000 euro na zdarzenie
+   (§ 4 rozp. Ministra Finansów z 25.06.2019, Dz.U. 2019 poz. 1321).
+6. Skarga na czynności komornika: art. 767 KPC — wnosi się ją DO KOMORNIKA, który dokonał czynności lub jej
+   zaniechał (§ 5); rozpoznaje sąd rejonowy wg siedziby kancelarii (§ 1). Termin tygodniowy (§ 4): od czynności,
+   gdy skarżący był obecny lub zawiadomiony o jej terminie; inaczej od zawiadomienia o dokonaniu, a bez niego
+   od powzięcia wiadomości; na zaniechanie — od dowiedzenia się, że czynność miała być dokonana. Nie przysługuje m.in. na wezwanie do usunięcia braków i zawiadomienie o terminie (§ 1¹).
+   Wniesienie nie wstrzymuje egzekucji, chyba że sąd postanowi inaczej (art. 767² § 2).
 
 ## WALIDACJA INTAKE
 
@@ -107,7 +116,7 @@ Czynność komornika / zaniechanie / szkoda
   ↓
 Kwalifikacja: skarga art. 767 KPC / powództwo / skarga dyscyplinarna / zawiadomienie karne
   ↓
-Właściwy organ: sąd rejonowy / KRK / MS / sąd cywilny
+Właściwy organ: sąd rejonowy (skarga wnoszona przez komornika) / prezes sądu rejonowego (nadzór, art. 175 UKS) / KRK / MS / sąd cywilny
   ↓
 Środek zaskarżenia: skarga / zażalenie / pozew / zawiadomienie
   ↓
@@ -170,7 +179,9 @@ Minimalizuje ryzyko formalne. Priorytet: termin skargi 767 KPC, kompletność, d
 Eksponuje naruszenia procedury egzekucyjnej, bezprawność zajęcia, nieproporcjonalność.
 
 ### Wariant eskalacyjny
-Skarga 767 KPC → zażalenie → skarga dyscyplinarna do MS/KRK → powództwo o odszkodowanie z OC.
+Skarga 767 KPC → zażalenie (tylko w wypadkach wskazanych w ustawie, art. 767⁴ § 1 KPC) → zawiadomienie prezesa sądu
+rejonowego / MS / KRK (sama strona nie wszczyna dyscyplinarki — wniosek składają podmioty z art. 228 ust. 1 UKS)
+→ powództwo o odszkodowanie (komornik i Skarb Państwa solidarnie, art. 36 UKS).
 
 ## 7. Orzecznictwo
 
@@ -189,8 +200,8 @@ Dla każdego orzeczenia wskaż:
 Przed końcową odpowiedzią sprawdź:
 
 ```text
-□ Czy odróżniono komornika jako zawód (ten moduł) od trybu egzekucji (DR-03)?
-□ Czy opłat egzekucyjnych NIE podano z pamięci — tylko z aktualnego rozp. MS?
+□ Czy odróżniono komornika jako zawód (ten moduł) od trybu egzekucji (DR-02)?
+□ Czy opłat egzekucyjnych NIE podano z pamięci — tylko z ustawy o kosztach komorniczych?
 □ Czy sprawdzono termin skargi art. 767 KPC w ISAP?
 □ Czy wskazano prawidłowy organ nadzorczy?
 □ Czy każda przesłanka ma dowód?
@@ -216,8 +227,8 @@ Przed końcową odpowiedzią sprawdź:
 ## Weryfikacja online
 
 ```
-web_search: "ustawa komornikach sądowych Dz.U. 2024 poz. 1458 isap"
-web_search: "opłaty komornicze rozporządzenie 2025 2026 egzekucja stawki"
+web_search: "ustawa komornikach sądowych Dz.U. 2026 poz. 881 isap"
+web_search: "ustawa o kosztach komorniczych Dz.U. 2024 poz. 377 isap"
 web_search: "skarga art 767 KPC komornik termin orzecznictwo 2025"
 web_search: "odpowiedzialność odszkodowawcza komornika 2025 orzecznictwo"
 ```

@@ -25,6 +25,8 @@ ustawa Prawo czekowe (t.j. Dz.U. 2016 poz. 462) obowiązują **praktycznie
 BEZ ZMIAN od niemal 90 lat** — sytuacja BEZ PRECEDENSU w polskiej
 legislacji, wynikająca z międzynarodowej harmonizacji (konwencje
 genewskie z 1930/1931 r.).
+⚠️ Istotna zmiana od 24.09.2021 (2021/1655): art. 11a — weksel wręczony
+przedsiębiorcy z umowy z KONSUMENTEM powinien zawierać „nie na zlecenie”.
 
 ### 2. Struktura ustawy Prawo wekslowe
 
@@ -96,7 +98,7 @@ WEKSEL WŁASNY (art. 101) — analogiczne elementy, BEZ trasata (bo
 ```
 □ Suma wekslowa zapisana JEDNOCZEŚNIE liczbami i literami — w razie
   RÓŻNICY, ważna jest suma napisana LITERAMI
-□ Suma napisana KILKAKROTNIE literami (różne kwoty) — w razie różnicy,
+□ Suma napisana KILKAKROTNIE literami albo KILKAKROTNIE liczbami (różne kwoty) — w razie różnicy,
   weksel ważny na sumę MNIEJSZĄ
 ```
 
@@ -109,10 +111,15 @@ WEKSEL WŁASNY (art. 101) — analogiczne elementy, BEZ trasata (bo
 □ Indos NA OKAZICIELA jest RÓWNOZNACZNY z indosem in blanco (bez
   wskazania indosatariusza)
 □ WEKSEL IN BLANCO — weksel NIEWYPEŁNIONY (w chwili wystawienia) w
-  całości lub części — WYMAGA odrębnej DEKLARACJI WEKSLOWEJ (umowy
-  między wystawcą a remitentem określającej zasady/warunki uzupełnienia)
-  — częsta praktyka zabezpieczeniowa (np. przy pożyczkach, umowach
-  o pracę na stanowiskach z odpowiedzialnością materialną)
+  całości lub części — uzupełnia się go zgodnie z POROZUMIENIEM (deklaracją
+  wekslową); zarzutu uzupełnienia niezgodnego z nim NIE można podnieść wobec
+  nabywcy w dobrej wierze i bez rażącego niedbalstwa (art. 10)
+  — częsta praktyka zabezpieczeniowa (np. przy pożyczkach)
+□ KONSUMENT: weksel z umowy z przedsiębiorcą powinien zawierać „nie na
+  zlecenie”; gdy brak zastrzeżenia i weksel trafił do innej osoby,
+  przedsiębiorca naprawia szkodę wystawcy (art. 11a)
+□ ⛔ PRACOWNIK: weksel gwarancyjny na zabezpieczenie roszczeń o szkodę
+  w mieniu pracodawcy jest NIEWAŻNY (SN II PK 159/10, 26.01.2011)
 ```
 
 ### 7. Poręczenie wekslowe (aval, art. 30-32)
@@ -134,7 +141,14 @@ WEKSEL WŁASNY (art. 101) — analogiczne elementy, BEZ trasata (bo
 □ PROTEST = akt notarialny stwierdzający ODMOWĘ przyjęcia LUB zapłaty
   weksla — WARUNEK dochodzenia ZWROTNEGO poszukiwania (regresu) wobec
   wystawcy/indosantów (poza wyjątkami umownymi — klauzula "bez
-  protestu"/"bez kosztów")
+  protestu"/"bez kosztów", która NIE zwalnia od przedstawienia weksla
+  w terminie ani od zawiadomienia — art. 46)
+□ ⭐ TERMIN: protest z powodu niezapłacenia — w jednym z DWÓCH dni
+  powszednich po dniu płatności (art. 44); ⚠️ weksel ZA OKAZANIEM (także
+  bez oznaczenia terminu płatności) — przedstawienie i protest w ciągu
+  ROKU od wystawienia, chyba że termin skrócono lub wydłużono
+  (art. 34, 44); zawiadomienie indosanta i
+  wystawcy — 4 dni powszednie po proteście (art. 45)
 □ Bez protestu (gdy wymagany) — utrata prawa regresu wobec osób
   ZOBOWIĄZANYCH ZWROTNIE (choć NIE wobec głównego dłużnika — akceptanta/
   wystawcy weksla własnego)
@@ -146,10 +160,14 @@ WEKSEL WŁASNY (art. 101) — analogiczne elementy, BEZ trasata (bo
 ⚠️ Terminy przedawnienia z prawa wekslowego są ZNACZĄCO KRÓTSZE niż
 ogólne terminy cywilne — ZAWSZE weryfikuj dokładne terminy w ELI (RZĄD 1)
 przy konkretnej sprawie: art. 70 — przeciw akceptantowi **3 lata** od
-dnia płatności; posiadacza przeciw indosantom i wystawcy — **rok** od dnia
+dnia płatności; tak samo przeciw WYSTAWCY WEKSLA WŁASNEGO (odpowiada jak
+akceptant — art. 103, 104) i jego poręczycielowi (art. 32); posiadacza przeciw
+indosantom i wystawcy weksla TRASOWANEGO — **rok** od dnia
 protestu (przy „bez kosztów” — od dnia płatności); indosantów między sobą i
 przeciw wystawcy — **6 miesięcy** od wykupu albo pozwania; art. 71 —
-przerwanie działa tylko wobec dłużnika, którego dotyczy)
+przerwanie działa tylko wobec dłużnika, którego dotyczy; po przedawnieniu
+lub zaniedbaniu czynności zachowawczych — roszczenie z niesłusznego
+zbogacenia przeciw wystawcy i akceptantowi, 3 lata od wygaśnięcia, art. 76)
 ```
 
 ### 10. Prawo czekowe (ustawa równoległa, t.j. Dz.U. 2016 poz. 462)
@@ -160,10 +178,16 @@ przerwanie działa tylko wobec dłużnika, którego dotyczy)
   ROZLICZENIOWY/płatniczy, nie kredytowy)
 □ Uczestnicy: WYSTAWCA, TRASAT (ZAWSZE BANK — kluczowa różnica od
   weksla, gdzie trasatem może być dowolna osoba), REMITENT
-□ SKUTKI BRAKU POKRYCIA na rachunku — odpowiedzialność wystawcy,
-  możliwe konsekwencje karne (⚠️ sprawdź zbieg z przepisami KK przy
-  świadomym wystawieniu czeku bez pokrycia)
-□ Przeniesienie praw z czeku — analogicznie przez INDOS
+□ SKUTKI BRAKU POKRYCIA na rachunku — wystawca odpowiada za szkodę, co
+  najmniej odsetki 6% (art. 60); PRZESTĘPSTWO z art. 61 Pr. czekowego:
+  umyślnie — do 2 lat pozbawienia wolności, także NIEUMYŚLNIE — grzywna
+  albo ograniczenie wolności (przy oszustwie sprawdź zbieg z KK)
+□ ⭐ TERMINY: czek krajowy — przedstawienie do zapłaty w 10 DNI od daty
+  wystawienia (art. 29), odmowę stwierdza protest, oświadczenie trasata
+  albo izby rozrachunkowej (art. 40–41); regres przedawnia się w 6 MIESIĘCY
+  od końca terminu przedstawienia (art. 52)
+□ Przeniesienie praw z czeku — imiennego przez INDOS (art. 14; „nie na
+  zlecenie” — tylko przelew); czek może być też NA OKAZICIELA (art. 5)
 ```
 
 ### 11. Praktyczne zastosowania współczesne
@@ -171,13 +195,17 @@ przerwanie działa tylko wobec dłużnika, którego dotyczy)
 ```
 □ WEKSEL IN BLANCO jako ZABEZPIECZENIE — najpowszechniejsze
   współczesne zastosowanie: zabezpieczenie pożyczek, kredytów,
-  wykonania umów (w tym umów o pracę dla osób z odpowiedzialnością
-  materialną — patrz `mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-
+  wykonania umów; NIE dla roszczeń pracodawcy o szkodę wyrządzoną przez
+  pracownika — taki weksel jest nieważny (SN II PK 159/10; odpowiedzialność
+  materialna: `mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-
   przedawnienie.md`, DR-04)
 □ SĄDOWE DOCHODZENIE roszczeń wekslowych — POSTĘPOWANIE NAKAZOWE
   (art. 485 i n. KPC) — SZYBSZA ścieżka niż zwykły proces, sąd wydaje
   nakaz zapłaty na podstawie należycie wypełnionego weksla, którego prawdziwość i treść nie
-  nasuwają wątpliwości (art. 485 § 2 KPC; weksel to dokument PRYWATNY, papier wartościowy) —
+  nasuwają wątpliwości (art. 485 § 2 KPC; weksel to dokument PRYWATNY, papier wartościowy).
+  ⛔ Do pozwu ORYGINAŁ weksla; pozwany osoba fizyczna — oświadczenie, czy
+  roszczenie wynika z umowy z konsumentem (brak po wezwaniu = zwrot pozwu,
+  § 4); dłużnik KONSUMENT — także umowa z deklaracją wekslową (§ 2) —
   patrz `mod-KPC-egzekucja-windykacja.md`
 ```
 
@@ -185,7 +213,8 @@ przerwanie działa tylko wobec dłużnika, którego dotyczy)
 
 ```
 □ Czy dokument zawiera WSZYSTKIE elementy konieczne (art. 1 lub 101) —
-  brak jednego = to NIE jest weksel w rozumieniu ustawy
+  brak jednego = to NIE jest weksel w rozumieniu ustawy, z wyjątkami
+  art. 2 i 102 (termin płatności, miejsce płatności, miejsce wystawienia)
 □ Czy to weksel TRASOWANY czy WŁASNY — różne strony/mechanizm
 □ Czy weksel był IN BLANCO — sprawdź treść DEKLARACJI WEKSLOWEJ, czy
   wypełnienie było zgodne z jej warunkami (częsty spór sądowy)
@@ -236,6 +265,13 @@ przerwanie działa tylko wobec dłużnika, którego dotyczy)
   wskazanych wprost wyłączeń
 □ ⚠️ UZASADNIENIE braku zawiadomienia MUSI zostać UMIESZCZONE w
   protokole kontroli — brak takiego uzasadnienia to WADA proceduralna
+□ Pobranie próbek, oględziny i pomiary — dopuszczalne przed upływem 7 dni
+  od zawiadomienia (art. 48 ust. 5–8)
+□ ⛔ NAJPIERW sprawdź WYŁĄCZENIA całego reżimu: rozdział 5 NIE działa m.in.
+  przy kontroli CELNO-SKARBOWEJ, z Prawa atomowego i IOŚ co do gospodarki
+  odpadami (art. 65); art. 61–64 wyłączają poszczególne przepisy (KNF,
+  sanepid — żywność, transport drogowy, weterynaria, działalność lecznicza,
+  kontrola na wniosek przedsiębiorcy)
 ```
 
 ### 15. Czas trwania kontroli i "Konstytucja Biznesu" jako filozofia ograniczeń
@@ -243,7 +279,8 @@ przerwanie działa tylko wobec dłużnika, którego dotyczy)
 ```
 Art. 55 ust. 1 Prawa przedsiębiorców — łączny czas wszystkich kontroli
 jednego organu w roku kalendarzowym: mikro **6**, mały **18**, średni **24**,
-pozostali **48** dni roboczych; wyjątki — art. 55 ust. 2; zakaz równoczesnych
+pozostali **48** dni roboczych; wyjątki — art. 55 ust. 2 i art. 61–65;
+wydłużenie do dwukrotności — ust. 4–6a; zakaz równoczesnych
 kontroli i ich łączenie — art. 54 i n. (odczytaj przy konkretnej sprawie).
 ```
 
@@ -274,7 +311,8 @@ kontroli i ich łączenie — art. 54 i n. (odczytaj przy konkretnej sprawie).
 
 Art. 46 Prawa przedsiębiorców: szkoda z czynności kontrolnych naruszających prawo → ODSZKODOWANIE
 (ust. 1), dochodzone na zasadach odrębnych, tj. art. 417 i n. KC (ust. 2); dowody zebrane z
-istotnym naruszeniem przepisów mogą być wyłączone (ust. 3 — brzmienie w ELI).
+naruszeniem przepisów, które miało istotny wpływ na wyniki kontroli, NIE MOGĄ stanowić dowodu w postępowaniu
+administracyjnym, podatkowym, karnym ani karnym skarbowym dotyczącym przedsiębiorcy (ust. 3).
 
 ### 19. Checklist praktyczny — kontrola przedsiębiorcy
 
@@ -288,15 +326,16 @@ istotnym naruszeniem przepisów mogą być wyłączone (ust. 3 — brzmienie w E
 □ Czy przedsiębiorca prowadzi KSIĄŻKĘ KONTROLI i czy organ dokonał w
   niej wymaganego wpisu
 □ Czy istnieją podstawy do SPRZECIWU wobec konkretnych czynności
-  kontrolnych — sprawdź, czy to nie jeden z przypadków WYŁĄCZAJĄCYCH
-  możliwość sprzeciwu
+  kontrolnych (art. 59 ust. 1); powołanie się organu na wyjątki z ust. 5a
+  (np. przeciwdziałanie przestępstwu) NIE odbiera sprzeciwu, tylko nie
+  wstrzymuje on czynności
 □ Czy klient poniósł SZKODĘ wskutek kontroli prowadzonej z naruszeniem
   przepisów — rozważ roszczenie odszkodowawcze
 ```
 
 ---
 
-## CZĘŚĆ C — DZIAŁALNOŚĆ REGULOWANA I KONCESJONOWANA (Rozdziały 3-4 Prawa przedsiębiorców, art. 27-44)
+## CZĘŚĆ C — DZIAŁALNOŚĆ REGULOWANA I KONCESJONOWANA (Rozdział 4 Prawa przedsiębiorców, art. 37-44)
 
 ### 20. Zasada wyjściowa — WOLNOŚĆ, reglamentacja jako WYJĄTEK
 
@@ -319,14 +358,12 @@ POZIOM 1 — KONCESJA (najsurowszy rygor):
     danej działalności NIE MOŻNA prowadzić jako WOLNEJ, ANI po
     uzyskaniu wpisu do rejestru działalności regulowanej, ANI po
     uzyskaniu zezwolenia — koncesja to ŚRODEK OSTATECZNY w hierarchii
-  □ FORMA: DECYZJA ministra właściwego ds. przedmiotu działalności
-  □ Elementy wniosku: firma, siedziba/adres, adres GŁÓWNEGO miejsca
-    wykonywania działalności, numer w KRS/CEIDG, NIP, określenie
-    rodzaju/zakresu działalności
-  □ PROMESA koncesji — możliwe uzyskanie PRZYRZECZENIA wydania koncesji
-    PRZED spełnieniem wszystkich warunków — udzielenie koncesji
-    UZALEŻNIONE od późniejszego spełnienia warunków
-  □ Odmowa WCZEŚNIEJSZA NIE WYKLUCZA ponownego wystąpienia o koncesję
+  □ FORMA: DECYZJA ministra właściwego ds. przedmiotu działalności,
+    chyba że odrębne przepisy wskazują inny organ (art. 37 ust. 2)
+  □ Elementy wniosku, tryb i PROMESA — tylko w ustawie SEKTOROWEJ (art. 37
+    ust. 3); Prawo przedsiębiorców ich nie reguluje (promesa np. art. 19
+    ustawy o obrocie materiałami wybuchowymi i bronią, 2023/1743)
+  □ Odmowa — podstawy w art. 39; ponowne wystąpienie wg ustawy sektorowej
 
 POZIOM 2 — ZEZWOLENIE:
   □ Podobnie jak koncesja — FORMA decyzji administracyjnej, wydawanej
@@ -343,6 +380,8 @@ POZIOM 3 — WPIS DO REJESTRU DZIAŁALNOŚCI REGULOWANEJ (najłagodniejszy):
     wpisu NIE ROZSTRZYGA o prawie przedsiębiorcy w drodze DECYZJI
     (jak przy koncesji/zezwoleniu) — dokonuje jedynie CZYNNOŚCI
     MATERIALNO-TECHNICZNEJ wpisu, OPARTEJ NA OŚWIADCZENIU przedsiębiorcy
+    — ale ODMOWA wpisu następuje w drodze DECYZJI (art. 43 ust. 3: zakaz
+    sądowy, wykreślenie w ostatnich 3 latach, odrębne przepisy)
     — RÓŻNI SIĘ to jakościowo od uznaniowej/związanej decyzji
     administracyjnej przy koncesji/zezwoleniu (choć w doktrynie
     ISTNIEJE spór, czy to i tak forma reglamentacji, czy coś odrębnego)
@@ -353,7 +392,9 @@ POZIOM 3 — WPIS DO REJESTRU DZIAŁALNOŚCI REGULOWANEJ (najłagodniejszy):
 ```
 □ Koncesja/zezwolenie/wpis UPRAWNIAJĄ do wykonywania działalności NA
   TERENIE CAŁEGO KRAJU
-□ Koncesja — PRZEZ CZAS OKREŚLONY we wskazanym akcie
+□ Czas: koncesja, zezwolenie i wpis — NIEOKREŚLONY, chyba że odrębne
+  przepisy stanowią inaczej (art. 44 ust. 1; np. licencja transportowa
+  2–50 lat, art. 5b ust. 3 ustawy o transporcie drogowym)
 □ WYKAZ konkretnych rodzajów działalności wymagających którejkolwiek
   formy reglamentacji + WŁAŚCIWE akty prawne — dostępny na stronie
   Punktu Informacji dla Przedsiębiorcy (biznes.gov.pl) — ⚠️ ZAWSZE
@@ -391,7 +432,7 @@ WPIS DO REJESTRU DZIAŁALNOŚCI REGULOWANEJ — orientacyjnie: działalność
   potrzebna jest koncesja (zasada subsydiarności koncesji)
 □ Czy przedsiębiorca ZAREJESTROWAŁ już samą działalność (CEIDG/KRS)
   PRZED wnioskiem o koncesję/zezwolenie/wpis
-□ Przy koncesji — czy klient rozważał PROMESĘ, jeśli jeszcze nie
+□ Przy koncesji — czy ustawa sektorowa zna PROMESĘ i czy klient ją rozważał, jeśli jeszcze nie
   spełnia wszystkich warunków, ale chce zabezpieczyć przyszłe
   uzyskanie koncesji
 □ Czy poprzednia ODMOWA koncesji/zezwolenia wyklucza ponowne
@@ -409,8 +450,8 @@ WPIS DO REJESTRU DZIAŁALNOŚCI REGULOWANEJ — orientacyjnie: działalność
 - **mod-KPC-egzekucja-windykacja.md** (DR-02) — postępowanie nakazowe
   z weksla (art. 485 i n. KPC).
 - **mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie.md**
-  (DR-04) — weksel in blanco jako zabezpieczenie odpowiedzialności
-  materialnej pracownika.
+  (DR-04) — odpowiedzialność materialna pracownika; weksel gwarancyjny na
+  jej zabezpieczenie jest nieważny (SN II PK 159/10).
 - **mod-KK-art263-bron-nielegalna.md, mod-ustawa-monopole-
   panstwowe.md** — przykłady branż koncesjonowanych/monopolowych.
 - **mod-ustawa-PIP-inspekcja-pracy.md** (DR-04) — PIP jako organ

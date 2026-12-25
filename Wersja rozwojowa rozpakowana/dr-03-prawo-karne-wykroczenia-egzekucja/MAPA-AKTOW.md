@@ -6,12 +6,12 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 
 ### Kodeks karny i framework karny
 
-**Baza KK:** t.j. Dz.U. 2026 poz. 1342 (obwieszczenie Marszałka Sejmu z 2.10.2026, ogł. 16.10.2026; ELI: „obowiązujący”, brak nowelizacji po t.j.; 2026/902 i 988 — „akt objęty tekstem jednolitym”; 2025/1818 i 1872 weszły w życie przed obwieszczeniem i są w treści t.j.). Tekst t.j. udostępniony w ELI 2026-10-20 (text.pdf) — brzmienie czytaj z DU/2026/1342. ✅ [VER] RZĄD 1 2026-10-20 (ELI DU/2026/1342 text.pdf odczytany; porównanie artykułów z DU/2025/383: zmienione wyłącznie przepisy objęte 2025/1818, 1872, 2026/902, 988, m.in. art. 42, 43a, 44b, 69, 115 § 26, 177 § 2a, 178–178d, 217a, 222, 223, 231b, 255b, 269b; art. 278–295 bez zmian).
+**Baza KK:** t.j. Dz.U. 2026 poz. 1342 (obwieszczenie Marszałka Sejmu z 2.10.2026, ogł. 16.10.2026; ELI: „obowiązujący”, po t.j.: Dz.U. 2026 poz. 1466 art. 2 od 21.11.2026 — art. 42 § 1b, 1c, 2, art. 84 § 2; 2026/902 i 988 — „akt objęty tekstem jednolitym”; 2025/1818 i 1872 weszły w życie przed obwieszczeniem i są w treści t.j.). Tekst t.j. udostępniony w ELI 2026-10-20 (text.pdf) — brzmienie czytaj z DU/2026/1342. ✅ [VER] RZĄD 1 2026-10-20 (ELI DU/2026/1342 text.pdf odczytany; porównanie artykułów z DU/2025/383: zmienione wyłącznie przepisy objęte 2025/1818, 1872, 2026/902, 988, m.in. art. 42, 43a, 44b, 69, 115 § 26, 177 § 2a, 178–178d, 217a, 222, 223, 231b, 255b, 269b; art. 278–295 bez zmian).
 Poprzedni t.j. Dz.U. 2025 poz. 383 (✅ [VER] RZĄD 1 2026-09-10f) miał cztery nowelizacje po t.j. — Dz.U. 2025 poz. 1818, 1872,
 2026 poz. 902, 988. Brzmienie każdego powoływanego artykułu KK czytać u źródła.
 **Nowelizacje włączone do t.j. 1342 — daty i przepisy przejściowe** ✅ [VER: ELI DU/2025/1818, DU/2025/1872, DU/2026/902, DU/2026/988 text.pdf, RZĄD 1, 2026-10-20]: 1818 — od 2.01.2026 (KK 217a, 222, 223, 231b; KW 51; KPW 90 § 2a, 96 § 1ag; art. 4: dawny 231b § 2 do czynów wcześniejszych); 1872 — od 29.01.2026, PRD art. 60 ust. 5, 135, 135a i u.k.p. art. 102 od 30.03.2026 (KK 42, 43a, 44b, 69 § 4, 115 § 26, 177 § 2a, 178, 178a § 5 uchylony, 178c, 178d; KW 24 § 1a, 38 § 2, 52aa, 86c, 90, 96; KPK 295 § 1a; KPW 45 § 1, 96 § 1e, 98 § 6; u.w.r.n. art. 7 pkt 8; art. 8: upadek zajęć pojazdów 1–1,5‰); 902 — od 21.07.2026 (KK 269b § 1: „art. 267 § 1–3”); 988 — od 23.08.2026 (KK 255b). Szczegóły i intertemporalność: `mod-PRD-nowe-przestepstwa-drogowe-BRD`, `kwalifikator-karnomaterialny/part-04`.  
 **Baza KPK:** Dz.U. 2026 poz. 490 t.j. ✅ [VER] RZĄD 1 2026-09-10f — obwieszczenie Marszałka Sejmu z 27.03.2026.
-⛔ KROK 2C: **pięć nowelizacji po tekście jednolitym** — Dz.U. 2026 poz. 421, 638, 760, 882, 901.
+⛔ KROK 2C: **sześć nowelizacji po tekście jednolitym** — Dz.U. 2026 poz. 421, 638, 760, 882, 901, 1600 (od 18.12.2026); zapowiedź: 1657 (od 01.03.2027).
 Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednolity nie oddaje stanu bieżącego.  
 **Baza KKW:** Dz.U. 2026 poz. 1307 t.j. ze zm.
 
@@ -52,7 +52,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | Podmiana części przy naprawie / oszustwo | `mod-podmiana-czesci-naprawa-oszustwo` | ✅ aktywny |
 | Samosąd / lincz / ochrona świadków | `mod-lincz-ochrona-swiadkow-lowcy-pedofili` | ✅ aktywny |
 | Tajemnica zawodowa / poufność | `mod-tajemnica-zawodowa-poufnosc` | ✅ aktywny |
-| Świadek koronny / „mały świadek koronny” | `mod-swiadek-koronny-duzy-maly` | ✅ aktywny; fresh gate |
+| Świadek koronny (ustawa z 25.06.1997, Dz.U. 2016 poz. 1197 t.j.) / „mały świadek koronny” (KK art. 60 § 3–4) | `mod-swiadek-koronny-duzy-maly` | ✅ aktywny; fresh gate |
 
 ### Kodeks postępowania karnego
 
@@ -66,6 +66,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | Poręczenie majątkowe | `mod-poreczenie-majatkowe-kaucja-karna` | ✅ aktywny |
 | Podstawy procesowe / dowody biegłych / odwoławcze / postępowania szczególne | `mod-KPK-podstawy-odwolawcze-przeslanki-zarzuty-biegli` | ✅ aktywny; fresh gate |
 | Współpraca międzynarodowa karna / ENA / ekstradycja / EPPO | `mod-KPK-wspolpraca-miedzynarodowa-karna` | ✅ aktywny; fresh gate |
+| Zażalenie na odmowę wszczęcia i umorzenie / subsydiarny akt oskarżenia / wyrok nakazowy / odszkodowanie za niesłuszne skazanie i areszt | `mod-KPK-zazalenie-umorzenie-subsydiarny-nakazowe-odszkodowanie` | ✅ aktywny; fresh gate |
 
 ### Kodeks karny wykonawczy
 
@@ -108,12 +109,13 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | Odpowiedzialność podmiotów zbiorowych | Dz.U. 2024 poz. 1822 t.j. ze zm. | `mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych` | ✅ aktywny |
 | Nielegalny pobór mediów — kwalifikacja karna / cywilna / sektorowa | właściwe bieżące przepisy KK, Prawa energetycznego i ustaw sektorowych | `mod-nielegalny-pobor-mediow` | ✅ aktywny; fresh gate |
 | Komornicy sądowi — routing wykonawczy | aktualna ustawa o komornikach sądowych | DR-12 `mod-ustawa-komornicy-sadowi-zawod` | 🔗 routing DR-12 |
+| Krajowy Rejestr Karny (zaświadczenie o niekaralności) | Dz.U. 2024 poz. 276 t.j. (zm. po t.j.: 2026/252 od 2026-04-03, 2026/421 od 2026-04-14, 2026/760 od 2026-06-12, 2025/1235 od 2026-07-12) ✅ [VER] ELI 2026-12-24 | `mod-ustawa-KRK-rejestr-karny` | 🟢 B; fresh gate |
 
 ### Ruch drogowy i bezpieczeństwo ruchu
 
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
-| Prawo o ruchu drogowym / kierujący pojazdami / punkty karne | PRD: Dz.U. 2024 poz. 1251 t.j.; ⛔ KROK 2C nowelizacje po t.j. (✅ [VER] RZĄD 1 2026-10-09 (ELI, daty z przepisów o wejściu w życie); uzupełnione o 2025 poz. 820 art. 4 od 25.07.2025, 1006 art. 2 od 9.08.2025, 1872 art. 4 od 29.01.2026 / pkt 1, 3, 4 od 30.03.2026; ⏳ 2026 poz. 1073 art. 2 od 11.05.2027): Dz.U. 2025 poz. 1676 (03.03.2026, cz. 17.12.2025 i 03.06.2026), 1734 (10.06.2026), 1843 (24.06.2026), Dz.U. 2026 poz. 180 (18.05.2026), 982 (21.09.2026, cz. 23.07 i 06.08.2026); zapowiedziane: Dz.U. 2026 poz. 875 (01.01.2027). u.k.p.: Dz.U. 2025 poz. 1226 t.j.; po t.j.: Dz.U. 2025 poz. 1676, 1872 art. 6 (od 30.03.2026), Dz.U. 2026 poz. 180, 982; ⏳ 2026 poz. 187 art. 140 (od 19.05.2028). Brzmienie każdego powoływanego art. czytać u źródła (ELI) ✅ [VER] 2026-10-06 (ELI `/references` DU/1997/602, DU/2011/151) | `mod-PRD-prawo-jazdy-punkty-karne` | ✅ aktywny; fresh gate |
+| Prawo o ruchu drogowym / kierujący pojazdami / punkty karne | PRD: Dz.U. 2024 poz. 1251 t.j.; ⛔ KROK 2C nowelizacje po t.j. (✅ [VER] RZĄD 1 2026-10-09 (ELI, daty z przepisów o wejściu w życie); uzupełnione o 2025 poz. 820 art. 4 od 25.07.2025, 1006 art. 2 od 9.08.2025, 1872 art. 4 od 29.01.2026 / pkt 1, 3, 4 od 30.03.2026; ⏳ 2026 poz. 1073 art. 2 od 11.05.2027): Dz.U. 2025 poz. 1676 (03.03.2026, cz. 17.12.2025 i 03.06.2026), 1734 (10.06.2026), 1843 (24.06.2026), Dz.U. 2026 poz. 180 (18.05.2026), 982 (21.09.2026, cz. 23.07 i 06.08.2026), 1466 art. 1 (21.11.2026), 1646 art. 4 (23.12.2026); zapowiedziane: Dz.U. 2026 poz. 875 (01.01.2027). u.k.p.: Dz.U. 2025 poz. 1226 t.j.; po t.j.: Dz.U. 2025 poz. 1676, 1872 art. 6 (od 30.03.2026), Dz.U. 2026 poz. 180, 982, 1466 art. 3 (21.11.2026); ⏳ 2026 poz. 187 art. 140 (od 19.05.2028). Brzmienie każdego powoływanego art. czytać u źródła (ELI) ✅ [VER] 2026-10-06 (ELI `/references` DU/1997/602, DU/2011/151) | `mod-PRD-prawo-jazdy-punkty-karne` | ✅ aktywny; fresh gate |
 | Nowe przestępstwa drogowe / BRD — nietrzeźwy lub pijany kierowca, jazda po alkoholu (promile, stan nietrzeźwości), prowadzenie samochodu lub pojazdu, wypadek drogowy, potrącenie, zakaz prowadzenia | właściwe obowiązujące nowelizacje KK/KW/PRD | `mod-PRD-nowe-przestepstwa-drogowe-BRD` | ✅ aktywny; temporal gate |
 | Modyfikacje / przeróbki pojazdów | PRD jw. + akty homologacyjne / tachografowe | `mod-przerobki-modyfikacje-pojazdow` | ✅ aktywny; fresh gate |
 
@@ -139,7 +141,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-23 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-23 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-25 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-25 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -149,23 +151,29 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | DU/1999/931 | — (+6 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2001/1149 | — (+2 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2016/325 | — | — | 1 |
-| DU/2023/123 | — | — | 1 |
+| DU/2016/1197 | — | — | 1 |
+| DU/2023/123 | — | — | 2 |
 | DU/2023/1331 | DU/2026/1746 (od 2026-12-26) | — | 1 |
 | DU/2023/1939 | DU/2026/1004 (od 2026-08-27) | — | 2 |
 | DU/2023/2151 | DU/2026/875 (od 2027-01-01), DU/2026/1703 (od 2027-06-01) | — | 1 |
+| DU/2024/276 | DU/2026/252 (od 2026-04-03), DU/2026/421 (od 2026-04-14), DU/2026/760 (od 2026-06-12), DU/2025/1235 (od 2026-07-12) | — | 1 |
 | DU/2024/1251 | DU/2025/820 (od 2025-07-25), DU/2025/1006 (od 2025-08-09), DU/2025/1872 (od 2026-01-29), DU/2025/1676 (od 2026-03-03), DU/2026/180 (od 2026-05-18), DU/2025/1734 (od 2026-06-10), DU/2025/1843 (od 2026-06-24), DU/2026/982 (od 2026-09-21), DU/2026/1466 (od 2026-11-21), DU/2026/1646 (od 2026-12-23), DU/2026/875 (od 2027-01-01), DU/2026/1073 (od 2027-05-11) | — | 1 |
 | DU/2024/1822 | DU/2026/516 (od 2026-04-30) | — | 1 |
+| DU/2025/566 | DU/2026/1206 (od 2027-01-11) | — | 1 |
 | DU/2025/633 | DU/2026/347 (od 2026-03-18), DU/2026/421 (od 2026-04-14), DU/2026/901 (od 2026-07-21), DU/2026/846 (od 2026-10-01), DU/2026/1509 (od 2029-07-01) | — | 16 |
 | DU/2025/636 | DU/2025/1366 (od 2025-07-01), DU/2025/718 (od 2026-01-01), DU/2026/421 (od 2026-04-14), DU/2026/646 (od 2026-06-01), DU/2026/760 (od 2026-06-12), DU/2026/821 (od 2026-06-23), DU/2026/815 (od 2026-07-04), DU/2026/1004 (od 2026-08-27), DU/2026/864 (od 2026-10-01), DU/2026/1281 (od 2026-10-31), DU/2026/1123 (od 2028-01-01), DU/2026/187 (od 2028-05-19) | — | 1 |
 | DU/2025/889 | DU/2026/815 (od 2026-07-04), DU/2026/982 (od 2026-09-21) | — | 1 |
 | DU/2025/1226 | DU/2025/1676 (od 2026-03-03), DU/2026/180 (od 2026-05-18), DU/2025/1872 (od 2026-06-30), DU/2026/982 (od 2026-08-06), DU/2026/1466 (od 2026-11-21), DU/2026/187 (od 2028-05-19) | — | 1 |
 | DU/2025/1298 | — | — | 1 |
 | DU/2025/1691 | — | — | 1 |
-| DU/2026/490 | DU/2026/421 (od 2026-04-14), DU/2026/638 (od 2026-05-28), DU/2026/760 (od 2026-06-12), DU/2026/882 (od 2026-07-16), DU/2026/901 (od 2026-07-21), DU/2026/1600 (od 2026-12-18), DU/2026/1657 (od 2027-03-01) | — | 41 |
+| DU/2026/110 | DU/2026/421 (od 2026-04-14), DU/2026/187 (od 2028-05-19) | — | 1 |
+| DU/2026/163 | — | — | 1 |
+| DU/2026/490 | DU/2026/421 (od 2026-04-14), DU/2026/638 (od 2026-05-28), DU/2026/760 (od 2026-06-12), DU/2026/882 (od 2026-07-16), DU/2026/901 (od 2026-07-21), DU/2026/1600 (od 2026-12-18), DU/2026/1657 (od 2027-03-01) | — | 42 |
+| DU/2026/1245 | — | — | 1 |
 | DU/2026/1306 | — | — | 2 |
 | DU/2026/1307 | DU/2026/1592 (od 2027-06-03) | — | 12 |
 | DU/2026/1311 | — | — | 1 |
 | DU/2026/1336 | — | — | 16 |
-| DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 74 |
+| DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 76 |
 | DU/2026/1372 | — | — | 23 |
 <!-- migawka:koniec -->

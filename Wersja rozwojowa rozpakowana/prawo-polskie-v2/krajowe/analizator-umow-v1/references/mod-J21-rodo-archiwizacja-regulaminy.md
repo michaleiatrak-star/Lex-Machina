@@ -7,8 +7,10 @@
 > przetwarzania danych osobowych, wyznaczenie IOD, instrukcja kancelaryjna /
 > polityka archiwizacji i retencji dokumentów, regulamin pracy, regulamin
 > wynagradzania, regulamin ZFŚS, regulamin korzystania ze sprzętu służbowego/
-> poczty/Internetu, procedura zgłaszania naruszeń (whistleblowing — patrz
-> rozgraniczenie poniżej).
+> poczty/Internetu, procedura zgłaszania naruszeń ochrony danych (J21.3).
+> Procedura zgłoszeń wewnętrznych sygnalistów (ustawa z 14.06.2024, Dz.U. 2024
+> poz. 928; od 50 osób, a w usługach finansowych, AML, bezpieczeństwie transportu
+> i ochronie środowiska bez progu — art. 23 ust. 3; konsultacje 5–10 dni) → DR-15/mod-ustawa-sygnalisci.md.
 >
 > **Status:** moduł NOWY — utworzony 2026-06-15, kontynuacja serii J20
 > (dokumenty założycielskie). ✅ VER online 2026-06-15.
@@ -87,7 +89,7 @@
 | Regulamin pracy | KP art. 104 i n. | pracodawca ≥50 pracowników (art. 104 § 1¹); 20–49 na wniosek zakładowej organizacji związkowej (§ 3) — progi istniejące już w t.j. Dz.U. 2018 poz. 917, nie zmienione przez 2026/25 (KOREKTA 2026-12-16: było „NOWY PRÓG … od 26/27.01.2026, wcześniej ≥20”) — patrz J21.4 | J21.4 |
 | Regulamin wynagradzania | KP art. 77² | próg ≥50 (art. 77² § 1; bez zmian w 2026/25 — KOREKTA 2026-12-16: było „analogiczny próg ≥50 (wcześniej ≥20)”) — patrz J21.4 | J21.4 |
 | Regulamin ZFŚS | ustawa o ZFŚS | przy obowiązku/decyzji tworzenia ZFŚS — zmieniona procedura uzgadniania przy braku ZZ (Dz.U. 2026 poz. 25) | J21.5 |
-| Regulamin korzystania ze sprzętu/poczty/Internetu, monitoring | KP art. 22¹–22³ (monitoring) | przy wprowadzaniu monitoringu — obowiązek informacyjny i regulaminowy | J21.7 |
+| Regulamin korzystania ze sprzętu/poczty/Internetu, monitoring | KP art. 22²–22³ (monitoring) | przy wprowadzaniu monitoringu — obowiązek informacyjny i regulaminowy | J21.7 |
 | Polityka korzystania z AI w organizacji | AI Act (Rozp. UE 2024/1689) art. 4 (kompetencje), art. 50 (transparentność) | KAŻDA firma korzystająca z AI, niezależnie od wielkości — art. 4 już obowiązuje, bez wyłączeń dla MŚP | J21.7a |
 
 ---
@@ -131,10 +133,12 @@ dokładne brzmienie):
 
 ⚠️ ART. 14 vs ART. 13: jeśli dane NIE pochodzą od osoby, której dotyczą
 (np. dane pozyskane od innej spółki grupy, z rejestru publicznego) —
-stosuje się art. 14 z DODATKOWYM elementem: ŹRÓDŁO POCHODZENIA DANYCH oraz
-informacja, czy pochodzą ze źródeł publicznie dostępnych. Terminy
-poinformowania osoby — odrębne dla art. 14 (zwykle 1 miesiąc — weryfikuj
-art. 14 ust. 3).
+stosuje się art. 14 z DODATKOWYMI elementami: KATEGORIE DANYCH (ust. 1 lit. d)
+oraz ŹRÓDŁO POCHODZENIA DANYCH i informacja, czy pochodzą ze źródeł publicznie
+dostępnych (ust. 2 lit. f). Terminy
+poinformowania osoby — odrębne dla art. 14 ust. 3: najpóźniej w ciągu miesiąca,
+a gdy dane służą do kontaktu z osobą — najpóźniej przy pierwszej komunikacji; gdy mają być
+ujawnione innemu odbiorcy — najpóźniej przy pierwszym ujawnieniu.
 
 PUŁAPKI:
 □ polityka prywatności "kopiuj-wklej" z innej firmy — często nieaktualne
@@ -226,7 +230,9 @@ polecenie)
 
 ⚠️ TERMINOLOGIA: poprzednia ustawa o ochronie danych osobowych (1997)
 WYMAGAŁA formalnych "upoważnień" z imiennym rejestrem. RODO nie nazywa tego
-dokumentu wprost, ale WYMÓG FUNKCJONALNY pozostaje (art. 29/32 ust. 4) —
+dokumentu wprost, ale WYMÓG FUNKCJONALNY pozostaje (art. 29/32 ust. 4), a PISEMNE
+upoważnienie jest obowiązkowe dla danych szczególnych kategorii pracowników i kandydatów
+(art. 22¹ᵇ § 3 KP) oraz danych o zdrowiu w ZFŚS (art. 8 ust. 1b UZFŚS); poza tym
 praktyka rynkowa kontynuuje wydawanie upoważnień jako dowód realizacji tego
 wymogu.
 
@@ -258,7 +264,9 @@ szczególnych kategorii (art. 9) lub danych o wyrokach (art. 10)
 monitorowania" — wytyczne EDPB/UODO, eur-lex.europa.eu
 
 DOKUMENTY: decyzja/uchwała o wyznaczeniu IOD, zakres obowiązków (art. 39),
-zgłoszenie danych kontaktowych IOD do UODO (obowiązek notyfikacji),
+zawiadomienie Prezesa UODO w 14 dni od wyznaczenia, a także od zmiany danych lub
+odwołania IOD, w postaci elektronicznej z podpisem kwalifikowanym albo zaufanym
+(art. 10 ust. 1, 4 i 6 ustawy z 10.05.2018, Dz.U. 2019 poz. 1781),
 publikacja danych kontaktowych IOD (np. w polityce prywatności)
 
 JEŚLI IOD NIE JEST WYMAGANY: rekomendacja wyznaczenia osoby/zespołu
@@ -275,8 +283,8 @@ TERMINY (✅ VER eur-lex.europa.eu, RODO art. 33):
   zwłoki)
 □ wyjątek: jeśli naruszenie nie skutkuje ryzykiem dla praw/wolności osób —
   zgłoszenie do UODO NIE jest wymagane (ale UDOKUMENTUJ tę ocenę!)
-□ zawiadomienie osób (art. 34): jeśli naruszenie powoduje WYSOKIE ryzyko —
-  bez zbędnej zwłoki
+□ zawiadomienie osób (art. 34): jeśli naruszenie MOŻE POWODOWAĆ WYSOKIE ryzyko —
+  bez zbędnej zwłoki (wyjątki: art. 34 ust. 3, np. dane skutecznie zaszyfrowane)
 
 ELEMENTY PROCEDURY WEWNĘTRZNEJ:
 □ kto przyjmuje zgłoszenie wewnętrzne (pierwszy punkt kontaktu)
@@ -342,6 +350,16 @@ brzmienie po nowelizacji, część przepisów zmieniona z "na piśmie" na
 □ obowiązki dotyczące BHP i ochrony przeciwpożarowej
 □ przyjęty u pracodawcy sposób potwierdzania przybycia/obecności i
   usprawiedliwiania nieobecności
+□ pora nocna (pkt 4), wykaz lekkich prac dla młodocianych (pkt 7a), informacja o
+  karach porządkowych (§ 2)
+□ OD 5.11.2026 (Dz.U. 2026 poz. 1046): reguły, procedury i częstotliwość działań
+  przeciw naruszaniu godności, nierównemu traktowaniu, dyskryminacji i mobbingowi
+  (pkt 10), chyba że wydano odrębny regulamin z art. 94³ᵃ KP — ten obowiązkowy już
+  od 10 pracowników, uzgadniany z ZZ albo przedstawicielami pracowników;
+  dostosowanie w 6 miesięcy od wejścia ustawy w życie (art. 4 ustawy)
+□ uzgodnienie z zakładową organizacją związkową; gdy jej nie ma albo treści nie uzgodniono
+  w ustalonym przez strony terminie, regulamin ustala pracodawca (art. 104² KP); wejście w życie po
+  2 tygodniach od podania do wiadomości (art. 104³ KP)
 □ ⚡ FORMA SKŁADANIA WNIOSKÓW (po Dz.U. 2026/25): regulamin powinien
   odzwierciedlać, że dla wielu czynności (monitoring — art. 22² §8,
   przejście zakładu — art. 23¹ §3, wnioski o czas wolny/urlop bezpłatny —
@@ -371,7 +389,8 @@ czy wydano nowszy t.j. po tej nowelizacji)
 OBOWIĄZEK TWORZENIA ZFŚS: pracodawcy ≥50 pracowników w przeliczeniu na
 pełne etaty (próg ISTNIEJĄCY już wcześniej, NIE zmieniony przez tę
 nowelizację; 20–49 — na wniosek zakładowej organizacji związkowej, art. 3
-ust. 1c UZFŚS; progi regulaminu pracy/wynagradzania również nie zmienione —
+ust. 1c UZFŚS; jednostki budżetowe i samorządowe zakłady budżetowe — bez względu na liczbę
+pracowników, art. 3 ust. 2; progi regulaminu pracy/wynagradzania również nie zmienione —
 KOREKTA 2026-12-16: było „który DOPIERO TERAZ zrównano na 50”)
 
 ⚡ ZMIANA — REPREZENTACJA ZAŁOGI PRZY UZGADNIANIU REGULAMINU ZFŚS W BRAKU
@@ -394,15 +413,12 @@ CHECKLIST PRZY REDAKCJI/AKTUALIZACJI REGULAMINU ZFŚS:
 □ czy postanowienia o wysokości odpisu / nietworzeniu Funduszu zostały
   UZGODNIONE z tymi przedstawicielami (nie tylko "skonsultowane")?
 □ kwoty odpisów na ZFŚS — WERYFIKUJ aktualne stawki online (zmieniają się
-  rocznie, podstawa = przeciętne wynagrodzenie w gospodarce z II połowy
-  poprzedniego roku — patrz DR-04/mod-ustawa-ZFSS.md)
+  rocznie, podstawa = przeciętne wynagrodzenie w gospodarce w roku poprzednim
+  lub w jego II półroczu, jeżeli było wyższe — patrz DR-04/mod-ustawa-ZFSS.md)
 
-⚠️ KOREKTA DLA DR-04/mod-ustawa-ZFSS.md: moduł ten ma datę weryfikacji
-2026-05-31, PRZED pełnym zidentyfikowaniem wpływu Dz.U. 2026/25 na procedurę
-uzgadniania (próg 50 pracowników dla obowiązku tworzenia ZFŚS był już
-poprawny i NIE zmienił się — zmieniła się PROCEDURA uzgadniania regulaminu
-przy braku ZZ). Rekomendacja: przy następnym audycie DR-04 dodać tę
-procedurę do mod-ustawa-ZFSS.md z odesłaniem do tego modułu (J21.5).
+POWIĄZANIE: DR-04/mod-ustawa-ZFSS.md zawiera już procedurę uzgadniania
+po Dz.U. 2026/25 i odsyła tutaj (J21.5); próg 50 pracowników dla obowiązku
+tworzenia ZFŚS nie zmienił się.
 ```
 
 ---
@@ -474,7 +490,8 @@ prawu do usunięcia w tym zakresie (art. 17 ust. 3 lit. b RODO).
 ## J21.7 INNE REGULAMINY WEWNĘTRZNE (MONITORING, SPRZĘT, BHP)
 
 ```
-REGULAMIN MONITORINGU (KP art. 22¹–22³):
+REGULAMIN MONITORINGU (KP art. 22²–22³; cele, zakres i sposób ustala układ zbiorowy,
+regulamin pracy albo obwieszczenie — art. 22² § 6):
 □ cel monitoringu (bezpieczeństwo pracowników, ochrona mienia, kontrola
   produkcji, zachowanie tajemnicy — katalog z art. 22² §1, weryfikuj)
 □ zakres (pomieszczenia/obszar) — WYŁĄCZENIA: pomieszczenia ZZ — bezwzględnie
@@ -483,9 +500,10 @@ REGULAMIN MONITORINGU (KP art. 22¹–22³):
   przedstawicieli pracowników (§ 2)
 □ okres przechowywania nagrań: do 3 miesięcy (art. 22² § 3 KP; dłużej, gdy
   nagranie jest lub może być dowodem — § 4)
-□ obowiązek informacyjny: oznaczenie monitorowanych obszarów + poinformowanie
-  pracowników PRZED rozpoczęciem monitoringu (forma — po Dz.U. 2026/25
-  możliwa "postać papierowa lub elektroniczna", art. 22² §8)
+□ obowiązki informacyjne: pracownicy — nie później niż 2 tygodnie przed uruchomieniem
+  (art. 22² § 7); nowy pracownik — przed dopuszczeniem do pracy, w postaci papierowej
+  lub elektronicznej (§ 8); oznaczenie terenu — nie później niż dzień przed
+  uruchomieniem (§ 9)
 □ analogicznie: monitoring poczty elektronicznej/innych narzędzi (art.
   22³) — odrębne wymogi celowości i proporcjonalności
 
@@ -499,8 +517,8 @@ REGULAMIN KORZYSTANIA ZE SPRZĘTU SŁUŻBOWEGO / POCZTY / INTERNETU:
 □ POWIĄZANIE z monitoringiem poczty/Internetu (art. 22³ KP) — regulamin
   powinien być spójny z regulaminem monitoringu
 
-⚠️ JEŚLI PRACODAWCA NIE MA REGULAMINU PRACY (po zmianie progów — patrz
-J21.4, pracodawcy <50 bez wniosku ZZ): kary porządkowe (upomnienie, nagana,
+⚠️ JEŚLI PRACODAWCA NIE MA REGULAMINU PRACY (patrz J21.4:
+pracodawcy <50 bez wniosku ZZ): kary porządkowe (upomnienie, nagana,
 kara pieniężna) stosuje się wprost na podstawie art. 108 KP. Sprawdź, czy
 zasady korzystania ze sprzętu należą do ustalonej i znanej pracownikowi
 organizacji i porządku pracy (§ 1); kara pieniężna tylko w przypadkach z § 2.
@@ -537,8 +555,9 @@ Art. 4 AI Act — obowiązek kompetencyjny (AI literacy):
 
 Art. 50 AI Act — obowiązki transparentności (stosowany OD 2.08.2026 r.;
   art. 50 ust. 2 dla systemów sprzed tej daty — od 2.12.2026, art. 111 ust. 4):
-  □ Obowiązek informowania o interakcji z AI (chatboty, asystenci głosowi)
-    — nie dotyczy, gdy jest to całkowicie oczywiste z kontekstu
+  □ Obowiązek informowania o interakcji z AI (chatboty, asystenci głosowi) — adresatem
+    jest DOSTAWCA systemu (ust. 1), obowiązki z ust. 3–4 (m.in. deepfake, teksty niżej) ciążą na
+    podmiocie stosującym — nie dotyczy, gdy jest to całkowicie oczywiste z kontekstu
   □ Obowiązek ujawniania treści typu deepfake (obrazy/wideo/audio generowane
     lub zmanipulowane przez AI, przypominające realistyczne obiekty/osoby/
     zdarzenia) — WYJĄTEK dla treści fikcyjnych obiektów nieistniejących
@@ -626,6 +645,9 @@ RÓŻNICA WOBEC KLAUZUL KONTRAKTOWYCH (mod-shared-ai-act.md):
      podobnie znaczących (ust. 3 lit. a). Konsultacja z IOD, jeśli wyznaczony (ust. 2).
 
 3. AI ACT — ✅ [VER: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02024R1689-20260727, 2026-11-27]
+   ⛔ ZAKAZ od 2.02.2025 (art. 5 ust. 1 lit. f): system AI do wyciągania wniosków na temat
+     emocji osoby fizycznej w miejscu pracy — wyjątek tylko ze względów medycznych lub
+     bezpieczeństwa. Sprawdź analizę głosu, tonu i mimiki (def. art. 3 pkt 39: dane biometryczne).
    □ Zał. III pkt 4 lit. b: system AI do „monitorowania lub oceny wydajności i zachowania
      osób pozostających w takich stosunkach” (oraz decyzje o warunkach pracy, awansie,
      rozwiązaniu, przydziale zadań) = system WYSOKIEGO RYZYKA.
@@ -692,7 +714,7 @@ sprawdź DODATKOWO:
 | Regulaminy organów korporacyjnych (zarząd/RN/walne) | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-FA-founders-dokumenty-zalozycielskie.md` (J20) |
 | Archiwizacja/dostęp do akt — sektor publiczny, spór | DR-16/`mod-ustawa-archiwa-dokumentacja.md` |
 | Okresy przechowywania dokumentacji podatkowej | DR-06/`mod-OP-ordynacja-podatkowa.md` |
-| ZFŚS — odpisy, świadczenia | DR-04/`mod-ustawa-ZFSS.md` (⚠️ wymaga aktualizacji o Dz.U. 2026/25 — patrz J21.5) |
+| ZFŚS — odpisy, świadczenia | DR-04/`mod-ustawa-ZFSS.md` |
 | Cyberbezpieczeństwo, monitoring, art. 267 KK | DR-03/`mod-KK-cyberprzestepstwa-szczegolowy.md`, DR-11 |
 | Zwolnienia grupowe (próg 20 — odrębny od progu regulaminu) | DR-04/`mod-ustawa-zwolnienia-grupowe.md` |
 | Spór pracowniczy — pismo procesowe | `pisma-procesowe-v3` |

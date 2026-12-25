@@ -1,9 +1,9 @@
 # Moduł — VAT: ewidencja (JPK_V7), korekta ewidencji, deklaracje, informacje podsumowujące, dowody, rejestracja VAT i solidarna odpowiedzialność
 
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
-**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 14, 22p, 23q, 23zf; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-24).
 **Stan prawny na dzień:** 2026-12-24 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -212,7 +212,9 @@ dnia
 □ PRZYPADKI SZCZEGÓLNE (art. 99):
   ust. 7a — ZAWIESZENIE DZIAŁALNOŚCI: brak obowiązku składania deklaracji
     za okresy, których zawieszenie dotyczy; ⭐ WYŁĄCZENIA (deklarację I
-    TAK trzeba złożyć), m.in.: okres rozliczeniowy niepokryty
+    TAK trzeba złożyć — ust. 7b): podatnik dokonujący WNT (pkt 2);
+    import usług lub nabycie towarów, przy których nabywca jest
+    podatnikiem — w tym zakresie (pkt 3); okres rozliczeniowy niepokryty
     zawieszeniem w całości; okresy, za które podatnik ma rozliczyć
     czynności opodatkowane; okresy, za które ma dokonać KOREKTY PODATKU
     NALICZONEGO (np. korekta roczna z art. 91 — sekcja 4i)
@@ -227,6 +229,11 @@ dnia
     następującego po miesiącu POWSTANIA OBOWIĄZKU PODATKOWEGO
   ⭐ DEKLARACJA „ZEROWA": brak czynności w okresie NIE ZWALNIA z
     obowiązku złożenia deklaracji (poza trybem zawieszenia z ust. 7a)
+  ust. 7 — deklaracji z ust. 1 NIE składają zwolnieni z art. 113/113a
+    ani wykonujący wyłącznie czynności zwolnione (art. 43 ust. 1, przepisy
+    z art. 82 ust. 3), CHYBA ŻE przysługuje im zwrot podatku albo mają
+    obowiązek korekty (art. 90a, 90c, 91, 89a ust. 4, 89b ust. 1) lub
+    prawo do korekty z art. 89b ust. 4
 
 ⭐⭐ INFORMACJE PODSUMOWUJĄCE VAT-UE (art. 100):
   ✅ KWALIFIKATOR Z t.j. Dz.U. 2026 poz. 1263 (ELI, 2026-12-16) —
@@ -288,7 +295,7 @@ dnia
 | KSeF — wystawienie faktury | Numer KSeF + status UPO | KSeF | wysoka (od 01.02/04.2026) | brak wdrożenia | plan wdrożenia + certyfikat |
 | WDT — stawka 0% | Dokumenty przewozowe (CMR), specyfikacja, potwierdzenie odbioru, numer VAT-UE nabywcy z dnia dostawy | strony / VIES | wysoka | brak potwierdzenia odbioru | oświadczenie nabywcy + korespondencja spedytora |
 | Pierwsze zasiedlenie (art. 43 ust. 1 pkt 10) | Pozwolenie na użytkowanie, pierwsza umowa najmu/sprzedaży, ewidencja ulepszeń | inwestor / KW | wysoka | brak dat ulepszeń | zestawienie nakładów z datami i wartością początkową |
-| Ulga na złe długi (art. 89a) | Faktura, wezwanie do zapłaty, status VAT dłużnika, wyciąg braku zapłaty | wierzyciel / biała lista | wysoka | dłużnik w restrukturyzacji | sprawdź KRZ w dacie korekty |
+| Ulga na złe długi (art. 89a) | Faktura, wezwanie do zapłaty, status VAT dłużnika, wyciąg braku zapłaty | wierzyciel / biała lista | wysoka | upływ 3 lat od końca roku wystawienia faktury (ust. 2 pkt 5); dłużnik niebędący podatnikiem VAT czynnym (ust. 2a) | sprawdź, czy wierzyciel jest VAT czynny na dzień przed złożeniem deklaracji (ust. 2 pkt 3); restrukturyzacja dłużnika nie wyklucza korekty; przy ust. 2a — prawomocne orzeczenie i egzekucja, wpis do rejestru długów albo upadłość konsumencka |
 | Pusta faktura — brak wprowadzenia do obrotu (art. 108) | Dowód wycofania/zniszczenia egzemplarza, korekta „do zera", potwierdzenie braku odliczenia u odbiorcy | wystawca / odbiorca | średnia–wysoka | faktura już odliczona | wystąp do odbiorcy o korektę + udokumentuj datę |
 | Należyta staranność nad pracownikiem (C-442/22) | Zakres czynności, procedury autoryzacji faktur, logi systemu, ślad kontroli wewnętrznej | pracodawca | średnia | brak procedur | rekonstrukcja z regulaminów i korespondencji |
 | Prewspółczynnik bardziej reprezentatywny (art. 86 ust. 2h) | Dane ilościowe (m³, m², godziny), kalkulacja porównawcza obu metod | podatnik | średnia | brak ewidencji ilościowej | wdroż ewidencję przed kolejnym rokiem |
@@ -300,13 +307,13 @@ dnia
 
 **Strategia:** Weryfikuj kontrahentów na białej liście ZANIM dokonasz płatności. Przy odmowie odliczenia — udowodnij dobrą wiarę i należytą staranność. Przy KSeF — sprawdź termin obowiązku dla swojej firmy.
 
-**Quality gate:** Stawka ustalona PROCEDURĄ z sekcji 3 (kod CN/PKWiU w ISZTAR4 na datę czynności → zał. 3/10 i rozp. Dz.U. 2023 poz. 2670 → przepisy epizodyczne art. 146ef, 146ej → EUREKA), ze śladem weryfikacji (źródło + data dostępu + data stanu prawnego)? Nigdy z pamięci ani z tabeli w module? Zał. 15 sprawdzony przy MPP? Biała lista weryfikowana w dacie transakcji? KSeF — termin obowiązku ustalony? ⭐ DODANE 2026-08-12: Czy sprawdzono przesłanki NEGATYWNE z art. 88 (nie tylko art. 86 ust. 1)? Czy przy zwrocie użyto terminu 40 dni (NIE 60)? Czy przy sprzedaży środka trwałego policzono korektę wieloletnią z art. 91 ust. 4-6? Czy przy pustej fakturze rozdzielono stronę wystawcy (art. 108) od strony nabywcy (art. 88 ust. 3a pkt 4)? Czy nałożono nowelizacje po t.j. (poz. 894, 896, 1203, 1811, 2026/507, 2026/846)?
+**Quality gate:** Stawka ustalona PROCEDURĄ z sekcji 3 (kod CN/PKWiU w ISZTAR4 na datę czynności → zał. 3/10 i rozp. Dz.U. 2023 poz. 2670 → przepisy epizodyczne art. 146ef, 146ej → EUREKA), ze śladem weryfikacji (źródło + data dostępu + data stanu prawnego)? Nigdy z pamięci ani z tabeli w module? Zał. 15 sprawdzony przy MPP? Biała lista weryfikowana w dacie transakcji? KSeF — termin obowiązku ustalony? ⭐ DODANE 2026-08-12: Czy sprawdzono przesłanki NEGATYWNE z art. 88 (nie tylko art. 86 ust. 1)? Czy przy zwrocie użyto terminu 40 dni (NIE 60)? Czy przy sprzedaży środka trwałego policzono korektę wieloletnią z art. 91 ust. 4-6? Czy przy pustej fakturze rozdzielono stronę wystawcy (art. 108) od strony nabywcy (art. 88 ust. 3a pkt 4)? Czy nałożono nowelizacje po t.j. (t.j. Dz.U. 2026 poz. 1263; po nim: 2026/1270, 1446, 1509, 1556, 1745 — sprawdź daty wejścia w życie)?
 
 **Output:** Kwalifikacja VAT → stawka → odliczenie/zwrot → MPP → KSeF (termin) → spór (termin 14 dni).
 
 **Powiązania:** `mod-OP-ordynacja-podatkowa` | `mod-KAS-kontrola-celno-skarbowa` | `pisma-procesowe-v3` | `mod-CIT-podatek-dochodowy-prawne` (rozróżnienie grupa VAT vs podatkowa grupa kapitałowa PGK — odrębne instytucje, odrębne warunki)
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000775 | https://ksef.podatki.gov.pl | https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263 | https://ksef.podatki.gov.pl | https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
 
 ---
 
@@ -315,9 +322,9 @@ dnia
 ### Rejestracja VAT
 
 ```
-Formularz: VAT-R — złożony elektronicznie do US właściwego dla podatnika
+Formularz: VAT-R — do naczelnika US PRZED dniem wykonania pierwszej czynności z art. 5 (art. 96 ust. 1)
 Odmowa rejestracji: w przypadkach z art. 96 ust. 4a organ NIE rejestruje i NIE musi zawiadamiać podmiotu (brak decyzji)
-Wykreślenie z rejestru: z urzędu, art. 96 ust. 9 (bez zawiadamiania) i 9a; wniosek o przywrócenie w 2 miesiące od wykreślenia (ust. 9h)
+Wykreślenie z rejestru: z urzędu, art. 96 ust. 9 (bez zawiadamiania) i 9a; wniosek o przywrócenie w 2 miesiące od wykreślenia — tylko przy ust. 9 pkt 1–4 i ust. 9a pkt 2 (ust. 9h; odpowiednio ust. 9ha); przy ust. 9 pkt 5 — ust. 9j, bez tego terminu
 Weryfikacja statusu VAT kontrahenta:
   → Biała lista: https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
   → API (masowa weryfikacja): https://wl-api.mf.gov.pl
@@ -340,7 +347,12 @@ OBRONA NABYWCY:
     (ust. 3 pkt 2)
   ⛔ Sama zapłata na rachunek z białej listy nie jest wyłączeniem
     z art. 105a (dotyczy odrębnej odpowiedzialności z art. 117ba OP)
-  ⏳ Od 2027-01-01 także usługi z załącznika nr 16 (2026/1270)
+  ⏳ Od 2027-01-01 także usługi z załącznika nr 16 (2026/1270) — z obowiązkiem
+    podatkowym powstałym od tego dnia (art. 3 noweli). ⚠️ Przy usługach próg
+    działa ODWROTNIE niż przy towarach: wyłączone są faktury PONIŻEJ 15 000 zł
+    brutto, chyba że usługi od jednego podmiotu w miesiącu przekroczyły
+    50 000 zł netto (ust. 3 pkt 7); wyłączenie faktur > 15 000 zł (pkt 5)
+    dotyczy tylko towarów
   □ Należyta staranność (weryfikacja sprzedawcy, cena rynkowa)
   ⚠️ Weryfikuj aktualne przepisy art. 105a VAT w ELI (RZĄD 1).
 ```

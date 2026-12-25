@@ -1,8 +1,12 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.327 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
+- 6.326 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 6.325 (2026-12-24): Inspekcja 2026-12-24: test różnicowy 9 nowych t.j., kontrola treści, migawka
 - 6.324 (2026-12-24): mapy aktów kraju w układzie map polskich: `scripts/mapy_aktow_kraju.py` (akt | źródło | Moduł | status, zakres artykułów, migawka, pokrycie) i kontrola zgodności w T61
 - 6.323 (2026-12-23): T61: każda sekcja modułu krajowego wskazywana przez skille wykonawcze musi istnieć w pakiecie innego kraju
+
+- 6.323 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 6.322 (2026-12-23): Uzupełnienia modułów: KRUS art. 16, podmioty zbiorowe art. 4a, sygnaliści, zdrowie zwierząt i schroniska, sumy kontrolne
 - 6.321 (2026-12-23): Pakiet prawa Rwandy (jurysdykcje/rwanda): router UP-5 wskazuje pakiet kraju, test T61 kontroluje pakiety innych krajów
 - 6.320 (2026-12-23): T28: reguła W1-328 dotyczy tylko KPC (art. 328¹ KSH istnieje — rejestr akcjonariuszy, ELI 2026-12-23)

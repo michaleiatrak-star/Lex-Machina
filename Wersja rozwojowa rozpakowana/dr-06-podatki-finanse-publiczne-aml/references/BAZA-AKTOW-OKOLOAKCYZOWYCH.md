@@ -52,7 +52,7 @@ incydent_zrodlowy: |
 | Kodeks karny skarbowy | Dz.U. 2025 poz. 633 t.j. | Dz.U. 2025 poz. 633 t.j. (obwieszczenie z 10.04.2025) — **nadal aktualny t.j.**, ale ⚠️ z nowelizacjami po nim: Dz.U. 2026 poz. 347, 421, 846, 901 — sprawdź każdą pod kątem, czy dotyczy artykułu, którego akurat używasz, PRZED cytowaniem (KROK 2C) | ✅ t.j. aktualny / ⚠️ sprawdź nowelizacje punktowo |
 | Ustawa o wyrobie alkoholu etylowego oraz wytwarzaniu wyrobów tytoniowych | (nie było w tabeli, tylko wzmianka opisowa) | **Dz.U. 2025 poz. 1893 t.j.** (obwieszczenie z 19.12.2025) | ✅ dodano do sekcji 3 |
 | Ustawa o systemie monitorowania drogowego i kolejowego przewozu towarów (SENT) | (nie było oznaczenia) | **Dz.U. 2024 poz. 1218 t.j.** (obwieszczenie z 01.08.2024) | ✅ dodano do sekcji 3 |
-| Unijny Kodeks Celny (UCC) | rozp. 952/2013 | rozp. (UE) nr 952/2013 — akt unijny, brak "tekstu jednolitego" w polskim rozumieniu; obowiązuje w wersji skonsolidowanej EUR-Lex | ✅ bez zmian, patrz `mod-UCC-clo-taryfa-celna.md` |
+| Unijny Kodeks Celny (UCC) | rozp. 952/2013 | rozp. (UE) nr 952/2013 — akt unijny, brak "tekstu jednolitego" w polskim rozumieniu; obowiązuje w wersji skonsolidowanej EUR-Lex [OD 2027-09-21: zastępuje je rozp. (UE) 2026/2108, art. 284 i 287] | ✅ bez zmian, patrz `mod-UCC-clo-taryfa-celna.md` |
 
 ⚠️ **Ważne zastrzeżenie proceduralne:** powyższa weryfikacja potwierdza
 WYŁĄCZNIE, że wskazany Dz.U. jest najnowszym ogłoszonym tekstem
@@ -60,12 +60,10 @@ jednolitym danego AKTU jako całości. **Nie zwalnia to z KROK 2C**
 (weryfikacja treści KONKRETNEGO artykułu) przy cytowaniu — to właśnie
 brak tego drugiego kroku spowodował incydent źródłowy tej bazy.
 
-⚠️ **Projekt w toku legislacyjnym (nie obowiązuje jeszcze):** zaostrzenie
-przepisów ustawy o wychowaniu w trzeźwości i ustawy o wyrobie alkoholu
-etylowego (podwyżki stawek do 2029 r., ograniczenie sprzedaży mocnych
-alkoholi) — na dzień kontroli status projektu w Sejmie, BRAK potwierdzenia
-uchwalenia. Nie cytuj jako obowiązującego prawa bez ponownej weryfikacji
-statusu procesu legislacyjnego.
+⚠️ **Zmiany uchwalone, jeszcze niestosowane:** stawki akcyzy na alkohol od
+1.01.2027 — Dz.U. 2026 poz. 1540 (art. 93–97 ustawy akcyzowej); ograniczenia
+sprzedaży w ustawie o wychowaniu w trzeźwości od 1.06.2027 (z wyjątkami
+z art. 9) — Dz.U. 2026 poz. 1703. Do tych dat stosuj brzmienie dotychczasowe.
 
 ---
 
@@ -100,15 +98,15 @@ statusu procesu legislacyjnego.
 | Oszustwo celne (zgłoszenie z niezgodnymi danymi, w tym błędna klasyfikacja CN) | art. 87 KKS | art. 86 KKS |
 
 > Pełne rozróżnienie art. 86 vs 87 KKS oraz kwalifikator CN/UCC →
-> `modules/mod-ustawa-akcyzowa-i-clo-UCC.md`, sekcja 4a.
+> `modules/ustawa-akcyzowa-clo/part-07-klasyfikacja-CN-strategia.md`, sekcja 4a.
 
 ## 3. Akty powiązane spoza rdzenia akcyzowego
 
 | Akt | Przedmiot | Kiedy sięgać |
 |---|---|---|
-| Ustawa o wyrobie alkoholu etylowego oraz wytwarzaniu wyrobów tytoniowych — ✅ [VER: ISAP/obwieszczenie 19.12.2025, Dz.U. 2025 poz. 1893 t.j., zweryfikowano 2026-08-11] | Reglamentacja produkcji alkoholu/wyrobów tytoniowych (zezwolenia, koncesje — odrębnie od samej akcyzy) | Gdy stan faktyczny dotyczy braku zezwolenia/koncesji na wytwarzanie, nie tylko obejścia akcyzy. Zawiera własne przestępstwa (art. 12a, 13, 14 — nielegalny wyrób/skażanie alkoholu), ODRĘBNE od KKS. ⚠️ Projekt zaostrzenia przepisów (podwyżki stawek do 2029, ograniczenia sprzedaży) w toku legislacyjnym na 2026-08-11 — NIE obowiązuje, sprawdź status przed powołaniem. |
+| Ustawa o wyrobie alkoholu etylowego oraz wytwarzaniu wyrobów tytoniowych — ✅ [VER: ISAP/obwieszczenie 19.12.2025, Dz.U. 2025 poz. 1893 t.j., zweryfikowano 2026-08-11] | Reglamentacja produkcji alkoholu/wyrobów tytoniowych (działalność regulowana: wpis do rejestru, art. 3 — odrębnie od samej akcyzy) | Gdy stan faktyczny dotyczy braku wpisu do rejestru, nie tylko obejścia akcyzy. Zawiera własne przestępstwa (art. 12a, 13, 14 — nielegalny wyrób/skażanie alkoholu), ODRĘBNE od KKS. ⚠️ Stawki akcyzy od 1.01.2027: Dz.U. 2026 poz. 1540; ograniczenia sprzedaży od 1.06.2027: Dz.U. 2026 poz. 1703 (zmienia ustawę o wychowaniu w trzeźwości). |
 | Ustawa o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi (SENT) — ✅ [VER: ISAP/obwieszczenie 01.08.2024, Dz.U. 2024 poz. 1218 t.j., zweryfikowano 2026-08-11] | Zgłoszenia przewozu wyrobów wrażliwych (w tym części akcyzowych: paliwa, alkohol powyżej progu) | Gdy w sprawie pojawia się transport/przewóz, nie tylko produkcja. Wykaz towarów objętych SENT określa rozporządzenie wykonawcze MF — zmieniane często (ostatnio Dz.U. 2026 poz. 813), zawsze sprawdź aktualny wykaz osobno od samej ustawy. |
-| Unijny Kodeks Celny (UCC, rozp. 952/2013) + akty wykonawcze (DA/IA) | Procedury celne, wartość celna, klasyfikacja CN/TARIC, WIT | Import/eksport spoza UE, klasyfikacja taryfowa → `mod-UCC-clo-taryfa-celna.md` |
+| Unijny Kodeks Celny (UCC, rozp. 952/2013 [OD 2027-09-21: zastępuje je rozp. (UE) 2026/2108, art. 284 i 287]) + akty wykonawcze (DA/IA) | Procedury celne, wartość celna, klasyfikacja CN/TARIC, WIT | Import/eksport spoza UE, klasyfikacja taryfowa → `mod-UCC-clo-taryfa-celna.md` |
 | Dyrektywa Rady (UE) 2020/262 (dyrektywa akcyzowa, dawniej 2008/118/WE) | Harmonizacja unijna procedury zawieszenia poboru akcyzy, EMCS | Gdy sprawa ma element transgraniczny UE |
 | Dyrektywa 92/83/EWG (zmieniona 2020/1151/UE) | Harmonizacja struktury akcyzy na alkohol | Sprawy alkoholowe z elementem unijnym |
 | Ustawa o podatku od towarów i usług (VAT) | Odrębny podatek pośredni — może zbiegać się z naruszeniem akcyzowym przy tym samym imporcie/obrocie | Gdy w tym samym stanie faktycznym pojawia się też uszczuplenie VAT — zbieg z art. 54/56 KKS |
@@ -150,7 +148,7 @@ statusu procesu legislacyjnego.
 | Plik | Rola | Status po 2026-08-11 |
 |---|---|---|
 | `dr-06-podatki-finanse-publiczne-aml/references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md` (ten plik) | Szczegółowa mapa aktów okołoakcyzowych + mapa KKS wg czasownika czynu | ✅ Dz.U. 2026 poz. 412 t.j. |
-| `dr-06-podatki-finanse-publiczne-aml/MAPA-AKTOW.md` | Lokalna mapa WSZYSTKICH aktów dziedziny DR-06 (nie tylko akcyza) | ✅ Poprawione, wiersz akcyza + alkohol + dodano SENT |
+| `dr-06-podatki-finanse-publiczne-aml/MAPA-AKTOW.md` | Lokalna mapa WSZYSTKICH aktów dziedziny DR-06 (nie tylko akcyza) | ✅ Poprawione, wiersz akcyza + alkohol (SENT nie ma wiersza ani modułu — czytaj Dz.U. 2024 poz. 1218 t.j. ze zm. w ELI) |
 | `prawo-polskie-v2/ROUTING-MAP.md` | Globalna mapa routingu — fasada nad wszystkimi DR-skills | ✅ Poprawione, wiersz akcyza + alkohol |
 
 ⛔ **Wniosek strukturalny:** te trzy pliki NIE są ze sobą automatycznie

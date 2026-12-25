@@ -1,8 +1,8 @@
-# Moduł — VAT: miejsce świadczenia usług, grupa VAT, zwolnienie podmiotowe, VAT marża, eksport/WDT
+# Moduł — VAT: miejsce świadczenia usług, zwolnienie podmiotowe, VAT marża, eksport/WDT
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-24).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-24 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⚠️ TEN moduł jest CZĘŚCIĄ RODZINY plików VAT, PODZIELONEJ
@@ -35,8 +35,11 @@ VAT)
   SZERSZA niż ogólna definicja Z art. 15:
   → podmiot SAMODZIELNIE wykonujący działalność GOSPODARCZĄ (art. 15
     ust. 1–2), NIEZALEŻNIE od CELU i REZULTATU tej działalności
-  → osoba PRAWNA niebędąca podatnikiem wg powyższego, ALE OBOWIĄZANA
-    do IDENTYFIKACJI na potrzeby VAT/podatku o PODOBNYM charakterze
+  → osoba PRAWNA niebędąca podatnikiem wg powyższego, ALE ZIDENTYFIKOWANA
+    LUB OBOWIĄZANA do IDENTYFIKACJI na potrzeby VAT/podatku od wartości
+    dodanej (pkt 1 lit. b)
+  → podatnik wykonujący TAKŻE czynności niepodlegające VAT (np. JST,
+    fundacja) jest podatnikiem dla WSZYSTKICH nabywanych usług (pkt 2)
   → OBEJMUJE również podatnika Z INNEGO państwa członkowskiego ORAZ
     podatnika Z kraju TRZECIEGO — status "PODATNIKA" NA gruncie
     Działu V NIE jest ograniczony DO podmiotów polskich
@@ -67,8 +70,8 @@ VAT)
 ⭐⭐⭐ KATALOG WYJĄTKÓW OD ZASAD OGÓLNYCH (art. 28d–28n) — DLA
   KAŻDEGO wyjątku sprawdź, CZY dotyczy TYLKO B2C, TYLKO B2B, CZY OBU:
 
-  → art. 28d — POŚREDNICY działający W IMIENIU i NA rzecz osób
-    NIEBĘDĄCYCH podatnikami: miejsce, GDZIE dokonano TRANSAKCJI
+  → art. 28d — usługi POŚREDNIKÓW działających W IMIENIU i NA rzecz osób
+    TRZECICH, świadczone dla NIEPODATNIKÓW: miejsce, GDZIE dokonano TRANSAKCJI
     podstawowej (dotyczy WYŁĄCZNIE B2C — przy B2B stosuje SIĘ zasadę
     ogólną art. 28b)
 
@@ -132,9 +135,11 @@ VAT)
     roku, usługodawca z siedzibą tylko w jednym państwie UE rozlicza VAT
     u SIEBIE (ust. 3 — od usługi przekraczającej próg reguła ust. 1;
     ust. 4–5 — wybór ust. 1 wiąże 2 lata) [OD 2027-01-01: 2026/1509 —
-    dodatkowo brak stałego miejsca prowadzenia działalności w UE]
-    — ⭐ POWIĄZANIE z mechanizmem VAT OSS (sekcja
-    wyżej W tym module) — REJESTRACJA W OSS pozwala UNIKNĄĆ
+    dodatkowo brak stałego miejsca prowadzenia działalności w UE;
+    ust. 4a — identyfikacja w procedurze OSS (dział XII rozdz. 6a) oznacza
+    dokonanie wyboru z ust. 4]
+    — ⭐ POWIĄZANIE z mechanizmem VAT OSS
+    (`vat-podatek-od-towarow-i-uslug/part-03-bialalista-wnt-oss-wis-grupaVAT.md`) — REJESTRACJA W OSS pozwala UNIKNĄĆ
     rejestracji LOKALNEJ w KAŻDYM państwie nabywcy
 
   → art. 28l — "USŁUGI NIEMATERIALNE" (m.in. DORADCZE, prawnicze,
@@ -199,8 +204,12 @@ VAT)
     (3) WYSTARCZAJĄCA stałość
   □ ⭐ POWIĄZANIE Z KSeF: OD 1.02.2026 r. posiadanie FE W Polsce
     (przez PODMIOT zagraniczny) MOŻE skutkować OBOWIĄZKIEM
-    wystawiania faktur W KSeF — TYLKO GDY FE "CZYNNIE uczestniczy"
-    W konkretnej TRANSAKCJI — MF opublikowało OBJAŚNIENIA W tym
+    wystawiania faktur W KSeF — TYLKO GDY FE uczestniczy
+    W konkretnej TRANSAKCJI (art. 106ga ust. 2 pkt 2; faktury dla
+    konsumentów poza obowiązkiem — pkt 4); przy sprzedaży za 2024 r.
+    do 200 mln zł faktury poza KSeF były dopuszczalne do 31.03.2026
+    (art. 145l), a do 10 000 zł miesięcznie są do 31.12.2026
+    (art. 145m) — MF opublikowało OBJAŚNIENIA W tym
     zakresie 28.01.2026 r. — ⚠️ WERYFIKUJ aktualną TREŚĆ objaśnień
     przy SPRAWACH z udziałem podmiotów ZAGRANICZNYCH
   □ ⚠️ ROZBIEŻNOŚĆ: wykładnia TSUE jest OGÓLNIE korzystniejsza DLA
@@ -215,13 +224,14 @@ VAT)
   zakładu CIT NIE przesądza AUTOMATYCZNIE o istnieniu FE dla VAT (i
   ODWROTNIE) — WYMAGANA odrębna ANALIZA dla każdego podatku
 
-⭐ POWIĄZANIE Z WNT/IMPORTEM USŁUG (sekcja wyżej w tym module):
+⭐ POWIĄZANIE Z WNT/IMPORTEM USŁUG
+  (`vat-podatek-od-towarow-i-uslug/part-03-bialalista-wnt-oss-wis-grupaVAT.md`):
   USTALENIE miejsca świadczenia USŁUGI (art. 28b) jest KROKIEM
   POPRZEDZAJĄCYM analizę, CZY dochodzi DO importu usług Z
   odwrotnym obciążeniem — JEŚLI miejscem świadczenia usługi
   nabywanej PRZEZ polskiego podatnika OD zagranicznego usługodawcy
   jest POLSKA (zasada OGÓLNA art. 28b) — DOPIERO wtedy AKTUALIZUJE
-  SIĘ mechanizm importu usług OPISANY wyżej
+  SIĘ mechanizm importu usług OPISANY w part-03
 
 Checklist praktyczny:
 □ Czy usługobiorca JEST podatnikiem W rozumieniu art. 28a (SZERSZA
@@ -258,11 +268,15 @@ VAT — dotąd TYLKO przelotna wzmianka wewnątrz innej sekcji)
   NA **240 000 ZŁ** — ⭐ TA zmiana JEST BARDZO ŚWIEŻA (obowiązuje OD
   początku BIEŻĄCEGO roku) — WIELE starszych, wcześniej
   ZWERYFIKOWANYCH źródeł/materiałów W SYSTEMIE MOŻE nadal cytować
-  STARY próg 200 000 zł — SPRAWDŹ i SKORYGUJ WSZĘDZIE, gdzie TEN
+  STARY próg 200 000 zł (przejściowo: sprzedaż za 2025 r. powyżej
+  200 000, ale do 240 000 zł, pozwala korzystać ze zwolnienia —
+  art. 2 noweli 2025/896) — SPRAWDŹ i SKORYGUJ WSZĘDZIE, gdzie TEN
   próg JEST wspominany
 
 ⭐⭐⭐ PODSTAWOWA ZASADA (art. 113 ust. 1): ZWALNIA SIĘ od podatku
-  sprzedaż DOKONYWANĄ przez PODATNIKÓW, U KTÓRYCH wartość SPRZEDAŻY
+  sprzedaż DOKONYWANĄ przez PODATNIKÓW Z SIEDZIBĄ działalności W POLSCE
+  (podatnik z siedzibą w innym państwie UE — art. 113a; spoza UE — brak
+  zwolnienia podmiotowego), U KTÓRYCH wartość SPRZEDAŻY
   NIE PRZEKROCZYŁA W POPRZEDNIM ANI W BIEŻĄCYM roku podatkowym kwoty
   **240 000 ZŁ** — DO wartości sprzedaży NIE WLICZA się kwoty
   podatku (LICZY SIĘ NETTO)
@@ -271,6 +285,9 @@ VAT — dotąd TYLKO przelotna wzmianka wewnątrz innej sekcji)
   ODPŁATNA dostawa TOWARÓW + odpłatne ŚWIADCZENIE usług NA
   terytorium KRAJU + EKSPORT towarów + WDT (wewnątrzwspólnotowa
   dostawa TOWARÓW)
+  [OD 2027-01-01: 2026/1270] ust. 1a — także przemieszczenie własnych
+  towarów do innego państwa UE (art. 13 ust. 3); wartość sprzedaży za
+  2026 r. liczy się po staremu (art. 5 noweli)
 
 ⭐⭐⭐ CO NIE WLICZA SIĘ DO LIMITU — CZĘSTY BŁĄD
   praktyczny:
@@ -302,7 +319,8 @@ VAT — dotąd TYLKO przelotna wzmianka wewnątrz innej sekcji)
   PIERWSZEJ sprzedaży (art. 113 ust. 13, ⚠️ NIEZALEŻNIE od
   wysokości OBROTU — MUSZĄ być czynnymi PODATNIKAMI VAT od SAMEGO
   początku): ORIENTACYJNIE OBEJMUJE m.in. dostawę WYROBÓW z metali
-  SZLACHETNYCH, towarów akcyzowych (z wyjątkami), terenów budowlanych,
+  SZLACHETNYCH, towarów akcyzowych (z wyjątkami), budynków i budowli przed/w ramach
+  pierwszego zasiedlenia lub do 2 lat od niego, terenów budowlanych,
   nowych środków transportu, sprzedaż NA ODLEGŁOŚĆ kosmetyków,
   elektroniki, urządzeń elektrycznych i maszyn, części do pojazdów,
   świadczenie USŁUG prawniczych, doradczych (poza rolniczymi),
@@ -339,7 +357,9 @@ VAT 2026, maj 2026, Z dosłownym cytatem art. 113 ust. 1], fakturownia.pl
 ```
 ZAKRES: WYŁĄCZNIE towary UŻYWANE, dzieła sztuki, przedmioty
   kolekcjonerskie, antyki — NABYTE PRZEZ PODATNIKA W CELU ODSPRZEDAŻY
-⚠️ NIE MOŻNA stosować VAT marży do towarów NOWYCH — to częsty błąd
+⚠️ Towar NOWY nie jest „używany” i nie daje prawa do marży — to częsty
+  błąd; dzieła sztuki, przedmioty kolekcjonerskie i antyki mają WŁASNE
+  definicje (ust. 1 pkt 1–3), bez wymogu używania
 
 WARUNEK KLUCZOWY — OD KOGO NABYTO towar (art. 120 ust. 10):
   □ Od OSOBY FIZYCZNEJ/prawnej/jednostki BEZ osobowości prawnej,
@@ -350,10 +370,15 @@ WARUNEK KLUCZOWY — OD KOGO NABYTO towar (art. 120 ust. 10):
     zastosowania procedury VAT marża)
   □ Od podatników, których dostawa BYŁA zwolniona z VAT (art. 43 ust.
     1 pkt 2 — dostawa towarów używanych wykorzystywanych WYŁĄCZNIE na
-    cele zwolnione, lub art. 113 — zwolnienie podmiotowe "drobnych"
+    cele zwolnione, lub art. 113/113a — zwolnienie podmiotowe "drobnych"
     przedsiębiorców)
   □ Od podatników, u których dostawa BYŁA JUŻ opodatkowana procedurą
     marży (żeby uniknąć wielokrotnego opodatkowania tego samego towaru)
+  □ Od podatników z innych państw UE na analogicznych zasadach (pkt 4–5;
+    przy marży — dokumenty jednoznacznie potwierdzające takie nabycie)
+  □ DZIEŁA SZTUKI — także od innych podatników (ust. 11, z warunkami), po
+    PISEMNYM zawiadomieniu naczelnika US przed dostawą, ważnym 2 lata
+    (ust. 13)
 
 DEFINICJA "TOWARU UŻYWANEGO" (art. 120 ust. 1 pkt 4): RUCHOME dobro
   materialne, nadające się do DALSZEGO użytku w aktualnym stanie lub po
@@ -367,7 +392,9 @@ MECHANIZM: podstawą opodatkowania jest MARŻA = różnica między kwotą
   sprzedaży, jak przy zasadach ogólnych)
 
 FORMALNOŚCI:
-  □ FAKTURA oznaczona jako "procedura marży — towary używane" (bez
+  □ FAKTURA oznaczona odpowiednio: „procedura marży – towary używane”,
+    „procedura marży – dzieła sztuki” albo „procedura marży – przedmioty
+    kolekcjonerskie i antyki” (bez
     wykazanej kwoty VAT — art. 106e ust. 3 ustawy VAT)
   □ EWIDENCJA osobna: cena nabycia + cena sprzedaży dla KAŻDEJ pozycji
     objętej marżą (jeśli podatnik stosuje RÓWNOLEŻNIE zasady ogólne i
@@ -390,7 +417,8 @@ FORMALNOŚCI:
 
 Checklist praktyczny:
 □ Czy towar jest UŻYWANY (rzeczywiste wcześniejsze użytkowanie) czy
-  NOWY — marża dotyczy TYLKO używanych
+  NOWY — marża dotyczy używanych oraz dzieł sztuki, przedmiotów
+  kolekcjonerskich i antyków
 □ Czy sprzedawca (podatnik) NABYŁ towar od podmiotu z KRĘGU art. 120
   ust. 10 (osoba prywatna/zwolniony/już opodatkowany marżą)
 □ Czy prowadzona jest WYMAGANA odrębna ewidencja cen nabycia/sprzedaży
@@ -417,7 +445,9 @@ WARUNKI stawki 0% dla WDT (art. 42 ustawy VAT) — WSZYSTKIE łącznie:
      POSIADA DOWODY, że towar został WYWIEZIONY z Polski i DOSTARCZONY
      do nabywcy w innym kraju UE (dokumenty przewozowe — CMR, list
      przewozowy, specyfikacja ładunku — art. 42 ust. 3 i art. 45a
-     Rozporządzenia UE 282/2011)
+     Rozporządzenia UE 282/2011; przy wywozie WŁASNYM transportem
+     dostawcy LUB nabywcy zamiast listu przewozowego dokument z danymi
+     wymienionymi W art. 42 ust. 4)
   3) Dostawca w chwili składania deklaracji jest ZAREJESTROWANY do
      VAT-UE
   4) Dostawca ZŁOŻYŁ w terminie (do 25. dnia miesiąca po miesiącu
@@ -442,7 +472,10 @@ WARUNKI stawki 0% dla WDT (art. 42 ustawy VAT) — WSZYSTKIE łącznie:
     potwierdzają fakt wywozu/dostarczenia
 
 DOMNIEMANIE z art. 45a Rozporządzenia UE 282/2011: w OKREŚLONYCH
-  okolicznościach (np. dwa niesprzeczne dowody od niezależnych stron)
+  okolicznościach (dwa niesprzeczne dowody z ust. 3 od dwóch stron
+  niezależnych od siebie, sprzedawcy i nabywcy; gdy transport organizuje
+  NABYWCA — dodatkowo jego pisemne oświadczenie, dostarczane do 10. dnia
+  miesiąca po dostawie; organ może domniemanie obalić — ust. 2)
   DOMNIEMYWA SIĘ, że towar został wysłany/dostarczony do innego kraju
   UE — ułatwia spełnienie warunku 2) powyżej
 
@@ -456,8 +489,9 @@ ORZECZNICTWO — ZAKRES ODPOWIEDZIALNOŚCI DOSTAWCY (TSUE, postanowienie
   z 9.01.2023, C-289/22 — na tle prawa do ODLICZENIA, nie WDT): CO DO ZASADY nie jest rolą podatnika BADANIE, czy
   kontrahenci na WCZEŚNIEJSZYCH etapach łańcucha dostaw przestrzegali
   przepisów — to ORGAN PODATKOWY musi WYKAZAĆ, że podatnik dopuścił się
-  oszustwa VAT lub o nim WIEDZIAŁ/mógł wiedzieć — korzystne dla
-  uczciwych podatników w łańcuchach dostaw
+  oszustwa VAT lub o nim WIEDZIAŁ albo POWINIEN BYŁ wiedzieć — korzystne
+  dla uczciwych podatników; przy przesłankach budzących podejrzenia można
+  jednak wymagać od podatnika zwiększonej staranności (pkt 4 sentencji)
 
 EKSPORT TOWARÓW (poza UE, odrębnie od WDT) — stawka 0% (art. 41 ust. 4–5),
   w brzmieniu od 2026-11-18 (2026/1446):

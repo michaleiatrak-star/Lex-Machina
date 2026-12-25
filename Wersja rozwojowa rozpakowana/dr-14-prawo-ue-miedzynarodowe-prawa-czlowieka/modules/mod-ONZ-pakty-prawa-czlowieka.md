@@ -20,7 +20,7 @@
 MPPOiP: prawo do życia, zakaz tortur, wolność od niewolnictwa, prawo do sądu,
 wolność myśli/sumienia/wyznania, wolność słowa, prawo do prywatności.
 Komitet Praw Człowieka ONZ (KPCz) — organ traktatowy nadzorujący wykonanie MPPOiP.
-Skargi indywidualne do KPCz: możliwe po wyczerpaniu krajowych środków ochrony.
+Skargi indywidualne do KPCz: możliwe po wyczerpaniu krajowych środków ochrony (nie dotyczy nieuzasadnionej zwłoki w ich stosowaniu, art. 5 ust. 2 lit. b) i gdy ta sama sprawa nie jest rozpatrywana w innej procedurze międzynarodowej (art. 5 ust. 2 Protokołu). Polska złożyła zastrzeżenie wyłączające także sprawy już rozpatrzone w innej takiej procedurze, np. przez ETPC.
 
 MPPGSiK: prawo do pracy, godziwego wynagrodzenia, edukacji, zdrowia, opieki społecznej.
 Monitorowanie: Komitet Praw Gospodarczych, Społecznych i Kulturalnych ONZ.
@@ -30,7 +30,8 @@ Konwencja ONZ o prawach osób z niepełnosprawnościami (CRPD) — Dz.U. 2012 po
 ## Zasady absolutne
 ```
 Hierarchia:     MPPOiP ratyfikowany = część polskiego porządku prawnego (art. 91 Konstytucji)
-Pierwszeństwo: Umowa międzynarodowa ponad ustawą (nie ponad Konstytucją)
+Pierwszeństwo: umowa ratyfikowana za uprzednią zgodą wyrażoną w ustawie ponad ustawą, gdy nie da się ich pogodzić
+                (art. 91 ust. 2; umowy sprzed Konstytucji: art. 241 ust. 1); nie ponad Konstytucją
 KPCz:          Opinie KPCz nie są wiążące — ale stanowią wykładnię autorytatywną
 ```
 

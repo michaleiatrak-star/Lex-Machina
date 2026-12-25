@@ -21,7 +21,7 @@ Uchyliła ustawę z 17.12.2004 r. o rejestracji i ochronie nazw i oznaczeń prod
 
 ## 2. Rejestracja i sprzeciw
 
-- Wniosek do ministra; ocena, publikacja, krajowy sprzeciw, opinia Rady, decyzja i przekazanie do Komisji Europejskiej (art. 6–12); zmiany specyfikacji (art. 20–24); sprzeciw wobec wniosków innych państw (rozdział 4).
+- Wniosek do ministra; ocena, publikacja, krajowy sprzeciw, opinia Rady, decyzja i przekazanie do Komisji Europejskiej (art. 6–18; krajowy sprzeciw — 60 dni od ogłoszenia w Dz. Urz. MRiRW, art. 10 ust. 1); cofnięcie rejestracji (art. 19); zmiany specyfikacji (art. 20); sprzeciw wobec wniosków z innych państw — 30 dni od ogłoszenia w Dz. Urz. UE (rozdział 4, art. 21–24).
 - Tymczasowa ochrona krajowa nazwy do decyzji UE (art. 25–29); spory cywilne o nazwę objętą tymczasową ochroną — postępowanie w sprawach własności intelektualnej (art. 30).
 
 ## 3. Kontrola zgodności ze specyfikacją
@@ -31,11 +31,11 @@ Uchyliła ustawę z 17.12.2004 r. o rejestracji i ochronie nazw i oznaczeń prod
 
 ## 4. Lista produktów tradycyjnych (rozdział 11)
 
-Wniosek przez marszałka województwa, ocena i wpis przez ministra, zmiana opisu, skreślenie decyzją (art. 46–53).
+Wniosek składa producent do marszałka województwa właściwego według swojej siedziby (art. 47, 48 ust. 3); marszałek zasięga opinii izby gospodarczej i ocenia przesłanki, w tym metodę stosowaną co najmniej 25 lat (art. 46 ust. 2, art. 49), po czym przekazuje wniosek ministrowi albo sam wydaje decyzję odmowną (art. 50); minister dokonuje wpisu albo odmawia decyzją (art. 51); zmiana opisu, skreślenie decyzją ministra (art. 52–53).
 
 ## 5. Kary pieniężne (rozdział 12)
 
-- Dla jednostek certyfikujących (art. 54), producentów (art. 55) oraz za używanie nazwy zarejestrowanej niezgodnie ze specyfikacją albo z naruszeniem zakresu ochrony (art. 56); nakłada Główny Inspektor (art. 54 ust. 1, art. 55 pkt 1 i 4) albo wojewódzki inspektor (art. 55 pkt 2 i 3, art. 56) (art. 57); w zakresie nieuregulowanym w ustawie i KPA — odpowiednio dział III Ordynacji podatkowej (art. 59).
+- Dla jednostek certyfikujących (art. 54), każdego, kto naruszył art. 55, np. działa jako jednostka certyfikująca bez upoważnienia (art. 55) oraz za używanie nazwy zarejestrowanej niezgodnie ze specyfikacją albo z naruszeniem zakresu ochrony (art. 56); nakłada Główny Inspektor (art. 54 ust. 1, art. 55 pkt 1 i 4) albo wojewódzki inspektor (art. 55 pkt 2 i 3, art. 56) (art. 57); w zakresie nieuregulowanym w ustawie i KPA — odpowiednio dział III Ordynacji podatkowej (art. 59).
 
 ## 6. Powiązania
 

@@ -3,7 +3,7 @@
 > **Plik:** `prawo-polskie-v2/krajowe/shared/PORTALE-BRANZOWE-RZAD-2B.md`
 
 > ⚡ **ZMIANA STRUKTURALNA 2026-08-20 (F-78, priorytet 8):** ten plik był
-> 1088 linii. Treść 22 sekcji PODZIELONA na 5 plików w podkatalogu
+> 1088 linii. Treść 22 sekcji PODZIELONA na pliki w podkatalogu (dziś 4)
 > `shared/portale-branzowe-rzad-2b/` (mniej niż 8 — naturalny podział na grupy
 > DR-XX dał mniejszą, wystarczającą liczbę części). TEN plik pozostaje
 > pod NIEZMIENIONĄ nazwą jako LEKKI INDEKSATOR — odsyłacze w systemie

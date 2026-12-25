@@ -2,7 +2,7 @@
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu); art. 693–733 bez zmian po t.j. (odczyt ELI 2026-12-19).
 **Moduł wskazuje przepis i jego funkcję, nie zastępuje brzmienia** — przed powołaniem w piśmie pobierz brzmienie z ELI.
-Dzierżawa gruntów rolnych: także ustawa o kształtowaniu ustroju rolnego i pierwokup KOWR → DR-10; najem → `JUR:umowy-j1-najem-przepisy`.
+Dzierżawa gruntów rolnych: także ustawa o kształtowaniu ustroju rolnego i pierwokup KOWR → `mod-ustawa-ksztaltowanie-ustroju-rolnego.md` (DR-02); najem → `JUR:umowy-j1-najem-przepisy`.
 
 ## 1. Dzierżawa (art. 693–709)
 
@@ -49,10 +49,10 @@ Praktyka: użyczenie lokalu rodzinie / zamieszkanie bez czynszu — wypowiedzeni
 | art. 725 | bank przechowuje środki posiadacza i — jeśli umowa tak stanowi — przeprowadza rozliczenia pieniężne |
 | art. 726 | bank obraca czasowo wolnymi środkami z obowiązkiem zwrotu na żądanie (chyba że umowa uzależnia od wypowiedzenia) |
 | art. 727 | odmowa wykonania zlecenia tylko w przypadkach przewidzianych w przepisach szczególnych |
-| art. 728 | umowa bezterminowa: informacja o każdej zmianie stanu rachunku; § 2 — wyciąg co najmniej raz w miesiącu bezpłatnie |
+| art. 728 | umowa bezterminowa: informacja o każdej zmianie stanu rachunku; § 2 — wyciąg co najmniej raz w miesiącu bezpłatnie (chyba że pisemna zgoda na inny sposób); § 3 — posiadacz zgłasza niezgodność zmian lub salda w **14 dni** od otrzymania wyciągu |
 | art. 729 | posiadacz zawiadamia bank o zmianie zamieszkania lub siedziby |
 | art. 730 | wypowiedzenie umowy bezterminowej w każdym czasie; **bank — tylko z ważnych powodów** |
-| art. 731 | **przedawnienie 2 lata** (nie dotyczy zwrotu wkładów oszczędnościowych) |
+| art. 731 | **przedawnienie 2 lata**, koniec terminu 31 grudnia (art. 118 zd. 2); nie dotyczy zwrotu wkładów oszczędnościowych |
 | art. 732–733 | odpowiednio do SKOK; przepisy o rozliczeniach pieniężnych bez zmian |
 
 Przepisy szczególne (sprawdź osobno w ELI): Prawo bankowe (rachunki, tajemnica, wypowiedzenie), ustawa o usługach płatniczych (nieautoryzowane transakcje), AML (blokada, odmowa — DR-06 `mod-ustawa-AML-instytucje-obowiazkowe`), zajęcie rachunku w egzekucji → `mod-KPC-egzekucja-windykacja.md`.

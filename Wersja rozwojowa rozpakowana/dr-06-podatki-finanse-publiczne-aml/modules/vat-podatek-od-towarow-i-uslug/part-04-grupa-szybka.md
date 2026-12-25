@@ -1,7 +1,7 @@
 # VAT — część 4: grupa szybka — słowniczek, właściwość organu, WSTO/TBE, zwolnienia WNT, metody ustalania podatku
 
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 
 > Część modułu `mod-VAT-podatek-od-towarow-i-uslug.md` (podział
@@ -60,15 +60,15 @@ KLUCZOWE DEFINICJE Z BEZPOŚREDNIM ZASTOSOWANIEM PRAKTYCZNYM:
   FINANSOWE i FUNKCJONALNE)
 □ pkt 33 — TERENY BUDOWLANE: grunty PRZEZNACZONE pod zabudowę wg MPZP,
   a PRZY BRAKU planu — wg DECYZJI o warunkach zabudowy — ⭐ ISTOTNE
-  dla zwolnienia z art. 43 ust. 1 pkt 9 (dostawa GRUNTÓW innych niż
-  budowlane)
+  dla zwolnienia z art. 43 ust. 1 pkt 9 (dostawa terenów
+  NIEZABUDOWANYCH innych niż budowlane)
 □ pkt 34 — POJAZDY SAMOCHODOWE: DMC NIEPRZEKRACZAJĄCA 3,5 tony —
   próg RELEWANTNY dla całego reżimu odliczeń z art. 86a (50%/100%)
-□ pkt 41–45 — BONY (jednego/różnego przeznaczenia): patrz sekcja
-  "GRUPA VAT" i mod-VAT-sankcje-bony-odliczenia.md dla PEŁNEGO
+□ pkt 41–45 — BONY (jednego/różnego przeznaczenia): patrz
+  mod-VAT-sankcje-bony-odliczenia.md (sekcja 4f) dla PEŁNEGO
   omówienia mechanizmu
-□ pkt 47–48 — GRUPA VAT / PRZEDSTAWICIEL grupy VAT: patrz sekcja
-  wyżej w TYM module
+□ pkt 47–48 — GRUPA VAT / PRZEDSTAWICIEL grupy VAT: patrz
+  part-03-bialalista-wnt-oss-wis-grupaVAT.md
 □ pkt 49a–52 — SYSTEM KAUCYJNY (opakowania na napoje): definicje
   DODANE nowelizacją wdrażającą system kaucyjny — ⭐ NOWY temat,
   wymaga ODRĘBNEGO pogłębienia PRZY sprawie z branży
@@ -85,7 +85,7 @@ KLUCZOWE DEFINICJE Z BEZPOŚREDNIM ZASTOSOWANIEM PRAKTYCZNYM:
 ```
 ⚠️ WAŻNE ZASTRZEŻENIE STRUKTURALNE: art. 3 ust. 1–2 SĄ UCHYLONE —
   OGÓLNA zasada właściwości miejscowej (naczelnik US wg miejsca
-  wykonywania czynności / siedziby podatnika) WYNIKA DZIŚ z przepisów
+  ZAMIESZKANIA albo adresu SIEDZIBY podatnika) WYNIKA DZIŚ z przepisów
   OGÓLNYCH (Ordynacja podatkowa + rozporządzenie MF ws. właściwości
   organów podatkowych), NIE z art. 3 ustawy o VAT — art. 3 W OBECNYM
   BRZMIENIU reguluje WYŁĄCZNIE PRZYPADKI SZCZEGÓLNE, wymienione niżej.
@@ -100,7 +100,8 @@ WŁAŚCIWOŚĆ SZCZEGÓLNA (art. 3 ust. 3):
   KORZYSTAJĄCYCH ze zwolnienia TRANSGRANICZNEGO SME z art. 113b
 □ Naczelnik ŁÓDZKIEGO Urzędu Skarbowego — DLA podatników
   ZIDENTYFIKOWANYCH na potrzeby procedur SZCZEGÓLNYCH (OSS/nieunijna/
-  import), DLA których państwem KONSUMPCJI jest RZECZPOSPOLITA Polska
+  import) ORAZ ich POŚREDNIKÓW w procedurze importu (pkt 3 lit. b),
+  DLA których państwem KONSUMPCJI jest RZECZPOSPOLITA Polska
   (czyli PODATNICY zagraniczni ROZLICZAJĄCY polski VAT PRZEZ polski
   organ w RAMACH unijnej procedury uproszczonej)
 □ Naczelnik Urzędu Skarbowego Łódź-Śródmieście — DLA podatników
@@ -116,7 +117,7 @@ WŁAŚCIWOŚĆ SZCZEGÓLNA (art. 3 ust. 3):
   6) — DLA następców w PRZYPADKACH z art. 15 ust. 1a i art. 17 ust. 1i
 □ Naczelnik US WŁAŚCIWY dla PRZEDSTAWICIELA grupy VAT (art. 3 ust. 7)
   — DLA całej GRUPY jako jednego podatnika (spójne Z sekcją "GRUPA
-  VAT" wyżej W tym module)
+  VAT" w part-03-bialalista-wnt-oss-wis-grupaVAT.md)
 
 ⭐ PRAKTYCZNA IMPLIKACJA: przy SPRAWACH z elementem TRANSGRANICZNYM
   (e-commerce, OSS, podatnik zagraniczny) NIE ZAKŁADAJ automatycznie
@@ -136,6 +137,11 @@ ZAKRES ZASTOSOWANIA: dotyczy DWÓCH kategorii podmiotów:
   zamiast kraju DOSTAWCY; [OD 2027-01-01: 2026/1509] art. 22a ust. 3a
   i art. 28k ust. 4a — identyfikacja w procedurze unijnej OSS uznawana
   za dokonanie wyboru; próg dla dostawcy z siedzibą w Polsce 42 000 zł)
+  ⚠️ [OD 2027-01-01: 2026/1509] próg (WSTO i TBE) przysługuje tylko temu,
+  kto ma siedzibę w jednym państwie UE i NIE MA stałego miejsca
+  prowadzenia działalności w UE, a towary wysyła Z PAŃSTWA SIEDZIBY
+  (art. 22a ust. 1 pkt 1a i 2, art. 28k ust. 2 pkt 1a) — np. sprzedaż z
+  magazynu w innym państwie UE nie korzysta z progu
 □ Podatnicy Z art. 28k ust. 4 i 6 (usługi TELEKOMUNIKACYJNE,
   NADAWCZE, ELEKTRONICZNE — TBE — świadczone NA rzecz konsumentów
   W innych państwach UE, PONIŻEJ TEGO SAMEGO progu 10 000 EUR)
@@ -147,20 +153,28 @@ OBOWIĄZEK: SKŁADANIE, ZA POMOCĄ środków komunikacji ELEKTRONICZNEJ,
     transakcji), ALBO
   □ REZYGNACJI z DOKONANEGO wcześniej wyboru
 
-⭐ POWIĄZANIE Z art. 28k ust. 4: PO wyborze opodatkowania W kraju
-  konsumpcji, PODATNIK NIE MOŻE zmienić miejsca świadczenia usług
-  WCZEŚNIEJ niż PO upływie 2 KOLEJNYCH LAT, licząc OD dnia wykonania
-  PIERWSZEJ usługi objętej WYBOREM — ⭐⭐ okres ZWIĄZANIA analogiczny
+⭐ ZWIĄZANIE WYBOREM (art. 28k ust. 5, art. 22a ust. 5): PO wyborze
+  opodatkowania W kraju konsumpcji NIE MOŻNA zmienić miejsca świadczenia
+  usług / dostawy towarów WCZEŚNIEJ niż PO upływie 2 KOLEJNYCH LAT,
+  licząc OD dnia wykonania PIERWSZEJ usługi (przy WSTO — PIERWSZEJ
+  dostawy) objętej WYBOREM — ⭐⭐ okres ZWIĄZANIA analogiczny
   koncepcyjnie DO okresu związania wyboru OPODATKOWANIA tonażowego
-  (Część C mod-podatki-sektorowe) — ZASADA "wybór wiąże na czas
+  (Część C mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-
+  detaliczny.md) — ZASADA "wybór wiąże na czas
   określony" POWTARZA się W kilku miejscach ustaw podatkowych,
   WARTO o TYM pamiętać przy DORADZTWIE strategicznym
 
-⭐ REZYGNACJA: podatnik Z siedzibą WYŁĄCZNIE W Polsce MOŻE ponownie
-  określić miejsce świadczenia PO uprzednim zawiadomieniu O
-  rezygnacji (PRZED początkiem miesiąca, W którym REZYGNUJE); sam WYBÓR zgłasza
-  się do 10. dnia miesiąca następującego PO miesiącu wyboru
-  (art. 22a ust. 3, art. 28k ust. 4)
+⭐ KTO SKŁADA ZAWIADOMIENIE W POLSCE — DWA RÓŻNE KRYTERIA:
+  • TBE (art. 28k ust. 4 i 6) — podatnik Z siedzibą WYŁĄCZNIE W Polsce
+  • WSTO (art. 22a ust. 3 i 6) — dostawca, którego TOWARY w momencie
+    rozpoczęcia wysyłki SĄ W POLSCE, bez względu na siedzibę;
+    [OD 2027-01-01: 2026/1509] także tu decyduje SIEDZIBA w Polsce
+  WYBÓR zgłasza się do 10. dnia miesiąca następującego PO miesiącu wyboru;
+  REZYGNACJĘ — PRZED początkiem miesiąca, W którym REZYGNUJE
+⛔ WSTO — DODATKOWY OBOWIĄZEK (art. 22a ust. 4): w 30 DNI od pierwszej
+  dostawy po wyborze przedstaw naczelnikowi US dokument potwierdzający
+  zawiadomienie organu w państwie konsumpcji o zamiarze rozliczania tam
+  VAT; nie dotyczy zidentyfikowanych w procedurze unijnej OSS
 
 PRAKTYCZNE ZASTOSOWANIE: dotyczy PRZEDE WSZYSTKIM małych i średnich
   sprzedawców e-commerce/usług cyfrowych, DLA których PROSTSZE jest
@@ -220,7 +234,8 @@ ART. 84 — METODA "STRUKTURY ZAKUPÓW" (handel):
     sprzedaży, WEDŁUG cen UWZGLĘDNIAJĄCYCH podatek
   □ PRZY PODJĘCIU/WZNOWIENIU działalności: PODZIAŁ może być DOKONANY
     PRZY zastosowaniu DO obrotu danego okresu PROCENTOWYCH wskaźników
-    podziału ZAKUPÓW Z okresu POPRZEDZAJĄCEGO zakończenie
+    podziału UDOKUMENTOWANYCH ZAKUPÓW dokonanych PRZED zakończeniem
+    okresu ROZLICZENIOWEGO, W którym PODJĘTO/WZNOWIONO działalność
 
 ART. 85 — METODA "W STU" (usługi, W TYM handel i GASTRONOMIA):
   □ MECHANIZM: kwota PODATKU należnego MOŻE być OBLICZANA jako
@@ -255,15 +270,16 @@ RELACJA DO ART. 106e (przeliczniki "w stu" NA FAKTURZE): ⭐⭐ ISTOTNE
 RELACJA DO ART. 111 (kasy fiskalne): TYLKO metoda z art. 84 jest
   zastrzeżona DLA podatników NIEOBJĘTYCH obowiązkiem ewidencjonowania
   na kasie — SPRAWDŹ najpierw, CZY klient jest zwolniony Z obowiązku
-  KASY (patrz sekcja "KASY FISKALNE" wyżej W tym module), ZANIM
+  KASY (sekcja "KASY FISKALNE" w
+  part-02-odliczenie-splitpayment-zwrot-kasy.md), ZANIM
   zaproponujesz art. 84. Art. 85 NIE zawiera tego warunku.
 ```
 
 ⚠️ Sekcja 5 ZAMYKA grupę "szybką" luk peryferyjnych (ETAP 2a). Grupa
 "średnia" (złoto inwestycyjne, taksówki, call-off stock, VAT-REF,
-szacowanie, korekty VAT-UE) i grupa "złożona" (CESOP, procedury
-szczególne Działu XIII, centralizacja JST) POZOSTAJĄ do kolejnych
-etapów — patrz CHANGELOG poniżej i MAPA-AKTOW.md.
+szacowanie, korekty VAT-UE) — part-05-grupa-srednia.md; grupa "złożona"
+(CESOP, procedury szczególne Działu XIII, centralizacja JST) —
+part-06-grupa-zlozona.md.
 
 ---
 

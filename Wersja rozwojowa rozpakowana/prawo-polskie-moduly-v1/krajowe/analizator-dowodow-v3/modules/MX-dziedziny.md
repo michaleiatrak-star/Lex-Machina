@@ -41,8 +41,8 @@ Na podstawie wykrytych dziedzin wskaż listę modułów do uruchomienia
 | `[CYW-DOBR]` | Dobra osobiste | zniesławienie, znieważenie, wizerunek, cześć, art. 23–24 KC | MD2 | MP2, MP4, MP6 | Aktywuj M6 (profilowanie reputacyjne) |
 | `[CYW-TERM]` | Terminy / przedawnienie | data, przedawnienie, zarzut, art. 118–125 KC | MD5 | MP2 | Obowiązkowy alert ⚠ ZAWITY |
 | `[CYW-PROC]` | Procedura cywilna | KPC, pozew, odpowiedź, apelacja, postanowienie | MD5 | MP0, MP2 | Sprawdź prekluzję (**art. 205¹² KPC**; gosp.: art. 458⁵ — ⛔ art. 207 §6 uchylony 7.11.2019) |
-| `[PRAC-ROZW]` | Rozwiązanie stosunku pracy | wypowiedzenie, dyscyplinarka, art. 52 KP, odwołanie do sądu pracy | MD3a, MD3b | MP2, MP4 | Termin zawity: 21 dni (art. 264 §1 KP) |
-| `[PRAC-MOB]` | Mobbing / dyskryminacja | mobbing, molestowanie, nierówne traktowanie, art. 94³ KP | MD2 | MP2, MP4, MP6 | M6 behawiorystyka; ciężar dowodu obrócony tylko przy nierównym traktowaniu (art. 18³ᶠ KP), mobbing udowadnia pracownik; od 5.11.2026 nowa definicja mobbingu i zadośćuczynienie min. 6 × minimalne wynagrodzenie (art. 94³ KP) |
+| `[PRAC-ROZW]` | Rozwiązanie stosunku pracy | wypowiedzenie, dyscyplinarka, art. 52 KP, odwołanie do sądu pracy | MD3a, MD3b | MP2, MP4 | Termin zawity: 21 dni (wypowiedzenie: art. 264 §1 KP; bez wypowiedzenia: §2) |
+| `[PRAC-MOB]` | Mobbing / dyskryminacja | mobbing, molestowanie, nierówne traktowanie, art. 94³ KP | MD2 | MP2, MP4, MP6 | M6 behawiorystyka; ciężar dowodu obrócony tylko przy nierównym traktowaniu (art. 18³ᶠ KP), mobbing udowadnia pracownik; od 5.11.2026 nowa definicja mobbingu i zadośćuczynienie min. 6 × minimalne wynagrodzenie (art. 94³ KP) — także do nękania rozpoczętego wcześniej, jeżeli trwało po tym dniu; nękanie zakończone wcześniej: brzmienie dotychczasowe (Dz.U. 2026 poz. 1046, art. 3) |
 | `[PRAC-WYNA]` | Wynagrodzenie | wynagrodzenie, nadgodziny, premia, potrącenie, EKPS | MD2, MD4 | MP2 | Weryfikuj listy płac i harmonogramy |
 | `[PRAC-DOK]` | Dokumentacja pracownicza | akta osobowe, świadectwo pracy, regulamin, zakres obowiązków | MD3a | MP2 | Wady formalne = M3a obligatoryjny |
 | `[PRAC-BHP]` | BHP / wypadek przy pracy | wypadek, protokół powypadkowy, PIP, BHP, uraz | MD1, MD3a | MP2, MP8 | Protokół PIP = dowód A; weryfikuj |
@@ -60,7 +60,7 @@ Na podstawie wykrytych dziedzin wskaż listę modułów do uruchomienia
 | `[BUDOW]` | Prawo budowlane | pozwolenie na budowę, PINB, samowola, decyzja WZ | MD3a | MP2, MP0 | Weryfikuj decyzje administracyjne |
 | `[IP]` | Własność intelektualna | prawa autorskie, patent, znak towarowy, plagiat | MD2, MD3b | MP2, MP4 | Ustawa PrAut, PWP |
 | `[KONSUM]` | Prawo konsumenckie | rękojmia, gwarancja, odstąpienie, UOKiK, niedozwolone klauzule | MD3b | MP2 | Klauzule abuzywne → analizator-umow-v1 |
-| `[KREDYT-SKD]` | Sankcja Kredytu Darmowego | kredyt konsumencki, SKD, sankcja kredytu darmowego, art. 45 u.k.k., RRSO, oświadczenie o sankcji, pożyczka pozabankowa | MD1, MD4 | MP2 | Termin ZAWITY sporny (art. 45 ust. 5 u.k.k. — od wypłaty czy od pełnej spłaty, TSUE C-828/25 w toku) — alert ⚠ ZAWITY obowiązkowy; podstawa: `dr-02/modules/mod-ustawa-kredyt-konsumencki-SKD.md`; NIE mylić z `[CYW-TERM]` (przedawnienie ogólne) ani z frankowymi (art. 385¹ KC — odrębny reżim) |
+| `[KREDYT-SKD]` | Sankcja Kredytu Darmowego | kredyt konsumencki, SKD, sankcja kredytu darmowego, art. 45 u.k.k., RRSO, oświadczenie o sankcji, pożyczka pozabankowa | MD1, MD4 | MP2 | Termin ZAWITY sporny (art. 45 ust. 5 u.k.k. — od wypłaty czy od pełnej spłaty, sprawa TSUE C-828/25 wykreślona 12.08.2026 bez rozstrzygnięcia) — alert ⚠ ZAWITY obowiązkowy; podstawa: `dr-02/modules/mod-ustawa-kredyt-konsumencki-SKD.md`; NIE mylić z `[CYW-TERM]` (przedawnienie ogólne) ani z frankowymi (art. 385¹ KC — odrębny reżim) |
 | `[MED]` | Prawo medyczne | błąd medyczny, zgoda pacjenta, dokumentacja medyczna | MD2, MD4 | MP2, MP8 | Ciężar dowodu: winę, szkodę i związek przyczynowy wykazuje pacjent (art. 6, 415, 430 KC); ustawowego domniemania winy nie ma |
 | `[WINDYK]` | Windykacja | nakaz zapłaty, klauzula, egzekucja, komornik | MD5 | MP2 | Termin: sprzeciw 2 tygodnie (art. 480² § 2 pkt 1 KPC), zarzuty MIESIĄC (pkt 3); ⛔ art. 503 KPC uchylony |
 
@@ -74,7 +74,7 @@ Jeden fakt może należeć do wielu dziedzin jednocześnie. Przykłady:
 Fakt: pracodawca nagrywa pracownika bez zgody
   → [PRAC-DOK] dokumentacja pracownicza
   → [CYBER] art. 267 KK — dostęp do urządzeń
-  → [RODO] przetwarzanie danych bez podstawy
+  → [RODO] przetwarzanie danych: podstawą monitoringu nie jest zgoda, lecz warunki art. 22²–22³ KP (cel, ustalenie w regulaminie, informacja 2 tygodnie przed uruchomieniem)
   → [KARNE-ZN] potencjalny czyn zabroniony
   Działanie: MD3b (obowiązkowy) + MP11 + kwalifikator karny
 

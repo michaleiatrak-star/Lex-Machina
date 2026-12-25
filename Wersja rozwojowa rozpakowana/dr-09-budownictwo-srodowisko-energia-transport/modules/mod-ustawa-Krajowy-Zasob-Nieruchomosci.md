@@ -28,7 +28,7 @@
 
 ⚠️ **Granice tej weryfikacji — czytaj przed użyciem w sprawie:**
 - Odczytany jest **tekst ustawy** (t.j. 2026 poz. 1299). Art. 112–128 (zmiany w innych ustawach) są w t.j. „pominięte".
-- **Akty wykonawcze** — treści nie czytano. ELI wskazuje m.in.: statut KZN (DU/2022/2837, t.j.; art. 4 ust. 6), przetargi (DU/2019/2382; art. 54 ust. 8), wzór wykazu (DU/2019/2300, t.j.; art. 17), wynagrodzenie RN (DU/2017/2061; art. 32 ust. 8). ⛔ Sprawdź aktualny t.j. przed powołaniem.
+- **Akty wykonawcze** — treści nie czytano. ELI wskazuje m.in.: statut KZN (t.j. Dz.U. 2026 poz. 824; art. 4 ust. 6), przetargi (DU/2019/2382; art. 54 ust. 8), wzór wykazu (t.j. Dz.U. 2025 poz. 480; art. 17), wynagrodzenie RN (DU/2017/2061; art. 32 ust. 8). ⛔ Sprawdź aktualny t.j. przed powołaniem.
 - **Orzecznictwo** (SN, NSA, sądy powszechne) — niezweryfikowane; `orzeczenia-sadowe-v2`.
 - Zmiany po 20.10.2026 — niezweryfikowane; ⛔ fresh gate przy sprawie.
 - Numeracja artykułów w uchylonych rozdz. 6–7 (między art. 66a a art. 96) i rozdz. 9 (między art. 107 a art. 112) **nie wynika z t.j.** — nie przypisuj im numerów.
@@ -139,8 +139,8 @@ art. 22a Niepodpisanie protokołu w 14 dni → art. 13 i 13a odpowiednio.
 | zbycie nieruchomości z Zasobu | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 5) | > 4 000 000 zł (art. 35 pkt 2); przy przetargu — przed ogłoszeniem (art. 53 ust. 2) |
 | nieodpłatne przekazanie (art. 52) | ≤ 2 000 000 zł (art. 33 ust. 1 pkt 5a) | > 2 000 000 zł (art. 35 pkt 3) |
 | kredyty i pożyczki | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 7 lit. a) | > 4 000 000 zł (art. 35 pkt 1) |
-| hipoteka na Zasobie (próg = wartość nieruchomości) | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 7 lit. c) | > 4 000 000 zł (art. 35 pkt 4) |
-| „lokal za grunt" (art. 51 ust. 1 pkt 3a) | — | > 2 000 000 zł (art. 35 pkt 2a) |
+| hipoteka na Zasobie (próg = wartość nieruchomości) | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 7 lit. c); uwaga: art. 66a ust. 1 wymaga zgody ministra na zabezpieczenia na mieniu Zasobu bez progu kwotowego | > 4 000 000 zł (art. 35 pkt 4) |
+| „lokal za grunt" (art. 51 ust. 1 pkt 3a) | ≤ 2 000 000 zł: RN (art. 33 ust. 1 pkt 5; jeżeli przekazania nie uznać za zbycie — pkt 7 lit. b) | > 2 000 000 zł (art. 35 pkt 2a) |
 | inna czynność niż zbycie | RN (art. 33 ust. 1 pkt 7 lit. b) | — |
 
 Zawsze zgoda ministra (art. 35): nabycie na rzecz SP, siedziba, spółki celowe (w tym PPP), aport, tworzenie SIM, obejmowanie udziałów w SIM/TBS, dopłaty przy jednomyślnej uchwale, zabezpieczenia z art. 66a ust. 1 pkt 2. Treść wniosku o zgodę — art. 51 ust. 5–6.
@@ -174,7 +174,7 @@ Zawsze zgoda ministra (art. 35): nabycie na rzecz SP, siedziba, spółki celowe 
 - Prezes KZN kontroluje warunki umów z art. 53, zgodność inwestycji z umową (w tym aport), informacje roczne (art. 96). Może wnioskować o kontrolę nadzoru budowlanego i w niej uczestniczyć (art. 97).
 - Nabywca/użytkownik wieczysty: zawiadomienie o zakończeniu budowy w **14 dni** + inwentaryzacja powykonawcza (art. 98); informacja roczna do **15.11** (stan na 31.10) — postęp robót, p.u. mieszkań na wynajem, zobowiązania przetargowe (art. 101).
 - **Kontrola obowiązkowa** po zakończeniu budowy, przed wnioskiem o pozwolenie na użytkowanie; brak naruszeń → **zaświadczenie o braku zastrzeżeń**; wynik w BIP (art. 99).
-- Naruszenie po pozwoleniu na użytkowanie → wezwanie do wyjaśnień i usunięcia; **rozwiązanie umowy i kary umowne** (art. 100).
+- Naruszenie po pozwoleniu na użytkowanie → wezwanie do wyjaśnień i usunięcia; Prezes KZN **może** rozwiązać umowę i nałożyć kary umowne, biorąc pod uwagę stopień naruszenia (art. 100).
 - Uprawnienia kontrolerów i obowiązki kontrolowanego (art. 102–104); raport w 2 egz. (art. 105).
 
 ## 10. SANKCJE (brak przepisów karnych)
@@ -182,8 +182,8 @@ Ustawa **nie zawiera** rozdziału karnego. Sankcje:
 
 | Sankcja | Adresat | Przepis |
 |---|---|---|
-| kara **500 zł/dzień zwłoki** (decyzja wojewody; odwołanie do ministra rozwoju regionalnego; płatność 14 dni; egzekucja administracyjna) | starosta — wykaz | art. 18 ust. 5–8 |
-| kara **500 zł/dzień** (decyzja Prezesa KZN; odwołanie do ministra) | właściwy organ / spółka SP — wykaz | art. 19 ust. 5–9 |
+| kara **500 zł/dzień zwłoki** — wojewoda **może** ją wymierzyć po bezskutecznym upływie 21 dni od doręczenia wezwania (decyzja; odwołanie do ministra rozwoju regionalnego; płatność 14 dni; egzekucja administracyjna) | starosta — wykaz | art. 18 ust. 4–8 |
+| kara **500 zł/dzień** — Prezes KZN **może** ją wymierzyć po bezskutecznym upływie 21 dni od doręczenia wezwania z ust. 2 (decyzja; odwołanie do ministra) | właściwy organ / spółka SP — wykaz | art. 19 ust. 5–9 |
 | nieważność czynności w okresie blokady | dysponent | art. 21 ust. 4 |
 | nieważność z mocy ustawy czynności sprzecznej z ustawą | KZN / kontrahent | art. 40 ust. 2 |
 | przepadek wadium | uczestnik przetargu | art. 54 ust. 7 |

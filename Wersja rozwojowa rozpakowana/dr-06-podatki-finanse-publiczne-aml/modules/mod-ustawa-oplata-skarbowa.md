@@ -13,7 +13,8 @@ z 9.10.2026, ogł. 23.10.2026; obejmuje zmiany Dz.U. 2025 poz. 1795, 1847 i 2026
 ✅ [VER] RZĄD 1 2026-10-31 — ELI DU/2026/1395 (art. 1, 9); po t.j.: Dz.U. 2026 poz. 1556 (art. 116, od 2026-12-10 — art. 2 ust. 1 pkt 10, ELI 2026-12-16); poprzednio t.j. `Dz.U. 2025 poz. 1154`
 (✅ RZĄD 1 2026-09-16: art. 1, 3–12). KPA — t.j. `Dz.U. 2025 poz. 1691` (art. 261). KROK 2C — przy sprawie (nowelizacje po t.j.).
 ⏳ **Od 1.01.2027** art. 1 ust. 3 (Dz.U. 2026 poz. 875 [OD 2027-01-01: 2026/875]): w sprawie załatwionej milcząco czynność / zezwolenie uznaje się
-za dokonane w dniu milczącego załatwienia sprawy (ten dzień decyduje o obowiązku zapłaty).
+za dokonane w dniu milczącego załatwienia sprawy (opłata jest więc należna i nie podlega zwrotowi z powodu braku czynności;
+obowiązek zapłaty powstaje nadal z chwilą złożenia wniosku — art. 6 ust. 1).
 
 ⛔ **Opłata skarbowa NIE jest opłatą sądową** — nie stosuj do niej KSCU. Jedyny jej styk
 z sądem to **pełnomocnictwo składane w postępowaniu sądowym** (art. 1 ust. 1 pkt 2).
@@ -77,7 +78,8 @@ sprawdzaj oba źródła.
 | ⛔ **termin zwrotu** | **5 lat od końca roku**, w którym zapłacono — po upływie zwrot nie przysługuje | art. 9 ust. 3 |
 
 ⚠️ Zwrot przewidziano tylko w dwóch sytuacjach z art. 9 ust. 1 — **opłata od pełnomocnictwa**
-nie jest tam wymieniona.
+nie jest tam wymieniona. Opłata zapłacona **nienależnie lub za wysoka** (np. mimo zwolnienia) to
+odrębny tryb: nadpłata i wniosek o jej stwierdzenie (art. 72 § 1 pkt 1, art. 75 w zw. z art. 3 pkt 3 lit. c OP).
 
 ## 5. Organ i kontrola (art. 11–12)
 
@@ -99,6 +101,8 @@ nie jest tam wymieniona.
 **Administracyjne (KPA):** organ **wyznacza termin od 7 do 14 dni**; po jego bezskutecznym
 upływie **podanie podlega zwrotowi** albo czynność zostaje zaniechana; na postanowienie
 o zwrocie — **zażalenie** (art. 261 § 1–3 KPA, t.j. `Dz.U. 2025 poz. 1691`, ✅ RZĄD 1).
+**Wyjątek (art. 261 § 4 KPA):** organ powinien załatwić podanie mimo braku opłaty, gdy przemawiają za tym względy
+społeczne lub ważny interes strony, gdy podanie jest czynnością objętą terminem zawitym albo gdy wniosła je osoba zamieszkała za granicą.
 
 **Sądowe:** brak opłaty od pełnomocnictwa **nie jest** brakiem fiskalnym pisma w rozumieniu
 KSCU — sąd przekazuje informację organowi podatkowemu (art. 11 ust. 2 UOS). ⚠️ Skutki

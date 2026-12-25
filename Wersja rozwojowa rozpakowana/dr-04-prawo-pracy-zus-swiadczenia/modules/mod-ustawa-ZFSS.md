@@ -14,14 +14,14 @@
 - ⚡ NOWELIZACJA Dz.U. 2026 poz. 25 (ustawa z 4.12.2025 o zmianie ustawy —
   Kodeks pracy oraz ustawy o ZFŚS, w życie 27.01.2026 wg ELI — KOREKTA
   2026-12-16: było „26/27.01.2026 — sprawdź dokładną datę”) ✅ VER: 2026-06-15 — zmienia PROCEDURĘ UZGADNIANIA regulaminu
-  ZFŚS: u pracodawców BEZ zakładowej organizacji związkowej postanowienia
-  o wysokości odpisu / nietworzeniu Funduszu wymagają UZGODNIENIA z
+  ZFŚS: u pracodawców BEZ zakładowej organizacji związkowej CAŁY regulamin
+  ZFŚS (art. 8 ust. 2), a także postanowienia regulaminu WYNAGRADZANIA o wysokości
+  odpisu / nietworzeniu Funduszu (art. 4 ust. 3), wymagają UZGODNIENIA z
   pracownikami wybranymi przez załogę do reprezentowania jej interesów
   (jednolity mechanizm reprezentacji). PRÓG ≥50 pracowników dla obowiązku
   tworzenia ZFŚS (poniżej) NIE ZMIENIŁ SIĘ przez tę nowelizację — zmieniła
   się wyłącznie procedura uzgadniania treści regulaminu. Szczegóły procedury
-  i checklist redakcyjna → `analizator-umow-v1/mod-J21-rodo-archiwizacja-
-  regulaminy.md` (J21.5).
+  i checklist redakcyjna → `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J21-rodo-archiwizacja-regulaminy.md` (J21.5).
 
 **Kwoty odpisów na ZFŚS: ZAWSZE weryfikuj przez:**
 ```
@@ -38,10 +38,13 @@ ZFŚS = fundusz tworzony przez pracodawcę dla finansowania działalności socja
 
 ## Obowiązek tworzenia ZFŚS
 ```
-Obowiązkowe:    Pracodawcy zatrudniający ≥ 50 pracowników w pełnym wymiarze
-Opcjonalne:     Pracodawcy < 50 pracowników — mogą tworzyć lub wypłacać świadczenie urlopowe
-Szkolnictwo:    Szkoły — odrębne przepisy (Karta Nauczyciela)
-Służba cywilna: Odrębne przepisy
+Obowiązkowe:    Pracodawcy zatrudniający na 1 stycznia ≥ 50 pracowników w przeliczeniu na pełne etaty (art. 3 ust. 1)
+Na wniosek ZZ:  Pracodawcy 20–49 pracowników (tak samo liczonych) — obowiązek na wniosek zakładowej organizacji związkowej (art. 3 ust. 1c)
+Sektor publ.:   Jednostki budżetowe i samorządowe zakłady budżetowe — zawsze, bez względu na liczbę pracowników (art. 3 ust. 2)
+Opcjonalne:     Pozostali < 50 pracowników — mogą tworzyć lub wypłacać świadczenie urlopowe (art. 3 ust. 3)
+Wpłata:         odpis na rachunek Funduszu do 30 września, w tym co najmniej 75% do 31 maja (art. 6 ust. 2; nie dotyczy
+                tworzących dobrowolnie, ust. 2a)
+Szkolnictwo:    Nauczyciele — odpis według art. 53 Karty Nauczyciela; pozostali pracownicy szkół — ta ustawa (art. 5 ust. 8 pkt 2)
 ```
 
 ## ⚡ PROCEDURA UZGADNIANIA REGULAMINU ZFŚS (po Dz.U. 2026/25)
@@ -50,7 +53,8 @@ JEŚLI działa zakładowa organizacja związkowa:
   → uzgodnienie z ZZ (procedura jak dotychczas)
 
 JEŚLI NIE działa zakładowa organizacja związkowa:
-  → postanowienia regulaminu dot. wysokości odpisu / nietworzenia Funduszu
+  → cały regulamin ZFŚS (art. 8 ust. 2) oraz postanowienia regulaminu wynagradzania
+    dot. wysokości odpisu / nietworzenia Funduszu (art. 4 ust. 3)
     WYMAGAJĄ uzgodnienia z pracownikami WYBRANYMI PRZEZ ZAŁOGĘ do
     reprezentowania jej interesów
   → to ten SAM mechanizm reprezentacji, co w innych sprawach prawa pracy
@@ -62,14 +66,15 @@ prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J21-rodo-archiwizacja
 
 ## Odpis podstawowy (WERYFIKUJ AKTUALNIE!)
 ```
-Podstawa:  Przeciętne wynagrodzenie miesięczne w gospodarce z II połowy poprzedniego roku
-Stawka:    37,5% (pracownik etatowy) lub 50% (pracownik młodociany)
+Podstawa:  Przeciętne wynagrodzenie miesięczne w gospodarce z poprzedniego roku albo z jego II półrocza, jeżeli było wyższe
+Stawka:    37,5% (zatrudniony); 50% (prace w szczególnych warunkach lub o szczególnym charakterze, art. 5 ust. 3);
+           młodociany: 5% / 6% / 7% w pierwszym / drugim / trzecim roku nauki (art. 5 ust. 2a)
 ✅ ZAKTUALIZOWANE 2026-07-27 (FAZA 3E/ZASADA 14): na 2026 r. — 2943,23
   zł na etat (37,5% × 7848,60 zł, podstawa: przeciętne wynagrodzenie
   w gospodarce narodowej za II półrocze 2025, obwieszczenie Prezesa
   GUS z 19.02.2026) — potwierdzone jednogłośnie w 8+ zgodnych
   źródłach (gazetaprawna.pl, inewi.pl, inforlex.pl i inne). Dla
-  pracownika młodocianego: 50% = 3924,30 zł. Poprzednia kwota
+  pracującego w szczególnych warunkach: 50% = 3924,30 zł. Poprzednia kwota
   2417,14 zł (2024 r.) była już nieaktualna. ⚠️ Kwota zmienia się
   CO ROKU — sprawdź ponownie po nowym obwieszczeniu GUS (zwykle luty)
 web_search: "odpis ZFŚS 2025 kwota MRiPS obwieszczenie"
@@ -78,7 +83,7 @@ web_search: "odpis ZFŚS 2025 kwota MRiPS obwieszczenie"
 ## Zasada kryterium socjalnego
 ```
 OBOWIĄZEK:  Każde świadczenie z ZFŚS musi uwzględniać sytuację życiową, rodzinną i materialną
-NIE WOLNO:  Jednakowe stawki dla wszystkich (wyrok SN — sprzeczne z ustawą)
+NIE WOLNO:  Świadczenia ogółowi zatrudnionych w tej samej wysokości, „każdemu po równo” (wyrok SN z 20.08.2001, I PKN 579/00; tak też II UK 472/13 z 10.07.2014)
 Przykłady:  Wczasy "pod gruszą", bony świąteczne, pożyczki mieszkaniowe — wszystkie socjalnie
 RODO:       Pracodawca przetwarza dane o dochodach w ramach ZFŚS — konieczna podstawa prawna
 ```

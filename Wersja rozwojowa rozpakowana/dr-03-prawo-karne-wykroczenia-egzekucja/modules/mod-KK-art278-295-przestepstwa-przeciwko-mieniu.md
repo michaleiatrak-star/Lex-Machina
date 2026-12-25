@@ -1,7 +1,7 @@
 # Przestępstwa przeciwko mieniu — Kodeks karny, rozdział XXXV (art. 278–295 KK) v1.0.0 (dodany 2026-10-04i)
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
@@ -26,7 +26,7 @@
 | Nowelizacja | Zmieniane artykuły KK (pełny wykaz z tekstu ustawy) | Art. 278–295? |
 |---|---|---|
 | 2025/1818 (w mocy 2.01.2026) | 217a, 222, 223, 231b (+ KW art. 51, KPW art. 90, 96) | ⛔ NIE |
-| 2025/1872 (w mocy 29.01.2026) | 39, 42, 43a, 44b, 69, 115 (dodany **§ 26**), 156, 157, 164, 165, 165a, 173, 174, 177, 178, 178a, 178b, 178c, 178d, 200a, 202, 255a, 258, 263, 355 | ⛔ NIE |
+| 2025/1872 (w mocy 29.01.2026) | 42, 43a, 44b, 69, 115 (dodany **§ 26**), 177, 178, 178a, 178c, 178d (pozostałe numery w tekście ustawy to tylko odesłania) | ⛔ NIE |
 | 2026/902 (w mocy 21.07.2026) | odnośnik nr 1 do tytułu, 269b | ⛔ NIE |
 | 2026/988 (w mocy 23.08.2026) | dodany 255b | ⛔ NIE |
 
@@ -206,7 +206,7 @@ Kwoty w § 3–4 to **wynik obliczenia** z ustawowego „pięciokrotność/dzies
 | 291 § 1 (paserstwo umyślne) | ✅ | ✅ | ✅ |
 | 292 (paserstwo nieumyślne) | ⛔ **NIE** | ⛔ NIE | ⛔ NIE |
 
-Wniosek praktyczny: oszustwo (286 § 1–2) i przywłaszczenie (284 § 1–2) przy wartości > 200 000 zł → **art. 294 § 1 (1–10 lat)**; kradzież z włamaniem lub rozbój przy tej samej wartości **nie** podlega § 1 (ma własne, już wyższe zagrożenie). Wypadek mniejszej wagi (286 § 3, 284 § 3, 278 § 3, 288 § 2) **nie** jest wymieniony w art. 294. Przy wartości > 200 000 zł sprawdź więc najpierw, czy w ogóle zachodzi typ podstawowy.
+Wniosek praktyczny: oszustwo (286 § 1–2) i przywłaszczenie (284 § 1–2) przy wartości > 200 000 zł → **art. 294 § 1 (1–10 lat)**; kradzież z włamaniem lub rozbój przy tej samej wartości **nie** podlega § 1 (ma własne zagrożenie: art. 279 § 1 — także 1–10 lat, art. 280 § 1 — 2–15 lat). Wypadek mniejszej wagi (286 § 3, 284 § 3, 278 § 3, 288 § 2) **nie** jest wymieniony w art. 294. Przy wartości > 200 000 zł sprawdź więc najpierw, czy w ogóle zachodzi typ podstawowy.
 
 ⛔ **Poza rozdziałem XXXV art. 294 nie działa — i nie zastępuje go art. 306b.** Katalog art. 306b § 1–2 (ELI) to wyłącznie: art. 296 § 1 lub 2, art. 296a § 1 lub 4, art. 299 § 1, 2, 5 lub 6, art. 303 § 1 — **art. 297 (oszustwo kredytowe/dotacyjne) NIE jest w tym katalogu**, więc nie ma dla niego eskalacji wartościowej ani z art. 294, ani z art. 306b; przy skazaniu z art. 297 sąd może orzec obok PW grzywnę do 3000 stawek dziennych (art. 309 KK). ✅ [VER: ELI DU/2025/383 (obecny t.j. Dz.U. 2026 poz. 1342) text.pdf, art. 306b i art. 309, RZĄD 1, 2026-10-04] — korekta własnego błędu w pierwszej redakcji tego modułu (2026-10-04i), gdzie napisano, że eskalacja art. 297 idzie przez art. 306b. Zob. `mod-KK-art296-naduzycie-zaufania.md`, `mod-KK-art305-zmowa-przetargowa-karna.md`.
 
@@ -295,7 +295,7 @@ Kradzież, przywłaszczenie, paserstwo i zniszczenie mienia mają odpowiedniki w
 1. Czy zachodzi okoliczność wyłączająca „wykroczenie" niezależnie od wartości (m.in. sposób szczególnie zuchwały, włamanie → art. 278 § 3a / 279 KK)?
 2. Wartość mienia (cena w czasie czynu) — próg z KW.
 3. Art. 12 § 2 KK — łączna wartość drobnych czynów (sekcja 6).
-4. Oszustwo (art. 286): odpowiednik wykroczeniowy to **KW art. 121 § 2** — wyłudzenie bez zamiaru uiszczenia należności pożywienia lub napoju w zakładzie żywienia zbiorowego, przejazdu środkiem lokomocji przedsiębiorstwa bez kar taryfowych, wstępu na imprezę, działania automatu lub podobnego płatnego świadczenia; § 3: można orzec obowiązek zapłaty równowartości wyłudzonego mienia; art. 121 § 1 — trzecie w roku wyłudzenie przejazdu mimo dwukrotnie nałożonej kary z taryfy. ✅ [VER: ELI DU/2025/734 (KW t.j.) text.pdf, RZĄD 1, 2026-10-04]. Wyłudzenie spoza katalogu art. 121 § 2 przez wprowadzenie w błąd — nie zakładaj wykroczenia, badaj art. 286 (w tym § 3).
+4. Oszustwo (art. 286): odpowiednik wykroczeniowy to **KW art. 121 § 2** — wyłudzenie bez zamiaru uiszczenia należności pożywienia lub napoju w zakładzie żywienia zbiorowego, przejazdu środkiem lokomocji przedsiębiorstwa bez kar taryfowych, wstępu na imprezę, działania automatu lub podobnego płatnego świadczenia; § 3: można orzec obowiązek zapłaty równowartości wyłudzonego mienia; art. 121 § 1 — trzecie w roku wyłudzenie przejazdu mimo nieuiszczenia dwukrotnie nałożonej kary z taryfy. ✅ [VER: ELI DU/2025/734 (KW t.j.) text.pdf, RZĄD 1, 2026-10-04]. Wyłudzenie spoza katalogu art. 121 § 2 przez wprowadzenie w błąd — nie zakładaj wykroczenia, badaj art. 286 (w tym § 3).
 
 ---
 
@@ -358,7 +358,7 @@ Pranie pieniędzy (art. 299, rozdz. XXXVI) — nadal w `mod-KK-art291-pranie-pie
 
 ```
 ELI: https://api.sejm.gov.pl/eli/acts/DU/2026/1342            (metadane + references → nowelizacje po t.j.)
-ELI: https://api.sejm.gov.pl/eli/acts/DU/2025/383/text.pdf   (tekst: rozdz. XXXV = art. 278–295) — (obecny t.j. Dz.U. 2026 poz. 1342)
+ELI: https://api.sejm.gov.pl/eli/acts/DU/2026/1342/text.pdf   (t.j. Dz.U. 2026 poz. 1342; rozdz. XXXV = art. 278–295)
 Przed pismem: sprawdź w `references` aktu, czy po 2026-08-28 (changeDate metadanych) pojawiły się nowe nowelizacje KK
 Orzecznictwo: orzeczenia-sadowe-v2 (SN, SA) — nie cytuj z pamięci
 ```

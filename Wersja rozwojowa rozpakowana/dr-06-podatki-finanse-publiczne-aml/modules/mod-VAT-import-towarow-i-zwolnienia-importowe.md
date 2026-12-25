@@ -1,7 +1,7 @@
 # Moduł — VAT: import towarów — wymiar i pobór (Dział VII, art. 33–40), procedura uproszczona art. 33a, miejsce świadczenia przy imporcie (art. 26a), zwolnienia z tytułu importu (Dział VIII rozdz. 3, art. 45–82a)
 
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 [OD 2027-01-01: 2026/1270] — m.in. art. 17, 33, 33a, 37, 83, 99, 103; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
 **Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
@@ -10,7 +10,7 @@
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**.
-> ⚠️ t.j. 2026/1263 OBEJMUJE Dz.U. 2025 poz. 894, 896, 1203, 1541, 1811; Dz.U. 2026 poz. 507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 846. ⏳ Po t.j.: Dz.U. 2026 poz. 1270 [OD 2027-01-01: 2026/1270] — sprawdź w ELI przed każdym powołaniem.
+> ⚠️ Ten tekst jednolity obejmuje nowele 2025/894, 2025/896, 2025/1203, 2025/1541, 2025/1811, 2026/507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 2026/846. ⏳ Zmiany po t.j. — wiersz „Akt: VAT” powyżej; każdą sprawdź w ELI przed powołaniem.
 >
 > ⛔ **HARD GATE — `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`.** Ten moduł opisuje obszar
 > o najwyższej w całej ustawie gęstości odesłań do prawa celnego UE (UKC)
@@ -80,20 +80,34 @@
   procedury z art. 33a.
 
 ⭐ art. 33 ust. 2–3 — organ celny OKREŚLA podatek w drodze decyzji,
-  gdy kwota w zgłoszeniu jest nieprawidłowa.
+  gdy kwota w zgłoszeniu jest nieprawidłowa: stwierdzona PRZED zwolnieniem
+  towaru — ust. 2, PO zwolnieniu — ust. 2a (decyzja co do różnicy).
+  [OD 2027-01-01: 2026/1270] ust. 1 pkt 3 — przy uproszczeniach z art. 166
+  i 182 UKC podatek wykazuje się w zgłoszeniu uzupełniającym.
 ⭐ art. 33b — DEKLARACJA IMPORTOWA przy odprawie scentralizowanej;
+  do naczelnika UCS i z wpłatą podatku do 16. dnia miesiąca po miesiącu
+  powstania obowiązku, nie później niż przed złożeniem deklaracji podatkowej
+  (ust. 2–3; wpłata z zastrzeżeniem art. 33a);
   w brzmieniu od 2026-11-18 (2026/1446): ust. 1a — przy zgłoszeniu przez
   przedstawiciela pośredniego deklarację składa podatnik, na rzecz
   którego składane jest zgłoszenie; ust. 2 — składana za pomocą środków
   komunikacji elektronicznej; ust. 2a — zakres danych; ust. 5 — nowa
   delegacja (dotychczasowe rozporządzenie z art. 33b ust. 5 — wzory
-  VAT-IM — traci moc, art. 6 noweli). Deklaracje za okresy sprzed
+  VAT-IM — utraciło moc, art. 6 noweli; nowe: Dz.U. 2026 poz. 1494 od
+  2026-11-18, składanie przez PUESC). Deklaracje za okresy sprzed
   2026-11-18 — przepisy dotychczasowe (art. 2 noweli).
 ⭐ art. 34 — decyzja w innych przypadkach (ust. 1, 1a); odwołanie do
   dyrektora IAS za pośrednictwem naczelnika UCS (ust. 3), zakres
   odesłania do UKC, Prawa celnego i OP — ust. 4. Art. 35–36 uchylone.
-⭐ art. 37 — zapłata w 10 DNI od doręczenia decyzji (ust. 1); odsetki
-  50 % albo 150 % stawki (ust. 1aa–1ab).
+⭐ art. 37 — zapłata w 10 DNI od doręczenia decyzji (ust. 1); odsetki:
+  zasada — PEŁNA stawka od dnia po powstaniu obowiązku podatkowego
+  (ust. 1a); 50 % — tylko gdy wniosek z art. 33 ust. 3 złożono w 6 mies.
+  od przyjęcia zgłoszenia i zapłacono w 10 dni od powiadomienia
+  (ust. 1aa pkt 1); 150 % — przy kontroli z urzędu, gdy zaniżenie
+  przekracza 25 % kwoty należnej i 5-krotność minimalnego wynagrodzenia
+  (ust. 1aa pkt 2), oraz przy decyzji z art. 34 (ust. 1ab).
+  [OD 2027-01-01: 2026/1270] stawka 50 % (ust. 1aa pkt 1) UCHYLONA;
+  odsetki z ust. 1a — tylko przy długu celnym z art. 79 UKC lub kontroli.
 ⛔ art. 40 — nadpłacony podatek importowy NIE podlega zwrotowi, jeżeli
   pomniejszył podatek należny.
 ```
@@ -160,9 +174,9 @@
 ⭐ POZBAWIENIE PRAWA DO PROCEDURY NA 36 MIESIĘCY — już NIE obowiązuje
   (art. 33a ust. 9–12 uchylone); nie powoływać i nie straszyć klienta.
 
-⭐ KOREKTA PO ZAPŁACIE: gdy podatnik zapłacił podatek organowi celnemu
-  (z uwagi na niedochowanie wymogów), a wykazał go też w deklaracji —
-  koryguje w deklaracji za okres, w którym dokonał wpłaty.
+⛔ KOREKTA PO ZAPŁACIE „w deklaracji za okres wpłaty” — już NIE
+  obowiązuje: podstawą był dawny art. 33a ust. 9, dziś uchylony; nie
+  powoływać. O korekcie deklaracji stanowi dziś ust. 6a.
 ```
 
 ### ⭐ SYSTEMY I DOKUMENTY
@@ -200,12 +214,17 @@
   □ towarów objętych ODPRAWĄ CZASOWĄ z całkowitym zwolnieniem
     od należności celnych przywozowych
   □ (pkt 11) towarów w przesyłkach do 150 EUR rozliczanych w IOSS — gdy
-    przy imporcie podano organowi celnemu ważny numer IOSS
+    przy imporcie podano organowi celnemu ważny numer IOSS (nie dotyczy
+    wyrobów akcyzowych)
   □ towarów POWRACAJĄCYCH z państwa trzeciego, zwolnionych od cła,
     dokonywany przez podatnika, który wcześniej te towary wywiózł
     (⭐ tzw. powrotny przywóz — częste przy reklamacjach i targach)
   □ przywożonych do portów własnych połowów przez podmioty
     rybołówstwa morskiego
+  ⛔ ust. 2–3: zwolnienia dla uszlachetniania czynnego, odprawy czasowej
+    i połowów NIE stosuje się, gdy powstaje obowiązek uiszczenia cła
+    (przy uszlachetnianiu czynnym także po zamknięciu procedury zgodnie
+    z art. 324 rozporządzenia 2015/2447)
 
 ⭐ art. 46–50 — definicje i zwolnienia dla mienia osobistego /
   przesiedlenia (⭐ warunki co do okresu posiadania i zamieszkiwania
@@ -219,12 +238,17 @@
   opisujące ten próg pochodzą sprzed reformy i są mylące.
   ⭐ W miejsce zniesionego zwolnienia weszła **IOSS** dla przesyłek
   ≤150 EUR → `mod-VAT-podatek-od-towarow-i-uslug.md` (OSS/IOSS)
-  oraz art. 138a–138h.
+  oraz art. 138a–138h. Bez IOSS: art. 138i — zgłaszający operator pocztowy
+  lub AEO może pobrać VAT od odbiorcy najpóźniej przy doręczeniu i wpłacić
+  go do 16. dnia następnego miesiąca; od 2026-11-04 (2026/1446) musi złożyć
+  naczelnikowi UCS oświadczenie o tym rozliczaniu (ust. 2 pkt 2 lit. b), a do
+  16. dnia następnego miesiąca także deklarację miesięczną (ust. 5).
 
 ⚠️ art. 52 — przesyłki OD OSOBY FIZYCZNEJ DO OSOBY FIZYCZNEJ
-  (równowartość **45 EUR**), przy warunkach: brak przeznaczenia
-  handlowego, brak odpłatności wobec nadawcy; z LIMITAMI ILOŚCIOWYMI
-  dla alkoholu, tytoniu, perfum (przekroczenie limitu = CAŁKOWITE
+  (równowartość **45 EUR**), przy ŁĄCZNYCH warunkach: brak przeznaczenia
+  handlowego, brak odpłatności wobec nadawcy, OKAZJONALNY charakter
+  przesyłek (ust. 1 pkt 1–3); z LIMITAMI ILOŚCIOWYMI
+  dla alkoholu, tytoniu, perfum, kawy i herbaty (przekroczenie limitu = CAŁKOWITE
   wyłączenie zwolnienia dla danej kategorii).
   ⛔⛔ ALERT ORZECZNICZY: TSUE zakwestionował polską konstrukcję
   art. 52 ust. 1 w zakresie warunku „odbiorcy PRZEBYWAJĄCEGO na

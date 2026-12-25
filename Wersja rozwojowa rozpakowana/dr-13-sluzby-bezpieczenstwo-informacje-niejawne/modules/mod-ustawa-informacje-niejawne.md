@@ -12,7 +12,7 @@ Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źr
 ## 1. Akty i źródła do weryfikacji
 - Ustawa o ochronie informacji niejawnych
 - ustawy służbowe
-- KPA/PPSA w zakresie kontroli decyzji
+- KPA wyłącznie w zakresie przepisów wymienionych w art. 3 UOIN; PPSA — skarga do sądu administracyjnego (art. 38 UOIN)
 
 Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. Przed użyciem artykułu ustal:
 
@@ -125,7 +125,7 @@ Przewiduj:
 Priorytety:
 
 1. zabezpiecz termin i dowód doręczenia,
-2. uzyskaj akta i pełną podstawę rozstrzygnięcia,
+2. uzyskaj pełną podstawę rozstrzygnięcia; akta osobie sprawdzanej organ może udostępnić tylko po zakończonym postępowaniu zwykłym albo kontrolnym, bez danych osób trzecich (art. 72 ust. 4 UOIN); akta postępowań prowadzonych przez ABW, SKW i inne służby uprawnione do postępowań poszerzonych — wyłącznie podmiotom z art. 72 ust. 1,
 3. oddziel zarzuty formalne od materialnych,
 4. wskaż fakty decydujące, nie wszystkie fakty,
 5. buduj żądanie główne i ewentualne,
@@ -176,33 +176,45 @@ Ustawa o ochronie informacji niejawnych:
   ✅ VER: isap.sejm.gov.pl 2026-06-05
 
 Klauzule tajności:
-  ŚCIŚLE TAJNE (ST) — najwyższa; dostęp: szef ABW/SKW
+  ŚCIŚLE TAJNE (ST) — najwyższa; dostęp (każda klauzula): tylko osoba dająca rękojmię zachowania tajemnicy i tylko w zakresie niezbędnym do pracy, służby albo czynności zleconych (art. 4 ust. 1)
   TAJNE (T)
   POUFNE (P)
   ZASTRZEŻONE (Z) — najniższa
 
 Dostęp i postępowanie sprawdzające (UOIN — t.j. Dz.U. 2025 poz. 1209):
-  → „zastrzeżone”: BEZ postępowania — pisemne upoważnienie kierownika jednostki + szkolenie (art. 21 ust. 4)
+  → „zastrzeżone”: BEZ postępowania — pisemne upoważnienie kierownika jednostki (gdy osoba nie ma poświadczenia bezpieczeństwa) + szkolenie (art. 21 ust. 4)
   → „poufne”: ZWYKŁE postępowanie (art. 22 ust. 1 pkt 1) — prowadzi PEŁNOMOCNIK OCHRONY na pisemne
     polecenie kierownika jednostki (art. 23 ust. 1)
-  → „tajne”/„ściśle tajne”: POSZERZONE postępowanie (art. 22 ust. 1 pkt 2) — ABW albo SKW (art. 23 ust. 2–3)
-  → Poświadczenie ważne (art. 29 ust. 3): „poufne” 10 lat, „tajne” 7 lat, „ściśle tajne” 5 lat
+  → „tajne”/„ściśle tajne”: POSZERZONE postępowanie (art. 22 ust. 1 pkt 2) — ABW albo SKW (art. 23 ust. 2–4);
+    poszerzone także (bez względu na klauzulę) wobec pełnomocników ochrony, ich zastępców i kandydatów, kierowników
+    jednostek przetwarzających „poufne” lub wyższe oraz przy dostępie do informacji międzynarodowych (lit. b–d)
+  → AW, CBA, SOP, Policja, SW, SWW, SG i ŻW prowadzą postępowania (zwykłe i poszerzone) samodzielnie wobec własnych
+    funkcjonariuszy, żołnierzy, pracowników, kandydatów i osób wykonujących czynności zlecone (art. 23 ust. 5)
+  → Poświadczenie ważne (art. 29 ust. 3): „poufne” 10 lat, „tajne” 7 lat, „ściśle tajne” 5 lat;
+    wydane w trybie art. 23 ust. 5 — tylko przez czas pracy lub służby w organie, który je wydał (art. 29 ust. 5)
   → Cudzoziemiec: bez dostępu do „tajne”/„ściśle tajne”, z wyjątkami (art. 21 ust. 2–3)
 
 Odmowa / cofnięcie poświadczenia — tryb zaskarżenia:
-  → po ZWYKŁYM postępowaniu (decyzja pełnomocnika ochrony): odwołanie do Szefa ABW albo Szefa SKW,
-    składane za pośrednictwem pełnomocnika (art. 37 ust. 1, 3)
-  → po POSZERZONYM (ABW/SKW): odwołanie do Prezesa Rady Ministrów w 14 dni od doręczenia, bez uzasadnienia,
-    za pośrednictwem organu, który wydał decyzję (art. 35 ust. 1–2); niedopuszczalność/uchybienie — art. 36
+  → po ZWYKŁYM postępowaniu (decyzja pełnomocnika ochrony): odwołanie do Szefa ABW albo Szefa SKW w 14 dni
+    od doręczenia (art. 37 ust. 2 w zw. z art. 35 ust. 2), za pośrednictwem pełnomocnika (art. 37 ust. 1, 3); NIE dotyczy
+    postępowań w trybie art. 23 ust. 5 (AW, CBA, SOP, Policja, SW, SWW, SG, ŻW) — od nich zawsze do Prezesa RM
+  → po decyzji ABW/SKW albo podmiotu z art. 23 ust. 5: odwołanie do Prezesa Rady Ministrów w 14 dni od doręczenia, bez uzasadnienia,
+    za pośrednictwem organu, który wydał decyzję (art. 35 ust. 1–2); niedopuszczalność/uchybienie — art. 36;
+    wniesienie odwołania NIE wstrzymuje wykonania decyzji (art. 35 ust. 5)
   → Skarga do sądu administracyjnego na rozstrzygnięcie organu odwoławczego: 30 dni od doręczenia;
-    sąd rozpoznaje na posiedzeniu niejawnym (art. 38 ust. 1–2)
-  → Wznowienie po umorzeniu/uniewinnieniu w sprawie karnej (art. 39)
+    sąd rozpoznaje na posiedzeniu niejawnym (art. 38 ust. 1–2); uzasadnienie wyroku dostaje tylko organ
+    odwoławczy, skarżący — odpis wyroku bez uzasadnienia (ust. 3)
+  → Wznowienie po umorzeniu/uniewinnieniu w sprawie karnej — tylko gdy odmowę albo cofnięcie wydano WYŁĄCZNIE
+    w związku z zarzutem, oskarżeniem lub skazaniem; z urzędu albo na wniosek do organu I instancji w 30 dni od dnia,
+    w którym osoba dowiedziała się o tej okoliczności (art. 39 ust. 1–3)
   ✅ [VER: ELI DU/2025/1209 art. 21–23, 29, 35–39, RZĄD 1, 2026-11-14] (poprzednio błędnie: „zwykłe —
      poufne/zastrzeżone”, „wszczyna ABW”, „odwołanie ABW → Prezes RM” bez rozróżnienia trybów, „skarga — art. 7”)
 
 Cofnięcie poświadczenia:
-  → Skutek: utrata dostępu do stanowiska wymagającego poświadczenia
-  → Możliwe podstawy: zmiany w stanie bezpieczeństwa, postępowanie karne
+  → Skutek: utrata dostępu do informacji niejawnych; dostęp jest odcinany już po zawiadomieniu o wszczęciu
+    kontrolnego postępowania sprawdzającego (art. 33 ust. 7)
+  → Podstawa: nowe informacje wskazujące, że osoba nie daje rękojmi zachowania tajemnicy → kontrolne postępowanie
+    sprawdzające (art. 33 ust. 1); 6 miesięcy, jednorazowo przedłużane o 6; po 12 miesiącach — umorzenie (ust. 9–11)
   → Tryb zaskarżenia: jak przy odmowie
 
 web_search: "postępowanie sprawdzające poświadczenie bezpieczeństwa odmowa WSA orzecznictwo 2025"

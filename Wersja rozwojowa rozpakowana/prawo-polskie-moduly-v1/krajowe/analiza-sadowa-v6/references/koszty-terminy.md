@@ -30,6 +30,7 @@
 |----------|--------|--------|----------|----------------------|
 | ⛔ Zarzuty od nakazu w post. **NAKAZOWYM**, doręczenie na terytorium UE (w tym w Polsce) | **MIESIĄC** | ZAWITY | **art. 480² § 2 pkt 3 KPC** | Nakaz ma skutki prawomocnego wyroku (art. 480² § 4 KPC) |
 | Sprzeciw od nakazu **upominawczego**, doręczenie w kraju | **2 tygodnie** | ZAWITY | art. 480² § 2 pkt 1 KPC | jw. |
+| Sprzeciw od nakazu **upominawczego**, doręczenie poza krajem na terytorium UE | **miesiąc** | ZAWITY | art. 480² § 2 pkt 2 KPC | jw. |
 | Zaskarżenie nakazu — doręczenie poza terytorium UE | **3 miesiące** | ZAWITY | art. 480² § 2 pkt 4 KPC | jw. |
 | Skarga na czynności komornika | **7 dni** | ZAWITY | art. 767 §4 KPC | Niedopuszczalna |
 | Skarga kasacyjna (cywilna) | **2 miesiące** | ZAWITY | art. 398⁵ §1 KPC | Niedopuszczalna |
@@ -39,14 +40,14 @@
 | Czynność | Termin | Rodzaj | Podstawa |
 |----------|--------|--------|----------|
 | Zażalenie | **7 dni** | ZAWITY | art. 460 KPK |
-| Kasacja | **30 dni** od doręczenia orzeczenia | ZAWITY | art. 524 §1 KPK |
+| Kasacja | **30 dni** od doręczenia orzeczenia z uzasadnieniem; wniosek o to doręczenie w terminie zawitym **7 dni** od ogłoszenia (gdy ustawa przewiduje doręczenie orzeczenia — od doręczenia) | ZAWITY | art. 524 §1 KPK |
 | Wniosek o wznowienie | Bez terminu; z urzędu na niekorzyść oskarżonego — do roku od uprawomocnienia | — | art. 542 KPK (§ 5) |
 
 ### KPW — pozycje uzupełniające
 
 | Czynność | Termin | Rodzaj | Podstawa |
 |----------|--------|--------|----------|
-| Sprzeciw od wyroku nakazowego | **7 dni** | ZAWITY | art. 506 §1 KPK w zw. z KPW |
+| Sprzeciw od wyroku nakazowego | **7 dni** | ZAWITY | art. 506 § 1 KPK w zw. z art. 94 § 1 KPW |
 
 ### KPA / PPSA — pozycje uzupełniające
 
@@ -62,7 +63,7 @@
 | Żądanie przywrócenia / odszkodowania (rozwiązanie bez wypowiedzenia) | **21 dni** | ZAWITY | art. 264 §2 KP | ⚠ ROSZCZENIE WYGASA |
 | Odwołanie od wypowiedzenia umowy na czas określony | **21 dni** | ZAWITY | art. 264 §1 KP | |
 
-> **⚠ UWAGA:** Terminy zawite w prawie pracy są bezwzględne — sąd może je przywrócić tylko wyjątkowo (art. 265 KP), gdy strona nie ponosi winy za przekroczenie.
+> **⚠ UWAGA:** Terminy zawite w prawie pracy są bezwzględne — na wniosek pracownika złożony w 7 dni od ustania przyczyny sąd pracy przywraca termin, gdy uchybienie nastąpiło bez jego winy (art. 265 KP) — przy braku winy to obowiązek sądu, nie uznanie.
 
 > **⚠ ODPOWIEDŹ NA POZEW:** termin sądowy wyznaczany przez przewodniczącego, nie krótszy niż
 > dwa tygodnie (art. 205¹ § 1 KPC); odpowiedź złożona z uchybieniem terminu podlega ZWROTOWI
@@ -115,7 +116,7 @@ szczególny z art. 13a–13f.
 | pracodawca — apelacja, zażalenie, skarga kasacyjna, skarga o stwierdzenie niezgodności z prawem | opłata podstawowa **30 zł** | art. 35 ust. 1 zd. 1 w zw. z art. 14 ust. 3 KSCU |
 | WPS ponad 50 000 zł — **apelacja** pracownika i pracodawcy | wg art. 13, od **nadwyżki** ponad 50 000 zł | art. 35 ust. 1 zd. 2 KSCU |
 | ubezpieczenia społeczne — apelacja, zażalenie, skarga kasacyjna | opłata podstawowa 30 zł | art. 36 ust. 1 KSCU |
-| odwołanie do sądu pracy i ubezpieczeń społecznych | brak | art. 36 ust. 2 KSCU |
+| odwołanie do sądu pracy i ubezpieczeń społecznych | brak; wyjątek od 8.07.2026: odwołanie od decyzji w sprawie interpretacji indywidualnej PIP (art. 14b ust. 8 ustawy o PIP), apelacja i skarga w takiej sprawie — **200 zł** | art. 36 ust. 2 i art. 36a KSCU |
 
 ⛔ **Obalone 2026-09-12:** „5 % WPS, nie mniej niż 30 zł i nie więcej niż 1 000 zł
 (art. 13 ust. 1 KSCU)" — taka norma **nie występuje** w obowiązującym tekście.
@@ -142,7 +143,7 @@ Opłata zależy od **rodzaju i wymiaru kary**, nie od WPS, i powstaje co do zasa
 **w orzeczeniu kończącym** (art. 16). Pozbawienie wolności: 60 / 120 / 180 / 300 /
 400 / 600 / 1000 zł wg progów art. 2 ust. 1 pkt 1–7; grzywna — 10 % (20 % obok
 kary pozbawienia wolności), art. 3; warunkowe umorzenie 60–100 zł, art. 7;
-wykroczenia — 30 zł, art. 21 pkt 2 lit. a. Wnioski wykonawcze: art. 15.
+wykroczenia — areszt albo ograniczenie wolności 30 zł (art. 21 pkt 2 lit. a), grzywna wg art. 3 w zw. z art. 21. Wnioski wykonawcze: art. 15.
 ⛔ Koszty procesu karnego (wydatki, zryczałtowane równowartości) to **art. 616
 i n. KPK** — odrębny akt i odrębna tabela.
 
@@ -162,7 +163,18 @@ Wpis stały (§ 2 ust. 1): 100 zł — skargi na postanowienia, na bezczynność
 sprzeciw od decyzji, zażalenie na postanowienie WSA; 200 zł — akty i czynności
 dotyczące uprawnień lub obowiązków; 300 zł — akty prawa miejscowego, inne akty
 organów JST, akty nadzoru. § 2 ust. 2: 500–10 000 zł w sprawach koncesji
-i zezwoleń, zależnie od branży.
+i zezwoleń, zależnie od branży. § 2 ust. 3 (skargi nieobjęte wpisem stosunkowym,
+wg przedmiotu): budownictwo i zagospodarowanie przestrzenne 500 zł; zobowiązania
+podatkowe i prawo celne 500 zł; gospodarka wodna 300 zł; cudzoziemcy, paszporty
+i wizy 300 zł; nieruchomości, środowisko, rolnictwo 200 zł; ewidencja ludności,
+stan cywilny, obywatelstwo, kombatanci 100 zł; własność przemysłowa 1000 zł.
+Tryby nadzwyczajne (wznowienie, nieważność, uchylenie lub zmiana, wygaśnięcie)
+200 zł bez względu na przedmiot (ust. 5); sprawy niewymienione 200 zł (ust. 6).
+Skarga kasacyjna: połowa wpisu od skargi, nie mniej niż 100 zł (§ 3).
+⛔ Bez wpisu i innych kosztów sądowych, z mocy ustawy: skarżący w sprawach pomocy
+społecznej, bezrobotnych, chorób zawodowych i świadczeń leczniczych, stosunków
+pracy i służbowych, ubezpieczeń społecznych, obrony Ojczyzny, ochrony
+cudzoziemców, dodatków mieszkaniowych (art. 239 § 1 pkt 1 PPSA).
 
 ⛔ **Obalone 2026-09-12:** tabela „do 10 000 → 200 zł; 10–50 tys. → 500 zł;
 50–100 tys. → 1 000 zł; powyżej 100 tys. → 2 000 zł" **nie odpowiada żadnej
@@ -197,7 +209,8 @@ zaskarżonego aktu**, nie od wartości.
 2 000 000 zł — 15 000 zł" i **gubiła próg 5 000 000 zł oraz stawkę 25 000 zł**.
 
 ⚠️ **§ 3:** postępowanie upominawcze, EPU, nakazowe i europejskie nakazowe mają
-**własną, niższą tabelę** — nie stosować § 2.
+**własną, niższą tabelę** — nie stosować § 2, chyba że skutecznie wniesiono
+sprzeciw lub zarzuty: wtedy opłatę ustala się na zasadach ogólnych (§ 3 ust. 2).
 
 ### Mnożniki instancyjne — § 10
 
@@ -214,7 +227,7 @@ zaskarżonego aktu**, nie od wartości.
 | Sprawa | Stawka |
 |---|---|
 | nawiązanie umowy o pracę, uznanie wypowiedzenia za bezskuteczne, **przywrócenie do pracy**, ustalenie sposobu ustania stosunku pracy | **360 zł** (§ 9 ust. 1 pkt 1) |
-| wynagrodzenie za pracę lub odszkodowanie inne niż z pkt 4 | **75 %** stawki z § 2 od wartości (§ 9 ust. 1 pkt 2) |
+| wynagrodzenie za pracę lub odszkodowanie inne niż z pkt 4 | **75 %** stawki z § 2 od wartości (§ 9 ust. 1 pkt 2); ⛔ odszkodowanie za niezgodne z prawem rozwiązanie umowy (art. 56 i 58 KP) — jak za przywrócenie do pracy, **360 zł** (uchwała 7 sędziów SN z 24.02.2011, I PZP 6/10, zasada prawna, wydana do rozporządzenia z 2002 r.) |
 | inne roszczenia niemajątkowe | 240 zł (§ 9 ust. 1 pkt 3) |
 | ustalenie wypadku przy pracy bez odszkodowania i renty | 480 zł (§ 9 ust. 1 pkt 4) |
 | świadczenie odszkodowawcze z wypadku przy pracy / choroby zawodowej | **50 %** stawki z § 2 (§ 9 ust. 1 pkt 5) |
@@ -240,7 +253,7 @@ i 240 zł to **podłogi kwotowe** z § 10, nie stawki.
 
 ⛔ **Obalone 2026-09-12:** „sprawy karne — I instancja 840 zł, apelacja 420 zł".
 Apelacja karna to **840 zł** (SO) albo **1 200 zł** (SA); liczba 420 zł nie ma
-podstawy. Procenty instancyjne z § 10 ust. 1 **nie mają zastosowania** do spraw
+podstawy jako stawka za apelację. Procenty instancyjne z § 10 ust. 1 **nie mają zastosowania** do spraw
 z § 11.
 
 ⚠️ **§ 17:** rozprawa dłużej niż jeden dzień → **+20 % za każdy następny dzień**;
@@ -257,7 +270,8 @@ obrona kilku osób w tym samym postępowaniu → opłata **od każdej z nich**.
 | brak zwrotu od pozwanego, który nie dał powodu do wytoczenia sprawy i uznał żądanie przy pierwszej czynności | art. 101 KPC |
 | **zasada słuszności** — sąd może nie obciążyć przegrywającego kosztami w ogóle albo w części | **art. 102 KPC** |
 | koszty wywołane niesumiennym lub oczywiście niewłaściwym postępowaniem | art. 103 KPC |
-| postępowanie nieprocesowe — każdy uczestnik ponosi koszty swojego udziału | art. 520 KPC |
+| ⛔ **wygaśnięcie roszczenia o koszty** — spis kosztów albo wniosek o koszty według norm przepisanych najpóźniej przed zamknięciem rozprawy; bez wniosku, z urzędu, tylko dla strony działającej bez adwokata, radcy prawnego lub rzecznika patentowego | **art. 109 § 1 KPC** |
+| postępowanie nieprocesowe — co do zasady każdy uczestnik ponosi koszty swojego udziału (§ 1); przy różnym stopniu zainteresowania wynikiem albo sprzecznych interesach sąd może koszty rozdzielić stosunkowo lub włożyć na jednego uczestnika w całości (§ 2), a przy sprzecznych interesach i oddaleniu lub odrzuceniu wniosków albo niesumiennym lub oczywiście niewłaściwym postępowaniu — zasądzić ich zwrot (§ 3) | art. 520 KPC |
 
 ⛔ **Art. 102 KPC ≠ art. 102 KSCU.** Pierwszy to zasada słuszności przy zwrocie
 kosztów, drugi — zwolnienie od kosztów sądowych na wniosek osoby fizycznej.
@@ -289,6 +303,7 @@ Koszty przeciwnika:   zastępstwo procesowe przeciwnika (stawka min.)
 1. Strona nie ponosi winy za uchybienie
 2. Wniosek złożony w terminie 7 dni od ustania przeszkody (KPC) / 7 dni (KPK)
 3. Jednoczesne dokonanie czynności procesowej, której termin uchybiono
+4. KPC: po roku od uchybionego terminu — tylko w wypadkach wyjątkowych (art. 169 § 4)
 
 ### Kiedy sąd może przywrócić
 - Choroba uniemożliwiająca działanie
@@ -301,4 +316,4 @@ Koszty przeciwnika:   zastępstwo procesowe przeciwnika (stawka min.)
 - Przekroczenie z powodu nieznajomości prawa
 - Celowe opóźnienie działania
 
-> Przywrócenie terminu w sprawach pracowniczych (art. 265 KP): sąd może przywrócić termin na wniosek złożony w terminie 7 dni od ustania przyczyny uchybienia, jeżeli strona nie ponosi winy.
+> Przywrócenie terminu w sprawach pracowniczych (art. 265 KP): sąd przywraca termin na wniosek pracownika złożony w terminie 7 dni od ustania przyczyny uchybienia, jeżeli uchybienie nastąpiło bez jego winy; we wniosku trzeba uprawdopodobnić okoliczności.

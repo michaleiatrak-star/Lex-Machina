@@ -31,7 +31,7 @@
 
 | Zakres | Treść | Sekcja |
 |---|---|---|
-| 23–34b | przepisy ogólne: organy, kwalifikacje i przeszkody, OC, mediacja, finansowanie, czas funkcji, zmiana, wygaśnięcie, upomnienie, grzywna, odwołanie, sprawozdania, doręczenia zagraniczne, czynności na rachunek dłużnika | A |
+| 23–34b | przepisy ogólne: organy, kwalifikacje i przeszkody, OC, mediacja, finansowanie, czas funkcji, zmiana, wygaśnięcie, upomnienie, grzywna, odwołanie, sprawozdania, pisma i doręczenia poza systemem (wierzyciele z art. 196b), czynności na rachunek dłużnika | A |
 | 35–37 | nadzorca układu (PZU) | B |
 | 38–41 | nadzorca sądowy: powołanie, zgody, zadania, odpowiedzialność za informacje | C |
 | 42–50 | wynagrodzenie nadzorcy sądowego | D |
@@ -44,7 +44,7 @@
 ## A. Przepisy ogólne (art. 23–34b)
 
 - **Art. 23:** postępowanie toczy się z udziałem **nadzorcy** (nadzorca układu albo nadzorca sądowy) albo **zarządcy**.
-- **Art. 24:** organem może być osoba fizyczna z **pełną zdolnością**, **licencją doradcy restrukturyzacyjnego** i **kontem doradcy w systemie teleinformatycznym**, albo **spółka handlowa**, której wspólnicy odpowiadający bez ograniczenia lub członkowie zarządu reprezentujący mają licencję i która ma konto (ust. 1); spółka zakłada konto (ust. 1a). **Przeszkody** (ust. 2): wierzyciel lub dłużnik dłużnika (pkt 1); małżonek, wstępny, zstępny, rodzeństwo, powinowaci dłużnika lub wierzyciela (pkt 2); przysposobienie, konkubinat ze wspólnym gospodarstwem (pkt 3); zatrudnienie lub świadczenie pracy/usług na rzecz dłużnika — poza doradztwem restrukturyzacyjnym (pkt 4); członek organu, prokurent, pełnomocnik dłużnika, a także wspólnik/akcjonariusz z **> 5%** kapitału dłużnika lub wierzyciela (w PSA — > 5% akcji) obecnie lub w **2 latach** przed wnioskiem (pkt 5); to samo wobec **spółki powiązanej** (pkt 6). **Były nadzorca nie może zostać zarządcą** u tego samego dłużnika (ust. 3); przeszkody rodzinne trwają mimo ustania małżeństwa/przysposobienia (ust. 4); **oświadczenie o braku przeszkód** najpóźniej z pierwszą czynnością (ust. 5); przy wymogu tytułu kwalifikowanego doradcy — także spółka, której wspólnicy/członkowie zarządu go mają (ust. 6).
+- **Art. 24:** organem może być osoba fizyczna z **pełną zdolnością**, **licencją doradcy restrukturyzacyjnego** i **kontem doradcy w systemie teleinformatycznym**, albo **spółka handlowa**, której wspólnicy odpowiadający bez ograniczenia lub członkowie zarządu reprezentujący mają licencję i która ma konto (ust. 1); spółka zakłada konto (ust. 1a). **Przeszkody** (ust. 2): wierzyciel lub dłużnik dłużnika (pkt 1); małżonek, wstępny, zstępny, rodzeństwo, powinowaci dłużnika lub wierzyciela (pkt 2); przysposobienie, konkubinat ze wspólnym gospodarstwem (pkt 3); obecne lub dawne (bez limitu czasu) zatrudnienie lub świadczenie pracy/usług na rzecz dłużnika — poza doradztwem restrukturyzacyjnym (pkt 4); obecny lub były (bez limitu czasu) członek organu, prokurent, pełnomocnik dłużnika, a także wspólnik/akcjonariusz z **> 5%** kapitału dłużnika lub wierzyciela (w PSA — > 5% akcji) obecnie lub w **2 latach** przed wnioskiem (pkt 5); to samo wobec **spółki powiązanej** (pkt 6). **Były nadzorca nie może zostać zarządcą** u tego samego dłużnika (ust. 3); przeszkody rodzinne trwają mimo ustania małżeństwa/przysposobienia (ust. 4); **oświadczenie o braku przeszkód** najpóźniej z pierwszą czynnością (ust. 5); przy wymogu tytułu kwalifikowanego doradcy — także spółka, której wspólnicy/członkowie zarządu go mają (ust. 6).
 - **Art. 25:** odpowiedzialność za szkodę (ust. 1); dowód **ubezpieczenia OC** najpóźniej z pierwszą czynnością — koszt nie jest kosztem postępowania (ust. 2).
 - **Art. 25a:** pomoc w **negocjacjach** dłużnika z wierzycielami (ust. 1); za zgodą dłużnika — **mediator**; umowę zawiera nadzorca/zarządca (ust. 2).
 - **Art. 26:** nadzorca informuje o źródłach **finansowania**, w tym pomocy publicznej, i współpracuje w ich pozyskaniu (ust. 1); zarządca podejmuje działania o dodatkowe finansowanie (ust. 2).
@@ -58,7 +58,7 @@
 - **Art. 32:** zarządca — **sprawozdanie rachunkowe co miesiąc** (wpływy i wydatki ze źródłami, środki, narastająco od otwarcia, przychody i koszty) (ust. 1); inne terminy/wymogi (ust. 2); **zarzuty** dłużnika i wierzycieli do **wydatków** w **30 dni** od złożenia; wadliwe lub spóźnione — bez rozpoznania, bez art. 130 § 1 KPC (ust. 3); sędzia-komisarz w **2 miesiące** może **odmówić uznania wydatku** i nakazać **zwrot do masy** (ust. 3a); zażalenie, także zarządcy (ust. 4); prawomocne postanowienie o zwrocie — **tytuł egzekucyjny** przeciw zarządcy (ust. 5).
 - **Art. 33:** zarządca składa **sprawozdanie końcowe** (stopień realizacji planu, wydanie majątku i dokumentów) (ust. 1); zatwierdza **sąd**; odmowa przy czynnościach bezprawnych, krzywdzących lub niewykonaniu obowiązków (ust. 2); zażalenie (ust. 3); odmowa — odpis do MS (ust. 4).
 - **Art. 34:** do sprawozdań z art. 32–33 **nie stosuje się ustawy o rachunkowości** (ust. 1; ust. 2–3 uchylone).
-- **Art. 34a:** do pism wierzycieli zagranicznych z art. 196b ust. 1 i dokumentów z art. 196c — art. 165 § 1–3 KPC (ust. 1); doręczenia do nich — art. 131–139 i 140–142 KPC (ust. 2); pouczenie o art. 196a–196c i zażaleniu co do **jurysdykcji** (ust. 3).
+- **Art. 34a:** do pism wierzycieli z art. 196b ust. 1 (pracownicy, alimenty, renty) kierowanych do nadzorcy sądowego i zarządcy oraz pism i dokumentów z art. 196c — art. 165 § 1–3 KPC (ust. 1); doręczenia do nich — art. 131–139 i 140–142 KPC (ust. 2); pouczenie o art. 196a–196c i zażaleniu co do **jurysdykcji** (ust. 3).
 - **Art. 34b:** przy zleceniu **planu** (art. 10 ust. 4), **wyceny** (art. 10a ust. 3), umowie z **mediatorem** (25a ust. 2) i **opinii** (art. 164 ust. 3a) nadzorca działa **w imieniu własnym na rachunek dłużnika** (ust. 1) i **nie odpowiada** za te zobowiązania (ust. 2).
 
 ## B. Nadzorca układu (art. 35–37)
@@ -80,7 +80,7 @@
   - **liczba wierzycieli-uczestników:** do 10 — 1; 11–50 — 3; 51–100 — 6; 101–500 — 8; 501–1000 — 10; > 1000 — 12 podstaw;
   - **suma wierzytelności:** do 100 tys. zł — 1; do 500 tys. — 3; do 1 mln — 6; do 10 mln — 8; do 500 mln — 10; > 500 mln — 12;
   - **część uznaniowa** (rodzaj postępowania, zakres czynności, nakład) — do **10**;
-  - **przedłużenie > 12 miesięcy** z przyczyn niezależnych — do **10** (ust. 2);
+  - **postępowanie układowe trwające > 12 miesięcy** z przyczyn niezależnych — do **10** (ust. 2 pkt 4 mówi o „postępowaniu układowym”, nie o każdym postępowaniu);
   - podstawa = przeciętne wynagrodzenie, **III kw. roku poprzedniego** (ust. 3).
 - **Art. 43:** w **PU** — **zaliczki kwartalne 10%** wynagrodzenia z części 1–2, po pełnym kwartale, nie przed złożeniem spisu (ust. 1); na podstawie rachunku (ust. 2); spory i dalsze zaliczki po **5 kwartałach** — sędzia-komisarz (ust. 3).
 - **Art. 43a:** w **PPU** dłużnik wpłaca zaliczkę: **30%** (części 1–2) w **7 dni** od doręczenia postanowienia o otwarciu i **10%** w **2 miesiące** od otwarcia — **pod rygorem umorzenia** (ust. 1); wyliczenie z wykazu wierzycieli (227 ust. 1 pkt 6), a po złożeniu spisu — ze spisu (ust. 2); niedopłata — wezwanie do uzupełnienia w **14 dni** pod rygorem umorzenia (ust. 3); nie stosuje się, gdy nadzorca oświadczy, że dłużnik będzie płacił **zaliczki miesięczne** z rachunków (ust. 4); przy braku zapłaty nadzorca może cofnąć oświadczenie (ust. 5).
@@ -166,7 +166,7 @@
 - PPU/PU: tymczasowy nadzorca (art. 268), zarządca w PPU (art. 239) → `mod-PrRestr-ppu-pu`
 - PZU, nadzorca układu → `mod-PrRestr-pzu`; sanacja → `mod-PrRestr-sanacja`
 - Plan i wycena (art. 10, 10a), opinia (art. 164 ust. 3a) → `mod-PrRestr-wejscie-plan-test`, `mod-PrRestr-dzial-VI-uklad`
-- Wierzyciele zagraniczni (art. 196a–196c) → `mod-PrRestr-procedura-zakonczenie`
+- Pisma przez system i wyjątki: pracownicy, alimenty, renty, informacje niejawne, oferty (art. 196a–196c) → `mod-PrRestr-procedura-zakonczenie`
 - Licencja doradcy restrukturyzacyjnego → `mod-ustawa-doradca-restrukturyzacyjny-zawod`
 - Wynagrodzenie syndyka (inne zasady) → `mod-PrUpad-syndyk-likwidacja`
 

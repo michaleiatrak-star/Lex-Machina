@@ -28,6 +28,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 | Przepis UNZA | Kwalifikator |
 |---|---|
 | art. 3 | materiały archiwalne przechowuje się wieczyście |
+| art. 13 | art. 5 i 6 dotyczą organów i jednostek państwowych i samorządowych; partie, spółdzielnie, organizacje społeczne, inne jednostki niepaństwowe i kościoły regulują te sprawy we własnym zakresie |
 | art. 5 ust. 1 pkt 1 | przekazanie do archiwum państwowego po **25 latach** od wytworzenia |
 | art. 5 ust. 1 pkt 2 | brakowanie dokumentacji niearchiwalnej: upływ okresu z wykazu akt, utrata znaczenia (w tym wartości dowodowej), zgoda dyrektora archiwum, chyba że nie jest wymagana |
 | art. 6 | obowiązek ewidencji, przechowywania i ochrony dokumentacji; instrukcja kancelaryjna i jednolity rzeczowy wykaz akt |
@@ -36,6 +37,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 | art. 16b ust. 2 | okresy karencji: urodzenia 100 lat; małżeństwa i zgony 80; dokumentacja medyczna 100 od ostatniego wpisu; akty notarialne i księgi wieczyste 70; akta sądowe i dochodzeniowe 70 od uprawomocnienia lub zakończenia; ewidencja ludności 30; dokumentacja osobowa i płacowa 50 od ustania stosunku pracy; wyjątki — ust. 3 |
 | art. 16d ust. 2–2a | zgłoszenie pisemne (papierowe lub elektroniczne) i jego dane |
 | art. 51a, 51p, 51u | przechowawcy akt osobowych i płacowych (działalność regulowana); los akt przy likwidacji lub upadłości przechowawcy i pracodawcy |
+| art. 94 pkt 9b KP (nie UNZA) | pracodawca przechowuje dokumentację pracowniczą przez zatrudnienie i **10 lat** od końca roku, w którym stosunek pracy ustał, chyba że odrębne przepisy przewidują dłuższy okres; to nie to samo co karencja dostępu z art. 16b |
 | art. 52–54 | przepisy karne: uszkodzenie lub zniszczenie materiałów archiwalnych, nielegalny wywóz, zbycie na wywóz |
 
 | Przepis UDIP | Kwalifikator |

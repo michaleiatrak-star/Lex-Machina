@@ -43,7 +43,7 @@ Fresh gate: przed użyciem konkretnego przepisu sprawdź w ELI późniejsze akty
 
 Art. 1 określa trzy osie ustawy: zakres działania i funkcjonowania wojewody, tryb jego powoływania/odwoływania oraz organizację administracji zespolonej i niezespolonej.
 
-Art. 2 wymaga ustalenia, kto w konkretnej sprawie wykonuje zadanie administracji rządowej w województwie. Nie utożsamiaj automatycznie każdego zadania administracji rządowej z kompetencją wojewody; kompetencja może należeć także do organu administracji zespolonej, niezespolonej, JST/starosty albo innego podmiotu na podstawie przepisu szczególnego.
+Art. 2 wymaga ustalenia, kto w konkretnej sprawie wykonuje zadanie administracji rządowej w województwie. Nie utożsamiaj automatycznie każdego zadania administracji rządowej z kompetencją wojewody; kompetencja może należeć także do organu administracji zespolonej, niezespolonej, JST/starosty albo innego podmiotu na podstawie przepisu szczególnego. Gdy żaden przepis nie wskazuje innego organu, właściwy jest wojewoda (domniemanie — art. 3 ust. 1 pkt 5).
 
 ## 4. Wojewoda a samorząd województwa
 
@@ -53,7 +53,7 @@ Dla kompetencji samorządu użyj `mod-ustawa-samorzad-wojewodztwa.md`; dla wojew
 
 ## 5. Kontrola
 
-Rozdział 3 stanowi podstawę kontroli prowadzonej przez wojewodę. Nie zastępuje ustawy o kontroli w administracji rządowej ani szczególnych ustaw inspekcyjnych. Przy kontroli uruchom równolegle `mod-kontrola-administracji-inspekcje.md` i lex specialis właściwego organu.
+Rozdział 3 (art. 28; art. 29–50 uchylone) stanowi podstawę kontroli prowadzonej przez wojewodę. Zadania zlecone JST kontroluje się pod względem legalności, gospodarności i rzetelności — bez celowości (art. 28 ust. 3 pkt 2). Nie zastępuje ustawy o kontroli w administracji rządowej ani szczególnych ustaw inspekcyjnych. Przy kontroli uruchom równolegle `mod-kontrola-administracji-inspekcje.md` i lex specialis właściwego organu.
 
 ## 6. Administracja zespolona i niezespolona
 
@@ -67,7 +67,7 @@ Rozdział 6 jest odrębną bramką dla aktów prawa miejscowego wojewody i organ
 3. granice delegacji;
 4. tryb ogłoszenia;
 5. wejście w życie;
-6. dostępne środki kontroli sądowej.
+6. dostępne środki kontroli: skarga do sądu administracyjnego (art. 63) i uchylenie przez Prezesa Rady Ministrów w trybie nadzoru (art. 61).
 
 Nie mieszaj tej podstawy z kompetencjami prawotwórczymi organów JST.
 

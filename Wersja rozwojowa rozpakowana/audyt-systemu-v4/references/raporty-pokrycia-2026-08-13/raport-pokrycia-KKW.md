@@ -44,7 +44,7 @@ Poza generycznym modułem, cały system operuje na trzech pojedynczych artykuła
 | **Art. 161 KKW** | Krąg podmiotów uprawnionych do złożenia wniosku o warunkowe przedterminowe zwolnienie (skazany, obrońca, dyrektor ZK, prokurator, kurator) oraz właściwość miejscowa sądu | tenże moduł — jedno zdanie w kontekście procedury zwolnienia warunkowego z KK |
 | **Art. 182a KKW** | Blokada alkoholowa — wniosek możliwy po odbyciu połowy okresu orzeczonego zakazu prowadzenia pojazdów | `mod-KK-KPK-framework-szczegolowy.md` oraz `mod-PRD-nowe-przestepstwa-drogowe-BRD.md` — wzmiankowany przy okazji przestępstw drogowych, nie jako element systematycznego opracowania KKW |
 
-To potwierdza wcześniejszy wniosek z pamięci: w kancelarii istniała już świadomość znaczenia **art. 161 § 4 KKW** przy analizie sprawy o warunkowe przedterminowe zwolnienie (Marek Petelski) — konkretnie ryzyka 6-miesięcznego okresu przed ponownym złożeniem wniosku po odmowie. Ten praktycznie istotny szczegół (§ 4, nie tylko sam art. 161) nie jest jednak odzwierciedlony w żadnym z modułów DR-03 jako trwała treść — funkcjonuje wyłącznie jako wiedza wypracowana ad hoc w konkretnej sprawie, niewpisana z powrotem do żadnego modułu.
+To potwierdza wcześniejszy wniosek z pamięci: w kancelarii istniała już świadomość znaczenia **art. 161 § 4 KKW** przy analizie sprawy o warunkowe przedterminowe zwolnienie (sprawa klienta) — konkretnie ryzyka 6-miesięcznego okresu przed ponownym złożeniem wniosku po odmowie. Ten praktycznie istotny szczegół (§ 4, nie tylko sam art. 161) nie jest jednak odzwierciedlony w żadnym z modułów DR-03 jako trwała treść — funkcjonuje wyłącznie jako wiedza wypracowana ad hoc w konkretnej sprawie, niewpisana z powrotem do żadnego modułu.
 
 ---
 
@@ -102,7 +102,7 @@ KKW jest przypadkiem skrajniejszym niż wszystko dotąd zbadane. PPSA nie miało
 ## 5. Rekomendowana kolejność uzupełniania
 
 1. **Przepisanie modułu od podstaw z rzeczywistą treścią KKW** — obecny plik nie nadaje się do rozbudowy punktowej, bo nie ma w nim żadnego punktu zaczepienia merytorycznego; wymaga budowy od zera
-2. **Oddz. 11 — warunkowe przedterminowe zwolnienie (art. 159–163), pełna treść z § 4 art. 161** — najwyższy priorytet praktyczny; kancelaria ma już udokumentowane doświadczenie z tą instytucją (sprawa Marka Petelskiego) i ryzyko 6-miesięcznego okresu przed ponownym wnioskiem powinno trafić do trwałej wiedzy modułu
+2. **Oddz. 11 — warunkowe przedterminowe zwolnienie (art. 159–163), pełna treść z § 4 art. 161** — najwyższy priorytet praktyczny; kancelaria ma już udokumentowane doświadczenie z tą instytucją (sprawa klienta) i ryzyko 6-miesięcznego okresu przed ponownym wnioskiem powinno trafić do trwałej wiedzy modułu
 3. **Oddz. 10 — odroczenie i przerwa wykonania kary pozbawienia wolności (art. 150–158a)** — częsty temat praktyczny, wymaga rozróżnienia dwóch instytucji
 4. **Rozdz. VIIa — system dozoru elektronicznego (art. 43a–43zf)** — rosnące znaczenie praktyczne jako alternatywa dla pozbawienia wolności
 5. **Oddz. 9 — kary dyscyplinarne wobec skazanych (art. 142–149)** — temat zadeklarowany w zakresie modułu, ale bez treści

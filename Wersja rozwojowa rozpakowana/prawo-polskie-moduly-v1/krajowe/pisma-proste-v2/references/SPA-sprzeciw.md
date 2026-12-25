@@ -2,7 +2,7 @@
 
 *Ładuj gdy: użytkownik chce wnieść sprzeciw od nakazu zapłaty (tryb upominawczy
 lub EPU). Termin: **2 tygodnie** od doręczenia nakazu przy doręczeniu w kraju,
-**miesiąc** przy doręczeniu poza krajem na terytorium UE — art. 480² § 2 pkt 1–2 KPC.
+**miesiąc** przy doręczeniu poza krajem na terytorium UE, **3 miesiące** poza UE — art. 480² § 2 pkt 1, 2 i 4 KPC.
 ⛔ art. 503 KPC jest UCHYLONY (odczyt treści `Dz.U. 2026 poz. 468`, 2026-09-12d).*
 
 ---
@@ -30,7 +30,7 @@ lub EPU). Termin: **2 tygodnie** od doręczenia nakazu przy doręczeniu w kraju,
 □ Adres pozwanego + PESEL lub NIP
 □ Nazwa sądu i wydział
 □ Sygnatura nakazu zapłaty
-□ Data doręczenia nakazu (wyznacza termin 14-dniowy)
+□ Data doręczenia nakazu (wyznacza termin: 2 tygodnie w kraju, miesiąc w UE poza krajem, 3 miesiące poza UE)
 □ Kwota z nakazu (należność + odsetki + koszty)
 □ Powód wniesienia sprzeciwu (podstawa merytoryczna lub formalna)
 □ Dane powoda (nazwa/imię i nazwisko, adres)
@@ -61,9 +61,11 @@ doręczonego pozwanemu w dniu [data doręczenia].
 
                         WNOSZĘ O:
 
-1. Uchylenie nakazu zapłaty w całości.
-2. Oddalenie powództwa w całości [ewentualnie: w części — wskazać jakiej].
-3. Zasądzenie od powoda na rzecz pozwanego kosztów postępowania
+1. Zaskarżam nakaz zapłaty w całości [ewentualnie: w części — wskazać jakiej].
+2. Oddalenie powództwa w całości [ewentualnie: w zaskarżonej części]
+   [w EPU pominąć — sąd umarza postępowanie, art. 505³⁶ KPC].
+3. [w EPU pominąć — przy umorzeniu każda strona ponosi swoje koszty,
+   art. 505³⁷ § 1 KPC] Zasądzenie od powoda na rzecz pozwanego kosztów postępowania
    według norm przepisanych.
 
                        UZASADNIENIE
@@ -83,7 +85,7 @@ W świetle powyższego wnoszę jak na wstępie.
 
 Załączniki:
 1. Odpis sprzeciwu dla powoda.
-2. [inne dokumenty — np. dowód zapłaty, umowa, potwierdzenie odbioru]
+2. [inne dokumenty — np. dowód zapłaty, umowa, potwierdzenie odbioru; w EPU bez dowodów, art. 505³⁵ KPC]
 
                         [Miejscowość], dnia [data]
                         ___________________________
@@ -100,11 +102,17 @@ Załączniki:
   w 3 miesiące od postanowienia o umorzeniu wnieść nowy pozew ze skutkiem od daty
   pozwu w EPU (art. 505³⁷ § 2 KPC). Do sprzeciwu w EPU nie dołącza się dowodów.
 - **Doręczenie zastępcze** (art. 139 § 1 KPC): termin biegnie od bezskutecznego upływu
-  7 dni na odbiór po **powtórnym** zawiadomieniu, nie od dnia drugiego awiza.
+  7 dni na odbiór po **powtórnym** zawiadomieniu, nie od dnia drugiego awiza. Wyjątki: osobie
+  fizycznej, której w sprawie nic wcześniej nie doręczono, nakaz doręcza komornik (art. 139¹ § 1 KPC;
+  nie stosuje się, gdy adres nie budzi wątpliwości — § 1¹); w EPU skutek doręczenia powstaje tylko
+  przy adresie zgodnym z rejestrem PESEL (art. 505³⁴ § 1 KPC) — sprawdź, czy termin w ogóle biegnie.
 - W sprzeciwie trzeba wskazać, czy nakaz zaskarża się w całości czy w części, i zgłosić
   zarzuty, które pod rygorem utraty należy podnieść przed wdaniem się w spór
   (art. 480³ § 2 KPC).
-- Jeśli pozwany chce podnieść zarzut potrącenia → wskaż kwotę i podstawę już w sprzeciwie.
+- Jeśli pozwany chce podnieść zarzut potrącenia → wskaż kwotę i podstawę już w sprzeciwie (najpóźniej
+  przy wdaniu się w spór albo 2 tygodnie od wymagalności wierzytelności — art. 203¹ § 2 KPC). Dopuszczalna
+  jest wierzytelność z tego samego stosunku prawnego albo niesporna, stwierdzona orzeczeniem lub ugodą
+  bądź uprawdopodobniona uznaniem przez powoda (§ 1).
 
 ---
 

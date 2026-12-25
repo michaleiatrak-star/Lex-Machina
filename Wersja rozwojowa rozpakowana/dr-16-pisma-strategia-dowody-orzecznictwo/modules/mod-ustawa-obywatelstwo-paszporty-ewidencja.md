@@ -30,7 +30,7 @@ Podstawą jest ISAP. Brzmienie przepisu, Dz.U., status aktu, tekst jednolity, no
 Nabycie/potwierdzenie/utrata obywatelstwa, paszport, dowód osobisty, PESEL, meldunek, akty urodzenia/małżeństwa/zgonu, transkrypcja aktów zagranicznych, sprostowanie/uzupełnienie aktów, odmowy organów.
 
 ## Organy i ścieżki instancyjne
-Wojewoda, minister właściwy, konsul, kierownik USC, organ gminy, WSA/NSA, sądy powszechne przy niektórych sprawach stanu cywilnego.
+Prezydent RP (nadanie obywatelstwa, zgoda na zrzeczenie), wojewoda, minister właściwy, konsul, kierownik USC, organ gminy, WSA/NSA, sądy powszechne przy niektórych sprawach stanu cywilnego.
 
 ## Intake — pytania obowiązkowe
 
@@ -44,7 +44,7 @@ Wojewoda, minister właściwy, konsul, kierownik USC, organ gminy, WSA/NSA, sąd
 8. Jaki jest cel klienta: uchylenie aktu, odszkodowanie, zabezpieczenie, dostęp do informacji, wstrzymanie wykonania, odpowiedzialność osoby, dowód do innej sprawy?
 
 ## Procedura
-Ustal, czy sprawa dotyczy statusu osoby, dokumentu, rejestru czy aktu stanu cywilnego. Statusowe sprawy wymagają pełnych dokumentów źródłowych i tłumaczeń. Przy odmowie stosuj KPA/PPSA, ale sprawdź tryby szczególne.
+Ustal, czy sprawa dotyczy statusu osoby, dokumentu, rejestru czy aktu stanu cywilnego. Statusowe sprawy wymagają pełnych dokumentów źródłowych i tłumaczeń. Przy odmowie stosuj KPA/PPSA, ale sprawdź tryby szczególne. Wyjątek: w sprawach nadania obywatelstwa i zgody na jego zrzeczenie KPA (poza doręczeniami) i PPSA nie stosuje się (art. 10 ust. 1 UOP), więc nie ma odwołania ani skargi do WSA. Od decyzji wojewody w sprawach obywatelstwa odwołanie rozpoznaje minister właściwy do spraw wewnętrznych (art. 10 ust. 4 UOP).
 
 ## Dowody
 Dowody: akty stanu cywilnego, dokumenty zagraniczne, apostille/legalizacja, tłumaczenia przysięgłe, decyzje, potwierdzenia obywatelstwa, dokumenty rodziców, historia meldunkowa, potwierdzenia PESEL.

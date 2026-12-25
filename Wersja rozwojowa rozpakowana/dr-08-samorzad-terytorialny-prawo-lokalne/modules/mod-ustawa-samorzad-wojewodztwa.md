@@ -10,7 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** USW (ustawa o samorządzie województwa) — t.j. Dz.U. 2026 poz. 720.
 **Akt:** UWoj (ustawa o wojewodzie i administracji rządowej w województwie) — t.j. Dz.U. 2025 poz. 428.
-**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66).
+**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66; 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Akt:** UDJST (ustawa o dochodach jednostek samorządu terytorialnego z 1.10.2024) — t.j. Dz.U. 2026 poz. 1252 (przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 22 ust. 1a (dodany), art. 22 ust. 1b (dodany)).
 **Akt:** UOAN (ustawa o ogłaszaniu aktów normatywnych) — t.j. Dz.U. 2019 poz. 1461 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 13).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.
@@ -65,7 +65,7 @@ Rozdziały 4–5 mają charakter ustrojowy. Konkretne rozporządzenie mieniem, z
 
 ## 7. Współpraca zagraniczna
 
-Rozdział 6 dotyczy współpracy zagranicznej województwa. Przed zawarciem porozumienia lub przystąpieniem do organizacji sprawdź ustawową kompetencję, wymagane uchwały oraz ewentualne obowiązki wobec organów państwa i prawa UE/międzynarodowego.
+Rozdział 6 dotyczy współpracy zagranicznej województwa. Przed zawarciem porozumienia lub przystąpieniem do organizacji sprawdź ustawową kompetencję oraz uzyskaj wymaganą zgodę ministra właściwego do spraw zagranicznych (art. 77 ust. 1) i uchwałę sejmiku podjętą bezwzględną większością ustawowego składu (art. 77 ust. 2); marszałek przesyła uchwałę i umowę temu ministrowi oraz ministrowi właściwemu do spraw administracji publicznej (ust. 3). Sprawdź też prawo UE/międzynarodowe.
 
 ## 8. Nadzór i prawo miejscowe
 

@@ -52,7 +52,9 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
     szczególności (art. 7 ust. 1): pkt 1 — zmniejszenia wartości użytkowej
     lub handlowej składników aktywów, także odpisy amortyzacyjne i
     umorzeniowe; pkt 3 — WYŁĄCZNIE NIEWĄTPLIWE pozostałe przychody
-    operacyjne i zyski nadzwyczajne; pkt 4 — WSZYSTKIE poniesione pozostałe
+    operacyjne i zyski nadzwyczajne (zyski i straty nadzwyczajne
+    wyodrębniają tylko banki, zakłady ubezpieczeń i reasekuracji oraz
+    SKOK — art. 3 ust. 1 pkt 33); pkt 4 — WSZYSTKIE poniesione pozostałe
     koszty operacyjne i straty nadzwyczajne; pkt 5 — REZERWY na znane
     ryzyko, grożące straty i skutki innych zdarzeń (pkt 2 uchylony)
   → Zdarzenia ujawnione MIĘDZY dniem bilansowym a zamknięciem ksiąg też się
@@ -123,7 +125,9 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
   działalności — ⭐ JEŚLI ISTNIEJE zagrożenie DLA kontynuacji
   działania — WYCENA musi BYĆ dokonana W SPOSÓB ODMIENNY
   (ostrożniejszy) niż PRZY normalnym założeniu KONTYNUACJI
-  (po cenach sprzedaży netto możliwych do uzyskania, nie wyższych od cen
+  (otwarcie restrukturyzacji lub zmiana formy prawnej same nie wyłączają
+  kontynuacji — art. 29 ust. 3;
+  po cenach sprzedaży netto możliwych do uzyskania, nie wyższych od cen
   nabycia lub kosztów wytworzenia, pomniejszonych o umorzenia i odpisy, oraz
   z rezerwą na dodatkowe koszty i straty — art. 29 ust. 1) — ⭐⭐ SPRAWDZENIE, CZY
   jednostka JEST W stanie KONTYNUOWAĆ działalność, STAJE SIĘ JEDNYM
@@ -146,7 +150,10 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
   wyodrębniona jej część) — NIEZALEŻNIE od MIEJSCA ich powstania/
   przechowywania — WARUNKIEM jest POSIADANIE oprogramowania
   UMOŻLIWIAJĄCEGO uzyskanie CZYTELNYCH informacji (wydruk LUB
-  przeniesienie na nośnik)
+  przeniesienie na nośnik). ⛔ Podatnicy CIT MUSZĄ (nie „mogą”)
+  prowadzić księgi przy użyciu programów komputerowych i przesyłać je do
+  US (JPK_CIT) do końca 7. miesiąca po roku podatkowym — art. 9 ust. 1c
+  ustawy o CIT; zwolnienia w ust. 1d, etapy wejścia: `mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md`
 
 Potwierdzone w 8+ zgodnych źródeł, w tym akademickich (bazekon.uek.
 krakow.pl [×2, publikacje naukowe], law.muni.cz [z historią zasady

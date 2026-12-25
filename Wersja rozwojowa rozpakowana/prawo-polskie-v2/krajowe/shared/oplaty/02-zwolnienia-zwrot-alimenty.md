@@ -45,10 +45,12 @@ pełnej kwoty — bo przedmiotem sporu jest przyrost, nie całe świadczenie.
 sprawdzenia w orzecznictwie — nie stosować jej jako pewnika.
 
 ⚠️ Art. 21 KPC: przy kilku roszczeniach w jednym pozwie **wartości się zlicza**
-(np. alimenty na dwoje dzieci).
+(roszczenia tego samego powoda; alimenty na dwoje dzieci to roszczenia dwóch powodów —
+wartość liczy się dla każdego dziecka osobno).
 
 ⛔ **WPS jest potrzebny NAWET przy zwolnieniu od opłaty** — decyduje
-o właściwości rzeczowej i o stawce kosztów zastępstwa. Zwolnienie z art. 96
+o stawce kosztów zastępstwa (nie o właściwości rzeczowej: sprawy o alimenty
+wyłączono z progu 100 000 zł, art. 17 pkt 4 KPC). Zwolnienie z art. 96
 ust. 1 pkt 2 KSCU nie zwalnia z obowiązku jego wskazania.
 
 ---
@@ -132,7 +134,7 @@ Nie mają obowiązku uiszczenia **kosztów sądowych** (opłaty + wydatki):
 | 1 | strona dochodząca **ustalenia ojcostwa lub macierzyństwa** oraz roszczeń z tym związanych |
 | 2 | strona dochodząca **roszczeń alimentacyjnych** oraz pozwana w sprawie o **obniżenie** alimentów |
 | 3 | strona wnosząca o **uznanie postanowień umownych za niedozwolone** |
-| 4 | **pracownik** wnoszący powództwo lub wniosek (z zastrzeżeniem art. 35 ust. 1 zd. 2) albo strona wnosząca **odwołanie do sądu pracy i ubezpieczeń społecznych** |
+| 4 | **pracownik** wnoszący powództwo lub wniosek (z zastrzeżeniem art. 35 ust. 1 zd. 2) albo strona wnosząca **odwołanie do sądu pracy i ubezpieczeń społecznych**; ⚠️ odwołanie od interpretacji indywidualnej GIP (art. 14b ust. 8 ustawy o PIP) ma opłatę stałą **200 zł** — art. 36a KSCU (od 8.07.2026) |
 | 5 | **kurator** wyznaczony przez sąd orzekający lub opiekuńczy dla danej sprawy |
 | 6 | prokurator, **RPO**, Rzecznik Praw Dziecka, Rzecznik Praw Pacjenta, Rzecznik Finansowy, Rzecznik MŚP |
 | 7, 11 | **powiatowy (miejski) rzecznik konsumentów** — praktyki ograniczające konkurencję i naruszające zbiorowe interesy (pkt 7) oraz ochrona interesów indywidualnych (pkt 11) |
@@ -150,8 +152,8 @@ Nie mają obowiązku uiszczenia **kosztów sądowych** (opłaty + wydatki):
 | 18 | apelacja od decyzji Państwowej Komisji ds. badania wpływów rosyjskich 2007–2022 |
 
 ⚠️ **Art. 96 ust. 2–4 — kto ponosi wydatki mimo zwolnienia:** za kuratora
-wydatki ponosi **tymczasowo strona**, dla której go ustanowiono (albo ta, która
-spowodowała ustanowienie); w pozostałych wypadkach **tymczasowo Skarb Państwa**.
+wydatki ponosi **tymczasowo strona**, dla której go ustanowiono, a gdyby to nie było
+możliwe — ta, która spowodowała ustanowienie; w pozostałych wypadkach **tymczasowo Skarb Państwa**.
 ⛔ Przy oczywiście bezzasadnym powództwie o ustalenie ojcostwa sąd **może
 obciążyć powoda** nieuiszczonymi kosztami (ust. 4) — zwolnienie z pkt 1 nie jest
 bezwarunkowe.
@@ -213,7 +215,7 @@ nie o całości kosztów — nie rozszerzać bez odczytu.
 | art. 102 ust. 2 | obowiązkowe **oświadczenie na urzędowym wzorze** o stanie rodzinnym, majątku, dochodach i źródłach utrzymania; brak → art. 130 KPC |
 | art. 102 ust. 4 | ⛔ wniosek strony reprezentowanej przez adwokata lub radcę **bez oświadczenia** przewodniczący **zwraca BEZ WEZWANIA** do uzupełnienia |
 | art. 102 ust. 5 | wniosek rozpoznaje się w terminie **7 dni** |
-| art. 103 | **osoba prawna / jednostka organizacyjna** — musi wykazać brak dostatecznych środków; spółka handlowa dodatkowo, że wspólnicy albo akcjonariusze nie mają środków na zwiększenie majątku spółki |
+| art. 103 | **osoba prawna / jednostka organizacyjna** — musi wykazać brak dostatecznych środków; **spółka osobowa** dodatkowo, że wspólnicy odpowiadający za jej zobowiązania nie mają dostatecznych środków na zwiększenie majątku spółki lub udzielenie jej pożyczki (ust. 2 od 23.09.2025; wymóg nie dotyczy już sp. z o.o. ani S.A.; do wniosków złożonych wcześniej — przepisy dotychczasowe) |
 
 ⛔ **Art. 102 ust. 4 jest pułapką proceduralną.** Dla strony z pełnomocnikiem
 brak oświadczenia nie powoduje wezwania do uzupełnienia — wniosek wraca.
@@ -302,7 +304,7 @@ z powodu oczywistego naruszenia prawa stwierdzonego przez sąd.
 | Podmiot | Zakres |
 |---|---|
 | **organizacje pożytku publicznego** (ustawa o działalności pożytku publicznego i o wolontariacie) | nie mają obowiązku uiszczania **opłat**, **z wyjątkiem spraw dotyczących prowadzonej przez nie działalności gospodarczej** (ust. 1) |
-| **stowarzyszenia ogrodowe** (ustawa o rodzinnych ogrodach działkowych) | jw. (ust. 1) |
+| **stowarzyszenia ogrodowe** (ustawa o rodzinnych ogrodach działkowych) | nie mają obowiązku uiszczania **opłat**, bez wyjątku dla działalności gospodarczej (ust. 1) |
 | organizacje pozarządowe i podmioty z art. 3 ust. 3 ustawy o dz.p.p. | jw., **w sprawach dotyczących realizacji zleconego zadania publicznego** (ust. 1) |
 | **inne** organizacje pozarządowe nieprowadzące działalności gospodarczej | sąd **może** przyznać zwolnienie w ich własnych sprawach związanych z działalnością społeczną, naukową, oświatową, kulturalną, sportową, dobroczynną, samopomocową, ochroną konsumenta, ochroną środowiska i opieką społeczną; sąd uwzględnia cele statutowe (ust. 2) |
 
@@ -344,7 +346,8 @@ zwolnienie ma być wnioskowane albo jest kwestionowane.
 
 ## 2e. ⛔ ZWOLNIENIE OD KOSZTÓW ≠ BRAK RYZYKA KOSZTOWEGO
 
-To jest osobna oś i osobne przepisy — **KPC, nie KSCU**. Strona zwolniona od
+To jest osobna oś i osobne przepisy — **KPC, nie KSCU**
+(potwierdza to art. 108 KSCU). Strona zwolniona od
 kosztów sądowych, która przegra, **może zostać obciążona kosztami procesu
 przeciwnika**, w tym kosztami zastępstwa.
 
@@ -352,10 +355,10 @@ przeciwnika**, w tym kosztami zastępstwa.
 |---|---|
 | zasada odpowiedzialności za wynik — przegrywający zwraca koszty niezbędne do celowego dochodzenia praw | art. 98 KPC |
 | **stosunkowe rozdzielenie** kosztów przy częściowym uwzględnieniu żądań; sąd może włożyć obowiązek zwrotu **całości** na jedną stronę, gdy przeciwnik uległ tylko co do nieznacznej części albo gdy określenie sumy zależało od oceny sądu lub wzajemnego obrachunku | art. 100 KPC |
-| **brak zwrotu** od pozwanego, który nie dał powodu do wytoczenia sprawy i uznał żądanie przy pierwszej czynności | art. 101 KPC |
+| zwrot kosztów **należy się POZWANEMU mimo uwzględnienia powództwa**, jeżeli nie dał powodu do wytoczenia sprawy i uznał żądanie przy pierwszej czynności | art. 101 KPC |
 | ⛔ **zasada słuszności** — w wypadkach szczególnie uzasadnionych sąd może nie obciążyć strony przegrywającej kosztami w ogóle albo tylko w części | **art. 102 KPC** |
 | zwrot kosztów wywołanych **niesumiennym lub oczywiście niewłaściwym postępowaniem** strony, niezależnie od wyniku | art. 103 KPC |
-| odpowiedzialność **solidarna** współuczestników; interwenient; zasady szczególne | art. 105–107 KPC |
+| współuczestnicy zwracają koszty **w częściach równych** (sąd może inaczej, stosownie do udziału); **solidarnie** tylko, gdy odpowiadają solidarnie co do istoty sprawy; interwenient; zasady szczególne | art. 105–107 KPC |
 | zwrot kosztów w postępowaniu **nieprocesowym** — co do zasady każdy uczestnik ponosi koszty związane ze swoim udziałem | art. 520 KPC |
 
 ⛔ **Art. 102 KPC jest najczęściej pomijanym narzędziem obrony kosztowej strony

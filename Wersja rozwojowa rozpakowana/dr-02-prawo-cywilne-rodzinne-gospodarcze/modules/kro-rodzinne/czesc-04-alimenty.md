@@ -27,9 +27,12 @@ jest niekompletne; oparte tylko na dochodach rodzica — również.
 ⚠️ „Możliwości zarobkowe" ≠ „dochód faktyczny": przepis obejmuje zdolność
 zarobkowania niewykorzystywaną.
 
-> **§ 2.** Wykonanie obowiązku […] może polegać **w całości lub w części na
-> osobistych staraniach** o utrzymanie lub wychowanie uprawnionego; w takim
-> wypadku świadczenie pozostałych zobowiązanych polega na pokrywaniu kosztów.
+> **§ 2.** Wykonanie obowiązku alimentacyjnego względem **dziecka, które nie jest
+> jeszcze w stanie utrzymać się samodzielnie albo wobec osoby niepełnosprawnej**
+> może polegać **w całości lub w części na osobistych staraniach** o utrzymanie lub
+> o wychowanie uprawnionego; w takim wypadku świadczenie alimentacyjne pozostałych
+> zobowiązanych polega na pokrywaniu w całości lub w części kosztów utrzymania
+> lub wychowania uprawnionego.
 
 ⛔ Osobiste starania to **forma wykonania obowiązku**, nie okoliczność
 łagodząca. Pominięcie § 2 zaniża żądanie strony sprawującej bieżącą pieczę.
@@ -108,6 +111,11 @@ niewypłacalni/nieznani z miejsca pobytu/bez środków.
 
 PRZESŁANKA OGÓLNA (jak w sekcji ALIMENTY): niedostatek uprawnionego +
 możliwości zarobkowe/majątkowe zobowiązanego.
+
+OBRONA ZOBOWIĄZANEGO: rodzeństwo może się uchylić, gdy świadczenie łączy się
+z nadmiernym uszczerbkiem dla niego lub jego najbliższej rodziny (art. 134);
+każdy zobowiązany — gdy żądanie jest sprzeczne z zasadami współżycia
+społecznego, z wyjątkiem rodziców wobec MAŁOLETNIEGO dziecka (art. 144¹).
 ```
 
 ---
@@ -136,9 +144,10 @@ DWIE PRZESŁANKI UCHYLENIA obowiązku (art. 133 §3 KRO — RODZIC MOŻE
 KRYTERIA OCENY "starań" — WYPRACOWANE W ORZECZNICTWIE SN (nie w
   samej ustawie):
   → Kontynuacja nauki W SPOSÓB RZETELNY I RZECZYWISTY — SN (III CRN
-    144/80, 8.08.1980): rodzice NIE MUSZĄ płacić, jeśli dziecko
-    "zaniedbuje się w studiach, nie robi postępów, z własnej winy
-    powtarza lata"
+    144/80, 8.08.1980, OSNCP 1981/1/20; tekstu brak w bazie SN, teza za:
+    VI RC 549/13, SAOS): rodzice NIE MUSZĄ płacić, jeśli dziecko pełnoletnie,
+    JUŻ PRZYGOTOWANE DO PRACY, zaniedbuje studia, z własnej winy nie zdaje
+    egzaminów w terminie, zwłaszcza gdy powtarza lata (parafraza, nie cytat)
   → Rzeczywista chęć + ZDOLNOŚCI/cechy charakteru pozwalające na
     faktyczne kontynuowanie nauki — SN (III CKN 257/97, 14.11.1997, OSNC 1998/4/70; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: X Ca 80/13 (SAOS), 2026-12-23):
     sama DEKLAROWANA chęć nauki NIE WYSTARCZY

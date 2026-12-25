@@ -21,8 +21,7 @@
   zwierzęcego — poprzednio Dz.U. 2023 poz. 872 (t.j.), obecnie **Dz.U. 2026 poz. 981**
   (t.j. z 22.07.2026, obwieszczenie Marszałka Sejmu z 16.07.2026)
   ✅ [VER: 2026-08-21, RZĄD 2B (inforlex, rp.pl — obwieszczenie 16.07.2026)
-  ⚠️ [NIEWERYFIKOWANE RZĄD 1] — ISAP/ELI nie potwierdzone bezpośrednio w tej
-  sesji, do zrobienia przy najbliższej okazji]
+  ✅ [VER: 2026-12-23, RZĄD 1 — ELI DU/2026/981]
   — nowy t.j. konsoliduje ustawę z 12.09.2025 (Dz.U. 2025 poz. 1424: nowe art. 21f–21j,
   zasady kontynuacji produkcji w zakładzie przy zmianie podmiotu prowadzącego —
   zmiana merytoryczna dot. przenoszenia decyzji administracyjnych powiatowego
@@ -34,7 +33,7 @@
 ## Zakres
 Inspekcja Weterynaryjna (Główny, wojewódzcy, powiatowi i graniczni lekarze weterynarii; ⛔ WIJHARS to odrębna Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych):
 1. Nadzór nad zdrowiem zwierząt (zwalczanie chorób zakaźnych: ASF, pryszczyca, wścieklizna)
-2. Nadzór nad jakością artykułów rolno-spożywczych pochodzenia zwierzęcego
+2. Nadzór nad bezpieczeństwem produktów pochodzenia zwierzęcego (art. 3 ust. 1 pkt 2 i ust. 2 pkt 5 UIW); jakość handlowa → IJHARS
 3. Kontrola zakładów przetwórstwa mięsnego, mleczarskich, paszarni
 
 Ubojnia: wymagany lekarz weterynarii urzędowy; badanie przedubojowe i poubojowe.
@@ -43,11 +42,13 @@ Ubojnia: wymagany lekarz weterynarii urzędowy; badanie przedubojowe i poubojowe
 ```
 Choroba zakaźna:  Powiadomienie właściwego organu — art. 18 rozp. (UE) 2016/429: niezwłocznie przy
                   podejrzeniu lub wykryciu choroby z art. 9 ust. 1 lit. a, a o nietypowych
-                  upadkach — lekarza weterynarii. Zakres krajowy: art. 10 ustawy o zdrowiu
+                  upadkach — lekarza weterynarii, a także powiatowego lekarza weterynarii (art. 10 ust. 2 UZZw). Zakres krajowy: art. 10 ustawy o zdrowiu
                   zwierząt; brak powiadomienia: kara pieniężna z art. 98 ust. 1 pkt 8. Art. 42 dawnej
                   ustawy nie obowiązuje od 18.03.2026.
-Zakaz:            Sprzedaż zwierząt z objawami choroby (odpowiedzialność karna)
-Ognisko choroby:  PIW zarządza strefę zagrożenia, ubój sanitarny, zakaz przemieszczania
+Zakaz:            Przemieszczanie zwierząt wbrew wymaganiom zdrowotnym lub ograniczeniom — kara pieniężna
+                  (art. 98 ust. 1 UZZw), ustawa nie przewiduje tu przestępstwa; wykroczenie: brak szczepienia przeciw wściekliźnie (art. 102)
+Ognisko choroby:  Powiatowy lekarz weterynarii: środki wobec podmiotu — decyzja (art. 25 UZZw); na obszarze powiatu —
+                  rozporządzenie, akt prawa miejscowego (art. 27); obszar ponad powiat — wojewoda (art. 28)
 ```
 
 ## Dawna ustawa z 2004 r. a ustawa o zdrowiu zwierząt

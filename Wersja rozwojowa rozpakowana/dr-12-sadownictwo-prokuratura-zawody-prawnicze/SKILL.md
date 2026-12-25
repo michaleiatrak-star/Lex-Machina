@@ -1,6 +1,6 @@
 ---
 name: dr-12-sadownictwo-prokuratura-zawody-prawnicze
-version: "4.68"
+version: "4.69"
 description: "Sądownictwo, prokuratura i zawody prawnicze: ustrój sądów, prokuratura, adwokaci, radcowie, notariusze, komornicy, koszty i odpowiedzialność zawodowa."
 dependencies:
   requires:
@@ -34,7 +34,7 @@ PRZED każdym powołaniem:
   □ przepisu ustawy → isap.sejm.gov.pl (tekst jednolity + nowelizacje)
   □ sygnatury orzeczenia → orzeczenia.ms.gov.pl / sn.pl / cbosa.nsa.gov.pl
   □ stawki taksy notarialnej → aktualne rozp. MS w ELI (RZĄD 1)
-  □ opłaty egzekucyjne komornika → aktualne rozp. MS w ELI (RZĄD 1)
+  □ opłaty egzekucyjne komornika → ustawa o kosztach komorniczych, Dz.U. 2024 poz. 377 t.j. (ELI, RZĄD 1)
   □ wynagrodzenie pełnomocnika z urzędu → aktualne rozp. MS w ELI (RZĄD 1)
   □ stawek OC zawodów → aktualne rozp. MS w ELI (RZĄD 1)
 
@@ -73,19 +73,20 @@ Naruszenie HARD GATE = błąd kwalifikowany. Nie ma wyjątków.
 ## ⚠️ Ostrzeżenia systemowe
 
 ```
-PPSA: Sądowa kontrola regulatorów (UOKiK, URE, UKE, KNF) → sądy administracyjne
-      (WSA/NSA) wg PPSA — Dz.U. 2026 poz. 143; chyba że przepis sektorowy stanowi
-      inaczej (np. SOKiK dla UOKiK). Weryfikuj właściwość przed sporządzeniem pisma.
+REGULATORZY: UOKiK (art. 81 uokik), URE (art. 30 Prawa energetycznego) i UKE w sprawach
+      z art. 440 PKE → odwołanie do SOKiK (SO w Warszawie), tryb KPC; KNF i pozostałe
+      decyzje UKE → WSA/NSA wg PPSA (Dz.U. 2026 poz. 143). Weryfikuj właściwość i termin.
 
 USP: Prawo o ustroju sądów powszechnych → DR-01/mod-USP-ustroj-sadow-powszechnych
      (nie powielaj w DR-12; do DR-12 należy wyłącznie status zawodowy sędziego
      i referendarza oraz ich odpowiedzialność dyscyplinarna).
 
-EPPO: Od 2025 r. — Prokuratura Europejska działa w Polsce na podstawie
-      Dz.U. 2025 poz. 304. Sprawy na szkodę budżetu UE (VAT-karuzele,
-      nadużycia funduszy UE > 10 000 EUR) → właściwa EPPO, nie prokuratura krajowa.
+EPPO: właściwość określa rozp. (UE) 2017/1939 (art. 22, 25); Dz.U. 2025 poz. 304 to
+      ustawa dostosowująca. Oszustwa VAT tylko przy związku z co najmniej 2 państwami
+      i szkodzie co najmniej 10 mln EUR; przy szkodzie poniżej 10 000 EUR EPPO działa
+      tylko wyjątkowo (art. 25 ust. 2). Nie przesądzaj właściwości samą kwotą.
 
-NOTARIAT: Prawo o notariacie nie ma nowego tekstu jednolitego (ostatni: 1991).
+NOTARIAT: Prawo o notariacie — t.j. Dz.U. 2026 poz. 614 (zm. 2026/1099 od 19.11.2026 — art. 92a).
           Każda nowelizacja osobno w ELI (`/references` aktu). Weryfikuj przed każdym cytowaniem.
 
 RADCOWIE-ORZECZENIA (2026-07-16): `wsd.kirp.pl`, opisywany dotąd w
@@ -279,7 +280,7 @@ SĄDOWNICTWO I PROCEDURA:
               (⚡ nowy t.j. Dz.U. 2025 poz. 1228; opłaty od pozwu, zwolnienie,
                prawo pomocy, wynagrodzenie pełnomocnika z urzędu)
   [✓] OK    mod-KPC-arbitraz-mediacja-ADR
-              (arbitraż KPC art. 1154–1217, mediacja art. 1831–18315,
+              (arbitraż KPC art. 1154–1217, mediacja art. 183¹–183¹⁵,
                Konwencja nowojorska, regulaminy SA KIG/Lewiatan;
                pełny framework ADR → DR-07/mod-ustawa-arbitraz-mediacja)
   [✓] OK    mod-techniki-mediacyjne-negocjacyjne  — dodany 2026-07-17,
@@ -316,7 +317,7 @@ REGULATORZY:
               (decyzje sektorowe, kary, Dz.U. 2025 poz. 1714 UOKiK,
                Dz.U. 2026 poz. 43 URE, Dz.U. 2024 poz. 1221 UKE
                (zm. m.in. Dz.U. 2026 poz. 815, od 4.07.2026);
-               ⚠️ kontrola sądowa: WSA/NSA wg PPSA lub SOKiK — weryfikuj)
+               ⚠️ kontrola sądowa: UOKiK, URE, UKE (art. 440 PKE) → SOKiK; KNF → WSA/NSA)
 
 ODPOWIEDZIALNOŚĆ DYSCYPLINARNA:
   [✓] OK    mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow
@@ -326,17 +327,17 @@ ODPOWIEDZIALNOŚĆ DYSCYPLINARNA:
 ZAWODY PRAWNICZE — USTAWY KORPORACYJNE:
   [✓] OK    mod-ustawa-adwokatura
               (Dz.U. 2024 poz. 1564; tajemnica adwokacka; OC;
-               odpowiedzialność dyscyplinarna 3-instancyjna;
+               odpowiedzialność dyscyplinarna: dwie instancje + kasacja do SN;
                pełny intake/strategia/quality gate)
   [✓] OK    mod-ustawa-radcowie-prawni
-              (Dz.U. 2024 poz. 499; nowelizacja 2025 — OC, praca zdalna;
+              (Dz.U. 2024 poz. 499; zm. m.in. Dz.U. 2025 poz. 1172, 2026 poz. 731 od 18.06.2026;
                pełny intake/strategia/quality gate)
   [✓] OK    mod-ustawa-notariat
-              (**Dz.U. 2026 poz. 614 t.j.** ✅ [VER] RZĄD 1 2026-09-10i — obwieszczenie z 30.04.2026, akt bazowy Dz.U. 1991 nr 22 poz. 91, zero nowelizacji po tekście jednolitym; ⛔ poprzedni zapis „brak t.j." był nieprawdziwy; taksa notarialna
+              (**Dz.U. 2026 poz. 614 t.j.** ✅ [VER] RZĄD 1 2026-09-10i — obwieszczenie z 30.04.2026, akt bazowy Dz.U. 1991 nr 22 poz. 91, zm. po t.j.: Dz.U. 2026 poz. 1099 od 19.11.2026 (art. 92a); ⛔ poprzedni zapis „brak t.j." był nieprawdziwy; taksa notarialna
                TYLKO z rozp. MS; NTE art. 777 KPC; odmowa czynności;
                pełny intake/strategia/quality gate)
   [✓] OK    mod-ustawa-komornicy-sadowi-zawod
-              (Dz.U. 2026 poz. 881 t.j.; opłaty TYLKO z rozp. MS; OC;
+              (Dz.U. 2026 poz. 881 t.j.; opłaty TYLKO z ustawy o kosztach komorniczych (Dz.U. 2024 poz. 377 t.j.); OC;
                skarga art. 767 KPC; odpowiedzialność dyscyplinarna;
                wybór komornika; pełny intake/strategia/quality gate)
   [✓] NOWY  mod-ustawa-rzecznicy-patentowi-zawod
@@ -386,7 +387,7 @@ view dr-12-sadownictwo-prokuratura-zawody-prawnicze/MAPA-POKRYCIA.md
 - Notariat (czynności notarialne w rejestrach): `dr-07` → `mod-PrNotariat-notariat-rejestry`
 - KPK (obrońca w procesie karnym): `dr-03`
 - Egzekucja komornicza (tryb KPC) — patrz `shared/...` lub `mod-ustawa-komornicy-sadowi-zawod` (sekcja "Łącz obowiązkowo z")
-- PPSA (skargi na regulatorów): `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md` (a dla posiedzeń/orzeczeń doładuj odpowiedni moduł PPSA DR05)
+- PPSA (skargi na KNF i decyzje UKE spoza art. 440 PKE; UOKiK i URE → SOKiK, tryb KPC): `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md` (a dla posiedzeń/orzeczeń doładuj odpowiedni moduł PPSA DR05)
 - Wychodzi do: `pisma-procesowe-v3` / `analiza-sadowa-v6` / `orzeczenia-sadowe-v2`
 
 ## ⚖️ DISCLAIMER (obowiązkowy)

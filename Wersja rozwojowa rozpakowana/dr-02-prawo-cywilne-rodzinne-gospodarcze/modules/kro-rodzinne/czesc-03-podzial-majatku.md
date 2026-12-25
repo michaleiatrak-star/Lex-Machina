@@ -15,7 +15,9 @@
 
 ```
 Domyślna wspólność majątkowa: od zawarcia małżeństwa
-Ustanie: z chwilą uprawomocnienia wyroku rozwodowego (lub separacji, lub umowy)
+Ustanie: z chwilą uprawomocnienia wyroku rozwodowego (lub separacji, lub umowy); także z dniem
+  oznaczonym w wyroku o rozdzielności (art. 52 KRO, wyjątkowo z datą wsteczną) oraz z mocy prawa
+  przy ubezwłasnowolnieniu albo upadłości małżonka (art. 53 KRO)
 
 Skład majątku wspólnego:
   + pobrane wynagrodzenia za pracę
@@ -28,6 +30,9 @@ Majątek osobisty (art. 33 KRO — weryfikuj w ELI (RZĄD 1)):
   + prawa niezbywalne
 
 Termin na podział: brak — można żądać w każdym czasie po ustaniu wspólności
+  ⚠️ W TEJ SAMEJ sprawie zgłoś: nierówne udziały (art. 43 § 2 KRO) i zwrot wydatków/nakładów
+    (art. 45 KRO) — art. 567 § 1 KPC; po prawomocnym podziale nie można ich już dochodzić
+    (art. 618 § 3 w zw. z art. 688 i 567 § 3 KPC)
   ⚠️ Nieruchomości → podział w formie aktu notarialnego lub przez sąd
 ```
 
@@ -75,9 +80,9 @@ podział majątku
     nie wyraża zgody na przyznanie mu gospodarstwa (§ 4)
 
 ⭐⭐⭐ SPŁATY — SZCZEGÓLNY MECHANIZM, ALE Z WAŻNYM WYJĄTKIEM DLA
-  MAŁŻONKÓW: sąd MOŻE OBNIŻYĆ spłaty NA rzecz pozostałych
-  współwłaścicieli LUB rozłożyć JE na RATY — łączny OKRES nie MOŻE
-  przekroczyć **10 LAT** (art. 216 § 3) — ⚠️⚠️ WAŻNY WYJĄTEK (§ 4): przepisów O OBNIŻENIU
+  MAŁŻONKÓW: w braku porozumienia stron sąd MOŻE OBNIŻYĆ spłaty NA rzecz
+  pozostałych współwłaścicieli (art. 216 § 2) LUB rozłożyć JE na RATY — łączny OKRES nie MOŻE
+  przekroczyć **10 LAT** (art. 212 § 3) — ⚠️⚠️ WAŻNY WYJĄTEK (§ 4): przepisów O OBNIŻENIU
   SPŁAT ORAZ O RATACH I ODROCZENIU nie stosuje się DO spłat NA rzecz MAŁŻONKA, GDY
   gospodarstwo NALEŻAŁO do MAJĄTKU wspólnego — ⭐ OZNACZA to, że TE korzystne MECHANIZMY NIE
   działa PRZY podziale MAJĄTKU wspólnego MIĘDZY małżonkami — DZIAŁA
@@ -101,9 +106,12 @@ podział majątku
   wspólnej, PRZYZNANIE rzeczy JEDNEMU współwłaścicielowi, SPRZEDAŻ
   rzeczy wspólnej — TRYB UMOWNY (u NOTARIUSZA) MOŻLIWY TYLKO gdy
   WSZYSCY współwłaściciele SĄ zgodni CO do sposobu podziału I
-  spłat, Z UWZGLĘDNIENIEM ograniczeń UKUR — CZĘSTO KONIECZNA zgoda
-  Dyrektora GENERALNEGO KOWR na NABYCIE ziemi PRZEZ osobę
-  niebędącą ROLNIKIEM
+  spłat, Z UWZGLĘDNIENIEM ograniczeń UKUR — zgoda Dyrektora
+  Generalnego KOWR na nabycie NIE jest potrzebna przy zniesieniu współwłasności, podziale majątku
+  wspólnego po ustaniu małżeństwa i dziale spadku (art. 2a ust. 3 pkt 10 UKUR); sprawdź natomiast
+  obowiązek prowadzenia gospodarstwa i zakaz zbycia lub oddania w posiadanie przez 5 lat
+  (art. 2b UKUR; nie dotyczy nabycia z podziału majątku, gdy nieruchomość była w majątku wspólnym
+  co najmniej 5 lat przed nabyciem — ust. 4 pkt 6) oraz uprawnienie KOWR do nabycia (art. 4 UKUR, z wyjątkami)
 
 ⭐ BRAK PRZEDAWNIENIA: roszczenie O zniesienie współwłasności NIE
   ulega PRZEDAWNIENIU — analogicznie WNIOSEK o podział MAJĄTKU

@@ -1,7 +1,7 @@
 # mod-piecza-zastepcza-rodzina-zastepcza
 
 **Akt:** UWRPZ (ustawa o wspieraniu rodziny i systemie pieczy zastępczej) — t.j. Dz.U. 2026 poz. 980 (stan 2026-07-15; zm. 2026/187 [OD 2028-05-19: 2026/187] — art. 26, 98 (psycholog)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; art. 61 ust. 1–2 — limit 8 osób w RDD potwierdzony; art. 85 ust. 1 — kwota bazowa 4 100 zł, waloryzowana kwota oznaczona jako niezweryfikowana).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; art. 61 ust. 1–2 — limit 8 osób w RDD potwierdzony; art. 85 ust. 1 — kwota bazowa 4 100 zł, art. 86 ust. 2 nie obejmuje jej waloryzacją).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-19
@@ -52,6 +52,9 @@ CEL USTAWOWY POWIĄZANIA: ustawa o wspieraniu rodziny WPROST wskazuje,
   PODTRZYMYWANIE bliskich, osobistych i społecznie akceptowanych
   kontaktów z rodziną i rówieśnikami (łagodzenie skutków doświadczenia
   straty/separacji, zdobywanie umiejętności społecznych)
+□ ⛔ SUBSYDIARNOŚĆ (KRO art. 112³): umieszczenie dopiero, gdy inne środki (art. 109 § 2 pkt 1–4
+  KRO, pomoc rodzinie) nie pomogły, chyba że zachodzi poważne zagrożenie dobra dziecka; wbrew
+  woli rodziców wyłącznie z powodu UBÓSTWA — niedopuszczalne
 □ UMIESZCZENIE dziecka w pieczy zastępczej — na podstawie ORZECZENIA SĄDU (art. 35 ust. 1).
   Wyjątki: umowa rodziny zastępczej ze starostą w pilnej konieczności, na wniosek lub za zgodą
   rodziców (art. 35 ust. 2; starosta zawiadamia sąd); orzeczenie organu obcego (art. 35a);
@@ -67,14 +70,17 @@ CEL USTAWOWY POWIĄZANIA: ustawa o wspieraniu rodziny WPROST wskazuje,
 FORMA RODZINNA (preferowana ustawowo, ma mieć "szczególne miejsce"):
   □ RODZINA ZASTĘPCZA SPOKREWNIONA — TYLKO WSTĘPNI (np. dziadkowie) i RODZEŃSTWO
     dziecka (art. 41 ust. 2) — to OPIEKA, nie adopcja. Wujostwo i inni krewni mogą
-    być wyłącznie rodziną NIEZAWODOWĄ albo zawodową (inne świadczenia!)
+    być wyłącznie rodziną NIEZAWODOWĄ albo zawodową (inne świadczenia!); brak
+    szkolenia nie zamyka drogi — sąd może tymczasowo, do 6 MIESIĘCY, powierzyć im
+    funkcję rodziny zastępczej (KRO art. 112⁵ § 2) — w tym czasie ukończyć szkolenie
   □ RODZINA ZASTĘPCZA NIEZAWODOWA — osoby niebędące wstępnymi ani rodzeństwem dziecka;
     niezawodowa i zawodowa: łącznie NIE WIĘCEJ NIŻ 3 dzieci i pełnoletnich wychowanków
     (art. 53 ust. 1; wyjątek dla rodzeństwa — ust. 2)
   □ RODZINA ZASTĘPCZA ZAWODOWA — profesjonalny status, w tym:
     - ZWYKŁA zawodowa
     - PEŁNIĄCA FUNKCJĘ POGOTOWIA RODZINNEGO (dzieci w sytuacjach
-      NAGŁYCH/kryzysowych, pobyt zwykle KRÓTKOTRWAŁY)
+      NAGŁYCH/kryzysowych, pobyt do 4 miesięcy, wyjątkowo do 8 lub do
+      zakończenia postępowania sądowego — art. 58 ust. 4)
     - SPECJALISTYCZNA (art. 59): dzieci z orzeczeniem o niepełnosprawności albo o znacznym lub
       umiarkowanym stopniu, dzieci na podstawie ustawy o wspieraniu i resocjalizacji nieletnich,
       małoletnie matki z dziećmi; dwóch pierwszych grup nie umieszcza się razem (ust. 2)
@@ -92,15 +98,18 @@ FORMA RODZINNA (preferowana ustawowo, ma mieć "szczególne miejsce"):
     OBLIGATORYJNE gdy rodzina wychowuje już CO NAJMNIEJ 6 dzieci i ma
     min. 3-letnie doświadczenie — starosta MUSI zawrzeć umowę o
     prowadzenie rodzinnego domu dziecka na wniosek tej rodziny.
-  □ RODZINA POMOCOWA — WSPARCIE dla powyższych, na czas np. WYPOCZYNKU
+  □ RODZINA POMOCOWA (art. 73–75; do 2 miesięcy; nie jest formą pieczy z art. 39 ust. 1) — WSPARCIE dla powyższych, na czas np. WYPOCZYNKU
     rodziny zastępczej lub CZASOWEJ niemożności sprawowania opieki
 
 FORMA INSTYTUCJONALNA (ELI, t.j. Dz.U. 2026 poz. 980):
   □ Placówki OPIEKUŃCZO-WYCHOWAWCZE (socjalizacyjne, interwencyjne, specjalistyczno-
     terapeutyczne) — dzieci POWYŻEJ 10. roku życia; młodsze tylko wyjątkowo (art. 95 ust. 1–2:
-    rodzic w placówce, stan zdrowia, rodzeństwo); łącznie nie więcej niż 14 dzieci (art. 95)
+    rodzic w placówce, stan zdrowia, rodzeństwo); łącznie nie więcej niż 14 dzieci (art. 95); typ
+    RODZINNY — do 8 (art. 95 ust. 4); interwencyjna — pobyt do 3 miesięcy, w szczególnie
+    uzasadnionych przypadkach do zakończenia postępowania sądowego, dziecko przed 10.
+    rokiem życia niezwłocznie do pieczy rodzinnej (art. 103 ust. 6, 7, 9)
   □ REGIONALNE placówki opiekuńczo-terapeutyczne — dzieci wymagające szczególnej opieki ze
-    względu na stan zdrowia; nie więcej niż 30 dzieci (art. 109 ust. 2)
+    względu na stan zdrowia; nie więcej niż 30 dzieci (art. 109 ust. 2; za zezwoleniem wojewody do 45 — ust. 3)
   □ INTERWENCYJNE ośrodki preadopcyjne — dzieci do 1. roku życia, nie więcej niż 20 (art. 111)
 ```
 
@@ -112,24 +121,27 @@ ZASADA 14): to NIE są stawki ogólnokrajowe sztywne, tylko WYNIK
 lokalnych uchwał POSZCZEGÓLNYCH POWIATÓW, każdy powyżej ustawowego
 MINIMUM. Art. 85 ust. 1 t.j. 2026/980: wynagrodzenie zawodowej rodziny
 zastępczej/RDD nie niższe niż **4 100 zł** (kwota z ustawy); ust. 2 —
-pogotowie rodzinne nie mniej niż 124% tej kwoty. Kwota po waloryzacji
-(w module: 4 902 zł / ok. 6 079 zł) ⚠️ [NIEWERYFIKOWANE] — sprawdź aktualne
-obwieszczenie waloryzacyjne przed powołaniem. POTWIERDZONY REALNY ZAKRES między powiatami
+pogotowie rodzinne nie mniej niż 124% tej kwoty. Kwoty z art. 85
+NIE podlegają waloryzacji z art. 86 ust. 2 (obejmuje on art. 54, 62, 75, 80 ust. 1 i 81), więc
+ustawowe minimum to 4 100 zł i 5 084 zł (124%); 4 902 zł i 6 079 zł to stawki lokalne.
+ALE wynagrodzenie OKREŚLONE W UMOWIE (art. 54 ust. 3 pkt 9, art. 62 ust. 2 pkt 7, art. 75 ust. 2 pkt 6)
+podlega corocznej waloryzacji od 1 czerwca (art. 86 ust. 2) — sprawdź, czy powiat ją zastosował. POTWIERDZONY REALNY ZAKRES między powiatami
 (2026 r.): od ustawowego minimum do znacznie wyższych stawek lokalnych
 (np. Świebodzin: pogotowie 9 136 zł, RDD 9 136 zł; Puławy: pogotowie
 6 079 zł, zawodowa 4 902 zł; Szczecinek: pogotowie 124%×6000 zł=7 440
 zł) — RÓŻNICE SIĘGAJĄ KILKU TYSIĘCY ZŁOTYCH między powiatami. ZAWSZE
 sprawdź uchwałę KONKRETNEGO powiatu, którego dotyczy sprawa — nie ma
 jednej "krajowej" kwoty do zacytowania.
-  □ Rodzina zastępcza — pogotowie rodzinne: min. ustawowe ok. 6 079 zł,
+  □ Rodzina zastępcza — pogotowie rodzinne: min. ustawowe 5 084 zł (124% z 4 100 zł),
     lokalnie może być WYŻSZE (potwierdzony przykład: 9 136 zł)
-  □ Zawodowa rodzina zastępcza: min. ustawowe ok. 4 902 zł, lokalnie
+  □ Zawodowa rodzina zastępcza: min. ustawowe 4 100 zł, lokalnie
     może być wyższe
   □ Prowadzący rodzinny dom dziecka: min. ustawowe jak zawodowa
-    (4 902 zł), lokalnie może być znacznie wyższe (potwierdzony
+    (4 100 zł), lokalnie może być znacznie wyższe (potwierdzony
     przykład: 9 136 zł)
 Świadczenie na utrzymanie dziecka (art. 80 ust. 1) — kwoty bazowe 660 zł (rodzina spokrewniona) i
-  1000 zł (niezawodowa, zawodowa, RDD) miesięcznie, WALORYZOWANE (⚠️ aktualne kwoty — obwieszczenie)
+  1000 zł (niezawodowa, zawodowa, RDD) miesięcznie, WALORYZOWANE: od 1.06.2026 nie mniej niż
+  1075 zł i 1628 zł (M.P. 2026 poz. 341) — kolejne obwieszczenia sprawdź w ELI
 ```
 
 ---
@@ -143,9 +155,11 @@ jednej "krajowej" kwoty do zacytowania.
   rodzinach zastępczych/rodzinnych domach dziecka/placówkach
   odpowiednich dla danego dziecka
 □ SĄD orzeka o umieszczeniu (co do zasady) — z uwzględnieniem
-  PIERWSZEŃSTWA form RODZINNYCH nad instytucjonalnymi oraz
-  PIERWSZEŃSTWA rodziny SPOKREWNIONEJ, jeśli to możliwe i zgodne z
-  dobrem dziecka
+  PIERWSZEŃSTWA form RODZINNYCH nad instytucjonalnymi
+  (KRO art. 112⁷ § 3); krewnym (wstępni, rodzeństwo) sąd MOŻE powierzyć
+  pieczę bez wpisu do rejestru kandydatów (KRO art. 112⁵ § 1); dziecko z
+  orzeczeniem o niepełnosprawności — przede wszystkim rodzina ZAWODOWA
+  (KRO art. 112⁶)
 □ PRZENIESIENIE dziecka między rodzinami zastępczymi — dotychczasowa
   rodzina PRZEKAZUJE dokumentację NOWEJ rodzinie (za pośrednictwem
   organizatora rodzinnej pieczy zastępczej), NIE PÓŹNIEJ niż w dniu
@@ -184,9 +198,13 @@ POWIĄZANIE proceduralne między pieczą zastępczą a systemem adopcyjnym
   sprawdź czy kwalifikuje się do rodziny zastępczej SPECJALISTYCZNEJ
 □ Czy dziecko ma RODZEŃSTWO już umieszczone w innej rodzinie
   zastępczej — dąż do NIEROZDZIELANIA (zasada ustawowa)
-□ Czy KANDYDACI spełniają wymogi art. 42: rękojmia, niepozbawienie i nieograniczenie władzy
+□ Czy KANDYDACI spełniają wymogi art. 42 ust. 1: rękojmia, niepozbawienie i nieograniczenie władzy
   rodzicielskiej, wykonywanie obowiązku alimentacyjnego, pełna zdolność do czynności prawnych,
-  zaświadczenie lekarskie i opinia psychologiczna, niekaralność, warunki bytowe, szkolenie
+  zaświadczenie lekarskie i opinia psychologiczna, legalny pobyt w RP, warunki bytowe, brak wpisu w
+  Rejestrze Sprawców Przestępstw na Tle Seksualnym
+□ TYLKO niezawodowa, zawodowa i RDD (nie spokrewniona, np. dziadkowie): niekaralność za umyślne
+  przestępstwo (art. 42 ust. 2) i świadectwo szkolenia (art. 44 ust. 1); niezawodowa — także stałe
+  źródło dochodów co najmniej jednej osoby (art. 42 ust. 3)
 □ Czy celem docelowym jest POWRÓT dziecka do rodziny biologicznej,
   UTRZYMANIE w pieczy zastępczej, czy DOCELOWA adopcja — to WPŁYWA na
   strategię i wybór właściwej instytucji od samego początku

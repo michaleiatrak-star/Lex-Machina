@@ -35,7 +35,7 @@ Najczęściej stosowane przepisy wg dziedzin (ORIENTACYJNIE — weryfikuj online
 ### Prawo pracy (KP)
 - art. 81 §1 — wynagrodzenie za czas gotowości do pracy
 - art. 84 — zakaz zrzeczenia się wynagrodzenia (nieważność z mocy prawa)
-- art. 85 §1 — termin i forma wypłaty wynagrodzenia
+- art. 85 §1 — częstotliwość i termin wypłaty wynagrodzenia (forma: art. 86 § 2–3)
 - art. 87 §1 — dopuszczalność potrąceń z wynagrodzenia
 - art. 94 pkt 1, 2, 9a — obowiązki pracodawcy
 - art. 99 §1–2 — odszkodowanie za wadliwe świadectwo pracy
@@ -78,8 +78,8 @@ Najczęściej stosowane przepisy wg dziedzin (ORIENTACYJNIE — weryfikuj online
 - art. 218 §1a — naruszenie praw pracowniczych
 - art. 233 §1 — fałszywe zeznania
 - art. 234 — fałszywe oskarżenie
-- art. 245 — wpływ na świadka (wymaga groźby bezprawnej)
-- art. 267 §3 — nielegalne utrwalenie rozmowy
+- art. 245 — wpływ na świadka (wymaga przemocy lub groźby bezprawnej)
+- art. 267 §3 — podsłuch lub inne urządzenie użyte w celu uzyskania informacji, do której sprawca nie jest uprawniony (nie: nagranie własnej rozmowy przez jej uczestnika)
 - art. 270 — fałszerstwo dokumentu
 - art. 276 — ukrywanie/niszczenie dokumentu
 - art. 286 §1 — oszustwo
@@ -87,10 +87,13 @@ Najczęściej stosowane przepisy wg dziedzin (ORIENTACYJNIE — weryfikuj online
 ### Prawo karne procesowe (KPK)
 - art. 5 §2 — in dubio pro reo
 - art. 7 — swobodna ocena dowodów
-- art. 304 §1 — obowiązek zawiadomienia o przestępstwie
+- art. 304 § 1 — społeczny obowiązek zawiadomienia o przestępstwie ściganym z urzędu; obowiązek prawny instytucji państwowych i samorządowych — § 2
 - art. 306 § 1 i § 1a — zażalenie na postanowienie o odmowie wszczęcia i o umorzeniu. **Adresat:
   sąd właściwy do rozpoznania sprawy** (art. 465 § 2 KPK — zasada dla postanowień prokuratora);
   wyjątek: oskarżenie prywatne i brak interesu społecznego — prokurator nadrzędny (art. 465 § 2a).
+  Postanowienie Policji lub innego organu niebędącego prokuratorem — prokurator nadzorujący
+  (art. 465 § 3), w tym umorzenie dochodzenia z wpisem do rejestru przestępstw (art. 325e § 4).
+  Ponowne umorzenie lub odmowa po uchyleniu przez sąd — tylko prokurator nadrzędny (art. 330 § 2).
   Termin 7 dni (art. 460). Art. 306 § 2 KPK jest uchylony — nie powołuj. KPK t.j. Dz.U. 2026 poz. 490
   (ELI 2026-12-16) — patrz też `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md`.
 
@@ -105,7 +108,7 @@ Najczęściej stosowane przepisy wg dziedzin (ORIENTACYJNIE — weryfikuj online
 ### Prawo gospodarcze (KSH)
 - art. 201 §1 — zarząd spółki z o.o.
 - art. 204 — zakres reprezentacji zarządu
-- art. 293 §1 — odpowiedzialność członków zarządu
+- art. 293 §1 — odpowiedzialność członków zarządu wobec spółki (wobec wierzycieli spółki z o.o.: art. 299)
 
 ## KROK P3 — Weryfikacja przepisu online (OBOWIĄZKOWA)
 
@@ -133,7 +136,10 @@ Dalej w tekście: skrót "art. 81 § 1 k.p."
 Jeśli prawo zmieniło się po dacie zdarzenia:
 
 ```
-STOSUJ: brzmienie obowiązujące W DNIU zdarzenia, nie obecne.
+NAJPIERW: przepisy przejściowe ustawy zmieniającej — one decydują.
+PRAWO MATERIALNE (gdy brak odmiennej reguły): brzmienie z DNIA zdarzenia.
+PRAWO KARNE: ustawa nowa, chyba że poprzednia jest względniejsza dla sprawcy (art. 4 § 1 KK).
+PRAWO PROCESOWE: ustal z przepisów przejściowych, czy sprawa w toku idzie według nowego brzmienia.
 
 FORMAT W PIŚMIE:
 "W brzmieniu obowiązującym w dniu [data zdarzenia], art. X stanowił: [...]."

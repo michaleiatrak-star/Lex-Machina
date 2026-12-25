@@ -15,7 +15,7 @@ compatibility:
 **Akt:** UODO (ustawa o ochronie danych osobowych) — t.j. Dz.U. 2019 poz. 1781 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 104; 2026/548 od 2026-07-23 — art. 34; 2026/1003 od 2026-10-28 — art. 59a (dodany)).
 **Akt:** KSC (ustawa o krajowym systemie cyberbezpieczeństwa) — t.j. Dz.U. 2026 poz. 20 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 1, 2, 2a (dodany), 3, 3a (dodany), 4, 5, 5a (dodany), 6 (uchylony), 7, 7a–7m (dodane), 8, 8a–8j (dodane), 9, 10, 11, 12, 12a–12c (dodane), 13, 14, 15, 16, 16a (uchylony), 16b–16h (dodane, rozdz. 3a–3b), 17–25 (uchylone, rozdz. 4–5), 26, 26a–26d (dodane), 28, 29 (uchylony), 30, 31, 32, 33, 34, 35, 35a (dodany), 36, 36a–36d (dodane, rozdz. 6a), 37, 39, 40, 40a (dodany), 41, 41a (dodany), 42, 43, 44, 44a–44f (dodane), 45, 45a, 45b, 45c (dodane), 46, 46a, 46b (dodane), 47, 48, 49, 50, 51, 52, 52a–52h (dodane, rozdz. 10a–10c), 53, 53a–53f (dodane), 54, 56, 58, 59, 59a–59c (dodane), 61, 62, 62a (dodany), 64, 65, 65a (dodany), 66, 67a–67l (dodane, rozdz. 12a), 69, 70, 70a (dodany), 71, 72a–72f (dodane, rozdz. 13a), 73, 73a–73c (dodane), 74, 75–76 (uchylone), 76a–76e (dodane), 83, 93, załączniki nr 1–4; 2026/815 od 2026-07-04 — art. 15, 26, 46; 2026/1003 od 2026-10-28 — art. 26; 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
 **Akt:** PKE (Prawo komunikacji elektronicznej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1221 (zm.: 2025/637 od 2025-05-30 — art. 337 ust. 1; 2025/820 od 2025-07-25 — art. 43 ust. 1 pkt 1 lit. a; 2026/252 od 2026-04-03 — art. 40 ust. 1 pkt 2 lit. b; 2026/815 od 2026-07-04 — art. 42 (uchylony); 2026/1296 od 2026-11-06 — art. 419 ust. 1 pkt 24 (dodany)).
-**Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241 (przyszłe ujęte w t.j.: 2020/2320 [OD 2029-10-01: 2020/2320] — art. 3 pkt 17 (uchylony), art. 3 pkt 20 (uchylony), art. 16 ust. 1a i 1b (uchylone), art. 16 ust. 3 pkt 1–3 (uchylone), art. 19a ust. 1a (uchylony)).
+**Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241 (przyszłe ujęte w t.j.: 2020/2320 [OD 2029-10-01: 2020/2320] — art. 3 pkt 17 (uchylony), art. 3 pkt 20 (uchylony), art. 16 ust. 1a i 1b (uchylone), art. 16 ust. 3 pkt 1–3 (uchylone), art. 19a ust. 1a (uchylony); 2025/1158 [OD 2027-02-23: 2025/1158] — art. 12k–12n (dodane), 13 ust. 1, 13 ust. 5 (dodany), 13b ust. 2, 14 ust. 1a i 1b (dodane), 14 ust. 2 (uchylony), 15 ust. 2, 15a ust. 4 i 6, 18, 18a (dodany), 19c ust. 1, 1a (dodany) i 2, 21).
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c (dod.), § 2, art. 84 § 2; nie dotyczy przepisów KK powołanych w module).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -39,7 +39,7 @@ compatibility:
 □ Co się stało: dostęp, utrata danych, blokada konta, phishing, ransomware
 □ Czy dotyczy danych osobowych? → `dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-RODO-GDPR-2016-679.md`
 □ Czy dotyczy systemu istotnego? → NIS2/KSC
-□ Czy jest przestępstwo? → `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art267-269c-cyberprzestepstwa.md` + `mod-KK-KPK-framework-karne.md`
+□ Czy jest przestępstwo? → `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art267-269c-cyberprzestepstwa.md` + `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-KPK-framework-karne.md`
 □ Czy trzeba zgłosić incydent? komu i w jakim terminie?
 □ Jak zabezpieczyć dowody: logi, nagłówki e-mail, IP, zrzuty, hash plików
 ```
@@ -197,14 +197,21 @@ Ustawa z 23.01.2026 r. o zmianie ustawy o krajowym systemie cyberbezpieczeństwa
 
 Kluczowe zmiany wdrażające NIS2 (Dyrektywa 2022/2555):
   → Podmioty KLUCZOWE (art. 5 ust. 1 KSC): duże firmy z sektorów kluczowych
-  → Podmioty WAŻNE (art. 5 ust. 2 KSC): średnie firmy z sektorów kluczowych i ważnych
+  → Podmioty WAŻNE (art. 5 ust. 2 KSC): średnie firmy z sektorów kluczowych (zał. nr 1)
+    oraz średnie i DUŻE z sektorów ważnych (zał. nr 2)
     Wyjątek MSSP (zarządzane usługi cyberbezpieczeństwa): próg już od małego przedsiębiorcy
     — i wtedy jest to podmiot KLUCZOWY (art. 5 ust. 1 pkt 3); przedsiębiorca komunikacji
     elektronicznej: od średniego — kluczowy (art. 5 ust. 1 pkt 2), mikro/mały — ważny
     (art. 5 ust. 2 pkt 4); niezależnie od wielkości — m.in. DNS, kwalifikowany dostawca usług
-    zaufania, podmiot krytyczny (art. 5 ust. 1 pkt 4) (KOREKTA 2026-12-16: było bez wskazania
+    zaufania, podmiot krytyczny, podmiot publiczny z zał. nr 1 (art. 5 ust. 1 pkt 4);
+    WAŻNE niezależnie od wielkości: samorządowe jednostki i zakłady budżetowe, instytucje kultury i spółki
+    komunalne niebędące kluczowymi, jeżeli realizują zadanie publiczne z użyciem systemów informacyjnych
+    (art. 5 ust. 2 pkt 8); podmiot leczniczy niebędący przedsiębiorcą: 50–249 zatrudnionych — ważny,
+    od 250 — kluczowy (art. 5 ust. 8) (KOREKTA 2026-12-16: było bez wskazania
     kategorii; 2026/252 art. 1 pkt 10)
-  → Mechanizm SAMOIDENTYFIKACJI: podmioty rejestrują się samodzielnie (nie decyzja)
+  → Mechanizm SAMOIDENTYFIKACJI: wniosek o wpis do wykazu w 6 MIESIĘCY od spełnienia przesłanek
+    (art. 7c ust. 1); wyjątki: wpis z urzędu (art. 7a ust. 2 — m.in. przedsiębiorcy telekomunikacyjni,
+    podmioty publiczne i krytyczne; art. 7j — brak wniosku w terminie) i uznanie decyzją (art. 7l, 7m)
   → CSIRT sektorowe: dla każdego sektora/podsektora
   
 ✅ [VER] RZĄD 1 2026-09-16k — odczyt treści `Dz.U. 2026 poz. 252` (ogłoszona 2.03.2026,
@@ -229,21 +236,32 @@ w życie 3.04.2026) na tle t.j. `Dz.U. 2026 poz. 20`.
   Treść Dz.U. 2026 poz. 1003 i 1206 — odczytać u źródła przy sprawie.
 
 ZGŁASZANIE INCYDENTU POWAŻNEGO (art. 11 ust. 1 pkt 4–4c KSC w brzmieniu od 3.04.2026):
+  → WYJĄTEK: bank i inny podmiot kluczowy/ważny z sektora bankowości i infrastruktury rynków
+    finansowych nie stosuje poniższych zgłoszeń ani przepisów o SZBI (art. 8i ust. 1 — z wyliczonymi
+    wyjątkami); poważny incydent ICT zgłasza do KNF (art. 18zg ustawy o nadzorze nad rynkiem finansowym, DORA art. 19)
   → WCZESNE OSTRZEŻENIE — niezwłocznie, nie później niż w ciągu 24 GODZIN od wykrycia
     (pkt 4), do właściwego CSIRT sektorowego
+    UWAGA: do komunikatu o zdolności operacyjnej CSIRT sektorowego — do CSIRT MON / NASK / GOV
+    (art. 44 ustawy zmieniającej 2026/252; nie dotyczy sektorów, których zespół powołano przed 2025 r.)
   → ZGŁOSZENIE incydentu poważnego — niezwłocznie, nie później niż w ciągu 72 GODZIN od
     wykrycia (pkt 4a)
   → sprawozdanie OKRESOWE — na wniosek CSIRT sektorowego (pkt 4b)
   → sprawozdanie KOŃCOWE — nie później niż w ciągu MIESIĄCA od dnia ZGŁOSZENIA z pkt 4a
     (pkt 4c); gdy obsługa trwa dłużej: sprawozdanie z POSTĘPU, a końcowe — w ciągu
     miesiąca od ZAKOŃCZENIA obsługi (art. 12b ust. 1–2)
+  → PODMIOT WAŻNY będący podmiotem PUBLICZNYM — tylko zgłoszenie z pkt 4a, bez wczesnego ostrzeżenia
+    i sprawozdań okresowego, z postępu i końcowego (art. 12c)
   → DOSTAWCA USŁUG ZAUFANIA — zgłoszenie incydentu poważnego w ciągu 24 GODZIN (art. 11 ust. 1a)
   ⚠️ Terminy godzinowe biegną od WYKRYCIA — liczyć z godziną (jak zegar 72 h w RODO),
-     równoległe zgłoszenie do UODO przy danych osobowych — odrębny reżim (art. 33 RODO)
+     równoległe zgłoszenie do UODO przy danych osobowych — odrębny reżim (art. 33 RODO;
+     dostawca usług komunikacji elektronicznej: 24 h od wykrycia, art. 402 ust. 1 PKE i art. 2 rozp. (UE) 611/2013)
 
-TERMINY PRZEJŚCIOWE (⛔ art. 33 USTAWY ZMIENIAJĄCEJ 2026/252 — nie „art. 16 KSC",
-jak podawała poprzednia wersja):
-  → obowiązki z rozdziału 3 KSC — 12 miesięcy: do 3.04.2027 (art. 33 ust. 1)
+TERMINY PRZEJŚCIOWE (⛔ art. 33 USTAWY ZMIENIAJĄCEJ 2026/252 — dla podmiotów, które spełniały
+przesłanki 3.04.2026; spełniający je PÓŹNIEJ: 12 i 24 miesiące od ich spełnienia, art. 16 KSC):
+  → obowiązki z rozdziału 3 KSC — 12 miesięcy: do 3.04.2027 (art. 33 ust. 1);
+    do rozpoczęcia ich realizacji przedsiębiorca telekomunikacyjny wykonuje dotychczasowe obowiązki z działu VIIa
+    Prawa telekomunikacyjnego z 2004 r. (art. 33 ust. 5), a były operator usługi kluczowej stosuje
+    dotychczasowy system zarządzania bezpieczeństwem informacji (art. 33 ust. 6)
   → pierwszy audyt podmiotu KLUCZOWEGO (art. 15 ust. 1 KSC) — 24 miesiące: do 3.04.2028
     (art. 33 ust. 2)
   → wniosek o wpis do wykazu — według HARMONOGRAMU w komunikacie ministra ds. informatyzacji
@@ -274,9 +292,9 @@ KARY PIENIĘŻNE (art. 73 KSC w brzmieniu od 3.04.2026):
   (⛔ poprzednio: „2 % / 1,4 % rocznego OBROTU, wyższe" dla obu kategorii)
 
 Nowa ustawa o certyfikacji cyberbezpieczeństwa: Dz.U. 2025 poz. 1017
-  → Weszła w życie 28.08.2025 (✅ ELI 2026-09-16k — data ogólna; przepisy z odrębnymi
-    terminami — odczyt przy sprawie)
-  → Krajowy system certyfikacji (EUCS — European Cybersecurity Certification Scheme)
+  → Weszła w życie 28.08.2025 w całości (art. 41 — bez odrębnych terminów)
+  → Krajowy system certyfikacji cyberbezpieczeństwa: certyfikacja w europejskich programach
+    albo krajowych schematach (art. 3); EUCS to projekt programu UNIJNEGO dla chmury, nie system krajowy
 
 web_search: "nowelizacja KSC NIS2 Dz.U. 2026 poz. 252 obowiązki 2026 2027"
 ```

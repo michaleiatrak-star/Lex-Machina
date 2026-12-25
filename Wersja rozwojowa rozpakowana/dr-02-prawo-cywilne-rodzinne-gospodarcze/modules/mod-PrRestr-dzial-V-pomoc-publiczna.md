@@ -7,7 +7,7 @@
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Weryfikacja:** snapshot PDF 04.10.2026 (SHA-256 zgodny z `references/prrestr/metadata.json`); status t.j. „obowiązuje” potwierdzony w ELI 08.10.2026 ✅ [VER: isap_lookup DU/2015/978 → DU/2026/533, 2026-10-08]
 **Zmiany po t.j. w tym zakresie:** brak. Wprowadzenie do wyliczenia art. 140 ust. 1 w brzmieniu DU/2025/1085 — ujęte w t.j.
-**ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 141 --verify-online`. Akty UE, do których odsyła dział (rozp. KE 651/2014 — definicje MŚP i grupy; rozp. Rady 659/1999 — decyzje KE), oraz aktualne wytyczne KE odczytaj z EUR-Lex przed zastosowaniem; kurs EUR — średni kurs NBP z dnia złożenia planu (148), nie z pamięci.
+**ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 141 --verify-online`. Akty UE, do których odsyła dział (rozp. KE 651/2014 — definicje MŚP i grupy, od 1.01.2027 zastąpione przez (UE) 2026/2814 (art. 85), czego odesłania PrRestr jeszcze nie uwzględniają; rozp. Rady 659/1999 — decyzje KE; uchylone, odesłania czyta się jako odesłania do rozp. 2015/1589), oraz aktualne wytyczne KE odczytaj z EUR-Lex przed zastosowaniem; kurs EUR — średni kurs NBP z dnia złożenia planu (148), nie z pamięci.
 
 ---
 
@@ -68,7 +68,7 @@
 ## D. Notyfikacja i okres udzielania (art. 148–149)
 
 - **Art. 148:** pomoc **nie podlega notyfikacji KE**, gdy łącznie: zgodna z art. 141–147 (pkt 1), beneficjent to **MŚP** (pkt 2), łączna pomoc na restrukturyzację z pomocą na ratowanie / tymczasową w tym samym procesie **≤ 10 000 000 EUR** według średniego kursu NBP z **dnia złożenia planu** (pkt 3) (ust. 1); powyżej progu — MŚP traktuje się jak **dużego przedsiębiorcę** (ust. 2); zmiany z art. 147 u MŚP — bez notyfikacji (ust. 3).
-- **Art. 149:** pomoc nienotyfikowana — w okresie wskazanym w **decyzji KE** wydanej na podstawie art. 4 ust. 3 albo art. 7 ust. 3–4 **rozp. Rady 659/1999** (ustal aktualność decyzji i podstawy unijnej przed zastosowaniem).
+- **Art. 149:** pomoc nienotyfikowana — w okresie wskazanym w **decyzji KE** wydanej na podstawie art. 4 ust. 3 albo art. 7 ust. 3–4 **rozp. Rady 659/1999** (uchylone; odpowiednio art. 4 ust. 3 i art. 9 ust. 3–4 rozp. **2015/1589** — zob. jego art. 35; ustal aktualność decyzji przed zastosowaniem).
 - **Art. 139a:** uchylony.
 
 ---

@@ -1,6 +1,6 @@
 ---
 name: dr-07-zamowienia-publiczne-fundusze-ue
-version: "3.48"
+version: "3.49"
 description: "Zamówienia publiczne i fundusze UE: PZP, postępowania zakupowe, KIO, środki ochrony prawnej, finansowanie UE i powiązane zagadnienia realizacyjne."
 dependencies:
   requires:
@@ -78,7 +78,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 ## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (nieobecne — adnotacja audytowa 2026-06-14)
 
-Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Zamówienia publiczne, fundusze UE, pomoc publiczna — pojęcia (wykonawca, zamawiający, oferta, rażąco niska cena, kryteria oceny ofert) mają definicje ustawowe wprost w PZP (art. 7) i nie wymagają osobnego pliku w prawo-polskie-v2/krajowe/shared/definicje/. Żaden plik tematyczny nie obejmuje dziedziny PZP.
+Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Zamówienia publiczne, fundusze UE, pomoc publiczna — pojęcia mają podstawę wprost w PZP (wykonawca, zamawiający — art. 7; kryteria oceny ofert — art. 239 i nast.; rażąco niska cena — art. 224, bez definicji legalnej) i nie wymagają osobnego pliku w prawo-polskie-v2/krajowe/shared/definicje/. Żaden plik tematyczny nie obejmuje dziedziny PZP.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
 ## Moduły (21 łącznie — ✓ 21 OK, ☐ 0 STUB)
 
@@ -199,7 +199,7 @@ view dr-07-zamowienia-publiczne-fundusze-ue/MAPA-POKRYCIA.md
 - Wchodzi z: `prawo-polskie-v2` → `ROUTING-MAP.md` → ten skill
 - Finanse publiczne (UFP, NIK, RIO): patrz też `dr-06` → `mod-UFP-finanse-publiczne-NIK-RIO`
 - Samorząd terytorialny: `dr-08`
-- Zamówienia obronne: `dr-13`
+- Zamówienia obronne: ten skill → `mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna` (PZP dział VI)
 - Wychodzi do: `pisma-procesowe-v3` / `analiza-sadowa-v6` / `orzeczenia-sadowe-v2`
 - Weryfikacja prawa: ELI (RZĄD 1)
 - Orzecznictwo KIO: orzeczenia.uzp.gov.pl (Faza 1-K, orzeczenia-sadowe-v2) | UZP: uzp.gov.pl

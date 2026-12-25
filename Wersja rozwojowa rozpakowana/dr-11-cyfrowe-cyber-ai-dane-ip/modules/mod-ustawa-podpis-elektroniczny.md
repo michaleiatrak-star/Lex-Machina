@@ -10,7 +10,7 @@
   VER: eur-lex.europa.eu [2026-05-31]
 
 **Rozp. UE 2024/1183 (eIDAS 2.0 - nowelizacja)**
-- Opublikowane w Dz.Urz. UE L 2024/1183 (11.04.2024)
+- Rozporządzenie z 11.04.2024, opublikowane w Dz.Urz. UE L 2024/1183 z 30.04.2024 (w życie po 20 dniach)
   VER: eur-lex.europa.eu [2026-05-31]
   Nowe elementy: Europejski Portfel Tozsamosci Cyfrowej (EUDIW)
 
@@ -39,7 +39,7 @@ Uslugi kwalif.:     Kwalifikowany podpis, piecze, znacznik czasu, doreczenia
 Cel:     Europejski Portfel Tozsamosci Cyfrowej - dla wszystkich obywateli UE
 Funkcja: Przechowywanie: dowod osobisty, prawo jazdy, atrybuty zdrowotne
          Uzywanie: logowanie do uslug online (nie tylko rządowe)
-Termin:  art. 5a ust. 1 eIDAS 2.0 wymaga, aby każde państwo zapewniło co najmniej jeden EUDI Wallet **w ciągu 24 miesięcy od wejścia w życie wskazanych aktów wykonawczych** z art. 5a ust. 23 i art. 5c ust. 6; nie używaj sztywnej daty 31.12.2026 bez sprawdzenia właściwego aktu wykonawczego.
+Termin:  art. 5a ust. 1 eIDAS 2.0 wymaga, aby każde państwo zapewniło co najmniej jeden EUDI Wallet **w ciągu 24 miesięcy od wejścia w życie wskazanych aktów wykonawczych** z art. 5a ust. 23 i art. 5c ust. 6; akty te (rozp. wyk. 2024/2977, 2979–2982) ogłoszono 4.12.2024, weszły w życie 24.12.2024, więc termin upływa **24.12.2026** (nie 31.12.2026).
 
 ✅ **STATUS UE / POLSKA — VER 2026-08-28**
   → Rozporządzenie (UE) 2024/1183 (eIDAS 2.0) **obowiązuje i jest bezpośrednio stosowane**; nie jest „projektem w toku”.

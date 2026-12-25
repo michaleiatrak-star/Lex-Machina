@@ -1,8 +1,10 @@
 # mod-DE-finanse-publiczne-nik-rio-dyscyplina — Finanse publiczne, NIK, RIO i dyscyplina finansów publicznych
 
-**Akt:** UFP (ustawa o finansach publicznych) — t.j. Dz.U. 2026 poz. 1447 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 50; 2026/1590 [OD 2027-01-01: 2026/1590] — art. 53, 54).
+**Akt:** UFP (ustawa o finansach publicznych) — t.j. Dz.U. 2026 poz. 1447 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 50; 2026/1590 [OD 2027-01-01: 2026/1590] — art. 53, 54; przyszłe ujęte w t.j.: 2026/426 [OD 2027-01-01: 2026/426] — art. 175 ust. 1 pkt 1).
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
+**Akt:** UNDFP (ustawa o odpowiedzialności za naruszenie dyscypliny finansów publicznych) — t.j. Dz.U. 2025 poz. 1484.
+**Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -17,9 +19,9 @@ Moduł obejmuje finanse publiczne, budżety jednostek, dotacje, subwencje, środ
 
 ### Akty i źródła kontrolne
 - Ustawa o finansach publicznych — **t.j. Dz.U. 2026 poz. 1447** (obwieszczenie z 2.10.2026; ELI 2026-12-03); ISAP: WDU20260001447.
-- Ustawa o odpowiedzialności za naruszenie dyscypliny finansów publicznych — WDU20050140114; ISAP tekst ujednolicony opracowany 2025-10-31.
+- Ustawa o odpowiedzialności za naruszenie dyscypliny finansów publicznych — t.j. Dz.U. 2025 poz. 1484 (akt bazowy WDU20050140114).
 - Ustawa o NIK — t.j. Dz.U. 2022 poz. 623 (akt bazowy WDU19950130059; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 92 ust. 3, art. 93 ust. 1a: orzeczenia lekarza orzecznika ZUS wobec kontrolerów, art. 43 pkt 3 noweli).
-- Ustawa o regionalnych izbach obrachunkowych — WDU19920850428, tekst ujednolicony w ISAP.
+- Ustawa o regionalnych izbach obrachunkowych — t.j. Dz.U. 2025 poz. 7 (akt bazowy WDU19920850428).
 - Akty wykonawcze budżetowe i sprawozdawcze — kontrola ISAP przed użyciem.
 
 ### Zasada aktualności
@@ -113,7 +115,6 @@ Przed wygenerowaniem pisma lub analizy odpowiedz:
 ## 9. POWIĄZANIA
 
 - `dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ordynacja-podatkowa.md`
-- `dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ordynacja-podatkowa.md`
 - `dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-zamowienia-publiczne-KIO.md`
 - `dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-nadzor-wojewody-RIO-legalnosc-uchwal.md`
 
@@ -128,7 +129,7 @@ Wynik pracy modułu powinien mieć strukturę: stan faktyczny → kwalifikacja p
 Przed wygenerowaniem pisma lub analizy odpowiedz na każde pytanie:
 
 - [ ] Jaki jest tryb i organ (NIK / RIO / postępowanie dyscyplinarne / WSA)?
-- [ ] Jaki jest termin (zastrzeżenia do protokołu / odwołanie w postęp. dyscyplinarnym)?
+- [ ] Jaki jest termin (zastrzeżenia do wystąpienia: NIK 21 dni, RIO 14 dni / środek zaskarżenia w postęp. dyscyplinarnym 14 dni od doręczenia, art. 138 ust. 3 ustawy o odpowiedzialności za naruszenie dyscypliny; WYJĄTEK 7 dni: zażalenie na karę porządkową — art. 91b ust. 4, na zarządzenie o zwrocie wniosku o ukaranie — art. 112 ust. 3)?
 - [ ] Jakie przepisy zastosowane — zweryfikowane w ISAP?
 - [ ] Czy brzmienie przepisu jest aktualne na dzień czynności i orzekania?
 - [ ] Jakie fakty są udowodnione, a jakie tylko twierdzeniami strony?
@@ -152,17 +153,27 @@ sekcja 11 NIŻEJ: dotąd RIO było TYLKO WZMIANKOWANE przelotnie w
 CAŁYM module, mimo że tytuł modułu OBIECUJE "NIK-RIO")
 
 ```
-⭐⭐ ORGANIZACJA: RIO PODLEGA prezesowi RADY MINISTRÓW — organy IZBY:
-  (1) KOLEGIUM izby (prezes + CZŁONKOWIE powoływani PRZEZ prezesa
-  RM oraz sejmiki SAMORZĄDOWE), (2) KOMISJA orzekająca W sprawach O
-  naruszenie DYSCYPLINY finansów publicznych — POSIEDZENIA kolegium
+⭐⭐ ORGANIZACJA: nadzór nad RIO sprawuje MINISTER właściwy ds.
+  administracji publicznej (art. 2 ust. 1); jedynym ORGANEM izby jest
+  KOLEGIUM (art. 14): prezes + CZŁONKOWIE powoływani PRZEZ prezesa RM,
+  połowa spośród kandydatów organów stanowiących JST (art. 15); opinie
+  wydają 3-osobowe SKŁADY ORZEKAJĄCE — odwołanie do kolegium w 14 dni
+  (art. 19–20) — POSIEDZENIA kolegium
   zwoływane PRZEZ prezesa izby, NIE rzadziej niż RAZ na KWARTAŁ
 
 ⭐⭐ ZAKRES KONTROLI uchwał JST — RIO BADA uchwały organów JST W
   SPRAWACH: procedury UCHWALANIA i zmian BUDŻETU, zaciągania
   ZOBOWIĄZAŃ wpływających NA wysokość DŁUGU publicznego JST i
   udzielania POŻYCZEK, zasad i zakresu PRZYZNAWANIA dotacji,
-  podatków/opłat LOKALNYCH, absolutorium
+  podatków/opłat LOKALNYCH, absolutorium, wieloletniej prognozy finansowej
+  i jej zmian (art. 11 ust. 1)
+⭐⭐ WYSTĄPIENIE POKONTROLNE RIO (NIE mylić z trybem NIK z sekcji 11):
+  zastrzeżenia do kolegium za pośrednictwem prezesa izby w **14 DNI** od
+  otrzymania, tylko z zarzutem naruszenia prawa (błędna wykładnia lub
+  zastosowanie); odpowiedź o wykonaniu wniosków — **30 DNI** (art. 9); zastrzeżenie
+  zawiesza ten termin tylko co do wniosków nim objętych (ust. 5)
+⭐ ROZSTRZYGNIĘCIE NADZORCZE wobec gminy: skarga do WSA w **30 DNI** od
+  doręczenia (art. 98 ustawy o samorządzie gminnym)
 
 ⭐ KRYTERIA kontroli: ZGODNOŚĆ Z PRAWEM + zgodność DOKUMENTACJI ze
   stanem FAKTYCZNYM — DLA zadań Z zakresu administracji RZĄDOWEJ
@@ -182,8 +193,8 @@ CAŁYM module, mimo że tytuł modułu OBIECUJE "NIK-RIO")
   → ⭐ ZAWIESZENIE terminu: WSKAZANIE nieprawidłowości ZAWIESZA bieg
     **30-DNIOWEGO** terminu Z art. 91 ustawy O samorządzie gminnym
     (analogicznie art. 79 ustawy O samorządzie powiatowym, art. 82
-    ustawy O samorządzie województwa) — dotyczącego SKUTKÓW
-    sprzeczności uchwał Z prawem
+    ustawy O samorządzie województwa) na orzeczenie o nieważności
+    uchwały — na okres NIE DŁUŻSZY niż 30 dni (art. 12 ust. 4 ustawy o RIO)
 
 ⭐⭐⭐ NAJMOCNIEJSZE UPRAWNIENIE ZASTĘPCZE — USTALENIE BUDŻETU PRZEZ
   IZBĘ ZAMIAST JST:
@@ -211,7 +222,8 @@ CAŁYM module, mimo że tytuł modułu OBIECUJE "NIK-RIO")
   opiniodawczej — W RAZIE potrzeby WSKAZANIA powtarzających SIĘ
   nieprawidłowości LUB zagrożenia NIEWYKONANIA ustawowych zadań —
   izba PRZEDSTAWIA raport — decyzję O sporządzeniu, ZAKRES i termin
-  USTALA kolegium izby uchwałą
+  USTALA kolegium izby uchwałą; zastrzeżenia JST do kolegium — 30 dni od
+  otrzymania raportu (ust. 4)
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst ustawy o RIO (lexlege.pl, rio.gov.pl — Krajowa Rada RIO) oraz
@@ -257,17 +269,19 @@ Kontroler PRZYGOTOWUJE wystąpienie pokontrolne, KTÓRE ZAWIERA:
   □ Prezes NBP, kierownicy NACZELNYCH/CENTRALNYCH organów administracji
     rządowej, kierownicy PODMIOTÓW o SZCZEGÓLNYM statusie (art. 4 ust.
     1 ustawy o NIK) → zastrzeżenia SKŁADA SIĘ do PREZESA Najwyższej
-    Izby Kontroli BEZPOŚREDNIO (NIE do Kolegium NIK, jak WCZEŚNIEJ
-    przed nowelizacją z 2010 r.)
+    Izby Kontroli BEZPOŚREDNIO; Prezes przekazuje je KOLEGIUM NIK, które je
+    rozpatruje (art. 57, art. 23 ust. 4)
 □ ⭐ MOŻLIWA ODMOWA PRZYJĘCIA zastrzeżeń — gdy: zgłoszone przez OSOBĘ
   NIEUPRAWNIONĄ, PO UPŁYWIE terminu (21 dni), LUB są NIEDOPUSZCZALNE z
-  mocy ustawy — na POSTANOWIENIE o odmowie przyjęcia PRZYSŁUGUJE
-  ZAŻALENIE do Prezesa NIK
-□ ROZPATRZENIE zastrzeżeń: przez KOMISJĘ ROZSTRZYGAJĄCĄ (skład
-  3-OSOBOWY) — o TERMINIE posiedzenia ZAWIADAMIA SIĘ OBIE strony
+  mocy ustawy — na POSTANOWIENIE dyrektora o odmowie przyjęcia
+  PRZYSŁUGUJE ZAŻALENIE do Prezesa NIK (nie dotyczy odmowy Prezesa wobec
+  podmiotów z art. 54 ust. 3)
+□ ROZPATRZENIE zastrzeżeń zwykłych jednostek: przez KOMISJĘ ROZSTRZYGAJĄCĄ
+  (zespół orzekający, 3-OSOBOWY) — o TERMINIE posiedzenia ZAWIADAMIA SIĘ OBIE strony
   (kontrolującą i kontrolowaną)
-□ ⭐ Przewodniczący komisji MOŻE zarządzić rozpatrzenie na POSIEDZENIU
-  NIEJAWNYM, jeśli UZNA zastrzeżenia za W PEŁNI uzasadnione
+□ ⭐ Na POSIEDZENIU NIEJAWNYM zespół orzekający może tylko UWZGLĘDNIĆ
+  zastrzeżenia W CAŁOŚCI (art. 61 ust. 2); poza tym posiedzenie jest jawne
+  dla stron
 □ UCHWAŁA komisji jest OSTATECZNA, DORĘCZANA WRAZ z uzasadnieniem
   zgłaszającemu — zgodnie z uchwałą DYREKTOR jednostki kontrolnej NIK
   DOKONUJE ZMIAN w wystąpieniu pokontrolnym
@@ -284,13 +298,14 @@ całości albo zmienionego wystąpienia). Sztywnego terminu „30 dni” ustawa 
 przewiduje (ksiegowosc.infor.pl — błędnie). (Rozbieżność zamknięta — zgł. #168.)
 
 □ NIEZALEŻNIE od dokładnego terminu — MECHANIZM jest JASNY: kierownik
-  jednostki kontrolowanej (lub organ, KTÓREMU przekazano wystąpienie)
-  jest OBOWIĄZANY poinformować NIK o SPOSOBIE wykorzystania uwag i
+  jednostki kontrolowanej (a jednostka nadrzędna lub właściwy organ
+  powiadomiony przez Prezesa NIK — w terminie przez niego wyznaczonym,
+  min. 14 dni, art. 62a) jest OBOWIĄZANY poinformować NIK o SPOSOBIE wykorzystania uwag i
   WYKONANIA wniosków ORAZ o PODJĘTYCH działaniach LUB przyczynach ICH
   NIEPODJĘCIA
 □ ⭐ JEŚLI zgłoszono zastrzeżenia — TERMIN na tę informację LICZY SIĘ
-  DOPIERO od dnia OTRZYMANIA OSTATECZNEJ uchwały komisji/Kolegium (NIE
-  od pierwotnego doręczenia wystąpienia)
+  DOPIERO od dnia OTRZYMANIA uchwały o ODDALENIU zastrzeżeń w całości
+  albo ZMIENIONEGO wystąpienia (NIE od pierwotnego doręczenia wystąpienia)
 ```
 
 ### 11.4 Rodzaje kontroli NIK (kontekst dla oceny sprawy)

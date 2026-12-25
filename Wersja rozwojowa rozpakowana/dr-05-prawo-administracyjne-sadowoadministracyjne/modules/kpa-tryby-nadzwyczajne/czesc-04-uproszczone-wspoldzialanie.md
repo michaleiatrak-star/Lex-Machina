@@ -38,6 +38,8 @@ nowelizacji obowiązującej OD 1 czerwca 2017 r.)
   podanie Z wykorzystaniem urzędowego FORMULARZA, wskazując
   okoliczności ISTOTNE dla sprawy oraz PRZEDSTAWIAJĄC dowody razem
   Z żądaniem wszczęcia POSTĘPOWANIA
+  ⭐⭐ §4: PO złożeniu podania na FORMULARZU strona NIE może później
+    zgłaszać NOWYCH żądań — wszystkie żądania wpisz od razu
 
 ⭐⭐⭐ ART. 163d — "WENTYL bezpieczeństwa" przy nowych OKOLICZNOŚCIACH:
   GDY uwzględnienie nowych okoliczności POWOŁANYCH przez stronę W
@@ -51,10 +53,12 @@ nowelizacji obowiązującej OD 1 czerwca 2017 r.)
   §1: dowody OGRANICZONE do TYCH zgłoszonych przez STRONĘ razem Z
     żądaniem wszczęcia, ORAZ dowodów MOŻLIWYCH do ustalenia NA
     podstawie danych, KTÓRYMI już DYSPONUJE organ
-  §2: NIE stosuje się art. 81 (⭐ przepis o OBOWIĄZKU umożliwienia
-    stronie WYPOWIEDZENIA się co DO zebranych dowodów PRZED wydaniem
-    decyzji — WYŁĄCZENIE tej gwarancji JEST istotą przyspieszenia
-    trybu)
+  §2: NIE stosuje się art. 81 (⭐ okoliczność faktyczna uznana za
+    UDOWODNIONĄ tylko, gdy strona miała możność WYPOWIEDZIEĆ się co DO
+    dowodów); sam art. 163e NIE wyłącza art. 10 § 1, ale w postępowaniu
+    uproszczonym stosuje się przepisy o milczącym załatwieniu sprawy,
+    chyba że przepis szczególny stanowi inaczej (art. 163b § 3), a te
+    wyłączają art. 10 i art. 79a (art. 122d § 1)
 
 ⭐ ART. 163f — UZASADNIENIE uproszczone: uzasadnienie DECYZJI może
   OGRANICZAĆ się do wskazania FAKTÓW uznanych za UDOWODNIONE oraz
@@ -96,7 +100,7 @@ komentarz UWM Olsztyn — krytyczna ocena ograniczenia z art. 163b §2).
 
 ---
 
-## 6a1. ⭐⭐⭐ WSPÓŁDZIAŁANIE ORGANÓW (Dział II, Rozdział 5a, art.
+## 6a1. ⭐⭐⭐ WSPÓŁDZIAŁANIE ORGANÓW (Dział II, Rozdział 7, art.
 106-106a KPA) — dodano 2026-08-13, uzupełnienie luki z audytu
 pokrycia KPA — dotąd CAŁKOWICIE nieobecne, mimo że TO CZĘSTA
 praktyczna przyczyna PRZEDŁUŻENIA postępowania (uzgodnienia,
@@ -141,8 +145,10 @@ ponaglenia (art. 106 §6, powiązanie Z sekcją 5 wyżej)
   WSPÓŁDZIAŁAJĄCEGO, Z którym NALEŻY uzgodnić decyzję (LUB wydać
   decyzję PO uzgodnieniu) — JEST WIĄŻĄCE dla organu DECYDUJĄCEGO —
   naruszenie art. 106 (np. WYDANIE decyzji BEZ wymaganego
-  stanowiska, LUB WBREW stanowisku WIĄŻĄCEMU) stanowi PODSTAWĘ
-  skargi do WSA
+  stanowiska, LUB WBREW stanowisku WIĄŻĄCEMU) podnosi się w ODWOŁANIU,
+  a dopiero PO jego wyczerpaniu w skardze do WSA (art. 52 PPSA);
+  decyzja OSTATECZNA wydana BEZ wymaganego stanowiska — także podstawa
+  WZNOWIENIA (art. 145 §1 pkt 6)
 
 ⭐⭐⭐ ART. 106 §6 — BEZCZYNNOŚĆ organu WSPÓŁDZIAŁAJĄCEGO: W
   przypadku NIEZAJĘCIA stanowiska w TERMINIE z §3 — STOSUJE się
@@ -178,11 +184,12 @@ ponaglenia (art. 106 §6, powiązanie Z sekcją 5 wyżej)
   □ Czy STRONA została zawiadomiona O wystąpieniu do INNEGO organu
     (art. 106 §2)
   □ Czy upłynęły 2 TYGODNIE bez stanowiska — jeśli TAK, rozważ
-    ponaglenie SKIEROWANE do organu WSPÓŁDZIAŁAJĄCEGO
+    ponaglenie NA bezczynność organu WSPÓŁDZIAŁAJĄCEGO (wnoszone za jego
+    pośrednictwem do organu WYŻSZEGO stopnia, art. 37 §3)
   □ Czy stanowisko ZOSTAŁO wydane w FORMIE postanowienia Z
     uzasadnieniem — czy PRZYSŁUGUJE i czy WNIESIONO zażalenie
   □ Czy decyzja KOŃCOWA jest ZGODNA ze stanowiskiem WIĄŻĄCYM (jeśli
-    NIE — podstawa skargi DO WSA)
+    NIE — zarzut odwołania, a po nim skargi DO WSA)
 
 Potwierdzone w 8+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 106 i 106a (arslege.pl, lexlege.pl [×2], przepisy.gofin.pl

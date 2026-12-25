@@ -1,6 +1,6 @@
 ---
 name: dr-16-pisma-strategia-dowody-orzecznictwo
-version: "3.32"
+version: "3.34"
 description: "Pisma, strategia, dowody i orzecznictwo: routing narzędzi procesowych, analiza dowodowa, research orzeczeń, kalkulatory i wsparcie budowy strategii sprawy."
 dependencies:
   requires:
@@ -168,7 +168,7 @@ PRAWO MATERIALNE I USTROJOWE — ZASTOSOWANIE PROCESOWE:
                archiwizacja elektroniczna, akta osobowe, dowodzenie dokumentem archiwalnym)
 
   [✓] OK    mod-ustawa-obywatelstwo-paszporty-ewidencja
-              (Ustawa o obywatelstwie polskim — Dz.U. 2024 poz. 80 ze zm.;
+              (Ustawa o obywatelstwie polskim — Dz.U. 2025 poz. 1611 t.j.;
                ustawa o dokumentach paszportowych; ustawa o ewidencji ludności;
                ustawa o dowodach osobistych; Prawo o aktach stanu cywilnego;
                KPA/PPSA i przepisy konsularne;

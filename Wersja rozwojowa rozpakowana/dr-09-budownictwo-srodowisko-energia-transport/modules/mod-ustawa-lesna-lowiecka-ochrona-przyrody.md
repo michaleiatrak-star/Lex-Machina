@@ -1,4 +1,4 @@
-# mod-CP-lesne-lowieckie-przyroda.md — Prawo leśne, łowieckie i ochrona przyrody
+# mod-ustawa-lesna-lowiecka-ochrona-przyrody.md — Prawo leśne, łowieckie i ochrona przyrody
 
 **Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
@@ -181,6 +181,7 @@ Przed odpowiedzią lub pismem zastosuj:
 - [ ] Wersja temporalna: stan prawny na dzień zdarzenia i na dzień orzekania?
 - [ ] Właściwy organ (zarząd/decyzja/kontrola) ustalony?
 - [ ] Termin na odwołanie (14 dni) i na skargę do WSA (30 dni) obliczony?
+- [ ] Szkody łowieckie — inny tryb: odwołanie do nadleśniczego PGL LP 7 dni od PODPISANIA protokołu (art. 46d ust. 1 PrLow); decyzja nadleśniczego ostateczna (art. 46e ust. 2), dalej powództwo do sądu w 3 miesiące od doręczenia (art. 46e ust. 4), nie skarga do WSA → `mod-szkody-lowieckie-szacowanie-odszkodowanie.md`
 - [ ] Brzmienie przepisów ze źródeł, nie z pamięci modelu?
 - [ ] Ryzyka formalne i procesowe ocenione?
 

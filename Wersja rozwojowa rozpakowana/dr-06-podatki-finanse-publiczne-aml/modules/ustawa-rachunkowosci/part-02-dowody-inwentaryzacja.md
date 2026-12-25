@@ -1,6 +1,6 @@
 # Ustawa o rachunkowości — część 2: dowody księgowe, inwentaryzacja
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 
@@ -41,8 +41,9 @@
   → DOWODY KORYGUJĄCE poprzednie zapisy (art. 20 ust. 3 pkt 2)
   → DOWODY ROZLICZENIOWE — UJMUJĄ dokonane WCZEŚNIEJ
     zapisy ZGODNIE Z NOWYMI kryteriami klasyfikacyjnymi
-  → ⭐⭐ DOWODY ZASTĘPCZE — WYSTAWIANE W ZASTĘPSTWIE do CZASU
-    otrzymania dowodu zewnętrznego OBCEGO — art. 20 ust. 4: KIEROWNIK
+  → ⭐⭐ DOWODY ZASTĘPCZE — (a) TYMCZASOWE: WYSTAWIANE do CZASU
+    otrzymania dowodu zewnętrznego OBCEGO (art. 20 ust. 3 pkt 3);
+    (b) gdy dowodu NIE DA SIĘ uzyskać — art. 20 ust. 4: KIEROWNIK
     jednostki MOŻE zezwolić NA udokumentowanie operacji ZA POMOCĄ
     dowodu zastępczego, SPORZĄDZONEGO PRZEZ osoby DOKONUJĄCE tych
     operacji — ALE TYLKO W RAZIE UZASADNIONEGO BRAKU MOŻLIWOŚCI
@@ -74,16 +75,13 @@
      ujęcia w księgach — W praktyce CZĘSTO w formie "STEMPLA
      DEKRETACYJNEGO"
 
-⭐ WYJĄTEK OD OBOWIĄZKU PODPISÓW/DEKRETACJI (art. 21 ust. 1a): MOŻNA
-  NIE UMIESZCZAĆ na dowodzie PODPISU wystawcy ORAZ osoby PRZYJMUJĄCEJ/
-  wydającej SKŁADNIKI, A TAKŻE stwierdzenia DEKRETACJI — TYLKO GDY
-  dowód NIE DOKUMENTUJE (1) przekazania/przejęcia SKŁADNIKA aktywów,
-  (2) przeniesienia PRAWA własności/użytkowania wieczystego GRUNTU,
-  ORAZ (3) NIE JEST dowodem ZASTĘPCZYM — ⚠️ CZYLI: DLA "zwykłych",
-  RUTYNOWYCH dowodów (faktury zwykłe, RACHUNKI) TE elementy MOGĄ
-  ZOSTAĆ pominięte PRZY SPEŁNIENIU dodatkowych, TECHNICZNYCH
-  warunków — DLA transakcji majątkowych/zastępczych — WYMÓG
-  POZOSTAJE bezwzględny
+⭐ WYJĄTKI: (1) art. 21 ust. 1a — MOŻNA POMINĄĆ dane z pkt 1–3 i 5, w
+  tym PODPISY, jeżeli wynika to z ODRĘBNYCH PRZEPISÓW, a DEKRETACJĘ
+  (pkt 6), jeżeli wynika to z TECHNIKI dokumentowania zapisów;
+  (2) art. 21 ust. 4 — PODPISY można ZASTĄPIĆ ZNAKAMI pozwalającymi
+  ustalić te osoby, chyba że dowód dokumentuje przekazanie/przejęcie
+  SKŁADNIKA aktywów, przeniesienie własności/użytkowania wieczystego
+  GRUNTU albo jest dowodem ZASTĘPCZYM
 
 ⭐ DOWODY W WALUCIE OBCEJ (art. 21): dowód OPIEWAJĄCY NA walutę
   OBCĄ MUSI zawierać PRZELICZENIE jego wartości NA walutę POLSKĄ
@@ -102,7 +100,10 @@
   → KOMPLETNE — zawierające CO NAJMNIEJ dane OKREŚLONE w art. 21
   → WOLNE OD BŁĘDÓW rachunkowych
   → ⚠️ NIEDOPUSZCZALNE: dokonywanie W dowodach WYMAZYWANIA i
-    PRZERÓBEK — ⭐ TO ODNOSI SIĘ bezpośrednio do POJĘCIA "księgi
+    PRZERÓBEK. KOREKTA (art. 22 ust. 2–3): dowód zewnętrzny — przez
+    wysłanie kontrahentowi dokumentu ze sprostowaniem; dowód wewnętrzny —
+    skreślenie z zachowaniem czytelności, treść poprawna, data i podpis
+    — ⭐ TO ODNOSI SIĘ bezpośrednio do POJĘCIA "księgi
     NIERZETELNEJ" z art. 53 §22 KKS (sekcja 5 w pliku
     `part-05-sankcje-skonsolidowane.md`) —
     NARUSZENIE tego wymogu MOŻE PROWADZIĆ wprost do sankcji
@@ -125,7 +126,9 @@ dodano 2026-08-11, na żądanie użytkownika)
 ⭐ PODSTAWOWA ZASADA CZASOWA: inwentaryzację przeprowadza się CO DO
   ZASADY NA OSTATNI DZIEŃ każdego roku obrotowego — CEL: USTALENIE
   i SPRAWDZENIE stanu aktywów/pasywów PRZED sporządzeniem rocznego
-  sprawozdania finansowego
+  sprawozdania finansowego. TAKŻE na dzień ZAKOŃCZENIA działalności i na
+  dzień POPRZEDZAJĄCY postawienie w stan LIKWIDACJI lub ogłoszenie
+  UPADŁOŚCI (art. 26 ust. 4; odstąpienie — ust. 5)
 
 ⭐⭐⭐ TRZY METODY INWENTARYZACJI (art. 26 ust. 1) — RÓŻNE metody DLA
   RÓŻNYCH kategorii składników:
@@ -141,8 +144,11 @@ dodano 2026-08-11, na żądanie użytkownika)
      NAJTRUDNIEJSZA, najbardziej PRACOCHŁONNA i czasochłonna metoda
      — dotyczy GŁÓWNIE składników MIERZALNYCH/POLICZALNYCH,
      dokumentowana ARKUSZEM spisu z natury
-  2) POTWIERDZENIE SALD — Z BANKAMI i KONTRAHENTAMI — DLA
-     należności/ZOBOWIĄZAŃ
+  2) POTWIERDZENIE SALD — Z BANKAMI i KONTRAHENTAMI — DLA środków na
+     rachunkach, NALEŻNOŚCI, pożyczek i składników powierzonych
+     kontrahentom; NIE dla należności spornych i wątpliwych ani
+     rozrachunków z osobami nieprowadzącymi ksiąg (te i ZOBOWIĄZANIA —
+     metoda 3)
   3) WERYFIKACJA — POROWNANIE danych Z KSIĄG z ODPOWIEDNIMI
      dokumentami — DLA składników, KTÓRYCH NIE MOŻNA zinwentaryzować
      inną METODĄ (np. grunty, WARTOŚCI niematerialne, rozrachunki
@@ -172,7 +178,9 @@ dodano 2026-08-11, na żądanie użytkownika)
 
 ⭐ SZCZEGÓLNY TERMIN — METODA POTWIERDZENIA SALD: uzgodnienie sald
   PRZEPROWADZA SIĘ W OKRESIE OD **1 PAŹDZIERNIKA** roku obrotowego
-  DO **15 STYCZNIA** roku KOLEJNEGO — DOKUMENTOWANE m.in. wydrukami
+  DO **15 STYCZNIA** roku KOLEJNEGO (przy roku kalendarzowym; art. 26
+  ust. 3 pkt 1), ale AKTYWA PIENIĘŻNE, w tym rachunki bankowe — na
+  dzień BILANSOWY — DOKUMENTOWANE m.in. wydrukami
 
 ⭐⭐ DOKUMENTOWANIE WYNIKÓW (art. 27):
   1) PRZEPROWADZENIE i WYNIKI inwentaryzacji NALEŻY odpowiednio
@@ -186,20 +194,20 @@ dodano 2026-08-11, na żądanie użytkownika)
 ⭐ WAŻNA WSKAZÓWKA METODOLOGICZNA: SAMA ustawa NIE ZAWIERA zasad
   OPISUJĄCYCH TECHNIKI przeprowadzania inwentaryzacji (JAK dokładnie
   powołać komisję, OZNACZYĆ pola SPISOWE, itd.) — TE szczegóły
-  ZAWARTE SĄ w POMOCNICZYM Krajowym Standardzie Rachunkowości (KSR)
-  NR 12 "Inwentaryzacja drogą spisu Z NATURY zapasów materiałów,
-  towarów, wyrobów gotowych i PÓŁPRODUKTÓW" — WYDANYM PRZEZ Komitet
-  Standardów Rachunkowości (patrz sekcja 2 w pliku indeksu głównego
+  ZAWARTE SĄ w POMOCNICZYM STANOWISKU Komitetu Standardów Rachunkowości
+  w sprawie inwentaryzacji drogą spisu Z NATURY zapasów materiałów,
+  towarów, wyrobów gotowych i PÓŁPRODUKTÓW (uchwała nr 5/2016 z
+  26.04.2016, Dz. Urz. MF z 2016 r. poz. 55; to NIE jest KSR) (patrz sekcja 2 w pliku indeksu głównego
   mod-ustawa-rachunkowosci.md — możliwość
   STOSOWANIA w sprawach nieuregulowanych ustawą)
 
-⭐ ELASTYCZNOŚĆ TERMINU ROZPOCZĘCIA: OD 1.10.2018 R. MOŻNA
-  ROZPOCZĄĆ inwentaryzację NIEKTÓRYCH składników aktywów WCZEŚNIEJ
-  W CIĄGU roku (⚠️ dokładny mechanizm tej zmiany NIE w pełni
-  zweryfikowany, sygnalizowany JAKO punkt startowy)
+⚠️ TERMIN ROZPOCZĘCIA: dla składników z art. 26 ust. 3 pkt 1 NIE
+  WCZEŚNIEJ niż 3 MIESIĄCE przed końcem roku; w dowolnym czasie w
+  cyklu — tylko składniki z pkt 2–5
 
 ⭐ MOŻLIWOŚĆ INWENTARYZACJI CIĄGŁEJ zapasów: jednostka MOŻE (POD
-  WARUNKIEM spełnienia dodatkowych wymogów) ZMIENIĆ sposób
+  WARUNKIEM strzeżonego składowiska i ewidencji ilościowo-wartościowej,
+  art. 26 ust. 3 pkt 2) ZMIENIĆ sposób
   inwentaryzacji zapasów Z przeprowadzanej CO ROKU NA inwentaryzację
   CIĄGŁĄ raz NA 2 lata
 

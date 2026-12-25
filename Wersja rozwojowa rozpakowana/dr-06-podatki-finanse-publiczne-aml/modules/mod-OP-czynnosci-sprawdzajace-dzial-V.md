@@ -1,7 +1,7 @@
 # mod-OP-czynnosci-sprawdzajace-dzial-V.md — Ordynacja podatkowa, Dział V
 
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -57,11 +57,13 @@ KONTROLI PODATKOWEJ
     zamkniętym katalogiem uprawnień kontrolera
   - ⭐⭐⭐ NAJWAŻNIEJSZA RÓŻNICA PRAKTYCZNA: w trakcie czynności
     sprawdzających podatnik MOŻE złożyć KOREKTĘ deklaracji ze
-    SKUTKIEM PRAWNYM — w trakcie kontroli podatkowej korekta w zakresie
-    objętym kontrolą JEST ZAWIESZONA (nie wywołuje skutków prawnych,
+    SKUTKIEM PRAWNYM — w trakcie kontroli podatkowej LUB POSTĘPOWANIA
+    PODATKOWEGO korekta w zakresie nimi objętym JEST ZAWIESZONA (art. 81b) (nie wywołuje skutków prawnych,
     dopóki kontrola trwa). To czyni czynności sprawdzające
     "łagodniejszym" etapem — podatnik zachowuje możliwość samodzielnej
-    naprawy błędu
+    naprawy błędu. ⛔ WYJĄTEK — pożyczka niezgłoszona do PCC: zapłata zwykłej stawki
+    (dziś 0,5% — art. 7 ust. 1 pkt 4; w sprawie NSA 2%) po pierwszej czynności sprawdzającej nie chroni przed stawką 20%
+    (art. 7 ust. 5 ustawy o PCC; NSA II FSK 985/15)
   - Okres oczekiwania na wynik czynności sprawdzających NIE WLICZA SIĘ
     do czasu trwania równoległej kontroli podatkowej ani nie wymaga jej
     zawieszenia
@@ -95,8 +97,10 @@ KWOTOWY
   §3: podatnik NIEZGADZAJĄCY SIĘ na korektę MOŻE WNIEŚĆ SPRZECIW do
     organu, który jej dokonał — TERMIN 14 DNI od doręczenia
     informacji z §2; do 30.09.2026: od doręczenia uwierzytelnionej
-    kopii (⭐⭐⭐ termin zawity — analogicznie do innych
-    14-dniowych terminów w Op, np. odwołanie art. 223)
+    kopii (⭐⭐⭐ po jego upływie korekta wywołuje skutki; NIE zakładaj
+    przywrócenia terminu — art. 280 OP nie odsyła do rozdz. 7 działu IV
+    (art. 162); wniosek z art. 162 składaj tylko ostrożnościowo, a wynik
+    podważaj własną korektą deklaracji, art. 81 OP)
   §3 zd. 2: WNIESIENIE SPRZECIWU ANULUJE korektę dokonaną przez organ (⭐
     skutek radykalny — korekta organu przestaje istnieć, sprawa wraca
     do stanu sprzed korekty)
@@ -117,7 +121,12 @@ KWOTOWY
 ## 3. ⭐⭐⭐ WEZWANIE DO WYJAŚNIEŃ LUB ZŁOŻENIA DEKLARACJI (art. 274a)
 
 ```
-⭐⭐⭐ ART. 274a §1 — NIEZŁOŻENIE deklaracji mimo obowiązku: organ MOŻE
+⭐⭐⭐ ART. 274b — ZWROT PODATKU WYMAGAJĄCY DODATKOWEGO SPRAWDZENIA: organ
+  może postanowieniem przedłużyć termin zwrotu do czasu zakończenia
+  czynności sprawdzających; na to postanowienie SŁUŻY ZAŻALENIE
+  (7 dni od doręczenia — art. 236 § 2 pkt 1 OP)
+
+⭐⭐⭐ ART. 274a §1 — NIEZŁOŻENIE deklaracji lub sprawozdania finansowego mimo obowiązku: organ MOŻE
   ZAŻĄDAĆ złożenia WYJAŚNIEŃ w sprawie przyczyn niezłożenia LUB WEZWAĆ
   do jej ZŁOŻENIA
 
@@ -136,7 +145,8 @@ KWOTOWY
 ⭐⭐ ART. 275 §1 — jeżeli z deklaracji WYNIKA, że podatnik SKORZYSTAŁ z
   ULGI PODATKOWEJ (definicja ulgi: art. 3 pkt 6 Op — zwolnienia,
   odliczenia, obniżki, zmniejszenia obniżające podstawę/wysokość
-  podatku, Z WYJĄTKIEM odliczenia VAT naliczonego od należnego) — organ
+  podatku, Z WYJĄTKIEM odliczenia VAT naliczonego od należnego i innych
+  odliczeń stanowiących element konstrukcji VAT) — organ
   MOŻE zwrócić się o OKAZANIE dokumentów LUB złożenie FOTOKOPII
   dokumentów, których posiadania w OKREŚLONYM CZASIE wymaga przepis
   prawa
@@ -153,8 +163,8 @@ KWOTOWY
   zwykłych czynnościach sprawdzających — ale warunkowane zgodą,
   odmienne od bezwzględnego obowiązku udostępnienia dokumentów)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: dokładna treść art. 276 §2-5 (przebieg
-  oględzin, protokół, konsekwencje odmowy zgody).
+⭐ ART. 276 §2-5: termin oględzin uzgadnia się z podatnikiem, z czynności
+  sporządza się protokół; przepis nie przewiduje sankcji za odmowę zgody.
 ```
 
 ## 5. ⭐⭐⭐ KONTROLA KRZYŻOWA (art. 274c) — PUŁAPKA PRAKTYCZNA
@@ -165,11 +175,14 @@ KWOTOWY
   czynnościami sprawdzającymi!), może ZAŻĄDAĆ od KONTRAHENTÓW podatnika
   wykonujących DZIAŁALNOŚĆ GOSPODARCZĄ przedstawienia dokumentów, w
   zakresie OBJĘTYM kontrolą/postępowaniem, w celu sprawdzenia ich
-  PRAWIDŁOWOŚCI i RZETELNOŚCI
+  PRAWIDŁOWOŚCI i RZETELNOŚCI, oraz wyciągu z ksiąg w formacie JPK, na
+  własny koszt kontrahenta (pkt 2, §1b). ⛔ Dotyczy to też podmiotów
+  POŚREDNICH w łańcuchu dostaw tego samego towaru lub usługi, ale tylko
+  co do dokumentów tej dostawy lub usługi (§1c)
 
 ⭐⭐⭐ KLUCZOWA PUŁAPKA PRAKTYCZNA (⭐⭐⭐ potwierdzona wprost orzecznictwem
-  — WSA Warszawa 20.11.2018, III SA/Wa 1251/18 [potwierdzone wtórnie:
-  poradnikprzedsiebiorcy.pl, 2026-12-23; CBOSA niedostępna]): mimo że art. 274c formalnie
+  — WSA Warszawa 20.11.2018, III SA/Wa 1251/18, prawomocny [pełny tekst:
+  anylawyer.com, 2026-12-24; postępowanie kasacyjne umorzone, I FSK 1261/19]): mimo że art. 274c formalnie
   MIEŚCI SIĘ w Dziale V ("Czynności sprawdzające"), sama kontrola
   krzyżowa NIE JEST DOPUSZCZALNA, jeżeli u podatnika A prowadzone są
   WYŁĄCZNIE czynności sprawdzające (bez równoległej kontroli podatkowej

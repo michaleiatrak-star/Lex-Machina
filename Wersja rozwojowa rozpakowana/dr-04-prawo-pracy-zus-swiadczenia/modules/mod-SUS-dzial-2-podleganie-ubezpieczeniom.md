@@ -1,7 +1,8 @@
 # mod-SUS-dzial-2-podleganie-ubezpieczeniom
 
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci)).
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, a jako brzmienie przyszłe t.j. drukuje [OD 2027-01-01: 2026/26] art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** PrPrzeds (Prawo przedsiębiorców) — t.j. Dz.U. 2026 poz. 1484 (stan 2026-10-28; obejmuje 2025/1795, 2025/1826 i 2026/507 — art. 5 ust. 2, art. 17 ust. 1 w brzmieniu od 2026-10-14; zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542] — art. 47 ust. 1c (dod.: bez okresowej analizy prawdopodobieństwa naruszenia prawa przy kontroli warunków decyzji o wsparciu z ustawy o wspieraniu nowych inwestycji); ELI 2026-12-16).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -34,7 +35,12 @@ Z JAKIEGO tytułu. Zamyka F-72.
     zlecenia lub inną umowę o świadczenie usług, do której stosuje
     się przepisy o zleceniu (pkt 4) — ORAZ osoby z nimi
     WSPÓŁPRACUJĄCE
-  - osobami prowadzącymi POZAROLNICZĄ DZIAŁALNOŚĆ (przedsiębiorcy)
+  - osobami prowadzącymi POZAROLNICZĄ DZIAŁALNOŚĆ (przedsiębiorcy);
+    WYJĄTEK „ulga na start”: przez 6 miesięcy od podjęcia działalności po raz
+    pierwszy albo po co najmniej 60 miesiącach przerwy brak obowiązkowych
+    ubezpieczeń społecznych, o ile nie pracuje się dla byłego pracodawcy w tym
+    samym zakresie; można zrezygnować przez zgłoszenie (art. 8 ust. 6a; art. 18
+    ust. 1–2 Prawa przedsiębiorców, t.j. Dz.U. 2026 poz. 1484)
   - DOKTORANTAMI otrzymującymi stypendium doktoranckie (pkt 7b)
   - MARYNARZAMI (pkt 24), małżonkiem Prezydenta RP (pkt 23), osobami
     na urlopie wychowawczym lub pobierającymi zasiłek macierzyński
@@ -76,7 +82,9 @@ Z JAKIEGO tytułu. Zamyka F-72.
 
 ```
 ⭐⭐⭐ ART. 8 — dla celów ubezpieczeń społecznych za PRACOWNIKA uważa
-  się OSOBĘ POZOSTAJĄCĄ w stosunku pracy — ALE ustawa ROZSZERZA to
+  się OSOBĘ POZOSTAJĄCĄ w stosunku pracy (wyjątek: osoba spełniająca
+  kryteria osoby współpracującej z ust. 11, np. małżonek pracodawcy we
+  wspólnym gospodarstwie — traktowana jako współpracująca, ust. 2) — ALE ustawa ROZSZERZA to
   pojęcie w konkretnych sytuacjach (⭐ NAJWAŻNIEJSZA praktycznie
   konsekwencja): jeżeli osoba wykonuje na rzecz WŁASNEGO pracodawcy
   (z którym pozostaje w stosunku pracy) UMOWĘ ZLECENIA/AGENCYJNĄ/INNĄ
@@ -115,8 +123,8 @@ pytanie w tej materii
   3) etat z wynagrodzeniem < PŁACY MINIMALNEJ + zlecenie → obowiązkowe
      składki z OBU tytułów łącznie (etat + zlecenie)
   4) uczeń/student < 26 lat na etacie + zlecenie z innym podmiotem →
-     analogicznie do pkt 2, niezależnie od wysokości wynagrodzenia z
-     etatu (⭐ status ucznia/studenta wpływa TYLKO na samo zlecenie —
+     ze zlecenia BRAK składek społecznych i zdrowotnej, niezależnie od
+     wysokości wynagrodzenia z etatu (⭐ status ucznia/studenta wpływa TYLKO na samo zlecenie —
      patrz zwolnienie z ubezpieczeń dla zleceniobiorców-studentów <26
      lat, art. 6 ust. 4; wyjątek: umowa uaktywniająca, ust. 4a)
   5) WIELE umów zlecenia jednocześnie (z różnymi podmiotami) →
@@ -125,8 +133,14 @@ pytanie w tej materii
      od płacy minimalnej (art. 9 ust. 2 i 2c). Zlecenie + pozarolnicza
      działalność: działalność obowiązkowa, jeżeli podstawa ze zlecenia
      jest niższa od najniższej podstawy dla działalności z art. 18
-     ust. 8 (przy art. 18a albo 18c — oba tytuły; ust. 2a). Stosunek
+     ust. 8 (przy art. 18a albo 18c — oba tytuły, chyba że łączna podstawa
+     osiąga płacę minimalną; ust. 2a i 2c). Stosunek
      służby + zlecenie: zlecenie dobrowolne (ust. 8)
+  6) emeryt/rencista + zlecenie → zlecenie OBOWIĄZKOWE, jeżeli nie
+     pozostaje równocześnie w stosunku pracy (ust. 4a), a u własnego
+     pracodawcy także przy etacie (ust. 4b); działalność emeryta —
+     dobrowolna (ust. 5), działalność osoby z rentą z tytułu niezdolności
+     do pracy — obowiązkowa do ustalenia prawa do emerytury (ust. 4c)
 
 ⭐ PRAKTYCZNA WSKAZÓWKA: mechanizm zbiegu jest ZMIENNY (próg płacy
   minimalnej zmienia się co roku) — ZAWSZE weryfikować AKTUALNĄ kwotę

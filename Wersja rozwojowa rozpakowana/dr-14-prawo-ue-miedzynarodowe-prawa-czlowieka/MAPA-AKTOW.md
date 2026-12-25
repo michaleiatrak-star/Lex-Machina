@@ -14,7 +14,7 @@ Mapa runtime pokazuje wyłącznie bieżący stan akt → moduł. Historia weryfi
 | Rzym I 593/2008 + Rzym II 864/2007 | EUR-Lex | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
 | Prawo prywatne międzynarodowe | Dz.U. 2023 poz. 503 t.j. | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
 | Rozporządzenie spadkowe 650/2012 | EUR-Lex | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
-| Bruksela IIb 2019/1111 | EUR-Lex | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
+| Bruksela IIb 2019/1111 | EUR-Lex | `mod-KPC-egzekucja-transgraniczna-UE` | 🟢 operacyjny |
 | Konwencja haska 1980 — uprowadzenie dziecka | HCCH | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
 | Konwencja haska 2007 — alimenty transgraniczne | HCCH | `mod-PMPP-prawo-prywatne-miedzynarodowe` | 🟢 operacyjny |
 | MPPOiP | Dz.U. 1977 nr 38 poz. 167 | `mod-ONZ-pakty-prawa-czlowieka` | 🟢 operacyjny |
@@ -46,7 +46,7 @@ Mapa runtime pokazuje wyłącznie bieżący stan akt → moduł. Historia weryfi
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-23 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-23 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-25 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-25 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -59,5 +59,6 @@ Mapa runtime pokazuje wyłącznie bieżący stan akt → moduł. Historia weryfi
 | DU/2025/1714 | DU/2026/1296 (od 2026-11-06) | — | 1 |
 | DU/2026/47 | DU/2026/815 (od 2026-07-04) | — | 1 |
 | DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | — | 5 |
-| DU/2026/862 | — | — | 1 |
+| DU/2026/862 | — | — | 2 |
+| DU/2026/1730 | DU/2026/1733 (od 2027-01-02) | — | 1 |
 <!-- migawka:koniec -->

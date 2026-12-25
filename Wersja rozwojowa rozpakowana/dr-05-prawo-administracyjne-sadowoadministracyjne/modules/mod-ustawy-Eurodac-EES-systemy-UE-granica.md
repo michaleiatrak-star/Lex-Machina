@@ -37,5 +37,5 @@ source_policy: "RZĄD 1 only"
 
 ## 3. Praktyka
 
-- Odmowa wjazdu, zobowiązanie do powrotu, przekroczenie okresu pobytu — rejestr EES jest dowodem dat wjazdu i wyjazdu; spór o dane — wniosek o sprostowanie (EES: rozporządzenie 2017/2226 i ustawa o ochronie danych; Eurodac: art. 26).
+- Odmowa wjazdu, zobowiązanie do powrotu, przekroczenie okresu pobytu — rejestr EES jest dowodem dat wjazdu i wyjazdu, a brak rejestru lub wpisu pozwala DOMNIEMYWAĆ przekroczenie pobytu — obal je wiarygodnymi dowodami, np. biletami albo dowodem pobytu poza strefą (art. 20 rozporządzenia 2017/2226, art. 12 rozporządzenia 2016/399); przy wjeździe sprzed uruchomienia EES liczy się stempel (art. 22 rozporządzenia 2017/2226). Reguły ochronne okresu przejściowego (brak wpisu nie szkodzi, stempel ma pierwszeństwo — art. 5 ust. 3 rozporządzenia 2025/1534) stosuj tylko do zdarzeń z okresu 12.10.2025–10.04.2026, bo rozporządzenie wygasło po 180 dniach (art. 8); spór o dane — wniosek o sprostowanie (EES: do Krajowej Jednostki ds. EES, czyli Komendanta Głównego SG, bez KPA — art. 5 ust. 2 pkt 12 i ust. 3; odpowiedź w 45 dni — art. 52 rozporządzenia 2017/2226; potem skarga do Prezesa UODO; Eurodac: art. 26).
 - Sprawy cudzoziemców — `mod-ustawa-cudzoziemcy` (DR-05); ochrona międzynarodowa; służby — DR-13.

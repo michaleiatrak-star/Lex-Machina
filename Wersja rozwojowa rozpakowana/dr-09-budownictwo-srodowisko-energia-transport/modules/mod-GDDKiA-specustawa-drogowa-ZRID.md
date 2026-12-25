@@ -25,9 +25,10 @@ KLUCZOWYM mechanizmie ZRID.
 ```
 □ Generalna Dyrekcja Dróg Krajowych i Autostrad — PAŃSTWOWA jednostka
   budżetowa, podległa MINISTROWI właściwemu ds. transportu
-□ ZARZĄDCA dróg KRAJOWYCH i AUTOSTRAD (odrębnie od dróg wojewódzkich —
-  Zarząd Dróg Wojewódzkich; powiatowych — Zarząd Dróg Powiatowych/
-  Starosta; gminnych — Wójt/Burmistrz/Prezydent — patrz `mod-ustawa-
+□ ZARZĄDCA dróg KRAJOWYCH i AUTOSTRAD (formalnie zarządcą jest Generalny Dyrektor, art. 19 ust. 2 UDP;
+  dróg wojewódzkich — zarząd województwa; powiatowych — zarząd powiatu; gminnych —
+  wójt/burmistrz/prezydent; w miastach na prawach powiatu — prezydent miasta dla wszystkich dróg
+  poza autostradami i ekspresowymi oraz wyjątkami z ust. 5 — patrz `mod-ustawa-
   transport-drogowy-kolejowy-lotniczy-morski.md` dla PEŁNEJ hierarchii)
 □ KOMPETENCJE: przygotowanie i realizacja inwestycji drogowych
   (budowa/przebudowa dróg krajowych), utrzymanie pasa drogowego,
@@ -48,10 +49,8 @@ KLUCZOWYM mechanizmie ZRID.
 □ CEL: PRZYSPIESZENIE i UPROSZCZENIE procedur przygotowania inwestycji
   drogowych — DOTYCZY dróg WSZYSTKICH kategorii (ekspresowe, krajowe,
   wojewódzkie, powiatowe, gminne — nie tylko zarządzanych przez GDDKiA)
-□ HISTORIA: pierwotnie miała obowiązywać czasowo (do 2017 r.), WIELOKROTNIE
-  przedłużana kolejnymi nowelizacjami — ⚠️ sprawdź AKTUALNY, obecnie
-  obowiązujący zakres czasowy na ISAP, NIE zakładaj konkretnej daty
-  końcowej bez świeżej weryfikacji
+□ HISTORIA: obowiązywała czasowo; przepis o utracie mocy (art. 45 ust. 2) UCHYLONO
+  (Dz.U. 2023 poz. 1890 art. 7 pkt 7, od 16.10.2023) — ustawa obowiązuje bez daty końcowej
 ```
 
 ### ⭐⭐⭐ Decyzja ZRID — jedna decyzja zamiast kilku
@@ -105,8 +104,9 @@ ZNACZNIE DŁUŻEJ niż te terminy sugerują
   NIERUCHOMOŚCI (⚠️ kwota DZIELONA między WSZYSTKICH współwłaścicieli,
   jeśli jest ich więcej niż jeden — NIE przysługuje każdemu z osobna)
 □ ⭐ +5% wartości nieruchomości lub prawa użytkowania wieczystego za wydanie w ciągu 30 DNI od
-  zdarzenia wskazanego w art. 18 ust. 1e (m.in. doręczenia zawiadomienia o ZRID)
-□ ZALICZKA 70% odszkodowania na wniosek (art. 12 ust. 5a); lokal zamienny przy rygorze
+  zdarzenia wskazanego w art. 18 ust. 1e: doręczenia zawiadomienia o ZRID z rygorem albo postanowienia
+  o nadaniu rygoru, a bez rygoru — od dnia, w którym ZRID stał się ostateczny
+□ ZALICZKA 70% odszkodowania na wniosek, gdy ZRID ma rygor natychmiastowej wykonalności (art. 12 ust. 5a w zw. z ust. 4g); lokal zamienny przy rygorze
   natychmiastowej wykonalności (art. 17 ust. 4)
 □ Wartość wg STANU z dnia wydania ZRID i CEN z dnia ustalenia odszkodowania (art. 18 ust. 1)
 □ NIERUCHOMOŚĆ ZAMIENNA: za ZGODĄ byłego właściciela, ZAMIAST (lub
@@ -157,8 +157,11 @@ ZNACZNIE DŁUŻEJ niż te terminy sugerują
   ZRID/specustawy, bez duplikacji.
 - **DR-05 (Prawo Administracyjne)** — `mod-KPA-postepowanie-
   administracyjne.md` — ZRID i decyzja odszkodowawcza to DECYZJE
-  ADMINISTRACYJNE w rozumieniu KPA, z prawem ODWOŁANIA — sprawdź tam
-  ogólne zasady postępowania administracyjnego.
+  ADMINISTRACYJNE w rozumieniu KPA, z prawem ODWOŁANIA. Odwołanie od ZRID, inaczej niż w KPA, musi zawierać zarzuty, istotę
+  i zakres żądania oraz dowody (art. 11g ust. 1a); organ: wojewoda albo minister właściwy ds. budownictwa (ust. 1).
+  Nieważności nie stwierdza się, gdy wniosek złożono po 60 dniach od ostateczności, a budowa się rozpoczęła (art. 31 ust. 1);
+  sąd administracyjny po 60 dniach od rozpoczęcia budowy może już tylko stwierdzić naruszenie prawa, nie uchylić ZRID (ust. 2;
+  wyjątki ust. 2a) — wraz ze skargą rozważ wniosek o wstrzymanie wykonania (art. 61 § 3 PPSA).
 - **DR-02** — ogólne zasady WYWŁASZCZENIA wg ustawy o gospodarce
   nieruchomościami — TU opisany mechanizm ZRID jest SZYBSZĄ,
   WYSPECJALIZOWANĄ alternatywą dla dróg publicznych, NIE zastępuje
@@ -172,7 +175,7 @@ ZNACZNIE DŁUŻEJ niż te terminy sugerują
   nabywania nieruchomości, dodatek 10 000 zł, nieruchomość zamienna,
   organ wypłacający.
 - projektgamma.pl (2×) — historia specustawy (2003, przedłużenia),
-  reforma 2018 (połączenie dwóch decyzji w ZRID, skrócenie terminu
+  reforma 2008 (połączenie dwóch decyzji w ZRID, skrócenie terminu
   5→3 miesiące), trzy fazy inwestycji.
 - technologieibudownictwo.pl — praktyczny przykład opóźnień (odcinki
   S7, S19), skutek prawny ZRID (przejście własności z mocy prawa).

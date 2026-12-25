@@ -1,7 +1,11 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.209 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
+- 6.208 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 6.207 (2026-12-24): Inspekcja 2026-12-24: SOP t.j. 2026/1761, 11 brakujących wierszy aktów, 2026/1123 art. 34–35 w rejestrze zmian
 - 6.206 (2026-12-24): Klucze JUR:kwalifikator-karny i JUR:kontroler-kompletnosci, więc router podstawia moduł wybranego kraju
+
+- 6.206 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 6.205 (2026-12-23): Inspekcja całości prawa polskiego (umowy, pisma, terminy, opłaty, definicje, przewodniki): przepisy, terminy, kwoty i wzory sprawdzone w ELI i orzeczeniach
 - 6.204 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 - 6.203 (2026-12-23): 2026/1762 (CIT art. 17: porty) [OD 2027-01-01]; odczyt W-4 2026/1726, 1728, 1762; 2025/1669 [OD 2027-04-02] w PrUpad; Komisja Heraldyczna t.j. 2026/1767

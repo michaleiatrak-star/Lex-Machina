@@ -1,6 +1,6 @@
 ---
 name: shared
-version: "3.99.99"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+version: "3.100.0"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
                   # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
                   # dla każdego narzędzia porównującego liczbowo. Wykryte
                   # testem T12 (check_wersje_changelog.py), 2026-08-20z.
@@ -49,7 +49,8 @@ limitations:
 required_modules: []
   # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
 changelog: |
-  Wersja bieżąca: 3.99.99 (2026-12-25): zgodnosc_pliku.py: spis załączników pod nagłówkiem markdown (## ZAŁĄCZNIKI) liczony; zgodny plik nie jest odrzucany
+  Wersja bieżąca: 3.100.0 (2026-12-25): drugi i trzeci przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
+  3.99.99 (2026-12-25): zgodnosc_pliku.py: spis załączników pod nagłówkiem markdown (## ZAŁĄCZNIKI) liczony; zgodny plik nie jest odrzucany
   3.99.98 (2026-12-24): Moduł dziedzinowy innego kraju: ścieżka dr-NN prowadzi do dziedziny o tym samym numerze w pakiecie wybranego kraju, brak odpowiednika oznacza „nie dotyczy”
   3.99.95 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
   3.99.94 (2026-12-23): walidator_odczytu.py: jeden wątek na proces OCR (strony idą równolegle), krótszy odczyt skanów przy obciążeniu, tekst bez zmian
@@ -59,10 +60,6 @@ changelog: |
   3.99.90 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
   3.99.89 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
   3.99.88 (2026-12-22): F-250: MOD-KONTROLA-MERYTORYCZNA 1.1.0 (KM-1…KM-9: instrumenty przeciwnika, symulacja wniosków, pokrycie dowodami, autoszkoda, obrona trzypoziomowa, ofensywa, test skutku zmian, kontrola poprawki), W2.5, PA-8, lint_pisma.py, kontrola_poprawki.py; test M 1/8→7/8, test O 10→16,5/18
-  3.99.87 (2026-12-20): F-249: MOD-AUDYT-AKT 1.2.0 (E1 lektura partiami z ALARM, E2 walidator_odczytu.py z OCR strony i pętlą doczytywania, E3 synteza AA-1…AA-6, E4 pismo etapami), W1.2c-AA, R-17 manifest wejścia recenzji, test A/B/C 14,25/18,4/21 z 23
-  3.99.86 (2026-12-19): F-248: przeciwnik rzeczywisty (PP-0 profil z jego pism, PP-3 komunikacja pozaprocesowa strony, ustępstwa i koordynacja), R-16, wejście 5 komunikacja strony, test wsteczny w §7
-  3.99.85 (2026-12-19): F-247: recenzenci wg metod europejskich (Relationstechnik, CCJE nr 11, CCBE 4.4, ELI-UNIDROIT, DCDC Red Teaming Handbook), rejestr atrybucji we wszystkich rolach, R-9…R-15, dossier sprawy (wejście 5), test mutacyjny §7
-  3.99.84 (2026-12-19): F-246 MOD-PEER-REVIEW 2.1.0: trzecia rola przeciwnik-procesowy (pełnomocnik drugiej strony; PP-1 rejestr atrybucji, PP-2..PP-6); reguła R-8 - twierdzenie przypisane przeciwnikowi bez źródła w jego pismach = KRYTYCZNA; rejestr_twierdzen.py: flaga ATRYBUCJA łapie formy rzeczownikowe (Zastrzeżenie, że / stanowisko, iż), test
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

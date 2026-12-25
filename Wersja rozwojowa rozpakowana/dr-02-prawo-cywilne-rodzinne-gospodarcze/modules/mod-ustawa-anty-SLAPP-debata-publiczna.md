@@ -18,13 +18,13 @@ source_policy: "RZĄD 1 only"
 - Art. 1 ust. 1: środki ochrony przed roszczeniami w sprawach cywilnych zmierzającymi wyłącznie lub głównie do stłumienia, ograniczenia, zakłócenia debaty publicznej lub szykanowania za udział w niej, w tym roszczeniami oczywiście bezzasadnymi i czynnościami stanowiącymi nadużycie prawa procesowego.
 - Art. 1 ust. 2: nie dotyczy postępowań z art. 111 Kodeksu wyborczego (tryb wyborczy).
 - Art. 1 ust. 3: w zakresie nieuregulowanym KPC.
-- Art. 2: definicja debaty publicznej (wypowiedzi i inne działania w ramach wykonywania wolności wypowiedzi i informacji, twórczości artystycznej i nauki oraz innych wolności wymienionych w przepisie).
+- Art. 2: definicja debaty publicznej (wypowiedzi i inne działania w ramach wykonywania wolności wypowiedzi i informacji, twórczości artystycznej i nauki oraz innych wolności wymienionych w przepisie, a także bezpośrednio związane z nimi działania przygotowawcze i wspierające) — **tylko w związku ze sprawą mogącą budzić uzasadnione zainteresowanie społeczne** (przykłady w pkt 1–5).
 
 ## 2. Środki ochrony
 
 | Środek | Przepis | Przesłanka / skutek |
 |---|---|---|
-| Kaucja na koszty | art. 3 | wniosek pozwanego + uprawdopodobnienie celu SLAPP; kaucja odpowiada przewidywanej kwocie zwrotu kosztów |
+| Kaucja na koszty | art. 3 | wniosek pozwanego + uprawdopodobnienie celu SLAPP; kaucja odpowiada przewidywanej kwocie zwrotu kosztów; termin złożenia najwyżej miesiąc od uprawomocnienia postanowienia (ust. 5), zażalenie (ust. 7); bezskuteczny upływ terminu — **odrzucenie pozwu** (ust. 8) |
 | Udział NGO | art. 4 | przystąpienie za pisemną zgodą pozwanego (ust. 1); stanowisko bez udziału w sprawie (ust. 2) |
 | Ocena charakteru sprawy | art. 5 | z urzędu lub na wniosek; kryteria m.in.: nieproporcjonalność żądania, seria postępowań, zastraszanie, zła wiara procesowa |
 | Oczywista bezzasadność | art. 6–8 | odpowiednio art. 191¹ § 2–4 i 391¹ KPC; powód wykazuje okoliczności (art. 7 ust. 1); oddalenie nie później niż 3 miesiące od pozwu albo od wniosku (art. 7 ust. 2); stwierdzenie celu w sentencji (art. 8) |

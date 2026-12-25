@@ -26,7 +26,7 @@ rozróżnione wyłącznie odnośnikami:
 | Odnośnik | Brzmienie | Status |
 |---|---|---|
 | 2) | „do 15 lat **albo 25 lat** – 600 zł" | „obowiązuje **do wejścia w życie** zmiany z odnośnika 3" |
-| 3) | „do 15 lat – 600 zł" (+ nowy pkt 7: powyżej 15 lat – 1000 zł) | ustalone ustawą z 7.07.2022 (`Dz.U. 2022 poz. 2600`), **w życie 14.03.2023** |
+| 3) | „do 15 lat – 600 zł" (+ nowy pkt 7: powyżej 15 lat – 1000 zł) | ustalone ustawą z 7.07.2022 (`Dz.U. 2022 poz. 2600`), **w życie 1.10.2023** (pierwotny termin 14.03.2023 przesunął art. 5 ustawy `Dz.U. 2023 poz. 403`; przypis t.j. tego nie uwzględnia) |
 
 ⛔ **Obowiązuje wariant z odnośnika 3.** Odczyt bez przypisów da brzmienie
 wygasłe, w którym nie ma progu „powyżej 15 lat".
@@ -40,13 +40,14 @@ wygasłe, w którym nie ma progu „powyżej 15 lat".
 | do 1 roku | 180 zł | art. 2 ust. 1 pkt 3 |
 | do 2 lat | 300 zł | art. 2 ust. 1 pkt 4 |
 | do 5 lat | 400 zł | art. 2 ust. 1 pkt 5 |
-| do 15 lat | 600 zł | art. 2 ust. 1 pkt 6 (brzmienie od 14.03.2023) |
+| do 15 lat | 600 zł | art. 2 ust. 1 pkt 6 (brzmienie od 1.10.2023) |
 | powyżej 15 lat | 1000 zł | art. 2 ust. 1 pkt 7 |
 | **kara ograniczenia wolności** | odpowiednio progi pkt 1–4 | art. 2 ust. 2 |
 | **grzywna** jako kara samoistna | **10 %** wymierzonej grzywny, nie mniej niż 30 zł | art. 3 ust. 1 |
 | grzywna **obok** kary pozbawienia wolności | **20 %** wymierzonej grzywny | art. 3 ust. 1 |
 | grzywna z art. 71 § 1 KK | 10 %, nie mniej niż 30 zł | art. 3 ust. 2 |
 | **warunkowe umorzenie** postępowania | **60–100 zł** | art. 7 |
+| **odstąpienie od wymierzenia kary** (także z samym środkiem karnym) albo środek wychowawczy lub poprawczy zamiast kary | **30 zł** | art. 5 |
 | skazanie na karę aresztu albo ograniczenia wolności **za wykroczenie** | **30 zł** | art. 21 pkt 2 lit. a |
 
 ### Postępowanie odwoławcze i wnioski
@@ -54,10 +55,11 @@ wygasłe, w którym nie ma progu „powyżej 15 lat".
 | Sytuacja | Opłata | Podstawa |
 |---|---|---|
 | nieuwzględniona apelacja oskarżonego co do winy lub kary zasadniczej | jak w I instancji, wg zaskarżonej kary | art. 8 |
-| apelacja wniesiona **wyłącznie przez oskarżyciela publicznego**; nieuwzględniona **kasacja** | **bez opłaty** | art. 9 |
+| nieuwzględniona apelacja wniesiona **wyłącznie przez oskarżyciela publicznego**; nieuwzględniona **kasacja** | **bez opłaty** z tej ustawy | art. 9 |
+| ⛔ **wniesienie kasacji przez stronę** (nie prokuratora) | opłata sądowa z góry, dowód uiszczenia dołącza się do kasacji: **450 zł** (w I instancji wyrok SR) albo **750 zł** (wyrok SO); osoba pozbawiona wolności nie uiszcza jej przy wnoszeniu | art. 527 KPK; § 1 rozp. MS z 14.05.2003 (`Dz.U. 2003 nr 97 poz. 886`) |
 | sąd odwoławczy zmienia karę albo skazuje dopiero w II instancji | **jedna** opłata za obie instancje, wg kary orzeczonej przez ten sąd | art. 10 |
 | nieuwzględniona apelacja oskarżonego **nie** dotycząca winy ani kary zasadniczej | **30 zł** | art. 11 |
-| oskarżyciel posiłkowy / prywatny — uniewinnienie albo nieuwzględnienie jego środka | **60–240 zł** | art. 13 |
+| oskarżyciel prywatny, a posiłkowy **tylko gdy był wyłącznym oskarżycielem** — uniewinnienie; oskarżyciel posiłkowy lub prywatny — nieuwzględnienie jego środka odwoławczego | **60–240 zł** | art. 13 |
 | instytucje państwowe i społeczne jako oskarżyciel posiłkowy lub prywatny | **bez opłat** | art. 14 |
 | odroczenie wykonania kary pozbawienia albo ograniczenia wolności | 80 zł | art. 15 ust. 1 pkt 1 |
 | przerwa w odbywaniu kary pozbawienia wolności albo aresztu | 60 zł | art. 15 ust. 1 pkt 2 |
@@ -106,9 +108,9 @@ ustanowienia **jednego** obrońcy lub pełnomocnika. Art. 616 § 2: koszty sądo
 | Reguła | Podstawa |
 |---|---|
 | katalog wydatków Skarbu Państwa (doręczenia, przejazdy, sprowadzenie i przewóz, oględziny i badania, ogłoszenia, wykonanie orzeczenia, należności świadków i tłumaczy, **koszty mediacji**, należności biegłych, obserwacja psychiatryczna) | art. 618 § 1 |
-| **skazanie** — koszty procesu obciążają oskarżonego | art. 627 |
-| **uniewinnienie lub umorzenie**: oskarżenie prywatne — **oskarżyciel prywatny** (przy pojednaniu każdy w swoim zakresie, jeżeli ugoda nie stanowi inaczej); oskarżenie publiczne — **Skarb Państwa**, z wyjątkiem należności pełnomocnika pokrzywdzonego lub oskarżyciela posiłkowego | art. 632 |
-| wyjątki — sąd może obciążyć kosztami oskarżonego mimo umorzenia | art. 632a |
+| **skazanie** — oskarżenie publiczne: koszty sądowe i wydatki oskarżyciela posiłkowego od skazanego (art. 627); oskarżenie prywatne: koszty procesu od skazanego (art. 628) | art. 627, 628 |
+| **uniewinnienie lub umorzenie** (⛔ nie warunkowe umorzenie, a w oskarżeniu prywatnym także nie umorzenie z art. 17 § 1 pkt 3 — rozliczane jak skazanie, art. 629): oskarżenie prywatne — **oskarżyciel prywatny** (przy pojednaniu każdy w swoim zakresie, jeżeli ugoda nie stanowi inaczej); oskarżenie publiczne — **Skarb Państwa**, z wyjątkiem należności pełnomocnika pokrzywdzonego lub oskarżyciela posiłkowego; akt oskarżenia wniesiony przez **oskarżyciela posiłkowego** — odpowiednio jak w oskarżeniu prywatnym (art. 640 § 1), zwrot wydatków z art. 618 najwyżej do zryczałtowanej równowartości (art. 640 § 2) | art. 629, 632, 640 |
+| wyjątki — sąd **może** obciążyć oskarżonego kosztami przy umorzeniu (§ 1 i 3), a **orzeka** o tym także przy **uniewinnieniu**, gdy skierował on podejrzenie na siebie, ukrywaniem się przyczynił się do przedawnienia albo umorzono na podstawie art. 11 § 1 (§ 2) | art. 632a |
 
 ### ⛔⛔ Zryczałtowana równowartość wydatków — kwota ZMIENIONA w 2025 r.
 

@@ -21,8 +21,9 @@ compatibility:
 
 # mod-UCC — Cło: Taryfa Celna / Kodeks Celny UE (UCC)
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
+**Akt:** Prawo celne — t.j. Dz.U. 2024 poz. 1373.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -33,10 +34,12 @@ compatibility:
 
 | Akt | Oznaczenie | Przedmiot |
 |-----|-----------|-----------|
-| Kodeks celny UE (UCC) | Rozp. (UE) 952/2013 | Postępowanie celne w UE |
+| Kodeks celny UE (UCC) | Rozp. (UE) 952/2013 (do 20.09.2027) | Postępowanie celne w UE |
+| Nowy unijny kodeks celny | Rozp. (UE) 2026/2108 [OD 2027-09-21; część przepisów już stosowana, część od 2028-07-01 — art. 287] | Zastępuje 952/2013 (art. 284; tabela korelacji w załączniku) |
 | Taryfa celna UE | Rozp. (EWG) 2658/87 + Zał. I | Nomenklatura Scalona CN |
 | Rozp. delegowane UCC | (UE) 2015/2446 | Przepisy uzupełniające |
 | Rozp. wykonawcze UCC | (UE) 2015/2447 | Procedury celne (szczegóły) |
+| Prawo celne (ustawa z 19.03.2004) | Dz.U. 2024 poz. 1373 t.j. | Uzupełnienie UCC: organy i odwołania (art. 69–70), odpowiednie stosowanie Ordynacji podatkowej (art. 73), powiadomienie o długu do 5 lat (art. 56) |
 
 > ⚠ Taryfy celne zmieniają się — weryfikuj zawsze przed powołaniem.
 
@@ -58,13 +61,13 @@ Rozdział 84 — Reaktory jądrowe, kotły, maszyny
 
 1. **ORI 1** — Tytuły działów, sekcji mają charakter orientacyjny; klasyfikacja wg not i tytułów pozycji
 2. **ORI 2a** — Wyroby niekompletne klasyfikować jak kompletne, jeśli mają charakter wyrobu gotowego
-3. **ORI 3** — Gdy możliwe dwie pozycje → ta bardziej szczegółowa; lub ta dająca najwyższe cło
+3. **ORI 3** — Gdy możliwe dwie pozycje → kolejno: a) bardziej szczegółowa; b) materiał lub składnik nadający zasadniczy charakter; c) ostatnia w kolejności numerycznej (wysokość cła nie ma znaczenia)
 4. **ORI 6** — Klasyfikacja podpozycji według ich treści i not do podpozycji
 
 ### Wiążąca Informacja Taryfowa (WIT)
 
-- Wiążąca przez **3 lata** od wydania (art. 33 UCC)
-- Wydaje: **Dyrektor Izby Administracji Skarbowej** właściwy dla wnioskodawcy
+- Wiążąca przez **3 lata** od dnia, w którym stała się skuteczna (art. 33 ust. 3 UCC); traci ważność wcześniej m.in. przy zmianie nomenklatury (art. 34 ust. 1)
+- Wydaje: **Dyrektor Krajowej Informacji Skarbowej** (art. 70 ust. 2a Prawa celnego)
 - Wniosek: formularz BTI w EBTI-3 (system TAXUD)
 - Weryfikuj wydane WIT: https://taxation-customs.ec.europa.eu/
 
@@ -77,10 +80,14 @@ Rozdział 84 — Reaktory jądrowe, kotły, maszyny
 | **Dopuszczenie do obrotu** | Nadanie statusu celnego unijnego | Import standardowy |
 | **Tranzyt (T1/T2)** | Przemieszczanie pod nadzorem celnym | Przewóz przez UE |
 | **Skład celny** | Składowanie bez uiszczania cła | Magazyn buforowy |
-| **Odprawa czasowa** | Tymczasowy wwóz z pełnym/częściowym zwolnieniem | Targi, naprawa |
+| **Odprawa czasowa** | Tymczasowy wwóz z pełnym/częściowym zwolnieniem | Targi, wystawy (naprawa → uszlachetnianie czynne, art. 5 pkt 37 lit. d) |
 | **Uszlachetnianie czynne** | Przetwarzanie towarów spoza UE → reeksport | Produkcja pod zamówienie |
-| **Uszlachetnianie bierne** | Wwóz towarów UE za granicę → powrót | Naprawa, obróbka |
-| **Powrotne wywiezienie** | Wywóz towarów nieunijnych ze składu | Korekta dostawy |
+| **Uszlachetnianie bierne** | Czasowy WYWÓZ towarów unijnych do przetworzenia poza UE → powrót | Naprawa, obróbka |
+| **Wolny obszar celny** | Składowanie towarów w wyznaczonym obszarze | Magazynowanie, przeładunek |
+| **Końcowe przeznaczenie** | Dopuszczenie do obrotu ze stawką obniżoną lub zerową ze względu na przeznaczenie | Np. wskazane w taryfie branże |
+| **Wywóz** | Wyprowadzenie towarów unijnych poza UE (art. 269) | Eksport |
+
+Powrotny wywóz towarów nieunijnych nie jest procedurą celną — wymaga zgłoszenia do powrotnego wywozu (art. 270).
 
 ---
 
@@ -99,12 +106,12 @@ WZMIANKOWANY w zakresie modułu, BEZ konkretnej treści)
   PODLEGAŁ sądowemu postępowaniu KARNEMU — 3-letni okres
   PRZEDŁUŻA SIĘ (zgodnie Z prawem KRAJOWYM danego państwa
   członkowskiego): MINIMALNIE do **5 LAT**, MAKSYMALNIE do
-  **10 LAT** — ⚠️ POLSKA implementacja TEGO przedziału (KONKRETNY
-  wybrany termin W polskim prawie) NIE zweryfikowana W tej sesji —
-  sprawdź AKTUALNE przepisy krajowe PRZED cytowaniem KONKRETNEJ
-  liczby lat W sprawie związanej Z przestępstwem
+  **10 LAT** — w Polsce **5 LAT** od dnia
+  powstania długu celnego (art. 56 Prawa celnego)
 
-⭐⭐ ZAWIESZENIE biegu TERMINU — DWA przypadki:
+⭐⭐ ZAWIESZENIE biegu TERMINU — przypadki a, b oraz przywrócenie
+  długu po zwrocie lub umorzeniu (art. 103 ust. 4, art. 116 ust. 7 — od
+  wniosku o zwrot lub umorzenie do decyzji w tej sprawie):
   a) ZŁOŻENIE ODWOŁANIA (art. 44 UCC) — zawieszenie OBOWIĄZUJE OD
      daty złożenia ODWOŁANIA PRZEZ CAŁY okres trwania postępowania
      odwoławczego
@@ -129,8 +136,13 @@ WZMIANKOWANY w zakresie modułu, BEZ konkretnej treści)
     TO DWA różne, NIEZALEŻNE terminy, dotyczące różnych CZYNNOŚCI)
 
 ⭐ MOŻLIWOŚĆ PRZEDŁUŻENIA terminu ZAPŁATY: organy CELNE, NA WNIOSEK
-  dłużnika, MOGĄ przedłużyć TERMIN — SZCZEGÓLNIE gdy NALEŻNA kwota
+  dłużnika, MOGĄ przedłużyć TERMIN — TYLKO gdy NALEŻNA kwota
   została OKREŚLONA W TOKU kontroli PO zwolnieniu towarów
+
+⭐ ZWROT LUB UMORZENIE (art. 116, 121 UCC) — wniosek do organu celnego od
+  powiadomienia o długu: 3 LATA (zawyżenie kwoty, błąd organu, zasada
+  słuszności) albo 1 ROK (towary wadliwe lub niezgodne z umową); odwołanie
+  od powiadomienia zawiesza ten termin (art. 121 ust. 3)
 
 Potwierdzone w 6+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 103/108 UCC (lexlege.pl) oraz orzecznictwo TSUE (sprawa
@@ -154,16 +166,16 @@ Metoda 3 — Wartość transakcyjna towarów podobnych
   ↓ jeśli niemożliwa
 Metoda 4 — Metoda dedukcyjna (cena sprzedaży w UE minus marża)
   ↓ jeśli niemożliwa
-Metoda 5 — Metoda kalkulacyjna (koszty produkcji + zysk)
+Metoda 5 — Metoda kalkulacyjna (koszty produkcji + zysk); na wniosek zgłaszającego przed metodą 4
   ↓ jeśli niemożliwa
 Metoda 6 — Metoda ostateczna (elastyczne zastosowanie powyższych)
 ```
 
-**Korekty do wartości transakcyjnej (dodawane do ceny CIF granica UE):**
+**Korekty do wartości transakcyjnej (dodawane do ceny faktycznie zapłaconej lub należnej, o ile nie są w niej ujęte):**
 - Koszty transportu do granicy UE
 - Ubezpieczenie
-- Prowizje zakupu (nie sprzedaży)
-- Tantiemy i opłaty licencyjne
+- Prowizje i koszty pośrednictwa, z wyjątkiem prowizji od zakupu (tej nie dolicza się)
+- Tantiemy i opłaty licencyjne, gdy kupujący musi je zapłacić jako warunek sprzedaży towarów
 
 ---
 
@@ -194,10 +206,14 @@ Urząd Celno-Skarbowy (UCS)
   ↓ decyzja I instancji (cło, klasyfikacja taryfowa)
 Dyrektor Izby Administracji Skarbowej (IAS)
   ↓ odwołanie (14 dni od doręczenia decyzji UCS)
+    ⚠️ NIE wstrzymuje wykonania decyzji; organ wstrzymuje je, gdy ma
+    uzasadnione powody sądzić, że decyzja jest sprzeczna z prawem celnym,
+    albo grozi nieodwracalna szkoda — przy należnościach co do zasady za
+    zabezpieczeniem (art. 45 UCC)
 Wojewódzki Sąd Administracyjny (WSA)
   ↓ skarga (30 dni od doręczenia decyzji IAS)
 Naczelny Sąd Administracyjny (NSA)
-  ↓ skarga kasacyjna (30 dni od doręczenia wyroku WSA)
+  ↓ skarga kasacyjna (30 dni od doręczenia odpisu wyroku WSA z uzasadnieniem)
 ```
 
 **WIĄŻĄCA INFORMACJA TARYFOWA (WIT) — ścieżka:**
@@ -206,11 +222,11 @@ Naczelny Sąd Administracyjny (NSA)
   (⚠️ POPRAWKA 2026-07-27, FAZA 3E/ZASADA 14: **120 DNI**, nie 90 —
   potwierdzone jednogłośnie w 7+ źródłach, w tym biznes.gov.pl i KIS;
   termin liczony od PRZYJĘCIA KOMPLETNEGO wniosku, może się wydłużyć o
-  dodatkowe max 30 dni przy brakach formalnych) → wiążąca przez 3 lata,
+  dodatkowe max 30 dni, gdy organ nie może dotrzymać terminu i zawiadomi o tym przed jego upływem, art. 22 ust. 3 UCC) → wiążąca przez 3 lata,
   na całym obszarze celnym UE. Odwołanie: 14 dni od doręczenia, do
   Dyrektora KIS przez PUESC (elektronicznie, plik PDF)
 
-> Naruszenia celne (KKS), czynny żal, kwalifikator karny: `mod-ustawa-akcyzowa-i-clo-UCC.md` sekcja 6.
+> Naruszenia celne (KKS), czynny żal, kwalifikator karny: `ustawa-akcyzowa-clo/part-06-clo-naruszenia-organy-weryfikacja.md` sekcja 3 oraz `ustawa-akcyzowa-clo/part-07-klasyfikacja-CN-strategia.md` sekcja 4a.
 
 ---
 

@@ -30,8 +30,14 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
      środki trwałe (odesłanie do przepisów szczególnych — art. 31,
      32 ust. 1-5, 33) ALBO wg ceny rynkowej bądź inaczej określonej
      wartości godziwej
-  3-4) UDZIAŁY w jednostkach PODPORZĄDKOWANYCH zaliczone do aktywów
-     trwałych: wg zasad ANALOGICZNYCH LUB METODĄ PRAW WŁASNOŚCI —
+  2) ŚRODKI TRWAŁE W BUDOWIE: ogół kosztów nabycia/wytworzenia minus
+     odpisy z tytułu trwałej utraty wartości
+  3) UDZIAŁY w innych jednostkach i pozostałe INWESTYCJE
+     DŁUGOTERMINOWE: cena nabycia minus odpisy z tytułu trwałej utraty
+     wartości ALBO wartość godziwa ALBO skorygowana cena nabycia (gdy
+     określono termin wymagalności)
+  4) UDZIAŁY w jednostkach PODPORZĄDKOWANYCH zaliczone do aktywów
+     trwałych: wg zasad z pkt 3 LUB METODĄ PRAW WŁASNOŚCI —
      ⚠️ WARUNEK: metoda MUSI być stosowana JEDNOLICIE wobec
      WSZYSTKICH jednostek podporządkowanych (zakaz "wybiórczego"
      stosowania różnych metod dla różnych podmiotów w GRUPIE)
@@ -52,6 +58,14 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
   7a) NIEKTÓRE należności/pożyczki ZALICZONE do AKTYWÓW FINANSOWYCH
      — MOGĄ (fakultatywnie) być wyceniane WEDŁUG SKORYGOWANEJ ceny
      nabycia — ODMIENNA od "zwykłej" metody z pkt 7
+  8) ZOBOWIĄZANIA: w kwocie wymagającej zapłaty (finansowe — także
+     skorygowana cena nabycia, pkt 8a)
+  9) REZERWY: w uzasadnionej, wiarygodnie oszacowanej wartości
+  10) KAPITAŁY własne oraz pozostałe aktywa i pasywa: wartość NOMINALNA;
+     WYJĄTKI: udziały (akcje) własne — cena nabycia (pkt 9a), kapitał akcyjny
+     P.S.A. — wysokość wpisana w rejestrze (pkt 9b)
+  WALUTY OBCE na dzień bilansowy: średni kurs NBP z tego dnia (art. 30
+  ust. 1 pkt 1)
 
 ⭐⭐ DEFINICJA "SKORYGOWANEJ CENY NABYCIA" (ust. 8a, dla aktywów/
   zobowiązań FINANSOWYCH): cena nabycia (wartość), W JAKIEJ
@@ -94,8 +108,8 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
 ⭐ POWIĄZANIE Z ZASADĄ OSTROŻNOŚCI: WIĘKSZOŚĆ metod wyceny opisanych
   wyżej ("niższa z dwóch wartości", odpisy z tytułu trwałej utraty
   wartości) jest KONKRETNĄ REALIZACJĄ ogólnej ZASADY OSTROŻNEJ
-  WYCENY — ⚠️ SAMA ta zasada (obok innych fundamentalnych zasad
-  rachunkowości) NADAL POZOSTAJE luką #3 tej mapy pokrycia — TA
+  WYCENY — sama zasada (art. 7) i pozostałe zasady: sekcja 3 w pliku
+  `part-01-zasady-terminy.md` — TA
   sekcja ZAJMUJE SIĘ tylko KONKRETNYMI, technicznymi metodami
   wyceny, NIE ogólną teorią zasad
 
@@ -134,15 +148,17 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
 ⭐⭐⭐ ROZSZERZONY SKŁAD (art. 45 ust. 3) — DODATKOWE DWA ELEMENTY,
   WYMAGANE dla:
   1) jednostek INNYCH niż jednostka MIKRO i jednostka MAŁA (patrz
-     sekcja o uproszczeniach, ⚠️ NADAL brak w tym module — luka #13
-     z mapy pokrycia)
+     sekcja 4c w pliku `part-04-mikro-biegly-przechowywanie.md`)
   2) jednostek sektora finansów PUBLICZNYCH SPEŁNIAJĄCYCH co
      najmniej DWA warunki z art. 64 ust. 1 pkt 4 (⭐ TEN PRZEPIS
      JEST TAKŻE progiem OBOWIĄZKOWEGO BADANIA przez biegłego
-     rewidenta — luka #12 z mapy pokrycia POZOSTAJE, ALE
-     ZASYGNALIZOWANE JEST tu BEZPOŚREDNIE POWIĄZANIE strukturalne
+     rewidenta — sekcja 4d w pliku
+     `part-04-mikro-biegly-przechowywanie.md`; ZASYGNALIZOWANE JEST tu BEZPOŚREDNIE POWIĄZANIE strukturalne
      między "kto MUSI mieć rozszerzone sprawozdanie" a "kto MUSI
      poddać się badaniu" — TE progi SĄ ZE SOBĄ POWIĄZANE)
+  3) alternatywnej spółki inwestycyjnej (ASI) — NIEZALEŻNIE od wielkości
+     (art. 45 ust. 3 pkt 3), ponadto zestawienie lokat (ust. 3b) i zestawienie
+     informacji dodatkowych o spółce (ust. 3c)
   DODATKOWE ELEMENTY:
   4) ZESTAWIENIE ZMIAN W KAPITALE (FUNDUSZU) WŁASNYM
   5) RACHUNEK PRZEPŁYWÓW PIENIĘŻNYCH (RPP, "cash flow") — ⭐
@@ -172,7 +188,10 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
     za sporządzenie (np. w treści umowy o pracę) — SAMA delegacja
     NIE zwalnia formalnie kierownika z odpowiedzialności
 
-⭐ FORMA USTRUKTURYZOWANA (XML, powiązana z systemem MF) —
+⭐ FORMA USTRUKTURYZOWANA (XML, powiązana z systemem MF) — jednostki
+  wpisane do rejestru przedsiębiorców KRS (art. 45 ust. 1g); emitenci z
+  rynku regulowanego — format ESEF z rozp. (UE) 2019/815 (ust. 1ga),
+  pozostali stosujący MSR — ESEF lub inny przeszukiwalny (ust. 1h) —
   DOTYCZY: wprowadzenia, bilansu, RZiS, zestawienia zmian w
   kapitale, RPP — WSZYSTKIE te elementy MAJĄ obligatoryjny format
   ustrukturyzowany — ⭐ WYJĄTEK: "DODATKOWE informacje i
@@ -190,8 +209,7 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
 ⭐ ELASTYCZNOŚĆ dla jednostek MIKRO/MAŁYCH/organizacji
   POZARZĄDOWYCH: MOŻLIWOŚĆ WYBORU poszczególnych elementów
   sprawozdania W RÓŻNYCH konfiguracjach (uproszczonych wariantach)
-  — SZCZEGÓŁY tych uproszczeń POZOSTAJĄ luką #13 tego modułu, NIE
-  rozwinięte w tej transzy
+  — SZCZEGÓŁY: sekcja 4c w pliku `part-04-mikro-biegly-przechowywanie.md`
 
 ⭐ SZCZEGÓLNY REŻIM DLA EMITENTÓW GIEŁDOWYCH I BANKÓW: JEDNOSTKOWE
   sprawozdania EMITENTÓW, których papiery wartościowe SĄ dopuszczone do
@@ -225,11 +243,11 @@ Kwalifikatory sprawdzone z t.j. Dz.U. 2026 poz. 522 w ELI 2026-12-19; nowelizacj
 | art. 52 ust. 3 pkt 2 | Te same zasady dla sprawozdania z działalności, bez podpisu osoby prowadzącej księgi |
 | art. 53 ust. 1 | Zatwierdzenie przez organ zatwierdzający najpóźniej 6 miesięcy od dnia bilansowego |
 | art. 53 ust. 1a | Jednostki z art. 64: badanie przed zatwierdzeniem |
-| art. 53 ust. 2a, 2aa | Wyłączenie terminów: upadłość, restrukturyzacja z zarządcą (chyba że zezwolenie), przedsiębiorstwo w spadku |
+| art. 53 ust. 2a, 2aa | Brak obowiązku zatwierdzenia i badania: upadłość, restrukturyzacja z zarządcą (chyba że zezwolenie); przedsiębiorstwo w spadku - tylko brak zatwierdzenia |
 | art. 53 ust. 3 | Jednostki badane: podział/pokrycie wyniku dopiero po zatwierdzeniu poprzedzonym opinią biegłego (bez zastrzeżeń lub z zastrzeżeniami); inaczej nieważny z mocy prawa |
 | art. 53 ust. 4 | Jednostki niebadane: podział wyniku po zatwierdzeniu |
 
-Praktyka: członek zarządu, który nie zgadza się ze sprawozdaniem, nie blokuje go milczeniem; składa odmowę podpisu z uzasadnieniem (art. 52 ust. 2). Opinia z zastrzeżeniem nie blokuje podziału zysku (art. 53 ust. 3); odmowa wydania opinii i opinia negatywna nie są wymienione. Sankcje za niesporządzenie, niezatwierdzenie, niezłożenie - sekcja 5 (part-05).
+Praktyka: członek zarządu, który nie zgadza się ze sprawozdaniem, nie blokuje go milczeniem; składa odmowę podpisu z uzasadnieniem (art. 52 ust. 2). Opinia z zastrzeżeniem nie blokuje podziału zysku (art. 53 ust. 3); odmowa wydania opinii i opinia negatywna nie są wymienione. Sankcje za niesporządzenie, niepoddanie badaniu, niezłożenie - sekcja 5 (part-05); samego niezatwierdzenia art. 77 i 79 nie wymieniają (niezatwierdzone sprawozdanie i tak składa się w rejestrze - art. 69 ust. 2).
 
 ## 4g. Zdarzenia po dniu bilansowym i błędy lat ubiegłych (art. 54)
 

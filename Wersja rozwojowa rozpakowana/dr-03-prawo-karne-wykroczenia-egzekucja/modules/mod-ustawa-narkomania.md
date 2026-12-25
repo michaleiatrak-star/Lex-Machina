@@ -1,7 +1,7 @@
 # Moduł — Ustawa o przeciwdziałaniu narkomanii
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** UPN (ustawa o przeciwdziałaniu narkomanii) — t.j. Dz.U. 2023 poz. 1939 (zm. 2026/1004 od 2026-08-27 — m.in. art. 1–4, 17, 24–24b, 28–28g, 37, 40a, 42–45, 47c, 47f, 52b, 57, 65, 70a).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -15,14 +15,18 @@
 
 ## Zakres
 Reguluje: środki odurzające i psychotropowe, prekursory, nowe substancje psychoaktywne,
-profilaktykę, leczenie uzależnień, Krajowe Biuro ds. Przeciwdziałania Narkomanii (KBPN).
+profilaktykę, leczenie uzależnień, Krajowe Centrum Przeciwdziałania Uzależnieniom (KCPU, dalej „Centrum”; art. 6).
 
 ## Kluczowe przestępstwa i wykroczenia (powiązane z KK)
 ```
-Art. 55 u.p.n.:  Przywóz, wywóz, wewnątrzwspólnotowe nabycie/dostawa — do 12 lat
-Art. 56 u.p.n.:  Wprowadzanie do obrotu (handel) — do 8 lat
-Art. 58 u.p.n.:  Udzielanie środka odurzającego innej osobie — do 3 lat
-Art. 59 u.p.n.:  Udzielanie nieletniemu lub w celu osiągnięcia korzyści — do 10 lat
+Art. 55 u.p.n.:  Przywóz, wywóz, wewnątrzwspólnotowe nabycie/dostawa — grzywna i do 5 lat (ust. 1);
+                 znaczna ilość ALBO cel korzyści: grzywna i 3–20 lat (ust. 3)
+Art. 56 u.p.n.:  Wprowadzanie do obrotu (handel) — grzywna i od 6 miesięcy do 8 lat;
+                 znaczna ilość: grzywna i 2–12 lat (ust. 3)
+Art. 58 u.p.n.:  Udzielanie środka odurzającego innej osobie — do 3 lat (ust. 1);
+                 małoletniemu lub w znacznych ilościach: od 6 miesięcy do 8 lat (ust. 2)
+Art. 59 u.p.n.:  Udzielanie W CELU OSIĄGNIĘCIA KORZYŚCI — od roku do 10 lat (ust. 1);
+                 małoletniemu w tym celu: 3–20 lat (ust. 2); mniejsza waga: ust. 3
 Art. 62 u.p.n.:  Posiadanie środków — do 3 lat (ust. 1); ⚠️ UZUPEŁNIONE
                  2026-07-27: znaczna ilość (ust. 2) — OD ROKU do 10 lat
                  (nie "do 10 lat" bez dolnej granicy jak wcześniej
@@ -33,7 +37,11 @@ Art. 62 u.p.n.:  Posiadanie środków — do 3 lat (ust. 1); ⚠️ UZUPEŁNIONE
                  odurzenia kilkudziesięciu osób; praktyczny, POMOCNICZY
                  próg orzeczniczy ok. 40-50g (marihuana/amfetamina),
                  BEZ mocy wiążącej — zawsze ocena indywidualna
-Art. 62a u.p.n.: Posiadanie nieznacznej ilości na własny użytek — UMORZENIE lub mandat
+Art. 62a u.p.n.: Posiadanie nieznacznej ilości na własny użytek — MOŻLIWE umorzenie,
+                 gdy kara byłaby niecelowa; to nadal przestępstwo, mandatu brak
+Art. 62b u.p.n.: Posiadanie NOWYCH SUBSTANCJI PSYCHOAKTYWNYCH — tylko grzywna (ust. 1);
+                 znaczna ilość: grzywna, ograniczenie wolności albo do 3 lat (ust. 2);
+                 nieznaczna ilość na własny użytek — możliwe umorzenie (ust. 3)
 ```
 
 ## Leczenie zamiast kary (depenalizacja)
@@ -41,12 +49,16 @@ Art. 62a u.p.n.: Posiadanie nieznacznej ilości na własny użytek — UMORZENIE
 Art. 62a:  Prokurator/sąd MOŻE umorzyć postępowanie o posiadanie nieznacznej ilości
            na własny użytek — orzecznictwo: do ok. 1 g marihuany / 0,5 g amfetaminy
            (wartości orientacyjne — weryfikuj aktualne orzecznictwo!)
-Art. 72:   Zawieszenie postępowania karnego wobec uzależnionego na czas terapii
-           Warunek: poddanie się leczeniu w podmiocie leczniczym
+Art. 72:   Prokurator MOŻE zawiesić postępowanie na czas terapii (w sądzie — do zamknięcia
+           przewodu sądowego, art. 73). Warunki: osoba uzależniona LUB używająca szkodliwie;
+           czyn związany z używaniem, zagrożony karą NIEPRZEKRACZAJĄCĄ 5 LAT (odpadają m.in.
+           art. 56 ust. 1, art. 59 ust. 1, art. 62 ust. 2); poddanie się leczeniu, rehabilitacji lub programowi
+           edukacyjno-profilaktycznemu. Potem: dalsze postępowanie (zażalenie, ust. 3) albo
+           wniosek o warunkowe umorzenie — także mimo uprzedniej karalności (ust. 4)
 ```
 
 ## Listy substancji zakazanych
-Określone w załącznikach do ustawy + rozporządzeniach RM.
+Określone w rozporządzeniu Ministra Zdrowia wydanym na podstawie art. 44f ustawy (t.j. Dz.U. 2026 poz. 1419).
 **UWAGA:** Lista nowych substancji psychoaktywnych aktualizowana — ZAWSZE weryfikuj przez:
 ```
 web_search: "nowe substancje psychoaktywne lista rozporządzenie 2025 Polska"
@@ -64,14 +76,14 @@ web_search: "nowe substancje psychoaktywne lista rozporządzenie 2025 Polska"
   WŁÓKNISTE (a także wyciągi, nalewki farmaceutyczne, żywicę) jako
   SUROWIEC FARMACEUTYCZNY do sporządzania leków RECEPTUROWYCH
 □ RECEPTA: typu Rpw (dla środków odurzających grupy I-N), WAŻNA 30 DNI
-  od daty wystawienia (art. 96a ust. 7a Prawa farmaceutycznego)
+  od daty wystawienia (art. 96a ust. 7 pkt 4 Prawa farmaceutycznego)
 □ KTO MOŻE WYSTAWIĆ: KAŻDY lekarz z PRAWEM WYKONYWANIA ZAWODU w Polsce
   — BRAK ograniczenia do konkretnej specjalizacji — Z WYJĄTKIEM
   lekarzy WETERYNARII
-□ PROCEDURA: PIERWSZA wizyta kwalifikacyjna MUSI być STACJONARNA (od
-  rozporządzenia MZ, w życie 2.08.2023 r., potwierdzone kolejnym
-  rozporządzeniem z 7.11.2024 r., Dz.U. 2024 poz. 1600) — kolejne
-  recepty MOŻLIWE po TELEPORADZIE (e-recepta)
+□ PROCEDURA: KAŻDA recepta na ziele konopi innych niż włókniste wymaga uprzedniego OSOBISTEGO
+  zbadania pacjenta przez wystawiającego (§ 7 ust. 2a pkt 2 i zał. nr 2 rozp. MZ z 11.09.2006,
+  t.j. Dz.U. 2025 poz. 1678; zmiana Dz.U. 2024 poz. 1600, w życie 7.11.2024); sama teleporada
+  NIE wystarcza. WYJĄTEK: lekarz POZ (umowa z NFZ) KONTYNUUJĄCY leczenie (§ 7 ust. 2d)
 □ PACJENT NIE MA prawa do UPRAWY konopi na własny użytek — TYLKO
   zakup gotowego surowca w APTECE na receptę
 
@@ -90,8 +102,9 @@ bez recepty) — POTWIERDZONE stanowiskiem RPO w odpowiedzi na
 interwencję dot. działań Policji.
 
 ⭐ RYZYKO PRAKTYCZNE — brak recepty/uprawa:
-  □ Posiadanie BEZ recepty: do 3 g = WYKROCZENIE (grzywna 50-5000 zł);
-    powyżej 3 g = PRZESTĘPSTWO (do 3 lat, patrz BLOK D kwalifikatora)
+  □ Posiadanie BEZ recepty: KAŻDA ilość = PRZESTĘPSTWO z art. 62 (do 3 lat;
+    mniejsza waga: grzywna, ograniczenie wolności albo do roku — ust. 3); ustawa nie zna
+    progu 3 g ani wykroczenia; ilość nieznaczna na własny użytek → możliwe umorzenie (art. 62a)
   □ UPRAWA konopi innych niż włókniste jest ZAKAZANA (art. 63 ustawy —
     patrz BLOK D) NAWET dla celów MEDYCZNYCH — pacjent z receptą NIE
     MOŻE uprawiać własnych roślin, wyłącznie kupować gotowy surowiec
@@ -101,7 +114,7 @@ interwencję dot. działań Policji.
   dokumentację potwierdzającą legalność terapii (recepta/opakowanie
   apteczne z etykietą) — na wypadek kontroli Policji
 
-## ⭐ LECZENIE SUBSTYTUCYJNE (metadon, art. 28-28b ustawy) — dodane 2026-07-20
+## ⭐ LECZENIE SUBSTYTUCYJNE (metadon, art. 28-28i ustawy) — dodane 2026-07-20
 
 ```
 □ ISTOTA: podawanie METADONU (lub innego środka substytucyjnego)
@@ -114,14 +127,13 @@ interwencję dot. działań Policji.
 WYMÓG ZEZWOLENIA:
   □ Leczenie substytucyjne MOŻE prowadzić KAŻDY podmiot leczniczy (NIE
     tylko publiczny — zmiana względem stanu sprzed 2005 r.), PO
-    uzyskaniu ZEZWOLENIA marszałka województwa właściwego dla siedziby
-    podmiotu
+    uzyskaniu ZEZWOLENIA marszałka województwa właściwego ze względu na
+    MIEJSCE REALIZACJI PROGRAMU; wniosek składa się ZA POŚREDNICTWEM dyrektora Centrum (art. 28 ust. 3)
   □ Zezwolenie wydaje się PO uzyskaniu POZYTYWNEJ OPINII dyrektora
-    Krajowego Biura ds. Przeciwdziałania Narkomanii (KBPN, obecnie:
-    Centrum ds. AIDS i Narkomanii — nazewnictwo bywa zmieniane,
-    zweryfikuj aktualną nazwę organu)
+    Krajowego Centrum Przeciwdziałania Uzależnieniom
+    (dawniej KBPN; art. 6 ust. 1)
   □ DLA OSÓB POZBAWIONYCH WOLNOŚCI — zezwolenie wydaje DYREKTOR
-    GENERALNY SŁUŻBY WIĘZIENNEJ (nie marszałek), również po opinii KBPN
+    GENERALNY SŁUŻBY WIĘZIENNEJ (nie marszałek), również po opinii dyrektora Centrum
   □ COFNIĘCIE zezwolenia — gdy podmiot PRZESTAŁ SPEŁNIAĆ warunki
     będące podstawą jego wydania
 
@@ -129,20 +141,17 @@ CENTRALNY WYKAZ — mechanizm zapobiegania nadużyciom:
   KBPN/Centrum prowadzi CENTRALNY WYKAZ OSÓB OBJĘTYCH LECZENIEM
   SUBSTYTUCYJNYM — CEL: wykluczenie udziału TEGO SAMEGO pacjenta W
   TYM SAMYM CZASIE w WIĘCEJ NIŻ JEDNYM programie — podmiot leczniczy
-  MA OBOWIĄZEK niezwłocznego zgłaszania zakwalifikowania/wyłączenia/
-  zakończenia udziału pacjenta
+  MA OBOWIĄZEK zgłoszenia rozpoczęcia, wyłączenia i zakończenia leczenia pacjenta
+  niezwłocznie, najpóźniej w DNIU NASTĘPNYM (art. 28g ust. 18–19, od 27.08.2026)
 
 WYJĄTKOWE WYDANIE ŚRODKA DO SAMODZIELNEGO PRZYJĘCIA (poza zakładem):
-  □ KONIECZNOŚĆ pozostania w miejscu zamieszkania ze wskazań
-    zdrowotnych → środek na MAKSYMALNIE 4 DNI
-  □ Zdarzenie LOSOWE uniemożliwiające zgłoszenie się → środek na
-    MAKSYMALNIE 2 DNI
-  □ INNE uzasadnione przyczyny — WYMAGA łącznego spełnienia warunków:
-    uczestnictwo w programie CO NAJMNIEJ 6 MIESIĘCY + CAŁKOWITE
-    zachowanie abstynencji (⚠️ pełny katalog warunków niepotwierdzony
-    w tej sesji, zweryfikuj rozporządzenie wykonawcze na ISAP)
-  □ WYJAZD ZA GRANICĘ — wydanie środka na własne potrzeby lecznicze
-    na podstawie odrębnego przepisu (art. 25 ust. 4 ustawy)
+  (art. 28d, od 27.08.2026)
+  □ Wskazania zdrowotne lub przyczyny LOSOWE → do 7 DNI (ust. 3 pkt 1, ust. 5)
+  □ INNE uzasadnione przyczyny → do 7 DNI, warunki łączne: program CO NAJMNIEJ 6 MIESIĘCY +
+    CAŁKOWITA abstynencja + regularny udział w terapii (ust. 3 pkt 2; odstępstwo — ust. 4)
+  □ Przeszkoda trwa dłużej → przedłużenie do 14 DNI (ust. 7)
+  □ Leczeni nieprzerwanie co najmniej 2 LATA → do 14 DNI (ust. 8); wyjazd za granicę
+    tych pacjentów — do 30 dni (ust. 11)
 
 ⚡ ŚWIEŻA NOWELIZACJA — ✅ METRYKA KOMPLETNA 2026-08-15y (F-24 ZAMKNIĘTA):
 
@@ -151,7 +160,7 @@ WYJĄTKOWE WYDANIE ŚRODKA DO SAMODZIELNEGO PRZYJĘCIA (poza zakładem):
 Tytuł formalny: ustawa z dnia **3 lipca 2026 r.** o zmianie ustawy
   o przeciwdziałaniu narkomanii oraz niektórych innych ustaw
 Ogłoszenie: **27.07.2026** (Dz.U. 2026, poz. 1001-1007 z tego dnia)
-Wejście w życie: **27.08.2026** — art. 11 aktu: „po upływie 30 dni od
+Wejście w życie: **27.08.2026** — art. 12 aktu: „po upływie 30 dni od
   dnia ogłoszenia"; data potwierdzona w metadanych ELI (entryIntoForce)
   2026-11-14
 Druk sejmowy: 2499
@@ -198,7 +207,9 @@ ZAKRES ZMIAN — POTWIERDZONY (Rząd 1: orka.sejm.gov.pl, tekst ustawy):
     Prowadzony w systemie teleinformatycznym. Kierownik programu
     (lub upoważniony lekarz) składa wniosek o dostęp w terminie
     7 DNI od uzyskania zezwolenia na prowadzenie leczenia
-    substytucyjnego.
+    substytucyjnego (ust. 4). Tylko wnioski LEKARZY w ramach ordynacji lekarskiej (ust. 5)
+    można składać najwcześniej po upływie 6 miesięcy od wejścia w życie noweli (art. 9 noweli)
+    — kierownika programu to odroczenie NIE dotyczy.
   □ ZMIANA USTAWY O POLICJI — nowy art. 15h: Komendant CBŚP (lub
     osoba upoważniona) potwierdza rejestrację statku podnoszącego
     polską banderę na prośbę państwa-strony Konwencji wiedeńskiej
@@ -208,15 +219,15 @@ ZAKRES ZMIAN — POTWIERDZONY (Rząd 1: orka.sejm.gov.pl, tekst ustawy):
   □ Odesłanie do rozporządzenia UE 2023/1322 (Agencja UE ds.
     Narkotyków — EUDA, w miejsce uchylonego rozp. 1920/2006)
 
-⚠️ SYGNALIZOWANE, NIEPOTWIERDZONE: zmiana Prawa farmaceutycznego
-  (art. 72 ust. 8 pkt 5) — utrzymana z wcześniejszej sesji jako
-  niezweryfikowana.
+  □ ZMIANA PRAWA FARMACEUTYCZNEGO (art. 72 ust. 8 pkt 5) — art. 3 noweli, potwierdzona
+    w tekście ogłoszonym
 ```
 
 Poniższy fragment (zasady kończenia udziału) pochodzi z wcześniejszej
 sesji i NIE został zweryfikowany wobec tekstu ustawy w tej turze:
 nowe zasady KOŃCZENIA udziału pacjenta w
-programie — WYŁĄCZENIE z programu substytucyjnego NASTĘPUJE m.in. przy
+programie — lekarz MOŻE wyłączyć pacjenta (art. 28b ust. 6, art. 28c ust. 3; nie następuje to
+z mocy prawa) m.in. przy
 NIEUZASADNIONYM NIESTAWIENNICTWIE pacjenta przez 4 KOLEJNE DNI od
 terminu zgłoszenia się po dawkę (dla programu leczenia substytucyjnego)
 LUB przez 7 DNI od terminu wizyty po receptę (dla tzw. "ordynacji
@@ -247,8 +258,9 @@ startowy).
   kat. 3 do kat. 1:
   - **Kategoria 3** (np. kwas chlorowodorowy, kwas siarkowy, eter
     dietylowy, aceton, keton metylowo-etylowy) — najniższy rygor:
-    obowiązek dokumentacji transakcji, informowanie PPIS TYLKO na
-    żądanie organów (nie okresowo).
+    art. 5 rozp. 273/2004 (dokumentacja transakcji) obejmuje tylko kat. 1 i 2; dokumentacja
+    kat. 3 jest wymagana przy przywozie, wywozie i pośrednictwie z państwami trzecimi
+    (art. 3 rozp. 111/2005); informowanie PPIS TYLKO na żądanie organów (nie okresowo).
   - **Kategoria 2** (dzieli się dalej na podkategorie 2A/2B) — rygor
     pośredni: obowiązkowa REJESTRACJA w Biurze ds. Substancji Chemicznych
     (organ: Prezes Biura ds. Substancji Chemicznych, na podstawie art. 44
@@ -256,18 +268,18 @@ startowy).
     "funkcjonariusza odpowiedzialnego za handel substancjami
     sklasyfikowanymi", coroczne informowanie PPIS o ilościach (do 15
     lutego), pobranie deklaracji klienta co do sposobu wykorzystania,
-    dokumentacja przechowywana min. 3 lata. Rejestracja NIE dotyczy
-    podkategorii 2B ani operacji poniżej progów ilościowych rocznych.
-  - **Kategoria 1** — **najwyższy rygor** (⚠️ dokładny katalog obowiązków
-    NIE odczytany w pełni w tej sesji, ale potwierdzone źródłowo, że
-    dokumentacja transakcji dla kat. 1 i 2 jest traktowana łącznie i
-    jest bardziej rygorystyczna niż dla kat. 3 — pełna lista wymogów
-    kat. 1 osobno, np. czy wymaga indywidualnej licencji per art. 3 ust.
-    2 rozporządzenia 273/2004, POZOSTAJE do potwierdzenia).
+    dokumentacja przechowywana min. 3 lata. PODMIOT GOSPODARCZY rejestruje się dla całej
+    kat. 2 (także 2B); tylko UŻYTKOWNIK rejestruje się wyłącznie dla 2A (art. 3 ust. 6).
+    ⚠️ Obowiązki z art. 3, 4 i 5 nie dotyczą transakcji kat. 2, gdy ilości w ciągu roku
+    nie przekraczają progów z załącznika II (art. 6 rozp. 273/2004).
+  - **Kategoria 1** — **najwyższy rygor**: ZEZWOLENIE przed wejściem w posiadanie
+    lub wprowadzeniem do obrotu (art. 3 ust. 2 rozp. 273/2004; w Polsce GIF — art. 35 i 40
+    ustawy), dostawa tylko podmiotom z zezwoleniem i deklaracją klienta (art. 3 ust. 3).
   **Organy krajowe:** Prezes Biura ds. Substancji Chemicznych (rejestracja
   krajowa), Państwowy Powiatowy Inspektor Sanitarny — PPIS (nadzór
   bieżący, zezwolenia na wywóz kat. 2-3), Główny Inspektor Sanitarny —
-  GIS (powiadomienia przed wywozem do krajów trzecich). Podstawa krajowa:
+  GIS (powiadomienia przed wywozem do krajów trzecich); podejrzane zamówienia i transakcje
+  przedsiębiorca zgłasza: kat. 1 i 4 — GIF, kat. 2 i 3 — GIS (art. 38 ustawy). Podstawa krajowa:
   ustawa o przeciwdziałaniu narkomanii z 29.07.2005 (aktualny t.j. Dz.U.
   2023 poz. 1939, wg źródeł z tej sesji — **nie potwierdzone bezpośrednio
   w ISAP**). Źródła zbieżne: gov.pl (wielokrotne WSSE/PSSE oraz Biuro ds.

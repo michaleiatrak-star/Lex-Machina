@@ -49,8 +49,8 @@ ISAP niedostępny do web_fetch w tej sesji.
 części grupy "złożonej": CESOP (art. 110a-110e — próg 25 płatności/
 kwartał, obowiązki dostawców usług płatniczych, powiązanie z
 wykrywalnością nieprawidłowości e-commerce), wyroby medyczne (art.
-145c-145d — WAŻNE ODKRYCIE: przepis przejściowy wygasł 27.05.2025 r.,
-dziś ma charakter w większości historyczny), centralizacja VAT JST
+145c-145d — obowiązują bez daty końcowej od zmiany Dz.U. 2025 poz. 222;
+wcześniejszy wpis o wygaśnięciu 27.05.2025 r. był błędny), centralizacja VAT JST
 (WAŻNE ODKRYCIE STRUKTURALNE: to odrębna ustawa z 2016 r., nie luka
 w samej ustawie o VAT — geneza z wyroku TSUE C-276/14 Gmina Wrocław
 i uchwały NSA I FPS 4/15, zasada "wszystko albo nic"), art. 43 ust.

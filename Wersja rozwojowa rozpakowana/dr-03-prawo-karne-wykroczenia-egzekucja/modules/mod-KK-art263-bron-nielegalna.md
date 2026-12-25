@@ -50,7 +50,9 @@ aktualne t.j. każdego z nich osobno):**
 ```
 WYRABIANIE = WSZELKIE formy wytwarzania broni — obejmuje zarówno
   produkcję na większą skalę, JAK I pojedyncze egzemplarze (w tym
-  działalność rusznikarska)
+  działalność rusznikarska); wyrobem jest też PRZERÓBKA broni zmieniająca
+  rodzaj, kaliber lub przeznaczenie, np. alarmowej lub gazowej na strzelającą
+  pociskiem (art. 6 BrońAmunU)
 HANDLOWANIE = wszelkie zachowania prowadzące do PRZENIESIENIA
   własności/posiadania w formie sprzedaży — WYSTARCZY JEDNORAZOWA
   transakcja co do JEDNEJ sztuki broni/amunicji, by uznać czyn za
@@ -67,8 +69,8 @@ CHARAKTER PRZESTĘPSTWA: FORMALNY/BEZSKUTKOWY — samo podjęcie
 ```
 POSIADANIE = FAKTYCZNE WŁADANIE rzeczą przez osobę BEZ wymaganego
   zezwolenia — pojęcie NIEZALEŻNE od cywilnoprawnego rozróżnienia
-  posiadania samoistnego/zależnego (patrz `mod-rzeczy-znalezione-
-  zasiedzenie.md` — to INNE pojęcie "posiadania", nie mylić reżimów)
+  posiadania samoistnego/zależnego (patrz `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/
+  mod-rzeczy-znalezione-zasiedzenie.md` — to INNE pojęcie "posiadania", nie mylić reżimów)
 CHARAKTER: przestępstwo POWSZECHNE (może je popełnić każdy) i FORMALNE
   (bezskutkowe)
 JEDEN CZYN, NIE WIELE: CAŁY, nawet WIELOLETNI okres posiadania TEJ
@@ -101,7 +103,9 @@ STRONA PODMIOTOWA: przestępstwo UMYŚLNE — możliwe w zamiarze
 ❌ NIE jest bronią palną w rozumieniu art. 263: broń PNEUMATYCZNA,
    miotacze gazu obezwładniającego, broń BIAŁA, broń CIĘCIWOWA (kusze),
    przedmioty do obezwładniania energią elektryczną (paralizatory) —
-   te mogą podlegać INNYM przepisom (np. KW), ale NIE art. 263 KK
+   te mogą podlegać INNYM przepisom (art. 51 BrońAmunU: areszt albo
+   grzywna, np. broń pneumatyczna bez wymaganej rejestracji), ale NIE
+   art. 263 KK
 ⚠️ AMUNICJA POZA CELEM POZWOLENIA na broń — SN, wyrok z
    16.12.2020, sygn. IV KK 420/19: penalizowane jest już samo posiadanie
    AMUNICJI bez wymaganego zezwolenia. Pozwolenie na broń obejmuje też
@@ -114,6 +118,10 @@ STRONA PODMIOTOWA: przestępstwo UMYŚLNE — możliwe w zamiarze
 po dziadku stary nabój/pistolet" — to NIE wyłącza odpowiedzialności.
 Zamiar EWENTUALNY (przewidywanie + godzenie się na to, że przedmiot
 może być bronią wymagającą zezwolenia) WYSTARCZA do przypisania winy.
+⚠️ NAJPIERW sprawdź, czy zezwolenie jest w ogóle wymagane: art. 11
+BrońAmunU zwalnia m.in. broń palną rozdzielnego ładowania wytworzoną przed
+1885 r. i jej repliki (pkt 10) oraz broń pozbawioną cech użytkowych (pkt 6;
+potrzebna karta rejestracyjna — art. 9 ust. 2).
 
 ---
 
@@ -126,6 +134,8 @@ może być bronią wymagającą zezwolenia) WYSTARCZA do przypisania winy.
 § 4 — WYŁĄCZNIE NIEUMYŚLNE spowodowanie utraty (np. kradzież broni na
       skutek niedbałego przechowywania) — najłagodniejszy z czterech
       typów, odzwierciedla mniejszą winę przy braku zamiaru
+⚠️ PORZUCENIE broni lub amunicji (umyślne pozbycie się) — odrębne przestępstwo z art. 50
+      BrońAmunU (do 2 lat); niezawiadomienie Policji o utracie — art. 51 ust. 2 pkt 2
 ```
 
 ---
@@ -154,9 +164,10 @@ nie grzywna:
   `mod-KK-art127-139-przeciwko-RP.md`
 □ Art. 171 KK (materiały wybuchowe) — jeśli przedmiotem są materiały
   wybuchowe, nie broń palna sensu stricto → sprawdź odrębną kwalifikację
-□ Art. 52 Prawa łowieckiego — posiadanie/wytwarzanie narzędzi/broni do
-  KŁUSOWNICTWA → `mod-lowiectwo-klusownictwo.md` (nowy moduł, ta sama
-  sesja) — to ODRĘBNY reżim od art. 263 KK, choć może dotyczyć tej
+□ Art. 52 pkt 1 Prawa łowieckiego — posiadanie/wytwarzanie narzędzi i
+  urządzeń do KŁUSOWNICTWA (do roku); art. 53 — polowanie bez uprawnień
+  lub bronią inną niż myśliwska (do 5 lat) →
+  `dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowiectwo-klusownictwo.md` — to ODRĘBNY reżim od art. 263 KK, choć może dotyczyć tej
   samej fizycznej broni myśliwskiej używanej bez uprawnień łowieckich
 ```
 
@@ -189,11 +200,11 @@ nie grzywna:
 
 - **`mod-KK-kwalifikator-karnomaterialny.md`** BLOK H (przestępczość
   zorganizowana) — zbieg przy handlu bronią w ramach grupy/związku.
-- **`mod-lowiectwo-klusownictwo.md`** (nowy moduł, ta sama sesja) —
+- **`dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowiectwo-klusownictwo.md`** —
   odrębny reżim dla broni/narzędzi myśliwskich używanych do kłusownictwa.
 - **`mod-KK-art127-139-przeciwko-RP.md`** — zbieg z art. 130 §7
   (dywersja/sabotaż w kontekście wywiadowczym).
-- **`mod-rzeczy-znalezione-zasiedzenie.md`** — rozróżnienie pojęcia
+- **`dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-rzeczy-znalezione-zasiedzenie.md`** — rozróżnienie pojęcia
   "posiadania" w prawie karnym (art. 263 §2) od cywilnoprawnego
   posiadania samoistnego/zależnego — to RÓŻNE instytucje prawne.
 

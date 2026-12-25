@@ -19,7 +19,9 @@
 ```
 START: Czy sprawca był już wcześniej skazany?
 │
-├─ NIE → recydywa NIE zachodzi (pierwszy raz w konflikcie z prawem)
+├─ NIE → recydywa NIE zachodzi; sprawdź jednak art. 65 §1 KK: stałe źródło
+│  dochodu, zorganizowana grupa albo związek, przestępstwo terrorystyczne →
+│  wymiar kary i środki jak wobec sprawcy z art. 64 §2, BEZ uprzedniego skazania
 │
 └─ TAK → sprawdź WSZYSTKIE poniższe przesłanki ŁĄCZNIE:
    │
@@ -73,8 +75,8 @@ zwykle NIE są podobne (różny rodzaj, brak wspólnego kryterium z art. 115 §3
 ## DRZEWO R.2 — RECYDYWA WIELOKROTNA / MULTIRECYDYWA (art. 64 §2 KK)
 
 ```
-START: Czy sprawca spełnia przesłanki recydywy z §1 (patrz DRZEWO R.1)
-       ORAZ dodatkowo:
+START: Czy spełniono ŁĄCZNIE poniższe przesłanki (samodzielne wobec §1 —
+       nowy czyn nie musi być podobny; liczy się WCZEŚNIEJSZE skazanie w warunkach §1 lub art. 64a):
 │
 ├─ Był już WCZEŚNIEJ skazany w warunkach §1 lub art. 64a
 │
@@ -119,7 +121,16 @@ i dostępność innych instytucji w tym samym KK:
 | Warunkowe zawieszenie wykonania kary | wyłączone nie przez recydywę, lecz przez art. 69 §1: sprawca nie może być w chwili czynu skazany na karę pozbawienia wolności, a kara nie może przekraczać roku | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md` DRZEWO Z.1 |
 | Warunkowe przedterminowe zwolnienie | próg z 1/2 → 2/3 kary (§1) lub 3/4 kary (§2 i art. 64a) — art. 78 §2 | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md` DRZEWO Z.2 |
 | Okres próby przy warunkowym zwolnieniu | co najmniej 3 lata dla §2 i art. 64a (art. 80 §2) | j.w. |
-| Dozór kuratora | obligatoryjny wobec recydywisty z §2 | `mod-KKW-kodeks-karny-wykonawczy.md` |
+| Dozór kuratora | przy zawieszeniu kary obligatoryjny wobec sprawcy z §2 i art. 64a (art. 73 §2); przy warunkowym zwolnieniu — z §1, §2 i art. 64a (art. 159 §1 KKW) | `mod-KKW-kodeks-karny-wykonawczy.md` |
+
+---
+
+## 3a. RECYDYWA SEKSUALNA (art. 64a KK)
+
+W ciągu 5 lat po odbyciu co najmniej 6 miesięcy kary pozbawienia wolności za zabójstwo
+w związku ze zgwałceniem lub za przestępstwo przeciwko wolności seksualnej zagrożone karą
+o górnej granicy co najmniej 8 lat ponownie taki czyn → sąd WYMIERZA karę od dolnej granicy
+zwiększonej o połowę do górnej zwiększonej o połowę (górna — nie przy zbrodni).
 
 ---
 

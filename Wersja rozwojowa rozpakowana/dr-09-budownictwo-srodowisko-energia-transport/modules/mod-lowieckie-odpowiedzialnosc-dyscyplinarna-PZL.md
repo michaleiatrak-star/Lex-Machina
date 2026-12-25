@@ -12,7 +12,7 @@ NIE zawiera art. 35q — numeracja przechodzi z 35p na 35r; nie jest to luka
 w module).
 Dodatkowo — jako niezbędne dopełnienie proceduralne — **art. 33 ust. 6**
 (Rozdz. 6, droga do sądu okręgowego). Sam art. 33 w pozostałym zakresie
-(koła łowieckie) pozostaje nieopisany — patrz F-91, punkt „Rozdz. 6".
+(koła łowieckie) — `mod-lowieckie-PZL-kola-nadzor-ministra.md`.
 
 **Powiązanie z F-91 (audyt-systemu-v4):** naprawa **punktu 1 priorytetowego**
 wg tablicy sterującej `WARN-OTWARTE.md` — po Rozdz. 9 (2026-08-16b), Rozdz. 5
@@ -70,7 +70,9 @@ rozszerzającej wykładni na niekorzyść obwinionego.
 
 ⭐ **Znaczenie praktyczne:** katalog jest ZAMKNIĘTY i ustawowy. Orzeczenie
 kary spoza tego katalogu (np. sankcji przewidzianej wyłącznie statutem) jest
-orzeczeniem bez podstawy ustawowej — samodzielny zarzut w odwołaniu. To była
+orzeczeniem bez podstawy ustawowej — samodzielny zarzut w odwołaniu.
+Odrębnie statut określa sankcje porządkowe za naruszenie obowiązków
+członkowskich (art. 32 ust. 4 pkt 11) — nie są to kary dyscyplinarne. To była
 dokładnie oś zarzutu w sprawach konstytucyjnych sprzed 2013 r. (§ 10).
 
 ⚠️ **Rozgraniczenie od kary porządkowej z art. 42da** (naruszenie zasad
@@ -251,8 +253,8 @@ Konsekwencje praktyczne (najmocniejsze narzędzie obrony w dyscyplinarce
 ⚠️ „Odpowiednio" oznacza stosowanie z modyfikacjami wynikającymi ze
 specyfiki postępowania korporacyjnego — każdy przepis KPK trzeba uzasadnić
 osobno, a nie powoływać blokowo.
-⚠️ Ustawa przywołuje KPK w metryce pierwotnej publikacji (Dz. U. Nr 89,
-poz. 555, z późn. zm.). **Aktualny tekst jednolity KPK ustalać wyłącznie
+⚠️ Ustawa (art. 35s ust. 2 w t.j. 2025/539) przywołuje KPK w metryce Dz. U.
+z 2025 r. poz. 46. **Aktualny tekst jednolity KPK ustalać wyłącznie
 z `dr-03/MAPA-AKTOW.md`** — nie przepisywać metryki z treści Prawa
 łowieckiego do pisma.
 
@@ -354,7 +356,7 @@ orzeczenia.ms.gov.pl). Poniższe pozycje pochodzą z wyszukiwania w tej sesji.
 | **III CZP 46/16** | SN, uchwała 28.09.2016 | Odwołanie w sprawach członkostwa (art. 33 ust. 6) sąd okręgowy rozpoznaje jako sąd II instancji, stosując odpowiednio przepisy o apelacji | **1** — sn.pl |
 | **I KZP 22/15** | SN, post. 30.03.2016 (odmowa podjęcia uchwały) | Do odwołania od orzeczenia lub postanowienia kończącego postępowanie **dyscyplinarne** sąd okręgowy stosuje **KPK**, a w sprawach członkostwa rozstrzygniętych uchwałą — **KPC** | **2** — SAOS |
 | **II CSK 170/12** | SN, wyrok 24.01.2013 | Kognicja sądu obejmuje także ocenę, czy kara wykluczenia „była odpowiednia do stwierdzonych przewinień”, nie tylko legalność | **1** — repozytorium2.sn.pl, pełny tekst (2026-12-23) |
-| **III CSK 155/16** | SN, wyrok 24.05.2017 | Rozgraniczenie: sankcje wyłącznie wewnątrzorganizacyjne pozostają poza kontrolą sądu (na tle stanu sprzed Rozdz. 6a) | **1** — sn.pl |
+| **III CSK 155/16** | SN, wyrok 24.05.2017 | Zawieszenie w prawach członka koła łowieckiego podlega kontroli sądu; upływ okresu zawieszenia sam nie wyłącza interesu prawnego (uchylono wyrok SA; stan sprzed Rozdz. 6a) | **1** — sn.pl |
 
 ⚠️ Sygnatury sądów powszechnych (III C 1245/18 SO Warszawa, II C 399/15 SO
 Warszawa-Praga, I C 253/21) mają w module charakter **wyłącznie
@@ -400,7 +402,8 @@ ilustracyjny** — nie powoływać jako linii orzeczniczej.
 - [ ] Czy sankcja ma skutki **wyłącznie wewnątrzorganizacyjne**, czy wykracza
       poza nie? (test z K 21/11 — przesądza o realnej kontroli sądowej)
 - [ ] Czy sprawa nie dotyczy w istocie **kary porządkowej z art. 42da**? →
-      wtedy INNY tryb (Zarząd Główny PZŁ → WSA), nie art. 33 ust. 6.
+      wtedy INNY tryb (odwołanie do Zarządu Głównego PZŁ — 14 dni → skarga do
+      WSA — też 14 dni, nie 30), nie art. 33 ust. 6.
 - [ ] Czy klient nie zamierza „załatwić sprawy" wystąpieniem z PZŁ? →
       uprzedzić: postępowanie toczy się nadal (art. 35h ust. 2).
 - [ ] Które przepisy **KPK** mają zastosowanie odpowiednie i jak to
@@ -434,8 +437,7 @@ ilustracyjny** — nie powoływać jako linii orzeczniczej.
   sygnatur z § 11), `pisma-procesowe-v3` (odwołanie do sądu okręgowego —
   pismo wielowątkowe), `analizator-dowodow-v3` (dowody z etapu
   wewnątrzkorporacyjnego).
-- **Pozostaje otwarte w F-91** (kolejność wg tablicy sterującej
-  audyt-systemu-v4): Rozdz. 1–4, 6, 7, 11 — w tym art. 4 ust. 3 (definicja
+- **Pozostałe rozdziały (1–4, 6, 7, 11)** mają już osobne moduły `mod-lowieckie-*.md` (DR-09) — w tym art. 4 ust. 3 (definicja
   kłusownictwa), art. 33 w pozostałym zakresie (koła łowieckie), art. 34
   (zadania PZŁ), Rozdz. 7 (straż łowiecka).
 

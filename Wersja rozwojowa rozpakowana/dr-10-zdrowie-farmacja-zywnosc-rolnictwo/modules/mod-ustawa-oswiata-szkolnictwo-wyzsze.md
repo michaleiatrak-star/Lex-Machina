@@ -16,7 +16,8 @@ compatibility:
 
 **Akt:** UZPs (ustawa o zawodzie psychologa i samorządzie zawodowym psychologów) — t.j. Dz.U. 2019 poz. 1026 (zm. po t.j.: 2026/187 od 2026-03-05 — art. 8).
 **Akt:** PrOsw (Prawo oświatowe) — t.j. Dz.U. 2026 poz. 820 (zm. po t.j.: 2026/982 od 2026-08-06 — art. 136, 147, 150; 2026/904 od 2026-09-01 — art. 85a–85g (dodane); 2026/1036 od 2026-09-01 — art. 26, 68, 98, 98a–98d (dodane), 99, 102a (dodany), 172, 173; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 131 ust. 2 pkt 8 (dodany), 150 ust. 2 pkt 1 lit. e (dodana); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 13, 31; 2026/1527 [OD 2027-03-01: 2026/1527] — preambuła, art. 1, 28c, 75, 76 (art. 75 i 76 uchylone), art. 109 [OD 2027-09-01: 2026/1527]; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 122; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 13 ust. 1 pkt 4, art. 13 ust. 6 pkt 2, art. 14 ust. 1 pkt 3, art. 14 ust. 3 pkt 6, art. 14 ust. 4 pkt 7, art. 15 ust. 5, art. 15 ust. 10 (dodany), art. 32 ust. 8 i 9; 2026/203 [OD 2027-09-01: 2026/203] — art. 165 ust. 16 pkt 3a (dodany)).
-**Akt:** PSWN (Prawo o szkolnictwie wyższym i nauce) — t.j. Dz.U. 2026 poz. 1362 (zm. po t.j.: 2026/1742 [OD 2027-01-18: 2026/1742] — art. 77a (dodany: uczelnia potwierdza pracodawcy dane z papierowego dyplomu); 2026/1733 [OD 2027-06-19: 2026/1733] — art. 344 ust. 3 pkt 4f (dodany); 2026/1752 od 2026-12-21 — art. 205 ust. 1 pkt 2a (dod.), art. 216a ust. 2 (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 204 ust. 3, art. 209 ust. 1a, 1b (dod.), 3 i 6 (uchyl.), art. 216a ust. 1 (dod.) (szkoły doktorskie); przyszłe ujęte w t.j.: 2026/187 [OD 2027-02-19: 2026/187] — art. 68 ust. 1 pkt 11, art. 68 ust. 1 pkt 12 (dodany), art. 68 ust. 3 pkt 4, art. 68 ust. 3 pkt 5 (dodany); 2026/637 [OD 2027-01-01: 2026/637] — art. 365 pkt 6, art. 402 pkt 3).
+**Akt:** PSWN (Prawo o szkolnictwie wyższym i nauce) — t.j. Dz.U. 2026 poz. 1362 (zm. po t.j.: 2026/1742 [OD 2027-01-18: 2026/1742] — art. 77a (dodany: uczelnia potwierdza pracodawcy dane z papierowego dyplomu); 2026/1733 [OD 2027-06-19: 2026/1733] — art. 344 ust. 3 pkt 4f (dodany); 2026/1752 od 2026-12-21 — art. 205 ust. 1 pkt 2a (dod.), art. 216a ust. 2 (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 204 ust. 3, art. 209 ust. 1a, 1b (dod.), 3 i 6 (uchyl.), art. 216a ust. 1 (dod.) (szkoły doktorskie); przyszłe ujęte w t.j.: 2026/187 [OD 2027-02-19: 2026/187] — art. 68 ust. 1 pkt 11, art. 68 ust. 1 pkt 12 (dodany), art. 68 ust. 3 pkt 4, art. 68 ust. 3 pkt 5 (dodany); 2026/637 [OD 2027-01-01: 2026/637] — art. 365 pkt 6, art. 402 pkt 3; 2023/2005 [OD 2027-01-01: 2023/2005] — art. 60 ust. 4, 77, 179; 2025/1837 [OD 2027-01-01: 2025/1837] — art. 77 ust. 3, 78 ust. 2, 79 ust. 2 pkt 4, 175 ust. 2, 176 pkt 1, 354 ust. 4, 431).
+**Akt:** UoSO (ustawa o systemie oświaty) — t.j. Dz.U. 2025 poz. 881 (zm. po t.j.: 2025/1019 od 2025-08-12 — art. 11; 2026/203 od 2026-03-05 — art. 44q, 44zm, 44zza; 2026/319 od 2026-06-01 — art. 22an ust. 4).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -31,11 +32,12 @@ compatibility:
 
 ## TYPOWE SPRAWY
 
-- odwołanie od skreślenia z listy studentów,
-- odwołanie od decyzji stypendialnej,
+- skreślenie z listy studentów (decyzja, art. 108 ust. 3 PSWN) — nie odwołanie, lecz wniosek o ponowne rozpatrzenie sprawy do rektora (art. 23 ust. 4), potem WSA,
+- odwołanie od decyzji stypendialnej (decyzja komisji stypendialnej → odwoławcza komisja stypendialna, art. 86 ust. 3 PSWN; decyzja rektora → wniosek o ponowne rozpatrzenie; potem WSA),
 - skarga na bezczynność uczelni,
 - zawieszenie kształcenia i stypendium doktoranta — PSWN art. 204, 209, 216a **[OD 2027-09-22: 2026/1752]** (kwalifikatory: `dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-nauczyciele-uczelnie.md`),
 - sprawy kuratoryjne,
+- wynik matury i egzaminu ósmoklasisty — ustawa o systemie oświaty (Dz.U. 2025 poz. 881 t.j. ze zm.), art. 44zzz: wgląd do pracy w 6 miesięcy; wniosek o weryfikację sumy punktów w 2 dni robocze od wglądu (dyrektor OKE); od wyniku weryfikacji części pisemnej matury — odwołanie do Kolegium Arbitrażu Egzaminacyjnego w 7 dni od otrzymania informacji o wyniku, za pośrednictwem dyrektora OKE (ust. 7); rozstrzygnięcie ostateczne, bez skargi do sądu administracyjnego (ust. 18),
 - odpowiedzialność dyscyplinarna nauczyciela/studenta,
 - dostęp do dokumentacji i uzasadnienia ocen.
 
@@ -52,9 +54,8 @@ Ustal, czy akt jest decyzją administracyjną, czynnością wewnętrzną, uchwa�
 > Ten moduł (dr-10) pozostaje właściwy dla szerszego kontekstu
 > administracyjnego (kuratorium, skreślenia, decyzje uczelni, KPA/PPSA).
 > ⚠️ **Elementy PRACOWNICZE Karty Nauczyciela** (wynagrodzenie, urlopy,
-> czas pracy, ZFŚS) — BRAK substantywnej treści w całym systemie poza
-> jednolinijkową wzmianką w `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-ZFSS.md` — do
-> rozbudowy, jeśli temat stanie się aktywny (patrz WARN-OTWARTE.md).
+> czas pracy, ZFŚS) →
+> `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-karta-nauczyciela-pracownicze.md`.
 
 ---
 
@@ -103,7 +104,7 @@ konkretnej sprawie):
 - Autonomia kadrowa — zatrudnianie nauczycieli akademickich na
   zasadach ustawowych, ale z istotną swobodą uczelni
 - Ograniczenie: art. 8 wyłącza stosowanie znacznej części ustawy
-  (działy II-IV, VI rozdz. 1, VII-IX, XII-XIV) do uczelni i wyższych
+  (działy II-IV, art. 180, dział VI rozdz. 1, VII-IX, XII-XIV) do uczelni i wyższych
   seminariów duchownych prowadzonych przez kościoły/związki wyznaniowe
   — Z WYJĄTKIEM Katolickiego Uniwersytetu Lubelskiego Jana Pawła II,
   który podlega ustawie w pełni
@@ -111,7 +112,9 @@ konkretnej sprawie):
 ⚠️ **Nazwa "akademia" jest ZASTRZEŻONA** dla uczelni akademickiej (art.
 16 ust. 1); "akademia nauk stosowanych" zastrzeżona dla uczelni
 zawodowej spełniającej łącznie określone warunki (art. 16 ust. 1a) —
-używanie tych nazw bez spełnienia przesłanek jest naruszeniem ustawy.
+przyjęcie takiej nazwy bez spełnienia przesłanek jest naruszeniem ustawy;
+uczelnia, która warunki utraciła później, może zachować dotychczasową nazwę
+(art. 16 ust. 4–5).
 
 ---
 
@@ -123,7 +126,7 @@ art. 14 (szkoła publiczna). Zweryfikowano: lexlege.pl, arslege.pl
 (t.j. Dz.U. 2026 poz. 820), mvg.pl, lexedu.pl (kancelaria specjalizująca się
 w prawie oświatowym).
 ✅ FAZA 3E ZAMKNIĘTA 2026-08-21 (F-45): numer 2026.820 POTWIERDZONY jako
-✅ **REWERYFIKACJA 2026-08-28 / RZĄD 1 ELI:** t.j. Dz.U. 2026 poz. 820 ma stan prawny 07.06.2026. Po t.j. przy cytowaniu należy uwzględniać dalsze zmiany, w tym Dz.U. 2026 poz. 904 oraz incydentalną zmianę z poz. 982. Ustawa z 3.07.2026 r., **Dz.U. 2026 poz. 1036**, wchodzi w życie **1.09.2026** i zmienia m.in. art. 26, 68, 98-99, dodaje art. 98a-98d i 102a oraz zmienia art. 172 — wprowadza ustawową warstwę higieny cyfrowej i zasad korzystania z telefonów/urządzeń w szkołach i przedszkolach. Do 31.08.2026 nie traktować tych nowych przepisów jako obowiązujących.
+✅ **REWERYFIKACJA 2026-08-28 / RZĄD 1 ELI:** t.j. Dz.U. 2026 poz. 820 ma stan prawny 07.06.2026. Po t.j. przy cytowaniu należy uwzględniać dalsze zmiany, w tym Dz.U. 2026 poz. 904 oraz incydentalną zmianę z poz. 982. Ustawa z 3.07.2026 r., **Dz.U. 2026 poz. 1036**, wchodzi w życie **1.09.2026** i zmienia m.in. art. 26, 68, 98-99, dodaje art. 98a-98d i 102a oraz zmienia art. 172 — wprowadza ustawową warstwę higieny cyfrowej i zasad korzystania z telefonów/urządzeń w szkołach i przedszkolach. Przepisy te obowiązują od 1.09.2026.
 NAJNOWSZY t.j. (obwieszczenie 12.06.2026, api.sejm.gov.pl bezpośredni
 cytat — Rząd 1) — nowelizacje uwzględnione w tym t.j. (Karta Nauczyciela,
 zawód psychologa, wygaszenie regulacji ukraińskich) dotyczą tematów
@@ -131,16 +134,16 @@ POZA zakresem treści tego modułu (szkoły publiczne/niepubliczne).
 
 | Kryterium | Szkoła PUBLICZNA | Szkoła NIEPUBLICZNA |
 |---|---|---|
-| Kto zakłada/prowadzi | JST (najczęściej gmina) LUB organ administracji rządowej — ALE UWAGA: szkoła publiczna MOŻE też być prowadzona przez podmiot prywatny (osobę prawną/fizyczną), jeśli spełnia wymogi art. 14 — rozróżnienie publiczna/niepubliczna NIE jest tożsame z samorządowa/prywatna | osoba prawna lub fizyczna, na podstawie zezwolenia/wpisu |
+| Kto zakłada/prowadzi | JST (najczęściej gmina) LUB organ administracji rządowej — ALE UWAGA: szkoła publiczna MOŻE też być prowadzona przez podmiot prywatny (osobę prawną/fizyczną), jeśli spełnia wymogi art. 14 — rozróżnienie publiczna/niepubliczna NIE jest tożsame z samorządowa/prywatna | osoba prawna inna niż JST lub osoba fizyczna, na podstawie wpisu do ewidencji (JST prowadzi tylko szkoły publiczne — art. 8 ust. 3) |
 | Odpłatność | bezpłatna (z wyjątkami: zajęcia dodatkowe, wyżywienie) | odpłatna, finansowanie głównie z czesnego |
-| Podstawa programowa | obowiązkowa realizacja podstawy programowej MEN | obowiązek stosowania zasad klasyfikacji/promowania/egzaminów jak w szkołach publicznych (art. 3 wprowadzający Prawo oświatowe), ale większa swoboda programowa poza tym minimum |
-| Formalny wymóg powstania | akt założycielski JST/organu administracji | **WPIS DO EWIDENCJI szkół i placówek niepublicznych** (art. 168 i nast. Prawo oświatowe) — prowadzonej przez JST (dla większości typów) lub z udziałem opinii kuratora oświaty |
+| Podstawa programowa | obowiązkowa realizacja podstawy programowej MEN | obowiązek stosowania zasad klasyfikacji/promowania/egzaminów jak w szkołach publicznych , a także programy uwzględniające podstawę programową i wymiar obowiązkowych zajęć nie niższy niż w szkole publicznej (art. 14 ust. 3); wyjątek: zgoda ministra z art. 178 |
+| Formalny wymóg powstania | akt założycielski JST/organu administracji | **WPIS DO EWIDENCJI szkół i placówek niepublicznych** (art. 168 i nast. Prawo oświatowe) — prowadzonej przez JST; szkoły artystyczne wpisuje specjalistyczna jednostka nadzoru (art. 168 ust. 2) |
 | Subwencja/dotacje | finansowanie z budżetu JST + subwencja oświatowa | może otrzymywać DOTACJE (nie to samo co subwencja) na zasadach ustawowych, jeśli spełnia warunki |
 
 ⚠️ **NAJCZĘSTSZY BŁĄD PRAKTYCZNY:** utożsamianie "publiczna" z
 "samorządowa" i "niepubliczna" z "prywatna" — to NIE JEST tożsame.
 Szkoła publiczna prowadzona przez podmiot inny niż JST istnieje jako
-odrębna kategoria (art. 14 Prawo oświatowe) — dzieli jednostki
+odrębna kategoria (art. 8 ust. 2 Prawo oświatowe) — dzieli jednostki
 oświatowe wg ORGANU PROWADZĄCEGO na samorządowe/niesamorządowe, co
 krzyżuje się, a nie pokrywa, z podziałem publiczna/niepubliczna.
 
@@ -151,11 +154,11 @@ krzyżuje się, a nie pokrywa, z podziałem publiczna/niepubliczna.
 | Typ podmiotu | Wymagany akt | Organ | Podstawa |
 |---|---|---|---|
 | Uczelnia PUBLICZNA | utworzenie w drodze ustawy (uczelnie akademickie) lub rozporządzenia właściwego ministra (niektóre uczelnie zawodowe) | Sejm / właściwy minister | Prawo o szkolnictwie wyższym i nauce, rozdz. o tworzeniu uczelni |
-| Uczelnia NIEPUBLICZNA | **WPIS DO EWIDENCJI uczelni niepublicznych**, prowadzonej przez ministra w systemie POL-on — uczelnia niepubliczna NABYWA OSOBOWOŚĆ PRAWNĄ dopiero z chwilą wpisu | Minister właściwy ds. szkolnictwa wyższego | art. o ewidencji uczelni niepublicznych PSWiN — wpis w drodze DECYZJI ADMINISTRACYJNEJ |
-| Szkoła PUBLICZNA (założona przez inny podmiot niż JST) | zezwolenie właściwego organu JST + spełnienie wymagań art. 14 ust. 4 Prawo oświatowe | JST (wójt/burmistrz/prezydent, zależnie od typu szkoły) | art. 14 Prawo oświatowe |
+| Uczelnia NIEPUBLICZNA | **WPIS DO EWIDENCJI uczelni niepublicznych**, prowadzonej przez ministra w systemie POL-on — uczelnia niepubliczna NABYWA OSOBOWOŚĆ PRAWNĄ dopiero z chwilą wpisu | Minister właściwy ds. szkolnictwa wyższego | art. 37–41 PSWN — wpis w drodze DECYZJI ADMINISTRACYJNEJ; razem z wnioskiem o pozwolenie na utworzenie studiów (art. 38 ust. 1); wpis ważny 6 lat (art. 39 ust. 3), wniosek o przedłużenie od 12 do 6 miesięcy przed upływem, inaczej postępowanie likwidacyjne (art. 41 ust. 1–2) |
+| Szkoła PUBLICZNA (założona przez inny podmiot niż JST) | zezwolenie właściwego organu JST po pozytywnej opinii kuratora oświaty (szkoły artystyczne — zezwolenie ministra właściwego ds. kultury); wniosek do 30 września roku poprzedzającego uruchomienie, później za zgodą organu (art. 88 ust. 5) | JST, której zadaniem jest prowadzenie szkół danego typu | art. 88 ust. 4 Prawo oświatowe |
 | Szkoła NIEPUBLICZNA | **ZGŁOSZENIE DO EWIDENCJI** szkół i placówek niepublicznych (nie "zezwolenie" sensu stricto — to zgłoszeniowo-rejestrowy tryb, ale z merytoryczną kontrolą: często wymagana POZYTYWNA OPINIA kuratora oświaty, a dla części typów — zgoda ministra właściwego ds. oświaty) | JST prowadząca ewidencję (art. 168) | Rozdział 8 Prawo oświatowe |
-| Szkoła niepubliczna chcąca **UPRAWNIENIA SZKOŁY PUBLICZNEJ** (dyplomy/świadectwa o mocy równej publicznym) | odrębny wpis/decyzja na podstawie zgody ministra właściwego ds. oświaty i wychowania, gdy szkoła NIE spełnia wprost wymogów ustawowych na zwykłych zasadach (art. 178 Prawo oświatowe) | Minister właściwy ds. oświaty i wychowania | art. 178 Prawo oświatowe |
-| Placówka niepubliczna kształcąca w zawodzie | dodatkowo: opinia wojewódzkiej rady rynku pracy o zasadności kształcenia w danym zawodzie (od nowelizacji, ustawa o rynku pracy i służbach zatrudnienia z 20.03.2025) | Wojewódzka Rada Rynku Pracy (opinia) + JST (wpis) | art. 168 ust. 5a Prawo oświatowe |
+| Szkoła niepubliczna chcąca **UPRAWNIENIA SZKOŁY PUBLICZNEJ** (dyplomy/świadectwa o mocy równej publicznym) | spełnianie warunków z art. 14 ust. 3 — bez odrębnej decyzji; tylko szkoła, która ich NIE spełnia (zwłaszcza eksperymentalna), potrzebuje zgody ministra, wniosek przez kuratora (art. 178 ust. 1–2); szkoły artystyczne — art. 14 ust. 4, art. 178 ust. 5 | Minister właściwy ds. oświaty i wychowania (tylko art. 178) | art. 14 ust. 2–4, art. 178 Prawo oświatowe |
+| Szkoła niepubliczna kształcąca w zawodzie | dodatkowo: opinia o zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy (od 1.07.2026 z art. 3 ust. 1 pkt 5 ustawy z 27.02.2026 o wojewódzkich zespołach koordynacji do spraw polityki umiejętności, Dz.U. 2026 poz. 451; wcześniej opinia wojewódzkiej rady rynku pracy) | wojewódzki zespół koordynacji (opinia) + JST (wpis) | art. 168 ust. 5a Prawo oświatowe |
 
 ⚠️ **Kuratoria** pełnią kluczową rolę OPINIODAWCZĄ (nie decyzyjną wprost)
 przy wpisie większości szkół niepublicznych do ewidencji — brak

@@ -65,10 +65,13 @@ KIEDY ODRADZAĆ (ograniczenie):
     zaangażowanie licznych świadków po obu stronach) — proponuj wcześnie
 
 WNIOSEK PROCESOWY (wzór do pisma — weryfikuj art. w ELI (RZĄD 1) przed użyciem):
-  "Wnoszę o skierowanie stron do mediacji na podstawie art. 436 §1 k.p.c.
-   celem [pojednania małżonków / uregulowania kwestii władzy rodzicielskiej,
-   kontaktów i spraw majątkowych — art. 445² k.p.c.], wskazując, że istnieją
-   widoki na utrzymanie małżeństwa / na ugodowe uregulowanie spornych kwestii."
+  wariant A (pojednanie): "Wnoszę o skierowanie stron do mediacji na podstawie
+   art. 436 §1 k.p.c. celem pojednania małżonków, wskazując, że istnieją widoki
+   na utrzymanie małżeństwa."
+  wariant B (skutki rozwodu, bez przesłanki widoków na utrzymanie małżeństwa):
+   "Wnoszę o skierowanie stron do mediacji na podstawie art. 445² k.p.c. celem
+   ugodowego załatwienia spornych kwestii [alimentów, sposobu sprawowania władzy
+   rodzicielskiej, kontaktów z dziećmi, spraw majątkowych]."
 ```
 
 ---
@@ -113,8 +116,10 @@ S2 — ART. 233 §1 KPC (SWOBODNA OCENA DOWODÓW) — STANDARD ZASKARŻENIA:
 
 S3 — ART. 233 KK (FAŁSZYWE ZEZNANIA) — GRANICE ODPOWIEDZIALNOŚCI:
   Kara: pozbawienie wolności od 6 miesięcy do 8 lat — WYMAGA winy umyślnej
-  i prawidłowego pouczenia (art. 233 §1 KK w zw. z art. 266 §1 KPC — weryfikuj
-  ISAP). Świadek mylący się w dobrej wierze NIE popełnia przestępstwa.
+  oraz uprzedzenia o odpowiedzialności karnej LUB odebrania przyrzeczenia (art. 233
+  §1–2 KK, art. 266 §1 i 3 KPC). Zeznanie nieprawdy z obawy przed odpowiedzialnością
+  karną własną lub najbliższych: 3 miesiące–5 lat (§1a); nie podlega karze, kto przy
+  tym nie wiedział o prawie odmowy zeznań lub odpowiedzi (§3). Świadek mylący się w dobrej wierze NIE popełnia przestępstwa.
   "Nie pamiętam" jest dopuszczalne, jeśli prawdziwe. Bezpodstawna ODMOWA
   zeznań ≠ "zatajenie prawdy" w rozumieniu art. 233 §1 KK (uchwała
   7 sędziów SN z 22.01.2003 r., I KZP 39/02).
@@ -195,16 +200,19 @@ zmiany z INNYCH powodów, w KAŻDYM
 ORGAN: dowolnie WYBRANY kierownik USC (art. 10 ust. 1) — DECYZJA
 administracyjna.
 
-WAŻNE POWODY (katalog przykładowy): imię/nazwisko śmieszne/nielicujące
-z godnością, brzmienie niepolskie/trudne do zapisania, zmiana na
-nazwisko faktycznie UŻYWANE od dawna, powrót do nazwiska sprzed błędnej
-czynności stanu cywilnego.
+WAŻNE POWODY (art. 4 ust. 1, katalog przykładowy): imię/nazwisko
+ośmieszające albo nielicujące z godnością człowieka; zmiana na imię/nazwisko
+UŻYWANE; na imię/nazwisko, które zostało BEZPRAWNIE zmienione; na noszone
+zgodnie z prawem państwa, którego obywatelstwo też się posiada. Brzmienie
+niepolskie i trudność zapisu nie są wymienione — wymagają wykazania ważnego powodu.
 
 ROZRÓŻNIENIE: powrót do nazwiska PO ROZWODZIE (art. 59 KRO) — oświadczenie
 przed kierownikiem USC lub konsulem, w ciągu ROKU od uprawomocnienia rozwodu
 (⛔ nie „3 miesięcy" — brzmienie od 8.10.2025), WYŁĄCZNIE powrót do nazwiska
 sprzed małżeństwa; to czynność przed USC, nie postępowanie sądowe. Ustawa z 2008 r. jest szerszym
-mechanizmem, dostępnym zawsze, dla każdego ważnego powodu.
+mechanizmem, dostępnym bez terminu, dla każdego ważnego powodu, ale tylko dla
+obywateli polskich, bezpaństwowców zamieszkałych w RP i osób ze statusem uchodźcy
+nadanym w RP (art. 2; uchodźca — z zastrzeżeniem art. 4 ust. 2), nie dla innych cudzoziemców.
 
 ✅ UZUPEŁNIONE 2026-08-13c (wcześniej: "punkt startowy") — zweryfikowane
 w 5+ zgodnych źródłach (portale gov.pl gmin/BIP, adwokatpazdan.pl,
@@ -217,10 +225,14 @@ t.j. Dz.U. 2021 poz. 1988 ze zm.:
 
 ⭐⭐ PRZESŁANKI ("ważne powody", katalog OTWARTY — art. 4 ust. 1), przykładowo:
   imię/nazwisko OŚMIESZAJĄCE lub nielicujące z GODNOŚCIĄ człowieka,
-  posługiwanie się od DAWNA innym imieniem/nazwiskiem niż w akcie stanu
-  cywilnego, powrót do nazwiska UŻYWANEGO przed błędną czynnością stanu
-  cywilnego (⭐ TA przesłanka nakłada się z sytuacją opisaną wcześniej
-  w tym module)
+  zmiana na imię/nazwisko UŻYWANE, na BEZPRAWNIE zmienione, na noszone
+  według prawa drugiego państwa obywatelstwa (pkt 1–4)
+  ⛔ OGRANICZENIA: nazwisko historyczne lub wsławione — tylko gdy ma je członek
+  rodziny (art. 5); małoletnie dzieci — zmiana nazwiska JEDNEGO z rodziców rozciąga
+  się na dziecko za zgodą drugiego (chyba że nie żyje, nie ma pełnej zdolności
+  do czynności prawnych albo jest pozbawiony władzy rodzicielskiej), a brak
+  porozumienia rozstrzyga sąd opiekuńczy; dziecko od 13 lat też musi się zgodzić
+  (art. 8 ust. 2–3; wniosek za dziecko: art. 9 ust. 2)
 
 ⭐⭐ OPŁATA: opłata SKARBOWA za wydanie decyzji — **37 zł** (załącznik do
   ustawy o opłacie skarbowej, cz. I pkt 7 — ✅ RZĄD 1 2026-09-17n, t.j. Dz.U. 2026 poz. 1395 (od 23.10.2026; poprzednio 2025 poz. 1154);

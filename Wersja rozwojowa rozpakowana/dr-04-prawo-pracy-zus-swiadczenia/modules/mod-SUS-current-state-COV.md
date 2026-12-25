@@ -8,8 +8,8 @@ source_policy: "RZĄD 1 ELI"
 
 # Ustawa o systemie ubezpieczeń społecznych — current-state COV
 
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci)).
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, a jako brzmienie przyszłe t.j. drukuje [OD 2027-01-01: 2026/26] art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -24,13 +24,13 @@ Konkretna jednostka nadal wymaga kontroli daty zdarzenia i dat wejścia w życie
 Zmiany ujęte w t.j. 2026/1474 względem poprzedniego t.j. 2026/199 (odczyt przepisów zmieniających w ELI):
 - Dz.U. 2026 poz. 473 (ustawa o PIP, art. 5; od 8.07.2026) — decyzja inspektora pracy
   stwierdzająca istnienie stosunku pracy (art. 11 ust. 1 pkt 7a ustawy o PIP):
-  art. 18 ust. 1b (do ostateczności decyzji albo prawomocności wyroku podstawą wymiaru
-  są kwoty wykazane z tytułu umowy zlecenia/agencyjnej), art. 24 ust. 5h (zawieszenie
+  art. 18 ust. 1b (od dnia wydania decyzji do jej ostateczności albo prawomocności wyroku podstawą wymiaru
+  są kwoty wykazane z tytułu umowy zlecenia/agencyjnej albo pozarolniczej działalności), art. 24 ust. 5h (zawieszenie
   przedawnienia składek od odwołania do ostateczności/prawomocności), art. 36 ust. 4e
-  (zgłoszenie w 7 dni od ostateczności/prawomocności), art. 38b (składki z tytułu zlecenia
+  (zgłoszenie w 7 dni od ostateczności/prawomocności), art. 38b (składki z tytułu zlecenia albo działalności
   zaliczane na poczet składek pracowniczych; bez art. 24 ust. 6a–6g), art. 50 ust. 11–13a;
 - Dz.U. 2026 poz. 252 (od 3.04.2026) — art. 50 ust. 32 (dane dla organów cyberbezpieczeństwa);
-- Dz.U. 2026 poz. 426 (od 14.04.2026) — art. 53 ust. 2 (dotacje i pożyczki dla FUS);
+- Dz.U. 2026 poz. 426 (od 14.04.2026) — art. 53 ust. 2 (dotacje i pożyczki dla FUS; stosuje się od planowania budżetu na 2027 r. — art. 12 ustawy 2026/426);
 - Dz.U. 2026 poz. 734 (art. 2) — art. 50 ust. 16a; art. 36 ust. 13a–13b w brzmieniu od 2026-12-06 (art. 8 ustawy 2026/734: 6 mies. od ogłoszenia);
 - Dz.U. 2026 poz. 507 (art. 5) — ⏳ art. 36b ust. 2, art. 43 ust. 5aa od 1.11.2028.
 Ujęte w t.j. (wówczas z datą przyszłą, w mocy od 2026-11-01): Dz.U. 2025 poz. 1413 — art. 45 ust. 1 pkt 4,
@@ -43,7 +43,7 @@ Zmiany po t.j. 2026/1474 (odczyt tekstu nowelizacji w ELI 2026-12-16):
   ubezpieczenia emerytalne, rentowe, chorobowe i wypadkowe na zasadach dla zleceniobiorców albo prowadzących pozarolniczą
   działalność), art. 13 pkt 2b–2c (okresy podlegania);
 - Dz.U. 2026 poz. 1605 (art. 4) — [OD 2028-01-01: 2026/1605] art. 36d ust. 2 pkt 4 uchylony, ust. 3 (oświadczenia tylko z ust. 2 pkt 3);
-  do wniosków o pomoc de minimis złożonych i nierozpatrzonych przed 1.01.2028 — przepisy dotychczasowe (art. 23 nowelizacji).
+  do wniosków o pomoc de minimis złożonych i nierozpatrzonych przed 1.01.2028 — przepisy dotychczasowe, z tym że brak zaświadczeń lub oświadczeń o pomocy de minimis nie jest już brakiem formalnym (art. 23 nowelizacji).
 
 ## 2. Mapa rozdziałów (1–13 i 9a)
 

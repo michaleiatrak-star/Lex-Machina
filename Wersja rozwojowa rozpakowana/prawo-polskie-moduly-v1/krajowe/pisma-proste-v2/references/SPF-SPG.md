@@ -11,7 +11,8 @@
 
 *Ładuj gdy: użytkownik chce złożyć wniosek o pisemne uzasadnienie wyroku,
 niezbędny do wniesienia apelacji.*
-*Termin zawity: **tydzień (7 dni)** od dnia ogłoszenia wyroku (art. 328 §1 KPC).*
+*Termin zawity: **tydzień (7 dni)** od dnia ogłoszenia wyroku (art. 328 §1 KPC), a gdy
+wyrok doręcza się z urzędu — od dnia doręczenia (§2).*
 *Opłata: **100 zł** (art. 25b ust. 1 KSCU) — zaliczana na poczet opłaty od apelacji.*
 
 ---
@@ -87,8 +88,11 @@ Załączniki:
 ## UWAGI SPF
 
 - Po doręczeniu wyroku z uzasadnieniem biegnie **14-dniowy termin** na wniesienie
-  apelacji (art. 369 §1 KPC) — dopiero wtedy skieruj sprawę do pisma-procesowe-v3.
-- Opłata 100 zł **jest zaliczana** na poczet opłaty od apelacji.
+  apelacji (art. 369 §1 KPC; trzy tygodnie, gdy przedłużono termin sporządzenia uzasadnienia — §1¹) — dopiero wtedy skieruj sprawę do pisma-procesowe-v3.
+- Opłata 100 zł **jest zaliczana** na poczet opłaty od apelacji. Nie pobiera się jej, gdy strona na mocy
+  art. 95 KSCU nie ma obowiązku uiszczenia opłaty od środka zaskarżenia. Nie płacą jej też zwolnieni
+  ustawowo z art. 96 ust. 1 KSCU (m.in. dochodzący alimentów i ustalenia ojcostwa, pracownik wnoszący
+  powództwo, odwołujący się do sądu pracy i ubezpieczeń społecznych).
 - Wniosek składa się do **sądu, który wydał wyrok** (właściwy wydział).
 - Wyrok zaoczny — termin na sprzeciw liczyć oddzielnie (art. 344 KPC — 14 dni).
 
@@ -100,7 +104,8 @@ Załączniki:
 
 *Ładuj gdy: użytkownik chce zabezpieczyć roszczenie przed lub w trakcie
 postępowania sądowego.*
-*Brak terminu zawitego. Opłata: **100 zł** (art. 68 pkt 1 KSCU); wyjątek — wniosek
+*Brak terminu zawitego. Wniosek zgłoszony **w pozwie** (piśmie rozpoczynającym postępowanie) — **bez
+opłaty** (art. 95 ust. 1 pkt 1 KSCU). Poza tym: **100 zł** (art. 68 pkt 1 KSCU); wyjątek — wniosek
 o zabezpieczenie roszczenia **pieniężnego** złożony **przed** wniesieniem pisma
 wszczynającego: **1/4 opłaty od pozwu** (art. 69 ust. 1 KSCU), zaliczana na poczet
 opłaty od pozwu (art. 69 ust. 2).*
@@ -124,7 +129,10 @@ opłaty od pozwu (art. 69 ust. 2).*
 
 ## PRZESŁANKI ZABEZPIECZENIA (art. 730¹ KPC)
 
-Obie przesłanki muszą być spełnione łącznie:
+Obie przesłanki muszą być spełnione łącznie (wyjątki: alimenty — wystarczy uprawdopodobnić
+roszczenie, art. 753 § 1 KPC; należność z transakcji handlowej do 75 000 zł, niezapłacona co najmniej
+3 miesiące po terminie — interes prawny uważa się za uprawdopodobniony, art. 730¹ § 2¹ KPC).
+⛔ Zabezpieczenie roszczeń pieniężnych przeciwko Skarbowi Państwa jest niedopuszczalne (art. 749 KPC).
 
 ```
 1. UPRAWDOPODOBNIENIE ROSZCZENIA
@@ -151,11 +159,13 @@ Typowe uzasadnienie interesu prawnego:
 □ Adres + PESEL lub NIP
 □ Dane obowiązanego (dłużnika) — imię i nazwisko / firma, adres
 □ Roszczenie do zabezpieczenia (kwota lub opis niepieniężnego)
+□ Suma zabezpieczenia — obowiązkowa przy roszczeniu pieniężnym (art. 736 §1 pkt 1 i §3 KPC)
 □ Sposób zabezpieczenia (patrz tabela poniżej)
 □ Opis uprawdopodabniający roszczenie
 □ Uzasadnienie interesu prawnego (dlaczego brak zabezpieczenia = ryzyko)
 □ Czy pozew/wniosek główny już złożony (sygnatura) czy jeszcze nie
-□ Nazwa sądu właściwego do rozpoznania wniosku
+□ Nazwa sądu właściwego: sąd właściwy dla sprawy w pierwszej instancji, w toku sprawy — sąd
+  instancji, w której się toczy (art. 734 KPC)
 ```
 
 ---
@@ -203,7 +213,7 @@ Na podstawie art. 730 §1 i art. 736 §1 KPC wnoszę o:
      do kwoty [kwota zabezpieczenia] zł;
    — [lub inny sposób z art. 747 KPC]
 
-2. Rozpoznanie wniosku na posiedzeniu niejawnym (art. 737 KPC).
+2. Rozpoznanie wniosku na posiedzeniu niejawnym (art. 148 § 3 KPC), w terminie z art. 737 KPC.
 
                        UZASADNIENIE
 
@@ -244,7 +254,8 @@ Załączniki:
 - Wniosek może być złożony **przed wniesieniem pozwu** (art. 730 §2 KPC) —
   wówczas pozew należy wnieść w terminie wyznaczonym przez sąd, nie dłuższym niż
   dwa tygodnie, pod rygorem upadku zabezpieczenia (art. 733 § 1 KPC).
-- Sąd rozpoznaje wniosek **niejawnie, w ciągu tygodnia** (art. 737 KPC).
+- Sąd rozpoznaje wniosek bezzwłocznie, najpóźniej **w ciągu tygodnia** od wpływu, chyba że przepis
+  szczególny stanowi inaczej (art. 737 KPC); może to zrobić niejawnie (art. 148 § 3 KPC).
 - Zajęcie rachunku bankowego jest najskuteczniejszą i najszybciej realizowaną formą.
 - Wpis ostrzeżenia w rejestrze (art. 755 § 1 pkt 5 KPC) dotyczy roszczeń niepieniężnych, nie sposobów z art. 747 KPC.
 

@@ -14,8 +14,8 @@
 > **Zasada absolutna:** Każdy artykuł weryfikować w isap.sejm.gov.pl.
 > Prawo farmaceutyczne zmieniane jest kilka razy rocznie — NIGDY nie cytuj z pamięci.
 > Aktualne t.j. ✅ [VER] RZĄD 1 2026-09-10h (`api.sejm.gov.pl/eli`):
-> Prawo farmaceutyczne **Dz.U. 2026 poz. 612** — ⛔ KROK 2C: trzy nowelizacje po
-> tekście jednolitym (Dz.U. 2026 poz. 791, 1004, 1079);
+> Prawo farmaceutyczne **Dz.U. 2026 poz. 612** — ⛔ KROK 2C: cztery nowelizacje po
+> tekście jednolitym (Dz.U. 2026 poz. 791, 1004, 1079, 1518);
 > Ustawa refundacyjna **Dz.U. 2026 poz. 253** — ⛔ KROK 2C: jedna nowelizacja po
 > tekście jednolitym (Dz.U. 2026 poz. 791, ustawa z 15.05.2026 o rozwoju usług e-zdrowia).
 >
@@ -51,8 +51,11 @@ LISTA LEKÓW REFUNDOWANYCH:
   → limit finansowania ustala się w grupach limitowych (podstawa limitu w grupie) — nie „trzy grupy”
 
 POZIOMY ODPŁATNOŚCI PACJENTA:
-  → bezpłatny (0 zł) — seniorzy 75+, ciężarne, dzieci do 18. roku życia (weryfikuj warunki)
-  → ryczałtowy (✅ POTWIERDZONE 2026-07-30: 3,20 zł — STAŁA kwota
+  → bezpłatny (0 zł) — leki z art. 14 ust. 1 pkt 1 URef; ponadto z odrębnych części wykazu: osoby po ukończeniu
+    65. roku życia i do ukończenia 18. roku życia (art. 43a USOZ), kobiety w ciąży i połogu (art. 43b USOZ —
+    recepta z miesięcznym terminem realizacji); lek spoza tych części wykazu jest odpłatny
+  → ryczałtowy (✅ POTWIERDZONE 2026-07-30: 3,20 zł za opakowanie do 30 DDD, przy większym
+    proporcjonalnie więcej — art. 6 ust. 3; STAŁA kwota
     ustawowa, art. 6 ust. 6 ustawy o refundacji leków, NIE
     zmienia się z waloryzacją minimalnego wynagrodzenia jak niektóre
     inne opłaty farmaceutyczne — potwierdzone w 8+ zgodnych źródłach,
@@ -63,15 +66,18 @@ POZIOMY ODPŁATNOŚCI PACJENTA:
   → 50% limitu finansowania
   → 30% limitu finansowania
   → pełna odpłatność poza limitem
+  → odpłatność obniża się o 10% (lek wytwarzany w RP albo z substancji czynnej wytworzonej w RP) lub 15%
+    (oba warunki) — art. 6 ust. 2a
 
 RECEPTA NA LEK REFUNDOWANY:
-  → wystawiana przez lekarza posiadającego umowę z NFZ
+  → wystawiana przez osobę uprawnioną (art. 2 pkt 14, art. 48 ust. 1 URef) — także lekarza bez umowy z NFZ,
+    jeżeli ma prawo wykonywania zawodu; ograniczenia: art. 48 ust. 5 i 7a
   → oznaczenie: "Rp" + poziom refundacji + PESEL pacjenta
   → recepta wystawiona niezgodnie z przepisami → apteka odmawia realizacji po refundowanej cenie
 
 ZMIANY USTAWĄ Z 25.07.2025 (Dz.U. 2025 poz. 1192):
-  → weryfikuj zakres zmian przed podaniem szczegółów — nowelizacja weszła w życie
-    w II połowie 2025 r. / 2026 r. (sprawdź datę wejścia w życie online)
+  → w życie 12.09.2025; dotyczy głównie oceny technologii medycznych według rozp. (UE) 2021/2282 (m.in. analiza
+    kliniczna we wniosku); zmiany ujęte w t.j. 2026 poz. 253
 ```
 
 ### Decyzja refundacyjna — tryb administracyjny
@@ -82,7 +88,8 @@ Podmiot odpowiedzialny (wytwórca/MAH) składa wniosek do MZ o:
   → podwyższenie ceny / rozszerzenie wskazań refundowanych
 
 Odwołanie od decyzji MZ:
-  → do Ministra Zdrowia (ponowne rozpatrzenie)
+  → do Ministra Zdrowia (ponowne rozpatrzenie, 14 dni — art. 127 § 3, 129 § 2 KPA) ALBO od razu skarga
+    (art. 52 § 3 PPSA) w 30 dni od doręczenia
   → skarga do Wojewódzkiego Sądu Administracyjnego w Warszawie
   → skarga kasacyjna do NSA
 
@@ -117,7 +124,9 @@ WIF (Wojewódzki Inspektor Farmaceutyczny):
 Uprawnienia kontrolne (art. 119 PF — weryfikuj):
   → prawo wstępu do pomieszczeń
   → żądanie dokumentów i próbek
-  → nakazy natychmiastowego zaprzestania działalności (rygor natychmiastowej wykonalności)
+  → unieruchomienie apteki, hurtowni lub wytwórni decyzją do 3 miesięcy, gdy naruszenia mogą bezpośrednio
+    zagrażać życiu lub zdrowiu albo uniemożliwia się kierownikowi zadania (art. 120 ust. 2–2b, rygor
+    natychmiastowej wykonalności); poza tym nakaz usunięcia uchybień w terminie (art. 120 ust. 1)
   → zawiadomienie organów ścigania o przestępstwach farmaceutycznych
 ```
 
@@ -130,12 +139,18 @@ WIF (I instancja) → odwołanie do GIF (II instancja)
 GIF (II instancja) → skarga do WSA w Warszawie
   → termin: 30 dni od doręczenia decyzji GIF
 
-WSA → skarga kasacyjna do NSA
-  → termin: 30 dni od doręczenia wyroku WSA
+GIF (I instancja, art. 115 ust. 1 pkt 8–9 — wytwarzanie, hurtownie, reklama leków, kary z art. 127–127cc, bez art. 127cb ust. 4)
+  → wniosek o ponowne rozpatrzenie do GIF w 14 dni (art. 127 § 3 KPA) albo od razu skarga do WSA
 
-Wniosek o zawieszenie wykonania decyzji (art. 135 KPA):
-  → ważne przy cofnięciu zezwolenia — apteka może działać do rozstrzygnięcia
-  → organ rozpatruje niezwłocznie; w razie odmowy — wniosek do WSA
+WSA → skarga kasacyjna do NSA
+  → termin: 30 dni od doręczenia odpisu wyroku Z UZASADNIENIEM (art. 177 § 1 PPSA)
+
+Wykonanie decyzji:
+  → odwołanie wniesione w terminie WSTRZYMUJE wykonanie z mocy prawa (art. 130 § 2 KPA) — apteka działa dalej;
+    wyjątek: rygor natychmiastowej wykonalności (§ 3), wtedy wniosek do GIF o wstrzymanie (art. 135 KPA)
+  → skarga do WSA NIE wstrzymuje wykonania; wniosek o wstrzymanie do organu lub sądu (art. 61 § 2–3 PPSA)
+  → ⛔ sąd NIE może wstrzymać cofnięcia zezwolenia (apteki; hurtowni — art. 81 ust. 1 pkt 2 i ust. 2 pkt 4a) za naruszenie art. 86a ani za uporczywe niezaspokajanie
+    potrzeb ludności, ani kar z art. 127b ust. 1 (art. 108 ust. 4a, 127b ust. 4 PF)
 ```
 
 > Cofnięcie zezwolenia na prowadzenie apteki (art. 103 PF) — przesłanki:
@@ -152,20 +167,23 @@ Art. 124 PF — WPROWADZANIE DO OBROTU BEZ POZWOLENIA:
   Kto wprowadza do obrotu lub przechowuje w celu wprowadzenia do obrotu
   produkt leczniczy, nie posiadając pozwolenia na dopuszczenie do obrotu
   → grzywna, ograniczenie wolności albo pozbawienie wolności do lat 2
-  → w razie skazania: przepadek przedmiotu przestępstwa obowiązkowy
+  → przepadek przedmiotów na zasadach ogólnych (art. 44 KK) — art. 124 PF go nie nakazuje
 
 Art. 126 PF — PRZETERMINOWANY PRODUKT LECZNICZY:
   Wprowadzanie do obrotu produktu po upływie terminu ważności
   → grzywna, ograniczenie wolności albo pozbawienie wolności do lat 2
 
 Art. 126b PF — ZBYCIE Z NARUSZENIEM ART. 86a LUB 87 (odwrócony łańcuch dystrybucji):
-  → PW od 3 miesięcy do 5 lat; mienie znacznej wartości — od 6 miesięcy do 8 lat
+  → PW od 3 miesięcy do 5 lat (także NABYWCA, przewożący i przechowujący — ust. 2–3); mienie znacznej
+    wartości — od 6 miesięcy do 8 lat; lek z wykazu zagrożonych brakiem dostępności (art. 37av ust. 14) — od
+    roku do 10 lat (ust. 5)
 
 Art. 126c PF — WYWÓZ BEZ ZGŁOSZENIA LUB WBREW SPRZECIWOWI:
-  → PRZESTĘPSTWO: PW od 3 miesięcy do 5 lat (nie sama kara pieniężna)
+  → PRZESTĘPSTWO: lek z wykazu z art. 37av ust. 14 — PW od 3 miesięcy do 5 lat; żywność specjalna lub wyrób
+    medyczny z wykazu — PW do 2 lat (nie sama kara pieniężna); także wywóz przed upływem terminu na sprzeciw
 
-Art. 125 PF — OBRÓT (w tym apteka, hurtownia) BEZ ZEZWOLENIA:
-  → PW od 3 miesięcy do 5 lat
+Art. 125 PF — WYTWARZANIE, IMPORT lub OBRÓT (w tym apteka, hurtownia) BEZ ZEZWOLENIA:
+  → grzywna, ograniczenie wolności albo PW od 3 miesięcy do 5 lat
 Art. 124b PF — FAŁSZOWANIE produktu leczniczego → grzywna, ograniczenie wolności albo PW do 5 lat
 Art. 129 PF — reklama wbrew przepisom → grzywna
 
@@ -176,15 +194,24 @@ KUMULACJA: odpowiedzialność karna + administracyjne cofnięcie zezwolenia są 
 
 ```
 UWAGA: art. 127 PF był wielokrotnie nowelizowany — SPRAWDŹ ONLINE przed podaniem kwot.
-Nowelizacja z 24.06.2025 zmieniła górne limity kar (max 100 000 zł dla badań jakościowych).
+Nieprzekazanie próbki do badań jakościowych → 50 000–300 000 zł; brak informacji o pierwszym wprowadzeniu
+do obrotu → 10 000–100 000 zł (art. 127cc).
 
 Podstawy kar (kwoty sprawdź w aktualnym t.j.):
   → hurtownia lub apteka wbrew warunkom zezwolenia → do 500 000 zł (art. 127)
-  → odmowa zbycia produktu → 50 000–100 000 zł; nieprzekazanie dokumentów → 10 000–50 000 zł (art. 127b)
-  → niezgodna z prawem reklama apteki → do 50 000 zł (art. 129b)
+  → odmowa zbycia produktu → 50 000–100 000 zł; nieprzekazanie dokumentów → 10 000–50 000 zł;
+    brak informacji o wywozie → 10 000 zł (art. 127b)
+  → niedozwolona reklama apteki, punktu aptecznego lub placówki obrotu pozaaptecznego → do 1 000 000 zł,
+    odrębnie za każdą aptekę; tyle samo za niewykonanie nakazu (art. 129b w brzmieniu od 3.12.2026)
+  → reklama aptek nie jest już zakazana co do zasady: zakazane są formy z art. 94a ust. 1a–1b (m.in. korzyść za
+    zakup, reklama porównawcza, kierowana do osób poniżej 18 lat, wizerunek medyka lub osoby znanej);
+    niezakończone sprawy z dawnego zakazu umarza się (Dz.U. 2026 poz. 1518 art. 2 ust. 1); wyjątek: reklama
+    placówek obrotu pozaaptecznego dotycząca produktów leczniczych — dalej wg dawnych przepisów (ust. 2)
 
-Organ nakładający: GIF lub WIF (zależnie od rodzaju naruszenia)
-Odwołanie: do GIF / wniosek o uchylenie → skarga do WSA
+Organ nakładający: GIF (art. 127, 127b–127ca, 127cb ust. 1–3, 127cc — art. 127d ust. 1); WIF (apteka bez
+  weryfikacji zabezpieczeń leku — art. 127cb ust. 4; reklama aptek — art. 129b; przejęcie
+  kontroli nad apteką — art. 127cd: 50 000–5 000 000 zł)
+Od decyzji WIF: odwołanie do GIF; od decyzji GIF: wniosek o ponowne rozpatrzenie albo skarga do WSA
 ```
 
 ---

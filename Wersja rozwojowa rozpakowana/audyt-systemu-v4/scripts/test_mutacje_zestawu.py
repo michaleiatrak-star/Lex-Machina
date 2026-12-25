@@ -23,6 +23,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
@@ -213,6 +214,24 @@ def kopia(root: Path, cel: Path) -> Path:
     return R
 
 
+def _sprawdz(root: Path, praca: Path, mutacja: tuple, kontrola: dict) -> tuple[int, str]:
+    """(1 przy błędzie, wiersz raportu) dla jednej mutacji na jej własnej kopii."""
+    klucz, skrypt, args, opis, mutuj = mutacja
+    if kontrola[skrypt] != 0:
+        return 1, f"  ❌ {klucz}: przebieg kontrolny {skrypt} na czystej kopii = {kontrola[skrypt]} (oczekiwano 0)"
+    try:
+        R = kopia(root, praca)
+        mutuj(R)
+        kod, _ = uruchom(R, skrypt, args(str(R)))
+    except RuntimeError as exc:
+        return 1, f"  ❌ {klucz}: {exc}"
+    finally:
+        shutil.rmtree(praca, ignore_errors=True)
+    if kod == 0:
+        return 1, f"  ❌ {klucz} NIEWYKRYTA: {opis} — {skrypt} zwrócił 0"
+    return 0, f"  ✅ {klucz}: {opis} → kod {kod}"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo-root", default=os.environ.get("LEX_MACHINA_ROOT") or str(SCRIPTS.parents[1]))
@@ -226,30 +245,16 @@ def main() -> int:
     with tempfile.TemporaryDirectory(prefix="lex-mutacje-") as tmp:
         tmp = Path(tmp)
         czysta = kopia(root, tmp / "czysta")
-        kontrola = {}
-        for klucz, skrypt, args, _, _ in mutacje:
-            if skrypt not in kontrola:
-                kontrola[skrypt] = uruchom(czysta, skrypt, args(str(czysta)))[0]
-        for klucz, skrypt, args, opis, mutuj in mutacje:
-            if kontrola[skrypt] != 0:
-                bledy += 1
-                print(f"  ❌ {klucz}: przebieg kontrolny {skrypt} na czystej kopii = {kontrola[skrypt]} (oczekiwano 0)")
-                continue
-            praca = tmp / f"m-{klucz}"
-            R = kopia(root, praca)
-            try:
-                mutuj(R)
-            except RuntimeError as exc:
-                bledy += 1
-                print(f"  ❌ {klucz}: {exc}")
-                continue
-            kod, out = uruchom(R, skrypt, args(str(R)))
-            shutil.rmtree(praca, ignore_errors=True)
-            if kod == 0:
-                bledy += 1
-                print(f"  ❌ {klucz} NIEWYKRYTA: {opis} — {skrypt} zwrócił 0")
-            else:
-                print(f"  ✅ {klucz}: {opis} → kod {kod}")
+        # Mutacje i kontrole są niezależne (każda na własnej kopii albo tylko czyta czystą) — równolegle.
+        with ThreadPoolExecutor(max_workers=max(1, min(4, os.cpu_count() or 1))) as pula:
+            skrypty = {skrypt: args for _, skrypt, args, _, _ in reversed(mutacje)}
+            kontrola = dict(zip(skrypty, pula.map(
+                lambda para: uruchom(czysta, para[0], para[1](str(czysta)))[0], skrypty.items())))
+            wyniki = list(pula.map(lambda para: _sprawdz(root, tmp / f"m-{para[0]}", para[1], kontrola),
+                                   enumerate(mutacje)))
+        for blad, wiersz in wyniki:
+            bledy += blad
+            print(wiersz)
     if bledy:
         print(f"WYNIK T49: FAIL — {bledy} z {len(mutacje)} mutacji niewykrytych albo bez ważnej kontroli.")
         return 1

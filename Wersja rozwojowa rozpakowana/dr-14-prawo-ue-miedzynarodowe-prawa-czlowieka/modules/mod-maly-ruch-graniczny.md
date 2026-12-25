@@ -3,6 +3,7 @@
 **Akt:** Konst (Konstytucja RP) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483 (zm.: 2006/1471 od 2006-11-07 — art. 55; 2009/946 od 2009-10-21 — art. 99).
 **Akt:** UUM (ustawa o umowach międzynarodowych) — t.j. Dz.U. 2020 poz. 127.
 **Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. po t.j.: 2025/1794 od 2026-01-01 — art. 2, 24, 58a–58b (dodane), 299, 300, 302, 303, 314a (dodany), 334a, 397, 428 ust. 1 pkt 6a, ust. 2, 429 ust. 1 pkt 4, 430 ust. 8a, 449; 2025/1794 od 2026-04-01 — art. 226, 227, 228 pkt 1 lit. a, 229, 231, 235, 237, 281a–281c (dodane), 428 ust. 1 pkt 2 lit. ia, 429 ust. 1 pkt 3a, 430 ust. 2 pkt 3a, 464; 2025/1794 od 2026-04-27 — art. 3, 7, 13, 64a, 99, 104, 105, 106, 106a, 106b–106l (dodane), 107, 108, 112a, 114, 120a, 131, 139i (uchylony), 139l, 139t, 139u, 144, 148a (uchylony), 148b, 168, 168a, 196, 202, 203, 203a–203i (dodane), 204, 206, 210, 213, 218a (dodany), 219, 219a–219i (dodane), 222, 222a–222g (dodane), 223 (uchylony), 225a–225i (dodane, dział VIA), 228 pkt 2, 244, 246, 248, 279, 282; 2026/203 od 2026-03-05 — art. 25a (dodany), 60, 77d (dodany), 87a (dodany), 113c (dodany), 120c (dodany), 207b (dodany), 223a (dodany), 299, 334, 449, 450, 451; 2026/1646 od 2026-12-23 — art. 3, 329b (dodany)).
+**Akt:** UOchr (ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP) — t.j. Dz.U. 2026 poz. 862.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -29,18 +30,17 @@ niezależnie od tego, jak "oczywisty" wydaje się status z poniższej treści.
 - Rozporządzenie (UE) nr 1342/2011 — rozszerzenie strefy przygranicznej o
   cały obwód kaliningradzki FR oraz części woj. pomorskiego i
   warmińsko-mazurskiego (podstawa umowy z Rosją, patrz niżej).
-- ⚠️ Zweryfikuj, czy rozporządzenie 1931/2006 nie zostało od tego czasu
-  włączone/uchylone w ramach przekształcenia unijnego kodeksu granicznego
-  Schengen (rozp. 2016/399 i późniejsze zmiany) — nie zakładaj z pamięci.
+- Rozporządzenie 1931/2006 obowiązuje (EUR-Lex, 2026-12-23; ostatnia konsolidacja
+  z 19.01.2012); kodeks graniczny Schengen (rozp. 2016/399) go nie zastąpił.
 
 ## Umowy dwustronne Polski — status per państwo (⚠️ WERYFIKUJ NA BIEŻĄCO)
 
 | Państwo | Umowa / Dz.U. | Status na dzień weryfikacji (2026-07-15) |
 |---|---|---|
-| Ukraina | Umowa między Rządem RP a Gabinetem Ministrów Ukrainy o zasadach MRG, podpisana w Kijowie 28.03.2008 r., wraz z Protokołem z 22.12.2008 r. — Dz.U. 2009 nr 103 poz. 858 | W mocy formalnie od 1.07.2009; **zmieniona Drugim protokołem** (Warszawa 17.12.2014; Dz.U. 2016 poz. 664; ELI: akt obowiązujący; zmiany — sekcja „Drugi protokół” poniżej). Zawieszona częściowo 4.07.2016 (przed szczytem NATO/ŚDM w Warszawie), przywrócona po tych wydarzeniach w 2016 r. Od decyzji Parlamentu Europejskiego z 17.05.2017 r. o ruchu bezwizowym dla obywateli Ukrainy — umowa MRG praktycznie **straciła znaczenie praktyczne** (obywatele Ukrainy wjeżdżają na zasadach ogólnych ruchu bezwizowego Schengen, bez potrzeby zezwolenia MRG). Od 24.02.2022 (agresja FR na Ukrainę) wjazd/pobyt obywateli Ukrainy reguluje dodatkowo odrębny reżim ochrony czasowej — **nie mylić z MRG**, to inna podstawa prawna. ⚠️ Sprawdź aktualny stan przed każdą sprawą — sytuacja wojenna może wpływać na praktykę graniczną niezależnie od formalnego stanu umowy MRG. |
+| Ukraina | Umowa między Rządem RP a Gabinetem Ministrów Ukrainy o zasadach MRG, podpisana w Kijowie 28.03.2008 r., wraz z Protokołem z 22.12.2008 r. — Dz.U. 2009 nr 103 poz. 858 | W mocy formalnie od 1.07.2009; **zmieniona Drugim protokołem** (Warszawa 17.12.2014; Dz.U. 2016 poz. 664; ELI: akt obowiązujący; zmiany — sekcja „Drugi protokół” poniżej). Zawieszona częściowo 4.07.2016 (przed szczytem NATO/ŚDM w Warszawie), przywrócona po tych wydarzeniach w 2016 r. Od rozporządzenia PE i Rady (UE) 2017/850 z 17.05.2017 r. (w życie 11.06.2017; dziś załącznik II do rozp. 2018/1806) umowa MRG w dużej mierze **straciła znaczenie praktyczne**: posiadacze ukraińskich paszportów biometrycznych wjeżdżają bez wizy i bez zezwolenia MRG. ⚠️ Zwolnienie NIE obejmuje paszportów niebiometrycznych — ich posiadacz potrzebuje wizy, zezwolenia MRG albo innego tytułu. Od 24.02.2022 (agresja FR na Ukrainę) wjazd/pobyt obywateli Ukrainy reguluje dodatkowo odrębny reżim ochrony czasowej — **nie mylić z MRG**, to inna podstawa prawna. ⛔ Kto wjechał na podstawie zezwolenia MRG, nie korzysta z legalności pobytu beneficjenta ochrony czasowej (art. 109a pkt 5 w zw. z art. 106 ustawy o udzielaniu cudzoziemcom ochrony, t.j. Dz.U. 2026 poz. 862). ⚠️ Sprawdź aktualny stan przed każdą sprawą — sytuacja wojenna może wpływać na praktykę graniczną niezależnie od formalnego stanu umowy MRG. |
 | Rosja (obwód kaliningradzki) | Umowa między Rządem RP a Rządem FR o zasadach MRG, podpisana w Moskwie 14.12.2011 r. — Dz.U. 2012 poz. 814 | W mocy formalnie od 27.07.2012 (ELI: obowiązujący). **Treść odczytana 2026-10-04j** — warunki w sekcji „Umowa PL–Rosja". **ZAWIESZONA od 4.07.2016** (decyzja polskiego rządu, względy bezpieczeństwa — szczyt NATO/ŚDM w Warszawie) i — wg ostatniego potwierdzonego źródła (2022) — zawieszenie **utrzymywane bezterminowo** ze względu na politykę Rosji (agresja wobec Ukrainy, militaryzacja obwodu kaliningradzkiego). Brak w tej sesji potwierdzenia stanu na 2026 r. wprost z ISAP/MSWiA — ⛔ OBOWIĄZKOWO zweryfikuj aktualny status przed jakąkolwiek poradą w konkretnej sprawie; w obecnej sytuacji geopolitycznej (wojna Rosja-Ukraina) wznowienie jest mało prawdopodobne, ale to wnioskowanie, nie potwierdzony fakt na dziś. |
 | Białoruś | Umowa między Rządem RP a Rządem Republiki Białorusi o zasadach MRG, podpisana w Warszawie 12.02.2010 r.; ustawa ratyfikacyjna z 20.05.2010 r. — Dz.U. 2010 nr 122 poz. 823 | Ratyfikowana i podpisana przez obie strony (w tym prezydenta Białorusi), ale **NIGDY nie weszła w życie** — strona białoruska nigdy nie dokonała wymiany not dyplomatycznych koniecznej do uruchomienia umowy. Stan ten utrzymuje się od 2010 r.; wobec kryzysu granicznego na granicy polsko-białoruskiej (od 2021) i ogólnego stanu stosunków, wejście w życie jest tym bardziej mało prawdopodobne — ale to ocena kontekstowa, nie potwierdzony fakt bieżący. ⚠️ Zweryfikuj przed odpowiedzią. |
-| Niemcy / Czechy / Słowacja | Umowy przedschengeńskie (Niemcy: Bonn 6.11.1992, M.P. 2003 nr 37 poz. 524; Czechy: Praga 17.01.1995, Dz.U. 1996 nr 46 poz. 207; Słowacja: Zakopane 6.12.1996, Dz.U. 1997 nr 127 poz. ...) | **WYGASŁY / bezprzedmiotowe** — zlikwidowane z dniem 21.12.2007 wraz z przystąpieniem Polski, Czech i Słowacji do strefy Schengen (Niemcy były już w strefie). Granicę tę można obecnie przekraczać w dowolnym miejscu (poza obszarami chronionymi/zamkniętymi) — reżim Schengen, nie MRG. Wzmiankuj wyłącznie kontekstowo/historycznie. |
+| Niemcy / Czechy / Słowacja | Umowy przedschengeńskie (Niemcy: Bonn 6.11.1992, M.P. 2003 nr 37 poz. 524; Czechy: Praga 17.01.1995, Dz.U. 1996 nr 46 poz. 207; Słowacja: Zakopane 6.12.1996, Dz.U. 1997 nr 127 poz. 827) | **Bezprzedmiotowe** od 21.12.2007, gdy Polska, Czechy i Słowacja zaczęły stosować dorobek Schengen (Niemcy były już w strefie). Umowa z Niemcami uznana za wygasłą porozumieniem z 5.08.2009 (M.P. 2009 nr 58 poz. 785); umowy z Czechami i Słowacją mają w ELI status „obowiązujący” (2026-12-23). Granicę przekracza się na zasadach Schengen, nie MRG: co do zasady w dowolnym miejscu (poza obszarami chronionymi/zamkniętymi). ⚠️ Na granicy z Niemcami (i Litwą) przywrócono tymczasowo kontrolę graniczną osób na wyznaczonych przejściach — obecnie do 30.03.2027 (Dz.U. 2025 poz. 876, zm. Dz.U. 2026 poz. 1253); sprawdź przedłużenie. Wzmiankuj wyłącznie kontekstowo/historycznie. |
 
 ## Zasady absolutne
 
@@ -51,7 +51,7 @@ Zezwolenie MRG:  dokument odrębny od wizy — wydawany na wniosek mieszkańca
                  PL–Rosja art. 2 ust. 1 lit. e i art. 3 ust. 1 lit. b
                  (✅ [VER: ELI DU/2012/814, 2026-10-04j]); PL–Ukraina art. 5
                  (✅ [VER: ELI DU/2009/858, 2026-10-04i]). Wyjątek podmiotowy
-                 (PL–Rosja art. 2 ust. 2): współmałżonkowie i dzieci — w tym
+                 (PL–Rosja art. 2 ust. 2; tak samo PL–Ukraina art. 2 ust. 2): współmałżonkowie i dzieci — w tym
                  pełnoletnie i przysposobione — pozostający na utrzymaniu
                  mieszkańca strefy, oraz dzieci jego współmałżonka, OBJĘCI
                  umową nawet przy zamieszkaniu krótszym niż 3 lata.
@@ -74,24 +74,30 @@ Czas pobytu:     limity różnią się między umowami. UKRAINA: art. 4 umowy w 
                  — liczba POTWIERDZONA, wcześniej w tym module niezweryfikowana, F-233).
                  ZAWSZE sprawdź limit z KONKRETNEJ umowy w brzmieniu po zmianach,
                  nie zakładaj uniwersalnego
-Odwołanie:       ⛔ DWIE RÓŻNE ŚCIEŻKI, nie myl ich:
+Odwołanie:       ⛔ TRZY RÓŻNE ŚCIEŻKI, nie myl ich:
                  (1) ODMOWA UDZIELENIA albo COFNIĘCIE zezwolenia — decyzja
                  KONSULA właściwego ze względu na miejsce stałego zamieszkania
                  cudzoziemca; przysługuje WNIOSEK O PONOWNE ROZPATRZENIE SPRAWY
                  PRZEZ KONSULA, w terminie 14 dni od doręczenia decyzji
                  (art. 42 ust. 1–4 ustawy o cudzoziemcach) — NIE odwołanie do
-                 organu wyższego stopnia;
+                 organu wyższego stopnia; skarga do WSA NIE przysługuje
+                 (art. 5 pkt 5 PPSA, t.j. Dz.U. 2026 poz. 143);
                  (2) UNIEWAŻNIENIE zezwolenia — decyzja komendanta wojewódzkiego
                  lub powiatowego (miejskiego) Policji albo komendanta oddziału
                  lub placówki Straży Granicznej, który przy kontroli legalności
                  pobytu stwierdził podstawy unieważnienia; przysługuje ODWOŁANIE
                  DO WOJEWODY właściwego ze względu na siedzibę organu
-                 (art. 43 ust. 1–3 ustawy o cudzoziemcach).
+                 (art. 43 ust. 1–3 ustawy o cudzoziemcach);
+                 (3) ODMOWA WJAZDU na granicy — decyzja komendanta placówki
+                 Straży Granicznej, natychmiast wykonalna; przysługuje
+                 ODWOŁANIE DO KOMENDANTA GŁÓWNEGO STRAŻY GRANICZNEJ
+                 (art. 41 ust. 1–3 w zw. z art. 33 ust. 1–3 ustawy
+                 o cudzoziemcach).
                  Zatrzymanie zezwolenia — art. 47 (komendant placówki SG).
                  ✅ [VER: ELI DU/2025/1079 (ustawa o cudzoziemcach, t.j.
                  z 25.07.2025) text.pdf, art. 42–43, RZĄD 1, 2026-10-04j;
-                 ⛔ KROK 2C: nowelizacje po t.j. — DU/2025/1794 i DU/2026/203 —
-                 NIE zmieniają art. 40–48 (sprawdzony wykaz artykułów
+                 ⛔ KROK 2C: nowelizacje po t.j. — DU/2025/1794, DU/2026/203 i DU/2026/1646
+                 — NIE zmieniają art. 33 i 37–48 (sprawdzony wykaz artykułów
                  zmienianych w bloku dotyczącym ustawy o cudzoziemcach)]
 Naruszenie:      PL–UA — katalog sankcji z Załącznika nr 4 do umowy (w brzmieniu
                  Drugiego protokołu, art. 6): na terytorium RP — decyzja o

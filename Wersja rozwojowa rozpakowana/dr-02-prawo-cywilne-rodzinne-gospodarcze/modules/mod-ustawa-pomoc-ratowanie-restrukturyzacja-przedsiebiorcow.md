@@ -54,9 +54,15 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
     średni przedsiębiorca (MŚP), spełniający warunki z pkt 1, w sytuacji
     z art. 11 ust. 2 tej ustawy (MŚP, pomoc do 10 mln EUR, bez indywidualnej
     notyfikacji — sekcja 3)
+  ⭐⭐⭐ JEDNORAZOWOŚĆ (art. 5-7): co do zasady pomoc tylko, gdy przedsiębiorca
+  jej nie otrzymał albo minęło 10 LAT od najpóźniejszego z: przyznania,
+  zakończenia lub zaprzestania realizacji planu (art. 5 ust. 1-2); wcześniej —
+  wyjątki z art. 5 ust. 3; 10 lat bada się też w grupie kapitałowej (art. 7 ust. 2-3)
+  i u zbywcy aktywów (art. 6). W okresie pomocy nie wolno korzystać z innej pomocy
+  poza rekompensatą za usługi publiczne (art. 9)
   ⭐⭐ RÓŻNICA vs Dział V PrRestr: TAM krąg beneficjentów nie jest
   ograniczony do MŚP przy pomocy na restrukturyzację (duże przedsiębiorstwa
-  również mogą — art. 148 PrRestr), TUTAJ ograniczenie do MŚP dotyczy
+  również mogą — art. 141 ust. 2 pkt 3 i art. 144 ust. 2 pkt 3 PrRestr), TUTAJ ograniczenie do MŚP dotyczy
   WYŁĄCZNIE tymczasowego wsparcia restrukturyzacyjnego — duże firmy z
   tego INSTRUMENTU skorzystać NIE MOGĄ (potwierdzone też źródłem
   branżowym niżej, pkt 6).
@@ -79,7 +85,7 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
   (art. 28); przy pomocy na restrukturyzację pożyczka jest jedną z pięciu form
   (art. 39 ust. 1), a obok nich są ulgi w karach administracyjnych (art. 39 ust. 2)
 
-⭐⭐⭐ ART. 11 §1 — pomoc na ratowanie i pomoc na restrukturyzację
+⭐⭐⭐ ART. 11 UST. 1 — pomoc na ratowanie i pomoc na restrukturyzację
   PODLEGA notyfikacji Komisji Europejskiej (⭐ zasada — z wyjątkiem dla MŚP
   do 10 mln EUR z ust. 2, podobnym do art. 148 PrRestr)
   §2 — WYJĄTEK: pomoc MOŻE być udzielana BEZ indywidualnej notyfikacji w
@@ -97,7 +103,7 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
 ## 4. POMOC NA RATOWANIE (Rozdział 2, art. 15-25)
 
 ```
-⭐⭐⭐ ART. 15 §1 — pomoc na ratowanie MOŻE być udzielana przedsiębiorcy
+⭐⭐⭐ ART. 15 UST. 1 — pomoc na ratowanie MOŻE być udzielana przedsiębiorcy
   W TRUDNEJ SYTUACJI EKONOMICZNEJ, w celu umożliwienia mu wykonywania
   działalności PRZEZ OKRES NIEZBĘDNY do opracowania planu restrukturyzacji
   albo likwidacji działalności oraz przeprowadzenia koniecznych analiz
@@ -109,7 +115,7 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
   nagłych, zewnętrznych szoków — MŚP nie musi być formalnie "w trudnej
   sytuacji", wystarczy nagły kryzys płynności)
 
-⭐⭐⭐ ART. 16 §1 — pomoc na ratowanie JEST UDZIELANA W FORMIE POŻYCZKI
+⭐⭐⭐ ART. 16 UST. 1 — pomoc na ratowanie JEST UDZIELANA W FORMIE POŻYCZKI
   §2 — OPROCENTOWANIE pożyczki NIE MNIEJSZE niż stopa BAZOWA
   opublikowana przez Komisję Europejską (obowiązująca w dniu udzielenia
   pożyczki) POWIĘKSZONA o 4 PUNKTY PROCENTOWE (⭐ konkretna formuła
@@ -120,8 +126,12 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
   na restrukturyzację (art. 23 ust. 3); rozpatrzenie wniosku 30 dni, w sprawach
   szczególnie skomplikowanych do 45 (art. 20 ust. 1 i 11); braki formalne 7 dni
   (art. 20 ust. 2); odwołanie od decyzji ARP albo wniosek o ponowne rozpatrzenie
-  decyzji ministra — 30 dni od doręczenia (art. 21 ust. 1); w 4 miesiące plan
-  restrukturyzacji lub likwidacji albo oświadczenie o spłacie (art. 24).
+  decyzji ministra — 30 dni od doręczenia (art. 21 ust. 1), ale na odrzucenie
+  wniosku za braki tylko 7 dni (art. 20 ust. 3-4); w 4 miesiące od zatwierdzenia
+  przez KE, a w sytuacji z art. 11 ust. 2 od udzielenia pomocy, plan
+  restrukturyzacji lub likwidacji albo oświadczenie o spłacie (art. 24); MŚP
+  ubiegający się o tymczasowe wsparcie — uproszczony plan restrukturyzacji
+  (art. 24 ust. 2 pkt 1 lit. a).
 ```
 
 ---
@@ -141,7 +151,8 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
   ratowanie MŚP MOŻE wystąpić o tymczasowe wsparcie w formie pożyczki
   (art. 28) na okres DO 18 MIESIĘCY, do którego WLICZA SIĘ okres pomocy na
   ratowanie (art. 31 ust. 2-3); przedłużenie — do dnia udzielenia pomocy na
-  restrukturyzację (art. 32). W 15 miesięcy trzeba przedłożyć plan
+  restrukturyzację (art. 32). W 15 miesięcy (od udzielenia, a po pomocy na
+  ratowanie — od jej zatwierdzenia przez KE lub udzielenia) trzeba przedłożyć plan
   restrukturyzacji lub likwidacji albo oświadczenie o spłacie (art. 30 ust. 3). Jeżeli TO również okaże się
   niewystarczające — możliwe wystąpienie o pomoc NA RESTRUKTURYZACJĘ
   (Rozdział 4) — ⭐ trzystopniowa DRABINA instrumentów: ratowanie/
@@ -171,10 +182,12 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
 
 ⭐⭐⭐ ART. 38 — pomoc na restrukturyzację MOŻE być udzielana, JEŻELI
   przedsiębiorca ZASTOSUJE środki wyrównujące zakłócenia konkurencji na
-  rynku OKREŚLONE W ART. 145 UST. 2-6 PrRestr (⭐⭐⭐ BEZPOŚREDNIE
+  rynku OKREŚLONE W ART. 145 UST. 2-6 PrRestr, w zakresie i w sposób z art. 145
+  ust. 7-11 — MAŁY przedsiębiorca środków nie stosuje, lecz nie może zwiększać
+  mocy produkcyjnych (art. 145 ust. 11) (⭐⭐⭐ BEZPOŚREDNIE
   ODESŁANIE do Działu V PrRestr — ten sam mechanizm środków
   wyrównujących opisany w `mod-PrRestr-dzial-V-pomoc-publiczna.md`
-  pkt 5, stosowany WPROST do pomocy z TEJ ustawy — silny łącznik
+  sekcja C, stosowany WPROST do pomocy z TEJ ustawy — silny łącznik
   merytoryczny między oboma modułami)
 
 ⭐⭐⭐ LIMIT WYNAGRODZEŃ (art. 10 — przy KAŻDYM rodzaju pomocy, nie tylko na
@@ -203,8 +216,8 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
 ```
 ⭐⭐⭐ ART. 50 — uchyla ART. 139a Prawa restrukturyzacyjnego (⭐⭐⭐ to
   JEST łącznik formalny z `mod-PrRestr-dzial-V-pomoc-publiczna.md` —
-  materia dawnego art. 139a PrRestr [pomoc publiczna udzielana W TRAKCIE
-  postępowania restrukturyzacyjnego, poza reżimem wierzycielskim] została
+  materia dawnego art. 139a PrRestr [pomoc publiczna na restrukturyzację oraz — PRZED wszczęciem
+  postępowania restrukturyzacyjnego — na ratowanie i tymczasowe wsparcie] została
   PRZENIESIONA do TEJ ustawy jako odrębny, kompletny akt sektorowy)
 
 ⭐ ART. 51 — przepisy EPIZODYCZNE związane z COVID-19 (rozszerzenie
@@ -213,9 +226,10 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
   Przeciwdziałania COVID-19) — ⚠️ CHARAKTER CZASOWY, ograniczony
   DO 31.12.2021 w obu ustępach — dziś nie stanowi podstawy pomocy
 
-⚠️ ART. 49, 52-53 — zmiany w innych ustawach i przepis końcowy o wejściu
-  w życie — NIE zbadane szczegółowo, mało istotne praktycznie dla
-  bieżącego stosowania ustawy.
+⭐ ART. 52 — LIMIT ŚRODKÓW: do 120 mln zł rocznie (ust. 2); po wyczerpaniu
+  środków odmowa wszczęcia albo umorzenie postępowania, bez zażalenia (art. 21
+  ust. 6-7) — przed wnioskiem sprawdź BIP ministra (art. 14). Art. 49 zmieniał
+  KPA art. 189k, art. 53 to wejście w życie.
 ```
 
 ---
@@ -226,7 +240,7 @@ Rozdział 5 — Zmiany w przepisach, przepisy epizodyczne i przepis
 |---|---|
 | Pomoc publiczna udzielana W TRAKCIE postępowania restrukturyzacyjnego przez samych wierzycieli/w ramach układu (art. 140-149 PrRestr) | `mod-PrRestr-dzial-V-pomoc-publiczna.md` — INNY, choć powiązany reżim (patrz art. 38 tej ustawy — bezpośrednie odesłanie do art. 145 PrRestr) |
 | Test niewypłacalności z art. 11 Prawa upadłościowego (przywoływany w art. 2 pkt 1 lit. b tej ustawy) | `mod-PrUpad-upadlosc-restrukturyzacja.md` |
-| Ogólne przesłanki "trudnej sytuacji ekonomicznej" z art. 141 PrRestr | `mod-PrRestr-dzial-V-pomoc-publiczna.md` pkt 3 (art. 141-142) |
+| Ogólne przesłanki "trudnej sytuacji ekonomicznej" z art. 141 PrRestr | `mod-PrRestr-dzial-V-pomoc-publiczna.md` sekcja B (art. 141-143) |
 
 ## ŁĄCZ Z
 

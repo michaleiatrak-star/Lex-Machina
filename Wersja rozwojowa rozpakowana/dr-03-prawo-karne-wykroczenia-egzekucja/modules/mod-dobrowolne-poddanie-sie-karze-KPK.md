@@ -1,7 +1,7 @@
 # mod-dobrowolne-poddanie-sie-karze-KPK
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 122; 2026/846 od 2026-10-01 — art. 16b (uchylony), 80f, 133, 140; 2026/846 [OD 2026-12-26: 2026/846] — art. 137, 138, 140 § 1 zd. 1 (art. 35 pkt 2 ustawy 2026/846); przyszłe: 2026/1509 [OD 2029-07-01: 2026/1509] — art. 53 § 30c, uchylenie art. 80g; do czynów sprzed 2029-07-01 brzmienie dotychczasowe — art. 6 ustawy 2026/1509).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -16,10 +16,10 @@ karnym.
 
 ---
 
-## 1. DWA ODRĘBNE TRYBY — NIE MYLIĆ
+## 1. TRZY ODRĘBNE TRYBY — NIE MYLIĆ
 
 ```
-⭐ Dobrowolne Poddanie się Karze (DPK) funkcjonuje w DWÓCH wariantach,
+⭐ Dobrowolne Poddanie się Karze (DPK) funkcjonuje w TRZECH wariantach,
 w zależności od ETAPU postępowania:
 
 1) ART. 335 KPK — "SKAZANIE BEZ ROZPRAWY" (wniosek PROKURATORA, po uzgodnieniu z oskarżonym)
@@ -29,7 +29,12 @@ w zależności od ETAPU postępowania:
      dowodowe oskarżonego nie mogą być sprzeczne z ustaleniami, a okoliczności i wina nie
      mogą budzić wątpliwości
 
-2) ART. 387 KPK — WNIOSEK OSKARŻONEGO O WYROK SKAZUJĄCY
+2) ART. 338a KPK — WNIOSEK OSKARŻONEGO PRZED ROZPRAWĄ
+   □ TERMIN: PRZED doręczeniem oskarżonemu zawiadomienia o terminie rozprawy; zagrożenie do 15 lat
+   □ Rozpoznanie na posiedzeniu; warunek: brak sprzeciwu PROKURATORA (art. 343a § 2) i, przez
+     odpowiednie stosowanie art. 343 § 2, POKRZYWDZONEGO; kolejny wniosek — na rozprawie (§ 3)
+
+3) ART. 387 KPK — WNIOSEK OSKARŻONEGO O WYROK SKAZUJĄCY NA ROZPRAWIE
    □ WNIOSEK składa SAM OSKARŻONY (lub jego OBROŃCA) — na etapie
      POSTĘPOWANIA PRZED SĄDEM (gdy sprawa JUŻ trafiła do sądu z
      ZWYKŁYM aktem oskarżenia)
@@ -89,7 +94,7 @@ w zależności od ETAPU postępowania:
 ```
 □ ART. 335 — tylko WYSTĘPKI. Art. 387 — próg to zagrożenie do 15 lat, więc zbrodnia z
   takim zagrożeniem nie jest wyłączona sama przez się
-□ NIEDOPUSZCZALNY przy przestępstwach ZAGROŻONYCH KARĄ PRZEKRACZAJĄCĄ
+□ Art. 387 i 338a — NIEDOPUSZCZALNY przy przestępstwach ZAGROŻONYCH KARĄ PRZEKRACZAJĄCĄ
   15 LAT pozbawienia wolności — ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA
   14): było błędnie "powyżej 5 lat". Art. 387 §1 KPK wprost: "przestępstwo
   zagrożone karą NIEPRZEKRACZAJĄCĄ 15 LAT pozbawienia wolności" —
@@ -137,7 +142,8 @@ w zależności od ETAPU postępowania:
   ZATARCIA — zatarcie NADAL następuje na STANDARDOWYCH zasadach z KK,
   zależnych OD RODZAJU orzeczonej kary — np. 1 rok od wykonania
   grzywny, 3 lata od ograniczenia wolności, 10 lat przy pozbawieniu
-  wolności — SKRÓCENIE dotyczy WYŁĄCZNIE czasu SAMEGO postępowania,
+  wolności (na wniosek po 5 latach, gdy kara nie przekraczała 3 lat — art. 107 § 2;
+  przy karze w zawieszeniu rok od zakończenia próby — art. 76 § 1) — SKRÓCENIE dotyczy WYŁĄCZNIE czasu SAMEGO postępowania,
   NIE okresu zatarcia)
 □ Mniejszy STRES, POZYTYWNE odebranie postawy oskarżonego przez sąd
 ```
@@ -165,16 +171,21 @@ w zależności od ETAPU postępowania:
 □ Czy dowody są NA TYLE mocne/jednoznaczne, że WINA nie budzi
   wątpliwości — bez TEGO sąd NIE uwzględni wniosku
 □ Czy klient ROZUMIE, że traci PRAWO zaskarżenia ustaleń
-  faktycznych/wysokości kary (poza uchybieniami PROCEDURALNYMI)
+  faktycznych/wysokości kary związanych z treścią porozumienia (zostają: obraza
+  prawa MATERIALNEGO i przepisów POSTĘPOWANIA — art. 447 § 5)
 □ Czy WARTO negocjować z PROKURATOREM PRZED formalnym złożeniem
   wniosku (art. 335) — CZĘSTO korzystniejsze niż czekanie na etap
   sądowy
 □ Czy PRZY art. 387 zachowano TERMIN (do zakończenia PIERWSZEGO
   przesłuchania WSZYSTKICH oskarżonych)
 □ Czy POKRZYWDZONY został NALEŻYCIE POWIADOMIONY i NIE WNIÓSŁ
-  sprzeciwu — WARUNEK konieczny przy art. 387
+  sprzeciwu — WARUNEK konieczny w każdym trybie (art. 387 § 2; art. 343 § 2)
 □ Czy sprawa dotyczy ZBRODNI lub przestępstwa ZAGROŻONEGO wysoką karą
   — jeśli TAK, tryb może być NIEDOPUSZCZALNY
+□ Czy to PRZESTĘPSTWO lub WYKROCZENIE SKARBOWE — sprawdź ODRĘBNĄ instytucję:
+  dobrowolne poddanie się odpowiedzialności (art. 17–18, 142–149 KKS; do wniesienia
+  aktu oskarżenia; bez wpisu do KRK; nie przy przestępstwach skarbowych
+  zagrożonych ograniczeniem lub pozbawieniem wolności) → `mod-KKS-karny-skarbowy-i-AML.md`
 □ ⭐ NIE MYLIĆ z czynnym żalem (`mod-czynny-zal-KK-KKS-samooskarzenie.md`,
   DR-03) — DPK działa PO wszczęciu postępowania (skraca/łagodzi), NIE
   PRZED wykryciem czynu (co mogłoby PROWADZIĆ do CAŁKOWITEGO uniknięcia

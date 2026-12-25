@@ -1,7 +1,7 @@
 # KPA — część 8: strategia, orzecznictwo, referencje
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 
 > Część modułu `mod-KPA-tryby-nadzwyczajne-i-strategia.md` (podział
@@ -16,10 +16,10 @@
 
 ### Perspektywa strony skarżącej
 
-1. Sprawdź termin — odwołanie 14 dni, skarga do WSA 30 dni — PRIORYTET ABSOLUTNY.
+1. Sprawdź termin — odwołanie 14 dni, skarga do WSA 30 dni, a przy decyzji kasacyjnej (art. 138 § 2 KPA) nie skarga, lecz SPRZECIW w 14 dni (art. 64a, 64c § 1 PPSA) — PRIORYTET ABSOLUTNY.
 2. Skarga do WSA przez organ (nie bezpośrednio) — skarga złożona wprost do sądu przed upływem terminu i tak zachowuje termin, sąd przesyła ją organowi (art. 53 § 4 PPSA).
 3. Dla trybu nadzwyczajnego oceń którą podstawę (wznowienie / nieważność) zastosować.
-4. Przy nieważności sprawdź 10-letni limit — po nim organ stwierdza wydanie decyzji z naruszeniem prawa (art. 158 § 2 KPA), co otwiera drogę do odszkodowania; po 30 latach postępowania się nie wszczyna (art. 158 § 3).
+4. Przy nieważności sprawdź 10-letni limit i nieodwracalne skutki prawne (blokują też przed upływem 10 lat, art. 156 § 2 KPA) — wtedy organ stwierdza wydanie decyzji z naruszeniem prawa (art. 158 § 2 KPA), co otwiera drogę do odszkodowania; po 30 latach postępowania się nie wszczyna (art. 158 § 3).
 5. Przy bezczynności najpierw ponaglenie, potem WSA.
 
 ### Kontrargumenty organu / ryzyka
@@ -90,7 +90,7 @@ web_search: "kary administracyjne miarkowanie art 189d KPA NSA 2025 2026"
 
 ## ŹRÓDŁA ONLINE
 
-- KPA: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251691
+- KPA: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001691
 - PPSA: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000143
 - NSA (orzeczenia): https://orzeczenia.nsa.gov.pl
-- CBOSA: https://cbosa.nsa.gov.pl
+- CBOSA: https://orzeczenia.nsa.gov.pl

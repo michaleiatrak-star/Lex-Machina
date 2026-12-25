@@ -21,14 +21,15 @@
 
 ## ANEKS A — MOBBING I DYSKRYMINACJA (art. 94³ i art. 18³a-18³e KP)
 
-### ⛔⛔ REFORMA ANTYMOBBINGOWA — W VACATIO LEGIS DO 4.11.2026
+### ⛔⛔ REFORMA ANTYMOBBINGOWA — OBOWIĄZUJE OD 5.11.2026
 
 Odczyt RZĄD 1 (`api.sejm.gov.pl/eli/acts/DU/2026/1046`, 2026-09-10):
 **ogłoszenie 4.08.2026, WEJŚCIE W ŻYCIE 5.11.2026.**
 
 | Zdarzenie | Stan prawny |
 |---|---|
-| **przed 5.11.2026** | ⛔ **STARE** brzmienie art. 94³ KP: wymóg rozstroju zdrowia, brak minimum zadośćuczynienia, brak art. 477⁶ᵃ KPC |
+| **zakończone przed 5.11.2026** (rozpoczęte wcześniej i trwające po tym dniu → nowe brzmienie, art. 3 ustawy) | ⛔ **STARE** brzmienie art. 94³ KP: zadośćuczynienie tylko przy rozstroju zdrowia i bez minimum; odszkodowanie nie niższe niż minimalne wynagrodzenie (§ 4) |
+| **postępowanie wszczęte przed 5.11.2026** | KPC w brzmieniu dotychczasowym, bez art. 477⁶ᵃ (art. 5 ustawy) |
 | **od 5.11.2026** | nowe brzmienie — wiersze oznaczone „PO REFORMIE" w tabeli niżej |
 
 ⛔ **Data 30.07.2026 to podpis Prezydenta, nie wejście w życie.** Wcześniejsza
@@ -45,7 +46,7 @@ Data wejścia w życie jest osobnym polem i to ona rozstrzyga.
 **Ustawa antymobbingowa** (zmiana KP + KPC) PODPISANA przez Prezydenta
 Karola Nawrockiego **30.07.2026** (DZIŚ na dzień tej weryfikacji) —
 wchodzi w życie za 3 miesiące od ogłoszenia. PEŁNA analiza zmian
-(nowa definicja, kwota 6× minimalne wynagrodzenie ≈28 836 zł, próg 9
+(nowa definicja, kwota 6× minimalne wynagrodzenie ≈28 836 zł, próg 10
 pracowników, prawo regresu, nowy art. 477⁶ᵃ KPC) →
 `prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md`, sekcja MOBBING — TAM jest KANONICZNA
 treść, NIE duplikuj tutaj. ✅ **TODO ZAMKNIĘTE 2026-09-10.** Wiersze „Powtarzalność" i „Min. odszkodowanie"
@@ -58,9 +59,9 @@ ta sama klasa co rozjazd nagłówek/treść z AUDYT-2026-09-10h.
 | Cecha | Mobbing (art. 94³ KP) | Dyskryminacja (art. 18³a KP) | Molestowanie seksualne (art. 18³a §6 KP) |
 |---|---|---|---|
 | Cecha chroniona | NIE | TAK (płeć, wiek, religia, niepełnosprawność itd.) | TAK |
-| Powtarzalność | ⚠️ **OD 5.11.2026**: "nawracający, powtarzający się lub stały" charakter, BEZ WZGLĘDU na skutki/motywacje (dawniej: uporczywe + długotrwałe, OBA łącznie) — patrz prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md | NIE — jednorazowe wystarczy | NIE |
+| Powtarzalność | ⚠️ **OD 5.11.2026**: powtarzalne, nawracające lub stałe nękanie (art. 94³), BEZ WZGLĘDU na skutki/motywacje (dawniej: uporczywe + długotrwałe, OBA łącznie) — patrz prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md | NIE — jednorazowe wystarczy | NIE |
 | Ciężar dowodu | **Pracownik — przez cały proces** | Pracownik uprawdopodabnia → ciężar PRZESUWA SIĘ na pracodawcę | Pracodawca NIE może uzasadnić obiektywnie |
-| Min. odszkodowanie | ⚠️ **OD 5.11.2026**: **6× minimalne wynagrodzenie** — ⛔ kwota złotowa zależy od minimalnego wynagrodzenia w dacie orzekania, sprawdzić w rozporządzeniu RM; do 4.11.2026: **brak minimum** | min. wynagrodzenie za pracę | min. wynagrodzenie za pracę |
+| Min. zadośćuczynienie / odszkodowanie | ⚠️ **OD 5.11.2026**: zadośćuczynienie **≥ 6× minimalne wynagrodzenie** — ⛔ kwota złotowa zależy od minimalnego wynagrodzenia w dacie orzekania, sprawdzić w rozporządzeniu RM; odszkodowanie bez minimum (§ 11); do 4.11.2026: zadośćuczynienie bez minimum (§ 3), odszkodowanie ≥ minimalne wynagrodzenie (§ 4) | **OD 5.11.2026**: zadośćuczynienie ≥ minimalne wynagrodzenie, przy wielokrotnym naruszeniu ≥ 3×; odszkodowanie bez minimum (art. 18³d); do 4.11.2026: odszkodowanie ≥ minimalne wynagrodzenie | jak przy dyskryminacji |
 
 ### Definicja i przesłanki mobbingu
 
@@ -74,8 +75,8 @@ linia orzecznicza SN (przesłanki sporne: długotrwałość, uporczywość, wzor
 | Roszczenie | Podstawa | Przesłanki | Min. kwota |
 |---|---|---|---|
 | Zadośćuczynienie LUB odszkodowanie za mobbing (od 5.11.2026) | art. 94³ § 11 KP (2026/1046) | Mobbing (bez wymogu rozstroju zdrowia ani rozwiązania umowy); regres pracodawcy do sprawcy — § 12 | zadośćuczynienie ≥ 6× minimalne wynagrodzenie |
-| Zadośćuczynienie / odszkodowanie za mobbing — do 4.11.2026 | art. 94³ § 3 / § 4–5 KP w brzmieniu dotychczasowym | Mobbing + rozstrój zdrowia / rozwiązanie umowy przez pracownika | brak / min. wynagrodzenie |
-| Zadośćuczynienie lub odszkodowanie za dyskryminację | art. 18³d § 1 KP | Naruszenie zasady równego traktowania | ≥ min. wynagrodzenie; przy wielokrotnym naruszeniu zadośćuczynienie ≥ 3× (§ 2–3, od 5.11.2026) |
+| Zadośćuczynienie / odszkodowanie za mobbing — do 4.11.2026 | art. 94³ § 3 / § 4–5 KP w brzmieniu dotychczasowym | zadośćuczynienie: mobbing + rozstrój zdrowia; odszkodowanie: doznanie mobbingu **lub** rozwiązanie umowy wskutek mobbingu | brak / min. wynagrodzenie |
+| Zadośćuczynienie lub odszkodowanie za dyskryminację | art. 18³d § 1 KP | Naruszenie zasady równego traktowania | od 5.11.2026: zadośćuczynienie ≥ min. wynagrodzenie, przy wielokrotnym naruszeniu ≥ 3× (§ 1–3; wielokrotne to także jednokrotne z wielu przyczyn jednocześnie), odszkodowanie bez minimum; do 4.11.2026: tylko odszkodowanie ≥ min. wynagrodzenie |
 
 (KOREKTA 2026-12-16: tabela podawała wyłącznie brzmienie sprzed 2026/1046 — „art. 94³ §3 … Mobbing + rozstrój zdrowia … brak limitu dolnego”. Brzmienie nowe stosuje się także do nękania rozpoczętego przed 5.11.2026 i trwającego po tej dacie — art. 3 ustawy 2026/1046; t.j. 2026/1245.)
 
@@ -83,8 +84,8 @@ linia orzecznicza SN (przesłanki sporne: długotrwałość, uporczywość, wzor
 
 ```
 □ Dziennik mobbingu — data, godzina, opis, świadkowie, reakcja (prowadzić na bieżąco)
-□ Screenshoty e-maili / SMS / komunikatorów (wyślij na prywatny adres)
-□ Nagrania własnych rozmów z przełożonym (LEGALNE w Polsce jako dowód)
+□ Screenshoty e-maili / SMS / komunikatorów (nie wysyłaj dokumentów z tajemnicą pracodawcy na prywatny adres — art. 100 § 2 pkt 4 KP; ograniczaj się do treści o mobbingu)
+□ Nagrania własnych rozmów z przełożonym (nagranie rozmówcy nie jest z góry wyłączone jako dowód; sąd ocenia je według art. 45 i 47 Konstytucji — SN II CSK 478/15; cudzej rozmowy NIE nagrywaj — art. 267 § 3 KK)
 □ Dokumentacja medyczna — zaświadczenia, historia leczenia, psychiatra
 □ Skargi złożone do pracodawcy + odpowiedzi
 □ Protokół PIP z kontroli (jeśli złożono skargę)
@@ -97,7 +98,7 @@ linia orzecznicza SN (przesłanki sporne: długotrwałość, uporczywość, wzor
 □ Linia 1: Brak przesłanek — jednostkowe incydenty, uzasadniona krytyka zawodowa
 □ Linia 2: Wdrożona WPA (Wewnętrzna Polityka Antymobbingowa)
 □ Linia 3: Obiektywne przyczyny decyzji kadrowych (przy dyskryminacji)
-□ Linia 4: Brak związku przyczynowego z rozstrojem zdrowia pracownika
+□ Linia 4: Brak związku przyczynowego z rozstrojem zdrowia pracownika (zadośćuczynienie wg stanu do 4.11.2026; od 5.11.2026 rozstrój zdrowia nie jest przesłanką, art. 94³ § 11 KP)
 ```
 
 ### Nowelizacja KP — ustawa z 19.06.2026 (Dz.U. 2026 poz. 1046) — OBOWIĄZUJE od 5.11.2026
@@ -122,7 +123,8 @@ ZMIANY (wg ustawy 2026/1046):
     projektem a ostateczną, podpisaną ustawą z 19.06.2026 — art.
     94³a KP — szczegóły: prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md)
   → PRAWO REGRESU pracodawcy wobec mobbera (pracodawca, który wypłacił
-    zadośćuczynienie, może żądać zwrotu od pracownika-mobbera)
+    zadośćuczynienie lub odszkodowanie, może żądać od sprawcy wyrównania
+    szkody w wysokości odpowiadającej stopniowi winy jego i pracodawcy, art. 94³ § 12)
   → Mobbing także gdy celem nie było uporczywe nękanie (art. 94³ § 7) —
     odejście od wymogu intencjonalności (KOREKTA 2026-12-16: było
     „Planowane odejście”)

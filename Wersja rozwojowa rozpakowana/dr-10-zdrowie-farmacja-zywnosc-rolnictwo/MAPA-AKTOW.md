@@ -7,7 +7,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
 | Prawo farmaceutyczne | Dz.U. 2026 poz. 612 t.j. ze zm. | `mod-PrFarm-prawo-farmaceutyczne` + `mod-PrFarm-szczegolowy` | ✅ aktywny; fresh gate |
-| Prawo farmaceutyczne — refundacja / nadzór / sankcje + ustawa refundacyjna | PrFarm **Dz.U. 2026 poz. 612 t.j.** ✅ [VER] RZĄD 1 2026-09-10h (⛔ KROK 2C: 3 nowelizacje po tekście jednolitym — Dz.U. 2026 poz. 791, 1004, 1079) + ustawa refundacyjna **Dz.U. 2026 poz. 253 t.j.** ✅ [VER] RZĄD 1 2026-09-10h (⛔ KROK 2C: 1 nowelizacja — Dz.U. 2026 poz. 791). ⛔ **WYKAZ leków refundowanych NIE jest aktem Dz.U.** — ogłaszany obwieszczeniem MZ na podstawie art. 37 ust. 1 ustawy refundacyjnej, publikowany w Dzienniku Urzędowym MZ (`dziennikmz.mz.gov.pl`, RZĄD 1, ⛔ SPA); załączniki XLSX/PDF na `gov.pl/web/zdrowie/obwieszczenia-ministra-zdrowia-lista-lekow-refundowanych` (RZĄD 2A). Kanały i pułapki opisane w module | `mod-PrFarm-refundacja-nadzor-sankcje` | ✅ aktywny |
+| Prawo farmaceutyczne — refundacja / nadzór / sankcje + ustawa refundacyjna | PrFarm **Dz.U. 2026 poz. 612 t.j.** ✅ [VER] RZĄD 1 2026-09-10h (⛔ KROK 2C: 4 nowelizacje po tekście jednolitym — Dz.U. 2026 poz. 791, 1004, 1079, 1518) + ustawa refundacyjna **Dz.U. 2026 poz. 253 t.j.** ✅ [VER] RZĄD 1 2026-09-10h (⛔ KROK 2C: 1 nowelizacja — Dz.U. 2026 poz. 791). ⛔ **WYKAZ leków refundowanych NIE jest aktem Dz.U.** — ogłaszany obwieszczeniem MZ na podstawie art. 37 ust. 1 ustawy refundacyjnej, publikowany w Dzienniku Urzędowym MZ (`dziennikmz.mz.gov.pl`, RZĄD 1, ⛔ SPA); załączniki XLSX/PDF na `gov.pl/web/zdrowie/obwieszczenia-ministra-zdrowia-lista-lekow-refundowanych` (RZĄD 2A). Kanały i pułapki opisane w module | `mod-PrFarm-refundacja-nadzor-sankcje` | ✅ aktywny |
 | GIF / WIF / GIS — nadzór farmaceutyczny i sanitarny | PrFarm jw. + Państwowa Inspekcja Sanitarna: Dz.U. 2024 poz. 416 t.j. ze zm. | `mod-GIF-GIS-nadzor-farmaceutyczny-sanitarny` | ✅ aktywny |
 | Choroby rzadkie / leki sieroce | aktualny dokument programowy MZ + rozporządzenie (WE) nr 141/2000 | `mod-rzadkie-choroby-genetyczne-plan-leki-sieroce` | ✅ aktywny; fresh gate programu |
 | REACH / CLP — chemikalia | rozporządzenie (WE) nr 1907/2006 + rozporządzenie (WE) nr 1272/2008 | `mod-REACH-CLP-chemikalia` | ✅ aktywny; EUR-Lex fresh gate |
@@ -66,7 +66,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-24 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-24 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-25 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-25 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -78,7 +78,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2017/624 | — (+1 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2018/1669 | DU/2023/212 (od 2023-02-15), DU/2023/1672 (od 2023-09-06), DU/2024/124 (od 2024-01-01), DU/2026/1740 (od 2027-01-01) (+10 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2018/2227 | — | — | 1 |
-| DU/2019/1026 | DU/2026/187 (od 2026-03-05) | — | 5 |
+| DU/2019/1026 | DU/2026/187 (od 2026-03-05) | — | 4 |
 | DU/2021/36 | DU/2025/1795 (od 2026-03-18) | — | 1 |
 | DU/2021/1342 | DU/2023/1234 (od 2023-07-14) | — | 7 |
 | DU/2022/974 | akt bazowy — t.j. DU/2024/1620 | — | 1 |
@@ -87,16 +87,18 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2023/588 | — | — | 1 |
 | DU/2023/616 | DU/2026/875 (od 2027-01-01) | — | 1 |
 | DU/2023/1075 | DU/2025/1795 (od 2026-03-18) | — | 1 |
+| DU/2023/1235 | — | — | 1 |
 | DU/2023/1692 | DU/2026/1007 (od 2026-08-11), DU/2026/1713 (od 2026-12-31) | — | 3 |
 | DU/2023/1980 | DU/2026/1154 (od 2026-09-16) | — | 2 |
 | DU/2024/12 | DU/2025/1795 (od 2026-03-18) | — | 5 |
 | DU/2024/416 | DU/2026/605 (od 2026-05-21) | — | 8 |
-| DU/2024/581 | DU/2026/791 (od 2026-07-01), DU/2026/26 (od 2027-01-01) | — | 12 |
+| DU/2024/581 | DU/2026/791 (od 2026-07-01), DU/2026/26 (od 2027-01-01) | — | 11 |
 | DU/2024/917 | DU/2026/187 (od 2028-05-19) | — | 2 |
 | DU/2024/1411 | — | — | 1 |
 | DU/2024/1620 | — | — | 7 |
 | DU/2025/608 | — | — | 1 |
 | DU/2025/779 | — | — | 1 |
+| DU/2025/881 | DU/2025/1019 (od 2025-08-12), DU/2026/203 (od 2026-03-05), DU/2026/319 (od 2026-06-01) | — | 2 |
 | DU/2025/942 | — | — | 1 |
 | DU/2025/1295 | DU/2026/1713 (od 2026-12-31) | — | 1 |
 | DU/2025/1461 | DU/2025/1537 (od 2026-01-01), DU/2025/1739 (od 2026-01-01), DU/2026/203 (od 2026-03-05), DU/2026/791 (od 2026-07-01), DU/2026/972 (od 2026-08-05), DU/2026/986 (od 2026-08-07), DU/2026/1007 (od 2026-08-11), DU/2026/1556 (od 2026-12-10), DU/2026/1618 (od 2026-12-19), DU/2026/1713 (od 2026-12-31), DU/2026/26 (od 2027-01-01), DU/2026/1540 (od 2027-01-01), DU/2026/1542 (od 2027-01-01), DU/2026/1703 (od 2027-06-01), DU/2026/1733 (od 2027-06-19) | — | 13 |
@@ -104,6 +106,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2025/1693 | — | — | 3 |
 | DU/2025/1760 | — | — | 1 |
 | DU/2025/1795 | — | — | 5 |
+| DU/2026/2 | — | — | 1 |
 | DU/2026/37 | DU/2026/203 (od 2026-03-05), DU/2026/791 (od 2026-07-01) | — | 6 |
 | DU/2026/95 | DU/2026/615 (od 2026-05-22) | — | 1 |
 | DU/2026/125 | — | — | 1 |
@@ -120,7 +123,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/981 | — | — | 4 |
 | DU/2026/1274 | — | — | 1 |
 | DU/2026/1304 | DU/2026/1607 (od 2027-01-04) | — | 2 |
-| DU/2026/1362 | DU/2026/1742 (od 2027-01-18), DU/2026/1733 (od 2027-06-19), DU/2026/1752 (od 2027-09-22) | — | 4 |
+| DU/2026/1362 | DU/2026/1742 (od 2027-01-18), DU/2026/1733 (od 2027-06-19), DU/2026/1752 (od 2027-09-22) | — | 3 |
 | DU/2026/1399 | — | — | 4 |
 | DU/2026/1462 | — | — | 3 |
 | DU/2026/1485 | — | — | 3 |

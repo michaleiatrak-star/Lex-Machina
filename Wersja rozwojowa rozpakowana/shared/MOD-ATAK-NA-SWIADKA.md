@@ -286,7 +286,7 @@ SW-ZRODLA — DOWODY SPOZA PROTOKOŁÓW (F-241):
   Przed redakcją zapytaj jednym pytaniem o źródła, które mogą potwierdzić tezę niezależnie od
   zeznań: wiadomości (SMS, komunikatory, e-mail, zrzuty z listą uczestników grupy), nagrania
   rozpraw (fragmenty z czasem), dokumenty wewnętrzne strony przeciwnej, wydruki z systemów
-  (np. PUE ZUS). Brak odpowiedzi → pismo z protokołów + w uwagach lista źródeł, które by je wzmocniły.
+  (np. eZUS, dawniej PUE). Brak odpowiedzi → pismo z protokołów + w uwagach lista źródeł, które by je wzmocniły.
 ```
 
 ---

@@ -38,7 +38,7 @@ orzeczenie.
 | DR-09 | Budownictwo, środowisko, energia, transport | `gunb.gov.pl` (Główny Urząd Nadzoru Budowlanego — wyjaśnienia Prawa budowlanego), `gdos.gov.pl` (Generalna Dyrekcja Ochrony Środowiska — wytyczne OOŚ/Natura 2000), `ure.gov.pl` (Urząd Regulacji Energetyki — interpretacje, decyzje), `utk.gov.pl` (Urząd Transportu Kolejowego — decyzje regulacyjne, interpretacje prawa kolejowego), `gios.gov.pl` (Główny Inspektorat Ochrony Środowiska — stanowiska IOŚ, patrz też `dr-09-budownictwo-srodowisko-energia-transport/modules/mod-inspekcja-ochrony-srodowiska-GIOS-WIOS.md`) |
 | DR-10 | Zdrowie, farmacja, żywność, rolnictwo | *(już: urpl.gov.pl, gif.gov.pl, mz.gov.pl)* + `gis.gov.pl` (Główny Inspektorat Sanitarny — stanowiska sanepid), `wetgiw.gov.pl` (Główny Inspektorat Weterynarii), `gov.pl/web/rpp` (Rzecznik Praw Pacjenta — stanowiska, postępowania wyjaśniające ws. praw pacjenta) |
 | DR-11 | Cyfrowe, cyberbezpieczeństwo, AI, dane, IP | *(już: uodo.gov.pl — skarga do Prezesa UODO opisana w `dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-UODO-postepowanie-ochrona-danych.md` §9, wzór: `pisma-proste-v2/SPK`; uprp.gov.pl)* + `uke.gov.pl` (Urząd Komunikacji Elektronicznej — interpretacje Prawa komunikacji elektronicznej, Dz.U. 2024 poz. 1221), `cert.pl` / `gov.pl/web/baza-wiedzy` (CSIRT NASK — wytyczne KSC/NIS2) |
-| DR-12 | Sądownictwo, prokuratura, zawody prawnicze | `gov.pl/web/sprawiedliwosc` (komunikaty i wytyczne MS), `rpo.gov.pl`, samorządy zawodowe: `nra.pl` (adwokatura), `kirp.pl` (radcowie prawni), `kin.pl` (notariat — KRN) |
+| DR-12 | Sądownictwo, prokuratura, zawody prawnicze | `gov.pl/web/sprawiedliwosc` (komunikaty i wytyczne MS), `rpo.gov.pl`, samorządy zawodowe: `nra.pl` (adwokatura), `kirp.pl` (radcowie prawni), `krn.org.pl` (notariat — KRN) |
 | DR-13 | Służby, bezpieczeństwo, informacje niejawne | `abw.gov.pl` (wytyczne ochrony informacji niejawnych), `gov.pl/web/sluzby-specjalne` + `gov.pl/web/policja` / BIP KGP (wytyczne, statystyki, komunikaty Komendy Głównej Policji), `zandarmeria-wojskowa.wp.mil.pl` (komunikaty ŻW), `gov.pl/web/kgpsp` (Komenda Główna PSP — wytyczne, KSRG), `sw.gov.pl` (Służba Więzienna — formacja mundurowa, komunikaty kadrowo-uposażeniowe funkcjonariuszy; ten sam wpis co DR-03, gdzie SW występuje jako organ wykonawczy kary) — ⚠️ patrz też `prawo-polskie-v2/krajowe/shared/ORZECZENIA-HIERARCHIA.md` §4 dla statusu weryfikowalności orzeczeń/dyscyplinarki sądów wojskowych, Policji i PSP (bazy niepubliczne/brak portalu — nie mylić interpretacji urzędowej z orzeczeniem) |
 | DR-14 | Prawo UE, międzynarodowe, prawa człowieka | *(już szeroko pokryte: eur-lex, curia, echr, hcch)* — bez zmian |
 | DR-15 | Compliance, ISO, governance, audyt | *(już: iso.org, pkn.pl)* + `uodo.gov.pl` (wytyczne RODO w compliance), `knf.gov.pl` (governance — sektor finansowy, ESG), `nik.gov.pl` (Najwyższa Izba Kontroli — wystąpienia pokontrolne, informacje o wynikach kontroli, istotne dla audytu zgodności w sektorze publicznym) |
@@ -47,9 +47,18 @@ orzeczenie.
 ## Status interpretacji vs orzecznictwo
 
 - Interpretacja indywidualna (podatkowa, ZUS, GIP) → nie wiąże wnioskodawcy, lecz go chroni:
-  zastosowanie się do niej nie może mu szkodzić (art. 14k § 1 OP; art. 14b ust. 16–17 ustawy o PIP —
-  wiąże organy PIP); ogólne stanowisko organu (np. PIP, GIS) ma charakter informacyjny.
+  zastosowanie się do niej nie może mu szkodzić (art. 14k § 1 OP; art. 35 ust. 1 Prawa przedsiębiorców — ZUS;
+  art. 14b ust. 16–17 ustawy o PIP — wiąże organy PIP); interpretacja podatkowa nie zwalnia jednak z zapłaty podatku,
+  gdy skutki podatkowe zdarzenia powstały przed jej doręczeniem (art. 14l OP); ogólne stanowisko organu (np. PIP, GIS) ma charakter informacyjny;
+  chroni natomiast także zastosowanie się do interpretacji ogólnej MF (art. 14k § 2 OP), objaśnień podatkowych i utrwalonej praktyki
+  interpretacyjnej KAS (art. 14n § 4 OP).
 - Rozstrzygnięcie nadzorcze RIO/wojewody → wiążące dla aktu JST, zaskarżalne do WSA.
-- Decyzja regulatora (URE, UKE, UOKiK, KNF, UODO) → akt administracyjny, zaskarżalny.
+- Decyzja regulatora → akt administracyjny, zaskarżalny, ale różną drogą:
+  Prezes UOKiK, URE, UKE, UTK → odwołanie do Sądu Okręgowego w Warszawie – sądu ochrony
+  konkurencji i konsumentów (art. 479²⁸, 479⁴⁶, 479⁵⁷, 479⁶⁸ KPC), NIE skarga do WSA;
+  UKE: tak tylko w sprawach z art. 440 Prawa komunikacji elektronicznej, pozostałe decyzje → WSA;
+  UTK: tak tylko w sprawach z art. 13b ust. 2 ustawy o transporcie kolejowym (14 dni od doręczenia), pozostałe decyzje → WSA;
+  Prezes UODO → skarga do WSA (postępowanie jednoinstancyjne); KNF → sprawdź tryb
+  w ustawie, na podstawie której wydano decyzję.
 - W piśmie procesowym/analizie zawsze odróżnij: ⚖️ orzeczenie sądu vs 📋 interpretacja/
   stanowisko organu — różna siła wiążąca.

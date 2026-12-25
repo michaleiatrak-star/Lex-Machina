@@ -115,8 +115,8 @@ użyciem w piśmie (PRAWO-HARDGATE).
   `mod-KK-art228-231-korupcja-urzednicza.md` — kryterium rozgraniczające:
   charakter pełnionej funkcji (publiczna vs prywatna gospodarcza).
 - Nadużycie zaufania / działanie na szkodę spółki bez elementu korupcji
-  (art. 296 KK, bez litery "a") — odrębny, szerszy przepis, do rozważenia
-  jako kandydat na kolejną sesję (obecnie poza zakresem dr-03).
+  (art. 296 KK, bez litery "a") — odrębny, szerszy przepis →
+  `mod-KK-art296-naduzycie-zaufania.md`.
 - Perspektywa compliance (ABMS, ISO 37001 obejmuje też sektor prywatny)
   → `dr-15-compliance-iso-governance-audyt/modules/mod-ISO-37001-antykorupcja.md`.
 - Odpowiedzialność podmiotów zbiorowych, gdy korzyść przyjął pracownik

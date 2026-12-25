@@ -2,12 +2,12 @@
 
 **Akt:** UKSC (ustawa o kosztach sądowych w sprawach cywilnych) — t.j. Dz.U. 2025 poz. 1228 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 35, 36a (dodany), 96; 2026/1003 od 2026-10-28 — art. 3, 32; 2026/346 [OD 2028-09-30: 2026/346] — art. 52, 53, 55).
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** KC — Dz.U. 2026 poz. 795 t.j. ze zm. (zm.: poz. 1172, 1508; Dz.U. 2026 poz. 184) | KPC — Dz.U. 2026 poz. 468 t.j.
+**Źródło weryfikacji:** KC — Dz.U. 2026 poz. 795 t.j. (obejmuje zm.: Dz.U. 2025 poz. 1172, 1508; Dz.U. 2026 poz. 184, 507) | KPC — Dz.U. 2026 poz. 468 t.j.
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl | LEX/Legalis wyłącznie pomocniczo
 
@@ -63,9 +63,9 @@ Delikt i kontrakt (dwa reżimy odpowiedzialności), kara umowna i miarkowanie, b
 |---|---|---|
 | Podstawa | Czyn niedozwolony — brak lub niezależność od umowy | Niewykonanie lub nienależyte wykonanie umowy |
 | Ciężar dowodu | **Powód** musi wykazać: winę + szkodę + związek przyczynowy | **Domniemanie winy dłużnika** — dłużnik musi udowodnić brak winy |
-| Przedawnienie ogólne | 3 lata od wiedzy o szkodzie i sprawcy; max 10 lat od zdarzenia (art. 442¹ § 1) — ⛔ **szkoda na osobie: granica 10 lat nie obowiązuje** (§ 3) | 3 lata (dz. gosp.) / 6 lat (ogólne), koniec roku kalendarzowego (art. 118) |
+| Przedawnienie ogólne | 3 lata od wiedzy o szkodzie i sprawcy; max 10 lat od zdarzenia (art. 442¹ § 1) — ⛔ **szkoda na osobie: granica 10 lat nie obowiązuje** (§ 3), a małoletniemu termin kończy się najwcześniej 2 lata po uzyskaniu pełnoletności (§ 4) | 3 lata (dz. gosp.) / 6 lat (ogólne), koniec roku kalendarzowego (art. 118) |
 | Przedawnienie — przestępstwo | 20 lat od popełnienia | — |
-| Zakres odszkodowania | Adekwatny związek przyczynowy (art. 361 §1 KC) | j.w. + art. 361 §2 (damnum emergens + lucrum cessans) |
+| Zakres odszkodowania | Adekwatny związek przyczynowy (art. 361 §1 KC); strata i utracone korzyści (art. 361 §2) | j.w.; umowa może zmienić zakres (art. 361 §2) |
 
 > ⚠️ **Błąd w kwalifikacji = możliwy skuteczny zarzut przedawnienia lub oddalenie powództwa.**
 
@@ -76,10 +76,10 @@ Delikt i kontrakt (dwa reżimy odpowiedzialności), kara umowna i miarkowanie, b
 | Art. KC | Podmiot odpowiedzialny | Zasada |
 |---|---|---|
 | art. 435 | Przedsiębiorstwo wprawiane w ruch siłami przyrody | Ryzyko — bez winy |
-| art. 436 §1 | Posiadacz mechanicznego środka komunikacji | Ryzyko — bez winy |
-| art. 436 §2 | Zderzenie dwóch pojazdów | Wina wzajemna |
+| art. 436 §1 | Samoistny posiadacz mechanicznego środka komunikacji (oddany w posiadanie zależne — posiadacz zależny) | Ryzyko — bez winy |
+| art. 436 §2 | Zderzenie pojazdów — roszczenia między ich posiadaczami; szkoda osoby przewożonej z grzeczności | Zasady ogólne: **wina** (art. 415); osoby trzecie — nadal ryzyko (§ 1) |
 | art. 433 | Wyrzucenie/wylanie/spadnięcie z pomieszczenia | Ryzyko |
-| art. 430 | Zwierzchnik za podwładnego (błąd lekarski, wypadek przy pracy) | Ryzyko |
+| art. 430 | Zwierzchnik za podwładnego (błąd lekarski, wypadek przy pracy) | Ryzyko zwierzchnika, ale powód wykazuje **winę podwładnego** |
 
 ⭐ DODANE 2026-07-30 (na żądanie użytkownika) — ART. 435 KC W
 KONTEKŚCIE "CZYSTEGO NIESZCZĘŚLIWEGO WYPADKU" (np. awaria maszyny,
@@ -110,16 +110,16 @@ TRZY, ZAMKNIĘTE PRZESŁANKI EGZONERACYJNE (jedyny sposób na
      odpowiada (może nawet pozostać NIEZIDENTYFIKOWANA — uchwała SN
      z 26.07.2017, III CZP 30/17)
 
-⚠️ RYGORYSTYCZNA PRAKTYKA SĄDOWA: jeśli DZIAŁANIE/RUCH przedsiębiorstwa
-  przyczyniło się do szkody CHOĆBY W 1% — przesłanki egzoneracyjne
-  NIE ZNAJDĄ zastosowania, odpowiedzialność POZOSTAJE. Awaria
+⚠️ WYŁĄCZNOŚĆ WINY: wina poszkodowanego lub osoby trzeciej zwalnia tylko,
+  gdy szkoda nastąpiła WYŁĄCZNIE z tej winy (art. 435 § 1 KC); inaczej
+  odpowiedzialność POZOSTAJE, lecz przyczynienie się poszkodowanego
+  zmniejsza odszkodowanie (art. 362 KC). Awaria
   maszyny, która jest ELEMENTEM ruchu przedsiębiorstwa (nie zewnętrzną
   ingerencją), z DEFINICJI wyklucza powołanie się na siłę wyższą
 
-CIĘŻAR DOWODU: to PRZEDSIĘBIORCA musi udowodnić, że NIE prowadzi
-  działalności "wprawianej w ruch siłami przyrody" (jeśli chce
-  wyłączyć ten reżim) LUB że zachodzi jedna z 3 przesłanek
-  egzoneracyjnych — DOMNIEMANIE działa NA NIEKORZYŚĆ przedsiębiorcy
+CIĘŻAR DOWODU: POSZKODOWANY wykazuje, że przedsiębiorstwo jest
+  wprawiane w ruch siłami przyrody, szkodę i jej związek z ruchem
+  (art. 6 KC); PRZEDSIĘBIORCA — jedną z 3 przesłanek egzoneracyjnych
 
 ZAKRES PODMIOTOWY: dotyczy przedsiębiorstw, których funkcjonowanie
   jest UZALEŻNIONE od maszyn/urządzeń wykorzystujących siły przyrody

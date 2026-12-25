@@ -1,6 +1,6 @@
 ---
 name: dr-02-prawo-cywilne-rodzinne-gospodarcze
-version: "3.176"
+version: "3.178"
 description: "Prawo cywilne, rodzinne i gospodarcze: KC, KPC, spadki, rodzina, spółki, upadłość, restrukturyzacja, windykacja i odpowiedzialność kontraktowa/deliktowa."
 dependencies:
   requires:
@@ -123,7 +123,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W35 Nakaz zapłaty: sprzeciw vs zarzuty vs EPU (różne terminy/skutki)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (97 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
+## Moduły (100 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
 
   [✓] OK    mod-KC-current-state-COV
   [✓] OK    mod-KPC-current-state-COV
@@ -261,7 +261,7 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
   [✓] NOWY  mod-parabanki-chwilowki-lombardy-lichwa
               (dodany 2026-08-05, na żądanie użytkownika — parabanki
                bez definicji prawnej, nadzór KNF od 1.01.2024, MPKK
-               art. 36a ukk, ⚡ nowa ustawa lombardowa/projekt, lichwa
+               art. 36a ukk, ustawa lombardowa Dz.U. 2024 poz. 1111, lichwa
                art. 304 KK trzy typy + wyzysk art. 388 KC)
   [✓] NOWY  mod-pies-droga-rowerowa-odpowiedzialnosc
               (dodany 2026-08-04, na żądanie użytkownika — art. 431
@@ -274,8 +274,8 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
               (dodany 2026-08-04, Reguła 7 audyt-systemu-v4, na wniosek
                użytkownika: Sankcja Kredytu Darmowego, art. 45 u.k.k.
                — katalog naruszeń art. 30/29/31-33/33a/36a-36c, spór
-               o "wykonanie umowy" art. 45 ust. 5 [TSUE C-744/24,
-               C-828/25 w toku], procedura 2-etapowa oświadczenie+pozew,
+               o "wykonanie umowy" art. 45 ust. 5 [TSUE C-744/24
+               — wyrok 23.04.2026, C-828/25 wykreślona 12.08.2026 bez rozstrzygnięcia], procedura 2-etapowa oświadczenie+pozew,
                integracja z pisma-proste-v2 [SPM], analizator-umow-v1
                [J4] i analizator-dowodow-v3 [MX KREDYT-SKD]. AUDYT
                DODATKOWY: naprawiono phantom mapping w ROUTING-MAP.md —
@@ -527,7 +527,7 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
                wynagrodzeń zarządu 400% średniej, odesłanie wprost do
                art. 145 PrRestr]. ⚠️ [NIEWERYFIKOWANE RZĄD 1] — ISAP
                niedostępny, treść oparta na 4 zgodnych źródłach RZĄD 2/3.
-               ⚠️ Numer aktualnego t.j. NIE potwierdzony)
+               Aktualny t.j.: Dz.U. 2026 poz. 113)
   [✓] OK    mod-PrRestr-dzial-VII-uklad-czesciowy
               (Układ częściowy — wybór wierzycieli, ochrona i głosowanie; źródło i procedura, fresh/temporal gate)
   [✓] OK    mod-PrRestr-dzial-VI-uklad
@@ -535,7 +535,7 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
   [✓] NOWY  mod-ustawa-doradca-restrukturyzacyjny-zawod
               (Dz.U. 2022 poz. 1007 [licencja, sprawdź nowszy t.j.] +
                Pr. upadłościowe Dz.U. 2026 poz. 913 art. 157 + Pr.
-               restrukturyzacyjne Dz.U. 2022 poz. 2309 [sprawdź nowszy] +
+               restrukturyzacyjne Dz.U. 2026 poz. 533 +
                nowelizacja Dz.U. 2025 poz. 1085; zawód regulowany —
                licencja MS, BEZ samorządu/izby; syndyk/nadzorca/zarządca
                jako posiadacz jednej licencji; rozgraniczenie od
@@ -583,12 +583,12 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
   [✓] OK    mod-rzeczy-znalezione-zasiedzenie
               (dodany 2026-07-18: ustawa o rzeczach znalezionych 2015
                [obowiązki znalazcy, znaleźne 1/10 wartości, nabycie
-               własności po roku/2 latach, kategorie szczególne — broń,
+               własności po 6 miesiącach/roku, kategorie szczególne — broń,
                wojskowe, zabytki]; PEŁNE opracowanie zasiedzenia [art.
                172-176 KC — zastępuje dotychczasowy 5-linijkowy szkielet
                w ANEKS D mod-KC-cywilne-zobowiazania]: kryteria dobrej/
-               złej wiary, doliczanie posiadania poprzednika, ograniczenie
-               rolne 300 ha, pułapka współwłasności SN IV CSK 117/12;
+               złej wiary, doliczanie posiadania poprzednika, dawne
+               ograniczenie rolne 300 ha (art. 172 § 3 KC uchylony), pułapka współwłasności SN IV CSK 117/12;
                potwierdzenie że przywłaszczenie mienia [karne] już dobrze
                pokryte — bez duplikacji)
               (dodany 2026-07-18: podstawa konstytucyjna art. 216 ust. 3
@@ -625,7 +625,7 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
   [✓] NOWY  mod-ustawa-renta-UFG-wyczerpanie-sumy-gwarancyjnej
               (renta z art. 444 § 2 KC od UFG po wyczerpaniu sumy gwarancyjnej z umów sprzed 1.01.2006 r., Dz.U. 2019 poz. 1631)
   [✓] NOWY  mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990
-              (zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa, Dz.U. 1990 poz. 255; roczny termin na powództwo upłynął — znaczenie historyczne)
+              (zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa, Dz.U. 1990 poz. 255; termin na powództwo skreślony od 1.01.1994, Dz.U. 1993 poz. 647)
   [✓] NOWY  mod-ustawa-podmioty-obslugujace-kredyty-nabywcy
               (obsługa nieobsługiwanych kredytów (dyrektywa 2021/2167) Dz.U. 2025 poz. 146: zezwolenie KNF, obowiązki wobec kredytobiorcy, sankcje)
   [✓] NOWY  mod-ustawa-OIPE-PEPP
@@ -634,6 +634,12 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
               (reklamacje na rynku finansowym i Rzecznik Finansowy Dz.U. 2026 poz. 823: reklamacja 30/60 dni, fikcja uwzględnienia, postępowanie pozasądowe RF, wniosek o interwencję)
   [✓] NOWY  mod-ustawa-rodzinne-ogrody-dzialkowe
               (ROD Dz.U. 2021 poz. 1073: dzierżawa działkowa, wypowiedzenie i powództwo 30 dni, podwyżka opłat 2 mies., śmierć działkowca)
+  [✓] NOWY  mod-KC-dobra-osobiste
+              (dobra osobiste art. 23, 24, 43, 445, 446², 448 KC: przeprosiny, zadośćuczynienie, cel społeczny, ciężar dowodu bezprawności, przedawnienie 442¹, sąd okręgowy, opłata 600 zł, zakaz publikacji; prasa, RODO, anty-SLAPP)
+  [✓] NOWY  mod-ustawa-kredyt-hipoteczny
+              (kredyt hipoteczny konsumenta Dz.U. 2025 poz. 720: decyzja kredytowa 21/14 dni, odstąpienie 14 dni, wcześniejsza spłata i rekompensata, restrukturyzacja, wypowiedzenie, 6 miesięcy na sprzedaż)
+  [✓] NOWY  mod-ustawa-ksztaltowanie-ustroju-rolnego
+              (obrót ziemią rolną Dz.U. 2026 poz. 941: rolnik indywidualny, zgoda Dyrektora Generalnego KOWR, pierwokup dzierżawcy i KOWR, prawo nabycia, udziały w spółkach, zakaz zbycia 5 lat, nieważność)
   [✓] NOWY  mod-przepisy-wprowadzajace-DR02
               (przepisy wprowadzające (DR-02): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```

@@ -1,7 +1,7 @@
 # Przestępstwa przeciwko wymiarowi sprawiedliwości — fałszywe zeznania, fałszywe oskarżenie, poplecznictwo/ukrywanie przestępcy (art. 233-244b KK) v1.1.0 (dodany 2026-07-16, art. 233–240 poprawione wg t.j. w ELI 2026-12-22)
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -88,7 +88,8 @@ sprawcy przestępstwa uniknąć odpowiedzialności?
 │
 ├─ Formy działania (katalog przykładowy, nie zamknięty — art. 239 §1):
 │  ├─ UKRYWANIE sprawcy (fizyczne, np. użyczenie lokalu)
-│  ├─ ZACIERANIE ŚLADÓW przestępstwa
+│  ├─ TWORZENIE FAŁSZYWYCH DOWODÓW, ZACIERANIE ŚLADÓW przestępstwa,
+│  │   odbywanie kary za skazanego
 │  ├─ POMOC w uniknięciu wykrycia / ujęcia / osądzenia / wykonania kary
 │  │   lub środka zabezpieczającego
 │  └─ Udzielenie innej pomocy do uniknięcia odpowiedzialności
@@ -202,12 +203,12 @@ NIE forma współudziału w czynie bazowym.
 | Zatajenie dowodu niewinności | art. 236 §1 KK | grzywna, ogr. wolności albo do 2 lat |
 | Niekaralność zatajenia z obawy przed odpowiedzialnością własną lub najbliższych | art. 236 §2 KK | nie podlega karze |
 | Rozpowszechnianie wiadomości z rozprawy z wyłączeniem jawności / z postępowania w sprawach nieletnich | art. 241 §2/§3 KK | grzywna, ogr. wolności albo do 2 lat |
-| Rozpowszechnianie bez zezwolenia wiadomości z postępowania przygotowawczego przed ujawnieniem w sądzie | art. 241 §1 KK | grzywna, ogr. wolności albo do 2 lat |
+| Publiczne rozpowszechnianie bez zezwolenia wiadomości z postępowania przygotowawczego przed ujawnieniem w sądzie | art. 241 §1 KK | grzywna, ogr. wolności albo do 2 lat |
 | Bezprawne uwolnienie się (przez osobę pozbawioną wolności) | art. 242 §1 KK | grzywna, ogr. wolności albo do 2 lat |
 | Uwolnienie lub ułatwienie ucieczki osoby pozbawionej wolności | art. 243 KK | do 3 lat |
 | Niestosowanie się do orzeczonych środków karnych (zakaz zawodu, prowadzenia pojazdów, zbliżania się itd.) | art. 244 KK | 3 mies.–5 lat |
 | Niestosowanie się do obowiązków związanych z zakazem wstępu na imprezę masową | art. 244a KK | grzywna, ogr. wolności albo do 2 lat |
-| Niestosowanie się do obowiązków środka zabezpieczającego (w tym udaremnienie elektronicznej kontroli miejsca pobytu) | art. 244b KK | grzywna, ogr. wolności albo do 2 lat |
+| Niestosowanie się do obowiązków środka zabezpieczającego (§ 1) albo bezprawne udaremnianie elektronicznej kontroli miejsca pobytu orzeczonej wobec INNEJ osoby (§ 2) | art. 244b KK | grzywna, ogr. wolności albo do 2 lat |
 | Niedopełnienie obowiązku zawiadomienia o przestępstwie (funkcjonariusz) | art. 231 §1 KK (nadużycie funkcji, szerszy zakres) | do 3 lat |
 
 > ⚠️ Art. 242-244b dodane 2026-07-26 (audyt pełnego systemu T8 — tytuł
@@ -245,12 +246,15 @@ denuncjacji (donoszenia o przestępstwach) — brak zawiadomienia o
 ZWYKŁYM przestępstwie (kradzież, oszustwo, pobicie) NIE RODZI
 ODPOWIEDZIALNOŚCI KARNEJ. Obowiązek PRAWNY (pod rygorem
 odpowiedzialności karnej) dotyczy WYŁĄCZNIE ZAMKNIĘTEGO katalogu
-NAJCIĘŻSZYCH zbrodni wymienionych w art. 240 §1 KK.
+czynów wymienionych w art. 240 §1 KK (nie tylko zbrodni: także
+występków, np. art. 189 § 1, 198, 200).
 ```
 
 ### Zamknięty katalog przestępstw objętych obowiązkiem (art. 240 §1)
 
 ```
+Warunek: WIARYGODNA wiadomość o karalnym przygotowaniu, usiłowaniu lub
+dokonaniu czynu (pogłoska nie wystarcza).
 Obowiązek zawiadomienia dotyczy WYŁĄCZNIE:
   □ art. 118 — LUDOBÓJSTWO
   □ art. 118a — udział w MASOWYM zamachu (zbrodnie przeciw ludzkości)
@@ -272,7 +276,8 @@ Obowiązek zawiadomienia dotyczy WYŁĄCZNIE:
   □ art. 189 — POZBAWIENIE człowieka WOLNOŚCI
   □ art. 197 §3-5 — ZGWAŁCENIE w typach KWALIFIKOWANYCH
   □ art. 198 — seksualne wykorzystanie BEZRADNOŚCI/niepoczytalności
-  □ art. 200 — obcowanie płciowe z MAŁOLETNIM
+  □ art. 200 — obcowanie płciowe lub inna czynność seksualna z małoletnim
+    PONIŻEJ LAT 15 oraz prezentowanie mu treści pornograficznych (§ 3–5)
   □ art. 252 — WZIĘCIE/przetrzymywanie ZAKŁADNIKA
   □ przestępstwo o charakterze TERRORYSTYCZNYM
 
@@ -304,15 +309,18 @@ sankcje), sprawdź STATUS tych postulatów
 
 ```
 ⭐ Obowiązek zawiadomienia z art. 240 UCHYLA (ma PIERWSZEŃSTWO przed):
-  tajemnicę LEKARSKĄ, DZIENNIKARSKĄ, PSYCHOLOGICZNĄ, ADWOKACKĄ
-  (ZWYKŁĄ, nie obrończą — patrz niżej), NOTARIALNĄ i INNE tajemnice
-  zawodowe
+  tajemnicę LEKARSKĄ, DZIENNIKARSKĄ, PSYCHOLOGICZNĄ i INNE tajemnice
+  zawodowe (adwokacka poza obroną i notarialna — SPORNE, patrz niżej)
 □ ⭐⭐ WYJĄTKI (BEZWZGLĘDNE, obowiązek NIE UCHYLA tych tajemnic):
   1) DUCHOWNY — informacja powzięta PODCZAS SPOWIEDZI
   2) OBROŃCA — w RAMACH tajemnicy OBROŃCZEJ (informacje od WŁASNEGO
      klienta w związku z OBRONĄ w sprawie karnej)
-⚠️ TO OZNACZA: PSYCHOLOG, LEKARZ, DZIENNIKARZ, ADWOKAT działający w
-INNEJ roli niż obrońca w konkretnej sprawie — MAJĄ obowiązek
+⚠️ ADWOKAT w INNEJ roli niż obrońca — SPORNE: art. 6 ust. 3 Prawa o
+adwokaturze (Dz.U. 2024 poz. 1564) nie pozwala zwolnić z tajemnicy, a
+wyjątki z ust. 4 nie wymieniają art. 240 KK; podobnie NOTARIUSZ — art. 18 § 3 Prawa o
+notariacie zwalnia go z tajemnicy tylko przy zeznaniach jako świadka przed
+sądem. Nie przesądzaj obowiązku.
+⚠️ TO OZNACZA: PSYCHOLOG, LEKARZ, DZIENNIKARZ — MAJĄ obowiązek
 zawiadomienia mimo tajemnicy zawodowej, jeśli dowiedzą się o
 przestępstwie z KATALOGU art. 240 §1 — RÓŻNI SIĘ TO fundamentalnie od
 sytuacji obrońcy wobec WŁASNEGO klienta
@@ -335,15 +343,18 @@ sytuacji obrońcy wobec WŁASNEGO klienta
 
 ```
 □ Czy przestępstwo, o KTÓRYM klient wiedział, MIEŚCI SIĘ w ZAMKNIĘTYM
-  katalogu art. 240 §1 — jeśli NIE (np. zwykła kradzież), BRAK
-  obowiązku prawnego (może istnieć WYŁĄCZNIE moralny)
+  katalogu art. 240 §1 — jeśli NIE (np. zwykła kradzież), osoba prywatna
+  ma tylko obowiązek SPOŁECZNY, bez sankcji (art. 304 § 1 KPK)
+□ Czy klient działa za INSTYTUCJĘ państwową lub samorządową — ta MA
+  obowiązek niezwłocznego zawiadomienia o KAŻDYM przestępstwie ściganym
+  z urzędu, o którym dowiedziała się w związku z działalnością (art. 304 § 2 KPK)
 □ Czy klient MIAŁ podstawy przypuszczać, że organy JUŻ WIEDZĄ (np.
   zdarzenie publiczne) — jeśli TAK, obowiązek NIE POWSTAJE
 □ Czy klient DZIAŁAŁ z OBAWY przed odpowiedzialnością WŁASNĄ/
   najbliższych — możliwe wyłączenie karalności
 □ Czy klient jest OSOBĄ ZWIĄZANĄ tajemnicą zawodową — sprawdź, CZY
   jest to duchowny/obrońca (tajemnica NIE uchylona) czy inny zawód
-  (tajemnica UCHYLONA obowiązkiem z art. 240)
+  (tajemnica UCHYLONA obowiązkiem z art. 240; adwokat poza obroną — sporne)
 ```
 
 ---
@@ -416,10 +427,10 @@ TERYTORIALNYM:
   □ ENA — poszukiwanie na TERYTORIUM innych PAŃSTW UE (patrz
     `mod-KPK-wspolpraca-miedzynarodowa-karna.md` dla PEŁNEJ treści,
     NIE duplikowanej tutaj)
-□ ⭐ ROZSZERZENIE poszukiwań: GDY poszukiwania KRAJOWE (list gończy)
-  okażą się NIESKUTECZNE, A ISTNIEJĄ podstawy PRZYPUSZCZAĆ, że osoba
-  poszukiwana ZNAJDUJE SIĘ POZA granicami Polski — MOŻLIWE jest
-  ROZSZERZENIE poszukiwań POPRZEZ wydanie ENA — MECHANIZMY te MOGĄ
+□ ⭐ ENA wydaje SĄD OKRĘGOWY (w postępowaniu przygotowawczym na wniosek
+  prokuratora), gdy jest PODEJRZENIE, że osoba ścigana przebywa w innym
+  państwie UE (art. 607a KPK); wcześniejsza nieskuteczność listu
+  gończego NIE jest warunkiem — MECHANIZMY te MOGĄ
   funkcjonować RÓWNOLEGLE/SEKWENCYJNIE, list gończy NIE WYKLUCZA
   późniejszego ENA
 ```
@@ -464,16 +475,20 @@ TERYTORIALNYM:
 > drogowe-BRD.md` (DR-03, sekcja 1) — ZBIEGŁ Z MIEJSCA zdarzenia jest
 > JEDNĄ z PRZESŁANEK obligatoryjnego DOŻYWOTNIEGO zakazu prowadzenia
 > pojazdów (art. 42 §3 KK, przy PRZESTĘPSTWACH z art. 173/177 §2-2a/355
-> §2 popełnionych w stanie NIETRZEŹWOŚCI LUB gdy sprawca zbiegł) — NIE
+> §2 popełnionych w stanie NIETRZEŹWOŚCI LUB gdy sprawca zbiegł; przy
+> art. 173 tylko ze skutkiem śmierci lub ciężkiego uszczerbku; wyjątek:
+> wyjątkowy wypadek uzasadniony szczególnymi okolicznościami). Ucieczka
+> przy art. 174 i 177 (także § 1) daje zakaz na co najmniej 3 lata
+> (art. 42 § 2); przy art. 173 zakaz min. 3 lata zawsze (§ 1b, od 2026-11-21).
 > ✅ **ZWERYFIKOWANE (2026-08-18, F-26):** TAK — art. 44 Prawa o ruchu
 > drogowym to ODRĘBNY, SAMODZIELNY obowiązek administracyjno-porządkowy
-> (nie karny sensu stricto, ale wykroczeniowy — sankcja z art. 44 ust. 1
-> pkt 4 jako podstawa wniosku o ukaranie w orzecznictwie, np. VI Ka
-> 526/16). **Treść (Dz.U. aktualny t.j. 2024 poz. 1251):**
+> (nie karny sensu stricto, ale wykroczeniowy: naruszenie art. 44 → art. 97
+> KW, grzywna do 3000 zł albo nagana; nieudzielenie pomocy ofierze → art. 93
+> KW, z obowiązkowym zakazem prowadzenia; zob. VI Ka 526/16). **Treść (Dz.U. aktualny t.j. 2024 poz. 1251):**
 > - **Ust. 1 (KAŻDY wypadek):** zatrzymać pojazd bezpiecznie; przedsięwziąć
 >   środki zapewnienia bezpieczeństwa ruchu w miejscu wypadku; usunąć
 >   pojazd z miejsca (jeśli brak zabitego/rannego); podać dane personalne
->   i dane ubezpieczyciela NA ŻĄDANIE osoby uczestniczącej w wypadku.
+>   swoje oraz właściciela lub posiadacza pojazdu i dane ubezpieczyciela NA ŻĄDANIE osoby uczestniczącej w wypadku.
 > - **Ust. 2 (TYLKO gdy jest zabity lub ranny) — obowiązki DODATKOWE:**
 >   udzielić niezbędnej pomocy i wezwać ZRM oraz Policję; NIE utrudniać
 >   ustalenia przebiegu wypadku; powstrzymać się od alkoholu do czasu

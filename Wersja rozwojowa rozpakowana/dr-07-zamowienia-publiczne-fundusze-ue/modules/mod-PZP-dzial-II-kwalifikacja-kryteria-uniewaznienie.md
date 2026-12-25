@@ -41,10 +41,13 @@ i `mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md`.
   ⭐ WSZYSTKIE warunki MUSZĄ być ZWIĄZANE z przedmiotem zamówienia i
   PROPORCJONALNE do niego (odesłanie do zasad ogólnych z art. 16,
   już opisanych w module Działu I)
+  ⭐ Zdolność techniczna lub zawodowa (art. 112 ust. 3): stosuje się poziomy z rozporządzeń do ustawy
+  o certyfikacji, chyba że nie pozwala na to charakter zamówienia albo poziomów nie określono (wskazać
+  w SWZ / dokumentach); roboty budowlane — Dz.U. 2026 poz. 1393 [OD 2027-01-01: 2026/1393]
 
 ⭐⭐⭐ ART. 112 (zasada CIĄGŁOŚCI, potwierdzona orzecznictwem TSUE) —
   wykonawca MUSI SPEŁNIAĆ warunki PRZEZ CAŁY CZAS trwania postępowania
-  — OD WSZCZĘCIA AŻ DO ZAWARCIA UMOWY, nie tylko w chwili składania
+  — OD DNIA SKŁADANIA WNIOSKÓW / OFERT DO ZAWARCIA UMOWY, nie tylko w chwili składania
   oferty (⭐⭐ konsekwencja: jeśli zamawiający ma UZASADNIONE podstawy
   sądzić, że złożone wcześniej podmiotowe środki dowodowe NIE SĄ już
   aktualne — MOŻE w KAŻDYM CZASIE wezwać wykonawcę do ich ponownego
@@ -53,13 +56,14 @@ i `mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md`.
 ⭐⭐ ART. 118 — POLEGANIE NA ZASOBACH PODMIOTÓW TRZECICH: wykonawca
   MOŻE, W ODNIESIENIU do warunków dot. sytuacji ekonomicznej/
   finansowej ORAZ zdolności technicznej/zawodowej, polegać na
-  zdolnościach INNYCH podmiotów — ⚠️ WYJĄTEK: zdolności OSOBISTE
-  (np. wpis do rejestru zawodowego/handlowego, konkretne wykształcenie/
-  kwalifikacje wymagane OSOBIŚCIE) MAJĄ CHARAKTER OSOBISTY i NIE MOGĄ
-  być zastąpione zasobami podmiotu trzeciego (⭐ rozróżnienie
-  potwierdzone orzecznictwem TSUE — cel: zapewnienie, by wybrany
-  wykonawca REALNIE dysponował zdolnością do wykonania zamówienia,
-  nie tylko "pożyczoną na papierze")
+  zdolnościach INNYCH podmiotów — ⚠️ WYKSZTAŁCENIE, KWALIFIKACJE
+  ZAWODOWE I DOŚWIADCZENIE też można wykazać cudzym zasobem, ale TYLKO
+  gdy podmiot udostępniający SAM WYKONA roboty lub usługi, do których
+  te zdolności są wymagane (ust. 2). Ust. 1 nie obejmuje zdolności do
+  występowania w obrocie ani uprawnień do działalności. Do wniosku/oferty
+  dołącz ZOBOWIĄZANIE podmiotu udostępniającego lub inny podmiotowy
+  środek dowodowy (ust. 3); po terminie składania wniosków/ofert nie można
+  już powołać się na zasób, na którym wykonawca wcześniej nie polegał (art. 123)
 ```
 
 ---
@@ -87,30 +91,43 @@ mechanizm dwuetapowy, praktycznie kluczowy
   POTWIERDZENIU braku podstaw wykluczenia LUB spełniania warunków/
   kryteriów selekcji, Z WYJĄTKIEM samego oświadczenia JEDZ, które
   środkiem dowodowym SENSU STRICTO nie jest, tylko go zastępuje):
-  1) potwierdzające BRAK PODSTAW WYKLUCZENIA — zamawiający MA
-     OBOWIĄZEK ich żądania (katalog z rozporządzenia wykonawczego —
-     ZAMKNIĘTY)
+  1) potwierdzające BRAK PODSTAW WYKLUCZENIA — od progów unijnych
+     zamawiający MA OBOWIĄZEK ich żądania (katalog z rozporządzenia
+     wykonawczego — ZAMKNIĘTY); PONIŻEJ progów art. 124 nie stosuje się
+     (art. 266) i zamawiający tylko MOŻE ich żądać (art. 273 ust. 1)
   2) potwierdzające SPEŁNIANIE warunków/kryteriów selekcji —
      zamawiający MOŻE (nie musi) ich żądać
+  CERTYFIKAT (postępowania wszczęte od 12.07.2026): wykonawca może złożyć go zamiast środków
+     (art. 124 ust. 2); w zakresie certyfikatu zamawiający NIE MOŻE żądać innych środków (ust. 3),
+     z wyjątkiem podstawy z art. 109 ust. 1 pkt 1 (ust. 4) — `mod-ustawa-PZP-certyfikacja-wykonawcow.md`
 
 ⭐⭐⭐ MECHANIZM DWUETAPOWY W PRAKTYCE (⭐ synteza art. 125+126+128):
   KROK 1 — na etapie składania ofert: TYLKO oświadczenie JEDZ/własne
     (żaden wykonawca poza tym nie dokumentuje niczego "na pełną skalę")
   KROK 2 — zamawiający, PRZED WYBOREM najkorzystniejszej oferty,
-    WZYWA WYŁĄCZNIE wykonawcę, KTÓREGO OFERTA ZOSTAŁA NAJWYŻEJ
-    OCENIONA, do złożenia PEŁNYCH podmiotowych środków dowodowych
-    (⭐⭐⭐ KLUCZOWA zasada EFEKTYWNOŚCI proceduralnej — TYLKO zwycięzca
-    rankingu musi w pełni dokumentować spełnienie warunków, NIE
-    wszyscy uczestnicy — to fundamentalna różnica względem starego
+    WZYWA wykonawcę, KTÓREGO OFERTA ZOSTAŁA NAJWYŻEJ OCENIONA, do
+    złożenia podmiotowych środków dowodowych w terminie nie krótszym niż
+    10 dni (art. 126 ust. 1), a PONIŻEJ progów unijnych nie krótszym niż
+    5 dni (art. 274 ust. 1). ⚠️ WYJĄTEK: gdy to niezbędne dla
+    odpowiedniego przebiegu postępowania, może wezwać WSZYSTKICH
+    wykonawców na KAŻDYM etapie (art. 126 ust. 2, art. 274 ust. 2)
+    (⭐⭐⭐ zasada EFEKTYWNOŚCI proceduralnej — co do zasady pełną
+    dokumentację składa zwycięzca rankingu, NIE wszyscy uczestnicy — to fundamentalna różnica względem starego
     reżimu prawnego sprzed 2021 r., znacząco redukująca obciążenie
     administracyjne dla przegranych oferentów)
   ⭐ Ta sama zasada stosuje się ODPOWIEDNIO do podmiotu UDOSTĘPNIAJĄCEGO
     zasoby (art. 119) — jego środki dowodowe też żąda się dopiero od
     NAJWYŻEJ ocenionego wykonawcy
 
-⭐⭐ ART. 127 §2 — ZAMAWIAJĄCY NIE ŻĄDA środków dowodowych, które
-  JUŻ POSIADA (⭐ np. z wcześniejszego postępowania z TYM SAMYM
-  wykonawcą, o ile są aktualne i zamawiający wskaże je z urzędu)
+⭐⭐⭐ ART. 128 ust. 1 — BRAKI: gdy oświadczenia z art. 125 ust. 1, podmiotowych środków dowodowych lub innych
+  dokumentów nie złożono, są niekompletne lub błędne, zamawiający WZYWA do złożenia, poprawienia lub
+  uzupełnienia, chyba że wniosek/oferta i tak podlega odrzuceniu albo zachodzą przesłanki unieważnienia;
+  uzupełnienie nie może służyć potwierdzeniu kryteriów selekcji (ust. 3)
+
+⭐⭐ ART. 127 ust. 2 — wykonawca NIE MUSI składać środków dowodowych,
+  które zamawiający JUŻ POSIADA (⭐ np. z wcześniejszego postępowania),
+  ale TYLKO jeżeli SAM WYKONAWCA je WSKAŻE i POTWIERDZI ich prawidłowość
+  i aktualność — zamawiający nie szuka ich z urzędu
 ```
 
 ---
@@ -122,7 +139,10 @@ mechanizm dwuetapowy, praktycznie kluczowy
   NA PODSTAWIE kryteriów oceny ofert OKREŚLONYCH w dokumentach
   zamówienia (⭐ definicja "najkorzystniejszej oferty" — ta, która
   PRZEDSTAWIA najkorzystniejszy STOSUNEK jakości do ceny/kosztu, LUB
-  najniższą cenę/koszt — w zależności od przyjętych kryteriów)
+  najniższą cenę/koszt — w zależności od przyjętych kryteriów).
+  ⚠️ Zamawiający z art. 4 pkt 1 i 2 oraz ich związki nie mogą dać cenie
+  wagi ponad 60 % ani uczynić jej jedynym kryterium, chyba że określą w
+  opisie przedmiotu wymagania jakościowe co do głównych elementów (art. 246)
 
 ⭐⭐⭐ ART. 240 §2 — WYMOGI OPISU kryteriów (⭐⭐⭐ NAJCZĘŚCIEJ
   naruszany przepis w praktyce, kluczowy PRZY ANALIZIE SWZ pod kątem
@@ -163,7 +183,7 @@ mechanizm dwuetapowy, praktycznie kluczowy
 ```
 ⭐⭐⭐ ART. 255 — PRZESŁANKI OBLIGATORYJNE (⭐⭐⭐ katalog ZAMKNIĘTY —
   ⭐ "zamawiający UNIEWAŻNIA" = PRZYMUS ustawowy, brak uznaniowości):
-  1) NIE ZŁOŻONO żadnego wniosku o dopuszczenie do udziału ANI żadnej
+  1) NIE ZŁOŻONO żadnego wniosku o dopuszczenie do udziału ALBO żadnej
      oferty
   2) WSZYSTKIE złożone wnioski/oferty PODLEGAŁY ODRZUCENIU
   3) ⭐⭐⭐ CENA/KOSZT najkorzystniejszej oferty (LUB oferty z
@@ -185,9 +205,11 @@ mechanizm dwuetapowy, praktycznie kluczowy
 
 ⭐⭐ ART. 256 — PRZESŁANKA FAKULTATYWNA, OGRANICZONA CZASEM: zamawiający MOŻE unieważnić
   postępowanie TYLKO PRZED UPŁYWEM terminu składania wniosków albo ofert, jeżeli wystąpiły
-  okoliczności powodujące, że dalsze prowadzenie jest NIEUZASADNIONE. Po tym terminie zostaje
-  wyłącznie katalog z art. 255. Nieprzyznanie środków publicznych to ODRĘBNA przesłanka
-  fakultatywna — art. 257, dostępna TYLKO gdy przewidziano ją w ogłoszeniu lub zaproszeniu
+  okoliczności powodujące, że dalsze prowadzenie jest NIEUZASADNIONE. Po tym terminie zostają
+  katalog z art. 255 oraz dwie ODRĘBNE przesłanki fakultatywne: nieprzyznanie środków
+  publicznych (art. 257, a poniżej progów unijnych art. 310), TYLKO gdy przewidziano to w
+  ogłoszeniu lub zaproszeniu, oraz zbyt mała liczba niepodlegających odrzuceniu wniosków lub
+  ofert w porównaniu z minimalną liczbą zapraszanych wykonawców (art. 258)
 
 ⭐⭐ WADA POSTĘPOWANIA jako przesłanka unieważnienia — przykład z
   praktyki ORZECZNICZEJ (⭐ ilustracja stosowania art. 240/241 wyżej):
@@ -200,7 +222,9 @@ mechanizm dwuetapowy, praktycznie kluczowy
 ⭐ OBOWIĄZEK INFORMACYJNY: zamawiający MA OBOWIĄZEK poinformować
   wykonawców o UNIEWAŻNIENIU WRAZ z uzasadnieniem FAKTYCZNYM i
   PRAWNYM (⭐ brak/niewystarczające uzasadnienie = samodzielna podstawa
-  odwołania do KIO, niezależnie od zasadności SAMEGO unieważnienia)
+  odwołania do KIO, niezależnie od zasadności SAMEGO unieważnienia) — art. 260
+⭐ ART. 261 — unieważnienie z przyczyn leżących po stronie zamawiającego: wykonawcy, których oferty nie
+  podlegały odrzuceniu, mają roszczenie o zwrot uzasadnionych kosztów udziału, w tym przygotowania oferty
 ```
 
 ---
@@ -211,7 +235,7 @@ mechanizm dwuetapowy, praktycznie kluczowy
 |---|---|
 | Tryby udzielania, wykluczenie wykonawcy z self-cleaningiem (art. 108-110), rażąco niska cena, środki ochrony prawnej (KIO) | `mod-PZP-zamowienia-publiczne-KIO.md` — NIE duplikować |
 | Wyłączenia stosowania ustawy, szacowanie wartości (Dział I) | `mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md` |
-| Otwarcie i BADANIE ofert (procedura krok po kroku, nie tylko kryteria) | ⚠️ POZA zakresem tej naprawy — pozostaje otwarte, punkt startowy |
+| Otwarcie i BADANIE ofert (procedura krok po kroku, nie tylko kryteria) | `mod-PZP-otwarcie-badanie-ofert-przebieg-KIO.md` |
 | Umowa i jej wykonanie | `mod-PZP-wykonanie-umowy-compliance.md` |
 
 ## ŁĄCZ Z
@@ -225,7 +249,7 @@ mechanizm dwuetapowy, praktycznie kluczowy
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
 - Procedura OTWARCIA i BADANIA ofert krok po kroku (poza samymi
-  kryteriami oceny) — nadal bez systematycznej treści.
+  kryteriami oceny) — `mod-PZP-otwarcie-badanie-ofert-przebieg-KIO.md`.
 - [zamknięte 2026-12-23] art. 243, 255 i 256 odczytane w ELI.
 - Dział IV — szczególne instrumenty (umowa ramowa, DSZ, konkurs,
-  partnerstwo innowacyjne) — nadal poza zakresem, tylko nazwy.
+  partnerstwo innowacyjne) — `mod-PZP-dzial-IV-szczegolne-instrumenty.md`.

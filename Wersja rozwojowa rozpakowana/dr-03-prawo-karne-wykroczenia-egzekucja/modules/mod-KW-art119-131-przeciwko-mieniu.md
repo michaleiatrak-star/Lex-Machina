@@ -29,7 +29,7 @@ przepisem z tego modułu.
 |---|---|---|
 | 119 | Kradzież/przywłaszczenie cudzej rzeczy ruchomej | ≤800 zł |
 | 120 | Wyrąb drzewa w lesie w celu przywłaszczenia / kradzież drzewa wyrąbanego lub powalonego | ✅ **≤800 zł — ZRÓWNANY z progiem ogólnym** (starsze źródła podają 75 zł/"1/4 minimalnego wynagrodzenia" — to brzmienie SPRZED nowelizacji, obecnie ISAP/lexlege potwierdzają jednolity próg 800 zł, Dz.U. 2026 poz. 1372 t.j.). Obligatoryjna nawiązka w wysokości PODWÓJNEJ wartości drzewa (§3) |
-| 121 | Jazda bez biletu / bez opłaty za przejazd — KWALIFIKOWANA postać: trzecie w ciągu roku wyłudzenie przejazdu mimo dwukrotnie nałożonej kary pieniężnej z taryfy, bez zamiaru zapłaty | — |
+| 121 | Szalbierstwo: §1 — trzecie w ciągu roku wyłudzenie przejazdu mimo nieuiszczenia dwukrotnie nałożonej kary z taryfy, bez zamiaru zapłaty; §2 — wyłudzenie posiłku/napoju w lokalu, przejazdu u przewoźnika bez kar w taryfie, wstępu na imprezę, działania automatu lub innego świadczenia, o którym wiadomo, że jest płatne | — |
 | 122 | Paserstwo (umyślne §1, nieumyślne §2 — łagodniejsze) | ≤800 zł (odpowiednio do progu z art. 119/120) |
 | 123 | ✅ Bezprawne zabieranie z nienależącego do sprawcy ogrodu owoców/warzyw/kwiatów W NIEZNACZNEJ ILOŚCI — grzywna do 250 zł albo nagana. Ściganie NA ŻĄDANIE pokrzywdzonego (§2) (KOREKTA 2026-12-16: było „NA WNIOSEK”; KW posługuje się „żądaniem” — t.j. 2026/1372) |
 | 124 | Umyślne niszczenie/uszkadzanie cudzej rzeczy | ≤800 zł |
@@ -37,7 +37,7 @@ przepisem z tego modułu.
 | 126 | ✅ Ochrona rzeczy o WARTOŚCI NIEMAJĄTKOWEJ (sentymentalnej/osobistej/emocjonalnej — np. pamiątki rodzinne, fotografie, listy) — wartość RYNKOWA nie ma znaczenia. Grzywna albo nagana. Ściganie NA ŻĄDANIE pokrzywdzonego (§2) (KOREKTA 2026-12-16: było „NA WNIOSEK”; KW posługuje się „żądaniem” — t.j. 2026/1372) |
 | 127 | ✅ Samowolne użycie cudzej rzeczy ruchomej BEZ ZGODY uprawnionego (bez zamiaru przywłaszczenia — różni się tym od kradzieży) — grzywna albo nagana. Ściganie NA ŻĄDANIE pokrzywdzonego |
 | 128 | Urządzanie gry hazardowej w celu osiągnięcia korzyści majątkowej albo użyczanie do niej środków/pomieszczenia — areszt, ograniczenie wolności albo grzywna; przepadek pieniędzy i przedmiotów (KOREKTA 2026-12-16: było „bez wymaganego zezwolenia/rejestracji” — brak takiego znamienia; t.j. 2026/1372) | — |
-| 129 | Wyrabianie/posiadanie wytrychów bez uzasadnionej potrzeby | — |
+| 129 | Wyrabianie, posiadanie, nabywanie wytrychów przez osobę niewykonującą zawodu, w którym są potrzebne; ich dostarczanie takiej osobie; klucze do cudzych pomieszczeń bez zezwolenia; narzędzia do kradzieży (§2) | — |
 | 131 | Rozciągnięcie odpowiedzialności za art. 119/122/124 na czyny popełnione ZA GRANICĄ | — |
 
 ✅ = zweryfikowane online 2026-07-17 (druga weryfikacja, na wyraźne
@@ -62,8 +62,9 @@ ukradzionego/przywłaszczonego mienia, jeżeli szkoda nie została naprawiona
 
 ### ⚠️ WYŁĄCZENIA ART. 119 — KIEDY NAWET NISKA WARTOŚĆ TO PRZESTĘPSTWO (kluczowe, często pomijane)
 
-Art. 119 (i analogicznie 122, 124) **NIE STOSUJE SIĘ WCALE** — niezależnie
-od wartości mienia poniżej 800 zł — w trzech sytuacjach:
+Art. 119 **NIE STOSUJE SIĘ WCALE** — niezależnie od wartości mienia
+poniżej 800 zł — w trzech sytuacjach (art. 130 KW). Dla art. 122 i 124
+działa TYLKO sytuacja 1, a dla art. 120 — TYLKO sytuacja 3:
 
 ```
 1. PRZEDMIOT CZYNU: broń, amunicja, materiały lub przyrządy wybuchowe
@@ -100,7 +101,7 @@ rozstrzyga wykroczenie/przestępstwo.
 
 §2 — Paserstwo NIEUMYŚLNE (łagodniejsze): sprawca POWINIEN I MÓGŁ
      przypuszczać (na podstawie towarzyszących okoliczności), że mienie
-     pochodzi z kradzieży/przywłaszczenia → WYŁĄCZNIE grzywna (bez
+     pochodzi z kradzieży/przywłaszczenia → grzywna albo nagana (bez
      aresztu/ograniczenia wolności) — kara łagodniejsza niż §1
 ```
 
@@ -114,7 +115,9 @@ wybuchowe) stosują się analogicznie do paserstwa.
 ## 4. ART. 124 — ZNISZCZENIE/USZKODZENIE MIENIA
 
 Umyślne niszczenie lub uszkadzanie cudzej rzeczy, jeżeli szkoda ≤800 zł
-→ areszt, ograniczenie wolności albo grzywna. Powyżej progu → art. 288 KK
+→ areszt, ograniczenie wolności albo grzywna. **Ściganie NA ŻĄDANIE
+pokrzywdzonego (§3) — każdego, nie tylko osoby najbliższej.** Powyżej
+progu → art. 288 KK
 (patrz BLOK L kwalifikatora karnomaterialnego, już istniejący w systemie).
 
 **Uwaga o spójności z BLOK L:** ten sam próg 800 zł już figuruje w BLOK L
@@ -131,9 +134,13 @@ starsze materiały podają 75 zł, to nieaktualne. Obligatoryjna nawiązka
 w wysokości PODWÓJNEJ wartości drzewa, dodatkowo obowiązek zapłaty
 równowartości jeśli drzewo nie zostało odebrane.
 
-**Art. 121 (jazda bez biletu):** typ podstawowy — brak opłaty za przejazd.
-Typ kwalifikowany: TRZECIE w ciągu roku wyłudzenie przejazdu bez zamiaru
-zapłaty, mimo dwukrotnie wcześniej nałożonej kary pieniężnej z taryfy.
+**Art. 121 (szalbierstwo):** §1 — dopiero TRZECIE w ciągu roku wyłudzenie
+przejazdu bez zamiaru zapłaty, mimo nieuiszczenia dwukrotnie nałożonej kary
+pieniężnej z taryfy; pojedyncza jazda bez biletu §1 nie
+wypełnia. §2 — wyłudzenie bez zamiaru zapłaty posiłku/napoju
+w lokalu, przejazdu u przewoźnika bez kar w taryfie, wstępu na imprezę,
+działania automatu lub podobnego płatnego świadczenia (karalne od pierwszego
+razu; możliwy obowiązek zapłaty równowartości — §3).
 
 **Art. 123 (zabieranie owoców/warzyw/kwiatów):** ✅ z OGRODU (nie z lasu/
 pola, jak wcześniej niepewnie sugerowano), w NIEZNACZNEJ ILOŚCI —
@@ -144,8 +151,9 @@ typowa "sąsiedzka" sprawa wykroczeniowa o niskiej wadze.
 Policji lub innego organu państwowego o znalezieniu cudzej rzeczy (albo
 przybłąkaniu się zwierzęcia) ani inne poszukiwanie posiadacza — grzywna
 do 500 zł albo nagana; przywłaszczenie rzeczy znalezionej to art. 119
-(KOREKTA 2026-12-16; t.j. 2026/1372) — powiązanie z Kodeksem cywilnym (art. 183-189 KC, obowiązki
-znalazcy).
+(KOREKTA 2026-12-16; t.j. 2026/1372) — powiązanie z Kodeksem cywilnym (art. 187 i 189 KC) i ustawą
+o rzeczach znalezionych (Dz.U. 2023 poz. 501; zawiadomienie starosty —
+art. 5); art. 183–186 i 188 KC uchylono.
 
 **Art. 126 (wartości niemajątkowe):** ✅ chroni rzeczy o wartości
 SENTYMENTALNEJ/OSOBISTEJ/EMOCJONALNEJ (pamiątki rodzinne, fotografie,
@@ -156,7 +164,9 @@ co odzwierciedla osobisty charakter chronionego dobra.
 **Art. 127 (samowolne użycie cudzej rzeczy):** ✅ różni się od kradzieży
 brakiem zamiaru przywłaszczenia (animus rem sibi habendi) — sprawca
 używa rzeczy bez zgody, ale zamierza ją zwrócić — typowy przykład:
-"pożyczenie" cudzego roweru/samochodu bez pytania, z zamiarem oddania.
+"pożyczenie" cudzego roweru bez pytania, z zamiarem oddania. ⛔ Zabór
+cudzego POJAZDU MECHANICZNEGO (np. samochodu) w celu krótkotrwałego użycia
+to PRZESTĘPSTWO — art. 289 §1 KK (3 m-ce – 5 lat), niezależnie od wartości.
 Grzywna albo nagana. Ściganie NA ŻĄDANIE pokrzywdzonego.
 
 **Art. 128 (gry hazardowe):** urządzanie gry hazardowej w celu osiągnięcia
@@ -165,15 +175,16 @@ korzyści majątkowej albo użyczanie do niej środków lub pomieszczenia
 2026/1372) — powiązanie z ustawą o grach hazardowych (DR-06
 lub odrębny akt — zweryfikuj przy konkretnej sprawie).
 
-**Art. 129 (wytrychy):** wyrabianie, przystosowywanie, nabywanie,
-przechowywanie lub zbywanie wytrychów, jeżeli sprawca nie ma uzasadnionej
-potrzeby ich posiadania — częsty zbieg z przygotowaniem do włamania
-(choć samo posiadanie wytrychów bez uzasadnionej potrzeby to already
-wykroczenie samodzielne, niezależnie od udowodnienia zamiaru kradzieży).
+**Art. 129 (wytrychy, klucze, narzędzia):** §1 — wyrabianie, posiadanie lub
+nabywanie wytrychów przez osobę, która nie trudni się zawodem, w którym są
+one potrzebne; dostarczanie ich takiej osobie; wyrabianie, posiadanie lub
+nabywanie kluczy do cudzych pomieszczeń bez zezwolenia; §2 — narzędzia
+przeznaczone do kradzieży. Wykroczenie samodzielne, bez dowodzenia zamiaru
+kradzieży; przepadek także rzeczy cudzych (§3).
 
 **Art. 131 (zastosowanie za granicą):** wyjątek od zasady terytorialności
 — art. 119 (kradzież), 122 (paserstwo) i 124 (zniszczenie mienia) STOSUJE
-SIĘ RÓWNIEŻ do wykroczeń popełnionych przez obywateli polskich za granicą
+SIĘ RÓWNIEŻ do wykroczeń popełnionych za granicą (bez wymogu obywatelstwa)
 — istotne np. przy drobnych kradzieżach popełnionych w trakcie wyjazdów
 zagranicznych, jeśli sprawa trafia przed polski sąd.
 
@@ -186,22 +197,27 @@ KROK 1 — Czy przedmiotem czynu jest broń/amunicja/materiały wybuchowe?
   TAK → zawsze przestępstwo (KK), STOP.
   NIE → KROK 2.
 
-KROK 2 — Czy sposób działania to: włamanie, szczególna zuchwałość,
-         PRZEMOC/GROŹBA dla zaboru lub utrzymania się w posiadaniu?
+KROK 2 — (tylko kradzież/przywłaszczenie, art. 119; dla art. 120 tylko
+         przemoc/groźba) Czy sposób działania to: włamanie, szczególna
+         zuchwałość, PRZEMOC/GROŹBA dla zaboru lub utrzymania się w posiadaniu?
   TAK → zawsze przestępstwo (art. 278/279/280/281 KK), STOP.
   NIE → KROK 3.
 
 KROK 3 — Jaka jest wartość mienia (kradzież/przywłaszczenie/zniszczenie)
          lub próg paserstwa?
-  ≤800 zł → wykroczenie z odpowiedniego artykułu Rozdz. XIV KW
+  ≤800 zł → wykroczenie z odpowiedniego artykułu Rozdz. XIV KW; ALE dwa lub więcej
+            umyślnych wykroczeń przeciwko mieniu w krótkich odstępach czasu z wykorzystaniem tej
+            samej albo takiej samej sposobności lub w podobny sposób, o łącznej wartości >800 zł → jeden
+            czyn zabroniony jako przestępstwo (art. 12 § 2 KK)
   >800 zł → przestępstwo z odpowiedniego artykułu Rozdz. XXXV KK
             (patrz BLOK A/L kwalifikatora karnomaterialnego)
 
 KROK 4 — Czy pokrzywdzonym jest OSOBA NAJBLIŻSZA sprawcy (art. 119 §3)?
   TAK → ściganie na ŻĄDANIE pokrzywdzonego, nie z urzędu.
-  NIE → ściganie z urzędu (tryb domyślny dla wykroczeń przeciwko mieniu).
+  NIE → ściganie z urzędu, ALE art. 123, 124, 126 i 127 — zawsze na
+        ŻĄDANIE pokrzywdzonego.
 
-KROK 5 — Czy czyn popełniono ZA GRANICĄ przez obywatela polskiego?
+KROK 5 — Czy czyn popełniono ZA GRANICĄ?
   TAK (i dotyczy art. 119/122/124) → mimo ogólnej zasady terytorialności,
        polskie przepisy MAJĄ zastosowanie (art. 131).
   NIE → zasady ogólne terytorialności.

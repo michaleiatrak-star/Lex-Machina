@@ -37,7 +37,8 @@ FUNDAMENTALNY dział Kodeksu (Dział II Tytułu I)
     zaświadczenia O braku okoliczności WYŁĄCZAJĄCYCH zawarcie
     małżeństwa
   → §2: małżonkowie MOGĄ nosić WSPÓLNE nazwisko BĘDĄCE
-    dotychczasowym nazwiskiem JEDNEGO z nich
+    dotychczasowym nazwiskiem JEDNEGO z nich; każdy może też połączyć swoje nazwisko
+    z nazwiskiem drugiego (najwyżej DWA człony)
   → ⭐ §3 — WAŻNY, DOMYŚLNY skutek: W RAZIE niezłożenia OŚWIADCZENIA
     w sprawie NAZWISKA — KAŻDY z małżonków ZACHOWUJE swoje
     DOTYCHCZASOWE nazwisko (BRAK działania = ZACHOWANIE
@@ -50,7 +51,7 @@ FUNDAMENTALNY dział Kodeksu (Dział II Tytułu I)
 
 ⭐⭐ ART. 27-29 — OBOWIĄZEK PRZYCZYNIANIA SIĘ do potrzeb RODZINY (⭐
   POWIĄZANIE Z już ISTNIEJĄCĄ sekcją "ALIMENTY MIĘDZY MAŁŻONKAMI —
-  ART. 27 VS ART. 60 KRO" NIŻEJ w TYM module):
+  ART. 27 VS ART. 60 KRO" w czesc-04-alimenty.md):
   → ART. 27: OBOJE małżonkowie OBOWIĄZANI są, KAŻDY WEDŁUG swych
     SIŁ oraz MOŻLIWOŚCI zarobkowych/majątkowych, PRZYCZYNIAĆ się
     DO zaspokajania POTRZEB rodziny — ⭐ ZADOŚĆUCZYNIENIE temu
@@ -68,14 +69,15 @@ FUNDAMENTALNY dział Kodeksu (Dział II Tytułu I)
     małżonków (POZOSTAJĄCYCH we wspólnym POŻYCIU) — DRUGI małżonek
     MOŻE za NIEGO działać W sprawach zwykłego ZARZĄDU — W
     SZCZEGÓLNOŚCI może BEZ pełnomocnictwa (np. ODEBRAĆ przypadające
-    mu ŚWIADCZENIA, zarządzać JEGO majątkiem)
+    mu ŚWIADCZENIA, zarządzać JEGO majątkiem), chyba że SPRZECIWIA się temu małżonek, którego
+    przeszkoda dotyczy; sprzeciw jest skuteczny wobec osób trzecich, gdy był im wiadomy
 
 ⭐⭐⭐ ⚡ BARDZO ŚWIEŻY, KONTROWERSYJNY WYROK ETPC — WYMIAR PRAW
   CZŁOWIEKA obowiązku MAŁŻEŃSKIEGO: wyrok ETPC z 23.01.2025 R.,
   skarga 13805/21, SPRAWA H.W. przeciwko FRANCJI — TRYBUNAŁ uznał,
   że ORZECZENIE rozwodu Z WYŁĄCZNEJ winy ŻONY, ponieważ NIE
   CHCIAŁA spełniać "powinności MAŁŻEŃSKIEJ" (współżycia
-  intymnego) — NARUSZA jej PRAWO do poszanowania ŻYCIA rodzinnego
+  intymnego) — NARUSZA jej PRAWO do poszanowania ŻYCIA prywatnego
   (art. 8 EKPC) — ⭐ TO POKAZUJE aktualne, MIĘDZYNARODOWE
   napięcie MIĘDZY tradycyjnym pojęciem "wzajemnej POMOCY"/
   "wspólnego pożycia" Z art. 23 KRO A WSPÓŁCZESNYM standardem PRAW
@@ -83,7 +85,7 @@ FUNDAMENTALNY dział Kodeksu (Dział II Tytułu I)
   polskiego, ALE MA znaczenie INTERPRETACYJNE dla POLSKICH sądów
   (ETPC — wykładnia EKPC, KTÓRĄ Polska RATYFIKOWAŁA) — SZCZEGÓLNIE
   przy OCENIE "winy" w ROZWODZIE Z powodu ODMOWY współżycia (patrz
-  sekcja "ORZEKANIE O WINIE" NIŻEJ)
+  sekcja "Orzekanie o winie" w czesc-02-rozwod-separacja-eksmisja.md)
 
 ⛔ USUNIĘTO 2026-08-13c (był: "wyrok SN z 11.12.2018, cytowany pod
   roboczym tytułem..."): próba weryfikacji (web_search, kilka zapytań
@@ -131,7 +133,10 @@ USTROJE UMOWNE (art. 47-51¹ KRO) — wymagają UMOWY MAJĄTKOWEJ MAŁŻEŃSKIEJ
   ("intercyza") w formie AKTU NOTARIALNEGO (rygor nieważności), może
   poprzedzać ślub LUB być zawarta w trakcie małżeństwa:
   □ ROZSZERZONA WSPÓLNOŚĆ — włączenie do wspólności składników, które
-    normalnie byłyby majątkiem osobistym
+    normalnie byłyby majątkiem osobistym, ALE NIE wszystkich: umową nie można objąć m.in. przedmiotów,
+    które przypadną z dziedziczenia, zapisu lub darowizny, praw niezbywalnych, wierzytelności
+    o odszkodowanie za uszkodzenie ciała i zadośćuczynienie oraz niewymagalnego wynagrodzenia
+    za pracę (art. 49 § 1 KRO)
   □ OGRANICZONA WSPÓLNOŚĆ — wyłączenie niektórych składników ze
     wspólności (bez pełnej rozdzielności)
   □ ROZDZIELNOŚĆ MAJĄTKOWA (pełna) — KAŻDY z małżonków zachowuje
@@ -151,7 +156,7 @@ USTROJE UMOWNE (art. 47-51¹ KRO) — wymagają UMOWY MAJĄTKOWEJ MAŁŻEŃSKIEJ
 PRZYMUSOWA ROZDZIELNOŚĆ MAJĄTKOWA (z mocy prawa LUB orzeczenia sądu,
   BEZ potrzeby umowy):
   □ Z MOCY PRAWA (art. 53 § 1 KRO) — UBEZWŁASNOWOLNIENIE lub OGŁOSZENIE UPADŁOŚCI jednego z
-    małżonków
+    małżonków; także orzeczenie SEPARACJI (art. 54 § 1 KRO)
   □ Z ORZECZENIA SĄDU (art. 52 KRO) — z WAŻNYCH POWODÓW na żądanie małżonka albo na żądanie
     WIERZYCIELA małżonka, który uprawdopodobni, że zaspokojenie wierzytelności z tytułu
     wykonawczego wymaga podziału majątku wspólnego (§ 1a). Powstaje z dniem oznaczonym w
@@ -208,8 +213,13 @@ NARZĘDZIA OCHRONY mimo braku regulacji:
   □ Współwłasność w częściach ułamkowych (świadomie udokumentowana)
   □ Testament na rzecz partnera (w tym zapis windykacyjny)
   □ Umowa o wspólnym zamieszkiwaniu
-  □ Pełnomocnictwa (w tym medyczne — partner BEZ formalnego związku
-    NIE MA automatycznego prawa do informacji/decyzji medycznych)
+  □ Pełnomocnictwa i upoważnienia medyczne — partner we wspólnym pożyciu
+    jest „osobą bliską” (art. 3 ust. 1 pkt 2 ustawy o prawach pacjenta):
+    może być przy świadczeniach (art. 21), a lekarz informuje go, gdy
+    pacjent jest nieprzytomny lub niezdolny zrozumieć informację (art. 31
+    ust. 6 ustawy o zawodach lekarza i lekarza dentysty); NIE decyduje za
+    pacjenta, a w innych sytuacjach informacja i dokumentacja wymagają
+    zgody lub upoważnienia pacjenta
   □ Ubezpieczenie na życie ze wskazaniem partnera jako uposażonego
 
 Checklist: przy KAŻDEJ konsultacji z parą w konkubinacie zapytaj wprost

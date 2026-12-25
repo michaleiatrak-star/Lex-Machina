@@ -31,7 +31,7 @@
   - **Rejestr zakładów — zmiana danych (od 5.11.2025, Dz.U. 2025 poz. 1424):** zmiana danych podmiotu wpisanego
     do rejestru zakładów → wniosek o zmianę, pisemnie, na urzędowym wzorze, **w 30 dni od zmiany**; zmiana podmiotu
     prowadzącego zakład → wniosek nowego podmiotu w 30 dni od przejęcia zakładu (art. 64 ust. 1a–1b).
-  - ⏳ **Od 1.01.2028** (Dz.U. 2026 poz. 1123): kara pieniężna za stosowanie w żywieniu zbiorowym dzieci w żłobku
+  - ⏳ **Od 1.09.2027** (Dz.U. 2026 poz. 1123): kara pieniężna za stosowanie w żywieniu zbiorowym dzieci w żłobku
     lub klubie dziecięcym środków spożywczych niespełniających wymagań ustawy o opiece nad dziećmi do lat 3 (art. 103 ust. 1 pkt 11).
 - Rozporządzenie (WE) nr 178/2002 — ogólne prawo żywnościowe (obowiązuje bezpośrednio)
   ✅ [VER: eur-lex.europa.eu, 2026-05-31]
@@ -41,7 +41,11 @@
 **Weryfikacja:** ELI (RZĄD 1) i eur-lex.europa.eu przed każdym cytowaniem.
 
 ## Zakres
-Wymagania dla producentów i sprzedawców żywności: rejestracja zakładów (w GIS/WIJHARS),
+Wymagania dla producentów i sprzedawców żywności: rejestracja albo zatwierdzenie zakładu przez państwowego
+powiatowego lub granicznego inspektora sanitarnego (art. 61–62) — wniosek co najmniej 14 dni przed rozpoczęciem
+działalności, start dopiero po zatwierdzeniu lub wpisie (art. 63 ust. 1, art. 64 ust. 1; brak wniosku: kara
+1000–5000 zł, art. 103; sprzedaż żywności na odległość, w tym przez internet, bez wniosku o wpis —
+przestępstwo, do roku pozbawienia wolności, art. 98),
 system HACCP, znakowanie, śledzenie (traceability). Nadzór: Inspekcja Sanitarna (GIS/PPIS)
 i Inspekcja Weterynaryjna (GIW) w zależności od rodzaju produktu.
 
@@ -76,12 +80,12 @@ mylenie ich jest częstym błędem praktycznym:
 „NAJLEPIEJ SPOŻYĆ PRZED" — DATA MINIMALNEJ TRWAŁOŚCI:
   → Dotyczy żywności o dłuższej trwałości (produkty suche, konserwy,
     mrożonki, produkty o niskiej wilgotności)
-  → Po upływie terminu: SPRZEDAŻ JEST DOZWOLONA, o ile produkt NIE
-    WYKAZUJE oznak zepsucia — zmienia się jedynie JAKOŚĆ (smak,
-    konsystencja, zapach), NIE bezpieczeństwo
-  → ⚠️ Sprzedawca MOŻE nadal oferować taki produkt, ale w praktyce
-    handlowej często wycofuje się go z półek ze względów wizerunkowych
-    /jakościowych, NIE z obowiązku prawnego
+  → Po upływie daty: SPRZEDAŻ RÓWNIEŻ ZABRONIONA w Polsce — art. 52
+    u.b.ż.: żywność może być w obrocie tylko DO daty minimalnej
+    trwałości lub terminu przydatności. Rozp. 1169/2011 uznaje za
+    niebezpieczną tylko żywność po terminie „należy spożyć do”
+  → ⚠️ Sprzedaż po tej dacie to WYKROCZENIE (art. 100 ust. 1 pkt 1,
+    grzywna, tryb KPW — art. 101), niezależnie od stanu produktu
 
 WYJĄTKI OD OBOWIĄZKU OZNACZANIA DATĄ (art. 24 ust. 1 + zał. X Rozp.
   1169/2011): świeże owoce/warzywa nieprzetworzone, wina/likiery/
@@ -116,12 +120,12 @@ UPRAWNIENIA INSPEKTORA:
   □ Żądanie dokumentacji HACCP/GHP/GMP, rejestrów, ksiąg
   □ Przesłuchiwanie pracowników — MOŻE odbywać się BEZ OBECNOŚCI
     pracodawcy, jeśli inspektor uzna to za konieczne
-  □ ⚠️ POTWIERDZONE ORZECZNICTWEM (NSA, 12.06.2025, II GSK 26/22; potwierdzone wtórnie: mgr.farm, 2026-12-23; CBOSA niedostępna): żądanie
-    znacznej ilości próbki (np. 2 litry płynu, po 1000 ml na produkt)
-    NIE JEST "konfiskatą towaru" tylko uzasadnionym poborem próbek —
-    argument przedsiębiorcy o "konfiskacie" ODRZUCONY przez sąd,
-    powołując się na METODOLOGIĘ badań laboratoryjnych wymagającą
-    takiej ilości
+  □ ⚠️ POTWIERDZONE ORZECZNICTWEM (NSA, 12.06.2025, II GSK 26/22; pełny tekst: anylawyer.com, 2026-12-24; CBOSA niedostępna):
+    zamknięte fabrycznie opakowanie 1000 ml JEST próbką z art. 76 ust. 1
+    pkt 4 u.b.ż. i organ NIE płaci za nie; odmowa wydania dwóch takich
+    próbek bez zapłaty = utrudnianie kontroli, kara 10 000 zł (art. 103
+    ust. 1 pkt 7). Próbka ma zapewniać ilość materiału niezbędną do
+    badania i metodologiczną poprawność pobrania
 
 DECYZJA KOŃCOWA — jeśli pobrano próbki do badań, ostateczny wynik
   kontroli/decyzja MOŻE być wydana DOPIERO po otrzymaniu wyników analiz
@@ -130,19 +134,28 @@ DECYZJA KOŃCOWA — jeśli pobrano próbki do badań, ostateczny wynik
 DRABINA SANKCJI (od najlżejszej do najcięższej):
   1) Pouczenie / zalecenia pokontrolne z terminem usunięcia uchybień
   2) Mandat karny NA MIEJSCU — do 500 zł
-  3) Administracyjna kara pieniężna — w drodze decyzji
-  4) Wniosek o ukaranie do SĄDU (tryb wykroczeniowy)
+  3) Administracyjna kara pieniężna (art. 103) — w drodze decyzji
+     państwowego wojewódzkiego (nie powiatowego) inspektora
+     sanitarnego (art. 104 ust. 1)
+  4) Wniosek o ukaranie do SĄDU (tryb wykroczeniowy, art. 100–101)
   5) NAKAZ ZAMKNIĘCIA zakładu — przy poważnym zagrożeniu dla zdrowia
      publicznego
   6) Zawiadomienie o podejrzeniu PRZESTĘPSTWA — przy najpoważniejszych
      naruszeniach (np. świadome wprowadzanie do obrotu żywności
      szkodliwej dla zdrowia)
 
-UTRUDNIANIE/UDAREMNIANIE kontroli PIS — ODRĘBNE PRZESTĘPSTWO: kara
-  ARESZTU do 30 DNI, kara ograniczenia wolności, ALBO grzywna
+UTRUDNIANIE/UDAREMNIANIE kontroli PIS — WYKROCZENIE (nie
+  przestępstwo; art. 38 ustawy o PIS, tryb KPW): kara ARESZTU do
+  30 DNI, ograniczenia wolności ALBO grzywny. Niezależnie: za
+  utrudnianie urzędowej kontroli żywności — kara pieniężna do
+  30-krotności przeciętnego wynagrodzenia (art. 103 ust. 1 pkt 7)
 
 ŚRODKI OCHRONY PRZEDSIĘBIORCY: prawo do złożenia sprzeciwu wobec
-  czynności kontrolnych naruszających przepisy; prawo składania
+  czynności kontrolnych naruszających przepisy (3 dni robocze, art. 59
+  Prawa przedsiębiorców) — ale NIE z powodu braku zawiadomienia przy
+  kontroli na podstawie prawa UE (art. 48 ust. 11 pkt 1) ani
+  przekroczenia limitów z art. 54–55, których w nadzorze nad
+  bezpieczeństwem żywności się nie stosuje (art. 61 pkt 1 lit. b); prawo składania
   wyjaśnień/zastrzeżeń do protokołu; prawo wglądu do akt kontroli;
   odwołanie od decyzji do organu wyższego stopnia; wszystkie kontrole
   MUSZĄ być odnotowane w książce kontroli przedsiębiorcy
@@ -152,7 +165,7 @@ kontrola-sanepidu.pl, olesinski.com [6 dni przed weryfikacją],
 mgr.farm [orzeczenie NSA], fandk.com.pl, food-compliance.pl).
 ```
 
-## "KSIĄŻECZKA SANEPIDOWSKA" — NIE ISTNIEJE OD 2008 R. (dodano 2026-07-30,
+## "KSIĄŻECZKA SANEPIDOWSKA" — NIE ISTNIEJE OD 2009 R. (dodano 2026-07-30,
 na żądanie użytkownika)
 
 ```
@@ -173,15 +186,17 @@ KOGO DOTYCZY obowiązek posiadania orzeczenia: osoby pracujące w
 PROCEDURA: (1) skierowanie od pracodawcy → (2) badanie kału na
   nosicielstwo Salmonella/Shigella (3 próbki z 3 kolejnych dni,
   bezpłatne pojemniczki ze stacji sanepid) → (3) konsultacja z
-  lekarzem medycyny pracy → (4) wydanie orzeczenia (2 egzemplarze:
+  lekarzem medycyny pracy ALBO lekarzem POZ (art. 7 ust. 1 UZChZ);
+  koszt ponosi pracodawca/zlecający (art. 8 ust. 4 UZChZ), a przy badaniu na własny wniosek (art. 6 ust. 2a) — wnioskujący (ust. 4a) → (4) wydanie orzeczenia (2 egzemplarze:
   o zdolności DO pracy LUB o przeciwwskazaniach)
 
 WAŻNOŚĆ: NIE JEST określona ustawowo — zależy od DECYZJI LEKARZA
   (w praktyce zwykle powtarzane okresowo, brak sztywnego, jednolitego
   terminu w przepisach)
 
-PRZECHOWYWANIE: kopia orzeczenia w aktach osobowych pracownika (art.
-  59 ust. 5 ustawy o bezpieczeństwie żywności i żywienia)
+PRZECHOWYWANIE: orzeczenie w aktach osobowych pracownika (art. 59
+  ust. 4), a jego KOPIA w MIEJSCU WYKONYWANIA PRACY (art. 59 ust. 5
+  ustawy o bezpieczeństwie żywności i żywienia)
 
 Potwierdzone w 8+ zgodnych źródłach 2025-2026 (gov.pl/PSSE Sochaczew
 i Warszawa [Rząd 1], LUX MED, Medicover, prawopracyprzykawie.pl).
@@ -191,8 +206,9 @@ i Warszawa [Rząd 1], LUX MED, Medicover, prawopracyprzykawie.pl).
 (dodano 2026-07-30, na żądanie użytkownika)
 
 ```
-Podstawa: Dyrektywa 2012/12/UE + rozp. MRiRW z 8.02.2013 (Dz.U. 2013
-  poz. 327) — dotyczy WYŁĄCZNIE soków/nektarów OWOCOWYCH i
+Podstawa: Dyrektywa 2001/112/WE + rozp. MRiRW z 30.09.2003 (t.j. Dz.U.
+  2024 poz. 998, zm. Dz.U. 2025 poz. 965 OD 14.06.2026 — m.in. nowe
+  kategorie: soki „o obniżonej zawartości cukrów”, min. 30% mniej) — dotyczy WYŁĄCZNIE soków/nektarów OWOCOWYCH i
   POMIDOROWEGO; BRAK odrębnej prawnej definicji soków/nektarów
   warzywnych (poza pomidorowym) i warzywno-owocowych
 
@@ -200,10 +216,11 @@ SOK OWOCOWY: 100% składu owocowego (bez rozcieńczenia wodą) — może
   zawierać miazgę/komórki owoców wcześniej oddzielone, witaminy; od
   28.10.2013 ZAKAZANE dodawanie JAKICHKOLWIEK cukrów/substancji
   słodzących do wszystkich soków owocowych i pomidorowego (butelkowane
-  NFC i odtwarzane z zagęszczonych)
+  NFC i odtwarzane z zagęszczonych); wyjątek: sok z rokitnika — do 140 g/l
 
 NEKTAR OWOCOWY: sok/przecier owocowy + woda + DOZWOLONY dodatek
-  cukru/miodu (MAX 20% wagi produktu końcowego) — MINIMALNA zawartość
+  cukru/miodu (od 14.06.2026 MAX 20%, 15% albo 10% wagi produktu
+  końcowego — odpowiednio owoce z cz. I, II i III zał. 2) — MINIMALNA zawartość
   soku/przecieru ZALEŻY OD RODZAJU OWOCU:
     • owoce o wysokiej kwasowości (np. czarna porzeczka) — MIN. 25%
     • owoce pośrednie (np. wiśnia) — MIN. 35%
@@ -231,9 +248,10 @@ wymaganego MINIMALNEGO PROCENTU MIĘSA w składzie — regulacja skupia
 się na TYPIE surowca (czy to w ogóle jest mięso wg definicji UE) i
 PRZEJRZYSTOŚCI etykiety, NIE na ilości
 
-CO REGULUJE PRAWO (rozp. MRiRW z 23.12.2014 ws. znakowania, projekt
-  nowelizacji z 2023 r. — status w tej sesji NIEZWERYFIKOWANY, czy
-  ostatecznie weszła w życie):
+PROJEKT Z 2023 R. (nowelizacja rozp. MRiRW z 23.12.2014 ws.
+  znakowania, Dz.U. 2015 poz. 29) — NIE wszedł do rozporządzenia: ani
+  tekst pierwotny, ani zmiany do 2025/1574 nie definiują szynki,
+  wędliny ani kiełbasy; NIE powołuj poniższego jako prawa:
   □ "Szynka" — WYŁĄCZNIE z uda zwierząt kopytnych/drobiu/zajęczaków/
     zwierząt łownych LUB z piersi drobiu
   □ "Wędlina/wędzonka/kiełbasa" — WYŁĄCZNIE z "mięsa" w rozumieniu
@@ -246,8 +264,9 @@ CO REGULUJE PRAWO (rozp. MRiRW z 23.12.2014 ws. znakowania, projekt
 MOM (MIĘSO ODDZIELONE MECHANICZNIE) — KLUCZOWE dla realnej zawartości:
   → MOM/Bader NIE JEST "mięsem" w rozumieniu przepisów — NIE WLICZA
     SIĘ do deklarowanej zawartości procentowej mięsa w nazwie wyrobu
-  → OBOWIĄZEK etykietowy: MOM musi być wskazane na etykiecie (nazwa/
-    skrót) wraz z PROCENTOWĄ zawartością — jeśli MOM jest na
+  → OBOWIĄZEK etykietowy: w wykazie składników pełna nazwa „mięso
+    oddzielone mechanicznie” i gatunek zwierząt (zał. VII cz. B pkt 18 rozp.
+    1169/2011); procent tylko w przypadkach z art. 22 (QUID) — jeśli MOM jest na
     PIERWSZYM miejscu listy składników, oznacza to, że jest go
     NAJWIĘCEJ w produkcie
 
@@ -269,7 +288,8 @@ JEDYNE ilościowe odniesienie w tej materii to Polska Norma (PN) dla
 OCHRONA KONSUMENTA — jedyne twarde wymogi: (1) lista składników W
   KOLEJNOŚCI MALEJĄCEJ wagowo (pierwszy = najwięcej), (2) obowiązek
   wskazania kraju pochodzenia świeżego/schłodzonego/mrożonego mięsa
-  (rozp. wykonawcze UE 1337/2013), (3) przy nazwach złożonych (np.
+  (wieprzowina, baranina, kozina, drób — rozp. wykonawcze UE 1337/2013;
+  wołowina ma odrębne przepisy), (3) przy nazwach złożonych (np.
   "kiełbasa...z serem") — obowiązek podania procentowej zawartości
   KAŻDEGO wyróżnionego składnika (zasada QUID, rozp. UE 1169/2011)
 
@@ -385,9 +405,11 @@ poszczególnych określeń nazewniczych ISTNIEJĄ — ale to NIE JEST prawo
 powszechnie obowiązujące, tylko DOBROWOLNY STANDARD BRANŻOWY ustalony
 przez FEDIAF (Europejska Federacja Przemysłu Karm dla Zwierząt
 Domowych), który producenci PRZYJĘLI jako konwencję. Polskie/unijne
-przepisy o etykietowaniu karm NIE określają precyzyjnie sposobu
-deklarowania składu — zakazują jedynie wprowadzania w błąd (informacji
-nieprawdziwych, sugerowania cech wyjątkowych bez pokrycia).
+przepisy nie ustalają tych progów, ale zakazują wprowadzania w błąd i
+nakazują podać na etykiecie nazwę i ODSETEK WAGOWY składnika
+wyróżnionego słowem, ilustracją lub symbolem (np. „z kurczakiem”)
+oraz wykaz materiałów paszowych malejąco (art. 17 ust. 1 lit. e i
+ust. 2 lit. a rozp. (WE) 767/2009).
 
 SKALA FEDIAF (odnosi się TYLKO do NAZWANEGO składnika, NIE do
   całkowitej zawartości mięsa w produkcie):
@@ -414,7 +436,8 @@ KONTRAST Z DOBRYMI PRAKTYKAMI RYNKOWYMI: część producentów (w tym
   polskich) oferuje karmy z przejrzystą etykietą, gdzie KAŻDY
   składnik mięsny jest nazwany i podany procentowo, z całkowitą
   zawartością mięsa rzędu 95-97% — pokazuje to, że wysoka
-  przejrzystość jest MOŻLIWA, ale NIE JEST prawnie wymagana
+  przejrzystość jest MOŻLIWA; prawnie wymagany jest procent składnika
+  wyróżnionego na etykiecie, nie każdego
 
 Potwierdzone w 4+ zgodnych źródłach 2026 r. (karmito.pl, zoobranza.
 com.pl, Virbac Polska [producent weterynaryjny]).
@@ -441,9 +464,10 @@ DWA POZIOMY WYMOGÓW — PODSTAWOWY (do UŻYCIA NAZWY w ogóle) i
   "WYŻSZEJ JAKOŚCI" (opcjonalny, do dodania deskryptora jakościowego):
 
 CZEKOLADA (gorzka/zwykła):
-  → PODSTAWOWY próg do użycia nazwy "czekolada": min. **32%** suchej
-    masy kakaowej ogółem (rozporządzenie polskie, wdrażające
-    dyrektywę)
+  → PODSTAWOWY próg do użycia nazwy "czekolada": min. **35%** suchej
+    masy kakaowej ogółem, w tym min. 18% tłuszczu kakaowego i min. 14%
+    beztłuszczowej suchej masy kakaowej (zał. I pkt A.3 dyrektywy;
+    32% dotyczy tylko „vermicelli”/„płatków” i kakao w czekoladzie w proszku)
   → Próg "WYŻSZEJ JAKOŚCI" (opcjonalny dodatkowy deskryptor): min.
     **43%** suchej masy kakaowej ogółem, w tym min. **26%** tłuszczu
     kakaowego (wprost z dyrektywy 2000/36/WE, wersja skonsolidowana)
@@ -452,10 +476,10 @@ CZEKOLADA MLECZNA:
   → Próg "WYŻSZEJ JAKOŚCI": min. **30%** suchej masy kakaowej ogółem
     ORAZ min. **18%** suchej masy mlecznej, w tym min. **4,5%**
     tłuszczu mlecznego (dosłowny cytat dyrektywy)
-  → Podstawowy próg do użycia samej nazwy jest NIŻSZY niż próg
-    jakościowy (analogicznie do czekolady zwykłej) — dokładna wartość
-    WYMAGA dodatkowej weryfikacji w pełnym tekście polskiego
-    rozporządzenia przed cytowaniem w piśmie
+  → PODSTAWOWY próg do użycia nazwy: min. **25%** suchej masy
+    kakaowej ogółem (w tym min. 2,5% beztłuszczowej), min. **14%**
+    suchej masy mlecznej, min. 3,5% tłuszczu mlecznego i min. 25%
+    tłuszczu ogółem (zał. I pkt A.4)
 
 CZEKOLADA BIAŁA: NIE zawiera suchej masy kakaowej w ogóle — tylko
   masło kakaowe + cukier + mleko — to ODRĘBNA kategoria prawna, nie
@@ -463,8 +487,8 @@ CZEKOLADA BIAŁA: NIE zawiera suchej masy kakaowej w ogóle — tylko
 
 WSPÓLNE OGRANICZENIE: dozwolone tłuszcze roślinne INNE niż masło
   kakaowe (z zamkniętej listy w zał. II dyrektywy) — MAX 5% wyrobu
-  końcowego; jeśli użyto, WYMAGANA informacja na etykiecie o
-  zawartości tłuszczu kakaowego
+  końcowego; jeśli użyto, WYMAGANE na etykiecie oświadczenie „oprócz
+  tłuszczu kakaowego zawiera tłuszcze roślinne” (art. 2 ust. 2)
 
 CZEKOLADA DO PICIA (kakao słodzone): min. **25%** kakao
 
@@ -479,8 +503,10 @@ trzeci analogiczny reżim — TU regulacja jest NAJBARDZIEJ rygorystyczna
 ze wszystkich omówionych)
 
 ```
-Podstawa: prawo UE od 2004 r. — OBOWIĄZKOWE oznakowanie KAŻDEGO jaja
-  klasy A (przeznaczonego do handlu detalicznego) BEZPOŚREDNIO na
+Podstawa: zał. VII cz. VI rozp. 1308/2013 oraz rozp. (UE) 2023/2465 i
+  2023/2466 — OBOWIĄZKOWE oznakowanie jaj klasy A (wyjątek możliwy dla
+  sprzedaży producenta z maks. 50 kurami na lokalnym targu, z podaniem
+  nazwy i adresu w punkcie sprzedaży) BEZPOŚREDNIO na
   SKORUPCE, nie tylko na opakowaniu zbiorczym — NAJBARDZIEJ
   rygorystyczny z omówionych reżimów (w przeciwieństwie do karm dla
   zwierząt — dobrowolny standard, czy nawet czekolady — regulacja
@@ -538,9 +564,11 @@ CEL: zapewnienie GODZIWEJ ZAPŁATY hodowcom (rozliczenie oparte na
   rzetelnej ocenie jakości, nie tylko masie) + przejrzystość rynku
   UE + jednolite ustalanie cen w notowaniach unijnych
 
-OBOWIĄZEK KLASYFIKACJI: dotyczy rzeźni, które w ostatnim ZAKOŃCZONYM
-  ROKU ubiły >10 400 szt. trzody chlewnej — MNIEJSZE rzeźnie MOGĄ
-  być zwolnione. Koszty klasyfikacji PONOSZĄ HODOWCY.
+OBOWIĄZEK KLASYFIKACJI (art. 15a UJHAR): dotyczy rzeźni ubijających
+  średniorocznie >200 świń tygodniowo (ok. 10 400 rocznie) albo >75
+  sztuk bydła od 8. miesiąca życia tygodniowo — MNIEJSZE rzeźnie są
+  zwolnione. Brak klasyfikacji: kara do 10% przychodu, min. 1000 zł
+  (art. 40a ust. 1 pkt 5). Koszty klasyfikacji PONOSZĄ HODOWCY.
   ⚠️ Sama klasyfikacja jest OBOWIĄZKOWA, ALE NIE MA obowiązku
   STOSOWANIA jej wyników do faktycznych ROZLICZEŃ zakupu zwierząt —
   to dwa odrębne obowiązki
@@ -557,8 +585,9 @@ SKALA DLA TRZODY CHLEWNEJ (wg % zawartości chudego mięsa w tuszy,
   (dane orientacyjne, zmienne rynkowo)
 
 TERMINY: klasa jakości handlowej MUSI być ustalona w ciągu **45
-  MINUT** od rozpoczęcia czynności ubojowych dla tusz WIEPRZOWYCH;
-  w ciągu **1 GODZINY** dla tusz WOŁOWYCH
+  MINUT** od kłucia zwierzęcia dla tusz WIEPRZOWYCH;
+  w ciągu **1 GODZINY** od kłucia dla tusz WOŁOWYCH (termin ważenia, w którym
+  dokonuje się klasyfikacji — art. 7 ust. 1 i 3 rozp. UE 2017/1182)
 
 TUSZE WOŁOWE: inna metoda — OCENA WIZUALNA przez rzeczoznawcę
   (klasyfikacja automatyczna NIE stosowana w Polsce, brak
@@ -609,9 +638,9 @@ DWA GŁÓWNE, ODRĘBNE ZAKAZY UE — różne daty, różne uzasadnienie:
     — kolejny przykład możliwej rozbieżności międzynarodowej
   □ ⚠️ ROZSZERZENIE NA IMPORT (Rozp. delegowane UE 2023/905): zakaz
     dotyczy TAKŻE produktów pochodzenia zwierzęcego IMPORTOWANYCH
-    spoza UE — dokładna data rozpoczęcia stosowania powiązana z
-    aktem wykonawczym Komisji, sprawdź aktualny komunikat przed
-    cytowaniem konkretnej daty
+    spoza UE — stosowane OD 3.09.2026 (24 mies. od rozpoczęcia
+    stosowania rozp. wykonawczego 2024/399, tj. od 3.09.2024);
+    wymagane świadectwo urzędowe i państwo z wykazu (art. 4–6)
 
 Potwierdzone w 6+ zgodnych źródłach, w tym eur-lex.europa.eu (Rząd 1).
 ```
@@ -627,8 +656,10 @@ Podstawa: Rozp. (WE) 1107/2009 (dopuszczanie substancji czynnych
 PRZYKŁAD FLAGOWY — NEONIKOTYNOIDY (imidakloprid, klotianidyna,
   tiametoksam): zakaz stosowania W UPRAWACH POLOWYCH od 2018 r., z
   uwagi na udokumentowaną szkodliwość dla PSZCZÓŁ i innych owadów
-  zapylających — pewne zastosowania NADAL dopuszczone WYŁĄCZNIE pod
-  osłonami (szklarnie) lub w ściśle ograniczonych warunkach. Status
+  zapylających; wyjątek dla szklarni trwałych WYGASŁ wraz z
+  zatwierdzeniami (klotianidyna 31.01.2019, tiametoksam 30.04.2019;
+  imidaklopryd też nie figuruje już w wykazie z rozp. 540/2011,
+  konsolidacja 1.10.2026). Status
   KAŻDEJ substancji zmienny — sprawdzaj unijną bazę EU Pesticides
   Database przed cytowaniem.
 
@@ -676,8 +707,8 @@ Podstawa: Rozp. (UE) 2017/625 (kontrole urzędowe) + ustawa z
 
 OBOWIĄZEK PRENOTYFIKACJI: importer MUSI zgłosić przywóz z
   WYPRZEDZENIEM granicznemu lekarzowi weterynarii, PRZED faktycznym
-  przekroczeniem granicy — dokument: CHED (Common Health Entry
-  Document/Wspólny Dokument Zdrowia dla Wprowadzenia)
+  przekroczeniem granicy — dokument: CHED (wspólny
+  zdrowotny dokument wejścia, art. 56 rozp. 2017/625)
 
 PROCEDURA:
   1) Prenotyfikacja + zgłoszenie przesyłki do kontroli
@@ -687,21 +718,21 @@ PROCEDURA:
      LABORATORYJNEGO (decyzja lekarza wg analizy ryzyka — NIE każda
      przesyłka jest badana szczegółowo, podejście RYZYKO-ZALEŻNE:
      większa uwaga dla przesyłek o podwyższonym ryzyku wg danych)
-  3) Wystawienie wspólnotowego świadectwa weterynaryjnego
-     przekroczenia granicy + poświadczenie wyników
+  3) Wypełnienie dokumentu CHED przez punkt kontroli granicznej: wynik
+     kontroli + decyzja o przesyłce (art. 56 ust. 5 rozp. 2017/625)
 
 CZAS TRWANIA: zwykle **1 DZIEŃ ROBOCZY**, zależnie od rodzaju
   przejścia granicznego (kolejowe/morskie/drogowe)
 
-⚠️ ELASTYCZNOŚĆ WYBORU POSTERUNKU: przesyłkę można prenotyfikować do
-  DOWOLNEGO zatwierdzonego posterunku na granicy zewnętrznej UE — NIE
-  MUSI to być akurat polski punkt kontroli, nawet jeśli towar
-  ostatecznie trafia do Polski
+⚠️ WYBÓR PUNKTU KONTROLI: kontrola odbywa się w punkcie kontroli
+  granicznej PIERWSZEGO PRZYBYCIA do UE (art. 47 ust. 1) — może leżeć w
+  innym państwie UE, ale nie wybiera się go dowolnie: decyduje trasa
+  przesyłki
 
 ✅ ZWERYFIKOWANO 2026-07-30 — ŚWIEŻA ZMIANA OPŁAT: od **8 KWIETNIA
   2026 R.** nowe stawki opłat za czynności Inspekcji Weterynaryjnej
   (rozporządzenie MRiRW z 27.03.2026, Dz.U. 2026 poz. 472) —
-  zastąpiło poprzedni cennik z zał. IV rozp. UE 2017/625. Opłata
+  zastąpiło rozp. z 29.07.2022 (Dz.U. 2022 poz. 1672). Opłata
   skarbowa za decyzję administracyjną: 10 zł; za pełnomocnictwo: 17 zł
   (zgodne ze standardem znanym z reszty systemu).
 
@@ -718,9 +749,11 @@ Podstawa: Rozp. (UE) 2016/2031 (zdrowie roślin) + Rozp. (UE) 2017/625.
   (WIORIN), nadzór centralny: Państwowa Inspekcja Ochrony Roślin i
   Nasiennictwa (PIORIN), system: TRACES NT
 
-OBOWIĄZEK: WSZYSTKIE przesyłki importowe towarów pochodzenia
-  roślinnego z PAŃSTW TRZECICH podlegają kontroli fitosanitarnej —
-  BEZ WYJĄTKU. Importer MUSI zarejestrować się/zgłosić przesyłkę w
+OBOWIĄZEK: przesyłki roślin i produktów roślinnych z PAŃSTW TRZECICH
+  objęte wykazami (zał. XI rozp. wyk. 2019/2072) wymagają świadectwa
+  fitosanitarnego i kontroli granicznej. WYJĄTEK (zał. XI cz. C):
+  ananasy, orzechy kokosowe, duriany, banany i daktyle — bez
+  świadectwa. Importer MUSI zarejestrować się/zgłosić przesyłkę w
   systemie TRACES NT PRZED przywozem — brak rejestracji jest
   SAMODZIELNĄ przyczyną zakwestionowania przesyłki (potwierdzone
   realnymi danymi z kontroli PIORIN, patrz niżej)
@@ -761,7 +794,8 @@ biznes.gov.pl (Rząd 1).
 żądanie użytkownika)
 
 ```
-Podstawa: Rozp. (UE) 1151/2012. Trzy POZIOMY ochrony, malejący rygor:
+Podstawa: Rozp. (UE) 2024/1143 (od 13.05.2024; UCHYLIŁO rozp.
+  1151/2012). Trzy POZIOMY ochrony, malejący rygor:
 
 ChNP (Chroniona Nazwa Pochodzenia) — NAJWYŻSZY poziom: produkt
   wytwarzany, przetwarzany I przygotowywany WYŁĄCZNIE w określonym
@@ -788,9 +822,18 @@ SKALA: Polska ma ok. **47 zarejestrowanych nazw** (stan bieżący) —
   próg wejścia niż ChNP/ChOG/GTS)
 
 KONTROLA: prowadzona przez wojewódzkiego inspektora IJHARS lub
-  upoważnione jednostki certyfikujące, NA WNIOSEK samych producentów.
+  upoważnione jednostki certyfikujące; kontrola zgodności ze
+  specyfikacją jest OBOWIĄZKOWA przed wprowadzeniem do obrotu, a
+  producent musi się zgłosić organowi (art. 39 ust. 1 i 3).
   Rejestracja GWARANTUJE, że NIKT na terenie CAŁEJ UE nie może
   bezprawnie używać zarejestrowanej nazwy.
+
+AKT KRAJOWY: ustawa z 9.03.2023 (Dz.U. 2023 poz. 588) — wniosek o
+  kontrolę zgodności (art. 31, 34), kontrola rynku: Główny Inspektor
+  JHARS (art. 38); używanie nazwy wbrew specyfikacji lub naruszenie
+  jej ochrony: kara pieniężna do 20-krotności, ponownie do
+  50-krotności przeciętnego wynagrodzenia (art. 56 ust. 1–2). Moduł:
+  `mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne.md`
 
 Potwierdzone bezpośrednio przez gov.pl/IJHARS (Rząd 1) i 5+ dodatkowe
 zgodne źródła.
@@ -802,13 +845,17 @@ zgodne źródła.
 ```
 Podstawa: Wspólna Polityka Rolna 2023-2027, Plan Strategiczny WPR.
   Organ: ARiMR, system: aplikacja eWniosekPlus (WYŁĄCZNIE elektronicznie)
+  Decyzja: kierownik biura powiatowego ARiMR (art. 65 ust. 1 UPSWPR) → odwołanie do dyrektora
+  oddziału regionalnego (art. 10 ust. 2 ustawy o ARiMR, Dz.U. 2026 poz. 942) → skarga do WSA
 
 TERMINY KAMPANII 2026:
-  → Podstawowy termin składania: **15 MARCA — 15 MAJA 2026**
-  → Spóźnienie: dopuszczalne do ok. 25 dni kalendarzowych PO terminie
-    (do ok. 9 czerwca), ALE z potrąceniem **1% płatności ZA KAŻDY
-    DZIEŃ ZWŁOKI**
-  → Korekty WŁASNEJ INICJATYWY: bez sankcji do **16 CZERWCA 2026**;
+  → Ustawowo 15 MARCA — 15 MAJA (art. 60 ust. 1 UPSWPR); w 2026 r.
+    PRZEDŁUŻONY do **1 CZERWCA 2026** (Dz.U. 2026 poz. 629)
+  → Spóźnienie: do 25 dni po terminie (w 2026 r. do 26 czerwca), z
+    karą **1% płatności ZA KAŻDY DZIEŃ ROBOCZY** opóźnienia (bez
+    sobót i dni wolnych); terminu NIE przywraca się (art. 60 ust. 4)
+  → Korekty WŁASNEJ INICJATYWY (ustawowo do 31 maja, art. 60 ust. 2
+    pkt 1): w 2026 r. bez sankcji do **16 CZERWCA 2026**;
     po tej dacie korekta objęta TĄ SAMĄ redukcją 1%/dzień roboczy, aż
     do **26 CZERWCA 2026** (po tej dacie wniosek PRZESTAJE być
     rozpatrywany w ogóle)
@@ -849,9 +896,9 @@ OBCHODZENIE (dodano 2026-08-12, na żądanie użytkownika — dotąd
 CAŁKOWICIE nieobecny temat)
 
 ```
-⭐⭐ PODSTAWA I DEFINICJA: ustawa z 17.08.2023 r. o zmianie ustawy o
-  zdrowiu publicznym oraz niektórych innych ustaw (opublikowana
-  28.08.2023) — zakaz sprzedaży NAPOJU Z DODATKIEM kofeiny LUB
+⭐⭐ PODSTAWA I DEFINICJA: art. 12o–12q i 18d–18e ustawy o zdrowiu
+  publicznym, dodane ustawą z 17.10.2025 (Dz.U. 2025 poz. 1698) OD
+  1.01.2026; przepisy dodane ustawą z 17.08.2023 UCHYLONO — zakaz sprzedaży NAPOJU Z DODATKIEM kofeiny LUB
   tauryny OSOBOM PONIŻEJ 18. roku życia — DEFINICJA: napój będący
   ŚRODKIEM spożywczym (PKWiU KLASA 10.89 oraz DZIAŁ 11), W KTÓREGO
   składzie ZNAJDUJE się KOFEINA W proporcji PRZEWYŻSZAJĄCEJ **150
@@ -877,8 +924,10 @@ CAŁKOWICIE nieobecny temat)
   sprzedawca NIE MOŻE sprzedać napoju
 
 ⭐⭐⭐ SANKCJE — DWA POZIOMY, ZNACZĄCO różna SUROWOŚĆ:
-  → SPRZEDAWCA (sprzedaż nieletnim W szkołach/automatach): grzywna
-    DO **2000 ZŁ** — ⭐ STOSUNKOWO NISKA sankcja
+  → SPRZEDAWCA (sprzedaż nieletnim gdziekolwiek, a komukolwiek na terenie szkół lub w automatach — art. 12p ust. 1): grzywna
+    DO **2000 ZŁ** — ⭐ STOSUNKOWO NISKA sankcja; tak samo KIEROWNIK
+    zakładu handlowego lub gastronomicznego za brak nadzoru (art. 18d
+    ust. 2); sąd może orzec PRZEPADEK napojów (ust. 3)
   → PRODUCENT (BRAK wymaganego OZNAKOWANIA opakowania): grzywna DO
     **200 000 ZŁ** ALBO kara OGRANICZENIA wolności, LUB OBIE łącznie
     — ⭐ ZNACZĄCO surowsza sankcja NIŻ za sprzedaż nieletniemu

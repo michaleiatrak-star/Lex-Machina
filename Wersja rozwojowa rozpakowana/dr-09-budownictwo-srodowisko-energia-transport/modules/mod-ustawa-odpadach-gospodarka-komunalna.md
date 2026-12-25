@@ -1,10 +1,11 @@
 # mod-CU-odpady-gospodarka-komunalna.md — Odpady, gospodarka komunalna i odpowiedzialność środowiskowa
 
-**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 od 2026-12-22 — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5).
+**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 od 2026-12-22 — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5; 2025/303 [OD 2030-01-01: 2025/303] — art. 401 ust. 7 pkt 18 i 19 (uchylone), 401c ust. 9c).
 **Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79; 2026/1754 [OD 2027-01-01: 2026/1754] — art. 50 ust. 1, 5b–5d (dod.), art. 52 ust. 1, art. 53 ust. 5 i 7, art. 57 ust. 1, art. 60 ust. 1b–1d (dod.), art. 73 ust. 1 i 2, art. 74 ust. 1aa i 1c (dod.) (autoryzowany przedstawiciel w BDO); przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 44 ust. 4–9 (dodane)).
 **Akt:** UCPG (ustawa o utrzymaniu czystości i porządku w gminach) — t.j. Dz.U. 2025 poz. 733 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 3, 4ca (dodany), tytuł rozdz. 2).
 **Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18; 2026/1632 od 2026-12-22 — art. 5, 10aa).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Akt:** ustawa o międzynarodowym przemieszczaniu odpadów — t.j. Dz.U. 2024 poz. 746.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -14,6 +15,7 @@ Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źr
 - Ustawa o odpadach
 - ustawa o utrzymaniu czystości i porządku w gminach
 - Prawo ochrony środowiska
+- przemieszczanie odpadów przez granicę: rozp. (UE) 2024/1157 (stosowane od 21.05.2026, wyjątki w art. 86) i ustawa o międzynarodowym przemieszczaniu odpadów (t.j. Dz.U. 2024 poz. 746)
 - KPA/PPSA
 
 Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. Przed użyciem artykułu ustal:
@@ -28,8 +30,9 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 ## 2. Zakres spraw
 - BDO; autoryzowany przedstawiciel zagranicznego wprowadzającego pojazdy, baterie lub produkty w opakowaniach **[OD 2027-01-01: 2026/1754]**: wpis i dane w rejestrze (UOdp art. 50 ust. 5b–5d, art. 52, 53), wykreślenie krajowego wprowadzającego na wniosek (art. 60 ust. 1b–1d), sprawozdania roczne z wykazem (art. 73, 74)
 - zezwolenia odpadowe
+- nakaz usunięcia odpadów z miejsca nieprzeznaczonego (UOdp art. 26): decyzja z urzędu wójta / burmistrza / prezydenta wobec wszystkich odpowiedzialnych posiadaczy odpadów, solidarnie (ust. 2, 3a; posiadaczem jest z domniemania także władający powierzchnią ziemi — art. 3 ust. 1 pkt 19); tereny zamknięte oraz nieruchomości, którymi włada gmina, niebędące w posiadaniu innego podmiotu — RDOŚ (ust. 3); nie, gdy obowiązek wynika z cofnięcia lub wygaśnięcia decyzji odpadowej (ust. 2). Zagrożenie życia, zdrowia lub środowiska — organ usuwa sam i żąda zwrotu kosztów w 14 dni; decyzja wobec władającego terenem natychmiast wykonalna, sąd jej nie wstrzyma (art. 26a). Środki → `mod-POS-prawo-ochrony-srodowiska`
 - kary WIOŚ
-- odpady komunalne
+- odpady komunalne; opłata za gospodarowanie odpadami komunalnymi: Ordynacja podatkowa, nie KPA (UCPG art. 6q ust. 1) → DR-08 `mod-ustawa-komunalne-wod-kan-transport-czystosc`
 - decyzje gminne
 - rekultywacja
 - dowody środowiskowe

@@ -6,9 +6,13 @@
 
 ## Akt prawny
 **Ustawa z 01.03.2018 r. o przeciwdzialaniu praniu pieniedzy oraz finansowaniu terroryzmu**
-- Tekst jednolity: **Dz.U. 2025 poz. 644** (t.j. z 03.04.2025 - NAJNOWSZY!)
+- Tekst jednolity: **Dz.U. 2025 poz. 644** (obwieszczenie z 9.05.2025, ogłoszone 16.05.2025)
   VER: isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20250000644 [2026-05-31]
-- Strategia RM: uchwala Nr 75 RM z 26.02.2026 (M.P. poz. 247)
+- Strategia RM: uchwala Nr 75 RM z 10.02.2026 (M.P. poz. 247, ogloszona 26.02.2026)
+
+- [OD 2027-07-10] obowiazki instytucji obowiazanych wprost z rozporzadzenia (UE) 2024/1624
+  (AMLR, art. 90; podmioty z art. 3 pkt 3 lit. n i o - od 10.07.2029) - zob. DR-15
+  `mod-AML-nadzor-finansowy-instytucje`
 
 **Weryfikacja w ELI (RZĄD 1) przed kazdy cytowaniem.**
 
@@ -20,7 +24,8 @@ Kantory, instytucje pieniadza elektronicznego
 Notariusze, adwokaci, radcy prawni (przy okr. czynnosciach)
 Biegli rewidenci, doradcy podatkowi, biura rachunkowe
 Posrednicy w obrocie nieruchomosciami
-Dostawcy uslug kryptoaktywow (CASP - po wdrozeniu MiCA)
+Podmioty wymiany i posrednictwa w wymianie walut wirtualnych oraz prowadzace ich
+ rachunki (pkt 12) - obowiazane JUZ TERAZ, niezaleznie od MiCA
 Podmioty prowadzace system DLT (pkt 10a, od 29.09.2023 - 2023/1723)
 Przedsiebiorcy lombardowi (pkt 26, od 7.01.2024 - 2023/1285)
 Podmioty obslugujace kredyty (pkt 27, od 19.02.2025 - 2025/146)
@@ -34,9 +39,18 @@ Podmioty obslugujace kredyty (pkt 27, od 19.02.2025 - 2025/146)
 1. Identyfikacja i weryfikacja klienta (CDD/KYC) - art. 34-46
 2. Ocena ryzyka prania pieniedzy
 3. Informacje do GIIF o transakcjach PRZEKRACZAJACYCH 15 000 EUR (art. 72: wplata/wyplata,
-   transfer srodkow, kupno/sprzedaz wartosci dewizowych) (KOREKTA 2026-12-16: bylo
+   transfer srodkow, kupno/sprzedaz wartosci dewizowych) - w 7 dni (ust. 5); ust. 1 NIE
+   dotyczy m.in. kantorow, notariuszy, adwokatow, radcow, doradcow podatkowych, bieglych
+   i posrednikow nieruchomosci (pkt 11, 13-15a, 18), ale kupno/sprzedaz wartosci
+   dewizowych ponad 15 000 EUR zglasza KAZDA instytucja, takze kantor (ust. 3), a
+   notariusz czynnosci z pkt 13 ponad 15 000 EUR (ust. 4) (KOREKTA 2026-12-16: bylo
    „Rejestracja transakcji gotowkowych >= 15 000 EUR”; t.j. 2025/644)
-4. Raportowanie do GIIF (STR - podejrzane transakcje)
+4. Raportowanie do GIIF (STR): okolicznosci wskazujace na podejrzenie - niezwlocznie,
+   najpozniej 2 dni robocze od potwierdzenia podejrzenia (art. 74); uzasadnione
+   podejrzenie co do transakcji lub wartosci - niezwlocznie, i wstrzymanie transakcji
+   do 24 h (art. 86 ust. 1, 4). Podejrzenie INNEGO przestepstwa lub przestepstwa
+   skarbowego - zawiadomienie PROKURATORA, wstrzymanie do 96 h (art. 89 ust. 1, 3;
+   nie dotyczy bankow i SKOK - te: art. 106a Prawa bankowego i przepisy o SKOK)
 5. Przechowywanie dokumentow (5 lat)
 6. Wyznaczenie AML Compliance Officera
 7. Szkolenia pracownikow
@@ -57,7 +71,9 @@ Administracyjne (art. 150): co do zasady do 2x korzysci/unikniętej straty, a gd
                  (art. 6-8) do 1 000 000 zl (art. 154)
                  (KOREKTA 2026-12-16: bylo „Do 5 000 000 EUR lub 10% obrotu” jako
                  regula ogolna; t.j. 2025/644)
-Karne:           KKS + KK art. 299
+Karne:           art. 156 ustawy (brak zawiadomienia GIIF, falszywe dane, ujawnienie
+                 informacji: 3 miesiace - 5 lat; nieumyslnie grzywna), art. 157
+                 (utrudnianie kontroli: grzywna) + KK art. 299
 ```
 
 ## ⭐⭐⭐ CRBR — CENTRALNY REJESTR BENEFICJENTÓW RZECZYWISTYCH (dodano
@@ -116,7 +132,8 @@ PODSTAWA: art. 55-68 ustawy AML — system TELEINFORMATYCZNY
   poszkodowanego/OSOBY trzeciej
 
 ⭐⭐⭐ KARY I ODPOWIEDZIALNOŚĆ — DWA POZIOMY:
-  → KARA ADMINISTRACYJNA na PODMIOT: DO **1 000 000 ZŁ** (art. 153 ust. 1) (za
+  → KARA ADMINISTRACYJNA na PODMIOT (przy truście, także fundacji
+    rodzinnej — na powiernika lub osobę równoważną): DO **1 000 000 ZŁ** (art. 153 ust. 1) (za
     niedopełnienie OBOWIĄZKU, podanie NIEPRAWDZIWYCH danych, LUB
     brak AKTUALIZACJI)
   → ⭐⭐ ODPOWIEDZIALNOŚĆ ZA WYKONANIE spoczywa NA osobach
@@ -142,13 +159,12 @@ PODSTAWA: art. 55-68 ustawy AML — system TELEINFORMATYCZNY
   legislacyjny w 2026 R.
 
 ⭐ POWIĄZANIE Z NOWELIZACJĄ AML (⚠️ Dz.U. 2025 poz. 644 to TEKST
-  JEDNOLITY, nie nowelizacja — okres przejściowy 6 mies. pochodzi
-  z wcześniejszej ustawy zmieniającej; przepis przejściowy NIEZWERYFIKOWANY
-  w ELI (KOREKTA 2026-12-16)): PODMIOTY, KTÓRE DOPIERO nową ustawą ZOSTAŁY zobowiązane
-  DO zgłoszenia SWOICH beneficjentów — MIAŁY **6 MIESIĘCY** okresu
-  PRZEJŚCIOWEGO (TEN SAM okres DLA weryfikacji danych JUŻ
-  zawartych W rejestrze/wpisania WSZYSTKICH obywatelstw
-  beneficjenta)
+  JEDNOLITY, nie nowelizacja — przepisy przejściowe ustawy z 30.03.2021, Dz.U. 2021
+  poz. 815; terminy dawno upłynęły): PODMIOTY objęte rejestrem DOPIERO tą
+  ustawą (art. 58 pkt 6–13) MIAŁY na zgłoszenie **3 MIESIĄCE** (art. 16),
+  a spółki objęte wcześniej — 6 MIESIĘCY na dopisanie brakujących
+  obywatelstw (art. 17), licząc od wejścia w życie tych przepisów
+  (31.10.2021)
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO gov.pl/
 finanse [Rząd 1, ×2] i PwC Polska, gazetaprawna.pl [marzec 2026],

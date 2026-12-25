@@ -40,8 +40,10 @@ schematu, który budujesz.*
 ### SEKCJA SPD — Wniosek o Wszczęcie Postępowania Egzekucyjnego
 #### Podstawa prawna
 
-- **art. 797 KPC** — wniosek o wszczęcie egzekucji
-- **art. 799 KPC** — wskazanie sposobu egzekucji
+- **art. 797 KPC** — wniosek o wszczęcie egzekucji; gdy z tytułu wynika upływ przedawnienia — także dokument
+  o przerwaniu jego biegu (§ 1¹)
+- **art. 799 KPC** — wniosek pozwala prowadzić egzekucję wszystkimi sposobami poza egzekucją z nieruchomości;
+  z nieruchomości tylko na wyraźny wniosek wierzyciela (§ 1)
 - **art. 7 ustawy o kosztach komorniczych** — zaliczka na wydatki egzekucyjne; art. 8 — wydatki komornika wybranego
   przez wierzyciela poza rewirem obciążają wierzyciela
   (KOREKTA 2026-12-16: było „art. 8 ust. 1 — zaliczka 10% egzekwowanego świadczenia, nie mniej niż 200 zł
@@ -59,8 +61,9 @@ schematu, który budujesz.*
 ### SEKCJA SPE — Wezwanie Przedsądowe do Zapłaty
 #### Podstawa prawna
 
-- **art. 455 KC** — wymagalność świadczenia po wezwaniu
-- **art. 481 §1 KC** — odsetki za opóźnienie od chwili wymagalności
+- **art. 455 KC** — wymagalność świadczenia po wezwaniu, gdy termin nie jest oznaczony (transakcja handlowa bez terminu zapłaty —
+  odsetki po 30 dniach od spełnienia świadczenia bez wezwania, art. 6 ust. 1 ustawy z 8.03.2013 r., t.j. 2023/1790)
+- **art. 481 §1 KC** — odsetki za czas opóźnienia (od dnia po terminie płatności)
 - **art. 187 §1 pkt 3 KPC** — obowiązek informacji o próbie ugodowej
   (od 2016-01-01, dodany przez art. 1 pkt 13 ustawy 2015/1595; pozew zawiera informację, czy strony podjęły
   próbę mediacji lub innego pozasądowego rozwiązania sporu, a jeśli nie — wyjaśnienie przyczyn)
@@ -88,8 +91,10 @@ schematu, który budujesz.*
   wpis do biura informacji gospodarczej (t.j. 2025/85): konsument (art. 14 ust. 1) — wymagalne zobowiązania
   co najmniej 200 zł, wymagalne od co najmniej 30 dni, miesiąc od wysłania listem poleconym albo doręczenia
   wezwania do zapłaty z ostrzeżeniem o zamiarze przekazania danych do biura (firma i adres siedziby biura),
-  nie upłynęło 6 lat od wymagalności; niekonsument (art. 15 ust. 1) — co najmniej 500 zł, 30 dni, miesiąc od
-  wezwania jw. (ust. 1a — wezwanie e-mailem, jeżeli przewiduje to umowa)
+  nie upłynęło 6 lat od wymagalności (przy roszczeniu stwierdzonym prawomocnym orzeczeniem lub ugodą sądową — od stwierdzenia);
+  niekonsument (art. 15 ust. 1) — co najmniej 500 zł, 30 dni, miesiąc od
+  wezwania jw. (ust. 1a — wezwanie e-mailem, jeżeli przewiduje to umowa); wierzyciel będący osobą fizyczną, która nie dochodzi
+  wierzytelności z własnej działalności gospodarczej, przekazuje dane tylko o wierzytelności stwierdzonej tytułem wykonawczym (art. 2 ust. 2 pkt 4)
 - **art. 187 §1 pkt 3 KPC** — wymóg informacji o próbie polubownego zakończenia sporu
 
 > ⚠ Ryczałt windykacyjny tylko w transakcji handlowej (art. 4 pkt 1: odpłatna dostawa towaru lub usługi zawarta
@@ -117,8 +122,8 @@ schematu, który budujesz.*
   sprzeciw lub zarzuty. Odmowa zawarcia ugody nie jest w art. 186 podstawą obciążenia kosztami)
 - **art. 917–918 KC** — ugoda jako umowa prawa materialnego (definicja, wady)
 - **art. 121 pkt 6 KC** — zawezwanie do próby ugodowej ZAWIESZA bieg przedawnienia roszczeń objętych wnioskiem na czas
-  postępowania pojednawczego, nie przerywa go (skutek zawezwań sprzed dodania tego przepisu oceń według przepisów
-  przejściowych i orzecznictwa przez `orzeczenia-sadowe-v2`)
+  postępowania pojednawczego, nie przerywa go (przepis obowiązuje od 2022-06-30; do postępowań pojednawczych wszczętych i niezakończonych wcześniej stosuje się przepisy
+  dotychczasowe — art. 8 ustawy 2021/2459; ich skutek oceń przez `orzeczenia-sadowe-v2`)
 
 > ⚠ Weryfikuj aktualność przepisów na ELI (RZĄD 1) przed użyciem.
 
@@ -141,8 +146,8 @@ schematu, który budujesz.*
 - **art. 7 ust. 1–4 u.o.d.o.** — w sprawach nieuregulowanych stosuje się KPA (ust. 1); postępowanie
   **jednoinstancyjne** (ust. 2); na postanowienia, na które KPA przewiduje zażalenie, zażalenie
   nie przysługuje (ust. 3) — służy na nie skarga do sądu administracyjnego (ust. 4)
-- **art. 35 § 3 KPA** — termin załatwienia sprawy: **miesiąc**, sprawa szczególnie
-  skomplikowana — **dwa miesiące** od wszczęcia; bezczynność — art. 36–37 KPA
+- **art. 35 § 4 KPA w zw. z art. 78 ust. 2 RODO** — termin załatwienia sprawy: **trzy miesiące** jako termin szczególny
+  (NSA III OSK 1959/22, niżej), nie miesiąc lub dwa z art. 35 § 3 KPA; niezałatwienie w terminie i ponaglenie — art. 36–37 KPA
   ✅ [VER] RZĄD 1 2026-09-16l — u.o.d.o. t.j. `Dz.U. 2019 poz. 1781` (zmiany po t.j.
   nie dotyczą trybu), KPA `Dz.U. 2025 poz. 1691`
 - ⛔ **KOREKTA 2026-09-16l — poprzednia podstawa była z niewłaściwego reżimu.** Art. 237 KPA
@@ -158,15 +163,13 @@ schematu, który budujesz.*
 - **Art. 77 ust. 2 RODO** — organ, do którego wniesiono skargę, informuje skarżącego
   o postępach i efektach jej rozpatrywania, w tym o możliwości skorzystania ze środka
   sądowego z art. 78 (bez terminu w tym przepisie — termin trzech miesięcy wynika z art. 78 ust. 2).
+- **Rozporządzenie (UE) 2025/2518** [OD 2027-04-02] — skargi dotyczące transgranicznego przetwarzania: wymagane informacje (art. 4 ust. 1),
+  skarga o wykonanie prawa dopiero po zgłoszeniu żądania administratorowi (art. 4 ust. 3), terminy projektu decyzji (art. 12).
 - 🟨 **NSA, wyrok z 29.11.2023, III OSK 1959/22** (skarga kasacyjna Prezesa UODO od wyroku
-  WSA w Warszawie II SAB/Wa 678/21, sprawa bezczynności — oddalona). Status V-SYG-0
-  (2026-09-17): **OUT_OF_SCOPE** — brak trafienia na hoście orzeczenia.nsa.gov.pl; sentencja
-  potwierdzona wtórnie: inforlex.pl, 2026-12-23; według wartowiedziec.pl NSA uznał termin
-  z art. 78 ust. 2 RODO za szczególny w rozumieniu art. 35 § 4 KPA. **Snapshot bez awansu:** nie traktuj go jako
-  „autorytatywnego" źródła terminu i nie przypisuj mu treści (w szczególności relacji
-  3 miesięcy do art. 35 KPA) bez odczytu uzasadnienia z bazy NSA.
-  (⛔ poprzednia wersja nakazywała traktować ten wyrok jako „bardziej wiarygodny,
-  autorytatywny punkt odniesienia" — sprzeczne z regułą NSA/WSA: snapshot bez awansu.)
+  WSA w Warszawie II SAB/Wa 678/21, sprawa bezczynności — oddalona): termin z art. 78 ust. 2 RODO „musi być traktowany jako termin szczególny, w rozumieniu art. 35 § 4 k.p.a.”;
+  jeżeli skarga nie została w nim rozpatrzona, organ informuje o postępach i wyznacza nowy termin w trybie art. 36 KPA (art. 62 u.o.d.o.);
+  przewlekłość można zarzucić niezależnie od terminu (art. 37 § 1 pkt 2 KPA). Pełny tekst odczytano 2026-12-24
+  w serwisie anylawyer.com; CBOSA w tym dniu niedostępna — przed powołaniem w piśmie potwierdź w bazie NSA.
 
 
 ## SPL — Wniosek o Interpretację Indywidualną GIP — podstawa prawna (prawo polskie)
@@ -190,7 +193,8 @@ schematu, który budujesz.*
 
 ### PODSTAWA PRAWNA
 
-- **art. 14b-14p Ordynacji podatkowej** — przepis centralny
+- **art. 14b-14p Ordynacji podatkowej** — przepis centralny; podatki lokalne (np. od nieruchomości): interpretację
+  wydaje wójt, burmistrz, prezydent miasta, starosta lub marszałek, nie Dyrektor KIS (art. 14j § 1)
 - Pełna mapa systemu interpretacji (indywidualna/ogólna/objaśnienia/
   opinia zabezpieczająca/WIS/WIA) → 
   `dr-06-podatki-finanse-publiczne-aml/modules/mod-interpretacje-definicje-podatkowe.md` sekcja 1 (NIE duplikowana tutaj)
@@ -205,6 +209,7 @@ schematu, który budujesz.*
 - **art. 45 ust. 1 u.k.k.** — sankcja: po złożeniu kredytodawcy **pisemnego** oświadczenia konsument zwraca
   kredyt bez odsetek i innych kosztów, w terminie i w sposób ustalony w umowie, przy naruszeniu art. 29 ust. 1, art. 30 ust. 1 pkt 1–8, 10, 11,
   14–17, art. 31–33, art. 33a, art. 36a–36c u.k.k.
+- **art. 45 ust. 4 u.k.k.** — konsument ponosi przewidziane w umowie koszty ustanowienia zabezpieczenia kredytu
 - **art. 45 ust. 5 u.k.k.** — termin zawity 1 rok od wykonania umowy
 - **art. 410 §2 KC** — nienależne świadczenie (podstawa żądania zwrotu
   nadpłaty w piśmie następczym / pozwie, jeśli pismo obejmuje też wezwanie
@@ -234,9 +239,9 @@ Kodeks cywilny — t.j. Dz. U. z 2026 r. poz. 795 (ELI DU/2026/795, stan na 19.0
 | art. 77 § 3 KC | umowa w innej formie szczególnej (np. akt notarialny): wypowiedzenie „powinno być stwierdzone pismem” |
 | art. 365¹ KC | zobowiązanie bezterminowe o charakterze ciągłym: wypowiedzenie z zachowaniem terminów umownych, ustawowych lub zwyczajowych, a w ich braku wygasa niezwłocznie po wypowiedzeniu |
 | art. 673 § 1–2 KC | najem na czas nieoznaczony: terminy umowne, w ich braku ustawowe (czynsz miesięczny — na miesiąc naprzód na koniec miesiąca kalendarzowego; dłuższe okresy — na trzy miesiące naprzód na koniec kwartału; krótsze — trzy dni; najem dzienny — jeden dzień) |
-| art. 673 § 3 KC | najem na czas oznaczony: wypowiedzenie tylko w wypadkach określonych w umowie |
+| art. 673 § 3 KC | najem na czas oznaczony: wypowiedzenie w wypadkach określonych w umowie; niezależnie od umowy działają podstawy ustawowe (np. art. 682, 687 KC) |
 | art. 682 KC | najemca lokalu: wady zagrażające zdrowiu — wypowiedzenie bez zachowania terminów |
-| art. 687 KC | wynajmujący lokalu: zwłoka z czynszem za co najmniej dwa pełne okresy — przed wypowiedzeniem bez terminów uprzedzenie na piśmie z dodatkowym miesięcznym terminem do zapłaty |
+| art. 687 KC | wynajmujący lokalu (lokal mieszkalny — zamiast tego art. 11 ust. 2 pkt 2 u.o.p.l.: trzy pełne okresy): zwłoka z czynszem za co najmniej dwa pełne okresy — przed wypowiedzeniem bez terminów uprzedzenie na piśmie z dodatkowym miesięcznym terminem do zapłaty |
 | art. 688 KC | najem lokalu na czas nieoznaczony, czynsz miesięczny: najpóźniej na trzy miesiące naprzód na koniec miesiąca kalendarzowego |
 | art. 704 KC | dzierżawa (w braku odmiennej umowy): grunt rolny — na rok naprzód na koniec roku dzierżawnego; inna — na sześć miesięcy przed upływem roku dzierżawnego |
 | art. 746 § 1–3 KC | zlecenie: każda strona w każdym czasie; skutki finansowe przy braku ważnego powodu; nie można zrzec się z góry wypowiedzenia z ważnych powodów |
@@ -262,13 +267,13 @@ i o zmianie Kodeksu cywilnego (u.o.p.l.) — t.j. Dz. U. z 2023 r. poz. 725 (ELI
 | agencyjna, bez terminu | art. 764² KC | niewykonanie obowiązków w całości lub znacznej części albo nadzwyczajne okoliczności, także przy umowie na czas oznaczony; strona odpowiedzialna naprawia szkodę |
 | agencyjna — skutek | art. 764³–764⁴ KC | świadczenie wyrównawcze agenta (żądanie przed upływem roku od rozwiązania); wyłączenia z art. 764⁴ — uwzględnij przy wyborze podstawy |
 | pożyczka bez oznaczonego terminu zwrotu | art. 723 KC | zwrot w ciągu sześciu tygodni po wypowiedzeniu przez dającego pożyczkę |
-| rachunek bankowy, czas nieoznaczony | art. 730 KC | każda strona w każdym czasie; bank tylko z ważnych powodów |
+| rachunek bankowy, czas nieoznaczony | art. 730 KC; umowa ramowa o usługi płatnicze (konto osobiste, karta) — art. 35 ustawy o usługach płatniczych (t.j. Dz. U. z 2026 r. poz. 623) | KC: każda strona w każdym czasie; bank tylko z ważnych powodów. Umowa ramowa: klient w każdym czasie ze skutkiem natychmiastowym, umowny okres najwyżej 1 miesiąc; dostawca — co najmniej 2 miesiące wypowiedzenia; opłata od klienta tylko w pierwszych 6 miesiącach, jeżeli przewiduje ją umowa |
 | ubezpieczenie osobowe | art. 830 § 1 KC | ubezpieczający w każdym czasie z terminem z umowy lub OWU, w braku — ze skutkiem natychmiastowym |
-| ubezpieczenie zawarte na czas określony (wypowiedzenie przez ubezpieczyciela) | art. 812 § 5 KC | tylko w przypadkach ustawowych i z ważnych powodów z umowy lub OWU. Odstąpienie ubezpieczającego (30 dni / 7 dni) — art. 812 § 4, to nie wypowiedzenie. Ubezpieczenia obowiązkowe (np. OC posiadacza pojazdu) — ustawa szczególna, odczytaj w ELI |
+| ubezpieczenie zawarte na czas określony (wypowiedzenie przez ubezpieczyciela) | art. 812 § 5 KC | tylko w przypadkach ustawowych i z ważnych powodów z umowy lub OWU. Odstąpienie ubezpieczającego (30 dni / 7 dni) — art. 812 § 4 (tylko umowa na okres dłuższy niż 6 miesięcy; konsument niepouczony — 30 dni od powzięcia wiadomości o tym prawie), to nie wypowiedzenie. Ubezpieczenia obowiązkowe (np. OC posiadacza pojazdu) — ustawa szczególna, odczytaj w ELI |
 | licencja autorska, czas nieoznaczony | art. 68 ust. 1–2 ustawy o prawie autorskim i prawach pokrewnych (t.j. Dz. U. z 2025 r. poz. 24) | twórca: terminy umowne, w ich braku na rok naprzód na koniec roku kalendarzowego; licencja ponad 5 lat — po upływie 5 lat jak na czas nieoznaczony. Zmiany po t.j. (Dz. U. z 2026 r. poz. 1296 i 1477) nie obejmują art. 68 (ELI 2026-12-16) |
 | udział w spółce cywilnej | art. 869 KC | czas nieoznaczony: na trzy miesiące naprzód na koniec roku obrachunkowego; z ważnych powodów — bez terminów, także przy czasie oznaczonym (zastrzeżenie przeciwne nieważne) |
-| sprzedaż energii / paliw gazowych (odbiorca końcowy) | art. 4j ust. 3–3a Prawa energetycznego (t.j. Dz. U. z 2026 r. poz. 43) | czas nieoznaczony: oświadczenie bez kosztów (odbiorca płaci za pobraną energię i usługi); czas oznaczony: bez kosztów i odszkodowań innych niż wynikające z umowy; dla gospodarstwa domowego oraz mikro- i małego przedsiębiorcy nie wyżej niż bezpośrednie straty ekonomiczne sprzedawcy (ust. 3a zd. 2). Ust. 3b (dodany 2026/516 od 30.04.2026, brzmienie 2026/900 od 21.07.2026): sprzedawca wskazuje w umowie z gospodarstwem domowym i MŚP sposób wyliczenia strat z ust. 3a; ust. 3c (2026/900): przy cenie stałej na czas oznaczony — maksymalna wysokość odszkodowań. Pozostałe zmiany po t.j. (2026/607, 1347, 1348) art. 4j nie obejmują (ELI 2026-12-16) |
-| telekomunikacja (abonament, internet) | art. 304 ustawy — Prawo komunikacji elektronicznej (Dz. U. z 2024 r. poz. 1221; zmiany 2025/637, 2025/820, 2026/252, 2026/815, 2026/1296 nie obejmują art. 304 — ELI 2026-12-16) | wypowiedzenie przed upływem okresu umowy: odszkodowanie dostawcy ograniczone ust. 3; brak odszkodowania w przypadkach z ust. 2. Termin i sposób — z umowy i regulaminu |
+| sprzedaż energii / paliw gazowych (odbiorca końcowy) | art. 4j ust. 3–3a Prawa energetycznego (t.j. Dz. U. z 2026 r. poz. 43) | czas nieoznaczony: oświadczenie bez kosztów (odbiorca płaci za pobraną energię i usługi); czas oznaczony: bez kosztów i odszkodowań innych niż wynikające z umowy; dla gospodarstwa domowego oraz mikro- i małego przedsiębiorcy nie wyżej niż bezpośrednie straty ekonomiczne sprzedawcy (ust. 3a zd. 2). Ust. 3b (dodany 2026/516 od 30.04.2026, brzmienie 2026/900 od 21.07.2026): sprzedawca wskazuje w umowie z gospodarstwem domowym i MŚP sposób wyliczenia strat z ust. 3a; ust. 3c (2026/900): przy cenie stałej na czas oznaczony — maksymalna wysokość odszkodowań. Ust. 4: umowa z gospodarstwem domowym rozwiązuje się z ostatnim dniem miesiąca następującego po miesiącu dotarcia oświadczenia; odbiorca może wskazać termin późniejszy. Pozostałe zmiany po t.j. (2026/607, 1347, 1348) art. 4j nie obejmują (ELI 2026-12-16) |
+| telekomunikacja (abonament, internet) | art. 304 ustawy — Prawo komunikacji elektronicznej (Dz. U. z 2024 r. poz. 1221; zmiany 2025/637, 2025/820, 2026/252, 2026/815, 2026/1296 nie obejmują art. 304 — ELI 2026-12-16) | wypowiedzenie przed upływem okresu umowy: odszkodowanie dostawcy ograniczone ust. 3; brak odszkodowania w przypadkach z ust. 2. Umowa przedłużona automatycznie: w każdym czasie z miesięcznym okresem wypowiedzenia, bez odszkodowania (art. 302 ust. 1). Zmiana warunków przez dostawcę: wypowiedzenie do dnia wejścia zmian w życie — art. 306 ust. 2 (z odszkodowaniem) albo art. 307 ust. 2 (bez odszkodowania z art. 304; zachowane urządzenie promocyjne — art. 309). Poza tym termin i sposób — z umowy i regulaminu |
 | inna umowa ciągła bez terminu (współpraca, franczyza, dystrybucja) | art. 365¹ KC | terminy umowne, ustawowe lub zwyczajowe; w ich braku wygasa niezwłocznie po wypowiedzeniu |
 
 **Nie wypowiedzenie (inne oświadczenie, osobne pismo):** umowa o dzieło — odstąpienie zamawiającego
@@ -284,10 +289,10 @@ Przed każdym użyciem sprawdź w ELI, czy po t.j. nie ogłoszono zmian tych prz
 
 **Kolizja reżimów (z brzmienia przepisów):** wypowiedzenie najmu **lokalu mieszkalnego przez
 wynajmującego** ocenia się według art. 11 u.o.p.l. (ust. 1: „tylko z przyczyn określonych”),
-a nie według art. 673 i 688 KC. Terminy z art. 673 i 688 KC stosuj do wypowiedzenia przez
+a nie według art. 673, 687 i 688 KC. Terminy z art. 673 i 688 KC stosuj do wypowiedzenia przez
 **najemcę** lokalu mieszkalnego oraz do najmu lokalu użytkowego. Najem okazjonalny
-i instytucjonalny (rozdział 2a u.o.p.l.) — odczytaj ich przepisy w ELI przed redakcją; nie
-zakładaj, że stosuje się do nich art. 11.
+i instytucjonalny (rozdziały 2a i 2b u.o.p.l.) — z art. 11 stosuje się tylko ust. 2 pkt 1–3 (art. 19e i 19j);
+przy najmie okazjonalnym pod warunkiem zgłoszenia umowy naczelnikowi urzędu skarbowego (art. 19b ust. 1). Odczytaj te przepisy w ELI przed redakcją.
 
 **Orzecznictwo:** nie powołuj z pamięci. Gdy umowa skraca termin ustawowy (np. art. 688 KC) albo
 strona kwestionuje „ważny powód” (art. 746 KC) — `orzeczenia-sadowe-v2` przed powołaniem.
@@ -303,7 +308,7 @@ Ustawa z dnia 30 maja 2014 r. o prawach konsumenta (u.p.k.) — t.j. Dz. U. z 20
 
 | Przepis | Co rozstrzyga |
 |---|---|
-| art. 7a | odpowiedź na reklamację konsumenta w 14 dni od otrzymania; brak odpowiedzi = uznanie reklamacji; odpowiedź na papierze lub innym trwałym nośniku |
+| art. 7a | odpowiedź na reklamację konsumenta w 14 dni od otrzymania; brak odpowiedzi = uznanie reklamacji; chyba że przepisy odrębne stanowią inaczej; odpowiedź na papierze lub innym trwałym nośniku |
 | art. 7aa | przepisy o konsumencie (rozdz. 4, 5a, 5b) także dla osoby fizycznej-przedsiębiorcy, gdy umowa nie ma dla niej charakteru zawodowego; ust. 2 — oświadczenie o charakterze zawodowym najpóźniej przy zawarciu umowy (ust. 2 dodany od 2025-11-27, 2025/1172; umowy zawarte przed tą datą — przepisy dotychczasowe, art. 13 ustawy 2025/1172) |
 | art. 43a ust. 1 | brak zgodności towaru z umową: uprawnienia z rozdz. 5a; do umów przenoszących własność towaru na konsumenta **nie stosuje się** przepisów KC o rękojmi przy sprzedaży |
 | art. 43b | kryteria zgodności towaru z umową |
@@ -324,8 +329,8 @@ Kodeks cywilny — t.j. Dz. U. z 2026 r. poz. 795:
 | art. 558 | rozszerzenie, ograniczenie, wyłączenie rękojmi; wobec konsumenta tylko w przepisach szczególnych |
 | art. 560 | obniżenie ceny albo odstąpienie, chyba że sprzedawca niezwłocznie wymieni lub naprawi; brak odstąpienia przy wadzie nieistotnej |
 | art. 561 | żądanie wymiany lub usunięcia wady; odmowa przy niemożliwości lub nadmiernych kosztach |
-| art. 563 | sprzedaż między przedsiębiorcami: utrata rękojmi bez zbadania rzeczy i niezwłocznego zawiadomienia o wadzie (wystarczy wysłanie) |
-| art. 568 | 2 lata (nieruchomość 5 lat) na stwierdzenie wady; roszczenie o naprawę lub wymianę przedawnia się z upływem roku od stwierdzenia wady; terminy na oświadczenie o obniżeniu ceny lub odstąpieniu |
+| art. 563 | sprzedaż między przedsiębiorcami: utrata rękojmi bez zbadania rzeczy i niezwłocznego zawiadomienia o wadzie (wystarczy wysłanie); wyjątek — sprzedawca wiedział o wadzie albo zapewnił, że wad nie ma (art. 564 KC) |
+| art. 568 | 2 lata (nieruchomość 5 lat) na stwierdzenie wady; roszczenie o naprawę lub wymianę przedawnia się z upływem roku od stwierdzenia wady (kupujący-konsument — nie wcześniej niż z upływem 2 lub 5 lat od wydania); terminy na oświadczenie o obniżeniu ceny lub odstąpieniu |
 | art. 577 | gwarancja: oświadczenie gwarancyjne; w braku innego terminu 2 lata od wydania |
 
 Przed użyciem sprawdź w ELI `zmiany_po_tj` obu aktów. Brzmienie cytuj z ELI.
@@ -341,12 +346,13 @@ Ustawa z dnia 30 maja 2014 r. o prawach konsumenta (u.p.k.) — t.j. Dz. U. z 20
 
 | Przepis | Co rozstrzyga |
 |---|---|
-| art. 27 | umowa na odległość lub poza lokalem: odstąpienie w 14 dni bez podania przyczyny; 30 dni przy nieumówionej wizycie lub wycieczce |
+| art. 27 | umowa na odległość lub poza lokalem: odstąpienie w 14 dni bez podania przyczyny; 30 dni przy nieumówionej wizycie lub wycieczce. Nie dotyczy umów wyłączonych w art. 3 i 4 (m.in. przewóz osób, impreza turystyczna, najem mieszkania i umowy o nieruchomości, umowa poza lokalem do 50 zł). Usługi finansowe na odległość — art. 40 (14 dni, ubezpieczenie 30 dni); kredyt konsumencki — art. 53 ustawy o kredycie konsumenckim (14 dni) |
 | art. 28 | początek biegu: towar — od objęcia w posiadanie (partie: ostatnia; dostawy regularne: pierwsza); inne umowy — od zawarcia |
+| art. 29 | brak pouczenia o prawie odstąpienia: prawo wygasa dopiero po 12 miesiącach od upływu terminu z art. 27; pouczenie w tym czasie — 14 dni (30 dni w przypadku z art. 27 ust. 2) od udzielenia informacji |
 | art. 30 | oświadczenie (może być na formularzu z załącznika nr 2); do zachowania terminu wystarczy wysłanie |
 | art. 32 | przedsiębiorca zwraca płatności (z kosztem dostarczenia) w 14 dni; może wstrzymać do otrzymania towaru lub dowodu odesłania |
 | art. 34 | konsument zwraca towar w 14 dni od odstąpienia; bezpośrednie koszty zwrotu; odpowiedzialność za zmniejszenie wartości |
-| art. 38 | wyjątki — brak prawa odstąpienia (m.in. usługa w pełni wykonana za zgodą, towar na zamówienie, zapieczętowany otwarty) |
+| art. 38 | wyjątki — brak prawa odstąpienia (m.in. usługa w pełni wykonana za zgodą, towar na zamówienie, zapieczętowany otwarty); ust. 2 — wyjątków z ust. 1 pkt 1–3 i 5 nie stosuje się przy nieumówionej wizycie w miejscu zamieszkania ani wycieczce |
 | art. 7aa | także osoba fizyczna-przedsiębiorca bez charakteru zawodowego umowy |
 
 Kodeks cywilny — t.j. Dz. U. z 2026 r. poz. 795:
@@ -354,7 +360,7 @@ Kodeks cywilny — t.j. Dz. U. z 2026 r. poz. 795:
 | Przepis | Co rozstrzyga |
 |---|---|
 | art. 491 § 1–2 | zwłoka w umowie wzajemnej: **dodatkowy termin z zagrożeniem odstąpienia**, po bezskutecznym upływie — odstąpienie; świadczenia podzielne |
-| art. 492 | odstąpienie bez terminu dodatkowego: termin ściśle określony z zastrzeżonym prawem odstąpienia albo spełnienie po terminie bez znaczenia (cel umowy wiadomy drugiej stronie) |
+| art. 492 | odstąpienie bez terminu dodatkowego: termin ściśle określony z zastrzeżonym prawem odstąpienia albo spełnienie po terminie bez znaczenia (cel umowy wiadomy drugiej stronie); także gdy dłużnik oświadczy, że nie spełni świadczenia, nawet przed terminem (art. 492¹ KC) |
 | art. 494 | skutki: zwrot świadczeń, naprawienie szkody na zasadach ogólnych; zwrot konsumentowi niezwłocznie |
 | art. 395 | umowne prawo odstąpienia w oznaczonym terminie; oświadczenie; umowa uważana za niezawartą |
 | art. 635 | dzieło: opóźnienie czyniące nieprawdopodobnym terminowe ukończenie — odstąpienie bez terminu dodatkowego, przed terminem wykonania |

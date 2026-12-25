@@ -1,6 +1,6 @@
 ---
 name: dr-10-zdrowie-farmacja-zywnosc-rolnictwo
-version: "3.97"
+version: "3.99"
 description: "Zdrowie, farmacja, żywność i rolnictwo: działalność lecznicza, prawa pacjenta, produkty lecznicze, żywność, weterynaria i regulacje sektora rolnego."
 dependencies:
   requires:
@@ -39,7 +39,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 - tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[NIL, CBOSA]`.
 
 **Prawo farmaceutyczne i medyczne jest nowelizowane kilka razy rocznie.**
-Prawo farmaceutyczne: nowelizacje Dz.U. 2025 poz. 924, 1416, 1537 po t.j. Dz.U. 2026 poz. 612.
+Prawo farmaceutyczne: t.j. Dz.U. 2026 poz. 612; nowelizacje po t.j.: Dz.U. 2026 poz. 791, 1004, 1079, 1518 (reklama aptek od 3.12.2026).
 Wykaz leków refundowanych: aktualizowany co 3 miesiące — zawsze sprawdzaj mz.gov.pl.
 
 
@@ -114,14 +114,14 @@ OŚWIATA:
 
 FARMACJA:
   [✓] OK    mod-PrFarm-prawo-farmaceutyczne
+              (scalony kanceryjski: framework + intake + GIF/WIF + URPL + refundacja +
+               reklama; t.j. Dz.U. 2026 poz. 612; alerty: TSUE C-200/24, projekt UDER114)
   [✓] OK    mod-rzadkie-choroby-genetyczne-plan-leki-sieroce
               (dodany 2026-07-20: Plan dla Chorób Rzadkich [6 obszarów,
                OECR, rejestr, paszport pacjenta], leki sieroce
                [mechanizm refundacji, 36+12 nowych terapii 2024-2025,
                proponowana nowelizacja]. Odpowiedź na pytanie
                użytkownika)
-              (scalony kanceryjski: framework + intake + GIF/WIF + URPL + refundacja +
-               reklama; t.j. Dz.U. 2026 poz. 612; alerty: TSUE C-200/24, projekt UDER114)
   [✓] OK    mod-PrFarm-szczegolowy
               (szczegółowy framework: dopuszczanie do obrotu, GMP, reklama,
                apteki, hurtownie — uzupełnia mod-PrFarm-prawo-farmaceutyczne;
@@ -141,6 +141,9 @@ FARMACJA:
 
 MEDYCYNA I PRAWA PACJENTA:
   [✓] OK    mod-ustawa-prawa-pacjenta-framework
+              (prawa pacjenta RPP + Dz.U. 2024 poz. 581, błąd medyczny, FKZM, zgoda na leczenie,
+               dokumentacja medyczna, odpowiedzialność cywilna szpitala/lekarza;
+               scalony z: mod-ustawa-RPP-prawa-pacjenta)
   [✓] OK    mod-rzecznik-praw-pacjenta-RPP
               (dodany 2026-07-21: pełna treść o RPP [wszczęcie z
                wniosku/z urzędu, praktyki naruszające zbiorowe prawa
@@ -148,9 +151,6 @@ MEDYCYNA I PRAWA PACJENTA:
                rozstrzygnięcia z terminem 30 dni na odpowiedź adresata]
                — dotąd RPP był jednym słowem na liście. Odpowiedź na
                pytanie użytkownika)
-              (prawa pacjenta RPP + Dz.U. 2024 poz. 581, błąd medyczny, FKZM, zgoda na leczenie,
-               dokumentacja medyczna, odpowiedzialność cywilna szpitala/lekarza;
-               scalony z: mod-ustawa-RPP-prawa-pacjenta)
   [✓] OK    mod-ustawa-medyczne-szczegolowy
               (szczegółowy framework medyczny: intake, terminy, predykcja, orzecznictwo)
   [✓] OK    mod-ustawa-dzialalnosc-lecznicza-pacjent
@@ -175,7 +175,7 @@ ZAWODY MEDYCZNE:
   [✓] OK    mod-ustawa-zdrowie-psychiczne
               (ustawa o ochronie zdrowia psychicznego — przymus, psychiatria sądowa)
   [✓] OK    mod-ustawa-diagnostyka-laboratoryjna
-              (ustawa o medycynie laboratoryjnej / diagnostyce — Dz.U. 2022 poz. 2162)
+              (ustawa o medycynie laboratoryjnej — Dz.U. 2025 poz. 1295 t.j.)
   [✓] NOWY  mod-ustawa-aptekarz-zawod
               (Dz.U. 2025 poz. 1693 t.j.; zawód zaufania publicznego —
                samorząd NIA/okręgowe izby aptekarskie, rejestr farmaceutów;

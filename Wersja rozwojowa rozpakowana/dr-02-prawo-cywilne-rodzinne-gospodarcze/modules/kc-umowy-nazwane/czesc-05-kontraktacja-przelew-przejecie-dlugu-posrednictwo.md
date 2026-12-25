@@ -10,18 +10,18 @@ Sprzedaż płodów rolnych (przedawnienie 2 lata, art. 554) → część 1; poda
 
 | Przepis | Kwalifikator |
 |---|---|
-| art. 613 § 1 | producent rolny zobowiązuje się wytworzyć i dostarczyć oznaczoną ilość produktów rolnych określonego rodzaju; kontraktujący — odebrać w terminie, zapłacić cenę i spełnić świadczenie dodatkowe, jeżeli umowa je przewiduje |
-| art. 613 § 2–4 | ilość może być oznaczona powierzchnią upraw / liczbą zwierząt; do ceny — przepisy o sprzedaży odpowiednio; producent to także grupa producentów rolnych, spółdzielnia rolników (ustawa z 4.10.2018 r.) i ich związki |
+| art. 613 § 1 | producent rolny zobowiązuje się wytworzyć i dostarczyć oznaczoną ilość produktów rolnych określonego rodzaju; kontraktujący — odebrać w terminie, zapłacić cenę i spełnić świadczenie dodatkowe, jeżeli przewiduje je umowa lub przepis szczególny |
+| art. 613 § 2–4 | ilość może być oznaczona także według obszaru, z którego produkty mają być zebrane; do ceny — przepisy o sprzedaży odpowiednio; producent to także grupa producentów rolnych, spółdzielnia rolników (ustawa z 4.10.2018 r.) i ich związki |
 | art. 614 | gospodarstwo prowadzone wspólnie → **odpowiedzialność solidarna** za zobowiązania z umowy |
 | art. 615 | świadczenia dodatkowe kontraktującego: środki produkcji, pomoc finansowa, pomoc agro- i zootechniczna, premie |
-| art. 616 | umowa **powinna być zawarta na piśmie** (forma dowodowa, art. 74) |
+| art. 616 | umowa **powinna być zawarta na piśmie** (forma dowodowa, art. 74; ograniczeń dowodowych nie stosuje się między przedsiębiorcami — art. 74 § 4; to samo dotyczy art. 511) |
 | art. 617 | kontraktujący ma prawo nadzoru i kontroli przebiegu produkcji |
 | art. 618 | miejsce spełnienia świadczenia — miejsce wytworzenia, chyba że umówiono inaczej |
 | art. 620 | świadczenie podzielne → kontraktujący nie może odmówić przyjęcia części, chyba że to zastrzeżono |
 | art. 621 | rękojmia jak przy sprzedaży; odstąpienie przy wadzie fizycznej **tylko gdy wada jest istotna** |
 | art. 622 | niemożność dostarczenia wskutek okoliczności, za które żadna ze stron nie odpowiada (szerzej niż siła wyższa) → producent zwraca tylko zaliczki i kredyty bankowe; § 2 — umowa może być korzystniejsza dla producenta |
-| art. 623 | producent, który z własnej winy nie zawiadomił w terminie o niemożności wykonania, nie może się na nią powołać (wyjątki: kontraktujący wiedział, okoliczność powszechnie znana) |
-| art. 624 | **przedawnienie 2 lata** od spełnienia świadczenia przez producenta albo od dnia, w którym miało być spełnione; przy świadczeniu częściowym — od ostatniej części |
+| art. 623 | jeżeli umowa nakłada obowiązek zgłoszenia niemożności dostarczenia w określonym terminie: producent, który z własnej winy go nie dopełnił, nie może się na nią powołać (wyjątki: kontraktujący wiedział, okoliczność powszechnie znana) |
+| art. 624 | **przedawnienie 2 lata** od spełnienia świadczenia przez producenta albo od dnia, w którym miało być spełnione; przy świadczeniu częściowym — od ostatniej części; koniec terminu 31 grudnia (art. 118 zd. 2) |
 | art. 625 | obowiązki przechodzą na nowego posiadacza gospodarstwa; wyjątek — nabywca odpłatny, który przy należytej staranności nie wiedział o umowie |
 | art. 626 | wniesienie gospodarstwa do rolniczej spółdzielni produkcyjnej → spółdzielnia wstępuje w umowę albo umowa wygasa |
 
@@ -39,7 +39,7 @@ Umowy dostaw produktów rolnych i nieuczciwe praktyki w łańcuchu dostaw — pr
 | art. 512 | do zawiadomienia przez zbywcę zapłata do rąk zbywcy zwalnia dłużnika, chyba że wiedział o przelewie |
 | art. 513 § 1 | dłużnik zachowuje zarzuty przeciw zbywcy z chwili powzięcia wiadomości o przelewie |
 | art. 513 § 2 | potrącenie wierzytelności wobec zbywcy także wymagalnej po zawiadomieniu — **nie**, gdy stała się wymagalna później niż wierzytelność przelana |
-| art. 514 | zakaz przelewu w wierzytelności stwierdzonej pismem skuteczny wobec nabywcy tylko przy wzmiance w piśmie albo wiedzy nabywcy |
+| art. 514 | zakaz przelewu w wierzytelności stwierdzonej pismem skuteczny wobec nabywcy tylko przy wzmiance w piśmie albo wiedzy nabywcy; w transakcji handlowej dłużnik duży przedsiębiorca – wierzyciel MŚP zakaz jest **bezskuteczny**, gdy zapłata nie nastąpiła w terminie (art. 9a ustawy o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych; nie dotyczy dłużnika publicznego) |
 | art. 515 | dłużnik, który zapłacił nabywcy po pisemnym zawiadomieniu zbywcy, chroniony przed zarzutem nieważności przelewu (chyba że ją znał) |
 | art. 516 | zbywca odpowiada za istnienie wierzytelności (veritas); za wypłacalność dłużnika (bonitas) — tylko gdy to przyjął |
 | art. 517 | papiery na okaziciela i indosowe — nie przelew, lecz przeniesienie dokumentu |
@@ -55,7 +55,7 @@ Windykacja z nabytej wierzytelności (fundusze, cesja na firmę windykacyjną): 
 | art. 519 § 2 | 1) umowa wierzyciel–przejemca za zgodą dłużnika albo 2) umowa dłużnik–przejemca za zgodą wierzyciela; zgoda wierzyciela **bezskuteczna**, gdy nie wiedział, że przejemca jest niewypłacalny |
 | art. 520 | strona może wyznaczyć termin na zgodę; bezskuteczny upływ = **odmowa zgody** |
 | art. 521 § 1 | dłużnik odmówił zgody → umowa uważana za niezawartą |
-| art. 521 § 2 | wierzyciel odmówił zgody → przejemca odpowiada wobec dłużnika, że wierzyciel nie będzie żądał od niego świadczenia (skutek: przystąpienie do długu w stosunku wewnętrznym) |
+| art. 521 § 2 | wierzyciel odmówił zgody → przejemca odpowiada wobec dłużnika, że wierzyciel nie będzie żądał od niego świadczenia (skutek jak w art. 392: odpowiedzialność tylko wobec dłużnika; wierzyciel nie nabywa roszczenia do przejemcy, to nie jest przystąpienie do długu) |
 | art. 522 | **forma pisemna pod rygorem nieważności** — umowa o przejęcie długu i zgoda wierzyciela |
 | art. 523 | zbycie nieruchomości z obowiązkiem zwolnienia zbywcy od długów związanych z własnością → w razie wątpliwości przejęcie tych długów |
 | art. 524 § 1 | przejemcy przysługują zarzuty dłużnika, **z wyjątkiem potrącenia** z wierzytelności dłużnika |
@@ -69,7 +69,7 @@ Test: czy dłużnik pierwotny zostaje zwolniony? Tak → art. 519 (i zgoda drugi
 
 | Przepis | Kwalifikator |
 |---|---|
-| UGN art. 179 | uchylony — pośrednictwo jest działalnością wolną (brak licencji) |
+| UGN art. 179 | uchylony — brak licencji, ale wymagana **niekaralność** za przestępstwa z art. 180a ust. 1: osoby fizycznej, wspólników prowadzących sprawy spółki, reprezentantów i członków zarządu, a także osób kierujących czynnościami i beneficjenta rzeczywistego (ust. 2) |
 | UGN art. 180 ust. 3 | zakres czynności określa umowa pośrednictwa; **forma pisemna lub elektroniczna pod rygorem nieważności** |
 | UGN art. 181 ust. 3 | obowiązkowe ubezpieczenie OC pośrednika (także za osoby działające pod jego nadzorem) |
 | UGN art. 181 ust. 3a | kopia dokumentu ubezpieczenia aktualnego na dzień zawarcia umowy — **załącznik do umowy**; obowiązek informowania o zmianach |

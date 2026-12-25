@@ -3,12 +3,12 @@
 **Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
 **Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany)).
 **Akt:** UIA (ustawa o izbach aptekarskich) — t.j. Dz.U. 2025 poz. 1693.
-**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27).
+**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
 **Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
 **Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 4, 25, 27, 37aa–37azb (dodane, rozdz. 3a–3d)).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
-**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19).
+**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19; przyszłe ujęte w t.j.: 2025/1716 [OD 2031-01-01: 2025/1716] — art. 17 ust. 2 pkt 3 (uchylony), 17 ust. 4 (uchylony), 20 ust. 2a (dodany), 43).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -207,12 +207,12 @@ Dz.U. 2024 poz. 416 t.j. ze zm. — VER ELI 2026-08-28.
   wymagają porozumienia z właściwym przedstawicielem dyplomatycznym.
 - **art. 27 ust. 1:** przy naruszeniu wymagań higienicznych/zdrowotnych
   inspektor nakazuje decyzją usunięcie uchybień w terminie.
-- **art. 27 ust. 2:** przy bezpośrednim zagrożeniu życia lub zdrowia może
-  nakazać m.in. unieruchomienie zakładu/części, zamknięcie obiektu,
-  wyłączenie środka transportu albo wycofanie produktu z obrotu; przy
-  konkretnej decyzji sprawdź aktualny pełny katalog i rygor wykonalności.
-- **art. 28:** sprzeciw wobec uruchomienia obiektu / technologii może
-  wstrzymać dalsze działania do rozstrzygnięcia przez organ wyższego stopnia.
+- **art. 27 ust. 2:** gdy naruszenie spowodowało bezpośrednie zagrożenie życia lub
+  zdrowia ludzi, inspektor nakazuje (obowiązek, nie uznanie) m.in. unieruchomienie
+  zakładu/części, zamknięcie budynku, wyłączenie środka transportu albo wycofanie
+  produktu z obrotu; decyzja podlega natychmiastowemu wykonaniu z mocy ustawy.
+- **art. 28:** sprzeciw wobec uruchomienia obiektu / technologii
+  wstrzymuje dalsze działania do wydania decyzji przez inspektora wyższego stopnia (ust. 2).
 - **art. 29:** zabezpieczenie pomieszczeń, urządzeń, produktów i substancji;
   w nieuregulowanym zakresie odwołanie do egzekucji administracyjnej.
 - **art. 29a:** informacje objęte prawnie chronioną tajemnicą kontrolowanego
@@ -224,6 +224,8 @@ Dz.U. 2024 poz. 416 t.j. ze zm. — VER ELI 2026-08-28.
 I instancji. Najpierw ustal rzeczową i miejscową właściwość konkretnego
 państwowego inspektora oraz przepis szczególny (żywność, choroby zakaźne,
 chemikalia, kosmetyki, działalność lecznicza itd.).
+Obowiązkowe szczepienia, kwarantanna, izolacja: ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób
+zakaźnych u ludzi (Dz.U. 2025 poz. 1675 t.j. ze zm., szczepienia art. 5 i 17, decyzja inspektora art. 33, izolacja i kwarantanna art. 34).
 
 ---
 
@@ -233,13 +235,14 @@ chemikalia, kosmetyki, działalność lecznicza itd.).
 
 ## TERMINY — SPRAWDŹ JAKO PIERWSZE
 ```
-Odwołanie od decyzji GIF / WIF:                    14 dni (art. 129 §2 KPA)
-Skarga do WSA:                                     30 dni od decyzji II inst.
+Odwołanie od decyzji WIF (do GIF):                 14 dni (art. 129 §2 KPA)
+Decyzja GIF w I instancji (np. hurtownie, art. 74): wniosek o ponowne rozpatrzenie, 14 dni (art. 127 §3 w zw. z art. 5 §2 pkt 4 KPA)
+Skarga do WSA:                                     30 dni od doręczenia rozstrzygnięcia (art. 53 §1 PPSA)
 Cofnięcie zezwolenia na prowadzenie apteki:        postępowanie KPA — 14 dni na odwołanie
-Sprzeciw WIF wobec uruchomienia apteki:            30 dni od zgłoszenia
+Sprzeciw WIF wobec zmiany kierownika apteki:       30 dni od złożenia wniosku (art. 88 ust. 2d PF); apteka wymaga zezwolenia WIF, nie zgłoszenia
 Pozwolenie na dopuszczenie do obrotu (rejestracja): URPL — weryfikuj aktualny termin
 Termin na uzupełnienie braków formalnych:          wyznaczony przez organ
-Odpowiedzialność zawodowa farmaceuty:              brak terminu zawitego na skargę
+Odpowiedzialność zawodowa farmaceuty:              wszczęcie do 3 lat od czynu, karalność 5 lat; przy przestępstwie nie wcześniej niż przedawnienie karne (art. 56 ustawy o izbach aptekarskich, Dz.U. 2025 poz. 1693)
 ```
 
 ## FAZA 0 — INTAKE
@@ -256,19 +259,20 @@ Odpowiedzialność zawodowa farmaceuty:              brak terminu zawitego na sk
   → kwestia refundacji / cenowa
   → sprawa dyscyplinarna farmaceuty
 □ Jaka data decyzji / zdarzenia? (termin odwołania)
-□ Czy sprawa dotyczy obrotu produktami z art. 37j–37n PF (hurtownie)?
+□ Czy sprawa dotyczy obrotu hurtowego (hurtownie — art. 74 i nast. PF)?
 ```
 
 ## MAPA ORGANÓW I KOMPETENCJI
 ```
 GIF (Główny Inspektor Farmaceutyczny):
   → Organ II inst. od decyzji WIF
-  → Nadzór nad hurtowniami ogólnopolskimi i wytwórcami
-  → Rejestr aptek szpitalnych / zakładowych
+  → Organ I inst. dla hurtowni farmaceutycznych (zezwolenie, zmiana, cofnięcie — art. 74 ust. 1–2) i wytwórców;
+    hurtownie weterynaryjnych produktów leczniczych: Główny Lekarz Weterynarii (art. 74 ust. 3)
   → Postępowanie w sprawie wycofania produktu z obrotu
 
 WIF (Wojewódzki Inspektor Farmaceutyczny):
   → Organ I inst. dla aptek ogólnodostępnych
+  → Rejestry zezwoleń na apteki, także szpitalne i zakładowe (art. 107 ust. 1)
   → Kontrola aptek (KPA — wszczyna z urzędu lub na wniosek)
   → Decyzje o cofnięciu / zawieszeniu zezwolenia
 
@@ -290,12 +294,12 @@ NIA (Naczelna Izba Aptekarska):
 
 ### Warunki uzyskania (art. 99 PF)
 ```
-□ Podmiot: wyłącznie farmaceuta (osoba fizyczna) lub spółka jawna/partnerska
+□ Podmiot: farmaceuta z prawem wykonywania zawodu (jednoosobowa działalność), spółka jawna/partnerska wyłącznie farmaceutów i wyłącznie do prowadzenia aptek albo uczelnia kształcąca na kierunku farmacja (ust. 4 pkt 1–3; uczelnia — jedna apteka, ust. 3i)
   → Zakaz: sieci apteczne (>1% aptek w woj.), hurtownie, producenci, sklepy ogólne
   → "Apteka dla aptekarza": zasada z nowelizacji 2017 r. — weryfikuj aktualne wyjątki
 □ Lokal: spełnia wymagania architektoniczne i sanitarne (rozporządzenie MZ)
 □ Kierownik apteki (art. 88 ust. 2 PF): 5 lat stażu w aptece ogólnodostępnej albo specjalizacja + 2 lata stażu
-□ Godziny otwarcia: min. 8h/dobę, w woj. i powiatach wg rozporządzenia
+□ Godziny otwarcia: brak ustawowego minimum godzin; rozkład dostosowany do potrzeb ludności powiatu, przekazywany zarządowi powiatu do 30 września na rok następny (art. 94 ust. 1–2)
 □ Przynależność do izby aptekarskiej
 □ Brak przesłanek odmowy z art. 99 ust. 3 i 3a PF (niżej)
 
@@ -305,7 +309,11 @@ PRZESŁANKI ODMOWY I KRYTERIA (art. 99 PF — t.j. Dz.U. 2026 poz. 612):
   → ust. 3a: wnioskodawca/wspólnik prowadzi (sam lub przez spółki/podmioty kontrolowane/grupę) co najmniej 4 apteki
   → ust. 3b: DEMOGRAFIA I ODLEGŁOŚĆ — co najmniej 3000 mieszkańców gminy na 1 aptekę ORAZ co najmniej 500 m
     (w linii prostej, między wejściami do izb ekspedycyjnych) od najbliższej apteki; liczba mieszkańców wg GUS (ust. 3c)
-  → ust. 3d: wyłączenie ograniczeń z ust. 3b m.in. przy odległości co najmniej 1000 m (pkt 1) — pozostałe wyjątki odczytaj
+  → ust. 3d: wyłączenie ograniczeń z ust. 3b m.in. przy odległości co najmniej 1000 m (pkt 1) i nabyciu apteki od spadkobiercy pod tym samym adresem (pkt 2)
+  → ust. 3e–3h: Minister Zdrowia może zgodzić się na pominięcie ust. 3b; wymagane pozytywne opinie WIF i wójta (burmistrza, prezydenta) — brak opinii w 30 dni = negatywna
+  → art. 101 (odmowa obligatoryjna): cofnięte w ostatnich 3 latach zezwolenie na wytwarzanie, import, aptekę lub hurtownię
+    (pkt 2); hurtownia, wytwarzanie, pośrednictwo lub działalność lecznicza, także sam wniosek (pkt 3); brak rękojmi (pkt 4);
+    kara z art. 127, 127b lub 127c w ostatnich 3 latach (pkt 5); skazanie z art. 126b lub 126c (pkt 7)
   ✅ [VER: ELI DU/2026/612 art. 88, 99, RZĄD 1, 2026-11-14] (poprzednio błędnie: „art. 104”, „art. 99 ust. 3a pkt 3b”,
      „brak ustawowego kryterium odległości”)
 ```
@@ -313,9 +321,12 @@ PRZESŁANKI ODMOWY I KRYTERIA (art. 99 PF — t.j. Dz.U. 2026 poz. 612):
 ### Cofnięcie zezwolenia (art. 103 PF)
 ```
 OBLIGATORYJNE COFNIĘCIE gdy:
-  → Apteka rażąco narusza przepisy PF (po wcześniejszym wezwaniu do usunięcia)
-  → Przestała spełniać warunki wymagane przy udzieleniu zezwolenia
-  → Farmaceuta-właściciel utracił prawo wykonywania zawodu
+  → Obrót produktami niedopuszczonymi do obrotu (ust. 1 pkt 1)
+  → Naruszenie art. 86a (ust. 1 pkt 2) — WIF może odstąpić przy znikomej wadze (ust. 1b)
+  → Utrata prawa wykonywania zawodu przez farmaceutę lub wspólnika, gdy uniemożliwia prowadzenie apteki (ust. 1 pkt 3)
+  → Okoliczność z art. 101 pkt 3, np. prowadzenie hurtowni (ust. 1a); przejęcie kontroli wbrew art. 99 ust. 3aa (ust. 2a)
+FAKULTATYWNE (ust. 2: WIF „może”): m.in. nieusunięcie w terminie uchybień wskazanych w decyzji, utrudnianie
+  kontroli mimo uprzedzenia, nieuruchomienie apteki w 4 miesiące lub 6 miesięcy przerwy, niewykonanie decyzji z art. 94a ust. 3
 
 TRYB:
   Kontrola WIF → protokół → decyzja WIF
@@ -383,7 +394,7 @@ OBWIESZCZENIE MZ: aktualizacja co 3 miesiące (1 styczeń, kwiecień, lipiec, pa
 DECYZJA REFUNDACYJNA:
   → Podmiot odpowiedzialny składa wniosek refundacyjny do MZ
   → Negocjacje z Komisją Ekonomiczną MZ
-  → Decyzja MZ → odwołanie do MZ (III KPA) → skarga do WSA
+  → Decyzja MZ → wniosek o ponowne rozpatrzenie sprawy do MZ (art. 127 §3 KPA) albo od razu skarga do WSA (art. 52 §3 PPSA)
 
 CENY LEKÓW REFUNDOWANYCH:
   → Urzędowe ceny zbytu dla refundowanych — ustalane decyzją MZ
@@ -399,8 +410,11 @@ TRYBY:
   C. Procedura wzajemnego uznania (MRP) — rozszerzenie istniejącego pozwolenia
   D. Procedura centralna (EMA) — pozwolenie EU-wide (lek innowacyjny, biologiczny)
 
-POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat → odnowienie (art. 28 PF)
-(Zezwolenie na aptekę: bezterminowe — do cofnięcia przez organ; patrz art. 103 PF)
+POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat (art. 7 ust. 3 PF) → przedłużenie na czas nieokreślony na wniosek złożony co najmniej 9 miesięcy przed upływem ważności (art. 29 ust. 2); weterynaryjne: od razu na czas nieokreślony (art. 5 ust. 2 rozp. UE 2019/6)
+(Zezwolenie na aptekę: bezterminowe — do cofnięcia (art. 103 PF) albo wygaśnięcia, m.in. przez śmierć, rezygnację lub
+ likwidację (art. 104 ust. 1); po śmierci właściciela następcy spełniający warunki: 12 miesięcy na wniosek o zmianę, inaczej wygasa (ust. 1a pkt 1, ust. 1b);
+ gdy następca lub zarządca sukcesyjny spełnia tylko warunki art. 99 ust. 4a i 4b (nie ust. 4 pkt 1) — ten sam wniosek w 12 miesięcy,
+ ale zezwolenie najwyżej do 24 miesięcy od śmierci (ust. 1a pkt 2, ust. 1c pkt 2))
 ZMIANA WARUNKÓW: CharPL, SPC — decyzja URPL; duże/małe zmiany (wg rozporządzeń)
 COFNIĘCIE POZWOLENIA: gdy lek nieskuteczny, szkodliwy lub fałszywych danych
 
@@ -417,7 +431,7 @@ KARY: upomnienie / nagana / zawieszenie prawa wykonywania (do 3 lat) / pozbawien
 
 PODSTAWY:
   → Naruszenie zasad etyki farmaceutycznej
-  → Naruszenie przepisów o wykonywaniu zawodu
+  → Naruszenie przepisów o wykonywaniu zawodu (ustawa o zawodzie farmaceuty, Dz.U. 2025 poz. 608 t.j.; moduł `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-aptekarz-zawod.md`)
   → Rażące błędy zawodowe
 
 TRYB: skarga do OIA → postępowanie wyjaśniające → rozprawa → orzeczenie
@@ -442,22 +456,22 @@ BENCHMARKING:
   → Portal NSA: nsa.gov.pl | TSUE: curia.europa.eu
   ⚠️ NIEZWERYFIKOWANE — wyszukaj URL przed powołaniem
 
-REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymanie decyzji
-              □ Argumentacja z wyroku TSUE  □ Skarga do sądu aptekarskiego
+REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymanie decyzji (sąd nie wstrzyma cofnięcia z art. 103 ust. 1 pkt 2 i ust. 2 pkt 3 PF: art. 108 ust. 4a wyłącza art. 61 § 3 PPSA; tak samo kary z art. 127b ust. 1 — art. 127b ust. 4)
+              □ Argumentacja z wyroku TSUE  □ Skarga do rzecznika odpowiedzialności zawodowej (OIA); po orzeczeniu Naczelnego Sądu Aptekarskiego: kasacja do SN, 2 mies. (art. 46b UIA)
 ```
 
 ## ŁĄCZ Z
 | Sytuacja | Skill |
 |---|---|
 | Odwołanie od decyzji WIF/GIF | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` + `pisma-procesowe-v3` |
-| Skarga do WSA | `pisma-procesowe-v3` + `kpa-admin.md` |
+| Skarga do WSA (30 dni od doręczenia, art. 53 §1 PPSA) | `pisma-procesowe-v3` + `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md` |
 | Błąd medyczny / prawa pacjenta | `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-prawa-pacjenta-framework.md` + `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-medyczne-szczegolowy.md` |
 | Naruszenie przepisów — odpow. karna | `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-KPK-framework-karne.md` + `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md` |
 | Umowa z hurtownią / dystrybucja | `analizator-umow-v1` |
 | Analiza szans odwołania | `analiza-sadowa-v6` |
 | Orzecznictwo NSA / WSA / TSUE | `orzeczenia-sadowe-v2` |
 
-*PF: Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026) + nowelizacje Dz.U. 2025 poz. 924, 1416, 1537*
+*PF: Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026) + nowelizacje po t.j.: Dz.U. 2026 poz. 791, 1004, 1079, 1518*
 ✅ FAZA 3E ZAMKNIĘTA 2026-08-21 (F-45): numer t.j. i lista nowelizacji
 POTWIERDZONE jako aktualne i kompletne — zweryfikowane bezpośrednim
 cytatem obwieszczenia (api.sejm.gov.pl/eli, Rząd 1) + infor.pl, oia.koszalin.pl:

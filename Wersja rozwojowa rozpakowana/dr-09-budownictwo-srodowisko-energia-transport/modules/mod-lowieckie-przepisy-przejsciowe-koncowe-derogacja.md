@@ -68,7 +68,8 @@ lub rekonstrukcyjną.
 ## 2. ART. 55-57 — PRZEPISY ZMIENIAJĄCE (treść pominięta w tekście jednolitym)
 
 Tekst jednolity **nie odtwarza treści** tych przepisów — w obu źródłach
-figuruje formuła „(zmiany pominięto)". Ustawy zmieniane:
+figuruje formuła „(zmiany pominięto)". Pomija też art. 61 i 62 („(pominięty)"):
+ich treść czytaj z Dz.U. 1995 poz. 713 i Dz.U. 1997 poz. 72 (zmiana art. 61). Ustawy zmieniane:
 
 | Przepis | Ustawa zmieniana | Status ustawy zmienianej |
 |---|---|---|
@@ -106,9 +107,10 @@ przez okres **6 miesięcy** od dnia jej wejścia w życie.
 
 > ⛔ **PRZEPIS MARTWY — NIE POWOŁYWAĆ JAKO PODSTAWY REGLAMENTACJI.**
 > Wymóg koncesji z ust. 2 był sprzężony z ówczesnym reżimem dawnego
-> art. 17 (zezwolenie/wpis do rejestru polowań). **Art. 17 został
-> uchylony**, a dzisiejszy reżim to warunki materialne z art. 18
-> (zabezpieczenie majątkowe + egzamin + niekaralność), bez koncesji
+> art. 17 (w brzmieniu z 1995 r. — koncesja). **Art. 17 został
+> uchylony**, a dzisiejszy reżim to dla usług turystycznych warunki materialne z art. 18
+> (zabezpieczenie majątkowe + egzamin + niekaralność), a dla obrotu zwierzyną
+> i tuszami — ewidencja skupu i badania z art. 22, bez koncesji
 > i bez odrębnego rejestru. Powołanie art. 58 ust. 2 w sprawie
 > współczesnej = błąd kwalifikacji stanu prawnego.
 > Aktualny reżim: `mod-lowieckie-dzialalnosc-gospodarcza-turystyka-obrot.md`.
@@ -144,7 +146,9 @@ z Rozdz. 6a).
 1. **Spór o uprawnienia myśliwego z długim stażem** — osoba, która nabyła
    uprawnienia przed 17.02.1996, NIE musi wykazywać ich nabycia w trybie
    obecnego art. 42 i n.; podstawą jest art. 59 ust. 3. Odparcie zarzutu
-   „brak uprawnień, bo nie ma egzaminu w obecnym reżimie".
+   „brak uprawnień, bo nie ma egzaminu w obecnym reżimie". Najpierw sprawdź
+   ciągłość członkostwa w PZŁ: uprawnienia wygasają po 5 latach od jego
+   ustania albo gdy nie uzyskano go w 5 lat od ich nabycia (art. 42 ust. 10).
 2. **Spór o ciągłość bytu koła łowieckiego** (np. przy kwestionowaniu
    legitymacji koła do dzierżawy obwodu albo do występowania w sprawie
    o szkody łowieckie) — koło istniejące przed 17.02.1996 nie musi
@@ -200,8 +204,9 @@ przepisu **art. 29 ust. 2**.
 > **Znaczenie praktyczne dziś:** wyłącznie przy badaniu ciągłości tytułu
 > prawnego do obwodu w bardzo starych sporach (np. zasiedzenie roszczeń,
 > rozliczenia nakładów, spory o odpowiedzialność za szkody łowieckie
-> z okresu przejściowego). Odesłanie do art. 29 ust. 2 wskazuje właściwość
-> organów i tryb przy zawieraniu umów już w nowym reżimie.
+> z okresu przejściowego). Odesłanie do art. 29 ust. 2 (dodane ustawą Dz.U. 1997
+> nr 14 poz. 72) dawało dotychczasowemu dzierżawcy pierwszeństwo w zawarciu nowej umowy, na co najmniej
+> 10 lat; właściwość organów określał ust. 1.
 
 ---
 
@@ -247,7 +252,7 @@ status wg art. 59-60.
 | Zdarzenie | Termin | Podstawa | Status |
 |---|---|---|---|
 | Wejście ustawy w życie | 17.02.1996 | art. 64 | ✅ dana źródłowa |
-| Realizacja dawnych umów przedsiębiorstw | **6 miesięcy** od cezury → 17.08.1996 | art. 58 ust. 1 | ✅ **ZWERYFIKOWANE 2026-08-18** wprost z tekstu (gov.pl, dokument źródłowy Sejmu): "Przedsiębiorstwa... mogą realizować umowy zawarte przed dniem wejścia w życie ustawy przez okres 6 miesięcy od dnia jej wejścia w życie." Po 6 miesiącach — działalność wymaga koncesji (ust. 2, dziś martwy/zastąpiony reżimem zezwoleń). |
+| Realizacja dawnych umów przedsiębiorstw | **6 miesięcy** od cezury → 17.08.1996 | art. 58 ust. 1 | ✅ **ZWERYFIKOWANE 2026-08-18** wprost z tekstu (gov.pl, dokument źródłowy Sejmu): "Przedsiębiorstwa... mogą realizować umowy zawarte przed dniem wejścia w życie ustawy przez okres 6 miesięcy od dnia jej wejścia w życie." Po 6 miesiącach — działalność wymaga koncesji (ust. 2, dziś martwy; koncesję zastąpiły warunki z art. 18 i 22, bez zezwolenia). |
 | Status obwodów wyłączonych z wydzierżawienia | **1 rok** od cezury → luty 1997 | art. 60 ust. 2 | ✅ stają się ośrodkami hodowli zwierzyny pod warunkiem dostosowania celów do art. 28 ust. 2 w ciągu 1 roku |
 | Moc przepisów wykonawczych z 1959 r. | najdłużej **1 rok** od cezury → luty 1997 | art. 62 (treść w Dz.U. 1995 nr 147 poz. 713) | ✅ warunek niesprzeczności i termin maksymalny 1 roku |
 | Wygaśnięcie dawnych umów dzierżawy obwodów | **31.03.1997** | art. 61 | ✅ data wpisana w ustawie |
@@ -277,7 +282,7 @@ Sprawa dotyczy zdarzenia lub statusu SPRZED 17.02.1996?
     ├── Byt / ciągłość koła łowieckiego lub PZŁ
     │   → ⭐ art. 59 ust. 1-2 → dalej mod-lowieckie-PZL-kola-nadzor-ministra
     ├── Status obwodu łowieckiego utworzonego przed cezurą
-    │   → ⭐ art. 60 ust. 1 (staje się obwodem) → mod-lowieckie-obwody-dzierzawa
+    │   → ⭐ art. 60 ust. 1 (staje się obwodem) → mod-lowieckie-obwody-dzierzawa-odszkodowania
     ├── Status ośrodka hodowli zwierzyny (OHZ)
     │   → art. 60 ust. 2 — sprawdź, czy cele dostosowano w ciągu roku;
     │     jeśli nie — obwód NIE stał się OHZ

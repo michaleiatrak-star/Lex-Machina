@@ -162,9 +162,11 @@ REJESTR = [
      "skarga na interpretację: 30 dni (art. 53 § 1 PPSA); § 3 — 6 miesięcy dla prokuratora/RPO/RPD",
      "2026-09-16m"),
     ("W1-KPA-160",
-     r"art\.?\s*160\s*KPA(?![^\n]{0,40}(uchylon|UCHYLON))",
-     "art. 160 KPA jest uchylony — odszkodowanie: art. 417¹ § 2 KC",
-     "2026-09-16m"),
+     # „dawny art. 160 KPA” — właściwa podstawa przy decyzji ostatecznej sprzed 1.09.2004 (art. 5 ustawy
+     # Dz.U. 2004 poz. 1692; SN III CZP 112/10) — nie jest błędem.
+     r"(?<!dawny )(?<!dawnego )art\.?\s*160\s*KPA(?![^\n]{0,40}(uchylon|UCHYLON))",
+     "art. 160 KPA jest uchylony — odszkodowanie: art. 417¹ § 2 KC; dla decyzji ostatecznej sprzed 1.09.2004 pisz „dawny art. 160 KPA”",
+     "2026-12-24"),
     ("W1-KPA-128-odwolanie-14",
      r"art\.?\s*128\s*KPA[^\n]{0,20}odwołanie\s*\(14",
      "termin odwołania — art. 129 § 2 KPA (art. 128 — treść odwołania)",
@@ -443,6 +445,8 @@ PRZYPADKI = [
      "Zaskarżenie: skarga do WSA — TERMIN 14 DNI (art. 53 §3 PPSA — NIE 30 dni!)", 1, 0),
     ("W1 łapie odszkodowanie z art. 160 KPA",
      "→ Termin na odszkodowanie: 3 lata od stwierdzenia naruszenia prawa (art. 160 KPA", 1, 0),
+    ("W1 nie rusza dawnego art. 160 KPA dla decyzji sprzed 1.09.2004",
+     "decyzja sprzed 1.09.2004 — dawny art. 160 KPA, 3 lata od ostateczności decyzji nadzorczej", 0, 0),
     ("W1 nie rusza art. 160 KPA oznaczonego jako uchylony",
      "⛔ art. 160 KPA jest UCHYLONY — nie powołuj go", 0, 0),
     ("W1 łapie 6 miesięcy dla matki z art. 69 KRO",

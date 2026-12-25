@@ -17,8 +17,10 @@ zmiana 2026/1046 obowiązująca od 2026-11-05 nie obejmuje art. 8).*
 - art. 87 KC — kto złożył oświadczenie woli pod wpływem bezprawnej groźby drugiej strony lub osoby trzeciej, może uchylić
   się od skutków prawnych swego oświadczenia, jeżeli z okoliczności wynika, że mógł się obawiać, iż jemu samemu lub innej
   osobie grozi poważne niebezpieczeństwo osobiste lub majątkowe. Groźba działania zgodnego z prawem (np. zapowiedź
-  wypowiedzenia umowy o pracę z przyczyn, które je uzasadniają) nie jest groźbą bezprawną — wtedy nie art. 87 KC, lecz
-  ocena porozumienia według art. 8 KP i rażącej niekorzystności warunków.
+  wypowiedzenia umowy o pracę z przyczyn, które je uzasadniają) co do zasady nie jest groźbą bezprawną — wtedy ocena
+  porozumienia według art. 8 KP i rażącej niekorzystności warunków. WYJĄTEK: groźba działania zgodnego z prawem jest
+  bezprawna, gdy zmierza do celu niezgodnego z prawem lub zasadami współżycia społecznego, np. do wymuszenia zgody na
+  porozumienie stron, zwłaszcza gdy podstawy rozwiązania umowy są wysoce wątpliwe (wyrok SN z 2.03.2012, I PK 109/11).
 - art. 88 § 1 KC — uchylenie się od skutków oświadczenia woli złożonego innej osobie pod wpływem groźby następuje przez
   oświadczenie złożone tej osobie na piśmie (uzupełnienie 2026-12-16 przy weryfikacji: skutkiem art. 87 KC nie jest
   nieważność z mocy prawa, lecz uprawnienie do uchylenia się).
@@ -55,8 +57,9 @@ art. 42 i 84, nie obejmuje art. 267); KP t.j. Dz.U. 2026 poz. 1245 (brak zmian p
   pracownika; § 3 odsyła do art. 22² § 6–10 KP (DOPRECYZOWANIE 2026-12-16: było „domena pracodawcy — pracodawca co do zasady
   uprawniony do dostępu”; uprawnienie dotyczy poczty służbowej i jest ograniczone celem oraz tajemnicą korespondencji;
   t.j. 2026/1245).
-- Konto w domenie zewnętrznej (dostawca usługi poczty) nie jest pocztą służbową w rozumieniu art. 22³ KP — zmiana hasła
-  lub dostęp bez uprawnienia: ocena z art. 49 Konstytucji RP i art. 267 § 1–2 KK.
+- O tym, czy poczta jest służbowa (art. 22³ KP), nie decyduje domena, lecz to, czy konto udostępniono pracownikowi jako
+  narzędzie pracy (konto służbowe może działać u dostawcy zewnętrznego). Prywatne konto pracownika nie podlega temu
+  przepisowi — zmiana hasła lub dostęp bez uprawnienia: ocena z art. 49 Konstytucji RP i art. 267 § 1–2 KK.
 
 ## MOD-D.md — przywłaszczenie a zaliczka pracownicza; potrącenia z wynagrodzenia
 
@@ -103,5 +106,7 @@ Weryfikacja przy potrąceniu:
   karne); § 1 — domniemanie niewinności do prawomocnego wyroku.
 - Sprawy cywilne i pracownicze — zamiast in dubio ciężar dowodu:
   - art. 6 KC — ciężar udowodnienia faktu spoczywa na osobie, która z faktu tego wywodzi skutki prawne;
+    wyjątek — dyskryminacja w zatrudnieniu: przy różnicowaniu z przyczyn z art. 18³a § 1 KP to pracodawca musi udowodnić,
+    że kierował się obiektywnymi powodami (art. 18³b § 1 KP);
   - art. 232 KPC — strony są obowiązane wskazywać dowody dla stwierdzenia faktów, z których wywodzą skutki prawne; sąd może
     dopuścić dowód niewskazany przez stronę. Kto nie udowodnił faktu, z którego wywodzi skutki, ponosi skutki braku dowodu.

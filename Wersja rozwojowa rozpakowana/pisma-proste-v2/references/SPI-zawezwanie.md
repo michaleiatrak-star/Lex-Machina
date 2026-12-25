@@ -1,7 +1,7 @@
 # SPI — Odpowiedź na Zawezwanie do Próby Ugodowej
 
 *Ładuj gdy: użytkownik chce odpowiedzieć na zawezwanie do próby ugodowej.*
-*Termin: ustawa nie przewiduje terminu złożenia wniosku (praktyka: przed upływem przedawnienia, gdy celem jest jego przerwanie) — podstawy w JUR:pisma-proste-spi-oplata-koszty.*
+*Termin: ustawa nie przewiduje terminu złożenia wniosku (praktyka: przed upływem przedawnienia, gdy celem jest zawieszenie jego biegu) — podstawy w JUR:pisma-proste-spi-oplata-koszty.*
 
 ---
 
@@ -152,9 +152,11 @@ Jeśli roszczenie jest przedawnione — warto podnieść to w odpowiedzi jako ar
 przeciw zasadności ugody, nie tracąc przy tym pozycji procesowej w ewentualnym
 procesie (podniesienie zarzutu przedawnienia nie jest przyznaniem długu).
 
-**Przerwa biegu przedawnienia:**
-Ustal, czy to pierwsze zawezwanie czy kolejne. Przepis i ocena skutku: `view JUR:pisma-proste-spi-podstawy`
-(art. 123 § 1 pkt 1 KC); linia orzecznicza — tylko przez `orzeczenia-sadowe-v2`.
+**Wpływ na bieg przedawnienia:**
+Wniosek o zawezwanie nie przerywa biegu, tylko go zawiesza na czas postępowania pojednawczego
+(art. 121 pkt 6 KC, od 30.06.2022; do postępowań wszczętych wcześniej — przepisy dotychczasowe).
+Ustal datę wniosku oraz czy to pierwsze zawezwanie czy kolejne. Przepis i ocena skutku: `view JUR:pisma-proste-spi-podstawy`
+(art. 121 pkt 6 KC, dla wcześniejszych wniosków art. 123 § 1 pkt 1 KC); linia orzecznicza — tylko przez `orzeczenia-sadowe-v2`.
 
 > ⚠ Zweryfikuj aktualną linię orzeczniczą SN w portalu sn.pl przed użyciem.
 

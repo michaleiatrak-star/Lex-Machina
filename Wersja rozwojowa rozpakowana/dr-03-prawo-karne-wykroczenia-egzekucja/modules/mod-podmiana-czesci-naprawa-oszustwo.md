@@ -72,7 +72,7 @@ CZĘŚCI KLIENTA (art. 284 KK)
   to DODATKOWO wypełniać znamiona PRZYWŁASZCZENIA.
 
   ✅ **ZWERYFIKOWANE 2026-08-18 (F-26) — WAŻNA KOREKTA KWALIFIKACJI:**
-  część dostarczona klientowi przez WARSZTAT do zamontowania jest RZECZĄ
+  część dostarczona WARSZTATOWI przez KLIENTA do zamontowania jest RZECZĄ
   POWIERZONĄ w rozumieniu art. 284 §2 KK, NIE podstawowym §1. Pełna
   treść (Dz.U. aktualny t.j., źródła zbieżne: lexlege.pl, arslege.pl,
   lukaszoles.pl, sprawy-karne.biz.pl, pwrz.pl):
@@ -83,8 +83,10 @@ CZĘŚCI KLIENTA (art. 284 KK)
     §1, bo sprawca nadużywa zaufania związanego z powierzeniem.
   - **§4:** jeśli przywłaszczenie na szkodę osoby NAJBLIŻSZEJ — ściganie
     NA WNIOSEK pokrzywdzonego.
+  - ⚠️ **PRÓG 800 zł:** przywłaszczenie rzeczy wartej do 800 zł to WYKROCZENIE
+    (art. 119 §1 KW), nie art. 284 KK; oszustwo (art. 286 KK) progu nie ma.
   ⭐⭐ **Znaczenie praktyczne tej korekty:** oryginalna część klienta
-  została mu FIZYCZNIE POWIERZONA warsztatowi w konkretnym celu
+  została FIZYCZNIE POWIERZONA warsztatowi w konkretnym celu
   (zamontowanie) — to podręcznikowy przypadek §2, nie §1. Prawidłowa
   kwalifikacja to "art. 286 §1 KK w zb. z art. 284 §2 KK w zw. z art.
   11 §2 KK" (zbieg kumulatywny), nie "art. 286 §1 w zb. z art. 284 §1" —
@@ -193,7 +195,10 @@ KROK 3 — DWIE RÓWNOLEGŁE ŚCIEŻKI, NIEWYKLUCZAJĄCE się wzajemnie:
     to zwykle UMOWA O DZIEŁO, art. 627 i n. KC w zw. z art. 638) —
     żądanie: usunięcia wady (ponowna, prawidłowa naprawa NA KOSZT
     warsztatu), obniżenia ceny, LUB odstąpienia od umowy (przy
-    wadzie istotnej) + ODSZKODOWANIE za szkodę (np. jeśli
+    wadzie istotnej); KONSUMENT przy umowie przenoszącej własność
+    towaru (np. część z warsztatu, dzieło będące towarem): zamiast
+    rękojmi KC rozdz. 5a ustawy o prawach konsumenta (art. 43a i n.,
+    Dz.U. 2026 poz. 1244 t.j.) + ODSZKODOWANIE za szkodę (np. jeśli
     zamontowana używana/podrobiona część spowodowała DALSZĄ awarię)
 
 ⚠️ NIE PODEJMUJ SAMODZIELNYCH DZIAŁAŃ "śledczych" (nie demontuj/nie

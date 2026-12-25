@@ -2,14 +2,15 @@
 
 **Akt:** UEP (ustawa o emeryturach pomostowych) — t.j. Dz.U. 2024 poz. 1696; sprawdzone z t.j. w ELI 2026-12-18.
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, a jako brzmienie przyszłe t.j. drukuje [OD 2027-01-01: 2026/26] art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 v1.0.0 (utworzony 2026-08-18, F-29 pkt 4 — całkowity brak pokrycia tego tematu w DR-04)
 
 **Zweryfikowano 2026-12-23** wprost z t.j. Dz.U. 2024 poz. 1696 w ELI (art. 3–12, 21–25, 49).
 ⛔ Poprzednia wersja modułu podawała jako warunek pracę przed 1.01.1999 r. — **art. 4 pkt 5
-(i pkt 7) uchylono od 1.01.2024** (ustawa z 28.07.2023, Dz.U. 2023 poz. 1667).
+uchylono od 1.01.2024** (ustawa z 28.07.2023, Dz.U. 2023 poz. 1667); pkt 7 uchylono wcześniej,
+od 20.04.2022 (Dz.U. 2022 poz. 755).
 
 ## Akt prawny
 
@@ -28,9 +29,9 @@ Osoba z wcześniejszą odmową opartą wyłącznie na art. 4 pkt 5 może złoży
 ```
 1) urodzony PO 31.12.1948 r.
 2) co najmniej 15 LAT pracy w szczególnych warunkach lub o szczególnym
-   charakterze (w rozumieniu art. 3 ust. 1 i 3 TEJ ustawy — NIE mylić z
-   szerszym pojęciem z art. 32/33 ustawy o emeryturach i rentach z FUS,
-   patrz pułapka niżej)
+   charakterze, w pełnym wymiarze czasu pracy: po 31.12.2008 r. tylko prace
+   z art. 3 ust. 1 i 3 TEJ ustawy; przed 1.01.2009 r. także prace w rozumieniu
+   art. 32/33 ustawy o FUS (art. 3 ust. 4, 5 i 7), patrz pułapka niżej
 3) WIEK: co najmniej 55 lat (kobiety) / 60 lat (mężczyźni)
 4) staż UBEZPIECZENIOWY (składkowy + nieskładkowy wg art. 5-9 i 11
    ustawy o FUS): co najmniej 20 lat (kobiety) / 25 lat (mężczyźni)
@@ -39,7 +40,7 @@ Osoba z wcześniejszą odmową opartą wyłącznie na art. 4 pkt 5 może złoży
 6) PO 31.12.2008 r. wykonywał pracę w szczególnych warunkach/charakterze
    w rozumieniu ART. 3 UST. 1 i 3 TEJ ustawy (tylko prace z załącznika
    nr 1 lub 2); wyjątek: art. 49 (niżej)
-7) (uchylony od 1.01.2024)
+7) (uchylony od 20.04.2022 — Dz.U. 2022 poz. 755)
 ```
 
 **Art. 49 — bez pracy po 31.12.2008 r.:** prawo ma też osoba, która po 31.12.2008 r. nie wykonywała
@@ -48,9 +49,11 @@ i **w dniu wejścia ustawy w życie (1.01.2009)** miała wymagany okres pracy sz
 art. 3 ust. 1 i 3 (nowe, węższe pojęcie).
 
 ⭐⭐ **PUŁAPKA — DWIE DEFINICJE:** wykaz prac według art. 32/33 FUS (rozp. RM z 7.02.1983, wykazy
-A i B) jest szerszy niż załączniki nr 1 i 2 do ustawy pomostowej. Dla emerytury pomostowej liczy się
-wyłącznie praca z załączników; stare pojęcie ma znaczenie dla **rekompensaty** (art. 21).
-[NIEWERYFIKOWANE: VIII U 764/23 — sygnatura do sprawdzenia przed powołaniem]
+A i B) jest szerszy niż załączniki nr 1 i 2 do ustawy pomostowej. Wyłącznie praca z załączników liczy
+się dla: pracy **po 31.12.2008 r.** (art. 4 pkt 6) i całej ścieżki z **art. 49**. Kto spełnia art. 4 pkt 6,
+do 15 lat dolicza także okresy sprzed 2009 r. według starego pojęcia (art. 3 ust. 7). Stare pojęcie
+decyduje też o **rekompensacie** (art. 21).
+Tak dla art. 49: wyrok SO w Łodzi z 11.01.2024, VIII U 764/23 (SAOS; brzmienie sprzed 2024 r.).
 
 ⚠️ **15-letni staż NIE musi być nieprzerwany** — sumuje się okresy, także z różnych stanowisk
 i u różnych pracodawców. **Art. 12:** nie wlicza się okresów niewykonywania pracy, za które
@@ -124,9 +127,12 @@ emerytury pomostowej.**
 - **Dodatkowe obowiązki dokumentacyjne pracodawcy** (Rozdział 7, kontrola
   PIP): tworzenie i prowadzenie (1) WYKAZU stanowisk pracy w szczególnych
   warunkach/charakterze oraz (2) EWIDENCJI pracowników wykonujących takie
-  prace, za których jest obowiązek opłacania składek na FEP. Płatnik musi
-  też wystawiać ZAŚWIADCZENIA o okresach takiej pracy — istotne dla
-  pracownika przy ubieganiu się o emeryturę pomostową.
+  prace, za których jest obowiązek opłacania składek na FEP. Płatnik wystawia
+  ZAŚWIADCZENIA o okresach takiej pracy sprzed 1.01.2009 r. (art. 51); za późniejsze
+  składa do ZUS zgłoszenie danych do 31 marca za rok poprzedni, a po wniosku
+  pracownika o emeryturę — w 7 dni (art. 38). Brak wpisu do wykazu lub ewidencji:
+  pracownikowi służy SKARGA do PIP (art. 41 ust. 6), a ZUS zawiesza na ten czas
+  sprawę o emeryturę (art. 28 ust. 1a).
 - Państwowa Inspekcja Pracy ma kompetencje kontrolne w tym zakresie
   (od zmian obowiązujących od 1.01.2023 r.).
 
@@ -138,9 +144,13 @@ emerytury pomostowej.**
   dla zamieszkałych za granicą.
 - **Wysokość (art. 14):** podstawa obliczenia emerytury z art. 25 FUS podzielona przez średnie dalsze
   trwanie życia dla osoby w wieku **60 lat** z tablic obowiązujących w dniu wniosku.
-- Od decyzji odwołanie do sądu pracy i ubezpieczeń społecznych → `mod-ZUS-*`, `mod-KPC-postepowania-szczegolne`.
+- **Zawieszenie i ustanie:** podjęcie pracy szczególnej z art. 3 ust. 1 i 3 (stosunek pracy lub umowa
+  cywilnoprawna) zawiesza prawo bez względu na przychód (art. 17 ust. 4); inny przychód — zasady FUS
+  (ust. 1), w tym zawieszenie bez względu na przychód, dopóki nie rozwiązano stosunku pracy z dotychczasowym
+  pracodawcą (art. 103a FUS) — mimo uchylenia art. 4 pkt 7. Prawo ustaje najpóźniej w wieku 60 lat (K) / 65 lat (M) (art. 16) — trzeba złożyć wniosek o emeryturę.
+- Od decyzji odwołanie do sądu pracy i ubezpieczeń społecznych (art. 25 ust. 2) → `mod-SUS-ZUS-ubezpieczenia-spoleczne`.
 
 ## ⚠️ PUNKTY NIEZWERYFIKOWANE (do dociągnięcia przy konkretnej sprawie)
 
 1. Załączniki nr 1 i 2 — konkretny zawód klienta sprawdź wprost w ELI; nie zgaduj kwalifikacji.
-2. Orzecznictwo — uruchom `orzeczenia-sadowe-v2`; VIII U 764/23 niezweryfikowana.
+2. Orzecznictwo — uruchom `orzeczenia-sadowe-v2`; prawomocność VIII U 764/23 sprawdź przed powołaniem.

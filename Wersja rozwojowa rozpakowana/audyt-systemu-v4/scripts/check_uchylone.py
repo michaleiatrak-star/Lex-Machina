@@ -231,7 +231,9 @@ def header_acts(lines: list[str]):
             for pair in PAIR_RE.finditer(seg):
                 key = (pair.group(1), pair.group(2))
                 # „⛔ KOREKTA: było „Dz.U. …” — to t.j. innej ustawy”: numer wycofany, nie akt modułu.
-                if re.search(r"(?:\bbyło|\bpoprzednio|\bzamiast)\b[^;|]{0,25}$", seg[prev:pair.start()], re.I):
+                # „Po t.j.: Dz.U. 2026 poz. 815, Dz.U. …”: po dwukropku stoją nowelizacje, nie t.j. (2026-12-24).
+                if re.search(r"(?:\bbyło|\bpoprzednio|\bzamiast)\b[^;|]{0,25}$", seg[prev:pair.start()], re.I) \
+                        or re.search(r"\bpo t\.\s?j\.:(?:[^;()|]|\(od [^()]*\))*$", seg[:pair.start()], re.I):
                     prev = pair.end()
                     continue
                 if key not in found:

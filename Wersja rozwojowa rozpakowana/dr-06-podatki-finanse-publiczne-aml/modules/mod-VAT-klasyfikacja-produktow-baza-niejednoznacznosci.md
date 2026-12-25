@@ -1,6 +1,6 @@
 # mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
 **Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
@@ -26,12 +26,10 @@ DZIAŁALNOŚCI GOSPODARCZEJ podatnika, np. "47.19.Z — pozostała sprzedaż
 detaliczna"). PKD to kategoria REJESTROWA/statystyczna dotycząca FIRMY,
 nie towaru. Stawkę VAT na KONKRETNY TOWAR determinują:
 ```
-□ PKWiU (Polska Klasyfikacja Wyrobów i Usług) — klasyfikacja SAMEGO
-  TOWARU/USŁUGI, używana w załącznikach do ustawy VAT wskazujących
-  stawki obniżone
-□ CN (Nomenklatura Scalona, Combined Nomenclature) — klasyfikacja
-  CELNA/towarowa, używana RÓWNOLEGLE z PKWiU, zwłaszcza w kontekście
-  Wiążącej Informacji Stawkowej (WIS)
+□ CN (Nomenklatura Scalona, Combined Nomenclature) — dla TOWARÓW:
+  załączniki nr 3 i 10 do ustawy VAT wskazują towary kodami CN (art. 5a)
+□ PKWiU (Polska Klasyfikacja Wyrobów i Usług) — dla USŁUG w tych
+  załącznikach i w art. 41 ust. 12f (PKWiU 56 — wyżywienie)
 □ STATUS PRAWNY towaru wynikający z ODRĘBNYCH przepisów (np. "wyrób
   medyczny" w rozumieniu rozporządzenia MDR/ustawy o wyrobach
   medycznych) — TEN status, NIE sam kod PKWiU/CN, jest w wielu
@@ -57,7 +55,7 @@ MECHANIZM "TEGO SAMEGO TOWARU O DWÓCH STAWKACH":
      rękawiczkę nitrylową) w DWÓCH liniach dystrybucji
   2. JEDNA linia jest CERTYFIKOWANA jako wyrób medyczny (oznakowanie CE
      zgodne z MDR, deklaracja zgodności, dopuszczenie do obrotu jako
-     wyrób medyczny) → kwalifikuje się do pozycji 105 załącznika nr 3
+     wyrób medyczny) → kwalifikuje się do poz. 13 załącznika nr 3
      ustawy VAT → STAWKA 8%
   3. DRUGA linia (fizycznie MOŻE być IDENTYCZNA lub niemal identyczna)
      NIE POSIADA takiej certyfikacji, sprzedawana jest jako zwykły
@@ -71,22 +69,18 @@ MECHANIZM "TEGO SAMEGO TOWARU O DWÓCH STAWKACH":
      motoryzacja, kosmetyka) — RODZI TO PYTANIE, którą stawkę
      zastosować PRZY DALSZEJ SPRZEDAŻY
 
-ROZSTRZYGNIĘCIE tego punktu spornego (z interpretacji podatkowych,
-  potwierdzone w kilku niezależnych źródłach): DECYDUJE FAKTYCZNE
-  PRZEZNACZENIE zadeklarowane/wynikające z okoliczności SPRZEDAŻY, NIE
-  wyłącznie sam fakt posiadania przez towar CERTYFIKATU/dopuszczenia
-  jako wyrób medyczny w ogólności:
-  □ Sprzedaż DLA CELÓW MEDYCZNYCH (podmiotom leczniczym, aptekom,
-    odbiorcom deklarującym użycie medyczne) → 8% — towar POZOSTAJE
-    wyrobem medycznym w obrocie
-  □ Sprzedaż DLA CELÓW INNYCH NIŻ MEDYCZNE (hurtownia BHP, przemysł
-    spożywczy/kosmetyczny/motoryzacyjny) → 23%, MIMO że fizycznie to
-    TEN SAM towar zakupiony pierwotnie ze stawką 8% od dostawcy
-  ⚠️ TO OZNACZA: sprzedawca prowadzący sprzedaż MIESZANĄ (część
-  odbiorców medycznych, część niemedycznych) MUSI stosować RÓŻNE
-  stawki dla TEJ SAMEJ partii towaru w zależności od PRZEZNACZENIA
-  KONKRETNEJ transakcji — to WYSOKIE ryzyko błędu i przedmiot licznych
-  sporów z organami podatkowymi
+ROZSTRZYGNIĘCIE tego punktu spornego: poz. 13 zał. nr 3 wiąże 8% ze
+  STATUSEM towaru (wyrób medyczny, wyposażenie albo wyrób do diagnostyki
+  in vitro w rozumieniu rozp. 2017/745 i 2017/746, dopuszczony do obrotu
+  w RP), nie z tym, kto kupuje i do czego użyje:
+  □ Przeznaczenie medyczne określa PRODUCENT (etykieta, instrukcja,
+    deklaracja zgodności), nie nabywca
+  □ Rękawice o podwójnym statusie (wyrób medyczny + środek ochrony, także
+    „do ogólnych zastosowań”) → 8% (WIS 0115-KDST2-1.440.280.2021.9.MR)
+  □ Brak statusu wyrobu medycznego albo wyrób niezgodny z MDR, który nie
+    może być w obrocie (WIS w sekcji 2.1) → 23%
+  ⚠️ Źródła wtórne z sekcji 5 (bez sygnatur) podają 23% przy sprzedaży do
+  celów niemedycznych — przy sprzedaży MIESZANEJ zabezpiecz się własną WIS
 ```
 
 ### ⚠️ Ryzyko podatkowe przy błędnej klasyfikacji
@@ -108,18 +102,18 @@ odsetki za zwłokę.
 ```
 STATUS "WYRÓB MEDYCZNY" (rękawice DIAGNOSTYCZNE/chirurgiczne,
   oznakowanie CE wg MDR, wpis do rejestru, dopuszczone do obrotu jako
-  wyrób medyczny) → poz. 105 zał. nr 3 ustawy VAT → STAWKA 8%
+  wyrób medyczny) → poz. 13 zał. nr 3 ustawy VAT → STAWKA 8%
 STATUS "ZWYKŁY ŚRODEK OCHRONY/BHP" (rękawice ROBOCZE, bez certyfikacji
   medycznej) → PKWiU 22.19.60.0, CN 4015 19 00 (WPROST wyłączający
   zastosowania medyczne/chirurgiczne/dentystyczne/weterynaryjne z tej
   pozycji celnej) → STAWKA 23%
 ⭐ TA SAMA fizycznie rękawica (skład, grubość, właściwości barierowe)
-  MOŻE być sprzedawana w OBU kanałach — decyduje CERTYFIKACJA i
-  DEKLAROWANE PRZEZNACZENIE, nie inherentne właściwości fizyczne
+  MOŻE być sprzedawana w OBU kanałach — decyduje STATUS wyrobu i przeznaczenie
+  określone przez PRODUCENTA, nie inherentne właściwości fizyczne
 DOWÓD PRAKTYCZNY (WIS 0115-KDST2-2.440.170.2021.30.BM): rękawiczki
   nitrylowe sklasyfikowane pod CN dział 40 (nie jako wyrób medyczny) —
-  STAWKA 23% — mimo kontroli GIS wykazującej wcześniej deklarowany
-  status wyrobu medycznego klasy I z KRYTYCZNYMI NIEZGODNOŚCIAMI w
+  STAWKA 23% — mimo deklarowanego statusu wyrobu medycznego klasy I,
+  bo kontrola Prezesa URPL wykazała KRYTYCZNE NIEZGODNOŚCI w
   dokumentacji systemu zarządzania jakością/ryzykiem
 REKOMENDACJA: przy zakupie hurtowym rękawic ZAWSZE żądać (a) dowodu
   certyfikacji CE/MDR jeśli sprzedaż ma być ze stawką 8%, (b)
@@ -132,8 +126,8 @@ REKOMENDACJA: przy zakupie hurtowym rękawic ZAWSZE żądać (a) dowodu
 
 ```
 STATUS "WYRÓB MEDYCZNY" (maseczki chirurgiczne z certyfikacją
-  medyczną) → potencjalnie stawka obniżona (jeśli mieszczą się w
-  odpowiedniej pozycji załącznika)
+  medyczną, dopuszczone do obrotu w RP) → STAWKA 8% (poz. 13 zał. nr 3,
+  bez względu na CN)
 STATUS "ZWYKŁA MASECZKA OCHRONNA" (bez certyfikacji medycznej, np.
   maseczki tekstylne/higieniczne powszechnego użytku) → STAWKA
   PODSTAWOWA 23%
@@ -148,36 +142,44 @@ STATUS "ZWYKŁA MASECZKA OCHRONNA" (bez certyfikacji medycznej, np.
 
 ```
 STATUS "PRODUKT BIOBÓJCZY zarejestrowany" (wpisany do rejestru
-  produktów biobójczych, z odpowiednim pozwoleniem) → potencjalnie
-  stawka obniżona
+  produktów biobójczych, z odpowiednim pozwoleniem) → 8% TYLKO,
+  gdy środek jest bakterio-, grzybo- ORAZ wirusobójczy i ma zastosowanie
+  WYŁĄCZNIE w ochronie zdrowia (poz. 15 zał. nr 3; od 1.01.2027 nowe
+  brzmienie — także produkty wg rozp. (UE) 528/2012, Dz.U. 2026 poz. 1270)
 STATUS "ZWYKŁY KOSMETYK/środek czyszczący" (bez rejestracji jako
   produkt biobójczy — np. zwykły żel do rąk bez odpowiedniego
   pozwolenia) → STAWKA PODSTAWOWA 23%
 ⭐ TEN SAM skład chemiczny (np. 70% alkoholu) MOŻE trafić do obu
-  kategorii — decyduje FORMALNA REJESTRACJA produktu, nie sam skład
+  kategorii — decydują rejestracja ORAZ zastosowanie wyłącznie w ochronie
+  zdrowia, nie sam skład
 ```
 
 ### 2.4. Podkłady chłonne/higieniczne jednorazowe
 
 ```
-STATUS "WYRÓB MEDYCZNY" (stosowane w placówkach opieki zdrowotnej,
-  certyfikowane) → potencjalnie stawka obniżona
-STATUS "PRODUKT WETERYNARYJNY/przemysłowy/dla zwierząt" (te SAME
-  fizycznie podkłady, sprzedawane np. do klinik weterynaryjnych lub
-  zastosowań pozamedycznych) → STAWKA PODSTAWOWA 23%, MIMO identycznej
-  konstrukcji produktu
+STATUS "WYRÓB MEDYCZNY" (przeznaczenie określone przez producenta, zgodny
+  z MDR, dopuszczony do obrotu w RP) → 8% (poz. 13 zał. nr 3), także gdy
+  kupuje klinika weterynaryjna — decyduje status, nie nabywca (sekcja 1)
+BEZ TEGO STATUSU (podkłady do łóżka, maty dla zwierząt) → STAWKA
+  PODSTAWOWA 23% (z superchłonnym polimerem: CN 3924 90 00) — NIE 5%
+  z poz. 21 zał. nr 10 (CN 9619 — podpaski, pieluchy): Dyrektor KIS zmienił
+  taką WIS z 5% na 23% decyzją z 10.02.2022 (0110-KSI1-2.442.12.2021.5.WK),
+  a decyzją z 23.06.2025 (0110-KSI1-2.442.2.2025.4.AD) — klasyfikację z CN 48
+  na CN 39, stawka nadal 23%
 ```
 
 ### 2.5. Inne kategorie z tym samym mechanizmem — ✅ ZWERYFIKOWANE 2026-08-19
 (F-35) — JEDEN uniwersalny mechanizm rozstrzyga wszystkie poniższe
 
 ⭐⭐⭐ **KLUCZOWE USTALENIE:** wszystkie 5 kategorii niżej podlegają
-DOKŁADNIE tej samej regule z **poz. 105 załącznika nr 3 do ustawy o VAT**
-— stawka **8% BEZ WZGLĘDU NA SYMBOL PKWiU**, jeśli przedmiot jest
-"wyrobem medycznym w rozumieniu ustawy o wyrobach medycznych (7.04.2022),
-dopuszczonym do obrotu na terytorium RP" (co obecnie oznacza: zgodność z
-rozporządzeniem UE 2017/745 MDR, ew. z procedurą przejściową z art. 97
-MDR dla wyrobów klasy I). **PKWiU/CN samo w sobie NIE decyduje** —
+DOKŁADNIE tej samej regule z **poz. 13 załącznika nr 3 do ustawy o VAT**
+— stawka **8% BEZ WZGLĘDU NA CN**, jeśli przedmiot jest wyrobem medycznym,
+jego wyposażeniem, systemem lub zestawem zabiegowym w rozumieniu rozp. (UE)
+2017/745 (MDR) albo wyrobem do diagnostyki in vitro lub jego wyposażeniem
+w rozumieniu rozp. 2017/746, dopuszczonym do obrotu na terytorium RP. Wyroby
+z okresu przejściowego: art. 145c ustawy o VAT w zw. z art. 120 ust. 4 MDR
+i art. 110 ust. 4 rozp. 2017/746 (art. 97 MDR to nie przepis przejściowy, lecz
+środki organu przy innej niezgodności wyrobu). **PKWiU/CN samo w sobie NIE decyduje** —
 decyduje WYŁĄCZNIE status certyfikacyjny/rejestracyjny jako wyrób
 medyczny. Ten sam fizyczny przedmiot bez takiej certyfikacji (wersja
 przemysłowa/kuchenna/hobbystyczna/"wellness") → **23%**, standardowa
@@ -196,7 +198,7 @@ stawka. Potwierdzone: stawkivat.pl (interpretacja MF), ewaflor.pl, kis.gov.pl
   | gastronomiczne/przemysłowe (brak certyfikacji) → 23%
 □ Strzykawki/igły — ✅ WPROST POTWIERDZONE (stawkivat.pl, interpretacja
   indywidualna): strzykawki/filtry do strzykawek jako wyrób medyczny wg
-  poz. 13 zał. nr 3 (dawna numeracja) → 8% | do zastosowań przemysłowych/
+  poz. 13 zał. nr 3 (obecna numeracja) → 8% | do zastosowań przemysłowych/
   hobbystycznych (brak certyfikacji medycznej) → 23%
 □ Sprzęt do pomiaru ciśnienia/glukometry — medyczne (certyfikowane MDR)
   → 8% | urządzenia "wellness"/fitness (BRAK certyfikacji jako wyrób
@@ -209,7 +211,9 @@ stawka. Potwierdzone: stawkivat.pl (interpretacja MF), ewaflor.pl, kis.gov.pl
 ⭐⭐ **WAŻNA DODATKOWA PUŁAPKA (potwierdzona, rp.pl, stanowisko MF/wiceministra
 zdrowia):** przy sprzedaży wyrobu medycznego WRAZ z osprzętem
 towarzyszącym (np. tomograf + komputer/monitor/drukarka do jego obsługi)
-— **8% obejmuje WYŁĄCZNIE sam wyrób medyczny**, towarzyszący sprzęt
+— **8% obejmuje wyrób medyczny i jego WYPOSAŻENIE w rozumieniu MDR
+(przeznaczone przez producenta do używania z wyrobem; poz. 13 zał. nr 3)**;
+towarzyszący sprzęt ogólnego użytku, niebędący takim wyposażeniem,
 elektroniczny (komputery, monitory) musi być **opodatkowany ODRĘBNIE
 stawką 23%**, nawet jeśli jest technicznie niezbędny do działania
 urządzenia medycznego i sprzedawany w jednym zestawie — MF stoi na
@@ -239,9 +243,11 @@ w Polsce, dotąd CAŁKOWICIE nieobecny w tej bazie przypadków)
   (stolik/sztućce) i ZABIERA jedzenie NA WYNOS — brak jest USŁUGI
   wspomagającej, NIEZALEŻNIE od TEGO, że przedsiębiorca TE zasoby
   OFERUJE
-  → ⭐ POWIĄZANE orzeczenie TSUE C-497/21: SAMO istnienie STOLIKÓW i
-    SZTUĆCÓW w LOKALU JUŻ NIE determinuje AUTOMATYCZNIE stawki 8% —
-    liczy się FAKTYCZNE skorzystanie
+  → ⭐ C-703/19 pkt 62: SAMO istnienie STOLIKÓW i SZTUĆCÓW w LOKALU NIE
+    przesądza o usłudze restauracyjnej — liczy się FAKTYCZNE skorzystanie
+    (C-497/21 dotyczy azylu, nie VAT — nie powołuj)
+  → W prawie polskim stawka 8% dla PKWiU 56 wynika z art. 41 ust. 12f
+    ustawy i obejmuje dostawę towarów ORAZ usługi z tego grupowania
 
 ⭐⭐⭐ ORIENTACYJNA MAPA STAWEK (2026, ⚠️ WERYFIKUJ aktualne
   rozporządzenie — temat DYNAMICZNY):
@@ -252,20 +258,26 @@ w Polsce, dotąd CAŁKOWICIE nieobecny w tej bazie przypadków)
     wynos I spożycia POZA lokalem, BEZ dodatkowej usługi (np.
     SCHŁODZONE/mrożone dania GOTOWE — TRAKTOWANE jako "DOSTAWA
     towaru")
-  → 23% — NAPOJE (kawa, HERBATA, woda, napoje GAZOWANE), alkohol
-    (>1,2%), produkty LUKSUSOWE (np. DANIA z owoców morza/kawioru) —
-    BEZWZGLĘDNIE, NIEZALEŻNIE od kontekstu — ⭐ WYJĄTEK: JEŚLI napój
+  → 23% — wyłączenia z art. 41 ust. 12f: NAPOJE niewymienione w zał. nr 3
+    lub 10 (kawa, HERBATA, woda butelkowana, napoje GAZOWANE, alkohol),
+    towary NIEPRZETWORZONE przez podatnika spoza tych załączników oraz
+    posiłki z kawiorem, homarem, ośmiornicą i innymi towarami wyłączonymi
+    z poz. 2 i 11 zał. nr 10. NIE 23%: napoje z zał. nr 10 poz. 17 (min. 20%
+    soku, część mlecznych i roślinnych) i soki — ⭐ PRAKTYKA (bez podstawy
+    wprost w ustawie, zabezpiecz WIS): JEŚLI napój
     STANOWI integralną CZĘŚĆ zestawu (np. śniadaniowego Z kanapką) —
     CAŁY zestaw OPODATKOWANY jest STAWKĄ 8% (NIE rozbija SIĘ
     sztucznie na osobne stawki W ramach jednego, ZŁOŻONEGO
     świadczenia)
 
-⭐⭐⭐ ŚWIEŻY, KONKRETNY PRZYPADEK — "DIETA PUDEŁKOWA" (wyrok NSA, ok.
-  lipca 2026): SPÓR o TO, czy CATERING dietetyczny (gotowe posiłki
+⭐⭐⭐ ŚWIEŻY, KONKRETNY PRZYPADEK — "DIETA PUDEŁKOWA" (wyrok NSA z
+  12.06.2026, I FSK 1561/25; fragment uzasadnienia cytuje WIS
+  0111-KDSB1-1.440.117.2026.7.JJ, EUREKA, 2026-12-23): SPÓR o TO, czy CATERING dietetyczny (gotowe posiłki
   dostarczane CODZIENNIE, dostosowane DO indywidualnego
   zapotrzebowania) to USŁUGA (8%) czy DOSTAWA towaru (5%,
   potencjalnie KORZYSTNIEJSZA dla podatnika) — ⭐⭐ NSA POTWIERDZIŁ:
-  TO USŁUGA (PKWiU 56), NIE zwykła dostawa towaru — mimo że danie
+  8% (PKWiU 56), NIE 5% — WIS powołująca ten wyrok traktuje zestaw nadal
+  jako TOWAR sklasyfikowany w PKWiU 56, co stawki nie zmienia — mimo że danie
   JEST już PRAKTYCZNIE gotowe DO spożycia (WYMAGA tylko podgrzania
   LUB wymieszania) — UZASADNIENIE: dostawie TOWARZYSZY usługa
   polegająca NA opracowaniu ZBILANSOWANEJ diety, przygotowaniu
@@ -278,13 +290,14 @@ w Polsce, dotąd CAŁKOWICIE nieobecny w tej bazie przypadków)
   rozliczenia (JEŚLI stosowano 5% — RYZYKO kontroli), NIE składać
   korekt ZMIERZAJĄCYCH do obniżenia stawki
 
-⭐ NADCHODZĄCA ZMIANA (od 1.07.2026, ⚠️ SPRAWDŹ czy WESZŁA W ŻYCIE
-  na dzień weryfikacji, TA data JEST BLISKA dacie TEJ sesji): napoje
-  ENERGETYCZNE, bezalkoholowe ODPOWIEDNIKI piw/win/cydrów MAJĄ
-  trafić DO stawki 23% (obecnie NIŻSZE opodatkowanie)
+⭐ ZAPOWIADANA ZMIANA (od 1.07.2026: napoje ENERGETYCZNE i bezalkoholowe
+  ODPOWIEDNIKI piw/win/cydrów do stawki 23%) — BRAK jej w poz. 17 zał.
+  nr 10 w t.j. Dz.U. 2026 poz. 1263: nadal liczy się skład (min. 20% soku
+  → 5%, inaczej 23%)
 
-⭐ NARZĘDZIE OCHRONNE: WIĄŻĄCA INFORMACJA STAWKOWA (WIS) — JEDYNY
-  instrument DAJĄCY PEŁNE bezpieczeństwo co DO stosowanej stawki —
+⭐ NARZĘDZIE OCHRONNE: WIĄŻĄCA INFORMACJA STAWKOWA (WIS) — wiąże organy
+  wobec podmiotu, dla którego ją wydano, przez 5 lat (art. 42c ust. 1, 42ha);
+  innym daje ochronę tylko w granicach art. 42c ust. 3 —
   REKOMENDOWANE dla kluczowych POZYCJI menu W lokalach o WYSOKIM
   wolumenie sprzedaży
 
@@ -292,8 +305,7 @@ Potwierdzone w 8+ zgodnych, BARDZO aktualnych źródeł 2026 (gopos.pl
 [kwiecień 2026], restaumatic.com [luty 2026], infor.pl [lipiec
 2026, Z omówieniem WYROKU NSA dot. diety pudełkowej], horecapolska.pl
 [czerwiec 2026], podatki.biz [×2, w tym Z omówieniem WYROKU WSA i
-TSUE C-703/19], eztax.pl [luty 2026, Z odniesieniem DO TSUE
-C-497/21], freenance.io [czerwiec 2026]).
+TSUE C-703/19], eztax.pl [luty 2026], freenance.io [czerwiec 2026]).
 ```
 
 ### 2.7. ⭐⭐⭐ SUPLEMENTY DIETY — TRZY MOŻLIWE STAWKI, ŚWIEŻA MASOWA
@@ -314,7 +326,8 @@ KONTYNUACJA badania podobnych przypadków spornej klasyfikacji)
   → CN 2202 (KLASYFIKOWANY jako "NAPÓJ", GDY udział MASOWY soku
     owocowego/warzywnego/owocowo-warzywnego WYNOSI MNIEJ niż **20%**
     składu SUROWCOWEGO) → **23%** VAT (STAWKA podstawowa, JAK dla
-    zwykłego napoju) — ORGANY CZĘSTO KWESTIONUJĄ obniżoną stawkę
+    zwykłego napoju); przy udziale co najmniej 20% → **5%** (poz. 17
+    pkt 2 zał. nr 10) — ORGANY CZĘSTO KWESTIONUJĄ obniżoną stawkę
     WŁAŚNIE NA TEJ podstawie, DLA suplementów W FORMIE PŁYNNEJ
 
 ⭐⭐⭐ ⚡ BARDZO ŚWIEŻA, MASOWA fala ZMIAN — WYDARZENIE Z 1.07.2026 R.
@@ -322,7 +335,10 @@ KONTYNUACJA badania podobnych przypadków spornej klasyfikacji)
   zmianę WCZEŚNIEJ wydanej WIĄŻĄCEJ Informacji STAWKOWEJ (WIS) dla
   KONKRETNEGO suplementu diety — Z **23% NA 8%** — ⭐ PRZYCZYNA:
   publikacja W Dzienniku URZĘDOWYM UE Z **13.02.2026 R.** (C/2026/999)
-  NOWYCH not WYJAŚNIAJĄCYCH DO podpozycji CN 2202 99 — TA
+  NOWYCH not WYJAŚNIAJĄCYCH DO podpozycji CN 2202 99 (wyłączono z niej
+  TYLKO płynne przetwory złożone GŁÓWNIE z tłuszczów i olejów działu 15 —
+  zwykle CN 2106 lub dział 15; innych suplementów płynnych nota NIE
+  dotyczy) — TA
   UNIJNA zmiana INTERPRETACYJNA wywołała KASKADOWY skutek W polskich
   WIS-ach — ⭐⭐ SKALA: DYREKTOR KIS wydał W CIĄGU OSTATNIEGO
   MIESIĄCA PRZED tą zmianą **PONAD 20 DECYZJI** zmieniających WCZEŚNIEJ
@@ -360,16 +376,15 @@ numerem publikacji UE], mddp.pl, eztax.pl [luty 2026], freenance.io
   lub inny dokument potwierdzający status wyrobu medycznego — sprawdź
   DATĘ i CZY certyfikat jest nadal WAŻNY (kontrole GIS/URPL mogą
   wykazać niezgodności PODWAŻAJĄCE wcześniej wydany certyfikat)
-□ Czy KONKRETNA transakcja sprzedaży dotyczy odbiorcy DEKLARUJĄCEGO
-  użycie MEDYCZNE czy INNE — TA SAMA partia towaru może wymagać RÓŻNYCH
-  stawek dla różnych odbiorców
+□ Czy PRODUCENT przeznaczył towar do użycia MEDYCZNEGO (etykieta,
+  instrukcja, deklaracja zgodności) i czy sprzedajesz go z tym statusem —
+  deklaracja nabywcy sama nie zmienia stawki
 □ Czy dostawca (przy zakupie) wskazał JEDNOZNACZNY kod PKWiU/CN na
   fakturze — jeśli NIE, rozważ wystąpienie o WŁASNĄ Wiążącą Informację
   Stawkową (WIS) do Dyrektora KIS
-□ Czy prowadzona jest sprzedaż MIESZANA (część odbiorców medycznych,
-  część nie) — jeśli TAK, WDROŻ wewnętrzną procedurę klasyfikacji
-  KAŻDEJ transakcji z osobna, nie stosuj jednej stawki "hurtowo" dla
-  całego asortymentu
+□ Czy w asortymencie są wersje ze statusem wyrobu medycznego i bez niego
+  — jeśli TAK, WDROŻ procedurę rozróżniania KAŻDEJ partii (indeks,
+  dokumentacja), nie stosuj jednej stawki "hurtowo" dla całego asortymentu
 □ Czy klasyfikacja PKWiU/CN nie ULEGŁA zmianie (nowa matryca stawek,
   aktualizacja klasyfikacji GUS) — sprawdź AKTUALNY stan przed
   zastosowaniem historycznej interpretacji
@@ -440,7 +455,7 @@ samorządowych organów podatkowych]).
 ## 5. LITERATURA I ŹRÓDŁA (zweryfikowane online 2026-07-19)
 
 - sip.lex.pl (WIS 0115-KDST2-2.440.170.2021.30.BM) — rękawiczki
-  nitrylowe, klasyfikacja CN dział 40, kontrola GIS wykazująca
+  nitrylowe, klasyfikacja CN dział 40, kontrola Prezesa URPL wykazująca
   niezgodności dokumentacji MDR mimo wcześniejszej deklaracji zgodności.
   wyrobmedyczny.info — potwierdzenie mechanizmu ogólnego (stawka zależy
   od przypisania do grupowania PKWiU).

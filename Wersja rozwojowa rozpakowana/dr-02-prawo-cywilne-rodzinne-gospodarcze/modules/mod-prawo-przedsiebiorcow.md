@@ -57,7 +57,11 @@ do każdego artykułu.
   minimalnego wynagrodzenia **i** osoba nie wykonywała działalności
   gospodarczej w ostatnich 60 miesiącach; ust. 2 — dobrowolny wniosek o wpis
   do CEIDG (działalność gospodarcza od dnia we wniosku); ust. 3 — przekroczenie
-  progu w kwartale → działalność gospodarcza od dnia przekroczenia.
+  progu w kwartale → działalność gospodarcza od dnia przekroczenia; ust. 4 —
+  wniosek o wpis do CEIDG w 7 dni od przekroczenia;
+- **wyłączenia z art. 5 ust. 1:** działalność w ramach spółki cywilnej (ust. 5),
+  większość osób zagranicznych (ust. 7), działalność wymagająca koncesji,
+  zezwolenia albo wpisu do rejestru działalności regulowanej (art. 44 ust. 3).
 
 **Pułapka:** nie kwalifikuj działalności nierejestrowanej wyłącznie po kwocie
 przychodu. Odczytaj cały art. 5 wraz z wyłączeniami i regułą wejścia w
@@ -75,7 +79,7 @@ pierwszy albo po 60 miesiącach od zawieszenia/zakończenia, niewykonująca jej 
 rzecz byłego pracodawcy (praca w bieżącym lub poprzednim roku) — brak
 obowiązkowych ubezpieczeń społecznych przez **6 miesięcy**; ust. 2 — rezygnacja
 przez zgłoszenie do ubezpieczeń; ust. 3 — wyłączenie dla warunków art. 5a
-ustawy o s.u.s. Skutki składkowe → DR-04.
+ustawy o ubezpieczeniu społecznym rolników. Skutki składkowe → DR-04.
 
 ## 5. Załatwianie spraw — Rozdział 3
 
@@ -107,9 +111,16 @@ Przy kontroli zawsze ustal:
 
 Kwalifikatory: art. 48 ust. 1–2 — zawiadomienie o zamiarze kontroli; wszczęcie
 nie wcześniej niż po 7 dniach i nie później niż przed upływem 30 dni od
-doręczenia (po 30 dniach — ponowne zawiadomienie). Art. 55 ust. 1 — łączny czas
+doręczenia (po 30 dniach — ponowne zawiadomienie). Wyjątki: ust. 4 (wcześniej na
+wniosek przedsiębiorcy), ust. 5 (próbki, oględziny, pomiary), **ust. 11 —
+kontrola bez zawiadomienia** (m.in. przeciwdziałanie przestępstwu lub
+wykroczeniu, zagrożenie życia, zdrowia lub środowiska); całe wyłączenia: art. 62–65 (art. 61 wyłącza tylko art. 54 i 55, zawiadomienie pozostaje).
+Art. 59 — **sprzeciw** na piśmie z uzasadnieniem do organu kontroli w **3 dni
+robocze** od wszczęcia kontroli albo wystąpienia przesłanki; zawiadom o nim na piśmie kontrolującego (ust. 3) — dopiero doręczenie mu zawiadomienia wstrzymuje czynności
+(wyjątek: ust. 5a); brak rozpatrzenia w 3 dni robocze = odstąpienie od czynności;
+na postanowienie o kontynuowaniu — zażalenie w **3 dni** od doręczenia (ust. 9). Art. 55 ust. 1 — łączny czas
 kontroli jednego organu w roku: mikro 6, mały 18, średni 24, pozostali 48 dni
-roboczych; wyjątki — art. 55 ust. 2.
+roboczych; wyjątki — art. 55 ust. 2, art. 61–65; przedłużenie — art. 55 ust. 3–6a.
 
 Rozdział 5 jest reżimem ogólnym. Ustawa szczególna może przewidywać wyjątki,
 dlatego kontrola podatkowa/KAS/PIP wymaga uruchomienia właściwego DR.

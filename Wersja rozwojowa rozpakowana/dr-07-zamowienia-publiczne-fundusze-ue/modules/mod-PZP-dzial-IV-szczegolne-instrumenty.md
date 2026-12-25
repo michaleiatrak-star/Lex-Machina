@@ -63,9 +63,10 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
   ramowej na czas NIEOZNACZONY (wynika też pośrednio z art. 311 ust. 2
   w zw. z art. 434 ust. 1). WYJĄTEK: ze względu na przedmiot zamówienia
   i szczególny interes zamawiającego umowa MOŻE być zawarta na okres
-  DŁUŻSZY (w dziedzinach obronności/bezpieczeństwa nawet powyżej 7
-  lat, gdy uzasadniają to nadzwyczajne okoliczności — np. oczekiwany
-  okres funkcjonowania dostarczonych urządzeń/instalacji/systemów).
+  DŁUŻSZY. ⭐ ODRĘBNA REGUŁA w dziedzinach obronności i bezpieczeństwa
+  (art. 422 ust. 2-4): do 7 LAT, dłużej tylko przy nadzwyczajnych
+  okolicznościach, z uzasadnieniem w ogłoszeniu o udzieleniu
+  zamówienia.
 
 ⭐ ART. 312 — udzielenie zamówienia OBJĘTEGO umową ramową może
   nastąpić WYŁĄCZNIE między zamawiającymi WSKAZANYMI w ogłoszeniu o
@@ -84,14 +85,25 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
     dopełniający, gdy umowa ramowa pozostawiła pewne parametry
     otwarte)
 
+⭐⭐⭐ ART. 314 — umowa z WIĘKSZĄ liczbą wykonawców:
+  ust. 1 pkt 1: BEZ ponownej konkurencji tylko, gdy umowa ramowa określa
+    WSZYSTKIE warunki wykonania ORAZ warunki wyboru wykonawcy
+  ust. 1 pkt 2: część zamówień bez postępowania, część po postępowaniu —
+    gdy przewidziano to w dokumentach zamówienia wraz z kryteriami decyzji
+  ust. 1 pkt 3: gdy NIE WSZYSTKIE warunki określono — postępowanie
+    wykonawcze między stronami umowy (pisemne zaproszenie do składania ofert
+    albo aukcja elektroniczna, ust. 4); jego pominięcie grozi
+    unieważnieniem umowy (art. 457 ust. 1 pkt 4)
+
 ⭐⭐ ART. 315 — umowa ramowa zawarta z WIĘKSZĄ liczbą wykonawców, gdy
   wszystkie oferty złożono w postaci KATALOGÓW ELEKTRONICZNYCH (art.
   93 ust. 2 — wykaz zamawianych produktów/robót/usług w formacie
   nadającym się do zautomatyzowanego przetwarzania): zamawiający MOŻE
-  postanowić, że udzielanie zamówień wykonawczych odbywa się NA
-  PODSTAWIE tych katalogów, z możliwością zaproszenia wykonawców do
-  PONOWNEGO złożenia katalogów dostosowanych do konkretnego
-  zamówienia.
+  postanowić, że udzielanie zamówień wykonawczych odbywa się
+  w oparciu o ZAKTUALIZOWANE katalogi: albo zaprasza wykonawców do
+  PONOWNEGO złożenia katalogów dostosowanych do zamówienia, albo pobiera
+  dane z już złożonych — tylko gdy zapowiedział to w ogłoszeniu lub
+  dokumentach zamówienia i umożliwił aktualizację lub odmowę (ust. 2-3).
 
 ⭐⭐⭐ RELACJA DO DZIAŁU VII: umowa ramowa zawarta w wyniku powyższych
   postępowań PODLEGA w całości regulacji Działu VII (Umowa w sprawie
@@ -102,9 +114,9 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
 
 ⭐⭐ UNIEWAŻNIENIE UMOWY: unieważnieniu na podstawie art. 457 podlega
   nie tylko umowa wykonawcza (realizacyjna) udzielająca zamówienia
-  objętego umową ramową, ale RÓWNIEŻ SAMA umowa ramowa (poprzedzana
-  postępowaniem, zawierana z więcej niż jednym wykonawcą w zamówieniach
-  klasycznych).
+  objętego umową ramową, ale RÓWNIEŻ SAMA umowa ramowa, m.in. zawarta
+  bez wymaganego ogłoszenia (ust. 1 pkt 1) — bez względu na liczbę
+  wykonawców.
 ```
 
 ## 2. ⭐⭐ DYNAMICZNY SYSTEM ZAKUPÓW — DSZ (Rozdział 2, art. 316-324)
@@ -120,7 +132,13 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
 
 ⭐⭐ ART. 316 ust. 1 — zamawiający MOŻE ustanowić DSZ, GDY jego wartość
   osiąga PROGI UNIJNE (⭐ DSZ jest instrumentem zarezerwowanym dla
-  zamówień powyżej progów — inaczej niż tryb podstawowy).
+  zamówień powyżej progów — inaczej niż tryb podstawowy), stosując
+  przepisy o przetargu ograniczonym.
+  TERMINY: wnioski o dopuszczenie min. 30 dni (art. 319 ust. 1), system
+  otwarty dla nowych wykonawców przez cały okres (ust. 2); kwalifikacja
+  10 dni, w uzasadnionych przypadkach do 15 (art. 320); oferty min. 10
+  dni od zaproszenia WSZYSTKICH uczestników (art. 323 ust. 1) —
+  naruszenie art. 323 grozi unieważnieniem umowy (art. 457 ust. 1 pkt 5).
 
 ⭐ ART. 316 ust. 2 — MOŻLIWOŚĆ PODZIAŁU na osobne KATEGORIE ŚWIADCZEŃ (⭐
   cel: zwiększenie udziału MŚP w DSZ o dużej skali — analogicznie do
@@ -230,7 +248,8 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
 
 ⭐⭐ ART. 360 — dla zamówień z art. 359 pkt 1 (powyżej 750 000 EUR)
   zamawiający MOŻE NIE STOSOWAĆ przepisów dotyczących m.in.:
-  → obowiązku składania jednolitego dokumentu (JEDZ, art. 125 ust. 1)
+  → obowiązku składania oświadczenia z art. 125 ust. 1 NA FORMULARZU
+    JEDZ (samo oświadczenie nadal jest wymagane)
   → minimalnych terminów składania wniosków/ofert
   → obowiązku żądania dokumentów jako podmiotowego środka dowodowego
   → przesłanek wyboru trybu negocjacji z ogłoszeniem lub dialogu

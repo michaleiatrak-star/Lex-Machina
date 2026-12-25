@@ -66,7 +66,7 @@ i likwidacja koła (pkt 12).
 | Reżim | Podstawa | Tryb |
 |---|---|---|
 | **sankcje porządkowe** statutowe | art. 32 ust. 4 pkt 11 | wewnątrzorganizacyjny wg statutu |
-| **kary porządkowe** za selekcję osobniczą | art. 42da | zarząd okręgowy → Zarząd Główny → WSA |
+| **kary porządkowe** za selekcję osobniczą | art. 42da | zarząd okręgowy → Zarząd Główny (14 dni) → WSA (⚠️ **14 dni**, nie 30 z art. 53 § 1 PPSA) |
 | **kary dyscyplinarne** | art. 35c (Rozdz. 6a) | sądy łowieckie → sąd okręgowy (art. 33 ust. 6) |
 
 **Warunki członkostwa osoby fizycznej (ust. 5)** — pięć przesłanek
@@ -260,7 +260,7 @@ i komisji rewizyjnej **nie może wchodzić osoba urodzona przed 1.08.1972 r.**,
 która była pracownikiem, funkcjonariuszem lub żołnierzem organów
 bezpieczeństwa państwa w rozumieniu art. 5 ustawy o IPN, w okresie
 22.07.1944–31.07.1990, **lub z nimi współpracowała**.
-⚠️ Ustawa przywołuje ustawę o IPN w metryce z 2016/2018 r. — **aktualny t.j.
+⚠️ Ustawa przywołuje ustawę o IPN w metryce Dz.U. 2023 poz. 102 — **aktualny t.j.
 ustalać z `dr-13/MAPA-AKTOW.md`**, nie przepisywać z treści Prawa
 łowieckiego do pisma.
 
@@ -358,8 +358,8 @@ uchwały**. **Ust. 11** — prawo żądania innych wyjaśnień od KZD, NRŁ i ZG
 ⭐ **Konsekwencja procesowa:** skoro środki z ust. 9 zapadają **w formie
 decyzji administracyjnej**, przysługuje od nich tryb administracyjny
 (wniosek o ponowne rozpatrzenie sprawy przez ministra — art. 127 § 3 KPA)
-albo od razu **skarga do WSA** (art. 52 § 3 PPSA). To **druga**, obok art. 42da ust. 3, droga
-z Prawa łowieckiego na sąd administracyjny — i jedyna dotycząca ustroju PZŁ.
+albo od razu **skarga do WSA** (art. 52 § 3 PPSA). To obok art. 42da ust. 3 droga na sąd administracyjny w sprawach PZŁ
+(poza PZŁ ustawa zna też inne decyzje, np. art. 45 ust. 1 i 3) — i jedyna dotycząca ustroju PZŁ.
 ⚠️ [NIEWERYFIKOWANE] czy przepisy szczególne modyfikują tu tryb z KPA —
 sprawdzić przy sprawie przez `dr-05`.
 

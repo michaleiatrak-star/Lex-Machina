@@ -22,7 +22,7 @@ sprawdź w spisie, czy szukasz go we właściwym reżimie — ta sama czynność
 w KPC, KPA, Op i KKW.
 
 - Terminy procesowe — tabela referencyjna
-- Przedawnienia (instrukcyjne)
+- Przedawnienia (materialnoprawne)
 - Postępowanie administracyjne (KPA) — z odczytu treści
   - Terminy dla ORGANU — inna kategoria, ta sama tabela
 - Egzekucja administracyjna (UPEA) — ⛔ dwa instrumenty, dwie podstawy
@@ -52,11 +52,11 @@ ręcznie — nie ma testu, który by tego pilnował.
 | Termin | Czynność | Podstawa |
 |--------|----------|----------|
 | **7 dni** (zawity) | Sprzeciw od wyroku nakazowego (wykroczenia) | **art. 94 § 1 KPW w zw. z art. 506 § 1 KPK** — od doręczenia wyroku |
-| **7 dni** | Wniosek o uzasadnienie wyroku (KPC) | art. 328 §1 KPC ⚠ POPRAWIONE 2026-08-08: było błędnie "328¹" |
-| **tydzień** | Zażalenie (KPC) ⚠ patrz przypis niżej — od doręczenia postanowienia z uzasadnieniem, także gdy doręczono z urzędu; przy odstąpieniu od uzasadnienia — od ogłoszenia, a gdy podlegało doręczeniu — od doręczenia | art. 394 § 2 KPC |
-| **7 dni** (zawity) ⚠️ | Wniosek o uzasadnienie (KPK) — biegnie od **OGŁOSZENIA** wyroku, nie od doręczenia | art. 422 § 1 KPK |
+| **7 dni** | Wniosek o doręczenie wyroku z uzasadnieniem (KPC) — tydzień od **ogłoszenia** wyroku, a gdy wyrok doręcza się z urzędu, od jego doręczenia (§ 2) | art. 328 §1 KPC ⚠ POPRAWIONE 2026-08-08: było błędnie "328¹" |
+| **tydzień** | Zażalenie (KPC) ⚠ patrz przypis niżej — najpierw wniosek o uzasadnienie postanowienia w **tydzień** od ogłoszenia, a przy posiedzeniu niejawnym od doręczenia (art. 357 § 1 i § 2¹ KPC), chyba że doręczono je z uzasadnieniem z urzędu; zażalenie — od doręczenia postanowienia z uzasadnieniem, także gdy doręczono z urzędu; przy odstąpieniu od uzasadnienia — od ogłoszenia, a gdy podlegało doręczeniu — od doręczenia | art. 394 § 2 KPC |
+| **7 dni** (zawity) ⚠️ | Wniosek o uzasadnienie (KPK) — biegnie od **OGŁOSZENIA** wyroku, nie od doręczenia; wyjątek: oskarżony pozbawiony wolności, bez obrońcy, który wnosił o doprowadzenie i nie był obecny przy ogłoszeniu — od doręczenia mu wyroku (§ 2a) | art. 422 § 1 KPK |
 | **7 dni** (zawity) ⛔ | Wniosek o uzasadnienie wyroku (wykroczenia) — od **OGŁOSZENIA**, a przy wyroku zaocznym od doręczenia (§ 2) | **art. 35 § 1 KPW** ⛔ NAPRAWIONE 2026-09-12d: było 3 dni z art. 105 § 1, który reguluje apelację |
-| **7 dni** (zawity) | Wniosek o przekład uzasadnienia przedstawionego **ustnie** (wykroczenia) | art. 82 § 7 KPW |
+| **7 dni** (zawity) | Wniosek o przekład uzasadnienia przedstawionego **ustnie** (wykroczenia) — od ogłoszenia wyroku; dla obwinionego pozbawionego wolności, bez obrońcy i nieobecnego przy ogłoszeniu — od doręczenia mu wyroku | art. 82 § 7 KPW |
 | **7 dni** | Apelacja wykroczeniowa — od otrzymania wyroku **z uzasadnieniem** | **art. 105 § 1 KPW** (§ 2 dotyczy apelacji wniesionej przedwcześnie) |
 | **2 tygodnie** | **Sprzeciw** od nakazu w post. **upominawczym** — doręczenie **w kraju** | **art. 480² § 2 pkt 1 KPC** ⛔ NAPRAWIONE 2026-09-12d: art. 503 KPC jest **UCHYLONY** |
 | **miesiąc** | Sprzeciw od nakazu upominawczego — doręczenie **poza krajem, na terytorium UE** | art. 480² § 2 pkt 2 KPC |
@@ -66,21 +66,22 @@ ręcznie — nie ma testu, który by tego pilnował.
 | **min. 2 tygodnie** ⛔ | Odpowiedź na pozew — termin **SĄDOWY**, wyznaczany przez przewodniczącego (nie stałe 14 dni); przekroczenie → ZWROT pisma (patrz przypis) | **art. 205¹ §1 KPC** |
 | **2 tygodnie** | Apelacja cywilna — od doręczenia wyroku z uzasadnieniem | art. 369 § 1 KPC |
 | **3 tygodnie** ⚠️ | Apelacja cywilna, gdy **przedłużono termin** do sporządzenia uzasadnienia; sąd zawiadamia o tym stronę, a przy błędnym pouczeniu apelację uważa się za wniesioną w terminie | **art. 369 § 1¹ KPC** |
-| **14 dni** | Apelacja karna | art. 445 §1 KPK |
+| **14 dni** | Apelacja karna — od doręczenia wyroku **z uzasadnieniem** | art. 445 §1 KPK |
 | **14 dni** | **Odwołanie od decyzji** administracyjnej — od doręczenia, a gdy decyzję ogłoszono ustnie — od ogłoszenia; ⚠️ przepisy szczególne mogą przewidywać inne terminy (§ 3) | **art. 129 § 2 KPA** |
-| **14 dni** | Sprzeciw od orzeczenia lekarza orzecznika ZUS do komisji lekarskiej — od **doręczenia** orzeczenia; wnoszony za pośrednictwem jednostki ZUS; po terminie komisja nie rozpatruje (przywrócenie — ust. 2c) | art. 14 ust. 2a–2c ustawy FUS (t.j. `Dz.U. 2026 poz. 1533`, ✅ RZĄD 1 2026-09-16f) — ⏳ **do 31.12.2026**; od **1.01.2027** art. 14 ust. 2a–6 FUS uchylone, sprzeciw — **art. 85f ustawy o systemie ubezpieczeń społecznych** (14 dni; ustawa `Dz.U. 2026 poz. 26`, art. 43 pkt 3 — ✅ RZĄD 1 2026-09-17o; korekta: odczyt 16f pominął KROK 2C) |
-| **14 dni** | Odstąpienie od umowy (internet/poza lokalem) | art. 27 ustawy PK |
+| **14 dni** | Sprzeciw od orzeczenia lekarza orzecznika ZUS do komisji lekarskiej — od **doręczenia** orzeczenia; wnoszony za pośrednictwem jednostki ZUS; po terminie komisja nie rozpatruje (przywrócenie — ust. 2c) | art. 14 ust. 2a–2c ustawy FUS (t.j. `Dz.U. 2026 poz. 1533`, ✅ RZĄD 1 2026-09-16f) — ⏳ **do 31.12.2026**; od **1.01.2027** art. 14 ust. 2a–6 FUS uchylone, sprzeciw — **art. 85f ustawy o systemie ubezpieczeń społecznych** (14 dni; ustawa `Dz.U. 2026 poz. 26`, art. 43 pkt 3; sprzeciw wnosi się do ZUS, a sprawę ponownie rozpatruje lekarz orzecznik, nie komisja lekarska; nowe zasady także w sprawach wszczętych i niezakończonych przed 1.01.2027 — art. 38 ust. 1 — ✅ RZĄD 1 2026-09-17o, uzup. 2026-12-25; korekta: odczyt 16f pominął KROK 2C) |
+| **14 dni** | Odstąpienie od umowy (internet/poza lokalem) — przy towarze od objęcia go w posiadanie, przy innych umowach od zawarcia; **30 dni**, gdy umowę zawarto podczas nieumówionej wizyty w domu albo wycieczki; brak pouczenia → prawo wygasa dopiero po 12 miesiącach od upływu tego terminu; wyłączenia — art. 38 | art. 27–29 i 38 ustawy PK (t.j. `Dz.U. 2026 poz. 1244`) |
 | **⚠ 21 dni** | Odwołanie od wypowiedzenia (§ 1); żądanie przywrócenia / odszkodowania po rozwiązaniu bez wypowiedzenia **lub wygaśnięciu** (§ 2); nawiązanie umowy — od doręczenia odmowy (§ 3) | **art. 264 § 1–3 KP** (korekta 2026-09-16f: dyscyplinarka to § 2, nie § 1) |
 | **30 dni** | **Skarga do WSA** na rozstrzygnięcie — od doręczenia skarżącemu | **art. 53 § 1 PPSA** |
-| **1 miesiąc** | Odwołanie od decyzji ZUS do sądu | art. 477⁹ §1 KPC |
+| **1 miesiąc** | Odwołanie od decyzji ZUS do sądu — od doręczenia decyzji, wnoszone do ZUS; ⛔ gdy decyzja opiera się na orzeczeniu lekarza orzecznika, od którego nie wniesiono sprzeciwu, sąd **odrzuci** odwołanie oparte wyłącznie na zarzutach do tego orzeczenia (§ 3¹) | art. 477⁹ §1 KPC |
 | **6 tygodni** | Zaskarżenie uchwały wspólnoty mieszkaniowej — od **podjęcia** uchwały na zebraniu albo od **powiadomienia** o uchwale podjętej w trybie indywidualnego zbierania głosów | art. 25 ust. 1a uWŁ (t.j. `Dz.U. 2026 poz. 232`, ✅ RZĄD 1 2026-09-16f) |
 | **6 miesięcy** | Przyjęcie/odrzucenie spadku — od dowiedzenia się o tytule powołania; ⚠️ wystarcza złożenie przed upływem **wniosku do sądu** o odebranie oświadczenia (§ 1¹); postępowanie o zezwolenie sądu **zawiesza** bieg (§ 1²); brak oświadczenia = przyjęcie z dobrodziejstwem inwentarza (§ 2) | art. 1015 KC |
 | **tydzień** | Wniosek o **przywrócenie terminu** — od ustania przyczyny uchybienia; równocześnie należy dokonać czynności (§ 3); po roku tylko w wypadkach wyjątkowych (§ 4) | **art. 169 § 1 KPC** |
-| **tydzień** | **Skarga na czynności komornika** — od dokonania czynności, gdy skarżący był przy niej obecny lub zawiadomiony o jej terminie; w innych wypadkach od zawiadomienia o dokonaniu, a w jego braku od powzięcia wiadomości; przy zaniechaniu — od dowiedzenia się, że czynność miała być dokonana | art. 767 § 4 KPC |
-| **3 miesiące** | Skarga o **wznowienie** postępowania cywilnego | art. 407 § 1 KPC |
+| **tydzień** | **Skarga na czynności komornika** — od dokonania czynności, gdy skarżący był przy niej obecny lub zawiadomiony o jej terminie; w innych wypadkach od zawiadomienia o dokonaniu, a w jego braku od powzięcia wiadomości; przy zaniechaniu — od dowiedzenia się, że czynność miała być dokonana; wnosi się **do komornika**, nie do sądu | art. 767 § 4–5 KPC |
+| **3 miesiące** | Skarga o **wznowienie** postępowania cywilnego — od dowiedzenia się o podstawie, a przy pozbawieniu możności działania lub braku należytej reprezentacji — o wyroku; po orzeczeniu TK — od jego wejścia w życie (§ 2); ⛔ po **10 latach** od uprawomocnienia niedopuszczalna, z wyjątkiem nieważności z tych dwóch przyczyn (art. 408) | art. 407 § 1 KPC |
 | **2 miesiące** | Skarga kasacyjna (cywilna) — od doręczenia orzeczenia z uzasadnieniem | art. 398⁵ § 1 KPC |
+| **6 miesięcy** | Skarga kasacyjna (cywilna) Prokuratora Generalnego, RPO, RPD — od uprawomocnienia, a gdy strona zażądała uzasadnienia, od doręczenia jej orzeczenia | art. 398⁵ § 2 KPC |
 | **7 dni** | Zażalenie / sprzeciw w postępowaniu karnym — od ogłoszenia postanowienia, a gdy ustawa nakazuje doręczenie — od doręczenia | **art. 460 KPK** |
-| **30 dni** | **Kasacja** karna — od doręczenia orzeczenia z uzasadnieniem | **art. 524 § 1 KPK** |
+| **30 dni** | **Kasacja** karna strony — od doręczenia orzeczenia z uzasadnieniem; ⛔ wcześniej wniosek o to doręczenie w **zawitym terminie 7 dni** od ogłoszenia orzeczenia, a gdy ustawa przewiduje jego doręczenie — od doręczenia (zd. 2) | **art. 524 § 1 KPK** |
 | **7 dni** (zawity) | Sprzeciw od wyroku nakazowego (karne) — od doręczenia wyroku | **art. 506 § 1 KPK** |
 
 > ⛔⛔ **NAPRAWA 2026-09-12d — art. 503 KPC JEST UCHYLONY, a plik kanoniczny
@@ -133,11 +134,12 @@ ręcznie — nie ma testu, który by tego pilnował.
 > wielu modułach):** termin 7 dni (art. 394 §2 KPC) jest wspólny, ale
 > **adresat zażalenia NIE zawsze jest sądem wyższej instancji.** Rozróżnij:
 > - **Zażalenie dewolutywne (pionowe)** — do sądu **II instancji**, katalog
->   zamknięty w art. 394 §1 KPC (m.in. zwrot pozwu, odrzucenie sprzeciwu,
->   zawieszenie postępowania, postanowienia kończące postępowanie).
+>   w art. 394 §1 KPC (m.in. zwrot pozwu, odrzucenie sprzeciwu,
+>   zawieszenie postępowania, postanowienia kończące postępowanie), a także gdy
+>   przepis szczególny daje zażalenie, nie wskazując sądu (art. 394 §4 KPC).
 > - **Zażalenie poziome** — do **innego składu tego samego sądu**
->   (art. 394¹ᵃ §1 KPC dla sądu I instancji; art. 394² §1 KPC dla sądu
->   II instancji) — obejmuje m.in. odmowę zwolnienia od kosztów sądowych,
+>   (art. 394¹ᵃ §1 KPC dla sądu I instancji; art. 394² §1 i §1¹ KPC dla sądu
+>   II instancji, z wyjątkiem postanowień wydanych po rozpoznaniu zażalenia) — obejmuje m.in. odmowę zwolnienia od kosztów sądowych,
 >   odmowę ustanowienia pełnomocnika z urzędu, **oddalenie wniosku o
 >   wyłączenie sędziego**, zwrot zaliczki, wynagrodzenie biegłego.
 > - **Wyjątek bez zażalenia:** oddalenie żądania wyłączenia zgłoszonego
@@ -145,7 +147,7 @@ ręcznie — nie ma testu, który by tego pilnował.
 >   (uchwała SN z 20.06.1969, III CZP 33/69; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: I ACa 522/24 (SAOS), 2026-12-23).
 > Przed sporządzeniem zażalenia **zawsze ustal, którego postanowienia
 > dotyczy** i sprawdź właściwy przepis (art. 394 §1 / 394¹ᵃ §1 / 394² §1
-> KPC) zamiast zakładać domyślnie sąd wyższej instancji.
+> KPC; zażalenie do SN — art. 394¹ KPC) zamiast zakładać domyślnie sąd wyższej instancji.
 >
 > **Brak opłaty od zażalenia / środka (dodane 2026-10-31):** zanim ocenisz, czy
 > „sąd powinien był wezwać do opłaty”, ustal, kto wniósł pismo. Strona działająca
@@ -155,7 +157,7 @@ ręcznie — nie ma testu, który by tego pilnował.
 > i skutkiem od pierwotnego wniesienia (§2). Szczegóły: `JUR:shared-walidacja-wymogi-kpc`.
 > ✅ [VER: ELI DU/2026/468, art. 130², odczyt 2026-10-31, RZĄD 1]
 
-## Przedawnienia (instrukcyjne)
+## Przedawnienia (materialnoprawne)
 
 | Termin | Zakres | Podstawa |
 |--------|--------|----------|
@@ -176,11 +178,11 @@ ręcznie — nie ma testu, który by tego pilnował.
 | **7 dni** | **zażalenie** na postanowienie — od doręczenia, a przy ogłoszeniu ustnym od ogłoszenia | art. 141 § 2 KPA |
 | **14 dni** | żądanie **uzupełnienia decyzji** co do rozstrzygnięcia lub pouczenia albo sprostowania pouczenia — od doręczenia lub ogłoszenia decyzji | art. 111 § 1 KPA |
 | **7 dni** | wniosek o **przywrócenie terminu** — od ustania przyczyny uchybienia; ⛔ **równocześnie trzeba dopełnić czynności** (§ 2) | art. 58 § 2 KPA |
-| **1 miesiąc** | podanie o **wznowienie postępowania** — od dnia, w którym strona dowiedziała się o okoliczności stanowiącej podstawę wznowienia; przy podstawie z art. 145 § 1 pkt 4 — od dnia, w którym dowiedziała się o decyzji | art. 148 § 1 i § 2 KPA |
+| **1 miesiąc** | podanie o **wznowienie postępowania** — od dnia, w którym strona dowiedziała się o okoliczności stanowiącej podstawę wznowienia; przy podstawie z art. 145 § 1 pkt 4 — od dnia, w którym dowiedziała się o decyzji; ⛔ decyzji nie uchyla się po **5 latach** od doręczenia lub ogłoszenia (po **10** przy § 1 pkt 1–2) | art. 148 § 1 i § 2, art. 146 § 1 KPA |
 | **14 dni** | wniosek o **ponowne rozpatrzenie sprawy** (decyzje ministra i SKO w I instancji) — stosuje się odpowiednio przepisy o odwołaniu | art. 127 § 3 KPA w zw. z art. 129 § 2 |
 | **10 lat** od doręczenia lub ogłoszenia | ⛔ nie stwierdza się **nieważności** decyzji z przyczyn z art. 156 § 1 (także gdy decyzja wywołała nieodwracalne skutki) — tylko stwierdzenie wydania z naruszeniem prawa (art. 158 § 2) | art. 156 § 2 KPA ✅ RZĄD 1 2026-09-16m |
 | **30 lat** od doręczenia lub ogłoszenia | ⛔ nie **wszczyna się** postępowania w sprawie stwierdzenia nieważności decyzji z art. 156 § 2 | art. 158 § 3 KPA |
-| **5 lat** od naruszenia (albo jego skutków) / od terminu wykonania | administracyjnej kary pieniężnej nie można **nałożyć** / nie podlega **egzekucji** (chyba że przepis odrębny przewiduje termin wszczęcia) | art. 189g § 1–3 KPA |
+| **5 lat** od naruszenia (albo jego skutków) / od terminu wykonania | administracyjnej kary pieniężnej nie można **nałożyć** (chyba że przepis odrębny przewiduje termin wszczęcia — § 2) / nie podlega **egzekucji** | art. 189g § 1–3 KPA |
 
 ### Terminy dla ORGANU — inna kategoria, ta sama tabela
 
@@ -194,9 +196,10 @@ ręcznie — nie ma testu, który by tego pilnował.
 ⛔ **Art. 58 § 3 KPA — przywrócenia terminu do złożenia prośby o przywrócenie
 terminu NIE MA.** Uchybienie siedmiodniowemu terminowi z § 2 jest ostateczne.
 
-⛔ **Art. 35 § 5 — do terminów organu NIE WLICZA SIĘ** terminów na czynności
-stron, okresów doręczania usługą hybrydową, zawieszenia postępowania, mediacji
-ani opóźnień z winy strony. Liczenie „od wniosku do decyzji" bez tych odliczeń
+⛔ **Art. 35 § 5 — do terminów organu NIE WLICZA SIĘ** terminów przewidzianych
+w przepisach prawa dla dokonania określonych czynności, okresów doręczania usługą
+hybrydową, zawieszenia postępowania, mediacji ani opóźnień z winy strony **albo
+z przyczyn niezależnych od organu**. Liczenie „od wniosku do decyzji" bez tych odliczeń
 zawyża bezczynność i psuje ponaglenie.
 
 ⚠️ **Środkiem na przewlekłość jest PONAGLENIE (art. 37 KPA)**, nie skarga —
@@ -222,9 +225,10 @@ od 28.10.2026 (art. 116 ustawy 2026/1003) także wierzyciele, „w stosunku do k
 | **7 dni** | zarzut — od doręczenia **postanowienia o umorzeniu** postępowania egzekucyjnego | art. 33 § 5 pkt 3 UPEA |
 | **7 dni** | **skarga na czynność egzekucyjną** — od doręczenia odpisu dokumentu stanowiącego podstawę zaskarżonej czynności; do organu egzekucyjnego, który jej dokonał | **art. 54 § 3 UPEA** |
 
-⛔ **„Zarzuty w 7 dni od doręczenia tytułu wykonawczego" to norma, która nie
-obowiązuje.** Dopóki egzekucja trwa i obowiązek nie został wykonany, zarzut nie
-jest spóźniony. Informacja „minęło 7 dni, za późno" pozbawia zobowiązanego
+⛔ **„Zarzuty w 7 dni od doręczenia tytułu wykonawczego" to nie jest termin
+dopuszczalności zarzutu.** Dopóki egzekucja trwa i obowiązek nie został wykonany, zarzut nie
+jest spóźniony. ⚠️ Te 7 dni ma jednak znaczenie: tylko zarzut wniesiony w tym terminie
+**zawiesza postępowanie egzekucyjne** z mocy art. 35 § 1 UPEA — radź wnieść go w 7 dni. Informacja „minęło 7 dni, za późno" pozbawia zobowiązanego
 środka, który mu przysługuje.
 
 ⛔ **Zarzut a skarga — dobór instrumentu decyduje o wyniku.** Katalog podstaw
@@ -251,7 +255,7 @@ egzekucyjnego; wstrzymanie jest fakultatywne i z urzędu.
 | ⭐ **w każdym czasie** | skarga na **inne akty**, gdy ustawa nie przewiduje środków zaskarżenia i nie stanowi inaczej | art. 53 § 2a PPSA |
 | ⭐ **w każdym czasie** | skarga na **bezczynność lub przewlekłość** — ⛔ **po wniesieniu ponaglenia** do organu | art. 53 § 2b PPSA |
 | **6 miesięcy** | skarga prokuratora, RPO albo RPD | art. 53 § 3 PPSA |
-| **14 dni** | **sprzeciw od decyzji** — od doręczenia skarżącemu decyzji | art. 64c § 1 PPSA |
+| **14 dni** | **sprzeciw** — tylko od decyzji kasacyjnej z art. 138 § 2 KPA oraz od postanowienia, do którego art. 138 § 2 KPA stosuje się odpowiednio (art. 64f); ⛔ skarga (30 dni) od nich **nie przysługuje**; od doręczenia skarżącemu decyzji albo postanowienia | art. 64a, art. 64c § 1, art. 64f PPSA |
 | **14 dni** / **14 dni** / **30 dni** | sprzeciw: organ przekazuje z aktami / organ może uwzględnić w całości / sąd rozpoznaje na posiedzeniu niejawnym | art. 64c § 4–5, art. 64d § 1 PPSA ✅ RZĄD 1 2026-09-16m |
 | **30 dni** (60 dni — konsul / MSZ w sprawach cudzoziemców) | organ przekazuje **skargę** z aktami i odpowiedzią; w tym czasie może ją uwzględnić w całości (autokontrola) | art. 54 § 2–3 PPSA |
 | **7 dni** | uzupełnienie braków **skargi kasacyjnej** (innych niż podstawy i ich uzasadnienie) — pod rygorem odrzucenia | art. 177a PPSA |
@@ -260,7 +264,7 @@ egzekucyjnego; wstrzymanie jest fakultatywne i z urzędu.
 | **30 dni** | **skarga kasacyjna** do NSA — od doręczenia odpisu orzeczenia z uzasadnieniem | art. 177 § 1 PPSA |
 | **7 dni** | **zażalenie** do NSA — od doręczenia postanowienia | art. 194 § 2 PPSA |
 | **7 dni** | wniosek o **przywrócenie terminu** — od ustania przyczyny; ⛔ równocześnie dokonać czynności (§ 4); po roku tylko w wypadkach wyjątkowych (§ 5) | art. 87 § 1 PPSA |
-| **3 miesiące** | skarga o **wznowienie postępowania** — od dnia, w którym strona dowiedziała się o podstawie wznowienia | art. 277 PPSA |
+| **3 miesiące** | skarga o **wznowienie postępowania** — od dnia, w którym strona dowiedziała się o podstawie wznowienia, a przy pozbawieniu możności działania lub braku należytej reprezentacji — o orzeczeniu; po orzeczeniu TK — od jego wejścia w życie, a TSUE — od publikacji sentencji w Dz.Urz. UE (art. 272 § 2–2a) | art. 277, art. 272 § 2–2a PPSA |
 | **5 lat** | ⛔ granica bezwzględna wznowienia od uprawomocnienia orzeczenia — z wyjątkiem pozbawienia możności działania i braku należytej reprezentacji | art. 278 PPSA |
 
 ⛔ **Uzasadnienie wyroku WSA: dwa różne reżimy w jednym artykule.** Gdy skargę
@@ -304,14 +308,16 @@ niżej pozostają aktualne także po 16.09, 24.09, 1.10.2026 i 1.01.2027.
   199b, 210, 213, 228, 297–299j); nie zawiera słowa „ugoda";
 - `poz. 875` (1.01.2027) — wyłącznie art. 67a § 3–15: **milczące umorzenie** zaległości,
   odsetek lub opłaty prolongacyjnej po 60 dniach bez decyzji, do kwoty minimalnego
-  wynagrodzenia w roku podatkowym (z wyłączeniami § 5);
+  wynagrodzenia w roku podatkowym (z wyłączeniami § 5); ⛔ tylko do wniosków złożonych w roku
+  podatkowym rozpoczynającym się najwcześniej 1.01.2027 (art. 20 tej ustawy);
 - `poz. 1098` (1.01.2027, OKI) — art. 3b § 2–3, 297, 298, 299 § 1, 299c, 306 § 2;
   ⛔ **NIE dotyka art. 70** (zapis „dotyka art. 70" z 2026-09-12i był błędny).
 
 ⚠️ **Zmiana terminowa obowiązująca od 1.10.2026 (poz. 846, art. 1 pkt 57):** art. 213 § 5 —
 odmowa uzupełnienia lub sprostowania decyzji następuje postanowieniem **bez zażalenia**
 (do 30.09.2026: „na które służy zażalenie"), a **termin do wniesienia odwołania od decyzji lub
-skargi biegnie od dnia doręczenia tego postanowienia**. Art. 228 § 1 pkt 3 — pozostawienie
+skargi biegnie od dnia doręczenia tego postanowienia**. Do postępowań o uzupełnienie lub sprostowanie
+wszczętych i niezakończonych przed 1.10.2026 stosuje się § 5 w dawnym brzmieniu (art. 28 ustawy). Art. 228 § 1 pkt 3 — pozostawienie
 odwołania bez rozpatrzenia także przy niespełnieniu warunków z art. 168 § 2, 3 lub 3a.
 
 | Termin | Czynność | Podstawa |
@@ -340,8 +346,12 @@ pkt 1); **przerwanie** przez ogłoszenie upadłości (§ 3) i przez zastosowanie
 **środka egzekucyjnego, o którym podatnik został zawiadomiony** (§ 4 — po
 przerwaniu termin biegnie **od nowa**); zawieszenie m.in. z dniem wszczęcia
 postępowania w sprawie o **przestępstwo lub wykroczenie skarbowe**, o którym
-podatnik został zawiadomiony (§ 6 pkt 1) i wniesienia **skargi do sądu
-administracyjnego** (§ 6 pkt 2).
+podatnik został zawiadomiony, jeżeli podejrzenie wiąże się z niewykonaniem tego
+zobowiązania (§ 6 pkt 1) i wniesienia **skargi do sądu
+administracyjnego** (§ 6 pkt 2). Zobowiązania zabezpieczone hipoteką lub zastawem skarbowym
+nie przedawniają się, ale po terminie można je egzekwować tylko z przedmiotu zabezpieczenia (§ 8).
+⚠️ Broniąc podatnika przy hipotece, powołaj wyrok TK z 8.10.2013, SK 40/12: niezgodny z Konstytucją był
+dawny art. 70 § 6 o tym samym wyjątku; obecny § 8 nie był przedmiotem orzeczenia.
 
 ⛔ **Art. 70 § 6 pkt 1 Op jest w mocy na 23.12.2026** — sprawdzone w treści
 tekstu jednolitego. Krążące twierdzenie o jego uchyleniu nie znalazło
@@ -362,13 +372,13 @@ do składek ZUS** (art. 23 ust. 1 SUS).
 
 | Termin | Czynność | Podstawa |
 |---|---|---|
-| **7 dni** | **skarga** skazanego — od dnia, w którym **dowiedział się o zdarzeniu** będącym jej podstawą; po terminie skargę pozostawia się bez rozpoznania | **art. 6 § 4 KKW** |
+| **7 dni** | **skarga** skazanego — od dnia, w którym **dowiedział się o zdarzeniu** będącym jej podstawą; po terminie skargę pozostawia się bez rozpoznania, chyba że opóźnienie nastąpiło z przyczyn niezależnych od skazanego | **art. 6 § 4 KKW** |
 | **7 dni** | **skarga na decyzję** organu wykonującego orzeczenie — od ogłoszenia albo doręczenia decyzji; wnoszona **do organu, który wydał decyzję** | **art. 7 § 3 KKW** |
 | **14 dni** | rozpoznanie **zażalenia** na postanowienie w przedmiocie warunkowego zwolnienia | art. 162 § 2 KKW |
-| **6 miesięcy** | ⛔ karencja na **ponowny wniosek o warunkowe zwolnienie** — gdy kara lub suma kar **nie przekracza 5 lat**; wniosku złożonego wcześniej **nie rozpoznaje się** aż do upływu okresu | **art. 161 § 3 KKW** |
+| **6 miesięcy** | ⛔ karencja na **ponowny wniosek skazanego lub obrońcy o warunkowe zwolnienie** — od wydania postanowienia o odmowie (nie dotyczy wniosku dyrektora ZK ani kuratora, § 2); gdy kara lub suma kar **nie przekracza 5 lat**; wniosku złożonego wcześniej **nie rozpoznaje się** aż do upływu okresu | **art. 161 § 3 KKW** |
 | **1 rok** | jw., gdy kara lub suma kar **przekracza 5 lat** | art. 161 § 4 KKW |
 | **1 rok** | ⛔ karencja na **kolejną przerwę** w wykonaniu kary — od ukończenia poprzedniej i powrotu do ZK; wyjątek: choroba psychiczna, inna ciężka choroba, wypadek losowy | art. 153 § 3 KKW |
-| **do 1 roku** | **odroczenie** wykonania kary pozbawienia wolności; łączny okres odroczeń nie może przekroczyć tego okresu, a biegnie **od pierwszego postanowienia** | art. 151 § 1 i § 3 KKW |
+| **do 1 roku** | **odroczenie** wykonania kary pozbawienia wolności (zbyt ciężkie skutki; ⚠️ przy chorobie psychicznej lub innej ciężkiej chorobie sąd odracza **do ustania przeszkody**, bez limitu roku — art. 150 § 1); łączny okres odroczeń nie może przekroczyć tego okresu, a biegnie **od pierwszego postanowienia** | art. 151 § 1 i § 3 KKW |
 | **do 3 lat po urodzeniu dziecka** | odroczenie wobec skazanej **kobiety ciężarnej** oraz osoby **samotnie sprawującej opiekę nad dzieckiem** | art. 151 § 1 zd. 2 KKW |
 | **do 1 roku** | rozłożenie **grzywny** na raty, licząc od pierwszego postanowienia | art. 49 § 1 KKW |
 | **do 3 lat** | rozłożenie grzywny na raty w wypadkach zasługujących na szczególne uwzględnienie, zwłaszcza przy znacznej wysokości grzywny | art. 49 § 2 KKW |
@@ -378,14 +388,15 @@ Wniosek złożony wcześniej nie zostaje odrzucony; **nie rozpoznaje się go aż
 upływu okresu**. Praktyczny skutek jest odwrotny niż przy terminie zawitym:
 wcześniejsze złożenie niczego nie traci, ale też niczego nie przyspiesza.
 
-⛔ **Art. 152 KKW jest UCHYLONY** — zawieszenie postępowania wykonawczego nie ma
-już własnej podstawy w tym miejscu.
+⛔ **Art. 152 KKW jest UCHYLONY** — dotyczył warunkowego zawieszenia wykonania
+odroczonej kary. Zawieszenie **postępowania wykonawczego** to co innego i ma podstawę
+w obowiązującym **art. 15 § 2 KKW** (długotrwała przeszkoda, np. ciężka choroba).
 
-⚠️ **Art. 6 § 3 KKW — cztery powody pozostawienia bez rozpoznania:** te same
+⚠️ **Art. 6 § 3 KKW — cztery powody, dla których organ może pozostawić pismo bez rozpoznania:** te same
 podstawy faktyczne co poprzednio, wyrazy wulgarne lub obelżywe albo gwara
 przestępców, brak uzasadnienia w stopniu umożliwiającym rozpoznanie, oczywista
 bezzasadność. Skazany ma **obowiązek uzasadnić żądanie** i dołączyć dokumenty
-(§ 2) — pismo bez uzasadnienia nie uruchamia postępowania.
+(§ 2) — pismo bez uzasadnienia naraża się na pozostawienie bez rozpoznania.
 
 ⚠️ Opłaty od wniosków wykonawczych (odroczenie 80 zł, przerwa 60 zł, warunkowe
 przedterminowe zwolnienie 45 zł, zatarcie skazania 45 zł) — `prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md`
@@ -400,8 +411,9 @@ sekcja 5, art. 15 ust. 1 ustawy o opłatach w sprawach karnych. ⛔ Uiszcza się
 ✅ [VER] RZĄD 1 2026-09-12k — `Dz.U. 2026 poz. 236` (t.j. obejmuje nowelizację
 `Dz.U. 2025 poz. 897`).
 
-⛔ **Wszystkie terminy niżej biegną od DOWIEDZENIA SIĘ, nie od urodzenia
-dziecka.** Reforma z 2019 r. przestawiła punkt początkowy, a starsze
+⛔ **Terminy niżej biegną co do zasady od DOWIEDZENIA SIĘ, nie od urodzenia
+dziecka** — wyjątki: zaprzeczenie macierzyństwa przez matkę (od sporządzenia aktu
+urodzenia, art. 61¹³ § 1), ustanie choroby męża (art. 65) i ustalenie macierzyństwa (art. 61¹¹). Reforma z 2019 r. przestawiła punkt początkowy, a starsze
 opracowania nadal liczą od daty urodzenia.
 
 | Termin | Kto i czego dochodzi | Podstawa |
@@ -409,8 +421,8 @@ opracowania nadal liczą od daty urodzenia.
 | **1 rok** od dowiedzenia się, że dziecko od niego nie pochodzi, **nie później niż do pełnoletności dziecka** | **mąż matki** — zaprzeczenie ojcostwa | art. 63 KRO |
 | **1 rok** od dowiedzenia się, że dziecko nie pochodzi od męża, **nie później niż do pełnoletności dziecka** | **matka** — zaprzeczenie ojcostwa męża | **art. 69 § 1 KRO** |
 | **1 rok** od dowiedzenia się; gdy dowiedziało się **przed** pełnoletnością — termin biegnie **od dnia pełnoletności** | **dziecko** — zaprzeczenie ojcostwa męża matki | **art. 70 § 1 KRO** |
-| **1 rok** od dowiedzenia się, że dziecko od niego nie pochodzi; przy uznaniu przed urodzeniem — bieg nie zaczyna się przed urodzeniem | **mężczyzna, który uznał ojcostwo** — ustalenie bezskuteczności uznania | art. 78 § 1 KRO |
-| jw. odpowiednio | **matka**, która potwierdziła ojcostwo | art. 79 KRO |
+| **1 rok** od dowiedzenia się, że dziecko od niego nie pochodzi; przy uznaniu przed urodzeniem — bieg nie zaczyna się przed urodzeniem | **mężczyzna, który uznał ojcostwo** — ustalenie bezskuteczności uznania; ⛔ **niedopuszczalne po pełnoletności dziecka** | art. 78 § 1, art. 80 KRO |
+| jw. odpowiednio | **matka**, która potwierdziła ojcostwo; ⛔ **niedopuszczalne po pełnoletności dziecka** | art. 79, art. 80 KRO |
 | **1 rok** od dowiedzenia się, po osiągnięciu pełnoletności; gdy dowiedziało się wcześniej — od dnia pełnoletności | **dziecko** — ustalenie bezskuteczności uznania | art. 81 § 2 KRO |
 | **1 rok** od ustanowienia przedstawiciela ustawowego albo od dowiedzenia się przez niego | mąż **całkowicie ubezwłasnowolniony** — przez przedstawiciela | art. 64 § 1 KRO |
 | **1 rok** od uchylenia ubezwłasnowolnienia albo od dowiedzenia się | mąż po uchyleniu ubezwłasnowolnienia | art. 64 § 2 KRO |
@@ -434,11 +446,13 @@ opracowania nadal liczą od daty urodzenia.
 ⚠️ **Prokurator (art. 86 KRO)** — może wytoczyć powództwo o ustalenie lub
 zaprzeczenie ojcostwa oraz o bezskuteczność uznania, jeżeli wymaga tego dobro
 dziecka lub interes społeczny. ⛔ To **nie jest „brak jakichkolwiek granic"**:
-gdy dziecko zmarło **przed** pełnoletnością — do dnia, w którym osiągnęłoby
+przy zaprzeczeniu ojcostwa i bezskuteczności uznania, gdy dziecko zmarło **przed** pełnoletnością — do dnia, w którym osiągnęłoby
 pełnoletność; gdy zmarło **po** pełnoletności — powództwo **niedopuszczalne**.
 
 ⚠️ **Art. 70¹ KRO:** zaprzeczenie ojcostwa niedopuszczalne po śmierci dziecka,
-chyba że zmarło po wszczęciu postępowania; wtedy mogą dochodzić go **zstępni**.
+chyba że zmarło po wszczęciu postępowania; gdy powództwo wytoczyło samo dziecko,
+mogą go dochodzić jego **zstępni** (§ 2). Zaprzeczenie jest też niedopuszczalne, gdy dziecko
+urodziło się z medycznie wspomaganej prokreacji, na którą mąż matki wyraził zgodę (art. 68).
 ⚠️ **Art. 71 KRO „utracił moc"** — przy powoływaniu starszych opracowań
 sprawdzić, czy nie opierają się na tym przepisie.
 ⚠️ **Art. 81¹ KRO:** przy uznaniu na podstawie art. 75¹ (procedura medycznie
@@ -463,6 +477,7 @@ Prawo restrukturyzacyjne `Dz.U. 2026 poz. 533`.
 | **30 dni** | ⛔ **obowiązek dłużnika** zgłoszenia wniosku o ogłoszenie upadłości — od dnia, w którym **wystąpiła podstawa** do ogłoszenia upadłości | **art. 21 ust. 1 PrUp** |
 | **30 dni** | jw. przy **zarządzie sukcesyjnym** — jeżeli podstawa wystąpiła wcześniej, termin biegnie **od ustanowienia zarządu** | art. 21 ust. 2a PrUp |
 | **30 dni** | **zgłoszenie wierzytelności** — od **obwieszczenia** postanowienia o ogłoszeniu upadłości w Rejestrze | **art. 51 ust. 1 pkt 4 w zw. z art. 236 ust. 1 PrUp** |
+| **2 tygodnie** | **sprzeciw** do listy wierzytelności w **upadłości** (uznanie albo odmowa uznania; także upadły) — od obwieszczenia z art. 255 ust. 2, do sędziego-komisarza | **art. 256 ust. 1–2 PrUp** |
 | **2 tygodnie** | **sprzeciw** co do umieszczenia albo pominięcia wierzytelności w spisie — w postępowaniu **układowym i sanacyjnym**, od obwieszczenia z art. 89 ust. 2 | **art. 91 ust. 1 i ust. 2 PrRestr** |
 
 ### Przesłanki, które wyglądają jak terminy — a są domniemaniami
@@ -470,13 +485,14 @@ Prawo restrukturyzacyjne `Dz.U. 2026 poz. 533`.
 | Okres | Treść | Podstawa |
 |---|---|---|
 | **3 miesiące** | domniemanie utraty zdolności do wykonywania wymagalnych zobowiązań pieniężnych, gdy **opóźnienie przekracza** ten okres | art. 11 ust. 1a PrUp |
-| **24 miesiące** | niewypłacalność osoby prawnej także wtedy, gdy zobowiązania pieniężne **przekraczają wartość majątku** i stan utrzymuje się ponad ten okres | art. 11 ust. 2 PrUp |
+| **24 miesiące** | niewypłacalność osoby prawnej lub jednostki ze zdolnością prawną (⚠️ nie spółki osobowej, w której bez ograniczenia odpowiada osoba fizyczna — ust. 7) także wtedy, gdy zobowiązania pieniężne **przekraczają wartość majątku** i stan utrzymuje się ponad ten okres | art. 11 ust. 2 PrUp |
 
 ⛔ **To nie są terminy do dokonania czynności.** Art. 11 ust. 1a ustanawia
 **domniemanie**, które można obalić; ust. 2 — samodzielną podstawę
 niewypłacalności. Traktowanie ich jak terminu („mam 3 miesiące") jest błędem
-konstrukcyjnym: one **otwierają** 30-dniowy obowiązek z art. 21 ust. 1, a nie
-go zastępują.
+konstrukcyjnym. ⛔ 30 dni z art. 21 ust. 1 biegnie od dnia, w którym **wystąpiła podstawa**,
+czyli od faktycznej utraty zdolności płatniczej (art. 11 ust. 1), a ta może nastąpić
+**przed** upływem 3 miesięcy opóźnienia.
 
 ⚠️ **Art. 11 ust. 3–4a — czego nie wlicza się do rachunku z ust. 2:** składników
 spoza masy upadłości, zobowiązań przyszłych i warunkowych, zobowiązań wobec
@@ -517,8 +533,9 @@ deklaracji dokonanej przez syndyka. Syndyk wzywa do wpłaty na wskazany rachunek
 `Dz.U. 2026 poz. 176` (w życie **18.02.2027**) **nie dotyka** art. 251, 252, 424
 ani 425.
 
-⛔ **Cztery różne pary terminów, zależne od TYPU SPÓŁKI i RODZAJU POWÓDZTWA.**
-Podanie jednej pary „dla spółek" jest błędem w trzech z czterech wypadków.
+⛔ **Pięć różnych par terminów, zależnych od TYPU SPÓŁKI i RODZAJU POWÓDZTWA.**
+Podanie jednej pary „dla spółek" jest błędem w większości wypadków. Do prostej spółki
+akcyjnej art. 422–427 stosuje się odpowiednio (art. 300¹⁰¹ KSH).
 
 | Spółka | Powództwo | Termin krótszy | Termin graniczny | Podstawa |
 |---|---|---|---|---|
@@ -554,7 +571,7 @@ stała 200 zł** w sprawach o uchylenie uchwały organu spółdzielni lub wspól
 
 ✅ [VER] RZĄD 1 2026-12-23 — t.j. `Dz.U. 2026 poz. 1245`. **KROK 2C:** nowelizacja
 `Dz.U. 2026 poz. 1046` (obowiązuje od **5.11.2026**) zmienia art. 18³ᵃ, 18³ᵈ–18³ᵍ, 94, 94³–94³ᵃ, 104¹ <!-- korekta 2026-09-16 F-189: wcześniej „11, 18, 94, 104" — art. 11 nie jest zmieniany -->
-KP oraz art. 47 i 461 KPC — **nie dotyka** art. 52, 109, 112, 264, 265 ani 291.
+KP oraz art. 47, 461 i 477⁶ᵃ KPC — **nie dotyka** art. 52, 109, 112, 264, 265 ani 291.
 ⚠️ Art. 18³ᵃ–18³ᵍ i 94³–94³ᵃ KP czytać już w brzmieniu tej nowelizacji.
 
 | Termin | Czynność | Podstawa |
@@ -643,7 +660,7 @@ prowadzi do błędnego wniosku o przedawnieniu.
 
 | Termin | Instytucja | Podstawa |
 |---|---|---|
-| **2 lata** / **5 lat** dla nieruchomości | **rękojmia** — wada musi zostać **stwierdzona** przed upływem, od dnia wydania rzeczy | art. 568 § 1 KC |
+| **2 lata** / **5 lat** dla nieruchomości | **rękojmia** — wada musi zostać **stwierdzona** przed upływem, od dnia wydania rzeczy; termin nie szkodzi, gdy sprzedawca wadę **podstępnie zataił** (§ 6) | art. 568 § 1 i § 6 KC |
 | **1 rok** od stwierdzenia wady | przedawnienie roszczenia o usunięcie wady albo wymianę; ⛔ **u konsumenta** bieg nie może zakończyć się przed upływem terminów z § 1 | art. 568 § 2 KC |
 | **1 rok** od wykrycia błędu / ustania stanu obawy | uchylenie się od skutków oświadczenia woli złożonego pod wpływem **błędu lub groźby** | art. 88 § 2 KC |
 | **1 rok** od naruszenia | roszczenie **posesoryjne** — ⛔ **WYGASA**, nie przedawnia się | art. 344 § 2 KC |
@@ -677,6 +694,12 @@ upływu (art. 117¹).
 posesoryjne po roku **przestaje istnieć** — sąd uwzględnia to z urzędu, nie
 trzeba podnosić zarzutu. To inna konstrukcja niż przedawnienie z art. 118.
 
+⛔ **Konsument kupujący towar (rzecz ruchomą) od przedsiębiorcy** (także osoba fizyczna zawierająca umowę
+związaną z działalnością, ale bez charakteru zawodowego — art. 7aa tej ustawy) — przepisów KC o rękojmi
+**nie stosuje się** (art. 43a ust. 1 ustawy o prawach konsumenta, `Dz.U. 2026 poz. 1244`):
+przedsiębiorca odpowiada za brak zgodności z umową ujawniony w **2 lata** od dostarczenia,
+z domniemaniem, że istniał w chwili dostarczenia (art. 43c ust. 1). Wiersze o konsumencie
+z art. 568 KC dotyczą umów spoza tego reżimu, np. nieruchomości.
 ⚠️ **Art. 568 § 4:** dochodzenie przed sądem jednego z uprawnień z rękojmi
 **zawiesza** termin do wykonania pozostałych do czasu prawomocnego zakończenia
 sprawy.
@@ -697,6 +720,9 @@ akt staranności, którego nie ma w obrocie konsumenckim.
 | **10 dni** | gdy nastąpiła **śmierć** osoby | art. 73 ust. 4 AI Act |
 
 ⚠️ Dopuszczalne jest niepełne zgłoszenie wstępne, a następnie kompletne (art. 73 ust. 5 AI Act).
+⚠️ Obowiązek dotyczy systemów **wysokiego ryzyka**, a przepisy o ich klasyfikacji i wymogach
+(rozdział III sekcje 1–3) stosuje się dopiero od **2.12.2027** (załącznik III) i **2.08.2028**
+(załącznik I) — art. 113 lit. c w brzmieniu konsolidacji z 27.07.2026.
 
 ## RODO — terminy (odczyt: EUR-Lex + Cellar) (dodane 2026-09-17q, F-135)
 
@@ -732,7 +758,7 @@ zob. sekcję RODO w tym pliku.
 | **miesiąc** / **dwa miesiące** (sprawa szczególnie skomplikowana) od wszczęcia | załatwienie sprawy wszczętej skargą do Prezesa UODO | art. 35 § 3 KPA w zw. z art. 7 ust. 1 u.o.d.o. |
 | **30 dni** od doręczenia decyzji | ⛔ **skarga do sądu administracyjnego** — postępowanie **jednoinstancyjne**, bez odwołania | art. 7 ust. 2 u.o.d.o., art. 53 § 1 PPSA |
 | — | na postanowienia, na które KPA daje zażalenie — **skarga** do sądu administracyjnego | art. 7 ust. 3–4 u.o.d.o. |
-| do **3 miesięcy** | czas obowiązywania środka tymczasowego (art. 70) | art. 75 ust. 2 u.o.d.o. |
+| do **3 miesięcy** | czas obowiązywania środka tymczasowego w przypadkach z art. 61 ust. 8, art. 62 ust. 7 i art. 66 ust. 1 RODO; zwykłe ograniczenie przetwarzania — najdłużej do dnia wydania decyzji kończącej postępowanie (art. 70) | art. 70, art. 75 ust. 2 u.o.d.o. |
 | **7 dni** – **30 dni** od doręczenia zawiadomienia | przeprowadzenie czynności sprawdzających (po 30 dniach — ponowne zawiadomienie) | art. 24 ust. 3 u.o.d.o. |
 | **7 dni** od przedstawienia protokołu | podpisanie protokołu kontroli albo zastrzeżenia | art. 88 ust. 4 u.o.d.o. |
 | do **30 dni** od okazania upoważnienia | czas trwania kontroli | art. 89 ust. 1 u.o.d.o. |
@@ -755,7 +781,7 @@ i wniosków z działu VIII KPA). ⛔ **„Art. 50 ust. 4 u.o.d.o." nie istnieje.
 | **24 godziny** od wykrycia | **wczesne ostrzeżenie** o incydencie poważnym do CSIRT sektorowego | art. 11 ust. 1 pkt 4 KSC |
 | **72 godziny** od wykrycia | **zgłoszenie** incydentu poważnego | art. 11 ust. 1 pkt 4a KSC |
 | **24 godziny** od wykrycia | zgłoszenie incydentu poważnego przez **dostawcę usług zaufania** | art. 11 ust. 1a KSC |
-| **miesiąc** od zgłoszenia; przy trwającej obsłudze — miesiąc od jej **zakończenia** (wcześniej sprawozdanie z postępu) | sprawozdanie końcowe | art. 11 ust. 1 pkt 4c, art. 12b KSC |
+| **miesiąc** od zgłoszenia; przy trwającej obsłudze — miesiąc od jej **zakończenia** (wcześniej sprawozdanie z postępu) | sprawozdanie końcowe; ⚠️ podmiot ważny będący podmiotem **publicznym** nie składa wczesnego ostrzeżenia ani sprawozdań (art. 12c) — zostaje zgłoszenie w 72 godziny | art. 11 ust. 1 pkt 4c, art. 12b KSC |
 | do **3.10.2026** | byli operatorzy usług kluczowych — zgłaszanie według nowych art. 11–12b | art. 33 ust. 4 ustawy `2026/252` |
 | do **3.04.2027** | obowiązki z rozdziału 3 KSC dla podmiotów istniejących 3.04.2026 | art. 33 ust. 1 ustawy `2026/252` |
 | do **3.04.2028** | pierwszy audyt podmiotu kluczowego | art. 33 ust. 2 ustawy `2026/252` |
@@ -776,14 +802,14 @@ zmiany z 13.03.2026); KPC `2026/468`; KSCU `2025/1228`. KROK 2C (2026-12-23): po
 | **10 dni** (elektronicznie) / **15 dni** (inaczej) | odwołanie ≥ progi UE — od przekazania informacji o czynności | art. 515 ust. 1 pkt 1 PZP |
 | **5 dni** (elektronicznie) / **10 dni** (inaczej) | odwołanie < progi UE — jw. | art. 515 ust. 1 pkt 2 PZP |
 | **10 dni** / **5 dni** | odwołanie na treść ogłoszenia lub dokumentów zamówienia (≥ / < progi) | art. 515 ust. 2 PZP |
-| **10 dni** / **5 dni** od powzięcia wiadomości | pozostałe przypadki (≥ / < progi) | art. 515 ust. 3 PZP |
-| 15 / 30 dni; miesiąc; **6 miesięcy** od zawarcia umowy | brak ogłoszenia lub zawiadomienia — terminy maksymalne | art. 515 ust. 4 PZP |
+| **10 dni** / **5 dni** od dnia, w którym powzięto **lub przy zachowaniu należytej staranności można było powziąć** wiadomość | pozostałe przypadki (≥ / < progi) | art. 515 ust. 3 PZP |
+| **15 dni** od ogłoszenia o wyniku w BZP / **30 dni** od ogłoszenia o udzieleniu zamówienia w Dz.Urz. UE; bez takiego ogłoszenia — **miesiąc** (BZP) / **6 miesięcy** (Dz.Urz. UE) od zawarcia umowy | brak ogłoszenia lub zawiadomienia — terminy maksymalne | art. 515 ust. 4 PZP |
 | **przed upływem** terminu na odwołanie | przekazanie odwołania (kopii) zamawiającemu; brak → odrzucenie | art. 514 ust. 2, art. 528 pkt 6 PZP |
 | do upływu terminu na odwołanie | **wpis** | art. 517 ust. 2 PZP |
 | **3 dni** od doręczenia wezwania | uzupełnienie braków / dowód wpisu / pełnomocnictwo — pod rygorem zwrotu | art. 518 ust. 1 PZP |
 | **3 dni** od otrzymania odwołania (kopii) | przystąpienie wykonawcy do postępowania odwoławczego | art. 525 ust. 1 PZP |
 | **15 dni** od doręczenia odwołania (instrukcyjny) | rozpoznanie odwołania przez Izbę | art. 544 ust. 1 PZP |
-| **14 dni** od doręczenia orzeczenia KIO | **skarga** do sądu zamówień publicznych (SO Warszawa), za pośrednictwem Prezesa KIO; nadanie pocztowe = wniesienie; opłata = **3× wpis** | art. 580 ust. 2 PZP, art. 34 ust. 1 KSCU |
+| **14 dni** od doręczenia orzeczenia KIO | **skarga** do sądu zamówień publicznych (SO Warszawa), za pośrednictwem Prezesa KIO; nadanie pocztowe = wniesienie; opłata = **3× wpis**; Prezes UZP — **30 dni** od wydania orzeczenia (ust. 4) | art. 580 ust. 2 PZP, art. 34 ust. 1 KSCU |
 | **7 dni** od ustania przyczyny | przywrócenie terminu w postępowaniu skargowym | art. 585 ust. 2 PZP |
 | **2 miesiące** od doręczenia z uzasadnieniem; Prezes UZP — **6 miesięcy** od uprawomocnienia | skarga kasacyjna | art. 590 PZP, art. 398⁵ KPC |
 | min. **35 dni** (≥ 15 dni tylko po wstępnym ogłoszeniu lub przy pilnej potrzebie; −5 dni przy ofertach elektronicznych) | termin składania ofert — przetarg nieograniczony | art. 138 PZP |
@@ -807,8 +833,8 @@ o ochronie sygnalistów `Dz.U. 2024 poz. 928`; ustawa o zatrudnianiu pracownikó
 | ≤ **15-krotność** minimalnego wynagrodzenia | limit odprawy (1 / 2 / 3 wynagrodzenia) | art. 8 ust. 1, 4 u.z.g. |
 | **rok** na zgłoszenie / **15 miesięcy** | pierwszeństwo ponownego zatrudnienia | art. 9 ust. 1–2 u.z.g. |
 | **14 dni** od zawiadomienia | sprzeciw zakładowej organizacji związkowej przy indywidualnym zwolnieniu pracownika chronionego | art. 10 ust. 2 u.z.g. |
-| **18 miesięcy** w okresie **36** kolejnych miesięcy | limit pracy tymczasowej u jednego pracodawcy użytkownika | art. 20 ustawy o pracownikach tymczasowych |
-| stan na **1 stycznia** albo **1 lipca** — ≥ 50 osób | obowiązek procedury zgłoszeń wewnętrznych | art. 23 ust. 1 ustawy o sygnalistach |
+| **18 miesięcy** w okresie **36** kolejnych miesięcy | limit pracy tymczasowej u jednego pracodawcy użytkownika; zastępstwo nieobecnego pracownika — do **36 miesięcy** w sposób ciągły (ust. 5) | art. 20 ustawy o pracownikach tymczasowych |
+| stan na **1 stycznia** albo **1 lipca** — ≥ 50 osób | obowiązek procedury zgłoszeń wewnętrznych; ⛔ **próg nie dotyczy** m.in. usług finansowych, AML, bezpieczeństwa transportu i ochrony środowiska objętych aktami UE z załącznika do dyrektywy 2019/1937 (ust. 3); wyłączone jednostki gminy lub powiatu poniżej 10 000 mieszkańców (ust. 5) | art. 23 ust. 1, 3 i 5 ustawy o sygnalistach |
 | konsultacje **5–10 dni**; wejście w życie **7 dni** po podaniu do wiadomości | procedura zgłoszeń wewnętrznych | art. 24 ust. 4–5 |
 | **7 dni** / **3 miesiące** | potwierdzenie przyjęcia zgłoszenia wewnętrznego / informacja zwrotna | art. 25 ust. 1 pkt 5, 7 |
 | **7 dni**; **14 dni** (RPO); **14 / 30 dni** (organ niewłaściwy); **3**, wyjątkowo **6 miesięcy** | zgłoszenie zewnętrzne: potwierdzenie / przekazanie / informacja zwrotna | art. 37, 32 ust. 2, 34 ust. 1 pkt 4, 41 |
@@ -836,16 +862,16 @@ działów rodzinnych).
 | **6 miesięcy** od zawieszenia | zgłoszenie przez zstępnych zmarłego dziecka-powoda wniosku o podjęcie (inaczej umorzenie) | art. 456 KPC |
 | do **6 tygodni** (wyjątkowo do **3 miesięcy**) | obserwacja w zakładzie leczniczym w sprawie o ubezwłasnowolnienie | art. 554 § 1 KPC |
 | **24 godziny** od wysłuchania pracownika socjalnego | orzeczenie o umieszczeniu dziecka w pieczy zastępczej po odebraniu (ustawa o przeciwdziałaniu przemocy domowej) | art. 579¹ KPC |
-| **7 dni** od wpływu | wniosek o wyznaczenie reprezentanta dziecka (art. 99 KRO) | art. 583¹ § 1 KPC |
+| **7 dni** od wpływu | sąd **rozpoznaje** wniosek o wyznaczenie reprezentanta dziecka (art. 99 KRO) — termin sądu, nie strony | art. 583¹ § 1 KPC |
 | **tydzień** od doręczenia postanowienia | wniosek o zwolnienie od obowiązku objęcia opieki | art. 592 KPC |
-| **tydzień** od ogłoszenia lub doręczenia | sprzeciw wobec skierowania do mediacji (milczenie nie blokuje mediacji) | art. 183⁸ § 2 KPC |
+| **tydzień** od ogłoszenia lub doręczenia | sprzeciw wobec skierowania do mediacji (milczenie nie blokuje mediacji; bezskuteczny po wcześniejszej zgodzie na mediację) | art. 183⁸ § 2 KPC |
 | do **3 miesięcy** | czas trwania mediacji (przedłużenie — zgodny wniosek lub ważne powody) | art. 183¹⁰ § 1 KPC |
 | **2 tygodnie** od uprawomocnienia | termin wydania dziecka w sprawie z konwencji haskiej z 1980 r. (nie dłuższy) | art. 598⁵ KPC |
 
 ## Postępowanie spadkowe (KPC) — terminy (dodane 2026-09-16h, F-135)
 
 ✅ [VER] RZĄD 1 2026-09-16h — KPC `Dz.U. 2026 poz. 468`. KROK 2C: `2026/473` (art. 63¹–63²),
-`2026/830` (art. 4¹), `2026/1003` (dział IVfa), `2026/1046` (art. 47, 461, 477⁶ᵃ) — **nie dotykają
+`2026/830` (art. 4¹), `2026/1003` (dział IVfa), `2026/1046` (art. 47, 461, 477⁶ᵃ), `2026/1296` (art. 17 pkt 4⁶, od 6.11.2026) — **nie dotykają
 art. 627–691**.
 
 | Termin | Czynność | Podstawa |
@@ -867,9 +893,9 @@ nie uczestniczyła, może żądać zmiany bez rocznego terminu i bez warunku „
 ## Kodeks karny skarbowy (KKS) — terminy i progi (dodane 2026-09-16g, F-135)
 
 ✅ [VER] RZĄD 1 2026-09-16g — `Dz.U. 2025 poz. 633`. **KROK 2C:** po t.j. KKS zmieniały
-`2026/347` (art. 80cb, od 18.03.2026), `2026/421` (art. 113, od 14.04.2026), `2026/901`
+`2026/347` (art. 80cb, nowy art. 80cc, od 18.03.2026), `2026/421` (art. 113, od 14.04.2026), `2026/901`
 (art. 122, od 21.07.2026) i `2026/846` (art. 16b uchylony, 80f, 133 — od 1.10.2026; mandat
-zaoczny art. 137–140 — od 26.12.2026). **Żadna nie dotyka art. 16, 16a, 17–18, 27, 44, 48,
+zaoczny art. 137, 138 i 140 § 1 — od 26.12.2026; art. 140 § 1b, 1c i 5 — już od 1.10.2026). **Żadna nie dotyka art. 16, 16a, 17–18, 27, 44, 48,
 51, 53, 142–144.**
 
 | Termin / wartość | Instytucja | Podstawa |
@@ -879,11 +905,11 @@ zaoczny art. 137–140 — od 26.12.2026). **Żadna nie dotyka art. 16, 16a, 17�
 | ⛔ bieg od **końca roku**, w którym upłynął termin płatności | przestępstwo polegające na uszczupleniu lub narażeniu na uszczuplenie należności (cło — od powstania długu celnego) | art. 44 § 3 KKS |
 | ⛔ karalność ustaje także z **przedawnieniem należności** | przestępstwo „uszczupleniowe" | art. 44 § 2 KKS |
 | **+5 lat** / **+10 lat** po upływie terminu z § 1 | gdy w okresie z § 1 lub § 2 **wszczęto postępowanie przeciwko sprawcy** | art. 44 § 5 KKS |
-| **rok** od popełnienia; **+2 lata** po wszczęciu postępowania | karalność **wykroczenia** skarbowego | art. 51 § 1–2 KKS |
+| **rok** od popełnienia; **+2 lata** po wszczęciu postępowania | karalność **wykroczenia** skarbowego; ⛔ przy uszczupleniu należności bieg dopiero od **końca roku**, w którym upłynął termin płatności, a karalność ustaje też z przedawnieniem należności (art. 44 § 2–3 odpowiednio) | art. 51 § 1–2 KKS |
 | **3 lata** od uprawomocnienia | niewykonanie kary za wykroczenie skarbowe | art. 51 § 3 KKS |
 | niezwłocznie, **najpóźniej w terminie wyznaczonym** przez finansowy organ postępowania przygotowawczego | zapłata należności przy **korekcie** (art. 16a); przy **czynnym żalu** (art. 16) — w terminie wyznaczonym przez uprawniony organ | art. 16 § 2, art. 16a § 2 KKS |
-| ⛔ do **wniesienia aktu oskarżenia** | wniosek o **dobrowolne poddanie się odpowiedzialności** (w postępowaniu finansowego organu) | art. 142 § 1 KKS |
-| ⛔ **nie przed upływem miesiąca** od złożenia; ponowny wniosek — niedopuszczalny | cofnięcie wniosku o dobrowolne poddanie się | art. 144 § 1–2 KKS |
+| ⛔ do **wniesienia aktu oskarżenia** | wniosek o **dobrowolne poddanie się odpowiedzialności** (w postępowaniu finansowego organu); ⛔ niedopuszczalne m.in. przy przestępstwie zagrożonym ograniczeniem albo pozbawieniem wolności (art. 17 § 2) | art. 142 § 1, art. 17 § 2 KKS |
+| ⛔ **nie przed upływem miesiąca** od złożenia; ponowny wniosek — niedopuszczalny | cofnięcie wniosku o dobrowolne poddanie się — tylko do wniesienia przez organ wniosku do sądu | art. 144 § 1–2 KKS |
 | ≥ **1/3** minimalnego wynagrodzenia (wykroczenie: ≥ **1/10**) | kwota tytułem grzywny przy wniosku o dobrowolne poddanie się | art. 143 § 1 pkt 2 KKS |
 | od **1/10** do **20-krotności** minimalnego wynagrodzenia; mandat ≤ **5-krotności**; wyrok nakazowy ≤ **10-krotności** | kara grzywny za wykroczenie skarbowe | art. 48 § 1–3 KKS |
 | ≤ **5-krotność** minimalnego wynagrodzenia | **ustawowy próg** — granica wykroczenia skarbowego | art. 53 § 3, § 6 KKS |
@@ -893,7 +919,8 @@ zaoczny art. 137–140 — od 26.12.2026). **Żadna nie dotyka art. 16, 16a, 17�
 
 ⛔ **Kwoty „krotności" liczy się według minimalnego wynagrodzenia z CZASU CZYNU**
 (art. 53 § 3, § 14–16) — nie z dnia orzekania. Kotwica kwotowa: `prawo-polskie-v2/krajowe/shared/oplaty/04-wartosci-powtarzalne-kotwice.md`.
-⛔ **Art. 16 § 5:** czynny żal jest bezskuteczny po rozpoczęciu przeszukania, **czynności
+⛔ **Art. 16 § 5:** czynny żal jest bezskuteczny, gdy organ ścigania miał już **wyraźnie udokumentowaną wiadomość**
+o czynie (pkt 1), a także po rozpoczęciu przeszukania, **czynności
 sprawdzającej** lub kontroli zmierzającej do ujawnienia czynu (chyba że nie dała podstaw do
 wszczęcia postępowania). **Art. 16a § 3:** korekta nie działa po wszczęciu postępowania
 przygotowawczego albo ujawnieniu czynu w jego toku.

@@ -1,7 +1,7 @@
 # Moduł — Renta z tytułu niezdolności do pracy (FUS)
 
-**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
-**Akt:** FUS (ustawa o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych) — t.j. Dz.U. 2026 poz. 1533 (zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 (nie zmienia art. 12–14, 57–62); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 13 ust. 6 dodany, art. 14 ust. 1 w nowym brzmieniu, art. 14 ust. 2a–6 uchylone).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
+**Akt:** FUS (ustawa o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych) — t.j. Dz.U. 2026 poz. 1533 (zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 (nie zmienia art. 12–14, 57–62); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 13 ust. 6 dodany, art. 14 ust. 1 w nowym brzmieniu, art. 14 ust. 2a–6 uchylone, art. 119 ust. 1, 126 zd. 1, 134 ust. 1 pkt 3).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 12–14, 57–59, 61, 62, 101a).
 **Stan prawny na dzień:** 2026-12-19 (zmiany późniejsze sprawdź w ELI).
 
@@ -25,8 +25,9 @@ Renta socjalna (niezdolność od dzieciństwa / nauki) → `mod-ustawa-renta-soc
 | art. 14 ust. 2a–2c (do 2026-12-31) | **sprzeciw do komisji lekarskiej ZUS — 14 dni** od doręczenia orzeczenia, przez jednostkę ZUS właściwą dla zamieszkania; sprzeciw po terminie nie jest rozpatrywany, ZUS może przywrócić termin (także po odrzuceniu odwołania z art. 477⁹ § 3¹ KPC) |
 | art. 14 ust. 2d (do 2026-12-31) | zarzut wadliwości Prezesa ZUS — 14 dni od wydania orzeczenia |
 | art. 14 ust. 3 (do 2026-12-31) | orzeczenie (bez sprzeciwu) albo orzeczenie komisji — podstawa decyzji ZUS |
-| art. 57 ust. 1 | warunki łączne: (1) niezdolność; (2) wymagany staż składkowy i nieskładkowy; (3) niezdolność powstała w okresach ubezpieczenia/zrównanych z art. 57 ust. 1 pkt 3 albo **w ciągu 18 miesięcy** od ich ustania; (4) brak prawa do emerytury z FUS i niespełnianie warunków do niej |
+| art. 57 ust. 1 | warunki łączne: (1) niezdolność; (2) wymagany staż składkowy i nieskładkowy; (3) niezdolność powstała w okresach ubezpieczenia/zrównanych z art. 57 ust. 1 pkt 3 albo **w ciągu 18 miesięcy** od ich ustania; (4) nie ma ustalonego prawa do emerytury z FUS **lub** nie spełnia warunków do jej uzyskania |
 | art. 57 ust. 2 | warunek pkt 3 nie dotyczy: staż ≥20 lat (kobieta) / ≥25 lat (mężczyzna) **i** całkowita niezdolność |
+| art. 57a | warunek stażu (pkt 2) **nie jest wymagany**, gdy niezdolność spowodował wypadek w drodze do pracy lub z pracy |
 | art. 58 ust. 1 | wymagany staż wg wieku powstania niezdolności: do 20 lat — 1 rok; 20–22 — 2 lata; 22–25 — 3 lata; 25–30 — 4 lata; powyżej 30 — 5 lat |
 | art. 58 ust. 2 | 5 lat musi przypadać w **ostatnim dziesięcioleciu** przed wnioskiem albo przed powstaniem niezdolności (bez okresów pobierania rent, świadczenia pielęgnacyjnego itp.) |
 | art. 58 ust. 3 | młodzi: zgłoszenie do ubezpieczenia przed 18. rokiem albo w 6 mies. po nauce i ciągłość okresów (przerwy ≤6 mies.) |
@@ -38,7 +39,7 @@ Renta socjalna (niezdolność od dzieciństwa / nauki) → `mod-ustawa-renta-soc
 
 ## Ścieżka sporu
 
-1. Orzeczenie lekarza orzecznika → **sprzeciw do komisji lekarskiej, 14 dni** (art. 14 ust. 2a FUS). Od 2027-01-01 tryb orzekania przechodzi do ustawy o systemie ubezpieczeń społecznych (2026/26) — przy orzeczeniach doręczonych od tej daty sprawdź tryb w ELI.
+1. Orzeczenie lekarza orzecznika → **sprzeciw do komisji lekarskiej, 14 dni** (art. 14 ust. 2a FUS). Od 2027-01-01 tryb orzekania przechodzi do ustawy o systemie ubezpieczeń społecznych (2026/26) — sprzeciw w 14 dni wnosi się do ZUS, a sprawę rozpatruje ponownie inny lekarz orzecznik, w sprawach szczególnie skomplikowanych trzech łącznie (art. 85f ust. 1, 2, 5, 7 i 8 SUS). W sprawach wszczętych i niezakończonych przed tą datą stosuje się już nowy tryb (art. 38 ust. 1 ustawy 2026/26).
 2. Bez sprzeciwu odwołanie oparte wyłącznie na zarzutach do orzeczenia zostanie **odrzucone** (art. 477⁹ § 3¹ KPC).
 3. Decyzja ZUS → **odwołanie do sądu okręgowego (ubezpieczeń społecznych), 1 miesiąc** od doręczenia, przez ZUS (art. 477⁹ § 1 KPC t.j. Dz.U. 2026 poz. 468; zm. po t.j.: 2026/473, 2026/830, 2026/1003, 2026/1046, 2026/1296, 2026/1608 [OD 2027-01-03] — nie zmieniają art. 477⁹; art. 477⁹ § 2¹ i § 3¹ w nowym brzmieniu od 2027-01-01 (wydrukowane w t.j.)); brak decyzji w 2 miesiące → odwołanie w każdym czasie (art. 477⁹ § 4).
 4. Pogorszenie zdrowia po orzeczeniu → nowy wniosek / ponowne orzekanie, nie sąd (art. 477⁹ § 2¹ KPC).

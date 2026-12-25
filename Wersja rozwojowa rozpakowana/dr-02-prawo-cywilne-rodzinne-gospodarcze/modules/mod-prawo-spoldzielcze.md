@@ -68,7 +68,7 @@ Przy każdej uchwale sprawdź:
 - podstawę zaskarżenia;
 - właściwy sąd i termin.
 
-Uchwały walnego zgromadzenia — art. 42: § 2 sprzeczna z ustawą → nieważna; § 3 sprzeczna ze statutem, dobrymi obyczajami, godząca w interesy spółdzielni albo mająca na celu pokrzywdzenie jej członka → powództwo o uchylenie; § 4 legitymacja: członek lub zarząd (wykluczenie/wykreślenie — tylko ten członek); § 6 termin **6 tygodni** od odbycia WZ (członek nieobecny wskutek wadliwego zwołania — 6 tygodni od wiadomości, najpóźniej rok od WZ).
+Uchwały walnego zgromadzenia — art. 42: § 2 sprzeczna z ustawą → nieważna; § 3 sprzeczna ze statutem, dobrymi obyczajami, godząca w interesy spółdzielni albo mająca na celu pokrzywdzenie jej członka → powództwo o uchylenie; § 4 legitymacja: członek lub zarząd (wykluczenie/wykreślenie — tylko ten członek); § 6 termin **6 tygodni** od odbycia WZ (członek nieobecny wskutek wadliwego zwołania — 6 tygodni od wiadomości, najpóźniej rok od WZ); gdy ustawa lub statut wymaga zawiadomienia o uchwale — od zawiadomienia (§ 7); sąd może wyjątkowo nie uwzględnić upływu terminu (§ 8). Wykluczenie/wykreślenie uchwałą rady nadzorczej (nie w spółdzielni mieszkaniowej — USM art. 1 ust. 8) — art. 24 § 6: odwołanie do WZ (termin ze statutu, w braku regulacji miesiąc od doręczenia, § 9) albo pozew w **6 tygodni** od doręczenia uchwały z uzasadnieniem.
 
 ## Lustracja
 

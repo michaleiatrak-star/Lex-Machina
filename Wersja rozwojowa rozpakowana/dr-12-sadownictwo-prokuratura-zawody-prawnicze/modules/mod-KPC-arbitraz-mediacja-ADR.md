@@ -3,11 +3,11 @@
 **Akt:** USP (Prawo o ustroju sądów powszechnych) — t.j. Dz.U. 2024 poz. 334 (zm. po t.j.: 2024/1907 od 2025-01-01 — art. 49; 2025/526 od 2025-05-07 — art. 77; 2025/820 od 2025-07-25 — art. 16; 2025/1609 od 2025-12-09 — art. 2; 2025/1178 od 2026-03-01 — art. 41, 53e; 2025/1172 od 2026-03-01 — art. 20, 53e, 157b; 2026/370 od 2026-04-03 — art. 147, 149, 155, 155a, 155ca, 155cb, 155d, 155e; 2026/1621 od 2026-12-19 — art. 5, 157, 175da; 2026/26 [OD 2027-01-01: 2026/26] — art. 70, 94, 94b, 94d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 94).
 **Akt:** PrProk (Prawo o prokuraturze) — t.j. Dz.U. 2026 poz. 810 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 11; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 115; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 115 § 3, art. 115 § 5, art. 127 § 1a).
 **Akt:** PrAdw (Prawo o adwokaturze) — t.j. Dz.U. 2024 poz. 1564 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 4, 37d; 2026/370 od 2026-04-03 — art. 66, 78a; 2026/846 od 2026-10-01 — art. 6; 2026/1290 od 2026-10-17 — art. 1, 1a (dodany), 3, 4, 4b, 4c, 4ca (dodany), 7, 8a, 10, 11, 12, 16a, 16b, 16c, 16d, 16e (dodane), 40, 42, 44, 45, 48, 49, 49a (dodany), 51, 54, 58, 58a, 59, 63, 63a, 64, 68, 68a (dodany), 69, 69a, 70, 71, 72, 73, 75, 77, 79, 81, 85 (uchylony), 91, 91a, 91d, 93, 93a, 93b, 93c (dodany), 95a, 95b, 95j, 95l, 95ł, 95ła (dodany), 95o–95q (dodane, dział VIIIa), załącznik (dodany); 2026/1290 [OD 2027-01-01: 2026/1290] — art. 37a, 75a, 75e).
-**Akt:** PrNot (Prawo o notariacie) — t.j. Dz.U. 2026 poz. 614 (zm. po t.j.: 2026/1099 od 2026-11-19 — art. 92a; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 90a § 1 zdanie pierwsze; 2026/26 [OD 2027-01-01: 2026/26] — art. 16 § 1 pkt 2).
+**Akt:** PrNot (Prawo o notariacie) — t.j. Dz.U. 2026 poz. 614 (zm. po t.j.: 2026/1099 od 2026-11-19 — art. 92a; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 90a § 1 zdanie pierwsze; 2026/26 [OD 2027-01-01: 2026/26] — art. 16 § 1 pkt 2; ujęte w t.j., w mocy od 2026-12-02: 2025/1669 — art. 37a, 41a).
 **Akt:** UKS (ustawa o komornikach sądowych) — t.j. Dz.U. 2026 poz. 881 (przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 19 ust. 1 pkt 1, art. 26, art. 97 ust. 2, art. 141, art. 144 ust. 1 pkt 3).
 **Akt:** UKSC (ustawa o kosztach sądowych w sprawach cywilnych) — t.j. Dz.U. 2025 poz. 1228 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 35, 36a (dodany), 96; 2026/1003 od 2026-10-28 — art. 3, 32; 2026/346 [OD 2028-09-30: 2026/346] — art. 52, 53, 55).
 **Akt:** URzP (ustawa o rzecznikach patentowych) — t.j. Dz.U. 2026 poz. 778 (zm. po t.j.: 2026/846 od 2026-10-01 — art. 14; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 5 ust. 1 pkt 5 lit. d (uchylona)).
-**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; USP w brzmieniu 2026/1621 od 2026-12-19 — art. 5, 157, 175da poza zakresem modułu; zmiany późniejsze sprawdź w ELI).
 
@@ -28,6 +28,7 @@ Podstawą jest ISAP. Brzmienie przepisu, Dz.U., status aktu, tekst jednolity, no
 - ustawy sektorowe przewidujące mediację lub ADR;
 - regulaminy stałych sądów polubownych;
 - Konwencja nowojorska i przepisy międzynarodowe — kontrola oficjalnych źródeł;
+- ustawa z 23.09.2016 o pozasądowym rozwiązywaniu sporów konsumenckich (Dz.U. 2016 poz. 1823);
 - ustawa o kosztach sądowych i przepisy wykonawcze.
 
 ## Zakres spraw
@@ -124,7 +125,7 @@ PODSTAWA PRAWNA (KPC art. 183² i n., Dz.U. 2026 poz. 468 t.j.):
   prawnych korzystająca w pełni z praw publicznych, Z WYJĄTKIEM sędziego
   (nie w stanie spoczynku).
 - "STAŁY MEDIATOR" — odrębna kategoria: dodatkowe wymogi (niekaralność za
-  przestępstwo umyślne, wiek min. 26 lat, znajomość języka polskiego,
+  umyślne przestępstwo lub umyślne przestępstwo skarbowe, wiek min. 26 lat, znajomość języka polskiego,
   wiedza/umiejętności w zakresie prowadzenia mediacji) + WPIS na listę
   stałych mediatorów prowadzoną przez prezesa sądu okręgowego (rozp. MS
   z 20.01.2016 o prowadzeniu listy stałych mediatorów, Dz.U. 2016 poz. 122
@@ -137,12 +138,19 @@ PODSTAWA PRAWNA (KPC art. 183² i n., Dz.U. 2026 poz. 468 t.j.):
   w pierwszej kolejności stałych mediatorów" (jeśli strony nie wybrały
   mediatora samodzielnie).
 
-⚡ NOWOŚĆ — Dz.U. 2025 poz. 1172 (ustawa z 5.08.2025, zmiana Prawa o
-ustroju sądów powszechnych, w życie 1.03.2026):
+⚡ NOWOŚĆ — Dz.U. 2025 poz. 1172 (ustawa z 5.08.2025 o zmianie KPC, KC oraz
+niektórych innych ustaw, w tym art. 6 — USP, w życie 1.03.2026):
   → nowy art. 157b § 4 USP: stały mediator MA OBOWIĄZEK posiadania konta
-    w portalu informacyjnym sądów (ten sam portal, który dla rzeczników
-    patentowych wprowadziła nowelizacja Dz.U. 2025 poz. 1679 — patrz
+    w portalu informacyjnym sądów (art. 53e USP; Dz.U. 2025 poz. 1679
+    dodała tylko numer PESEL do listy rzeczników patentowych — patrz
     DR-12/mod-ustawa-rzecznicy-patentowi-zawod)
+  → zatwierdzenie ugody z mediacji umownej: adwokat, radca prawny, rzecznik patentowy, Prokuratoria Generalna RP
+    i prokurator wnoszą wniosek i dalsze pisma za pośrednictwem portalu informacyjnego (art. 183¹³ § 1² KPC);
+    wnioski wniesione i nierozpoznane przed 1.03.2026 — przepisy dotychczasowe (art. 14 ust. 5 ustawy zmieniającej)
+  → sprawy z art. 458² § 1 pkt 5 KPC (roboty budowlane): sąd kieruje strony do mediacji przed posiedzeniem
+    przygotowawczym albo pierwszą rozprawą; nie dotyczy postępowania upominawczego, EPU i nakazowego, ale po
+    sprzeciwie (upominawcze) lub zarzutach — tak (art. 458³ᵃ KPC); tylko postępowania wszczęte po wejściu
+    ustawy w życie (art. 14 ust. 7)
   → ✅ VER: komunikat Sądu Okręgowego w Łodzi, 2026-06-15
 
 ⚡ KRAJOWY REJESTR MEDIATORÓW (KRM) — W BUDOWIE:
@@ -172,10 +180,10 @@ PRAKTYCZNA KONSEKWENCJA DLA INTAKE:
 KPC — Część V: Sąd polubowny (arbitraż), mediacja:
   Dz.U. 2026 poz. 468 t.j.
   ✅ VER: isap.sejm.gov.pl 2026-06-05
-  → Tytuł I (art. 1154–1217): Sąd polubowny (arbitraż krajowy)
-  → Tytuł II (art. 1218–1226): Uznanie i stwierdzenie wykonalności wyroków
-    sądów polubownych zagranicznych
-  → Mediacja: art. 1831–18315 KPC
+  → art. 1154–1211: zapis, postępowanie, wyrok, skarga o uchylenie wyroku
+  → Tytuł VIII (art. 1212–1217): uznanie i stwierdzenie wykonalności wyroków
+    sądów polubownych — krajowych i zagranicznych (zagraniczne: art. 1215)
+  → Mediacja (część pierwsza KPC, nie piąta): art. 183¹–183¹⁵
   → https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000468
 
 Konwencja nowojorska (1958 r.) o uznawaniu i wykonywaniu zagranicznych
@@ -210,7 +218,7 @@ Przed końcową odpowiedzią sprawdź:
   POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14): TERAZ **2 MIESIĄCE** (nie 3
   jak wcześniej) od doręczenia wyroku (art. 1208 §1 KPC, t.j.
   **Dz.U. 2026 poz. 468** — ⚠️ KOREKTA 2026-08-24 (F-125): moduł cytował
-  t.j. `Dz.U. 2024 poz. 1568` (bieżący t.j. KPC: **Dz.U. 2026 poz. 468** ✅ [VER] RZĄD 1 2026-09-10o, ⛔ KROK 2C: 2 nowelizacje po nim), który wg RZĘDU 1 ma status
+  t.j. `Dz.U. 2024 poz. 1568` (bieżący t.j. KPC: **Dz.U. 2026 poz. 468** ✅ [VER] RZĄD 1 2026-09-10o, ⛔ KROK 2C: nowelizacje po nim — wiersz KPC w nagłówku modułu KPC), który wg RZĘDU 1 ma status
   „wygaśnięcie aktu” z datą 2026-04-06 i został zastąpiony obwieszczeniem
   Marszałka Sejmu z 27.03.2026 (Dz.U. 2026 poz. 468, status „obowiązujący”,
   stan prawny na 24.03.2026). Numer 2026.468 nosiły już wtedy WSZYSTKIE
@@ -222,11 +230,7 @@ Przed końcową odpowiedzią sprawdź:
   jako ostatnią — brzmienie §1 pod tą wersją nadal mówi o terminie **dwóch
   miesięcy** od doręczenia wyroku (albo od doręczenia orzeczenia o wniosku
   o uzupełnienie/sprostowanie/wykładnię). Zbieżnie: lexlege.pl (RZĄD 2B).
-  ⚠️ **Poziom potwierdzenia: RZĄD 2B, nie RZĄD 1** — `web_fetch` ISAP
-  zablokowany (F-8), a tekst jednolity w ELI to PDF ~276 stron, nieczytany
-  w całości w tej sesji. Zgodnie z ZASADĄ 14 pkt 2 nie oznaczam tego jako
-  pełne ✅ [VER — RZĄD 1]. Przed powołaniem terminu w piśmie procesowym
-  potwierdź brzmienie w ISAP.
+  ✅ Art. 1208 § 1 potwierdzony w t.j. Dz.U. 2026 poz. 468 w ELI (RZĄD 1) 2026-12-23.
   ⚠️ Uwaga historyczna, istotna przy starszych sprawach: termin **3 miesięcy**
   obowiązywał w pierwotnym brzmieniu Części piątej KPC (dodanej ustawą
   z 28.07.2005, Dz.U. Nr 178 poz. 1478, obowiązującej od 17.10.2005) — stąd
@@ -242,11 +246,13 @@ Przed końcową odpowiedzią sprawdź:
   właściwemu przed upływem terminu — to ryzyko odrzucenia skargi. Ostrzeż klienta o tym PRZED wyborem sądu.
   ☑ Sentencja i uzasadnienie: zweryfikowano w pełnym tekście (API SN) 2026-12-23. ⚠️ STARSZE źródła (money.pl
   z 2013, e-prawnik.pl) wciąż pokazują nieaktualne "3 miesiące" —
-  termin został SKRÓCONY nowelizacją, sprawdź dokładną datę zmiany
-  przed cytowaniem. Dodatkowo: BEZWZGLĘDNY termin maksymalny 5 LAT od
-  doręczenia wyroku dla podstaw odkrytych później (przestępstwo,
-  podrobiony dokument, wcześniejszy prawomocny wyrok — art. 1208 §2)
-  — na uznanie?
+  termin skrócono od 1.01.2016 (Dz.U. 2015 poz. 1595, art. 1 pkt 18; postępowania wszczęte wcześniej —
+  przepisy dotychczasowe, art. 9). Wyjątek: dla podstaw z art. 1206 § 1 pkt 5–6
+  (przestępstwo, dokument podrobiony lub przerobiony, prawomocny wyrok w tej
+  samej sprawie) termin 2 miesięcy liczy się od dowiedzenia się o podstawie,
+  nie później niż 5 LAT od doręczenia wyroku stronie (art. 1208 § 2).
+  Uznanie i stwierdzenie wykonalności: na wniosek strony (art. 1213 § 1)
+  do sądu apelacyjnego (art. 1213¹ § 1).
 □ Czy uwzględniono skutki dla biegu przedawnienia?
 □ Czy sprawdzono skutki podatkowe, ubezpieczeniowe i kosztowe ugody?
 □ Jeśli sprawa dotyczy STATUSU mediatora — czy rozróżniono mediatora

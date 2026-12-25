@@ -1,14 +1,14 @@
-# mod-CV-aml-finansowe-nadzor.md — AML, rynek finansowy i nadzór
+# AML, rynek finansowy i nadzór
 
 **Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
-**Akt:** UNRF (ustawa o nadzorze nad rynkiem finansowym) — t.j. Dz.U. 2026 poz. 935 (zm. po t.j.: 2026/1206 od 2026-09-29 — art. 6b, 8, 9, 9a (dodany), 10, 12 ust. 2 pkt 1 lit. j, l, 14a (dodany), 15, 15a–15e (dodane), 17ca, 17g, 19c, 20; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 12 ust. 2 pkt 1 lit. d, m; 2026/1003 od 2026-10-28 — art. 17h (dodany); 2026/1098 [OD 2027-01-01: 2026/1098] — art. 1, 6, 6b).
+**Akt:** UNRF (ustawa o nadzorze nad rynkiem finansowym) — t.j. Dz.U. 2026 poz. 935 (zm. po t.j.: 2026/1206 od 2026-09-29 — art. 6b, 8, 9, 9a (dodany), 10, 12 ust. 2 pkt 1 lit. j, l, 14a (dodany), 15, 15a–15e (dodane), 17ca, 17g, 19c, 20; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 12 ust. 2 pkt 1 lit. d, m; 2026/1003 od 2026-10-28 — art. 17h (dodany); 2026/1098 [OD 2027-01-01: 2026/1098] — art. 1, 6, 6b; przyszłe ujęte w t.j.: 2026/644 [OD 2028-01-10: 2026/644] — art. 3aa pkt 1–4 (dodany), 3b; 2026/644 [OD 2030-01-10: 2026/644] — art. 3aa pkt 5–7 (dodane)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
-- ustawa AML
+- ustawa AML; od 10.07.2027 obowiązki instytucji obowiązanych wprost z rozporządzenia (UE) 2024/1624 (art. 90; podmioty z art. 3 pkt 3 lit. n i o — od 10.07.2029)
 - ustawa o nadzorze nad rynkiem finansowym
 - ustawy sektorowe rynku kapitałowego i bankowego
 - KPA/PPSA

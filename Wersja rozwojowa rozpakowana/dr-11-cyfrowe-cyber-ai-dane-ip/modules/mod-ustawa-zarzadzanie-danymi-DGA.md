@@ -28,13 +28,14 @@ Stosuje rozporządzenie (UE) 2022/868 (DGA). Nie myl z ustawą o otwartych danyc
 - Wniosek do podmiotu sektora publicznego za pośrednictwem ministra do spraw informatyzacji (art. 7).
 - Wezwanie do wyjaśnień (art. 8); wynik: informacja o braku danych, oferta albo odmowa (art. 9); treść oferty (art. 10).
 - Wnioskodawca w 14 dni przyjmuje ofertę albo wnosi sprzeciw; milczenie = wycofanie wniosku (art. 11); opłata (art. 12); udostępnienie (art. 13).
-- Po sprzeciwie — decyzja odmowna; odwołanie do ministra do spraw informatyzacji (art. 14).
+- Po sprzeciwie — decyzja odmowna; odwołanie od niej i od odmowy wydanej bez oferty (art. 9 pkt 3) do ministra do spraw informatyzacji (art. 14).
 - Prawo wyłączne (art. 15); opłaty — kryteria ministra (art. 5); odpowiednio KPA (art. 2, 16).
 
 ## 3. Pośrednictwo danych i altruizm danych
 
 - Prezes UODO: oświadczenie o zgłoszeniu (art. 20), środki nadzorcze (art. 21, 26), informacje dla skarżącego (art. 22, 27), postępowanie w sprawie naruszeń (art. 28), odmowa rejestracji organizacji altruizmu (art. 25).
-- Kary: dostawca usług pośrednictwa (art. 29), uznana organizacja altruizmu do 20 000 zł (art. 30), ponowny użytkownik, pośrednik lub organizacja za naruszenie art. 5 ust. 14 albo art. 31 rozporządzenia — do 2 000 000 zł (art. 31); dyrektywy wymiaru (art. 32); skarga do WSA wstrzymuje wykonanie (art. 34); zapłata w 14 dni (art. 36).
+- Postępowanie przed Prezesem UODO jest jednoinstancyjne: od decyzji i postanowień — skarga do sądu administracyjnego, bez odwołania i zażalenia (art. 2 ust. 2–4).
+- Kary: dostawca usług pośrednictwa — do 200 000 zł za naruszenie obowiązku zgłoszenia, do 2 000 000 zł za naruszenie warunków świadczenia usług (art. 29), uznana organizacja altruizmu do 20 000 zł (art. 30), ponowny użytkownik, pośrednik lub organizacja za naruszenie art. 5 ust. 14 albo art. 31 rozporządzenia — do 2 000 000 zł (art. 31); dyrektywy wymiaru (art. 32); skarga do WSA wstrzymuje wykonanie (art. 34); zapłata w 14 dni (art. 36).
 
 ## 4. Zmiany
 

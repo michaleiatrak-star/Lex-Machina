@@ -34,7 +34,8 @@ przepisem/aktem z tego modułu.
 **Dlaczego to rozróżnienie ma znaczenie praktyczne:** specustawa NIE MUSI być
 przepisem epizodycznym (wiele specustaw, mimo zamysłu tymczasowości, jest
 regularnie przedłużanych bezterminowo — np. specustawa drogowa z 2003 r.
-przetrwała ponad 20 lat kolejnych przedłużeń terminu) — a przepis epizodyczny
+przetrwała ponad 20 lat kolejnych przedłużeń terminu, a od 16.10.2023 nie ma
+już daty końcowej: uchylono art. 45 ust. 2) — a przepis epizodyczny
 nie musi dotyczyć inwestycji (może dotyczyć dowolnej dziedziny). Specustawa
 korzysta z zasady lex specialis, żeby wyłączyć stosowanie prawa ogólnego —
 ale mechanizm wyłączenia (czy ma określony koniec, czy nie) to osobna kwestia
@@ -48,7 +49,7 @@ Ta sama rozporządzenie co w `mod-ZTP-przepisy-przejsciowe-doktryna.md` —
 Rozporządzenie Prezesa Rady Ministrów z 20.06.2002 ws. Zasad Techniki
 Prawodawczej, **t.j. Dz.U. 2026 poz. 300** (obwieszczenie konsolidujące
 nowelizację z 26.01.2026 — poprzedni t.j. 2016.283 ze zm. 2026.100
-NIEAKTUALNY jako podstawa cytowania od lutego 2026) — ale inny dział: **Rozdział 4a
+NIEAKTUALNY jako podstawa cytowania od marca 2026) — ale inny dział: **Rozdział 4a
 "Przepisy epizodyczne", § 29a-29c** (dodany nowelizacją z 5.11.2015, Dz.U. 2015
 poz. 1812, w życie 1.03.2016).
 ✅ VER 2026-08-14 (F-77): portaloswiatowy.pl, rcl.gov.pl
@@ -62,7 +63,8 @@ Wymogi § 29a-29c:
    (c) wskazanie liczby dni/tygodni/miesięcy/lat od wejścia w życie ustawy.
 3. Początku/końca obowiązywania **nie uzależnia się od zdarzenia przyszłego**,
    chyba że jest to konieczne ze względu na zakres regulacji — wtedy termin
-   wystąpienia zdarzenia musi być możliwy do jednoznacznego stwierdzenia.
+   wystąpienia zdarzenia musi być możliwy do jednoznacznego stwierdzenia
+   i zostać urzędowo podany do wiadomości publicznej (§ 29b ust. 2).
 
 ⚠️ **Krytyka doktrynalna odnotowana w systemie (nie do pominięcia w analizie):**
 kategoria przepisów epizodycznych budzi od wejścia w życie (2016) spory w
@@ -86,8 +88,8 @@ przedłużającej okres obowiązywania).
 |---|---|---|
 | specustawa drogowa | z 10.04.2003 o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych | Decyzja ZRID zastępująca kilka odrębnych decyzji administracyjnych; wywłaszczenia pod drogi |
 | specustawa mieszkaniowa | z 5.07.2018 o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących | Uproszczona procedura lokalizacyjna dla inwestycji mieszkaniowych, z pominięciem MPZP. **Wygasła 1.09.2026** (art. 59 tej ustawy w brzmieniu DU/2026/781; ELI DU/2018/1496: wygaśnięcie aktu); uchwały i sprawy w toku — przepisy przejściowe ustawy 2023/1688 (art. 70, 75–76) i 2026/781 (art. 13) (KOREKTA 2026-12-16: brak wskazania wygaśnięcia) |
-| specustawa koronawirusowa | z 2.03.2020 o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19... | Szeroki pakiet odstępstw międzybranżowych (terminy, zamówienia, praca zdalna) |
-| specustawa o pomocy obywatelom Ukrainy | z 12.03.2022 o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa | Legalizacja pobytu, dostęp do świadczeń, rynku pracy — odstępstwo od ogólnego reżimu cudzoziemskiego |
+| specustawa koronawirusowa | z 2.03.2020 o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19... | Szeroki pakiet odstępstw międzybranżowych (terminy, zamówienia, praca zdalna). **W tej części w większości wygasła**: art. 3 (praca zdalna), 15zzr i 15zzs (terminy) uchylone, art. 6 ust. 1–2 (zamówienia) utraciły moc; stan epidemii odwołany 16.05.2022. Przed użyciem sprawdź każdy artykuł w t.j. (Dz.U. 2025 poz. 764 ze zm.) |
+| specustawa o pomocy obywatelom Ukrainy | z 12.03.2022 o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa | Do 4.03.2026: legalizacja pobytu, świadczenia, rynek pracy — odstępstwo od ogólnego reżimu cudzoziemskiego. **Od 5.03.2026 w tej części wygaszona** (DU/2026/203, art. 17 i 54; m.in. uchylone art. 1–4a i 6–12b): legalność pobytu beneficjentów ochrony czasowej — art. 106 ustawy z 13.06.2003 o udzielaniu cudzoziemcom ochrony; świadczenia i praca — ustawy przedmiotowe. W ustawie (t.j. DU/2026/1293) pozostały m.in. karta pobytu dla osób ze statusem UKR (art. 42c–42x) i Fundusz Pomocy |
 | specustawa EURO 2012 | z 7.09.2007 o przygotowaniu finałowego turnieju UEFA EURO 2012 | Wzorzec dla późniejszych specustaw "wydarzeniowych" (ŚDM Kraków i in.) |
 | specustawa stoczniowa | z 19.12.2008 o postępowaniu kompensacyjnym w podmiotach o szczególnym znaczeniu dla przemysłu stoczniowego | Sektorowa, restrukturyzacyjna |
 | specustawa ws. gminy Ostrowice | z 5.07.2018 o szczególnych rozwiązaniach dot. gminy Ostrowice | Przykład specustawy o zakresie JEDNOSTKOWYM (jedna gmina) |
@@ -181,13 +183,13 @@ dla wszystkich specustaw — byłoby to nieaktualne przy każdej nowelizacji).
 **Krawędź (relacja derogacji/wyłączenia):**
 ```json
 {
-  "od": "akt_specustawa_drogowa",
+  "od": "akt_specustawa_x",
   "do": "akt_kpa",
   "przepis_wylaczajacy": "art. X specustawy",
   "przepis_wylaczony": "art. 31 § 3 KPA",
   "zakres_derogacji": {
     "podmiotowy": "np. tylko organizacje społeczne jako uczestnik na prawach strony",
-    "przedmiotowy": "np. tylko postępowania o wydanie decyzji ZRID",
+    "przedmiotowy": "np. tylko postępowania o wydanie decyzji lokalizacyjnej",
     "czasowy": "np. tylko na czas obowiązywania specustawy — sprawdź czy epizodyczna czy bezterminowo przedłużana",
     "terytorialny": "zwykle brak ograniczenia terytorialnego w specustawach inwestycyjnych krajowych"
   },
@@ -221,10 +223,10 @@ KROK G5 — Zapisz graf jako tabelę w analizie sprawy (nie jako oddzielny
 
 | Akt ogólny wyłączany | Zakres wyłączenia | Klauzula |
 |---|---|---|
-| KPA art. 31 § 3 | Udział organizacji społecznych jako uczestnik na prawach strony | Wprost, w niektórych wersjach specustaw inwestycyjnych — ⛔ zweryfikuj aktualne brzmienie, budzi kontrowersje doktrynalne (patrz pkt 2) |
-| Ustawa o gospodarce nieruchomościami | Standardowa procedura wywłaszczenia zastąpiona przez ZRID | Wprost |
-| Prawo budowlane | Odrębne decyzje (lokalizacyjna, podziałowa) zastąpione jedną decyzją ZRID | Wprost |
-| Ustawa o planowaniu i zagospodarowaniu przestrzennym | Zgodność z MPZP nie jest badana tak jak w procedurze zwykłej | Częściowo, zależnie od wersji |
+| KPA (art. 156–158) | Brak stwierdzenia nieważności ostatecznej decyzji ZRID, gdy wniosek złożono po 60 dniach od ostateczności, a budowę rozpoczęto (wyjątki: art. 31 ust. 2a). Art. 31 § 3 KPA nie jest tu wyłączony — KPA stosuje się z zastrzeżeniem przepisów ustawy (art. 11c) | Wprost (art. 31 ust. 1) |
+| Ustawa o gospodarce nieruchomościami | Standardowa procedura wywłaszczenia zastąpiona przez ZRID; w sprawach nieuregulowanych w rozdziale o nabywaniu nieruchomości ustawę stosuje się (art. 23), odszkodowanie — odpowiednio (art. 12 ust. 5) | Wprost |
+| Prawo budowlane | Nie jest wyłączone: w sprawach nieuregulowanych stosuje się je odpowiednio, z wyjątkiem art. 28 ust. 2. ZRID zatwierdza podział nieruchomości oraz projekt zagospodarowania i projekt architektoniczno-budowlany (art. 11f ust. 1 pkt 5 i 7) | Wprost (art. 11i ust. 1) |
+| Ustawa o planowaniu i zagospodarowaniu przestrzennym | Przepisów o planowaniu nie stosuje się w ogóle do spraw zezwolenia na realizację inwestycji drogowej (zgodności z MPZP nie bada się) | Wprost (art. 11i ust. 2) |
 
 ⛔ Tabela ilustracyjna — każdy wiersz wymaga potwierdzenia aktualnego brzmienia
 konkretnej specustawy przed użyciem w piśmie (art. mogły się zmienić przy
@@ -236,11 +238,11 @@ Zweryfikowane online 2026-07-17 (punkt startowy, nie zamknięty katalog):
 
 | Orzeczenie | Kierunek | Teza |
 |---|---|---|
-| TK, wyrok z 16.10.2012, sygn. K 4/10, OTK-A 2012/9/106 (potwierdzone: prawo.pl, OpenLEX, trybunal.gov.pl) | POTWIERDZAJĄCA | Art. 31 ust. 1-2 specustawy drogowej zgodny z art. 64 ust. 1 w zw. z art. 45 ust. 1 i art. 31 ust. 3 Konstytucji — uproszczona procedura ZRID i wywłaszczenie mieszczą się w granicach dopuszczalnej ingerencji w prawo własności |
+| TK, wyrok z 16.10.2012, sygn. K 4/10, OTK-A 2012/9/106 (potwierdzone: prawo.pl, OpenLEX, trybunal.gov.pl) | POTWIERDZAJĄCA | Art. 31 ust. 1-2 specustawy drogowej zgodny z art. 64 ust. 1 w zw. z art. 45 ust. 1 i art. 31 ust. 3 Konstytucji — wyrok dotyczy tylko ograniczenia w czasie wzruszania decyzji ZRID (stwierdzenie nieważności, uwzględnienie skargi przez sąd: wtedy 14 dni, dziś 60 dni i wyjątki z ust. 2a), nie całej procedury ZRID ani samego wywłaszczenia |
 | TK, wyrok z 30.06.2021, sygn. SK 37/19 (trybunal.gov.pl, komunikat oficjalny + BRPO) | KRYTYCZNA wobec konkretnego rozwiązania | Art. 23 specustawy drogowej, w zakresie w jakim NIE przewiduje zwrotu nieruchomości wywłaszczonej, gdy inwestycja drogowa ostatecznie nie powstała, jest niezgodny z Konstytucją — jeśli wywłaszczenie nie osiągnęło celu publicznego, jego skutki powinny być usunięte |
 
-**Wniosek praktyczny z bilansu:** TK generalnie akceptuje UPROSZCZENIE procedury
-przez specustawę (K 4/10) jako mieszczące się w granicach proporcjonalności —
+**Wniosek praktyczny z bilansu:** TK zaakceptował ograniczenie w czasie wzruszania
+decyzji ZRID przez specustawę (K 4/10) jako mieszczące się w granicach proporcjonalności —
 ale nie akceptuje MILCZENIA specustawy tam, gdzie brak regulacji pozbawia
 jednostkę gwarancji dostępnej na zasadach ogólnych (SK 37/19). To rozróżnienie
 (uproszczenie proceduralne vs. luka w ochronie) jest kluczowe przy ocenie

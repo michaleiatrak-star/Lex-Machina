@@ -1,10 +1,10 @@
 # mod-OP-ordynacja-podatkowa
 
-**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66).
+**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66; 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
-**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 14, 22p, 23q, 23zf; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
 **Akt:** PCC (ustawa o podatku od czynności cywilnoprawnych) — t.j. Dz.U. 2026 poz. 191 (zm. po t.j.: 2026/1354 od 2026-11-03 — art. 9).
 **Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
 **Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
@@ -71,10 +71,11 @@ Postępowanie podatkowe (Op), terminy zawite i przedawnienie, korekta deklaracji
 ```
 Odwołanie od decyzji US/UCS:       14 dni od doręczenia (art. 223 § 2 Op; § 1 — tylko tryb: za pośrednictwem organu, który wydał decyzję)
 Skarga do WSA:                     30 dni od doręczenia decyzji org. odwoł. (art. 53 §1 PPSA)
-Skarga kasacyjna NSA:              30 dni od doręczenia wyroku WSA
+Skarga kasacyjna NSA:              30 dni od doręczenia odpisu wyroku WSA z uzasadnieniem (art. 177 § 1 PPSA);
+                                   po oddaleniu skargi uzasadnienie tylko na wniosek złożony w 7 dni (art. 141 § 2)
 Korekta deklaracji:                zawieszona po wszczęciu postępowania/kontroli (art. 81b Op)
 Wniosek o interpretację indyw.:    3 miesiące na wydanie (art. 14d Op)
-Czynny żal (KKS):                  PRZED wszczęciem postępowania przez organ
+Czynny żal (KKS):                  ZANIM organ udokumentuje wiadomość o czynie lub rozpocznie czynność zmierzającą do jego ujawnienia (art. 16 § 5 KKS)
 Przedawnienie zobowiązania:        5 lat od końca roku cal. (art. 70 §1 Op)
 ⚠️ Weryfikuj aktualne brzmienie każdego przepisu w ELI (RZĄD 1).
 ```
@@ -91,6 +92,9 @@ A. POSTĘPOWANIE PODATKOWE (Op):
      ↓ [30 dni] skarga kasacyjna NSA
 
 B. KONTROLA CELNO-SKARBOWA (KAS):
+   Upoważnienie do kontroli
+     ↓ [14 dni od doręczenia] deklaracja / korekta (art. 62 ust. 4 UKAS); po tym
+       terminie, a przed zakończeniem kontroli — bezskuteczna
    Wynik kontroli celno-skarbowej
      ↓ [14 dni] korekta deklaracji LUB brak korekty
    Decyzja Naczelnika UCS
@@ -98,7 +102,8 @@ B. KONTROLA CELNO-SKARBOWA (KAS):
    DIAS → WSA → NSA
 
 C. SAMODZIELNA KOREKTA DEKLARACJI (art. 81 Op):
-   → Możliwa PRZED wszczęciem kontroli/postępowania
+   → Możliwa PRZED wszczęciem kontroli/postępowania, a także po zakończeniu kontroli podatkowej
+     i po postępowaniu w zakresie nieobjętym decyzją (art. 81b § 1 pkt 2)
    → Zawieszona w trakcie postępowania (art. 81b Op)
    → Odsetki obniżone do 50%: korekta w ciągu 6 m-cy od upływu terminu złożenia deklaracji + zapłata w 7 dni (art. 56a § 1; KOREKTA 2026-12-16: było „od zakończenia roku”; t.j. Dz.U. 2026 poz. 622)
 ```
@@ -131,7 +136,13 @@ PRZERWANIE (termin biegnie od nowa) — art. 70 § 3 i 4:
   → Ogłoszenie upadłości (§ 3) — bieg na nowo po uprawomocnieniu się postanowienia
     o zakończeniu lub umorzeniu postępowania upadłościowego
   → Zastosowanie środka egzekucyjnego o którym podatnik był zawiadomiony
-  ⚠️ WYROK TK SK 40/12 (2013): zawiadomienie podatnika = warunek skuteczności przerwania
+  ⚠️ Zawiadomienie podatnika o środku egzekucyjnym jest warunkiem wprost z art. 70 § 4.
+     Zawieszenie z § 6 pkt 1: zawiadomienie najpóźniej z upływem terminu przedawnienia
+     (art. 70c; wyrok TK z 17.07.2012, P 30/11)
+  NIE PRZEDAWNIAJĄ SIĘ zobowiązania zabezpieczone hipoteką lub zastawem skarbowym —
+     egzekucja tylko z przedmiotu zabezpieczenia (art. 70 § 8). Wyrok TK z 8.10.2013,
+     SK 40/12, dotyczy właśnie hipoteki: niezgodny z Konstytucją dawny art. 70 § 6
+     (brzmienie 1998–2002); obecny § 8 nie był przedmiotem orzeczenia
   → Weryfikuj aktualną linię NSA: orzeczenia-sadowe-v2 / orzeczenia.nsa.gov.pl
 ```
 
@@ -151,7 +162,16 @@ Ordynacji podatkowej
     rozwiązania (W ZAKRESIE zobowiązań SPÓŁKI) — PŁATNIK/inkasent —
     TYLKO GDY wpłacony PODATEK NIE ZOSTAŁ pobrany OD podatnika
   → §2a: RÓWNIEŻ spółki, KTÓRE tworzyły podatkową GRUPĘ kapitałową
-    (PGK)
+    (PGK), i przedstawiciel byłej grupy VAT
+  → OD 1.10.2026 (Dz.U. 2026 poz. 846) wniosku NIE składa się, gdy
+    nadpłata wynika z korekty deklaracji złożonej po terminie do jej
+    złożenia: wystarcza SAMA KOREKTA (art. 75 § 2, art. 165 § 8a);
+    nadpłata ponad 10 000 zł — z pisemnym uzasadnieniem przyczyn
+    (art. 81 § 2b). Korekty sprzed 1.10.2026 — przepisy dotychczasowe
+    (art. 22 ustawy zmieniającej)
+  → Granice: nie w toku postępowania/kontroli w tym samym zakresie
+    (art. 79 § 1); prawo do wniosku wygasa z przedawnieniem
+    zobowiązania (art. 79 § 2)
 
 ⭐⭐ ZALICZENIE vs ZWROT (art. 76 §1): nadpłata WRAZ Z jej
   OPROCENTOWANIEM PODLEGA W PIERWSZEJ kolejności ZALICZENIU NA
@@ -168,8 +188,10 @@ Ordynacji podatkowej
      związku Z uchyleniem/stwierdzeniem NIEWAŻNOŚCI decyzji
   2) **30 DNI** od WYDANIA decyzji STWIERDZAJĄCEJ nadpłatę LUB
      określającej JEJ wysokość
-  3) **30 DNI** od decyzji O zmianie/uchyleniu/nieważności — GDY NIE
-     wystąpi obowiązek WYDANIA nowej decyzji
+  3) **30 DNI** od decyzji O zmianie/uchyleniu/nieważności (od 1.10.2026
+     także od doręczenia organowi odpisu prawomocnego orzeczenia sądu
+     uchylającego decyzję) — GDY NIE wystąpi obowiązek WYDANIA nowej
+     decyzji
   4) **30 DNI** od ZŁOŻENIA wniosku (art. 74 — nadpłata POWSTAŁA W
      WYNIKU orzeczeń TK LUB TSUE)
   4a) **30 DNI** od WEJŚCIA w życie orzeczenia TK LUB publikacji
@@ -180,8 +202,10 @@ Ordynacji podatkowej
      ZŁOŻONO ZA POŚREDNICTWEM środków KOMUNIKACJI elektronicznej
      (e-deklaracja) — ISTOTNA ZACHĘTA do elektronicznego składania
      PIT, znacząco KRÓTSZY termin
-  6) **2 MIESIĄCE** od złożenia wniosku O stwierdzenie NADPŁATY WRAZ
-     ZE skorygowanym zeznaniem/deklaracją
+  6) **2 MIESIĄCE** od złożenia SKORYGOWANEJ DEKLARACJI (art. 165 § 8a;
+     brzmienie od 1.10.2026; wcześniej: od wniosku z korektą), lecz nie
+     wcześniej niż 3 miesiące od złożenia zeznania/deklaracji (45 dni
+     przy PIT elektronicznym)
 
 ⭐ ZWROT NADWYŻKI WPŁACONYCH ZALICZEK (art. 77a) — ODRĘBNY
   mechanizm OD "zwykłej" nadpłaty: WYMAGA wykazania "WAŻNEGO
@@ -207,9 +231,12 @@ ksiegowosc.infor.pl, podatki.biz, praca naukowa repozytorium.uwb.edu.pl
 z orzecznictwem WSA).
 
 ```
-Art. 272 — ⭐⭐⭐ ZAMKNIĘTY, WĄSKI CEL czynności sprawdzających (organy
-  I instancji, z zastrzeżeniem art. 272a dla wymiany VAT-UE) — TRZY
-  cele, NIE WIĘCEJ:
+Art. 272 — ⭐⭐⭐ ZAMKNIĘTY KATALOG CELÓW czynności sprawdzających (organy
+  I instancji, z zastrzeżeniem art. 272a dla wymiany VAT-UE) — OSIEM
+  punktów; ogólne są pkt 1–3, pkt 4–8 dotyczą: wydatków i przychodów
+  w sprawie ŹRÓDEŁ NIEUJAWNIONYCH (pkt 4), danych z rejestracji
+  podatkowej (pkt 5) i akcyzowej (pkt 6), estońskiego CIT (pkt 7),
+  podatku od wydobycia niektórych kopalin (pkt 8):
   (1) sprawdzenie TERMINOWOŚCI: składania deklaracji, wpłacania
       podatków (w tym pobieranych przez płatników/inkasentów)
   (2) sprawdzenie FORMALNEJ POPRAWNOŚCI dokumentów wymienionych w pkt 1
@@ -235,12 +262,14 @@ Art. 272 — ⭐⭐⭐ ZAMKNIĘTY, WĄSKI CEL czynności sprawdzających (organy
 Art. 274 — TRYB PRZY BŁĘDACH W DEKLARACJI: jeśli czynności sprawdzające
   wykażą, że deklaracja zawiera BŁĘDY RACHUNKOWE, INNE OCZYWISTE OMYŁKI,
   lub wypełniono ją NIEZGODNIE z ustalonymi wymaganiami:
-  (a) kwota korekty ≤ 5000 zł → organ SAMODZIELNIE koryguje deklarację,
-      doręcza podatnikowi UWIERZYTELNIONĄ KOPIĘ skorygowanej deklaracji
-      → podatnik ma 14 DNI na wniesienie SPRZECIWU wobec korekty
+  (a) zmiana ≤ 10 000 zł (od 1.10.2026, Dz.U. 2026 poz. 846; wcześniej
+      5000 zł) → organ MOŻE sam skorygować deklarację i doręcza
+      podatnikowi INFORMACJĘ o przyczynie i skutkach korekty (już nie
+      uwierzytelnioną kopię) → podatnik ma 14 DNI od jej doręczenia na
+      SPRZECIW, który anuluje korektę
       (⭐ analogia do mechanizmu znanego z nakazu zapłaty — brak
       sprzeciwu = korekta staje się skuteczna)
-  (b) kwota korekty > 5000 zł (lub inne przypadki) → organ WZZYWA
+  (b) zmiana > 10 000 zł (lub inne przypadki) → organ WZYWA
       podatnika do dokonania korekty i złożenia wyjaśnień
 
 Art. 274a — BRAK DEKLARACJI / WĄTPLIWOŚCI: §1 — organ MOŻE zażądać
@@ -256,10 +285,10 @@ Art. 274b — PRZEDŁUŻENIE terminu ZWROTU podatku: jeśli przeprowadzenie
 
 Art. 274c — ⭐ ŻĄDANIE OD KONTRAHENTÓW: organ, w związku z prowadzonym
   postępowaniem podatkowym LUB kontrolą podatkową (⚠️ NIE samymi
-  czynnościami sprawdzającymi — dokładny zakres podmiotowy tego
-  uprawnienia NIE odczytany w pełni w tej sesji), może zażądać od
-  KONTRAHENTÓW podatnika prowadzących działalność gospodarczą
-  przedstawienia dokumentów w określonym zakresie.
+  czynnościami sprawdzającymi), może zażądać od KONTRAHENTÓW podatnika
+  prowadzących działalność gospodarczą przedstawienia dokumentów lub
+  wyciągu z ksiąg — także od dalszych podmiotów w łańcuchu dostaw tego
+  samego towaru/usługi, ale tylko co do tej dostawy (§ 1c).
 
 Art. 277 — ODESŁANIE: art. 274-276 stosuje się ODPOWIEDNIO przy
   złożeniu deklaracji LUB WNIOSKU o zwrot podatku.
@@ -282,8 +311,8 @@ Art. 280 — ODESŁANIE OGÓLNE do przepisów nieuregulowanych w tym
 mniej inwazyjne narzędzie niż kontrola podatkowa (sekcja niżej) — ALE
 istnieje udokumentowane ryzyko ich nadużywania jako "kontroli w
 przebraniu". Przy piśmie kwestionującym działania organu warto zbadać,
-czy czynności faktycznie mieściły się w wąskim, trzypunktowym katalogu
-z art. 272, czy przekroczyły go w stronę samodzielnego ustalania stanu
+czy czynności faktycznie mieściły się w zamkniętym katalogu
+z art. 272 pkt 1–8, czy przekroczyły go w stronę samodzielnego ustalania stanu
 faktycznego wykraczającego poza weryfikację już złożonych dokumentów.
 
 ---
@@ -322,37 +351,44 @@ Art. 282 — kontrolę podejmuje się Z URZĘDU (nie na wniosek podatnika).
        PRZECIWDZIAŁANIU PRANIU PIENIĘDZY i finansowaniu terroryzmu
     f) wszczynana w trybie art. 284a (na podstawie samej legitymacji
        służbowej — patrz niżej)
-    g) ma charakter DORAŹNY (⚠️ pełna definicja "charakteru doraźnego"
-       nie odczytana w tej sesji)
+    g) ma charakter DORAŹNY dotyczący ewidencjonowania obrotu na kasie
+       rejestrującej, użytkowania kasy lub spisu z natury
+    h) dotyczy podatku od wydobycia niektórych kopalin
+    i) ma charakter DORAŹNY dotyczący warunków zawieszenia działalności
+    j) dotyczy zasadności zwrotu podatku u źródła (rozdz. 7b PIT, 6a CIT)
+    ORAZ (§ 1 pkt 2) gdy organ ma informację, że kontrolowany: został
+    prawomocnie skazany za przestępstwo skarbowe, gospodarcze,
+    rachunkowe lub wykroczenie utrudniania kontroli; jest zobowiązanym
+    w egzekucji administracyjnej; nie ma adresu albo doręczenia są
+    bezskuteczne lub utrudnione. Po wszczęciu organ podaje przyczynę
+    braku zawiadomienia (§ 3)
   ⭐⭐ **Wniosek praktyczny:** to KATALOG ZAMKNIĘTY wyjątków — jeśli organ
   wszczął kontrolę BEZ zawiadomienia, a sytuacja NIE mieści się w żadnym
-  z powyższych 7 punktów, to PROCEDURALNE naruszenie z realną wagą
-  dowodową/dyskwalifikującą materiał zebrany w takiej kontroli.
+  z powyższych punktów (pkt 1 lit. a–j, pkt 2), to PROCEDURALNE
+  naruszenie. Dowody odpadają u przedsiębiorcy, jeżeli naruszenie miało
+  istotny wpływ na wyniki kontroli (art. 46 ust. 3 Prawa
+  przedsiębiorców w zw. z art. 291c Op).
 
-Art. 281a — REPREZENTANT (osoba wyznaczona przez kontrolowanego,
-  np. na czas nieobecności): §2 — jeśli upoważnienie NIE STANOWI
-  inaczej, reprezentant jest uprawniony do CAŁEGO zakresu czynności:
-  odbioru zawiadomienia o zamiarze wszczęcia, wyrażenia zgody z art.
-  282b §3, odbioru upoważnienia do kontroli, ZAKOŃCZENIA kontroli,
-  złożenia wyjaśnień/zastrzeżeń do protokołu, wszystkich czynności
-  kontrolnych — DOMYŚLNIE SZEROKI zakres, chyba że upoważnienie go
-  zawęzi. §3 — przepisy o kontrolowanym stosuje się TAKŻE do osoby
-  wyznaczonej, z wyłączeniem art. 282c §1 pkt 2 i art. 285a §3.
+Art. 281a — UCHYLONY. Kontrolowany ma obowiązek ustanowić PEŁNOMOCNIKA
+  na wypadek nieobecności w czasie kontroli, jeżeli nie ma pełnomocnika
+  ogólnego lub szczególnego (art. 284 § 1). „Reprezentant kontrolowanego”
+  to dziś członek zarządu, wspólnik lub inna osoba upoważniona do
+  reprezentowania osoby prawnej / jednostki (art. 284 § 2).
 
 Art. 283 §5 / Art. 284b — ZAKRES kontroli WYZNACZONY upoważnieniem:
   czynności kontrolne prowadzi się WYŁĄCZNIE w zakresie i CZASIE
   określonym w upoważnieniu do przeprowadzenia kontroli.
 
 Art. 284 — ⭐⭐⭐ WSZCZĘCIE KONTROLI:
-  §1: NASTĘPUJE przez DORĘCZENIE kontrolowanemu (lub osobie z art.
-     281a) UPOWAŻNIENIA do przeprowadzenia kontroli ORAZ OKAZANIE
-     LEGITYMACJI SŁUŻBOWEJ (⭐ DWA łączne warunki formalne — brak
-     JEDNEGO z nich to wada wszczęcia). Kontrolowany ma obowiązek
-     wskazać osobę reprezentującą go w czasie nieobecności, jeśli nie
-     zrobił tego wcześniej w trybie art. 281a.
-  §3-4: przy NIEMOŻNOŚCI doręczenia upoważnienia/okazania legitymacji —
-     wszczęcie następuje przez UPŁYW TERMINU wskazanego w WEZWANIU do
-     stawienia się kontrolowanego (lub reprezentanta/pełnomocnika) w
+  §1: NASTĘPUJE przez DORĘCZENIE kontrolowanemu (§ 2: członkowi zarządu,
+     wspólnikowi lub innemu reprezentantowi) UPOWAŻNIENIA do
+     przeprowadzenia kontroli ORAZ OKAZANIE LEGITYMACJI SŁUŻBOWEJ
+     (⭐ DWA łączne warunki formalne — brak JEDNEGO z nich to wada
+     wszczęcia; wyjątek: art. 284a).
+  §3-4: gdy wszczęcie jest niemożliwe z powodu NIEOBECNOŚCI — wezwanie do
+     stawienia się następnego dnia po upływie 7 dni od doręczenia
+     wezwania; niestawiennictwo = kontrola wszczęta z upływem tego
+     terminu. Dotyczy kontrolowanego (lub reprezentanta/pełnomocnika) w
      siedzibie organu.
 
 Art. 284a §1 — ⭐⭐ TRYB NADZWYCZAJNY (na SAMĄ legitymację służbową,
@@ -360,24 +396,32 @@ Art. 284a §1 — ⭐⭐ TRYB NADZWYCZAJNY (na SAMĄ legitymację służbową,
   kontrolne są NIEZBĘDNE do PRZECIWDZIAŁANIA popełnieniu przestępstwa
   skarbowego/wykroczenia skarbowego LUB ZABEZPIECZENIA DOWODÓW jego
   popełnienia — ⭐ to jeden z powodów WYŁĄCZENIA obowiązku zawiadomienia
-  (art. 282c §1 pkt f wyżej).
+  (art. 282c § 1 pkt 1 lit. f wyżej). Upoważnienie trzeba doręczyć
+  najpóźniej w 3 DNI ROBOCZE od wszczęcia (§ 2); dokumenty z czynności
+  dokonanych z naruszeniem tego obowiązku nie są dowodem (§ 3).
 
 Art. 285 — OBECNOŚĆ przy czynnościach: czynności kontrolne dokonuje się
   W OBECNOŚCI kontrolowanego/reprezentanta/pełnomocnika, CHYBA że
-  kontrolowany ZREZYGNUJE z prawa uczestniczenia — rezygnacja MUSI być
-  wyraźna, nie domniemana.
+  kontrolowany ZREZYGNUJE z prawa uczestniczenia — oświadczenie na PIŚMIE
+  (§ 2). Sama nieobecność bez rezygnacji nie wstrzymuje czynności: mogą
+  się odbyć przy osobach z art. 284a § 1a (§ 3).
 
-Art. 285a, 285b — MIEJSCE czynności kontrolnych: CO DO ZASADY w
-  SIEDZIBIE kontrolowanego; za ZGODĄ lub NA WNIOSEK kontrolowanego
-  także w INNYM miejscu przechowywania dokumentacji lub związanym z
-  prowadzoną działalnością W GODZINACH jej prowadzenia; za ZGODĄ
-  kontrolowanego — w SIEDZIBIE organu podatkowego.
+Art. 285a, 285b — MIEJSCE czynności kontrolnych: SIEDZIBA
+  kontrolowanego, inne miejsce przechowywania dokumentacji oraz miejsca
+  związane z działalnością, W GODZINACH jej prowadzenia (Op nie wymaga
+  tu zgody); w SIEDZIBIE organu podatkowego — tylko za ZGODĄ
+  kontrolowanego. U PRZEDSIĘBIORCY dodatkowo: kontrola w innym miejscu
+  przechowywania dokumentacji za zgodą lub na wniosek (art. 51 ust. 2
+  Prawa przedsiębiorców).
 
-⚠️ **Pozostaje do dociągnięcia:** pełna treść art. 282b (procedura
-zawiadomienia, terminy), art. 286-292 (szczegółowe uprawnienia
-kontrolujących, protokół kontroli, zastrzeżenia do protokołu, zakończenie
-kontroli) — NIE odczytane w pełni w tej sesji, punkt startowy przy
-konkretnej sprawie.
+Terminy: wszczęcie nie wcześniej niż po 7 dniach i przed upływem 30 dni
+  od doręczenia zawiadomienia; wcześniej tylko za zgodą lub na wniosek,
+  po 30 dniach — nowe zawiadomienie (art. 282b § 2–3). ZASTRZEŻENIA lub
+  wyjaśnienia do protokołu z wnioskami dowodowymi: 14 DNI od doręczenia
+  protokołu; brak = przyjmuje się, że ustaleń nie kwestionowano (art. 291
+  § 1, 3). Kontrolę kończy doręczenie protokołu (§ 4). Czynności po
+  terminie z upoważnienia nie są dowodem, chyba że wskazano nowy termin
+  (art. 284b § 3). Szczegóły: `mod-OP-kontrola-podatkowa-dzial-VI.md`.
 ```
 
 ⭐⭐⭐ **Wniosek praktyczny — czynności sprawdzające vs kontrola
@@ -390,7 +434,7 @@ poprawność formalna + zgodność  | z obowiązków MATERIALNYCH prawa
 z dokumentami (art. 272)        | podatkowego (art. 281 §2)
 Mniej sformalizowana, mniej     | Formalna procedura: upoważnienie
 uprawnień proceduralnych        | + legitymacja, zasadniczo z
-podatnika                       | zawiadomieniem (7 wyjątków)
+podatnika                       | zawiadomieniem (art. 282c)
 Ryzyko: używana jako "ukryta    | Pełne uprawnienia proceduralne
 kontrola" wykraczająca poza     | podatnika (obecność, protokół,
 wąski katalog art. 272          | zastrzeżenia)
@@ -403,30 +447,37 @@ wąski katalog art. 272          | zastrzeżenia)
 ```
 INTERPRETACJA INDYWIDUALNA (art. 14b–14p Op):
   Wniosek: do Dyrektora KIS (Krajowej Informacji Skarbowej)
+  Wyłączenia: GAAR i klauzule szczegółowe, od 1.10.2026 także MDR (art. 14b § 2a);
+           sprawy WIS/WIA (§ 1a); elementy objęte toczącym się postępowaniem lub kontrolą (§ 5)
   Termin na wydanie: 3 miesiące od złożenia wniosku (art. 14d Op)
-  Milczenie organu: interpretacja pozytywna — niezgodna z wnioskiem wymaga uzasadnienia
-  Skutek: wiąże organ wyłącznie gdy podatnik ZASTOSOWAŁ SIĘ DO NIEJ przed wydaniem
-           decyzji przez organ
+  Milczenie organu: po bezskutecznym upływie 3 miesięcy uznaje się, że wydano interpretację
+           potwierdzającą stanowisko wnioskodawcy w pełnym zakresie (art. 14o § 1)
+  Skutek: OCHRONA, nie związanie: zastosowanie się do interpretacji nie może szkodzić
+           wnioskodawcy, także gdy organ jej nie uwzględni (art. 14k § 1: brak odsetek i KKS, § 3).
+           Zwolnienie z PODATKU tylko dla skutków powstałych po doręczeniu interpretacji
+           (art. 14l, 14m); brak ochrony przy decyzji z GAAR lub nadużyciu prawa w VAT (art. 14na)
   Zaskarżenie: skarga do WSA — **30 DNI** od doręczenia interpretacji (art. 53 § 1 PPSA, który obejmuje wprost akty z art. 3 § 2 pkt 4a — interpretacje indywidualne; od 26.06.2026 także opinie z art. 3 § 2 pkt 4b — `Dz.U. 2026 poz. 846`) — ✅ [VER] RZĄD 1 2026-09-16m
   ⛔ KOREKTA: poprzednio „14 DNI (art. 53 § 3 PPSA — NIE 30 dni!)" — art. 53 § 3 to 6 miesięcy <!-- T28-OK: cytat opisowy — dokumentacja korekty -->
   dla prokuratora/RPO/RPD; Ordynacja nie przewiduje terminu szczególnego
   Baza: eureka.mf.gov.pl (EUREKA — od 04.10.2021) + interpretacje.podatki.gov.pl
 
 INTERPRETACJA OGÓLNA (art. 14a Op):
-  Wydaje: Minister Finansów / Szef KAS
-  Wiąże: organy podatkowe w sprawach tego samego rodzaju
+  Wydaje: minister właściwy do spraw finansów publicznych, z urzędu lub na wniosek (§ 1, 2)
+  Chroni: każdego, kto się do niej zastosował przed jej zmianą (art. 14k § 2)
   Skutek: większa pewność prawa — ale podatnik nie może jej zaskarżyć
   Kluczowe interpretacje ogólne MF 2024–2025:
     DTS5.8092.2.2025 — tajemnica zawodowa promotora MDR (doradca = jak adwokat)
     DTS5.8092.3.2025 — podwyższenie kapitału a MDR
-    DTS5.8092.4.2024 — leasing operacyjny nie jest schematem podatkowym
+    DTS5.8092.4.2024 — typowa umowa leasingu operacyjnego nie jest schematem podatkowym, chyba że
+      spełnia kryterium głównej korzyści (interpretacja zastrzega wyjątki)
+    Trzy interpretacje DTS5 dotyczą definicji MDR sprzed 1.10.2026 (sekcja 6a)
     DD8.8203.1.2023  — przejście na estoński CIT w trakcie roku
     ⚠️ Weryfikuj: web_search "[sygn.]" przed każdym powołaniem
 
 OPINIA ZABEZPIECZAJĄCA (art. 119w Op):
   Wniosek do Szefa KAS
   Chroni przed zastosowaniem GAAR do opisanej transakcji
-  Termin: 6 miesięcy od otrzymania wniosku (art. 119zb § 1)
+  Termin: 6 miesięcy od otrzymania wniosku (art. 119zb § 1); w sprawach złożonych przedłużenie o najwyżej 9 miesięcy, łącznie do 15 (§ 3)
   Opłata: 20 000 zł, w 7 dni; przy wspólnym wniosku +5000 zł od piątego zainteresowanego (art. 119zc § 1)
 ```
 
@@ -441,14 +492,18 @@ OPINIA ZABEZPIECZAJĄCA (art. 119w Op):
 
 ```
 Organ pomija korzyść podatkową gdy ŁĄCZNIE:
-  □ Uzyskanie korzyści podatkowej lub jej unikanie było głównym lub jednym z głównych celów
-  □ Sposób działania był sztuczny (pozbawiony uzasadnienia ekonomicznego lub racjonalności)
+  □ Osiągnięcie korzyści podatkowej było głównym lub jednym z głównych celów czynności
+  □ Korzyść jest SPRZECZNA w danych okolicznościach z przedmiotem lub celem ustawy podatkowej lub jej przepisu
+  □ Sposób działania był sztuczny (art. 119c)
+NIE stosuje się do VAT, opłat i niepodatkowych należności budżetowych (art. 119b § 1 pkt 4);
+   w VAT odrębnie nadużycie prawa — art. 5 ust. 5 ustawy o VAT
 
 OBRONA PODATNIKA:
   □ Cel ekonomiczny > cel podatkowy (wykazanie substancji ekonomicznej)
   □ Opinia zabezpieczająca Szefa KAS — chroni jeśli transakcja opisana we wniosku
   □ Kwestionowanie sztuczności (real economic substance)
-  □ Mała klauzula ogólna (art. 119f Op — linia orzecznicza) — weryfikuj w orzecznictwie NSA
+  □ Opinia Rady ds. Przeciwdziałania Unikaniu Opodatkowania — na wniosek strony zgłoszony w odwołaniu (art. 119h § 2; zawiesza przedawnienie)
+  □ Korekta cofająca skutki: jednokrotnie, w 14 dni od zawiadomienia z art. 200 § 3 (art. 81b § 1a)
 
 UWAGA: Inne klauzule antyabuzywne (szczegółowe):
   → ⛔ Art. 15e CIT (limit kosztów usług niematerialnych) — uchylony (t.j. Dz.U. 2026 poz. 554); tylko dla lat, w których obowiązywał
@@ -464,16 +519,16 @@ czuć się bezpiecznie. Fiskus kontroluje NAWET NIEWIELKIE podmioty,
 których ewentualna korzyść szacowana jest na kilka, może kilkanaście
 tysięcy złotych." ⚠️ PRAKTYCZNA KONSEKWENCJA: NIE ZAKŁADAJ bezpiecznego
 "progu wejścia" przy doradzaniu małym/średnim podatnikom — GAAR może
-dziś objąć transakcje o WIELE niższej wartości niż dawniej. Dokładna
-data zniesienia limitu NIE ZWERYFIKOWANA w tej sesji — sprawdź na
-ISAP przed cytowaniem konkretnej daty.
+dziś objąć transakcje o WIELE niższej wartości niż dawniej. Próg (art.
+119b § 1 pkt 1) uchyliła ustawa z 23.10.2018 (Dz.U. 2018 poz. 2193);
+w t.j. Dz.U. 2026 poz. 622 punkt jest oznaczony jako uchylony.
 
 ⛔⛔ ZASTRZEŻENIE 2026-09-12i / odtworzone 2026-09-16 (F-189) — CZYTAJ PRZED
 PONIŻSZYM BLOKIEM. ✅ [VER] RZĄD 1 2026-09-16: odczyt treści `Dz.U. 2026 poz. 846`
 (ustawa z 29.05.2026, w życie 1.10.2026) — ustawa NIE zawiera żadnej zmiany
 w art. 70 Op, NIE zawiera słowa „ugoda" i NIE przewiduje terminu 7 lat.
 Art. 70 § 6 pkt 1 Op JEST W MOCY w t.j. `Dz.U. 2026 poz. 622`.
-Twierdzenia poniżej o „wydłużeniu przedawnienia do 7 lat", o „uchyleniu
+Spotykane twierdzenia o „wydłużeniu przedawnienia do 7 lat", o „uchyleniu
 art. 70 § 6 pkt 1" i o „ugodzie podatkowej" traktuj jako OPIS ZAMIARU
 LEGISLACYJNEGO (projekt / druk), NIE jako stan prawa. Przed powołaniem —
 wskaż pozycję Dz.U. i datę wejścia w życie z odczytu treści; bez tego
@@ -486,50 +541,12 @@ poz. 1098 (1.01.2027, OKI — art. 3b, 297–299c, 306; NIE art. 70) i poz. 1542
 ⚠️ Od 1.10.2026 art. 213 § 5 (poz. 846): odmowa uzupełnienia/sprostowania decyzji
 — bez zażalenia; termin odwołania biegnie od doręczenia tego postanowienia.
 
-⭐⭐ DODANE 2026-08-08 (na żądanie użytkownika, zamknięcie flagi F-17)
-— ⚡ NOWELIZACJA z 15.05.2026 (druk 2287, uchwalona jednogłośnie
-przez Sejm, PODPISANA przez Prezydenta 19.06.2026) — WCHODZI W
-ŻYCIE **1 PAŹDZIERNIKA 2026 R.** (⚠️ NA DZIEŃ TEJ WERYFIKACJI,
-08.08.2026, JESZCZE NIE OBOWIĄZUJE — sprawdź, czy data wejścia w
-życie już minęła przed zastosowaniem poniższych zasad):
-  → ⭐⭐ NOWA PRZESŁANKA ZAWIESZENIA PRZEDAWNIENIA POWIĄZANA Z GAAR:
-    zawieszenie biegu terminu przedawnienia zobowiązania
-    podatkowego NASTĘPUJE z chwilą WSZCZĘCIA przez organ podatkowy
-    POSTĘPOWANIA w sprawie ZASTOSOWANIA klauzuli przeciwko unikaniu
-    opodatkowania — SAMO wszczęcie TAKIEGO postępowania automatycznie
-    WSTRZYMUJE bieg przedawnienia
-  → ⭐ WYDŁUŻENIE PODSTAWOWEGO TERMINU PRZEDAWNIENIA: standardowy
-    termin (5 LAT od końca roku, w którym upłynął termin płatności)
-    POZOSTAJE bez zmian JAKO ZASADA — ALE Szef KAS ZYSKUJE prawo do
-    WYDŁUŻENIA go maksymalnie do **7 LAT** KONKRETNIE w przypadkach
-    unikania opodatkowania objętych klauzulą GAAR — TO NOWE,
-    DODATKOWE uprawnienie, nieistniejące PRZED tą nowelizacją
-  → ⭐ RÓWNOWAŻĄCA ZMIANA NA KORZYŚĆ PODATNIKA (ta sama nowelizacja):
-    UCHYLENIE art. 70 §6 pkt 1 Op — dotychczasowy, KONTROWERSYJNY
-    mechanizm, który pozwalał zawiesić przedawnienie PRZEZ SAMO
-    wszczęcie postępowania W SPRAWIE O PRZESTĘPSTWO/wykroczenie
-    skarbowe (często wykorzystywany INSTRUMENTALNIE przez fiskusa
-    "na ostatnią chwilę", bez faktycznego zamiaru ścigania) — TEN
-    mechanizm ZOSTAJE ZLIKWIDOWANY — WNIOSEK: nowelizacja jest
-    "PAKIETEM WYRÓWNAWCZYM" — ZABIERA fiskusowi jedno narzędzie
-    (ogólne, nadużywane), ale DAJE mu NOWE, WĘŻSZE, ale POTENCJALNIE
-    DŁUŻSZE narzędzie SPECJALNIE dla spraw GAAR
-  → ⚠️ SZEROKI ZAKRES USTAWY NOWELIZUJĄCEJ: TA SAMA ustawa
-    (druk 2287) RÓWNOCZEŚNIE zmienia KILKANAŚCIE innych aktów —
-    Prawo o adwokaturze, ustawę o radcach prawnych, PIT, CIT, ustawę
-    o doradztwie podatkowym, Prawo bankowe, KKS, ustawę o
-    rzecznikach patentowych, PPSA, ustawę o VAT — SPRAWDŹ, czy
-    KONKRETNA sprawa NIE dotyczy również jednego z TYCH aktów
-  → ⚠️ ODRĘBNA, DRUGA nowelizacja Op z TEGO SAMEGO dnia (druk 2352,
-    RÓWNIEŻ podpisana 19.06.2026) — TREŚĆ tej DRUGIEJ ustawy NIE
-    ZBADANA w tej sesji — MOŻLIWE, że dotyczy INNEGO tematu
-    (np. wprowadzenie instytucji "ugody podatkowej", wspominane w
-    materiałach z czerwca 2026 jako ODRĘBNY, równoległy projekt) —
-    WYMAGA osobnej weryfikacji przy potrzebie
-
-Potwierdzone w 5+ zgodnych źródłach (axelo.pl [czerwiec 2026, z
-cytowanym numerem druku], akademialtca.pl, olesinski.com, oraz
-BEZPOŚREDNIO druk sejmowy 2287 na api.sejm.gov.pl [Rząd 1]).
+USUNIĘTO 2026-12-23 blok z 2026-08-08 (zawieszenie przedawnienia przez
+wszczęcie postępowania GAAR, termin 7 lat, uchylenie art. 70 § 6 pkt 1):
+takich zmian NIE MA w ustawie z 29.05.2026 (Dz.U. 2026 poz. 846).
+Obowiązuje: zawieszenie w sprawie GAAR z dniem wystąpienia przez Szefa
+KAS o opinię Rady na wniosek strony (art. 70 § 6 pkt 6) oraz z dniem
+złożenia wniosku o cofnięcie skutków unikania opodatkowania (art. 70e).
 ```
 
 ## 6a. MDR — INFORMACJE O SCHEMATACH PODATKOWYCH (Rozdz. 11a Op)
@@ -540,17 +557,17 @@ opracowania instytucji.
 ```
 ⚡ REWOLUCJA OD 1.10.2026 — ustawa z 29.05.2026 o zmianie ustawy —
   Ordynacja podatkowa oraz niektórych innych ustaw (Dz.U. 2026 poz. 846,
-  podpisana przez Prezydenta 19.06.2026, ta sama ustawa co GAAR wyżej —
-  ⚠️ ta sama ustawa zmienia OBA tematy naraz, nie mylić z ODRĘBNĄ
-  drugą nowelizacją Op z tego samego dnia, druk 2352, dot. ugody
-  podatkowej — patrz akapit GAAR powyżej)
+  podpisana przez Prezydenta 19.06.2026). ⚠️ Ta sama ustawa zmienia też
+  tryb nadpłaty (sekcja 4a), art. 274 (4b) i art. 213 § 5; NIE zmienia
+  przesłanek GAAR ani art. 70 Op.
 
 STAN DO 30.09.2026 (obowiązuje jeszcze przy zdarzeniach sprzed tej daty):
   □ Obowiązek raportowania obejmuje SCHEMATY KRAJOWE i TRANSGRANICZNE
-  □ Obowiązkowa wewnętrzna procedura MDR dla podmiotów przekraczających
-    próg przychodów/kosztów 8 mln PLN lub będących podmiotem powiązanym
-    w rozumieniu przepisów o cenach transferowych
-  □ Formularz MDR-2 (zawiadomienie o schemacie standaryzowanym)
+  □ Obowiązkowa wewnętrzna procedura MDR dla osób prawnych i jednostek
+    będących PROMOTORAMI, zatrudniających promotorów lub wypłacających
+    im wynagrodzenie, z przychodami lub kosztami ponad 8 mln zł w roku
+    poprzedzającym (art. 86l)
+  □ Odrębne zawiadomienia WSPOMAGAJĄCEGO (art. 86d § 3, 5)
   □ MDR-3 składany wielokrotnie w ciągu roku
 
 STAN OD 1.10.2026 (⚡ ZMIANA FUNDAMENTALNA):
@@ -558,8 +575,14 @@ STAN OD 1.10.2026 (⚡ ZMIANA FUNDAMENTALNA):
     podlegają WYŁĄCZNIE schematy TRANSGRANICZNE (zgodnie z minimalnym
     zakresem wymaganym przez dyrektywę UE DAC-6)
   □ Zniesiony obowiązek posiadania wewnętrznej procedury MDR
-  □ Zlikwidowany formularz MDR-2
-  □ MDR-3 składany TYLKO RAZ W ROKU (zamiast wielokrotnie)
+  □ Uchylone obowiązki wspomagającego (art. 86d); POZOSTAJE kwartalna
+    aktualizacja promotora o schemacie standaryzowanym — 30 dni po
+    kwartale (art. 86f § 4)
+  □ Informacja korzystającego o stosowaniu schematu (MDR-3) RAZ W ROKU:
+    do końca 4. miesiąca po roku podatkowym, a u niebędących podatnikami
+    PIT/CIT — po roku kalendarzowym (art. 86j § 1); nie składa się jej
+    dla schematów krajowych zgłoszonych przed 1.10.2026 (art. 26 ustawy
+    zmieniającej)
   □ Instytucje promotora i wspomagającego POŁĄCZONE w jedną — promotora
   □ Doprecyzowany katalog szczególnych cech rozpoznawczych (część
     usunięta jako przesłanki powstania obowiązku raportowania)
@@ -570,7 +593,7 @@ STAN OD 1.10.2026 (⚡ ZMIANA FUNDAMENTALNA):
     Prezydenta). Poza tym wyłączeniem — pozostała, fundamentalna zmiana
     zakresu to NIE osobny "katalog wyłączeń podatkowych" per se, tylko
     **strukturalne przedefiniowanie samego pojęcia "schemat podatkowy"**
-    (art. 86a §1 pkt 10 Op): po nowelizacji "schemat podatkowy" oznacza
+    (art. 86a § 2 pkt 13 Op, dawniej § 1 pkt 10): po nowelizacji "schemat podatkowy" oznacza
     WYŁĄCZNIE uzgodnienie TRANSGRANICZNE — uzgodnienie czysto krajowe (bez
     elementu transgranicznego) **w ogóle przestaje być "schematem
     podatkowym"** w rozumieniu ustawy od 1.10.2026, więc nie ma potrzeby
@@ -578,42 +601,42 @@ STAN OD 1.10.2026 (⚡ ZMIANA FUNDAMENTALNA):
     wypada poza definicję u źródła. Dodatkowo usunięte: szczególne cechy
     rozpoznawcze i część ogólnych cech rozpoznawczych WYKRACZAJĄCYCH POZA
     dyrektywę DAC-6 (przybliżenie polskiego MDR do minimalnego zakresu
-    unijnego). **Próg podmiotowy (przypomnienie, bez zmian nowelizacją):**
-    obowiązek NIE dotyczy podmiotów poniżej progu **10 mln EUR**
-    przychodów/kosztów w rozumieniu art. 86a Op (⚠️ ten konkretny próg
-    10 mln EUR pochodzi z jednego źródła — kpitax.pl — i WYMAGA
-    krzyżowego potwierdzenia z progiem "8 mln PLN" wskazanym wyżej dla
-    stanu DO 30.09.2026; możliwe że to różne progi dla różnych
-    obowiązków [próg wewnętrznej procedury vs próg ogólny raportowania],
-    NIE zakładać tożsamości bez dalszej weryfikacji).
-  □ **Przepis przejściowy (potwierdzone, gofin/kpitax):** do 30.09.2026
-    obowiązują STARE zasady; schematy, dla których obowiązek informacyjny
-    MDR POWSTAŁ przed 1.10.2026, muszą być zaraportowane na STARYCH
-    zasadach nawet jeśli fizyczne zgłoszenie nastąpi później — data
-    powstania obowiązku, NIE data zgłoszenia, jest rozstrzygająca.
+    unijnego). **Progu podmiotowego NIE MA:** kryterium
+    kwalifikowanego korzystającego (m.in. 10 mln EUR przychodów, kosztów
+    lub aktywów albo 2,5 mln EUR wartości przedmiotu) zwalniało przed
+    1.10.2026 tylko schematy KRAJOWE (dawny art. 86a § 4–5), a nowy art.
+    86a go nie zawiera; mały podmiot też raportuje schemat
+    transgraniczny. Próg 8 mln zł dotyczył wyłącznie procedury
+    wewnętrznej (art. 86l, uchylony).
+  □ **Przepis przejściowy (art. 24 ustawy zmieniającej):** przepisy
+    dotychczasowe stosuje się, jeżeli termin przekazania informacji
+    (dawny art. 86b § 1, art. 86c § 1 i 2) upływa z dniem 30.10.2026 —
+    decyduje upływ terminu, nie data zgłoszenia. Informację o stosowaniu
+    schematu składa się od 1.10.2026 już po nowemu (art. 25).
   □ Zwolnienie z obowiązku przekazania informacji o schemacie ze względu
-    na obowiązek zachowania prawnie chronionej tajemnicy zawodowej
+    na obowiązek zachowania prawnie chronionej tajemnicy zawodowej (art.
+    86b § 4) — promotor musi jednak w 7 dni od rozpoczęcia biegu terminu
+    pisemnie zawiadomić zlecającego promotora lub korzystającego (§ 4a),
+    który wtedy raportuje sam (art. 86c § 1 pkt 3, § 2)
     (⚠️ powiązanie z interpretacją DTS5.8092.2.2025 niżej w wykazie —
     ta interpretacja może wymagać ponownej lektury w świetle nowego stanu
     prawnego, NIE automatycznie aktualna po 1.10.2026)
-  □ GAAR i ogólne wymogi Ordynacji podatkowej — BEZ ZMIAN, MDR to
+  □ Przesłanki GAAR (art. 119a) — BEZ ZMIAN, MDR to
     odrębny, dodatkowy obowiązek sprawozdawczy, nie warunek stosowania
     klauzuli przeciw unikaniu opodatkowania
 
 ⚠️ PODATNIK NADAL MUSI OCENIĆ, czy uzgodnienie nie spełnia definicji
-  schematu TRANSGRANICZNEGO (kryterium kwalifikowanego korzystającego +
-  cechy rozpoznawcze) — likwidacja dotyczy TYLKO schematów krajowych,
+  schematu TRANSGRANICZNEGO (jeden z warunków z art. 86a § 2 pkt 13 lit. a–e +
+  ogólna albo szczególna cecha rozpoznawcza) — likwidacja dotyczy TYLKO schematów krajowych,
   nie oznacza całkowitego zniesienia MDR
 
 Potwierdzone w 5+ zgodnych źródłach: Wolters Kluwer/LEX (Tomasz Krywan,
 przewodnik po zmianach), Crowe Polska, Gekko Taxens (z datą podpisu przez
 Prezydenta), kpitax.pl, portalsamorzadowy.pl (Sejm/PTWP), studio.pwc.pl
 (katalog wyłączeń VAT/akcyza). ✅ Katalog wyłączeń podatkowych ZAMKNIĘTY
-2026-08-19 (F-88) — patrz wyżej. ⚠️ Pozostaje: pełna nowa definicja
-"schematu podatkowego" (dokładna treść znowelizowanego art. 86a §1 pkt 10
-Op) NIE odczytana źródłowo w całości — struktura ustalona (transgraniczne
-only), ale dosłowne brzmienie przepisu wymaga odczytu ISAP przed
-cytowaniem w piśmie.
+2026-08-19 (F-88) — patrz wyżej. Definicja „schematu
+podatkowego” odczytana z Dz.U. 2026 poz. 846 (art. 1 pkt 24, art. 86a
+§ 2 pkt 13) 2026-12-23.
 ```
 
 ## 6b. PROPAGACJA NOWELIZACJI 2026.846 — DOKŁADNE JEDNOSTKI (F-88)
@@ -649,11 +672,7 @@ KAS. Odesłują do znowelizowanego rozdziału 11a Op, który:
     (np. definicji "promotora", "korzystającego", "schematu podatkowego"
     w art. 86a i n. Op, do których te cztery ustawy odsyłają przy
     określaniu OBOWIĄZKÓW INFORMACYJNYCH podmiotów sektora finansowego
-    wobec organów — analogicznie do PRECEDENSU z 2016 r., gdy nowelizacja
-    ustawy o funduszach inwestycyjnych zmieniła art. 275 §3 Op, przepis
-    o obowiązku informacyjnym SKOK/zakładów ubezpieczeń/funduszy wobec
-    organu egzekucyjnego — TEN SAM krąg czterech typów podmiotów co w
-    obecnej liście F-88, co wzmacnia hipotezę o analogicznym mechanizmie).
+    wobec organów).
   → NIE mylić z mechanizmem TAJEMNICY ZAWODOWEJ (sekcja 6a, adwokaci/
     radcowie/doradcy podatkowi/rzecznicy patentowi) — to ODRĘBNY,
     NIEZWIĄZANY mechanizm MDR, dotyczący innej kategorii podmiotów
@@ -691,9 +710,11 @@ LEGALNOŚCI (dodano 2026-07-30, na żądanie użytkownika)
      usługi wewnątrzgrupowe o TRUDNEJ WERYFIKOWALNOŚCI — np. dostęp
      do systemów IT centrali, "godzina pracy centrali") — mechanizm:
      zysk "osiada" za granicą (niższe opodatkowanie), w Polsce zostaje
-     minimalny dochód lub KSIĘGOWA STRATA — od 2017 r. OBOWIĄZKOWA
-     szczegółowa dokumentacja cen transferowych (wcześniej swobodne
-     kształtowanie)
+     minimalny dochód lub KSIĘGOWA STRATA — lokalna dokumentacja cen
+     transferowych obowiązkowa po przekroczeniu progów (art. 11k CIT:
+     10 mln zł transakcje towarowe i finansowe, 2 mln zł usługowe
+     i inne; niższe przy rajach podatkowych); obowiązek dokumentacyjny
+     istniał też przed 2017 r. (dawny art. 9a CIT)
   2) ZAWYŻANIE KOSZTÓW poprzez ujmowanie WYDATKÓW PRYWATNYCH jako
      firmowych — najczęstsza pułapka w rozliczeniach PIT
      przedsiębiorców, wykrywana przy KONTROLI przez brak związku
@@ -711,10 +732,10 @@ LEGALNOŚCI (dodano 2026-07-30, na żądanie użytkownika)
      między księgami a dokumentacją źródłową, NIETYPOWE transakcje
      na KONIEC okresu sprawozdawczego
   5) ZANIŻANIE OBROTÓW — zgłaszanie niższej sprzedaży niż rzeczywista
-     (typowy mechanizm w branżach z dużym obrotem gotówkowym) — SN
-     WPROST wskazał (analiza NSA): systematyczne zaniżanie wartości
-     sprzedaży z przedstawianiem organom FAŁSZYWYCH danych to NIE
-     TYLKO oszustwo podatkowe, ale PRZESTĘPSTWO SKARBOWE
+     (typowy mechanizm w branżach z dużym obrotem gotówkowym);
+     podanie nieprawdy w deklaracji i narażenie podatku na uszczuplenie
+     to OSZUSTWO PODATKOWE z art. 56 KKS (przestępstwo skarbowe, a poniżej
+     ustawowego progu wykroczenie — § 3)
 
 ⚠️ ODPOWIEDZIALNOŚĆ OSOBISTA — NIE TYLKO SPRAWCA BEZPOŚREDNI: nawet
   osoby, które JEDYNIE ZATWIERDZAJĄ zmanipulowane dane BEZ podjęcia
@@ -744,18 +765,22 @@ Potwierdzone w 6+ zgodnych źródłach 2025-2026 (wgospodarce.pl, BTLA
 
 ```
 WARUNKI odpowiedzialności:
-  → Spółka z o.o. / S.A. ma zaległości podatkowe
-  → Egzekucja z majątku spółki okazała się bezskuteczna
-  → Zarząd NIE wykazał:
-    □ złożenia wniosku o upadłość we właściwym czasie (30 dni od zaistnienia podstawy)
-    □ że niezłożenie wniosku nie nastąpiło z jego winy
-    □ że wierzyciel podatkowy nie poniósł uszczerbku mimo niezłożenia wniosku
+  → Spółka z o.o. / PSA / S.A. (także w organizacji) ma zaległości podatkowe,
+    których termin płatności upływał w czasie pełnienia funkcji (§ 2);
+    odpowiadają też BYLI członkowie zarządu (§ 4), solidarnie
+  → Egzekucja z majątku spółki okazała się bezskuteczna w całości lub części
 
-PRZESŁANKI UWOLNIENIA SIĘ:
-  □ Wniosek o upadłość złożony w terminie (30 dni od podstawy — art. 21 PrUp)
-  □ Obiektywna niemożność działania (poważna choroba, siła wyższa — udowodnij)
-  □ Brak możliwości wskazania mienia (lecz organ musi to zbadać z urzędu)
-  □ Wszczęcie postępowania restrukturyzacyjnego w terminie
+PRZESŁANKI UWOLNIENIA SIĘ (wystarczy jedna; ciężar na członku zarządu):
+  □ We właściwym czasie zgłoszono wniosek o upadłość (30 dni od podstawy —
+    art. 21 PrUp) albo otwarto wtedy postępowanie restrukturyzacyjne lub
+    zatwierdzono układ (§ 1 pkt 1 lit. a)
+  □ Niezgłoszenie wniosku nastąpiło bez jego winy, np. poważna choroba
+    (lit. b; także § 1a — egzekucja przez zarząd przymusowy)
+  □ Wskazanie mienia spółki, z którego egzekucja zaspokoi zaległości
+    W ZNACZNEJ CZĘŚCI (§ 1 pkt 2)
+  „Brak szkody wierzyciela” to przesłanka z art. 299 § 2 KSH, NIE z art. 116 Op
+
+TERMIN ORGANU: decyzja najpóźniej 5 lat od końca roku powstania zaległości (art. 118 § 1)
 
 ⚠️ Weryfikuj aktualne brzmienie art. 116 Op w ISAP — przepis był nowelizowany.
 ```
@@ -767,8 +792,9 @@ PRZESŁANKI UWOLNIENIA SIĘ:
 ```
 CZYNNY ŻAL (art. 16 KKS):
   WARUNKI łączne:
-  □ Złożyć PRZED wszczęciem przez organ postępowania przygotowawczego
-    LUB przed ujawnieniem czynu organowi
+  □ Złożyć, zanim organ ścigania ma wyraźnie udokumentowaną wiadomość
+    o czynie ORAZ zanim rozpocznie czynność służbową zmierzającą do jego
+    ujawnienia (§ 5; samo niewszczęcie postępowania nie wystarcza)
   □ Zawiadomić ORGAN POWOŁANY DO ŚCIGANIA (na piśmie albo ustnie do
     protokołu; do finansowego organu postępowania przygotowawczego także
     przez e-Urząd Skarbowy — art. 16 §4–4a), ujawniając istotne
@@ -809,9 +835,13 @@ KOREKTA DEKLARACJI (art. 16a KKS — odrębna instytucja, nie czynny żal):
 ## 9. ZABEZPIECZENIE NALEŻNOŚCI PODATKOWYCH (art. 33–33g Op)
 
 ```
-Organ podatkowy może wydać decyzję o zabezpieczeniu przed wydaniem decyzji ustalającej:
+Organ podatkowy może zabezpieczyć zobowiązanie przed terminem płatności (§ 1), a w toku
+postępowania lub kontroli — przed decyzją ustalającą, określającą albo co do zwrotu (§ 2):
   → Gdy zachodzi uzasadniona obawa, że zobowiązanie nie zostanie wykonane
-  → Formy: hipoteka przymusowa, zastaw skarbowy, blokada rachunku
+  → Formy: zajęcie rachunku i innych praw, hipoteka przymusowa (art. 164 upea) ALBO na wniosek
+    strony gwarancja, poręczenie banku, weksel z poręczeniem wekslowym banku, depozyt i in. (art. 33d § 2)
+  → Zawiesza przedawnienie (art. 70 § 6 pkt 4); decyzja wygasa z doręczeniem decyzji określającej
+    albo 14 dni po doręczeniu ustalającej (art. 33a)
   ⚠️ Weryfikuj przesłanki i tryb w aktualnym art. 33 Op w ELI (RZĄD 1)
 ```
 
@@ -822,7 +852,7 @@ Organ podatkowy może wydać decyzję o zabezpieczeniu przed wydaniem decyzji us
 | Teza | Dowód | Źródło | Siła | Luka | Działanie |
 |---|---|---|---|---|---|
 | Naruszenie procedury przez organ | Protokoły, pisma, potwierdzenia doręczeń | akta organu | wysoka | — | żądaj dostępu do akt |
-| Przedawnienie | Obliczenie 5 lat + daty doręczeń środków egzekucyjnych | Op + akta | wysoka | sporna data | weryfikuj wyrok TK SK 40/12 |
+| Przedawnienie | Obliczenie 5 lat + daty doręczeń środków egzekucyjnych | Op + akta | wysoka | sporna data | sprawdź zawiadomienia (art. 70 § 4, art. 70c; TK P 30/11) i zabezpieczenie hipoteką (art. 70 § 8) |
 | Brak podstawy GAAR | Uzasadnienie ekonomiczne transakcji | dokumenty spółki | wysoka | — | opinia biegłego / opinia zabezp. |
 | Uwolnienie zarządu (art. 116) | Wniosek o upadłość z datą / dokumenty medyczne | sąd / ZUS | wysoka | brak dokumentów | archiwum KRS |
 
@@ -836,7 +866,7 @@ Organ podatkowy może wydać decyzję o zabezpieczeniu przed wydaniem decyzji us
 2. Oceń czy korekta deklaracji + czynny żal jest korzystniejsza niż odwołanie.
 3. Przy GAAR — zbuduj dowód uzasadnienia ekonomicznego transakcji.
 4. Złóż wniosek o interpretację indywidualną zanim wykonasz wątpliwą podatkowo czynność.
-5. Sprawdź przedawnienie — upływ 5 lat kończy sprawę bez możliwości przywrócenia.
+5. Sprawdź przedawnienie — upływ 5 lat kończy sprawę tylko po wykluczeniu zawieszenia, przerwania (art. 70 § 2–6, art. 70a, 70e) i zabezpieczenia hipoteką lub zastawem skarbowym (§ 8).
 
 ### Perspektywa organu / kontrargumenty
 
@@ -848,7 +878,7 @@ Organ podatkowy może wydać decyzję o zabezpieczeniu przed wydaniem decyzji us
 
 | Ryzyko | Opis | Działanie zaradcze |
 |---|---|---|
-| Utrata terminu 14 dni | Decyzja prawomocna — brak możliwości odwołania | Bezwzględny priorytet — sprawdź termin od razu |
+| Utrata terminu 14 dni | Decyzja ostateczna; ratunek tylko w przywróceniu terminu (brak winy, wniosek w 7 dni od ustania przyczyny wraz z odwołaniem — art. 162) | Bezwzględny priorytet — sprawdź termin od razu |
 | Korekta w toku kontroli / postępowania | Nieskuteczna w zakresie nimi objętym (art. 81b § 1 pkt 1, § 2 Op) | Złóż PRZED wszczęciem albo po zakończeniu kontroli (§ 1 pkt 2 lit. a) |
 | Czynny żal po wszczęciu | Nieskuteczny | Złóż ZANIM organ dowie się o naruszeniu |
 | GAAR zastosowany do właściwej transakcji | Kwestionowanie przez organ | Opinia zabezpieczająca Szefa KAS |
@@ -861,7 +891,7 @@ Organ podatkowy może wydać decyzję o zabezpieczeniu przed wydaniem decyzji us
 web_search: "Ordynacja podatkowa Op Dz.U. 2026 poz. 622 isap.sejm.gov.pl"
 web_search: "GAAR art 119a Op NSA orzecznictwo przesłanki sztuczność 2025 2026"
 web_search: "odpowiedzialność zarządu art 116 Op NSA termin upadłości 2025"
-web_search: "przedawnienie podatek art 70 Op NSA przerwanie zawiadomienie TK SK 40/12"
+web_search: "przedawnienie podatek art 70 Op NSA przerwanie zawiadomienie TK P 30/11"
 web_search: "czynny żal KKS art 16 skuteczność orzecznictwo 2025"
 ```
 
@@ -914,7 +944,7 @@ REKOMENDACJA: □ Odwołanie  □ Skarga do WSA  □ Korekta  □ Czynny żal  �
 
 ## ŹRÓDŁA ONLINE
 
-- Op: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000111
+- Op: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000622
 - KKS: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000633
 - Interpretacje: https://interpretacje.podatki.gov.pl
 - NSA (orzeczenia podatkowe): https://orzeczenia.nsa.gov.pl

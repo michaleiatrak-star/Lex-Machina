@@ -51,9 +51,10 @@ definicje-podatkowe.md`. TEN moduł wypełnia etap DOWODOWY.
   PRZEPROWADZENIA dowodu NALEŻY UWZGLĘDNIĆ, JEŻELI przedmiotem dowodu
   są OKOLICZNOŚCI MAJĄCE ZNACZENIE dla sprawy — CHYBA że okoliczności
   te są JUŻ STWIERDZONE WYSTARCZAJĄCO innym dowodem (⭐⭐ TO JEST
-  OBOWIĄZEK organu, nie uznaniowość — organ może ODMÓWIĆ TYLKO z tego
-  JEDNEGO, wskazanego powodu: nadmiarowość, nie np. "nieistotność"
-  ocenianą arbitralnie)
+  OBOWIĄZEK organu, nie uznaniowość — organ może ODMÓWIĆ z dwóch
+  powodów: okoliczność nie ma znaczenia dla sprawy albo jest już
+  wystarczająco stwierdzona innym dowodem; we wniosku wykaż więc obie
+  kwestie)
 
 ⭐⭐ ART. 189 §1 — organ MOŻE WYZNACZYĆ stronie TERMIN do
   PRZEDSTAWIENIA dowodu BĘDĄCEGO W JEJ POSIADANIU (⭐ mechanizm
@@ -100,6 +101,11 @@ definicje-podatkowe.md`. TEN moduł wypełnia etap DOWODOWY.
   decyzji na dowodzie, do którego strona nie miała dostępu przed
   wydaniem decyzji] jest PODSTAWOWYM zarzutem PROCESOWYM w odwołaniu,
   analogicznym do zasady czynnego udziału strony z KPA)
+  → ⛔ TERMINY: przed decyzją organ wyznacza stronie **7 DNI** na
+    wypowiedzenie się co do zebranego materiału (art. 200 § 1; wyjątki § 2;
+    przy art. 119a — 14 dni, § 3); o dowodzie z zeznań świadków, opinii
+    biegłych lub oględzin strona powinna być zawiadomiona co najmniej
+    **7 DNI** wcześniej (art. 190 § 1)
 ```
 
 ---
@@ -126,9 +132,10 @@ przepis tego modułu
   WYNIKA z zawartych w nich zapisów (⭐⭐⭐ SZCZEGÓLNY WALOR — mimo że
   art. 181 formalnie nadaje RÓWNĄ moc dowodową wszystkim wymienionym
   środkom, doktryna i orzecznictwo — np. NSA I FSK 863/09
-  [potwierdzone wtórnie: kancelaria-skarbiec.pl, 2026-12-23; CBOSA
-  niedostępna; rozbieżna data: 21 albo 28.05.2010] — potwierdzają,
-  że §3 niżej daje księgom praktycznie WYŻSZĄ rangę: to podstawowy
+  z 21.05.2010 [pełny tekst: anylawyer.com, 2026-12-24; ksiąg nie można
+  pominąć bez uprzedniego stwierdzenia nierzetelności lub wadliwości w
+  sposób uregulowany prawem] — potwierdzają,
+  że § 1 niżej daje księgom praktycznie WYŻSZĄ rangę: to podstawowy
   dowód, bo księgi PROWADZI SIĘ WŁAŚNIE "dla celów podatkowych")
 
 ⭐⭐⭐ ART. 193 §2 — DEFINICJA RZETELNOŚCI: księgi podatkowe UWAŻA SIĘ
@@ -146,7 +153,9 @@ przepis tego modułu
   §5 — WYJĄTEK: wadliwe księgi są jednak dowodem, jeżeli wady NIE MAJĄ ISTOTNEGO ZNACZENIA
   §6–8 — organ wskazuje w PROTOKOLE BADANIA KSIĄG, za jaki okres i w jakiej części ich nie
     uznaje; strona ma **14 DNI** od doręczenia odpisu na ZASTRZEŻENIA z dowodami. ⭐ Brak
-    protokołu lub pominięcie zastrzeżeń to samodzielny zarzut procesowy
+    protokołu lub pominięcie zastrzeżeń to samodzielny zarzut procesowy — chyba że
+    ustalenia co do ksiąg są w protokole kontroli podatkowej: wtedy odrębnego protokołu
+    się nie sporządza (art. 290 § 5)
 
 ⭐⭐⭐ ROZKŁAD CIĘŻARU OBALENIA DOMNIEMANIA (⭐⭐ KLUCZOWA zasada
   praktyczna, potwierdzona orzecznictwem NSA): organ podatkowy, UZNAJĄC
@@ -164,14 +173,15 @@ przepis tego modułu
 mechanizmu rozkładu ciężaru dowodu w oparciu o powyższe artykuły)
 
 ```
-⭐⭐⭐ TRZY "DOMNIEMANE" ŚRODKI DOWODOWE (⭐ ciężar dowodu PRZECIWKO nim
-  spoczywa NA ORGANIE, nie na podatniku — dopóki organ go nie obali):
+⭐⭐⭐ TRZY "DOMNIEMANE" ŚRODKI DOWODOWE (⭐ kto kwestionuje domniemanie,
+  ten je obala: księgi i deklaracje — organ; dokument urzędowy — ten, przeciw
+  komu świadczy, zwykle PODATNIK, art. 194 § 3):
   1) DOKUMENT URZĘDOWY (art. 194) — dowód tego, co URZĘDOWO
      stwierdzono
   2) KSIĘGI PODATKOWE prowadzone rzetelnie/niewadliwie (art. 193 §1)
   3) DEKLARACJE PODATKOWE (⚠️ trzeci filar wzmiankowany w doktrynie
-     jako analogiczny mechanizm — dokładna podstawa prawna NIE
-     zweryfikowana wprost w tej sesji, punkt startowy)
+     jako analogiczny mechanizm; podstawa: art. 21 § 2 i 5 — podatek z
+     deklaracji jest podatkiem do zapłaty, dopóki organ nie wyda decyzji z § 3)
 
 ⭐⭐ PRAKTYCZNA REGUŁA (⭐ z doktryny, NIE dosłowny przepis — WAŻNE
   rozróżnienie dla poprawności cytowania): ciężar dowodu PRZECHODZI
@@ -181,6 +191,11 @@ mechanizmu rozkładu ciężaru dowodu w oparciu o powyższe artykuły)
   fakt podstawowy objęty DOMNIEMANIEM z §1-3 wyżej, to ORGAN musi
   najpierw OBALIĆ domniemanie, ZANIM ciężar realnie "przejdzie" na
   podatnika
+⭐⭐ REGUŁA USTAWOWA (art. 122 § 2): w postępowaniu wszczętym Z URZĘDU
+  niedające się usunąć wątpliwości co do stanu FAKTYCZNEGO rozstrzyga się
+  na korzyść strony; wyjątki: sporne interesy stron lub wpływ na interesy
+  innych osób, przepis odrębny każe stronie wykazać fakty, ważny interes
+  publiczny
 ```
 
 ---
@@ -191,8 +206,8 @@ mechanizmu rozkładu ciężaru dowodu w oparciu o powyższe artykuły)
 |---|---|
 | Terminy, odwołania, przedawnienie, nadpłata, GAAR-klauzula | `mod-OP-ordynacja-podatkowa.md` — NIE duplikować |
 | Interpretacje podatkowe | `mod-interpretacje-definicje-podatkowe.md` |
-| Kontrola podatkowa (Dział VI, art. 281-292) | ⚠️ POZA zakresem tej naprawy — nadal zero treści, punkt startowy dla przyszłej sesji |
-| Czynności sprawdzające (Dział V, art. 272-280) | ⚠️ POZA zakresem tej naprawy — nadal zero treści |
+| Kontrola podatkowa (Dział VI, art. 281-292) | `mod-OP-kontrola-podatkowa-dzial-VI.md` |
+| Czynności sprawdzające (Dział V, art. 272-280) | `mod-OP-czynnosci-sprawdzajace-dzial-V.md` |
 | Dowody w postępowaniu CYWILNYM (KPC art. 227-315) | `mod-KPC-*` (DR-02) — inny reżim proceduralny, NIE mylić |
 | Dowody w postępowaniu KARNYM | `analizator-dowodow-v3` — inny reżim, choć art. 181 OP wprost dopuszcza WYKORZYSTANIE materiałów karnych w postępowaniu podatkowym (patrz sekcja 2) |
 
@@ -207,10 +222,8 @@ mechanizmu rozkładu ciężaru dowodu w oparciu o powyższe artykuły)
 ---
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
-- Dział V — czynności sprawdzające (art. 272-280) — nadal zero treści,
-  najczęstsza forma weryfikacji deklaracji.
-- Dział VI — kontrola podatkowa (art. 281-292) — nadal zero treści,
-  pierwszy kontakt podatnika z organem.
+- Dział V i VI — opracowane w `mod-OP-czynnosci-sprawdzajace-dzial-V.md`
+  i `mod-OP-kontrola-podatkowa-dzial-VI.md`.
 - [zamknięte 2026-12-23] art. 193 § 4–8 odczytany w ELI.
 - Dokładna podstawa prawna szczególnej mocy dowodowej deklaracji
   podatkowych jako trzeciego "domniemanego" środka dowodowego.

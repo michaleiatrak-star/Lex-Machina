@@ -23,7 +23,7 @@ PODSTAWA: § 18 i § 20 rozp. MI z 12.04.2002 ws. warunków technicznych
   publicznych + ustawa Prawo o
   ruchu drogowym (oznakowanie) + rozp. ws. znaków drogowych (D-18,
   D-18a, D-18b + T-29)
-  ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 20.09.2026
+  ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 21.09.2026
   (art. 66 ustawy o dostępności, 84 mies.; ELI DU/2002/690 NOT_IN_FORCE);
   nowe WT: Dz.U. 2026 poz. 1579 (w mocy od 1.12.2026; sprawy sprzed 1.12.2026 – § 394: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe) [VER: ELI DU/2026/1579, 2026-12-08]; dawne WT tylko w trybie
   art. 102a–102c PrBud (Dz.U. 2026 poz. 1161, 18 mies., oświadczenie
@@ -47,7 +47,8 @@ UŁATWIENIE LOKALIZACYJNE (§ 20 WT 2002 od 1.08.2024, obecnie § 17
   nowych WT): MAKSYMALNA liczba miejsc
   MOGĄCYCH korzystać z UŁATWIENIA lokalizacyjnego (patrz niżej) —
   **6%** ogólnej liczby wymaganych stanowisk, ALE NIE MNIEJ niż **1**
-  — przy niepełnym wyniku obliczeń: ZAOKRĄGLENIE W GÓRĘ
+  — przepis nie przewiduje zaokrąglania w górę: to limit, którego nie
+  wolno przekroczyć
   ⭐ WYJAŚNIENIE MECHANIZMU: przed 2024 r. miejsca DLA
   niepełnosprawnych mogły być lokalizowane BLISKO OKIEN budynków BEZ
   ograniczeń odległościowych (w przeciwieństwie do zwykłych miejsc
@@ -69,7 +70,10 @@ UŁATWIENIE LOKALIZACYJNE (§ 20 WT 2002 od 1.08.2024, obecnie § 17
     wcześniej wybudowanych obiektów/parkingów, jeśli w MOMENCIE ich
     budowy/przebudowy takiego wymogu jeszcze NIE BYŁO (potwierdzone
     interpretacją prawną — infor.pl, 2025)
-  → PRAKTYCZNA KONSEKWENCJA: pracodawca/zarządca STAREGO obiektu (np.
+  → ⚠️ Ta zasada dotyczy przepisów budowlanych; NIE wyłącza art. 12a ustawy o drogach publicznych: przy
+    wyznaczaniu miejsc postojowych na drodze publicznej, w strefie zamieszkania lub strefie ruchu
+    minimalna liczba stanowisk obowiązuje niezależnie od daty budowy obiektu
+  → PRAKTYCZNA KONSEKWENCJA (poza art. 12a): pracodawca/zarządca STAREGO obiektu (np.
     parkingu przed zakładem pracy wybudowanego dawno temu) NIE MA
     obowiązku WYZNACZANIA miejsca dla niepełnosprawnych, jeśli na
     etapie budowy/ostatniej przebudowy wymóg NIE OBOWIĄZYWAŁ — mimo że
@@ -83,7 +87,8 @@ UPRAWNIENIE DO KORZYSTANIA: WYŁĄCZNIE osoba posiadająca WAŻNĄ KARTĘ
   niepełnosprawności, opłata **21 zł**, termin wydania do **30 DNI**,
   ważność = okres orzeczenia, max **5 LAT**) — DOTYCZY też kierowcy
   PRZEWOŻĄCEGO osobę niepełnosprawną, nie tylko samego kierowcy
-  niepełnosprawnego
+  niepełnosprawnego, oraz pojazdu placówki opieki, rehabilitacji lub
+  edukacji z kartą placówki (ważna 3 LATA; art. 8 ust. 2, 3a, 5c PRD)
 
 SANKCJE za nieuprawnione zajęcie "koperty" (rozp. PRM ws. mandatów,
   zm. Dz.U. 2021 poz. 2484; punkty — rozp. MSWiA, Dz.U. 2026 poz. 724):
@@ -115,7 +120,7 @@ DWA ODRĘBNE MECHANIZMY PRAWNE, ZALEŻNIE OD ETAPU INWESTYCJI:
     patrz szczegółowo `mod-PrBud-prawo-budowlane.md` sekcja 3a-bis
     (art. 36a PrBud) — jeśli deweloper W TRAKCIE budowy zmienia
     PRZEZNACZENIE parteru z mieszkalnego na usługowe, to jest to
-    "istotne odstępstwo" wymagające ZAMIENNEGO POZWOLENIA na budowę
+    "istotne odstępstwo" (ust. 5 pkt 4) wymagające decyzji o ZMIANIE POZWOLENIA na budowę
     PRZED kontynuowaniem robót w nowym kształcie
 
 (B) PO ODDANIU BUDYNKU (lokal już mieszkalny, oddany do użytku) —
@@ -126,10 +131,10 @@ DWA ODRĘBNE MECHANIZMY PRAWNE, ZALEŻNIE OD ETAPU INWESTYCJI:
 
 ⭐ KLUCZOWE ORZECZNICTWO (NSA): SAMA zmiana funkcji (bez JAKICHKOLWIEK
   robót budowlanych/przeróbek) WYSTARCZY, by uznać to za zmianę
-  sposobu użytkowania wymagającą zgłoszenia — "Do zmiany sposobu
-  użytkowania dochodzi nie tylko na skutek robót budowlanych, lecz
-  także na skutek FAKTYCZNEJ zmiany sposobu użytkowania" (NSA, II OSK
-  3220/17, 15.02.2018) — deweloper/właściciel NIE MOŻE argumentować
+  sposobu użytkowania wymagającą zgłoszenia — do zastosowania art. 71
+  ust. 1 pkt 2 „dochodzi nie tylko na skutek przeprowadzenia robót
+  budowlanych w budynku, lecz także na skutek faktycznej zmiany sposobu
+  użytkowania budynku” (NSA, II OSK 3220/17, 15.02.2018) — deweloper/właściciel NIE MOŻE argumentować
   "nic fizycznie nie zmieniłem, więc nie musiałem zgłaszać"
 
 ⭐ RYZYKO DLA MIESZKAŃCÓW GÓRNYCH PIĘTER (potwierdzone orzecznictwem):
@@ -139,7 +144,7 @@ DWA ODRĘBNE MECHANIZMY PRAWNE, ZALEŻNIE OD ETAPU INWESTYCJI:
   rozumieniu art. 71 — NSA (II OSK 606/16, 7.12.2017, sprawa
   dyskoteki w lokalu restauracyjnym) uznał, że organizowanie dyskotek
   jest ZMIANĄ SPOSOBU UŻYTKOWANIA wymagającą zgłoszenia (hałas,
-  drgania, warunki higieniczno-sanitarne; potwierdzone wtórnie: rp.pl, 2026-12-23; CBOSA niedostępna).
+  drgania, warunki higieniczno-sanitarne; pełny tekst: anylawyer.com, 2026-12-23).
   Wniosek modułu, nie teza NSA: DAJE to sąsiadom PODSTAWĘ do
   zasygnalizowania sprawy ORGANOWI, bo SPRZECIW od zgłoszenia wnosi
   WYŁĄCZNIE organ administracji architektoniczno-budowlanej (art. 71
@@ -158,6 +163,13 @@ DWA ODRĘBNE MECHANIZMY PRAWNE, ZALEŻNIE OD ETAPU INWESTYCJI:
   częściach wspólnych. ⚠️ Projekt NIE precyzuje jeszcze DOKŁADNYCH
   granic pojęcia "zmiana przeznaczenia" — SPRAWDŹ status legislacyjny
   na ISAP/Sejm przed poleganiem na tym mechanizmie w konkretnej sprawie
+  ⚠️ ODRĘBNIE — NAJEM KRÓTKOTERMINOWY: ustawa z druku sejmowego 2865
+  (zmiana ustawy o usługach hotelarskich) jest UCHWALONA i podpisana
+  11.12.2026, na 24.12.2026 jeszcze nieogłoszona w Dz.U. Według tekstu po
+  III czytaniu (przed poprawkami Senatu) wspólnota lub spółdzielnia może
+  UCHWAŁĄ ZAKAZAĆ świadczenia usług hotelarskich w lokalach — od
+  1.01.2028; zakaz nie obejmuje sklepów, gabinetów ani kancelarii.
+  Brzmienie i daty sprawdź po ogłoszeniu
 
 MECHANIZM RYZYKA DLA KUPUJĄCEGO MIESZKANIE NA WYŻSZYM PIĘTRZE:
   □ Na etapie ZAKUPU (umowa deweloperska): kupujący WIDZI w
@@ -176,6 +188,10 @@ MECHANIZM RYZYKA DLA KUPUJĄCEGO MIESZKANIE NA WYŻSZYM PIĘTRZE:
     sąsiedniego lokalu na sklep po fakcie" — TO ODRĘBNE zagadnienie
     prawne, wymagające INDYWIDUALNEJ analizy czy naruszono KONKRETNE
     zapewnienia z umowy deweloperskiej
+  □ ODSTĄPIENIE (art. 43 ust. 1 pkt 1–5 i ust. 2 ustawy deweloperskiej, t.j.
+    Dz.U. 2026 poz. 880): m.in. gdy umowa jest niezgodna z prospektem
+    lub prospekt nie zawiera wymaganych albo prawdziwych danych — **30 DNI**
+    od zawarcia umowy → DR-02 `mod-ustawa-deweloperska.md`
   □ PRAKTYCZNA obrona: PISMO do organu administracji architektoniczno-
     -budowlanej z argumentami za wniesieniem przez NIEGO sprzeciwu
     (jeśli sąsiad/wspólnota dowie się O ZGŁOSZENIU w porę — 30 dni od
@@ -192,6 +208,11 @@ MECHANIZM RYZYKA DLA KUPUJĄCEGO MIESZKANIE NA WYŻSZYM PIĘTRZE:
   rezygnuje: w UMOWIE PRZENIESIENIA WŁASNOŚCI umieszczana jest
   KLAUZULA O ZRZECZENIU SIĘ ROSZCZEŃ, którą klienci PODPISUJĄ, MYLNIE
   sądząc że akt notarialny NIE MOŻE zawierać niekorzystnych zapisów
+  OCHRONA (ustawa deweloperska): przy opóźnieniu nabywca wyznacza
+  **120-DNIOWY** termin na przeniesienie własności, a po jego upływie może
+  odstąpić i ZACHOWUJE karę umowną za opóźnienie (art. 43 ust. 3);
+  postanowienia umów objętych ustawą mniej korzystne niż ustawa są
+  NIEWAŻNE (art. 42)
 
 Potwierdzone w 7+ zgodnych źródłach 2018-2026 (money.pl [BARDZO
 ŚWIEŻE], rp.pl, poradnikprzedsiebiorcy.pl — orzecznictwo NSA,

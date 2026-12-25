@@ -1,5 +1,4 @@
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 43; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1; 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e i 3f (dodane), 96 ust. 8a; 2023/1598 [OD 2028-01-01: 2023/1598] — art. 106ni ust. 1–3 i 5–7 (kary za KSeF; przesunięcie: 2026/1745)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -26,8 +25,8 @@
 > podatkowy); "sekcja 4c" → ten sam plik, sekcja 4c (zwolnienia
 > przedmiotowe); "sekcja 4h" → `mod-VAT-sankcje-bony-odliczenia.md`
 > sekcja 4h (wyłączenia prawa do odliczenia); "sekcja 4p" (ryczałt
-> rolnika) → `mod-VAT-transakcje-fakturowanie.md` sekcja 4o
-> (fakturowanie — systematyka, podsekcja VAT RR). ⛔ Jedna CZĘŚĆ
+> rolnika) → `mod-VAT-transakcje-fakturowanie.md` sekcja 4p
+> (procedury szczególne — turystyka i rolnik ryczałtowy, VAT RR). ⛔ Jedna CZĘŚĆ
 > jednego odesłania pozostała NIEROZWIĄZANA i jawnie oznaczona jako
 > MARTWA: "matryca dowodowa w sekcji 6" — żaden plik w całej rodzinie
 > VAT nie zawiera takiej sekcji; nie zmyślono wskazania.
@@ -41,9 +40,10 @@
 **Źródło weryfikacji:** VAT — Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09) t.j. z 21.05.2025 (poprzedni t.j.: Dz.U. 2024 poz. 361)
 **Data weryfikacji online:** 2026-08-12 (poprzednia: 2026-06-05)
 **⚠️ NOWELIZACJE PO TEKŚCIE JEDNOLITYM — nałóż przed każdym powołaniem:**
-Dz.U. 2025 poz. 894, 896 (art. 113 ust. 1: 200 000 → 240 000 zł), 1203,
-1811; Dz.U. 2026 poz. 507, 846. Źródło listy: podatki.gov.pl/podatki-
-firmowe/vat/podstawa-prawna [Rząd 1], sprawdzone 2026-08-12.
+po t.j. Dz.U. 2026 poz. 1263: Dz.U. 2026 poz. 1270, 1446, 1509, 1556, 1745
+(daty i artykuły — wiersz „Akt” na początku pliku). Zmiany Dz.U. 2025 poz.
+894, 896 (art. 113 ust. 1: 240 000 zł), 1203, 1811 i Dz.U. 2026 poz. 507,
+846 są już w t.j. — nie nakładaj ich drugi raz.
 **⛔ OSTRZEŻENIE PO AUDYCIE 2026-08-12:** w module wykryto i usunięto
 BŁĄD MERYTORYCZNY — podstawowy termin zwrotu różnicy podatku podawany
 był jako 60 dni, podczas gdy art. 87 ust. 2 zd. 1 przewiduje 40 DNI.
@@ -74,8 +74,12 @@ wymagają przeliczenia.
 ```
 PKWiU 2025 weszła w życie 01.01.2026 r. (statystyka, ewidencja, rachunkowość).
 DLA CELÓW VAT: PKWiU 2015 stosuje się NADAL do 31.12.2027 r.
-→ Stawki VAT obniżone (zał. 3 i 10 ustawy VAT) oparte na PKWiU 2015 do końca 2027.
-→ WIS wydane pod PKWiU 2015 zachowują ważność do 31.12.2027.
+   (§ 2 pkt 1 rozporządzenia RM z 17.12.2025, Dz.U. 2025 poz. 1829)
+→ Stawki VAT powołujące symbole PKWiU — według PKWiU 2015 do końca 2027;
+  gdy przepis powołuje kod CN, klasyfikuj według CN (art. 5a).
+→ WIS: ważna 5 lat od dnia po doręczeniu, chyba że wcześniej wygaśnie,
+  zostanie zmieniona lub uchylona (art. 42h, 42ha) — 31.12.2027 NIE jest
+  ustawową datą ważności WIS.
 → Od 01.01.2028: obowiązkowe kody PKWiU 2025 dla celów VAT.
 ⚠️ Weryfikuj kody PKWiU w każdej sprawie WIS/stawki VAT:
    web_search: "PKWiU 2015 do 2027 VAT stawki kod [usługa/towar]"
@@ -91,6 +95,11 @@ KSeF (Krajowy System e-Faktur) — HARMONOGRAM WDROŻENIA:
     (KOREKTA 2026-12-16: było „z obrotem > 200 mln zł w 2025 r.”;
     t.j. Dz.U. 2026 poz. 1263, art. 145l; brzmienie nadane 2025/1203)
   01.04.2026: obowiązkowy dla pozostałych podatników VAT (JDG, MŚP)
+  WYŁĄCZENIA (art. 106ga ust. 2): podatnik bez siedziby i stałego miejsca
+    prowadzenia działalności w kraju (także gdy stałe miejsce nie uczestniczy
+    w transakcji), procedury szczególne z działu XII rozdz. 7, 7a i 9,
+    faktury dla konsumentów, przypadki z rozporządzenia (art. 106s),
+    podatnik zwolniony z art. 113a ust. 1
   01.01.2027: koniec okresu przejściowego z art. 145m — do 31.12.2026
     poza KSeF mógł fakturować podatnik, u którego wartość sprzedaży z VAT
     udokumentowana fakturami wystawionymi w danym miesiącu ≤ 10 000 zł;
@@ -107,7 +116,14 @@ KSeF (Krajowy System e-Faktur) — HARMONOGRAM WDROŻENIA:
   (nawet jeśli dana firma jeszcze nie wystawia w KSeF)
 
   Certyfikat wystawcy faktury: dostępny od 01.11.2025 (ważny 2 lata)
-  Tryb offline (awaryjny): umożliwia wystawienie poza systemem + przesłanie do następnego dnia roboczego
+  Tryby poza systemem — RÓŻNE terminy przesłania do KSeF:
+    offline24 (art. 106nda ust. 2) — najpóźniej następny dzień roboczy po
+      dniu wystawienia
+    niedostępność KSeF (art. 106nh ust. 2) — następny dzień roboczy po jej
+      zakończeniu
+    AWARIA ogłoszona w BIP (art. 106nf ust. 4) — 7 DNI ROBOCZYCH od jej
+      zakończenia; awaria ogłoszona w mediach (art. 106ne ust. 3) —
+      faktur się nie przesyła (art. 106nf ust. 7)
 
   Podstawa: ustawa o VAT (art. 106ga–106nh, 145l–145n) w brzmieniu
   nadanym ustawą Dz.U. 2023 poz. 1598 i ustawą z 5.08.2025 r. Dz.U. 2025
@@ -140,8 +156,10 @@ użytkownika)
     WYMAGA aktywnego certyfikatu KSeF (typu 2) po stronie
     sprzedawcy — stosowany PRZY fakturach wystawionych w trybach
     OFFLINE24 (od 1.02.2026), OFFLINE (niedostępność KSeF) i
-    AWARYJNYM — TAKIE faktury MAJĄ OBA kody jednocześnie (Kod I +
-    Kod II), NIE tylko jeden
+    AWARYJNYM — TAKIE faktury, udostępniane nabywcy poza KSeF
+    PRZED przesłaniem do systemu, MAJĄ OBA kody jednocześnie (Kod I
+    z napisem „OFFLINE” + Kod II); po nadaniu numeru KSeF — Kod I
+    z tym numerem (§ 9 rozporządzenia Dz.U. 2025 poz. 1815)
 
 ⭐⭐⭐ KLUCZOWE ZASTRZEŻENIE ZAKRESU — CAŁY POWYŻSZY MECHANIZM
 WERYFIKACJI DOTYCZY GŁÓWNIE FAKTUR B2B (dodane 2026-08-09, na
@@ -163,7 +181,8 @@ KSeF, czy tylko na firmy"):
     przez KSeF — NAWET jeśli sprzedawca DOBROWOLNIE wystawi fakturę
     w systemie, MUSI i TAK udostępnić ją konsumentowi w CZYTELNEJ
     formie (np. PDF) — zgoda konsumenta NIE JEST wymagana do
-    WYSTAWIENIA w KSeF, ALE konsument MOŻE odmówić otrzymywania
+    WYSTAWIENIA w KSeF, ALE sposób udostępnienia trzeba z nim UZGODNIĆ
+    (art. 106gb ust. 4 pkt 6), a konsument MOŻE odmówić otrzymywania
     faktur AKURAT tą drogą (prawo to NALEŻY respektować)
 
 ⭐ PRAKTYCZNY TEST ROZRÓŻNIAJĄCY B2B OD B2C: DECYDUJE PODANIE NUMERU
@@ -176,6 +195,10 @@ KSeF, czy tylko na firmy"):
     PRYWATNIE, na WŁASNY użytek (NIE w imieniu swojej firmy) —
     ŚWIADOMIE NIE PODAJĄC NIP w takiej sytuacji, TRANSAKCJA
     POZOSTAJE B2C
+  → ⛔ GRANICA TESTU: wyłączenie obejmuje tylko OSOBĘ FIZYCZNĄ
+    NIEPROWADZĄCĄ działalności (art. 106ga ust. 2 pkt 4). Nabywca inny
+    (np. spółka, fundacja) bez NIP → faktura NADAL w KSeF, udostępniona
+    w uzgodniony z nim sposób (art. 106gb ust. 4 pkt 5)
 
 ⭐ DODATKOWY WYJĄTEK (do 31.12.2026): paragony fiskalne Z NIP DO
   450 ZŁ — mogą być traktowane jako uproszczona faktura BEZ

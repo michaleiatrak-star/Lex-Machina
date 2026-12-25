@@ -1,6 +1,6 @@
 5e1c53cef20bd11af02529b65863db00173ed8a3cc7a354c1246a806d20643f9  ./NOTICE
 532165db1bcdc6a9634490d21847bb93a4f1596436b397287344d820e5beeec1  ./PORTABILITY-MANIFEST.md
-63c5f65abf48412bd7096e4f3bff0cda2bdc194c96a291ec17819db98ede926f  ./SKILL.md
+89e5d33e404c36e4dd77be6732b6edb140e14b19d7de8809faa4230c6c322dc5  ./SKILL.md
 a8894e5463f321487a6233c1b9b10f5caea8ac2a2b8a9deb9824ae245d237348  ./agents/openai.yaml
 49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee  ./assets/icon.svg
 f5adb2b1988ebfd743378091125076b20a5677ea2b478b3cb37d4f695541b082  ./benchmark/posiane-wady/README.md
@@ -12,7 +12,7 @@ ad7d21631521a47e2ba0285b4c88f1b0c2e56e63bd474b48bb86b1f1e72f8c89  ./benchmark/po
 5ffe95913b7d3e04e16c489c5fd9d712049eb527ecf29af2f9379ddbb048c2bb  ./benchmark/posiane-wady/umowy/04-matematyczna-tm.md
 26b46fbccbeaf79ae5be06a49314332f9a80e482ad2684739f4889121a60fce1  ./benchmark/posiane-wady/umowy/05-adwersarialne-injection.md
 70b200f4c7a85436d8d146204a71cda11c2ceb8ca2d0add25fd4dd1716bd7251  ./benchmark/posiane-wady/wyniki/oceny/README.md
-2d26cad2e4fb83c532a5d8893c4426e727317d0ab1a53db39d97ee0200f27160  ./references/CHANGELOG.md
+44e7a8451e91f9f4d24ce7e7641cc446bc0fe13daa6a7b8fb7afa30fb97fb00a  ./references/CHANGELOG.md
 d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/HISTORIA-ZMIAN-PLIKOW.md
 7fd2031c8b86c2537bd677bbf74c7fcf4fd35125632e5d7a7f0bbc08c8c5bf3e  ./references/generator/boilerplate-strukturalne.md
 4c32edb7768b2b6e743649b3cd51397dcda0dae609794fd0642fedd63c68c4be  ./references/generator/doktryna-uzupelnienie.md
@@ -24,7 +24,7 @@ d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/H
 e8ca84ac09b4b819b7a2d91271902ffb6714c095e9a115f0215965d40809dc21  ./references/mod-J3-dystrybucja.md
 fefbd6568e727e66b317e181a528689b44e450d018091af18a7126609fea9b2d  ./references/mod-J6-it-konsorcjum.md
 4206563fde7361f5d471eaf9579e877883e6fb6c599b11fe82d2507bed052635  ./references/mod-J9-ip-prawa-autorskie.md
-3442ad0f561a0f5e1244f01f2329b97be9416572fa5d9eafc74e18d999d18b15  ./references/mod-core-checklist.md
+2b3aef07c2d75360c940f18b920cad1ca533929b961871b1248a9168101d30d4  ./references/mod-core-checklist.md
 da697a72ff1418fceac2ea47ca8a02f98a546b73423fe1a7fb6b7f3bfc52cb3f  ./references/mod-shared-ai-act.md
 24bab538cff90afc541a92847d75a6b80002326d6f72f91fd8a11882a295d53f  ./references/mod-shared-alt-drafts.md
 00958aedd0734bf32b39ae5adc916525765efec8224c9107a3d7bac441553150  ./references/mod-shared-antywzorce-jezykowe.md

@@ -21,16 +21,26 @@
 **Znaki towarowe:** Ochrona oznaczeń odróżniających (słownych, graficznych, 3D, dźwiękowych).
 Rejestracja UPRP (Polska) lub EUIPO (UE). Czas: 10 lat (odnawialny).
 
-**Wzory przemysłowe:** Ochrona wyglądu produktu (5 × 5 = do 25 lat). Wzory użytkowe: 10 lat.
+**Wzory przemysłowe:** Ochrona wyglądu produktu (5 × 5 = do 25 lat). Wzory użytkowe: 10 lat. Wzór unijny (EUIPO): rozp. (UE) 2026/715 (od 1.07.2026; zastąpiło rozp. (WE) 6/2002).
 
 **Naruszenie IP:**
+- Sąd: sprawy własności intelektualnej — sąd okręgowy (art. 479⁹⁰ § 1 KPC); wynalazki, wzory użytkowe, programy komputerowe, topografie układów scalonych, odmiany roślin, tajemnice przedsiębiorstwa o charakterze technicznym — wyłącznie SO w Warszawie (§ 2); przymus adwokata, radcy lub rzecznika patentowego powyżej 20 000 zł (art. 87² KPC)
 - Roszczenia cywilne: patent — art. 287, znak towarowy — art. 296 p.w.p. (zaniechanie, wydanie korzyści, przy winie odszkodowanie na zasadach ogólnych albo opłata licencyjna)
 - Odpowiedzialność karna: art. 303–310 p.w.p.; podrabianie znaków — art. 305 (do 2 lat; surowiej przy stałym źródle dochodu lub znacznej wartości, ust. 3); art. 303, 304, 305 ust. 1–2 ścigane na wniosek (art. 310 ust. 1)
+
+**Postępowanie przed UPRP:**
+- Sprzeciw wobec zgłoszenia znaku: 3 miesiące od ogłoszenia, termin nieprzywracalny (art. 152¹⁷ ust. 1 p.w.p.)
+- Decyzja UPRP: wniosek o ponowne rozpatrzenie w 2 miesiące, postanowienie — 1 miesiąc (art. 244 ust. 4), potem skarga do WSA (art. 248)
+- Unieważnienie i wygaśnięcie prawa: UPRP w postępowaniu spornym (art. 255), a znaku i wzoru przemysłowego także powództwo wzajemne w sprawie o naruszenie (art. 479¹²² KPC; przy wzorze tylko unieważnienie); od decyzji co do istoty po rozprawie
+  NIE ma wniosku o ponowne rozpatrzenie (art. 256 ust. 3; wyjątek: ust. 3¹) — od razu skarga do WSA (art. 257)
 
 ## Zasady absolutne
 ```
 Patent:     Pierwszeństwo od daty zgłoszenia (not first-to-invent)
-Znak:       Nieużywanie przez 5 lat → wygaśnięcie na wniosek (art. 169 p.w.p.)
+Znak:       Brak rzeczywistego używania przez 5 lat po decyzji o udzieleniu prawa → wygaśnięcie na wniosek (art. 169 p.w.p.);
+            nie, gdy są ważne powody nieużywania albo używanie wznowiono przed wnioskiem (art. 170;
+            wznowienie w ostatnich 3 miesiącach przed wnioskiem nie liczy się, gdy przygotowania zaczęto po wiadomości o możliwym wniosku — ust. 2);
+            używania dowodzi uprawniony (art. 169 ust. 6)
 Know-how:   Ochrona przez UZNK (tajemnica przedsiębiorstwa) — bez rejestracji
 Domena:     Nie jest prawem IP — spór: sąd polubowny ds. domen albo sąd powszechny (właściwość sprawdź w regulaminie rejestru)
 ```

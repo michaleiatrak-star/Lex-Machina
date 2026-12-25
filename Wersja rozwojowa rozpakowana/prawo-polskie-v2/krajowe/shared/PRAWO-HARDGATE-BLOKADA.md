@@ -70,8 +70,8 @@ AF-2  URL wolno podać — ale WYŁĄCZNIE w jednej formie, z PEŁNYM zestawem
       aktu nie tworzy śladu audytowego, mimo formalnie poprawnego statusu):
         🎯 [CEL — RZĄD 1, NIEOTWARTE: <akt>, Dz.U. <rok> poz. <numer>
         [t.j. jeśli dotyczy], <jednostka redakcyjna>, https://...]
-      Przykład: 🎯 [CEL — RZĄD 1, NIEOTWARTE: u.p.k., Dz.U. 2024 poz. 1796,
-      art. 27 ust. 2, https://isap.sejm.gov.pl/...]
+      Przykład: 🎯 [CEL — RZĄD 1, NIEOTWARTE: u.p.k., Dz.U. 2026 poz. 1244
+      t.j., art. 27 ust. 2, https://isap.sejm.gov.pl/...]
       z jawnym zdaniem: „adres źródła docelowego; NIE został otwarty
       w tej odpowiedzi". Podanie adresu NIGDY nie podnosi statusu.
       Uzasadnienie zachowania linku: czytelnik ma prawo sprawdzić sam

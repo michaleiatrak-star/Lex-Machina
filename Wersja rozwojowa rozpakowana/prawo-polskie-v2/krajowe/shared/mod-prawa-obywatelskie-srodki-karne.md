@@ -38,7 +38,7 @@ KATALOG ŚRODKÓW KARNYCH (art. 39 KK — pełny, zamknięty):
 
   pkt 1)  Pozbawienie praw publicznych (art. 40)
   pkt 2)  Zakaz zajmowania stanowiska / wykonywania zawodu / prowadzenia DG (art. 41)
-  pkt 2a) Zakaz działalności z wychowaniem, leczeniem, edukacją małoletnich (art. 41a)
+  pkt 2a) Zakaz działalności z wychowaniem, leczeniem, edukacją małoletnich (art. 41 § 1a)
   pkt 2aa) Zakaz zajmowania stanowiska, wykonywania zawodu lub pracy w organach
           i instytucjach państwowych i samorządu terytorialnego oraz w spółkach
           z co najmniej 10% udziałem SP lub JST (art. 41 § 1aa)
@@ -60,12 +60,18 @@ OKRESY TRWANIA (art. 43 KK):
     → 1–10 lat
   Zakazy pkt 2–2b i zakaz prowadzenia pojazdów (pkt 3):
     → 1–15 lat
+    ⛔ zakaz prowadzenia pojazdów: co najmniej 3 lata przy nietrzeźwości, środku odurzającym lub ucieczce
+      (art. 42 § 2), a od 21.11.2026 także przy każdym skazaniu z art. 173 KK (art. 42 § 1b, Dz.U. 2026 poz. 1466);
+      przy skazaniu z art. 174 KK zakaz obowiązkowy bez podwyższonego minimum (§ 1c);
+      w wypadkach z art. 42 § 3–4 DOŻYWOTNIO (przy § 3, chyba że zachodzi wyjątkowy wypadek uzasadniony szczególnymi okolicznościami)
+    ⛔ zakazy z art. 41 § 1a (małoletni): także dożywotnio; przy ponownym skazaniu w warunkach
+      § 1a lub 1aa — dożywotnio obligatoryjnie (§ 1b)
   Zakaz wstępu na imprezy masowe (pkt 2c):
     → 2–6 lat
 
-  ⚠️ KLUCZOWA REGUŁA (art. 43 §2a KK):
-  Okres środka karnego NIE BIEGNIE w czasie odbywania kary poz. wolności
-  (choćby orzeczonej za inne przestępstwo). Zegar startuje po wyjściu z więzienia.
+  ⚠️ KLUCZOWA REGUŁA (art. 43 §2a KK) — ZAKAZY:
+  Okres, na który orzeczono zakazy, NIE BIEGNIE w czasie odbywania kary poz. wolności
+  (choćby orzeczonej za inne przestępstwo).
 
   ⚠️ REGUŁA §2b: Pozbawienie praw publicznych (za dane przestępstwo)
   NIE BIEGNIE w czasie odbywania kary poz. wolności za TO przestępstwo.
@@ -90,8 +96,9 @@ CO OBEJMUJE pozbawienie praw publicznych (art. 40 §1 KK):
   → Utrata orderów, odznaczeń i tytułów honorowych
   → Utrata zdolności do uzyskiwania orderów/odznaczeń/tytułów w okresie trwania
 
-  ⚠️ WAŻNE: Nie obejmuje automatycznie prawa wykonywania zawodu regulowanego
-  (np. adwokat, lekarz) — to odrębny tryb (samorząd zawodowy / przepisy szczególne)
+  ⚠️ WAŻNE: Nie jest to zakaz wykonywania zawodu, ALE ustawy zawodowe wiążą z utratą praw
+  publicznych utratę prawa do zawodu: skreślenie adwokata (art. 72 ust. 1 pkt 7 PrAdw) i radcy
+  prawnego (art. 29 pkt 4 ustawy o radcach prawnych), odwołanie notariusza (art. 16 § 1 pkt 6 PrNot)
 
 KIEDY SĄD ORZEKA (art. 40 § 2 KK — fakultatywnie; § 3 — obligatoryjnie):
   → Skazanie na karę poz. wolności ≥ 3 lata ZA PRZESTĘPSTWO popełnione
@@ -102,7 +109,11 @@ KIEDY SĄD ORZEKA (art. 40 § 2 KK — fakultatywnie; § 3 — obligatoryjnie):
 
 SKUTEK I MOMENT: od uprawomocnienia się wyroku (art. 43 §2 KK)
 
-PRZYWRÓCENIE: z upływem okresu, na który orzeczono środek (1–10 lat, art. 43 § 1 KK)
+PRZYWRÓCENIE: z upływem okresu, na który orzeczono środek (1–10 lat, art. 43 § 1 KK),
+  albo WCZEŚNIEJ: po połowie tego okresu sąd może uznać środek z art. 39 pkt 1–3 za wykonany, jeżeli skazany
+  przestrzegał porządku prawnego, a środek był wykonywany co najmniej rok (art. 84 § 1 KK). Nie dotyczy zakazów
+  z art. 41 § 1a i art. 42 § 2 oraz, od 21.11.2026 (Dz.U. 2026 poz. 1466), z art. 42 § 1b, gdy sprawca zbiegł albo
+  po zdarzeniu, a przed badaniem, spożywał alkohol lub zażywał środek odurzający (§ 2); środek dożywotni — po co najmniej 15 latach wykonywania (§ 2a)
   Nie istnieje odrębny tryb "przywrócenia praw publicznych"; zatarcie skazania (→ Blok V)
   następuje dopiero po wykonaniu środka karnego (art. 107 § 6 KK)
   ⚠️ ALE: zatarcie nie przywraca automatycznie utraconych stanowisk, funkcji
@@ -139,16 +150,20 @@ ZAKAZ dot. MAŁOLETNICH (art. 41 § 1a KK):
   pkt 2: za przestępstwo przeciwko wolności seksualnej lub obyczajności na szkodę małoletniego
   → zakaz prowadzenia działalności z wychowaniem, leczeniem, edukacją, opieką
 
-SKUTKI ZAWODOWE POZA KK:
-  Skazanie za przestępstwo umyślne → utrata uprawnień zawodowych z ustaw szczególnych:
-  → adwokat, radca prawny: skreślenie z listy; notariusz: odwołanie przez Ministra
-    Sprawiedliwości m.in. przy zakazie zawodu i utracie praw publicznych (PrNot art. 16 § 1)
+SKUTKI ZAWODOWE POZA KK (samo skazanie nie wystarcza — sprawdź przesłankę z ustawy zawodowej):
+  → adwokat: skreślenie z listy przy utracie z mocy wyroku praw publicznych lub prawa wykonywania
+    zawodu (PrAdw art. 72 ust. 1 pkt 7) albo po dyscyplinarnym wydaleniu (ust. 1a)
+  → radca prawny: skreślenie przy utracie praw publicznych albo po orzeczeniu dyscyplinarnym lub
+    wyroku o pozbawieniu prawa do zawodu (ustawa o radcach prawnych art. 29 pkt 4 i 6)
+  → notariusz: odwołanie przez Ministra Sprawiedliwości m.in. przy zakazie zawodu i utracie
+    praw publicznych (PrNot art. 16 § 1 pkt 5–6)
   → sędzia: utrata urzędu z mocy prawa przy pozbawieniu praw publicznych lub zakazie
     zajmowania stanowiska sędziego (PUSP art. 68 § 2)
-  → lekarz: postępowanie dyscyplinarne (ustawa o zawodzie lekarza)
+  → lekarz: odpowiedzialność zawodowa przed samorządem (ustawa o izbach lekarskich, Dz.U. 2021 poz. 1342, art. 53)
   → funkcjonariusz publiczny: zwolnienie ze służby (pragmatyki służbowe)
-  ⚠️ Te skutki są NIEZALEŻNE od środka karnego z KK — obowiązują nawet bez art. 41!
-  ⚠️ Nie znikają z chwilą zatarcia skazania (odrębne podstawy prawne)
+  ⚠️ Skreślenie, odwołanie i utrata urzędu wynikają zwykle ze środka karnego (art. 40 lub 41 KK);
+    niezależnie od niego może zapaść orzeczenie DYSCYPLINARNE
+  ⚠️ Zatarcie skazania nie uchyla orzeczenia dyscyplinarnego (odrębna podstawa prawna)
 ```
 
 ---
@@ -186,6 +201,8 @@ TERMINY — z mocy prawa (automatycznie, bez wniosku):
 
   KARA Z WARUNKOWYM ZAWIESZENIEM (art. 76 § 1):
   → Jeśli nie zarządzono wykonania: 1 rok od zakończenia okresu próby (art. 76 § 1 KK)
+  → ⛔ nie przed wykonaniem, darowaniem albo przedawnieniem wykonania orzeczonej grzywny, środka karnego,
+    przepadku lub środka kompensacyjnego ani przed wykonaniem środka zabezpieczającego (art. 76 § 2 KK)
   ⚠️ CZĘSTY BŁĄD: nie po zakończeniu próby, lecz rok PO jej zakończeniu!
 
   WARUNKOWE UMORZENIE (art. 66–68 KK; art. 14 ustawy o KRK):
@@ -205,6 +222,11 @@ WARUNEK BLOKUJĄCY (art. 107 §6 KK — WAŻNE):
   Grzywna zapłacona po 1 roku, zakaz trwa jeszcze 4 lata → rok od zapłaty minie wcześniej,
   więc zatarcie nastąpi z chwilą wykonania (upływu) zakazu, bez dodatkowego roku.
 
+WIĘCEJ SKAZAŃ (art. 108 KK):
+  Skazanie za dwa lub więcej przestępstw niepozostających w zbiegu albo ponowne przestępstwo po
+  rozpoczęciu, lecz przed upływem okresu zatarcia → dopuszczalne TYLKO JEDNOCZESNE zatarcie
+  wszystkich skazań (wcześniejsze skazanie „czeka" na ostatnie)
+
 WYJĄTEK BEZ ZATARCIA (art. 106a KK):
   NIE PODLEGA ZATARCIU skazanie na bezwzględną karę poz. wolności za:
   → Przestępstwa przeciwko wolności seksualnej i obyczajności
@@ -223,11 +245,12 @@ TRYBY ZATARCIA — 3 drogi:
 ```
 CO PRZYWRACA ZATARCIE (FIKCJA ART. 106 KK):
   ✅ Status "niekaranego" w sensie prawnym
-  ✅ Czynne i bierne prawa wyborcze (jeśli były utracone przez środek karny)
+  ✅ Prawa wyborcze ograniczone wskutek skazania (prawa odebrane środkiem karnym wracają już
+     z upływem okresu, na który go orzeczono — Blok III)
   ✅ Możliwość kandydowania do funkcji publicznych
   ✅ Usunięcie danych z KRK
   ✅ Brak obowiązku ujawniania skazania w oświadczeniach "czy byłeś karany"
-     (z wyjątkami ustawowymi — patrz niżej)
+     (wyjątek: skazania niepodlegające zatarciu — art. 106a KK)
 
 CO NIE WRACA AUTOMATYCZNIE — WYMAGA ODRĘBNYCH CZYNNOŚCI:
   ❌ Stanowisko pracy / funkcja publiczna: nowe mianowanie / powołanie
@@ -236,15 +259,14 @@ CO NIE WRACA AUTOMATYCZNIE — WYMAGA ODRĘBNYCH CZYNNOŚCI:
   ❌ Uprawnienia zawodowe (lekarz, adwokat itd.): tryb samorządu zawodowego
      — zatarcie skazania z KK nie uchyla decyzji dyscyplinarnej
 
-WYJĄTKI OD ZASADY NIEUJAWNIANIA PO ZATARCIU:
-  Mimo zatarcia skazania, informacja o nim MUSI być ujawniana przy:
-  → Ubieganiu się o pracę w wybranych zawodach (ustawa o KRK + przepisy szczególne):
-    sędzia, prokurator, adwokat, notariusz, komornik, funkcjonariusz Policji/ABW/CBA,
-    żołnierz zawodowy, funkcjonariusz służby więziennej
-  → Postępowania o nadanie obywatelstwa lub wizy
-  → Postępowania karne — dla celów recydywy (art. 64 KK — zatarcie usuwa przesłankę!)
-  ⚠️ Po zatarciu: dla celów art. 64 KK sprawca traktowany jest jako niekarany
-    → poprzednie skazanie nie może być podstawą recydywy po zatarciu!
+PO ZATARCIU SKAZANIA NIE UJAWNIA SIĘ:
+  Skazanie uważa się za niebyłe, a dane usuwa się z KRK (art. 106 KK, art. 14 ust. 1 ustawy o KRK).
+  → Co do zasady dotyczy to także naboru do zawodów prawniczych i służb oraz spraw o obywatelstwo: na pytanie
+    o karalność osoba może odpowiedzieć, że nie była karana
+  → Wyjątek: skazania, które nie podlegają zatarciu (art. 106a KK)
+  ⚠️ Warunek niekaralności to nie to samo co np. nieskazitelny charakter — organ może oceniać
+    samo zachowanie według ustawy szczególnej; sprawdź jej treść
+  ⚠️ Recydywa (art. 64 KK): po zatarciu poprzednie skazanie nie może być jej podstawą
 
 REJESTR SPRAWCÓW PRZESTĘPSTW NA TLE SEKSUALNYM (RSPS):
   Odrębna baza — bez możliwości zatarcia dla sprawców z art. 106a KK
@@ -272,7 +294,9 @@ KONSTYTUCJA RP art. 62 ust. 2 — wyłączenia prawa wyborczego:
 PRAWO WYBORCZE a TYMCZASOWE ARESZTOWANIE:
   Skazany/aresztowany NIE traci prawa wyborczego automatycznie.
   Tymczasowe aresztowanie ≠ skazanie → prawo do głosowania zachowane!
-  (Głosowanie korespondencyjne / komisja w ZK — Kodeks wyborczy art. 62 i n.)
+  (Odrębny obwód głosowania w zakładzie karnym i areszcie śledczym, gdy przebywa tam co najmniej
+  15 wyborców — Kodeks wyborczy art. 12 § 4; głosowanie korespondencyjne w tych obwodach jest
+  wyłączone — art. 53a § 4)
 
 CZYNNE PRAWO WYBORCZE (prawo głosowania) — odzyskanie:
   → Z upływem okresu, na który orzeczono pozbawienie praw publicznych (art. 43 § 1 KK)
@@ -283,7 +307,7 @@ BIERNE PRAWO WYBORCZE (prawo kandydowania) — dodatkowe ograniczenia:
   poz. wolności za przestępstwo umyślne ścigane z oskarżenia publicznego lub umyślne skarbowe
   (w wyborach wójta wystarcza samo skazanie, bez względu na rodzaj kary).
   → dotyczy PRZED zatarciem; po zatarciu ograniczenie odpada
-  → Wyjątek: zawody wymagające niekaralności (patrz Blok VI)
+  → Skazania niepodlegające zatarciu (art. 106a KK) ograniczają prawo wybieralności stale
 ```
 
 ---
@@ -294,16 +318,19 @@ BIERNE PRAWO WYBORCZE (prawo kandydowania) — dodatkowe ograniczenia:
 Weryfikacja: KK art. 43ba–43bb (Dz.U. 2026 poz. 1342 t.j.)
 
 POZBAWIENIE STOPNIA WOJSKOWEGO:
-  Sąd MOŻE orzec degradację w razie skazania za przestępstwo umyślne, jeżeli rodzaj czynu,
+  Dotyczy osoby, która w czasie czynu była żołnierzem, żołnierzem rezerwy lub w stanie spoczynku
+  (art. 43bb KK). Sąd MOŻE orzec degradację w razie skazania za przestępstwo umyślne, jeżeli rodzaj czynu,
   sposób i okoliczności popełnienia wskazują, że sprawca utracił właściwości wymagane
   do posiadania stopnia wojskowego (art. 43ba § 2 KK)
 
 POWRÓT DO STOPNIA SZEREGOWEGO:
   → Następuje z mocy orzeczenia; wpływ na emerytury wojskowe, legitymacje itd.
 
-PRZYWRÓCENIE STOPNIA (KK tego nie reguluje; sprawdź art. 142 i nast. ustawy o obronie Ojczyzny):
+PRZYWRÓCENIE STOPNIA (KK tego nie reguluje; art. 142 ust. 3–5 ustawy o obronie Ojczyzny, Dz.U. 2026 poz. 1730):
   → Zatarcie skazania z KK automatycznie NIE przywraca stopnia wojskowego!
-  → Wymagana odrębna decyzja administracyjna MON
+  → Uchylenie wyroku: żołnierz odzyskuje stopień (ust. 3)
+  → W innych wypadkach decyzja MON za szczególne osiągnięcia lub zasługi; po pozbawieniu praw
+    publicznych nie wcześniej niż po upływie czasu trwania środka (ust. 4–5)
 ```
 
 ---

@@ -2,11 +2,12 @@
 
 **Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
 **Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany)).
-**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27).
+**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
 **Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 19a, 20, 23c–23e, 23g–23i (dodane), 42d, 42f, 42i, 42j, 47c, 59b, 87a, 106, 154a (dodany), 188, 188e; 2025/1537 od 2026-07-01 — art. 20 ust. 10d, 23, 23f (dodany); 2025/1739 od 2026-01-01 — art. 97, 116, 132d (dodany); 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49 (uchylony), 50, 51, 188e, 240 (uchylony); 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a; 2026/986 [OD 2027-02-08: 2026/986] — art. 189b (dodany); 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 od 2026-12-19 — art. 48, 97; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 97, 131d; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97; 2026/1713 [OD 2026-12-31: 2026/1713] — art. 3, 11, 12, 15 (ust. 2a uchyl.), 31da (uchyl.), 31ha, 31t, 42b, 42d ust. 3, 4, 4a, 4b (dod.), 17, 18, 42f, 42h (uchyl.), 42i, 44, 47j–47r (dod.: OECR), 50a, 54, 61i, 66, 67, 72, 73, 75, 77, 97, 102, 108, 118, 123, 132, 138, 149, 159, 159a, 188c; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 47c ust. 1 pkt 16–17 (dodane); 2026/1713 [OD 2027-09-17: 2026/1713] — art. 81; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 42d ust. 5 pkt 3, ust. 25 (uchyl.), 42ia (dod.: refundacja wg koordynacji); przejściowe art. 7–10 ustawy 2026/1713).
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
 **Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399 (przyszłe ujęte w t.j.: 2026/1123 [OD 2027-09-01: 2026/1123] — art. 103 ust. 1 pkt 10, art. 103 ust. 1 pkt 11 (dodany), art. 103 ust. 2 pkt 2).
-**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19).
+**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19; przyszłe ujęte w t.j.: 2025/1716 [OD 2031-01-01: 2025/1716] — art. 17 ust. 2 pkt 3 (uchylony), 17 ust. 4 (uchylony), 20 ust. 2a (dodany), 43).
+**Akt:** UBK (ustawa o badaniach klinicznych produktów leczniczych stosowanych u ludzi) — t.j. Dz.U. 2026 poz. 2.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -31,8 +32,8 @@ Produkt leczniczy = substancja lub mieszanina substancji, o właściwościach:
 Kategorie:
   • Produkt leczniczy wydawany na receptę (Rx)
   • Produkt leczniczy wydawany bez recepty (OTC)
-  • Produkt leczniczy weterynaryjny
-  • Badany produkt leczniczy (w badaniu klinicznym)
+  • Produkt leczniczy weterynaryjny — dopuszczenie do obrotu: rozp. (UE) 2019/6 (art. 5), stosowane bezpośrednio
+  • Badany produkt leczniczy (w badaniu klinicznym) — ustawa o badaniach klinicznych (Dz.U. 2026 poz. 2 t.j.) + rozp. (UE) 536/2014, nie PF
   • Immunologiczny produkt leczniczy (szczepionki)
   • Radiofarmaceutyk
   • Lek recepturowy i apteczny
@@ -74,7 +75,11 @@ Dopuszczenie do obrotu bez pozwolenia dla:
   → wyłączenia (ust. 3): odmowa lub cofnięcie pozwolenia; dostępny odpowiednik (ta sama
     substancja, dawka i postać)
 Klęska żywiołowa / inne zagrożenie: czasowe dopuszczenie przez ministra zdrowia (ust. 8)
-Organ właściwy: minister zdrowia, NIE Prezes URPL; tryb elektroniczny (SOID) — sprawdź komunikat MZ
+Samo sprowadzenie: recepta i potwierdzone zapotrzebowanie — art. 4 ust. 1–2 nie przewiduje decyzji ministra ani
+  Prezesa URPL; obsługa elektroniczna (SOID) — sprawdź komunikat MZ
+REFUNDACJA takiego leku (osobno): wniosek pacjenta do ministra zdrowia, zgoda w 30 dni, zawieszenie na czas
+  rekomendacji Prezesa AOTMiT; po zgodzie opłata ryczałtowa za opakowanie (art. 39 ust. 1–3a ustawy refundacyjnej,
+  Dz.U. 2026 poz. 253)
 ```
 
 ---
@@ -87,7 +92,7 @@ Organ właściwy: minister zdrowia, NIE Prezes URPL; tryb elektroniczny (SOID) �
 Wytwarzanie i import produktów leczniczych wymaga zezwolenia GŁÓWNEGO INSPEKTORA
 FARMACEUTYCZNEGO (art. 38 ust. 1–2 PF).
 
-WYJĄTKI (art. 38 ust. 1 pkt 1 PF — weryfikuj):
+NIE WYMAGA tego zezwolenia (art. 38 ust. 1 nie ma punktów ani listy wyjątków; por. art. 2 pkt 10 i 12, art. 3 ust. 4):
   → apteki sporządzające leki recepturowe i apteczne
   → podmioty lecznicze wytwarzające produkty radiofarmaceutyczne na własne potrzeby
 
@@ -97,11 +102,11 @@ Wymogi dla wytwórcy:
   → system zarządzania jakością (QMS)
   → dokumentacja techniczna i rejestracyjna
 
-GMP = Dobra Praktyka Wytwarzania (art. 2 pkt 13 PF)
+GMP = Dobra Praktyka Wytwarzania (art. 2 pkt 7 PF)
   → gwarantuje że produkt wytwarzany i kontrolowany zgodnie z wymaganiami
   → weryfikacja przez GIF w toku inspekcji
 
-Zwolnienie serii = poświadczenie przez Osobę Wykwalifikowaną (art. 2 pkt 47a PF)
+Zwolnienie serii = poświadczenie przez Osobę Wykwalifikowaną (art. 2 pkt 44 PF)
 ```
 
 ### Substancje czynne (API) — rozdział 3a PF
@@ -130,8 +135,9 @@ DEFINICJA REKLAMY (art. 52 ust. 1 PF — weryfikuj):
 NIE JEST REKLAMĄ (art. 52 ust. 3 PF):
   → oznakowanie opakowania i ulotka dla pacjenta
   → korespondencja z odpowiedzią na pytanie o konkretny produkt
-  → informacje o cenach i wykazach zamieszczone w hurtowniach/aptekach
-  → ostrzeżenia zdrowotne i kampanie zdrowotne
+  → katalogi handlowe i listy cenowe zawierające WYŁĄCZNIE nazwę, dawkę, postać i cenę
+  → informacje o zdrowiu i chorobach — tylko gdy nie odnoszą się NAWET POŚREDNIO do produktów
+    leczniczych (pkt 5)
 ```
 
 ### Reklama kierowana do publiczności (OTC)
@@ -139,10 +145,13 @@ NIE JEST REKLAMĄ (art. 52 ust. 3 PF):
 ```
 DOPUSZCZALNA TYLKO DLA: produktów leczniczych wydawanych bez recepty (OTC)
 
-OBLIGATORYJNE ELEMENTY reklamy (art. 53 PF — weryfikuj aktualne brzmienie):
+OBLIGATORYJNE ELEMENTY reklamy (rozporządzenie MZ na podst. art. 59 pkt 2 PF; art. 53 określa
+zasady: niewprowadzanie w błąd, zakaz korzyści za nabycie, zakaz kierowania do dzieci):
   → nazwa produktu leczniczego
-  → wskazania terapeutyczne (ogólne)
-  → wymagane ostrzeżenie: "Przed użyciem zapoznaj się z ulotką..." (dokładne brzmienie weryfikuj)
+  → nazwa powszechnie stosowana substancji czynnej, dawka lub stężenie, postać farmaceutyczna, wskazania
+    terapeutyczne, podmiot odpowiedzialny (§ 6 rozp. Dz.U. 2023 poz. 1648 ze zm. 2026/910)
+  → ostrzeżenie "To jest lek. Dla bezpieczeństwa stosuj go zgodnie z ulotką dołączoną do opakowania. …" w jednym
+    z trzech wariantów, zmienianym przy każdej nowej reklamie (§ 7–9); dawna formuła "Przed użyciem…" nieaktualna
 
 BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
   → sugerowanie że produkt jest suplementem diety lub kosmetykiem
@@ -151,17 +160,20 @@ BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
   → prezentowanie przez osoby znane publicznie, naukowców, osoby z wykształceniem medycznym
     lub farmaceutycznym (także sugerujące je) albo odwołanie do ich zaleceń (art. 55 ust. 1)
   → reklama do publicznej wiadomości leków Rx, odurzających i psychotropowych oraz refundowanych,
-    także o identycznej nazwie (art. 57 ust. 1–1a)
+    także o identycznej nazwie (art. 57 ust. 1–1a); wyjątek: szczepienia ochronne z komunikatu GIS (ust. 2)
 ```
 
 ### Reklama kierowana do profesjonalistów (HCP)
 
 ```
-DOPUSZCZALNA DLA: leków Rx i OTC, kierowana do lekarzy, farmaceutów, ratowników
+DOPUSZCZALNA DLA: leków Rx i OTC, kierowana WYŁĄCZNIE do osób uprawnionych do wystawiania recept
+  lub prowadzących obrót produktami leczniczymi (art. 52 ust. 2 pkt 2); inni odbiorcy, także
+  ratownicy bez takich uprawnień = reklama publiczna (dla Rx zakazana, art. 57)
 
 WYMOGI (art. 56–58 PF — weryfikuj):
   → informacja zgodna z ChPL (Charakterystyką Produktu Leczniczego)
-  → nazwa produktu, ChPL, data zatwierdzenia, data reklamy
+  → nazwa produktu, ChPL, data zatwierdzenia, data reklamy; kategoria dostępności, a dla leków refundowanych
+    cena urzędowa detaliczna i maksymalna dopłata pacjenta (art. 54 ust. 1)
   → zakaz korzyści, prezentów i wycieczek; wyjątek: przedmioty do 100 zł związane z praktyką,
     ze znakiem firmy lub produktu (art. 58 ust. 1 i 3)
   → zakaz uzależniania korzyści od ilości przepisywanych recept
@@ -175,13 +187,16 @@ ZAKAZ: reklamy produktów w trakcie badań klinicznych (bez zatwierdzonego pozwo
 ### Nadzór nad reklamą
 
 ```
-Organ nadzoru: Główny Inspektor Farmaceutyczny (GIF) — art. 62 PF
+Organ nadzoru: Główny Inspektor Farmaceutyczny (GIF), dla produktów weterynaryjnych Główny Lekarz
+  Weterynarii — art. 62 ust. 1 PF
 Decyzje (art. 62 ust. 2): zaprzestanie reklamy, publikacja decyzji i sprostowania, usunięcie
   naruszeń; pkt 1 i 3 z rygorem natychmiastowej wykonalności (ust. 3)
-Sankcje: GRZYWNA KARNA — art. 128 (korzyści wbrew art. 58) i art. 129 (reklama nieuprawniona,
-  leku niedopuszczonego, Rx, niewykonanie decyzji). Kara pieniężna do 1 000 000 zł
-  (od 2026-12-03, 2026/1518; wcześniej do 50 000 zł) dotyczy
-  reklamy APTEKI (art. 94a, 129b — nakłada WIF); art. 127 nie dotyczy reklamy.
+Sankcje: GRZYWNA KARNA — art. 128 (korzyści wbrew art. 58) , art. 129 (reklama nieuprawniona,
+  leku niedopuszczonego, niezgodna z ChPL, niewykonanie decyzji) i art. 129a (publiczna reklama Rx,
+  odurzających, refundowanych; próbki dla nieuprawnionych). Reklama APTEKI: od 2026-12-03 (2026/1518)
+  DOZWOLONA z ograniczeniami art. 94a ust. 1b (m.in. bez korzyści za zakup, bez kierowania do osób
+  do 18 lat, bez osób znanych); kara pieniężna do 1 000 000 zł tylko za naruszenie ust. 1a lub 1b
+  albo niewykonanie decyzji (art. 129b — nakłada WIF; wcześniej pełny zakaz, do 50 000 zł); art. 127 nie dotyczy reklamy.
 ```
 
 ---
@@ -213,10 +228,12 @@ OGRANICZENIA ANTYKONCENTRACYJNE (art. 99 ust. 3 PF — weryfikuj aktualne brzmie
 KRYTERIA GEOGRAFICZNO-DEMOGRAFICZNE (art. 99 ust. 3b i 3d PF):
   → zezwolenie wydaje się, gdy ŁĄCZNIE: co najmniej 3000 mieszkańców gminy na aptekę I co najmniej
     500 m do najbliższej apteki (niespełnienie JEDNEGO warunku = odmowa)
-  → nie stosuje się m.in. przy odległości co najmniej 1000 m i przy nabyciu całej apteki (ust. 3d)
+  → nie stosuje się przy odległości co najmniej 1000 m, przy nabyciu całej apteki OD SPADKOBIERCY posiadacza
+    zezwolenia bez zmiany adresu i dla uczelni (ust. 3d); ponadto minister może zgodzić się na
+    pominięcie kryteriów (ust. 3e–3h)
 
 PRZENIESIENIE ZEZWOLENIA (art. 104a PF):
-  → możliwe przy sprzedaży całej apteki (zorganizowana część przedsiębiorstwa)
+  → możliwe przy nabyciu CAŁEJ apteki w rozumieniu art. 55¹ KC od adresata zezwolenia
   → nabywca musi spełniać wymogi Apteki dla Aptekarza
   → apteka musi pozostać w tym samym lokalu
   → organ: WIF na wniosek
@@ -230,7 +247,8 @@ TRYB ODWOŁAWCZY: odwołanie do GIF → skarga do WSA → NSA
 ```
 WIF COFA (obligatoryjnie, ust. 1): obrót produktami niedopuszczonymi; naruszenie art. 86a
   (znikoma waga — można odstąpić, ust. 1b); utrata prawa wykonywania zawodu przez farmaceutę
-  uniemożliwiająca prowadzenie apteki. Także ust. 1a (art. 101 pkt 3).
+  uniemożliwiająca prowadzenie apteki. Także ust. 1a (art. 101 pkt 3) i ust. 2a (przejęcie kontroli
+  wbrew art. 99 ust. 3aa — zezwolenia w liczbie niezbędnej, od wydanych najpóźniej).
 WIF MOŻE COFNĄĆ (ust. 2), m.in.:
   → nieusunięcie uchybień wskazanych w decyzji; utrudnianie kontroli; uporczywe niezaspokajanie potrzeb
   → nieuruchomienie w 4 miesiące od zezwolenia albo przerwa co najmniej 6 miesięcy (pkt 4)
@@ -244,7 +262,8 @@ WIF MOŻE COFNĄĆ (ust. 2), m.in.:
 ```
 Obowiązkowe zatrudnienie osoby odpowiedzialnej za prowadzenie apteki.
 Wymagania: farmaceuta z co najmniej 5-letnim stażem w aptece
-           LUB specjalizacja (farmacja apteczna, kliniczna, farmakologia) + 2 lata stażu (ust. 2 pkt 1)
+           LUB specjalizacja (farmacja apteczna, kliniczna, farmakologia) + 2 lata stażu (ust. 2 pkt 1); ŁĄCZNIE z ustawicznym rozwojem
+           zawodowym, obowiązkami członka samorządu i rękojmią (pkt 2–4)
 Odpowiedzialność: za przestrzeganie prawa farmaceutycznego w aptece
 ```
 
@@ -265,8 +284,9 @@ Obrót pozaapteczny: sklepy zielarsko-medyczne, specjalistyczne zaopatrzenia
 ### Zezwolenie i wymogi GDP (art. 74–85a PF)
 
 ```
-Obrót hurtowy: WYŁĄCZNIE przez hurtownie farmaceutyczne (art. 65 ust. 1 PF)
-Organ: Główny Inspektor Farmaceutyczny (GIF)
+Obrót hurtowy: WYŁĄCZNIE przez hurtownie farmaceutyczne (art. 72 ust. 1 PF; wyjątki ust. 8)
+Organ: Główny Inspektor Farmaceutyczny (GIF); hurtownie weterynaryjne — Główny Lekarz Weterynarii
+  (art. 74 ust. 1–3)
 
 Wymogi dla hurtowni:
   → pomieszczenia i wyposażenie zgodne z GDP (Dobra Praktyka Dystrybucji)
@@ -274,7 +294,7 @@ Wymogi dla hurtowni:
   → rejestracja dostaw i sprzedaży — pełna identyfikowalność serii
   → zakaz dystrybucji produktów leczniczych nieznanego pochodzenia
 
-GDP = Dobra Praktyka Dystrybucji — Wytyczne Komisji 2013/C 343/01 (nie rozporządzenie); definicja: art. 2 pkt 4 PF
+GDP = Dobra Praktyka Dystrybucji — rozporządzenie MZ (t.j. Dz.U. 2022 poz. 1287, zm. 2026/693; bez produktów weterynaryjnych) i Wytyczne Komisji 2013/C 343/01; definicja: art. 2 pkt 4 PF
   → transport w odpowiednich warunkach temperaturowych
   → weryfikacja autentyczności produktów (FMD — Falsified Medicines Directive)
 

@@ -1,7 +1,7 @@
 # KC — część 8: dzikie mieszkanie/samowolne zajęcie pustostanu, powiązania
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
 
 > Część modułu `mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md`
@@ -27,7 +27,8 @@ BRAK DEFINICJI USTAWOWEJ "PUSTOSTANU" w polskim prawie — potocznie:
   lokal nieużywany/niezamieszkany, którym nikt widocznie się nie
   interesuje
 
-WŁAŚCICIEL NIE MOŻE SAMODZIELNIE USUNĄĆ "DZIKIEGO LOKATORA" —
+WŁAŚCICIEL NIE MOŻE SAMODZIELNIE USUNĄĆ "DZIKIEGO LOKATORA" (poza
+  niezwłocznym przywróceniem posiadania bez przemocy — art. 343 § 2 KC, niżej) —
   ⭐ KLUCZOWY MECHANIZM OCHRONNY (art. 193 KK — naruszenie miru
   domowego): "Kto wdziera się do cudzego domu, mieszkania, lokalu,
   pomieszczenia albo ogrodzonego terenu albo WBREW ŻĄDANIU osoby
@@ -43,11 +44,16 @@ WŁAŚCICIEL NIE MOŻE SAMODZIELNIE USUNĄĆ "DZIKIEGO LOKATORA" —
     (art. 190a KK) lub zniszczenie mienia
   → RYZYKO DLA WŁAŚCICIELA: "dziki lokator" usunięty siłą MOŻE
     wygrać CYWILNY proces o PRZYWRÓCENIE POSIADANIA (mimo że
-    PIERWOTNIE nie miał żadnego prawa do lokalu!) — paradoksalnie
+    PIERWOTNIE nie miał żadnego prawa do lokalu!; roszczenie wygasa po ROKU od naruszenia i nie
+    przysługuje, gdy prawomocne orzeczenie stwierdziło zgodność nowego stanu z prawem — art. 344 KC) — paradoksalnie
     WZMACNIA to jego pozycję kosztem właściciela, który wziął prawo
     "we własne ręce"
 
-JEDYNA LEGALNA DROGA: POSTĘPOWANIE SĄDOWE o EKSMISJĘ — podstawa
+⚠️ WYJĄTEK — art. 343 § 2 KC: posiadacz nieruchomości może NIEZWŁOCZNIE po samowolnym naruszeniu
+  posiadania przywrócić stan poprzedni własnym działaniem, bez przemocy wobec osób. Gdy działanie
+  nie jest już niezwłoczne, ta możliwość odpada; oceń ryzyko z art. 191 § 1a i 193 KK
+
+GDY DOZWOLONA SAMOPOMOC NIE WCHODZI JUŻ W GRĘ: POSTĘPOWANIE SĄDOWE o EKSMISJĘ — podstawa
   cywilnoprawna: art. 222 §1 KC (roszczenie WINDYKACYJNE) —
   właściciel żąda WYDANIA rzeczy od osoby WŁADAJĄCEJ NIĄ bez
   SKUTECZNEGO tytułu prawnego. W pozwie: żądanie opróżnienia,
@@ -61,7 +67,9 @@ JEDYNA LEGALNA DROGA: POSTĘPOWANIE SĄDOWE o EKSMISJĘ — podstawa
   Warszawa-Praga (IV Ca 2244/16, 23.07.2019): "eksmisja stanowi najdalej idące – bo
   nieodwracalne ograniczenie prawa do domu (mieszkania)", a ograniczeniem
   jest już samo ZAGROŻENIE eksmisją — NIE wystarczy stwierdzić "brak
-  tytułu prawnego = eksmisja zasądzona" bez dalszej analizy
+  tytułu prawnego = eksmisja zasądzona" bez dalszej analizy. Sprawa
+  dotyczyła rodziny mieszkającej w lokalu ponad 40 lat, nie samowolnego
+  zajęcia; oddalenie powództwa z art. 5 KC sąd dopuścił tylko "w wyjątkowych sytuacjach"
 
 WYŁĄCZENIA Z OCHRONY PRZYSŁUGUJĄCEJ "ZWYKŁYM" LOKATOROM (dziki
   lokator NIE KORZYSTA z tych przywilejów):
@@ -96,13 +104,14 @@ KTÓRY próbuje wyeliminować NIECHCIANEGO lokatora POZA drogą sądową):
 ```
 ⭐⭐⭐ ISTOTA: ODRĘBNY typ przestępstwa ZMUSZANIA (art. 191 §1a KK) —
   penalizuje SZCZEGÓLNE postaci UTRUDNIANIA innej osobie
-  KORZYSTANIA z zajmowanego LOKALU mieszkalnego, ukierunkowane NA
-  zmuszenie jej DO opuszczenia lokalu — KARA: pozbawienie WOLNOŚCI
-  DO 3 LAT
+  KORZYSTANIA z zajmowanego LOKALU mieszkalnego, podejmowane w celu
+  zmuszenia do określonego działania, zaniechania lub znoszenia (np. opuszczenia
+  lokalu, ale też zapłaty) — KARA: pozbawienie WOLNOŚCI DO 3 LAT;
+  ściganie NA WNIOSEK pokrzywdzonego (art. 191 § 3 KK)
 
 ⭐⭐ PRZYKŁADOWE ZACHOWANIA obejmowane przepisem (potwierdzone W
   praktyce ORZECZNICZEJ: SR w Nowym Dworze Maz. z 22.11.2018, II K 292/18, SAOS 372751;
-  SO w Piotrkowie Tryb. z 28.08.2020, IV Ka 332/20, SAOS 424038):
+  SO w Piotrkowie Tryb. z 9.09.2020, IV Ka 332/20, SAOS 424038):
   WYŁĄCZANIE prądu LUB ogrzewania, ODCINANIE dostępu DO wody,
   DEMONTAŻ okien, ZAMUROWYWANIE wejścia, ⭐⭐⭐ WYMIANA ZAMKÓW BEZ
   ZGODY lokatora — ⭐ WŁADZTWO faktyczne NAD mieszkaniem NALEŻY DO
@@ -113,7 +122,8 @@ KTÓRY próbuje wyeliminować NIECHCIANEGO lokatora POZA drogą sądową):
   domowego): kara DO 1 ROKU — obejmuje WTARGNIĘCIE do CUDZEGO
   mieszkania ALBO niezastosowanie SIĘ do żądania OPUSZCZENIA go
   przez OSOBĘ uprawnioną (np. GDY samotny lokator SAM wzywa POLICJĘ
-  na WŁAŚCICIELA, który WSZEDŁ bez zgody)
+  na WŁAŚCICIELA, który WSZEDŁ bez zgody); ściganie na WNIOSEK
+  pokrzywdzonego (§ 2)
 
 ⭐⭐⭐ ORZECZNICTWO SN — GENEZA przepisu: postanowienie SN Z 22.11.2000
   r. (V KKN 302/98): "W sytuacji, GDY istnieją odpowiednie PROCEDURY
@@ -173,8 +183,8 @@ PRZENIESIONA do dedykowanego modułu:
   → view dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-rzeczy-znalezione-zasiedzenie.md
   Skrót: nieruchomość 20 lat (dobra wiara) / 30 lat (zła wiara),
   ruchomość 3 lata (dobra wiara) — PEŁNE kryteria dobrej/złej wiary,
-  doliczanie posiadania poprzednika (art. 176 KC), ograniczenie dla
-  nieruchomości rolnych (300 ha, rolnik indywidualny), procedura
+  doliczanie posiadania poprzednika (art. 176 KC), dawne ograniczenie dla
+  nieruchomości rolnych (300 ha, rolnik indywidualny; art. 172 § 3 KC uchylony od 5.10.2023), procedura
   (sąd rejonowy, nieprocesowe, art. 609-610 KPC) — patrz moduł wyżej,
   NIE duplikuj tutaj.
 

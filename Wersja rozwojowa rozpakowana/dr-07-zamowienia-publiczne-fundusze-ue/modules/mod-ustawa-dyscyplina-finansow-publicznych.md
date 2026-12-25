@@ -19,8 +19,11 @@
 **Weryfikacja w ELI (RZĄD 1) przed kazdy cytowaniem.**
 
 ## Zakres podmiotowy
-Odpowiada: kierownik jednostki sektora finansow publicznych, glowny ksiegowy,
-pracownicy odpowiedzialni za gosp. finansowa, czlonkowie zarzadow i rad nadzorczych JST
+Odpowiadaja (art. 4 ust. 1): osoby wchodzace w sklad organu wykonujacego budzet lub plan
+finansowy jednostki sektora finansow publicznych albo zarzadzajacego jej mieniem; kierownicy
+jednostek; pracownicy, ktorym powierzono obowiazki z naruszeniem ktorych wiaze sie czyn; osoby
+dzialajace w imieniu podmiotu spoza sektora, ktoremu przekazano srodki publiczne.
+Projekty UE: takze osoby z art. 4a
 
 ## Naruszenia dyscypliny (art. 5-18c) — ✅ odczyt ELI 2026-12-23
 ```
@@ -28,6 +31,7 @@ Art. 5:   Nieustalenie, niepobranie, niedochodzenie albo bezpodstawne umorzenie 
 Art. 6:   Nieprzekazanie w terminie dochodow do budzetu
 Art. 7:   Przeznaczenie dochodow jednostki budzetowej na jej wydatki
 Art. 8-9: Dotacje — udzielenie, rozliczenie, wykorzystanie niezgodne z przeznaczeniem, zwrot
+Art. 10:  Zmiana budzetu lub planu bez upowaznienia lub z jego przekroczeniem
 Art. 11:  Wydatek bez upowaznienia, z jego przekroczeniem lub z naruszeniem przepisow
 Art. 12:  Rezerwa na inny cel niz w decyzji
 Art. 13:  Srodki unijne i zagraniczne
@@ -35,16 +39,21 @@ Art. 14:  Skladki ZUS, zdrowotne, FP, FGSP, PFRON, Fundusz Solidarnosciowy nieop
 Art. 15:  Zaciagniecie lub zmiana zobowiazania bez upowaznienia lub z jego przekroczeniem
 Art. 16:  Niewykonanie zobowiazania w terminie, skutkujace odsetkami, karami, oplatami
 Art. 17:  Zamowienia publiczne
+Art. 17a: Umowa koncesji na roboty budowlane lub uslugi
 Art. 18:  Inwentaryzacja i sprawozdania
+Art. 18a: Audyt wewnetrzny
 Art. 18b: Wstepna kontrola operacji
 Art. 18c: Kontrola zarzadcza
 ```
 
 ## Postepowanie i kary
 ```
-Organy orzekajace:  Komisje orzekajace przy RIO i MF
-Instancja I:        Komisja orzekajaca (z MF lub RIO)
-Instancja II:       Glowna Komisja Orzekajaca przy MF
+Organy orzekajace:  Komisje orzekajace I instancji i Glowna Komisja Orzekajaca
+Instancja I:        wspolna komisja orzekajaca; miedzyresortowe komisje przy MF, przy ministrze wlasciwym
+                    do spraw administracji publicznej i przy MS; komisja przy Szefie KPRM; regionalne
+                    komisje przy RIO (art. 46; wlasciwosc art. 47-51)
+Instancja II:       Glowna Komisja Orzekajaca przy MF; odwolanie w 14 dni od doreczenia orzeczenia,
+                    za posrednictwem komisji I instancji (art. 138)
 Skarga:             Na prawomocne orzeczenie GKO — do sadu ADMINISTRACYJNEGO (WSA); wstrzymuje wykonanie (art. 169)
 ```
 
@@ -54,7 +63,9 @@ Kary:
 - Nagana
 - Kara pieniezna (art. 31 ust. 2: 0,25-3x miesiecznego wynagrodzenia; ust. 3: 0,25-5x przecietnego, gdy wynagrodzenia nie da sie ustalic)
 - Zakaz pelnienia funkcji (art. 31 ust. 4: od roku do 5 lat; przeslanki art. 34)
-Bagatela: art. 26 — brak naruszenia do kwoty minimalnej (przecietne wynagrodzenie z roku poprzedniego)
+Bagatela: art. 26 — brak naruszenia do kwoty minimalnej (przecietne wynagrodzenie z roku poprzedniego),
+          liczonej lacznie w roku budzetowym; tylko czyny z art. 5-16, 18 pkt 2, 18b i 18c —
+          NIE dotyczy zamowien publicznych (art. 17)
 Przedawnienie: art. 38 ust. 1 — 3 lata od popelnienia; po wszczeciu postepowania w tym okresie — 2 lata od konca okresu
 ```
 

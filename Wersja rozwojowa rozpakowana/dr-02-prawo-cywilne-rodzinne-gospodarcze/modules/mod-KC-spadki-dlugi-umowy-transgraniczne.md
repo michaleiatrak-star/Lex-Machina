@@ -1,7 +1,7 @@
 # mod-KC-spadki-dlugi-umowy-transgraniczne
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -54,7 +54,9 @@ OKRES 2 — PO PRZYJĘCIU spadku:
   odpowiadających WIELKOŚCI ich udziałów spadkowych (roszczenie regresowe)
 □ OD CHWILI DZIAŁU SPADKU — odpowiedzialność PRZESTAJE być solidarna,
   każdy spadkobierca odpowiada JUŻ TYLKO w STOSUNKU DO WIELKOŚCI swojego
-  udziału
+  udziału (gdy są zapisy windykacyjne — w stosunku do wartości przysporzenia, art. 1034² KC)
+□ ZAPISOBIERCA WINDYKACYJNY do działu odpowiada SOLIDARNIE ze spadkobiercami (art. 1034¹ § 1), po
+  dziale — proporcjonalnie do przysporzenia (art. 1034²), zawsze tylko do wartości przedmiotu zapisu (art. 1034³)
 ```
 
 ### Wyjątek — informacje ujawnione PO złożeniu wykazu/spisie inwentarza
@@ -63,7 +65,8 @@ Przyjęcie z dobrodziejstwem inwentarza (art. 1031 § 2, 1032 KC):
 □ NIE wiedział o innych długach mimo należytej staranności → za niespłacone odpowiada tylko do
   RÓŻNICY między stanem czynnym spadku a wartością spłaconych długów (art. 1032 § 1)
 □ WIEDZIAŁ lub mógł się dowiedzieć → odpowiada PONAD wartość stanu czynnego, do wysokości, w
-  jakiej byłby zobowiązany przy prawidłowym spłacaniu (art. 1032 § 2)
+  jakiej byłby zobowiązany przy prawidłowym spłacaniu (art. 1032 § 2); NIE dotyczy to spadkobiercy
+  bez pełnej zdolności do czynności prawnych ani takiego, wobec którego istnieje podstawa ubezwłasnowolnienia
 □ PODSTĘPNE pominięcie przedmiotów spadku lub uwzględnienie nieistniejących długów w wykazie
   albo spisie → ograniczenie odpowiedzialności ODPADA (art. 1031 § 2 zd. 2)
 
@@ -143,10 +146,10 @@ WYJĄTEK — SKARB PAŃSTWA zamiast gminy, gdy:
 □ Gmina/Skarb Państwa NIE MOGĄ ODRZUCIĆ spadku przypadającego im
   Z USTAWY (art. 935) — to dziedziczenie PRZYMUSOWE, w przeciwieństwie
   do zwykłych spadkobierców
-□ MOGĄ jednak ODRZUCIĆ (lub przyjąć wprost, BEZ ograniczenia
-  odpowiedzialności) spadek przypadający im Z TESTAMENTU — to inny
-  reżim niż dziedziczenie ustawowe z art. 935
-□ NIE SKŁADAJĄ w ogóle oświadczenia o przyjęciu spadku ustawowego —
+□ MOGĄ jednak ODRZUCIĆ spadek przypadający im Z TESTAMENTU — zakaz
+  z art. 1023 § 1 obejmuje tylko spadek z mocy ustawy
+□ NIE SKŁADAJĄ w ogóle oświadczenia o przyjęciu spadku (art. 1023 § 2
+  nie rozróżnia dziedziczenia ustawowego i testamentowego) —
   spadek UWAŻA SIĘ za przyjęty Z DOBRODZIEJSTWEM INWENTARZA AUTOMATYCZNIE,
   z mocy samego prawa (art. 1023 KC) — odpowiedzialność ZAWSZE
   OGRANICZONA do wartości stanu czynnego spadku
@@ -165,7 +168,7 @@ WYJĄTEK — SKARB PAŃSTWA zamiast gminy, gdy:
 ### Kontekst historyczny i praktyczny
 
 ```
-□ PRZED reformą z 14.02.2003 r. — JEDYNYM ostatecznym spadkobiercą był
+□ PRZED reformą (ustawa z 14.02.2003 r., Dz.U. Nr 49 poz. 408, w życie 25.09.2003) — JEDYNYM ostatecznym spadkobiercą był
   wyłącznie SKARB PAŃSTWA (bez udziału gmin) — od 2003 r. wprowadzono
   gminę jako "pierwszeństwo" przed Skarbem Państwa
 □ Rozwiązanie było PRZEDMIOTEM KONTROLI Trybunału Konstytucyjnego —
@@ -218,13 +221,15 @@ WYJĄTEK — SKARB PAŃSTWA zamiast gminy, gdy:
 □ ZASADA OGÓLNA: właściwe prawo dla CAŁOŚCI spadku to prawo państwa,
   w którym zmarły miał MIEJSCE ZWYKŁEGO POBYTU w chwili śmierci
   (nie prawo obywatelstwa, co jest ZMIANĄ względem tradycyjnej reguły
-  polskiego prawa prywatnego międzynarodowego)
+  polskiego prawa prywatnego międzynarodowego); wyjątkowo prawo państwa, z którym zmarły był
+  w sposób oczywisty bliżej związany (art. 21 ust. 2). Dotyczy zgonów od 17.08.2015 (art. 83 ust. 1).
+  Najpierw sprawdź umowę dwustronną z państwem trzecim — ma pierwszeństwo (art. 75 ust. 1)
 □ WYBÓR PRAWA: spadkodawca MOŻE wybrać w testamencie prawo państwa,
   którego jest OBYWATELEM, jako właściwe dla całości spadku (professio
   iuris)
 □ EUROPEJSKIE POŚWIADCZENIE SPADKOWE (EPS) — jednolity dokument UE
   potwierdzający status spadkobiercy/zapisobiercy/wykonawcy testamentu,
-  UZNAWANY we WSZYSTKICH państwach członkowskich UE BEZ dodatkowej
+  UZNAWANY we WSZYSTKICH państwach związanych rozporządzeniem (bez Danii i Irlandii) BEZ dodatkowej
   procedury — WYDAWANY przez organ właściwy wg prawa krajowego (w
   Polsce: SĄD SPADKU albo NOTARIUSZ)
 □ ZASTOSOWANIE PRAKTYCZNE: gdy spadkodawca miał majątek w kilku krajach
@@ -238,9 +243,10 @@ Rząd 2B/3:
 □ ORGANY WŁAŚCIWE (⭐ DWIE równoległe ścieżki, analogiczne do już
   istniejących krajowych trybów spadkowych — wnioskodawca WYBIERA):
   1) SĄD REJONOWY (sąd spadku) — punktem odniesienia jest postępowanie
-     o STWIERDZENIE NABYCIA SPADKU; jeśli między spadkobiercami jest
-     SPÓR lub nie wszyscy mogą stawić się razem — TA ścieżka jest
-     KONIECZNA (notariusz nie rozstrzyga sporów)
+     o STWIERDZENIE NABYCIA SPADKU. Przy SPORZE EPS nie wyda ani notariusz, ani sąd
+     (art. 67 ust. 1 lit. a rozp.) — najpierw sprawa o stwierdzenie nabycia spadku. Brak możliwości
+     wspólnego stawiennictwa NIE zmusza do drogi sądowej: przy akcie poświadczenia dziedziczenia
+     wystarczy zgoda na projekt protokołu, złożona także u innego notariusza (art. 95ca Prawa o notariacie)
   2) NOTARIUSZ — punktem odniesienia jest postępowanie o wydanie AKTU
      POŚWIADCZENIA DZIEDZICZENIA (czynności notarialne podlegają
      instancyjnej kontroli sądowej)
@@ -259,7 +265,7 @@ Rząd 2B/3:
   - w SĄDZIE: opłata od wniosku o wydanie EPS — 300 zł (art. 24 ust. 1 UKSC)
   ⭐ PRAKTYCZNA WSKAZÓWKA (zgodna z rekomendacją 2+ źródeł): NIE
   wyrabiać dwóch odrębnych dokumentów "na zapas" — jeśli w skład
-  spadku wchodzi COKOLWIEK za granicą (nawet drobny składnik), od razu
+  spadku wchodzi COKOLWIEK w innym państwie związanym rozporządzeniem (nie w Danii, Irlandii ani poza UE), od razu
   wnioskować o EPS zamiast zwykłego krajowego aktu poświadczenia
   dziedziczenia/postanowienia — unika się drugiego, odrębnego
   postępowania
@@ -331,15 +337,15 @@ już znaczenie ograniczone niemal wyłącznie do zakresu stosowania).
 
 ⭐ POWIĄZANE OGRANICZENIE (⚠️ dotyczy PÓŹNIEJSZEGO rozporządzania, a poza dziedziczeniem ustawowym,
 przez osobę bliską lub rolnika indywidualnego — także DZIEDZICZENIA: KOWR może
-złożyć oświadczenie o nabyciu nieruchomości, art. 4 ust. 1 pkt 4 i ust. 4 pkt 2 UKUR): ustawa o kształtowaniu ustroju rolnego
-nadal reguluje OBRÓT ziemią rolną (prawo pierwokupu KOWR przy sprzedaży
-nabywcy niebędącemu rolnikiem, ograniczenia przy zniesieniu
-współwłasności/dziale spadku dot. "szachownicy gruntów") — spadkobierca
+złożyć oświadczenie o nabyciu nieruchomości za zapłatą, art. 4 ust. 1 pkt 4 i ust. 4 pkt 2 UKUR; KOWR zawiadamia nabywca, art. 4 ust. 5 pkt 1 lit. c): ustawa o kształtowaniu ustroju rolnego
+nadal reguluje OBRÓT ziemią rolną (prawo pierwokupu dzierżawcy, a w jego braku KOWR — także przy sprzedaży
+rolnikowi, z wyjątkami m.in. dla osoby bliskiej i powiększenia gospodarstwa rodzinnego w tej samej lub
+sąsiedniej gminie, art. 3 ust. 1, 4, 5 i 7 UKUR; podział gospodarstwa w dziale spadku — art. 1070 i 213–218 KC) — spadkobierca
 NABYWA własność z chwilą otwarcia spadku (z zastrzeżeniem prawa nabycia KOWR), ale przy PODZIALE fizycznym gospodarstwa
 lub jego SPRZEDAŻY może napotkać te odrębne ograniczenia.
 □ Powiązanie z ustawą o kształtowaniu ustroju rolnego (ograniczenia
-  obrotu ziemią rolną, patrz `mod-ustawa-lesna-lowiecka-ochrona-
-  przyrody.md` sekcja o zasiedzeniu nieruchomości rolnych, DR-09/DR-02)
+  obrotu ziemią rolną, Dz.U. 2026 poz. 941 t.j. — brzmienie z ELI; zasiedzenie:
+  `mod-rzeczy-znalezione-zasiedzenie.md`)
   — samo powołanie do spadku ocenia się wg KC, ale prawo nabycia KOWR
   może objąć także nieruchomość odziedziczoną (art. 4 UKUR)
 
@@ -396,10 +402,10 @@ SZERSZY niż tylko spadkobierca (⭐ kluczowe dla wierzyciela spadkodawcy):
 ⭐ ZASKARŻALNOŚĆ (art. 637 §4): na postanowienie w przedmiocie
   sporządzenia spisu inwentarza PRZYSŁUGUJE ZAŻALENIE
 
-⚠️ POZOSTAJE OTWARTE (drobne, niski priorytet): dokładne stawki kosztów
-komorniczych za sporządzenie spisu (rozliczane wg taksy komorniczej za
-czynności, nie jednolita opłata sądowa) — jeśli aktywna sprawa tego
-wymaga, sprawdzić aktualne rozporządzenie o kosztach komorniczych.
+⚠️ POZOSTAJE OTWARTE (drobne, niski priorytet): wydatki komornika przy spisie (np. wycena
+biegłego) — ustalić w konkretnej sprawie. OPŁATY są stałe: komornicza od wniosku
+o spis — 400 zł (art. 40 pkt 2 ustawy o kosztach komorniczych, Dz.U. 2024 poz. 377 t.j.),
+sądowa od wniosku o spis — 100 zł (art. 49 ust. 1 pkt 3 UKSC).
 ```
 
 ---

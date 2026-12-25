@@ -14,9 +14,9 @@ Premie BGK na termomodernizację (termomodernizacyjna, kompensacyjna) oraz dekla
 | art. 3 ust. 2 | warunek kredytu: kwota kredytu co najmniej 50% kosztów przedsięwzięcia i nie mniej niż wysokość premii | |
 | art. 4 | wyłączenie podwójnego finansowania ze środków publicznych | |
 | art. 5 | wysokość premii termomodernizacyjnej (procent kosztów przedsięwzięcia, nie kredytu; podwyższona przy udziale OZE, ust. 2b); ust. 3 — proporcja części mieszkalnej | kwoty i procenty tylko z t.j. |
-| art. 10 | premia kompensacyjna (tylko osoba fizyczna, która była właścicielem budynku z lokalem kwaterunkowym 25.04.2005 r., albo jej spadkobierca) | |
+| art. 10 | premia kompensacyjna (tylko osoba fizyczna, będąca właścicielem budynku mieszkalnego z lokalem kwaterunkowym albo części budynku mieszkalnego, która była nim także 25.04.2005 r. albo odziedziczyła go po ówczesnym właścicielu; jeden raz na budynek lub część) | |
 | art. 27a | CEEB — prowadzi Główny Inspektor Nadzoru Budowlanego | |
-| art. 27g | deklaracja o źródle ciepła/spalania paliw: termin 14 dni od pierwszego uruchomienia źródła; nowa deklaracja 14 dni od zmiany; ust. 3a — klauzula odpowiedzialności za fałszywe oświadczenie | |
+| art. 27g, 27h | deklaracja o źródle ciepła/spalania paliw — właściciel lub zarządca składa ją do wójta, burmistrza, prezydenta miasta (nie do GINB); niezłożenie w terminie — grzywna, chyba że złożono ją, zanim organ dowiedział się o wykroczeniu (art. 27h); termin 14 dni od pierwszego uruchomienia źródła; nowa deklaracja 14 dni od zmiany; ust. 3a — klauzula odpowiedzialności za fałszywe oświadczenie | |
 
 ## Ryzyka
 - [OD 2028-01-01: 2026/1605] art. 9d ust. 2, art. 11n ust. 3, art. 13 ust. 1a, art. 14 ust. 1 — skreślenie „zaświadczeń, oświadczeń oraz” (dokumenty o pomocy de minimis); wnioski o pomoc de minimis nierozpatrzone przed 2028-01-01 — przepisy dotychczasowe (art. 23 ustawy 2026/1605). Przy zdarzeniach od tej daty czytać brzmienie `na_dzien` w ELI.

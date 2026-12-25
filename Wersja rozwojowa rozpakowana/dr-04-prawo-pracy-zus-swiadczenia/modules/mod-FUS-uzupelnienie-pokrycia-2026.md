@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Emerytury i renty z FUS — uzupełnienie pokrycia
 
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, a jako brzmienie przyszłe t.j. drukuje [OD 2027-01-01: 2026/26] art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -51,7 +51,7 @@ odesłania.
 ## 5. Ustalanie wysokości emerytur — art. 51–56
 
 Mapa operacyjna:
-- który system obliczeń ma zastosowanie;
+- który system obliczeń ma zastosowanie (emerytura z art. 24, tj. urodzonych po 31.12.1948 — według art. 25–26, nie art. 51–56);
 - podstawa wymiaru;
 - okresy uwzględniane;
 - wskaźniki i kwoty bazowe właściwe temporalnie;
@@ -63,7 +63,8 @@ Kwot nie utrwalaj w module jako „stałych”; pobieraj aktualne komunikaty.
 
 To wyjątki od zwykłego nabycia świadczenia. Nie przedstawiaj ich jako roszczenia
 spełnianego automatycznie po osiągnięciu standardowych przesłanek. Ustal organ,
-charakter uznaniowy/wyjątkowy oraz szczególną podstawę ustawową.
+charakter uznaniowy/wyjątkowy oraz szczególną podstawę ustawową: art. 82 — Prezes Rady Ministrów
+(decyzje ostateczne, ust. 1a), art. 83 — Prezes ZUS (środek: sekcja 12).
 
 ## 7. Granice wysokości — art. 85–87
 
@@ -77,7 +78,10 @@ Przy minimalnych/maksymalnych poziomach świadczeń sprawdź:
 
 Przy dwóch lub większej liczbie praw nie sumuj ich automatycznie.
 Ustal regułę zbiegu, możliwość wyboru oraz wyjątki wynikające z ustaw
-szczególnych (np. świadczenia mundurowe lub dodatkowe).
+szczególnych (np. świadczenia mundurowe lub dodatkowe) oraz z samej ustawy: art. 95a — renta rodzinna po małżonku i własne
+świadczenie wypłacane łącznie (jedno w całości + część drugiego: 15 % do 31.12.2026, 25 % od 1.01.2027 — art. 13 ustawy Dz.U. 2024 poz. 1243),
+z limitem trzykrotności najniższej emerytury (ust. 4); warunki (ust. 2–3): osiągnięty wiek emerytalny, wspólność małżeńska do dnia śmierci małżonka,
+prawo do renty rodzinnej nabyte nie wcześniej niż 5 lat przed wiekiem emerytalnym, brak nowego małżeństwa.
 
 ## 9. Powstanie i ustanie prawa — art. 100–102
 
@@ -91,7 +95,8 @@ Oddziel:
 
 Przy aktywności zarobkowej świadczeniobiorcy ustal:
 - rodzaj emerytury/renty;
-- wiek/status świadczeniobiorcy;
+- wiek/status świadczeniobiorcy — po osiągnięciu 60 lat (kobiety) lub 65 lat (mężczyźni) progi przychodu emeryta nie dotyczą (art. 103 ust. 2);
+- czy rozwiązano stosunek pracy z dotychczasowym pracodawcą — bez tego emerytura jest zawieszona bez względu na wiek i przychód (art. 103a);
 - osiągany przychód i okres;
 - aktualne progi ogłaszane właściwymi komunikatami;
 - obowiązek informacyjny i rozliczenie.
@@ -111,7 +116,9 @@ Przy wniosku/decyzji:
 - właściwy organ i dokumenty;
 - obowiązki dowodowe;
 - decyzja ZUS;
-- odwołanie do sądu według KPC.
+- odwołanie do sądu według KPC;
+- wyjątek: od decyzji Prezesa ZUS o świadczeniu w drodze wyjątku (art. 83) odwołanie do sądu nie przysługuje — wniosek do Prezesa ZUS
+  o ponowne rozpatrzenie sprawy (art. 83 ust. 4 ustawy systemowej).
 
 ## 13. Połączenia
 

@@ -73,13 +73,20 @@ w terminie 30 dni od zawiadomienia o szkodzie. Jeżeli w tym terminie nie da
 się wyjaśnić okoliczności koniecznych do ustalenia odpowiedzialności lub
 wysokości odszkodowania, art. 14 ust. 2 ustanawia dalszy mechanizm czasowy.
 Art. 14 ust. 2: wtedy wypłata w **14 dni** od dnia, w którym przy należytej
-staranności wyjaśnienie było możliwe, **najpóźniej w 90 dni** od zawiadomienia,
+staranności wyjaśnienie było możliwe, **najpóźniej w 90 dni** od zawiadomienia
+(część bezsporna — nadal w terminie 30 dni),
 chyba że ustalenie zależy od postępowania karnego lub cywilnego; ust. 3–4 —
 dalsze obowiązki informacyjne zakładu.
 
 **Art. 19:** poszkodowany może dochodzić roszczenia bezpośrednio od zakładu
 ubezpieczeń; ustawa przewiduje też actio directa wobec UFG w przypadkach
 z art. 98 oraz wobec PBUK w przypadkach wskazanych w ustawie.
+
+**Art. 20:** właściwy także sąd miejsca zamieszkania lub siedziby poszkodowanego
+(ust. 1). ⛔ OC posiadaczy pojazdów — art. 34a: WYŁĄCZNIE sąd miejsca zamieszkania
+albo siedziby poszkodowanego albo miejsca zdarzenia; właściwość ogólna tylko w ich
+braku; cesja nie zmienia sądu (ust. 2). Wspólnie (art. 20 ust. 2): w procesie o naprawienie szkody objętej
+obowiązkowym OC niezbędne jest przypozwanie zakładu, a odpowiednio UFG lub PBUK (ust. 2).
 
 ## 5. OC posiadaczy pojazdów — Rozdział 2
 
@@ -123,7 +130,9 @@ rok odniesienia i podstawę obliczenia.
   z kontrolą obowiązkowego OC;
 - art. 98: określa przypadki odpowiedzialności UFG. W każdej sprawie odczytaj
   właściwy ustęp/punkt — szczególnie rozróżnij sprawcę nieznanego, brak OC
-  oraz niewypłacalność zakładu;
+  oraz niewypłacalność zakładu; przy sprawcy nieustalonym szkoda w mieniu jest
+  pokrywana tylko, gdy u uczestnika nastąpiła śmierć albo naruszenie czynności
+  narządu ciała lub rozstrój zdrowia dłuższe niż 14 dni (ust. 1);
 - art. 108: roszczenie do UFG w klasycznym torze zgłasza się za pośrednictwem
   zakładu ubezpieczeń wykonującego odpowiednią działalność; zakład nie może
   odmówić przyjęcia zgłoszenia;

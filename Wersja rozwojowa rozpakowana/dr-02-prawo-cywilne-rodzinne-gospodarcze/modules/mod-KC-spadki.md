@@ -1,7 +1,7 @@
 # mod-KC-spadki
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -36,13 +36,21 @@
 
 ```
 GRUPA I:    Dzieci + małżonek (w równych częściach; małżonek min. ¼)
-GRUPA II:   Rodzice + rodzeństwo + zstępni rodzeństwa (gdy brak dzieci)
-GRUPA III:  Dziadkowie i ich zstępni (gdy brak grup I–II)
-GRUPA IV:   Pasierbowie (dzieci małżonka) — gdy brak krewnych
+            (udział dziecka zmarłego wcześniej — jego dzieciom, dalszym zstępnym)
+GRUPA II:   MAŁŻONEK (½) + rodzice; udział zmarłego rodzica — rodzeństwu
+            i jego zstępnym (gdy brak ZSTĘPNYCH spadkodawcy). Brak rodziców,
+            rodzeństwa i ich zstępnych → CAŁOŚĆ małżonkowi (art. 932–933)
+GRUPA III:  Dziadkowie, ich dzieci i wnuki — dopiero gdy brak także
+            MAŁŻONKA (art. 934; od 15.11.2023 nie dalsi zstępni)
+GRUPA IV:   Pasierbowie — gdy brak małżonka i krewnych, a ŻADNE z rodziców
+            pasierba nie dożyło otwarcia spadku (art. 934¹)
 SKARBNICZA: Gmina ostatniego miejsca zamieszkania lub Skarb Państwa
 
-Małżonek wyłączony ze spadku: orzeczenie o separacji / wniosek
-  o orzeczenie separacji przed śmiercią / wina za rozkład pożycia (art. 940 KC)
+Małżonek nie dziedziczy z ustawy: (1) pozostający w SEPARACJI (art. 935¹);
+  (2) wyłączony ORZECZENIEM SĄDU, gdy SPADKODAWCA wystąpił o rozwód lub
+  separację z winy małżonka, a żądanie było uzasadnione (art. 940) —
+  powództwo spadkobiercy dziedziczącego w zbiegu: 6 MIESIĘCY od dowiedzenia
+  się o otwarciu spadku, najdalej ROK od otwarcia
 ```
 
 ---
@@ -51,17 +59,25 @@ Małżonek wyłączony ze spadku: orzeczenie o separacji / wniosek
 
 | Forma | Wymogi | Uwagi |
 |---|---|---|
-| Własnoręczny (holograficzny) | W całości ręcznie pisany + podpisany + data | Najczęstszy; ryzyko nieważności przy maszynopisie |
+| Własnoręczny (holograficzny) | W całości ręcznie pisany + podpisany + data | Najczęstszy; maszynopis nieważny; brak daty nie zawsze unieważnia (art. 949 § 2) |
 | Notarialny | Akt notarialny | Najsilniejszy — trudno podważyć |
-| Allograficzny | Oświadczenie wobec organu / urzędnika | Ograniczone zastosowanie |
-| Szczególne (ustny, podróżny) | Tylko przy szczególnych okolicznościach | Ważność ograniczona w czasie |
+| Allograficzny | Ustnie wobec wójta (burmistrza, prezydenta), starosty, marszałka, sekretarza powiatu/gminy lub kierownika USC, przy 2 ŚWIADKACH; protokół (art. 951) | Nie dla osób głuchych lub niemych (§ 3) |
+| Szczególne (ustny, podróżny) | Ustny: obawa rychłej śmierci lub szczególne okoliczności, 3 świadków naraz; treść spisać w ROK od złożenia albo stwierdzić w sądzie w 6 MIESIĘCY od otwarcia spadku (art. 952) | Traci moc po 6 miesiącach od ustania okoliczności, chyba że spadkodawca zmarł wcześniej (art. 955) |
 
 ```
 NIEWAŻNOŚĆ TESTAMENTU:
-  → Spisany przez inną osobę (nie odręcznie przez spadkodawcę)
+  → Własnoręczny spisany przez inną osobę (nie odręcznie przez spadkodawcę)
   → Brak podpisu
+  → Sporządzony przez osobę bez PEŁNEJ zdolności do czynności prawnych albo przez
+    przedstawiciela (art. 944)
+  → Wspólny — rozrządzenia więcej niż jednego spadkodawcy (art. 942)
   → Sporządzony w warunkach wyłączających świadome / swobodne powzięcie decyzji
-  → Przy udziale osoby, na rzecz której jest przeznaczony (testament allograficzny)
+  → Pod wpływem istotnego błędu lub groźby (art. 945 § 1)
+  ⚠️ Na wadę z art. 945 § 1 można się powołać tylko w ciągu 3 LAT od
+     dowiedzenia się o niej, najdalej 10 lat od otwarcia spadku (§ 2)
+  → ŚWIADEK, który odnosi korzyść (lub jego bliscy): nieważne jest tylko
+     POSTANOWIENIE przysparzające korzyść, cały testament — gdy bez niego
+     nie zostałby sporządzony (art. 957)
 ```
 
 ---
@@ -71,14 +87,17 @@ NIEWAŻNOŚĆ TESTAMENTU:
 ```
 Termin: 6 miesięcy od dowiedzenia się o tytule powołania (art. 1015 §1 KC)
   → Brak oświadczenia w terminie = przyjęcie z dobrodziejstwem inwentarza
-  → Wyjątek: przed 2015 r. = proste przyjęcie (brak oświadczenia)
+  → Wyjątek: spadki otwarte przed 18.10.2015 — skutek braku oświadczenia
+    według dawnego brzmienia art. 1015 § 2 (co do zasady przyjęcie proste)
 
 FORMY OŚWIADCZENIA:
   □ Proste przyjęcie — pełna odpowiedzialność za długi spadkowe
   □ Z dobrodziejstwem inwentarza (ograniczona odpowiedzialność do wartości czynnej)
   □ Odrzucenie — wyłączenie ze spadku (traktowany jakby nie dożył)
 
-⚠️ Odrzucenie w imieniu małoletniego wymaga zgody sądu opiekuńczego!
+⚠️ Odrzucenie w imieniu małoletniego wymaga zezwolenia sądu (opiekuńczego,
+a w toku sprawy o stwierdzenie nabycia — sądu spadku), chyba że zachodzi
+wyjątek z art. 101 § 4 KRO (niżej, pkt 3).
 Złóż wniosek PRZED upływem terminu 6 miesięcy — sąd ma czas na rozpoznanie.
 ```
 
@@ -111,14 +130,14 @@ sekcji, pogrupowane tematycznie tak blisko systematyki KC, jak pozwala zastany u
 | Umowy w spadku (np. dożywocie) | `analizator-umow-v1` |
 | Wycena majątku, dowody | `analizator-dowodow-v3` |
 | Gmina jako spadkobierca ostateczny (art. 935 KC) — aspekt samorządowy | DR-08 (`mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa`) |
-| Nieruchomości rolne — ograniczenia obrotu (kontekst dla dziedziczenia gospodarstw rolnych) | `mod-ustawa-lesna-lowiecka-ochrona-przyrody.md` (DR-09) |
+| Nieruchomości rolne — ograniczenia obrotu (kontekst dla dziedziczenia gospodarstw rolnych) | ustawa o kształtowaniu ustroju rolnego (Dz.U. 2026 poz. 941 t.j. — brzmienie z ELI); zarys: `mod-KC-spadki-dlugi-umowy-transgraniczne.md` |
 | Podatek od spadków i darowizn | DR-06 (`mod-ustawa-PCC-i-podatek-spadkow-darowizn`) |
 
 ---
 
 ## ŹRÓDŁA ONLINE
 
-- KC: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001071
+- KC: https://eli.gov.pl/eli/DU/2026/795/ogl
 - SN: https://www.sn.pl
 
 ---
@@ -275,9 +294,12 @@ kancelaria-praga.pl [maj 2026, NAJŚWIEŻSZE], kancelariaszkil.pl.
 
 ```
 Wniosek o stwierdzenie nabycia spadku: 100 zł (KSCU — weryfikuj)
-Dział spadku (sądowy): opłata od wartości majątku
-  Zgodny wniosek podziału: 300 zł
-  Sporny: 1000 zł
+Odebranie oświadczenia o przyjęciu/odrzuceniu, spis inwentarza,
+  zabezpieczenie spadku: po 100 zł, od każdego wniosku osobno (art. 49)
+Dział spadku (sądowy): opłata STAŁA, nie od wartości (art. 51)
+  500 zł; ze zgodnym projektem działu: 300 zł
+  Połączony ze zniesieniem współwłasności: 1000 zł; ze zgodnym
+  projektem: 600 zł
   (weryfikuj aktualne kwoty w KSCU w ELI (RZĄD 1))
 ```
 
@@ -317,7 +339,7 @@ Wynik pracy modułu:
 
 1. Ustal termin 6 miesięcy na oświadczenie — policz od daty faktycznego dowiedzenia się.
 2. Sprawdź długi spadkowe PRZED przyjęciem — „z dobrodziejstwem inwentarza" chroni.
-3. Odrzucenie w imieniu małoletniego: złóż wniosek o zezwolenie sądu ZANIM upłynie 6 miesięcy.
+3. Odrzucenie w imieniu małoletniego: sprawdź wyjątek z art. 101 § 4 KRO (bez zezwolenia); w pozostałych przypadkach złóż wniosek o zezwolenie sądu ZANIM upłynie 6 miesięcy.
 4. Zachowek: sprawdź darowizny za życia spadkodawcy (wchodzą do substratu).
 5. Termin na zachowek: 5 lat — wobec spadkobierców od ogłoszenia testamentu, wobec obdarowanych,
    zapisobierców windykacyjnych i fundacji rodzinnej od otwarcia spadku (art. 1007 § 1–4 KC) — pilnuj.

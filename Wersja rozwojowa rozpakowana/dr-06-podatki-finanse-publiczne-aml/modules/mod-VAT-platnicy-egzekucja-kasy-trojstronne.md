@@ -1,12 +1,12 @@
 # Moduł — VAT: płatnicy i sprzedaż egzekucyjna (art. 18, 106c), kasy rejestrujące — reżim ustawowy (art. 111–111b), wewnątrzwspólnotowe transakcje trójstronne — procedura uproszczona (art. 135–138)
 
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**.
-> ⚠️ t.j. 2026/1263 OBEJMUJE Dz.U. 2025 poz. 894, 896, 1203, 1541, 1811; Dz.U. 2026 poz. 507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 846. ⏳ Po t.j.: Dz.U. 2026 poz. 1270 [OD 2027-01-01: 2026/1270] — sprawdź w ELI przed każdym powołaniem.
+> ⚠️ Ten tekst jednolity obejmuje nowele 2025/894, 2025/896, 2025/1203, 2025/1541, 2025/1811, 2026/507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 2026/846. ⏳ Zmiany po t.j. — wiersz „Akt: VAT” powyżej; każdą sprawdź w ELI przed powołaniem.
 >
 > ⛔ **HARD GATE — patrz `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`.** Kwoty ulg, progów i kar
 > zmieniają się nowelizacjami i rozporządzeniami — każda liczba w tym module
@@ -91,7 +91,8 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
   powodu braku informacji od dłużnika, do potwierdzenia warunków
   zwolnienia (art. 43 ust. 1 pkt 2, 3 i 9–10a; typowo nieruchomość),
   **z mocy art. 43 ust. 21** przyjmuje się, że warunki zwolnienia NIE
-  są spełnione → dostawa OPODATKOWANA.
+  są spełnione → dostawa OPODATKOWANA. Tak samo przy zwolnieniu
+  PODMIOTOWYM dłużnika (art. 113 ust. 1 i 9) — art. 113 ust. 10a.
   ⭐ SKUTEK DLA NABYWCY: ryzyko zakwestionowania odliczenia, jeżeli
   organ następnie ustali, że dostawa BYŁA zwolniona — wtedy wchodzi
   **art. 88 ust. 3a pkt 2** (faktura dokumentująca czynność zwolnioną).
@@ -158,10 +159,12 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
 
 ⭐ WARUNKI (rozporządzenie MF w sprawie odliczania lub zwrotu kwot
   wydanych na zakup kas rejestrujących — Dz.U. 2019 poz. 820, § 2 i 3):
-  □ rozpoczęcie ewidencjonowania w obowiązujących terminach
-  □ posiadanie DOWODU ZAPŁATY całej należności za kasę
+  □ rozpoczęcie ewidencjonowania w obowiązujących terminach (nie dotyczy
+    zaczynających DOBROWOLNIE, ust. 4 pkt 2)
+  □ posiadanie FAKTURY zakupu ORAZ DOWODU ZAPŁATY całej należności za kasę
   □ zakup kasy nie później niż w ciągu **6 MIESIĘCY** od dnia rozpoczęcia
-    prowadzenia ewidencji
+    prowadzenia ewidencji (art. 111 ust. 4 ustawy); przy WIELU kasach także
+    rozpoczęcie ewidencji na KAŻDEJ z nich w tym okresie (§ 2 ust. 2)
   ⛔ Zweryfikuj aktualny tekst rozporządzenia i ewentualne zmiany.
 
 ⭐ MECHANIZM ROZLICZENIA (art. 111 ust. 4): odliczenie od podatku
@@ -169,7 +172,9 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
   do wyboru ZWROT różnicy na rachunek ALBO odliczenie jej w następnych
   okresach rozliczeniowych (szczegóły: § 3 rozporządzenia).
   ⭐ art. 111 ust. 5 — podatnicy ZWOLNIENI z VAT: ZWROT na rachunek
-  bankowy na WNIOSEK, do **25. dnia** od dnia jego złożenia.
+  bankowy na WNIOSEK, do **25. dnia** od dnia jego złożenia;
+  ⛔ wniosek składa się w MIESIĄCU NASTĘPUJĄCYM po miesiącu rozpoczęcia
+  ewidencji (§ 4 ust. 1 rozporządzenia).
 ```
 
 ### ⛔⛔ ZWROT ULGI (art. 111 ust. 6) — PUŁAPKA PRZY LIKWIDACJI
@@ -181,6 +186,9 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
     ⭐⭐ SPRZĘŻENIE KRYTYCZNE: to jest ukryty koszt likwidacji firmy —
     sprawdzaj ZAWSZE razem z remanentem z art. 14
     (`mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja.md`, sekcja 6d)
+  □ TRWALE ZAPRZESTANIE ewidencji na danej kasie, także BEZ likwidacji
+    firmy (§ 5 ust. 1 pkt 1 rozporządzenia; zwrot tylko za kasy, których
+    to dotyczy — § 5 ust. 2)
   □ NIE PODDA kas obowiązkowemu PRZEGLĄDOWI TECHNICZNEMU w terminie
   □ NARUSZY obowiązki z art. 111 ust. 3a pkt 12 lub ust. 3ab
     (m.in. brak zapewnienia POŁĄCZENIA kasy online z **CRK** —
@@ -208,7 +216,8 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
 ```
 ⭐ Gdy podatnik nie podda kasy obowiązkowemu przeglądowi technicznemu
   w terminie (przez właściwy podmiot prowadzący serwis) — naczelnik US
-  nakłada **W DRODZE DECYZJI** karę pieniężną **300 ZŁ**.
+  nakłada **W DRODZE DECYZJI** karę pieniężną **300 ZŁ**,
+  płatną BEZ wezwania w **14 dni** od doręczenia decyzji (ust. 6l).
   ⭐ Przegląd techniczny: co do zasady nie rzadziej niż co **2 LATA**;
   termin pierwszego liczony od FISKALIZACJI kasy.
   ⭐ Kara 300 zł jest ODRĘBNA od obowiązku ZWROTU ULGI — te same
@@ -240,7 +249,10 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
 
 ```
 ⭐⭐⭐ WARUNKI TRANSAKCJI TRÓJSTRONNEJ (art. 135 ust. 1 pkt 2) — ŁĄCZNIE:
-  □ TRZECH podatników (⛔ dokładnie trzech w ramach danej transakcji)
+  □ TRZECH podatników (⛔ dokładnie trzech w ramach danej transakcji);
+    OSTATNIM może być też OSOBA PRAWNA niebędąca podatnikiem,
+    zidentyfikowana na potrzeby transakcji wewnątrzwspólnotowych w państwie
+    zakończenia transportu (art. 135 ust. 2, art. 136 ust. 2)
   □ każdy zarejestrowany na potrzeby transakcji wewnątrzwspólnotowych
     w INNYM państwie członkowskim
   □ dostawa formalnie: pierwszy → drugi ORAZ drugi → ostatni
@@ -369,14 +381,10 @@ RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 p
 RZĄD 2 — struktura i brzmienie: lexlege.pl / arslege.pl (stan 12.08.2026)
 RZĄD 2 — praktyka art. 18/106c: prawo.pl (01.2026), poradnikprzedsiebiorcy.pl
   (04.2026 i 03.2026 — wątek KSeF a komornik), porozmawiajmyopodatkach.pl,
-  interpretacje KIS (m.in. 0114-KDIP1-3.4012.200.2019.2.JF — ⛔⛔ SPRAWDZONE
-  2026-08-19 (F-19), NIE POTWIERDZONE: wielokrotne zapytania (dokładna
-  sygnatura, warianty numeru) NIE zwróciły tej pozycji w żadnym z
-  sip.lex.pl/OpenLEX, interpretacje.gofin.pl, inforlex.pl — zwracane były
-  WYŁĄCZNIE sąsiednie numery z tej samej serii 2019 r. (170, 233, 315,
-  394...). WYSOKIE ryzyko, że sygnatura jest BŁĘDNA lub nieistniejąca.
-  ⛔ USUNIĘTE Z UŻYCIA — NIE POWOŁYWAĆ w żadnym piśmie. Jeśli teza jest
-  potrzebna merytorycznie, znaleźć odpowiednik od nowa przez EUREKA)
+  interpretacje KIS (m.in. 0114-KDIP1-3.4012.200.2019.2.JF z 7.08.2019 —
+  potwierdzona w EUREKA 2026-12-24, status aktualna: nabywca ciągnika od
+  komornika NIE odliczy VAT z faktury (art. 88 ust. 3a pkt 2), gdy dostawa
+  powinna korzystać u dłużnika ze zwolnienia z art. 113 ust. 1)
 RZĄD 2 — kasy: prawo.pl (10.2025), gofin.pl (obowiązek zwrotu ulgi),
   ifirma.pl (art. 111 ust. 6ka), infor.pl; rozporządzenie Dz.U. 2019 poz. 820
 RZĄD 2 — trójstronne: interpretacja KIS 0114-KDIP1-2.4012.141.2025.1.RM

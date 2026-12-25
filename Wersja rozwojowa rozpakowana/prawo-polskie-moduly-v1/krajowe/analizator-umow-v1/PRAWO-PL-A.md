@@ -59,9 +59,11 @@ SD-1b — wynagrodzenie za przeniesienie praw do programu:
 SD-1c — utwory przyszłe (art. 41 ust. 3 PrAut):
   Nieważna jest umowa w części dotyczącej wszystkich utworów lub wszystkich utworów
   określonego rodzaju tego samego twórcy mających powstać w przyszłości.
-  → UMOWA RAMOWA: można wskazać typ przyszłych utworów ("oprogramowanie tworzone
-    na zlecenie Zamawiającego w ramach niniejszej Umowy") — dozwolone.
-  → ZAKAZ: "wszystkie przyszłe dzieła twórcy bez ograniczeń" — nieważne.
+  → UMOWA RAMOWA: ogranicz przedmiot do utworów oznaczonych umową ("oprogramowanie
+    tworzone na zlecenie Zamawiającego w ramach niniejszej Umowy, opisane w zamówieniach");
+    samo wskazanie typu lub rodzaju przyszłych utworów nie wystarcza.
+  → ZAKAZ: "wszystkie przyszłe dzieła twórcy bez ograniczeń" oraz "wszystkie przyszłe
+    programy twórcy" (wszystkie utwory określonego rodzaju) — nieważne.
 
 Program stworzony przez pracownika w wyniku wykonywania obowiązków — prawa
 majątkowe przysługują pracodawcy, o ile umowa nie stanowi inaczej (art. 74 ust. 3).
@@ -97,7 +99,10 @@ SZCZEGÓLNA UWAGA: przepisy o umowie agencyjnej zawierają liczne normy bezwzgl�
 wiążące — strony nie mogą ich wyłączyć ani ograniczyć na niekorzyść agenta. Do czasu rozwiązania umowy strony nie mogą umówić się
 na niekorzyść agenta odmiennie od art. 764³ i 764⁴ (art. 764⁵); wypowiedzenie
 — minimalne terminy z art. 764¹;
-zakaz konkurencji — art. 764⁶ (max 2 lata od rozwiązania; forma pisemna pod rygorem nieważności).
+zakaz konkurencji — art. 764⁶ (max 2 lata od rozwiązania; forma pisemna pod rygorem nieważności;
+ważny tylko, gdy dotyczy grupy klientów lub obszaru objętych działalnością agenta oraz rodzaju towarów
+lub usług z umowy — § 1; dający zlecenie płaci odpowiednią sumę za czas ograniczenia, chyba że umowa
+stanowi inaczej albo rozwiązano ją z przyczyn, za które odpowiada agent — § 3).
 
 AG-1 — Świadczenie wyrównawcze (art. 764³–764⁵ KC):
   Art. 764³ § 1 — po rozwiązaniu umowy agent może żądać świadczenia wyrównawczego, jeżeli:
@@ -109,10 +114,11 @@ AG-1 — Świadczenie wyrównawcze (art. 764³–764⁵ KC):
         albo z całego okresu umowy, gdy krótszy).
   § 5 — roszczenie wymaga zgłoszenia żądania przed upływem roku od rozwiązania umowy.
   Art. 764⁴ — świadczenie NIE przysługuje, jeżeli:
-    → dający zlecenie wypowiedział umowę bez terminów wypowiedzenia z przyczyn,
-      za które odpowiada agent;
+    → dający zlecenie wypowiedział umowę na skutek okoliczności, za które odpowiada agent,
+      usprawiedliwiających wypowiedzenie bez zachowania terminów (także gdy termin zachował);
     → agent sam wypowiedział umowę (wyjątek: okoliczności, za które odpowiada dający
-      zlecenie, albo wiek, ułomność lub choroba agenta);
+      zlecenie, albo wiek, ułomność lub choroba agenta, gdy względy słuszności nie pozwalają
+      domagać się dalszego wykonywania czynności);
     → agent ZA ZGODĄ dającego zlecenie przeniósł prawa i obowiązki z umowy na inną osobę.
   Art. 764⁵ — zrzeczenie/ograniczenie PRZED rozwiązaniem umowy jest nieskuteczne
     (postanowienia odbiegające na niekorzyść agenta od art. 764³ i 764⁴);
@@ -120,7 +126,9 @@ AG-1 — Świadczenie wyrównawcze (art. 764³–764⁵ KC):
   (KOREKTA 2026-12-16: było „art. 764³ § 4 — agent traci prawo” (to art. 764⁴;
   § 4 art. 764³ dotyczy spadkobierców), „przeniósł prawa BEZ zgody” (art. 764⁴ pkt 3:
   ZA ZGODĄ) oraz „art. 764⁹: zrzeczenie przed rozwiązaniem bezskuteczne” (to art. 764⁵;
-  art. 764⁹ dotyczy agenta-nieprzedsiębiorcy); dodano § 2 i § 5; KC t.j. 2026/795)
+  art. 764⁹ dotyczy umowy zawartej z agentem przez osobę niebędącą przedsiębiorcą
+  i wyłącza art. 761–761², 761⁵ i 764³–764⁸, w tym świadczenie wyrównawcze);
+  dodano § 2 i § 5; KC t.j. 2026/795)
 
 AG-2 — Del credere (art. 761⁷ KC):
   § 1 — w umowie zawartej w formie pisemnej można zastrzec, że agent za ODRĘBNYM
@@ -163,6 +171,9 @@ Stopę referencyjną NBP i wysokość odsetek ustawowych (obwieszczenie MS, M.P.
 ```
 ODSETKI USTAWOWE (kapitałowe, art. 359 § 2 KC): stopa referencyjna NBP + 3,5 p.p.
 ODSETKI USTAWOWE ZA OPÓŹNIENIE (art. 481 § 2 KC): stopa referencyjna NBP + 5,5 p.p.
+TRANSAKCJE HANDLOWE (B2B i podmioty publiczne; ustawa z 8.03.2013, t.j. Dz.U. 2023 poz. 1790):
+  art. 481 § 2 KC nie stosuje się (art. 4a); odsetki ustawowe za opóźnienie w transakcjach
+  handlowych = stopa referencyjna NBP + 10 p.p. (dłużnik: publiczny podmiot leczniczy + 8 p.p. — art. 4 pkt 3)
 MAKSYMALNE:
   → odsetki z czynności prawnej (kapitałowe): 2× odsetki ustawowe (art. 359 § 2¹)
   → odsetki za opóźnienie: 2× odsetki ustawowe za opóźnienie (art. 481 § 2¹)
@@ -209,6 +220,8 @@ E-mail bez kwalifikowanego podpisu elektronicznego to postać dokumentowa, nie p
 ```
 - Przelew bez zgody dłużnika, chyba że sprzeciwia się to ustawie, zastrzeżeniu
   umownemu (pactum de non cedendo) albo właściwości zobowiązania (art. 509 § 1);
+  przy wierzytelności stwierdzonej pismem zastrzeżenie działa wobec nabywcy tylko, gdy pismo
+  zawiera o nim wzmiankę albo nabywca o nim wiedział (art. 514);
   z wierzytelnością przechodzą prawa związane, w tym roszczenie o zaległe odsetki (§ 2).
 - Zbywca odpowiada za istnienie wierzytelności (nomen); za wypłacalność dłużnika
   w chwili przelewu — tylko o ile tę odpowiedzialność przyjął (art. 516).
@@ -265,7 +278,7 @@ Od nowelizacji Dz.U. 2026 poz. 1296 u.ś.u.d.e. reguluje też krajowe wykonanie 
 ## mod-shared-esg.md — antykorupcja i transpozycja ESG w Polsce
 
 *Moduł `JUR:umowy-esg-antykorupcja` — wydzielone 2026-12-16 z `analizator-umow-v1/references/mod-shared-esg.md` (metoda zostaje w narzędziu).
-Stan ELI 2026-12-16: KK t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 — art. 42, 84, 102 i in., nie obejmuje art. 228–230a, 296a);
+Stan ELI 2026-12-16: KK t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 — art. 42 i 84, nie obejmuje art. 228–230a, 296a);
 ustawa o CBA t.j. Dz.U. 2025 poz. 712 (zm. 2025/718, 2026/1123, 2026/1281 — powołana bez jednostek); CSRD — ustawa z 6.12.2024
 (Dz.U. 2024 poz. 1863) i ustawa z 9.07.2025 (Dz.U. 2025 poz. 1020); wyszukiwanie ELI 2026-12-16: brak ustawy transponującej CSDDD.*
 

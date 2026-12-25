@@ -1,8 +1,8 @@
 # Modul - Zawody pielegniarki i poloznej
 
-**Akt:** UZPP (ustawa o zawodach pielęgniarki i położnej) — t.j. Dz.U. 2026 poz. 1628 (obwieszczenie z 19.11.2026, stan prawny na 16.11.2026; obejmuje 2026/26, 2026/203, 2026/986 i 2026/1123; art. 4 ust. 2 pkt 10 i art. 5 ust. 2 pkt 8 w brzmieniu z art. 16 ustawy 2026/1123 [OD 2027-01-01: 2026/1123]).
+**Akt:** UZPP (ustawa o zawodach pielęgniarki i położnej) — t.j. Dz.U. 2026 poz. 1628 (obwieszczenie z 19.11.2026, stan prawny na 16.11.2026; obejmuje 2026/26, 2026/203, 2026/986 i 2026/1123; art. 4 ust. 2 pkt 10 i art. 5 ust. 2 pkt 8 w brzmieniu z art. 16 ustawy 2026/1123 [OD 2027-01-01: 2026/1123]; przyszłe ujęte w t.j.: 2024/1897 [OD 2027-01-01: 2024/1897] — art. 67 ust. 5, 8–10, 12 i 13, 68).
 **Akt:** USPP (ustawa o samorządzie pielęgniarek i położnych) — t.j. Dz.U. 2025 poz. 1760.
-**Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27).
+**Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -20,16 +20,21 @@ Prawa i obowiazki, ksztalcenie (studia I i II stopnia), odpowiedzialnosc.
 
 ## Prawo wykonywania zawodu (PWZ)
 ```
-Pielegniarnia: Tytu mag. pielegniarstwa lub lic. (przejsciowo) + IPPWZ (egzamin)
-Polozna:       Tytu mag. poloznictwa
-Organ:         Okregowa Izba Pielegniarek i Poloznych (OIPiP)
-Przerwa w zawodzie: Max 5 lat w 6 ostatnich - po powrocie kurs doskonalacy
+Pielegniarnia: dyplom ukonczenia szkoly pielegniarskiej: studia I albo II stopnia, licencjat wystarcza
+               (art. 28, 52); bez egzaminu panstwowego; takze zdolnosc do czynnosci, zdrowie, etyka
+Polozna:       dyplom ukonczenia szkoly poloznych, magisterium nie jest konieczne (art. 31)
+Organ:         okregowa RADA pielegniarek i poloznych (organ izby; uchwala, art. 41 ust. 1)
+Przerwa w zawodzie: ponad 5 lat lacznie w ostatnich 6 latach -> PRZED podjeciem pracy zawiadomienie
+               okregowej rady i przeszkolenie do 6 miesiecy pod nadzorem opiekuna (art. 26)
 ```
 
 ## Uprawnienia pielegniarki i poloznej
 ```
-Wystawianie recept:  Tak, w zakresie swojej dziedziny (art. 15a) - np. cewniki, leki
-Zlecenia:           Moze realizowac zlecenia lekarskie + samodzielne dzialania (art. 6)
+Wystawianie recept:  Tak, po kursie specjalistycznym, chyba ze te wiedze dalo ksztalcenie lub specjalizacja (art. 15a): samodzielnie leki z wykazu — magister lub
+                     specjalista (ust. 1); kontynuacja leczenia — takze licencjat (ust. 2). NIE: leki
+                     bardzo silnie dzialajace, srodki odurzajace i psychotropowe
+Zlecenia:           Realizuje zlecenia lekarskie ZAPISANE w dokumentacji, poza stanami naglymi (art. 15);
+                     samodzielne swiadczenia: art. 4 ust. 1 pkt 4 i rozporzadzenie z art. 6
 Polozna:            Prowadzenie porodow fizjologicznych samodzielnie
 ```
 
@@ -48,19 +53,23 @@ numerów artykułów w ISAP przed cytowaniem w piśmie.
 Organ I inst.:  Okręgowy Sąd Pielęgniarek i Położnych (przy okręgowej
                 izbie właściwej dla członkostwa obwinionej osoby)
 Organ II inst.: Naczelny Sąd Pielęgniarek i Położnych (NSPiP)
-Dalej:          kasacja do Sądu Najwyższego
-Kary:           upomnienie, nagana, zawieszenie PWZ (max 5 lat),
+Terminy:        odwołanie do NSPiP 14 dni od doręczenia, przez sąd okręgowy (art. 68);
+                kasacja 2 miesiące od doręczenia, przez NSPiP (art. 73)
+Dalej:          kasacja do Sądu Najwyższego (sporządza adwokat albo radca prawny)
+Kary:           (art. 60) upomnienie, nagana, kara pieniężna, zakaz funkcji kierowniczych
+                (1-5 lat), zakaz funkcji z wyboru w samorządzie (1-5 lat), ograniczenie
+                czynności (6 miesięcy - 2 lata), zawieszenie PWZ (1-5 lat),
                 pozbawienie prawa wykonywania zawodu
 Postępowanie:   wszczyna Rzecznik Odpowiedzialności Zawodowej (analogia
                 do prokuratora) na wniosek/z urzędu; świadek/biegły
                 zamieszkały poza obszarem działania organu prowadzącego
-                może być przesłuchany przez sąd właściwy dla miejsca
-                zamieszkania (odpowiednie stosowanie KPK)
+                może być przesłuchany przez SĄD PIELĘGNIAREK I POŁOŻNYCH
+                właściwy dla miejsca zamieszkania (art. 43 ust. 3); sąd rejonowy
+                tylko karze za niestawiennictwo i sprowadza (ust. 1)
 ```
 
 ⚠️ POZOSTAJE DO POGŁĘBIENIA: dokładne numery artykułów Rozdziału 6
-(zakres art. wg gofin.pl: Rozdział 6 następuje po Rozdziale 5 "Organy
-okręgowej izby", art. 27-35) — nie zweryfikowane wprost w tej sesji,
+(Rozdział 6 zaczyna się od art. 36) — nie zweryfikowane wprost w tej sesji,
 sprawdź przed powołaniem konkretnego przepisu w piśmie.
 
 ## Weryfikacja online

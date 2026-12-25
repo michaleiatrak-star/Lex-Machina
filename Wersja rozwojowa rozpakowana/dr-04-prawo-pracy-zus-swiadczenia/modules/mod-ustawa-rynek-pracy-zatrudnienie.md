@@ -25,13 +25,15 @@ zatrudnienia (Dz.U. 2004 nr 99 poz. 1001 — uchylona).
 
 Struktura (14 działów, 461 artykułów):
 - Dział I–II: Polityka rynku pracy, dialog społeczny
-- Dział III: Publiczne służby zatrudnienia (WUP, PUP, OHP)
-- Dział IV: Indywidualne konta i system teleinformatyczny
-- Dział V: Status bezrobotnego i poszukującego pracy
-- Dział VI: Instrumenty rynku pracy
-- Dział VII–VIII: Agencje zatrudnienia, Fundusz Pracy
-- Dział IX–XI: Szczególne grupy (cudzoziemcy, osoby niepełnosprawne, +50 lat)
-- Dział XIV: Przepisy przejściowe
+- Dział III: Publiczne służby zatrudnienia (od art. 16)
+- Dział IV: Indywidualne konta i system teleinformatyczny (od art. 43)
+- Dział V: Przetwarzanie danych osobowych (od art. 47)
+- Dział VI: Rejestracja oraz status bezrobotnego i poszukującego pracy (od art. 55)
+- Dział VII: Formy pomocy, w tym zasiłek (od art. 69)
+- Dział VIII: Fundusz Pracy (od art. 257)
+- Dział IX: Agencje zatrudnienia (od art. 305); Dział X: OHP (od art. 341)
+- Dział XI: Nadzór i kontrola (od art. 354); Dział XII: Przepisy karne (od art. 362)
+- Dział XIII–XIV: Zmiany w przepisach; przepisy epizodyczne, przejściowe i końcowe
 
 ## Zasady absolutne
 ```
@@ -41,13 +43,15 @@ Zasiłek:     365 dni w 18 miesiącach przed rejestracją, m.in. zatrudnienie z 
 Wysokość:    (ustawa z 20.03.2025, t.j. Dz.U. 2026 poz. 1575) od 1.06.2026: 1783,90 zł przez pierwsze 90 dni, potem 1400,90 zł (M.P. 2026 poz. 268;
              art. 224 ust. 1 i 2; 120% przy co najmniej 20 latach okresów uprawniających)
 Okres:       180 dni albo 365 dni (art. 225 ust. 1): m.in. niepełnosprawni, Karta Dużej Rodziny,
-             powyżej 50 lat z 20-letnim okresem, dziecko do 18 lat na utrzymaniu
+             powyżej 50 lat z 20-letnim okresem, samotnie wychowujący dziecko do 18 lat; samo dziecko na
+             utrzymaniu nie wystarcza — małżonek musi też być bezrobotny i utracić zasiłek z upływem okresu
+             (art. 225 ust. 1 pkt 2 lit. d–e)
 Cudzoziemcy: Odrębna ustawa z 20.03.2025 o warunkach dopuszczalności powierzania pracy cudzoziemcom (t.j. Dz.U. 2026 poz. 1603)
 ```
 
 ## Połącz z
-- DR-04/mod-KP-kodeks-pracy (stosunek pracy)
-- DR-05/mod-ustawa-cudzoziemcy-pobyt-praca (zatrudnienie cudzoziemców)
+- DR-04/mod-KP-prawo-pracy (stosunek pracy)
+- DR-05/mod-ustawa-cudzoziemcy-zatrudnianie (zatrudnienie cudzoziemców)
 
 ## Weryfikacja online
 ```

@@ -1,7 +1,7 @@
 # mod-ustawa-SKO
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -46,13 +46,14 @@ Samorządowe Kolegia Odwoławcze jako organ odwoławczy od decyzji organów JST;
 ```
 SKO właściwe (sprawy JST):
   □ Decyzje wójta/burmistrza/prezydenta (zasiłki, pomoc społeczna, zezwolenia, podatki lokalne)
-  □ Decyzje starosty i marszałka województwa
+  □ Decyzje starosty i marszałka województwa — chyba że ustawa szczególna wskazuje inny organ (art. 17 pkt 1
+    KPA), np. od pozwolenia na budowę wydanego przez starostę odwołanie do WOJEWODY (art. 82 ust. 3 Prawa budowlanego)
   □ Decyzje organów samorządowych w sprawach indywidualnych z zakresu adm. publ.
 
 NIE jest właściwe SKO:
   □ Decyzje organów rządowej administracji specjalnej (US itd.; ZUS — odwołanie do sądu pracy i ubezpieczeń społecznych, nie do SKO)
     → właściwy organ wyższy stopnia (Dyrektor IAS, wojewoda, właściwy minister itd.)
-  □ Decyzje Prezydenta RP, ministrów — właściwy: ponowne rozpatrzenie przez ten sam organ
+  □ Decyzje ministrów w I instancji — wniosek o ponowne rozpatrzenie do tego samego organu (art. 127 § 3 KPA)
 ```
 
 ### Terminy i tryb odwoławczy
@@ -60,11 +61,15 @@ NIE jest właściwe SKO:
 ```
 Termin na odwołanie:    14 dni od doręczenia decyzji I instancji (art. 129 §2 KPA)
 Wniesienie:            Za pośrednictwem organu I instancji (ten przekazuje do SKO)
-SKO orzeka:            W ciągu miesiąca od otrzymania odwołania (art. 35 § 3 KPA)
+SKO orzeka:            W ciągu miesiąca od otrzymania odwołania (art. 35 § 3 KPA); w sprawach podatkowych
+                       2 miesiące, a przy rozprawie 3 (art. 139 § 3 Ordynacji podatkowej)
 Bezczynność SKO:       Ponaglenie, potem skarga do WSA (art. 37 KPA, art. 52–53 PPSA + art. 3 §2 pkt 8 PPSA)
-Decyzja kasacyjna (art. 138 § 2 KPA): SPRZECIW w 14 dni, skarga NIE przysługuje (art. 64a, 64c § 1 PPSA)
+Decyzja kasacyjna (art. 138 § 2 KPA): SPRZECIW w 14 dni, skarga NIE przysługuje (art. 64a, 64c § 1 PPSA);
+  sprzeciw nie dotyczy decyzji z art. 233 § 2 Ordynacji podatkowej — tam skarga w 30 dni
 Skarga na inną decyzję SKO: 30 dni od doręczenia decyzji SKO (art. 53 §1 PPSA)
-  → bezpośrednio do WSA (bez ponownego rozpatrzenia — SKO = organ II instancji)
+  → do WSA za pośrednictwem SKO (art. 54 § 1 PPSA), bez ponownego rozpatrzenia, gdy SKO = organ II instancji
+  → decyzja SKO w I instancji (np. o nieważności): można złożyć wniosek o ponowne rozpatrzenie do SKO
+    w 14 dni (art. 127 § 3 KPA) albo od razu skargę (art. 52 § 3 PPSA)
 ```
 
 ### Zakaz reformatio in peius (art. 139 KPA)
@@ -79,10 +84,14 @@ SKO NIE może orzec na niekorzyść strony odwołującej się
 
 ```
 □ Utrzymanie decyzji w mocy (oddalenie odwołania)
-□ Uchylenie decyzji i orzeczenie co do istoty (SKO rozstrzyga merytorycznie)
+□ Uchylenie decyzji i orzeczenie co do istoty (SKO rozstrzyga merytorycznie; w sprawach
+  podatkowych tylko, gdy przepisy nie pozostawiają rozstrzygnięcia uznaniu organu
+  I instancji, inaczej SKO ogranicza się do uchylenia: art. 233 § 3 OP)
 □ Uchylenie decyzji i przekazanie do ponownego rozpatrzenia
   → Naruszenie przepisów postępowania + konieczny do wyjaśnienia zakres sprawy istotny dla rozstrzygnięcia (art. 138 § 2 KPA)
-□ Stwierdzenie nieważności
+□ Uchylenie decyzji i umorzenie postępowania I instancji w całości albo w części (art. 138 § 1 pkt 2 KPA)
+□ (odrębny tryb, nie wynik odwołania) stwierdzenie nieważności decyzji ostatecznej organu JST —
+  art. 157 § 1 KPA
 □ Umorzenie postępowania odwoławczego
 ```
 
@@ -115,7 +124,9 @@ Orzekanie: 3-osobowy skład
   → przewodniczy prezes lub etatowy członek kolegium (art. 18 ust. 1 ustawy o SKO)
   → pozostali: członkowie etatowi albo pozaetatowi
 
-Wyłączenie członka: art. 24 KPA — te same zasady co dla pracownika organu
+Wyłączenie członka: art. 24 § 1 i 3 w zw. z art. 27 § 1 KPA; ponadto członek, który brał udział w wydaniu decyzji
+  objętej wnioskiem o ponowne rozpatrzenie sprawy, jest wyłączony z jego rozpoznania (art. 27 § 1a) —
+  naruszenie to podstawa wznowienia (art. 145 § 1 pkt 3)
 Prezes SKO: nadzór organizacyjny; etatowy; powoływany przez Prezesa RM na wniosek zgromadzenia ogólnego spośród 2 kandydatów; kadencja 6 lat (art. 5)
 ```
 

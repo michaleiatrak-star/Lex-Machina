@@ -1,7 +1,7 @@
 # Wykroczenia — Szczegółowy Framework
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
@@ -59,8 +59,9 @@ Podstawy uchylenia (§ 1 i §1a):
   §1a:  Grzywna nałożona wbrew zakazom z art. 96 §2 KPSW
         (np. gdy należy orzec środek karny, zbieg z przestępstwem)
   §1a:  Grzywna wyższa niż dopuszczalna — uchylenie w CZĘŚCI przekraczającej
-  §1b:  Gdy po uprawomocnieniu ujawnią się fakty/dowody wskazujące, że
-        ukarany nie popełnił czynu (nadzwyczajne środki)
+  §1b:  W KAŻDYM CZASIE — TK orzekł o niezgodności przepisu, na podstawie którego nałożono
+        grzywnę, albo potrzeba wynika z rozstrzygnięcia organu międzynarodowego
+        (nowe fakty lub dowody NIE są podstawą uchylenia mandatu)
 
 ⚠️ Uchylenie NIE jest środkiem odwoławczym — sąd bada tylko podstawę formalno-
    prawną wystawienia, nie winę ukaranego.
@@ -70,6 +71,9 @@ Podstawy uchylenia (§ 1 i §1a):
 ```
 Kradzież (i przywłaszczenie):
   Wartość ≤ 800 zł → art. 119 KW (WYKROCZENIE) — obowiązuje od 01.10.2023
+  ⚠️ WYJĄTKI (art. 130 KW) — przestępstwo bez względu na wartość: kradzież z włamaniem
+     lub szczególnie zuchwała, przemoc albo groźba jej natychmiastowego użycia,
+     przedmiot: broń, amunicja, materiały lub przyrządy wybuchowe
   Wartość > 800 zł → art. 278 KK (PRZESTĘPSTWO)
   ⚠️ Kumulacja wykroczeń (czyn ciągły art. 12 §2 KK):
      suma wartości kilku kradzieży < 800 zł każda może przekroczyć próg
@@ -90,13 +94,13 @@ Inne granice (art. 124 KW):
 | 86 §1 | Zagrożenie bezp. w ruchu — kierujący poj. mechanicznym | kwota za naruszenie bazowe + 1 000 zł (lp. 297) | do 30 000 zł (§ 1a) |
 | 86 §1a | j.w. + naruszenie czynności narządu ciała / rozstrój zdrowia | 1 500 / 3 000 zł (lp. 299) | do 30 000 zł (§ 1a) |
 | 86c | Celowy poślizg / drift (od 29.01.2026) | brak wiersza w taryfikatorze | nie niższa niż 1 500 zł (§ 1), 2 500 zł (§ 2); do 30 000 zł |
-| 87 §1 | Pojazd mechaniczny po użyciu alkoholu | brak wiersza (taryfikator: § 1a i § 2 — pojazd inny niż mechaniczny) | do 30 000 zł (§ 1a) |
+| 87 §1 | Pojazd mechaniczny po użyciu alkoholu | mandat WYKLUCZONY — obligatoryjny zakaz prowadzenia pojazdów (art. 87 § 3 KW, art. 96 § 2 KPW) | areszt albo grzywna nie niższa niż 2 500 zł; do 30 000 zł (§ 1a) |
 | 92a §1 | Prędkość: do 10 / 11–15 / 16–20 / 21–25 / 26–30 km/h | 50 / 100 / 200 / 300 / 400 zł (lp. 72–76) | do 5 000 zł (§ 1) |
 | 92a §2 | Prędkość: 31–40 / 41–50 / 51–60 / 61–70 / 71+ km/h | 800/1600, 1000/2000, 1500/3000, 2000/4000, 2500/5000 zł (lp. 77–81) | nie niższa niż 800 zł; do 30 000 zł |
-| 94 §1 | Pojazd mechaniczny bez uprawnień | brak wiersza (taryfikator: § 1a — pojazd inny niż mechaniczny, 200 zł) | do 30 000 zł (§ 1a) |
-| 96 §3 | Niewskazanie kierującego | min. 4 000 (sprawa o przestępstwo, lp. 239) / min. 2 000 (zagrożenie, lp. 240) / dwukrotność grzywny za naruszenie (prędkość, lp. 241) | do 30 000 zł (§ 1a) |
+| 94 §1 | Pojazd mechaniczny bez uprawnień | mandat WYKLUCZONY — obligatoryjny zakaz prowadzenia pojazdów (art. 94 § 3 KW, art. 96 § 2 KPW) | areszt, ograniczenie wolności albo grzywna nie niższa niż 1 500 zł; do 30 000 zł (§ 1a) |
+| 96 §3 | Niewskazanie kierującego | min. 4 000 (sprawa o przestępstwo, lp. 239) / min. 2 000 (zagrożenie, lp. 240) / dwukrotność grzywny za naruszenie, min. 800 (prędkość, lp. 241) | do 30 000 zł (§ 1a) |
 
-*✅ [VER: ELI RZĄD 1 — rozp. PRM z 24.11.2003 (DU/2003/2023; t.j. DU/2013/1624; akty zmieniające wg /references: 2015/506, 2017/1436, 2021/556, 2021/2484 — nowa tabela B, 2023/1256 — ostatnia zmiana) text.pdf, odczyt 2026-10-04]. „Brak wiersza” — dopuszczalność i wysokość mandatu poza taryfikatorem: KPW art. 96 (odczytaj w ELI). Korekta AUDYT-2026-10-04e: poprzednia tabela („stan: wrzesień 2022”) podawała m.in. 100 zł za przekroczenie do 10 km/h (jest 50 zł) i mandaty dla 87 § 1 / 94 § 1, których taryfikator nie zawiera.*
+*✅ [VER: ELI RZĄD 1 — rozp. PRM z 24.11.2003 (DU/2003/2023; t.j. DU/2013/1624; akty zmieniające wg /references: 2015/506, 2017/1436, 2021/556, 2021/2484 — nowa tabela B, 2023/1256 — ostatnia zmiana) text.pdf, odczyt 2026-10-04]. „Brak wiersza” — wysokość mandatu poza taryfikatorem: granice z art. 96 KPW, o ile nie zachodzi zakaz z art. 96 § 2 (m.in. gdy należałoby orzec środek karny). Korekta AUDYT-2026-10-04e: poprzednia tabela („stan: wrzesień 2022”) podawała m.in. 100 zł za przekroczenie do 10 km/h (jest 50 zł) i mandaty dla 87 § 1 / 94 § 1, których taryfikator nie zawiera.*
 *Korekta AUDYT-2026-10-04c: art. 92a § 2 KW obejmuje przekroczenie o PONAD 30 km/h (grzywna nie niższa niż 800 zł, do 30 000 zł z art. 24 § 1a); przekroczenie do 30 km/h = art. 92a § 1, górna granica 5 000 zł (art. 24 § 1 — § 1a wymienia wyłącznie § 2). ✅ [VER: ELI RZĄD 1 — DU/2025/734 (t.j. KW) text.pdf + DU/2025/1872 text.pdf (art. 1; wejście w życie art. 9: 30 dni od ogłoszenia 29.12.2025 → 29.01.2026, ELI entryIntoForce 2026-01-29); odczyt 2026-10-04]*
 
 ## 5 LINII OBRONY NA ROZPRAWIE
@@ -104,8 +108,9 @@ Inne granice (art. 124 KW):
 1. Brak znamion wykroczenia (czy czyn wyczerpuje opis przepisu?)
 2. Okoliczności wyłączające winę: wyższa konieczność (art. 16 KW),
    niepoczytalność (art. 17 KW), błąd co do faktu (art. 7 KW)
-3. Znikomość szkodliwości społecznej (art. 1 §1 KW) → nagana lub umorzenie
-4. Przedawnienie karalności (1 rok od czynu bez wszczęcia; 2 lata łącznie)
+3. Szkodliwość społeczna: jej BRAK → nie ma wykroczenia (art. 1 §1 KW); KW nie zna „znikomości” —
+   stopień niski daje najwyżej łagodniejszą karę, naganę (art. 36 KW) lub odstąpienie (art. 39 KW)
+4. Przedawnienie karalności (1 rok od czynu; gdy w tym roku wszczęto postępowanie — jeszcze 2 lata od jego końca, art. 45 §1 KW)
 5. Okoliczności łagodzące: naprawienie szkody, dobra opinia, trudna sytuacja
    + błędy proceduralne (np. brak uprzedzenia o prawie odmowy mandatu)
 ```
@@ -128,7 +133,7 @@ Postanowienie SN IV KK 145/24 z 10.09.2024 (sn.pl):
 ## PRZEDAWNIENIE I ZATARCIE
 ```
 Przedawnienie karalności:  1 rok od czynu
-                           2 lata gdy wszczęto postępowanie w terminie
+                           + 2 lata od końca tego roku, gdy wszczęto w nim postępowanie (łącznie 3)
 Przedawnienie wykonania:   3 lata od uprawomocnienia orzeczenia / mandatu
 Zatarcie ukarania:         2 lata od wykonania kary / grzywny / środka
                            → po zatarciu: ukaranie = niebyłe w KRK
@@ -138,10 +143,12 @@ Zatarcie ukarania:         2 lata od wykonania kary / grzywny / środka
 | Czynność | Termin |
 |---|---|
 | Odmowa mandatu | W chwili wręczenia — na miejscu |
-| Uchylenie prawomocnego mandatu | **7 dni** od uprawomocnienia (ZAWITY) |
+| Mandat zaoczny | 14 dni na zapłatę; prawomocny dopiero z chwilą uiszczenia (art. 98 § 5 KPW) |
+| Uchylenie prawomocnego mandatu | **7 dni** od uprawomocnienia (ZAWITY); mandat kredytowany jest prawomocny już z chwilą pokwitowania odbioru, gotówkowy — z chwilą zapłaty (art. 98 § 2–3 KPW) |
 | Sprzeciw od wyroku nakazowego | **7 dni** od doręczenia (ZAWITY) |
 | Wniosek o uzasadnienie wyroku SR | **7 dni** od ogłoszenia |
 | Apelacja od wyroku SR | **7 dni** od doręczenia z uzasadnieniem |
+| Postępowanie przyspieszone (art. 92 § 1 pkt 5–6 KPW) | wniosek o uzasadnienie ustnie do protokołu bezpośrednio po ogłoszeniu; środek odwoławczy **3 dni** od doręczenia wyroku z uzasadnieniem |
 
 ## FAZA 0 — INTAKE
 ```
@@ -151,7 +158,8 @@ Zatarcie ukarania:         2 lata od wykonania kary / grzywny / środka
 □ Jaka kwota / jaki czyn? → czy wyczerpuje znamiona wykroczenia?
 □ Czy wartość mienia przekracza 800 zł? → może być przestępstwo KK
 □ Czy alkohol > 0,5‰? → art. 178a KK (przestępstwo), nie wykroczenie
-□ Czy termin przedawnienia nie upłynął? (1 rok od czynu)
+□ Czy termin przedawnienia nie upłynął? (1 rok od czynu; gdy w tym czasie wszczęto
+  postępowanie — jeszcze 2 lata od końca tego roku, art. 45 § 1 KW)
 □ Czy to recydywa w rozumieniu taryfikatora (ten sam typ w 24 m-cy)?
 □ Czy mandat naruszał art. 96 §2 KPSW? → uchylenie obligatoryjne
 ```
@@ -198,7 +206,7 @@ ART. 86c KW (NOWY — od 29.01.2026) — CELOWY DRIFT / POŚLIZG:
   ⚠️ KLUCZOWY ELEMENT ZNAMION: CELOWOŚĆ — niezamierzony poślizg ≠ wykroczenie z art. 86c
 
 ORGANIZOWANIE SPOTKAŃ MOTORYZACYJNYCH BEZ ZGŁOSZENIA:
-  → ≥10 pojazdów = obowiązek zgłoszenia organowi gminy
+  → więcej niż 10 pojazdów = obowiązek zgłoszenia organowi gminy
   → Art. 52aa KW (od 29.01.2026): organizator / przewodniczący spotkania bez wymaganego
     zawiadomienia (art. 65ja PRD) — kara ograniczenia wolności albo grzywny NIE NIŻSZEJ
     niż 2 000 zł (§ 1); umyślny uczestnik — grzywna (§ 2); nie-kierujący uczestnik

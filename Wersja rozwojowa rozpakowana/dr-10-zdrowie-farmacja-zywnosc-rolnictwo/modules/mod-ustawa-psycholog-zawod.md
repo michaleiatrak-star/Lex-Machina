@@ -4,7 +4,7 @@
 **Akt:** UIL (ustawa o izbach lekarskich) — t.j. Dz.U. 2021 poz. 1342 (zm. po t.j.: 2023/1234 od 2023-07-14 — art. 49).
 **Akt:** UOZP (ustawa o ochronie zdrowia psychicznego) — t.j. Dz.U. 2024 poz. 917 (zm. po t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 5).
 **Akt:** UZPs (ustawa o zawodzie psychologa i samorządzie zawodowym psychologów) — t.j. Dz.U. 2019 poz. 1026 (zm. po t.j.: 2026/187 od 2026-03-05 — art. 8).
-**Akt:** PSWN (Prawo o szkolnictwie wyższym i nauce) — t.j. Dz.U. 2026 poz. 1362 (zm. po t.j.: 2026/1742 [OD 2027-01-18: 2026/1742] — art. 77a (dodany: uczelnia potwierdza pracodawcy dane z papierowego dyplomu); 2026/1733 [OD 2027-06-19: 2026/1733] — art. 344 ust. 3 pkt 4f (dodany); 2026/1752 od 2026-12-21 — art. 205 ust. 1 pkt 2a (dod.), art. 216a ust. 2 (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 204 ust. 3, art. 209 ust. 1a, 1b (dod.), 3 i 6 (uchyl.), art. 216a ust. 1 (dod.) (szkoły doktorskie); przyszłe ujęte w t.j.: 2026/187 [OD 2027-02-19: 2026/187] — art. 68 ust. 1 pkt 11, art. 68 ust. 1 pkt 12 (dodany), art. 68 ust. 3 pkt 4, art. 68 ust. 3 pkt 5 (dodany); 2026/637 [OD 2027-01-01: 2026/637] — art. 365 pkt 6, art. 402 pkt 3).
+**Akt:** PSWN (Prawo o szkolnictwie wyższym i nauce) — t.j. Dz.U. 2026 poz. 1362 (zm. po t.j.: 2026/1742 [OD 2027-01-18: 2026/1742] — art. 77a (dodany: uczelnia potwierdza pracodawcy dane z papierowego dyplomu); 2026/1733 [OD 2027-06-19: 2026/1733] — art. 344 ust. 3 pkt 4f (dodany); 2026/1752 od 2026-12-21 — art. 205 ust. 1 pkt 2a (dod.), art. 216a ust. 2 (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 204 ust. 3, art. 209 ust. 1a, 1b (dod.), 3 i 6 (uchyl.), art. 216a ust. 1 (dod.) (szkoły doktorskie); przyszłe ujęte w t.j.: 2026/187 [OD 2027-02-19: 2026/187] — art. 68 ust. 1 pkt 11, art. 68 ust. 1 pkt 12 (dodany), art. 68 ust. 3 pkt 4, art. 68 ust. 3 pkt 5 (dodany); 2026/637 [OD 2027-01-01: 2026/637] — art. 365 pkt 6, art. 402 pkt 3; 2023/2005 [OD 2027-01-01: 2023/2005] — art. 60 ust. 4, 77, 179; 2025/1837 [OD 2027-01-01: 2025/1837] — art. 77 ust. 3, 78 ust. 2, 79 ust. 2 pkt 4, 175 ust. 2, 176 pkt 1, 354 ust. 4, 431).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -46,6 +46,8 @@ NOWA USTAWA (UCHWALONA, częściowo w życie, większość przepisów →
   → WYJĄTEK: przepisy o Komitecie Organizacyjnym Izb Psychologów weszły
     w życie po 14 dniach od ogłoszenia (czyli już w marcu 2026) —
     "pierwsze przepisy nowej ustawy weszły w życie 5.03.2026"
+  → POZOSTAŁE WYJĄTKI (art. 161): art. 145 (standard kształcenia) po 12 miesiącach
+    od ogłoszenia; art. 17 ust. 3 (kto może być opiekunem) po 5 latach i 3 miesiącach
 ```
 
 ---
@@ -125,6 +127,18 @@ Dostęp do zawodu: prawo wykonywania zawodu i wpis do Rejestru (art. 5, 9; wnios
   z art. 13 ust. 1); obowiązkowa przynależność do jednej izby regionalnej (art. 16)
 Po wpisie: współpraca z opiekunem — 150 godzin, w tym co najmniej 75 stacjonarnie (art. 17 ust. 7, Dz.U. 2026 poz. 187);
   opiekuna wskazuje regionalna rada w 30 dni od wpisu (art. 18 ust. 1). To wymóg PO wpisie, nie przed.
+  Do pozytywnej opinii końcowej opiekuna nie wolno udzielać świadczeń z art. 23 ust. 2 na potrzeby postępowania
+  przygotowawczego, sądowego, administracyjnego i rekrutacji do organów publicznych i służb (art. 17 ust. 9)
+
+⚠️ PSYCHOLODZY Z DYPLOMEM SPRZED WEJŚCIA USTAWY W ŻYCIE (art. 147, 150):
+  → wniosek o wpis do Rejestru w ciągu 2 LAT od wejścia w życie; przez ten czas można wykonywać
+    zawód bez wpisu, a po złożeniu wniosku — do doręczenia ostatecznej uchwały (ust. 1, 3, 4)
+  → zwolnienie ze współpracy z opiekunem: co najmniej 2 lata praktyki w ostatnich 10 latach
+    i oświadczenie w 14 dni od doręczenia uchwały o wpisie (ust. 5)
+  → kto do dnia wejścia ustawy w życie tylko ROZPOCZĄŁ studia II stopnia na psychologii (po innym licencjacie) albo
+    jednolite z psychologii zdrowia: po magisterium wniosek w ciągu 4 LAT od wejścia w życie, współpraca
+    z opiekunem obowiązkowa (art. 148)
+  → brak wniosku w terminie albo ostateczna odmowa = WYGAŚNIĘCIE stosunku pracy psychologa (art. 150)
 ```
 
 ---
@@ -147,11 +161,11 @@ Po wpisie: współpraca z opiekunem — 150 godzin, w tym co najmniej 75 stacjon
    uchwalona, częściowo w życie, w pełni od 2028).
 
 4. Psycholog szkolny (nauczyciel-psycholog): przepisy przejściowe nowej
-   ustawy (2026/187) zmieniają Kartę Nauczyciela w zakresie wymogów wobec
+   ustawy (2026/187) zmieniają Kartę Nauczyciela (art. 130) i Prawo oświatowe (art. 144) w zakresie wymogów wobec
    nauczycieli-psychologów (rejestr, zawieszenie/ograniczenie prawa
-   wykonywania zawodu jako przesłanka w prawie oświatowym) — WERYFIKUJ
-   aktualny harmonogram wejścia w życie tych konkretnych przepisów
-   (mogą wchodzić wcześniej niż 2028 — sprawdź przepisy przejściowe).
+   wykonywania zawodu jako przesłanka zatrudnienia, art. 130 i 144) —
+   wchodzą w życie razem z ustawą 19.05.2028; art. 161 nie przewiduje
+   dla nich wcześniejszego terminu.
 
 5. Reakcje środowiska: organizacje zawodowe (Ogólnopolski Związek Zawodowy
    Psychologów, Polskie Towarzystwo Psychologiczne) POPARŁY ustawę jako
@@ -195,10 +209,10 @@ PRZED 19.05.2028: brak sądu dyscyplinarnego/izby — odpowiedzialność
   Karta Nauczyciela; pracownik NFZ — przepisy o zawodach medycznych jeśli
   dotyczy)
   ↓
-PO 19.05.2028 (lub wcześniej dla przepisów przejściowych dot. nauczycieli):
+PO 19.05.2028 (także dla nauczycieli-psychologów, art. 130 i 161):
   → odpowiedzialność dyscyplinarna wg nowej ustawy (art. 87, 94) przed
     organami samorządu psychologów
-  → rejestr psychologów jako przesłanka formalna zatrudnienia
+  → rejestr psychologów jako przesłanka formalna zatrudnienia (dotychczasowi psycholodzy: 2 lata na wniosek, art. 147 i 150)
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
   + ZAWSZE web_search aktualnego stanu wdrożenia przed finalną odpowiedzią
@@ -213,8 +227,7 @@ Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUT
 □ prawidłowa podstawa odpowiedzialności dla danego okresu (KC ogólne vs
   nowy reżim dyscyplinarny)
 □ jeśli sprawa nauczyciela-psychologa — sprawdzono przepisy przejściowe
-  Karty Nauczyciela wprowadzone przez ustawę 2026/187 (mogą mieć własny,
-  wcześniejszy termin wejścia w życie)
+  Karty Nauczyciela wprowadzone przez ustawę 2026/187 (art. 130, od 19.05.2028)
 □ kontrola ISAP na dzień zdarzenia i na dzień odpowiedzi (TEMPORAL-LAW-CHECK
   jest TUTAJ SZCZEGÓLNIE WAŻNY ze względu na 2-letnie vacatio legis)
 ```
@@ -263,7 +276,7 @@ web_search: "odpowiedzialność cywilna psychologa błąd terapeutyczny orzeczni
 | Sytuacja | Skill / Moduł |
 |---|---|
 | Odpowiedzialność cywilna psychologa (droga ogólna do 2028) | DR-02 → moduły zobowiązań/odpowiedzialności |
-| Nauczyciel-psycholog — Karta Nauczyciela | DR-04 → moduły prawa pracy w edukacji (jeśli istnieją) |
+| Nauczyciel-psycholog — Karta Nauczyciela | `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-karta-nauczyciela-pracownicze.md` |
 | Ochrona zdrowia psychicznego (pacjent) | DR-10/`mod-ustawa-zdrowie-psychiczne` |
 | Dokumentacja psychologiczna — RODO | DR-11 → moduły RODO |
 | Pismo: pozew / odwołanie | `pisma-procesowe-v3` albo `pisma-proste-v2` |

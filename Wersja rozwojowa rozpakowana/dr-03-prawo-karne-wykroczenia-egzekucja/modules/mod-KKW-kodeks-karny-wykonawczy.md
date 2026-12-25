@@ -1,7 +1,7 @@
 # mod-KKW-kodeks-karny-wykonawczy.md — Kodeks karny wykonawczy
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (zm. po t.j.: 2026/1592 [OD 2027-06-03: 2026/1592] — art. 43la § 1 pkt 1, § 6; wnioski złożone i nierozpoznane przed tą datą — przepisy dotychczasowe, art. 2 ustawy 2026/1592).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.; W-5: 2026/1592).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -35,7 +35,7 @@ radcaslask.pl, palestra.pl)
 
 ### 0.1. WARUNKOWE PRZEDTERMINOWE ZWOLNIENIE (Oddział 11, art. 159-163)
 — ⭐⭐⭐ najwyższy priorytet praktyczny, kancelaria ma już doświadczenie
-z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
+z tą instytucją (sprawa klienta — art. 161 § 4, ryzyko
 6-miesięcznego okresu przed ponownym wnioskiem)
 
 ```
@@ -53,7 +53,7 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
   ⛔ NAPRAWIONE 2026-08-22 (weryfikacja HYBRID-VAL, RZĄD 1: lexlege.pl
   stan prawny na 17.08.2026, Dz.U. 2025 poz. 911 (obecny t.j. Dz.U. 2026 poz. 1307) t.j. — poprzednia wersja
   tej sekcji cytowała próg 3 lata/3+6 mies., co jest STARĄ wersją
-  przepisu sprzed nowelizacji z 7.07.2022 (Dz.U. 2022 poz. 2600); wyniki
+  przepisu sprzed nowelizacji Dz.U. 2022 poz. 2600 (w życie 1.10.2023); wyniki
   wyszukiwania są w tej materii silnie zaśmiecone nieaktualnymi/
   archiwalnymi kopiami przepisu — przy każdej kolejnej weryfikacji tego
   artykułu wymagane bezpośrednie potwierdzenie ISAP/lexlege z datą
@@ -64,24 +64,19 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
   §4: kara/suma kar PRZEKRACZA 5 LAT — wniosek złożony przed upływem
     ROKU od wydania postanowienia o odmowie NIE JEST rozpoznawany aż
     do upływu tego okresu
-  ⚠️ UWAGA HISTORYCZNA — sprawa Marka Petelskiego: jeśli ta sprawa była
-    prowadzona PRZED 7.07.2022 (data nowelizacji Dz.U. 2022 poz. 2600) lub
-    dotyczyła stanu prawnego sprzed tej daty, mogła zasadnie opierać się
-    na WCZEŚNIEJSZEJ wersji przepisu (próg 3 lata, terminy 3/6 mies.) —
-    ta wcześniejsza wersja NIE jest już aktualna i nie należy jej
-    stosować do spraw bieżących. Sama nazwa "6-miesięczna karencja przy
-    karze >3 lata" w oryginalnej notatce nie odpowiada ŻADNEJ znanej
-    wersji przepisu (ani starej: >3 lata→6 mies. nie istniało w tej
-    kombinacji, ani nowej: próg to 5 lat nie 3) — możliwe przekłamanie
-    przy sporządzaniu notatki, wymaga weryfikacji z aktami sprawy przy
-    następnym jej wykorzystaniu
+  ⚠️ UWAGA HISTORYCZNA — sprawa klienta: jeśli ta sprawa była
+    prowadzona PRZED 1.10.2023 (wejście w życie Dz.U. 2022 poz. 2600;
+    7.07.2022 to tylko data uchwalenia), stosowano WCZEŚNIEJSZĄ wersję
+    przepisu: kara do 3 lat → 3 miesiące, kara ponad 3 lata → 6 miesięcy
+    (t.j. Dz.U. 2023 poz. 127). Notatka "6-miesięczna karencja przy karze
+    >3 lata" odpowiada właśnie tej wersji; w sprawach bieżących NIE stosować
   ⭐ PUŁAPKA: karencja dotyczy wniosku SKAZANEGO LUB JEGO OBROŃCY —
     NIE dotyczy wniosków składanych przez dyrektora ZK/kuratora, które
     mogą być składane bez tego ograniczenia czasowego
 
 ⭐⭐ ART. 161 §1 — POSIEDZENIE: odbywa się W ZAKŁADZIE KARNYM. Prawo
-  udziału: prokurator, skazany, obrońca, oraz inne osoby uprawnione do
-  złożenia wniosku (jeśli go złożyły)
+  udziału: skazany, obrońca, oraz inne osoby uprawnione do złożenia
+  wniosku (jeśli go złożyły); prokurator BIERZE udział (obowiązkowo)
 
 ⭐⭐ ART. 162 §1 — SĄD WYSŁUCHUJE przedstawiciela administracji ZK i
   kuratora (jeśli składał wniosek), UWZGLĘDNIA ugodę z mediacji.
@@ -92,7 +87,8 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
 
 ⭐⭐⭐ ART. 162 §2-3 — ZASKARŻALNOŚĆ: na postanowienie w PRZEDMIOCIE
   warunkowego zwolnienia PRZYSŁUGUJE ZAŻALENIE, rozpoznawane w
-  TERMINIE 14 DNI. Na postanowienie ODMAWIAJĄCE — zażalenie
+  TERMINIE 14 DNI; sprzeciw prokuratora → postanowienie o zwolnieniu
+  wykonalne dopiero po uprawomocnieniu (art. 154 §1 odpowiednio). Na postanowienie ODMAWIAJĄCE — zażalenie
   przysługuje TAKŻE dyrektorowi ZK/kuratorowi, jeśli oni składali
   wniosek (⭐ legitymacja zaskarżenia rozszerzona na wnioskodawców
   spoza kręgu skazany/obrońca)
@@ -100,8 +96,12 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
 ⭐⭐ ART. 160 — ODWOŁANIE warunkowego zwolnienia (⭐ już PO jego
   udzieleniu — sytuacja odwrotna): OBLIGATORYJNE gdy zwolniony w
   okresie próby: popełnił przestępstwo UMYŚLNE zakończone
-  prawomocną karą pozbawienia wolności BEZ zawieszenia; uchyla się od
-  obowiązków/dozoru/środków karnych; RAŻĄCO naruszył porządek prawny.
+  prawomocną karą pozbawienia wolności BEZ zawieszenia (§1) albo —
+  skazany za przemoc wobec osoby najbliższej lub małoletniej wspólnie
+  zamieszkującej — ponownie jej używa (§2). FAKULTATYWNE (§3): inne
+  rażące naruszenie porządku prawnego, inne przestępstwo lub kara,
+  uchylanie się od obowiązków/dozoru/środków karnych; po pisemnym
+  upomnieniu kuratora — obowiązkowe, chyba że szczególne względy (§4).
   §8: w razie odwołania — okres spędzony na wolności NIE zalicza się
   na poczet kary (⭐ istotna, dotkliwa konsekwencja praktyczna). Na
   postanowienie o odwołaniu — PRZYSŁUGUJE ZAŻALENIE.
@@ -129,17 +129,20 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
     z warunków IZOLACYJNYCH — orzecznictwo SA Kraków/Lublin)
 
 ⭐⭐⭐ ART. 151 — PRZESŁANKI FAKULTATYWNE (⭐ sąd MOŻE, nie musi, z
-  limitem czasowym DO 1 ROKU):
+  limitem czasowym DO 1 ROKU; kobieta ciężarna i osoba samotnie
+  opiekująca się dzieckiem — do 3 lat po urodzeniu dziecka; łącznie nie
+  dłużej, licząc od pierwszego postanowienia — §3):
   - natychmiastowe wykonanie kary pociągnęłoby dla skazanego LUB jego
     RODZINY zbyt ciężkie skutki (⭐ najczęstsza w praktyce — obejmuje
     m.in. jedynego żywiciela rodziny, opiekę nad bliskim, trudności
     gospodarcze — ⚠️ NIE obejmuje samej niemożności spłaty kredytu
     jako samodzielnej przesłanki, wg części orzecznictwa)
   - przeludnienie zakładów karnych w skali KRAJU (⭐ przesłanka
-    systemowa, rzadko stosowana praktycznie)
-  ⭐⭐ Odroczeniu NIE PODLEGAJĄ niektóre kategorie skazanych — ⚠️
-  dokładny katalog wyłączeń NIE zweryfikowany w tej sesji, punkt
-  startowy
+    systemowa, tylko kary w wymiarze DO ROKU — §2)
+  ⭐⭐ Wyłączenia dotyczą TYLKO odroczenia z powodu przeludnienia (§2):
+  przestępstwo z przemocą lub groźbą jej użycia, art. 64 § 1 lub 2,
+  art. 64a, art. 65 KK oraz art. 197–203 KK w związku z zaburzeniami
+  preferencji seksualnych; nie blokują odroczenia z §1 ani z art. 150
 
 ⭐⭐⭐ ART. 153 — PRZERWA W WYKONANIU KARY (⭐ analogiczna konstrukcja
   do odroczenia, ale dla kary JUŻ ROZPOCZĘTEJ):
@@ -157,10 +160,18 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
     psychiczna, inna ciężka choroba, INNY wypadek losowy
   §5: sądem WŁAŚCIWYM dla DALSZYCH przerw jest sąd, który udzielił
     PIERWSZEJ przerwy (⭐ ciągłość właściwości)
+  ⭐ SĄD: odroczenie — sąd I instancji (art. 3 §1); pierwsza przerwa —
+    sąd penitencjarny okręgu pobytu skazanego (art. 3 §2, art. 153)
+  ⭐ ZAŻALENIE na postanowienie w przedmiocie odroczenia lub przerwy
+    (art. 153b §2) oraz ich odwołania (art. 158a) — 7 dni (art. 460 KPK
+    w zw. z art. 1 §2 KKW)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: dokładny katalog wyłączeń podmiotowych z
-  odroczenia (art. 150a i pokrewne), procedura wniosku krok po kroku
-  (art. 153a i n.) — punkt startowy.
+⭐⭐ ART. 153a–156 — PO UDZIELENIU: elektroniczna kontrola miejsca pobytu
+  przy przerwie (art. 153a — obowiązkowa m.in. przy art. 64 § 2, 64a i 65
+  KK z przemocą); sprzeciw prokuratora wstrzymuje przerwę do
+  uprawomocnienia (art. 154); warunkowe zwolnienie po przerwie trwającej
+  co najmniej rok i odbyciu 6 miesięcy, kara do 3 lat (art. 155);
+  odwołanie odroczenia/przerwy (art. 156). Art. 150a KKW nie istnieje.
 ```
 
 ### 0.3. SYSTEM DOZORU ELEKTRONICZNEGO (Rozdział VIIa, art. 43a-43zf)
@@ -174,14 +185,12 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
     "aresztu domowego" jako sposobu odbywania kary)
   - DOZÓR ZBLIŻENIOWY: zachowanie MINIMALNEJ odległości od WSKAZANEJ
     osoby (⭐ typowo przy przestępstwach przeciwko rodzinie/przemocy)
-  - DOZÓR MOBILNY: (⚠️ dokładna definicja NIE potwierdzona w tej
-    sesji — kontrola przemieszczania się skazanego w sposób ciągły,
-    punkt startowy)
+  - DOZÓR MOBILNY: bieżące miejsce pobytu skazanego, niezależnie od
+    tego, gdzie przebywa (kara PW — wyłącznie dozór STACJONARNY,
+    art. 43c §1)
 
-⭐⭐ STRUKTURA ROZDZIAŁU (5 oddziałów, ⚠️ numeracja Oddziału 2a
-  potwierdzona jako "43la-43ln" w jednym źródle — MOŻLIWA rozbieżność
-  względem ogólnego zakresu 43a-43zf, wymaga weryfikacji przy
-  konkretnej sprawie):
+⭐⭐ STRUKTURA ROZDZIAŁU (5 oddziałów, Oddział 2a =
+  art. 43la–43ln; art. 43zb–43zf uchylone):
   Oddział 1 — przepisy ogólne (definicje, zakres stosowania — w tym
     DO sprawców objętych środkiem ZABEZPIECZAJĄCYM połączonym z
     dozorem, nie tylko skazanych)
@@ -190,25 +199,30 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
     rejestratorów; PRZY NIEDOBORZE — priorytet dla dozorów mobilnych
     orzeczonych jako środek zabezpieczający; ⭐ przy WSPÓLNYM
     zamieszkiwaniu z innymi pełnoletnimi — wymagana ich PISEMNA ZGODA
-    złożona do sądu/komisji penitencjarnej)
+    złożona do sądu/komisji penitencjarnej; przy braku zgody sąd może
+    mimo to zezwolić, gdy uciążliwość jest nieznaczna — art. 43la §4)
   Oddział 2a — warunki i tryb orzekania o zezwoleniu
   Oddział 3 — obowiązki i prawa skazanego
   Oddział 4 — czynności podmiotów wykonujących dozór
   Oddział 5 — zakończenie dozoru — ⭐ UCHYLENIE zezwolenia (art.
-    43zaa obligatoryjne, 43zab fakultatywne) SKUTKUJE zaliczeniem NA
+    43zaa obligatoryjne, z możliwością odstąpienia w wyjątkowych
+    przypadkach — §2; 43zab fakultatywne) SKUTKUJE zaliczeniem NA
     POCZET kary WYŁĄCZNIE okresu faktycznie objętego dozorem — I
     KLUCZOWE: ponowne udzielenie zezwolenia w TEJ SAMEJ sprawie JEST
-    NIEDOPUSZCZALNE (⭐⭐ nieodwracalna konsekwencja — jedna szansa)
+    NIEDOPUSZCZALNE (art. 43zae; ⭐⭐ nieodwracalna konsekwencja — jedna szansa)
 
 ⭐⭐ WNIOSEK: składają skazany i jego obrońca, ORAZ prokurator i
-  kurator sądowy oraz dyrektor ZK — ⚠️ CZŁONKOWIE RODZINY skazanego
-  NIE MOGĄ składać wniosku samodzielnie (⭐ różnica względem
-  warunkowego zwolnienia, gdzie krąg jest inny)
+  kurator sądowy oraz dyrektor ZK (art. 43lc) — ⚠️ CZŁONKOWIE RODZINY
+  skazanego NIE MOGĄ składać wniosku samodzielnie (chyba że jako pisemnie
+  ustanowiony przedstawiciel w imieniu skazanego — art. 42)
+  ⛔ KTO ROZPOZNAJE: kara do 4 miesięcy i skazany już w ZK → WYŁĄCZNIE
+  komisja penitencjarna (art. 43lla, decyzja w 14 dni, karencja po
+  odmowie 1 miesiąc; na odmowę — skarga do sądu w 7 dni, art. 7, nie zażalenie); pozostałe → sąd penitencjarny (30 dni — art. 43ld
+  §4; karencja po odmowie 3 miesiące — art. 43ll; odmowa: zażalenie,
+  art. 43lk)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: dokładne przesłanki materialne
-  kwalifikujące do dozoru elektronicznego (rodzaj/wymiar kary, zgoda
-  skazanego), pełna treść Oddziału 2a i 3 — punkt startowy do
-  pogłębienia przy konkretnej sprawie.
+Przesłanki materialne — art. 43la niżej; dotyczą też kary zastępczej za
+  przestępstwo oraz kary z art. 37b i art. 87 § 2 KK (art. 43lb).
 
 ⭐⭐ ART. 43la — PRZESŁANKI ZEZWOLENIA NA SDE (sąd penitencjarny; warunki łącznie)
   ✅ [VER: ELI DU/2026/1307 text.pdf (t.j. KKW) art. 43la + DU/2026/1592, RZĄD 1, 2026-12-16]
@@ -220,7 +234,7 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
     art. 64a lub art. 65 § 1 LUB 2 KK.
   § 1 pkt 2–5: brak szczególnych względów przeciw osiągnięciu celów kary; określone
     miejsce stałego pobytu; zgoda pełnoletnich współmieszkańców (art. 43h § 3; wyjątek
-    § 4, zażalenie § 5); warunki techniczne (art. 43h § 1).
+    art. 43la § 4, zażalenie współmieszkańca § 5); warunki techniczne (art. 43h § 1).
   § 6 (kary podlegające wykonaniu kolejno): suma ≤ 1 rok i 6 miesięcy albo suma < 3 lata
     i do odbycia pozostało ≤ 6 miesięcy [OD 2027-06-03: 2026/1592 — ≤ 1 rok i 6 miesięcy];
     żadna kara za przestępstwo w warunkach art. 64 § 2 lub art. 64a KK
@@ -238,7 +252,7 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
   pkt 1 — odpowiednie ze względu na zachowanie zdrowia wyżywienie,
     odzież, warunki bytowe, pomieszczenia oraz świadczenia zdrowotne i
     warunki higieny
-  pkt 2 — wynagrodzenie związane z zatrudnieniem oraz ubezpieczenie
+  pkt 4 — wynagrodzenie związane z zatrudnieniem oraz ubezpieczenie
     społeczne, a także pomoc w uzyskiwaniu świadczeń inwalidzkich
   pkt 5 — kształcenie, samokształcenie i wykonywanie twórczości
     własnej, a za zgodą dyrektora ZK — wytwarzanie i zbywanie
@@ -285,9 +299,9 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
 ⭐⭐ ART. 105a — WIDZENIA — mechanika szczegółowa:
   §1: widzenie trwa 60 MINUT, TYLKO JEDNO widzenie dziennie (z
     zastrzeżeniami art. 90 pkt 6 i art. 91 pkt 8)
-  §2: MAKSYMALNIE 2 osoby PEŁNOLETNIE mogą uczestniczyć; liczba
+  §2: MAKSYMALNIE 2 osoby PEŁNOLETNIE (więcej za zgodą dyrektora); liczba
     NIEPEŁNOLETNICH — BEZ OGRANICZEŃ (pod opieką osoby pełnoletniej)
-  §3: skazani z art. 87a (⚠️ kategoria niezidentyfikowana w tej sesji)
+  §3: skazani z art. 87a (sprawujący stałą pieczę nad dzieckiem do lat 15)
     MAJĄ PRAWO do DODATKOWEGO widzenia z dziećmi
   §4: widzenie z osobą NIEBĘDĄCĄ członkiem rodziny/bliskim — WYMAGA
     zezwolenia dyrektora ZK
@@ -299,26 +313,24 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
 
 ⭐⭐ ART. 104a — UDZIAŁ skazanych w USUWANIU skutków sytuacji
   kryzysowych i klęsk żywiołowych — NA WNIOSEK właściwego organu
-  gminy, ZA ZGODĄ dyrektora ZK [⚠️ dalsza treść nie zbadana
-  szczegółowo]
+  gminy, ZA ZGODĄ dyrektora ZK, wyłącznie na pisemny wniosek lub za
+  pisemną zgodą skazanego
 
 ⭐⭐⭐ ART. 116 §1 — OBOWIĄZKI skazanego: przestrzeganie przepisów
   określających zasady i tryb wykonywania kary, ustalonego w ZK
   PORZĄDKU oraz wykonywania POLECEŃ przełożonych — W SZCZEGÓLNOŚCI
   niezwłoczne ZAWIADOMIENIE przełożonego o CHOROBIE własnej i
   zauważonych OBJAWACH chorobowych u innego skazanego
-  §2-6 — KONTROLA OSOBISTA skazanego (⭐⭐⭐ szeroko cytowana w
-  orzecznictwie ETPCz/SN/SO/SR, 7 pozycji wg doktryny): polega na
-  OGLĘDZINACH ciała oraz SPRAWDZENIU odzieży, bielizny, obuwia i
-  posiadanych przedmiotów (§3) — oględziny ciała/sprawdzenie odzieży w
-  POMIESZCZENIU, BEZ osób postronnych i osób ODMIENNEJ PŁCI, wykonywane
-  przez osobę TEJ SAMEJ PŁCI. Kontrola MOŻE być przeprowadzona w
-  KAŻDYM czasie — dopuszczalne NARUSZENIE plomb gwarancyjnych i
-  USZKODZENIE przedmiotów w niezbędnym zakresie (§4). Przedmioty
-  ZNALEZIONE, których skazany NIE MOŻE posiadać — ZATRZYMANIE; z
-  ustalonym właścicielem — DEPOZYT lub przesłanie na koszt skazanego
-  (§5). ⭐⭐⭐ SKARGA na kontrolę osobistą (odesłanie systemowe do art.
-  223h w Rozdziale XVb, analogiczna konstrukcja): przysługuje do
+  ⛔ Art. 116 §2-6 UCHYLONE — KONTROLA OSOBISTA: art. 223f i 223h (obowiązek
+  poddania się: art. 116 §1 pkt 3a). Sprawdzenie osoby, odzieży, obuwia i
+  przedmiotów, w tym z odsłonięciem ciała, oraz miejsc intymnych (223h §1)
+  — W MIEJSCU NIEDOSTĘPNYM dla osób postronnych, BEZ osób ODMIENNEJ PŁCI,
+  przez funkcjonariusza TEJ SAMEJ PŁCI (wyjątek: pilna kontrola poza
+  terenem ZK, §3); osoba kontrolowana częściowo ubrana (§5); pouczenie o
+  skardze (§11). Kontrola w KAŻDYM czasie, dopuszczalne NARUSZENIE plomb i
+  USZKODZENIE przedmiotów w niezbędnym zakresie (223f §6 i 8); przedmioty
+  niedozwolone — ZATRZYMANIE, DEPOZYT lub przesłanie na koszt skazanego
+  (223f §16). ⭐⭐⭐ SKARGA na kontrolę osobistą (223h §7–10): przysługuje do
   właściwego SĄDU PENITENCJARNEGO w TERMINIE 7 DNI od przeprowadzenia
   kontroli, W CELU zbadania ZASADNOŚCI, LEGALNOŚCI oraz PRAWIDŁOWOŚCI
   — składana NA PIŚMIE za pośrednictwem dyrektora ZK/aresztu. Sąd
@@ -326,25 +338,24 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
   nieprawidłowości — W RAZIE stwierdzenia wadliwości sąd ZAWIADAMIA
   prokuratora oraz właściwego dyrektora okręgowego SW
 
-⭐⭐ ART. 117 — LECZENIE ODWYKOWE skazanego uzależnionego (⚠️ pełna
-  treść nie zbadana w tej sesji — cytowana w doktrynie jako szeroko
-  omawiana w orzecznictwie SA/SN); ART. 118 §1 — jeżeli wykonywanie
+⭐⭐ ART. 117 — LECZENIE skazanego UZALEŻNIONEGO oraz sprawcy z art. 197-203
+  KK (zaburzenia preferencji seksualnych): ZA JEGO ZGODĄ (§1); W RAZIE
+  BRAKU zgody obowiązek orzeka sąd penitencjarny, każdorazowo na nie
+  dłużej niż 2 lata (§2–3), zażalenie (§7); ART. 118 §1 — jeżeli wykonywanie
   kary MOŻE ZAGRAŻAĆ życiu skazanego lub spowodować POWAŻNE
   niebezpieczeństwo dla zdrowia, dyrektor ZK NA WNIOSEK lekarza
   NIEZWŁOCZNIE powiadamia sędziego penitencjarnego (⭐⭐ mechanizm
   ostrzegawczy, punkt wyjścia dla odroczenia/przerwy z art. 150-151
   opisanych w sekcji 0.2)
 
-⭐⭐ ART. 119 — sprawcy przestępstw z art. 197-203 KK popełnionych W
-  ZWIĄZKU z zaburzeniami preferencji seksualnych OBEJMUJE SIĘ, ZA JEGO
-  ZGODĄ, odpowiednim LECZENIEM i REHABILITACJĄ; W RAZIE BRAKU zgody —
-  o STOSOWANIU leczenia/rehabilitacji ORZEKA sąd penitencjarny (⭐⭐
-  powiązanie z opinią biegłych obligatoryjną przy warunkowym zwolnieniu
-  tej kategorii skazanych, patrz sekcja 0.1 wyżej)
+⭐⭐ ART. 119 — KOSZTY LECZENIA po samouszkodzeniu lub wywołaniu rozstroju
+  zdrowia w celu wymuszenia decyzji albo uchylenia się od obowiązku: sąd
+  penitencjarny może nimi obciążyć skazanego w całości lub w części;
+  przysługuje zażalenie (leczenie sprawców z art. 197-203 KK — art. 117)
 
 ⚠️ POZOSTAJE DO POGŁĘBIENIA: pełna treść art. 105b (telefon), 106
   (wolność religii), 108 (bezpieczeństwo osobiste, nadzór), 113
-  (⚠️ niezidentyfikowana treść w tej sesji), pełny katalog art. 102
+  (depozyt i środki wolne od egzekucji — §6), pełny katalog art. 102
   poza już wymienionymi punktami — punkt startowy.
 ```
 
@@ -369,8 +380,14 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
   pkt 1 — NAGANA (⭐ najłagodniejsza)
   pkt 2 — pozbawienie WSZYSTKICH lub NIEKTÓRYCH niewykorzystanych
     nagród/ulg ALBO zawieszenie ich wykonania, NA OKRES DO 3 MIESIĘCY
-  pkt 3 — pozbawienie korzystania z udziału w NIEKTÓRYCH zajęciach
-    [⚠️ pełna treść pkt 3 nie w pełni zbadana]
+  pkt 3 — pozbawienie udziału w NIEKTÓRYCH zajęciach kulturalno-
+    oświatowych lub sportowych (nie książek i prasy), do 3 miesięcy
+  pkt 4–7 — do 3 miesięcy: bez paczek żywnościowych (4); bez zakupów lub
+    z ich ograniczeniem (5); widzenia bez bezpośredniego kontaktu (6);
+    obniżenie wynagrodzenia do 25% (7)
+  pkt 7a — bez widzeń i telefonu do 28 dni; pkt 8 — do 28 dni
+  ⛔ pkt 4, 5 i 8 nie stosuje się do kobiet ciężarnych, karmiących i
+    opiekujących się dzieckiem w domu matki i dziecka (§2)
   pkt 8 (⭐⭐⭐ NAJSUROWSZA, osobno obwarowana gwarancjami — patrz art.
     145 §3 niżej) — OSADZENIE pojedynczo w celi + UNIEMOŻLIWIENIE
     kontaktu z innymi skazanymi; W TRAKCIE jej wykonywania skazanego
@@ -400,9 +417,10 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
     osobom) — analogicznie dla decyzji o UCHYLENIU, DAROWANIU,
     ODROCZENIU, ZAMIANIE, ZAWIESZENIU lub PRZERWANIU kary, oraz o
     ODSTĄPIENIU od ukarania
-  §5 — na decyzje z §1 PRZYSŁUGUJE SKARGA (⭐⭐⭐ podstawowy środek
-    zaskarżenia ukarania dyscyplinarnego, patrz też sędzia penitencjarny
-    niżej)
+  §5 — UCHYLONY; ukaranie zaskarża się skargą do sądu penitencjarnego w
+    7 dni od ogłoszenia lub doręczenia decyzji, z powodu niezgodności z
+    prawem, przez dyrektora ZK (art. 7 §1–3); od orzeczenia sądu brak
+    zażalenia (art. 7 §5)
 
 ⭐⭐⭐ ART. 145 §1 — DYREKTYWY WYMIARU: uwzględnia się stopień
   ZAWINIENIA i ZASADY INDYWIDUALIZACJI — W SZCZEGÓLNOŚCI rodzaj i
@@ -445,23 +463,21 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
   §3 — przedawnienie WYKONANIA nie biegnie W CZASIE wykonywania TAKIEJ
   SAMEJ kary, wymierzonej WCZEŚNIEJ
 
-⭐⭐⭐ ART. 148 (z materiału wtórnego, ⚠️ dokładny numer artykułu do
-  potwierdzenia) — wymierzoną karę dyscyplinarną WYKONUJE SIĘ
+⭐⭐⭐ ART. 148 §1 — wymierzoną karę dyscyplinarną WYKONUJE SIĘ
   BEZZWŁOCZNIE. SĘDZIA PENITENCJARNY MOŻE: WSTRZYMAĆ wykonanie kary
   NA CZAS potrzebny do wyjaśnienia okoliczności uzasadniających jej
   wymierzenie, A TAKŻE UCHYLIĆ karę dyscyplinarną Z POWODU jej
-  NIEZASADNOŚCI [⚠️ dalsza treść przepisu, w tym dokładny zakres
-  kompetencji "lub przekaza..." — urwana w źródle, NIE w pełni
-  potwierdzona] (⭐⭐⭐ KLUCZOWY mechanizm kontroli sądowej — sędzia
+  NIEZASADNOŚCI lub PRZEKAZAĆ sprawę dyrektorowi ZK do ponownego
+  rozpoznania; stan zdrowia uniemożliwia odbycie → odroczenie, przerwa
+  lub zamiana kary (§2) (⭐⭐⭐ KLUCZOWY mechanizm kontroli sądowej — sędzia
   penitencjarny jako organ NADZORU nad decyzjami dyrektora ZK w
   sprawach dyscyplinarnych; art. 144 § 5 uchylony — kontrola decyzji
   dyrektora ZK: skarga do sądu z art. 7 § 1 KKW, ELI 2026-11-13)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: pełny katalog art. 143 §1 (pkt 4-7 poza
-  już wymienionymi), dokładna treść art. 148-149; art. 144 § 5 jest
-  uchylony — tryb skargi: art. 7 KKW (pobierz z ELI; termin i sąd
-  właściwy — art. 7 § 2–3), wymaga
-  rozróżnienia od mechanizmu z art. 148 wyżej).
+Po wykonaniu kary: nowe fakty lub dowody niewinności → dyrektor ZK uchyla
+  karę i uznaje ją za niebyłą (art. 149). Skarga z art. 7 (legalność, 7 dni)
+  i wniosek do sędziego penitencjarnego z art. 148 §1 (niezasadność) to
+  dwie odrębne drogi.
 ```
 
 ---
@@ -498,8 +514,10 @@ oddzielny temat).
     szczególnie uzasadnionych wypadkach postanowi inaczej
   §5: w posiedzeniu ws. wstrzymania wykonania orzeczenia — prawo
     udziału PROKURATORA, jeżeli wstrzymanie skutkowałoby ZWOLNIENIEM
-    skazanego z aresztu/ZK (⭐ szczególne zabezpieczenie interesu
-    publicznego przy zwolnieniach)
+    skazanego z aresztu/ZK
+  §6–8: SPRZECIW prokuratora zgłoszony najpóźniej na tym posiedzeniu →
+    wstrzymanie wykonalne dopiero z chwilą uprawomocnienia; zażalenie
+    prokuratora rozpoznaje się w 7 dni
 
 ⭐⭐ ART. 10 — WYKONAWCY POLECEŃ SĄDU: Policja wykonuje polecenia sądu
   w zakresie postępowania wykonawczego; ODPOWIEDNIO stosuje się do
@@ -540,6 +558,9 @@ oddzielny temat).
   całego postępowania wykonawczego):
   Art. 19 §1: sąd orzeka NA WNIOSEK prokuratora, skazanego lub jego
     obrońcy oraz innych uprawnionych, LUB Z URZĘDU
+  Art. 19 §3–4: wniosek trzeba UZASADNIĆ i dołączyć dokumenty — inaczej
+    można go pozostawić bez rozpoznania; rozpoznanie w 21 dni od wpływu
+    (nie dotyczy posiedzeń z udziałem stron)
   Art. 20 §1: w postępowaniu wykonawczym sąd orzeka JEDNOOSOBOWO (⭐
     zasada ogólna, różni się od zwykłego postępowania karnego)
   Art. 20 §2: zażalenie wnosi się do sądu, KTÓRY WYDAŁ zaskarżone
@@ -549,7 +570,8 @@ oddzielny temat).
     do art. 395 KPC)
   Art. 20 §3: sąd wyższej instancji rozpoznaje zażalenie JEDNOOSOBOWO
   Art. 20 §4: sąd wyższej instancji rozpoznaje zażalenie w TERMINIE 21
-    DNI od przekazania przez sąd I instancji (⭐⭐⭐ termin instrukcyjny,
+    DNI od przekazania przez sąd I instancji, chyba że rozpoznaje je na
+    posiedzeniu z udziałem uprawnionych osób (⭐⭐⭐ termin instrukcyjny,
     NIE zawity — brak sankcji za przekroczenie, potwierdzone w
     doktrynie jako świadome odstąpienie ustawodawcy od terminu
     stanowczego z uwagi na czasochłonność doręczeń)
@@ -591,10 +613,10 @@ oddzielny temat).
     było niezaskarżalne, to i jego zmiana/uchylenie też)
 
 ⚠️ ODESŁANIE PRAKTYCZNE (forum sędziowskie, nieformalne, wymaga
-  dalszej weryfikacji przy konkretnej sprawie): typowe zastosowania
-  art. 24 — umorzenie/zawieszenie postępowania (zażalenie przysługuje,
-  postanowienie natychmiast wykonalne, bez konieczności posiedzenia),
-  zatarcie skazania (analogicznie). Art. 3 §3a (poza zakresem tej
+  dalszej weryfikacji przy konkretnej sprawie). Umorzenie i zawieszenie
+  postępowania wykonawczego to NIE art. 24, lecz art. 15 (umorzenie m.in.
+  przy przedawnieniu wykonania kary, §1; zawieszenie przy długotrwałej
+  przeszkodzie, §2; zażalenie, §2a). Art. 3 §3a (poza zakresem tej
   sekcji, Rozdział II): na postanowienie w przedmiocie WŁAŚCIWOŚCI w
   postępowaniu wykonawczym zażalenie NIE PRZYSŁUGUJE.
 ```
@@ -607,11 +629,10 @@ oddzielny temat).
   §1: egzekucję zasądzonych ROSZCZEŃ CYWILNYCH, orzeczonej GRZYWNY,
     ŚWIADCZENIA PIENIĘŻNEGO oraz NALEŻNOŚCI SĄDOWYCH prowadzi się wg
     przepisów KPC (⭐ podstawowy tryb — komornik sądowy)
-  (⚠️ dokładna treść §2 i dalszych ustępów art. 25 dot. rozróżnienia
-    przepadku/nawiązki NIE w pełni potwierdzona w tej sesji — punkt
-    startowy do pogłębienia)
+  §2: uchylony; §3: najpierw naprawienie szkody i zadośćuczynienie, potem
+    należności sądowe
 
-⭐⭐⭐ ART. 26 — EGZEKUCJA PRZEPADKU I NAWIĄZKI na rzecz Skarbu Państwa:
+⭐⭐⭐ ART. 27 — EGZEKUCJA PRZEPADKU I NAWIĄZKI na rzecz Skarbu Państwa:
   prowadzi ją NACZELNIK URZĘDU SKARBOWEGO wg przepisów o postępowaniu
   egzekucyjnym w ADMINISTRACJI (⭐ tryb administracyjny, NIE cywilny —
   kluczowa różnica względem art. 25 — inny organ egzekucyjny, inna
@@ -624,11 +645,13 @@ oddzielny temat).
   wykonuje orzeczenie (⭐ odpowiednik art. 527 i n. KC, ale z odrębną
   legitymacją procesową — nie sam wierzyciel, tylko organ publiczny)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: pełna treść art. 27-30 (szczegóły
-  postępowania egzekucyjnego — zabezpieczenie majątkowe wykonawcze,
-  środki pieniężne na rachunkach depozytowych Ministra Finansów wg
-  wzmianki w innym miejscu ustawy) — punkt startowy przy konkretnej
-  sprawie egzekucyjnej.
+⭐⭐⭐ ART. 28 — MAŁŻONEK SKAZANEGO (wspólność majątkowa): grzywna, nawiązki
+  i należności sądowe najpierw z majątku osobistego i wynagrodzenia
+  skazanego; z majątku wspólnego dopiero przy niemożności (protokół).
+  Egzekucja z majątku wspólnego NIEDOPUSZCZALNA, gdy pokrzywdzonym jest
+  małżonek lub osoba, którą ma on obowiązek alimentować (§2); małżonek
+  może żądać ograniczenia lub wyłączenia (§3). Art. 29 — skutki przepadku
+  dla majątku wspólnego; art. 30 — reprezentacja Skarbu Państwa.
 ```
 
 ## 0T. TERMINY KKW — warstwa proceduralna (odtworzone 2026-09-16, F-189)
@@ -644,7 +667,7 @@ Tabela kanoniczna: `prawo-polskie-v2/krajowe/shared/terminy.md`, sekcja „Post�
 | **6 miesięcy / rok** | ⛔ **KARENCJA** po odmowie warunkowego zwolnienia (kara do 5 lat / ponad 5 lat) | art. 161 § 3–4 KKW |
 | **rok** | ⛔ **KARENCJA** na kolejną przerwę — od ukończenia poprzedniej i powrotu do ZK (wyjątki: choroba psychiczna, inna ciężka choroba, wypadek losowy) | art. 153 § 3 KKW |
 | **do roku / do 3 lat po urodzeniu dziecka** | odroczenie wykonania kary; dłuższy okres wobec kobiety ciężarnej i osoby samotnie sprawującej opiekę nad dzieckiem | art. 151 § 1 KKW |
-| **do roku / do 3 lat** | rozłożenie grzywny na raty (3 lata — wypadki szczególne, zwłaszcza znaczna grzywna) | art. 49 § 1–2 KKW |
+| **do roku / do 3 lat** | rozłożenie grzywny na raty (3 lata — wypadki szczególne, zwłaszcza znaczna grzywna); wyłączone, gdy grzywnę ściąga się z zabezpieczonego mienia | art. 49 § 1–2a KKW |
 
 ⛔ **Karencja to NIE termin zawity.** Wniosek złożony przed upływem okresu z art. 161
 § 3–4 **nie przepada** — „nie rozpoznaje się go aż do upływu tego okresu".
@@ -682,7 +705,9 @@ poniżej bez zmian jako warstwa uzupełniająca do sekcji 0 powyżej
 - Ustawa o Służbie Więziennej
 - Kodeks karny wykonawczy
 - akty wykonawcze Ministra Sprawiedliwości
-- KPA/PPSA w sprawach administracyjnych osadzonych
+- decyzje dyrektora ZK/AŚ i komisji penitencjarnej dotyczące odbywania kary: skarga do SĄDU
+  PENITENCJARNEGO w 7 dni przez organ, który wydał decyzję (art. 7 KKW) — NIE odwołanie z KPA ani
+  skarga do WSA; KPA/PPSA tylko w sprawach, które ustawa poddaje postępowaniu administracyjnemu
 
 Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. Przed użyciem artykułu ustal:
 

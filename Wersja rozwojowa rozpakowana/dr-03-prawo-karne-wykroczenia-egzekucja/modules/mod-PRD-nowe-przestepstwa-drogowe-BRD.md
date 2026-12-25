@@ -1,7 +1,7 @@
 # mod-PRD-nowe-przestepstwa-drogowe-BRD
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
 **Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (zm. po t.j.: 2026/1592 [OD 2027-06-03: 2026/1592] — art. 43la § 1 pkt 1, § 6; wnioski złożone i nierozpoznane przed tą datą — przepisy dotychczasowe, art. 2 ustawy 2026/1592).
@@ -15,7 +15,7 @@
 | Akt | Dz.U. | Status | Uwaga |
 |---|---|---|---|
 | Ustawa o poprawie BRD (BRD II) | Dz.U. 2025 poz. 1872 | W życie 29.01.2026; art. 4 pkt 1, 3, 4 (PRD art. 60 ust. 5, 135, 135a) i art. 6 (u.k.p. art. 102) od 30.03.2026 (art. 9) ✅ [VER: ELI DU/2025/1872 text.pdf, RZĄD 1, 2026-10-20]; ⛔ KOREKTA: data „03.06.2026” nie pochodzi z tej ustawy | Nielegalne wyścigi, drift, brawurowa jazda — KK i KW |
-| Ustawa o zmianie PRD (BRD I) | Dz.U. 2025 poz. 1676 | W życie od 01.2026 (różne daty) | Prawo jazdy od 17 lat |
+| Ustawa o zmianie PRD (BRD I) | Dz.U. 2025 poz. 1676 | W życie co do zasady 03.03.2026 (wyjątki: art. 22) | Prawo jazdy od 17 lat |
 | KK (art. 42, 43a, 44b, 69 §4, 115 §26, 177 §2a, 178, 178c, 178d) | Dz.U. 2026 poz. 1342 t.j. | t.j. obejmuje Dz.U. 2025 poz. 1872; po t.j.: Dz.U. 2026 poz. 1466 (art. 2) od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2 | Nowe przestępstwa drogowe od 29.01.2026; brzmienie poniżej z t.j. ✅ [VER: ELI DU/2026/1342 text.pdf (t.j. KK), RZĄD 1, 2026-10-20] |
 | KW (art. 86c — drift, wyścigi) | Dz.U. 2026 poz. 1372 t.j. | ujmuje Dz.U. 2025 poz. 1872 | Nowe art. 86c od 29.01.2026 |
 
@@ -76,7 +76,7 @@ OD 29.01.2026 — NOWE PRZESTĘPSTWA KK i WYKROCZENIA KW (brzmienie KK z t.j. 13
     § 2: gdy następstwem jest zagrożenie bezpieczeństwa w ruchu drogowym → grzywna
     NIE NIŻSZA niż 2 500 zł; recydywa (art. 38 § 2 KW, w ciągu 2 lat) — co najmniej
     dwukrotność dolnej granicy; art. 86c objęty art. 24 § 1a KW
-  → Organizowanie nielegalnych spotkań motoryzacyjnych (≥10 pojazdów bez zgłoszenia):
+  → Organizowanie nielegalnych spotkań motoryzacyjnych (>10 pojazdów bez zgłoszenia):
     → obowiązek zawiadomienia organu gminy: art. 65ja PRD (spotkanie >10 pojazdów;
       odpowiednio rozdz. 2 Prawa o zgromadzeniach)
     → art. 52aa KW (od 29.01.2026): § 1 organizator/przewodniczący — ograniczenie wolności albo grzywna NIE NIŻSZA niż 2 000 zł (mandat do 5 000 zł — art. 96 § 1e KPW); § 2 umyślny uczestnik — grzywna; § 3 nie-kierujący umyślny uczestnik nielegalnego wyścigu (art. 115 § 26 KK) — grzywna; § 4 widz spotkania bez zawiadomienia lub nielegalnego wyścigu — grzywna ✅ [VER: ELI DU/2025/1872 art. 1 pkt 3 i art. 5 pkt 2, RZĄD 1, 2026-10-20]
@@ -174,11 +174,14 @@ SKRÓCENIE ZAKAZU (art. 84 KK) ✅ [VER: ELI DU/2026/1342 art. 84 + DU/2026/1466
     orzeczonych na podstawie art. 41 §1a, art. 42 §2 ani do zakazu z art. 42 §1b, gdy sprawca zbiegł
     z miejsca zdarzenia z art. 173 lub po zdarzeniu, przed badaniem, spożywał alkohol/zażywał
     środek odurzający. Zakaz dożywotni — §2a (po 15 latach).
-  → Korekta dla zawodowych kierowców (art. 182a KKW): zmiana na zakaz określonych pojazdów
+  → Blokada alkoholowa (art. 182a KKW), nie tylko dla zawodowych kierowców: sąd MOŻE orzec dalsze
+    wykonywanie zakazu jako zakazu prowadzenia pojazdów bez blokady alkoholowej — po co najmniej
+    połowie okresu, a przy zakazie z art. 42 § 3 lub 4 KK po co najmniej 10 latach
 
 OBLICZANIE OKRESU:
-  → Czas od uprawomocnienia wyroku lub od zwolnienia z więzienia
-  → Zaliczenie zatrzymania pj (art. 63 §2 KK — weryfikuj aktualne brzmienie)
+  → Zakaz obowiązuje od uprawomocnienia się orzeczenia (art. 43 §2 KK); jego okres NIE biegnie
+    w czasie odbywania kary pozbawienia wolności, choćby za inne przestępstwo (§2a)
+  → Zaliczenie zatrzymania pj (art. 63 §4 KK) — obligatoryjne
 ```
 
 ---
@@ -209,7 +212,7 @@ DRIFT I CELOWY POŚLIZG (art. 86c KW — nowy):
   → Kara: grzywna min. 1 500 zł (§ 1), min. 2 500 zł przy zagrożeniu bezpieczeństwa (§ 2)
     + od 30.03.2026: zatrzymanie PJ na 3 miesiące (art. 102 ust. 1 pkt 9 u.k.p.)
 
-SPOTY I ZLOTY BEZ ZGŁOSZENIA (≥10 pojazdów):
+SPOTY I ZLOTY BEZ ZGŁOSZENIA (>10 pojazdów):
   → Obowiązek zgłoszenia organowi gminy
   → Podstawa obowiązku: art. 65ja PRD
   → Brak zgłoszenia: art. 52aa KW (od 29.01.2026) — § 1 organizator/przewodniczący: ograniczenie wolności albo grzywna ≥2 000 zł; § 2 umyślny uczestnik, § 3 nie-kierujący uczestnik nielegalnego wyścigu, § 4 widz: grzywna ✅ [VER: ELI DU/2025/1872 art. 1 pkt 3, RZĄD 1, 2026-10-20]
@@ -228,14 +231,15 @@ PRZEPADEK POJAZDU — art. 44b KK (szczegóły w alercie wyżej):
 
 PRAWO INTERTEMPORALNE — CZYNY SPRZED 29.01.2026 (art. 4 § 1 KK):
   → STARE: przepadek obligatoryjny przy art. 178 § 1/1a, gdy alkohol >1‰ (dawny art. 178
-    § 3), i przy art. 178a § 1 lub 4, chyba że <1,5‰ (dawny art. 178a § 5); przepadek
+    § 3), i przy art. 178a § 1 lub 4, z wyjątkiem § 1 przy <1,5‰ (dawny art. 178a § 5); przepadek
     RÓWNOWARTOŚCI pojazdu (dawny art. 44b § 2–4; nawiązka ≥5 000 zł przy pojeździe
     służbowym — § 4)
   → NOWE: przepadek obligatoryjny dopiero od 1,5‰ (art. 44b § 1a), poniżej — fakultatywny
     (§ 1); zamiast równowartości — nawiązka 5 000–500 000 zł (§ 6); art. 178a § 5 uchylony
   → Sąd stosuje ustawę względniejszą jako całość, in concreto; nowych typów i surowszych
-    instytucji (art. 177 § 2a, 178c, 178d, art. 42 § 1a, art. 69 § 4 pkt 3) NIE stosuje się
-    do czynów sprzed 29.01.2026
+    instytucji (art. 177 § 2a, 178c, 178d, art. 69 § 4 pkt 3) NIE stosuje się
+    do czynów sprzed 29.01.2026; art. 42 § 1a istniał wcześniej: zakaz był obowiązkowy także
+    wtedy przy art. 178b, 180a i 244 (niezastosowanie się do zakazu prowadzenia pojazdów)
   ✅ [VER: ELI DU/2025/383 (t.j. KK sprzed zmiany) art. 44b, 178 § 3, 178a § 5 i DU/2026/1342
      art. 44b, RZĄD 1, 2026-10-20]
 
@@ -253,25 +257,29 @@ Podstawa: Dz.U. 2025 poz. 1676 (weryfikuj: ELI (RZĄD 1))
 
 KTO MOŻE:
   → Kurs: od 3 miesięcy przed ukończeniem 17 lat
-  → Egzamin: po ukończeniu 17 lat
+  → Egzamin: nie wcześniej niż miesiąc przed ukończeniem 17 lat (art. 50 ust. 1 u.k.p.)
   → Wymagana: pisemna zgoda rodzica lub opiekuna prawnego
 
-OGRANICZENIA (przez pierwsze 6 mies. lub do 18 r.ż. — co nastąpi później):
+OGRANICZENIA (osoba towarzysząca: przez 6 mies. od uzyskania pj, nie dłużej niż do 18 r.ż.;
+art. 8a u.k.p.):
+  → Do ukończenia 18 lat jazda WYŁĄCZNIE na terytorium RP
   → Jazda WYŁĄCZNIE z osobą towarzyszącą:
     • ukończone 25 lat
     • co najmniej 5-letni staż pj kat. B
-    • brak zakazu prowadzenia pojazdów
+    • brak zakazu prowadzenia pojazdów obecnie i w ostatnich 5 latach
     • pełna trzeźwość
-  → Naruszenie: poważne konsekwencje dla okresu próbnego
+  → Przewóz osoby poniżej 18 lat bez osoby towarzyszącej albo jazda po alkoholu (>0,0‰) w okresie
+    próbnym (art. 91 ust. 4–5 u.k.p.) → starosta COFA uprawnienia (art. 103 ust. 1 pkt 3 lit. b u.k.p.)
 
 OKRES PRÓBNY DLA pj OD 17 LAT:
-  → 3 lata lub do ukończenia 20. roku życia (co nastąpi później)
+  → 3 lata, nie dłużej niż do ukończenia 20 lat (co nastąpi wcześniej)
   → Bezwzględne 0,0‰ alkoholu przez cały okres próbny
-  → Limit 20 pkt (jak nowicjusz)
+  → Limit 20 pkt — tylko w okresie 1 roku od wydania pierwszego pj (jak nowicjusz)
 
-PEŁNE PRAWO JAZDY:
-  → Do wyjazdów zagranicznych: nadal plastikowy dokument
-  → W Polsce od 03.03.2026: mObywatel = pełnoprawne prawo jazdy
+DOKUMENT PRAWA JAZDY:
+  → Do wyjazdów zagranicznych (po ukończeniu 18 lat): plastikowy dokument
+  → W Polsce po zdaniu egzaminu: tymczasowe elektroniczne prawo jazdy — do odbioru dokumentu,
+    nie dłużej niż 30 dni od pozytywnego wyniku egzaminu (art. 5b ust. 2 u.k.p.)
 ```
 
 ---
@@ -281,7 +289,8 @@ PEŁNE PRAWO JAZDY:
 ```
 OD MANDATU ZA DRIFT/WYŚCIG (nowe od 29.01.2026):
   1. Brak znamion art. 86c KW — "niezamierzone wprowadzenie w poślizg" vs. "celowe"
-  2. Droga niepubliczna — art. 86c stosuje się tylko na drodze publicznej
+  2. Miejsce czynu — art. 86c obejmuje drogę publiczną, strefę zamieszkania i strefę ruchu; zarzut
+     „droga niepubliczna” działa tylko poza tymi trzema miejscami
   3. Błędy proceduralne mandatu
   4. Odmowa mandatu → wyrok nakazowy → sprzeciw → rozprawa
 
@@ -291,7 +300,7 @@ OD ZAKAZU SĄDOWEGO:
      W sprawie o wykroczenie: odstąpienie od wymierzenia kary lub środka karnego (art. 39 § 1 KW).
      (KOREKTA 2026-12-16: było „brak zakazu”; t.j. KK 2026/1342, KW 2026/1372)
   2. Skrócenie (art. 84 KK) po połowie okresu — z wyłączeniami art. 84 §2 (sekcja 1)
-  3. Art. 182a KKW — zmiana wykonywania zakazu dla zawodowych kierowców
+  3. Art. 182a KKW — dalsze wykonywanie zakazu jako zakazu pojazdów bez blokady alkoholowej (sekcja 1)
 
 BRAWUROWA JAZDA (nowe):
   1. Kwestionowanie "rażącego" przekroczenia (interpretacja — próg nieostry)
@@ -318,7 +327,7 @@ BRAWUROWA JAZDA (nowe):
 
 ```
 Ustawa BRD I: isap.sejm.gov.pl → WDU20250001676
-Ustawa BRD II: isap.sejm.gov.pl → WDU20251001872
+Ustawa BRD II: isap.sejm.gov.pl → WDU20250001872
 
 web_search (generuj zawsze przed podaniem konkretnych wartości):
   "brawurowa jazda art KK 2026 przesłanki kara"

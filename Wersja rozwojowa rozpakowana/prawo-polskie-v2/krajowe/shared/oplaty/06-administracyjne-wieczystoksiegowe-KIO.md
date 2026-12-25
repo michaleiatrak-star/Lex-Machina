@@ -41,7 +41,7 @@ z tamtej tabeli zostały w tej sesji sprawdzone w treści aktu i nie odpowiadaj�
 żadnej jednostce redakcyjnej.
 
 ⚠️ § 2 ust. 2 przewiduje wpisy stałe **500–10 000 zł** (pkt 1–27) dla skarg dotyczących
-m.in. koncesji i zezwoleń w sektorach regulowanych; w innych sprawach zob. ust. 3 i 6,
+m.in. koncesji i zezwoleń w sektorach regulowanych; w innych sprawach zob. ust. 3–6 (ust. 4 — wykonywanie zawodu, ust. 5 — wznowienie postępowania i inne tryby nadzwyczajne),
 a przy skardze kasacyjnej § 3. Przy takiej sprawie odczytać ustęp w całości.
 
 ---
@@ -67,11 +67,14 @@ pobiera się **niezależnie** od opłaty za wpis prawa (ust. 1); opłatę z art.
 i 43 pobiera się **odrębnie od wniosku o wpis każdego prawa**, choćby wpisy
 opierały się na tej samej podstawie (ust. 2). Wyjątek: hipoteka łączna lub
 służebność — **jedna** opłata, choćby wniosek obejmował kilka ksiąg (ust. 3).
+Założenie księgi w związku z odłączeniem nieruchomości z istniejącej księgi —
+także jedna opłata stała (art. 44 ust. 2).
 
 ⛔ **Art. 14 ust. 5 KSCU: przepisów o opłacie podstawowej NIE stosuje się
 w postępowaniu wieczystoksięgowym i rejestrowym.** Nie ma tu podłogi 30 zł.
 ⛔ Zwolnienie od kosztów w postępowaniu wieczystoksięgowym — tylko **przed**
-złożeniem wniosku o wpis (art. 106, sekcja 2d).
+złożeniem wniosku o wpis, a gdy wniosek ma być w akcie notarialnym — przed zawarciem aktu; wniosek o wpis w 3 miesiące
+od doręczenia postanowienia o zwolnieniu, inaczej zwolnienie upada (art. 106 ust. 1–3, sekcja 2d).
 
 ### Skarga na orzeczenie KIO — art. 34, 34a
 

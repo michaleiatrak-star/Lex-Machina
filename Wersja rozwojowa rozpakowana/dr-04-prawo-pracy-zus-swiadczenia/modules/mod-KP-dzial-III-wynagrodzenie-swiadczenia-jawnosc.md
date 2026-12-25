@@ -1,8 +1,8 @@
 # mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc
 
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci)).
-**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci)).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
+**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -32,6 +32,8 @@ Rozdział Ia  — Wynagrodzenie za pracę (78-83)
 Rozdział II  — Ochrona wynagrodzenia za pracę (84-91)
 Rozdział III — Świadczenia przysługujące w okresie czasowej
                niezdolności do pracy (92)
+Rozdział IIIa — Odprawa rentowa lub emerytalna (92¹)
+Rozdział IV  — Odprawa pośmiertna (93)
 ```
 
 ---
@@ -66,6 +68,11 @@ Od dnia 34 (lub 15 dla >50 r.ż.) → PŁACI ZUS (zasiłek chorobowy,
   2) choroba przypadająca W CZASIE CIĄŻY
   3) poddanie się niezbędnym badaniom lekarskim jako kandydat na
      dawcę komórek/tkanek/narządów oraz zabieg pobrania
+
+NIE PRZYSŁUGUJE, gdy pracownik nie ma prawa do zasiłku chorobowego (art. 92 § 3 pkt 2 KP),
+  m.in. w okresie wyczekiwania: 30 dni ubezpieczenia obowiązkowego (UZas art. 4 — tam też wyjątki)
+WYPADEK PRZY PRACY / choroba zawodowa: zasiłek z ubezpieczenia wypadkowego 100% od 1. dnia
+  → mod-wypadek-przy-pracy-choroba-zawodowa.md
 ```
 
 **Sposób obliczenia:** wg zasad obowiązujących przy ustalaniu PODSTAWY
@@ -74,8 +81,9 @@ się za KAŻDY dzień niezdolności do pracy, NIE WYŁĄCZAJĄC dni wolnych
 od pracy (inaczej niż zwykłe wynagrodzenie, liczone tylko za dni robocze).
 
 **Wpływ na staż pracy:** okres pobierania wynagrodzenia chorobowego z
-art. 92 jest okresem SKŁADKOWYM — wlicza się do stażu pracy, co ma
-znaczenie dla urlopu, emerytury i innych uprawnień zależnych od stażu.
+art. 92 wlicza się do okresu zatrudnienia (stosunek pracy trwa), ale w emeryturach
+i rentach jest okresem NIESKŁADKOWYM (ustawa o emeryturach i rentach z FUS,
+t.j. Dz.U. 2026 poz. 1533, art. 7 pkt 1 lit. a) — limit 1/3 okresów składkowych (art. 5 ust. 2).
 
 ### Checklist praktyczny dla sporu o wynagrodzenie chorobowe
 
@@ -106,8 +114,8 @@ odrębnego, dogłębnego zbadania** — poza zakresem tej sesji, oznaczone
 jako priorytet dla kolejnej tury audytu.
 
 **Nowość potwierdzona 2026-07-17 (nowelizacja Dz.U. 2026 poz. 25, w
-życie 27.01.2026):** doprecyzowano termin comiesięcznej wypłaty
-wynagrodzenia oraz — kluczowe dla pytania o świadczenia — **nowe zasady
+życie 27.01.2026):** art. 85 (termin wypłaty wynagrodzenia) bez zmian;
+kluczowe dla pytania o świadczenia — **nowe zasady
 wypłaty EKWIWALENTU za niewykorzystany urlop** (już opisane w
 `mod-KP-dzial-VII-urlopy-pracownicze.md` sekcja 5, nowe §4-5 art. 171 —
 NIE duplikuj tutaj).
@@ -174,9 +182,10 @@ ETAP 2 — termin transpozycji dyrektywy: 7 CZERWCA 2026 — ✅ ROZSTRZYGNIĘTE
     skutku poziomego" dyrektywy) — wymaga to ustawy krajowej
 
 ETAP 3 — RAPORTOWANIE LUKI PŁACOWEJ:
-  □ od 7 czerwca 2027 — pracodawcy ≥150 pracowników
-  □ od terminu późniejszego (2031 wg jednego źródła) — pracodawcy
-    100-149 pracowników
+  □ do 7 czerwca 2027 — pracodawcy ≥250 pracowników (potem co roku)
+    i 150-249 pracowników (potem co 3 lata) (art. 9 ust. 2 i 3 dyrektywy)
+  □ do 7 czerwca 2031 — pracodawcy 100-149 pracowników, potem co 3 lata
+    (art. 9 ust. 4 dyrektywy)
   ⚠️ Konkretne terminy i progi ZALEŻĄ OD OSTATECZNEGO brzmienia
   polskiej ustawy implementującej — powyższe to plan wynikający z
   samej dyrektywy, może zostać zmodyfikowany przez ustawodawcę krajowego
@@ -189,14 +198,16 @@ obowiązków informacyjnych/raportowych/zasad równego wynagradzania —
 w przedziale **od 2000 do 60 000 zł** (część źródeł podaje inne widełki,
 3000-50 000 zł — ROZBIEŻNOŚĆ nierozstrzygnięta, zależna od finalnego
 brzmienia ustawy), z możliwością nakładania kar ZA KAŻDE naruszenie
-OSOBNO. **Niezależnie od tego** — zatajenie informacji o wynagrodzeniu
-w procesie rekrutacji JUŻ DZIŚ (Etap 1) może być podstawą grzywny na
-gruncie samego KP.
+OSOBNO. **Dziś** art. 281–283 KP nie zawierają
+osobnego wykroczenia za brak informacji o wynagrodzeniu z art. 18³ᶜᵃ;
+naruszenie może mieć znaczenie w sporze o nierówne traktowanie
+(art. 18³ᵈ KP).
 
-**Odwrócony ciężar dowodu** (zapowiadana najważniejsza zmiana
-proceduralna): w sporze o dyskryminację płacową to PRACODAWCA będzie
-musiał wykazać, że NIE doszło do dyskryminacji — nie pracownik musi
-udowodnić, że doszło.
+**Odwrócony ciężar dowodu** — JUŻ OBOWIĄZUJE (art. 18³ᵇ § 1 KP, od 5.11.2026 także art. 18³ᶠ):
+pracownik wskazuje fakty uprawdopodobniające dyskryminację płacową,
+a PRACODAWCA musi udowodnić, że kierował się obiektywnymi powodami.
+Dyrektywa (art. 18 ust. 2) rozszerza to na sytuacje, gdy pracodawca
+naruszył obowiązki przejrzystości.
 
 ### Znaczenie praktyczne — checklist dla pracodawcy/pełnomocnika
 

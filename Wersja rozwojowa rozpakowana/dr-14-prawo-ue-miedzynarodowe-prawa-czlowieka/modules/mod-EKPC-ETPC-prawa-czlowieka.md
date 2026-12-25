@@ -2,7 +2,7 @@
 
 **Akt:** Konst (Konstytucja RP) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483 (zm.: 2006/1471 od 2006-11-07 — art. 55; 2009/946 od 2009-10-21 — art. 99).
 **Akt:** UUM (ustawa o umowach międzynarodowych) — t.j. Dz.U. 2020 poz. 127.
-**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — zakres: tekst nowelizacji w ELI; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — zakres: tekst nowelizacji w ELI; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -124,7 +124,7 @@ Wynik pracy modułu powinien mieć strukturę: stan faktyczny → kwalifikacja p
 ```
 Europejska Konwencja Praw Człowieka (EKPC):
   Dz.U. 1993 nr 61 poz. 284 ze zm. (ratyfikacja przez Polskę)
-  Protokoły: 1, 4, 6, 7, 11, 13, 14, 16 — weryfikuj ratyfikację każdego przez Polskę
+  Protokoły: 1, 4, 6, 7, 11, 13, 14, 15 (Dz.U. 2021 poz. 1879 — m.in. termin 4 miesięcy), 16 — weryfikuj ratyfikację każdego przez Polskę
   Źródło urzędowe: echr.coe.int + isap.sejm.gov.pl
   ✅ VER: isap.sejm.gov.pl 2026-06-07
 
@@ -132,7 +132,8 @@ Skarga do ETPC — warunki dopuszczalności (art. 34–35 EKPC):
   → Wyczerpanie krajowych środków odwoławczych
   → Termin 4 miesiące od ostatecznej decyzji krajowej (od 01.02.2022 — poprzednio 6 mies.)
   → Istotna niekorzyść (significant disadvantage) — art. 35 ust. 3b EKPC
-  → Brak anonimowości + brak res iudicata
+  → Brak anonimowości + sprawa nierozpatrzona już przez Trybunał i niepoddana innej procedurze międzynarodowej
+    (np. KPCz ONZ), chyba że skarga zawiera nowe, istotne informacje (art. 35 ust. 2 EKPC)
 
 Orzecznictwo ETPC wobec Polski — weryfikuj:
   → hudoc.echr.coe.int (baza HUDOC — wszystkie orzeczenia)
@@ -141,7 +142,8 @@ Orzecznictwo ETPC wobec Polski — weryfikuj:
 
 Karta Praw Podstawowych UE (KPP):
   Dz.Urz. UE C 202 z 7.06.2016, s. 389
-  Stosowanie: wyłącznie gdy państwo wdraża prawo UE (art. 51 ust. 1 KPP)
+  Stosowanie: instytucje, organy i jednostki organizacyjne UE oraz państwa członkowskie wyłącznie w zakresie,
+    w jakim stosują prawo UE (art. 51 ust. 1 KPP)
   ✅ VER: eur-lex.europa.eu 2026-06-07
 ```
 

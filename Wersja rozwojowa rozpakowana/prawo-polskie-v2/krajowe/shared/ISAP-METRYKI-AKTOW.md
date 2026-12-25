@@ -10,9 +10,9 @@
 
 | Akt | Metryka ISAP zweryfikowana | Status roboczy systemu | Uwagi wdrożeniowe |
 |---|---:|---|---|
-| Kodeks postępowania cywilnego | Dz.U. 2026 poz. 468; tekst ujednolicony opracowany na podstawie Dz.U. 2026 poz. 468 i 473 | aktualny na dzień audytu | używać dla pism cywilnych, pracy, gospodarczych i egzekucji sądowej |
+| Kodeks postępowania cywilnego | Dz.U. 2026 poz. 468 t.j.; po t.j.: 2026 poz. 473, 830, 1003, 1046, 1296, 1608 (od 3.01.2027) | PO-TJ-ZMIANY | używać dla pism cywilnych, pracy, gospodarczych i egzekucji sądowej |
 | Kodeks cywilny | Dz.U. 2026 poz. 795 t.j.; późniejsze zmiany sprawdzać przed zastosowaniem | aktualny t.j. na 2026-08-28 | konkretny artykuł i temporalność zawsze fresh gate |
-| Prawo przedsiębiorców | Dz.U. 2026 poz. 1484 t.j. (obwieszczenie 3.11.2026, stan 28.10.2026; obejmuje 2025/1795, 1826, 2026/507) | aktualny wg ELI 2026-11-13 | stosować przy działalności regulowanej i gospodarczej |
+| Prawo przedsiębiorców | Dz.U. 2026 poz. 1484 t.j. (obwieszczenie 3.11.2026, stan 28.10.2026; obejmuje 2025/1795, 1826, 2026/507); po t.j.: 2026 poz. 1542 (od 1.01.2027; art. 47 ust. 1c) | aktualny wg ELI 2026-11-13 | stosować przy działalności regulowanej i gospodarczej |
 
 ---
 
@@ -41,8 +41,8 @@
 
 | Akt | Metryka ISAP zweryfikowana | Status roboczy systemu | Uwagi wdrożeniowe |
 |---|---:|---|---|
-| Kodeks karny | Dz.U. 2026 poz. 1342 t.j. (ELI 2026-10-20: tekst t.j. opublikowany, obejmuje 2025/1818, 1872, 2026/902, 988; brak nowelizacji po t.j.) | wymaga sprawdzenia przepisu na datę czynu | zawsze weryfikować brzmienie historyczne |
-| Kodeks postępowania karnego | Dz.U. 2026 poz. 490; widoczna nowelizacja Dz.U. 2026 poz. 638 oczekująca/zmieniająca | aktualny z koniecznym sprawdzeniem wejścia zmian | kontrolować datę czynności procesowej |
+| Kodeks karny | Dz.U. 2026 poz. 1342 t.j. (ELI 2026-10-20: tekst t.j. opublikowany, obejmuje 2025/1818, 1872, 2026/902, 988); po t.j.: 2026 poz. 1466 (od 21.11.2026; art. 42 i 84 KK) | wymaga sprawdzenia przepisu na datę czynu | zawsze weryfikować brzmienie historyczne |
+| Kodeks postępowania karnego | Dz.U. 2026 poz. 490 t.j.; po t.j.: 2026 poz. 421, 638, 760, 882, 901, 1600 (od 18.12.2026), 1657 (od 1.03.2027) | aktualny z koniecznym sprawdzeniem wejścia zmian | kontrolować datę czynności procesowej |
 
 ---
 
@@ -52,7 +52,7 @@
 |---|---:|---|---|
 | Kodeks pracy | Dz.U. 2026 poz. 1245 t.j. (stan na 27.08.2026; ELI 2026-12-23) | aktualny na dzień audytu z wymogiem sprawdzenia zmian 2026 | szczególnie sprawdzać zmiany PIP i ZFŚS |
 | Kodeks spółek handlowych | tekst ujednolicony ISAP `D20001037Lj.pdf`, opracowanie z 12.03.2026; widoczne zmiany 2025 i 2026 | wymaga sprawdzania wejścia zmian dla spółek | istotne przy zarządzie, KRS, odpowiedzialności, transformacjach |
-| Ustawa o ochronie konkurencji i konsumentów | Dz.U. 2025 poz. 1714 | aktualny na dzień audytu | moduł UOKiK/regulacyjny |
+| Ustawa o ochronie konkurencji i konsumentów | Dz.U. 2025 poz. 1714 t.j.; po t.j.: 2026 poz. 1296 (od 6.11.2026) | PO-TJ-ZMIANY | moduł UOKiK/regulacyjny |
 | Prawo energetyczne | Dz.U. 2026 poz. 43; tekst ujednolicony ISAP `D19970348Lj.pdf` | aktualny na dzień audytu | sprawy URE, taryfy, przyłączenia, koncesje |
 | Prawo komunikacji elektronicznej | Dz.U. 2024 poz. 1221 (brak t.j.; zm. (ELI 2026-10-12): 2025 poz. 637, 820; 2026 poz. 252, 815 od 4.07.2026, 1296) | stosować zamiast uchylanego Prawa telekomunikacyjnego w nowych sprawach | sprawdzać przepisy przejściowe |
 | Ustawa o wspieraniu rozwoju usług i sieci telekomunikacyjnych | Dz.U. 2026 poz. 562 t.j. (poprzedni: 2025 poz. 311); po t.j. (ELI 2026-10-12): 2026 poz. 815 (od 4.07.2026) | aktualny na dzień audytu | inwestycje telekomunikacyjne i dostęp infrastrukturalny |
@@ -66,9 +66,9 @@
 | Ustawa o planowaniu i zagospodarowaniu przestrzennym | Dz.U. 2026 poz. 538; tekst ujednolicony ISAP `D20030717Lj.pdf` | aktualny na dzień audytu | plan ogólny, MPZP, WZ, procedura partycypacyjna |
 | Prawo budowlane | Dz.U. 2026 poz. 524 t.j., ze zm. — zmiany z Dz.U. 2025 poz. 1847 (art. 1 pkt 1 lit. a i c, pkt 3) W MOCY od 20.09.2026 (F-195, RZĄD 1 ELI 2026-09-22); po t.j. także 2026/605, 2026/646, **2026/1161** (w mocy 2.10.2026; rozdz. 10a art. 102a–102c od 2.09.2026) ✅ [VER: ELI DU/1994/414/references, 2026-10-04]. ⛔ Rozp. WT budynków z 12.04.2002 (Dz.U. 2002 nr 75 poz. 690) NIE OBOWIĄZUJE od 20.09.2026 (art. 66 ustawy o zapewnianiu dostępności, t.j. Dz.U. 2024 poz. 1411); nowe – Dz.U. 2026 poz. 1579, w mocy od 1.12.2026 (§ 394 – sprawy wcześniejsze) [VER: ELI 2026-12-08]; przejściowo art. 102a–102c | aktualny t.j. ze zm.; WT — reżim przejściowy | pozwolenie, zgłoszenie, samowola, PINB/WINB |
 | Prawo ochrony środowiska | Dz.U. 2026 poz. 1453 t.j. (ELI 2026-11-11; obwieszczenie 22.10.2026; zastępuje 2025 poz. 647) — ⚠️ POPRAWIONE 2026-08-09 (FAZA 3E/ZASADA 14): poprzednia wersja BŁĘDNIE wskazywała "Dz.U. 2026 poz. 670" — TA pozycja jest tekstem jednolitym ZUPEŁNIE INNEJ ustawy (o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko — tzw. "ustawa OOŚ", akt Z 2008 R., ODRĘBNY od Prawa ochrony środowiska z 2001 r.) — potwierdzone bezpośrednio przez ISAP (obwieszczenie z 9.05.2025, WDU20250000647) | aktualny na dzień aktualizacji (VER 2026-08-09) | decyzje środowiskowe, emisje, kary administracyjne |
-| Ustawa o udostępnianiu informacji o środowisku (OOŚ) — ODRĘBNY akt od Prawa ochrony środowiska, dodane 2026-08-09 | Dz.U. 2026 poz. 670 t.j. (obwieszczenie z 15.05.2026) | aktualny na dzień aktualizacji | decyzje środowiskowe (udział społeczeństwa, oceny oddziaływania — OOŚ/EIA), NIE MYLIĆ z Prawem ochrony środowiska (wiersz wyżej) |
-| Ustawa o ochronie przyrody | Dz.U. 2026 poz. 1315 t.j. (obwieszczenie z 4.09.2026, ogł. 9.10.2026; obejmuje zm. 2026/426, 737, 912; brak zmian po t.j. (ELI 2026-10-12)) | aktualny na dzień audytu | drzewa, formy ochrony, RDOŚ/GDOŚ |
-| Prawo wodne | Dz.U. 2026 poz. 1335 t.j. (ogł. 14.10.2026; obejmuje 2025/1535, 2026/445, 605, 815, 1033 i 1156 — 2026/1156 w tekście jako brzmienie od 1.01.2027); brak zmian po t.j. do 2026-10-15; ⚡ po t.j.: **Dz.U. 2026 poz. 1358** (ustawa z 4.09.2026 o zmianie ustawy – Prawo wodne, ogł. 19.10.2026, w mocy 3.11.2026; tekst odczytany ✅ [VER: ELI DU/2026/1358 text.pdf, RZĄD 1, 2026-10-20] — zmienia WYŁĄCZNIE przepisy o kąpieliskach (wdrożenie dyr. 2006/7/WE): art. 16 pkt 15a, 23, 50c (definicje: duża liczba kąpiących się, klasyfikacja wody w kąpielisku, stały zakaz kąpieli), art. 44 ust. 4, art. 45 ust. 2, nowy art. 46a, art. 47 ust. 2 pkt 5, art. 240 ust. 3 pkt 14a, art. 344 ust. 5 pkt 9–10 (sinice, makroalgi), art. 345 ust. 1–2 (harmonogram próbek), art. 346 ust. 1, 6, 7, 9, art. 347 ust. 2a i 3; ⛔ gospodarki ściekowej i opłat nie dotyczy — żaden moduł korpusu nie obejmuje kąpielisk) ✅ [VER] RZĄD 1 2026-10-20 (metadane ELI DU/2026/1358, `Akty zmieniające` DU/2017/1566) | aktualny na dzień audytu z weryfikacją zmian | Wody Polskie, zgody wodnoprawne |
+| Ustawa o udostępnianiu informacji o środowisku (OOŚ) — ODRĘBNY akt od Prawa ochrony środowiska, dodane 2026-08-09 | Dz.U. 2026 poz. 670 t.j. (obwieszczenie z 15.05.2026); po t.j. zmiany 2026 poz. 1097 (od 2.09.2026), 1157 (od 16.09.2026) i 875 (od 1.01.2027) | t.j. ze zm. | decyzje środowiskowe (udział społeczeństwa, oceny oddziaływania — OOŚ/EIA), NIE MYLIĆ z Prawem ochrony środowiska (wiersz wyżej) |
+| Ustawa o ochronie przyrody | Dz.U. 2026 poz. 1315 t.j. (obwieszczenie z 4.09.2026, ogł. 9.10.2026; obejmuje zm. 2026/426, 737, 912); po t.j.: 2026/1556 (od 10.12.2026; art. 12 ust. 7 pkt 8), 2026/1686 (od 1.01.2028; art. 126 — szkody wyrządzone przez zwierzęta) | aktualny na dzień audytu | drzewa, formy ochrony, RDOŚ/GDOŚ |
+| Prawo wodne | Dz.U. 2026 poz. 1335 t.j. (ogł. 14.10.2026; obejmuje 2025/1535, 2026/445, 605, 815, 1033 i 1156 — 2026/1156 w tekście jako brzmienie od 1.01.2027); brak zmian po t.j. do 2026-10-15; ⚡ po t.j.: **Dz.U. 2026 poz. 1358** (ustawa z 4.09.2026 o zmianie ustawy – Prawo wodne, ogł. 19.10.2026, w mocy 3.11.2026; tekst odczytany ✅ [VER: ELI DU/2026/1358 text.pdf, RZĄD 1, 2026-10-20] — zmienia WYŁĄCZNIE przepisy o kąpieliskach (wdrożenie dyr. 2006/7/WE): art. 16 pkt 15a, 23, 50c (definicje: duża liczba kąpiących się, klasyfikacja wody w kąpielisku, stały zakaz kąpieli), art. 44 ust. 4, art. 45 ust. 2, nowy art. 46a, art. 47 ust. 2 pkt 5, art. 240 ust. 3 pkt 14a, art. 344 ust. 5 pkt 9–10 (sinice, makroalgi), art. 345 ust. 1–2 (harmonogram próbek), art. 346 ust. 1, 6, 7, 9, art. 347 ust. 2a i 3; ⛔ gospodarki ściekowej i opłat nie dotyczy — żaden moduł korpusu nie obejmuje kąpielisk) ✅ [VER] RZĄD 1 2026-10-20 (metadane ELI DU/2026/1358, `Akty zmieniające` DU/2017/1566); 2026 poz. 1632 (od 22.12.2026; art. 340 — protokół kontroli, zastrzeżenia w terminie 7 dni) | aktualny na dzień audytu z weryfikacją zmian | Wody Polskie, zgody wodnoprawne |
 
 ---
 
@@ -76,9 +76,9 @@
 
 | Akt | Metryka ISAP zweryfikowana | Status roboczy systemu | Uwagi wdrożeniowe |
 |---|---:|---|---|
-| Ustawa o cudzoziemcach | Dz.U. 2025 poz. 1079; po t.j. widoczna zmiana Dz.U. 2025 poz. 1794 | wymaga sprawdzenia przepisów przejściowych | pobyt, powrót, wydalenie, zezwolenia |
+| Ustawa o cudzoziemcach | Dz.U. 2025 poz. 1079; po t.j. zmiany Dz.U. 2025 poz. 1794, 2026 poz. 203 (od 5.03.2026) i 1646 (od 23.12.2026) | wymaga sprawdzenia przepisów przejściowych | pobyt, powrót, wydalenie, zezwolenia |
 | Ustawa o ochronie danych osobowych | tekst ujednolicony ISAP `D20181000Lj.pdf` | wymaga sprawdzenia Dz.U. przed cytowaniem | postępowanie przed UODO + RODO |
-| Ustawa o pomocy społecznej | Dz.U. 2026 poz. 639 t.j. (stan na 28.04.2026; ELI 2026-12-23) | wymaga sprawdzenia aktualnego ujednolicenia | zasiłki, DPS, świadczenia, odwołania SKO/WSA |
+| Ustawa o pomocy społecznej | Dz.U. 2026 poz. 639 t.j. (stan na 28.04.2026; ELI 2026-12-23); po t.j. zmiany 2026 poz. 974 (od 5.08.2026) i 986 (od 7.08.2026) | wymaga sprawdzenia aktualnego ujednolicenia | zasiłki, DPS, świadczenia, odwołania SKO/WSA |
 
 ---
 
@@ -88,7 +88,7 @@
 2. Jeżeli pismo ma zawierać cytat przepisu — pobierz aktualne brzmienie z ISAP.
 3. Jeżeli sprawa dotyczy zdarzenia historycznego — sprawdź brzmienie przepisu na datę zdarzenia.
 4. Jeżeli status aktu to „oczekujący na wejście w życie”, nie stosuj go do zdarzeń wcześniejszych bez analizy przepisów przejściowych.
-5. Jeżeli w module dziedzinowym jest sprzeczny Dz.U., nadrzędny jest ten rejestr i aktualny ISAP.
+5. Jeżeli w module dziedzinowym jest sprzeczny Dz.U., rozstrzyga aktualny ISAP/ELI, nie ten rejestr (może być starszy niż nagłówek modułu lub `KATALOG-TJ.md`).
 
 ---
 
@@ -98,21 +98,21 @@
 
 | Akt | Metryka kontrolna | Status roboczy |
 |---|---:|---|
-| KPC | Dz.U. 2026 poz. 468 | AKTUALNY-ISAP |
+| KPC | Dz.U. 2026 poz. 468 t.j.; po t.j.: 2026 poz. 473, 830, 1003, 1046, 1296, 1608 (od 3.01.2027) | PO-TJ-ZMIANY |
 | KPA | Dz.U. 2025 poz. 1691 | AKTUALNY-ISAP |
-| PPSA | Dz.U. 2026 poz. 143 | AKTUALNY-ISAP |
-| Ordynacja podatkowa | Dz.U. 2026 poz. 622 (t.j. 25.05.2026) | AKTUALNY-ISAP |
-| Prawo restrukturyzacyjne | Dz.U. 2026 poz. 533 | AKTUALNY-ISAP |
-| Prawo upadłościowe | Dz.U. 2026 poz. 913 t.j. | aktualny t.j.; późniejsze zmiany fresh gate |
+| PPSA | Dz.U. 2026 poz. 143 t.j.; po t.j.: 2025 poz. 1882 (od 1.03.2026), 2026 poz. 846 (od 26.06.2026) | PO-TJ-ZMIANY |
+| Ordynacja podatkowa | Dz.U. 2026 poz. 622 t.j.; po t.j.: 2025 poz. 1235; 2026 poz. 825, 846, 1154, a od 1.01.2027 r. 875, 1098, 1542 i od 11.01.2027 r. 1206 | PO-TJ-ZMIANY |
+| Prawo restrukturyzacyjne | Dz.U. 2026 poz. 533 t.j.; po t.j.: 2026 poz. 1206 (od 11.01.2027), 176 (od 18.02.2027), 1605 (od 1.01.2028) | PO-TJ-ZMIANY |
+| Prawo upadłościowe | Dz.U. 2026 poz. 913 t.j.; po t.j.: 2026 poz. 1206 (od 11.01.2027) | PO-TJ-ZMIANY |
 | Koszty sądowe w sprawach cywilnych | Dz.U. 2025 poz. 1228 | PO-TJ-ZMIANY |
 | Prawo budowlane | Dz.U. 2026 poz. 524 ze zm. — art. 1 pkt 1 lit. a i c, pkt 3 zm. 2025/1847 w mocy od 20.09.2026 (F-195); zm. 2026/1161 w mocy od 2.10.2026 | PO-TJ-ZMIANY |
-| Planowanie i zagospodarowanie przestrzenne | Dz.U. 2026 poz. 538 | AKTUALNY-ISAP |
-| Prawo ochrony środowiska | Dz.U. 2026 poz. 670 | AKTUALNY-ISAP |
-| Ustawa o cudzoziemcach | Dz.U. 2025 poz. 1079 + zmiana Dz.U. 2025 poz. 1794 | PO-TJ-ZMIANY |
-| Prawo energetyczne | Dz.U. 2026 poz. 43 + zmiana Dz.U. 2026 poz. 516 | PO-TJ-ZMIANY |
+| Planowanie i zagospodarowanie przestrzenne | Dz.U. 2026 poz. 538 t.j.; po t.j.: 2026 poz. 781 (część od 1.01.2027), 864, 912 | PO-TJ-ZMIANY |
+| Prawo ochrony środowiska | Dz.U. 2026 poz. 1453 t.j.; po t.j.: 2026 poz. 1632 (od 22.12.2026), 1604 (od 1.01.2027) | PO-TJ-ZMIANY |
+| Ustawa o cudzoziemcach | Dz.U. 2025 poz. 1079 t.j. + zmiany Dz.U. 2025 poz. 1794; 2026 poz. 203, 1646 (od 23.12.2026) | PO-TJ-ZMIANY |
+| Prawo energetyczne | Dz.U. 2026 poz. 43 t.j. + zmiany Dz.U. 2026 poz. 516, 607, 900 (część od 2027 i 2028), 1347 (część od 17.10.2027), 1348, 1709 (od 31.12.2026) | PO-TJ-ZMIANY |
 | Krajowy system cyberbezpieczeństwa | Dz.U. 2026 poz. 20 t.j.; po t.j. (ELI 2026-10-12): 2026 poz. 252, 815 (od 4.07.2026), 1003, 1206 | PO-TJ-ZMIANY |
-| Ochrona ludności i obrona cywilna | Dz.U. 2024 poz. 1907 (brak t.j.); zm. (ELI 2026-10-12): 2025 poz. 1705; 2026 poz. 646 (od 29.05.2026), 815 (od 4.07.2026) | PO-TJ-ZMIANY |
-| KSH | tekst ujednolicony ISAP, aktualizacja 2026-03-12 + zmiany 2026 | PO-TJ-ZMIANY |
+| Ochrona ludności i obrona cywilna | Dz.U. 2024 poz. 1907 (brak t.j.); zm. (ELI 2026-10-12): 2025 poz. 1705 (od 1.01.2027); 2026 poz. 646 (od 29.05.2026), 815 (od 4.07.2026) | PO-TJ-ZMIANY |
+| KSH | t.j. Dz.U. 2024 poz. 18; zmiany 2024 poz. 96, 2026 poz. 176, 187, 644 i 1440 (od 3.12.2026: art. 238 § 1, art. 243 § 2, art. 300⁹⁵ § 2) | PO-TJ-ZMIANY |
 | PIT | Dz.U. 2026 poz. 592 (t.j. 17.04.2026) | PO-TJ-ZMIANY |
 | CIT | Dz.U. 2026 poz. 554 (t.j. 27.03.2026) | PO-TJ-ZMIANY |
 

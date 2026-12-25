@@ -1,6 +1,6 @@
 ---
 name: dr-05-prawo-administracyjne-sadowoadministracyjne
-version: "3.76"
+version: "3.77"
 description: "Prawo administracyjne i sądowoadministracyjne: KPA, PPSA, decyzje, bezczynność, WSA/NSA, egzekucja administracyjna, cudzoziemcy i postępowania urzędowe."
 dependencies:
   requires:
@@ -91,7 +91,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W11 Dwuinstancyjność postępowania (art. 15 KPA — obowiązek pełnej oceny)
 - BAS-W12 Wynagrodzenie dla egzekucji administracyjnej (zmiana 25.03.2024 UPEA)
 - BAS-W21 Informacja przetworzona (UDIP art. 3 — "szczególna istotność")
-- BAS-W29 Pełnomocnik z urzędu — prawo do sądu (art. 117 KPC)
+- BAS-W29 Pełnomocnik z urzędu — prawo do sądu (przed WSA/NSA: prawo pomocy, art. 243–246 PPSA; art. 117 KPC tylko w sprawach cywilnych)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
 ## Moduły (26 łącznie — ✓ 26 OK, ☐ 0 STUB)
@@ -148,7 +148,7 @@ KOMPLETNOŚĆ — wszystkie tematy potwierdzone obecne po podziale.
               (dodany 2026-07-27, na żądanie użytkownika, analogiczny
                do mod-ustawa-RPO — Rzecznik Praw Dziecka: kompetencje
                interwencyjne art. 10/10a [termin 30 dni], procesowe
-               art. 7 [udział w TK, kasacja, wniosek do SN, na prawach
+               art. 10 [udział w TK, kasacja, wniosek do SN, na prawach
                prokuratora w post. cywilnym/administracyjnym/
                nieletnich], immunitet, rozgraniczenie od RPO/RPP)
   [✓] OK    mod-KPA-decyzja-i-odwolanie
@@ -197,12 +197,9 @@ KOMPLETNOŚĆ — wszystkie tematy potwierdzone obecne po podziale.
                Komplementarny do mod-KPA-tryby-nadzwyczajne-i-
                strategia, NIE duplikuje kwalifikacji skargi do WSA.
                ✅ ROZSZERZONY 2026-08-20 — naprawa F-88, punkt PPSA:
-               nowa sekcja 7, doprecyzowanie ustawą Dz.U. 2026 poz. 846
-               [w życie 1.10.2026] terminu skargi do WSA na opinię
-               transgraniczną i odmowę jej wydania. ⚠️ [NIEWERYFIKOWANE
-               RZĄD 1] — dokładny artykuł i treść NIE potwierdzone,
-               ISAP zablokowany; pozostała treść nowelizacji PPSA z tej
-               ustawy NIEOPRACOWANA.
+               nowa sekcja 7, zmiany PPSA z ustawy Dz.U. 2026 poz. 846
+               (art. 10, w życie 26.06.2026): wyłącznie art. 53 § 1
+               i art. 264 § 2.
                ✅ ROZSZERZONY 2026-08-22 — naprawa pozycji #9 mapy
                pokrycia PPSA: nowa sekcja 4, Dział V Rozdz. 1-2 (koszty,
                wpis, opłata kancelaryjna, art. 199-242) — dopełnienie
@@ -314,7 +311,7 @@ view dr-05-prawo-administracyjne-sadowoadministracyjne/MAPA-POKRYCIA.md
 ## Powiązania zewnętrzne
 - Wchodzi z: `prawo-polskie-v2` → `ROUTING-MAP.md` → ten skill
 - KPA / PPSA: teraz KANONICZNIE tutaj → `mod-KPA-postepowanie-administracyjne` (PRZENIESIONY 2026-07-19 z DR-04)
-- Cudzoziemcy (prawo pracy): `dr-04` → `mod-ustawa-cudzoziemcy`
+- Cudzoziemcy (zezwolenia na pracę): tutaj → `mod-ustawa-cudzoziemcy-zatrudnianie`; stosunek pracy: `dr-04` → `mod-KP-prawo-pracy`
 - Wychodzi do: `pisma-procesowe-v3` / `analiza-sadowa-v6` / `orzeczenia-sadowe-v2`
 - Weryfikacja prawa: ELI (RZĄD 1)
 - Orzecznictwo: orzeczenia.nsa.gov.pl, cbosa.nsa.gov.pl

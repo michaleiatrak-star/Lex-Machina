@@ -21,7 +21,7 @@ Trzy zagadnienia dotyczące **etapu wykonania zamówienia** (po wyborze wykonawc
 wydzielone z modułu głównego dla przejrzystości:
 
 1. Compliance SWZ/OPZ (art. 99 PZP) — kontrola opisu przedmiotu zamówienia
-2. Podwykonawstwo (art. 462–475 PZP)
+2. Podwykonawstwo (art. 462–465 PZP)
 3. Zabezpieczenie należytego wykonania (art. 449–453 PZP)
 
 Moduł główny (`mod-PZP-zamowienia-publiczne-KIO.md`) pokrywa: progi, terminy,
@@ -40,7 +40,7 @@ umowy (art. 454–455), certyfikację wykonawców.
 |---|---|
 | art. 99 ust. 1 PZP | Opis jednoznaczny i wyczerpujący |
 | art. 99 ust. 4 PZP | **Zakaz** wskazania znaków towarowych, patentów, specyficznego pochodzenia |
-| art. 99 ust. 5 PZP | Wyjątek: uzasadniona potrzeba + klauzula „**lub równoważny**" |
+| art. 99 ust. 5 PZP | Wyjątek: tylko gdy zamawiający nie może opisać przedmiotu wystarczająco precyzyjnie i zrozumiale + klauzula „**lub równoważny**" |
 | art. 99 ust. 6 PZP | Obowiązek określenia **kryteriów równoważności** |
 
 ### Sekwencja weryfikacji SWZ
@@ -64,7 +64,9 @@ KROK C3 — Porównanie parametrów produktu z SWZ:
   Tabela: [parametr | wymagana wartość | oferowana wartość | wynik ✅/❌/⚠️]
   Przy ❌ lub ⚠️ → pytanie do zamawiającego (art. 135 PZP)
 
-KROK C4 — Pytanie do zamawiającego (termin: przed połową terminu składania ofert):
+KROK C4 — Pytanie do zamawiającego; obowiązek odpowiedzi tylko, gdy wniosek wpłynie najpóźniej
+  14 dni (7 dni przy skróconym terminie z art. 138 ust. 2 pkt 2) przed upływem terminu składania
+  ofert — art. 135 ust. 2 PZP; w trybie podstawowym 4 dni — art. 284 ust. 2 PZP:
   Wzór: "Dot. [nr postępowania], SWZ rozdział [X], pkt [Y]:
   Prosimy o wyjaśnienie czy wymóg [opis] jest bezwzględny, czy możliwe jest
   zaoferowanie urządzenia o parametrach [opis alternatywny] spełniającego tę samą funkcję.
@@ -83,12 +85,14 @@ Orzecznictwo KIO — zasada neutralności opisu: weryfikuj na orzeczenia.uzp.gov
 
 ---
 
-## 2. PODWYKONAWSTWO (art. 462–475 PZP)
+## 2. PODWYKONAWSTWO (art. 462–465 PZP)
 
 ```
 OBOWIĄZKI WYKONAWCY:
-  □ Wskazanie podwykonawców w ofercie (jeśli znani)
-  □ Zgłoszenie podwykonawcy do zamawiającego przed przystąpieniem do prac
+  □ Wskazanie w ofercie części powierzanych podwykonawcom i ich nazw (jeśli znani) — gdy zamawiający
+     tego zażąda (art. 462 ust. 2)
+  □ Podanie danych podwykonawców przed przystąpieniem do wykonania: roboty budowlane i usługi w miejscu
+     pod bezpośrednim nadzorem zamawiającego (ust. 3); przy pozostałych — na jego żądanie (ust. 4)
   → Podstawy wykluczenia wobec podwykonawcy: zamawiający może je badać, jeżeli
      przewidział to w dokumentach zamówienia; gdy zachodzą — żąda zastąpienia
      podwykonawcy w wyznaczonym terminie (art. 462 ust. 3, 5–6)
@@ -99,22 +103,30 @@ OBOWIĄZKI WYKONAWCY:
      brak zastrzeżeń / sprzeciwu w terminie = akceptacja (ust. 4 i 7)
   → Termin zapłaty podwykonawcy w umowie o podwykonawstwo: najwyżej 30 dni od
      doręczenia faktury lub rachunku (art. 464 ust. 2)
+  → Roboty budowlane — także umowy o podwykonawstwo na DOSTAWY lub USŁUGI: kopia w 7 dni od
+     zawarcia, poza umowami poniżej 0,5 % wartości umowy i o przedmiocie wskazanym w dokumentach
+     zamówienia; wyłączenie nie działa powyżej 50 000 zł, a zamawiający może określić niższą wartość
+     (art. 464 ust. 8)
   (Poprawione 2026-12-03, zgł. #168: wcześniej „sprzeciw 14 dni (art. 464)”.)
 
 BEZPOŚREDNIA ZAPŁATA ZAMAWIAJĄCEGO NA RZECZ PODWYKONAWCY (art. 465 PZP):
-  → Gdy wykonawca nie zapłacił podwykonawcy za roboty budowlane
-  → Podwykonawca zgłasza roszczenie do zamawiającego
-  → Zamawiający wstrzymuje płatność wykonawcy do wyjaśnienia
-  → Uwaga: zamawiający odpowiada solidarnie za wynagrodzenie podwykonawcy
-    (roboty budowlane — art. 647¹ KC stosowany posiłkowo)
+  → Tylko przy umowach na roboty budowlane: wymagalne wynagrodzenie z umowy zaakceptowanej przez
+    zamawiającego (roboty) albo mu przedłożonej (dostawy, usługi), gdy zobowiązany uchyla się od
+    zapłaty (ust. 1); należności powstałe po akceptacji / przedłożeniu, bez odsetek (ust. 2–3)
+  → Zamawiający daje wykonawcy co najmniej 7 dni na pisemne uwagi (ust. 4), po czym płaci, odmawia
+    albo składa kwotę do depozytu sądowego (ust. 5)
+  → Wypłaconą kwotę potrąca z wynagrodzenia wykonawcy (ust. 6)
+  → Obok tego solidarna odpowiedzialność zamawiającego jako inwestora za roboty zgłoszone przed ich
+    rozpoczęciem, chyba że złożył sprzeciw (art. 647¹ § 1 KC w zw. z art. 465 ust. 8 PZP)
 
 UDOSTĘPNIENIE ZASOBÓW przez podmioty trzecie (art. 118–123 PZP):
   → Wykonawca może polegać na zdolnościach podmiotu trzeciego
-  → Wymaga: pisemnego zobowiązania podmiotu trzeciego
+  → Wymaga: zobowiązania podmiotu trzeciego albo innego podmiotowego środka dowodowego, że wykonawca
+    będzie dysponował zasobami — składanych z wnioskiem albo ofertą (art. 118 ust. 3)
   → Podmiot trzeci odpowiada solidarnie z wykonawcą za SZKODĘ zamawiającego wskutek
     nieudostępnienia zasobów (sytuacja finansowa lub ekonomiczna), chyba że bez winy (art. 120)
     (KOREKTA 2026-12-23: było „solidarnie za wykonanie”; t.j. 2026/793)
-  ⚠️ Weryfikuj aktualne przepisy art. 462–475 PZP w ELI (RZĄD 1)
+  ⚠️ Weryfikuj aktualne przepisy art. 462–465 PZP w ELI (RZĄD 1)
 ```
 
 ---
@@ -149,7 +161,9 @@ ZWROT (art. 453): w 30 dni od wykonania zamówienia i uznania go za należycie
 
 GWARANCJA JAKOŚCI (różna od zabezpieczenia!):
   → Część oferty — wykonawca określa warunki gwarancji
-  → Komisja KIO orzeka o sporach w trakcie realizacji dotyczących gwarancji
+  → Spory o gwarancję w toku realizacji rozstrzyga sąd powszechny albo mediacja / polubowne
+    rozwiązanie sporu (art. 591 PZP); KIO orzeka tylko o czynnościach i zaniechaniach zamawiającego
+    w postępowaniu o udzielenie zamówienia (art. 513 PZP)
   ⚠️ Weryfikuj aktualne art. 449–453 PZP w ELI (RZĄD 1)
 ```
 
@@ -164,14 +178,17 @@ CO TO JEST:
   □ Wykonawca spełnia wskazane w certyfikacie warunki udziału
 
 KORZYŚCI:
-  Zamawiający akceptuje certyfikat zamiast JEDZ i dokumentów podmiotowych
+  Certyfikat zastępuje podmiotowe środki dowodowe w swoim zakresie (art. 124 ust. 2 PZP),
+  nie JEDZ / oświadczenie z art. 125 ust. 1 PZP; co do art. 109 ust. 1 pkt 1 PZP (podatki, składki)
+  zamawiający może mimo certyfikatu żądać środków dowodowych (art. 124 ust. 4)
   Wielokrotne użycie w różnych postępowaniach
 
 PODMIOTY CERTYFIKUJĄCE:
   Akredytowane przez PCA (Polskie Centrum Akredytacji)
   Weryfikuj rejestr: pca.gov.pl / uzp.gov.pl
 
-STATUS: Obowiązuje od 12.07.2026 (wyjątek: art. 5 zmieniony art. 11 ust. 4 PZP — od 01.01.2026)
+STATUS: Obowiązuje od 12.07.2026; część przepisów wcześniej (art. 14, 19–23, 25, 32–35 oraz zmiana
+art. 11 ust. 4 PZP), a poziomy zdolności dla dostaw i usług po 4 latach od ogłoszenia (art. 42)
 ⚠️ Nowe — weryfikuj aktualną praktykę i interpretacje UZP
 web_search: "certyfikacja wykonawców zamówień publicznych Dz.U. 2025 poz. 1235 PCA UZP"
 ```

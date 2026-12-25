@@ -1,6 +1,5 @@
-# mod-DY — Geodezja, kartografia, wywłaszczenia i gospodarka nieruchomościami
+# mod-PrGeodezyjne — Geodezja, kartografia, wywłaszczenia i gospodarka nieruchomościami
 
-**Akt:** PrEn (Prawo energetyczne) — t.j. Dz.U. 2026 poz. 43 (zm. po t.j.: 2026/516 od 2026-04-16 — art. 9c ust. 2 pkt 16a, ust. 9ba–9bb, 15j (dodany); 2026/516 od 2026-04-30 — art. 3, 4j, 5, 5ad, 5ga, 5gb, 6h, 6i (dodane), 7, 7¹, 7² (dodane), 8, 8a, 9aa (dodany), 9c, 9dc, 9g, 9j, 10e (dodany), 11ze, 16, 23, 23b, 23ba (dodany), 23m, 23oa (dodany), 28, 31g, 33a–33d (dodane), 34, 43g, 56, 56a (dodany), 57a, 57b, 57c, 57d, 57f, 57g; 2026/607 od 2026-05-21 — art. 23r, 35; 2026/900 od 2026-07-21 — art. 3, 4j, 7, 7b, 32, 33, 43, 45 ust. 1 pkt 1c, 46 ust. 6 pkt 11, 47, 54, 62c; 2026/900 [OD 2027-06-30: 2026/900] — art. 3a, 5; 2026/900 [OD 2028-01-07: 2026/900] — art. 45 ust. 1 pkt 1b, ust. 1la, 46 ust. 5, ust. 6 pkt 3a; 2026/1348 od 2026-10-17 — art. 4k, 7, 11, 11t, 11y, 11zc, 11zha (dodany), 32d, 43c, 56; 2026/1348 od 2026-10-31 — art. 3, 9g, 9j, 9ja–9je (dodane), 28, 56 ust. 1 pkt 19a–19b, ust. 3, 3d; 2026/1347 od 2026-12-01 — art. 3, 7, 9g, 16; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 7 ust. 1aa (dodany), ust. 8g pkt 8 (dodany), 8 ust. 1, 9c ust. 3 pkt 11, 16 ust. 4a, 8⁴ (dodane), ust. 8bb; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 7a, 7a¹, 23, 56).
 **Akt:** PrGeod (Prawo geodezyjne i kartograficzne) — t.j. Dz.U. 2026 poz. 1389 (przyszłe ujęte w t.j.: 2025/1792 [OD 2027-06-17: 2025/1792] — art. 7a ust. 1 pkt 6 lit. b tiret trzecie (uchylone), art. 7a ust. 3 (dodany), art. 24 ust. 6 (dodany)).
 **Akt:** UGN (ustawa o gospodarce nieruchomościami) — t.j. Dz.U. 2026 poz. 399 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10; 2026/875 [OD 2027-01-01: 2026/875] — art. 93; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 37).
 **Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j.: 2026/781 od 2026-07-01 — art. 2, 8g, 15, 17, 20, 37ea, 37eb, 37eba (dodany), 37ebb (dodany), 37ec, 37ed, 37eea (dodany), 37efa (dodany), 37g, 37i, 37k, 53, 54, 62, 67h (przez zmianę art. 1 ustawy 2023/1688), 67i (przez zmianę art. 1 ustawy 2023/1688); 2026/781 od 2026-10-01 — art. 8f (przez zmianę art. 1 ustawy 2023/1688), 8g ust. 1a, 8h; 2026/781 [OD 2027-01-01: 2026/781] — art. 52, 63, 64b; 2026/912 od 2026-07-31 — art. 8e, 17, 38b; 2026/864 od 2026-10-01 — art. 53).
@@ -55,28 +54,45 @@ PODSTAWA: art. 112-142 ustawy o gospodarce nieruchomościami (ugn),
 
 ODSZKODOWANIE:
   → Wysokość: RÓWNA WARTOŚCI RYNKOWEJ wywłaszczanego prawa (art. 128
-    ust. 1 ugn) — na podstawie AKTUALNEGO operatu szacunkowego
+    ust. 1, art. 134 ust. 1 ugn) — na podstawie AKTUALNEGO operatu szacunkowego
     rzeczoznawcy (orzecznictwo NSA: odszkodowanie MUSI być oparte na
     aktualnym operacie, nie historycznym)
   → Pomniejszenie: o wartość innych praw rzeczowych obciążających
     nieruchomość (np. użytkowanie wieczyste JST)
   → Organ ustalający: STAROSTA (zadanie z zakresu administracji
     rządowej), w decyzji o wywłaszczeniu LUB decyzji odrębnej
+  → ⚠️ DROGI (ZRID) — INNY REŻIM: odszkodowanie ustala organ, który wydał
+    decyzję ZRID (wojewoda — drogi krajowe i wojewódzkie, starosta —
+    powiatowe i gminne; art. 11a ust. 1, art. 12 ust. 4a), wg stanu z dnia
+    decyzji I instancji (art. 18 ust. 1); wydanie nieruchomości w **30 DNI**
+    daje +5% (art. 18 ust. 1e) → `mod-GDDKiA-specustawa-drogowa-ZRID.md`
   → Możliwa nieruchomość ZAMIENNA zamiast/obok odszkodowania
     pieniężnego, z dopłatą różnicy wartości
 
 ZWROT WYWŁASZCZONEJ NIERUCHOMOŚCI (art. 136-142 ugn):
-  → WARUNEK: cel wywłaszczenia NIE ZOSTAŁ ZREALIZOWANY (nieruchomość
-    stała się zbędna na cel określony w decyzji)
-  → Termin na złożenie WNIOSKU o zwrot: **3 MIESIĄCE** od otrzymania
-    zawiadomienia od starosty o zbędności nieruchomości (art. 136
-    ust. 3) — TERMIN ZAWITY, po jego upływie prawo do zwrotu WYGASA
+  → WARUNEK: nieruchomość ZBĘDNA na cel z decyzji (art. 137 ust. 1): w 7 lat
+    od ostateczności decyzji nie rozpoczęto prac ALBO w 10 lat celu nie
+    zrealizowano; ⚠️ wyjątek (wyrok TK P 38/11, Dz.U. 2014 poz. 376): nie jest
+    zbędna nieruchomość wywłaszczona przed 27.05.1990, jeżeli cel zrealizowano
+    przed złożeniem wniosku i przed 22.09.2004
+  → Termin na złożenie WNIOSKU o zwrot (do starosty, art. 136 ust. 3):
+    a) **3 MIESIĄCE** od otrzymania zawiadomienia organu o ZAMIARZE UŻYCIA
+       nieruchomości na inny cel (art. 136 ust. 2 i 5; przy braku możliwości
+       zawiadomienia — ust. 2a),
+    b) niezależnie od zawiadomienia — **20 LAT** od dnia ostateczności
+       decyzji o wywłaszczeniu (art. 136 ust. 7);
+    po upływie uprawnienie do zwrotu WYGASA
   → WARUNEK ZWROTU: poprzedni właściciel/spadkobierca musi ZWRÓCIĆ
     otrzymane odszkodowanie (lub nieruchomość zamienną + ew. dopłatę),
-    proporcjonalnie przy zwrocie udziału — WARTOŚĆ przeliczana na
-    dzień ZWROTU (nie dzień wywłaszczenia), bez uwzględnienia zmian
-    MPZP i otoczenia
-  → Organ: STAROSTA wydaje decyzję o zwrocie (art. 141 ust. 1)
+    proporcjonalnie przy zwrocie części lub udziału — kwota ZWALORYZOWANA,
+    nie wyższa niż wartość rynkowa w dniu ZWROTU (art. 140 ust. 2),
+    korygowana o zmianę wartości wskutek działań na nieruchomości, bez
+    skutków zmian MPZP i otoczenia (ust. 4); na wniosek raty do 10 LAT
+    (art. 141 ust. 1)
+  → Organ: STAROSTA wydaje decyzję o zwrocie (art. 142 ust. 1)
+  → ⛔ ROSZCZENIE NIE PRZYSŁUGUJE (art. 229), gdy przed wejściem ustawy w
+    życie nieruchomość sprzedano lub oddano w użytkowanie wieczyste osobie
+    trzeciej i prawo to ujawniono w księdze wieczystej
   → ⚠️ WAŻNE ZASTRZEŻENIE (uchwała 7 sędziów NSA z 13.04.2015, I OPS
     3/14): jeśli Skarb Państwa/JST ZBYŁO nieruchomość osobie trzeciej
     Z POMINIĘCIEM procedury zawiadomienia o zbędności — to może być
@@ -85,7 +101,10 @@ ZWROT WYWŁASZCZONEJ NIERUCHOMOŚCI (art. 136-142 ugn):
     stanu faktycznego
   → Jeśli nieruchomość ISTOTNIE PRZEKSZTAŁCONA (np. zabudowana
     infrastrukturą publiczną) — zamiast zwrotu w naturze może
-    przysługiwać ODSZKODOWANIE za utratę możliwości odzyskania
+    przysługiwać ODSZKODOWANIE za utratę możliwości odzyskania —
+    dochodzone przed SĄDEM POWSZECHNYM (ustawa o gospodarce
+    nieruchomościami go nie przewiduje; nieruchomość podlega zwrotowi w
+    stanie z dnia zwrotu, art. 139)
 
 Potwierdzone w 6+ zgodnych źródłach (lexlege.pl — dosłowny tekst ugn,
 inlegis.pl, sk-kancelaria.com.pl, wywlaszczenie.pl).
@@ -96,16 +115,20 @@ użytkownika — dotąd NIEOBECNE w systemie jako odrębny temat)
 
 ```
 PIERWOKUP KODEKSOWY (ogólny, art. 596-602 KC):
-  → Termin wykonania: **1 MIESIĄC** od otrzymania zawiadomienia o
-    warunkowej umowie sprzedaży, CHYBA że inny termin zastrzeżono w
-    umowie/ustawie szczególnej
-  → Forma: oświadczenie uprawnionego w formie AKTU NOTARIALNEGO
-  → Sprzedaż BEZWARUNKOWA mimo istniejącego prawa pierwokupu = zasadniczo
-    NIEWAŻNA (sprzedawca musi zawrzeć umowę WARUNKOWĄ, dającą
-    uprawnionemu szansę wykonania pierwokupu)
+  → Termin wykonania od otrzymania zawiadomienia o sprzedaży (art. 598
+    § 2): nieruchomość — **1 MIESIĄC**, inne rzeczy — **1 TYDZIEŃ**, CHYBA
+    że zastrzeżono inne terminy
+  → Forma: oświadczenie składa się zobowiązanemu; gdy umowa sprzedaży
+    wymaga formy szczególnej (nieruchomość — akt notarialny), oświadczenie
+    w tej samej formie (art. 597 § 2)
+  → Sprzedaż BEZWARUNKOWA mimo prawa pierwokupu (art. 599): NIEWAŻNA tylko,
+    gdy pierwokup przysługuje Z USTAWY Skarbowi Państwa, JST, współwłaścicielowi
+    albo dzierżawcy (§ 2); w pozostałych przypadkach (np. pierwokup umowny) —
+    umowa ważna, a sprzedawca odpowiada za SZKODĘ (§ 1)
 
 PIERWOKUP NIERUCHOMOŚCI ROLNEJ (ustawa z 11.04.2003 o kształtowaniu
-  ustroju rolnego, art. 3-9) — HIERARCHIA UPRAWNIONYCH:
+  ustroju rolnego, t.j. Dz.U. 2026 poz. 941, art. 3-9) — HIERARCHIA UPRAWNIONYCH:
+  ⛔ Najpierw art. 2a: nabywcą co do zasady tylko rolnik indywidualny; wyjątki w ust. 3 i nast.
   1) DZIERŻAWCA nieruchomości rolnej — TYLKO gdy ŁĄCZNIE spełnione:
      a) umowa dzierżawy w FORMIE PISEMNEJ z DATĄ PEWNĄ,
      b) wykonywana NIEPRZERWANIE CO NAJMNIEJ 3 LATA licząc od daty pewnej,
@@ -115,7 +138,8 @@ PIERWOKUP NIERUCHOMOŚCI ROLNEJ (ustawa z 11.04.2003 o kształtowaniu
      to uprawnienie
   2) KOWR (Krajowy Ośrodek Wsparcia Rolnictwa, działający na rzecz
      Skarbu Państwa) — gdy BRAK uprawnionego dzierżawcy LUB dzierżawca
-     NIE WYKONAŁ swojego prawa
+     NIE WYKONAŁ swojego prawa; przy KILKU ustawowych pierwokupach (np.
+     współwłaściciela, art. 166 KC) pierwszeństwo ma KOWR (art. 3 ust. 4a)
      → Próg WEJŚCIA w reżim ustawy: nieruchomość rolna o powierzchni
        użytków rolnych **≥0,3 ha** (poniżej — ustawa NIE MA zastosowania)
      → Termin na oświadczenie KOWR: **1 MIESIĄC** od otrzymania
@@ -125,10 +149,19 @@ PIERWOKUP NIERUCHOMOŚCI ROLNEJ (ustawa z 11.04.2003 o kształtowaniu
        rodzinne nabywcy DO POWIERZCHNI NIE WIĘKSZEJ niż 300 ha, a
        nieruchomość leży w gminie zamieszkania nabywcy LUB gminie
        SĄSIEDNIEJ
-     → Jeśli cena w umowie RAŻĄCO ODBIEGA od wartości rynkowej — KOWR
-       może w terminie **14 DNI** wystąpić do SĄDU o ustalenie ceny
-  → Naruszenie procedury (brak zawiadomienia uprawnionego) → nabycie
-    MOŻE BYĆ NIEWAŻNE (art. 9 ustawy) — w tym nabycie oparte na
+     → Jeśli cena w umowie RAŻĄCO ODBIEGA od wartości rynkowej —
+       wykonujący pierwokup może w terminie **14 DNI** od złożenia
+       oświadczenia o jego wykonaniu wystąpić do SĄDU o ustalenie ceny
+       (art. 3 ust. 8)
+  → ⛔ WYŁĄCZENIA pierwokupu dzierżawcy i KOWR (art. 3 ust. 5) — m.in. gdy
+    nabywcą jest JST, Skarb Państwa albo osoba bliska zbywcy; sprawdź pełny
+    katalog przed zawiadomieniem
+  → ⚠️ UMOWA INNA NIŻ SPRZEDAŻ (darowizna, zamiana, wkład), orzeczenie,
+    inne zdarzenie: pierwokupu nie ma, ale KOWR może NABYĆ nieruchomość
+    oświadczeniem za zapłatą ceny (art. 4 ust. 1); wyjątki — ust. 4 (m.in.
+    osoba bliska, zgoda z art. 2a ust. 4, dziedziczenie ustawowe)
+  → Nabycie niezgodnie z ustawą (np. brak zawiadomienia uprawnionego)
+    JEST NIEWAŻNE (art. 9 ust. 1 ustawy) — w tym nabycie oparte na
     nieprawdziwych oświadczeniach
 
 Potwierdzone w 6+ zgodnych źródłach (wir.org.pl, notariusz-
@@ -150,9 +183,9 @@ KLUCZOWE ODRĘBNOŚCI od najmu:
     INNEGO RODZAJU (np. część plonów — dzierżawa rolna)
   → Wypowiedzenie: przy dzierżawie GRUNTU ROLNEGO — jeśli czas
     trwania NIE OZNACZONO, wypowiedzenie na JEDEN ROK NAPRZÓD, na
-    koniec roku dzierżawnego (art. 704 KC, chyba że zwyczaj miejscowy
-    stanowi inaczej); przy INNEJ dzierżawy — na 6 miesięcy naprzód
-    (art. 704 KC odczytywany a contrario dla nieokreślonego czasu)
+    koniec roku dzierżawnego (art. 704 KC, w braku odmiennej umowy);
+    INNA dzierżawa — na 6 miesięcy naprzód przed upływem roku
+    dzierżawnego (także art. 704 KC wprost)
 
 ⚠️ POWIĄZANIE Z PRAWEM PIERWOKUPU (patrz sekcja wyżej): dzierżawca
   NIERUCHOMOŚCI ROLNEJ, przy spełnieniu warunków formy pisemnej+daty
@@ -165,9 +198,8 @@ KLUCZOWE ODRĘBNOŚCI od najmu:
   (rolnych/gruntowych) I POWIĄZANIA Z PIERWOKUPEM — pełna, systematyczna
   analiza dzierżawy jako TYPU UMOWY CYWILNEJ (dzierżawa
   przedsiębiorstwa, dzierżawa praw, szczegóły przedawnienia roszczeń
-  z czynszu itd.) NIE była dotąd opracowana w żadnym module DR-02 —
-  ODNOTOWANE JAKO TODO na przyszłość, jeśli potrzebne pełne pokrycie
-  cywilnoprawne dzierżawy poza kontekstem nieruchomości rolnych.
+  z czynszu itd.) → DR-02 `kc-umowy-nazwane/czesc-02-dzierzawa-uzyczenie-rachunek-bankowy.md`
+  (art. 693–709 KC).
 ```
 
 ## Organy i ścieżki instancyjne

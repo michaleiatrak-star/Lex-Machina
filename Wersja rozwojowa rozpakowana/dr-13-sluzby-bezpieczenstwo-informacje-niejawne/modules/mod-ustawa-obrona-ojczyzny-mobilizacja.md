@@ -5,8 +5,8 @@
 **Akt:** USKW (ustawa o SKW oraz SWW) — t.j. Dz.U. 2026 poz. 157 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 31).
 **Akt:** UOO (ustawa o obronie Ojczyzny) — t.j. Dz.U. 2026 poz. 1730 (zm. po t.j.: 2026/1733 [OD 2027-01-02: 2026/1733] — art. 48b (dodany); 2026/1733 [OD 2027-06-19: 2026/1733] — art. 70 ust. 4 pkt 14a (dodany), art. 71 ust. 1 pkt 4 (dodany), ust. 2 pkt 1 lit. e, ust. 2 pkt 3 (dodany), ust. 3, ust. 12 (dodany); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 525; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 276, 279).
 **Akt:** UPSP (ustawa o Państwowej Straży Pożarnej) — t.j. Dz.U. 2026 poz. 1473 (przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — art. 105b ust. 2 pkt 5 lit. a, art. 105e ust. 8).
-**Akt:** UZK (ustawa o zarządzaniu kryzysowym) — t.j. Dz.U. 2026 poz. 574 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 1, 3, 4, 5–6d (uchylone), 6e–6zzx (dodane), 7a, 9, 10, 11, 11b (dodany), 12, 14, 25, 26, 26a (dodany), załącznik (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
-**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** UZK (ustawa o zarządzaniu kryzysowym) — t.j. Dz.U. 2026 poz. 574 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 1, 3, 4, 5–6d (uchylone), 6e–6zzx (dodane), 7a, 9, 10, 11, 11b (dodany), 12, 14, 25, 26, 26a (dodany), załącznik (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — załącznik, sektor „Bankowość i infrastruktura rynków finansowych”).
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -172,6 +172,10 @@ Kluczowe procedury:
       (art. 620 ust. 3); 14 dni — przeznaczenie do świadczeń osobistych (art. 621
       ust. 4) i przeznaczenie nieruchomości/rzeczy ruchomej (art. 630 ust. 4);
       od wezwań odwołanie nie przysługuje (art. 621 ust. 8, art. 631 ust. 3)
+      ⚠️ 7 dni dotyczy tylko czasu pokoju. Decyzja z art. 640 (mobilizacja, wojna),
+      osobiste i rzeczowe: ustawa nie podaje terminu, a wzór decyzji poucza o odwołaniu
+      do wojewody w terminie 14 dni (Dz.U. 2024 poz. 1354, § 3 ust. 2, załącznik nr 3);
+      odwołanie nie wstrzymuje wykonania
     → Rygor natychmiastowej wykonalności decyzji o nałożeniu (art. 620 ust. 4,
       art. 640 ust. 2)
     → Świadczenie osobiste: ryczałt godzinowy (art. 622); rzeczowe: ryczałt za

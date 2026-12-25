@@ -47,13 +47,13 @@
 | Etap | Rola bierna | Rola czynna | Uwagi | Podstawa |
 |---|---|---|---|---|
 | Czynności sprawdzające (przed zarzutami) | **Osoba podejrzana** | **Zawiadamiający** | Brak formalnego statusu strony | art. 71 KPK |
-| Postępowanie przygotowawcze | **Podejrzany** | **Pokrzywdzony** | Obie strony po przedstawieniu zarzutów | art. 71 §1 KPK |
+| Postępowanie przygotowawcze | **Podejrzany** | **Pokrzywdzony** | Pokrzywdzony jest stroną od wszczęcia (także w fazie „w sprawie”), podejrzany od przedstawienia zarzutów | art. 71 § 1, art. 299 § 1 KPK |
 | Postępowanie jurysdykcyjne (sądowe) | **Oskarżony** | **Oskarżyciel publiczny** (prokurator) | — | art. 71 §2 KPK |
 | Postępowanie sądowe (pokrzywdzony aktywny) | **Oskarżony** | **Oskarżyciel posiłkowy** | Wymaga oświadczenia do rozpoczęcia przewodu sądowego na rozprawie głównej (art. 54 § 1) | art. 53–58 KPK |
 | Postępowanie z oskarżenia prywatnego | **Oskarżony** | **Oskarżyciel prywatny** | Tryb prywatnoskargowy | art. 59 KPK |
 | Postępowanie wykonawcze | **Skazany** | — | — | KKW |
 
-**Uwaga krytyczna:** Używanie "oskarżony" zamiast "podejrzany" w piśmie do prokuratury = błąd etapu postępowania. Używanie "pokrzywdzony" zamiast "oskarżyciel posiłkowy" w piśmie do sądu = błąd statusu procesowego.
+**Uwaga krytyczna:** Używanie "oskarżony" zamiast "podejrzany" w piśmie do prokuratury = błąd etapu postępowania. Używanie "pokrzywdzony" zamiast "oskarżyciel posiłkowy" w piśmie do sądu = błąd statusu procesowego, ale dopiero po złożeniu oświadczenia z art. 54 § 1 KPK (wcześniej pokrzywdzony pozostaje pokrzywdzonym).
 
 ---
 
@@ -63,7 +63,7 @@
 |---|---|---|---|
 | Czynności wyjaśniające | **Osoba, co do której istnieje podstawa do wniosku** | **Organ ścigania** | art. 54 KPW |
 | Postępowanie sądowe | **Obwiniony** | **Oskarżyciel** (Policja, inspekcja, prokurator) | art. 20 KPW |
-| Postępowanie sądowe (pokrzywdzony aktywny) | **Obwiniony** | **Oskarżyciel posiłkowy** | art. 27 KPW |
+| Postępowanie sądowe (pokrzywdzony aktywny) | **Obwiniony** | **Oskarżyciel posiłkowy** | art. 26 § 3 KPW (obok oskarżyciela publicznego — oświadczenie w 7 dni od zawiadomienia) / art. 27 KPW (samodzielny wniosek o ukaranie) |
 
 ---
 
@@ -81,7 +81,7 @@
 
 | Etap | Rola czynna | Rola bierna | Uwagi | Podstawa |
 |---|---|---|---|---|
-| Skarga do WSA | **Skarżący** | **Organ** (np. "Dyrektor Urzędu Skarbowego w...") | — | art. 32 PPSA |
+| Skarga do WSA | **Skarżący** | **Organ** (np. "Dyrektor Izby Administracji Skarbowej w..."; w urzędzie skarbowym organem jest naczelnik) | — | art. 32 PPSA |
 | Uczestnik bez skargi | **Uczestnik postępowania** | — | Osoba z interesem prawnym | art. 33 PPSA |
 | Skarga kasacyjna do NSA | **Skarżący kasacyjnie** | **Organ** / druga strona | — | art. 173 PPSA |
 
@@ -120,7 +120,8 @@
 
 | Sprawa | Strona czynna | Strona bierna / uczestnicy |
 |---|---|---|
-| Rozwód / separacja | **Powód** | **Pozwany/Pozwana** (tryb procesowy) |
+| Rozwód / separacja na żądanie jednego małżonka | **Powód** | **Pozwany/Pozwana** (tryb procesowy) |
+| Separacja na zgodny wniosek małżonków, zniesienie separacji (sąd okręgowy, art. 567¹ KPC) | **Wnioskodawca** / **Wnioskodawcy** | **Uczestnik** (tryb nieprocesowy) |
 | Podział majątku | **Wnioskodawca** | **Uczestnik** (tryb nieprocesowy) |
 | Alimenty | **Powód/Powódka** | **Pozwany/Pozwana** |
 | Ograniczenie władzy rodzicielskiej | **Wnioskodawca** | **Uczestnik** |
@@ -195,15 +196,18 @@ Elementy **obligatoryjne** w każdym piśmie:
 ```
 [WSA-1]  Oznaczenie sądu: Wojewódzki Sąd Administracyjny w [miejscowość] — za pośrednictwem
          organu, którego skarga dotyczy (art. 54 §1 PPSA)
-[WSA-2]  Strony: Skarżący + oznaczenie organu (pełna nazwa z siedzibą)
+[WSA-2]  Strony: Skarżący (adres + PESEL; podmiot: numer KRS, REGON lub NIP — art. 46 §2 pkt 1 PPSA)
+         + oznaczenie organu (pełna nazwa z siedzibą)
 [WSA-3]  Wskazanie zaskarżonej decyzji / postanowienia / bezczynności / przewlekłości
          z datą i numerem aktu
 [WSA-4]  Oznaczenie naruszenia prawa (podstawa skargi)
 [WSA-5]  Wnioski: uchylenie / stwierdzenie nieważności / zobowiązanie organu
 [WSA-6]  Uzasadnienie
 [WSA-7]  Podpis
-[WSA-8]  Odpis skargi dla organu
+[WSA-8]  Odpisy skargi i załączników dla organu i pozostałych stron (art. 47 §1 PPSA)
 TERMIN: 30 dni od doręczenia decyzji (art. 53 §1 PPSA) ⚠
+        Bezczynność / przewlekłość: w każdym czasie, po wniesieniu ponaglenia (art. 53 §2b PPSA)
+        Sprzeciw od decyzji kasacyjnej (art. 138 §2 KPA): 14 dni (art. 64c §1 PPSA)
 ```
 
 ---
@@ -314,7 +318,8 @@ Uczestnik:     [Imię Nazwisko], PESEL: [XXXXXXXXXXX]
 Wartość przedmiotu wniosku: [kwota] złotych [jeśli majątkowy]
 
                       W N I O S E K
-        o podział majątku wspólnego / o dział spadku / o [przedmiot]
+        o podział majątku wspólnego / o [przedmiot]
+        (dział spadku: ten sam wzór, lecz Wydział Cywilny, nie Rodzinny)
 ```
 
 ---

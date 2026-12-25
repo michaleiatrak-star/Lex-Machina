@@ -1,9 +1,9 @@
 # mod-CIT-podatek-dochodowy-prawne
 
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
-**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 14, 22p, 23q, 23zf; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
 **Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-24).
@@ -53,10 +53,10 @@ do rezydencji fizycznej z mod-PIT-podatek-dochodowy-fizyczne.md)
   ROZSZERZONE, DOMNIEMANE rozumienie "zarządu": podatnik MA zarząd
   NA terytorium Polski M.IN. GDY na TERYTORIUM Polski SĄ prowadzone
   W SPOSÓB ZORGANIZOWANY I CIĄGŁY BIEŻĄCE sprawy SPÓŁKI — ⭐⭐
-  KLUCZOWE domniemanie: NIE jest ISTOTNE, GDZIE polscy CZŁONKOWIE
-  organów FAKTYCZNIE wykonują SWOJE działania — WYSTARCZY ich
-  PERSONALNY status JAKO polskich rezydentów PODATKOWYCH, żeby ZA
-  takiego rezydenta UZNAĆ RÓWNIEŻ podmiot, NA rzecz KTÓREGO działają
+  LICZY SIĘ miejsce prowadzenia bieżących spraw w Polsce na podstawie
+  w szczególności dokumentów założycielskich, pełnomocnictw lub powiązań
+  (pkt 1–3) — sam status członków organów jako polskich rezydentów
+  podatkowych NIE jest przesłanką ustawową i NIE wystarcza
 
 ⭐⭐ PRAKTYCZNY TEST — CO FAKTYCZNIE DECYDUJE: LICZY SIĘ NIE adres
   REJESTRACYJNY, LECZ TO, GDZIE ZAPADAJĄ kluczowe DECYZJE dotyczące
@@ -97,7 +97,10 @@ do rezydencji fizycznej z mod-PIT-podatek-dochodowy-fizyczne.md)
   KATALOG źródeł (art. 3 ust. 3, ⚠️ orientacyjny): działalność
   PROWADZONA na TERYTORIUM RP (W TYM przez ZAGRANICZNY zakład),
   nieruchomości POŁOŻONE w RP, PAPIERY wartościowe DOPUSZCZONE do
-  publicznego OBROTU w RP, ZBYCIE udziałów/akcji W spółce polskiej
+  publicznego OBROTU w RP, ZBYCIE udziałów/akcji — TYLKO gdy co najmniej
+  50% aktywów spółki to nieruchomości w RP albo jest to spółka
+  nieruchomościowa (pkt 4, 4a); należności z art. 21–22 (odsetki, licencje,
+  dywidendy, usługi) od podmiotów z RP (pkt 5); niezrealizowane zyski (pkt 6)
 
 ⭐ POWIĄZANIE z rezydencją OSÓB fizycznych: KONSTRUKCJA ANALOGICZNA
   (art. 3 ust. 1a i n. ustawy PIT — patrz mod-PIT-podatek-dochodowy-
@@ -119,7 +122,7 @@ prawo.pl, arslege.pl [dosłowny tekst art. 3]).
 ```
 □ Rok podatkowy i forma organizacyjna (sp. z o.o. / S.A. / spółka osobowa)?
 □ Spór z organem czy optymalizacja / compliance?
-□ Data decyzji → termin 14 dni na odwołanie!
+□ Data DORĘCZENIA decyzji → termin 14 dni na odwołanie (art. 223 § 2 OP)!
 □ Czy zastosowano estoński CIT? Jakie warunki spełnione?
 □ Czy grozi podatek minimalny?
 □ Czy są transakcje z podmiotami powiązanymi (TP)?
@@ -132,17 +135,25 @@ prawo.pl, arslege.pl [dosłowny tekst art. 3]).
 
 ```
 19%: Stawka standardowa
-9%:  Mali podatnicy (przychód ≤ 2 mln EUR) i podatnicy w pierwszym roku
-     ⚠️ Weryfikuj aktualny próg 2 mln EUR w ustawie
+9%:  tylko dochody INNE niż z zysków kapitałowych, gdy ŁĄCZNIE: przychody
+     bieżącego roku ≤ 2 mln EUR ORAZ status małego podatnika (sprzedaż z VAT
+     w poprzednim roku ≤ 2 mln EUR); rozpoczynający działalność — bez warunku
+     statusu, ale z limitem przychodów (art. 19 ust. 1 pkt 2, ust. 1d–1e)
+     NIE dla: PGK i fundacji rodzinnych (ust. 1b); przez 2 pierwsze lata
+     podatników z przekształceń, podziałów i aportów (ust. 1a; przekształcenie
+     spółki w inną spółkę nie wyłącza); spółek dzielonych i wnoszących aport (ust. 1c)
 Banki i SKOK (od 1.01.2026, Dz.U. 2025 poz. 1658; art. 19 ust. 1 pkt 3–5):
      23% banki (bez spółdzielczych); 21% banki spółdzielcze i SKOK;
      11% gdy spełniają warunek małego podatnika — stawki przejściowe:
      art. 38aa (pkt 3): 30% za rok rozpoczęty w 2026 r., 26% w kolejnym;
-     art. 38ab (pkt 4): 27% za rok rozpoczęty w 2026 r., 23% w kolejnym
+     art. 38ab (pkt 4): 27% za rok rozpoczęty w 2026 r., 23% w kolejnym;
+     art. 38ac (pkt 5, zamiast 11%): 17% za rok rozpoczęty w 2026 r., 13% w kolejnym;
+     nie dotyczą roku wdrażania planu naprawy albo programu naprawczego (art. 38ad)
      (ust. 1 pkt 2 lit. b popr. 2026/779 od 1.07.2026) — t.j. Dz.U. 2026
      poz. 554; szczegóły lat przesuniętych — art. 38aa–38ad
 Estoński CIT (ryczałt od dochodów spółek):
-     Brak podatku do momentu dystrybucji zysku
+     Brak podatku od zysku zatrzymanego; ryczałt nie tylko od dystrybucji
+     (ukryte zyski, wydatki niezwiązane z działalnością — sekcja 7)
      Warunki wstępne — weryfikuj aktualnie w art. 28j i n. CIT
 web_search: "estoński CIT warunki 2025 2026 stawka weryfikacja"
 ```
@@ -166,7 +177,8 @@ HISTORIA: przepis miał obowiązywać od 2022 r. (Polski Ład), ale jego
   deklaracjach składanych w 2025 r. za rok 2024)
 
 KTO PODLEGA (art. 24ca ust. 1) — spółki (i podatkowe grupy kapitałowe)
-  będące podatnikami CIT od CAŁOŚCI dochodów, które w danym roku:
+  będące podatnikami CIT od CAŁOŚCI dochodów oraz odpowiednio nierezydenci
+  działający przez zagraniczny zakład w RP (ust. 17), które w danym roku:
   □ PONIOSŁY STRATĘ ze źródła przychodów INNYCH niż zyski kapitałowe,
     ALBO
   □ Osiągnęły UDZIAŁ DOCHODÓW w przychodach (z działalności operacyjnej)
@@ -181,7 +193,8 @@ PODSTAWA OPODATKOWANIA — DWIE ALTERNATYWNE METODY (podatnik WYBIERA):
        w części przewyższającej określony we wzorze próg
     3) Koszty USŁUG/OPŁAT za korzystanie z wartości niematerialnych/
        prawnych lub przeniesienia ryzyka niewypłacalności pożyczek,
-       poniesione na rzecz podmiotów powiązanych
+       poniesione na rzecz podmiotów powiązanych lub z rajów podatkowych —
+       TYLKO nadwyżka ponad 3 mln zł + 5% wskaźnika z wzoru (ust. 3 pkt 4)
   METODA 2 (art. 24ca ust. 3a) — UPROSZCZONA: 3% wartości przychodów
     ze źródła innego niż zyski kapitałowe; wybór wskazuje się w zeznaniu
     CIT-8 za dany rok (t.j. Dz.U. 2026 poz. 554, art. 24ca ust. 3a)
@@ -199,9 +212,16 @@ MECHANIZM ROZLICZENIA (art. 24ca ust. 12) — ZAPOBIEGANIE PODWÓJNEMU
 WYŁĄCZENIA (katalog w art. 24ca ust. 14, NIE zamknięty w tym module —
   weryfikuj pełną listę w ELI (RZĄD 1)), obejmujące m.in.:
   □ Mali podatnicy (przychód ≤ 2 mln EUR)
-  □ Podatnicy w PIERWSZYCH 3 latach działalności
-  □ Przedsiębiorcy ROLNI
-  □ Grupy VAT
+  □ Podatnicy w roku rozpoczęcia działalności i 2 kolejnych latach (pkt 1),
+    poza utworzonymi w sposób z art. 19 ust. 1a (ust. 16)
+  □ Spadek przychodów o co najmniej 30% rok do roku (pkt 3)
+  □ Wspólnicy wyłącznie osoby fizyczne i brak udziałów > 5% w innych
+    spółkach oraz praw z fundacji/trustów (pkt 4)
+  □ Grupa spółek z udziałem co najmniej 75% i łączną rentownością > 2%
+    (pkt 6; informacja do US w terminie zeznania, ust. 15)
+  □ Przedsiębiorstwa finansowe (pkt 2), spółki komunalne (pkt 8), upadłość
+    i restrukturyzacja (pkt 10), umowa o współdziałanie (pkt 11)
+  □ Brak odrębnego wyłączenia dla rolników i grup VAT
   □ Podatnicy, których UDZIAŁ dochodów w przychodach w JEDNYM z 3 lat
     PODATKOWYCH poprzedzających rok podatku minimalnego wyniósł CO
     NAJMNIEJ 2% (potwierdzone interpretacją KIS 0114-KDIP2-2.4010.247.
@@ -229,7 +249,8 @@ WYŁĄCZENIA (katalog w art. 24ca ust. 14, NIE zamknięty w tym module —
   ust. 1: 30% (rok podatkowy rozpoczynający się w 2027 r.), 26% (2028 r.), 23% (2029 r.;
   przesunięcia i przedłużenia — ust. 2–3) dla podatników z ust. 4 i 13: m.in. wydobycie
   gazu/ropy, produkcja i obrót paliwami ciekłymi, obrót gazem, przesył i dystrybucja
-  energii elektrycznej, przychody > 50 mln euro, ≥ 75% przychodów z tej działalności,
+  energii elektrycznej, przychody > 50 mln euro, ≥ 75% przychodów z tej działalności
+  (przy ≥ 33% i < 75% — podwyższona stawka tylko od części podstawy, ust. 13 pkt 1 i ust. 14),
   jednostka składowa grupy objętej ustawą o opodatkowaniu wyrównawczym (ust. 5 —
   bez tego warunku przy przychodach > 750 mln euro); od roku podatkowego
   rozpoczynającego się po 2026-12-31 (art. 26 noweli).
@@ -256,15 +277,21 @@ CAŁKOWICIE nieobecny temat
     PSH stanowi "PROSTSZĄ alternatywę"
 
 ⭐⭐⭐ DEFINICJA SPÓŁKI HOLDINGOWEJ (art. 24m ust. 1) — WSZYSTKIE
-  warunki ŁĄCZNIE, NIEPRZERWANIE przez CO NAJMNIEJ 2 LATA (art. 24m
-  ust. 2):
+  warunki ŁĄCZNIE, NIEPRZERWANIE przez CO NAJMNIEJ 2 LATA liczone na
+  dzień POPRZEDZAJĄCY uzyskanie dywidendy albo zbycie (art. 24m ust. 2):
   1) FORMA prawna: sp. Z o.o., S.A., LUB prosta SPÓŁKA akcyjna (PSA
      — DODANA nowelizacją Z 7.10.2022, WCZEŚNIEJ NIEDOSTĘPNA)
   2) POSIADA BEZPOŚREDNIO min. **10%** udziałów/AKCJI W kapitale
      spółki ZALEŻNEJ, na PODSTAWIE tytułu WŁASNOŚCI
   3) NIE JEST spółką tworzącą PODATKOWĄ grupę kapitałową (PGK) —
      WYKLUCZENIE wzajemne Z wyżej wymienionym reżimem
-  4) NIE POSIADA tytułów uczestnictwa W funduszu inwestycyjnym/
+  4) NIE KORZYSTA ze zwolnień z art. 17 ust. 1 pkt 34 i 34a (strefa,
+     decyzja o wsparciu; [OD 2027-01-01: 2026/1542] tylko pkt 34a)
+  5) PROWADZI rzeczywistą działalność gospodarczą
+  6) NIE MA — nawet pośrednio — udziałowca z raju podatkowego, z listy UE
+     jurysdykcji niechętnych współpracy ani z kraju bez umowy podatkowej
+  SPÓŁKA ZALEŻNA (pkt 3; krajowa tylko sp. z o.o. lub S.A., pkt 1): nie
+     tworzy PGK i NIE POSIADA tytułów uczestnictwa W funduszu inwestycyjnym/
      instytucji WSPÓLNEGO inwestowania, ANI innych praw
      MAJĄTKOWYCH związanych Z prawem DO otrzymania świadczenia
      JAKO założyciel/beneficjent FUNDACJI, trustu LUB podobnego
@@ -273,7 +300,9 @@ CAŁKOWICIE nieobecny temat
 
 ⭐⭐⭐ DWA ZWOLNIENIA:
   1) ART. 24N — zwolnienie DYWIDEND wypłacanych spółce holdingowej
-     PRZEZ spółkę zależną (KRAJOWĄ LUB zagraniczną) — Z 19% CIT
+     PRZEZ spółkę zależną (KRAJOWĄ LUB zagraniczną) — Z 19% CIT; dla
+     zagranicznej wyłączenia z ust. 3 (cechy CFC, dywidenda odliczana
+     u wypłacającego)
   2) ART. 24O — zwolnienie DOCHODU ze zbycia UDZIAŁÓW/akcji spółki
      zależnej NA rzecz PODMIOTU niepowiązanego — w brzmieniu od
      22.10.2025 (Dz.U. 2025 poz. 1426) BEZ warunku formalnego
@@ -328,16 +357,22 @@ ROZBIEŻNOŚCI W orzecznictwie], doradca.lublin.pl.
 ## 5. CENY TRANSFEROWE (art. 11a–11t CIT)
 
 ```
-OBOWIĄZEK DOKUMENTACJI gdy transakcje z podmiotami powiązanymi przekraczają:
-  Transakcje krajowe: ≥ 10 mln PLN
-  Transakcje zagraniczne: ≥ 10 mln PLN
-  Pożyczka/gwarancja: ≥ 20 mln PLN
-  ⚠️ Weryfikuj aktualne progi w ELI (RZĄD 1)
+OBOWIĄZEK DOKUMENTACJI gdy jednorodna transakcja kontrolowana PRZEKRACZA
+w roku (art. 11k ust. 2; osobno strona kosztowa i przychodowa, ust. 3):
+  Towarowa: 10 mln zł
+  Finansowa (pożyczka, gwarancja): 10 mln zł
+  Usługowa: 2 mln zł
+  Inna: 2 mln zł
+  Z podmiotem z raju podatkowego (ust. 2a): finansowa 2,5 mln zł, inna 500 tys. zł
+  Zwolnienia: art. 11n (m.in. pkt 1 — strony krajowe bez straty podatkowej
+  i bez zwolnień z art. 6 i art. 17 ust. 1 pkt 34, 34a)
 
 DOKUMENTACJA:
-  Local file (dokumentacja lokalna)
-  Master file (przy grupach > 200 mln EUR przychodów konsolidowanych)
-  TPR (raport do US o cenach transferowych) — termin jak zeznanie CIT
+  Local file — do końca 10. miesiąca po roku podatkowym (art. 11k ust. 1)
+  TPR (informacja do US o cenach transferowych) — do końca 11. miesiąca
+    (art. 11t ust. 1); także przy zwolnieniach z art. 11n pkt 1–2 i 10–12
+  Master file (grupy z konsolidacją i przychodami > 200 mln ZŁ) — do końca
+    12. miesiąca (art. 11p ust. 1)
 
 Korekta ceny transferowej:
   → Organ może zakwestionować ceny i doszacować dochód
@@ -368,15 +403,18 @@ praktyki od 2022 r.:
     (19%/20%) OD NADWYŻKI ponad 2 mln zł — NIEZALEŻNIE od tego, czy
     przysługuje preferencja z umowy o unikaniu podwójnego opodatkowania
     (UPO) lub zwolnienia z CIT — to etap "PAY"
-  □ Odbiorca (lub płatnik) MOŻE następnie wystąpić o ZWROT nadpłaty,
+  □ Odbiorca (albo płatnik, który wpłacił podatek z WŁASNYCH środków
+    i poniósł jego ciężar — art. 28b ust. 2) MOŻE wystąpić o ZWROT podatku,
     jeśli preferencja faktycznie przysługiwała — etap "REFUND"
 
 DWA SPOSOBY UNIKNIĘCIA obowiązkowego poboru pełnej stawki (mimo
   przekroczenia progu 2 mln zł):
   1) OPINIA O STOSOWANIU PREFERENCJI — wydawana przez organ podatkowy,
      WAŻNA przez 36 MIESIĘCY (o ile brak istotnych zmian stanu
-     faktycznego) — WYMAGA złożenia wniosku z dokumentacją (przepisy
-     NIE precyzują dokładnie jaką — proces bywa złożony/długotrwały)
+     faktycznego — zmianę zgłasza się w 14 dni, ust. 8) — WYMAGA wniosku
+     elektronicznego i opłaty 2000 zł w 7 dni od złożenia (brak = bez
+     rozpatrzenia, art. 26b ust. 6); wydanie do 6 miesięcy (ust. 5);
+     na odmowę SKARGA do sądu administracyjnego (ust. 4)
   2) OŚWIADCZENIE WH-OSC (dla CIT) / WH-OSP (dla PIT) — składane
      ELEKTRONICZNIE przez ZARZĄD płatnika, potwierdzające że:
      (a) płatnik POSIADA dokumenty wymagane do zastosowania preferencji,
@@ -385,8 +423,12 @@ DWA SPOSOBY UNIKNIĘCIA obowiązkowego poboru pełnej stawki (mimo
      TERMIN złożenia: NIE PÓŹNIEJ niż OSTATNIEGO DNIA DRUGIEGO miesiąca
      po miesiącu przekroczenia progu 2 mln zł — złożenie PO dokonaniu
      wypłaty NIE ZWALNIA z obowiązku dochowania należytej staranności
+     PRZED wypłatą. Składa kierownik jednostki, NIE pełnomocnik (ust. 7b).
+     ⚠️ Gdy po oświadczeniu są DALSZE wypłaty — DRUGIE oświadczenie do końca
+     miesiąca po roku podatkowym (ust. 7g), a gdy warunków nie spełniono —
+     wpłata podatku z odsetkami (ust. 7h)
 
-NALEŻYTA STARANNOŚ�Ć — WYMÓG WERYFIKACYJNY niezależny od progu 2 mln zł:
+NALEŻYTA STARANNOŚĆ — WYMÓG WERYFIKACYJNY niezależny od progu 2 mln zł:
   płatnik ZAWSZE musi zweryfikować warunki zastosowania preferencji
   (rzeczywisty właściciel, certyfikat rezydencji, substancja biznesowa
   odbiorcy) — również przy wypłatach PONIŻEJ progu
@@ -394,7 +436,11 @@ NALEŻYTA STARANNOŚ�Ć — WYMÓG WERYFIKACYJNY niezależny od progu 2 mln z�
 SANKCJE za nieprawidłowe niepobranie WHT:
   □ Obowiązek zapłaty PODSTAWOWEJ stawki (19%/20%) + ODSETKI za zwłokę
   □ DODATKOWE zobowiązanie podatkowe z Ordynacji podatkowej — 10%
-    WARTOŚCI BRUTTO należności podlegających WHT
+    podstawy opodatkowania należności, gdy oświadczenie płatnika było
+    nieprawdziwe albo weryfikacji brak lub była nieadekwatna (art. 58a § 1
+    pkt 5, art. 58b § 3); 20% od nadwyżki podstawy ponad 15 mln zł
+    (art. 58c § 1 pkt 1); nie stosuje się do osoby fizycznej odpowiadającej
+    za ten czyn z KKS (art. 58e)
   □ MOŻLIWA odpowiedzialność KARNA SKARBOWA osób indywidualnych
     odpowiedzialnych za rozliczenie WHT (patrz DR-03, ustawa KKS)
 
@@ -417,6 +463,7 @@ Checklist praktyczny:
 □ Czy wewnętrzna procedura WHT jest WDROŻONA i przypisana konkretnym
   osobom — istotne dla obrony przed sankcją 10% i odpowiedzialnością
   karną skarbową
+```
 
 ---
 
@@ -424,11 +471,12 @@ Checklist praktyczny:
 
 ```
 Limit kosztów finansowania dłużnego:
-  30% EBITDA (wynik z działalności + amortyzacja)
-  lub
-  3 mln PLN — wartość bezpieczna (bez ograniczeń do tej kwoty)
+  WYŻSZA z dwóch kwot (art. 15c ust. 1): 30% podatkowej EBITDA
+  albo 3 mln zł (250 tys. zł × liczba miesięcy, gdy rok nie ma 12 miesięcy)
+  — porównuje się NADWYŻKĘ kosztów nad przychodami odsetkowymi (ust. 3);
+  próg 3 mln zł nie działa przy finansowaniu od fundacji rodzinnej (ust. 1b)
 
-  Koszty powyżej limitu: nie stanowią KUP w danym roku
+  Nadwyżka powyżej limitu: nie stanowi KUP w danym roku
   Możliwość rozliczenia nadwyżki w 5 kolejnych latach
 
 ⚠️ Weryfikuj aktualny art. 15c CIT w ELI (RZĄD 1) — przepis był zmieniany.
@@ -440,26 +488,40 @@ Limit kosztów finansowania dłużnego:
 
 ```
 Warunki do spełnienia łącznie (art. 28j CIT — weryfikuj w ELI (RZĄD 1)):
-  □ Brak udziałów w innych spółkach
+  □ Brak udziałów w innych spółkach (także osobowych), funduszach
+    inwestycyjnych i praw z fundacji/trustów (ust. 1 pkt 5)
   □ Zatrudnienie co najmniej 3 osób (etaty, nie udziałowcy) na umowę
-    o pracę ALBO wydatki ≥ 3× przeciętne wynagrodzenie miesięcznie na
+    o pracę przez co najmniej 300 dni w roku podatkowym (rok inny niż 12
+    miesięcy — 82% dni) ALBO wydatki ≥ 3× przeciętne wynagrodzenie miesięcznie na
     wynagrodzenia ≥ 3 osób fizycznych na innej umowie, jeżeli podatnik
     jest od nich płatnikiem PIT lub składek (art. 28j ust. 1 pkt 3;
-    mały podatnik w 1. roku — 1 osoba, ust. 3) (KOREKTA 2026-12-16:
+    mały podatnik w 1. roku — 1 osoba, ust. 3; rozpoczynający działalność —
+    warunek nie dotyczy roku startu i 2 kolejnych lat, ale od 2. roku co rok
+    +1 etat, ust. 2 pkt 2) (KOREKTA 2026-12-16:
     było „lub kontrakt B2B z 3 osobami” — faktura B2B od przedsiębiorcy
     nie spełnia warunku, bo spółka nie jest płatnikiem; t.j. Dz.U. 2026
     poz. 554, art. 28j)
-  □ Przychody pasywne < 50% przychodów ogółem
-  □ Prosta struktura właścicielska (tylko osoby fizyczne)
-  □ Złożenie zawiadomienia do US o wyborze estońskiego CIT
+  □ Przychody pasywne < 50% przychodów z POPRZEDNIEGO roku podatkowego
+  □ Sp. z o.o., S.A., PSA, sp. komandytowa lub S.K.A., której wspólnikami są
+    tylko osoby fizyczne (bez praw z fundacji/trustów, poza fundacją rodzinną)
+  □ Brak sprawozdań finansowych według MSR za okres ryczałtu (ust. 1 pkt 6)
+  □ Złożenie zawiadomienia ZAW-RD do końca PIERWSZEGO miesiąca pierwszego
+    roku podatkowego ryczałtu (ust. 1 pkt 7)
+  □ Brak wyłączeń z art. 28k (m.in. przedsiębiorstwa finansowe, upadłość,
+    likwidacja, przez co najmniej 24 miesiące podmioty z połączeń i aportów)
 
-Opodatkowanie: wyłącznie przy dystrybucji (dywidenda, nagroda, zaliczka)
+Opodatkowanie (art. 28m ust. 1): zysk podzielony i zaliczki, ALE TAKŻE bez
+  dystrybucji — ukryte zyski, wydatki niezwiązane z działalnością, zmiana
+  wartości składników majątku przy reorganizacji, nieujawnione operacje oraz
+  zysk netto po zakończeniu ryczałtu
 Stawki: 10% (mały podatnik oraz podatnik rozpoczynający działalność) / 20% (pozostali) — art. 28o ust. 1 (t.j. Dz.U. 2026 poz. 554)
 Efektywna stawka przy wypłacie + PIT: ok. 20% / 25% — weryfikuj
 
 INTERPRETACJA OGÓLNA MF DD8.8203.1.2023 z 25.01.2024:
   → Przejście na estoński CIT możliwe w trakcie roku (nie tylko od 1 stycznia)
-  → Wymagane: zamknięcie ksiąg + zawiadomienie + SF w 3 miesiące
+  → Wymagane: zawiadomienie do końca pierwszego miesiąca ryczałtu +
+    zamknięcie ksiąg i SF w 3 miesiące od dnia bilansowego (może być po
+    zawiadomieniu); od 2027 r. ten tryb uchylony — niżej
   → Weryfikuj: web_search "DD8.8203.1.2023 estoński CIT przejście w trakcie roku"
 
 ⚠️ PUŁAPKA — ZYSK NA KAPITALE ZAPASOWYM (KIS 0111-KDIB2-1.4010.342.2021.2.MK, 18.11.2021):
@@ -468,8 +530,10 @@ INTERPRETACJA OGÓLNA MF DD8.8203.1.2023 z 25.01.2024:
   → Weryfikuj: web_search "zysk kapitał zapasowy estoński CIT rezygnacja KIS"
 
 ⚠️ UKRYTY ZYSK (art. 28m ust. 3 CIT):
-  → Transakcje z podmiotami powiązanymi na warunkach nierynkowych = dystrybucja
-  → Linia KIS: kara umowna za pijanego pracownika = ukryty zysk!
+  → Świadczenia na rzecz wspólnika lub podmiotu powiązanego związane z prawem
+    do zysku: m.in. POŻYCZKA dla wspólnika (nawet rynkowa), nadwyżka ponad cenę
+    rynkową, darowizny, reprezentacja, podwyższenie kapitału z zysku; wyjątki
+    (wynagrodzenia do limitu, 50% kosztów aut mieszanych) — ust. 4
   → Weryfikuj: web_search "ukryty zysk estoński CIT definicja KIS 2024 2025"
 
 web_search: "estoński CIT 2025 2026 stawka warunki wybór MF"
@@ -480,8 +544,8 @@ web_search: "estoński CIT 2025 2026 stawka warunki wybór MF"
     i sporządzeniu SF) — UCHYLONY; wybór dokonany przed 2027-01-01 —
     warunek SF spełniony także przy SF sporządzonym do 2027-01-31
     i przesłanym Szefowi KAS (art. 5 noweli; korekta/wznowienie)
-  □ art. 28j ust. 1 pkt 3 lit. b — wariant „3 osoby na umowach innych niż
-    o pracę”: wydatki co najmniej 3 × przeciętne miesięczne wynagrodzenie
+  □ art. 28j ust. 1 pkt 3 lit. b — wariant kosztowy obejmie wynagrodzenia
+    z umów O PRACĘ LUB innych, z co najmniej 3 osobami: wydatki co najmniej 3 × przeciętne miesięczne wynagrodzenie
     w sektorze przedsiębiorstw, osoby niebędące udziałowcami/wspólnikami
   □ art. 28h ust. 4 (wypłata po rezygnacji/utracie — domniemanie zysku
     z okresu ryczałtu), art. 28m ust. 3 (ukryte zyski obejmują świadczenia
@@ -520,11 +584,15 @@ web_search: "estoński CIT 2025 2026 stawka warunki wybór MF"
 
 Metody amortyzacji:
   Liniowa: stałe odpisy wg stawek z załącznika do ustawy CIT
-  Degresywna: 2× stawka liniowa do momentu zrównania z liniową (środki ruchome)
-  Jednorazowa: małe przedsiębiorstwa do limitu 50 000 EUR rocznie (weryfikuj aktualny limit)
-  Indywidualna: dla używanych / ulepszonych środków trwałych
+  Degresywna: do 2× stawka liniowa do momentu zrównania z liniową — grupy KŚT
+    3–6 i 8 oraz środki transportu BEZ samochodów osobowych (art. 16k ust. 1)
+  Jednorazowa: mali podatnicy i rozpoczynający działalność do 50 000 EUR rocznie,
+    grupy 3–8 bez samochodów osobowych, pomoc de minimis (art. 16k ust. 7, 10);
+    KAŻDY podatnik — fabrycznie nowe środki z grup 3–6 i 8 do 100 000 zł rocznie
+    (ust. 14–15)
+  Indywidualna: dla używanych / ulepszonych środków trwałych (art. 16j)
 
-⚠️ Nieruchomości: amortyzacja budynków mieszkalnych ZAWIESZONA (weryfikuj aktualny stan)
+⚠️ Nieruchomości: budynki i lokale MIESZKALNE NIE podlegają amortyzacji (art. 16c pkt 2a)
 web_search: "amortyzacja nieruchomości mieszkalnych CIT zakaz 2025 2026"
 ```
 
@@ -535,10 +603,12 @@ ZASADA: Koszt musi być poniesiony w celu uzyskania przychodu lub zachowania/zab
         jego źródła oraz nie może być wymieniony w art. 16 CIT (katalog wydatków niestanowiących KUP)
 
 Typowe wyłączenia z KUP (art. 16 CIT — weryfikuj w ELI (RZĄD 1)):
-  → Kary umowne z określonych tytułów (weryfikuj katalog)
+  → Kary umowne i odszkodowania za wady towarów/robót/usług oraz zwłokę w dostarczeniu
+    towaru wolnego od wad lub usunięciu wad (pkt 22)
   → Koszty reprezentacji (np. alkohol na spotkaniach, drogie restauracje)
   → Darowizny (z wyjątkami)
   → Wierzytelności przedawnione
-  → Odsetki po terminie wymagalności (do wpłaty)
+  → Odsetki naliczone, lecz NIEZAPŁACONE albo umorzone (pkt 11) — KUP dopiero po zapłacie;
+    odsetki za zwłokę od należności budżetowych — NIGDY (pkt 21)
   → Przekroczenie limitu cienkiej kapitalizacji
 ```

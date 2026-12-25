@@ -1,7 +1,7 @@
 # Moduł — KPC Księga druga: POSTĘPOWANIE NIEPROCESOWE, część ogólna
 v1.0.0 (utworzony 2026-08-14d — naprawa flagi F-65)
 
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468. **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1; poprawki: art. 519¹, art. 511 § 2, numery art. 509, 509¹, 514 § 2, 515, 516, 518¹). **Zmiany KPC po t.j. 2026/468 (ELI 2026-12-16; w mocy, o ile nie oznaczono [OD …]):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). **Przyszła:** 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.) — przejściowy art. 2: sprawy, w których odwołanie wniesiono przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się. Brzmienie po zmianie: tekst nowelizacji w ELI.
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)). **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1; poprawki: art. 519¹, art. 511 § 2, numery art. 509, 509¹, 514 § 2, 515, 516, 518¹). **Zmiany KPC po t.j. 2026/468 (ELI 2026-12-16; w mocy, o ile nie oznaczono [OD …]):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). **Przyszła:** 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.) — przejściowy art. 2: sprawy, w których odwołanie wniesiono przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się. Brzmienie po zmianie: tekst nowelizacji w ELI.
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⛔ **DLACZEGO TEN MODUŁ POWSTAŁ:** audyt pokrycia KPC z 2026-08-13
@@ -119,14 +119,16 @@ OBOWIĄZEK SĄDU [art. 510 § 2 ✓]
 
 ⛔⛔ NAJWAŻNIEJSZA KONSEKWENCJA PROCESOWA:
   Pominięcie zainteresowanego, który powinien był zostać wezwany,
-  to klasyczna podstawa zarzutu apelacyjnego, a w skrajnych
-  wypadkach — podstawa nieważności postępowania (pozbawienie
-  możności obrony praw). Przy audycie cudzego postępowania
+  to klasyczna podstawa zarzutu apelacyjnego, ale NIE nieważność
+  postępowania: to uchybienie procesowe, którego wpływ na wynik trzeba
+  wykazać (uchwała 7 sędziów SN, zasada prawna, 20.04.2010,
+  III CZP 112/09). Zainteresowany, który nie był uczestnikiem, może
+  żądać WZNOWIENIA, jeżeli prawomocne postanowienie co do istoty
+  narusza jego prawa (art. 524 § 2). Przy audycie cudzego postępowania
   nieprocesowego SPRAWDŹ TO W PIERWSZEJ KOLEJNOŚCI: czy krąg
   uczestników jest kompletny wobec kryterium z art. 510 § 1.
-  ⚠️ Kwalifikacja skutku (nieważność vs zwykłe uchybienie) zależy
-  od okoliczności i linii orzeczniczej — przed postawieniem zarzutu
-  potwierdź aktualną linię przez `orzeczenia-sadowe-v2`.
+  ⚠️ Przed postawieniem zarzutu potwierdź aktualną linię
+  orzeczniczą przez `orzeczenia-sadowe-v2`.
   ⭐ Bogate orzecznictwo do tego przepisu jest skatalogowane m.in.
   w serwisie standardyprawa.pl (kategoria: uczestnik/zainteresowany
   w postępowaniu nieprocesowym) — punkt startowy do kwerendy,
@@ -251,8 +253,8 @@ PREKLUZJA DOWODOWA (art. 205¹-205¹²) A NIEPROCES — ✅ ZWERYFIKOWANE
     mechanizm w typowych sprawach nieprocesowych (np. o stwierdzenie
     nabycia spadku, dział spadku) — w praktyce nieprocesowej
     POSIEDZENIA PRZYGOTOWAWCZE są rzadkością (typowe dla procesu
-    kontradyktoryjnego dwustronnego), więc wariant (b) — BEZ
-    ograniczenia do zamknięcia rozprawy — będzie w nieprocesie
+    kontradyktoryjnego dwustronnego), więc wariant (b) — do
+    zamknięcia rozprawy (art. 205¹² § 2) — będzie w nieprocesie
     NORMĄ, nie wyjątkiem. **Praktyczny wniosek: w typowej sprawie
     nieprocesowej ryzyko "przekluzji" dowodu jest MNIEJSZE** — twierdzenia
     i dowody można zwykle zgłaszać aż do zamknięcia rozprawy, chyba że
@@ -272,8 +274,9 @@ PREKLUZJA DOWODOWA (art. 205¹-205¹²) A NIEPROCES — ✅ ZWERYFIKOWANE
     WSKAZANYCH W USTAWIE
   ⛔⛔ ALERT: to kryterium ISTOTY SPRAWY, nie nazwa orzeczenia,
   decyduje o środku zaskarżenia. Wniesienie zażalenia tam, gdzie
-  służyła apelacja (i odwrotnie) to błąd prowadzący do odrzucenia
-  środka. W razie wątpliwości, czy postanowienie orzeka „co do
+  służyła apelacja (i odwrotnie) grozi odrzuceniem środka głównie
+  z powodu TERMINU (zażalenie — tydzień, apelacja — 2 tygodnie; samo
+  mylne oznaczenie pisma nie szkodzi, art. 130 § 1 zd. 2). W razie wątpliwości, czy postanowienie orzeka „co do
   istoty" — rozstrzygnij to PRZED upływem terminu, nie po.
   ⚠️ OBOWIĄZKOWO uruchom `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md`
   (bramka wprowadzona przy fladze F-13) — dotyczy KAŻDEGO pisma
@@ -370,7 +373,7 @@ w praktyce kancelaryjnej):
      ⚠️ sprawdź nakładanie się z istniejącymi modułami DR-02 o KRO
      przed tworzeniem nowego pliku (CHECKLIST-DEDUP)
   6) Dział Ia — przeciwdziałanie przemocy domowej
-  7) DEPOZYT SĄDOWY (692–693¹⁷) — pełny tryb
+  7) DEPOZYT SĄDOWY (692–693²²) — pełny tryb
   8) Art. 519¹ — pełny katalog dopuszczalności skargi kasacyjnej
   9) Postępowanie rejestrowe
 

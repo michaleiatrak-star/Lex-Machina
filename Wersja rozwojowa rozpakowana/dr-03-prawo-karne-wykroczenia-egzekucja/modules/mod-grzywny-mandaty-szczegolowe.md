@@ -4,7 +4,7 @@
 **Akt:** UPEA (ustawa o postępowaniu egzekucyjnym w administracji) — t.j. Dz.U. 2026 poz. 1311 (stan 2026-08-31; zm. 2026/1003 od 2026-10-28 — art. 17).
 **Akt:** UDP (ustawa o drogach publicznych) — t.j. Dz.U. 2025 poz. 889 (zm. po t.j.: 2026/982 od 2026-09-21 — art. 13, 13k, 13naa, 40a).
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
@@ -80,17 +80,24 @@ TYP B — MANDAT KARNY (KPSW art. 95–102):
     ma terminal (art. 98 § 3a-3c KPSW); ⛔ koszty autoryzacji i przekazu
     ponosi UKARANY, funkcjonariusz ma obowiązek go o tym poinformować
   → Mandat kredytowany: prawomocny z chwilą POKWITOWANIA odbioru, 7 dni na zapłatę (art. 98 § 3 KPSW)
+  → Mandat zaoczny (sprawcy nie zastano): 14 dni na zapłatę; prawomocny z chwilą uiszczenia w tym
+    terminie (art. 98 § 4–5 KPSW)
   → ODMOWA mandatu → organ kieruje wniosek o ukaranie do SR
   → UCHYLENIE prawomocnego: art. 101 KPSW — 7 dni ZAWITY (patrz sekcja 3)
-  → EGZEKUCJA nieopłaconego: UPEA / US jako organ egzekucyjny
+  → EGZEKUCJA nieopłaconego kredytowanego: UPEA / US jako organ egzekucyjny
+  → NIEOPŁACONY ZAOCZNY: nie staje się prawomocny, brak egzekucji — organ występuje do sądu
+    z wnioskiem o ukaranie (art. 99 KPSW)
 
 TYP C — ADMINISTRACYJNA KARA PIENIĘŻNA (KPA Dział IVa — art. 189a–189k):
   → Nakładana w trybie administracyjnym decyzją organu administracji
-  → Zasady: proporcjonalność, przesłanki wymiaru, dyrektywy (KPA art. 189d — weryfikuj)
+  → ⚠️ NAJPIERW ustawa szczególna: w zakresie, w jakim sama reguluje wymiar, odstąpienie,
+    przedawnienie, odsetki lub ulgi, działu IVa NIE stosuje się (art. 189a § 2 KPA)
+  → Siła wyższa: strona nie podlega ukaraniu (art. 189e KPA)
+  → Dyrektywy wymiaru: art. 189d KPA (sekcja 4)
   → Kara NIE MOŻE ZOSTAĆ NAŁOŻONA po 5 latach od naruszenia albo wystąpienia jego skutków
     (art. 189g § 1 KPA) — chyba że przepis odrębny przewiduje termin wszczęcia (§ 2)
   → Kara nie podlega egzekucji po 5 latach od dnia, w którym powinna być wykonana (§ 3) — ✅ [VER] RZĄD 1 2026-09-16m
-  → Tryb: postanowienie/decyzja → odwołanie do organu II stopnia → SKO lub organ wyższy → WSA → NSA
+  → Tryb: decyzja (art. 189b KPA) → odwołanie do organu II stopnia → SKO lub organ wyższy → WSA → NSA
   → Odstąpienie i pouczenie: art. 189f KPA; ulgi w wykonaniu (odroczenie, raty, umorzenie
     kary lub odsetek) na wniosek: art. 189k KPA
   → Weryfikuj: ELI (RZĄD 1) → KPA → Dział IVa (art. 189a–189k)
@@ -98,8 +105,8 @@ TYP C — ADMINISTRACYJNA KARA PIENIĘŻNA (KPA Dział IVa — art. 189a–189k)
 TYP D — GRZYWNA PORZĄDKOWA (KPA art. 88):
   → Za bezzasadną odmowę zeznań, niestawiennictwo jako świadek/biegły
   → Max: 50 zł (pierwsze); 200 zł (ponowne) — weryfikuj aktualne brzmienie
-  → Termin na wniosek o uchylenie: 7 dni od zawiadomienia
-  → Zażalenie: na postanowienie o odmowie uchylenia
+  → Zażalenie: na samo postanowienie o ukaraniu (§ 1) oraz na odmowę zwolnienia od kary (§ 2)
+  → Wniosek o zwolnienie od kary (usprawiedliwienie): 7 dni od otrzymania zawiadomienia (§ 2)
   ⚠️ Wartości są niskie — ale tryb jest standardowy KPA
 
 TYP E — GRZYWNA W CELU PRZYMUSZENIA (UPEA art. 119–125):
@@ -107,8 +114,16 @@ TYP E — GRZYWNA W CELU PRZYMUSZENIA (UPEA art. 119–125):
   → Jednorazowo: max 10 000 zł (osoby fizyczne) / 50 000 zł (prawne)
   → Łącznie wielokrotne: max 50 000 zł (fizyczne) / 200 000 zł (prawne)
   → Może być nakładana wielokrotnie w tej samej lub wyższej kwocie
-  → Umorzenie: na wniosek zobowiązanego (art. 125 UPEA) po wykonaniu obowiązku
-  → Organ: organ egzekucyjny (najczęściej naczelnik US lub wójt/burmistrz)
+  → WYJĄTEK — obowiązki z prawa budowlanego: grzywna JEDNORAZOWA, chyba że chodzi o stan
+    nieoszpecający otoczenia (art. 121 § 4); przy rozbiórce budynku kwota wg wzoru z § 5,
+    bez limitu 10 000 / 50 000 zł
+  → Środek: zażalenie na postanowienie o nałożeniu grzywny (art. 122 § 3), w terminie 7 dni
+    od doręczenia lub ogłoszenia (art. 17 § 1); odrębnie zarzuty w sprawie egzekucji (art. 33)
+  → Umorzenie: na wniosek zobowiązanego (art. 125 UPEA) po wykonaniu obowiązku — grzywny
+    nieuiszczone; uiszczone lub ściągnięte mogą być zwrócone w 75 % lub w całości (art. 126)
+  → Organ: organ egzekucyjny obowiązków NIEPIENIĘŻNYCH (art. 20 UPEA): wojewoda, właściwy organ
+    JST, kierownik wojewódzkiej lub powiatowej służby, inspekcji lub straży, inne organy
+    wskazane w ustawie; naczelnik US prowadzi egzekucję należności pieniężnych (art. 19)
 ```
 
 ---
@@ -171,19 +186,20 @@ z 24.11.2003, tabela B; „Sąd max” = art. 24 § 1 / § 1a KW; „a / b” = 
 │ 86c    │ Celowy poślizg/drift          │ brak wiersza│ 30 000 zł;   │
 │        │                               │ w taryfik. │ min. 1 500 /  │
 │        │                               │            │ 2 500 (§ 2)   │
-│ 87 §1  │ Pojazd mechaniczny po użyciu  │ brak wiersza│ 30 000 zł     │
-│        │ alkoholu                      │ (tylko §1a,│               │
-│        │                               │ §2 — inne) │               │
-│ 94 §1  │ Pojazd mechaniczny bez upr.   │ brak wiersza│ 30 000 zł    │
-│        │                               │ (tylko §1a)│               │
+│ 87 §1  │ Pojazd mechaniczny po użyciu  │ WYKLUCZONY │ 30 000 zł;    │
+│        │ alkoholu                      │ (zakaz     │ min. 2 500    │
+│        │                               │ prowadz.)  │               │
+│ 94 §1  │ Pojazd mechaniczny bez upr.   │ WYKLUCZONY │ 30 000 zł;    │
+│        │                               │ (jw.)      │ min. 1 500    │
 │ 96 §3  │ Niewskazanie kierującego —    │ min. 4000  │ 30 000 zł     │
 │        │ sprawa o przestępstwo (lp.239)│            │               │
 │ 96 §3  │ j.w. — zagrożenie bezp. (240) │ min. 2000  │ 30 000 zł     │
 │ 96 §3  │ j.w. — prędkość (lp. 241)     │ 2× grzywna │ 30 000 zł     │
 │        │                               │ za naruszen.│              │
 └────────┴───────────────────────────────┴────────────┴───────────────┘
-„Brak wiersza” = taryfikator nie przewiduje stawki dla tej jednostki; czy i w jakiej
-wysokości mandat jest dopuszczalny — KPW (art. 96), odczytaj w ELI przed odpowiedzią.
+„Brak wiersza” = taryfikator nie przewiduje stawki dla tej jednostki; granice kwotowe — art. 96 KPW.
+„WYKLUCZONY” = za art. 87 § 1 i 94 § 1 KW sąd orzeka zakaz prowadzenia pojazdów (art. 87 § 3,
+art. 94 § 3 KW), a za czyn wymagający środka karnego mandatu nie nakłada się (art. 96 § 2 KPW).
 ✅ [VER: ELI RZĄD 1 — rozp. PRM z 24.11.2003 (DU/2003/2023; t.j. DU/2013/1624; akty zmieniające wg /references: 2015/506, 2017/1436, 2021/556, 2021/2484 — nowa tabela B, 2023/1256 — ostatnia zmiana) text.pdf, odczyt 2026-10-04]
 ⚠️ Rozbieżność do obserwacji: art. 96 § 1 KW (dopuszczenie do jazdy osoby bez uprawnień,
 pojazdu bez dokumentów lub nienależycie wyposażonego) od 29.01.2026 przewiduje karę
@@ -266,12 +282,12 @@ Podstawa: KPA Dz.U. 2025 poz. 1691 t.j. → Dział IVa art. 189a–189k
 DYREKTYWY WYMIARU (art. 189d KPA — weryfikuj aktualną listę):
   Organ MUSI wziąć pod uwagę:
   □ Wagę i okoliczności naruszenia
-  □ Częstotliwość / dotychczasowe naruszenia
-  □ Uprzednie naruszenia (recydywa)
-  □ Stopień zawinienia
-  □ Działania podjęte po naruszeniu (naprawa, zaprzestanie)
-  □ Współpracę z organem w toku postępowania
-  □ Ważny interes publiczny
+  □ Częstotliwość dotychczasowych naruszeń tego samego rodzaju
+  □ Uprzednie ukaranie za to samo zachowanie za przestępstwo lub wykroczenie (też skarbowe)
+  □ Stopień przyczynienia się strony do naruszenia
+  □ Działania podjęte dobrowolnie w celu uniknięcia skutków naruszenia
+  □ Wysokość osiągniętej korzyści lub unikniętej straty
+  □ Warunki osobiste strony — osoby fizycznej
 
 ODSTĄPIENIE I POUCZENIE (art. 189f KPA):
   → obligatoryjnie: znikoma waga naruszenia i zaprzestanie albo uprzednia prawomocna kara za to
@@ -280,12 +296,16 @@ ULGI W WYKONANIU (art. 189k KPA) — na wniosek, ważny interes publiczny lub st
   → odroczenie lub raty, umorzenie kary w całości lub części, umorzenie odsetek
 
 TERMINY PRZEDAWNIENIA:
-  → Nałożenie kary: nie po 5 latach od naruszenia lub jego skutków (art. 189g § 1 KPA)
-  → Egzekucja: nie po 5 latach od terminu wykonania (art. 189g § 3 KPA)
+  → Nałożenie kary: nie po 5 latach od naruszenia lub jego skutków (art. 189g § 1 KPA);
+    bieg zawiesza m.in. wniesienie skargi do sądu administracyjnego (art. 189h § 4)
+  → Egzekucja: nie po 5 latach od terminu wykonania (art. 189g § 3 KPA); bieg przerywa
+    m.in. środek egzekucyjny, o którym zobowiązanego zawiadomiono (art. 189j § 4)
 
 TRYB ZASKARŻENIA:
   Decyzja organu I stopnia → odwołanie (14 dni) → organ II stopnia / SKO
-  → skarga do WSA (30 dni od decyzji SKO) → kasacja NSA (30 dni od wyroku WSA)
+  → skarga do WSA (30 dni od DORĘCZENIA rozstrzygnięcia, art. 53 § 1 PPSA) → skarga kasacyjna do
+    NSA (30 dni od DORĘCZENIA odpisu orzeczenia z uzasadnieniem, art. 177 § 1 PPSA; gdy skargę
+    oddalono — najpierw wniosek o uzasadnienie w 7 dni od ogłoszenia, art. 141 § 2 PPSA)
   ⚠️ WSTRZYMANIE: złóż wniosek o wstrzymanie wykonania decyzji (art. 61 §3 PPSA)!
 
 WERYFIKUJ: ELI (RZĄD 1) → KPA → Dział IVa art. 189a–189k
@@ -338,8 +358,11 @@ W POSTĘPOWANIU WYKROCZENIOWYM:
     (art. 49 § 1 KPSW)
 
 Wniosek o uchylenie / umorzenie:
-  → Składa się do organu nakładającego w terminie 7 dni od zawiadomienia
-  → Zażalenie na odmowę: do organu wyższego stopnia w 7 dni
+  → KPA: do organu nakładającego w 7 dni od otrzymania zawiadomienia; zażalenie na ukaranie
+    i na odmowę zwolnienia (art. 88 § 1–2, 7 dni)
+  → KPW: usprawiedliwienie w 7 dni od doręczenia lub ogłoszenia postanowienia (art. 49 § 3);
+    uchyla sąd lub organ przełożony, zażalenie na odmowę w czynnościach wyjaśniających
+    rozpoznaje SĄD (art. 51 § 2–3)
 ```
 
 ---
@@ -350,7 +373,7 @@ Wniosek o uchylenie / umorzenie:
 ```
 TYP                        KARALNOŚĆ          WYKONANIE          ŹRÓDŁO
 ───────────────────────────────────────────────────────────────────────
-Wykroczenie (KW)           1 rok od czynu     3 lata od wyroku   KW art. 45
+Wykroczenie (KW)           1 rok od czynu     3 lata od prawom.  KW art. 45
                            + 2 lata, gdy wszczęto w tym roku
 Mandat karny               Nie dotyczy        3 lata od prawom.  KW art. 45
 Adm. kara pieniężna (KPA)  5 lat od narusz.   5 lat od wymagal.  KPA art. 189g
@@ -379,7 +402,8 @@ NSA II GSK 1206/23 z 5.03.2024:
   → zweryfikowano w pełnym tekście (dlajurysty.pl) 2026-12-23; CBOSA niedostępna
 
 WSA Białystok II SA/Bk 159/24 z 28.05.2024:
-  Opłata dodatkowa parkingowa NIE jest zaskarżalna wezwaniem do WSA
+  Wezwanie do zapłaty opłaty dodatkowej za parkowanie NIE jest zaskarżalne (zażalenie do SKO
+  niedopuszczalne, skarga do WSA oddalona)
   → Można kwestionować TYLKO w postępowaniu egzekucyjnym (zarzuty do TW)
   → potwierdzone wtórnie: infor.pl, 2026-12-23; CBOSA niedostępna
 

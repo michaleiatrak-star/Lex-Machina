@@ -11,7 +11,7 @@
 **Rozporządzenie (UE) 2022/2065 z 19.10.2022 r. o jednolitym rynku uslug cyfrowych (DSA)**
 - Dz.Urz. UE L 277/1 z 27.10.2022
   VER: eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32022R2065 [2026-05-31]
-- Stosowanie: od **17.02.2024** (dla wszystkich podmiotow)
+- Stosowanie: od **17.02.2024**; do wskazanych VLOP/VLOSE wczesniej — 4 miesiace po powiadomieniu (art. 92)
 
 ⚡ **STATUS POLSKIEJ IMPLEMENTACJI — POPRAWKA PILNA 2026-07-27
 (FAZA 3E/ZASADA 14):** moduł znacząco nie doszacowywał burzliwości
@@ -60,14 +60,19 @@ Nadzór (ustawa 1296):
 ## Adresaci i kategorie
 ```
 Posrednicy (hosting, cache, access): Podstawowe zasady "safe harbour"
-Platformy internetowe:               Powiadomienie o nielegalnych tresciach + usuniecie
-Duze platformy (VLOP):               > 45 mln uzytkownikow/mies. w UE - dodatkowe obowiazki
+Hosting (w tym platformy):           Zglaszanie nielegalnych tresci (art. 16) + uzasadnienie decyzji (art. 17)
+Platformy internetowe:               Dodatkowo skargi wewnetrzne, spory pozasadowe, reklama, maloletni (art. 20–28)
+  - Wyjatek: mikro- i male przedsiebiorstwa zwolnione z sekcji 3 (poza art. 24 ust. 3), chyba ze VLOP — art. 19
+Platformy B2C (marketplace):         Identyfikacja przedsiebiorcow przed dopuszczeniem do sprzedazy, zgodnosc w fazie projektowania,
+                                     informowanie o nielegalnym produkcie (sekcja 4, art. 30-32); mikro/male zwolnione (art. 29)
+Duze platformy (VLOP):               co najmniej 45 mln uzytkownikow/mies. w UE i decyzja KE o wskazaniu (art. 33) - dodatkowe obowiazki
   - Ocena ryzyka systemowego (co roku)
   - Audyt niezalezny
   - Dostep do danych dla badaczy
 Bardzo duze wyszukiwarki (VLOSE):    Analogicznie
 
-Nadzor nad VLOP/VLOSE: KE (Komisja Europejska) - bezposrednio
+Nadzor nad VLOP/VLOSE: KE — wylacznie w zakresie sekcji 5 rozdz. III; w pozostalym takze panstwo siedziby,
+  jezeli KE nie wszczela postepowania (art. 56 ust. 2–4)
 ```
 
 ## Kluczowe obowiazki
@@ -75,8 +80,9 @@ Nadzor nad VLOP/VLOSE: KE (Komisja Europejska) - bezposrednio
 Notice-and-action: System zglaszan nielegalnych tresci + szybka reakcja
 Przejrzystosc reklam: Oznaczenie reklam + baza reklam (VLOP)
 Zakaz targetowania: Dzieci, dane wrazliwe - zakaz targetowanej reklamy
-Mechanizm skargi:   Wewnetrzny + zewnetrzny do DSC
-Srodki przymusu:    Do 6% globalnego obrotu (VLOP niezastosowanie sie do KE)
+Mechanizm skargi:   Wewnetrzny (co najmniej 6 mies. od decyzji, art. 20), certyfikowany organ pozasadowy
+                    (niewiazacy, art. 21), skarga do DSC (art. 53), w kazdej chwili sad
+Srodki przymusu:    Do 6% rocznego swiatowego obrotu - kazdy dostawca uslug posrednich (art. 52 ust. 3), VLOP/VLOSE od KE (art. 74 ust. 1)
 ```
 
 ## Weryfikacja online

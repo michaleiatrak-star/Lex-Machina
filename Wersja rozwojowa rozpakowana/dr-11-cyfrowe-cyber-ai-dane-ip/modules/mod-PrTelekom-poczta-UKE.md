@@ -28,12 +28,14 @@ lexlege.pl, arslege.pl, prawo.pl, eli.gov.pl, infor.pl.
   organy zastosowania urządzeń uniemożliwiających telekomunikację na
   określonym obszarze (zm. Dz.U. 2026 poz. 815, od 4.07.2026))
   (ustawa z 12.07.2024, zastąpiła Prawo telekomunikacyjne z 2004 r.,
-  weszła w życie 3 miesiące od ogłoszenia, tj. ok. listopada 2024, z
+  weszła w życie 3 miesiące od ogłoszenia, tj. 10.11.2024, z
   wyjątkami wskazanymi w przepisach wprowadzających — niektóre przepisy
   weszły później, np. art. 356 po 6 mies., art. 43/45 po 12 mies.).
   Kluczowy: **art. 378** — reklamacja usługi komunikacji elektronicznej,
   termin **12 miesięcy** od końca okresu rozliczeniowego z przerwą w
-  usłudze / od dnia nienależytego wykonania; reklamacja po terminie —
+  usłudze / od dnia nienależytego wykonania / od doręczenia faktury z błędną
+  kwotą; brak odpowiedzi w **30 dni** = reklamacja uznana (ust. 5); sąd albo
+  ADR dopiero po reklamacji (art. 379); reklamacja po terminie —
   pozostawiona bez rozpoznania (dostawca musi o tym niezwłocznie
   powiadomić). Szczegółowe elementy reklamacji i tryb odpowiedzi:
   rozporządzenie Ministra Cyfryzacji z 29.09.2025 (Dz.U. 2025 poz. 1371,
@@ -50,11 +52,15 @@ lexlege.pl, arslege.pl, prawo.pl, eli.gov.pl, infor.pl.
   zrzeknie się prawa na jego rzecz LUB przesyłka/kwota z przekazu
   została doręczona adresatowi), termin **12 miesięcy** od dnia nadania
   przesyłki, wnoszona w każdej placówce operatora, z którym zawarto
-  umowę. Odpowiedzialność operatora: Rozdział 8, z wyłączeniami (siła
+  umowę. Roszczenia przedawniają się po 12 miesiącach od nadania
+  (zawieszenie na czas reklamacji — art. 93); usługa powszechna: sąd lub
+  ADR dopiero po wyczerpaniu reklamacji (art. 94); przyjęcie przesyłki bez
+  zastrzeżeń wygasza roszczenie, wady ukryte zgłoś w 7 dni (art. 87 ust. 6).
+  Odpowiedzialność operatora: Rozdział 8, z wyłączeniami (siła
   wyższa, wina nadawcy/adresata, naruszenie regulaminu).
-- **Ustawa o zwalczaniu nadużyć w komunikacji elektronicznej** — akt z
-  2023 r. (⚠️ dokładny numer Dz.U. NIE potwierdzony w tej sesji, punkt
-  startowy do dalszej weryfikacji) — dotyczy m.in. przeciwdziałania
+- **Ustawa o zwalczaniu nadużyć w komunikacji elektronicznej** z
+  28.07.2023 — t.j. Dz.U. 2024 poz. 1803 (zm. 2026/252, 2026/1206 od
+  11.01.2027) — dotyczy m.in. przeciwdziałania
   spoofingowi/smishingowi, obowiązków operatorów w zakresie blokowania
   fałszywych SMS-ów i połączeń.
 - RODO i przepisy o retencji danych — patrz moduł UODO (dr-11), styk
@@ -99,7 +105,7 @@ Strategia: przy nadużyciach zabezpieczyć nagłówki, numery, czasy, treść wi
 Ryzyka: retencja krótkoterminowa, brak dostępu do danych osób trzecich, tajemnica telekomunikacyjna, rozdzielenie kompetencji UKE/UODO/UOKiK, trudność wykazania sprawcy spoofingu.
 
 ## Orzecznictwo i praktyka
-Orzecznictwo: NSA/WSA przy decyzjach UKE, TSUE przy danych komunikacyjnych i prywatności, sądy cywilne przy umowach i odszkodowaniach.
+Orzecznictwo: SOKiK przy decyzjach Prezesa UKE z art. 440 ust. 2 PKE (kary, obowiązki regulacyjne, spory dostępowe — odwołanie według KPC), WSA/NSA przy pozostałych, TSUE przy danych komunikacyjnych i prywatności, sądy cywilne przy umowach i odszkodowaniach.
 
 ## Checklisty jakości
 

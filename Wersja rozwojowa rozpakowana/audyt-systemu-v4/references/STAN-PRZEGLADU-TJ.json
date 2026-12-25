@@ -1,6 +1,6 @@
 {
  "opis": "Stan przeglądu tekstów jednolitych (audit_tj_inventory.py --stan). ostatni_przeglad: dzień ostatniego zakończonego przeglądu; następny przyrostowy obejmuje t.j. ogłoszone od tego dnia włącznie. Zapis tylko po przebiegu bez błędu API. tytuly: pamięć metryk numerów powołanych w korpusie (pusta = najbliższy przebieg pełny).",
- "ostatni_przeglad": "2026-12-23",
+ "ostatni_przeglad": "2026-12-25",
  "historia": [
   {
    "od": null,
@@ -34,6 +34,14 @@
    "nowe_tj": [],
    "naprawione": 3,
    "nieaktualne_przed_naprawa": 4
+  },
+  {
+   "od": "2026-12-23",
+   "do": "2026-12-25",
+   "tryb": "przyrostowy",
+   "nowe_tj": [],
+   "naprawione": 0,
+   "nieaktualne_przed_naprawa": 0
   }
  ],
  "tytuly": {
@@ -52,6 +60,7 @@
   "2006/550": "Ustawa z dnia 7 kwietnia 2006 r. o informowaniu pracowników i przeprowadzaniu z nimi konsultacji",
   "2006/711": "Ustawa z dnia 9 czerwca 2006 r. Przepisy wprowadzające ustawę o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego",
   "2009/1241": "Ustawa z dnia 27 sierpnia 2009 r. Przepisy wprowadzające ustawę o finansach publicznych",
+  "2010/207": "Rozporządzenie Ministra Finansów z dnia 2 marca 2010 r. w sprawie szczegółowej klasyfikacji dochodów, wydatków, przychodów i rozchodów oraz środków pochodzących ze źródeł zagranicznych",
   "2011/113": "Ustawa z dnia 5 stycznia 2011 r. Przepisy wprowadzające ustawę - Kodeks wyborczy",
   "2012/1460": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 września 2012 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ujawnieniu w księgach wieczystych prawa własności nieruchomości Skarbu Państwa oraz jednostek samorządu terytorialnego",
   "2013/1060": "Obwieszczenie Prezesa Rady Ministrów z dnia 13 czerwca 2013 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Prezesa Rady Ministrów w sprawie przejazdu funkcjonariuszy Agencji Bezpieczeństwa Wewnętrznego oraz członków ich rodzin na koszt Agencji Bezpieczeństwa Wewnętrznego, zryczałtowanego równoważnika pieniężnego w razie niewykorzystania przejazdu oraz dokumentów, na podstawie których następuje realizacja tych uprawnień",
@@ -412,6 +421,7 @@
   "2018/873": "Obwieszczenie Ministra Finansów z dnia 20 kwietnia 2018 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie praktyki zawodowej kandydatów na doradców podatkowych",
   "2018/900": "Obwieszczenie Ministra Inwestycji i Rozwoju z dnia 20 kwietnia 2018 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rozwoju w sprawie udzielania przez Polską Agencję Rozwoju Przedsiębiorczości pożyczek na innowacyjne przedsięwzięcia w ramach Programu Operacyjnego Innowacyjna Gospodarka, 2007-2013",
   "2018/903": "Obwieszczenie Ministra Zdrowia z dnia 13 kwietnia 2018 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie badań psychologicznych strażników gminnych (miejskich)",
+  "2018/917": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 kwietnia 2018 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks pracy",
   "2018/926": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 kwietnia 2018 r. w sprawie ogłoszenia jednolitego tekstu ustawy o emeryturach kapitałowych",
   "2018/952": "Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 kwietnia 2018 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych i Administracji w sprawie sposobu ustalania zasięgu terytorialnego przejść granicznych",
   "2019/101": "Obwieszczenie Prezesa Rady Ministrów z dnia 31 grudnia 2018 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Rady Ministrów w sprawie realizacji przez Agencję Restrukturyzacji i Modernizacji Rolnictwa zadań związanych z ustanowieniem nadzwyczajnych środków wspierania rynku wieprzowiny",
@@ -537,6 +547,7 @@
   "2020/1026": "Obwieszczenie Ministra Infrastruktury z dnia 29 maja 2020 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Administracji i Cyfryzacji w sprawie warunków wykonywania usług powszechnych przez operatora wyznaczonego",
   "2020/1036": "Obwieszczenie Ministra Edukacji Narodowej z dnia 25 maja 2020 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Edukacji Narodowej i Sportu w sprawie organizacji oraz sposobu przeprowadzania konkursów, turniejów i olimpiad",
   "2020/1131": "Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 maja 2020 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych sposobów postępowania przy zwalczaniu i zapobieganiu rozprzestrzenianiu się organizmu Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (węgorek sosnowiec)",
+  "2020/1138": "Rozporządzenie Ministra Finansów z dnia 26 czerwca 2020 r. w sprawie informacji podsumowującej o dokonanych wewnątrzwspólnotowych transakcjach i przemieszczeniach towarów w procedurze magazynu typu call-off stock",
   "2020/1148": "Obwieszczenie Ministra Finansów z dnia 29 maja 2020 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie warunków emitowania bonów skarbowych",
   "2020/1184": "Obwieszczenie Prezesa Rady Ministrów z dnia 24 czerwca 2020 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Prezesa Rady Ministrów w sprawie okresów wliczanych do okresu służby, od którego zależy nabycie prawa do nagrody jubileuszowej, oraz zasad jej obliczania i wypłacania funkcjonariuszom Agencji Bezpieczeństwa Wewnętrznego",
   "2020/1226": "Obwieszczenie Ministra Sprawiedliwości z dnia 6 lipca 2020 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie szczegółowego sposobu ponoszenia kosztów prawa pomocy w celu ugodowego załatwienia sporu przed wszczęciem postępowania",
@@ -1078,6 +1089,7 @@
   "2023/1258": "Obwieszczenie Ministra Edukacji i Nauki z dnia 9 czerwca 2023 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Edukacji Narodowej w sprawie kryteriów i trybu przyznawania nagród dla nauczycieli",
   "2023/1260": "Obwieszczenie Ministra Rozwoju i Technologii z dnia 5 czerwca 2023 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rozwoju i Finansów w sprawie wymagań dla zabawek",
   "2023/1268": "Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 maja 2023 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu przyznawania oraz wypłaty pomocy finansowej na operacje typu \"Budowa lub modernizacja dróg lokalnych\" w ramach poddziałania \"Wsparcie inwestycji związanych z tworzeniem, ulepszaniem lub rozbudową wszystkich rodzajów małej infrastruktury, w tym inwestycji w energię odnawialną i w oszczędzanie energii\" objętego Programem Rozwoju Obszarów Wiejskich na lata 2014-2020",
+  "2023/127": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 listopada 2022 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks karny wykonawczy",
   "2023/1276": "Obwieszczenie Ministra Finansów z dnia 23 czerwca 2023 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie wyłączenia niektórych obowiązków w zakresie zgłoszeń przewozu towarów",
   "2023/1285": "Ustawa z dnia 14 kwietnia 2023 r. o konsumenckiej pożyczce lombardowej",
   "2023/1289": "Obwieszczenie Ministra Edukacji i Nauki z dnia 15 czerwca 2023 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Edukacji Narodowej w sprawie dodatków do wynagrodzenia zasadniczego oraz wynagrodzenia za godziny ponadwymiarowe i godziny doraźnych zastępstw dla nauczycieli zatrudnionych w szkołach prowadzonych przez organy administracji rządowej",
@@ -1800,6 +1812,7 @@
   "2025/1063": "Obwieszczenie Ministra Obrony Narodowej z dnia 28 lipca 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Obrony Narodowej w sprawie orzekania o inwalidztwie żołnierzy zawodowych, żołnierzy zwolnionych z zawodowej służby wojskowej oraz emerytów i rencistów wojskowych, a także właściwości i trybu postępowania wojskowych komisji lekarskich w tych sprawach",
   "2025/1065": "Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 28 lipca 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rodziny i Polityki Społecznej w sprawie nadzoru i kontroli w pomocy społecznej",
   "2025/1067": "Obwieszczenie Ministra Zdrowia z dnia 21 lipca 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie rzeczoznawców do spraw sanitarnohigienicznych",
+  "2025/1077": "Ustawa z dnia 25 lipca 2025 r. o zmianie ustawy o społecznych formach rozwoju mieszkalnictwa oraz niektórych innych ustaw",
   "2025/1079": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 25 lipca 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o cudzoziemcach",
   "2025/108": "Obwieszczenie Prezesa Rady Ministrów z dnia 12 grudnia 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Rady Ministrów w sprawie pomocy publicznej udzielanej niektórym przedsiębiorcom na realizację nowych inwestycji",
   "2025/1084": "Obwieszczenie Ministra Klimatu i Środowiska z dnia 30 lipca 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Środowiska w sprawie specjalnego obszaru ochrony siedlisk Putnowice (PLH060074)",
@@ -1965,6 +1978,7 @@
   "2025/1694": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o szczególnych rozwiązaniach związanych z ochroną miejsc pracy",
   "2025/1699": "Obwieszczenie Prezesa Rady Ministrów z dnia 1 grudnia 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Prezesa Rady Ministrów w sprawie nadania statutu Głównemu Inspektoratowi Ochrony Środowiska",
   "2025/170": "Obwieszczenie Ministra Finansów z dnia 31 stycznia 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie rodzajów pism niewymagających opatrzenia podpisem lub pieczęcią przez użytkownika e-Urzędu Skarbowego",
+  "2025/1705": "Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy o systemie informacji w ochronie zdrowia oraz ustawy o ochronie ludności i obronie cywilnej",
   "2025/1706": "Obwieszczenie Ministra Sprawiedliwości z dnia 28 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie wysokości opłaty za udział w egzaminie radcowskim",
   "2025/1707": "Obwieszczenie Ministra Sprawiedliwości z dnia 26 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie wysokości opłaty za udział w egzaminie adwokackim",
   "2025/1708": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o zakazie stosowania wyrobów zawierających azbest",
@@ -2487,6 +2501,7 @@
   "2026/1732": "Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 10 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób uprawnionych do zawodowego uboju oraz warunków i metod uboju i uśmiercania zwierząt",
   "2026/1737": "Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 7 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania bibliotek do niektórych bibliotek naukowych oraz ustalenia ich wykazu",
   "2026/1761": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 listopada 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Służbie Ochrony Państwa",
+  "2026/1767": "Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych i Administracji w sprawie powołania Komisji Heraldycznej",
   "2026/18": "Obwieszczenie Prezesa Rady Ministrów z dnia 7 stycznia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Rady Ministrów w sprawie ustalania tożsamości osoby legitymowanej przez funkcjonariusza Służby Ochrony Państwa",
   "2026/181": "Obwieszczenie Ministra Sprawiedliwości z dnia 27 stycznia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie stanowisk służbowych oraz stopni funkcjonariuszy Służby Więziennej",
   "2026/186": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 lutego 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy",

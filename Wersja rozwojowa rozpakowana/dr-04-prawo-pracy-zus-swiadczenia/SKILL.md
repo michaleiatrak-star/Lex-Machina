@@ -1,6 +1,6 @@
 ---
 name: dr-04-prawo-pracy-zus-swiadczenia
-version: "3.105"
+version: "3.107"
 description: "Prawo pracy, ZUS i świadczenia: KP, zatrudnienie, rozwiązanie stosunku pracy, ubezpieczenia społeczne, emerytury, renty, KRUS, PFRON i pomoc społeczna."
 dependencies:
   requires:
@@ -92,7 +92,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W05 Urlop wypoczynkowy — definicja funkcjonalna (MRiPS 2023)
 - BAS-W15 Choroba zawodowa — 2 przesłanki (art. 235¹ KP + wykaz RM)
 - BAS-W16 Godziny ponadwymiarowe nauczycieli (Karta Nauczyciela art. 35)
-- BAS-W20 Mobbing — granice (art. 94³ KP — 5 przesłanek, "ofiara rozsądna")
+- BAS-W20 Mobbing — granice (art. 94³ KP: od 5.11.2026 uporczywe nękanie — powtarzalne, nawracające lub stałe; 5 przesłanek tylko dla stanów wcześniejszych, "ofiara rozsądna")
 - BAS-W36 ⚠️ TERMIN 02.12.2027 (zał. III, przesunięty z 02.08.2026 rozp. (UE) 2026/1744): AI Act — system AI wysokiego ryzyka (Annex III
   pkt 4) — rekrutacja, ocena kandydatów, decyzje o awansie/zwolnieniu,
   monitorowanie wydajności pracowników przez AI. Obowiązki: FRIA, nadzór
@@ -275,7 +275,7 @@ AUDIT-JOURNAL.md`.
                od 1.03 gdy wskaźnik >105, termin 12 mies. prekluzyjny],
                renta rodzinna [65-74, krąg uprawnionych, wysokość
                85/90/95% wg liczby uprawnionych, NOWOŚĆ: "renta
-               wdowia" — zbieg 100%+15% od 1.07.2025], waloryzacja
+               wdowia" — zbieg 100%+15% od 1.07.2025, 100%+25% od 1.01.2027], waloryzacja
                [88-94, coroczna od 1 marca, wskaźnik dwuskładnikowy
                CPI+20% realnego wzrostu płac] + OBSERWACJA: projekt
                Prezydenta o minimalnej kwocie waloryzacji, w toku)

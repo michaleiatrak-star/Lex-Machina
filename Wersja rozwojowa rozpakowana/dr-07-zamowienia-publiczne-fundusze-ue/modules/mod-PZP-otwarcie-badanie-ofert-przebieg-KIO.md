@@ -14,7 +14,7 @@ sali/w systemie podczas rozpoznawania odwołania.)
 
 > ⛔ HARDGATE — zweryfikuj aktualny t.j. na ISAP przed użyciem w piśmie.
 > **RZĄD 1 / VER 2026-08-28:** Prawo zamówień publicznych, t.j. Dz.U. 2026 poz. 793 (obwieszczenie Marszałka Sejmu z 27.05.2026, stan t.j. 25.05.2026). Zakres art. 218-226 i 531-568a odczytano z urzędowego tekstu ELI. 
-> NOWELIZACJA: art. 28 ustawy deregulacyjnej z 21.05.2025 r. zmienił m.in. art. 534, 535 i 541 PZP; zgodnie z przypisami urzędowego t.j. zmiany te obowiązują od **13.03.2026 r.**. Dla postępowań wszczętych wcześniej stosuj przepisy przejściowe nowelizacji.
+> NOWELIZACJA: art. 28 ustawy deregulacyjnej z 21.05.2025 r. zmienił m.in. art. 534, 535 i 541 PZP; zgodnie z przypisami urzędowego t.j. zmiany te obowiązują od **13.03.2026 r.**. O reżimie decyduje data wszczęcia postępowania o udzielenie zamówienia, nie data odwołania: do wszczętych przed 13.03.2026 r. stosuj przepisy przejściowe (art. 44 ustawy Dz.U. 2025 poz. 769).
 
 **Rola w systemie:** uzupełnia `mod-PZP-zamowienia-publiczne-KIO.md`
 sekcję 8 (Środki ochrony prawnej, poziom ogólny: zakres, treść
@@ -162,6 +162,10 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
   aktywna rola Izby w gromadzeniu materiału, nie tylko bierne
   rozpoznawanie tego, co strony same przedstawią)
 
+⭐⭐⭐ ART. 537 — CIĘŻAR DOWODU, że oferta nie zawiera rażąco niskiej ceny:
+  wykonawca, który ją złożył, jeżeli jest stroną albo uczestnikiem
+  postępowania odwoławczego; w innym razie zamawiający
+
 ⭐⭐ ART. 539 — DOWÓD Z OPINII BIEGŁEGO: może być przeprowadzony na
   wniosek strony lub uczestnika albo z urzędu (art. 534 ust. 2). WYŁĄCZENIE BIEGŁEGO (ust. 7) — z tych samych przyczyn co
   wyłączenie członka składu orzekającego (odesłanie do przesłanek
@@ -203,8 +207,9 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
 ⭐⭐⭐ ART. 551 — jeżeli PO ZAMKNIĘCIU rozprawy wyszły na jaw
   okoliczności ISTOTNE dla rozstrzygnięcia o odwołaniu, Izba OTWIERA
   rozprawę NA NOWO (ust. 2 — obowiązek) (⭐⭐⭐ mechanizm korygujący — z komentarza:
-  uznanie sprawy za "dostatecznie wyjaśnioną" jest KOMPETENCJĄ Izby,
-  przewodniczący NIE MOŻE samowładnie zamknąć rozprawy; "dostateczne
+  uznanie sprawy za "dostatecznie wyjaśnioną" jest KOMPETENCJĄ Izby; poza tym
+  rozprawę zamyka przewodniczący po przeprowadzeniu dowodów i udzieleniu głosu
+  stronom, ust. 1; "dostateczne
   wyjaśnienie" = ustalenie prawdy o zarzucanych czynnościach/
   zaniechaniach zamawiającego; test "istotności" nowych okoliczności
   wymaga swoistego "przedsądu" — czy doprowadziłyby do zmiany
@@ -262,7 +267,7 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
 ```
 
 ### 9. POWAGA RZECZY OSĄDZONEJ — UCZESTNICTWO W POSTĘPOWANIU (uwaga
-praktyczna z orzecznictwa, nie z jednego konkretnego przepisu)
+praktyczna z orzecznictwa; podstawa ustawowa: art. 527 i art. 528 pkt 5 PZP)
 
 ```
 ⭐⭐ jeżeli wykonawca (przystępujący) NIE ZGADZAŁ SIĘ z zarzutami innego
@@ -283,7 +288,7 @@ praktyczna z orzecznictwa, nie z jednego konkretnego przepisu)
 
 | Temat | Gdzie |
 |---|---|
-| Zakres, treść odwołania, terminy, platforma e-Zamówienia, skarga do Sądu Zamówień Publicznych (art. 513-580, poziom ogólny) | `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 8 — NIE duplikować, TEN moduł uzupełnia mechanikę WEWNĘTRZNĄ rozprawy |
+| Zakres, treść i forma wniesienia odwołania (art. 508), terminy, skarga do Sądu Zamówień Publicznych (art. 513-580, poziom ogólny) | `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 8 — NIE duplikować, TEN moduł uzupełnia mechanikę WEWNĘTRZNĄ rozprawy |
 | Kwalifikacja podmiotowa wykonawców, kryteria, unieważnienie postępowania | `mod-PZP-dzial-II-kwalifikacja-kryteria-uniewaznienie.md` |
 | Zmiana umowy o zamówienie (art. 454-455) | `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 9 |
 

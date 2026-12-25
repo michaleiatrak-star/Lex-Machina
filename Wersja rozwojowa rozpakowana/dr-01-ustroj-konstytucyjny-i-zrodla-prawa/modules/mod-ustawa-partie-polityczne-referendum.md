@@ -58,20 +58,23 @@ Partie polityczne (rejestracja, finanse, subwencja, sprawozdania, delegalizacja)
 ```
 DOPUSZCZALNE ŹRÓDŁA FINANSOWANIA:
   □ Składki członkowskie
+  □ Darowizny, spadki i zapisy (art. 24 ust. 1 UPP) — od osób spełniających warunek z art. 25 ust. 1
   □ Wpłaty obywateli polskich stale zamieszkałych w RP — łącznie do 15-krotności minimalnego
     wynagrodzenia rocznie od osoby (art. 25 ust. 1 i 4 UPP; odrębnie Fundusz Wyborczy
     i składki do kwoty minimalnego wynagrodzenia)
-  □ Dotacje z budżetu państwa (na działalność statutową)
-  □ Subwencje wyborcze z budżetu państwa
+  □ Dotacja podmiotowa określona ustawami wyborczymi (art. 25 ust. 1 UPP)
+  □ Subwencja z budżetu państwa na działalność statutową (art. 28 ust. 1 UPP)
   □ Kredyty bankowe na cele statutowe
   □ Dochody z majątku (wpływy z działalności — nie gosp.)
 
 BEZWZGLĘDNY ZAKAZ:
-  □ Finansowania z zagranicy (art. 24 ustawy o partiach)
-  □ Finansowania przez osoby prawne (weryfikuj aktualne przepisy)
-  □ Prowadzenia działalności gospodarczej
+  □ Finansowania z zagranicy (art. 25 ust. 1 UPP: środki tylko od obywateli polskich mających stałe miejsce zamieszkania w RP)
+  □ Finansowania przez osoby prawne (art. 25 ust. 1 UPP)
+  □ Prowadzenia działalności gospodarczej (art. 24 ust. 3; nie jest nią sprzedaż statutu, programu,
+    symboli i wydawnictw partii ani drobne odpłatne usługi na sprzęcie biurowym — art. 27)
   □ Przeprowadzania zbiórek publicznych
-  □ Gromadzenia środków poza rachunkami bankowymi
+  □ Gromadzenia środków poza rachunkami bankowymi (art. 24 ust. 8; wyjątek: składki do kwoty
+    minimalnego wynagrodzenia od członka rocznie, pozostawione w jednostkach terenowych — art. 26a)
 ```
 
 ### Subwencja z budżetu państwa — progi
@@ -94,7 +97,10 @@ Kontrola PKW: 6 miesięcy — przyjęcie, przyjęcie ze wskazaniem uchybień alb
               (art. 34a, 38a)
 Skarga na odrzucenie: do Sądu Najwyższego w 7 DNI od doręczenia postanowienia (art. 34b ust. 1,
               38b); SN orzeka w 7 sędziów w 60 dni
-Skutek odrzucenia: utrata prawa do subwencji lub dotacji
+Skutek odrzucenia informacji, oddalenia skargi albo niezłożenia informacji w terminie: utrata subwencji
+              przez rok — następny rok kalendarzowy (art. 34c)
+Skutek odrzucenia sprawozdania albo oddalenia skargi: utrata subwencji w następnych 3 latach (art. 38d)
+Niezłożenie sprawozdania w terminie: PKW wnosi do SO w Warszawie o wykreślenie partii z ewidencji (art. 38c)
 ```
 
 ### Delegalizacja (likwidacja przymusowa) partii
@@ -103,7 +109,7 @@ Skutek odrzucenia: utrata prawa do subwencji lub dotacji
 |---|---|---|
 | Delegalizacja przez TK | TK na wniosek uprawnionych podmiotów | art. 13 Konstytucji |
 | Dobrowolna likwidacja | Organy partii zgodnie ze statutem | statut partii |
-| Wykreślenie przez SO | Sąd Okręgowy w Warszawie | nespełnianie warunków ustawowych |
+| Wykreślenie przez SO | Sąd Okręgowy w Warszawie | nieusunięcie braków z art. 19 w terminie sądu (art. 20 UPP); niezłożenie sprawozdania w terminie (art. 38c); orzeczenie TK (art. 44) |
 
 **Art. 13 Konstytucji — zakaz (weryfikuj brzmienie w ELI (RZĄD 1)):**
 Partie odwołujące się w swoich programach do totalitarnych metod i praktyk działania nazizmu, faszyzmu i komunizmu, a także te, których program lub działalność zakłada lub dopuszcza nienawiść rasową i narodowościową, stosowanie przemocy w celu zdobycia władzy lub wpływu na politykę państwa albo przewiduje utajnienie struktur lub członkostwa.
@@ -119,9 +125,9 @@ Partie odwołujące się w swoich programach do totalitarnych metod i praktyk dz
 
 | Rodzaj | Organ zarządzający | Tryb |
 |---|---|---|
-| Na wniosek Sejmu | Sejm (uchwała bezwzgl. większością w obecności ≥ połowy ustawowej liczby posłów) | art. 125 ust. 2 Konstytucji |
+| Zarządzane przez Sejm: z własnej inicjatywy albo na wniosek Senatu, RM lub obywateli (500 000 podpisów, art. 61, 63 URef; wniosek obywateli nie może dotyczyć wydatków i dochodów, w szczególności podatków i innych danin, obronności państwa ani amnestii — art. 63 ust. 2) | Sejm (uchwała bezwzgl. większością w obecności ≥ połowy ustawowej liczby posłów) | art. 125 ust. 2 Konstytucji |
 | Za zgodą Senatu — zarządza Prezydent | Prezydent + zgoda Senatu (bezwzgl. większością) | art. 125 ust. 2 Konstytucji |
-| Zatwierdzające zmianę Konstytucji (rozdz. I, II, XII) | na żądanie podmiotów z art. 235 ust. 1 (1/5 posłów, Senat, Prezydent) w 45 dni od uchwalenia przez Senat; zarządza Marszałek Sejmu w ciągu 60 dni | art. 235 ust. 6 Konstytucji |
+| Zatwierdzające zmianę Konstytucji (rozdz. I, II, XII) | na żądanie podmiotów z art. 235 ust. 1 (1/5 posłów, Senat, Prezydent) w 45 dni od uchwalenia przez Senat; zarządza niezwłocznie Marszałek Sejmu, a referendum odbywa się w ciągu 60 dni od złożenia wniosku (art. 77 ust. 3–4 URef) | art. 235 ust. 6 Konstytucji |
 
 ### Wiążący charakter wyniku
 
@@ -135,7 +141,7 @@ WYJĄTEK — referendum w sprawie zmiany Konstytucji (art. 235 ust. 6):
   → Zmiana przyjęta, jeżeli opowiedziała się za nią większość głosujących
 
 SKUTEK WYNIKU WIĄŻĄCEGO:
-  → Sejm zobowiązany do podjęcia działań wykonujących wolę referendalną
+  → obowiązek realizacji wyniku mają właściwe organy państwowe (nie tylko Sejm)
   → organy podejmują czynności niezwłocznie, najpóźniej w 60 dni od ogłoszenia uchwały SN o ważności referendum (art. 67 URef)
 ```
 
@@ -147,14 +153,21 @@ SKUTEK WYNIKU WIĄŻĄCEGO:
 
 ```
 Przedmiot: sprawy dotyczące wspólnoty samorządowej
-           (w tym: odwołanie organu wykonawczego / stanowiącego)
+           (w tym: odwołanie organu stanowiącego, a w gminie także wójta (burmistrza,
+           prezydenta miasta); zarządu powiatu i województwa nie odwołuje się w referendum — art. 2)
 
 Zarządzenie:
   → Rada gminy / powiatu / sejmik województwa (uchwała)
   → Mieszkańcy — wniosek co najmniej 10% uprawnionych gminy albo powiatu, 5% województwa (art. 4)
+  → Odwołanie organu stanowiącego: wyłącznie na wniosek mieszkańców; wójta — także z inicjatywy rady gminy (art. 5)
+  → Wniosek mieszkańców o odwołanie: po 10 miesiącach od wyboru organu albo ostatniego referendum odwoławczego
+    i nie później niż 8 miesięcy przed końcem kadencji (art. 5 ust. 2); zarządza komisarz wyborczy (art. 23)
+  → Odrzucenie wniosku mieszkańców (uchwałą organu albo postanowieniem komisarza) lub niedotrzymanie terminu:
+    skarga inicjatora do sądu administracyjnego w 14 dni; skarga kasacyjna też w 14 dni (art. 20, 26)
 
 Ważność: udział co najmniej 30% uprawnionych (art. 55 ust. 1 URefLok)
   Odwołanie organu z wyborów bezpośrednich: ważne przy udziale nie mniejszym niż 3/5 liczby biorących udział w wyborze odwoływanego organu (art. 55 ust. 2)
+Wynik rozstrzygający: więcej niż połowa ważnych głosów za jednym z rozwiązań; samoopodatkowanie mieszkańców — co najmniej 2/3 (art. 56)
 
 ⚠️ Progi i warunki mogą ulec zmianie — weryfikuj aktualny t.j. w ELI (RZĄD 1).
 ```
@@ -165,11 +178,12 @@ Ważność: udział co najmniej 30% uprawnionych (art. 55 ust. 1 URefLok)
 
 ```
 Liczba podpisów: 100 000 obywateli uprawnionych do głosowania
+Przed zbiórką właściwą: komitet co najmniej 15 osób (art. 5 ust. 2 UInic) i zawiadomienie Marszałka Sejmu z projektem i 1000 podpisów wliczanych do 100 000 (art. 6 UInic)
 Procedura: Ustawa o wykonywaniu inicjatywy ustawodawczej przez obywateli
   → t.j. Dz.U. 2018 poz. 2120
 Termin na zebranie podpisów i wniesienie projektu: 3 miesiące od postanowienia Marszałka o przyjęciu zawiadomienia albo SN (art. 10 ust. 2 UInic)
 Złożenie: Marszałek Sejmu; projekt niezakończony w kadencji jest rozpatrywany przez Sejm następnej kadencji bez ponownego wniesienia (art. 4 ust. 3 UInic); pierwsze czytanie w 3 miesiące od wniesienia albo postanowienia SN o liczbie podpisów (art. 13)
-  (zasada dyskontynuacji — wyjątek dla inicjatyw obywatelskich: weryfikuj)
+  (po przejściu na następną kadencję pierwsze czytanie w 6 miesięcy od pierwszego posiedzenia Sejmu — art. 13 zd. 2 UInic)
 ```
 
 ---
@@ -180,7 +194,7 @@ Złożenie: Marszałek Sejmu; projekt niezakończony w kadencji jest rozpatrywan
 |---|---|---|---|---|---|
 | Naruszenie zakazu finansowania | Dokumenty finansowe / sprawozdanie / wyciągi | PKW / dokumenty partii | wysoka | dostęp do ksiąg | wniosek dowodowy |
 | Niezgodność programu z art. 13 Konstytucji | Program / statut / uchwały organów partii | dokumenty partii / media | średnia | interpretacja | opinia biegłego |
-| Nieważność referendum (procedura) | Uchwała zarządzająca / protokoły PKW / wyniki | PKW / Dz.U. | wysoka | termin zaskarżenia | sprawdź tryb |
+| Nieważność referendum (procedura) | Uchwała zarządzająca / protokoły PKW / wyniki | PKW / Dz.U. | wysoka | termin zaskarżenia: 7 dni | ogólnokrajowe — protest do SN od ogłoszenia wyniku w Dz.U. (art. 33–34 URef); lokalne — protest do sądu okręgowego od ogłoszenia protokołu wyniku w wojewódzkim dzienniku urzędowym (art. 66 ust. 1 w zw. z art. 63 ust. 2 URefLok), nie od wywieszenia przez komisję |
 
 ---
 
@@ -206,7 +220,7 @@ Nie twórz fikcyjnych sygnatur. Źródła: trybunal.gov.pl, sn.pl, nsa.gov.pl.
 web_search: "ustawa partie polityczne Dz.U. 2023 poz. 1215 isap.sejm.gov.pl"
 web_search: "referendum ogólnokrajowy art 125 Konstytucja frekwencja wiążący TK"
 web_search: "delegalizacja partii art 13 Konstytucja TK orzecznictwo"
-web_search: "subwencja partyjna PKW odrzucenie sprawozdanie orzecznictwo SN NSA"
+web_search: "subwencja partyjna PKW odrzucenie sprawozdanie orzecznictwo SN"
 ```
 
 ---
@@ -236,11 +250,11 @@ web_search: "subwencja partyjna PKW odrzucenie sprawozdanie orzecznictwo SN NSA"
 | Finanse partii — podatki, dotacje publiczne | `dr-06` |
 | Ustrój władzy (KRS, RM, Prezydent) | `mod-ustawa-KRS-i-ustroj-wladzy` |
 | Pismo procesowe | `pisma-procesowe-v3` |
-| Orzecznictwo NSA (rejestracja, finanse) | `orzeczenia-sadowe-v2` |
+| Orzecznictwo: SN (skargi na odrzucenie sprawozdania i informacji), SO w Warszawie i sąd apelacyjny (ewidencja) | `orzeczenia-sadowe-v2` |
 
 ## ŹRÓDŁA ONLINE
 
 - Ustawa o partiach: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001215
-- Ustawa o referendum ogólnokrajowym: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20200000851
+- Ustawa o referendum ogólnokrajowym: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000300
 - PKW: https://pkw.gov.pl
 - ISAP: https://isap.sejm.gov.pl

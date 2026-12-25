@@ -1,9 +1,9 @@
 # Ustawa o rachunkowości — moduł podstawowy
 
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
-**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 14, 22p, 23q, 23zf; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
 **Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
 **Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
@@ -51,31 +51,33 @@ CEL USTAWY (art. 1): określa ZASADY rachunkowości ORAZ zasady
 
 ```
 ⭐⭐ KLUCZOWY PRÓG (art. 2 ust. 1 pkt 2): obowiązek prowadzenia PEŁNEJ
-  księgowości (ksiąg rachunkowych) DOTYCZY podmiotów, KTÓRYCH
-  przychody NETTO ze sprzedaży towarów i produktów za POPRZEDNI rok
-  obrotowy WYNIOSŁY co najmniej równowartość w walucie polskiej
-  **2 500 000 EURO** — ⭐ TEN PRÓG ZOSTAŁ ISTOTNIE PODWYŻSZONY
-  (potwierdzone crowe.com, maj 2026: "istotne podwyższenie
-  dotychczasowego limitu") — ⚠️ SPRAWDŹ POPRZEDNI próg PRZED
-  cytowaniem "starej" wartości — CZĘŚĆ przedsiębiorców MOŻE, DZIĘKI
-  podwyższeniu, DALEJ korzystać z UPROSZCZONEJ formy ewidencji
-  (podatkowa księga przychodów i rozchodów, KPiR)
+  księgowości (ksiąg rachunkowych) DOTYCZY OSÓB FIZYCZNYCH, spółek CYWILNYCH
+  osób fizycznych, spółek JAWNYCH osób fizycznych, spółek PARTNERSKICH i
+  przedsiębiorstw W SPADKU, KTÓRYCH przychody NETTO ze sprzedaży towarów i
+  produktów za POPRZEDNI rok obrotowy WYNIOSŁY co najmniej równowartość
+  **2 500 000 EURO** (pozostałe podmioty — bez progu, niżej; ⛔ także
+  przedsiębiorstwo w spadku, jeżeli w przeddzień otwarcia spadku
+  prowadzono księgi — bez względu na przychody, ust. 1 pkt 2a)
+  — ⭐ próg obowiązuje od roku obrotowego rozpoczynającego się PO 31.12.2024 r.
+  (Dz.U. 2024 poz. 1863, art. 14 ust. 1); wcześniej **2 000 000 EURO**, z
+  przychodami z operacji finansowych (Dz.U. 2023 poz. 120). Poniżej progu —
+  podatkowa księga przychodów i rozchodów albo ryczałt
 
 ⭐ SZCZEGÓLNY PRZYPADEK (art. 2 ust. 2a): SPÓŁKI JAWNE osób
   fizycznych oraz SPÓŁKI PARTNERSKIE, KTÓRYCH przychody netto za
   POPRZEDNI rok obrotowy wyniosły MNIEJ niż RÓWNOWARTOŚĆ 2 500 000
   EURO i KTÓRE NIE STOSUJĄ dobrowolnie zasad rachunkowości z ustawy
-  — MOGĄ prowadzić UPROSZCZONĄ ewidencję — TEN SAM próg 2,5 mln EUR
-  jako GRANICZNA wartość
+  — MOGĄ prowadzić UPROSZCZONĄ ewidencję, ALE kierownik spółki MUSI złożyć
+  do KRS w **6 MIESIĘCY** od końca roku obrotowego OŚWIADCZENIE o braku
+  obowiązku sporządzenia i złożenia sprawozdania (art. 70a)
 
 ⭐ PODMIOTY OBOWIĄZANE NIEZALEŻNIE OD PRZYCHODÓW (art. 2 ust. 1 pkt
-  1 i nast., ⚠️ KATALOG WYMAGA pełnej weryfikacji w ELI (RZĄD 1) przed
-  cytowaniem w konkretnej sprawie — poniżej ORIENTACYJNE, NAJCZĘŚCIEJ
-  spotykane kategorie): SPÓŁKI KAPITAŁOWE (z o.o., akcyjne, PROSTA
-  spółka akcyjna) — NIEZALEŻNIE od skali przychodów, BANKI, ZAKŁADY
-  UBEZPIECZEŃ, JEDNOSTKI SEKTORA FINANSÓW PUBLICZNYCH — te podmioty
-  MAJĄ obowiązek PEŁNEJ księgowości OD SAMEGO POWSTANIA,
-  NIEZALEŻNIE od wielkości przychodów
+  1 i 3–7): SPÓŁKI KAPITAŁOWE (z o.o., akcyjne, PROSTA spółka akcyjna), ale
+  też spółki KOMANDYTOWE, KOMANDYTOWO-AKCYJNE oraz jawne i cywilne inne niż z
+  pkt 2; inne OSOBY PRAWNE (poza Skarbem Państwa i NBP); BANKI, ZAKŁADY
+  UBEZPIECZEŃ i inne podmioty rynku finansowego (pkt 3); JEDNOSTKI
+  SAMORZĄDU i jednostki budżetowe (pkt 4); jednostki bez osobowości prawnej
+  (pkt 5) — brzmienie pkt 6–7 i wyjątki sprawdź w ustawie
 
 ⭐ MOŻLIWOŚĆ STOSOWANIA STANDARDÓW W SPRAWACH NIEUREGULOWANYCH: w
   sprawach NIEUREGULOWANYCH przepisami ustawy, jednostki MOGĄ
@@ -120,8 +122,8 @@ CEL USTAWY (art. 1): określa ZASADY rachunkowości ORAZ zasady
 ⚠️ ODPOWIEDŹ WPROST: NIE, dziedzina NIE JEST jeszcze w pełni pokryta.
   TEN moduł (v1.0.0) obejmuje TYLKO fundamenty — ZAKRES PODMIOTOWY,
   DWIE z KILKUNASTU zasad rachunkowości, TERMINY sprawozdawcze i
-  SANKCJE. Ustawa o rachunkowości ma **165 artykułów** w **12
-  rozdziałach** — TO OBSZERNY akt, PODOBNY skalą do Ordynacji
+  SANKCJE. Ustawa o rachunkowości ma ponad 150 artykułów w **16
+  rozdziałach** (z literowanymi) — TO OBSZERNY akt, PODOBNY skalą do Ordynacji
   podatkowej czy KSH.
 
 OZNACZENIA: 🟢 PEŁNE pokrycie | 🟡 CZĘŚCIOWE (wzmianka/fragment) |
@@ -142,14 +144,14 @@ OZNACZENIA: 🟢 PEŁNE pokrycie | 🟡 CZĘŚCIOWE (wzmianka/fragment) |
 | 21 | Podpis, odmowa podpisu, zatwierdzenie; zdarzenia po dniu bilansowym, błędy lat ubiegłych | Art. 52-54 | 🟢 PEŁNE (2026-12-19) | Sekcje 4f, 4g (part-03) — z t.j. 2026/522 w ELI |
 | 11 | ⭐⭐ SKONSOLIDOWANE sprawozdania finansowe, grupy kapitałowe | Rozdz. 6 (art. 55-63) | 🟢 PEŁNE (2026-08-13) | Sekcja 5b — obowiązek, progi zwolnienia (⚠️ progi wymagają weryfikacji w ELI (RZĄD 1) — rozbieżność między źródłami), metody konsolidacji (pełna/praw własności/proporcjonalna), wyłączenia, MSR |
 | 12 | Badanie i ogłaszanie sprawozdań — KTO musi poddać się badaniu przez biegłego rewidenta | Rozdz. 7 (art. 64-65) | 🟢 PEŁNE (2026-08-11) | Sekcja 4d — progi 3,125/6,25 mln EUR/50 osób (art. 64 ust. 1 pkt 4), przeliczanie walutowe, sankcje art. 79, powiązanie z sekcją 4a |
-| 13 | Rachunkowość jednostek MIKRO i MAŁYCH — uproszczenia | Art. 3 ust. 1a-1b i powiązane | 🟢 PEŁNE (2026-08-11) | Sekcja 4c — progi, utrata statusu, katalog uproszczeń, procedura decyzyjna, wyłączenia |
+| 13 | Rachunkowość jednostek MIKRO i MAŁYCH — uproszczenia | Art. 3 ust. 1 pkt 1a-1b i powiązane | 🟢 PEŁNE (2026-08-11) | Sekcja 4c — progi, utrata statusu, katalog uproszczeń, procedura decyzyjna, wyłączenia |
 | 14 | Usługowe prowadzenie ksiąg — wymogi dla biur rachunkowych | Rozdz. 8a (art. 76a-76i) | 🟢 PEŁNE (2026-08-13) | Sekcja 5f — ⭐ istotna korekta: brak wymogu certyfikatu od 10.08.2014 r. (liberalizacja), wymogi osobowe art. 76a ust. 3, obowiązkowe OC art. 76h, powiązanie z AML |
 | 15 | Przechowywanie dokumentacji księgowej — terminy archiwizacji | Rozdz. 8 (art. 71-74) | 🟢 PEŁNE (2026-08-11) | Sekcja 4e — zróżnicowane okresy, archiwizacja zewnętrzna, interakcja z Ordynacją podatkową/ZUS |
 | 16 | Elektroniczna forma ksiąg, e-sprawozdania (XML/XBRL), KSeF jako powiązanie | Rozdz. 2, przepisy szczególne | 🟡 CZĘŚCIOWE | Wzmianka o formie komputerowej (sekcja 3) — BRAK szczegółów e-sprawozdań — NIE objęte tą sesją, pozostaje priorytetem na przyszłość |
 | 17 | Odpowiedzialność CYWILNA (odszkodowawcza) za błędy księgowe | Poza samą u.o.r. — KC/KSH | 🟢 PEŁNE (2026-08-13) | Sekcja 5e — art. 293/483 KSH, krąg podmiotów, charakter odpowiedzialności, business judgment rule (art. 293 § 3), relacja do trzech równoległych reżimów odpowiedzialności (u.o.r./KKS/KSH) |
-| 18 | ESG/CSRD — obowiązki sprawozdawcze zrównoważonego rozwoju | Nowy Rozdział 6c u.o.r. (art. 49b i n.) | 🟢 PEŁNE (2026-08-13) | Sekcja 5c — ⭐⭐⭐ WAŻNE ODKRYCIE: temat był podwójną luką (brak i tu, i w DR-15 dokąd był odesłany — sprawdzono, DR-15 też nie zawiera ESG/CSRD). Pełna chronologia trzech nowelizacji (12.2024/07.2025/02.2026), harmonogram raportowania, atestacja |
-| 19 | Waluta sprawozdań, przeliczanie walut obcych | Art. 30 i powiązane | 🟢 PEŁNE (2026-08-13) | Sekcja 5d — dwa momenty przeliczania, różnice kursowe, powiązanie z metodą podatkową CIT/PIT art. 15a |
-| 20 | Historia nowelizacji progu 2,5 mln EUR — POPRZEDNIA wartość, DATA zmiany | — | 🔴 BRAK | Sam fakt "podwyższono" jest w module, ALE BEZ konkretnej poprzedniej kwoty i daty wejścia w życie zmiany — NIE objęte tą sesją |
+| 18 | ESG/CSRD — obowiązki sprawozdawcze zrównoważonego rozwoju | Rozdział 6c u.o.r. (art. 63p i n.; art. 49b uchylony) | 🟢 PEŁNE (2026-08-13) | Sekcja 5c — ⭐⭐⭐ WAŻNE ODKRYCIE: temat był podwójną luką (brak i tu, i w DR-15 dokąd był odesłany — sprawdzono, DR-15 też nie zawiera ESG/CSRD). Pełna chronologia trzech nowelizacji (12.2024/07.2025/02.2026), harmonogram raportowania, atestacja |
+| 19 | Waluta sprawozdań, przeliczanie walut obcych | Art. 30 i powiązane | 🟢 PEŁNE (2026-08-13) | Sekcja 5d — dwa momenty przeliczania, różnice kursowe, powiązanie z metodą podatkową (art. 15a CIT, art. 24c PIT) |
+| 20 | Historia nowelizacji progu 2,5 mln EUR — POPRZEDNIA wartość, DATA zmiany | — | 🟢 PEŁNE (2026-12-23) | Sekcja 2 — poprzednio 2 000 000 EUR; 2 500 000 EUR od roku obrotowego rozpoczynającego się po 31.12.2024 (Dz.U. 2024 poz. 1863) |
 
 ⭐ PODSUMOWANIE LICZBOWE (zaktualizowane 2026-08-13, po domknięciu
   pięciu głównych luk na żądanie użytkownika: konsolidacja, ESG/CSRD,
@@ -165,16 +167,10 @@ OZNACZENIA: 🟢 PEŁNE pokrycie | 🟡 CZĘŚCIOWE (wzmianka/fragment) |
   usługowego prowadzenia ksiąg rachunkowych (z istotną korektą:
   liberalizacja od 2014 r., brak wymogu certyfikatu).
 
-⭐ REKOMENDACJA PRIORYTETÓW NA PRZYSZŁOŚĆ (zaktualizowane
-  2026-08-13): pozostałe trzy luki 🔴 BRAK to: #10 (sprawozdanie z
-  działalności — odrębne od finansowego, art. 49), #20 (historia
-  nowelizacji progu 2,5 mln EUR — kwota/data poprzedniej wersji).
-  Dwie pozycje 🟡 CZĘŚCIOWE: #8 (wynik finansowy art. 42-44 —
-  sygnalizowany w sekcji 5g, nieopracowany szczegółowo) i #16
-  (elektroniczna forma ksiąg/e-sprawozdania XML/XBRL — wzmiankowana,
-  bez szczegółów). Wszystkie cztery mają niższy priorytet praktyczny
-  niż tematy domknięte w tej sesji — do opracowania reaktywnie przy
-  konkretnej sprawie tego wymagającej.
+⭐ REKOMENDACJA PRIORYTETÓW NA PRZYSZŁOŚĆ (zaktualizowane 2026-12-23):
+  luki 🔴 BRAK domknięte (#10, #20). Pozostają 🟡 CZĘŚCIOWE: #8 (wynik
+  finansowy art. 42-44) i #16 (elektroniczna forma ksiąg i e-sprawozdania)
+  — do opracowania reaktywnie przy konkretnej sprawie.
 ```
 
 ---

@@ -24,7 +24,14 @@ przewiny" (wymagającej właściwego trybu).
 Umowa/umowy o pracę na czas określony u DANEGO PRACODAWCY nie mogą
 przekroczyć: **3 umów** ORAZ łącznie **33 miesięcy** zatrudnienia. Po
 przekroczeniu któregokolwiek z progów — z mocy prawa uważa się, że
-pracownika łączy z pracodawcą umowa o pracę NA CZAS NIEOKREŚLONY.
+pracownika łączy z pracodawcą umowa o pracę NA CZAS NIEOKREŚLONY
+(od dnia po upływie 33 miesięcy albo od dnia zawarcia czwartej umowy, § 3).
+
+**⚠️ WYJĄTKI (art. 25¹ § 4) — limitów NIE stosuje się do umów:** na zastępstwo
+nieobecnego pracownika; o pracę dorywczą lub sezonową; na okres kadencji; przy
+obiektywnych przyczynach leżących po stronie pracodawcy (wskazanych w umowie i
+zgłoszonych okręgowemu inspektorowi pracy w 5 dni roboczych, § 5). Limitów nie
+stosuje się też do przedłużenia umowy do dnia porodu (§ 4¹). Sprawdź najpierw wyjątek.
 
 **Potwierdzone: przejęcie zakładu pracy (art. 23¹ KP) NIE resetuje
 limitów** — stanowisko Ministerstwa Rozwoju, Pracy i Technologii
@@ -74,8 +81,10 @@ przez SN, przenoszona przez doktrynę na kontekst limitu umów terminowych):**
   nieważność umów zawartych dla obejścia prawa ze spółką zależną możliwa
   tylko wyjątkowo; wyrok sądu II instancji uchylony. SN: „uśpione” umowy
   zlecenia, praca nadliczbowa w jednym stosunku pracy ze spółką dominującą.
-- Postanowienie SN z 20.03.2019, sygn. I PK 60/18 — dot. bezpośrednio
-  długoterminowych umów na czas określony.
+- Postanowienie SN z 20.03.2019, sygn. I PK 60/18 (odmowa przyjęcia skargi
+  kasacyjnej) — długoterminowe umowy na czas określony zawarte PRZED nowelizacją
+  z 25.06.2015 r. (Dz.U. 2015 poz. 1220), z jednym pracodawcą; nie dotyczy rotacji
+  między spółkami ani limitu z art. 25¹ KP.
 - Wyrok SO w Łodzi z 20.10.2015, VII Pa 174/15 (SAOS 188196) — zlecenie z
   podmiotem trzecim zawarte dla obejścia przepisów o czasie pracy: pracownik
   może żądać zapłaty od faktycznego pracodawcy. Sąd II instancji zastrzegł, że
@@ -142,10 +151,10 @@ wynik w aktach osobowych max rok (przy karze — do jej zatarcia, art. 113).
 **⭐ KATALOG ZAMKNIĘTY — KLUCZOWE:** pracodawca NIE MOŻE stosować ŻADNEJ
 innej sankcji niż upomnienie/nagana/kara pieniężna. Zastosowanie INNEJ
 kary (w tym: **degradacji jako "kary"** — patrz Część C) stanowi
-**WYKROCZENIE PRZECIWKO PRAWOM PRACOWNIKA** (art. 281 pkt 4 KP — patrz
-`mod-ustawa-PIP-inspekcja-pracy.md` sekcja 6.3, gdzie już opisano
-podwyższone po reformie 2026 sankcje za to wykroczenie: 2000-60000 zł,
-w niektórych przypadkach do 90000 zł).
+**WYKROCZENIE PRZECIWKO PRAWOM PRACOWNIKA** (art. 281 § 1 pkt 4 KP — patrz
+`mod-ustawa-PIP-inspekcja-pracy.md` sekcja 6.3; grzywna 2000–60 000 zł;
+stawka do 90 000 zł z art. 281 § 2 dotyczy innego czynu — braku pisemnego
+potwierdzenia umowy z dłużnikiem alimentacyjnym).
 
 **Brak zasady gradacji:** KP NIE wymaga stopniowania kar — pracodawca
 może od razu nałożyć naganę (surowszą), nawet jeśli pracownik nigdy
@@ -160,12 +169,17 @@ uchyli karę nałożoną z naruszeniem tej zasady.
 (wyrok z 18.02.2015, sygn. I PK 171/14) — wymierzenie kary porządkowej
 NIE wyklucza uznania tego samego nagannego zachowania za PRZYCZYNĘ
 zwolnienia, jeśli waga naruszenia uzasadnia przekonanie o niemożności
-dalszego zatrudniania. Rozwiązanie stosunku pracy NIE jest sankcją
+dalszego zatrudniania. ⚠️ W tej sprawie SN ODDALIŁ skargę pracodawcy: ukarawszy
+naganą, nie kwalifikował on zachowania jako istotnie zagrażającego jego interesom,
+a potem nie zaszły okoliczności uzasadniające zmianę tej oceny — zwolnienie
+dyscyplinarne za to samo po karze jest ryzykowne. Rozwiązanie stosunku pracy NIE jest sankcją
 porządkową w rozumieniu art. 108 — to odrębna instytucja.
 
 ### 6. Elementy konieczne zawiadomienia o karze (art. 110)
 
-**Forma:** WYŁĄCZNIE PISEMNA. Zawiadomienie musi zawierać:
+**Forma:** NA PIŚMIE. Ustawa wymaga: rodzaju naruszenia, daty dopuszczenia się go oraz
+informacji o prawie sprzeciwu I TERMINIE jego wniesienia (7 dni). Pozostałe punkty
+poniżej to dobra praktyka, nie wymóg art. 110:
 
 ```
 □ PODSTAWA PRAWNA — wskazanie konkretnych artykułów KP (art. 108, 110)
@@ -203,9 +217,10 @@ sąd pracy.
 ```
 □ Kara NIE MOŻE być zastosowana po upływie 2 TYGODNI od powzięcia
   wiadomości o naruszeniu ORAZ po upływie 3 MIESIĘCY od dopuszczenia
-  się naruszenia (⚠️ dokładne brzmienie i wzajemna relacja tych dwóch
-  terminów — potwierdź na ISAP przed użyciem, oba terminy muszą być
-  zachowane łącznie)
+  się naruszenia (oba terminy muszą być zachowane łącznie; gdy pracownika
+  nie można wysłuchać z powodu nieobecności, bieg terminu 2 tygodni nie
+  rozpoczyna się, a rozpoczęty zawiesza się do dnia jego stawienia się —
+  art. 109 § 3)
 □ Kara NIE MOŻE być zastosowana bez uprzedniego WYSŁUCHANIA pracownika
   (art. 109 §2) — brak wysłuchania = wada proceduralna
 ```
@@ -216,18 +231,21 @@ sąd pracy.
 □ Pracownik może wnieść SPRZECIW w ciągu 7 DNI od zawiadomienia o karze
 □ Pracodawca ROZPATRUJE sprzeciw po zasięgnięciu opinii reprezentującej
   pracownika organizacji związkowej (jeśli dotyczy)
-□ Nieodrzucenie sprzeciwu w terminie (⚠️ zweryfikuj dokładny termin na
-  ISAP) = UWZGLĘDNIENIE sprzeciwu z mocy prawa
-□ Dalsza droga: pracownik może wystąpić do SĄDU PRACY o uchylenie kary
-□ ZATARCIE: kara porządkowa NIE jest sankcją dożywotnią — po upływie
-  określonego okresu nienagannej pracy uważa się ją za NIEBYŁĄ (⚠️
-  dokładny okres — zweryfikuj na ISAP, wiedza ogólna wskazuje na 1 rok)
+□ Nieodrzucenie sprzeciwu w ciągu 14 DNI od jego wniesienia =
+  UWZGLĘDNIENIE sprzeciwu z mocy prawa
+□ Dalsza droga: pracownik, KTÓRY WNIÓSŁ SPRZECIW, może w ciągu 14 DNI od
+  zawiadomienia o jego odrzuceniu wystąpić do SĄDU PRACY o uchylenie kary
+  (art. 112 § 2) — bez sprzeciwu ta droga jest zamknięta
+□ ZATARCIE: kara porządkowa NIE jest sankcją dożywotnią — po ROKU
+  nienagannej pracy uważa się ją za NIEBYŁĄ (art. 113 § 1); pracodawca
+  może to uczynić wcześniej
 ```
 
 ### 10. Konsekwencje BRAKU wymaganych elementów — checklist dla obrony pracownika
 
 ```
-□ Brak podstawy prawnej we wskazaniu → wada formalna, argument do sprzeciwu
+□ Brak podstawy prawnej we wskazaniu → art. 110 jej NIE wymaga, argument słaby;
+  brak daty naruszenia albo pouczenia o sprzeciwie i jego terminie → wada z art. 110
 □ Brak precyzyjnego wskazania naruszonego obowiązku (ogólnikowość) →
   PODSTAWOWA wada, często decydująca przy uchyleniu kary przez sąd
 □ Brak dowodu wysłuchania pracownika PRZED nałożeniem kary → naruszenie
@@ -237,8 +255,9 @@ sąd pracy.
 □ Dwie kary za to samo zdarzenie → uchylenie jednej/obu z mocy zasady
   ne bis in idem w tym kontekście
 □ Kara pieniężna przekraczająca ustawowe limity (jednodniowe
-  wynagrodzenie za jedno przekroczenie, ⚠️ zweryfikuj łączny limit
-  miesięczny na ISAP) → nadużycie, podstawa uchylenia
+  wynagrodzenie za jedno przekroczenie i za każdy dzień nieusprawiedliwionej
+  nieobecności; łącznie do 1/10 wynagrodzenia przypadającego do wypłaty po
+  potrąceniach z art. 87 § 1 pkt 1–3 — art. 108 § 3) → nadużycie, podstawa uchylenia
 □ Zastosowano sankcję SPOZA zamkniętego katalogu (np. degradację jako
   "karę") → to NIE JEST kara porządkowa w ogóle, tylko bezprawne
   jednostronne działanie — patrz Część C
@@ -270,7 +289,9 @@ w zw. z art. 300 KP — odesłanie do KC w sprawach nieuregulowanych w KP).
 Jeśli pracodawca chce TRWALE zmienić stanowisko/zakres obowiązków/
 wynagrodzenie pracownika (np. w reakcji na słabe wyniki, ale BEZ
 kwalifikowania tego jako "kary porządkowej") — MUSI to zrobić w JEDNYM
-z dwóch legalnych trybów:
+z dwóch legalnych trybów (⚠️ CZASOWO, do 3 miesięcy w roku kalendarzowym, może
+bez wypowiedzenia powierzyć inną pracę, jeśli uzasadniają to potrzeby pracodawcy,
+nie obniża to wynagrodzenia i odpowiada kwalifikacjom — art. 42 § 4 KP):
 
 ```
 TRYB 1 — POROZUMIENIE STRON (aneks do umowy)
@@ -285,6 +306,10 @@ TRYB 2 — WYPOWIEDZENIE ZMIENIAJĄCE (art. 42 KP)
   □ Wskazanie NOWYCH warunków zatrudnienia
   □ Pracownikowi przysługuje PRAWO ODMOWY — konsekwencja: umowa
     ULEGA ROZWIĄZANIU z upływem okresu wypowiedzenia (art. 42 §3)
+    ⚠️ TERMIN: oświadczenie o odmowie przed upływem POŁOWY okresu
+    wypowiedzenia — milczenie = ZGODA na nowe warunki; przy braku
+    pouczenia w piśmie odmówić można do końca okresu wypowiedzenia
+  □ Odwołanie do sądu pracy: 21 dni od doręczenia pisma (art. 264 § 1)
   □ Do wypowiedzenia zmieniającego stosuje się ODPOWIEDNIO przepisy
     o wypowiedzeniu umowy — w tym prawo pracownika do ODSZKODOWANIA
     lub PRZYWRÓCENIA do pracy, jeśli wypowiedzenie było NIEZGODNE
@@ -309,8 +334,9 @@ pracownikowi wybór (przyjąć nowe warunki albo umowa się rozwiąże).
 
 ```
 □ Czy zmiana nastąpiła w formie PISEMNEGO wypowiedzenia zmieniającego
-  LUB porozumienia stron (aneksu)? Jeśli NI E — degradacja jest
-  bezprawna sama w sobie (poza zamkniętym katalogiem kar)
+  LUB porozumienia stron (aneksu), albo czasowego powierzenia innej pracy
+  z art. 42 § 4 (do 3 miesięcy w roku, bez obniżki, zgodnie z kwalifikacjami)?
+  Jeśli NIE — degradacja jest bezprawna sama w sobie
 □ Czy wypowiedzenie zmieniające miało UZASADNIENIE (przy umowie na czas
   określony/nieokreślony)?
 □ Czy pracownikowi dano REALNĄ możliwość ODMOWY nowych warunków?
@@ -381,7 +407,9 @@ skorygowane na istniejące `mod-KP-prawo-pracy.md` oraz
   art. 281 pkt 4 KP (stosowanie kar spoza katalogu) — już opisane tam
   z podwyższonymi stawkami po reformie 2026.
 - **`mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie.md`**
-  — 3-letni termin przedawnienia roszczeń o uchylenie kary/degradację.
+  — 3 lata (art. 291 § 1 KP) dotyczą roszczeń pieniężnych; uchylenie kary: 7 dni na
+  sprzeciw i 14 dni do sądu od jego odrzucenia (art. 112), odwołanie od wypowiedzenia
+  zmieniającego: 21 dni (art. 264 § 1).
 - **`mod-ustawa-sygnalisci.md`** (DR-05/DR-15) — zbieg z odwetem wobec
   sygnalisty, patrz Część D.16.
 - **`mod-KP-mobbing-dyskryminacja.md`** — degradacja jako element

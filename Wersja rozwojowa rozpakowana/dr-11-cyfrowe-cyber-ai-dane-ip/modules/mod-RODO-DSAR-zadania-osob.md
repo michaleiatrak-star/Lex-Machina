@@ -27,9 +27,9 @@ WSPÓLNE ZASADY DLA MODUŁU:
 ## ZASADY ABSOLUTNE
 
 1. Żądanie podmiotu = ZEGAR + ocena prawna. Najpierw data wpływu i deadline, potem merytoryka.
-2. Weryfikacja tożsamości (art. 12 ust. 6) tylko przy UZASADNIONYCH wątpliwościach — zawiesza bieg do potwierdzenia, ale nie służy do obstrukcji.
-3. Co do zasady BEZPŁATNIE (art. 12 ust. 5); opłata/odmowa wyłącznie przy żądaniu ewidentnie bezzasadnym lub nadmiernym — ciężar dowodu po administratorze.
-4. Każda odmowa: uzasadnienie prawne + pouczenie o skardze do UODO i drodze sądowej (art. 12 ust. 4).
+2. Weryfikacja tożsamości (art. 12 ust. 6) tylko przy UZASADNIONYCH wątpliwościach — przepis nie mówi o zawieszeniu biegu terminu, więc licz miesiąc od otrzymania żądania i pytaj o tożsamość niezwłocznie; nie służy do obstrukcji. Nie dotyczy żądań z art. 22 (ust. 6 wymienia art. 15–21).
+3. Co do zasady BEZPŁATNIE (art. 12 ust. 5); opłata/odmowa przy żądaniu ewidentnie bezzasadnym lub nadmiernym, a opłata także za kolejną kopię (art. 15 ust. 3) — ciężar dowodu po administratorze.
+4. Każda odmowa: niezwłocznie, najpóźniej w miesiąc od otrzymania żądania; uzasadnienie prawne + pouczenie o skardze do UODO i drodze sądowej (art. 12 ust. 4).
 5. Odpowiedź językiem prostym i przejrzystym (art. 12 ust. 1).
 
 ## ⏱️ ZEGAR — DETERMINISTYCZNE LICZENIE TERMINU (art. 12 ust. 3)
@@ -45,7 +45,8 @@ deadline_1m  = data_wpływu + 1 miesiąc  (wg reguły wyżej)
    wpływ 15.03 → deadline 15.04
 deadline_3m  = data_wpływu + 3 miesiące (przedłużenie: +2 miesiące, art. 12 ust. 3)
 
-⛔ WARUNEK PRZEDŁUŻENIA: o przedłużeniu i jego PRZYCZYNACH poinformuj osobę
+⛔ WARUNEK PRZEDŁUŻENIA: tylko z uwagi na skomplikowany charakter żądania lub liczbę żądań;
+   o przedłużeniu i jego PRZYCZYNACH poinformuj osobę
    W CIĄGU PIERWSZEGO miesiąca (przed deadline_1m). Po deadline_1m przedłużenie
    nie jest już dostępne.
 
@@ -58,13 +59,13 @@ rozp. 1182/71: upływ następnego dnia roboczego).
 
 | Art. | Prawo | Klucz kontrolny |
 |---|---|---|
-| 15 | Dostęp + kopia | zakres informacji art. 15 ust. 1–2; kopia nie może naruszać praw osób trzecich (ust. 4) |
+| 15 | Dostęp + kopia | zakres informacji art. 15 ust. 1–2; pierwsza kopia bezpłatna, za kolejne rozsądna opłata (ust. 3); kopia nie może naruszać praw osób trzecich (ust. 4) |
 | 16 | Sprostowanie | dane nieprawidłowe / niekompletne |
-| 17 | Usunięcie ("bycie zapomnianym") | przesłanki ust. 1 vs WYJĄTKI ust. 3 (obowiązek prawny, roszczenia, wolność wypowiedzi, archiwum/badania) |
+| 17 | Usunięcie ("bycie zapomnianym") | przesłanki ust. 1 vs WYJĄTKI ust. 3 (obowiązek prawny, zadanie publiczne, zdrowie publiczne, roszczenia, wolność wypowiedzi, archiwum/badania); odbiorców danych powiadom o usunięciu, sprostowaniu i ograniczeniu (art. 19) |
 | 18 | Ograniczenie | "zamrożenie" zamiast usunięcia — sprawdź przesłanki ust. 1 lit. a–d |
-| 20 | Przenoszenie | TYLKO podstawa zgoda/umowa + przetwarzanie zautomatyzowane; format ustrukturyzowany, powszechny, maszynowy |
-| 21 | Sprzeciw | wobec uzasadnionego interesu → test ważnych prawnie uzasadnionych podstaw; wobec MARKETINGU → bezwzględny, bez testu |
-| 22 | Decyzje zautomatyzowane | prawo do interwencji człowieka, wyrażenia stanowiska, zakwestionowania |
+| 20 | Przenoszenie | TYLKO dane dostarczone przez osobę, podstawa zgoda/umowa + przetwarzanie zautomatyzowane; nie przy zadaniu publicznym (ust. 3); format ustrukturyzowany, powszechny, maszynowy |
+| 21 | Sprzeciw | wobec uzasadnionego interesu LUB zadania publicznego (art. 6 ust. 1 lit. e, f) → test ważnych prawnie uzasadnionych podstaw albo podstaw do roszczeń; wobec MARKETINGU → bezwzględny, bez testu |
+| 22 | Decyzje zautomatyzowane | prawo, by nie podlegać takiej decyzji (ust. 1); wyjątki: umowa, przepis prawa, wyraźna zgoda (ust. 2) — przy umowie i zgodzie prawo do interwencji człowieka, wyrażenia stanowiska, zakwestionowania (ust. 3) |
 
 Jedno pismo może zawierać KILKA żądań — klasyfikuj i terminuj każde osobno w rejestrze, odpowiadaj łącznie.
 
@@ -74,7 +75,10 @@ Jedno pismo może zawierać KILKA żądań — klasyfikuj i terminuj każde osob
 □ art. 12 ust. 5 — ewidentnie bezzasadne / nadmierne (zwł. ustawiczny charakter)?
   → opłata rozsądna ALBO odmowa; udokumentuj ocenę (ciężar dowodu!)
 □ wyjątki specyficzne dla prawa (zwł. art. 17 ust. 3, art. 20 ust. 4, art. 15 ust. 4)
-□ ograniczenia krajowe (art. 23 RODO + przepisy sektorowe — weryfikuj ISAP/ELI)
+□ ograniczenia krajowe (art. 23 RODO): UODO art. 2 (prasa, twórczość, wypowiedź akademicka;
+  nie wyłącza art. 17 RODO — odmowa usunięcia tylko z art. 17 ust. 3 lit. a), art. 5
+  (administrator z zadaniem publicznym), art. 5a (dane od podmiotu publicznego, który tego zażądał —
+  odpowiedz tak, by nie ujawnić przetwarzania), art. 6 + przepisy sektorowe — weryfikuj ISAP/ELI
 □ dane osób trzecich w kopii → pseudonimizacja / redakcja przed wydaniem
 ```
 

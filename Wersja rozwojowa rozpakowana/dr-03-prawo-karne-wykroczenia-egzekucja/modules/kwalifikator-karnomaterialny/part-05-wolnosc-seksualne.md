@@ -63,7 +63,7 @@ START: Jaki był charakter działania sprawcy?
 │       Kara: do 3 lat PW
 │       §2 (w celu wymuszenia zwrotu wierzytelności): 3 miesiące – 5 lat PW
 │       Tryb: §1 i 1a na wniosek (§3), §2 z urzędu
-│       ⚠️ WĘZEŁ 191 vs 282: cel — wymuszenie zachowania (191) vs zabranie mienia (282)
+│       ⚠️ WĘZEŁ 191 vs 282: cel — wymuszenie zachowania (191) vs doprowadzenie w celu korzyści majątkowej do rozporządzenia mieniem albo zaprzestania/ograniczenia działalności gospodarczej (282); zabór mienia przemocą to art. 280
 │
 └─ POZBAWIENIE WOLNOŚCI (fizyczne)
     └─ → ART. 189 §1 KK — POZBAWIENIE WOLNOŚCI
@@ -120,7 +120,8 @@ BEZ ważnej zgody osoby pokrzywdzonej?
 │     2025 — wcześniej kwalifikowane łagodniej z art. 198)
 │
 ├─ OGRANICZONA (nie całkowita) zdolność rozpoznania znaczenia czynu z
-│  powodu upośledzenia umysłowego lub choroby psychicznej, LUB bezradność
+│  powodu upośledzenia umysłowego, choroby psychicznej lub innego zakłócenia
+│  czynności psychicznych, LUB bezradność
 │   → ART. 198 KK — seksualne wykorzystanie niepoczytalności/bezradności
 │     (⚠️ rozgraniczenie od 197 §1a: tu zdolność jest OGRANICZONA, nie
 │     całkowicie zniesiona)
@@ -136,7 +137,8 @@ BEZ ważnej zgody osoby pokrzywdzonej?
 └─ MAŁOLETNI PONIŻEJ LAT 15 (niezależnie od zgody/braku przemocy)
     → ART. 200 §1 KK — seksualne wykorzystanie małoletniego — ⛔ zgoda
       małoletniego poniżej 15 lat jest PRAWNIE NIESKUTECZNA — nie wyłącza
-      przestępstwa
+      przestępstwa; kara 2–15 lat PW; przy stosunku zależności (piecza) lub
+      krytycznym położeniu dolna granica zwiększona o połowę (§1, 3 i 4 — art. 200 §6)
     → ART. 200a KK — elektroniczna korupcja seksualna małoletniego
       (nawiązanie kontaktu online w celu seksualnego wykorzystania)
     → ART. 200b KK — propagowanie pedofilii
@@ -188,12 +190,17 @@ INNE PRZESTĘPSTWA W ROZDZIALE XXV:
         odpowiada za JEDNO przestępstwo, nie zbieg kumulatywny
     GRANICA z art. 189a KK (handel ludźmi): jeśli sprawca stosuje
         PRZEMOC, GROŹBĘ, PODSTĘP lub wykorzystuje KRYTYCZNE POŁOŻENIE
-        ofiary przy werbowaniu → wykracza poza art. 204, kwalifikacja
-        jako handel ludźmi (zbrodnia, od 3 lat) — sprawdź ZAWSZE ten
-        próg, to częsty błąd niedoszacowania wagi czynu
-    CECHA CIĄGŁOŚCI: proceder musi mieć charakter POWTARZALNY, nie
-        jednorazowy/incydentalny — jednorazowe podwiezienie kogoś do
-        klienta NIE wypełnia znamion kuplerstwa
+        ofiary i doprowadza ją do prostytucji → art. 203 KK (§1 zależność/
+        krytyczne położenie: 1–10 lat; §2 przemoc/groźba/podstęp: 2–15 lat);
+        handel ludźmi (zbrodnia, od 3 lat) wymaga ponadto werbowania,
+        transportu, przekazywania, przyjmowania itp. w celu wykorzystania
+        (art. 115 §22) — sprawdź ZAWSZE oba progi
+    POWTARZALNOŚĆ nie jest znamieniem §1 — wystarcza jedno ułatwienie
+        lub nakłonienie w celu osiągnięcia korzyści majątkowej; incydentalność
+        ma znaczenie dla oceny społecznej szkodliwości (art. 1 §2 KK)
+        → inaczej §2 (czerpanie korzyści): to „proceder, a nie akt
+        jednorazowy” (SA Wrocław, 14.11.2013, II AKa 346/13); §2 pochłania
+        wcześniejsze ułatwianie lub nakłanianie z §1
     TRYB ŚCIGANIA: Z URZĘDU (§1-3)
     UWAGA: sama PROSTYTUCJA nie jest w Polsce przestępstwem — karalne
         jest WYŁĄCZNIE organizowanie/ułatwianie/czerpanie korzyści
@@ -212,7 +219,10 @@ Opinia biegłych obowiązkowa (art. 22a ustawy o RSPTS — patrz niżej): w
   To samo dotyczy art. 148 KK (zabójstwo) na szkodę małoletniego, jeśli
   w zbiegu z przestępstwem seksualnym na jego szkodę.
 Przesłuchanie małoletniego pokrzywdzonego/świadka: tryb szczególny (nagranie,
-  udział psychologa, jednorazowość przesłuchania) — patrz shared/PRZESLUCHANIE-
+  udział psychologa, jednorazowość przesłuchania) — podstawa karna: art. 185a–185b
+  KPK (przesłuchuje sąd, w 14 dni od wpływu wniosku); art. 185a z mocy prawa do 15 lat,
+  powyżej — przy obawie negatywnego wpływu (§ 4), a pokrzywdzeni z art. 197–199 KK
+  od 15 lat, także dorośli — art. 185c KPK; pomocniczo shared/PRZESLUCHANIE-
   SWIADKOW-KPC.md i moduły dot. ochrony małoletnich w postępowaniu.
 Osoba niepełnosprawna intelektualnie jako ofiara: patrz
   prawo-polskie-v2/krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md — ocena zdolności
@@ -239,7 +249,9 @@ Trzy odrębne bazy: (1) Rejestr z dostępem ograniczonym (organy ścigania,
 
 Obowiązek pracodawców/organizatorów działalności z dziećmi (wychowanie,
   edukacja, wypoczynek, leczenie, poradnictwo, sport) — weryfikacja Rejestru
-  PRZED zatrudnieniem/dopuszczeniem do działalności (art. 21).
+  PRZED zatrudnieniem/dopuszczeniem do działalności (art. 21 ust. 2) ORAZ odebranie
+  od tej osoby informacji z KRK (ust. 3), a przy obcym obywatelstwie lub zamieszkiwaniu
+  za granicą w ostatnich 20 latach — także informacji z rejestrów karnych tych państw (ust. 4–7).
 
 Krajowy Plan Przeciwdziałania Przemocy na Szkodę Małoletnich + Krajowy Plan
   Przeciwdziałania Przestępstwom Przeciwko Wolności Seksualnej i Obyczajności

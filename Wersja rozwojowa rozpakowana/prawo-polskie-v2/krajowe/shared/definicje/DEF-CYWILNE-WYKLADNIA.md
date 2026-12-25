@@ -18,11 +18,17 @@
 #### H.4.1 Rękojmia vs gwarancja — systematyka 2023+
 
 ```
-RĘKOJMIA (art. 556–576 KC — dla B2B + art. 43a–43n u.p.k. — dla B2C od 2023):
+RĘKOJMIA (art. 556–576 KC — B2B, sprzedaż MIĘDZY OSOBAMI PRYWATNYMI i sprzedaż przez konsumenta
+  przedsiębiorcy, a w B2C nieruchomości i inne rzeczy niebędące towarem;
+  art. 43a–43q u.p.k. — towary oraz treści i usługi cyfrowe w B2C od 2023):
   = ustawowa odpowiedzialność SPRZEDAWCY za wady fizyczne i prawne rzeczy
-  → W B2C od 01.01.2023: przepisy przeniesione do ustawy o prawach konsumenta
+  → W B2C od 01.01.2023: przepisy o TOWARACH przeniesione do ustawy o prawach konsumenta
     jako "zgodność towaru z umową" (implementacja dyrektywy 2019/771)
+  → W B2C sprzedaż NIERUCHOMOŚCI: nadal rękojmia KC (wada stwierdzona przed upływem 5 lat od
+    wydania, art. 568 § 1 KC)
   → W B2B: nadal KC art. 556–576 (rękojmia za wady fizyczne i prawne)
+  → Osoba fizyczna z CEIDG przy umowie bez charakteru zawodowego: ochrona jak konsument
+    (art. 7aa u.p.k. — towary; art. 556⁴ KC — rękojmia)
   
   WADA FIZYCZNA (KC art. 556¹): niezgodność z umową, w tym:
   → brak właściwości, które rzecz powinna mieć przy normalnym użytkowaniu

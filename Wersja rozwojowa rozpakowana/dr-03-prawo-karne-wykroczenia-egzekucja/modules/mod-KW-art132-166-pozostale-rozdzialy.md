@@ -33,14 +33,16 @@ Ten moduł obejmuje 5 pozostałych rozdziałów: XV (konsumenci), XVI
       podżeganie/pomocnictwo KARALNE — "touting"/handel biletami)
 134 — kto przy sprzedaży towaru/świadczeniu usług OSZUKUJE nabywcę co do
       ILOŚCI/WAGI/MIARY/GATUNKU/RODZAJU/CENY, jeżeli szkoda ≤100 zł
+      (także oszukanie dostawcy produktów rolnych, § 2; usiłowanie karalne, § 3)
       → areszt, ograniczenie wolności albo grzywna (powyżej progu →
       przestępstwo z KK, patrz BLOK C kwalifikatora — oszustwo)
 135 — ukrywanie towaru lub nieuzasadniona odmowa sprzedaży w detalu/gastronomii → grzywna
 136 — usuwanie oznaczeń towaru (cena, termin przydatności, pochodzenie) → areszt,
       ograniczenie wolności albo grzywna
 137 § 2 — kierownik punktu bez faktur/dowodów dostawy towarów → areszt albo grzywna
-138 — zawodowy usługodawca: zapłata wyższa od obowiązującej albo nieuzasadniona odmowa
-      świadczenia, do którego jest obowiązany → grzywna
+138 — zawodowy usługodawca: zapłata wyższa od obowiązującej → grzywna.
+      ⛔ Część o nieuzasadnionej ODMOWIE świadczenia utraciła moc 4.07.2019
+      (wyrok TK K 16/17, Dz.U. 2019 poz. 1238) — nie stosować
 138a, 138b — UCHYLONE
 138c — kredyt konsumencki: rażące braki informacyjne lub brak dokumentu umowy (§ 1), brak
        oceny zdolności kredytowej (§ 1a), reklama bez RRSO/kosztów (§ 2) → grzywna
@@ -52,8 +54,11 @@ Ten moduł obejmuje 5 pozostałych rozdziałów: XV (konsumenci), XVI
 ```
 
 **Powiązanie:** przy naruszeniach zbiorowych interesów konsumentów
-(nie jednostkowych) sprawdź UOKiK/ustawę o przeciwdziałaniu nieuczciwym
-praktykom rynkowym — odrębny reżim administracyjny, nie wykroczeniowy.
+(nie jednostkowych) sprawdź ustawę o ochronie konkurencji i konsumentów
+(art. 24 — postępowanie przed Prezesem UOKiK, reżim administracyjny).
+Ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym daje roszczenia
+cywilne (art. 12), a agresywna praktyka rynkowa podlega grzywnie w trybie
+KPW (art. 15).
 
 ---
 
@@ -119,7 +124,8 @@ plakaty/graffiti, patrz `mod-KW-art49-64-porzadek-publiczny.md`).
 
 ```
 146 — niedopełnienie W TERMINIE obowiązku zgłoszenia w URZĘDZIE STANU
-      CYWILNEGO faktu URODZENIA lub ZGONU
+      CYWILNEGO faktu URODZENIA lub ZGONU → grzywna do 250 zł albo nagana;
+      bez odpowiedzialności, gdy akt mimo to sporządzono w porę (§ 2)
 147 — UCHYLONY (niedopełnienie obowiązku meldunkowego nie jest wykroczeniem z KW)
 147a — wykonywanie działalności LECZNICZEJ lub prowadzenie zakładu
        leczniczego DLA ZWIERZĄT bez wpisu do rejestru/ewidencji, lub
@@ -189,6 +195,7 @@ obrywa szyszki, zdziera korę, NACINA drzewo lub w inny sposób je
 uszkadza; (2) zbiera MECH lub ŚCIÓŁKĘ; (3) zbiera gałęzie, korę, wióry, trawę,
 wrzos, szyszki, zioła albo zdziera darń; (4) zbiera GRZYBY lub OWOCE LEŚNE w
 miejscach zabronionych albo sposobem niedozwolonym — grzywna do 250 zł albo nagana.
+§2: przy mieniu najbliższego — ściganie na żądanie.
 
 **Art. 154 — szkodnictwo gruntowe i zaśmiecanie (przepis dwuczłonowy):**
 §1: wydobywanie kopalin (piasek, margiel, żwir, glina, torf), niszczenie
@@ -217,7 +224,7 @@ nagana za nieopuszczenie lasu/pola/ogrodu/pastwiska/łąki/grobli wbrew
 **Art. 158 — wyrąb drzewa niezgodny z planem urządzenia lasu (przepis
 CENTRALNY rozdziału, priorytet praktyczny NAJWYŻSZY z całej grupy
 151-166):** §1 WŁAŚCICIEL lub POSIADACZ lasu, który wyrębuje drzewo w
-NALEŻĄCYM do niego lesie NIEZGODNIE z planem urządzenia lasu,
+NALEŻĄCYM do niego lesie albo w inny sposób pozyskuje z niego drewno NIEZGODNIE z planem urządzenia lasu,
 uproszczonym planem lub decyzją określającą zadania gospodarki leśnej,
 albo bez wymaganego pozwolenia — grzywna. §2: **OBLIGATORYJNY przepadek
 pozyskanego drewna** ("orzeka się", nie "można orzec"). ⭐ ODRÓŻNIJ od
@@ -291,8 +298,9 @@ Sprawa dot. zachowania publicznego o charakterze obyczajowym/seksualnym
 Sprawa dot. zniszczenia zieleni miejskiej/zaśmiecenia terenu publicznego/
   kolejowego → Rozdz. XVII
 Sprawa dot. niezgłoszenia urodzenia/zgonu, działalności leczniczej bez wpisu → Rozdz. XVIII
-Sprawa dot. lasu/pola/ogrodu (kradzież drewna/gałęzi, uszkodzenie upraw,
-  kłusownictwo) → Rozdz. XIX — sprawdź NAJPIERW czy nie jest to raczej
+Sprawa dot. lasu/pola/ogrodu (zabór gałęzi, uszkodzenie upraw) → Rozdz. XIX;
+  wyrąb lub kradzież DRZEWA z lasu → art. 120 KW (Rozdz. XIV, do 800 zł; powyżej
+  KK); kłusownictwo → przestępstwo z art. 53 Prawa łowieckiego — sprawdź NAJPIERW czy nie jest to raczej
   Rozdz. XIV (mienie, art. 119-131) jeśli dotyczy zwykłej kradzieży
   RUCHOMOŚCI, nie specyficznie leśno-polno-ogrodowej materii
 ```

@@ -55,8 +55,8 @@ Kluczowe planowane zmiany (jeśli uchwalona):
   → Odpowiedzialność za KAŻDE przestępstwo popełnione na korzyść podmiotu
     (obecnie: zamknięty katalog z art. 16)
   → 10-letni okres przedawnienia
-  → Rozszerzony katalog sankcji: zakaz reklamy, zakaz dotacji/zamówień
-    publicznych, przepadek, rozwiązanie/likwidacja podmiotu
+  → Rozszerzony katalog sankcji, m.in. rozwiązanie/likwidacja podmiotu (zakazy reklamy,
+    dotacji i zamówień publicznych oraz przepadek są już dziś w art. 8–9)
   → Obowiązki compliance dla średnich/dużych przedsiębiorców (system
     informowania o nieprawidłowościach / ochrona sygnalistów)
 
@@ -69,7 +69,9 @@ web_search: "ustawa odpowiedzialność podmiotów zbiorowych nowelizacja uchwalo
 ## Zakres
 Odpowiedzialność karna osób prawnych (spółek, fundacji, stowarzyszeń) za przestępstwa
 popełnione przez: osobę fizyczną działającą w imieniu lub interesie podmiotu, organ,
-prokurenta, pełnomocnika lub pracownika — jeśli podmiot odniósł korzyść.
+prokurenta, pełnomocnika, pracownika lub przedsiębiorcę bezpośrednio współdziałającego z
+podmiotem (art. 3 pkt 3a) — jeśli zachowanie PRZYNIOSŁO LUB MOGŁO PRZYNIEŚĆ podmiotowi
+korzyść, chociażby niemajątkową. Poza ustawą: Skarb Państwa, JST i ich związki (art. 2 ust. 1).
 
 Zasada — prejudykat (art. 4): czyn z art. 16 popełniony przez osobę z art. 3 musi potwierdzać
 prawomocny wyrok skazujący, wyrok warunkowo umarzający, orzeczenie o zezwoleniu na dobrowolne
@@ -105,11 +107,13 @@ Kara pieniężna — art. 7a:    10 000 zł – 5 000 000 zł (przypadek z art. 
 Ponowny czyn w 5 lat:        do górnej granicy zwiększonej o połowę (art. 13)
 
 Przepadek (art. 8):          korzyści, przedmiotów pochodzących z czynu,
-                              lub ich równowartości — obligatoryjny w niektórych
-                              przypadkach (wyjątek: zwrot uprawnionemu podmiotowi)
+                              lub ich równowartości — OBLIGATORYJNY (orzeka się;
+                              jedyny wyjątek w ust. 2: zwrot innemu uprawnionemu podmiotowi)
 
-Zakazy (art. 9):              promocji/reklamy działalności, dostępu do środków
-                              publicznych — dodatkowa dolegliwość
+Zakazy (art. 9):              promocji/reklamy, dotacji i środków publicznych, pomocy
+                              organizacji międzynarodowych, UBIEGANIA SIĘ O ZAMÓWIENIA
+                              PUBLICZNE — fakultatywnie, na 1–5 lat; także podanie
+                              wyroku do publicznej wiadomości
 
 Kara pieniężna — art. 7b:   do 15% całkowitego rocznego obrotu w wąskim
                               przypadku energetycznym opisanym w art. 7b

@@ -7,7 +7,8 @@
 
 > ⛔ HARD GATE — wszystkie przepisy UUDE, KC art. 389–396 weryfikuj w ELI (RZĄD 1).
 > Weryfikacja: isap.sejm.gov.pl → Dz.U. 2026 poz. 880 (UUDE t.j.; poprzedni t.j. 2024 poz. 695 — wygasły, ✅ [VER] RZĄD 1 2026-09-16)
-> Rejestr deweloperów: oficjalny rejestr/wykaz inwestycji deweloperskich prowadzony przez właściwy organ — wyszukaj przez gov.pl; odpis KW: ekw.ms.gov.pl (zweryfikuj aktualny adres rejestru)
+> Publicznego rejestru deweloperów UUDE nie przewiduje: Ewidencja UFG udostępnia dane tylko stronom umów i bankom (art. 53).
+> Sprawdź: KRS, stronę internetową dewelopera (ceny z historią zmian i część ogólna prospektu — art. 19a), KW: ekw.ms.gov.pl
 
 ---
 
@@ -44,8 +45,11 @@ UWAGA PRZEJŚCIOWA: Przedsięwzięcia, w których przed 01.07.2022 rozpoczęto s
 ```
 ELEMENTY OBOWIĄZKOWE UMOWY DEWELOPERSKIEJ (weryfikuj art. 35 UUDE):
 
+□ FORMA: akt notarialny; wynagrodzenie notariusza i koszty wieczystoksięgowe po połowie
+  dla dewelopera i nabywcy (art. 40 UUDE)
 □ Dane stron (pełne — Deweloper: KRS/CEIDG, NIP, adres)
-□ Opis nieruchomości (adres, KW, nr działki, powierzchnia użytkowa ±2%)
+□ Opis nieruchomości (adres, KW, nr działki, powierzchnia użytkowa i wskazany w umowie
+  sposób jej pomiaru — art. 35 ust. 1 pkt 6 i 15; UUDE nie przewiduje tolerancji ±2%)
 □ Numer pozwolenia na budowę + czy ostateczne / zaskarżone?
 □ Termin przeniesienia własności (data konkretna)
 □ Termin rozpoczęcia i zakończenia robót
@@ -69,7 +73,7 @@ ALERT: Brak któregokolwiek z elementów z art. 35 → nabywca może odstąpić 
 ### DW-1 — Brak lub wadliwy Mieszkaniowy Rachunek Powierniczy (CRITICAL)
 
 ```
-PRAWO (art. 7–9 UUDE — weryfikuj: ELI (RZĄD 1) → UUDE):
+PRAWO (art. 6–17 UUDE — weryfikuj: ELI (RZĄD 1) → UUDE):
   OBOWIĄZKOWY MRP dla każdej inwestycji od 01.07.2022
   Rachunki powiernicze:
   □ OTWARTY MRP: Bank wypłaca deweloperowi po zakończeniu etapów budowy
@@ -86,7 +90,8 @@ PUŁAPKA: "Środki wpłacone tytułem zaliczki na rachunek Dewelopera"
 
 SPRAWDŹ:
   □ Numer MRP i nazwa banku podane w umowie?
-  □ Bank posiada upoważnienie do prowadzenia MRP (umowa trójstronna)?
+  □ Deweloper zawarł z bankiem lub kasą umowę MRP dla TEGO przedsięwzięcia/zadania (art. 7 ust. 1–2)?
+    Umowa jest dwustronna; nabywca może żądać od banku informacji o swoich wpłatach i wypłatach (ust. 4)
   □ Typ rachunku: otwarty czy zamknięty?
   □ Harmonogram wypłat powiązany z harmonogramem etapów budowy?
 ```
@@ -192,7 +197,7 @@ PUŁAPKA: "Brak zastrzeżeń w protokole = akceptacja stanu lokalu"
 
 ```
 PRAWO (art. 20–22 UUDE i załącznik — wzór prospektu; weryfikuj w ELI (RZĄD 1)):
-  Deweloper OBOWIĄZKOWO doręcza prospekt informacyjny PRZED zawarciem umowy.
+  Deweloper OBOWIĄZKOWO doręcza prospekt informacyjny PRZED zawarciem umowy, także rezerwacyjnej (art. 21 ust. 1).
   Prospekt zawiera:
   □ Stan prawny nieruchomości (KW, hipoteki, obciążenia)
   □ Informacje o deweloperze (finanse, dotychczasowe inwestycje)
@@ -200,13 +205,14 @@ PRAWO (art. 20–22 UUDE i załącznik — wzór prospektu; weryfikuj w ELI (RZ�
   □ Wzór umowy deweloperskiej
 
 WERYFIKACJA OBOWIĄZKOWA PRZED PODPISANIEM:
-  □ Kto jest właścicielem działki? → odpis z KW (ekw.ms.gov.pl — bezpłatnie)
+  □ Kto jest właścicielem działki? → przeglądanie KW po numerze (ekw.ms.gov.pl — bezpłatnie; odpis wydaje na wniosek Centralna Informacja KW)
   □ Czy działka ma obciążenia (hipoteka banku developera)?
     → TAK: czy jest umowa z bankiem o bezobciążeniowe wyodrębnienie lokalu?
     → BEZ zgody (art. 25 ust. 1 UUDE): nabywca może odstąpić w 60 dni od zawarcia umowy
       (art. 43 ust. 1 pkt 8 i ust. 5); bank zachowuje hipotekę na nieruchomości
   □ Czy pozwolenie na budowę jest ostateczne (nie zaskarżone)?
-  □ Czy inwestycja jest ujęta w oficjalnym rejestrze/wykazie inwestycji deweloperskich (zweryfikuj właściwy rejestr na gov.pl)?
+  □ Czy deweloper prowadzi stronę internetową z częścią ogólną prospektu i aktualnymi cenami wraz z historią zmian
+    (art. 19a ust. 1–2 UUDE)? Porównaj cenę z umowy z ceną ze strony
 
 PUŁAPKA: Rozbieżność prospektu i umowy
   → Nabywca może odstąpić w 30 dni od zawarcia umowy (art. 43 ust. 1 pkt 2 i ust. 2 UUDE)
@@ -219,6 +225,9 @@ PUŁAPKA: Rozbieżność prospektu i umowy
 
 ```
 PRAWO (KC art. 389–390 — weryfikuj w ELI (RZĄD 1)):
+⚠ SPRZEDAWCĄ JEST DEWELOPER, kupującym osoba fizyczna będąca nabywcą w rozumieniu UUDE → stosuje się TAKŻE UUDE
+  (art. 2 ust. 3): prospekt, MRP, akt notarialny, odstąpienie z art. 43; postanowienia mniej korzystne
+  dla nabywcy są nieważne (art. 42). Sam KC wystarcza przy sprzedaży poza UUDE (np. między osobami prywatnymi).
 
 SKUTEK SŁABY (gdy umowa przedwstępna nie spełnia wymogów umowy przyrzeczonej):
   → W razie uchylenia się od zawarcia: tylko odszkodowanie za szkodę poniesioną
@@ -244,7 +253,8 @@ JAK OSIĄGNĄĆ SILNY SKUTEK:
 
 TERMIN DOCHODZENIA (art. 390 §3 KC):
   → Roszczenia z umowy przedwstępnej przedawniają się po 1 roku od dnia,
-    w którym umowa przyrzeczona miała być zawarta
+    w którym umowa przyrzeczona miała być zawarta; jeżeli sąd oddalił żądanie zawarcia umowy
+    przyrzeczonej — po roku od dnia, w którym orzeczenie stało się prawomocne
   → Weryfikuj: ELI (RZĄD 1) → KC → art. 390 §3
 
 ZADATEK vs ZALICZKA (art. 394–396 KC — weryfikuj w ELI (RZĄD 1)):
@@ -257,12 +267,26 @@ ZADATEK vs ZALICZKA (art. 394–396 KC — weryfikuj w ELI (RZĄD 1)):
 
 ---
 
+## J2.4A UMOWA REZERWACYJNA (art. 29–34 UUDE)
+
+```
+□ Forma pisemna pod rygorem nieważności (art. 30 ust. 1); treść minimalna — ust. 2
+□ Czas określony, uwzględniający okres potrzebny na decyzję kredytową (art. 31)
+□ Opłata rezerwacyjna: najwyżej 1% ceny z prospektu (art. 32 ust. 2), zaliczana na cenę (ust. 3),
+  przekazywana na MRP w 7 dni od zawarcia umowy deweloperskiej (ust. 4)
+□ Zwrot opłaty: brak decyzji kredytowej z powodu negatywnej oceny zdolności, zmiana prospektu bez
+  poinformowania (art. 34 ust. 1); w PODWÓJNEJ wysokości, gdy deweloper nie wykonuje umowy (ust. 3)
+PUŁAPKA: "opłata rezerwacyjna bezzwrotna" lub wyższa niż 1% → sprzeczna z art. 32 i 34
+```
+
+---
+
 ## J2.5 REKOMENDACJE DLA NABYWCY (LAIK)
 
 ```
 PRZED PODPISANIEM — checklist nabywcy:
-  □ Zamów odpis z KW przez ekw.ms.gov.pl (bezpłatnie) → sprawdź obciążenia
-  □ Sprawdź status inwestycji w oficjalnym rejestrze/wykazie prowadzonym przez właściwy organ (zweryfikuj adres na gov.pl)
+  □ Przejrzyj KW po numerze na ekw.ms.gov.pl (bezpłatnie; odpis z mocą dokumentu sądowego — na wniosek do Centralnej Informacji KW) → sprawdź obciążenia
+  □ Sprawdź na stronie internetowej dewelopera prospekt i historię cen (art. 19a UUDE)
   □ Sprawdź dewelopera: KRS.gov.pl → finanse, historia
   □ Wyślij projekt umowy do prawnika PRZED podpisaniem
   □ Skonsultuj bank dewelopera → czy MRP otwarty czy zamknięty?
@@ -284,5 +308,5 @@ PO ODBIORZE:
 
 *← Powrót do routingu: `view prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J0-routing.md`*
 *Podstawa prawna: UUDE Dz.U. 2026 poz. 880 t.j. · KC art. 158, 389–396, 556–576*
-*Weryfikacja: ELI (RZĄD 1) · ekw.ms.gov.pl · oficjalny rejestr inwestycji deweloperskich (gov.pl — zweryfikuj adres)*
+*Weryfikacja: ELI (RZĄD 1) · ekw.ms.gov.pl · strona internetowa dewelopera (art. 19a UUDE)*
 *Rejestr decyzji UOKiK ws. deweloperów: uokik.gov.pl/decyzje*

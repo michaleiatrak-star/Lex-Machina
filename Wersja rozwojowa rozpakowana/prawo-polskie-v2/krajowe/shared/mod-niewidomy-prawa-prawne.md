@@ -6,7 +6,7 @@ sądowym (KPK, KPC, Prawo o notariacie), ulgi i świadczenia, interpelacje posel
 
 > ⛔ HARD GATE: świadczenia i kwoty zmieniają się co roku (waloryzacja).
 > Weryfikuj przed powołaniem: web_search "niewidomy [temat] 2026 kwota przepisy"
-> + isap.sejm.gov.pl → ustawa rehabilitacyjna **Dz.U. 2026 poz. 884 t.j.** ✅ [VER] RZĄD 1 2026-09-10l, zero nowelizacji po nim (⛔ poprzedni zapis `2024 poz. 44` — wygaśnięcie aktu)
+> + isap.sejm.gov.pl → ustawa rehabilitacyjna **Dz.U. 2026 poz. 884 t.j.** ✅ [VER] RZĄD 1 2026-09-10l, po t.j.: 2026/1556 od 2026-12-10, 2026/1102 od 2029-01-01 (⛔ poprzedni zapis `2024 poz. 44` — wygaśnięcie aktu)
 
 ---
 
@@ -42,15 +42,17 @@ PRAWO O NOTARIACIE (art. 87 — zob. sekcja 3):
 Symbol orzeczenia: 04-O (choroby narządu wzroku)
 
 STOPIEŃ ZNACZNY (dawna I grupa):
-  → Osoba niezdolna do samodzielnej egzystencji LUB wymagająca stałej opieki
+  → Osoba niezdolna do pracy albo zdolna do niej tylko w warunkach pracy chronionej I wymagająca
+    stałej lub długotrwałej opieki i pomocy z powodu niezdolności do samodzielnej egzystencji
+    (art. 4 ust. 1 ustawy o rehabilitacji — warunki łączne)
   → Typowo: całkowita ślepota lub ostrość wzroku ≤ 0,05 w lepszym oku (z korekcją)
-    lub pole widzenia ≤ 20°
+    lub pole widzenia ≤ 20° [praktyka; progi NIE wynikają z rozp. Dz.U. 2026 poz. 677: § 32 podaje tylko 0,3 i 30°]
   → Pełny katalog uprawnień (karta parkingowa, ulgi, świadczenia)
 
 STOPIEŃ UMIARKOWANY (dawna II grupa):
   → Osoba niezdolna do pracy lub wymagająca warunków pracy chronionej
   → LUB wymagająca czasowej pomocy innych w pełnieniu ról społecznych
-  → Typowo: ostrość wzroku 0,05–0,1 lub ograniczone pole widzenia 20°–30°
+  → Typowo: ostrość wzroku 0,05–0,1 lub ograniczone pole widzenia 20°–30° [praktyka, jw.]
   → Karta parkingowa: TYLKO gdy 04-O + "znacznie ograniczone możliwości samodzielnego poruszania się"
   → Ulga komunikacyjna: 37% na przejazdy PKP/PKS (Dz.U. — weryfikuj aktualne)
 
@@ -80,7 +82,7 @@ PRZEPIS:
 
 CHARAKTER: obligatoryjna — ex lege, bez względu na wolę oskarżonego
   → Niewidomy musi mieć obrońcę NAWET gdy tego nie chce
-  → Sąd wyznacza obrońcę z urzędu jeśli oskarżony nie ustanowił prywatnego
+  → Prezes sądu lub referendarz wyznacza obrońcę z urzędu, jeśli oskarżony nie ma obrońcy z wyboru (art. 81 § 1)
 
 ZAKRES CZASOWY (art. 79 §3):
   Udział obrońcy OBOWIĄZKOWY:
@@ -91,7 +93,8 @@ ZAKRES CZASOWY (art. 79 §3):
 KONSEKWENCJA BRAKU OBROŃCY (art. 439 §1 pkt 10 KPK):
   = bezwzględna przyczyna odwoławcza (uchybienie fundamentalne)
   → Sąd odwoławczy uwzględnia Z URZĘDU niezależnie od granic zaskarżenia
-  → Wyrok może być uchylony z powodu braku obrońcy
+  → Sąd uchyla wyrok z powodu braku obrońcy, bez badania wpływu uchybienia na treść orzeczenia;
+    jedynie z tego powodu — tylko na korzyść oskarżonego (art. 439 § 2)
 
 SPÓR DOKTRYNALNY — zakres "niewidomy":
   → Pogląd 1: nie tylko całkowicie niewidomy, ale każdy kto z powodu dysfunkcji wzroku
@@ -135,12 +138,13 @@ PEŁNOMOCNIK Z URZĘDU DLA POKRZYWDZONEGO NIEWIDOMEGO:
   → Dla POKRZYWDZONEGO niewidomego: brak analogicznego przepisu obligatoryjnego!
   → Pokrzywdzony: może wnioskować o pełnomocnika z urzędu na zasadach ogólnych
     (art. 88 § 1 w zw. z art. 78 KPK — weryfikuj: web_search "pełnomocnik z urzędu pokrzywdzony KPK 2025 2026")
-  → Organizacje społeczne: mogą ubiegać się o udział w postępowaniu karnym gdy
-    zachodzi potrzeba ochrony interesu społecznego lub ważnego interesu indywidualnego
+  → Organizacje społeczne: mogą zgłosić udział w postępowaniu sądowym, gdy zachodzi potrzeba ochrony interesu
+    społecznego lub indywidualnego objętego ich zadaniami statutowymi; sąd dopuszcza je, jeżeli zgodzi się
+    choć jedna strona albo leży to w interesie wymiaru sprawiedliwości (art. 90 KPK)
 
 UPRAWNIENIA PROCESOWE PRZEZ OPIEKUNA:
-  → Gdy niewidomy jest pod czyjąś pieczą: uprawnienia procesowe mogą wykonywać
-    osoby sprawujące pieczę (monitoringobywatelski.firr.org.pl)
+  → Tylko gdy pokrzywdzony jest osobą nieporadną (wiek, stan zdrowia): jego prawa może wykonywać osoba,
+    pod której pieczą pozostaje (art. 51 § 3 KPK); sama utrata wzroku nie wystarcza
 ```
 
 ---
@@ -162,9 +166,13 @@ DORĘCZENIA W POSTĘPOWANIU CYWILNYM:
     niewidomy może udzielić każdej osobie fizycznej pełnomocnictwa do odbioru pism sądowych
 
 DOSTĘPNOŚĆ PISM SĄDOWYCH:
-  → Brak systemowego obowiązku dostarczania pism w formacie brajlowskim lub audio
-  → Praktyka: wniosek do sądu o format dostępny; sądy nie są zobowiązane
-  → Podstawa: art. 13 Konwencji ONZ o prawach osób z niepełnosprawnościami
+  → KPC nie przewiduje pism w brajlu ani audio, ale sąd jest podmiotem publicznym w rozumieniu ustawy
+    z 19.07.2019 r. o zapewnianiu dostępności (Dz.U. 2024 poz. 1411; art. 3 pkt 1 w zw. z art. 9 pkt 1 ufp)
+  → Wniosek o komunikację w formie wskazanej przez niewidomego: art. 6 pkt 3 lit. d i art. 30; realizacja do
+    14 dni (art. 31), w razie niemożności — dostęp alternatywny (art. 7); skarga do Prezesa Zarządu PFRON
+    w 30 dni (art. 32). Moduł: `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-dostepnosc-niepelnosprawni.md`
+  → Nie zmienia to terminów i skutków doręczeń z KPC
+  → Dodatkowa podstawa: art. 13 Konwencji ONZ o prawach osób z niepełnosprawnościami
     (Polska jest stroną od 2012 r.)
   → web_search: "pisma sądowe format brajl niewidomy dostępność KPC 2025 2026"
 
@@ -182,9 +190,9 @@ PRZESŁUCHANIE NIEWIDOMEGO ŚWIADKA (KPC):
 PRAWO O NOTARIACIE art. 87 (weryfikuj aktualny t.j.: ELI (RZĄD 1)):
 
 OSOBA NIEWIDOMA (art. 87 § 1 pkt 3 Prawa o notariacie):
-  "Jeżeli osoba jest niewidoma, głucha, niema lub głuchoniema, notariusz
-  na ŻYCZENIE TAKIEJ OSOBY powinien przywołać do czynności wskazaną przez
-  nią ZAUFANĄ OSOBĘ, o czym notariusz powinien uprzedzić osoby zainteresowane."
+  Jeżeli osoba biorąca udział w czynnościach "jest niewidoma, głucha, niema lub głuchoniema,
+  notariusz na życzenie takiej osoby powinien przywołać do czynności wskazaną przez nią
+  zaufaną osobę; o powyższym notariusz powinien uprzedzić osoby zainteresowane"
   → WAŻNE: na życzenie niewidomego (nie z urzędu obligatoryjnie jak przy głuchym)
   → Zaufana osoba: wskazuje ją sam niewidomy
   → Notariusz uprzedza inne osoby zainteresowane o przywołaniu zaufanej osoby
@@ -221,6 +229,7 @@ ZASIŁEK PIELĘGNACYJNY (Dz.U. ustawa o świadczeniach rodzinnych):
   → 215,84 zł miesięcznie (2026 — weryfikuj!)
   → Warunek dla stopnia umiarkowanego: niepełnosprawność PRZED ukończeniem 21 lat
   → Brak kryterium dochodowego
+  → NIE przysługuje przy prawie do dodatku pielęgnacyjnego (art. 16 ust. 6)
   → Wniosek: MOPS/MOPR lub urząd gminy
 
 RENTA SOCJALNA (ZUS):
@@ -231,7 +240,7 @@ RENTA SOCJALNA (ZUS):
 ŚWIADCZENIE WSPIERAJĄCE (ZUS — nowe od 2024 r.):
   → Wymaga: decyzja WZON, min. 70 punktów w ocenie potrzeby wsparcia
   → Kwota od 1.03.2026: od 792 zł do 4 353 zł (40–220% renty socjalnej, skala punktowa — weryfikuj!)
-  → Stopień znaczny: zazwyczaj ≥ 87 punktów → wyższe świadczenie
+  → Punkty ustala WZON odrębną decyzją; stopień znaczny nie przesądza ich liczby
 
 DOFINANSOWANIE PFRON:
   → Turnusy rehabilitacyjne
@@ -245,9 +254,10 @@ DOFINANSOWANIE PFRON:
 
 ```
 UPRAWNIENI (weryfikuj aktualny stan — ustawa o ruchu drogowym):
-  → Stopień ZNACZNY z 04-O: zazwyczaj tak (znacznie ograniczone poruszanie się)
+  → Stopień ZNACZNY z 04-O: zazwyczaj tak, ale także tu wymagane są znacznie ograniczone możliwości samodzielnego
+    poruszania się (art. 8 ust. 3a pkt 1 PoRD) i wskazanie w orzeczeniu
   → Stopień UMIARKOWANY z 04-O: TYLKO gdy "znacznie ograniczone możliwości samodzielnego poruszania się"
-    + symbol 04-O lub 05-R lub 10-N (lub 07-S — weryfikuj listę)
+    + symbol 04-O, 05-R, 10-N lub 07-S (art. 6b ust. 3 pkt 9 ustawy o rehabilitacji)
   → Wniosek: PZON (Powiatowy Zespół)
   → Wskazanie do karty: pkt 9 orzeczenia o niepełnosprawności
   ⚠️ Niewidomy z umiarkowanym stopniem BEZ wskazania "znacznie ograniczone poruszanie się"
@@ -265,7 +275,10 @@ Symbol 04-O + stopień umiarkowany:
   Dzieci i młodzież z niepełnosprawnością: 78% na dojazdy m.in. do szkoły i szkoły wyższej (art. 2 ust. 5)
   → web_search: "ulga komunikacyjna niewidomy 04-O PKP PKS 2025 2026"
 
-WAŻNE: ulga NIE obejmuje wszystkich pociągów i nie jest automatyczna
+Przewodnik lub opiekun towarzyszący niewidomemu, od 2026-12-10 także asystent osobisty osoby, na rzecz której świadczy
+asystencję: 95% ulgi, bilety jednorazowe, kolej i autobus (art. 2 ust. 3 w brzmieniu Dz.U. 2026 poz. 1556)
+
+WAŻNE: ulga 37% z art. 4 ust. 3 obejmuje wszystkie kategorie pociągów, ale nie jest automatyczna
   → Wymagany dokument ulgi + legitymacja osoby niepełnosprawnej
 ```
 
@@ -273,8 +286,11 @@ WAŻNE: ulga NIE obejmuje wszystkich pociągów i nie jest automatyczna
 
 ```
 PRZY STOPNIU UMIARKOWANYM (art. 15, 17, 19 i 20 ustawy rehabilitacyjnej):
-  → Czas pracy: max 7 godz./dobę i 35 godz./tydz. (przy pełnym wynagrodzeniu)
-  → Dodatkowy urlop: 10 dni roboczych rocznie (po roku od dnia uzyskania stopnia)
+  → Czas pracy: max 7 godz./dobę i 35 godz./tydz. (przy pełnym wynagrodzeniu); zakaz pracy w nocy i nadgodzin
+    ⚠️ WYJĄTEK (art. 16; także przy stopniu znacznym): norm i zakazów nie stosuje się przy pilnowaniu oraz gdy
+    na wniosek pracownika zgodzi się lekarz przeprowadzający badania profilaktyczne lub sprawujący opiekę
+  → Dodatkowy urlop: 10 dni roboczych rocznie (po roku od dnia uzyskania stopnia); nie przysługuje przy urlopie
+    wypoczynkowym ponad 26 dni ani przy urlopie dodatkowym z odrębnych przepisów (art. 19 ust. 2)
   → Przerwa: 15 min. na gimnastykę/wypoczynek — wlicza się do czasu pracy
   → Zwolnienie celowe: do 21 dni roboczych na turnus (raz w roku; łącznie z urlopem dodatkowym max 21 dni);
     badania i zabiegi — bez limitu dni, gdy nie można ich wykonać poza godzinami pracy
@@ -287,7 +303,8 @@ PRZY STOPNIU ZNACZNYM:
 
 DOFINANSOWANIE DO WYNAGRODZENIA (art. 26a ustawy rehabilitacyjnej):
   Pracodawca może otrzymać z PFRON (2026 — weryfikuj kwoty!):
-  → Stopień znaczny + 04-O (niewidomy): podwyższone dofinansowanie
+  → Niewidomy przy każdym stopniu niepełnosprawności: podwyższone dofinansowanie
+    Nie przysługuje pracodawcy zatrudniającemu co najmniej 25 pracowników (etaty), który nie osiąga wskaźnika 6% (ust. 1a)
     (ustawa przewiduje wzrost kwoty dla niewidomych — art. 26a ust. 1b)
   → web_search: "PFRON dofinansowanie wynagrodzenie niewidomy 04-O kwota 2026"
 ```
@@ -297,7 +314,8 @@ DOFINANSOWANIE DO WYNAGRODZENIA (art. 26a ustawy rehabilitacyjnej):
 ```
 Art. 26 ust. 1 pkt 6 i ust. 7a ustawy PIT (Dz.U. 2026 poz. 592 t.j. — ⚠️ POPRAWIONE 2026-08-08, było przestarzałe "2024 poz. 226" — weryfikuj):
   Odliczenie od dochodu wydatków na:
-  → Zakup i naprawę sprzętu rehabilitacyjnego i środków pomocniczych (laski, psy przewodnicy)
+  → Zakup i naprawę sprzętu rehabilitacyjnego i środków pomocniczych (m.in. laski)
+  → Utrzymanie psa asystującego: do 2 280 zł/rok (art. 26 ust. 7a pkt 8; certyfikat psa — ust. 7c pkt 2)
   → Adaptację i wyposażenie mieszkania
   → Przewodnik dla niewidomych z I lub II grupą inwalidztwa: do 2 280 zł/rok — ✅ POTWIERDZONE
     2026-07-27, niezmienione od kilku lat (8+ źródeł 2026 r.: pit.pl,
@@ -324,12 +342,14 @@ Art. 26 ust. 1 pkt 6 i ust. 7a ustawy PIT (Dz.U. 2026 poz. 592 t.j. — ⚠️ P
 ## 6. PRAWO DO PSA PRZEWODNIKA
 
 ```
-Ustawa z 27.07.2005 r. o zmianie ustawy o rehabilitacji (Dz.U. — weryfikuj):
-  → Niewidomy z orzeczeniem znacznym lub umiarkowanym 04-O + uprawniony do zasiłku
-    pielęgnacyjnego LUB renty socjalnej: prawo do dofinansowania psa przewodnika z PFRON
-  → Pies przewodnik = środek pomocniczy (dofinansowanie PFRON)
+Podstawa: ustawa o rehabilitacji, art. 20a (t.j. Dz.U. 2026 poz. 884) — pies asystujący:
+  → WARUNKI wstępu (ust. 4): uprząż na psie + certyfikat statusu psa asystującego + zaświadczenie
+    o szczepieniach; kaganiec i smycz nie są wymagane (ust. 6)
+  → Dofinansowanie z PFRON: ustawa nie uzależnia go od zasiłku pielęgnacyjnego ani renty socjalnej; powiat dofinansowuje
+    środki pomocnicze przyznawane na podstawie odrębnych przepisów (art. 35a ust. 1 pkt 7 lit. c), a Fundusz pokrywa koszt
+    wydania certyfikatu psa (art. 20b ust. 3) — warunki zakupu lub szkolenia psa sprawdź w aktualnym programie PFRON
   → Wstęp z psem przewodnikiem: do urzędów, sądów, sklepów, środków transportu publicznego
-    (ustawa o rehabilitacji art. 20a — weryfikuj aktualne brzmienie)
+    (art. 20a ust. 1 i 2)
   → web_search: "pies przewodnik niewidomy uprawnienia wejście 2025 2026 ustawa"
 ```
 
@@ -343,10 +363,10 @@ Organ: RPO jako niezależny organ monitorujący
 
 Kluczowe artykuły dla niewidomych w sądzie:
   Art. 13 — Dostęp do wymiaru sprawiedliwości:
-    "Zapewnią osobom z niepełnosprawnościami, na równi z innymi, skuteczny dostęp
-    do wymiaru sprawiedliwości, w tym przez zapewnienie rozsądnych usprawnień
-    proceduralnych, dostosowanych do ich wieku, w celu ułatwienia im pełnienia
-    efektywnej roli bezpośrednich i pośrednich uczestników [...]"
+    "Państwa Strony zapewnią osobom niepełnosprawnym, na zasadzie równości z innymi osobami,
+    skuteczny dostęp do wymiaru sprawiedliwości, w tym poprzez wprowadzenie dostosowań
+    proceduralnych i dostosowań odpowiednich do ich wieku, w celu ułatwienia skutecznego
+    udziału [...]"
   Art. 21 — Wolność wypowiadania się i wyrażania opinii:
     → Prawo do informacji w dostępnych formatach (brajl, audio, duże litery)
   Art. 9 — Dostępność:
@@ -356,7 +376,8 @@ LUKI WDROŻENIOWE W POLSCE (raport RPO — brpo.gov.pl):
   → Brak systemowego zapewnienia komunikacji sądów z niewidomymi stronami
   → Brak obowiązkowego szkolenia funkcjonariuszy wymiaru sprawiedliwości
   → Pisma sądowe rzadko dostępne w brajlu lub formacie audio
-  → Sądy nie podlegają ustawie o języku migowym i innych środkach komunikowania się
+  → Sądy nie są wymienione w ustawie o języku migowym (art. 6), ale podlegają ustawie
+    o zapewnianiu dostępności (Dz.U. 2024 poz. 1411) — zob. sekcja 3
   → web_search: "RPO dostęp wymiaru sprawiedliwości niewidomy Polska raport 2024 2025"
 ```
 
@@ -385,11 +406,13 @@ LUKI WDROŻENIOWE W POLSCE (raport RPO — brpo.gov.pl):
 |---|---|
 | Obrona obowiązkowa KPK | `dr-03/mod-KK-KPK-framework-karne` |
 | Pełnomocnik z urzędu KPC | `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-current-state-COV.md` |
-| Orzeczenie niepełnosprawności odwołanie | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` |
+| Orzeczenie niepełnosprawności odwołanie | `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-rehabilitacja-PFRON.md` |
+| Dostępność sądu i urzędu, format pism | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-dostepnosc-niepelnosprawni.md` |
 | Ulga rehabilitacyjna PIT | `dr-06/mod-PIT-podatek-dochodowy-fizyczne` |
 | Uprawnienia pracownicze | `dr-04/mod-KP-prawo-pracy` + `mod-SUS-ZUS-ubezpieczenia-spoleczne` |
-| Dostęp do wymiaru sprawiedliwości | `dr-14/mod-TFUE-TUE-prawo-pierwotne-UE` (Konwencja ONZ) |
-| Dofinansowanie PFRON, ZUS renta | `dr-04/mod-SUS-ZUS-ubezpieczenia-spoleczne` |
+| Dostęp do wymiaru sprawiedliwości | `dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-ONZ-pakty-prawa-czlowieka.md` (Konwencja ONZ) |
+| Dofinansowanie PFRON | `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-rehabilitacja-PFRON.md` |
+| Renta (ZUS) | `dr-04/mod-SUS-ZUS-ubezpieczenia-spoleczne` |
 
 ---
 

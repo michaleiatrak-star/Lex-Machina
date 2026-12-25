@@ -21,7 +21,7 @@
 Statuty JST (obligatoryjne akty prawa miejscowego określające organizację i tryb pracy organów), regulaminy wewnętrzne rady i zarządu, procedury uchwalania aktów, inicjatywa uchwałodawcza, komisje rady, interpelacje i zapytania radnych, transmisje i protokoły sesji, dostęp do akt i dokumentów JST.
 
 ### Akty
-USG art. 3 ust. 1 i art. 22–23 (statut gminy), USP art. 2 ust. 2 i art. 13 (statut powiatu), USW art. 7 ust. 3 (statut województwa) — weryfikuj aktualne w ELI (RZĄD 1).
+USG art. 3 ust. 1 i art. 22–23 (statut gminy), USP art. 2 ust. 4 i art. 19 (statut powiatu), USW art. 7 (statut województwa — po uzgodnieniu z Prezesem RM; tak samo gmina powyżej 300 000 mieszk., art. 3 ust. 2 USG) — weryfikuj aktualne w ELI (RZĄD 1).
 
 ---
 
@@ -72,7 +72,7 @@ Obywatelska inicjatywa uchwałodawcza (art. 41a USG — weryfikuj w ELI (RZĄD 1
 ### Sesje i transparentność
 
 ```
-Obowiązek transmisji i udostępniania nagrań z sesji rady (art. 20 ust. 1b USG;
+Obowiązek transmisji i udostępniania nagrań z sesji rady (art. 20 ust. 1b USG; art. 15 ust. 1a USP; art. 21 ust. 1a USW;
 KOREKTA 2026-12-16: było „art. 18b USG” — art. 18b to skargi/wnioski/petycje; t.j. 2026/662):
   → Transmisja on-line sesji rady gminy
   → Udostępnienie nagrań w BIP i na stronie internetowej gminy
@@ -86,10 +86,10 @@ Protokoły sesji:
 
 ## 4. QUALITY GATE / OUTPUT
 
-**Quality gate:** Statut uchwalony i opublikowany? Quorum zachowane? Inicjatywa uchwałodawcza — próg podpisów z aktualnego statutu?
+**Quality gate:** Statut uchwalony i opublikowany? Quorum zachowane? Inicjatywa uchwałodawcza — próg z ustawy (gmina: art. 41a ust. 2 USG; powiat: 300 osób do 100 000 mieszkańców, 500 powyżej, art. 42a ust. 2 USP; województwo: 1000 osób, art. 89a ust. 2 USW)?
 
 **Output:** Kwalifikacja procedury → podstawa prawna → naruszenie → środek → rekomendacja.
 
 **Powiązania:** `mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa` | `mod-dzienniki-urzedowe-BIP-publikacja` | `dr-05` → `mod-UDIP-dostep-informacji-publicznej` | `pisma-procesowe-v3`
 
-**Źródła:** USG: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001153 | https://dziennikiurzedowe.gov.pl
+**Źródła:** USG: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000662 | https://dziennikiurzedowe.gov.pl

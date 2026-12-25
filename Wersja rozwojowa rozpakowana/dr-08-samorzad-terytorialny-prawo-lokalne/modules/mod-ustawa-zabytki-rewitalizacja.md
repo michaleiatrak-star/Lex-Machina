@@ -29,8 +29,8 @@ Ochrona zabytków (formy ochrony, rejestr zabytków WUOZ, obowiązki właścicie
 ### Formy ochrony (art. 7 ustawy)
 
 ```
-1. Wpis do rejestru zabytków (WUOZ — Wojewódzki Urząd Ochrony Zabytków)
-2. Wpis na **Listę Skarbów Dziedzictwa** (art. 7 pkt 1a)
+1. Wpis do rejestru zabytków (decyzja wojewódzkiego konserwatora zabytków — WKZ; WUOZ to jego urząd)
+2. Wpis na **Listę Skarbów Dziedzictwa** (art. 7 pkt 1a) — tylko zabytki ruchome, decyzja ministra (art. 14a)
 3. Uznanie za pomnik historii (Prezydent RP)
 4. Utworzenie parku kulturowego (uchwała rady gminy)
 5. Ustalenia w MPZP albo w decyzji: lokalizacyjnej celu publicznego, WZ, ZRID, o linii kolejowej
@@ -42,19 +42,36 @@ Ochrona zabytków (formy ochrony, rejestr zabytków WUOZ, obowiązki właścicie
 ```
 □ Zabezpieczenie przed zniszczeniem, uszkodzeniem, kradzieżą
 □ Utrzymanie w należytym stanie (prace konserwatorskie)
-□ Informowanie WUOZ o zmianach własności, zagrożeniach
-□ POZWOLENIE WUOZ: wymagane dla robót budowlanych przy zabytku
-  (nie tylko PINB — obydwa organy, ale WUOZ wydaje pozwolenie pierwsze!)
-□ Badania archeologiczne: wstrzymanie prac gdy odkrycie — zawiadom WUOZ
+□ Zawiadomienie WKZ (rejestr i wojewódzka ewidencja): uszkodzenie, zniszczenie, kradzież, zagrożenie — 14 dni;
+  zmiana stanu prawnego, zmiana miejsca przechowania zabytku ruchomego — miesiąc (art. 28)
+□ POZWOLENIE WKZ: roboty budowlane, prace konserwatorskie i restauratorskie przy zabytku WPISANYM DO REJESTRU,
+  badania, przemieszczenie, podział (art. 36 ust. 1); przy zabytku z Listy Skarbów Dziedzictwa pozwolenie na prace
+  i badania konserwatorskie wydaje minister właściwy do spraw kultury (art. 36 ust. 1a)
+□ Od 3.06.2026 ZGŁOSZENIE WKZ zamiast pozwolenia (art. 36aa, dodany Dz.U. 2025 poz. 1673): roboty budowlane
+  w otoczeniu zabytku, zmiana przeznaczenia lub sposobu korzystania, urządzenia techniczne, reklamy i napisy
+  na zabytku, inne działania mogące naruszyć substancję lub wygląd; sprzeciw WKZ w 60 dni od doręczenia, przed
+  upływem terminu nie wolno zaczynać (chyba że WKZ wyda zaświadczenie o braku podstaw do sprzeciwu)
+□ Niezależnie: pozwolenie na budowę albo zgłoszenie do organu administracji architektoniczno-budowlanej
+  (nie PINB) — dopiero po pozwoleniu WKZ albo zgłoszeniu bez sprzeciwu (art. 36 ust. 8, art. 36aa ust. 15,
+  art. 39 ust. 1 Prawa budowlanego)
+□ Obiekt tylko w gminnej ewidencji zabytków (poza rejestrem): pozwolenie na budowę lub rozbiórkę wydaje organ
+  architektoniczno-budowlany w uzgodnieniu z WKZ; brak stanowiska w 30 dni = brak zastrzeżeń
+  (art. 39 ust. 3–4 Prawa budowlanego)
+□ Odkrycie przy robotach: wstrzymaj roboty, zabezpiecz, zawiadom WKZ (gdy niemożliwe — wójta); oględziny w 5 dni
+  od przyjęcia zawiadomienia, a gdy WKZ ich nie dokona, roboty wolno kontynuować (art. 32)
 ```
 
 ### Sankcje i dofinansowanie
 
 ```
-Sankcje: działania bez pozwolenia WKZ lub niezgodnie z nim — kara pieniężna 500–500 000 zł
-  (art. 107d); niepowiadomienie organu — art. 107a; odpowiedzialność karna i nakazy WKZ odrębnie
-Dofinansowanie: dotacja ministra + WUOZ + JST do 50% nakładów (lub 100% przy zagrożeniu)
-Warunek: wpis do rejestru zabytków
+Sankcje: działania z art. 36 ust. 1 pkt 1–1b i 3–5 bez pozwolenia WKZ lub niezgodnie z nim — kara pieniężna
+  500–500 000 zł (art. 107d); roboty budowlane w otoczeniu zabytku bez zgłoszenia, mimo sprzeciwu lub niezgodnie
+  ze zgłoszeniem — 500–50 000 zł (art. 107da); niepowiadomienie organu — 500–2000 zł (art. 107a);
+  odpowiedzialność karna i nakazy WKZ odrębnie
+Dotacja ministra i WKZ: do 50% nakładów koniecznych, do 100% przy wyjątkowej wartości zabytku, złożonych
+  technologicznie pracach albo potrzebie niezwłocznych prac (art. 78); warunek: wpis do rejestru
+Dotacja gminy, powiatu, województwa: do 100% nakładów, także dla zabytku tylko z gminnej ewidencji zabytków,
+  na zasadach z uchwały (art. 81); łącznie dotacje nie więcej niż 100% nakładów (art. 82)
 ```
 
 ---
@@ -63,19 +80,24 @@ Warunek: wpis do rejestru zabytków
 
 ```
 Inicjuje: gmina (rada gminy)
-Obszar zdegradowany: wyznaczony uchwałą rady (art. 11)
+Obszar zdegradowany i obszar rewitalizacji: wyznaczone uchwałą rady — aktem prawa miejscowego (art. 8, 13);
+obszar rewitalizacji najwyżej 20% powierzchni gminy i 30% jej mieszkańców (art. 10 ust. 2)
   → Warunek: koncentracja negatywnych zjawisk społecznych + co najmniej jedno
     z: gospodarcze / środowiskowe / przestrzenno-funkcjonalne / techniczne
 
 GPR (Gminny Program Rewitalizacji):
-  → Dokument strategiczny z konsultacjami społecznymi (7 kroków procedury)
+  → Dokument strategiczny z konsultacjami społecznymi i opiniami (tryb: art. 17–18)
   → Komitet Rewitalizacji (organ doradczy) — obowiązkowy
 
 Specjalna Strefa Rewitalizacji (SSR):
   → Ustanowienie: uchwała rady gminy na wniosek wójta (max 10 lat, bez przedłużenia — art. 25)
-  → Prawo pierwokupu gminy do nieruchomości w SSR
-  → Wywłaszczenie: dopuszczalne w SSR dla realizacji GPR
-  → Uproszczona procedura zmiany MPZP w SSR
+  → Prawo pierwokupu gminy do nieruchomości w SSR; pierwokup i zakaz WZ rada może ustanowić już w uchwale
+    o obszarze rewitalizacji (art. 11 ust. 5) — tracą moc, gdy uchwała o SSR nie wejdzie w życie w 2 lata (ust. 6)
+  → Wywłaszczenie: tylko na cel publiczny; w SSR jest nim także społeczne budownictwo czynszowe przewidziane w GPR
+    jako przedsięwzięcie podstawowe (art. 27 ust. 1), nie każde przedsięwzięcie GPR
+  → W uchwale o SSR można zakazać wydawania WZ (art. 30)
+  → Miejscowy plan rewitalizacji (art. 37f–37l UPZP): dla obszaru rewitalizacji z uchwalonym GPR, niezależnie od SSR;
+    to szczególna forma planu miejscowego, a nie tryb uproszczony
 ```
 
 ---
@@ -84,10 +106,12 @@ Specjalna Strefa Rewitalizacji (SSR):
 
 ```
 Gmina: obowiązek zapewnienia cmentarza komunalnego
-Lokalizacja cmentarza: art. 5 ustawy odsyła do wymagań sanitarnych; obowiązujące
+Lokalizacja cmentarza: tylko na nieruchomości z przeznaczeniem „teren cmentarza” w planie miejscowym (art. 3),
+także przy rozszerzeniu; art. 5 ustawy odsyła do wymagań sanitarnych; obowiązujące
 rozporządzenie z 25.08.1959 r. (Dz.U. nr 52 poz. 315) przewiduje co do zasady
 **150 m** od zabudowań mieszkalnych, zakładów żywnościowych i ujęć wody,
-z możliwością zmniejszenia do **50 m** przy spełnieniu warunku sieci wodociągowej
+z możliwością zmniejszenia do **50 m** przy spełnieniu warunku sieci wodociągowej (§ 3 ust. 1);
+**500 m** od zbiorników wodnych będących źródłem zaopatrzenia sieci wodociągowej (§ 3 ust. 2)
 
 Prawa do grobu: prawo podmiotowe sui generis (nie własność!):
   → SN: chronione jako dobro osobiste
@@ -97,7 +121,8 @@ Prawa do grobu: prawo podmiotowe sui generis (nie własność!):
 
 Ekshumacja — art. 15 ust. 1:
   → na umotywowaną prośbę osób uprawnionych do pochowania, za zezwoleniem
-    właściwego państwowego inspektora sanitarnego; ALBO
+    właściwego państwowego inspektora sanitarnego (przy zgonie na chorobę zakaźną z wykazu
+    nie wcześniej niż 2 lata od zgonu, art. 15 ust. 3); ALBO
   → na zarządzenie prokuratora lub sądu; ALBO
   → na podstawie decyzji inspektora sanitarnego przy przeznaczeniu terenu
     cmentarza na inny cel. Nie kumuluj tych podstaw jako jednego wymogu.

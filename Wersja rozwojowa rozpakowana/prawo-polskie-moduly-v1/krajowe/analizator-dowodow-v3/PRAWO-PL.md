@@ -57,7 +57,7 @@ art. 129, 205¹², 227, 235¹, 235², 278, 458⁵); KPK t.j. Dz.U. 2026 poz. 490
 | AD-3 relewantność | art. 227 KPC — przedmiotem dowodu są fakty mające dla rozstrzygnięcia sprawy istotne znaczenie; pominięcie dowodu na fakt nieistotny, bezsporny lub udowodniony zgodnie z twierdzeniem wnioskodawcy — art. 235² § 1 pkt 2 KPC | art. 170 § 1 pkt 2 KPK — oddala się wniosek, gdy okoliczność nie ma znaczenia dla rozstrzygnięcia albo jest już udowodniona zgodnie z twierdzeniem wnioskodawcy |
 | AD-4 forma | art. 129 § 1 i § 4 KPC — żądanie złożenia oryginału | — |
 | AD-7 zakres wniosku | art. 235¹ KPC — wniosek musi oznaczać dowód w sposób umożliwiający jego przeprowadzenie i wyszczególniać fakty, które mają być nim wykazane; pominięcie: dowód nieprzydatny — art. 235² § 1 pkt 3 KPC; wniosek niespełniający art. 235¹ mimo wezwania — art. 235² § 1 pkt 6 KPC | art. 170 § 1 pkt 3 KPK — dowód nieprzydatny do stwierdzenia danej okoliczności |
-| AD-8 prekluzja / zwłoka | prekluzja: art. 205¹² § 1–2 KPC (twierdzenia i dowody zgłoszone po zatwierdzeniu planu rozprawy, a bez posiedzenia przygotowawczego — po terminie zakreślonym przez sąd, podlegają pominięciu, chyba że strona uprawdopodobni, że ich powołanie nie było możliwe albo potrzeba wynikła później); w sprawach gospodarczych art. 458⁵ § 1–4 KPC (dalsze twierdzenia i dowody w terminie dwóch tygodni od dnia, w którym ich powołanie stało się możliwe albo wynikła potrzeba); zwłoka: art. 235² § 1 pkt 5 KPC — dowód zmierzający jedynie do przedłużenia postępowania | art. 170 § 1 pkt 6 KPK — wniosek złożony po zakreślonym przez organ terminie, o którym strona została zawiadomiona; art. 170 § 1 pkt 5 KPK — wniosek w sposób oczywisty zmierza do przedłużenia postępowania; ograniczenie: art. 170 § 1a KPK (nie oddala się na podstawie pkt 5 lub 6, gdy okoliczność ma istotne znaczenie dla ustalenia czynu, jego kwalifikacji, warunków art. 64/65 KK lub art. 93g KK) |
+| AD-8 prekluzja / zwłoka | prekluzja: art. 205¹² § 1–2 KPC (twierdzenia i dowody zgłoszone po zatwierdzeniu planu rozprawy, bez posiedzenia przygotowawczego — można je przytaczać aż do zamknięcia rozprawy, § 2, chyba że przewodniczący zobowiązał do podania ich w piśmie przygotowawczym, art. 205³ § 2 KPC; spóźnione podlegają pominięciu, chyba że strona uprawdopodobni, że ich powołanie nie było możliwe albo potrzeba wynikła później); w sprawach gospodarczych art. 458⁵ § 1–4 KPC (dalsze twierdzenia i dowody w terminie dwóch tygodni od dnia, w którym ich powołanie stało się możliwe albo wynikła potrzeba); zwłoka: art. 235² § 1 pkt 5 KPC — dowód zmierzający jedynie do przedłużenia postępowania | art. 170 § 1 pkt 6 KPK — wniosek złożony po zakreślonym przez organ terminie, o którym strona została zawiadomiona; art. 170 § 1 pkt 5 KPK — wniosek w sposób oczywisty zmierza do przedłużenia postępowania; ograniczenie: art. 170 § 1a KPK (nie oddala się na podstawie pkt 5 lub 6, gdy okoliczność ma istotne znaczenie dla ustalenia czynu, jego kwalifikacji, warunków art. 64/65 KK lub art. 93g KK) |
 
 ### Instrumenty procesowe (karta uderzenia)
 
@@ -78,7 +78,7 @@ Prawo wekslowe t.j. Dz.U. 2022 poz. 282 (brak zmian po t.j.).*
 ### LA-KWALIF — „zaliczka” a „nienależnie pobrane”
 
 - art. 87 § 1 pkt 3 KP — z wynagrodzenia podlegają potrąceniu (bez zgody pracownika) zaliczki pieniężne udzielone pracownikowi;
-  granica: art. 87 § 3 pkt 2 KP — do wysokości połowy wynagrodzenia.
+  granica: art. 87 § 3 pkt 2 KP — do wysokości połowy wynagrodzenia; wolne od potrącenia pozostaje 75 % kwoty z art. 87¹ § 1 pkt 1 KP (minimalne wynagrodzenie po odliczeniach; art. 87¹ § 1 pkt 2 KP).
 - art. 91 § 1 KP — należności inne niż wymienione w art. 87 § 1 i 7 mogą być potrącane tylko za zgodą pracownika wyrażoną na piśmie.
 - art. 405 KC — bezpodstawne wzbogacenie: kto bez podstawy prawnej uzyskał korzyść majątkową kosztem innej osoby, obowiązany jest
   do jej wydania, a gdyby to nie było możliwe — do zwrotu wartości (nienależne świadczenie — art. 410 KC).
@@ -97,6 +97,8 @@ Prawo wekslowe t.j. Dz.U. 2022 poz. 282 (brak zmian po t.j.).*
   lub prowadząc sprawę.
 - art. 261 § 2 KPC — świadek może odmówić odpowiedzi na zadane pytanie, jeżeli zeznanie miałoby być połączone z pogwałceniem
   istotnej tajemnicy zawodowej — prawo odmowy dotyczy pytań objętych tajemnicą, a nie przesłuchania w całości.
+- W sprawie karnej: art. 180 § 2 KPK — przesłuchanie co do faktów objętych tajemnicą radcy prawnego tylko, gdy jest niezbędne
+  dla dobra wymiaru sprawiedliwości, a okoliczności nie można ustalić innym dowodem (obrońca — zakaz bezwzględny, art. 178 pkt 1 KPK).
 
 ### LA-KWOTA-SLOWNIE-CYFRAMI — która kwota decyduje
 

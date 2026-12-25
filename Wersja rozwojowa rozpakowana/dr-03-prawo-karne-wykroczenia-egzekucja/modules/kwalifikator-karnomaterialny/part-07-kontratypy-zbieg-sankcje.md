@@ -30,8 +30,9 @@ START: Czy działanie sprawcy było odpowiedzią na BEZPOŚREDNI, BEZPRAWNY
 ZAMACH na jakiekolwiek dobro chronione prawem (własne lub cudze)?
 │
 ├─ NIE — zamach już się zakończył (napastnik uciekał) LUB jeszcze się nie
-│  rozpoczął (uderzenie "na wszelki wypadek") → obrona konieczna NIE
-│  przysługuje w ogóle — to zwykłe przestępstwo (naruszenie nietykalności/
+│  rozpoczął (uderzenie "na wszelki wypadek") → brak PEŁNEGO kontratypu
+│  z §1; sprawdź najpierw eksces ekstensywny (niżej, §2–§3), a gdy nie
+│  zachodzi (odwet, brak związku z zamachem) — to zwykłe przestępstwo (naruszenie nietykalności/
 │  uszkodzenie ciała/zabójstwo, wg skutku)
 │  ⚠️ Częsty błąd: "obrona" po ustaniu zamachu (odwet) ≠ obrona konieczna
 │
@@ -160,6 +161,10 @@ BEZ faktycznego, bezpośredniego zagrożenia NIE WYSTARCZA:
 > wobec tego samego sprawcy). Zweryfikowano online 2026-07-17: OpenLEX/
 > ISAP, wersja przepisów od 29.01.2026 r.
 
+⚠️ Przepis przejściowy (art. 81 ust. 1–2 ustawy Dz.U. 2020 poz. 1086): do kar prawomocnie
+orzeczonych przed 24.06.2020 stosuje się rozdział IX KK w brzmieniu DOTYCHCZASOWYM;
+poniższe zasady dotyczą kar prawomocnie orzeczonych po tym dniu.
+
 ### Przesłanka: realny zbieg przestępstw
 
 ```
@@ -200,7 +205,7 @@ Górna granica: SUMA wszystkich kar, ale NIE WIĘCEJ niż:
   - 2 lata ograniczenia wolności
   - 30 lat pozbawienia wolności (✅ POTWIERDZONE 2026-07-17, druga
     weryfikacja — wartość aktualna, podniesiona z 20 lat reformą
-    wchodzącą w życie 14.03.2023/1.10.2023. Jeśli najwyższa z kar
+    wchodzącą w życie 1.10.2023. Jeśli najwyższa z kar
     jednostkowych to już 810 stawek, 2 lata ograniczenia wolności albo
     30 lat pozbawienia wolności, orzeka się ją WPROST jako karę łączną)
 
@@ -237,7 +242,9 @@ Brzmienie pobierz z ELI przed sporządzeniem wniosku.
 
 ```
 □ Brak realnego zbiegu (drugie przestępstwo PO wyroku za pierwsze)
-□ Kary różnego rodzaju niepodlegające łączeniu
+□ Kary różnego rodzaju niepodlegające łączeniu (NIE dotyczy pozbawienia i ograniczenia
+  wolności: te się łączy, miesiąc ograniczenia = 15 dni pozbawienia — art. 87 § 1; możliwe
+  orzeczenie obu kar łącznych jednocześnie — art. 87 § 2)
 □ UWAGA: wykonanie kary w całości lub w części NIE wyłącza wyroku łącznego (art. 91a)
 □ Wyrok obejmuje wykroczenie (odrębny reżim KW — brak kary łącznej
   między przestępstwem a wykroczeniem)
@@ -280,7 +287,8 @@ czynu zabronionego o ZNACZNEJ SPOŁECZNEJ SZKODLIWOŚCI, w związku z:
   - chorobą psychiczną, LUB
   - upośledzeniem umysłowym
 
-§1 — sprawca niepoczytalny w czasie czynu (art. 31 §1 — patrz BLOK K)
+§1 — sprawca niepoczytalny w czasie czynu (art. 31 §1; nie dotyczy
+     zawinionego odurzenia, które sprawca przewidywał albo mógł przewidzieć — art. 31 §3)
      → sąd ORZEKA pobyt w zakładzie (obligatoryjnie przy spełnieniu
      przesłanki prawdopodobieństwa)
 §2 — sprawca skazany na bezwzględne pozbawienie wolności/dożywocie,
@@ -420,8 +428,7 @@ warunki zatarcia ostatniego z nich.
 2. Ograniczenie wolności (art. 34-35: 1 miesiąc - 2 lata; praca społeczna
    20-40 godz./mies. LUB potrącenie 10-25% wynagrodzenia na cel społeczny)
 3. Pozbawienie wolności (art. 37: 1 miesiąc - 30 lat — górna granica
-   podniesiona z 15 do 30 lat reformą wchodzącą w życie 14.03.2023/
-   1.10.2023)
+   podniesiona z 15 do 30 lat reformą obowiązującą od 1.10.2023)
 4. Dożywotnie pozbawienie wolności
 ```
 

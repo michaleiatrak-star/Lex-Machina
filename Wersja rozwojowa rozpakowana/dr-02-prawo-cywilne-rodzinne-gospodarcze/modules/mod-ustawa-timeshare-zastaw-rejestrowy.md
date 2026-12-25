@@ -13,7 +13,7 @@
 
 ## Zakres (Ustawa z 16.09.2011 r. o timeshare)
 
-Reguluje umowy timeshare (prawo do korzystania z miejsca zakwaterowania przez określony czas każdego roku), umowy o długoterminowy produkt wakacyjny, umowy odsprzedaży i wymiany.
+Reguluje umowy timeshare (prawo do korzystania z miejsca zakwaterowania w okresach wskazanych w umowie), umowy o długoterminowy produkt wakacyjny, umowy odsprzedaży i wymiany.
 
 **Definicja umowy timeshare (art. 2 ust. 1):** konsument, odpłatnie, nabywa prawo do korzystania w okresach wskazanych w umowie z co najmniej jednego miejsca zakwaterowania; umowa zawarta na okres **dłuższy niż rok**. Długoterminowy produkt wakacyjny — art. 3 ust. 1 (rabaty i zniżki, także na okres dłuższy niż rok).
 
@@ -25,14 +25,17 @@ Reguluje umowy timeshare (prawo do korzystania z miejsca zakwaterowania przez ok
 PRAWO DO ODSTĄPIENIA:
   14 dni od zawarcia albo doręczenia dokumentu umowy, bez podania przyczyny (art. 25 ust. 1);
   wydłużenie o rok — brak standardowego formularza odstąpienia, o 3 miesiące — brak pełnych informacji (art. 25 ust. 2);
+  późniejsze przekazanie formularza lub informacji w tym czasie → termin kończy się 14 dni od ich otrzymania (art. 25 ust. 3);
   oświadczenie na piśmie lub trwałym nośniku, wystarczy wysłanie przed upływem terminu (art. 28)
   Formularz wzorcowy z załącznika do ustawy
 
 ZAKAZ ZALICZKI:
-  art. 34 — zakaz żądania lub przyjmowania świadczeń przed upływem terminu do odstąpienia
+  art. 34 — zakaz żądania lub przyjmowania świadczeń przed upływem terminu do odstąpienia (pkt 1);
+  pośrednictwo w odsprzedaży — zakaz aż do nabycia/zbycia praw przez konsumenta albo rozwiązania umowy (pkt 2)
   odstąpienie skuteczne także wobec powiązanego kredytu (art. 31)
 
 WYMOGI FORMALNE:
+  art. 16 ust. 1 — forma pisemna (chyba że inna forma szczególna); ust. 2 — niezwłoczne doręczenie dokumentu umowy
   art. 17 ust. 1 — obowiązkowa treść umowy (m.in. prawo i termin odstąpienia, zakaz z art. 34); ust. 2 — te postanowienia odrębnie podpisane
   art. 10 ust. 5 — informacje w języku urzędowym państwa UE zamieszkania albo obywatelstwa konsumenta (wybór konsumenta)
   art. 9–10 — informacje przed zawarciem umowy; art. 18 ust. 1 — są integralną częścią umowy
@@ -65,12 +68,16 @@ Rejestr:         sądy rejonowe (sądy gospodarcze) — art. 36 ust. 2
 Jawność:         Rejestr jawny — każdy może sprawdzić (rzs.ms.gov.pl)
 
 Wykonanie zastawu:
-  → Przez komornika (sprzedaż publiczna)
-  → Pozaegzekucyjne (wariant umowny — gdy strony tak zastrzegły)
-  → Przejęcie na własność zastawnika (gdy umowa tak stanowi)
+  → Egzekucja sądowa — zasada (art. 21)
+  → Przetarg publiczny notariusza lub komornika w 14 dni od wniosku (gdy umowa tak stanowi, art. 24)
+  → Przejęcie na własność zastawnika — tylko gdy umowa tak stanowi i dla przedmiotów z art. 22 ust. 1
+  ⚠️ Przed przejęciem i przetargiem: PISEMNE zawiadomienie zastawcy (art. 25 ust. 1); zastawca ma 7 DNI na
+    zaspokojenie albo powództwo o ustalenie, że wierzytelność nie istnieje lub nie jest wymagalna (ust. 2);
+    po terminie nie można zabezpieczyć roszczenia (ust. 3)
 
 Wygaśnięcie:
   → wygaśnięcie wierzytelności, z wyjątkiem z art. 18 ust. 2 (art. 18)
+  → zbycie przedmiotu nabywcy w dobrej wierze albo w zwykłej działalności zastawcy (art. 13)
   → po 20 latach od wpisu, chyba że przedłużony (art. 18a)
   → wykreślenie z rejestru (art. 19)
 ```
@@ -102,7 +109,7 @@ web_fetch: https://rzs.ms.gov.pl
 ## Źródła online
 
 - Ustawa o timeshare: https://eli.gov.pl/eli/DU/2011/1370/ogl
-- Ustawa o zastawie rejestrowym: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20182017
+- Ustawa o zastawie rejestrowym: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180002017
 - Rejestr zastawów sądowy: https://rzs.ms.gov.pl
 
 

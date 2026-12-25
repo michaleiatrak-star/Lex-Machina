@@ -25,7 +25,7 @@ Nie zastępuje ustawy o zwalczaniu nieuczciwej konkurencji ani indywidualnych ro
 | V | organizacja ochrony konkurencji i konsumentów | 🟢 B+ / COV |
 | VI | postępowanie przed Prezesem UOKiK | 🟢/🟡 B+ |
 | VII | kary pieniężne | 🟢/🟡 B+; każda sankcja wymaga fresh gate |
-| VIII i przepisy końcowe | odpowiedzialność/przepisy szczególne — kontrola aktualnego tekstu i temporalności |
+| VIII i przepisy końcowe | przepis karny — wykroczenie z art. 114; dział IX — przepisy końcowe — kontrola aktualnego tekstu i temporalności |
 
 ## Kwalifikator sprawy
 
@@ -65,7 +65,7 @@ Nie utożsamiaj decyzji Prezesa UOKiK z rozstrzygnięciem indywidualnego sporu k
 
 ## Postępowanie i dowody
 
-Przy postępowaniu przed Prezesem UOKiK ustal dokładnie tryb wszczęcia, stronę, dostęp do akt, zobowiązania przedsiębiorcy, kontrolę/przeszukanie, tajemnicę przedsiębiorstwa, decyzję i właściwy środek zaskarżenia. Nie przenoś automatycznie KPA, jeżeli ustawa zawiera regulację szczególną.
+Przy postępowaniu przed Prezesem UOKiK ustal dokładnie tryb wszczęcia, stronę, dostęp do akt, zobowiązania przedsiębiorcy, kontrolę/przeszukanie, tajemnicę przedsiębiorstwa, decyzję i właściwy środek zaskarżenia. KPA stosuje się tylko w sprawach nieuregulowanych (art. 83), a do dowodów odpowiednio art. 227–315 KPC (art. 84).
 
 ## Sankcje
 
@@ -75,9 +75,10 @@ Kary pieniężne zależą od rodzaju naruszenia, podmiotu, podstawy ustawowej i 
 
 - nieuczciwa konkurencja między przedsiębiorcami → `mod-ustawa-UZNK-nieuczciwa-konkurencja.md`;
 - indywidualny konsument → `mod-ustawa-prawa-konsumenta.md` + `mod-KC-konsumenckie.md`;
+- szkoda wyrządzona naruszeniem prawa konkurencji (kartel, nadużycie pozycji) → ustawa z 21.04.2017 r. (Dz.U. 2017 poz. 1132), przed ogólnymi regułami KC: przedawnienie 5 lat, bieg nie rusza w czasie naruszenia (art. 9), domniemanie szkody (art. 7), sąd okręgowy (art. 11), związanie prawomocną decyzją Prezesa UOKiK (art. 30);
 - zmowa przetargowa / odpowiedzialność karna → DR-03;
 - prawo konkurencji UE → art. 101/102 TFUE i właściwe akty UE w DR-14;
-- skarga/odwołanie od decyzji organu → właściwa procedura szczególna + DR-05/16 według trybu.
+- odwołanie od decyzji Prezesa UOKiK → sąd ochrony konkurencji i konsumentów (SO w Warszawie), miesiąc od doręczenia, wnoszone za pośrednictwem Prezesa UOKiK (art. 479²⁸ § 2 KPC); zażalenie na postanowienie: tydzień, też za jego pośrednictwem (art. 81 ust. 1 i 5; art. 479³² KPC) — nie skarga do WSA; pismo: DR-16.
 
 ## Fresh gate
 

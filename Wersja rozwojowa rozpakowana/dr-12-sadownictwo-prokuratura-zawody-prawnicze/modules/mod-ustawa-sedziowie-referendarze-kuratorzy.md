@@ -1,8 +1,8 @@
-# mod-CD-sedziowie-referendarze-kuratorzy.md — Sędziowie, referendarze, asystenci, kuratorzy — status i odpowiedzialność
+# Sędziowie, referendarze, asystenci, kuratorzy — status i odpowiedzialność
 
 **Akt:** USP (Prawo o ustroju sądów powszechnych) — t.j. Dz.U. 2024 poz. 334 (zm. po t.j.: 2024/1907 od 2025-01-01 — art. 49; 2025/526 od 2025-05-07 — art. 77; 2025/820 od 2025-07-25 — art. 16; 2025/1609 od 2025-12-09 — art. 2; 2025/1172 od 2026-03-01 — art. 20, 53e, 157b; 2025/1178 od 2026-03-01 — art. 41, 53e; 2026/370 od 2026-04-03 — art. 147, 149, 155, 155a, 155ca, 155cb, 155d, 155e; 2026/1621 od 2026-12-19 — art. 5, 157, 175da; 2026/26 [OD 2027-01-01: 2026/26] — art. 70, 94, 94b, 94d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 94).
 **Akt:** UKur (ustawa o kuratorach sądowych) — t.j. Dz.U. 2026 poz. 200 (zm. po t.j.: 2026/794 od 2026-07-01 — art. 5, 14, 35a, 79, 80; 2026/794 [OD 2027-04-01: 2026/794] — art. 3b–3g (dodane), 104 (uchylony); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 21 ust. 1, art. 27 ust. 1a (dodany)).
-**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; USP w brzmieniu 2026/1621 od 2026-12-19 — art. 5, 157, 175da poza zakresem modułu; zmiany późniejsze sprawdź w ELI).
 
@@ -29,7 +29,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - nadzór administracyjny
 - czynności referendarza
 - skarga na orzeczenie referendarza
-- kurator procesowy i rodzinny
+- kurator sądowy zawodowy i społeczny, dla dorosłych i rodzinny (art. 2 UKur); kurator procesowy (art. 69 KPC) to odrębna funkcja
 
 ## 3. Intake
 Ustal obowiązkowo:
