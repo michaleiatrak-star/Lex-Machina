@@ -173,6 +173,12 @@ w postępowaniu
   przepisu PRAWA), NIE wystarczy interes WYŁĄCZNIE faktyczny —
   przypadkowy OBSERWATOR zdarzenia, LUB osoba Z ogólnym,
   niesprecyzowanym ZAINTERESOWANIEM sprawą — NIE jest STRONĄ
+  ⚠️ WYJĄTEK — POZWOLENIE NA BUDOWĘ (art. 28 ust. 2–4 Prawa budowlanego,
+  Dz.U. 2026 poz. 524 t.j.): stronami są TYLKO inwestor oraz właściciele,
+  użytkownicy wieczyści i zarządcy nieruchomości w obszarze oddziaływania
+  obiektu, a art. 31 KPA (organizacja społeczna) NIE ma zastosowania;
+  wyjątków tych nie stosuje się, gdy sprawa wymaga udziału społeczeństwa
+  według ustawy z 3.10.2008 (ocena oddziaływania na środowisko)
 
 ⭐ ART. 29: stronami MOGĄ być OSOBY fizyczne I osoby PRAWNE, a GDY
   chodzi o PAŃSTWOWE/samorządowe jednostki ORGANIZACYJNE oraz
@@ -272,7 +278,8 @@ nieobecne
   3) osoby ZWIĄZANEJ z NIM tytułem przysposobienia, OPIEKI lub
      kurateli
   4) sprawy, W KTÓREJ był ŚWIADKIEM/biegłym albo BYŁ/jest
-     przedstawicielem JEDNEJ ze stron
+     przedstawicielem JEDNEJ ze stron, ALBO W której przedstawicielem
+     strony jest osoba Z pkt 2 lub 3 (bliscy pracownika)
   5) sprawy, W której BRAŁ udział W WYDANIU zaskarżonej DECYZJI
   6) sprawy, Z powodu KTÓREJ wszczęto PRZECIWKO niemu dochodzenie
      służbowe/dyscyplinarne/KARNE
@@ -355,7 +362,9 @@ Z NAJCZĘŚCIEJ praktycznie ISTOTNYCH mechanizmów proceduralnych
     że w PODANIU wskazały JEDNĄ jako upoważnioną DO odbioru
   → ⭐⭐ §4: strona BEZ miejsca zamieszkania/siedziby W RP/UE/
     Szwajcarii/EFTA — MUSI wskazać PEŁNOMOCNIKA do doręczeń W
-    Polsce (CHYBA że doręczenie ELEKTRONICZNE)
+    Polsce (CHYBA że doręczenie ELEKTRONICZNE), JEŻELI nie ustanowiła
+    pełnomocnika do sprawy zamieszkałego W RP I nie działa przez
+    konsula RP
   → §5: BRAK wskazania takiego pełnomocnika — pisma POZOSTAWIA
     się W AKTACH sprawy ZE SKUTKIEM doręczenia — strona MUSI być
     O TYM pouczona PRZY pierwszym doręczeniu
@@ -458,7 +467,10 @@ etap każdej sprawy administracyjnej
     pozostawienie BEZ rozpoznania NIE następuje W FORMIE decyzji
     ani POSTANOWIENIA — to CZYNNOŚĆ materialno-techniczna, o
     KTÓREJ trzeba TYLKO POINFORMOWAĆ stronę (⭐ BRAK zwykłego środka
-    zaskarżenia typu ODWOŁANIE/zażalenie — inny TRYB kwestionowania)
+    zaskarżenia typu ODWOŁANIE/zażalenie; właściwa droga: PONAGLENIE
+    z art. 37 KPA, potem skarga na BEZCZYNNOŚĆ do WSA — art. 53 § 2b PPSA;
+    sąd, uznając pozostawienie za niezasadne, zobowiązuje organ do
+    rozstrzygnięcia — NSA 3.08.2012, II OSK 826/11)
   ⭐⭐ Dzień WSZCZĘCIA postępowania (dla LICZENIA terminów) to dzień
     DORĘCZENIA PIERWSZEGO podania w SPRAWIE, NIE dzień, W KTÓRYM
     uzupełniono BRAKI formalne (doktryna, komentarz KPA)

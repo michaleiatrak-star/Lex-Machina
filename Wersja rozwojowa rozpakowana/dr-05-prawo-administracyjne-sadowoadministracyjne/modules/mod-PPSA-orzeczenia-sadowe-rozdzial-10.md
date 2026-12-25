@@ -288,9 +288,11 @@ SKUTKACH PRAKTYCZNYCH, DOTĄD NIEOBECNY W SYSTEMIE
     interesu prawnego dotyczy wynik postępowania — wtedy postępowanie
     kontynuowane z jej udziałem)
   pkt 3 — gdy postępowanie z INNYCH PRZYCZYN stało się BEZPRZEDMIOTOWE
-    (⭐ najszersza, elastyczna przesłanka — obejmuje m.in. ustanie
-    bezczynności organu w toku postępowania sądowego, gdy przedmiot
-    zaskarżenia PRZESTAJE ISTNIEĆ)
+    (⭐ najszersza, elastyczna przesłanka; gdy organ wydał akt po
+    wniesieniu skargi na bezczynność, bezprzedmiotowe jest tylko
+    ZOBOWIĄZANIE do jego wydania — sąd nadal stwierdza bezczynność i
+    ocenia rażące naruszenie, może orzec grzywnę lub sumę pieniężną:
+    art. 149 § 1 pkt 3, § 1a i § 2; nie cofaj z tego powodu skargi)
 
 ⭐ ART. 161 §2 — postanowienie o umorzeniu MOŻE zapaść na posiedzeniu
   NIEJAWNYM (bez konieczności wyznaczania rozprawy — usprawnienie

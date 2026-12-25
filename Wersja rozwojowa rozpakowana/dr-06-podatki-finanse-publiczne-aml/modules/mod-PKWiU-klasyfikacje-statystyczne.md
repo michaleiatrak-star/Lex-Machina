@@ -76,5 +76,5 @@ NOMENKLATURA SCALONA (CN):
 | Ryczałt ewidencjonowany | `mod-ustawa-ryczalt-przychody` |
 | IP Box | `mod-PIT-podatek-dochodowy-fizyczne` |
 | Amortyzacja (KŚT) | `mod-CIT-podatek-dochodowy-prawne` |
-| Podatek od nieruchomości (PKOB) | `mod-ustawa-podatek-nieruchomosci-i-lokalne` |
+| Podatek od nieruchomości (własne definicje, bez PKOB) | `mod-ustawa-podatek-nieruchomosci-i-lokalne` |
 | Interpretacje i definicje podatkowe ogólne | `mod-interpretacje-definicje-podatkowe.md` |

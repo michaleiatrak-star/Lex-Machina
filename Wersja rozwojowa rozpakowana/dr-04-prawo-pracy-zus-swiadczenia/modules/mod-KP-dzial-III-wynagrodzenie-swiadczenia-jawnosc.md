@@ -203,7 +203,7 @@ osobnego wykroczenia za brak informacji o wynagrodzeniu z art. 18³ᶜᵃ;
 naruszenie może mieć znaczenie w sporze o nierówne traktowanie
 (art. 18³ᵈ KP).
 
-**Odwrócony ciężar dowodu** — JUŻ OBOWIĄZUJE (art. 18³ᵇ § 1 KP):
+**Odwrócony ciężar dowodu** — JUŻ OBOWIĄZUJE (art. 18³ᵇ § 1 KP, od 5.11.2026 także art. 18³ᶠ):
 pracownik wskazuje fakty uprawdopodobniające dyskryminację płacową,
 a PRACODAWCA musi udowodnić, że kierował się obiektywnymi powodami.
 Dyrektywa (art. 18 ust. 2) rozszerza to na sytuacje, gdy pracodawca

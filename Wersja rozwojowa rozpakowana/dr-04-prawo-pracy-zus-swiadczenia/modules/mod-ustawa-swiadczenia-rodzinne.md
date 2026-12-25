@@ -19,7 +19,9 @@ Katalog świadczeń rodzinnych (art. 2 u.ś.r.):
 2. Świadczenia opiekuńcze: zasiłek pielęgnacyjny, świadczenie pielęgnacyjne (specjalny zasiłek opiekuńczy — uchylony, tylko prawa zachowane)
 3. Jednorazowa zapomoga z tytułu urodzenia dziecka (becikowe, art. 15b) — 1000 zł; kryterium 1922 zł/os.,
    wniosek w 12 miesięcy od narodzin (opiekun prawny lub faktyczny, przysposabiający: od objęcia opieką
-   lub przysposobienia, najpóźniej do 18 lat dziecka), opieka medyczna najpóźniej od 10. tygodnia ciąży
+   lub przysposobienia, najpóźniej do 18 lat dziecka), opieka medyczna najpóźniej od 10. tygodnia ciąży;
+   samotny rodzic: najpierw alimenty z tytułu wykonawczego, inaczej odmowa (wyjątki: art. 15b ust. 4 pkt 2 lit. a–e;
+   tak samo zasiłek rodzinny, art. 7 pkt 5)
 4. Świadczenie rodzicielskie (kosiniakowe — 1000 zł/mies.)
 
 ## Kluczowe kwoty (weryfikuj przed cytowaniem — zmieniają się rokrocznie!)

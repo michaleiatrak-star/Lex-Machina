@@ -282,7 +282,8 @@ START: Czy przedmiotem czynu jest RYBA lub inny organizm WODNY?
   TAK → REŻIM 2 (rybactwo śródlądowe) → KROK R2: czy użyto metod
         NIESELEKTYWNYCH/niebezpiecznych (sieci, prąd, trucizny,
         materiały wybuchowe, głuszenie, narzędzia kaleczące) albo łowiono w obrębie ochronnym (art. 14 ust. 2)?
-        TAK → przestępstwo, art. 27c ust. 1, do 2 lat
+        TAK → przestępstwo, art. 27c ust. 1, do 2 lat (tak samo, bez względu
+              na metodę, połów raka szlachetnego lub błotnego bez uprawnienia — pkt 1)
         NIE → prawdopodobnie wykroczenie (brak karty, nadmiar wędek,
               wymiary ochronne)
   NIE → KROK 2
@@ -313,7 +314,10 @@ KROK 3: Czy sprawca jest CZŁONKIEM PZŁ albo cudzoziemcem z art. 42a/43, z aktu
           → ART. 51, WYKROCZENIE (grzywna, tryb KPW)
       + w wariantach (a) i (b) możliwy przepadek broni/pojazdów/narzędzi/
         psów/trofeów (art. 54)
-  TAK → polowanie LEGALNE, brak kłusownictwa
+  TAK → sprawdź jeszcze ZGODĘ dzierżawcy/zarządcy obwodu (art. 42 ust. 1)
+        i przy polowaniu indywidualnym PISEMNE UPOWAŻNIENIE (art. 42 ust. 8):
+        są → polowanie LEGALNE, brak kłusownictwa;
+        brak → polowanie NIELEGALNE, wariant B z sekcji 2
 
 DODATKOWO ZAWSZE SPRAWDŹ: czy samo POSIADANIE narzędzi do kłusownictwa
   (wnyki, sidła) jest już karalne z art. 52 Prawa łowieckiego,

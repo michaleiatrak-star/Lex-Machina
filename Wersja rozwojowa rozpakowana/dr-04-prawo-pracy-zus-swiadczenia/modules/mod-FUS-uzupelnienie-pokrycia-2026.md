@@ -79,7 +79,9 @@ Przy minimalnych/maksymalnych poziomach świadczeń sprawdź:
 Przy dwóch lub większej liczbie praw nie sumuj ich automatycznie.
 Ustal regułę zbiegu, możliwość wyboru oraz wyjątki wynikające z ustaw
 szczególnych (np. świadczenia mundurowe lub dodatkowe) oraz z samej ustawy: art. 95a — renta rodzinna po małżonku i własne
-świadczenie wypłacane łącznie (jedno w całości, 25 % drugiego), z limitem trzykrotności najniższej emerytury.
+świadczenie wypłacane łącznie (jedno w całości + część drugiego: 15 % do 31.12.2026, 25 % od 1.01.2027 — art. 13 ustawy Dz.U. 2024 poz. 1243),
+z limitem trzykrotności najniższej emerytury (ust. 4); warunki (ust. 2–3): osiągnięty wiek emerytalny, wspólność małżeńska do dnia śmierci małżonka,
+prawo do renty rodzinnej nabyte nie wcześniej niż 5 lat przed wiekiem emerytalnym, brak nowego małżeństwa.
 
 ## 9. Powstanie i ustanie prawa — art. 100–102
 

@@ -16,7 +16,8 @@
    ⛔ obowiązku NIE MA, jeżeli jest mało prawdopodobne, by naruszenie skutkowało ryzykiem
    naruszenia praw lub wolności osób; zgłoszenie po 72 h — z wyjaśnieniem przyczyn opóźnienia.
    Podmiot przetwarzający zgłasza administratorowi bez zbędnej zwłoki (ust. 2), bez terminu
-   godzinowego. ✅ [VER] RZĄD 1 2026-09-17q — EUR-Lex, tekst skonsolidowany 02016R0679
+   godzinowego. ⛔ Dostawca usług komunikacji elektronicznej: zegar 24 h od wykrycia, każde naruszenie,
+   bez progu ryzyka (art. 402 ust. 1 PKE, art. 2 rozp. (UE) 611/2013). ✅ [VER] RZĄD 1 2026-09-17q — EUR-Lex, tekst skonsolidowany 02016R0679
 3. Skarga do UODO → decyzja adm. → skarga do WSA (NIE do SO!)
 4. Pozew cywilny (art. 82 RODO) niezależny od skargi do UODO — można wnieść oba, ale sąd zawiesza
    sprawę, gdy o to samo naruszenie wszczęto sprawę przed Prezesem UODO (art. 95 u.o.d.o.)
@@ -163,8 +164,8 @@ CIĘŻAR DOWODU:
 SZKODA:
   → Materialna: mierzalna strata majątkowa
   → Niematerialna: stres, utrata kontroli nad danymi, uszczerbek na reputacji
-  Orzecznictwo TSUE: szkoda niematerialna nie może być czysto hipotetyczna
-  (C-300/21, Österreichische Post — maj 2023): sam fakt naruszenia ≠ automatyczna szkoda,
+  Orzecznictwo TSUE: czysto hipotetyczne ryzyko nadużycia danych nie wystarcza
+  (C-687/21, pkt 68); sam fakt naruszenia ≠ automatyczna szkoda (C-300/21, Österreichische Post — maj 2023),
   ale nie wolno wymagać, by szkoda osiągnęła określony stopień wagi; uzasadniona obawa przed
   nadużyciem danych może być szkodą niemajątkową (C-340/21, pkt 85–86)
 

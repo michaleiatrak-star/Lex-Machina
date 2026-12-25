@@ -95,8 +95,8 @@ ROZRÓŻNIENIE OD OSZUSTWA Z KK (art. 286 KK):
   mieniem" w rozumieniu art. 286 KK — to uniknięcie wydatku z własnego
   majątku kosztem uszczuplenia SPODZIEWANEGO dochodu Skarbu Państwa, więc
   NIE mieści się w znamionach oszustwa zwykłego (SA Katowice, II AKa 153/14;
-  potwierdzone też dla podatków w art. 56 KKS — patrz mod-KKS-karny-skarbowy-
-  i-AML.md). Wyjątek: WYŁUDZENIE nienależnego zwrotu (np. VAT) MOŻE
+  potwierdzone też dla podatków w art. 56 KKS — patrz
+  dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KKS-karny-skarbowy-i-AML.md). Wyjątek: WYŁUDZENIE nienależnego zwrotu (np. VAT) MOŻE
   wypełniać znamiona art. 286 KK w określonych układach faktycznych — SN,
   post. z 1.03.2004, V KK 248/03: gdy sprawca FINGUJE istnienie obowiązku
   podatkowego (upozorowana transakcja, fikcyjne dokumenty) wyłącznie dla

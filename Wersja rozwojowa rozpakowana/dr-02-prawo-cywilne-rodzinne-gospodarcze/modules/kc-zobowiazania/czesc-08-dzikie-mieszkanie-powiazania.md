@@ -67,7 +67,9 @@ GDY DOZWOLONA SAMOPOMOC NIE WCHODZI JUŻ W GRĘ: POSTĘPOWANIE SĄDOWE o EKSMISJ
   Warszawa-Praga (IV Ca 2244/16, 23.07.2019): "eksmisja stanowi najdalej idące – bo
   nieodwracalne ograniczenie prawa do domu (mieszkania)", a ograniczeniem
   jest już samo ZAGROŻENIE eksmisją — NIE wystarczy stwierdzić "brak
-  tytułu prawnego = eksmisja zasądzona" bez dalszej analizy
+  tytułu prawnego = eksmisja zasądzona" bez dalszej analizy. Sprawa
+  dotyczyła rodziny mieszkającej w lokalu ponad 40 lat, nie samowolnego
+  zajęcia; oddalenie powództwa z art. 5 KC sąd dopuścił tylko "w wyjątkowych sytuacjach"
 
 WYŁĄCZENIA Z OCHRONY PRZYSŁUGUJĄCEJ "ZWYKŁYM" LOKATOROM (dziki
   lokator NIE KORZYSTA z tych przywilejów):

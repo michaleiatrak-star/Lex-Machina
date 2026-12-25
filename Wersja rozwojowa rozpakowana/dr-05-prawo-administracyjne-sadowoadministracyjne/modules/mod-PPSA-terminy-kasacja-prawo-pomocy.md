@@ -656,8 +656,8 @@ Numeracja art. 274–285 w tej sekcji zgodna z t.j. Dz.U. 2026 poz. 143.
   1) art. 53 §1 — odesłanie „art. 3 §2 pkt 4a” zastąpiono odesłaniem
      „art. 3 §2 pkt 4a i 4b”; skutek: 30-dniowy termin z art. 53 §1
      obejmuje także nową kategorię z pkt 4b;
-  2) art. 264 §2 — do katalogu podmiotów uprawnionych do podjęcia uchwały
-     zwracającej się do NSA o wyjaśnienie przepisów dodano ministra
+  2) art. 264 §2 — do katalogu podmiotów, na których WNIOSEK NSA podejmuje uchwałę
+     wyjaśniającą przepisy, dodano ministra
      właściwego do spraw finansów publicznych.
 
 Nie ma w tej ustawie innych zmian PPSA. Powyższy zakres zweryfikowano

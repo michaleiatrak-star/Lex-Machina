@@ -82,7 +82,7 @@ Przejrzystosc reklam: Oznaczenie reklam + baza reklam (VLOP)
 Zakaz targetowania: Dzieci, dane wrazliwe - zakaz targetowanej reklamy
 Mechanizm skargi:   Wewnetrzny (co najmniej 6 mies. od decyzji, art. 20), certyfikowany organ pozasadowy
                     (niewiazacy, art. 21), skarga do DSC (art. 53), w kazdej chwili sad
-Srodki przymusu:    Do 6% globalnego obrotu (VLOP niezastosowanie sie do KE)
+Srodki przymusu:    Do 6% rocznego swiatowego obrotu - kazdy dostawca uslug posrednich (art. 52 ust. 3), VLOP/VLOSE od KE (art. 74 ust. 1)
 ```
 
 ## Weryfikacja online

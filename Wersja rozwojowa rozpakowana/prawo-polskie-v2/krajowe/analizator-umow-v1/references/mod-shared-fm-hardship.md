@@ -21,8 +21,8 @@
 > „Short Form" (skrócona, dla MŚP), oraz klauzulę hardship z trzema opcjami
 > zakończenia: **Opcja A** — rozwiązanie z inicjatywy strony powołującej się
 > na hardship; **Opcja B** — rozstrzygnięcie przez sąd/arbitraż (adaptacja
-> lub rozwiązanie); **Opcja C** — wariant zmodyfikowany z odmiennym
-> wyzwalaczem rozwiązania. Stosuj te punkty odniesienia przy ocenie, czy
+> lub rozwiązanie); **Opcja C** — każda ze stron może
+> żądać od sądu/arbitra tylko rozwiązania umowy (bez adaptacji). Stosuj te punkty odniesienia przy ocenie, czy
 > projekt klauzuli klienta/kontrahenta odbiega od uznanego standardu
 > międzynarodowego — nie jako podstawę prawną (tą jest KC), lecz jako
 > benchmark redakcyjny, szczególnie przy kontraktach z elementem
@@ -236,7 +236,9 @@ BRZMIENIE REKOMENDOWANE:
        Umowy przez sąd na podstawie art. 357¹ KC lub — jeśli umowa przewiduje
        zapis na sąd polubowny — przez arbitraż, z prawem do rozwiązania,
        jeśli adaptacja nie jest rozsądnie możliwa;
-     [Opcja C — wariant zmodyfikowany]: mediacji przed [instytucją], a przy
+     [Opcja C — rozwiązanie przez sąd/arbitraż]: żądania, by sąd lub arbiter
+       rozwiązał Umowę, bez prawa żądania jej modyfikacji;
+     [Wariant własny, spoza wzorca ICC]: mediacji przed [instytucją], a przy
        jej niepowodzeniu — rozwiązania Umowy na zasadach jw.
   5. Niniejszy paragraf nie wyłącza prawa stron do powołania się na art. 357¹ KC."
 ```
@@ -283,9 +285,9 @@ BRZMIENIE REKOMENDOWANE:
 > 4 — ICC 2020 wprowadził stałą liczbę dni w miejsce niedookreślonej formuły
 > z wersji 2003 r., co ogranicza spory o to, czy zawieszenie trwało
 > „wystarczająco długo"). Dla kontraktów z drugą stroną przyzwyczajoną do
-> wzorców ICC możesz też zaproponować **Short Form** — te same elementy w
-> 3 zdaniach, bez rozpisanej listy zdarzeń, gdy klient/kontrahent woli
-> zwięzłość (typowe dla MŚP).
+> wzorców ICC możesz też zaproponować **Short Form** — główne elementy w
+> 3 ustępach, z tą samą listą zdarzeń domniemanych (ust. 2) i terminem 120 dni,
+> gdy klient/kontrahent woli zwięzłość (typowe dla MŚP).
 >
 > ⚠️ **DOPRECYZOWANIE BENCHMARKU (dodane 2026-07-30):** ICC Force Majeure
 > Clause 2020 (Long Form) ustala jako WARTOŚĆ DOMYŚLNĄ okres **120 dni**

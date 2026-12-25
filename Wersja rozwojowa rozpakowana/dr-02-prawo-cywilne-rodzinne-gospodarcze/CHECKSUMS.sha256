@@ -23,7 +23,7 @@ c595b84db49095e1371be8fc62e6f758316006aa7a19b86b2024323c572de9f2  ./modules/kc-z
 5d9d0a578d2c9d3bdc0a0ef3bbe5005a3f9761ea598877783390c8eb2e28917b  ./modules/kro-rodzinne/czesc-02-rozwod-separacja-eksmisja.md
 80b64d8eb5342f64da4c29e780bfcc0f6bc9f375e99133839ff003895c9bfd05  ./modules/kro-rodzinne/czesc-03-podzial-majatku.md
 222a68a183d6999ea907632cc26cb5bffcec026b40eb829ec936f84ad0ea990f  ./modules/kro-rodzinne/czesc-04-alimenty.md
-75f9b43cf1e822b5b5ec022c3ac0b2224205b46aa4bf1ae56d31a83c530625e1  ./modules/kro-rodzinne/czesc-05-pochodzenie-dziecka.md
+634b73b0be4eaef70e93c942662a7f023a91f846fb37945c2302c1fcaea4cf9e  ./modules/kro-rodzinne/czesc-05-pochodzenie-dziecka.md
 3a58ac15032b91c05bdd950ea4df1ea561d021c77ce45858055ea558a79b7a12  ./modules/kro-rodzinne/czesc-06-rodzice-dzieci-wladza-ozss.md
 d790703b6079ccbd6019ff7ac71dddfd509b3a2afb8a1700f0639448926b2a83  ./modules/kro-rodzinne/czesc-07-procedura-dowody-zmiana-danych.md
 fef1288d9c106abfb542ecad1d737df8b61970b1db625a67aa1d22e85333cee4  ./modules/kro-rodzinne/czesc-08-referencje-strategia.md
@@ -44,7 +44,7 @@ b35f9fc43b8b748c7d2821289c2f235ab29eef7bfdd4d9c846d72067eaa5dc93  ./modules/mod-
 84c7fe674da4053adb35beac5cdf718aa487982382dfe08c710e6ffd6e03c25d  ./modules/mod-KPC-egzekucja-windykacja.md
 a6aedc5b5d9951a5ad0bf78c8102a3261097bb99ae0dba16cb85156b37f595d2  ./modules/mod-KPC-nieproces-czesc-ogolna.md
 96a01058a32d1a788c8453bf59622e529a05043ccc5f099fc4cb4d2444bdd760  ./modules/mod-KPC-prawomocnosc-granice-apelacji.md
-a30bafd212480232b673c8b56c8f7a09ed783b6d7c9dd18d82705c3d2a1e5e97  ./modules/mod-KPC-uzupelnienie-pokrycia-2026.md
+fcebd1096f279a7f2db3628d1dadecb2491294abd70eb108b3a84a4692bca30d  ./modules/mod-KPC-uzupelnienie-pokrycia-2026.md
 e2ded7b0062240caa8a10c6678964283937d6eb2373c029db54996279c5606c5  ./modules/mod-KRO-opieka-i-kuratela.md
 62fe61642c983ab216a1a8e9e329646f93d61ac8227da1d37a73cf74dc78472f  ./modules/mod-KRO-przysposobienie-adopcja-miedzynarodowa.md
 2f3a45844402e30db8fa9ba3c985fef803124b49f60fbbb6dd0815bf97a9d24b  ./modules/mod-KRO-rodzinne.md
@@ -61,10 +61,10 @@ e3a27b4a90a82e4fb333c08ed353f923784096af648084fe89ff7e01c8e95538  ./modules/mod-
 4546333afe0b936f15fa0214deab12507ceb451a4608689908f4d68d6ba5ac91  ./modules/mod-PrRestr-dzial-VI-uklad.md
 fea7691a079eb095a3dcf75c820f26a36dd974873c1f2590703db06ae0eea682  ./modules/mod-PrRestr-dzial-VII-uklad-czesciowy.md
 3b115526b4271201452d240b1722dfafe92b813482f81b21c2328e2e6fc71203  ./modules/mod-PrRestr-odrebne-miedzynarodowe.md
-3563dbe33797378966cd6d2e6a1577658b5dd8677f748fb350ec48ff2262215a  ./modules/mod-PrRestr-ppu-pu.md
+dc3dad119fec5b444ea74648aa504c7a7ab0166f99d9d5b6764531979b2547db  ./modules/mod-PrRestr-ppu-pu.md
 086cbae6a9d957f49654576071514ba24249fb98ab6c52333a8c877afc51514a  ./modules/mod-PrRestr-procedura-zakonczenie.md
 8fc57371917c014506baaf890fd5e5f046400fb3047a73226b825aee77f8a872  ./modules/mod-PrRestr-pzu.md
-70d0b344eecc77b2b324462a3c4a2bc49803f8d064ed66507549413509b66bf2  ./modules/mod-PrRestr-sanacja.md
+955e760f68883c3ad324af64658190211e09085b82b9c2abcfc0a3e43bd65d50  ./modules/mod-PrRestr-sanacja.md
 0cb69a45192c58ae413afce9a450504bf28107fce6c43e14b88b4721a60ba43b  ./modules/mod-PrRestr-wejscie-plan-test.md
 0f4266934ff6d2dbd6e3bcfa93fb61394f2743fd04db4926f02163190a6fd665  ./modules/mod-PrRestr-zrodla-i-wersje.md
 5f884d25b7f17ec3f29da1da1ccdd1f9c5dc34cb630d50fe25fe8ad4b96ce1e0  ./modules/mod-PrUp-PrRestr-uzupelnienie-pokrycia-2026.md
@@ -82,12 +82,12 @@ c7d26332dea2358a5e77378b52ac72d7aebd8ab1b46df79571ecac0314a56111  ./modules/mod-
 4c2893ed77afc669593eb125f54cd5f42ce772e78504419ae33a654e6e084211  ./modules/mod-PrUpad-zakonczenie-zakaz-karne.md
 22e429dd306486bb7742e8346dcba6c66e856197175e4d604bbb421ed9d4b521  ./modules/mod-PrUpad-zrodla-i-wersje.md
 f0488d90e0129eebfea6b95ecc549f58bcbc2b0b3e26259dd79c0859b8dd14b4  ./modules/mod-Prawo-przedsiebiorcow-current-state-COV.md
-5d98cf8d4fcf0fa9614926897dab6193cd22aa944dfdc9f19fe998057da56b9b  ./modules/mod-kaucja-najem-lokalu.md
+b5ce36c2c68146d97de17df98fc787e1339d540ad4b99d194f1bf7b0c01fdd94  ./modules/mod-kaucja-najem-lokalu.md
 4cc1590c2b1e64243fe1502ecbaa29ec0f6388cff28c17b921a882cf6010b5ad  ./modules/mod-liczba-pelnomocnikow-strona-samodzielna.md
 c30291520e250a133b1033827e67865d39957edf3720bab8579282735147b10c  ./modules/mod-parabanki-chwilowki-lombardy-lichwa.md
 2614bc964a04ea800edb3ba859aa9146d3c443fe1084f52f034d93d53e8ab146  ./modules/mod-piecza-zastepcza-rodzina-zastepcza.md
 80194f787f972c9a5eca248b6913743b7289d1b451d7e8cdaac303db19e0ed4d  ./modules/mod-pies-droga-rowerowa-odpowiedzialnosc.md
-be48e5967971707cf02df4f70f1d7893c08ac5844fbaea21e01be937bd99b35c  ./modules/mod-prawo-przedsiebiorcow.md
+2f92de537ede5a28103cfa1cfa4599d9abefe31f21e00b29358b482decb6a477  ./modules/mod-prawo-przedsiebiorcow.md
 557af0de94210609c260a2730ebc9baccc09f3f47c9ad87dddf8f9170565b703  ./modules/mod-prawo-spoldzielcze.md
 4fd0522029cb5da2d623da6f5e3c7e8dd1c0695eede329202a7dcdaf2cb26bb9  ./modules/mod-prawo-wekslowe-czekowe.md
 cef6f9a238b0cf0bc1e5affca60f078ad62cbda12d3c536f23f265120b498f21  ./modules/mod-przepisy-wprowadzajace-DR02.md
@@ -108,7 +108,7 @@ abb563d3cbcb0d2eb447c8b98d1281c612619c29b86da1dd32604b65aa99c3ee  ./modules/mod-
 2f41aa7b4a3f41609e4286bc9a85fbc7901b0ccdcc0dec692643b1ca1bca02c0  ./modules/mod-ustawa-fundacja-rodzinna.md
 7fdd74900c0276919d3e1916bf43a389e76c4aa06b0895e99f8ad4160e33bb66  ./modules/mod-ustawa-fundacje-stowarzyszenia.md
 a06cc240ae3d181145973b13d2f29e2335306aa0e40d466e220beedfc830e71e  ./modules/mod-ustawa-kredyt-hipoteczny.md
-4c4949442a5670f957b9f8b432c8b8fcfbd3afe7c135177a3450aebd2e7836a6  ./modules/mod-ustawa-kredyt-konsumencki-SKD.md
+4b2d7f8cad8abf32bb4cde11966b9f82ddaacc0f6097fa4326ab33b8c2a6704f  ./modules/mod-ustawa-kredyt-konsumencki-SKD.md
 d6ee491cbfe10e27eff9d8a08fed1053f890cf0d8dfee47887febdf8f0ec7f9e  ./modules/mod-ustawa-ksztaltowanie-ustroju-rolnego.md
 ea9f6a7f0e4f337fe1aee8c80de0aa428f736f1b790213c0b72e3b1c041fe206  ./modules/mod-ustawa-monopole-panstwowe.md
 1aa5493548fff8ddb03f9f418be60c88ab929707f5108b5829158fb73e844868  ./modules/mod-ustawa-ochrona-praw-lokatorow-najem-eksmisja.md
@@ -123,10 +123,10 @@ a93b8c0a937db2e28db06156295f29a5aa55278c9825e28529329f7e30bffb2d  ./modules/mod-
 da88dd4a1aac533caf745f5200883144495a3a595c25850b20165cdaa526ae9f  ./modules/mod-ustawa-spoldzielnie-mieszkaniowe.md
 e9fa3b2c05e806c03c771a58496d8d3345122062956036511a15a66e7a52ae2d  ./modules/mod-ustawa-spoldzielnie-wlasnosc-lokali.md
 2ee972ba63230301349f1dff41e241c5da2f52e586daa9a2b818507dc7d67cae  ./modules/mod-ustawa-timeshare-zastaw-rejestrowy.md
-4eddffa704dc68b0a27c9d9ca824e91078bf3ad6f5817de00c6322ad1e3f3ede  ./modules/mod-ustawa-ubezpieczenia-obowiazkowe-UFG-PBUK.md
+5e6181dc8cac7a96fb9469db553b4a74a6e995c379a0b0d96736edbf4b37b5d6  ./modules/mod-ustawa-ubezpieczenia-obowiazkowe-UFG-PBUK.md
 d9154866ea86a094e0df0ada140cb906ed2e1d9bc0ed542a543f7dfaf78ce3d2  ./modules/mod-ustawa-zastaw-rejestrowy.md
 3f7dab57a7844410d7b8b3de7f0ee2c472073af4e11e494d505409d2329f0238  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
-f8ea148cf73b50a76eb937d3da9830213433b5b8138880e960626456d0a6806e  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
+5955d140f27c56a7c775ad7bc3190c6c34319ff15e1aba70d7e7ac54fb91cdd7  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
 caeabb6f8bf13ffae2f617acf173cd14061a73bc571df19ce1f03a52555c7a2d  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json

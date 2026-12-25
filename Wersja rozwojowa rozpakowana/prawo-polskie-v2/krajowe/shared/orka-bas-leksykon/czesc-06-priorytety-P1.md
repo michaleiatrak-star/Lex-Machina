@@ -29,10 +29,12 @@ DEFINICJA z u.dz.l. (art. 2 ust. 1 pkt 10):
   u.dz.l. jest węższa — brak profilaktyki w podstawowej formule
 
 ŚWIADCZENIE TOWARZYSZĄCE (art. 5 pkt 38 u.ś.o.z. — BAS-006):
-  "Zakwaterowanie i adekwatne do stanu zdrowia wyżywienie w szpitalu lub
-  innym zakładzie leczniczym wykonującym działalność stacjonarną i całodobową,
-  usługi transportu oraz transportu sanitarnego, a także zakwaterowanie
-  poza zakładem leczniczym, jeżeli konieczność wynika z warunków świadczenia."
+  "zakwaterowanie i adekwatne do stanu zdrowia wyżywienie w szpitalu lub w innym
+  zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą
+  w rodzaju stacjonarne i całodobowe świadczenia zdrowotne w rozumieniu przepisów
+  o działalności leczniczej, usługi transportu oraz transportu sanitarnego, a także
+  zakwaterowanie poza zakładem leczniczym podmiotu leczniczego, jeżeli konieczność
+  jego zapewnienia wynika z warunków określonych dla danego świadczenia gwarantowanego"
   → NIE jest świadczeniem zdrowotnym — inna kategoria
 
 REGUŁA: Ustalenie czy dana czynność = świadczenie zdrowotne ma znaczenie dla:
@@ -67,8 +69,10 @@ DEFINICJA CYWILNA (KC art. 55³):
   → Szersze: obejmuje budynki, urządzenia, inwentarz, prawa
 
 DEFINICJA USTROJU ROLNEGO (art. 2 u.k.u.r.):
-  Nieruchomość rolna = nieruchomość przeznaczona do prowadzenia działalności
-  wytwórczej w rolnictwie w zakresie produkcji roślinnej lub zwierzęcej
+  Nieruchomość rolna = nieruchomość rolna w rozumieniu KC (art. 46¹: jest lub MOŻE być wykorzystywana do działalności
+  wytwórczej w rolnictwie), z wyłączeniem nieruchomości przeznaczonych w planach zagospodarowania przestrzennego na cele
+  inne niż rolne (pkt 1)
+  Gospodarstwo rolne = gospodarstwo w rozumieniu KC, w którym nieruchomości rolne mają łącznie co najmniej 1 ha (pkt 2)
   → Maksymalna powierzchnia gospodarstwa rodzinnego: 300 ha UR (art. 5 ust. 1 pkt 2)
 
 ⚠️ REGUŁA ORKA-REG-01: Definicja sektorowa — każda z trzech ustaw definiuje
@@ -97,7 +101,8 @@ STATUS: BRAK JEDNEJ DEFINICJI LEGALNEJ — pojęcie ocenne + katalog zamknięty
 ZWOLNIENIE (art. 21 ust. 1 pkt 131 PIT):
   Wolny od podatku dochód ze sprzedaży nieruchomości (art. 30e PIT)
   — w części odpowiadającej udziałowi wydatków w przychodzie — gdy przychód wydatkowano od dnia sprzedaży do 3 LAT od końca
-  roku sprzedaży (sprzedaż po 5 latach od końca roku nabycia w ogóle nie jest źródłem przychodu — art. 10 ust. 1 pkt 8) na
+  roku sprzedaży (sprzedaż po 5 latach od końca roku nabycia w ogóle nie jest źródłem przychodu — art. 10 ust. 1 pkt 8;
+  przy spadku 5 lat liczy się od nabycia lub wybudowania przez spadkodawcę — ust. 5) na
   "WŁASNE CELE MIESZKANIOWE" z zamkniętego katalogu art. 21 ust. 25
 
 ZAMKNIĘTY KATALOG (art. 21 ust. 25 PIT) — wydatki uprawniające:
@@ -130,7 +135,7 @@ REGUŁA: Zawsze sprawdź aktualną linię KIS przez:
 
 ### BAS-109 — Względy techniczne — podatek od nieruchomości
 ```
-Weryfikacja: upol art. 1a ust. 1 pkt 3 (Dz.U. 2024 poz. 1757 ze zm. — reforma 2025!)
+Weryfikacja: upol art. 1a ust. 1 pkt 3 i ust. 2a (t.j. Dz.U. 2025 poz. 707; Dz.U. 2024 poz. 1757 to ustawa zmieniająca — reforma 2025)
   + NSA orzecznictwo + interpretacje ministra finansów
 
 STATUS: BRAK DEFINICJI LEGALNEJ — pojęcie ocenne, rozbieżne orzecznictwo

@@ -233,16 +233,16 @@ ROZSZERZONY ZAKRES DANYCH (od 2026 r., DLA lat podatkowych
   wyłączone są pkt 1, 2, 4 i 5 z § 2 ust. 1, pozostają tylko ZNACZNIKI
   kont z pkt 3)
 
-⭐ ROZPORZĄDZENIE MF Z 13.12.2024 R. — ODROCZENIE JPK_ST_KR: obowiązek
-  RAPORTOWANIA danych z EWIDENCJI środków trwałych/wartości
-  niematerialnych ZOSTAŁ przesunięty O ROK — PIERWSZYM rokiem
-  podatkowym, za KTÓRY ma być PRZESŁANA struktura JPK_ST_KR JEST rok
-  podatkowy ROZPOCZYNAJĄCY się 1.01.2026 r. LUB później — TERMIN na
-  WYSYŁKĘ tego pliku DLA podmiotów, u KTÓRYCH rok podatkowy POKRYWA
-  się z kalendarzowym: DO 31.07.2027 r. (art. 9 ust. 1c CIT po zmianie
-  Dz.U. 2026 poz. 779) — ⭐ TO PRZESUNIĘCIE
-  dotyczyło WYŁĄCZNIE największych podmiotów, PIERWOTNIE zobowiązanych
-  do wysyłki JUŻ za 2025 r.
+⭐ ZWOLNIENIE Z JPK_ST_KR DO KOŃCA 2028 R.: rozporządzenie z 13.12.2024
+  (Dz.U. 2024 poz. 1861) zwolniło za rok 2025, a rozporządzenie MFiG
+  z 29.10.2026 (Dz.U. 2026 poz. 1444, w mocy od 3.11.2026) — za lata
+  podatkowe (obrotowe) rozpoczynające się po 31.12.2025, a przed 1.01.2029.
+  Zwolnienie obejmuje prowadzenie programem i przesyłanie ksiąg w części
+  dotyczącej ewidencji środków trwałych oraz wartości niematerialnych
+  i prawnych, we wszystkich grupach podatników CIT i spółek. Za 2026 r. pliku JPK_ST_KR
+  się NIE wysyła; pierwszy rok to rok rozpoczynający się po 31.12.2028.
+  Podatnicy PIT prowadzący księgi rachunkowe — takie samo zwolnienie za
+  lata 2026–2028 (Dz.U. 2026 poz. 1695). JPK_KR_PD bez zmian.
 
 ⭐ UŁATWIENIE PRZEJŚCIOWE (transza 2025): PODMIOTY zobowiązane DO
   złożenia JPK_KR_PD ZA 2025 r. MOGĄ uwzględnić W strukturze
@@ -276,12 +276,14 @@ ROZSZERZONY ZAKRES DANYCH (od 2026 r., DLA lat podatkowych
 MECHANIZM: PO zakończeniu roku PODATKOWEGO, w TERMINIE do UPŁYWU
   terminu ZŁOŻENIA zeznania rocznego, PODATNIK przesyła WŁAŚCIWEMU
   naczelnikowi urzędu SKARBOWEGO księgę W formie USTRUKTURYZOWANEJ
-  (JPK_PKPIR) — WYNIKA z art. 24a UST. 1e pkt 1 ustawy o PIT
+  (JPK_PKPIR) — WYNIKA z art. 24a UST. 1e pkt 1 ustawy o PIT.
+  Ewidencja środków trwałych (art. 22n ust. 2 PIT) — zwolniona z prowadzenia
+  programem i z przesyłania za lata 2026–2028 (Dz.U. 2026 poz. 1695)
 
-⭐ RYCZAŁT (JPK_EWP): ewidencja przychodów i wykaz środków trwałych też
-  w programie komputerowym i przesyłane naczelnikowi US do terminu
-  złożenia zeznania rocznego (art. 15 ust. 12 ustawy o ryczałcie, Dz.U.
-  2025 poz. 843); ten sam harmonogram: za 2026 r. — składający JPK_VAT
+⭐ RYCZAŁT (JPK_EWP): ewidencja przychodów też w programie
+  komputerowym i przesyłana naczelnikowi US do terminu złożenia zeznania
+  rocznego (art. 15 ust. 12 ustawy o ryczałcie, Dz.U. 2025 poz. 843);
+  wykaz środków trwałych — zwolniony za lata 2026–2028 (Dz.U. 2026 poz. 1697); ten sam harmonogram: za 2026 r. — składający JPK_VAT
   miesięcznie, za 2027 r. — pozostali (art. 66 ust. 1 ustawy z 29.10.2021)
 
 ⚠️ [ZAKRES OGRANICZONY W TEJ SESJI] dokładna STRUKTURA techniczna
@@ -364,9 +366,9 @@ ZIDENTYFIKOWANE LUKI DO DALSZEGO POGŁĘBIENIA:
 □ Aktualny stan prac legislacyjnych ws. ujednolicenia terminów
   JPK_CIT dla kolejnych grup podatników (temat w toku na dzień
   weryfikacji)
-□ Rozbieżność źródeł co do dokładnego katalogu wyłączeń przejściowych
-  dla JPK_CIT za lata rozpoczynające się w 2025 r. (punkty 1/2/4 vs
-  1/2/4/5)
+□ [ROZSTRZYGNIĘTE] Wyłączenia przejściowe dla JPK_CIT za lata
+  rozpoczynające się w 2025 r.: pkt 1, 2, 4 i 5 z § 2 ust. 1 (§ 5 ust. 1
+  rozporządzenia Dz.U. 2024 poz. 1314)
 
 ⚠️ [NIEWERYFIKOWANE BEZPOŚREDNIO NA ISAP] cała treść tego modułu —
 ISAP niedostępny do web_fetch w tej sesji. Przed pismem procesowym

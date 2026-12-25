@@ -260,7 +260,10 @@ Obowiązek utworzenia strefy: miasto powyżej 100 000 mieszkańców przy przekro
 
 ```
 Rozp. UE 2023/1804 (AFIR): sieci ładowania co 60 km wzdłuż sieci TEN-T
-Obowiązek budynków: biurowce i obiekty handlowe → min. % miejsc z LPE (weryfikuj EPBD)
+Obowiązek budynków (ustawa o elektromobilności, art. 12a): niemieszkalne z ponad 10 stanowiskami
+  postojowymi → co najmniej 1 punkt ładowania i kanały na przewody dla 1 punktu na 5 stanowisk (ust. 1;
+  nie dotyczy budynków małych i średnich przedsiębiorców, ust. 6); mieszkalne z ponad 10 stanowiskami →
+  kanały na wszystkich stanowiskach (ust. 2); przebudowa i remont — ust. 3
 Operator ogólnodostępnej stacji ładowania: zgłoszenie do rejestru prowadzonego przez
   Prezesa UDT, najpóźniej w dniu wniosku o badanie techniczne; wymagany numer EIPA
   lub uznany kod (ustawa o elektromobilności, art. 42 ust. 2, 5, 5a)

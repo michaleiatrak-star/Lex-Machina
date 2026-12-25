@@ -20,6 +20,9 @@ całkowita luka.
 ```
 □ Art. 6 ustawy z 21.06.2001 r. o ochronie praw lokatorów, mieszkaniowym
   zasobie gminy i o zmianie Kodeksu cywilnego (dla najmu ZWYKŁEGO)
+□ ⛔ ZAKRES: tylko lokale MIESZKALNE i pracownie twórców (art. 2 ust. 1
+  pkt 4). Lokal UŻYTKOWY i pobyt krótkotrwały — bez limitów, terminu
+  zwrotu i waloryzacji z tej ustawy: decyduje umowa i KC
 □ Art. 19a ust. 4-5 (najem OKAZJONALNY) i art. 19f ust. 5–8 (najem
   INSTYTUCJONALNY) — odrębny, WĘŻSZY limit 6-krotności
 □ FUNKCJA: kaucja ZABEZPIECZA pokrycie NALEŻNOŚCI wynajmującego z
@@ -98,6 +101,10 @@ Wynajmujący MOŻE zatrzymać CZĘŚĆ lub CAŁOŚĆ kaucji na pokrycie:
   □ SZKÓD w lokalu WYKRACZAJĄCYCH POZA zwykłe zużycie (normalne
     zużycie wynikające z prawidłowego korzystania z lokalu NIE
     uzasadnia potrącenia)
+
+  □ OKAZJONALNY i INSTYTUCJONALNY: także koszty egzekucji opróżnienia
+    lokalu (art. 19a ust. 4, 19f ust. 4); INSTYTUCJONALNY: zaspokojenie
+    już W TRAKCIE najmu, najemca uzupełnia kaucję (19f ust. 7–8)
 
 ⭐ CIĘŻAR DOWODU: wynajmujący chcący POTRĄCIĆ określone kwoty MUSI
   WYKAZAĆ ich PODSTAWĘ, WYSOKOŚĆ i ZWIĄZEK z umową najmu — samo OGÓLNE

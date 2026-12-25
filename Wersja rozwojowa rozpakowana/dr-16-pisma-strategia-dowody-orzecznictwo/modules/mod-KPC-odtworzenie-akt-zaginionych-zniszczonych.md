@@ -19,6 +19,10 @@ w razie zaginięcia lub zniszczenia akt" — normuje procedurę prowadzącą
 do ODTWORZENIA utraconych dokumentów sądowych, a w konsekwencji do
 KONTYNUOWANIA spraw sądowych/egzekucyjnych.
 
+Inne procedury mają własne przepisy: akta sądowoadministracyjne — art. 288–298 PPSA (Dz.U. 2026 poz. 143); akta karne —
+art. 160–166 KPK (Dz.U. 2026 poz. 490; akta postępowania przygotowawczego odtwarza prokurator, art. 160 § 4),
+w sprawach o wykroczenia przez art. 38 § 1 KPW.
+
 ---
 
 ## 2. CO PODLEGA ODTWORZENIU (art. 716)

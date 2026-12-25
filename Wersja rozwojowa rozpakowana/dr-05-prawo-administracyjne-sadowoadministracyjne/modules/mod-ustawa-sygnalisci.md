@@ -22,7 +22,7 @@ Ustawa z 14.06.2024 r. o ochronie sygnalistów (Dz.U. 2024 poz. 928)
   → Implementacja Dyrektywy UE 2019/1937
   → W życie: 25.09.2024; zgłoszenia zewnętrzne (rozdział 4) — 25.12.2024 (art. 64). Podmioty
     50–249 osób nie mają odrębnego, późniejszego terminu
-  → Zastąpiła fragmentaryczną ochronę z KP i innych aktów
+  → Nie zastąpiła przepisów odrębnych o szczególnym trybie zgłoszeń — działają obok (art. 10)
 ```
 
 ---
@@ -100,6 +100,8 @@ KANAŁ JAWNY (ujawnienie publiczne):
   → Ochrona przysługuje (art. 51), gdy sygnalista dokonał zgłoszenia wewnętrznego, a potem
     zewnętrznego, albo od razu zewnętrznego, a w terminie nie podjęto działań następczych ani nie
     przekazano informacji zwrotnej; ujawnienie od razu — tylko w wypadkach z art. 51 ust. 2
+  → Informacja przekazana bezpośrednio do PRASY (gdy stosuje się Prawo prasowe) nie jest objęta
+    ochroną z art. 51 i 52 (art. 53)
 ```
 
 ### Ochrona sygnalisty — zakres

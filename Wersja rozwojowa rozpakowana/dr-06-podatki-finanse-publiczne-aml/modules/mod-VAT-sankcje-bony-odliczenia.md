@@ -334,7 +334,8 @@ sprzedawane ODPŁATNIE)
     `mod-VAT-obowiazek-podstawa-zwolnienia-nieruchomosci.md`)
 
 ⭐⭐⭐ NIEZREALIZOWANE BONY MPV — BRAK OPODATKOWANIA (⭐ ISTOTNE
-  praktycznie, potwierdzone INTERPRETACJĄ KIS z 30.05.2025): JEŻELI
+  praktycznie, potwierdzone INTERPRETACJĄ KIS z 30.05.2025,
+  0114-KDIP1-3.4012.336.2025.2.KP): JEŻELI
   bon MPV NIGDY nie zostanie ZREALIZOWANY (np. UTRACI ważność, KLIENT
   go NIE wykorzysta) — ŚRODKI pieniężne OTRZYMANE od klienta PRZY
   emisji NIE STANOWIĄ kwoty Z tytułu czynności PODLEGAJĄCEJ

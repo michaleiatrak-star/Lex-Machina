@@ -115,7 +115,7 @@ przez ten punkt przepuścić**.
 | 13 | jazdy lokalne pojazdem niebędącym własnością pracodawcy | ryczałt albo stawka za 1 km + **ewidencja przebiegu** | ❌ |
 | 14 | zwrot kosztów przeniesienia służbowego | do kwoty zwolnionej z PIT | ❌ |
 | 15 | diety i należności z podróży służbowej | do wysokości z przepisów o sferze budżetowej | ❌ |
-| 16 | praca za granicą u polskiego pracodawcy | równowartość diety, **PODŁOGA: nie niżej niż przeciętne wynagrodzenie (art. 19 ust. 1 usus)** | ⚠️ tylko delegowanie |
+| 16 | praca za granicą u polskiego pracodawcy | równowartość diety — **tylko gdy przychód pracownika jest wyższy niż przeciętne wynagrodzenie**; przy niższym wyłączenie nie działa (nie dotyczy też osób z art. 18 ust. 12 usus); **PODŁOGA: nie niżej niż przeciętne wynagrodzenie (art. 19 ust. 1 usus)** | ⚠️ tylko delegowanie |
 | 16a | dodatek walutowy nauczycieli za granicą | podmiotowo wąskie | ❌ |
 | 17 | dodatki dewizowe marynarzy | **75 %** dodatków | ❌ |
 | 18 | dodatek za rozłąkę, strawne | do wysokości diet krajowych | ❌ |

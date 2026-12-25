@@ -44,6 +44,8 @@ PRÓG PODSTAWOWY (zamawiający KLASYCZNI): 170 000 zł
   w życie 1.01.2026 — ✅ potwierdzone drugą weryfikacją 2026-07-18)
 PROGI UNIJNE — RÓŻNE dla różnych kategorii zamawiających:
   Zamawiający KLASYCZNI: niższy próg unijny
+  ⚠️ Zamówienia SEKTOROWE, w dziedzinach OBRONNOŚCI/BEZPIECZEŃSTWA oraz zamawiający SUBSYDIOWANI:
+    ustawę stosuje się DOPIERO od progów unijnych, nie od 170 000 zł (art. 2 ust. 1 pkt 2–4)
   Zamawiający SEKTOROWI oraz w dziedzinach OBRONNOŚCI/BEZPIECZEŃSTWA:
     WYŻSZY próg unijny (ten sam co dla siebie nawzajem — patrz
     `mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna.md`)
@@ -169,6 +171,8 @@ zamówienia udzielanego w częściach to ŁĄCZNA wartość części. Wyjątek (
 części poniżej 80 000 euro (dostawy, usługi) albo 1 000 000 euro (roboty) można stosować
 przepisy właściwe dla jej wartości, jeżeli łączna wartość takich części nie przekracza 20%
 wartości zamówienia. Zamówienia powtarzające się i odnawialne — art. 35.
+Wartość ustala się najwcześniej 3 miesiące (dostawy, usługi) albo 6 miesięcy (roboty budowlane) przed
+wszczęciem postępowania, a przy zmianie okoliczności koryguje się ją przed wszczęciem (art. 36).
 
 ---
 
@@ -243,7 +247,8 @@ PRZESŁANKA ODRĘBNA, KARNA (art. 56 ust. 3) — PRAWOMOCNE SKAZANIE za przestę
 
 **Procedura (art. 56 ust. 4 i n.):**
 ```
-□ Osoby objęte art. 56 ust. 1 SKŁADAJĄ OŚWIADCZENIE dotyczące istnienia
+□ Osoby objęte art. 56 ust. 1 SKŁADAJĄ OŚWIADCZENIE (forma pisemna, pod
+  rygorem odpowiedzialności karnej za fałszywe oświadczenie) dotyczące istnienia
   albo BRAKU konfliktu interesów
 □ Termin: oświadczenie o ISTNIENIU konfliktu — NIEZWŁOCZNIE po powzięciu
   wiadomości; o BRAKU konfliktu — NIE PÓŹNIEJ niż przed zakończeniem
@@ -330,7 +335,8 @@ konkretnej, użytecznej treści:
   zamówienia i wskazanie OKOLICZNOŚCI uzasadniających jego zastosowanie
   (przy trybach niekonkurencyjnych — kluczowe dla kontroli legalności).
 □ Art. 74 — protokół jest JAWNY i udostępniany na wniosek; oferty z załącznikami — niezwłocznie
-  po otwarciu, nie później niż w 3 DNI; pozostałe załączniki — po wyborze oferty albo
+  po otwarciu, nie później niż w 3 DNI; wnioski o dopuszczenie — od dnia
+  poinformowania o wynikach ich oceny; pozostałe załączniki — po wyborze oferty albo
   unieważnieniu postępowania.
 □ Art. 78 — przechowywanie protokołu z załącznikami: 4 LATA od zakończenia postępowania;
   gdy umowa obowiązuje dłużej niż 4 lata — przez cały okres jej obowiązywania (ust. 4).

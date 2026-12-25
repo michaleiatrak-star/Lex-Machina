@@ -154,7 +154,12 @@ NIE ma dziś obowiązkowego wpisu na listę, sądu dyscyplinarnego ani
 architekta/inżyniera budownictwa. Planista przestrzenny działa na podstawie
 wykształcenia (zwykle gospodarka przestrzenna/urbanistyka) i — jeśli pracuje
 dla gminy/biura projektowego — na zasadach ogólnych prawa pracy/cywilnego,
-NIE na zasadach korporacyjnych. Sprawdź jednak, czy w MIĘDZYCZASIE (po
+NIE na zasadach korporacyjnych. Projekty planów (plan zagospodarowania
+przestrzennego województwa, plan ogólny gminy, plan miejscowy) może jednak
+sporządzać tylko osoba spełniająca jeden z warunków art. 5 UPZP (t.j. Dz.U.
+2026 poz. 538): dawne uprawnienia urbanistyczne, dyplom studiów z architektury,
+urbanistyki lub gospodarki przestrzennej, inne studia wyższe + podyplomowe
+z tego zakresu albo odpowiednie kwalifikacje z UE/EOG/Szwajcarii. Sprawdź jednak, czy w MIĘDZYCZASIE (po
 2026-06-14) nie przywrócono samorządu urbanistów — web_search przed
 powołaniem.
 ```

@@ -13,7 +13,7 @@
 |---|---|
 | art. 2 pkt 2 | **bezskuteczność egzekucji**: w ostatnich 2 miesiącach nie wyegzekwowano pełnej należności (bieżące i zaległe); także brak możliwości egzekucji za granicą |
 | art. 2 pkt 8 | okres świadczeniowy **1 października – 30 września** |
-| art. 2 pkt 9–12 | organ właściwy wierzyciela / dłużnika = wójt, burmistrz, prezydent miasta; osoba uprawniona = ma tytuł wykonawczy (wyrok, zabezpieczenie, ugoda sądowa lub przed mediatorem) |
+| art. 2 pkt 9–12 | organ właściwy wierzyciela / dłużnika = wójt, burmistrz, prezydent miasta; osoba uprawniona = uprawniona do alimentów **od rodzica**, ma tytuł wykonawczy (wyrok, zabezpieczenie, ugoda sądowa lub przed mediatorem) |
 | art. 9 ust. 1–1a | do **18 lat**, w nauce do **25 lat**, bezterminowo przy **znacznym stopniu niepełnosprawności**; ukończenie studiów w trakcie ostatniego roku — do końca tego roku studiów, nie dłużej niż do 25 lat; tylko obywatele polscy i cudzoziemcy z art. 1a, zamieszkali w Polsce |
 | art. 9 ust. 2 | **kryterium dochodowe** na osobę w rodzinie (kwota z ustawy, waloryzowana co 3 lata od 1 października; wysokość ogłasza obwieszczenie w MP do 31 stycznia tego roku — sprawdź aktualną) |
 | art. 9 ust. 2a–2b | przekroczenie kryterium → **„złotówka za złotówkę”** (pomniejszenie); poniżej 100 zł nie wypłaca się |

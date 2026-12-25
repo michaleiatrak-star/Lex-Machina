@@ -45,7 +45,8 @@ deadline_1m  = data_wpływu + 1 miesiąc  (wg reguły wyżej)
    wpływ 15.03 → deadline 15.04
 deadline_3m  = data_wpływu + 3 miesiące (przedłużenie: +2 miesiące, art. 12 ust. 3)
 
-⛔ WARUNEK PRZEDŁUŻENIA: o przedłużeniu i jego PRZYCZYNACH poinformuj osobę
+⛔ WARUNEK PRZEDŁUŻENIA: tylko z uwagi na skomplikowany charakter żądania lub liczbę żądań;
+   o przedłużeniu i jego PRZYCZYNACH poinformuj osobę
    W CIĄGU PIERWSZEGO miesiąca (przed deadline_1m). Po deadline_1m przedłużenie
    nie jest już dostępne.
 

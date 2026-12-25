@@ -48,7 +48,10 @@ Aktywność: przy wariancie „w pracy” łączna podstawa składek obojga co n
          wynagrodzenia, a każdego z nich co najmniej 50% (30% — przedsiębiorcy z art. 10 ust. 1 pkt 2);
          osoba samodzielnie wychowująca — sama co najmniej 100% (art. 10 ust. 1–2)
 Wniosek: do ZUS wyłącznie elektronicznie — profil ZUS, bank/SKOK albo system ministra ds. rodziny (art. 33 ust. 1);
-         prawo od miesiąca wniosku, bez wyrównania wstecz; „w żłobku” od rozpoczęcia opieki, gdy wniosek
+         prawo od miesiąca wniosku, bez wyrównania wstecz; wyjątki od 2026-09-09: po odmowie
+         wniosek o inne świadczenie „aktywny rodzic” w 14 dni od ostateczności decyzji → od miesiąca
+         pierwszego wniosku (art. 49a), po śmierci osoby z przyznanym świadczeniem wniosek w 3 miesiące
+         → od dnia śmierci (art. 49b); „w żłobku” od rozpoczęcia opieki, gdy wniosek
          złożono w 2 miesiące (art. 47); zmianę danych zgłoś w 7 dni (art. 46 ust. 1)
 Wykluczenia: „w pracy” nie przysługuje na dziecko objęte opieką żłobka, klubu dziecięcego,
          przedszkola albo dziennego opiekuna (art. 9 ust. 1); inne — art. 12, 16

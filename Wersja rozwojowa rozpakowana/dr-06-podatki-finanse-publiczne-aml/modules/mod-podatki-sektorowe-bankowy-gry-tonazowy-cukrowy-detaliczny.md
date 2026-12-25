@@ -46,7 +46,8 @@ PRZEDMIOT: NADWYŻKA sumy wartości AKTYWÓW podatnika (wg zasad
   współzależnych od jednego podmiotu lub grupy (art. 5 ust. 2 i 3);
   dla banków i SKOK (4 mld, ust. 1) ustawa tego nie przewiduje
 
-POMNIEJSZENIA podstawy: fundusze WŁASNE, aktywa w SKARBOWYCH papierach
+POMNIEJSZENIA podstawy: fundusze WŁASNE (banki, oddziały i SKOK —
+  art. 5 ust. 4 i 6; nie ubezpieczyciele ani instytucje pożyczkowe), aktywa w SKARBOWYCH papierach
   wartościowych (dla banków/SKOK), nabyte obligacje BFG i kredyty/pożyczki
   udzielone BFG (banki, SKOK i ubezpieczyciele — art. 5 ust. 11), wartość aktywów PPK (dla zakładów ubezpieczeń)
 
@@ -59,7 +60,8 @@ STAWKA (art. 7):
       i instytucje pożyczkowe — nadal 0,0366% (art. 7 pkt 1)
 
 ZWOLNIENIA: banki PAŃSTWOWE, podatnicy objęci PROGRAMEM/PLANEM
-  postępowania naprawczego, podatnicy wobec których KNF wydała
+  postępowania naprawczego (bank z wdrożonym planem naprawy — tylko gdy zaistniały
+  okoliczności z art. 142 ust. 2 Prawa bankowego; warunki — art. 11), podatnicy wobec których KNF wydała
   określone decyzje nadzorcze
 
 PŁATNOŚĆ: miesięcznie, do 25. dnia miesiąca następującego po miesiącu
@@ -204,7 +206,8 @@ KARY PIENIĘŻNE (Rozdział 10, art. 89-91) — ODRĘBNY od podatku
   mechanizm SANKCYJNY: gry na automatach bez koncesji/zezwolenia —
   100 tys. zł od KAŻDEGO automatu, tyle samo posiadacz lokalu
   gastronomicznego, handlowego lub usługowego z niezarejestrowanym
-  automatem; inne gry — 5-krotność opłaty; członek zarządu — do
+  automatem; inne gry — 5-krotność opłaty; urządzający grę
+  objętą monopolem państwa — do 500 tys. zł (ust. 1 pkt 8, ust. 4 pkt 7); członek zarządu — do
   100 tys. zł; UCZESTNIK nielegalnej gry — 100% wygranej (art. 89
   ust. 1, 3, 4). Nakłada naczelnik urzędu CELNO-SKARBOWEGO, płatność
   w 7 dni od ostateczności decyzji (art. 90) — ISTOTNE przy SPRAWACH karnoskarbowych
@@ -268,7 +271,8 @@ PODMIOT I ZAKRES PRZEDMIOTOWY (art. 3): opodatkowaniu PODLEGAJĄ
 
 DEFINICJA PRZEDSIĘBIORCY ŻEGLUGOWEGO (art. 2 pkt 3a): osoba FIZYCZNA,
   osoba PRAWNA i SPÓŁKA (o KTÓREJ mowa W art. 1 ust. 3 pkt 1 i 1a
-  ustawy o CIT), która:
+  ustawy o CIT), a także wspólnik spółki cywilnej/jawnej (lit. b)
+  i przedsiębiorca zagraniczny (lit. c) na zasadach tego przepisu, która:
   □ we WŁASNYM imieniu UPRAWIA żeglugę statkiem WŁASNYM lub CUDZYM
     ORAZ posiada WAŻNY Dokument ZGODNOŚCI, LUB
   □ JEST właścicielem statku, ale NIE uprawia RÓWNOCZEŚNIE we
@@ -326,7 +330,7 @@ WYBÓR OPODATKOWANIA — OŚWIADCZENIE (art. 9): wybór NASTĘPUJE przez
   — W tym okresie NIE JEST możliwa ZMIANA formy opodatkowania. ⭐
   NAJDŁUŻSZY okres związania WYBOREM spośród wszystkich MECHANIZMÓW
   opcjonalnych zidentyfikowanych W tym module VAT/CIT (dla PORÓWNANIA:
-  grupa VAT — BRAK sztywnego minimum, TAKSÓWKI VAT — 12 miesięcy,
+  grupa VAT — co najmniej 3 lata (art. 15a VAT), TAKSÓWKI VAT — 12 miesięcy,
   WSTO/TBE — 2 lata, ROLNIK ryczałtowy — 3 lata) — ⭐⭐ KLUCZOWE PRZY
   doradztwie STRATEGICZNYM: decyzja O wyborze podatku TONAŻOWEGO ma
   CHARAKTER DŁUGOTERMINOWY i WYMAGA szczególnie STARANNEJ analizy
@@ -487,14 +491,14 @@ SANKCJA ZA BRAK TERMINOWEJ ZAPŁATY (art. 12i): organ w drodze DECYZJI
 ORGAN WŁAŚCIWY: naczelnik urzędu skarbowego według miejsca zamieszkania
   albo siedziby podmiotu obowiązanego do zapłaty (art. 12e ust. 5).
 
-ORZECZNICTWO: sądy administracyjne (potwierdzenie w źródle EY Polska,
-  2026) akcentują, że opłata NIE MOŻE dotyczyć cukrów WYSTĘPUJĄCYCH
-  W NAPOJU NATURALNIE (tylko cukrów DODANYCH) — istotny argument
-  obronny przy sporach klasyfikacyjnych dot. napojów z naturalną
-  zawartością cukru bliską progowi 5 g/100 ml. ⚠️ [NIEWERYFIKOWANE
-  DO KONKRETNEJ SYGNATURY] — przy powoływaniu w piśmie procesowym
-  wyszukaj i potwierdź konkretny wyrok NSA/WSA na orzeczenia.nsa.gov.pl
-  zamiast cytować z tej ogólnej wzmianki.
+ORZECZNICTWO: NSA, wyrok z 23.08.2023, III FSK 189/23 (prawomocny; tak też
+  III FSK 1278/22 i III FSK 1480/22 powołane w jego uzasadnieniu) — przy
+  wyliczaniu opłaty z art. 12f pomija się substancje występujące w napoju
+  naturalnie, także cukry z dodanego soku lub koncentratu.
+  ⚠️ Dyrektor KIS nadal liczy WSZYSTKIE cukry w napoju (np. interpretacja
+  0111-KDSB1-1.4019.12.2026.2.MCW z 12.08.2026) — pominięcie cukrów
+  naturalnych oznacza ryzyko sporu; przed rozliczeniem wystąp o własną
+  interpretację i w razie potrzeby zaskarż ją do WSA.
 
 CEL: instrument POLITYKI ZDROWOTNEJ (ograniczenie spożycia cukru), nie
   wyłącznie fiskalny — 96,5% opłaty i opłaty dodatkowej to przychód NFZ,
@@ -535,7 +539,7 @@ PODSTAWA: ustawa z 6.07.2016 r. o podatku od sprzedaży detalicznej.
   ⛔ NIE MYL z podatkiem od nadzwyczajnych zysków ze zbycia paliw
   ciekłych (windfall tax) ani z projektem UD417 (opłata cukrowa) —
   to TRZY odrębne, niepowiązane tematy, każdy z inną historią
-  legislacyjną (patrz MAPA-AKTOW.md, wiersz "FAKT NEGATYWNY").
+  legislacyjną (podatek od paliw — część F niżej, Dz.U. 2026 poz. 1287).
 
 PRZEDMIOT I PODMIOT (uzupełnione, potwierdzone w 3+ źródłach):
   □ Podatnikami są: osoby prawne, osoby fizyczne, jednostki
@@ -626,7 +630,8 @@ STAWKA (art. 8): 60% podstawy; podatnik niewytwarzający paliw (tylko obrót z z
   podatek nie wyższy niż 50% dochodu z działalności (PIT) / ze źródeł innych niż zyski
   kapitałowe (CIT) / zysku netto, przypadającego proporcjonalnie na rok podatkowy.
 ZALICZKI (art. 9): miesięczne, narastająco, do 25. dnia następnego miesiąca; pierwsza
-  za 1.03–31.10.2026 (płatna do 25.11.2026). Zeznanie i dopłata: do 31.12.2027.
+  za 1.03–31.10.2026 (płatna do 25.11.2026). Zeznanie i dopłata: do 31.12.2027,
+  a przy wcześniejszym zaprzestaniu działalności — zeznanie najpóźniej w dniu zaprzestania.
   Nadpłata: zwrot w 3 mies. od zeznania (2 mies. od wniosku z korektą,
   nie wcześniej niż 3 mies. od zeznania).
 KUP: podatek NIE jest kosztem uzyskania przychodów — art. 52zu PIT, art. 38zb CIT.

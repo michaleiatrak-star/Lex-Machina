@@ -401,10 +401,11 @@ zasygnalizowanych luk W tym module, dotąd CAŁKOWICIE nieobecna
   SPORZĄDZA protokół Z każdej czynności POSTĘPOWANIA mającej
   ISTOTNE znaczenie — MUSI wynikać KTO/kiedy/gdzie/JAKICH
   czynności DOKONAŁ — protokół ODCZYTUJE się WSZYSTKIM obecnym,
-  KTÓRZY powinni GO podpisać — ⭐ POTWIERDZONE wyrokiem WSA
-  Gorzów Wlkp. (27.02.2019, sygn. II SA/Go 755/18; potwierdzone wtórnie:
-  adwokat-sobolewski.pl, 2026-12-23; CBOSA niedostępna): ODMOWA lub
-  BRAK podpisu JAKIEJKOLWIEK osoby — NALEŻY omówić W protokole
+  KTÓRZY powinni GO podpisać — ODMOWĘ lub BRAK podpisu
+  KTÓREJKOLWIEK osoby NALEŻY omówić W protokole (art. 68 § 2); notatka
+  przedstawicieli jednej strony NIE zastępuje protokołu podpisanego przez
+  wszystkich uczestników (WSA Gorzów Wlkp., 27.02.2019, II SA/Go 755/18;
+  pełny tekst: anylawyer.com, 2026-12-25)
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 89-96 (e-prawnik.pl, lexlege.pl, arslege.pl,

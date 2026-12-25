@@ -1,7 +1,7 @@
 43cffddd91b01e54a9f95261f47d4f6d1883bfb9e10cfa33030860d1d984707a  ./JURYSDYKCJA.md
 6253be0043954c57e488b901bca7bd6d99380d324a38610baa0db18b6d0f37a4  ./NOTICE
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
-fe00801cf1c4f32a0dcf1e27022f3895c7d24c838b2553718e65ee3db19d4754  ./ROUTING-MAP.md
+bb43299c9306345bc1eb7086516f33fbc6d41159c73c1d2f2d3b2e681782282c  ./ROUTING-MAP.md
 3cb5f91a938eb24ae20d8bf192311741cc98d2214181f4593310d08555a0bf80  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
@@ -19,7 +19,7 @@ bee5d523153174fdbabce4f5fd3492114e0fd4f742b4a800300d58f8fab30bf6  ./krajowe/anal
 ec60a236d40d571d3979f944b5ff782a2329c14f8df69c8a136e2b66f6e104fa  ./krajowe/analizator-umow-v1/references/mod-J9a-kod-ai.md
 2e78cb4c435948b18df7dd11cd91716983598cc5142c2289ab9859fd91467ea5  ./krajowe/analizator-umow-v1/references/mod-MA-transakcje.md
 0bfba39b560bd4c91fef767ac2facb9cda10234a0ea17561a33ef8b299ca938a  ./krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md
-f3d81a15b07b55c92b1972e7521e3b408e484ff43ee35bbc18b3e9c69ef82c4e  ./krajowe/analizator-umow-v1/references/mod-shared-fm-hardship.md
+fc91e521947b11fa19433e2453222cc30272b9ed130fec5d4ee9e3299a7e5d08  ./krajowe/analizator-umow-v1/references/mod-shared-fm-hardship.md
 2512a179a2fafbeae7388c46e27e627371edccfd62dae8507f3c20599a685d27  ./krajowe/analizator-umow-v1/references/mod-shared-orzecznictwo-umow.md
 32c339dc0cc023e1d4798f5f60e2627ad1eefbec8e4e2ac2cd14d07a35cef4c2  ./krajowe/analizator-umow-v1/references/mod-shared-rodo.md
 84386ca28cf8778f26ed863472ca371a6973fb74360e47bae88bab73df749f91  ./krajowe/analizator-umow-v1/references/slownik-pojec.md
@@ -89,7 +89,7 @@ a690f4c22fb1f41454ab9c55d824b6a39ef22cff30793f96780de0038c60c02b  ./krajowe/shar
 d19677b406c707acdebbc42d30c676ca553acce594a5205e8d9a8e4ad3feb793  ./krajowe/shared/orka-bas-leksykon/czesc-03-cywilne-niepelnosprawnosc.md
 3150006613759942d1dd0ceb8c7903a30f9c32a5f1ebc73854b10ce29048745e  ./krajowe/shared/orka-bas-leksykon/czesc-04-karne.md
 e01a8158b7bba178f95b6ba002913a8ef717a5a3a2d92a6ded958d6c3fb4ca27  ./krajowe/shared/orka-bas-leksykon/czesc-05-kandydaci-prawa-obywatelskie-sporne.md
-e8b28ec39f4083ff7e3cf05c61fadf84f06add18809ad2c445e83cc714699852  ./krajowe/shared/orka-bas-leksykon/czesc-06-priorytety-P1.md
+f7f2f2e98ee4327ef320e0eedc19f3e60b4c2e62198dd0ffaa8bca9b31ea8323  ./krajowe/shared/orka-bas-leksykon/czesc-06-priorytety-P1.md
 a895a7368bdd2f812baa9da0c03719ba72e4252cdf92e15d1bdc3dce5cfcfbd9  ./krajowe/shared/orka-bas-leksykon/czesc-07-priorytety-P2-bas-v18.md
 5bc6070f330bbda2fa8433dbe03752eca643c569eaa1a13b895a8cfd091f600d  ./krajowe/shared/orka-bas-leksykon/czesc-08-praktyka-prawnicza.md
 2a03151082e5c6144c00beb513c007201cdd45cc9e99dd0ef48ad00ecc607a04  ./krajowe/shared/terminy.md

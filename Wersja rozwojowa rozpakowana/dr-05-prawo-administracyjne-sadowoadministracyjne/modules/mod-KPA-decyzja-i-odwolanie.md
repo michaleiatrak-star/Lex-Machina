@@ -302,7 +302,9 @@ tej instytucji
     postanowienia — JEDNAK organ, KTÓRY je WYDAŁ, MOŻE wstrzymać
     jego WYKONANIE, gdy uzna TO za uzasadnione — ⭐ RÓŻNICA
     względem ODWOŁANIA od decyzji, GDZIE zasadą jest WSTRZYMANIE
-    wykonania (art. 130, patrz mapa POSTĘPOWANIA wyżej)
+    wykonania (art. 130 § 1–2; NIE dotyczy decyzji Z rygorem
+    natychmiastowej wykonalności — art. 108 — ANI wykonalnej
+    natychmiast Z mocy ustawy, § 3)
   → art. 144: W sprawach NIEUREGULOWANYCH w TYM rozdziale — DO
     zażaleń MAJĄ odpowiednie ZASTOSOWANIE przepisy DOTYCZĄCE
     odwołań (powiązanie Z sekcją 3d WYŻEJ)

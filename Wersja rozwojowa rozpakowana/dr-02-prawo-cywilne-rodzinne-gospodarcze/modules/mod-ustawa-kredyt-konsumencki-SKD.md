@@ -77,7 +77,7 @@ Temat dynamiczny: linia TSUE/SN zmienia się w tygodniach. Orzeczenia w tym modu
 | art. 36b | odroczenie spłaty w 120 dni od wypłaty — koszty odroczenia wliczane do limitu |
 | art. 36c | kolejne kredyty w 120 dni od wypłaty pierwszego — limit liczony od pierwszego kredytu, koszty sumowane |
 
-Powiązane, poza katalogiem art. 45: art. 37 (harmonogram na wniosek; ust. 2 pkt 1 — rata z wyodrębnieniem kapitału, odsetek i innych kosztów), art. 53 (odstąpienie w 14 dni; ust. 2 — przy braku elementów z art. 30 termin biegnie od ich dostarczenia).
+Powiązane, poza katalogiem art. 45: art. 37 (harmonogram na wniosek; ust. 2 pkt 1 — rata z wyodrębnieniem kapitału, odsetek i innych kosztów), art. 49 (wcześniejsza spłata — obniżenie całkowitego kosztu kredytu za skrócony okres, także o koszty poniesione przed spłatą; TSUE C-383/18: wszystkie koszty), art. 53 (odstąpienie w 14 dni; ust. 2 — przy braku elementów z art. 30 termin biegnie od ich dostarczenia).
 
 ---
 

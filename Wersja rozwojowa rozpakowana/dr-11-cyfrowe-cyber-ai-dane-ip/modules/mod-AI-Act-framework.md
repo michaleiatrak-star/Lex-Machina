@@ -320,7 +320,7 @@ Obowiązki dostawców GPAI:
 
 ```
 Systemy zakazane (art. 5):         do 35 mln EUR lub 7% globalnego obrotu
-Systemy wysokiego ryzyka (narusz.): do 15 mln EUR lub 3% globalnego obrotu
+Systemy wysokiego ryzyka (narusz.) i przejrzystość (art. 50): do 15 mln EUR lub 3% globalnego obrotu
 Podanie nieprawdziwych informacji:  do 7,5 mln EUR lub 1% globalnego obrotu
 Przedsiębiorstwo: górną granicą jest kwota WYŻSZA z dwóch; MŚP i start-up: NIŻSZA (ust. 6);
 mała spółka o średniej kapitalizacji: NIŻSZA przy karach z ust. 4 i 5 (ust. 6a)
@@ -345,7 +345,8 @@ organ:
     unijnego maksimum
   → PIASKOWNICE REGULACYJNE: MŚP mogą BEZPŁATNIE testować technologie
     AI w kontrolowanym środowisku regulacyjnym
-  → Postępowanie w sprawie kary: JEDNOINSTANCYJNE — odwołanie
+  → Postępowanie w sprawie kary: JEDNOINSTANCYJNE — odwołanie (tak samo od decyzji
+    o naruszeniu z art. 62 ust. 1 i nakazu z art. 63 ust. 2 — art. 65 ust. 2 ustawy)
     do Sądu Okręgowego w Warszawie (Sąd Ochrony Konkurencji i Konsumentów,
     SOKiK) ZA POŚREDNICTWEM KRiBSI, w terminie MIESIĄCA od doręczenia (art. 109
     ustawy, art. 479⁸⁸ᵇ KPC); zażalenie na postanowienie — TYDZIEŃ (art. 479⁸⁸ⁱ);

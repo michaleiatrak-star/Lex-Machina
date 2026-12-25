@@ -54,7 +54,11 @@ Opłata:             brak → wezwanie do uiszczenia w terminie tygodniowym (art
                     radcy lub rzecznika patentowego przy opłacie stałej/stosunkowej — zwrot BEZ wezwania,
                     opłata w tydzień od doręczenia zarządzenia o zwrocie (art. 130² § 1–2)
 Pełnomocnik:        Dołączyć pełnomocnictwo oryginał lub odpis poświadczony
-Odpisy:             Tyle egzemplarzy ile stron + 1 dla sądu (art. 128 KPC)
+Odpisy:             Pismo dla sądu + odpis pisma i załączników dla każdego uczestnika; gdy załączników nie złożono
+                    w oryginale — jeszcze po jednym odpisie do akt (art. 128 § 1 KPC)
+Portal Informacyjny: od 1.03.2027 adwokat, radca, rzecznik patentowy, Prokuratoria Generalna i prokurator wnoszą pisma
+                    z art. 125¹ § 2 KPC (m.in. apelacja, zażalenie, wniosek o uzasadnienie, klauzula) przez Portal;
+                    wniesione inaczej są bezskuteczne (art. 125³ § 1; wyjątek art. 125²)
 ```
 
 ## Połącz z

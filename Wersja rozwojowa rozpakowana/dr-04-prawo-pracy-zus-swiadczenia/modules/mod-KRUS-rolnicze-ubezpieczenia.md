@@ -44,7 +44,8 @@ Ubezpieczenie społeczne rolników (emerytalno-rentowe, wypadkowe, chorobowe i m
 □ Czy rolnik podlega KRUS czy ZUS? → ustal warunki podlegania
 □ Jaki rodzaj świadczenia: emerytura rolnicza / renta rolnicza z tytułu niezdolności do pracy / zasiłek chorobowy / jednorazowe odszkodowanie za wypadek?
 □ Data doręczenia decyzji KRUS → OBLICZ TERMIN 1 MIESIĄCA na odwołanie
-□ Czy od orzeczenia lekarza rzeczoznawcy KRUS odwołano się do komisji lekarskiej (art. 46 ust. 1)?
+□ Czy od orzeczenia lekarza rzeczoznawcy KRUS odwołano się do komisji lekarskiej (art. 46 ust. 1)
+  w 14 dni od doręczenia wypisu orzeczenia (§ 15 ust. 1 rozporządzenia, Dz.U. 2005 poz. 46)?
   Bez tego sąd odrzuci odwołanie oparte tylko na zarzutach do orzeczenia (KPC art. 477⁹ § 3¹ i § 3³)
 □ Czy rolnik prowadzi jednocześnie działalność gospodarczą albo ma zlecenie? → art. 5a i 5b (sekcja 3)
 ```
@@ -122,6 +123,9 @@ z działalnością rolniczą albo w związku z nimi:
   → na terenie gospodarstwa rolnego lub domowego bezpośrednio z nim związanego (pkt 1)
   → w drodze z mieszkania do gospodarstwa i z powrotem (pkt 2)
   → poza gospodarstwem, przy zwykłych czynnościach rolniczych, oraz w drodze do nich i z powrotem (pkt 3–4)
+
+Zgłoszenie wypadku do KRUS: bez zbędnej zwłoki, najpóźniej w 6 miesięcy (art. 45 ust. 1); zwłoka jest oceniana
+przy ustalaniu prawa do odszkodowania (ust. 3).
 
 Świadczenia z ubezpieczenia wypadkowego (art. 9): jednorazowe odszkodowanie i zasiłek chorobowy.
 Renta rolnicza i rodzinna należą do ubezpieczenia emerytalno-rentowego; przy wypadku wystarcza jakikolwiek

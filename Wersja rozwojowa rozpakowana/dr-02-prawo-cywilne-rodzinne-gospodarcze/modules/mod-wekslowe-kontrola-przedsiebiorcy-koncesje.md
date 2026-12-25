@@ -98,7 +98,7 @@ WEKSEL WŁASNY (art. 101) — analogiczne elementy, BEZ trasata (bo
 ```
 □ Suma wekslowa zapisana JEDNOCZEŚNIE liczbami i literami — w razie
   RÓŻNICY, ważna jest suma napisana LITERAMI
-□ Suma napisana KILKAKROTNIE literami (różne kwoty) — w razie różnicy,
+□ Suma napisana KILKAKROTNIE literami albo KILKAKROTNIE liczbami (różne kwoty) — w razie różnicy,
   weksel ważny na sumę MNIEJSZĄ
 ```
 
@@ -144,7 +144,10 @@ WEKSEL WŁASNY (art. 101) — analogiczne elementy, BEZ trasata (bo
   protestu"/"bez kosztów", która NIE zwalnia od przedstawienia weksla
   w terminie ani od zawiadomienia — art. 46)
 □ ⭐ TERMIN: protest z powodu niezapłacenia — w jednym z DWÓCH dni
-  powszednich po dniu płatności (art. 44); zawiadomienie indosanta i
+  powszednich po dniu płatności (art. 44); ⚠️ weksel ZA OKAZANIEM (także
+  bez oznaczenia terminu płatności) — przedstawienie i protest w ciągu
+  ROKU od wystawienia, chyba że termin skrócono lub wydłużono
+  (art. 34, 44); zawiadomienie indosanta i
   wystawcy — 4 dni powszednie po proteście (art. 45)
 □ Bez protestu (gdy wymagany) — utrata prawa regresu wobec osób
   ZOBOWIĄZANYCH ZWROTNIE (choć NIE wobec głównego dłużnika — akceptanta/
@@ -199,7 +202,10 @@ zbogacenia przeciw wystawcy i akceptantowi, 3 lata od wygaśnięcia, art. 76)
 □ SĄDOWE DOCHODZENIE roszczeń wekslowych — POSTĘPOWANIE NAKAZOWE
   (art. 485 i n. KPC) — SZYBSZA ścieżka niż zwykły proces, sąd wydaje
   nakaz zapłaty na podstawie należycie wypełnionego weksla, którego prawdziwość i treść nie
-  nasuwają wątpliwości (art. 485 § 2 KPC; weksel to dokument PRYWATNY, papier wartościowy) —
+  nasuwają wątpliwości (art. 485 § 2 KPC; weksel to dokument PRYWATNY, papier wartościowy).
+  ⛔ Do pozwu ORYGINAŁ weksla; pozwany osoba fizyczna — oświadczenie, czy
+  roszczenie wynika z umowy z konsumentem (brak po wezwaniu = zwrot pozwu,
+  § 4); dłużnik KONSUMENT — także umowa z deklaracją wekslową (§ 2) —
   patrz `mod-KPC-egzekucja-windykacja.md`
 ```
 
@@ -207,7 +213,8 @@ zbogacenia przeciw wystawcy i akceptantowi, 3 lata od wygaśnięcia, art. 76)
 
 ```
 □ Czy dokument zawiera WSZYSTKIE elementy konieczne (art. 1 lub 101) —
-  brak jednego = to NIE jest weksel w rozumieniu ustawy
+  brak jednego = to NIE jest weksel w rozumieniu ustawy, z wyjątkami
+  art. 2 i 102 (termin płatności, miejsce płatności, miejsce wystawienia)
 □ Czy to weksel TRASOWANY czy WŁASNY — różne strony/mechanizm
 □ Czy weksel był IN BLANCO — sprawdź treść DEKLARACJI WEKSLOWEJ, czy
   wypełnienie było zgodne z jej warunkami (częsty spór sądowy)
@@ -319,8 +326,9 @@ administracyjnym, podatkowym, karnym ani karnym skarbowym dotyczącym przedsięb
 □ Czy przedsiębiorca prowadzi KSIĄŻKĘ KONTROLI i czy organ dokonał w
   niej wymaganego wpisu
 □ Czy istnieją podstawy do SPRZECIWU wobec konkretnych czynności
-  kontrolnych — sprawdź, czy to nie jeden z przypadków WYŁĄCZAJĄCYCH
-  możliwość sprzeciwu
+  kontrolnych (art. 59 ust. 1); powołanie się organu na wyjątki z ust. 5a
+  (np. przeciwdziałanie przestępstwu) NIE odbiera sprzeciwu, tylko nie
+  wstrzymuje on czynności
 □ Czy klient poniósł SZKODĘ wskutek kontroli prowadzonej z naruszeniem
   przepisów — rozważ roszczenie odszkodowawcze
 ```

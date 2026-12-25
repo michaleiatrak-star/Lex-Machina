@@ -76,7 +76,7 @@ linia orzecznicza SN (przesłanki sporne: długotrwałość, uporczywość, wzor
 |---|---|---|---|
 | Zadośćuczynienie LUB odszkodowanie za mobbing (od 5.11.2026) | art. 94³ § 11 KP (2026/1046) | Mobbing (bez wymogu rozstroju zdrowia ani rozwiązania umowy); regres pracodawcy do sprawcy — § 12 | zadośćuczynienie ≥ 6× minimalne wynagrodzenie |
 | Zadośćuczynienie / odszkodowanie za mobbing — do 4.11.2026 | art. 94³ § 3 / § 4–5 KP w brzmieniu dotychczasowym | zadośćuczynienie: mobbing + rozstrój zdrowia; odszkodowanie: doznanie mobbingu **lub** rozwiązanie umowy wskutek mobbingu | brak / min. wynagrodzenie |
-| Zadośćuczynienie lub odszkodowanie za dyskryminację | art. 18³d § 1 KP | Naruszenie zasady równego traktowania | od 5.11.2026: zadośćuczynienie ≥ min. wynagrodzenie, przy wielokrotnym naruszeniu ≥ 3× (§ 1–3), odszkodowanie bez minimum; do 4.11.2026: tylko odszkodowanie ≥ min. wynagrodzenie |
+| Zadośćuczynienie lub odszkodowanie za dyskryminację | art. 18³d § 1 KP | Naruszenie zasady równego traktowania | od 5.11.2026: zadośćuczynienie ≥ min. wynagrodzenie, przy wielokrotnym naruszeniu ≥ 3× (§ 1–3; wielokrotne to także jednokrotne z wielu przyczyn jednocześnie), odszkodowanie bez minimum; do 4.11.2026: tylko odszkodowanie ≥ min. wynagrodzenie |
 
 (KOREKTA 2026-12-16: tabela podawała wyłącznie brzmienie sprzed 2026/1046 — „art. 94³ §3 … Mobbing + rozstrój zdrowia … brak limitu dolnego”. Brzmienie nowe stosuje się także do nękania rozpoczętego przed 5.11.2026 i trwającego po tej dacie — art. 3 ustawy 2026/1046; t.j. 2026/1245.)
 

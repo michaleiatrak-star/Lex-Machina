@@ -253,11 +253,15 @@ ZGŁASZANIE INCYDENTU POWAŻNEGO (art. 11 ust. 1 pkt 4–4c KSC w brzmieniu od 3
     i sprawozdań okresowego, z postępu i końcowego (art. 12c)
   → DOSTAWCA USŁUG ZAUFANIA — zgłoszenie incydentu poważnego w ciągu 24 GODZIN (art. 11 ust. 1a)
   ⚠️ Terminy godzinowe biegną od WYKRYCIA — liczyć z godziną (jak zegar 72 h w RODO),
-     równoległe zgłoszenie do UODO przy danych osobowych — odrębny reżim (art. 33 RODO)
+     równoległe zgłoszenie do UODO przy danych osobowych — odrębny reżim (art. 33 RODO;
+     dostawca usług komunikacji elektronicznej: 24 h od wykrycia, art. 402 ust. 1 PKE i art. 2 rozp. (UE) 611/2013)
 
 TERMINY PRZEJŚCIOWE (⛔ art. 33 USTAWY ZMIENIAJĄCEJ 2026/252 — dla podmiotów, które spełniały
 przesłanki 3.04.2026; spełniający je PÓŹNIEJ: 12 i 24 miesiące od ich spełnienia, art. 16 KSC):
-  → obowiązki z rozdziału 3 KSC — 12 miesięcy: do 3.04.2027 (art. 33 ust. 1)
+  → obowiązki z rozdziału 3 KSC — 12 miesięcy: do 3.04.2027 (art. 33 ust. 1);
+    do rozpoczęcia ich realizacji przedsiębiorca telekomunikacyjny wykonuje dotychczasowe obowiązki z działu VIIa
+    Prawa telekomunikacyjnego z 2004 r. (art. 33 ust. 5), a były operator usługi kluczowej stosuje
+    dotychczasowy system zarządzania bezpieczeństwem informacji (art. 33 ust. 6)
   → pierwszy audyt podmiotu KLUCZOWEGO (art. 15 ust. 1 KSC) — 24 miesiące: do 3.04.2028
     (art. 33 ust. 2)
   → wniosek o wpis do wykazu — według HARMONOGRAMU w komunikacie ministra ds. informatyzacji

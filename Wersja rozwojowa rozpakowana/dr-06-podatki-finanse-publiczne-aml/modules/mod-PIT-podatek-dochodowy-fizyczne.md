@@ -110,14 +110,15 @@ DECYDUJE, CZY polski PIT W OGÓLE ma zastosowanie)
   5) WZAJEMNE POROZUMIENIE właściwych organów (mutual agreement
      procedure) — ostatni krok, gdy nic wcześniejszego nie rozstrzyga.
   ```
-  ⭐⭐ **Kluczowe ustalenie praktyczne (crido.pl, wyrok WSA Kraków):**
-  DKIS w realnej interpretacji uznał, że podatnik ma RÓWNIE silne
-  powiązania osobiste/gospodarcze w Polsce i USA — NIE oznacza to
-  automatycznego rozstrzygnięcia na korzyść żadnego z państw na etapie
-  kroku 2. WSA w Krakowie uchylił interpretację i wskazał, że w takiej
-  sytuacji (nierozstrzygalny ośrodek interesów) trzeba przejść do kroku
-  3 (miejsce zwykłego przebywania) — DKIS pierwotnie pominął tę kaskadę
-  i próbował rozstrzygnąć na etapie kroku 2 mimo remisu.
+  ⭐⭐ **Ustalenie praktyczne: WSA w Krakowie, wyrok z 10.08.2023,
+  I SA/Kr 579/23** (w dostępnej kopii oznaczony jako nieprawomocny —
+  sprawdź dalszy tok). DKIS uznał powiązania podatnika z Polską i USA za
+  RÓWNIE silne i przeszedł do miejsca zwykłego przebywania (krok 3), co dało
+  rezydencję USA. WSA uchylił interpretację: można mieć jeden ośrodek
+  interesów życiowych albo żadnego, ale nie dwa; do kroku 3 przechodzi się
+  tylko, gdy ośrodka nie da się ustalić. Tu ośrodek był w Polsce, więc
+  o rezydencji rozstrzygnął krok 2, mimo pobytu w USA ponad 183 dni.
+  Najpierw wykaż więc, z którym państwem więzi są ściślejsze.
   Źródła zbieżne: kancelaria-skarbiec.pl (EN, z odniesieniem do
   aktualizacji BEPS Action 6 z 2017 r. — kaskada od 5 do 4 kroków w
   niektórych sformułowaniach, w praktyce 4-5 w zależności od tego, czy

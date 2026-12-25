@@ -86,6 +86,8 @@ Negatywna ocena wniosku / odmowa dofinansowania:
   → Protest nieuwzględniony, negatywna ponowna ocena albo pozostawienie bez rozpatrzenia → skarga
     BEZPOŚREDNIO do WSA w 14 dni od otrzymania informacji, z kompletną dokumentacją i wpisem stałym
     (art. 73 ust. 2–3); po terminie — odrzucenie, braki — wezwanie na 7 dni (ust. 6–7)
+  → Wyczerpanie alokacji: protest pozostaje bez rozpatrzenia, a sąd, uwzględniając skargę, tylko
+    stwierdza naruszenie prawa, bez ponownej oceny (art. 77 ust. 2)
   → Skarga kasacyjna wnoszona BEZPOŚREDNIO do NSA w terminie 14 DNI od
     doręczenia rozstrzygnięcia WSA (art. 74 ust. 1); NSA rozpatruje ją w 30 dni
     (art. 74 ust. 2) — „30 dni” to termin dla sądu, nie dla strony

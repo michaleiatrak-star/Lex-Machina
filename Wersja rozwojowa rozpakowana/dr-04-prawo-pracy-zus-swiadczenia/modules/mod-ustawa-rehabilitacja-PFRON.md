@@ -224,7 +224,7 @@ web_search: "świadczenie uzupełniające 500+ kwota kryterium dochodowe 2025 20
 ```
 Świadczenie uzupełniające: max 500 zł miesięcznie
 Zasada złotówka za złotówkę: przekroczenie kryterium → redukcja o kwotę przekroczenia
-Organ: ten, który wypłaca świadczenie emerytalno-rentowe albo rentę socjalną (ZUS, KRUS, organ mundurowy); pozostali — ZUS (art. 3 ust. 1)
+Organ: ten, który wypłaca świadczenie emerytalno-rentowe albo rentę socjalną (ZUS, KRUS, organ mundurowy); pozostali — ZUS (art. 3 ust. 1); przy zbiegu świadczeń — organ, który wypłaca dodatek pielęgnacyjny (art. 5)
 Wniosek: formularz ZUS SU lub KRUS SU
 Odwołanie: do SO wydziału pracy i ubezpieczeń społecznych (przez organ, który wydał decyzję) — termin 1 miesiąc;
   wcześniej wnieś w 14 dni sprzeciw od orzeczenia lekarza orzecznika (do 2026-12-31 rozpatruje komisja lekarska,

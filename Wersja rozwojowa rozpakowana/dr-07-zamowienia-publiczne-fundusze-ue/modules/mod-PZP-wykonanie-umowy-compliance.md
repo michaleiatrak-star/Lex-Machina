@@ -21,7 +21,7 @@ Trzy zagadnienia dotyczące **etapu wykonania zamówienia** (po wyborze wykonawc
 wydzielone z modułu głównego dla przejrzystości:
 
 1. Compliance SWZ/OPZ (art. 99 PZP) — kontrola opisu przedmiotu zamówienia
-2. Podwykonawstwo (art. 462–475 PZP)
+2. Podwykonawstwo (art. 462–465 PZP)
 3. Zabezpieczenie należytego wykonania (art. 449–453 PZP)
 
 Moduł główny (`mod-PZP-zamowienia-publiczne-KIO.md`) pokrywa: progi, terminy,
@@ -40,7 +40,7 @@ umowy (art. 454–455), certyfikację wykonawców.
 |---|---|
 | art. 99 ust. 1 PZP | Opis jednoznaczny i wyczerpujący |
 | art. 99 ust. 4 PZP | **Zakaz** wskazania znaków towarowych, patentów, specyficznego pochodzenia |
-| art. 99 ust. 5 PZP | Wyjątek: uzasadniona potrzeba + klauzula „**lub równoważny**" |
+| art. 99 ust. 5 PZP | Wyjątek: tylko gdy zamawiający nie może opisać przedmiotu wystarczająco precyzyjnie i zrozumiale + klauzula „**lub równoważny**" |
 | art. 99 ust. 6 PZP | Obowiązek określenia **kryteriów równoważności** |
 
 ### Sekwencja weryfikacji SWZ
@@ -85,7 +85,7 @@ Orzecznictwo KIO — zasada neutralności opisu: weryfikuj na orzeczenia.uzp.gov
 
 ---
 
-## 2. PODWYKONAWSTWO (art. 462–475 PZP)
+## 2. PODWYKONAWSTWO (art. 462–465 PZP)
 
 ```
 OBOWIĄZKI WYKONAWCY:
@@ -126,7 +126,7 @@ UDOSTĘPNIENIE ZASOBÓW przez podmioty trzecie (art. 118–123 PZP):
   → Podmiot trzeci odpowiada solidarnie z wykonawcą za SZKODĘ zamawiającego wskutek
     nieudostępnienia zasobów (sytuacja finansowa lub ekonomiczna), chyba że bez winy (art. 120)
     (KOREKTA 2026-12-23: było „solidarnie za wykonanie”; t.j. 2026/793)
-  ⚠️ Weryfikuj aktualne przepisy art. 462–475 PZP w ELI (RZĄD 1)
+  ⚠️ Weryfikuj aktualne przepisy art. 462–465 PZP w ELI (RZĄD 1)
 ```
 
 ---

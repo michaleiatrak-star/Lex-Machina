@@ -212,6 +212,8 @@ patrz niżej) — moduł wcześniej zgadywał kierunek, teraz potwierdzone
   BEZPOŚREDNIO w celu dochodzenia, ustalenia, zaspokojenia lub zabezpieczenia
   roszczenia; (2) UZNANIE roszczenia. Samo wezwanie do zapłaty nie przerywa biegu.
   W wypadku z pkt 1 termin nie biegnie na nowo do zakończenia postępowania (§ 2).
+  Od 8.07.2026 bieg przedawnienia roszczeń pracowniczych przerywa też wszczęcie przez okręgowego inspektora
+  pracy postępowania o stwierdzenie istnienia stosunku pracy (art. 33a ust. 8 ustawy o PIP, dodany 2026/473).
 
 **Wniosek praktyczny:** checklist niżej pozostaje aktualny, ale punkt o
 "postępowaniu pojednawczym/wezwaniu przerywającym bieg" powinien

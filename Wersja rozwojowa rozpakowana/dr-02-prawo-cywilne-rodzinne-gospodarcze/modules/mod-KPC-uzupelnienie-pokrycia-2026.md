@@ -51,8 +51,9 @@ Mapa podstaw:
 - podstawa konstytucyjna wskazana w art. 401¹;
 - ustawowo określone podstawy restytucyjne z art. 403.
 
-Terminy: TRZY MIESIĄCE od dowiedzenia się o podstawie, a przy art. 401¹ — od
-wejścia w życie orzeczenia TK (art. 407); granica 10 lat od uprawomocnienia,
+Terminy: TRZY MIESIĄCE od dowiedzenia się o podstawie, przy pozbawieniu
+możności działania lub braku należytej reprezentacji — od dowiedzenia się o
+WYROKU, a przy art. 401¹ — od wejścia w życie orzeczenia TK (art. 407); granica 10 lat od uprawomocnienia,
 z wyjątkiem pozbawienia możności działania lub braku należytej reprezentacji
 (art. 408). Postanowienie kończące sprawę — tylko na podstawie art. 401¹
 (art. 399 § 2). Dopuszczalność wymaga pełnego odczytu Tytułu VI. Nie traktuj
@@ -84,7 +85,7 @@ Odwołanie od decyzji ZUS ma szczególny tor. Ustal:
 - organ, przez który wnosi się odwołanie;
 - termin i możliwe wyjątki;
 - zakres samokontroli organu;
-- możliwe rozstrzygnięcia sądu, w tym art. 477¹⁴; § 2¹ (uchylenie decyzji i przekazanie sprawy organowi rentowemu) — do 2027-01-02: obowiązkowo, tylko gdy decyzja nakładająca zobowiązanie, ustalająca jego wymiar lub obniżająca świadczenie wydana z rażącym naruszeniem przepisów o postępowaniu; **[OD 2027-01-03: 2026/1608]** fakultatywnie („sąd może”), gdy decyzja inna niż rozstrzygająca o prawie do świadczenia po raz pierwszy wydana z rażącym naruszeniem tych przepisów (sąd wskazuje okoliczności do wzięcia pod uwagę); nowe § 2² (decyzja nierozstrzygająca co do istoty, a kończąca postępowanie — uchylenie i przekazanie) i § 2³ (przesłanki umorzenia przed organem — uchylenie i umorzenie); art. 2 nowelizacji: odwołanie wniesione przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się.
+- możliwe rozstrzygnięcia sądu, w tym art. 477¹⁴; § 2¹ (uchylenie decyzji i przekazanie sprawy organowi rentowemu) — do 2027-01-02: obowiązkowo, tylko gdy decyzja nakładająca zobowiązanie, ustalająca jego wymiar lub obniżająca świadczenie wydana z rażącym naruszeniem przepisów o postępowaniu; **[OD 2027-01-03: 2026/1608]** fakultatywnie („sąd może”), gdy decyzja inna niż rozstrzygająca o prawie do świadczenia po raz pierwszy wydana z rażącym naruszeniem tych przepisów (sąd wskazuje okoliczności do wzięcia pod uwagę); nowe § 2² (decyzja nierozstrzygająca co do istoty, a kończąca postępowanie — uchylenie i przekazanie) i § 2³ (przesłanki umorzenia przed organem — uchylenie i umorzenie), oba też fakultatywne („sąd może”); art. 2 nowelizacji: odwołanie wniesione przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się.
 
 Połącz z DR-04; nie stosuj wyłącznie ogólnej apelacyjnej logiki KPC.
 

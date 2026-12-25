@@ -445,7 +445,9 @@ WARUNKI stawki 0% dla WDT (art. 42 ustawy VAT) — WSZYSTKIE łącznie:
      POSIADA DOWODY, że towar został WYWIEZIONY z Polski i DOSTARCZONY
      do nabywcy w innym kraju UE (dokumenty przewozowe — CMR, list
      przewozowy, specyfikacja ładunku — art. 42 ust. 3 i art. 45a
-     Rozporządzenia UE 282/2011)
+     Rozporządzenia UE 282/2011; przy wywozie WŁASNYM transportem
+     dostawcy LUB nabywcy zamiast listu przewozowego dokument z danymi
+     wymienionymi W art. 42 ust. 4)
   3) Dostawca w chwili składania deklaracji jest ZAREJESTROWANY do
      VAT-UE
   4) Dostawca ZŁOŻYŁ w terminie (do 25. dnia miesiąca po miesiącu

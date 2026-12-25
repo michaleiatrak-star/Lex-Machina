@@ -26,7 +26,7 @@ Emerytury i najniższa emerytura → `mod-SUS-ZUS-ubezpieczenia-spoleczne.md`; r
 | art. 7 ust. 1–2 | wysokość **do najniższej emerytury**; przy niższej emeryturze / rencie — dopełnienie do najniższej |
 | art. 7 ust. 3 | prawo od 1. dnia miesiąca wydania decyzji (bez wyrównania wstecz) |
 | art. 7 ust. 6–7 | waloryzacja coroczna; ustanie przesłanek → decyzja organu rentowego o ustaniu prawa |
-| art. 8 | nienależnie pobrane: zwrot z odsetkami; przedawnienie 3 lata od uprawomocnienia decyzji; zwrot maks. za 12 miesięcy (gdy zgłoszono zmianę) albo 3 lata |
+| art. 8 | nienależnie pobrane: zwrot z odsetkami (bez odsetek w przypadku z ust. 2 pkt 3); przedawnienie 3 lata od uprawomocnienia decyzji; zwrot maks. za 12 miesięcy (gdy zgłoszono zmianę) albo 3 lata |
 | art. 11 ust. 2–4 | decyzje organu rentowego o wysokości, ustaniu, wypłacie, zwrocie → **odwołanie do sądu** (KPC); organ może sam zmienić w 30 dni |
 
 ## Ścieżka sporu

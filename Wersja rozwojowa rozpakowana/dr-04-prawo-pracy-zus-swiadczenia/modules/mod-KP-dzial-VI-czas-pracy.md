@@ -132,6 +132,7 @@ ok. 8h nadgodzin/tydzień × liczba tygodni w okresie, z korektą o urlopy).
 □ Pracownicy w CIĄŻY — nadgodziny i praca nocna BEZWZGLĘDNIE zakazane (art. 178 §1);
   także w systemach przedłużonych (np. równoważnym 12 h) najwyżej 8 h na dobę, z zachowaniem
   wynagrodzenia (art. 148 pkt 2); tak samo stanowiska z przekroczeniem NDS/NDN (pkt 1)
+□ MŁODOCIANI — nadgodziny i praca nocna zakazane (art. 203 §1)
 □ Pracownik wychowujący dziecko do ukończenia 8 LAT — nadgodziny, praca nocna
   WYŁĄCZNIE za ZGODĄ (art. 178 §2); próg 4 lat dotyczy tylko dobowej normy 8 h
   w systemach przedłużonych (art. 148 pkt 3)
@@ -214,7 +215,7 @@ pracownicze.md`).
 □ Ustal, czy pracownik dostał dodatek (50%/100%) czy czas wolny —
   i czy proporcja czasu wolnego (1:1 na wniosek, 1:1,5 z inicjatywy
   pracodawcy) była prawidłowa
-□ Sprawdź ograniczenia podmiotowe (ciąża, dziecko do 8 lat, niepełnosprawność)
+□ Sprawdź ograniczenia podmiotowe (ciąża, młodociany, dziecko do 8 lat, niepełnosprawność)
 □ Sprawdź PRZEDAWNIENIE roszczenia o dodatek za nadgodziny — 3 lata,
   patrz `mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie.md`
 ```

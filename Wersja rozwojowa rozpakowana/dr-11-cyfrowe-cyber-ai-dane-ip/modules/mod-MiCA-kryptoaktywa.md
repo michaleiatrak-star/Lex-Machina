@@ -53,7 +53,8 @@ Ochrona klientow:    Segregacja aktywow, polityka refundacji, whitepaper
 Obowiazkowa:     Przy publicznej ofercie i dopuszczeniu do obrotu (wylaczenia tylko dla oferty publicznej innych kryptoaktywow niz ART/EMT, m.in.: <150 osob na panstwo, do 1 mln EUR w 12 mies., inwestorzy kwalifikowani — art. 4 ust. 2–3; nie dzialaja, gdy ogloszono zamiar dopuszczenia do obrotu — ust. 4)
 Zawartosc:       Opis projektu, ryzyko, prawa inwestorow
 Organ:           Zgloszenie organowi co najmniej 20 dni roboczych przed publikacja, bez zatwierdzania (inne kryptoaktywa — art. 8; takze EMT — art. 51 ust. 11); zatwierdzenie dotyczy tylko ART (art. 16–17, 21)
-Odpowiedzialnosc: Oferujacy, wnioskujacy o dopuszczenie albo operator platformy oraz czlonkowie ich organow (art. 15); ciezar dowodu — posiadacz
+Odpowiedzialnosc: Oferujacy, wnioskujacy o dopuszczenie albo operator platformy oraz czlonkowie ich organow (art. 15 — inne kryptoaktywa niz ART/EMT);
+                  ART i EMT: emitent i czlonkowie jego organow (art. 26, 52); ciezar dowodu — posiadacz
 ```
 
 ## Weryfikacja online

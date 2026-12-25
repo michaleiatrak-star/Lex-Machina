@@ -51,6 +51,9 @@ Podstawy (art. 156 §1 KPA) — wady kwalifikowane:
   □ W przypadku jej wykonania wywołałaby czyn zagrożony karą
   □ Zawiera wadę powodującą nieważność z mocy prawa
 
+Organ (art. 157 § 1): organ WYŻSZEGO STOPNIA, a gdy decyzję wydał minister lub SKO — ten sam organ
+Tryb (art. 157 § 2): na żądanie strony lub z urzędu
+
 LIMITY CZASOWE (nowelizacja — Dz.U. 2021 poz. 1491, w życie 16.09.2021):
   Stwierdzenie nieważności WYŁĄCZONE po 10 latach od doręczenia/ogłoszenia ALBO gdy decyzja
     wywołała nieodwracalne skutki prawne (art. 156 § 2)

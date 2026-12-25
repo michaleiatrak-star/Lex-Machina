@@ -79,7 +79,7 @@ pierwszy albo po 60 miesiącach od zawieszenia/zakończenia, niewykonująca jej 
 rzecz byłego pracodawcy (praca w bieżącym lub poprzednim roku) — brak
 obowiązkowych ubezpieczeń społecznych przez **6 miesięcy**; ust. 2 — rezygnacja
 przez zgłoszenie do ubezpieczeń; ust. 3 — wyłączenie dla warunków art. 5a
-ustawy o s.u.s. Skutki składkowe → DR-04.
+ustawy o ubezpieczeniu społecznym rolników. Skutki składkowe → DR-04.
 
 ## 5. Załatwianie spraw — Rozdział 3
 

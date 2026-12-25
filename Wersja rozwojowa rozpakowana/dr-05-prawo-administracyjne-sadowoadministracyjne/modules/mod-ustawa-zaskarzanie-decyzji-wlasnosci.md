@@ -90,8 +90,9 @@ Dawni właściciele / następcy prawni:
     zależy od daty, w której WADLIWA decyzja stała się ostateczna:
     • decyzja ostateczna wydana PRZED 1.09.2004 (typowe wywłaszczenie, nacjonalizacja) → dawny
       art. 160 § 1, 2, 3 i 6 KPA, choć UCHYLONY (art. 5 ustawy z 17.06.2004, Dz.U. 2004 poz. 1692;
-      uchwała pełnego składu Izby Cywilnej SN z 31.03.2011, III CZP 112/10): tylko rzeczywista szkoda
-      (przy decyzji sprzed 17.10.1997 bez utraconych korzyści); PRZEDAWNIENIE 3 LATA od dnia, w którym
+      uchwała pełnego składu Izby Cywilnej SN z 31.03.2011, III CZP 112/10): przy decyzji sprzed
+      17.10.1997 tylko rzeczywista szkoda, bez utraconych korzyści (pkt 2 uchwały); przy decyzji
+      z okresu 17.10.1997–31.08.2004 także utracone korzyści (wyrok TK z 23.09.2003, K 20/02); PRZEDAWNIENIE 3 LATA od dnia, w którym
       decyzja nadzorcza stała się ostateczna (art. 160 § 6)
     • decyzja późniejsza → art. 417¹ § 2 KC; przedawnienie — art. 442¹ KC
 ```

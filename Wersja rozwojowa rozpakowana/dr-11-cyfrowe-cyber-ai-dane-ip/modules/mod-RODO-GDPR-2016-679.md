@@ -19,7 +19,7 @@ zgody marketingowe, monitoring pracowników, administrator vs. podmiot przetwarz
    (wyjątki: interes publiczny, obowiązki prawne, roszczenia).
 4. **Monitoring pracowników** → wymaga: podstawy prawnej + poinformowania pracownika + proporcjonalności.
 5. **Zgoda marketingowa** → musi być dobrowolna, konkretna, świadoma i jednoznaczna (art. 4 pkt 11 i art. 7 RODO). Kanał (telefon, SMS, e-mail) wymaga odrębnie uprzedniej zgody z art. 398 Prawa komunikacji elektronicznej (Dz.U. 2024 poz. 1221).
-6. **Naruszenie ochrony danych** → administrator zgłasza bez zbędnej zwłoki, w miarę możliwości nie później niż w 72 h **po stwierdzeniu** naruszenia (art. 33 ust. 1 RODO); bez zgłoszenia, gdy ryzyko mało prawdopodobne. ✅ [VER] RZĄD 1 2026-09-17q — EUR-Lex, tekst skonsolidowany 02016R0679
+6. **Naruszenie ochrony danych** → administrator zgłasza bez zbędnej zwłoki, w miarę możliwości nie później niż w 72 h **po stwierdzeniu** naruszenia (art. 33 ust. 1 RODO); bez zgłoszenia, gdy ryzyko mało prawdopodobne. Dostawca usług komunikacji elektronicznej: 24 h od wykrycia, każde naruszenie (art. 402 ust. 1 PKE, art. 2 rozp. (UE) 611/2013). ✅ [VER] RZĄD 1 2026-09-17q — EUR-Lex, tekst skonsolidowany 02016R0679
 
 ---
 

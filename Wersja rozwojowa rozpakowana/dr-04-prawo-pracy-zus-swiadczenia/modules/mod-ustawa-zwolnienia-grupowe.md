@@ -81,6 +81,8 @@ Wliczaj też porozumienia stron z inicjatywy pracodawcy, jeżeli dotyczą co naj
    → osobom z ust. 5 (m.in. ciąża, urlopy rodzicielskie, 4 lata przed emeryturą, zarząd ZOZ) można tylko wypowiedzieć
      warunki pracy i płacy, z dodatkiem wyrównawczym (ust. 6)
    → bez porozumienia z art. 3 stosuje się art. 38 KP (ust. 2)
+   → wyjątek art. 7: upadłość lub likwidacja pracodawcy — stosuje się art. 41¹ § 1, 177 § 4, 186⁸ i 196 pkt 2 KP
+     oraz przepisy odrębne (szczególna ochrona z ust. 5 co do zasady ustępuje)
 ```
 
 ---
@@ -108,7 +110,8 @@ Maximum: 15-krotność minimalnego wynagrodzenia za pracę
 ## 5. PIERWSZEŃSTWO PONOWNEGO ZATRUDNIENIA (art. 9 ustawy)
 
 ```
-Pracodawca ma obowiązek ponownego zatrudnienia zwolnionego pracownika:
+Pracodawca ma obowiązek ponownego zatrudnienia pracownika zwolnionego w ramach GRUPOWEGO zwolnienia
+(nie przy zwolnieniu indywidualnym — art. 10 ust. 1 nie odsyła do art. 9):
   → Termin: 15 miesięcy od daty rozwiązania umowy
   → Warunek: pracodawca ponownie zatrudnia w tej samej GRUPIE ZAWODOWEJ (art. 9 ust. 1)
   → Pracownik musi w ciągu ROKU od rozwiązania stosunku pracy zgłosić zamiar

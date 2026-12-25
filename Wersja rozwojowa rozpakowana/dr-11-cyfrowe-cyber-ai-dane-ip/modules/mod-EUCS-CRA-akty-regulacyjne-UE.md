@@ -43,7 +43,8 @@ w zakresie cyberbezpieczeństwa. Producenci i importerzy odpowiadają przez cał
 pośredników danych i altruizm danych (organizacje udostępniające dane dobrowolnie).
 
 **Data Act:** Prawo dostępu do danych generowanych przez produkty (IoT) dla użytkowników,
-obowiązki producentów urządzeń, umowy B2B dotyczące danych, przenoszenie danych do chmury.
+obowiązki producentów urządzeń (rozdział II co do zasady nie obejmuje produktów i usług mikro- i małych
+przedsiębiorstw — art. 7 ust. 1), umowy B2B dotyczące danych, przenoszenie danych do chmury.
 
 ## Zasady absolutne
 ```

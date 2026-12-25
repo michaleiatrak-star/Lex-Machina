@@ -62,6 +62,14 @@ Procedura wyboru partnera:
 Umowa PPP: nie stosuje się m.in. art. 437–440, 443, 447, 452–453 i 463–465 PZP (art. 7 ust. 3a i 4 uPPP)
 ```
 
+### Koncesja — środki ochrony prawnej
+
+```
+Odwołanie do KIO (art. 54 ustawy koncesyjnej): 10 dni od przekazania informacji elektronicznie, 15 dni —
+  w inny sposób; 10 dni na ogłoszenie lub dokumenty koncesji — bez względu na wartość (art. 55 pkt 1–2);
+  na orzeczenie Izby skarga do sądu (art. 56)
+```
+
 ### Koncesja — różnica od PZP i PPP
 
 ```

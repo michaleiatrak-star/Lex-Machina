@@ -224,7 +224,8 @@ OBLIGATORYJNE (art. 108 ust. 1 PZP, pkt 1–6) — zamawiający nie może odstą
     pranie pieniędzy art. 299 KK, przestępstwa gospodarcze art. 296–307 KK,
     oszustwo art. 286 KK, przeciwko dokumentom art. 270–277d KK, PRZESTĘPSTWO
     SKARBOWE — lit. g)
-  → pkt 2: takie skazanie członka organu, wspólnika, komplementariusza, prokurenta
+  → pkt 2: takie skazanie urzędującego członka organu zarządzającego lub nadzorczego, wspólnika spółki jawnej
+    lub partnerskiej, komplementariusza, prokurenta
   → pkt 3: prawomocny wyrok / ostateczna decyzja o zaleganiu z podatkami lub
     składkami (chyba że zapłacono lub zawarto wiążące porozumienie przed terminem)
   → pkt 4: prawomocny zakaz ubiegania się o zamówienia
@@ -233,6 +234,10 @@ OBLIGATORYJNE (art. 108 ust. 1 PZP, pkt 1–6) — zamawiający nie może odstą
   → pkt 6: zakłócenie konkurencji przez wcześniejsze zaangażowanie (art. 85 ust. 1)
   → ust. 2: zamówienia ≥ 20 mln EUR (roboty) / 10 mln EUR (dostawy, usługi) —
     brak możliwości ustalenia beneficjenta rzeczywistego
+  → POZA PZP: art. 7 ust. 1 ustawy z 13.04.2022 (sankcje wobec Rosji i Białorusi, Dz.U. 2025 poz. 514) —
+    wykonawca, jego beneficjent rzeczywisty lub jednostka dominująca na listach sankcyjnych; także poniżej
+    progów i przy wyłączeniu PZP (ust. 9); kara do 20 000 000 zł (ust. 7). Odrębnie zakaz z art. 5k
+    rozporządzenia (UE) 833/2014
 
 FAKULTATYWNE (art. 109 ust. 1 PZP, pkt 1–10) — zamawiający MOŻE wykluczyć:
   → pkt 1 naruszenie obowiązków podatkowych/składkowych (poza art. 108 ust. 1 pkt 3)
@@ -249,6 +254,13 @@ FAKULTATYWNE (art. 109 ust. 1 PZP, pkt 1–10) — zamawiający MOŻE wykluczyć
   (Poprawione 2026-12-03, zgł. #168: dawne „art. 108 §”, „przestępstwo
   podatkowe pkt 2”, „konflikt interesów pkt 5”, naruszenia środowiskowe jako
   obligatoryjne — w ELI t.j. 2026/793 jak wyżej.)
+
+OKRES WYKLUCZENIA (art. 111 PZP), chyba że wyrok lub decyzja określa inny (pkt 1–2):
+  → 5 lat od uprawomocnienia wyroku: art. 108 ust. 1 pkt 1 lit. a–g i pkt 2
+  → 3 lata: art. 108 ust. 1 pkt 1 lit. h (i odpowiednio pkt 2), art. 109 ust. 1 pkt 2–3 — od wyroku,
+    decyzji lub zdarzenia; art. 108 ust. 1 pkt 5, art. 109 ust. 1 pkt 4, 5, 7 i 9 — od zdarzenia
+  → 2 lata od zdarzenia: art. 109 ust. 1 pkt 8; rok: pkt 10; zakaz sądowy (art. 108 ust. 1 pkt 4) — na
+    orzeczony okres; art. 108 ust. 1 pkt 6 i art. 109 ust. 1 pkt 6 — tylko w danym postępowaniu
 
 SELF-CLEANING (art. 110 PZP):
   Tylko przy art. 108 ust. 1 pkt 1, 2 i 5 oraz art. 109 ust. 1 pkt 2–5 i 7–10 (nie przy zaległościach
@@ -313,6 +325,9 @@ ZAKRES (art. 513 PZP):
   przeprowadzenia postępowania lub konkursu (pkt 3)
   ZAKAZ ZAWARCIA UMOWY do ogłoszenia orzeczenia KIO (art. 577); Izba może go uchylić na wniosek
   zamawiającego (art. 578)
+  STANDSTILL — umowa nie wcześniej niż 10 dni od przesłania zawiadomienia o wyborze elektronicznie albo
+  15 dni inaczej (art. 264 ust. 1); poniżej progów UE 5 albo 10 dni (art. 308 ust. 2); wyjątki m.in. przy
+  jednej ofercie (art. 264 ust. 2, art. 308 ust. 3)
 
 OBLIGATORYJNA TREŚĆ ODWOŁANIA (art. 516 PZP):
   □ Oznaczenie zamawiającego i postępowania (nr ogłoszenia)
@@ -431,7 +446,7 @@ UNIEWAŻNIENIE ZMIANY (art. 458 PZP): zmiana dokonana z naruszeniem art. 454
 2. Wpis — zapłać PRZED złożeniem odwołania lub tego samego dnia.
 3. Zarzuty muszą być konkretne z powołaniem przepisów — ogólniki = KIO oddali.
 4. Dowody — złóż z odwołaniem, najpóźniej w dniu poprzedzającym rozprawę lub posiedzenie, pod rygorem utraty prawa ich powoływania; później tylko, gdy wcześniej nie było to możliwe albo potrzeba wynikła w toku (art. 535 ust. 1–2).
-5. Rozważ pytanie do zamawiającego (art. 135 PZP) zanim złożysz odwołanie — może rozwiązać spór bez postępowania.
+5. Rozważ pytanie do zamawiającego (art. 135 PZP, poniżej progów UE art. 284 PZP) — może rozwiązać spór bez postępowania, ale NIE wstrzymuje terminu odwołania na treść SWZ (10 albo 5 dni od zamieszczenia, art. 515 ust. 2).
 
 ### Perspektywa zamawiającego
 

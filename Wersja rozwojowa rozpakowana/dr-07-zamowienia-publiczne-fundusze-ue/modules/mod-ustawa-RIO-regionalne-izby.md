@@ -26,11 +26,14 @@ Funkcje:
 1. **Nadzorcza:** badanie legalności uchwał i zarządzeń JST w sprawach z zamkniętego
    katalogu art. 11 ust. 1 u.r.i.o. (budżet, dług i pożyczki, dotacje, podatki i opłaty lokalne,
    absolutorium, WPF); o nieważności orzeka kolegium (art. 18 ust. 1 pkt 1), a przy uchwale
-   budżetowej izba najpierw wskazuje nieprawidłowości i termin ich usunięcia (art. 12)
+   budżetowej izba najpierw wskazuje nieprawidłowości i termin ich usunięcia (art. 12); rozstrzygnięcie
+   nadzorcze gmina zaskarża do sądu administracyjnego w 30 dni od doręczenia, na podstawie uchwały lub
+   zarządzenia organu (art. 98 ust. 1 i 3 u.s.g.)
 2. **Kontrolna:** gospodarka finansowa i zamówienia publiczne; kontrola kompleksowa JST co
    najmniej raz na 4 lata (art. 7), także podmioty dotowane w zakresie dotacji (art. 1 ust. 2 pkt 7);
    zastrzeżenia do wniosków pokontrolnych — do kolegium w 14 dni (art. 9)
-3. **Opiniodawcza:** opinie o budżetach, WPF, możliwości spłaty zadłużenia
+3. **Opiniodawcza:** opinie o budżetach, WPF, możliwości spłaty zadłużenia; od uchwały składu
+   orzekającego — odwołanie do kolegium izby w 14 dni od doręczenia (art. 20 ust. 1)
 4. **Dyscyplina finansów publicznych:** orzeka nie izba, lecz odrębna, niezawisła regionalna komisja
    orzekająca PRZY RIO (I instancja; art. 42, 46, 51 ustawy o DFP), odwołanie — Główna Komisja Orzekająca
 

@@ -96,7 +96,8 @@ poszczególnych przepisów — sprawdź art. przejściowe w ELI (RZĄD 1) przy k
 > ✅ AKTUALIZACJA 2026-07-17: ustawa JUŻ WESZŁA W ŻYCIE (08.07.2026 — od
 > tej daty minęło już ok. 10 dni). Poniższe przepisy sekcji 6.1–6.5
 > OBOWIĄZUJĄ, nie są już stanem przyszłym. Dla zdarzeń/postępowań przed
-> 08.07.2026 nadal stosuje się stan z sekcji 1–4 (mandat do 2000 zł itd.).
+> 08.07.2026 nadal stosuje się stan z sekcji 1–4 (mandat do 2000 zł itd.), ale umowy
+> cywilnoprawne trwające 08.07.2026 podlegają nowej ustawie (art. 14, niżej).
 > Zweryfikuj online, czy nie pojawiły się dalsze nowelizacje po tej dacie.
 
 ### 6.1 Nowy art. 14b ustawy o PIP — interpretacje indywidualne GIP
@@ -149,7 +150,8 @@ jak wskazywała poprzednia wersja)
   egzekwowania istniejącej normy.
 □ TERMIN NA ODWOŁANIE: **1 MIESIĄC** od dnia doręczenia decyzji (⚠️ DŁUŻSZY
   niż standardowy 7-dniowy termin dla ZWYKŁYCH nakazów PIP z art. 34 —
-  TO ODRĘBNY, NOWY tryb, NIE MYLIĆ terminów).
+  TO ODRĘBNY, NOWY tryb, NIE MYLIĆ terminów). ⛔ PREKLUZJA: wszystkie twierdzenia i dowody
+  trzeba powołać już w odwołaniu (art. 477⁷ᵇ § 3 KPC; późniejsze — tylko w granicach § 4).
 
 ✅ ROZSTRZYGNIĘTE 2026-08-08 (FLAGA F-19 ZAMKNIĘTA) — SKUTEK
   ODWOŁANIA NA WYKONALNOŚĆ DECYZJI: znaleziono precyzyjne, bardzo
@@ -263,6 +265,8 @@ o powierzaniu pracy cudzoziemcom (art. 8).
 - Art. 13: do postępowań kontrolnych wszczętych i niezakończonych przed
   08.07.2026 stosuje się przepisy dotychczasowe — w takiej kontroli nie ma
   decyzji o stwierdzeniu istnienia stosunku pracy (6.2).
+- Art. 14: do umów cywilnoprawnych zawartych przed 08.07.2026 i trwających w tym dniu
+  stosuje się ustawę o PIP w NOWYM brzmieniu — decyzja o ustaleniu stosunku pracy (6.2) może ich dotyczyć.
 - Art. 15: do postępowań sądowych WSZCZĘTYCH i NIEZAKOŃCZONYCH przed
   wejściem w życie (08.07.2026), w których PIP wniosła powództwo o
   ustalenie stosunku pracy — stosuje się przepisy KPC w BRZMIENIU
@@ -293,7 +297,7 @@ skierowanie do TK).
   pracy droga ustalenia stosunku pracy — ale dopiero po niewykonaniu polecenia inspektora
   przez zatrudniającego (proces dwuetapowy). Decyzja ustala umowę o pracę co do zasady od dnia
   jej wydania (art. 34 ust. 2f, wyjątek ust. 2g ustawy o PIP) — za okres wcześniejszy potrzebne powództwo.
-□ Pracodawca: ryzyko finansowe wykroczeń z art. 281–283 KP wzrasta nawet 2–3×
+□ Pracodawca: ryzyko finansowe wykroczeń z art. 281–283 KP wzrasta 2×
   (60 000–90 000 zł) od 08.07.2026 — w analizie ryzyka uwzględnij datę zdarzenia.
 ```
 

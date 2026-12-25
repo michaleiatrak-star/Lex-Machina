@@ -146,7 +146,8 @@ emerytury pomostowej.**
   trwanie życia dla osoby w wieku **60 lat** z tablic obowiązujących w dniu wniosku.
 - **Zawieszenie i ustanie:** podjęcie pracy szczególnej z art. 3 ust. 1 i 3 (stosunek pracy lub umowa
   cywilnoprawna) zawiesza prawo bez względu na przychód (art. 17 ust. 4); inny przychód — zasady FUS
-  (ust. 1). Prawo ustaje najpóźniej w wieku 60 lat (K) / 65 lat (M) (art. 16) — trzeba złożyć wniosek o emeryturę.
+  (ust. 1), w tym zawieszenie bez względu na przychód, dopóki nie rozwiązano stosunku pracy z dotychczasowym
+  pracodawcą (art. 103a FUS) — mimo uchylenia art. 4 pkt 7. Prawo ustaje najpóźniej w wieku 60 lat (K) / 65 lat (M) (art. 16) — trzeba złożyć wniosek o emeryturę.
 - Od decyzji odwołanie do sądu pracy i ubezpieczeń społecznych (art. 25 ust. 2) → `mod-SUS-ZUS-ubezpieczenia-spoleczne`.
 
 ## ⚠️ PUNKTY NIEZWERYFIKOWANE (do dociągnięcia przy konkretnej sprawie)

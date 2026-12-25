@@ -113,7 +113,7 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
 | Reklamacja przed pozwem | PrPrzew art. 75 ust. 1–2 | droga sądowa po bezskutecznym wyczerpaniu reklamacji (bezskuteczna: brak zapłaty w 3 miesiące od doręczenia) |
 | Przyjęcie bez zastrzeżeń | PrPrzew art. 76 | wygaśnięcie roszczeń o ubytek lub uszkodzenie, z wyjątkami (m.in. szkoda niewidoczna zgłoszona w 7 dni, wina umyślna lub rażące niedbalstwo przewoźnika) |
 | Przedawnienie | PrPrzew art. 77 | co do zasady rok; zwłoka bez ubytku lub uszkodzenia — 2 miesiące od wydania; początek biegu według ust. 3; reklamacja zawiesza bieg najwyżej na okres przewidziany do jej załatwienia (ust. 4) |
-| Wysokość odszkodowania | PrPrzew art. 80, 81, 83 | utrata lub ubytek: art. 80; uszkodzenie: art. 81; zwłoka w przewozie: art. 83, do podwójnej kwoty przewoźnego |
+| Wysokość odszkodowania | PrPrzew art. 80, 81, 83 | utrata lub ubytek: art. 80; uszkodzenie: art. 81; zwłoka w przewozie: art. 83, do podwójnej kwoty przewoźnego za szkodę inną niż w przesyłce, a szkoda w przesyłce — niezależnie, według art. 81 (ust. 2); ograniczenia te odpadają przy winie umyślnej lub rażącym niedbalstwie przewoźnika (art. 86) |
 | KC — zakres | KC art. 774–775 | definicja umowy przewozu; stosowanie, o ile przewóz nie jest uregulowany odrębnie |
 | KC — przewóz osób | KC art. 778 | przedawnienie roku od wykonania przewozu (albo od dnia, kiedy miał być wykonany) |
 | KC — regres między przewoźnikami | KC art. 793 | sześć miesięcy od naprawienia szkody albo wytoczenia powództwa przeciw przewoźnikowi |

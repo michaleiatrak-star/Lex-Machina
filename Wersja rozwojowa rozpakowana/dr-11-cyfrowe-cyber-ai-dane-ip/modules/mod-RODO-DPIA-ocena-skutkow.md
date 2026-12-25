@@ -76,7 +76,8 @@ Dodatkowo udokumentuj: opinię IOD (art. 35 ust. 2), konsultację z osobami, kt�
 Ryzyko szczątkowe (filar d) = WYSOKIE?
   TAK → ⛔ NIE ROZPOCZYNAJ przetwarzania. Przygotuj draft wystąpienia do
         Prezesa UODO (zakres informacji: art. 36 ust. 3 lit. a–f).
-        Wniosek SKŁADA administrator — nie moduł.
+        Wniosek SKŁADA administrator — nie moduł. Organ: do 8 tygodni od wpływu wniosku,
+        przedłużenie o 6 tygodni; bieg można zawiesić (art. 36 ust. 2).
   NIE → udokumentuj decyzję administratora o akceptacji ryzyka + datę przeglądu.
 ```
 

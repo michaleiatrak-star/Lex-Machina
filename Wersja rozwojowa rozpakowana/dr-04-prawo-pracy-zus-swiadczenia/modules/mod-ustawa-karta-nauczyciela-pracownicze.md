@@ -63,7 +63,8 @@ Art. 35 — godziny ponadwymiarowe: bez zgody do 1/4 pensum, za zgodą do 1/2
   godziny ponadwymiarowe TYLKO za zgodą, także do 1/4 pensum (ust. 4).
 
 Art. 47 — nagroda jubileuszowa: 20 lat 75%, 25 lat 100%, 30 lat 150%, 35 lat
-  200%, 40 lat 300%, 45 lat 400% wynagrodzenia miesięcznego.
+  200%, 40 lat 300%, 45 lat 400% wynagrodzenia miesięcznego. 300% i 400% tylko, gdy 40 albo 45 lat
+  pracy upływa po 31.12.2025 (art. 11 ustawy Dz.U. 2025 poz. 1160); wcześniej: 40 lat 250%, za 45 lat brak nagrody.
 
 Art. 53a — świadczenie na start 1000 zł, jednorazowo, 30 dni od rozpoczęcia
   przygotowania do zawodu nauczyciela.

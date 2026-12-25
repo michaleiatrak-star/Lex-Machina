@@ -134,7 +134,7 @@ sąd rejonowy (powództwo o prawa stanu, art. 17 pkt 1 KPC).
 ```
 
 ⚠️ **KONTEKST AKTUALNY (do dalszego śledzenia, POZA zakresem tej naprawy):**
-wyrok ETPC z 7.10.2025 r. (A.W. p. Polsce, skarga 1307/21) dotyczący
+wyrok ETPC z 9.10.2025 r. (A.W. p. Polsce, skarga 1307/21; ostateczny 9.01.2026) dotyczący
 nieprawidłowości w postępowaniach o ustalenie pochodzenia dziecka;
 Komisja Kodyfikacyjna Prawa Rodzinnego wydała stanowisko 18.03.2026 r.
 sygnalizujące możliwą potrzebę zmian ustawowych lub wytycznych

@@ -61,7 +61,9 @@ prawnym):
      LUKA klasyfikacyjna pozostaje
 
   3) ⭐⭐ NADUŻYCIE SKAŻONEGO (DENATUROWANEGO) ALKOHOLU — spirytus
-     SKAŻONY jest ZWOLNIONY z akcyzy TYLKO warunkowo: (i) CAŁKOWICIE
+     SKAŻONY jest ZWOLNIONY z akcyzy TYLKO warunkowo (alkohol zawarty
+     w wyrobach niespożywczych nabywanych z UE lub importowanych — odrębnie
+     art. 30 ust. 9 pkt 2 i 3): (i) CAŁKOWICIE
      skażony dopuszczonymi środkami (art. 30 ust. 9 pkt 1) albo (ii)
      skażony określonymi środkami i użyty do wyrobów NIEPRZEZNACZONYCH
      do spożycia przez ludzi, po spełnieniu warunków z art. 32 ust. 4

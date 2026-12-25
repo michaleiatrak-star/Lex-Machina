@@ -119,6 +119,11 @@ mechanizm dwuetapowy, praktycznie kluczowy
     zasoby (art. 119) — jego środki dowodowe też żąda się dopiero od
     NAJWYŻEJ ocenionego wykonawcy
 
+⭐⭐⭐ ART. 128 ust. 1 — BRAKI: gdy oświadczenia z art. 125 ust. 1, podmiotowych środków dowodowych lub innych
+  dokumentów nie złożono, są niekompletne lub błędne, zamawiający WZYWA do złożenia, poprawienia lub
+  uzupełnienia, chyba że wniosek/oferta i tak podlega odrzuceniu albo zachodzą przesłanki unieważnienia;
+  uzupełnienie nie może służyć potwierdzeniu kryteriów selekcji (ust. 3)
+
 ⭐⭐ ART. 127 ust. 2 — wykonawca NIE MUSI składać środków dowodowych,
   które zamawiający JUŻ POSIADA (⭐ np. z wcześniejszego postępowania),
   ale TYLKO jeżeli SAM WYKONAWCA je WSKAŻE i POTWIERDZI ich prawidłowość
@@ -217,7 +222,9 @@ mechanizm dwuetapowy, praktycznie kluczowy
 ⭐ OBOWIĄZEK INFORMACYJNY: zamawiający MA OBOWIĄZEK poinformować
   wykonawców o UNIEWAŻNIENIU WRAZ z uzasadnieniem FAKTYCZNYM i
   PRAWNYM (⭐ brak/niewystarczające uzasadnienie = samodzielna podstawa
-  odwołania do KIO, niezależnie od zasadności SAMEGO unieważnienia)
+  odwołania do KIO, niezależnie od zasadności SAMEGO unieważnienia) — art. 260
+⭐ ART. 261 — unieważnienie z przyczyn leżących po stronie zamawiającego: wykonawcy, których oferty nie
+  podlegały odrzuceniu, mają roszczenie o zwrot uzasadnionych kosztów udziału, w tym przygotowania oferty
 ```
 
 ---

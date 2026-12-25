@@ -169,7 +169,7 @@ UWAGA: Zarzuty NIE służą do ponownego badania zasadności decyzji źródłowe
 | Środek | Organ egzekucyjny | Uwagi |
 |---|---|---|
 | Zajęcie wynagrodzenia za pracę | Naczelnik US; w swoim zakresie też dyrektor oddziału ZUS i organ gminy miejskiej (art. 19 § 2 i 4 — także niżej przy rachunku i wierzytelnościach) | Kwoty wolne: Kodeks pracy (art. 9 § 1 UPEA) |
-| Zajęcie rachunku bankowego (art. 80 § 1–2 UPEA) | Naczelnik US | Kwota wolna — NIE w UPEA: art. 54 ust. 1 Prawa bankowego (`Dz.U. 2026 poz. 38`) — 75 % minimalnego wynagrodzenia miesięcznie (formuła, kwota zmienia się co roku — `prawo-polskie-v2/krajowe/shared/oplaty/04-wartosci-powtarzalne-kotwice.md` 4f) |
+| Zajęcie rachunku bankowego (art. 80 § 1–2 UPEA) | Naczelnik US | Kwota wolna — NIE w UPEA: art. 54 ust. 1 Prawa bankowego (`Dz.U. 2026 poz. 38`) — 75 % minimalnego wynagrodzenia miesięcznie, tylko rachunki oszczędnościowe, oszczędnościowo-rozliczeniowe i lokaty oszczędnościowe osób fizycznych (nie rachunek firmowy); osobno wolne od zajęcia są świadczenia z art. 80 § 2a UPEA, m.in. alimentacyjne, rodzinne, wychowawcze i z pomocy społecznej (formuła, kwota zmienia się co roku — `prawo-polskie-v2/krajowe/shared/oplaty/04-wartosci-powtarzalne-kotwice.md` 4f) |
 | Zajęcie wierzytelności pieniężnej | Naczelnik US | |
 | Zajęcie ruchomości | Naczelnik US | Spis i oszacowanie |
 | Zajęcie nieruchomości | Naczelnik US | Wpis do KW, licytacja |

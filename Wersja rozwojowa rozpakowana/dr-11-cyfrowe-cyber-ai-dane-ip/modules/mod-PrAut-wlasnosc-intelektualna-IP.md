@@ -42,7 +42,7 @@ Przed analizą naruszenia odpowiedz kolejno:
 1. Czy istnieje rezultat działalności twórczej o indywidualnym charakterze?
 2. Czy został ustalony w jakiejkolwiek postaci?
 3. Co jest chronionym sposobem wyrażenia, a co tylko ideą, metodą, procedurą lub zasadą działania?
-4. Kto jest twórcą albo innym pierwotnym/uprawnionym podmiotem?
+4. Kto jest twórcą albo innym pierwotnym/uprawnionym podmiotem? Utwór pracowniczy: pracodawca, z chwilą przyjęcia utworu (art. 12), program komputerowy — z mocy art. 74 ust. 3, o ile umowa nie stanowi inaczej.
 5. Czy prawa majątkowe zostały przeniesione albo udzielono licencji?
 6. Jakie pola eksploatacji obejmuje umowa?
 7. Czy korzystanie mieści się w dozwolonym użytku albo innym ustawowym wyjątku?
