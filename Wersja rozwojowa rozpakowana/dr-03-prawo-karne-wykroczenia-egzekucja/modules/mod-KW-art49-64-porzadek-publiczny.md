@@ -140,7 +140,9 @@ grzywna. **§2:** ta sama kara za naruszenie przepisów o godle, barwach
 i hymnie RP (powiązanie z ustawą o godle, barwach i hymnie RP).
 
 **Art. 49a:** nielegalne przekroczenie granicy RP — grzywna. Usiłowanie
-i pomocnictwo KARALNE (§2).
+i pomocnictwo KARALNE (§2). ⚠️ Przekroczenie z użyciem przemocy, groźby,
+podstępu lub we współdziałaniu z innymi osobami to PRZESTĘPSTWO z art. 264 § 2 KK
+(do 3 lat); organizowanie przekraczania innym — art. 264 § 3 KK (6 miesięcy–8 lat).
 
 **Art. 50:** nieopuszczenie ZBIEGOWISKA PUBLICZNEGO mimo wezwania
 właściwego organu — areszt albo grzywna. Typowy kontekst: rozpraszanie

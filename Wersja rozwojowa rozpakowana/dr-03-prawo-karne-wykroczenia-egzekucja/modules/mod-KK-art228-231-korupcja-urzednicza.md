@@ -37,8 +37,10 @@ osoba zatrudniona w jednostce dysponującej środkami publicznymi, chyba że
 wykonuje wyłącznie czynności usługowe, oraz inna osoba, której uprawnienia
 i obowiązki w działalności publicznej określa ustawa lub umowa międzynarodowa)?
 │
-├─ NIE → rozważ art. 296a (korupcja w sektorze prywatnym, patrz osobny
-│  moduł) zamiast art. 228
+├─ NIE → funkcja publiczna w państwie obcym lub organizacji
+│  międzynarodowej: art. 228 § 6 i art. 229 § 5 KK (kary jak w § 1–5a
+│  i § 1–4a); poza tym rozważ art. 296a (korupcja w sektorze prywatnym,
+│  patrz osobny moduł) zamiast art. 228
 │
 └─ TAK → czy PRZYJĄŁ korzyść majątkową lub OSOBISTĄ (albo ich obietnicę)
    W ZWIĄZKU Z PEŁNIENIEM FUNKCJI?
@@ -152,8 +154,9 @@ lub prywatnego?
 │
 ├─ Typ podstawowy — umyślny (art. 231 §1) →
 │  do 3 lat — ⚠️ NIE WYMAGA korzyści majątkowej jako znamienia (różnica
-│  od 228-230) — wystarczy sama szkoda wynikająca z przekroczenia
-│  uprawnień/zaniechania obowiązków
+│  od 228-230) — wystarczy konkretne niebezpieczeństwo szkody w interesie
+│  publicznym lub prywatnym wskutek przekroczenia uprawnień/niedopełnienia
+│  obowiązków; sama szkoda nie musi nastąpić (SN I KZP 24/12)
 │
 ├─ Działanie W CELU OSIĄGNIĘCIA KORZYŚCI MAJĄTKOWEJ LUB OSOBISTEJ
 │  (art. 231 §2) → od roku do 10 lat (surowszy niż §1 — tu KORZYŚĆ jest

@@ -117,6 +117,8 @@ TYP E — GRZYWNA W CELU PRZYMUSZENIA (UPEA art. 119–125):
   → WYJĄTEK — obowiązki z prawa budowlanego: grzywna JEDNORAZOWA, chyba że chodzi o stan
     nieoszpecający otoczenia (art. 121 § 4); przy rozbiórce budynku kwota wg wzoru z § 5,
     bez limitu 10 000 / 50 000 zł
+  → Środek: zażalenie na postanowienie o nałożeniu grzywny (art. 122 § 3), w terminie 7 dni
+    od doręczenia lub ogłoszenia (art. 17 § 1); odrębnie zarzuty w sprawie egzekucji (art. 33)
   → Umorzenie: na wniosek zobowiązanego (art. 125 UPEA) po wykonaniu obowiązku — grzywny
     nieuiszczone; uiszczone lub ściągnięte mogą być zwrócone w 75 % lub w całości (art. 126)
   → Organ: organ egzekucyjny obowiązków NIEPIENIĘŻNYCH (art. 20 UPEA): wojewoda, właściwy organ

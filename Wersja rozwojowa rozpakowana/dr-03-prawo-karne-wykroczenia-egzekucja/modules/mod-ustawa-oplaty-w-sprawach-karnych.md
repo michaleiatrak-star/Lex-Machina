@@ -207,7 +207,7 @@ psychiatryczna).
 |---|---|---|
 | skazanie, oskarżenie publiczne (także warunkowe umorzenie — art. 629) | oskarżony | art. 627 KPK |
 | skazanie, oskarżenie prywatne (także warunkowe umorzenie — art. 629) | oskarżony: koszty procesu na rzecz oskarżyciela prywatnego oraz niepokryte wydatki na rzecz Skarbu Państwa | art. 628 KPK |
-| uniewinnienie / umorzenie, **oskarżenie prywatne** | oskarżyciel prywatny; przy pojednaniu — każdy w swoim zakresie, o ile ugoda nie stanowi inaczej | art. 632 pkt 1 KPK |
+| uniewinnienie / umorzenie, **oskarżenie prywatne** | oskarżyciel prywatny; przy pojednaniu — każdy w swoim zakresie, o ile ugoda nie stanowi inaczej. Wyjątek: umorzenie z powodu znikomej społecznej szkodliwości czynu (art. 17 § 1 pkt 3 KPK) — odpowiednio jak przy skazaniu (art. 627–628 KPK) | art. 632 pkt 1, art. 629 KPK |
 | uniewinnienie / umorzenie, **oskarżenie publiczne** | Skarb Państwa, z wyjątkiem należności pełnomocnika pokrzywdzonego lub oskarżyciela posiłkowego | art. 632 pkt 2 KPK |
 | wypadki wyjątkowe przy umorzeniu | sąd może obciążyć oskarżonego | art. 632a § 1 KPK |
 | uniewinnienie lub umorzenie, gdy oskarżony skierował podejrzenie przeciwko sobie, ukrywaniem się przyczynił się do przedawnienia albo umorzono z art. 11 § 1 | sąd obciąża oskarżonego w całości lub w części | art. 632a § 2 KPK |
@@ -227,8 +227,11 @@ z 2003 r. zostało wprost uchylone (§ 3 nowego aktu). ⚠️ § 2 nowego
 rozporządzenia: jeżeli obowiązek uiszczenia **powstał przed** 1.07.2025, wpłaca
 się kwotę **dotychczasową** — decyduje data powstania obowiązku, nie data wpłaty.
 ⚠️ Ryczałt **nie obejmuje** kosztów z art. 618 § 1 pkt 5 i 11. ⚠️ Art. 622 KPK
-przewiduje zwrot przy pojednaniu przed wszczęciem przewodu sądowego — odczytać
-przy sprawie.
+przewiduje zwrot całości przy pojednaniu przed wszczęciem przewodu sądowego,
+warunkowym umorzeniu, umorzeniu z powodu niepoczytalności lub znikomej społecznej
+szkodliwości albo stwierdzenia znamion przestępstwa ściganego z urzędu oraz przy
+zmianie trybu ścigania po przyłączeniu się prokuratora; połowy — przy pojednaniu
+po rozpoczęciu przewodu.
 
 ## 11. Połączenia
 

@@ -199,7 +199,9 @@ podlega karze pozbawienia wolności OD 3 MIESIĘCY DO 5 LAT
 
 Checklist praktyczny:
 □ Czy pokrzywdzony był OSOBĄ PRYWATNĄ (nie funkcjonariuszem) podejmującą
-  INTERWENCJĘ — jeśli TAK, sprawdź TEN przepis, nie art. 222-224
+  INTERWENCJĘ — jeśli TAK, sprawdź TEN przepis, nie art. 222-224; WYJĄTEK: w obronie
+  koniecznej cudzego dobra (art. 231b § 1) — ochrona jak funkcjonariusza,
+  czyli art. 222-224 i 226
 □ Czy doszło do NARAŻENIA na bezpośrednie niebezpieczeństwo
   utraty życia/ciężkiego uszczerbku — jeśli TAK, kwalifikacja z NOWEGO
   §2 (3 m-ce–5 lat), nie z §1 (do 2 lat)

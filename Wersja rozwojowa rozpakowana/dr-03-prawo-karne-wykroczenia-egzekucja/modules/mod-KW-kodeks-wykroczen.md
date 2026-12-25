@@ -16,7 +16,7 @@ granica wykroczenie/przestępstwo (800 zł / 0,5‰).
 ## ZASADA ABSOLUTNA — TERMIN 7 DNI NA SPRZECIW
 
 Sprzeciw od wyroku nakazowego → **7 dni od doręczenia** (art. 94 § 1 KPW w zw. z art. 506 § 1 KPK). ZAWITY. ✅ [VER] RZĄD 1 2026-10-17 — KPW `Dz.U. 2026 poz. 1336` art. 94 § 1, KPK `Dz.U. 2026 poz. 490` art. 506 § 1.
-**Po upływie wyrok nakazowy staje się prawomocny — wzrusza go tylko przywrócenie terminu:** przyczyna niezależna od strony, wniosek w zawitym terminie 7 dni od ustania przeszkody razem ze sprzeciwem (art. 126 § 1 KPK w zw. z art. 38 § 1 KPW).
+**Po upływie wyrok nakazowy staje się prawomocny — strona wzrusza go przywróceniem terminu, a wyjątkowo wnioskiem o wznowienie (art. 113 KPW; kasacja — tylko PG, RPO, w sprawach praw dziecka RPD, art. 110 § 1 KPW). Przywrócenie terminu:** przyczyna niezależna od strony, wniosek w zawitym terminie 7 dni od ustania przeszkody razem ze sprzeciwem (art. 126 § 1 KPK w zw. z art. 38 § 1 KPW).
 
 ---
 

@@ -164,7 +164,9 @@ co odzwierciedla osobisty charakter chronionego dobra.
 **Art. 127 (samowolne użycie cudzej rzeczy):** ✅ różni się od kradzieży
 brakiem zamiaru przywłaszczenia (animus rem sibi habendi) — sprawca
 używa rzeczy bez zgody, ale zamierza ją zwrócić — typowy przykład:
-"pożyczenie" cudzego roweru/samochodu bez pytania, z zamiarem oddania.
+"pożyczenie" cudzego roweru bez pytania, z zamiarem oddania. ⛔ Zabór
+cudzego POJAZDU MECHANICZNEGO (np. samochodu) w celu krótkotrwałego użycia
+to PRZESTĘPSTWO — art. 289 §1 KK (3 m-ce – 5 lat), niezależnie od wartości.
 Grzywna albo nagana. Ściganie NA ŻĄDANIE pokrzywdzonego.
 
 **Art. 128 (gry hazardowe):** urządzanie gry hazardowej w celu osiągnięcia

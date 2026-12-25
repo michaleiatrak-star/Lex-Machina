@@ -141,7 +141,7 @@ Art. 111 określa podstawy kasacji, a art. 112 zakres odpowiedniego stosowania p
 
 ### Wznowienie
 
-Dział reguluje również wznowienie postępowania. Właściwość sądu i opłatę od wniosku należy sprawdzić w aktualnym KPW oraz ustawie o opłatach w sprawach karnych.
+Dział reguluje również wznowienie postępowania. Orzeka sąd okręgowy, a w sprawie zakończonej jego orzeczeniem — sąd apelacyjny (art. 113 § 3). Strona niebędąca prokuratorem dołącza dowód wniesienia opłaty (art. 113 § 2); jej wysokość określa rozporządzenie wydane na podstawie art. 118 § 2 KPW, nie ustawa o opłatach w sprawach karnych.
 
 ## 14. Dział XII — po prawomocności
 

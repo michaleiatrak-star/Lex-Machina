@@ -18,6 +18,8 @@
 ```
 START: Jaki jest przedmiot czynu?
 │
+├─ NOWA SUBSTANCJA PSYCHOAKTYWNA → posiadanie: ART. 62b ustawy PN, nie art. 62 (ust. 1 grzywna;
+│  ust. 2 znaczna ilość: grzywna, ograniczenie wolności albo PW do lat 3; ust. 3 umorzenie możliwe)
 └─ Środek odurzający lub substancja psychotropowa (ustawa o przeciwdziałaniu narkomanii) ↓
 
 CO ROBIŁ SPRAWCA?
@@ -47,6 +49,10 @@ CO ROBIŁ SPRAWCA?
 │   │  (grzywna i 2–12 lat PW)
 │   └─ Wypadek mniejszej wagi → ART. 56 ust. 2 (grzywna, ogr. wolności
 │      albo PW do roku) / ART. 59 ust. 3 (grzywna, ogr. wolności albo PW do 2 lat)
+│
+├─ WYTWARZAŁ / PRZETWARZAŁ → ART. 53 ustawy PN (ust. 1 do 3 lat PW); PRZYWOZIŁ / WYWOZIŁ /
+│  PRZEWOZIŁ → ART. 55 ustawy PN (ust. 1 grzywna i do 5 lat PW); w obu znaczna ilość albo cel
+│  korzyści majątkowej lub osobistej → grzywna i 3–20 lat PW
 │
 └─ UPRAWIAŁ (mak poza niskomorfinowym / konopie poza włóknistymi / krzew koki)
     └─ → ART. 63 ust. 1 ustawy PN (do 3 lat PW)
@@ -159,7 +165,8 @@ CZY KIEROWCA BYŁ POD WPŁYWEM SUBSTANCJI?
     ├─ Skutek nie sięga art. 157 § 1 KK, ale zachowanie spowodowało
     │  zagrożenie bezpieczeństwa w ruchu → sprawdź ART. 86 KW; sam
     │  uszczerbek do 7 dni nie przesądza automatycznie kwalifikacji
-    ├─ Skutek z art. 157 § 1 → ART. 177 § 1 KK (do 3 lat PW)
+    ├─ Skutek z art. 157 § 1 → ART. 177 § 1 KK (do 3 lat PW); pokrzywdzona wyłącznie
+    │  osoba najbliższa → ściganie na jej wniosek (§ 3)
     ├─ Śmierć lub ciężki uszczerbek → ART. 177 §2 KK (6 m-cy – 8 lat PW)
     ├─ Śmierć/ciężki uszczerbek + nielegalny wyścig, art. 178d albo
     │  obowiązujący zakaz → ART. 177 § 2a KK (1–10 lat PW)

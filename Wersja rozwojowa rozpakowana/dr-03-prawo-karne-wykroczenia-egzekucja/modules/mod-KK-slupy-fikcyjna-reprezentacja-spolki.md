@@ -121,7 +121,7 @@ DODATKOWO na odpowiedzialność z:
   przedstawianie nieprawdziwych danych (art. 587, do 2 lat; nieumyślnie do 1 roku)
 □ Nieprowadzenie ksiąg rachunkowych — ustawa o rachunkowości, nie KSH
 □ Art. 299 KSH (odpowiedzialność CYWILNA, nie karna) — subsydiarna
-  odpowiedzialność członków zarządu wobec wierzycieli przy bezskutecznej
+  odpowiedzialność członków zarządu spółki z o.o. wobec wierzycieli przy bezskutecznej
   egzekucji z majątku spółki — to JEST realnym ryzykiem finansowym
   słupa, niezależnym od odpowiedzialności karnej; zwolnienie (§ 2): wniosek
   o upadłość lub restrukturyzacja we właściwym czasie, brak winy albo brak

@@ -210,7 +210,9 @@ ROZRÓŻNIENIE: powrót do nazwiska PO ROZWODZIE (art. 59 KRO) — oświadczenie
 przed kierownikiem USC lub konsulem, w ciągu ROKU od uprawomocnienia rozwodu
 (⛔ nie „3 miesięcy" — brzmienie od 8.10.2025), WYŁĄCZNIE powrót do nazwiska
 sprzed małżeństwa; to czynność przed USC, nie postępowanie sądowe. Ustawa z 2008 r. jest szerszym
-mechanizmem, dostępnym zawsze, dla każdego ważnego powodu.
+mechanizmem, dostępnym bez terminu, dla każdego ważnego powodu, ale tylko dla
+obywateli polskich, bezpaństwowców zamieszkałych w RP i osób ze statusem uchodźcy
+nadanym w RP (art. 2; uchodźca — z zastrzeżeniem art. 4 ust. 2), nie dla innych cudzoziemców.
 
 ✅ UZUPEŁNIONE 2026-08-13c (wcześniej: "punkt startowy") — zweryfikowane
 w 5+ zgodnych źródłach (portale gov.pl gmin/BIP, adwokatpazdan.pl,

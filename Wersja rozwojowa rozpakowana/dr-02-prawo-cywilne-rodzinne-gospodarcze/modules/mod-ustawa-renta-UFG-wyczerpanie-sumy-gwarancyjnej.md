@@ -32,4 +32,4 @@ source_policy: "RZĄD 1 only"
 
 ## Powiązania
 
-`mod-ustawa-ubezpieczenia-obowiazkowe-UFG-PBUK` (OC, UFG), renta i odszkodowanie — `mod-KC-current-state-COV` (art. 444–446 KC).
+`mod-ustawa-ubezpieczenia-obowiazkowe-UFG-PBUK` (OC, UFG), renta — `mod-KC-ubezpieczenia` (art. 444 § 2 KC), zadośćuczynienie i roszczenia bliskich — `mod-KC-dobra-osobiste` (art. 445–446² KC).

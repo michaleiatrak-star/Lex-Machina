@@ -71,6 +71,9 @@ Podstawy uchylenia (§ 1 i §1a):
 ```
 Kradzież (i przywłaszczenie):
   Wartość ≤ 800 zł → art. 119 KW (WYKROCZENIE) — obowiązuje od 01.10.2023
+  ⚠️ WYJĄTKI (art. 130 KW) — przestępstwo bez względu na wartość: kradzież z włamaniem
+     lub szczególnie zuchwała, przemoc albo groźba jej natychmiastowego użycia,
+     przedmiot: broń, amunicja, materiały lub przyrządy wybuchowe
   Wartość > 800 zł → art. 278 KK (PRZESTĘPSTWO)
   ⚠️ Kumulacja wykroczeń (czyn ciągły art. 12 §2 KK):
      suma wartości kilku kradzieży < 800 zł każda może przekroczyć próg
@@ -95,7 +98,7 @@ Inne granice (art. 124 KW):
 | 92a §1 | Prędkość: do 10 / 11–15 / 16–20 / 21–25 / 26–30 km/h | 50 / 100 / 200 / 300 / 400 zł (lp. 72–76) | do 5 000 zł (§ 1) |
 | 92a §2 | Prędkość: 31–40 / 41–50 / 51–60 / 61–70 / 71+ km/h | 800/1600, 1000/2000, 1500/3000, 2000/4000, 2500/5000 zł (lp. 77–81) | nie niższa niż 800 zł; do 30 000 zł |
 | 94 §1 | Pojazd mechaniczny bez uprawnień | mandat WYKLUCZONY — obligatoryjny zakaz prowadzenia pojazdów (art. 94 § 3 KW, art. 96 § 2 KPW) | areszt, ograniczenie wolności albo grzywna nie niższa niż 1 500 zł; do 30 000 zł (§ 1a) |
-| 96 §3 | Niewskazanie kierującego | min. 4 000 (sprawa o przestępstwo, lp. 239) / min. 2 000 (zagrożenie, lp. 240) / dwukrotność grzywny za naruszenie (prędkość, lp. 241) | do 30 000 zł (§ 1a) |
+| 96 §3 | Niewskazanie kierującego | min. 4 000 (sprawa o przestępstwo, lp. 239) / min. 2 000 (zagrożenie, lp. 240) / dwukrotność grzywny za naruszenie, min. 800 (prędkość, lp. 241) | do 30 000 zł (§ 1a) |
 
 *✅ [VER: ELI RZĄD 1 — rozp. PRM z 24.11.2003 (DU/2003/2023; t.j. DU/2013/1624; akty zmieniające wg /references: 2015/506, 2017/1436, 2021/556, 2021/2484 — nowa tabela B, 2023/1256 — ostatnia zmiana) text.pdf, odczyt 2026-10-04]. „Brak wiersza” — wysokość mandatu poza taryfikatorem: granice z art. 96 KPW, o ile nie zachodzi zakaz z art. 96 § 2 (m.in. gdy należałoby orzec środek karny). Korekta AUDYT-2026-10-04e: poprzednia tabela („stan: wrzesień 2022”) podawała m.in. 100 zł za przekroczenie do 10 km/h (jest 50 zł) i mandaty dla 87 § 1 / 94 § 1, których taryfikator nie zawiera.*
 *Korekta AUDYT-2026-10-04c: art. 92a § 2 KW obejmuje przekroczenie o PONAD 30 km/h (grzywna nie niższa niż 800 zł, do 30 000 zł z art. 24 § 1a); przekroczenie do 30 km/h = art. 92a § 1, górna granica 5 000 zł (art. 24 § 1 — § 1a wymienia wyłącznie § 2). ✅ [VER: ELI RZĄD 1 — DU/2025/734 (t.j. KW) text.pdf + DU/2025/1872 text.pdf (art. 1; wejście w życie art. 9: 30 dni od ogłoszenia 29.12.2025 → 29.01.2026, ELI entryIntoForce 2026-01-29); odczyt 2026-10-04]*
@@ -155,7 +158,8 @@ Zatarcie ukarania:         2 lata od wykonania kary / grzywny / środka
 □ Jaka kwota / jaki czyn? → czy wyczerpuje znamiona wykroczenia?
 □ Czy wartość mienia przekracza 800 zł? → może być przestępstwo KK
 □ Czy alkohol > 0,5‰? → art. 178a KK (przestępstwo), nie wykroczenie
-□ Czy termin przedawnienia nie upłynął? (1 rok od czynu)
+□ Czy termin przedawnienia nie upłynął? (1 rok od czynu; gdy w tym czasie wszczęto
+  postępowanie — jeszcze 2 lata od końca tego roku, art. 45 § 1 KW)
 □ Czy to recydywa w rozumieniu taryfikatora (ten sam typ w 24 m-cy)?
 □ Czy mandat naruszał art. 96 §2 KPSW? → uchylenie obligatoryjne
 ```

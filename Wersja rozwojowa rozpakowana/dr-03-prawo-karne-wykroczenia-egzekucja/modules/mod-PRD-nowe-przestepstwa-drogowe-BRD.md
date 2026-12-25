@@ -237,8 +237,9 @@ PRAWO INTERTEMPORALNE — CZYNY SPRZED 29.01.2026 (art. 4 § 1 KK):
   → NOWE: przepadek obligatoryjny dopiero od 1,5‰ (art. 44b § 1a), poniżej — fakultatywny
     (§ 1); zamiast równowartości — nawiązka 5 000–500 000 zł (§ 6); art. 178a § 5 uchylony
   → Sąd stosuje ustawę względniejszą jako całość, in concreto; nowych typów i surowszych
-    instytucji (art. 177 § 2a, 178c, 178d, art. 42 § 1a, art. 69 § 4 pkt 3) NIE stosuje się
-    do czynów sprzed 29.01.2026
+    instytucji (art. 177 § 2a, 178c, 178d, art. 69 § 4 pkt 3) NIE stosuje się
+    do czynów sprzed 29.01.2026; art. 42 § 1a istniał wcześniej: zakaz był obowiązkowy także
+    wtedy przy art. 178b, 180a i 244 (niezastosowanie się do zakazu prowadzenia pojazdów)
   ✅ [VER: ELI DU/2025/383 (t.j. KK sprzed zmiany) art. 44b, 178 § 3, 178a § 5 i DU/2026/1342
      art. 44b, RZĄD 1, 2026-10-20]
 
@@ -267,7 +268,8 @@ art. 8a u.k.p.):
     • co najmniej 5-letni staż pj kat. B
     • brak zakazu prowadzenia pojazdów obecnie i w ostatnich 5 latach
     • pełna trzeźwość
-  → Naruszenie: poważne konsekwencje dla okresu próbnego
+  → Przewóz osoby poniżej 18 lat bez osoby towarzyszącej albo jazda po alkoholu (>0,0‰) w okresie
+    próbnym (art. 91 ust. 4–5 u.k.p.) → starosta COFA uprawnienia (art. 103 ust. 1 pkt 3 lit. b u.k.p.)
 
 OKRES PRÓBNY DLA pj OD 17 LAT:
   → 3 lata, nie dłużej niż do ukończenia 20 lat (co nastąpi wcześniej)

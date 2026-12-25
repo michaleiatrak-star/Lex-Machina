@@ -123,7 +123,9 @@ MINIMUM. Art. 85 ust. 1 t.j. 2026/980: wynagrodzenie zawodowej rodziny
 zastępczej/RDD nie niższe niż **4 100 zł** (kwota z ustawy); ust. 2 —
 pogotowie rodzinne nie mniej niż 124% tej kwoty. Kwoty z art. 85
 NIE podlegają waloryzacji z art. 86 ust. 2 (obejmuje on art. 54, 62, 75, 80 ust. 1 i 81), więc
-ustawowe minimum to 4 100 zł i 5 084 zł (124%); 4 902 zł i 6 079 zł to stawki lokalne. POTWIERDZONY REALNY ZAKRES między powiatami
+ustawowe minimum to 4 100 zł i 5 084 zł (124%); 4 902 zł i 6 079 zł to stawki lokalne.
+ALE wynagrodzenie OKREŚLONE W UMOWIE (art. 54 ust. 3 pkt 9, art. 62 ust. 2 pkt 7, art. 75 ust. 2 pkt 6)
+podlega corocznej waloryzacji od 1 czerwca (art. 86 ust. 2) — sprawdź, czy powiat ją zastosował. POTWIERDZONY REALNY ZAKRES między powiatami
 (2026 r.): od ustawowego minimum do znacznie wyższych stawek lokalnych
 (np. Świebodzin: pogotowie 9 136 zł, RDD 9 136 zł; Puławy: pogotowie
 6 079 zł, zawodowa 4 902 zł; Szczecinek: pogotowie 124%×6000 zł=7 440

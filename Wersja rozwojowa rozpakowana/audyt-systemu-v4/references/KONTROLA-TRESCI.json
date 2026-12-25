@@ -232,6 +232,14 @@
    "wiersz": "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art296a-korupcja-sektor-prywatny.md: > 5 mln zł  → art. 306b §1 → 3-20 lat (ZBRODNIA)",
    "wynik": "zgodne"
   },
+  "1b2d267def493ac2": {
+   "brzmienie": "ee642f3a15d4",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/1307 art. 153b, art. 158a: 7 d",
+   "uwaga": "przeczytane: wartość albo jednostka z innego aktu lub ustępu powołanego w wierszu",
+   "wiersz": "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KKW-kodeks-karny-wykonawczy.md: (art. 153b §2) oraz ich odwołania (art. 158a) — 7 dni (art. 460 KPK",
+   "wynik": "zgodne"
+  },
   "1d421d14e486f7b1": {
    "brzmienie": "1f281efe82c9",
    "data": "2026-12-22",
@@ -2000,6 +2008,14 @@
    "wiersz": "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-maly-ruch-graniczny.md: art. 4 ust. 1  ⭐     pobyt w strefie przygranicznej drugiej Strony KAŻDORAZOWO DO 30 DNI od dnia wjazdu;",
    "wynik": "zgodne"
   },
+  "f7bc02464233ca47": {
+   "brzmienie": "d76e74e832a2",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/1342 art. 278: 800 zł",
+   "uwaga": "przeczytane: wartość albo jednostka z innego aktu lub ustępu powołanego w wierszu",
+   "wiersz": "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-KPW-framework-szczegolowy.md: Wartość > 800 zł → art. 278 KK (PRZESTĘPSTWO)",
+   "wynik": "zgodne"
+  },
   "f8c216f45a8dbfb5": {
    "brzmienie": "264c2cdb565b",
    "data": "2026-12-22",
@@ -3042,7 +3058,7 @@
    "wartosci": 22
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-umowy-nazwane/czesc-01-sprzedaz-rekojmia-zamiana-dostawa.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/795": [
      "118",
@@ -3195,7 +3211,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "d7623a94a9b9",
+   "sha": "53fd9462b9a4",
    "wartosci": 8
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-umowy-nazwane/czesc-02-dzierzawa-uzyczenie-rachunek-bankowy.md": {
@@ -3650,7 +3666,7 @@
    "wartosci": 3
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-01-przedawnienie-kara-umowna-wady-wzbogacenie-odsetki.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/468": [
      "1007",
@@ -3770,8 +3786,8 @@
    },
    "otwarte": 0,
    "porownane": 18,
-   "sha": "603444a34cc7",
-   "wartosci": 27
+   "sha": "034ff2a9ff26",
+   "wartosci": 28
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-02-skarga-paulianska.md": {
    "data": "2026-12-25",
@@ -3872,7 +3888,7 @@
    "wartosci": 2
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-04-aneks-d-sluzebnosci.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/468": [
      "124",
@@ -3999,8 +4015,8 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "b393074a660a",
-   "wartosci": 14
+   "sha": "92487e3d15cb",
+   "wartosci": 16
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-05-aneks-e-wywlaszczenie.md": {
    "data": "2026-12-25",
@@ -4124,15 +4140,17 @@
    "wartosci": 14
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-06-bezumowne-korzystanie.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/468": [
+     "228",
      "229"
     ],
     "DU/2026/795": [
      "118",
      "224",
      "225",
+     "228",
      "229",
      "230",
      "677"
@@ -4173,7 +4191,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "d03b8da26483",
+   "sha": "e7c6017b0d42",
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-07-zameldowanie-wymeldowanie.md": {
@@ -4795,7 +4813,7 @@
    "wartosci": 2
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-07-procedura-dowody-zmiana-danych.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/236": [
      "172",
@@ -4883,7 +4901,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "d790703b6079",
+   "sha": "31d5387f3ece",
    "wartosci": 18
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-08-referencje-strategia.md": {
@@ -4949,7 +4967,7 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1228": [
      "118"
@@ -4969,6 +4987,7 @@
     "DU/2026/795": [
      "118",
      "361",
+     "362",
      "415",
      "430",
      "433",
@@ -5015,8 +5034,8 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "5c65f3790e4e",
-   "wartosci": 8
+   "sha": "4a1bb8442f84",
+   "wartosci": 7
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-dobra-osobiste.md": {
    "data": "2026-12-25",
@@ -6277,7 +6296,7 @@
    "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KP-art943-mobbing-dyskryminacja.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1228": [
      "13",
@@ -6353,7 +6372,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "928178390453",
+   "sha": "b360e4038683",
    "wartosci": 4
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-art162-zastrzezenie-protokol.md": {
@@ -12872,7 +12891,7 @@
    "wartosci": 40
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-piecza-zastepcza-rodzina-zastepcza.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/980": [
      "103",
@@ -12891,6 +12910,7 @@
      "59",
      "61",
      "61a",
+     "75",
      "80",
      "85",
      "86",
@@ -12972,7 +12992,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "2614bc964a04",
+   "sha": "04ebe026d893",
    "wartosci": 28
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-pies-droga-rowerowa-odpowiedzialnosc.md": {
@@ -13029,8 +13049,10 @@
      "44",
      "48",
      "5",
+     "54",
      "55",
-     "59"
+     "59",
+     "61"
     ]
    },
    "odczyt": {
@@ -13108,7 +13130,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "2f92de537ede",
+   "sha": "c01c12c7f1db",
    "wartosci": 12
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-prawo-spoldzielcze.md": {
@@ -14378,7 +14400,7 @@
    "wartosci": 1
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-cudzoziemcy.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1079": [
      "105",
@@ -14389,6 +14411,7 @@
      "137",
      "138a",
      "139a",
+     "159",
      "195",
      "2",
      "211",
@@ -14591,7 +14614,7 @@
    },
    "otwarte": 0,
    "porownane": 25,
-   "sha": "44a1b91da977",
+   "sha": "14e9c655ca1d",
    "wartosci": 41
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-deweloperska.md": {
@@ -16098,7 +16121,7 @@
    "wartosci": 10
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-renta-UFG-wyczerpanie-sumy-gwarancyjnej.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2019/1631": [
      "1",
@@ -16132,7 +16155,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "96bd36e73a82",
+   "sha": "493295f672df",
    "wartosci": 1
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-rodzinne-ogrody-dzialkowe.md": {
@@ -16938,7 +16961,7 @@
    "wartosci": 21
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-01-ogolny-mienie-rozboj.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "115",
@@ -17036,9 +17059,9 @@
     "sha": "42030b5f3cac"
    },
    "otwarte": 0,
-   "porownane": 11,
-   "sha": "0be2e515b335",
-   "wartosci": 46
+   "porownane": 15,
+   "sha": "c3eda10d6c49",
+   "wartosci": 50
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-02-zdrowie-zycie-pobicia.md": {
    "data": "2026-12-24",
@@ -17167,7 +17190,7 @@
    "wartosci": 13
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-04-narkotyki-drogowe.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "115",
@@ -17191,6 +17214,7 @@
      "46",
      "56",
      "59",
+     "62",
      "87"
     ]
    },
@@ -17248,8 +17272,8 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "e3144d52a948",
-   "wartosci": 32
+   "sha": "adbfce223b38",
+   "wartosci": 35
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-05-wolnosc-seksualne.md": {
    "data": "2026-12-24",
@@ -17530,7 +17554,7 @@
    "wartosci": 39
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-08-referencje-master-lista.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "10",
@@ -17671,7 +17695,7 @@
    },
    "otwarte": 0,
    "porownane": 107,
-   "sha": "88eff84407e6",
+   "sha": "598eec5aa13e",
    "wartosci": 127
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-KPK-framework-karne.md": {
@@ -18130,7 +18154,7 @@
    "wartosci": 12
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art101-105-przedawnienie-karalnosci.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/633": [
      "101",
@@ -18206,8 +18230,8 @@
    },
    "otwarte": 0,
    "porownane": 25,
-   "sha": "5d76a1b464e0",
-   "wartosci": 58
+   "sha": "81562936844e",
+   "wartosci": 59
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art127-139-przeciwko-RP.md": {
    "data": "2026-12-24",
@@ -18332,7 +18356,7 @@
    "wartosci": 60
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art163-172-bezpieczenstwo-powszechne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/633": [
      "120",
@@ -18362,6 +18386,7 @@
      "170",
      "171",
      "172",
+     "254a",
      "3"
     ]
    },
@@ -18398,9 +18423,9 @@
     "sha": "82f2764015f2"
    },
    "otwarte": 0,
-   "porownane": 13,
-   "sha": "82f2764015f2",
-   "wartosci": 17
+   "porownane": 15,
+   "sha": "4006b16c9bd8",
+   "wartosci": 19
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art18-22-formy-popelnienia.md": {
    "data": "2026-12-24",
@@ -18657,7 +18682,7 @@
    "wartosci": 1
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art222-226-ochrona-funkcjonariusza.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "115",
@@ -18712,11 +18737,11 @@
    },
    "otwarte": 0,
    "porownane": 25,
-   "sha": "407eb26efc42",
+   "sha": "dd2d2fd99643",
    "wartosci": 25
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art228-231-korupcja-urzednicza.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "11",
@@ -18757,7 +18782,7 @@
    },
    "otwarte": 0,
    "porownane": 23,
-   "sha": "9c6574c584ab",
+   "sha": "437edccf4fbf",
    "wartosci": 27
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art233-244b-przeciwko-wymiarowi-sprawiedliwosci.md": {
@@ -19765,7 +19790,7 @@
    "wartosci": 4
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-cyberprzestepstwa-szczegolowy.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "1",
@@ -19785,6 +19810,7 @@
      "267",
      "268",
      "268a",
+     "269",
      "269a",
      "269b",
      "269c",
@@ -19872,7 +19898,7 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "d450005d9c8c",
+   "sha": "30becd6de894",
    "wartosci": 25
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kodeks-karny.md": {
@@ -20041,7 +20067,7 @@
    "wartosci": 20
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-slupy-fikcyjna-reprezentacja-spolki.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "18",
@@ -20120,7 +20146,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "f90b387c207b",
+   "sha": "3ba66b9b4762",
    "wartosci": 7
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KKS-karny-skarbowy-i-AML.md": {
@@ -20265,9 +20291,10 @@
    "wartosci": 0
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KKW-kodeks-karny-wykonawczy.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1307": [
+     "1",
      "10",
      "102",
      "103",
@@ -20296,9 +20323,11 @@
      "152",
      "153",
      "153a",
+     "153b",
      "154",
      "155",
      "156",
+     "158a",
      "160",
      "161",
      "162",
@@ -20631,9 +20660,9 @@
     "sha": "9df66f08ff3b"
    },
    "otwarte": 0,
-   "porownane": 21,
-   "sha": "c7dde7f45a91",
-   "wartosci": 58
+   "porownane": 22,
+   "sha": "413812b2aa1f",
+   "wartosci": 59
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KKW-uzupelnienie-pokrycia-2026.md": {
    "data": "2026-12-25",
@@ -21389,7 +21418,7 @@
    "wartosci": 18
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KPK-tryby-scigania.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/383": [
      "148",
@@ -21410,6 +21439,7 @@
      "60"
     ],
     "DU/2026/1342": [
+     "101",
      "148",
      "156",
      "157",
@@ -21504,8 +21534,8 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "6e5aa26b3070",
-   "wartosci": 6
+   "sha": "fc5f4cc75eb9",
+   "wartosci": 7
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KPK-wspolpraca-miedzynarodowa-karna.md": {
    "data": "2026-12-24",
@@ -21658,7 +21688,7 @@
    "wartosci": 12
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KPW-kodeks-postepowania-w-sprawach-o-wykroczenia.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1178": [
      "1",
@@ -21674,8 +21704,10 @@
      "110",
      "111",
      "112",
+     "113",
      "115",
      "116a",
+     "118",
      "17",
      "2",
      "3",
@@ -21778,11 +21810,11 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "9ed750cc3544",
+   "sha": "b518dd98fde5",
    "wartosci": 5
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-KPW-framework-szczegolowy.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1336": [
      "1",
@@ -21825,6 +21857,7 @@
      "119",
      "120",
      "124",
+     "130",
      "16",
      "17",
      "24",
@@ -22058,9 +22091,9 @@
     "sha": "f63351b9d9b3"
    },
    "otwarte": 0,
-   "porownane": 18,
-   "sha": "7207e6785312",
-   "wartosci": 70
+   "porownane": 19,
+   "sha": "a71629b636bd",
+   "wartosci": 71
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art1-48-czesc-ogolna.md": {
    "data": "2026-12-24",
@@ -22302,7 +22335,7 @@
    "wartosci": 38
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art119-131-przeciwko-mieniu.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1336": [
      "119",
@@ -22328,6 +22361,7 @@
      "24",
      "278",
      "288",
+     "289",
      "5"
     ],
     "DU/2026/1372": [
@@ -22392,9 +22426,9 @@
     "sha": "4f0ecfd0d02b"
    },
    "otwarte": 0,
-   "porownane": 15,
-   "sha": "37d800c30431",
-   "wartosci": 32
+   "porownane": 17,
+   "sha": "4b6694dd2742",
+   "wartosci": 34
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art132-166-pozostale-rozdzialy.md": {
    "data": "2026-12-24",
@@ -22554,7 +22588,7 @@
    "wartosci": 22
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art49-64-porzadek-publiczny.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1336": [
      "119",
@@ -22573,6 +22607,7 @@
     "DU/2026/1342": [
      "119",
      "256",
+     "264",
      "36",
      "37",
      "43",
@@ -22781,9 +22816,9 @@
     "sha": "cbac376d0414"
    },
    "otwarte": 0,
-   "porownane": 8,
-   "sha": "91a27297fc2a",
-   "wartosci": 20
+   "porownane": 10,
+   "sha": "55adb8dc1d70",
+   "wartosci": 22
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art65-69-instytucje.md": {
    "data": "2026-12-23",
@@ -23123,9 +23158,11 @@
    "wartosci": 0
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-kodeks-wykroczen.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1336": [
+     "110",
+     "113",
      "94"
     ],
     "DU/2026/1342": [
@@ -23186,11 +23223,11 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "052ed52f7d8c",
+   "sha": "a147947e7647",
    "wartosci": 8
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-PRD-nowe-przestepstwa-drogowe-BRD.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1872": [
      "1",
@@ -23222,8 +23259,10 @@
      "42",
      "43",
      "50",
+     "69",
      "84",
-     "8a"
+     "8a",
+     "91"
     ],
     "DU/2026/1336": [
      "1",
@@ -23237,7 +23276,9 @@
      "42",
      "43",
      "50",
+     "69",
      "84",
+     "91",
      "96"
     ],
     "DU/2026/1342": [
@@ -23252,6 +23293,7 @@
      "177",
      "178",
      "178a",
+     "178b",
      "178c",
      "178d",
      "2",
@@ -23272,7 +23314,8 @@
      "66",
      "67",
      "69",
-     "84"
+     "84",
+     "91"
     ],
     "DU/2026/1372": [
      "1",
@@ -23291,9 +23334,11 @@
      "43",
      "50",
      "52aa",
+     "69",
      "84",
      "86c",
-     "90"
+     "90",
+     "91"
     ],
     "DU/2026/1466": [
      "1",
@@ -23321,7 +23366,8 @@
      "42",
      "43",
      "50",
-     "84"
+     "84",
+     "91"
     ]
    },
    "odczyt": {
@@ -23415,8 +23461,8 @@
    },
    "otwarte": 0,
    "porownane": 25,
-   "sha": "9845eb32c3b0",
-   "wartosci": 57
+   "sha": "a10975060ec7",
+   "wartosci": 58
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-PRD-prawo-jazdy-punkty-karne.md": {
    "data": "2026-12-24",
@@ -23866,14 +23912,16 @@
    "wartosci": 13
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-grzywny-mandaty-szczegolowe.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1691": [
      "1",
      "101",
      "121",
+     "122",
      "126",
      "13",
+     "17",
      "189a",
      "189b",
      "189d",
@@ -23905,6 +23953,7 @@
      "13",
      "13i",
      "13na",
+     "17",
      "19",
      "24",
      "32",
@@ -23917,6 +23966,7 @@
      "1",
      "101",
      "121",
+     "122",
      "125",
      "126",
      "13",
@@ -23945,6 +23995,7 @@
      "101",
      "121",
      "13",
+     "17",
      "19",
      "24",
      "32",
@@ -23966,8 +24017,10 @@
      "101",
      "12",
      "121",
+     "122",
      "126",
      "13",
+     "17",
      "19",
      "24",
      "32",
@@ -23989,8 +24042,10 @@
      "101",
      "116",
      "121",
+     "122",
      "126",
      "13",
+     "17",
      "19",
      "24",
      "25",
@@ -24015,14 +24070,17 @@
     "DU/2026/473": [
      "1",
      "13",
+     "17",
      "19",
      "9"
     ],
     "DU/2026/490": [
      "1",
      "121",
+     "122",
      "126",
      "13",
+     "17",
      "19",
      "24",
      "32",
@@ -24303,9 +24361,9 @@
     "sha": "7f5af7024f80"
    },
    "otwarte": 0,
-   "porownane": 37,
-   "sha": "20eab26e071c",
-   "wartosci": 111
+   "porownane": 38,
+   "sha": "56e71ee0dfc2",
+   "wartosci": 112
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-lincz-ochrona-swiadkow-lowcy-pedofili.md": {
    "data": "2026-12-24",
@@ -24775,7 +24833,7 @@
    "wartosci": 4
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-przerobki-modyfikacje-pojazdow.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1336": [
      "2",
@@ -24899,7 +24957,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "a59da469d721",
+   "sha": "b78c623805dc",
    "wartosci": 39
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-przymusowe-leczenie-odwykowe.md": {
@@ -25038,7 +25096,7 @@
    "wartosci": 11
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-swiadek-koronny-duzy-maly.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2016/1197": [
      "1",
@@ -25079,6 +25137,7 @@
      "1",
      "10",
      "11",
+     "184",
      "3",
      "389",
      "4",
@@ -25144,11 +25203,11 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "27c11b912f42",
+   "sha": "d7a0c7235225",
    "wartosci": 8
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-tajemnica-zawodowa-poufnosc.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "100",
@@ -25179,9 +25238,11 @@
      "161",
      "17",
      "178",
+     "178a",
      "179",
      "180",
      "181",
+     "199",
      "245",
      "266",
      "27",
@@ -25243,7 +25304,7 @@
    },
    "otwarte": 0,
    "porownane": 13,
-   "sha": "fe503e388994",
+   "sha": "d392547b8004",
    "wartosci": 24
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-KRK-rejestr-karny.md": {
@@ -25369,7 +25430,7 @@
    "wartosci": 8
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-narkomania.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2023/1939": [
      "12",
@@ -25384,6 +25445,7 @@
      "6",
      "62",
      "62a",
+     "62b",
      "72",
      "73",
      "9"
@@ -25496,11 +25558,11 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "c397cf68eb2c",
-   "wartosci": 29
+   "sha": "e95bc41600d6",
+   "wartosci": 30
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-ochrona-pokrzywdzonego-swiadka.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1306": [
      "1",
@@ -25508,6 +25570,8 @@
      "12",
      "13",
      "14",
+     "16",
+     "17",
      "2",
      "3",
      "4",
@@ -25547,7 +25611,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "b264b3126202",
+   "sha": "1c765bfea717",
    "wartosci": 5
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md": {
@@ -25639,7 +25703,7 @@
    "wartosci": 12
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-oplaty-w-sprawach-karnych.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2022/2600": [
      "1",
@@ -25910,7 +25974,7 @@
    },
    "otwarte": 0,
    "porownane": 36,
-   "sha": "cf98a34ac7c3",
+   "sha": "1e6d16968cb1",
    "wartosci": 49
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-BHP-ogolne-oswietlenie-monitory.md": {

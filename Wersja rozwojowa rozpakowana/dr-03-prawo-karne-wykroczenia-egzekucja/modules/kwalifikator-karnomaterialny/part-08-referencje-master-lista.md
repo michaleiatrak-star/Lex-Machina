@@ -50,7 +50,7 @@ a także kradzież broni, amunicji, materiałów lub przyrządów wybuchowych (a
 **Symptom:** Sprawca kilkukrotnie napisał e-maile z pogróżkami.
 **Błędna kwalifikacja:** art. 190 §1 KK (groźba karalna)
 **Prawidłowa kwalifikacja:** art. 190a §1 KK (stalking — powtarzalne nękanie)
-**Klucz:** Powtarzalność + skutek = stalking, nie groźba.
+**Klucz:** UPORCZYWOŚĆ (nie sama powtarzalność) + skutek = stalking; bez uporczywości — art. 190 §1 KK.
 **Skutek błędu:** Groźba — wnioskowy (§2), stalking §1,§2 — również wnioskowy (§4), ale zagrożenie karą wyższe (do 8 lat vs do 3 lat). Typ kwalifikowany §3 (targnięcie się na życie) → z urzędu.
 ⚠️ Źródło: Dz.U. 2026 poz. 1342 t.j.
 
@@ -82,6 +82,9 @@ P2: Czy sprawdzona jest wartość mienia i aktualna granica przepołowienia?
 
 P3: Czy zbadano możliwość czynu ciągłego (art. 12 §1 KK)?
     → Wielość epizodów + krótkie odstępy + z góry powzięty zamiar
+    → Odrębnie art. 12 §2 KK: co najmniej 2 umyślne wykroczenia przeciwko mieniu, łączna wartość
+      ponad próg, ta sama/taka sama sposobność lub podobny sposób — przestępstwo BEZ z góry
+      powziętego zamiaru (nie obejmuje czynu ukaranego prawomocnym mandatem — SN I KZP 7/25)
 
 P4: Czy wykluczone są błędy z SEKCJI NIUANSÓW (1–5)?
     → Przejrzyj listę błędów przed finalizacją

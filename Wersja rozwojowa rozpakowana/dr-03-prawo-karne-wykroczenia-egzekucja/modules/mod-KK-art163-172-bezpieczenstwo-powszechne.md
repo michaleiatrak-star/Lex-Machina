@@ -206,7 +206,11 @@ KROK 3: Czy dotyczy epidemii/żywności-farmaceutyków/INFRASTRUKTURY
         KRYTYCZNEJ (fizycznej lub cyfrowej)/innych okoliczności
         szczególnie niebezpiecznych?
   TAK → art. 165, dobierz punkt (1-5) — pkt 3 dla sieci przesyłowych,
-        pkt 4 dla systemów informatycznych/cyberataku
+        pkt 4 dla systemów informatycznych/cyberataku; tylko gdy powstało
+        niebezpieczeństwo dla WIELU osób lub mienia w wielkich rozmiarach.
+        Bez niego uszkodzenie lub zabór elementu sieci (wod.-kan., ciepło, energia,
+        gaz, telekomunikacja, linia kolejowa/tramwajowa/metro) zakłócające jej
+        działanie → art. 254a KK (6 miesięcy - 8 lat)
   NIE → KROK 4
 
 KROK 4: Czy dotyczy finansowania terroryzmu lub przestępstwa z katalogu art. 165a §1?

@@ -30,8 +30,8 @@ Sprzedaż konsumencka (niezgodność towaru z umową, UPK) → `mod-KC-konsumenc
 | art. 556, 556¹ § 1 | wada = niezgodność z umową: brak właściwości (cel, zapewnienie, próbka/wzór, cel zgłoszony), stan niezupełny |
 | art. 556¹ § 3 | wadą jest także nieprawidłowy montaż/uruchomienie przez sprzedawcę lub według jego instrukcji |
 | art. 556³ | wada prawna: własność lub prawo osoby trzeciej, ograniczenie z decyzji/orzeczenia; przy prawie — jego nieistnienie |
-| art. 556⁴, 556⁵ | **przedsiębiorca – osoba fizyczna** z umową bez charakteru zawodowego (wg przedmiotu działalności w CEIDG): ochrona konsumencka z wyjątkiem art. 558 § 1 zd. 2 (rękojmię można umownie ograniczyć lub wyłączyć), bez art. 563 i 567 § 2; § 2 obu przepisów — oświadczenie o (braku) charakteru zawodowego najpóźniej przy zawarciu (od 27.11.2025) |
-| art. 557 § 1 | brak rękojmi, gdy kupujący wiedział o wadzie przy zawarciu |
+| art. 556⁴, 556⁵ | **przedsiębiorca – osoba fizyczna** z umową bez charakteru zawodowego (wg przedmiotu działalności w CEIDG): przy zakupie TOWARU (rzeczy ruchomej) stosuje się rozdz. 5a u.p.k. zamiast rękojmi KC (art. 7aa ust. 1, art. 43a ust. 1 u.p.k.); poza nim (np. nieruchomość) ochrona konsumencka z wyjątkiem art. 558 § 1 zd. 2 (rękojmię można umownie ograniczyć lub wyłączyć), bez art. 563 i 567 § 2; § 2 obu przepisów — oświadczenie o (braku) charakteru zawodowego najpóźniej przy zawarciu (od 27.11.2025) |
+| art. 557 § 1–2 | brak rękojmi, gdy kupujący wiedział o wadzie przy zawarciu; przy rzeczach oznaczonych co do gatunku lub przyszłych — gdy wiedział w chwili wydania |
 | art. 558 § 1 | B2B: rękojmię można rozszerzyć, ograniczyć lub wyłączyć; wobec konsumenta tylko w przepisach szczególnych |
 | art. 558 § 2 | wyłączenie/ograniczenie bezskuteczne, gdy sprzedawca podstępnie zataił wadę |
 | art. 559 | wady fizyczne istniejące w chwili przejścia niebezpieczeństwa lub z przyczyny wówczas tkwiącej w rzeczy |

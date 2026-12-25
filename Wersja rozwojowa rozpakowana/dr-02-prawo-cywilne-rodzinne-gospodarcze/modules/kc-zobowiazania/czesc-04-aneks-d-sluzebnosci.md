@@ -131,8 +131,9 @@ odesłanie bez treści art. 305²-3054):
     UCIĄŻLIWA, a NIE jest konieczna do właściwego korzystania z
     przedsiębiorstwa — próg trudny do spełnienia praktycznie wobec
     urządzeń przesyłowych, bo prawie zawsze są "konieczne") oraz zmianę
-    treści/sposobu wykonywania (art. 291 — gdy zmiana stosunków, patrz
-    analogiczny mechanizm opisany wyżej dla służebności drogi koniecznej).
+    treści/sposobu wykonywania (art. 291 — gdy po ustanowieniu powstanie WAŻNA POTRZEBA
+    GOSPODARCZA, za wynagrodzeniem, chyba że zmiana przyniosłaby niewspółmierny
+    uszczerbek uprawnionemu).
   □ ⚠️ **Termin przedawnienia roszczenia o wynagrodzenie za bezumowne
     korzystanie (art. 224-225 KC w zw. z art. 305⁴)** — ogólny termin z
     art. 118 KC: **6 lat**, a dla świadczeń okresowych i roszczeń związanych z
@@ -169,7 +170,9 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
      - **art. 33** — pozostałe przypadki (umieszczenie elementów sieci na nieruchomości):
        dostęp jest co do zasady **ODPŁATNY** (ust. 2), chyba że umowa stanowi inaczej (wyjątek
        ustawowy: punkty dostępu bliskiego zasięgu na obszarze kolejowym). Termin zawarcia
-       umowy: 30 dni od wniosku operatora (ust. 3); umowa jest podstawą wpisu w KW (ust. 3a)
+       umowy: 30 dni od wniosku operatora (ust. 3); umowa jest podstawą wpisu w KW (ust. 3a);
+       brak umowy w tym terminie → odpowiednio art. 124 i 124a UGN (decyzja STAROSTY, ust. 7),
+       nie decyzja Prezesa UKE jak przy art. 30 (ust. 5)
   ⛔ Nie twierdź, że operator w trybie megaustawy nigdy nie płaci — nieodpłatny jest tylko
   dostęp z art. 30, nie z art. 33. Najpierw ustal, czy chodzi o sieć w budynku (art. 30), czy o kabel lub
   słup na gruncie (art. 33).
@@ -186,7 +189,10 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
   odesłanie jest NIEAKTUALNE i wymaga korekty na aktualną podstawę z PKE.
 □ **Inne branże (gaz, woda/kanalizacja, ciepłownictwo) — ✅ ZWERYFIKOWANE
   2026-08-19b: BRAK odpowiednika Megaustawy, ZAWSZE pełny reżim KC z
-  wynagrodzeniem.** Jedyna droga "administracyjna" bez zgody właściciela
+  wynagrodzeniem.** Ogólna droga "administracyjna" bez zgody właściciela
+  (obok niej ustawy szczególne, np. strategiczne inwestycje w sieci przesyłowe elektroenergetyczne: ograniczenie
+  w decyzji lokalizacyjnej WOJEWODY, za odszkodowaniem, odwołanie 7 dni od doręczenia albo 14 dni od
+  skutecznego obwieszczenia — art. 22 i 25 ustawy, t.j. Dz.U. 2024 poz. 1199)
   to **art. 124 ustawy o gospodarce nieruchomościami** ("małe
   wywłaszczenie") — starosta wydaje decyzję ograniczającą sposób
   korzystania z nieruchomości dla inwestycji celu publicznego (energetyka,
@@ -197,14 +203,14 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
   dostęp do budynku z art. 30 megaustawy. Osobno: art. 124 ust. 6 UGN daje przedsiębiorstwu
   prawo wejścia na nieruchomość w celu PRZEBUDOWY/KONSERWACJI/USUNIĘCIA AWARII
   urządzeń z art. 124 ust. 1, a gdy właściciel odmawia — decyzja starosty z art. 124b
-  (do 6 miesięcy, za odszkodowaniem) — NIEZALEŻNIE od legalności ich pierwotnego
+  (konserwacja, remont, usuwanie awarii i usunięcie urządzeń — NIE przebudowa; do 6 miesięcy, za odszkodowaniem) — NIEZALEŻNIE od legalności ich pierwotnego
   posadowienia (czyli nawet urządzenie postawione bez tytułu prawnego
   wciąż daje przedsiębiorcy prawo dostępu do bieżącej naprawy, co NIE
   jest tym samym co legalizacja stanu prawnego samego urządzenia).
   Źródła zbieżne: rp.pl, doradcatransakcyjny.pl, energia.edu.pl (z
   cytowanym orzeczeniem NSA z 7.09.2016, I OSK 3219/15, do art. 124 UGN;
-  wg omówienia na energia.edu.pl, 2026-12-23, tekstu wyroku nie odczytano — organ bada FAKT
-  podjęcia rokowań, nie SPOSÓB ich prowadzenia, a PRZYCZYN niezawarcia umowy nie
+  tekst wyroku w anylawyer.com, 2026-12-25 — organ bada FAKT
+  przeprowadzenia rokowań, nie TRYB ich prowadzenia, ale rokowania mają być RZECZOWE i nie pozorne; PRZYCZYN niezawarcia umowy nie
   kontrolują ani organy, ani sądy).
 
 □ **PEŁNY KATALOG mediów objętych służebnością przesyłu — ✅
@@ -314,8 +320,10 @@ CO TO OZNACZA W PRAKTYCE: przedsiębiorstwa przesyłowe (energetyczne,
   → WZNOWIENIA POSTĘPOWAŃ: właściciele, którzy PRZEGRALI wcześniej
     sprawę o ustanowienie służebności (bo sąd uznał zasiedzenie) —
     MOGĄ żądać wznowienia na podstawie art. 401¹ KPC — w terminie
-    **3 MIESIĘCY** od wejścia w życie orzeczenia TK (art. 407 § 2; ustal
-    datę i sposób ogłoszenia wyroku) i co do zasady nie później niż
+    **3 MIESIĘCY** od wejścia w życie orzeczenia TK (art. 407 § 2; ⚠️ wyroku
+    nie opublikowano w Dz.U. — według postanowienia SN z 23.04.2026, II CSKP 1042/23, nie
+    wywołał skutków, a według powołanego w postanowieniu z 19.03.2026, II CSKP 1045/24, wyroku TK
+    P 3/25 skutki nie zależą od ogłoszenia; licząc od 2.12.2025 termin już upłynął — ryzyko odrzucenia skargi) i co do zasady nie później niż
     **10 LAT** od uprawomocnienia się orzeczenia (art. 408)
   → JUŻ POJAWIAJĄ SIĘ pierwsze KORZYSTNE dla właścicieli orzeczenia
     po wznowieniu
@@ -330,7 +338,10 @@ CO TO OZNACZA W PRAKTYCE: przedsiębiorstwa przesyłowe (energetyczne,
   sędziów SN z 17.12.2009 (III PZP 2/09, zasada prawna) stwierdziła,
   że wyroki INTERPRETACYJNE TK (stwierdzające niezgodność
   OKREŚLONEJ WYKŁADNI, nie usuwające przepisu z systemu) NIE
-  STANOWIĄ podstawy wznowienia postępowania — CZY wyrok P 10/16 MA
+  STANOWIĄ podstawy wznowienia postępowania; odmiennie TK z 3.12.2025, SK 17/18
+  (art. 401¹ KPC w tym zakresie niezgodny z art. 190 ust. 4 Konstytucji; powołany w II CSKP 1045/24;
+  też nieopublikowany w Dz.U.)
+  — CZY wyrok P 10/16 MA
   taki interpretacyjny charakter jest PRZEDMIOTEM AKTYWNEJ dyskusji
   prawniczej (część komentatorów wskazuje NAWET na możliwość, że
   polskie sądy powszechne MOGĄ w praktyce NIE UZNAWAĆ tego typu

@@ -65,7 +65,7 @@ Delikt i kontrakt (dwa reżimy odpowiedzialności), kara umowna i miarkowanie, b
 | Ciężar dowodu | **Powód** musi wykazać: winę + szkodę + związek przyczynowy | **Domniemanie winy dłużnika** — dłużnik musi udowodnić brak winy |
 | Przedawnienie ogólne | 3 lata od wiedzy o szkodzie i sprawcy; max 10 lat od zdarzenia (art. 442¹ § 1) — ⛔ **szkoda na osobie: granica 10 lat nie obowiązuje** (§ 3), a małoletniemu termin kończy się najwcześniej 2 lata po uzyskaniu pełnoletności (§ 4) | 3 lata (dz. gosp.) / 6 lat (ogólne), koniec roku kalendarzowego (art. 118) |
 | Przedawnienie — przestępstwo | 20 lat od popełnienia | — |
-| Zakres odszkodowania | Adekwatny związek przyczynowy (art. 361 §1 KC) | j.w. + art. 361 §2 (damnum emergens + lucrum cessans) |
+| Zakres odszkodowania | Adekwatny związek przyczynowy (art. 361 §1 KC); strata i utracone korzyści (art. 361 §2) | j.w.; umowa może zmienić zakres (art. 361 §2) |
 
 > ⚠️ **Błąd w kwalifikacji = możliwy skuteczny zarzut przedawnienia lub oddalenie powództwa.**
 
@@ -110,9 +110,10 @@ TRZY, ZAMKNIĘTE PRZESŁANKI EGZONERACYJNE (jedyny sposób na
      odpowiada (może nawet pozostać NIEZIDENTYFIKOWANA — uchwała SN
      z 26.07.2017, III CZP 30/17)
 
-⚠️ RYGORYSTYCZNA PRAKTYKA SĄDOWA: jeśli DZIAŁANIE/RUCH przedsiębiorstwa
-  przyczyniło się do szkody CHOĆBY W 1% — przesłanki egzoneracyjne
-  NIE ZNAJDĄ zastosowania, odpowiedzialność POZOSTAJE. Awaria
+⚠️ WYŁĄCZNOŚĆ WINY: wina poszkodowanego lub osoby trzeciej zwalnia tylko,
+  gdy szkoda nastąpiła WYŁĄCZNIE z tej winy (art. 435 § 1 KC); inaczej
+  odpowiedzialność POZOSTAJE, lecz przyczynienie się poszkodowanego
+  zmniejsza odszkodowanie (art. 362 KC). Awaria
   maszyny, która jest ELEMENTEM ruchu przedsiębiorstwa (nie zewnętrzną
   ingerencją), z DEFINICJI wyklucza powołanie się na siłę wyższą
 

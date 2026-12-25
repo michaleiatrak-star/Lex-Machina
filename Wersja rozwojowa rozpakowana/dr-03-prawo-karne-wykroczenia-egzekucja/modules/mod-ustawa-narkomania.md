@@ -39,6 +39,9 @@ Art. 62 u.p.n.:  Posiadanie środków — do 3 lat (ust. 1); ⚠️ UZUPEŁNIONE
                  BEZ mocy wiążącej — zawsze ocena indywidualna
 Art. 62a u.p.n.: Posiadanie nieznacznej ilości na własny użytek — MOŻLIWE umorzenie,
                  gdy kara byłaby niecelowa; to nadal przestępstwo, mandatu brak
+Art. 62b u.p.n.: Posiadanie NOWYCH SUBSTANCJI PSYCHOAKTYWNYCH — tylko grzywna (ust. 1);
+                 znaczna ilość: grzywna, ograniczenie wolności albo do 3 lat (ust. 2);
+                 nieznaczna ilość na własny użytek — możliwe umorzenie (ust. 3)
 ```
 
 ## Leczenie zamiast kary (depenalizacja)
@@ -267,6 +270,8 @@ startowy).
     lutego), pobranie deklaracji klienta co do sposobu wykorzystania,
     dokumentacja przechowywana min. 3 lata. PODMIOT GOSPODARCZY rejestruje się dla całej
     kat. 2 (także 2B); tylko UŻYTKOWNIK rejestruje się wyłącznie dla 2A (art. 3 ust. 6).
+    ⚠️ Obowiązki z art. 3, 4 i 5 nie dotyczą transakcji kat. 2, gdy ilości w ciągu roku
+    nie przekraczają progów z załącznika II (art. 6 rozp. 273/2004).
   - **Kategoria 1** — **najwyższy rygor**: ZEZWOLENIE przed wejściem w posiadanie
     lub wprowadzeniem do obrotu (art. 3 ust. 2 rozp. 273/2004; w Polsce GIF — art. 35 i 40
     ustawy), dostawa tylko podmiotom z zezwoleniem i deklaracją klienta (art. 3 ust. 3).

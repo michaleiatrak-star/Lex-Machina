@@ -98,7 +98,9 @@ Najpoważniejsza nowelizacja: ustawa z 22.07.2006
   nie ujawnił majątku lub nie wykonał zobowiązania, albo wyszły na jaw
   okoliczności z art. 4
 □ Status upada też PRZED umorzeniem (art. 10): fałszywe zeznania, zatajenie
-  prawdy lub majątku, odmowa zeznań, nowe przestępstwo w grupie
+  prawdy lub majątku, odmowa zeznań, nowe przestępstwo w grupie, ujawnienie
+  okoliczności z art. 4; prokurator MOŻE podjąć postępowanie także przy każdym nowym
+  przestępstwie umyślnym lub niewykonaniu zwrotu korzyści albo naprawienia szkody (ust. 4)
 □ Na postanowienie o WZNOWIENIU — ZAŻALENIE do sądu (art. 5 ustawy —
   ten sam sąd, który dopuszczał dowód z zeznań)
 □ Przy wznowieniu i SKAZANIU za przestępstwo objęte wznowionym
@@ -114,9 +116,9 @@ Najpoważniejsza nowelizacja: ustawa z 22.07.2006
 ⚠️ NIE MYLIĆ: "świadek incognito"/anonimowy (przesłuchanie z zachowaniem
 tajemnicy tożsamości, przepisy KPK o ochronie świadka) to INNA
 instytucja niż świadek koronny — świadek koronny ujawnia swoją
-tożsamość ORGANOM, ale może korzystać z ochrony/zmiany danych PO
-zakończeniu współpracy; świadek incognito ma tożsamość ukrytą PRZED
-SĄDEM/STRONAMI już W TRAKCIE postępowania. Sprawdź, o którą instytucję
+tożsamość ORGANOM, a z ochrony może korzystać już w toku postępowania
+(art. 14 ust. 1 i 3 ustawy); świadek incognito ma tożsamość ukrytą PRZED STRONAMI
+W TRAKCIE postępowania — zna ją sąd i prokurator (art. 184 § 2 KPK). Sprawdź, o którą instytucję
 faktycznie chodzi w konkretnej sprawie — częste pomylenie w praktyce
 nieprawniczej.
 ```

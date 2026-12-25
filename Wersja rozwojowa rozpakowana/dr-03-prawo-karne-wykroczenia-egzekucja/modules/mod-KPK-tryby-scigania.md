@@ -78,6 +78,8 @@
 
 ### C. Z oskarżenia prywatnego (prywatnoskargowe)
 
+> ⚠️ Przedawnienie: rok od dnia, w którym pokrzywdzony dowiedział się o osobie sprawcy, nie później niż 3 lata od popełnienia czynu (art. 101 § 2 KK).
+
 | Czyn | Art. KK | Podstawa | Wyjątek → z urzędu |
 |---|---|---|---|
 | Zniesławienie (pomówienie) | art. 212 | §4: ściganie z oskarżenia prywatnego | art. 60 §1 KPK: prokurator może wstąpić — interes społeczny |
@@ -107,7 +109,7 @@ Tekst art. 12 §4 KPK:
 Przy przestępstwach prywatnoskargowych prokurator może wszcząć postępowanie lub wstąpić do toczącego się — jeśli wymaga tego **ochrona praworządności lub interes społeczny**. Przekształca tryb z prywatno-skargowego na publiczno-skargowy.
 
 ### ⚡ WYJĄTEK 3 — Art. 517b §2 KPK (tryb przyspieszony)
-Przestępstwo prywatnoskargowe o charakterze **chuligańskim** rozpoznawane jest w trybie przyspieszonym — praktycznie ścigane z urzędu.
+Przestępstwo prywatnoskargowe o charakterze **chuligańskim** jest ścigane w trybie publicznoskargowym, ale tylko gdy toczy się postępowanie przyspieszone: sprawca ujęty na gorącym uczynku lub bezpośrednio potem i przekazany sądowi z wnioskiem o rozpoznanie sprawy w tym trybie (§ 1; odstępstwa od doprowadzenia i zatrzymania — § 2a i 3). Poza tym trybem sam charakter chuligański nie zmienia trybu ścigania: potrzebny prywatny akt oskarżenia albo objęcie ścigania przez prokuratora (art. 60 § 1 KPK).
 
 ### ⚡ WYJĄTEK 4 — Art. 157 §4 KK + przemoc domowa
 Lekki uszczerbek (prywatnoskargowy) staje się ściganym **z urzędu**, gdy pokrzywdzonym jest **osoba najbliższa zamieszkująca wspólnie ze sprawcą** (§4) — obie cechy łącznie; dotyczy §2, bo dla §3 działa §5 (wniosek).

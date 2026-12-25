@@ -52,7 +52,7 @@ PROJEKT ZAOSTRZEŃ (zapowiedź Ministerstwa Infrastruktury z lipca 2026: kary dl
   ODRĘBNE od projektu opisanego wyżej):
   → Obowiązek KASKÓW dla dzieci do 16. roku życia na rowerach,
     hulajnogach elektrycznych i urządzeniach transportu osobistego
-  → Podniesienie MINIMALNEGO WIEKU na hulajnogę elektryczną i UTO: z 10
+  → Od 03.03.2026: podniesienie MINIMALNEGO WIEKU na hulajnogę elektryczną i UTO: z 10
     do 13 lat (art. 33d ust. 1 PRD); młodsze dziecko — tylko w strefie zamieszkania
     i pod opieką osoby dorosłej (ust. 2)
 

@@ -128,8 +128,12 @@ START: Czy wyrok jest prawomocny?
 ```
 
 ⚠️ **Ucieczka skazanego przed wykonaniem kary NIE zawiesza biegu**
-przedawnienia wykonania kary automatycznie — w przeciwieństwie do
-przedawnienia karalności, gdzie ukrywanie się sprawcy PRZED wszczęciem
+przedawnienia wykonania kary automatycznie, ale gdy skazany uchyla się
+od wykonania kary i postępowanie wykonawcze zawieszono, bieg ten jest
+wstrzymany, najdłużej na 10 lat (art. 15 § 2 i 3 KKW); wstrzymuje go też
+odbywanie kary pozbawienia wolności w tej samej lub innej sprawie
+(art. 15 § 4 KKW). Inaczej przy
+przedawnieniu karalności, gdzie ukrywanie się sprawcy PRZED wszczęciem
 postępowania nie wstrzymuje biegu terminu z art. 101 (termin biegnie
 mimo ukrywania się — to częsty błąd w ocenie spraw, gdzie klient liczy,
 że "przeczeka" — ukrywanie się NIE zatrzymuje zegara przedawnienia

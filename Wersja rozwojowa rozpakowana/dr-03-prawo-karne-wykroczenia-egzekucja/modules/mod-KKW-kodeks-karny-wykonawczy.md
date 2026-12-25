@@ -160,6 +160,11 @@ z tą instytucją (sprawa klienta — art. 161 § 4, ryzyko
     psychiczna, inna ciężka choroba, INNY wypadek losowy
   §5: sądem WŁAŚCIWYM dla DALSZYCH przerw jest sąd, który udzielił
     PIERWSZEJ przerwy (⭐ ciągłość właściwości)
+  ⭐ SĄD: odroczenie — sąd I instancji (art. 3 §1); pierwsza przerwa —
+    sąd penitencjarny okręgu pobytu skazanego (art. 3 §2, art. 153)
+  ⭐ ZAŻALENIE na postanowienie w przedmiocie odroczenia lub przerwy
+    (art. 153b §2) oraz ich odwołania (art. 158a) — 7 dni (art. 460 KPK
+    w zw. z art. 1 §2 KKW)
 
 ⭐⭐ ART. 153a–156 — PO UDZIELENIU: elektroniczna kontrola miejsca pobytu
   przy przerwie (art. 153a — obowiązkowa m.in. przy art. 64 § 2, 64a i 65
@@ -247,7 +252,7 @@ Przesłanki materialne — art. 43la niżej; dotyczą też kary zastępczej za
   pkt 1 — odpowiednie ze względu na zachowanie zdrowia wyżywienie,
     odzież, warunki bytowe, pomieszczenia oraz świadczenia zdrowotne i
     warunki higieny
-  pkt 2 — wynagrodzenie związane z zatrudnieniem oraz ubezpieczenie
+  pkt 4 — wynagrodzenie związane z zatrudnieniem oraz ubezpieczenie
     społeczne, a także pomoc w uzyskiwaniu świadczeń inwalidzkich
   pkt 5 — kształcenie, samokształcenie i wykonywanie twórczości
     własnej, a za zgodą dyrektora ZK — wytwarzanie i zbywanie

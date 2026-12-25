@@ -43,6 +43,7 @@ Pozew cywilny (dobra osobiste):   art. 442_1 KC — 3 lata od dnia, w którym po
 | Naruszenie integralności zapisu informacji | art. 268 KK | grzywna, ogr. wolności albo do 2 lat (§1); do 3 lat — zapis na informatycznym nośniku (§2); 3 m–5 lat — znaczna szkoda majątkowa (§3) | na wniosek (§4) |
 | Naruszenie integralności danych informatycznych | art. 268a KK | do 3 lat (§1); 3 m–5 lat — znaczna szkoda majątkowa (§2) | na wniosek (§3) |
 | Zakłócenie pracy systemu (DDoS) | art. 269a KK | 3 m–5 lat; art. 269c — nie podlega karze (także za art. 267 §2) działający wyłącznie w celu zabezpieczenia systemu, jeżeli niezwłocznie powiadomił dysponenta, nie naruszył interesu i nie wyrządził szkody | z urzędu |
+| Niszczenie lub zmiana danych o szczególnym znaczeniu dla obronności, bezpieczeństwa w komunikacji, administracji rządowej, organu lub instytucji państwowej albo samorządu, także zakłócenie ich przetwarzania | art. 269 KK | 6 m–8 lat | z urzędu |
 | Wytwarzanie/obrót narzędziami hakerskimi (katalog: art. 165 §1 pkt 4, 267 §1–3, 268a, 269, 269a, 270 §1, 270a §1) | art. 269b §1 KK | 3 m–5 lat; §1a — działanie wyłącznie w celu zabezpieczenia systemu | z urzędu |
 | Oszustwo komputerowe (phishing tylko wtedy, gdy spełnia znamiona przepisu) | art. 287 KK | 3 miesiące–5 lat (§ 1); wypadek mniejszej wagi: grzywna, ograniczenie wolności albo do roku (§ 2) | na wniosek, gdy czyn popełniono na szkodę osoby najbliższej (art. 287 § 3 KK) |
 | Kradzież tożsamości / podszywanie się | art. 190a §2 KK | 6 m–8 lat | na wniosek |

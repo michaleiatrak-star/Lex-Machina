@@ -22,6 +22,8 @@
 | art. 12 ust. 5–7 | odmowa → **wniosek o ponowne rozpatrzenie w 7 dni**; ponowny wniosek bez nowych okoliczności nie podlega rozpatrzeniu; w pilnych przypadkach ochrona przed rozpatrzeniem |
 | art. 13 | pisemne zobowiązanie osoby chronionej do przestrzegania zasad |
 | art. 14 | zmiana środków po wysłuchaniu osoby chronionej |
+| art. 16 | środki na CZAS OZNACZONY z zarządzenia; przedłużenie tylko na wniosek osoby chronionej, sądu lub organu prowadzącego postępowanie przygotowawcze — złóż go przed upływem okresu |
+| art. 17 | uchylenie, m.in. gdy ustały przesłanki albo osoba chroniona bezpodstawnie uchyliła się od zeznań (wtedy także zwrot pomocy finansowej, ust. 4); do zarządzenia o uchyleniu stosuje się art. 12 ust. 4–5 |
 
 ## Zastosowanie
 

@@ -59,7 +59,7 @@ Długotrwałość i pięć łącznych przesłanek dotyczą tylko stanów sprzed 
 |---|---|---|
 | Zadośćuczynienie | art. 94³ § 11 KP | doznanie mobbingu; **nie niższe niż sześciokrotność minimalnego wynagrodzenia** (rozstrój zdrowia nie jest przesłanką) |
 | Odszkodowanie | art. 94³ § 11 KP | szkoda majątkowa („lub” — przepis nie wyklucza dochodzenia obok zadośćuczynienia); regres pracodawcy do sprawcy — § 12 |
-| Zadośćuczynienie / odszkodowanie za dyskryminację | art. 18³d § 1–3 KP | zadośćuczynienie nie niższe niż minimalne wynagrodzenie lub odszkodowanie; przy wielokrotnym naruszeniu (także jednokrotnym z wielu przyczyn jednocześnie, § 3) — zadośćuczynienie nie niższe niż trzykrotność |
+| Zadośćuczynienie / odszkodowanie za dyskryminację | art. 18³d § 1–3 KP | zadośćuczynienie nie niższe niż minimalne wynagrodzenie lub odszkodowanie; przy wielokrotnym naruszeniu (także jednokrotnym z wielu przyczyn jednocześnie, § 3) — zadośćuczynienie nie niższe niż trzykrotność. Brzmienie od 2026-11-05; naruszenia zakończone wcześniej: dawny art. 18³d — tylko odszkodowanie nie niższe niż minimalne wynagrodzenie (nowe przepisy do wcześniejszych naruszeń tylko przy wielokrotnym naruszeniu trwającym po tej dacie — art. 3 ustawy 2026/1046) |
 
 ---
 
@@ -162,7 +162,7 @@ Wynik pracy modułu:
 
 ### Perspektywa pracodawcy
 
-1. Wdróż Wewnętrzną Politykę Antymobbingową (WPA) — brak nie zwalnia od odpowiedzialności, ale utrudnia udowodnienie zaniedbania.
+1. Wdróż Wewnętrzną Politykę Antymobbingową (WPA) — przy co najmniej 10 pracownikach reguły są obowiązkowe (art. 94³ᵃ KP); ich brak utrudnia pracodawcy wykazanie, że przeciwdziałał mobbingowi.
 2. Reaguj na każde zgłoszenie mobbingu / dyskryminacji — dokumentuj działania zaradcze.
 3. Oddzielaj zarządzanie i krytykę zawodową od mobbingu — decyduje, czy zachowanie jest uzasadnione i wyrażone we właściwej formie (art. 94³ § 9); brak celu nękania nie wyłącza mobbingu (§ 7).
 4. Zachowaj wszystkie dokumenty HR — oceny, pisma, protokoły rozmów.

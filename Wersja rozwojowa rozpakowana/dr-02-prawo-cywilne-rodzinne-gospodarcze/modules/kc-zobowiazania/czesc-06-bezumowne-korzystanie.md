@@ -40,7 +40,8 @@ DWA RÓŻNE REŻIMY WG DOBREJ/ZŁEJ WIARY POSIADACZA (były najemca/dzierżawca
     DOPIERO OD CHWILI, gdy DOWIEDZIAŁ SIĘ o wytoczeniu przeciwko
     niemu powództwa o wydanie rzeczy — ⚠️ NIE wymaga to FORMALNEGO
     doręczenia pozwu — wystarczy KAŻDA WIARYGODNA informacja o
-    wytoczeniu powództwa (potwierdzone orzecznictwem)
+    wytoczeniu powództwa (potwierdzone orzecznictwem); przy własności
+    PAŃSTWOWEJ wystarcza wezwanie właściwego organu do wydania rzeczy (art. 228)
 
 WYSOKOŚĆ WYNAGRODZENIA: RÓWNA STAWCE RYNKOWEJ czynszu za rzecz
   danego rodzaju w danych okolicznościach — czyli TYLE, ile

@@ -93,8 +93,8 @@ ODPOWIEDZIALNOŚĆ PODMIOTU ZBIOROWEGO: jeśli sprawcą był ktoś działający
 ŚRODKI CYWILNE RÓWNOLEGŁE: wyrok karny skazujący może zawierać obowiązek
   naprawienia szkody / nawiązkę na rzecz pokrzywdzonego przedsiębiorcy —
   niezależnie od odrębnego procesu cywilnego o naruszenie tajemnicy
-  przedsiębiorstwa (uzupełniająca ustawa o ochronie tajemnicy
-  przedsiębiorstwa implementująca dyrektywę UE 2016/943).
+  przedsiębiorstwa: art. 11 i 18 UZNK (t.j. Dz.U. 2026 poz. 85); dyrektywę
+  UE 2016/943 wdrożono zmianą UZNK (Dz.U. 2018 poz. 1637), nie odrębną ustawą.
 ```
 
 ## ART. 180 KPK — TAJEMNICA ZAWODOWA A PRZESŁUCHANIE ŚWIADKA
@@ -107,6 +107,13 @@ ART. 178 — ZAKAZ BEZWZGLĘDNY (przepis nie przewiduje zwolnienia): nie wolno
   przesłuchać OBROŃCY (ani adwokata/radcy działającego na podstawie art. 245
   § 1) co do faktów poznanych przy poradzie lub prowadzeniu sprawy oraz
   DUCHOWNEGO co do faktów ze spowiedzi. Tryb art. 180 § 2 ich nie dotyczy.
+INNE ZAKAZY DOWODOWE: mediator co do faktów poznanych od oskarżonego lub
+  pokrzywdzonego w mediacji, z wyłączeniem przestępstw z art. 240 § 1 KK
+  (art. 178a KPK); oświadczenia oskarżonego wobec biegłego lub lekarza
+  udzielającego pomocy medycznej, dotyczące zarzucanego czynu (art. 199 KPK);
+  osoby zobowiązane do tajemnicy z ustawy o ochronie zdrowia psychicznego co do
+  wypowiedzi osoby objętej czynnościami z tej ustawy o popełnieniu przez nią
+  czynu zabronionego (art. 52 tej ustawy, t.j. Dz.U. 2024 poz. 917).
 
 §1 — TAJEMNICA „ZWYKŁA” (informacje niejawne o klauzuli „zastrzeżone” lub
   „poufne”; tajemnica związana z wykonywaniem zawodu lub funkcji):
@@ -173,7 +180,7 @@ ART. 181 § 1 — przesłuchanie w trybie art. 179 i 180 sąd przeprowadza na
 | Kategoria tajemnicy | Podstawa prawna | Gdzie w systemie | Sankcja karna |
 |---|---|---|---|
 | Tajemnica zawodowa/służbowa (ogólna, każdy zawód/funkcja) | art. 266 KK | **ten moduł** | grzywna/ogr. wolności/PW do 2 lat (§1) lub 3 lat (§2, funkcjonariusz) |
-| Tajemnica przedsiębiorstwa (know-how, dane handlowe) | art. 23 UZNK + ustawa o ochronie tajemnicy przedsiębiorstwa | prawo-polskie-v2/krajowe/analizator-umow-v1/references/zakaz-konkurencji.md; dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-ustawa-prawo-wlasnosci-przemyslowej.md | grzywna/ogr. wolności/PW do 2 lat, wymaga "poważnej szkody" (ust. 1) lub nie (ust. 2 i 3); na wniosek |
+| Tajemnica przedsiębiorstwa (know-how, dane handlowe) | art. 23 UZNK (karnie); art. 11 i 18 UZNK (cywilnie) | prawo-polskie-v2/krajowe/analizator-umow-v1/references/zakaz-konkurencji.md; dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-ustawa-prawo-wlasnosci-przemyslowej.md | grzywna/ogr. wolności/PW do 2 lat, wymaga "poważnej szkody" (ust. 1) lub nie (ust. 2 i 3); na wniosek |
 | Tajemnica adwokacka | ustawa Prawo o adwokaturze | dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-adwokatura.md | brak odrębnej sankcji karnej — naruszenie = odpowiedzialność dyscyplinarna + możliwy zbieg z art. 266 KK |
 | Tajemnica radcy prawnego | ustawa o radcach prawnych | dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-radcowie-prawni.md | jw. |
 | Tajemnica lekarska | ustawa o zawodach lekarza i lekarza dentysty | dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-zawod-lekarza.md | jw. + możliwa odpowiedzialność zawodowa przed OSL/NSL |

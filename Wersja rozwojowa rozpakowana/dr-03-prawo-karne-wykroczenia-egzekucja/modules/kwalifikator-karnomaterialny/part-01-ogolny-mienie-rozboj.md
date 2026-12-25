@@ -196,7 +196,8 @@ DOPROWADZONO CZŁOWIEKA DO STANU NIEPRZYTOMNOŚCI LUB BEZBRONNOŚCI?
 └─ Cel: WYMUSZENIE rozporządzenia mieniem / zaprzestania lub ograniczenia
     działalności (zabór rzeczy NIE jest wymagany)
     └─ → ART. 282 KK — WYMUSZENIE ROZBÓJNICZE
-         Kara: 1–10 lat pozbawienia wolności
+         Kara: 1–10 lat pozbawienia wolności; wypadek mniejszej wagi
+         (art. 283 KK): 3 miesiące – 5 lat PW
          ⚠️ Źródło: Dz.U. 2026 poz. 1342 t.j. — weryfikuj w ELI (RZĄD 1)
          ⚠️ WĘZEŁ GRANICZNY 282 vs 191 §2 KK:
          → 282: żądanie mienia + przemoc/groźba
@@ -232,6 +233,7 @@ JAKA JEST WARTOŚĆ SKRADZIONEGO MIENIA?
 └─ Kradzież z włamaniem (przełamano zabezpieczenie)?
     └─ → ART. 279 §1 KK — bez względu na wartość mienia
          Kara: 1–10 lat pozbawienia wolności
+         Wypadek mniejszej wagi (art. 283 KK): 3 miesiące – 5 lat PW
          BRAK PROGU PRZEPOŁOWIENIA — wartość mienia nieistotna dla kwalifikacji
 ```
 

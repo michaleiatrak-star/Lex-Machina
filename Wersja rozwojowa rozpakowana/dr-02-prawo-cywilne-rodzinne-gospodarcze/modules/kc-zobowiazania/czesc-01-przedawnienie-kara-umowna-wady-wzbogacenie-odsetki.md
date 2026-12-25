@@ -162,7 +162,8 @@ Przedawnienie zwrotu: art. 118 — 6 lat (osoba fizyczna), 3 lata
 
 Odsetki i koszty: odsetki umowne ≤ odsetki maksymalne (art. 359 § 2¹–2³);
   za opóźnienie ≤ maksymalne za opóźnienie (art. 481 § 2¹–2³);
-  koszty pozaodsetkowe: art. 720¹ (definicja), art. 720² (limit MPK
+  koszty pozaodsetkowe: art. 720¹ (definicja), art. 720² (limit MPK,
+  w całym okresie spłaty najwyżej 25% całkowitej kwoty pożyczki — § 2;
   w pożyczce dla osoby fizycznej niezwiązanej z jej działalnością;
   nadwyżka → należą się koszty w maksymalnej wysokości).
   Odstąpienie dającego przed wydaniem: art. 721 (zły stan majątkowy

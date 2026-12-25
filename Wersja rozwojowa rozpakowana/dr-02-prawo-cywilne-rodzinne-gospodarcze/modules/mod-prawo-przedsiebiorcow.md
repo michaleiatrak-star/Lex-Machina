@@ -114,9 +114,9 @@ nie wcześniej niż po 7 dniach i nie później niż przed upływem 30 dni od
 doręczenia (po 30 dniach — ponowne zawiadomienie). Wyjątki: ust. 4 (wcześniej na
 wniosek przedsiębiorcy), ust. 5 (próbki, oględziny, pomiary), **ust. 11 —
 kontrola bez zawiadomienia** (m.in. przeciwdziałanie przestępstwu lub
-wykroczeniu, zagrożenie życia, zdrowia lub środowiska); całe wyłączenia: art. 61–65.
+wykroczeniu, zagrożenie życia, zdrowia lub środowiska); całe wyłączenia: art. 62–65 (art. 61 wyłącza tylko art. 54 i 55, zawiadomienie pozostaje).
 Art. 59 — **sprzeciw** na piśmie z uzasadnieniem do organu kontroli w **3 dni
-robocze** od wszczęcia kontroli albo wystąpienia przesłanki; wstrzymuje czynności
+robocze** od wszczęcia kontroli albo wystąpienia przesłanki; zawiadom o nim na piśmie kontrolującego (ust. 3) — dopiero doręczenie mu zawiadomienia wstrzymuje czynności
 (wyjątek: ust. 5a); brak rozpatrzenia w 3 dni robocze = odstąpienie od czynności;
 na postanowienie o kontynuowaniu — zażalenie w **3 dni** od doręczenia (ust. 9). Art. 55 ust. 1 — łączny czas
 kontroli jednego organu w roku: mikro 6, mały 18, średni 24, pozostali 48 dni
