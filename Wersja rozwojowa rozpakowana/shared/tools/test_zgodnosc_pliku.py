@@ -51,6 +51,10 @@ class Zgodnosc(unittest.TestCase):
     def test_numeracja_nieciagla(self):
         self.assertEqual(kody(PROJEKT, PROJEKT.replace("2. wezwanie", "3. wezwanie")), ["P6", "P7"])
 
+    def test_spis_pod_naglowkiem_markdown(self):
+        for naglowek in ("## ZAŁĄCZNIKI", "### **Załączniki:**"):
+            self.assertEqual(kody(PROJEKT.replace("Załączniki:", naglowek), PROJEKT), [])
+
     def test_czesc_robocza_pominieta(self):
         plik = PROJEKT + "\nCZĘŚĆ ROBOCZA\nkwota kontrolna 999 zł z 01.01.2020\n"
         self.assertEqual(kody(PROJEKT, plik), [])
