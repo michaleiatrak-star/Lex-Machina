@@ -610,7 +610,7 @@ PRAWO PODATKOWE (faktury):
   □ Orzecznictwo NSA: sygnatur NIE cytuj z pamięci → web_search "NSA błąd NIP faktura VAT"
 
 INTERPRETACJE MF / KIS:
-  □ Nie cytuj z pamięci; sprawdź: interpretacje.podatki.gov.pl
+  □ Nie cytuj z pamięci; sprawdź: eureka.mf.gov.pl (system EUREKA)
 ```
 
 ---

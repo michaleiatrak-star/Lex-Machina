@@ -18,7 +18,7 @@
 - Właściwość przemienna (nie stosuje się w sprawach przeciwko konsumentom — art. 31 § 2 KPC): umowa (zawarcie, treść, wykonanie, rozwiązanie, odszkodowanie za niewykonanie) — sąd miejsca wykonania umowy (art. 34 § 1 KPC); czyn niedozwolony — sąd miejsca zdarzenia wywołującego szkodę (art. 35 KPC); roszczenie majątkowe przeciwko przedsiębiorcy związane z działalnością zakładu głównego lub oddziału — sąd ich miejsca (art. 33 KPC) (KOREKTA 2026-12-16: było „art. 33 KPC: miejsce wykonania umowy / miejsce zdarzenia szkody”; t.j. 2026/468)
 - Sąd pracy: powództwo przed sąd ogólnie właściwy dla pozwanego albo sąd, w którego obszarze praca jest, była lub miała być wykonywana (art. 461 § 1 KPC) (KOREKTA 2026-12-16: było „miejsca pracy lub siedziby pracodawcy”). Do SR bez względu na WPS (art. 461 § 1¹ KPC, brzmienie od 2026-11-05, Dz.U. 2026 poz. 1046): ustalenie istnienia lub treści stosunku pracy, bezskuteczność wypowiedzenia, przywrócenie do pracy i poprzednich warunków pracy lub płacy oraz łącznie dochodzone roszczenia, odszkodowanie za wadliwe wypowiedzenie lub rozwiązanie, kary porządkowe, świadectwo pracy, ochrona dóbr osobistych, mobbing, naruszenie zasady równego traktowania, odwołania od decyzji z art. 11 ust. 1 pkt 7a ustawy o PIP. Do SO bez względu na WPS: odwołania od decyzji z art. 14b ust. 8 ustawy o PIP (art. 461 § 1², od 2026-07-08, Dz.U. 2026 poz. 473).
 
-**Termin:** brak terminu zawitego (z wyjątkiem terminów przedawnienia roszczenia)
+**Termin:** co do zasady brak terminu zawitego (sprawdź przedawnienie); wyjątki m.in.: ochrona posiadania — rok od naruszenia (art. 344 § 2 KC), zaskarżenie uchwały wspólnoty mieszkaniowej — 6 tygodni (art. 25 ust. 1a ustawy o własności lokali), uchylenie uchwały wspólników lub walnego zgromadzenia — miesiąc od wiadomości, najpóźniej 6 miesięcy od powzięcia (art. 251, art. 424 § 1 KSH; spółka publiczna — najpóźniej 3 miesiące od powzięcia, art. 424 § 2 KSH)
 
 ## SZ2 — Apelacja cywilna
 
@@ -34,7 +34,7 @@
 
 **Pismo przygotowawcze:**
 - Składa się na zarządzenie przewodniczącego o wymianie pism przygotowawczych, w oznaczonym porządku i terminach (art. 205³ § 1 KPC); pismo złożone z uchybieniem terminu albo bez zarządzenia podlega zwrotowi (art. 205³ § 5 KPC) (KOREKTA 2026-12-16: było „Wymaga zezwolenia sądu (art. 127 §3 KPC)”; art. 127 ma tylko § 1–2 — treść pisma przygotowawczego; t.j. 2026/468)
-- Spóźnione twierdzenia i dowody sąd może pominąć (**art. 205¹² KPC**; przy zobowiązaniu z art. 205³ § 2 — pominięcie twierdzeń i dowodów niezgłoszonych w piśmie przygotowawczym; w sprawach gospodarczych ostrzej — art. 458⁵ § 1 i 4. ⛔ art. 207 §6 UCHYLONY 7.11.2019, poprawione 2026-08-22) — zaznacz, że składasz w terminie lub że twierdzenia są nowe (powstały po doręczeniu pozwu)
+- Twierdzenia i dowody zgłoszone po zatwierdzeniu projektu planu rozprawy albo sporządzeniu planu podlegają pominięciu, chyba że uprawdopodobnisz, że ich powołanie nie było możliwe albo potrzeba wynikła później; bez posiedzenia przygotowawczego można je przytaczać do zamknięcia rozprawy, z zastrzeżeniem skutków działania na zwłokę (**art. 205¹² § 1 i 2 KPC**; przy zobowiązaniu z art. 205³ § 2 — pominięcie twierdzeń i dowodów niezgłoszonych w piśmie przygotowawczym; w sprawach gospodarczych ostrzej — art. 458⁵ § 1 i 4. ⛔ art. 207 §6 UCHYLONY 7.11.2019, poprawione 2026-08-22) — zaznacz, że składasz w terminie lub że twierdzenia są nowe (powstały po doręczeniu pozwu)
 
 ## SZ4 — Zażalenie
 
@@ -64,7 +64,7 @@ tryb — art. 480³ KPC.
 
 **Uwaga:** zawiadomienie ≠ akt oskarżenia — prokuratura bada, czy wszcząć postępowanie.
 - Zażalenie przysługuje na postanowienie o odmowie wszczęcia (art. 306 § 1 KPK) i o umorzeniu (art. 306 § 1a KPK) — do sądu właściwego do rozpoznania sprawy (art. 465 § 2 KPK), nie do prokuratora nadrzędnego; wyjątek: w sprawach z oskarżenia prywatnego przy odmowie lub umorzeniu z powodu braku interesu społecznego — prokurator nadrzędny (art. 465 § 2a KPK)
-- Ponowna odmowa lub umorzenie po uchyleniu przez sąd: zażalenie tylko do prokuratora nadrzędnego; po utrzymaniu w mocy pokrzywdzony, który co najmniej dwukrotnie skorzystał z zażalenia, może wnieść akt oskarżenia (art. 330 § 2 KPK)
+- Ponowna odmowa lub umorzenie po uchyleniu przez sąd: zażalenie tylko do prokuratora nadrzędnego; po utrzymaniu w mocy pokrzywdzony, który co najmniej dwukrotnie skorzystał z zażalenia, może wnieść akt oskarżenia (art. 330 § 2 KPK) w terminie miesiąca od doręczenia zawiadomienia o utrzymaniu postanowienia w mocy, sporządzony i podpisany przez adwokata lub radcę prawnego (art. 55 § 1 i 2 KPK)
 - Umorzenie dochodzenia z wpisem do rejestru przestępstw: zażalenie do prokuratora nadzorującego dochodzenie, który, jeżeli się do niego nie przychyli, kieruje je do sądu (art. 325e § 4 KPK)
 - Termin: 7 dni od doręczenia postanowienia (art. 460 KPK)
 - Brak powiadomienia w ciągu 6 tygodni o wszczęciu albo odmowie wszczęcia — zażalenie do prokuratora nadrzędnego albo nadzorującego (art. 306 § 3 KPK)

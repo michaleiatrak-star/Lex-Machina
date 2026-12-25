@@ -92,6 +92,7 @@ PUŁAPKA 2: Umowa na czas określony → OPL nie pozwala na wypowiedzenie
   w trybie OPL (por. też art. 673 § 3 KC — wypowiedzenie najmu na czas
   oznaczony tylko w wypadkach określonych w umowie)
   Najem okazjonalny: z art. 11 stosuje się tylko ust. 2 pkt 1–3 (art. 19e),
+  a ponadto wypowiedzenie z co najmniej 7-dniowym okresem, gdy najemca nie wskazał nowego lokalu (art. 19d ust. 5),
   pod warunkiem zgłoszenia z art. 19b ust. 1. Najem instytucjonalny: tak samo ust. 2 pkt 1–3 (art. 19j).
 ```
 
@@ -109,7 +110,8 @@ PRAWO: OPL rozdział 2a — najem okazjonalny:
               (art. 19a ust. 2 pkt 1)
           (4) wskazanie lokalu do zamieszkania na wypadek egzekucji
               (art. 19a ust. 2 pkt 2) + oświadczenie właściciela tego lokalu
-              lub osoby z tytułem prawnym do niego o zgodzie na zamieszkanie (art. 19a ust. 2 pkt 3)
+              lub osoby z tytułem prawnym do niego o zgodzie na zamieszkanie (art. 19a ust. 2 pkt 3;
+              na żądanie wynajmującego z podpisem notarialnie poświadczonym)
           (5) zgłoszenie zawarcia umowy naczelnikowi urzędu skarbowego
               w terminie 14 dni od dnia rozpoczęcia najmu (art. 19b ust. 1)
   (KOREKTA 2026-12-16: było „zgłoszenie do US w terminie 14 dni od zawarcia”;

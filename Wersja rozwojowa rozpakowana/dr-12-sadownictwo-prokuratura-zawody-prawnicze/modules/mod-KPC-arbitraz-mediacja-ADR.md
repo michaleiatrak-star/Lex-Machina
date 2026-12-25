@@ -138,12 +138,19 @@ PODSTAWA PRAWNA (KPC art. 183² i n., Dz.U. 2026 poz. 468 t.j.):
   w pierwszej kolejności stałych mediatorów" (jeśli strony nie wybrały
   mediatora samodzielnie).
 
-⚡ NOWOŚĆ — Dz.U. 2025 poz. 1172 (ustawa z 5.08.2025, zmiana Prawa o
-ustroju sądów powszechnych, w życie 1.03.2026):
+⚡ NOWOŚĆ — Dz.U. 2025 poz. 1172 (ustawa z 5.08.2025 o zmianie KPC, KC oraz
+niektórych innych ustaw, w tym art. 6 — USP, w życie 1.03.2026):
   → nowy art. 157b § 4 USP: stały mediator MA OBOWIĄZEK posiadania konta
     w portalu informacyjnym sądów (art. 53e USP; Dz.U. 2025 poz. 1679
     dodała tylko numer PESEL do listy rzeczników patentowych — patrz
     DR-12/mod-ustawa-rzecznicy-patentowi-zawod)
+  → zatwierdzenie ugody z mediacji umownej: adwokat, radca prawny, rzecznik patentowy, Prokuratoria Generalna RP
+    i prokurator wnoszą wniosek i dalsze pisma za pośrednictwem portalu informacyjnego (art. 183¹³ § 1² KPC);
+    wnioski wniesione i nierozpoznane przed 1.03.2026 — przepisy dotychczasowe (art. 14 ust. 5 ustawy zmieniającej)
+  → sprawy z art. 458² § 1 pkt 5 KPC (roboty budowlane): sąd kieruje strony do mediacji przed posiedzeniem
+    przygotowawczym albo pierwszą rozprawą; nie dotyczy postępowania upominawczego, EPU i nakazowego, ale po
+    sprzeciwie (upominawcze) lub zarzutach — tak (art. 458³ᵃ KPC); tylko postępowania wszczęte po wejściu
+    ustawy w życie (art. 14 ust. 7)
   → ✅ VER: komunikat Sądu Okręgowego w Łodzi, 2026-06-15
 
 ⚡ KRAJOWY REJESTR MEDIATORÓW (KRM) — W BUDOWIE:
@@ -239,8 +246,8 @@ Przed końcową odpowiedzią sprawdź:
   właściwemu przed upływem terminu — to ryzyko odrzucenia skargi. Ostrzeż klienta o tym PRZED wyborem sądu.
   ☑ Sentencja i uzasadnienie: zweryfikowano w pełnym tekście (API SN) 2026-12-23. ⚠️ STARSZE źródła (money.pl
   z 2013, e-prawnik.pl) wciąż pokazują nieaktualne "3 miesiące" —
-  termin został SKRÓCONY nowelizacją, sprawdź dokładną datę zmiany
-  przed cytowaniem. Wyjątek: dla podstaw z art. 1206 § 1 pkt 5–6
+  termin skrócono od 1.01.2016 (Dz.U. 2015 poz. 1595, art. 1 pkt 18; postępowania wszczęte wcześniej —
+  przepisy dotychczasowe, art. 9). Wyjątek: dla podstaw z art. 1206 § 1 pkt 5–6
   (przestępstwo, dokument podrobiony lub przerobiony, prawomocny wyrok w tej
   samej sprawie) termin 2 miesięcy liczy się od dowiedzenia się o podstawie,
   nie później niż 5 LAT od doręczenia wyroku stronie (art. 1208 § 2).

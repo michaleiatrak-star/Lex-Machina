@@ -47,6 +47,8 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 
 Żądanie sprostowania i ochrona dóbr osobistych (KC) to odrębne roszczenia — terminy licz osobno.
 
+Pozew przeciw dziennikarzowi, redakcji lub wydawcy zmierzający do stłumienia debaty publicznej — ustawa anty-SLAPP (Dz.U. 2026 poz. 830, sprawy wszczęte od 8.07.2026): pozwany może żądać kaucji (art. 3), oddalenia powództwa jako oczywiście bezzasadnego (art. 7) i odrzucenia pozwu (art. 9–10); powodowi grozi grzywna (art. 13) i zwrot pełnych kosztów (art. 14). Szczegóły: DR-02 `mod-ustawa-anty-SLAPP-debata-publiczna.md`.
+
 ## 2. Zakres spraw
 - sprostowanie prasowe
 - odpowiedzialność redaktora

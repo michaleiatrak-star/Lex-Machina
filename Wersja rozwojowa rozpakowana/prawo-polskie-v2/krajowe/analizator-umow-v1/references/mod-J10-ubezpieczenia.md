@@ -165,9 +165,9 @@ WERYFIKUJ:
 PUŁAPKA: okresy karencji (brak ochrony przez pierwsze miesiące), wyłączenie chorób
   „istniejących przed zawarciem", sankcja za niepełną deklarację zdrowotną.
 
-PRAWO (art. 815 + art. 834 KC — weryfikuj): w ubezpieczeniu na życie po upływie
-  3 lat od zawarcia umowy ubezpieczyciel nie może podnieść zarzutu podania nieprawdziwych
-  wiadomości ani zatajenia choroby; umowa/OWU mogą ten termin tylko SKRÓCIĆ (art. 834).
+PRAWO (art. 815 + art. 834 KC — weryfikuj): w ubezpieczeniu na życie, jeżeli do
+  wypadku doszło po upływie 3 lat od zawarcia umowy, ubezpieczyciel nie może podnieść zarzutu podania
+  nieprawdziwych wiadomości ani zatajenia choroby (liczy się data wypadku, nie data zgłoszenia ani odmowy); umowa/OWU mogą ten termin tylko SKRÓCIĆ (art. 834).
 
 REKOMENDACJA: precyzyjne pytania ankiety medycznej; unikać klauzul „dowolnej" odmowy.
 ```
@@ -179,7 +179,8 @@ PRAWO (art. 812 §4 KC — weryfikuj): przy umowie na okres > 6 miesięcy ubezpi
   składka za okres udzielonej ochrony i tak się należy.
 PRAWO (art. 26 ust. 1 i 4 DUiR): UFK — odstąpienie także w 60 dni od otrzymania pierwszej rocznej informacji;
   zakład wypłaca wartość jednostek pomniejszoną najwyżej o 4% (i ewentualny koszt ochrony).
-PRAWO (art. 830 KC): ubezpieczający może wypowiedzieć ubezpieczenie na życie w każdym czasie;
+PRAWO (art. 830 KC): ubezpieczający może wypowiedzieć ubezpieczenie osobowe w każdym czasie, z zachowaniem
+  terminu z umowy lub OWU, a w razie jego braku ze skutkiem natychmiastowym (§ 1);
   ubezpieczyciel — tylko w przypadkach wskazanych w ustawie (art. 830 §3 — weryfikuj).
 ```
 

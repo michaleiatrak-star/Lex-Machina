@@ -97,7 +97,7 @@ konsumenckiego.
 | separacja na zgodne żądanie / zniesienie separacji | 100 zł | art. 37 pkt 3 i 4 KSCU |
 | podział majątku wspólnego (ze zgodnym projektem) | 1000 zł (300 zł) | art. 38 ust. 1 i 2 KSCU |
 | pozew pracownika | brak — zwolnienie ustawowe | art. 96 ust. 1 pkt 4 KSCU |
-| odwołanie od decyzji w sprawie interpretacji indywidualnej PIP (art. 14b ust. 8 ustawy o PIP), apelacja i skarga w takiej sprawie | **200 zł** (od 8.07.2026) | art. 36a KSCU |
+| odwołanie od decyzji w sprawie interpretacji indywidualnej PIP (art. 14b ust. 8 ustawy o PIP), apelacja i skarga o stwierdzenie niezgodności z prawem prawomocnego orzeczenia w takiej sprawie | **200 zł** (od 8.07.2026) | art. 36a KSCU |
 | **apelacja** w sprawie pracowniczej przy WPS ponad 50 000 zł | wg art. 13 od **nadwyżki** ponad 50 000 zł | art. 35 ust. 1 zd. 2 KSCU |
 | pracodawca — apelacja, zażalenie, skarga kasacyjna | opłata podstawowa 30 zł | art. 35 ust. 1 zd. 1 w zw. z art. 14 ust. 3 KSCU |
 | apelacja karna oskarżonego | brak opłaty przy wniesieniu; opłata powstaje w orzeczeniu | art. 8–11 i art. 16 ustawy z 23.06.1973 o opłatach w sprawach karnych |
@@ -243,7 +243,7 @@ art. 102 **KSCU** — przy cytowaniu zawsze dopisuj akt.
 | Skarga na orzeczenie referendarza | 7 dni | doręczenia | art. 398²² KPC | Orzeczenie prawomocne |
 | Odwołanie od wypowiedzenia (KP) | 21 dni | doręczenia wypowiedzenia | art. 264 §1 KP | Utrata roszczenia |
 | Odwołanie od rozwiązania bez wypow. | 21 dni | doręczenia zawiadomienia o rozwiązaniu bez wypowiedzenia albo dnia wygaśnięcia umowy | art. 264 § 2 KP | Utrata roszczenia |
-| Przywrócenie terminu | tydzień | ustania przyczyny uchybienia | art. 168–169 § 1 KPC | Niedopuszczalność |
+| Przywrócenie terminu | tydzień | ustania przyczyny uchybienia | art. 168–169 § 1 KPC; terminy z art. 264 KP — 7 dni, art. 265 KP | Niedopuszczalność |
 | Skarga kasacyjna (cywilna) | 2 miesiące | doręczenia orzeczenia z uzasadnieniem | art. 398⁵ § 1 KPC | Niedopuszczalna |
 | Zażalenie pokrzywdzonego na odmowę wszczęcia śledztwa | 7 dni | doręczenia postanowienia | art. 306 § 1 i art. 460 KPK | — |
 

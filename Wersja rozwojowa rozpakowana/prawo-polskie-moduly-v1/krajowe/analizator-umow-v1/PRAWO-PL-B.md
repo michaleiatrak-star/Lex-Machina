@@ -74,7 +74,7 @@ art. 29 § 1, 67¹⁸–67³⁴, 101¹–101² odczytane).*
 
 ### MCD.3 B2C (e-commerce, regulamin)
 
-- Prawo odstąpienia od umowy zawartej na odległość lub poza lokalem: 14 dni bez podania przyczyny (art. 27 ust. 1 u.p.k.); 30 dni przy umowie zawartej podczas nieumówionej wizyty lub wycieczki (art. 27 ust. 2 u.p.k.); brak pouczenia o tym prawie — wygasa dopiero po 12 miesiącach od upływu terminu z art. 27 (art. 29 ust. 1); umowy bez prawa odstąpienia — art. 38.
+- Prawo odstąpienia od umowy zawartej na odległość lub poza lokalem: 14 dni bez podania przyczyny (art. 27 ust. 1 u.p.k.); 30 dni przy umowie zawartej podczas nieumówionej wizyty lub wycieczki (art. 27 ust. 2 u.p.k.); brak pouczenia o tym prawie — wygasa dopiero po 12 miesiącach od upływu terminu z art. 27 (art. 29 ust. 1), a przy późniejszym pouczeniu — po 14 albo 30 dniach od niego (art. 29 ust. 2); umowy bez prawa odstąpienia — art. 38.
 - Informacja przedkontraktowa: art. 12 ust. 1 u.p.k. (katalog pkt 1–21 z pkt 3a i 5a; od 27.09.2027 dodatkowo pkt 8a, 14a, 20a, 22 i 23 — Dz.U. 2026 poz. 1353).
 - Dane identyfikujące przedsiębiorcę (firma, organ rejestrowy, numer wpisu): art. 12 ust. 1 pkt 2 u.p.k.
 - Odpowiedź na reklamację konsumenta: art. 7a ust. 1 u.p.k. — w terminie 14 dni od otrzymania, jeżeli przepisy odrębne nie stanowią inaczej; brak odpowiedzi w terminie = uznanie reklamacji (ust. 2); odpowiedź na papierze lub innym trwałym nośniku (ust. 3).
@@ -168,7 +168,7 @@ art. 13–14 — brzmienie z EUR-Lex (PL).*
 
 ### Ścieżka A — regulamin pracy
 
-- Obowiązek regulaminu pracy (art. 104 KP): co najmniej 50 pracowników — obowiązek (§ 1¹); 20–49 pracowników — obowiązek, jeżeli wystąpi z wnioskiem zakładowa organizacja związkowa (§ 3); poniżej 50 — fakultatywnie (§ 2); zawsze z wyjątkiem materii uregulowanej układem zbiorowym pracy. Od 10 pracowników obowiązkowy jest jednak regulamin z art. 94³ᵃ KP (dobra osobiste, równe traktowanie, dyskryminacja, mobbing), jeżeli tych reguł nie ma w układzie lub regulaminie pracy; dostosowanie w 6 miesięcy od 2026-11-05 (art. 4 ustawy Dz.U. 2026 poz. 1046).
+- Obowiązek regulaminu pracy (art. 104 KP): co najmniej 50 pracowników — obowiązek (§ 1¹); 20–49 pracowników — obowiązek, jeżeli wystąpi z wnioskiem zakładowa organizacja związkowa (§ 3); poniżej 50 — fakultatywnie (§ 2); zawsze z wyjątkiem materii uregulowanej układem zbiorowym pracy. Od 10 pracowników obowiązkowy jest jednak regulamin z art. 94³ᵃ KP (dobra osobiste, równe traktowanie, dyskryminacja, mobbing), jeżeli tych reguł nie ma w układzie lub regulaminie pracy; dostosowanie w 6 miesięcy od 2026-11-05 (art. 4 ustawy Dz.U. 2026 poz. 1046). Tryb regulaminu z art. 94³ᵃ: uzgodnienie ze związkami, a gdy ich nie ma — z przedstawicielami pracowników; pracodawca ustala go sam dopiero przy braku uzgodnienia w 30 dni od przedstawienia projektu (§ 2–5).
 - Tryb ustalenia (art. 104² KP): w uzgodnieniu z zakładową organizacją związkową; przy nieuzgodnieniu w ustalonym terminie lub braku organizacji — ustala pracodawca. Wejście w życie po 2 tygodniach od podania do wiadomości pracowników (art. 104³ § 1 KP).
 - Szkielet wg katalogu otwartego art. 104¹ § 1 KP:
 

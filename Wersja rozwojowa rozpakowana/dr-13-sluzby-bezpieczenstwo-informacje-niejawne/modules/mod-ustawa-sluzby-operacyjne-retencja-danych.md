@@ -63,6 +63,9 @@ Wspólny model zmian (na przykładzie Policji, art. 19 — brzmienie z art. 1 us
 - **zniszczenie materiałów:** w ciągu 3 miesięcy od zarządzenia sądu, w szczególnie uzasadnionych
   przypadkach + 3 miesiące; niezwłoczna informacja dla sądu i prokuratora (ust. 15j); informacja o zniszczeniu
   materiałów z ust. 17 — najpóźniej w 14 dni od wykonania zarządzenia, sądowi i prokuratorowi (ust. 17a);
+  materiały zbędne: ŻW, ABW, CBA, SKW, KAS i SOP — niezwłocznie, najpóźniej 3 miesiące od zakończenia kontroli,
+  wyjątkowo + 3 miesiące (art. 31 ust. 18 ŻW, art. 27 ust. 16 ABW, art. 17 ust. 16 CBA, art. 31 ust. 15 SKW,
+  art. 123 ust. 1a KAS, art. 53 SOP); w Policji i SG ustawa mówi tylko „niezwłocznie”;
 - **zażalenie:** na postanowienia z ust. 1, 3, 8 i 9 — prokuratorowi i organowi, który złożył wniosek (ust. 20).
 
 Właściwy sąd i prokurator różnią się między służbami — np. SKW: Wojskowy Sąd Okręgowy w Warszawie i Pierwszy

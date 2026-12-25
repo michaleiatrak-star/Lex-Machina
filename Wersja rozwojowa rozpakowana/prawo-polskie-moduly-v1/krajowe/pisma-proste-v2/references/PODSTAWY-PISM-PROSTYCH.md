@@ -329,7 +329,7 @@ Kodeks cywilny — t.j. Dz. U. z 2026 r. poz. 795:
 | art. 558 | rozszerzenie, ograniczenie, wyłączenie rękojmi; wobec konsumenta tylko w przepisach szczególnych |
 | art. 560 | obniżenie ceny albo odstąpienie, chyba że sprzedawca niezwłocznie wymieni lub naprawi; brak odstąpienia przy wadzie nieistotnej |
 | art. 561 | żądanie wymiany lub usunięcia wady; odmowa przy niemożliwości lub nadmiernych kosztach |
-| art. 563 | sprzedaż między przedsiębiorcami: utrata rękojmi bez zbadania rzeczy i niezwłocznego zawiadomienia o wadzie (wystarczy wysłanie) |
+| art. 563 | sprzedaż między przedsiębiorcami: utrata rękojmi bez zbadania rzeczy i niezwłocznego zawiadomienia o wadzie (wystarczy wysłanie); wyjątek — sprzedawca wiedział o wadzie albo zapewnił, że wad nie ma (art. 564 KC) |
 | art. 568 | 2 lata (nieruchomość 5 lat) na stwierdzenie wady; roszczenie o naprawę lub wymianę przedawnia się z upływem roku od stwierdzenia wady (kupujący-konsument — nie wcześniej niż z upływem 2 lub 5 lat od wydania); terminy na oświadczenie o obniżeniu ceny lub odstąpieniu |
 | art. 577 | gwarancja: oświadczenie gwarancyjne; w braku innego terminu 2 lata od wydania |
 
@@ -360,7 +360,7 @@ Kodeks cywilny — t.j. Dz. U. z 2026 r. poz. 795:
 | Przepis | Co rozstrzyga |
 |---|---|
 | art. 491 § 1–2 | zwłoka w umowie wzajemnej: **dodatkowy termin z zagrożeniem odstąpienia**, po bezskutecznym upływie — odstąpienie; świadczenia podzielne |
-| art. 492 | odstąpienie bez terminu dodatkowego: termin ściśle określony z zastrzeżonym prawem odstąpienia albo spełnienie po terminie bez znaczenia (cel umowy wiadomy drugiej stronie) |
+| art. 492 | odstąpienie bez terminu dodatkowego: termin ściśle określony z zastrzeżonym prawem odstąpienia albo spełnienie po terminie bez znaczenia (cel umowy wiadomy drugiej stronie); także gdy dłużnik oświadczy, że nie spełni świadczenia, nawet przed terminem (art. 492¹ KC) |
 | art. 494 | skutki: zwrot świadczeń, naprawienie szkody na zasadach ogólnych; zwrot konsumentowi niezwłocznie |
 | art. 395 | umowne prawo odstąpienia w oznaczonym terminie; oświadczenie; umowa uważana za niezawartą |
 | art. 635 | dzieło: opóźnienie czyniące nieprawdopodobnym terminowe ukończenie — odstąpienie bez terminu dodatkowego, przed terminem wykonania |

@@ -171,6 +171,10 @@ stan cywilny, obywatelstwo, kombatanci 100 zł; własność przemysłowa 1000 z�
 Tryby nadzwyczajne (wznowienie, nieważność, uchylenie lub zmiana, wygaśnięcie)
 200 zł bez względu na przedmiot (ust. 5); sprawy niewymienione 200 zł (ust. 6).
 Skarga kasacyjna: połowa wpisu od skargi, nie mniej niż 100 zł (§ 3).
+⛔ Bez wpisu i innych kosztów sądowych, z mocy ustawy: skarżący w sprawach pomocy
+społecznej, bezrobotnych, chorób zawodowych i świadczeń leczniczych, stosunków
+pracy i służbowych, ubezpieczeń społecznych, obrony Ojczyzny, ochrony
+cudzoziemców, dodatków mieszkaniowych (art. 239 § 1 pkt 1 PPSA).
 
 ⛔ **Obalone 2026-09-12:** tabela „do 10 000 → 200 zł; 10–50 tys. → 500 zł;
 50–100 tys. → 1 000 zł; powyżej 100 tys. → 2 000 zł" **nie odpowiada żadnej
@@ -223,7 +227,7 @@ sprzeciw lub zarzuty: wtedy opłatę ustala się na zasadach ogólnych (§ 3 ust
 | Sprawa | Stawka |
 |---|---|
 | nawiązanie umowy o pracę, uznanie wypowiedzenia za bezskuteczne, **przywrócenie do pracy**, ustalenie sposobu ustania stosunku pracy | **360 zł** (§ 9 ust. 1 pkt 1) |
-| wynagrodzenie za pracę lub odszkodowanie inne niż z pkt 4 | **75 %** stawki z § 2 od wartości (§ 9 ust. 1 pkt 2) |
+| wynagrodzenie za pracę lub odszkodowanie inne niż z pkt 4 | **75 %** stawki z § 2 od wartości (§ 9 ust. 1 pkt 2); ⛔ odszkodowanie za niezgodne z prawem rozwiązanie umowy (art. 56 i 58 KP) — jak za przywrócenie do pracy, **360 zł** (uchwała 7 sędziów SN z 24.02.2011, I PZP 6/10, zasada prawna, wydana do rozporządzenia z 2002 r.) |
 | inne roszczenia niemajątkowe | 240 zł (§ 9 ust. 1 pkt 3) |
 | ustalenie wypadku przy pracy bez odszkodowania i renty | 480 zł (§ 9 ust. 1 pkt 4) |
 | świadczenie odszkodowawcze z wypadku przy pracy / choroby zawodowej | **50 %** stawki z § 2 (§ 9 ust. 1 pkt 5) |
@@ -266,6 +270,7 @@ obrona kilku osób w tym samym postępowaniu → opłata **od każdej z nich**.
 | brak zwrotu od pozwanego, który nie dał powodu do wytoczenia sprawy i uznał żądanie przy pierwszej czynności | art. 101 KPC |
 | **zasada słuszności** — sąd może nie obciążyć przegrywającego kosztami w ogóle albo w części | **art. 102 KPC** |
 | koszty wywołane niesumiennym lub oczywiście niewłaściwym postępowaniem | art. 103 KPC |
+| ⛔ **wygaśnięcie roszczenia o koszty** — spis kosztów albo wniosek o koszty według norm przepisanych najpóźniej przed zamknięciem rozprawy; bez wniosku, z urzędu, tylko dla strony działającej bez adwokata, radcy prawnego lub rzecznika patentowego | **art. 109 § 1 KPC** |
 | postępowanie nieprocesowe — co do zasady każdy uczestnik ponosi koszty swojego udziału (§ 1); przy różnym stopniu zainteresowania wynikiem albo sprzecznych interesach sąd może koszty rozdzielić stosunkowo lub włożyć na jednego uczestnika w całości (§ 2), a przy sprzecznych interesach i oddaleniu lub odrzuceniu wniosków albo niesumiennym lub oczywiście niewłaściwym postępowaniu — zasądzić ich zwrot (§ 3) | art. 520 KPC |
 
 ⛔ **Art. 102 KPC ≠ art. 102 KSCU.** Pierwszy to zasada słuszności przy zwrocie
@@ -298,6 +303,7 @@ Koszty przeciwnika:   zastępstwo procesowe przeciwnika (stawka min.)
 1. Strona nie ponosi winy za uchybienie
 2. Wniosek złożony w terminie 7 dni od ustania przeszkody (KPC) / 7 dni (KPK)
 3. Jednoczesne dokonanie czynności procesowej, której termin uchybiono
+4. KPC: po roku od uchybionego terminu — tylko w wypadkach wyjątkowych (art. 169 § 4)
 
 ### Kiedy sąd może przywrócić
 - Choroba uniemożliwiająca działanie

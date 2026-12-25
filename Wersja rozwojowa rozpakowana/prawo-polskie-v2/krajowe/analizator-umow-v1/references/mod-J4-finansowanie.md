@@ -173,6 +173,8 @@ PUŁAPKA: Umowa z klientem zawiera zakaz cesji wierzytelności
   → Wyjątek: dłużnik – duży przedsiębiorca, wierzyciel – MŚP: zakaz staje się bezskuteczny, gdy
     zapłata nie nastąpiła w terminie (art. 9a ustawy z 8.03.2013, Dz.U. 2023 poz. 1790); wyjątek NIE działa,
     gdy dłużnikiem jest podmiot publiczny (ust. 2)
+  → Zakaz a nabywca: gdy wierzytelność stwierdzono pismem, zakaz działa wobec faktora tylko przy wzmiance o nim
+    w tym piśmie albo gdy faktor o nim wiedział (art. 514 KC)
 
 REKOMENDACJA:
   → Sprawdzaj umowy z klientami przed podpisaniem umowy factoringowej

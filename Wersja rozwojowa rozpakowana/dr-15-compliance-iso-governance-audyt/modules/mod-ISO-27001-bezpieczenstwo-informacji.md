@@ -7,7 +7,10 @@
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł norm ISO klasy wzorcowej. Stan metodyczny: 2026-06-07.
-Normy ISO są standardami dobrowolnymi — nie aktami prawnymi. Weryfikuj ich aktualność
+Normy ISO są standardami dobrowolnymi — nie aktami prawnymi. Wyjątek od dobrowolności samego SZBI: podmiot realizujący
+zadania publiczne MUSI go mieć (§ 19 ust. 1 rozporządzenia RM o KRI, Dz.U. 2024 poz. 773) i co najmniej raz na rok robić audyt
+wewnętrzny (§ 19 ust. 2 pkt 14); SZBI, zabezpieczenia, ryzyko i audyt wg PN-ISO/IEC 27001 i norm związanych = wymagania spełnione
+(§ 19 ust. 3). Weryfikuj ich aktualność
 na iso.org lub PKN (pkn.pl). Powiązane akty prawne (KSC, RODO) weryfikuj w ELI (RZĄD 1).
 
 ## 1. Akty i źródła do weryfikacji
@@ -136,10 +139,12 @@ Wykrycie incydentu → Klasyfikacja (czy incydent poważny wg KSC?) →
     pkt 4a — ZGŁOSZENIE incydentu poważnego: niezwłocznie, najpóźniej w 72 h od wykrycia
     pkt 4b — sprawozdanie okresowe na wniosek CSIRT sektorowego
     pkt 4c — SPRAWOZDANIE KOŃCOWE: w terminie miesiąca od zgłoszenia z pkt 4a
+    podmiot ważny będący podmiotem publicznym: tylko zgłoszenie z pkt 4a, bez pkt 4, 4b i 4c (art. 12c)
     ust. 1a — dostawca usług zaufania: zgłoszenie w 24 h od wykrycia
-    ⚠️ Terminy przejściowe (ustawa 2026/252): obowiązki rozdz. 3 KSC — do 3.04.2027 (art. 33 ust. 1);
-    dawni OUK zgłaszają incydenty po nowemu do 3.10.2026 (art. 33 ust. 4); kary najwcześniej
-    po 3.04.2028 (art. 35)
+    ⚠️ Terminy przejściowe (ustawa 2026/252): obowiązki rozdz. 3 KSC — do 3.04.2027 (art. 33 ust. 1),
+    a gdy przesłanki spełniono później — 12 miesięcy od ich spełnienia (art. 16 KSC);
+    dawni OUK zgłaszają incydenty po nowemu do 3.10.2026 (art. 33 ust. 4); kary z art. 73 ust. 1–4
+    i 73a–73c KSC najwcześniej po 3.04.2028 (art. 35); odroczenie NIE obejmuje kary do 100 mln zł z art. 73 ust. 5
   (dawne „art. 11a” i „termin do weryfikacji” — usunięte, zgł. #168; szczegóły:
   dr-11 mod-KSC-NIS2-cyberbezpieczenstwo-telekom)
 → Obsługa incydentu (containment, eradication, recovery) →
@@ -194,7 +199,7 @@ Sprawdź:
 
 | Zarzut | Kontrargument |
 |---|---|
-| Certyfikat ISO 27001 nie zwalnia z KSC | Prawidłowe — certyfikat jest tylko dowodem pomocniczym, KSC nie wiąże z nim domniemania zgodności; wykazać SZBI według art. 8 KSC, a podmiot kluczowy także audyt co najmniej raz na 3 lata (art. 15 ust. 1; pierwszy w 24 miesiące od wejścia w życie ustawy 2026/252, art. 33 ust. 2) |
+| Certyfikat ISO 27001 nie zwalnia z KSC | Prawidłowe — certyfikat jest tylko dowodem pomocniczym, KSC nie wiąże z nim domniemania zgodności; wykazać SZBI według art. 8 KSC, a podmiot kluczowy także audyt co najmniej raz na 3 lata (art. 15 ust. 1; pierwszy w 24 miesiące od wejścia w życie ustawy 2026/252, art. 33 ust. 2, a gdy przesłanki spełniono później — od ich spełnienia, art. 16 KSC) |
 | ISMS papierowy — brak wdrożenia | Wykazać audyty wewnętrzne, obsłużone incydenty, testy BCP |
 | Opóźnione zgłoszenie incydentu do CSIRT | Termin 24 h / 72 h biegnie od WYKRYCIA incydentu poważnego (art. 11 ust. 1 pkt 4–4a KSC), nie od klasyfikacji; wykazać chwilę wykrycia i przyczyny zwłoki |
 | Brak testów BCP/DRP | Przeprowadzić natychmiast; wykazać harmonogram i historię testów |
@@ -217,7 +222,7 @@ Priorytety:
 | Ryzyko | Opis | Mitygacja |
 |---|---|---|
 | Certyfikat ISO 27001:2013 wygasa | Brak aktualnego certyfikatu = utrata dowodu zgodności | Natychmiast inicjuj migrację na 2022 |
-| Incydent niezgłoszony do CSIRT | Kara organu właściwego ds. cyberbezpieczeństwa (art. 73, 74 KSC; także kierownik — art. 73a; najwcześniej po 3.04.2028 — art. 35 ustawy 2026/252); KNF tylko w sektorze finansowym | Automatyczny trigger: wykrycie → klasyfikacja → zgłoszenie |
+| Incydent niezgłoszony do CSIRT | Kara organu właściwego ds. cyberbezpieczeństwa (art. 73, 74 KSC; także kierownik — art. 73a; te kary najwcześniej po 3.04.2028 — art. 35 ustawy 2026/252, z wyjątkiem kary do 100 mln zł z art. 73 ust. 5, która nie jest odroczona); KNF tylko w sektorze finansowym | Automatyczny trigger: wykrycie → klasyfikacja → zgłoszenie |
 | Naruszenie RODO niezgłoszone w 72h | Kara UODO do 10 mln EUR lub 2% obrotu (naruszenie art. 33 RODO — art. 83 ust. 4 lit. a) | Procedura równoległego zgłoszenia RODO |
 | ISMS nie obejmuje dostawców chmurowych | Luki w zakresie; ryzyko przerzucone bez podstawy | Umowy z klauzulami bezpieczeństwa + audyt cloud |
 | Brak BCP/DRP dla procesów krytycznych | Brak odporności na incydent | BIA + BCP + testy co rok |

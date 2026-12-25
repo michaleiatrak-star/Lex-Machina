@@ -19,7 +19,8 @@ lub EUR-Lex. Interpretacje organu nadzorczego (UODO) sprawdzaj na uodo.gov.pl.
 Typ zdarzenia:
   ☐ Przetwarzanie bez podstawy prawnej (art. 6 RODO); przez Policję, prokuraturę
     lub inny właściwy organ w celu zwalczania czynów zabronionych — nie RODO,
-    lecz ustawa z 14.12.2018 (Dz.U. 2023 poz. 1206)
+    lecz ustawa z 14.12.2018 (Dz.U. 2023 poz. 1206); nie obejmuje ona danych w aktach
+    spraw prowadzonych m.in. na podstawie KPK, KPW i KKW (art. 3 pkt 1)
   ☐ Naruszenie ochrony danych osobowych (art. 33–34 RODO)
   ☐ Nieuprawniony dostęp do systemu (art. 267 KK)
   ☐ Niszczenie / usuwanie danych (art. 268 i 268a KK)

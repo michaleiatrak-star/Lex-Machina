@@ -28445,7 +28445,7 @@
    "wartosci": 15
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-FUS-renta-niezdolnosc-do-pracy.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1533": [
      "101a",
@@ -28498,7 +28498,7 @@
    },
    "otwarte": 0,
    "porownane": 24,
-   "sha": "b549090a354e",
+   "sha": "8354c0e74355",
    "wartosci": 25
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-PIP-inspekcja-pracy.md": {
@@ -64480,11 +64480,24 @@
    "wartosci": 5
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-KPC-arbitraz-mediacja-ADR.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
+    "DU/2024/1564": [
+     "14",
+     "6",
+     "9"
+    ],
     "DU/2024/334": [
+     "14",
      "157b",
-     "53e"
+     "53e",
+     "6",
+     "9"
+    ],
+    "DU/2025/1228": [
+     "14",
+     "6",
+     "9"
     ],
     "DU/2026/468": [
      "1206",
@@ -64492,7 +64505,33 @@
      "1213",
      "1213_1",
      "1215",
-     "183_2"
+     "14",
+     "183_13",
+     "183_2",
+     "458_2",
+     "458_3a",
+     "6",
+     "9"
+    ],
+    "DU/2026/614": [
+     "14",
+     "6",
+     "9"
+    ],
+    "DU/2026/778": [
+     "14",
+     "6",
+     "9"
+    ],
+    "DU/2026/810": [
+     "14",
+     "6",
+     "9"
+    ],
+    "DU/2026/881": [
+     "14",
+     "6",
+     "9"
     ]
    },
    "odczyt": {
@@ -64603,7 +64642,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "1f296b3d93be",
+   "sha": "7f93b0e871f4",
    "wartosci": 9
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-KPC-biegli-sadowi-opinie.md": {
@@ -66509,7 +66548,7 @@
    "wartosci": 1
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-BronAmunU-pozwolenia-cofniecie-strzelnice.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/485": [
      "10",
@@ -67206,7 +67245,7 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "e088594ac512",
+   "sha": "31b1453dfb2b",
    "wartosci": 38
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-przepisy-wprowadzajace-DR13.md": {
@@ -67418,7 +67457,7 @@
    "wartosci": 3
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/1907": [
      "106",
@@ -67427,6 +67466,7 @@
      "119",
      "12",
      "13",
+     "14",
      "14fa",
      "15",
      "17",
@@ -67452,6 +67492,7 @@
      "119",
      "12",
      "13",
+     "14",
      "15",
      "17",
      "18",
@@ -67474,6 +67515,7 @@
     "DU/2025/188": [
      "12",
      "13",
+     "14",
      "14fa",
      "15",
      "17",
@@ -67494,6 +67536,7 @@
     "DU/2025/244": [
      "12",
      "13",
+     "14",
      "15",
      "17",
      "18",
@@ -67515,6 +67558,7 @@
      "119",
      "12",
      "13",
+     "14",
      "15",
      "17",
      "18",
@@ -67548,6 +67592,7 @@
      "124k",
      "124n",
      "13",
+     "14",
      "15",
      "17",
      "18",
@@ -67575,6 +67620,7 @@
      "12",
      "124a",
      "13",
+     "14",
      "15",
      "17",
      "18",
@@ -67596,6 +67642,7 @@
     "DU/2026/574": [
      "12",
      "13",
+     "14",
      "15",
      "17",
      "18",
@@ -67613,6 +67660,7 @@
     "DU/2026/815": [
      "12",
      "13",
+     "14",
      "15",
      "17",
      "18",
@@ -67634,6 +67682,7 @@
      "119",
      "12",
      "13",
+     "14",
      "15",
      "17",
      "18",
@@ -67871,7 +67920,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "8e63aa1a4548",
+   "sha": "03cca293b6b5",
    "wartosci": 19
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-SKW-SWW.md": {
@@ -68416,7 +68465,7 @@
    "wartosci": 5
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-sluzby-operacyjne-retencja-danych.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1209": [
      "1",
@@ -68801,8 +68850,8 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "e0c4c850b6e0",
-   "wartosci": 6
+   "sha": "96529120bd8e",
+   "wartosci": 8
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-straz-graniczna.md": {
    "data": "2026-12-24",
@@ -69088,7 +69137,7 @@
    "wartosci": 3
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-zandarmeria-wojskowa.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1209": [
      "24",
@@ -69098,6 +69147,7 @@
      "51"
     ],
     "DU/2026/159": [
+     "17a",
      "24",
      "51"
     ],
@@ -69130,25 +69180,36 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "b3dd330803a0",
+   "sha": "e41d01230798",
    "wartosci": 2
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/1907": [
-     "3"
+     "102",
+     "162",
+     "20",
+     "3",
+     "88"
     ],
     "DU/2025/1691": [
-     "3"
+     "102",
+     "162",
+     "20",
+     "3",
+     "88"
     ],
     "DU/2026/1206": [
+     "20",
      "3"
     ],
     "DU/2026/574": [
+     "20",
      "3"
     ],
     "DU/2026/815": [
+     "20",
      "3",
      "38",
      "5"
@@ -69186,7 +69247,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "6b2b67507bc4",
+   "sha": "c22da0c746cd",
    "wartosci": 0
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-EKPC-ETPC-prawa-czlowieka.md": {
@@ -69559,7 +69620,7 @@
    "wartosci": 3
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-inwestycje-transgraniczne-FDI-BIT.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2020/127": [
      "12",
@@ -69676,7 +69737,7 @@
    },
    "otwarte": 0,
    "porownane": 8,
-   "sha": "c1318d1ffe2e",
+   "sha": "2fea252bcf96",
    "wartosci": 17
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-konwencja-genewska-uchodzcy-1951-protokol-1967.md": {
@@ -70129,18 +70190,19 @@
    "wartosci": 11
   },
   "dr-15-compliance-iso-governance-audyt/modules/mod-ISO-27001-bezpieczenstwo-informacji.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2019/1781": [
      "11a",
-     "15",
      "33",
      "35",
-     "44"
+     "44",
+     "73"
     ],
     "DU/2026/20": [
      "11",
      "15",
+     "16",
      "33",
      "35",
      "44",
@@ -70149,7 +70211,7 @@
     ],
     "DU/2026/935": [
      "11a",
-     "15"
+     "73"
     ]
    },
    "odczyt": {
@@ -70173,9 +70235,9 @@
     "sha": "6b2e9bf1c069"
    },
    "otwarte": 0,
-   "porownane": 1,
-   "sha": "b7accc016009",
-   "wartosci": 3
+   "porownane": 3,
+   "sha": "3d29f888fc5d",
+   "wartosci": 5
   },
   "dr-15-compliance-iso-governance-audyt/modules/mod-ISO-37001-antykorupcja.md": {
    "data": "2026-12-24",
@@ -70260,7 +70322,7 @@
    "wartosci": 1
   },
   "dr-15-compliance-iso-governance-audyt/modules/mod-ISO-37301-compliance-management.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2019/1781": [
      "23"
@@ -70313,7 +70375,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "9cd2b229f012",
+   "sha": "3089ece83c27",
    "wartosci": 0
   },
   "dr-15-compliance-iso-governance-audyt/modules/mod-ISO-42001-AI-management.md": {
@@ -70586,7 +70648,7 @@
    "wartosci": 6
   },
   "dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-nauczyciele-uczelnie.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1362": [
      "1",
@@ -70645,11 +70707,11 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "bb19d9aa4381",
+   "sha": "c9e951ec78c0",
    "wartosci": 7
   },
   "dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-sygnalisci.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2019/1781": [
      "10",
@@ -71034,7 +71096,7 @@
    },
    "otwarte": 0,
    "porownane": 16,
-   "sha": "d52921093f98",
+   "sha": "7bdd308c7499",
    "wartosci": 26
   },
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-KPC-arbitraz-sportowy-dyscyplinarny.md": {
@@ -71106,9 +71168,16 @@
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-KPC-e-doreczenia-portal-sadowy.md": {
    "data": "2026-12-25",
    "mechaniczna": {
+    "DU/2024/334": [
+     "155"
+    ],
+    "DU/2026/3": [
+     "155"
+    ],
     "DU/2026/468": [
      "125_1",
-     "131_1a"
+     "131_1a",
+     "155"
     ]
    },
    "odczyt": {
@@ -71159,7 +71228,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "319f429de998",
+   "sha": "fe28f2f935bb",
    "wartosci": 1
   },
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-KPC-odtworzenie-akt-zaginionych-zniszczonych.md": {
@@ -71481,7 +71550,7 @@
    "wartosci": 0
   },
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-ustawa-archiwa-dokumentacja.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2022/902": [
      "13",
@@ -71536,8 +71605,8 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "1884b11a657a",
-   "wartosci": 8
+   "sha": "0397f612e9e8",
+   "wartosci": 9
   },
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-ustawa-obywatelstwo-paszporty-ewidencja.md": {
    "data": "2026-12-23",
@@ -71705,7 +71774,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "2e807f4c009c",
+   "sha": "371d288b37a6",
    "wartosci": 11
   }
  }

@@ -194,6 +194,8 @@ OPCJA A: Pozwanie obu podmiotów jako współpozwanych (art. 72 §1 pkt 1 KPC)
 
 OPCJA B: Wezwanie drugiego podmiotu (art. 194 KPC)
   → pasywne; sąd może wezwać z urzędu tylko w sprawie z powództwa pracownika (art. 477 KPC), poza nią na wniosek
+  ⛔ pozwanie drugiego podmiotu zastępuje dopiero wezwanie dokonane przez sąd (art. 198 § 1 KPC) —
+     termin z art. 264 KP i przedawnienie wobec niego licz osobno; przy biegnącym terminie OPCJA A
 
 OPCJA C: Jeden pozwany (faktyczny pracodawca)
   → ryzyko zarzutu niewłaściwego pozwanego

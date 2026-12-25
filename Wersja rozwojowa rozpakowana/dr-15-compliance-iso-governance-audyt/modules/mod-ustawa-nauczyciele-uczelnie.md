@@ -56,7 +56,7 @@ Ustal obowiązkowo:
 ## 4. Mapa proceduralna
 Dyscyplinarne — droga właściwa (nauczyciele: sąd apelacyjny, sąd pracy; studenci i doktoranci: sąd administracyjny):
 - student, a odpowiednio doktorant (PSWN, art. 322 ust. 1): komisja dyscyplinarna → odwołanie do odwoławczej komisji dyscyplinarnej w 14 dni od doręczenia (art. 317) → skarga do sądu administracyjnego (art. 318); od upomnienia rektora odwołanie do komisji w 14 dni (art. 312 ust. 2);
-- nauczyciel (KN): komisja dyscyplinarna przy wojewodzie, a w szkołach z art. 1 ust. 2 pkt 1a przy ministrze (art. 77 ust. 1 pkt 1) → odwołanie do komisji odwoławczej przy ministrze (oświaty albo kultury, art. 77 ust. 1 pkt 2) w 14 dni od doręczenia, za pośrednictwem komisji, która wydała orzeczenie (art. 85k ust. 1) → odwołanie do sądu apelacyjnego, sądu pracy wg miejsca zamieszkania obwinionego, w 14 dni, za pośrednictwem tej komisji; bez skargi kasacyjnej (art. 85m);
+- nauczyciel (KN): komisja dyscyplinarna przy wojewodzie, a w szkołach z art. 1 ust. 2 pkt 1a przy ministrze (art. 77 ust. 1 pkt 1) → odwołanie do komisji odwoławczej przy ministrze (oświaty albo kultury, art. 77 ust. 1 pkt 2) w 14 dni od doręczenia, za pośrednictwem komisji, która wydała orzeczenie (art. 85k ust. 1) → odwołanie do sądu apelacyjnego, sądu pracy wg miejsca zamieszkania obwinionego, w 14 dni od doręczenia orzeczenia z uzasadnieniem, za pośrednictwem komisji odwoławczej; bez skargi kasacyjnej (art. 85m);
 - nauczyciel akademicki (PSWN): komisja uczelniana albo przy RGNiSW, zależnie od żądanej kary (art. 279 pkt 1) → odwołanie do komisji przy ministrze w 14 dni (art. 295 ust. 1) → odwołanie do Sądu Apelacyjnego w Warszawie, Sądu Pracy; bez skargi kasacyjnej (art. 295 ust. 2).
 
 Pozostałe sprawy — stosuj ścieżkę:

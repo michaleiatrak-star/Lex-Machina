@@ -11,7 +11,7 @@ od 2026-10-17).*
 
 | Podstawa | Źródło | Zakres | Czas trwania | Wymaga umowy? |
 |---|---|---|---|---|
-| Klauzula kontraktowa poufności (NDA) | art. 353¹ KC (swoboda umów) | Wszystko, co strony zdefiniują jako Informacje Poufne — może być szersze niż tajemnica przedsiębiorstwa | Wg umowy — brak automatycznego przedłużenia po jej wygaśnięciu bez wyraźnego zastrzeżenia | TAK — bez klauzuli/umowy brak tej podstawy |
+| Klauzula kontraktowa poufności (NDA) | art. 353¹ KC (swoboda umów) | Wszystko, co strony zdefiniują jako Informacje Poufne — może być szersze niż tajemnica przedsiębiorstwa | Wg umowy — brak automatycznego przedłużenia po jej wygaśnięciu bez wyraźnego zastrzeżenia | TAK — bez klauzuli/umowy brak tej podstawy; wyjątek: informacje udostępnione w negocjacjach z zastrzeżeniem poufności chroni art. 72¹ KC także bez NDA |
 | Tajemnica przedsiębiorstwa | art. 11 ust. 2 u.z.n.k. (t.j. Dz.U. 2026 poz. 85) | Wyłącznie informacje spełniające przesłanki ustawowe (K.1a) | Bezterminowo, dopóki spełnione przesłanki (wartość gospodarcza + poufność faktyczna) | NIE — ochrona ustawowa niezależna od umowy, ale umowa ułatwia dowód spełnienia przesłanek |
 
 ## K.1a Przesłanki tajemnicy przedsiębiorstwa (art. 11 ust. 2 u.z.n.k.)

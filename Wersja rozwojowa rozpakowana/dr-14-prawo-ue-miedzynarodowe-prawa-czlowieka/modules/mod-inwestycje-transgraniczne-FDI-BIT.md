@@ -53,8 +53,8 @@ MECHANIZM 1 — PODSTAWOWY (od 2015, stały):
   Zakres: zamknięta lista KONKRETNYCH podmiotów o znaczeniu strategicznym
   dla państwa, publikowana w rozporządzeniu Rady Ministrów (art. 4 ust. 2: „może określić”;
   sprawdź najnowsze rozporządzenie w ISAP, w praktyce zmieniane).
-  Kontrola: każde nabycie ISTOTNEGO uczestnictwa (od 20% głosów albo udziału
-  kapitałowego w spółce osobowej; NIE udziału w zyskach) lub dominacji nad
+  Kontrola: każde nabycie ISTOTNEGO uczestnictwa (od 20% głosów albo kapitału
+  zakładowego, w spółce osobowej — udziału kapitałowego; NIE udziału w zyskach) lub dominacji nad
   podmiotem z wykazu wymaga UPRZEDNIEGO ZAWIADOMIENIA i braku SPRZECIWU organu
   (decyzja do 90 dni, art. 9 ust. 5; do tego czasu nie wolno dokonać czynności)
   — niezależnie od pochodzenia inwestora (dotyczy też inwestorów krajowych).
@@ -116,7 +116,7 @@ KROK 1 — Czy podmiot zbrojeniowy figuruje na WYKAZIE (rozporządzenie RM)?
   i pokrewne) TYPOWO figurują na wykazie MECHANIZMU 1 jako podmioty o
   znaczeniu strategicznym — sprawdź AKTUALNY wykaz na dany rok, nie
   zakładaj z pamięci które konkretnie spółki są wpisane.
-  → Jeśli TAK: KAŻDE nabycie ≥20% głosów lub dominacji wymaga zawiadomienia
+  → Jeśli TAK: KAŻDE nabycie ≥20% głosów lub kapitału zakładowego albo dominacji wymaga zawiadomienia
     organu kontroli i braku sprzeciwu — NIEZALEŻNIE od tego, skąd pochodzi
     inwestor (dotyczy też inwestorów z UE, nie tylko Rosji).
 

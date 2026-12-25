@@ -44,7 +44,7 @@ Przed analizą użyj:
 1. Ustal, czy obowiązek wynika z ustawy, programu, decyzji, umowy czy finansowania.
 2. Sprawdź organ właściwy i charakter czynności: akt generalny/decyzja/czynność materialno-techniczna.
 3. Oceń terminy wejścia w życie zmian 2026.
-4. Zweryfikuj możliwość zaskarżenia albo wniesienia zastrzeżeń.
+4. Zweryfikuj możliwość zaskarżenia albo wniesienia zastrzeżeń. Ustawa o ochronie ludności i obronie cywilnej wskazuje organ odwoławczy (nie SKO): od decyzji wójta (burmistrza, prezydenta miasta) lub starosty — wojewoda, od decyzji wojewody — minister właściwy do spraw wewnętrznych (art. 20 ust. 4, art. 87 ust. 5, art. 88 ust. 7, art. 102 ust. 5; odszkodowanie — art. 162 ust. 5). Odwołanie od decyzji o miejscu doraźnego schronienia nie wstrzymuje jej wykonania (art. 102 ust. 6).
 
 ## Minimalne dane wejściowe
 

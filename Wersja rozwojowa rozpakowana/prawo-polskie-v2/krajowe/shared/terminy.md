@@ -76,7 +76,7 @@ ręcznie — nie ma testu, który by tego pilnował.
 | **6 tygodni** | Zaskarżenie uchwały wspólnoty mieszkaniowej — od **podjęcia** uchwały na zebraniu albo od **powiadomienia** o uchwale podjętej w trybie indywidualnego zbierania głosów | art. 25 ust. 1a uWŁ (t.j. `Dz.U. 2026 poz. 232`, ✅ RZĄD 1 2026-09-16f) |
 | **6 miesięcy** | Przyjęcie/odrzucenie spadku — od dowiedzenia się o tytule powołania; ⚠️ wystarcza złożenie przed upływem **wniosku do sądu** o odebranie oświadczenia (§ 1¹); postępowanie o zezwolenie sądu **zawiesza** bieg (§ 1²); brak oświadczenia = przyjęcie z dobrodziejstwem inwentarza (§ 2) | art. 1015 KC |
 | **tydzień** | Wniosek o **przywrócenie terminu** — od ustania przyczyny uchybienia; równocześnie należy dokonać czynności (§ 3); po roku tylko w wypadkach wyjątkowych (§ 4) | **art. 169 § 1 KPC** |
-| **tydzień** | **Skarga na czynności komornika** — od dokonania czynności, gdy skarżący był przy niej obecny lub zawiadomiony o jej terminie; w innych wypadkach od zawiadomienia o dokonaniu, a w jego braku od powzięcia wiadomości; przy zaniechaniu — od dowiedzenia się, że czynność miała być dokonana | art. 767 § 4 KPC |
+| **tydzień** | **Skarga na czynności komornika** — od dokonania czynności, gdy skarżący był przy niej obecny lub zawiadomiony o jej terminie; w innych wypadkach od zawiadomienia o dokonaniu, a w jego braku od powzięcia wiadomości; przy zaniechaniu — od dowiedzenia się, że czynność miała być dokonana; wnosi się **do komornika**, nie do sądu | art. 767 § 4–5 KPC |
 | **3 miesiące** | Skarga o **wznowienie** postępowania cywilnego — od dowiedzenia się o podstawie, a przy pozbawieniu możności działania lub braku należytej reprezentacji — o wyroku; po orzeczeniu TK — od jego wejścia w życie (§ 2); ⛔ po **10 latach** od uprawomocnienia niedopuszczalna, z wyjątkiem nieważności z tych dwóch przyczyn (art. 408) | art. 407 § 1 KPC |
 | **2 miesiące** | Skarga kasacyjna (cywilna) — od doręczenia orzeczenia z uzasadnieniem | art. 398⁵ § 1 KPC |
 | **6 miesięcy** | Skarga kasacyjna (cywilna) Prokuratora Generalnego, RPO, RPD — od uprawomocnienia, a gdy strona zażądała uzasadnienia, od doręczenia jej orzeczenia | art. 398⁵ § 2 KPC |
@@ -255,7 +255,7 @@ egzekucyjnego; wstrzymanie jest fakultatywne i z urzędu.
 | ⭐ **w każdym czasie** | skarga na **inne akty**, gdy ustawa nie przewiduje środków zaskarżenia i nie stanowi inaczej | art. 53 § 2a PPSA |
 | ⭐ **w każdym czasie** | skarga na **bezczynność lub przewlekłość** — ⛔ **po wniesieniu ponaglenia** do organu | art. 53 § 2b PPSA |
 | **6 miesięcy** | skarga prokuratora, RPO albo RPD | art. 53 § 3 PPSA |
-| **14 dni** | **sprzeciw od decyzji** — wyłącznie od decyzji kasacyjnej z art. 138 § 2 KPA; ⛔ skarga (30 dni) od niej **nie przysługuje**; od doręczenia skarżącemu decyzji | art. 64a, art. 64c § 1 PPSA |
+| **14 dni** | **sprzeciw** — tylko od decyzji kasacyjnej z art. 138 § 2 KPA oraz od postanowienia, do którego art. 138 § 2 KPA stosuje się odpowiednio (art. 64f); ⛔ skarga (30 dni) od nich **nie przysługuje**; od doręczenia skarżącemu decyzji albo postanowienia | art. 64a, art. 64c § 1, art. 64f PPSA |
 | **14 dni** / **14 dni** / **30 dni** | sprzeciw: organ przekazuje z aktami / organ może uwzględnić w całości / sąd rozpoznaje na posiedzeniu niejawnym | art. 64c § 4–5, art. 64d § 1 PPSA ✅ RZĄD 1 2026-09-16m |
 | **30 dni** (60 dni — konsul / MSZ w sprawach cudzoziemców) | organ przekazuje **skargę** z aktami i odpowiedzią; w tym czasie może ją uwzględnić w całości (autokontrola) | art. 54 § 2–3 PPSA |
 | **7 dni** | uzupełnienie braków **skargi kasacyjnej** (innych niż podstawy i ich uzasadnienie) — pod rygorem odrzucenia | art. 177a PPSA |
@@ -308,7 +308,8 @@ niżej pozostają aktualne także po 16.09, 24.09, 1.10.2026 i 1.01.2027.
   199b, 210, 213, 228, 297–299j); nie zawiera słowa „ugoda";
 - `poz. 875` (1.01.2027) — wyłącznie art. 67a § 3–15: **milczące umorzenie** zaległości,
   odsetek lub opłaty prolongacyjnej po 60 dniach bez decyzji, do kwoty minimalnego
-  wynagrodzenia w roku podatkowym (z wyłączeniami § 5);
+  wynagrodzenia w roku podatkowym (z wyłączeniami § 5); ⛔ tylko do wniosków złożonych w roku
+  podatkowym rozpoczynającym się najwcześniej 1.01.2027 (art. 20 tej ustawy);
 - `poz. 1098` (1.01.2027, OKI) — art. 3b § 2–3, 297, 298, 299 § 1, 299c, 306 § 2;
   ⛔ **NIE dotyka art. 70** (zapis „dotyka art. 70" z 2026-09-12i był błędny).
 
@@ -693,7 +694,8 @@ upływu (art. 117¹).
 posesoryjne po roku **przestaje istnieć** — sąd uwzględnia to z urzędu, nie
 trzeba podnosić zarzutu. To inna konstrukcja niż przedawnienie z art. 118.
 
-⛔ **Konsument kupujący towar (rzecz ruchomą) od przedsiębiorcy** — przepisów KC o rękojmi
+⛔ **Konsument kupujący towar (rzecz ruchomą) od przedsiębiorcy** (także osoba fizyczna zawierająca umowę
+związaną z działalnością, ale bez charakteru zawodowego — art. 7aa tej ustawy) — przepisów KC o rękojmi
 **nie stosuje się** (art. 43a ust. 1 ustawy o prawach konsumenta, `Dz.U. 2026 poz. 1244`):
 przedsiębiorca odpowiada za brak zgodności z umową ujawniony w **2 lata** od dostarczenia,
 z domniemaniem, że istniał w chwili dostarczenia (art. 43c ust. 1). Wiersze o konsumencie

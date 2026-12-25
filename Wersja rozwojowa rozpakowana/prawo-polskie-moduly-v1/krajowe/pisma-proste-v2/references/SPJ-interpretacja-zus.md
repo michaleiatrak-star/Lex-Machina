@@ -29,7 +29,7 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 ## ZAKRES — CO MOŻNA, A CZEGO NIE MOŻNA ZAPYTAĆ
 
 ```
-✅ Obowiązek opłacania składek na: ubezpieczenia SPOŁECZNE,
+✅ Obowiązek podlegania ubezpieczeniom SPOŁECZNYM oraz opłacania składek na: ubezpieczenia SPOŁECZNE,
    ubezpieczenie ZDROWOTNE, Fundusz Pracy (FP), Fundusz Solidarnościowy, Fundusz Gwarantowanych
    Świadczeń Pracowniczych (FGŚP), Fundusz Emerytur Pomostowych (FEP)
 ✅ PODSTAWA, od której składki są obliczane

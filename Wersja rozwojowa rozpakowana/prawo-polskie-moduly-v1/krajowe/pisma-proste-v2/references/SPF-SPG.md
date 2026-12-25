@@ -90,7 +90,9 @@ Załączniki:
 - Po doręczeniu wyroku z uzasadnieniem biegnie **14-dniowy termin** na wniesienie
   apelacji (art. 369 §1 KPC; trzy tygodnie, gdy przedłużono termin sporządzenia uzasadnienia — §1¹) — dopiero wtedy skieruj sprawę do pisma-procesowe-v3.
 - Opłata 100 zł **jest zaliczana** na poczet opłaty od apelacji. Nie pobiera się jej, gdy strona na mocy
-  art. 95 KSCU nie ma obowiązku uiszczenia opłaty od środka zaskarżenia.
+  art. 95 KSCU nie ma obowiązku uiszczenia opłaty od środka zaskarżenia. Nie płacą jej też zwolnieni
+  ustawowo z art. 96 ust. 1 KSCU (m.in. dochodzący alimentów i ustalenia ojcostwa, pracownik wnoszący
+  powództwo, odwołujący się do sądu pracy i ubezpieczeń społecznych).
 - Wniosek składa się do **sądu, który wydał wyrok** (właściwy wydział).
 - Wyrok zaoczny — termin na sprzeciw liczyć oddzielnie (art. 344 KPC — 14 dni).
 

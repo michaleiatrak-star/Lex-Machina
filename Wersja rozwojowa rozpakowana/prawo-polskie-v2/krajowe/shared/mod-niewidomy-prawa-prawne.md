@@ -93,7 +93,8 @@ ZAKRES CZASOWY (art. 79 §3):
 KONSEKWENCJA BRAKU OBROŃCY (art. 439 §1 pkt 10 KPK):
   = bezwzględna przyczyna odwoławcza (uchybienie fundamentalne)
   → Sąd odwoławczy uwzględnia Z URZĘDU niezależnie od granic zaskarżenia
-  → Sąd uchyla wyrok z powodu braku obrońcy, bez badania wpływu uchybienia na treść orzeczenia
+  → Sąd uchyla wyrok z powodu braku obrońcy, bez badania wpływu uchybienia na treść orzeczenia;
+    jedynie z tego powodu — tylko na korzyść oskarżonego (art. 439 § 2)
 
 SPÓR DOKTRYNALNY — zakres "niewidomy":
   → Pogląd 1: nie tylko całkowicie niewidomy, ale każdy kto z powodu dysfunkcji wzroku
@@ -253,7 +254,8 @@ DOFINANSOWANIE PFRON:
 
 ```
 UPRAWNIENI (weryfikuj aktualny stan — ustawa o ruchu drogowym):
-  → Stopień ZNACZNY z 04-O: zazwyczaj tak (znacznie ograniczone poruszanie się)
+  → Stopień ZNACZNY z 04-O: zazwyczaj tak, ale także tu wymagane są znacznie ograniczone możliwości samodzielnego
+    poruszania się (art. 8 ust. 3a pkt 1 PoRD) i wskazanie w orzeczeniu
   → Stopień UMIARKOWANY z 04-O: TYLKO gdy "znacznie ograniczone możliwości samodzielnego poruszania się"
     + symbol 04-O, 05-R, 10-N lub 07-S (art. 6b ust. 3 pkt 9 ustawy o rehabilitacji)
   → Wniosek: PZON (Powiatowy Zespół)
@@ -273,7 +275,8 @@ Symbol 04-O + stopień umiarkowany:
   Dzieci i młodzież z niepełnosprawnością: 78% na dojazdy m.in. do szkoły i szkoły wyższej (art. 2 ust. 5)
   → web_search: "ulga komunikacyjna niewidomy 04-O PKP PKS 2025 2026"
 
-Przewodnik lub opiekun towarzyszący niewidomemu: 95% ulgi, bilety jednorazowe, kolej i autobus (art. 2 ust. 3)
+Przewodnik lub opiekun towarzyszący niewidomemu, od 2026-12-10 także asystent osobisty osoby, na rzecz której świadczy
+asystencję: 95% ulgi, bilety jednorazowe, kolej i autobus (art. 2 ust. 3 w brzmieniu Dz.U. 2026 poz. 1556)
 
 WAŻNE: ulga 37% z art. 4 ust. 3 obejmuje wszystkie kategorie pociągów, ale nie jest automatyczna
   → Wymagany dokument ulgi + legitymacja osoby niepełnosprawnej
@@ -342,9 +345,9 @@ Art. 26 ust. 1 pkt 6 i ust. 7a ustawy PIT (Dz.U. 2026 poz. 592 t.j. — ⚠️ P
 Podstawa: ustawa o rehabilitacji, art. 20a (t.j. Dz.U. 2026 poz. 884) — pies asystujący:
   → WARUNKI wstępu (ust. 4): uprząż na psie + certyfikat statusu psa asystującego + zaświadczenie
     o szczepieniach; kaganiec i smycz nie są wymagane (ust. 6)
-  → Niewidomy z orzeczeniem znacznym lub umiarkowanym 04-O + uprawniony do zasiłku
-    pielęgnacyjnego LUB renty socjalnej: prawo do dofinansowania psa przewodnika z PFRON
-  → Pies przewodnik = środek pomocniczy (dofinansowanie PFRON)
+  → Dofinansowanie z PFRON: ustawa nie uzależnia go od zasiłku pielęgnacyjnego ani renty socjalnej; powiat dofinansowuje
+    środki pomocnicze przyznawane na podstawie odrębnych przepisów (art. 35a ust. 1 pkt 7 lit. c), a Fundusz pokrywa koszt
+    wydania certyfikatu psa (art. 20b ust. 3) — warunki zakupu lub szkolenia psa sprawdź w aktualnym programie PFRON
   → Wstęp z psem przewodnikiem: do urzędów, sądów, sklepów, środków transportu publicznego
     (art. 20a ust. 1 i 2)
   → web_search: "pies przewodnik niewidomy uprawnienia wejście 2025 2026 ustawa"

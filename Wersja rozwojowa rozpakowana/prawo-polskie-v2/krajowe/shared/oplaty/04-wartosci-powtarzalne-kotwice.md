@@ -50,7 +50,8 @@ Polskim albo nic.
 
 ⚠️ **Art. 481 § 2 zdanie drugie:** gdy wierzytelność jest oprocentowana według
 stopy **wyższej**, wierzyciel może żądać odsetek za opóźnienie według tej wyższej
-stopy. Odsetki ustawowe za opóźnienie są **podłogą**, nie sufitem.
+stopy. Odsetki ustawowe za opóźnienie należą się, gdy stopa **nie była oznaczona**; umowa może
+oznaczyć stopę niższą albo wyższą (do maksimum z § 2¹).
 
 ⛔ **Art. 359 § 2² i art. 481 § 2²:** zastrzeżenie ponad maksimum nie jest
 nieważne — **należą się odsetki maksymalne**. ⛔ **§ 2³ obu artykułów:**
@@ -128,12 +129,15 @@ podatkowa „zatrzymuje się", a cywilna spada dalej.
 złożona **nie później niż w 6 miesięcy** od upływu terminu do jej złożenia **oraz**
 zapłata zaległości **w ciągu 7 dni** od złożenia korekty. ⛔ **Nie stosuje się**
 (§ 3) do korekty złożonej po doręczeniu zawiadomienia o zamiarze wszczęcia
-kontroli podatkowej, po doręczeniu upoważnienia do kontroli celno-skarbowej ani
+kontroli podatkowej (gdy zawiadomienia się nie stosuje — po zakończeniu kontroli),
+po doręczeniu upoważnienia do kontroli celno-skarbowej ani
 do korekty w wyniku czynności sprawdzających.
 
 **Podwyższona 150 %** — wyłącznie zaległości w **VAT i akcyzie**, przy zaniżeniu
-zobowiązania lub zawyżeniu nadpłaty/zwrotu ujawnionych w kontroli albo przy
-korekcie złożonej po zawiadomieniu o kontroli (art. 56b).
+zobowiązania lub zawyżeniu nadpłaty/zwrotu ujawnionych w kontroli lub postępowaniu
+podatkowym, przy korekcie złożonej po zawiadomieniu o kontroli podatkowej (bez zawiadomienia —
+po jej zakończeniu), po upoważnieniu do kontroli celno-skarbowej albo w wyniku czynności
+sprawdzających, a także przy ujawnionym niezłożeniu deklaracji i braku zapłaty (art. 56b).
 
 ### ⛔⛔ ZUS — ta sama stawka, ale JEDEN przepis wyłączony
 

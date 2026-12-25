@@ -247,8 +247,7 @@ orzeczenie przeciwne: II GSK 1952/22 — ustalono 2026-12-23)
   (tekst: trybun.org.pl), 2026-12-23; CBOSA niedostępna. TEZA: art. 10 ust. 5 pkt 1
   ustawy wprowadza WYJĄTEK od zasady ogólnej (art. 10 ust. 4) —
   zakaz udzielania pozwolenia na broń SZCZEGÓLNIE NIEBEZPIECZNĄ
-  (w tym samoczynną broń palną) w celach kolekcjonerskich. Z omówienia II OSK 21/18
-  (legeartis.org), nie wprost z 3223/14: prawo do broni jest prawem
+  (w tym samoczynną broń palną) w celach kolekcjonerskich. NSA w 3223/14 wprost: prawo do broni jest prawem
   REGLAMENTOWANYM, nie konstytucyjnym — brak podstaw do wykładni
   rozszerzającej.
 
@@ -660,8 +659,8 @@ oba wątki równolegle — wynik sprawy wykroczeniowej nie wyczerpuje ryzyka.
 □ Czy podstawa jest ZWIĄZANA („cofa"/„odmawia") czy UZNANIOWA („może") —
   determinuje kierunek zarzutów
 □ Czy w sprawie są ORZECZENIA lekarskie/psychologiczne — czy wykorzystano
-  30-dniowe odwołanie z art. 15h (jest OSTATECZNE — po nim tylko atak
-  procesowy na ocenę dowodu w postępowaniu administracyjnym)
+  30-dniowe odwołanie z art. 15h (orzeczenie odwoławcze jest OSTATECZNE i wiąże organ
+  Policji — nie podważysz go w sprawie o pozwolenie, NSA II OSK 497/20; wszystkie zarzuty zgłoś w odwołaniu)
 □ Czy toczy się równoległe postępowanie KARNE (art. 263 KK) lub WYKROCZENIOWE
   (art. 51) — → `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art263-bron-nielegalna.md`
 □ Czy zachowano terminy własne klienta: 24 h (utrata), 5 dni (rejestracja),

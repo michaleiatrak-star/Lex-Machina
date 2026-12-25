@@ -19,7 +19,7 @@ Podstawą jest ISAP. Brzmienie przepisu, Dz.U., status aktu, tekst jednolity, no
 - Regulamin urzędowania sądów powszechnych;
 - KPC/KPK/PPSA zależnie od sprawy;
 - ustawa o skardze na naruszenie prawa strony do rozpoznania sprawy bez nieuzasadnionej zwłoki;
-- przepisy o doręczeniach elektronicznych, portalu i biurowości — kontrola ISAP.
+- przepisy o doręczeniach elektronicznych, portalu i biurowości — kontrola ISAP. Uwaga: sądy, trybunały, komornicy i prokuratura stosują UDE dopiero od 1.10.2029 (art. 155 ust. 7 UDE); wcześniej pismo procesowe na adres do e-Doręczeń sądu tylko w sprawach i sądach wskazanych w rozporządzeniu Ministra Sprawiedliwości z art. 155 ust. 8 — sprawdź, czy je wydano; inaczej operator pocztowy, biuro podawcze albo Portal.
 
 ## Zakres spraw
 Sprawy sekretariatu, opóźnień, braków doręczeń, dostępu do akt, błędnych zarządzeń technicznych, portalu informacyjnego, losowania spraw, anonimizacji, wglądu w dokumenty, skarg administracyjnych do prezesa sądu, przewlekłości oraz organizacji wydziału.

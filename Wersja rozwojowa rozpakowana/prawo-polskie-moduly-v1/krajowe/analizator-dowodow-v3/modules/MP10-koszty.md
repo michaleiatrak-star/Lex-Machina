@@ -87,7 +87,8 @@ Opłata po ewentualnym rozszerzeniu roszczenia:
 ### Opłaty dodatkowe / czynności szczególne
 
 ```text
-Wniosek o zabezpieczenie: 100 zł (art. 68 pkt 1 KSCU); przed pismem
+Wniosek o zabezpieczenie: zgłoszony w pozwie — bez opłaty (art. 95 ust. 1
+  pkt 1 KSCU); poza tym 100 zł (art. 68 pkt 1 KSCU); przed pismem
   wszczynającym, roszczenie pieniężne — 1/4 opłaty od pozwu (art. 69 ust. 1)
 Apelacja: wg tabeli od pozwu, od WARTOŚCI PRZEDMIOTU ZASKARŻENIA
   (art. 18 ust. 2 KSCU) — nie od pierwotnego WPS
@@ -131,7 +132,10 @@ Stawka minimalna z rozporządzenia:
      obciąża zobowiązanego do alimentów — od wartości przedmiotu sprawy,
      par. 4 ust. 4), rozwód 720 zł,
      ojcostwo 480 zł (par. 4); prawo pracy — 360 zł za przywrócenie do pracy,
-     75 % stawki z par. 2 za wynagrodzenie (par. 9); sprawy karne — własne
+     75 % stawki z par. 2 za wynagrodzenie (par. 9); odszkodowanie za
+     niezgodne z prawem rozwiązanie umowy — jak za przywrócenie, 360 zł
+     (uchwała 7 sędziów SN I PZP 6/10, zasada prawna, do rozporządzenia
+     z 2002 r.); sprawy karne — własne
      kwoty z par. 11, do których par. 10 NIE ma zastosowania
   ⛔ par. 17 (tylko sprawy z par. 11-13: karne, wykroczeniowe, wykonawcze,
      nieletnich): rozprawa dłużej niż jeden dzień — +20 % za każdy następny dzień;
@@ -153,6 +157,9 @@ Wyjątki i modyfikacje — sprawdź KAŻDY:
     ⛔ to NIE jest art. 102 KSCU (zwolnienie od kosztów na wniosek)
   art. 103 KPC — koszty wywołane niesumiennym lub oczywiście niewłaściwym
     postępowaniem strony, niezależnie od wyniku
+  ⛔ art. 109 § 1 KPC — roszczenie o koszty WYGASA bez spisu kosztów albo
+    wniosku o koszty według norm przepisanych przed zamknięciem rozprawy;
+    z urzędu tylko dla strony bez adwokata, radcy lub rzecznika patentowego
   art. 520 KPC — postępowanie nieprocesowe: każdy uczestnik ponosi koszty
     związane ze swoim udziałem
 Czy zachodzi podstawa z art. 100/101/102/103 KPC: tak / nie / do zbadania
@@ -271,7 +278,9 @@ Koszty sądowe w sprawie karnej (art. 616 KPK):
   — wnioski wykonawcze: odroczenie 80 zł, przerwa 60 zł, warunkowe
     przedterminowe zwolnienie 45 zł, zatarcie skazania 45 zł, wznowienie
     150 zł (art. 15 ust. 1)
-  — opłata kancelaryjna: 6 zł za stronę (art. 19 ust. 1 tej ustawy)
+  — opłata kancelaryjna: 6 zł za stronę dokumentu wydanego z akt
+    na wniosek (art. 19 ust. 1 tej ustawy);
+    zwykła kopia z akt sprawy karnej: 1 zł za stronę (Dz.U. 2015 poz. 1566 par. 2)
     ⛔ w sprawach CYWILNYCH jest inaczej: 20 zł za 10 stron (art. 77 ust. 1 KSCU)
   — oskarżyciel prywatny albo posiłkowy, który stał się wyłącznym oskarżycielem:
     60-240 zł przy uniewinnieniu; każdy oskarżyciel posiłkowy lub prywatny:
@@ -320,6 +329,10 @@ Wpis od skargi kasacyjnej do NSA i skargi o wznowienie: połowa wpisu od skargi
   albo sprzeciwu, nie mniej niż 100 zł (par. 3 tego rozporządzenia)
 Prawo pomocy w PPSA (odpowiednik zwolnienia): art. 243-262 PPSA — ⛔ INNY
   reżim niż art. 100-103 KSCU, nie mieszać
+  ⛔ bez wniosku zwolniony jest z mocy ustawy skarżący w sprawach: pomocy
+    społecznej, bezrobotnych, chorób zawodowych i świadczeń leczniczych,
+    stosunków pracy i służbowych, ubezpieczeń społecznych, obrony Ojczyzny,
+    ochrony cudzoziemców, dodatków mieszkaniowych (art. 239 § 1 pkt 1 PPSA)
 Wynagrodzenie pełnomocnika w I instancji (par. 14 ust. 1 pkt 1 rozporządzeń
   o taksach): należność pieniężna — stawka z par. 2; inna sprawa — 480 zł
 ```

@@ -169,7 +169,8 @@ Najczęstsze pozycje przy pismach prostych: wniosek o **zatarcie skazania 45 zł
 (art. 15 ust. 1 pkt 8), o **odroczenie wykonania kary 80 zł** (pkt 1), o **przerwę
 w karze 60 zł** (pkt 2), o **warunkowe przedterminowe zwolnienie 45 zł** (pkt 3),
 o **wznowienie postępowania 150 zł** (pkt 10), opłata **kancelaryjna 6 zł za
-stronę** (art. 19 ust. 1).
+stronę** dokumentu wydanego z akt na wniosek (art. 19 ust. 1); zwykła kopia z akt sprawy karnej — **1 zł za
+stronę** (Dz.U. 2015 poz. 1566 § 2).
 
 ⛔ **Oskarżenie prywatne: zryczałtowana równowartość wydatków wynosi 1000 zł**
 od 1.07.2025 (rozp. MS z 10.06.2025, `Dz.U. 2025 poz. 770` § 1, wydane na
@@ -191,6 +192,10 @@ rolnictwo — 200 zł; ewidencja ludności, stan cywilny, obywatelstwo, kombatan
 100 zł; własność przemysłowa — 1000 zł. Koncesje i zezwolenia 500–10 000 zł
 (ust. 2); tryby nadzwyczajne i sprawy niewymienione — 200 zł (ust. 5 i 6).
 Skarga kasacyjna — połowa wpisu, nie mniej niż 100 zł (§ 3).
+⛔ Bez wpisu i innych kosztów sądowych, z mocy ustawy: skarżący w sprawach pomocy
+społecznej, bezrobotnych, chorób zawodowych i świadczeń leczniczych, stosunków
+pracy i służbowych, ubezpieczeń społecznych, obrony Ojczyzny, ochrony
+cudzoziemców, dodatków mieszkaniowych (art. 239 § 1 pkt 1 PPSA).
 
 ---
 

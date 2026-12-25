@@ -84,7 +84,7 @@ Rozdział z jednym krótkim akapitem nie wymaga tezy.
 | Tryb | Podstawowe przepisy do sprawdzenia |
 |---|---|
 | KPC — pismo procesowe | art. 126–130 k.p.c.; przy pozwie także art. 187 k.p.c. |
-| KPC — apelacja | art. 367–369, 371 i 373 k.p.c. (art. 370 i 372 uchylone); wymogi pisma: art. 368 k.p.c. |
+| KPC — apelacja | art. 367–369, 371 i 373 k.p.c. (art. 370 i 372 uchylone); wymogi pisma: art. 368 k.p.c.; portal informacyjny (apelacja, zażalenie, wniosek o uzasadnienie i inne z katalogu): adwokat lub radca może przez niego wnosić (art. 14 ust. 2 ustawy Dz.U. 2025 poz. 1172), a od 1.03.2027 musi (art. 125¹ § 2 k.p.c.); pismo spoza katalogu wniesione portalem jest bezskuteczne (art. 125³ § 2 k.p.c.) |
 | KPC — zażalenie | przepisy o zażaleniu właściwe dla danego rodzaju postanowienia; sprawdź aktualny model zażaleniowy |
 | KPC — sprzeciw / zarzuty | właściwy przepis dla nakazu zapłaty i trybu, w którym został wydany |
 | KPK — pisma | art. 119–120 k.p.k. oraz przepisy szczególne dla środka zaskarżenia / zawiadomienia |

@@ -384,6 +384,8 @@ Sankcje dla pracodawcy:
     o powierzeniu pracy cudzoziemcowi bez dokumentu pobytowego, a podmiot powierzający jest niewypłacalny, egzekucja przeciw niemu
     jest bezskuteczna lub przemawia za tym szczególnie ważny interes cudzoziemca; zwalnia należyta staranność z art. 6 ust. 2
     (art. 7 ustawy z 2012 r.)
+  → Wykonawca, którego podwykonawca powierzył pracę, odpowiada BEZ przesłanki wiedzy: gdy podwykonawca jest niewypłacalny,
+    egzekucja jest bezskuteczna lub przemawia za tym szczególnie ważny interes cudzoziemca; zwalnia należyta staranność (art. 6)
 
 Reguła: "Nielegalna praca" cudzoziemca ≠ "nielegalne zatrudnienie" z BAS-002
   (to drugie: art. 2 pkt 14 ustawy o rynku pracy i służbach zatrudnienia — brak pisemnego potwierdzenia umowy lub zgłoszenia do ZUS).

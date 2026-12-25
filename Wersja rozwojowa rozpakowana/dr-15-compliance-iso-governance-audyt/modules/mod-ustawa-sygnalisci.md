@@ -486,7 +486,7 @@ Weryfikuj: web_search "ustawa sygnaliści odpowiedzialność karna art. Dz.U. 20
 | Zgłoszenie poza katalogiem | Brak ochrony ustawowej, chyba że procedura wewnętrzna obejmuje też regulacje wewnętrzne lub standardy etyczne (art. 3 ust. 2 — bez rozdz. 4 i 5) | Weryfikacja katalogu przed zgłoszeniem |
 | Ujawnienie tożsamości przez organ | Możliwe przy postępowaniu karnym | Poinformować sygnalistę o ryzykach |
 | RODO — dane w rejestrze zgłoszeń | Naruszenie przy nieprawidłowej retencji | Polityka retencji + DPIA |
-| Zarzut nadużycia (SLAPP) | Pracodawca pozywa sygnalistę | Art. 16 ust. 1–2 ustawy (brak odpowiedzialności, wniosek o umorzenie postępowania); dyrektywa anty-SLAPP UE 2024/1069 |
+| Zarzut nadużycia (SLAPP) | Pracodawca pozywa sygnalistę | Art. 16 ust. 1–2 ustawy (brak odpowiedzialności, wniosek o umorzenie postępowania); ustawa anty-SLAPP Dz.U. 2026 poz. 830 (sprawy wszczęte od 8.07.2026): kaucja od powoda na wniosek (art. 3), odrzucenie pozwu (art. 9), grzywna (art. 13), pełne koszty (art. 14) — dr-02 `mod-ustawa-anty-SLAPP-debata-publiczna`; dyrektywa UE 2024/1069 |
 
 ## 13. Strategia działania
 

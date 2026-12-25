@@ -65,7 +65,7 @@ Wariant uproszczony: przewinienie mniejszej wagi -> kara upomnienia przez przeł
 B. Obowiązki ppoż. właściciela obiektu:
 kontrola/czynność kontrolno-rozpoznawcza PSP -> protokół (zastrzeżenia przed podpisaniem, art. 23 ust. 14 ustawy o PSP) -> decyzja komendanta powiatowego (miejskiego) PSP (art. 26; wstrzymanie robót i zakaz eksploatacji są natychmiast wykonalne — ust. 2) -> odwołanie do komendanta wojewódzkiego PSP (art. 27, tryb KPA) -> WSA/NSA — UWAGA: art. 7b ustawy o ochronie przeciwpożarowej wyłącza KPA tylko dla dopuszczeń wyrobów (art. 7) i opinii o pojazdach (art. 7a), nie dla nakazów wobec obiektu.
 
-C. Świadczenia/wypadek strażaka ratownika OSP:
+C. Świadczenia/wypadek strażaka OSP (art. 13 ustawy o OSP — każdy strażak OSP, nie tylko ratownik; także wypadek w drodze do siedziby OSP w celu udziału w działaniu lub akcji ratowniczej, ust. 2; tylko rekompensata z art. 14 — strażak ratownik OSP):
 zdarzenie -> zgłoszenie -> sprawdzenie ewidencji zdarzenia w Systemie Wspomagania Decyzji PSP (warunek z art. 13 ust. 1 i art. 14 ust. 1 ustawy o OSP) -> właściwy organ: jednorazowe odszkodowanie, odszkodowanie za mienie i rekompensata — komendant wojewódzki PSP (art. 13 ust. 4 i 6, art. 14 ust. 3); renta — tryb ustawy z 30.10.2002 o zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach (art. 13 ust. 5) -> odwołanie w trybie właściwym dla świadczenia
 
 D. Spory wewnątrz OSP (stowarzyszenie):

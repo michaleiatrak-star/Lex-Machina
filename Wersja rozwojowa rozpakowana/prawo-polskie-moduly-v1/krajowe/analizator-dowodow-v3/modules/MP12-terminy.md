@@ -151,7 +151,7 @@ Apelacja od wyroku:
   art. 445 KPK — 14 dni od doręczenia wyroku z uzasadnieniem
 
 Wniosek o uzasadnienie wyroku:
-  art. 422 KPK — 7 dni od ogłoszenia wyroku
+  art. 422 KPK — 7 dni od ogłoszenia wyroku; oskarżony pozbawiony wolności, bez obrońcy, niedoprowadzony mimo wniosku — od doręczenia wyroku (§ 2a)
   [ALERT: warunek do apelacji]
 
 Zażalenie:

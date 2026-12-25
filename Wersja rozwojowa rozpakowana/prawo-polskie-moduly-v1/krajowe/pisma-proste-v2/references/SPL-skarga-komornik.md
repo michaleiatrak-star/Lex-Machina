@@ -138,6 +138,12 @@ Załączniki:
   sędziemu lub referendarzowi nadzorującemu licytację, aż do zamknięcia przetargu (art. 986 KPC);
   skargę na udzielenie przybicia ruchomości zgłasza się do protokołu licytacji (art. 870 §1 KPC).
   Pismo złożone później w terminie tygodniowym jej nie zastąpi.
+- **Licytacja elektroniczna — skarga w 3 dni, nie ustna:** nieruchomość sprzedaje się elektronicznie, chyba że
+  wierzyciel zażąda licytacji publicznej (art. 952 § 2 KPC; egzekucje wszczęte wcześniej — art. 2 ustawy Dz.U. 2025
+  poz. 1518). Skarga na odmowę dopuszczenia do przetargu — 3 dni od odmowy, na przebieg przetargu — 3 dni od jego
+  zakończenia; licytant i osoba niedopuszczona składają ją wyłącznie przez system teleinformatyczny (art. 986⁸ KPC).
+  Ruchomości: tak samo (art. 879⁷ § 2 KPC), a wierzyciel lub dłużnik na udzielenie przybicia — 3 dni od
+  obwieszczenia o przybiciu (§ 3).
 - Odrzucenie skargi przez sąd (spóźniona / nieopłacona / niedopuszczalna)
   podlega **zażaleniu** (art. 767³ §1 KPC) — rozpoznaje je
   sąd, który wydał postanowienie, w składzie trzech sędziów (art. 767⁴ §1¹ KPC), a nie sąd wyższej

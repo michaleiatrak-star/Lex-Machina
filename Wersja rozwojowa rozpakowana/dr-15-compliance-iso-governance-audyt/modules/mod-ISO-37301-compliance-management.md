@@ -52,7 +52,8 @@ akredytowane przy PCA (Polskie Centrum Akredytacji).
 6. Czy doszło do naruszenia compliance (incydent) — jaki charakter, kiedy wykryty?
 7. Czy na 1 stycznia lub 1 lipca pracę zarobkową na rzecz organizacji wykonuje ≥ 50 osób, wliczając zleceniobiorców i inne osoby
    poza stosunkiem pracy (art. 23 ust. 1-2 ustawy o sygnalistach)? W usługach finansowych, AML, bezpieczeństwie transportu
-   i ochronie środowiska próg NIE obowiązuje (ust. 3)
+   i ochronie środowiska próg NIE obowiązuje, o ile działalność objęta jest aktami UE z części I.B i II załącznika do dyrektywy 2019/1937
+   (ust. 3); jednostek organizacyjnych gminy lub powiatu liczących mniej niż 10 000 mieszkańców rozdział nie obejmuje (ust. 5)
 8. Jaki jest cel zaangażowania: certyfikacja, doradztwo, obrona w postępowaniu, audyt?
 
 ## 3. Struktura ISO 37301 — elementy obowiązkowe (klauzule normy)

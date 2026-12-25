@@ -11,7 +11,7 @@
 □ DANE OSOBOWE: art. 5–6 RODO; dane pracownika art. 22¹ KP
 
 □ TAJEMNICE ZAWODOWE:
-  adwokacka (art. 6 PrAdw) · lekarska (art. 40 UZL) · obrończa (art. 178 pkt 1 KPK) i spowiedzi (art. 178 pkt 2 KPK) — zakaz bezwzględny; pozostałe zawodowe: przesłuchanie tylko za zgodą sądu, art. 180 §2 KPK
+  adwokacka (art. 6 PrAdw) · lekarska (art. 40 UZL) · obrończa (art. 178 pkt 1 KPK) i spowiedzi (art. 178 pkt 2 KPK) — zakaz bezwzględny; notarialna, adwokacka, radcowska, doradcy podatkowego, lekarska, dziennikarska, statystyczna i Prokuratorii Generalnej: przesłuchanie tylko za zgodą sądu, art. 180 §2 KPK; pozostałe zawodowe i funkcyjne: prawo odmowy zeznań, chyba że sąd lub prokurator zwolni z tajemnicy, art. 180 §1 KPK
 
 □ PREKLUZJA: ⛔ **art. 207 §6 KPC UCHYLONY 7.11.2019** — aktualna podstawa ogólna: **art. 205¹² KPC** (§1 gdy wyznaczono posiedzenie przygotowawcze — do zatwierdzenia planu rozprawy; §2 gdy nie wyznaczono — do zamknięcia rozprawy); sprawy z udziałem konsumentów: przedsiębiorca — wszystko w pozwie albo odpowiedzi na pozew (**art. 458¹⁵ KPC**); postęp. gosp.: **art. 458⁵ KPC** (NIE 458¹ — 458¹ definiuje sprawę gospodarczą, 458¹¹ dotyczy wykazywania czynności dokumentem). ✅ VER 2026-08-22
 
