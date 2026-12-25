@@ -50,5 +50,14 @@ udostępnionego na podstawie przepisów o CEIDG. Przesłanki łącznie:
 
 § 1¹: gdy z treści umowy nie wynika, czy ma ona charakter zawodowy, osoba ta najpóźniej w chwili zawarcia może złożyć
 **oświadczenie**, że umowa ma albo nie ma dla niej charakteru zawodowego; druga strona nie może uzależnić zawarcia umowy od
-złożenia oświadczenia. W audycie sprawdź, czy takie oświadczenie jest w umowie lub załączniku i czy nie zostało wymuszone
-(warunek zawarcia = flaga). Zakres art. 385⁵: tylko art. 385¹–385³ KC. Równolegle takiej osobie służą: przepisy konsumenckie o rękojmi bez art. 558 § 1 zd. 2 (art. 556⁴ KC), wyłączenie art. 563 i 567 § 2 (art. 556⁵ KC) oraz rozdz. 4, 5a i 5b u.p.k., w tym prawo odstąpienia (art. 7aa u.p.k.).
+złożenia oświadczenia. **Od kiedy:** umowy zawarte od 27.11.2025; do wcześniejszych stosuje się przepisy dotychczasowe (art. 13 ustawy
+Dz.U. 2025 poz. 1172 [VER: ELI, odczyt 2026-12-25]). W audycie po kolei:
+- czy charakter umowy wynika z jej treści (przedmiot umowy wobec przedmiotu działalności w CEIDG) — jeśli tak, oświadczenie
+  nie jest potrzebne;
+- jeśli nie wynika: szukaj oświadczenia w umowie, załączniku, formularzu i korespondencji sprzed zawarcia; oświadczenie złożone
+  po zawarciu umowy nie spełnia § 1¹. **Brak oświadczenia nie jest wadą umowy** — przepis daje uprawnienie, nie obowiązek;
+  gdy charakteru nie da się ustalić, napisz to i podaj, czego brakuje (wpis CEIDG, cel zakupu, korespondencja);
+- oświadczenie sprzeczne z treścią umowy → uwaga: § 1¹ dotyczy umów, z których treści charakter nie wynika;
+- oświadczenie jako warunek zawarcia umowy → flaga; § 1¹ nie określa sankcji, skutek oceniaj według przepisów ogólnych (art. 58 KC).
+
+Zakres art. 385⁵: tylko art. 385¹–385³ KC. Równolegle takiej osobie służą: przepisy konsumenckie o rękojmi bez art. 558 § 1 zd. 2 (art. 556⁴ KC), wyłączenie art. 563 i 567 § 2 (art. 556⁵ KC) oraz rozdz. 4, 5a i 5b u.p.k., w tym prawo odstąpienia (art. 7aa u.p.k.).

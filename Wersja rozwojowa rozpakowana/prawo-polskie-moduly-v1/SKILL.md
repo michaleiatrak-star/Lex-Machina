@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-moduly-v1
-version: "1.13"
+version: "1.14"
 type: library
 entrypoint: SKILL.md
 compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"
@@ -9,7 +9,8 @@ dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.13 (2026-12-25): MOD-OPLATY wczytywany przy pozwie i środkach zaskarżenia; zasada doliczania do WPS odsetek od innej kwoty niż dochodzona (art. 19-21 KPC, SN II CZ 13/10)
+  Wersja bieżąca: 1.14 (2026-12-25): Łącznik ISAP: indeks górny z druku PDF i uchylenie całego działu noweli (art. 576¹ k.c.); art. 385⁵ § 1¹ k.c. w audycie umów
+  1.13 (2026-12-25): MOD-OPLATY wczytywany przy pozwie i środkach zaskarżenia; zasada doliczania do WPS odsetek od innej kwoty niż dochodzona (art. 19-21 KPC, SN II CZ 13/10)
   1.12 (2026-12-25): Nowe moduly: badania kliniczne (Dz.U. 2026 poz. 2) oraz egzamin osmoklasisty, matura i egzamin zawodowy; odsetki a wartosc przedmiotu sporu (art. 20 KPC); reforma farmaceutyczna UE 2026/2648 i 2026/2649; lacznik EUR-Lex: akt swiezo ogloszony nie jest uchylony, odczyt ze wszystkich kopii Cellar
   1.11 (2026-12-24): Pełny przegląd przepisów z ELI (moduły, mapy, routing, dobór prawa)
   1.10 (2026-12-23): Inspekcja całości prawa polskiego (umowy, pisma, terminy, opłaty, definicje, przewodniki): przepisy, terminy, kwoty i wzory sprawdzone w ELI i orzeczeniach
@@ -22,7 +23,6 @@ changelog: |
   1.2 (2026-12-19): mod-J22-kc-umowy-nazwane (checklista redakcji umów nazwanych KC, t.j. 2026/795); wzory-urzedowe: WZORY-URZEDOWE.md i rejestr DU.json (796 wzorów z rozporządzeń, proweniencja PDF/ELI, odcisk zmian)
   1.1 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 — znaczniki [OD] zamienione w PRAWO-PL-WALIDACJA, przesłuchanie świadków, SZABLONY-PODSTAWY (zmienione artykuły poza zakresem tych plików)
   1.0 (2026-12-16): pakiet utworzony — druga część warstwy prawa polskiego (limit 200 plików na skill w prawo-polskie-v2); moduły wydzielane z narzędzi wykonawczych (migracja jurysdykcji E4).
-  Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`.
