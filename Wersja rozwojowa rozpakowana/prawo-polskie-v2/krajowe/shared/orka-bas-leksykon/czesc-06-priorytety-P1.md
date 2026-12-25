@@ -143,7 +143,7 @@ STATUS: BRAK DEFINICJI LEGALNEJ — pojęcie ocenne, rozbieżne orzecznictwo
 KONTEKST: Art. 1a ust. 1 pkt 3 upol (brzmienie do 31.12.2015; „względy techniczne” usunęła ustawa z 25.06.2015,
   Dz.U. 2015 poz. 1045, nie reforma 2025):
   Grunty, budynki i budowle związane z prowadzeniem działalności gospodarczej (w posiadaniu przedsiębiorcy)
-  podlegają wyższej stawce podatku.
+  podlegają wyższej stawce podatku; samo posiadanie przez przedsiębiorcę nie wystarcza (wyrok TK z 24.02.2021, SK 39/19).
   WYJĄTEK: obiekty, które ze "względów technicznych" nie mogą być zajęte na DG.
 
 "WZGLĘDY TECHNICZNE" — rozbieżne stanowiska:

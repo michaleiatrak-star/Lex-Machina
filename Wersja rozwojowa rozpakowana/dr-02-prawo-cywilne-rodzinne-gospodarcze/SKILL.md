@@ -625,7 +625,7 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
   [✓] NOWY  mod-ustawa-renta-UFG-wyczerpanie-sumy-gwarancyjnej
               (renta z art. 444 § 2 KC od UFG po wyczerpaniu sumy gwarancyjnej z umów sprzed 1.01.2006 r., Dz.U. 2019 poz. 1631)
   [✓] NOWY  mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990
-              (zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa, Dz.U. 1990 poz. 255; roczny termin na powództwo upłynął — znaczenie historyczne)
+              (zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa, Dz.U. 1990 poz. 255; termin na powództwo skreślony od 1.01.1994, Dz.U. 1993 poz. 647)
   [✓] NOWY  mod-ustawa-podmioty-obslugujace-kredyty-nabywcy
               (obsługa nieobsługiwanych kredytów (dyrektywa 2021/2167) Dz.U. 2025 poz. 146: zezwolenie KNF, obowiązki wobec kredytobiorcy, sankcje)
   [✓] NOWY  mod-ustawa-OIPE-PEPP

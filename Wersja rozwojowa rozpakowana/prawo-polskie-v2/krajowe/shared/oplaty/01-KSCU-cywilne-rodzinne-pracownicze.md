@@ -148,7 +148,7 @@ jest źródło pomyłki.
 | usunięcie niezgodności treści KW; pozbawienie tytułu wykonalności; zwolnienie zajętego przedmiotu od egzekucji — WPS ponad **40 000 zł** | stała **2000 zł** | art. 13c |
 | prawa majątkowe w **postępowaniu grupowym** | **połowa** opłaty z art. 13/13a/13b, nie mniej niż 100 zł i nie więcej niż 200 000 zł | art. 13d |
 | powód **przed** wytoczeniem powództwa wziął udział w **mediacji** z umowy o mediację albo złożył wniosek do sądu polubownego konsumenckiego / o pozasądowe rozwiązanie sporu | opłata od pozwu **obniżona o 2/3, nie więcej niż o 400 zł** | art. 13e |
-| skarga pauliańska przy roszczeniu stwierdzonym tytułem, WPS ponad 20 000 zł | stała **1000 zł** | art. 13f |
+| skarga pauliańska, WPS ponad 20 000 zł, gdy roszczenie stwierdzono prawomocnym orzeczeniem sądu, orzeczeniem sądu polubownego ze stwierdzoną wykonalnością albo ugodą sądową, przed sądem polubownym lub mediacyjną zatwierdzoną przez sąd (akt notarialny z art. 777 KPC nie wystarcza — wtedy opłata z art. 13) | stała **1000 zł** | art. 13f |
 
 ⚠️ **Art. 13e to premia za mediację PRZED pozwem i jest systematycznie
 pomijana** (odrębnie: zwrot opłaty przy ugodzie w toku sprawy, art. 79 ust. 1

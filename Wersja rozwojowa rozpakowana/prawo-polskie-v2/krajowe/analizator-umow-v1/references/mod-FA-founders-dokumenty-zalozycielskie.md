@@ -395,7 +395,10 @@ sprawdź DODATKOWO:
   korporacyjnym, ale founders' agreement > umowa/statut w zakresie
   zobowiązań WYŁĄCZNIE między stronami, nieujawnianych w KRS)?
 □ REJESTRACJA: czy dokument wymaga wpisu do KRS (umowa/statut — TAK; każda
-  zmiana umowy/statutu spółki kapitałowej wymaga wpisu — art. 255 §1, art. 430 §1 KSH)? Founders' agreement i
+  zmiana umowy/statutu spółki kapitałowej wymaga wpisu — art. 255 §1, art. 430 §1 KSH)? TERMINY zgłoszenia:
+  nowa sp. z o.o. — 6 miesięcy od zawarcia umowy, z wzorca S24 — 7 dni, potem umowa ulega rozwiązaniu (art. 169 KSH);
+  zmiana umowy sp. z o.o. i PSA — 6 miesięcy od uchwały (art. 256 §3 w zw. z art. 169, art. 300¹⁰² §2 KSH); zmiana
+  statutu S.A. — 3 miesiące, przy podwyższeniu kapitału co do zasady 6 (art. 430 §2, art. 431 §4 KSH). Founders' agreement i
   regulaminy — NIE wpisuje się do KRS (dokumenty wewnętrzne)
 □ PODATKI PRZY ZAŁOŻENIU: PCC od umowy spółki (stawka i podstawa — weryfikuj
   aktualne przepisy o PCC w DR-06), opłaty notarialne i sądowe (KRS)

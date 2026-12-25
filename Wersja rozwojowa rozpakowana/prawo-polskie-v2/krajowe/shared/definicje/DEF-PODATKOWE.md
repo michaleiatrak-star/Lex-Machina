@@ -52,6 +52,9 @@ DZIAŁALNOŚĆ GOSPODARCZA (podatki — art. 5a pkt 6 PIT — weryfikuj):
   rzeczy i wartości niematerialnych, prowadzona we własnym imieniu,
   bez względu na rezultat, w sposób ZORGANIZOWANY I CIĄGŁY, z której przychody NIE są zaliczane
   do innych źródeł z art. 10 ust. 1 pkt 1, 2 i 4–9 PIT (np. praca, działalność wykonywana osobiście, najem prywatny)
+  WYŁĄCZENIE (art. 5b ust. 1 PIT): NIE jest nią czynność, gdy ŁĄCZNIE: 1) odpowiedzialność wobec osób trzecich
+  za rezultat i wykonanie (poza czynami niedozwolonymi) ponosi zlecający, 2) wykonuje się ją pod jego kierownictwem
+  oraz w miejscu i czasie przez niego wyznaczonych, 3) wykonujący nie ponosi ryzyka gospodarczego
 ```
 
 ---

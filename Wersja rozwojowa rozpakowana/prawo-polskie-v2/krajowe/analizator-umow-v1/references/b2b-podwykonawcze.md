@@ -777,8 +777,8 @@ DODATKOWE DLA IT:
 □ SLA / uptime → J6.3
 
 SCORING:
-□ Balans B2B — tabela D.1 (sekcja "MODUŁ D — BALANS DOKUMENTU" w SKILL.md)
-□ Raport końcowy — sekcja F.1 (sekcja "MODUŁ F — RAPORT KOŃCOWY" w SKILL.md)
+□ Balans B2B — D.1 (sekcja "MODUŁ D — OCENA BALANSU DOKUMENTU" w analizator-umow-v1/references/mod-core-checklist.md)
+□ Raport końcowy — F.1 (sekcja "MODUŁ F — RAPORT KOŃCOWY ANALIZY" w analizator-umow-v1/references/mod-core-checklist.md)
 ```
 
 ---

@@ -162,7 +162,8 @@ WERYFIKUJ: ELI (RZĄD 1) → KP art. 101² §2 i §3
 
 BEZWZGLĘDNE WYMOGI ART. 101² KP:
 □ Forma pisemna pod rygorem nieważności
-□ Odszkodowanie min. 25% wynagrodzenia za każdy miesiąc zakazu
+□ Odszkodowanie min. 25% wynagrodzenia otrzymanego przed ustaniem stosunku pracy przez okres odpowiadający
+  okresowi zakazu (§ 3)
 □ Pracownik ma dostęp do szczególnie ważnych informacji, których ujawnienie mogłoby narazić
   pracodawcę na szkodę (§ 1) — bez tego nie ma podstawy do zakazu po ustaniu zatrudnienia
 □ Okres obowiązywania zakazu i wysokość odszkodowania (§ 1); zakres przedmiotowy, terytorialny — zalecany
@@ -345,7 +346,8 @@ WYMOGI LEGALNE MONITORINGU:
 □ Cel monitoringu określony i uzasadniony
 □ Pracownicy poinformowani najpóźniej 2 tygodnie przed uruchomieniem (art. 22² § 7 KP)
 □ Oznaczenie monitorowanych obszarów
-□ Max 3 miesiące przechowywania nagrań (art. 22² §3 KP)
+□ Max 3 miesiące przechowywania nagrań (art. 22² §3 KP); nagranie będące lub mogące być dowodem w postępowaniu —
+  do jego prawomocnego zakończenia (§ 4)
 □ Poczta prywatna NIGDY nie może być monitorowana
 □ Monitoring GPS — tylko pojazd służbowy, nie prywatny
 
@@ -403,7 +405,8 @@ z art. 177 za zgodą organizacji związkowej; upadłość lub likwidacja — art
 □ Nieobecność usprawiedliwiona (choroba do określonego limitu) — art. 41 KP
 
 OCHRONA Z WYJĄTKAMI LUB ZA ZGODĄ (sprawdź przepis przy każdej grupie):
-□ 4 lata przed emeryturą — zakaz wypowiedzenia, art. 39 KP (wyjątek: art. 40 KP)
+□ 4 lata przed emeryturą — zakaz wypowiedzenia, jeżeli okres zatrudnienia umożliwia uzyskanie prawa do emerytury
+  z osiągnięciem wieku emerytalnego, art. 39 KP (wyjątek: art. 40 KP)
 □ Działacze związkowi wskazani uchwałą zarządu — wymagana zgoda zarządu organizacji; brak odpowiedzi
   w 14 dni roboczych (wypowiedzenie) lub 7 dni roboczych (rozwiązanie) = zgoda, art. 32 ustawy o ZZ
 □ Społeczny inspektor pracy — w czasie mandatu i rok po nim; wyjątek: przyczyny rozwiązania bez
@@ -413,7 +416,8 @@ OCHRONA Z WYJĄTKAMI LUB ZA ZGODĄ (sprawdź przepis przy każdej grupie):
 
 PUŁAPKA PRACODAWCY: Wypowiedzenie pracownicy w ciąży = wadliwe, ale skuteczne, dopóki sąd nie
   orzeknie inaczej → odwołanie w 21 dni (art. 264 KP); sąd orzeka o bezskuteczności, przywróceniu
-  do pracy ALBO odszkodowaniu (art. 45 KP); po przywróceniu i podjęciu pracy wynagrodzenie za cały
+  do pracy ALBO odszkodowaniu, stosownie do żądania pracownicy — nie może zamiast przywrócenia zasądzić odszkodowania
+  z powodu niecelowości, chyba że upadłość lub likwidacja (art. 45 § 1 i 3 KP); po przywróceniu i podjęciu pracy wynagrodzenie za cały
   czas pozostawania bez pracy (art. 47 KP)
 ```
 
@@ -448,7 +452,7 @@ WERYFIKUJ: ELI (RZĄD 1) → KP art. 171 (ekwiwalent za urlop)
 ### H.4.2 Świadectwo pracy — co sprawdzić
 
 ```
-Termin wystawienia: w dniu ustania stosunku pracy; 7 dni na przesłanie, gdy wydanie w tym dniu jest obiektywnie niemożliwe (art. 97 § 1 KP)
+Termin wystawienia: w dniu ustania stosunku pracy; 7 dni na przesłanie, gdy wydanie w tym dniu jest obiektywnie niemożliwe (art. 97 § 1 KP); przy kolejnym stosunku pracy z tym samym pracodawcą nawiązanym w ciągu 7 dni — tylko na wniosek, w 7 dni od jego złożenia (§ 1¹–1²)
 Obowiązkowe elementy (weryfikuj rozporządzenie w sprawie świadectwa pracy):
 □ Okres zatrudnienia i wymiar etatu
 □ Rodzaj pracy (stanowisko)
@@ -557,7 +561,7 @@ MONITORING I DANE:
 □ Monitoring zgodny z KP art. 22² i RODO (Pułapka P-11)
 
 SCORING → Balans H/UoP:
-□ Tabela D.1 z SKILL.md — zmierz balans pracodawca vs pracownik
+□ Tabela D.1 (analizator-umow-v1/references/mod-core-checklist.md) — zmierz balans pracodawca vs pracownik
 □ Raport końcowy — sekcja F z SKILL.md
 ```
 

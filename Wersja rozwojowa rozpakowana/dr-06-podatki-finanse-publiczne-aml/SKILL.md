@@ -177,9 +177,9 @@ uzupełniania VAT):** w rdzeniu dodano Sekcję 7, domykającą CESOP
 (art. 110a-110e — próg 25 płatności transgranicznych/kwartał wobec
 tego samego odbiorcy, obowiązki dostawców usług płatniczych,
 powiązanie z wykrywalnością nieprawidłowości w e-commerce), wyroby
-medyczne (art. 145c-145d — WAŻNE ODKRYCIE: przepis przejściowy
-wygasł 27.05.2025 r., dziś ma charakter w większości historyczny —
-relewantny wyłącznie dla okresów rozliczeniowych sprzed tej daty),
+medyczne (art. 145c-145d — obowiązują bez daty końcowej w brzmieniu
+Dz.U. 2025 poz. 222: stawka obniżona dla wyrobów dawnego typu
+udostępnianych wg art. 120 ust. 4 MDR / art. 110 ust. 4 IVDR),
 centralizację VAT jednostek samorządu terytorialnego (WAŻNE ODKRYCIE
 STRUKTURALNE: to nie luka w samej ustawie o VAT, lecz odrębna ustawa
 z 2016 r. — geneza z wyroku TSUE C-276/14 Gmina Wrocław i uchwały NSA

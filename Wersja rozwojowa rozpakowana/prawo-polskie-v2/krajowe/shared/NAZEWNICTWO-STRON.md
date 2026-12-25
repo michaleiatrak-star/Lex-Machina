@@ -120,7 +120,8 @@
 
 | Sprawa | Strona czynna | Strona bierna / uczestnicy |
 |---|---|---|
-| Rozwód / separacja | **Powód** | **Pozwany/Pozwana** (tryb procesowy) |
+| Rozwód / separacja na żądanie jednego małżonka | **Powód** | **Pozwany/Pozwana** (tryb procesowy) |
+| Separacja na zgodny wniosek małżonków, zniesienie separacji (sąd okręgowy, art. 567¹ KPC) | **Wnioskodawca** / **Wnioskodawcy** | **Uczestnik** (tryb nieprocesowy) |
 | Podział majątku | **Wnioskodawca** | **Uczestnik** (tryb nieprocesowy) |
 | Alimenty | **Powód/Powódka** | **Pozwany/Pozwana** |
 | Ograniczenie władzy rodzicielskiej | **Wnioskodawca** | **Uczestnik** |

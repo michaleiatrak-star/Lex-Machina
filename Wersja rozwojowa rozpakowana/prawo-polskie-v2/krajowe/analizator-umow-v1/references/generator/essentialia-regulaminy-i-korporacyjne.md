@@ -145,7 +145,9 @@ nieskuteczne dla tej czynności, niezależnie od intencji stron. Ustal w wywiadz
 
 **Prokura (art. 109¹ i n. KC)** — odrębna instytucja, nie „zwykłe” pełnomocnictwo:
 udzielana przez przedsiębiorcę podlegającego wpisowi do CEIDG albo do rejestru przedsiębiorców KRS, obejmuje czynności
-sądowe i pozasądowe związane z prowadzeniem przedsiębiorstwa, wymaga formy
+sądowe i pozasądowe związane z prowadzeniem przedsiębiorstwa (zbycie lub oddanie przedsiębiorstwa do czasowego
+korzystania oraz zbycie i obciążenie nieruchomości — tylko z osobnym pełnomocnictwem do poszczególnej czynności,
+art. 109³ KC); prokurentem może być tylko osoba fizyczna z pełną zdolnością do czynności prawnych (art. 109² § 2 KC); wymaga formy
 pisemnej pod rygorem nieważności i zgłoszenia do CEIDG albo KRS (art. 109⁸ KC). Jeśli wywiad wskaże na prokurę,
 NIE stosuj tabeli essentialia powyżej wprost — dopytaj o rodzaj prokury
 (samoistna/łączna/oddziałowa) i zweryfikuj aktualne wymogi KRS przed generowaniem.

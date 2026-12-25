@@ -49,7 +49,7 @@ Przykład: IX 2 GC 24/22 → Wydział IX, sekcja 2, repertorium GC (gospodarcze)
 | GC | Gospodarcze — procesy | SR wyspecjalizowane, SO |
 | Ns-Rej | Rejestrowe (KRS) | SR |
 | GU | Upadłościowe | SR |
-| GRp, GRu, GRs | Restrukturyzacyjne: przyspieszone układowe, układowe, sanacyjne | SR |
+| GRz, GRp, GRu, GRs | Restrukturyzacyjne: o zatwierdzenie układu, przyspieszone układowe, układowe, sanacyjne (wniosek o otwarcie: GR) | SR |
 | Cps | Cywilna pomoc sądowa | SR |
 | RC, RNs, Nsm | Rodzinne: procesy (RC), nieprocesowe (RNs), małoletni (Nsm) | SR (wydz. rodzinny) |
 | Nkd | Nieletni — czyn karalny lub demoralizacja | SR |

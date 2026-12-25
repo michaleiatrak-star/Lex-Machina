@@ -47,7 +47,7 @@ pracownicza (KP art. 94³) i cywilna (KC).
 Ale mobbingowe zachowania mogą JEDNOCZEŚNIE wyczerpywać znamiona:
   → art. 190 KK (groźba karalna; ściganie na wniosek pokrzywdzonego)
   → art. 190a KK (uporczywe nękanie; ściganie § 1 i 2 na wniosek pokrzywdzonego)
-  → art. 191 KK (zmuszanie)
+  → art. 191 KK (zmuszanie; ściganie § 1 i 1a na wniosek pokrzywdzonego)
   → art. 216 KK (zniewaga; ściganie z oskarżenia prywatnego)
   → art. 217 KK (naruszenie nietykalności cielesnej; ściganie z oskarżenia prywatnego)
   → art. 218 § 1a KK (złośliwe lub uporczywe naruszanie praw pracownika)

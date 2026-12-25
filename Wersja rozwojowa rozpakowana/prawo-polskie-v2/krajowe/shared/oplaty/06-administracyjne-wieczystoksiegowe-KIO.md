@@ -73,7 +73,8 @@ także jedna opłata stała (art. 44 ust. 2).
 ⛔ **Art. 14 ust. 5 KSCU: przepisów o opłacie podstawowej NIE stosuje się
 w postępowaniu wieczystoksięgowym i rejestrowym.** Nie ma tu podłogi 30 zł.
 ⛔ Zwolnienie od kosztów w postępowaniu wieczystoksięgowym — tylko **przed**
-złożeniem wniosku o wpis (art. 106, sekcja 2d).
+złożeniem wniosku o wpis, a gdy wniosek ma być w akcie notarialnym — przed zawarciem aktu; wniosek o wpis w 3 miesiące
+od doręczenia postanowienia o zwolnieniu, inaczej zwolnienie upada (art. 106 ust. 1–3, sekcja 2d).
 
 ### Skarga na orzeczenie KIO — art. 34, 34a
 

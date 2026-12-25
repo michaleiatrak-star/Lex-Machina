@@ -61,7 +61,9 @@ OKRESY TRWANIA (art. 43 KK):
   Zakazy pkt 2–2b i zakaz prowadzenia pojazdów (pkt 3):
     → 1–15 lat
     ⛔ zakaz prowadzenia pojazdów: co najmniej 3 lata przy nietrzeźwości, środku odurzającym lub ucieczce
-      (art. 42 § 2), a w wypadkach z art. 42 § 3–4 DOŻYWOTNIO
+      (art. 42 § 2), a od 21.11.2026 także przy każdym skazaniu z art. 173 KK (art. 42 § 1b, Dz.U. 2026 poz. 1466);
+      przy skazaniu z art. 174 KK zakaz obowiązkowy bez podwyższonego minimum (§ 1c);
+      w wypadkach z art. 42 § 3–4 DOŻYWOTNIO (przy § 3, chyba że zachodzi wyjątkowy wypadek uzasadniony szczególnymi okolicznościami)
     ⛔ zakazy z art. 41 § 1a (małoletni): także dożywotnio; przy ponownym skazaniu w warunkach
       § 1a lub 1aa — dożywotnio obligatoryjnie (§ 1b)
   Zakaz wstępu na imprezy masowe (pkt 2c):
@@ -107,7 +109,11 @@ KIEDY SĄD ORZEKA (art. 40 § 2 KK — fakultatywnie; § 3 — obligatoryjnie):
 
 SKUTEK I MOMENT: od uprawomocnienia się wyroku (art. 43 §2 KK)
 
-PRZYWRÓCENIE: z upływem okresu, na który orzeczono środek (1–10 lat, art. 43 § 1 KK)
+PRZYWRÓCENIE: z upływem okresu, na który orzeczono środek (1–10 lat, art. 43 § 1 KK),
+  albo WCZEŚNIEJ: po połowie tego okresu sąd może uznać środek z art. 39 pkt 1–3 za wykonany, jeżeli skazany
+  przestrzegał porządku prawnego, a środek był wykonywany co najmniej rok (art. 84 § 1 KK). Nie dotyczy zakazów
+  z art. 41 § 1a i art. 42 § 2 oraz, od 21.11.2026 (Dz.U. 2026 poz. 1466), z art. 42 § 1b, gdy sprawca zbiegł albo
+  po zdarzeniu, a przed badaniem, spożywał alkohol lub zażywał środek odurzający (§ 2); środek dożywotni — po co najmniej 15 latach wykonywania (§ 2a)
   Nie istnieje odrębny tryb "przywrócenia praw publicznych"; zatarcie skazania (→ Blok V)
   następuje dopiero po wykonaniu środka karnego (art. 107 § 6 KK)
   ⚠️ ALE: zatarcie nie przywraca automatycznie utraconych stanowisk, funkcji

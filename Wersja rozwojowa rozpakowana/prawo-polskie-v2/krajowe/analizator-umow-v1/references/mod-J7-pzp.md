@@ -61,8 +61,8 @@ ART. 433 PZP pkt 1–4 zakazuje projektowania postanowień przewidujących:
 
 UWAGA SYSTEMOWA:
   Art. 434 PZP nie jest sankcją nieważności klauzul z art. 436; reguluje zasadę
-  zawierania umowy na czas oznaczony i wyjątki dla świadczeń powtarzających się
-  lub ciągłych. Sankcje oceniaj przez art. 58 KC, przepisy PZP i środki ochrony prawnej.
+  zawierania umowy na czas oznaczony i warunki, na jakich umowa o świadczenia powtarzające się
+  lub ciągłe może trwać dłużej niż 4 lata (ust. 2; czas nieoznaczony: tylko art. 435). Sankcje oceniaj przez art. 58 KC, przepisy PZP i środki ochrony prawnej.
 ```
 
 ---
@@ -90,7 +90,7 @@ Każda umowa PZP MUSI zawierać:
   lit. a): wysokość kar umownych za brak zapłaty lub nieterminową zapłatę
     podwykonawcom z tytułu zmiany wynagrodzenia (art. 439 ust. 5)
   lit. b) tiret 1: zmiany stawki VAT i podatku akcyzowego
-  lit. b) tiret 2: zmiany minimalnego wynagrodzenia (ustawa 2002)
+  lit. b) tiret 2: zmiany minimalnego wynagrodzenia albo minimalnej stawki godzinowej (ustawa 2002)
   lit. b) tiret 3: zmiany zasad ubezpieczeń społecznych / zdrowotnych
   lit. b) tiret 4: zmiany zasad PPK
   KONSEKWENCJA: Nie ma obowiązku waloryzacji na żądanie — strony muszą
@@ -196,7 +196,9 @@ PRAWO (art. 462–465 PZP — weryfikuj w ELI (RZĄD 1)):
   □ OBOWIĄZEK: zawarcie umowy z podwykonawcą w formie pisemnej (art. 7 pkt 27)
   □ Kary umowne i warunki zapłaty nie mogą być dla podwykonawcy mniej korzystne niż dla wykonawcy (art. 463)
   □ Roboty budowlane: termin zapłaty podwykonawcy najwyżej 30 dni od doręczenia faktury (art. 464 ust. 2); projekt umowy
-    o roboty przedkłada się zamawiającemu przed zawarciem, a kopię zawartej umowy w 7 dni (ust. 1 i 5)
+    o roboty przedkłada się zamawiającemu przed zawarciem, a kopię zawartej umowy w 7 dni (ust. 1 i 5);
+    kopię umowy o dostawy lub usługi także w 7 dni, z wyłączeniem umów poniżej 0,5% wartości umowy i wskazanych
+    w dokumentach zamówienia, o ile nie przekraczają 50 000 zł (ust. 8)
   □ Roboty budowlane: zamawiający zgłasza zastrzeżenia do projektu lub sprzeciw do umowy
     o podwykonawstwo w terminie określonym w umowie; brak reakcji = akceptacja (art. 464)
   
@@ -299,7 +301,8 @@ TREŚĆ ODWOŁANIA (art. 516 PZP):
   □ Dowody na poparcie zarzutów
   □ Podpis i adres; załączniki: dowód uiszczenia wpisu, dowód przekazania odwołania zamawiającemu, pełnomocnictwo,
     dowody na poparcie (ust. 2); dowody najpóźniej w dniu poprzedzającym rozprawę lub posiedzenie — później prawo do nich przepada
-    (art. 535 ust. 1)
+    (art. 535 ust. 1), chyba że wcześniejsze pozyskanie dowodu nie było możliwe lub konieczność jego powołania
+    wynikła w toku postępowania odwoławczego — wtedy do zamknięcia rozprawy (ust. 2)
   Złożenie: do Prezesa KIO; odwołanie albo kopię przekazać zamawiającemu
   PRZED upływem terminu (art. 514 ust. 2) — inaczej odrzucenie (art. 528 pkt 6)
 

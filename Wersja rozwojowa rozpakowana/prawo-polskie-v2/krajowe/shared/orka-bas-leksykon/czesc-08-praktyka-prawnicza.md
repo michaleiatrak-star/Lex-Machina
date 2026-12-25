@@ -229,7 +229,8 @@ REFORMA 2018 — KLUCZOWE ZMIANY:
   3. Nowy mechanizm: termin kończy się ostatniego dnia ROKU KALENDARZOWEGO
      (art. 118 zd. 2 KC), chyba że termin jest krótszy niż 2 lata
   4. Przepisy przejściowe: do roszczeń KONSUMENTA powstałych przed 9.07.2018 i wtedy nieprzedawnionych stosuje się dawne
-     terminy z art. 118 i 125 §1 (art. 5 ust. 3 ustawy z 13.04.2018)
+     terminy z art. 118 i 125 §1 (art. 5 ust. 3 ustawy z 13.04.2018); do pozostałych ówczesnych roszczeń — nowe terminy, a termin
+     skrócony biegnie od 9.07.2018, chyba że dawny upłynąłby wcześniej (art. 5 ust. 1–2)
 
 KLUCZOWE TERMINY (po 2018 r.):
   Ogólny:                    6 lat (art. 118)
@@ -262,7 +263,8 @@ PRZERWANIE BIEGU (art. 123 KC):
   → Każda czynność przed sądem, organem egzekucyjnym lub sądem polubownym podjęta bezpośrednio w celu dochodzenia, ustalenia,
     zaspokojenia lub zabezpieczenia roszczenia (np. pozew, wniosek o egzekucję)
   → Wszczęcie mediacji NIE przerywa biegu — tylko go zawiesza (art. 121 pkt 5;
-    art. 123 §1 pkt 3 uchylony)
+    art. 123 §1 pkt 3 uchylony od 30.06.2022); mediacja i postępowanie pojednawcze wszczęte przed 30.06.2022 podlegają
+    dawnym przepisom — wszczęcie mediacji PRZERWAŁO bieg (art. 8 ustawy z 2.12.2021, Dz.U. 2021 poz. 2459)
   → Uznanie roszczenia przez dłużnika (wyraźne lub dorozumiane)
   Po przerwaniu bieg ROZPOCZYNA SIĘ NA NOWO (od początku), a przy czynności przed sądem lub organem — dopiero po zakończeniu
   tego postępowania (art. 124 §2)
@@ -387,6 +389,8 @@ NAKAZ ZAPŁATY W POSTĘPOWANIU NAKAZOWYM (art. 485 KPC):
   w całości lub części albo UCHYLA i orzeka o żądaniu pozwu (art. 493 §4 KPC)
   ⛔ Z chwilą wydania nakaz jest TYTUŁEM ZABEZPIECZENIA wykonalnym bez klauzuli (art. 492 § 1 KPC) — same zarzuty
   nie chronią przed zajęciem; pozwany może wnosić o ograniczenie zabezpieczenia (§ 2)
+  Nakaz z weksla lub czeku po upływie terminu do zaspokojenia roszczenia jest NATYCHMIAST WYKONALNY — razem z zarzutami
+  trzeba wnosić o wstrzymanie wykonania (§ 3)
 
 NAKAZ ZAPŁATY W EPU (e-Sąd, art. 505²⁸ KPC):
   Elektroniczne Postępowanie Upominawcze — wyłącznie roszczenia pieniężne

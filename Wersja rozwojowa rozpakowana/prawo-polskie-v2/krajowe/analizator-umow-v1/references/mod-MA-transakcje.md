@@ -498,10 +498,13 @@ PRZED CLOSINGIEM:
   □ Zgody regulatorów (UOKiK jeśli dotyczy — progi art. 13, wyłączenia art. 14 ustawy o ochronie konkurencji;
     do decyzji lub upływu terminu NIE WOLNO dokonać koncentracji, art. 97 — SPA zawieraj pod tym warunkiem)
   □ Spółka (lub jej spółka zależna) ma co najmniej 5 ha nieruchomości rolnych → prawo pierwokupu udziałów/akcji KOWR,
-    więc najpierw umowa warunkowa i zawiadomienie; KOWR ma 2 miesiące (art. 3a ustawy o kształtowaniu ustroju rolnego)
+    więc najpierw umowa warunkowa i zawiadomienie; KOWR ma 2 miesiące od wpływu zawiadomienia dokonanego przez
+    spółkę (art. 3a ust. 4 ustawy o kształtowaniu ustroju rolnego); wyłączenia, m.in. akcje spółek dopuszczone do obrotu
+    zorganizowanego i zbycie osobie bliskiej — ust. 2
   □ Kontrola inwestycji (ustawa o kontroli niektórych inwestycji, Dz.U. 2026 poz. 47): gdy spółka jest podmiotem objętym
     ochroną (art. 12d: spółka publiczna, infrastruktura krytyczna, oprogramowanie dla usług kluczowych, chmura, energia,
-    paliwa, telekomunikacja i in.), a nabywca pochodzi spoza UE/EOG/OECD (art. 12a, 12c) i osiąga ≥ 20% albo dominację —
+    paliwa, telekomunikacja i in.) i miała w Polsce przychód ponad 10 mln EUR w którymkolwiek z dwóch lat obrotowych przed zgłoszeniem
+    (art. 12d ust. 4), a nabywca pochodzi spoza UE/EOG/OECD (art. 12a, 12c) i osiąga ≥ 20% albo dominację —
     zawiadomienie organu PRZED zawarciem umowy zobowiązującej (art. 12f ust. 5), nie dopiero przed closingiem;
     spółki z wykazu — art. 5, bez względu na pochodzenie nabywcy. Brak zawiadomienia = nabycie nieważne (art. 12 ust. 1, 12k ust. 1)
   □ Nabywca cudzoziemiec, a spółka (lub spółka od niej zależna) ma własność lub użytkowanie wieczyste nieruchomości w Polsce →

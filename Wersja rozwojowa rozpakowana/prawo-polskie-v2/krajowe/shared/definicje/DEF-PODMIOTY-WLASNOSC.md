@@ -46,10 +46,13 @@ DEFINICJA USTAWOWA (art. 4 ust. 1 Prawa przedsiębiorców):
 DZIAŁALNOŚĆ NIEEWIDENCJONOWANA (art. 5 Prawa przedsiębiorców):
   Nie jest działalnością gosp. gdy przychód ≤ 225% min. wynagrodzenia w kwartale
   + nie wykonywała działalności w ostatnich 60 miesiącach
-  Nie dotyczy działalności wykonywanej w ramach umowy spółki cywilnej (art. 5 ust. 5)
+  Nie dotyczy działalności wykonywanej w ramach umowy spółki cywilnej (art. 5 ust. 5) ani przez osoby
+    zagraniczne inne niż wymienione w art. 4 ust. 1 i 2 ustawy z 6.03.2018 r. (Dz.U. 2026 poz. 1313) (art. 5 ust. 7)
+  Przekroczenie limitu: działalność gospodarcza od dnia przekroczenia, wniosek o wpis do CEIDG w 7 dni (art. 5 ust. 3–4)
   → weryfikuj: web_search "działalność nieewidencjonowana limit 2025 2026"
 
-MIKRO/MAŁY/ŚREDNI PRZEDSIĘBIORCA (art. 7 Prawa przedsiębiorców):
+MIKRO/MAŁY/ŚREDNI PRZEDSIĘBIORCA (art. 7 Prawa przedsiębiorców) — warunki spełnione łącznie
+  w co najmniej jednym roku z dwóch ostatnich lat obrotowych:
   mikro:   < 10 pracowników + roczny obrót / suma bilansowa ≤ 2 mln EUR
   mały:    < 50 pracowników + obrót / bilans ≤ 10 mln EUR
   średni:  < 250 pracowników + obrót ≤ 50 mln EUR lub bilans ≤ 43 mln EUR
@@ -71,7 +74,8 @@ ROZSZERZONA OCHRONA: "PRZEDSIĘBIORCA NA PRAWACH KONSUMENTA" (art. 385⁵ KC):
   → zakres art. 385⁵: tylko art. 385¹–385³ KC (klauzule niedozwolone); rękojmia: art. 556⁴ KC;
     umowy na odległość, towary i treści cyfrowe: art. 7aa ustawy o prawach konsumenta
   → gdy charakter umowy nie wynika z jej treści: osoba może złożyć oświadczenie najpóźniej
-    w chwili zawarcia umowy; druga strona nie może uzależnić od niego zawarcia umowy (§ 1¹)
+    w chwili zawarcia umowy; druga strona nie może uzależnić od niego zawarcia umowy (§ 1¹; tylko umowy
+    zawarte od 27.11.2025, do wcześniejszych przepisy dotychczasowe — art. 13 ustawy Dz.U. 2025 poz. 1172)
   → charakter zawodowy oceniany w szczególności wg przedmiotu działalności (kodów PKD) w CEIDG
   → wystawienie faktury "na firmę" ≠ automatyczna utrata ochrony konsumenckiej
   → weryfikuj: KC art. 385⁵ w ELI (RZĄD 1) + web_search "przedsiębiorca prawa konsumenta 2025"

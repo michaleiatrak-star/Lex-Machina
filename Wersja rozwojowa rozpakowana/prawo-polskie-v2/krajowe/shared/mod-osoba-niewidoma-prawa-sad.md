@@ -141,7 +141,7 @@ PODSTAWA: KPC (Dz.U. 2026 poz. 468 t.j. — weryfikuj)
 A. ZAPIS DŹWIĘKU Z AKT (art. 9 §2 KPC — KLUCZOWE DLA NIEWIDOMYCH):
    "Strony i uczestnicy postępowania mają prawo do otrzymania z akt
    sprawy zapisu dźwięku albo obrazu i dźwięku, chyba że protokół
-   sporządzony wyłącznie pisemnie."
+   został sporządzony wyłącznie pisemnie."
    → Osoba niewidoma: prawo do zapisu DŹWIĘKU protokołu z każdej
      rozprawy — kluczowe wobec braku możliwości czytania akt
    → Przewodniczący wydaje zapis dźwięku jeśli wydaniu zapisu

@@ -109,7 +109,7 @@ Reguła: Ochrona szczególna nie jest bezwzględna. Przy upadłości lub likwida
 ani przepisów szczególnych (art. 41¹ §1 KP); art. 39 nie chroni osoby z prawem do renty z tytułu całkowitej niezdolności
 do pracy (art. 40 KP). Przy naruszeniu PRACOWNIK wybiera: bezskuteczność wypowiedzenia / przywrócenie do pracy albo
 odszkodowanie (art. 45 §1 KP); sąd nie może zamienić przywrócenia na odszkodowanie, z wyjątkiem przypadków z art. 41¹ KP
-(art. 45 §3 KP).
+(art. 45 §3 KP); przy umowie na czas określony, której termin już upłynął, przysługuje tylko odszkodowanie (art. 45 §2 zd. 2 KP).
 ```
 
 ### BAS-W05 — Urlop wypoczynkowy — definicja funkcjonalna (MRiPS 2023)
@@ -199,7 +199,7 @@ STAN AKTUALNY (od 20.03.2026):
 
   PARAMETRY PROJEKTU:
   → Druk nr 2848 (tekst wniesiony): 1. i 2. dom/lokal — 0,02% wartości; 3. i kolejne — 0,5% wartości w pierwszym roku,
-    potem +0,1 pkt proc. rocznie do maks. 1,5%
+    potem +0,1 pkt proc. rocznie (po autopoprawce: +0,2 pkt proc., także budynki wielorodzinne) do maks. 1,5%
   → Przykład: trzecie mieszkanie 500 tys. zł → 2 500 zł w pierwszym roku, 7 500 zł/rok przy stawce maksymalnej
   → Cel deklarowany: ograniczenie "spekulacji mieszkaniowej", zwiększenie
     dostępności mieszkań
@@ -248,6 +248,9 @@ ZMIANY (ustawa z 13.02.2020 r., Dz.U. 2020 poz. 471, stosowana od 19.09.2020):
     upłynęło dopiero po wydaniu postanowienia o wstrzymaniu budowy (art. 49f)
   → Po uiszczeniu opłaty legalizacyjnej organ wydaje decyzję o legalizacji (art. 49 ust. 4) — brak milczącej zgody
   → Nadzór GINB: od 2022 r. wzrost zalegalizowanych obiektów (527 → 1208/rok)
+
+Budowa zakończona przed 1.01.1995 albo postępowanie wszczęte przed tą datą: art. 48 nie stosuje się, obowiązują przepisy
+dotychczasowe (art. 103 ust. 2 PrBud); uproszczona legalizacja takich obiektów tylko na żądanie właściciela lub zarządcy (art. 49f ust. 2)
 
 Reguła: Data budowy ma znaczenie — ocenia się wymogi prawa OBOWIĄZUJĄCEGO
 w dacie budowy (nie obecne). "Każda budowa realizowana bez wymaganej przepisami
@@ -611,7 +614,7 @@ NARUSZENIE PRAWA (przedmiot zgłoszenia):
   → działanie lub zaniechanie niezgodne z prawem lub mające na celu
     obejście prawa (w określonych obszarach = ZAMKNIĘTY KATALOG)
   → Obszary (art. 3 ust. 1 pkt 1–17), m.in.: korupcja, zamówienia publiczne, interesy finansowe
-    SP, JST i UE, konstytucyjne wolności i prawa, usługi finansowe, AML, ochrona środowiska, zdrowie publiczne,
+    SP, JST i UE, konstytucyjne wolności i prawa (tylko w stosunkach jednostki z organami władzy publicznej — pkt 17), usługi finansowe, AML, ochrona środowiska, zdrowie publiczne,
     bezpieczeństwo żywności, cyberbezpieczeństwo, ochrona konsumentów,
     ochrona prywatności i danych osobowych, prawo konkurencji
   → Ustawy nie stosuje się m.in. do informacji niejawnych, tajemnicy zawodowej zawodów medycznych i prawniczych, tajemnicy
@@ -770,7 +773,8 @@ DEFINICJA — SYSTEM AI WYSOKIEGO RYZYKA (art. 6 + Annex III):
 OBOWIĄZKI DOSTAWCY systemu wysokiego ryzyka:
   → system zarządzania ryzykiem + jakość danych treningowych
   → dokumentacja techniczna + logi operacji (przechowywanie)
-  → nadzór ludzki (human oversight) — niemożliwość pełnej automatyzacji decyzji
+  → nadzór ludzki (human oversight) — system projektuje się tak, by człowiek mógł go skutecznie nadzorować, w tym
+    zignorować lub odwrócić wynik (art. 14 ust. 1 i 4); samego zakazu pełnej automatyzacji decyzji art. 14 nie zawiera (zob. art. 22 RODO)
   → cyberbezpieczeństwo + ocena zgodności PRZED wprowadzeniem do obrotu
 
 OBOWIĄZKI UŻYTKOWNIKA (np. pracodawca wdrażający system rekrutacyjny AI):
@@ -807,8 +811,8 @@ PRAKTYCZNE ZASTOSOWANIE — PYTANIA DLA KLIENTA (DR-04 intake):
     ma obowiązki z art. 26: nadzór ludzki, stosowanie zgodnie z instrukcją, informowanie
     pracowników i ich przedstawicieli przed użyciem w miejscu pracy (ust. 7) oraz osób, których dotyczą decyzje, także kandydatów (ust. 11); FRIA (art. 27): podmioty publiczne, prywatne świadczące usługi publiczne oraz stosujące systemy
     z załącznika III pkt 5 lit. b i c
-  → Pracownik dotknięty decyzją AI: prawo do informacji o logice działania
-    systemu + prawo do interwencji ludzkiej (art. 22 RODO — tylko decyzje oparte wyłącznie na automatyzacji);
+  → Pracownik dotknięty decyzją AI: prawo do informacji o zasadach podejmowania
+    decyzji (art. 15 ust. 1 lit. h RODO) + prawo do interwencji ludzkiej (art. 22 ust. 3 RODO — tylko decyzje oparte wyłącznie na automatyzacji);
     prawo do wyjaśnienia roli systemu w decyzji: art. 86 AI Act
 
 REGUŁA PROCESOWA: spór o zwolnienie/nieawansowanie z udziałem systemu AI

@@ -388,6 +388,8 @@ URLOP WYCHOWAWCZY (art. 186–186⁷ KP) — stanowisko ministerstwa:
   
   URLOP RODZICIELSKI (wg stanu z interpelacji INT7):
   → do 41 tygodni (jedno dziecko) albo 43 tygodni (poród mnogi); 65/67 tygodni przy zaświadczeniu z ustawy „Za życiem” (art. 182¹ᵃ § 1–2 KP)
+  → wymiar jest łączny dla obojga rodziców; każdy ma wyłączne prawo do 9 tygodni, których nie można przenieść
+    na drugiego (art. 182¹ᵃ § 3–4 KP)
   → można łączyć z pracą do 1/2 etatu
   ⚠️ Weryfikuj aktualne wymiary: ELI (RZĄD 1) → KP art. 182¹ᵃ–182¹ᵍ (liczne zmiany)
   web_search: "urlop rodzicielski wymiar aktualne 2026 art 182(1a) KP"

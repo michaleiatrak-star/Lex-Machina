@@ -40,8 +40,9 @@ KLUCZOWY PRZEPIS — Art. 28 ust. 3 RODO:
     ocena skutków, uprzednie konsultacje — lit. f)
   □ Usunięcie lub zwrot danych po zakończeniu przetwarzania
   □ Udostępnienie wszelkich niezbędnych informacji + prawo do audytu
+  □ Forma pisemna, w tym elektroniczna (ust. 9)
   
-  SANKCJA za brak DPA: art. 83 ust. 4 RODO → do 10 000 000 EUR, a w przypadku przedsiębiorstwa do 2 % całkowitego rocznego światowego obrotu z poprzedniego roku obrotowego, **kwota wyższa** (obowiązki z art. 8, 11, 25–39, 42 i 43). ⚠️ Przy kilku naruszeniach w tych samych lub powiązanych operacjach — łączna kara nie przekracza pułapu za najpoważniejsze naruszenie (ust. 3). ✅ [VER] RZĄD 1 2026-09-17u — Cellar (Urząd Publikacji UE), polska wersja CELEX 32016R0679
+  SANKCJA za brak DPA: art. 83 ust. 4 RODO → do 10 000 000 EUR, a w przypadku przedsiębiorstwa do 2 % całkowitego rocznego światowego obrotu z poprzedniego roku obrotowego, **kwota wyższa** (obowiązki z art. 8, 11, 25–39, 42 i 43). ⚠️ Przy kilku naruszeniach w tych samych lub powiązanych operacjach — łączna kara nie przekracza pułapu za najpoważniejsze naruszenie (ust. 3). Jednostki sektora finansów publicznych, instytuty badawcze i NBP: do 100 000 zł, a jednostki z art. 9 pkt 13 ustawy o finansach publicznych: do 10 000 zł (art. 102 ust. 1 i 2 ustawy o ochronie danych osobowych). ✅ [VER] RZĄD 1 2026-09-17u — Cellar (Urząd Publikacji UE), polska wersja CELEX 32016R0679
   Przykłady kar UODO za brak/wadliwą umowę powierzenia — zweryfikuj aktualne decyzje: uodo.gov.pl/pl/decyzje-prezesa-uodo
 ```
 
@@ -69,10 +70,9 @@ TEST: Czy w związku z wykonaniem umowy głównej kontrahent będzie przetwarza�
 ALERT: Brak DPA przy faktycznym przetwarzaniu = naruszenie art. 28 RODO
   → Kara UODO + odpowiedzialność cywilna wobec osób których dane dotyczą
 
-STAWKA BŁĘDU (dodane 2026-07-30): udokumentowane przypadki kar administracyjnych
-rzędu ponad 1 mln EUR dotyczyły NIE TYLKO braku umowy powierzenia w ogóle, ale
-też przypadków gdzie umowa formalnie istniała, lecz nie odzwierciedlała faktycznego
-zakresu przetwarzania (np. nie wymieniała rzeczywiście używanych podprocesorów).
+STAWKA BŁĘDU: naruszenie art. 28 RODO zagrożone jest karą do 10 mln EUR albo 2% obrotu
+(art. 83 ust. 4 lit. a RODO), także gdy umowa formalnie istnieje, lecz nie odzwierciedla faktycznego
+zakresu przetwarzania (np. nie wymienia rzeczywiście używanych podprocesorów).
 Wniosek praktyczny: sama obecność klauzuli odsyłającej do "Załącznika DPA" w umowie
 głównej NIE jest wystarczająca — przy audycie zawsze weryfikuj, czy załącznik
 FAKTYCZNIE istnieje i pokrywa wszystkie elementy z checklisty RO.3 KROK 3, oraz czy
@@ -128,7 +128,7 @@ PUŁAPKA RO-1 — Klauzula "zgodności z RODO" bez treści (CRITICAL)
 
 PUŁAPKA RO-2 — Brak klauzuli podpowierzenia (HIGH RISK)
   PROBLEM: Umowa milczy o podprocesorach.
-  → Procesor może korzystać z sub-procesora (np. AWS, Google Cloud) bez zgody
+  → Milczenie umowy nie jest zgodą: procesor nie może korzystać z sub-procesora (np. AWS, Google Cloud); gdy mimo to z niego korzysta, administrator nie ma nad tym kontroli
   → Naruszenie art. 28 ust. 2 RODO
   → Ryzyko: dane trafiają do krajów trzecich bez standardowych klauzul (SCC)
   REKOMENDACJA:

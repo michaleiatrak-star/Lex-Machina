@@ -122,7 +122,7 @@ ODPOWIEDŹ NA REKLAMACJĘ:
 ZAKRES:
   □ Treść cyfrowa: program, aplikacja, e-book, muzyka, film, gra (pobieranie/streaming)
   □ Usługa cyfrowa: SaaS, platforma, cloud storage, social media z elementem umownym
-  □ Towar z elementami cyfrowymi: smartfon, smart TV (→ łącz J8.3 + J8.4)
+  □ Towar z elementami cyfrowymi: smartfon, smart TV — reżim towarów (rozdz. 5a, art. 43a–43g): za treść lub usługę cyfrową dostarczaną w sposób ciągły co najmniej 2 lata od dostarczenia towaru (art. 43c ust. 3), aktualizacje: art. 43b ust. 3 w zw. z art. 43k ust. 3–4 i art. 43l ust. 4
 
 ODPOWIEDZIALNOŚĆ PRZEDSIĘBIORCY:
   Jednorazowe / w częściach: 2 lata od dostarczenia (art. 43l ust. 1 PK)

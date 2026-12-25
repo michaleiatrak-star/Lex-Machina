@@ -253,7 +253,8 @@ JAK OSIĄGNĄĆ SILNY SKUTEK:
 
 TERMIN DOCHODZENIA (art. 390 §3 KC):
   → Roszczenia z umowy przedwstępnej przedawniają się po 1 roku od dnia,
-    w którym umowa przyrzeczona miała być zawarta
+    w którym umowa przyrzeczona miała być zawarta; jeżeli sąd oddalił żądanie zawarcia umowy
+    przyrzeczonej — po roku od dnia, w którym orzeczenie stało się prawomocne
   → Weryfikuj: ELI (RZĄD 1) → KC → art. 390 §3
 
 ZADATEK vs ZALICZKA (art. 394–396 KC — weryfikuj w ELI (RZĄD 1)):

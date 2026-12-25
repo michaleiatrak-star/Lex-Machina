@@ -45,6 +45,9 @@ DEFINICJA / PRZESŁANKI (art. 172 §1–3 KC):
   1. POSIADA nieruchomość NIEPRZERWANIE przez:
      → 20 lat — jeżeli uzyskał posiadanie w DOBREJ WIERZE
      → 30 lat — choćby uzyskał posiadanie w ZŁEJ WIERZE
+     → posiadanie sprzed 1.10.1990, gdy dawne przepisy wyłączały zasiedzenie danej nieruchomości: bieg
+       dopiero od 1.10.1990, z zaliczeniem wcześniejszego posiadania do najwyżej połowy terminu
+       (art. 10 ustawy z 28.07.1990, Dz.U. 1990 nr 55 poz. 321)
   2. Jako POSIADACZ SAMOISTNY (art. 336 KC: włada jak właściciel)
   Zmiana posiadacza lub dziedziczenie: dolicza się czas posiadania poprzednika; gdy poprzednik uzyskał posiadanie w złej
   wierze — tylko jeżeli łącznie wychodzi co najmniej 30 lat (art. 176 KC)

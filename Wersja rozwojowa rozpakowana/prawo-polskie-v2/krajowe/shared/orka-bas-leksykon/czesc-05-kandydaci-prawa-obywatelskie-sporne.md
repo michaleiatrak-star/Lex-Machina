@@ -29,6 +29,7 @@ BAS-111  Strona postępowania w sprawach WZ
   Kierunek: UPZP + KPA art. 28; NSA linia: właściciel nieruchomości sąsiedniej = strona
   WYJĄTKI (lex specialis, UPZP t.j. Dz.U. 2026 poz. 538): art. 64a ust. 1 — obiekt z art. 29 ust. 1 pkt 1a
   Prawa budowlanego, stroną jest wnioskodawca; art. 64aa ust. 1 — biogazownia rolnicza, zamknięty krąg stron
+  (nie dotyczy większych instalacji, m.in. ponad 1 MW mocy elektrycznej lub 3 MW cieplnej — ust. 5)
   web_search: "strona postępowania WZ nieruchomość sąsiednia NSA 2024 2025"
 
 BAS-113  Płeć społeczno-kulturowa (gender)

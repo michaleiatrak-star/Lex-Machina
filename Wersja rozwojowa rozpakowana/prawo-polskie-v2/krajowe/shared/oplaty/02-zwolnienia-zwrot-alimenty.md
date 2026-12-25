@@ -45,7 +45,8 @@ pełnej kwoty — bo przedmiotem sporu jest przyrost, nie całe świadczenie.
 sprawdzenia w orzecznictwie — nie stosować jej jako pewnika.
 
 ⚠️ Art. 21 KPC: przy kilku roszczeniach w jednym pozwie **wartości się zlicza**
-(np. alimenty na dwoje dzieci).
+(roszczenia tego samego powoda; alimenty na dwoje dzieci to roszczenia dwóch powodów —
+wartość liczy się dla każdego dziecka osobno).
 
 ⛔ **WPS jest potrzebny NAWET przy zwolnieniu od opłaty** — decyduje
 o stawce kosztów zastępstwa (nie o właściwości rzeczowej: sprawy o alimenty
@@ -303,7 +304,7 @@ z powodu oczywistego naruszenia prawa stwierdzonego przez sąd.
 | Podmiot | Zakres |
 |---|---|
 | **organizacje pożytku publicznego** (ustawa o działalności pożytku publicznego i o wolontariacie) | nie mają obowiązku uiszczania **opłat**, **z wyjątkiem spraw dotyczących prowadzonej przez nie działalności gospodarczej** (ust. 1) |
-| **stowarzyszenia ogrodowe** (ustawa o rodzinnych ogrodach działkowych) | jw. (ust. 1) |
+| **stowarzyszenia ogrodowe** (ustawa o rodzinnych ogrodach działkowych) | nie mają obowiązku uiszczania **opłat**, bez wyjątku dla działalności gospodarczej (ust. 1) |
 | organizacje pozarządowe i podmioty z art. 3 ust. 3 ustawy o dz.p.p. | jw., **w sprawach dotyczących realizacji zleconego zadania publicznego** (ust. 1) |
 | **inne** organizacje pozarządowe nieprowadzące działalności gospodarczej | sąd **może** przyznać zwolnienie w ich własnych sprawach związanych z działalnością społeczną, naukową, oświatową, kulturalną, sportową, dobroczynną, samopomocową, ochroną konsumenta, ochroną środowiska i opieką społeczną; sąd uwzględnia cele statutowe (ust. 2) |
 
