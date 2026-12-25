@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.74"
+version: "5.75"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -750,7 +750,7 @@ view shared/MOD-DLUGIE-PISMO.md                   (pismo ponad ok. 10 stron: ===
                                                                      W3 na długim projekcie: tylko ZMIANA SEKCJI)
 view pisma-procesowe-v3/modules/MOD-DOWODY.md     (gdy są dowody)
 view pisma-procesowe-v3/modules/MOD-OBAL.md       (gdy riposta/odpowiedź)
-view JUR:pisma-oplaty     (gdy pismo wszczynające)
+view JUR:pisma-oplaty     (gdy pismo wszczynające lub zaskarżające: pozew, powództwo, apelacja, zażalenie, skarga)
 view pisma-procesowe-v3/modules/MOD-ADMIN.md      (gdy sprawa adm./KPA/WSA)
 view dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-wlasciwosc-miejscowa-sadow-powszechnych.md
                                                   (⛔ OBOWIĄZKOWE dla pisma do sądu bez sądu w aktach:

@@ -52,7 +52,8 @@ MOD-ROUTE              —          WYŁĄCZNIE informacyjna matryca pytań TAK/
                                    view modules/MOD-ROUTE.md (tylko na żądanie)
 MOD-DOWODY             W2.1       gdy użytkownik dostarczył dowody/dokumenty
 MOD-OBAL               W2.1       gdy riposta / odpowiedź na pozew / obalanie
-MOD-OPLATY             W2.1       gdy pismo wszczynające postępowanie
+MOD-OPLATY             W2.1       gdy pismo wszczynające postępowanie lub zaskarżające (pozew,
+                                   powództwo, apelacja, zażalenie, skarga): opłata i WPS
 MOD-ADMIN              W2.1       gdy sprawa adm./KPA/PPSA/WSA/NSA
 ŚRODKI ODWOŁAWCZE      W1.2       gdy apelacja / zażalenie / odwołanie: moduł DR
                                    środka (DR-02 KPC, DR-03 KPK, DR-04 ZUS, DR-05 KPA),
