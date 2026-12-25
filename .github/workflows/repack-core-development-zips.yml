@@ -12,8 +12,10 @@ on:
       - "Wersja rozwojowa rozpakowana/audyt-systemu-v4/**"
       - ".github/workflows/repack-core-development-zips.yml"
 
+# Workflow nigdy nie zapisuje do main: przepakowane ZIP-y czekają jako wersja robocza (draft PR).
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   repack:
@@ -138,8 +140,11 @@ jobs:
               print(f"OK {name}: {len(files)} plików -> {out} ({out.stat().st_size} B)")
           PY
 
-      - name: Commit rebuilt archives
+      - name: Wersja robocza do sprawdzenia (draft PR, nigdy main)
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: auto/repack-zip
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -152,4 +157,10 @@ jobs:
           fi
 
           git commit -m "Repack core development skills from verified sources"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          # Gałąź należy wyłącznie do tego workflow: za każdym razem od nowa z main.
+          git push --force origin "HEAD:refs/heads/$BRANCH"
+          if ! gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
+            gh pr create --draft --base main --head "$BRANCH" --title "Przepakowane paczki ZIP" \
+              --body "Paczki w WERSJA ROZWOJOWA/ odtworzone ze źródeł w main. Wersja robocza do sprawdzenia." \
+              || echo "::warning::PR nie utworzony; gałąź $BRANCH wypchnięta"
+          fi

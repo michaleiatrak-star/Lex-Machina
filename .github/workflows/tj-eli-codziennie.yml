@@ -1,9 +1,9 @@
 name: Teksty jednolite z ELI (codziennie)
 
 # Raz dziennie: nieaktualne numery t.j. -> najnowsze z ELI, podbicie wersji,
-# przepakowanie ZIP-ów, pełna regresja. Czysty wynik wszystkich kontroli (scripts/zgoda_na_scalenie.py)
-# wchodzi do main sam; każde znalezisko, błąd ELI albo FAIL regresji zostawia aktualizację w PR
-# na gałęzi auto/tj-eli do ręcznego scalenia. PR utworzony tokenem GITHUB_TOKEN nie
+# przepakowanie ZIP-ów, pełna regresja. Wynik trafia do PR na gałęzi
+# auto/tj-eli jako wersja robocza (draft) do sprawdzenia; workflow nigdy nie zapisuje
+# do main, scalenie zawsze ręczne. PR utworzony tokenem GITHUB_TOKEN nie
 # uruchamia innych workflow, dlatego regresja biegnie tutaj, a jej wynik
 # jest w opisie PR.
 
@@ -209,36 +209,8 @@ jobs:
           echo "kod=$?" >> "$GITHUB_OUTPUT"
           tail -40 "$RUNNER_TEMP/regresja.txt"
 
-      - name: Samodzielna aktualizacja main
+      - name: Wersja robocza do sprawdzenia (draft PR, nigdy main)
         if: steps.zm.outputs.zmiany == '1'
-        id: scalenie
-        shell: bash
-        run: |
-          set -uo pipefail
-          if ! { git diff --name-only -z; git ls-files -z --others --exclude-standard; } | tr '\0' '\n' \
-              | python3 scripts/zgoda_na_scalenie.py --regresja "${{ steps.regresja.outputs.kod }}" \
-                  --wynik "$RUNNER_TEMP/monitoring.txt" --wynik "$RUNNER_TEMP/roznice.txt" --wynik "$RUNNER_TEMP/tresc.txt" \
-                  --wynik "$RUNNER_TEMP/odwrotna.txt" --wynik "$RUNNER_TEMP/migawka.txt" | tee "$RUNNER_TEMP/zgoda.txt"; then
-            { echo "Bez samodzielnego scalenia:"; cat "$RUNNER_TEMP/zgoda.txt"; } >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -q -m "Teksty jednolite z ELI ($(date -u +%F)): automatyczna aktualizacja numerów"
-          # Bez --force: gdy main zmienił się w trakcie przebiegu albo jest chroniony, zostaje PR.
-          if git push origin HEAD:main; then
-            echo "scalone=1" >> "$GITHUB_OUTPUT"
-            echo "Aktualizacja zapisana w main: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
-            TYT="Teksty jednolite z ELI: gałąź ${BRANCH} do scalenia"
-            NR=$(gh issue list --state open --search "\"$TYT\" in:title" --json number -q '.[0].number' 2>/dev/null || true)
-            if [ -n "$NR" ]; then gh issue close "$NR" --comment "Aktualizacja zapisana w main automatycznie: $(git rev-parse HEAD)." || true; fi
-          else
-            git reset -q --mixed HEAD~1
-          fi
-
-      - name: PR do akceptacji
-        if: steps.zm.outputs.zmiany == '1' && steps.scalenie.outputs.scalone != '1'
         shell: bash
         run: |
           set -euo pipefail
@@ -273,7 +245,7 @@ jobs:
           git push --force origin "$BRANCH"
           if gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
             gh pr edit "$BRANCH" --title "Teksty jednolite z ELI ($DZIEN)" --body-file "$RUNNER_TEMP/opis.md"
-          elif ! gh pr create --base main --head "$BRANCH" \
+          elif ! gh pr create --draft --base main --head "$BRANCH" \
               --title "Teksty jednolite z ELI ($DZIEN)" --body-file "$RUNNER_TEMP/opis.md" 2> "$RUNNER_TEMP/pr-blad.txt"; then
             cat "$RUNNER_TEMP/pr-blad.txt" >&2
             # Ustawienie repo "Allow GitHub Actions to create and approve pull requests" wyłączone:
@@ -282,7 +254,7 @@ jobs:
             URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/main...${BRANCH}?expand=1"
             TYT="Teksty jednolite z ELI: gałąź ${BRANCH} do scalenia"
             { echo "Akcja nie może założyć PR (Settings > Actions > General > Workflow permissions > Allow GitHub Actions to create and approve pull requests)."
-              echo; echo "Załóż PR ręcznie: $URL"; echo; cat "$RUNNER_TEMP/opis.md"; } > "$RUNNER_TEMP/zgl-pr.md"
+              echo; echo "Załóż PR ręcznie (jako wersję roboczą): $URL"; echo; cat "$RUNNER_TEMP/opis.md"; } > "$RUNNER_TEMP/zgl-pr.md"
             NR=$(gh issue list --state open --search "\"$TYT\" in:title" --json number -q '.[0].number' 2>/dev/null || true)
             if [ -n "$NR" ]; then
               gh issue edit "$NR" --body-file "$RUNNER_TEMP/zgl-pr.md"
