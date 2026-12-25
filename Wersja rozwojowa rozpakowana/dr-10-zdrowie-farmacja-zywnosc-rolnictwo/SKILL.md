@@ -120,6 +120,9 @@ FARMACJA:
   [✓] OK    mod-PrFarm-prawo-farmaceutyczne
               (scalony kanceryjski: framework + intake + GIF/WIF + URPL + refundacja +
                reklama; t.j. Dz.U. 2026 poz. 612; alerty: TSUE C-200/24, projekt UDER114)
+  [✓] NOWY  mod-ustawa-badania-kliniczne
+              (dodany 2026-12-25: Dz.U. 2026 poz. 2 i rozporządzenie (UE) 536/2014 —
+               pozwolenie, ocena etyczna, zgoda, Fundusz Kompensacyjny Badań Klinicznych)
   [✓] OK    mod-rzadkie-choroby-genetyczne-plan-leki-sieroce
               (dodany 2026-07-20: Plan dla Chorób Rzadkich [6 obszarów,
                OECR, rejestr, paszport pacjenta], leki sieroce
