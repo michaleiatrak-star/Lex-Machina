@@ -33,7 +33,7 @@ FORMY DZIAŁANIA (katalog z orzecznictwa SN):
     „z pominięciem przyjmowanego w stosunkach danego rodzaju sposobu”)
 
 ⚠️ WARUNEK KONIECZNY — SKUTEK: dla bytu przestępstwa wymagane jest
-  FAKTYCZNE zużytkowanie energii — osoba, która TYLKO podłączyła się
+  przejęcie w posiadanie lub FAKTYCZNE zużytkowanie energii (SN V KK 200/14) — osoba, która TYLKO podłączyła się
   fizycznie, ale NIE URUCHOMIŁA urządzeń (nie doszło do zużycia), NIE
   ODPOWIADA za DOKONANIE z art. 278 § 5 KK (możliwe usiłowanie, art. 13 § 1 KK)
 

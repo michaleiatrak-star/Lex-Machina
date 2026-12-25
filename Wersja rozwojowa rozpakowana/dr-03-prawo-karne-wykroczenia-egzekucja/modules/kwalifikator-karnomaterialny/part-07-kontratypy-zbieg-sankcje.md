@@ -161,6 +161,10 @@ BEZ faktycznego, bezpośredniego zagrożenia NIE WYSTARCZA:
 > wobec tego samego sprawcy). Zweryfikowano online 2026-07-17: OpenLEX/
 > ISAP, wersja przepisów od 29.01.2026 r.
 
+⚠️ Przepis przejściowy (art. 81 ust. 1–2 ustawy Dz.U. 2020 poz. 1086): do kar prawomocnie
+orzeczonych przed 24.06.2020 stosuje się rozdział IX KK w brzmieniu DOTYCHCZASOWYM;
+poniższe zasady dotyczą kar prawomocnie orzeczonych po tym dniu.
+
 ### Przesłanka: realny zbieg przestępstw
 
 ```
@@ -238,7 +242,9 @@ Brzmienie pobierz z ELI przed sporządzeniem wniosku.
 
 ```
 □ Brak realnego zbiegu (drugie przestępstwo PO wyroku za pierwsze)
-□ Kary różnego rodzaju niepodlegające łączeniu
+□ Kary różnego rodzaju niepodlegające łączeniu (NIE dotyczy pozbawienia i ograniczenia
+  wolności: te się łączy, miesiąc ograniczenia = 15 dni pozbawienia — art. 87 § 1; możliwe
+  orzeczenie obu kar łącznych jednocześnie — art. 87 § 2)
 □ UWAGA: wykonanie kary w całości lub w części NIE wyłącza wyroku łącznego (art. 91a)
 □ Wyrok obejmuje wykroczenie (odrębny reżim KW — brak kary łącznej
   między przestępstwem a wykroczeniem)
@@ -281,7 +287,8 @@ czynu zabronionego o ZNACZNEJ SPOŁECZNEJ SZKODLIWOŚCI, w związku z:
   - chorobą psychiczną, LUB
   - upośledzeniem umysłowym
 
-§1 — sprawca niepoczytalny w czasie czynu (art. 31 §1 — patrz BLOK K)
+§1 — sprawca niepoczytalny w czasie czynu (art. 31 §1; nie dotyczy
+     zawinionego odurzenia, które sprawca przewidywał albo mógł przewidzieć — art. 31 §3)
      → sąd ORZEKA pobyt w zakładzie (obligatoryjnie przy spełnieniu
      przesłanki prawdopodobieństwa)
 §2 — sprawca skazany na bezwzględne pozbawienie wolności/dożywocie,

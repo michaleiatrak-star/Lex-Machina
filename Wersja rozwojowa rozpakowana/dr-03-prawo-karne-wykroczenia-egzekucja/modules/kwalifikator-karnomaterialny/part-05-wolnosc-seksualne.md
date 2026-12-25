@@ -137,7 +137,8 @@ BEZ ważnej zgody osoby pokrzywdzonej?
 └─ MAŁOLETNI PONIŻEJ LAT 15 (niezależnie od zgody/braku przemocy)
     → ART. 200 §1 KK — seksualne wykorzystanie małoletniego — ⛔ zgoda
       małoletniego poniżej 15 lat jest PRAWNIE NIESKUTECZNA — nie wyłącza
-      przestępstwa
+      przestępstwa; kara 2–15 lat PW; przy stosunku zależności (piecza) lub
+      krytycznym położeniu dolna granica zwiększona o połowę (§1, 3 i 4 — art. 200 §6)
     → ART. 200a KK — elektroniczna korupcja seksualna małoletniego
       (nawiązanie kontaktu online w celu seksualnego wykorzystania)
     → ART. 200b KK — propagowanie pedofilii
@@ -219,7 +220,9 @@ Opinia biegłych obowiązkowa (art. 22a ustawy o RSPTS — patrz niżej): w
   w zbiegu z przestępstwem seksualnym na jego szkodę.
 Przesłuchanie małoletniego pokrzywdzonego/świadka: tryb szczególny (nagranie,
   udział psychologa, jednorazowość przesłuchania) — podstawa karna: art. 185a–185b
-  KPK (przesłuchuje sąd, w 14 dni od wpływu wniosku); pomocniczo shared/PRZESLUCHANIE-
+  KPK (przesłuchuje sąd, w 14 dni od wpływu wniosku); art. 185a z mocy prawa do 15 lat,
+  powyżej — przy obawie negatywnego wpływu (§ 4), a pokrzywdzeni z art. 197–199 KK
+  od 15 lat, także dorośli — art. 185c KPK; pomocniczo shared/PRZESLUCHANIE-
   SWIADKOW-KPC.md i moduły dot. ochrony małoletnich w postępowaniu.
 Osoba niepełnosprawna intelektualnie jako ofiara: patrz
   prawo-polskie-v2/krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md — ocena zdolności

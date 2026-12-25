@@ -299,6 +299,9 @@ TRYB i ODWOŁANIE:
   ⚠️ ZASADA: odwołanie w terminie WSTRZYMUJE decyzję (art. 130 § 2 KPA). WYJĄTEK: rygor
     natychmiastowej wykonalności, obowiązkowy przy art. 102 ust. 1 pkt 1a, 4, 5, 7, 9, 10
     i 11 u.k.p. → wniosek do SKO z art. 135 KPA; po skardze — art. 61 § 2–3 PPSA
+  ⚠️ WYJĄTEK — stan wyższej konieczności: zatrzymania za prędkość i nadmiar osób nie stosuje się,
+    gdy kierujący uchylał bezpośrednie niebezpieczeństwo nieuniknione inaczej, a dobro ratowane było
+    cenniejsze (art. 102 ust. 1aa u.k.p. — pkt 4 i 5; art. 135 ust. 3 PRD — ust. 1 pkt 2)
 ```
 
 ---
@@ -311,6 +314,9 @@ NOWE PRZESŁANKI OD 2026 (Dz.U. 2025 poz. 1676 — weryfikuj daty wejścia w ży
     od 3.03.2026)
   → Pierwszy rok: >20 pkt; okres próbny: przestępstwo drogowe, trzy wykroczenia albo
     naruszenie zakazu z art. 91 ust. 4 lub 5 (pkt 3, stosowany od 4.09.2026)
+  → Także poza nowym okresem próbnym: przestępstwo drogowe albo trzy wykroczenia z katalogu w ciągu
+    2 lat od wydania pierwszego pj, stwierdzone prawomocnie → cofnięcie na wniosek komendanta
+    wojewódzkiego Policji (art. 18 pkt 2 lit. b ustawy Dz.U. 2021 poz. 2328)
   + Dotychczasowe: zakaz sądowy, orzeczenie lekarskie/psychologiczne, brak egzaminu
 
 SKUTKI COFNIĘCIA:
@@ -343,6 +349,7 @@ PRZYWRÓCENIE (art. 103 ust. 3 u.k.p.):
 PROBLEM                              TRYB                    ORGAN          TERMIN
 ──────────────────────────────────────────────────────────────────────────────────
 Mandat → odmowa                     Wniosek o ukaranie      SR             policja kieruje
+Mandat prawomocny (tylko art. 101 KPW) Wniosek o uchylenie  SR             7 dni od uprawomocnienia ⚡
 Wyrok nakazowy                      Sprzeciw                SR             7 dni od doręczenia ⚡
 Decyzja starosty (art. 102/103)     Odwołanie               SKO            14 dni od doręczenia
 Decyzja SKO                         Skarga                  WSA            30 dni od doręczenia

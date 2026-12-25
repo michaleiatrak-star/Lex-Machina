@@ -53,7 +53,8 @@ KRYTERIUM DOCHODOWE (art. 8 ustawy, podstawa: rozporządzenie RM z
   okresowy/celowy pod warunkiem zwrotu (art. 41); zdarzenie losowe i klęska — zasiłek
   celowy niezależnie od dochodu (art. 40)
 
-PRZESŁANKA MATERIALNA (art. 7): dochód poniżej kryterium ORAZ
+PRZESŁANKA MATERIALNA (art. 7 i 8): przy świadczeniach PIENIĘŻNYCH dochód nieprzekraczający
+kryterium (wyjątki m.in. art. 40 i 41; interwencja kryzysowa bez względu na dochód — art. 47 ust. 2) ORAZ
 wystąpienie co najmniej JEDNEGO z powodów z art. 7 pkt 2–15 lub innych okoliczności
 uzasadniających pomoc (m.in. sieroctwo, bezdomność, bezrobocie, niepełnosprawność, długotrwała
 lub ciężka choroba, przemoc domowa, bezradność, alkoholizm lub narkomania, zdarzenie losowe)

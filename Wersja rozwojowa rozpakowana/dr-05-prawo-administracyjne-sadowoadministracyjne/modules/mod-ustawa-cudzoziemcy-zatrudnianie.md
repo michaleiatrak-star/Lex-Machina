@@ -147,7 +147,9 @@ Ten moduł pokrywa **zezwolenia na pracę cudzoziemców** (ustawa Dz.U. 2025 poz
 ELEKTRONIZACJA: wszystkie wnioski WYŁĄCZNIE przez praca.gov.pl
 Organ: Wojewoda właściwy ze względu na siedzibę podmiotu (przy delegowaniu — art. 40 ust. 4–5:
          siedziba podmiotu przyjmującego albo główne miejsce pracy); odwołanie: minister
-         właściwy do spraw pracy (art. 7 ust. 3); ponaglenie z art. 37 KPA wyłączone (art. 7 ust. 4)
+         właściwy do spraw pracy (art. 7 ust. 3), składane WYŁĄCZNIE przez system praca.gov.pl —
+         złożone inaczej (papierowo) jest niedopuszczalne (art. 8 ust. 4; awaria systemu: 7 dni po dniu jej
+         usunięcia, ust. 5); ponaglenie z art. 37 KPA wyłączone (art. 7 ust. 4)
        Starosta (zezwolenie sezonowe S)
 
 RODZAJE ZEZWOLEŃ (art. 6 ust. 1 ustawy 2025/621; litery A/B/C/D/S to nazewnictwo dawnych przepisów):
@@ -156,7 +158,9 @@ RODZAJE ZEZWOLEŃ (art. 6 ust. 1 ustawy 2025/621; litery A/B/C/D/S to nazewnictw
   → Organ: wojewoda właściwy wg siedziby podmiotu; wniosek elektronicznie (praca.gov.pl)
   → Dawny test rynku pracy (informacja starosty) nie jest warunkiem w tej ustawie;
     przesłanki odmowy — art. 13 i przepisy szczególne rozdziału
-  → Umowa pisemna przed dopuszczeniem do pracy (art. 5)
+  → Umowa pisemna przed dopuszczeniem do pracy (art. 5); umowę w języku polskim przekaż przez system organowi,
+    który wydał zezwolenie, PRZED powierzeniem pracy (art. 17 ust. 1 pkt 2; przy oświadczeniu — art. 68 ust. 1
+    pkt 2); brak: grzywna od 1000 zł do 3000 zł (art. 84 ust. 6)
 
 2. Pełnienie funkcji w zarządzie, reprezentowanie lub prowadzenie spraw spółki, prokura (art. 35)
 
@@ -245,7 +249,7 @@ KARY DLA PRACODAWCY za nielegalne zatrudnienie:
 | Wiza D cel pkt 13 (badania) | TAK | Swobodny dostęp do rynku pracy (art. 3 ust. 1 pkt 14) |
 | Wiza D cel pkt 12 (dydaktyczny) | TYLKO z zezwoleniem / oświadczeniem albo zwolnieniem | Art. 3 ust. 3 pkt 1; zwolnienia: rozp. Dz.U. 2025 poz. 1620 |
 | Wiza C lub D cele 3–10, 12–13b, 17–21, 23–24b | TYLKO z zezwoleniem / oświadczeniem albo zwolnieniem | Art. 3 ust. 3 pkt 1 nie odróżnia wizy Schengen od krajowej; cel 23: zwolnienie w § 1 pkt 25 rozp. Dz.U. 2025 poz. 1620 |
-| Wiza C lub D cele 1, 2, 11, 14, 15, 16, 22, 25 | NIE | Poza katalogiem art. 3 ust. 3 pkt 1 |
+| Wiza C lub D cele 1, 2, 11, 14, 15, 16, 22, 25 | NIE na podstawie zezwolenia / oświadczenia; TAK tylko w przypadku zwolnienia | Poza katalogiem art. 3 ust. 3 pkt 1; zwolnienia: art. 3 ust. 6 i rozp. Dz.U. 2025 poz. 1620 |
 | Pobyt nielegalny / po upływie tytułu | NIE | Kara dla pracodawcy min. 3 000 zł/osobę |
 
 > **Reguła praktyczna dla pracodawcy:** Przed zatrudnieniem skopiuj i sprawdź:

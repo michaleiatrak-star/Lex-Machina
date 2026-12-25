@@ -129,12 +129,13 @@ wojewódzkie Gdańsk/Szczecin/Warszawa, legalhr.pl), Rząd 1/2B.
   unieważnienie. Przekształcenie statusu na zezwolenie na pobyt
   czasowy następuje Z MOCY PRAWA dopiero z DNIEM ODBIORU karty
 
-⭐⭐ CZTERY przypadki sankcji "pozostawienie bez rozpoznania" (⭐
+⭐⭐ TRZY przypadki wadliwego wniosku i ich skutki (⭐
   praktyczna checklista przy analizie wniosku klienta):
   1) wniosek papierowy złożony PO uruchomieniu MOS (data wpływu po
      26.04.2026, niezależnie od daty stempla)
   2) wniosek przez MOS dla sprawy objętej WYJĄTKIEM (powinna być
-     papierowa — np. ICT, łączenie rodzin przy pobycie za granicą)
+     papierowa — np. ICT, łączenie rodzin przy pobycie za granicą) — zły tryb,
+     ale sankcji z art. 106c ust. 5 ustawa z nim nie wiąże
   3) ⚠️ odrębny skutek — UMORZENIE postępowania (art. 106i ust. 1), gdy
      cudzoziemiec mimo wezwania nie stawił się osobiście, nie złożył odcisków
      palców lub wzoru podpisu albo nie okazał dokumentu podróży (termin

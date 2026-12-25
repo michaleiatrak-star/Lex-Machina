@@ -203,7 +203,8 @@ TYLKO CZĘŚCIĄ wymogu, NIE całością
 □ Art. 16 KKS MOŻE być PODSTAWĄ apelacji — jeśli SĄD I instancji
   BŁĘDNIE nie uwzględnił skuteczności czynnego żalu; W OSTATECZNOŚCI
   możliwa KASACJA (art. 519 KPK; na korzyść tylko przy karze pozbawienia
-  wolności bez zawieszenia, chyba że uchybienie z art. 439 — art. 523 KPK)
+  wolności bez zawieszenia, chyba że uchybienie z art. 439 — art. 523 KPK);
+  w sprawie o WYKROCZENIE skarbowe kasację wnosi wyłącznie PG albo RPO (art. 167a KKS)
 □ ⭐ WYŁĄCZENIE zakresowe: PRZEPISEM tym NIE SĄ objęte zachowania z
   art. 79 ustawy o RACHUNKOWOŚCI — TE NIE SĄ ani przestępstwami
   skarbowymi, ani wykroczeniami skarbowymi (KKS dotyczy WYŁĄCZNIE

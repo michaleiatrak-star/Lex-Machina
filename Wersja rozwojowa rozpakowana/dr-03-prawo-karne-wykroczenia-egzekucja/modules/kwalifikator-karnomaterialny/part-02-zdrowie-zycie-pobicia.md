@@ -60,6 +60,8 @@ JAK POWAŻNY JEST USZCZERBEK?
 │        Tryb: z urzędu
 │        Nieumyślnie (§1 lub §2) → art. 157 §3: grzywna / ograniczenie wolności / do roku PW;
 │        osoba najbliższa — ściganie §3 na jej wniosek (§5)
+│        Skutek do 7 dni (§2 lub §3) → z oskarżenia prywatnego, chyba że pokrzywdzonym
+│        jest osoba najbliższa zamieszkująca wspólnie ze sprawcą (§4)
 │
 └─ Ciężki uszczerbek (utrata zmysłu, kalectwo, choroba nieuleczalna, zagrożenie życia)
     └─ → ART. 156 §1 KK — CIĘŻKI USZCZERBEK

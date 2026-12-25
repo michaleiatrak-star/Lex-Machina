@@ -99,8 +99,8 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
   chyba że przebywa POZA placówką dłużej niż 2 tygodnie w miesiącu
   (art. 75 ust. 4)
 □ ⭐ WYŁĄCZENIE dla RENTY SOCJALNEJ: osoby pobierające RENTĘ SOCJALNĄ
-  (finansowaną z BUDŻETU PAŃSTWA, nie z FUS) NIE MOGĄ otrzymać dodatku
-  pielęgnacyjnego z ZUS — przysługuje im zasiłek pielęgnacyjny
+  (finansowaną z BUDŻETU PAŃSTWA, nie z FUS) NIE MOGĄ z jej tytułu otrzymać dodatku
+  pielęgnacyjnego z ZUS (chyba że mają też prawo do renty rodzinnej z FUS — art. 75 ust. 1 ustawy o FUS) — przysługuje im zasiłek pielęgnacyjny
   z gminy, a przy niezdolności do samodzielnej egzystencji także DODATEK
   DOPEŁNIAJĄCY z ZUS (art. 6a ustawy o rencie socjalnej, t.j. 2026/377)
 □ ODWOŁANIE od niekorzystnego orzeczenia lekarza orzecznika: SPRZECIW
@@ -134,8 +134,8 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
   każdej uprawnionej osobie z osobna
 □ WYŁĄCZENIE: umieszczenie w instytucji zapewniającej całodobowe
   utrzymanie (ust. 5) oraz dodatek pielęgnacyjny (ust. 6)
-□ WYŁĄCZENIE: NIE PRZYSŁUGUJE, jeśli osobie za granicą przysługują
-  świadczenia NA POKRYCIE wydatków związanych z PIELĘGNACJĄ — chyba
+□ WYŁĄCZENIE: NIE PRZYSŁUGUJE, jeśli CZŁONKOM RODZINY przysługują za granicą
+  świadczenia NA POKRYCIE wydatków związanych z PIELĘGNACJĄ tej osoby (ust. 5a) — chyba
   że przepisy o KOORDYNACJI systemów zabezpieczenia społecznego lub
   dwustronne umowy stanowią inaczej
 □ PROCEDURA: wniosek do OPS z dołączoną KOPIĄ orzeczenia o
@@ -247,7 +247,7 @@ Karta parkingowa dla niepełnosprawnych | mod-UDP-strefy-platnego-parkowania.md 
 □ Czy klient mówiąc o "dodatku rehabilitacyjnym" ma na myśli
   ŚWIADCZENIE REHABILITACYJNE (po zasiłku chorobowym) czy coś innego —
   DOPYTAJ o kontekst (czy był na zwolnieniu chorobowym, ile dni)
-□ Czy klient pobiera RENTĘ SOCJALNĄ — jeśli tak, NIE przysługuje mu
+□ Czy klient pobiera RENTĘ SOCJALNĄ — jeśli tak i nie ma prawa do renty rodzinnej z FUS, NIE przysługuje mu
   dodatek pielęgnacyjny z ZUS, tylko zasiłek pielęgnacyjny z gminy
 □ Czy sprawa dotyczy "świadczenia wyrównawczego" — USTAL, KTÓRY z
   DWÓCH niezwiązanych ze sobą wariantów ma zastosowanie (opiekun

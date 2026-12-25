@@ -60,7 +60,7 @@ KROK 2: Skarga do WSA na bezczynność / przewlekłość (art. 3 §2 pkt 8 PPSA)
     wymierzyć GRZYWNĘ organowi + przyznać SUMĘ PIENIĘŻNĄ stronie
     ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — poprzednia wersja
     miała błędnie "do 1 000 zł". To DWIE RÓŻNE kwoty na PODSTAWIE
-    ART. 154 §6 PPSA (nie kwota organu rozpatrującego ponaglenie —
+    ART. 149 §2 PPSA, w wysokości z art. 154 §6 PPSA (nie kwota organu rozpatrującego ponaglenie —
     TEN nie ma własnego uprawnienia do grzywny/sumy, jedynie
     wskazuje termin i stwierdza przewlekłość w 7 dniach, patrz KROK 1):
       • GRZYWNA (dla organu, na rzecz Skarbu Państwa) — do 10-KROTNOŚCI

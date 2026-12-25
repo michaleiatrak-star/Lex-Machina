@@ -85,6 +85,8 @@ zachowanie — to różnica od art. 212)?
 ⛔ ZASADA: art. 212 i art. 216 KK to przestępstwa PRYWATNOSKARGOWE
 (art. 212 §4, art. 216 §5) — pokrzywdzony sam wnosi i popiera oskarżenie
 (prywatny akt oskarżenia do sądu, nie zawiadomienie do prokuratury).
+Może też złożyć ustną lub pisemną skargę na Policji, która zabezpiecza dowody
+i przesyła ją do sądu (art. 488 § 1 KPK).
 
 BRAK WYJĄTKU dla funkcjonariusza publicznego w art. 212 i 216. Prokurator może
 wszcząć sprawę lub do niej wstąpić, gdy wymaga tego ochrona praworządności lub
@@ -120,8 +122,7 @@ częstych nowelizacji, sprawdzaj datę czynu.
   elektroniczne, anonimowość sprawcy) → `mod-KK-cyberprzestepstwa-szczegolowy.md`
   (NIE dubluj tu treści o specyfice online).
 - Znieważenie funkcjonariusza publicznego (art. 226) — odrębny reżim,
-  ściganie z urzędu → poza zakresem tego modułu, do rozważenia jako
-  kandydat na kolejną sesję.
+  ściganie z urzędu → `mod-KK-art222-226-ochrona-funkcjonariusza.md`.
 - Naruszenie dóbr osobistych na gruncie cywilnym (art. 23-24 KC) jako
   równoległa ścieżka ochrony, niezależna od odpowiedzialności karnej →
   DR-02 (prawo cywilne).

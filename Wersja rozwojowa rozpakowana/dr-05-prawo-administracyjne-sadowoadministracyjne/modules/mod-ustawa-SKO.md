@@ -124,7 +124,9 @@ Orzekanie: 3-osobowy skład
   → przewodniczy prezes lub etatowy członek kolegium (art. 18 ust. 1 ustawy o SKO)
   → pozostali: członkowie etatowi albo pozaetatowi
 
-Wyłączenie członka: art. 24 KPA — te same zasady co dla pracownika organu
+Wyłączenie członka: art. 24 § 1 i 3 w zw. z art. 27 § 1 KPA; ponadto członek, który brał udział w wydaniu decyzji
+  objętej wnioskiem o ponowne rozpatrzenie sprawy, jest wyłączony z jego rozpoznania (art. 27 § 1a) —
+  naruszenie to podstawa wznowienia (art. 145 § 1 pkt 3)
 Prezes SKO: nadzór organizacyjny; etatowy; powoływany przez Prezesa RM na wniosek zgromadzenia ogólnego spośród 2 kandydatów; kadencja 6 lat (art. 5)
 ```
 

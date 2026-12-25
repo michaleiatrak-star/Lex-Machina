@@ -51,6 +51,9 @@ dokumentu jako autentycznego (niekoniecznie sam go fałszując)?
 │  autentyczny (np. żart, wzór szkoleniowy nigdy nie użyty) → BRAK
 │  przestępstwa z art. 270 (element celu jest znamieniem koniecznym —
 │  SN uchylał wyroki za pominięcie tego w opisie czynu)
+│  ⚠️ Wzór/żart o cechach dokumentu PUBLICZNEGO: wytworzenie, oferowanie, zbycie,
+│  przechowywanie w celu zbycia repliki → art. 58 ustawy o dokumentach publicznych
+│  (Dz.U. 2026 poz. 1208) — do 2 lat PW
 │
 └─ TAK → SPRAWDŹ WARIANT
    │
@@ -173,6 +176,8 @@ uczestnictwo w spółce (akcja, obligacja, weksel, list zastawny)?
 │  przechowywanie/przewożenie/przesyłanie/pomoc w zbyciu lub ukryciu W TYM
 │  CELU
 │   → ART. 310 §2 KK — pozbawienie wolności OD ROKU DO LAT 10
+│   ⚠️ Sprawca sam otrzymał falsyfikat jako prawdziwy i puścił go w obieg
+│   → ART. 312 KK — grzywna / ograniczenie wolności / do roku PW
 │
 ├─ WYPADEK MNIEJSZEJ WAGI
 │   → ART. 310 §3 KK — sąd MOŻE zastosować nadzwyczajne złagodzenie kary
@@ -185,9 +190,9 @@ uczestnictwo w spółce (akcja, obligacja, weksel, list zastawny)?
 identyfikacyjnego, daty produkcji/przydatności towaru) — inny rozdział,
 inne dobro chronione (uczciwość obrotu gospodarczego, nie pieniądz).
 ⚠️ Pieniądz BEZGOTÓWKOWY (zapis na koncie) nie może być "podrobiony" w
-sensie fizycznym — przedmiotem czynu może być tu co najwyżej NOŚNIK
-(np. sfałszowana karta), co często prowadzi do kwalifikacji z innych
-przepisów (oszustwo komputerowe art. 287 KK, przestępstwa kartowe).
+sensie fizycznym — przedmiotem czynu może być tu co najwyżej NOŚNIK.
+Podrobiona lub przerobiona karta płatnicza to „inny środek płatniczy” z art. 310
+§1 KK (SN, V KK 39/03, 7.10.2003); inne czyny bez fałszu nośnika — m.in. art. 287 KK.
 ```
 
 ---

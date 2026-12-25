@@ -17064,7 +17064,7 @@
    "wartosci": 50
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-02-zdrowie-zycie-pobicia.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "11",
@@ -17119,8 +17119,8 @@
    },
    "otwarte": 0,
    "porownane": 17,
-   "sha": "6ad6bf4e09c2",
-   "wartosci": 30
+   "sha": "a83e89d88b2c",
+   "wartosci": 31
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-03-oszustwa-gospodarcze.md": {
    "data": "2026-12-23",
@@ -17276,7 +17276,7 @@
    "wartosci": 35
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-05-wolnosc-seksualne.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "1",
@@ -17354,8 +17354,8 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "45fb97639e4a",
-   "wartosci": 42
+   "sha": "54df5e63a774",
+   "wartosci": 44
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-06-zorganizowana-nienawisc-deepfake.md": {
    "data": "2026-12-25",
@@ -17460,7 +17460,7 @@
    "wartosci": 25
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-07-kontratypy-zbieg-sankcje.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "106",
@@ -17490,6 +17490,7 @@
      "76",
      "85",
      "86",
+     "87",
      "88",
      "89",
      "89a",
@@ -17549,9 +17550,9 @@
     "sha": "83d8f02cc27d"
    },
    "otwarte": 0,
-   "porownane": 11,
-   "sha": "4a5d5565555b",
-   "wartosci": 39
+   "porownane": 12,
+   "sha": "53f497f55993",
+   "wartosci": 40
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-08-referencje-master-lista.md": {
    "data": "2026-12-25",
@@ -18637,7 +18638,7 @@
    "wartosci": 5
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art212-216-przeciwko-czci.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "101",
@@ -18652,6 +18653,7 @@
      "213",
      "216",
      "226",
+     "488",
      "60"
     ]
    },
@@ -18678,7 +18680,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "ebd8aa089b34",
+   "sha": "989b8b089cf0",
    "wartosci": 1
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art222-226-ochrona-funkcjonariusza.md": {
@@ -19194,7 +19196,7 @@
    "wartosci": 25
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art270-310-falszerstwa-dokumentow.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/633": [
      "62",
@@ -19214,7 +19216,8 @@
      "287",
      "297",
      "306",
-     "310"
+     "310",
+     "312"
     ]
    },
    "odczyt": {
@@ -19252,9 +19255,9 @@
     "sha": "24112eb684c0"
    },
    "otwarte": 0,
-   "porownane": 32,
-   "sha": "24112eb684c0",
-   "wartosci": 41
+   "porownane": 33,
+   "sha": "45316d4d638e",
+   "wartosci": 42
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art278-295-przestepstwa-przeciwko-mieniu.md": {
    "data": "2026-12-23",
@@ -21538,7 +21541,7 @@
    "wartosci": 7
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KPK-wspolpraca-miedzynarodowa-karna.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/633": [
      "20",
@@ -21630,7 +21633,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "99cc39921f51",
+   "sha": "4409c8ed9d77",
    "wartosci": 4
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KPK-zazalenie-umorzenie-subsydiarny-nakazowe-odszkodowanie.md": {
@@ -23465,7 +23468,7 @@
    "wartosci": 58
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-PRD-prawo-jazdy-punkty-karne.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/1251": [
      "1",
@@ -23529,6 +23532,7 @@
     ],
     "DU/2026/1336": [
      "1",
+     "101",
      "102",
      "103",
      "104",
@@ -23748,17 +23752,18 @@
    },
    "otwarte": 0,
    "porownane": 20,
-   "sha": "e88133784e52",
-   "wartosci": 66
+   "sha": "854d9f8e76e4",
+   "wartosci": 68
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-czynny-zal-KK-KKS-samooskarzenie.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/633": [
      "127",
      "13",
      "15",
      "16",
+     "167a",
      "168",
      "16a",
      "16b",
@@ -23830,7 +23835,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "f4817e21961c",
+   "sha": "071a9584e57b",
    "wartosci": 0
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-dobrowolne-poddanie-sie-karze-KPK.md": {
@@ -24525,7 +24530,7 @@
    "wartosci": 0
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-nielegalny-pobor-mediow.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1342": [
      "107a",
@@ -24596,7 +24601,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "03758055914a",
+   "sha": "e162b49f0de3",
    "wartosci": 16
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-podmiana-czesci-naprawa-oszustwo.md": {
@@ -27720,7 +27725,7 @@
    "wartosci": 0
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-dodatek-pielegnacyjny-swiadczenie-rehabilitacyjne-wyrownawcze.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1533": [
      "139",
@@ -27800,7 +27805,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "531f7f47c8eb",
+   "sha": "ff6ff6bc86a9",
    "wartosci": 16
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-emerytury-pomostowe.md": {
@@ -29533,12 +29538,13 @@
    "wartosci": 6
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-pomoc-spoleczna.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/639": [
      "37",
      "40",
      "41",
+     "47",
      "5",
      "7",
      "8"
@@ -29589,7 +29595,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "7330fec5af48",
+   "sha": "3e49d65821d4",
    "wartosci": 17
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-praca-tymczasowa.md": {
@@ -33485,10 +33491,11 @@
    "wartosci": 1
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-SKO.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2018/570": [
      "17",
+     "24",
      "5"
     ],
     "DU/2025/1691": [
@@ -33496,18 +33503,23 @@
      "129",
      "138",
      "139",
+     "145",
      "157",
      "17",
      "233",
      "24",
+     "27",
      "35",
      "37",
      "5"
     ],
     "DU/2026/143": [
      "139",
+     "145",
      "17",
      "233",
+     "24",
+     "27",
      "3",
      "5",
      "52",
@@ -33565,16 +33577,17 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "51900d67a26e",
+   "sha": "11f4bf5c5147",
    "wartosci": 10
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-cudzoziemcy-zatrudnianie.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1603": [
      "114",
      "13",
      "15",
+     "17",
      "18",
      "19",
      "22",
@@ -33587,8 +33600,10 @@
      "5",
      "6",
      "61",
+     "68",
      "7",
      "70",
+     "8",
      "84"
     ]
    },
@@ -33806,12 +33821,12 @@
     "sha": "1c69b284744d"
    },
    "otwarte": 0,
-   "porownane": 13,
-   "sha": "496a54276073",
-   "wartosci": 41
+   "porownane": 16,
+   "sha": "672a2f7a66f5",
+   "wartosci": 44
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-cudzoziemcy.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1079": [
      "10",
@@ -34309,7 +34324,7 @@
    },
    "otwarte": 0,
    "porownane": 40,
-   "sha": "4dc253704d24",
+   "sha": "1f27da48562d",
    "wartosci": 85
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-dostepnosc-niepelnosprawni.md": {
@@ -34633,7 +34648,7 @@
    "wartosci": 11
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-skargi-przewleklosc-dostep-sadu.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2023/1725": [
      "12",
@@ -34660,6 +34675,7 @@
     "DU/2026/143": [
      "12",
      "14",
+     "149",
      "15",
      "154",
      "17",
@@ -34723,7 +34739,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "9b34b1126aa5",
+   "sha": "c2c2ed537da6",
    "wartosci": 12
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-sygnalisci.md": {

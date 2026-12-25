@@ -34,6 +34,8 @@ uczestniczących państw.
   współpraca)
 - Rozporządzenie (UE) 2018/1805 — wzajemne uznawanie nakazów zabezpieczenia
   i nakazów konfiskaty; stosowane wprost od 19.12.2020
+- Rozporządzenie (UE) 2023/1543 — europejski nakaz wydania i europejski nakaz zabezpieczenia
+  dowodów elektronicznych, kierowane wprost do usługodawcy; stosowane od 18.08.2026
 
 ## Struktura KPK Dział XIII — mapa rozdziałów
 
@@ -44,8 +46,8 @@ Rozdz. 62 — Pomoc prawna i doręczenia (art. 585-589f; wspólny zespół
 Rozdz. 62a-62b — Zatrzymanie dowodów i zabezpieczenie mienia w UE (od art. 589g);
   mienie wobec państw związanych rozp. (UE) 2018/1805 — to rozporządzenie
 Rozdz. 62c-62d — EUROPEJSKI NAKAZ DOCHODZENIOWY (END) — dowód w innym
-  państwie UE uzyskuje się END, nie wnioskiem o pomoc prawną (PL wydaje:
-  od art. 589w; wykonanie w PL: od art. 589ze)
+  państwie UE uzyskuje się END, nie wnioskiem o pomoc prawną, chyba że END nie
+  ma w tym państwie zastosowania — art. 589w § 1 (PL wydaje: od art. 589w; wykonanie w PL: od art. 589ze)
 Rozdz. 63 — Przejęcie i przekazanie ścigania (art. 590-592)
 Rozdz. 64 — EKSTRADYCJA CZYNNA: wniosek PL o wydanie (art. 593-601)
 Rozdz. 65 — EKSTRADYCJA BIERNA: wydanie na wniosek państwa obcego
