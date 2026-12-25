@@ -1,5 +1,6 @@
 # CHANGELOG — dr-06-podatki-finanse-publiczne-aml
 
+- 3.99.62 (2026-12-25): Hasła spraw w pięciu modułach: czas pracy, rachunkowość, prawo budowlane, planowanie przestrzenne, ewidencja ludności
 - 3.99.61 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
 - 3.99.60 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 3.99.59 (2026-12-24): 2026/1762 przeczytana dla modułów podatkowych; wiersz Prawa dewizowego (zmiana od 2027-01-11)

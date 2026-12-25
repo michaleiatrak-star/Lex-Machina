@@ -2,7 +2,7 @@
 a5ab2b64a124f9eb9091b21beec21481f4c33b4d98cc576b39820d431247e7e7  ./MAPA-AKTOW.md
 0604a8936d79e921598228637e5d05eb595e0e17adf071ee192eee13ef648889  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-47d04a719ab60944787daf225b3cf19eb967aefc16c29d5017539cbaf09c49ef  ./SKILL.md
+324d7e57d7c9b55287d4c7aa42c080e74344c5516630b352c5fe731fe185751d  ./SKILL.md
 c8231c96ec0e743715e453ea205a5d1ec694476c5337b62f642263de18e9da89  ./WZORY-URZEDOWE.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
@@ -12,7 +12,7 @@ c0ec00f62129299e45b517325a77021a2430e695de608b20688575ada764ff3c  ./modules/mod-
 78e7b5eeb22cc56ca72ada98e35aa35e2bf0f6fd9baa5f33f00f1fcf10165a5d  ./modules/mod-KP-current-state-COV.md
 4df8f8649788b339b1063705750fefafac88baf019c19762c8b7b2aef7c19647  ./modules/mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc.md
 e91904587c54aa9736366d508ea58f6ccb5a5aa29e4fc3a5591adc628b304b32  ./modules/mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie.md
-b51559da14c655a184899cb9dae2f68b3c1e7b00f2e483ed242c10562503ce39  ./modules/mod-KP-dzial-VI-czas-pracy.md
+379c4b7f3f5e0e2ef56a9b83f01d81295402140798db2a29dbd4cfeb50b1ca0b  ./modules/mod-KP-dzial-VI-czas-pracy.md
 04bf4358ffada85912b3322d3b934676e079db0e90e58f0de151f47031434330  ./modules/mod-KP-dzial-VII-urlopy-pracownicze.md
 b727bc0cd359f8bdc043d9c123fa1a9972aba1686b7a355b428c53b0972d2234  ./modules/mod-KP-dzial-VIII-rodzicielstwo.md
 3d7e1c4dfd7b05f5ebcc5d69b9d0c0f3e105b19b6065992600e026975c0e7620  ./modules/mod-KP-konflikt-interesow-rodzina-nepotyzm.md
@@ -63,5 +63,5 @@ ebe5533ca14b0d34e2c4d17291fbd23326f452938c706f0c912d2b983f85fd1e  ./modules/mod-
 fa85fa7beb2e6a11a1eddbc04a99663e139fe57c135a94f89f0d67613eeb5fc8  ./modules/mod-ustawa-zwolnienia-grupowe.md
 e9acd9f5d1dcec58ef3f90b9e99364ef809ad5ef7d9915409b672bc59f859514  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 20b5dd9b1d8f8c075c646b3d1371d9728d710d6ddd87d4dcf96e4267f7cd9d08  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-cbf107bbbe6cb181aee3d89b5980f1694428ede97e0b95b2e5611f1790613b55  ./references/CHANGELOG.md
+1aa785a65921ad99a2f2f064b5a386275ecde39997ef9d34fc8e47a9312b584a  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md

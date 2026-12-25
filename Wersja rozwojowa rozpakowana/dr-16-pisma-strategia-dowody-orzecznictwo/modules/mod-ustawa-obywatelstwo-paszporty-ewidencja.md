@@ -8,7 +8,7 @@
 
 **Stan prawny na dzień:** 2026-12-18 (t.j. i nowelizacje w nagłówku **Akt:**; zmiany późniejsze sprawdź w ELI).
 
-**Hasła spraw:** wymeldowanie, zameldowanie, meldunek, wymeldować byłego partnera, paszport, dowód osobisty, PESEL, obywatelstwo polskie, akt urodzenia z zagranicy, transkrypcja.
+**Hasła spraw:** wymeldowanie osoby, która wyprowadziła się z mieszkania, wymeldowanie, zameldowanie, meldunek, wymeldować byłego partnera, paszport, dowód osobisty, PESEL, obywatelstwo polskie, akt urodzenia z zagranicy, transkrypcja.
 
 ## Status modułu
 

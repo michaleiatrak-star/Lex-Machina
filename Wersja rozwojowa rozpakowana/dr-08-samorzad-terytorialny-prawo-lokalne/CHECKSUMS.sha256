@@ -2,12 +2,12 @@ a1aaec448d5eb8cdebb7579833cb8e166a4c49874a34a8ad126a2df41fd2960d  ./KATALOG-TJ.m
 66118f9e23201e69e898bb0a18889ba2167524d4d36b2f406d16a62094f269e7  ./MAPA-AKTOW.md
 687e3e36469ed053dad761ac32adaaf36eec02dfa06025f7fa1c1e7077d4bf94  ./MAPA-POKRYCIA.md
 5bb12ce059b79b514a3d11ba63efd201748c8e3a064a8f97bf576eace6a83782  ./PORTABILITY-MANIFEST.md
-c022d4a0bd5204d86b529b780e0e77a0581cdd61d491ea9a964e2a4344226e89  ./SKILL.md
+4f6131e3f0695a6e5827282a2cdcd86e58654ed9b35e022116ba6db06f31c22d  ./SKILL.md
 dfbd82b2f3718b3eba676744377bc605b44deb9cbe2e613da76bba1e41606489  ./WZORY-URZEDOWE.md
 5681f9c71bd5ec9f182f0618b4a75d9711a50f1d57cb6788f5a98b5b4603e99b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
 689cac29a7185eda62599974ce0966567e8ad3187a6b2e0173cd0b75b8af46b1  ./modules/mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa.md
-64c0f85482e7515acb630ade194429ea4761dd6e1981809539a74bad0402216c  ./modules/mod-MPZP-WZ-planowanie-przestrzenne.md
+89264aefa55831786824855c48ef62c8f96c90cc476583977ea8a9f48c26cd16  ./modules/mod-MPZP-WZ-planowanie-przestrzenne.md
 404c32f2867c2373cb4d214eb6f59b55ce367ee80002fe521b5be87617a20d5e  ./modules/mod-UDP-strefy-platnego-parkowania.md
 a6150c8942273ca277fe6a27de28d1ac7133703508d0c04dda181616960096bb  ./modules/mod-akty-porzadkowe-bezpieczenstwo-lokalne.md
 d07bba0513216c4b31d1a9c92ce2da4773269b6307437abf60a6bba3826de92c  ./modules/mod-dzienniki-urzedowe-BIP-publikacja.md
@@ -28,4 +28,4 @@ a55f9b1380dee406edda70b800bd0d2ad2bfd7aa430aaffd810e22c8d318f57d  ./modules/mod-
 23c85bc8dbb968fa4697fb6ac4d0d60419cd4db9467707481c71e031a1e6cd88  ./modules/mod-ustawa-zarzadzanie-kryzysowe.md
 05b7e4bfed31fd6ac876adf085c73d5eff82c45d5200ee56aeb19275b08be4de  ./modules/mod-wojewoda-administracja-rzadowa-current-state-COV.md
 692d9f8baca0a224c03bf1de40440254dced3a73b8f669393384bdbf685b0019  ./modules/mod-zwiazki-metropolitalne.md
-1b546bea5ad3323cf9de6b978ab224baa8d0763b4b569266b44eb153bca2d4e0  ./references/CHANGELOG.md
+fbecbf1e82c49d9874b081cccf3d2a459083b512e6d11f120507fc899b5d071b  ./references/CHANGELOG.md
