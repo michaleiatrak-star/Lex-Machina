@@ -78,7 +78,7 @@ PODSTAWA: art. 36a ustawy o kredycie konsumenckim (ukk) — WZÓR na
   → wzór (art. 36a ust. 1): MPKK = (K × 10%) + (K × n/R × 10%) dla okresu
     spłaty co najmniej 30 dni; krótszy niż 30 dni — MPKK = K × 5% (ust. 1a)
   → NIEZALEŻNIE od wzoru: pozaodsetkowe koszty NIE MOGĄ przekroczyć
-    **45%** CAŁKOWITEJ KWOTY KREDYTU (art. 36a ust. 2; dawne 100% — nieaktualne) — JEŚLI
+    **45%** CAŁKOWITEJ KWOTY KREDYTU (art. 36a ust. 2; umowy zawarte przed 18.12.2022 — dawny wzór 25% + 30% × n/R i pułap 100%, art. 10 ust. 1 Dz.U. 2022 poz. 2339) — JEŚLI
     umowa ZASTRZEGA koszty WYŻSZE — TA NADWYŻKA po prostu NIE NALEŻY
     SIĘ kredytodawcy (nieważność częściowa z mocy prawa, konsument
     NIE MUSI jej płacić); naruszenie art. 36a–36c otwiera też SANKCJĘ
@@ -137,7 +137,7 @@ UMOWA:
 
 SPRZEDAŻ ZASTAWU (art. 25–34):
   → dopiero po upływie 30 dni z art. 17, a najpóźniej 60 dni od terminu
-    spłaty; można wydłużyć na wniosek konsumenta o kolejne 60 (art. 26)
+    spłaty; można wydłużyć na wniosek konsumenta i za zgodą przedsiębiorcy o najwyżej kolejne 60 (art. 26 ust. 2)
   → AUKCJA ELEKTRONICZNA dla nieograniczonego kręgu, min. 5 dni — chyba że kwota pożyczki
     nie przekracza 500 zł (art. 27)
   → I aukcja: cena wywoławcza = wartość szacunkowa z umowy, a gdy całkowita kwota do spłaty

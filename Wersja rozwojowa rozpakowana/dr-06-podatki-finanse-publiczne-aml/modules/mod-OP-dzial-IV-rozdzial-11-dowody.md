@@ -101,6 +101,11 @@ definicje-podatkowe.md`. TEN moduł wypełnia etap DOWODOWY.
   decyzji na dowodzie, do którego strona nie miała dostępu przed
   wydaniem decyzji] jest PODSTAWOWYM zarzutem PROCESOWYM w odwołaniu,
   analogicznym do zasady czynnego udziału strony z KPA)
+  → ⛔ TERMINY: przed decyzją organ wyznacza stronie **7 DNI** na
+    wypowiedzenie się co do zebranego materiału (art. 200 § 1; wyjątki § 2;
+    przy art. 119a — 14 dni, § 3); o dowodzie z zeznań świadków, opinii
+    biegłych lub oględzin strona powinna być zawiadomiona co najmniej
+    **7 DNI** wcześniej (art. 190 § 1)
 ```
 
 ---
@@ -127,9 +132,9 @@ przepis tego modułu
   WYNIKA z zawartych w nich zapisów (⭐⭐⭐ SZCZEGÓLNY WALOR — mimo że
   art. 181 formalnie nadaje RÓWNĄ moc dowodową wszystkim wymienionym
   środkom, doktryna i orzecznictwo — np. NSA I FSK 863/09
-  [fragment uzasadnienia cytują kancelaria-skarbiec.pl i infor.pl, 2026-12-23;
-  CBOSA niedostępna; data 21.05.2010 wg tych stron, 28.05.2010 wg interpretacji
-  0112-KDIL1-1.4012.138.2020.1.JKU — sprawdź przed powołaniem] — potwierdzają,
+  z 21.05.2010 [pełny tekst: anylawyer.com, 2026-12-24; ksiąg nie można
+  pominąć bez uprzedniego stwierdzenia nierzetelności lub wadliwości w
+  sposób uregulowany prawem] — potwierdzają,
   że § 1 niżej daje księgom praktycznie WYŻSZĄ rangę: to podstawowy
   dowód, bo księgi PROWADZI SIĘ WŁAŚNIE "dla celów podatkowych")
 

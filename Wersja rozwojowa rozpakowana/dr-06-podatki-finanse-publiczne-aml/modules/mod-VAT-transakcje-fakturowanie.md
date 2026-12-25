@@ -406,7 +406,9 @@ istnienia DR-08)
       importowanych rozliczaną w procedurze z działu XII rozdz. 9
     [OD 2027-01-01: 2026/1270] ust. 1k — pkt 4 i 5 nie stosuje się do
       sprzedaży zwolnionej (art. 43 ust. 1, art. 113a ust. 1, przepisy z
-      art. 82 ust. 3)
+      art. 82 ust. 3); w art. 17 ust. 1 pkt 5, art. 22 ust. 1 pkt 5–6 i
+      art. 145e ust. 1 odpadają słowa „w systemie elektroenergetycznym” —
+      przepisy obejmą każdą dostawę energii elektrycznej
   □ ⭐ ust. 1a — jeżeli dostawca/usługodawca POSIADA stałe miejsce
     prowadzenia działalności w Polsce, to miejsce to NIE MOŻE brać
     udziału w tej konkretnej transakcji, aby odwrotne obciążenie

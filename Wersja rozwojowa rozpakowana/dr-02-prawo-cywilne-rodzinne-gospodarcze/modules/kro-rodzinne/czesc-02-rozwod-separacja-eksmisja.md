@@ -319,9 +319,10 @@ PRZESŁANKA EKSMISJI (art. 58 §2 zd. 2, wąska/wyjątkowa):
   □ Gdy JEDEN z małżonków SWOIM RAŻĄCO NAGANNYM POSTĘPOWANIEM
     UNIEMOŻLIWIA wspólne zamieszkiwanie
 
-⭐ ZAKRES (SN, wyrok II CKN 670/2000): przepis obejmuje WSZYSTKIE
-przypadki takiego zachowania i NIE UZALEŻNIA eksmisji od TYTUŁU
-PRAWNEGO do lokalu — można eksmitować NAWET współwłaściciela mieszkania.
+⭐ ZAKRES: art. 58 § 2 KRO nie uzależnia eksmisji od TYTUŁU PRAWNEGO do
+WSPÓLNEGO mieszkania — można eksmitować także współwłaściciela, ale nie małżonka
+wyłącznie uprawnionego (III CZP 73/08, niżej). ⛔ Wyroku II CKN 670/2000, dawniej tu
+powołanego, nie ma w bazie sn.pl ani w SAOS (2026-12-24) — nie powołuj.
 
 DOWODY KLUCZOWE: Niebieska Karta, notatki policyjne, zeznania świadków
 — BEZ tego sąd zwykle uznaje sprawę za "słowo przeciwko słowu" i oddala
@@ -329,9 +330,14 @@ wniosek.
 
 DWIE ŚCIEŻKI:
   WOLNA — eksmisja W WYROKU ROZWODOWYM — trwa tyle co cały proces
-  SZYBKA — zabezpieczenie w toku sprawy LUB ustawa antyprzemocowa
+  SZYBKA — zabezpieczenie w toku sprawy LUB wniosek do sądu o zobowiązanie
+    do opuszczenia mieszkania (art. 11a ustawy o przeciwdziałaniu przemocy
+    domowej, t.j. Dz.U. 2024 poz. 1673; postępowanie nieprocesowe, także bez
+    sprawy rozwodowej; sąd orzeka w miesiąc, art. 560⁵ KPC) LUB droga policyjna
     (Policja/ŻW może wydać natychmiastowy nakaz opuszczenia + zakaz
-    zbliżania się na 14 dni, przy zagrożeniu życia/zdrowia)
+    zbliżania się na 14 dni, przy zagrożeniu życia/zdrowia; po 14 dniach
+    traci moc, chyba że sąd przedłuży go zabezpieczeniem — złóż wniosek
+    przed upływem terminu, art. 755² KPC)
 
 SKUTEK przy WSPÓŁWŁASNOŚCI lokalu: eksmisja NIE POZBAWIA wyeksmitowanego
 tytułu prawnego (nadal współwłaściciel) — dotyczy WYŁĄCZNIE fizycznego
@@ -341,9 +347,12 @@ korzystania, nie własności.
 eksmisja PO rozwodzie NIE POWINNA zastępować rozstrzygnięcia z
 ODRĘBNEGO postępowania o PODZIAŁ MAJĄTKU — inaczej grozi niespójność
 orzeczeń.
-W wyroku rozwodowym NIE MOŻNA orzec eksmisji małżonka, którego
+W wyroku rozwodowym NIE MOŻNA orzec eksmisji małżonka WYŁĄCZNIE
+uprawnionego do mieszkania: ani wyłącznego WŁAŚCICIELA, ani tego, którego
 lokatorskie spółdzielcze prawo do lokalu jest MAJĄTKIEM OSOBISTYM
-(uchwała SN z 23.07.2008, III CZP 73/08).
+(uchwała SN z 23.07.2008, III CZP 73/08) — wyjątek od zasady „bez względu
+na tytuł prawny” wyżej. Przy przemocy zostaje wniosek z art. 11a ustawy
+o przeciwdziałaniu przemocy domowej.
 
 ALTERNATYWA: na zgodny wniosek stron, sąd może zamiast eksmisji orzec o
 FIZYCZNYM PODZIALE mieszkania lub przyznaniu go jednemu małżonkowi

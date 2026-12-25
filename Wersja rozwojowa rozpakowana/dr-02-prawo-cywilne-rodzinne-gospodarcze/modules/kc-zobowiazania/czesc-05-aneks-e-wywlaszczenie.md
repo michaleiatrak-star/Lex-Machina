@@ -26,6 +26,10 @@ WIELOŚĆ SPECUSTAW — KAŻDA Z WŁASNYMI ZASADAMI (⚠️ NIE ISTNIEJE JEDNA,
     inwestycje przeciwpowodziowe
   → Specustawa o CPK (Centralny Port Komunikacyjny) — lotnisko +
     towarzysząca infrastruktura kolejowa ("szprychy")
+  → Także m.in.: LINIE KOLEJOWE (ustawa o transporcie kolejowym, t.j. Dz.U.
+    2026 poz. 1324, art. 9o–9z: odszkodowanie ustala wojewoda, zaliczka 70% w 30 dni,
+    +5% za wydanie w 28 dni), SIECI PRZESYŁOWE (t.j. Dz.U. 2024 poz. 1199, art. 19 i 21),
+    LOTNISKA użytku publicznego (t.j. Dz.U. 2024 poz. 1464, art. 21–24)
   → Ustawa o gospodarce nieruchomościami — TRYB OGÓLNY (podstawowy),
     stosowany gdy BRAK specustawy dedykowanej danej inwestycji
 
@@ -46,6 +50,8 @@ WIELOŚĆ SPECUSTAW — KAŻDA Z WŁASNYMI ZASADAMI (⚠️ NIE ISTNIEJE JEDNA,
 
 ⭐ ZALICZKI — ISTOTNE RÓŻNICE MIĘDZY SPECUSTAWAMI (⚠️ brak
   jednolitego standardu, każda inwestycja ma WŁASNE zasady):
+  → Tryb ogólny (UGN): przy decyzji o niezwłocznym zajęciu — zaliczka **70%** odszkodowania
+    ustalonego w I instancji, na wniosek wywłaszczanego (art. 132 ust. 1b)
   → Specustawa DROGOWA: zaliczka **70%** odszkodowania ustalonego w I instancji, na wniosek, w 30 dni —
     TYLKO gdy decyzji ZRID nadano rygor natychmiastowej wykonalności (art. 12 ust. 4g i 5a)
   → Specustawa PRZECIWPOWODZIOWA: strona odwołująca się od decyzji o odszkodowaniu dostaje na

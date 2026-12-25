@@ -1060,24 +1060,24 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 <!-- migawka:start -->
 ## Migawka stanu prawnego systemu
 
-**Zamknięcie stanu systemu:** 2026-12-24 — najstarsza migawka dziedziny. Szczegóły i otwarte pozycje: sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone od daty migawki dziedziny włącznie (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).
+**Zamknięcie stanu systemu:** 2026-12-25 — najstarsza migawka dziedziny. Szczegóły i otwarte pozycje: sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone od daty migawki dziedziny włącznie (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).
 
 | Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
 |---|---|---:|---:|---:|
-| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-24 | 22 | 17 | 0 |
-| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-24 | 81 | 89 | 0 |
-| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-24 | 31 | 58 | 0 |
-| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-24 | 46 | 43 | 0 |
-| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-24 | 24 | 6 | 0 |
-| dr-06-podatki-finanse-publiczne-aml | 2026-12-24 | 49 | 124 | 0 |
-| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-24 | 19 | 24 | 0 |
-| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-24 | 33 | 38 | 0 |
-| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-24 | 55 | 78 | 0 |
-| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-24 | 56 | 64 | 0 |
-| dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-24 | 25 | 30 | 0 |
-| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-24 | 26 | 59 | 0 |
-| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-24 | 27 | 60 | 0 |
-| dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-24 | 10 | 12 | 0 |
-| dr-15-compliance-iso-governance-audyt | 2026-12-24 | 13 | 22 | 0 |
-| dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-24 | 18 | 25 | 0 |
+| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-25 | 22 | 17 | 0 |
+| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-25 | 81 | 89 | 0 |
+| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-25 | 31 | 58 | 0 |
+| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-25 | 46 | 43 | 0 |
+| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-25 | 24 | 6 | 0 |
+| dr-06-podatki-finanse-publiczne-aml | 2026-12-25 | 49 | 124 | 0 |
+| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-25 | 19 | 24 | 0 |
+| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-25 | 33 | 38 | 0 |
+| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-25 | 55 | 78 | 0 |
+| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-25 | 56 | 64 | 0 |
+| dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-25 | 25 | 30 | 0 |
+| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-25 | 26 | 59 | 0 |
+| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-25 | 27 | 60 | 0 |
+| dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-25 | 10 | 12 | 0 |
+| dr-15-compliance-iso-governance-audyt | 2026-12-25 | 13 | 22 | 0 |
+| dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-25 | 18 | 25 | 0 |
 <!-- migawka:koniec -->

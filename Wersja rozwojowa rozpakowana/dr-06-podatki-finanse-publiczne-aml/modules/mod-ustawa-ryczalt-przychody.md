@@ -22,7 +22,8 @@ web_search: "stawki ryczalt 2025 2026 PKD lista MF wykaz"
 5,5%:  Dzialalnosc wytworcza, roboty budowlane, przewoz ladunkow taborem > 2 t (pkt 6)
 8,5%:  Pozostale uslugi, edukacja, sprzedaz alkoholu > 1,5% w gastronomii (pkt 5)
 8,5% do 100 000 zl i 12,5% od nadwyzki: najem prywatny, zakwaterowanie, wynajem nieruchomosci,
-       B+R i inne z pkt 4
+       B+R i inne z pkt 4; malzonkowie, z ktorych jedno na podstawie oswiadczenia (art. 12 ust. 6)
+       rozlicza calosc najmu - prog 200 000 zl (art. 12 ust. 13)
 10%:   Kupno i sprzedaz nieruchomosci na wlasny rachunek (pkt 3)
 12%:   Oprogramowanie, doradztwo i zarzadzanie IT wg PKWiU (pkt 2b)
 14%:   Opieka zdrowotna, architektura i inzynieria, projektowanie specjalistyczne (pkt 2a)
@@ -238,7 +239,9 @@ OGÓLNIKOWO wspomnianej pozycji w checklist)
      opodatkowania w roku poprzednim dowolna: skala, liniowy lub ryczałt).
      ⚠️ NIE zwalnia z ROZLICZENIA ROCZNEGO: składkę roczną liczy się od
      FAKTYCZNEGO przychodu bieżącego roku, z dopłatą albo zwrotem
-     (art. 81 ust. 2e, 2i–2l)
+     (art. 81 ust. 2e, 2i–2l). ⛔ ZWROT nadpłaty — na WNIOSEK elektroniczny
+     na profilu ZUS złożony w MIESIĄC od upływu terminu zeznania PIT; po
+     terminie wniosek pozostawia się bez rozpoznania (art. 81 ust. 2m–2o)
   2) PROGRESYWNA — przychód ŚLEDZONY NA BIEŻĄCO — ⚠️⚠️ PRZY
      PRZEKROCZENIU danego progu W TRAKCIE roku, JUŻ ZA MIESIĄC, w
      KTÓRYM nastąpiło przekroczenie, TRZEBA opłacić SKŁADKĘ w
@@ -288,7 +291,8 @@ bizky.ai, optimumtax.pl).
   PIT) oznacza, że DANY RODZAJ PRZYCHODU W OGÓLE NIE PODLEGA
   opodatkowaniu — to COŚ INNEGO niż WYBÓR korzystniejszej FORMY
   opodatkowania (ryczałt/skala/liniowy) opisany w sekcji wyżej —
-  zwolnienie działa NIEZALEŻNIE od wybranej formy
+  ⚠️ do przychodów na RYCZAŁCIE stosuje się tylko zwolnienia wskazane w
+  art. 10 ustawy o ryczałcie (niżej)
 
 KATALOG art. 21 ustawy PIT jest BARDZO OBSZERNY (kilkadziesiąt
   pozycji) — przykładowe, NAJCZĘŚCIEJ spotykane w praktyce zwolnienia
@@ -315,15 +319,15 @@ KATALOG art. 21 ustawy PIT jest BARDZO OBSZERNY (kilkadziesiąt
 
 ⚠️ ZWOLNIENIA A RYCZAŁT: zwolnienia przedmiotowe z art. 21 ustawy PIT
   dotyczą PODATKU DOCHODOWEGO — przy WYBORZE ryczałtu ewidencjonowanego
-  jako formy opodatkowania DZIAŁALNOŚCI GOSPODARCZEJ, odrębne zwolnienia
-  mogą (lub nie) mieć zastosowanie — NIE zakładaj automatycznie
-  identycznego traktowania, sprawdź KONKRETNY przepis dla KONKRETNEGO
-  zwolnienia w kontekście wybranej formy opodatkowania
+  stosuje się odpowiednio tylko art. 21 ust. 1 pkt 28a, 29, 29aa, 29b, 43,
+  46, 46c, 47a, 71a, 102a, 111, 114, 121, 121a, 122, 125, 125a, 129, 131a,
+  136, 137, 155 i 160 (art. 10 ustawy o ryczałcie); pkt 152–154 obejmują
+  ryczałt z własnej treści
 
 Checklist praktyczny:
 □ Czy dany PRZYCHÓD klienta mieści się w KTÓREJKOLWIEK pozycji art. 21
-  — jeśli TAK, jest to zwolnienie NIEZALEŻNE od wybranej formy
-  opodatkowania pozostałych przychodów
+  — jeśli TAK, a przychód jest na ryczałcie: czy punkt jest w wykazie z
+  art. 10 ustawy o ryczałcie (albo to pkt 152–154)
 □ Czy klient kwalifikuje się do jednej z ULG "0%" (młodzi, powracający,
   4+, pracujący seniorzy) — sprawdź AKTUALNE limity kwotowe i warunki
 □ NIE MYL zwolnienia przedmiotowego (dany przychód nie jest w ogóle

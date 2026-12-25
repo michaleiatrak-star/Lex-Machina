@@ -79,9 +79,9 @@ Rozdział 84 — Reaktory jądrowe, kotły, maszyny
 | **Dopuszczenie do obrotu** | Nadanie statusu celnego unijnego | Import standardowy |
 | **Tranzyt (T1/T2)** | Przemieszczanie pod nadzorem celnym | Przewóz przez UE |
 | **Skład celny** | Składowanie bez uiszczania cła | Magazyn buforowy |
-| **Odprawa czasowa** | Tymczasowy wwóz z pełnym/częściowym zwolnieniem | Targi, naprawa |
+| **Odprawa czasowa** | Tymczasowy wwóz z pełnym/częściowym zwolnieniem | Targi, wystawy (naprawa → uszlachetnianie czynne, art. 5 pkt 37 lit. d) |
 | **Uszlachetnianie czynne** | Przetwarzanie towarów spoza UE → reeksport | Produkcja pod zamówienie |
-| **Uszlachetnianie bierne** | Wwóz towarów UE za granicę → powrót | Naprawa, obróbka |
+| **Uszlachetnianie bierne** | Czasowy WYWÓZ towarów unijnych do przetworzenia poza UE → powrót | Naprawa, obróbka |
 | **Wolny obszar celny** | Składowanie towarów w wyznaczonym obszarze | Magazynowanie, przeładunek |
 | **Końcowe przeznaczenie** | Dopuszczenie do obrotu ze stawką obniżoną lub zerową ze względu na przeznaczenie | Np. wskazane w taryfie branże |
 | **Wywóz** | Wyprowadzenie towarów unijnych poza UE (art. 269) | Eksport |
@@ -108,7 +108,9 @@ WZMIANKOWANY w zakresie modułu, BEZ konkretnej treści)
   **10 LAT** — w Polsce **5 LAT** od dnia
   powstania długu celnego (art. 56 Prawa celnego)
 
-⭐⭐ ZAWIESZENIE biegu TERMINU — DWA przypadki:
+⭐⭐ ZAWIESZENIE biegu TERMINU — przypadki a, b oraz przywrócenie
+  długu po zwrocie lub umorzeniu (art. 103 ust. 4, art. 116 ust. 7 — od
+  wniosku o zwrot lub umorzenie do decyzji w tej sprawie):
   a) ZŁOŻENIE ODWOŁANIA (art. 44 UCC) — zawieszenie OBOWIĄZUJE OD
      daty złożenia ODWOŁANIA PRZEZ CAŁY okres trwania postępowania
      odwoławczego
@@ -198,6 +200,10 @@ Urząd Celno-Skarbowy (UCS)
   ↓ decyzja I instancji (cło, klasyfikacja taryfowa)
 Dyrektor Izby Administracji Skarbowej (IAS)
   ↓ odwołanie (14 dni od doręczenia decyzji UCS)
+    ⚠️ NIE wstrzymuje wykonania decyzji; organ wstrzymuje je, gdy ma
+    uzasadnione powody sądzić, że decyzja jest sprzeczna z prawem celnym,
+    albo grozi nieodwracalna szkoda — przy należnościach co do zasady za
+    zabezpieczeniem (art. 45 UCC)
 Wojewódzki Sąd Administracyjny (WSA)
   ↓ skarga (30 dni od doręczenia decyzji IAS)
 Naczelny Sąd Administracyjny (NSA)

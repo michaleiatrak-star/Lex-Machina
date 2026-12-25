@@ -1,5 +1,13 @@
 {
  "decyzje": {
+  "0015c6d849820a31": {
+   "brzmienie": "370a959afd8d",
+   "data": "2026-12-25",
+   "przepis": "DU/2024/1199 art. 19: 5 %, 28 d",
+   "uwaga": "przeczytane: wartość albo jednostka z innego aktu lub ustępu powołanego w wierszu",
+   "wiersz": "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-05-aneks-e-wywlaszczenie.md: +5% za wydanie w 28 dni), SIECI PRZESYŁOWE (t.j. Dz.U. 2024 poz. 1199, art. 19 i 21),",
+   "wynik": "zgodne"
+  },
   "018a24c982c548e4": {
    "brzmienie": "e89ee844a37a",
    "data": "2026-12-22",
@@ -3916,8 +3924,23 @@
    "wartosci": 14
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-05-aneks-e-wywlaszczenie.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
+    "DU/2024/1199": [
+     "12",
+     "13",
+     "19",
+     "20",
+     "21",
+     "23"
+    ],
+    "DU/2024/1464": [
+     "12",
+     "13",
+     "20",
+     "21",
+     "23"
+    ],
     "DU/2026/104": [
      "12",
      "13",
@@ -3928,6 +3951,7 @@
     "DU/2026/1433": [
      "12",
      "13",
+     "132",
      "20",
      "21",
      "23",
@@ -3936,6 +3960,7 @@
     "DU/2026/468": [
      "12",
      "13",
+     "132",
      "20",
      "21",
      "23"
@@ -3943,6 +3968,7 @@
     "DU/2026/795": [
      "12",
      "13",
+     "132",
      "20",
      "21",
      "23"
@@ -4014,9 +4040,9 @@
     "sha": "bed2c88a9cc5"
    },
    "otwarte": 0,
-   "porownane": 1,
-   "sha": "0d30bde5e65b",
-   "wartosci": 9
+   "porownane": 3,
+   "sha": "78aea5774669",
+   "wartosci": 14
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-06-bezumowne-korzystanie.md": {
    "data": "2026-12-23",
@@ -4072,12 +4098,13 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-07-zameldowanie-wymeldowanie.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/384": [
      "24",
      "25",
      "28",
+     "32",
      "35",
      "41"
     ],
@@ -4085,6 +4112,7 @@
      "24",
      "25",
      "28",
+     "32",
      "35",
      "41"
     ],
@@ -4092,6 +4120,7 @@
      "24",
      "25",
      "28",
+     "32",
      "35",
      "41"
     ]
@@ -4132,7 +4161,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "f44e0637fe75",
+   "sha": "4e4bc61bde44",
    "wartosci": 6
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-08-dzikie-mieszkanie-powiazania.md": {
@@ -4282,7 +4311,7 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-02-rozwod-separacja-eksmisja.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/236": [
      "56",
@@ -4345,7 +4374,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "89f182572b70",
+   "sha": "5d9d0a578d2c",
    "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-03-podzial-majatku.md": {
@@ -5099,7 +5128,7 @@
    "wartosci": 19
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-kredyty-frankowe.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/795": [
      "118",
@@ -5144,7 +5173,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "a8add2045a81",
+   "sha": "e3db33a2da8d",
    "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-spadki-dlugi-umowy-transgraniczne.md": {
@@ -7306,7 +7335,7 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KRO-zawarcie-malzenstwa-bigamia-transgraniczne.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2023/503": [
      "1",
@@ -7501,8 +7530,8 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "9841212aaef2",
-   "wartosci": 3
+   "sha": "6b1effde60d9",
+   "wartosci": 4
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KSH-organy-spolki-zoo.md": {
    "data": "2026-12-24",
@@ -12525,7 +12554,7 @@
    "wartosci": 7
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-parabanki-chwilowki-lombardy-lichwa.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/1111": [
      "10",
@@ -12744,8 +12773,8 @@
    },
    "otwarte": 0,
    "porownane": 18,
-   "sha": "129ff1a900b2",
-   "wartosci": 38
+   "sha": "c30291520e25",
+   "wartosci": 40
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-piecza-zastepcza-rodzina-zastepcza.md": {
    "data": "2026-12-24",
@@ -16435,7 +16464,7 @@
    "wartosci": 4
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/1990/255": [
      "1",
@@ -16478,7 +16507,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "c2ceadccfb6e",
+   "sha": "3f7dab57a784",
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md": {
@@ -35310,7 +35339,7 @@
    "wartosci": 12
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-dzial-IV-rozdzial-11-dowody.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1492": [
      "180",
@@ -35318,25 +35347,30 @@
      "187",
      "188",
      "189",
+     "190",
      "191",
      "192",
      "193",
      "194",
+     "200",
      "21"
     ],
     "DU/2026/522": [
      "21"
     ],
     "DU/2026/622": [
+     "119a",
      "180",
      "181",
      "187",
      "188",
      "189",
+     "190",
      "191",
      "192",
      "193",
      "194",
+     "200",
      "21",
      "290"
     ]
@@ -35377,9 +35411,9 @@
     "sha": "7f0ffcbaf58f"
    },
    "otwarte": 0,
-   "porownane": 0,
-   "sha": "cc0269d8f797",
-   "wartosci": 1
+   "porownane": 2,
+   "sha": "f29b95cbb554",
+   "wartosci": 4
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-kontrola-podatkowa-dzial-VI.md": {
    "data": "2026-12-24",
@@ -36737,21 +36771,27 @@
    "wartosci": 6
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-UCC-clo-taryfa-celna.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/1373": [
+     "103",
      "34",
+     "5",
      "56",
      "70",
      "73"
     ],
     "DU/2026/1263": [
+     "103",
      "34",
+     "5",
      "56",
      "70"
     ],
     "DU/2026/412": [
+     "103",
      "34",
+     "5",
      "56",
      "70"
     ]
@@ -36794,7 +36834,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "41b73c812475",
+   "sha": "b330b0a33285",
    "wartosci": 17
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-UFP-finanse-publiczne-NIK-RIO.md": {
@@ -38606,7 +38646,7 @@
    "wartosci": 56
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-transakcje-fakturowanie.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "1",
@@ -38782,7 +38822,7 @@
    },
    "otwarte": 0,
    "porownane": 13,
-   "sha": "c896f413566f",
+   "sha": "7b3ae32c514a",
    "wartosci": 26
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-alkohol-tyton-regulacja-sprzedazy.md": {
@@ -41285,7 +41325,7 @@
    "wartosci": 37
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-podatek-wydobycie-kopalin.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/454": [
      "1",
@@ -41428,7 +41468,7 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "d6f8f69bc002",
+   "sha": "82b9286b54c1",
    "wartosci": 19
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-podatek-wyrownawczy-Filar-2.md": {
@@ -41658,7 +41698,7 @@
    "wartosci": 6
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-ryczalt-przychody.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/843": [
      "11",
@@ -41771,7 +41811,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "0bd9ef89e714",
+   "sha": "a43d29771b5f",
    "wartosci": 46
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-rynek-kapitalowy-fundusze.md": {
@@ -43609,7 +43649,7 @@
    "wartosci": 16
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-02-odliczenie-splitpayment-zwrot-kasy.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "108a",
@@ -43699,8 +43739,8 @@
    },
    "otwarte": 0,
    "porownane": 8,
-   "sha": "a308a9c4bbe8",
-   "wartosci": 43
+   "sha": "772227ceabe6",
+   "wartosci": 44
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-03-bialalista-wnt-oss-wis-grupaVAT.md": {
    "data": "2026-12-24",

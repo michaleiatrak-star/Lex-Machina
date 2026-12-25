@@ -53,7 +53,10 @@ OBOWIĄZEK I TERMIN: KAŻDA osoba przebywająca w Polsce (obywatel PL
   → PEŁNOMOCNIK: może dokonać zameldowania W IMIENIU osoby
     zameldowanej LUB w imieniu osoby potwierdzającej pobyt
     (właściciela), na podstawie PISEMNEGO pełnomocnictwa
-    obejmującego WPROST czynność meldunkową
+    obejmującego WPROST czynność meldunkową; WYJĄTEK: cudzoziemiec
+    bez numeru PESEL, niewymieniony w art. 41 ust. 1–2a i nieobjęty
+    Umową o wystąpieniu Zjednoczonego Królestwa z UE, musi stawić się
+    OSOBIŚCIE (art. 40 ust. 3)
 
 DOKUMENTY: dowód osobisty/paszport + formularz zgłoszenia + DOKUMENT
   POTWIERDZAJĄCY TYTUŁ PRAWNY do lokalu (akt notarialny, umowa
@@ -64,7 +67,8 @@ DOKUMENTY: dowód osobisty/paszport + formularz zgłoszenia + DOKUMENT
 
 KOSZT: SAMO zameldowanie jest BEZPŁATNE — opłata pojawia się
   WYŁĄCZNIE przy wydaniu ZAŚWIADCZENIA na WNIOSEK: **17 ZŁ** opłaty
-  skarbowej za zaświadczenie o zameldowaniu na pobyt CZASOWY;
+  skarbowej za zaświadczenie o zameldowaniu na pobyt CZASOWY (pobrane
+  przy zameldowaniu przez e-usługę — bezpłatne, art. 32 ust. 8);
   zaświadczenie o zameldowaniu na pobyt STAŁY — urząd wydaje Z
   URZĘDU, BEZPŁATNIE
 

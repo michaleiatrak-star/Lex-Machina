@@ -45,10 +45,14 @@ DWA TRYBY ROSZCZENIA KONSUMENTA:
   1. UNIEWAŻNIENIE umowy kredytu indeksowanego/denominowanego w CHF:
      → Klauzule indeksacyjne = abuzywne = niewiążące konsumenta (art. 385¹ KC)
      → Bez klauzul: umowa nie może być wykonana → unieważnienie in integrum
-     → Roszczenia: zwrot wszystkich zapłaconych rat + spreadu walutowego
+     → Roszczenia: zwrot wszystkich zapłaconych rat (obejmują już spread — nie licz go drugi raz); sąd może jednak
+       potrącić z urzędu wierzytelność banku i zasądzić tylko nadwyżkę wpłat ponad kapitał z odsetkami od tej
+       nadwyżki, jeżeli pozwala na to prawo krajowe — dyrektywa 93/13 co do zasady nie stoi temu na przeszkodzie
+       (TSUE C-510/25 z 10.09.2026); uprzedź klienta o tym ryzyku
      → Roszczenia banku: zwrot kapitału, lecz z uwzględnieniem dokonanych spłat (TSUE C-396/24)
      → Teoria salda vs. teoria dwóch kondykcji (art. 405 KC) — teoria dwóch kondykcji w wersji z III CZP 6/21
-       podważona przez TSUE C-396/24; weryfikuj linię SN po 19.06.2025
+       po C-396/24 stosowana niejednolicie, choć TSUE nie opowiedział się za żadną z teorii (C-510/25 pkt 43);
+       weryfikuj linię SN po 19.06.2025
 
   2. ODFRANKOWIENIE (odwalutowanie):
      → Usunięcie klauzuli przeliczeniowej, dalsze wykonywanie jako PLN + LIBOR/SARON

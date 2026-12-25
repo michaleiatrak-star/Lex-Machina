@@ -16,7 +16,7 @@ source_policy: "RZĄD 1 only"
 
 ## Treść
 
-- Art. 1 ust. 1: czynność prawna albo decyzja przenosząca własność lub inne prawo majątkowe z majątku Skarbu Państwa lub państwowej osoby prawnej na podmiot niepaństwowy, z niesłuszną korzyścią — sąd mógł oznaczyć wyrównanie strat albo rozwiązać umowę.
+- Art. 1 ust. 1: czynność prawna albo decyzja przenosząca własność lub inne prawo majątkowe z majątku Skarbu Państwa lub państwowej osoby prawnej na podmiot niepaństwowy, z niesłuszną korzyścią — sąd może oznaczyć sposób i wysokość wyrównania strat, a nawet rozwiązać umowę.
 - Art. 1 ust. 2: obowiązek wydania przechodzi na osobę trzecią, której korzyść rozporządzono nieodpłatnie.
 - Art. 1 ust. 3: czynności i decyzje po wejściu w życie ustawy z 23.10.1987 r. (Dz.U. Nr 33, poz. 181), bez daty końcowej (granicę 23.07.1990 r. skreśliła 1991/331).
 - Art. 2 ust. 1: legitymacja — pokrzywdzona osoba prawna lub jej organ założycielski, rada pracownicza, związek zawodowy, organ samorządu terytorialnego, prokurator, Szef CBA (pkt 5a), a przy sprzedaży budynków i lokali mieszkalnych także najemca i reprezentująca go organizacja społeczna (pkt 6); bez terminu. Art. 2a: wniosek do prokuratora o wystąpienie z żądaniem.

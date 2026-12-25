@@ -121,7 +121,7 @@ i izb administracji skarbowej w sprawie podatku od wydobycia niektórych kopalin
 całego kraju Naczelnik US w **Legnicy** i Dyrektor IAS we **Wrocławiu** (§ 1); gaz i ropa — wykaz
 w załączniku (§ 2; województwo małopolskie od 27.11.2026: US Kraków-Nowa Huta, `Dz.U. 2026 poz. 1493`);
 gdy właściwości nie da się ustalić — § 3.
-Wzór deklaracji — rozporządzenie z art. 14 ust. 2 (ostatnia zmiana: `Dz.U. 2025 poz. 1856`).
+Wzór deklaracji — rozporządzenie z art. 14 ust. 2 (t.j. `Dz.U. 2026 poz. 1538`).
 Rejestr podatników — właściwy naczelnik US (art. 13).
 Postępowanie — Ordynacja podatkowa (`mod-OP-ordynacja-podatkowa`; terminy — `prawo-polskie-v2/krajowe/shared/terminy.md`).
 

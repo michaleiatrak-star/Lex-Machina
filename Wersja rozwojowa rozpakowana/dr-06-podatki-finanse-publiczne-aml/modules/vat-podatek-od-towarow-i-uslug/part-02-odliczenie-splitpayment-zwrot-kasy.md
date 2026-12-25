@@ -236,6 +236,9 @@ powszechny temat praktyczny)
   instalacji kasy W CIĄGU **2 MIESIĘCY** OD miesiąca, W KTÓRYM
   nastąpiło PRZEKROCZENIE — PRZYKŁAD Z praktyki: przekroczenie W
   grudniu → obowiązek OD marca kolejnego roku
+  ⛔ WYJĄTEK (§ 5 ust. 2): wykonanie czynności z § 4 ust. 1 przez
+  korzystającego ze zwolnienia z § 3 ust. 1 — zwolnienie traci moc Z CHWILĄ
+  tej czynności, bez 2 miesięcy na zakup kasy
 
 ⭐ PROPORCJONALNY limit DLA nowych podmiotów: LIMIT × (LICZBA dni
   PROWADZENIA sprzedaży pozostała DO końca roku / liczba DNI w
@@ -248,7 +251,9 @@ powszechny temat praktyczny)
   ⚠️ NIE obejmuje towarów z § 4 ust. 1 pkt 1 (m.in. paliwa, tytoń,
   alkohol, perfumy, elektronika) — tam kasa od pierwszej sprzedaży.
   USŁUGI opłacone w całości przez pocztę, bank lub SKOK też są
-  zwolnione (poz. 42 załącznika), z wyjątkiem usług z § 4
+  zwolnione (poz. 42 załącznika), z wyjątkiem usług z § 4 (usługi z § 4
+  ust. 1 pkt 2 lit. f–h świadczone na warunkach poz. 42 wyłącznie na
+  odległość pozostają zwolnione — § 4 ust. 3 pkt 2 lit. b)
 
 Potwierdzone w 9+ zgodnych, BARDZO aktualnych źródeł 2026
 (poradnikprzedsiebiorcy.pl [×2, NAJŚWIEŻSZE, sprzed 1-3 tygodni],

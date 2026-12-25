@@ -107,7 +107,7 @@ Stan prawa krajowego: KRO art. 1 i Konstytucja art. 18 — w Polsce brak formy z
 
 **Orzecznictwo:**
 - TSUE (wielka izba), wyrok z 25.11.2025, C-713/23 (tekst sprawdzony w EUR-Lex 2026-12-23): art. 20 i art. 21 ust. 1 TFUE w świetle art. 7 i 21 Karty stoją na przeszkodzie odmowie uznania małżeństwa dwóch obywateli danego państwa, legalnie zawartego przy korzystaniu ze swobody przemieszczania się i pobytu w innym państwie członkowskim, w którym rozwinęli lub umocnili życie rodzinne — oraz odmowie transkrypcji w tym celu, gdy jest ona jedynym przewidzianym środkiem uznania.
-- NIEZWERYFIKOWANE (CBOSA): NSA, wyrok z 20.03.2026 (sygnatura do ustalenia) — według źródeł wtórnych: uchylenie odmów i nakaz transkrypcji. Brak trafienia w CBOSA = nie powołuj.
+- NSA, wyrok z 20.03.2026, II OSK 216/21 (kopia tekstu w anylawyer.com; przed powołaniem potwierdź w CBOSA): uchylił wyrok WSA w Warszawie i decyzje obu instancji oraz zobowiązał kierownika USC do transkrypcji w 30 dni od zwrotu akt; klauzula porządku publicznego (art. 107 pkt 3 PASC) nie uzasadnia odmowy z powodu tej samej płci małżonków przy małżeństwie legalnie zawartym w innym państwie UE.
 
 Praktyka do czasu weryfikacji:
 - Zakres: pary obywateli UE, małżeństwo zawarte w innym państwie UE, element swobody przemieszczania. Małżeństwa spoza UE — nie zakładaj tego samego skutku.
