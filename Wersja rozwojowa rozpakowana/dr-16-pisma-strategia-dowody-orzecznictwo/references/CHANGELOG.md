@@ -1,5 +1,6 @@
 # CHANGELOG — dr-16-pisma-strategia-dowody-orzecznictwo
 
+- 3.35 (2026-12-25): Hasła spraw w pięciu modułach: czas pracy, rachunkowość, prawo budowlane, planowanie przestrzenne, ewidencja ludności
 - 3.34 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
 - 3.33 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 3.32 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23

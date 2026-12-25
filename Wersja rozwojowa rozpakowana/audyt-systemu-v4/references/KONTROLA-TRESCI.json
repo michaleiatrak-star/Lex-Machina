@@ -26651,7 +26651,7 @@
    },
    "otwarte": 0,
    "porownane": 11,
-   "sha": "b51559da14c6",
+   "sha": "379c4b7f3f5e",
    "wartosci": 32
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-KP-dzial-VII-urlopy-pracownicze.md": {
@@ -41996,7 +41996,7 @@
    "wartosci": 4
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-rachunkowosci.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/644": [
      "2",
@@ -42117,7 +42117,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "be5b5e2544ae",
+   "sha": "f05014af6d5a",
    "wartosci": 6
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-ryczalt-przychody.md": {
@@ -47423,7 +47423,7 @@
    "wartosci": 24
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-MPZP-WZ-planowanie-przestrzenne.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/538": [
      "1",
@@ -47519,7 +47519,7 @@
    },
    "otwarte": 0,
    "porownane": 10,
-   "sha": "64c0f85482e7",
+   "sha": "89264aefa558",
    "wartosci": 27
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-UDP-strefy-platnego-parkowania.md": {
@@ -51116,7 +51116,7 @@
    },
    "otwarte": 0,
    "porownane": 17,
-   "sha": "cbc4bcbae309",
+   "sha": "2c974c6834f9",
    "wartosci": 52
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PrBud-uzupelnienie-pokrycia-2026.md": {
@@ -72000,7 +72000,7 @@
    "wartosci": 9
   },
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-ustawa-obywatelstwo-paszporty-ewidencja.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1611": [
      "10"
@@ -72103,7 +72103,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "ea319a651ea1",
+   "sha": "1f4f31c3a688",
    "wartosci": 0
   },
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-ustawa-prawo-prasowe-media.md": {
