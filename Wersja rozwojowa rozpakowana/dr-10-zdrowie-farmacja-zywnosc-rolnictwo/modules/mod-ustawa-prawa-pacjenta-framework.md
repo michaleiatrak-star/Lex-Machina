@@ -115,7 +115,7 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
         Przyjęcie → wypłata + ZAMKNIĘCIE roszczeń cywilnych z tego zdarzenia
         Odmowa / zbyt niska kwota → odwołanie do Komisji Odwoławczej RPP
         Po wyczerpaniu → skarga do sądu administracyjnego (WSA)
-    ⚠️ Tylko zdarzenia w szpitalu w ramach NFZ, od 06.09.2023 r.
+    ⚠️ Tylko zdarzenia w szpitalu w ramach NFZ, po 06.09.2023 r. albo wcześniejsze, jeżeli wnioskodawca dowiedział się o nich po tej dacie
     ⚠️ Przyjęcie świadczenia = zrzeczenie się roszczeń ze zdarzenia (szkody ujawnione do dnia wniosku, art. 67zc ust. 2)
 
 ŚCIEŻKA C — RZECZNIK PRAW PACJENTA (skarga na naruszenie praw)
@@ -178,7 +178,7 @@ ODPOWIEDZIALNOŚĆ SOLIDARNA: szpital + lekarz na kontrakcie lub z praktyką (ar
 □ Gdzie? (szpital w ramach NFZ / klinika prywatna / przychodnia / gabinet)
    → Tylko szpital + NFZ → FKZM dostępne
 □ Kiedy? (data zdarzenia — krytyczna dla terminów FKZM i przedawnienia)
-□ Czy po 06.09.2023? → FKZM dostępny
+□ Czy zdarzenie albo dowiedzenie się o nim po 06.09.2023? → FKZM dostępny
 □ Czy jest dokumentacja medyczna? (historia choroby, wyniki, karty)
 □ Jaka szkoda? (uszczerbek / śmierć / utrata pracy / koszty leczenia)
 □ Czy kontaktowano się już ze szpitalem / ubezpieczycielem?
@@ -194,7 +194,7 @@ ODPOWIEDZIALNOŚĆ SOLIDARNA: szpital + lekarz na kontrakcie lub z praktyką (ar
 
 ```
 FKZM LEPSZY gdy:
-  □ Zdarzenie w szpitalu w ramach NFZ po 06.09.2023
+  □ Zdarzenie w szpitalu w ramach NFZ po 06.09.2023 (lub wcześniejsze, jeżeli dowiedziano się o nim po tej dacie)
   □ Trudne do udowodnienia zawinienie (zakażenie szpitalne, błąd diagnostyczny)
   □ Roszczenia do 239 131 zł (stan od 06.09.2026)
   □ Potrzeba szybkiej wypłaty

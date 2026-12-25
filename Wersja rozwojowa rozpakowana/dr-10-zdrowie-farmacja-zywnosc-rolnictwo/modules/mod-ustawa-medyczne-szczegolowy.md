@@ -147,7 +147,7 @@ PRAWO DO KOPII (art. 27 u.p.p.):
 
 PRAWO DO WGLĄDU (art. 23 u.p.p.):
   → Na miejscu, z możliwością sporządzenia notatek lub ZDJĘĆ (art. 27 ust. 1 pkt 1)
-  → Także przez osobę upoważnioną przez pacjenta (art. 26 ust. 1); po śmierci pacjenta — osoba bliska, o ile nie ma sprzeciwu (ust. 2)
+  → Także przez osobę upoważnioną przez pacjenta (art. 26 ust. 1); po śmierci pacjenta — osoba bliska, o ile nie ma sprzeciwu (ust. 2); spór bliskich albo sprzeciw pacjenta za życia — wniosek do sądu (ust. 2a–2b)
 ```
 
 ## OPINIA BIEGŁEGO — STRATEGIA

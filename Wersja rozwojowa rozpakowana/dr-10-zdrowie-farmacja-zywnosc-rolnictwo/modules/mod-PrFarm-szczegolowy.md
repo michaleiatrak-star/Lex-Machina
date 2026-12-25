@@ -159,7 +159,7 @@ BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
   → prezentowanie przez osoby znane publicznie, naukowców, osoby z wykształceniem medycznym
     lub farmaceutycznym (także sugerujące je) albo odwołanie do ich zaleceń (art. 55 ust. 1)
   → reklama do publicznej wiadomości leków Rx, odurzających i psychotropowych oraz refundowanych,
-    także o identycznej nazwie (art. 57 ust. 1–1a)
+    także o identycznej nazwie (art. 57 ust. 1–1a); wyjątek: szczepienia ochronne z komunikatu GIS (ust. 2)
 ```
 
 ### Reklama kierowana do profesjonalistów (HCP)
@@ -293,7 +293,7 @@ Wymogi dla hurtowni:
   → rejestracja dostaw i sprzedaży — pełna identyfikowalność serii
   → zakaz dystrybucji produktów leczniczych nieznanego pochodzenia
 
-GDP = Dobra Praktyka Dystrybucji — Wytyczne Komisji 2013/C 343/01 (nie rozporządzenie); definicja: art. 2 pkt 4 PF
+GDP = Dobra Praktyka Dystrybucji — rozporządzenie MZ (t.j. Dz.U. 2022 poz. 1287, zm. 2026/693; bez produktów weterynaryjnych) i Wytyczne Komisji 2013/C 343/01; definicja: art. 2 pkt 4 PF
   → transport w odpowiednich warunkach temperaturowych
   → weryfikacja autentyczności produktów (FMD — Falsified Medicines Directive)
 

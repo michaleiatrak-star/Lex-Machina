@@ -72,7 +72,9 @@ ODSZKODOWANIE:
 ZWROT WYWŁASZCZONEJ NIERUCHOMOŚCI (art. 136-142 ugn):
   → WARUNEK: nieruchomość ZBĘDNA na cel z decyzji (art. 137 ust. 1): w 7 lat
     od ostateczności decyzji nie rozpoczęto prac ALBO w 10 lat celu nie
-    zrealizowano
+    zrealizowano; ⚠️ wyjątek (wyrok TK P 38/11, Dz.U. 2014 poz. 376): nie jest
+    zbędna nieruchomość wywłaszczona przed 27.05.1990, jeżeli cel zrealizowano
+    przed złożeniem wniosku i przed 22.09.2004
   → Termin na złożenie WNIOSKU o zwrot (do starosty, art. 136 ust. 3):
     a) **3 MIESIĄCE** od otrzymania zawiadomienia organu o ZAMIARZE UŻYCIA
        nieruchomości na inny cel (art. 136 ust. 2 i 5; przy braku możliwości

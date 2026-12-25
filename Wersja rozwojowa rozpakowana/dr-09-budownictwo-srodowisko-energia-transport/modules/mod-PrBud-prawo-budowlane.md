@@ -69,7 +69,12 @@ służebności gruntowe związane z zabudową; rękojmia za wady obiektu budowla
    - ⚠️ ZWOLNIONE zarówno z pozwolenia, JAK I ze zgłoszenia (od
      nowelizacji 2023 r.): instalacje FOTOWOLTAICZNE do 150 kW mocy
      zainstalowanej elektrycznej, traktowane jako urządzenie
-     budowlane — szczegóły i próg mocy dla celów energetycznych
+     budowlane (powyżej 6,5 kW — uzgodnienie projektu z rzeczoznawcą ppoż.
+     i zawiadomienie PSP, art. 29 ust. 4 pkt 3 lit. c).
+     ⛔ WYJĄTEK dla wszystkich robót z art. 29 ust. 1–4 (ust. 7): przy obiekcie
+     wpisanym do rejestru zabytków — pozwolenie na budowę, na obszarze
+     wpisanym — zgłoszenie; dołącz pozwolenie WKZ (albo zaświadczenie WKZ
+     o niewniesieniu sprzeciwu do zgłoszenia) — szczegóły i próg mocy dla celów energetycznych
      (mikroinstalacja/mała instalacja) → zob.
      `mod-PrEnergetyczne-URE-OZE.md`
    - Brak sprzeciwu organu w 21 dniach od doręczenia zgłoszenia → można rozpocząć roboty
@@ -101,9 +106,10 @@ służebności gruntowe związane z zabudową; rękojmia za wady obiektu budowla
     - Do 65/30-dniowego terminu NIE WLICZA SIĘ okresów na uzupełnienie
       braków formalnych ani opóźnień z przyczyn niezależnych od organu
       (art. 35 ust. 8 PrBud)
-    - Decyzja staje się OSTATECZNA (można rozpocząć roboty) dopiero po
+    - Decyzja staje się OSTATECZNA (można rozpocząć roboty) po
       upływie 14-dniowego terminu na odwołanie, jeśli nikt się nie
-      odwołał
+      odwołał; wcześniej podlega wykonaniu, gdy jest zgodna z żądaniem
+      wszystkich stron albo wszystkie zrzekły się odwołania (art. 130 § 4 KPA)
     - Potwierdzone w 8+ zgodnych źródłach 2025-2026 (porady.pl,
       epuap.pl, pozytywniezbudowani.pl, mocnyfundament.pl — wszystkie
       spójne). Nowelizacja z 4.12.2025 (Dz.U. 2025 poz. 1847) NIE
@@ -210,7 +216,9 @@ DWIE ŚCIEŻKI LEGALIZACJI:
       w 30 dni (art. 48a), a w wyznaczonym terminie (min. 60 dni, art. 48b): zaświadczenia
       o zgodności z MPZP/WZ (WARUNEK PODSTAWOWY — jeśli inwestycja
       jest NIEZGODNA z planem/warunkami zabudowy, legalizacja jest
-      NIEMOŻLIWA), projektu budowlanego, oświadczenia o prawie do
+      NIEMOŻLIWA), projektu budowlanego (przy obiektach na zgłoszenie innych niż
+      z art. 29 ust. 1 pkt 1–3 — tylko projektu zagospodarowania działki,
+      art. 48b ust. 3), oświadczenia o prawie do
       dysponowania nieruchomością, oraz UISZCZENIA OPŁATY
       LEGALIZACYJNEJ
 

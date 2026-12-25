@@ -35,7 +35,7 @@ Wniosek składa producent do marszałka województwa właściwego według swojej
 
 ## 5. Kary pieniężne (rozdział 12)
 
-- Dla jednostek certyfikujących (art. 54), producentów (art. 55) oraz za używanie nazwy zarejestrowanej niezgodnie ze specyfikacją albo z naruszeniem zakresu ochrony (art. 56); nakłada Główny Inspektor (art. 54 ust. 1, art. 55 pkt 1 i 4) albo wojewódzki inspektor (art. 55 pkt 2 i 3, art. 56) (art. 57); w zakresie nieuregulowanym w ustawie i KPA — odpowiednio dział III Ordynacji podatkowej (art. 59).
+- Dla jednostek certyfikujących (art. 54), każdego, kto naruszył art. 55, np. działa jako jednostka certyfikująca bez upoważnienia (art. 55) oraz za używanie nazwy zarejestrowanej niezgodnie ze specyfikacją albo z naruszeniem zakresu ochrony (art. 56); nakłada Główny Inspektor (art. 54 ust. 1, art. 55 pkt 1 i 4) albo wojewódzki inspektor (art. 55 pkt 2 i 3, art. 56) (art. 57); w zakresie nieuregulowanym w ustawie i KPA — odpowiednio dział III Ordynacji podatkowej (art. 59).
 
 ## 6. Powiązania
 

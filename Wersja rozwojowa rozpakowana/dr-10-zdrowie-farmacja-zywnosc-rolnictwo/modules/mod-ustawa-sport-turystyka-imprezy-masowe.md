@@ -65,7 +65,7 @@ Kolejność analizy sporu: kwalifikacja (impreza vs powiązane usługi vs sam pr
 - opinie policji/PSP/dysponenta zespołów ratownictwa medycznego/sanepidu — wnioski w tym samym terminie 30 dni; same opinie dołącza się najpóźniej 14 dni przed imprezą (art. 26 ust. 2), ich brak oznacza odmowę (art. 29 ust. 4 pkt 1); od 2027-01-01 sprawdź art. 25a i 29a (milczące zezwolenie) dla imprez artystyczno-rozrywkowych (2026/875),
 - regulamin,
 - zabezpieczenie medyczne,
-- odpowiedzialność organizatora.
+- odpowiedzialność organizatora (art. 5); przy odpłatnym wstępie obowiązkowa umowa ubezpieczenia OC (art. 53 ust. 1); impreza bez zezwolenia lub wbrew jego warunkom — przestępstwo (art. 58 ust. 1).
 
 ---
 

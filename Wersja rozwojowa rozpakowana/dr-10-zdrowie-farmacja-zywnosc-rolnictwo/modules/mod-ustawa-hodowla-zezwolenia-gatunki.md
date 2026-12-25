@@ -138,7 +138,8 @@ PODSTAWA: Rozp. Rady (WE) 338/97 + Konwencja Waszyngtońska (Polska
   □ Załącznik A — NAJBARDZIEJ zagrożone — zezwolenie na przywóz nie do celów głównie handlowych;
     ZAKAZ kupna, sprzedaży i wykorzystania dla zysku bez świadectwa zwalniającego (art. 8 ust. 1 i 3
     rozp. 338/97, także dla okazów urodzonych w niewoli)
-  □ Załącznik B — wymaga UNIJNEGO zezwolenia importowego
+  □ Załącznik B — wymaga UNIJNEGO zezwolenia importowego; zakup i sprzedaż tylko z dowodem legalnego
+    pozyskania lub wprowadzenia (art. 8 ust. 5)
   □ Załącznik C — zawiadomienie o przywozie ORAZ zezwolenie na wywóz albo świadectwo powrotnego
     wywozu lub pochodzenia z kraju wywozu (art. 4 ust. 3)
   □ Załącznik D — samo zawiadomienie o przywozie (art. 4 ust. 4)

@@ -77,7 +77,8 @@ PRZEDSZKOLE W BUDYNKU MIESZKALNYM: dopuszczalne w WYDZIELONEJ części
   to "inne formy wychowania przedszkolnego" — punkty i zespoły (rozp.
   MEN z 28.08.2017, t.j. Dz.U. 2020 poz. 1520): łatwiejsze UTWORZENIE
   (pozytywne opinie sanepidu i komendanta PSP, § 2 pkt 1), ale wymogi
-  lokalowe NIE są niższe — te same 16 M²/2 M²/2,5 M² (§ 5 pkt 1), ZL II
+  lokalowe NIE są niższe — te same 16 M²/2 M²/2,5 M² (§ 5 pkt 1; 2,5 M² także
+  przy krótszym pobycie z leżakowaniem), ZL II
   albo uproszczenie do 25 dzieci (§ 4); w uproszczeniu w strefie
   pożarowej lokalu nie może być innego przedszkola, punktu, zespołu ani
   oddziału przedszkolnego (§ 4 ust. 2 pkt 9)
@@ -190,7 +191,8 @@ WYMOGI DOTYCZĄCE ZBIORNIKÓW PALIW PŁYNNYCH:
   → Zbiornik podziemny: przykrycie/obsypanie warstwą ziemi min.
     **0,5 M** (§ 1 pkt 15)
 
-ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy) — § 98 rozp.:
+ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy), a także przyłącze
+  spustowe, króciec pomiarowy i przewód oddechowy — § 98 rozp.:
   → Pawilon stacji do 50 osób, bez usług hotelarskich: o metr więcej
     niż zasięg strefy zagrożenia wybuchem
   → Budynki o konstrukcji NIEPALNEJ: min. **10 M**
@@ -201,7 +203,7 @@ ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy) — § 98 rozp.:
     ściany oddzielenia przeciwpożarowego klasy REI 120
 
 ✅ ROZSTRZYGNIĘTE 2026-07-30 (poprzednia "rozbieżność źródeł" z tej
-  samej sesji WYJAŚNIONA): odmierzacze/magazyny GAZU PŁYNNEGO (LPG)
+  samej sesji WYJAŚNIONA): odmierzacze, zbiorniki i magazyny butli GAZU PŁYNNEGO (LPG)
   — TO ODRĘBNY, INNY paragraf tego samego rozporządzenia (nie
   sprzeczność, tylko INNY rodzaj paliwa), z WYŻSZYMI odległościami:
   → Od budynków mieszkalnych JEDNORODZINNYCH: min. **30 M**
@@ -238,8 +240,9 @@ DODATKOWE WYMOGI OPERACYJNE:
     pkt 6 ustawy o ochronie przeciwpożarowej) — bez ustawowego cyklu;
     raz na **2 LATA** aktualizuje się instrukcję bezpieczeństwa
     pożarowego (§ 6 ust. 7 rozp. MSWiA, t.j. Dz.U. 2023 poz. 822)
-  → Zadaszenie stanowiska tankowania LPG: wysokość w świetle min.
-    **2,5 M**, wyposażone w instalację odgromową
+  → Zadaszenie na stacji: wysokość w świetle min. **4,5 M**; min. **2,5 M**
+    tylko nad wydzielonym stanowiskiem wyłącznie do tankowania LPG
+    samochodów osobowych (§ 106); wyposażone w instalację odgromową
 
 Potwierdzone w 8+ zgodnych źródłach, w tym bezpośrednio dosłownym
 tekstem aktualnego rozporządzenia (sip.lex.pl — Dz.U. 2023 poz. 1707,

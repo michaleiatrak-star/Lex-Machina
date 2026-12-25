@@ -124,7 +124,7 @@ SEKCJA 16 — Inne informacje (data sporządzenia, zmiany)
 ### Zwroty H i P
 - **Zwroty H** (Hazard statements) — opis zagrożenia np. H225 „Wysoce łatwopalna ciecz i pary"
 - **Zwroty P** (Precautionary statements) — środki ostrożności
-- Pełna lista: Annex III CLP (rozp. 1272/2008)
+- Pełna lista: zwroty H — Annex III, zwroty P — Annex IV CLP (rozp. 1272/2008)
 
 ---
 

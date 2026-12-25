@@ -315,7 +315,8 @@ NIA (Naczelna Izba Aptekarska):
 □ Kierownik apteki (art. 88 ust. 2 PF): 5 lat stażu w aptece ogólnodostępnej albo specjalizacja + 2 lata stażu
 □ Godziny otwarcia: dostosowane do potrzeb ludności powiatu, w tym dyżury nocne i świąteczne (art. 94 PF); brak ustawowego minimum 8 h
 □ Przynależność do izby aptekarskiej
-□ Brak przesłanek odmowy z art. 99 ust. 3 i 3a PF (niżej)
+□ Brak przesłanek odmowy z art. 99 ust. 3 i 3a PF (niżej) oraz z art. 101 PF, m.in. cofnięcie zezwolenia lub kara
+  z art. 127, 127b, 127c w ostatnich 3 latach, skazanie z art. 126b lub 126c, brak rękojmi
 
 PRZESŁANKI ODMOWY I KRYTERIA (art. 99 PF — t.j. Dz.U. 2026 poz. 612):
   → ust. 3 pkt 1: hurtownia / pośrednictwo w obrocie lekami — odmowa
@@ -407,7 +408,8 @@ DECYZJA REFUNDACYJNA:
 CENY LEKÓW REFUNDOWANYCH:
   → Urzędowe ceny zbytu dla refundowanych — ustalane decyzją MZ
   → Marże hurtowe i apteczne: ustawowe, stałe
-  → Apteka nie może udzielać rabatów na leki refundowane (naruszenie → kara WIF)
+  → Apteka nie może udzielać rabatów na leki refundowane (naruszenie → kara WIF do 5% obrotu
+    lekami refundowanymi, art. 50 ust. 1 pkt 4 i ust. 4, art. 53 ust. 2 ustawy refundacyjnej)
 ```
 
 ## PRODUKTY LECZNICZE — DOPUSZCZENIE DO OBROTU (URPL)
@@ -422,7 +424,7 @@ POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat → przedłużenie na czas nieokreślony
   (art. 29 ust. 2 PF); weterynaryjne: pozwolenie ważne bezterminowo, bez przedłużania (art. 5 ust. 2 rozp. (UE) 2019/6)
 (Zezwolenie na aptekę: bezterminowe — do cofnięcia (art. 103 PF) albo wygaśnięcia (art. 104 PF): rezygnacja, likwidacja,
   przekształcenie albo śmierć, chyba że następca spełnia warunki z ust. 1a; taki spadkobierca lub małżonek składa do WIF wniosek o zmianę zezwolenia
-  w 12 miesięcy od śmierci, inaczej wygasa — ust. 1a–1b)
+  w 12 miesięcy od śmierci, inaczej wygasa — ust. 1a–1b; bez uprawnień farmaceuty najwyżej 24 miesiące od śmierci)
 ZMIANA WARUNKÓW: CharPL, SPC — decyzja URPL; duże/małe zmiany (wg rozporządzeń)
 COFNIĘCIE POZWOLENIA: gdy lek nieskuteczny, szkodliwy lub fałszywych danych
 
@@ -623,7 +625,8 @@ OBLIGATORYJNE ELEMENTY reklamy (§ 6–9 rozp. o reklamie produktów leczniczych
   → nazwa produktu i nazwa powszechnie stosowana substancji czynnej, dawka lub stężenie, postać farmaceutyczna,
     wskazania, podmiot odpowiedzialny — w brzmieniu zgodnym z ChPL (§ 6)
   → ostrzeżenie "To jest lek. Dla bezpieczeństwa stosuj go zgodnie z ulotką dołączoną do opakowania. …" w jednym
-    z trzech wariantów, zmienianym przy każdej nowej reklamie (§ 7–9); dawna formuła "Przed użyciem…" nieaktualna
+    z trzech wariantów, zmienianym przy każdej nowej reklamie (§ 7–9); formuła "Przed użyciem
+    zapoznaj się z treścią ulotki…" dotyczy już tylko produktów weterynaryjnych (§ 2, § 10)
 
 BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
   → sugerowanie że produkt jest suplementem diety lub kosmetykiem
@@ -632,7 +635,8 @@ BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
   → prezentowanie przez osoby znane publicznie, naukowców, osoby z wykształceniem medycznym
     lub farmaceutycznym (także sugerujące je) albo odwołanie do ich zaleceń (art. 55 ust. 1)
   → reklama do publicznej wiadomości leków Rx, odurzających i psychotropowych oraz refundowanych,
-    także o identycznej nazwie (art. 57 ust. 1–1a)
+    także o identycznej nazwie (art. 57 ust. 1–1a);
+    wyjątek: szczepienia ochronne z komunikatu GIS (ust. 2)
 ```
 
 ### Reklama kierowana do profesjonalistów (HCP)
@@ -694,7 +698,8 @@ OGRANICZENIA ANTYKONCENTRACYJNE (art. 99 ust. 3 PF — weryfikuj aktualne brzmie
 
 KRYTERIA GEOGRAFICZNO-DEMOGRAFICZNE (art. 99 ust. 3b i 3d PF):
   → zezwolenie wydaje się, gdy ŁĄCZNIE: co najmniej 3000 mieszkańców gminy na aptekę I co najmniej
-    500 m do najbliższej apteki (niespełnienie JEDNEGO warunku = odmowa)
+    500 m do najbliższej apteki (niespełnienie JEDNEGO warunku = odmowa,
+    chyba że minister zdrowia zgodzi się na pominięcie ograniczeń — ust. 3e–3g; wymaga pozytywnej opinii WIF i wójta)
   → nie stosuje się przy odległości co najmniej 1000 m, przy nabyciu całej apteki od SPADKOBIERCY podmiotu z zezwoleniem
     i dla apteki uczelni (ust. 3d); nabywca od żyjącego właściciela nie korzysta z tego wyjątku,
     ale może wnosić o PRZENIESIENIE zezwolenia (art. 104a), które tych kryteriów nie bada
@@ -780,7 +785,9 @@ LISTA LEKÓW REFUNDOWANYCH:
 
 POZIOMY ODPŁATNOŚCI PACJENTA:
   → bezpłatny (0 zł) — do ukończenia 18. roku życia i po ukończeniu 65. roku życia (art. 43a USOZ), w ciąży
-    i połogu (art. 43b USOZ); tylko pozycje z wykazu refundacyjnego i recepta osoby uprawnionej
+    i połogu (art. 43b USOZ); tylko pozycje z wykazu refundacyjnego i recepta osoby uprawnionej;
+    ciąża i połóg — recepta ginekologa albo położnej, innego lekarza tylko na podstawie ich zaświadczenia, realizacja
+    w miesiąc (art. 43b)
   → ryczałtowy (3,20 zł za opakowanie do 30 DDD, większe proporcjonalnie / weryfikuj aktualną kwotę)
   → 50% limitu finansowania
   → 30% limitu finansowania
@@ -788,7 +795,7 @@ POZIOMY ODPŁATNOŚCI PACJENTA:
 
 RECEPTA NA LEK REFUNDOWANY:
   → wystawiana przez osobę uprawnioną (art. 48 ust. 1, art. 2 pkt 14); umowa z NFZ nie jest warunkiem
-  → oznaczenie: "Rp" + poziom refundacji + PESEL pacjenta
+  → oznaczenie: "Rp" + poziom refundacji (można go nie wpisać w przypadkach z art. 96a ust. 8 pkt 7 PF) + PESEL pacjenta
   → recepta wystawiona niezgodnie z przepisami → apteka odmawia realizacji po refundowanej cenie
 
 ZMIANY USTAWĄ Z 25.07.2025 (Dz.U. 2025 poz. 1192):

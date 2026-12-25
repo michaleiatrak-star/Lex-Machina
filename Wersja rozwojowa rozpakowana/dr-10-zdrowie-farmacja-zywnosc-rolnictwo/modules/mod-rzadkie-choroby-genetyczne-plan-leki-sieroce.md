@@ -193,7 +193,8 @@ Checklist praktyczny (refundacja):
   AKTUALNĄ listę, a jeśli nie — RDTL przez szpital albo wniosek o
   refundację leku sprowadzanego z zagranicy (sekcja 4)
 □ Czy sprawa dotyczy DZIECKA urodzonego z ciężką/nieuleczalną chorobą —
-  sprawdź ŚWIADCZENIE "ZA ŻYCIEM" (4000 zł jednorazowo) i pozostałe
+  sprawdź ŚWIADCZENIE "ZA ŻYCIEM" (4000 zł jednorazowo; wniosek w 12 miesięcy
+  od narodzin — art. 10 ustawy, Dz.U. 2024 poz. 1829) i pozostałe
   świadczenia opiekuńcze — patrz `mod-ustawa-swiadczenia-rodzinne.md`
   (DR-04, rozbudowany 2026-07-20) dla PEŁNEGO opracowania wsparcia dla
   RODZIN i OPIEKUNÓW

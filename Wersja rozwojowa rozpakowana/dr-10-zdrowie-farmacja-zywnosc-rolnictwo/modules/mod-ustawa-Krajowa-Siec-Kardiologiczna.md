@@ -20,7 +20,7 @@ source_policy: "RZĄD 1 only"
 
 ## 2. Jakość i finansowanie
 
-- Ocena jakości według rodzajów świadczeń, wskaźniki, weryfikacja co 2 lata przez Radę (art. 19–22); publikacja wyników w BIP ośrodka (art. 25).
+- Ocena jakości w podziale na poszczególne rozpoznania, wskaźniki, weryfikacja co 2 lata przez Radę (art. 19–22); publikacja wyników w BIP ośrodka (art. 25).
 - Krajowa Rada Kardiologiczna — 13 członków, funkcja opiniodawczo-doradcza (art. 26–33).
 - Rozliczanie świadczeń z współczynnikami korygującymi (art. 34); ryczałt ośrodka koordynującego (art. 35–37, pierwszy za 2026 r. — art. 56).
 

@@ -161,7 +161,7 @@ Po wpisie: współpraca z opiekunem — 150 godzin, w tym co najmniej 75 stacjon
    uchwalona, częściowo w życie, w pełni od 2028).
 
 4. Psycholog szkolny (nauczyciel-psycholog): przepisy przejściowe nowej
-   ustawy (2026/187) zmieniają Kartę Nauczyciela w zakresie wymogów wobec
+   ustawy (2026/187) zmieniają Kartę Nauczyciela (art. 130) i Prawo oświatowe (art. 144) w zakresie wymogów wobec
    nauczycieli-psychologów (rejestr, zawieszenie/ograniczenie prawa
    wykonywania zawodu jako przesłanka zatrudnienia, art. 130 i 144) —
    wchodzą w życie razem z ustawą 19.05.2028; art. 161 nie przewiduje

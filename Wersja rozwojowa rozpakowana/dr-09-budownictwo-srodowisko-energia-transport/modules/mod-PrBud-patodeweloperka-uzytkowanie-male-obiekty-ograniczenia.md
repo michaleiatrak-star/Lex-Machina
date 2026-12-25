@@ -20,7 +20,7 @@ LUKA), strefa powodziowa a budownictwo (CAŁKOWITA LUKA).
 
 > ⛔ HARDGATE — zweryfikuj aktualny t.j. na ISAP. Ten obszar prawa jest
 > BARDZO intensywnie nowelizowany (reforma "antypatodeweloperska" weszła
-> w życie etapami 1.04.2024 i 1.08.2024 — sprawdź, czy nie doszły
+> w życie w całości 1.08.2024 — sprawdź, czy nie doszły
 > kolejne zmiany).
 
 ---
@@ -130,7 +130,8 @@ na ścianę sąsiedniego budynku.
 ### 6. Reforma — rozporządzenie ws. warunków technicznych budynków (Rozporządzenie Ministra Rozwoju i Technologii z 27.10.2023, zmieniające rozporządzenie z 12.04.2002)
 
 ```
-WEJŚCIE W ŻYCIE ETAPOWE: część od 1.04.2024, reszta od 1.08.2024
+WEJŚCIE W ŻYCIE: całość od 1.08.2024 (Dz.U. 2024 poz. 474; sprawy z wnioskiem
+  lub zgłoszeniem sprzed tej daty — przepisy dotychczasowe)
 
 ⭐ ODLEGŁOŚĆ OD GRANICY DZIAŁKI (kluczowa zmiana):
   PRZED reformą: 4 m (ściana z oknami/drzwiami) / 3 m (ściana ślepa)
@@ -219,7 +220,8 @@ WYMAGA WYŁĄCZNIE ZGŁOSZENIA (nie pozwolenia):
 **⛔ Wyjątki od zwolnień (art. 29 ust. 5a–7):** roboty z ust. 1–4 przy obiekcie
 WPISANYM do rejestru zabytków wymagają POZWOLENIA na budowę, a na obszarze
 wpisanym do rejestru — ZGŁOSZENIA (także gdy zwykle nie trzeba nic); do obu
-dołącza się pozwolenie konserwatorskie (ust. 7). Pozwolenia wymagają też
+dołącza się pozwolenie konserwatorskie albo zaświadczenie konserwatora
+o zgłoszeniu, wobec którego nie wniósł sprzeciwu (ust. 7). Pozwolenia wymagają też
 przedsięwzięcia z obowiązkową oceną oddziaływania na środowisko lub na obszar
 Natura 2000 (ust. 6 — tam też wyjątki).
 
@@ -337,7 +339,9 @@ ODRĘBNIE — WAŁY PRZECIWPOWODZIOWE (art. 176 ust. 1 pkt 5): zakaz wykonywania
   pkt 2 lit. a; wyjątki — pkt 1 lit. a, c i d)
 □ ZWOLNIENIE Z ZAKAZU (art. 77 ust. 3) — dotyczy tylko zakazów z ust. 1 pkt 3
   (ścieki, nawozy, chemikalia, odpady; cmentarze — art. 77 ust. 7);
-  przesłanka: brak zagrożenia dla jakości wód przy powodzi
+  przesłanka: brak zagrożenia dla jakości wód przy powodzi; po zwolnieniu
+  potrzebne jeszcze pozwolenie wodnoprawne (art. 390 ust. 1 pkt 2) — decyzja
+  wygasa, gdy nie uzyskano zgody wodnoprawnej w 3 lata od ostateczności (art. 77 ust. 13)
 □ NOWA ZABUDOWA — inna ścieżka: UZGODNIENIE projektu planu/WZ/lokalizacji
   z Wodami Polskimi (art. 166 ust. 2) i POZWOLENIE WODNOPRAWNE (art. 390)
 □ Organ ODMÓWI UZGODNIENIA (art. 166 ust. 10), jeśli planowana zabudowa:
@@ -409,7 +413,7 @@ teren może być OSZP nawet jeśli plan tego wprost nie precyzuje.
 - profinfo.pl, sobotajachira.pl, inspekcjadomu.pl, mycompanypolska.pl,
   ongeo.pl (2×), hplegal.pl, maxon.pl, money.pl — reforma
   "antypatodeweloperska" 2024 (rozporządzenie z 27.10.2023, wejście w
-  życie 1.04.2024/1.08.2024), wszystkie konkretne parametry (5 m, 30 m,
+  życie 1.08.2024), wszystkie konkretne parametry (5 m, 30 m,
   25%/20% teren biologicznie czynny).
 - ongeo.pl, doladowaniaenergetyczne.pl, bhp-center.com.pl,
   resources.geodetic.co, przesyl-energii.pl — strefy ochronne linii

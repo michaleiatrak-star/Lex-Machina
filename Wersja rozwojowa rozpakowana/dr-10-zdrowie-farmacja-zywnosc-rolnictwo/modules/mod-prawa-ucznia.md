@@ -51,7 +51,8 @@ Prawo oświatowe art. 98 ust. 1 pkt 17a, art. 98a–98d, 102a (dodane Dz.U. 2026
 ```
 □ SZKOŁA PODSTAWOWA — zakaz ustawowy: podczas pobytu w szkole w związku z zajęciami i na zajęciach poza szkołą
   (art. 98a ust. 1; przedszkola — art. 102a)
-□ INNE SZKOŁY — warunki albo zakaz określa STATUT (art. 98 ust. 1 pkt 17a)
+□ INNE SZKOŁY — warunki albo zakaz określa STATUT (art. 98 ust. 1 pkt 17a); statuty dostosowuje się do
+  31.12.2026, do dostosowania obowiązują dotychczasowe postanowienia (art. 2 ustawy, Dz.U. 2026 poz. 1036)
 □ WYJĄTKI (art. 98a ust. 2): zgoda nauczyciela (program nauczania, sprawdzenie wiedzy, nagły kontakt z rodzicami);
   zgoda dyrektora na wniosek — choroba, niepełnosprawność, szczególne potrzeby (odmowa z pisemnym
   uzasadnieniem); bezpośrednie zagrożenie zdrowia, życia lub mienia
@@ -84,7 +85,7 @@ dla ogólnego kontekstu kuratorium).
   wiedza/umiejętności/aktywność/pilność/sumienność, NIE udział w
   praktykach religijnych jako takich
 □ Nauka religii — WYŁĄCZNIE po złożeniu DEKLARACJI przez rodziców
-  (lub pełnoletniego ucznia) — dopiero wtedy staje się obowiązkowym
+  (w szkole ponadpodstawowej także ucznia; po osiągnięciu pełnoletności decyduje uczeń) — dopiero wtedy staje się obowiązkowym
   zajęciem edukacyjnym dla DANEGO ucznia (§ 1 rozp.
   o nauce religii, Dz.U. 2026 poz. 1648: życzenie w formie pisemnego oświadczenia; art. 53 ust. 4
   Konstytucji). Wyrok TK z 2.12.2009, sygn. U 10/07, dotyczy czego innego: wliczania oceny

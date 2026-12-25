@@ -58,7 +58,10 @@ MIKROINSTALACJA (≤50 kW elektrycznych):
     150 kW (próg WYŻSZY niż próg mikroinstalacji dla celów
     energetycznych!) są ZWOLNIONE z pozwolenia na budowę ORAZ ze
     zgłoszenia robót budowlanych (nowelizacja Prawa budowlanego z
-    2023 r.) — PV > 6,5 kW: uzgodnienie
+    2023 r.); ⛔ WYJĄTEK (art. 29 ust. 7 PrBud): przy obiekcie wpisanym do
+    rejestru zabytków — pozwolenie na budowę, na obszarze wpisanym —
+    zgłoszenie, w obu przypadkach z pozwoleniem WKZ (albo zaświadczeniem WKZ
+    o niewniesieniu sprzeciwu do zgłoszenia) — PV > 6,5 kW: uzgodnienie
     projektu z rzeczoznawcą ds. zabezpieczeń ppoż. i zawiadomienie PSP
     (art. 29 ust. 4 pkt 3 lit. c PrBud). Sprawdź
     dodatkowe warunki techniczne (np. wysokość konstrukcji) w module
@@ -122,7 +125,8 @@ Sieć powyżej 1 kV: umowa wygasa z mocy prawa bez zawiadomienia operatora o ost
 pozwoleniu na budowę w **24 miesiące** od zawarcia (PV, magazyny, odbiory), **36 miesięcy**
 (wiatr, biogaz, transformatory i rozdzielnie) albo **60 miesięcy** (kolej). Wyjątki i oświadczenie:
 ust. 2ᵇ–2ᶜ; jednorazowe wydłużenie do 24 miesięcy na wniosek złożony przed terminem, z dodatkowym
-zabezpieczeniem 60 zł/kW: ust. 2ʰ–2ⁱ. Zabezpieczenie umowy (30 zł/kW do 100 MW, 60 zł/kW powyżej,
+zabezpieczeniem 60 zł/kW: ust. 2ʰ–2ⁱ. Ust. 2ᵃ–2ⁱ nie stosuje się do inwestycji z ustaw
+o energetyce jądrowej i o morskich farmach wiatrowych (ust. 2ʲ). Zabezpieczenie umowy (30 zł/kW do 100 MW, 60 zł/kW powyżej,
 maks. 12 mln zł) składa się w **14 dni** od zawarcia umowy, inaczej umowa wygasa (ust. 8c⁹).
 W art. 13–14 niżej „ust. 2b–2j" to ust. 2ᵇ–2ʲ (litera w indeksie), nie zwykłe ust. 2b–2f.
 

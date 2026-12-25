@@ -263,7 +263,7 @@ Przed końcową odpowiedzią sprawdź:
   zainteresowanego (⚠️ PRZED wejściem RODO w 2018 r. obowiązywała
   opłata — dziś JUŻ NIE)
 □ ⭐ WYJĄTEK: jeśli skargę składa PEŁNOMOCNIK — WYMAGANA opłata
-  SKARBOWA za pełnomocnictwo, obecnie 17 zł, PLUS dołączenie ORYGINAŁU
+  SKARBOWA za pełnomocnictwo, obecnie 17 zł (zwolnione m.in. pełnomocnictwo dla małżonka, wstępnego, zstępnego lub rodzeństwa), PLUS dołączenie ORYGINAŁU
   albo urzędowo poświadczonego odpisu pełnomocnictwa (art. 33 § 3 KPA;
   adwokat i radca uwierzytelniają odpis sami)
 □ WŁAŚCIWOŚĆ MIĘDZYNARODOWA (sprawy transgraniczne w UE): skargę można

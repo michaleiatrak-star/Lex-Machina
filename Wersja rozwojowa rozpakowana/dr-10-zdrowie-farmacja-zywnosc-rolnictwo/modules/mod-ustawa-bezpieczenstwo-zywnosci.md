@@ -44,7 +44,8 @@
 Wymagania dla producentów i sprzedawców żywności: rejestracja albo zatwierdzenie zakładu przez państwowego
 powiatowego lub granicznego inspektora sanitarnego (art. 61–62) — wniosek co najmniej 14 dni przed rozpoczęciem
 działalności, start dopiero po zatwierdzeniu lub wpisie (art. 63 ust. 1, art. 64 ust. 1; brak wniosku: kara
-1000–5000 zł, art. 103),
+1000–5000 zł, art. 103; sprzedaż żywności na odległość, w tym przez internet, bez wniosku o wpis —
+przestępstwo, do roku pozbawienia wolności, art. 98),
 system HACCP, znakowanie, śledzenie (traceability). Nadzór: Inspekcja Sanitarna (GIS/PPIS)
 i Inspekcja Weterynaryjna (GIW) w zależności od rodzaju produktu.
 
@@ -263,8 +264,9 @@ PROJEKT Z 2023 R. (nowelizacja rozp. MRiRW z 23.12.2014 ws.
 MOM (MIĘSO ODDZIELONE MECHANICZNIE) — KLUCZOWE dla realnej zawartości:
   → MOM/Bader NIE JEST "mięsem" w rozumieniu przepisów — NIE WLICZA
     SIĘ do deklarowanej zawartości procentowej mięsa w nazwie wyrobu
-  → OBOWIĄZEK etykietowy: MOM musi być wskazane na etykiecie (nazwa/
-    skrót) wraz z PROCENTOWĄ zawartością — jeśli MOM jest na
+  → OBOWIĄZEK etykietowy: w wykazie składników pełna nazwa „mięso
+    oddzielone mechanicznie” i gatunek zwierząt (zał. VII cz. B pkt 18 rozp.
+    1169/2011); procent tylko w przypadkach z art. 22 (QUID) — jeśli MOM jest na
     PIERWSZYM miejscu listy składników, oznacza to, że jest go
     NAJWIĘCEJ w produkcie
 
@@ -403,9 +405,11 @@ poszczególnych określeń nazewniczych ISTNIEJĄ — ale to NIE JEST prawo
 powszechnie obowiązujące, tylko DOBROWOLNY STANDARD BRANŻOWY ustalony
 przez FEDIAF (Europejska Federacja Przemysłu Karm dla Zwierząt
 Domowych), który producenci PRZYJĘLI jako konwencję. Polskie/unijne
-przepisy o etykietowaniu karm NIE określają precyzyjnie sposobu
-deklarowania składu — zakazują jedynie wprowadzania w błąd (informacji
-nieprawdziwych, sugerowania cech wyjątkowych bez pokrycia).
+przepisy nie ustalają tych progów, ale zakazują wprowadzania w błąd i
+nakazują podać na etykiecie nazwę i ODSETEK WAGOWY składnika
+wyróżnionego słowem, ilustracją lub symbolem (np. „z kurczakiem”)
+oraz wykaz materiałów paszowych malejąco (art. 17 ust. 1 lit. e i
+ust. 2 lit. a rozp. (WE) 767/2009).
 
 SKALA FEDIAF (odnosi się TYLKO do NAZWANEGO składnika, NIE do
   całkowitej zawartości mięsa w produkcie):
@@ -432,7 +436,8 @@ KONTRAST Z DOBRYMI PRAKTYKAMI RYNKOWYMI: część producentów (w tym
   polskich) oferuje karmy z przejrzystą etykietą, gdzie KAŻDY
   składnik mięsny jest nazwany i podany procentowo, z całkowitą
   zawartością mięsa rzędu 95-97% — pokazuje to, że wysoka
-  przejrzystość jest MOŻLIWA, ale NIE JEST prawnie wymagana
+  przejrzystość jest MOŻLIWA; prawnie wymagany jest procent składnika
+  wyróżnionego na etykiecie, nie każdego
 
 Potwierdzone w 4+ zgodnych źródłach 2026 r. (karmito.pl, zoobranza.
 com.pl, Virbac Polska [producent weterynaryjny]).

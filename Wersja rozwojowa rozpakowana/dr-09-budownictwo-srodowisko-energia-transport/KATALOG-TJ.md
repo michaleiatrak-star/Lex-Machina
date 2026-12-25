@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-09 (494)
+## Obowiązujące teksty jednolite — DR-09 (495)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -493,6 +493,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UOpak — o gospodarce opakowaniami i odpadami opakowaniowymi | Dz.U. 2026 poz. 619 t.j.; zm. po t.j.: 2026/1754 [OD 2027-01-01: 2026/1754], 2026/1605 [OD 2028-01-01: 2026/1605]; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] | mod-UE-PPWR-EUDR-rozporzadzenia-srodowiskowe, mod-system-kaucyjny-opakowania | nagłówek modułu |
 | UOZ — o ochronie zabytków i opiece nad zabytkami | Dz.U. 2024 poz. 1292 t.j.; zm. po t.j.: 2025/1168 od 2026-02-26, 2026/483 od 2026-04-16, 2025/1673 od 2026-06-03, 2023/1904 [OD 2027-01-01: 2023/1904], 2024/1907 [OD 2027-01-01: 2024/1907], 2025/1673 [OD 2027-01-01: 2025/1673], 2026/875 [OD 2027-01-01: 2026/875] | mod-ustawa-zabytki-rewitalizacja, mod-formy-ochrony-przyrody-obszary-chronione, mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej, mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja | nagłówek modułu |
 | UOZE — o odnawialnych źródłach energii | Dz.U. 2026 poz. 68 t.j.; zm. po t.j.: 2026/516 od 2026-04-30, 2026/900 od 2026-07-21, 2026/912 od 2026-07-31, 2026/1347 od 2026-10-17, 2026/1347 od 2026-10-19, 2026/1347 od 2026-12-01, 2026/1347 [OD 2027-01-17: 2026/1347], 2026/1347 [OD 2027-02-17: 2026/1347] | mod-PrBud-prawo-budowlane, mod-PrEnergetyczne-URE-OZE, mod-ustawa-obszary-morskie-administracja-morska, mod-ustawa-prawo-gazowe | nagłówek modułu |
+| UPN — o przeciwdziałaniu narkomanii | Dz.U. 2023 poz. 1939 t.j.; zm. po t.j.: 2026/1004 od 2026-08-27 | mod-narkomania-current-state-COV, mod-ustawa-narkomania, mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja | nagłówek modułu |
 | UPZP — o planowaniu i zagospodarowaniu przestrzennym | Dz.U. 2026 poz. 538 t.j.; zm. po t.j.: 2026/781 od 2026-07-01, 2026/912 od 2026-07-31, 2026/781 od 2026-10-01, 2026/864 od 2026-10-01, 2026/781 [OD 2027-01-01: 2026/781] | mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-MPZP-WZ-planowanie-przestrzenne, mod-ustawa-zabytki-rewitalizacja, mod-POS-prawo-ochrony-srodowiska-szczegoly, mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia, mod-PrBud-prawo-budowlane, mod-PrGeodezyjne-kartografia-wywlaszczenia, mod-formy-ochrony-przyrody-obszary-chronione, mod-ustawa-Krajowy-Zasob-Nieruchomosci, mod-ustawa-OOS-oceny-srodowiskowe, mod-ustawa-architekci-inzynierowie-budownictwa-zawod, mod-ustawa-obszary-morskie-administracja-morska, mod-ustawa-planowanie-przestrzenne | nagłówek modułu |
 | Ustawa — o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków | Dz.U. 2026 poz. 920 t.j. | mod-ustawa-termomodernizacja-CEEB | nagłówek modułu |
 | USZAI — o samorządach zawodowych architektów oraz inżynierów budownictwa | Dz.U. 2025 poz. 1783 t.j.; zm. po t.j.: 2026/1161 od 2026-10-02 | mod-PrBud-uzupelnienie-pokrycia-2026, mod-ustawa-architekci-inzynierowie-budownictwa-zawod | nagłówek modułu |

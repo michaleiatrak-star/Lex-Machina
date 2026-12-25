@@ -196,7 +196,9 @@ WT (art. 102a–102c PrBud; `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a).
 2002 (Dz.U. 2023 poz. 2442, zm. 2024 poz. 474), od 1.12.2026 § 52 WT z
 Dz.U. 2026 poz. 1579. WYJĄTKI: lokal na pierwszej LUB drugiej
 kondygnacji nadziemnej z bezpośrednim dostępem z zewnątrz; budynki
-jednorodzinne; budynki z pozwoleniem/zgłoszeniem sprzed 1.08.2024.
+jednorodzinne; budynki z pozwoleniem/zgłoszeniem sprzed 1.08.2024;
+budynki zamieszkania zbiorowego — tylko wg § 56a WT 2002, nowy § 52 WT
+tego wyjątku nie ma.
 
 (Pierwotny zapis 2026-07-30: „nowelizacja rozporządzenia ws. warunków
 technicznych budynków wchodzi w życie WE WRZEŚNIU 2026 R.” — nie

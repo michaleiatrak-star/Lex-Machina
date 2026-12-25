@@ -94,7 +94,7 @@ Nie zastępuj KERP stanowiskiem komisji etyki ani opracowaniem prasowym. Stanowi
 
 ## 7. OC i opłaty
 
-Po nowelizacji 2026 szczególnie uważnie sprawdzaj aktualny model OC w ustawie i aktach wykonawczych. Umowę zawiera KIRP na rachunek radców; rezygnacja z dowodem własnej umowy — do dziekana w 14 dni od udostępnienia informacji o umowie albo od uzyskania prawa wykonywania zawodu (art. 22⁷ ust. 3, 5, 7). Zakres i suma: rozporządzenie Dz.U. 2026 poz. 1652, od 19.12.2026 (poprzednie, 2003 poz. 2135, straciło moc; umowy wcześniejsze trwają do końca swojego okresu — § 5). Kwot, sum gwarancyjnych i stawek nie utrwalaj w module.
+Po nowelizacji 2026 szczególnie uważnie sprawdzaj aktualny model OC w ustawie i aktach wykonawczych. Umowę zawiera KIRP na rachunek radców; rezygnacja z dowodem własnej umowy — do dziekana w 14 dni od udostępnienia informacji o umowie albo od uzyskania prawa wykonywania zawodu (art. 22⁷ ust. 3, 5, 7); dowód własnej umowy na kolejny okres — najpóźniej 14 dni przed końcem dotychczasowej, inaczej radca wchodzi w umowę KIRP (ust. 8). Zakres i suma: rozporządzenie Dz.U. 2026 poz. 1652, od 19.12.2026 (poprzednie, 2003 poz. 2135, straciło moc; umowy wcześniejsze trwają do końca swojego okresu — § 5). Kwot, sum gwarancyjnych i stawek nie utrwalaj w module.
 
 Aktualne rozporządzenie o opłatach za czynności radców prawnych ma tekst jednolity ogłoszony w **Dz.U. 2026 poz. 118**. Koszty pomocy prawnej z urzędu mają odrębny obowiązujący akt — weryfikuj go osobno w ELI.
 

@@ -420,7 +420,9 @@ Dz.U. Nr 30 poz. 170, uchylone na podstawie art. 2 ustawy z 17.06.2004 o
 zmianie ustawy — Prawo łowieckie, Dz.U. Nr 172 poz. 1802) — źródło zbieżne:
 faolex.fao.org (pełny tekst), prawo.pl, strazlowiecka.poznan.uw.gov.pl.
 Przykładowe stawki z 2005 r. (rozporządzenie bez zmian, ELI 2026-12-23): 14 000 zł/łoś, 5 800 zł/
-jeleń szlachetny, 2 300 zł/dzik, 2 000 zł/sarna.
+jeleń szlachetny, 2 300 zł/dzik, 2 000 zł/sarna. Dolicz: przy samcach zwierzyny płowej kwotę
+zależną od masy trofeum (§ 2 ust. 2–3; łoś i jeleń szlachetny 2 000 albo 7 000 zł, sarna 1 000
+albo 5 000 zł), a przy pozyskaniu inaczej niż z broni palnej — 20% całości (§ 2 ust. 4).
 
 ---
 

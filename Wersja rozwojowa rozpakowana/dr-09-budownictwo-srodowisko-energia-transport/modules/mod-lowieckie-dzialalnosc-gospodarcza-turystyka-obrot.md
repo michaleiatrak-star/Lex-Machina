@@ -205,7 +205,7 @@ z 7.02.2005 r., Dz.U. 2005 nr 27 poz. 231.
 z art. 18 — usług turystycznych z polowaniami, NIE obrotu zwierzyną
 z art. 22):**
 
-1. **Etap 1 (ust. 1):** stwierdzenie naruszeń warunków z art. 18 ust. 1 →
+1. **Etap 1 (ust. 1):** stwierdzenie naruszeń warunków wymaganych do działalności z art. 18 ust. 1 →
    marszałek województwa **wzywa do usunięcia naruszeń** w wyznaczonym
    terminie (przepis nie precyzuje długości terminu — pozostawiony do
    uznania organu, ⚠️ NIEUSTALONE czy istnieje minimalny standard z Prawa

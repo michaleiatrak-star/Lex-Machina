@@ -119,7 +119,9 @@ Właściwy organ: UP RP / WSA w Warszawie (z zasady dla decyzji UP RP) /
 Środek: decyzja UP RP w sprawie własności przemysłowej — wniosek o ponowne
   rozpatrzenie, 2 miesiące od doręczenia, przy postanowieniu 1 miesiąc (art. 244
   ust. 1 i 4 PWP, t.j. Dz.U. 2023 poz. 1170), skarga do sądu administracyjnego
-  (art. 248 PWP) / skarga do WSA (30 dni od doręczenia uchwały KRRP — art. 23a ust. 4) /
+  (art. 248 PWP); decyzja co do istoty wydana po rozprawie w postępowaniu spornym (np. unieważnienie
+  prawa, art. 255 PWP) — bez wniosku o ponowne rozpatrzenie, od razu skarga do sądu administracyjnego
+  w 30 dni (art. 256 ust. 3 i art. 257 PWP, art. 53 § 1 PPSA) / skarga do WSA (30 dni od doręczenia uchwały KRRP — art. 23a ust. 4) /
   pozew / odwołanie dyscyplinarne
   ↓
 Walidacja formalna: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md

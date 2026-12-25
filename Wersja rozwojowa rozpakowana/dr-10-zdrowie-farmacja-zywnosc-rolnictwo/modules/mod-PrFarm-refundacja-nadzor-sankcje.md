@@ -66,6 +66,8 @@ POZIOMY ODPŁATNOŚCI PACJENTA:
   → 50% limitu finansowania
   → 30% limitu finansowania
   → pełna odpłatność poza limitem
+  → odpłatność obniża się o 10% (lek wytwarzany w RP albo z substancji czynnej wytworzonej w RP) lub 15%
+    (oba warunki) — art. 6 ust. 2a
 
 RECEPTA NA LEK REFUNDOWANY:
   → wystawiana przez osobę uprawnioną (art. 2 pkt 14, art. 48 ust. 1 URef) — także lekarza bez umowy z NFZ,

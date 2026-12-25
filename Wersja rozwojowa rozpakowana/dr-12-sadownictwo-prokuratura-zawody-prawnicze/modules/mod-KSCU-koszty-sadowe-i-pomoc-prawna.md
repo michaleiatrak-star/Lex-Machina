@@ -94,7 +94,7 @@ Przy wniosku ustal:
 - osoba fizyczna czy osoba prawna/jednostka organizacyjna;
 - zakres żądanego zwolnienia;
 - aktualne ustawowe przesłanki;
-- wymagane oświadczenia, dokumenty i formularze (wniosek pełnomocnika zawodowego bez oświadczenia z art. 102 ust. 2 podlega zwrotowi bez wzywania — art. 102 ust. 4);
+- wymagane oświadczenia, dokumenty i formularze (wniosek strony reprezentowanej przez adwokata lub radcę prawnego bez oświadczenia z art. 102 ust. 2 podlega zwrotowi bez wzywania — art. 102 ust. 4);
 - termin opłaty po oddaleniu wniosku: gdy pismo z opłatą stałą lub stosunkową wniósł pełnomocnik zawodowy, tydzień biegnie bez wezwania od doręczenia albo ogłoszenia postanowienia, a po zażaleniu w terminie — od postanowienia oddalającego zażalenie (art. 112 ust. 3); ponowny wniosek na tych samych okolicznościach nie ma wpływu (ust. 4);
 - czy sąd może zwolnić częściowo;
 - właściwy środek zaskarżenia od odmowy według aktualnego KPC/KSCU.

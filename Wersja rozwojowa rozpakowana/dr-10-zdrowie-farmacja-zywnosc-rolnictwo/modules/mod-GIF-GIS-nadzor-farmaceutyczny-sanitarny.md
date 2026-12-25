@@ -209,7 +209,7 @@ Dz.U. 2024 poz. 416 t.j. ze zm. — VER ELI 2026-08-28.
   inspektor nakazuje decyzją usunięcie uchybień w terminie.
 - **art. 27 ust. 2:** gdy naruszenie spowodowało bezpośrednie zagrożenie życia lub
   zdrowia ludzi, inspektor nakazuje (obowiązek, nie uznanie) m.in. unieruchomienie
-  zakładu/części, zamknięcie obiektu, wyłączenie środka transportu albo wycofanie
+  zakładu/części, zamknięcie budynku, wyłączenie środka transportu albo wycofanie
   produktu z obrotu; decyzja podlega natychmiastowemu wykonaniu z mocy ustawy.
 - **art. 28:** sprzeciw wobec uruchomienia obiektu / technologii
   wstrzymuje dalsze działania do wydania decyzji przez inspektora wyższego stopnia (ust. 2).
@@ -225,7 +225,7 @@ I instancji. Najpierw ustal rzeczową i miejscową właściwość konkretnego
 państwowego inspektora oraz przepis szczególny (żywność, choroby zakaźne,
 chemikalia, kosmetyki, działalność lecznicza itd.).
 Obowiązkowe szczepienia, kwarantanna, izolacja: ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób
-zakaźnych u ludzi (Dz.U. 2025 poz. 1675 t.j. ze zm., art. 5 i 17).
+zakaźnych u ludzi (Dz.U. 2025 poz. 1675 t.j. ze zm., szczepienia art. 5 i 17, decyzja inspektora art. 33, izolacja i kwarantanna art. 34).
 
 ---
 
@@ -410,7 +410,7 @@ TRYBY:
   C. Procedura wzajemnego uznania (MRP) — rozszerzenie istniejącego pozwolenia
   D. Procedura centralna (EMA) — pozwolenie EU-wide (lek innowacyjny, biologiczny)
 
-POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat (art. 7 ust. 3 PF) → przedłużenie na czas nieokreślony na wniosek złożony co najmniej 9 miesięcy przed upływem ważności, weterynaryjne 6 miesięcy (art. 29 ust. 2)
+POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat (art. 7 ust. 3 PF) → przedłużenie na czas nieokreślony na wniosek złożony co najmniej 9 miesięcy przed upływem ważności (art. 29 ust. 2); weterynaryjne: od razu na czas nieokreślony (art. 5 ust. 2 rozp. UE 2019/6)
 (Zezwolenie na aptekę: bezterminowe — do cofnięcia (art. 103 PF) albo wygaśnięcia, m.in. przez śmierć, rezygnację lub
  likwidację (art. 104 ust. 1); po śmierci właściciela następcy spełniający warunki: 12 miesięcy na wniosek o zmianę, inaczej wygasa (ust. 1a–1b))
 ZMIANA WARUNKÓW: CharPL, SPC — decyzja URPL; duże/małe zmiany (wg rozporządzeń)
@@ -454,7 +454,7 @@ BENCHMARKING:
   → Portal NSA: nsa.gov.pl | TSUE: curia.europa.eu
   ⚠️ NIEZWERYFIKOWANE — wyszukaj URL przed powołaniem
 
-REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymanie decyzji
+REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymanie decyzji (sąd nie wstrzyma cofnięcia z art. 103 ust. 1 pkt 2 i ust. 2 pkt 3 PF: art. 108 ust. 4a wyłącza art. 61 § 3 PPSA)
               □ Argumentacja z wyroku TSUE  □ Skarga do rzecznika odpowiedzialności zawodowej (OIA); po orzeczeniu Naczelnego Sądu Aptekarskiego: kasacja do SN, 2 mies. (art. 46b UIA)
 ```
 
