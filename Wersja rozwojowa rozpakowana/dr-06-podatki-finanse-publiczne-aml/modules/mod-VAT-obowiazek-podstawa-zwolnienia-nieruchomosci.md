@@ -613,7 +613,9 @@ są NAJWAŻNIEJSZYM praktycznie podzbiorem zwolnień przedmiotowych)
     VAT, JEŚLI zwolnienie WYNIKA z przepisów O VAT) CO DO zasady NIE
     podlega RÓWNOCZEŚNIE PCC — sprzedaż NIERUCHOMOŚCI zwolniona Z
     VAT na PODSTAWIE pkt 10/10a (BEZ wyboru opcji opodatkowania) →
-    NABYWCA płaci PCC (2% wartości RYNKOWEJ nieruchomości) — sprzedaż
+    NABYWCA płaci PCC (2% wartości RYNKOWEJ nieruchomości; zwolnienie:
+    osoba fizyczna kupująca pierwsze mieszkanie lub dom — art. 9 pkt 17
+    ustawy o PCC) — sprzedaż
     OPODATKOWANA VAT (w TYM PRZEZ wybór opcji Z ust. 10-11) → BRAK
     PCC po stronie NABYWCY — ⛔ WYJĄTEK: SZÓSTY i każdy następny LOKAL
     MIESZKALNY kupowany przez tego samego nabywcę w budynku lub budynkach

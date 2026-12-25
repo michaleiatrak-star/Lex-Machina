@@ -34,7 +34,7 @@ PRZEDMIOT OPODATKOWANIA (art. 100): główne kategorie ZDARZEŃ (ust. 1):
   innym NIŻ osobowy (np. CIĘŻAROWYM z homologacją), ZAREJESTROWANYM
   W Polsce, ZMIAN konstrukcyjnych ZMIENIAJĄCYCH rodzaj TEGO pojazdu
   NA samochód OSOBOWY — ⭐⭐ ISTOTNE dla PRAKTYKI: "przeróbka" pojazdu
-  DOSTAWCZEGO na OSOBOWY (np. usunięcie PRZEGRODY/dodatkowych siedzeń)
+  DOSTAWCZEGO na OSOBOWY (np. usunięcie PRZEGRODY i montaż dodatkowych siedzeń)
   RODZI OBOWIĄZEK zapłaty AKCYZY, ANALOGICZNIE do PIERWOTNEGO nabycia
   samochodu OSOBOWEGO
 
@@ -155,8 +155,12 @@ PROCEDURA UZYSKANIA (Rozdz. 3, art. 125-129): WNIOSEK o wydanie
 ZWROT/WYMIANA ZNAKÓW W RAZIE STRAT (art. 138; od 8.02.2027 art. 137a,
   a delegacje do rozporządzeń w art. 137b [OD 2027-02-08: 2026/1398]): W razie strat ZNAKÓW
   wskutek UTRATY/uszkodzenia/zniszczenia W procesie OZNACZANIA, W
-  GRANICACH dopuszczalnej NORMY strat — PRZYSŁUGUJE zwrot WPŁACONYCH
-  kwot LUB prawo do OTRZYMANIA nowych ZNAKÓW W zamian
+  GRANICACH dopuszczalnej NORMY strat — PRZYSŁUGUJE zwrot kwot
+  stanowiących WARTOŚĆ znaków podatkowych LUB prawo do nowych ZNAKÓW — tylko
+  podmiotom z ust. 1 (skład podatkowy, właściciel wyrobów z art. 13 ust. 3,
+  podmiot z art. 116 ust. 1 pkt 7, producent poza składem z art. 47 ust. 1
+  pkt 1, 2, 4, 5) i pod WARUNKIEM przedstawienia protokołu strat oraz zwrotu
+  lub zniszczenia znaków (ust. 3)
 
 ⭐ POWIĄZANIE Z KKS: BRAK oznaczenia znakami AKCYZY lub UŻYCIE znaków
   PODROBIONYCH/nieprawidłowych to NAJCZĘSTSZY samodzielny zarzut W
@@ -215,8 +219,9 @@ mimo iż TO ODRĘBNY od KKS, ADMINISTRACYJNY mechanizm SANKCYJNY
 sądu karnego).
 
 PRZYKŁADOWA KONSTRUKCJA (art. 138u) — kara ZA naruszenia PROCEDURALNE
-  związane z SYSTEMEM (EMCS): W przypadku GDY podmiot ODBIERAJĄCY,
-  będący UŻYTKOWNIKIEM Systemu, NIE SPORZĄDZI projektu RAPORTU
+  związane z SYSTEMEM (EMCS): W przypadku GDY podmiot ODBIERAJĄCY
+  z art. 2 ust. 1 pkt 32 lit. b (wyroby zwolnione ze względu na przeznaczenie
+  albo z zerową stawką, poza procedurą zawieszenia), będący UŻYTKOWNIKIEM Systemu, NIE SPORZĄDZI projektu RAPORTU
   odbioru ALBO nie PRZEDSTAWI naczelnikowi DOKUMENTU zastępującego
   raport ODBIORU w terminie Z art. 46i ust. 2 — NAKŁADA się KARĘ
   pieniężną w WYSOKOŚCI 5000 zł.

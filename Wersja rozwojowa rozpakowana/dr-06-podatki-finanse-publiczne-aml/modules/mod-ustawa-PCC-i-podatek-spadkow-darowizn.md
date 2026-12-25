@@ -88,8 +88,9 @@ sankcji)
   kontroli CELNO-SKARBOWEJ) — RÓWNIEŻ dotyczy sytuacji, GDY
   podatnik POWOŁUJE się NA zwolnienie rodzinne, ALE NIE
   UDOKUMENTOWAŁ wymaganego PRZELEWU — SKUTEK: UTRATA prawa DO
-  zwolnienia, opodatkowanie WEDŁUG karnej stawki **20%** CAŁEJ
-  kwoty pożyczki
+  zwolnienia, opodatkowanie WEDŁUG karnej stawki **20%**
+  nadwyżki pożyczki ponad kwotę wolną I grupy (do tej kwoty zwalnia
+  osobno art. 9 pkt 10 lit. c)
 
 ⭐ KRĘGI OSÓB — RÓŻNICE PRAKTYCZNE:
   → ciotka/wujek/BRATANEK (II grupa PODATKOWA): NIGDY nie korzystają
@@ -288,7 +289,9 @@ PODSTAWA: art. 16 ustawy SD (aktualny t.j. Dz.U. 2026 poz. 478,
   JEŚLI wprowadza SIĘ PÓŹNIEJ: MA **ROK** od złożenia SD-3 NA
   zamieszkanie I zameldowanie, A SAM 5-letni okres LICZY SIĘ
   DOPIERO OD DNIA zameldowania — ⚠️ NIE WLICZA SIĘ okresów
-  zamieszkiwania SPRZED daty złożenia zeznania
+  zamieszkiwania SPRZED daty złożenia zeznania. Przy darowiźnie w
+  formie AKTU NOTARIALNEGO wszystkie te terminy (także 6 miesięcy z
+  pkt 1) biegną od ZAWARCIA UMOWY, nie od SD-3 (ust. 2 pkt 2–5)
 
 ⭐ MOMENT OCENY spełnienia WARUNKÓW z art. 16 ust. 2: DLA spadku —
   DZIEŃ ŚMIERCI spadkodawcy (OTWARCIE spadku) — sądowe POSTANOWIENIE

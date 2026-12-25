@@ -146,7 +146,9 @@ Banki i SKOK (od 1.01.2026, Dz.U. 2025 poz. 1658; art. 19 ust. 1 pkt 3–5):
      23% banki (bez spółdzielczych); 21% banki spółdzielcze i SKOK;
      11% gdy spełniają warunek małego podatnika — stawki przejściowe:
      art. 38aa (pkt 3): 30% za rok rozpoczęty w 2026 r., 26% w kolejnym;
-     art. 38ab (pkt 4): 27% za rok rozpoczęty w 2026 r., 23% w kolejnym
+     art. 38ab (pkt 4): 27% za rok rozpoczęty w 2026 r., 23% w kolejnym;
+     art. 38ac (pkt 5, zamiast 11%): 17% za rok rozpoczęty w 2026 r., 13% w kolejnym;
+     nie dotyczą roku wdrażania planu naprawy albo programu naprawczego (art. 38ad)
      (ust. 1 pkt 2 lit. b popr. 2026/779 od 1.07.2026) — t.j. Dz.U. 2026
      poz. 554; szczegóły lat przesuniętych — art. 38aa–38ad
 Estoński CIT (ryczałt od dochodów spółek):
@@ -247,7 +249,8 @@ WYŁĄCZENIA (katalog w art. 24ca ust. 14, NIE zamknięty w tym module —
   ust. 1: 30% (rok podatkowy rozpoczynający się w 2027 r.), 26% (2028 r.), 23% (2029 r.;
   przesunięcia i przedłużenia — ust. 2–3) dla podatników z ust. 4 i 13: m.in. wydobycie
   gazu/ropy, produkcja i obrót paliwami ciekłymi, obrót gazem, przesył i dystrybucja
-  energii elektrycznej, przychody > 50 mln euro, ≥ 75% przychodów z tej działalności,
+  energii elektrycznej, przychody > 50 mln euro, ≥ 75% przychodów z tej działalności
+  (przy ≥ 33% i < 75% — podwyższona stawka tylko od części podstawy, ust. 13 pkt 1 i ust. 14),
   jednostka składowa grupy objętej ustawą o opodatkowaniu wyrównawczym (ust. 5 —
   bez tego warunku przy przychodach > 750 mln euro); od roku podatkowego
   rozpoczynającego się po 2026-12-31 (art. 26 noweli).

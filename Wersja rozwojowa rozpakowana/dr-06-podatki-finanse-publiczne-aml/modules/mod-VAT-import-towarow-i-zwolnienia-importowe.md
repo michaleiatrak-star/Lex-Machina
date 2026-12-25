@@ -85,6 +85,9 @@
   [OD 2027-01-01: 2026/1270] ust. 1 pkt 3 — przy uproszczeniach z art. 166
   i 182 UKC podatek wykazuje się w zgłoszeniu uzupełniającym.
 ⭐ art. 33b — DEKLARACJA IMPORTOWA przy odprawie scentralizowanej;
+  do naczelnika UCS i z wpłatą podatku do 16. dnia miesiąca po miesiącu
+  powstania obowiązku, nie później niż przed złożeniem deklaracji podatkowej
+  (ust. 2–3; wpłata z zastrzeżeniem art. 33a);
   w brzmieniu od 2026-11-18 (2026/1446): ust. 1a — przy zgłoszeniu przez
   przedstawiciela pośredniego deklarację składa podatnik, na rzecz
   którego składane jest zgłoszenie; ust. 2 — składana za pomocą środków
@@ -237,7 +240,9 @@
   ≤150 EUR → `mod-VAT-podatek-od-towarow-i-uslug.md` (OSS/IOSS)
   oraz art. 138a–138h. Bez IOSS: art. 138i — zgłaszający operator pocztowy
   lub AEO może pobrać VAT od odbiorcy najpóźniej przy doręczeniu i wpłacić
-  go do 16. dnia następnego miesiąca.
+  go do 16. dnia następnego miesiąca; od 2026-11-04 (2026/1446) musi złożyć
+  naczelnikowi UCS oświadczenie o tym rozliczaniu (ust. 2 pkt 2 lit. b), a do
+  16. dnia następnego miesiąca także deklarację miesięczną (ust. 5).
 
 ⚠️ art. 52 — przesyłki OD OSOBY FIZYCZNEJ DO OSOBY FIZYCZNEJ
   (równowartość **45 EUR**), przy ŁĄCZNYCH warunkach: brak przeznaczenia

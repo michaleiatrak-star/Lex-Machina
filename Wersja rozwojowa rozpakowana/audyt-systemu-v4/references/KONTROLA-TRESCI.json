@@ -584,6 +584,14 @@
    "wiersz": "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-01-ogolny-mienie-rozboj.md: ⚠️ Aktualny próg 800 zł obowiązuje od 01.10.2023 — re-ver F-135: ELI/API Sejmu, Dz.U. 2025 poz. 734, 2026-08-28; aktualn",
    "wynik": "zgodne"
   },
+  "3d23989d0932047b": {
+   "brzmienie": "774cb9765ad6",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/1263 art. 7: 0.5 %, 2 %, 20 %",
+   "uwaga": "przeczytane: wartość albo jednostka z innego aktu lub ustępu powołanego w wierszu",
+   "wiersz": "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-czynnosci-sprawdzajace-dzial-V.md: (dziś 0,5% — art. 7 ust. 1 pkt 4; w sprawie NSA 2%) po pierwszej czynności sprawdzającej nie chroni przed stawką 20%",
+   "wynik": "zgodne"
+  },
   "3e78c408c3ba6d1a": {
    "brzmienie": "75818194eddc",
    "data": "2026-12-22",
@@ -1814,6 +1822,14 @@
    "przepis": "DU/2026/1263 art. 120: 100 %",
    "uwaga": "przeczytane: wartość w przepisie powołanym w tym lub sąsiednim wierszu (inny akt albo ustęp)",
    "wiersz": "dr-06-podatki-finanse-publiczne-aml/modules/mod-odliczenia-uzytek-mieszany-firma-prywatny-KUP.md: Towar w celu ODSPRZEDAŻY (handel)     | Zasady OGÓLNE (100%, związek ze sprzedażą opodatkowaną) LUB procedura VAT MARŻA ",
+   "wynik": "zgodne"
+  },
+  "e6e1e8e3e77a599c": {
+   "brzmienie": "dda022d3ee24",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/554 art. 38ac: 11 %",
+   "uwaga": "przeczytane: wartość albo jednostka z innego aktu lub ustępu powołanego w wierszu",
+   "wiersz": "dr-06-podatki-finanse-publiczne-aml/modules/mod-CIT-podatek-dochodowy-prawne.md: art. 38ac (pkt 5, zamiast 11%): 17% za rok rozpoczęty w 2026 r., 13% w kolejnym;",
    "wynik": "zgodne"
   },
   "e736485731faa8ee": {
@@ -35057,7 +35073,7 @@
    "wartosci": 1
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-CIT-podatek-dochodowy-prawne.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2023/2151": [
      "17",
@@ -35126,6 +35142,8 @@
      "3",
      "38aa",
      "38ab",
+     "38ac",
+     "38ad",
      "4",
      "6"
     ],
@@ -35254,9 +35272,9 @@
     "sha": "e4444b11f68a"
    },
    "otwarte": 0,
-   "porownane": 36,
-   "sha": "aa82f604324d",
-   "wartosci": 92
+   "porownane": 40,
+   "sha": "a0159c5fe582",
+   "wartosci": 97
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md": {
    "data": "2026-12-25",
@@ -35510,12 +35528,13 @@
    "wartosci": 22
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-czynnosci-sprawdzajace-dzial-V.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "155",
      "162",
-     "3"
+     "3",
+     "7"
     ],
     "DU/2026/622": [
      "143",
@@ -35538,6 +35557,7 @@
      "278a",
      "280",
      "3",
+     "7",
      "81"
     ]
    },
@@ -35577,9 +35597,9 @@
     "sha": "9d47a430867e"
    },
    "otwarte": 0,
-   "porownane": 5,
-   "sha": "7425806d8c45",
-   "wartosci": 12
+   "porownane": 8,
+   "sha": "d2ae0c519a66",
+   "wartosci": 13
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-dzial-IV-rozdzial-11-dowody.md": {
    "data": "2026-12-25",
@@ -36470,7 +36490,7 @@
    "wartosci": 8
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-uzupelnienie-pokrycia-2026.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1492": [
      "1",
@@ -36479,6 +36499,7 @@
      "12",
      "155",
      "2",
+     "20",
      "3",
      "35",
      "6",
@@ -36496,6 +36517,7 @@
      "14i",
      "155",
      "2",
+     "20",
      "299",
      "2a",
      "3",
@@ -36599,7 +36621,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "ec25a2cc91b8",
+   "sha": "fbab038f6d4e",
    "wartosci": 3
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-PIT-podatek-dochodowy-fizyczne.md": {
@@ -37521,7 +37543,7 @@
    "wartosci": 37
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-import-towarow-i-zwolnienia-importowe.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2023/2151": [
      "1",
@@ -37769,7 +37791,7 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "b5920b3f4edb",
+   "sha": "9f69e470d321",
    "wartosci": 22
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md": {
@@ -38133,7 +38155,7 @@
    "wartosci": 31
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-obowiazek-podstawa-zwolnienia-nieruchomosci.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "105a",
@@ -38158,11 +38180,13 @@
      "87",
      "89a",
      "89b",
-     "8a"
+     "8a",
+     "9"
     ],
     "DU/2026/191": [
      "11",
-     "2"
+     "2",
+     "9"
     ],
     "DU/2026/412": [
      "109a",
@@ -38177,7 +38201,8 @@
      "41",
      "43",
      "86",
-     "87"
+     "87",
+     "9"
     ],
     "DU/2026/554": [
      "11",
@@ -38186,7 +38211,8 @@
      "2",
      "20",
      "28b",
-     "41"
+     "41",
+     "9"
     ],
     "DU/2026/622": [
      "11",
@@ -38200,7 +38226,8 @@
      "41",
      "43",
      "86",
-     "87"
+     "87",
+     "9"
     ]
    },
    "odczyt": {
@@ -38286,7 +38313,7 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "5f5cdd8a09e8",
+   "sha": "7bc7f3913aaf",
    "wartosci": 28
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-platnicy-egzekucja-kasy-trojstronne.md": {
@@ -38420,7 +38447,7 @@
    "wartosci": 23
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-podatek-od-towarow-i-uslug.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/775": [
      "106ga",
@@ -38428,6 +38455,8 @@
      "106ne",
      "106nf",
      "106ni",
+     "106s",
+     "113a",
      "114",
      "145l",
      "145m",
@@ -38446,6 +38475,8 @@
      "106ne",
      "106nf",
      "106ni",
+     "106s",
+     "113a",
      "114",
      "145l",
      "145m",
@@ -38586,7 +38617,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "93e9e328523e",
+   "sha": "903226fca099",
    "wartosci": 17
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja.md": {
@@ -39069,7 +39100,7 @@
    "wartosci": 26
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-alkohol-tyton-regulacja-sprzedazy.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2023/2151": [
      "1",
@@ -39265,7 +39296,7 @@
    },
    "otwarte": 0,
    "porownane": 24,
-   "sha": "6874225f20e5",
+   "sha": "05612c178da6",
    "wartosci": 41
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-clo-podroznych-limity-towary-zabronione.md": {
@@ -39620,7 +39651,7 @@
    "wartosci": 33
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-kasy-rejestrujace-fiskalizacja.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "111",
@@ -39696,7 +39727,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "78dc5069bd70",
+   "sha": "93473f69572b",
    "wartosci": 30
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-limit-platnosci-gotowkowych.md": {
@@ -40754,7 +40785,7 @@
    "wartosci": 9
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-PCC-i-podatek-spadkow-darowizn.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/769": [
      "10",
@@ -40893,8 +40924,8 @@
    },
    "otwarte": 0,
    "porownane": 17,
-   "sha": "a3bf307c2ca1",
-   "wartosci": 70
+   "sha": "fd76fb172e1c",
+   "wartosci": 71
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-System-Informacji-Finansowej-SInF.md": {
    "data": "2026-12-23",
@@ -41141,7 +41172,7 @@
    "wartosci": 13
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-doradcy-podatkowi-zawod.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2023/2151": [
      "13",
@@ -41321,7 +41352,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "d0572a28cef3",
+   "sha": "d8f806be0258",
    "wartosci": 5
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-oplata-skarbowa.md": {
@@ -42847,9 +42878,10 @@
    "wartosci": 7
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-akcyzowa-clo/part-05-samochody-znaki-ewidencje-kary.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1214": [
+     "13",
      "16",
      "2"
     ],
@@ -42864,6 +42896,7 @@
      "116",
      "117",
      "126",
+     "13",
      "134",
      "136",
      "138a",
@@ -42874,7 +42907,8 @@
      "16",
      "163a",
      "2",
-     "46i"
+     "46i",
+     "47"
     ],
     "DU/2026/622": [
      "100",
@@ -42885,6 +42919,7 @@
      "116",
      "117",
      "126",
+     "13",
      "134",
      "136",
      "138a",
@@ -42892,7 +42927,8 @@
      "138j",
      "16",
      "2",
-     "46i"
+     "46i",
+     "47"
     ]
    },
    "odczyt": {
@@ -42983,7 +43019,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "6a1685f21bd4",
+   "sha": "ff15a13666ec",
    "wartosci": 18
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-akcyzowa-clo/part-06-clo-naruszenia-organy-weryfikacja.md": {
@@ -44476,7 +44512,7 @@
    "wartosci": 20
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "106a",
@@ -44575,7 +44611,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "ce537173775c",
+   "sha": "f2566ef24a2b",
    "wartosci": 8
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md": {

@@ -53,8 +53,8 @@ dokładny zakres"):
     doradztwa PODATKOWEGO NA PODSTAWIE umowy CYWILNOPRAWNEJ (NIE
     WYŁĄCZNIE dotychczasowej formy); przy umowie ze zwykłym przedsiębiorcą
     — tylko na rzecz drugiej strony tej umowy (art. 27 ust. 4)
-  → ⭐ WYMÓG "TOGI" — na ROZPRAWACH SĄDOWYCH, od 1.07.2026 (art. 38a; wzór:
-    Dz.U. 2026 poz. 658)
+  → ⭐ WYMÓG "TOGI" — na ROZPRAWACH SĄDOWYCH, przeprowadzanych od 1.01.2027 (art. 38a;
+    art. 26 noweli; wzór: Dz.U. 2026 poz. 658)
   → ⭐⭐ PRZEPIS PRZEJŚCIOWY: podmioty INNE niż uprawnione do
     zawodowego wykonywania NOWO objętych czynności (porady co do opłat i
     reprezentacja W sprawach z ROZSZERZONEGO katalogu, art. 3 noweli) MOGĄ JE nadal WYKONYWAĆ przez

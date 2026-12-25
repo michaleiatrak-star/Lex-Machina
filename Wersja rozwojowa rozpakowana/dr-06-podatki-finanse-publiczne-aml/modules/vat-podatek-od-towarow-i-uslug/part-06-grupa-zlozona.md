@@ -175,7 +175,8 @@ MECHANIZM (art. 43 ust. 3): rolnik RYCZAŁTOWY dokonujący dostawy
   (do 31.03.2011 r.) wymagany BYŁ DODATKOWO próg WARTOŚCI sprzedaży
   W poprzednim roku PODATKOWYM przekraczający 20 000 zł — TEN
   dodatkowy WARUNEK ZOSTAŁ zniesiony, DZIŚ wystarcza SAMO zgłoszenie
-  rejestracyjne, BEZ progu kwotowego
+  rejestracyjne, BEZ progu kwotowego; termin: PRZED początkiem miesiąca,
+  w którym rolnik rezygnuje ze zwolnienia (art. 96 ust. 5 pkt 3)
 
 SKUTKI REZYGNACJI: rolnik STAJE SIĘ czynnym PODATNIKIEM VAT W
   zakresie prowadzonej DZIAŁALNOŚCI rolniczej — konsekwencje:

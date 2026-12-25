@@ -95,6 +95,11 @@ KSeF (Krajowy System e-Faktur) — HARMONOGRAM WDROŻENIA:
     (KOREKTA 2026-12-16: było „z obrotem > 200 mln zł w 2025 r.”;
     t.j. Dz.U. 2026 poz. 1263, art. 145l; brzmienie nadane 2025/1203)
   01.04.2026: obowiązkowy dla pozostałych podatników VAT (JDG, MŚP)
+  WYŁĄCZENIA (art. 106ga ust. 2): podatnik bez siedziby i stałego miejsca
+    prowadzenia działalności w kraju (także gdy stałe miejsce nie uczestniczy
+    w transakcji), procedury szczególne z działu XII rozdz. 7, 7a i 9,
+    faktury dla konsumentów, przypadki z rozporządzenia (art. 106s),
+    podatnik zwolniony z art. 113a ust. 1
   01.01.2027: koniec okresu przejściowego z art. 145m — do 31.12.2026
     poza KSeF mógł fakturować podatnik, u którego wartość sprzedaży z VAT
     udokumentowana fakturami wystawionymi w danym miesiącu ≤ 10 000 zł;
@@ -176,7 +181,8 @@ KSeF, czy tylko na firmy"):
     przez KSeF — NAWET jeśli sprzedawca DOBROWOLNIE wystawi fakturę
     w systemie, MUSI i TAK udostępnić ją konsumentowi w CZYTELNEJ
     formie (np. PDF) — zgoda konsumenta NIE JEST wymagana do
-    WYSTAWIENIA w KSeF, ALE konsument MOŻE odmówić otrzymywania
+    WYSTAWIENIA w KSeF, ALE sposób udostępnienia trzeba z nim UZGODNIĆ
+    (art. 106gb ust. 4 pkt 6), a konsument MOŻE odmówić otrzymywania
     faktur AKURAT tą drogą (prawo to NALEŻY respektować)
 
 ⭐ PRAKTYCZNY TEST ROZRÓŻNIAJĄCY B2B OD B2C: DECYDUJE PODANIE NUMERU

@@ -143,7 +143,9 @@ WARUNEK proceduralny: zezwolenia wydaje się po uzyskaniu POZYTYWNEJ
   o zgodności LOKALIZACJI punktu z uchwałami rady gminy z art. 12
   ust. 1–3 (art. 18 ust. 3a)
 [OD 2027-01-01: 2026/875] art. 18 ust. 3aa — komisja wydaje opinię w 30 dni
-  od żądania; brak opinii w terminie = opinia POZYTYWNA
+  od żądania; brak opinii w terminie = opinia POZYTYWNA; w sprawach
+  o zezwolenie wszczętych i niezakończonych przed 1.01.2027 — przepisy
+  dotychczasowe, bez tego skutku (art. 18 pkt 1 noweli 875)
 ```
 
 ### 2. Czas trwania zezwolenia
@@ -408,9 +410,9 @@ SKUTEK PRAKTYCZNY: w polskim prawie NIE ISTNIEJE kategoria "legalny
   komercjalizacji, (c) faktu że produkt jest przeznaczony wyłącznie
   na spożycie WE WŁASNYM gospodarstwie domowym
 
-⚠️ UWAGA PRAKTYCZNA: sądy stosują art. 12a także przy małej produkcji na
+⚠️ UWAGA PRAKTYCZNA: sądy stosują art. 12a także przy produkcji na
   własny użytek, np. SO w Piotrkowie Trybunalskim, 7.06.2013, IV Ka 296/13
-  (utrzymany wyrok sądu I instancji) i SR w Nowym Sączu, 25.05.2023,
+  (ok. 72 l — grzywna, utrzymany wyrok sądu I instancji) i SR w Nowym Sączu, 25.05.2023,
   II K 953/22 (ok. 20 l — występek, postępowanie WARUNKOWO UMORZONE; własny
   użytek obniża tylko stopień społecznej szkodliwości). Obrona: art. 66 KK,
   nie brak znamion.

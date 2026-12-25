@@ -110,8 +110,8 @@ WARUNKI SZCZEGÓŁOWE (§ 3 rozporządzenia):
   towarów i usług (§ 3 ust. 3 pkt 2) — ⭐⭐ WYŁĄCZONE z TEJ sprzedaży
   SĄ RÓWNIEŻ: dostawa NIERUCHOMOŚCI, oraz dostawa TOWARÓW i
   świadczenie USŁUG zaliczanych PRZEZ podatnika DO środków trwałych/
-  wartości niematerialnych I prawnych PODLEGAJĄCYCH amortyzacji
-  (§ 3 ust. 3 pkt 1)
+  wartości niematerialnych I prawnych PODLEGAJĄCYCH amortyzacji, jeżeli
+  w całości udokumentowano je FAKTURĄ (§ 3 ust. 3 pkt 1, poz. 40 i 50 zał.)
 
 ⭐⭐⭐ ZWOLNIENIE PRZEDMIOTOWE (§ 2 + załącznik): NIEZALEŻNIE od progu
   20 000 zł — ZWALNIA się z OBOWIĄZKU prowadzenia ewidencji W danym
@@ -134,8 +134,9 @@ WARUNKI SZCZEGÓŁOWE (§ 3 rozporządzenia):
   fiskalnej ZAWSZE — bez WZGLĘDU na PRÓG 20 000 zł, status ZWOLNIENIA
   i STAŻ firmy. KATALOG (§ 4 ust. 1 pkt 1-2, potwierdzony W kilku
   źródłach) OBEJMUJE m.in.:
-  □ wyroby TYTONIOWE (papierosy, cygara, TYTOŃ, e-papierosy z
-    NIKOTYNĄ, podgrzewane wyroby TYTONIOWE)
+  □ wyroby TYTONIOWE (papierosy, cygara, TYTOŃ) oraz wyroby z
+    CN 2404 i 8543 40 00 do palenia lub wdychania bez spalania —
+    podgrzewane i e-papierosy, TAKŻE bez nikotyny (lit. p, s)
   □ napoje ALKOHOLOWE o zawartości POWYŻEJ 1,2%, a mieszaniny piwa z
     napojami bezalkoholowymi — POWYŻEJ 0,5% (Z WYŁĄCZENIEM
     sprzedaży NA pokładzie samolotu)

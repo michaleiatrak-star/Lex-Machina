@@ -61,8 +61,8 @@ KONTROLI PODATKOWEJ
     PODATKOWEGO korekta w zakresie nimi objętym JEST ZAWIESZONA (art. 81b) (nie wywołuje skutków prawnych,
     dopóki kontrola trwa). To czyni czynności sprawdzające
     "łagodniejszym" etapem — podatnik zachowuje możliwość samodzielnej
-    naprawy błędu. ⛔ WYJĄTEK — pożyczka niezgłoszona do PCC: zapłata 2%
-    po pierwszej czynności sprawdzającej nie chroni przed stawką 20%
+    naprawy błędu. ⛔ WYJĄTEK — pożyczka niezgłoszona do PCC: zapłata zwykłej stawki
+    (dziś 0,5% — art. 7 ust. 1 pkt 4; w sprawie NSA 2%) po pierwszej czynności sprawdzającej nie chroni przed stawką 20%
     (art. 7 ust. 5 ustawy o PCC; NSA II FSK 985/15)
   - Okres oczekiwania na wynik czynności sprawdzających NIE WLICZA SIĘ
     do czasu trwania równoległej kontroli podatkowej ani nie wymaga jej

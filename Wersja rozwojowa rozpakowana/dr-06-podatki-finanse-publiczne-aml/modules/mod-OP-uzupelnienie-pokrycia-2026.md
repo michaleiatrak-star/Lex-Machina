@@ -39,6 +39,8 @@ Art. 67a jest zmieniany DWUKROTNIE (846 od 1.10.2026, 875 od 1.01.2027) —
 trzy wersje czasowe. Od 1.01.2027 dochodzi milczące załatwienie wniosku o
 umorzenie po 60 dniach — do kwoty minimalnego wynagrodzenia w roku
 podatkowym (§ 4); nie działa m.in. po wezwaniu z art. 155 § 1 lub 169 § 1 (§ 5).
+Dotyczy tylko wniosków złożonych w roku podatkowym rozpoczynającym się od
+1.01.2027; wniosek z 2026 r. nie korzysta z § 3–15 (art. 20 noweli 875).
 
 - https://eli.gov.pl/eli/DU/2026/622/ogl
 
