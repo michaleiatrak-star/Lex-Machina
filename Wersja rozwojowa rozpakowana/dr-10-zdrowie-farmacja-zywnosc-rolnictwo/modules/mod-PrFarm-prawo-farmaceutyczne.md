@@ -12,6 +12,10 @@
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
+**Reforma farmaceutyczna UE [OD 2028-12-24]:** rozporządzenie (UE) 2026/2648 zastępuje rozp. 726/2004, 141/2000 i 1901/2006 (stosowanie od 24.12.2028; wcześniej — art. 187: m.in. art. 41–45, 116–119
+i 133–140 od wejścia w życie 23.12.2026, art. 120–132 od 24.06.2027). Dyrektywa (UE) 2026/2649 zastępuje dyrektywy 2001/83/WE i 2009/35/WE od 24.12.2028 (art. 220; transpozycja do tego dnia — art. 222;
+postępowania w toku — art. 221). ⛔ Do 23.12.2028 stosuj akty dotychczasowe; ustawę transponującą sprawdź w ELI.
+
 **Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 **Zakres:** Dopuszczanie produktów leczniczych do obrotu (pozwolenie, import
 docelowy), wytwarzanie i GMP, reklama produktów leczniczych, obrót
@@ -509,7 +513,7 @@ Kategorie:
   • Produkt leczniczy wydawany na receptę (Rx)
   • Produkt leczniczy wydawany bez recepty (OTC)
   • Produkt leczniczy weterynaryjny — dopuszczenie do obrotu: rozp. (UE) 2019/6 (art. 5), stosowane bezpośrednio
-  • Badany produkt leczniczy (w badaniu klinicznym) — ustawa o badaniach klinicznych (Dz.U. 2026 poz. 2 t.j.) + rozp. (UE) 536/2014, nie PF
+  • Badany produkt leczniczy (w badaniu klinicznym) — ustawa o badaniach klinicznych (Dz.U. 2026 poz. 2 t.j.) + rozp. (UE) 536/2014, nie PF → `mod-ustawa-badania-kliniczne.md`
   • Immunologiczny produkt leczniczy (szczepionki)
   • Radiofarmaceutyk
   • Lek recepturowy i apteczny

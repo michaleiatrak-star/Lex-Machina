@@ -46,6 +46,8 @@ je wyłącznie przypis.
 | ponad 15 000 do 20 000 zł | 1 000 zł |
 | **ponad 20 000 zł** | **5% WPS, nie więcej niż 100 000 zł** (art. 13 ust. 2) |
 
+WPS a odsetki: żądane obok kwoty głównej — poza WPS (art. 20 KPC); od innej kwoty niż dochodzona — samodzielne roszczenie, doliczane do WPS (postanowienie SN z 22.04.2010, II CZ 13/10).
+
 ⚠️ Powyższe to art. 13. **Dla wielu kategorii spraw art. 13a–13f i dalsze
 ustanawiają opłaty odrębne** (m.in. czynności bankowe — opłata stała 1000 zł
 przy WPS ponad 20 000 zł; sprawy egzekucyjne przy WPS ponad 40 000 zł —

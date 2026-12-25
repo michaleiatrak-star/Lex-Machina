@@ -1,6 +1,6 @@
 ---
 name: dr-10-zdrowie-farmacja-zywnosc-rolnictwo
-version: "3.99"
+version: "3.100"
 description: "Zdrowie, farmacja, żywność i rolnictwo: działalność lecznicza, prawa pacjenta, produkty lecznicze, żywność, weterynaria i regulacje sektora rolnego."
 dependencies:
   requires:
@@ -82,7 +82,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Zdrowie, farmacja, żywność, rolnictwo — pojęcia dziedzinowe (świadczenie zdrowotne, podmiot leczniczy, produkt leczniczy) zdefiniowane wprost w aktach sektorowych (ustawa o działalności leczniczej, Prawo farmaceutyczne) i pokryte w modułach DR-10. Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (36 łącznie — ✓ 36 OK, ☐ 0 STUB)
+## Moduły (38 łącznie — ✓ 38 OK, ☐ 0 STUB)
 
 **NAPRAWA 2026-08-13 (F-45, częściowa):** dodano formalne wpisy `[✓]`
 dla dwóch modułów niżej — istniały fizycznie od 2026-08-12 (podział
@@ -105,6 +105,10 @@ tytułami, scalone bez utraty unikalnej treści):
 
 ```
 OŚWIATA:
+  [✓] NOWY  mod-egzamin-osmoklasisty-maturalny
+              (dodany 2026-12-25: egzamin ósmoklasisty, matura, egzamin zawodowy —
+               próg zdania z przepisami przejściowymi do 2026/2027, zastrzeżenia i wgląd
+               w 2 dni robocze, unieważnienie, Kolegium Arbitrażu Egzaminacyjnego)
   [✓] NOWY  mod-prawa-ucznia
               (dodany 2026-07-27, na żądanie użytkownika — katalog
                praw ucznia [wolność sumienia/religii, prywatność,
@@ -116,6 +120,9 @@ FARMACJA:
   [✓] OK    mod-PrFarm-prawo-farmaceutyczne
               (scalony kanceryjski: framework + intake + GIF/WIF + URPL + refundacja +
                reklama; t.j. Dz.U. 2026 poz. 612; alerty: TSUE C-200/24, projekt UDER114)
+  [✓] NOWY  mod-ustawa-badania-kliniczne
+              (dodany 2026-12-25: Dz.U. 2026 poz. 2 i rozporządzenie (UE) 536/2014 —
+               pozwolenie, ocena etyczna, zgoda, Fundusz Kompensacyjny Badań Klinicznych)
   [✓] OK    mod-rzadkie-choroby-genetyczne-plan-leki-sieroce
               (dodany 2026-07-20: Plan dla Chorób Rzadkich [6 obszarów,
                OECR, rejestr, paszport pacjenta], leki sieroce

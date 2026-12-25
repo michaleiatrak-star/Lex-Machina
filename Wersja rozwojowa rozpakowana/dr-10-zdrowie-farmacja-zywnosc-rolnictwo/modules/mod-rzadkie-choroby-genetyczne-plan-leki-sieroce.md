@@ -133,6 +133,10 @@ F) MONITOROWANIE realizacji planu
   mało prawdopodobny; ponadto brak zadowalającej metody albo znacząca
   korzyść (art. 3 ust. 1) — podstawa: Rozporządzenie (WE)
   nr 141/2000 Parlamentu Europejskiego i Rady z 16.12.1999 r.
+  [OD 2028-12-24: rozporządzenie (UE) 2026/2648] — nowe rozporządzenie farmaceutyczne (Dz.U. L 2026/2648
+  z 3.12.2026, w życie 23.12.2026) uchyla rozporządzenia 141/2000, 726/2004 i 1901/2006 (art. 185).
+  Oznaczenia sierocego przyznane wcześniej pozostają, a 7-letni okres ważności liczy się od 24.12.2028;
+  wyłączność rynkowa ze starych wniosków — nadal według art. 8 rozp. 141/2000 (art. 186)
 
 ⭐ PROBLEM SYSTEMOWY (odnotowany przez ekspertów): leki sieroce
   stosowane w chorobach rzadkich HISTORYCZNIE KONKUROWAŁY o refundację

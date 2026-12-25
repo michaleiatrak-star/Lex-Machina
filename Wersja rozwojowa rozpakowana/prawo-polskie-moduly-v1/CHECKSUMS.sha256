@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-f3865a1707e627ff699e3a30755f8a792ca19cde4bcef9e653bfa9102ff5aad2  ./SKILL.md
+ef958e520993120e3bb1b802cf7a9c1b4aff23af829df669b80e21ddf7d407fc  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 7a2d94df22a28c3594c7a21b2360e3d2d4db5bd486a60aa9bd358fc17da42059  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -32,7 +32,7 @@ e6972d0a8a463154d3d215535e87acb702cbf09813d6bf5296632b7540a24cf2  ./krajowe/pism
 f162e83f09b6cce86c3426bebb86d73fa136dd94cf3f36aef06e7cb6063e88ed  ./krajowe/pisma-procesowe-v3/modules/MOD-PRAWO.md
 6a450c15027a29c72890548faf583294ca507c767043b315c4764f57a3f1fd83  ./krajowe/pisma-procesowe-v3/references/W3-PODMIOT-GATE.md
 48f20c998423d2adbbe5892c2984cbbe91b661120fbd4077bd53fbf368b81fc5  ./krajowe/pisma-proste-v2/PRAWO-PL.md
-1be9e003415b188e1bb721e686061914f66d0d61911891ae80843840783dfe7e  ./krajowe/pisma-proste-v2/references/M6-oplaty.md
+6d864829035ce9fec4c74aa5faa5685a24bf856c527f149007b6447367911e00  ./krajowe/pisma-proste-v2/references/M6-oplaty.md
 35f5dff17d4cd28fba4e9af28d18d5fe8ea432c75d6881e2b69148a106249640  ./krajowe/pisma-proste-v2/references/PODSTAWY-PISM-PROSTYCH.md
 490366ea195e61a2b2adc429799e1e3ff6e961bf7e0171a756fefe93121a8cad  ./krajowe/pisma-proste-v2/references/SPA-sprzeciw.md
 559ba7f64494bc4ce1cf47be40104618e6db8346bc35f7e528d8b1e654787680  ./krajowe/pisma-proste-v2/references/SPB-zarzuty.md
@@ -44,7 +44,7 @@ c0c70194de24ada6605ed766c2f8af4b0ad36bb7a466f20886ebd736efdd2322  ./krajowe/pism
 de20c73303f016bee1d40a11fb61443f50f02ff509cc5d8626eae6966cae2151  ./krajowe/przesluchanie-swiadkow-v2-min90/references/PRAWO-HARDGATE-WITNESS.md
 dfda846db730d0c7b68e20dd0a7b470537f7300200934cc5b29c37add8e30fa7  ./krajowe/przewodnik-prawny-v2/PRAWO-PL.md
 a5d29ead3d3bcb56447511886d399dbfa288f9ca60aaf09fe9d1b4bd736d0ad5  ./krajowe/shared/PRAWO-PL-DOWODY.md
-988f8babd5c9550672b09a8808b5bd00f0db8e8435543022bcb9f6337cfa05f4  ./krajowe/shared/PRAWO-PL-WALIDACJA.md
+51eb3dd050e50bd6471660b586d458ec1b77250af3c64ce4c15aee3297970625  ./krajowe/shared/PRAWO-PL-WALIDACJA.md
 3d992662d721f797393c023b88f6e70b5307d8ada9f05454335cf723664c6d2d  ./krajowe/shared/PRAWO-PL-ZRODLA.md
 418d31bfd6f271c0edcce92cfbfb9aa20cd928910cc7f0eae652fec7b0517a58  ./krajowe/wzory-urzedowe/WZORY-URZEDOWE.md
 91d1ac290648c0c6fa3ddf92d35312696234602ae7b2a1b1e7731dd552fec3d1  ./krajowe/wzory-urzedowe/indeks-BIZNES.md
@@ -60,4 +60,4 @@ a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-5df78a5b2f1bff075326efe543e29ad30a5cc8fabcafeeac66705ae5b42fbdda  ./references/CHANGELOG.md
+4589e59de1b0dbc5043dbd60985185728873612d930d5c6dfd0b0eefbab7c758  ./references/CHANGELOG.md

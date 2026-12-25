@@ -123,7 +123,7 @@ const PRZYPADKI = [
 let bledy = 0;
 // Walidator kontraktu (shared/SCHEMAT-ODPOWIEDZI-MCP.md, od 3.94): KAŻDA odpowiedź, niezależnie od przypadku.
 const STATUSY = ["FOUND", "NOT_FOUND", "AMBIGUOUS", "OUT_OF_SCOPE", "ERROR"];
-const OBOW = ["obowiazuje", "uchylony", "tekst_jednolity_nieaktualny", "nieznany"];
+const OBOW = ["obowiazuje", "uchylony", "jeszcze_nie_wszedl_w_zycie", "wszedl_w_zycie_sprawdz_stosowanie", "tekst_jednolity_nieaktualny", "nieznany"];
 function schemat(w) {
   const e = [];
   if (!STATUSY.includes(w.status)) e.push(`status spoza schematu: ${w.status}`);

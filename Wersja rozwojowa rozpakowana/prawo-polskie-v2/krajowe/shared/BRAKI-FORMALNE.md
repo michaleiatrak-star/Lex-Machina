@@ -17,7 +17,7 @@
 - brak opłaty, jeżeli jest warunkiem nadania biegu,
 - brak pełnomocnictwa przy działaniu przez pełnomocnika,
 - brak odpisów, jeżeli są wymagane,
-- brak wartości przedmiotu sporu / zaskarżenia, jeżeli wymagana,
+- brak wartości przedmiotu sporu / zaskarżenia, jeżeli wymagana (odsetki a WPS: art. 20 KPC, `JUR:shared-walidacja-wymogi-kpc`),
 - wniesienie do niewłaściwego organu bez mechanizmu przekazania,
 - uchybienie terminowi zawitemu,
 - brak wskazania zaskarżonego orzeczenia w środku zaskarżenia,

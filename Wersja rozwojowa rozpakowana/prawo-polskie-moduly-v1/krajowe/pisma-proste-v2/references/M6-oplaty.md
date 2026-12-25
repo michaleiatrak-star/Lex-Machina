@@ -40,6 +40,9 @@ pozwów (rozwiązanie przysposobienia, zaprzeczenie ojcostwa, naruszenie posiada
 i in.) i **nie zna progów wartościowych**. Odesłanie było nieprawdziwe, a dwa
 progi były dodatkowo przesunięte o jeden wiersz.
 
+Do WPS nie wlicza się odsetek żądanych obok kwoty głównej (art. 20 KPC); wlicza się odsetki od innej kwoty niż dochodzona, np. od części zapłaconej z opóźnieniem
+(postanowienie SN z 22.04.2010, II CZ 13/10).
+
 | Wartość przedmiotu sporu / zaskarżenia | Opłata | Podstawa |
 |---|---|---|
 | do 500 zł | 30 zł | art. 13 ust. 1 pkt 1 KSCU |

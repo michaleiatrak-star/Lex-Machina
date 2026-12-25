@@ -85,6 +85,9 @@ checklisty bloków A–J, format alertów, raport). Stan ELI jak w nagłówku mo
   powoda niebędącego osobą fizyczną): art. 126 § 2 KPC; pełna macierz art. 126: `view JUR:wymogi-formalne-pism`.
 - Wartość przedmiotu sporu: art. 19–24 KPC (m.in. roszczenie pieniężne — podana kwota, art. 19 § 1; kilka roszczeń — zlicza
   się ich wartość, art. 21; świadczenia powtarzające się — suma za rok, art. 22).
+  Odsetki: za opóźnienie w zapłacie kwoty głównej, żądane obok niej — nie wlicza się (art. 20 KPC). Wlicza się: odsetki od **innej kwoty niż dochodzona**
+  (np. od części zapłaconej z opóźnieniem — to samodzielne roszczenie) oraz odsetki **doliczone do kapitału** i dochodzone jako jedna suma. Sam zapis kwotą zamiast stopą niczego nie zmienia:
+  postanowienie SN z 22.04.2010, II CZ 13/10; wyrok SN z 24.09.2015, V CSK 732/14 (oba odczytane 2026-12-25). WPS pisz z wyliczeniem składników i sprawdź próg opłaty z art. 13 KSCU.
 - Opłata, pełnomocnictwo, podpis i inne braki formalne: wezwanie do poprawienia, uzupełnienia lub opłacenia pisma w terminie tygodniowym pod rygorem zwrotu (art. 130 § 1 KPC).
 - Wyjątek — pismo adwokata, radcy prawnego lub rzecznika patentowego nieopłacone należycie, podlegające opłacie stałej albo
   stosunkowej od WPS wskazanej przez stronę: przewodniczący zwraca je bez wezwania (art. 130² § 1 KPC); strona może uiścić
