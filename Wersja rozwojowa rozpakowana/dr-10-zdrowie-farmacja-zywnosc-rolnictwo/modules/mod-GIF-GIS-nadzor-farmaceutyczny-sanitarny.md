@@ -412,7 +412,9 @@ TRYBY:
 
 POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat (art. 7 ust. 3 PF) → przedłużenie na czas nieokreślony na wniosek złożony co najmniej 9 miesięcy przed upływem ważności (art. 29 ust. 2); weterynaryjne: od razu na czas nieokreślony (art. 5 ust. 2 rozp. UE 2019/6)
 (Zezwolenie na aptekę: bezterminowe — do cofnięcia (art. 103 PF) albo wygaśnięcia, m.in. przez śmierć, rezygnację lub
- likwidację (art. 104 ust. 1); po śmierci właściciela następcy spełniający warunki: 12 miesięcy na wniosek o zmianę, inaczej wygasa (ust. 1a–1b))
+ likwidację (art. 104 ust. 1); po śmierci właściciela następcy spełniający warunki: 12 miesięcy na wniosek o zmianę, inaczej wygasa (ust. 1a pkt 1, ust. 1b);
+ gdy następca lub zarządca sukcesyjny spełnia tylko warunki art. 99 ust. 4a i 4b (nie ust. 4 pkt 1) — ten sam wniosek w 12 miesięcy,
+ ale zezwolenie najwyżej do 24 miesięcy od śmierci (ust. 1a pkt 2, ust. 1c pkt 2))
 ZMIANA WARUNKÓW: CharPL, SPC — decyzja URPL; duże/małe zmiany (wg rozporządzeń)
 COFNIĘCIE POZWOLENIA: gdy lek nieskuteczny, szkodliwy lub fałszywych danych
 
@@ -454,7 +456,7 @@ BENCHMARKING:
   → Portal NSA: nsa.gov.pl | TSUE: curia.europa.eu
   ⚠️ NIEZWERYFIKOWANE — wyszukaj URL przed powołaniem
 
-REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymanie decyzji (sąd nie wstrzyma cofnięcia z art. 103 ust. 1 pkt 2 i ust. 2 pkt 3 PF: art. 108 ust. 4a wyłącza art. 61 § 3 PPSA)
+REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymanie decyzji (sąd nie wstrzyma cofnięcia z art. 103 ust. 1 pkt 2 i ust. 2 pkt 3 PF: art. 108 ust. 4a wyłącza art. 61 § 3 PPSA; tak samo kary z art. 127b ust. 1 — art. 127b ust. 4)
               □ Argumentacja z wyroku TSUE  □ Skarga do rzecznika odpowiedzialności zawodowej (OIA); po orzeczeniu Naczelnego Sądu Aptekarskiego: kasacja do SN, 2 mies. (art. 46b UIA)
 ```
 

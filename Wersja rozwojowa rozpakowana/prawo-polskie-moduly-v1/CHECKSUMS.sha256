@@ -8,7 +8,7 @@ f97f41622d7c8a32d1d5359d42ded75b10855f292f6931aee50a72993c7d45e2  ./krajowe/anal
 36380672d5e88a3ac8ed0dc3c5accb5ce506107345b666bbf0a1f2b379f61e05  ./krajowe/analizator-dowodow-v3/modules/MD3b-walidacja-prawna.md
 9779a7a4167be446f02ebd61fe1fed1e4d66dcf6d519bc84825c81799d6ea49b  ./krajowe/analizator-dowodow-v3/modules/MP10-koszty.md
 aafe8932218d9e1df4c055b1b6a7d66ddd967aceacdc984e3850a73adf226b51  ./krajowe/analizator-dowodow-v3/modules/MP11-rodo-cyber.md
-81aac63bd7ff47a66580b9e2c0cf76571289b8d1eb4e4bb1e4a8f9def107fedd  ./krajowe/analizator-dowodow-v3/modules/MP12-terminy.md
+79e8851be32622c3646807c0dfefff432c9f578be5ce27258b73647192b3aa61  ./krajowe/analizator-dowodow-v3/modules/MP12-terminy.md
 033a8a70418877419e90683b3c8f8c72ff834fce82c240ee70e7888ba7c44e7d  ./krajowe/analizator-dowodow-v3/modules/MX-dziedziny.md
 5587e8234e7e36eb794270d6ea3a2609a887ef3f362e525fe28d9c6e56f3b543  ./krajowe/analizator-przepisow-v2/PRAWO-PL.md
 0ac42e981bdbba1ffc6e4b5ca731c2f8cd0c45fb8ccb8d71121bf422e10180dd  ./krajowe/analizator-umow-v1/PRAWO-PL-A.md
@@ -38,7 +38,7 @@ f162e83f09b6cce86c3426bebb86d73fa136dd94cf3f36aef06e7cb6063e88ed  ./krajowe/pism
 559ba7f64494bc4ce1cf47be40104618e6db8346bc35f7e528d8b1e654787680  ./krajowe/pisma-proste-v2/references/SPB-zarzuty.md
 3cefca23349e7f9a88c6a899b56e476fb1710515569a8aafa8e23f16b3111455  ./krajowe/pisma-proste-v2/references/SPF-SPG.md
 55e2b40ccf50f1040e115ac473259fbeb22807735b2e9b91692c138f64ebf396  ./krajowe/pisma-proste-v2/references/SPH-inne.md
-64c61db54e2bba458987e374ca785f7eb14973255e5ddabe20adf0468da8d047  ./krajowe/pisma-proste-v2/references/SPJ-interpretacja-zus.md
+c0c70194de24ada6605ed766c2f8af4b0ad36bb7a466f20886ebd736efdd2322  ./krajowe/pisma-proste-v2/references/SPJ-interpretacja-zus.md
 090dbc2dfbfca353dc266fdf5dfc870fbb39384ded0302b9193914d2fad8b3d2  ./krajowe/pisma-proste-v2/references/SPL-skarga-komornik.md
 52377d32fb878d2fdcc98f99f4dd6098fefac97ded72ee73a616addd55f66c1b  ./krajowe/przesluchanie-swiadkow-v2-min90/PRAWO-PL.md
 de20c73303f016bee1d40a11fb61443f50f02ff509cc5d8626eae6966cae2151  ./krajowe/przesluchanie-swiadkow-v2-min90/references/PRAWO-HARDGATE-WITNESS.md

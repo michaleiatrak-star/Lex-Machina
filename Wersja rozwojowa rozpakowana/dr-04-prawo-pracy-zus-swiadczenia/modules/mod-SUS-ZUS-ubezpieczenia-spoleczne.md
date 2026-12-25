@@ -347,6 +347,7 @@ Przesłanka 4 (art. 57 ust. 1 pkt 4): brak ustalonego prawa do emerytury z FUS
 | Apelacja od wyroku SO | **2 tygodnie** od doręczenia wyroku z uzasadnieniem; **3 tygodnie**, gdy przedłużono termin uzasadnienia | art. 369 § 1–1¹ KPC |
 | Skarga kasacyjna do SN | **2 miesiące** od doręczenia orzeczenia z uzasadnieniem (⛔ nie „30 dni od wyroku SA") | art. 398⁵ § 1 KPC | <!-- T28-OK: cytat opisowy — dokumentacja korekty -->
 | Wydanie decyzji o prawie do świadczenia po raz pierwszy | **30 dni** od wyjaśnienia ostatniej okoliczności niezbędnej do wydania decyzji | art. 118 ust. 1 FUS |
+| Odwołanie do sądu z powodu bezczynności ZUS (brak decyzji) | **w każdym czasie** po upływie **2 miesięcy** od zgłoszenia roszczenia w sposób przepisany; wnoszone za pośrednictwem ZUS, nie do protokołu w sądzie | art. 477⁹ § 4–5 KPC |
 | Ponaglenie przy bezczynności ZUS w sprawie decyzji | po upływie terminu z art. 118 ust. 1 (ponaglenie z art. 37 KPA) — ⛔ nie „po 2 miesiącach od wniosku" | art. 118 FUS, art. 37 KPA |
 | Wniosek o przeliczenie emerytury / kapitału | brak terminu zawitego | — |
 

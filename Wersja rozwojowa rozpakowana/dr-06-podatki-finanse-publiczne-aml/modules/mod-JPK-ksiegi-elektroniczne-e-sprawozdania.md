@@ -136,11 +136,13 @@ FORMA I AUTORYZACJA: WYŁĄCZNIE elektronicznie (E-Urząd Skarbowy,
   WERYFIKACJI PRZY KONKRETNEJ SPRAWIE] sprawdź, CZY nie WPROWADZONO
   KOLEJNEJ wersji struktury PO tej dacie
 
-KOREKTY: PO 1.10.2020 r., KOREKTA poprzednich EWIDENCJI odbywa się
-  NA "starych zasadach" (⚠️ [WYMAGA DOPRECYZOWANIA] — DOKŁADNY
-  mechanizm KOREKTY struktury JPK_V7 NIE był przedmiotem POGŁĘBIONEJ
-  weryfikacji W tej sesji, poza OGÓLNYM stwierdzeniem że KOREKTA
-  odbywa SIĘ przez korektę DEKLARACJI VAT/korektę JPK)
+KOREKTY: ewidencję z JPK_V7 koryguje się, przesyłając ją na zasadach
+  z art. 99 ust. 11c ustawy o VAT, w 14 dni od stwierdzenia błędu albo
+  zmiany danych (art. 109 ust. 3e). Część deklaracyjna: prawo do korekty
+  deklaracji jest ZAWIESZONE na czas kontroli podatkowej lub postępowania
+  podatkowego w ich zakresie, a korekta złożona w tym czasie nie wywołuje
+  skutków prawnych (art. 81b § 1 pkt 1 i § 2 OP); po kontroli prawo wraca,
+  po postępowaniu — w zakresie nieobjętym decyzją (§ 1 pkt 2)
 
 MOMENT UJĘCIA DOKUMENTU: faktury ZAKUPU — w okresie odliczenia, nie
   wcześniej niż za okres otrzymania faktury (art. 86 ust. 10b pkt 1
@@ -362,7 +364,7 @@ ZIDENTYFIKOWANE LUKI DO DALSZEGO POGŁĘBIENIA:
   JPK_MAG, JPK_WB i inne)
 □ Procedura żądania JPK_KR przez organ (forma, terminy, sankcje
   za niezłożenie)
-□ Mechanizm korekty JPK_V7 ("stare zasady") — wymaga doprecyzowania
+□ Korekta JPK_V7: czy nie trwa kontrola podatkowa lub postępowanie podatkowe w tym zakresie (art. 81b OP)
 □ Aktualny stan prac legislacyjnych ws. ujednolicenia terminów
   JPK_CIT dla kolejnych grup podatników (temat w toku na dzień
   weryfikacji)

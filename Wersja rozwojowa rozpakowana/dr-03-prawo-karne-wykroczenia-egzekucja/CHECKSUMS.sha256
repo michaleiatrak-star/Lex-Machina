@@ -14,7 +14,7 @@ adbfce223b3843c1de70000b018c48b1a436c220f159d3619ce59f3a3311f4dd  ./modules/kwal
 aca53d4982e362df66541652f6f69831dce0121eb39a3a93db71d9103af83011  ./modules/kwalifikator-karnomaterialny/part-06-zorganizowana-nienawisc-deepfake.md
 53f497f5599358b44ac050c0cd05e51beebc8d6e11dce3eb6713b6c0775013d6  ./modules/kwalifikator-karnomaterialny/part-07-kontratypy-zbieg-sankcje.md
 598eec5aa13e58abd4b4e1fb0fa94e909fd60a70d52077ac8a5c894082bc88d9  ./modules/kwalifikator-karnomaterialny/part-08-referencje-master-lista.md
-2021cb4015077a58521905590a9aa3de007a2c2796ce93699bc015fee410561c  ./modules/mod-KK-KPK-framework-karne.md
+ec0971d4c2e3e08d12880af484026ab18e58b155b52abefd31c92980c439a831  ./modules/mod-KK-KPK-framework-karne.md
 3ea82e8645ae0ebe0e717abe994a99abfcae75b8206fca13af26e6e8568a0bd2  ./modules/mod-KK-KPK-framework-szczegolowy.md
 faa46f538c9956d795d57b072d639e34c3b85718aefa70e5d882a11e744bdf97  ./modules/mod-KK-art10-odpowiedzialnosc-nieletnich.md
 81562936844e1171da19e7cf1296bad6cee5dadcc62adc017bcabfee7f1a4809  ./modules/mod-KK-art101-105-przedawnienie-karalnosci.md
@@ -30,17 +30,17 @@ dd2d2fd996439ae5aad8cfe010344e0760a5568b49a5d36e685b4fefda7d1fb8  ./modules/mod-
 437edccf4fbf4c2ddf278f76b9538658af0cad41ff81cd93177cd5cc0e0b682f  ./modules/mod-KK-art228-231-korupcja-urzednicza.md
 87262aaab4718538fd1a170b25dc5a81ec6597f15f9a5799568ada9871d8f0f2  ./modules/mod-KK-art233-244b-przeciwko-wymiarowi-sprawiedliwosci.md
 953144d896293494dc824b982ebad61cb5642ebd6069a0df19b0983e91ec153b  ./modules/mod-KK-art250a-korupcja-wyborcza.md
-dad11daf95db21a3748233917c2be13878e7b8663018e73123722a5d465d9055  ./modules/mod-KK-art255b-patostreaming.md
+2a87a384e08fb16f7f5af758dc13249ffd3f4acb2e511c828f028063850f66ef  ./modules/mod-KK-art255b-patostreaming.md
 13430bef8e74f87bc7693c6970f29eb43e85d4db3aadc4b77b57c0e7cb3248be  ./modules/mod-KK-art263-bron-nielegalna.md
 4f9e14d8c7f17a43e14db77a11b267410751e12c67fc07235f26936ba9c29800  ./modules/mod-KK-art267-269c-cyberprzestepstwa.md
 45316d4d638e08e02775cb616df25a0665dc3116e138cdde7ed8e03cb59653e5  ./modules/mod-KK-art270-310-falszerstwa-dokumentow.md
-9e5ceda8aea8fee30656efa1a4c8e7fa75bdf1d570832d993aad4ba085c69cb8  ./modules/mod-KK-art278-295-przestepstwa-przeciwko-mieniu.md
+04a0cd62744fe6be13bea2c76ebdfe82729215ed03fa423b88f2681f9c1181ba  ./modules/mod-KK-art278-295-przestepstwa-przeciwko-mieniu.md
 6bfdf893c5286e831751f9739ba79078fc1ef79e61682c3df056000ce05dab40  ./modules/mod-KK-art291-pranie-pieniedzy.md
 cf77725995839a1c252fcf9d371737e217315601417c97ca0076afcfef064a8f  ./modules/mod-KK-art296-naduzycie-zaufania.md
 a77f34c2b7fdbfa077c7c3ddc6bfbfa3588ec9001c75f308c4a7d728cc08169c  ./modules/mod-KK-art296a-korupcja-sektor-prywatny.md
 e38596cf2cd8fbb13c67138294423b15de301552a49157c9428995f9f52a5651  ./modules/mod-KK-art305-zmowa-przetargowa-karna.md
 f594a0797650d7d40ac171b36b33d57baca4bd375946e0172d37f4189063f71f  ./modules/mod-KK-art64-recydywa.md
-78e3c5700096e98f878f37381415d732e287b447f9b4ca3ff926465c4674c9a8  ./modules/mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md
+848fb05d7296707459da5b61f10a8941f53ba9d00702caad2d0a238db0d914f6  ./modules/mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md
 9f0ce83fa1520b0b434688990dc82111a6af2c444f1c35b7801bb89995c7be85  ./modules/mod-KK-current-state-COV.md
 30becd6de89415aa15781f826a6eaddf9d43d616cdd424edd80d53899b962ff2  ./modules/mod-KK-cyberprzestepstwa-szczegolowy.md
 fc2766b683e459a422a210d5dfcde8c84fbed407d05c0a89d27e0dc3c63ba3d4  ./modules/mod-KK-kodeks-karny.md
@@ -55,7 +55,7 @@ ffea19d0efd6d9719323821ed217115507df20bd414785ceac8fdeb359e2c81b  ./modules/mod-
 3c8f046ee4d8e6101efd86ac7204ed20778e1fb4bc77a98acc07b67446ea7b28  ./modules/mod-KPK-mediacja-sprawiedliwosc-naprawcza.md
 7afa24807282a8b8d95abca95af42dad02cf74630fa4c6f0fc5393719d43d4ee  ./modules/mod-KPK-podstawy-odwolawcze-przeslanki-zarzuty-biegli.md
 9abb151acf4b3cc34f7a738bf42ce2ac14a0d6888377acaf1cb9d9806184f043  ./modules/mod-KPK-srodki-zapobiegawcze-tymczasowe-aresztowanie.md
-fc5f4cc75eb9ee81c0816026c29a2efbe125cef474d182c3ceb591d698145fcb  ./modules/mod-KPK-tryby-scigania.md
+11b917a779b604857c8efbacfb3da7031a3cf46b3bd610fd6ca41e82ff0d6dfd  ./modules/mod-KPK-tryby-scigania.md
 4409c8ed9d77b404cd29ec591d03dcf565497208fef2a183830dfb2566e3e210  ./modules/mod-KPK-wspolpraca-miedzynarodowa-karna.md
 8657d7fd79ac231ed999dc9eae0071f495a69b1704e7288d8919f5ebdcfddd0a  ./modules/mod-KPK-zazalenie-umorzenie-subsydiarny-nakazowe-odszkodowanie.md
 b518dd98fde5f9b59fb41fadf05d49fc6704c6b8dfd2080d1daec2c330069f43  ./modules/mod-KPW-kodeks-postepowania-w-sprawach-o-wykroczenia.md
@@ -79,7 +79,7 @@ e162b49f0de3154e2feab82718b522edf315186dcfbe8611b2f379df3d9dcef2  ./modules/mod-
 7db820f2d49c680a0e55908089058bb0702063bcee421ad5a2fcba70238da654  ./modules/mod-podmiana-czesci-naprawa-oszustwo.md
 b1fce55682e171659346cb8a0a477dc584e86244f9b73d39f9244d00bff30fc1  ./modules/mod-poreczenie-majatkowe-kaucja-karna.md
 166e96f68482baf7d3c2b53827964b1105659c3bc0c92c26e429de7ca5a46c2e  ./modules/mod-przepisy-wprowadzajace-DR03.md
-b78c623805dc01c6596c0bae7b0bfa78de0f034e256c9f41c9c074d0a670c84d  ./modules/mod-przerobki-modyfikacje-pojazdow.md
+1cd4e9f1986db3b9c73953b72bbd082b8fba3c0a68bd3c1c45beb6d30ed01ba1  ./modules/mod-przerobki-modyfikacje-pojazdow.md
 255d4ddef074788e6fbd192c90f882e174e318ffc7d3484b713aedc305ad1216  ./modules/mod-przymusowe-leczenie-odwykowe.md
 d7a0c723522504d0126898bd158da4b5942a685ab2f4c36a9cfeb0fd4d1eac7f  ./modules/mod-swiadek-koronny-duzy-maly.md
 d392547b800448abb084c121bb5d3db216524f8fe7f3d4320dee5bfb7fa195d6  ./modules/mod-tajemnica-zawodowa-poufnosc.md

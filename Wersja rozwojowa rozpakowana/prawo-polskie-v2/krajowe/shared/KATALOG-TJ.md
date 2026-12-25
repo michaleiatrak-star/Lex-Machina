@@ -398,7 +398,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O systemie monitorowania i kontrolowania jakości paliw | Dz.U. 2025 poz. 1529 t.j. | DR-09 | tytuł (heurystyka) |
 | O systemie oceny zgodności | Dz.U. 2023 poz. 215 t.j.; zm. po t.j.: 2025/1826 od 2026-01-03 | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O systemie oceny zgodności wyrobów przeznaczonych na potrzeby obronności i bezpieczeństwa państwa | Dz.U. 2022 poz. 747 t.j. | DR-13 | tytuł (heurystyka) |
-| O systemie oświaty | Dz.U. 2025 poz. 881 t.j.; zm. po t.j.: 2025/1019 od 2025-08-12, 2026/203 od 2026-03-05, 2026/319 od 2026-06-01 | DR-05 | tytuł (heurystyka) |
 | O systemie powiadamiania ratunkowego | Dz.U. 2025 poz. 1354 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O systemie rekompensat dla sektorów i podsektorów energochłonnych | Dz.U. 2026 poz. 807 t.j. | DR-09 | tytuł (heurystyka) |
 | O systemie teleinformatycznym eUmowy do obsługi niektórych umów | Dz.U. 2026 poz. 1056 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
@@ -2640,6 +2639,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UOpłSkarb — o opłacie skarbowej | Dz.U. 2026 poz. 1395 t.j.; zm. po t.j.: 2026/1556 od 2026-12-10; przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875], 2026/1206 [OD 2027-01-11: 2026/1206] | DR-06 | nagłówek modułu |
 | UOPŚ — o ochronie i pomocy dla pokrzywdzonego i świadka | Dz.U. 2026 poz. 1306 t.j. | DR-03 | nagłówek modułu |
 | UOSK — o opłatach w sprawach karnych | Dz.U. 2023 poz. 123 t.j. | DR-03 | nagłówek modułu |
+| UoSO — o systemie oświaty | Dz.U. 2025 poz. 881 t.j.; zm. po t.j.: 2025/1019 od 2025-08-12, 2026/203 od 2026-03-05, 2026/319 od 2026-06-01 | DR-10 | nagłówek modułu |
 | UOSP — o ochotniczych strażach pożarnych | Dz.U. 2025 poz. 244 t.j.; zm. po t.j.: 2025/900 od 2026-04-08, 2026/426 od 2026-04-14, 2026/180 od 2026-05-18, 2026/1159 od 2026-09-16 | DR-13 | nagłówek modułu |
 | UOZ — o ochronie zabytków i opiece nad zabytkami | Dz.U. 2024 poz. 1292 t.j.; zm. po t.j.: 2025/1168 od 2026-02-26, 2026/483 od 2026-04-16, 2025/1673 od 2026-06-03, 2023/1904 [OD 2027-01-01: 2023/1904], 2024/1907 [OD 2027-01-01: 2024/1907], 2025/1673 [OD 2027-01-01: 2025/1673], 2026/875 [OD 2027-01-01: 2026/875] | DR-08, DR-09 | nagłówek modułu |
 | UOZE — o odnawialnych źródłach energii | Dz.U. 2026 poz. 68 t.j.; zm. po t.j.: 2026/516 od 2026-04-30, 2026/900 od 2026-07-21, 2026/912 od 2026-07-31, 2026/1347 od 2026-10-17, 2026/1347 od 2026-10-19, 2026/1347 od 2026-12-01, 2026/1347 [OD 2027-01-17: 2026/1347], 2026/1347 [OD 2027-02-17: 2026/1347] | DR-09 | nagłówek modułu |

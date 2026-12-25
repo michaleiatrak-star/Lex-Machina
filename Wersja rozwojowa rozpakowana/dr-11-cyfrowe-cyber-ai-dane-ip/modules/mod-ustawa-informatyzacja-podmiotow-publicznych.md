@@ -8,7 +8,7 @@
 
 ## Akt prawny / źródło
 - Ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne — **t.j. Dz.U. 2026 poz. 1241** (obwieszczenie Marszałka Sejmu z 1.09.2026; poprzedni t.j. 2025/1703). ✅ ELI 2026-12-03 (zgł. #168: wcześniej opis t.j. 2025/1703 przy numerze 2026/1241).
-- **Krajowe Ramy Interoperacyjności (KRI):** rozporządzenie RM z 21.05.2024 r. w sprawie KRI, minimalnych wymagań dla rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych — **Dz.U. 2024 poz. 773** (ELI: obowiązujący).
+- **Krajowe Ramy Interoperacyjności (KRI):** rozporządzenie RM z 21.05.2024 r. w sprawie KRI, minimalnych wymagań dla rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych — **Dz.U. 2024 poz. 773** (obowiązuje do 22.02.2027 — od 23.02.2027 nowe brzmienie art. 18 ustawy o informatyzacji, art. 1 pkt 19, art. 15 i 17 ustawy Dz.U. 2025 poz. 1158; potem sprawdź rozporządzenie, które je zastąpi).
 - **KSeF nie jest odrębną ustawą.** Reżim Krajowego Systemu e-Faktur jest częścią ustawy o VAT. System utworzyła ustawa z 29.10.2021 r. o zmianie ustawy o VAT oraz niektórych innych ustaw — **Dz.U. 2021 poz. 2076**, art. 4. ⛔ Poprzedni wpis „ustawa o KSeF — Dz.U. 2021 poz. 1237” był błędny i został usunięty.
 - Aktualny harmonogram obowiązkowego KSeF weryfikuj w ustawie o VAT oraz na oficjalnym portalu MF/KSeF; terminy operacyjne poniżej zweryfikowano 2026-08-28.
 

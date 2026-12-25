@@ -103,6 +103,12 @@ Wybór lub powołanie do władz wbrew art. 4 i 7 jest z mocy prawa NIEWAŻNE (ar
   wobec którego osoba brała udział w rozstrzygnięciu indywidualnym; nie dotyczy wymiaru
   podatków i opłat lokalnych (poza ulgami i zwolnieniami). Zgodę na wcześniejsze zatrudnienie
   może dać komisja przy Prezesie RM (decyzja w 30 dni) — nie dotyczy osób z art. 8 ust. 3 i 4 (art. 7 ust. 7).
+- **Rejestr Korzyści** (art. 12; jawny, prowadzi PKW) — członkowie RM, sekretarze i podsekretarze stanu, kierownicy
+  urzędów centralnych, wojewodowie i wicewojewodowie, członkowie zarządów województw i powiatów, wójtowie i ich zastępcy,
+  sekretarze i skarbnicy województw, powiatów i gmin, organy związku metropolitalnego (ust. 7); zgłoszenie obejmuje
+  korzyści własne i małżonka: płatne stanowiska i zajęcia, wsparcie działalności publicznej, darowizny ponad 25%
+  minimalnego wynagrodzenia, wyjazdy opłacone przez innych, udział w organach fundacji, spółek i spółdzielni
+  (także bezpłatny); zmiany w **30 dni** (ust. 6).
 
 ---
 

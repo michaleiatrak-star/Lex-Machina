@@ -101,6 +101,10 @@ nieaktualna** — § 9 ust. 1 pkt 1 przewiduje **360 zł**. Sprawy o zapłatę
 wynagrodzenia idą procentem od wartości (75 % stawki z § 2), więc przy roszczeniu
 30 000 zł stawka to 75 % z 3600 zł = 2700 zł, a nie kwota ryczałtowa.
 
+Stawki 360 zł z § 9 obowiązują od 31.12.2024 (`Dz.U. 2024 poz. 1947` i `1949`). Rozporządzenia te **nie mają
+przepisu przejściowego**; dla sprawy wszczętej wcześniej 360 zł zasądził SO Warszawa-Praga (10.03.2025, VII U 1409/23),
+ale praktyka nie jest przesądzona — druga strona może powołać § 21 (stawki dotychczasowe do końca instancji).
+
 ### Instancje — § 10 (procent, nie kwota)
 
 | Etap | Stawka |

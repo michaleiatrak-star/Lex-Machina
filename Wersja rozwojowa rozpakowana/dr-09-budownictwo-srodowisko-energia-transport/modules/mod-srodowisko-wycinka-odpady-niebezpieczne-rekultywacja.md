@@ -247,6 +247,8 @@ ORGAN zezwolenia na zbieranie/przetwarzanie (art. 41 ust. 3 ustawy o
   □ INSTALACJI KOMUNALNYCH
 ORGAN właściwy do zezwolenia na ZBIERANIE/PRZETWARZANIE odpadów NA
   TERENACH ZAMKNIĘTYCH: REGIONALNY DYREKTOR OCHRONY ŚRODOWISKA
+NIELEGALNE WYSYPISKO: nakaz usunięcia odpadów z urzędu (art. 26) →
+  `mod-ustawa-odpadach-gospodarka-komunalna.md`, sekcja 2
 ```
 
 ### 12. Checklist praktyczny — odpady niebezpieczne

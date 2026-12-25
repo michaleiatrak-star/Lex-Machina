@@ -185,7 +185,9 @@ Skarga do WSA:
      terminów ustawa nie przewiduje
 
 Skarga kasacyjna do NSA:
-  art. 177 PPSA — 30 dni od doręczenia wyroku WSA z uzasadnieniem; sporządza adwokat lub radca prawny (art. 175 PPSA)
+  art. 177 PPSA — 30 dni od doręczenia wyroku WSA z uzasadnieniem; sporządza adwokat lub radca prawny (art. 175 § 1 PPSA);
+  także doradca podatkowy (obowiązki podatkowe, celne i opłaty z Ordynacji podatkowej oraz ich egzekucja administracyjna) i rzecznik patentowy (własność przemysłowa) — § 3;
+  wyjątki od przymusu — § 2–2a
   [ALERT: gdy skargę oddalono — najpierw wniosek o uzasadnienie w 7 dni od ogłoszenia wyroku albo doręczenia odpisu sentencji (art. 141 § 2 PPSA)]
 
 Ponaglenie (bezczynność / przewlekłość):

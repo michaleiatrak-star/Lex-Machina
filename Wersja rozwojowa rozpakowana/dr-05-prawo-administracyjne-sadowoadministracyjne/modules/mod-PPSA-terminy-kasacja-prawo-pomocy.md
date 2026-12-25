@@ -527,7 +527,10 @@ GRUPA 2 — WYROK TK / ORGANU MIĘDZYNARODOWEGO (art. 272):
      międzynarodowego działającego na podstawie ratyfikowanej umowy —
      3 miesiące od doręczenia rozstrzygnięcia stronie lub pełnomocnikowi
   §2: TERMIN 3-miesięczny liczy się OD DNIA WEJŚCIA W ŻYCIE wyroku TK
-     (⭐ nie od dnia jego ogłoszenia — rozróżnienie istotne praktycznie)
+     (⭐ nie od dnia jego ogłoszenia — rozróżnienie istotne praktycznie);
+     jeżeli w chwili wydania orzeczenia TK orzeczenie sądu nie było jeszcze
+     prawomocne z powodu środka odwoławczego, który potem ODRZUCONO —
+     od dnia doręczenia postanowienia o odrzuceniu (zd. 2)
 
 GRUPA 3 — INNE PRZYCZYNY (art. 273):
   §1: (1) orzeczenie oparte na dokumencie PODROBIONYM/PRZEROBIONYM albo

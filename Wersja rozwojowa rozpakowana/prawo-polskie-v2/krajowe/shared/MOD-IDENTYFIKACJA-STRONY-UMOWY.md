@@ -174,7 +174,7 @@ KROK P2 — DEKODOWANIE DATY URODZENIA
   DATA_PESEL = ROK-MIESIĄC-DZIEŃ
 
   Przykład PESEL YYMMDDSSSSC:
-    P1P2=84, P3P4=03, P5P6=15 → M=03 ∈ [1-12] → ROK=1984, MIE=03, DZIEŃ=15
+    P1P2=84, P3P4=03, P5P6=03 → M=03 ∈ [1-12] → ROK=1984, MIE=03, DZIEŃ=03
     DATA_PESEL = [ROK]-[MIESIĄC]-[DZIEŃ]
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -394,6 +394,10 @@ REGUŁA-FAKTUROWA-NIP:
     odliczenia podatku — WERYFIKUJ w orzecznictwie NSA/TSUE przed powołaniem.
   → Naprawa: faktura korygująca wystawcy (art. 106j ust. 1 pkt 5 ustawy o VAT);
     noty korygującej nabywcy już nie ma (art. 106k uchylony).
+    ⛔ Faktura w KSeF z błędnym NIP nabywcy: nie korektą NIP na inny, lecz korektą „do zera”
+    z tym błędnym NIP i nową fakturą z prawidłowymi danymi (Podręcznik KSeF 2.0 cz. II MF, 6.08.2026,
+    s. 19–20); obie ujmuje się w okresie faktury pierwotnej (interpretacja DKIS
+    z 30.09.2026, 0114-KDIP1-1.4012.668.2026.1.AWY; wiąże tylko w sprawie wnioskodawcy).
 ```
 
 ### ISU-4 — ROZSTRZYGANIE UZUPEŁNIAJĄCE (gdy ISU-2 niejednoznaczny lub E01/E02 niezgodne)

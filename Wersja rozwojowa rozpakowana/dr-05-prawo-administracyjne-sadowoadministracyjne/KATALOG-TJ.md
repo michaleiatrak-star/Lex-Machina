@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-05 (444)
+## Obowiązujące teksty jednolite — DR-05 (443)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -182,7 +182,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O systemie informacji oświatowej | Dz.U. 2026 poz. 803 t.j. | — | tytuł (heurystyka) |
 | O systemie instytucji rozwoju | Dz.U. 2026 poz. 9 t.j.; zm. po t.j.: 2026/633 od 2026-05-13 | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O systemie oceny zgodności | Dz.U. 2023 poz. 215 t.j.; zm. po t.j.: 2025/1826 od 2026-01-03 | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O systemie oświaty | Dz.U. 2025 poz. 881 t.j.; zm. po t.j.: 2025/1019 od 2025-08-12, 2026/203 od 2026-03-05, 2026/319 od 2026-06-01 | — | tytuł (heurystyka) |
 | O systemie powiadamiania ratunkowego | Dz.U. 2025 poz. 1354 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O systemie teleinformatycznym eUmowy do obsługi niektórych umów | Dz.U. 2026 poz. 1056 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O szczególnej opiece geriatrycznej | Dz.U. 2026 poz. 914 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |

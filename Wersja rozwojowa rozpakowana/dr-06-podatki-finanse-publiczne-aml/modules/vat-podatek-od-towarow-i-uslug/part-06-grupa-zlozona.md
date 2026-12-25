@@ -188,6 +188,10 @@ SKUTKI REZYGNACJI: rolnik STAJE SIĘ czynnym PODATNIKIEM VAT W
     GŁÓWNA praktyczna KORZYŚĆ rezygnacji, zwłaszcza PRZY znaczących
     inwestycjach W gospodarstwie
 
+⚠️ [OD 2027-01-01: 2026/1270] WSPÓLNE GOSPODARSTWO kilku odrębnych podatników: gdy choć
+  jeden zrezygnował ze zwolnienia, WSZYSCY prowadzą ewidencję (dostawy i usługi rolnicze,
+  nabycia, kontrahenci, dowody) i przechowują ją 5 lat od końca roku transakcji (art. 117 ust. 2–4)
+
 POWRÓT DO ZWOLNIENIA (art. 43 ust. 5): MOŻLIWY DOPIERO po UPŁYWIE 3
   LAT od DATY rezygnacji — POD warunkiem PISEMNEGO zawiadomienia
   naczelnika US PRZED początkiem miesiąca (KWARTAŁU), OD którego

@@ -1073,7 +1073,7 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-25 | 19 | 24 | 0 |
 | dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-25 | 33 | 38 | 0 |
 | dr-09-budownictwo-srodowisko-energia-transport | 2026-12-25 | 56 | 79 | 0 |
-| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-25 | 56 | 64 | 0 |
+| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-25 | 57 | 67 | 0 |
 | dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-25 | 25 | 30 | 0 |
 | dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-25 | 26 | 59 | 0 |
 | dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-25 | 27 | 60 | 0 |

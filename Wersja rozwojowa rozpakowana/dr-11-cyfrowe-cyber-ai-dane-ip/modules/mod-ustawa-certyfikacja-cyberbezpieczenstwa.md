@@ -13,8 +13,8 @@
 - wykonuje krajowe zadania wynikające przede wszystkim z rozporządzenia
   (UE) 2019/881 (Cybersecurity Act), ale reguluje też krajowe schematy.
 
-⛔ Nie nazywaj tej ustawy „rozporządzeniem EUCS”. EUCS jest europejskim
-programem certyfikacji, a ustawa tworzy polską organizację, nadzór,
+⛔ Nie nazywaj tej ustawy „rozporządzeniem EUCS”. EUCS to projekt
+europejskiego programu certyfikacji usług chmurowych (nieprzyjęty; stan na 3.06.2026), a ustawa tworzy polską organizację, nadzór,
 procedury krajowe i sankcje.
 
 ## Zakres systemu (art. 1–3)

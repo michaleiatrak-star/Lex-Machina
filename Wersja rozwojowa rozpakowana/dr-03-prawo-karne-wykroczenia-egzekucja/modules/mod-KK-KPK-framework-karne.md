@@ -174,7 +174,7 @@ skill `analiza-sadowa-v6`.
 
 > Weryfikuj przed każdym powołaniem: KK Dz.U. 2026 poz. 1342 ze zm.
 
-### Przestępstwa gospodarcze — kluczowe typy (Rozdział XXXVI KK)
+### Przestępstwa gospodarcze — kluczowe typy (art. 286 — Rozdział XXXV, art. 296–302 — Rozdział XXXVI KK)
 
 ```
 Art. 286 KK — OSZUSTWO:

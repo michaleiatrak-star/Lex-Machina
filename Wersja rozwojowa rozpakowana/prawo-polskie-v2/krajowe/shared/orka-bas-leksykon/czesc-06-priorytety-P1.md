@@ -180,6 +180,10 @@ OGÓLNA DEFINICJA STRONY (KPA art. 28):
 
 STRONA W POSTĘPOWANIU WZ (sporna wykładnia NSA):
   Wnioskodawca = zawsze strona
+  → [OD 2027-01-01: 2026/781] decyzję WZ wydaje się tylko wnioskodawcy z prawem do dysponowania
+    nieruchomością na cele budowlane; do wniosku oświadczenie pod rygorem odpowiedzialności karnej
+    (art. 63 ust. 1a–1d UPZP); sprawy wszczęte i niezakończone wcześniej — art. 63 dotychczasowy
+    (art. 12 ustawy Dz.U. 2026 poz. 781)
 
   Właściciel nieruchomości sąsiedniej:
   → NSA linia dominująca: właściciel działki SĄSIEDNIEJ = strona TYLKO gdy

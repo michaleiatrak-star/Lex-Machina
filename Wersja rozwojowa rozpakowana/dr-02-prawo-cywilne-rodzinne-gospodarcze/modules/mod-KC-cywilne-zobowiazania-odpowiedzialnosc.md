@@ -7,7 +7,7 @@
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** KC — Dz.U. 2026 poz. 795 t.j. ze zm. (zm.: poz. 1172, 1508; Dz.U. 2026 poz. 184) | KPC — Dz.U. 2026 poz. 468 t.j.
+**Źródło weryfikacji:** KC — Dz.U. 2026 poz. 795 t.j. (obejmuje zm.: Dz.U. 2025 poz. 1172, 1508; Dz.U. 2026 poz. 184, 507) | KPC — Dz.U. 2026 poz. 468 t.j.
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl | LEX/Legalis wyłącznie pomocniczo
 

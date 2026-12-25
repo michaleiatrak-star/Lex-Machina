@@ -48,9 +48,9 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
      ustawy o systemie ubezpieczeń społecznych)
    — sprawy rozstrzygniętej już decyzją ZUS (art. 83d ust. 2; interpretacja NIE
      ZASTĘPUJE odwołania od decyzji ZUS)
-□ Jeśli ZUS uzna się za NIEWŁAŚCIWY — wydaje DECYZJĘ o ODMOWIE wydania
-  interpretacji ALBO przekazuje sprawę do organu właściwego (informując
-  wnioskodawcę)
+□ Jeśli ZUS uzna się za NIEWŁAŚCIWY — niezwłocznie przekazuje wniosek organowi
+  właściwemu i zawiadamia o tym wnioskodawcę z uzasadnieniem (art. 65 § 1 KPA
+  w zw. z art. 34 ust. 16 Prawa przedsiębiorców)
 ```
 
 ## ELEMENTY WNIOSKU

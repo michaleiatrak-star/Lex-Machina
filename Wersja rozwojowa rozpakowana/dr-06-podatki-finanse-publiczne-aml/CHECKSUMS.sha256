@@ -7,7 +7,7 @@ eb63533a1bcbaacf53015c7383a52b4cd8ed67d6c8b96b1f99a35fcecfdbc6a6  ./WZORY-URZEDO
 0723118e130945c731bd069a055c853011fcada42c7815680bd87b474239c8c5  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 a0159c5fe58242692cf2c08457a657a756b9a6d93dab2b6211ff9a0c3a6bf2b2  ./modules/mod-CIT-podatek-dochodowy-prawne.md
-6df9066cac74083a5bc445b31b74f67077c0e48d91f13cb1259816a39c48e873  ./modules/mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md
+8bd1f1fcc7bff49a9a3b577e01719a81e1bade31c25455de8f42678dd45e081e  ./modules/mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md
 edccca12b0ab579433a2c504c3cd6ab54e88d12ea19200b164a4f53da292dc6e  ./modules/mod-KAS-kontrola-celno-skarbowa.md
 d2ae0c519a66876a9cfd715193794162dc1b7e1774c6a615e167fcd2d5909975  ./modules/mod-OP-czynnosci-sprawdzajace-dzial-V.md
 f29b95cbb5545dee927e2280759a5fc154a669904587400ea961aa79578c8f55  ./modules/mod-OP-dzial-IV-rozdzial-11-dowody.md
@@ -77,7 +77,7 @@ cbe93ec47b29f23ed345392e55dc7b3c54395a4a800ebf5a18eb92fa5e5ee05d  ./modules/vat-
 00ed007094557841843950c9177889751405ceade851711c9995efdf891a5113  ./modules/vat-podatek-od-towarow-i-uslug/part-03-bialalista-wnt-oss-wis-grupaVAT.md
 51e2e6d7b5e577e48ca2b5e631c5b78cacf9437269b63e45faaab69a575f7eb8  ./modules/vat-podatek-od-towarow-i-uslug/part-04-grupa-szybka.md
 bcd9f1934dc2678948fb682779fe8c0de7f087d23ff8d8cdea24cac42f79de17  ./modules/vat-podatek-od-towarow-i-uslug/part-05-grupa-srednia.md
-f2566ef24a2b7ae7e1374f1d3e5995f808414ed1e43f114c00050aa5bfb64cb1  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
+47aaadd4bc9198794e55cdf31368682d7c3ba45b73a18daa904c773b28d862d5  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
 e0f5d096eb7bcb5b5945558e0c18afc72f8c6fd257357704b694eb22be122ebe  ./references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md
 9396fa99fa03bf54c8c4871b6e8c966bc49fec41c0b893568b9848eb8d601c65  ./references/BAZA-AKTOW-OKOLOPODATKOWYCH.md
 6d7a5cb9cc77b16bf60d73b4e119baf50d1a47d9e68ffa5b5cf7960a8b23327b  ./references/CHANGELOG.md

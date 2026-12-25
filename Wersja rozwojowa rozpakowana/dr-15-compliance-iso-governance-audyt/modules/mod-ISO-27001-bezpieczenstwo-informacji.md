@@ -10,7 +10,7 @@ Status: moduł norm ISO klasy wzorcowej. Stan metodyczny: 2026-06-07.
 Normy ISO są standardami dobrowolnymi — nie aktami prawnymi. Wyjątek od dobrowolności samego SZBI: podmiot realizujący
 zadania publiczne MUSI go mieć (§ 19 ust. 1 rozporządzenia RM o KRI, Dz.U. 2024 poz. 773) i co najmniej raz na rok robić audyt
 wewnętrzny (§ 19 ust. 2 pkt 14); SZBI, zabezpieczenia, ryzyko i audyt wg PN-ISO/IEC 27001 i norm związanych = wymagania spełnione
-(§ 19 ust. 3). Weryfikuj ich aktualność
+(§ 19 ust. 3). Rozporządzenie obowiązuje do 22.02.2027 — od 23.02.2027 nowe brzmienie art. 18 ustawy o informatyzacji, art. 1 pkt 19, art. 15 i 17 ustawy Dz.U. 2025 poz. 1158; potem sprawdź rozporządzenie, które je zastąpi. Weryfikuj ich aktualność
 na iso.org lub PKN (pkn.pl). Powiązane akty prawne (KSC, RODO) weryfikuj w ELI (RZĄD 1).
 
 ## 1. Akty i źródła do weryfikacji

@@ -193,7 +193,9 @@ KLAUZULA PROROGACYJNA (art. 46 KPC):
 REGUŁA PRAKTYCZNA: niewłaściwość miejscową, którą strony mogłyby usunąć umową, sąd bada z urzędu tylko do doręczenia pozwu;
   potem wyłącznie na zarzut pozwanego zgłoszony przed wdaniem się w spór (art. 200 §1² KPC); wyłączną — z urzędu zawsze;
   wyrok wydany przez sąd miejscowo niewłaściwy jest WAŻNY (nie nieważny) —
-  odróżnienie od właściwości rzeczowej
+  odróżnienie od właściwości rzeczowej: nieważność zachodzi, gdy sąd rejonowy orzekł
+  w sprawie, w której właściwy jest sąd okręgowy bez względu na wartość przedmiotu
+  sporu (art. 379 pkt 6 KPC)
 ```
 
 ### BAS-W32 — Przedawnienie roszczeń — reforma 2018 i kluczowe terminy

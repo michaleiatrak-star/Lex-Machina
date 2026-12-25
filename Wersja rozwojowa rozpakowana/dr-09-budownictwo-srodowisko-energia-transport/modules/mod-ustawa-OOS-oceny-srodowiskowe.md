@@ -52,6 +52,23 @@ Ważność DŚU:       wniosek o decyzję następczą w 6 lat od dnia, gdy DŚU 
                    upływem 6 lat, na wniosek złożony nie wcześniej niż po 5 latach (ust. 4); 10 lat wprost dla inwestycji z ust. 4b (m.in. jądrowe, offshore)
 ```
 
+**Od 1.01.2027 (Dz.U. 2026 poz. 875, art. 10):**
+
+```
+Niezgodność z MPZP:  DŚU możliwa mimo planu, jeżeli do wniosku załączono uchwałę o przystąpieniu do
+                     sporządzania albo zmiany MPZP albo o zgodzie na przystąpienie do ZPI (art. 59a ust. 6,
+                     art. 74 ust. 1aa); bez uchwały — odmowa. Umorzenie, gdy w 5 lat od wszczęcia
+                     brak wypisu i wyrysu z MPZP (art. 59a ust. 7)
+Raport OOŚ:          3 lata od zawieszenia postępowania, a przy art. 59a ust. 6 — 5 lat; potem żądanie
+                     uważa się za wycofane (art. 63 ust. 5a)
+Aktualność warunków: brak postanowienia w 90 dni od doręczenia wniosku z art. 72 ust. 4 = milczące
+                     potwierdzenie (art. 72 ust. 4aa)
+Zmiana inwestora:    zamiast przeniesienia — zmiana podmiotu w ostatecznej DŚU (art. 72a); nabywca nieruchomości
+                     przejmuje prawa i obowiązki z DŚU, odpowiedzialność solidarna (art. 72c)
+Przejściowo:         wnioski o przeniesienie DŚU złożone i nierozpatrzone przed 1.01.2027 — przepisy
+                     dotychczasowe (art. 19 pkt 1 ustawy zmieniającej)
+```
+
 ## Udział społeczeństwa
 
 ```

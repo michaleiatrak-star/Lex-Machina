@@ -190,7 +190,8 @@ Dostęp i postępowanie sprawdzające (UOIN — t.j. Dz.U. 2025 poz. 1209):
     jednostek przetwarzających „poufne” lub wyższe oraz przy dostępie do informacji międzynarodowych (lit. b–d)
   → AW, CBA, SOP, Policja, SW, SWW, SG i ŻW prowadzą postępowania (zwykłe i poszerzone) samodzielnie wobec własnych
     funkcjonariuszy, żołnierzy, pracowników, kandydatów i osób wykonujących czynności zlecone (art. 23 ust. 5)
-  → Poświadczenie ważne (art. 29 ust. 3): „poufne” 10 lat, „tajne” 7 lat, „ściśle tajne” 5 lat
+  → Poświadczenie ważne (art. 29 ust. 3): „poufne” 10 lat, „tajne” 7 lat, „ściśle tajne” 5 lat;
+    wydane w trybie art. 23 ust. 5 — tylko przez czas pracy lub służby w organie, który je wydał (art. 29 ust. 5)
   → Cudzoziemiec: bez dostępu do „tajne”/„ściśle tajne”, z wyjątkami (art. 21 ust. 2–3)
 
 Odmowa / cofnięcie poświadczenia — tryb zaskarżenia:

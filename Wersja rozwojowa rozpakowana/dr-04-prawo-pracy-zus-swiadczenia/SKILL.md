@@ -275,7 +275,7 @@ AUDIT-JOURNAL.md`.
                od 1.03 gdy wskaźnik >105, termin 12 mies. prekluzyjny],
                renta rodzinna [65-74, krąg uprawnionych, wysokość
                85/90/95% wg liczby uprawnionych, NOWOŚĆ: "renta
-               wdowia" — zbieg 100%+15% od 1.07.2025], waloryzacja
+               wdowia" — zbieg 100%+15% od 1.07.2025, 100%+25% od 1.01.2027], waloryzacja
                [88-94, coroczna od 1 marca, wskaźnik dwuskładnikowy
                CPI+20% realnego wzrostu płac] + OBSERWACJA: projekt
                Prezydenta o minimalnej kwocie waloryzacji, w toku)

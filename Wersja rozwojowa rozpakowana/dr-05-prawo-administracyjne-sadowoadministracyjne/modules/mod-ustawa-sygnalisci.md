@@ -81,6 +81,9 @@ WEWNĘTRZNY (do pracodawcy):
     jednostek gmin i powiatów poniżej 10 000 mieszkańców (ust. 5)
   → Termin: 7 dni na potwierdzenie przyjęcia + 3 miesiące na informację
     o podjętych działaniach (weryfikuj w ustawie — ISAP)
+  → Zgłoszenia przyjmują i weryfikują wyłącznie osoby z PISEMNYM upoważnieniem podmiotu prawnego, zobowiązane
+    do tajemnicy także po ustaniu zatrudnienia (art. 27 ust. 2)
+  → Kandydat dostaje informację o procedurze wraz z rozpoczęciem rekrutacji lub negocjacji przed umową (art. 24 ust. 6)
   → Sygnalista NIE ma obowiązku korzystania z kanału wewnętrznego
 
 ZEWNĘTRZNY (do organów publicznych, ZALEŻNIE OD DZIEDZINY naruszenia):
@@ -117,6 +120,11 @@ OCHRONA TOŻSAMOŚCI (art. 8):
   → Dane sygnalisty: objęte ochroną — nie ujawnia się bez zgody
   → Wyjątek: konieczny i proporcjonalny obowiązek prawny w postępowaniu wyjaśniającym organu, przygotowawczym
     lub sądowym, z uprzednim powiadomieniem sygnalisty (art. 8 ust. 2–3)
+
+ODPOWIEDZIALNOŚĆ KARNA (grzywna, ograniczenie albo pozbawienie wolności):
+  → Utrudnianie lub uniemożliwianie zgłoszenia: do roku; z przemocą, groźbą bezprawną lub podstępem — do 3 lat (art. 54)
+  → Odwet wobec sygnalisty, osoby pomagającej lub powiązanej: do 2 lat; uporczywie — do 3 lat (art. 55)
+  → Ujawnienie tożsamości tych osób wbrew ustawie: do roku (art. 56)
 
 OCHRONA MAJĄTKOWA SYGNALISTY (przy działaniach odwetowych):
   → Odszkodowanie nie niższe niż JEDNO przeciętne miesięczne wynagrodzenie w gospodarce narodowej

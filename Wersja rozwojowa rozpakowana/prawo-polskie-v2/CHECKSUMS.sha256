@@ -1,7 +1,7 @@
 43cffddd91b01e54a9f95261f47d4f6d1883bfb9e10cfa33030860d1d984707a  ./JURYSDYKCJA.md
 6253be0043954c57e488b901bca7bd6d99380d324a38610baa0db18b6d0f37a4  ./NOTICE
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
-3573f1d29b4421f57844ae81048c245c1fec3c8b4e9cc2f7c4b23e3574b68d88  ./ROUTING-MAP.md
+1c882ec1eb37c27bda1c6a47df7795086f0a5b752457465eb481bab5f7f68b44  ./ROUTING-MAP.md
 3cb5f91a938eb24ae20d8bf192311741cc98d2214181f4593310d08555a0bf80  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
@@ -11,7 +11,7 @@ a35e85608f0d6cf85c8b4f462081d46dd52af12c29e2b5fd71d0008c7c99c144  ./krajowe/anal
 fbfcb6d2a218e4f95a04f90de0316ca9cf77575bdde7e1554c5c85f8f4b3f083  ./krajowe/analizator-umow-v1/references/mod-J0-routing.md
 83fe123466f2717710a8925c18b503f69daf5058cf44654388d4a631fa7b2210  ./krajowe/analizator-umow-v1/references/mod-J10-ubezpieczenia.md
 4ecf6a3d75a73d742e7e7020284cde9bc4b9c5011b599d834238f772372a14db  ./krajowe/analizator-umow-v1/references/mod-J2-nieruchomosci.md
-5544ccd30b2f48a747c6a704490e48bd5f84f6427c54e7bff6a3fcdd7c59a42f  ./krajowe/analizator-umow-v1/references/mod-J21-rodo-archiwizacja-regulaminy.md
+147957686f5088f3ecf741c05d49532cadd741c94b7e22808ea890b4ac737942  ./krajowe/analizator-umow-v1/references/mod-J21-rodo-archiwizacja-regulaminy.md
 8683d5dd6c54c131c2f3f2810f04b46e114eb174982a23cd0c0832323fb10cd4  ./krajowe/analizator-umow-v1/references/mod-J4-finansowanie.md
 bcbbf83e694b116e661308f714597b47d342a2eebf37cb6267854193a08a557a  ./krajowe/analizator-umow-v1/references/mod-J5-umowy-wykonawcze.md
 1a92cc61d71201868f189dce518ce121094225e6cb7be3298cf90b1616f4dd54  ./krajowe/analizator-umow-v1/references/mod-J7-pzp.md
@@ -31,11 +31,11 @@ c1841ad6f5a9ea2320c2d44e2d491832925ac598877cf3891c1f710811cbcd99  ./krajowe/shar
 97f983dd3e1eb6462cafd25f41d767254dc43ced8f380335f23f6920defd5b5c  ./krajowe/shared/HIERARCHIA-ZRODEL.md
 d62b7cc1593b0b63059b4b1df42e3cb9fe18aabbc5addc554b339a2683d48444  ./krajowe/shared/INTERPRETACJE-URZEDOWE.md
 3e4514b4acb7e8c2c819170273fdf09541bf3264d4607a4228bf51bd99c0a98f  ./krajowe/shared/ISAP-METRYKI-AKTOW.md
-81ebe432382e4c072bf64019c205edd8d4fbf9ecdd1a6f93a6632537418f3fdd  ./krajowe/shared/KATALOG-TJ.md
+bdaa9d782e3179c6bf1f050997b64baf1087124a1f67cee03db2857019865c42  ./krajowe/shared/KATALOG-TJ.md
 df82047619819ad2c7a552f4206ee63d4d75f536b9feabdf47ffe695f9dcaaae  ./krajowe/shared/KONFLIKT-DZIEDZIN.md
 40b5cad9dc36841cd8f9c9a00ac1fad46ba29ba0eacbf85e5fcd86635de6e4b3  ./krajowe/shared/KOREKTY-ELI.md
 6ebf0ef91c5550cc948cae4dd275302fef17e2bf7677909b72c33a2775b852d6  ./krajowe/shared/LEGAL-REGISTRY.md
-f1c2632343458d27a7e540724050e664a0fb8686f46704a07875677d8c811f3c  ./krajowe/shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md
+323aac4eb621539ff83a32fe065c1d7096a497835ec4896614ebcba8a8574e1e  ./krajowe/shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md
 b111ffe1f6b2a8ad7b1fa87415b9f80435e9a76a5dbe10c184c5c93b5fe7377e  ./krajowe/shared/MODULE-STANDARD-POLISH-LAW.md
 360b20883269b607cdda4858deeef37bb1dcd81050560fac917a4f33fe29d3d7  ./krajowe/shared/NAZEWNICTWO-STRON.md
 a36fa8c3ccc002e5f3b9f85e392566b02a02aacb2e489122e58516c61d2028ca  ./krajowe/shared/ORKA-BAS-VIII-X-KADENCJA.md
@@ -50,7 +50,7 @@ b442fe83a41852b772098fe620c69bf2266721ca9b112d4bf6fd1bbe140b608f  ./krajowe/shar
 f82ffac7ea20be5b6c31176ca57a0b9dde2d6d2b01f7b9f86138f509b75cf294  ./krajowe/shared/PREKLUZJA-DOWODOWA.md
 6cfb0ca8d596650e1e3c83d03c18a833ec4cba76730b61da4cd39eef5ffff827  ./krajowe/shared/PROJEKTY-W-TOKU.md
 09ffbe5dab6497ffb4af891b4a90a7275a9735bd11954a900ac56b0ed673b770  ./krajowe/shared/PRZESLUCHANIE-SWIADKOW-KPC.md
-709fcaccdb918c60d41d96cb5ba7b254192eb779a35a204abaa34847b4a1fa44  ./krajowe/shared/REJESTR-ZMIAN-W-CZASIE.md
+aaafe025e34818842acca7915f3005a6a3ba7ec03e1ca9adfc8ce18253d180e6  ./krajowe/shared/REJESTR-ZMIAN-W-CZASIE.md
 bf0b9bcb50353ef6f6904ad377a9d1117c50dcc5f6bc3f783c982da297ae87eb  ./krajowe/shared/RYZYKO-DEZAKTUALIZACJI.md
 38905a8a3a173f885c846d1ad1f3ec16527b88f048701b1bbf43c37be8e5757f  ./krajowe/shared/SAMORZADY-ZAWODOWE-DOKUMENTY.md
 4dc7814b49a88d2ad91e985bbbbb83befc26b6275681da0e3da22ffe2c42880c  ./krajowe/shared/STALKING-NEKANIE.md
@@ -65,7 +65,7 @@ d5d53b2cdd607f100631a8c0e4e8ae3b32beb66a1b9214b93c72065795469a11  ./krajowe/shar
 17de6d5f87954e7c2149295cd3cde18c5933ce461b9485253c53bfcdf9e9c382  ./krajowe/shared/ZAZALENIE-ADRESAT-GATE.md
 16dff1b82d1a70ce0e41dc0a21641e1d90c24a8008bbbd4c5ac7e9ff5028d515  ./krajowe/shared/ZMIANY-OD-AKTUALIZACJI.md
 1209bc809fd7f4bf8bc32986142f3f74b8dc1b0c118ccd2b71c3ea7bdadcc0fb  ./krajowe/shared/definicje/DEF-ADMINISTRACYJNE.md
-adf11d13fe665c37a0bfc5b1776830c4574e5e78afceaae8d5391ac002308bcc  ./krajowe/shared/definicje/DEF-BUDOWLANE-DROGOWE.md
+f3948bc21bc9c04bea039c7326ce40086c2fffb3d70840433b04c56d7c429305  ./krajowe/shared/definicje/DEF-BUDOWLANE-DROGOWE.md
 ce155bd5d6ece2022963abb2a4fcab91e8d8051c9eaf445217cf1f27e849a2e0  ./krajowe/shared/definicje/DEF-CYWILNE-WYKLADNIA.md
 00b7c0f79188470edd66ca201ed5eb2f1f0b4ab0fa1d5bf4c8e21273ec4f9201  ./krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md
 f7b384729ba09c4e190af258fbcfa90eec3d391a5b26a914beebc7de52710112  ./krajowe/shared/definicje/DEF-ODPOWIEDZIALNOSC-SZKODA.md
@@ -79,7 +79,7 @@ b8c1d833f08a7f1b21b5c01c9f0e55cf987d751aff575384e3625245ee3e5c5e  ./krajowe/shar
 76554d578242e45e969c16b74318bd3a3cae81a70e1f2d1b8048fc3572bf8bb5  ./krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md
 0963873cc04ffa4a1000af2336075f53b5a49314c8f28760c63c38ab3a6ea75d  ./krajowe/shared/oplaty/01-KSCU-cywilne-rodzinne-pracownicze.md
 b675c0ae0b18639aa538b5747b667d06c43cc27c90496b8a64a004302ebadb84  ./krajowe/shared/oplaty/02-zwolnienia-zwrot-alimenty.md
-395952a1adfcbb1e787ac513938448b253b2579328bcb97c8ea1a4272e6feadf  ./krajowe/shared/oplaty/03-koszty-zastepstwa-taksy.md
+8eb073b741ae345775ad07905f2ba80c6abf60a4021fd5670ea58377a6243ad1  ./krajowe/shared/oplaty/03-koszty-zastepstwa-taksy.md
 2377bf8b595e6a67631c78003b33fc7b4b000799c1a4abc5403e38cea700cce1  ./krajowe/shared/oplaty/04-wartosci-powtarzalne-kotwice.md
 33d3a9fc6a6f662a35dce86c568ea2bd3aed5b6b3f9c851cb78cbfc4d333540d  ./krajowe/shared/oplaty/05-sprawy-karne.md
 8b33ff07fcb5b2861684b9c6101d268acffed2126e28ee62be5afa41a76032c5  ./krajowe/shared/oplaty/06-administracyjne-wieczystoksiegowe-KIO.md
@@ -89,10 +89,10 @@ a690f4c22fb1f41454ab9c55d824b6a39ef22cff30793f96780de0038c60c02b  ./krajowe/shar
 c9d1598398a3b170cb26867fe02633af188edaa9827912936d5e8a01a0bd89a9  ./krajowe/shared/orka-bas-leksykon/czesc-03-cywilne-niepelnosprawnosc.md
 df8a2d14abaea8c52d986aba36e647398d0a5e586abf60e1a74e3e5072a60558  ./krajowe/shared/orka-bas-leksykon/czesc-04-karne.md
 46ae692ecd73834e0693383aaeb0f65f5c7992849eaf9c0dfdca2ed6bd72dd15  ./krajowe/shared/orka-bas-leksykon/czesc-05-kandydaci-prawa-obywatelskie-sporne.md
-1ab73d8cfdd8519493342f97a5634dc3c3f755cd54046a2d14302252481c0594  ./krajowe/shared/orka-bas-leksykon/czesc-06-priorytety-P1.md
+33c634605b4b23d904b94a26b13ea30f72b738ed56558ef6eb9f3bc6b2be501e  ./krajowe/shared/orka-bas-leksykon/czesc-06-priorytety-P1.md
 c45fc95672b281f5288aac5d1c842f9c5de7079b52b68e47134f129d09fe265b  ./krajowe/shared/orka-bas-leksykon/czesc-07-priorytety-P2-bas-v18.md
-ba6e1507a7e7ef56602b282229ac1dbc1849ec7d50846b28d6e613b889063ee5  ./krajowe/shared/orka-bas-leksykon/czesc-08-praktyka-prawnicza.md
-bb19ecd2724f7937451479ca3ca33c8d6bed247660d49f7ab56d26e813e4ecda  ./krajowe/shared/terminy.md
+fd0320e4985cc221745ca107a0383cbdc110d868f2f4c3d3b1d5066d3529ab17  ./krajowe/shared/orka-bas-leksykon/czesc-08-praktyka-prawnicza.md
+55cacc91ed37df12fcbd6531d31a15738bebc87daf845d272be3c035fa35effd  ./krajowe/shared/terminy.md
 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986  ./mcp-servers/LICENSE
 8ac63a90224eb98866c1b05865b1dd3ceeac27bcf813fe0e711b430158c21579  ./mcp-servers/README.md
 02485cf7669a746b64a1caa8d1cb7dd8c6f0c94e1fef7eba67d5ebb3814bf373  ./mcp-servers/bzp-example/bzp-mcp-server.js

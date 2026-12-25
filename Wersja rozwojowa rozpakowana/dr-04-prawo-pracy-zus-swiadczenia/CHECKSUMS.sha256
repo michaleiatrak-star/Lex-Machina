@@ -2,7 +2,7 @@
 5e75eb037c85f030e0c824f20c9e3242828a30533e98a4b7cbb9f1f9d1c76547  ./MAPA-AKTOW.md
 0604a8936d79e921598228637e5d05eb595e0e17adf071ee192eee13ef648889  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-8cc2001a6e2aed35cda6265300e0f6e9170b3be8525a0f40b3837c69d8ddd753  ./SKILL.md
+7384c12b68a9910ff4319f798a60d4a8193aedb6648787975a22d7ae74f4207b  ./SKILL.md
 c8231c96ec0e743715e453ea205a5d1ec694476c5337b62f642263de18e9da89  ./WZORY-URZEDOWE.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
@@ -22,7 +22,7 @@ f1e58071668c478bb89c670dcb8f340d4ec508e40b451df763b8bc2f60baf7e3  ./modules/mod-
 013e0ed2fe945fe51ab8e83598cfc50846a84b03432443c126c0293267e91dab  ./modules/mod-KP-prawo-pracy.md
 1b38ff8dcd3358d6ef0376ad623d0c380ff11e3d8c2aeb51c6ab7c3c8f1c3073  ./modules/mod-KRUS-rolnicze-ubezpieczenia.md
 d7c6f813b94f496c14eded8335101b6fd30424f4d903ce20305bbc1381a205d0  ./modules/mod-ROZP-SKLADKOWE-podstawa-wymiaru.md
-67c75f64af8ab7976c8c9b4a871b3d683642b6b556c69ccb06580b1dff64544a  ./modules/mod-SUS-ZUS-ubezpieczenia-spoleczne.md
+9d8e4cef3fe7b948b38a7b60c792f2cae3b89ea20bc6301383cb54d7b2b02b72  ./modules/mod-SUS-ZUS-ubezpieczenia-spoleczne.md
 841332ee477a4c1cd9ad7735fb2c1c1d55399deba71172c2129c9cb0199cb8e4  ./modules/mod-SUS-current-state-COV.md
 54b3da1959b2ac857bac47f74fdbf617b0cf09db62de8aa6ed9ec6e9d061378c  ./modules/mod-SUS-dzial-2-podleganie-ubezpieczeniom.md
 0e09803e7daf53c8bbe8dd3e8e77311a6f3de8174e51a0b5f735a29cb64ccbb0  ./modules/mod-SUS-uzupelnienie-pokrycia-2026.md

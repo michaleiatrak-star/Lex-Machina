@@ -358,7 +358,7 @@ Pranie pieniędzy (art. 299, rozdz. XXXVI) — nadal w `mod-KK-art291-pranie-pie
 
 ```
 ELI: https://api.sejm.gov.pl/eli/acts/DU/2026/1342            (metadane + references → nowelizacje po t.j.)
-ELI: https://api.sejm.gov.pl/eli/acts/DU/2025/383/text.pdf   (tekst: rozdz. XXXV = art. 278–295) — (obecny t.j. Dz.U. 2026 poz. 1342)
+ELI: https://api.sejm.gov.pl/eli/acts/DU/2026/1342/text.pdf   (t.j. Dz.U. 2026 poz. 1342; rozdz. XXXV = art. 278–295)
 Przed pismem: sprawdź w `references` aktu, czy po 2026-08-28 (changeDate metadanych) pojawiły się nowe nowelizacje KK
 Orzecznictwo: orzeczenia-sadowe-v2 (SN, SA) — nie cytuj z pamięci
 ```

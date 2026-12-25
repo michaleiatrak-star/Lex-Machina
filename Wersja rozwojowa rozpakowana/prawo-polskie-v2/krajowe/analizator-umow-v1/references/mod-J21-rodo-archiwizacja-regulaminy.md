@@ -416,12 +416,9 @@ CHECKLIST PRZY REDAKCJI/AKTUALIZACJI REGULAMINU ZFŚS:
   rocznie, podstawa = przeciętne wynagrodzenie w gospodarce w roku poprzednim
   lub w jego II półroczu, jeżeli było wyższe — patrz DR-04/mod-ustawa-ZFSS.md)
 
-⚠️ KOREKTA DLA DR-04/mod-ustawa-ZFSS.md: moduł ten ma datę weryfikacji
-2026-05-31, PRZED pełnym zidentyfikowaniem wpływu Dz.U. 2026/25 na procedurę
-uzgadniania (próg 50 pracowników dla obowiązku tworzenia ZFŚS był już
-poprawny i NIE zmienił się — zmieniła się PROCEDURA uzgadniania regulaminu
-przy braku ZZ). Rekomendacja: przy następnym audycie DR-04 dodać tę
-procedurę do mod-ustawa-ZFSS.md z odesłaniem do tego modułu (J21.5).
+POWIĄZANIE: DR-04/mod-ustawa-ZFSS.md zawiera już procedurę uzgadniania
+po Dz.U. 2026/25 i odsyła tutaj (J21.5); próg 50 pracowników dla obowiązku
+tworzenia ZFŚS nie zmienił się.
 ```
 
 ---

@@ -212,6 +212,9 @@ Termin roszczenia: 1 rok od dnia lotu (art. 205c ust. 7 PrLot) — zawieszony na
 ZMIANA PRZYSZŁA — rozp. (UE) 2026/2202 (Dz.Urz. UE L z 2.10.2026) stosuje się od 23.10.2027:
 kwoty 250/400/600 EUR i próg opóźnienia ponad 3 h wpisane wprost, wykaz nadzwyczajnych
 okoliczności w załączniku, wniosek do przewoźnika w 9 MIESIĘCY od odlotu, odpowiedź w 30 dni.
+Od tej samej daty rozp. (UE) 2026/2704 (Dz.Urz. UE L z 10.12.2026): zwrot za bilet kupiony u pośrednika także
+przez pośrednika, najpóźniej w 14 dni (art. 8b); skarga do organu w 3 MIESIĄCE od odrzucenia jej przez przewoźnika
+lub pośrednika, a przy braku odpowiedzi w 2 miesiące od jej wniesienia (art. 16b ust. 4).
 Do lotów przed tą datą — rozp. 261/2004 w dotychczasowym brzmieniu.
 ```
 

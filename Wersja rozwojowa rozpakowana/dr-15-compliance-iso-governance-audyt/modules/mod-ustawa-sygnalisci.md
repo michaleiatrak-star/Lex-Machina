@@ -409,6 +409,8 @@ Działanie odwetowe →
 |---|---|---|
 | Obowiązek procedury zgłoszeń wewnętrznych | ≥ **50 osób** wykonujących pracę zarobkową **według stanu na 1 stycznia albo 1 lipca** danego roku (pracownicy w pełnych etatach + osoby na innej podstawie, jeśli nie zatrudniają innych do tej pracy); podmioty z sektora usług finansowych, AML, bezpieczeństwa transportu i ochrony środowiska objęte aktami UE z części I.B i II załącznika do dyrektywy 2019/1937 — bez progu (ust. 3); rozdziału 3 nie stosuje się do jednostek organizacyjnych gminy lub powiatu liczących mniej niż 10 000 mieszkańców (ust. 5) (⛔ nie „przed zatrudnieniem 50. pracownika") | art. 23 ust. 1–3 |
 | Ustalenie procedury | po **konsultacjach** z zakładową organizacją związkową albo przedstawicielami osób wykonujących pracę; konsultacje **5–10 dni** od przedstawienia projektu; wejście w życie **7 dni** po podaniu do wiadomości | art. 24 ust. 1, 3–5 |
+| Informacja dla kandydata | o procedurze zgłoszeń wewnętrznych — wraz z rozpoczęciem **rekrutacji lub negocjacji** poprzedzających umowę | art. 24 ust. 6 |
+| Osoby obsługujące zgłoszenia | wyłącznie z **pisemnym upoważnieniem**; obowiązek tajemnicy także po ustaniu stosunku prawnego | art. 27 ust. 2 |
 | Potwierdzenie przyjęcia zgłoszenia wewnętrznego | **7 dni** od otrzymania (chyba że brak adresu do kontaktu) | art. 25 ust. 1 pkt 5 (⛔ nie art. 12) |
 | Informacja zwrotna | maks. **3 miesiące** od potwierdzenia; bez potwierdzenia — 3 miesiące od upływu 7 dni od zgłoszenia | art. 25 ust. 1 pkt 7 (⛔ nie art. 12) |
 | Zgłoszenie ustne na spotkaniu | spotkanie w **14 dni** od wniosku sygnalisty | art. 26 |

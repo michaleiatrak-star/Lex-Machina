@@ -91,7 +91,8 @@ Wniosek o interwencję do Rzecznika Finansowego (RF) — klient będący osobą 
 Pozew do sądu — właściwość miejscowa:
   OC posiadaczy pojazdów: WYŁĄCZNIE sąd miejsca zamieszkania/siedziby poszkodowanego albo miejsca zdarzenia;
     ogólna tylko w braku tych podstaw (art. 34a ustawy o ubezpieczeniach obowiązkowych)
-  inne obowiązkowe: ogólna albo miejsce zamieszkania/siedziby poszkodowanego lub uprawnionego (art. 20)
+  inne obowiązkowe: ogólna albo miejsce zamieszkania/siedziby poszkodowanego lub uprawnionego (art. 20 ust. 1)
+  ⚠️ pozew tylko przeciw sprawcy przy obowiązkowym OC: konieczne PRZYPOZWANIE zakładu ubezpieczeń; tak samo UFG i PBUK (art. 20 ust. 2)
   dobrowolne: ogólna albo miejsce zamieszkania/siedziby ubezpieczającego, ubezpieczonego lub uprawnionego
     (art. 10 ustawy o działalności ubezpieczeniowej i reasekuracyjnej)
   LUB

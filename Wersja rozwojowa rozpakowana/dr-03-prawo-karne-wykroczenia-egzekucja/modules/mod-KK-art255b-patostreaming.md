@@ -25,8 +25,9 @@ poz. 1342 — brzmienie § 1–4 zgodne z modułem ✅ [VER: ELI DU/2026/1342 te
   30 dni od ogłoszenia, czyli **23.08.2026 r.** (dzień ogłoszenia nie jest
   wliczany do terminu; metadane ELI: `entryIntoForce: 2026-08-23`).
 - Do czynów sprzed tej daty nie wolno stosować nowego, surowszego typu
-  retroaktywnie. Zastosuj art. 4 § 1 KK i zbadaj przepisy obowiązujące w
-  czasie czynu oraz ewentualne klasyczne typy (np. art. 207, 255–257,
+  retroaktywnie: karze podlega tylko czyn zabroniony przez ustawę obowiązującą
+  w czasie jego popełnienia (art. 1 § 1 KK). Art. 4 § 1 KK stosuj tylko do czynów,
+  które już wtedy były zabronione; zbadaj ewentualne klasyczne typy (np. art. 207, 255–257,
   190a KK).
 
 ---

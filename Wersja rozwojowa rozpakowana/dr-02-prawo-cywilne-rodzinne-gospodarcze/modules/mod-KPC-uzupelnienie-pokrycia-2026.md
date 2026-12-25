@@ -129,7 +129,8 @@ Sztucznej Inteligencji (art. 479⁸⁸ᵃ i n.); brzmienie z ustawy 2026/1003 w 
 SOKiK (SO w Warszawie) — odwołania od decyzji i zażalenia na postanowienia Prezesa UKE (art. 479⁵⁷). Odwołanie
 od decyzji wnosi się za pośrednictwem Prezesa UKE w terminie **miesiąca** od doręczenia decyzji (art. 479⁵⁸ § 1;
 w brzmieniu od 2024-11-10, 2024/1222 art. 2 pkt 3; wcześniej termin dwutygodniowy); spóźnione lub niedopuszczalne
-odwołanie oraz nieuzupełnione braki — odrzucenie (§ 2). Przejściowy art. 98 ustawy 2024/1222: postępowania
+odwołanie oraz nieuzupełnione braki — odrzucenie (§ 2). ⛔ Kara pieniężna z Prawa pocztowego: **14 dni** od
+doręczenia (art. 129 ust. 2, Dz.U. 2026 poz. 558 — przepis szczególny wobec art. 479⁵⁸ § 1). Przejściowy art. 98 ustawy 2024/1222: postępowania
 sądowe wszczęte odwołaniem od decyzji Prezesa UKE i niezakończone przed 2024-11-10 — przepisy dotychczasowe.
 
 ## 8. Ograniczenia egzekucji — art. 829 i 833

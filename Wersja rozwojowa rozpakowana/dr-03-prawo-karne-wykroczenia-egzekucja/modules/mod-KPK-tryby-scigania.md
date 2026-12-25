@@ -106,7 +106,7 @@ Tekst art. 12 §4 KPK:
 > ⚠️ Art. 190 KK POZOSTAJE przepisem wnioskowym (§2). Art. 12 §4 KPK to wyjątek procesowy, nie zmiana trybu materialnego. Jeśli żadna przesłanka nie zachodzi → wymagany wniosek.
 
 ### ⚡ WYJĄTEK 2 — Art. 60 §1 KPK (interes społeczny)
-Przy przestępstwach prywatnoskargowych prokurator może wszcząć postępowanie lub wstąpić do toczącego się — jeśli wymaga tego **ochrona praworządności lub interes społeczny**. Przekształca tryb z prywatno-skargowego na publiczno-skargowy.
+Przy przestępstwach prywatnoskargowych prokurator może wszcząć postępowanie lub wstąpić do toczącego się — jeśli wymaga tego **ochrona praworządności lub interes społeczny**. Postępowanie toczy się wówczas z urzędu (§ 2). Pokrzywdzony, który przedtem wniósł oskarżenie prywatne, ma prawa oskarżyciela posiłkowego (§ 2), a gdy prokurator odstąpi od oskarżenia — wraca do praw oskarżyciela prywatnego (§ 3). **Pokrzywdzony, który nie wniósł oskarżenia, ma zawite 14 dni** od powiadomienia o odstąpieniu prokuratora na akt oskarżenia lub oświadczenie, że podtrzymuje oskarżenie jako prywatne; inaczej umorzenie (§ 4).
 
 ### ⚡ WYJĄTEK 3 — Art. 517b §2 KPK (tryb przyspieszony)
 Przestępstwo prywatnoskargowe o charakterze **chuligańskim** jest ścigane w trybie publicznoskargowym, ale tylko gdy toczy się postępowanie przyspieszone: sprawca ujęty na gorącym uczynku lub bezpośrednio potem i przekazany sądowi z wnioskiem o rozpoznanie sprawy w tym trybie (§ 1; odstępstwa od doprowadzenia i zatrzymania — § 2a i 3). Poza tym trybem sam charakter chuligański nie zmienia trybu ścigania: potrzebny prywatny akt oskarżenia albo objęcie ścigania przez prokuratora (art. 60 § 1 KPK).
@@ -140,7 +140,7 @@ Złożenie wniosku o ściganie jednego sprawcy **rozciąga się** na inne osoby,
 |---|---|
 | Brak wniosku w przestępstwie wnioskowym | Przeszkoda procesowa (art. 17 §1 pkt 10 KPK) — umorzenie obligatoryjne |
 | Cofnięcie wniosku przed zamknięciem przewodu | Sprawa kończy się; ponowne złożenie NIEMOŻLIWE |
-| Przekształcenie z prywatnoskargowego na publiczno-skargowy (art. 60 §1) | Pokrzywdzony traci kontrolę nad ściganiem |
+| Przekształcenie z prywatnoskargowego na publiczno-skargowy (art. 60 §1) | Pokrzywdzony traci kontrolę nad ściganiem; po odstąpieniu prokuratora pilnuj zawitych 14 dni (art. 60 § 4) |
 | Typ kwalifikowany z art. 294 (mienie znacznej wartości) | Przestępstwo z urzędu, nawet jeśli typ podstawowy był wnioskowy |
 
 ---

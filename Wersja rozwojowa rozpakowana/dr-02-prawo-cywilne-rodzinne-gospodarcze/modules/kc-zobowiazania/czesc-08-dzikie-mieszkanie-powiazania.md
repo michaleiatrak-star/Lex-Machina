@@ -122,7 +122,8 @@ KTÓRY próbuje wyeliminować NIECHCIANEGO lokatora POZA drogą sądową):
   domowego): kara DO 1 ROKU — obejmuje WTARGNIĘCIE do CUDZEGO
   mieszkania ALBO niezastosowanie SIĘ do żądania OPUSZCZENIA go
   przez OSOBĘ uprawnioną (np. GDY samotny lokator SAM wzywa POLICJĘ
-  na WŁAŚCICIELA, który WSZEDŁ bez zgody)
+  na WŁAŚCICIELA, który WSZEDŁ bez zgody); ściganie na WNIOSEK
+  pokrzywdzonego (§ 2)
 
 ⭐⭐⭐ ORZECZNICTWO SN — GENEZA przepisu: postanowienie SN Z 22.11.2000
   r. (V KKN 302/98): "W sytuacji, GDY istnieją odpowiednie PROCEDURY

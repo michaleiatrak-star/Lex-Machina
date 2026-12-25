@@ -248,8 +248,12 @@ KIEDY SĄD KIERUJE:
   przemoc, alienacja rodzicielska). Podstawa dowodowa: art. 290¹ KPC
   (opinia OZSS w sprawach rodzinnych i opiekuńczych — weryfikuj ISAP).
 
-SKŁAD: psycholog, pedagog, niekiedy pediatra/psychiatra — co najmniej
-  2 specjalistów na opinię.
+SKŁAD ZESPOŁU: specjaliści w zakresie psychologii, pedagogiki, pediatrii,
+  medycyny rodzinnej, chorób wewnętrznych, psychiatrii oraz psychiatrii dzieci
+  i młodzieży (art. 2 ust. 1). Ustawa nie określa minimalnej liczby
+  specjalistów na opinię — sprawdź standardy metodologii opiniowania.
+  Opinię zleca sąd lub prokurator (art. 1 ust. 1); na zlecenie sądu zespół
+  prowadzi też mediacje (art. 1 ust. 2).
 
 ZAKRES: ściśle wyznaczony postanowieniem sądu (tezy dowodowe) — OZSS NIE może
   wykraczać poza pytania sądu. Strony mogą wnosić o rozszerzenie zakresu pytań.
@@ -272,7 +276,8 @@ KWESTIONOWANIE OPINII (trudne, ale możliwe):
     okoliczności, NIE tylko niekorzystnego wyniku)
   ⚠️ Sama polemika z wnioskami opinii bez wykazania wad metodologicznych
     jest z reguły nieskuteczna — analogicznie do standardu z art. 233 §1 KPC
-    (zob. sekcję ŚWIADKOWIE poniżej).
+    (zob. `czesc-07-procedura-dowody-zmiana-danych.md`, sekcja „ŚWIADKOWIE
+    W SPRAWACH ROZWODOWYCH”).
 ```
 
 ---

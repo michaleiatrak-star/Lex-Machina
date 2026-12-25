@@ -225,7 +225,7 @@ Naruszenie warunków strefy geograficznej: administracyjna kara pieniężna
 ### Prawa pasażera lotniczego
 
 ```
-Rozporządzenie UE 261/2004 (odszkodowania za opóźnienia/odwołania; zmiany z rozp. (UE) 2026/2202 stosuje się
+Rozporządzenie UE 261/2004 (odszkodowania za opóźnienia/odwołania; zmiany z rozp. (UE) 2026/2202 i 2026/2704 stosuje się
   od 23.10.2027 — do tej daty reguły poniżej):
   → Opóźnienie ≥ 3 h lub odwołanie → odszkodowanie 250/400/600 EUR (zależnie od dystansu)
   → Wyłączenie: nadzwyczajne okoliczności (weryfikuj orzecznictwo TSUE)

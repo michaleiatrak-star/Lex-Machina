@@ -110,6 +110,10 @@ CHARAKTER PRAWNY decyzji WZ (art. 59–63 UPZP — wyjaśnienie ministerialne):
   własności i uprawnień osób trzecich."
   → Organ właściwy: wójt, burmistrz, prezydent miasta; na terenach zamkniętych wojewoda
     (art. 60 ust. 1 i 3 UPZP)
+  → [OD 2027-01-01: 2026/781] decyzję WZ wydaje się tylko wnioskodawcy z prawem do dysponowania
+    nieruchomością na cele budowlane; do wniosku oświadczenie pod rygorem odpowiedzialności karnej
+    (art. 63 ust. 1a–1d UPZP); sprawy wszczęte i niezakończone wcześniej — art. 63 dotychczasowy
+    (art. 12 ustawy Dz.U. 2026 poz. 781)
   
   ANALIZA URBANISTYCZNA — obowiązkowy załącznik:
   → Organ wyznacza obszar analizowany wokół działki i przeprowadza analizę funkcji

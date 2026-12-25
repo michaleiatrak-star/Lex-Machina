@@ -137,8 +137,8 @@ POZOSTAŁE: II instancja — co do zasady 1 sędzia, z zastrzeżeniem art. 367¹
   w sprawie w toku, w której przed 7.08.2026 wyznaczono skład 3 sędziów, orzeka ten skład (art. 17 ust. 1);
   właściwość (art. 15); sprawy w toku (art. 17); powiadomienie rejestrów (art. 18)
 
-⭐ ZACHĘTA FINANSOWA do KOŃCZENIA sporów: jeśli kredytobiorca COFNIE
-  pozew ALBO ZREZYGNUJE z apelacji W CIĄGU 6 MIESIĘCY od wejścia
+⭐ ZACHĘTA FINANSOWA do KOŃCZENIA sporów (art. 16): jeśli powód COFNIE
+  pozew ALBO strona (kredytobiorca lub bank) COFNIE apelację W CIĄGU 6 MIESIĘCY od wejścia
   przepisów w życie — sąd Z URZĘDU (bez wniosku) ZWRACA **50%**
   opłaty od pozwu/apelacji
 

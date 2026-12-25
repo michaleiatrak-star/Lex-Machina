@@ -95,6 +95,10 @@ seksualnych oraz przemocy na szkodę osoby wspólnie zamieszkującej (§2).
   W obu wypadkach sąd może SKRÓCIĆ karę, najwyżej o połowę (§3a) — złóż taki wniosek ewentualny.
 - Zarządzenie wykonania nie może nastąpić później niż w ciągu **roku**
   od zakończenia okresu próby (art. 75 §4).
+- **Zatarcie:** z mocy prawa z upływem roku od zakończenia okresu próby (art. 76 §1),
+  lecz nie przed wykonaniem, darowaniem albo przedawnieniem wykonania grzywny, środka
+  karnego, przepadku lub środka kompensacyjnego ani przed wykonaniem środka
+  zabezpieczającego (art. 76 §2).
 
 ---
 

@@ -61,7 +61,7 @@ Działa od 06.09.2023 r. | Obsługiwany przez Rzecznika Praw Pacjenta (RPP).
      - (06.09.2025–05.09.2026: do 230 821 zł / 115 411 zł / 348 zł; wcześniej 222 800 / 111 400 / 335 zł)
    - Postępowania nie wszczyna się (umarza), gdy toczy się lub zakończyła sprawa cywilna o to samo
      zdarzenie albo wypłacono odszkodowanie (art. 67v); bieg przedawnienia jest zawieszony (art. 67w ust. 2)
-   - Czas postępowania: max **3 miesiące** od złożenia kompletnego wniosku
+   - Czas postępowania: max **3 miesiące** od otrzymania kompletnego i prawidłowo opłaconego wniosku; bieg wstrzymany do przedłożenia informacji lub dokumentów z wezwania (art. 67z ust. 1, art. 67za ust. 3)
    - Odwołanie: do Komisji Odwoławczej RPP, następnie skarga do sądu administracyjnego
 
 3. **PRZEDAWNIENIE roszczeń cywilnych (art. 442¹ KC — Dz.U. 2026 poz. 795):**
