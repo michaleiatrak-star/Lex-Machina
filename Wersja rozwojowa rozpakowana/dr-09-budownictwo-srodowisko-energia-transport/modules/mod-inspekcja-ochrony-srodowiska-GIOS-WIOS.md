@@ -127,7 +127,9 @@ wyłączony art. 61 § 3 i 4 PPSA (ust. 6); (b) **wstrzymaniu oddania do użytku
 niespełniających wymagań ochrony środowiska.
 
 ⭐ **Procedura formalna kontroli:** legitymacja służbowa OBOWIĄZKOWA
-zawsze; dodatkowo UPOWAŻNIENIE do przeprowadzenia kontroli — z
+(wyjątki przy podejrzeniu przestępstwa lub wykroczenia: obserwacja
+i rejestracja obrazu, zabezpieczanie dowodów oraz oględziny miejsc dostępnych
+publicznie — art. 10b ust. 2 pkt 1–2 i ust. 3); dodatkowo UPOWAŻNIENIE do przeprowadzenia kontroli — z
 WYJĄTKIEM kontroli interwencyjnej (na skutek zgłoszenia/skargi) oraz
 sytuacji bezpośredniego zagrożenia życia/zdrowia/środowiska lub
 przeciwdziałania przestępstwu/wykroczeniu, gdzie wystarczy sama
@@ -155,6 +157,10 @@ oficjalna strona WIOŚ), okieminspektora.pl.
 □ ⛔ MANDATU nie zaskarża się do GIOŚ: można odmówić przyjęcia (art. 97
   § 2 KPW — sprawa trafia do sądu), a po przyjęciu tylko wniosek do sądu o
   uchylenie w 7 dni od uprawomocnienia (art. 101 § 1 KPW, wąskie przesłanki)
+□ ZARZĄDZENIE POKONTROLNE (art. 12 ust. 1 pkt 1) nie jest decyzją: odwołanie
+  do GIOŚ nie służy, zaskarża się je skargą do WSA (art. 3 § 2 pkt 4 PPSA;
+  30 dni, art. 53 PPSA; WSA w Gliwicach, II SA/Gl 48/26); w terminie z zarządzenia
+  trzeba poinformować WIOŚ o podjętych działaniach (art. 12 ust. 2)
 □ ODWOŁANIE od decyzji WIOŚ → do GŁÓWNEGO INSPEKTORA OCHRONY
   ŚRODOWISKA (GIOŚ, II INSTANCJA)
 □ ⭐ W STRUKTURZE GIOŚ funkcjonuje DEPARTAMENT INSPEKCJI, który obsługuje

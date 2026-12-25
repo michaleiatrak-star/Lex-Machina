@@ -69,7 +69,9 @@ Skarga do WSA:       30 dni od DORĘCZENIA decyzji SKO (art. 53 § 1 PPSA), za p
 
 Dla osób fizycznych: INFORMACJA o nieruchomościach w 14 DNI od powstania/wygaśnięcia obowiązku lub zmiany
   (art. 6 ust. 6; także przy zwolnieniu — ust. 10), potem decyzja organu
-  Współwłasność z osobą prawną lub spółką: osoba fizyczna składa DEKLARACJĘ i płaci jak osoba prawna (ust. 11)
+  Współwłasność z osobą prawną lub spółką: osoba fizyczna składa DEKLARACJĘ i płaci jak osoba prawna (ust. 11);
+  wyjątki: osoby tworzące wspólnotę mieszkaniową (ust. 11) i współwłasność ułamkowa wyodrębnionego garażu
+  wielostanowiskowego w budynku mieszkalnym — każdy odpowiada za swój udział (art. 3 ust. 4a)
 Dla osób prawnych i jednostek organizacyjnych: Deklaracja DN-1 do 31 stycznia (obowiązek powstały później
   lub zmiana: 14 dni) + zapłata bez wezwania: do 15. dnia każdego miesiąca, za styczeń do 31 stycznia (ust. 9)
 
@@ -98,13 +100,16 @@ komunikatu Prezesa GUS z 15.07.2025, M.P. z 17.07.2025 poz. 652):
   Budynki mieszkalne:              1,25 zł/m² (2025: 1,19 zł/m²)
   Budynki związane z dz. gosp.:   35,53 zł/m² (2025: 34,00 zł/m²)
   Budynki pozostałe:               12,00 zł/m² (2025: 11,48 zł/m²)
+  Budynki zajęte na świadczenia zdrowotne przez podmioty ich udzielające: 7,27 zł/m²;
+    na obrót kwalifikowanym materiałem siewnym: 16,64 zł/m² (art. 5 ust. 1 pkt 2 lit. c–d)
   Budowle:                         2% wartości (bez zmian)
 ⚠️ To stawki MAKSYMALNE — rzeczywista stawka w konkretnej gminie może
 być NIŻSZA (uchwała rady gminy), sprawdź zawsze lokalną uchwałę.
 Wzrasta CO ROKU o wskaźnik inflacji GUS (art. 20).
 Stawki maksymalne na 2027 r. (obwieszczenie z 23.07.2026, M.P. poz. 741):
   Grunty związane z dz. gosp. 1,49 zł/m²; pozostałe 0,80 zł/m²
-  Budynki mieszkalne 1,29 zł/m²; związane z dz. gosp. 36,49 zł/m²; pozostałe 12,33 zł/m²
+  Budynki mieszkalne 1,29 zł/m²; związane z dz. gosp. 36,49 zł/m²; pozostałe 12,33 zł/m²;
+    zajęte na świadczenia zdrowotne 7,47 zł/m²; na obrót materiałem siewnym 17,09 zł/m²
 Brak nowej uchwały gminy: stosuje się stawki z roku poprzedniego (art. 20a ust. 1).
 
 ⚠️ ZAWSZE weryfikuj stawki dla konkretnej gminy i roku:

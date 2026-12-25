@@ -1872,6 +1872,14 @@
    "wiersz": "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-timeshare-zastaw-rejestrowy.md: wydłużenie o rok — brak standardowego formularza odstąpienia, o 3 miesiące — brak pełnych informacji (art. 25 ust. 2);",
    "wynik": "zgodne"
   },
+  "efb7c2016b4e1cb0": {
+   "brzmienie": "9b4fef16d98d",
+   "data": "2026-12-25",
+   "przepis": "DU/2025/1344 art. 5: 16 zł",
+   "uwaga": "przeczytane: wartość albo jednostka z innego aktu lub ustępu powołanego w wierszu",
+   "wiersz": "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-podatek-nieruchomosci-i-lokalne.md: na obrót kwalifikowanym materiałem siewnym: 16,64 zł/m² (art. 5 ust. 1 pkt 2 lit. c–d)",
+   "wynik": "zgodne"
+  },
   "efbf5c4bde579ee0": {
    "brzmienie": "c01f37d5d5f8",
    "data": "2026-12-23",
@@ -35402,7 +35410,7 @@
    "wartosci": 12
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-KAS-kontrola-celno-skarbowa.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/633": [
      "141",
@@ -35524,7 +35532,7 @@
    },
    "otwarte": 0,
    "porownane": 8,
-   "sha": "9256d86071fe",
+   "sha": "edccca12b0ab",
    "wartosci": 22
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-czynnosci-sprawdzajace-dzial-V.md": {
@@ -37048,6 +37056,7 @@
     ],
     "DU/2026/1263": [
      "103",
+     "121",
      "34",
      "5",
      "56",
@@ -37055,6 +37064,7 @@
     ],
     "DU/2026/412": [
      "103",
+     "121",
      "34",
      "5",
      "56",
@@ -37099,8 +37109,8 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "b330b0a33285",
-   "wartosci": 17
+   "sha": "29794c534bf0",
+   "wartosci": 19
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-UFP-finanse-publiczne-NIK-RIO.md": {
    "data": "2026-12-24",
@@ -37795,7 +37805,7 @@
    "wartosci": 22
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2023/2151": [
      "41"
@@ -37854,8 +37864,8 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "5fd273c023cb",
-   "wartosci": 73
+   "sha": "c8249f92c943",
+   "wartosci": 74
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-kursy-walut-rachunek-VAT-tax-free.md": {
    "data": "2026-12-24",
@@ -38621,7 +38631,7 @@
    "wartosci": 17
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "103",
@@ -38799,7 +38809,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "004cae3ae587",
+   "sha": "7ea809020d05",
    "wartosci": 29
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-sankcje-bony-odliczenia.md": {
@@ -39096,7 +39106,7 @@
    },
    "otwarte": 0,
    "porownane": 13,
-   "sha": "7b3ae32c514a",
+   "sha": "492355a22b22",
    "wartosci": 26
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-alkohol-tyton-regulacja-sprzedazy.md": {
@@ -39300,7 +39310,7 @@
    "wartosci": 41
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-clo-podroznych-limity-towary-zabronione.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2023/2151": [
      "2",
@@ -39441,7 +39451,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "5a604cfbd81b",
+   "sha": "ad535dafdfa5",
    "wartosci": 31
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-interpretacje-definicje-podatkowe.md": {
@@ -39815,7 +39825,7 @@
    "wartosci": 19
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-odliczenia-uzytek-mieszany-firma-prywatny-KUP.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "12",
@@ -39885,8 +39895,8 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "ed9b9eb2022a",
-   "wartosci": 50
+   "sha": "7c6398319bbf",
+   "wartosci": 51
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny.md": {
    "data": "2026-12-25",
@@ -40142,10 +40152,11 @@
    "wartosci": 85
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-prawo-bankowe-KNF-BFG.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/595": [
      "10",
+     "15f",
      "24",
      "27",
      "3",
@@ -40359,11 +40370,11 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "bf3a42bb8005",
-   "wartosci": 22
+   "sha": "43abbf4021dd",
+   "wartosci": 23
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-przepisy-wprowadzajace-DR06.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2004/623": [
      "25",
@@ -40377,8 +40388,7 @@
      "121",
      "25",
      "36",
-     "85",
-     "92"
+     "85"
     ],
     "DU/2016/1948": [
      "113",
@@ -40395,8 +40405,7 @@
      "214",
      "25",
      "36",
-     "85",
-     "92"
+     "85"
     ]
    },
    "odczyt": {
@@ -40498,7 +40507,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "e8035004c043",
+   "sha": "c53ddca8eacd",
    "wartosci": 0
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-rachunkowosc-budzetowa-JSFP.md": {
@@ -41026,15 +41035,18 @@
    "wartosci": 0
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-biegli-rewidenci-zawod.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1891": [
      "14",
      "164",
      "17",
+     "18",
      "188",
+     "19",
      "21",
      "46",
+     "4a",
      "57",
      "63",
      "88"
@@ -41042,7 +41054,9 @@
     "DU/2025/644": [
      "14",
      "17",
+     "18",
      "188",
+     "19",
      "21",
      "46",
      "57",
@@ -41052,21 +41066,29 @@
     "DU/2026/522": [
      "14",
      "17",
+     "18",
+     "19",
      "21",
      "46",
+     "4a",
      "57",
      "63"
     ],
     "DU/2026/554": [
      "14",
      "17",
-     "21"
+     "18",
+     "19",
+     "21",
+     "4a"
     ],
     "DU/2026/622": [
      "14",
      "164",
      "17",
+     "18",
      "188",
+     "19",
      "21",
      "46",
      "57",
@@ -41167,9 +41189,9 @@
     "sha": "5d4cf9896503"
    },
    "otwarte": 0,
-   "porownane": 3,
-   "sha": "c915a13c917c",
-   "wartosci": 13
+   "porownane": 4,
+   "sha": "7e3c48126e9e",
+   "wartosci": 14
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-doradcy-podatkowi-zawod.md": {
    "data": "2026-12-25",
@@ -41479,7 +41501,7 @@
    "wartosci": 7
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-podatek-nieruchomosci-i-lokalne.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/1344": [
      "1",
@@ -41489,6 +41511,7 @@
      "19",
      "2",
      "20",
+     "3",
      "4",
      "5",
      "6"
@@ -41503,6 +41526,7 @@
      "2",
      "20",
      "20a",
+     "3",
      "4",
      "5",
      "6",
@@ -41521,6 +41545,7 @@
      "223",
      "25",
      "29",
+     "3",
      "4",
      "5",
      "6",
@@ -41597,9 +41622,9 @@
     "sha": "5a8df0d3e039"
    },
    "otwarte": 0,
-   "porownane": 2,
-   "sha": "8864191c7806",
-   "wartosci": 37
+   "porownane": 3,
+   "sha": "8c7e81897ba8",
+   "wartosci": 41
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-podatek-wydobycie-kopalin.md": {
    "data": "2026-12-25",
@@ -41749,7 +41774,7 @@
    "wartosci": 19
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-podatek-wyrownawczy-Filar-2.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/1685": [
      "1",
@@ -41846,7 +41871,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "6afea1011e67",
+   "sha": "ae31488cd5fa",
    "wartosci": 4
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-rachunkowosci.md": {
@@ -41996,6 +42021,7 @@
      "21",
      "23m",
      "26",
+     "27b",
      "4",
      "5",
      "6",
@@ -42088,7 +42114,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "a43d29771b5f",
+   "sha": "1148043f7117",
    "wartosci": 46
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-rynek-kapitalowy-fundusze.md": {
@@ -42378,7 +42404,7 @@
    "wartosci": 11
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-akcyzowa-clo/part-01-weglowe-nikotynowe.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1214": [
      "2",
@@ -42450,11 +42476,11 @@
    },
    "otwarte": 0,
    "porownane": 16,
-   "sha": "0f5cb07c9de6",
+   "sha": "1f9ee61c487d",
    "wartosci": 24
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-akcyzowa-clo/part-02-olej-automaty-oplata.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1214": [
      "14",
@@ -42554,7 +42580,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "0aa8e8e12097",
+   "sha": "df08ec66f9fc",
    "wartosci": 20
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-akcyzowa-clo/part-03-taksonomia-zakres.md": {
@@ -43305,7 +43331,7 @@
    "wartosci": 10
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-rachunkowosci/part-01-zasady-terminy.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/522": [
      "13",
@@ -43352,7 +43378,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "70d9a1af8ce2",
+   "sha": "32e14e9063b3",
    "wartosci": 3
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-rachunkowosci/part-02-dowody-inwentaryzacja.md": {
@@ -43464,7 +43490,7 @@
    "wartosci": 4
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-rachunkowosci/part-04-mikro-biegly-przechowywanie.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/522": [
      "10",
@@ -43480,7 +43506,8 @@
      "69",
      "73",
      "74",
-     "77"
+     "77",
+     "79"
     ],
     "DU/2026/554": [
      "10",
@@ -43507,7 +43534,8 @@
      "69",
      "73",
      "74",
-     "77"
+     "77",
+     "79"
     ]
    },
    "odczyt": {
@@ -43618,7 +43646,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "b41c7f768d4b",
+   "sha": "bd77fac1295d",
    "wartosci": 24
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-rachunkowosci/part-05-sankcje-skonsolidowane.md": {
@@ -43801,7 +43829,7 @@
    "wartosci": 0
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-01-core-intake-stawki.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "106ga",
@@ -43927,7 +43955,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "555a2013c1cc",
+   "sha": "cbe93ec47b29",
    "wartosci": 16
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-02-odliczenie-splitpayment-zwrot-kasy.md": {
@@ -44025,7 +44053,7 @@
    "wartosci": 44
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-03-bialalista-wnt-oss-wis-grupaVAT.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "10",
@@ -44211,7 +44239,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "945df894d180",
+   "sha": "00ed00709455",
    "wartosci": 26
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-04-grupa-szybka.md": {
@@ -44309,7 +44337,7 @@
    "wartosci": 17
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-05-grupa-srednia.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/644": [
      "1",
@@ -44508,7 +44536,7 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "5f0822c15098",
+   "sha": "bcd9f1934dc2",
    "wartosci": 20
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md": {
@@ -44987,11 +45015,16 @@
    "wartosci": 9
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/793": [
      "2",
+     "363",
+     "364",
+     "394",
+     "4",
      "5",
+     "6",
      "7"
     ]
    },
@@ -45051,9 +45084,9 @@
     "sha": "e66dbcbd283b"
    },
    "otwarte": 0,
-   "porownane": 1,
-   "sha": "e66dbcbd283b",
-   "wartosci": 9
+   "porownane": 2,
+   "sha": "262071337d54",
+   "wartosci": 10
   },
   "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-dzial-XI-XII-kontrola-kary-UZP.md": {
    "data": "2026-12-23",
@@ -47860,7 +47893,7 @@
    "wartosci": 11
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-lokalne-podatki-oplaty-taryfy.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2019/1461": [
      "20a"
@@ -47930,7 +47963,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "71249eb40d8e",
+   "sha": "ca0e8071bbb6",
    "wartosci": 3
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-nadzor-wojewody-RIO-legalnosc-uchwal.md": {
@@ -48434,7 +48467,7 @@
    "wartosci": 12
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-ustawa-komunalne-wod-kan-transport-czystosc.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/757": [
      "13",
@@ -48600,8 +48633,8 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "109eb409dc9f",
-   "wartosci": 25
+   "sha": "64155bcef549",
+   "wartosci": 26
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-ustawa-pracownicy-samorzadowi.md": {
    "data": "2026-12-24",
@@ -48694,15 +48727,18 @@
    "wartosci": 3
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-ustawa-referendum-lokalne.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/472": [
+     "12",
+     "13",
      "14",
      "15",
      "18",
      "2",
      "20",
      "21",
+     "22",
      "24a",
      "5",
      "55",
@@ -48767,7 +48803,7 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "ae2a2c4135c7",
+   "sha": "3aac0dd09347",
    "wartosci": 12
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-ustawa-samorzad-powiatowy.md": {
@@ -48864,7 +48900,7 @@
    "wartosci": 0
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-ustawa-zabytki-rewitalizacja.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/1292": [
      "10",
@@ -48876,6 +48912,7 @@
      "25",
      "27",
      "28",
+     "3",
      "32",
      "36",
      "39",
@@ -48893,6 +48930,7 @@
      "25",
      "27",
      "28",
+     "3",
      "32",
      "36",
      "39",
@@ -48905,6 +48943,7 @@
      "10",
      "11",
      "15",
+     "3",
      "7",
      "8",
      "9"
@@ -48917,6 +48956,7 @@
      "25",
      "27",
      "28",
+     "3",
      "32",
      "36",
      "39",
@@ -48932,6 +48972,7 @@
      "25",
      "27",
      "28",
+     "3",
      "32",
      "36",
      "39",
@@ -49071,9 +49112,9 @@
     "sha": "057301f9f548"
    },
    "otwarte": 0,
-   "porownane": 6,
-   "sha": "bfeaf20a33aa",
-   "wartosci": 22
+   "porownane": 7,
+   "sha": "29f08b8db3a5",
+   "wartosci": 23
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-ustawa-zarzadzanie-kryzysowe.md": {
    "data": "2026-12-24",
@@ -49508,7 +49549,7 @@
    "wartosci": 11
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-GDDKiA-specustawa-drogowa-ZRID.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/311": [
      "11a",
@@ -49601,11 +49642,11 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "f26714567972",
-   "wartosci": 14
+   "sha": "73c8ec808ede",
+   "wartosci": 15
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-POS-prawo-ochrony-srodowiska-szczegoly.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2020/2187": [
      "2"
@@ -49822,7 +49863,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "8e717dbdb9be",
+   "sha": "a93c1f930bbe",
    "wartosci": 12
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-POS-prawo-ochrony-srodowiska.md": {
@@ -51390,12 +51431,13 @@
    "wartosci": 14
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PrWodne-gospodarka-sciekowa.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/425": [
      "16",
      "18",
      "29",
+     "3",
      "5",
      "8"
     ],
@@ -51404,6 +51446,7 @@
      "18",
      "240",
      "29",
+     "3",
      "44",
      "5",
      "8"
@@ -51418,6 +51461,7 @@
      "18",
      "240",
      "29",
+     "3",
      "335",
      "340",
      "345",
@@ -51432,6 +51476,7 @@
      "18",
      "240",
      "29",
+     "3",
      "335",
      "340",
      "345",
@@ -51444,6 +51489,7 @@
      "16",
      "18",
      "29",
+     "3",
      "44",
      "5",
      "8"
@@ -51534,7 +51580,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "c3980c67bef3",
+   "sha": "ce8dd05250a6",
    "wartosci": 6
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-UE-PPWR-EUDR-rozporzadzenia-srodowiskowe.md": {
@@ -51661,7 +51707,7 @@
    "wartosci": 0
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-formy-ochrony-przyrody-obszary-chronione.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/1292": [
      "10",
@@ -51675,12 +51721,15 @@
      "23",
      "23a",
      "24",
+     "25",
+     "34",
      "40",
      "41",
      "42",
      "43",
      "44",
      "45",
+     "53",
      "56",
      "6",
      "60"
@@ -51693,6 +51742,8 @@
      "22",
      "23",
      "24",
+     "25",
+     "34",
      "41",
      "42",
      "43",
@@ -51710,12 +51761,15 @@
      "22",
      "23",
      "24",
+     "25",
+     "34",
      "40",
      "41",
      "42",
      "43",
      "44",
      "45",
+     "53",
      "56",
      "6",
      "60"
@@ -51730,6 +51784,8 @@
      "22",
      "23",
      "24",
+     "25",
+     "34",
      "38a",
      "40",
      "41",
@@ -51737,6 +51793,7 @@
      "43",
      "44",
      "45",
+     "53",
      "6",
      "60"
     ],
@@ -51754,12 +51811,15 @@
      "23",
      "23a",
      "24",
+     "25",
+     "34",
      "40",
      "41",
      "42",
      "43",
      "44",
      "45",
+     "53",
      "56",
      "6",
      "60"
@@ -51775,12 +51835,15 @@
      "22",
      "23",
      "24",
+     "25",
+     "34",
      "40",
      "41",
      "42",
      "43",
      "44",
      "45",
+     "53",
      "56",
      "6",
      "60"
@@ -51797,12 +51860,15 @@
      "23",
      "23a",
      "24",
+     "25",
+     "34",
      "40",
      "41",
      "42",
      "43",
      "44",
      "45",
+     "53",
      "56",
      "6",
      "60"
@@ -51816,6 +51882,8 @@
      "22",
      "23",
      "24",
+     "25",
+     "34",
      "38a",
      "40",
      "41",
@@ -51823,6 +51891,7 @@
      "43",
      "44",
      "45",
+     "53",
      "56",
      "6",
      "60"
@@ -51838,12 +51907,15 @@
      "22",
      "23",
      "24",
+     "25",
+     "34",
      "40",
      "41",
      "42",
      "43",
      "44",
      "45",
+     "53",
      "56",
      "6",
      "60"
@@ -51910,11 +51982,11 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "0c8142ec9796",
+   "sha": "8d34eb875b06",
    "wartosci": 3
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-inspekcja-ochrony-srodowiska-GIOS-WIOS.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2020/2187": [
      "12",
@@ -52022,8 +52094,8 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "7eda49201c9a",
-   "wartosci": 2
+   "sha": "2f661f4f7610",
+   "wartosci": 3
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-PZL-kola-nadzor-ministra.md": {
    "data": "2026-12-24",
@@ -52480,9 +52552,10 @@
    "wartosci": 12
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-odpowiedzialnosc-dyscyplinarna-PZL.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/539": [
+     "32",
      "33",
      "34",
      "35b",
@@ -52510,6 +52583,7 @@
     "DU/2026/1342": [
      "101",
      "18",
+     "32",
      "33",
      "34",
      "4",
@@ -52572,7 +52646,7 @@
    },
    "otwarte": 0,
    "porownane": 17,
-   "sha": "c48d82aed5e5",
+   "sha": "5bc1e7aedd56",
    "wartosci": 23
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-przepisy-ogolne-organy-administracji.md": {
@@ -52692,7 +52766,7 @@
    "wartosci": 0
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-przepisy-przejsciowe-koncowe-derogacja.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2025/539": [
      "17",
@@ -52787,9 +52861,9 @@
     "sha": "5dbb761bb115"
    },
    "otwarte": 0,
-   "porownane": 10,
-   "sha": "241c4b2179ce",
-   "wartosci": 15
+   "porownane": 11,
+   "sha": "3e8572332e10",
+   "wartosci": 17
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-straz-lowiecka-PSL-uprawnienia.md": {
    "data": "2026-12-24",
@@ -54987,7 +55061,7 @@
    "wartosci": 11
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-charakterystyka-energetyczna.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/101": [
      "11",
@@ -55047,7 +55121,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "7b0255bbaf8e",
+   "sha": "0bc44d87fa6b",
    "wartosci": 6
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-czyste-powietrze-pomoc-poszkodowanym.md": {
@@ -55105,7 +55179,7 @@
    "wartosci": 3
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-dzialalnosc-kosmiczna.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/465": [
      "10",
@@ -55124,6 +55198,7 @@
      "44",
      "46",
      "48",
+     "49",
      "51",
      "52",
      "61",
@@ -55131,6 +55206,7 @@
      "63",
      "65",
      "66",
+     "68",
      "70",
      "71",
      "8",
@@ -55195,8 +55271,8 @@
     "sha": "274208b3eb98"
    },
    "otwarte": 0,
-   "porownane": 1,
-   "sha": "274208b3eb98",
+   "porownane": 3,
+   "sha": "213e7c7cebbc",
    "wartosci": 5
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-kluczowe-inwestycje-infrastrukturalne.md": {
@@ -55318,7 +55394,7 @@
    "wartosci": 4
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-obszary-morskie-administracja-morska.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2023/1309": [
      "11",
@@ -56135,7 +56211,7 @@
    },
    "otwarte": 0,
    "porownane": 37,
-   "sha": "467f3a4b1a66",
+   "sha": "db4160777a8a",
    "wartosci": 59
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-odpadach-gospodarka-komunalna.md": {

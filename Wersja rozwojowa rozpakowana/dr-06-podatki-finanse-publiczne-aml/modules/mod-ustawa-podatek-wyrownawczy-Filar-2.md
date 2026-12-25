@@ -46,7 +46,9 @@ source_policy: "RZĄD 1 only"
 - Zeznanie i zapłata każdego z trzech podatków — do końca 18. miesiąca po roku podatkowym (art. 134 ust. 1); za pierwszy rok — do końca 21. miesiąca (ust. 2).
 - ⚠️ Terminy wydłużone (18 i 21 miesięcy) NIE przysługują grupie objętej już za rok rozpoczęty od 31.12.2023 do 31.12.2024 równoważnymi przepisami innego państwa, która miała wtedy jednostki w RP i nie dokonała wyboru z art. 154 ust. 1 (art. 156 ust. 3). Terminy sprzed 30.06.2026 (informacja, zawiadomienia) i 30.09.2026 (zeznanie i wpłata) upłynęły w tych dniach (art. 156 ust. 1).
 - Zawiadomienie o rozpoczęciu początkowego okresu działalności — do końca 15. miesiąca, za pierwszy rok 18. miesiąca (art. 129 ust. 4–5).
+- Organ właściwy miejscowo dla wszystkich trzech podatków: Naczelnik Kujawsko-Pomorskiego Urzędu Skarbowego w Bydgoszczy, niezależnie od siedziby jednostki (§ 2a rozporządzenia o właściwości organów podatkowych, t.j. Dz.U. 2026 poz. 152).
 - Wybory podatkowe — art. 137; korekty — art. 136.
+- Wątpliwości co do stosowania ustawy: opinia Dyrektora KIS w sprawie opodatkowania wyrównawczego (art. 14t–14v Ordynacji podatkowej), nie interpretacja indywidualna (art. 14b § 2a pkt 3).
 - Zmiany: CIT, rachunkowość, Ordynacja podatkowa, KKS, PPSA, KAS, wymiana informacji (art. 138–146).
 
 ## 5. Powiązania

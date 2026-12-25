@@ -176,6 +176,8 @@ VAT IOSS (Import One Stop Shop) — dla SPRZEDAŻY IMPORTOWANEJ:
   □ FAKULTATYWNY — ale po przystąpieniu, WSZYSTKIE kwalifikujące się
     transakcje MUSZĄ być w nim rozliczane (brak wyboru "na sztuki")
   □ Dostępny dla sprzedawców SPOZA UE i Z UE, w tym PLATFORM handlowych;
+    ⛔ nie dla podatników zwolnionych podmiotowo (art. 113 ust. 1 i 9, 113a, 113b) —
+    art. 138b ust. 1a [OD 2027-01-01: 2026/1509];
     ⛔ sprzedawca bez siedziby/stałego miejsca w UE — tylko przez
     POŚREDNIKA, chyba że ma siedzibę w państwie z porozumieniem o wzajemnej
     pomocy i stamtąd wysyła towar (art. 138b ust. 1 i 3)

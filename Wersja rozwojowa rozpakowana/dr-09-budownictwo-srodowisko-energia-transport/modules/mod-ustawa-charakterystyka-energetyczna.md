@@ -31,7 +31,7 @@ Powiązane: premie termomodernizacyjne i deklaracje CEEB — `mod-ustawa-termomo
 ```
 Obowiązek:    Sprzedaż i najem — niewykonanie: kara grzywny za wykroczenie (art. 41 ust. 1 pkt 3);
               wyjątki w art. 3 ust. 4 (m.in. zabytki, wolnostojące poniżej 50 m², mieszkalne używane do 4 miesięcy w roku)
-Uprawnienie:  bez egzaminu: studia albo uprawnienia budowlane z art. 17 pkt 3–4, pełna zdolność do czynności prawnych i niekaralność z pkt 2 oraz wpis do wykazu prowadzonego przez ministra właściwego ds. budownictwa (art. 18, 31)
+Uprawnienie:  bez egzaminu: studia inżynierskie lub architektoniczne, inne studia wyższe tylko z właściwymi studiami podyplomowymi, albo uprawnienia budowlane (art. 17 pkt 3–4), pełna zdolność do czynności prawnych i niekaralność z pkt 2 oraz wpis do wykazu prowadzonego przez ministra właściwego ds. budownictwa (art. 18, 31)
 Ważność:      10 lat od sporządzenia; wcześniej wygasa po robotach zmieniających charakterystykę (art. 14)
 Nowe budynki: Obowiązek spełnienia wymagań EP (wskaźnik nieodnawialnej energii); kopia lub wydruk świadectwa
               do zawiadomienia o zakończeniu budowy albo wniosku o pozwolenie na użytkowanie (art. 57 ust. 1 pkt 6a PrBud,

@@ -71,8 +71,10 @@ TERMIN POWSTANIA OBOWIĄZKU PODATKOWEGO (gdy akcyza JEST należna, bo
   energochłonny" — z WYMOGIEM, aby zakup wyrobów gazowych
   stanowił co najmniej 5% wartości produkcji sprzedanej w roku poprzednim
   (art. 31b ust. 10; dla wyrobów WĘGLOWYCH próg to 10% — art. 31a ust. 7), oraz wdrożonego
-  systemu ochrony środowiska lub efektywności energetycznej; podmiot
-  ROZPOCZYNAJĄCY działalność, który nie osiągnie progu na koniec roku —
+  systemu ochrony środowiska lub efektywności energetycznej; warunek przy
+  sprzedaży gazu: umowa sprzedawcy z nabywcą określa użycie do celów zwolnionych
+  (art. 31b ust. 5); podmiot ROZPOCZYNAJĄCY działalność (lub uruchamiający nową
+  instalację) składa naczelnikowi US oświadczenie (ust. 10a), a gdy nie osiągnie progu na koniec roku —
   obowiązek ZAPŁATY akcyzy w I KWARTALE KOLEJNEGO roku, WRAZ Z
   ODSETKAMI
 
@@ -102,7 +104,9 @@ PODSTAWA PRAWNA: art. 99b-99cd ustawy akcyzowej (nowe przepisy,
   aktualnego stanu):
   → Urządzenia do waporyzacji + płyn w JEDNORAZOWYCH e-papierosach:
     obowiązek oznaczania znakami akcyzy OD 1.07.2025 r., z okresem
-    PRZEJŚCIOWYM na wyprzedaż zapasów NIEOZNACZONYCH do **31.08.2025**
+    PRZEJŚCIOWYM na wyprzedaż zapasów NIEOZNACZONYCH URZĄDZEŃ do **31.08.2025**
+    (potem znaki legalizacyjne); płyn w jednorazowych: znaki z rokiem 2025 naniesione
+    przed 1.07.2025 ważne do 31.08.2025 (Dz.U. 2025 poz. 340, art. 6 ust. 6 i 9)
   → Saszetki nikotynowe + inne wyroby nikotynowe + BEZTYTONIOWE
     wyroby nowatorskie: akcyza i oznaczanie OD 1.08.2025 r.; okres
     przejściowy na zapasy sprzed tej daty do **30.04.2026** — po nim

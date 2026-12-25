@@ -24,7 +24,7 @@ source_policy: "RZĄD 1 only"
 ## 2. Finanse publiczne (2009)
 
 - Ustawa o finansach publicznych w życie 1.01.2010 (art. 1); uchylenie ustawy z 2005 r. (art. 85).
-- Likwidacja funduszy motywacyjnych, państwowych zakładów budżetowych i gospodarstw pomocniczych oraz wskazanych funduszy celowych do końca 2010 r. (art. 86–90); agencje wykonawcze od 1.01.2012 (art. 92); PFRON i FGŚP (art. 98–99).
+- Likwidacja funduszy motywacyjnych, państwowych zakładów budżetowych i gospodarstw pomocniczych oraz wskazanych funduszy celowych do końca 2010 r. (art. 86–90); agencje wykonawcze od 1.01.2012 (art. 92); FGŚP (art. 99; art. 98 o PFRON uchylony — Dz.U. 2014 poz. 1457, art. 3 pkt 3).
 - Dotacje udzielone przed wejściem w życie — zwrot na zasadach dotychczasowych (art. 113); należności niepodatkowe (art. 115); odesłania do gospodarki pozabudżetowej (art. 118); przepisy wykonawcze (art. 119); art. 242 UFP do uchwał budżetowych JST — od wskazanego roku (art. 121).
 
 ## 3. Prawo celne (2004) — akcesja do UE

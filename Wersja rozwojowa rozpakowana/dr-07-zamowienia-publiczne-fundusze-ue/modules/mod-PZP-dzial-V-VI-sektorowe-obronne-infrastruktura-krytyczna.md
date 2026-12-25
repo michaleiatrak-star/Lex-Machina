@@ -39,7 +39,8 @@ działalności SEKTOROWEJ, wyliczonych ENUMERATYWNIE:
 
 **⭐ KLUCZOWE dla pytania o "korporacje":** do kręgu zamawiających
 sektorowych należą RÓWNIEŻ podmioty, które NIE SĄ zamawiającymi
-publicznymi (czyli nie są jednostkami sektora finansów publicznych),
+publicznymi (art. 4: nie tylko jednostki sektora finansów publicznych, lecz także
+m.in. zależne od nich osoby prawne utworzone dla potrzeb powszechnych — pkt 3),
 ale na które zamawiający publiczni — POJEDYNCZO LUB WSPÓLNIE — wywierają
 DOMINUJĄCY WPŁYW. Takie podmioty nazywane są **"przedsiębiorstwami
 publicznymi"** — to typowo duże SPÓŁKI (np. spółki energetyczne,
@@ -151,15 +152,19 @@ sprzęt/roboty/usługi” — definicje art. 7 (odczytaj w ELI, `isap_tekst`).
 KROK 1 (KAŻDY zamawiający, publiczny i sektorowy): Czy przedmiot mieści się w art. 7 pkt 36 lit. a–d (sprzęt wojskowy
         lub newralgiczny, zabezpieczenie obiektów podmiotów obronnych,
         roboty/usługi do celów wojskowych, newralgiczne roboty/usługi)?
-  TAK → dział VI (art. 395–430);
+  TAK → dział VI (art. 395–430); przy zamówieniu MIESZANYM najpierw art. 24–26
+        (podzielne: osobno albo jedno zamówienie, ale tylko z obiektywnych przyczyn);
         sprawdź wyłączenia (art. 12–13) i progi dla tych zamówień
   NIE → KROK 2 — powiązanie z infrastrukturą krytyczną samo w sobie
         tego nie zmienia
 
 KROK 2: Czy zamówienie służy działalności sektorowej zamawiającego (Część A,
         sekcja 1)?
-  TAK → dział V (reżim sektorowy, Część A)
-  NIE → zamówienia klasyczne (dział II/III) — `mod-PZP-dzial-I-podstawy-
+  TAK → dział V (reżim sektorowy, Część A); najpierw próg i wyłączenia: energia i paliwa
+        (art. 364), spółki powiązane przy ≥80% przychodów z grupy (art. 365–367),
+        odsprzedaż (art. 363), rynek uznany za konkurencyjny (art. 394 ust. 3)
+  NIE → zamawiający publiczny (art. 4) lub subsydiowany (art. 6): zamówienia klasyczne;
+        podmiot tylko z art. 5 ust. 1 pkt 2–3: poza PZP. Klasyczne (dział II/III) — `mod-PZP-dzial-I-podstawy-
         wylaczenia-szacowanie.md`, `mod-PZP-zamowienia-publiczne-KIO.md`
 ```
 

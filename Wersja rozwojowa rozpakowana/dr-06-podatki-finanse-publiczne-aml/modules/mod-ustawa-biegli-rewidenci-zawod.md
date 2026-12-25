@@ -66,11 +66,17 @@ rewidentów oraz "atestacja sprawozdawczości zrównoważonego rozwoju"
    → przeglądy sprawozdań finansowych
    → inne usługi atestacyjne i pokrewne, w tym OD 2025/2026: atestacja
      sprawozdawczości zrównoważonego rozwoju (ESG/CSRD) — pod warunkiem
-     uzyskania odrębnego uprawnienia wg rozp. MF i Gospodarki z 25.09.2025
+     posiadania odrębnego uprawnienia (art. 4a); ⚠️ biegli z rejestru sprzed 1.01.2024
+     (oraz ci, którzy przystąpili do postępowania kwalifikacyjnego przed tą datą i zostali
+     wpisani przed wejściem w życie Dz.U. 2024 poz. 1863) mają je z mocy ustawy (jej art. 17),
+     ale muszą odbyć szkolenie do 31.12.2026, inaczej KRBR do 1.03.2027 wykreśla
+     uprawnienie (art. 18 ust. 1–2); wpisani po jej wejściu w życie do 1.01.2026 na podstawie
+     art. 19 — szkolenie w 2 lata od wpisu
 
 3. Firma audytorska: forma prowadzenia działalności — weryfikuj aktualne
    wymogi z art. 46 (zależne od formy): większość GŁOSÓW i większość członków zarządu (nie większość
-   kapitału), w spółce komandytowej — wszyscy komplementariusze to biegli lub firmy audytorskie
+   kapitału; przy zarządzie do 2 osób wystarczy jeden biegły), w spółce kapitałowej i spółdzielni
+   także większość członków organów nadzorczych (pkt 4 lit. c), w spółce komandytowej — wszyscy komplementariusze to biegli lub firmy audytorskie
 
 4. Odpowiedzialność dyscyplinarna — DWA TRYBY:
    → przewinienia przy usługach atestacyjnych (w tym badaniu) i pokrewnych: dochodzenie i oskarżenie

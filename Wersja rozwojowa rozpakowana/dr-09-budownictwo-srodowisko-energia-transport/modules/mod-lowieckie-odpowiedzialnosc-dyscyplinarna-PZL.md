@@ -70,7 +70,9 @@ rozszerzającej wykładni na niekorzyść obwinionego.
 
 ⭐ **Znaczenie praktyczne:** katalog jest ZAMKNIĘTY i ustawowy. Orzeczenie
 kary spoza tego katalogu (np. sankcji przewidzianej wyłącznie statutem) jest
-orzeczeniem bez podstawy ustawowej — samodzielny zarzut w odwołaniu. To była
+orzeczeniem bez podstawy ustawowej — samodzielny zarzut w odwołaniu.
+Odrębnie statut określa sankcje porządkowe za naruszenie obowiązków
+członkowskich (art. 32 ust. 4 pkt 11) — nie są to kary dyscyplinarne. To była
 dokładnie oś zarzutu w sprawach konstytucyjnych sprzed 2013 r. (§ 10).
 
 ⚠️ **Rozgraniczenie od kary porządkowej z art. 42da** (naruszenie zasad

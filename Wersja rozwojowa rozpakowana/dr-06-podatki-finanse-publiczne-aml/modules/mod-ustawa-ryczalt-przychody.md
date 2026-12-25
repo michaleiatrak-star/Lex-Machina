@@ -256,8 +256,9 @@ OGÓLNIKOWO wspomnianej pozycji w checklist)
      prowadzi DO nagłego, ZALEGŁEGO obciążenia z WYRÓWNANIEM
 
 ⭐ ODLICZENIE: MOŻLIWE odliczenie **50%** ZAPŁACONYCH składek
-  zdrowotnych OD PRZYCHODU (⚠️ NIE od PODATKU, jak np. przy skali
-  podatkowej — MECHANIZM jest INNY, ŁATWO POMYLIĆ)
+  zdrowotnych OD PRZYCHODU (⚠️ NIE od PODATKU; przy skali
+  podatkowej składka zdrowotna NIE podlega odliczeniu WCALE — art. 27b
+  PIT uchylony)
 
 ⭐⭐ ULGA DLA OSÓB ŁĄCZĄCYCH RYCZAŁT Z ETATEM (art. 82 ust. 9b
   ustawy zdrowotnej) — CAŁKOWITE zwolnienie ZE składki zdrowotnej Z

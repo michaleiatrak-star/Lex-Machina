@@ -241,8 +241,10 @@ CHARAKTERZE MIESZANYM (możliwym osobistym).
   noweli; stosowane do dochodów od 2026-01-01, art. 4 ust. 1 pkt 2
   i ust. 2 pkt 2): emisję CO2 wykazuje CEP, świadectwo zgodności,
   świadectwo dopuszczenia lub dokument TDT; lit. c obejmuje każdy
-  samochód inny niż z lit. a i b — NADWYŻKA ponad limit NIE STANOWI
-  KUP; w leasingu limit dotyczy części spłacającej wartość auta (ust. 5c)
+  samochód inny niż z lit. a i b. AUTA wprowadzone do ewidencji środków
+  trwałych podatnika PRZED 2026-01-01 — limity DOTYCHCZASOWE (150 000 zł
+  także przy emisji od 50 g/km), art. 30 ustawy Dz.U. 2021 poz. 2269
+  — NADWYŻKA ponad limit NIE STANOWI KUP; w leasingu limit dotyczy części spłacającej wartość auta (ust. 5c)
   ⚠️ EKSPLOATACJA (paliwo, serwis) przy użytku MIESZANYM: 25% wydatków NIE
   jest KUP (art. 23 ust. 1 pkt 46a PIT / art. 16 ust. 1 pkt 51 CIT); brak
   ewidencji jak do VAT = domniemanie użytku mieszanego (art. 23 ust. 5f PIT).

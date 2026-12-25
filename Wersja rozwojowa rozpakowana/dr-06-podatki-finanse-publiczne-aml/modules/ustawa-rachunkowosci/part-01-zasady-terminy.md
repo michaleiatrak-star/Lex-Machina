@@ -152,7 +152,7 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
   UMOŻLIWIAJĄCEGO uzyskanie CZYTELNYCH informacji (wydruk LUB
   przeniesienie na nośnik). ⛔ Podatnicy CIT MUSZĄ (nie „mogą”)
   prowadzić księgi przy użyciu programów komputerowych i przesyłać je do
-  US (JPK_CIT) do końca 3. miesiąca po roku podatkowym — art. 9 ust. 1c
+  US (JPK_CIT) do końca 7. miesiąca po roku podatkowym — art. 9 ust. 1c
   ustawy o CIT; zwolnienia w ust. 1d, etapy wejścia: `mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md`
 
 Potwierdzone w 8+ zgodnych źródeł, w tym akademickich (bazekon.uek.

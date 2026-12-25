@@ -45,7 +45,8 @@ Ochrona zabytków (formy ochrony, rejestr zabytków WUOZ, obowiązki właścicie
 □ Zawiadomienie WKZ (rejestr i wojewódzka ewidencja): uszkodzenie, zniszczenie, kradzież, zagrożenie — 14 dni;
   zmiana stanu prawnego, zmiana miejsca przechowania zabytku ruchomego — miesiąc (art. 28)
 □ POZWOLENIE WKZ: roboty budowlane, prace konserwatorskie i restauratorskie przy zabytku WPISANYM DO REJESTRU,
-  badania, przemieszczenie, podział (art. 36 ust. 1)
+  badania, przemieszczenie, podział (art. 36 ust. 1); przy zabytku z Listy Skarbów Dziedzictwa pozwolenie na prace
+  i badania konserwatorskie wydaje minister właściwy do spraw kultury (art. 36 ust. 1a)
 □ Od 3.06.2026 ZGŁOSZENIE WKZ zamiast pozwolenia (art. 36aa, dodany Dz.U. 2025 poz. 1673): roboty budowlane
   w otoczeniu zabytku, zmiana przeznaczenia lub sposobu korzystania, urządzenia techniczne, reklamy i napisy
   na zabytku, inne działania mogące naruszyć substancję lub wygląd; sprzeciw WKZ w 60 dni od doręczenia, przed
@@ -105,7 +106,8 @@ Specjalna Strefa Rewitalizacji (SSR):
 
 ```
 Gmina: obowiązek zapewnienia cmentarza komunalnego
-Lokalizacja cmentarza: art. 5 ustawy odsyła do wymagań sanitarnych; obowiązujące
+Lokalizacja cmentarza: tylko na nieruchomości z przeznaczeniem „teren cmentarza” w planie miejscowym (art. 3),
+także przy rozszerzeniu; art. 5 ustawy odsyła do wymagań sanitarnych; obowiązujące
 rozporządzenie z 25.08.1959 r. (Dz.U. nr 52 poz. 315) przewiduje co do zasady
 **150 m** od zabudowań mieszkalnych, zakładów żywnościowych i ujęć wody,
 z możliwością zmniejszenia do **50 m** przy spełnieniu warunku sieci wodociągowej (§ 3 ust. 1);
@@ -119,7 +121,8 @@ Prawa do grobu: prawo podmiotowe sui generis (nie własność!):
 
 Ekshumacja — art. 15 ust. 1:
   → na umotywowaną prośbę osób uprawnionych do pochowania, za zezwoleniem
-    właściwego państwowego inspektora sanitarnego; ALBO
+    właściwego państwowego inspektora sanitarnego (przy zgonie na chorobę zakaźną z wykazu
+    nie wcześniej niż 2 lata od zgonu, art. 15 ust. 3); ALBO
   → na zarządzenie prokuratora lub sądu; ALBO
   → na podstawie decyzji inspektora sanitarnego przy przeznaczeniu terenu
     cmentarza na inny cel. Nie kumuluj tych podstaw jako jednego wymogu.

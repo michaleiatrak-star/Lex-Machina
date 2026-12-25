@@ -162,8 +162,9 @@ BEZPOŚREDNIO POWIĄZANE z progiem z sekcji 4a, art. 45 ust. 3)
   art. 79 ustawy o rachunkowości PRZEWIDUJE karę GRZYWNY LUB
   OGRANICZENIA WOLNOŚCI ZA BRAK poddania SPRAWOZDANIA finansowego
   LUB SKONSOLIDOWANEGO sprawozdania BADANIU przez biegłego
-  rewidenta — TO ODRĘBNA, SPECYFICZNA sankcja WYŁĄCZNIE za NARUSZENIE
-  OBOWIĄZKU audytu, ODMIENNA od SZERSZEGO katalogu z art. 77
+  rewidenta — TO sankcja ODRĘBNA od art. 77; art. 79 karze TAKŻE m.in.
+  niezłożenie sprawozdania finansowego we właściwym rejestrze sądowym
+  (pkt 4) i do ogłoszenia (pkt 3)
 
 ⭐ PRAKTYCZNA KONSEKWENCJA REPUTACYJNA: SPRAWOZDANIE Z BADANIA JEST
   jednym Z dokumentów OBOWIĄZKOWO składanych DO Krajowego Rejestru
@@ -246,7 +247,9 @@ Dz.U. 2026 poz. 522], ecovispoland.pl).
   pozwalający NA ich ŁATWE odszukanie — ROCZNE zbiory dowodów
   księgowych I dokumentów inwentaryzacyjnych NALEŻY OZNACZYĆ
   określeniem NAZWY ich RODZAJU oraz SYMBOLEM końcowych LAT i
-  końcowych NUMERÓW W zbiorze
+  końcowych NUMERÓW W zbiorze; treść dowodów można przenieść na
+  informatyczne nośniki danych (art. 73 ust. 2), z wyjątkiem m.in.
+  dokumentów przeniesienia praw do nieruchomości i znaczących umów
 
 ⭐⭐ INTERAKCJA Z INNYMI PRZEPISAMI — ⚠️ TERMIN PRZECHOWYWANIA NIE
   PODLEGA WYŁĄCZNIE ustawie O rachunkowości:

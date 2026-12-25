@@ -60,17 +60,18 @@ ZASADA: właściciel nieruchomości ma OBOWIĄZEK przyłączenia do
 JEDYNY WYJĄTEK zwalniający z obowiązku przyłączenia mimo dostępnej
   sieci: nieruchomość WYPOSAŻONA w PRZYDOMOWĄ OCZYSZCZALNIĘ ŚCIEKÓW
   spełniającą wymagania określone w przepisach odrębnych (art. 5 ust. 1
-  pkt 2 in fine ucpg). Przepis NIE zawiera warunku, że oczyszczalnia
-  powstała PRZED siecią.
-  ⚠️ NIEUSTALONE: czy zwalnia także oczyszczalnia zbudowana PO powstaniu
-  sieci — sprawdź orzecznictwo w CBOSA i stanowisko organu przed budową
+  pkt 2 in fine ucpg). Przepis nie mówi o kolejności, ale
+  według NSA zwalnia tylko oczyszczalnia, która powstała PRZED siecią
+  (wyrok z 2.06.2026, III OSK 2492/23; tak też z 13.06.2024, III OSK 2187/22).
+  ⚠️ Budowa oczyszczalni PO powstaniu sieci nie chroni przed nakazem przyłączenia
   ⚠️ ZWYKŁE SZAMBO (zbiornik bezodpływowy) NIE JEST oczyszczalnią —
   ten wyjątek GO NIE DOTYCZY, niezależnie od tego, jak szczelne/nowe
 
 PROCEDURA EGZEKWOWANIA przy niewykonaniu obowiązku:
   1) DECYZJA ADMINISTRACYJNA wójta/burmistrza/prezydenta nakazująca
-     wykonanie przyłącza w określonym w DECYZJI terminie (dopiero na
-     TYM etapie pojawia się konkretna data)
+     wykonanie przyłącza (art. 5 ust. 7 ucpg); ustawa nie daje podstawy do
+     wyznaczenia w niej terminu — zob. III OSK 1515/23 (NSA, 25.03.2026):
+     SKO uchyliło termin, WSA uznał to za zasadne, skargę kasacyjną oddalono
   2) Odwołanie od decyzji — na zasadach ogólnych KPA
   3) Przy dalszym niewykonaniu → egzekucja administracyjna decyzji
      (art. 5 ust. 9 ucpg) w trybie ustawy z 17.06.1966 o postępowaniu
@@ -127,7 +128,9 @@ agrofakt.pl, farmer.pl, wodkangaz.com, szambo.online).
 wyraźne żądanie użytkownika (dotąd nieobecne)
 
 ```
-PODSTAWA: art. 3 ust. 1 ustawy o zbiorowym zaopatrzeniu w wodę —
+PODSTAWA: art. 4r ustawy o zbiorowym zaopatrzeniu w wodę (dodany Dz.U. 2026
+  poz. 605: wójt ustala osoby bez dostępu do wody i stosuje środki zapewniające
+  dostęp; powszechnie dostępne punkty poboru — ust. 3) oraz art. 3 ust. 1 —
   zbiorowe zaopatrzenie w wodę jest ZADANIEM WŁASNYM GMINY. Gmina NIE
   MOŻE "umyć rąk" od problemu braku wody — musi zapewnić KAŻDEMU
   mieszkańcowi REALNĄ możliwość dostępu do wody do spożycia (prawo do

@@ -198,7 +198,8 @@ Zasady absolutne:
     prywatnego operatora jest nielegalne)
   □ Zakaz reklamy hazardu poza dozwolonymi wyjątkami (weryfikuj w ustawie)
   □ Wiek: 18 lat — zakaz wstępu i uczestnictwa osób niepełnoletnich (art. 27 ust. 1–2; wyjątek: loterie fantowe i promocyjne)
-  □ Rejestr domen hazardowych KAS: blokada stron bez zezwolenia
+  □ Rejestr domen prowadzi minister właściwy ds. finansów publicznych (art. 15f): blokada stron bez zezwolenia;
+    sprzeciw od wpisu do tego ministra w 2 miesiące od umieszczenia domeny w Rejestrze (ust. 7)
 
 Zezwolenia:
   → Minister właściwy ds. finansów publicznych: KONCESJA na kasyno, zezwolenia na salon bingo pieniężnego

@@ -85,7 +85,9 @@ Terminy pierwszych dokumentów (przepisy przejściowe):
 
 Odstępstwo od wymagań CHEMICZNYCH (art. 13c–13e): decyzja inspektora sanitarnego, gdy zgodności nie da się
   przywrócić w 30 dni i nie ma zagrożenia dla zdrowia, tylko w przypadkach z art. 13c ust. 4 (nowy obszar
-  zasilania, nowe źródło zanieczyszczenia lub nowo wykryte parametry, sytuacja nieprzewidziana i wyjątkowa); najkrótszy możliwy okres, najwyżej 3 lata (art. 13c ust. 2–5)
+  zasilania, nowe źródło zanieczyszczenia lub nowo wykryte parametry, sytuacja nieprzewidziana i wyjątkowa); najkrótszy możliwy okres, najwyżej 3 lata (art. 13c ust. 2–5);
+  druga zgoda, też do 3 lat, tylko przy nowym obszarze zasilania, nowym zanieczyszczeniu lub nowo wykrytych
+  parametrach — wniosek do wojewódzkiego inspektora sanitarnego przez powiatowego lub granicznego (art. 13e)
 
 Kary pieniężne (art. 29 ust. 3b–3d, wysokość ust. 6 pkt 4–6), decyzja:
   → dostawca wody: 100–60 000 zł; za spóźnione oceny ryzyka 10 zł za każdy dzień, najwyżej za 365 dni

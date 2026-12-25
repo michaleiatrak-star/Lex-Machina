@@ -174,17 +174,21 @@ TRZY RODZAJE OCHRONY W RAMACH ZADAŃ OCHRONNYCH (dotyczy OBU: park
 
 ```
 □ Sieć obszarów WYZNACZANA na podstawie prawa UNIJNEGO (Dyrektywa
-  Ptasia i Dyrektywa Siedliskowa) — DWA typy: OBSZARY SPECJALNEJ
-  OCHRONY PTAKÓW (OSO) i SPECJALNE OBSZARY OCHRONY SIEDLISK (SOO)
+  Ptasia i Dyrektywa Siedliskowa) — TRZY typy: OBSZARY SPECJALNEJ
+  OCHRONY PTAKÓW (OSO), SPECJALNE OBSZARY OCHRONY SIEDLISK (SOO)
+  i OBSZARY MAJĄCE ZNACZENIE DLA WSPÓLNOTY (art. 25 ust. 1)
 □ FINANSOWANIE wdrożenia i funkcjonowania sieci — odrębnie uregulowane
-  (art. 39 ustawy, ⚠️ dokładny mechanizm niepotwierdzony w pełni w tej
-  sesji)
+  (art. 39 ustawy): w zakresie nieobjętym finansowaniem przez Wspólnotę —
+  budżet państwa, budżety JST, NFOŚiGW i wojewódzkie fundusze
 □ ⛔ ZAKAZ USTAWOWY (art. 33 ust. 1): działania mogące, osobno lub łącznie z
   innymi, znacząco negatywnie oddziaływać na cele ochrony obszaru — także
   spoza jego granic. ZEZWOLENIE (art. 34): RDOŚ, na obszarach morskich
   dyrektor urzędu morskiego; łącznie: konieczne wymogi nadrzędnego interesu
   publicznego + brak rozwiązań alternatywnych + kompensacja przyrodnicza;
-  siedliska i gatunki PRIORYTETOWE — tylko cele z ust. 2
+  siedliska i gatunki PRIORYTETOWE — tylko cele z ust. 2. Przy działaniach
+  w ramach planowanych przedsięwzięć odrębnego zezwolenia nie ma: zastępuje
+  je decyzja o środowiskowych uwarunkowaniach lub uzgodnienie z RDOŚ,
+  z odpowiednim stosowaniem art. 34 i 35 (art. 35a)
 □ KLUCZOWE dla INWESTORÓW: każda inwestycja MOGĄCA znacząco oddziaływać
   na obszar Natura 2000 WYMAGA szczególnej OCENY oddziaływania (patrz
   `mod-ustawa-OOS-oceny-srodowiskowe.md`, DR-09, dla PEŁNEJ procedury
@@ -336,8 +340,8 @@ WYJĄTKI:
   historycznej/krajobrazowej oraz ODZNACZające się INDYWIDUALNYMI
   cechami wyróżniającymi je spośród innych tworów
 □ USTANOWIENIE: RADA GMINY, w drodze UCHWAŁY (akt prawa miejscowego)
-□ ZAKRES OCHRONY: NAJWĘŻSZY punktowo, ale MOŻE obejmować OTOCZENIE
-  pomnika w zakresie NIEZBĘDNYM dla jego ochrony
+□ ZAKRES OCHRONY: uchwała określa zakazy właściwe dla obiektu lub jego
+  części, wybrane z listy art. 45 ust. 1 (art. 44 ust. 2)
 ```
 
 ### 4.2 Stanowiska dokumentacyjne (art. 41)
@@ -470,7 +474,7 @@ Pomnik przyrody                    | Rada gminy (uchwała)
 Stanowisko dokumentacyjne          | Rada gminy (uchwała)
 Użytek ekologiczny                 | Rada gminy (uchwała)
 Zespół przyrodniczo-krajobrazowy   | Rada gminy (uchwała)
-Ochrona gatunkowa                  | Minister środowiska (rozporządzenie)
+Ochrona gatunkowa                  | Minister środowiska (rozporządzenie); w województwie, na czas określony — RDOŚ (zarządzenie, akt prawa miejscowego, art. 53)
 ```
 
 ---

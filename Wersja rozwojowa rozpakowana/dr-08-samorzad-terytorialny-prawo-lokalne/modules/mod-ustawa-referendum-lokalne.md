@@ -34,6 +34,9 @@ Wynik rozstrzygający:  art. 56 ust. 1: więcej niż połowa ważnych głosów z
                         jednym z rozwiązań; samoopodatkowanie — ≥ 2/3
 Podpisy mieszkańców:   art. 14 ust. 1: 60 dni od powiadomienia właściwego organu;
                         w tym samym terminie trzeba złożyć wniosek (art. 15 ust. 1, art. 22 ust. 1)
+Warunki przy odwołaniu: zamiar zgłoś także komisarzowi wyborczemu (art. 12 ust. 6) i podaj mieszkańcom na
+                        własny koszt przedmiot referendum z uzasadnieniem odwołania (art. 13 ust. 1 i 3);
+                        brak podania = odrzucenie wniosku (art. 22 ust. 4)
 Decyzja o wniosku:     art. 18 / 24: co do zasady 30 dni dla organu stanowiącego
                         albo komisarza wyborczego, zależnie od trybu
 Skarga inicjatora:     art. 20 / 26: do sądu administracyjnego w 14 dni od doręczenia odrzucenia

@@ -112,8 +112,8 @@ STATUS "ZWYKŁY ŚRODEK OCHRONY/BHP" (rękawice ROBOCZE, bez certyfikacji
   określone przez PRODUCENTA, nie inherentne właściwości fizyczne
 DOWÓD PRAKTYCZNY (WIS 0115-KDST2-2.440.170.2021.30.BM): rękawiczki
   nitrylowe sklasyfikowane pod CN dział 40 (nie jako wyrób medyczny) —
-  STAWKA 23% — mimo kontroli GIS wykazującej wcześniej deklarowany
-  status wyrobu medycznego klasy I z KRYTYCZNYMI NIEZGODNOŚCIAMI w
+  STAWKA 23% — mimo deklarowanego statusu wyrobu medycznego klasy I,
+  bo kontrola Prezesa URPL wykazała KRYTYCZNE NIEZGODNOŚCI w
   dokumentacji systemu zarządzania jakością/ryzykiem
 REKOMENDACJA: przy zakupie hurtowym rękawic ZAWSZE żądać (a) dowodu
   certyfikacji CE/MDR jeśli sprzedaż ma być ze stawką 8%, (b)
@@ -163,7 +163,9 @@ STATUS "WYRÓB MEDYCZNY" (przeznaczenie określone przez producenta, zgodny
 BEZ TEGO STATUSU (podkłady do łóżka, maty dla zwierząt) → STAWKA
   PODSTAWOWA 23% (z superchłonnym polimerem: CN 3924 90 00) — NIE 5%
   z poz. 21 zał. nr 10 (CN 9619 — podpaski, pieluchy): Dyrektor KIS zmienił
-  takie WIS z 5% na 23% (0110-KSI1-2.442.2.2025.4.AD, 23.06.2025)
+  taką WIS z 5% na 23% decyzją z 10.02.2022 (0110-KSI1-2.442.12.2021.5.WK),
+  a decyzją z 23.06.2025 (0110-KSI1-2.442.2.2025.4.AD) — klasyfikację z CN 48
+  na CN 39, stawka nadal 23%
 ```
 
 ### 2.5. Inne kategorie z tym samym mechanizmem — ✅ ZWERYFIKOWANE 2026-08-19
@@ -453,7 +455,7 @@ samorządowych organów podatkowych]).
 ## 5. LITERATURA I ŹRÓDŁA (zweryfikowane online 2026-07-19)
 
 - sip.lex.pl (WIS 0115-KDST2-2.440.170.2021.30.BM) — rękawiczki
-  nitrylowe, klasyfikacja CN dział 40, kontrola GIS wykazująca
+  nitrylowe, klasyfikacja CN dział 40, kontrola Prezesa URPL wykazująca
   niezgodności dokumentacji MDR mimo wcześniejszej deklaracji zgodności.
   wyrobmedyczny.info — potwierdzenie mechanizmu ogólnego (stawka zależy
   od przypisania do grupowania PKWiU).

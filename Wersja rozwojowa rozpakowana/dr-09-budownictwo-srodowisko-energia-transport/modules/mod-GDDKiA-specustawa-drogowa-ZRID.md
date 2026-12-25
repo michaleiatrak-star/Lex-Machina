@@ -159,7 +159,9 @@ ZNACZNIE DŁUŻEJ niż te terminy sugerują
   administracyjne.md` — ZRID i decyzja odszkodowawcza to DECYZJE
   ADMINISTRACYJNE w rozumieniu KPA, z prawem ODWOŁANIA. Odwołanie od ZRID, inaczej niż w KPA, musi zawierać zarzuty, istotę
   i zakres żądania oraz dowody (art. 11g ust. 1a); organ: wojewoda albo minister właściwy ds. budownictwa (ust. 1).
-  Po 60 dniach od ostateczności i rozpoczęciu budowy nieważności się nie stwierdza (art. 31, wyjątki ust. 2a).
+  Nieważności nie stwierdza się, gdy wniosek złożono po 60 dniach od ostateczności, a budowa się rozpoczęła (art. 31 ust. 1);
+  sąd administracyjny po 60 dniach od rozpoczęcia budowy może już tylko stwierdzić naruszenie prawa, nie uchylić ZRID (ust. 2;
+  wyjątki ust. 2a) — wraz ze skargą rozważ wniosek o wstrzymanie wykonania (art. 61 § 3 PPSA).
 - **DR-02** — ogólne zasady WYWŁASZCZENIA wg ustawy o gospodarce
   nieruchomościami — TU opisany mechanizm ZRID jest SZYBSZĄ,
   WYSPECJALIZOWANĄ alternatywą dla dróg publicznych, NIE zastępuje

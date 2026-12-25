@@ -138,6 +138,11 @@ WZMIANKOWANY w zakresie modułu, BEZ konkretnej treści)
   dłużnika, MOGĄ przedłużyć TERMIN — TYLKO gdy NALEŻNA kwota
   została OKREŚLONA W TOKU kontroli PO zwolnieniu towarów
 
+⭐ ZWROT LUB UMORZENIE (art. 116, 121 UCC) — wniosek do organu celnego od
+  powiadomienia o długu: 3 LATA (zawyżenie kwoty, błąd organu, zasada
+  słuszności) albo 1 ROK (towary wadliwe lub niezgodne z umową); odwołanie
+  od powiadomienia zawiesza ten termin (art. 121 ust. 3)
+
 Potwierdzone w 6+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 103/108 UCC (lexlege.pl) oraz orzecznictwo TSUE (sprawa
 C-39/20, dot. WYKŁADNI art. 103 ust. 1 i 3 lit. b UCC — zawieszenie

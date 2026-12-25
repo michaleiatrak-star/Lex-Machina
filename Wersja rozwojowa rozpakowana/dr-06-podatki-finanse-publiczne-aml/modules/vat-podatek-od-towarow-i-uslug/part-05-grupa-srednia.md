@@ -251,7 +251,9 @@ STRUKTURA PRZEPISU (wg systematyki KOMENTARZOWEJ, art. 89 ust. 1-8):
     US DO właściwego państwa CZŁONKOWSKIEGO zwrotu — WARUNEK: status
     CZYNNEGO podatnika VAT (BRAK zwolnień podmiotowych) ORAZ związek
     zakupów Z czynnościami DAJĄCYMI prawo DO odliczenia NA terytorium
-    KRAJU, tj. w Polsce (art. 89 ust. 1h)
+    KRAJU, tj. w Polsce (art. 89 ust. 1h); TERMIN: do 30 września roku
+    następującego po roku podatkowym, którego wniosek dotyczy (§ 2 ust. 1
+    rozporządzenia Dz.U. 2022 poz. 1954)
 
 WYŁĄCZENIA ZWROTU: kwoty PODATKU zafakturowane NIEZGODNIE z
   przepisami USTAWY, ORAZ (dla kierunku PRZYCHODZĄCEGO, art. 89 ust. 1c pkt 3) kwoty,
@@ -265,7 +267,7 @@ WYŁĄCZENIA ZWROTU: kwoty PODATKU zafakturowane NIEZGODNIE z
 ⭐⭐ AKTUALIZACJA WYKONAWCZA (2026): rozporządzenie WYKONAWCZE do
   art. 89 zostało ZMIENIONE rozporządzeniem Ministra Finansów I
   Gospodarki z 27.05.2026 r. (Dz.U. 2026 poz. 736), KTÓRE weszło W
-  życie 6.06.2026 r. i nie dotyczy wniosków za okresy sprzed 1.01.2026 r. (§ 2) — ZAKRES: podmiot z UE przesyła z wnioskiem numery KSeF faktur, a kopie
+  życie 6.06.2026 r. i nie dotyczy wniosków za okresy sprzed 1.01.2026 r. ani wniosków za okresy od 1.01.2026 r. złożonych przed 6.06.2026 r. (§ 2 ust. 1 i 3) — ZAKRES: podmiot z UE przesyła z wnioskiem numery KSeF faktur, a kopie
   faktur tylko wtedy, gdy numerów nie ma lub ich nie podał, i tylko gdy podstawa opodatkowania
   wynosi co najmniej równowartość 1000 EUR, a przy paliwie 250 EUR (§ 6 ust. 5–5b rozporządzenia
   Dz.U. 2021 poz. 1982)

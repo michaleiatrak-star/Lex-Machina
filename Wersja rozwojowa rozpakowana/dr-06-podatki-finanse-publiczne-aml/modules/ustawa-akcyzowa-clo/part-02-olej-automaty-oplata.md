@@ -58,10 +58,13 @@ użytkownika — kontynuacja badania pełnego pokrycia akcyzy)
     opałowych — treść oświadczenia podaje ustawa, (4) nabywca uzupełnił zgłoszenie o to
     oświadczenie
   → zamiast (3)–(4): oświadczenie w okresowej umowie sprzedawcy z nabywcą (ust. 5e–5f; nie dla osób
-    fizycznych nieprowadzących działalności) — na warunkach tam podanych, m.in. faktura na każdą sprzedaż
+    fizycznych nieprowadzących działalności) — warunki: faktura na każdą sprzedaż,
+    potwierdzenie ilości przez nabywcę i zgłoszenie danych umowy do rejestru SENT PRZED pierwszą
+    sprzedażą (ust. 5e pkt 3); sprzedawca będący pośredniczącym podmiotem olejowym przesyła też do rejestru miesięczne
+    zestawienie do 25. dnia następnego miesiąca (ust. 5g)
   → drobna sprzedaż detaliczna (opakowania do 30 kg / 30 l, jednorazowo do 100 kg / 100 l):
     rejestr nabywców (art. 138ta) i faktura z klauzulą o przeznaczeniu (ust. 5a)
-  → dawny model „papierowe oświadczenie + miesięczne zestawienie” stosuj tylko do zdarzeń
+  → dawny model „papierowe oświadczenie + miesięczne zestawienie do urzędu” (inny niż zestawienie z ust. 5g) stosuj tylko do zdarzeń
     sprzed zmiany przepisów — ustal brzmienie na datę sprzedaży
 
 ⭐⭐⭐ SANKCJE — DWUTOROWE, RÓŻNI ADRESACI (KLUCZOWE rozróżnienie):

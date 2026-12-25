@@ -21,7 +21,7 @@ source_policy: "RZĄD 1 only"
 ## 2. Zezwolenie (rozdział 2)
 
 - Podmioty uprawnione: osoby prawne i jednostki ze zdolnością prawną — po uzyskaniu zezwolenia; jednostki podległe MON lub przez niego nadzorowane — bez zezwolenia (art. 10); organ: Prezes Polskiej Agencji Kosmicznej, decyzja na czas określony (art. 11); wniosek (art. 12); opinie m.in. MON (art. 14); termin rozpatrzenia 6 miesięcy (art. 16); treść zezwolenia (art. 17).
-- Odmowa (art. 18), zmiany (art. 19), cofnięcie (art. 20), zawieszenie na wniosek MON lub ministra właściwego do spraw transportu, nie operatora; natychmiast wykonalne (art. 21), przeniesienie na inny podmiot, także zagraniczny (art. 22–24).
+- Odmowa (art. 18), zmiany (art. 19), cofnięcie (art. 20), zawieszenie na wniosek MON lub ministra właściwego do spraw transportu, nie operatora; natychmiast wykonalne (art. 21), przeniesienie na inny podmiot, także zagraniczny — wtedy tylko przy obowiązującej umowie międzynarodowej z państwem jego utworzenia regulującej odpowiedzialność za szkody (art. 22–24).
 - Opłata od wniosku o udzielenie, zmianę lub przeniesienie — 150% przeciętnego wynagrodzenia; uczelnie i inne instytucje nauki — jedna trzecia; przy odmowie bez zwrotu (art. 25–26).
 
 ## 3. Odpowiedzialność cywilna i ubezpieczenie
@@ -36,7 +36,7 @@ source_policy: "RZĄD 1 only"
 ## 4. Kontrola, rejestr, zdarzenia, śmieci kosmiczne
 
 - Kontrola — Prezes Agencji (rozdział 5, art. 35 i nast.).
-- Krajowy Rejestr Obiektów Kosmicznych prowadzony przez Prezesa Agencji (art. 44 i nast.); operator zgłasza obiekt w 7 dni od wyniesienia oraz w 7 dni od rozpoczęcia eksploatacji (art. 46 ust. 2), z opłatą 20% przeciętnego wynagrodzenia (art. 51); opóźnienie — kara za każdy dzień (art. 62 ust. 2 pkt 4); informacja dla Sekretarza Generalnego ONZ (art. 68).
+- Krajowy Rejestr Obiektów Kosmicznych prowadzony przez Prezesa Agencji (art. 44 i nast.); operator zgłasza obiekt w 7 dni od wyniesienia oraz w 7 dni od rozpoczęcia eksploatacji (art. 46 ust. 2), z opłatą 20% przeciętnego wynagrodzenia (art. 51); opóźnienie — kara za każdy dzień (art. 62 ust. 2 pkt 4); informacja o obiekcie dla Sekretarza Generalnego ONZ — wniosek Prezesa Agencji do ministra właściwego do spraw zagranicznych w miesiąc od wpisu (art. 49); art. 68 dotyczy tylko utworzenia Rejestru.
 - Komisja do spraw badania nieprzewidzianych zdarzeń (rozdział 7, art. 52 i nast.).
 - Znalezienie rzeczy podejrzanej o bycie śmieciem kosmicznym — niezwłocznie zawiadomić Policję i nie przenosić jej bez zgody Policji, poza ratowaniem życia, zdrowia, mienia lub zapobieżeniem niebezpieczeństwu (art. 57–58).
 

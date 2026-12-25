@@ -333,7 +333,9 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   kasowej: WNT, import usług, dostawy, dla których podatnikiem jest
   nabywca (odwrotne obciążenie), a także **WDT** (art. 20 ust. 1–4),
   bony (art. 8a ust. 1 i 3) i dostawy przez platformy (art. 7a) —
-  art. 21 ust. 6 pkt 2. Metoda kasowa ICH NIE OBEJMUJE.
+  art. 21 ust. 6 pkt 2. Metoda kasowa ICH NIE OBEJMUJE. [OD 2027-01-01:
+  2026/1509] także dostaw i usług rozliczanych w procedurach OSS (dział XII
+  rozdz. 6a i 7) — lit. d–e.
 
 ⭐ REZYGNACJA (art. 21 ust. 3): nie wcześniej niż po upływie
   **12 MIESIĘCY** stosowania metody, po uprzednim pisemnym

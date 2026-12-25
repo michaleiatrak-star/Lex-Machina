@@ -105,9 +105,9 @@ nieobecny, kluczowy element proceduralny)
     (art. 63 ust. 4)
   → obowiązek ZAWIADOMIENIA o przyczynach i nowym terminie JEST
     NIEZALEŻNY od tego, CZY opóźnienie WYNIKA z przyczyn LEŻĄCYCH po
-    stronie ORGANU, CZY przyczyn OBIEKTYWNYCH (NSA 5.11.2020,
-    I FSK 1087/20 [potwierdzone wtórnie: ordynacjapodatkowa.pl,
-    2026-12-23; CBOSA niedostępna])
+    stronie ORGANU, CZY przyczyn OBIEKTYWNYCH — dotyczy KAŻDEGO
+    przypadku niezakończenia w terminie (art. 63 ust. 2); NSA 5.11.2020,
+    I FSK 1087/20 tej tezy nie zawiera
 
 ⭐⭐⭐ ZAKOŃCZENIE i PRZEKSZTAŁCENIE (art. 83 ustawy o KAS):
   1) Kontrola KOŃCZY SIĘ doręczeniem WYNIKU kontroli LUB

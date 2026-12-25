@@ -61,6 +61,11 @@ towarów na cele osobiste, świadczenia dla pracowników)
     towaru oraz (2) NIE SŁUŻY zasadniczo zaspokojeniu potrzeb ODBIORCY
     KOŃCOWEGO — chyba że zaspokojenie tych potrzeb jest nieodłącznym
     elementem promocji i ma skłaniać do zakupu
+  □ ⭐ ŻYWNOŚĆ DLA OPP — darowizna produktów spożywczych (bez napojów
+    alkoholowych ponad progi z przepisu) dla organizacji pożytku
+    publicznego na jej działalność charytatywną jest ZWOLNIONA (art. 43
+    ust. 1 pkt 16), POD WARUNKIEM posiadania dokumentacji dostawy na
+    rzecz OPP z takim przeznaczeniem (ust. 12; wyłączenia — ust. 12a)
 
 ⭐⭐ NIEODPŁATNE ŚWIADCZENIE USŁUG (art. 8 ust. 2) — za ODPŁATNE
   świadczenie usług uznaje się również:
@@ -213,7 +218,9 @@ ok. 220 linii, miejsce dostawy TOWARÓW — zero)
     znajdują się w momencie ROZPOCZĘCIA wysyłki lub transportu do nabywcy
   pkt 1a — WSTO (wewnątrzwspólnotowa sprzedaż towarów na odległość) →
     miejsce ZAKOŃCZENIA wysyłki lub transportu; WYJĄTEK progowy
-    10 000 euro (42 000 zł) — art. 22a (part-04, sekcja 5.3)
+    10 000 euro (42 000 zł) — art. 22a (part-04, sekcja 5.3). Pkt 1a–1c
+    NIE stosuje się do towarów używanych, dzieł sztuki, przedmiotów
+    kolekcjonerskich i antyków w procedurze MARŻY (art. 22 ust. 1a)
   pkt 1b–1c — SPRZEDAŻ NA ODLEGŁOŚĆ TOWARÓW IMPORTOWANYCH: import w innym
     państwie członkowskim niż państwo zakończenia wysyłki → miejsce
     ZAKOŃCZENIA wysyłki; import w państwie zakończenia wysyłki → to

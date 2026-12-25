@@ -208,7 +208,8 @@ DEROGACJE (wyjątkowe zezwolenia na odstępstwo):
   → ⛔ Siedliska i gatunki PRIORYTETOWE: tylko cele z zamkniętej listy art. 34 ust. 2
     (zdrowie i życie ludzi, bezpieczeństwo powszechne, korzystne następstwa o pierwszorzędnym
     znaczeniu dla środowiska; inny nadrzędny interes publiczny — po opinii Komisji Europejskiej)
-  → Decyzja RDOŚ → podlega kontroli WSA
+  → Decyzja RDOŚ → odwołanie do GDOŚ (art. 127 ust. 3 u.u.i.ś.), dopiero potem skarga do WSA;
+    przy planowanych przedsięwzięciach zezwolenie zastępuje DŚU lub uzgodnienie z RDOŚ (art. 35a ustawy o ochr. przyrody)
 
 ⚠️ Weryfikuj ustawa o ochronie przyrody: Dz.U. 2026 poz. 1315 t.j. (ogł. 9.10.2026) w ELI (RZĄD 1).
 ```

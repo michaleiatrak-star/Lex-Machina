@@ -34,7 +34,7 @@ VAT — podatek od towarów i usług; BAZA WERYFIKACJI STAWEK (sekcja 3: ISAP/za
 □ Rok podatkowy i okres rozliczeniowy?
 □ Czy spór z organem (decyzja US) czy optymalizacja?
 □ Data decyzji → termin 14 dni!
-□ Czy operator KSeF jest wdrożony? (dla firm od 01.02.2026 lub 01.04.2026; do 31.12.2026 faktury poza KSeF przy sprzedaży fakturowanej do 10 000 zł miesięcznie — art. 145m; na stałe poza obowiązkiem KSeF m.in. faktury dla konsumentów i podatników bez siedziby i stałego miejsca w kraju — art. 106ga ust. 2)
+□ Czy operator KSeF jest wdrożony? (dla firm od 01.02.2026 lub 01.04.2026; do 31.12.2026 faktury poza KSeF przy sprzedaży fakturowanej do 10 000 zł miesięcznie — art. 145m; na stałe poza obowiązkiem KSeF m.in. faktury dla konsumentów oraz faktury WYSTAWIANE PRZEZ podatników bez siedziby i stałego miejsca w kraju (nie faktury dla zagranicznych nabywców) — art. 106ga ust. 2)
 □ Czy split payment był stosowany dla transakcji z zał. 15?
 □ Czy kontrahent figuruje na białej liście w dacie transakcji?
 ```

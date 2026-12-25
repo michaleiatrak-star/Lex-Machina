@@ -230,7 +230,9 @@ CAŁKOWITY ZAKAZ przewozu BEZ specjalnego zezwolenia; WYJĄTEK: przywóz/wywóz 
   tylko sygnalizuje aspekt graniczny)
 □ ZABYTKI i DOBRA KULTURY — wywóz z Polski może wymagać POZWOLENIA
   (ustawa o ochronie zabytków, t.j. Dz.U. 2024 poz. 1292 ze zm.): kategorie wg wieku i wartości —
-  art. 51; jednorazowe pozwolenie na stały wywóz wydaje minister właściwy do spraw kultury, wniosek
+  art. 51; ⛔ zabytków z rejestru, z Listy Skarbów Dziedzictwa, ze zbiorów publicznych, z inwentarza muzeum
+  i narodowego zasobu bibliotecznego NIE wolno wywozić na stałe (wyjątki: art. 26 i 42 ustawy o restytucji),
+  tylko czasowo za pozwoleniem (art. 51 ust. 3–4); jednorazowe pozwolenie na stały wywóz wydaje minister właściwy do spraw kultury, wniosek
   przez wojewódzkiego konserwatora zabytków — art. 52; brak wymogu i dokumenty, które to
   potwierdzają — art. 59; wywóz bez pozwolenia: 3 miesiące–5 lat — art. 109
   PRZYWÓZ dóbr kultury spoza UE (rozp. 2019/880): zakaz, gdy wywieziono je z kraju pochodzenia
