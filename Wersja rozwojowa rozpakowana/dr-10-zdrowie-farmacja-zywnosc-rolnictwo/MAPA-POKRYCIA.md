@@ -31,8 +31,10 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | medycyna laboratoryjna | `mod-ustawa-diagnostyka-laboratoryjna` | 🟡 |
 | wyroby medyczne | `mod-wyroby-medyczne` | 🟡 |
 | produkty biobójcze | `mod-ustawa-produkty-biobojcze` | 🟡 |
+| badania kliniczne produktów leczniczych | `mod-ustawa-badania-kliniczne` | 🟢/🟡 B+ |
 | Prawo oświatowe / szkolnictwo wyższe | `mod-ustawa-oswiata-szkolnictwo-wyzsze` | 🟡 |
 | prawa ucznia | `mod-prawa-ucznia` | 🟢/🟡 B+ |
+| egzamin ósmoklasisty, matura, egzamin zawodowy | `mod-egzamin-osmoklasisty-maturalny` | 🟢/🟡 B+ |
 | sport / imprezy masowe / turystyka | `mod-ustawa-sport-turystyka-imprezy-masowe` | 🟡 |
 | edukacja specjalna / dostępność | `mod-ustawa-edukacja-specjalna-dostepnosc` | 🟢/🟡 B+ |
 | rolnictwo / żywność / weterynaria | moduły rolne, bezpieczeństwa żywności i inspekcji weterynaryjnej | 🟢/🟡 |

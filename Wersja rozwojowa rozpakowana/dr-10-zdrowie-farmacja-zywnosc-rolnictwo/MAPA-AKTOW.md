@@ -9,7 +9,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Prawo farmaceutyczne | Dz.U. 2026 poz. 612 t.j. ze zm. | `mod-PrFarm-prawo-farmaceutyczne` + `mod-PrFarm-szczegolowy` | ✅ aktywny; fresh gate |
 | Prawo farmaceutyczne — refundacja / nadzór / sankcje + ustawa refundacyjna | PrFarm **Dz.U. 2026 poz. 612 t.j.** ✅ [VER] RZĄD 1 2026-09-10h (⛔ KROK 2C: 4 nowelizacje po tekście jednolitym — Dz.U. 2026 poz. 791, 1004, 1079, 1518) + ustawa refundacyjna **Dz.U. 2026 poz. 253 t.j.** ✅ [VER] RZĄD 1 2026-09-10h (⛔ KROK 2C: 1 nowelizacja — Dz.U. 2026 poz. 791). ⛔ **WYKAZ leków refundowanych NIE jest aktem Dz.U.** — ogłaszany obwieszczeniem MZ na podstawie art. 37 ust. 1 ustawy refundacyjnej, publikowany w Dzienniku Urzędowym MZ (`dziennikmz.mz.gov.pl`, RZĄD 1, ⛔ SPA); załączniki XLSX/PDF na `gov.pl/web/zdrowie/obwieszczenia-ministra-zdrowia-lista-lekow-refundowanych` (RZĄD 2A). Kanały i pułapki opisane w module | `mod-PrFarm-refundacja-nadzor-sankcje` | ✅ aktywny |
 | GIF / WIF / GIS — nadzór farmaceutyczny i sanitarny | PrFarm jw. + Państwowa Inspekcja Sanitarna: Dz.U. 2024 poz. 416 t.j. ze zm. | `mod-GIF-GIS-nadzor-farmaceutyczny-sanitarny` | ✅ aktywny |
-| Choroby rzadkie / leki sieroce | aktualny dokument programowy MZ + rozporządzenie (WE) nr 141/2000 | `mod-rzadkie-choroby-genetyczne-plan-leki-sieroce` | ✅ aktywny; fresh gate programu |
+| Choroby rzadkie / leki sieroce | aktualny dokument programowy MZ + rozporządzenie (WE) nr 141/2000 (od 24.12.2028 zastąpione rozporządzeniem (UE) 2026/2648) | `mod-rzadkie-choroby-genetyczne-plan-leki-sieroce` | ✅ aktywny; fresh gate programu |
 | REACH / CLP — chemikalia | rozporządzenie (WE) nr 1907/2006 + rozporządzenie (WE) nr 1272/2008 | `mod-REACH-CLP-chemikalia` | ✅ aktywny; EUR-Lex fresh gate |
 | Ustawa o działalności leczniczej | Dz.U. 2026 poz. 156 t.j. ze zm. | `mod-ustawa-dzialalnosc-lecznicza-pacjent` + `mod-ustawa-medyczne-szczegolowy` | ✅ aktywny |
 | Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta | Dz.U. 2024 poz. 581 t.j. ze zm. | `mod-ustawa-prawa-pacjenta-framework` + `mod-rzecznik-praw-pacjenta-RPP` | ✅ aktywny |
@@ -23,9 +23,11 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o medycynie laboratoryjnej | Dz.U. 2025 poz. 1295 t.j. ze zm. | `mod-ustawa-diagnostyka-laboratoryjna` | ✅ aktywny |
 | Ustawa o wyrobach medycznych | Dz.U. 2024 poz. 1620 t.j. (akt pierwotny: Dz.U. 2022 poz. 974) | `mod-wyroby-medyczne` | ✅ aktywny; fresh gate |
 | Ustawa o produktach biobójczych | Dz.U. 2026 poz. 1502 t.j. ze zm. | `mod-ustawa-produkty-biobojcze` | ✅ aktywny |
+| Ustawa o badaniach klinicznych produktów leczniczych stosowanych u ludzi | Dz.U. 2026 poz. 2 t.j. + rozporządzenie (UE) nr 536/2014 | `mod-ustawa-badania-kliniczne` | ✅ aktywny |
 | Prawo oświatowe | Dz.U. 2026 poz. 820 t.j. ze zm. | `mod-ustawa-oswiata-szkolnictwo-wyzsze` + `mod-prawa-ucznia` | ✅ aktywny; temporal gate zmian po t.j. |
 | Prawo o szkolnictwie wyższym i nauce | Dz.U. 2026 poz. 1362 t.j. (stan 10.09.2026; zastąpił 2024/1571; 2026/637 od 1.01.2027 w przypisach t.j.) | `mod-ustawa-oswiata-szkolnictwo-wyzsze` | ✅ aktywny |
 | Edukacja specjalna / dostępność | Prawo oświatowe jw. + Dz.U. 2024 poz. 1411 t.j. | `mod-ustawa-edukacja-specjalna-dostepnosc` | ✅ aktywny |
+| Ustawa o systemie oświaty — egzamin ósmoklasisty, maturalny i zawodowy | Dz.U. 2025 poz. 881 t.j. ze zm. | `mod-egzamin-osmoklasisty-maturalny` | ✅ aktywny; próg zdania matury — przepisy przejściowe |
 | Ustawa o sporcie | Dz.U. 2026 poz. 95 t.j. ze zm. | `mod-ustawa-sport-turystyka-imprezy-masowe` | ✅ aktywny |
 | Ustawa o bezpieczeństwie imprez masowych | Dz.U. 2023 poz. 616 t.j. ze zm. | `mod-ustawa-sport-turystyka-imprezy-masowe` | ✅ aktywny |
 | Ustawa o imprezach turystycznych i powiązanych usługach turystycznych | Dz.U. 2026 poz. 925 t.j. ze zm. | `mod-ustawa-sport-turystyka-imprezy-masowe` | ✅ aktywny |
@@ -98,7 +100,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2024/1620 | — | — | 7 |
 | DU/2025/608 | — | — | 1 |
 | DU/2025/779 | — | — | 1 |
-| DU/2025/881 | DU/2025/1019 (od 2025-08-12), DU/2026/203 (od 2026-03-05), DU/2026/319 (od 2026-06-01) | — | 2 |
+| DU/2025/881 | DU/2025/1019 (od 2025-08-12), DU/2026/203 (od 2026-03-05), DU/2026/319 (od 2026-06-01) | — | 3 |
 | DU/2025/942 | — | — | 1 |
 | DU/2025/1295 | DU/2026/1713 (od 2026-12-31) | — | 1 |
 | DU/2025/1461 | DU/2025/1537 (od 2026-01-01), DU/2025/1739 (od 2026-01-01), DU/2026/203 (od 2026-03-05), DU/2026/791 (od 2026-07-01), DU/2026/972 (od 2026-08-05), DU/2026/986 (od 2026-08-07), DU/2026/1007 (od 2026-08-11), DU/2026/1556 (od 2026-12-10), DU/2026/1618 (od 2026-12-19), DU/2026/1713 (od 2026-12-31), DU/2026/26 (od 2027-01-01), DU/2026/1540 (od 2027-01-01), DU/2026/1542 (od 2027-01-01), DU/2026/1703 (od 2027-06-01), DU/2026/1733 (od 2027-06-19) | — | 13 |
@@ -106,7 +108,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2025/1693 | — | — | 3 |
 | DU/2025/1760 | — | — | 1 |
 | DU/2025/1795 | — | — | 5 |
-| DU/2026/2 | — | — | 1 |
+| DU/2026/2 | — | — | 2 |
 | DU/2026/37 | DU/2026/203 (od 2026-03-05), DU/2026/791 (od 2026-07-01) | — | 6 |
 | DU/2026/95 | DU/2026/615 (od 2026-05-22) | — | 1 |
 | DU/2026/125 | — | — | 1 |

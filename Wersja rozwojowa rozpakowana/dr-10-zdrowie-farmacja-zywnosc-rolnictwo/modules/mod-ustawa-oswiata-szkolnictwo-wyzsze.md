@@ -37,7 +37,7 @@ compatibility:
 - skarga na bezczynność uczelni,
 - zawieszenie kształcenia i stypendium doktoranta — PSWN art. 204, 209, 216a **[OD 2027-09-22: 2026/1752]** (kwalifikatory: `dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-nauczyciele-uczelnie.md`),
 - sprawy kuratoryjne,
-- wynik matury i egzaminu ósmoklasisty — ustawa o systemie oświaty (Dz.U. 2025 poz. 881 t.j. ze zm.), art. 44zzz: wgląd do pracy w 6 miesięcy; wniosek o weryfikację sumy punktów w 2 dni robocze od wglądu (dyrektor OKE); od wyniku weryfikacji części pisemnej matury — odwołanie do Kolegium Arbitrażu Egzaminacyjnego w 7 dni od otrzymania informacji o wyniku, za pośrednictwem dyrektora OKE (ust. 7); rozstrzygnięcie ostateczne, bez skargi do sądu administracyjnego (ust. 18),
+- wynik matury i egzaminu ósmoklasisty (pełny tryb: `mod-egzamin-osmoklasisty-maturalny.md`) — ustawa o systemie oświaty (Dz.U. 2025 poz. 881 t.j. ze zm.), art. 44zzz: wgląd do pracy w 6 miesięcy; wniosek o weryfikację sumy punktów w 2 dni robocze od wglądu (dyrektor OKE); od wyniku weryfikacji części pisemnej matury — odwołanie do Kolegium Arbitrażu Egzaminacyjnego w 7 dni od otrzymania informacji o wyniku, za pośrednictwem dyrektora OKE (ust. 7); rozstrzygnięcie ostateczne, bez skargi do sądu administracyjnego (ust. 18),
 - odpowiedzialność dyscyplinarna nauczyciela/studenta,
 - dostęp do dokumentacji i uzasadnienia ocen.
 

@@ -18,6 +18,17 @@ const fx = (c) => FX[c];
   assert.match(w.uwaga, /Nie powołuj jako prawa obowiązującego/);
   console.log("OK: dyrektywa 95/46 — uchylona, data końca, ostrzeżenie"); }
 
+{ // Zgł. 2026-12-25: 32026R2648 — in-force 0, bez daty końca, daty wejścia/stosowania 2026-12-23…2029-06-24.
+  const akt = (wejscia, end = "9999-12-31") => normalizujOdpowiedzEURLEX([{ title: { value: "Rozporządzenie X" }, inforce: { value: "0" },
+    end: { value: end }, wejscia: { value: wejscia } }], "32026R2648");
+  const nowy = akt("2028-12-24,2026-12-23,2029-06-24");
+  assert.strictEqual(nowy.result.status_obowiazywania, "wszedl_w_zycie_sprawdz_stosowanie");
+  assert.deepStrictEqual(nowy.result.daty_wejscia_w_zycie_i_stosowania, ["2026-12-23", "2028-12-24", "2029-06-24"]);
+  assert.doesNotMatch(nowy.uwaga, /Nie powołuj/); assert.match(nowy.uwaga, /2028-12-24/);
+  assert.strictEqual(akt("2999-01-01").result.status_obowiazywania, "jeszcze_nie_wszedl_w_zycie");
+  assert.strictEqual(akt("1995-12-13", "2018-05-24").result.status_obowiazywania, "uchylony");
+  console.log("OK: akt świeżo ogłoszony nie jest „uchylony”; z datą końca — jest"); }
+
 { const w = normalizujOdpowiedzEURLEX(fx("39999R9999"), "39999R9999");
   assert.strictEqual(w.status, "NOT_FOUND");
   console.log("OK: fikcyjny CELEX → NOT_FOUND"); }
@@ -109,7 +120,7 @@ import { normalizujTsue, sygnaturaNaCelex, celexNaSygnature, zapytanieTsue } fro
   assert.ok(ORZECZENIE_UE_RE.test("62012CJ0131") && !ORZECZENIE_UE_RE.test("32016R0679"));
   console.log("OK: TSUE punkty — numeracja urzędowa, luki, nagłówki sekcji, sentencja osobno, bez przypisów"); }
 
-import { celexTraktatu, celexPoprawny, wybierzKonsolidacje, zmianyDoDnia } from "./eurlex-mcp-server.js";
+import { celexTraktatu, celexPoprawny, wybierzKonsolidacje, sumaWierszy, zmianyDoDnia } from "./eurlex-mcp-server.js";
 { assert.deepStrictEqual(celexTraktatu("TFUE"), { celex: "12016E/TXT", nazwa: "Traktat o funkcjonowaniu Unii Europejskiej" });
   assert.strictEqual(celexTraktatu("Traktat o Unii Europejskiej").celex, "12016M/TXT");
   assert.strictEqual(celexTraktatu("Karty praw podstawowych UE").celex, "12016P/TXT");
@@ -133,3 +144,9 @@ import { celexTraktatu, celexPoprawny, wybierzKonsolidacje, zmianyDoDnia } from 
   assert.deepStrictEqual(zmianyDoDnia(z, "2025-06-01").map((x) => x.celex), ["A", "C"]);
   assert.strictEqual(zmianyDoDnia(z, null).length, 3);
   console.log("OK: akt UE na dzień — konsolidacja ze stanem na ten dzień, zmiany w życie do tego dnia"); }
+
+{ const w = (cx) => ({ cx: { type: "literal", value: cx } });
+  const suma = sumaWierszy([[w("02014R0536-20220131")], [], [w("02014R0536-20221205"), w("02014R0536-20220131")]]);
+  assert.strictEqual(suma.length, 2);
+  assert.strictEqual(wybierzKonsolidacje(suma.map((r) => r.cx.value), "20261225", "32014R0536"), "02014R0536-20221205");
+  console.log("OK: kopie Cellar o różnej świeżości — suma odpowiedzi, najnowsza konsolidacja"); }

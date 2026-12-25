@@ -56,12 +56,28 @@
    "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-psycholog-zawod.md: → POZOSTAŁE WYJĄTKI (art. 161): art. 145 (standard kształcenia) po 12 miesiącach",
    "wynik": "zgodne"
   },
+  "064f17cfd3b330cb": {
+   "brzmienie": "70a2d8726d11",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 5: 10 d",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: | walidacja wniosku złożonego przez portal UE | 10 dni; uzupełnienie do 10 dni; brak zawiadomienia w terminie = wniosek ",
+   "wynik": "zgodne"
+  },
   "06d068f38140050d": {
    "brzmienie": "2541d5eb8fbc",
    "data": "2026-12-23",
    "przepis": "DU/2026/793 art. 457: 4 y",
    "uwaga": "przeczytane: wartość w przepisie powołanym w tym lub sąsiednim wierszu (inny akt albo ustęp)",
    "wiersz": "dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-dzial-XI-XII-kontrola-kary-UZP.md: umowy z wadą z art. 457 ust. 1 (art. 459 ust. 1 PZP) — ⚠️ UPRAWNIENIE WYGASA z upływem 4 LAT od",
+   "wynik": "zgodne"
+  },
+  "06e0ebb88a9f7276": {
+   "brzmienie": "6fabdc0a9527",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 7: 31 d, 45 d",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: | część II (zgoda, wynagrodzenia, nabór, dane, kwalifikacje, odszkodowanie) | 45 dni od walidacji; do +31 dni | art. 7 |",
    "wynik": "zgodne"
   },
   "071a18b78425def0": {
@@ -312,6 +328,14 @@
    "wiersz": "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-PIP-inspekcja-pracy.md: (art. 22 §1 KP) i który w terminie 12 MIESIĘCY od wejścia w życie",
    "wynik": "zgodne"
   },
+  "21741303c8fdb7c8": {
+   "brzmienie": "655dd491265f",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 52: 7 d",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: □ Poważne naruszenie: 7 dni od uzyskania wiedzy (rozp. art. 52)",
+   "wynik": "zgodne"
+  },
   "218b53b228177c0f": {
    "brzmienie": "f02f0dbfe0ec",
    "data": "2026-12-22",
@@ -446,6 +470,14 @@
    "przepis": "DU/2026/1263 art. 33a: 36 m",
    "uwaga": "wartość lub skutek pochodzi z innego przepisu albo aktu niż powołany w wierszu",
    "wiersz": "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-platnicy-egzekucja-kasy-trojstronne.md: I FPS 3/23). Punkt (e) — sankcja 36-miesięczna art. 33a — mechanizm",
+   "wynik": "zgodne"
+  },
+  "2f810bcbc598afd3": {
+   "brzmienie": "42e15ccbe4d9",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 8: 5 d",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: | decyzja państwa | 5 dni od sprawozdania albo od ostatniego dnia oceny | art. 8 ust. 1 |",
    "wynik": "zgodne"
   },
   "2ffdefed8ef8d4cf": {
@@ -704,6 +736,14 @@
    "wiersz": "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md: (art. 138 § 2 KPA) → SPRZECIW do WSA (14 dni, art. 64a i 64c PPSA)",
    "wynik": "zgodne"
   },
+  "4b5429b6dd4910cd": {
+   "brzmienie": "4f50cba73609",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 14: 52 d",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: | dołączenie kolejnego państwa | 52 dni | art. 14 |",
+   "wynik": "zgodne"
+  },
   "4cc9bcbdff824b9e": {
    "brzmienie": "89ba1304295b",
    "data": "2026-12-22",
@@ -768,6 +808,14 @@
    "wiersz": "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md: Art. 278 — ⭐⭐ TERMIN GRANICZNY (prekluzyjny, poza zwykłym 3-miesięcznym):",
    "wynik": "zgodne"
   },
+  "5479f2f295425a33": {
+   "brzmienie": "42e15ccbe4d9",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 8: 2 y",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: | wygaśnięcie pozwolenia | brak uczestnika w państwie przez 2 lata od zawiadomienia o pozwoleniu, chyba że przedłużono |",
+   "wynik": "zgodne"
+  },
   "585699e4a26ae310": {
    "brzmienie": "766a96cf5fb1",
    "data": "2026-12-23",
@@ -790,6 +838,14 @@
    "przepis": "DU/2025/1691 art. 14: 80 %",
    "uwaga": "wartość lub skutek pochodzi z innego przepisu albo aktu niż powołany w wierszu",
    "wiersz": "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PrEnergetyczne-URE-OZE.md: | **wcześniej** niż 48 mies. przed wejściem ustawy w życie | turbina wiatrowa (≥ 80 %) | **6 miesięcy** | art. 14 ust. 1",
+   "wynik": "zgodne"
+  },
+  "5dd82bceca2c09f2": {
+   "brzmienie": "a72c040e2c28",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 41: 24 h",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: □ Badacz → sponsor: ciężkie zdarzenie niepożądane w 24 godziny (rozp. art. 41)",
    "wynik": "zgodne"
   },
   "5de06a9fe6d01674": {
@@ -854,6 +910,14 @@
    "przepis": "DU/2024/101 art. 9: 16 %, 26 %",
    "uwaga": "dyrektywa (UE) 2024/1275 art. 9",
    "wiersz": "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-charakterystyka-energetyczna.md: od 2030 i 26% od 2033 (art. 9 ust. 1). Mieszkalne: krajowa trajektoria — zużycie co najmniej −16% do 2030",
+   "wynik": "zgodne"
+  },
+  "61c86226af60b08b": {
+   "brzmienie": "b3f2962e6726",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 6: 31 d, 45 d, 50 d",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: | część I sprawozdania z oceny | 45 dni od walidacji; do +31 dni na dodatkowe informacje; do +50 dni przy m.in. terapii ",
    "wynik": "zgodne"
   },
   "62dd51fc149d8550": {
@@ -936,6 +1000,14 @@
    "wiersz": "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-KPW-framework-szczegolowy.md: | 87 §1 | Pojazd mechaniczny po użyciu alkoholu | mandat WYKLUCZONY — obligatoryjny zakaz prowadzenia pojazdów (art. 87 ",
    "wynik": "zgodne"
   },
+  "6dd0361c2ae9b0b8": {
+   "brzmienie": "29c2ed0529d5",
+   "data": "2026-12-25",
+   "przepis": "DU/2025/881 art. 9 ust./§ 2",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-egzamin-osmoklasisty-maturalny.md: | ten sam okres, dyplom lub kwalifikacje technika (art. 44zzd ust. 4b UoSO) | co najmniej 30 % z każdego | nie jest wyma",
+   "wynik": "zgodne"
+  },
   "6fc617ae0f511e84": {
    "brzmienie": "63d3c504d2b9",
    "data": "2026-12-23",
@@ -990,6 +1062,14 @@
    "przepis": "DU/2026/1342 art. 294, art. 279, art. 280: 200000 zł",
    "uwaga": "przeczytane: wartość w przepisie powołanym w tym lub sąsiednim wierszu (inny akt albo ustęp)",
    "wiersz": "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art278-295-przestepstwa-przeciwko-mieniu.md: Wniosek praktyczny: oszustwo (286 § 1–2) i przywłaszczenie (284 § 1–2) przy wartości > 200 000 zł → **art. 294 § 1 (1–10",
+   "wynik": "zgodne"
+  },
+  "78248b3a98f6ad17": {
+   "brzmienie": "b3f2962e6726",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 6: 12 d",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: | odpowiedź sponsora na żądanie informacji | do 12 dni; brak odpowiedzi = wniosek traci ważność (część I: we wszystkich ",
    "wynik": "zgodne"
   },
   "78580762ccb51c01": {
@@ -1272,12 +1352,28 @@
    "wiersz": "dr-15-compliance-iso-governance-audyt/modules/mod-ISO-42001-AI-management.md: Kara: do 35 mln EUR lub 7% rocznego obrotu globalnego — kwota wyższa, a dla MŚP niższa (art. 99 ust. 3, 6)",
    "wynik": "zgodne"
   },
+  "9af56ba01b688fdd": {
+   "brzmienie": "2e345b1bf896",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 42: 7 d, 15 d",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: □ Podejrzewane niespodziewane ciężkie działanie niepożądane: 7 dni przy zgonie lub zagrożeniu życia, 15 dni w pozostałyc",
+   "wynik": "zgodne"
+  },
   "9b849eae530eb590": {
    "brzmienie": "629858bebdc9",
    "data": "2026-12-23",
    "przepis": "DU/2026/1263 art. 59, art. 65: 3 d",
    "uwaga": "art. 59 ust. 4 i 9 Prawa przedsiębiorców (2026/1484), nie VAT",
    "wiersz": "dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-kontrola-podatkowa-dzial-VI.md: | SPRZECIW przedsiębiorcy | ⭐⭐⭐ MOŻLIWY (3 dni ROBOCZE; art. 59 Prawa przedsiębiorców) | BRAK tego mechanizmu (art. 65 p",
+   "wynik": "zgodne"
+  },
+  "9f1f70abe016cc2b": {
+   "brzmienie": "f97b405840b0",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 48: 3 y",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: □ Sprawdzono termin roczny i trzyletni oraz art. 48 ust. 1 (proces cywilny)",
    "wynik": "zgodne"
   },
   "9f6512678b47ab3e": {
@@ -1302,6 +1398,14 @@
    "przepis": "DU/2026/1245 art. 151_11: 100 %",
    "uwaga": "przeczytane: wartość w przepisie powołanym w tym lub sąsiednim wierszu (inny akt albo ustęp)",
    "wiersz": "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-KP-dzial-VI-czas-pracy.md: dodatek 100% (art. 151¹¹ § 1–3).",
+   "wynik": "zgodne"
+  },
+  "a066e1f20db3f611": {
+   "brzmienie": "5cbdbaa1b63e",
+   "data": "2026-12-25",
+   "przepis": "DU/2026/2 art. 46: 300 zł",
+   "uwaga": "przeczytane: rozporządzenie UE 536/2014, inny ustęp albo ustawa zmieniająca powołana w wierszu",
+   "wiersz": "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md: - Opłata ustawowa 300 zł, waloryzowana corocznie (art. 46 ust. 4–6) — **aktualną kwotę sprawdź na stronie Rzecznika**.",
    "wynik": "zgodne"
   },
   "a0bdda97d46878eb": {
@@ -57906,6 +58010,7 @@
      "128",
      "15",
      "16",
+     "187",
      "2",
      "3",
      "38",
@@ -57998,6 +58103,8 @@
      "15",
      "16",
      "2",
+     "220",
+     "221",
      "3",
      "38",
      "4",
@@ -58286,7 +58393,7 @@
    },
    "otwarte": 0,
    "porownane": 11,
-   "sha": "861ea3e9f658",
+   "sha": "0cfd0c62866f",
    "wartosci": 66
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-PrFarm-refundacja-nadzor-sankcje.md": {
@@ -58661,7 +58768,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "6a90ce1c6132",
+   "sha": "0547cac96b74",
    "wartosci": 10
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-REACH-CLP-chemikalia.md": {
@@ -58782,6 +58889,104 @@
    "porownane": 1,
    "sha": "ef3dab6169ee",
    "wartosci": 12
+  },
+  "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-egzamin-osmoklasisty-maturalny.md": {
+   "data": "2026-12-25",
+   "mechaniczna": {
+    "DU/2025/881": [
+     "44q",
+     "44zt",
+     "44zu",
+     "44zw",
+     "44zx",
+     "44zy",
+     "44zz",
+     "44zza",
+     "44zzd",
+     "44zzh",
+     "44zzi",
+     "44zzia",
+     "44zzj",
+     "44zzl",
+     "44zzn",
+     "44zzo",
+     "44zzq",
+     "44zzr",
+     "44zzv",
+     "44zzw",
+     "44zzx",
+     "44zzy",
+     "44zzz",
+     "44zzzr",
+     "44zzzs",
+     "44zzzt",
+     "44zzzy",
+     "9"
+    ]
+   },
+   "odczyt": {
+    "akty": {
+     "DU/2025/881": [
+      "44q",
+      "44zs",
+      "44zt",
+      "44zu",
+      "44zv",
+      "44zw",
+      "44zx",
+      "44zy",
+      "44zz",
+      "44zza",
+      "44zzb",
+      "44zzc",
+      "44zzd",
+      "44zze",
+      "44zzf",
+      "44zzg",
+      "44zzh",
+      "44zzi",
+      "44zzia",
+      "44zzj",
+      "44zzk",
+      "44zzl",
+      "44zzm",
+      "44zzn",
+      "44zzna",
+      "44zzo",
+      "44zzp",
+      "44zzq",
+      "44zzr",
+      "44zzra",
+      "44zzs",
+      "44zzsa",
+      "44zzt",
+      "44zzu",
+      "44zzv",
+      "44zzw",
+      "44zzx",
+      "44zzy",
+      "44zzz",
+      "44zzzr",
+      "44zzzs",
+      "44zzzt",
+      "44zzzy"
+     ]
+    },
+    "data": "2026-12-25",
+    "inne": [
+     "DU/2024/1933, art. 8–10",
+     "DU/2024/302, § 11, 56",
+     "DU/2026/1728"
+    ],
+    "nieodczytane": [
+     "DU/2025/881 art. 44zzza–44zzzq, 44zzzu–44zzzx (organizacja egzaminu zawodowego)"
+    ],
+    "sha": "1cc1e8655c03"
+   },
+   "otwarte": 0,
+   "porownane": 11,
+   "sha": "1cc1e8655c03",
+   "wartosci": 33
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-prawa-ucznia.md": {
    "data": "2026-12-25",
@@ -58914,6 +59119,8 @@
      "2"
     ],
     "DU/2025/1461": [
+     "185",
+     "186",
      "2",
      "47d",
      "47f"
@@ -58972,11 +59179,11 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "27ee81d5523c",
-   "wartosci": 14
+   "sha": "3df6aba9f0d2",
+   "wartosci": 15
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-rzecznik-praw-pacjenta-RPP.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2021/1342": [
      "52",
@@ -59110,8 +59317,8 @@
    },
    "otwarte": 0,
    "porownane": 6,
-   "sha": "493ea0758ac8",
-   "wartosci": 10
+   "sha": "3b85fb972509",
+   "wartosci": 11
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-Krajowa-Siec-Kardiologiczna.md": {
    "data": "2026-12-25",
@@ -59352,6 +59559,146 @@
    "porownane": 1,
    "sha": "3b0dade664b5",
    "wartosci": 1
+  },
+  "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-badania-kliniczne.md": {
+   "data": "2026-12-25",
+   "mechaniczna": {
+    "DU/2026/2": [
+     "11",
+     "14",
+     "2",
+     "24",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "30",
+     "31",
+     "32",
+     "33",
+     "34",
+     "35",
+     "37",
+     "39",
+     "4",
+     "40",
+     "41",
+     "42",
+     "44",
+     "45",
+     "46",
+     "47",
+     "48",
+     "49",
+     "5",
+     "51",
+     "52",
+     "53",
+     "54",
+     "56",
+     "58",
+     "59",
+     "6",
+     "60",
+     "7",
+     "77",
+     "78",
+     "79",
+     "8",
+     "89",
+     "9",
+     "90"
+    ]
+   },
+   "odczyt": {
+    "akty": {
+     "DU/2026/2": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "6",
+      "60",
+      "7",
+      "77",
+      "78",
+      "79",
+      "8",
+      "89",
+      "9",
+      "90",
+      "91",
+      "92",
+      "93"
+     ]
+    },
+    "data": "2026-12-25",
+    "inne": [
+     "rozporządzenie (UE) nr 536/2014, art. 5–8, 14, 28–35, 37, 41, 42, 52, 58",
+     "rozporządzenie (UE) 2026/2648, art. 183, 185–187",
+     "DU/2023/2343"
+    ],
+    "nieodczytane": [
+     "DU/2026/2 art. 61–76 (inspekcja — moduł odsyła do odczytu)"
+    ],
+    "sha": "00bff2aa5834"
+   },
+   "otwarte": 0,
+   "porownane": 39,
+   "sha": "00bff2aa5834",
+   "wartosci": 58
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-bezpieczenstwo-zywnosci.md": {
    "data": "2026-12-25",
@@ -61077,7 +61424,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "b3f31913b39e",
+   "sha": "e77a04d949cd",
    "wartosci": 6
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-pielegniarka-polozna.md": {

@@ -33,7 +33,7 @@ Kategorie:
   • Produkt leczniczy wydawany na receptę (Rx)
   • Produkt leczniczy wydawany bez recepty (OTC)
   • Produkt leczniczy weterynaryjny — dopuszczenie do obrotu: rozp. (UE) 2019/6 (art. 5), stosowane bezpośrednio
-  • Badany produkt leczniczy (w badaniu klinicznym) — ustawa o badaniach klinicznych (Dz.U. 2026 poz. 2 t.j.) + rozp. (UE) 536/2014, nie PF
+  • Badany produkt leczniczy (w badaniu klinicznym) — ustawa o badaniach klinicznych (Dz.U. 2026 poz. 2 t.j.) + rozp. (UE) 536/2014, nie PF → `mod-ustawa-badania-kliniczne.md`
   • Immunologiczny produkt leczniczy (szczepionki)
   • Radiofarmaceutyk
   • Lek recepturowy i apteczny

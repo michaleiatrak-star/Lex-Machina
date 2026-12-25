@@ -213,3 +213,5 @@ ZAJĘTYM stanowisku
   trzy rozstrzygnięcia, termin 30 dni, odwołanie wg KPA).
 - tzlaw.pl — praktyczne aspekty prowadzenia postępowania, katalog
   najistotniejszych praw pacjenta.
+
+**Szkoda w badaniu klinicznym leku:** osobny Fundusz Kompensacyjny Badań Klinicznych, wniosek do Rzecznika w rok od dowiedzenia się i najwyżej 3 lata od zdarzenia (UBK art. 46 ust. 3) → `mod-ustawa-badania-kliniczne.md`.
