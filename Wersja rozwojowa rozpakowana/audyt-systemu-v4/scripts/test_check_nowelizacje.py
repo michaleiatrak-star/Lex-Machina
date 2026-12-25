@@ -11,7 +11,7 @@ sys.dont_write_bytecode = True
 SCRIPT = Path(__file__).resolve().parent / "check_nowelizacje.py"
 sys.path.insert(0, str(SCRIPT.parent))
 import check_nowelizacje  # noqa: E402
-from check_nowelizacje import collective_until, marker_owner, stale_no_change_claims  # noqa: E402
+from check_nowelizacje import collective_until, keep_scope, marker_owner, previous_rows, stale_no_change_claims  # noqa: E402
 
 ACTS = {
     "DU/2024/1221": {"title": "Ustawa A", "promulgation": "2024-08-12", "references": {"Akty zmieniające": [
@@ -61,6 +61,19 @@ class OriginalActTest(unittest.TestCase):
         for default in acts:
             self.assertEqual(marker_owner(line, first, acts, default), ("2026", "10"))
             self.assertEqual(marker_owner(line, second, acts, default), ("2026", "20"))
+
+    def test_marker_in_brackets_belongs_to_act_before_them(self):
+        line = "FUS — Dz.U. 2026 poz. 1533 t.j. | KPC art. 477 — Dz.U. 2026 poz. 468 (zm. 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477)"
+        at = line.index("[OD")
+        self.assertEqual(marker_owner(line, at, [("2026", "1533")], ("2026", "1533")), ("2026", "468"))
+
+    def test_registry_only_details_survive(self):
+        row = "| 2027-01-18 | 2025/1734 — Druga | 2024/1221 | art. 72a, 74 (dodany) | dr-02/mod |"
+        self.assertEqual(previous_rows(row)[("2027-01-18", "2025/1734", "2024/1221")][0], "art. 72a, 74 (dodany)")
+        self.assertTrue(keep_scope("art. 72a, 74 (dodany)", "art. 72a"))
+        self.assertTrue(keep_scope("art. 9 pkt 6", "—"))
+        self.assertFalse(keep_scope("art. 72a", "art. 72a, 74"))
+        self.assertFalse(keep_scope("—", "art. 1"))
 
     def test_collective_count_must_match(self):
         changes = [("DU/2025/637", "", "2025-05-15", ""), ("DU/2025/1734", "", "2025-12-09", "")]

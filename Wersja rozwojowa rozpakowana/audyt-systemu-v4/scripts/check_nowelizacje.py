@@ -19,6 +19,8 @@ Zgłasza:
   BRAK_ZMIANY_PRZYSZLEJ_W_TJ  zmiana ogłoszona przed t.j. (w jego tekście jako brzmienie przyszłe) z datą
                      wejścia po dniu dzisiejszym, nieodnotowana w wierszu aktu nagłówka (W-5)
 Raport monitoringu (--raport) wypisuje też wszystkie zmiany wchodzące po dniu dzisiejszym.
+  ZAKRES_TYLKO_W_REJESTRZE, WIERSZ_TYLKO_W_REJESTRZE  uściślenie dopisane ręcznie w tabeli A rejestru, bez
+                     odpowiednika w wierszu aktu modułu: zostaje w rejestrze i jest zgłaszane do przeniesienia
 Ani przepisów przejściowych, ani treści zmian skrypt nie ocenia: to krok W-4 (człowiek/model
 z brzmieniem nowelizacji z ELI).
 
@@ -221,14 +223,32 @@ def update_registry(path: Path, upcoming: dict, scopes: dict, today: str, cache:
     text = path.read_text(encoding="utf-8")
     start, end = "<!-- GENEROWANE:check_nowelizacje.py START -->", "<!-- GENEROWANE:check_nowelizacje.py KONIEC -->"
     rows = ["| Wchodzi | Nowelizacja | Akt (t.j.) | Zakres | Moduły |", "|---|---|---|---|---|"]
+    before = previous_rows(text[text.index(start):text.index(end)])
+    lost = []
     for (date, cid, title, tj_id), mods in sorted(upcoming.items()):
         mods_s = ", ".join(sorted(m.split("/")[0].split("-prawo")[0] + "/" + Path(m).stem for m in mods))
-        rows.append(f"| {date} | {short(cid)} — {title[:80]} | {short(tj_id)} | {'; '.join(sorted(scopes.get((date, cid, tj_id), []))) or '—'} | {mods_s} |")
+        scope = "; ".join(sorted(scopes.get((date, cid, tj_id), []))) or "—"
+        old = before.pop((date, short(cid), short(tj_id)), ("", ""))[0]
+        if keep_scope(old, scope):
+            lost.append(f"ZAKRES_TYLKO_W_REJESTRZE\t{date}\t{short(cid)}\t{short(tj_id)}\tprzenieś do wiersza „**Akt:**” modułu albo popraw rejestr: {old[:160]}")
+            scope = old
+        rows.append(f"| {date} | {short(cid)} — {title[:80]} | {short(tj_id)} | {scope} | {mods_s} |")
+    # Wiersz z datą przyszłą, którego nie daje już żaden nagłówek, zostaje, dopóki akt jest monitorowany.
+    monitored = {short(a) for a in (per_act or {})}
+    kept_rows = []
+    for (date, tag, tj), (_, line) in before.items():
+        if date > today and tj in monitored:
+            lost.append(f"WIERSZ_TYLKO_W_REJESTRZE\t{date}\t{tag}\t{tj}\tdopisz znacznik [OD {date}: {tag}] w wierszu „**Akt:**” modułu albo usuń wiersz")
+            kept_rows.append(line)
+    if kept_rows:
+        rows = rows[:2] + sorted(rows[2:] + kept_rows)
     if len(rows) == 2:
         rows.append("| — | brak zmian z datą przyszłą | | | |")
     i, j = text.index(start) + len(start), text.index(end)
     text = text[:i] + "\n" + "\n".join(rows) + "\n" + text[j:]
-    found = errors = 0
+    found, errors = len(lost), 0
+    for item in lost:
+        report(item)
     kept = []
     for line in text.splitlines():
         cells = [c.strip() for c in line.strip().strip("|").split("|")] if line.startswith("| 20") else None
@@ -285,10 +305,38 @@ def update_registry(path: Path, upcoming: dict, scopes: dict, today: str, cache:
     return found, errors
 
 
+UNIT_RE = re.compile(r"\d+[a-z]*[⁰¹²³⁴⁵⁶⁷⁸⁹]*[a-z]*")
+
+
+def previous_rows(block: str) -> dict:
+    """Tabela A sprzed odtworzenia: {(data, nowelizacja, akt): (zakres, wiersz)}."""
+    out = {}
+    for line in block.splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) == 5 and re.fullmatch(r"\d{4}-\d{2}-\d{2}", cells[0]):
+            out[(cells[0], cells[1].split(" ")[0], cells[2])] = (cells[3], line)
+    return out
+
+
+def keep_scope(old: str, new: str) -> bool:
+    """Zakres z rejestru wymienia jednostki, których nie ma w wierszu aktu modułu — nie wolno go nadpisać."""
+    return old not in ("", "—") and bool(set(UNIT_RE.findall(old)) - set(UNIT_RE.findall(new)))
+
+
 def marker_owner(scope: str, at: int, acts, default: tuple) -> tuple:
     """Akt, do którego należy znacznik na pozycji `at`: ostatni zadeklarowany t.j. przed nim w tym samym wierszu
     (wiersz z kilkoma aktami nie przypisuje znacznika każdemu z nich)."""
     segment = scope[scope.rfind("\n", 0, at) + 1:at]
+    # Znacznik w nawiasie „Dz.U. RRRR poz. N (zm. … [OD …])” należy do aktu sprzed nawiasu, także gdy ten akt
+    # nie ma wiersza „**Akt:**” (nowela KPC trafiała do FUS wymienionej wcześniej w tym samym wierszu, 2026-12-25).
+    depth = 0
+    for k in range(len(segment) - 1, -1, -1):
+        depth += (segment[k] == ")") - (segment[k] == "(")
+        if depth < 0:
+            m = re.search(r"\bDz\.\s*U\.?\s*(?:z\s*)?(\d{4})(?:\s*r\.)?\s*poz\.\s*(\d+)(?:\s*t\.\s?j\.)?\W{0,4}$", segment[:k])
+            if m:
+                return m.groups()
+            depth = 0
     best = (-1, default)
     for year, pos in (a for a in acts if a):
         for m in re.finditer(rf"\b{year}\s*poz\.\s*{pos}\b|(?<![\d/]){year}/{pos}\b", segment):

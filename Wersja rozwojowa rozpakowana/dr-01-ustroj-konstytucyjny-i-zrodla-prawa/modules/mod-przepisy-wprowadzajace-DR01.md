@@ -11,6 +11,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** PwKwyb (Przepisy wprowadzające ustawę — Kodeks wyborczy) — akt pierwotny, bez t.j.: Dz.U. 2011 poz. 113 (5 zmian, ostatnia 2014/1072; bez t.j. i bez nowych zmian w ELI 2026-12-16).
 **Akt:** PwTk (Przepisy wprowadzające ustawę o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym oraz ustawę o statusie sędziów Trybunału Konstytucyjnego) — akt pierwotny, bez t.j.: Dz.U. 2016 poz. 2074 (1 zmiana: 2018/849; bez t.j. i bez nowych zmian w ELI 2026-12-16).
 **Akt:** PwOrd (Przepisy wprowadzające ustawę o orderach i odznaczeniach) — akt pierwotny, bez t.j.: Dz.U. 1992 poz. 451 (status ELI: akt jednorazowy; 2 zmiany, ostatnia 2001/1070; bez nowych zmian w ELI 2026-12-16).
+**Akt:** KWyb (Kodeks wyborczy) — t.j. Dz.U. 2026 poz. 1261 (przyszłe ujęte w t.j.: 2026/178 [OD 2027-02-18: 2026/178] — rozdz. 11b (dodany: art. 103d i nast., portal poparcia), art. 209 § 4 (dodany), 210 § 1, 212 § 5, 215 § 3, 216 § 1, 217 § 2, 265, 296, 303, 304, 343; do wyborów zarządzonych przed 2027-02-18 brzmienie dotychczasowe: art. 2 ustawy 2026/178).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); zmiany sprawdź w aktach zmieniających.
 **Stan prawny na dzień:** 2026-12-16 (status aktów i akty zmieniające sprawdzone w ELI 2026-12-16; treść odczytana 2026-12-02 (verified_on); zmiany późniejsze sprawdź w ELI).
 

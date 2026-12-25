@@ -1,11 +1,11 @@
-a1b6c0c679538e78bdaa2524bcc8ea8c33cc24501d6bfe923788b725aae9fd60  ./MAPA-AKTOW.md
+c4618ae2e613e4c24569c5955316accb832e541663b73c614c845020cd9dac85  ./MAPA-AKTOW.md
 5a89ff152987ca0c31562dd0d94ce17864cc9aa908f408c63515a105208f9bef  ./MAPA-POKRYCIA.md
 ff2f5c239252308e995668e5167cbeb05a4368b56c583d536c15e74390eb0cbc  ./PORTABILITY-MANIFEST.md
-a4587093a2ae8caef3361b782fedae979ac9a6307b0a34ab0fe172305d3600d8  ./SKILL.md
+0b16733980ac7fc53437ed94d1246e5b403bc746b3b48b0b1579902f323d4028  ./SKILL.md
 a194cfc1159183145214116c47f4e24206569b2f0e4bb2388486b69f0d230f59  ./WZORY-URZEDOWE.md
 5b9edca7fc9b4da72a01f2540817b96534448face01f09eef1ab08ae4e24b529  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
-0970d9bc107cc6adbd4ffcec34b8904b0100803521d368dd6128e9f533e962e1  ./modules/mod-KPC-arbitraz-sportowy-dyscyplinarny.md
+5882668e53b6c4029bec53d15694667990cb9b03e7dfa4d2b8f26a222a5a12eb  ./modules/mod-KPC-arbitraz-sportowy-dyscyplinarny.md
 fe28f2f935bb636b6687bcda26c62d5233dc74dd38640ea8f6c5b2a51d7bbd13  ./modules/mod-KPC-e-doreczenia-portal-sadowy.md
 3d5f571a5787f7a368ce139c1c7af51671cdb9768e9740d73592ac1c3039f46d  ./modules/mod-KPC-odtworzenie-akt-zaginionych-zniszczonych.md
 f0f04262461ff036b7ef099c56f3b8d1d4099fa2b57a30a271a4394d1196f6f3  ./modules/mod-KPC-procedury-UE-TSUE-ETPC.md
@@ -15,6 +15,6 @@ f8c18b00fcee01496666672281e27c5a73af982949b83b0428c35bac249d25d5  ./modules/mod-
 2f9e69b5caa439adee3561d65bfa7f41869794456dee6d1333d26e02c87f6bf2  ./modules/mod-narzedzie-kontroler-kompletnosci.md
 0397f612e9e84d1f4c9ef5b207d65542363b12d246b6dfcf693f92695a40f506  ./modules/mod-ustawa-archiwa-dokumentacja.md
 ea319a651ea19455ecf314dc848369d82b67fccf99ee7478d3c59cb9c0157bd6  ./modules/mod-ustawa-obywatelstwo-paszporty-ewidencja.md
-371d288b37a62a25b9cbacea0fe1c804b3965eacdd1878a309806907efdeaccf  ./modules/mod-ustawa-prawo-prasowe-media.md
-5003128fe1ba05230a9f468ec341f5fd7539c1d7f2c9226f07e78c71aef833f7  ./references/CHANGELOG.md
+cf1e19a02ca607efafd4f4cc82f455ffca24005945b3cbe941d0d93088108dc5  ./modules/mod-ustawa-prawo-prasowe-media.md
+667a6d95faf776ca141f1811ec8e69c0bcceb29c39b26491e8f7a2ecf031f5ee  ./references/CHANGELOG.md
 2d0a5cc2977a48d357e3d41caef2a057ab0eb2c15ee07181e67bb2b3d616449c  ./references/HISTORIA-ZMIAN-PLIKOW.md

@@ -18,6 +18,7 @@ compatibility:
 **Akt:** UPPZ (ustawa o produktach pochodzenia zwierzęcego) — t.j. Dz.U. 2026 poz. 981.
 **Akt:** UARiMR (ustawa o Agencji Restrukturyzacji i Modernizacji Rolnictwa) — t.j. Dz.U. 2026 poz. 942 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 27a, 39a).
 **Akt:** UPSWPR (ustawa o Planie Strategicznym dla Wspólnej Polityki Rolnej 2023–2027) — t.j. Dz.U. 2026 poz. 1462.
+**Akt:** ustawa o rolnictwie ekologicznym i produkcji ekologicznej — t.j. Dz.U. 2023 poz. 1235.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

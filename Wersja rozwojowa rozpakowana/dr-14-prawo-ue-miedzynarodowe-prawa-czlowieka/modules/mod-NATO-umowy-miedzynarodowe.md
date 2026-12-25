@@ -2,8 +2,9 @@
 
 **Akt:** Konst (Konstytucja RP) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483 (zm.: 2006/1471 od 2006-11-07 — art. 55; 2009/946 od 2009-10-21 — art. 99).
 **Akt:** UWO (ustawa o zasadach pobytu wojsk obcych na terytorium RP) — t.j. Dz.U. 2024 poz. 1770.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UOO (ustawa o obronie Ojczyzny) — t.j. Dz.U. 2026 poz. 1730 (zm. po t.j.: 2026/1733 [OD 2027-01-02: 2026/1733] — art. 48b (dodany); 2026/1733 [OD 2027-06-19: 2026/1733] — art. 70 ust. 4 pkt 14a (dodany), art. 71 ust. 1 pkt 4 (dodany), ust. 2 pkt 1 lit. e, ust. 2 pkt 3 (dodany), ust. 3, ust. 12 (dodany); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 525; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 276, 279).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-25 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; nowelizacje po t.j. — 2026-12-25, UOO: zmiany 2026/1733 nie dotyczą umów NATO).
+**Stan prawny na dzień:** 2026-12-25 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
 - Traktat Północnoatlantycki (Traktat Waszyngtoński) — 4.04.1949

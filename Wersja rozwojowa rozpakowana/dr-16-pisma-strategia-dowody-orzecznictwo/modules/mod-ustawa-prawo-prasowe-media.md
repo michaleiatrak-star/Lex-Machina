@@ -1,6 +1,7 @@
 # mod-DB-prawo-prasowe-media-publiczne.md — Prawo prasowe, media, sprostowania i publikacje
 
 **Akt:** PrPras (Prawo prasowe) — t.j. Dz.U. 2018 poz. 1914; sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** URTV (ustawa o radiofonii i telewizji) — t.j. Dz.U. 2022 poz. 1722 (zm. po t.j.: 2024/96 od 2024-01-26 — zakres: tekst nowelizacji w ELI; 2024/1222 od 2024-11-10 — art. 4, 26, 37, 38a, 38b, 40; 2026/1003 od 2026-10-28 — art. 6; 2026/1296 od 2026-11-06 — art. 10a (dodany), 47t).
 
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-22 (PrPras art. 4, 12, 14–16, 31a–33, 38, 39, 52, 53).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).

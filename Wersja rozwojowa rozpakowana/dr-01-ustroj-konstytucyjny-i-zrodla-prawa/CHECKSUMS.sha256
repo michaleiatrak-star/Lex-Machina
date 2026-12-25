@@ -1,8 +1,8 @@
-e27c0364c422d6ed989659f7a6852bd9fd51dde04b009253ffb2dc3d6cd45bbe  ./KATALOG-TJ.md
-caac4977a9bd4820ffeaa6bd56249621556748da3f22ba48c7619654d8a86533  ./MAPA-AKTOW.md
+f2dbe97e507c78c03815c0ef33790d7f6e09227f42264ff1f7b87eee497e64bb  ./KATALOG-TJ.md
+163ae76111eebff811b0499b75668aaf83e1699f453a825b51d6825af7f0bbc4  ./MAPA-AKTOW.md
 e58d4e23ee2edc96c787ad7a77b0346350b0275efab17da3513fbeceb7c75f01  ./MAPA-POKRYCIA.md
 c3c0e8ed344a6c2b92568f11ca27beb5578fe25b56904efede551fb4ca05cd06  ./PORTABILITY-MANIFEST.md
-2125effc45f36b333d6206d0d8e6ba5b37c588903748c4ee49ba807b7ad0ff71  ./SKILL.md
+fb4191e4fb5ffc87d30e1aeb1abebfb3d14d3f8108c7b8864bd537a21b61859c  ./SKILL.md
 280418e3771c7ce3056eae1cf9a98b31f315c76359933a501dddd363db2e5df8  ./WZORY-URZEDOWE.md
 9422acfeb4a236fb0929cb502f7748b182c9c3e8290c93223fe29bafef1e1abb  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -15,12 +15,12 @@ e0d956b574444508cf465a54a6e6c331b5185d1db71d8109ed5ad28422688f54  ./modules/mod-
 796b13df0e419fda7706ec17c8666728e78b9f8061b2d98100bb1a0fc706a385  ./modules/mod-ZTP-przepisy-przejsciowe-doktryna.md
 545fd04a002e0129618a5314022f21580b3cc0dde6967e3533d14e9ced02c969  ./modules/mod-mandat-posla-senatora-current-state-COV.md
 a0ba78677180f1f0189bd1dbf687daf1f6d145943ed3b3b0a4c2d886191940e5  ./modules/mod-partie-polityczne-current-state-COV.md
-30096ef0b69217eb942b9ad87d1ece64ed9e62a95ec87b18f885adb594a28012  ./modules/mod-przepisy-wprowadzajace-DR01.md
+ff7759edd2dd7f5f946cc56fd191da1344389aec1f6eeb55af5d0b792b13b970  ./modules/mod-przepisy-wprowadzajace-DR01.md
 d6a28aceb034265228ed24aa4bf5ce888fae04b13efeeee3891d59d657c7c585  ./modules/mod-przewleklosc-current-state-COV.md
 5a6ae2f2cd71c52f76bb8863803734a1b370cda9d29150c84ff26a25dbc6a530  ./modules/mod-specustawy-lex-specialis-graf-zaleznosci.md
 26856c7a9061d21b218daab27a5ec9e1f5b59ddadc3bb8ac4568175bf66940be  ./modules/mod-stany-nadzwyczajne-sytuacje-kryzysowe.md
 d540b743f64df5541edf2d5b2756561fd772a0e97ab3b8cefd74cb1ea4340dea  ./modules/mod-ustawa-KRS-i-ustroj-wladzy.md
 5e9f28133789a39db928e0d2b221449889789722061b660a3ca6fe64f82c5f24  ./modules/mod-ustawa-SN-sad-najwyzszy.md
 8b2acc83b77fb9e8288d25fd577a48f73c6eb11d97fe5ecf14591bd9ee0db5b9  ./modules/mod-ustawa-partie-polityczne-referendum.md
-ff46f9ec8e7b4fadc22df7db043e127169e3945182cb391f1aa98f86107300df  ./references/CHANGELOG.md
+831b29d7780266bffceab3361d720f8a2860c6af57295767fff1175ae5c3b2f8  ./references/CHANGELOG.md
 83d66e067e25f3c75047ddefba576d0c4b8dfc273374e504015796e0fede41f6  ./references/HISTORIA-ZMIAN-PLIKOW.md

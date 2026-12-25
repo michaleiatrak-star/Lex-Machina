@@ -6,6 +6,8 @@
 **Akt:** UZZW (ustawa o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków) — t.j. Dz.U. 2024 poz. 757 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 1, 1a, 1b (dodane), 2, 2a, 2b (dodane), 4a–4r (dodane, rozdz. 1a), 5, 8, 12, 12a–12c (uchylone), 13, 13a–13g (dodane), 19a, 21, 24b, 27a, 29).
 **Akt:** UCPG (ustawa o utrzymaniu czystości i porządku w gminach) — t.j. Dz.U. 2025 poz. 733 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 3, 4ca (dodany), tytuł rozdz. 2).
 **Akt:** UOAN (ustawa o ogłaszaniu aktów normatywnych) — t.j. Dz.U. 2019 poz. 1461 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 13).
+**Akt:** UPRol (ustawa o podatku rolnym) — t.j. Dz.U. 2025 poz. 1344 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 13d ust. 2a–2b, 3a–3j).
+**Akt:** ustawa o podatku leśnym — t.j. Dz.U. 2025 poz. 176.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

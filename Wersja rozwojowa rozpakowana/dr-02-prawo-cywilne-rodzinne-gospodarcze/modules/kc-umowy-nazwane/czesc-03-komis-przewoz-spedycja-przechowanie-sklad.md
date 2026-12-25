@@ -1,6 +1,7 @@
 # kc-umowy-nazwane — część 3: komis, przewóz, spedycja, przechowanie, hotel, skład
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu); art. 765–859 bez zmian po t.j. (odczyt ELI 2026-12-19).
+**Akt:** PrPrzew (Prawo przewozowe) — t.j. Dz.U. 2024 poz. 1262 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 15, 16, 34a).
 **Moduł wskazuje przepis i jego funkcję, nie zastępuje brzmienia** — przed powołaniem w piśmie pobierz brzmienie z ELI.
 Pierwszeństwo przepisów szczególnych: przewóz krajowy drogowy i kolejowy — Prawo przewozowe (t.j. Dz.U. 2024 poz. 1262; przed pozwem obowiązkowa reklamacja — art. 75; roszczenie z samej zwłoki, bez szkody w przesyłce, przedawnia się z upływem 2 miesięcy od jej wydania — art. 77 ust. 2; przyjęcie bez zastrzeżeń wygasza roszczenia z ubytku lub uszkodzenia, z wyjątkami — art. 76); międzynarodowy drogowy — CMR (limit, reklamacja, przedawnienie); kolej, lotnictwo (rozp. 261/2004), morze — akty własne. KC stosuj, gdy szczególne milczą.
 

@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-14 (39)
+## Obowiązujące teksty jednolite — DR-14 (40)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -43,8 +43,9 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UCudz — o cudzoziemcach | Dz.U. 2025 poz. 1079 t.j.; zm. po t.j.: 2025/1794 od 2026-01-01, 2026/203 od 2026-03-05, 2025/1794 od 2026-04-01, 2025/1794 od 2026-04-27, 2026/1646 od 2026-12-23 | mod-ustawa-cudzoziemcy, mod-ustawa-straz-graniczna, mod-konwencja-genewska-uchodzcy-1951-protokol-1967, mod-konwencje-wiedenskie-dyplomatyczne-konsularne, mod-maly-ruch-graniczny | nagłówek modułu |
 | UKI — o kontroli niektórych inwestycji | Dz.U. 2026 poz. 47 t.j.; zm. po t.j.: 2026/815 od 2026-07-04 | mod-inwestycje-transgraniczne-FDI-BIT | nagłówek modułu |
 | UOAN — o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych | Dz.U. 2019 poz. 1461 t.j.; zm. po t.j.: 2026/912 od 2026-07-31 | mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-akty-porzadkowe-bezpieczenstwo-lokalne, mod-dzienniki-urzedowe-BIP-publikacja, mod-lokalne-dane-publiczne-RODO-BIP, mod-lokalne-podatki-oplaty-taryfy, mod-procedury-JST-statuty-regulaminy, mod-ustawa-samorzad-wojewodztwa, mod-zwiazki-metropolitalne, mod-rejestr-zrodla-prawa-lifecycle | nagłówek modułu |
-| UOchr — o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 862 t.j. | mod-ustawa-cudzoziemcy, mod-ustawa-straz-graniczna, mod-konwencja-genewska-uchodzcy-1951-protokol-1967 | nagłówek modułu |
+| UOchr — o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 862 t.j. | mod-ustawa-cudzoziemcy, mod-ustawa-straz-graniczna, mod-konwencja-genewska-uchodzcy-1951-protokol-1967, mod-maly-ruch-graniczny | nagłówek modułu |
 | UOKiK — o ochronie konkurencji i konsumentów | Dz.U. 2025 poz. 1714 t.j.; zm. po t.j.: 2026/1296 od 2026-11-06 | mod-reklama-wobec-nieletnich, mod-ustawa-UOKIK-antymonopolowe, mod-ustawa-ochrona-konkurencji-konsumentow-UOKiK, mod-DMA-digital-markets-act, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF, mod-inwestycje-transgraniczne-FDI-BIT | nagłówek modułu |
+| UOO — o obronie Ojczyzny | Dz.U. 2026 poz. 1730 t.j.; zm. po t.j.: 2026/1733 [OD 2027-01-02: 2026/1733], 2026/1733 [OD 2027-06-19: 2026/1733]; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26], 2026/1123 [OD 2028-01-01: 2026/1123] | mod-ustawa-SKW-SWW, mod-ustawa-obrona-ojczyzny-mobilizacja, mod-ustawa-zandarmeria-wojskowa, mod-NATO-umowy-miedzynarodowe | nagłówek modułu |
 | UUM — o umowach międzynarodowych | Dz.U. 2020 poz. 127 t.j. | mod-EKPC-ETPC-prawa-czlowieka, mod-ONZ-pakty-prawa-czlowieka, mod-inwestycje-transgraniczne-FDI-BIT, mod-konwencje-wiedenskie-dyplomatyczne-konsularne, mod-maly-ruch-graniczny | nagłówek modułu |
 | UWO — o zasadach pobytu wojsk obcych na terytorium Rzeczypospolitej Polskiej, zasadach ich przemieszczania się przez to terytorium oraz zasadach udzielania pomocy wojskom sojuszniczym i organizacjom międzynarodowym | Dz.U. 2024 poz. 1770 t.j. | mod-NATO-umowy-miedzynarodowe | nagłówek modułu |
 

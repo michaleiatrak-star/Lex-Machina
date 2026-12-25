@@ -1,6 +1,6 @@
 # Moduł — Aktywny Rodzic (babciowe i inne świadczenia)
 
-**Akt:** UAktRodz (ustawa o wspieraniu rodziców w aktywności zawodowej — „Aktywny rodzic”) — t.j. Dz.U. 2026 poz. 532 (zm. po t.j.: 2026/1123 od 2026-09-09 — art. 7 pkt 2 lit. d, art. 10 ust. 1 i 2a, art. 49a, 49b (także do świadczeń nabytych wcześniej, art. 40 noweli); 2026/1123 [OD 2028-01-01: 2026/1123] — m.in. art. 3, 9, 15, 18a, 18c, 29, 35, 44, 47).
+**Akt:** UAktRodz (ustawa o wspieraniu rodziców w aktywności zawodowej — „Aktywny rodzic”) — t.j. Dz.U. 2026 poz. 532 (zm. po t.j.: 2026/1123 od 2026-09-09 — art. 7 pkt 2 lit. d, art. 10 ust. 1 i 2a, art. 49a, 49b (także do świadczeń nabytych wcześniej, art. 40 noweli); 2026/1123 [OD 2028-01-01: 2026/1123] — m.in. art. 3, 9, 15, 18a, 18c, 29, 35, 44, 47 (art. 7, 10, 49a i 49b w nowym brzmieniu już od 2026-09-09: art. 48 pkt 4 ustawy 2026/1123)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

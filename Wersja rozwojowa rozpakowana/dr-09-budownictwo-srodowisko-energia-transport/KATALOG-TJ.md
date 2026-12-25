@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-09 (495)
+## Obowiązujące teksty jednolite — DR-09 (496)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -40,7 +40,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego "Polskie Koleje Państwowe" | Dz.U. 2026 poz. 967 t.j. | — | tytuł (heurystyka) |
 | O kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości należących do gminnego zasobu nieruchomości w celu wsparcia realizacji inwestycji mieszkaniowych | Dz.U. 2025 poz. 9 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] | — | tytuł (heurystyka) |
 | O leśnym materiale rozmnożeniowym | Dz.U. 2019 poz. 1097 t.j. | — | tytuł (heurystyka) |
-| O międzynarodowym przemieszczaniu odpadów | Dz.U. 2024 poz. 746 t.j. | — | tytuł (heurystyka) |
+| O międzynarodowym przemieszczaniu odpadów | Dz.U. 2024 poz. 746 t.j. | mod-ustawa-odpadach-gospodarka-komunalna | nagłówek modułu |
 | O nabywaniu nieruchomości przez cudzoziemców | Dz.U. 2017 poz. 2278 t.j.; zm. po t.j.: 2026/1099 od 2026-11-19, 2026/1542 [OD 2027-12-31: 2026/1542] | — | tytuł (heurystyka) |
 | O obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej | Dz.U. 2024 poz. 433 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176] | — | tytuł (heurystyka) |
 | O ochronie gruntów rolnych i leśnych | Dz.U. 2024 poz. 82 t.j.; zm. po t.j.: 2026/781 od 2026-07-01, 2026/1155 od 2026-09-16, 2026/875 [OD 2027-01-01: 2026/875] | — | tytuł (heurystyka) |
@@ -49,7 +49,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O odpadach wydobywczych | Dz.U. 2022 poz. 2336 t.j. | — | tytuł (heurystyka) |
 | O osłonach socjalnych dla pracowników sektora elektroenergetycznego i branży górnictwa węgla brunatnego | Dz.U. 2026 poz. 89 t.j. | — | tytuł (heurystyka) |
 | O Państwowej Komisji Badania Wypadków Morskich | Dz.U. 2019 poz. 1374 t.j.; zm. po t.j.: 2026/1079 od 2026-09-10 | — | tytuł (heurystyka) |
-| O podatku leśnym | Dz.U. 2025 poz. 176 t.j. | — | tytuł (heurystyka) |
 | O Polskiej Agencji Żeglugi Powietrznej | Dz.U. 2025 poz. 1267 t.j. | — | tytuł (heurystyka) |
 | O polskiej strefie rybołówstwa morskiego | Dz.U. 2018 poz. 2357 t.j. | — | tytuł (heurystyka) |
 | O pomocy państwa w nabyciu pierwszego mieszkania przez młodych ludzi | Dz.U. 2022 poz. 2628 t.j. | — | tytuł (heurystyka) |
@@ -71,7 +70,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O systemie handlu uprawnieniami do emisji gazów cieplarnianych | Dz.U. 2026 poz. 1421 t.j. | — | tytuł (heurystyka) |
 | O systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi | Dz.U. 2024 poz. 1218 t.j.; zm. po t.j.: 2024/1544 od 2024-11-01 | — | tytuł (heurystyka) |
 | O systemie monitorowania i kontrolowania jakości paliw | Dz.U. 2025 poz. 1529 t.j. | — | tytuł (heurystyka) |
-| O systemie rekompensat dla sektorów i podsektorów energochłonnych | Dz.U. 2026 poz. 807 t.j. | — | tytuł (heurystyka) |
+| O systemie rekompensat dla sektorów i podsektorów energochłonnych | Dz.U. 2026 poz. 807 t.j. | mod-ustawa-wsparcie-energochlonnych-2027 | nagłówek modułu |
 | O systemie zarządzania emisjami gazów cieplarnianych i innych substancji | Dz.U. 2026 poz. 526 t.j.; zm. po t.j.: 2026/1157 od 2026-09-16 | — | tytuł (heurystyka) |
 | O szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu | Dz.U. 2025 poz. 204 t.j. | — | tytuł (heurystyka) |
 | O szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej | Dz.U. 2024 poz. 1288 t.j.; zm. po t.j.: 2024/1831 od 2024-12-12, 2025/565 od 2025-04-30, 2025/1812 od 2025-12-31, 2026/815 od 2026-07-04 | — | tytuł (heurystyka) |
@@ -113,6 +112,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | PrGG — Prawo geologiczne i górnicze | Dz.U. 2026 poz. 69 t.j.; zm. po t.j.: 2026/1709 [OD 2026-12-31: 2026/1709] | mod-prawo-geologiczne-gornicze, mod-ustawa-obszary-morskie-administracja-morska | nagłówek modułu |
 | PrLot — Prawo lotnicze | Dz.U. 2026 poz. 1407 t.j.; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] | mod-KC-konsumenckie, mod-GDDKiA-specustawa-drogowa-ZRID, mod-umowa-przewozu-CMR-konwencje-przewozowe, mod-ustawa-obszary-morskie-administracja-morska, mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski | nagłówek modułu |
 | PrLow — Prawo łowieckie | Dz.U. 2025 poz. 539 t.j.; zm. po t.j.: 2025/1795 od 2026-03-18 | mod-POS-prawo-ochrony-srodowiska, mod-UE-PPWR-EUDR-rozporzadzenia-srodowiskowe, mod-formy-ochrony-przyrody-obszary-chronione, mod-lowieckie-PZL-kola-nadzor-ministra, mod-lowieckie-dzialalnosc-gospodarcza-turystyka-obrot, mod-lowieckie-obwody-dzierzawa-odszkodowania, mod-lowieckie-odpowiedzialnosc-dyscyplinarna-PZL, mod-lowieckie-przepisy-ogolne-organy-administracji, mod-lowieckie-przepisy-przejsciowe-koncowe-derogacja, mod-lowieckie-straz-lowiecka-PSL-uprawnienia, mod-lowieckie-wykonywanie-polowania-uprawnienia, mod-lowieckie-zasady-gospodarki-lowieckiej-plany, mod-lowiectwo-klusownictwo, mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja, mod-szkody-lowieckie-szacowanie-odszkodowanie, mod-ustawa-lesna-lowiecka-ochrona-przyrody | nagłówek modułu |
+| PrPoczt — Prawo pocztowe | Dz.U. 2026 poz. 558 t.j. | mod-umowa-przewozu-CMR-konwencje-przewozowe, mod-PrTelekom-poczta-UKE | nagłówek modułu |
 | PrPrzew — Prawo przewozowe | Dz.U. 2024 poz. 1262 t.j.; zm. po t.j.: 2026/912 od 2026-07-31 | mod-umowa-przewozu-CMR-konwencje-przewozowe | nagłówek modułu |
 | PrWod — Prawo wodne | Dz.U. 2026 poz. 1335 t.j.; zm. po t.j.: 2026/1358 od 2026-11-03, 2026/1632 od 2026-12-22; przyszłe ujęte w t.j.: 2026/1156 [OD 2026-12-31: 2026/1156], 2023/1963 [OD 2027-01-01: 2023/1963], 2026/1156 [OD 2027-01-01: 2026/1156], 2023/1963 [OD 2030-01-01: 2023/1963] | mod-POS-prawo-ochrony-srodowiska-szczegoly, mod-POS-prawo-ochrony-srodowiska, mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia, mod-PrWodne-gospodarka-sciekowa, mod-formy-ochrony-przyrody-obszary-chronione, mod-ustawa-obszary-morskie-administracja-morska | nagłówek modułu |
 | Przepisy — Przepisy wprowadzające ustawę - Kodeks morski | Dz.U. 2001 poz. 1546 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR09 | nagłówek modułu |
@@ -482,6 +482,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UEPA — o elektromobilności i paliwach alternatywnych | Dz.U. 2026 poz. 1243 t.j. | mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski | nagłówek modułu |
 | UGN — o gospodarce nieruchomościami | Dz.U. 2026 poz. 399 t.j.; zm. po t.j.: 2026/912 od 2026-07-31, 2026/875 [OD 2027-01-01: 2026/875], 2026/1542 [OD 2027-01-01: 2026/1542] | mod-GDDKiA-specustawa-drogowa-ZRID, mod-PrGeodezyjne-kartografia-wywlaszczenia, mod-UGN-gospodarka-nieruchomosciami, mod-formy-ochrony-przyrody-obszary-chronione, mod-prawo-geologiczne-gornicze, mod-ustawa-Krajowy-Zasob-Nieruchomosci, mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski | nagłówek modułu |
 | UIOS — o Inspekcji Ochrony Środowiska | Dz.U. 2024 poz. 425 t.j.; zm. po t.j.: 2025/1863 od 2026-01-13, 2026/1157 od 2026-09-16, 2026/1632 od 2026-12-22 | mod-POS-prawo-ochrony-srodowiska-szczegoly, mod-POS-prawo-ochrony-srodowiska, mod-PrWodne-gospodarka-sciekowa, mod-UE-PPWR-EUDR-rozporzadzenia-srodowiskowe, mod-inspekcja-ochrony-srodowiska-GIOS-WIOS, mod-ustawa-odpadach-gospodarka-komunalna | nagłówek modułu |
+| UIT — o imprezach turystycznych i powiązanych usługach turystycznych | Dz.U. 2026 poz. 925 t.j.; zm. po t.j.: 2026/1006 od 2026-08-11 | mod-lowieckie-dzialalnosc-gospodarcza-turystyka-obrot, mod-ustawa-sport-turystyka-imprezy-masowe | nagłówek modułu |
 | UKII — o usprawnieniu procesu inwestycyjnego w zakresie kluczowych inwestycji infrastrukturalnych | Dz.U. 2026 poz. 1709 (akt pierwotny, bez t.j.) | mod-ustawa-kluczowe-inwestycje-infrastrukturalne | nagłówek modułu |
 | UKZN — o Krajowym Zasobie Nieruchomości | Dz.U. 2026 poz. 1299 t.j.; zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542] | mod-ustawa-Krajowy-Zasob-Nieruchomosci | nagłówek modułu |
 | UL — o lasach | Dz.U. 2026 poz. 663 t.j. | mod-UE-PPWR-EUDR-rozporzadzenia-srodowiskowe, mod-lowieckie-obwody-dzierzawa-odszkodowania, mod-lowieckie-przepisy-ogolne-organy-administracji, mod-lowieckie-przepisy-przejsciowe-koncowe-derogacja, mod-lowieckie-wykonywanie-polowania-uprawnienia, mod-lowieckie-zasady-gospodarki-lowieckiej-plany, mod-szkody-lowieckie-szacowanie-odszkodowanie, mod-ustawa-Krajowy-Zasob-Nieruchomosci, mod-ustawa-lesna-lowiecka-ochrona-przyrody | nagłówek modułu |

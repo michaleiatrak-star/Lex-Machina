@@ -2438,7 +2438,7 @@
    "wartosci": 0
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-przepisy-wprowadzajace-DR01.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/1992/451": [
      "10",
@@ -2547,7 +2547,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "30096ef0b692",
+   "sha": "ff7759edd2dd",
    "wartosci": 1
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-przewleklosc-current-state-COV.md": {
@@ -3475,7 +3475,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "0e7b021feb96",
+   "sha": "34af37815419",
    "wartosci": 12
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-umowy-nazwane/czesc-04-poreczenie-darowizna-renta-dozywocie-ugoda.md": {
@@ -4176,7 +4176,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "78aea5774669",
+   "sha": "10d9cfd33084",
    "wartosci": 14
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-06-bezumowne-korzystanie.md": {
@@ -26699,7 +26699,7 @@
    "wartosci": 58
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-KP-konflikt-interesow-rodzina-nepotyzm.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/1135": [
      "3"
@@ -26748,7 +26748,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "407b21f59285",
+   "sha": "3d7e1c4dfd7b",
    "wartosci": 1
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-KP-mobbing-dyskryminacja.md": {
@@ -27629,7 +27629,7 @@
    "wartosci": 1
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-SUS-dzial-2-podleganie-ubezpieczeniom.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1474": [
      "11",
@@ -27720,7 +27720,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "54b3da1959b2",
+   "sha": "7159047f2fc3",
    "wartosci": 9
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-SUS-uzupelnienie-pokrycia-2026.md": {
@@ -28810,7 +28810,7 @@
    },
    "otwarte": 0,
    "porownane": 8,
-   "sha": "68e00446e009",
+   "sha": "08af51dfb0c2",
    "wartosci": 20
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-asystencja-osobista.md": {
@@ -37141,7 +37141,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "29794c534bf0",
+   "sha": "90f24d029a25",
    "wartosci": 19
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-UFP-finanse-publiczne-NIK-RIO.md": {
@@ -37601,10 +37601,6 @@
      "51",
      "6"
     ],
-    "DU/2025/894": [
-     "1",
-     "2"
-    ],
     "DU/2026/1214": [
      "1",
      "2",
@@ -37635,11 +37631,6 @@
      "86",
      "87",
      "99"
-    ],
-    "DU/2026/1270": [
-     "1",
-     "2",
-     "6"
     ],
     "DU/2026/1492": [
      "1",
@@ -37833,7 +37824,7 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "9f69e470d321",
+   "sha": "155a139e93de",
    "wartosci": 22
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md": {
@@ -37900,7 +37891,7 @@
    "wartosci": 74
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-kursy-walut-rachunek-VAT-tax-free.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "106i",
@@ -37922,9 +37913,6 @@
      "31b",
      "6",
      "87"
-    ],
-    "DU/2026/1270": [
-     "6"
     ],
     "DU/2026/412": [
      "109",
@@ -38058,7 +38046,7 @@
    },
    "otwarte": 0,
    "porownane": 10,
-   "sha": "6fab465cfdf1",
+   "sha": "0139bc4db493",
    "wartosci": 27
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-miejsce-swiadczenia-zwolnienia.md": {
@@ -38359,7 +38347,7 @@
    "wartosci": 28
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-platnicy-egzekucja-kasy-trojstronne.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "106b",
@@ -38386,10 +38374,6 @@
      "87",
      "88",
      "97"
-    ],
-    "DU/2026/1270": [
-     "6",
-     "8"
     ],
     "DU/2026/622": [
      "111",
@@ -38485,7 +38469,7 @@
    },
    "otwarte": 0,
    "porownane": 9,
-   "sha": "c3da93dd010a",
+   "sha": "7883af55c006",
    "wartosci": 23
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-podatek-od-towarow-i-uslug.md": {
@@ -38659,7 +38643,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "903226fca099",
+   "sha": "a05cb3407552",
    "wartosci": 17
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja.md": {
@@ -39487,7 +39471,7 @@
    "wartosci": 31
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-interpretacje-definicje-podatkowe.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1263": [
      "113",
@@ -39502,7 +39486,8 @@
      "13",
      "14a",
      "3",
-     "5"
+     "5",
+     "53"
     ],
     "DU/2026/1492": [
      "113",
@@ -39688,8 +39673,8 @@
     "sha": "f7b5255163e0"
    },
    "otwarte": 0,
-   "porownane": 18,
-   "sha": "b68025d0b1d6",
+   "porownane": 19,
+   "sha": "eb48000ef933",
    "wartosci": 33
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-kasy-rejestrujace-fiskalizacja.md": {
@@ -40965,7 +40950,7 @@
    },
    "otwarte": 0,
    "porownane": 17,
-   "sha": "fd76fb172e1c",
+   "sha": "7633c0bc2906",
    "wartosci": 71
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-System-Informacji-Finansowej-SInF.md": {
@@ -43287,7 +43272,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "132455f6066e",
+   "sha": "3f380df35b29",
    "wartosci": 8
   },
   "dr-06-podatki-finanse-publiczne-aml/modules/ustawa-akcyzowa-clo/part-08-aneks-WIA.md": {
@@ -47655,7 +47640,7 @@
    "wartosci": 3
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-kontrola-administracji-inspekcje.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2022/902": [
      "11",
@@ -47759,7 +47744,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "ebe67c04e604",
+   "sha": "f1eb06261729",
    "wartosci": 4
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-lokalne-dane-publiczne-RODO-BIP.md": {
@@ -47997,7 +47982,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "ca0e8071bbb6",
+   "sha": "fb93f6f90d8b",
    "wartosci": 3
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-nadzor-wojewody-RIO-legalnosc-uchwal.md": {
@@ -49151,7 +49136,7 @@
    "wartosci": 23
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-ustawa-zarzadzanie-kryzysowe.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/1194": [
      "14",
@@ -49293,7 +49278,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "54fa6b01d010",
+   "sha": "23c85bc8dbb9",
    "wartosci": 5
   },
   "dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-wojewoda-administracja-rzadowa-current-state-COV.md": {
@@ -52460,7 +52445,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "b87df73a4dd8",
+   "sha": "43ae12b32ff0",
    "wartosci": 3
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-obwody-dzierzawa-odszkodowania.md": {
@@ -54457,7 +54442,7 @@
    },
    "otwarte": 0,
    "porownane": 10,
-   "sha": "27095d704465",
+   "sha": "160612db3497",
    "wartosci": 13
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-Krajowy-Zasob-Nieruchomosci.md": {
@@ -56357,7 +56342,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "9406f25ea42f",
+   "sha": "2bf54c80fd07",
    "wartosci": 3
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-planowanie-przestrzenne.md": {
@@ -56957,7 +56942,7 @@
    "wartosci": 4
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-wsparcie-energochlonnych-2027.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2026/1584": [
      "1",
@@ -57041,7 +57026,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "9daa965967ff",
+   "sha": "58cc0dfe28ed",
    "wartosci": 9
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawy-homologacja-pojazdy-silniki.md": {
@@ -57401,7 +57386,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "e8e53c72d0fd",
+   "sha": "9a1093f6aa78",
    "wartosci": 4
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md": {
@@ -58676,7 +58661,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "aa88841c31af",
+   "sha": "6a90ce1c6132",
    "wartosci": 10
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-REACH-CLP-chemikalia.md": {
@@ -61092,7 +61077,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "d7dd2ba7d9c5",
+   "sha": "b3f31913b39e",
    "wartosci": 6
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-pielegniarka-polozna.md": {
@@ -61667,7 +61652,7 @@
    "wartosci": 16
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-rolne-zywnosc-weterynaria.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2024/416": [
      "8a"
@@ -61707,7 +61692,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "350a699e0e65",
+   "sha": "42ca4def79d1",
    "wartosci": 1
   },
   "dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-sport-turystyka-imprezy-masowe.md": {
@@ -69445,7 +69430,7 @@
    "wartosci": 0
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-NATO-umowy-miedzynarodowe.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/1997/483": [
      "15",
@@ -69514,7 +69499,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "cbab4eac7c3d",
+   "sha": "7140f2de4482",
    "wartosci": 2
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-ONZ-pakty-prawa-czlowieka.md": {
@@ -69976,7 +69961,7 @@
    "wartosci": 1
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-maly-ruch-graniczny.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/1997/483": [
      "1",
@@ -70102,7 +70087,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "14dc7e452f2e",
+   "sha": "097ccc300116",
    "wartosci": 20
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-rejestr-zrodla-prawa-lifecycle.md": {
@@ -71159,7 +71144,7 @@
    "wartosci": 26
   },
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-KPC-arbitraz-sportowy-dyscyplinarny.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "mechaniczna": {
     "DU/2022/1258": [
      "3",
@@ -71221,7 +71206,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "0970d9bc107c",
+   "sha": "5882668e53b6",
    "wartosci": 2
   },
   "dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-KPC-e-doreczenia-portal-sadowy.md": {
@@ -71833,7 +71818,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "371d288b37a6",
+   "sha": "cf1e19a02ca6",
    "wartosci": 11
   }
  }

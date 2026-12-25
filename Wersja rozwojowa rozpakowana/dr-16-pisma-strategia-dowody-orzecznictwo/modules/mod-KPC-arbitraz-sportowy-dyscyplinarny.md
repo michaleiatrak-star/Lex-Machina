@@ -2,6 +2,8 @@
 
 **Akt:** USport — t.j. Dz.U. 2026 poz. 95 (zm. po t.j.: 2026/615 od 2026-05-22 — art. 7, 9, 11, 12, 29, 31, 32, 32a, 32b, 38, 38a); sprawdzone z t.j. w ELI 2026-12-18.
 **Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08; 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05; 2026/1296 od 2026-11-06; przyszłe: 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)); sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** UBIM (ustawa o bezpieczeństwie imprez masowych) — t.j. Dz.U. 2023 poz. 616 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 25, 25a, 26, 29, 29a, 31, 32, 58).
+**Akt:** ustawa o zwalczaniu dopingu w sporcie — t.j. Dz.U. 2022 poz. 1258.
 
 **Stan prawny na dzień:** 2026-12-18 (t.j. i nowelizacje w nagłówku **Akt:**; zmiany późniejsze sprawdź w ELI).
 
