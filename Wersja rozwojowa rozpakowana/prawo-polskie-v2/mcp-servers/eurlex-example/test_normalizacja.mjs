@@ -1,5 +1,5 @@
 // ⛔ 2026-09-27j: fixture'y to PRAWDZIWE odpowiedzi Cellar SPARQL z 2026-09-27 (fixtures.json).
-import { normalizujOdpowiedzEURLEX, budujZapytanieSparql, artykulUe, artykulyUe, punktyOrzeczeniaUe, wybierzPunkty, ORZECZENIE_UE_RE } from "./eurlex-mcp-server.js";
+import { normalizujOdpowiedzEURLEX, budujZapytanieSparql, zwinUchylenia, uchylenieMimoStatusu, artykulUe, artykulyUe, punktyOrzeczeniaUe, wybierzPunkty, ORZECZENIE_UE_RE } from "./eurlex-mcp-server.js";
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
 const FX = JSON.parse(readFileSync(new URL("./fixtures.json", import.meta.url))); // 2026-12-08: dawne fixtures/cellar_*.json w jednym pliku (limit plików skilla)
@@ -150,3 +150,17 @@ import { celexTraktatu, celexPoprawny, wybierzKonsolidacje, sumaWierszy, zmianyD
   assert.strictEqual(suma.length, 2);
   assert.strictEqual(wybierzKonsolidacje(suma.map((r) => r.cx.value), "20261225", "32014R0536"), "02014R0536-20221205");
   console.log("OK: kopie Cellar o różnej świeżości — suma odpowiedzi, najnowsza konsolidacja"); }
+
+// Zmierzone 2026-12-25: 32008L0048 ma w Cellar in-force = 1, a 32023L2225 uchyla ją od 2026-11-20 (dwie adnotacje).
+{ const w = (cx, od, typ = "wprost") => ({ cx: { value: cx }, typ: { value: typ }, ...(od ? { od: { value: od } } : {}) });
+  const u = zwinUchylenia([w("32023L2225", null), w("32023L2225", "2026-11-20"), w("32023L2225", null)]);
+  assert.deepStrictEqual(u, [{ celex: "32023L2225", sposob: "wprost", od: "2026-11-20" }]);
+  const dzis = uchylenieMimoStatusu(u, "2026-12-25", "2023-12-30");
+  assert.strictEqual(dzis.stan, "uchylony_sprawdz_zakres"); assert.match(dzis.uwaga, /32023L2225 od 2026-11-20/); assert.match(dzis.uwaga, /przepisy przejściowe/);
+  const przed = uchylenieMimoStatusu(u, "2026-11-19", "2023-12-30");
+  assert.strictEqual(przed.stan, null); assert.match(przed.uwaga, /^Uchylenie w przyszłości/);
+  // 2658/87: konsolidacje po dacie „uchylenia” z 1994 r. — akt obowiązuje, uchylenie było częściowe.
+  assert.strictEqual(uchylenieMimoStatusu(zwinUchylenia([w("31992R2913", "1994-01-01")]), "2026-12-25", "2026-01-01"), null);
+  assert.strictEqual(uchylenieMimoStatusu(zwinUchylenia([w("32099R0001", null, "dorozumiane")]), "2026-12-25"), null);
+  assert.strictEqual(uchylenieMimoStatusu([], "2026-12-25"), null);
+  console.log("OK: uchylenie wprost mimo statusu „obowiązuje” w Cellar — ostrzeżenie, daty przyszłe, uchylenie częściowe"); }

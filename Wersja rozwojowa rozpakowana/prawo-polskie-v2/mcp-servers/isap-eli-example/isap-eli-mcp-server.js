@@ -1586,6 +1586,8 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
       result.artykul = normalizujNumerArt(artykul); result.tresc = art.tresc;
       result.okres_obowiazywania = okresBrzmienia(nowele, dzien, dataIso(obw.stan_prawny_na) ?? zrodlo.data_publikacji_lub_wyroku ?? null, null,
         sciezka.length ? [] : (art.brzmienia_przyszle ?? []).map((b) => b?.from).filter(Boolean));
+      if (result.uchylony_na_dzien) result.okres_obowiazywania = { od: null, do_wylacznie: result.uchylony_na_dzien.od, pewny: false,
+        uwaga: `Brzmienie z \`tresc\` obowiązywało do dnia poprzedzającego ${result.uchylony_na_dzien.od} (uchylenie całej jednostki).` };
       // Artykuł dodany z datą późniejszą (KPK art. 100a od 1.10.2029): cała treść w brzmieniach przyszłych.
       if (!art.tresc && art.brzmienia_przyszle?.length) {
         const od = art.brzmienia_przyszle.map((b) => b.from).filter(Boolean).sort()[0] ?? null;
