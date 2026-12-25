@@ -418,3 +418,27 @@ import { kolizjeArtykulu, idArtykuluIndeksu, kluczTytulu } from "./isap-eli-mcp-
   const k720 = kolizjeArtykulu({ eliZrodla: "DU/2026/795", eliBazowy: null, tytul, artykul: "720[3]" });
   assert.ok(k720.z_innych_aktow.some((c) => /kredycie konsumenckim/.test(c.akt) && c.siega === "jednostka"), "art. 720³ k.c. ← u.k.k.");
   console.log("OK: lex specialis — art. 556 k.c. ← art. 43a u.p.k., art. 720³ ← u.k.k., art. 535 bez wpisu"); }
+
+// Indeks górny w druku noweli i zmiana całej jednostki systematyzacyjnej (Dz.U. 2022 poz. 2337 art. 2 pkt 6–10; 2026-12-25).
+{ const { zapiszIndeksy, grupaObejmuje, numerJednostki, zmianyJednostek, miejscaArtykulu, jednostkaObejmuje, zmianaArtykuluZNoweli } = await import("./isap-eli-mcp-server.js");
+  assert.strictEqual(zapiszIndeksy("w art. 561 1 uchyla się § 3, w art. 131 1a § 2, art. 385^1 – 385^3 i 131 1 a w § 1"), "w art. 561[1] uchyla się § 3, w art. 131[1a] § 2, art. 385[1] – 385[3] i 131[1a] w § 1");
+  for (const bez of ["w art. 5 1) uchyla się", "art. 10, 11 i 12 otrzymują", "w art. 5 ust. 1 pkt 2", "poz. 1360 i 2337", "art. 5 2. Ustawa", "art. 561[1]"]) assert.strictEqual(zapiszIndeksy(bez), bez);
+  assert.ok(grupaObejmuje("art. 14, 15 i 17–19", "18") && grupaObejmuje("art. 385[1]–385[3]", "385^2") && !grupaObejmuje("art. 561[1]", "561") && !grupaObejmuje("art. 561", "561[1]"));
+  assert.deepStrictEqual(["II 1", "II[1]", "drugi", "jedenasty", "IIb", "3a", "XIV"].map(numerJednostki), ["2^1", "2^1", "2", "11", "2b", "3a", "14"]);
+  assert.deepStrictEqual(zmianyJednostek("uchyla się rozdziały 4–6 i 7a;")[0].numery, ["4", "5", "6", "7a"]);
+  for (const nie of ["tytuł rozdziału 3 otrzymuje brzmienie: „Zadania”;", "w załączniku nr 3 uchyla się rozdział 7.", "w rozdziale 3 w art. 5 uchyla się § 2;", "po rozdziale 7 dodaje się rozdział 7a w brzmieniu: „…”;"]) assert.deepStrictEqual(zmianyJednostek(nie), [], nie);
+  const KC = "„Art. 9. Do umów …”\nKSIĘGA TRZECIA\nZOBOWIĄZANIA\nTYTUŁ VI\nCzyny niedozwolone\nArt. 445. § 1. Sąd może.\nTYTUŁ XI\nSprzedaż\nDZIAŁ II\nRękojmia za wady\nArt. 561. § 1. Wada.\nArt. 561[1]. § 1. Jeżeli rzecz.\nArt. 576. Do wykonywania.\nDZIAŁ II 1\nRoszczenia sprzedawcy\nArt. 576 1 . § 1. Jeżeli rzecz.\nArt. 576[4]. Roszczenia.\nDZIAŁ III\nGwarancja\nArt. 577. § 1. Udzielenie.\nArt. 577[1]. § 1. Oświadczenie.";
+  assert.strictEqual(jednostkaObejmuje(zmianyJednostek("w dziale II uchyla się rozdział 3;")[0], miejscaArtykulu("DZIAŁ I\nRozdział 3 - Zadania\nArt. 5. Jeden.\nDZIAŁ II\nRozdział 3\nArt. 9. Dwa.", "5")), false);
+  const N = "USTAWA\nArt. 1. W ustawie z dnia 30 maja 2014 r. o prawach konsumenta wprowadza się zmiany:\n1) uchyla się rozdział 2.\nArt. 2. W ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2022 r. poz. 1360) wprowadza się następujące zmiany:\n6) w art. 561 1 uchyla się § 3;\n9) w księdze trzeciej w tytule XI uchyla się dział II 1 ;\n10) w art. 577 1 § 2 otrzymuje brzmienie:\n„§ 2. Oświadczenie.”.\nArt. 3. Ustawa wchodzi w życie z dniem 1 stycznia 2023 r.\n";
+  const z = (a) => zmianaArtykuluZNoweli(N, a, "2022-11-17", "Kodeks cywilny", KC);
+  const u = z("576^1").zmiany;
+  assert.deepStrictEqual(u.map((x) => [x.pkt, x.cala_jednostka, x.wejscie_w_zycie, x.mozliwa]), [["9", "uchylenie", "2023-01-01", undefined]]);
+  assert.strictEqual(z("576[4]").zmiany[0].pkt, "9");
+  assert.deepStrictEqual(z("561^1").zmiany.map((x) => x.pkt), ["6"]);
+  assert.deepStrictEqual(z("577¹").zmiany.map((x) => x.pkt), ["10"]);
+  for (const a of ["445", "561", "576", "577"]) assert.strictEqual(z(a), null, `art. ${a} bez zmian`);
+  assert.strictEqual(zmianaArtykuluZNoweli(N, "576^1", "2022-11-17", "Kodeks cywilny").zmiany[0].mozliwa, true, "położenie nieznane: nie „nie zmienia”");
+  const NN = N.replace("uchyla się dział II 1 ;", "uchyla się dział II 1 ;\n9a) dodaje się dział II 1 w brzmieniu:\n„DZIAŁ II 1\nRoszczenia\nArt. 576 1 . Nowe.”;");
+  assert.strictEqual(zmianaArtykuluZNoweli(NN, "576^1", "2022-11-17", "Kodeks cywilny", KC).zmiany.at(-1).cala_jednostka, "nowe_brzmienie", "uchylony i nadany na nowo: nie „uchylony”");
+  assert.strictEqual(zmianaArtykuluZNoweli(NN, "576^4", "2022-11-17", "Kodeks cywilny", KC).zmiany.at(-1).cala_jednostka, "uchylenie");
+  console.log("OK: indeks górny z druku PDF, listy i zakresy artykułów, uchylenie całego działu (art. 576¹ k.c.)"); }

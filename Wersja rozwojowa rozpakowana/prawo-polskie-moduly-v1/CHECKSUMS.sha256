@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-b30d480b876655027c63739f40a741329e28a4e13e919dda5714df37d8d30456  ./SKILL.md
+40205687c6b77e3b34a5333e3828dc4bad911675ab561d3a9c137f6f6cce159a  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 7a2d94df22a28c3594c7a21b2360e3d2d4db5bd486a60aa9bd358fc17da42059  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -17,7 +17,7 @@ d4fc2c3d5fc76f8b712b279a5760eca04c67834a0a9af6b1df39f4dcf770f9eb  ./krajowe/anal
 70133ba7fc877b37820743f277747dd334e69a8afc0c2af7fb49bad2766fa6c1  ./krajowe/analizator-umow-v1/mod-J22-kc-umowy-nazwane.md
 404336c2a430c45f9c3ffba0f4b5c99fb9bd1279b97c33503598bc0b2854502e  ./krajowe/analizator-umow-v1/mod-J9-ip-prawa-autorskie-przepisy.md
 d45616ef383f343b7612fd496216bde0b2dff13a7b8fe93138277d81be10c445  ./krajowe/analizator-umow-v1/mod-aktualnosc-rejestr.md
-94eaf29851a6b7462af1698b03f34ff3c279b9c8f642b395a99b6008194c4aa2  ./krajowe/analizator-umow-v1/mod-shared-ius-cogens-katalog.md
+3bfd8c6478e3c0a8eeb61840610c4d012996e8ec52d8011d0edc76831140ca31  ./krajowe/analizator-umow-v1/mod-shared-ius-cogens-katalog.md
 9e96aad78c877c13bf0d9fc81cfb316adc7720ddeebc3b4c14c49860f6b5f317  ./krajowe/analizator-umow-v1/mod-shared-regulatory-horizon-status.md
 926e83765a4a0aff48a30c7ff70d837db0edee596fbeaeead7b2336108e9a0a3  ./krajowe/analizator-umow-v1/poufnosc-nda-podstawy.md
 7b7836c52618a7a99eebbdfadb6190f18389125fc77513546ba43be31f0916d8  ./krajowe/analizator-umow-v1/rejestr-zmian-b2b.md
@@ -60,4 +60,4 @@ a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-87d755bd9af8c66536d5ea6c9392acae08eefb910a2db2fd5ebab295fd9a4564  ./references/CHANGELOG.md
+28fe6afff88478627d38ee5467eaf536e28959b21469faec89f5f0aedb37d8d7  ./references/CHANGELOG.md
