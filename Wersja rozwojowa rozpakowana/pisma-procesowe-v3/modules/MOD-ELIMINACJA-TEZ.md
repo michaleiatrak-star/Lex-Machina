@@ -113,6 +113,33 @@ DECYZJA: ŻĄDANIE ZASADNE z ⚠️ na P2 → S2 (art. 23¹ §1 KP) jako ewentua
 
 ---
 
+## ET-2K — KOMPLETNOŚĆ ŻĄDAŃ (krok obowiązkowy w piśmie z żądaniem)
+
+ET-1 i ET-2 usuwają żądania bez podstawy. ET-2K pilnuje drugiej strony: żądania, które się należy, a którego nikt
+nie zgłosił. Bez stałej listy ten sam pozew raz obejmował odsetki i rekompensatę, a raz nie (pomiar 2026-12-26).
+
+```
+KROK 1  view JUR:pisma-zadania-uboczne → lista żądań ubocznych i wniosków dla tego rodzaju pisma.
+        Inna jurysdykcja albo rodzaj pisma bez listy: ustal pozycje z przepisów tej procedury.
+KROK 2  Per każda pozycja: przesłanki ↔ fakty F-nn (jak w ET-2), kwota z działaniem, wpływ na wartość sporu i opłatę.
+KROK 3  Decyzja — jedna z trzech, zawsze z konkretnym powodem:
+        ZGŁASZAM     przesłanki wynikają z akt
+        POMIJAM      brak przesłanki (wskaż której) albo zgłoszenie szkodzi stronie (wskaż jak)
+        DO DECYZJI   zależy od woli strony albo od faktu, którego nie ma w aktach
+```
+
+| Pozycja | Przesłanki i fakty | Kwota | Decyzja | Powód |
+|---|---|---|---|---|
+
+⛔ „Nie wymieniono w poleceniu”, „mała kwota”, „przedwczesne” bez wskazania przesłanki to nie powody pominięcia.
+⛔ Polecenie „nie zadawaj pytań” albo „przyjmij założenia”: pozycja DO DECYZJI, której przesłanki wynikają z akt,
+   wchodzi do pisma jako ZGŁASZAM. W odpowiedzi (poza pismem) napisz, że to założenie, ile wynosi i jak ją usunąć.
+   Gdy brakuje faktu, pozycji nie zgłaszaj i nie wpisuj pustego pola; podaj ją w odpowiedzi jako możliwą.
+⛔ Żądania, które użytkownik wykluczył, nie zgłaszaj.
+Kolejne kroki nie zmieniają decyzji z tabeli bez nowego faktu, przepisu albo uwagi recenzenta.
+
+---
+
 ## ET-3 — WERYFIKACJA PRZEPISÓW Z MATERIAŁU DOWODOWEGO
 
 ```
@@ -182,6 +209,9 @@ RAPORT ELIMINACJI TEZ I WERYFIKACJI PRZEPISÓW
      Powód eliminacji: [brak przepisu / przesłanki niespełnione / przepis uchylony]
      Rekomendacja: [jak zastąpić / czego szukać / co dostarczyć]
 
+KOMPLETNOŚĆ ŻĄDAŃ (ET-2K):
+  [tabela: pozycja | przesłanki i fakty | kwota | ZGŁASZAM / POMIJAM / DO DECYZJI | powód]
+
 KOREKTY PRZEPISÓW Z MATERIAŁU:
   ⚠️ Dokument [D-nn, str. X] cytuje: art. [błędny]
      Prawidłowy przepis: art. [skorygowany] (Dz. U. z RRRR r. poz. N) — zapis: JUR:format-cytowania
@@ -236,6 +266,7 @@ Per każde żądanie z petitum:
 □ ET-Q2: Per każda przesłanka: subsumpcja F-nn ↔ P[n] wykonana?
 □ ET-Q2: Wynik: ✅ / ⚠️ / ⛔ ustalony i raport ET-4 wygenerowany?
 □ ET-Q3: Przepisy z dokumentów strony zweryfikowane (nie przepisane)?
+□ ET-2K: Każda pozycja listy żądań ubocznych i wniosków ma decyzję z powodem?
 
 Per każdy przepis w piśmie:
 □ Pochodzi z ISAP (nie z pamięci, nie z dokumentu bez weryfikacji)?

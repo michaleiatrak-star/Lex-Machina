@@ -740,7 +740,9 @@ export function zmianaArtykuluZNoweli(tekst, numer, ogloszono, tytul = "", tekst
   const rdzen = bezOdstepow(rdzenTytulu(tytul));
   let artNoweli = null, cialo = "", przezJednostke = [];
   for (const [i, h] of naglowki.entries()) {
-    const c = t.slice(h.od, naglowki[i + 1]?.od ?? t.length);
+    // Bez własnego nagłówka: „Art. 109.” ustawy, która odsyła do KPC, to jej przepis, a nie zmiana art. 109 KPC
+    // (DU/2026/1003, 2026-12-26: fałszywe „tresc NIEAKTUALNA”).
+    const c = t.slice(h.od, naglowki[i + 1]?.od ?? t.length).replace(/^\s*Art\.\s*\d+\.\s/, "");
     if (rdzen && !bezOdstepow(c.slice(0, 600)).includes(rdzen)) continue;
     // Rozpoznany akt (tytuł w pierwszym zdaniu): także zmiana całego działu, która nie wymienia artykułu.
     przezJednostke = rdzen ? zmianyPrzezJednostke(c, numer, tekstTj) : [];

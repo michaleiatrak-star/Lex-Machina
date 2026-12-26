@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-moduly-v1
-version: "1.14"
+version: "1.17"
 type: library
 entrypoint: SKILL.md
 compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"
@@ -9,7 +9,10 @@ dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.14 (2026-12-25): Łącznik ISAP: indeks górny z druku PDF i uchylenie całego działu noweli (art. 576¹ k.c.); art. 385⁵ § 1¹ k.c. w audycie umów
+  Wersja bieżąca: 1.17 (2026-12-26): MOD-FAKTY: założenie zamiast pustego pola przy poleceniu „przyjmij założenia”; ZADANIA-UBOCZNE: art. 5 UTH a status wierzyciela
+  1.16 (2026-12-26): ZADANIA-UBOCZNE: zakres porównania KPC z ustawami zmieniającymi
+  1.15 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
+  1.14 (2026-12-25): Łącznik ISAP: indeks górny z druku PDF i uchylenie całego działu noweli (art. 576¹ k.c.); art. 385⁵ § 1¹ k.c. w audycie umów
   1.13 (2026-12-25): MOD-OPLATY wczytywany przy pozwie i środkach zaskarżenia; zasada doliczania do WPS odsetek od innej kwoty niż dochodzona (art. 19-21 KPC, SN II CZ 13/10)
   1.12 (2026-12-25): Nowe moduly: badania kliniczne (Dz.U. 2026 poz. 2) oraz egzamin osmoklasisty, matura i egzamin zawodowy; odsetki a wartosc przedmiotu sporu (art. 20 KPC); reforma farmaceutyczna UE 2026/2648 i 2026/2649; lacznik EUR-Lex: akt swiezo ogloszony nie jest uchylony, odczyt ze wszystkich kopii Cellar
   1.11 (2026-12-24): Pełny przegląd przepisów z ELI (moduły, mapy, routing, dobór prawa)
@@ -20,9 +23,6 @@ changelog: |
   1.6 (2026-12-22): rejestr zmian B2B: kary KSeF od 2028-01-01 (Dz.U. 2026 poz. 1745, dotąd jako projekt — druk 3245)
   1.5 (2026-12-22): KPK 2026/1600 w mocy od 2026-12-18 (znacznik [OD] zdjęty)
   1.3 (2026-12-19): wzory-urzedowe: rejestry urzędów ZUS (319), KRUS (132), KAS (365), MS (251), BIZNES (1487), EJUSTICE (100) z proweniencją (strona, plik, SHA-256), dziedziną DR i indeksami kategorii indeks-<URZĄD>.md; ograniczenia źródeł w WZORY-URZEDOWE.md
-  1.2 (2026-12-19): mod-J22-kc-umowy-nazwane (checklista redakcji umów nazwanych KC, t.j. 2026/795); wzory-urzedowe: WZORY-URZEDOWE.md i rejestr DU.json (796 wzorów z rozporządzeń, proweniencja PDF/ELI, odcisk zmian)
-  1.1 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 — znaczniki [OD] zamienione w PRAWO-PL-WALIDACJA, przesłuchanie świadków, SZABLONY-PODSTAWY (zmienione artykuły poza zakresem tych plików)
-  1.0 (2026-12-16): pakiet utworzony — druga część warstwy prawa polskiego (limit 200 plików na skill w prawo-polskie-v2); moduły wydzielane z narzędzi wykonawczych (migracja jurysdykcji E4).
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`.
