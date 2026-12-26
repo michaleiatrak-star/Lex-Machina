@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.75"
+version: "5.76"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -482,6 +482,7 @@ KROK ET: Eliminacja tez i weryfikacja przepisów
            (subsumpcja — per każda przesłanka osobno)
   → ET-Q3: Czy przepisy z materiału dowodowego są PRAWIDŁOWE?
            (nie przepisuj — weryfikuj samodzielnie)
+  → ET-2K: KOMPLETNOŚĆ ŻĄDAŃ — każda pozycja z JUR:pisma-zadania-uboczne: ZGŁASZAM / POMIJAM / DO DECYZJI + powód
   → Raport ET-4: ZATWIERDZONE / EWENTUALNE / WYELIMINOWANE
 
   WYNIK:

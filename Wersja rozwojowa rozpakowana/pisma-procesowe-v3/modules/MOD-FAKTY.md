@@ -109,6 +109,10 @@ JEŚLI wystąpiło choćby jedno ⛔ FIKCJA:
 Reguła: fakty nieznane → oznacz `⬛ [UZUPEŁNIJ: opis brakującego faktu]`.
 Nigdy nie uzupełniaj ⬛ domysłem.
 
+Test potrzeby ⬛: pole zostaje tylko wtedy, gdy bez tej danej brakuje przesłanki roszczenia, dowodu na fakt sporny
+albo wymogu formalnego pisma. W innym wypadku usuń zdanie i nie dodawaj pola: puste miejsce, którego nikt nie
+wymaga, wskazuje przeciwnikowi lukę. Dotyczy też poprawek po recenzji.
+
 ---
 
 ## FORMAT RAPORTU MOD-FAKTY
