@@ -103,6 +103,22 @@ Potwierdź: „tak, generuj" — lub wskaż co poprawić.
 Wyjątek: „tryb express" / „zrób bez pytania" → generuj, ale dodaj nagłówek
 `[DRAFT — DO WERYFIKACJI]`.
 
+### KROK 6 — NOTATKA DO PROJEKTU (osobny dokument wewnętrzny)
+
+Gdy klient podał założenia lub życzenia, do umowy dołącz krótką notatkę (1–2 strony), której nie
+przekazuje się drugiej stronie:
+
+1. **Życzenia klienta:** tabela `Życzenie | Co jest w umowie | Dlaczego`. Wiersz dla KAŻDEGO życzenia,
+   także spełnionego dosłownie. Życzenia, którego prawo nie pozwala zapisać, nie wpisuj do umowy
+   i nie pomijaj milcząco: wpisz **skuteczny odpowiednik o tym samym celu** i w jednym–dwóch
+   zdaniach wyjaśnij, dlaczego dosłowny zapis nie zadziała.
+2. **Założenia do potwierdzenia:** wartości i rozwiązania, których klient nie podał, a które stoją
+   w umowie.
+3. **Przed podpisaniem:** dane do uzupełnienia, wymagana forma i załączniki, zgody osób trzecich
+   (np. małżonka, właściciela, organu spółki), zabezpieczenia do ustanowienia, kwestie podatkowe.
+
+W treści umowy nie ma śladu notatki: żadnych uzasadnień, wariantów ani uwag dla klienta.
+
 ### Disclaimer
 
 Na końcu wiadomości (nie w treści umowy!) — jedna linijka:

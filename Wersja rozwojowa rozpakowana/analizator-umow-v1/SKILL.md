@@ -330,7 +330,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 
 | Sygnał od użytkownika | Workflow | Essentialia z |
 |---|---|---|
-| *„wygeneruj/napisz/przygotuj umowę [typ]"* | `workflows/generator-umowy.md` | moduły G/H/I/J0–J10/MA (routing jak w analizie) |
+| *„wygeneruj/napisz/przygotuj umowę [typ]"* | `workflows/generator-umowy.md` | moduły G/H/I/J0–J10/MA (routing jak w analizie); notatka do projektu — KROK 6 |
 | *„wygeneruj/napisz regulamin [sklepu/SaaS/usług]"* | `workflows/generator-regulaminu.md` | `JUR:umowy-essentialia-regulaminy-i-korporacyjne § 1` + `JUR:umowy-shared-abusive-clauses` |
 | *„wygeneruj statut/umowę spółki"* | `workflows/generator-dokumentow-korporacyjnych.md` (Ścieżka A) | `JUR:umowy-fa-founders-dokumenty-zalozycielskie` (J20.5) |
 | *„przygotuj uchwałę/protokół zgromadzenia/zarządu"* | `workflows/generator-dokumentow-korporacyjnych.md` (Ścieżka B) | `JUR:umowy-essentialia-regulaminy-i-korporacyjne § 2` |
@@ -374,6 +374,7 @@ pliku) obowiązują generowanie identycznie jak analizę — bez wyjątku.
 | *„czy mogę to podpisać"*, *„szybki rzut oka"*, *„triage"* | `workflows/triage-szybki.md` | Szybszy filtr 🟢/🟡/🔴 PRZED decyzją o głębokości F.1/F.1-LITE/F.2 (FAZA 0) — nie zastępuje ich, poprzedza |
 | *„ocena drugiej strony"*, *„co mogą zarzucić"*, *„devil's advocate"*, *„red team"* | `workflows/ocena-drugiej-strony.md` | Komplementarny do Modułu D (audyt ryzyk z perspektywy KLIENTA) — ten patrzy z perspektywy OPONENTA |
 | *„popraw § X"*, wklejony fragment do korekty, przerwanie szerszego workflow dla jednej poprawki | `workflows/popraw-fragment.md` | Ustandaryzowana wersja Trybu 4 (UZUPEŁNIENIE) z E.1 `mod-core-checklist.md` dla POJEDYNCZEGO fragmentu |
+| *„popraw tę umowę"*, *„skoryguj umowę w interesie…"*, *„nanieś poprawki i daj pełny tekst"* | `workflows/korekta-umowy.md` | TRYB 2 dla CAŁEJ umowy: pełny czysty tekst i osobny wewnętrzny wykaz zmian; CAL-GATE przed redakcją |
 
 ---
 
