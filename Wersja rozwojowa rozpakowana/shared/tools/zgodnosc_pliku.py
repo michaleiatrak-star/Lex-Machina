@@ -55,7 +55,7 @@ DATA_SLOWNA = re.compile(r"(?<!\d)(\d{1,2})\s+(" + "|".join(MIESIACE) + r")\s+(\
 DATA_ISO = re.compile(r"(?<![\d-])(\d{4})-(\d{2})-(\d{2})(?![\d-])")
 
 # Także jako nagłówek markdown: „## ZAŁĄCZNIKI” dawało 0 załączników w projekcie i odrzucało zgodny plik.
-NAGLOWEK_ZALACZNIKOW = re.compile(r"^\s*(?:#{1,6}\s+)?(?:\*\*)?\s*za[łl]ącznik(?:i|ów)?\s*(?:\*\*)?\s*:?\s*(?:\*\*)?\s*$", re.IGNORECASE)
+NAGLOWEK_ZALACZNIKOW = re.compile(r"^\s*(?:#{1,6}\s+)?(?:\*\*)*\s*za[łl]ącznik(?:i|ów)?\s*(?:\*\*)*\s*:?\s*(?:\*\*)*\s*$", re.IGNORECASE)
 POZYCJA = re.compile(r"^\s*(?:(\d+)\s*[.)]|[-–•*])\s+(.+?)\s*$")
 ODWOLANIE = re.compile(r"\bzał(?:ącznik(?:i|u|iem|a)?|\.)\s*(?:nr\.?\s*)?(\d+)", re.IGNORECASE)
 
@@ -114,7 +114,7 @@ def rachunki(tekst):
 
 
 def spis_zalacznikow(tekst):
-    """(pozycje [(numer|None, opis)], tekst bez spisu). Spis = lista pod nagłówkiem „Załączniki”."""
+    """(pozycje [(numer|None, opis)], tekst bez spisu). Spis = lista pod pierwszym nagłówkiem „Załączniki”, który ją ma."""
     linie = tekst.splitlines()
     for i, linia in enumerate(linie):
         if NAGLOWEK_ZALACZNIKOW.match(linia):
@@ -130,7 +130,9 @@ def spis_zalacznikow(tekst):
                     break
                 pozycje.append((int(m.group(1)) if m.group(1) else None, m.group(2)))
                 j += 1
-            return pozycje, "\n".join(linie[:i] + linie[j:])
+            # Kolumna tabeli „Załącznik” nie ma pod sobą listy: spis jest dalej.
+            if pozycje:
+                return pozycje, "\n".join(linie[:i] + linie[j:])
     return [], tekst
 
 
