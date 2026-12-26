@@ -96,6 +96,36 @@ class Zgodnosc(unittest.TestCase):
                                     "--plik", plik], capture_output=True, text=True)
         self.assertEqual(wynik.returncode, 0, wynik.stdout + wynik.stderr)
 
+    def test_kolumna_zalacznik_w_tabeli_dowodow_nie_jest_spisem(self):
+        # Kolumna „Załącznik” w wykazie dowodów zasłaniała spis pod pismem: „w projekcie 2, w pliku 0”.
+        import docx
+        wiersze = [("Lp.", "Dowód", "Załącznik"), ("1", "umowa", "nr 1"), ("2", "wezwanie", "nr 2")]
+        with tempfile.TemporaryDirectory() as tmp:
+            projekt = os.path.join(tmp, "projekt.md")
+            tresc, spis = PROJEKT.split("Załączniki:")
+            with open(projekt, "w", encoding="utf-8") as f:
+                f.write(tresc + "| " + " |\n| ".join(" | ".join(w) for w in wiersze) + " |\n\n**Załączniki:**" + spis)
+            d = docx.Document()
+            for linia in tresc.split("\n"):
+                d.add_paragraph(linia)
+            tabela = d.add_table(rows=0, cols=3)
+            for w in wiersze:
+                for komorka, tekst in zip(tabela.add_row().cells, w):
+                    komorka.text = tekst
+            for linia in ("Załączniki:" + spis).split("\n"):
+                d.add_paragraph(linia)
+            plik = os.path.join(tmp, "pismo.docx")
+            d.save(plik)
+            wynik = subprocess.run([sys.executable, os.path.join(_TU, "zgodnosc_pliku.py"), "--projekt", projekt,
+                                    "--plik", plik], capture_output=True, text=True)
+        self.assertEqual(wynik.returncode, 0, wynik.stdout + wynik.stderr)
+
+    def test_naglowek_bez_listy_nie_zaslania_spisu(self):
+        pozycje, reszta = z.spis_zalacznikow("Załącznik\nnr 1\n\n**Załączniki:****\n1. umowa\n2. faktura\n")
+        self.assertEqual(pozycje, [(1, "umowa"), (2, "faktura")])
+        self.assertIn("nr 1", reszta)
+        self.assertEqual(z.spis_zalacznikow("Załącznik\nnr 1\n")[0], [])
+
     def test_self_test(self):
         self.assertEqual(z.self_test(), 0)
 
