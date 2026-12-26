@@ -1,6 +1,6 @@
 {
  "opis": "Stan przeglądu tekstów jednolitych (audit_tj_inventory.py --stan). ostatni_przeglad: dzień ostatniego zakończonego przeglądu; następny przyrostowy obejmuje t.j. ogłoszone od tego dnia włącznie. Zapis tylko po przebiegu bez błędu API. tytuly: pamięć metryk numerów powołanych w korpusie (pusta = najbliższy przebieg pełny).",
- "ostatni_przeglad": "2026-12-25",
+ "ostatni_przeglad": "2026-12-26",
  "historia": [
   {
    "od": null,
@@ -38,6 +38,14 @@
   {
    "od": "2026-12-23",
    "do": "2026-12-25",
+   "tryb": "przyrostowy",
+   "nowe_tj": [],
+   "naprawione": 0,
+   "nieaktualne_przed_naprawa": 0
+  },
+  {
+   "od": "2026-12-25",
+   "do": "2026-12-26",
    "tryb": "przyrostowy",
    "nowe_tj": [],
    "naprawione": 0,
@@ -882,6 +890,7 @@
   "2022/1618": "Obwieszczenie Ministra Zdrowia z dnia 11 lipca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie zakresu znajomości języka polskiego niezbędnej do wykonywania zawodu fizjoterapeuty oraz egzaminu ze znajomości języka polskiego",
   "2022/1621": "Obwieszczenie Ministra Zdrowia z dnia 11 lipca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie odbywania praktyki w aptece przez technika farmaceutycznego",
   "2022/164": "Obwieszczenie Ministra Klimatu i Środowiska z dnia 14 grudnia 2021 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Energii w sprawie rodzajów programów i projektów przeznaczonych do realizacji w ramach Krajowego systemu zielonych inwestycji",
+  "2022/1644": "Rozporządzenie Ministra Edukacji i Nauki z dnia 1 sierpnia 2022 r. w sprawie egzaminu maturalnego",
   "2022/165": "Obwieszczenie Ministra Zdrowia z dnia 24 listopada 2021 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie badań psychologicznych osób ubiegających się o uprawnienia do kierowania pojazdami, kierowców oraz osób wykonujących pracę na stanowisku kierowcy",
   "2022/1670": "Obwieszczenie Ministra Rozwoju i Technologii z dnia 12 lipca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rozwoju w sprawie standardów technicznych wykonywania geodezyjnych pomiarów sytuacyjnych i wysokościowych oraz opracowywania i przekazywania wyników tych pomiarów do państwowego zasobu geodezyjnego i kartograficznego",
   "2022/1679": "Obwieszczenie Ministra Rozwoju i Technologii z dnia 12 lipca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rozwoju w sprawie szczegółowego zakresu i formy projektu budowlanego",

@@ -1307,12 +1307,6 @@
   "zmienione": 0,
   "wiersze": 0
  },
- "DU/2025/34": {
-  "poprzedni": "DU/2024/325",
-  "data": "2026-12-22",
-  "zmienione": 5,
-  "wiersze": 0
- },
  "DU/2025/428": {
   "poprzedni": "DU/2023/190",
   "data": "2026-12-22",
@@ -1461,12 +1455,6 @@
   "zmienione": 12,
   "wiersze": 0
  },
- "DU/2025/894": {
-  "poprzedni": null,
-  "data": "2026-12-22",
-  "zmienione": 0,
-  "wiersze": 0
- },
  "DU/2025/942": {
   "poprzedni": null,
   "data": "2026-12-22",
@@ -1583,12 +1571,6 @@
   "zmienione": 48,
   "wiersze": 35,
   "odczyt": "calosc"
- },
- "DU/2026/1270": {
-  "poprzedni": null,
-  "data": "2026-12-22",
-  "zmienione": 0,
-  "wiersze": 0
  },
  "DU/2026/1274": {
   "poprzedni": "DU/2021/2117",
@@ -2396,12 +2378,6 @@
   "poprzedni": "DU/2024/390",
   "data": "2026-12-22",
   "zmienione": 13,
-  "wiersze": 0
- },
- "DU/2026/815": {
-  "poprzedni": null,
-  "data": "2026-12-22",
-  "zmienione": 0,
   "wiersze": 0
  },
  "DU/2026/820": {
