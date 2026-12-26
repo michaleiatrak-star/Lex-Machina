@@ -113,6 +113,11 @@ Test potrzeby ⬛: pole zostaje tylko wtedy, gdy bez tej danej brakuje przesłan
 albo wymogu formalnego pisma. W innym wypadku usuń zdanie i nie dodawaj pola: puste miejsce, którego nikt nie
 wymaga, wskazuje przeciwnikowi lukę. Dotyczy też poprawek po recenzji.
 
+Polecenie „przyjmij założenia” albo „nie zadawaj pytań”: okoliczność, którą strona zna, a od której zależy żądanie
+(np. status przedsiębiorcy, brak dalszych wpłat), wpisz jako twierdzenie zamiast ⬛, a w odpowiedzi poza pismem
+wymień ją jako założenie do potwierdzenia przed podpisaniem, ze skutkiem, gdy jest nieprawdziwa. Nie dotyczy
+numerów, dat, kwot, treści dokumentów ani okoliczności sprzecznych z aktami: tych nie zakładaj.
+
 ---
 
 ## FORMAT RAPORTU MOD-FAKTY

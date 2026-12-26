@@ -1,6 +1,8 @@
 # CHANGELOG — prawo-polskie-moduly-v1
 
 ## 1.4 (2026-12-19)
+- 1.17 (2026-12-26): MOD-FAKTY: założenie zamiast pustego pola przy poleceniu „przyjmij założenia”; ZADANIA-UBOCZNE: art. 5 UTH a status wierzyciela
+- 1.16 (2026-12-26): ZADANIA-UBOCZNE: zakres porównania KPC z ustawami zmieniającymi
 - 1.15 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
 - 1.14 (2026-12-25): Łącznik ISAP: indeks górny z druku PDF i uchylenie całego działu noweli (art. 576¹ k.c.); art. 385⁵ § 1¹ k.c. w audycie umów
 - 1.13 (2026-12-25): MOD-OPLATY wczytywany przy pozwie i środkach zaskarżenia; zasada doliczania do WPS odsetek od innej kwoty niż dochodzona (art. 19-21 KPC, SN II CZ 13/10)

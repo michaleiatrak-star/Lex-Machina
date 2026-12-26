@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.213"
+version: "6.216"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,10 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.213 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
+  Wersja bieżąca: 6.216 (2026-12-26): MOD-FAKTY: założenie zamiast pustego pola przy poleceniu „przyjmij założenia”; ZADANIA-UBOCZNE: art. 5 UTH a status wierzyciela
+  6.215 (2026-12-26): ZADANIA-UBOCZNE: zakres porównania KPC z ustawami zmieniającymi
+  6.214 (2026-12-26): ISAP: własny artykuł ustawy ogłoszonej po t.j. o numerze pytanego przepisu nie jest jego zmianą (DU/2026/1003 a art. 109 KPC)
+  6.213 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
   6.212 (2026-12-25): Łącznik EUR-Lex: ostrzeżenie o akcie uchylonym, który CELLAR oznacza jeszcze jako obowiązujący (dyrektywa 2008/48/WE od 20.11.2026, 85/374/EWG od 9.12.2026); tekst uchylonego aktu nie wychodzi bez ostrzeżenia
   6.211 (2026-12-25): Łącznik ISAP: indeks górny z druku PDF i uchylenie całego działu noweli (art. 576¹ k.c.); art. 385⁵ § 1¹ k.c. w audycie umów
   6.210 (2026-12-25): Nowe moduly: badania kliniczne (Dz.U. 2026 poz. 2) oraz egzamin osmoklasisty, matura i egzamin zawodowy; odsetki a wartosc przedmiotu sporu (art. 20 KPC); reforma farmaceutyczna UE 2026/2648 i 2026/2649; lacznik EUR-Lex: akt swiezo ogloszony nie jest uchylony, odczyt ze wszystkich kopii Cellar
@@ -22,9 +25,6 @@ changelog: |
   6.204 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
   6.203 (2026-12-23): 2026/1762 (CIT art. 17: porty) [OD 2027-01-01]; odczyt W-4 2026/1726, 1728, 1762; 2025/1669 [OD 2027-04-02] w PrUpad; Komisja Heraldyczna t.j. 2026/1767
   6.202 (2026-12-23): automatyczna aktualizacja numerów t.j. z ELI 2026-12-23: Ministra Spraw Wewnętrznych i Administracji w sprawie powołania Komisji Heraldyc 2022/1400 → 2026/1767; o Służbie Ochrony Państwa 2025/34 → 2026/1761 (sam numer t.j.; treść przepisów nie porównywana)
-  6.201 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
-  6.200 (2026-12-23): Zmiany po t.j. odnotowane w nagłówkach: 2026/1077, 2026/1605, 2026/1728 (ELI 2026-12-23)
-  6.199 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

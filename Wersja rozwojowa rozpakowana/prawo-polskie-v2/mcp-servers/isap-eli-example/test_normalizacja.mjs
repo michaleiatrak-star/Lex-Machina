@@ -442,3 +442,10 @@ import { kolizjeArtykulu, idArtykuluIndeksu, kluczTytulu } from "./isap-eli-mcp-
   assert.strictEqual(zmianaArtykuluZNoweli(NN, "576^1", "2022-11-17", "Kodeks cywilny", KC).zmiany.at(-1).cala_jednostka, "nowe_brzmienie", "uchylony i nadany na nowo: nie „uchylony”");
   assert.strictEqual(zmianaArtykuluZNoweli(NN, "576^4", "2022-11-17", "Kodeks cywilny", KC).zmiany.at(-1).cala_jednostka, "uchylenie");
   console.log("OK: indeks górny z druku PDF, listy i zakresy artykułów, uchylenie całego działu (art. 576¹ k.c.)"); }
+
+// Własny artykuł ustawy ogłoszonej po t.j. o tym samym numerze co pytany, odsyłający do pytanego aktu (DU/2026/1003 a art. 109 k.p.c.).
+{ const { zmianaArtykuluZNoweli } = await import("./isap-eli-mcp-server.js");
+  const N = "Art. 1. Ustawa określa zasady.\nArt. 2. 1. Do odwołania stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.\nArt. 3. W ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego w art. 5 uchyla się § 2.\nArt. 4. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.\n";
+  assert.strictEqual(zmianaArtykuluZNoweli(N, "2", "2026-07-27", "Kodeks postępowania cywilnego"), null, "własny art. 2 to nie zmiana art. 2 k.p.c.");
+  assert.strictEqual(zmianaArtykuluZNoweli(N, "5", "2026-07-27", "Kodeks postępowania cywilnego").artykul_noweli, "3");
+  console.log("OK: własny artykuł noweli o numerze pytanego przepisu nie jest jego zmianą"); }
