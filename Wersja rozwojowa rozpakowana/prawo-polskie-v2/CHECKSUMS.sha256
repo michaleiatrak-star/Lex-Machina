@@ -2,11 +2,11 @@
 6253be0043954c57e488b901bca7bd6d99380d324a38610baa0db18b6d0f37a4  ./NOTICE
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 5cf3ec645e7d8bf2fc4022ed4661a4c90c33d3f1db4a058fc6b1d21f391a855d  ./ROUTING-MAP.md
-eb03ce8efaa856278db0089ffb985968eaa8d368c0312d69fa352a5fad210e28  ./SKILL.md
+5d72c1c9d50ef7d374aa5fa69cd816f10ba9a6e4c7bf8ddef6c85b8c056a0a74  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 b72f653fa14c2a69e6af7532c40b324adad5b77f363faf378f4d42af1d636747  ./krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md
-a35e85608f0d6cf85c8b4f462081d46dd52af12c29e2b5fd71d0008c7c99c144  ./krajowe/analizator-umow-v1/references/generator/essentialia-regulaminy-i-korporacyjne.md
+10ce52f896319f3ebcadea2b2499aebe502daf5af89dcfdfe5c04054a257490c  ./krajowe/analizator-umow-v1/references/generator/essentialia-regulaminy-i-korporacyjne.md
 9220e4bffa6fe448afa36783992a108cf5118d88a31ddc2d4e4af64ee7a2eb39  ./krajowe/analizator-umow-v1/references/mod-FA-founders-dokumenty-zalozycielskie.md
 fbfcb6d2a218e4f95a04f90de0316ca9cf77575bdde7e1554c5c85f8f4b3f083  ./krajowe/analizator-umow-v1/references/mod-J0-routing.md
 83fe123466f2717710a8925c18b503f69daf5058cf44654388d4a631fa7b2210  ./krajowe/analizator-umow-v1/references/mod-J10-ubezpieczenia.md
@@ -180,5 +180,5 @@ f516617dbeb8440625f4253f69a16d82523f778d35cfd8a4f3f867088f92fd3e  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-d10ad60af926a244b6129d1be28ea14b4adf8bc0ddf0524c03b4e2579a317f32  ./references/CHANGELOG.md
+84191278a4699f3cd73479cc5b07cbd4fa974f7af3066785d95efece5938c97e  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

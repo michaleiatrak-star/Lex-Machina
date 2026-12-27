@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.218"
+version: "6.219"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
