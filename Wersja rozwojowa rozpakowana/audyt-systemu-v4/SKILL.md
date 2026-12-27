@@ -1381,4 +1381,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.327 | Ostatnia aktualizacja: 2026-12-25 (Inspekcja 2026-12-25). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.328 | Ostatnia aktualizacja: 2026-12-27 (wzory urzędowe: uchylone upoważnienia). Stopkę aktualizuj razem z polem `version`.*
