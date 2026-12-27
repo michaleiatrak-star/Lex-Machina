@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-proste-v2
 
+- 2.51 (2026-12-27): Uwagi z ocen pism: najem w interesie wynajmującego, korekta umowy IT, numer rachunku i rekompensata w wezwaniu, sprzeciw SPA-7 (KC, KPC, PrAut, UTH, charakterystyka energetyczna; ELI 2026-12-27)
 - 2.50 (2026-12-27): Reklamacja bez odpowiedzi lub po odmowie jako osobny wariant (pismo nie otwiera nowego terminu, daty kalendarzowe, najmocniejszy argument na początku); wypowiedzenie z powodu zaległości: próg wykazany już w dniu uprzedzenia
 - 2.49 (2026-12-27): Umowy: lista typowych luk przed zamknięciem projektu, pozostałe ryzyka w wykazie, kontrola pod osobnym nagłówkiem; pisma proste: dane spółki i podpis (art. 206 KSH, ELI 2026-12-27), dowody we wniosku, założenia i sposób wniesienia w części roboczej
 - 2.48 (2026-12-27): Wezwanie: odpowiedź na każdy powód zwłoki podany przez dłużnika, kontrola numeru rachunku

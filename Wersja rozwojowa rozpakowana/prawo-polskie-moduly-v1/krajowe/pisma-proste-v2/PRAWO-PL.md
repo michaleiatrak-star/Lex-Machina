@@ -98,7 +98,8 @@ tylko art. 5 ust. 2, nie art. 14–15); KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j
 
 - Rekompensata za koszty odzyskiwania należności (art. 10 ust. 1 u.p.n.o.): przysługuje od dłużnika bez wezwania, od dnia nabycia
   uprawnienia do odsetek z art. 7 ust. 1 lub art. 8 ust. 1; progi 40/70/100 euro — `JUR:pisma-proste-spe-ostateczne-podstawy`.
-  Przysługuje od transakcji handlowej (art. 10 ust. 3); roszczenie nie może być zbyte (art. 10 ust. 4); ponadto zwrot uzasadnionych
+  Przysługuje od transakcji handlowej (art. 10 ust. 3), a przy umówionej zapłacie w częściach od każdej niezapłaconej części
+  (art. 11 ust. 2 pkt 2): przy kilku fakturach podaj w wezwaniu, że każda dokumentuje odrębną transakcję albo część, i powołaj ten przepis; roszczenie nie może być zbyte (art. 10 ust. 4); ponadto zwrot uzasadnionych
   kosztów odzyskiwania przewyższających tę kwotę (art. 10 ust. 2).
 - Kurs przeliczenia: średni kurs euro NBP z ostatniego dnia roboczego miesiąca poprzedzającego miesiąc, w którym świadczenie stało się
   wymagalne (art. 10 ust. 1a u.p.n.o.).

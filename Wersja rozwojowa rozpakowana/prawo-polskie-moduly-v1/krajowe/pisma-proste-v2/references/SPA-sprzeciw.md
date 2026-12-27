@@ -97,7 +97,7 @@ Załączniki:
 
 ---
 
-## ZARZUTY — JAK JE UKŁADAĆ (SPA-1…SPA-6)
+## ZARZUTY — JAK JE UKŁADAĆ (SPA-1…SPA-7)
 
 - **SPA-1. Każda część żądania ma swój zarzut.** Rozbij żądanie na części (okres, faktura, odsetki) i przy każdej
   wskaż zarzut główny i ewentualny. Gdy zarzut szczególny obejmuje tylko część kwoty, napisz wprost, które zarzuty
@@ -115,10 +115,16 @@ Załączniki:
   i porównaj z dniem wniesienia pozwu. Gdy termin dłuższy jeszcze nie minął, zarzut zależy od kwalifikacji umowy:
   uzasadnij ją faktami i uprzedź klienta o ryzyku.
 - **SPA-5. Zachowanie terminu widać z pisma.** Po dacie doręczenia podaj ostatni dzień terminu; gdy przypada w sobotę
-  albo dzień wolny, wskaż przesunięcie (art. 115 KC w zw. z art. 165 § 1 KPC).
+  albo dzień wolny, wymień każdy pominięty dzień i wskaż przesunięcie (art. 115 KC w zw. z art. 165 § 1 KPC).
 - **SPA-6. Fakt, z którego wynika zarzut, podaj w całości.** Przy wypowiedzeniu: dzień, okres wypowiedzenia i jego podstawa,
   dzień końcowy; przy zapłacie: dzień, kwota i czego dotyczyła. Zarzuty z umowy ze zbywcą stawiaj nabywcy
   wierzytelności z powołaniem art. 513 § 1 KC i podaj, kiedy pozwany dowiedział się o przelewie.
+- **SPA-7. Wnioski, których później nie da się złożyć.** Gdy sprzeciw jest pierwszym pismem pozwanego (nie w EPU), dodaj wniosek
+  o wysłuchanie na rozprawie (art. 148¹ § 3 KPC). W sprawie gospodarczej dodaj wniosek o pominięcie twierdzeń i dowodów,
+  których powód nie powołał w pozwie (art. 458⁵ § 1 i 4 KPC); przy pozwanym konsumencie: art. 458¹⁵ § 1 i 4 KPC.
+  Sprawdź, czy tryb wynika z akt; nie wpisuj obu podstaw. Klientowi, który nie jest przedsiębiorcą albo prowadzi firmę
+  jako osoba fizyczna, wskaż w odpowiedzi możliwość rozpoznania sprawy bez przepisów o sprawach gospodarczych i termin wniosku
+  (art. 458⁶ KPC: tydzień od doręczenia pouczeń, a bez pouczeń: pierwsze pismo) — wtedy art. 458⁵ KPC nie działa na jego korzyść.
 
 Wniosek o postanowienie stwierdzające utratę mocy nakazu jest dopuszczalny (art. 505 § 3 KPC: „Na wniosek strony”).
 

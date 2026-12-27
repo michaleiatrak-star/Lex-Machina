@@ -69,6 +69,24 @@ Program stworzony przez pracownika w wyniku wykonywania obowiązków — prawa
 majątkowe przysługują pracodawcy, o ile umowa nie stanowi inaczej (art. 74 ust. 3).
 ```
 
+### Korekta umowy IT w interesie zamawiającego
+
+Odczyt z t.j. ELI 2026-12-27: PrAut Dz.U. 2025 poz. 24 (zmiany po t.j.: 2026/1296 i 2026/1477 nie dotyczą tych artykułów), KC Dz.U. 2026 poz. 795.
+
+- **Milczenie przy odbiorze** — art. 55 ust. 4 PrAut: brak zawiadomienia twórcy o przyjęciu, nieprzyjęciu lub uzależnieniu
+  przyjęcia od zmian w 6 miesięcy od dostarczenia utworu = przyjęcie bez zastrzeżeń; „Strony mogą określić inny termin”.
+  Z chwilą przyjęcia wygasają roszczenia z tytułu usterek z art. 55 ust. 1 (ust. 3), dlatego gwarancję umowną zapisz osobno.
+  Art. 77 PrAut nie wyłącza art. 55 dla programów komputerowych.
+- **Wypowiedzenie licencji** — art. 68 ust. 1 PrAut: licencję na czas nieoznaczony twórca może wypowiedzieć, „jeżeli umowa nie stanowi
+  inaczej”; licencja udzielona na okres dłuższy niż 5 lat po ich upływie jest na czas nieoznaczony (ust. 2). Skuteczność całkowitego
+  zakazu wypowiedzenia opisz w wykazie jako sporną i dodaj długi termin wypowiedzenia jako zapis zapasowy.
+- **Chwila przejścia praw** — art. 64 PrAut: przyjęcie utworu, chyba że umowa stanowi inaczej; dla poprawek po odbiorze końcowym
+  wpisz osobną chwilę (np. dostarczenie). Forma pisemna pod rygorem nieważności — art. 53.
+- **Przedawnienie** — art. 646 KC (umowa o dzieło): 2 lata od oddania dzieła, a gdy go nie oddano, od dnia, w którym miało być oddane;
+  dotyczy roszczeń obu stron. Przy umowie o usługi sprawdź art. 750 i 751 KC.
+- **Zakaz przelewu** — art. 509 § 1 KC (zastrzeżenie umowne). Wobec nabywcy działa, gdy pismo stwierdzające wierzytelność zawiera
+  wzmiankę o zakazie albo nabywca o nim wiedział (art. 514 KC).
+
 ### Stopka — podstawa prawna J6
 
 ```

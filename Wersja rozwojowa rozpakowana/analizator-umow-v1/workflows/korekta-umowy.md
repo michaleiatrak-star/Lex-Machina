@@ -39,6 +39,16 @@ Wykonaj CAL-GATE z `SKILL.md` (węzły i krawędzie). Przy korekcie sprawdź imi
 | 7 | Braki | element, bez którego umowa nie chroni klienta (powierzenie danych, poufność, prawa zależne, zasady odbioru, zgoda na podwykonawcę, forma zmian) |
 | 8 | Sprzeczności wewnętrzne | wymóg formy pisemnej obok zgody na zmianę wiadomością |
 
+Umowa o wykonanie oprogramowania lub wdrożenie, gdy klient zamawia, sprawdź dodatkowo:
+- wydanie kodu, dokumentacji i dostępów: termin także po odstąpieniu i po każdym etapie, z karą za zwłokę,
+- milczenie klienta przy odbiorze: umowa mówi, co się dzieje po upływie terminu (wezwanie, dodatkowy termin), i wprost
+  wyłącza domyślne przyjęcie; w wykazie uprzedź o ustawowym terminie na odpowiedź,
+- wada istotna i podstawa odmowy odbioru osobno dla projektu, wykonania i wdrożenia,
+- prawa do poprawek dostarczonych w gwarancji oraz licencja na gotowe elementy zabezpieczona przed wypowiedzeniem,
+- zakaz przelewu wierzytelności bez zgody klienta, szkolenie personelu, próba działania u klienta,
+- krótki termin przedawnienia roszczeń: ostrzeżenie w wykazie.
+Podstawy: `view JUR:umowy-j6-it-przepisy` (sekcja „mod-J6-it-konsorcjum.md”).
+
 Każdą podstawę prawną odczytaj ze źródła (HARD GATE GLOBALNY). Wady z tabeli bez pokrycia
 w tekście nie zgłaszaj.
 
