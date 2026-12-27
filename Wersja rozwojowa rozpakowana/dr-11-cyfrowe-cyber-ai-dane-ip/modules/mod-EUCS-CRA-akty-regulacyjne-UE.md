@@ -31,6 +31,10 @@
   Stosowany od 12.09.2025 (większość przepisów)
   ✅ [VER: eur-lex.europa.eu, 2026-05-31]
 
+- EUCS (europejski program certyfikacji usług chmurowych) — PROJEKT, nieprzyjęty: „has not yet been adopted”
+  (uzasadnienie projektu rozporządzenia COM(2026) 502 z 3.06.2026, odczyt 2026-12-27). Nie powołuj go jako obowiązku ani
+  podstawy; przed użyciem sprawdź w Dz.Urz. UE, czy wydano rozporządzenie wykonawcze
+
 **Weryfikacja:** eur-lex.europa.eu przed każdym cytowaniem.
 
 ## Zakres

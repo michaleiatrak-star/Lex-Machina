@@ -2,16 +2,16 @@
 8cbda2bd655949ce2e8c60bb865b96f6719b519afe2df3845d35254897e4abf0  ./MAPA-AKTOW.md
 972cf2ef83a28f9fccc6dbf8f4fdc3db7dad01c33d28683e56eea61586a39332  ./MAPA-POKRYCIA.md
 6c3d025cebaf55649c653846e434164faad4a8ed618f3489bcc72a53f0447ddc  ./PORTABILITY-MANIFEST.md
-23b327272a3560844d60477c972a0268f8a89424bab5cc28f00104626a8cd679  ./SKILL.md
-2beb090a572ba0feb4962087bec45e3773ecb2044b15ef0722bc4d6f8c28e1e3  ./WZORY-URZEDOWE.md
+230cbd6f9bcc4b0c1a00dd2e11cbda94defcc2c320e530b0ba1d9f798cb01237  ./SKILL.md
+a6db64b0fbf8f5f62a4a8b3792cf08b4351f3853bf32d100bf2e39a8752a4836  ./WZORY-URZEDOWE.md
 d27a6bc6669c2682e6f6b034bae8e340e317cacdd03d8bb5411ab000182eebd0  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 cca3510bac29b3e50ab4d2b6b4dff8012e124bfcd1d5fde9571a189fe108573d  ./modules/mod-AI-Act-framework.md
 17a7f9e13086d7ae69491dec993b229bf627b773f58d363621730f1caf75fdb2  ./modules/mod-DMA-digital-markets-act.md
 27bfaa8027d92d6f25293a3e3bcda959e97d986352583215387eb47dcadd3760  ./modules/mod-DORA-eIDAS-cyfrowe-finanse.md
 87666ebf19b995f762fd45e63fd97786c3af2cf00b6627b7915d66d2d84694f0  ./modules/mod-DSA-digital-services-act.md
-93bbdffd6300de2a9bdf8e3ce8faee0fc3c9ea66ba529e80502d456d645cb56c  ./modules/mod-EUCS-CRA-akty-regulacyjne-UE.md
-4e72ecb1e3a450446290f9a87d9d7734c60959f54b2fe30f6b66aeb4a286ec09  ./modules/mod-KSC-NIS2-cyberbezpieczenstwo-telekom.md
+c0fa2279bf1abd952fa1b3c63650834acd65ae6b56d6e9ea345b0beef07fee3a  ./modules/mod-EUCS-CRA-akty-regulacyjne-UE.md
+7da989a3a0df8b7f0d3fca4df9efc332538912fa0c100930add48fd59a741c64  ./modules/mod-KSC-NIS2-cyberbezpieczenstwo-telekom.md
 54e3bc8abf7a96b4841b6a25c970a7aba39744e5b509d192883793defe402838  ./modules/mod-MiCA-kryptoaktywa.md
 358feefaa24c13a22f657515a4652ae43ce6e689262b47a5aa2acc89ce16e6a9  ./modules/mod-PrAut-media-internet-dobra-osobiste.md
 801b6983c0cbf318ab5513e0427c648f8f1e78d19715e2a9692ae23bb07a8b64  ./modules/mod-PrAut-wlasnosc-intelektualna-IP.md
@@ -30,4 +30,4 @@ d2f999a56777eccd625647ea52792c812ea52ecf45b304b7eb98e1f3efc27a22  ./modules/mod-
 ce3cc8abb976942d3f5061eb0f0ef04a4f1f920cdb58b35817c57febf52275d0  ./modules/mod-ustawa-prawo-wlasnosci-przemyslowej.md
 f8611334933e431dedfd858d6304e4f5a1ae2205dc7bc65cfa22bbfcd80e0469  ./modules/mod-ustawa-uslugi-elektroniczne.md
 bddbe954839752d25402fd7ad74330a59fb7e1045614e71b2c3d22e2419d5c43  ./modules/mod-ustawa-zarzadzanie-danymi-DGA.md
-54f2980dfcfff33869ee3f0eebbaa3606326c731170c8cc72a9e96ae7fc631d5  ./references/CHANGELOG.md
+2167f5999789645b4d26c977126a5abc7515ccff0e2f4adf43b69454a81ca5b3  ./references/CHANGELOG.md

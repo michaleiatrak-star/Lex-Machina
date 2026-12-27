@@ -4552,7 +4552,7 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-02-rozwod-separacja-eksmisja.md": {
-   "data": "2026-12-25",
+   "data": "2026-12-27",
    "mechaniczna": {
     "DU/2026/236": [
      "56",
@@ -4615,7 +4615,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "5d9d0a578d2c",
+   "sha": "f81e15ece52d",
    "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-03-podzial-majatku.md": {
@@ -4875,7 +4875,7 @@
    "wartosci": 15
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-06-rodzice-dzieci-wladza-ozss.md": {
-   "data": "2026-12-25",
+   "data": "2026-12-27",
    "mechaniczna": {
     "DU/2026/236": [
      "1",
@@ -4887,6 +4887,7 @@
      "113_3",
      "113_4",
      "113_6",
+     "2",
      "87",
      "88",
      "89_1",
@@ -4954,7 +4955,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "13401fd6f442",
+   "sha": "90ace3551f32",
    "wartosci": 2
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-07-procedura-dowody-zmiana-danych.md": {
@@ -6606,7 +6607,7 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-egzekucja-windykacja.md": {
-   "data": "2026-12-25",
+   "data": "2026-12-27",
    "mechaniczna": {
     "DU/2024/377": [
      "10",
@@ -6648,6 +6649,7 @@
      "183_1",
      "183_14",
      "19",
+     "209",
      "25",
      "27",
      "28",
@@ -6655,11 +6657,14 @@
      "394",
      "398_22",
      "458_1",
+     "458_15",
+     "458_16",
      "458_2",
      "458_3a",
      "48",
      "480_1",
      "480_2",
+     "480_3",
      "484_1",
      "485",
      "492",
@@ -6710,6 +6715,8 @@
     "DU/2026/795": [
      "10",
      "103",
+     "117",
+     "120",
      "125",
      "13",
      "14",
@@ -6725,6 +6732,7 @@
      "492",
      "493",
      "505",
+     "511",
      "527",
      "54",
      "71",
@@ -6949,7 +6957,7 @@
    },
    "otwarte": 0,
    "porownane": 27,
-   "sha": "cc718566d9be",
+   "sha": "7356bc1620fa",
    "wartosci": 44
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-nieproces-czesc-ogolna.md": {
@@ -7196,7 +7204,7 @@
    "wartosci": 9
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-uzupelnienie-pokrycia-2026.md": {
-   "data": "2026-12-25",
+   "data": "2026-12-27",
    "mechaniczna": {
     "DU/2026/468": [
      "1100",
@@ -7210,6 +7218,8 @@
      "401_1",
      "403",
      "408",
+     "458_14",
+     "458_15",
      "458_6",
      "461",
      "47",
@@ -7364,7 +7374,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "3214010c86aa",
+   "sha": "83fca7dc220c",
    "wartosci": 6
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KRO-opieka-i-kuratela.md": {
@@ -63333,7 +63343,7 @@
    "wartosci": 4
   },
   "dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-EUCS-CRA-akty-regulacyjne-UE.md": {
-   "data": "2026-12-25",
+   "data": "2026-12-27",
    "mechaniczna": {
     "DU/2019/1781": [
      "13",
@@ -63376,11 +63386,11 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "93bbdffd6300",
+   "sha": "c0fa2279bf1a",
    "wartosci": 7
   },
   "dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-KSC-NIS2-cyberbezpieczenstwo-telekom.md": {
-   "data": "2026-12-25",
+   "data": "2026-12-27",
    "mechaniczna": {
     "DU/2019/1781": [
      "1",
@@ -63487,7 +63497,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "4e72ecb1e3a4",
+   "sha": "7da989a3a0df",
    "wartosci": 17
   },
   "dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-MiCA-kryptoaktywa.md": {

@@ -167,9 +167,9 @@ T4 — MAJĄTEK I ALIMENTY:
 T5 — CZYNNIK EMOCJONALNY / ESKALACJA:
   Ryzyko: instrumentalne wykorzystywanie dzieci (konflikt lojalności, ryzyko
   alienacji rodzicielskiej), nadmiar wniosków dowodowych "na wszelki wypadek"
-  (w tym nadmiar świadków — osłabia wiarygodność całej strategii, zob. sekcję
-  ŚWIADKOWIE poniżej), angażowanie osób trzecich jako świadków.
-  Zaradczo: wczesna propozycja mediacji (zob. sekcję MEDIACJA poniżej) — zanim
+  (w tym nadmiar świadków — osłabia wiarygodność całej strategii, zob.
+  `czesc-07-procedura-dowody-zmiana-danych.md`, sekcja „ŚWIADKOWIE W SPRAWACH ROZWODOWYCH”), angażowanie osób trzecich jako świadków.
+  Zaradczo: wczesna propozycja mediacji (zob. `czesc-07-procedura-dowody-zmiana-danych.md`, sekcja „MEDIACJA W SPRAWACH ROZWODOWYCH — QUICK CHECK”) — zanim
   konflikt się utrwali.
 
 T6 — PRZEWLEKŁOŚĆ I KOSZTY:

@@ -14,7 +14,7 @@
 | Żądanie na wypadek braku nakazu nakazowego | Zawsze przy wniosku o nakaz | nakaz upominawczy, a dalej wyrok zasądzający te same kwoty | Kwoty i odsetki takie same jak w żądaniu głównym |
 | Utrzymanie nakazu w mocy | Wniosek o nakaz w postępowaniu nakazowym, na wypadek zarzutów | art. 493 § 4 KPC | Sąd orzeka o tym i tak; wniosek krótki, jednym zdaniem |
 | Zabezpieczenie | Nakaz nakazowy jest tytułem zabezpieczenia od wydania; w innym trybie potrzebny wniosek i podstawy | art. 492 § 1 KPC; art. 187 § 2 KPC | Nie wnoś osobno o to, co daje już nakaz |
-| Wyrok częściowy | Spór dotyczy tylko części roszczenia, a reszta jest niesporna w aktach (np. przeciwnik potrąca karę niższą niż dług) | art. 317 § 1 KPC | Wskaż kwotę niesporną i dokument, z którego to wynika; na wypadek rozpoznania sprawy na rozprawie |
+| Wyrok częściowy | Spór dotyczy tylko części roszczenia, a reszta jest niesporna w aktach (np. przeciwnik potrąca karę niższą niż dług) | art. 317 § 1 KPC | Jedna kwota: najniższa, która należy się przy wszystkich zarzutach przeciwnika naraz, i dokument, z którego to wynika; bez wariantów „a jeżeli sporne będzie także…”. Na wypadek rozpoznania sprawy na rozprawie |
 | Rygor natychmiastowej wykonalności | Roszczenie uznane (z urzędu) albo dokument prywatny o niezaprzeczonej prawdziwości, albo zagrożenie wykonania lub szkoda | art. 333 § 1 pkt 2, § 2 i § 3 KPC | § 3 wymaga wniosku i wykazania przesłanki; bez niej POMIJAM |
 | Rozprawa w nieobecności powoda | Zawsze, chyba że strona chce inaczej | art. 187 § 2 KPC | |
 | Koszty procesu | Zawsze | art. 98 § 1, art. 109 § 1 KPC | Pełnomocnik: wniosek najpóźniej przed zamknięciem rozprawy; odsetki od kosztów sąd zasądza z urzędu (art. 98 § 1[1]) |

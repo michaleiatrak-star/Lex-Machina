@@ -549,7 +549,7 @@ export async function tekstZPdf(dane) {
   // Strona bez warstwy tekstowej (skan bez OCR, zgł. #86) dostaje znacznik zamiast cichej luki.
   // Próg: mniej niż 3 litery — DU/1998/875 zwracał 1 znak na cały dokument.
   const bezTekstu = surowe.flatMap((t, i) => (stronaBezTekstu(t) ? [i + 1] : []));
-  const naprawione = naprawMacCEDokument(surowe).map((t) => repairDzuPdfEncoding(t.replace(PAGINA_2000_2009, "")));
+  const naprawione = naprawMacCEDokument(surowe.map((t) => repairDzuPdfEncoding(t))).map((t) => t.replace(PAGINA_2000_2009, ""));
   // Słownik całego dokumentu rozstrzyga przeniesienia złożeń („cywilno-/prawnych”, u.r.p. art. 36²).
   const slowa = documentWords(naprawione);
   const strony = naprawione
@@ -1605,8 +1605,11 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
       if (art.nierozstrzygniete) uw.push("⚠️ Kilka brzmień jednostki bez odczytywalnej daty wejścia w życie: `tresc` zawiera wszystkie — nie podawaj jej jako jednego obowiązującego brzmienia.");
       if (/^Art\.\s*\S+\.\s*\(uchylony\)/.test(art.tresc)) uw.push("⛔ Artykuł uchylony.");
     } else if (szukaj) {
-      const fr = []; let i = -1; const low = obw.zalacznik.toLowerCase(), q = szukaj.toLowerCase();
-      while (fr.length < 5 && (i = low.indexOf(q, i + 1)) >= 0) fr.push({ pozycja: i, fragment: zwartyIndeks(obw.zalacznik.slice(Math.max(0, i - 400), i + 400)) });
+      // Fraza łamie się między wierszami, a druk t.j. bywa z „niedłużej” zamiast „nie dłużej” (Dz.U. 2026 poz. 1761 art. 389).
+      const wzor = new RegExp(szukaj.trim().split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+        .join("\\s+").replace(/(^|\\s\+)(nie)\\s\+/giu, "$1$2\\s*"), "giu");
+      const fr = [];
+      for (const { index: i } of obw.zalacznik.matchAll(wzor)) if (fr.length < 5) fr.push({ pozycja: i, fragment: zwartyIndeks(obw.zalacznik.slice(Math.max(0, i - 400), i + 400)) });
       if (!fr.length) return tekstOdp(pewnosc === "partial"
         ? { status: "OUT_OF_SCOPE", ...baza, result, powod: `Fraza „${szukaj}” nie występuje w odczytanym tekście, ale strony ${pdf.strony_bez_tekstu.join(", ")} nie mają warstwy tekstowej — sprawdź PDF.` }
         : { status: "NOT_FOUND", ...baza, result, uwaga: `Fraza „${szukaj}” nie występuje w tekście.` });
