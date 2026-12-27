@@ -290,7 +290,7 @@ def ustawy_upowazniajace(metas: list[dict]) -> dict:
 # Akty, które ELI nadal podaje jako obowiązujące, choć przepis upoważniający uchylono (§ 32 ust. 1 Zasad techniki
 # prawodawczej, Dz.U. 2026 poz. 300 t.j.: akt wykonawczy traci wtedy moc). Metryka ELI tego nie pokazuje, więc
 # lista jest ręczna; sprawdzono 2026-12-27 w tekstach jednolitych ustaw. Trafia do pola `moc` i do indeksów DR.
-_SPRAWDZ = "⚠️ przepis upoważniający uchylony ({}): przed użyciem ustal, czy akt zachowano w mocy (§ 32 ust. 1 ZTP)"
+_SPRAWDZ = "⚠️ uchylone upoważnienie ({}): przed użyciem ustal, czy akt zachowano w mocy (§ 32 ust. 1 ZTP)"
 MOC = {
     "DU/2001/408": "⛔ NIE OBOWIĄZUJE od 13.12.2025: dział XI KP (upoważnienie w art. 241¹¹ § 6) uchylił art. 40 pkt 8 ustawy "
                    "z 5.11.2025, Dz.U. 2025 poz. 1661, bez utrzymania aktu w mocy; układ zgłasza się według art. 52 ust. 3 tej "
@@ -300,6 +300,18 @@ MOC = {
     "DU/2005/751": _SPRAWDZ.format("art. 11 ustawy o organizacji rynku mleka, brak w t.j. Dz.U. 2023 poz. 1228"),
     "DU/2012/646": _SPRAWDZ.format("art. 10 ustawy o organizacji rynku mleka, brak w t.j. Dz.U. 2023 poz. 1228"),
     "DU/2020/1821": _SPRAWDZ.format("art. 15zzzzba ustawy COVID-19, brak w t.j. Dz.U. 2025 poz. 764"),
+    # Cała ustawa z upoważnieniem uchylona (metryka ELI ustawy, 2026-12-27).
+    **{e: _SPRAWDZ.format(f"cała ustawa {u} od {d}") for e, u, d in (
+        ("DU/1934/686", "o rybołówstwie, Dz.U. 1932 poz. 357", "1.07.1985"),
+        ("DU/1993/161", "z 30.10.1992, Dz.U. 1993 poz. 14", "22.08.2001"),
+        ("DU/2001/1318", "o powszechnym ubezpieczeniu zdrowotnym, Dz.U. 1997 poz. 153", "1.04.2003"),
+        ("DU/2002/1061", "o rybołówstwie morskim, Dz.U. 2001 poz. 1441", "1.05.2004"),
+        ("DU/2002/1168", "Ordynacja wyborcza do rad gmin, Dz.U. 1998 poz. 602", "1.08.2011"),
+        ("DU/2002/1664", "o bezpośrednim wyborze wójta, Dz.U. 2002 poz. 984", "1.08.2011"),
+        ("DU/2003/228", "o administrowaniu obrotem towarami z zagranicą, Dz.U. 2002 poz. 1572", "1.05.2004"),
+        ("DU/2004/318", "o regulacji rynku mleka, Dz.U. 2001 poz. 1446", "1.05.2004"),
+        ("DU/2018/287", "o Biurze Ochrony Rządu, Dz.U. 2001 poz. 298", "1.02.2018"),
+    )},
 }
 
 

@@ -146,5 +146,5 @@ e822ce61a4d63edcaa5c0c4fdc6e6535bb2101b5ad40f11490e45d504745310f  ./scripts/wery
 10c6ed5c7913da91570c3a7b6f1a3c51b7f7391c6c5b027b5269f6bb57a82489  ./scripts/wzory/crawl_kas.py
 ad5d8c018282d6ddd7289b9138a915a43b8efabbedbe79f2166382d2787d0bfb  ./scripts/wzory/crawl_ms_biznes_ejustice.py
 d931ac8f33346aa203a80db70fdf6d9e59eac1baa0155015ef73fbc353726774  ./scripts/wzory/crawl_zus_krus.py
-f704c2cd71bf37ae66d0ee8a65201d89e3db2fc445afb2692d6b1e3e68c217f0  ./scripts/wzory_urzedowe.py
+fe76762ef58f1228e1b1d29cd8775e03cf87d4e5dd6807f3e34e8b67bf3e546f  ./scripts/wzory_urzedowe.py
 ce06119d06e4443a4f3de6a2684def3c3bb37e2471cc8e1b5344b22325b07023  ./widgets/WIDGET-MENU.md
