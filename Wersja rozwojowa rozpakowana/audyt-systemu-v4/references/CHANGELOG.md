@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.328 (2026-12-27): wzory_urzedowe.py: lista MOC (uchylony przepis upoważniający) przenoszona do rejestru i indeksów DR przy każdej aktualizacji
 - 6.327 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
 - 6.326 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 6.325 (2026-12-24): Inspekcja 2026-12-24: test różnicowy 9 nowych t.j., kontrola treści, migawka

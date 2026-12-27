@@ -287,7 +287,26 @@ def ustawy_upowazniajace(metas: list[dict]) -> dict:
     return {i: dr_ustawy(b, refs) for i, b in basis.items()}
 
 
+# Akty, które ELI nadal podaje jako obowiązujące, choć przepis upoważniający uchylono (§ 32 ust. 1 Zasad techniki
+# prawodawczej, Dz.U. 2026 poz. 300 t.j.: akt wykonawczy traci wtedy moc). Metryka ELI tego nie pokazuje, więc
+# lista jest ręczna; sprawdzono 2026-12-27 w tekstach jednolitych ustaw. Trafia do pola `moc` i do indeksów DR.
+_SPRAWDZ = "⚠️ przepis upoważniający uchylony ({}): przed użyciem ustal, czy akt zachowano w mocy (§ 32 ust. 1 ZTP)"
+MOC = {
+    "DU/2001/408": "⛔ NIE OBOWIĄZUJE od 13.12.2025: dział XI KP (upoważnienie w art. 241¹¹ § 6) uchylił art. 40 pkt 8 ustawy "
+                   "z 5.11.2025, Dz.U. 2025 poz. 1661, bez utrzymania aktu w mocy; układ zgłasza się według art. 52 ust. 3 tej "
+                   "ustawy (do czasu utworzenia KEUZP)",
+    **{e: _SPRAWDZ.format("art. 31 ustawy o statystyce publicznej") for e in ("DU/2015/561", "DU/2016/460", "DU/2017/837")},
+    "DU/2020/1744": _SPRAWDZ.format("art. 239 Prawa upadłościowego"),
+    "DU/2005/751": _SPRAWDZ.format("art. 11 ustawy o organizacji rynku mleka, brak w t.j. Dz.U. 2023 poz. 1228"),
+    "DU/2012/646": _SPRAWDZ.format("art. 10 ustawy o organizacji rynku mleka, brak w t.j. Dz.U. 2023 poz. 1228"),
+    "DU/2020/1821": _SPRAWDZ.format("art. 15zzzzba ustawy COVID-19, brak w t.j. Dz.U. 2025 poz. 764"),
+}
+
+
 def zapisz_du(rej: list[dict]) -> None:
+    for e in rej:
+        if e["eli"] in MOC:
+            e["moc"] = MOC[e["eli"]]
     rej.sort(key=lambda x: posord(x["eli"]))
     os.makedirs(os.path.join(ZBIOR, "rejestr"), exist_ok=True)
     with open(os.path.join(ZBIOR, "rejestr", "DU.json"), "w", encoding="utf-8") as f:
@@ -575,7 +594,8 @@ def indeksy(args) -> int:
             ref = f"Dz.U. {tj.split('/')[1]} poz. {tj.split('/')[2]} t.j." if tj else f"Dz.U. {y} poz. {p}"
             zm = ", ".join(x.split("/", 1)[1] for x in e.get("zmiany_po_tj") or [])
             tyt = re.sub(r"^Rozporządzenie .+? z dnia \d{1,2} \S+ \d{4} r\. ", "", e["tytul"]).rstrip(".")
-            wiersze.append(f"| {tyt[:220]} | {ref}{'; zm. po t.j.: ' + zm if zm else ''} | {e['rodzaj']} | `{e['id']}` |")
+            moc = f" **{MOC[e['eli']]}**" if e["eli"] in MOC else ""
+            wiersze.append(f"| {tyt[:220]}{moc} | {ref}{'; zm. po t.j.: ' + zm if zm else ''} | {e['rodzaj']} | `{e['id']}` |")
         u = []
         for z, lst in urz.items():
             grupy = Counter(grupa(z, e) for e in lst if kod in (e.get("dr") or []) and do_wypelnienia(e))

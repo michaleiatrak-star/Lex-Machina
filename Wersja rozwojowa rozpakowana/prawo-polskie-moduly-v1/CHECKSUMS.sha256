@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-cf114491d42fa19437e2041ababffbbb5203c98d489eb31b282b87c4d61564a7  ./SKILL.md
+a0189ac850ef41ac132ecc171fd1ddb0153c0eaa91aeef88c8199c7a8fa539dc  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 7a2d94df22a28c3594c7a21b2360e3d2d4db5bd486a60aa9bd358fc17da42059  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -55,10 +55,10 @@ a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzor
 762804372b48284297dd7c871205c2a061e721ca41565ac36cd3269bef9f09af  ./krajowe/wzory-urzedowe/indeks-MS.md
 8d1ff484e74cdcb397279d42fa0fc6efb426fba4ade64cef2994e9bd4653e31e  ./krajowe/wzory-urzedowe/indeks-ZUS.md
 92a0ad3c65f8f42babbc24c51816f36180db0b5551b14a4fab44565a259ca9a5  ./krajowe/wzory-urzedowe/rejestr/BIZNES.json
-84290037970cb3cde44c3c098e5f15dd148a5a0fe1a6b6b09a3f6d5557cad373  ./krajowe/wzory-urzedowe/rejestr/DU.json
+87d4e3ac1b20f69b5af72127d048d0d30dbed315ec15b4e7d986bc15fde306c4  ./krajowe/wzory-urzedowe/rejestr/DU.json
 93063c6e75c6d67767786434261294e5b9fcb36b4a9a7dad8bff561fa5183d83  ./krajowe/wzory-urzedowe/rejestr/EJUSTICE.json
 080b1c63b2faacc8be87bb040b41e196ddb83eaa931409c516c1edd00f0afc56  ./krajowe/wzory-urzedowe/rejestr/KAS.json
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-9e893625143b1fc6b879ce8b744f11278f24a1885b6943dc5af7c6bfa72997fb  ./references/CHANGELOG.md
+8cec70c07f9f9632ef0a33628ff596f2a36d3ed1a182356b7f0c4fe25ae79d3c  ./references/CHANGELOG.md

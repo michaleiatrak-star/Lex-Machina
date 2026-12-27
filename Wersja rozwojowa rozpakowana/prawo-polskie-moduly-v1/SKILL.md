@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-moduly-v1
-version: "1.20"
+version: "1.21"
 type: library
 entrypoint: SKILL.md
 compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"
@@ -9,7 +9,7 @@ dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.20 (2026-12-27): Skarga na czynności komornika: żądanie zwrotu, zarządzeń (art. 759 § 2 KPC) i kwoty wolnej w petitum, wyjątek alimentów (art. 1083 § 2 KPC); przywrócenie terminu: wniosek ewentualny, wstrzymanie wykonania (art. 172 KPC), uprawdopodobnienie każdego faktu (ELI 2026-12-27)
+  Wersja bieżąca: 1.21 (2026-12-27): Wzory urzędowe: oznaczenie aktów, których przepis upoważniający uchylono, a ELI podaje je jako obowiązujące (układy zbiorowe, Dz.U. 2001 poz. 408: nie obowiązuje od 13.12.2025; siedem do sprawdzenia przed użyciem)
   1.18 (2026-12-27): Sprzeciw od nakazu zapłaty: koncentracja dowodów przedsiębiorcy w sporze z konsumentem (art. 458¹⁴–458¹⁵ KPC), stwierdzenie utraty mocy nakazu (art. 505 § 3); najem komercyjny w interesie wynajmującego: podstawy KC, KPC, KRO
   1.17 (2026-12-26): MOD-FAKTY: założenie zamiast pustego pola przy poleceniu „przyjmij założenia”; ZADANIA-UBOCZNE: art. 5 UTH a status wierzyciela
   1.16 (2026-12-26): ZADANIA-UBOCZNE: zakres porównania KPC z ustawami zmieniającymi
