@@ -52,6 +52,9 @@ w tekście nie zgłaszaj.
 4. Klauzule wrażliwe negocjacyjnie: wariant z `references/mod-shared-fallback-library.md`.
    Poprawka ma być ambitna, ale możliwa do przyjęcia: kary i odpowiedzialność w wysokości,
    którą sąd utrzyma.
+   Nie dopisuj z własnej inicjatywy ustępstwa wobec drugiej strony (np. limitu odpowiedzialności, prawa
+   wypowiedzenia licencji). Gdy usuwasz wadliwy limit, wariant łagodniejszy podaj w wykazie jako możliwe
+   ustępstwo z granicą, a nie w pierwszej wersji umowy.
 5. Zachowaj numerację paragrafów, gdy to możliwe. Po zmianie numerów uruchom
    `workflows/weryfikacja-spojnosci-odeslan.md`.
 6. Dana, której nie ma w materiale (numer rejestru, data podpisania), to pole do uzupełnienia.
@@ -64,6 +67,7 @@ Przeczytaj umowę od początku jako druga strona i jako sąd:
 - [ ] każde uzgodnienie z KROKU 1 stoi w tekście bez zmian,
 - [ ] raty, etapy, kary i limity zgadzają się między paragrafami,
 - [ ] każde odesłanie trafia do istniejącej jednostki, każdy załącznik jest przywołany,
+- [ ] każdy obowiązek ważny dla klienta (także poufność i ochrona danych) ma skutek naruszenia,
 - [ ] nowe postanowienie nie przeczy zapisowi, który zostawiłeś,
 - [ ] w tekście nie ma uzasadnień, znaczników ani uwag redakcyjnych,
 - [ ] wada z KROKU 2 ma zmianę w tekście albo wiersz w wykazie, dlaczego została.
@@ -72,7 +76,9 @@ Następnie `view shared/HYBRID-VALIDATION.md`.
 
 ### KROK 5 — WYKAZ ZMIAN
 
-Osobny dokument, najwyżej 2–3 strony:
+Osobny dokument, najwyżej 2–3 strony. Pisz językiem klienta: bez nazw kroków, bramek i modułów, bez wyników kontroli aplikacji i bez odsyłania
+do „poprzedniej wiadomości”. Podstawę prawną podaj przy powodzie, którego dotyczy. Rejestr kroków i ślad
+weryfikacji stoją osobno, pod notatką.
 
 1. **Nagłówek:** „Dokument wewnętrzny dla [klient]. Nie przekazywać drugiej stronie.” oraz zdanie,
    które uzgodnienia pozostały bez zmian.

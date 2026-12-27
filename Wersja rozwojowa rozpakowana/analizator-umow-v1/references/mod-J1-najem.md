@@ -117,6 +117,23 @@ REKOMENDACJA:
   przywrócenia stanu pierwotnego jeśli Najemca wyda pisemną zgodę na adaptację."
 ```
 
+**NK-4 — Umowa w interesie Wynajmującego: lista ochrony**
+```
+NK-1…NK-3 pisane są z pozycji Najemcy. Gdy klientem jest Wynajmujący, sprawdź:
+□ Wypowiedzenie przez Wynajmującego: zamknięta lista konkretnych wypadków, a w niej także
+  powtarzające się opóźnienia w zapłacie (choćby spłacone), zaprzestanie działalności w lokalu,
+  podnajem bez zgody, brak zabezpieczenia lub ubezpieczenia, sprzedaż nieruchomości
+□ Skutek wypowiedzenia z winy Najemcy: naprawienie szkody za okres do ponownego wynajęcia
+  (z limitem miesięcy), niezależnie od kary za niewydanie lokalu
+□ Niewydanie lokalu w terminie: kara dzienna w wysokości, która przewyższa dzienny czynsz,
+  z limitem łącznym i prawem do odszkodowania ponad karę
+□ Szybkie odzyskanie lokalu i zapłaty: akt notarialny o poddaniu się egzekucji co do zapłaty
+  (kwota z zapasem na opłaty, kary i szkodę) i co do wydania lokalu
+□ Kaucja: termin uzupełnienia po potrąceniu; zgoda małżonka Najemcy, gdy ma być egzekucja z majątku wspólnego
+□ Uprawnień Najemcy, o które klient nie prosił, nie dodawaj: wymień je w notatce
+Podstawy: `view JUR:umowy-j1-najem-przepisy` (sekcja „NK-4 — ochrona wynajmującego w najmie komercyjnym (KC, KPC, KRO)”)
+```
+
 ---
 
 ---

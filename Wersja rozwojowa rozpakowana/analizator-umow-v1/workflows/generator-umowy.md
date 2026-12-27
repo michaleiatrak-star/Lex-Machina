@@ -107,9 +107,12 @@ Wyjątek: „tryb express" / „zrób bez pytania" → generuj, ale dodaj nagł�
 ### KROK 6 — NOTATKA DO PROJEKTU (osobny dokument wewnętrzny)
 
 Gdy klient podał założenia lub życzenia, do umowy dołącz krótką notatkę (1–2 strony), której nie
-przekazuje się drugiej stronie:
+przekazuje się drugiej stronie. Pisz językiem klienta: bez nazw kroków, bramek i modułów, bez wyników kontroli aplikacji i bez odsyłania
+do „poprzedniej wiadomości”. Podstawę prawną podaj przy powodzie, którego dotyczy. Rejestr kroków i ślad
+weryfikacji stoją osobno, pod notatką.
 
-1. **Życzenia klienta:** tabela `Życzenie | Co jest w umowie | Dlaczego`. Wiersz dla KAŻDEGO życzenia,
+
+1. **Życzenia klienta:** tabela `Życzenie | Co jest w umowie | Dlaczego i podstawa prawna`. Wiersz dla KAŻDEGO życzenia,
    także spełnionego dosłownie. Życzenia, którego prawo nie pozwala zapisać, nie wpisuj do umowy
    i nie pomijaj milcząco: wpisz **skuteczny odpowiednik o tym samym celu** i w jednym–dwóch
    zdaniach wyjaśnij, dlaczego dosłowny zapis nie zadziała.

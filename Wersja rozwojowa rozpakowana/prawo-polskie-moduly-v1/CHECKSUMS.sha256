@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-53fea61153bc73822133a7be228b4742b44b4f07fe787cad4f18aff4aebe65b3  ./SKILL.md
+be4734522a6eb24b16a1b3a0e5892962fd99a8cffb2a3762a7f2b826356c5937  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 7a2d94df22a28c3594c7a21b2360e3d2d4db5bd486a60aa9bd358fc17da42059  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -13,7 +13,7 @@ aafe8932218d9e1df4c055b1b6a7d66ddd967aceacdc984e3850a73adf226b51  ./krajowe/anal
 5587e8234e7e36eb794270d6ea3a2609a887ef3f362e525fe28d9c6e56f3b543  ./krajowe/analizator-przepisow-v2/PRAWO-PL.md
 0ac42e981bdbba1ffc6e4b5ca731c2f8cd0c45fb8ccb8d71121bf422e10180dd  ./krajowe/analizator-umow-v1/PRAWO-PL-A.md
 6182db873efe1099a6df8da54d0ccdef428919f75b4594294590f5a052e7e07c  ./krajowe/analizator-umow-v1/PRAWO-PL-B.md
-d4fc2c3d5fc76f8b712b279a5760eca04c67834a0a9af6b1df39f4dcf770f9eb  ./krajowe/analizator-umow-v1/mod-J1-najem-przepisy.md
+c66a7dcf72dbe4c4530e3c2ca8302b0b3fb010c5bf2a10d65e0c916700f3c678  ./krajowe/analizator-umow-v1/mod-J1-najem-przepisy.md
 70133ba7fc877b37820743f277747dd334e69a8afc0c2af7fb49bad2766fa6c1  ./krajowe/analizator-umow-v1/mod-J22-kc-umowy-nazwane.md
 404336c2a430c45f9c3ffba0f4b5c99fb9bd1279b97c33503598bc0b2854502e  ./krajowe/analizator-umow-v1/mod-J9-ip-prawa-autorskie-przepisy.md
 d45616ef383f343b7612fd496216bde0b2dff13a7b8fe93138277d81be10c445  ./krajowe/analizator-umow-v1/mod-aktualnosc-rejestr.md
@@ -61,4 +61,4 @@ a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-ec3dbca7e55b960c9f57a11cf5655f85f10e201588c1bdc6fc6554c6bd1d4ee9  ./references/CHANGELOG.md
+724e74d9c403aa2a60c10f63e59a57eec30b37b15466150a9639e2187e919a7b  ./references/CHANGELOG.md

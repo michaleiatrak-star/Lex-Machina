@@ -1,5 +1,6 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.71 (2026-12-27): Notatka i wykaz zmian językiem klienta; bez ustępstw z własnej inicjatywy w pierwszej wersji; najem komercyjny: lista ochrony wynajmującego
 - 1.70 (2026-12-27): Osobne ścieżki: korekta umowy i pisanie umowy (workflows/korekta-umowy.md, generator-umowy.md KROK 6); kontrola końcowa AU-POST przed AU-STRIP, żeby jej poprawki weszły do tekstu i pliku
 - 1.69 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 1.68 (2026-12-22): Porządki licencyjne: NOTICE (własna adaptacja commercial-legal-pl, ustalenia o API z prawo-pl-eli), teksty licencji Apache-2.0 i MIT, uzupełniona atrybucja
