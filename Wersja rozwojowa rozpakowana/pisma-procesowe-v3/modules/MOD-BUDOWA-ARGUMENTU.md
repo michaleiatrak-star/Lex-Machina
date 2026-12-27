@@ -184,10 +184,12 @@ PNP-14 FAKT OPISANY RAZ. Zdarzenie z datą, cytat i rachunek opisujesz w tekści
        fakt wolno tylko w tabeli. Gdy przywołujesz go w innym miejscu tekstu, odsyłasz do wcześniejszego opisu i piszesz
        wyłącznie, co z niego wynika dla kolejnej przesłanki, bez ponownej daty, cytatu i opisu dowodu. Tak samo, gdy
        tabela stoi wcześniej: tekst odsyła do jej wiersza zamiast powtarzać datę i dowód. Odesłanie nazywa fakt:
-       „udostępnienie lokalu (poz. 4 tabeli)”, nie samo „poz. 4”; sprawdź, czy pod tym numerem ten fakt stoi. Cytat
-       rozstrzygający stoi w tekście, w bloku przesłanki, którą wykazuje; sama tabela go nie zastępuje.
-       Podsumowanie nie streszcza uzasadnienia. Samodzielnie stoją tylko żądania, wnioski i tezy dowodowe. Skracasz
-       powtórzenie, nigdy argument, dowód, podstawę prawną ani stanowisko ewentualne.
+       „udostępnienie lokalu (poz. 4 tabeli)”, nie samo „poz. 4”; sprawdź, czy pod tym numerem ten fakt stoi.
+       Tabela nie zastępuje argumentu: każde zdanie z dokumentu albo wiadomości, które pomaga stronie, cytujesz w tekście,
+       w bloku przesłanki, którą wykazuje, a każdy fakt, na którym opierasz wniosek, ma w tym bloku dowód albo odesłanie
+       do wiersza z dowodem. Podsumowanie nie streszcza uzasadnienia. Samodzielnie stoją tylko żądania, wnioski i tezy
+       dowodowe. Skracasz powtórzenie, nigdy argument, dowód, podstawę prawną ani stanowisko ewentualne. Przed oddaniem
+       przejdź akta dokument po dokumencie: korzystne zdanie, którego pismo nie wykorzystuje, dopisz do właściwego bloku.
 PNP-15 TABELA ZAMIAST WYLICZANKI. Tabela porządkuje fakty, gdy sąd ma je zestawić albo odszukać:
        a) co najmniej 4 zdarzenia z datami ważne dla wyniku: data | zdarzenie | dowód;
        b) co najmniej 3 fakty przyznane: fakt | miejsce przyznania. Tylko fakty; ocena prawna przeciwnika („skutecznie”,
