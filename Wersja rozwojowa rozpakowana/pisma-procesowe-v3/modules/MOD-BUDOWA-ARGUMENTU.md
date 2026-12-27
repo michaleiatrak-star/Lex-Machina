@@ -141,7 +141,9 @@ PNP-2  BEZ USTĘPSTW NA ZAPAS. Pismo nie pisze, co odpadnie, gdy strona czegoś 
        ani jak przeciwnik może naprawić swój błąd („potrącenie można ponowić po…”). Takie ustalenie jest ryzykiem
        i trafia do uwag dla użytkownika. Wyjątek: obowiązek ujawnienia z przepisu albo fakt, który przeciwnik już podniósł.
 PNP-3  STANOWISKO EWENTUALNE mówi, co strona dostaje także wtedy, a nie co traci. Kwotę, do której sąd ma obniżyć
-       karę albo inne świadczenie, podaj z rachunkiem w uzasadnieniu, nie jako osobną propozycję w petitum.
+       karę albo inne świadczenie, podaj z rachunkiem w uzasadnieniu, nie jako osobną propozycję w petitum. Miara musi
+       mieć własną podstawę (przepis, dokument przeciwnika, rozmiar szkody). Postanowienie nieważne albo zwalczane
+       w tym piśmie nią nie jest. Bez takiej miary wnieś o obniżenie i podaj powody, bez kwoty.
 PNP-4  JEDEN ARGUMENT, JEDNO MIEJSCE. Tę samą myśl rozwijaj raz; dalej odesłanie. Rozbieżność bez znaczenia dla
        wyniku (omyłka w oznaczeniu strony, dwie nazwy tej samej roli) to jedno zdanie, nie osobna część.
 PNP-5  POPRAWKA NIE DOKŁADA PIĘTRA. Uwagę recenzenta wprowadzasz przez zmianę albo skrócenie zdania; dopisanie
@@ -152,6 +154,21 @@ PNP-6  WŁASNYCH DOKUMENTÓW NIE PODWAŻAJ. Numer z akt, który w odczytanym rej
        podniósł, błąd jest zarzutem strony albo przepis każe go ujawnić.
 PNP-7  KAŻDA KWOTA ŻĄDANIA MA TYTUŁ w petitum (reszta ceny, odsetki za wskazany okres, zwrot kosztów), a zapłatę lub
        jej brak wykazuje najpierw własny dokument strony (wyciąg z rachunku); pismo przeciwnika jest dowodem dodatkowym.
+       Przy każdej kwocie, także ubocznej, ewentualnej i objętej wyrokiem częściowym, podaj dzień wymagalności
+       i odsetki z datą początkową.
+PNP-8  ARGUMENT PRZECIWNIKA W JEGO NAJMOCNIEJSZEJ WERSJI. Gdy pismo omawia niekorzystne postanowienie albo dokument,
+       przytocz słowa, na których oprze się przeciwnik („ostateczne”, „łącznie”, „bez względu na…”), i odpowiedz
+       na nie. Samo wspomnienie o rozbieżności, bez tych słów, wygląda na przemilczenie.
+PNP-9  KTO PODPISAŁ. Dokument ważny dla sprawy podpisany przez osobę, która według akt nie reprezentuje strony (osoba do
+       kontaktu, pracownik): jedno zdanie, dlaczego stronę wiąże albo co dowodzi (umocowanie, późniejsze potwierdzenie,
+       zapłata, brak sprzeciwu), z dowodem.
+PNP-10 UPŁYW CZASU. Gdy przeciwnik powołał przedawnienie albo termin jest bliski: jeden akapit z początkiem biegu,
+       długością z przepisu szczególnego, dniem końca liczonym według reguły końca terminu i zdarzeniem z akt, od
+       którego termin biegnie na nowo. Podstawy: JUR:pisma-zadania-uboczne, część o zarzutach przeciwnika.
+PNP-11 DOKUMENT U PRZECIWNIKA = WNIOSEK. Zdanie „przeciwnik powinien przedstawić…” zamień na wniosek o zobowiązanie go do
+       złożenia oznaczonego dokumentu na oznaczony fakt albo usuń.
+PNP-12 FORMA OŚWIADCZENIA JAK W AKTACH. Wiadomość e-mail to wiadomość e-mail, nie „pismo” ani „na piśmie”; rozmowa to
+       rozmowa. Dotyczy też wstępu i podsumowań.
 ```
 
 ---
@@ -181,7 +198,7 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
 
-BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-5?
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-12?
   „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 

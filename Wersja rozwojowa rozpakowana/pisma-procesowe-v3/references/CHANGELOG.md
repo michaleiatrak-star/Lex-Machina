@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.80 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-3, PNP-7…PNP-12: najmocniejszy argument przeciwnika, umocowanie podpisującego, przedawnienie, dokument u przeciwnika, wymagalność każdej kwoty, podstawa miary obniżenia kary
 - 5.79 (2026-12-27): Pismo nie podważa własnych dokumentów strony (numer rejestrowy z akt przypisany innemu podmiotowi idzie do uwag), każda kwota żądania ma tytuł, zapłatę wykazuje najpierw własny dokument
 - 5.78 (2026-12-27): Pismo nie pracuje za przeciwnika: jedno piętro warunków w żądaniu, ustępstwa i podpowiedzi tylko w uwagach dla użytkownika; numer rejestrowy z umowy wpisany zamiast pustego pola
 - 5.77 (2026-12-26): MOD-FAKTY: założenie zamiast pustego pola przy poleceniu „przyjmij założenia”; ZADANIA-UBOCZNE: art. 5 UTH a status wierzyciela

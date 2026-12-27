@@ -118,7 +118,7 @@ RT-1 Stacja strony: brakujące przesłanki, fakty bez dowodu, dowody bez tezy.
 RT-2 Stacja przeciwnika: najmocniejsza obrona z akt; czy pisma strony ją rozbrajają (TAK / CZĘŚCIOWO / NIE).
 RT-3 Rejestr atrybucji (R-8, R-10…R-12) — jak PP-1.
 RT-4 Prognoza dowodowa: ciężar dowodu, dowód, ocena organu, skutek niedopuszczenia.
-RT-5 Celowość: 5–7 przyczyn przegranej (także z urzędu), nieużyte atuty (R-2), najwyżej 6 poprawek według
+RT-5 Celowość: przyczyny przegranej (także z urzędu; najwyżej 7, bez dopełniania listy, R-21), nieużyte atuty (R-2), najwyżej 6 poprawek według
      wpływu (brzmienie, miejsce, uzasadnienie, R-2, budżet stron R-5), czego nie ruszać.
 RT-6 Interes strony i spójność: żądania z W1, czego strona nie chce ujawniać, zgodność z jej wcześniejszymi
      pismami i zeznaniami, oś pisma w trzech zdaniach, przyznania niekorzystne (także ukryte), zdania, które
@@ -148,7 +148,7 @@ PP-5 Szkic odpowiedzi w stylu przeciwnika z PP-0 (5–8 akapitów) i najwyżej 1
 PP-6 Słabości przeciwnika z jego praktyki (art. 210 § 2 i 230 k.p.c., sprzeczności, przemilczenia) — dla strony.
 PP-7 Czego przeciwnik nie odeprze (3–5 punktów z cytatem). PP-8 Odbiór autora i jak przeciwnik go wykorzysta.
 
-### 3.4 Reguły wspólne R-1…R-20 (F-245, F-246, F-247, F-249)
+### 3.4 Reguły wspólne R-1…R-23 (F-245, F-246, F-247, F-249)
 
 Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie z zakresu prawa pracy (dwie rundy recenzji):
 
@@ -174,6 +174,9 @@ Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie
 | R-18 | Kompletność żądań: sędzia i red team przechodzą listę ET-2K (`JUR:pisma-zadania-uboczne`); żądanie uboczne albo wniosek, którego przesłanki wynikają z akt, a pismo go nie zgłasza = uwaga ISTOTNA z kwotą i podstawą. Zbędne puste pole ⬛ (bez wpływu na roszczenie i wymogi formalne) = uwaga do usunięcia. | Ten sam pozew raz z odsetkami i rekompensatą, raz bez nich (pomiar 2026-12-26). |
 | R-19 | Spójność wewnętrzna: każda liczba, data, liczba dni i numer załącznika występujące w piśmie więcej niż raz są takie same w petitum, uzasadnieniu, tabelach i wykazie dowodów. | „14 dni” w tabeli i „13 dni” w uzasadnieniu tego samego pozwu. |
 | R-20 | Poprawka nie szkodzi stronie: propozycja nie dokłada do żądania kolejnego warunku ani wariantu kwoty, nie wpisuje do pisma, co odpadnie przy przegranej, i nie podpowiada przeciwnikowi, jak naprawić jego błąd. Takie ustalenie to ryzyko do uwag dla użytkownika. Pismo, które już tak robi = uwaga ISTOTNA z krótszym brzmieniem. | Po drugiej rundzie recenzji pozew miał trzypiętrowe żądanie wyroku częściowego i zdanie „nie należy się…” o własnym roszczeniu; ślepa ocena spadła (pomiar 2026-12-27). |
+| R-21 | Uwaga to wada ze skutkiem: przy każdej podaj cytat z pisma, wagę i to, co z niej wyniknie w sprawie (wezwanie, oddalenie, argument przeciwnika). Inny równie dobry sposób napisania tego samego nie jest uwagą. Liczby uwag nie dopełniaj: limit jest górny, zero to dopuszczalny wynik. Znaczniki etapu (WERYFIKACJA W3, pole ⬛ konieczne formalnie, brak podpisu projektu) nie są wadą. | Sędziowie z poleceniem „do 6 wad” dopełniali listę uwagami bez skutku i odejmowali punkty za prawidłowe znaczniki (pomiar 2026-12-27). |
+| R-22 | Zarzut oparty na przepisie, którego nie ma w piśmie: najpierw odczytaj przepis w źródle urzędowym na dzień przeglądu. Uchylony, nieistniejący albo nieodczytany = zarzutu nie stawiasz; możesz wpisać „DO SPRAWDZENIA” bez wagi. | Dwie recenzje wytknęły czterem pozwom brak oświadczenia wymaganego przez uchylony przepis (pomiar 2026-12-27). |
+| R-23 | Kontrola własnych uwag przed oddaniem raportu: do każdej wróć do pisma i akt; usuń tę, którą pismo rozwiązuje w innym miejscu, która powtarza wcześniejszą albo jest niezgodna z aktami. | Druga instancja oddaliła 9 z 81 zarzutów jako rozwiązane w innym miejscu pisma albo kwestię stylu (pomiar 2026-12-27). |
 
 ---
 

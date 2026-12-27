@@ -1,6 +1,7 @@
 # CHANGELOG — prawo-polskie-moduly-v1
 
 ## 1.4 (2026-12-19)
+- 1.23 (2026-12-27): ZADANIA-UBOCZNE: wymagalność każdego roszczenia, dokument w posiadaniu pozwanego, zarzuty przeciwnika uprzedzane w pozwie, termin 60 dni zamiast umownego (KC, KPC, UTH; ELI 2026-12-27)
 - 1.22 (2026-12-27): wzory urzędowe: rozporządzenie Dz.U. 2018 poz. 287 nie obowiązuje najpóźniej od lutego 2019 r. (art. 389 ust. 1 ustawy o SOP)
 - 1.21 (2026-12-27): Wzory urzędowe: oznaczenie aktów, których przepis upoważniający uchylono, a ELI podaje je jako obowiązujące (układy zbiorowe, Dz.U. 2001 poz. 408: nie obowiązuje od 13.12.2025; szesnaście do sprawdzenia przed użyciem)
 - 1.20 (2026-12-27): Skarga na czynności komornika: żądanie zwrotu, zarządzeń (art. 759 § 2 KPC) i kwoty wolnej w petitum, wyjątek alimentów (art. 1083 § 2 KPC); przywrócenie terminu: wniosek ewentualny, wstrzymanie wykonania (art. 172 KPC), uprawdopodobnienie każdego faktu (ELI 2026-12-27)
