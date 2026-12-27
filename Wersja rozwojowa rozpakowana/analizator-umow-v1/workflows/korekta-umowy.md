@@ -47,7 +47,7 @@ Umowa o wykonanie oprogramowania lub wdrożenie, gdy klient zamawia, sprawdź do
 - prawa do poprawek dostarczonych w gwarancji oraz licencja na gotowe elementy zabezpieczona przed wypowiedzeniem,
 - zakaz przelewu wierzytelności bez zgody klienta, szkolenie personelu, próba działania u klienta,
 - krótki termin przedawnienia roszczeń: ostrzeżenie w wykazie.
-Podstawy: `view JUR:umowy-j6-it-przepisy` (sekcja „Korekta umowy IT w interesie zamawiającego”).
+Podstawy: `view JUR:umowy-j6-it-przepisy` (sekcja „mod-J6-it-konsorcjum.md”).
 
 Każdą podstawę prawną odczytaj ze źródła (HARD GATE GLOBALNY). Wady z tabeli bez pokrycia
 w tekście nie zgłaszaj.
