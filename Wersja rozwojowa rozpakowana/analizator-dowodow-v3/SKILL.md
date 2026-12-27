@@ -893,13 +893,13 @@ a nie twórz finalnego pisma bez audytu.
 
 ## DODATEK V10 — CONTRADICTION INTELLIGENCE
 
-Przy analizie pism przeciwnika obowiązkowo uruchom moduły V10 (`view pisma-procesowe-v3/references/engines/<nazwa>.md`):
-- contradiction-intelligence-engine-v10,
-- self-destructive-admissions-engine-v10,
-- timeline-conflict-engine-v10,
-- cross-pleading-consistency-engine-v10,
-- strategic-theory-collapse-engine-v10,
-- judicial-credibility-simulation-engine-v10.
+Przy analizie pism przeciwnika obowiązkowo uruchom moduły V10:
+- `view pisma-procesowe-v3/references/engines/contradiction-intelligence-engine-v10.md`,
+- `view pisma-procesowe-v3/references/engines/self-destructive-admissions-engine-v10.md`,
+- `view pisma-procesowe-v3/references/engines/timeline-conflict-engine-v10.md`,
+- `view pisma-procesowe-v3/references/engines/cross-pleading-consistency-engine-v10.md`,
+- `view pisma-procesowe-v3/references/engines/strategic-theory-collapse-engine-v10.md`,
+- `view pisma-procesowe-v3/references/engines/judicial-credibility-simulation-engine-v10.md`.
 
 Hard gate: nie przygotowuj repliki, odpowiedzi, apelacji ani zażalenia bez sprawdzenia, czy przeciwnik nie zawarł w swoich pismach twierdzeń wzajemnie sprzecznych, dorozumianych przyznań albo twierdzeń szkodliwych dla własnej teorii sprawy.
 
