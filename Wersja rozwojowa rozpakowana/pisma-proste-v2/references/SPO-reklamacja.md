@@ -104,6 +104,39 @@ Proszę o odpowiedź na adres [e-mail / adres] w terminie 14 dni od otrzymania r
 Załączniki: dowód zakupu; [zdjęcia / opis usterki / opinia serwisu]
 ```
 
+## WARIANT B (brak odpowiedzi albo odmowa — pismo po wcześniejszej reklamacji)
+
+```
+[Nagłówek i „Dotyczy” jak w wariancie R, z datą i numerem pierwszej reklamacji]
+
+WEZWANIE DO WYKONANIA UZNANEJ REKLAMACJI / PONOWNE STANOWISKO W SPRAWIE REKLAMACJI
+
+[Pierwszy akapit = najmocniejszy argument:] Reklamację otrzymali Państwo w dniu [data doręczenia].
+Termin na odpowiedź upłynął w dniu [data z wyliczenia]. Odpowiedzi nie otrzymałem/am, dlatego
+reklamację uważa się za uznaną [przepis z modułu klucza].
+
+Niniejsze pismo nie jest nową reklamacją i nie rozpoczyna nowego terminu na jej rozpatrzenie.
+
+Wzywam do [naprawy / wymiany] w następujących terminach:
+1. do dnia [data] — potwierdzenie przyjęcia żądania i sposobu odbioru towaru na adres [e-mail];
+2. do dnia [data] — [odbiór / wydanie towaru zgodnego z umową].
+
+[Odpowiedź na każdy powód odmowy podany przez sprzedawcę: powód — fakt i przepis.]
+
+Po bezskutecznym upływie tych terminów złożę oświadczenie o [obniżeniu ceny / odstąpieniu od
+umowy], a następnie skieruję sprawę na drogę sądową.
+```
+
+Reguły wariantu B:
+- terminy jako daty kalendarzowe, osobno na potwierdzenie i na wykonanie; daty oznacz jako wyliczone
+  i uwzględnij czas doręczenia;
+- zapowiedź stanowcza („złożę”, nie „rozważę”), tylko co do uprawnień, których przesłanki są spełnione
+  albo spełnią się po upływie terminu; nazwij oba: obniżenie ceny i odstąpienie;
+- domniemane uznanie obejmuje treść pierwszej reklamacji — żądaj tego, czego w niej żądano; zmianę
+  żądania zaznacz wyraźnie;
+- ciężar dowodu i domniemanie istnienia wady wskaż wtedy, gdy sprzedawca zarzuca winę kupującego;
+- w części roboczej podaj sposób wysłania zapewniający dowód doręczenia.
+
 ## WARIANT O (oświadczenie o obniżeniu ceny albo odstąpieniu z powodu braku zgodności)
 
 ```

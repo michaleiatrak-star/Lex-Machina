@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-33cf7612b8c9e6d80a91ceede07f99dc8809f94b4e3101c9bd1f1f8d847f5fc1  ./SKILL.md
+cf114491d42fa19437e2041ababffbbb5203c98d489eb31b282b87c4d61564a7  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 7a2d94df22a28c3594c7a21b2360e3d2d4db5bd486a60aa9bd358fc17da42059  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -38,9 +38,9 @@ f162e83f09b6cce86c3426bebb86d73fa136dd94cf3f36aef06e7cb6063e88ed  ./krajowe/pism
 b720f8bd4b37d5c74e90d5e8f9189b909a77f8734945650f2a323cddd30af023  ./krajowe/pisma-proste-v2/references/SPA-sprzeciw.md
 559ba7f64494bc4ce1cf47be40104618e6db8346bc35f7e528d8b1e654787680  ./krajowe/pisma-proste-v2/references/SPB-zarzuty.md
 3cefca23349e7f9a88c6a899b56e476fb1710515569a8aafa8e23f16b3111455  ./krajowe/pisma-proste-v2/references/SPF-SPG.md
-55e2b40ccf50f1040e115ac473259fbeb22807735b2e9b91692c138f64ebf396  ./krajowe/pisma-proste-v2/references/SPH-inne.md
+cb766ce11da147a106fa67de2bc7f3138327a76872a91409cc3edf1a29bec135  ./krajowe/pisma-proste-v2/references/SPH-inne.md
 c0c70194de24ada6605ed766c2f8af4b0ad36bb7a466f20886ebd736efdd2322  ./krajowe/pisma-proste-v2/references/SPJ-interpretacja-zus.md
-090dbc2dfbfca353dc266fdf5dfc870fbb39384ded0302b9193914d2fad8b3d2  ./krajowe/pisma-proste-v2/references/SPL-skarga-komornik.md
+34badc9a71697a24fbb500c529f8ee8915a0984d22b3da2bc2954e570819efb9  ./krajowe/pisma-proste-v2/references/SPL-skarga-komornik.md
 52377d32fb878d2fdcc98f99f4dd6098fefac97ded72ee73a616addd55f66c1b  ./krajowe/przesluchanie-swiadkow-v2-min90/PRAWO-PL.md
 de20c73303f016bee1d40a11fb61443f50f02ff509cc5d8626eae6966cae2151  ./krajowe/przesluchanie-swiadkow-v2-min90/references/PRAWO-HARDGATE-WITNESS.md
 dfda846db730d0c7b68e20dd0a7b470537f7300200934cc5b29c37add8e30fa7  ./krajowe/przewodnik-prawny-v2/PRAWO-PL.md
@@ -61,4 +61,4 @@ a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-e4e0844da7a9897a1a4fe24becbadddb6d6160cf36cba93c84de3e28d7326f50  ./references/CHANGELOG.md
+9e893625143b1fc6b879ce8b744f11278f24a1885b6943dc5af7c6bfa72997fb  ./references/CHANGELOG.md
