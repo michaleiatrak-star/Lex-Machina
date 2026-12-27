@@ -1,5 +1,6 @@
 # CHANGELOG — Biblioteka shared
 
+- 3.101.0 (2026-12-27): MOD-PEER-REVIEW R-20: poprawka recenzenta nie dokłada warunków do żądania ani ustępstw do pisma
 - 3.100.2 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
 - 3.100.1 (2026-12-26): shared/tools/zgodnosc_pliku.py: kolumna tabeli „Załącznik” nie jest spisem załączników (zgodny plik był odrzucany: „w projekcie 7, w pliku 0”)
 - 3.100.0 (2026-12-25): drugi i trzeci przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)

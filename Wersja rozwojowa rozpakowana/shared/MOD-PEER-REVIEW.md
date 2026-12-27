@@ -148,7 +148,7 @@ PP-5 Szkic odpowiedzi w stylu przeciwnika z PP-0 (5–8 akapitów) i najwyżej 1
 PP-6 Słabości przeciwnika z jego praktyki (art. 210 § 2 i 230 k.p.c., sprzeczności, przemilczenia) — dla strony.
 PP-7 Czego przeciwnik nie odeprze (3–5 punktów z cytatem). PP-8 Odbiór autora i jak przeciwnik go wykorzysta.
 
-### 3.4 Reguły wspólne R-1…R-19 (F-245, F-246, F-247, F-249)
+### 3.4 Reguły wspólne R-1…R-20 (F-245, F-246, F-247, F-249)
 
 Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie z zakresu prawa pracy (dwie rundy recenzji):
 
@@ -173,6 +173,7 @@ Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie
 | R-17 | Wejście każdej roli = manifest AA-6 z MOD-AUDYT-AKT (komplet pism i komunikacji strony, pisma przeciwnika, dokumenty z uzupełnionych luk). Dokument spoza manifestu tylko z zapisanym powodem; brak manifestu = recenzja na niepełnym wejściu, werdykt co najwyżej PEER-UWAGI. | Recenzenci w sprawie pracy nie dostali wezwania strony z 15.05.2025 ani jej pisma z 27.10.2026; późne ustalenia wychodziły po kolejnych rundach (F-249). |
 | R-18 | Kompletność żądań: sędzia i red team przechodzą listę ET-2K (`JUR:pisma-zadania-uboczne`); żądanie uboczne albo wniosek, którego przesłanki wynikają z akt, a pismo go nie zgłasza = uwaga ISTOTNA z kwotą i podstawą. Zbędne puste pole ⬛ (bez wpływu na roszczenie i wymogi formalne) = uwaga do usunięcia. | Ten sam pozew raz z odsetkami i rekompensatą, raz bez nich (pomiar 2026-12-26). |
 | R-19 | Spójność wewnętrzna: każda liczba, data, liczba dni i numer załącznika występujące w piśmie więcej niż raz są takie same w petitum, uzasadnieniu, tabelach i wykazie dowodów. | „14 dni” w tabeli i „13 dni” w uzasadnieniu tego samego pozwu. |
+| R-20 | Poprawka nie szkodzi stronie: propozycja nie dokłada do żądania kolejnego warunku ani wariantu kwoty, nie wpisuje do pisma, co odpadnie przy przegranej, i nie podpowiada przeciwnikowi, jak naprawić jego błąd. Takie ustalenie to ryzyko do uwag dla użytkownika. Pismo, które już tak robi = uwaga ISTOTNA z krótszym brzmieniem. | Po drugiej rundzie recenzji pozew miał trzypiętrowe żądanie wyroku częściowego i zdanie „nie należy się…” o własnym roszczeniu; ślepa ocena spadła (pomiar 2026-12-27). |
 
 ---
 

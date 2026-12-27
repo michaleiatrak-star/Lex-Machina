@@ -250,8 +250,9 @@ KIEDY SĄD KIERUJE:
 
 SKŁAD ZESPOŁU: specjaliści w zakresie psychologii, pedagogiki, pediatrii,
   medycyny rodzinnej, chorób wewnętrznych, psychiatrii oraz psychiatrii dzieci
-  i młodzieży (art. 2 ust. 1). Ustawa nie określa minimalnej liczby
-  specjalistów na opinię — sprawdź standardy metodologii opiniowania.
+  i młodzieży (art. 2 ust. 1). Zespół badający: co najmniej dwóch
+  specjalistów — sprawy rodzinne pkt 8.3, nieletni pkt 7.2 standardów (zał. do zarządzenia MS z 1.02.2016 r.,
+  Dz.Urz. MS poz. 76; odczyt 2026-12-27; ustawa liczby nie określa).
   Opinię zleca sąd lub prokurator (art. 1 ust. 1); na zlecenie sądu zespół
   prowadzi też mediacje (art. 1 ust. 2).
 

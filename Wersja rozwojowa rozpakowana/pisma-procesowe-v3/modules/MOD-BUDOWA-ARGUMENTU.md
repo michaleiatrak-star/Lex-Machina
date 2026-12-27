@@ -131,6 +131,25 @@ Reguła niezależności: każde główne roszczenie musi mieć ≥2 niezależne 
 
 ---
 
+## PISMO NIE PRACUJE ZA PRZECIWNIKA (obowiązkowe dla petitum i uzasadnienia)
+
+```
+PNP-1  JEDNO PIĘTRO. Jeden punkt żądań ma najwyżej jeden warunek („w razie…”, „na wypadek…”).
+       Kaskada „a jeżeli sporne będzie także… – co do…” wychodzi z petitum. Zostaje jedna kwota: ta, która
+       należy się przy wszystkich spornych zarzutach naraz. Pozostałe warianty podaj użytkownikowi poza pismem.
+PNP-2  BEZ USTĘPSTW NA ZAPAS. Pismo nie pisze, co odpadnie, gdy strona czegoś nie wykaże („nie należy się …”),
+       ani jak przeciwnik może naprawić swój błąd („potrącenie można ponowić po…”). Takie ustalenie jest ryzykiem
+       i trafia do uwag dla użytkownika. Wyjątek: obowiązek ujawnienia z przepisu albo fakt, który przeciwnik już podniósł.
+PNP-3  STANOWISKO EWENTUALNE mówi, co strona dostaje także wtedy, a nie co traci. Kwotę, do której sąd ma obniżyć
+       karę albo inne świadczenie, podaj z rachunkiem w uzasadnieniu, nie jako osobną propozycję w petitum.
+PNP-4  JEDEN ARGUMENT, JEDNO MIEJSCE. Tę samą myśl rozwijaj raz; dalej odesłanie. Rozbieżność bez znaczenia dla
+       wyniku (omyłka w oznaczeniu strony, dwie nazwy tej samej roli) to jedno zdanie, nie osobna część.
+PNP-5  POPRAWKA NIE DOKŁADA PIĘTRA. Uwagę recenzenta wprowadzasz przez zmianę albo skrócenie zdania; dopisanie
+       kolejnego warunku, wariantu kwoty albo zastrzeżenia wymaga usunięcia czegoś o podobnej długości.
+```
+
+---
+
 ## KONTROLA PRZED WPISANIEM DO PISMA
 
 ```
@@ -155,6 +174,9 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
+
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-5?
+  „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 
 ---

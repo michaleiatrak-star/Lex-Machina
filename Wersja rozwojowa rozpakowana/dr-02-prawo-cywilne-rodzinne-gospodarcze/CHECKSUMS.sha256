@@ -2,7 +2,7 @@ ef90c137c5ad43457c727d433d5e86513dd462800b31f7381ebd6e81f2f27dd4  ./KATALOG-TJ.m
 73c2c6d338d56622d265d654292034fb75831ca175254c0c36aaa6f6acec95d0  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-89dcbf89c62fda34e6a7d5400d3eb4c78eddcdc755ab5d9a8348aeeb63d7462d  ./SKILL.md
+4bdccd49fd3a4eb3decf38dbab77821746ef227c8296b6b4fbb0c5f48bba94c8  ./SKILL.md
 0baa594d1d7b9e3a7ebfd6215e04a074f84a227c71d02a1abe051e5e107a8341  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -20,11 +20,11 @@ e7c6017b0d425d190a19e1c77dd9fa4de1aebd9474a0a88a69da63010c667e9a  ./modules/kc-z
 4e4bc61bde44f8ce4a2d092ec36cc3397653535a25d97098c762e3ec8bd8c069  ./modules/kc-zobowiazania/czesc-07-zameldowanie-wymeldowanie.md
 72e7bba2937164fe922223731587fa76859b369832865832412f7d2e175be713  ./modules/kc-zobowiazania/czesc-08-dzikie-mieszkanie-powiazania.md
 2e69e6a6a7c929d0f692bed1cff286be71b33fdef05021e1d9101f446fcfaf64  ./modules/kro-rodzinne/czesc-01-malzenstwo-ustroj-konkubinat.md
-5d9d0a578d2c9d3bdc0a0ef3bbe5005a3f9761ea598877783390c8eb2e28917b  ./modules/kro-rodzinne/czesc-02-rozwod-separacja-eksmisja.md
+f81e15ece52d41d09e877d243653b029e83519700d0ea92b45fe512a695bf0f2  ./modules/kro-rodzinne/czesc-02-rozwod-separacja-eksmisja.md
 80b64d8eb5342f64da4c29e780bfcc0f6bc9f375e99133839ff003895c9bfd05  ./modules/kro-rodzinne/czesc-03-podzial-majatku.md
 222a68a183d6999ea907632cc26cb5bffcec026b40eb829ec936f84ad0ea990f  ./modules/kro-rodzinne/czesc-04-alimenty.md
 50f4a89200019b25d6e03653a642b6ab7cbb0fc5d76120f9f7e39fbd597d3801  ./modules/kro-rodzinne/czesc-05-pochodzenie-dziecka.md
-13401fd6f442b243ff175aa7e77b07153dd6c29ab148d842be77f494e644664e  ./modules/kro-rodzinne/czesc-06-rodzice-dzieci-wladza-ozss.md
+90ace3551f324bf064f35e700d947a5c1714caf4e2677c543fdfd482f8c7dd19  ./modules/kro-rodzinne/czesc-06-rodzice-dzieci-wladza-ozss.md
 31d5387f3ece3cb86eaea8cebe4c888d3e79112561e6cc4f37083a9c4af3a987  ./modules/kro-rodzinne/czesc-07-procedura-dowody-zmiana-danych.md
 fef1288d9c106abfb542ecad1d737df8b61970b1db625a67aa1d22e85333cee4  ./modules/kro-rodzinne/czesc-08-referencje-strategia.md
 2b4915af7d0d8083c2d6beb83242e57b352f6c8cab6f5637275174a75d6ffcf2  ./modules/mod-KC-current-state-COV.md
@@ -127,7 +127,7 @@ e9fa3b2c05e806c03c771a58496d8d3345122062956036511a15a66e7a52ae2d  ./modules/mod-
 7758ae95d4fe742bcfe875d04bbf2d8c944ad08697f980c875b86ab471dd9c40  ./modules/mod-ustawa-zastaw-rejestrowy.md
 3f7dab57a7844410d7b8b3de7f0ee2c472073af4e11e494d505409d2329f0238  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 6d853c0d9b1821708e3493dcabb77c2b917ecc7f25ece2c54d6bff77b9bf72f6  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-4611a969bcbde0d35e45c7212c0f02bae482ebd930c77408a8cec8a561eef0f6  ./references/CHANGELOG.md
+06a70355721856b5e1c0c767e7d767b62ea877d93204291b51712a0d329c4299  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json
