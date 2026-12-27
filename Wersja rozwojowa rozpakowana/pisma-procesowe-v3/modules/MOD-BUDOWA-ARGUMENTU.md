@@ -180,6 +180,24 @@ PNP-13 SŁOWA I DOKUMENTY PRZECIWNIKA PRZECIW NIEMU. Przed redakcją przejrzyj j
        W piśmie: cytat z miejscem i jedno zdanie, co z niego wynika dla spornej przesłanki, w bloku tej przesłanki.
        Nie używaj omyłek bez wpływu na wynik ani materiału, który otwiera temat z lepszym dowodem przeciwnika: opisz go
        użytkownikowi poza pismem. Milczenie nazwij milczeniem, nie przyznaniem. Brak takiego materiału = nic nie dopisuj.
+PNP-14 FAKT OPISANY RAZ. Zdarzenie z datą, cytat i rachunek opisujesz w tekście raz, tam gdzie je wykazujesz. Powtórzyć
+       fakt wolno tylko w tabeli. Gdy przywołujesz go w innym miejscu tekstu, odsyłasz do wcześniejszego opisu i piszesz
+       wyłącznie, co z niego wynika dla kolejnej przesłanki, bez ponownej daty, cytatu i opisu dowodu. Tak samo, gdy
+       tabela stoi wcześniej: tekst odsyła do jej wiersza zamiast powtarzać datę i dowód. Odesłanie nazywa fakt:
+       „udostępnienie lokalu (poz. 4 tabeli)”, nie samo „poz. 4”; sprawdź, czy pod tym numerem ten fakt stoi. Cytat
+       rozstrzygający stoi w tekście, w bloku przesłanki, którą wykazuje; sama tabela go nie zastępuje.
+       Podsumowanie nie streszcza uzasadnienia. Samodzielnie stoją tylko żądania, wnioski i tezy dowodowe. Skracasz
+       powtórzenie, nigdy argument, dowód, podstawę prawną ani stanowisko ewentualne.
+PNP-15 TABELA ZAMIAST WYLICZANKI. Tabela porządkuje fakty, gdy sąd ma je zestawić albo odszukać:
+       a) co najmniej 4 zdarzenia z datami ważne dla wyniku: data | zdarzenie | dowód;
+       b) co najmniej 3 fakty przyznane: fakt | miejsce przyznania. Tylko fakty; ocena prawna przeciwnika („skutecznie”,
+          „prawidłowo”, „zrzekł się”) nie jest przyznaniem i zostaje w tekście jako jego twierdzenie;
+       c) co najmniej 3 twierdzenia przeciwnika niezgodne z aktami: twierdzenie | stan z akt i dowód;
+       d) co najmniej 3 osobno liczone składniki żądania: składnik | podstawa | rachunek | kwota, z sumą (cena, VAT
+          i wpłata to jedno działanie, nie tabela);
+       e) kilku przeciwników o różnej roli: kto | czyn | podstawa.
+       Komórki krótkie, każdy wiersz ze źródłem; stronę i cytat w każdej komórce porównaj z dokumentem. Tekst
+       pod tabelą wyciąga wniosek i jej nie opowiada. Argument prawny i wykładnia zostają w tekście. Przy mniejszej liczbie pozycji tabeli nie ma.
 ```
 
 ---
@@ -209,7 +227,7 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
 
-BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-13?
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-15?
   „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 
