@@ -130,7 +130,10 @@ NK-1…NK-3 pisane są z pozycji Najemcy. Gdy klientem jest Wynajmujący, sprawd
 □ Szybkie odzyskanie lokalu i zapłaty: akt notarialny o poddaniu się egzekucji co do zapłaty
   (kwota z zapasem na opłaty, kary i szkodę) i co do wydania lokalu
 □ Kaucja: termin uzupełnienia po potrąceniu; zgoda małżonka Najemcy, gdy ma być egzekucja z majątku wspólnego
-□ Uprawnień Najemcy, o które klient nie prosił, nie dodawaj: wymień je w notatce
+□ Kaucja nadąża za czynszem: po waloryzacji Najemca uzupełnia ją do wielokrotności bieżącego czynszu brutto
+□ Uprawnień Najemcy, o które klient nie prosił (np. obniżki czynszu przy sile wyższej), nie dodawaj: wymień je w notatce
+□ Roszczeń klienta sam nie ograniczaj: kary za niewydanie i wynagrodzenia za korzystanie z lokalu nie wyłączaj
+  wzajemnie, a szkody nie ucinaj na dniu, w którym Najemca mógłby wypowiedzieć. Ryzyko obniżenia przez sąd opisz w notatce
 Podstawy: `view JUR:umowy-j1-najem-przepisy` (sekcja „NK-4 — ochrona wynajmującego w najmie komercyjnym (KC, KPC, KRO)”)
 ```
 
