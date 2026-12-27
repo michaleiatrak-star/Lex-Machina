@@ -9,7 +9,8 @@ dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.18 (2026-12-27): Sprzeciw od nakazu zapłaty: koncentracja dowodów przedsiębiorcy w sporze z konsumentem (art. 458¹⁴–458¹⁵ KPC), stwierdzenie utraty mocy nakazu (art. 505 § 3); najem komercyjny w interesie wynajmującego: podstawy KC, KPC, KRO
+  Wersja bieżąca: 1.19 (2026-12-27): Wyrok częściowy: jedna, najniższa kwota należna przy wszystkich zarzutach, bez wariantów
+  1.18 (2026-12-27): Sprzeciw od nakazu zapłaty: koncentracja dowodów przedsiębiorcy w sporze z konsumentem (art. 458¹⁴–458¹⁵ KPC), stwierdzenie utraty mocy nakazu (art. 505 § 3); najem komercyjny w interesie wynajmującego: podstawy KC, KPC, KRO
   1.17 (2026-12-26): MOD-FAKTY: założenie zamiast pustego pola przy poleceniu „przyjmij założenia”; ZADANIA-UBOCZNE: art. 5 UTH a status wierzyciela
   1.16 (2026-12-26): ZADANIA-UBOCZNE: zakres porównania KPC z ustawami zmieniającymi
   1.15 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
