@@ -72,8 +72,8 @@ legal design", patrz LD-P.6), z dodatkowym punktem bramki:
 6. Legal design — wynik D1–D5 ≥ 30/50 (60%)?
 ```
 
-Po potwierdzeniu → finalna wersja + `HYBRID-VALIDATION` + (jeśli .docx)
-`STRIP-VER-GATE` + `POST-VALIDATION`, identycznie jak w generatorze umów.
+Po potwierdzeniu → finalna wersja + `HYBRID-VALIDATION` + `POST-VALIDATION`
++ (jeśli .docx) `STRIP-VER-GATE`, identycznie jak w generatorze umów.
 
 ### Disclaimer
 

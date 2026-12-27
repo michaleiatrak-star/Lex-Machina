@@ -96,9 +96,10 @@ Potwierdź: „tak, generuj" — lub wskaż co poprawić.
 5. Przed eksportem do `.docx` → zastosuj standard typografii/layoutu z
    `view references/generator/legal-design-produkcyjny.md` (v1.17 — czcionka,
    bordery, ew. tabela „Kluczowe warunki" i spis treści wg progów LD-P.4),
-   następnie `view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE`
+   następnie `view shared/POST-VALIDATION.md`: znalezione wady popraw w tekście, zanim powstanie plik,
+   potem `view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE`
    oraz uruchom skill `docx` do formatowania pliku wynikowego.
-6. Po wygenerowaniu → `view shared/POST-VALIDATION.md`.
+6. Po wygenerowaniu otwórz plik i sprawdź, czy są w nim wszystkie poprawki z pkt 5.
 
 Wyjątek: „tryb express" / „zrób bez pytania" → generuj, ale dodaj nagłówek
 `[DRAFT — DO WERYFIKACJI]`.

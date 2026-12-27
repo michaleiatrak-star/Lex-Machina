@@ -155,7 +155,9 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
       (DPA/FM/waloryzacja/ZK/NDA/IP) nietriggerowane dla danego typu umowy
 
   FINALIZACJA (wspólna, obowiązkowa gdy powstaje dokument/raport wyjściowy):
-    AU-HYBRID → AU-STRIP → AU-POST → AU-DISC
+    AU-HYBRID → AU-POST → AU-STRIP → AU-DISC
+    (POST przed STRIP: poprawki z kontroli końcowej muszą wejść do tekstu i pliku;
+    STRIP zwraca pełny jednolity tekst z naniesionymi poprawkami, plik powstaje z niego)
 
   Pomiń w rejestrze pozycje nieistotne dla zadania (np. cała gałąź TRYB 1 gdy
   praca toczy się w TRYB 2) — oznacz "— N/A" z uzasadnieniem, nie usuwaj z raportu.
@@ -188,7 +190,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
   (F.1/F.1-LITE/F.2) — wyświetl PEŁNY REJESTR (✅/⚠️/—, zgodnie z FAZĄ 3
   shared/MOD-STEP-TRACKER.md).
 
-  Czy w gałęzi FINALIZACJA (AU-HYBRID/AU-STRIP/AU-POST/AU-DISC) istnieje
+  Czy w gałęzi FINALIZACJA (AU-HYBRID/AU-POST/AU-STRIP/AU-DISC) istnieje
   ≥1 wpis ⚠️ POMINIĘTY?
     TAK → ⛔ STOP BEZWZGLĘDNY. Oznacz dokument/raport jako
           ⚠️ DRAFT — NIEZWERYFIKOWANY. Wyświetl raport pominięć (format
@@ -296,7 +298,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 | Brakujące dane w Fazie 0 (⬛ pola) | **INTAKE-GAP** | `view shared/INTAKE-GAP.md` |
 | Przed wygenerowaniem umowy / klauzul | **HYBRID-VALIDATION** | `view shared/HYBRID-VALIDATION.md` |
 | Przed eksportem .docx / przekazaniem umowy | **STRIP-VER-GATE** | `view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE` |
-| Po wygenerowaniu dokumentu — walidacja spójności | **POST-VALIDATION** | `view shared/POST-VALIDATION.md` |
+| Po napisaniu treści, PRZED STRIP-VER-GATE i plikiem — walidacja spójności | **POST-VALIDATION** | `view shared/POST-VALIDATION.md` |
 | Formalna walidacja pisma (bloki A–J) | **MOD-WALIDACJA** | `view shared/MOD-WALIDACJA_v2.md` |
 | Weryfikacja zgodności treści z faktami źródłowymi | **FAKTY** | `view shared/FAKTY_v2.md` |
 | Terminy procesowe KPC/KP/KPA | **terminy** | `view JUR:terminy-procesowe` |
@@ -309,7 +311,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 > **HYBRID-VALIDATION wczytaj ZAWSZE przed wygenerowaniem jakiegokolwiek dokumentu wyjściowego.**
 > **DISCLAIMER dodaj ZAWSZE na końcu każdej odpowiedzi zawierającej analizę prawną.**
 > **WERYFIKACJA-ŚLAD: każdy przepis/termin/orzeczenie — znacznik ✅ [VER: źródło] lub ⚠️ [NIEWERYFIKOWANE].**
-> **⛔ STRIP-VER-GATE: po HYBRID-VALIDATION, przed eksportem umowy / regulaminu / OWU / wzorca —**
+> **⛔ STRIP-VER-GATE: po HYBRID-VALIDATION i POST-VALIDATION, przed eksportem umowy / regulaminu / OWU / wzorca —**
 > **view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE → SVG-1→SVG-2→SVG-3→SVG-4.**
 > **Blokada: nie generuj .docx ani nie przekazuj dokumentu bez zamknięcia SVG-1–SVG-3.**
 
