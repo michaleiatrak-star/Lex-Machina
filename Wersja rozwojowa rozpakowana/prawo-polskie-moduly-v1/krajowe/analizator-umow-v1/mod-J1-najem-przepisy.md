@@ -126,3 +126,17 @@ PUŁAPKA: Lokal wskazany do zamieszkania nie istnieje lub jest niedostępny →
   egzekucja utrudniona;
   utrata możliwości zamieszkania — najemca w 21 dni wskazuje inny lokal (art. 19a ust. 3)
 ```
+
+## NK-4 — ochrona wynajmującego w najmie komercyjnym (KC, KPC, KRO)
+
+Odczyt z t.j. ELI 2026-12-27: KC Dz.U. 2026 poz. 795, KPC Dz.U. 2026 poz. 468, KRO Dz.U. 2026 poz. 236.
+
+| Zagadnienie | Przepis i jego skutek |
+|---|---|
+| Wypowiedzenie najmu na czas oznaczony | art. 673 § 3 KC — tylko „w wypadkach określonych w umowie”; prawo wypowiedzenia „w każdym czasie bez przyczyny” tego nie spełnia, potrzebne konkretne wypadki |
+| Zwłoka z czynszem | art. 687 KC — wypowiedzenie bez zachowania terminów: zwłoka co najmniej za dwa pełne okresy płatności, uprzedzenie na piśmie i dodatkowy termin miesięczny |
+| Sprzedaż lokalu | art. 678 KC — nabywca wstępuje w najem i może go wypowiedzieć z zachowaniem terminów ustawowych (§ 1), chyba że umowa jest na czas oznaczony, pisemna, z datą pewną, a rzecz wydana (§ 2) |
+| Opóźnienie w zapłacie | art. 483 § 1 KC — kara umowna tylko za zobowiązanie niepieniężne; za opóźniony czynsz odsetki |
+| Wymiana zamków, zatrzymanie rzeczy | art. 342 KC — zakaz samowolnego naruszania posiadania; najbliższy skuteczny odpowiednik: ustawowy zastaw na rzeczach wniesionych (art. 670 § 1 KC, zaległość nie dłuższa niż rok) i sprzeciw wobec ich usunięcia (art. 671 § 2 KC) |
+| Odzyskanie zapłaty i lokalu bez procesu | art. 777 § 1 pkt 4 i 5 KPC — akt notarialny: wydanie lokalu (termin albo zdarzenie), zapłata do wskazanej sumy (zdarzenie i termin wystąpienia o klauzulę) |
+| Majątek wspólny najemcy | art. 41 § 1 KRO — egzekucja także z majątku wspólnego, gdy zobowiązanie zaciągnięto za zgodą drugiego małżonka |

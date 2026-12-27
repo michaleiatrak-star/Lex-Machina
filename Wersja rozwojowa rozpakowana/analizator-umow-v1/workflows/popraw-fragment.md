@@ -15,6 +15,9 @@ przerywa szerszy workflow analizy/generowania, żeby naprawić jeden paragraf.
 - w trakcie pełnej analizy/generowania użytkownik zatrzymuje proces, żeby
   naprawić jedno miejsce.
 
+**Cała umowa do poprawy** („popraw tę umowę”, „daj pełny poprawiony tekst”) →
+`workflows/korekta-umowy.md` (pełny tekst i osobny wykaz zmian).
+
 ---
 
 ## Krok 1 — zrozum, co poprawiamy

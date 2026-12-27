@@ -87,6 +87,18 @@ Sekcja „Najem” wyżej: umowa i ustawa o umowach. Ustawa o ochronie praw loka
 
 **NIE DOTYCZY prawa Rwandy.** Takiego najmu nie ma; opróżnienia lokalu dochodzi się wyrokiem albo ugodą będącą tytułem.
 
+### NK-4 — ochrona wynajmującego w najmie komercyjnym
+
+Rządzi umowa; polskich przepisów (art. 673, 678, 687, 670–671 KC, art. 777 KPC, art. 41 KRO) nie przenoś.
+
+| Zagadnienie | Rwanda |
+|---|---|
+| Wypowiedzenie | wypadki i terminy wpisz do umowy; ustawowych nie ustalono |
+| Zaległość z czynszem | zajęcie ruchomości najemcy przez komornika i pozew o zatwierdzenie w 48 godzin [KPC art. 231]; samowolna eksmisja i wymiana zamków to ryzyko karne |
+| Kara umowna, także za niewydanie lokalu | rozsądna wobec szkody rzeczywistej albo możliwej [UM art. 146] |
+| Małżonek i współuprawnieni | zgoda [GR art. 22] |
+| Odzyskanie lokalu bez procesu | odpowiednika aktu z art. 777 KPC nie ustalono; wyrok albo ugoda będąca tytułem |
+
 ### I.1 MAPA PRAWNA ZAKAZU KONKURENCJI
 
 Sekcja „Zakaz konkurencji” wyżej.

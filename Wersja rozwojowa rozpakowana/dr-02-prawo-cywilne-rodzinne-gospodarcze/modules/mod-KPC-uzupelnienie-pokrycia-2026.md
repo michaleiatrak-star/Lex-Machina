@@ -74,7 +74,9 @@ Ustal:
 
 Przed zastosowaniem:
 1. ustal, czy konsument jest stroną sporu z przedsiębiorcą;
-2. sprawdź właściwość i szczególne obowiązki przedsiębiorcy;
+2. sprawdź właściwość (konsument może pozwać także przed sąd swojego miejsca zamieszkania, z wyjątkiem właściwości
+   wyłącznej — art. 458¹⁴ § 4) i koncentrację po stronie przedsiębiorcy: powód — w pozwie, pozwany — w odpowiedzi na
+   pozew (art. 458¹⁵ § 1); spóźnione twierdzenia i dowody podlegają pominięciu, z wyjątkami z § 4 — konsument o to wnosi;
 3. sprawdź szczególny skutek procesowy nielojalnego zachowania przedsiębiorcy,
    w tym dla kosztów, wyłącznie w aktualnym brzmieniu przepisów.
 

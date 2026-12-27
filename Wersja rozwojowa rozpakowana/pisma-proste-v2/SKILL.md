@@ -1,6 +1,6 @@
 ---
 name: pisma-proste-v2
-version: "2.46"
+version: "2.48"
 type: executive-pisma
 status: production
 description: "Proste pisma prawne i urzędowe: wezwania, wnioski, odpowiedzi i krótsze dokumenty; kompletność danych, aktualna weryfikacja prawa i walidacja przed wygenerowaniem pliku."
@@ -375,6 +375,9 @@ SYTUACJA C — niestandardowy stan faktyczny
 
 ─── TREŚĆ PISMA ──────────────────────────────────────────────
 [pełna treść gotowa do skopiowania / wysłania]
+
+─── KONIEC PISMA ─────────────────────────────────────────────
+CZĘŚĆ ROBOCZA (nie wysyłać i nie składać)
 
 💡 UWAGI PRAKTYCZNE
    [1–3 krótkie wskazówki dotyczące tego konkretnego pisma]

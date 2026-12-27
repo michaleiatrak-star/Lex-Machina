@@ -17,6 +17,7 @@ lub EPU). Termin: **2 tygodnie** od doręczenia nakazu przy doręczeniu w kraju,
 - ⛔ **art. 500–504 KPC są UCHYLONE** — powoływanie art. 503 jest błędem
 - **art. 505³⁵–505³⁷ w zw. z art. 505²⁸ §1 KPC** — sprzeciw od nakazu w EPU: bez dowodów,
   skutek w postaci umorzenia postępowania
+- **art. 458¹⁴ § 1, art. 458¹⁵ § 1 i 4 KPC** — powód-przedsiębiorca przeciwko konsumentowi: ma powołać wszystkie twierdzenia i dowody w pozwie (art. 458¹⁵ § 1 KPC), a spóźnione podlegają pominięciu, chyba że uprawdopodobni, że nie mógł ich powołać wcześniej albo że potrzeba wynikła później (§ 4)
 - Sprzeciw nie jest wymieniony wśród pism opłacanych w art. 19 KSCU — brak opłaty
 
 > ⚠ Weryfikuj aktualność przepisów na ELI (RZĄD 1) przed użyciem.
@@ -67,6 +68,8 @@ doręczonego pozwanemu w dniu [data doręczenia].
 3. [w EPU pominąć — przy umorzeniu każda strona ponosi swoje koszty,
    art. 505³⁷ § 1 KPC] Zasądzenie od powoda na rzecz pozwanego kosztów postępowania
    według norm przepisanych.
+4. [pozwany konsument, powód przedsiębiorca; w EPU pominąć] Pominięcie twierdzeń i dowodów,
+   których powód nie powołał w pozwie (art. 458¹⁵ § 1 i 4 KPC).
 
                        UZASADNIENIE
 

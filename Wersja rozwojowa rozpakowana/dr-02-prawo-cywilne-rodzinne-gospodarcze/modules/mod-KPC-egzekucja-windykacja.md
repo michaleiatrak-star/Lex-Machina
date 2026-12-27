@@ -434,6 +434,19 @@ Mediacja (art. 183¹ i n. KPC):
 4. Złóż wniosek egzekucyjny jednocześnie z kilkoma sposobami egzekucji.
 5. Przy braku majątku → rozważ skargę pauliańską (art. 527 KC), a gdy dłużnikiem jest sp. z o.o. i egzekucja bezskuteczna — odpowiedzialność członków zarządu (art. 299 KSH); spółka osobowa — klauzula przeciwko wspólnikowi (art. 778¹ KPC).
 
+### Pozwany z nakazem zapłaty w postępowaniu upominawczym (sprzeciw)
+
+Termin, tryb i wyjątki dla EPU → `view JUR:pisma-proste-spa-sprzeciw`. W treści sprzeciwu:
+
+1. Zakres zaskarżenia i zarzuty (art. 480³ § 2 KPC); data doręczenia i zachowanie terminu.
+2. Powód-przedsiębiorca przeciwko konsumentowi: ma powołać wszystkie twierdzenia i dowody w pozwie (art. 458¹⁵ § 1 KPC), a spóźnione podlegają pominięciu, chyba że uprawdopodobni, że nie mógł ich powołać wcześniej albo że potrzeba wynikła później (§ 4). Pozwany konsument wnosi o pominięcie takich dowodów, zwłaszcza gdy przy pozwie brakuje umowy, wykazu wierzytelności albo dowodu wymagalności.
+3. Przedawnienie: daty końca każdego terminu, który wchodzi w grę (także krótszego, z uzasadnieniem kwalifikacji umowy), osobno dla każdej raty; początek biegu (art. 120 § 1 KC). Wobec konsumenta skutek wynika z ustawy (art. 117 § 2¹ KC): napisz, że sąd uwzględnia go bez zarzutu.
+4. Przed zarzutem o próbie polubownej sprawdź art. 458¹⁶ KPC (koszty przy zaniechaniu próby przez przedsiębiorcę).
+5. Na wniosek strony sąd stwierdza postanowieniem utratę mocy nakazu (art. 505 § 3 KPC); sama utrata mocy następuje z ustawy (§ 2). Wystarczy wniosek, bez osobnego wywodu.
+6. Powód z przelewu: wierzytelność stwierdzona pismem wymaga przelewu stwierdzonego pismem (art. 511 KC); niepodpisany wyciąg albo brak wykazu tego nie dowodzi.
+7. Rat, których klient nie zapłacił, nie wyróżniaj osobnym punktem pisma: chronią je zarzuty obejmujące całość, a słabość opisz tylko w części roboczej.
+8. Strona bez pełnomocnika: żądanie rozprawy także w jej nieobecności (art. 209 KPC).
+
 ### Perspektywa dłużnika
 
 1. Sprawdź przedawnienie roszczenia stwierdzonego tytułem (co do zasady 6 lat, świadczenia okresowe należne w przyszłości 3 lata — art. 125 KC). Zarzut zgłoszony komornikowi nie kończy egzekucji: potrzebne powództwo opozycyjne (art. 840 § 1 pkt 2 KPC). Wyjątek: gdy przedawnienie wynika z treści tytułu, a wierzyciel nie dołączył dokumentu o przerwaniu biegu, komornik odmawia wszczęcia (art. 804 § 2, art. 797 § 1¹).

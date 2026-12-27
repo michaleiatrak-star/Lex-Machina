@@ -1,6 +1,6 @@
 ---
 name: analizator-umow-v1
-version: "1.69"
+version: "1.72"
 type: executive-umowy
 status: production
 description: "Analiza, redakcja, negocjacje i generowanie umów oraz dokumentów korporacyjnych, HR i RODO: ryzyka klauzul, B2B/B2C, praca, najem, IT/SaaS, IP, founders, finansowanie i PZP."
@@ -155,7 +155,9 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
       (DPA/FM/waloryzacja/ZK/NDA/IP) nietriggerowane dla danego typu umowy
 
   FINALIZACJA (wspólna, obowiązkowa gdy powstaje dokument/raport wyjściowy):
-    AU-HYBRID → AU-STRIP → AU-POST → AU-DISC
+    AU-HYBRID → AU-POST → AU-STRIP → AU-DISC
+    (POST przed STRIP: poprawki z kontroli końcowej muszą wejść do tekstu i pliku;
+    STRIP zwraca pełny jednolity tekst z naniesionymi poprawkami, plik powstaje z niego)
 
   Pomiń w rejestrze pozycje nieistotne dla zadania (np. cała gałąź TRYB 1 gdy
   praca toczy się w TRYB 2) — oznacz "— N/A" z uzasadnieniem, nie usuwaj z raportu.
@@ -188,7 +190,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
   (F.1/F.1-LITE/F.2) — wyświetl PEŁNY REJESTR (✅/⚠️/—, zgodnie z FAZĄ 3
   shared/MOD-STEP-TRACKER.md).
 
-  Czy w gałęzi FINALIZACJA (AU-HYBRID/AU-STRIP/AU-POST/AU-DISC) istnieje
+  Czy w gałęzi FINALIZACJA (AU-HYBRID/AU-POST/AU-STRIP/AU-DISC) istnieje
   ≥1 wpis ⚠️ POMINIĘTY?
     TAK → ⛔ STOP BEZWZGLĘDNY. Oznacz dokument/raport jako
           ⚠️ DRAFT — NIEZWERYFIKOWANY. Wyświetl raport pominięć (format
@@ -296,7 +298,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 | Brakujące dane w Fazie 0 (⬛ pola) | **INTAKE-GAP** | `view shared/INTAKE-GAP.md` |
 | Przed wygenerowaniem umowy / klauzul | **HYBRID-VALIDATION** | `view shared/HYBRID-VALIDATION.md` |
 | Przed eksportem .docx / przekazaniem umowy | **STRIP-VER-GATE** | `view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE` |
-| Po wygenerowaniu dokumentu — walidacja spójności | **POST-VALIDATION** | `view shared/POST-VALIDATION.md` |
+| Po napisaniu treści, PRZED STRIP-VER-GATE i plikiem — walidacja spójności | **POST-VALIDATION** | `view shared/POST-VALIDATION.md` |
 | Formalna walidacja pisma (bloki A–J) | **MOD-WALIDACJA** | `view shared/MOD-WALIDACJA_v2.md` |
 | Weryfikacja zgodności treści z faktami źródłowymi | **FAKTY** | `view shared/FAKTY_v2.md` |
 | Terminy procesowe KPC/KP/KPA | **terminy** | `view JUR:terminy-procesowe` |
@@ -309,7 +311,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 > **HYBRID-VALIDATION wczytaj ZAWSZE przed wygenerowaniem jakiegokolwiek dokumentu wyjściowego.**
 > **DISCLAIMER dodaj ZAWSZE na końcu każdej odpowiedzi zawierającej analizę prawną.**
 > **WERYFIKACJA-ŚLAD: każdy przepis/termin/orzeczenie — znacznik ✅ [VER: źródło] lub ⚠️ [NIEWERYFIKOWANE].**
-> **⛔ STRIP-VER-GATE: po HYBRID-VALIDATION, przed eksportem umowy / regulaminu / OWU / wzorca —**
+> **⛔ STRIP-VER-GATE: po HYBRID-VALIDATION i POST-VALIDATION, przed eksportem umowy / regulaminu / OWU / wzorca —**
 > **view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE → SVG-1→SVG-2→SVG-3→SVG-4.**
 > **Blokada: nie generuj .docx ani nie przekazuj dokumentu bez zamknięcia SVG-1–SVG-3.**
 
@@ -330,7 +332,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 
 | Sygnał od użytkownika | Workflow | Essentialia z |
 |---|---|---|
-| *„wygeneruj/napisz/przygotuj umowę [typ]"* | `workflows/generator-umowy.md` | moduły G/H/I/J0–J10/MA (routing jak w analizie) |
+| *„wygeneruj/napisz/przygotuj umowę [typ]"* | `workflows/generator-umowy.md` | moduły G/H/I/J0–J10/MA (routing jak w analizie); notatka do projektu — KROK 6 |
 | *„wygeneruj/napisz regulamin [sklepu/SaaS/usług]"* | `workflows/generator-regulaminu.md` | `JUR:umowy-essentialia-regulaminy-i-korporacyjne § 1` + `JUR:umowy-shared-abusive-clauses` |
 | *„wygeneruj statut/umowę spółki"* | `workflows/generator-dokumentow-korporacyjnych.md` (Ścieżka A) | `JUR:umowy-fa-founders-dokumenty-zalozycielskie` (J20.5) |
 | *„przygotuj uchwałę/protokół zgromadzenia/zarządu"* | `workflows/generator-dokumentow-korporacyjnych.md` (Ścieżka B) | `JUR:umowy-essentialia-regulaminy-i-korporacyjne § 2` |
@@ -374,6 +376,7 @@ pliku) obowiązują generowanie identycznie jak analizę — bez wyjątku.
 | *„czy mogę to podpisać"*, *„szybki rzut oka"*, *„triage"* | `workflows/triage-szybki.md` | Szybszy filtr 🟢/🟡/🔴 PRZED decyzją o głębokości F.1/F.1-LITE/F.2 (FAZA 0) — nie zastępuje ich, poprzedza |
 | *„ocena drugiej strony"*, *„co mogą zarzucić"*, *„devil's advocate"*, *„red team"* | `workflows/ocena-drugiej-strony.md` | Komplementarny do Modułu D (audyt ryzyk z perspektywy KLIENTA) — ten patrzy z perspektywy OPONENTA |
 | *„popraw § X"*, wklejony fragment do korekty, przerwanie szerszego workflow dla jednej poprawki | `workflows/popraw-fragment.md` | Ustandaryzowana wersja Trybu 4 (UZUPEŁNIENIE) z E.1 `mod-core-checklist.md` dla POJEDYNCZEGO fragmentu |
+| *„popraw tę umowę"*, *„skoryguj umowę w interesie…"*, *„nanieś poprawki i daj pełny tekst"* | `workflows/korekta-umowy.md` | TRYB 2 dla CAŁEJ umowy: pełny czysty tekst i osobny wewnętrzny wykaz zmian; CAL-GATE przed redakcją |
 
 ---
 

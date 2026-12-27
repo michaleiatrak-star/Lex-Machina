@@ -30,7 +30,10 @@ brzmienie cytuj z ELI, nie z modułu.
 □ Kwota należności głównej + odsetki narosłe do dnia wezwania
 □ [B2B] Kwota ryczałtu windykacyjnego (progi i kurs przeliczenia: `JUR:pisma-proste-spe-ostateczne-rekompensata`)
 □ Termin do zapłaty (3–5 dni roboczych)
-□ Numer rachunku bankowego do zapłaty
+□ Numer rachunku bankowego do zapłaty (sprawdź cyfry kontrolne; przy błędzie pole do uzupełnienia,
+  a w części roboczej informacja, że podany numer jest nieprawidłowy)
+□ Co dłużnik odpowiedział dotychczas: uznanie długu i każdy powód zwłoki (np. „zapłacimy, gdy wpłyną
+  środki od odbiorcy”, reklamacja, potrącenie)
 □ Czy wierzyciel jest abonentem BIG/KRD? (wpis po bezskutecznym upływie terminu)
 □ Forma doręczenia (list polecony za potwierdzeniem odbioru — obowiązkowe)
 ```
@@ -76,6 +79,9 @@ Powyższe wymagalne wierzytelności wynikają z [umowy nr [numer] zawartej
 dnia [data] / faktury VAT nr [numer] z dnia [data] / innej podstawy].
 Termin płatności upłynął dnia [data]. Wezwanie do zapłaty z dnia [data
 poprzedniego wezwania] pozostało bez odpowiedzi / zostało zignorowane.
+
+[Gdy dłużnik podał powód zwłoki lub odmowy: przytocz go i odpowiedz na niego wprost, jednym lub
+dwoma zdaniami, osobno na każdy powód. Uznanie długu przytocz dosłownie, z datą.]
 
                     KONSEKWENCJE BRAKU ZAPŁATY
 

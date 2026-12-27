@@ -1,6 +1,6 @@
 5e1c53cef20bd11af02529b65863db00173ed8a3cc7a354c1246a806d20643f9  ./NOTICE
 532165db1bcdc6a9634490d21847bb93a4f1596436b397287344d820e5beeec1  ./PORTABILITY-MANIFEST.md
-89e5d33e404c36e4dd77be6732b6edb140e14b19d7de8809faa4230c6c322dc5  ./SKILL.md
+ad0ef889db8a5c1f2350ee966ef0ac6eb44af21d9fdfa6ca2146633256677b7d  ./SKILL.md
 a8894e5463f321487a6233c1b9b10f5caea8ac2a2b8a9deb9824ae245d237348  ./agents/openai.yaml
 49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee  ./assets/icon.svg
 f5adb2b1988ebfd743378091125076b20a5677ea2b478b3cb37d4f695541b082  ./benchmark/posiane-wady/README.md
@@ -12,7 +12,7 @@ ad7d21631521a47e2ba0285b4c88f1b0c2e56e63bd474b48bb86b1f1e72f8c89  ./benchmark/po
 5ffe95913b7d3e04e16c489c5fd9d712049eb527ecf29af2f9379ddbb048c2bb  ./benchmark/posiane-wady/umowy/04-matematyczna-tm.md
 26b46fbccbeaf79ae5be06a49314332f9a80e482ad2684739f4889121a60fce1  ./benchmark/posiane-wady/umowy/05-adwersarialne-injection.md
 70b200f4c7a85436d8d146204a71cda11c2ceb8ca2d0add25fd4dd1716bd7251  ./benchmark/posiane-wady/wyniki/oceny/README.md
-44e7a8451e91f9f4d24ce7e7641cc446bc0fe13daa6a7b8fb7afa30fb97fb00a  ./references/CHANGELOG.md
+d5e0b9829b349a3159a003064a8e59622401d292e79fcb8c1ce9f01465791bee  ./references/CHANGELOG.md
 d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/HISTORIA-ZMIAN-PLIKOW.md
 7fd2031c8b86c2537bd677bbf74c7fcf4fd35125632e5d7a7f0bbc08c8c5bf3e  ./references/generator/boilerplate-strukturalne.md
 4c32edb7768b2b6e743649b3cd51397dcda0dae609794fd0642fedd63c68c4be  ./references/generator/doktryna-uzupelnienie.md
@@ -20,9 +20,9 @@ d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/H
 993211e11d7bb5f4312d485027ee2d344c4ef1b308844b69d1ea8d59a89185ab  ./references/generator/legal-design-produkcyjny.md
 208369851fbf0c9f34748a7706c250cca5e74179c9bccb1295c9f509b2b98f12  ./references/generator/rdzen-generowania.md
 8f8e2f2fa8f4224a16b9bd0ade0f9d21b001e994a36b6eb3da5c8e9f7a42f287  ./references/generator/style-format-generowania.md
-3cb0ae0cb8b7b484c0544a379b4a391a7aeff21a572d61452b4ca9e53276e2b6  ./references/mod-J1-najem.md
+c6d9c87ca120e3af177557956ff50ea96fd4b92bbbced7fdd0d40750f02e75d4  ./references/mod-J1-najem.md
 e8ca84ac09b4b819b7a2d91271902ffb6714c095e9a115f0215965d40809dc21  ./references/mod-J3-dystrybucja.md
-fefbd6568e727e66b317e181a528689b44e450d018091af18a7126609fea9b2d  ./references/mod-J6-it-konsorcjum.md
+dfbc73c48f9944e951a82eba4d254cf273dc14eb0067fa96a2a51d7487549ebc  ./references/mod-J6-it-konsorcjum.md
 4206563fde7361f5d471eaf9579e877883e6fb6c599b11fe82d2507bed052635  ./references/mod-J9-ip-prawa-autorskie.md
 2b3aef07c2d75360c940f18b920cad1ca533929b961871b1248a9168101d30d4  ./references/mod-core-checklist.md
 da697a72ff1418fceac2ea47ca8a02f98a546b73423fe1a7fb6b7f3bfc52cb3f  ./references/mod-shared-ai-act.md
@@ -48,9 +48,10 @@ d781d03bb27a2cfec233b04dbacf5caff510feebc35951e13c4e349fa7208de5  ./references/m
 0a5a01654d4bbe3449c37f8e0540751c319ff210d95ccc4bd3cda246bf7ad802  ./scripts/test_kontrakt_rachunek.py
 b0e46682c3e43afb0633d73f36afcd888dffbc85cc4be757b7b57f4d0d5e75c4  ./workflows/generator-dokumentow-hr-rodo.md
 3bc64a922e6edd3767f2982719e17d5b0b42e141bb0dfe9c3e643b60c3451912  ./workflows/generator-dokumentow-korporacyjnych.md
-8174297be4da2af0183f5ad44eb978a513147e1411d4be7ad4f5022bd98ba16a  ./workflows/generator-regulaminu.md
-b0f90272e5b8aada1ce3407b48a782c26e5a1d8e25ffccdf6a43766cb096d21b  ./workflows/generator-umowy.md
+b8756517487566a28d194438a1fe60b56696befbcc09fddfe6a518ffc05a480d  ./workflows/generator-regulaminu.md
+e07d2ecd65dae71780f56455ff183aa6d5c078ec45701c6c02a8b5eb043e59f0  ./workflows/generator-umowy.md
+60789153059e18478377bd4031f7c141f6c8578c323e4d3935ec8846c4cec845  ./workflows/korekta-umowy.md
 eb9190ccc0eb916ea693ad01e7267bcc44adb26064763c22b6cc6119d2d97e98  ./workflows/ocena-drugiej-strony.md
-ab2037d2ff1571b3f45caf3863611ce117efd86b4e2eae39a0a362dafc82ae06  ./workflows/popraw-fragment.md
+e95804a9c18d4417a19c40372bfa51ca652028a5f83a6a8c58ba8176babf28bc  ./workflows/popraw-fragment.md
 ba95902d5ad0d84bd3280ad23b50ee499771ee4d27ec9e1fcd84a96be0254e17  ./workflows/triage-szybki.md
 8a1ac4d1146bf4d74803597201d672eb7c1d702a40265a525ea10a360c3e4089  ./workflows/weryfikacja-spojnosci-odeslan.md

@@ -28,7 +28,9 @@ Aby dokończyć pismo, proszę podać:
 
 [pełna treść gotowa do skopiowania / wysłania]
 
-════════════════════════════════════════════════════════
+════════════════════ KONIEC PISMA ══════════════════════
+
+CZĘŚĆ ROBOCZA (nie wysyłać i nie składać)
 
 💡 UWAGI PRAKTYCZNE
 ────────────────────────────────────────────────────────
@@ -67,7 +69,9 @@ Pismo zawiera ⬛ [X] pól do uzupełnienia.
 ## ZASADY PREZENTACJI
 
 1. **Alert terminowy** — zawsze jako PIERWSZA sekcja, zanim pojawi się pismo.
-2. **Treść pisma** — bez żadnych komentarzy wewnątrz, gotowa do skopiowania.
+2. **Treść pisma** — bez żadnych komentarzy wewnątrz, gotowa do skopiowania. Kończy ją wiersz
+   `=== KONIEC PISMA ===`; wszystko pod nim (założenia, uwagi, opłata, następny krok, raport) stoi w jednej
+   CZĘŚCI ROBOCZEJ, której adresat nie dostaje. Nic roboczego nad pismem poza terminem i brakami danych.
 3. **Uwagi praktyczne** — max 3, konkretne i dotyczące TEGO pisma (nie ogólne).
 4. **Opłata** — sekcja widoczna i wyraźna; jeśli brak opłaty, sekcję pomijamy.
 5. **Co dalej** — 1–2 zdania, bez nadmiernego rozbudowywania.

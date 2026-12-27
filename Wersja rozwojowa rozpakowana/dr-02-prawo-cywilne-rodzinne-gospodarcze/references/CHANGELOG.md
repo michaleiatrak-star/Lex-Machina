@@ -1,5 +1,7 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.180 (2026-12-27): Sprzeciw: przelew stwierdzony pismem, przedawnienie wobec konsumenta z ustawy, rozprawa w nieobecności strony w sprzeciwie od nakazu (art. 511, 117, 120 KC, art. 209 KPC)
+- 3.179 (2026-12-27): Sprzeciw od nakazu zapłaty: koncentracja dowodów przedsiębiorcy w sporze z konsumentem (art. 458¹⁴–458¹⁵ KPC), stwierdzenie utraty mocy nakazu (art. 505 § 3)
 - 3.178 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
 - 3.177 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 3.176 (2026-12-24): Wiersze aktów: specustawa przeciwpowodziowa (2026/104, 2026/436), CPK (2026/1433)
