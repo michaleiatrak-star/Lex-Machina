@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.329 (2026-12-27): wzory urzędowe: rozporządzenie Dz.U. 2018 poz. 287 nie obowiązuje najpóźniej od lutego 2019 r. (art. 389 ust. 1 ustawy o SOP)
 - 6.328 (2026-12-27): wzory_urzedowe.py: lista MOC (uchylony przepis upoważniający) przenoszona do rejestru i indeksów DR przy każdej aktualizacji
 - 6.327 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
 - 6.326 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)

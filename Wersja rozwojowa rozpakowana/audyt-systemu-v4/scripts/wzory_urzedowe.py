@@ -295,6 +295,8 @@ MOC = {
     "DU/2001/408": "⛔ NIE OBOWIĄZUJE od 13.12.2025: dział XI KP (upoważnienie w art. 241¹¹ § 6) uchylił art. 40 pkt 8 ustawy "
                    "z 5.11.2025, Dz.U. 2025 poz. 1661, bez utrzymania aktu w mocy; układ zgłasza się według art. 52 ust. 3 tej "
                    "ustawy (do czasu utworzenia KEUZP)",
+    "DU/2018/287": "⛔ NIE OBOWIĄZUJE najpóźniej od lutego 2019 r.: art. 389 ust. 1 ustawy o Służbie Ochrony Państwa (Dz.U. 2018 "
+                   "poz. 138) utrzymał akty z art. 128 ust. 6 ustawy o BOR najwyżej 12 miesięcy od 1.02.2018",
     **{e: _SPRAWDZ.format("art. 31 ustawy o statystyce publicznej") for e in ("DU/2015/561", "DU/2016/460", "DU/2017/837")},
     "DU/2020/1744": _SPRAWDZ.format("art. 239 Prawa upadłościowego"),
     "DU/2005/751": _SPRAWDZ.format("art. 11 ustawy o organizacji rynku mleka, brak w t.j. Dz.U. 2023 poz. 1228"),
@@ -310,7 +312,6 @@ MOC = {
         ("DU/2002/1664", "o bezpośrednim wyborze wójta, Dz.U. 2002 poz. 984", "1.08.2011"),
         ("DU/2003/228", "o administrowaniu obrotem towarami z zagranicą, Dz.U. 2002 poz. 1572", "1.05.2004"),
         ("DU/2004/318", "o regulacji rynku mleka, Dz.U. 2001 poz. 1446", "1.05.2004"),
-        ("DU/2018/287", "o Biurze Ochrony Rządu, Dz.U. 2001 poz. 298", "1.02.2018"),
     )},
 }
 
