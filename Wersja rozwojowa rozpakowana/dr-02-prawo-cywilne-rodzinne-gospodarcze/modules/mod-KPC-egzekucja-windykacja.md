@@ -440,9 +440,12 @@ Termin, tryb i wyjątki dla EPU → `view JUR:pisma-proste-spa-sprzeciw`. W tre�
 
 1. Zakres zaskarżenia i zarzuty (art. 480³ § 2 KPC); data doręczenia i zachowanie terminu.
 2. Powód-przedsiębiorca przeciwko konsumentowi: ma powołać wszystkie twierdzenia i dowody w pozwie (art. 458¹⁵ § 1 KPC), a spóźnione podlegają pominięciu, chyba że uprawdopodobni, że nie mógł ich powołać wcześniej albo że potrzeba wynikła później (§ 4). Pozwany konsument wnosi o pominięcie takich dowodów, zwłaszcza gdy przy pozwie brakuje umowy, wykazu wierzytelności albo dowodu wymagalności.
-3. Przedawnienie: daty końca każdego terminu, który wchodzi w grę (także krótszego), osobno dla każdej raty.
+3. Przedawnienie: daty końca każdego terminu, który wchodzi w grę (także krótszego, z uzasadnieniem kwalifikacji umowy), osobno dla każdej raty; początek biegu (art. 120 § 1 KC). Wobec konsumenta skutek wynika z ustawy (art. 117 § 2¹ KC): napisz, że sąd uwzględnia go bez zarzutu.
 4. Przed zarzutem o próbie polubownej sprawdź art. 458¹⁶ KPC (koszty przy zaniechaniu próby przez przedsiębiorcę).
-5. Na wniosek strony sąd stwierdza postanowieniem utratę mocy nakazu (art. 505 § 3 KPC); sama utrata mocy następuje z ustawy (§ 2).
+5. Na wniosek strony sąd stwierdza postanowieniem utratę mocy nakazu (art. 505 § 3 KPC); sama utrata mocy następuje z ustawy (§ 2). Wystarczy wniosek, bez osobnego wywodu.
+6. Powód z przelewu: wierzytelność stwierdzona pismem wymaga przelewu stwierdzonego pismem (art. 511 KC); niepodpisany wyciąg albo brak wykazu tego nie dowodzi.
+7. Rat, których klient nie zapłacił, nie wyróżniaj osobnym punktem pisma: chronią je zarzuty obejmujące całość, a słabość opisz tylko w części roboczej.
+8. Strona bez pełnomocnika: żądanie rozprawy także w jej nieobecności (art. 209 KPC).
 
 ### Perspektywa dłużnika
 
