@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.217 (2026-12-27): Odczyt Dz.U. z lat 2000–2011: wielkie litery Ł, Ż, Ń, Ć, Ź i osobne kodowanie formularzy wklejonych w akt (DU/2001/81), ten sam kod co w aplikacji; wyszukiwanie frazy mimo końca wiersza i łącznej pisowni „nie”
+  Wersja bieżąca: 6.218 (2026-12-27): Konektor ISAP/ELI: „nie znaleziono” z api.sejm.gov.pl potwierdza drugi urzędowy host ELI (akt DU/1997/517 bywał uznany za nieistniejący); nagłówek strony dwóch aktów („Poz. 824 i 825”) nie wchodzi w treść przepisu
+  6.217 (2026-12-27): Odczyt Dz.U. z lat 2000–2011: wielkie litery Ł, Ż, Ń, Ć, Ź i osobne kodowanie formularzy wklejonych w akt (DU/2001/81), ten sam kod co w aplikacji; wyszukiwanie frazy mimo końca wiersza i łącznej pisowni „nie”
   6.215 (2026-12-26): ZADANIA-UBOCZNE: zakres porównania KPC z ustawami zmieniającymi
   6.214 (2026-12-26): ISAP: własny artykuł ustawy ogłoszonej po t.j. o numerze pytanego przepisu nie jest jego zmianą (DU/2026/1003 a art. 109 KPC)
   6.213 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
