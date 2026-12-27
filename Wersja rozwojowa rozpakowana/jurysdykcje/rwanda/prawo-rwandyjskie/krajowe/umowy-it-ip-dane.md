@@ -52,11 +52,15 @@ możliwość zakazu sądowego. Klauzula nie może blokować zgłoszenia nieprawi
 
 ## Sekcje wywoływane przez narzędzia
 
-Nazwy sekcji są stałe we wszystkich krajach, bo wskazują je narzędzia. „NIE DOTYCZY” oznacza, że instytucji nie ma: napisz to i nie szukaj polskiego przepisu.
+Nazwy sekcji są stałe we wszystkich krajach, bo wskazują je narzędzia. „NIE DOTYCZY” oznacza, że instytucji nie ma: napisz to i nie szukaj polskiego przepisu. „BRAK opracowania” oznacza, że pakiet nie ma jeszcze tej treści, a nie że instytucji nie ma.
 
 ### mod-J6-it-konsorcjum.md — prawo autorskie do programów i umowy IT
 
 Sekcje „Prawa do utworu i programu” oraz „Umowa IT i SaaS” wyżej.
+
+### Korekta umowy IT w interesie zamawiającego
+
+**BRAK opracowania w pakiecie Rwandy.** Napisz to i nie przenoś polskich przepisów; reguły ogólne: „Prawa do utworu i programu” oraz „Umowa IT i SaaS” wyżej.
 
 ### J6.1 Podstawy prawne
 

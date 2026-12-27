@@ -1,6 +1,6 @@
 5e1c53cef20bd11af02529b65863db00173ed8a3cc7a354c1246a806d20643f9  ./NOTICE
 532165db1bcdc6a9634490d21847bb93a4f1596436b397287344d820e5beeec1  ./PORTABILITY-MANIFEST.md
-53333c6edba7d5ad68a6a4228efcfa5faa684f085751a616fa344e5500c74eed  ./SKILL.md
+c9cd6ce8ce0fe160ef8f2bf4cb22f05a0a41ae44983ae846e5248074892db2c3  ./SKILL.md
 a8894e5463f321487a6233c1b9b10f5caea8ac2a2b8a9deb9824ae245d237348  ./agents/openai.yaml
 49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee  ./assets/icon.svg
 f5adb2b1988ebfd743378091125076b20a5677ea2b478b3cb37d4f695541b082  ./benchmark/posiane-wady/README.md
@@ -12,7 +12,7 @@ ad7d21631521a47e2ba0285b4c88f1b0c2e56e63bd474b48bb86b1f1e72f8c89  ./benchmark/po
 5ffe95913b7d3e04e16c489c5fd9d712049eb527ecf29af2f9379ddbb048c2bb  ./benchmark/posiane-wady/umowy/04-matematyczna-tm.md
 26b46fbccbeaf79ae5be06a49314332f9a80e482ad2684739f4889121a60fce1  ./benchmark/posiane-wady/umowy/05-adwersarialne-injection.md
 70b200f4c7a85436d8d146204a71cda11c2ceb8ca2d0add25fd4dd1716bd7251  ./benchmark/posiane-wady/wyniki/oceny/README.md
-a3a1bf5a50b7340077ce23efb44fd6e82a502778bcd113128a4f7ae8fde89e6f  ./references/CHANGELOG.md
+5104d6cd626521e7baa4536656647270acafe87bfe93e17e2f68f5e09feea3b3  ./references/CHANGELOG.md
 d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/HISTORIA-ZMIAN-PLIKOW.md
 7fd2031c8b86c2537bd677bbf74c7fcf4fd35125632e5d7a7f0bbc08c8c5bf3e  ./references/generator/boilerplate-strukturalne.md
 4c32edb7768b2b6e743649b3cd51397dcda0dae609794fd0642fedd63c68c4be  ./references/generator/doktryna-uzupelnienie.md
@@ -50,7 +50,7 @@ b0e46682c3e43afb0633d73f36afcd888dffbc85cc4be757b7b57f4d0d5e75c4  ./workflows/ge
 3bc64a922e6edd3767f2982719e17d5b0b42e141bb0dfe9c3e643b60c3451912  ./workflows/generator-dokumentow-korporacyjnych.md
 10d6c242db103b15a064d56028f924fb3d349b2fd9de5048fe5f220af7b45f10  ./workflows/generator-regulaminu.md
 e837dec047559e44ef29bf8a4158851f3322450e5215a4aee48b78200b33e750  ./workflows/generator-umowy.md
-b936575de8831e46af0a1448163532f15766f208174e6e7766b995ab9cd61b6d  ./workflows/korekta-umowy.md
+8ec44671a06058acc6e28aac628c6f7750858d7dc3cdcf62787683fb5af2e28b  ./workflows/korekta-umowy.md
 eb9190ccc0eb916ea693ad01e7267bcc44adb26064763c22b6cc6119d2d97e98  ./workflows/ocena-drugiej-strony.md
 e95804a9c18d4417a19c40372bfa51ca652028a5f83a6a8c58ba8176babf28bc  ./workflows/popraw-fragment.md
 ba95902d5ad0d84bd3280ad23b50ee499771ee4d27ec9e1fcd84a96be0254e17  ./workflows/triage-szybki.md

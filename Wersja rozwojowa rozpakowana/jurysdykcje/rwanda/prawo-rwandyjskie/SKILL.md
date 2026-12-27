@@ -1,13 +1,14 @@
 ---
 name: prawo-rwandyjskie
-version: "1.5"
+version: "1.6"
 type: domain-router
 description: "Fasada routingu prawa Rwandy: wybiera jedną z dziedzin RW-01–RW-16 i przekazuje sprawę do jej modułów; źródło: Official Gazette (amategeko.gov.rw)."
 dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.5 (2026-12-27): najem komercyjny w interesie wynajmującego (sekcja NK-4)
+  Wersja bieżąca: 1.6 (2026-12-27): korekta umowy IT: odesłanie do dokładnej polskiej sekcji; w pakiecie Rwandy wpis BRAK opracowania
+  1.5 (2026-12-27): najem komercyjny w interesie wynajmującego (sekcja NK-4)
   Poprzednio: 1.4 (2026-12-24): klucze `JUR:kwalifikator-karny` (rw-03) i `JUR:kontroler-kompletnosci`
   Poprzednio: 1.3 (2026-12-24): pełne rzędy źródeł i kolejność E-1…E-5, serwisy z komentarzami, okno źródła dla serwisów za weryfikacją, nowsze dokumenty, zawody zaufania publicznego, dostawca semantyki, droga do danych spółki
   Poprzednio: 1.2 (2026-12-23): wykaz świąt, rozbieżność w liczeniu dni, źródła celne RRA, dostawca bazy sądów
