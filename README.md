@@ -435,13 +435,16 @@ structured report; final validation is not skipped.
    or `~/.gemini/config/skills/`.
 2. **Gemini CLI:** inside the clone, [`GEMINI.md`](GEMINI.md) loads automatically. The root
    [`gemini-extension.json`](gemini-extension.json) exposes the 10 core keyless `lex-*` MCP
-   servers via `${extensionPath}`. Alternatively, preview or merge into `~/.gemini/settings.json`:
+   servers via `${extensionPath}`. Enable them with
+   `gemini extensions link ~/Lex-Machina`. Alternatively, preview or merge into `~/.gemini/settings.json`:
    ```bash
    cd ~/Lex-Machina
    python3 scripts/setup_codex_gemini.py --gemini --mode core          # dry-run (10 core servers)
    python3 scripts/setup_codex_gemini.py --gemini --mode all --write   # all 22 keyless servers
    ```
    (Avoid duplicating identical `lex-*` server names in both `gemini-extension.json` and `settings.json`.)
+   Gemini CLI disables MCP servers in an untrusted folder: accept the trust prompt on the first run
+   and check with `gemini mcp list` (expected: `Connected`).
 3. **Antigravity:** add the single-folder rule printed by `python3 scripts/setup_codex_gemini.py --rules`
    to `~/.gemini/GEMINI.md`, pointing directly at `~/Lex-Machina/Wersja rozwojowa rozpakowana/...`.
 </details>
@@ -916,13 +919,16 @@ walidacja końcowa nie jest pomijana.
    i `~/.gemini/config/skills/`.
 2. **Gemini CLI:** w katalogu klonu [`GEMINI.md`](GEMINI.md) ładuje się automatycznie. Manifest
    [`gemini-extension.json`](gemini-extension.json) udostępnia 10 bazowych bezkluczowych serwerów
-   MCP `lex-*` przez `${extensionPath}`. Alternatywnie możesz scalić wpisy z `~/.gemini/settings.json`:
+   MCP `lex-*` przez `${extensionPath}`. Włączysz je poleceniem
+   `gemini extensions link ~/Lex-Machina`. Zamiast tego możesz dopisać je do `~/.gemini/settings.json`:
    ```bash
    cd ~/Lex-Machina
    python3 scripts/setup_codex_gemini.py --gemini --mode core          # dry-run (10 serwerów bazowych)
    python3 scripts/setup_codex_gemini.py --gemini --mode all --write   # 22 serwery bezkluczowe
    ```
    (Nie dubluj tych samych nazw `lex-*` naraz w `gemini-extension.json` i w `settings.json`.)
+   Gemini CLI wyłącza serwery MCP w folderze, któremu nie nadano zaufania: potwierdź zaufanie przy
+   pierwszym uruchomieniu, a stan sprawdź przez `gemini mcp list` (ma być `Connected`).
 3. **Antigravity:** wklej do `~/.gemini/GEMINI.md` regułę wypisaną przez
    `python3 scripts/setup_codex_gemini.py --rules`, wskazującą bezpośrednio na
    `~/Lex-Machina/Wersja rozwojowa rozpakowana/...`.

@@ -62,6 +62,9 @@ ALL_KEYLESS_SERVERS = CORE_SERVERS + (
     "oznaczenie",
 )
 
+# Wymaga własnego klucza użytkownika; skrypt go nie wpisuje.
+KEYED_SERVERS = {"ceidg"}
+
 BEGIN_MARKER = "# BEGIN LEX-MACHINA MCP"
 END_MARKER = "# END LEX-MACHINA MCP"
 
@@ -102,21 +105,35 @@ def build_gemini_mcp_map(servers: tuple[str, ...], bundle_path: Path) -> dict[st
     }
 
 
+def backup_file(target: Path) -> None:
+    """Każdy zapis ma własną kopię: druga nie może zastąpić pliku sprzed pierwszej zmiany."""
+    backup = target.with_suffix(target.suffix + ".bak-lex-machina")
+    number = 2
+    while backup.exists():
+        backup = target.with_suffix(f"{target.suffix}.bak-lex-machina-{number}")
+        number += 1
+    shutil.copy2(target, backup)
+    print(f"Kopia zapasowa: {backup}")
+
+
 def merge_codex_toml(target: Path, block: str, write: bool) -> str:
     existing = target.read_text(encoding="utf-8") if target.is_file() else ""
     pattern = re.compile(
         rf"{re.escape(BEGIN_MARKER)}.*?{re.escape(END_MARKER)}\n?",
         re.DOTALL,
     )
+    outside = pattern.sub("", existing)
+    manual = sorted(set(re.findall(
+        r"""^\s*\[\s*mcp_servers\s*\.\s*["']?(lex-[a-z0-9-]+)["']?\s*\]""", outside, re.MULTILINE)))
+    if manual:
+        raise SystemExit(
+            f"BŁĄD: {target} zawiera już ręczne wpisy {', '.join(manual)} poza blokiem "
+            f"{BEGIN_MARKER}. Usuń duplikaty ręcznie przed scaleniem."
+        )
     if pattern.search(existing):
-        updated = pattern.sub(block, existing)
+        # Funkcja, nie napis: w napisie zastępującym ukośniki ścieżki Windows są sekwencjami specjalnymi.
+        updated = pattern.sub(lambda _match: block, existing)
     else:
-        existing_lex = sorted(set(re.findall(r"^\[mcp_servers\.(lex-[a-z0-9-]+)\]", existing, re.MULTILINE)))
-        if existing_lex:
-            raise SystemExit(
-                f"⛔ {target} zawiera już ręczne wpisy {', '.join(existing_lex)} poza blokiem "
-                f"{BEGIN_MARKER}. Usuń duplikaty ręcznie przed scaleniem."
-            )
         sep = "" if (not existing or existing.endswith("\n\n")) else ("\n" if existing.endswith("\n") else "\n\n")
         updated = existing + sep + block
 
@@ -125,9 +142,7 @@ def merge_codex_toml(target: Path, block: str, write: bool) -> str:
 
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.is_file():
-        backup = target.with_suffix(target.suffix + ".bak-lex-machina")
-        shutil.copy2(target, backup)
-        print(f"Kopia zapasowa: {backup}")
+        backup_file(target)
     target.write_text(updated, encoding="utf-8")
     print(f"Zapisano {target}")
     return block
@@ -138,9 +153,15 @@ def merge_gemini_settings(target: Path, servers_map: dict[str, dict[str, object]
     if target.is_file():
         raw = target.read_text(encoding="utf-8").strip()
         if raw:
-            data = json.loads(raw)
+            try:
+                data = json.loads(raw)
+            except json.JSONDecodeError as error:
+                raise SystemExit(
+                    f"BŁĄD: {target} nie jest czystym JSON ({error}). Jeśli ma komentarze, wklej wpisy "
+                    "ręcznie z podglądu bez pliku: --gemini-settings <nowy plik>."
+                ) from error
     if not isinstance(data, dict):
-        raise SystemExit(f"⛔ {target} nie zawiera obiektu JSON na najwyższym poziomie.")
+        raise SystemExit(f"BŁĄD: {target} nie zawiera obiektu JSON na najwyższym poziomie.")
 
     current = data.get("mcpServers")
     if current is None:
@@ -148,7 +169,7 @@ def merge_gemini_settings(target: Path, servers_map: dict[str, dict[str, object]
     elif isinstance(current, dict):
         merged = dict(current)
     else:
-        raise SystemExit(f"⛔ Pole mcpServers w {target} nie jest obiektem JSON.")
+        raise SystemExit(f"BŁĄD: Pole mcpServers w {target} nie jest obiektem JSON.")
 
     merged.update(servers_map)
     data["mcpServers"] = merged
@@ -159,9 +180,7 @@ def merge_gemini_settings(target: Path, servers_map: dict[str, dict[str, object]
 
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.is_file():
-        backup = target.with_suffix(target.suffix + ".bak-lex-machina")
-        shutil.copy2(target, backup)
-        print(f"Kopia zapasowa: {backup}")
+        backup_file(target)
     target.write_text(rendered, encoding="utf-8")
     print(f"Zapisano {target}")
     return rendered
@@ -206,6 +225,9 @@ def verify_repo() -> int:
         missing = sorted(expected_keyless - plugin_servers)
         if missing:
             errors.append(f"Serwery brakujące w prawo-polskie-v2/.mcp.json: {missing}")
+        extra = sorted(plugin_servers - expected_keyless - KEYED_SERVERS)
+        if extra:
+            errors.append(f"Serwery z prawo-polskie-v2/.mcp.json nieujęte w skrypcie: {extra}")
 
     if DESKTOP_EXAMPLE.is_file():
         ddata = json.loads(DESKTOP_EXAMPLE.read_text(encoding="utf-8"))
@@ -250,10 +272,10 @@ def verify_repo() -> int:
 
     if errors:
         for err in errors:
-            print(f"⛔ {err}", file=sys.stderr)
+            print(f"BŁĄD: {err}", file=sys.stderr)
         return 1
 
-    print(f"✅ OK: pliki Codex/Gemini spójne ({len(CORE_SERVERS)} core, {len(ALL_KEYLESS_SERVERS)} bezkluczowych w .mcp.json)")
+    print(f"OK: pliki Codex/Gemini spójne ({len(CORE_SERVERS)} core, {len(ALL_KEYLESS_SERVERS)} bezkluczowych w .mcp.json)")
     return 0
 
 
@@ -273,6 +295,10 @@ def parse_args() -> argparse.Namespace:
 
 
 def main() -> int:
+    # Konsola Windows w stronie kodowej 1250 nie zna wszystkich znaków; wypis nie może przerwać zapisu.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="replace")
     args = parse_args()
     if not any((args.codex, args.gemini, args.rules, args.verify)):
         args.verify = True
@@ -289,7 +315,7 @@ def main() -> int:
     servers = selected_servers(args.mode)
     if args.codex:
         if not MCP_BUNDLE.is_file():
-            raise SystemExit(f"⛔ Brak {MCP_BUNDLE}")
+            raise SystemExit(f"BŁĄD: Brak {MCP_BUNDLE}")
         block = build_codex_toml_block(servers, MCP_BUNDLE)
         out = merge_codex_toml(args.codex_config, block, args.write)
         if not args.write:
@@ -298,7 +324,7 @@ def main() -> int:
 
     if args.gemini:
         if not MCP_BUNDLE.is_file():
-            raise SystemExit(f"⛔ Brak {MCP_BUNDLE}")
+            raise SystemExit(f"BŁĄD: Brak {MCP_BUNDLE}")
         smap = build_gemini_mcp_map(servers, MCP_BUNDLE)
         out = merge_gemini_settings(args.gemini_settings, smap, args.write)
         if not args.write:
