@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-moduly-v1
-version: "1.17"
+version: "1.18"
 type: library
 entrypoint: SKILL.md
 compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"

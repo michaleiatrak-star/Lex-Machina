@@ -48,7 +48,8 @@
 **Termin (art. 480² § 2 pkt 1, 2 i 4 KPC):** 2 tygodnie od doręczenia nakazu przy doręczeniu w kraju, miesiąc przy doręczeniu poza krajem na terytorium UE, 3 miesiące przy doręczeniu poza UE.
 ⛔ art. 503 KPC jest UCHYLONY; dopuszczalność sprzeciwu — art. 505 § 1 KPC,
 tryb — art. 480³ KPC.
-**Skutek:** nakaz traci moc w części zaskarżonej (art. 505 § 2 KPC)
+**Skutek:** nakaz traci moc w części zaskarżonej (art. 505 § 2 KPC); postanowienie, które to stwierdza, sąd wydaje na wniosek (§ 3)
+**Pozwany konsument:** powód-przedsiębiorca przeciwko konsumentowi: ma powołać wszystkie twierdzenia i dowody w pozwie (art. 458¹⁵ § 1 KPC), a spóźnione podlegają pominięciu, chyba że uprawdopodobni, że nie mógł ich powołać wcześniej albo że potrzeba wynikła później (§ 4) → wniosek o pominięcie
 
 ## SZ6 — Pozew pracowniczy / odwołanie do sądu pracy
 

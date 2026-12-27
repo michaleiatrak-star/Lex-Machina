@@ -197,7 +197,10 @@ brzmienie cytuj z ELI, nie z modułu.
 □ Kwota należności głównej
 □ Data, od której naliczane są odsetki
 □ Termin do zapłaty (standardowo 7 lub 14 dni od doręczenia)
-□ Numer rachunku bankowego do zapłaty
+□ Numer rachunku bankowego do zapłaty (sprawdź cyfry kontrolne; przy błędzie pole do uzupełnienia,
+  a w części roboczej informacja, że podany numer jest nieprawidłowy)
+□ Co dłużnik odpowiedział dotychczas: uznanie długu i każdy powód zwłoki (np. „zapłacimy, gdy wpłyną
+  środki od odbiorcy”, reklamacja, potrącenie)
 □ Forma doręczenia (list polecony za potwierdzeniem odbioru — zalecana)
 ```
 
@@ -235,6 +238,9 @@ Powyższa należność wynika z [opisu stosunku prawnego: umowy z dnia [data] /
 świadczenia nienależnego / szkody wyrządzonej w dniu [data] / innej podstawy].
 
 [Opis zdarzenia: co, kiedy, ile — bez zbędnych emocji, rzeczowo.]
+
+[Gdy dłużnik podał powód zwłoki lub odmowy: przytocz go i odpowiedz na niego wprost, osobno na każdy
+powód. Uznanie długu przytocz dosłownie, z datą.]
 
 Wobec braku zapłaty w wyznaczonym terminie zostanie skierowane
 powództwo do właściwego sądu, co wiązać się będzie z koniecznością

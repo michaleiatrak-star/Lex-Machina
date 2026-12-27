@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-proste-v2
 
+- 2.48 (2026-12-27): Wezwanie: odpowiedź na każdy powód zwłoki podany przez dłużnika, kontrola numeru rachunku
 - 2.47 (2026-12-27): Korekta i pisanie umowy jako osobne ścieżki; pismo proste oddzielone od części roboczej
 - 2.46 (2026-12-24): Pełny przegląd przepisów z ELI (moduły, mapy, routing, dobór prawa)
 - 2.45 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
