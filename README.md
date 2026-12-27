@@ -8,7 +8,7 @@
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](LICENSE)
 [![Development](https://img.shields.io/badge/development%20%2F%20rozwojowa-active-orange.svg)](#versioning)
 [![Skills](https://img.shields.io/badge/skills%20%2F%20skille-32-8A2BE2.svg)](#skill-catalogue)
-[![Platform](https://img.shields.io/badge/platform-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Codex%20%C2%B7%20Grok-D97757.svg)](#llm-compatibility)
+[![Platform](https://img.shields.io/badge/platform-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Codex%20%C2%B7%20Gemini%20%C2%B7%20Grok-D97757.svg)](#llm-compatibility)
 [![Language](https://img.shields.io/badge/language-PL%20%7C%20EN-white.svg?labelColor=DC143C)](#)
 
 **[English](#english)** | **[Polski](#polski)**
@@ -91,15 +91,20 @@ For common-law and Nordic jurisdictions there are separate method files
 ### LLM compatibility
 
 The skills (one version, development) are host-neutral. The same skills
-run on Claude, on OpenAI-compatible hosts (ChatGPT, Codex, API, Atlas) and on Grok,
+run on Claude, on OpenAI-compatible hosts (ChatGPT, Codex, API, Atlas), on Google Gemini
+(Gemini CLI, Antigravity) and on Grok,
 without rewriting the methodology or the gates. The whole set has been tested on Claude
-and ChatGPT. Skills are plain Markdown read under one shared adapter, so operation names
+and ChatGPT; Codex CLI and Gemini CLI/Antigravity use native context files (`AGENTS.md`,
+`GEMINI.md`, `gemini-extension.json`) and a single-folder MCP setup helper. Skills are plain Markdown read under one shared adapter, so operation names
 from one runtime are treated as semantics, not as a requirement for a vendor's API.
 
 | Element | Location | Role |
 |---|---|---|
 | Runtime adapter | [`shared/UNIVERSAL-RUNTIME-ADAPTER.md`](Wersja%20rozwojowa%20rozpakowana/shared/UNIVERSAL-RUNTIME-ADAPTER.md) | One execution contract: maps host-dependent operations (`view`, `web_search`, `web_fetch`, `create_file`, `show_widget`) to native host functions or equivalents |
-| OpenAI manifest | `<skill>/agents/openai.yaml` | registers the skill for OpenAI hosts (`products: chatgpt, codex, api, atlas`), `allow_implicit_invocation`; present in all 32 skills |
+| OpenAI manifest | `<skill>/agents/openai.yaml` | registers the skill for OpenAI hosts (`products: chatgpt, codex, api, atlas`), `allow_implicit_invocation`; present in all 33 skills |
+| Codex CLI instructions & MCP | [`AGENTS.md`](AGENTS.md), [`tools/codex/config.example.toml`](tools/codex/config.example.toml) | auto-loaded single-folder routing/HARD GATE rules and `[mcp_servers.lex-*]` TOML example |
+| Gemini CLI & Antigravity | [`GEMINI.md`](GEMINI.md), [`gemini-extension.json`](gemini-extension.json), [`tools/gemini/settings.example.json`](tools/gemini/settings.example.json) | auto-loaded context file, Gemini CLI extension manifest, and `settings.json` MCP example |
+| Codex/Gemini setup helper | [`scripts/setup_codex_gemini.py`](scripts/setup_codex_gemini.py) | dry-run/merge MCP & rule snippet generator (single-folder mode, no global skill copies) |
 | Integrity manifest | `<skill>/PORTABILITY-MANIFEST.md`, `CHECKSUMS.sha256` | file list with SHA-256, proof that moving between hosts loses nothing |
 | `compatibility:` field | `SKILL.md` frontmatter | host operations the skill needs (or their adapter equivalents) |
 
@@ -118,9 +123,14 @@ Lex-Machina/
 ├── LICENSE                                   GNU GPL v3
 ├── DOKUMENTACJA-WDROZENIOWA-2026-07-13.md    deployment documentation
 ├── claude_desktop_config.json                sample MCP connector configuration
+├── AGENTS.md                                 single-folder instructions for Codex CLI / Antigravity
+├── GEMINI.md                                 single-folder instructions for Gemini CLI / Antigravity
+├── gemini-extension.json                     Gemini CLI extension manifest (10 core lex-* MCP)
+├── tools/codex/config.example.toml           Codex CLI MCP configuration example
+├── tools/gemini/settings.example.json        Gemini CLI settings.json MCP example
 ├── .claude-plugin/marketplace.json           Claude Code marketplace (development channel)
 ├── skills-release.json                       signed skills release (automatic app updates)
-├── scripts/                                  release, repack and archive-check scripts
+├── scripts/                                  release, repack, archive-check and Codex/Gemini setup scripts
 ├── benchmark/                                results on case banks (by date)
 ├── WERSJA ROZWOJOWA/                         packed skills (.zip), development
 └── Wersja rozwojowa rozpakowana/             skill sources, development (current changes land here)
@@ -278,6 +288,8 @@ are in [`prawo-polskie-v2/mcp-servers/`](Wersja%20rozwojowa%20rozpakowana/prawo-
 |---|---|
 | Claude Code + marketplace (plugin `prawo-polskie-v2`) | automatic, the plugin's `.mcp.json` installs with it |
 | Claude Desktop (no plugin) | [`claude_desktop_config.json`](claude_desktop_config.json): replace `<KATALOG_REPOZYTORIUM>` with the clone path; or the `lex-machina.mcpb` extension (`python zbuduj_pakiet.py --mcpb`) |
+| OpenAI Codex CLI | [`tools/codex/config.example.toml`](tools/codex/config.example.toml) or `python3 scripts/setup_codex_gemini.py --codex --mode core\|all --write` |
+| Google Gemini CLI | [`gemini-extension.json`](gemini-extension.json) (`contextFileName: "GEMINI.md"`) or [`tools/gemini/settings.example.json`](tools/gemini/settings.example.json) / `python3 scripts/setup_codex_gemini.py --gemini --mode core\|all --write` |
 
 > One registration source only. When the `prawo-polskie-v2` plugin is active, remove the
 > `lex-*` entries from `claude_desktop_config.json`, otherwise the session sees two sets of
@@ -393,6 +405,45 @@ The equivalent of User Preferences is **Settings -> Personalization -> Custom
 instructions**. Paste the same rule as in Step 3. Custom instructions apply to every new
 conversation. Without a native DOCX/PDF generator the system returns an equivalent
 structured report; final validation is not skipped.
+</details>
+
+<details>
+<summary><b>Codex CLI (single-folder local clone, no global copies)</b></summary>
+
+1. Clone the repository into **one folder** (do not copy or symlink skills into `~/.agents/skills/`):
+   ```bash
+   git clone https://github.com/michaleiatrak-star/Lex-Machina.git ~/Lex-Machina
+   ```
+2. Inside the clone, Codex CLI loads [`AGENTS.md`](AGENTS.md) automatically. To use the same
+   single clone from other workspaces, paste the rule from `python3 scripts/setup_codex_gemini.py --rules`
+   into `~/.codex/AGENTS.md`.
+3. Preview and register the bundled `lex-*` MCP servers in `~/.codex/config.toml` (Node.js 18+;
+   creates a backup before writing):
+   ```bash
+   cd ~/Lex-Machina
+   python3 scripts/setup_codex_gemini.py --codex --mode core          # dry-run (10 core servers)
+   python3 scripts/setup_codex_gemini.py --codex --mode all --write   # all 22 keyless servers
+   codex mcp list
+   ```
+   Manual template: [`tools/codex/config.example.toml`](tools/codex/config.example.toml).
+</details>
+
+<details>
+<summary><b>Gemini CLI &amp; Antigravity (single-folder local clone, no global copies)</b></summary>
+
+1. Keep one local clone (`~/Lex-Machina`) — no need to scatter symlinks across `~/.gemini/skills/`
+   or `~/.gemini/config/skills/`.
+2. **Gemini CLI:** inside the clone, [`GEMINI.md`](GEMINI.md) loads automatically. The root
+   [`gemini-extension.json`](gemini-extension.json) exposes the 10 core keyless `lex-*` MCP
+   servers via `${extensionPath}`. Alternatively, preview or merge into `~/.gemini/settings.json`:
+   ```bash
+   cd ~/Lex-Machina
+   python3 scripts/setup_codex_gemini.py --gemini --mode core          # dry-run (10 core servers)
+   python3 scripts/setup_codex_gemini.py --gemini --mode all --write   # all 22 keyless servers
+   ```
+   (Avoid duplicating identical `lex-*` server names in both `gemini-extension.json` and `settings.json`.)
+3. **Antigravity:** add the single-folder rule printed by `python3 scripts/setup_codex_gemini.py --rules`
+   to `~/.gemini/GEMINI.md`, pointing directly at `~/Lex-Machina/Wersja rozwojowa rozpakowana/...`.
 </details>
 
 <details>
@@ -526,15 +577,21 @@ Dla jurysdykcji common law i nordyckich są osobne pliki metody
 ### Kompatybilność LLM
 
 Skille (jedna wersja, rozwojowa) są host-neutralne. Ten sam zestaw działa na
-Claude, na hostach zgodnych z OpenAI (ChatGPT, Codex, API, Atlas) i na Grok, bez
-przepisywania metodologii i bramek. Cały zestaw przetestowano na Claude i ChatGPT. Skille to
+Claude, na hostach zgodnych z OpenAI (ChatGPT, Codex, API, Atlas), na Google Gemini
+(Gemini CLI, Antigravity) i na Grok, bez
+przepisywania metodologii i bramek. Cały zestaw przetestowano na Claude i ChatGPT;
+Codex CLI oraz Gemini CLI / Antigravity korzystają z natywnych plików kontekstu (`AGENTS.md`,
+`GEMINI.md`, `gemini-extension.json`) i skryptu konfiguracji w trybie jednego folderu. Skille to
 zwykły Markdown czytany pod wspólnym adapterem, więc nazwy operacji z jednego runtime są
 traktowane jako semantyka, nie jako wymóg API konkretnego dostawcy.
 
 | Element | Lokalizacja | Rola |
 |---|---|---|
 | Adapter runtime | [`shared/UNIVERSAL-RUNTIME-ADAPTER.md`](Wersja%20rozwojowa%20rozpakowana/shared/UNIVERSAL-RUNTIME-ADAPTER.md) | jeden kontrakt wykonawczy: mapuje operacje zależne od hosta (`view`, `web_search`, `web_fetch`, `create_file`, `show_widget`) na natywne funkcje hosta lub ich odpowiedniki |
-| Manifest OpenAI | `<skill>/agents/openai.yaml` | rejestracja skilla na hostach OpenAI (`products: chatgpt, codex, api, atlas`), `allow_implicit_invocation`; obecny we wszystkich 32 skillach |
+| Manifest OpenAI | `<skill>/agents/openai.yaml` | rejestracja skilla na hostach OpenAI (`products: chatgpt, codex, api, atlas`), `allow_implicit_invocation`; obecny we wszystkich 33 skillach |
+| Codex CLI (instrukcje i MCP) | [`AGENTS.md`](AGENTS.md), [`tools/codex/config.example.toml`](tools/codex/config.example.toml) | automatycznie ładowane reguły trybu jednego folderu / HARD GATE oraz szablon TOML `[mcp_servers.lex-*]` |
+| Gemini CLI i Antigravity | [`GEMINI.md`](GEMINI.md), [`gemini-extension.json`](gemini-extension.json), [`tools/gemini/settings.example.json`](tools/gemini/settings.example.json) | plik kontekstu, manifest rozszerzenia Gemini CLI i przykład `settings.json` dla MCP |
+| Pomocnik konfiguracji | [`scripts/setup_codex_gemini.py`](scripts/setup_codex_gemini.py) | podgląd dry-run i bezpieczne scalenie MCP + reguła jednego folderu (bez kopiowania skilli globalnie) |
 | Manifest integralności | `<skill>/PORTABILITY-MANIFEST.md`, `CHECKSUMS.sha256` | lista plików z SHA-256, dowód bezstratnego przeniesienia między hostami |
 | Pole `compatibility:` | frontmatter `SKILL.md` | wymagane operacje hosta (lub ich odpowiedniki wg adaptera) |
 
@@ -553,9 +610,14 @@ Lex-Machina/
 ├── LICENSE                                   GNU GPL v3
 ├── DOKUMENTACJA-WDROZENIOWA-2026-07-13.md    dokumentacja wdrożeniowa
 ├── claude_desktop_config.json                przykładowa konfiguracja konektorów MCP
+├── AGENTS.md                                 instrukcje trybu jednego folderu dla Codex CLI / Antigravity
+├── GEMINI.md                                 instrukcje trybu jednego folderu dla Gemini CLI / Antigravity
+├── gemini-extension.json                     manifest rozszerzenia Gemini CLI (10 bazowych MCP lex-*)
+├── tools/codex/config.example.toml           przykład konfiguracji MCP dla Codex CLI
+├── tools/gemini/settings.example.json        przykład settings.json MCP dla Gemini CLI
 ├── .claude-plugin/marketplace.json           marketplace Claude Code (kanał rozwojowy)
 ├── skills-release.json                       podpisane wydanie skilli (automatyczne aktualizacje aplikacji)
-├── scripts/                                  skrypty wydania, przepakowania i kontroli archiwów
+├── scripts/                                  skrypty wydania, przepakowania, kontroli archiwów i setup Codex/Gemini
 ├── benchmark/                                wyniki testów na bankach kazusów (per data)
 ├── WERSJA ROZWOJOWA/                         skille spakowane (.zip), wersja rozwojowa
 └── Wersja rozwojowa rozpakowana/             źródła skilli, wersja rozwojowa (tu trafiają bieżące zmiany)
@@ -709,6 +771,8 @@ w [`prawo-polskie-v2/mcp-servers/`](Wersja%20rozwojowa%20rozpakowana/prawo-polsk
 |---|---|
 | Claude Code + marketplace (plugin `prawo-polskie-v2`) | automatycznie, `.mcp.json` pluginu instaluje się z wtyczką |
 | Claude Desktop (bez pluginu) | [`claude_desktop_config.json`](claude_desktop_config.json): zamień `<KATALOG_REPOZYTORIUM>` na ścieżkę klonu; albo rozszerzenie `lex-machina.mcpb` (`python zbuduj_pakiet.py --mcpb`) |
+| OpenAI Codex CLI | [`tools/codex/config.example.toml`](tools/codex/config.example.toml) albo `python3 scripts/setup_codex_gemini.py --codex --mode core\|all --write` |
+| Google Gemini CLI | [`gemini-extension.json`](gemini-extension.json) (`contextFileName: "GEMINI.md"`) albo [`tools/gemini/settings.example.json`](tools/gemini/settings.example.json) / `python3 scripts/setup_codex_gemini.py --gemini --mode core\|all --write` |
 
 > Jedno źródło rejestracji. Gdy działa plugin `prawo-polskie-v2`, usuń wpisy `lex-*`
 > z `claude_desktop_config.json`, inaczej sesja widzi dwa komplety tych samych narzędzi.
@@ -822,6 +886,46 @@ Odpowiednikiem User Preferences jest **Ustawienia -> Personalizacja -> Instrukcj
 niestandardowe**. Wklej tę samą regułę co w Kroku 3. Instrukcje działają w każdej nowej
 rozmowie. Bez natywnego generatora DOCX/PDF system zwraca równoważny raport strukturalny;
 walidacja końcowa nie jest pomijana.
+</details>
+
+<details>
+<summary><b>Codex CLI (jeden folder, bez kopiowania globalnego)</b></summary>
+
+1. Sklonuj repozytorium do **jednego katalogu** (nie kopiuj i nie symlinkuj skilli do `~/.agents/skills/`):
+   ```bash
+   git clone https://github.com/michaleiatrak-star/Lex-Machina.git ~/Lex-Machina
+   ```
+2. Wewnątrz klonu Codex CLI automatycznie wczytuje [`AGENTS.md`](AGENTS.md). Aby używać tego samego
+   klonu z innych projektów, wklej regułę z `python3 scripts/setup_codex_gemini.py --rules` do
+   `~/.codex/AGENTS.md`.
+3. Podgląd i bezpieczne dopisanie serwerów MCP `lex-*` do `~/.codex/config.toml` (Node.js 18+;
+   skrypt tworzy kopię zapasową przed zapisem):
+   ```bash
+   cd ~/Lex-Machina
+   python3 scripts/setup_codex_gemini.py --codex --mode core          # dry-run (10 serwerów bazowych)
+   python3 scripts/setup_codex_gemini.py --codex --mode all --write   # 22 serwery bezkluczowe
+   codex mcp list
+   ```
+   Szablon ręczny: [`tools/codex/config.example.toml`](tools/codex/config.example.toml).
+</details>
+
+<details>
+<summary><b>Gemini CLI i Antigravity (jeden folder, bez kopiowania globalnego)</b></summary>
+
+1. Trzymaj jeden lokalny klon (`~/Lex-Machina`) — bez rozsiewania symlinków po `~/.gemini/skills/`
+   i `~/.gemini/config/skills/`.
+2. **Gemini CLI:** w katalogu klonu [`GEMINI.md`](GEMINI.md) ładuje się automatycznie. Manifest
+   [`gemini-extension.json`](gemini-extension.json) udostępnia 10 bazowych bezkluczowych serwerów
+   MCP `lex-*` przez `${extensionPath}`. Alternatywnie możesz scalić wpisy z `~/.gemini/settings.json`:
+   ```bash
+   cd ~/Lex-Machina
+   python3 scripts/setup_codex_gemini.py --gemini --mode core          # dry-run (10 serwerów bazowych)
+   python3 scripts/setup_codex_gemini.py --gemini --mode all --write   # 22 serwery bezkluczowe
+   ```
+   (Nie dubluj tych samych nazw `lex-*` naraz w `gemini-extension.json` i w `settings.json`.)
+3. **Antigravity:** wklej do `~/.gemini/GEMINI.md` regułę wypisaną przez
+   `python3 scripts/setup_codex_gemini.py --rules`, wskazującą bezpośrednio na
+   `~/Lex-Machina/Wersja rozwojowa rozpakowana/...`.
 </details>
 
 <details>
