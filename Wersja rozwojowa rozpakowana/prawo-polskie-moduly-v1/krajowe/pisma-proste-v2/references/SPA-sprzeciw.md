@@ -97,6 +97,33 @@ Załączniki:
 
 ---
 
+## ZARZUTY — JAK JE UKŁADAĆ (SPA-1…SPA-6)
+
+- **SPA-1. Każda część żądania ma swój zarzut.** Rozbij żądanie na części (okres, faktura, odsetki) i przy każdej
+  wskaż zarzut główny i ewentualny. Gdy zarzut szczególny obejmuje tylko część kwoty, napisz wprost, które zarzuty
+  dotyczą reszty. Przy trzech lub więcej częściach zrób z tego tabelę (część, kwota, zarzuty) z sumą równą żądaniu.
+- **SPA-2. Zarzut nie może przyznawać tego, co inny zarzut kwestionuje.** Twierdzenia powoda przytaczaj jako jego
+  twierdzenia („według pozwu”, „nawet gdyby powód wykazał…”). Zarzuty niezgodne ze sobą oznacz jako ewentualne
+  i dodaj jedno zdanie, że ich podniesienie nie jest uznaniem roszczenia ani przyznaniem twierdzeń powoda.
+- **SPA-3. Fakty przyznane i zaprzeczone.** Wymień konkretnie, którym faktom pozwany zaprzecza, a których nie kwestionuje
+  (art. 210 § 2 KPC; przemilczany fakt sąd może uznać za przyznany — art. 230 KPC). ⛔ Nie zaprzeczaj temu, co klient
+  potwierdził, i nie pisz nic, co by temu przeczyło (art. 3 KPC: wyjaśnienia zgodne z prawdą i bez zatajania czegokolwiek).
+  Taki fakt wskaż klientowi w odpowiedzi razem z zarzutem, który mimo niego obejmuje tę część żądania.
+- **SPA-4. Przedawnienie zacznij od rodzaju umowy.** Najpierw przepis szczególny dla tej umowy (np. usługi: art. 750 i 751 KC;
+  dzieło: art. 646 KC; sprzedaż przedsiębiorcy: art. 554 KC), potem art. 118 KC. Termin korzystniejszy dla pozwanego uzasadnij jako
+  główny, dłuższy podaj jako ewentualny. Dla każdej części policz datę wymagalności i koniec terminu w obu wariantach
+  i porównaj z dniem wniesienia pozwu. Gdy termin dłuższy jeszcze nie minął, zarzut zależy od kwalifikacji umowy:
+  uzasadnij ją faktami i uprzedź klienta o ryzyku.
+- **SPA-5. Zachowanie terminu widać z pisma.** Po dacie doręczenia podaj ostatni dzień terminu; gdy przypada w sobotę
+  albo dzień wolny, wskaż przesunięcie (art. 115 KC w zw. z art. 165 § 1 KPC).
+- **SPA-6. Fakt, z którego wynika zarzut, podaj w całości.** Przy wypowiedzeniu: dzień, okres wypowiedzenia i jego podstawa,
+  dzień końcowy; przy zapłacie: dzień, kwota i czego dotyczyła. Zarzuty z umowy ze zbywcą stawiaj nabywcy
+  wierzytelności z powołaniem art. 513 § 1 KC i podaj, kiedy pozwany dowiedział się o przelewie.
+
+Wniosek o postanowienie stwierdzające utratę mocy nakazu jest dopuszczalny (art. 505 § 3 KPC: „Na wniosek strony”).
+
+---
+
 ## UWAGI SZCZEGÓLNE
 
 - **EPU (e-sąd):** Sprzeciw wnosi się do sądu, który wydał nakaz (e-Sąd w Lublinie;

@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-19c8566b610f53cd2b1c9025a9fcadd8c6cef350ef7234bebb7d0302ec9d22bf  ./SKILL.md
+ad391ae1c89ce71108d3110accb847c32ec8d0da9d7d83cb10d12ca97d8750c8  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 7a2d94df22a28c3594c7a21b2360e3d2d4db5bd486a60aa9bd358fc17da42059  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -35,7 +35,7 @@ f162e83f09b6cce86c3426bebb86d73fa136dd94cf3f36aef06e7cb6063e88ed  ./krajowe/pism
 48f20c998423d2adbbe5892c2984cbbe91b661120fbd4077bd53fbf368b81fc5  ./krajowe/pisma-proste-v2/PRAWO-PL.md
 6d864829035ce9fec4c74aa5faa5685a24bf856c527f149007b6447367911e00  ./krajowe/pisma-proste-v2/references/M6-oplaty.md
 35f5dff17d4cd28fba4e9af28d18d5fe8ea432c75d6881e2b69148a106249640  ./krajowe/pisma-proste-v2/references/PODSTAWY-PISM-PROSTYCH.md
-b720f8bd4b37d5c74e90d5e8f9189b909a77f8734945650f2a323cddd30af023  ./krajowe/pisma-proste-v2/references/SPA-sprzeciw.md
+388d7be12f06dd3ae822a90bd75e36b5c4e7f059f9801de8970fd6486e8d9658  ./krajowe/pisma-proste-v2/references/SPA-sprzeciw.md
 559ba7f64494bc4ce1cf47be40104618e6db8346bc35f7e528d8b1e654787680  ./krajowe/pisma-proste-v2/references/SPB-zarzuty.md
 3cefca23349e7f9a88c6a899b56e476fb1710515569a8aafa8e23f16b3111455  ./krajowe/pisma-proste-v2/references/SPF-SPG.md
 cb766ce11da147a106fa67de2bc7f3138327a76872a91409cc3edf1a29bec135  ./krajowe/pisma-proste-v2/references/SPH-inne.md
@@ -61,4 +61,4 @@ afb7c3f9068dc52663aa8faf8166f8b42c2f37dac60b7e76cf9d76af097a4c29  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-d2de30787edca700d0805d67e719e52c419e85bcad25f73fafba2ddca712a5fc  ./references/CHANGELOG.md
+2e7bbcd4c64bca54abc28318846e94f32280203d2efb679e1596114a572b9404  ./references/CHANGELOG.md

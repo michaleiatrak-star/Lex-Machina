@@ -1,6 +1,7 @@
 # CHANGELOG — prawo-polskie-moduly-v1
 
 ## 1.4 (2026-12-19)
+- 1.24 (2026-12-27): SPA-sprzeciw: reguły układania zarzutów SPA-1…SPA-6 (zarzut do każdej części żądania, zarzuty ewentualne bez przyznania, fakty sporne, przedawnienie od rodzaju umowy, wykazany termin; KC, KPC; ELI 2026-12-27)
 - 1.23 (2026-12-27): ZADANIA-UBOCZNE: wymagalność każdego roszczenia, dokument w posiadaniu pozwanego, zarzuty przeciwnika uprzedzane w pozwie, termin 60 dni zamiast umownego (KC, KPC, UTH; ELI 2026-12-27)
 - 1.22 (2026-12-27): wzory urzędowe: rozporządzenie Dz.U. 2018 poz. 287 nie obowiązuje najpóźniej od lutego 2019 r. (art. 389 ust. 1 ustawy o SOP)
 - 1.21 (2026-12-27): Wzory urzędowe: oznaczenie aktów, których przepis upoważniający uchylono, a ELI podaje je jako obowiązujące (układy zbiorowe, Dz.U. 2001 poz. 408: nie obowiązuje od 13.12.2025; szesnaście do sprawdzenia przed użyciem)
