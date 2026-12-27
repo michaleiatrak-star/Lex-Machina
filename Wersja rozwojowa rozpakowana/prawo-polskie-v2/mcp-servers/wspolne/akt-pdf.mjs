@@ -1,5 +1,5 @@
 // WYGENEROWANE z aplikacji Lex Machina (app/lex-runtime/src: pdf-text-extractor.ts, core-law-index.ts,
-// core-law-footnotes.ts, source-anchor.ts; commit 01496b0) — nie edytować ręcznie.
+// core-law-footnotes.ts, source-anchor.ts; commit 3b94e308d) — nie edytować ręcznie.
 // Ten sam odczyt PDF t.j. co RAG aplikacji (wiersze z geometrii, przypisy, brzmienie obowiązujące).
 // Regeneracja: w aplikacji `npm run build:akt-pdf` (app/lex-runtime/scripts/akt-pdf.entry.ts).
 
@@ -79,13 +79,130 @@ function joinLineItems(items, markSmall = false, documentBody = 0) {
   return out;
 }
 
-// src/rag-location.ts
+// src/user-work.ts
+import { AsyncLocalStorage } from "node:async_hooks";
+import { randomBytes } from "node:crypto";
+import { rmSync, writeFileSync } from "node:fs";
+import os from "node:os";
 import path from "node:path";
+var LONGEST_HOLD_MS = 2 * 60 * 6e4;
+var UserWork = class {
+  constructor(longestHoldMs = LONGEST_HOLD_MS, pauseFile = path.join(os.tmpdir(), `lex-background-pause-${process.pid}-${randomBytes(6).toString("hex")}`)) {
+    this.longestHoldMs = longestHoldMs;
+    this.pauseFile = pauseFile;
+  }
+  longestHoldMs;
+  pauseFile;
+  running = 0;
+  waiting = /* @__PURE__ */ new Set();
+  context = new AsyncLocalStorage();
+  release = null;
+  expired = false;
+  /** A task of the user starts; the returned function (safe to call twice) ends it. */
+  begin() {
+    this.running += 1;
+    if (this.running === 1) {
+      this.writePause(true);
+      this.release = setTimeout(() => {
+        this.expired = true;
+        this.resume();
+      }, this.longestHoldMs);
+      this.release.unref?.();
+    }
+    let ended = false;
+    return () => {
+      if (ended) return;
+      ended = true;
+      this.running -= 1;
+      if (this.running > 0) return;
+      if (this.release) clearTimeout(this.release);
+      this.release = null;
+      this.expired = false;
+      this.resume();
+    };
+  }
+  async during(work) {
+    const end = this.begin();
+    try {
+      return await work();
+    } finally {
+      end();
+    }
+  }
+  /** Whether the application's own work is to wait now. */
+  paused() {
+    return this.running > 0 && !this.expired;
+  }
+  /** Marks the application's own work: its steps wait in idle(). */
+  background(work) {
+    return this.context.run(true, work);
+  }
+  inBackground() {
+    return this.context.getStore() === true;
+  }
+  /** Between steps of background work: waits while a task runs; at once for anything else. */
+  async idle() {
+    while (this.inBackground() && this.paused()) await new Promise((resolve) => this.waiting.add(resolve));
+  }
+  resume() {
+    this.writePause(false);
+    const waiting = [...this.waiting];
+    this.waiting.clear();
+    for (const wake of waiting) wake();
+  }
+  writePause(on) {
+    try {
+      if (on) writeFileSync(this.pauseFile, "");
+      else rmSync(this.pauseFile, { force: true });
+    } catch (error) {
+      process.stderr.write(`BACKGROUND_PAUSE_FILE_FAILED:${error instanceof Error ? error.message : String(error)}
+`);
+    }
+  }
+};
+var userWork = new UserWork();
+process.once("exit", () => {
+  try {
+    rmSync(userWork.pauseFile, { force: true });
+  } catch {
+  }
+});
+
+// src/source-anchor.ts
+var TO_SUPERSCRIPT = ["\u2070", "\xB9", "\xB2", "\xB3", "\u2074", "\u2075", "\u2076", "\u2077", "\u2078", "\u2079"];
+function articleHeadingPattern() {
+  return /(?:^|\n)\s*(?:Art\.\s*(?<num>\d+[a-z]{0,4})(?:\s*\[\s*(?<sup>\d+)\s*(?<supIn>[a-z]{0,4})\s*\]\s*(?<supAfter>[a-z]{0,4})|\s+(?<supSpaced>\d{1,3})(?<supSpacedLetters>[a-z]{0,4})(?=\s+\.))?\s*\.|Artykuł\s+(?<treaty>\d+[a-z]{0,4})\.?(?![ \t]+\p{Ll})|Art\.\s*(?<from>\d+)\s*[–—-]\s*(?<to>\d+)\s*\.)(?=\s)/gu;
+}
+var MAX_RANGE = 500;
+function articleIdsFromHeading(match) {
+  const group = match.groups ?? {};
+  if (group.from && group.to) {
+    const from = Number(group.from);
+    const to = Number(group.to);
+    if (to <= from || to - from > MAX_RANGE) return [`${group.from}\u2013${group.to}`];
+    return Array.from({ length: to - from + 1 }, (_, index) => String(from + index));
+  }
+  if (group.treaty) return [group.treaty];
+  const digits = group.sup ?? group.supSpaced ?? "";
+  const sup = [...digits].map((digit) => TO_SUPERSCRIPT[Number(digit)]).join("");
+  return [`${group.num}${sup}${group.supIn || group.supAfter || group.supSpacedLetters || ""}`];
+}
+function normalizeArticleId(raw) {
+  const value = raw.replace(/^art\.?\s*/iu, "").replace(/\s+/gu, "").toLocaleLowerCase("pl");
+  const marked = /^(\d+[a-z]{0,4})(?:\[(\d+)([a-z]{0,4})\]|\^(\d+)([a-z]{0,4}))$/u.exec(value);
+  if (!marked) return value;
+  const digits = marked[2] ?? marked[4];
+  const letters = marked[3] ?? marked[5] ?? "";
+  return `${marked[1]}${[...digits].map((digit) => TO_SUPERSCRIPT[Number(digit)]).join("")}${letters}`;
+}
+
+// src/rag-location.ts
+import path2 from "node:path";
 var ROOT_SUBDIR = {
-  caseLaw: path.join("LexMachina", "case-law-db"),
-  coreLaw: path.join("LexMachina", "core-law"),
-  training: path.join("LexMachina", "bielik-training"),
-  localAi: path.join("LexMachina", "local-ai")
+  caseLaw: path2.join("LexMachina", "case-law-db"),
+  coreLaw: path2.join("LexMachina", "core-law"),
+  training: path2.join("LexMachina", "bielik-training"),
+  localAi: path2.join("LexMachina", "local-ai")
 };
 
 // src/warsaw-date.ts
@@ -95,6 +212,54 @@ var WARSAW_DATE = new Intl.DateTimeFormat("sv-SE", {
   month: "2-digit",
   day: "2-digit"
 });
+
+// src/polish-dates.ts
+var MONTH_NUMBER = {
+  stycznia: 1,
+  lutego: 2,
+  marca: 3,
+  kwietnia: 4,
+  maja: 5,
+  czerwca: 6,
+  lipca: 7,
+  sierpnia: 8,
+  wrze\u015Bnia: 9,
+  wrzesnia: 9,
+  pa\u017Adziernika: 10,
+  pazdziernika: 10,
+  listopada: 11,
+  grudnia: 12
+};
+var MONTH_WORDS = "stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|wrze[s\u015B]nia|pa[z\u017A]dziernika|listopada|grudnia";
+function monthNumber(word2) {
+  return MONTH_NUMBER[word2.toLocaleLowerCase("pl")] ?? null;
+}
+function isoDate(year, month, day) {
+  const [y, m, d] = [Number(year), Number(month), Number(day)];
+  if (!Number.isInteger(y) || !Number.isInteger(m) || !Number.isInteger(d) || y < 1e3 || y > 2999 || m < 1 || m > 12 || d < 1) return null;
+  const date = new Date(Date.UTC(y, m - 1, d));
+  if (date.getUTCMonth() !== m - 1 || date.getUTCDate() !== d) return null;
+  return `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+}
+var WORD_DATE = new RegExp(String.raw`(?<!\d)(\d{1,2})\s+(${MONTH_WORDS})\s+(\d{4})(?!\d)`, "giu");
+
+// src/citation-identity.ts
+var MONTH = "(?:stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|wrze\u015Bnia|pa\u017Adziernika|listopada|grudnia)";
+var DATE = `(?:\\d{1,2}\\s+${MONTH}\\s+\\d{4}|\\d{1,2}\\.\\d{1,2}\\.\\d{4}|\\d{4}-\\d{2}-\\d{2})`;
+var word = (body) => `(?<![\\p{L}])(?:${body})(?![\\p{L}])`;
+var RULING = word("wyrok\\p{L}*|postanowieni\\p{L}*|uchwa\u0142\\p{L}*|orzeczeni\\p{L}*");
+var OTHER_PAPER = word("skarg\\p{L}*|pism\\p{L}*|wnios\\p{L}*|decyzj\\p{L}*|poz(?:ew|w)\\p{L}*|apelacj\\p{L}*|za\u017Caleni\\p{L}*|protok\\p{L}*|rozpraw\\p{L}*|zawiadomieni\\p{L}*|interpretacj\\p{L}*|umow\\p{L}*|ustaw\\p{L}*|rozporz\u0105dzeni\\p{L}*|czyn\\p{L}*");
+var COURT = word("SN|NSA|WSA|TK|S\u0105d\\p{L}*\\s+Najwy\u017Csz\\p{L}*|Naczeln\\p{L}*\\s+S\u0105d\\p{L}*\\s+Administracyjn\\p{L}*|Wojew\xF3dzk\\p{L}*\\s+S\u0105d\\p{L}*\\s+Administracyjn\\p{L}*|S\u0105d\\p{L}*\\s+Apelacyjn\\p{L}*|Trybuna\u0142\\p{L}*\\s+Konstytucyjn\\p{L}*");
+var JOIN = new RegExp(
+  `^(?:[\\s,;:()*_\u2013-]|r\\.|roku|sygn\\.?|sygnatur\\p{L}*|akt|nr|(?:w\\s+)?spraw\\p{L}*|o|${COURT}|w\\s+(?!spraw)\\p{Lu}\\p{L}+(?:\\s+(?:Wielkopolskim|Wlkp\\.|Trybunalskim))?|we\\s+\\p{Lu}\\p{L}+)*$`,
+  "u"
+);
+var VERB = word("wskaza\\p{L}*|wskazuj\\p{L}*|stwierdzi\\p{L}*|stwierdza|podkre\u015Bl\\p{L}*|uzna\\p{L}*|przyj\u0105\\p{L}*|przyj\u0119\\p{L}*|wyja\u015Bni\\p{L}*|orzek\\p{L}*|zauwa\u017Cy\\p{L}*|podni\xF3s\\p{L}*|podnios\\p{L}*|zaakcentowa\\p{L}*");
+var SAYS = new RegExp(`(?:${COURT}[^\u201E\u201D"\\r\\n.;]{0,120}?${VERB}|${VERB}[^\u201E\u201D"\\r\\n.;]{0,40}?${COURT})[^\u201E\u201D"\\r\\n;]{0,60}[\u201E"]([^\u201E\u201D"\\r\\n]{30,})[\u201D"]`, "gu");
+var COURT_VIEW = new RegExp(
+  `${COURT}\\s+(?:\\p{L}+\\s+){0,2}?(?:wielokrotnie|niejednokrotnie|konsekwentnie|stale|zgodnie|jednolicie|od\\s+lat)\\s+(?:\\p{L}+\\s+){0,2}?(?:wskaz|podkre\u015Bl|przyj|stwierdz|uzna|wyja\u015Bni|orzek|zauwa\u017C)\\p{L}*|(?<![\\p{L}])[Ww]\\s+orzecznictwie\\s+(?:[^.;\u201E\u201D]{0,60}?\\s)?(?:przyjmuje|wskazuje|podkre\u015Bla|uznaje|akcentuje)\\s+si\u0119`,
+  "gu"
+);
 
 // src/legal-act-abbreviations.ts
 var DOTTED = [
@@ -154,6 +319,10 @@ var UNDOTTED_AFTER_ARTICLE = new RegExp(
   `(${ARTICLE_UNITS}\\s+(?:(?:\u2705|\u26A0\uFE0F|\u{1F7E8})\\s*\\[[^\\]\\n]{0,160}\\]\\s*)?)(kpc|kpk|kpa|kpw|kkw|kks|kro|ksh|kc|kk|kp|kw)(?![\\p{L}])`,
   "giu"
 );
+var TITLED_CODE_AFTER_ARTICLE = new RegExp(
+  `(${ARTICLE_UNITS}\\s+)ustawy\\s+(?:z\\s+(?:dnia\\s+)?\\d{1,2}\\s+\\p{L}+\\s+\\d{4}\\s*(?:r\\.|roku)?\\s*)?[\u2013\u2014-]?\\s*(KPC|KPK|KPA|KPW|KKW|KKS|KRO|KSH|KC|KK|KP|KW)(?![\\p{L}])`,
+  "gu"
+);
 var STATUTE_TITLES = [
   ["u.p.r.s.k.", "ustawy o pozas\u0105dowym rozwi\u0105zywaniu spor\xF3w konsumenckich"],
   ["u.o.k.k.", "ustawy o ochronie konkurencji i konsument\xF3w"],
@@ -180,36 +349,6 @@ var FRESHNESS_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1e3;
 var STOPWORDS = new Set(
   "a aby albo ale bez by byc byl byla bylo czy dla do gdy gdzie i ich ile im jak jaka jakie jaki jest jestem jego jej juz ktora ktore ktory kto lub ma mam mi moge moze mozna na nad nie niz o od oraz po pod przez przy sa sie so ta tak tego tej to tu ty w we wiec z za ze zeby zgodnie art ust pkt lit par paragraf ustawa ustawy kodeks kodeksu prosze czym jesli jezeli co mnie moj moja moje".split(" ")
 );
-
-// src/polish-dates.ts
-var MONTH_NUMBER = {
-  stycznia: 1,
-  lutego: 2,
-  marca: 3,
-  kwietnia: 4,
-  maja: 5,
-  czerwca: 6,
-  lipca: 7,
-  sierpnia: 8,
-  wrze\u015Bnia: 9,
-  wrzesnia: 9,
-  pa\u017Adziernika: 10,
-  pazdziernika: 10,
-  listopada: 11,
-  grudnia: 12
-};
-var MONTH_WORDS = "stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|wrze[s\u015B]nia|pa[z\u017A]dziernika|listopada|grudnia";
-function monthNumber(word) {
-  return MONTH_NUMBER[word.toLocaleLowerCase("pl")] ?? null;
-}
-function isoDate(year, month, day) {
-  const [y, m, d] = [Number(year), Number(month), Number(day)];
-  if (!Number.isInteger(y) || !Number.isInteger(m) || !Number.isInteger(d) || y < 1e3 || y > 2999 || m < 1 || m > 12 || d < 1) return null;
-  const date = new Date(Date.UTC(y, m - 1, d));
-  if (date.getUTCMonth() !== m - 1 || date.getUTCDate() !== d) return null;
-  return `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
-}
-var WORD_DATE = new RegExp(String.raw`(?<!\d)(\d{1,2})\s+(${MONTH_WORDS})\s+(\d{4})(?!\d)`, "giu");
 
 // src/core-law-footnotes.ts
 var NOTE_START = /^(\d{1,3})\)\s+(?=\p{Lu})/u;
@@ -432,33 +571,8 @@ function hasPendingWording(markedText, footnotes, today) {
   return wording.unresolved || wording.pending.length > 0;
 }
 
-// src/source-anchor.ts
-var TO_SUPERSCRIPT = ["\u2070", "\xB9", "\xB2", "\xB3", "\u2074", "\u2075", "\u2076", "\u2077", "\u2078", "\u2079"];
-function articleHeadingPattern() {
-  return /(?:^|\n)\s*(?:Art\.\s*(?<num>\d+[a-z]{0,4})(?:\s*\[\s*(?<sup>\d+)\s*(?<supIn>[a-z]{0,4})\s*\]\s*(?<supAfter>[a-z]{0,4})|\s+(?<supSpaced>\d{1,3})(?<supSpacedLetters>[a-z]{0,4})(?=\s+\.))?\s*\.|Artykuł\s+(?<treaty>\d+[a-z]{0,4})\.?|Art\.\s*(?<from>\d+)\s*[–—-]\s*(?<to>\d+)\s*\.)(?=\s)/gu;
-}
-var MAX_RANGE = 500;
-function articleIdsFromHeading(match) {
-  const group = match.groups ?? {};
-  if (group.from && group.to) {
-    const from = Number(group.from);
-    const to = Number(group.to);
-    if (to <= from || to - from > MAX_RANGE) return [`${group.from}\u2013${group.to}`];
-    return Array.from({ length: to - from + 1 }, (_, index) => String(from + index));
-  }
-  if (group.treaty) return [group.treaty];
-  const digits = group.sup ?? group.supSpaced ?? "";
-  const sup = [...digits].map((digit) => TO_SUPERSCRIPT[Number(digit)]).join("");
-  return [`${group.num}${sup}${group.supIn || group.supAfter || group.supSpacedLetters || ""}`];
-}
-function normalizeArticleId(raw) {
-  const value = raw.replace(/^art\.?\s*/iu, "").replace(/\s+/gu, "").toLocaleLowerCase("pl");
-  const marked = /^(\d+[a-z]{0,4})(?:\[(\d+)([a-z]{0,4})\]|\^(\d+)([a-z]{0,4}))$/u.exec(value);
-  if (!marked) return value;
-  const digits = marked[2] ?? marked[4];
-  const letters = marked[3] ?? marked[5] ?? "";
-  return `${marked[1]}${[...digits].map((digit) => TO_SUPERSCRIPT[Number(digit)]).join("")}${letters}`;
-}
+// src/jurisdiction.ts
+import { AsyncLocalStorage as AsyncLocalStorage2 } from "node:async_hooks";
 
 // src/eli/eli-countries.ts
 var pad = (value) => String(value ?? "").padStart(2, "0");
@@ -848,7 +962,7 @@ var ELI_COUNTRIES = [
   { code: "MK", name: "Macedonia P\xF3\u0142nocna", family: "kontynentalne", portal: "http://www.slvesnik.com.mk", pillars: "brak ELI", consolidation: "nieustalone", text: { reading: "BRAK-PO\u0141\u0104CZENIA", note: "2026-11-08: slvesnik.com.mk nadal bez po\u0142\u0105czenia; pravda.gov.mk (Ministerstwo Sprawiedliwo\u015Bci) odpowiada \u2014 do zbadania; \u0421\u043B\u0443\u0436\u0431\u0435\u043D \u0432\u0435\u0441\u043D\u0438\u043A: odrzucony przez proxy sieci aplikacji" }, source: "http://www.slvesnik.com.mk/", level: "BRAK-SZABLONU", checked: "proxy" },
   { code: "BA", name: "Bo\u015Bnia i Hercegowina", family: "kontynentalne", portal: "http://www.sluzbenilist.ba", pillars: "brak ELI", consolidation: "nieustalone", text: { reading: "DO-ZBADANIA", note: "readParagraf: paragraf.ba (nieurz\u0119dowy, tylko do odnalezienia); Slu\u017Ebeni list BiH: strona startowa odpowiada; prawo podzielone (BiH, FBiH, RS, Br\u010Dko)" }, source: "http://www.sluzbenilist.ba/", level: "BRAK-SZABLONU", checked: "200 (portal)" },
   { code: "XK", name: "Kosowo", family: "kontynentalne", portal: "https://gzk.rks-gov.net", pillars: "brak ELI", consolidation: "nieustalone", text: { reading: "CZYTNIK", note: "readKosovo: Gazeta Zyrtare, tekst aktu ActDocumentDetail.aspx?ActID={id} (Neni N) i status ActDetail.aspx?ActID={id} (uchylenie \u201EI shfuqizuar\u201D, akty zmieniaj\u0105ce z dat\u0105 publikacji); tekst pierwotny, bez tekstu jednolitego" }, source: "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=18413", level: "BRAK-SZABLONU", checked: "200 text/html (Kodi Penal 06/L-074)" },
-  { code: "RW", name: "Rwanda", family: "mieszane", portal: "https://rwandalii.org", pillars: "brak ELI", consolidation: "wersja-z-data", familyNote: "Rodzina prawa nieustalona w \u017Ar\xF3d\u0142ach odczytanych w sesji (Konstytucja, strony RLRC, RwandaLII) \u2014 oznaczenie \u201Emieszane\u201D robocze. J\u0119zyki urz\u0119dowe: kinyarwanda, angielski, francuski (Konstytucja, art. 8); przy rozbie\u017Cno\u015Bci rozstrzyga j\u0119zyk, w kt\xF3rym ustaw\u0119 uchwalono (Konstytucja, art. 96) \u2014 odczyt z RwandaLII 2026-11-09.", text: { reading: "CZYTNIK", note: "readRwandaLii: RwandaLII (Laws.Africa), /akn/rw/act/{typ}/{rok}/{nr}/eng@{data} (Akoma Ntoso, wersja z dat\u0105); akty bez tekstu na stronie (np. Konstytucja) \u2014 z source.pdf; urz\u0119dowy jest Official Gazette" }, caseLaw: { reading: "DO-ZBADANIA", source: "https://rwandalii.org/judgments/", note: "lista orzecze\u0144 \u0142adowana skryptem \u2014 czytnik do zrobienia" }, source: "https://rwandalii.org/", level: "BRAK-SZABLONU", checked: "200 text/html" },
+  { code: "RW", name: "Rwanda", family: "mieszane", portal: "https://www.amategeko.gov.rw", pillars: "brak ELI", consolidation: "nieustalone", familyNote: "Rodzina prawa nienazwana w ustawach \u2014 oznaczenie \u201Emieszane\u201D robocze. Hierarchia: Konstytucja, ustawa organiczna, ratyfikowane umowy mi\u0119dzynarodowe, ustawa zwyk\u0142a, rozporz\u0105dzenia (art. 95 Konstytucji); prawo zwyczajowe pomocniczo (art. 174 ust. 3). J\u0119zyki urz\u0119dowe: kinyarwanda, angielski, francuski (art. 8); przy rozbie\u017Cno\u015Bci rozstrzyga j\u0119zyk uchwalenia (art. 96 ust. 4) \u2014 Konstytucja w Official Gazette, odczyt z amategeko.gov.rw 2026-12-23.", text: { reading: "CZYTNIK", note: "readRwanda (rwanda.ts): amategeko.gov.rw, urz\u0119dowy portal; /view/doc/{dokument}/{plik}?lang=en|rw|fr (kolumna Official Gazette, Article N), /search/results?search={s\u0142owa}&section=1.1 (obowi\u0105zuj\u0105ce) | 1.2 (uchylone) | 2.1 (orzeczenia); teksty og\u0142oszone, bez jednolitych \u2014 ustawy zmieniaj\u0105ce osobno" }, caseLaw: { reading: "CZYTNIK", source: "https://www.amategeko.gov.rw/", note: "orzeczenia i Rwanda Law Reports w tej samej wyszukiwarce (section=2.1), odczyt adresem /view/doc/\u2026" }, source: "https://www.amategeko.gov.rw/view/doc/5878/6138", level: "BRAK-SZABLONU", checked: "200 application/pdf" },
   { code: "IS", name: "Islandia", family: "nordyckie", portal: "https://www.althingi.is/lagasafn/", pillars: "brak w rejestrze", consolidation: "wersja-z-data", text: { reading: "CZYTNIK", note: "readIceland: althingi.is/lagas blokuje automaty (403, Cloudflare); odczyt z lagasafn-xml (althingi-net, XML zbudowany z HTML Althingi, wydania {sesja}{litera}, np. 158a): raw.githubusercontent.com/althingi-net/lagasafn-xml/master/data/xml/{wydanie}/{rok}.{nr}.xml \u2014 kopia nieurz\u0119dowa, brzmienie do potwierdzenia w althingi.is; adres althingi.is/lagas/nuna/{RRRR}{NNN}.html te\u017C przyjmowany" }, source: "https://raw.githubusercontent.com/althingi-net/lagasafn-xml/master/data/xml/158a/1944.33.xml", level: "BRAK-SZABLONU", checked: "althingi.is 403; lagasafn-xml 200 (wydanie 158a)" },
   { code: "FO", name: "Wyspy Owcze", family: "nordyckie", portal: "https://www.logir.fo", pillars: "brak ELI", consolidation: "nieustalone", text: { reading: "CZYTNIK", note: "readFaroe: L\xF3gasavni\xF0 (L\xF8gmansskrivstovan), strona aktu logir.fo/{rodzaj}/{nr}-fra-{DD-MM-RRRR}-\u2026 (\xA7 N, Gildisst\xF8\xF0a = status); prawo L\xF8gting w sprawach przej\u0119tych, w pozosta\u0142ych prawo du\u0144skie (retsinformation.dk, cz\u0119sto w osobnej wersji dla Wysp Owczych)" }, source: "https://www.logir.fo/", level: "BRAK-SZABLONU", checked: "200 text/html" },
   { code: "VA", name: "Watykan", family: "kontynentalne", portal: "https://www.vaticanstate.va, https://www.vatican.va", pillars: "brak ELI", consolidation: "nieustalone", text: { reading: "CZYTNIK", note: "readCanonLaw: prawo kanoniczne jest pierwszym \u017Ar\xF3d\u0142em prawa Pa\u0144stwa Watyka\u0144skiego; Codex Iuris Canonici 1983, tekst \u0142aci\u0144ski autentyczny (vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liber{I\u2026VII}_la.html; ksi\u0119ga VI w brzmieniu z 2021), odczyt dost\u0119pny przy ka\u017Cdym kraju; ustawy Pa\u0144stwa Watyka\u0144skiego: PDF z vaticanstate.va (Legge fondamentale 31.07.2026, Articolo N)" }, source: "https://www.vatican.va/archive/cod-iuris-canonici/cic_index_la.html", level: "BRAK-SZABLONU", checked: "200 text/html (CIC), 200 application/pdf (vaticanstate.va)" },
@@ -874,9 +988,16 @@ var ELI_COUNTRIES = [
   }
 ];
 
+// src/jurisdiction.ts
+var held = new AsyncLocalStorage2();
+
 // src/eli-catalog.ts
 var CATALOG_REFRESH_MS = 24 * 60 * 60 * 1e3;
 var AMENDMENTS_RECHECK_MS = 7 * 24 * 60 * 60 * 1e3;
+
+// src/eli/treaty-text.ts
+var POLISH = new Set("i w z na do si\u0119 nie lub oraz przez jest od \u017Ce za po dla ust s\u0105 tego kt\xF3ry kt\xF3ra kt\xF3re mo\u017Ce mo\u017Ce by\u0107 b\u0119dzie je\u017Celi".split(" "));
+var FOREIGN = new Set("the of and to in is shall be by for or this that which any with le la les de des du et en un une ou par que dans au aux est sur ne el los las del y por para se".split(" "));
 
 // src/core-law-index.ts
 var CHECK_AFTER_MS = 24 * 60 * 60 * 1e3;
@@ -887,6 +1008,7 @@ var RETRY_AFTER_BLOCK_MS = 60 * 60 * 1e3;
 var SCHEDULE_TICK_MS = 60 * 60 * 1e3;
 var CORE_LAW_PDF_LIMITS = { maxBytes: 128 * 1024 * 1024, maxPages: 5e3, maxTextChars: 6e7 };
 var PDF_TIMEOUT_MS = 10 * 6e4;
+var OCR_RETRY_MS = 7 * 24 * 60 * 60 * 1e3;
 var USE_CHECK_AFTER_MS = 15 * 60 * 1e3;
 var USE_CHECK_RETRY_AFTER_MS = 5 * 60 * 1e3;
 function joinLineBreakHyphens(text, documentWords2) {
@@ -898,7 +1020,7 @@ function joinLineBreakHyphens(text, documentWords2) {
     const compound = `${first}-${second}`.toLocaleLowerCase("pl");
     const solidElsewhere = () => {
       const stem = `${first}${second.slice(0, 4)}`.toLocaleLowerCase("pl");
-      for (const word of words) if (word.startsWith(stem)) return true;
+      for (const word2 of words) if (word2.startsWith(stem)) return true;
       return false;
     };
     const keepHyphen = words.has(compound) || !words.has(joined) && /o$/iu.test(first) && first.length >= 4 && /(?:ych|ego|emu|ymi|ym|ej|ą|y|a|e|i)$/u.test(second) && COMPOUND_FIRST.test(first) && !solidElsewhere();
@@ -907,18 +1029,18 @@ function joinLineBreakHyphens(text, documentWords2) {
 }
 var COMPOUND_FIRST = /(?:wodno|społeczno|gospodarczo|prawno|naukowo|techniczno|organizacyjno|finansowo|administracyjno|ekonomiczno|kulturowo|przyrodniczo|krajobrazowo|rolno|leśno|medyczno|polsko|biało|czerwono|północno|południowo|wschodnio|zachodnio|środkowo|wojskowo|cywilno|karno|dydaktyczno|badawczo|informacyjno|edukacyjno|sanitarno|epidemiologiczno|budowlano|kanalizacyjno|wodociągowo|ciepłowniczo|energetyczno|górniczo|turystyczno|rekreacyjno|sportowo|mieszkaniowo|usługowo|handlowo|przemysłowo|produkcyjno|magazynowo|transportowo|komunikacyjno|drogowo|kolejowo|lotniczo|morsko|rzeczno|śródlądowo|morsko)$/iu;
 function wordsOf(text) {
-  return (text.match(/\p{L}+(?:-\p{L}+)*/gu) ?? []).map((word) => word.toLocaleLowerCase("pl"));
+  return (text.match(/\p{L}+(?:-\p{L}+)*/gu) ?? []).map((word2) => word2.toLocaleLowerCase("pl"));
 }
 function documentWords(pageTexts) {
   const words = /* @__PURE__ */ new Set();
-  for (const page of pageTexts) for (const word of wordsOf(page)) words.add(word);
+  for (const page of pageTexts) for (const word2 of wordsOf(page)) words.add(word2);
   return words;
 }
 function stripPdfPageHeaders(text, words) {
   const plain = (line) => line.replaceAll(SMALL_LINE_MARK, "");
-  return text.split("\n").filter((line) => !/^\s*©?\s*Kancelaria Sejmu\s+s\.\s*\d+\s*\/\s*\d+\s*$/iu.test(plain(line))).filter((line) => !/^\s*\d{4}-\d{2}-\d{2}\s*$/u.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]\s*Poz\.\s*\d+(?:\s+www\.rcl\.gov\.pl)?\s*$/iu.test(plain(line))).filter((line) => !/^\s*www\.rcl\.gov\.pl\s*$/iu.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]?\s*$/iu.test(plain(line))).filter((line) => !/^\s*Poz\.\s*\d+\s*$/iu.test(plain(line))).join("\n").replace(/[\s\S]*/u, (whole) => joinLineBreakHyphens(whole, words));
+  return text.split("\n").filter((line) => !/^\s*©?\s*Kancelaria Sejmu\s+s\.\s*\d+\s*\/\s*\d+\s*$/iu.test(plain(line))).filter((line) => !/^\s*\d{4}-\d{2}-\d{2}\s*$/u.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]\s*Poz\.\s*\d+(?:\s*,\s*\d+)*(?:\s*i\s*\d+)?(?:\s+www\.rcl\.gov\.pl)?\s*$/iu.test(plain(line))).filter((line) => !/^\s*www\.rcl\.gov\.pl\s*$/iu.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]?\s*$/iu.test(plain(line))).filter((line) => !/^\s*Poz\.\s*\d+(?:\s*,\s*\d+)*(?:\s*i\s*\d+)?\s*$/iu.test(plain(line))).join("\n").replace(/[\s\S]*/u, (whole) => joinLineBreakHyphens(whole, words));
 }
-var DZU_FONT_MAP = {
+var DZU_MAC_MAP = {
   "\xE0": "\u0105",
   "\xE7": "\u0107",
   "\xB4": "\u0119",
@@ -927,15 +1049,43 @@ var DZU_FONT_MAP = {
   "\xCA": "\u015B",
   "\xEA": "\u017A",
   "\u02DD": "\u017C",
+  "\xD1": "\u0104",
+  "\xE5": "\u0106",
+  "\xA2": "\u0118",
+  "\xB8": "\u0141",
+  "\xA1": "\u0143",
+  "\xC2": "\u015A",
+  "\xE8": "\u0179",
+  "\u02DA": "\u017B"
+};
+var DZU_CE_MAP = {
+  "\xB9": "\u0105",
+  "\xE6": "\u0107",
+  "\xEA": "\u0119",
+  "\xB3": "\u0142",
+  "\xF1": "\u0144",
+  "\u0153": "\u015B",
+  "\u0178": "\u017A",
+  "\xBF": "\u017C",
   "\xA5": "\u0104",
   "\xC6": "\u0106",
+  "\xCA": "\u0118",
   "\xA3": "\u0141",
+  "\xD1": "\u0143",
   "\u0152": "\u015A",
   "\xAF": "\u017B"
 };
+var MAC_MARK = /[´∏ƒ˝¸˚¡¢Âàå]/u;
+var CE_MARK = /\p{L}[³¹¿œ]\p{L}|\p{L}[£¥Œ¯]|[£Œ¯]\p{Lu}|(?<!\p{L})(?:œ\p{L}|z³)/u;
 function repairDzuPdfEncoding(text) {
-  if (!/\p{L}[´∏˝ƒ]|[∏˝]\p{L}/u.test(text)) return text;
-  return text.replace(/[àç´∏ƒÊê˝¥Æ£Œ¯]/gu, (char) => DZU_FONT_MAP[char] ?? char);
+  const mac = /\p{L}[´∏˝ƒ]|[∏˝]\p{L}|\p{Lu}[¸˚¡¢]\p{Lu}/u.test(text);
+  if (!mac && !CE_MARK.test(text)) return text;
+  return text.split("\n").map((line) => {
+    if (!MAC_MARK.test(line) && CE_MARK.test(line)) {
+      return line.replace(/(?<!(?<!\p{L})[cdk]?m)³|[¹æêñœŸ¿¥ÆÊ£ÑŒ¯]/gu, (char) => DZU_CE_MAP[char] ?? char);
+    }
+    return mac ? line.replace(/[àç´∏ƒÊê˝Ñå¢¸¡Âè˚]/gu, (char) => DZU_MAC_MAP[char] ?? char) : line;
+  }).join("\n");
 }
 function articleBase(id) {
   return Number.parseInt(id, 10);
@@ -1000,7 +1150,7 @@ function splitArticles(text) {
   return { order, articles, repeats };
 }
 function splitParagraphs(text) {
-  const marks = [...text.matchAll(/(?:^|\n)[ \t]*§[ \t]*(\d+[a-z]{0,4})(?:[ \t]*\[[ \t]*(\d+)[ \t]*\]|([¹²³⁴⁵⁶⁷⁸⁹⁰]+))?[ \t]?\.(?=\s)/gu)].map((match) => {
+  const marks = [...text.matchAll(/(?:^|\n)[ \t]*§[ \t]*(\d+[a-z]{0,4})(?:[ \t]*\[[ \t]*(\d+)[ \t]*\]|([¹²³⁴⁵⁶⁷⁸⁹⁰]+))?[ \t]?\.(?=\s|1\.\s)/gu)].map((match) => {
     const sup = match[2] ? [...match[2]].map((digit) => "\u2070\xB9\xB2\xB3\u2074\u2075\u2076\u2077\u2078\u2079"[Number(digit)]).join("") : match[3] ?? "";
     return { id: `\xA7${match[1]}${sup}`, start: match.index + (match[0].startsWith("\n") ? 1 : 0) };
   });

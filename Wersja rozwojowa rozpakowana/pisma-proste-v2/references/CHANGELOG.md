@@ -1,5 +1,7 @@
 # CHANGELOG — pisma-proste-v2
 
+- 2.50 (2026-12-27): Reklamacja bez odpowiedzi lub po odmowie jako osobny wariant (pismo nie otwiera nowego terminu, daty kalendarzowe, najmocniejszy argument na początku); wypowiedzenie z powodu zaległości: próg wykazany już w dniu uprzedzenia
+- 2.49 (2026-12-27): Umowy: lista typowych luk przed zamknięciem projektu, pozostałe ryzyka w wykazie, kontrola pod osobnym nagłówkiem; pisma proste: dane spółki i podpis (art. 206 KSH, ELI 2026-12-27), dowody we wniosku, założenia i sposób wniesienia w części roboczej
 - 2.48 (2026-12-27): Wezwanie: odpowiedź na każdy powód zwłoki podany przez dłużnika, kontrola numeru rachunku
 - 2.47 (2026-12-27): Korekta i pisanie umowy jako osobne ścieżki; pismo proste oddzielone od części roboczej
 - 2.46 (2026-12-24): Pełny przegląd przepisów z ELI (moduły, mapy, routing, dobór prawa)

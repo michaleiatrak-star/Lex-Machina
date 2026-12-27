@@ -22,6 +22,8 @@ zaniechanie) w toku postępowania egzekucyjnego. Termin zawity: **tydzień
   terminie czynności ani na uiszczenie przez komornika VAT.
 - **art. 767² KPC** — sąd rozpoznaje skargę w terminie tygodniowym od jej
   wpływu (informacyjnie, nie wpływa na termin składania).
+- **art. 759 §2 KPC** — sąd z urzędu wydaje komornikowi zarządzenia zapewniające należyte
+  wykonanie egzekucji i usuwa spostrzeżone uchybienia; podstawa żądania zarządzeń obok uchylenia czynności.
 - Opłata: **50 zł** (art. 25 ust. 1 ustawy o kosztach sądowych w sprawach cywilnych).
 
 > ⚠ Weryfikuj aktualność przepisów na ELI (RZĄD 1) przed użyciem —
@@ -59,6 +61,8 @@ komornikowi**, nie wysyła bezpośrednio do sądu.
 □ Czy skarżący był obecny przy czynności / zawiadomiony o terminie
 □ Data powzięcia wiadomości o czynności (jeśli nieobecny)
 □ Żądanie: uchylenie / zmiana czynności / nakazanie dokonania czynności zaniechanej
+□ Zajęcie pieniędzy: skąd pochodziły (świadczenie, wynagrodzenie), ile zajęto, gdzie są teraz
+  (bank, komornik, wierzyciel), dokąd mają wrócić
 ```
 
 ---
@@ -94,7 +98,13 @@ Sądu Rejonowego w [miejscowość] jako sądu właściwego do jej rozpoznania
 
 1. [Uchylenie / zmianę zaskarżonej czynności] ALBO
    [Nakazanie komornikowi dokonania zaniechanej czynności].
-2. Zasądzenie kosztów postępowania wywołanego skargą.
+2. [Przy zajęciu lub pobraniu pieniędzy:] nakazanie Komornikowi zwolnienia spod zajęcia
+   i zwrotu kwoty [kwota] zł na rachunek [nr] albo w inny sposób wskazany przez skarżącego,
+   a w razie przekazania jej wierzycielowi — wydanie Komornikowi zarządzeń zmierzających
+   do usunięcia uchybienia (art. 759 §2 KPC).
+3. [Gdy czynność nadal wywołuje skutki:] wstrzymanie dokonania zaskarżonej czynności
+   do czasu rozpoznania skargi (art. 767² §2 KPC).
+4. Zasądzenie kosztów postępowania wywołanego skargą.
 
                        UZASADNIENIE
 
@@ -122,6 +132,21 @@ Załączniki:
 ---
 
 ## UWAGI SPL
+
+- **Zajęcie rachunku bankowego — każda ochrona ma własne żądanie w petitum**, nie tylko zdanie
+  w uzasadnieniu:
+  - kwoty ze świadczeń wyłączonych (art. 833 §6 i art. 890 §1¹ KPC, art. 54a Prawa bankowego) — zwolnienie
+    i zwrot kwoty pochodzącej ze świadczenia; źródło wpływu wykaż wyciągiem;
+  - pozostałe środki osoby fizycznej na rachunkach oszczędnościowych, oszczędnościowo-rozliczeniowych
+    i lokatach — kwota wolna: 75% minimalnego wynagrodzenia w każdym miesiącu kalendarzowym zajęcia
+    (art. 54 ust. 1 Prawa bankowego). Podaj ją osobno i nie zaliczaj do niej świadczeń z art. 54a.
+    Wyjątek: przy egzekucji alimentów wierzytelność z rachunku podlega zajęciu w pełnej wysokości
+    (art. 1083 §2 KPC) — wtedy nie powołuj kwoty wolnej.
+    Gdy kwoty wolnej nie zastosował bank, a nie komornik, wezwij równolegle bank.
+- **Zwrot na zajęty rachunek** może znów trafić pod zajęcie — zaproponuj inny sposób wypłaty.
+- **Zakres skargi:** nie pisz ogólnie, że skarżący uznaje dług albo go nie kwestionuje. Jeżeli skarga
+  dotyczy tylko sposobu egzekucji, napisz: „Skarga dotyczy wyłącznie zaskarżonej czynności i nie stanowi
+  uznania długu”.
 
 - Skargę można też złożyć **na urzędowym formularzu** (art. 767 §3¹ KPC) —
   komornik ma obowiązek go udostępnić na żądanie.

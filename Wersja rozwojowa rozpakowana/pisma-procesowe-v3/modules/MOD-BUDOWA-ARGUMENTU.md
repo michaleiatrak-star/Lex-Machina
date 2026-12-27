@@ -131,6 +131,79 @@ Reguła niezależności: każde główne roszczenie musi mieć ≥2 niezależne 
 
 ---
 
+## PISMO NIE PRACUJE ZA PRZECIWNIKA (obowiązkowe dla petitum i uzasadnienia)
+
+```
+PNP-1  JEDNO PIĘTRO. Jeden punkt żądań ma najwyżej jeden warunek („w razie…”, „na wypadek…”).
+       Kaskada „a jeżeli sporne będzie także… – co do…” wychodzi z petitum. Zostaje jedna kwota: ta, która
+       należy się przy wszystkich spornych zarzutach naraz. Pozostałe warianty podaj użytkownikowi poza pismem.
+PNP-2  BEZ USTĘPSTW NA ZAPAS. Pismo nie pisze, co odpadnie, gdy strona czegoś nie wykaże („nie należy się …”),
+       ani jak przeciwnik może naprawić swój błąd („potrącenie można ponowić po…”). Takie ustalenie jest ryzykiem
+       i trafia do uwag dla użytkownika. Wyjątek: obowiązek ujawnienia z przepisu albo fakt, który przeciwnik już podniósł.
+PNP-3  STANOWISKO EWENTUALNE mówi, co strona dostaje także wtedy, a nie co traci. Kwotę, do której sąd ma obniżyć
+       karę albo inne świadczenie, podaj z rachunkiem w uzasadnieniu, nie jako osobną propozycję w petitum. Miara musi
+       mieć własną podstawę (przepis, dokument przeciwnika, rozmiar szkody). Postanowienie nieważne albo zwalczane
+       w tym piśmie nią nie jest. Bez takiej miary wnieś o obniżenie i podaj powody, bez kwoty.
+PNP-4  JEDEN ARGUMENT, JEDNO MIEJSCE. Tę samą myśl rozwijaj raz; dalej odesłanie. Rozbieżność bez znaczenia dla
+       wyniku (omyłka w oznaczeniu strony, dwie nazwy tej samej roli) to jedno zdanie, nie osobna część.
+PNP-5  POPRAWKA NIE DOKŁADA PIĘTRA. Uwagę recenzenta wprowadzasz przez zmianę albo skrócenie zdania; dopisanie
+       kolejnego warunku, wariantu kwoty albo zastrzeżenia wymaga usunięcia czegoś o podobnej długości.
+PNP-6  WŁASNYCH DOKUMENTÓW NIE PODWAŻAJ. Numer z akt, który w odczytanym rejestrze należy do innego podmiotu, albo numer
+       ze złą cyfrą kontrolną: w oznaczeniu strony zostaje pole do uzupełnienia, a rozbieżność trafia do uwag dla
+       użytkownika. Pismo nie twierdzi, że umowa albo faktura strony zawiera błąd, chyba że przeciwnik już to
+       podniósł, błąd jest zarzutem strony albo przepis każe go ujawnić.
+PNP-7  KAŻDA KWOTA ŻĄDANIA MA TYTUŁ w petitum (reszta ceny, odsetki za wskazany okres, zwrot kosztów), a zapłatę lub
+       jej brak wykazuje najpierw własny dokument strony (wyciąg z rachunku); pismo przeciwnika jest dowodem dodatkowym.
+       Przy każdej kwocie, także ubocznej, ewentualnej i objętej wyrokiem częściowym, podaj dzień wymagalności
+       i odsetki z datą początkową.
+PNP-8  ARGUMENT PRZECIWNIKA W JEGO NAJMOCNIEJSZEJ WERSJI. Gdy pismo omawia niekorzystne postanowienie albo dokument,
+       przytocz słowa, na których oprze się przeciwnik („ostateczne”, „łącznie”, „bez względu na…”), i odpowiedz
+       na nie. Samo wspomnienie o rozbieżności, bez tych słów, wygląda na przemilczenie.
+PNP-9  KTO PODPISAŁ. Dokument ważny dla sprawy podpisany przez osobę, która według akt nie reprezentuje strony (osoba do
+       kontaktu, pracownik): jedno zdanie, dlaczego stronę wiąże albo co dowodzi (umocowanie, późniejsze potwierdzenie,
+       zapłata, brak sprzeciwu), z dowodem.
+PNP-10 UPŁYW CZASU. Gdy przeciwnik powołał przedawnienie albo termin jest bliski: jeden akapit z początkiem biegu,
+       długością z przepisu szczególnego, dniem końca liczonym według reguły końca terminu i zdarzeniem z akt, od
+       którego termin biegnie na nowo. Podstawy: JUR:pisma-zadania-uboczne, część o zarzutach przeciwnika.
+PNP-11 DOKUMENT U PRZECIWNIKA = WNIOSEK. Zdanie „przeciwnik powinien przedstawić…” zamień na wniosek o zobowiązanie go do
+       złożenia oznaczonego dokumentu na oznaczony fakt albo usuń.
+PNP-12 FORMA OŚWIADCZENIA JAK W AKTACH. Wiadomość e-mail to wiadomość e-mail, nie „pismo” ani „na piśmie”; rozmowa to
+       rozmowa. Dotyczy też wstępu i podsumowań.
+PNP-13 SŁOWA I DOKUMENTY PRZECIWNIKA PRZECIW NIEMU. Przed redakcją przejrzyj jego pisma, noty, wiadomości i zeznania jego
+       świadków, każdego współuczestnika osobno, i wypisz, co potwierdza przesłankę strony:
+       a) przyznanie albo brak wypowiedzi co do faktu, z miejscem (plik, strona, karta); kilka przyznań = tabela;
+       b) sprzeczność: pismo z pismem, współuczestnik ze współuczestnikiem, twierdzenie z dokumentem, który sam złożył;
+       c) obrona, która dowodzi przesłanki strony („działałem przez fachowca” = sam zlecił);
+       d) dylemat: każda z jego dwóch wersji prowadzi do wniosku korzystnego dla strony; pokaż obie;
+       e) jego własna miara (kwota, stawka, termin, wymaganie wobec strony) zastosowana do niego;
+       f) orzeczenie albo przepis, który powołał, w części przemawiającej za stroną, po odczycie pełnego tekstu.
+       W piśmie: cytat z miejscem i jedno zdanie, co z niego wynika dla spornej przesłanki, w bloku tej przesłanki.
+       Nie używaj omyłek bez wpływu na wynik ani materiału, który otwiera temat z lepszym dowodem przeciwnika: opisz go
+       użytkownikowi poza pismem. Milczenie nazwij milczeniem, nie przyznaniem. Brak takiego materiału = nic nie dopisuj.
+PNP-14 FAKT OPISANY RAZ. Zdarzenie z datą, cytat i rachunek opisujesz w tekście raz, tam gdzie je wykazujesz. Powtórzyć
+       fakt wolno tylko w tabeli. Gdy przywołujesz go w innym miejscu tekstu, odsyłasz do wcześniejszego opisu i piszesz
+       wyłącznie, co z niego wynika dla kolejnej przesłanki, bez ponownej daty, cytatu i opisu dowodu. Tak samo, gdy
+       tabela stoi wcześniej: tekst odsyła do jej wiersza zamiast powtarzać datę i dowód. Odesłanie nazywa fakt:
+       „udostępnienie lokalu (poz. 4 tabeli)”, nie samo „poz. 4”; sprawdź, czy pod tym numerem ten fakt stoi.
+       Tabela nie zastępuje argumentu: każde zdanie z dokumentu albo wiadomości, które pomaga stronie, cytujesz w tekście,
+       w bloku przesłanki, którą wykazuje, a każdy fakt, na którym opierasz wniosek, ma w tym bloku dowód albo odesłanie
+       do wiersza z dowodem. Podsumowanie nie streszcza uzasadnienia. Samodzielnie stoją tylko żądania, wnioski i tezy
+       dowodowe. Skracasz powtórzenie, nigdy argument, dowód, podstawę prawną ani stanowisko ewentualne. Przed oddaniem
+       przejdź akta dokument po dokumencie: korzystne zdanie, którego pismo nie wykorzystuje, dopisz do właściwego bloku.
+PNP-15 TABELA ZAMIAST WYLICZANKI. Tabela porządkuje fakty, gdy sąd ma je zestawić albo odszukać:
+       a) co najmniej 4 zdarzenia z datami ważne dla wyniku: data | zdarzenie | dowód;
+       b) co najmniej 3 fakty przyznane: fakt | miejsce przyznania. Tylko fakty; ocena prawna przeciwnika („skutecznie”,
+          „prawidłowo”, „zrzekł się”) nie jest przyznaniem i zostaje w tekście jako jego twierdzenie;
+       c) co najmniej 3 twierdzenia przeciwnika niezgodne z aktami: twierdzenie | stan z akt i dowód;
+       d) co najmniej 3 osobno liczone składniki żądania: składnik | podstawa | rachunek | kwota, z sumą (cena, VAT
+          i wpłata to jedno działanie, nie tabela);
+       e) kilku przeciwników o różnej roli: kto | czyn | podstawa.
+       Komórki krótkie, każdy wiersz ze źródłem; stronę i cytat w każdej komórce porównaj z dokumentem. Tekst
+       pod tabelą wyciąga wniosek i jej nie opowiada. Argument prawny i wykładnia zostają w tekście. Przy mniejszej liczbie pozycji tabeli nie ma.
+```
+
+---
+
 ## KONTROLA PRZED WPISANIEM DO PISMA
 
 ```
@@ -155,6 +228,9 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
+
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-15?
+  „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 
 ---

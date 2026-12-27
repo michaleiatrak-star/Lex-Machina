@@ -140,6 +140,8 @@ i chce go przywrócić (art. 168 KPC).*
 - **art. 169 §3 KPC** — obowiązek jednoczesnego dokonania czynności procesowej
 - **art. 169 §4 KPC** — po roku od uchybionego terminu tylko w wypadkach wyjątkowych
 - **art. 171 KPC** — odrzucenie wniosku spóźnionego lub niedopuszczalnego
+- **art. 172 KPC** — wniosek nie wstrzymuje postępowania ani wykonania orzeczenia; sąd może je
+  jednak wstrzymać stosownie do okoliczności
 
 > ⚠ Termin 7-dniowy liczy się od ustania przeszkody, nie od jej zaistnienia.
 > Weryfikuj przepisy na ELI (RZĄD 1).
@@ -203,9 +205,15 @@ Na podstawie art. 168 §1 KPC w zw. z art. 169 §1 KPC wnoszę o:
    sprzeciwu od nakazu zapłaty / złożenia wniosku o sporządzenie
    uzasadnienia wyroku] w sprawie sygn. akt [sygnatura].
 
-2. Jednocześnie — zgodnie z art. 169 §3 KPC — dokonuję uchybionej
-   czynności poprzez złożenie [sprzeciwu / wniosku / innego pisma]
-   w załączeniu.
+   [Gdy doręczenie było wadliwe albo termin jest sporny — punkt 1 brzmi:
+   „uznanie, że czynność została dokonana w terminie, ponieważ [powód], a na wypadek
+   przyjęcia przez Sąd, że termin upłynął — przywrócenie terminu do …”.]
+
+2. [Gdy orzeczenie jest albo może być wykonywane:] wstrzymanie wykonania [orzeczenia]
+   do czasu rozpoznania wniosku (art. 172 KPC).
+
+Jednocześnie — zgodnie z art. 169 §3 KPC — dokonuję uchybionej czynności: [sprzeciw /
+wniosek / inne pismo] składam w załączeniu.
 
                        UZASADNIENIE
 
@@ -218,6 +226,9 @@ uniemożliwiła dokonanie czynności, kiedy ustała. Krótko i rzeczowo.]
 
 Przeszkoda ustała w dniu [data ustania przeszkody]. Niniejszy wniosek
 złożony jest w terminie 7 dni od ustania przeszkody (art. 169 §1 KPC).
+
+Okoliczności te uprawdopodabniam (art. 169 §2 KPC): [dokument — co z niego wynika];
+[gdy brak dokumentu na dany fakt — własne oświadczenie wnioskodawcy złożone w tym piśmie].
 
 Wniosek o przywrócenie terminu nie podlega opłacie sądowej.
 
@@ -237,6 +248,10 @@ Załączniki:
 
 - **Obowiązek jednoczesności:** bez dokonania uchybionej czynności (załącznik)
   wniosek nie spełnia wymogu z art. 169 §3 KPC i nie będzie skuteczny.
+- **Uprawdopodobnienie:** przy każdym fakcie (powstanie przeszkody, niemożność działania, także przez
+  inną osobę, dzień ustania) wskaż, czym go uprawdopodabniasz. Dowodów i świadków, których nie ma
+  w danych od użytkownika, nie przedstawiaj jako istniejących lub już zgłoszonych — brak wypisz
+  w części roboczej.
 - Sąd orzeka o wniosku **postanowieniem** — może wydać je niejawnie
   (bez rozprawy) lub na posiedzeniu.
 - Odmowa przywrócenia (oddalenie wniosku) → **brak samodzielnego zażalenia**: tego postanowienia

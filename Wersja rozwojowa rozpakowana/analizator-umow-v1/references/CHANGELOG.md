@@ -1,5 +1,7 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.74 (2026-12-27): Najem w interesie wynajmującego: przeliczenie kary dziennej na czynsz, próg zaległości, zasady usunięcia nakładów
+- 1.73 (2026-12-27): Umowy: lista typowych luk przed zamknięciem projektu, pozostałe ryzyka w wykazie, kontrola pod osobnym nagłówkiem; pisma proste: dane spółki i podpis (art. 206 KSH, ELI 2026-12-27), dowody we wniosku, założenia i sposób wniesienia w części roboczej
 - 1.72 (2026-12-27): Kontrola gotowego tekstu: limit kar a kara za odstąpienie, odbiór przed kolejnym etapem, serwis w godzinach pracy klienta; moduł IT: lista ochrony zamawiającego (SD-5); najem: kaucja a waloryzacja, bez ograniczania roszczeń wynajmującego
 - 1.71 (2026-12-27): Notatka i wykaz zmian językiem klienta; bez ustępstw z własnej inicjatywy w pierwszej wersji; najem komercyjny: lista ochrony wynajmującego
 - 1.70 (2026-12-27): Osobne ścieżki: korekta umowy i pisanie umowy (workflows/korekta-umowy.md, generator-umowy.md KROK 6); kontrola końcowa AU-POST przed AU-STRIP, żeby jej poprawki weszły do tekstu i pliku

@@ -260,7 +260,9 @@ def _get(url: str, accept: str, _jeden=_get_jeden) -> bytes:
         if zapasowy is None or not _odmowa(dane, typ, accept):
             return dane
     except urllib.error.HTTPError as e:
-        if zapasowy is None or not (e.code in (403, 429) or e.code >= 500):
+        # 404: jeden z serwerów api.sejm.gov.pl nie zna aktu, który pozostałe mają (DU/1997/517,
+        # 2026-12-27); brak potwierdza dopiero drugi host.
+        if zapasowy is None or not (e.code in (403, 404, 429) or e.code >= 500):
             raise
     except urllib.error.URLError:
         if zapasowy is None:

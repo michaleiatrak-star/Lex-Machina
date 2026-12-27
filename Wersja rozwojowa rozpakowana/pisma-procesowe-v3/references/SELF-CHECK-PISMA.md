@@ -83,6 +83,9 @@
      ✅ [VER: URL, data]    → po faktycznym web_search/web_fetch — dane potwierdzone
      ⚠️ [ROZBIEŻNOŚĆ: opis] → weryfikacja ujawniła niezgodność akt z rejestrem
      ⛔ [NIEODCZYTALNY]     → brak dostępu; użyj danych z akt z ⚠️ [NIEWERYFIKOWANE]
+                              Numer rejestrowy strony, który stoi w umowie albo innym dokumencie z akt, WPISZ do
+                              oznaczenia stron. Pustego pola nie wstawiaj (wyjątek: PNP-6). Poza pismem podaj źródło („numer z umowy,
+                              porównać z odpisem przed podpisem”). Bez odczytania odpisu nie pisz „według aktualnego odpisu”.
 
    SPRAWDŹ TERAZ:
      □ Czy wszystkie podmioty w aktach/materiałach są na liście ⬛?     TAK/NIE

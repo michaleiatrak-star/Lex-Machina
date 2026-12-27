@@ -82,6 +82,9 @@ export async function eliFetch(url, ms, { json = false, fetchFn = (u, o) => fetc
   if (!zapasowy) return fetchFn(url, { signal: sygnal(ms) });
   const kolejnosc = teraz() < eliZapasowyDo ? [zapasowy, url] : [url, zapasowy];
   let blad, ostatnia = null;
+  // Jeden z serwerów api.sejm.gov.pl odpowiada „Act not found” o akcie, który pozostałe mają (DU/1997/517,
+  // 2026-12-27: co trzecie zapytanie). Brak aktu jest brakiem dopiero, gdy potwierdzi go drugi host.
+  let brak = null;
   for (const u of kolejnosc) {
     let resp = null;
     try {
@@ -90,14 +93,20 @@ export async function eliFetch(url, ms, { json = false, fetchFn = (u, o) => fetc
       if (/budżet czasu/i.test(String(e?.message ?? ""))) throw e;
       blad = e;
     }
+    if (resp?.status === 404) {
+      if (brak) return brak;
+      brak = resp;
+      continue;
+    }
     if (resp && !eliOdmowa(resp, json)) {
+      if (brak) return resp;
       if (u === zapasowy) { eliZapasowyDo = teraz() + 600_000; eliZapasowyLicznik++; }
       else if (kolejnosc[0] === zapasowy) eliZapasowyDo = 0; // główny znowu odpowiada
       return resp;
     }
     ostatnia = resp ?? ostatnia;
   }
-  if (ostatnia) return ostatnia;
+  if (brak ?? ostatnia) return brak ?? ostatnia;
   throw blad;
 }
 export function _resetEliZapasowy() { eliZapasowyDo = 0; }
@@ -549,7 +558,7 @@ export async function tekstZPdf(dane) {
   // Strona bez warstwy tekstowej (skan bez OCR, zgł. #86) dostaje znacznik zamiast cichej luki.
   // Próg: mniej niż 3 litery — DU/1998/875 zwracał 1 znak na cały dokument.
   const bezTekstu = surowe.flatMap((t, i) => (stronaBezTekstu(t) ? [i + 1] : []));
-  const naprawione = naprawMacCEDokument(surowe).map((t) => repairDzuPdfEncoding(t.replace(PAGINA_2000_2009, "")));
+  const naprawione = naprawMacCEDokument(surowe.map((t) => repairDzuPdfEncoding(t))).map((t) => t.replace(PAGINA_2000_2009, ""));
   // Słownik całego dokumentu rozstrzyga przeniesienia złożeń („cywilno-/prawnych”, u.r.p. art. 36²).
   const slowa = documentWords(naprawione);
   const strony = naprawione
@@ -1605,8 +1614,11 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
       if (art.nierozstrzygniete) uw.push("⚠️ Kilka brzmień jednostki bez odczytywalnej daty wejścia w życie: `tresc` zawiera wszystkie — nie podawaj jej jako jednego obowiązującego brzmienia.");
       if (/^Art\.\s*\S+\.\s*\(uchylony\)/.test(art.tresc)) uw.push("⛔ Artykuł uchylony.");
     } else if (szukaj) {
-      const fr = []; let i = -1; const low = obw.zalacznik.toLowerCase(), q = szukaj.toLowerCase();
-      while (fr.length < 5 && (i = low.indexOf(q, i + 1)) >= 0) fr.push({ pozycja: i, fragment: zwartyIndeks(obw.zalacznik.slice(Math.max(0, i - 400), i + 400)) });
+      // Fraza łamie się między wierszami, a druk t.j. bywa z „niedłużej” zamiast „nie dłużej” (Dz.U. 2026 poz. 1761 art. 389).
+      const wzor = new RegExp(szukaj.trim().split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+        .join("\\s+").replace(/(^|\\s\+)(nie)\\s\+/giu, "$1$2\\s*"), "giu");
+      const fr = [];
+      for (const { index: i } of obw.zalacznik.matchAll(wzor)) if (fr.length < 5) fr.push({ pozycja: i, fragment: zwartyIndeks(obw.zalacznik.slice(Math.max(0, i - 400), i + 400)) });
       if (!fr.length) return tekstOdp(pewnosc === "partial"
         ? { status: "OUT_OF_SCOPE", ...baza, result, powod: `Fraza „${szukaj}” nie występuje w odczytanym tekście, ale strony ${pdf.strony_bez_tekstu.join(", ")} nie mają warstwy tekstowej — sprawdź PDF.` }
         : { status: "NOT_FOUND", ...baza, result, uwaga: `Fraza „${szukaj}” nie występuje w tekście.` });

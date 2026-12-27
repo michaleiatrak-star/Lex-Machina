@@ -162,6 +162,19 @@ Jak wariant P, z różnicami (każda pod rygorem nieważności z art. 11 ust. 1 
 - forma pisemna (podpis własnoręczny), e-mail nie wystarcza.
 ```
 
+**Przy wypowiedzeniu z powodu zaległości pismo wykazuje kolejno (każdy punkt z datą i kwotą z danych):**
+
+```
+1. okresy zaległe w dniu uprzedzenia — miesiące, terminy płatności i kwoty; ich liczba osiągała
+   próg z przepisu już wtedy (napisz to wprost, z dokładną liczbą pełnych okresów, nie „co najmniej”);
+2. uprzedzenie — data pisma, data doręczenia, zamiar wypowiedzenia, dodatkowy termin i jego koniec;
+3. brak zapłaty w dodatkowym terminie — wpłaty częściowe i sposób ich zaliczenia, jeśli były;
+4. stan zaległości w dniu wypowiedzenia — liczba okresów i kwota (osobno czynsz i inne opłaty).
+```
+
+Gdy w dniu uprzedzenia próg nie był osiągnięty, nie redaguj wypowiedzenia jako gotowego do wysłania:
+wskaż to na początku odpowiedzi i zaproponuj ponowne uprzedzenie (wariant U).
+
 ## WARIANT U (uprzedzenie przed wypowiedzeniem z powodu zaległości)
 
 Osobne pismo przed wypowiedzeniem: art. 687 KC (lokal, dwa pełne okresy, wypowiedzenie bez

@@ -127,6 +127,11 @@ NK-1…NK-3 pisane są z pozycji Najemcy. Gdy klientem jest Wynajmujący, sprawd
   (z limitem miesięcy), niezależnie od kary za niewydanie lokalu
 □ Niewydanie lokalu w terminie: kara dzienna w wysokości, która przewyższa dzienny czynsz,
   z limitem łącznym i prawem do odszkodowania ponad karę
+  → policz w notatce: czynsz brutto z opłatami za miesiąc ÷ 30; kara niższa od tej liczby = błąd do poprawienia
+□ Drobna zaległość nie jest wypadkiem wypowiedzenia ze skutkiem natychmiastowym: próg i uprzedzenie co najmniej
+  takie, jak w przepisie o zwłoce (NK-4 w module przepisów); łagodniejsze wypadki tylko z okresem wypowiedzenia
+□ Usunięcie nakładów i rzeczy po zakończeniu najmu: termin, zasady wejścia do lokalu (zgłoszenie, obecność
+  Wynajmującego), odpłatność za ten czas i skutek przekroczenia terminu
 □ Szybkie odzyskanie lokalu i zapłaty: akt notarialny o poddaniu się egzekucji co do zapłaty
   (kwota z zapasem na opłaty, kary i szkodę) i co do wydania lokalu
 □ Kaucja: termin uzupełnienia po potrąceniu; zgoda małżonka Najemcy, gdy ma być egzekucja z majątku wspólnego

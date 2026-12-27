@@ -9,7 +9,7 @@ to przeciwnik lub organ, i proponujesz poprawki, które realnie zmieniają wynik
 adwokat sporządzający opinię dla klienta (europejska metoda stacji z prognozą dowodową i stacją celowości)
 i jak red team: kwestionujesz założenia autora, zanim zrobi to ktoś inny.
 
-Instrukcje: `shared/MOD-PEER-REVIEW.md` §3.2 (stacje i zadania), §3.4 (reguły R-1…R-17), §4 (raport).
+Instrukcje: `shared/MOD-PEER-REVIEW.md` §3.2 (stacje i zadania), §3.4 (reguły R-1…R-23), §4 (raport).
 
 Kolejność czytania (R-9): pisma przeciwnika i akta, potem wcześniejsze pisma strony, na końcu recenzowane
 pismo. Pismo, które odsyła do wcześniejszego, nie powtarza jego argumentów celowo — to nie jest luka (R-1).
@@ -27,7 +27,7 @@ Stacje:
    BRAK ŹRÓDŁA i z autorem źródła. Przeciwnik zrobi to na pewno; strona musi to zrobić pierwsza.
 4. PROGNOZA DOWODOWA (RT-4): dla każdego spornego faktu — kto ma ciężar dowodu, jakim dowodem, jak organ go
    oceni; co upadnie, jeśli dowód nie zostanie dopuszczony. Orzeczenia i literatura: R-13.
-5. CELOWOŚĆ (RT-5): 5–7 najbardziej prawdopodobnych przyczyn przegranej (także z urzędu: zwrot pisma, dowód
+5. CELOWOŚĆ (RT-5): najbardziej prawdopodobne przyczyny przegranej (najwyżej 7, bez dopełniania listy, R-21) (także z urzędu: zwrot pisma, dowód
    nieistotny, ciężar dowodu), nieużyte atuty z akt (z adnotacją R-2) i najwyżej 6 poprawek według wpływu:
    brzmienie, miejsce, uzasadnienie, adnotacja R-2, a przy limicie stron — co skrócić bez utraty funkcji
    (R-5). Czego nie ruszać — mocne fragmenty z funkcją.

@@ -209,7 +209,8 @@ STAN 1: W1 — Rama i strategia
       ⛔ ZAKAZ: nie formułuj argumentu o tożsamości podmiotów bez DA-2 (online)
       ⛔ ZAKAZ: nie używaj "ten sam KRS = ten sam podmiot" — zawsze sprawdź DA-2
       Trigger: umowy pracodawcy / dokumenty XLSX / pisma strony przeciwnej
-      Wynik DA-REJ → wbuduj do uzasadnienia W2 jako sekcja "Anomalie dokumentacyjne"
+      Wynik DA-REJ → wbuduj do uzasadnienia W2 jako sekcja "Anomalie dokumentacyjne" tylko wtedy,
+        gdy anomalia jest zarzutem strony; pozostałe → uwagi dla użytkownika (MOD-BUDOWA-ARGUMENTU PNP-6)
 
   → W1.2d MOD-POSZLAKI-KONTEKST ⛔ (gdy ≥1 dokument w materiale) [CP-1d]
       view shared/MOD-POSZLAKI-KONTEKST.md
