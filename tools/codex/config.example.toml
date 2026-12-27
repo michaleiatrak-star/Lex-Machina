@@ -1,0 +1,99 @@
+# Przykładowa konfiguracja serwerów MCP Lex Machina dla OpenAI Codex CLI
+# Skopiuj do ~/.codex/config.toml (lub .codex/config.toml w zaufanym projekcie)
+# i zastąp <KATALOG_REPOZYTORIUM> ścieżką do lokalnego klonu Lex-Machina.
+#
+# Automatyczny podgląd / scalenie bez kopiowania skilli do katalogów globalnych:
+#   python3 scripts/setup_codex_gemini.py --codex --mode core
+#   python3 scripts/setup_codex_gemini.py --codex --mode all --write
+#
+# Wymaga: Node.js 18+ (pakiet dist/lex-mcp.mjs nie wymaga npm ani npx).
+# Serwer lex-ceidg wymaga osobnego tokenu CEIDG_API_KEY (JWT) — nie wpisuj go do repozytorium.
+
+[mcp_servers.lex-isap]
+command = "node"
+args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "isap"]
+
+[mcp_servers.lex-eurlex]
+command = "node"
+args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "eurlex"]
+
+[mcp_servers.lex-saos]
+command = "node"
+args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "saos"]
+
+[mcp_servers.lex-cbosa]
+command = "node"
+args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "cbosa"]
+
+[mcp_servers.lex-krs]
+command = "node"
+args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "krs"]
+
+[mcp_servers.lex-wl]
+command = "node"
+args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "wl"]
+
+[mcp_servers.lex-nbp]
+command = "node"
+args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "nbp"]
+
+[mcp_servers.lex-eureka]
+command = "node"
+args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "eureka"]
+
+[mcp_servers.lex-sudop]
+command = "node"
+args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "sudop"]
+
+[mcp_servers.lex-uodo]
+command = "node"
+args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "uodo"]
+
+# Pozostałe 12 bezkluczowych serwerów z prawo-polskie-v2/.mcp.json (odkomentuj lub użyj --mode all):
+# [mcp_servers.lex-sn]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "sn"]
+#
+# [mcp_servers.lex-dzu]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "dzu"]
+#
+# [mcp_servers.lex-bzp]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "bzp"]
+#
+# [mcp_servers.lex-sp]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "sp"]
+#
+# [mcp_servers.lex-tk]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "tk"]
+#
+# [mcp_servers.lex-kio]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "kio"]
+#
+# [mcp_servers.lex-etpcz]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "etpcz"]
+#
+# [mcp_servers.lex-umowy]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "umowy"]
+#
+# [mcp_servers.lex-zus]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "zus"]
+#
+# [mcp_servers.lex-knf]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "knf"]
+#
+# [mcp_servers.lex-uokik]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "uokik"]
+#
+# [mcp_servers.lex-oznaczenie]
+# command = "node"
+# args = ["<KATALOG_REPOZYTORIUM>/Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "oznaczenie"]
