@@ -29,8 +29,8 @@
 
 ## 7. Łańcuchy faktyczne i zbieżności
 
-> Wypełnij z [BLOK-M13→M7] gdy M13 był uruchomiony.
-> Jeżeli M13 pominięto, zanotuj powód.
+> Wypełnij z [BLOK-MP13→M7] gdy MP13 był uruchomiony.
+> Jeżeli MP13 pominięto, zanotuj powód.
 
 ### 7.1 Łańcuchy przyczynowo-skutkowe
 
@@ -49,7 +49,7 @@
 
 ## 8. Narracja procesowa
 
-> Wypełnij z M13 sekcji 13.4–13.5 gdy M13 był uruchomiony.
+> Wypełnij z MP13 sekcji 13.4–13.5 gdy MP13 był uruchomiony.
 > Obie wersje są obowiązkowe.
 
 ### 8.1 Narracja własna
@@ -106,7 +106,7 @@
 | Ryzyko | Poziom | Źródło (moduł) | Skutek | Neutralizacja |
 |--------|--------|----------------|--------|---------------|
 
-> Oznacz `[RYZYKO-NARRACYJNE]` dla ryzyk wynikających z M13 sekcja 13.6.
+> Oznacz `[RYZYKO-NARRACYJNE]` dla ryzyk wynikających z MP13 sekcja 13.6.
 
 ## 15. Rekomendacje
 
@@ -141,7 +141,7 @@
 4.
 5.
 
-*(Jeżeli M13 uruchomiony)*
+*(Jeżeli MP13 uruchomiony)*
 **Narracja w jednym zdaniu:**
 **Najsilniejszy łańcuch faktyczny:**
 **Najgroźniejszy fakt szkodliwy i status:**

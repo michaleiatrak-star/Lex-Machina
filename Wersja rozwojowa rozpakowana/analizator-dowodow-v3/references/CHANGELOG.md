@@ -1,5 +1,6 @@
 # CHANGELOG — analizator-dowodow-v3
 
+- 5.16.29 (2026-12-27): Ścieżki silników V10 (pisma-procesowe-v3) i list kontrolnych w KROK 3, kody modułów MD/MP w liście jakości i wzorze raportu
 - 5.16.28 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
 - 5.16.27 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
 - 5.16.26 (2026-11-06): migracja prawa polskiego E3: moduły prawa krajowego tego skilla i shared przeniesione do prawo-polskie-v2/krajowe/; odwołania jako klucze `JUR:` (manifest jurysdykcji prawo-polskie-v2/JURYSDYKCJA.md)

@@ -45,6 +45,46 @@ sam fakt istnienia regulaminu nie wystarcza, liczy się dowód udostępnienia.
 - **Klauzule abuzywne / UOKiK:** każdy regulamin B2C generowany od zera przechodzi
   przez `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md` PRZED finalizacją — nie po.
 
+### § 1a SKLEP INTERNETOWY B2C — lista kompletności (sprawdź każdy punkt przed oddaniem)
+
+Skróty: PK — ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), DSA — rozporządzenie (UE) 2022/2065.
+[VER: ELI i EUR-Lex 2026-12-27; R1 przy użyciu]
+
+1. **Usługi elektroniczne:** elementy z art. 8 ust. 3 u.ś.u.d.e. oraz dostęp do aktualnej informacji
+   o szczególnych zagrożeniach związanych z usługą i o wprowadzanym oprogramowaniu lub danych, np. plikach
+   cookie (art. 6 u.ś.u.d.e.).
+2. **Złożenie zamówienia:** przycisk „zamówienie z obowiązkiem zapłaty” albo równoważny; bez niego umowa nie
+   zostaje zawarta (art. 17 ust. 3–4 PK). Moment zawarcia umowy, konkretny termin przyjęcia zamówienia i zwrot
+   wpłaty bez zbędnej zwłoki, gdy sprzedawca zamówienia nie przyjmie (termin 14 dni z art. 32 PK dotyczy
+   odstąpienia, nie tej sytuacji). Potwierdzenie umowy na trwałym nośniku najpóźniej przy dostarczeniu (art. 21 PK).
+3. **Odstąpienie:** 14 dni od objęcia towaru w posiadanie, przy kilku towarach dostarczanych osobno od ostatniego
+   (art. 27–28 PK); zwrot płatności z kosztem dostarczenia i wstrzymanie zwrotu do otrzymania towaru lub dowodu
+   odesłania (art. 32), koszt odesłania (art. 34), wyjątki pasujące do asortymentu (art. 38). Załączniki: **pouczenie**
+   (zał. nr 1 do PK; doręczenie zgodnego pouczenia spełnia obowiązki z art. 12 ust. 1 pkt 9–11, art. 13 PK)
+   **i formularz** (zał. nr 2). Odstąpienie także od umowy o Konto (termin od jej zawarcia, art. 28 pkt 2).
+4. **Odstąpienie online:** funkcja „odstąp od umowy tutaj” dostępna przez cały termin, dane (imię i nazwisko,
+   umowa, adres do potwierdzenia), osobny krok „potwierdź odstąpienie od umowy”, potwierdzenie na trwałym nośniku
+   z treścią, datą i godziną (art. 11a dyrektywy 2011/83/UE). W PK brak odpowiednika w t.j. 2026 poz. 1244 —
+   sprawdź stan wdrożenia; w regulaminie przewidź funkcję i napisz o tym w uwagach.
+5. **Niezgodność towaru z umową:** naprawa lub wymiana na koszt sprzedawcy (art. 43d), obniżenie ceny albo odstąpienie
+   (art. 43e), prawo powstrzymania się z zapłatą ceny (art. 43f), 2 lata (art. 43c); odpowiedź na reklamację w 14 dni,
+   brak odpowiedzi = uznanie (art. 7a PK).
+6. **Konto jako usługa cyfrowa:** zgodność z umową (art. 43k), zmiana tylko z przyczyn wskazanych w umowie, bez
+   kosztów (art. 43p), wypowiedzenie w 30 dni przy zmianie istotnej i negatywnej (art. 43q PK).
+7. **Opinie:** czy i jak sprzedawca sprawdza, że pochodzą od nabywców (art. 6 ust. 4 pkt 7 u.p.n.p.r.; zakazy:
+   art. 7 pkt 25–26). Treści klientów: punkty kontaktowe dla organów i odbiorców wraz z językami (art. 11–12 DSA),
+   zasady moderacji (art. 14), zgłaszanie treści nielegalnych z potwierdzeniem i decyzją (art. 16),
+   uzasadnienie usunięcia lub blokady z pouczeniem o odwołaniu (art. 17 DSA).
+8. **Kto jest chroniony:** zdefiniuj osobno konsumenta i osobę z art. 7aa PK (rozdz. 4, 5a i 5b) i przy każdym
+   uprawnieniu wskaż, komu przysługuje; ogólne „Klient” tylko tam, gdzie postanowienie dotyczy wszystkich.
+   Ograniczeń wobec innych przedsiębiorców nie dopisuj, jeśli zlecenie dotyczy sprzedaży konsumentom.
+9. **Zmiana regulaminu:** zamknięta lista konkretnych przyczyn, uprzedzenie, prawo wypowiedzenia Konta, bez wpływu
+   na złożone zamówienia.
+10. **Informacja o dostępności** sklepu dla osób z niepełnosprawnościami (ustawa z 26.04.2024, Dz.U. 2024 poz. 731,
+    art. 12 i 18; nie dotyczy usług mikroprzedsiębiorcy, art. 4 pkt 1) — odesłanie w regulaminie albo wzmianka w uwagach.
+11. **Poza regulaminem, w uwagach dla sprzedawcy:** w ofercie każdego towaru dane producenta z adresem pocztowym
+    i elektronicznym oraz informacje o bezpieczeństwie (art. 19 rozporządzenia (UE) 2023/988).
+
 ## §2 UCHWAŁY ORGANÓW SPÓŁKI I PROTOKOŁY (KSH)
 
 **Zakres:** uchwały zarządu, uchwały zgromadzenia wspólników sp. z o.o., uchwały

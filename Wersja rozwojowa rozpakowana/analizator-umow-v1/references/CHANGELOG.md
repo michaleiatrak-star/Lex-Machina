@@ -1,5 +1,6 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.75 (2026-12-27): Regulamin sklepu: lista kompletności § 1a przed oddaniem, pouczenie i formularz odstąpienia jako załączniki
 - 1.74 (2026-12-27): Najem w interesie wynajmującego: przeliczenie kary dziennej na czynsz, próg zaległości, zasady usunięcia nakładów
 - 1.73 (2026-12-27): Umowy: lista typowych luk przed zamknięciem projektu, pozostałe ryzyka w wykazie, kontrola pod osobnym nagłówkiem; pisma proste: dane spółki i podpis (art. 206 KSH, ELI 2026-12-27), dowody we wniosku, założenia i sposób wniesienia w części roboczej
 - 1.72 (2026-12-27): Kontrola gotowego tekstu: limit kar a kara za odstąpienie, odbiór przed kolejnym etapem, serwis w godzinach pracy klienta; moduł IT: lista ochrony zamawiającego (SD-5); najem: kaucja a waloryzacja, bez ograniczania roszczeń wynajmującego
