@@ -111,7 +111,6 @@ przekazuje się drugiej stronie. Pisz językiem klienta: bez nazw kroków, brame
 do „poprzedniej wiadomości”. Podstawę prawną podaj przy powodzie, którego dotyczy. Rejestr kroków i ślad
 weryfikacji stoją osobno, pod notatką.
 
-
 1. **Życzenia klienta:** tabela `Życzenie | Co jest w umowie | Dlaczego i podstawa prawna`. Wiersz dla KAŻDEGO życzenia,
    także spełnionego dosłownie. Życzenia, którego prawo nie pozwala zapisać, nie wpisuj do umowy
    i nie pomijaj milcząco: wpisz **skuteczny odpowiednik o tym samym celu** i w jednym–dwóch
@@ -121,7 +120,18 @@ weryfikacji stoją osobno, pod notatką.
 3. **Przed podpisaniem:** dane do uzupełnienia, wymagana forma i załączniki, zgody osób trzecich
    (np. małżonka, właściciela, organu spółki), zabezpieczenia do ustanowienia, kwestie podatkowe.
 
-W treści umowy nie ma śladu notatki: żadnych uzasadnień, wariantów ani uwag dla klienta.
+Zanim zamkniesz umowę, sprawdź sześć miejsc, w których projekty najczęściej mają lukę:
+- **Koniec z winy drugiej strony:** co klient dostaje poza samym rozwiązaniem (np. czynsz do czasu ponownego wynajęcia).
+- **Zmiana właściciela albo strony:** kto przejmuje uprawnienia z umowy, zabezpieczenie i podstawy wypowiedzenia.
+- **Zabezpieczenie w czasie:** czy rośnie razem z ceną i czy obejmuje każdy sposób zakończenia umowy.
+- **Wymagany dokument lub zgoda bez skutku:** gdy umowa czegoś żąda, wskaż, co się dzieje przy braku (np. brak wydania).
+- **Wypowiedzenie oparte na samym zamiarze:** opisz zdarzenie, które da się wykazać dokumentem.
+- **Ustępstwo, o które nikt nie prosił:** limit odszkodowania, dodatkowe dni, obowiązek dołączania dowodów, krótki termin
+  na skorzystanie z prawa. Nie wpisuj ich przeciw klientowi; możliwe ustępstwo opisz w notatce.
+
+W treści umowy nie ma śladu notatki: żadnych uzasadnień, wariantów ani uwag dla klienta. Wynik CAL-GATE wpisz
+w punkty notatki, bez osobnej tabeli relacji. Rejestr kroków i ślad weryfikacji stoją pod notatką, pod nagłówkiem
+`# KONTROLA (dla prawnika)`.
 
 ### Disclaimer
 

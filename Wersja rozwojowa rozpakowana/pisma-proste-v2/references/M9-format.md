@@ -72,10 +72,16 @@ Pismo zawiera ⬛ [X] pól do uzupełnienia.
 2. **Treść pisma** — bez żadnych komentarzy wewnątrz, gotowa do skopiowania. Kończy ją wiersz
    `=== KONIEC PISMA ===`; wszystko pod nim (założenia, uwagi, opłata, następny krok, raport) stoi w jednej
    CZĘŚCI ROBOCZEJ, której adresat nie dostaje. Nic roboczego nad pismem poza terminem i brakami danych.
+   Wiersz końca stoi po wykazie załączników, a gdy go nie ma, po podpisie; między podpisem a nim nie ma uwag,
+   bo plik .docx powstaje z tekstu do tego wiersza.
+   Założenia wymień zawsze, gdy choć jedno przyjęto („przyjmuję, że ma Pani wydruki e-maili”); przy piśmie do sądu dodaj
+   termin i sposób wniesienia (biuro podawcze albo list polecony, liczba egzemplarzy).
+   Kwota, data i dane w części roboczej są te same co w piśmie; nowe twierdzenie o stanie prawnym ma ten sam znacznik
+   weryfikacji co w piśmie.
 3. **Uwagi praktyczne** — max 3, konkretne i dotyczące TEGO pisma (nie ogólne).
 4. **Opłata** — sekcja widoczna i wyraźna; jeśli brak opłaty, sekcję pomijamy.
 5. **Co dalej** — 1–2 zdania, bez nadmiernego rozbudowywania.
-6. **HYBRID-VALIDATION** — zawsze na końcu, nigdy pomijana.
+6. **HYBRID-VALIDATION** — zawsze na końcu części roboczej, nigdy pomijana.
 
 ---
 

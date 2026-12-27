@@ -57,7 +57,9 @@ w tekście nie zgłaszaj.
    ustępstwo z granicą, a nie w pierwszej wersji umowy.
 5. Zachowaj numerację paragrafów, gdy to możliwe. Po zmianie numerów uruchom
    `workflows/weryfikacja-spojnosci-odeslan.md`.
-6. Dana, której nie ma w materiale (numer rejestru, data podpisania), to pole do uzupełnienia.
+6. **Sankcja ma działać.** Policz karę w złotych za dzień i porównaj ze szkodą klienta (np. przestój sprzedaży).
+   Kara symboliczna przy wadzie krytycznej = wada do poprawy.
+7. Dana, której nie ma w materiale (numer rejestru, data podpisania), to pole do uzupełnienia.
    Wartość, którą sam proponujesz (termin etapu, wysokość kary), wpisz do tekstu i wymień
    w wykazie jako założenie.
 
@@ -94,6 +96,10 @@ weryfikacji stoją osobno, pod notatką.
 4. **Przed podpisaniem:** dane do uzupełnienia, załączniki do sprawdzenia, reprezentacja stron,
    wymagana forma.
 5. **Możliwe ustępstwa:** 2–4 punkty, z których klient może zejść, i granica każdego z nich.
+6. **Pozostałe ryzyka:** zapis niekorzystny lub sporny, który został w umowie, i dlaczego. Jedno zdanie na punkt.
+
+Kontrola relacji między postanowieniami (CAL-GATE, sekcja „Relacje między postanowieniami”) jest tu narzędziem
+KROKU 2: jej wynik wpisz w wiersze wykazu, bez osobnej tabeli powtarzającej te same uwagi.
 
 ---
 
