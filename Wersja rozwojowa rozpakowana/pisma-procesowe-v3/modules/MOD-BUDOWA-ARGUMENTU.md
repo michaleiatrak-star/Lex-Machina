@@ -146,6 +146,12 @@ PNP-4  JEDEN ARGUMENT, JEDNO MIEJSCE. Tę samą myśl rozwijaj raz; dalej odesł
        wyniku (omyłka w oznaczeniu strony, dwie nazwy tej samej roli) to jedno zdanie, nie osobna część.
 PNP-5  POPRAWKA NIE DOKŁADA PIĘTRA. Uwagę recenzenta wprowadzasz przez zmianę albo skrócenie zdania; dopisanie
        kolejnego warunku, wariantu kwoty albo zastrzeżenia wymaga usunięcia czegoś o podobnej długości.
+PNP-6  WŁASNYCH DOKUMENTÓW NIE PODWAŻAJ. Numer z akt, który w odczytanym rejestrze należy do innego podmiotu, albo numer
+       ze złą cyfrą kontrolną: w oznaczeniu strony zostaje pole do uzupełnienia, a rozbieżność trafia do uwag dla
+       użytkownika. Pismo nie twierdzi, że umowa albo faktura strony zawiera błąd, chyba że przeciwnik już to
+       podniósł, błąd jest zarzutem strony albo przepis każe go ujawnić.
+PNP-7  KAŻDA KWOTA ŻĄDANIA MA TYTUŁ w petitum (reszta ceny, odsetki za wskazany okres, zwrot kosztów), a zapłatę lub
+       jej brak wykazuje najpierw własny dokument strony (wyciąg z rachunku); pismo przeciwnika jest dowodem dodatkowym.
 ```
 
 ---
