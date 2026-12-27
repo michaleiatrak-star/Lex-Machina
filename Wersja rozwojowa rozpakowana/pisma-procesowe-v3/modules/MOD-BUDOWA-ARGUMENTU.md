@@ -169,6 +169,17 @@ PNP-11 DOKUMENT U PRZECIWNIKA = WNIOSEK. Zdanie „przeciwnik powinien przedstaw
        złożenia oznaczonego dokumentu na oznaczony fakt albo usuń.
 PNP-12 FORMA OŚWIADCZENIA JAK W AKTACH. Wiadomość e-mail to wiadomość e-mail, nie „pismo” ani „na piśmie”; rozmowa to
        rozmowa. Dotyczy też wstępu i podsumowań.
+PNP-13 SŁOWA I DOKUMENTY PRZECIWNIKA PRZECIW NIEMU. Przed redakcją przejrzyj jego pisma, noty, wiadomości i zeznania jego
+       świadków, każdego współuczestnika osobno, i wypisz, co potwierdza przesłankę strony:
+       a) przyznanie albo brak wypowiedzi co do faktu, z miejscem (plik, strona, karta); kilka przyznań = tabela;
+       b) sprzeczność: pismo z pismem, współuczestnik ze współuczestnikiem, twierdzenie z dokumentem, który sam złożył;
+       c) obrona, która dowodzi przesłanki strony („działałem przez fachowca” = sam zlecił);
+       d) dylemat: każda z jego dwóch wersji prowadzi do wniosku korzystnego dla strony; pokaż obie;
+       e) jego własna miara (kwota, stawka, termin, wymaganie wobec strony) zastosowana do niego;
+       f) orzeczenie albo przepis, który powołał, w części przemawiającej za stroną, po odczycie pełnego tekstu.
+       W piśmie: cytat z miejscem i jedno zdanie, co z niego wynika dla spornej przesłanki, w bloku tej przesłanki.
+       Nie używaj omyłek bez wpływu na wynik ani materiału, który otwiera temat z lepszym dowodem przeciwnika: opisz go
+       użytkownikowi poza pismem. Milczenie nazwij milczeniem, nie przyznaniem. Brak takiego materiału = nic nie dopisuj.
 ```
 
 ---
@@ -198,7 +209,7 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
 
-BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-12?
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-13?
   „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 

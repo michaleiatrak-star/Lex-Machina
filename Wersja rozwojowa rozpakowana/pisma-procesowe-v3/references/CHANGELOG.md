@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.81 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-13: słowa i dokumenty przeciwnika przeciw niemu (przyznania, sprzeczności, obrona dowodząca przesłanki, dylemat, własna miara, powołane orzeczenie); test przed/po 13,4 → 14,3 z 16
 - 5.80 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-3, PNP-7…PNP-12: najmocniejszy argument przeciwnika, umocowanie podpisującego, przedawnienie, dokument u przeciwnika, wymagalność każdej kwoty, podstawa miary obniżenia kary
 - 5.79 (2026-12-27): Pismo nie podważa własnych dokumentów strony (numer rejestrowy z akt przypisany innemu podmiotowi idzie do uwag), każda kwota żądania ma tytuł, zapłatę wykazuje najpierw własny dokument
 - 5.78 (2026-12-27): Pismo nie pracuje za przeciwnika: jedno piętro warunków w żądaniu, ustępstwa i podpowiedzi tylko w uwagach dla użytkownika; numer rejestrowy z umowy wpisany zamiast pustego pola
