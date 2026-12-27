@@ -1038,7 +1038,7 @@ function documentWords(pageTexts) {
 }
 function stripPdfPageHeaders(text, words) {
   const plain = (line) => line.replaceAll(SMALL_LINE_MARK, "");
-  return text.split("\n").filter((line) => !/^\s*©?\s*Kancelaria Sejmu\s+s\.\s*\d+\s*\/\s*\d+\s*$/iu.test(plain(line))).filter((line) => !/^\s*\d{4}-\d{2}-\d{2}\s*$/u.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]\s*Poz\.\s*\d+(?:\s+www\.rcl\.gov\.pl)?\s*$/iu.test(plain(line))).filter((line) => !/^\s*www\.rcl\.gov\.pl\s*$/iu.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]?\s*$/iu.test(plain(line))).filter((line) => !/^\s*Poz\.\s*\d+\s*$/iu.test(plain(line))).join("\n").replace(/[\s\S]*/u, (whole) => joinLineBreakHyphens(whole, words));
+  return text.split("\n").filter((line) => !/^\s*©?\s*Kancelaria Sejmu\s+s\.\s*\d+\s*\/\s*\d+\s*$/iu.test(plain(line))).filter((line) => !/^\s*\d{4}-\d{2}-\d{2}\s*$/u.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]\s*Poz\.\s*\d+(?:\s*,\s*\d+)*(?:\s*i\s*\d+)?(?:\s+www\.rcl\.gov\.pl)?\s*$/iu.test(plain(line))).filter((line) => !/^\s*www\.rcl\.gov\.pl\s*$/iu.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]?\s*$/iu.test(plain(line))).filter((line) => !/^\s*Poz\.\s*\d+(?:\s*,\s*\d+)*(?:\s*i\s*\d+)?\s*$/iu.test(plain(line))).join("\n").replace(/[\s\S]*/u, (whole) => joinLineBreakHyphens(whole, words));
 }
 var DZU_MAC_MAP = {
   "\xE0": "\u0105",

@@ -199,6 +199,11 @@ import { dataIso } from "./isap-eli-mcp-server.js";
   _resetEliZapasowy();
   console.log("OK: ELI przy odmowie api.sejm.gov.pl przechodzi na eli.gov.pl/api (lepko 10 min), 404 dopiero po potwierdzeniu"); }
 
+// Strona wspólna dwóch aktów: nagłówek z dwiema pozycjami nie jest treścią przepisu (DU/2005/825).
+{ const { stripPdfPageHeaders } = await import("../wspolne/akt-pdf.mjs");
+  assert.strictEqual(stripPdfPageHeaders("§ 1. Przepis\nDziennik Ustaw Nr 98 — 6362 — Poz. 824 i 825\nciąg dalszy (Dz. U. poz. 824 i 825)"), "§ 1. Przepis\nciąg dalszy (Dz. U. poz. 824 i 825)");
+  console.log("OK: nagłówek strony dwóch aktów poza treścią przepisu"); }
+
 // Zgł. #180: jawne pole zrodlo_zastepcze; bez okna weryfikacji komunikat go nie obiecuje.
 { const { oznaczZastepcze } = await import("./isap-eli-mcp-server.js");
   const { BlokadaPrzegladarki } = await import("../wspolne/sesja-przegladarki.mjs");
