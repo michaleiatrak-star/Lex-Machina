@@ -69,6 +69,12 @@ Przeczytaj umowę od początku jako druga strona i jako sąd:
 - [ ] każde odesłanie trafia do istniejącej jednostki, każdy załącznik jest przywołany,
 - [ ] każdy obowiązek ważny dla klienta (także poufność i ochrona danych) ma skutek naruszenia,
 - [ ] nowe postanowienie nie przeczy zapisowi, który zostawiłeś,
+- [ ] łączny limit kar jest wyraźnie wyższy od każdej z nich: gdy równa się karze za odstąpienie, po dłuższej
+      zwłoce ani ona, ani kary za serwis i poufność nic już nie dają. Ryzyko, które sam widzisz, usuń w tekście,
+      a nie opisuj w wykazie,
+- [ ] termin sprawdzenia i odbioru etapu upływa przed terminem następnego etapu,
+- [ ] termin naprawy lub reakcji pasuje do pracy klienta (dni i godziny, w których działa jego firma),
+- [ ] definicja użyta raz i zapis bez skutku dla klienta są wykreślone: długość odpowiada wartości umowy,
 - [ ] w tekście nie ma uzasadnień, znaczników ani uwag redakcyjnych,
 - [ ] wada z KROKU 2 ma zmianę w tekście albo wiersz w wykazie, dlaczego została.
 

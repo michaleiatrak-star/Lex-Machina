@@ -141,6 +141,22 @@ KLAUZULA ESCROW:
 
 ---
 
+### SD-5 — Umowa wdrożeniowa w interesie Zamawiającego: lista ochrony
+```
+□ Odbiór: każdy etap ma czas na sprawdzenie i poprawki przed terminem następnego; odbiór końcowy dopiero
+  po próbie działania w warunkach pracy klienta (wszystkie lokalizacje, okres próbny bez wady krytycznej)
+□ Szkolenie użytkowników i dokumentacja w cenie, jako warunek odbioru końcowego
+□ Serwis: czas reakcji i czas naprawy w godzinach pracy firmy klienta; „dzień roboczy” nie chroni firmy, która
+  pracuje w weekendy; obejście problemu nie kończy naprawy
+□ Kary: za zwłokę, za spóźnioną naprawę, za naruszenie poufności i ochrony danych, za odstąpienie z winy
+  Wykonawcy; łączny limit z zapasem ponad karę za odstąpienie i prawo do odszkodowania ponad karę
+□ Limit odpowiedzialności Wykonawcy, faktura bez protokołu, zapłata liczona od uznania rachunku: nie dopisuj
+  z własnej inicjatywy; wymień je w notatce jako możliwe ustępstwa z granicą
+□ Zależność od Wykonawcy: kod, konta, hasła i dane u Zamawiającego przez cały czas, wykaz komponentów i stałych opłat
+```
+
+---
+
 ## J6.3 UMOWY SaaS — PUŁAPKI
 
 ### SaaS-1 — Definicja dostępności i SLA (CRITICAL)
