@@ -182,17 +182,22 @@ import { dataIso } from "./isap-eli-mcp-server.js";
   _resetEliZapasowy(); wolane.length = 0;
   const rzuca = async (u) => { wolane.push(u); if (u.startsWith("https://api.sejm")) throw new Error("LAW_SOURCE_VERIFICATION_REQUIRED:api.sejm.gov.pl"); return odp(200, "application/pdf", "%PDF-1.7"); };
   assert.strictEqual(await (await eliFetch(`${G}/text.pdf`, 1000, { fetchFn: rzuca, teraz })).text(), "%PDF-1.7");
-  // 404 głównego = brak aktu, nie odmowa: bez pytania zapasowego.
+  // 404 jest brakiem aktu dopiero, gdy potwierdzi go drugi host; nie przełącza hosta na 10 min.
   _resetEliZapasowy(); wolane.length = 0;
   const brak = async (u) => { wolane.push(u); return odp(404, "application/json", "{}"); };
   assert.strictEqual((await eliFetch(G, 1000, { json: true, fetchFn: brak, teraz })).status, 404);
-  assert.strictEqual(wolane.length, 1);
+  assert.strictEqual(wolane.length, 2);
+  wolane.length = 0;
+  const jeden = async (u) => { wolane.push(u); return u.startsWith("https://api.sejm") ? odp(404, "text/plain", "Act not found") : odp(200, "application/json", '{"ELI":"DU/1997/517"}'); };
+  assert.deepStrictEqual(await (await eliFetch(G, 1000, { json: true, fetchFn: jeden, teraz })).json(), { ELI: "DU/1997/517" });
+  await eliFetch(G, 1000, { json: true, fetchFn: jeden, teraz });
+  assert.strictEqual(wolane[2], G, "po 404 następne zapytanie znowu najpierw do głównego hosta");
   // Oba hosty odmawiają: zwraca ostatnią odpowiedź (warstwa wyżej zgłasza błąd), nie zgaduje treści.
   _resetEliZapasowy();
   const oba = async () => odp(503, "text/html", "<html>przerwa</html>");
   assert.strictEqual((await eliFetch(G, 1000, { json: true, fetchFn: oba, teraz })).status, 503);
   _resetEliZapasowy();
-  console.log("OK: ELI przy odmowie api.sejm.gov.pl przechodzi na eli.gov.pl/api (lepko 10 min), 404 bez przejścia"); }
+  console.log("OK: ELI przy odmowie api.sejm.gov.pl przechodzi na eli.gov.pl/api (lepko 10 min), 404 dopiero po potwierdzeniu"); }
 
 // Zgł. #180: jawne pole zrodlo_zastepcze; bez okna weryfikacji komunikat go nie obiecuje.
 { const { oznaczZastepcze } = await import("./isap-eli-mcp-server.js");

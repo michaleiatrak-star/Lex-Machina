@@ -168,6 +168,19 @@ class TestZapasowyHost(unittest.TestCase):
         m._get(m.API + "/DU/2024/1984/text.html", "text/html", _jeden=jeden)
         self.assertEqual(len(wolane), 1)
 
+    def test_404_potwierdza_drugi_host(self):
+        import urllib.error
+        import eli_art_extract as m
+        def jeden(url, accept):
+            if url.startswith(m.API):
+                raise urllib.error.HTTPError(url, 404, "Act not found", {}, None)
+            return b'{"ELI":"DU/1997/517"}', "application/json"
+        self.assertEqual(m._get(m.API + "/DU/1997/517", "application/json", _jeden=jeden), b'{"ELI":"DU/1997/517"}')
+        def brak(url, accept):
+            raise urllib.error.HTTPError(url, 404, "Act not found", {}, None)
+        with self.assertRaises(urllib.error.HTTPError):
+            m._get(m.API + "/DU/1997/9517", "application/json", _jeden=brak)
+
     def test_oba_odmawiaja_to_blad(self):
         import urllib.error
         import eli_art_extract as m

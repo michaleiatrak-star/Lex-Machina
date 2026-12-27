@@ -82,6 +82,9 @@ export async function eliFetch(url, ms, { json = false, fetchFn = (u, o) => fetc
   if (!zapasowy) return fetchFn(url, { signal: sygnal(ms) });
   const kolejnosc = teraz() < eliZapasowyDo ? [zapasowy, url] : [url, zapasowy];
   let blad, ostatnia = null;
+  // Jeden z serwerów api.sejm.gov.pl odpowiada „Act not found” o akcie, który pozostałe mają (DU/1997/517,
+  // 2026-12-27: co trzecie zapytanie). Brak aktu jest brakiem dopiero, gdy potwierdzi go drugi host.
+  let brak = null;
   for (const u of kolejnosc) {
     let resp = null;
     try {
@@ -90,14 +93,20 @@ export async function eliFetch(url, ms, { json = false, fetchFn = (u, o) => fetc
       if (/budżet czasu/i.test(String(e?.message ?? ""))) throw e;
       blad = e;
     }
+    if (resp?.status === 404) {
+      if (brak) return brak;
+      brak = resp;
+      continue;
+    }
     if (resp && !eliOdmowa(resp, json)) {
+      if (brak) return resp;
       if (u === zapasowy) { eliZapasowyDo = teraz() + 600_000; eliZapasowyLicznik++; }
       else if (kolejnosc[0] === zapasowy) eliZapasowyDo = 0; // główny znowu odpowiada
       return resp;
     }
     ostatnia = resp ?? ostatnia;
   }
-  if (ostatnia) return ostatnia;
+  if (brak ?? ostatnia) return brak ?? ostatnia;
   throw blad;
 }
 export function _resetEliZapasowy() { eliZapasowyDo = 0; }
