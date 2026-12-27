@@ -134,9 +134,14 @@ Odczyt z t.j. ELI 2026-12-27: KC Dz.U. 2026 poz. 795, KPC Dz.U. 2026 poz. 468, K
 | Zagadnienie | Przepis i jego skutek |
 |---|---|
 | Wypowiedzenie najmu na czas oznaczony | art. 673 § 3 KC — tylko „w wypadkach określonych w umowie”; prawo wypowiedzenia „w każdym czasie bez przyczyny” tego nie spełnia, potrzebne konkretne wypadki |
+| Wypadek zależny od woli strony | art. 673 § 3 KC wymaga „wypadków określonych w umowie”; uchwała własnych wspólników albo „inna ważna przyczyna” bez opisu zdarzenia naraża zapis na zarzut, że wypadek nie jest określony |
+| Podnajem i bezpłatne używanie lokalu | art. 688² KC — bez zgody wynajmującego najemca nie może oddać lokalu ani podnająć (wyjątek: osoba, wobec której ma obowiązek alimentacyjny). Dla lokalu to jest podstawa zakazu; art. 668 § 1 KC (wolno, jeżeli umowa nie zabrania) dotyczy najmu rzeczy w ogóle |
+| Kara umowna rażąco wygórowana | art. 484 § 2 KC — najemca może żądać zmniejszenia; limit łączny kary zmniejsza to ryzyko. Odszkodowanie ponad karę tylko, gdy umowa tak stanowi (§ 1) |
+| Świadectwo charakterystyki energetycznej | art. 3 ust. 1 pkt 3 i art. 11 ust. 1 pkt 2 ustawy z 29.08.2014 o charakterystyce energetycznej budynków (Dz.U. 2024 poz. 101) — wynajmujący przekazuje najemcy kopię lub wydruk przy zawarciu umowy; najemca nie może się tego zrzec (art. 11 ust. 4). Wyjątki w art. 3 ust. 4, m.in. budynek objęty ochroną zabytków |
 | Zwłoka z czynszem | art. 687 KC — wypowiedzenie bez zachowania terminów: zwłoka co najmniej za dwa pełne okresy płatności, uprzedzenie na piśmie i dodatkowy termin miesięczny |
 | Sprzedaż lokalu | art. 678 KC — nabywca wstępuje w najem i może go wypowiedzieć z zachowaniem terminów ustawowych (§ 1), chyba że umowa jest na czas oznaczony, pisemna, z datą pewną, a rzecz wydana (§ 2) |
 | Opóźnienie w zapłacie | art. 483 § 1 KC — kara umowna tylko za zobowiązanie niepieniężne; za opóźniony czynsz odsetki |
 | Wymiana zamków, zatrzymanie rzeczy | art. 342 KC — zakaz samowolnego naruszania posiadania; najbliższy skuteczny odpowiednik: ustawowy zastaw na rzeczach wniesionych (art. 670 § 1 KC, zaległość nie dłuższa niż rok) i sprzeciw wobec ich usunięcia (art. 671 § 2 KC) |
 | Odzyskanie zapłaty i lokalu bez procesu | art. 777 § 1 pkt 4 i 5 KPC — akt notarialny: wydanie lokalu (termin albo zdarzenie), zapłata do wskazanej sumy (zdarzenie i termin wystąpienia o klauzulę) |
+| Dowód zdarzenia przy akcie notarialnym | art. 786 § 1 KPC — gdy egzekucja zależy od zdarzenia, które ma wykazać wierzyciel (np. doręczenie wypowiedzenia), dowód musi być dokumentem urzędowym albo prywatnym z podpisem urzędowo poświadczonym; ustal w akcie zdarzenie, które da się tak udowodnić |
 | Majątek wspólny najemcy | art. 41 § 1 KRO — egzekucja także z majątku wspólnego, gdy zobowiązanie zaciągnięto za zgodą drugiego małżonka |

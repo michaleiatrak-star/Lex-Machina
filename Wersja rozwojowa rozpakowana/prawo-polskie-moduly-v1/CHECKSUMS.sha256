@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-ad391ae1c89ce71108d3110accb847c32ec8d0da9d7d83cb10d12ca97d8750c8  ./SKILL.md
+77a86f94e4ef2182fdab5d48b112f7a322469ef31ad40922d36bfc64e587b4e1  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 7a2d94df22a28c3594c7a21b2360e3d2d4db5bd486a60aa9bd358fc17da42059  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -11,9 +11,9 @@ aafe8932218d9e1df4c055b1b6a7d66ddd967aceacdc984e3850a73adf226b51  ./krajowe/anal
 79e8851be32622c3646807c0dfefff432c9f578be5ce27258b73647192b3aa61  ./krajowe/analizator-dowodow-v3/modules/MP12-terminy.md
 033a8a70418877419e90683b3c8f8c72ff834fce82c240ee70e7888ba7c44e7d  ./krajowe/analizator-dowodow-v3/modules/MX-dziedziny.md
 5587e8234e7e36eb794270d6ea3a2609a887ef3f362e525fe28d9c6e56f3b543  ./krajowe/analizator-przepisow-v2/PRAWO-PL.md
-0ac42e981bdbba1ffc6e4b5ca731c2f8cd0c45fb8ccb8d71121bf422e10180dd  ./krajowe/analizator-umow-v1/PRAWO-PL-A.md
+9fd23d12928a3753116d7bb166bb4cb71c54d22d61e4713215684e51143da9d5  ./krajowe/analizator-umow-v1/PRAWO-PL-A.md
 6182db873efe1099a6df8da54d0ccdef428919f75b4594294590f5a052e7e07c  ./krajowe/analizator-umow-v1/PRAWO-PL-B.md
-c66a7dcf72dbe4c4530e3c2ca8302b0b3fb010c5bf2a10d65e0c916700f3c678  ./krajowe/analizator-umow-v1/mod-J1-najem-przepisy.md
+16f56f1a9a2abe3231c4a43fe1bdbd86a6e34a2e066c0d16c585d85ef6d13671  ./krajowe/analizator-umow-v1/mod-J1-najem-przepisy.md
 70133ba7fc877b37820743f277747dd334e69a8afc0c2af7fb49bad2766fa6c1  ./krajowe/analizator-umow-v1/mod-J22-kc-umowy-nazwane.md
 404336c2a430c45f9c3ffba0f4b5c99fb9bd1279b97c33503598bc0b2854502e  ./krajowe/analizator-umow-v1/mod-J9-ip-prawa-autorskie-przepisy.md
 d45616ef383f343b7612fd496216bde0b2dff13a7b8fe93138277d81be10c445  ./krajowe/analizator-umow-v1/mod-aktualnosc-rejestr.md
@@ -32,10 +32,10 @@ d45616ef383f343b7612fd496216bde0b2dff13a7b8fe93138277d81be10c445  ./krajowe/anal
 e6972d0a8a463154d3d215535e87acb702cbf09813d6bf5296632b7540a24cf2  ./krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
 f162e83f09b6cce86c3426bebb86d73fa136dd94cf3f36aef06e7cb6063e88ed  ./krajowe/pisma-procesowe-v3/modules/MOD-PRAWO.md
 6a450c15027a29c72890548faf583294ca507c767043b315c4764f57a3f1fd83  ./krajowe/pisma-procesowe-v3/references/W3-PODMIOT-GATE.md
-48f20c998423d2adbbe5892c2984cbbe91b661120fbd4077bd53fbf368b81fc5  ./krajowe/pisma-proste-v2/PRAWO-PL.md
+787e8e905e9841491b29a777fb7b90bcd2bd1682a610202b3b529dee2d9f10c1  ./krajowe/pisma-proste-v2/PRAWO-PL.md
 6d864829035ce9fec4c74aa5faa5685a24bf856c527f149007b6447367911e00  ./krajowe/pisma-proste-v2/references/M6-oplaty.md
 35f5dff17d4cd28fba4e9af28d18d5fe8ea432c75d6881e2b69148a106249640  ./krajowe/pisma-proste-v2/references/PODSTAWY-PISM-PROSTYCH.md
-388d7be12f06dd3ae822a90bd75e36b5c4e7f059f9801de8970fd6486e8d9658  ./krajowe/pisma-proste-v2/references/SPA-sprzeciw.md
+1c86da5bb000e6257422d75ae7d22e0ea8af25daf519ab02afce1b4cf81e5b6b  ./krajowe/pisma-proste-v2/references/SPA-sprzeciw.md
 559ba7f64494bc4ce1cf47be40104618e6db8346bc35f7e528d8b1e654787680  ./krajowe/pisma-proste-v2/references/SPB-zarzuty.md
 3cefca23349e7f9a88c6a899b56e476fb1710515569a8aafa8e23f16b3111455  ./krajowe/pisma-proste-v2/references/SPF-SPG.md
 cb766ce11da147a106fa67de2bc7f3138327a76872a91409cc3edf1a29bec135  ./krajowe/pisma-proste-v2/references/SPH-inne.md
@@ -61,4 +61,4 @@ afb7c3f9068dc52663aa8faf8166f8b42c2f37dac60b7e76cf9d76af097a4c29  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-2e7bbcd4c64bca54abc28318846e94f32280203d2efb679e1596114a572b9404  ./references/CHANGELOG.md
+c196e717ddf37b7eb170e017ef74728793ecea33fa9fa116c99d30ddb9797d24  ./references/CHANGELOG.md

@@ -28,10 +28,11 @@ brzmienie cytuj z ELI, nie z modułu.
 □ Dane dłużnika (imię i nazwisko / firma, adres, PESEL/NIP)
 □ Podstawa zobowiązania (umowa, faktura, data)
 □ Kwota należności głównej + odsetki narosłe do dnia wezwania
-□ [B2B] Kwota ryczałtu windykacyjnego (progi i kurs przeliczenia: `JUR:pisma-proste-spe-ostateczne-rekompensata`)
+□ [B2B] Kwota ryczałtu windykacyjnego, osobno dla każdej transakcji, z podaną podstawą takiego liczenia (progi i kurs przeliczenia: `JUR:pisma-proste-spe-ostateczne-rekompensata`)
 □ Termin do zapłaty (3–5 dni roboczych)
 □ Numer rachunku bankowego do zapłaty (sprawdź cyfry kontrolne; przy błędzie pole do uzupełnienia,
-  a w części roboczej informacja, że podany numer jest nieprawidłowy)
+  a w piśmie przewodnim zdanie dla klienta: numer nie przechodzi kontroli cyfr kontrolnych, pewnie jest w nim pomyłka,
+  trzeba go porównać z umową rachunku lub bankiem przed wysłaniem wezwania)
 □ Co dłużnik odpowiedział dotychczas: uznanie długu i każdy powód zwłoki (np. „zapłacimy, gdy wpłyną
   środki od odbiorcy”, reklamacja, potrącenie)
 □ Czy wierzyciel jest abonentem BIG/KRD? (wpis po bezskutecznym upływie terminu)
