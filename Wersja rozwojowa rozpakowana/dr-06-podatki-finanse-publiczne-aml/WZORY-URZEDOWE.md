@@ -2,9 +2,9 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-06 (94 z Dz.U., 436 z urzędów)
+## Wzory urzędowe — DR-06 (94 z Dz.U., 438 z urzędów)
 
-Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
+Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-28). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
 | Wzór (rozporządzenie) | Akt | Rodzaj | Rejestr |
 |---|---|---|---|
@@ -120,7 +120,7 @@ Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory
 | KAS | PODATEK_OD_KOPALIN | 2 | `indeks-KAS.md` → „## PODATEK_OD_KOPALIN” |
 | KAS | PODATEK_OD_SPRZEDAZY_DETALICZNEJ | 1 | `indeks-KAS.md` → „## PODATEK_OD_SPRZEDAZY_DETALICZNEJ” |
 | KAS | PODATEK_TONAZOWY | 2 | `indeks-KAS.md` → „## PODATEK_TONAZOWY” |
-| KAS | PODATKI_LOKALNE | 25 | `indeks-KAS.md` → „## PODATKI_LOKALNE” |
+| KAS | PODATKI_LOKALNE | 27 | `indeks-KAS.md` → „## PODATKI_LOKALNE” |
 | KAS | SD | 5 | `indeks-KAS.md` → „## SD” |
 | KAS | VAT | 39 | `indeks-KAS.md` → „## VAT” |
 | BIZNES | Podatki i cła | 111 | `indeks-BIZNES.md` → „## Podatki i cła” |

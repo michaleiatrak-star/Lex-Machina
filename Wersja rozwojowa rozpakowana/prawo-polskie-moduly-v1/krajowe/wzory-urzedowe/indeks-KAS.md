@@ -1,6 +1,6 @@
 # Formularze KAS — indeks
 
-Generowane przez `wzory_urzedowe.py indeksy` z `rejestr/KAS.json` (stan 2026-12-19). Adres strony i pliku, suma SHA-256, podstawa prawna i data: wpis rejestru o danym id. Przed użyciem sprawdź stronę źródłową; zmiana = ostrzeżenie, nie blokada.
+Generowane przez `wzory_urzedowe.py indeksy` z `rejestr/KAS.json` (stan 2026-12-28). Adres strony i pliku, suma SHA-256, podstawa prawna i data: wpis rejestru o danym id. Przed użyciem sprawdź stronę źródłową; zmiana = ostrzeżenie, nie blokada.
 
 ## AKCYZA
 
@@ -112,7 +112,7 @@ Generowane przez `wzory_urzedowe.py indeksy` z `rejestr/KAS.json` (stan 2026-12-
 | Symbol | Tytuł | DR | Id |
 |---|---|---|---|
 | GIR-1 | Informacja o opodatkowaniu wyrównawczym | 06 | `KAS:GIR-1(1)` |
-| GLB-Z3 | Zawiadomienie o dokonaniu wyboru jednostki składowej wykonującej zadania z art. 134 ust. 1 ustawy | 06 | `KAS:GLB-Z3(1)` |
+| GLB-Z3 | Formularz interaktywny dla GLB-Z3 (2) będzie dostępny wkrótce. | 06 | `KAS:GLB-Z3#pozostale-globe-opodatkowanie-wyrownawcz` |
 
 ## GRY
 
@@ -333,6 +333,7 @@ Generowane przez `wzory_urzedowe.py indeksy` z `rejestr/KAS.json` (stan 2026-12-
 | DT-1 | Deklaracja na podatek od środków transportowych | 06 | `KAS:DT-1(6)` |
 | DT-1A | Załącznik do deklaracji DT-1 | 06 | `KAS:DT-1A(6)` |
 | IL-1 | IL-1 | 06 | `KAS:IL-1(1)` |
+| IMU | Informacja o wysokości pobranej opłaty miejscowej albo opłaty uzdrowiskowej | 06 | `KAS:IMU(1)` |
 | IN-1 | Informacja o nieruchomościach i obiektach budowlanych dla osoby fizycznej | 06 | `KAS:IN-1(1)` |
 | IR-1 | Informacja o gruntach dla osoby fizycznej | 06 | `KAS:IR-1(1)` |
 | RPU-1 | Wniosek o przekazanie 1,5% należnego podatku rolnego | 06 | `KAS:RPU-1(1)` |
@@ -345,6 +346,7 @@ Generowane przez `wzory_urzedowe.py indeksy` z `rejestr/KAS.json` (stan 2026-12-
 | ZIL-1 | Załącznik do informacji o lasach - dane o przedmiotach opodatkowania podlegających opodatkowaniu | 06 | `KAS:ZIL-1(1)` |
 | ZIL-2 | Załącznik do informacji o lasach - dane o przedmiotach opodatkowania zwolnionych z opodatkowania | 06 | `KAS:ZIL-2(1)` |
 | ZIL-3 | Załącznik do informacji o lasach - dane pozostałych podatników | 06 | `KAS:ZIL-3(1)` |
+| ZIMU | Załącznik do informacji o wysokości pobranej opłaty miejscowej albo opłaty uzdrowiskowej – dane dotyczące opłaty pobranej w poszczególnych o | 06 | `KAS:ZIMU(1)` |
 | ZIN-1 | Załącznik do informacji o nieruchomościach i obiektach budowlanych - dane o przedmiotach opodatkowania podlegających opodatkowaniu | 06 | `KAS:ZIN-1(1)` |
 | ZIN-2 | Załącznik do informacji o nieruchomościach i obiektach budowlanych - dane o przedmiotach opodatkowania zwolnionych z opodatkowania | 06 | `KAS:ZIN-2(1)` |
 | ZIN-3 | Załącznik do informacji o nieruchomościach i obiektach budowlanych - dane pozostałych podatników | 06 | `KAS:ZIN-3(1)` |

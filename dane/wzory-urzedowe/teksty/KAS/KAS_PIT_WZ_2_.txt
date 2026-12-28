@@ -225,9 +225,8 @@ H.1. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI (1)
 46. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
 └────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
 └────┴────┘-└────┴────┘-└────┴────┴────┴────┘
-2)
 └────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
-Wartość wierzytelności w części, w jakiej została uregulowana lub zbyta w roku podatkowym
+Wartość wierzytelności w części, w jakiej została uregulowana lub zbyta w roku podatkowym2)
 47.
 zł,
 PIT/WZ(2)

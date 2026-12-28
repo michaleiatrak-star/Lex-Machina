@@ -769,9 +769,8 @@ gr
 ,
 H.2. Zwiększenia / zmniejszenia straty o wartość wierzytelności i zobowiązań
 wynikających
-z transakcji
-handlowych
-,
+z ,
+transakcji handlowych
 ,
 ,
 ,

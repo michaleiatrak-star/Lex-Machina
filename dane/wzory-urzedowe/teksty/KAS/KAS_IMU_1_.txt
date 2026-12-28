@@ -1,0 +1,105 @@
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP/numer PESEL płatnika (niepotrzebne skreślić)
+2. Nr dokumentu
+3. Status
+IMU
+INFORMACJA O WYSOKOŚCI POBRANEJ OPŁATY MIEJSCOWEJ
+ALBO OPŁATY UZDROWISKOWEJ
+za okres
+4. Miesiąc – rok
+-
+Podstawa prawna: Art. 17 ust. 16 pkt 1 ustawy z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych w związku z art. 6 ust. 1 ustawy z dnia 18 września 2026 r. o
+zmianie ustawy o podatkach i opłatach lokalnych, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku od czynności
+cywilnoprawnych.
+Płatnik – podmiot świadczący usługi zakwaterowania w miejscowości lub części miejscowości, w której wprowadzono opłatę miejscową albo opłatę
+Składający:
+uzdrowiskową.
+Termin składania: Do 15. dnia miesiąca następującego po miesiącu, w którym pobrano opłatę miejscową albo opłatę uzdrowiskową.
+Miejsce składania: Organ podatkowy właściwy ze względu na miejsce, w którym są świadczone usługi zakwaterowania.
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+5. Nazwa i adres siedziby organu podatkowego, do którego jest składana informacja
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat)
+1. złożenie informacji
+2. korekta informacji 1)
+7. Rodzaj pobranej opłaty (zaznaczyć właściwy kwadrat)
+1. opłata miejscowa
+2. opłata uzdrowiskowa
+B. DANE PŁATNIKA
+B.1. DANE IDENTYFIKACYJNE
+* – dotyczy płatnika będącego osobą fizyczną
+** – dotyczy płatnika niebędącego osobą fizyczną
+8. Imię i nazwisko*/Nazwa (firma)**
+B.2. OSOBA WSKAZANA DO KONTAKTU
+9. Imię
+11. Numer telefonu2)
+10. Nazwisko
+12. Adres poczty elektronicznej2)
+C. DANE DOTYCZĄCE OPŁATY POBRANEJ W OBIEKCIE, W KTÓRYM SĄ ŚWIADCZONE
+USŁUGI ZAKWATEROWANIA
+Jeżeli płatnik świadczy usługi w więcej niż jednym obiekcie, dane o opłacie pobranej w innych obiektach wykazuje w załączniku ZIMU.
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, w danym obiekcie
+13.
+zł
+gr
+14. Nazwa obiektu
+15. Województwo
+16. Powiat
+17. Gmina
+18. Miejscowość
+19. Kod pocztowy
+20. Ulica
+21. Nr budynku
+22. Nr lokalu
+D. DANE DOTYCZĄCE OPŁATY POBRANEJ WE WSZYSTKICH OBIEKTACH, W KTÓRYCH SĄ
+ŚWIADCZONE USŁUGI ZAKWATEROWANIA
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, we wszystkich obiektach3)
+23.
+Stawka wynagrodzenia płatnika
+10% albo stawka wyższa, jeżeli została określona w uchwale rady gminy.
+24.
+Wysokość wynagrodzenia z tytułu terminowego wpłacenia prawidłowo pobranej opłaty4)
+Iloczyn kwoty z poz. 23 i stawki z poz. 24.
+25.
+Wysokość opłaty podlegającej wpłacie na rachunek organu podatkowego
+Od kwoty z poz. 23 należy odjąć kwotę z poz. 25.
+26.
+zł
+gr
+%
+zł
+zł
+IMU (1)
+gr
+1 /2
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+E. INFORMACJA O ZAŁĄCZNIKACH
+Płatnik wypełnia i dołącza do informacji IMU załącznik ZIMU lub kolejne załączniki ZIMU, gdy świadczy usługi zakwaterowania w więcej niż jednym obiekcie.
+27. Liczba dołączonych załączników ZIMU
+F. PODPIS OSOBY SKŁADAJĄCEJ INFORMACJĘ5)
+28. Imię
+29. Nazwisko
+30. Data wypełnienia (dzień – miesiąc – rok)
+31. Podpis
+-
+-
+G. ADNOTACJE ORGANU PODATKOWEGO
+32. Uwagi organu podatkowego
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+Należy podać numer telefonu lub adres poczty elektronicznej.
+W przypadku, gdy płatnik świadczy usługi zakwaterowania w jednym obiekcie w poz. 23 wykazuje kwotę z poz. 13, w pozostałych przypadkach w poz. 23 wykazuje
+sumę z poz. 13 oraz wszystkich poz. 6 z dołączonych załączników ZIMU.
+Należy zaokrąglić zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+Pełnomocnik jest uprawniony do złożenia informacji na podstawie pełnomocnictwa udzielonego zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. – Ordynacja
+podatkowa.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie opłaty podlegającej wpłacie lub wpłacenia jej w niepełnej wysokości niniejsza informacja stanowi podstawę
+do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
+Za uchybienie obowiązkom płatnika grozi odpowiedzialność przewidziana w przepisach Kodeksu karnego skarbowego.
+IMU (1)
+2 /2

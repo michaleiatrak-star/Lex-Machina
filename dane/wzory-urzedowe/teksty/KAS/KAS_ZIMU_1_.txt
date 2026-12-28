@@ -1,0 +1,146 @@
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP/numer PESEL płatnika (niepotrzebne skreślić)
+2. Nr dokumentu
+3. Status
+ZIMU
+ZAŁĄCZNIK DO INFORMACJI O WYSOKOŚCI POBRANEJ OPŁATY MIEJSCOWEJ ALBO OPŁATY
+UZDROWISKOWEJ – DANE DOTYCZĄCE OPŁATY POBRANEJ W POSZCZEGÓLNYCH
+OBIEKTACH, W KTÓRYCH SĄ ŚWIADCZONE USŁUGI ZAKWATEROWANIA
+4. Nr załącznika
+A. DANE PŁATNIKA WSKAZANEGO W CZĘŚCI B.1 INFORMACJI IMU
+* – dotyczy płatnika będącego osobą fizyczną
+** – dotyczy płatnika niebędącego osobą fizyczną
+5. Imię i nazwisko*/Nazwa (firma)**
+B. DANE DOTYCZĄCE OPŁATY POBRANEJ W POSZCZEGÓLNYCH OBIEKTACH, W KTÓRYCH
+SĄ ŚWIADCZONE USŁUGI ZAKWATEROWANIA
+B.1. DANE DOTYCZĄCE OBIEKTU (1)
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, w danym obiekcie
+6.
+zł
+gr
+zł
+gr
+zł
+gr
+zł
+gr
+7. Nazwa obiektu
+8. Województwo
+9. Powiat
+10. Gmina
+11. Miejscowość
+12. Kod pocztowy
+13. Ulica
+14. Nr budynku
+15. Nr lokalu
+B.2. DANE DOTYCZĄCE OBIEKTU (2)
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, w danym obiekcie
+6.
+7. Nazwa obiektu
+8. Województwo
+9. Powiat
+10. Gmina
+11. Miejscowość
+12. Kod pocztowy
+13. Ulica
+14. Nr budynku
+15. Nr lokalu
+B.3. DANE DOTYCZĄCE OBIEKTU (3)
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, w danym obiekcie
+6.
+7. Nazwa obiektu
+8. Województwo
+9. Powiat
+11. Miejscowość
+10. Gmina
+12. Kod pocztowy
+13. Ulica
+14. Nr budynku
+15. Nr lokalu
+B.4. DANE DOTYCZĄCE OBIEKTU (4)
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, w danym obiekcie
+6.
+7. Nazwa obiektu
+8. Województwo
+9. Powiat
+10. Gmina
+11. Miejscowość
+12. Kod pocztowy
+13. Ulica
+14. Nr budynku
+15. Nr lokalu
+ZIMU (1)
+1 /2
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+B.5. DANE DOTYCZĄCE OBIEKTU (5)
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, w danym obiekcie
+6.
+zł
+gr
+zł
+gr
+zł
+gr
+zł
+gr
+zł
+gr
+7. Nazwa obiektu
+8. Województwo
+9. Powiat
+10. Gmina
+11. Miejscowość
+12. Kod pocztowy
+13. Ulica
+14. Nr budynku
+15. Nr lokalu
+B.6. DANE DOTYCZĄCE OBIEKTU (6)
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, w danym obiekcie
+6.
+7. Nazwa obiektu
+8. Województwo
+9. Powiat
+10. Gmina
+11. Miejscowość
+12. Kod pocztowy
+13. Ulica
+14. Nr budynku
+15. Nr lokalu
+B.7. DANE DOTYCZĄCE OBIEKTU (7)
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, w danym obiekcie
+6.
+7. Nazwa obiektu
+8. Województwo
+9. Powiat
+11. Miejscowość
+10. Gmina
+12. Kod pocztowy
+13. Ulica
+14. Nr budynku
+15. Nr lokalu
+B.8. DANE DOTYCZĄCE OBIEKTU (8)
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, w danym obiekcie
+6.
+7. Nazwa obiektu
+8. Województwo
+9. Powiat
+10. Gmina
+11. Miejscowość
+12. Kod pocztowy
+13. Ulica
+14. Nr budynku
+15. Nr lokalu
+B.9. DANE DOTYCZĄCE OBIEKTU (9)
+Wysokość opłaty pobranej w miesiącu, za który jest składana informacja, w danym obiekcie
+6.
+7. Nazwa obiektu
+8. Województwo
+9. Powiat
+10. Gmina
+11. Miejscowość
+12. Kod pocztowy
+13. Ulica
+14. Nr budynku
+15. Nr lokalu
+ZIMU (1)
+2 /2

@@ -1,6 +1,6 @@
 # Formularze MS — indeks
 
-Generowane przez `wzory_urzedowe.py indeksy` z `rejestr/MS.json` (stan 2026-12-19). Adres strony i pliku, suma SHA-256, podstawa prawna i data: wpis rejestru o danym id. Przed użyciem sprawdź stronę źródłową; zmiana = ostrzeżenie, nie blokada.
+Generowane przez `wzory_urzedowe.py indeksy` z `rejestr/MS.json` (stan 2026-12-28). Adres strony i pliku, suma SHA-256, podstawa prawna i data: wpis rejestru o danym id. Przed użyciem sprawdź stronę źródłową; zmiana = ostrzeżenie, nie blokada.
 
 ## Krajowy Rejestr Karny
 

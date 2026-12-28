@@ -24,12 +24,14 @@ A. DANE IDENTYFIKACYJNE PODATNIKA
 B. DANE DOTYCZĄCE POSIADANYCH ZEZWOLEŃ LUB DECYZJI O WSPARCIU2)
 B.1. DANE IDENTYFIKACYJNE PRZEDSIĘBIORCY POSIADAJĄCEGO ZEZWOLENIE
 LUB DECYZJĘ O WSPARCIU (1)
-7. Numer
+7. W
+Numer
 zezwolenia
-lub cywilnych
-decyzji o wsparciu
-W przypadku
+lub decyzji
+o wsparciu
+przypadku
 spółek
+cywilnych
 należy podać dane identyfikacyjne spółki cywilnej.
 └────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
 8. Data wydania zezwolenia lub decyzji o wsparciu (dzień - miesiąc - rok)
@@ -80,10 +82,11 @@ LUB DECYZJĘ O WSPARCIU (2)
 7. W
 Numer
 zezwolenia
-lub cywilnych
-decyzji o wsparciu
+lub decyzji
+o wsparciu
 przypadku
 spółek
+cywilnych
 należy podać dane identyfikacyjne spółki cywilnej.
 └────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
 8. Data wydania zezwolenia lub decyzji o wsparciu (dzień - miesiąc - rok)
@@ -200,9 +203,8 @@ D.1. DANE DOTYCZĄCE ZEZWOLENIA / DECYZJI O WSPARCIU (1)
 └────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
 32. Data wydania zezwolenia / decyzji o wsparciu
 └────┴────┘-└────┴────┘-└────┴────┴────┴────┘
-,
-Dochód podlegający zwolnieniu
-z podatku
+Dochód podlegający ,
+zwolnieniu z podatku
 Kwota wykazana w poz. 33 musi być równa sumie kwot z poz. 23 i 28.
 PIT/SE(4) 2/4
 33.
@@ -221,9 +223,8 @@ D.2. DANE DOTYCZĄCE ZEZWOLENIA / DECYZJI O WSPARCIU (2)
 └────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
 32. Data wydania zezwolenia / decyzji o wsparciu
 └────┴────┘-└────┴────┘-└────┴────┴────┴────┘
-,
-Dochód podlegający zwolnieniu
-z podatku
+Dochód podlegający ,
+zwolnieniu z podatku
 33.
 Kwota wykazana w poz. 33 musi być równa sumie kwot z poz. 23 i 28.
 zł,
@@ -258,8 +259,8 @@ O WSPARCIU (1)
 └────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
 38. Data cofnięcia zezwolenia lub uchylenia decyzji o wsparciu
 └────┴────┘-└────┴────┘-└────┴────┴────┴────┘
-Podatek należny od dochodu
-wynikającego z cofniętego(-tych) zezwolenia(-ń) albo od
+Podatek należny od
+dochodu wynikającego z cofniętego(-tych) zezwolenia(-ń) albo od
 ,
 dochodu wynikającego z uchylonej(-nych) decyzji o wsparciu, zgodnie z art. 21 ust. 5c pkt 1 i 2
 10)
@@ -275,8 +276,8 @@ O WSPARCIU (2)
 38. Data cofnięcia zezwolenia lub uchylenia decyzji o wsparciu
 └────┴────┘-└────┴────┘-└────┴────┴────┴────┘
 ,
-Podatek należny od dochodu
-wynikającego z cofniętego(-tych) zezwolenia(-ń) albo od
+Podatek należny od
+dochodu wynikającego z cofniętego(-tych) zezwolenia(-ń) albo od
 dochodu wynikającego z uchylonej(-nych) decyzji o wsparciu, zgodnie z art. 21 ust. 5c pkt 1 i 2
 10)
 ustawy

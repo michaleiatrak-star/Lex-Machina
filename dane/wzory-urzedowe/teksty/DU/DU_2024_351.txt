@@ -1,7 +1,7 @@
 ŹRÓDŁO: Dz.U. 2024 poz. 351 (ELI DU/2024/351) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
 PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/351/text.pdf
 SHA-256 PDF: cffabcdb9f5b76ce42aee6c95d9f459a9335c2b5987e2ccfb5ee98ad35a4e77e
-POBRANO: 2026-12-19
+POBRANO: 2026-12-28
 KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/351; wzory_urzedowe.py sprawdz --online)
 
 DZIENNIK USTAW

@@ -100,9 +100,10 @@ być podpisany
 przez wszystkich/ OSOBY
 podatników/osoby
 REPREZENTUJĄCEJ
+PODATNIKA
 podatnika,
-którzy wspólniePODATNIKA
-składają jeden formularz.
+którzy wspólnie składają
+jeden formularz.
 Formularz IL-1 powinien być podpisany przez wszystkich podatników/osoby reprezentujące podatnika,
 którzy wspólnie składają jeden formularz.
 W opisach części G.1., G.2. i G.3. należy wskazać podmiot, który podpisuje formularz IL-1,

@@ -50,8 +50,8 @@ C.1. INFORMACJA O NIERUCHOMOŚCIACH
  2. część ułamkowa nieruchomości
 3. udział składającego (%)
  4. współwłasność łączna składającego i jego małżonka  5. współwłasność łączna wspólników spółki cywilnej
- 6. część ułamkowa nieruchomości stanowiąca udział wspólników spółki cywilnej
 7. udział składającego (%)
+ 6. część ułamkowa nieruchomości stanowiąca udział wspólników spółki cywilnej
 └────┴────┘,└────┴────┘
 1
 └────┴────┘,└────┴────┘
@@ -67,8 +67,8 @@ zbiór dokumentów
  2. część ułamkowa nieruchomości
 3. udział składającego (%)
  4. współwłasność łączna składającego i jego małżonka  5. współwłasność łączna wspólników spółki cywilnej
- 6. część ułamkowa nieruchomości stanowiąca udział wspólników spółki cywilnej
 7. udział składającego (%)
+ 6. część ułamkowa nieruchomości stanowiąca udział wspólników spółki cywilnej
 └────┴────┘,└────┴────┘
 2
 └────┴────┘,└────┴────┘
@@ -89,8 +89,8 @@ POLTAX
  2. część ułamkowa nieruchomości
 3. udział składającego (%)
  4. współwłasność łączna składającego i jego małżonka  5. współwłasność łączna wspólników spółki cywilnej
- 6. część ułamkowa nieruchomości stanowiąca udział wspólników spółki cywilnej
 7. udział składającego (%)
+ 6. część ułamkowa nieruchomości stanowiąca udział wspólników spółki cywilnej
 └────┴────┘,└────┴────┘
 3
 └────┴────┘,└────┴────┘
