@@ -119,6 +119,8 @@ MUTACJE = [
      lambda R: _sub(R / "jurysdykcje/rwanda/rw-07-zamowienia-publiczne-ppp/MAPA-AKTOW.md", "— art. ", "— artykuły ")),
     ("T59", "test_kontrola_tresci.py", lambda R: [], "test różnicowy przestaje wykrywać starą wartość",
      lambda R: _sub(R / "audyt-systemu-v4/scripts/roznice_artykulow.py", 'v in d["usuniete"]]', 'v in d["usuniete"] and False]')),
+    ("T59", "test_kontrola_tresci.py", lambda R: [], "klucz rejestru z ukośnikiem Windows",
+     lambda R: _sub(R / "audyt-systemu-v4/scripts/kontrola_tresci.py", "relative_to(root).as_posix()", "relative_to(root).__str__()")),
     ("T59r", "kontrola_tresci.py", lambda R: ["--sprawdz", "--root", R], "otwarte znalezisko w rejestrze kontroli treści",
      lambda R: _sub(R / "audyt-systemu-v4/references/KONTROLA-TRESCI.json", '"wynik": "zgodne"', '"wynik": ""')),
     ("T60", "roznice_artykulow.py", lambda R: ["--sprawdz", "--root", R], "nowy t.j. w nagłówku bez testu różnicowego",

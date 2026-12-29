@@ -341,7 +341,7 @@ def napraw(fixes, apply: bool, przebuduj=None) -> dict:
         lines = text.split("\n")
         changed = False
         for _path, rel, lineno, year, pos, new_year, new_pos, title in items:
-            entry = {"plik": str(rel), "wiersz": lineno, "stary": f"{year}/{pos}",
+            entry = {"plik": rel.as_posix(), "wiersz": lineno, "stary": f"{year}/{pos}",
                      "nowy": f"{new_year}/{new_pos}", "tytul": title}
             line = lines[lineno - 1]
             if REKORD_RE.search(line):
@@ -625,7 +625,7 @@ def main() -> int:
             fixed = {(r["plik"], r["wiersz"], r["stary"]) for r in report["naprawione"]}
             problems = [pr for pr in problems if not (
                 pr[0] == "NEWER_TJ"
-                and (str(pr[3]), pr[4], f"{pr[1]}/{pr[2]}") in fixed)]
+                and (pr[3].as_posix(), pr[4], f"{pr[1]}/{pr[2]}") in fixed)]
 
     if args.zapisz_stan and args.stan:
         stan["tytuly"] = tytuly

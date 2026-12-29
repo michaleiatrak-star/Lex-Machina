@@ -53,7 +53,7 @@ def module_acts(root: Path, skill: str) -> dict[str, list[tuple[str, str]]]:
         found |= {(m.group(1), m.group(2)) for m in TJ_IN_HEAD.finditer(head)}
         found |= {(m.group(1) or m.group(3), m.group(2) or m.group(4)) for m in BASE_IN_HEAD.finditer(head)}
         for year, pos in found:
-            acts.setdefault(f"DU/{year}/{pos}", []).append((str(path.relative_to(root / skill)), head))
+            acts.setdefault(f"DU/{year}/{pos}", []).append((path.relative_to(root / skill).as_posix(), head))
     return acts
 
 
