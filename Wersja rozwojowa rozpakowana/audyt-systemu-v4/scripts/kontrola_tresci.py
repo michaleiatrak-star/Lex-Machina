@@ -423,7 +423,7 @@ def main() -> int:
     n = bledy = wart = por = 0
     uzyte: set = set()
     for p in pliki:
-        rel = str(p.resolve().relative_to(a.root.resolve())) if a.root.resolve() in p.resolve().parents else p.name
+        rel = sciezka_rejestru(p.resolve(), a.root.resolve()) if a.root.resolve() in p.resolve().parents else p.name
         try:
             r = kontroluj(p, rel, akt_of, a.cache_nowel)
         except Exception as exc:  # fail-closed
@@ -465,6 +465,11 @@ def main() -> int:
     return 2 if bledy else (1 if n else 0)
 
 
+def sciezka_rejestru(p, root) -> str:
+    """Klucz modułu w rejestrze: zawsze z „/”, także w Windows (inaczej otwarte znalezisko nie jest widziane)."""
+    return p.relative_to(root).as_posix()
+
+
 def sprawdz_offline(root: Path, rej: dict) -> int:
     """T59: FAIL — otwarte znaleziska, niepełna decyzja, brak rejestru. WARN — moduł zmieniony albo dodany po
     kontroli z ELI: sprawdza go codzienny workflow (`--sprawdz-eli --zapisz`)."""
@@ -473,7 +478,7 @@ def sprawdz_offline(root: Path, rej: dict) -> int:
         return 1
     zle = uwagi = 0
     for f in sorted(p for d in root.glob("dr-*") for p in (d / "modules").rglob("*.md")):
-        text, rel = f.read_text(encoding="utf-8"), str(f.relative_to(root))
+        text, rel = f.read_text(encoding="utf-8"), sciezka_rejestru(f, root)
         wpis = rej["moduly"].get(rel)
         if wpis is None and monitored_acts(text.splitlines()):
             print(f"WARN NIEKONTROLOWANY\t{rel}")

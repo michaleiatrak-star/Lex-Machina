@@ -517,7 +517,7 @@ def main() -> int:
                     found += 1
                     report(f"BEZ_ZNACZNIKA\t{rel}\t{tag} od {date}: brak [OD {date}: {tag}]")
                 if date > args.dzis:
-                    upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(str(rel))
+                    upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(rel.as_posix())
             # W-5: zmiana z datą przyszłą ujęta już w t.j. (ogłoszona przed jego stanem prawnym) — w nagłówku
             # w wierszu aktu jako „przyszłe ujęte w t.j.: RRRR/poz [OD DATA: RRRR/poz] — jednostki” (METODYKA W-5).
             for cid, date, prom, title in info["future_in_tj"]:
@@ -531,7 +531,7 @@ def main() -> int:
                 elif not re.search(rf"\[OD {re.escape(date)}: {year_c}/{pos_c}\]", text):
                     found += 1
                     report(f"BEZ_ZNACZNIKA\t{rel}\t{tag} od {date}: brak [OD {date}: {tag}]")
-                upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(str(rel))
+                upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(rel.as_posix())
             # Zakres z wiersza aktu; także dalsze etapy wejścia w życie (ELI podaje jedną datę na akt) i zmiany
             # aktu bez t.j. — z samych znaczników nagłówka.
             for zm in STAGE_RE.finditer(scope):
@@ -544,7 +544,7 @@ def main() -> int:
                     report(f"ELI_ERROR\t{rel}\t{cid}\t{exc}")
                     errors += 1
                     continue
-                upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(str(rel))
+                upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(rel.as_posix())
                 if zm.group(4):
                     scopes.setdefault((date, cid, tj_id), set()).add(zm.group(4).replace("*", "").strip().rstrip("."))
     if args.rejestr:

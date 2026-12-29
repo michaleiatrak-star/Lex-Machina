@@ -6,7 +6,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
@@ -74,6 +74,10 @@ class Odwrotna(unittest.TestCase):
 
 
 class Rejestry(unittest.TestCase):
+    def test_klucz_w_windows(self):
+        root = PureWindowsPath(r"C:\lex")
+        self.assertEqual(kt.sciezka_rejestru(root / "dr-99-x" / "modules" / "mod-x.md", root), "dr-99-x/modules/mod-x.md")
+
     def test_offline(self):
         with tempfile.TemporaryDirectory() as t:
             root = Path(t)
