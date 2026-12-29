@@ -1,5 +1,6 @@
 # CHANGELOG — Biblioteka shared
 
+- 3.102.3 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
 - 3.102.2 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
 - 3.102.1 (2026-12-27): eli_art_extract.py: „nie znaleziono” z api.sejm.gov.pl potwierdza drugi urzędowy host ELI (akt DU/1997/517 bywał uznany za nieistniejący)
 - 3.102.0 (2026-12-27): MOD-PEER-REVIEW R-21…R-23: uwaga recenzenta to wada ze skutkiem, zarzut z przepisu tylko po jego odczycie, kontrola własnych uwag przed oddaniem raportu

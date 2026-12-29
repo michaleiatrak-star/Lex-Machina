@@ -46,12 +46,22 @@ nigdy osobno o każdy element.
 
 ```
 □ TYP PISMA     — jeśli nieustalony z opisu
-□ WNIOSKODAWCA  — imię i nazwisko (lub nazwa firmy), adres, PESEL lub NIP
+□ WNIOSKODAWCA  — imię i nazwisko (lub nazwa firmy), adres, NIP firmy; PESEL tylko według reguły niżej
 □ POZWANY/DŁUŻNIK — imię i nazwisko (lub nazwa firmy), adres
 □ SĄD / ORGAN   — pełna nazwa, miejscowość, wydział (jeśli znany)
 □ SYGNATURA     — jeśli dotyczy istniejącego postępowania (np. „I C 123/24")
 □ PODSTAWA      — co chcemy uzyskać / co się stało (krótki opis)
 ```
+
+### PESEL — tylko gdy jest wymagany (dla każdego pisma)
+
+- **Nie wpisuj, nie dopytuj i nie zostawiaj pola na PESEL**, gdy żaden przepis ani urzędowy formularz go nie wymaga:
+  pisma do organów, urzędów i funduszy (także ochrony środowiska), wezwania, reklamacje, oświadczenia do kontrahenta,
+  dalsze pisma w toczącej się sprawie (tam wystarcza sygnatura), pisma pozwanego.
+- Wpisz PESEL, gdy to pierwsze pismo wszczynające sprawę w sądzie (dane wnoszącego) albo gdy żąda go przepis szczególny
+  lub formularz; przy polu podaj tę podstawę. Wykaz i przepisy: `JUR:shared-walidacja-wymogi-kpc` („Kiedy PESEL w piśmie”).
+- PESEL drugiej strony tylko wtedy, gdy wymaga go przepis albo pomaga ją ustalić w egzekucji; nigdy w wezwaniu do niej.
+- NIP firmy podawaj jak dotąd.
 
 ### DANE SPECYFICZNE WG TYPU
 

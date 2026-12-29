@@ -83,6 +83,17 @@ checklisty bloków A–J, format alertów, raport). Stan ELI jak w nagłówku mo
   być wykonywana (art. 461 § 1 KPC); właściwość rzeczowa: sprawy z art. 461 § 1¹ KPC — sąd rejonowy bez względu na wartość (od 5.11.2026 także mobbing, dobra osobiste i nierówne traktowanie; sprawy wcześniej wszczęte — brzmienie dotychczasowe, Dz.U. 2026 poz. 1046, art. 5). Błąd właściwości → przekazanie sprawy = opóźnienie.
 - Identyfikacja stron w pierwszym piśmie (adresy, PESEL lub NIP powoda — osoby fizycznej, KRS albo inny rejestr lub NIP
   powoda niebędącego osobą fizyczną): art. 126 § 2 KPC; pełna macierz art. 126: `view JUR:wymogi-formalne-pism`.
+- **Kiedy PESEL w piśmie** (odczyt ELI 2026-12-29). Wymagany:
+  1) pierwsze pismo w sprawie cywilnej — PESEL **lub** NIP powoda będącego osobą fizyczną (art. 126 § 2 pkt 2 KPC; w innych
+     rodzajach postępowania odpowiednio, art. 13 § 2 KPC); PESEL pozwanego ustala sąd z urzędu (art. 208¹ KPC),
+     wyjątek: elektroniczne postępowanie upominawcze — PESEL lub NIP pozwanego w pozwie (art. 505³² § 2 pkt 1 KPC);
+  2) pierwsze pismo do sądu administracyjnego — PESEL strony wnoszącej (art. 46 § 2 pkt 1 lit. b PPSA);
+  3) przepis szczególny, np. wniosek do WFOŚiGW o zawieszenie spłaty (art. 4 ust. 4 pkt 1) albo o umorzenie, raty lub odroczenie
+     (art. 7 ust. 2 pkt 1 ustawy z 8.10.2026 o pomocy beneficjentom „Czyste Powietrze”, Dz.U. 2026 poz. 1609), żądanie
+     zaświadczenia o dochodzie od gminy (art. 411 ust. 10o pkt 2 POŚ), albo urzędowy formularz lub regulamin programu.
+  Zbędny w zwykłym piśmie do organu lub funduszu: podanie zawiera osobę, adres i żądanie oraz to, czego żądają przepisy szczególne
+  (art. 63 § 2 KPA). WFOŚiGW i NFOŚiGW to osoby prawne (art. 400 POŚ), dofinansowują na podstawie umów cywilnoprawnych
+  (art. 411 ust. 8 POŚ) — tu KPA nie musi mieć zastosowania, ale obowiązku podania PESEL też nie ma; sprawę oznacza numer umowy lub wniosku.
 - Wartość przedmiotu sporu: art. 19–24 KPC (m.in. roszczenie pieniężne — podana kwota, art. 19 § 1; kilka roszczeń — zlicza
   się ich wartość, art. 21; świadczenia powtarzające się — suma za rok, art. 22).
   Odsetki: za opóźnienie w zapłacie kwoty głównej, żądane obok niej — nie wlicza się (art. 20 KPC). Wlicza się: odsetki od **innej kwoty niż dochodzona**

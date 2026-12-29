@@ -57,7 +57,7 @@ PRZED redagowaniem pisma ustal z użytkownikiem:
 ## DANE WYMAGANE (intake — M2-intake.md + poniżej)
 
 ```
-□ Imię, nazwisko, adres, PESEL konsumenta
+□ Imię, nazwisko i adres konsumenta (umowę identyfikuje jej numer; PESEL zbędny)
 □ Nazwa (firma), adres, KRS/NIP kredytodawcy
 □ Numer umowy kredytu / pożyczki
 □ Data zawarcia umowy
@@ -80,7 +80,7 @@ PRZED redagowaniem pisma ustal z użytkownikiem:
 ```
 [Miejscowość, data]
 
-[Dane konsumenta — imię, nazwisko, adres, PESEL]
+[Dane konsumenta — imię, nazwisko, adres]
 
 [Dane kredytodawcy — nazwa, adres]
 

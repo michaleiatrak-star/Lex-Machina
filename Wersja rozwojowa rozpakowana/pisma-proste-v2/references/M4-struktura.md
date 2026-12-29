@@ -15,7 +15,7 @@
 
 [Rola]: [Imię i nazwisko / Nazwa]          np. Powód / Pozwany / Wnioskodawca / Uczestnik / Dłużnik
         [Adres]
-        [PESEL / NIP / KRS]
+        [NIP / KRS firmy; PESEL tylko, gdy wymagany — reguła w M2-intake]
         reprezentowany przez: [pełnomocnik, nr wpisu, adres]   (gdy działa pełnomocnik)
 [Rola]: [Imię i nazwisko / Nazwa]          każda strona osobno, z rolą procesową z akt
         [Adres]

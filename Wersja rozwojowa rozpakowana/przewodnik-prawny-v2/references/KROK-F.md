@@ -105,7 +105,7 @@ Dla każdej sygnatury:
 □ SĄD: właściwość rzeczowa (próg wartości, sprawy SO niezależnie od wartości)
   → `view JUR:przewodnik-walidacja-pisma` (sekcja „KROK-F.md — walidacja pisma: przykład wyniku F.2 i właściwość rzeczowa F.4”, „F.4”) + właściwość miejscowa
 □ OPŁATA: art. KSCU → "[kwota] zł — przelew na rachunek sądu"
-□ DANE STRON: kompletne (imię, nazwisko/firma, adres, PESEL/NIP)
+□ DANE STRON: kompletne (imię, nazwisko/firma, adres, NIP firmy; PESEL tylko, gdy wymagany: `JUR:shared-walidacja-wymogi-kpc`)
 □ PODPIS: miejsce na podpis w piśmie
 □ ODPISY: "[X+1] egzemplarzy — sąd + strona + Ty"
 □ ZAŁĄCZNIKI: wszystkie wymienione dołączone

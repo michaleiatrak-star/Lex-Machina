@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.83 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
 - 5.82 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-14: fakt opisany w tekście raz, powtórzony tylko w tabeli, w innym miejscu odesłanie nazywające fakt; PNP-15: kiedy tabela (zdarzenia, przyznania, twierdzenia a akta, składniki żądania, role przeciwników)
 - 5.81 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-13: słowa i dokumenty przeciwnika przeciw niemu (przyznania, sprzeczności, obrona dowodząca przesłanki, dylemat, własna miara, powołane orzeczenie); test przed/po 13,4 → 14,3 z 16
 - 5.80 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-3, PNP-7…PNP-12: najmocniejszy argument przeciwnika, umocowanie podpisującego, przedawnienie, dokument u przeciwnika, wymagalność każdej kwoty, podstawa miary obniżenia kary

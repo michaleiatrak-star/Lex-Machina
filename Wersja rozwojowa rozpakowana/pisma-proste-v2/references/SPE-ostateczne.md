@@ -24,8 +24,8 @@ brzmienie cytuj z ELI, nie z modułu.
 ## DANE WYMAGANE
 
 ```
-□ Dane wierzyciela (imię i nazwisko / firma, adres, PESEL/NIP)
-□ Dane dłużnika (imię i nazwisko / firma, adres, PESEL/NIP)
+□ Dane wierzyciela (imię i nazwisko / firma, adres, NIP firmy)
+□ Dane dłużnika (imię i nazwisko / firma, adres, NIP firmy)
 □ Podstawa zobowiązania (umowa, faktura, data)
 □ Kwota należności głównej + odsetki narosłe do dnia wezwania
 □ [B2B] Kwota ryczałtu windykacyjnego, osobno dla każdej transakcji, z podaną podstawą takiego liczenia (progi i kurs przeliczenia: `JUR:pisma-proste-spe-ostateczne-rekompensata`)
@@ -48,12 +48,12 @@ brzmienie cytuj z ELI, nie z modułu.
 
 [Imię i nazwisko / Nazwa firmy Wierzyciela]
 [Adres]
-[NIP: XXX-XXX-XX-XX / PESEL: XXXXXXXXXXX]
+[firma: NIP: XXX-XXX-XX-XX]
 [e-mail: XXXXXXXXX]
 
 [Imię i nazwisko / Nazwa firmy Dłużnika]
 [Adres]
-[NIP: XXX-XXX-XX-XX / PESEL: XXXXXXXXXXX]
+[firma: NIP: XXX-XXX-XX-XX]
 
         OSTATECZNE PRZEDSĄDOWE WEZWANIE DO ZAPŁATY
 

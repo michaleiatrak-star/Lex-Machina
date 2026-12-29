@@ -24,7 +24,8 @@ brzmienie cytuj z ELI, nie z modułu.
 □ Typ tytułu egzekucyjnego (wyrok / nakaz zapłaty / akt notarialny / ugoda sądowa)
 □ Sygnatura sprawy lub repertorium notarialne
 □ Data uprawomocnienia (dla orzeczeń sądowych)
-□ Dane wierzyciela (imię i nazwisko / firma, adres, PESEL/NIP)
+□ Dane wierzyciela (imię i nazwisko / firma, adres, NIP firmy; PESEL lub NIP osoby fizycznej, gdy tytułem jest akt notarialny —
+  wniosek jest wtedy pierwszym pismem w sprawie)
 □ Dane dłużnika (imię i nazwisko / firma, adres)
 □ Sąd, który wydał orzeczenie (właściwy do nadania klauzuli)
 ```
@@ -36,7 +37,7 @@ brzmienie cytuj z ELI, nie z modułu.
 
 [Imię i nazwisko / Nazwa firmy Wierzyciela]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[NIP firmy; przy akcie notarialnym także PESEL osoby fizycznej]
 
                         [Nazwa Sądu — właściwy do nadania klauzuli]
                         [Wydział]
@@ -191,7 +192,7 @@ brzmienie cytuj z ELI, nie z modułu.
 ## DANE WYMAGANE
 
 ```
-□ Dane wierzyciela (imię i nazwisko / firma, adres, PESEL/NIP)
+□ Dane wierzyciela (imię i nazwisko / firma, adres, NIP firmy)
 □ Dane dłużnika (imię i nazwisko / firma, adres)
 □ Podstawa zobowiązania (umowa, delikt, bezpodstawne wzbogacenie — data i opis)
 □ Kwota należności głównej
@@ -211,7 +212,7 @@ brzmienie cytuj z ELI, nie z modułu.
 
 [Imię i nazwisko / Nazwa firmy Wierzyciela]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
 [Imię i nazwisko / Nazwa firmy Dłużnika]
 [Adres]

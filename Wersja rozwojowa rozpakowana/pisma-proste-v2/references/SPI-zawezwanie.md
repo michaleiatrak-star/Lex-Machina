@@ -29,7 +29,7 @@ zabrać głos bezpośrednio na posiedzeniu. Pismo warto złożyć gdy:
 
 ```
 □ Imię i nazwisko / firma wzywanego (respondenta)
-□ Adres wzywanego + PESEL lub NIP
+□ Adres wzywanego (firma: + NIP)
 □ Nazwa sądu i wydział (z odpisu zawezwania)
 □ Sygnatura sprawy ugodowej
 □ Data i godzina posiedzenia pojednawczego
@@ -83,7 +83,7 @@ Stosuj gdy strona uznaje roszczenie częściowo lub proponuje inne warunki.
 
 [Imię i nazwisko / Nazwa firmy Wzywanego]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         [Nazwa Sądu]
                         [Wydział]
