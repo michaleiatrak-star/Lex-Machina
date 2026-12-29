@@ -18,6 +18,8 @@ dla utrzymania siebie i rodziny (art. 102 ust. 1 KSCU).*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o zwolnienie od kosztów”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 102 ust. 1 KSCU** — zwolnienie od kosztów na wniosek osoby fizycznej
@@ -130,6 +132,8 @@ i chce go przywrócić (art. 168 KPC).*
 *Brak opłaty sądowej od wniosku o przywrócenie terminu.*
 
 ---
+
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o przywrócenie terminu”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
 
 ## PODSTAWA PRAWNA
 
@@ -274,6 +278,8 @@ zakończonej sprawy sądowej (art. 9 §1 KPC).*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o wgląd do akt, odpisy”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 9 §1 KPC** — strony i uczestnicy mają prawo wglądu w akta sprawy
@@ -355,6 +361,8 @@ komornika (art. 139¹ KPC) jest warunkiem skuteczności doręczenia.*
 *Opłata: **60 zł** (art. 41 ust. 1 ustawy o kosztach komorniczych, Dz.U. 2024 poz. 377).*
 
 ---
+
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Doręczenie przez komornika”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
 
 ## PODSTAWA PRAWNA
 
@@ -465,6 +473,8 @@ w terminie z art. 480² §2 KPC (SPA-sprzeciw.md).*
 (art. 25 ust. 2 KSCU); zwolnienia — art. 95 KSCU.*
 
 ---
+
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Skarga na orzeczenie referendarza”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
 
 ## PODSTAWA PRAWNA
 
@@ -624,20 +634,27 @@ Każdy z tych elementów jest obowiązkowy w tym typie pisma.
                                                         [Wydział ... (Cywilny/Gospodarczy/Pracy)]
                                                         [adres sądu]
 
-Powód:     [imię i nazwisko / nazwa]
-           [adres zamieszkania / siedziby]
-           [PESEL / NIP / KRS]
-Pozwany:   [imię i nazwisko / nazwa]
-           [adres]
-           [identyfikator, jeżeli znany]
-           reprezentowany przez: [adw./r.pr. imię i nazwisko], nr wpisu na listę: [...]
-           [adres kancelarii, adres do doręczeń elektronicznych]
+                                                        Uczestniczka: / Pozwany: / Powód:
+                                                        [imię (imiona) i nazwisko / nazwa]
+                                                        [adres zamieszkania / siedziby]
+                                                        [rola rodzinna, gdy istotna: matka i przedstawicielka
+                                                        ustawowa małoletniej]
+                                                        reprezentowana przez: [adw./r.pr. imię i nazwisko]
+                                                        nr wpisu na listę: [...]
+                                                        [adres kancelarii]
 
-Przedmiot sporu: [np. zapłata]          Wartość przedmiotu sporu: [kwota] zł
+                                                        Uczestniczka: (każda dalsza strona osobno)
+                                                        małoletnia [imiona i nazwisko]
+                                                        [adres]
+
+                                                        Powód: / Wnioskodawca: / Zawiadamiający:
+                                                        [imię i nazwisko / nazwa], [adres]
+                                                        [PESEL / NIP / KRS – tylko powód albo wnioskodawca]
 
 Sygn. akt: [sygnatura]
+w sprawie o [przedmiot sprawy]          [Wartość przedmiotu sporu: ... zł, gdy dotyczy]
 
-                         ZGŁOSZENIE SIĘ PEŁNOMOCNIKA
+                         ZGŁOSZENIE UDZIAŁU PEŁNOMOCNIKA W SPRAWIE
 
 Działając w imieniu [pozwanego / powoda / uczestnika] [imię i nazwisko / nazwa], na podstawie
 pełnomocnictwa, które załączam, zgłaszam swój udział w sprawie jako pełnomocnik [strony] i wnoszę
@@ -663,8 +680,9 @@ z rolą; „reprezentowany przez” tylko pod stroną, którą pełnomocnik repr
 ```
 SPP-GATE
 □ sąd i wydział zgodne z pismem sądu (nie z opisu użytkownika)
-□ blok stron: każda strona z rolą, adresem i identyfikatorem (§ 1 pkt 2, § 2 pkt 1–3)
-□ pełnomocnik: dane, adres (§ 2 pkt 1¹), nr wpisu na listę (§ 3)
+□ blok stron: KAŻDA osoba, także małoletni, z rolą, imionami jak w aktach i adresem (§ 1 pkt 2, § 2 pkt 1)
+□ PESEL/NIP/KRS tylko powoda lub wnioskodawcy (§ 2 pkt 2–3); sprawa z urzędu i uczestnik – nie podawaj
+□ pełnomocnik w bloku stron (nie tylko w stopce): dane, adres (§ 2 pkt 1¹), nr wpisu na listę (§ 3)
 □ przedmiot sporu (§ 2) i sygnatura akt (§ 2¹)
 □ pełnomocnictwo + odpis dla strony przeciwnej (§ 3, art. 89 § 1); opłata skarbowa
 □ podpis i lista załączników zgodna z dołączonymi (§ 1 pkt 6–7, § 1¹)

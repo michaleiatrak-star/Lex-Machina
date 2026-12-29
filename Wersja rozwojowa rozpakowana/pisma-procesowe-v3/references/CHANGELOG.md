@@ -1,5 +1,9 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.87 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+- 5.86 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
+- 5.85 (2026-12-29): Wymogi formalne każdego pisma: macierz § 2b (środki zaskarżenia KPC/PPSA/KPK, komornik, urzędy, organy podatkowe, wypowiedzenie umowy o pracę), ELI 2026-12-29
+- 5.84 (2026-12-29): Dane pierwszego pisma: kontrola osoba po osobie, adres i numer wpisu pełnomocnika w bloku stron, PESEL tylko powoda/wnioskodawcy, PPSA art. 46 i KPK art. 119 (ELI 2026-12-29)
 - 5.83 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
 - 5.82 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-14: fakt opisany w tekście raz, powtórzony tylko w tabeli, w innym miejscu odesłanie nazywające fakt; PNP-15: kiedy tabela (zdarzenia, przyznania, twierdzenia a akta, składniki żądania, role przeciwników)
 - 5.81 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-13: słowa i dokumenty przeciwnika przeciw niemu (przyznania, sprzeczności, obrona dowodząca przesłanki, dylemat, własna miara, powołane orzeczenie); test przed/po 13,4 → 14,3 z 16

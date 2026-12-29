@@ -119,6 +119,7 @@ brak i nie używa w zamian polskich. Dane spółki: `krajowe/portale.md`, „Cze
 | `JUR:oplaty-sprawy-karne` | `prawo-rwandyjskie/krajowe/oplaty.md` | opłaty sądowe, koszty, zwolnienia |
 | `JUR:oplaty-administracyjne-wieczystoksiegowe-kio` | `prawo-rwandyjskie/krajowe/oplaty.md` | opłaty sądowe, koszty, zwolnienia |
 | `JUR:oplaty-komornicze-skarbowe-notarialne` | `prawo-rwandyjskie/krajowe/oplaty.md` | opłaty sądowe, koszty, zwolnienia |
+| `JUR:wymogi-formalne-dokumentow` | `prawo-rwandyjskie/krajowe/umowy.md` | forma, elementy, umocowanie: kontrola przed redakcją |
 | `JUR:wymogi-formalne-pism` | `prawo-rwandyjskie/krajowe/pisma.md` | wymogi pisma, braki, nazwy stron, tryby, kontrola przed wysłaniem |
 | `JUR:braki-formalne` | `prawo-rwandyjskie/krajowe/pisma.md` | wymogi pisma, braki, nazwy stron, tryby, kontrola przed wysłaniem |
 | `JUR:wlasciwosc-sadow` | `rw-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-wlasciwosc-sadow.md` | właściwość rzeczowa, miejscowa i instancyjna |

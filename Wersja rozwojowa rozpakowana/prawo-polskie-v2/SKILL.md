@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.220"
+version: "6.224"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,11 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.220 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
+  Wersja bieżąca: 6.224 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+  6.223 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
+  6.222 (2026-12-29): Wymogi formalne każdego pisma: macierz § 2b (środki zaskarżenia KPC/PPSA/KPK, komornik, urzędy, organy podatkowe, wypowiedzenie umowy o pracę), ELI 2026-12-29
+  6.221 (2026-12-29): Dane pierwszego pisma: kontrola osoba po osobie, adres i numer wpisu pełnomocnika w bloku stron, PESEL tylko powoda/wnioskodawcy, PPSA art. 46 i KPK art. 119 (ELI 2026-12-29)
+  6.220 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
   6.219 (2026-12-27): Regulamin sklepu B2C: lista kompletności § 1a (zagrożenia, zamówienie, odstąpienie, niezgodność, Konto, opinie, dostępność)
   6.218 (2026-12-27): Konektor ISAP/ELI: „nie znaleziono” z api.sejm.gov.pl potwierdza drugi urzędowy host ELI (akt DU/1997/517 bywał uznany za nieistniejący); nagłówek strony dwóch aktów („Poz. 824 i 825”) nie wchodzi w treść przepisu
   6.217 (2026-12-27): Odczyt Dz.U. z lat 2000–2011: wielkie litery Ł, Ż, Ń, Ć, Ź i osobne kodowanie formularzy wklejonych w akt (DU/2001/81), ten sam kod co w aplikacji; wyszukiwanie frazy mimo końca wiersza i łącznej pisowni „nie”
@@ -21,10 +25,6 @@ changelog: |
   6.212 (2026-12-25): Łącznik EUR-Lex: ostrzeżenie o akcie uchylonym, który CELLAR oznacza jeszcze jako obowiązujący (dyrektywa 2008/48/WE od 20.11.2026, 85/374/EWG od 9.12.2026); tekst uchylonego aktu nie wychodzi bez ostrzeżenia
   6.211 (2026-12-25): Łącznik ISAP: indeks górny z druku PDF i uchylenie całego działu noweli (art. 576¹ k.c.); art. 385⁵ § 1¹ k.c. w audycie umów
   6.210 (2026-12-25): Nowe moduly: badania kliniczne (Dz.U. 2026 poz. 2) oraz egzamin osmoklasisty, matura i egzamin zawodowy; odsetki a wartosc przedmiotu sporu (art. 20 KPC); reforma farmaceutyczna UE 2026/2648 i 2026/2649; lacznik EUR-Lex: akt swiezo ogloszony nie jest uchylony, odczyt ze wszystkich kopii Cellar
-  6.209 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
-  6.208 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
-  6.207 (2026-12-24): Inspekcja 2026-12-24: SOP t.j. 2026/1761, 11 brakujących wierszy aktów, 2026/1123 art. 34–35 w rejestrze zmian
-  6.206 (2026-12-24): Klucze JUR:kwalifikator-karny i JUR:kontroler-kompletnosci, więc router podstawia moduł wybranego kraju
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

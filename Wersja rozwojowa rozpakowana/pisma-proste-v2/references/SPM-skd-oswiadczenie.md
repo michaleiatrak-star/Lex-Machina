@@ -13,6 +13,8 @@ skorzystaniu z sankcji kredytu darmowego (art. 45 u.k.k.), lub pyta o
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Oświadczenie o sankcji kredytu darmowego”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spm-skd-podstawy` (sekcja „SPM — Oświadczenie o Skorzystaniu z Sankcji Kredytu Darmowego (SKD) — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;

@@ -1,5 +1,7 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.79 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+- 1.78 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
 - 1.77 (2026-12-27): korekta umowy IT: odesłanie do dokładnej polskiej sekcji; w pakiecie Rwandy wpis BRAK opracowania
 - 1.76 (2026-12-27): Uwagi z ocen pism: najem w interesie wynajmującego, korekta umowy IT, numer rachunku i rekompensata w wezwaniu, sprzeciw SPA-7 (KC, KPC, PrAut, UTH, charakterystyka energetyczna; ELI 2026-12-27)
 - 1.75 (2026-12-27): Regulamin sklepu: lista kompletności § 1a przed oddaniem, pouczenie i formularz odstąpienia jako załączniki

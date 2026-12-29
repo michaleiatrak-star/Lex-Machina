@@ -14,6 +14,8 @@ umowa o pracę → `dr-04`.
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Odstąpienie od umowy”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spr-podstawy` (sekcja „SPR — Odstąpienie od umowy („zerwanie umowy”) — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;

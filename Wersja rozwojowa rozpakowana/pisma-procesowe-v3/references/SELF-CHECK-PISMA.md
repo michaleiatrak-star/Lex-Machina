@@ -160,6 +160,8 @@
   role i fakty z rejestr.json, nie ze streszczenia (RT-8).
 □ WYMOGI FORMALNE: macierz elementów pisma z `JUR:wymogi-formalne-pism` – sąd z wydziałem, strony z rolami
   i adresami, elementy pierwszego pisma, sygnatura, umocowanie pełnomocnika? Brak = nie generuję .docx.
+  Odhacz osoba po osobie (małoletni, przedstawiciel, pełnomocnik: adres i nr wpisu w bloku stron, nie w stopce);
+  środek zaskarżenia, dalsze pismo, inny tryb: wiersz § 2b tego modułu.
 □ FORMAL-VALIDATOR (checklists) — uruchomiony jako uzupełnienie HYBRID w W3.5?
 □ BLOK J MOD-WALIDACJA — twierdzenia o statusie aktów przeszły przez FSL/LSL?
 □ LEGAL-QUALITY-GATE (W3.6a Krok 2) — wynik PASS lub PASS-WITH-WARNING (nie FAIL)?

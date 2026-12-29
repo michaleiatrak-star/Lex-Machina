@@ -1,6 +1,6 @@
 ---
 name: pisma-proste-v2
-version: "2.53"
+version: "2.57"
 type: executive-pisma
 status: production
 description: "Proste pisma prawne i urzędowe: wezwania, wnioski, odpowiedzi i krótsze dokumenty; kompletność danych, aktualna weryfikacja prawa i walidacja przed wygenerowaniem pliku."
@@ -414,6 +414,8 @@ CHECKLISTA FINALNA (pisma proste)
 □ TYTUŁ PISMA       Spójny z treścią? WIELKIE LITERY?
 □ WYMOGI FORMALNE  Macierz elementów pisma z `JUR:wymogi-formalne-pism`: sąd+wydział, strony z rolami,
                     elementy pierwszego pisma, sygnatura, umocowanie pełnomocnika — każdy wiersz wypełniony?
+                    Pierwsze pismo: adres KAŻDEJ osoby, adres i nr wpisu pełnomocnika w bloku stron; brak = ⬛
+                    KAŻDE pismo (także do urzędu, komornika, prokuratury, środek zaskarżenia, pismo prywatne): wiersz § 2b
 □ PODPIS            Miejsce na podpis lub dane pełnomocnika?
 □ ZAŁĄCZNIKI        Wymienione i numerowane?
 □ M-FAKTY           Weryfikacja faktyczna wykonana? Raport wyświetlony?

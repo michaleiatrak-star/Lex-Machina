@@ -13,6 +13,8 @@ z art. 11 ust. 10 u.o.p.l. → `pisma-procesowe-v3`; analiza postanowień umowy 
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wypowiedzenie umowy”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spn-podstawy` (sekcja „SPN — podstawy i terminy wypowiedzenia umów (prawo polskie)”)
 
 Przepisy i terminy wypowiedzenia (KC, u.o.p.l., ustawy szczególne), kolizja reżimów najmu lokalu mieszkalnego,

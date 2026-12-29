@@ -6,6 +6,8 @@ zaniechanie) w toku postępowania egzekucyjnego. Termin zawity: **tydzień
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Skarga na czynność komornika”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 767 §1 KPC** — skarga na czynności komornika (i na zaniechanie)
