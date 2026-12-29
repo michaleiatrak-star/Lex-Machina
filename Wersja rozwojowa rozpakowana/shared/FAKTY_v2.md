@@ -83,6 +83,25 @@ KROK F1A — WSTĘPNA KLASYFIKACJA FSL (nowość v2.0)
   Twierdzenia FSL-B o statusie aktów → OBOWIĄZKOWO do LSL (F0.2)
   Twierdzenia bez żadnego źródła → ⛔ FIKCJA
 
+KROK F1B — DOKUMENT USTANAWIAJĄCY, NIE STRESZCZAJĄCY (kwoty, daty, ilości, nazwy; każda sprawa)
+  Klasa dokumentu: (a) źródłowy (umowa, faktura, oferta, protokół, zestawienie, wyciąg),
+  (b) pismo drugiej strony, (c) pismo własne. Pismo (b) i (c) nie dowodzi kwoty, daty, ilości ani
+  nazwy dokumentu, który tylko powtarza; jest źródłem wyłącznie własnych twierdzeń i żądań.
+  M-1  Przy każdej kwocie, dacie i ilości wskaż dokument (a), który ją ustanawia. Gdy go nie ma:
+       „znane wyłącznie z pisma [które]”.
+  M-2  Nazwę, numer i datę dokumentu przepisz z jego nagłówka. Inny opis w piśmie (np. „kosztorys”
+       zamiast „oferta”) zgłoś jako rozbieżność.
+  M-3  Udokumentowana ilość bez ceny → pozycja żądania: ilość × cena z [wskazany dokument] = ⬛ zł.
+       Nie odkładaj jej do roszczeń przyszłych.
+  M-4  Przegląd odwrotny przed oddaniem wykazu roszczeń, rozliczenia lub tabeli dowodów: każdy
+       dokument (a) z akt trafia do pozycji wykazu albo na listę „niewykorzystane — powód”.
+  M-5  Cudzysłów tylko dla dosłownego cytatu; formuły i parafrazy bez cudzysłowu. Sumę oznacz jako
+       obliczenie i pokaż składniki.
+  M-6  Zanim zostawisz pole ⬛, przeszukaj wszystkie dokumenty sprawy, także te powołane do innej
+       pozycji. Weź wartość właściwą dla osoby, okresu i zakresu (aneks przed umową, rachunek
+       z tego okresu); dwie możliwe wartości pokaż obie. Danej nie ma → ⬛ z nazwą dokumentu,
+       z którego ją wziąć.
+
 KROK F2 — PRZYPISANIE DO ŹRÓDŁA
   Dla każdego twierdzenia z F1 przypisz jedno z oznaczeń:
   [✅ WPROST]         — identyczne lub synonimiczne z materiałem źródłowym
