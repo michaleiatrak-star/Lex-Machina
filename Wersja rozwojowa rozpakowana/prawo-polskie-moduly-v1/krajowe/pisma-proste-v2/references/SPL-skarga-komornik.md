@@ -74,7 +74,7 @@ komornikowi**, nie wysyła bezpośrednio do sądu.
 
 [Imię i nazwisko / Nazwa firmy skarżącego]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         Komornik Sądowy przy Sądzie Rejonowym
                         w [miejscowość]

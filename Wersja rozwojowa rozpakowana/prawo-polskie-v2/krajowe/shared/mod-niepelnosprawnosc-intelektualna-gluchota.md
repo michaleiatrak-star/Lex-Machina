@@ -384,10 +384,10 @@ Organ przyznający: ZUS (wniosek WYŁĄCZNIE elektronicznie — eZUS, dawniej PU
 Organ ustalający punkty: WZON (Wojewódzki Zespół ds. Orzekania o NP)
   → wniosek do WZON: papierowy lub elektroniczny + kwestionariusz samooceny
   → decyzja WZON: do 3 miesięcy; ważna na okres orzeczenia, max 7 lat
-  → od decyzji WZON najpierw wniosek o PONOWNE ROZPATRZENIE do WZON w 14 dni od doręczenia (art. 6b[5] ust. 5)
+  → od decyzji WZON najpierw wniosek o PONOWNE ROZPATRZENIE do WZON w 14 dni od doręczenia (art. 6b⁵ ust. 5)
   → następnie odwołanie: do sądu pracy i ubezpieczeń społecznych, NIE do WSA
     (art. 6c ust. 8 ustawy o rehabilitacji, t.j. Dz.U. 2026 poz. 884); wnosi się do WZON
-    w terminie miesiąca od doręczenia (art. 477^9 § 1 KPC)
+    w terminie miesiąca od doręczenia (art. 477⁹ § 1 KPC)
 
 web_search: "świadczenie wspierające kwoty 2025 2026 aktualne tabela"
 ```

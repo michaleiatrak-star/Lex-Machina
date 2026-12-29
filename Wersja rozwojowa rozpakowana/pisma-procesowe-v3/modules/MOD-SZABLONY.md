@@ -9,7 +9,7 @@
 Przed napisaniem pisma:
 1. Zidentyfikuj typ pisma → wybierz szablon SZ1–SZ8
 2. Jeśli brakuje danych → zapytaj max. 3 pytaniami:
-   - Pełne dane strony powodowej i pozwanej (imię, nazwisko/nazwa, adres, PESEL/NIP)
+   - Pełne dane strony powodowej i pozwanej (imię, nazwisko/nazwa, adres, NIP lub KRS; PESEL wnoszącego tylko w pierwszym piśmie w sprawie: `JUR:shared-walidacja-wymogi-kpc`)
    - Sygnatura akt (jeśli sprawa w toku)
    - Wartość przedmiotu sporu (jeśli pismo majątkowe)
 3. Sprawdź właściwość sądu (SR/SO + miejscowość)
@@ -48,13 +48,13 @@ Sygn. akt: [sygnatura lub „—" jeśli nowe postępowanie]
 Powód / Wnioskodawca / Oskarżyciel prywatny / Zawiadamiający:
 [Imię Nazwisko / Pełna nazwa]
 [Adres zamieszkania / siedziby]
-[PESEL / NIP / KRS / REGON]
+[NIP / KRS / REGON; PESEL osoby fizycznej tylko w pierwszym piśmie wszczynającym sprawę albo gdy żąda go przepis szczególny]
 [Pełnomocnik: dane — jeśli dotyczy]
 
 Pozwany / Uczestnik / Oskarżony / Podejrzany:
 [Imię Nazwisko / Pełna nazwa]
 [Adres]
-[PESEL / NIP / KRS — jeśli znane]
+[NIP / KRS — jeśli znane; PESEL tylko, gdy wymaga go przepis]
 ```
 
 ---

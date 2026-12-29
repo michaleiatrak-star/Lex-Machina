@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-moduly-v1
-version: "1.25"
+version: "1.27"
 type: library
 entrypoint: SKILL.md
 compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"
@@ -9,7 +9,9 @@ dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.25 (2026-12-27): Uwagi z ocen pism: najem w interesie wynajmującego, korekta umowy IT, numer rachunku i rekompensata w wezwaniu, sprzeciw SPA-7 (KC, KPC, PrAut, UTH, charakterystyka energetyczna; ELI 2026-12-27)
+  Wersja bieżąca: 1.27 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
+  1.26 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
+  1.25 (2026-12-27): Uwagi z ocen pism: najem w interesie wynajmującego, korekta umowy IT, numer rachunku i rekompensata w wezwaniu, sprzeciw SPA-7 (KC, KPC, PrAut, UTH, charakterystyka energetyczna; ELI 2026-12-27)
   1.24 (2026-12-27): SPA-sprzeciw: reguły układania zarzutów SPA-1…SPA-6 (zarzut do każdej części żądania, zarzuty ewentualne bez przyznania, fakty sporne, przedawnienie od rodzaju umowy, wykazany termin; KC, KPC; ELI 2026-12-27)
   1.23 (2026-12-27): ZADANIA-UBOCZNE: wymagalność każdego roszczenia, dokument w posiadaniu pozwanego, zarzuty przeciwnika uprzedzane w pozwie, termin 60 dni zamiast umownego (KC, KPC, UTH; ELI 2026-12-27)
   1.18 (2026-12-27): Sprzeciw od nakazu zapłaty: koncentracja dowodów przedsiębiorcy w sporze z konsumentem (art. 458¹⁴–458¹⁵ KPC), stwierdzenie utraty mocy nakazu (art. 505 § 3); najem komercyjny w interesie wynajmującego: podstawy KC, KPC, KRO
@@ -21,8 +23,6 @@ changelog: |
   1.12 (2026-12-25): Nowe moduly: badania kliniczne (Dz.U. 2026 poz. 2) oraz egzamin osmoklasisty, matura i egzamin zawodowy; odsetki a wartosc przedmiotu sporu (art. 20 KPC); reforma farmaceutyczna UE 2026/2648 i 2026/2649; lacznik EUR-Lex: akt swiezo ogloszony nie jest uchylony, odczyt ze wszystkich kopii Cellar
   1.11 (2026-12-24): Pełny przegląd przepisów z ELI (moduły, mapy, routing, dobór prawa)
   1.10 (2026-12-23): Inspekcja całości prawa polskiego (umowy, pisma, terminy, opłaty, definicje, przewodniki): przepisy, terminy, kwoty i wzory sprawdzone w ELI i orzeczeniach
-  1.9 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
-  Starsze wersje: references/CHANGELOG.md
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`.

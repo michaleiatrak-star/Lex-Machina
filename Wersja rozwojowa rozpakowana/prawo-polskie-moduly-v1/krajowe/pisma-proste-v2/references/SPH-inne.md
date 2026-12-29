@@ -33,7 +33,7 @@ dla utrzymania siebie i rodziny (art. 102 ust. 1 KSCU).*
 ## DANE WYMAGANE (z M2-intake.md)
 
 ```
-□ Imię i nazwisko wnioskodawcy, adres, PESEL
+□ Imię i nazwisko wnioskodawcy, adres; PESEL lub NIP tylko, gdy to pierwsze pismo w sprawie (art. 126 § 2 pkt 2 KPC)
 □ Nazwa sądu i wydział, sygnatura sprawy (jeśli postępowanie w toku)
 □ Zakres wniosku: całkowite / częściowe zwolnienie
 □ Dochód miesięczny netto (wnioskodawca i osoby wspólnie zamieszkałe)
@@ -52,7 +52,7 @@ dla utrzymania siebie i rodziny (art. 102 ust. 1 KSCU).*
 
 [Imię i nazwisko Wnioskodawcy]
 [Adres]
-[PESEL: XXXXXXXXXXX]
+[PESEL: XXXXXXXXXXX — tylko w pierwszym piśmie w sprawie]
 
                         [Nazwa Sądu]
                         [Wydział]
@@ -151,7 +151,7 @@ i chce go przywrócić (art. 168 KPC).*
 ## DANE WYMAGANE (z M2-intake.md)
 
 ```
-□ Imię i nazwisko wnioskodawcy, adres, PESEL lub NIP
+□ Imię i nazwisko wnioskodawcy, adres (firma: + NIP)
 □ Nazwa sądu, wydział, sygnatura sprawy
 □ Czynność procesowa, której termin uchybiono (np. wniosek o uzasadnienie,
   sprzeciw, apelacja)
@@ -187,7 +187,7 @@ i chce go przywrócić (art. 168 KPC).*
 
 [Imię i nazwisko / Nazwa firmy Wnioskodawcy]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         [Nazwa Sądu]
                         [Wydział]
@@ -304,7 +304,7 @@ zakończonej sprawy sądowej (art. 9 §1 KPC).*
 
 [Imię i nazwisko / Nazwa firmy Wnioskodawcy]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         [Nazwa Sądu]
                         [Wydział]
@@ -374,7 +374,7 @@ komornika (art. 139¹ KPC) jest warunkiem skuteczności doręczenia.*
 ## DANE WYMAGANE (z M2-intake.md)
 
 ```
-□ Dane wnioskodawcy (imię i nazwisko / firma, adres, PESEL/NIP)
+□ Dane wnioskodawcy (imię i nazwisko / firma, adres, NIP firmy)
 □ Sygnatura sprawy
 □ Opis bezskutecznego doręczenia (daty awizo, nazwa sądu, pismo)
 □ Znany adres pozwanego (aktualny lub ostatni znany)
@@ -391,7 +391,7 @@ komornika (art. 139¹ KPC) jest warunkiem skuteczności doręczenia.*
 
 [Imię i nazwisko / Nazwa firmy Wnioskodawcy]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         Komornik Sądowy przy Sądzie Rejonowym
                         w [miejscowość] [imię i nazwisko]
@@ -485,7 +485,7 @@ w terminie z art. 480² §2 KPC (SPA-sprzeciw.md).*
 ## DANE WYMAGANE (z M2-intake.md)
 
 ```
-□ Imię i nazwisko / firma skarżącego (strona wnosząca skargę), adres, PESEL/NIP
+□ Imię i nazwisko / firma skarżącego (strona wnosząca skargę), adres (firma: + NIP)
 □ Nazwa sądu, wydział, sygnatura sprawy
 □ Rodzaj orzeczenia referendarza (postanowienie o kosztach / inne postanowienie / zarządzenie)
 □ Data doręczenia orzeczenia (wyznacza termin 7-dniowy)
@@ -502,7 +502,7 @@ w terminie z art. 480² §2 KPC (SPA-sprzeciw.md).*
 
 [Imię i nazwisko / Nazwa firmy Skarżącego]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         [Nazwa Sądu]
                         [Wydział]

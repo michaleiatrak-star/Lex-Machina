@@ -43,11 +43,11 @@ Użytkownik może pisać starym lub potocznym terminem. Przetłumacz go na obecn
 |---|---|---|---|
 | rękojmia przy zakupie towaru przez konsumenta | brak zgodności towaru z umową (do tych umów nie stosuje się przepisów KC o rękojmi) | 2023-01-01 | art. 43a ust. 1 u.p.k., Dz.U. 2022 poz. 2337 |
 | rękojmia za treść/usługę cyfrową (konsument) | zgodność treści/usługi cyfrowej z umową, rozdz. 5b u.p.k. | 2023-01-01 | art. 43h i n. u.p.k. |
-| telepraca | praca zdalna (art. 67^18 i n. KP) | 2023-04-07 | Dz.U. 2023 poz. 240 |
-| umowa leasingu „na piśmie pod rygorem nieważności” | forma dokumentowa | 2025-07-13 | art. 709^2 KC, Dz.U. 2025 poz. 769 |
-| sprzeciw inwestora wobec podwykonawcy „w terminie z umowy” | najpóźniej 30 dni od doręczenia zgłoszenia, także dla umów wcześniejszych | 2025-12-04 | art. 647^1 § 1^1 KC, Dz.U. 2025 poz. 1508 |
-| „JDG jest zawsze przedsiębiorcą” / przedsiębiorca na prawach konsumenta | oświadczenie o zawodowym (lub nie) charakterze umowy, bez warunku zawarcia | 2025-11-27 | art. 385^5 § 1^1 KC, Dz.U. 2025 poz. 1172 |
-| umowa śmieciowa, „B2B zamiast etatu” | umowa zlecenia / o dzieło / o świadczenie usług; test art. 22 § 1^1 KP; decyzja inspektora PIP stwierdzająca stosunek pracy | 2026-07-08 (PIP) | Dz.U. 2026 poz. 473 |
+| telepraca | praca zdalna (art. 67¹⁸ i n. KP) | 2023-04-07 | Dz.U. 2023 poz. 240 |
+| umowa leasingu „na piśmie pod rygorem nieważności” | forma dokumentowa | 2025-07-13 | art. 709² KC, Dz.U. 2025 poz. 769 |
+| sprzeciw inwestora wobec podwykonawcy „w terminie z umowy” | najpóźniej 30 dni od doręczenia zgłoszenia, także dla umów wcześniejszych | 2025-12-04 | art. 647¹ § 1¹ KC, Dz.U. 2025 poz. 1508 |
+| „JDG jest zawsze przedsiębiorcą” / przedsiębiorca na prawach konsumenta | oświadczenie o zawodowym (lub nie) charakterze umowy, bez warunku zawarcia | 2025-11-27 | art. 385⁵ § 1¹ KC, Dz.U. 2025 poz. 1172 |
+| umowa śmieciowa, „B2B zamiast etatu” | umowa zlecenia / o dzieło / o świadczenie usług; test art. 22 § 1¹ KP; decyzja inspektora PIP stwierdzająca stosunek pracy | 2026-07-08 (PIP) | Dz.U. 2026 poz. 473 |
 | układ zbiorowy z działu XI KP | ustawa o układach zbiorowych pracy i porozumieniach zbiorowych | 2025-12-13 | Dz.U. 2025 poz. 1661 |
 | ustawa o promocji zatrudnienia, urząd pracy | ustawa o rynku pracy i służbach zatrudnienia | 2025 | Dz.U. 2025 poz. 620; t.j. Dz.U. 2026 poz. 1575 |
 | Prawo telekomunikacyjne | Prawo komunikacji elektronicznej | 2024-11-10 | Dz.U. 2024 poz. 1221 |
@@ -68,7 +68,7 @@ praca zdalna i trzeźwość (2023); work-life balance i przejrzyste warunki (202
 L4 a praca zarobkowa (2026-04-13 / 2027-01-01); rynek pracy, cudzoziemcy (2025); urlop dla rodziców wcześniaków (2025); płaca minimalna
 2026 i 2027; PPK; zakaz konkurencji bez zmian; luka płacowa (dyrektywa 2023/970) — PROJEKT; oskładkowanie zleceń — brak ustawy.
 
-**B2B, spółki, podatki w umowach** → `JUR:umowy-zmiany-b2b`: leasing w formie dokumentowej (2025-07-13); art. 647^1 KC (2025-12-04);
+**B2B, spółki, podatki w umowach** → `JUR:umowy-zmiany-b2b`: leasing w formie dokumentowej (2025-07-13); art. 647¹ KC (2025-12-04);
 przedsiębiorca na prawach konsumenta (2025-11-27); terminy zapłaty i odsetki (stan i stawki); KSeF (2026–2027); biała lista a koszt
 podatkowy (2027-01-01); e-Doręczenia; KSH — forma dokumentowa pełnomocnictw i zawiadomień (2026-12-03), rejestry akcjonariuszy
 (2027-02-18), prawo holdingowe; restrukturyzacja — wierzyciele zabezpieczeni, cram-down (2025-08-23); fundacja rodzinna (2027);

@@ -41,7 +41,7 @@ wyrok doręcza się z urzędu — od dnia doręczenia (§2).*
 
 ```
 □ Imię i nazwisko / firma wnioskodawcy (strona wnosząca)
-□ Adres wnioskodawcy + PESEL lub NIP
+□ Adres wnioskodawcy (firma: + NIP)
 □ Nazwa sądu i wydział
 □ Sygnatura sprawy
 □ Data ogłoszenia wyroku (wyznacza termin tygodniowy — art. 328 §1 KPC)
@@ -59,7 +59,7 @@ wyrok doręcza się z urzędu — od dnia doręczenia (§2).*
 
 [Imię i nazwisko / Nazwa firmy Wnioskodawcy]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         [Nazwa Sądu]
                         [Wydział]
@@ -156,7 +156,7 @@ Typowe uzasadnienie interesu prawnego:
 
 ```
 □ Imię i nazwisko / firma wnioskodawcy (wierzyciela)
-□ Adres + PESEL lub NIP
+□ Adres; PESEL lub NIP tylko, gdy to pierwsze pismo w sprawie (art. 126 § 2 pkt 2 KPC)
 □ Dane obowiązanego (dłużnika) — imię i nazwisko / firma, adres
 □ Roszczenie do zabezpieczenia (kwota lub opis niepieniężnego)
 □ Suma zabezpieczenia — obowiązkowa przy roszczeniu pieniężnym (art. 736 §1 pkt 1 i §3 KPC)
@@ -190,7 +190,7 @@ Typowe uzasadnienie interesu prawnego:
 
 [Imię i nazwisko / Nazwa firmy Wnioskodawcy / Uprawnionego]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX — tylko w pierwszym piśmie w sprawie]
 
                         [Nazwa Sądu]
                         [Wydział Cywilny]

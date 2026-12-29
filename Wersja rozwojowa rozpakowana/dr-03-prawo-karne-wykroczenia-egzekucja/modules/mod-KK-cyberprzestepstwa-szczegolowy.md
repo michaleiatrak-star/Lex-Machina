@@ -15,7 +15,7 @@ Przedawnienie karalności (art. 101 KK) — zależne od zagrożenia:
   Po wszczęciu w tym okresie (art. 102 §1): +10 lat dla przestępstw z art. 101 §1, +5 lat dla pozostałych (prywatnoskargowych)
 Zawiadomienie o przestępstwie:    brak terminu zawitego (ale jak najszybciej)
 Zabezpieczenie dowodów cyfrowych: NATYCHMIAST — dane mogą być usunięte w godzinach
-Pozew cywilny (dobra osobiste):   art. 442_1 KC — 3 lata od dnia, w którym poszkodowany dowiedział się ALBO przy należytej staranności MÓGŁ się dowiedzieć o szkodzie I o osobie obowiązanej, max 10 lat od zdarzenia; szkoda ze zbrodni lub występku — 20 lat od popełnienia (§ 2); art. 118 KC — 6 lat (ogólny termin; ⛔ art. 117 § 1 mówi tylko, ŻE roszczenia majątkowe się przedawniają — korekta 2026-09-16f)
+Pozew cywilny (dobra osobiste):   art. 442¹ KC — 3 lata od dnia, w którym poszkodowany dowiedział się ALBO przy należytej staranności MÓGŁ się dowiedzieć o szkodzie I o osobie obowiązanej, max 10 lat od zdarzenia; szkoda ze zbrodni lub występku — 20 lat od popełnienia (§ 2); art. 118 KC — 6 lat (ogólny termin; ⛔ art. 117 § 1 mówi tylko, ŻE roszczenia majątkowe się przedawniają — korekta 2026-09-16f)
 ```
 
 ## FAZA 0 — INTAKE

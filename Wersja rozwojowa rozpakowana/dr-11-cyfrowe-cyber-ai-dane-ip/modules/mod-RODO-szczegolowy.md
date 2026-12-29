@@ -46,7 +46,7 @@ A. SKARGA DO PREZESA UODO
    WSA → NSA (kasacja)
 
 B. POZEW CYWILNY O ODSZKODOWANIE (art. 82 RODO)
-   ↓ ZAWSZE sąd okręgowy, bez względu na wartość (art. 17 pkt 4^5 KPC: roszczenia z naruszenia praw
+   ↓ ZAWSZE sąd okręgowy, bez względu na wartość (art. 17 pkt 4⁵ KPC: roszczenia z naruszenia praw
      z przepisów o ochronie danych osobowych); w zakresie nieuregulowanym RODO — KC (art. 92 u.o.d.o.)
      (ELI 2026-12-03; wcześniej „SR do 100 000 zł” — zgł. #168)
    Można wnieść obok A, ale sprawa przed Prezesem UODO o to samo naruszenie zawiesza proces (art. 95 u.o.d.o.)

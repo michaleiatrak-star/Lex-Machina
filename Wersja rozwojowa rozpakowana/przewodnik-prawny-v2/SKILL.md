@@ -1,6 +1,6 @@
 ---
 name: przewodnik-prawny-v2
-version: "2.15"
+version: "2.17"
 type: ux-guide
 status: production
 description: "Przewodnik prawny i fallback routera: pomaga zidentyfikować problem, właściwą ścieżkę postępowania, potrzebne dokumenty i kolejny specjalistyczny skill."
@@ -10,7 +10,9 @@ dependencies:
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_document_and_interactive_ui"
 changelog: |
-  Wersja bieżąca: 2.15 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
+  Wersja bieżąca: 2.17 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
+  2.16 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
+  2.15 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
   2.14 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
   2.13 (2026-12-03): Zgł. #168 (błędy merytoryczne 2.0.0, 41 pozycji) zweryfikowane w ELI/EUR-Lex i poprawione: Pzp (art. 140/144, 209/301, 189/297, brak art. 131a — art. 7 pkt 36, art. 108/109, 226 pkt 19, 458, 222, 163, 552, ust. zamiast §, 613, 620-621, 462/464, 449-453, prekluzja KIO od 13.03.2026), fundusze UE (kasacja 14 dni art. 74 UZRFE, de minimis rolnictwo 50 000 EUR 1408/2013), PPP/koncesja t.j., skarga na uchwałę JST bez wezwania (art. 53 § 2a, 54 § 1 PPSA, art. 94 USG), konsul/MSZ art. 52 § 3 zd. 2, UDIP odwołanie, e-Doręczenia art. 155, RODO zawsze SO, KPC próg 100 000 zł, zarzuty miesiąc, ZUS miesiąc, opłata od apelacji, klauzula 50 zł, ryczałt, BIG, interpretacja 30 dni, odsetki maksymalne, NIK art. 62, KSC 2026/20+252 (24 h/72 h/miesiąc); EUR-Lex: tekst pierwotny przy 404 konsolidacji
   2.12 (2026-10-10b, AUDYT-2026-10-10b): Katalog wyjściowy hosta zamiast stałej ścieżki /mnt/user-data.
@@ -618,12 +620,12 @@ Zostało Ci: [X] dni.
 
 TERMINY (weryfikuj online przed podaniem):
 - Sprzeciw od nakazu zapłaty: 14 dni od doręczenia
-- Zarzuty od nakazu (postęp. nakazowe): miesiąc od doręczenia (w Polsce i w UE), 3 miesiące poza UE — art. 480^2 § 2 pkt 3–4 KPC
+- Zarzuty od nakazu (postęp. nakazowe): miesiąc od doręczenia (w Polsce i w UE), 3 miesiące poza UE — art. 480² § 2 pkt 3–4 KPC
 - Wniosek o uzasadnienie wyroku: 7 dni od ogłoszenia
 - Apelacja: 14 dni od doręczenia uzasadnienia
 - Odwołanie sąd pracy: 21 dni
 - Zażalenie: 7 dni od doręczenia postanowienia
-- Odwołanie ZUS: miesiąc od doręczenia decyzji (art. 477^9 § 1 KPC)
+- Odwołanie ZUS: miesiąc od doręczenia decyzji (art. 477⁹ § 1 KPC)
 - Odwołanie administracyjne (KPA): 14 dni
 ```
 

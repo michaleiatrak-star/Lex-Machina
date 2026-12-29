@@ -69,7 +69,7 @@ Na podstawie typu pisma — czy użytkownik nie pominął:
 □ Reakcji drugiej strony (odpowiedź, milczenie, odmowa)?
 □ Dat kluczowych dla terminów lub odsetek?
 □ Wartości przedmiotu sporu / kwot składowych?
-□ Danych identyfikacyjnych stron (PESEL, NIP, KRS, adres)?
+□ Danych identyfikacyjnych stron (adres, NIP, KRS; PESEL tylko, gdy wymaga go przepis lub formularz — brak zbędnego PESEL to nie luka)?
 □ Tytułu prawnego (umowy, decyzji, wyroku będącego podstawą)?
 ```
 

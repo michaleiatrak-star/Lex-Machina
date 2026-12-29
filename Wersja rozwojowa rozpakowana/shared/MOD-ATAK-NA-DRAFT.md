@@ -262,7 +262,7 @@ W2.4 MOD-ATAK-NA-DRAFT  ← TEN MODUŁ
 
 ```
 ATAK-TYP-01: "Zmiana podmiotowa pracodawcy przerywa ciągłość umów"
-  → Kontratak: art. 23(1) KP / nadużycie prawa art. 8 KP / błąd KRS po stronie pracodawcy
+  → Kontratak: art. 23¹ KP / nadużycie prawa art. 8 KP / błąd KRS po stronie pracodawcy
 
 ATAK-TYP-02: "Brak czynnego zgłoszenia gotowości do pracy"
   → Kontratak: korespondencja z organem reprezentacji + judykatura SN o formie zgłoszenia

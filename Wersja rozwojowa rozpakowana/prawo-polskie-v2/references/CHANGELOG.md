@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.220 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
 - 6.219 (2026-12-27): Regulamin sklepu B2C: lista kompletności (zagrożenia, zamówienie, odstąpienie z pouczeniem i funkcją online, niezgodność, Konto, opinie i DSA, dostępność); ELI i EUR-Lex 2026-12-27
 - 6.218 (2026-12-27): Konektor ISAP/ELI: „nie znaleziono” z api.sejm.gov.pl potwierdza drugi urzędowy host ELI (akt DU/1997/517 bywał uznany za nieistniejący); nagłówek strony dwóch aktów („Poz. 824 i 825”) nie wchodzi w treść przepisu
 - 6.217 (2026-12-27): Odczyt Dz.U. z lat 2000–2011: wielkie litery Ł, Ż, Ń, Ć, Ź i osobne kodowanie formularzy wklejonych w akt (DU/2001/81), ten sam kod co w aplikacji; wyszukiwanie frazy mimo końca wiersza i łącznej pisowni „nie”

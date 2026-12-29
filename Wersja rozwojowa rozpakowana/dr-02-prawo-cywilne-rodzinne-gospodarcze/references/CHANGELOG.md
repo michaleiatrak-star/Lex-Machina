@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.182 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
 - 3.181 (2026-12-27): Sprawy rodzinne: zespół OZSS (co najmniej dwóch specjalistów), poprawione odesłania do świadków i mediacji
 - 3.180 (2026-12-27): Sprzeciw: przelew stwierdzony pismem, przedawnienie wobec konsumenta z ustawy, rozprawa w nieobecności strony w sprzeciwie od nakazu (art. 511, 117, 120 KC, art. 209 KPC)
 - 3.179 (2026-12-27): Sprzeciw od nakazu zapłaty: koncentracja dowodów przedsiębiorcy w sporze z konsumentem (art. 458¹⁴–458¹⁵ KPC), stwierdzenie utraty mocy nakazu (art. 505 § 3)

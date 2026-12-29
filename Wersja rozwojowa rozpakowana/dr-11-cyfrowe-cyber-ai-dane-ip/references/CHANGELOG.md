@@ -1,5 +1,6 @@
 # CHANGELOG — dr-11-cyfrowe-cyber-ai-dane-ip
 
+- 3.69 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
 - 3.68 (2026-12-27): EUCS: projekt, nie akt obowiązujący; poprawiony nagłówek modułu KSC/NIS2
 - 3.67 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 3.66 (2026-12-23): Zakończenie przeglądu modułów DR: emerytury pomostowe (art. 5-11, 49), milczące umorzenie, nieważność decyzji, CRA, EES, TSUE C-396/24, sąd okręgowy w sprawach RODO, dostępność, PANA

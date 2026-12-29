@@ -28,7 +28,7 @@ lub EPU). Termin: **2 tygodnie** od doręczenia nakazu przy doręczeniu w kraju,
 
 ```
 □ Imię i nazwisko / firma pozwanego (wnioskodawcy sprzeciwu)
-□ Adres pozwanego + PESEL lub NIP
+□ Adres pozwanego (firma: + NIP)
 □ Nazwa sądu i wydział
 □ Sygnatura nakazu zapłaty
 □ Data doręczenia nakazu (wyznacza termin: 2 tygodnie w kraju, miesiąc w UE poza krajem, 3 miesiące poza UE)
@@ -46,7 +46,7 @@ lub EPU). Termin: **2 tygodnie** od doręczenia nakazu przy doręczeniu w kraju,
 
 [Imię i nazwisko / Nazwa firmy Pozwanego]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         [Nazwa Sądu]
                         [Wydział]

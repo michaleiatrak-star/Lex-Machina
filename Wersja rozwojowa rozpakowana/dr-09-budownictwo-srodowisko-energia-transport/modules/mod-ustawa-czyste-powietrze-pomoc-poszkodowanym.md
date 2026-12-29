@@ -27,12 +27,12 @@ czasowy umowy (art. 1 ust. 2–3). Warunki samego programu — regulamin NFOŚiG
 
 | Przepis | Forma | Przesłanka i skutek |
 |---|---|---|
-| art. 4 ust. 1–8 | zawieszenie spłaty | **na wniosek, obligatoryjnie**: wszczęte postępowanie karne o przestępstwo na szkodę beneficjenta związane z umową; wniosek do WFOŚiGW (dane, oznaczenie umowy, dokument o wszczęciu postępowania; spadkobierca — oświadczenie o nabyciu spadku); skutek z dniem doręczenia kompletnego wniosku; trwa do prawomocnego zakończenia postępowania karnego |
+| art. 4 ust. 1–8 | zawieszenie spłaty | **na wniosek, obligatoryjnie**: wszczęte postępowanie karne o przestępstwo na szkodę beneficjenta związane z umową; wniosek do WFOŚiGW (imię i nazwisko, adres i **PESEL** — ust. 4 pkt 1, oznaczenie umowy, dokument o wszczęciu postępowania; spadkobierca — oświadczenie o nabyciu spadku); skutek z dniem doręczenia kompletnego wniosku; trwa do prawomocnego zakończenia postępowania karnego |
 | art. 4 ust. 9 | tymczasowe wstrzymanie dochodzenia | **fakultatywne**: fundusz wie o zawiadomieniu o przestępstwie; do wniosku z ust. 4–6 albo do odmowy wszczęcia |
 | art. 4 ust. 10 | — | odsetki biegną; okres zawieszenia i wstrzymania **nie biegnie przedawnienie** roszczeń funduszu |
 | art. 5 ust. 1–2 | wyłączenie odpowiedzialności **z mocy prawa** | prawomocne skazanie wykonawcy lub osoby trzeciej, orzeczenie wobec podmiotu zbiorowego (u.o.p.z.), warunkowe umorzenie albo umorzenie z art. 31 § 1 KK — gdy przestępstwo spowodowało niewykonanie umowy |
 | art. 5 ust. 3 | — | tylko w części, której beneficjent nie odzyskał od wykonawcy; kwotę odzyskaną później oddaje funduszowi w 30 dni od wpływu |
-| art. 7 | umorzenie, raty, odroczenie | **fakultatywne**, subsydiarne (gdy formy z art. 3 ust. 1 pkt 1–3 nie są skuteczne), trudna sytuacja życiowa; raty/odroczenie — względy społeczne lub gospodarcze; umorzenie — spłata oznaczałaby nadmierny uszczerbek; wniosek z dochodami i kosztami z 6 miesięcy i oświadczeniem pod rygorem karnym (klauzula); rozstrzyga zarząd WFOŚiGW, forma pisemna, **na podstawie prawa cywilnego** (nie decyzja administracyjna) |
+| art. 7 | umorzenie, raty, odroczenie | **fakultatywne**, subsydiarne (gdy formy z art. 3 ust. 1 pkt 1–3 nie są skuteczne), trudna sytuacja życiowa; raty/odroczenie — względy społeczne lub gospodarcze; umorzenie — spłata oznaczałaby nadmierny uszczerbek; wniosek z numerem **PESEL** (ust. 2 pkt 1), według wzoru ministra (ust. 7), z dochodami i kosztami z 6 miesięcy i oświadczeniem pod rygorem karnym (klauzula); rozstrzyga zarząd WFOŚiGW, forma pisemna, **na podstawie prawa cywilnego** (nie decyzja administracyjna) |
 
 ## 3. SKUTKI DODATKOWE
 

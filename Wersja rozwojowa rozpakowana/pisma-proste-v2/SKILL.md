@@ -1,6 +1,6 @@
 ---
 name: pisma-proste-v2
-version: "2.51"
+version: "2.53"
 type: executive-pisma
 status: production
 description: "Proste pisma prawne i urzędowe: wezwania, wnioski, odpowiedzi i krótsze dokumenty; kompletność danych, aktualna weryfikacja prawa i walidacja przed wygenerowaniem pliku."
@@ -202,7 +202,7 @@ Przed redagowaniem ustal (patrz references/M2-intake.md — szczegóły):
 □ TYP PISMA:    [sprzeciw / klauzula / egzekucja / wezwanie / zawezwanie / inne]
 □ SĄD / ORGAN:  [nazwa sądu, wydział, miejscowość]
 □ SYGNATURA:    [jeśli dotyczy istniejącego postępowania]
-□ STRONY:       [wnioskodawca/powód — imię, nazwisko/firma, adres, PESEL/NIP]
+□ STRONY:       [wnioskodawca/powód — imię, nazwisko/firma, adres, NIP firmy; PESEL tylko, gdy wymagany (M2-intake)]
                 [pozwany/dłużnik — dane + adres do doręczeń]
 □ KWOTA:        [wartość przedmiotu + odsetki + koszty, jeśli dotyczy]
 □ PODSTAWA:     [co chcemy uzyskać, co się stało]
@@ -265,7 +265,7 @@ Jeśli użytkownik nie podał wszystkich danych — zapytaj o brakujące
 | Czynność | Termin | Skutek uchybienia |
 |----------|--------|-------------------|
 | Sprzeciw od nakazu (zwykły/EPU) | 14 dni od doręczenia | Nakaz prawomocny |
-| Zarzuty od nakazu nakazowego | miesiąc od doręczenia (PL i UE); 3 miesiące poza UE (art. 480^2 § 2 pkt 3–4 KPC) | Nakaz prawomocny |
+| Zarzuty od nakazu nakazowego | miesiąc od doręczenia (PL i UE); 3 miesiące poza UE (art. 480² § 2 pkt 3–4 KPC) | Nakaz prawomocny |
 | Zażalenie | 7 dni od doręczenia postanow. | Postanowienie prawomocne |
 | Wniosek o uzasadnienie | 7 dni od ogłoszenia | Utrata prawa do apelacji |
 | Apelacja cywilna | 14 dni od doręczenia uzasad. | Wyrok prawomocny |
@@ -405,7 +405,7 @@ CZĘŚĆ ROBOCZA (nie wysyłać i nie składać)
 ```
 CHECKLISTA FINALNA (pisma proste)
 □ TERMIN ZAWITY     Czy nie upłynął? Alert terminowy wyświetlony?
-□ DANE STRON        Imię, nazwisko, adres, PESEL/NIP — kompletne?
+□ DANE STRON        Imię, nazwisko, adres, NIP firmy — kompletne? PESEL tylko tam, gdzie wymaga go przepis lub formularz?
 □ SYGNATURA AKT     Wpisana poprawnie? (lub „—" dla nowego postęp.)
 □ PODSTAWA PRAWNA   Zweryfikowana online? Pełne oznaczenie?
 □ OPŁATA SĄDOWA     Podana z artykułem KSCU? Sposób uiszczenia?

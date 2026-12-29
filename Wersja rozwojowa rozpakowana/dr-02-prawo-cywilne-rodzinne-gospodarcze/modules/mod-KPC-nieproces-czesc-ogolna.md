@@ -401,7 +401,7 @@ niemal zawsze modyfikuje regułę ogólną (zwłaszcza właściwość).
 ## Weryfikacja online
 ```
 web_search: "art. 510 KPC zainteresowany uczestnik orzecznictwo SN"
-web_search: "art. 519(1) KPC skarga kasacyjna nieproces pełny katalog"
+web_search: "art. 519¹ KPC skarga kasacyjna nieproces pełny katalog"
 web_search: "KPC Księga druga zakres artykułów 694(8) czy 729 ISAP"
 ELI: brzmienie jednostek — t.j. KPC 2026/468 i zmiany po t.j. z nagłówka
 ```

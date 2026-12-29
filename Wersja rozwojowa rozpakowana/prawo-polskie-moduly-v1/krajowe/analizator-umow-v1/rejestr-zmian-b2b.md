@@ -6,7 +6,7 @@
 
 - Umowa leasingu w formie dokumentowej (deregulacja)
 - Prawo przedsiębiorców – pełnomocnik bez dokumentu, brak wymogu pieczątki, prośba organu (ten sam pakiet deregulacyjny)
-- Sprzeciw inwestora wobec podwykonawcy – termin 30 dni (art. 647^1 KC)
+- Sprzeciw inwestora wobec podwykonawcy – termin 30 dni (art. 647¹ KC)
 - Przedsiębiorca – osoba fizyczna na prawach konsumenta: oświadczenie o zawodowym charakterze umowy
 - KC 2023 – nowelizacja spadkowa i dóbr osobistych (niskie znaczenie dla B2B)
 - Ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych – stan bez zmian od 2023 r.
@@ -46,7 +46,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 ### Umowa leasingu w formie dokumentowej (deregulacja)
 - Akt: Ustawa z dnia 21 maja 2025 r. o zmianie niektórych ustaw w celu deregulacji prawa gospodarczego i administracyjnego oraz doskonalenia zasad opracowywania prawa gospodarczego, Dz.U. 2025 poz. 769 (ELI DU/2025/769), ogł. 2025-06-12
 - W życie: 2025-07-13. Wyjątki: art. 6, 11, 18, 22, art. 24 pkt 4, 7 i 9, art. 38, art. 40 ust. 1–2 od 2026-01-01; art. 28 i 44 od 2026-03-13.
-- Przepisy: KC art. 709^2, czyli „Umowa leasingu wymaga zachowania formy dokumentowej” (wcześniej pisemna pod rygorem nieważności). Art. 709^11 i art. 709^13 § 2: upomnienie i wyznaczenie dodatkowego terminu zapłaty w formie dokumentowej. Przepis przejściowy (art. 32 ustawy zmieniającej): do umowy leasingu zawartej przed 2025-07-13 stosuje się KC w brzmieniu dotychczasowym, chyba że strony postanowią o stosowaniu nowego; takie oświadczenie wymaga formy pisemnej pod rygorem nieważności.
+- Przepisy: KC art. 709², czyli „Umowa leasingu wymaga zachowania formy dokumentowej” (wcześniej pisemna pod rygorem nieważności). Art. 709¹¹ i art. 709¹³ § 2: upomnienie i wyznaczenie dodatkowego terminu zapłaty w formie dokumentowej. Przepis przejściowy (art. 32 ustawy zmieniającej): do umowy leasingu zawartej przed 2025-07-13 stosuje się KC w brzmieniu dotychczasowym, chyba że strony postanowią o stosowaniu nowego; takie oświadczenie wymaga formy pisemnej pod rygorem nieważności.
 - Skutek dla umów: leasing można zawrzeć mailem, przez platformę lub z podpisem elektronicznym zwykłym (e-leasing). Klauzule o formie pod rygorem nieważności są teraz wymogiem umownym (art. 77/76 KC), a nie ustawowym. Wezwania do zapłaty przed wypowiedzeniem może wysyłać e-mailem; warto wskazać w umowie adresy do korespondencji.
 - Źródła eksperckie: https://www.infor.pl/prawo/nowosci-prawne/6574782,ustawa-deregulacyjna-nowelizacja-kodeksu-cywilnego-umowa-leasingu-b.html (Infor), https://www.bankier.pl/wiadomosc/E-leasing-wchodzi-w-zycie-Prezydent-podpisal-ustawe-deregulacyjna-8974291.html (Bankier), druk sejmowy 1108 https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1108
 - Weryfikacja: ELI 2026-12-20
@@ -59,10 +59,10 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 - Źródła eksperckie: druk 1108 (uzasadnienie) https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1108 ; https://www.gov.pl/web/deregulacja/co-robimy (rząd, przegląd deregulacji)
 - Weryfikacja: ELI 2026-12-20
 
-### Sprzeciw inwestora wobec podwykonawcy – termin 30 dni (art. 647^1 KC)
+### Sprzeciw inwestora wobec podwykonawcy – termin 30 dni (art. 647¹ KC)
 - Akt: Ustawa z dnia 9 października 2025 r. o zmianie ustawy – Kodeks cywilny, Dz.U. 2025 poz. 1508 (ELI DU/2025/1508), ogł. 2025-11-03
 - W życie: 2025-12-04
-- Przepisy: KC art. 647^1 § 1 (nowe brzmienie), § 1^1 (sprzeciw w ciągu 30 dni od doręczenia inwestorowi zgłoszenia szczegółowego przedmiotu robót podwykonawcy; umowa może przewidywać krótszy termin), § 1^2 (w łańcuchu podwykonawców termin nie może być krótszy niż w umowie inwestor–wykonawca). Art. 2 ustawy: nowe przepisy stosuje się także do umów zawartych przed jej wejściem w życie.
+- Przepisy: KC art. 647¹ § 1 (nowe brzmienie), § 1¹ (sprzeciw w ciągu 30 dni od doręczenia inwestorowi zgłoszenia szczegółowego przedmiotu robót podwykonawcy; umowa może przewidywać krótszy termin), § 1² (w łańcuchu podwykonawców termin nie może być krótszy niż w umowie inwestor–wykonawca). Art. 2 ustawy: nowe przepisy stosuje się także do umów zawartych przed jej wejściem w życie.
 - Skutek dla umów: w umowach o roboty budowlane trzeba przejrzeć procedurę zgłaszania podwykonawców. Termin na sprzeciw liczony jest od doręczenia inwestorowi zgłoszenia, maksymalnie 30 dni; dłuższy termin umowny przestaje działać. Zgłoszenia trzeba dokonać przed przystąpieniem do robót, chyba że inwestor i wykonawca określili przedmiot robót oznaczonego podwykonawcy w umowie pisemnej (§ 2); zgłoszenie i sprzeciw wymagają formy pisemnej pod rygorem nieważności (§ 4), a sprzeciw składa się podwykonawcy i wykonawcy. Wykonawca powinien w umowie z podwykonawcą odwzorować terminy z umowy głównej. Zmiana działa także na trwające umowy.
 - Źródła eksperckie: https://cms.law/en/pol/legal-updates/nowe-zasady-zglaszania-sprzeciwu-wobec-wykonywania-robot-budowlanych-przez-podwykonawce (CMS), https://api.sejm.gov.pl/sejm/term10/prints/1425/1425-uzasadnienie.docx (uzasadnienie, druk 1425)
 - Weryfikacja: ELI 2026-12-20
@@ -70,7 +70,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 ### Przedsiębiorca – osoba fizyczna na prawach konsumenta: oświadczenie o zawodowym charakterze umowy
 - Akt: Ustawa z dnia 5 sierpnia 2025 r. o zmianie ustawy – Kodeks postępowania cywilnego, ustawy – Kodeks cywilny oraz niektórych innych ustaw, Dz.U. 2025 poz. 1172 (ELI DU/2025/1172), ogł. 2025-08-26
 - W życie: art. 2 (KC) i art. 9 (ustawa o prawach konsumenta) od 2025-11-27. Większość ustawy (KPC) od 2026-03-01; części od 2025-09-10, 2026-06-01 i 2027-03-01.
-- Przepisy: KC art. 385^5 § 1^1, art. 556^4 § 2, art. 556^5 § 2; ustawa o prawach konsumenta art. 7aa ust. 2. Jeśli z treści umowy nie wynika, czy ma ona dla osoby fizycznej charakter zawodowy, osoba ta najpóźniej w chwili zawarcia umowy może złożyć oświadczenie, że umowa ma dla niej charakter zawodowy albo że go nie ma. Kontrahent nie może uzależniać zawarcia umowy od takiego oświadczenia. Art. 13: do umów zawartych wcześniej stosuje się przepisy dotychczasowe.
+- Przepisy: KC art. 385⁵ § 1¹, art. 556⁴ § 2, art. 556⁵ § 2; ustawa o prawach konsumenta art. 7aa ust. 2. Jeśli z treści umowy nie wynika, czy ma ona dla osoby fizycznej charakter zawodowy, osoba ta najpóźniej w chwili zawarcia umowy może złożyć oświadczenie, że umowa ma dla niej charakter zawodowy albo że go nie ma. Kontrahent nie może uzależniać zawarcia umowy od takiego oświadczenia. Art. 13: do umów zawartych wcześniej stosuje się przepisy dotychczasowe.
 - Skutek dla umów: w umowach z JDG warto wprost opisać przedmiot działalności i zawodowy charakter umowy (np. przez PKD lub opis), bo to wyłącza ochronę konsumencką (klauzule abuzywne, rękojmia, odstąpienie). Nie wolno robić z oświadczenia warunku zawarcia umowy. Zgodnie z nową regulacją wzorce z checkboxem „oświadczam, że umowa ma dla mnie charakter zawodowy” jako warunkiem zawarcia są niedozwolone.
 - Źródła eksperckie: https://www.prawo.pl/biznes/przedsiebiorca-czy-konsument-nowe-przepisy-o-umowach-na-odleglosc,532460.html (Prawo.pl), druk 1304 https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1304
 - Weryfikacja: ELI 2026-12-20
@@ -115,12 +115,12 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 - Weryfikacja: ELI 2026-12-20
 
 ### Odsetki kodeksowe (KC) – wysokość od 2026-03-05
-- Akt: Obwieszczenia Ministra Sprawiedliwości: M.P. 2026 poz. 367 (odsetki ustawowe za opóźnienie, art. 481 § 2^4 KC) i M.P. 2026 poz. 368 (odsetki ustawowe, art. 359 § 4 KC)
+- Akt: Obwieszczenia Ministra Sprawiedliwości: M.P. 2026 poz. 367 (odsetki ustawowe za opóźnienie, art. 481 § 2⁴ KC) i M.P. 2026 poz. 368 (odsetki ustawowe, art. 359 § 4 KC)
 - W życie: 2026-03-05
-- Przepisy: art. 359 § 2 i § 4, art. 481 § 2 i § 2^4 KC (stopa referencyjna NBP + 3,5 p.p., a za opóźnienie + 5,5 p.p.); odsetki maksymalne: art. 359 § 2^1 i art. 481 § 2^1.
+- Przepisy: art. 359 § 2 i § 4, art. 481 § 2 i § 2⁴ KC (stopa referencyjna NBP + 3,5 p.p., a za opóźnienie + 5,5 p.p.); odsetki maksymalne: art. 359 § 2¹ i art. 481 § 2¹.
 - Skutek dla umów: odsetki za opóźnienie z KC wynoszą 9,25%, a odsetki ustawowe 7,25%. Odsetki umowne nie mogą przekraczać dwukrotności odsetek ustawowych (14,5%), a za opóźnienie – dwukrotności odsetek ustawowych za opóźnienie (18,5%). Nadwyżka jest nieskuteczna.
 - Źródła eksperckie: https://www.gov.pl/web/sprawiedliwosc (MS – obwieszczenia), https://api.sejm.gov.pl/eli/acts/MP/2026/367
-- Weryfikacja: ELI 2026-12-20. Kwoty odsetek maksymalnych (14,5% / 18,5%) wyliczone z art. 359 § 2^1 i 481 § 2^1; nie potwierdzone osobnym obwieszczeniem, bo ustawa takiego nie przewiduje.
+- Weryfikacja: ELI 2026-12-20. Kwoty odsetek maksymalnych (14,5% / 18,5%) wyliczone z art. 359 § 2¹ i 481 § 2¹; nie potwierdzone osobnym obwieszczeniem, bo ustawa takiego nie przewiduje.
 
 ---
 
@@ -211,7 +211,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 - Przepisy:
   - Art. 238 § 1 KSH: zawiadomienie o zgromadzeniu wspólników sp. z o.o. można wysłać na adres do e-Doręczeń lub e-mailem, jeśli wspólnik wyraził na to zgodę w formie dokumentowej, podając adres; umowa spółki może przewidywać surowsze warunki udzielenia zgody.
   - Art. 243 § 2 KSH: pełnomocnictwo do udziału w zgromadzeniu w formie dokumentowej, chyba że umowa spółki przewiduje surowsze wymogi (złagodzić ich nie może).
-  - Art. 300^95 § 2 KSH: analogicznie dla PSA.
+  - Art. 300⁹⁵ § 2 KSH: analogicznie dla PSA.
   - Art. 3: zgody i pełnomocnictwa udzielone wcześniej oceniane są według przepisów dotychczasowych.
 - Skutek dla umów: w umowach spółek i umowach inwestycyjnych (SHA) trzeba ustalić, czy dopuszczać pełnomocnictwo dokumentowe i zawiadomienia e-mail, czy utrzymać formę pisemną. Domyślnie od 3.12.2026 wystarcza forma dokumentowa. W SHA warto zebrać zgody wspólników na komunikację elektroniczną.
 - Źródła eksperckie: https://www.garrigues.com/pl/pl-PL/news/polska-upraszcza-wymogi-udzielania-pelnomocnictw-i-zwolywania-zgromadzen-wspolnikow-droga (Garrigues), https://www.eversheds-sutherland.com/pl/poland/insights/copy-of-pl-legal-alert-deregulacja-w-ksh-update (Eversheds Sutherland), https://grantthornton.pl/publikacja/nowelizacja-ksh-2026-prostsze-pelnomocnictwa-w-spolce-z-o-o/ (Grant Thornton)
@@ -220,7 +220,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 ### KSH – rejestry akcjonariuszy (S.A., PSA): PESEL, ujawnienie podmiotu prowadzącego rejestr w KRS
 - Akt: Ustawa z dnia 23 stycznia 2026 r. (zmiana KSH, ustawy o KRS i innych ustaw), Dz.U. 2026 poz. 176 (ELI DU/2026/176), ogł. 2026-02-17
 - W życie: 2027-02-18; art. 28 i 33 od 2026-02-28.
-- Przepisy: KSH art. 300^33 i 328^3 (w rejestrze PESEL lub data urodzenia akcjonariusza), art. 300^35 § 1^1 (dane te nie są udostępniane innym akcjonariuszom); ustawa o KRS art. 25da i art. 38 (wpis podmiotu prowadzącego rejestr akcjonariuszy). Art. 29 ustawy zmieniającej: spółki, dla których rejestr już jest prowadzony (albo z akcjami w depozycie), składają wniosek o wpis do KRS w 3 miesiące, tj. do 2027-05-18. Art. 34: umowy i statuty dostosowuje się w 2 lata, tj. do 2029-02-18. Liczne zmiany terminologiczne (rezygnacja z określenia „imienne”).
+- Przepisy: KSH art. 300³³ i 328³ (w rejestrze PESEL lub data urodzenia akcjonariusza), art. 300³⁵ § 1¹ (dane te nie są udostępniane innym akcjonariuszom); ustawa o KRS art. 25da i art. 38 (wpis podmiotu prowadzącego rejestr akcjonariuszy). Art. 29 ustawy zmieniającej: spółki, dla których rejestr już jest prowadzony (albo z akcjami w depozycie), składają wniosek o wpis do KRS w 3 miesiące, tj. do 2027-05-18. Art. 34: umowy i statuty dostosowuje się w 2 lata, tj. do 2029-02-18. Liczne zmiany terminologiczne (rezygnacja z określenia „imienne”).
 - Skutek dla umów: w umowach z podmiotem prowadzącym rejestr akcjonariuszy i w umowach sprzedaży akcji (SPA) trzeba uwzględnić nowe dane rejestrowe i wpis do KRS. Zaplanuj wniosek do KRS (do 2027-05-18) i zmianę statutu lub umowy PSA (do 2029-02-18).
 - Źródła eksperckie: https://www.osborneclarke.com/pl/insights/zmiany-w-ksh-od-18-lutego-2027-r-i-nowe-zasady-dotyczace-akcji-i-rejestrow-akcjonariuszy-0 (Osborne Clarke), https://grantthornton.pl/publikacja/zmiany-w-rejestrach-akcjonariuszy/ (Grant Thornton), druk 2027 https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2027
 - Weryfikacja: ELI 2026-12-20 (terminy z art. 29 i 34 – tekst ustawy)
@@ -236,10 +236,10 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 ### Prawo grup spółek (holdingowe) – kontekst (przed 2023 r.)
 - Akt: Ustawa z dnia 9 lutego 2022 r. o zmianie ustawy – Kodeks spółek handlowych oraz niektórych innych ustaw, Dz.U. 2022 poz. 807 (ELI DU/2022/807), ogł. 2022-04-12
 - W życie: 2022-10-13; art. 10, 35 i 36 od 2022-04-13; art. 3, 6, 7, 9, 11, 12, 14–18 i 24–34 od 2022-08-01.
-- Przepisy: KSH art. 4 § 1 pkt 5^1 (grupa spółek), art. 21^1 (interes grupy spółek) i art. 21^2–21^16 (m.in. wiążące polecenie – art. 21^2, w formie pisemnej lub elektronicznej pod rygorem nieważności; wyłączenia – art. 21^16 § 2).
+- Przepisy: KSH art. 4 § 1 pkt 5¹ (grupa spółek), art. 21¹ (interes grupy spółek) i art. 21²–21¹⁶ (m.in. wiążące polecenie – art. 21², w formie pisemnej lub elektronicznej pod rygorem nieważności; wyłączenia – art. 21¹⁶ § 2).
 - Skutek dla umów: w umowach wewnątrzgrupowych (cash pooling, usługi wsparcia, poręczenia) można powołać się na interes grupy, jeśli uchwała o uczestnictwie w grupie jest ujawniona w KRS. Poza okresem 2023–2026, ujęte dla kompletności, bo model może błędnie twierdzić, że prawo holdingowe nie obowiązuje.
 - Źródła eksperckie: druk 1515 (IX kadencja) https://www.sejm.gov.pl/Sejm9.nsf/PrzebiegProc.xsp?nr=1515
-- Weryfikacja: ELI 2026-12-20 (art. 4 § 1 pkt 5^1, art. 21^1, 21^2 i 21^16 w t.j. Dz.U. 2024 poz. 18)
+- Weryfikacja: ELI 2026-12-20 (art. 4 § 1 pkt 5¹, art. 21¹, 21² i 21¹⁶ w t.j. Dz.U. 2024 poz. 18)
 
 ### Weto: nowelizacja KSH / odpowiedzialność podmiotów zbiorowych / AML (druk 1440) – NIE weszła w życie
 - Akt: projekt z druku 1440 (X kadencja), zawetowany przez Prezydenta 2025-11-07. Brak publikacji w Dz.U.
@@ -265,7 +265,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 - Akt: Ustawa z dnia 25 lipca 2025 r. o zmianie niektórych ustaw w celu uproszczenia procedur administracyjnych oraz wsparcia przedsiębiorczości, Dz.U. 2025 poz. 1168 (ELI DU/2025/1168), ogł. 2025-08-25. Brzmienie zmienione przez Dz.U. 2026 poz. 507 (art. 7), w życie 2026-10-14.
 - W życie: art. 5 (zmiana PP) od 2026-01-01; reszta od 2026-02-26.
 - Przepisy: PP art. 5 ust. 1: przychód nie przekracza w żadnym kwartale 225% minimalnego wynagrodzenia (wcześniej 75% miesięcznie), a osoba nie prowadziła działalności w ciągu ostatnich 60 miesięcy (t.j. PP Dz.U. 2026 poz. 1484).
-- Skutek dla umów: kontrahent działający bez rejestracji nie jest przedsiębiorcą w rozumieniu PP. W umowie z nim nie stosuje się przepisów o transakcjach handlowych; konsumentem jest tylko, gdy czynność nie wiąże się bezpośrednio z jego działalnością (art. 22^1 KC). Warto badać ten status przy umowach z osobami fizycznymi.
+- Skutek dla umów: kontrahent działający bez rejestracji nie jest przedsiębiorcą w rozumieniu PP. W umowie z nim nie stosuje się przepisów o transakcjach handlowych; konsumentem jest tylko, gdy czynność nie wiąże się bezpośrednio z jego działalnością (art. 22¹ KC). Warto badać ten status przy umowach z osobami fizycznymi.
 - Źródła eksperckie: https://www.infakt.pl/blog/dzialalnosc-nierejestrowana-nowe-zasady-limitu-w-2026-r/ (inFakt), druk 1376 https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1376
 - Weryfikacja: ELI 2026-12-20 (przepis). Kwota minimalnego wynagrodzenia 2026 (4 806 zł, więc limit 10 813,50 zł) – Dz.U. 2025 poz. 1242 § 1; od 2027-01-01 płaca minimalna 4 950 zł, limit 11 137,50 zł (Dz.U. 2026 poz. 1213).
 
@@ -368,9 +368,9 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 |---|---|---|---|---|
 | Odsetki ustawowe za opóźnienie w transakcjach handlowych | 13,75% (I półr. 2027); wcześniej 13,75% (II półr. 2026), 14% (I półr. 2026) | art. 4 pkt 3, art. 11c ustawy o terminach; M.P. 2026 poz. 1231 | od 2027-01-01 do 2027-06-30 | obwieszczenia MFiG w M.P. (ELI MP, wyszukiwarka „odsetek ustawowych za opóźnienie w transakcjach handlowych”), publikowane co pół roku |
 | j.w. – dłużnik będący publicznym podmiotem leczniczym | 11,75% (I półr. 2027) | j.w. | j.w. | j.w. |
-| Odsetki ustawowe za opóźnienie (KC) | 9,25% | art. 481 § 2 i § 2^4 KC; M.P. 2026 poz. 367 | od 2026-03-05 | obwieszczenia MS w M.P.; zmieniają się po każdej zmianie stopy referencyjnej NBP |
+| Odsetki ustawowe za opóźnienie (KC) | 9,25% | art. 481 § 2 i § 2⁴ KC; M.P. 2026 poz. 367 | od 2026-03-05 | obwieszczenia MS w M.P.; zmieniają się po każdej zmianie stopy referencyjnej NBP |
 | Odsetki ustawowe (kapitałowe, KC) | 7,25% | art. 359 § 2 i § 4 KC; M.P. 2026 poz. 368 | od 2026-03-05 | j.w. |
-| Odsetki maksymalne kapitałowe / za opóźnienie | 14,5% / 18,5% (wyliczone) | art. 359 § 2^1, art. 481 § 2^1 KC | od 2026-03-05 | 2× odsetki z powyższych obwieszczeń |
+| Odsetki maksymalne kapitałowe / za opóźnienie | 14,5% / 18,5% (wyliczone) | art. 359 § 2¹, art. 481 § 2¹ KC | od 2026-03-05 | 2× odsetki z powyższych obwieszczeń |
 | Stopa referencyjna NBP (wynikowo) | 3,75% | ustalona z obwieszczeń MP/2026/1231 (13,75% − 10 p.p.) oraz MS (9,25% − 5,5 p.p.) | stan 2026-12 | nbp.pl – stopy procentowe (bezpośrednio NIEZWERYFIKOWANE) |
 | Rekompensata za koszty odzyskania należności | 40 EUR / 70 EUR / 100 EUR (należność ≤5 000 zł / 5 000–50 000 zł / ≥50 000 zł) | art. 10 ust. 1 ustawy o terminach | stała od 2020 | kurs średni EUR NBP z ostatniego dnia roboczego miesiąca poprzedzającego wymagalność (nbp.pl, narzędzie nbp_kurs_waluty) |
 | Maksymalny termin zapłaty B2B | 60 dni (wyjątki: wyraźne uzgodnienie, nie rażąco nieuczciwe); duży dłużnik → MŚP: bezwzględnie 60 dni; >120 dni → prawo odstąpienia | art. 7 ustawy o terminach | t.j. Dz.U. 2023 poz. 1790 | ELI DU/2013/403 |
@@ -386,7 +386,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 | WHT pay and refund | 2 mln zł rocznie na rzecz podmiotu powiązanego | art. 26 ust. 2e CIT | obowiązuje | ELI DU/1992/86 (t.j. Dz.U. 2026 poz. 554) |
 | Działalność nierejestrowana | 225% minimalnego wynagrodzenia na kwartał (2026: 10 813,50 zł przy 4 806 zł; 2027: 11 137,50 zł przy 4 950 zł) | art. 5 ust. 1 PP | od 2026-01-01 | rozporządzenie RM w sprawie minimalnego wynagrodzenia (Dz.U.) |
 | Fundacja rodzinna – stawka CIT od świadczeń / ukrytych zysków | 19% (wcześniej 15%) | art. 24q CIT, Dz.U. 2026 poz. 1586 | od 2027-01-01 | ELI DU/1992/86 |
-| Sprzeciw inwestora wobec podwykonawcy | maks. 30 dni od doręczenia inwestorowi zgłoszenia; forma pisemna pod rygorem nieważności | art. 647^1 § 1^1 KC | od 2025-12-04 | ELI DU/1964/93 |
+| Sprzeciw inwestora wobec podwykonawcy | maks. 30 dni od doręczenia inwestorowi zgłoszenia; forma pisemna pod rygorem nieważności | art. 647¹ § 1¹ KC | od 2025-12-04 | ELI DU/1964/93 |
 
 ---
 

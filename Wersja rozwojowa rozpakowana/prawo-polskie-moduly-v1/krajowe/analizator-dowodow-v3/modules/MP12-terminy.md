@@ -61,13 +61,13 @@ TERMINY PROCESOWE — do weryfikacji w aktualnym KPC (ISAP):
 
 Sprzeciw od nakazu zapłaty (postępowanie upominawcze):
   ⛔ art. 503 KPC UCHYLONY. Dopuszczalność: art. 505 § 1 KPC.
-  Termin: art. 480[2] § 2 pkt 1 KPC — 2 tygodnie (doręczenie w kraju);
+  Termin: art. 480² § 2 pkt 1 KPC — 2 tygodnie (doręczenie w kraju);
           pkt 2 — miesiąc (doręczenie poza krajem na terytorium UE); pkt 4 — 3 miesiące (poza UE)
   [ALERT: brak sprzeciwu = prawomocność nakazu]
 
 Zarzuty od nakazu zapłaty (postępowanie nakazowe):
   Dopuszczalność: art. 493 § 1 KPC (przepis NIE zawiera terminu).
-  ⛔ Termin: art. 480[2] § 2 pkt 3 KPC — MIESIĄC przy doręczeniu na
+  ⛔ Termin: art. 480² § 2 pkt 3 KPC — MIESIĄC przy doręczeniu na
      terytorium UE, a więc także w Polsce; pkt 4 — 3 miesiące poza UE
   [ALERT: po upływie nie można kwestionować nakazu co do meritum]
 

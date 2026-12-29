@@ -63,7 +63,7 @@ STOPIEŃ LEKKI (dawna III grupa):
 Organ orzekający: Powiatowy Zespół ds. Orzekania o Niepełnosprawności (PZON)
 Odwołanie: od orzeczenia PZON do Wojewódzkiego Zespołu (WZON), a od orzeczenia WZON do sądu pracy
   i ubezpieczeń społecznych (art. 6c ust. 8 ustawy o rehabilitacji, t.j. Dz.U. 2026 poz. 884;
-  wnosi się do WZON w terminie miesiąca, art. 477^9 § 1 KPC) — nie WSA/NSA
+  wnosi się do WZON w terminie miesiąca, art. 477⁹ § 1 KPC) — nie WSA/NSA
   → web_search: "orzeczenie niepełnosprawność odwołanie termin 2025 2026"
 ```
 

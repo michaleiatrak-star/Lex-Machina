@@ -124,7 +124,7 @@ Definicja:
   pracy i w czasie ustalonym przez pracodawcę."
 
 Reguła: Urlop wypoczynkowy jest PRAWEM, nie przywilejem — pracodawca musi go
-udzielić, nie może odmówić bezterminowo. Urlop na żądanie (art. 167(2) KP):
+udzielić, nie może odmówić bezterminowo. Urlop na żądanie (art. 167² KP):
 4 dni w roku — pracownik zgłasza żądanie najpóźniej w dniu rozpoczęcia urlopu.
 ```
 
@@ -400,12 +400,12 @@ web_search: "reforma podatek od nieruchomości 2025 budowla definicja TK SK 14/2
 
 ## CZĘŚĆ VII — NOWE REKORDY ZWERYFIKOWANE ONLINE
 
-### BAS-W15 — Choroba zawodowa — 2 przesłanki (art. 235(1) KP + rozp. RM 2009)
+### BAS-W15 — Choroba zawodowa — 2 przesłanki (art. 235¹ KP + rozp. RM 2009)
 ```
 Weryfikacja online: KP art. 235(1) + rozp. RM z 30.06.2009 ws. chorób zawodowych
   (Dz.U. 2026 poz. 1297 t.j. ✅ [VER] RZĄD 1 2026-10-09 (ELI); poprzedni t.j. 2022 poz. 1836 — wygaśnięcie aktu)
 
-Definicja (art. 235(1) KP):
+Definicja (art. 235¹ KP):
   "Za chorobę zawodową uważa się chorobę wymienioną w wykazie chorób zawodowych,
   jeżeli w wyniku oceny warunków pracy można stwierdzić bezspornie lub z wysokim
   prawdopodobieństwem, że została ona spowodowana działaniem czynników szkodliwych

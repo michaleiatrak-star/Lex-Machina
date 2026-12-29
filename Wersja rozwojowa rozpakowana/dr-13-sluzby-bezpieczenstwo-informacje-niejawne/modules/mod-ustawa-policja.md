@@ -214,7 +214,7 @@ Odpowiedzialność odszkodowawcza Skarbu Państwa za działania Policji:
   → Niewątpliwie niesłuszne ZATRZYMANIE: art. 552 § 4 KPK — żądanie do SĄDU OKRĘGOWEGO miejsca zwolnienia
     (art. 554 § 1 KPK); przedawnienie: ROK od daty zwolnienia (art. 555 KPK)
   → Pozostałe szkody (art. 417 KC): sąd cywilny (nie WSA); przedawnienie 3 lata od dowiedzenia się o szkodzie
-    i osobie zobowiązanej, najpóźniej 10 lat od zdarzenia (art. 442(1) § 1 KC; wyjątki — § 2–4)
+    i osobie zobowiązanej, najpóźniej 10 lat od zdarzenia (art. 442¹ § 1 KC; wyjątki — § 2–4)
 
 Zażalenia (pilnuj terminu — przed skargą):
   □ Zatrzymanie → sąd rejonowy (art. 246 KPK), 7 DNI (art. 460 w zw. z art. 467 § 1 KPK)
