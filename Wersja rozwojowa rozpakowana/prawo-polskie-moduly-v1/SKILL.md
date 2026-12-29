@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-moduly-v1
-version: "1.27"
+version: "1.31"
 type: library
 entrypoint: SKILL.md
 compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"
@@ -9,7 +9,11 @@ dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.27 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
+  Wersja bieżąca: 1.31 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+  1.30 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
+  1.29 (2026-12-29): Wymogi formalne każdego pisma: macierz § 2b (środki zaskarżenia KPC/PPSA/KPK, komornik, urzędy, organy podatkowe, wypowiedzenie umowy o pracę), ELI 2026-12-29
+  1.28 (2026-12-29): Dane pierwszego pisma: kontrola osoba po osobie, adres i numer wpisu pełnomocnika w bloku stron, PESEL tylko powoda/wnioskodawcy, PPSA art. 46 i KPK art. 119 (ELI 2026-12-29)
+  1.27 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
   1.26 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
   1.25 (2026-12-27): Uwagi z ocen pism: najem w interesie wynajmującego, korekta umowy IT, numer rachunku i rekompensata w wezwaniu, sprzeciw SPA-7 (KC, KPC, PrAut, UTH, charakterystyka energetyczna; ELI 2026-12-27)
   1.24 (2026-12-27): SPA-sprzeciw: reguły układania zarzutów SPA-1…SPA-6 (zarzut do każdej części żądania, zarzuty ewentualne bez przyznania, fakty sporne, przedawnienie od rodzaju umowy, wykazany termin; KC, KPC; ELI 2026-12-27)
@@ -19,10 +23,6 @@ changelog: |
   1.16 (2026-12-26): ZADANIA-UBOCZNE: zakres porównania KPC z ustawami zmieniającymi
   1.15 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
   1.14 (2026-12-25): Łącznik ISAP: indeks górny z druku PDF i uchylenie całego działu noweli (art. 576¹ k.c.); art. 385⁵ § 1¹ k.c. w audycie umów
-  1.13 (2026-12-25): MOD-OPLATY wczytywany przy pozwie i środkach zaskarżenia; zasada doliczania do WPS odsetek od innej kwoty niż dochodzona (art. 19-21 KPC, SN II CZ 13/10)
-  1.12 (2026-12-25): Nowe moduly: badania kliniczne (Dz.U. 2026 poz. 2) oraz egzamin osmoklasisty, matura i egzamin zawodowy; odsetki a wartosc przedmiotu sporu (art. 20 KPC); reforma farmaceutyczna UE 2026/2648 i 2026/2649; lacznik EUR-Lex: akt swiezo ogloszony nie jest uchylony, odczyt ze wszystkich kopii Cellar
-  1.11 (2026-12-24): Pełny przegląd przepisów z ELI (moduły, mapy, routing, dobór prawa)
-  1.10 (2026-12-23): Inspekcja całości prawa polskiego (umowy, pisma, terminy, opłaty, definicje, przewodniki): przepisy, terminy, kwoty i wzory sprawdzone w ELI i orzeczeniach
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`.

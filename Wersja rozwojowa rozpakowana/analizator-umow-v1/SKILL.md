@@ -1,6 +1,6 @@
 ---
 name: analizator-umow-v1
-version: "1.77"
+version: "1.79"
 type: executive-umowy
 status: production
 description: "Analiza, redakcja, negocjacje i generowanie umów oraz dokumentów korporacyjnych, HR i RODO: ryzyka klauzul, B2B/B2C, praca, najem, IT/SaaS, IP, founders, finansowanie i PZP."
@@ -146,6 +146,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
     AU-GAP     INTAKE-GAP — N/A jeśli brak pól ⬛
     AU-POV     BLOK POV-B/C weryfikacja podmiotów — N/A jeśli brak firmy/PESEL w dokumencie
     AU-ROUTE   Routing do modułu PRIMARY/DOMAIN wg typu umowy
+    AU-WF      WF-GATE — wymogi formalne dokumentu (`view JUR:wymogi-formalne-dokumentow`); nigdy N/A
 
   TRYB 1 — ANALIZA:
     AU-A → AU-B → AU-C → AU-D → AU-F
@@ -205,6 +206,15 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 ```
 
 ---
+
+## WF-GATE — WYMOGI FORMALNE KAŻDEGO DOKUMENTU ⛔
+
+`view JUR:wymogi-formalne-dokumentow` przy każdej analizie, korekcie i generowaniu: umowa, aneks, ugoda, regulamin, OWU, statut,
+umowa spółki, uchwała, protokół, pełnomocnictwo, prokura, dokument HR lub RODO, procedura, oferta, oświadczenie, testament.
+Sprawdź wiersz rodzaju dokumentu: forma i skutek jej braku, umocowanie, elementy konieczne, załączniki, droga wprowadzenia.
+Analiza: braki jako osobny punkt raportu z podstawą. Projekt: brak danej = `⬛ [UZUPEŁNIJ: …]`, a wymagana forma, podpisy,
+zgody i załączniki w notatce dla użytkownika. Brak skutkujący nieważnością lub niezwiązaniem ⛔ blokuje status FINAL.
+„Krótko”, triage i jeden wątek nie zwalniają: wystarczy jeden wiersz `WF-GATE: …`.
 
 ## ROUTING DO MODUŁÓW
 

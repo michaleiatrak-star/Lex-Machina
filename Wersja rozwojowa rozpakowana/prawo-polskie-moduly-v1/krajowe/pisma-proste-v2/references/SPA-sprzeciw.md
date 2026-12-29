@@ -7,6 +7,8 @@ lub EPU). Termin: **2 tygodnie** od doręczenia nakazu przy doręczeniu w kraju,
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Sprzeciw, zarzuty od nakazu zapłaty”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 505 § 1 KPC** — dopuszczalność sprzeciwu od nakazu w postępowaniu upominawczym

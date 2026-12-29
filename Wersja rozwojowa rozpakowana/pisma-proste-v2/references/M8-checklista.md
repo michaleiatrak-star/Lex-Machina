@@ -18,6 +18,7 @@ view shared/QUALITY-CHECK.md
 - Czy wskazano strony z rolami procesowymi, adresami i identyfikatorami?
 - Czy pismo pełnomocnika ma dokument umocowania, odpisy i dane wymagane od pełnomocnika?
 - Czy każdy wiersz macierzy elementów pisma z `JUR:wymogi-formalne-pism` ma wartość albo ⬛?
+- Czy znaleziono wiersz tego pisma w `JUR:wymogi-formalne-pism` i odhaczono jego elementy, formę i skutek jej braku (także wypowiedzenie, odstąpienie, reklamacja, wezwanie)?
 - Czy podano sygnaturę, jeżeli sprawa już się toczy?
 - Czy żądanie jest jednoznaczne?
 - Czy uzasadnienie zawiera tylko fakty podane przez użytkownika albo pola `⬛ [UZUPEŁNIJ]`?

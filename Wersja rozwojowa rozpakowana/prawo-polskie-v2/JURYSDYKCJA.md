@@ -149,6 +149,7 @@ Wygenerowana z `audyt-systemu-v4/scripts/mapa_jurysdykcji.py` (klasa MODUŁ PL) 
 | `JUR:oplaty-sprawy-karne` | `prawo-polskie-v2/krajowe/shared/oplaty/05-sprawy-karne.md` | akty i przepisy, waluta; pakiet PL (dziś shared/router) |
 | `JUR:oplaty-administracyjne-wieczystoksiegowe-kio` | `prawo-polskie-v2/krajowe/shared/oplaty/06-administracyjne-wieczystoksiegowe-KIO.md` | waluta, opłaty; pakiet PL (dziś shared/router) |
 | `JUR:oplaty-komornicze-skarbowe-notarialne` | `prawo-polskie-v2/krajowe/shared/oplaty/07-komornicze-skarbowe-notarialne.md` | waluta, opłaty; pakiet PL (dziś shared/router) |
+| `JUR:wymogi-formalne-dokumentow` | `prawo-polskie-moduly-v1/krajowe/shared/WYMOGI-DOKUMENTOW.md` | forma, elementy, umocowanie, wprowadzenie: umowy, regulaminy, spółki, pełnomocnictwa, testament, praca, RODO |
 | `JUR:wymogi-formalne-pism` | `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md` | wymogi pism, opłaty; pakiet PL (dziś shared/router) |
 | `JUR:braki-formalne` | `prawo-polskie-v2/krajowe/shared/BRAKI-FORMALNE.md` | procedura i koszty; pakiet PL (dziś shared/router) |
 | `JUR:wlasciwosc-sadow` | `prawo-polskie-v2/krajowe/shared/WLASCIWOSC-GATE.md` | sądy i procedura, akty i przepisy; pakiet PL (dziś shared/router) |

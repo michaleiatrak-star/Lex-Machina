@@ -14,6 +14,8 @@ zdjęcia, korespondencja) → `analizator-dowodow-v3`; odstąpienie bez związku
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Reklamacja; odpowiedź na nią”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spo-podstawy` (sekcja „SPO — Reklamacja: niezgodność z umową, rękojmia, gwarancja, odpowiedź na reklamację — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;

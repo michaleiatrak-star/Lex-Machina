@@ -71,9 +71,12 @@ eksportem — regulaminy konsumenckie niemal zawsze kwalifikują się do „ligh
 legal design", patrz LD-P.6), z dodatkowym punktem bramki:
 
 ```
-5. Klauzule abuzywne — skan JUR:umowy-shared-abusive-clauses wykonany i czysty?
-6. Legal design — wynik D1–D5 ≥ 30/50 (60%)?
+6. Klauzule abuzywne — skan JUR:umowy-shared-abusive-clauses wykonany i czysty?
+7. Legal design — wynik D1–D5 ≥ 30/50 (60%)?
 ```
+
+WF-GATE dla regulaminu (`JUR:wymogi-formalne-dokumentow`, WF-3) obejmuje też drogę wprowadzenia: doręczenie wzorca
+przed umową, uzgodnienie lub konsultację, ogłoszenie i datę wejścia w życie.
 
 Po potwierdzeniu → finalna wersja + `HYBRID-VALIDATION` + `POST-VALIDATION`
 + (jeśli .docx) `STRIP-VER-GATE`, identycznie jak w generatorze umów.

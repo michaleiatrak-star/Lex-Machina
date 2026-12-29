@@ -7,6 +7,8 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Interpretacja ZUS”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 34 ustawy z 6.03.2018 r. — Prawo przedsiębiorców** — przepis

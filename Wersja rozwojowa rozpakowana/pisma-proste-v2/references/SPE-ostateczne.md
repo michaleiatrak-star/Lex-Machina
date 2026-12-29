@@ -13,6 +13,8 @@ z zapowiedzią natychmiastowego skierowania do sądu i egzekucji komorniczej.*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wezwanie do zapłaty”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spe-ostateczne-podstawy` (sekcja „SPE-OSTATECZNE — Ostateczne Wezwanie Przedsądowe do Zapłaty — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;

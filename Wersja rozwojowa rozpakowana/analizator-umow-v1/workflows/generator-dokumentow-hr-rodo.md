@@ -120,6 +120,9 @@ uruchom ocenę czytelności. Bramka finalizacji jak wyżej, z dodatkowym
 punktem: „polityka rozróżnia dostawcę i wdrażającego tam, gdzie to wpływa na
 zakres obowiązków — potwierdzone?".
 
+**Wszystkie ścieżki:** przed wydaniem WF-GATE z wierszy WF-3 i WF-6 (`view JUR:wymogi-formalne-dokumentow`): katalog
+elementów, uzgodnienie lub konsultacja, termin wejścia w życie.
+
 ### Disclaimer (wszystkie ścieżki)
 
 > *Dokument ma charakter roboczy i wymaga weryfikacji przez prawnika/IOD przed

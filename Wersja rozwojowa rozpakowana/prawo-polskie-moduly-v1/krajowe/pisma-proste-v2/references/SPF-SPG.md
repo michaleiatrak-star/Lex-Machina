@@ -17,6 +17,8 @@ wyrok doręcza się z urzędu — od dnia doręczenia (§2).*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o uzasadnienie wyroku”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 328 §1 KPC** — wniosek o doręczenie wyroku z uzasadnieniem; termin tygodniowy
@@ -112,6 +114,8 @@ opłaty od pozwu (art. 69 ust. 2).*
 ✅ [VER] RZĄD 1 2026-09-16 — KSCU `Dz.U. 2025 poz. 1228`.
 
 ---
+
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o zabezpieczenie”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
 
 ## PODSTAWA PRAWNA
 

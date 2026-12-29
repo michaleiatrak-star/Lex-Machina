@@ -12,6 +12,8 @@
 *Ładuj gdy: użytkownik ma tytuł egzekucyjny (wyrok, nakaz, ugoda, akt notarialny)
 i chce uzyskać klauzulę wykonalności, aby przekazać sprawę komornikowi.*
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o klauzulę wykonalności”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spc-spd-spe-podstawy` (sekcja „SEKCJA SPC — Wniosek o Nadanie Klauzuli Wykonalności”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
@@ -87,6 +89,8 @@ Załączniki:
 *Ładuj gdy: użytkownik ma tytuł wykonawczy (tytuł egzekucyjny z klauzulą)
 i chce wszcząć egzekucję u komornika. Brak opłaty sądowej — opłaty egzekucyjne
 pobiera komornik zgodnie z ustawą o kosztach komorniczych.*
+
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o wszczęcie egzekucji”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
 
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spc-spd-spe-podstawy` (sekcja „SEKCJA SPD — Wniosek o Wszczęcie Postępowania Egzekucyjnego”)
 
@@ -182,6 +186,8 @@ Załączniki:
 *Ładuj gdy: użytkownik chce wysłać wezwanie do zapłaty przed wniesieniem pozwu.
 Brak opłaty sądowej. Dokument nie jest pismem procesowym — jest prywatnym
 wezwaniem dłużnika.*
+
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wezwanie do zapłaty”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
 
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spc-spd-spe-podstawy` (sekcja „SEKCJA SPE — Wezwanie Przedsądowe do Zapłaty”)
 

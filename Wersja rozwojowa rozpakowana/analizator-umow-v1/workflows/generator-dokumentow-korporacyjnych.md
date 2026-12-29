@@ -60,7 +60,8 @@ w `generator-umowy.md` — nie powtarzaj ich tutaj osobno, zastosuj wprost.
 
 Stosuj `style-format-generowania.md`. Bramka finalizacji jak w
 `generator-umowy.md` KROK 5, z dodatkowym punktem: „numeracja uchwały spójna z
-poprzednią serią, potwierdzona przez klienta?”.
+poprzednią serią, potwierdzona przez klienta?” oraz WF-GATE (`JUR:wymogi-formalne-dokumentow`, WF-4): czy uchwała
+lub umowa spółki wymaga aktu notarialnego albo protokołu notariusza. Tak → zapisz to przy projekcie.
 
 ## ŚCIEŻKA C — PEŁNOMOCNICTWO / PROKURA
 
@@ -98,7 +99,7 @@ poprzednią serią, potwierdzona przez klienta?”.
 
 Dodatkowy punkt bramki wobec KROKU 5 w `generator-umowy.md`:
 „Forma dokumentu odpowiada formie wymaganej dla czynności, do której upoważnia
-(art. 99 § 1 KC) — potwierdzone?”. Brak potwierdzenia = STOP, nie generuj.
+(art. 99 § 1 KC; wiersz w `JUR:wymogi-formalne-dokumentow`, WF-5) — potwierdzone?”. Brak potwierdzenia = STOP, nie generuj.
 
 ### Disclaimer (wszystkie ścieżki tego workflow)
 

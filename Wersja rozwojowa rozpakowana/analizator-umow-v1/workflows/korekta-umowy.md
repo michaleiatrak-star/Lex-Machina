@@ -90,6 +90,9 @@ Przeczytaj umowę od początku jako druga strona i jako sąd:
 - [ ] w tekście nie ma uzasadnień, znaczników ani uwag redakcyjnych,
 - [ ] wada z KROKU 2 ma zmianę w tekście albo wiersz w wykazie, dlaczego została.
 
+- [ ] WF-GATE (`view JUR:wymogi-formalne-dokumentow`): forma, umocowanie, elementy konieczne i załączniki dla tego
+      rodzaju umowy; brak dopisany w tekście albo wiersz w wykazie.
+
 Następnie `view shared/HYBRID-VALIDATION.md`.
 
 ### KROK 5 — WYKAZ ZMIAN

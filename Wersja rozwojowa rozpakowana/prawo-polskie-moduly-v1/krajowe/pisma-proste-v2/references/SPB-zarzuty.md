@@ -9,6 +9,8 @@ od pozwanego konsumenta **nie więcej niż 750 zł** (art. 19 ust. 4 KSCU).*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Sprzeciw, zarzuty od nakazu zapłaty”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 493 § 1 KPC** — zarzuty od nakazu zapłaty (przepis mówi, ŻE przysługują; terminu NIE zawiera)

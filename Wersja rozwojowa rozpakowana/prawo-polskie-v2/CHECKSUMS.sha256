@@ -1,8 +1,8 @@
-5ada19f8d43b10d929dc6953d34292249ae0ee47a19b6e309651ab7e09c1cc8b  ./JURYSDYKCJA.md
+4d1527da8cae5c58d9811b2ad78882f59b4e01deeda32317b4630c927378bf2c  ./JURYSDYKCJA.md
 6253be0043954c57e488b901bca7bd6d99380d324a38610baa0db18b6d0f37a4  ./NOTICE
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 d9591c42a3892b856c2aa76cade358dc820d2aca5533e627214eab1bb50865ee  ./ROUTING-MAP.md
-9dfcb3ddba968aa2f95770ddd1881d5b09f495c140a51507d717246c9b01e128  ./SKILL.md
+195093368718a6a9d18e4f29b6e19db29e0e6688c7d3788eb770b94a9f0f4f25  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 b72f653fa14c2a69e6af7532c40b324adad5b77f363faf378f4d42af1d636747  ./krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md
@@ -26,7 +26,7 @@ c8dd0c21aa13231315c3746cd60c752227998137ea5110075e32bb3a036ce099  ./krajowe/anal
 d65f73f4fae07035f7eff31ffb68ce8ed014799dca1a04be8a2654a0c0cea611  ./krajowe/analizator-umow-v1/references/umowy-o-prace.md
 152f23e301ca2643fe58b0b91d2ab1337e86fb3582acb0d38a16e5db8c95837d  ./krajowe/analizator-umow-v1/references/zakaz-konkurencji.md
 560d5c5ce8f2c004a4b846b362762d1bbb3ee8d684902e47e0b1dd40b55b27d9  ./krajowe/shared/BRAKI-FORMALNE.md
-4b3240077baca7d1feda3f037fae8143ff644c581073408982aebce761a23183  ./krajowe/shared/FORMAL-CHECK.md
+62106f8237f7039a592f56d7b84d0e361323f6597b57fe99cc3ae66be4f26f3b  ./krajowe/shared/FORMAL-CHECK.md
 1bfe93669d93f94b3ae9c6294895e2c6bf18971ceeb378a1256550e850d7e179  ./krajowe/shared/FORMAT-CYTOWANIA.md
 97f983dd3e1eb6462cafd25f41d767254dc43ced8f380335f23f6920defd5b5c  ./krajowe/shared/HIERARCHIA-ZRODEL.md
 d62b7cc1593b0b63059b4b1df42e3cb9fe18aabbc5addc554b339a2683d48444  ./krajowe/shared/INTERPRETACJE-URZEDOWE.md
@@ -180,5 +180,5 @@ f516617dbeb8440625f4253f69a16d82523f778d35cfd8a4f3f867088f92fd3e  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-72aac138d1baac835a163140422cd25711bcd6915f0d544513aa2b29bfbdec6f  ./references/CHANGELOG.md
+4653709517706128534e7556aff02d52c9227b91a019dfd918fffa03afad30aa  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

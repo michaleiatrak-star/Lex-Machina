@@ -77,7 +77,8 @@ systemami AI — sprawdź, czy dotyczy `references/generator/doktryna-uzupelnien
 
 Przed zwróceniem finalnej wersji:
 
-1. `view shared/HYBRID-VALIDATION.md` — wykonaj pełną walidację.
+1. `view shared/HYBRID-VALIDATION.md` — wykonaj pełną walidację, a przed nią WF-GATE: `view JUR:wymogi-formalne-dokumentow`
+   (forma, umocowanie, elementy konieczne, załączniki, droga wprowadzenia dla tego rodzaju dokumentu).
 2. Jeśli umowa > 15 stron / > 15 § / > 10 odesłań → uruchom dodatkowo
    `workflows/weryfikacja-spojnosci-odeslan.md` (dwuetapowa: inwentaryzacja →
    weryfikacja) — OBOWIĄZKOWE przy tych progach, nie opcjonalne.
@@ -88,7 +89,8 @@ Przed zwróceniem finalnej wersji:
 1. Essentialia z modułu [X] — kompletne, brak ⬛?
 2. Przepisy/progi cytowane w umowie zweryfikowane (✅ [VER] lub ⚠️ [NIEWERYFIKOWANE])?
 3. Dane stron zweryfikowane (KRS/NIP aktualne)?
-4. Prawnik prowadzący sprawę widział draft?
+4. WF-GATE: forma, umocowanie, elementy i załączniki — bez ⛔?
+5. Prawnik prowadzący sprawę widział draft?
 Potwierdź: „tak, generuj" — lub wskaż co poprawić.
 ```
 

@@ -33,6 +33,7 @@ gdy już wiadomo, że trzeba.
 
 **Kryteria (wszystkie muszą być spełnione):**
 - strony jednoznacznie zidentyfikowane (KRS/NIP/CEiDG + sposób reprezentacji),
+- WF-GATE bez ⛔: forma, elementy i załączniki wymagane dla tego dokumentu (`JUR:wymogi-formalne-dokumentow`),
 - przedmiot konkretny, mieszczący się w zakresie działalności klienta,
 - cap odpowiedzialności obecny, w typowym przedziale (zwykle 1–3× rocznego
   wynagrodzenia dla umów B2B usługowych — dostosuj branżowo),

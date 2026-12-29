@@ -39,6 +39,9 @@ Nie przenoś polskiej ochrony lokatorów ani terminów wypowiedzenia.
    Danych rejestrowych aplikacja nie pobiera: poproś o odpis.
 4. **Zezwolenia:** przyrzeczenie za czynność bez wymaganej licencji jest niewykonalne [UM art. 62].
 5. **Język:** gdy umowa ma dwie wersje, wskaż rozstrzygającą.
+6. **Inny dokument niż umowa** (kontrola `WF-GATE`, elementy i forma): regulamin i konsument `umowy-konsument-regulamin.md`, spółka
+   `umowy-korporacyjne-finansowanie.md`, praca i najem `umowy-hr-nieruchomosci.md`, prawa do utworu i dane `umowy-it-ip-dane.md`.
+   Brak modułu → sprawdź ustawę w portalu; gdy jej nie ma, napisz to. Polskich wymogów nie przenoś.
 
 ## Klauzule
 

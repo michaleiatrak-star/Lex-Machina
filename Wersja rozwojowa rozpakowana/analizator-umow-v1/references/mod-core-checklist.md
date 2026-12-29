@@ -34,6 +34,8 @@ TYP DOKUMENTU:
 
 ### A.2 Forma prawna
 
+Pełna macierz (umowy, regulaminy, spółki, pełnomocnictwa, HR, RODO, testament): `view JUR:wymogi-formalne-dokumentow` (WF-GATE).
+
 | Typ dokumentu | Forma wymagana | Skutek braku |
 |---|---|---|
 | Sprzedaż nieruchomości | Akt notarialny (art. 158 KC) | Nieważność bezwzględna |
