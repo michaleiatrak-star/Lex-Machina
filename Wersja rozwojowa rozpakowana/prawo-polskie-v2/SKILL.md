@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.219"
+version: "6.220"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.219 (2026-12-27): Regulamin sklepu B2C: lista kompletności § 1a (zagrożenia, zamówienie, odstąpienie, niezgodność, Konto, opinie, dostępność)
+  Wersja bieżąca: 6.220 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
+  6.219 (2026-12-27): Regulamin sklepu B2C: lista kompletności § 1a (zagrożenia, zamówienie, odstąpienie, niezgodność, Konto, opinie, dostępność)
   6.218 (2026-12-27): Konektor ISAP/ELI: „nie znaleziono” z api.sejm.gov.pl potwierdza drugi urzędowy host ELI (akt DU/1997/517 bywał uznany za nieistniejący); nagłówek strony dwóch aktów („Poz. 824 i 825”) nie wchodzi w treść przepisu
   6.217 (2026-12-27): Odczyt Dz.U. z lat 2000–2011: wielkie litery Ł, Ż, Ń, Ć, Ź i osobne kodowanie formularzy wklejonych w akt (DU/2001/81), ten sam kod co w aplikacji; wyszukiwanie frazy mimo końca wiersza i łącznej pisowni „nie”
   6.215 (2026-12-26): ZADANIA-UBOCZNE: zakres porównania KPC z ustawami zmieniającymi
@@ -24,7 +25,6 @@ changelog: |
   6.208 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
   6.207 (2026-12-24): Inspekcja 2026-12-24: SOP t.j. 2026/1761, 11 brakujących wierszy aktów, 2026/1123 art. 34–35 w rejestrze zmian
   6.206 (2026-12-24): Klucze JUR:kwalifikator-karny i JUR:kontroler-kompletnosci, więc router podstawia moduł wybranego kraju
-  6.204 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

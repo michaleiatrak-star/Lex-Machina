@@ -2,7 +2,7 @@ ef90c137c5ad43457c727d433d5e86513dd462800b31f7381ebd6e81f2f27dd4  ./KATALOG-TJ.m
 73c2c6d338d56622d265d654292034fb75831ca175254c0c36aaa6f6acec95d0  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-4bdccd49fd3a4eb3decf38dbab77821746ef227c8296b6b4fbb0c5f48bba94c8  ./SKILL.md
+c51920d17def4eb5ac885dc4f91cab9a077535ead9bd1e82458f91a4e427076d  ./SKILL.md
 093c6c955c2e40877ce46303c65788fd9fb79ac406759e8c35750ce8192e8ef6  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -42,7 +42,7 @@ b360e4038683d12ed2b95e9ae09fed512f604c4dcfdaec94721d54f56e79ad64  ./modules/mod-
 56cd769d2e4871c90127dbcd9df74105cb24811b5456c020806bb968ad5bac16  ./modules/mod-KPC-art162-zastrzezenie-protokol.md
 7128c9298b8c8155886399649596829cff8c5158764d13374c7dc10bb654154d  ./modules/mod-KPC-current-state-COV.md
 7356bc1620fa3231465e8d03d1a1855413d1bd3ddbbc4ce71cfea9ca7ad1051d  ./modules/mod-KPC-egzekucja-windykacja.md
-a6aedc5b5d9951a5ad0bf78c8102a3261097bb99ae0dba16cb85156b37f595d2  ./modules/mod-KPC-nieproces-czesc-ogolna.md
+1a021bb171db9854d87144d9f9b215ea3b116ea90970784955cd549e3dd2f0a1  ./modules/mod-KPC-nieproces-czesc-ogolna.md
 a9b864e819d9aaa181db7583d75262772b71d3017cfcd41e23edd97e9550cd90  ./modules/mod-KPC-prawomocnosc-granice-apelacji.md
 83fca7dc220c7888b91734403f4d370f124a32995377080fab451ff9acf1206f  ./modules/mod-KPC-uzupelnienie-pokrycia-2026.md
 e2ded7b0062240caa8a10c6678964283937d6eb2373c029db54996279c5606c5  ./modules/mod-KRO-opieka-i-kuratela.md
@@ -127,7 +127,7 @@ e9fa3b2c05e806c03c771a58496d8d3345122062956036511a15a66e7a52ae2d  ./modules/mod-
 7758ae95d4fe742bcfe875d04bbf2d8c944ad08697f980c875b86ab471dd9c40  ./modules/mod-ustawa-zastaw-rejestrowy.md
 3f7dab57a7844410d7b8b3de7f0ee2c472073af4e11e494d505409d2329f0238  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 6d853c0d9b1821708e3493dcabb77c2b917ecc7f25ece2c54d6bff77b9bf72f6  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-06a70355721856b5e1c0c767e7d767b62ea877d93204291b51712a0d329c4299  ./references/CHANGELOG.md
+370dad85e0fda58169e25ce5eb012a322180ea269ed6a70c6f95fe0415ee341a  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

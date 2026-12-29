@@ -1,6 +1,6 @@
 ---
 name: dr-02-prawo-cywilne-rodzinne-gospodarcze
-version: "3.181"
+version: "3.182"
 description: "Prawo cywilne, rodzinne i gospodarcze: KC, KPC, spadki, rodzina, spółki, upadłość, restrukturyzacja, windykacja i odpowiedzialność kontraktowa/deliktowa."
 dependencies:
   requires:
@@ -506,7 +506,7 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
   [✓] OK    mod-PrUp-PrRestr-uzupelnienie-pokrycia-2026
               (Prawo upadłościowe i restrukturyzacyjne — wspólna nawigacja; źródło i procedura, fresh/temporal gate)
   [✓] OK    mod-PrUpad-postepowania-odrebne-426-491-38
-              (Prawo upadłościowe — postępowania odrębne od art. 426 do art. 491^38; źródło i procedura, fresh/temporal gate)
+              (Prawo upadłościowe — postępowania odrębne od art. 426 do art. 491³⁸; źródło i procedura, fresh/temporal gate)
   [✓] OK    mod-PrUpad-likwidacja-miedzynarodowe-szczegolne
               (Prawo upadłościowe — dalsza likwidacja, postępowanie międzynarodowe i odrębne; źródło i procedura, fresh/temporal gate)
   [✓] OK    mod-PrRestr-dzial-III-nadzorca-zarzadca
@@ -558,7 +558,7 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
                zainteresowanych], odrębności dowodowe (przesłuchanie
                bez przyrzeczenia, pod nieobecność uczestników),
                apelacja vs zażalenie [518 — kryterium ISTOTY SPRAWY],
-               skarga kasacyjna [519(1) — katalog CZĘŚCIOWY].
+               skarga kasacyjna [519¹ — katalog CZĘŚCIOWY].
                UWAGA: źródło Rzędu 2 (5 niezależnych serwisów),
                znacznik [ZALECANA WERYFIKACJA RZĄD 1]; jednostki, których
                NUMERU nie odczytano, oznaczone w module jako [NR ?].

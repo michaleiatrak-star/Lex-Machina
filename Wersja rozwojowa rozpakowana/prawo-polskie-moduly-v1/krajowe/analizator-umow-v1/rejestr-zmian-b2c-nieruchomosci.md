@@ -27,7 +27,7 @@
 - Cena lokalu = metraż × cena za m² wg Polskiej Normy (art. 5a ustawy deweloperskiej)
 - Portal DOM – publiczne statystyki cen transakcyjnych mieszkań (UFG)
 - Nowelizacja ustawy deweloperskiej (zakaz podwyżki ceny po umowie, 4-krotny zwrot opłaty rezerwacyjnej, odbiory) – PROJEKT
-- Solidarna odpowiedzialność inwestora za podwykonawców – termin na sprzeciw (art. 647^1 KC)
+- Solidarna odpowiedzialność inwestora za podwykonawców – termin na sprzeciw (art. 647¹ KC)
 - Reforma planowania przestrzennego – koniec studiów, WZ tylko po planie ogólnym (przesunięcia terminów)
 - Prawo budowlane – nowelizacja z 4 grudnia 2025 r. (definicje budynków, rozwiązania zamienne)
 - Spółdzielnie mieszkaniowe i własność lokali – nowela z 4 grudnia 2025 r.
@@ -53,7 +53,7 @@ Uwaga metodyczna: brak aktu w ELI ustalono na podstawie wyszukiwania tytułów o
 ### Przedsiębiorca – osoba fizyczna na prawach konsumenta: oświadczenie o (braku) zawodowego charakteru umowy
 - Akt: Ustawa z 5 sierpnia 2025 r. o zmianie ustawy – Kodeks postępowania cywilnego, ustawy – Kodeks cywilny oraz niektórych innych ustaw, Dz.U. 2025 poz. 1172 (ELI DU/2025/1172), ogł. 2025-08-26
 - W życie / stosowanie: art. 2 (KC), art. 9 (UPK) i art. 13 – 2025-11-27. Pozostałe części (KPC) wchodzą 2025-09-10, 2026-03-01, 2026-06-01 i 2027-03-01
-- Przepisy: KC art. 385^5 § 1^1, art. 556^4 § 2, art. 556^5 § 2; UPK art. 7aa ust. 2. Art. 13: do umów zawartych przed 2025-11-27 stosuje się przepisy dotychczasowe
+- Przepisy: KC art. 385⁵ § 1¹, art. 556⁴ § 2, art. 556⁵ § 2; UPK art. 7aa ust. 2. Art. 13: do umów zawartych przed 2025-11-27 stosuje się przepisy dotychczasowe
 - Skutek dla umów: jeżeli z treści umowy nie wynika, czy ma ona charakter zawodowy, jednoosobowy przedsiębiorca może najpóźniej przy jej zawarciu oświadczyć, czy ma ona dla niego taki charakter. Druga strona nie może uzależniać zawarcia umowy od złożenia takiego oświadczenia, więc nie można wpisać do wzorca B2B obowiązkowego oświadczenia o „zawodowym charakterze”. Warto natomiast przewidzieć w umowie miejsce na dobrowolne oświadczenie.
 - Źródła eksperckie: https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=1304 (rządowy projekt z uzasadnieniem, druk 1304)
 - Weryfikacja: ELI 2026-12-20 (tekst art. 2, 9, 13, 16)
@@ -77,8 +77,8 @@ Uwaga metodyczna: brak aktu w ELI ustalono na podstawie wyszukiwania tytułów o
 ### Odpowiedzialność za produkty wadliwe (dyrektywa 2024/2853 „PLD”) – PROJEKT, wdrożenie po terminie
 - Akt: Dyrektywa (UE) 2024/2853 z 23.10.2024, CELEX 32024L2853 (uchyla dyrektywę 85/374/EWG). Wdrożenie w PL: projekt ustawy o zmianie ustawy – Kodeks cywilny oraz ustawy – Kodeks postępowania cywilnego (UC163, MS). Na RCL od września 2026; według stanu na 2026-10-08 w konsultacjach. **PROJEKT**
 - W życie / stosowanie: dyrektywa – transpozycja do 2026-12-09 (art. 22); stosuje się do produktów wprowadzonych do obrotu lub oddanych do użytku po 2026-12-08, czyli od 2026-12-09 (art. 2 ust. 1 po sprostowaniu)
-- Przepisy: projekt – uchylenie KC art. 449^1–449^10 i zastąpienie ich art. 449^12–449^27 (produkt obejmuje oprogramowanie), nowy dział IVh KPC (art. 479^130–479^135)
-- Skutek dla umów: w łańcuchu dostaw (B2B) trzeba zaktualizować klauzule regresowe i ubezpieczeniowe pod rozszerzoną odpowiedzialność (oprogramowanie, aktualizacje, podmioty realizujące zamówienia, platformy). Wobec poszkodowanego odpowiedzialności nie można umownie wyłączyć. Do czasu nowelizacji stosuje się art. 449^1 i nast. KC w obecnym brzmieniu, wykładane prounijnie.
+- Przepisy: projekt – uchylenie KC art. 449¹–449¹⁰ i zastąpienie ich art. 449¹²–449²⁷ (produkt obejmuje oprogramowanie), nowy dział IVh KPC (art. 479¹³⁰–479¹³⁵)
+- Skutek dla umów: w łańcuchu dostaw (B2B) trzeba zaktualizować klauzule regresowe i ubezpieczeniowe pod rozszerzoną odpowiedzialność (oprogramowanie, aktualizacje, podmioty realizujące zamówienia, platformy). Wobec poszkodowanego odpowiedzialności nie można umownie wyłączyć. Do czasu nowelizacji stosuje się art. 449¹ i nast. KC w obecnym brzmieniu, wykładane prounijnie.
 - Źródła eksperckie: https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy---kodeks-cywilny-oraz-ustawy---kodeks-postepowania-cywilnego (KPRM); https://www.prawo.pl/biznes/projekt-ms-nowe-przepisy-kc-i-kpc-o-produktach-wadliwych,1551479.html (prawo.pl); https://www.parp.gov.pl/component/content/article/88223:dyrektywa-pld-2024-2853-czyli-nowa-odslona-odpowiedzialnosci-za-produkt-niebezpieczny (PARP)
 - Weryfikacja: EUR-Lex 2026-12-20 (art. 2, 22); ELI 2026-12-20 – brak aktu. Numeracja przepisów projektu – NIEZWERYFIKOWANE (wg KPRM/literatury)
 
@@ -92,9 +92,9 @@ Uwaga metodyczna: brak aktu w ELI ustalono na podstawie wyszukiwania tytułów o
 
 ### Rejestr klauzul niedozwolonych UOKiK – koniec stosowania przepisów przejściowych (17.04.2026)
 - Akt: Ustawa z 5 sierpnia 2015 r. o zmianie ustawy o ochronie konkurencji i konsumentów oraz niektórych innych ustaw, Dz.U. 2015 poz. 1634 (ELI DU/2015/1634), ogł. 2015-10-16
-- W życie / stosowanie: ustawa – 2016-04-17. Art. 8 i 9 (stosowanie dotychczasowych przepisów do spraw i wpisów w rejestrze) – nie dłużej niż 10 lat, tj. do 2026-04-17. Uchylenie KPC art. 479^45 (rejestr) – po 10 latach od wejścia w życie (art. 12)
-- Przepisy: art. 8, 9, 12 ustawy z 2015 r.; KPC art. 479^43 i 479^45 (dawne)
-- Skutek dla umów: od 2026-04-18 wpisy w rejestrze klauzul nie mają już skutku „rozszerzonej prawomocności” wobec osób trzecich. Rejestr nadal jest cenną wskazówką przy ocenie abuzywności (art. 385^1 KC), ale nie stanowi samodzielnej podstawy zakazu. Obecnie klauzule zwalcza się decyzjami Prezesa UOKiK (art. 23b uokik; zakaz – art. 23a). Prawomocna decyzja działa wobec danego przedsiębiorcy i wszystkich konsumentów, którzy zawarli z nim umowę na podstawie wskazanego wzorca (art. 23d).
+- W życie / stosowanie: ustawa – 2016-04-17. Art. 8 i 9 (stosowanie dotychczasowych przepisów do spraw i wpisów w rejestrze) – nie dłużej niż 10 lat, tj. do 2026-04-17. Uchylenie KPC art. 479⁴⁵ (rejestr) – po 10 latach od wejścia w życie (art. 12)
+- Przepisy: art. 8, 9, 12 ustawy z 2015 r.; KPC art. 479⁴³ i 479⁴⁵ (dawne)
+- Skutek dla umów: od 2026-04-18 wpisy w rejestrze klauzul nie mają już skutku „rozszerzonej prawomocności” wobec osób trzecich. Rejestr nadal jest cenną wskazówką przy ocenie abuzywności (art. 385¹ KC), ale nie stanowi samodzielnej podstawy zakazu. Obecnie klauzule zwalcza się decyzjami Prezesa UOKiK (art. 23b uokik; zakaz – art. 23a). Prawomocna decyzja działa wobec danego przedsiębiorcy i wszystkich konsumentów, którzy zawarli z nim umowę na podstawie wskazanego wzorca (art. 23d).
 - Źródła eksperckie: https://www.prawo.pl/biznes/rejestr-klauzul-niedozwolonych-od-18-kwietnia-2026-r,1543119.html (prawo.pl); https://uokik.gov.pl/Download/1746 (UOKiK – materiał o rejestrze; treści nie weryfikowano)
 - Weryfikacja: ELI 2026-12-20 (tekst art. 8, 9, 12)
 
@@ -121,7 +121,7 @@ Uwaga metodyczna: brak aktu w ELI ustalono na podstawie wyszukiwania tytułów o
 ### Konsumencka pożyczka lombardowa (nowa ustawa) i korekta KC/UKK
 - Akt: Ustawa z 14 kwietnia 2023 r. o konsumenckiej pożyczce lombardowej, Dz.U. 2023 poz. 1285 (ELI DU/2023/1285), ogł. 2023-07-06; zmieniona ustawą z 20 marca 2024 r. o zmianie ustawy – Kodeks cywilny, ustawy o kredycie konsumenckim oraz ustawy o konsumenckiej pożyczce lombardowej, Dz.U. 2024 poz. 653 (ELI DU/2024/653), ogł. 2024-04-29
 - W życie / stosowanie: 2024-01-07 (ustawa lombardowa); 2024-04-29 (Dz.U. 2024 poz. 653). Kolejne zmiany: Dz.U. 2026 poz. 875 (od 2027-01-01, zmiany w art. 37–39 o rejestrze: brak wpisu lub decyzji KNF w terminie pozwala rozpocząć działalność po 45 dniach od wniosku) i Dz.U. 2026 poz. 1206 (od 2027-01-11)
-- Przepisy: odrębny reżim pożyczki zabezpieczonej przewłaszczeniem lub zastawem rzeczy ruchomej, zmiany UKK, UPK i KC. Ustawa z 2024 r. uchyliła KC art. 385^5 § 2 i art. 720^6 oraz UKK art. 2 ust. 2
+- Przepisy: odrębny reżim pożyczki zabezpieczonej przewłaszczeniem lub zastawem rzeczy ruchomej, zmiany UKK, UPK i KC. Ustawa z 2024 r. uchyliła KC art. 385⁵ § 2 i art. 720⁶ oraz UKK art. 2 ust. 2
 - Skutek dla umów: konsumenckie pożyczki „pod zastaw” (lombardy) podlegają szczególnym limitom i wymogom formy: umowa wymaga formy pisemnej pod rygorem nieważności (art. 8 ust. 1, t.j. Dz.U. 2024 poz. 1111), a konsument odpowiada co do zasady wyłącznie przedmiotem zabezpieczenia (art. 6 ust. 2). Ustawy nie stosuje się do banków, oddziałów banków zagranicznych i SKOK (art. 2 ust. 2). Wzorce lombardów i pożyczek z przewłaszczeniem należy sprawdzić z ustawą z 2023 r., a nie z ogólnymi przepisami KC.
 - Źródła eksperckie: https://www.sejm.gov.pl/Sejm9.nsf/druk.xsp?nr=3071 (rządowy projekt z uzasadnieniem, druk 3071); https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=227 (projekt nowelizacji 2024, druk 227)
 - Weryfikacja: ELI 2026-12-20 (metadane, tekst Dz.U. 2024 poz. 653)
@@ -170,7 +170,7 @@ Uwaga metodyczna: brak aktu w ELI ustalono na podstawie wyszukiwania tytułów o
 - Akt: brak ustawy krajowej. Podstawa: rozporządzenie (UE) 2016/1011 (BMR), CELEX 32016R1011 (konsolidacja 2026-01-01), oraz decyzje i komunikaty KNF i Komitetu Sterującego NGR. Wcześniej rekomendowanym zamiennikiem był WIRON; w XII 2024 NGR wybrała POLSTR
 - W życie / stosowanie: wg literatury: KNF uznała POLSTR za wskaźnik istotny (VIII 2026); WIBOR/WIBID O/N bez publikacji od 2026-10-01; WIBOR 1Y do ok. 2026-12-22; oczekiwanie KNF: brak nowych umów z WIBOR od 2027-01-01; WIBOR 1M/3M/6M publikowane do 2036-12-31 – **NIEZWERYFIKOWANE** (strona KNF niedostępna 2026-12-20, HTTP 503)
 - Przepisy: BMR art. 3 (wskaźnik istotny), art. 28 ust. 2 (plany awaryjne), art. 23b i nast. (wskaźnik zastępczy); UKH (DU/2017/819) i UKK – obowiązki informacyjne o wskaźniku
-- Skutek dla umów: od 2027 r. nowe umowy kredytu o zmiennej stopie powinny opierać się na POLSTR, z klauzulą fallback zgodną z art. 28 ust. 2 BMR i pełną informacją o ryzyku. Istniejące umowy z WIBOR 1M/3M/6M zachowują wskaźnik do czasu jego likwidacji. Klauzule zmiany wskaźnika podlegają kontroli abuzywności (art. 385^1 KC).
+- Skutek dla umów: od 2027 r. nowe umowy kredytu o zmiennej stopie powinny opierać się na POLSTR, z klauzulą fallback zgodną z art. 28 ust. 2 BMR i pełną informacją o ryzyku. Istniejące umowy z WIBOR 1M/3M/6M zachowują wskaźnik do czasu jego likwidacji. Klauzule zmiany wskaźnika podlegają kontroli abuzywności (art. 385¹ KC).
 - Źródła eksperckie: https://www.knf.gov.pl/dla_rynku/Wskazniki_referencyjne/prace_grupy (KNF – prace NGR); https://www.knf.gov.pl/knf/pl/komponenty/img/Zaktualizowana_Mapa_Drogowa_procesu_zaprzestania_opracowywania_WIBID_i_WIBOR_oraz_wdrozenia_indeksu_POLSTR_93430.pdf (KNF/NGR – Mapa Drogowa)
 - Weryfikacja: EUR-Lex 2026-12-20 (BMR – status); daty harmonogramu – NIEZWERYFIKOWANE
 
@@ -234,10 +234,10 @@ Uwaga metodyczna: brak aktu w ELI ustalono na podstawie wyszukiwania tytułów o
 - Źródła eksperckie: https://ceo.com.pl/zakaz-podwyzszania-cen-mieszkan-przez-deweloperow-20274 (komunikat KPRM 2026-12-15 w relacji prasowej); https://turczanieruchomosci.pl/2026/09/02/nowelizacja-ustawy-deweloperskiej-2026/ (kancelaria); https://www.portalsamorzadowy.pl/polityka-i-spoleczenstwo/rzad-we-wtorek-ma-sie-zajac-sie-projektem-zwiekszajacym-ochrone-nabywcow-mieszkan-od-deweloperow,688299.html
 - Weryfikacja: ELI 2026-12-20 – brak aktu; treść i numer UD361 – NIEZWERYFIKOWANE (brak dostępu do RCL)
 
-### Solidarna odpowiedzialność inwestora za podwykonawców – termin na sprzeciw (art. 647^1 KC)
+### Solidarna odpowiedzialność inwestora za podwykonawców – termin na sprzeciw (art. 647¹ KC)
 - Akt: Ustawa z 9 października 2025 r. o zmianie ustawy – Kodeks cywilny, Dz.U. 2025 poz. 1508 (ELI DU/2025/1508), ogł. 2025-11-03
 - W życie / stosowanie: 2025-12-04; stosuje się także do umów zawartych wcześniej (art. 2)
-- Przepisy: KC art. 647^1 § 1 (sprzeciw składany podwykonawcy i wykonawcy), § 1^1 (30 dni od doręczenia zgłoszenia; w umowie inwestor–wykonawca można zastrzec termin krótszy), § 1^2 (w umowach podwykonawczych termin nie krótszy niż w umowie głównej)
+- Przepisy: KC art. 647¹ § 1 (sprzeciw składany podwykonawcy i wykonawcy), § 1¹ (30 dni od doręczenia zgłoszenia; w umowie inwestor–wykonawca można zastrzec termin krótszy), § 1² (w umowach podwykonawczych termin nie krótszy niż w umowie głównej)
 - Skutek dla umów: w umowach o roboty budowlane można skrócić termin na sprzeciw (np. 7–14 dni) i trzeba to przenieść na cały łańcuch podwykonawców. Przepis działa wstecznie wobec umów w toku, co wymaga przeglądu procedur zgłoszeń.
 - Źródła eksperckie: https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=1425 (rządowy projekt z uzasadnieniem, druk 1425); https://cms.law/en/pol/legal-updates/nowe-zasady-zglaszania-sprzeciwu-wobec-wykonywania-robot-budowlanych-przez-podwykonawce (CMS)
 - Weryfikacja: ELI 2026-12-20 (tekst)
@@ -261,7 +261,7 @@ Uwaga metodyczna: brak aktu w ELI ustalono na podstawie wyszukiwania tytułów o
 ### Spółdzielnie mieszkaniowe i własność lokali – nowela z 4 grudnia 2025 r.
 - Akt: Ustawa z 4 grudnia 2025 r. o zmianie ustawy o spółdzielniach mieszkaniowych oraz niektórych innych ustaw, Dz.U. 2026 poz. 39 (ELI DU/2026/39), ogł. 2026-01-13
 - W życie / stosowanie: 2026-01-28
-- Przepisy: usm art. 8^3 ust. 1^2–1^6 (ograniczenie kręgu pełnomocników na walnym zgromadzeniu), art. 49, 49^1, 27^3a; uwl art. 21 ust. 3 i art. 32a; ustawa o KZN art. 3 ust. 1 pkt 4 (najem instytucjonalny i SLPL)
+- Przepisy: usm art. 8³ ust. 1²–1⁶ (ograniczenie kręgu pełnomocników na walnym zgromadzeniu), art. 49, 49¹, 27³a; uwl art. 21 ust. 3 i art. 32a; ustawa o KZN art. 3 ust. 1 pkt 4 (najem instytucjonalny i SLPL)
 - Skutek dla umów: pełnomocnictwa członków spółdzielni do udziału w walnym zgromadzeniu muszą spełniać nowe wymogi (osoba bliska z oświadczeniem pod rygorem nieważności, ale nie osoba pozostająca we wspólnym pożyciu; adwokat lub radca; inny członek tej samej spółdzielni). Pełnomocnictwo doręcza się spółdzielni najpóźniej 3 dni przed zgromadzeniem, a pełnomocnik nie głosuje nad wyborem i odwołaniem członków rady nadzorczej i zarządu. Wzory pełnomocnictw trzeba zaktualizować.
 - Źródła eksperckie: https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=1938 (rządowy projekt z uzasadnieniem, druk 1938)
 - Weryfikacja: ELI 2026-12-20 (tekst)

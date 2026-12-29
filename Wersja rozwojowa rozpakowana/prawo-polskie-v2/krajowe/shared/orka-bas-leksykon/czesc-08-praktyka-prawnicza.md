@@ -366,13 +366,13 @@ NAKAZ ZAPŁATY W POSTĘPOWANIU UPOMINAWCZYM (art. 480¹ i 499 KPC):
   Nakaz = tytuł egzekucyjny po uprawomocnieniu
 
 SPRZECIW OD NAKAZU UPOMINAWCZEGO (art. 505 § 1 KPC — dopuszczalność;
-art. 480[3] KPC — tryb; ⛔ art. 503 KPC UCHYLONY):
+art. 480³ KPC — tryb; ⛔ art. 503 KPC UCHYLONY):
   Termin: 2 TYGODNIE od doręczenia, gdy doręczenie w kraju
           MIESIĄC, gdy doręczenie poza krajem na terytorium UE
           3 MIESIĄCE, gdy doręczenie poza terytorium UE
-          (art. 480[2] § 2 pkt 1-2 i 4 KPC)
+          (art. 480² § 2 pkt 1-2 i 4 KPC)
   ⛔ ZARZUTY od nakazu NAKAZOWEGO: MIESIĄC przy doręczeniu na terytorium UE,
-          w tym w Polsce (art. 480[2] § 2 pkt 3 KPC)
+          w tym w Polsce (art. 480² § 2 pkt 3 KPC)
   Charakter: termin USTAWOWY PROCESOWY — spóźniony sprzeciw podlega odrzuceniu, ale przy uchybieniu bez winy
     można wnosić o PRZYWRÓCENIE TERMINU w ciągu tygodnia od ustania przyczyny, dołączając sprzeciw (art. 168–169 KPC)
   Skutek sprzeciwu: nakaz traci moc W CZĘŚCI ZASKARŻONEJ (art. 505 §2 KPC);

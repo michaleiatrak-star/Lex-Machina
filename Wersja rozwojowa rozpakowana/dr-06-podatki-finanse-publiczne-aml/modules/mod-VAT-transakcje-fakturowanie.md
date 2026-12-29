@@ -143,7 +143,7 @@ pokrycia VAT)
 
 ⭐⭐⭐ DEFINICJE — DWA RÓŻNE ŹRÓDŁA, NIE MYLIĆ:
   □ PRZEDSIĘBIORSTWO — ustawa o VAT NIE DEFINIUJE; stosuje się definicję
-    z **art. 55(1) Kodeksu cywilnego** (zorganizowany zespół składników
+    z **art. 55¹ Kodeksu cywilnego** (zorganizowany zespół składników
     niematerialnych i materialnych przeznaczony do prowadzenia
     działalności gospodarczej)
   □ ZORGANIZOWANA CZĘŚĆ PRZEDSIĘBIORSTWA — definicja WŁASNA ustawy VAT:

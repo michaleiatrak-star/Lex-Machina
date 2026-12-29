@@ -4,7 +4,7 @@
 **Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
-**Korekta 2026-12-13:** droga odwołania od decyzji WZON (sąd pracy i ubezpieczeń społecznych, nie SKO/WSA) i kwoty zaokrąglone w górę — sprawdzone w t.j. z ELI: Dz.U. 2026 poz. 873 (art. 4 ust. 2, art. 30), poz. 884 (art. 6c ust. 8), poz. 468 (art. 477^9 KPC).
+**Korekta 2026-12-13:** droga odwołania od decyzji WZON (sąd pracy i ubezpieczeń społecznych, nie SKO/WSA) i kwoty zaokrąglone w górę — sprawdzone w t.j. z ELI: Dz.U. 2026 poz. 873 (art. 4 ust. 2, art. 30), poz. 884 (art. 6c ust. 8), poz. 468 (art. 477⁹ KPC).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** Ustawa o świadczeniu wspierającym — t.j. Dz.U. 2026 poz. 873 | Ustawa o rehabilitacji — Dz.U. 2026 poz. 884 t.j. ze zm.
@@ -69,10 +69,10 @@ ETAP 1 — Ustalenie poziomu potrzeby wsparcia (organ: WZON):
      + kwestionariusz samooceny + dokumentacja medyczna
   2. WZON przeprowadza ocenę funkcjonalną (25 najwyższych wyników z 32 czynności)
   3. Decyzja WZON ustalająca poziom potrzeby wsparcia w skali 0–100 pkt (świadczenie od 70)
-  4. NAJPIERW wniosek o ponowne rozpatrzenie sprawy do WZON — 14 DNI od doręczenia (art. 6b^5
+  4. NAJPIERW wniosek o ponowne rozpatrzenie sprawy do WZON — 14 DNI od doręczenia (art. 6b⁵
      ust. 5 ustawy o rehabilitacji); bez niego decyzja staje się ostateczna
   5. Odwołanie od decyzji WZON → sąd rejonowy — sąd pracy i ubezpieczeń społecznych (art. 6c ust. 8
-     ustawy o rehabilitacji; art. 477^8 § 2 pkt 4a KPC); wnosi się do WZON w terminie miesiąca od doręczenia (art. 477^9 § 1 KPC).
+     ustawy o rehabilitacji; art. 477⁸ § 2 pkt 4a KPC); wnosi się do WZON w terminie miesiąca od doręczenia (art. 477⁹ § 1 KPC).
      NIE SKO ani WSA: decyzja WZON nie podlega kontroli sądów administracyjnych.
 
 ETAP 2 — Przyznanie świadczenia (organ: ZUS):
@@ -118,15 +118,15 @@ Poziom potrzeby wsparcia = suma 25 NAJWYŻSZYCH iloczynów spośród 32 czynnoś
 □ Czy dokumentacja medyczna była kompletna przy ocenie?
 
 KROK 1 — wniosek o PONOWNE ROZPATRZENIE do WZON w 14 DNI od doręczenia decyzji
-  (art. 6b^5 ust. 5 ustawy o rehabilitacji)
+  (art. 6b⁵ ust. 5 ustawy o rehabilitacji)
 
 KROK 2 — ODWOŁANIE (od decyzji WZON ustalającej poziom potrzeby wsparcia):
-  → Do sądu REJONOWEGO (sąd pracy i ubezpieczeń społecznych; art. 477^8 § 2 pkt 4a KPC) — art. 6c ust. 8 ustawy o rehabilitacji
+  → Do sądu REJONOWEGO (sąd pracy i ubezpieczeń społecznych; art. 477⁸ § 2 pkt 4a KPC) — art. 6c ust. 8 ustawy o rehabilitacji
     (t.j. Dz.U. 2026 poz. 884)
   → Wnosi się na piśmie do WZON (albo do protokołu) w terminie MIESIĄCA od doręczenia
-    — art. 477^9 § 1 KPC (t.j. Dz.U. 2026 poz. 468); WZON w 30 dni przekazuje akta
-    do sądu albo sam zmienia decyzję, gdy uzna odwołanie za słuszne (art. 477^9 § 2 KPC)
-  → Stroną w sądzie jest WZON (art. 477^11 § 1 KPC); sąd orzeka co do istoty (art. 477^14 § 2 KPC)
+    — art. 477⁹ § 1 KPC (t.j. Dz.U. 2026 poz. 468); WZON w 30 dni przekazuje akta
+    do sądu albo sam zmienia decyzję, gdy uzna odwołanie za słuszne (art. 477⁹ § 2 KPC)
+  → Stroną w sądzie jest WZON (art. 477¹¹ § 1 KPC); sąd orzeka co do istoty (art. 477¹⁴ § 2 KPC)
   ⚠️ NIE SKO → WSA: to nie jest droga sądowoadministracyjna
   ⚠️ Punktacji WZON nie podważysz w odwołaniu od decyzji ZUS: sąd jej nie kontroluje,
     a odwołanie oparte wyłącznie na zarzutach do decyzji WZON odrzuca
@@ -209,9 +209,9 @@ Cechy świadczenia:
   □ Nie podlega podatkowi dochodowemu
   □ Nie może być zajęte przez komornika
   □ Czas: jak ważność decyzji WZON — na okres orzeczenia o niepełnosprawności, najwyżej 7 lat
-    (art. 6b^5 ust. 3 ustawy o rehabilitacji; art. 26 ust. 5); kolejny wniosek do WZON najwcześniej
-    3 miesiące przed upływem ważności (art. 6b^3 ust. 2), ale przy zmianie zdolności do samodzielnego
-    funkcjonowania — w każdym czasie (art. 6b^6 ust. 1)
+    (art. 6b⁵ ust. 3 ustawy o rehabilitacji; art. 26 ust. 5); kolejny wniosek do WZON najwcześniej
+    3 miesiące przed upływem ważności (art. 6b³ ust. 2), ale przy zmianie zdolności do samodzielnego
+    funkcjonowania — w każdym czasie (art. 6b⁶ ust. 1)
 ```
 
 ---
@@ -298,7 +298,7 @@ web_search: "ustawa świadczenie wspierające Dz.U. 2023 poz. 1429 isap.sejm.gov
 |---|---|
 | Orzeczenie o stopniu niepełnosprawności | `mod-ustawa-rehabilitacja-PFRON` |
 | Odwołanie od decyzji ZUS | `mod-SUS-ZUS-ubezpieczenia-spoleczne` |
-| Odwołanie od decyzji WZON → sąd pracy i ubezpieczeń społecznych | `mod-SUS-ZUS-ubezpieczenia-spoleczne` (tryb art. 477^8 i n. KPC) |
+| Odwołanie od decyzji WZON → sąd pracy i ubezpieczeń społecznych | `mod-SUS-ZUS-ubezpieczenia-spoleczne` (tryb art. 477⁸ i n. KPC) |
 | Stare 500+ (świadczenie uzupełniające) | `mod-ustawa-rehabilitacja-PFRON` → Aneks |
 | Pomoc społeczna (DPS, usługi opiekuńcze) | `mod-ustawa-pomoc-spoleczna` |
 | Pismo: odwołanie od WZON / ZUS | `pisma-procesowe-v3` |

@@ -1,6 +1,7 @@
 # CHANGELOG — prawo-polskie-moduly-v1
 
 ## 1.4 (2026-12-19)
+- 1.26 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
 - 1.25 (2026-12-27): Uwagi z ocen pism: najem w interesie wynajmującego, korekta umowy IT, numer rachunku i rekompensata w wezwaniu, sprzeciw SPA-7 (KC, KPC, PrAut, UTH, charakterystyka energetyczna; ELI 2026-12-27)
 - 1.24 (2026-12-27): SPA-sprzeciw: reguły układania zarzutów SPA-1…SPA-6 (zarzut do każdej części żądania, zarzuty ewentualne bez przyznania, fakty sporne, przedawnienie od rodzaju umowy, wykazany termin; KC, KPC; ELI 2026-12-27)
 - 1.23 (2026-12-27): ZADANIA-UBOCZNE: wymagalność każdego roszczenia, dokument w posiadaniu pozwanego, zarzuty przeciwnika uprzedzane w pozwie, termin 60 dni zamiast umownego (KC, KPC, UTH; ELI 2026-12-27)
