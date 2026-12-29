@@ -3,10 +3,10 @@ pieszo-rowerowe, smycz i dystans
 v1.0.0 (dodany 2026-08-04, na żądanie użytkownika)
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
-**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (art. 77 — niezachowanie ostrożności przy trzymaniu zwierzęcia).
+**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (zm. po t.j.: 2026/1775 [OD 2027-01-07: 2026/1775] — art. 60¹ § 4 pkt 2, 2a, 3 (uchylone); art. 77 — niezachowanie ostrożności przy trzymaniu zwierzęcia, bez zmian).
 **Akt:** rozporządzenie w sprawie znaków i sygnałów drogowych — t.j. Dz.U. 2019 poz. 2310 (zm. po t.j.: 2021/433, 2021/2065, 2022/2372, 2026/133 od 2026-02-19 — § 54, 62–64, 66, 67a, 77a–77b, 84, 86 i załącznik; nie dotyczy znaków C-13 i C-16, na których opiera się moduł).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (terminy i progi: W-1).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-29 (nowelizacje po t.j. — W-2/W-4–W-6: KW — 2026/1775; wcześniej 2026-11-14: terminy i progi: W-1).
+**Stan prawny na dzień:** 2026-12-29 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Zweryfikowano 2026-08-04 (ZASADA 14): Rząd 2B — liczne portale
 prawnicze i motoryzacyjne/rowerowe, w tym realny, udokumentowany

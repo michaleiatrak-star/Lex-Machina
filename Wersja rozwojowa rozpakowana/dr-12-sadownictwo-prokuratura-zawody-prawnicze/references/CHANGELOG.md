@@ -1,5 +1,6 @@
 # CHANGELOG — dr-12-sadownictwo-prokuratura-zawody-prawnicze
 
+- 4.70 (2026-12-29): Przegląd ELI 2026-12-29: 2026/846 (KKS), 2026/1669 (UKAS, PrBank) i 2026/1746 w mocy od 2026-12-26; 2026/1775 (KW, UWL, opłata skarbowa), 2026/1780 (PrEn), t.j. PrStow 2026/1772
 - 4.69 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 4.68 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 - 4.67 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty

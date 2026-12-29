@@ -1,10 +1,10 @@
 # mod-KW-art119-131-przeciwko-mieniu
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
+**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (zm. po t.j.: 2026/1775 [OD 2027-01-07: 2026/1775] — art. 60¹ § 4 pkt 2, 2a, 3 (uchylone)).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-29 (nowelizacje po t.j. — W-2/W-4–W-6: KW — 2026/1775; wcześniej 2026-12-16: W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-29 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.1 | **Dodano:** 2026-07-17 | **Zaktualizowano:** 2026-07-17 (druga weryfikacja art. 120/123/126/127)
 **Rola w systemie:** wypełnia najpilniejszą lukę zidentyfikowaną w audycie
@@ -243,7 +243,7 @@ KROK 5 — Czy czyn popełniono ZA GRANICĄ?
 
 ## 8. LITERATURA I ŹRÓDŁA (re-ver F-135: 2026-08-28)
 
-- **RZĄD 1 — ELI / API Sejmu:** Kodeks wykroczeń, **aktualny t.j. Dz.U. 2026 poz. 1372** (obwieszczenie z 2.10.2026; po t.j. brak zmian) — art. 119, 120 i 122 z progiem 800 zł oraz art. 24 § 1 (grzywna 20–5000 zł) potwierdzone 2026-10-31. Wcześniej: t.j. Dz.U. 2025 poz. 734, re-ver 2026-08-28 (art. 119, 120, 122, 124). Cytuj t.j. 2026 poz. 1372.
+- **RZĄD 1 — ELI / API Sejmu:** Kodeks wykroczeń, **aktualny t.j. Dz.U. 2026 poz. 1372** (obwieszczenie z 2.10.2026; po t.j. 2026/1775 — tylko art. 60¹ § 4) — art. 119, 120 i 122 z progiem 800 zł oraz art. 24 § 1 (grzywna 20–5000 zł) potwierdzone 2026-10-31. Wcześniej: t.j. Dz.U. 2025 poz. 734, re-ver 2026-08-28 (art. 119, 120, 122, 124). Cytuj t.j. 2026 poz. 1372.
 - **RZĄD 1 — ELI:** tekst jednolity Dz.U. 2023 poz. 2119 odnotowuje, że zmiany art. 119/120/122/124 do 800 zł weszły w życie 1.10.2023.
 - e-prawnik.pl — komentarz do art. 119-131 (⚠️ część danych na tym portalu
   ODZWIERCIEDLA STARY próg 250 zł/75 zł sprzed podwyżki z 1.10.2023 —

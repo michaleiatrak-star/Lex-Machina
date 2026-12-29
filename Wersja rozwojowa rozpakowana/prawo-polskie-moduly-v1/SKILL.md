@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-moduly-v1
-version: "1.31"
+version: "1.32"
 type: library
 entrypoint: SKILL.md
 compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"
@@ -9,7 +9,8 @@ dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.31 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+  Wersja bieżąca: 1.32 (2026-12-29): Przegląd ELI 2026-12-29: 2026/846 (KKS), 2026/1669 (UKAS, PrBank) i 2026/1746 w mocy od 2026-12-26; 2026/1775 (KW, UWL, opłata skarbowa), 2026/1780 (PrEn), t.j. PrStow 2026/1772
+  1.31 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
   1.30 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
   1.29 (2026-12-29): Wymogi formalne każdego pisma: macierz § 2b (środki zaskarżenia KPC/PPSA/KPK, komornik, urzędy, organy podatkowe, wypowiedzenie umowy o pracę), ELI 2026-12-29
   1.28 (2026-12-29): Dane pierwszego pisma: kontrola osoba po osobie, adres i numer wpisu pełnomocnika w bloku stron, PESEL tylko powoda/wnioskodawcy, PPSA art. 46 i KPK art. 119 (ELI 2026-12-29)
@@ -22,7 +23,6 @@ changelog: |
   1.17 (2026-12-26): MOD-FAKTY: założenie zamiast pustego pola przy poleceniu „przyjmij założenia”; ZADANIA-UBOCZNE: art. 5 UTH a status wierzyciela
   1.16 (2026-12-26): ZADANIA-UBOCZNE: zakres porównania KPC z ustawami zmieniającymi
   1.15 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
-  1.14 (2026-12-25): Łącznik ISAP: indeks górny z druku PDF i uchylenie całego działu noweli (art. 576¹ k.c.); art. 385⁵ § 1¹ k.c. w audycie umów
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`.

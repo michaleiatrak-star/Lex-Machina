@@ -62,7 +62,7 @@ Kodeksy etyki są aktami korporacyjnymi właściwych samorządów, a nie aktami 
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-25 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-25 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-29 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-29 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -78,7 +78,7 @@ Kodeksy etyki są aktami korporacyjnymi właściwych samorządów, a nie aktami 
 | DU/2024/1564 | DU/2025/1172 (od 2026-03-01), DU/2026/370 (od 2026-04-03), DU/2026/846 (od 2026-10-01), DU/2026/1290 (od 2026-10-17) | — | 9 |
 | DU/2025/1228 | DU/2026/473 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/346 (od 2028-09-30) | — | 5 |
 | DU/2025/1714 | DU/2026/1296 (od 2026-11-06) | — | 1 |
-| DU/2026/43 | DU/2026/516 (od 2026-04-30), DU/2026/607 (od 2026-05-21), DU/2026/900 (od 2026-07-21), DU/2026/1348 (od 2026-10-17), DU/2026/1347 (od 2026-12-01), DU/2026/1709 (od 2026-12-31) | — | 1 |
+| DU/2026/43 | DU/2026/516 (od 2026-04-30), DU/2026/607 (od 2026-05-21), DU/2026/900 (od 2026-07-21), DU/2026/1348 (od 2026-10-17), DU/2026/1347 (od 2026-12-01), DU/2026/1780 (od 2026-12-29), DU/2026/1709 (od 2026-12-31) | — | 1 |
 | DU/2026/44 | — | — | 1 |
 | DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 7 |
 | DU/2026/200 | DU/2026/794 (od 2026-07-01) | — | 1 |

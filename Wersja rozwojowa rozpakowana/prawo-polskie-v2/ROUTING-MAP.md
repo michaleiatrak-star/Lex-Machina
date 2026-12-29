@@ -229,7 +229,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o własności lokali | Dz.U. 2026 poz. 232 t.j. | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-spoldzielnie-wlasnosc-lokali.md | ✅ OK |
 | Prawo spółdzielcze | Dz.U. 2026 poz. 521 t.j. — RZĄD 1 ELI | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-prawo-spoldzielcze.md | ✅ F-108/13 P3 — dedykowany moduł B |
 | Ustawa o spółdzielniach mieszkaniowych | Dz.U. 2026 poz. 889 t.j. — RZĄD 1 ELI | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-spoldzielnie-mieszkaniowe.md | ✅ F-108/34 P3 — dedykowany moduł B+ |
-| Ustawa o fundacjach i Prawo o stowarzyszeniach | fundacje: Dz.U. 2023 poz. 166 t.j. + zm. Dz.U. 2026 poz. 316; stowarzyszenia: Dz.U. 2020 poz. 2261 t.j. + zm. Dz.U. 2026 poz. 316; opubl. Dz.U. 2026 poz. 346 (⛔ w życie 30.09.2028 — do tej daty NIE stosować) wchodzi 30.09.2028 | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-fundacje-stowarzyszenia.md | ✅ B+/COV; temporal gate dla 2026/346 |
+| Ustawa o fundacjach i Prawo o stowarzyszeniach | fundacje: Dz.U. 2023 poz. 166 t.j. + zm. Dz.U. 2026 poz. 316; stowarzyszenia: Dz.U. 2026 poz. 1772 t.j. (ujmuje 2026 poz. 316); opubl. Dz.U. 2026 poz. 346 (⛔ w życie 30.09.2028 — do tej daty NIE stosować) wchodzi 30.09.2028 | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-fundacje-stowarzyszenia.md | ✅ B+/COV; temporal gate dla 2026/346 |
 | Ustawa o fundacji rodzinnej | Dz.U. 2023 poz. 326 ze zm. Dz.U. 2023 poz. 825 — RZĄD 1 ELI | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-fundacja-rodzinna.md | ✅ NOWY F-108/52, poziom B |
 | Ustawa UZNK — nieuczciwa konkurencja | Dz.U. 2026 poz. 85 t.j. | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-UZNK-nieuczciwa-konkurencja.md | ✅ OK |
 | Ustawa o timeshare + zastaw rejestrowy | Dz.U. 2011 Nr 230, poz. 1370 (timeshare, brak konsolidacji) + Dz.U. 2018 poz. 2017 t.j. (zastaw rejestrowy) | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-timeshare-zastaw-rejestrowy.md | ✅ NAPRAWIONE 2026-08-22 (F-82) — SYNC REGUŁA 3, ta sama korekta co dr-02/MAPA-AKTOW.md |
@@ -1067,17 +1067,17 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
 |---|---|---:|---:|---:|
 | dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-25 | 23 | 17 | 0 |
-| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-25 | 84 | 90 | 0 |
-| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-25 | 31 | 58 | 0 |
+| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-29 | 84 | 90 | 0 |
+| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-29 | 31 | 59 | 0 |
 | dr-04-prawo-pracy-zus-swiadczenia | 2026-12-25 | 49 | 49 | 0 |
 | dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-25 | 24 | 6 | 0 |
-| dr-06-podatki-finanse-publiczne-aml | 2026-12-25 | 48 | 124 | 0 |
+| dr-06-podatki-finanse-publiczne-aml | 2026-12-29 | 48 | 125 | 0 |
 | dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-25 | 19 | 24 | 0 |
-| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-25 | 37 | 40 | 0 |
-| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-25 | 60 | 80 | 0 |
+| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-29 | 37 | 41 | 0 |
+| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-29 | 60 | 81 | 0 |
 | dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-25 | 59 | 67 | 0 |
 | dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-25 | 25 | 30 | 0 |
-| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-25 | 26 | 59 | 0 |
+| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-29 | 26 | 60 | 0 |
 | dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-25 | 27 | 60 | 0 |
 | dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-25 | 11 | 13 | 0 |
 | dr-15-compliance-iso-governance-audyt | 2026-12-25 | 13 | 22 | 0 |

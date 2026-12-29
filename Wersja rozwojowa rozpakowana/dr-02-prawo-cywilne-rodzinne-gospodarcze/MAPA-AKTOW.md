@@ -155,7 +155,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-25 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-25 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-29 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-29 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -173,7 +173,6 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2019/1631 | — | — | 1 |
 | DU/2019/1781 | DU/2026/252 (od 2026-04-03), DU/2026/548 (od 2026-07-23), DU/2026/1003 (od 2026-10-28) | — | 1 |
 | DU/2019/2310 | DU/2021/433 (od 2021-03-13), DU/2021/2065 (od 2021-12-02), DU/2022/2372 (od 2022-12-06), DU/2026/133 (od 2026-02-19) | — | 1 |
-| DU/2020/2261 | DU/2026/316 (od 2026-03-27), DU/2026/346 (od 2028-09-30) | — | 1 |
 | DU/2021/1073 | — | — | 1 |
 | DU/2022/282 | — | — | 2 |
 | DU/2022/1007 | — | — | 1 |
@@ -210,7 +209,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/85 | — | — | 1 |
 | DU/2026/104 | DU/2026/436 (od 2026-05-01) | — | 1 |
 | DU/2026/113 | — | — | 1 |
-| DU/2026/232 | — | — | 1 |
+| DU/2026/232 | DU/2026/1775 (od 2028-01-01) | — | 1 |
 | DU/2026/236 | — | — | 13 |
 | DU/2026/384 | DU/2026/1206 (od 2027-01-11), DU/2026/1656 (od 2027-01-12), DU/2026/1733 (od 2027-06-19) | — | 1 |
 | DU/2026/393 | — | — | 1 |
@@ -237,10 +236,11 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/1245 | — | — | 1 |
 | DU/2026/1313 | — | — | 1 |
 | DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 3 |
-| DU/2026/1372 | — | — | 1 |
+| DU/2026/1372 | DU/2026/1775 (od 2027-01-07) | — | 1 |
 | DU/2026/1407 | — | — | 1 |
 | DU/2026/1433 | DU/2025/1531 (od 2025-11-08), DU/2026/1514 (od 2026-11-18), DU/2026/1542 (od 2027-01-01) | — | 1 |
 | DU/2026/1484 | DU/2026/1542 (od 2027-01-01) | — | 3 |
 | DU/2026/1505 | — | — | 1 |
 | DU/2026/1603 | — | — | 1 |
+| DU/2026/1772 | — | — | 1 |
 <!-- migawka:koniec -->
