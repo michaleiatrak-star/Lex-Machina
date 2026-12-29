@@ -634,7 +634,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | PrPrzew — Prawo przewozowe | Dz.U. 2024 poz. 1262 t.j.; zm. po t.j.: 2026/912 od 2026-07-31 | DR-09 | nagłówek modułu |
 | PrRestr — Prawo restrukturyzacyjne | Dz.U. 2026 poz. 533 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206], 2026/176 [OD 2027-02-18: 2026/176], 2026/1605 [OD 2028-01-01: 2026/1605] | DR-02 | nagłówek modułu |
 | PrSpółdz — Prawo spółdzielcze | Dz.U. 2026 poz. 521 t.j. | DR-02 | nagłówek modułu |
-| PrStow — Prawo o stowarzyszeniach | Dz.U. 2020 poz. 2261 t.j.; zm. po t.j.: 2026/316 od 2026-03-27, 2026/346 [OD 2028-09-30: 2026/346] | DR-02 | nagłówek modułu |
+| PrStow — Prawo o stowarzyszeniach | Dz.U. 2026 poz. 1772 t.j.; zm. po t.j.: 2026/316 od 2026-03-27, 2026/346 [OD 2028-09-30: 2026/346] | DR-02 | nagłówek modułu |
 | PrUp — Prawo upadłościowe | Dz.U. 2026 poz. 913 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] | DR-02 | nagłówek modułu |
 | PrWeksl — Prawo wekslowe | Dz.U. 2022 poz. 282 t.j. | DR-02 | nagłówek modułu |
 | PrWod — Prawo wodne | Dz.U. 2026 poz. 1335 t.j.; zm. po t.j.: 2026/1358 od 2026-11-03, 2026/1632 od 2026-12-22; przyszłe ujęte w t.j.: 2026/1156 [OD 2026-12-31: 2026/1156], 2023/1963 [OD 2027-01-01: 2023/1963], 2026/1156 [OD 2027-01-01: 2026/1156], 2023/1963 [OD 2030-01-01: 2023/1963] | DR-09 | nagłówek modułu |
