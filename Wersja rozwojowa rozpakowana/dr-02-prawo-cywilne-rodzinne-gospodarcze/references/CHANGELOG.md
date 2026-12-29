@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.183 (2026-12-29): Przegląd ELI 2026-12-29: 2026/846 (KKS), 2026/1669 (UKAS, PrBank) i 2026/1746 w mocy od 2026-12-26; 2026/1775 (KW, UWL, opłata skarbowa), 2026/1780 (PrEn), t.j. PrStow 2026/1772
 - 3.182 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
 - 3.181 (2026-12-27): Sprawy rodzinne: zespół OZSS (co najmniej dwóch specjalistów), poprawione odesłania do świadków i mediacji
 - 3.180 (2026-12-27): Sprzeciw: przelew stwierdzony pismem, przedawnienie wobec konsumenta z ustawy, rozprawa w nieobecności strony w sprzeciwie od nakazu (art. 511, 117, 120 KC, art. 209 KPC)

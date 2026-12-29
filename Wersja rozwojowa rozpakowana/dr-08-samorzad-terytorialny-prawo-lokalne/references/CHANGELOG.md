@@ -1,5 +1,6 @@
 # CHANGELOG — dr-08-samorzad-terytorialny-prawo-lokalne
 
+- 3.58 (2026-12-29): Przegląd ELI 2026-12-29: 2026/846 (KKS), 2026/1669 (UKAS, PrBank) i 2026/1746 w mocy od 2026-12-26; 2026/1775 (KW, UWL, opłata skarbowa), 2026/1780 (PrEn), t.j. PrStow 2026/1772
 - 3.57 (2026-12-25): Hasła spraw w pięciu modułach: czas pracy, rachunkowość, prawo budowlane, planowanie przestrzenne, ewidencja ludności
 - 3.56 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
 - 3.55 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)

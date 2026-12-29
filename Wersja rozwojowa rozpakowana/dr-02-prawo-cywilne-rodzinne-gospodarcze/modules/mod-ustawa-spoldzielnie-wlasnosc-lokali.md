@@ -1,8 +1,8 @@
 # mod-ustawa-spoldzielnie-wlasnosc-lokali
 
-**Akt:** UWL (ustawa o własności lokali) — t.j. Dz.U. 2026 poz. 232 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UWL (ustawa o własności lokali) — t.j. Dz.U. 2026 poz. 232 (zm. po t.j.: 2026/1775 [OD 2028-01-01: 2026/1775] — art. 22 ust. 3 pkt 11 (dodany)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-29 (nowelizacje po t.j. — W-2/W-4–W-6: UWL — 2026/1775; wcześniej 2026-11-14: W-1).
+**Stan prawny na dzień:** 2026-12-29 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne dla tego modułu:** ELI — ustawa z 24.06.1994 r. o własności lokali, Dz.U. 2026 poz. 232 t.j., status obowiązujący.
@@ -50,6 +50,9 @@ Przy każdym sporze ustal:
 □ czy dana czynność jest zwykłym zarządem czy przekracza jego zakres
 □ jak obliczana jest większość w konkretnej uchwale
 □ czy uchwała została skutecznie podjęta i zakomunikowana
+□ najem krótkoterminowy: [OD 2028-01-01: 2026/1775] zakaz usług hotelarskich w obiektach z art. 35 ust. 2 ustawy
+  o usługach hotelarskich = czynność przekraczająca zwykły zarząd (UWL art. 22 ust. 3 pkt 11), uchwała właścicieli
+  (art. 39b tamtej ustawy); prowadzący może świadczyć usługi najdłużej 6 miesięcy od podjęcia uchwały
 □ czy istnieją podstawy i termin jej zaskarżenia
 ```
 

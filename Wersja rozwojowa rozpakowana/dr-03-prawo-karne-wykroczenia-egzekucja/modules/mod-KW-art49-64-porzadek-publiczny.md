@@ -1,10 +1,10 @@
 # mod-KW-art49-64-porzadek-publiczny
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
-**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
+**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (zm. po t.j.: 2026/1775 [OD 2027-01-07: 2026/1775] — art. 60¹ § 4 pkt 2, 2a, 3 (uchylone)).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-29 (nowelizacje po t.j. — W-2/W-4–W-6: KW — 2026/1775; wcześniej 2026-12-16: W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-29 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.1 | **Dodano:** 2026-07-17 | **Zaktualizowano:** 2026-07-17 (druga weryfikacja art. 50a/52a/52b/53/54/63a/64)
 **Rola w systemie:** wypełnia drugi priorytet z audytu pokrycia Kodeksu
@@ -42,7 +42,7 @@ przepisem z tego modułu.
 | 56 | Zbiórka publiczna bez zgłoszenia lub niezgodnie z nim |
 | 57 | Zbiórka ofiar na uiszczenie grzywny albo uiszczenie jej za skazanego/ukaranego przez osobę, która nie jest dla niego najbliższa — areszt albo grzywna |
 | 58 | Żebractwo mimo środków egzystencji lub zdolności do pracy (§ 1); żebranie natarczywe lub oszukańcze (§ 2) |
-| 60¹ | Działalność gospodarcza bez wymaganego zgłoszenia do ewidencji, wpisu do rejestru działalności regulowanej, koncesji albo zezwolenia (§ 1); § 2–4 — inne czyny |
+| 60¹ | Działalność gospodarcza bez wymaganego zgłoszenia do ewidencji, wpisu do rejestru działalności regulowanej, koncesji albo zezwolenia (§ 1); § 2–4 — inne czyny. [OD 2027-01-07: 2026/1775] § 4 pkt 2, 2a, 3 (hotelarstwo: nazwy i oznaczenia bez decyzji, obiekt niezgłoszony do ewidencji) uchylone — zamiast tego administracyjna kara pieniężna do 50 000 zł (art. 45e, 45f ustawy o usługach hotelarskich); pkt 4 (świadczenie wbrew decyzji wstrzymującej) zostaje; brak przepisu przejściowego — czyny wcześniejsze: art. 2 KW |
 | **63a** | ✅ Umieszczanie w miejscu publicznym ogłoszenia/plakatu/afiszu/apelu/ulotki/napisu/rysunku bez zgody zarządzającego miejscem — ograniczenie wolności albo grzywna; możliwy przepadek + nawiązka do 1500 zł lub obowiązek przywrócenia stanu poprzedniego (typowy przepis przeciw nielegalnym plakatom/graffiti) |
 | 64 | UCHYLONY (nie obowiązuje) — tabliczka z numerem porządkowym: art. 48 ust. 1a Prawa geodezyjnego i kartograficznego, sekcja 6 |
 
