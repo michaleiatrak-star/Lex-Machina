@@ -77,7 +77,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UPP — o partiach politycznych | Dz.U. 2023 poz. 1215 t.j. | mod-partie-polityczne-current-state-COV, mod-ustawa-partie-polityczne-referendum | nagłówek modułu |
 | UPrzew — o skardze na naruszenie prawa strony do rozpoznania sprawy w postępowaniu przygotowawczym prowadzonym lub nadzorowanym przez prokuratora i postępowaniu sądowym bez nieuzasadnionej zwłoki | Dz.U. 2023 poz. 1725 t.j. | mod-przewleklosc-current-state-COV, mod-ustawa-skargi-przewleklosc-dostep-sadu | nagłówek modułu |
 | URef — o referendum ogólnokrajowym | Dz.U. 2025 poz. 300 t.j. | mod-ustawa-partie-polityczne-referendum | nagłówek modułu |
-| URefLok — o referendum lokalnym | Dz.U. 2025 poz. 472 t.j. | mod-ustawa-partie-polityczne-referendum, mod-ustawa-referendum-lokalne | nagłówek modułu |
+| URefLok — o referendum lokalnym | Dz.U. 2025 poz. 472 t.j.; zm. po t.j.: 2026/1791 [OD 2027-01-13: 2026/1791] | mod-ustawa-partie-polityczne-referendum, mod-ustawa-referendum-lokalne | nagłówek modułu |
 | URM — o Radzie Ministrów | Dz.U. 2025 poz. 780 t.j.; zm. po t.j.: 2026/160 od 2026-02-27 | mod-Rada-Ministrow-current-state-COV, mod-ustawa-KRS-i-ustroj-wladzy | nagłówek modułu |
 | USKZ — o stanie klęski żywiołowej | Dz.U. 2025 poz. 112 t.j. | mod-stany-nadzwyczajne-sytuacje-kryzysowe, mod-ustawa-zarzadzanie-kryzysowe | nagłówek modułu |
 | USN — o Sądzie Najwyższym | Dz.U. 2024 poz. 622 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26], 2026/1123 [OD 2028-01-01: 2026/1123] | mod-ustawa-SN-sad-najwyzszy | nagłówek modułu |

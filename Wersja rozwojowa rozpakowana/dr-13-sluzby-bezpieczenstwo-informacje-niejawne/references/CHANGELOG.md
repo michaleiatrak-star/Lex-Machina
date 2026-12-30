@@ -1,5 +1,7 @@
 # CHANGELOG — dr-13-sluzby-bezpieczenstwo-informacje-niejawne
 
+- 3.57 (2026-12-30): Przeglad ELI 2026-12-30: 2026/1785, 1790, 1791, 1797, 1799, 1801 (SIGIIF, CRBR, progi ESG, zabytki od 2028); UPol 2026/1781; daty zmian z obu zrodel ELI
+- 3.56 (2026-12-30): automatyczna aktualizacja numerów t.j. z ELI 2026-12-30: o Policji 2025/636 → 2026/1781 (sam numer t.j.; treść przepisów nie porównywana)
 - 3.55 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
 - 3.54 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 3.53 (2026-12-24): Ustawa o SOP: t.j. 2026/1761 (tekst z ELI, test różnicowy z 2025/34)

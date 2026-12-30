@@ -79,6 +79,33 @@ class PrzebudowaNaglowka(unittest.TestCase):
         self.assertIn("zm. po t.j.: 2026/1733 [OD 2027-02-01: 2026/1733] — zakres: tekst nowelizacji w ELI", out)
         self.assertIn("przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 525; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 276, 279).", out)
 
+    def test_zostaja_jednostki_wchodzace_pozniej(self):
+        """ELI podaje jedną datę wejścia nowelizacji (2024/1562: 2024-11-05); jednostki od 2027-01-01 zostają."""
+        line = ("**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2026 poz. 1781 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 19; "
+                "2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a; przyszłe ujęte w t.j.: "
+                "2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany)).")
+        out = audit.przebuduj_naglowek(line, {"changes": [], "future_in_tj": [("DU/2026/187", "2028-05-19", "", "")]}, "2026-12-30")
+        self.assertEqual(out, "**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2026 poz. 1781 (przyszłe ujęte w t.j.: "
+                         "2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany); "
+                         "2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).")
+
+    def test_kilka_dat_jednej_nowelizacji(self):
+        line = ("**Akt:** X — t.j. Dz.U. 2026 poz. 9 (zm. po t.j.: 2026/5 od 2026-04-16 — art. 1; "
+                "2026/5 [OD 2027-06-30: 2026/5] — art. 2; 2026/5 [OD dnia z komunikatu (art. 21)] — art. 3).")
+        ujete = audit.przebuduj_naglowek(line, {"changes": [], "future_in_tj": []}, "2026-12-30")
+        self.assertNotIn("art. 1;", ujete)
+        self.assertIn("2026/5 [OD 2027-06-30: 2026/5] — art. 2", ujete)
+        self.assertIn("dnia z komunikatu", ujete)
+        po = audit.przebuduj_naglowek(line, {"changes": [("DU/2026/5", "2026-04-16", "", "")], "future_in_tj": []}, "2026-12-30")
+        self.assertIn("2026/5 od 2026-04-16 — art. 1; 2026/5 [OD 2027-06-30: 2026/5] — art. 2", po)
+
+    def test_data_obwieszczenia(self):
+        z = audit.zamien_date_obwieszczenia
+        self.assertEqual(z("Dz.U. 2026 poz. 1781 t.j. (obwieszczenie Marszałka Sejmu z 10.04.2025)", "2025-04-10", "2026-12-04"),
+                         "Dz.U. 2026 poz. 1781 t.j. (obwieszczenie Marszałka Sejmu z 4.12.2026)".replace("z 4.12", "z 04.12"))
+        self.assertEqual(z("obwieszczenie z 9 maja 2025 r.", "2025-05-09", "2026-12-04"), "obwieszczenie z 4 grudnia 2026 r.")
+        self.assertEqual(z("stan na 10.04.2025", "2025-04-10", "2026-12-04"), "stan na 10.04.2025")
+
     def test_bez_zmian_po_tj(self):
         out = audit.przebuduj_naglowek("**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (zm. po t.j.: 2025/1 od 2025-01-01 — art. 1).",
                                        {"changes": [], "future_in_tj": []}, "2026-12-21")

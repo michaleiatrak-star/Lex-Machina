@@ -1,6 +1,6 @@
 # Przemoc Domowa — Szczegółowy Framework
 
-**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a; przyszłe ujęte w t.j.: 2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany)).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2026 poz. 1781 (przyszłe ujęte w t.j.: 2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
 **Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
@@ -35,7 +35,7 @@ NUMERY ALARMOWE — PODAJ NATYCHMIAST GDY SYTUACJA NAGŁA:
 
 ### NATYCHMIASTOWE (bez sądu)
 ```
-1. NAKAZ I ZAKAZ POLICJI (art. 15aa, 15aaa UPol — ustawa o Policji, t.j. Dz.U. 2025 poz. 636):
+1. NAKAZ I ZAKAZ POLICJI (art. 15aa, 15aaa UPol — ustawa o Policji, t.j. Dz.U. 2026 poz. 1781):
    → przesłanka: osoba stosująca przemoc stwarza zagrożenie dla życia lub zdrowia
    → art. 15aa: nakaz natychmiastowego opuszczenia mieszkania i zakaz zbliżania się do niego
      (każdy lokal mieszkalny, ust. 6)
@@ -207,5 +207,5 @@ REKOMENDACJA: □ Nakaz natychmiastowy  □ Zawiadomienie karne  □ Nakaz sądo
 
 *Art. 207 KK: Dz.U. 2025 poz. 383 t.j. (obecny t.j. Dz.U. 2026 poz. 1342) | Art. 190a KK: nowelizacja od 01.10.2023*
 *Ustawa o przeciwdziałaniu przemocy domowej (dawniej „w rodzinie"): Dz.U. 2024 poz. 1673 t.j. (✅ [VER] RZĄD 1 2026-09-16e; `2021/1249` — wygasły) — weryfikuj w isap.sejm.gov.pl*
-*KRO: Dz.U. 2026 poz. 236 t.j. | KPC: Dz.U. 2026 poz. 468 t.j. | UPol: Dz.U. 2025 poz. 636 t.j. (art. 15aa–15ak odczytane w ELI 2026-12-19; zmiany po t.j. sprawdź w ELI)*
+*KRO: Dz.U. 2026 poz. 236 t.j. | KPC: Dz.U. 2026 poz. 468 t.j. | UPol: Dz.U. 2026 poz. 1781 t.j. (art. 15aa–15ak odczytane w ELI 2026-12-19; zmiany po t.j. sprawdź w ELI)*
 *Weryfikacja: 22.05.2026 — zakaz cytowania przepisów z pamięci*

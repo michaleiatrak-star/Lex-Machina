@@ -295,24 +295,40 @@ def przebuduj_naglowek(line: str, info: dict, dzis: str) -> str | None:
     """Nagłówek **Akt:** po zamianie t.j.: lista zmian liczona od nowa względem nowego t.j. (ELI,
     check_nowelizacje.changes_after). Opis zakresu zostaje przy zmianie, która dalej jest po t.j.;
     nowa pozycja dostaje „zakres: tekst nowelizacji w ELI” (W-2 do uzupełnienia). Zmiany, które nowy t.j.
-    już obejmuje, wypadają (zgł. 2026-12-21: UOO 2026/1730 z listą zmian sprzed t.j.)."""
+    już obejmuje, wypadają (zgł. 2026-12-21: UOO 2026/1730 z listą zmian sprzed t.j.). Zostaje każdy
+    znacznik [OD …] z datą po dniu przeglądu: ELI zna jedną datę wejścia nowelizacji, więc jednostek
+    wchodzących później (UPol art. 28b, 2024/1562 od 2027-01-01) nie zgłasza (2026-12-30)."""
     m = NAGLOWEK_RE.match(line)
     if not m:
         return None
-    zakresy = {}
+    stare = []  # (nowelizacja, data „RRRR-MM-DD” albo opis, czy znacznik [OD …], zakres)
     for czesc in re.split(r";\s+(?=\d{4}/\d+\b)|;\s+przyszłe ujęte w t\.j\.:\s*", (m.group(5) or "")):
         czesc = re.sub(r"^(zm\. po t\.j\.[^:]*|przyszłe ujęte w t\.j\.|zm\.):\s*", "", czesc.strip())
         mm = POZYCJA_RE.match(czesc)
         if mm:
-            zakresy[mm.group(1)] = mm.group(2).strip()
+            od = re.search(r"\[OD ([^\]]+?)(?::\s*\d{4}/\d+)?\]", czesc.split("—")[0])
+            data = od.group(1) if od else (re.search(r"\bod (\d{4}-\d{2}-\d{2})", czesc.split("—")[0]) or [None, ""])[1]
+            stare.append((mm.group(1), data, bool(od), mm.group(2).strip()))
 
-    def poz(eli: str, data: str) -> str:
-        k = "/".join(eli.split("/")[1:])
-        znak = f"{k} [OD {data}: {k}]" if data and data > dzis else f"{k} od {data or '?'}"
-        return f"{znak} — {zakresy.get(k, 'zakres: tekst nowelizacji w ELI')}"
+    def przyszla(data: str) -> bool:
+        return bool(data) and (data > dzis or not data[:4].isdigit())
 
-    po = [poz(c[0], c[1]) for c in sorted(info.get("changes", []), key=lambda c: c[1] or "")]
-    przyszle = [poz(c[0], c[1]) for c in info.get("future_in_tj", []) if (c[1] or "") > dzis]
+    def poz(k: str, data: str, zakres: str) -> str:
+        znak = f"{k} [OD {data}: {k}]" if przyszla(data) else f"{k} od {data or '?'}"
+        return f"{znak} — {zakres}"
+
+    def klucz(c) -> str:
+        return "/".join(c[0].split("/")[1:])
+
+    nowe = {klucz(c): c[1] or "" for c in info.get("changes", [])}
+    w_tj = {klucz(c): c[1] or "" for c in info.get("future_in_tj", []) if (c[1] or "") > dzis}
+    znane = {k for k, *_ in stare}
+    brak = "zakres: tekst nowelizacji w ELI"
+    po = sorted([(d, poz(k, d, z)) for k, d, _od, z in stare if k in nowe]
+                + [(d, poz(k, d, brak)) for k, d in nowe.items() if k not in znane])
+    przyszle = sorted([(d, poz(k, d, z)) for k, d, od, z in stare if k not in nowe and od and przyszla(d)]
+                      + [(d, poz(k, d, brak)) for k, d in w_tj.items() if k not in znane and k not in nowe])
+    po, przyszle = [x for _d, x in po], [x for _d, x in przyszle]
     czesci = (["zm. po t.j.: " + "; ".join(po)] if po else []) + (["przyszłe ujęte w t.j.: " + "; ".join(przyszle)] if przyszle else [])
     nawias = "; ".join(czesci) if czesci else f"po t.j. bez zmian, ELI {dzis}"
     return f"{m.group(1)} ({nawias}){m.group(6)}"
@@ -330,7 +346,37 @@ def _przebuduj_eli():
     return lambda line, tj_id: przebuduj_naglowek(line, changes_after(tj_id, cache), dzis)
 
 
-def napraw(fixes, apply: bool, przebuduj=None) -> dict:
+MIESIACE = ("stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września",
+            "października", "listopada", "grudnia")
+
+
+def zapisy_daty(iso: str) -> list[str]:
+    """Sposoby zapisu daty obwieszczenia w modułach: 10.04.2025, 9.05.2025, 10 kwietnia 2025, 2025-04-10."""
+    r, m, d = iso.split("-")
+    return [f"{d}.{m}.{r}", f"{int(d)}.{m}.{r}", f"{int(d)} {MIESIACE[int(m) - 1]} {r}", iso]
+
+
+def zamien_date_obwieszczenia(line: str, stara: str, nowa: str) -> str:
+    """Data obwieszczenia starego t.j. w wierszu z nowym numerem → data nowego (2026-12-30: UPol 2026/1781)."""
+    if "bwieszcz" not in line or not stara or not nowa:
+        return line
+    for a, b in zip(zapisy_daty(stara), zapisy_daty(nowa)):
+        line = re.sub(rf"(?<![\d.]){re.escape(a)}(?!\d)", b, line)
+    return line
+
+
+def _daty_eli():
+    """Data obwieszczenia t.j. z ELI (announcementDate)."""
+    import sys
+    import tempfile
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from check_nowelizacje import eli_json  # noqa: E402
+    cache = Path(tempfile.gettempdir()) / "eli-json-cache"
+    cache.mkdir(parents=True, exist_ok=True)
+    return lambda tj_id: eli_json(tj_id, cache).get("announcementDate") or ""
+
+
+def napraw(fixes, apply: bool, przebuduj=None, daty=None) -> dict:
     """Stosuje poprawki NEWER_TJ; zwraca raport z naprawionymi i pominiętymi."""
     report = {"naprawione": [], "do_przegladu": []}
     by_file = defaultdict(list)
@@ -351,6 +397,11 @@ def napraw(fixes, apply: bool, przebuduj=None) -> dict:
             if new_line is None:
                 report["do_przegladu"].append({**entry, "powod": "brak pary w wierszu"})
                 continue
+            if daty is not None and "bwieszcz" in new_line:
+                try:
+                    new_line = zamien_date_obwieszczenia(new_line, daty(f"DU/{year}/{pos}"), daty(f"DU/{new_year}/{new_pos}"))
+                except Exception as exc:  # brak ELI: data zostaje, wiersz i tak ma flagę „do sprawdzenia”
+                    entry["eli"] = str(exc)[:120]
             lines[lineno - 1] = new_line
             changed = True
             # Linki ELI do obwieszczenia starego t.j. w pobliżu: ten sam schemat
@@ -615,7 +666,8 @@ def main() -> int:
         problems = [pr for pr in problems if pr[0] == "NEWER_TJ"]
     report = {"naprawione": [], "do_przegladu": []}
     if args.napraw or args.raport_json:
-        report = napraw(newer_fixes, apply=args.napraw, przebuduj=None if args.bez_przeliczenia else _przebuduj_eli())
+        report = napraw(newer_fixes, apply=args.napraw, przebuduj=None if args.bez_przeliczenia else _przebuduj_eli(),
+                         daty=None if args.bez_przeliczenia else _daty_eli())
         if args.raport_json:
             args.raport_json.write_text(json.dumps(report, ensure_ascii=False, indent=1),
                                         encoding="utf-8")

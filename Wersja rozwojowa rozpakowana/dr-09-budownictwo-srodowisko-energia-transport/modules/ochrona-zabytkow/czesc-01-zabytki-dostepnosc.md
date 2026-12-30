@@ -2,8 +2,8 @@
 
 **Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 29 ust. 1 pkt 41–44 (dodane), 30 ust. 2a pkt 5, 41 ust. 4, 42 ust. 1 pkt 2 lit. b, 43 ust. 1 pkt 2, 62 ust. 2 pkt 2 lit. b; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
 **Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j.: 2026/781 od 2026-07-01 — art. 2, 8g, 15, 17, 20, 37ea, 37eb, 37eba (dodany), 37ebb (dodany), 37ec, 37ed, 37eea (dodany), 37efa (dodany), 37g, 37i, 37k, 53, 54, 62, 67h (przez zmianę art. 1 ustawy 2023/1688), 67i (przez zmianę art. 1 ustawy 2023/1688); 2026/781 od 2026-10-01 — art. 8f (przez zmianę art. 1 ustawy 2023/1688), 8g ust. 1a, 8h; 2026/781 [OD 2027-01-01: 2026/781] — art. 52, 63, 64b; 2026/912 od 2026-07-31 — art. 8e, 17, 38b; 2026/864 od 2026-10-01 — art. 53).
-**Akt:** UOZ (ustawa o ochronie zabytków i opiece nad zabytkami) — t.j. Dz.U. 2024 poz. 1292 (zm. po t.j.: 2025/1168 od 2026-02-26 — art. 45, 47, 93a (dodany); 2026/483 od 2026-04-16 — art. 1, 59, 61a (dodany, rozdz. 5a), 108a, 108b–108d (dodane), 109; 2025/1673 od 2026-06-03 — art. 36, 36aa (dodany), 37, 43, 44, 45, 47, 107d, 107da (dodany); 2025/1673 [OD 2027-01-01: 2025/1673] — art. 37, 45 (przez zmianę art. 1 ustawy 2023/1904); 2024/1907 [OD 2027-01-01: 2024/1907] — art. 88; 2026/875 [OD 2027-01-01: 2026/875] — art. 10; 2023/1904 [OD 2027-01-01: 2023/1904] — art. 33a (dodany), art. 34, art. 35, art. 36, art. 36b–36d (dodane), art. 37 ust. 1 pkt 1–3, art. 43 ust. 1 pkt 3, art. 45 ust. 1 pkt 5 i ust. 1a, art. 48, art. 109c (uchylony), art. 109d–109e (dodane), art. 116a–116b (dodane); data: art. 3 ustawy 2023/1904 w brzm. 2025/537).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Akt:** UOZ (ustawa o ochronie zabytków i opiece nad zabytkami) — t.j. Dz.U. 2024 poz. 1292 (zm. po t.j.: 2025/1168 od 2026-02-26 — art. 45, 47, 93a (dodany); 2026/483 od 2026-04-16 — art. 1, 59, 61a (dodany, rozdz. 5a), 108a, 108b–108d (dodane), 109; 2025/1673 od 2026-06-03 — art. 36, 36aa (dodany), 37, 43, 44, 45, 47, 107d, 107da (dodany); 2025/1673 [OD 2028-01-01: 2025/1673] — art. 37 (przez zmianę art. 1 ustawy 2023/1904); 2024/1907 [OD 2027-01-01: 2024/1907] — art. 88; 2026/875 [OD 2027-01-01: 2026/875] — art. 10; 2023/1904 [OD 2028-01-01: 2023/1904] — art. 33a (dodany), 34, 35, 36, 36b–36d (dodane), 37 ust. 1 pkt 1–3, 43, 44, 45, 48, 109c (uchylony), 109d–109e (dodane), 116a–116b (dodane); 2026/1799 [OD 2028-01-01: 2026/1799] — art. 33a, 34, 36 ust. 1 pkt 12, ust. 1b, 2 i 7, 36b–36d, 43 ust. 1 pkt 3–3a, 44, 45, 109d–109e (przez zmianę art. 1 ustawy 2023/1904); data: art. 3 ustawy 2023/1904 w brzm. 2026/1799).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-30 (W-2/W-4: 2026/1799; wcześniej 2026-12-22: przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej.md`
 > (podział 2026-08-20, naprawa F-78 — plik źródłowy przekroczył 1000
@@ -37,9 +37,23 @@ KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
   3) badania konserwatorskie zabytku wpisanego do rejestru
   4) badania architektoniczne zabytku wpisanego do rejestru
   ...oraz dalsze pozycje katalogu (badania archeologiczne,
-  poszukiwania ukrytych/porzuconych zabytków ruchomych — do
-  31.12.2026; od 1.01.2027 pkt 12 uchylony, zamiast pozwolenia zgłoszenie
-  do rejestru poszukiwań, art. 36b — i in.)
+  poszukiwania ukrytych/porzuconych zabytków ruchomych, np. z wykrywaczem
+  metali — pkt 12, i in.)
+
+⚠️ POSZUKIWANIA Z WYKRYWACZEM: pozwolenie WKZ (art. 36 ust. 1 pkt 12)
+  jest wymagane DO 31.12.2027 — ustawa z 4.12.2026 (Dz.U. 2026 poz. 1799)
+  przesunęła reformę z 1.01.2027 na 1.01.2028. [OD 2028-01-01: 2023/1904]:
+  → zgłoszenie w aplikacji mobilnej zamiast pozwolenia; pełnoletność, pisemna
+    zgoda właściciela i posiadacza, termin do 30 dni (art. 36b ust. 1–3)
+  → WKZ ma 21 dni ROBOCZYCH na potwierdzenie albo sprzeciw; brak sprzeciwu
+    w terminie = można zacząć (ust. 6); po sprzeciwie 7 dni na rezygnację
+    albo żądanie decyzji (ust. 8)
+  → zakaz m.in. na terenie zabytków z rejestru i ewidencji i do 100 m od nich
+    (art. 36c); obszary morskie — dalej pozwolenie, dyrektora urzędu
+    morskiego (art. 36 ust. 1b)
+  → znalezisko: zabezpieczyć i niezwłocznie zawiadomić WKZ w aplikacji
+    (art. 33a); bez zgłoszenia: przestępstwo, do 2 lat (art. 109e ust. 1),
+    na obszarze zakazanym surowiej (ust. 2)
 
 ⚠️ KLUCZOWE — PODWÓJNY WYMÓG, NIE ALTERNATYWA: pozwolenie WKZ na
   roboty budowlane NIE ZWALNIA z RÓWNOLEGŁEGO obowiązku uzyskania

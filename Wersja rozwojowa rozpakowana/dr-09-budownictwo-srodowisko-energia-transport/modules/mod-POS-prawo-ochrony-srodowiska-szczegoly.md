@@ -1,7 +1,7 @@
 # Moduł — Prawo Ochrony Środowiska: Szczegółowy Framework
 
 **Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 29 ust. 1 pkt 41–44 (dodane), 30 ust. 2a pkt 5, 41 ust. 4, 42 ust. 1 pkt 2 lit. b, 43 ust. 1 pkt 2, 62 ust. 2 pkt 2 lit. b; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
-**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 od 2026-12-22 — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5; 2025/303 [OD 2030-01-01: 2025/303] — art. 401 ust. 7 pkt 18 i 19 (uchylone), 401c ust. 9c).
+**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 od 2026-12-22 — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; 2026/1797 [OD 2027-01-13: 2026/1797] — art. 115a ust. 4a–4b (dodane); przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5; 2025/303 [OD 2030-01-01: 2025/303] — art. 401 ust. 7 pkt 18 i 19 (uchylone), 401c ust. 9c).
 **Akt:** UOOS (ustawa o udostępnianiu informacji o środowisku, udziale społeczeństwa i ocenach oddziaływania na środowisko) — t.j. Dz.U. 2026 poz. 670 (zm. po t.j.: 2026/1097 od 2026-09-02 — art. 72; 2026/1157 od 2026-09-16 — art. 21; 2026/875 [OD 2027-01-01: 2026/875] — art. 21, 59a, 63, 72, 72a, 72c (dodany), 74).
 **Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79; 2026/1754 [OD 2027-01-01: 2026/1754] — art. 50 ust. 1, 5b–5d (dod.), art. 52 ust. 1, art. 53 ust. 5 i 7, art. 57 ust. 1, art. 60 ust. 1b–1d (dod.), art. 73 ust. 1 i 2, art. 74 ust. 1aa i 1c (dod.) (autoryzowany przedstawiciel w BDO); przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 44 ust. 4–9 (dodane)).
@@ -11,8 +11,8 @@
 **Akt:** UZSS (ustawa o zapobieganiu szkodom w środowisku i ich naprawie) — t.j. Dz.U. 2020 poz. 2187.
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-30 (W-2/W-4: 2026/1797; wcześniej 2026-12-22: W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-30 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## ZAKRES MODUŁU — ROZGRANICZENIE (ustalony 2026-09-10g)
 
@@ -167,6 +167,10 @@ ORGANIZACJA EKOLOGICZNA (art. 44 u.u.i.ś.):
 ### Administracyjne kary pieniężne (POŚ art. 298–318 — Dz.U. 2026 poz. 1453 t.j.)
 
 ```
+HAŁAS — obiekty sportowe z pojazdami silnikowymi [OD 2027-01-13: 2026/1797]: decyzja o dopuszczalnym
+  poziomie hałasu może mieć warunki okresowe (art. 115a ust. 4a–4b); decyzja wcześniejsza — ponowna
+  ocena na wniosek prowadzącego obiekt (art. 2 noweli)
+
 NARUSZENIA KARALNE ADMINISTRACYJNIE (m.in.):
   → Przekroczenie dopuszczalnych emisji (hałas, powietrze)
   → Naruszenie warunków pozwoleń środowiskowych

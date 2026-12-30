@@ -198,7 +198,10 @@ def eli_mode(root: Path, cache: Path) -> int:
             ids = [(x.get("act") or {}).get("ELI") for x in refs.get("Akty zmieniające", [])]
             if k["w_eli"] == k["poprawnie"]:
                 daty = [x.get("date") for x in refs.get("Akty zmieniające", []) if (x.get("act") or {}).get("ELI") == k["zmieniajacy"]]
-                if k["data"] in daty or not daty:
+                # Metadane aktu i /references bywają rozbieżne przez kilka dni po ogłoszeniu (2026/1799: tylko metadane).
+                akt = eli_json(k["w_eli"], cache).get("references", {})
+                daty += [x.get("date") for x in akt.get("Akty zmieniające", []) if x.get("id") == k["zmieniajacy"]]
+                if not daty or all(d == k["data"] for d in daty):
                     found += 1
                     print(f"KOREKTA_ZBEDNA\t{k['zmieniajacy']}\tELI ma już datę {k['data']} dla {k['w_eli']} (albo brak powiązania): usunąć wiersz")
                 continue

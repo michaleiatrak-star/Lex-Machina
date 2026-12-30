@@ -85,7 +85,7 @@ i nie ma go w tej mapie z założenia. Ścieżka odczytu: `prawo-polskie-v2/kraj
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-29 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-29 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-30 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-30 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -106,7 +106,7 @@ i nie ma go w tej mapie z założenia. Ścieżka odczytu: `prawo-polskie-v2/kraj
 | DU/2025/176 | — | — | 1 |
 | DU/2025/186 | DU/2026/912 (od 2026-07-31) | — | 1 |
 | DU/2025/428 | — | — | 12 |
-| DU/2025/472 | — | — | 1 |
+| DU/2025/472 | DU/2026/1791 (od 2027-01-13) | — | 1 |
 | DU/2025/707 | DU/2026/1354 (od 2027-01-01), DU/2026/1542 (od 2027-12-31) | — | 2 |
 | DU/2025/733 | DU/2026/912 (od 2026-07-31) | — | 2 |
 | DU/2025/889 | DU/2026/815 (od 2026-07-04), DU/2026/982 (od 2026-09-21) | — | 1 |

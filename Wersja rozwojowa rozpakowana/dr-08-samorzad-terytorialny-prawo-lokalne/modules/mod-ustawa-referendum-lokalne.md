@@ -1,8 +1,8 @@
 # Moduł — Referendum lokalne
 
-**Akt:** URL (ustawa o referendum lokalnym) — t.j. Dz.U. 2025 poz. 472.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** URL (ustawa o referendum lokalnym) — t.j. Dz.U. 2025 poz. 472 (zm. po t.j.: 2026/1791 [OD 2027-01-13: 2026/1791] — art. 66 ust. 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-30 (W-2/W-4: 2026/1791; wcześniej 2026-11-14: W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-30 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
 - Ustawa o referendum lokalnym — **Dz.U. 2025 poz. 472 t.j.**, stan t.j. 14.03.2025. ✅ RZĄD 1 ELI, VER 2026-08-28.
@@ -44,7 +44,8 @@ Skarga inicjatora:     art. 20 / 26: do sądu administracyjnego w 14 dni od dor�
 Skarga rady gminy:     art. 24a ust. 3: na rozstrzygnięcie wojewody unieważniające uchwałę
                         o referendum ws. odwołania wójta — 14 dni; skarga kasacyjna w 14 dni
 Protest:               art. 66: 7 dni od ogłoszenia wyniku w wojewódzkim dzienniku urzędowym,
-                        rozpatruje sąd okręgowy
+                        rozpatruje sąd okręgowy; [OD 2027-01-13: 2026/1791] odpowiednio Kodeks
+                        wyborczy art. 392 § 1–2, 393, 394, 396 § 1–3, 397 (ust. 2)
 Dzień referendum:      art. 21 / 27: dzień wolny od pracy, najpóźniej w 50. dniu
                         od właściwej publikacji uchwały/postanowienia albo od
                         uprawomocnienia właściwego wyroku sądu administracyjnego

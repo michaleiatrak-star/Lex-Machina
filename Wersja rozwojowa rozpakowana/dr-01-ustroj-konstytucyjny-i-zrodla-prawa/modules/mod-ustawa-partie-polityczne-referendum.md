@@ -3,11 +3,11 @@
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Akt:** UPP (ustawa o partiach politycznych) — t.j. Dz.U. 2023 poz. 1215 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** URef (ustawa o referendum ogólnokrajowym) — t.j. Dz.U. 2025 poz. 300.
-**Akt:** URefLok (ustawa o referendum lokalnym) — t.j. Dz.U. 2025 poz. 472.
+**Akt:** URefLok (ustawa o referendum lokalnym) — t.j. Dz.U. 2025 poz. 472 (zm. po t.j.: 2026/1791 [OD 2027-01-13: 2026/1791] — art. 66 ust. 2).
 **Akt:** UInic (ustawa o wykonywaniu inicjatywy ustawodawczej przez obywateli) — t.j. Dz.U. 2018 poz. 2120.
 **Akt:** Konstytucja RP — Dz.U. 1997 nr 78 poz. 483 (art. 11, 13, 118, 125, 235).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawki: projekt obywatelski nie przepada z końcem kadencji — art. 4 ust. 3 UInic; próg ważności referendum odwołującego organ — 3/5 udziału, nie 3/5 głosów „za” (art. 55 ust. 2 URefLok); referendum zatwierdzające zmianę Konstytucji — wniosek podmiotów z art. 235 ust. 1, zarządza Marszałek Sejmu).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-30 (W-2/W-4: 2026/1791; wcześniej 2026-11-14: W-1; poprawki: projekt obywatelski nie przepada z końcem kadencji — art. 4 ust. 3 UInic; próg ważności referendum odwołującego organ — 3/5 udziału, nie 3/5 głosów „za” (art. 55 ust. 2 URefLok); referendum zatwierdzające zmianę Konstytucji — wniosek podmiotów z art. 235 ust. 1, zarządza Marszałek Sejmu).
+**Stan prawny na dzień:** 2026-12-30 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 
 ---
@@ -194,7 +194,7 @@ Złożenie: Marszałek Sejmu; projekt niezakończony w kadencji jest rozpatrywan
 |---|---|---|---|---|---|
 | Naruszenie zakazu finansowania | Dokumenty finansowe / sprawozdanie / wyciągi | PKW / dokumenty partii | wysoka | dostęp do ksiąg | wniosek dowodowy |
 | Niezgodność programu z art. 13 Konstytucji | Program / statut / uchwały organów partii | dokumenty partii / media | średnia | interpretacja | opinia biegłego |
-| Nieważność referendum (procedura) | Uchwała zarządzająca / protokoły PKW / wyniki | PKW / Dz.U. | wysoka | termin zaskarżenia: 7 dni | ogólnokrajowe — protest do SN od ogłoszenia wyniku w Dz.U. (art. 33–34 URef); lokalne — protest do sądu okręgowego od ogłoszenia protokołu wyniku w wojewódzkim dzienniku urzędowym (art. 66 ust. 1 w zw. z art. 63 ust. 2 URefLok), nie od wywieszenia przez komisję |
+| Nieważność referendum (procedura) | Uchwała zarządzająca / protokoły PKW / wyniki | PKW / Dz.U. | wysoka | termin zaskarżenia: 7 dni | ogólnokrajowe — protest do SN od ogłoszenia wyniku w Dz.U. (art. 33–34 URef); lokalne [OD 2027-01-13: 2026/1791 — tryb wg Kodeksu wyborczego art. 392 § 1–2, 393, 394, 396 § 1–3, 397] — protest do sądu okręgowego od ogłoszenia protokołu wyniku w wojewódzkim dzienniku urzędowym (art. 66 ust. 1 w zw. z art. 63 ust. 2 URefLok), nie od wywieszenia przez komisję |
 
 ---
 

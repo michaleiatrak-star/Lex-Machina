@@ -1,6 +1,6 @@
 # Ustawa o rachunkowości — część 1: zasady rachunkowości, terminy sprawozdawcze
 
-**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
+**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69; 2026/1790 [OD 2027-01-01: 2026/1790] — art. 3 ust. 1 pkt 1c i 1e (uchylone), 49 ust. 3b–3d, 55 ust. 2a–2aa, 63p, 63r, 63s (uchylony), 63w ust. 1 (uchylony), 63x, 63zb ust. 1 (uchylony), 63zd, 66 ust. 8 — pierwszy raz do roku obrotowego rozpoczętego po 2026-12-31, art. 63zd po 2027-12-31).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ustawa-rachunkowosci.md` (podział 2026-08-20,

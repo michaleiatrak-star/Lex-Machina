@@ -6,7 +6,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
-| Ustawa o Policji | Dz.U. 2025 poz. 636 t.j. z późn. zm. (po t.j. (ELI 2026-10-12) 12 zmian, m.in. 2026/646, 2026/815 w mocy 4.07.2026, 2026/1281 w mocy 31.10.2026 — art. 19) | `mod-ustawa-policja` | ✅ aktywny; fresh gate |
+| Ustawa o Policji | Dz.U. 2026 poz. 1781 t.j. z późn. zm. (po t.j. (ELI 2026-10-12) 12 zmian, m.in. 2026/646, 2026/815 w mocy 4.07.2026, 2026/1281 w mocy 31.10.2026 — art. 19) | `mod-ustawa-policja` | ✅ aktywny; fresh gate |
 | Ustawa o Straży Granicznej | Dz.U. 2026 poz. 367 t.j. z późn. zm. (po t.j. (ELI 2026-10-12): 2026/646, 2026/815 w mocy 4.07.2026, 2026/821, 2026/864, 2026/1123, 2026/1281 w mocy 31.10.2026 — art. 9e) | `mod-ustawa-straz-graniczna` | ✅ aktywny; fresh gate |
 | Ustawa o Żandarmerii Wojskowej | Dz.U. 2026 poz. 159 t.j.; po t.j. (ELI 2026-10-12): 2026/815 (w mocy 4.07.2026), 2026/1281 (w mocy 31.10.2026 — art. 31) | `mod-ustawa-zandarmeria-wojskowa` | ✅ aktywny |
 | Ustawa o ABW oraz AW | Dz.U. 2026 poz. 937 t.j. ze zm. (⚡ art. 27 — kontrola operacyjna: zm. 2026/1281 art. 5, w mocy 31.10.2026) | `mod-ustawa-ABW-AW-CBA-sluzby-specjalne` | ✅ aktywny; fresh gate |
@@ -45,7 +45,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-25 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-25 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-30 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-30 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -57,7 +57,6 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2025/188 | DU/2026/815 (od 2026-07-04) | — | 1 |
 | DU/2025/194 | DU/2026/815 (od 2026-07-04), DU/2026/1517 (od 2026-12-03) | — | 1 |
 | DU/2025/244 | DU/2025/900 (od 2026-04-08), DU/2026/426 (od 2026-04-14), DU/2026/180 (od 2026-05-18), DU/2026/1159 (od 2026-09-16) | — | 1 |
-| DU/2025/636 | DU/2025/1366 (od 2025-07-01), DU/2025/718 (od 2026-01-01), DU/2026/421 (od 2026-04-14), DU/2026/646 (od 2026-06-01), DU/2026/760 (od 2026-06-12), DU/2026/821 (od 2026-06-23), DU/2026/815 (od 2026-07-04), DU/2026/1004 (od 2026-08-27), DU/2026/864 (od 2026-10-01), DU/2026/1281 (od 2026-10-31), DU/2026/1123 (od 2028-01-01), DU/2026/187 (od 2028-05-19) | — | 7 |
 | DU/2025/712 | DU/2025/718 (od 2026-01-01), DU/2026/1281 (od 2026-10-31), DU/2026/1123 (od 2028-01-01) | — | 7 |
 | DU/2025/1079 | DU/2025/1794 (od 2026-01-01), DU/2026/203 (od 2026-03-05), DU/2026/1646 (od 2026-12-23) | — | 1 |
 | DU/2025/1209 | — | — | 7 |
@@ -76,4 +75,5 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/1579 | — | — | 1 |
 | DU/2026/1730 | DU/2026/1733 (od 2027-01-02) | — | 3 |
 | DU/2026/1761 | — | — | 4 |
+| DU/2026/1781 | — | — | 7 |
 <!-- migawka:koniec -->
