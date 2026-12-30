@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.226 (2026-12-30): automatyczna aktualizacja numerów t.j. z ELI 2026-12-30: o Policji 2025/636 → 2026/1781 (sam numer t.j.; treść przepisów nie porównywana)
 - 6.225 (2026-12-29): Przegląd ELI 2026-12-29: 2026/846 (KKS), 2026/1669 (UKAS, PrBank) i 2026/1746 w mocy od 2026-12-26; 2026/1775 (KW, UWL, opłata skarbowa), 2026/1780 (PrEn), t.j. PrStow 2026/1772
 - 6.224 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
 - 6.223 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego

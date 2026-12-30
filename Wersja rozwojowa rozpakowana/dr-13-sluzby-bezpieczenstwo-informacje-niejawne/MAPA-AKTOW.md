@@ -6,7 +6,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
-| Ustawa o Policji | Dz.U. 2025 poz. 636 t.j. z późn. zm. (po t.j. (ELI 2026-10-12) 12 zmian, m.in. 2026/646, 2026/815 w mocy 4.07.2026, 2026/1281 w mocy 31.10.2026 — art. 19) | `mod-ustawa-policja` | ✅ aktywny; fresh gate |
+| Ustawa o Policji | Dz.U. 2026 poz. 1781 t.j. z późn. zm. (po t.j. (ELI 2026-10-12) 12 zmian, m.in. 2026/646, 2026/815 w mocy 4.07.2026, 2026/1281 w mocy 31.10.2026 — art. 19) | `mod-ustawa-policja` | ✅ aktywny; fresh gate |
 | Ustawa o Straży Granicznej | Dz.U. 2026 poz. 367 t.j. z późn. zm. (po t.j. (ELI 2026-10-12): 2026/646, 2026/815 w mocy 4.07.2026, 2026/821, 2026/864, 2026/1123, 2026/1281 w mocy 31.10.2026 — art. 9e) | `mod-ustawa-straz-graniczna` | ✅ aktywny; fresh gate |
 | Ustawa o Żandarmerii Wojskowej | Dz.U. 2026 poz. 159 t.j.; po t.j. (ELI 2026-10-12): 2026/815 (w mocy 4.07.2026), 2026/1281 (w mocy 31.10.2026 — art. 31) | `mod-ustawa-zandarmeria-wojskowa` | ✅ aktywny |
 | Ustawa o ABW oraz AW | Dz.U. 2026 poz. 937 t.j. ze zm. (⚡ art. 27 — kontrola operacyjna: zm. 2026/1281 art. 5, w mocy 31.10.2026) | `mod-ustawa-ABW-AW-CBA-sluzby-specjalne` | ✅ aktywny; fresh gate |

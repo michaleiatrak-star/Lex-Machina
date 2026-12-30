@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.332 (2026-12-30): automatyczna aktualizacja numerów t.j. z ELI 2026-12-30: o Policji 2025/636 → 2026/1781 (sam numer t.j.; treść przepisów nie porównywana)
 - 6.331 (2026-12-29): Przegląd ELI 2026-12-29: 2026/846 (KKS), 2026/1669 (UKAS, PrBank) i 2026/1746 w mocy od 2026-12-26; 2026/1775 (KW, UWL, opłata skarbowa), 2026/1780 (PrEn), t.j. PrStow 2026/1772
 - 6.330 (2026-12-29): Kontrola treści w Windows: klucze rejestru zawsze z ukośnikiem /, otwarte znaleziska nie są pomijane (T59, mutacja)
 - 6.329 (2026-12-27): wzory urzędowe: rozporządzenie Dz.U. 2018 poz. 287 nie obowiązuje najpóźniej od lutego 2019 r. (art. 389 ust. 1 ustawy o SOP)

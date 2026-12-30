@@ -377,12 +377,6 @@
   "zmienione": 8,
   "wiersze": 0
  },
- "DU/2020/2261": {
-  "poprzedni": "DU/2019/713",
-  "data": "2026-12-22",
-  "zmienione": 3,
-  "wiersze": 0
- },
  "DU/2020/823": {
   "poprzedni": "DU/2016/1874",
   "data": "2026-12-22",
@@ -1369,12 +1363,6 @@
   "wiersze": 3,
   "odczyt": "calosc"
  },
- "DU/2025/636": {
-  "poprzedni": "DU/2024/145",
-  "data": "2026-12-22",
-  "zmienione": 31,
-  "wiersze": 0
- },
  "DU/2025/644": {
   "poprzedni": "DU/2023/1124",
   "data": "2026-12-23",
@@ -1944,6 +1932,12 @@
   "poprzedni": "DU/2020/2261",
   "data": "2026-12-29",
   "zmienione": 2,
+  "wiersze": 0
+ },
+ "DU/2026/1781": {
+  "poprzedni": "DU/2025/636",
+  "data": "2026-12-30",
+  "zmienione": 44,
   "wiersze": 0
  },
  "DU/2026/191": {

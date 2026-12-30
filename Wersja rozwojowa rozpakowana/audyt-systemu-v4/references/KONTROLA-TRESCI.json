@@ -19997,20 +19997,8 @@
    "wartosci": 3
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-przemoc-domowa-szczegolowy.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-30",
    "mechaniczna": {
-    "DU/2025/636": [
-     "12",
-     "15aa",
-     "15aaa",
-     "15ab",
-     "15ad",
-     "15ai",
-     "15aj",
-     "15ak",
-     "2",
-     "3"
-    ],
     "DU/2026/1342": [
      "12",
      "190",
@@ -20022,6 +20010,18 @@
      "244",
      "3",
      "305"
+    ],
+    "DU/2026/1781": [
+     "12",
+     "15aa",
+     "15aaa",
+     "15ab",
+     "15ad",
+     "15ai",
+     "15aj",
+     "15ak",
+     "2",
+     "3"
     ],
     "DU/2026/490": [
      "12",
@@ -20103,7 +20103,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "1481aba8ee0f",
+   "sha": "81db4ac0e1bd",
    "wartosci": 20
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-slupy-fikcyjna-reprezentacja-spolki.md": {
@@ -66823,7 +66823,7 @@
    "wartosci": 1
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-BronAmunU-pozwolenia-cofniecie-strzelnice.md": {
-   "data": "2026-12-25",
+   "data": "2026-12-30",
    "mechaniczna": {
     "DU/2024/485": [
      "10",
@@ -66917,52 +66917,6 @@
      "54",
      "7",
      "7a",
-     "8",
-     "9"
-    ],
-    "DU/2025/636": [
-     "10",
-     "13",
-     "137",
-     "15",
-     "15a",
-     "15c",
-     "16",
-     "17",
-     "18",
-     "19",
-     "19a",
-     "20",
-     "21",
-     "25",
-     "26",
-     "27",
-     "28",
-     "29",
-     "31",
-     "32",
-     "34",
-     "35",
-     "36",
-     "37",
-     "38",
-     "39",
-     "4",
-     "40",
-     "41",
-     "42",
-     "43",
-     "44a",
-     "45",
-     "46",
-     "47",
-     "48",
-     "49",
-     "5",
-     "50",
-     "51",
-     "54",
-     "7",
      "8",
      "9"
     ],
@@ -67166,6 +67120,53 @@
      "41",
      "42",
      "43",
+     "45",
+     "46",
+     "47",
+     "48",
+     "49",
+     "5",
+     "50",
+     "51",
+     "54",
+     "7",
+     "8",
+     "9"
+    ],
+    "DU/2026/1781": [
+     "10",
+     "13",
+     "137",
+     "15",
+     "15a",
+     "15c",
+     "15h",
+     "16",
+     "17",
+     "18",
+     "19",
+     "19a",
+     "20",
+     "21",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "31",
+     "32",
+     "34",
+     "35",
+     "36",
+     "37",
+     "38",
+     "39",
+     "4",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44a",
      "45",
      "46",
      "47",
@@ -67520,7 +67521,7 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "31b1453dfb2b",
+   "sha": "05b6e65d4fe5",
    "wartosci": 38
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-przepisy-wprowadzajace-DR13.md": {
@@ -67596,7 +67597,7 @@
    "wartosci": 4
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-30",
    "mechaniczna": {
     "DU/2025/1209": [
      "12",
@@ -67609,14 +67610,6 @@
     "DU/2025/194": [
      "12",
      "17",
-     "4",
-     "5"
-    ],
-    "DU/2025/636": [
-     "12",
-     "17",
-     "37",
-     "39",
      "4",
      "5"
     ],
@@ -67637,6 +67630,14 @@
      "4",
      "42",
      "49a",
+     "5"
+    ],
+    "DU/2026/1781": [
+     "12",
+     "17",
+     "37",
+     "39",
+     "4",
      "5"
     ],
     "DU/2026/937": [
@@ -67728,7 +67729,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "84c146967805",
+   "sha": "e189a0d7db67",
    "wartosci": 3
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa.md": {
@@ -68199,25 +68200,9 @@
    "wartosci": 19
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-SKW-SWW.md": {
-   "data": "2026-12-23",
+   "data": "2026-12-30",
    "mechaniczna": {
     "DU/2025/1209": [
-     "1",
-     "13",
-     "15",
-     "18",
-     "19",
-     "2",
-     "29",
-     "3",
-     "31",
-     "33",
-     "34",
-     "4",
-     "7",
-     "9"
-    ],
-    "DU/2025/636": [
      "1",
      "13",
      "15",
@@ -68267,6 +68252,22 @@
      "9"
     ],
     "DU/2026/1730": [
+     "1",
+     "13",
+     "15",
+     "18",
+     "19",
+     "2",
+     "29",
+     "3",
+     "31",
+     "33",
+     "34",
+     "4",
+     "7",
+     "9"
+    ],
+    "DU/2026/1781": [
      "1",
      "13",
      "15",
@@ -68346,7 +68347,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "f7e50feb7598",
+   "sha": "c51ab6784009",
    "wartosci": 3
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-informacje-niejawne.md": {
@@ -68606,7 +68607,7 @@
    "wartosci": 10
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-policja.md": {
-   "data": "2026-12-29",
+   "data": "2026-12-30",
    "mechaniczna": {
     "DU/2025/1209": [
      "11",
@@ -68620,13 +68621,6 @@
      "16",
      "227",
      "23",
-     "3",
-     "47"
-    ],
-    "DU/2025/636": [
-     "11",
-     "16",
-     "18c",
      "3",
      "47"
     ],
@@ -68655,6 +68649,13 @@
      "11",
      "16",
      "23",
+     "3",
+     "47"
+    ],
+    "DU/2026/1781": [
+     "11",
+     "16",
+     "18c",
      "3",
      "47"
     ],
@@ -68735,11 +68736,11 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "9b6589f9f0ff",
+   "sha": "2d535c4fb6d5",
    "wartosci": 5
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-sluzby-operacyjne-retencja-danych.md": {
-   "data": "2026-12-25",
+   "data": "2026-12-30",
    "mechaniczna": {
     "DU/2025/1209": [
      "1",
@@ -68786,38 +68787,6 @@
      "42",
      "49",
      "49a",
-     "5",
-     "50",
-     "6",
-     "7",
-     "8",
-     "9"
-    ],
-    "DU/2025/636": [
-     "1",
-     "10",
-     "11",
-     "118",
-     "122",
-     "123",
-     "13",
-     "14",
-     "17",
-     "19",
-     "19a",
-     "19b",
-     "2",
-     "20a",
-     "20b",
-     "20ba",
-     "27",
-     "29",
-     "3",
-     "31",
-     "33",
-     "4",
-     "42",
-     "49",
      "5",
      "50",
      "6",
@@ -68949,6 +68918,38 @@
      "42",
      "49",
      "49a",
+     "5",
+     "50",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "DU/2026/1781": [
+     "1",
+     "10",
+     "11",
+     "118",
+     "122",
+     "123",
+     "13",
+     "14",
+     "17",
+     "19",
+     "19a",
+     "19b",
+     "2",
+     "20a",
+     "20b",
+     "20ba",
+     "27",
+     "29",
+     "3",
+     "31",
+     "33",
+     "4",
+     "42",
+     "49",
      "5",
      "50",
      "6",
@@ -69124,11 +69125,11 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "96529120bd8e",
+   "sha": "1bc14fb3d13c",
    "wartosci": 8
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-straz-graniczna.md": {
-   "data": "2026-12-24",
+   "data": "2026-12-30",
    "mechaniczna": {
     "DU/2025/1079": [
      "1",
@@ -69167,7 +69168,7 @@
      "70",
      "85"
     ],
-    "DU/2025/636": [
+    "DU/2026/1781": [
      "1",
      "3",
      "33b",
@@ -69341,7 +69342,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "b688c4297651",
+   "sha": "0a69d21d72e9",
    "wartosci": 29
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-szczegolne-srodki-zabezpieczajace.md": {
@@ -69411,13 +69412,10 @@
    "wartosci": 3
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-zandarmeria-wojskowa.md": {
-   "data": "2026-12-25",
+   "data": "2026-12-30",
    "mechaniczna": {
     "DU/2025/1209": [
      "24",
-     "51"
-    ],
-    "DU/2025/636": [
      "51"
     ],
     "DU/2026/159": [
@@ -69427,6 +69425,9 @@
     ],
     "DU/2026/1730": [
      "24",
+     "51"
+    ],
+    "DU/2026/1781": [
      "51"
     ],
     "DU/2026/490": [
@@ -69454,7 +69455,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "e41d01230798",
+   "sha": "3c34beccc9d3",
    "wartosci": 2
   },
   "dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna.md": {
