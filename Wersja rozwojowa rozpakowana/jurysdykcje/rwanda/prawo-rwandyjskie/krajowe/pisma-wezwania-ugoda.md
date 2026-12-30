@@ -70,7 +70,7 @@ Sekcja „Ostateczne wezwanie do zapłaty” wyżej. Wezwanie nie jest ustawowym
 
 ### SPE-OSTATECZNE — Ostateczne Wezwanie Przedsądowe do Zapłaty
 
-Jak wyżej: podstawa [UM art. 64], odsetki tylko umowne [UM art. 144], szkoda [UM art. 138].
+Jak wyżej: podstawa [UM art. 64], odsetki od wymagalności [UM art. 144], stopa z umowy, a bez niej według `pisma-zadania-uboczne.md`, szkoda [UM art. 138].
 
 ### references/SPE-ostateczne.md — rekompensata za koszty odzyskiwania, BIG, doręczenie
 

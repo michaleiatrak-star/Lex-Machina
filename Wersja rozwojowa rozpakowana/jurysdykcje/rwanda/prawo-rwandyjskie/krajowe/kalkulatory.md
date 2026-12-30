@@ -22,8 +22,8 @@
 | Termin w miesiącach | do dnia poprzedzającego odpowiadającą datę [KPC art. 277] | nie dodawaj 30 dni |
 | Termin karny i z aktu organu | dni kalendarzowe, `terminy.md` | nie pomijaj weekendów w środku |
 | Święta | wykaz w `terminy.md`; sprawdź rok i święta ruchome, także ogłaszane dodatkowo | nie używaj polskich świąt |
-| Odsetki umowne | kwota × stopa × dni / 365, gdy umowa nie wskazuje innej bazy; od wymagalności [UM art. 144] | bez stopy w umowie nie licz |
-| Odsetki ustawowe, handlowe | stopy ustawowej nie znaleziono | nie wpisuj stóp NBP ani stopy BNR jako ustawowej |
+| Odsetki umowne | kwota × stopa × dni / 365, gdy umowa nie wskazuje innej bazy; od wymagalności [UM art. 144] | gdy umowa milczy: wiersz niżej |
+| Odsetki bez stopy w umowie | należą się [UM art. 144], ustawa nie podaje stopy; sąd przyjął stopę National Bank of Rwanda od dnia wezwania (RCOMA 0148/11/CS, `pisma-zadania-uboczne.md`) | nie wpisuj stóp NBP; stopy BNR nie nazywaj ustawową i podaj jej źródło oraz datę |
 | Rekompensata za odzyskiwanie | brak odpowiednika 40, 70, 100 euro | dochodź kosztów z umowy albo jako szkody [UM art. 138, 142] |
 | Kara umowna | według umowy; sąd ocenia rozsądność | nie zakładaj pełnej kwoty, `umowy-klauzule.md` |
 | Opłata sądowa | stała według sądu, `oplaty.md` | nie licz 5% wartości |
