@@ -10,6 +10,7 @@ import podglad_inspekcji_pr as p
 
 A = "BRAK_NOWELIZACJI\tdr-01/mod-a.md\tDU/2026/1\t2026/10 od 2027-01-01\tUstawa A"
 B = "ZMIANA_WESZLA\tdr-02/mod-b.md\tDU/2026/2\t2026/11 od 2026-12-01\tUstawa B"
+OK = "ZNALEZISKA=1 BLEDY_ELI=0"
 C = "ODWROTNA_BRAK\tdr-03/mod-c.md\tDU/2026/3\t2026/12 od 2027-02-01\tUstawa C"
 
 
@@ -28,32 +29,40 @@ class Raport(unittest.TestCase):
         return p.zbuduj(a, p.odczytaj_stan(poprzednia))
 
     def test_nowe_otwarte_zalatwione(self):
-        d1 = self.raport("2026-12-30", f"{A}\n{B}\nZNALEZISKA=2", "ZNALEZISKA=0")
+        d1 = self.raport("2026-12-30", f"{A}\n{B}\nZNALEZISKA=2 BLEDY_ELI=0", "ZNALEZISKA=0 BLEDY_ELI=0")
         self.assertIn("Nowe od poprzedniego sprawdzenia: 2", d1)
         self.assertLess(d1.index("ZMIANA_WESZLA"), d1.index("BRAK_NOWELIZACJI"))
         # B wdrożone, A zostaje (tytuł przycięty inaczej), C doszło.
-        d2 = self.raport("2026-12-31", f"{A[:-3]}\nZNALEZISKA=1", f"{C}\nZNALEZISKA=1", d1)
+        d2 = self.raport("2026-12-31", f"{A[:-3]}\nZNALEZISKA=1 BLEDY_ELI=0", f"{C}\nZNALEZISKA=1 BLEDY_ELI=0", d1)
         self.assertIn("Nowe od poprzedniego sprawdzenia (2026-12-30): 1", d2)
         self.assertIn("Nadal otwarte z wcześniejszych dni: 1", d2)
         self.assertIn("(usunięte z listy): 1", d2)
         self.assertNotIn("Ustawa B", d2)
         self.assertLess(d2.index("Ustawa C"), d2.index("mod-a.md"))
-        d3 = self.raport("2027-01-01", "ZNALEZISKA=0", "ZNALEZISKA=0", d2)
+        d3 = self.raport("2027-01-01", "ZNALEZISKA=0 BLEDY_ELI=0", "ZNALEZISKA=0 BLEDY_ELI=0", d2)
         self.assertIn("(2026-12-31): 0", d3)
         self.assertIn("wcześniejszych dni: 0", d3)
         self.assertIn("(usunięte z listy): 2", d3)
 
     def test_brak_wyniku_niczego_nie_zalatwia(self):
-        d1 = self.raport("2026-12-30", A)
-        d2 = self.raport("2026-12-31", None, "", d1)
-        self.assertIn("brak wyniku", d2)
-        self.assertIn("(usunięte z listy): 0", d2)
-        d3 = self.raport("2027-01-01", A, "", d2)
+        d1 = self.raport("2026-12-30", f"{A}\n{OK}")
+        for zepsuty in (None, "Traceback…\nskrypt.py: error: brak argumentu"):
+            d2 = self.raport("2026-12-31", zepsuty, "", d1)
+            self.assertIn("brak wyniku", d2)
+            self.assertIn("(usunięte z listy): 0", d2)
+        d3 = self.raport("2027-01-01", f"{A}\n{OK}", "", d2)
         self.assertIn("(2026-12-31): 0", d3)
         self.assertIn("wcześniejszych dni: 1", d3)
 
+    def test_bledy_eli_niczego_nie_zalatwiaja(self):
+        d1 = self.raport("2026-12-30", f"{A}\n{OK}")
+        d2 = self.raport("2026-12-31", "ZNALEZISKA=0 BLEDY_ELI=3", "", d1)
+        self.assertIn("niesprawdzone przez błędy ELI: 1", d2)
+        self.assertIn("(usunięte z listy): 0", d2)
+        self.assertIn("wcześniejszych dni: 1", self.raport("2027-01-01", f"{A}\n{OK}", "", d2))
+
     def test_stan_mimo_skrocenia(self):
-        wiele = "\n".join(f"BRAK\tmod-{i}.md\tDU/2026/{i}\tx\t{'t' * 200}" for i in range(500))
+        wiele = "\n".join(f"BRAK\tmod-{i}.md\tDU/2026/{i}\tx\t{'t' * 200}" for i in range(500)) + f"\n{OK}"
         with mock.patch.object(p, "LIMIT", 12000):
             d1 = self.raport("2026-12-30", wiele)
         self.assertIn("podgląd skrócony", d1)

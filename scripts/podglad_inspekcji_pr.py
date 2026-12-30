@@ -84,19 +84,24 @@ def zbuduj(a, poprzedni: dict | None = None) -> str:
     stan, nowe, otwarte, zamkniete, kontrole = {}, [], [], 0, []
     for tytul, tresc in zrodla:
         byly = set(dawne.get(tytul, []))
-        if not tresc:
-            # Bez wyniku nic nie zostało sprawdzone: poprzednie znaleziska nie są zamknięte.
+        wynik = re.findall(r"^.*\bBLEDY_ELI=(\d+).*$", tresc or "", re.M)
+        if not wynik:
+            # Brak wyniku albo sam komunikat błędu: nic nie zostało sprawdzone, znaleziska nie są załatwione.
             stan[tytul] = sorted(byly)
             kontrole.append(f"- **{tytul}: brak wyniku — sprawdź przebieg** (wcześniej otwarte: {len(byly)})")
             continue
         wiersze = znaleziska(tresc)
         teraz = {skrot(w) for w in wiersze}
+        # Część aktów nieodczytana z ELI: brak pozycji na liście nie znaczy, że jest załatwiona.
+        niepewne = byly - teraz if int(wynik[-1]) else set()
+        teraz |= niepewne
         stan[tytul] = sorted(teraz)
         zamkniete += len(byly - teraz)
         nowe += [w for w in wiersze if skrot(w) not in byly]
         otwarte += [w for w in wiersze if skrot(w) in byly]
         ostatni = [w for w in tresc.splitlines() if w.strip() and "\t" not in w][-1:]
-        kontrole.append(f"- {tytul}: {len(wiersze)}" + (f" (`{ostatni[0].strip()[:200]}`)" if ostatni else ""))
+        kontrole.append(f"- {tytul}: {len(wiersze)}" + (f" (`{ostatni[0].strip()[:200]}`)" if ostatni else "")
+                        + (f"; niesprawdzone przez błędy ELI: {len(niepewne)}" if niepewne else ""))
     # Jedna zmiana bywa w monitoringu i w kontroli odwrotnej; weszłe w życie na początku.
     nowe.sort(key=lambda w: not w.startswith(WESZLY))
     otwarte.sort(key=lambda w: not w.startswith(WESZLY))
