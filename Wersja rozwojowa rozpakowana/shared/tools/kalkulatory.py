@@ -20,6 +20,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+from calendar import monthrange
 from dataclasses import dataclass
 from datetime import date, timedelta
 from decimal import ROUND_HALF_UP, Decimal
@@ -157,9 +158,9 @@ def termin(zdarzenie: str, ile: int, jednostka: str = "dni", procedura: str = "K
 OD_2016 = date(2016, 1, 1)
 
 
-def _referencyjna(dzien: date) -> float:
+def _referencyjna(dzien: date, klucz: str = "stopa_referencyjna_nbp") -> float:
     stopa = None
-    for zmiana in DANE["stopa_referencyjna_nbp"]["zmiany"]:
+    for zmiana in DANE[klucz]["zmiany"]:
         if d(zmiana["od"]) <= dzien:
             stopa = zmiana["stopa"]
     if stopa is None:
@@ -167,7 +168,7 @@ def _referencyjna(dzien: date) -> float:
     return stopa
 
 
-def stopa(rodzaj: str, dzien: date, podmiot_leczniczy: bool = False) -> tuple[float, str]:
+def stopa(rodzaj: str, dzien: date, podmiot_leczniczy: bool = False, data_umowy: str | None = None) -> tuple[float, str]:
     """Stopa roczna (%) obowiązująca danego dnia, z podstawą."""
     if dzien < OD_2016:
         raise PozaZakresem("odsetki ustawowe przed 1.01.2016 (inny reżim, art. 359 § 3 KC w dawnym brzmieniu): podaj stopę umowną albo ustal ją osobno")
@@ -177,6 +178,12 @@ def stopa(rodzaj: str, dzien: date, podmiot_leczniczy: bool = False) -> tuple[fl
     if rodzaj in ("maksymalne", "maksymalne_za_opoznienie"):
         baza, opis = stopa(m[rodzaj]["wzgledem"], dzien)
         return 2 * baza, f"{m[rodzaj]['podstawa']}: dwukrotność ({opis})"
+    if rodzaj in ("za_zwloke", "za_zwloke_zus"):
+        # Zaległości podatkowe oraz składki ZUS (art. 23 ust. 1 ustawy o systemie ubezpieczeń społecznych).
+        z = m["za_zwloke"]
+        lombard = _referencyjna(dzien, z["wzgledem"])
+        zus = " w zw. z art. 23 ust. 1 u.s.u.s." if rodzaj == "za_zwloke_zus" else ""
+        return max(z["minimum"], z["mnoznik"] * lombard + z["pp"]), f"{z['podstawa']}{zus}: 200% stopy lombardowej NBP {lombard}% + 2 pp, nie mniej niż 8%"
     if rodzaj == "handlowe":
         wybrana = None
         for polrocze in DANE["handlowe"]["polrocza"]:
@@ -184,9 +191,16 @@ def stopa(rodzaj: str, dzien: date, podmiot_leczniczy: bool = False) -> tuple[fl
                 wybrana = polrocze
         if wybrana is None:
             raise PozaZakresem("brak obwieszczenia o odsetkach w transakcjach handlowych")
+        # Umowa sprzed 1.01.2020: dotychczasowe 8 pp (art. 20 ust. 1, Dz.U. 2019 poz. 1649); sprzed 1.01.2016: dawna ustawa
+        # (art. 55 ust. 1, Dz.U. 2015 poz. 1830).
+        if data_umowy and d(data_umowy) < OD_2016:
+            raise PozaZakresem("transakcja handlowa zawarta przed 1.01.2016 podlega przepisom dotychczasowym (art. 55 ust. 1, Dz.U. 2015 poz. 1830)")
+        dawna = bool(data_umowy) and d(data_umowy) < date(2020, 1, 1)
+        if dawna and wybrana.get("stopa_podmiot_leczniczy"):
+            return wybrana["stopa_podmiot_leczniczy"], f"{DANE['handlowe']['podstawa']}, umowa sprzed 1.01.2020: stopa NBP + 8 pp (art. 20 ust. 1 ustawy z 19.07.2019, Dz.U. 2019 poz. 1649; półrocze od {wybrana['od']})"
         wartosc = wybrana["stopa_podmiot_leczniczy"] if podmiot_leczniczy and wybrana.get("stopa_podmiot_leczniczy") else wybrana["stopa"]
         return wartosc, f"{DANE['handlowe']['podstawa']}; obwieszczenie {wybrana['mp']} (półrocze od {wybrana['od']})"
-    raise ValueError("rodzaj: ustawowe | za_opoznienie | maksymalne | maksymalne_za_opoznienie | handlowe")
+    raise ValueError("rodzaj: ustawowe | za_opoznienie | maksymalne | maksymalne_za_opoznienie | handlowe | za_zwloke | za_zwloke_zus")
 
 
 def _zmiany_stop(rodzaj: str) -> list[date]:
@@ -209,13 +223,14 @@ class Okres:
         return (self.do - self.od).days + 1
 
 
-def okresy_odsetek(od: date, do: date, rodzaj: str = "za_opoznienie", stopa_umowna: float | None = None, podmiot_leczniczy: bool = False) -> list[Okres]:
+def okresy_odsetek(od: date, do: date, rodzaj: str = "za_opoznienie", stopa_umowna: float | None = None, podmiot_leczniczy: bool = False, data_umowy: str | None = None) -> list[Okres]:
     """Okresy jednej stopy w przedziale [od, do] (oba dni włącznie)."""
     if do < od:
         return []
     if stopa_umowna is not None:
-        cap_rodzaj = "maksymalne_za_opoznienie" if rodzaj == "za_opoznienie" else "maksymalne"
-        granice = [od] + [x for x in _zmiany_stop("za_opoznienie") if od < x <= do]
+        cap_rodzaj = "maksymalne" if rodzaj == "ustawowe" else "maksymalne_za_opoznienie"
+        zmiany = set(_zmiany_stop("za_opoznienie")) | (set(_zmiany_stop("handlowe")) if rodzaj == "handlowe" else set())
+        granice = [od] + sorted(x for x in zmiany if od < x <= do)
     else:
         granice = [od] + [x for x in _zmiany_stop(rodzaj) if od < x <= do]
     okresy = []
@@ -225,21 +240,34 @@ def okresy_odsetek(od: date, do: date, rodzaj: str = "za_opoznienie", stopa_umow
             maks, opis = stopa(cap_rodzaj, poczatek)
             wartosc = min(stopa_umowna, maks)
             podstawa = f"stopa umowna {stopa_umowna}%" + (f", obniżona do maksymalnej ({opis}; art. 481 § 2[2] / 359 § 2[2] KC)" if stopa_umowna > maks else "")
+            if rodzaj == "handlowe":
+                # Strony mogą umówić się tylko na stopę wyższą od ustawowej (art. 7 ust. 1 ustawy o opóźnieniach w transakcjach handlowych).
+                ustawowa, opis_ustawowej = stopa(rodzaj, poczatek, podmiot_leczniczy, data_umowy)
+                if ustawowa > wartosc:
+                    wartosc, podstawa = ustawowa, opis_ustawowej
         else:
-            wartosc, podstawa = stopa(rodzaj, poczatek, podmiot_leczniczy)
+            wartosc, podstawa = stopa(rodzaj, poczatek, podmiot_leczniczy, data_umowy)
+        # Zmiana terminu bez zmiany stopy nie tworzy osobnego okresu.
+        if okresy and okresy[-1].stopa == wartosc:
+            okresy[-1].do = koniec
+            continue
         okresy.append(Okres(poczatek, koniec, wartosc, podstawa))
     return okresy
 
 
-def odsetki_od_kwoty(kwota, od: str, do: str, rodzaj: str = "za_opoznienie", stopa_umowna: float | None = None, dni_w_roku: int = 365, podmiot_leczniczy: bool = False, **_) -> dict:
+def odsetki_od_kwoty(kwota, od: str, do: str, rodzaj: str = "za_opoznienie", stopa_umowna: float | None = None, dni_w_roku: int = 365, podmiot_leczniczy: bool = False, data_umowy: str | None = None, **_) -> dict:
     """Odsetki od kwoty za dni od `od` do `do` włącznie (od = pierwszy dzień opóźnienia,
     czyli dzień po terminie spełnienia świadczenia; do = dzień zapłaty albo dzień wyliczenia)."""
     kapital = zl(kwota)
+    if rodzaj.startswith("za_zwloke") and stopa_umowna is not None:
+        raise ValueError("odsetki za zwłokę nie mają stopy umownej")
     rozbicie, suma = [], Decimal(0)
-    for o in okresy_odsetek(d(od), d(do), rodzaj, stopa_umowna, podmiot_leczniczy):
+    for o in okresy_odsetek(d(od), d(do), rodzaj, stopa_umowna, podmiot_leczniczy, data_umowy):
         wartosc = zl(kapital * Decimal(str(o.stopa)) / 100 * o.dni / dni_w_roku)
         suma += wartosc
         rozbicie.append({"od": o.od.isoformat(), "do": o.do.isoformat(), "dni": o.dni, "stopa": o.stopa, "odsetki": str(wartosc), "podstawa": o.podstawa})
+    if rodzaj.startswith("za_zwloke"):
+        suma = suma.quantize(Decimal(1), rounding=ROUND_HALF_UP)  # art. 63 § 1 OP: do pełnych złotych
     return {"status": "OK", "kapital": str(kapital), "odsetki": str(zl(suma)), "razem": str(zl(kapital + suma)), "rozbicie": rozbicie,
             "metoda": f"kapitał × stopa × dni / {dni_w_roku}, każdy okres jednej stopy osobno, zaokrąglenie do grosza w okresie",
             "uwaga": "Pierwszy dzień opóźnienia to dzień po terminie spełnienia świadczenia (art. 481 § 1 KC; przy braku terminu: art. 455 KC, po wezwaniu)."}
@@ -247,28 +275,36 @@ def odsetki_od_kwoty(kwota, od: str, do: str, rodzaj: str = "za_opoznienie", sto
 
 # ---------------------------------------------------------------- należności okresowe
 
-def okresowe(raty: list[dict], do: str, rodzaj: str = "za_opoznienie", wplaty: list[dict] | None = None, przedawnienie_lat: int | None = 3, stopa_umowna: float | None = None, dni_w_roku: int = 365, wplata_najpierw_na_odsetki: bool = True, **_) -> dict:
+def okresowe(raty: list[dict], do: str, rodzaj: str = "za_opoznienie", wplaty: list[dict] | None = None, przedawnienie_lat: int | None = 3, stopa_umowna: float | None = None, dni_w_roku: int = 365, wplata_najpierw_na_odsetki: bool = True, podmiot_leczniczy: bool = False, data_umowy: str | None = None, **_) -> dict:
     """Raty (kwota, termin płatności) z odsetkami od dnia po terminie każdej raty do `do`.
     Wpłaty bez wskazania dłużnika zalicza się na najdawniej wymagalną ratę (art. 451 § 3 KC),
     w ramach raty najpierw na zaległe odsetki (art. 451 § 1 zd. 2 KC), chyba że wierzyciel
-    tego nie zrobił (wplata_najpierw_na_odsetki=False)."""
+    tego nie zrobił (wplata_najpierw_na_odsetki=False). Wpłata ze wskazaniem raty ({"za": "2026-03"} -
+    końcówka jej opisu) idzie najpierw na nią (art. 451 § 1 zd. 1 KC), a to, co zostaje po ratach
+    wymagalnych - na najbliższe raty jeszcze niewymagalne."""
     dzien_wyliczenia = d(do)
+    if rodzaj.startswith("za_zwloke"):
+        raise PozaZakresem("wpłaty na zaległości podatkowe i składkowe zalicza się proporcjonalnie (art. 55 § 2 OP): policz każdą zaległość rodzajem odsetki")
     pozycje = sorted(({"termin": d(r["termin"]), "kwota": zl(r["kwota"]), "opis": r.get("opis", ""), "pozostalo": zl(r["kwota"]), "odsetki_zaplacone": Decimal(0), "odsetki_naliczone": Decimal(0), "okresy": []} for r in raty), key=lambda x: x["termin"])
-    zdarzenia = sorted(((d(w["data"]), zl(w["kwota"])) for w in (wplaty or [])), key=lambda x: x[0])
+    zdarzenia = sorted(((d(w["data"]), zl(w["kwota"]), str(w.get("za") or "")) for w in (wplaty or [])), key=lambda x: x[0])
 
     def nalicz(poz, od_dnia: date, do_dnia: date):
         if poz["pozostalo"] <= 0 or do_dnia < od_dnia:
             return
-        wynik = odsetki_od_kwoty(poz["pozostalo"], od_dnia.isoformat(), do_dnia.isoformat(), rodzaj, stopa_umowna, dni_w_roku)
+        wynik = odsetki_od_kwoty(poz["pozostalo"], od_dnia.isoformat(), do_dnia.isoformat(), rodzaj, stopa_umowna, dni_w_roku, podmiot_leczniczy, data_umowy)
         poz["odsetki_naliczone"] += Decimal(wynik["odsetki"])
         poz["okresy"].extend({**o, "kapital": str(poz["pozostalo"])} for o in wynik["rozbicie"])
 
     ostatnio = {id(p): p["termin"] + timedelta(days=1) for p in pozycje}
     nadwyzka = Decimal(0)
-    for data_wplaty, kwota in zdarzenia:
+    for data_wplaty, kwota, za in zdarzenia:
         reszta = kwota
-        for poz in pozycje:
-            if poz["termin"] >= data_wplaty and poz["termin"] > data_wplaty:
+        # Kolejność: rata wskazana przez dłużnika, potem najdawniej wymagalne, na końcu przyszłe.
+        for poz in sorted(pozycje, key=lambda p: (not (za and p["opis"].endswith(za)), p["termin"] > data_wplaty, p["termin"])):
+            if poz["termin"] > data_wplaty:
+                na_kapital = min(reszta, poz["pozostalo"])
+                poz["pozostalo"] -= na_kapital
+                reszta -= na_kapital
                 continue
             nalicz(poz, ostatnio[id(poz)], data_wplaty)
             ostatnio[id(poz)] = data_wplaty + timedelta(days=1)
@@ -337,10 +373,13 @@ def alimenty_zalegle(kwota_miesieczna, od_miesiaca: str, do_miesiaca: str, do: s
         for od, nowa in kwoty:
             if od <= klucz:
                 kwota = nowa
-        raty.append({"kwota": kwota, "termin": biezacy.replace(day=dzien_platnosci).isoformat(), "opis": f"alimenty za {klucz}"})
+        termin_raty = biezacy.replace(day=min(dzien_platnosci, monthrange(biezacy.year, biezacy.month)[1]))
+        while powod_wolnego(termin_raty):  # art. 115 KC
+            termin_raty += timedelta(days=1)
+        raty.append({"kwota": kwota, "termin": termin_raty.isoformat(), "opis": f"alimenty za {klucz}"})
         biezacy = _dodaj_miesiace(biezacy, 1)
     wynik = okresowe(raty, do, "za_opoznienie", wplaty, 3)
-    wynik["podstawy"] = ["art. 481 § 1-2 KC (odsetki od każdej raty)", "art. 137 § 1 KRO (przedawnienie 3 lata)", "art. 451 KC (zaliczanie wpłat)"]
+    wynik["podstawy"] = ["art. 481 § 1-2 KC (odsetki od każdej raty)", "art. 137 § 1 KRO (przedawnienie 3 lata)", "art. 451 KC (zaliczanie wpłat)", "art. 115 KC (termin raty w dzień wolny)"]
     return wynik
 
 

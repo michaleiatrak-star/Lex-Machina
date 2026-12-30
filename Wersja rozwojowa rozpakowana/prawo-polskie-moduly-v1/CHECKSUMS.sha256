@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-9d948e01e60c195baf36fd5ad85c45b2533c48a725c09c76f74d9deb42a813d7  ./SKILL.md
+e9eb44a0c002e299f537817a02e7adb763ec817d41c73adab35f904e14c9ff0a  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 7a2d94df22a28c3594c7a21b2360e3d2d4db5bd486a60aa9bd358fc17da42059  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -44,7 +44,7 @@ caec41067605cf7a386736c1649c104b156d34ca5eacb9558532b7e19646caa6  ./krajowe/pism
 52377d32fb878d2fdcc98f99f4dd6098fefac97ded72ee73a616addd55f66c1b  ./krajowe/przesluchanie-swiadkow-v2-min90/PRAWO-PL.md
 de20c73303f016bee1d40a11fb61443f50f02ff509cc5d8626eae6966cae2151  ./krajowe/przesluchanie-swiadkow-v2-min90/references/PRAWO-HARDGATE-WITNESS.md
 dfda846db730d0c7b68e20dd0a7b470537f7300200934cc5b29c37add8e30fa7  ./krajowe/przewodnik-prawny-v2/PRAWO-PL.md
-a5d29ead3d3bcb56447511886d399dbfa288f9ca60aaf09fe9d1b4bd736d0ad5  ./krajowe/shared/PRAWO-PL-DOWODY.md
+e55739460791daa579fc38b863585495ef68e12b6d076a6ad94b7080e9f476e6  ./krajowe/shared/PRAWO-PL-DOWODY.md
 efa8c3da13db417405883948a42403c053a874cf1aedb10e4a404a3d4386c21f  ./krajowe/shared/PRAWO-PL-WALIDACJA.md
 3d992662d721f797393c023b88f6e70b5307d8ada9f05454335cf723664c6d2d  ./krajowe/shared/PRAWO-PL-ZRODLA.md
 b8c486c25931bfe67442d9203769375b3e50ab4e41953466957edd08676cffb9  ./krajowe/shared/WYMOGI-DOKUMENTOW.md
@@ -62,4 +62,4 @@ afb7c3f9068dc52663aa8faf8166f8b42c2f37dac60b7e76cf9d76af097a4c29  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-b3e4f30c96425f244260664f8d4d10751b900daf5de92373cd1032f9ad50bcc1  ./references/CHANGELOG.md
+d866f441178fa0e7114a9f4ccff291bd37d8d0aa0f196644b0e0354ff75efe51  ./references/CHANGELOG.md

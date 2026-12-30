@@ -1,13 +1,14 @@
 ---
 name: prawo-rwandyjskie
-version: "1.8"
+version: "1.9"
 type: domain-router
 description: "Fasada routingu prawa Rwandy: wybiera jedną z dziedzin RW-01–RW-16 i przekazuje sprawę do jej modułów; źródło: Official Gazette (amategeko.gov.rw)."
 dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.8 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+  Wersja bieżąca: 1.9 (2026-12-30): Sekcja „Kwoty ogłaszane okresowo” w odpowiedniku rwandyjskim (NIE DOTYCZY)
+  1.8 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
   1.7 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
   1.6 (2026-12-27): korekta umowy IT: odesłanie do dokładnej polskiej sekcji; w pakiecie Rwandy wpis BRAK opracowania
   1.5 (2026-12-27): najem komercyjny w interesie wynajmującego (sekcja NK-4)

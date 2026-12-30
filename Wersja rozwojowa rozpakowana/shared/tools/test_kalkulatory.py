@@ -53,6 +53,27 @@ class Odsetki(unittest.TestCase):
         wynik = k.odsetki_od_kwoty(1000, "2026-04-01", "2026-04-30", stopa_umowna=25)
         self.assertEqual(wynik["rozbicie"][0]["stopa"], 18.5)
 
+    def test_umowa_handlowa_sprzed_2020(self):
+        # Art. 20 ust. 1 ustawy z 19.07.2019: dotychczasowe 8 pp także za dni po 1.01.2020.
+        self.assertEqual(k.stopa("handlowe", k.d("2026-07-01"), data_umowy="2019-05-10")[0], 11.75)
+        self.assertEqual(k.stopa("handlowe", k.d("2026-07-01"), data_umowy="2020-01-02")[0], 13.75)
+        self.assertEqual(k.oblicz("odsetki", {"kwota": 100, "od": "2026-01-01", "do": "2026-01-31", "rodzaj": "handlowe", "data_umowy": "2015-05-10"})["status"], "OUT_OF_SCOPE")
+
+    def test_stopa_umowna_w_transakcji_handlowej(self):
+        # Limit z art. 481 § 2[1] KC (18,5%), a niższa od ustawowej nie działa (art. 7 ust. 1 ustawy).
+        self.assertEqual(k.odsetki_od_kwoty(1000, "2026-07-01", "2026-07-31", "handlowe", 25)["rozbicie"][0]["stopa"], 18.5)
+        self.assertEqual(k.odsetki_od_kwoty(1000, "2026-07-01", "2026-07-31", "handlowe", 5)["rozbicie"][0]["stopa"], 13.75)
+
+    def test_odsetki_za_zwloke(self):
+        # Art. 56 § 1 OP: 2 x 4,25% + 2 pp = 10,5%; przy stopie lombardowej 0,5% działa minimum 8%.
+        self.assertEqual(k.stopa("za_zwloke", k.d("2026-07-01"))[0], 10.5)
+        self.assertEqual(k.stopa("za_zwloke_zus", k.d("2021-01-01"))[0], 8.0)
+        self.assertEqual(k.odsetki_od_kwoty(10000, "2026-07-01", "2026-07-31", "za_zwloke")["odsetki"], "89.00")
+
+    def test_okres_jednej_stopy_bez_podzialu(self):
+        wynik = k.odsetki_od_kwoty(1000, "2024-01-01", "2024-12-31", "handlowe")
+        self.assertEqual([o["dni"] for o in wynik["rozbicie"]], [366])
+
     def test_przed_2016_poza_zakresem(self):
         self.assertEqual(k.oblicz("odsetki", {"kwota": 100, "od": "2015-06-01", "do": "2015-06-30"})["status"], "OUT_OF_SCOPE")
 
@@ -76,6 +97,13 @@ class Okresowe(unittest.TestCase):
         wynik = k.alimenty_zalegle(800, "2022-01", "2022-03", "2026-12-31", zmiany=[{"od_miesiaca": "2022-03", "kwota": 900}])
         self.assertEqual([r["kwota"] for r in wynik["raty"]], ["800.00", "800.00", "900.00"])
         self.assertTrue(all(r["mozliwie_przedawniona"] for r in wynik["raty"]))
+
+    def test_alimenty_wplata_przed_terminem_i_ze_wskazaniem_raty(self):
+        # 10.01.2026 to sobota: termin upływa w poniedziałek 12.01 (art. 115 KC). Wpłata 5.01 zmniejsza ratę, nie jest nadpłatą.
+        wynik = k.alimenty_zalegle(1000, "2026-01", "2026-02", "2026-02-28", wplaty=[{"data": "2026-01-05", "kwota": 400}, {"data": "2026-02-10", "kwota": 1000, "za": "2026-02"}])
+        self.assertEqual(wynik["raty"][0]["termin"], "2026-01-12")
+        self.assertEqual([r["pozostaly_kapital"] for r in wynik["raty"]], ["600.00", "0.00"])
+        self.assertEqual(wynik["nadplata"], "0.00")
 
 
 class Inne(unittest.TestCase):

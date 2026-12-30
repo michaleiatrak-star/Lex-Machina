@@ -48,6 +48,10 @@ Nazwy sekcji są stałe we wszystkich krajach, bo wskazują je narzędzia. „NI
 
 Tabela „Podstawy obliczeń” wyżej.
 
+### Kwoty ogłaszane okresowo
+
+Komunikaty ZUS, GUS i Monitor Polski: NIE DOTYCZY. Składki i świadczenia (RSSB), progi podatkowe i kwoty minimalne odczytaj z aktu rwandyjskiego w dniu użycia, `rw-04-…` i `rw-06-…`; bez odczytu nie podawaj kwoty.
+
 ### Dni wolne
 
 Soboty, niedziele i święta państwowe Rwandy. Wykaz świąt jest w rozporządzeniu i bywa uzupełniany; sprawdź rok w `terminy.md` i na portalu. Polskie święta: NIE DOTYCZY.
