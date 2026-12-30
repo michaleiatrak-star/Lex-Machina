@@ -10,6 +10,9 @@ w katalogu nazwanym datą jego przeprowadzenia.
 | 2026-09-15 | **ChatGPT — GPT-5.6 Sol** | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 4 | **9,34 / 10 — Medium ze skillami** | [`2026-09-15/`](2026-09-15/) |
 | 2026-09-08 | Claude | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 7 | 9,5 / 10 — Opus 5 ze skillami v3.41 | [`2026-09-08/`](2026-09-08/) |
 
+Benchmarki OCR: [`2026-12-30`](2026-12-30-ocr-silniki/WYNIKI.md) (silniki i trudne strony),
+[`2026-10-18`](2026-10-18-ocr-zgiecia/WYNIKI.md) (zgięcia).
+
 ## Benchmark 2026-09-15 — ChatGPT
 
 **To są wyniki testów przeprowadzonych w ChatGPT.**
