@@ -23,7 +23,7 @@ Adres daje urząd, nie treść prawa. Regulację organu odczytaj na jego stronie
 | 10 | Rwanda Food and Drugs Authority | https://rwandafda.gov.rw | odpowiada |
 | 11 | National Cyber Security Authority; ochrona danych | https://cyber.gov.rw, https://dpo.gov.rw | odpowiada |
 | 12 | Sądy; system spraw | https://www.judiciary.gov.rw, https://iecms.gov.rw | odpowiada |
-| 12 | Rwanda Bar Association; wyszukiwarka adwokatów | https://rwandabar.rw, https://rbamis.rwandabar.rw/external-search | odpowiada przeglądarce, programom nie |
+| 12 | Rwanda Bar Association; wyszukiwarka adwokatów | https://rwandabar.rw, https://rbamis.rwandabar.rw/external-search | wyszukiwanie po nazwisku czyta `country_professional` (numer wpisu, status, kancelaria) |
 | 12 | Rejestr notariuszy prywatnych | https://jrlos.gov.rw/notary-registry/index.html | odpowiada |
 | 12 | Izba komorników zawodowych, lista | https://www.pba-co.org | odpowiada |
 | 12 | Rwanda Institute of Legal Practice, edukacja | https://www.ilpd.ac.rw | niesprawdzona |

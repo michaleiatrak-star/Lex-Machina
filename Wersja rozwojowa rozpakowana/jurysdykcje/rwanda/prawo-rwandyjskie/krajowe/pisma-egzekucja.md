@@ -79,7 +79,7 @@ Dołącz tytuł z klauzulą. Komornika prywatnego wybiera wierzyciel; opłaty: `
 
 ### SPE — wezwanie do zapłaty
 
-Odsetki tylko umowne: `pisma-wezwania-ugoda.md`. Odsetki ustawowe: NIE DOTYCZY.
+Odsetki według umowy, a bez stopy w umowie według `pisma-zadania-uboczne.md`; egzekwujesz tylko to, co zasądza wyrok.
 
 ### Adresat
 

@@ -207,6 +207,7 @@ brak i nie używa w zamian polskich. Dane spółki: `krajowe/portale.md`, „Cze
 | `JUR:router-routing-bj-bw` | `prawo-rwandyjskie/ROUTING-MAP.md` | temat → ustawa → moduł, organy i zawody |
 | `JUR:orka-bas-viii-x-kadencja` | `rw-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-parlament-proces-ustawodawczy.md` | Parlament i proces ustawodawczy |
 | `JUR:kwalifikator-karny` | `rw-03-prawo-karne-postepowanie-wykonanie-kar/modules/mod-KK-kwalifikator-karnomaterialny.md` | kwalifikator karnomaterialny: drzewa decyzyjne, kary, linia obrony, test P1–P5 |
+| `JUR:pisma-zadania-uboczne` | `prawo-rwandyjskie/krajowe/pisma-zadania-uboczne.md` | odsetki, koszty i wnioski w pozwie o zapłatę; lista do ET-2K |
 | `JUR:kontroler-kompletnosci` | `prawo-rwandyjskie/krajowe/kontroler-kompletnosci.md` | kontrola kompletności odpowiedzi z prawa Rwandy |
 
 ## Klucze bez odpowiednika

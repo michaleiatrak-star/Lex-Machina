@@ -83,7 +83,7 @@ Nazwy sekcji są stałe we wszystkich krajach, bo wskazują je narzędzia. „NI
 
 ### references/M3-weryfikacja.md — odsetki ustawowe
 
-**NIE DOTYCZY prawa Rwandy.** Ustawowej stopy odsetek ani odsetek handlowych nie znaleziono. Odsetki należą się od wymagalności, ale stopę podaje umowa [UM art. 144].
+Odsetki od niezapłaconej kwoty należą się z ustawy, także bez zapisu w umowie, od dnia, w którym świadczenie było należne [UM art. 144]. Ustawa nie podaje stopy; tabeli stóp ustawowych ani handlowych jak w Polsce NIE MA. Bez stopy w umowie Supreme Court przyjął stopę National Bank of Rwanda (w tej sprawie 7%) od dnia wezwania, a żądane 18% uznał za wygórowane (RCOMA 0148/11/CS, 23 maja 2014 r., pkt 24, https://www.amategeko.gov.rw/view/doc/6359/6637). Szczegóły: `pisma-zadania-uboczne.md`.
 
 ### OEK.3a Zastrzeżenia bezwzględnie obowiązujące
 
@@ -91,7 +91,7 @@ Kara umowna musi być rozsądna wobec przewidywanej albo rzeczywistej szkody; na
 
 ### OEK.4 Odsetki
 
-Tylko umowne; wpisz stopę liczbą, bazę dni i początek [UM art. 144]. Stopy maksymalnej dla stron profesjonalnych nie ustalono; konsument: `umowy-konsument-regulamin.md`.
+W umowie wpisz stopę liczbą, bazę dni i początek. Bez tego odsetki nadal się należą [UM art. 144], ale stopę ustala sąd. Stopy maksymalnej dla stron profesjonalnych nie ustalono; konsument: `umowy-konsument-regulamin.md`.
 
 ### OEK.5a Wyjątek winy umyślnej
 
