@@ -141,7 +141,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-29 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-29 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-30 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-30 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -161,7 +161,6 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | DU/2024/1822 | DU/2026/516 (od 2026-04-30) | — | 1 |
 | DU/2025/566 | DU/2026/1206 (od 2027-01-11) | — | 1 |
 | DU/2025/633 | DU/2026/347 (od 2026-03-18), DU/2026/421 (od 2026-04-14), DU/2026/901 (od 2026-07-21), DU/2026/846 (od 2026-10-01), DU/2026/1509 (od 2029-07-01) | — | 16 |
-| DU/2025/636 | DU/2025/1366 (od 2025-07-01), DU/2025/718 (od 2026-01-01), DU/2026/421 (od 2026-04-14), DU/2026/646 (od 2026-06-01), DU/2026/760 (od 2026-06-12), DU/2026/821 (od 2026-06-23), DU/2026/815 (od 2026-07-04), DU/2026/1004 (od 2026-08-27), DU/2026/864 (od 2026-10-01), DU/2026/1281 (od 2026-10-31), DU/2026/1123 (od 2028-01-01), DU/2026/187 (od 2028-05-19) | — | 1 |
 | DU/2025/889 | DU/2026/815 (od 2026-07-04), DU/2026/982 (od 2026-09-21) | — | 1 |
 | DU/2025/1226 | DU/2025/1676 (od 2026-03-03), DU/2026/180 (od 2026-05-18), DU/2025/1872 (od 2026-06-30), DU/2026/982 (od 2026-08-06), DU/2026/1466 (od 2026-11-21), DU/2026/187 (od 2028-05-19) | — | 1 |
 | DU/2025/1298 | — | — | 1 |
@@ -176,4 +175,5 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | DU/2026/1336 | — | — | 16 |
 | DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 76 |
 | DU/2026/1372 | DU/2026/1775 (od 2027-01-07) | — | 23 |
+| DU/2026/1781 | — | — | 1 |
 <!-- migawka:koniec -->

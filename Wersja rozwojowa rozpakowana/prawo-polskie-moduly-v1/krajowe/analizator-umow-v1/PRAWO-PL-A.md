@@ -307,6 +307,11 @@ CSRD (dyrektywa 2022/2464): transponowana ustawą z 6.12.2024 o zmianie ustawy
   o rachunkowości, ustawy o biegłych rewidentach… (Dz.U. 2024 poz. 1863),
   zmienioną ustawą z 9.07.2025 (Dz.U. 2025 poz. 1020); ustawa o rachunkowości
   t.j. Dz.U. 2026 poz. 522 (zm. po t.j.).
+  [OD 2027-01-01: 2026/1790] KLAUZULE ESG WOBEC DOSTAWCY (rok obrotowy po 31.12.2026): jednostka
+  sprawozdająca nie może wymagać w umowie od dostawcy do 1000 osób (jednostka chroniona, art. 63p
+  pkt 6) informacji na potrzeby sprawozdawczości ZR ponad dobrowolne standardy — takie postanowienie jest
+  niewiążące, reszta umowy zostaje; dostawca ma prawo odmowy i musi być o nim pouczony (art. 63r
+  ust. 5a–5c, 63x ust. 5a–5c). Nie dotyczy informacji na inne cele, np. należytej staranności (ust. 5f).
 CSDDD (dyrektywa 2024/1760): na 2026-12-16 brak w ELI ustawy transponującej —
   sprawdź aktualny status przed cytowaniem w konkretnej sprawie.
   (KOREKTA 2026-12-16: źródło podawało „projekty ustaw ESG (w toku)” łącznie dla

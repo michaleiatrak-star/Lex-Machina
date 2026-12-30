@@ -1,8 +1,8 @@
-cb08ef0a7ac06dbd4a6646650dc920177e95f97826dae3cb826140f7a4a9948e  ./KATALOG-TJ.md
-822a174f390f39c4e4eac342c28bafab1ca6a5e253bf51e73f8c14c314fc9348  ./MAPA-AKTOW.md
+8951e85b0f3a83c889e2d2e3ada5b42fa2fe8f8b4621d2016f388fa536735229  ./KATALOG-TJ.md
+3fba970d6d31fc66627d4c9da76811d0d2769a2446bb4b020e59563a8aced973  ./MAPA-AKTOW.md
 687e3e36469ed053dad761ac32adaaf36eec02dfa06025f7fa1c1e7077d4bf94  ./MAPA-POKRYCIA.md
 5bb12ce059b79b514a3d11ba63efd201748c8e3a064a8f97bf576eace6a83782  ./PORTABILITY-MANIFEST.md
-f607bf0a9c91daf854c9be83487efe47e8c32a832746c65642ab7b1837f881ed  ./SKILL.md
+15bd6aa1d3b6a5c5646980c367992b5b7b223d833f7e8a0f55090c3f8bed7508  ./SKILL.md
 dfbd82b2f3718b3eba676744377bc605b44deb9cbe2e613da76bba1e41606489  ./WZORY-URZEDOWE.md
 5681f9c71bd5ec9f182f0618b4a75d9711a50f1d57cb6788f5a98b5b4603e99b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -21,11 +21,11 @@ b37a3a9f708c42bf11cd1ec60308287e13ea26c37149144164dcd552089a8017  ./modules/mod-
 0da396999793007b2167b6c9bb5b5b0ab0db4e25d92eceaf09f8fb71e657149c  ./modules/mod-ustawa-dochody-JST.md
 64155bcef549f0196ef45ae04d58ab78eee1a3b7644a343184894f02a102ddf8  ./modules/mod-ustawa-komunalne-wod-kan-transport-czystosc.md
 43abf86db258e188bccd42f50c7a9c71308e38337fa0d1a9596cc68685da8794  ./modules/mod-ustawa-pracownicy-samorzadowi.md
-3aac0dd09347d665a7c131e79fa7afa896e053a8a378686f2adb6e71e7491ca3  ./modules/mod-ustawa-referendum-lokalne.md
+4524ac264d4b1f1c25d1bf8f386d9d761f24343b5d314703866192b4209372e6  ./modules/mod-ustawa-referendum-lokalne.md
 a4cc9b88fba650c273d53c9046a37ea50ab8d7706412c647c7d33c25d82e8f7d  ./modules/mod-ustawa-samorzad-powiatowy.md
 a55f9b1380dee406edda70b800bd0d2ad2bfd7aa430aaffd810e22c8d318f57d  ./modules/mod-ustawa-samorzad-wojewodztwa.md
-29f08b8db3a59e54f56defa180f10ab49063d672223f8629b0d574936e112752  ./modules/mod-ustawa-zabytki-rewitalizacja.md
+ad1842ebf341b98b59598263fa8cb80374364b47a5af8e23dae52c8ea3521795  ./modules/mod-ustawa-zabytki-rewitalizacja.md
 23c85bc8dbb968fa4697fb6ac4d0d60419cd4db9467707481c71e031a1e6cd88  ./modules/mod-ustawa-zarzadzanie-kryzysowe.md
 05b7e4bfed31fd6ac876adf085c73d5eff82c45d5200ee56aeb19275b08be4de  ./modules/mod-wojewoda-administracja-rzadowa-current-state-COV.md
 692d9f8baca0a224c03bf1de40440254dced3a73b8f669393384bdbf685b0019  ./modules/mod-zwiazki-metropolitalne.md
-83971999e39ac8e99d356d390f3e4ceb1afd3dca89a17fc898babd9d75ab2443  ./references/CHANGELOG.md
+80f6b3356433a380c5bca5c1c5bb1b123ee5bfa55b454bc1dfbb1aa34321fdee  ./references/CHANGELOG.md

@@ -1,8 +1,8 @@
 # Modul - AML - Instytucje obowiazkowe
 
-**Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89; 2026/1801 [OD 2027-01-01: 2026/1801] — art. 2 ust. 1 pkt 17, 11, 12, 19, 20, 27, 41, 64, rozdz. 6a (dodany: art. 71b pkt 1, 71c, 71d, 71h–71k), 77–78 (uchylone), 105, 106, 117, 118, 119, 120, 123, 127, 130, 147 pkt 12a, 149, 180c (dodany); 2026/1801 [OD 2027-04-01: 2026/1801] — art. 71g ust. 1 pkt 1–5, 8, 11, 72 ust. 8, 73, 74, 76 ust. 5, 79 (uchylony), 79a (dodany), 86, 88, 89 ust. 8, 90, 92, 93–94 (uchylone), 181 (uchylony); 2026/1801 [OD 2027-10-01: 2026/1801] — art. 57, 60 ust. 2–3 (uchylone), 61, 61c (dodany), 62 (uchylony), 66–67 (uchylone), 68a–68i (dodane), 70, 70a–70c (uchylone), 70d–70k (dodane), 71, 153 ust. 4, 180b (dodany); 2026/1801 [OD 2028-01-01: 2026/1801] — art. 71b pkt 2, 71e, 71f, 71g ust. 1 pkt 6, 7, 9, 10 i ust. 2, 71l, 83a (dodany), 84, 109).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-30 (W-2/W-4: 2026/1801; wcześniej 2026-12-16: przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-30 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny
 **Ustawa z 01.03.2018 r. o przeciwdzialaniu praniu pieniedzy oraz finansowaniu terroryzmu**
@@ -15,6 +15,29 @@
   `mod-AML-nadzor-finansowy-instytucje`
 
 **Weryfikacja w ELI (RZĄD 1) przed kazdy cytowaniem.**
+
+## SIGIIF — nowy kanał kontaktu z GIIF (ustawa z 3.12.2026, Dz.U. 2026 poz. 1801)
+```
+KTO: instytucje obowiązane z art. 2 ust. 1 pkt 1–20 i 24–27 (banki i kantory, ale też notariusze, adwokaci,
+  radcowie, doradcy podatkowi, biura rachunkowe, pośrednicy, lombardy). Pkt 21–23 — bez SIGIIF.
+OBOWIĄZEK [OD 2027-01-01: 2026/1801] (art. 71b pkt 1): dostęp do SIGIIF przed nawiązaniem pierwszych stosunków
+  gospodarczych albo pierwszą transakcją okazjonalną — liczą się pierwsze po 31.12.2026 (art. 11 ust. 1 noweli).
+  Wniosek elektroniczny do GIIF (art. 71c: dane, osoba składająca, pracownik z art. 8, oświadczenie pod rygorem
+  odpowiedzialności karnej); braki — wezwanie, co najmniej 3 dni, bez soboty i dni wolnych (art. 71c ust. 3, 71i).
+TERMINY WNIOSKU dla instytucji mających ten status 31.12.2026 (art. 9 ust. 1 noweli):
+  → do 14.01.2027 — pkt 1 i 2, z formularzem identyfikującym (dawny art. 77) złożonym do 31.12.2026
+  → 15–31.01.2027 — pkt 3–10, jw.
+  → 1–15.02.2027 — pkt 10a–12, jw.
+  → 16.02–2.03.2027 — pkt 13–16, 17, 18–20, 24–27, jw. (m.in. notariusze, adwokaci, radcowie, biura rachunkowe)
+  → 3.03–31.05.2027 — instytucje BEZ złożonego formularza, nie później niż przed pierwszym obowiązkiem
+    z art. 72, 74, 76, 86, 89 ust. 8, 90 lub 119 ust. 2
+  Niezłożenie wniosku w terminie: kara administracyjna GIIF (art. 9 ust. 2–3 noweli; art. 150). Brak wniosku
+  z aktualnymi danymi: także art. 147 pkt 12a.
+OD 1.04.2027 przez SIGIIF idą: informacje z art. 72, zawiadomienia z art. 74, 86, 90, dokumenty z art. 76,
+  żądania i zwolnienia GIIF (art. 71g ust. 1 pkt 1–5, 8, 11). Od 1.01 do 31.03.2027 informacje z art. 72 —
+  dalej środkami komunikacji elektronicznej, na nowym wzorze (art. 180c). Pkt 21–23: do 9.07.2027 e-kanałem
+  (art. 12 noweli). Awaria SIGIIF ogłoszona w BIP wstrzymuje bieg terminów (art. 71i, 79a, 92 ust. 2).
+```
 
 ## Instytucje obowiazane (art. 2 ust. 1) - wyb.
 ```
@@ -31,6 +54,8 @@ Przedsiebiorcy lombardowi (pkt 26, od 7.01.2024 - 2023/1285)
 Podmioty obslugujace kredyty (pkt 27, od 19.02.2025 - 2025/146)
 [OD 2027-01-11: pkt 1 obejmie "oddzialy z panstw trzecich" zamiast
  oddzialow bankow zagranicznych - 2026/1206 art. 33]
+[OD 2027-01-01: 2026/1801] pkt 17: uslugowe prowadzenie ksiag rachunkowych, ale BEZ osob prawnych
+ z grupy swiadczacych te uslugi na rzecz spolek z tej samej grupy
 (KOREKTA 2026-12-16: brak instytucji dodanych w 2023-2025; t.j. 2025/644)
 ```
 
@@ -54,6 +79,21 @@ Podmioty obslugujace kredyty (pkt 27, od 19.02.2025 - 2025/146)
 5. Przechowywanie dokumentow (5 lat)
 6. Wyznaczenie AML Compliance Officera
 7. Szkolenia pracownikow
+[OD 2027-01-01: 2026/1801]
+- ocena ryzyka takze dla nowych produktow, uslug, kanalow dostaw i technologii - PRZED ich
+  udostepnieniem (art. 27 ust. 1a), i dzialania ograniczajace ryzyko (ust. 1b)
+- brak mozliwosci zastosowania srodkow bezpieczenstwa: nie przeprowadza transakcji w ramach
+  stosunkow gospodarczych (art. 41 ust. 1 pkt 2a); dokumentowanie srodkow i braku mozliwosci (ust. 2a)
+- szczegolne srodki ograniczajace takze wobec osob z list dot. broni masowego razenia
+  (art. 117 ust. 1, art. 118 ust. 1 pkt 1a); wykonanie podlega kontroli (art. 130 ust. 1)
+[OD 2027-04-01: 2026/1801]
+- zawiadomienie z art. 74: 2 DNI (zamiast „2 dni robocze”), ale bez soboty i dni ustawowo
+  wolnych (art. 79a) - soboty dalej sie nie wlicza; uzasadnienie musi opisac okolicznosci
+  i podjete srodki (ust. 3 pkt 8)
+- korekty bledow: niezwlocznie; na zadanie GIIF 7 dni (art. 72 ust. 8), 2 dni (art. 74 ust. 4),
+  termin z zadania (art. 76 ust. 5)
+- art. 86: 24 h i 96 h licza sie od DORECZENIA zawiadomienia GIIF (ust. 4, 5), nie od potwierdzenia
+  jego przyjecia; ust. 3 uchylony
 ```
 
 ## GIIF
@@ -115,7 +155,8 @@ PODSTAWA: art. 55-68 ustawy AML — system TELEINFORMATYCZNY
     wpisu do KRS — od jej dokonania (art. 60 ust. 1a pkt 1)
   → do biegu terminów NIE wlicza się sobót i dni ustawowo wolnych
     (art. 60 ust. 2); awaria systemu ogłoszona w BIP wstrzymuje bieg
-    (art. 60 ust. 3)
+    (art. 60 ust. 3); [OD 2027-10-01: 2026/1801] te same reguły w art. 70k
+    ust. 2 i 3
   → BENEFICJENT ma obowiązek dostarczyć spółce dane (art. 60a) —
     kara dla niego do 50 000 zł (art. 153 ust. 3)
 
@@ -151,12 +192,24 @@ PODSTAWA: art. 55-68 ustawy AML — system TELEINFORMATYCZNY
   KONKRETNE, POTWIERDZONE dane STATYSTYCZNE, NIE tylko sama górna
   granica ustawowa
 
-⚠️ JAWNOŚĆ REJESTRU — TEMAT AKTYWNY: NA dzień weryfikacji CRBR
-  POZOSTAJE JAWNY i PUBLICZNY („Rejestr jest jawny” — art. 67 t.j.
-  2025/644; nowelizacje po t.j. 2025/1669, 2026/875, 2026/1206 nie
-  zmieniają art. 67) — ALE TRWAJĄ prace NAD zmianą zasad
-  DOSTĘPU do danych — NALEŻY monitorować AKTUALNY status
-  legislacyjny w 2026 R.
+⚠️ JAWNOŚĆ REJESTRU — KOŃCZY SIĘ 30.09.2027. Do tego dnia CRBR jest
+  jawny dla każdego (art. 67). [OD 2027-10-01: 2026/1801] art. 66 i 67
+  uchylone, dostęp mają:
+  → organy publiczne i unijne oraz instytucje obowiązane przy środkach
+    bezpieczeństwa finansowego (art. 68a; instytucje — po uzyskaniu
+    dostępu do SIGIIF, art. 68c)
+  → pozostali — na wniosek, po wykazaniu UZASADNIONEGO INTERESU
+    związanego z praniem pieniędzy, finansowaniem terroryzmu lub
+    przestępstwami dającymi korzyści (art. 68d ust. 1); domniemanie mają
+    m.in. dziennikarze, NGO i naukowcy z tej dziedziny, osoba, która
+    prawdopodobnie zawrze transakcję z podmiotem z CRBR, zamawiający PZP
+    wobec wykonawców, sądy rejestrowe (ust. 2). Data urodzenia: miesiąc i rok
+  → rozpatrzenie wniosku od 1.10.2027 do 30.09.2028: 30 dni (art. 180b)
+  → beneficjent może wnieść o WYŁĄCZENIE dostępu do swoich danych: ryzyko
+    stania się ofiarą wskazanych przestępstw albo brak pełnej zdolności do
+    czynności prawnych (art. 61c); nie działa wobec organów (art. 68a ust. 3)
+  → dane po wykreśleniu z KRS: 5 lat zamiast 10 (art. 64, od 1.01.2027);
+    podmioty wykreślone wcześniej — dalej 10 lat (art. 8 noweli)
 
 ⭐ POWIĄZANIE Z NOWELIZACJĄ AML (⚠️ Dz.U. 2025 poz. 644 to TEKST
   JEDNOLITY, nie nowelizacja — przepisy przejściowe ustawy z 30.03.2021, Dz.U. 2021

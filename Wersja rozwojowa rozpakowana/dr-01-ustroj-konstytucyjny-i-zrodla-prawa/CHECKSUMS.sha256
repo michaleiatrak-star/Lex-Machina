@@ -1,8 +1,8 @@
-f2dbe97e507c78c03815c0ef33790d7f6e09227f42264ff1f7b87eee497e64bb  ./KATALOG-TJ.md
-163ae76111eebff811b0499b75668aaf83e1699f453a825b51d6825af7f0bbc4  ./MAPA-AKTOW.md
+74473c82f637bfcb3a55d4975458d0859b218311683289fd5bd867722135dbd2  ./KATALOG-TJ.md
+41b62965cf50b607ec4777501c30f6e42ad9676f3e7b26b8313f697e8f9fa3da  ./MAPA-AKTOW.md
 e58d4e23ee2edc96c787ad7a77b0346350b0275efab17da3513fbeceb7c75f01  ./MAPA-POKRYCIA.md
 c3c0e8ed344a6c2b92568f11ca27beb5578fe25b56904efede551fb4ca05cd06  ./PORTABILITY-MANIFEST.md
-fb4191e4fb5ffc87d30e1aeb1abebfb3d14d3f8108c7b8864bd537a21b61859c  ./SKILL.md
+2524f4725870578bba324a8cee1d287b89d3145a618d0bb287cf6598afc6e0a6  ./SKILL.md
 9ad3d9971022a92844657bb928cbcfeaab8e48a200219ca04117a2c8007d8820  ./WZORY-URZEDOWE.md
 9422acfeb4a236fb0929cb502f7748b182c9c3e8290c93223fe29bafef1e1abb  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -21,6 +21,6 @@ d6a28aceb034265228ed24aa4bf5ce888fae04b13efeeee3891d59d657c7c585  ./modules/mod-
 26856c7a9061d21b218daab27a5ec9e1f5b59ddadc3bb8ac4568175bf66940be  ./modules/mod-stany-nadzwyczajne-sytuacje-kryzysowe.md
 d540b743f64df5541edf2d5b2756561fd772a0e97ab3b8cefd74cb1ea4340dea  ./modules/mod-ustawa-KRS-i-ustroj-wladzy.md
 5e9f28133789a39db928e0d2b221449889789722061b660a3ca6fe64f82c5f24  ./modules/mod-ustawa-SN-sad-najwyzszy.md
-8b2acc83b77fb9e8288d25fd577a48f73c6eb11d97fe5ecf14591bd9ee0db5b9  ./modules/mod-ustawa-partie-polityczne-referendum.md
-831b29d7780266bffceab3361d720f8a2860c6af57295767fff1175ae5c3b2f8  ./references/CHANGELOG.md
+be45d83344ff7115e4ccc9fd28fe64dadc6c50fb593f731487d864e6e97dc2fe  ./modules/mod-ustawa-partie-polityczne-referendum.md
+cc88d2144d4c1d843549257847224fcd6818c101c27eee59c609b1d8aa0db7b8  ./references/CHANGELOG.md
 83d66e067e25f3c75047ddefba576d0c4b8dfc273374e504015796e0fede41f6  ./references/HISTORIA-ZMIAN-PLIKOW.md

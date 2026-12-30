@@ -1,6 +1,6 @@
 ---
 name: dr-13-sluzby-bezpieczenstwo-informacje-niejawne
-version: "3.55"
+version: "3.57"
 description: "Służby, bezpieczeństwo i informacje niejawne: Policja, ABW/AW i inne służby, obrona, ochrona informacji niejawnych oraz publicznoprawne ramy bezpieczeństwa."
 dependencies:
   requires:
@@ -92,7 +92,7 @@ mimo że cywilne odpowiedniki (ABW, AW) miały je od dawna. Pełny opis:
 ```
 SŁUŻBY MUNDUROWE:
   [✓] OK    mod-ustawa-policja
-              (Dz.U. 2025 poz. 636 t.j. z późn. zm. — po t.j. (ELI 2026-10-12) 12 zmian,
+              (Dz.U. 2026 poz. 1781 t.j. z późn. zm. — po t.j. (ELI 2026-10-12) 12 zmian,
                m.in. 2025 poz. 1366 — zakwaterowanie funkcjonariuszy; 2026 poz. 815 (od 4.07.2026);
                legitymowanie, zatrzymanie, przeszukanie, środki przymusu,
                skargi, dyscyplina, odpowiedzialność SP; ustawa o śpbp Dz.U. 2026 poz. 244 t.j.;

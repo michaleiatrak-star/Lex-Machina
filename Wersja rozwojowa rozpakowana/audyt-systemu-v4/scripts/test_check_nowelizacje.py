@@ -114,5 +114,37 @@ class StaleNoChangeClaimTest(unittest.TestCase):
             self.assertEqual(self.claims(line), [], line)
 
 
+
+class DatyZmianTest(unittest.TestCase):
+    """Data wejścia zmiany dla aktu: metadane i /references bywają niepełne; korekta daty także dla zmian ujętych w t.j."""
+
+    def zmiany(self, meta: list, refs: list, korekty=()) -> dict:
+        akty = {
+            "DU/2026/1": {"title": "t.j. A", "legalStatusDate": "2026-05-01", "promulgation": "2026-05-10",
+                          "references": {"Tekst jednolity dla aktu": [{"id": "DU/2006/1"}]}},
+            "DU/2006/1": {"title": "Ustawa A", "references": {"Akty zmieniające": meta}},
+            "DU/2026/90": {"title": "Zmiana A", "promulgation": "2026-12-29", "entryIntoForce": "2027-01-01"},
+            "DU/2023/9": {"title": "Reforma A", "promulgation": "2023-09-18", "entryIntoForce": "2027-01-01"},
+            "DU/2026/1/references": {}, "DU/2006/1/references": {"Akty zmieniające": refs}}
+        real = check_nowelizacje.eli_json, check_nowelizacje.KOREKTY
+        check_nowelizacje.eli_json = lambda act, cache: akty[act]
+        check_nowelizacje.KOREKTY = list(korekty)
+        try:
+            return check_nowelizacje.changes_after("DU/2026/1", Path("."))
+        finally:
+            check_nowelizacje.eli_json, check_nowelizacje.KOREKTY = real
+
+    def test_data_z_references_gdy_brak_w_metadanych(self):
+        ref = {"act": {"ELI": "DU/2026/90", "displayAddress": "Dz.U. 2026 poz. 90", "promulgation": "2026-12-29",
+                       "title": "Zmiana A"}, "date": "2027-10-01"}
+        self.assertEqual([c[:2] for c in self.zmiany([], [ref])["changes"]], [("DU/2026/90", "2027-10-01")])
+
+    def test_korekta_daty_zmiany_ujetej_w_tj(self):
+        meta = [{"id": "DU/2023/9", "date": "2027-01-01"}]
+        k = {"zmieniajacy": "DU/2023/9", "w_eli": "DU/2006/1", "poprawnie": "DU/2006/1", "data": "2028-01-01"}
+        self.assertEqual(self.zmiany(meta, [])["future_in_tj"][0][:2], ("DU/2023/9", "2027-01-01"))
+        self.assertEqual(self.zmiany(meta, [], [k])["future_in_tj"][0][:2], ("DU/2023/9", "2028-01-01"))
+
+
 if __name__ == "__main__":
     unittest.main()
