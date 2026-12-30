@@ -186,15 +186,29 @@ ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych t.
 | Rodzaj | Podstawa liczenia |
 |---|---|
 | `termin` | art. 111–115 KC (KPC: art. 165 § 1 — terminy według prawa cywilnego; KP: art. 300 — odesłanie do KC); art. 57 KPA; art. 83 PPSA; art. 123 KPK |
-| `odsetki` | art. 359 § 2 KC — odsetki ustawowe: stopa referencyjna NBP + 3,5 punktów procentowych; art. 481 § 2 KC — odsetki za opóźnienie: stopa referencyjna NBP + 5,5 punktów procentowych; § 2¹ — maksymalne; art. 4 pkt 3, art. 7–8 ustawy o przeciwdziałaniu nadmiernym opóźnieniom (odsetki handlowe: stopa referencyjna NBP + 8 pp. — dłużnik podmiot leczniczy będący podmiotem publicznym; + 10 pp. — pozostali) |
+| `odsetki` | art. 359 § 2 KC — odsetki ustawowe: stopa referencyjna NBP + 3,5 punktów procentowych; art. 481 § 2 KC — odsetki za opóźnienie: stopa referencyjna NBP + 5,5 punktów procentowych; § 2¹ — maksymalne; art. 4 pkt 3, art. 7–8 ustawy o przeciwdziałaniu nadmiernym opóźnieniom (odsetki handlowe: stopa referencyjna NBP + 8 pp. — dłużnik podmiot leczniczy będący podmiotem publicznym; + 10 pp. — pozostali); umowa zawarta przed 1.01.2020: przepisy dotychczasowe, + 8 pp. (art. 20 ust. 1 ustawy z 19.07.2019, Dz.U. 2019 poz. 1649); przed 1.01.2016: dawna ustawa (art. 55 ust. 1, Dz.U. 2015 poz. 1830); strony mogą umówić się tylko na stopę wyższą od ustawowej (art. 7 ust. 1) |
+| `odsetki` — `za_zwloke` | art. 56 § 1 OP (t.j. Dz.U. 2026 poz. 622): 200% stopy lombardowej NBP + 2 pp., nie mniej niż 8%; art. 56a (50%), art. 56b (150%); art. 53 § 4 — od dnia po terminie płatności; art. 54 — przerwy; art. 55 § 2 — wpłata proporcjonalnie na zaległość i odsetki; art. 63 § 1 — do pełnych złotych |
+| `odsetki` — `za_zwloke_zus` | art. 23 ust. 1 SUS (t.j. Dz.U. 2026 poz. 1474): zasady i wysokość z OP, bez art. 56a; ust. 1a — nie nalicza się, gdy nie przekraczałyby 1% minimalnego wynagrodzenia; ust. 1b–1f — przyczyny po stronie ZUS; opóźnienie ZUS w wypłacie świadczenia: odsetki ustawowe za opóźnienie (art. 85 ust. 1 SUS) |
 | `okresowe` | dług wskazany przez dłużnika (art. 451 § 1 zd. 1 KC), w jego ramach najpierw należności uboczne; bez wskazania dłużnika lub wierzyciela — najdawniej wymagalny dług (art. 451 § 1 zd. 2 i § 3 KC) |
 | `wynagrodzenie` | art. 85 § 2 KP — wypłata nie później niż w ciągu pierwszych 10 dni następnego miesiąca; § 3 — dzień wolny: wypłata w dniu poprzedzającym; przedawnienie: art. 291 § 1 KP — z upływem 3 lat od wymagalności |
-| `alimenty_zalegle` | odsetki za opóźnienie od każdej raty; przedawnienie: art. 137 § 1 KRO — z upływem lat trzech; wobec rodzica bieg nie rozpoczyna się, a rozpoczęty jest zawieszony przez czas trwania władzy rodzicielskiej (art. 121 pkt 1 KC) |
+| `alimenty_zalegle` | odsetki za opóźnienie od każdej raty; przedawnienie: art. 137 § 1 KRO — z upływem lat trzech; wobec rodzica bieg nie rozpoczyna się, a rozpoczęty jest zawieszony przez czas trwania władzy rodzicielskiej (art. 121 pkt 1 KC); koniec terminu w ostatnim dniu roku: art. 118 zd. 2 KC; wartość przedmiotu sporu: suma świadczeń za rok albo za krótszy czas ich trwania (art. 22 KPC) |
 | `alimenty_podzial` | art. 135 § 1–2 KRO (potrzeby i możliwości; osobiste starania), art. 129 § 2 KRO (krewni w tym samym stopniu — w częściach odpowiadających możliwościom) |
 | `oplata` | art. 13, 18, 19, 21 UKSC; art. 13 ust. 2 UKSC — opłata stosunkowa 5% przy wartości ponad 20 000 zł (do 20 000 zł opłaty stałe z ust. 1), nie więcej niż 100 000 zł dla pism wniesionych od 23.09.2025 (Dz.U. 2025 poz. 1157, art. 2–3); WPS w górę do złotego (art. 126¹ § 3 KPC), końcówka opłaty w górę (art. 21 UKSC) |
 | `przedawnienie` | art. 118 KC — sześć lat, a dla świadczeń okresowych i roszczeń związanych z działalnością gospodarczą trzy lata; koniec terminu na ostatni dzień roku kalendarzowego, chyba że termin krótszy niż dwa lata; art. 120 § 1 KC — bieg od wymagalności; przepisy szczególne mają pierwszeństwo (np. art. 442¹ KC — czyn niedozwolony; art. 125 § 1 KC — roszczenie stwierdzone orzeczeniem lub ugodą sądową); zawieszenie i przerwanie: art. 121, 123 KC |
 | `zachowek` | art. 991 § 1 KC — dwie trzecie udziału (uprawniony trwale niezdolny do pracy albo małoletni zstępny), w innych wypadkach połowa; § 2 — roszczenie o zapłatę |
 | `stopa` | stopa obowiązująca w dniu z rejestru (obwieszczenia MS w M.P. — art. 359 § 4 i art. 481 § 2⁴ KC) |
+
+**Kwoty ogłaszane okresowo** (zawsze odczyt dokumentu z ELI, bez kwot w module; stan wykazu ELI 2026-12-30):
+
+| Kwota | Podstawa ogłoszenia | Dokument |
+|---|---|---|
+| przychód 70% i 130% (zmniejszenie / zawieszenie emerytury, renty) | art. 104 ust. 7, 8 i 10 pkt 1 FUS | komunikat Prezesa ZUS w M.P., co kwartał (stosowany od 1.03, 1.06, 1.09, 1.12) |
+| roczne kwoty graniczne przychodu | art. 104 ust. 10 pkt 2 FUS | komunikat Prezesa ZUS w M.P., listopad |
+| najniższa emerytura i renta, dodatki, maksymalne zmniejszenia, kwoty wolne od egzekucji | art. 94 ust. 2 FUS | komunikat Prezesa ZUS w M.P., od 1 marca |
+| przeciętne wynagrodzenie (rok, kwartał) | art. 20 FUS | komunikat Prezesa GUS w M.P. |
+| ograniczenie rocznej podstawy wymiaru składek i prognozowane przeciętne wynagrodzenie | art. 19 ust. 10 SUS | obwieszczenie ministra w M.P. na rok następny |
+| wskaźnik waloryzacji emerytur i rent | art. 89 ust. 6 FUS | komunikat ministra w M.P., luty |
+| minimalne wynagrodzenie i stawka godzinowa | art. 2 ust. 5 ustawy o minimalnym wynagrodzeniu za pracę | rozporządzenie Rady Ministrów w Dz.U., wrzesień |
 
 - Stopa umowna powyżej maksymalnej jest obniżana do maksymalnej (art. 359 § 2² KC, art. 481 § 2² KC).
 - Dni wolne: art. 115 KC (koniec terminu w dniu ustawowo wolnym lub w sobotę → następny dzień niebędący dniem wolnym ani

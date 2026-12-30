@@ -1,5 +1,6 @@
 # CHANGELOG — Biblioteka shared
 
+- 3.102.5 (2026-12-30): kalkulatory: odsetki za zwłokę (podatki, ZUS), umowy handlowe sprzed 2020, limit stopy umownej, alimenty (wpłata przed terminem i ze wskazaniem raty, termin w dzień wolny), kwoty ogłaszane okresowo (ELI, NBP 2026-12-30)
 - 3.102.4 (2026-12-29): FAKTY_v2 F1B: kwota, data i nazwa z dokumentu ustanawiającego, nie z pisma; przegląd odwrotny dokumentów; przeszukanie akt przed pustym polem (M-1–M-6)
 - 3.102.3 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
 - 3.102.2 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
