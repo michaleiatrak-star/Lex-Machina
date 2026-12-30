@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
-"""Wynik codziennej inspekcji jako podgląd w otwartych PR do main.
+"""Wynik codziennej inspekcji: stałe zgłoszenie TYTUL i podgląd w otwartych PR do main.
 
-Jeden komentarz na PR (znacznik MARKER), nadpisywany codziennie. Pomija PR z forków i gałęzie auto/*
-(tam raport jest w opisie PR). Bez otwartych PR: jedno zgłoszenie TYTUL. Gdy podgląd trafił do PR,
-otwarte zgłoszenie bota zostaje zamknięte.
+Zgłoszenie jest nadpisywane codziennie i nigdy nie jest zamykane przez skrypt. Osobno pokazuje znaleziska nowe
+od poprzedniego sprawdzenia i nadal otwarte; wdrożone znikają (zostaje ich liczba). Poprzedni stan: skróty
+znalezisk w ukrytym wierszu STAN treści zgłoszenia. PR: jeden komentarz (znacznik MARKER) z tą samą treścią;
+pomija PR z forków i gałęzie auto/*.
 
 Użycie: podglad_inspekcji_pr.py --repo wlasciciel/repo --przebieg URL --dzien RRRR-MM-DD
         --monitoring monitoring.txt [--nadchodzace monitoring.md] [--sekcja "Tytuł=plik.txt" …] [--na-sucho]
 """
 import argparse
+import hashlib
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -18,6 +21,7 @@ MARKER = "<!-- inspekcja-dzienna -->"
 TYTUL = "Monitoring zmian w aktach modułów DR"
 BOT = "github-actions[bot]"
 LIMIT = 60000  # GitHub: 65 536 znaków
+STAN = re.compile(r"<!-- stan-inspekcji: (\{.*?\}) -->")
 WESZLY = ("ZMIANA_WESZLA\t", "WESZLA_PO_PRZEGLADZIE\t")
 
 
@@ -51,39 +55,72 @@ def blok(wiersze: list[str], ile: int) -> list[str]:
     return ["```", *(w[:260].replace("```", "'''") for w in wiersze[:ile]), *reszta, "```"]
 
 
-def zbuduj(a) -> str:
-    out = [MARKER, f"## Inspekcja dzienna {a.dzien} (podgląd)", "",
-           f"Stan gałęzi `main`, nie tego PR. Pełny raport: artefakt `monitoring-dr` w {a.przebieg}", ""]
-    mon = czytaj(a.monitoring)
-    if mon is None:
-        out += ["**Monitoring nie zwrócił wyniku — sprawdź przebieg.**", ""]
-    else:
-        wiersze = [w for w in mon.splitlines() if "\t" in w]
-        weszly = [w for w in wiersze if w.startswith(WESZLY)]
-        inne = [w for w in wiersze if not w.startswith(WESZLY)]
-        out += [f"### Weszły w życie, do wdrożenia (W-6): {len(weszly)}", ""]
-        out += [*blok(weszly, 40), ""] if weszly else []
-        out += [f"### Pozostałe znaleziska monitoringu: {len(inne)}", ""]
-        out += [*blok(inne, 30), ""] if inne else []
-        if not wiersze and mon:
-            out += [*blok(mon.splitlines()[-3:], 3), ""]
+def znaleziska(tekst: str) -> list[str]:
+    return list(dict.fromkeys(w for w in tekst.splitlines() if "\t" in w))
+
+
+def skrot(wiersz: str) -> str:
+    """Tożsamość znaleziska: rodzaj, moduł, akt, zmiana; bez tytułu, który bywa przycinany inaczej."""
+    return hashlib.sha256("\t".join(wiersz.split("\t")[:4]).encode()).hexdigest()[:10]
+
+
+def odczytaj_stan(tresc: str | None) -> dict | None:
+    m = STAN.search(tresc or "")
+    try:
+        return json.loads(m.group(1)) if m else None
+    except ValueError:
+        return None
+
+
+def zbuduj(a, poprzedni: dict | None = None) -> str:
+    """Raport; poprzedni = odczytaj_stan(treść zgłoszenia), None przy pierwszym sprawdzeniu."""
+    dawne = (poprzedni or {}).get("z", {})
+    od = (poprzedni or {}).get("dzien")
+    zrodla = [("Monitoring nowelizacji", czytaj(a.monitoring))]
     for s in a.sekcja:
         tytul, _, plik = s.partition("=")
-        tresc = czytaj(plik)
-        out += [f"### {tytul}", ""]
+        zrodla.append((tytul, czytaj(plik)))
+
+    stan, nowe, otwarte, zamkniete, kontrole = {}, [], [], 0, []
+    for tytul, tresc in zrodla:
+        byly = set(dawne.get(tytul, []))
         if not tresc:
-            out += ["Brak wyniku.", ""]
+            # Bez wyniku nic nie zostało sprawdzone: poprzednie znaleziska nie są zamknięte.
+            stan[tytul] = sorted(byly)
+            kontrole.append(f"- **{tytul}: brak wyniku — sprawdź przebieg** (wcześniej otwarte: {len(byly)})")
             continue
-        w = tresc.splitlines()
-        out += [*blok([w[-1], *w[:-1]], 20), ""]
+        wiersze = znaleziska(tresc)
+        teraz = {skrot(w) for w in wiersze}
+        stan[tytul] = sorted(teraz)
+        zamkniete += len(byly - teraz)
+        nowe += [w for w in wiersze if skrot(w) not in byly]
+        otwarte += [w for w in wiersze if skrot(w) in byly]
+        ostatni = [w for w in tresc.splitlines() if w.strip() and "\t" not in w][-1:]
+        kontrole.append(f"- {tytul}: {len(wiersze)}" + (f" (`{ostatni[0].strip()[:200]}`)" if ostatni else ""))
+    # Jedna zmiana bywa w monitoringu i w kontroli odwrotnej; weszłe w życie na początku.
+    nowe.sort(key=lambda w: not w.startswith(WESZLY))
+    otwarte.sort(key=lambda w: not w.startswith(WESZLY))
+
+    out = [MARKER, f"## Inspekcja dzienna {a.dzien}", "",
+           f"Stan gałęzi `main`. Pełny raport: artefakt `monitoring-dr` w {a.przebieg}", "",
+           f"### Nowe od poprzedniego sprawdzenia{f' ({od})' if od else ''}: {len(nowe)}", ""]
+    out += [*blok(nowe, 60), ""] if nowe else []
+    out += [f"### Nadal otwarte z wcześniejszych dni: {len(otwarte)}", ""]
+    if otwarte:
+        out += ["<details><summary>Lista</summary>", "", *blok(otwarte, 60), "", "</details>", ""]
+    out += [f"Załatwione od poprzedniego sprawdzenia (usunięte z listy): {zamkniete}", "",
+            "### Kontrole", "", *kontrole, ""]
     nad = czytaj(a.nadchodzace)
     if nad:
         tab = [w for w in nad.splitlines() if w.startswith("| 20")]
         if tab:
-            out += [f"<details><summary>Nadchodzące zmiany: {len(tab)}</summary>", "",
+            out += [f"<details><summary>Nadchodzące zmiany, odnotowane w modułach: {len(tab)}</summary>", "",
                     "| Wchodzi | Nowelizacja | Akt (t.j.) |", "|---|---|---|",
                     *("|".join(w.split("|")[:4]) + "|" for w in tab[:60]), "", "</details>"]
     tekst = "\n".join(out)
+    # Stan na początku: limit znaków ucina koniec.
+    znak = f"<!-- stan-inspekcji: {json.dumps({'dzien': a.dzien, 'z': stan}, ensure_ascii=False, separators=(',', ':'))} -->"
+    tekst = tekst.replace(MARKER, f"{MARKER}\n{znak}", 1)
     if len(tekst) > LIMIT:
         tekst = tekst[:LIMIT].rsplit("\n", 1)[0] + "\n\n… podgląd skrócony"
     return tekst + "\n"
@@ -98,12 +135,22 @@ def main() -> int:
     p.add_argument("--nadchodzace")
     p.add_argument("--sekcja", action="append", default=[])
     p.add_argument("--na-sucho", action="store_true")
+    p.add_argument("--poprzednie", help="z --na-sucho: plik z poprzednią treścią zgłoszenia")
     a = p.parse_args()
-    tekst = zbuduj(a)
     if a.na_sucho:
-        print(tekst)
+        print(zbuduj(a, odczytaj_stan(czytaj(a.poprzednie))))
         return 0
     r = f"repos/{a.repo}"
+    zgl = next((i for i in lista(f"{r}/issues?state=open&creator=github-actions%5Bbot%5D")
+                if "pull_request" not in i and i["title"] == TYTUL), None)
+    tekst = zbuduj(a, odczytaj_stan(zgl["body"]) if zgl else None)
+    # Zgłoszenie zostaje otwarte na stałe: jest też pamięcią poprzedniego sprawdzenia.
+    if zgl:
+        gh("-X", "PATCH", f"{r}/issues/{zgl['number']}", dane={"body": tekst})
+        print(f"ZGLOSZENIE\t#{zgl['number']}")
+    else:
+        nowe = gh(f"{r}/issues", dane={"title": TYTUL, "body": tekst})
+        print(f"ZGLOSZENIE\t#{nowe['number']}")
     pry = [x for x in lista(f"{r}/pulls?state=open&base=main")
            if (x["head"]["repo"] or {}).get("full_name", "").lower() == a.repo.lower()
            and not x["head"]["ref"].startswith("auto/")]
@@ -116,19 +163,6 @@ def main() -> int:
         else:
             gh(f"{r}/issues/{nr}/comments", dane={"body": tekst})
         print(f"PODGLAD\t#{nr}\t{'zaktualizowany' if stary else 'dodany'}")
-    zgl = next((i for i in lista(f"{r}/issues?state=open&creator=github-actions%5Bbot%5D")
-                if "pull_request" not in i and i["title"] == TYTUL), None)
-    if pry and zgl:
-        gh(f"{r}/issues/{zgl['number']}/comments",
-           dane={"body": "Podgląd inspekcji jest teraz w otwartych PR: " + ", ".join(f"#{x['number']}" for x in pry)})
-        gh("-X", "PATCH", f"{r}/issues/{zgl['number']}", dane={"state": "closed"})
-        print(f"ZGLOSZENIE_ZAMKNIETE\t#{zgl['number']}")
-    elif not pry and zgl:
-        gh("-X", "PATCH", f"{r}/issues/{zgl['number']}", dane={"body": tekst})
-        print(f"ZGLOSZENIE\t#{zgl['number']}")
-    elif not pry:
-        nowe = gh(f"{r}/issues", dane={"title": TYTUL, "body": tekst})
-        print(f"ZGLOSZENIE\t#{nowe['number']}")
     return 0
 
 

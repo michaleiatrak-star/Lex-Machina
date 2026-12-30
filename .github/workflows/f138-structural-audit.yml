@@ -36,6 +36,7 @@ jobs:
           python3 "$ROOT/audyt-systemu-v4/scripts/test_f108_consistency.py"
           python3 "$ROOT/audyt-systemu-v4/scripts/check_checksums.py" "$ROOT"
           python3 "$GITHUB_WORKSPACE/scripts/test_setup_codex_gemini.py"
+          python3 "$GITHUB_WORKSPACE/scripts/test_podglad_inspekcji_pr.py"
 
   # 2026-10-11 (AUDYT-2026-10-11b, zewnętrzne code review: „CI uruchamia garstkę skryptów”):
   # pełny zestaw regresyjny — wszystkie testy T1–T49, testy jednostkowe skilli (T48)
