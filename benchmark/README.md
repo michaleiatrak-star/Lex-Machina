@@ -7,6 +7,7 @@ w katalogu nazwanym datą jego przeprowadzenia.
 
 | Data | Środowisko | Bank | Kazusów | Przebiegów | Najlepszy wynik | Katalog |
 |---|---|---|---|---|---|---|
+| 2026-12-31 | Claude: skille w czacie i aplikacja 0.2.136 | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 2 | **9,02 / 10 — aplikacja**; 7,76 — skille w czacie | [`2026-12-31-kazusy/`](2026-12-31-kazusy/) |
 | 2026-12-31 | Claude: skille w czacie i aplikacja 0.2.136 | [LawBenchmark 02](https://github.com/apiotrowski-afk/lawbenchmark) Adama Piotrowskiego (LexAlpha Lab) | 10 pytań, w tym 6 z pułapką | 2 | **87,9% — aplikacja**; 84,9% — skille w czacie | [`2026-12-31-lawbenchmark-02/`](2026-12-31-lawbenchmark-02/WYNIKI.md) |
 | 2026-09-15 | **ChatGPT — GPT-5.6 Sol** | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 4 | **9,34 / 10 — Medium ze skillami** | [`2026-09-15/`](2026-09-15/) |
 | 2026-09-08 | Claude | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 7 | 9,5 / 10 — Opus 5 ze skillami v3.41 | [`2026-09-08/`](2026-09-08/) |
