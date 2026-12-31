@@ -1,8 +1,8 @@
 723ca9511f93cd82478c55ed46609aab0fcb048b0901ceec681675b004350e43  ./KATALOG-TJ.md
-d4d89d9146f9ce2fa6c94ce9eda5c25e4b6bb9ac8488f0d1c509227eb42e9fd7  ./MAPA-AKTOW.md
-eacbd789ac3668559c2aff65bc230e1d8091535361e78904b70559dd88c49888  ./MAPA-POKRYCIA.md
+435490f6b3b7feb21fb814da71990dcd89c26c37ac54ab9899855821a3f1e2f2  ./MAPA-AKTOW.md
+881a92fd8bd5940e5911a83f2e3abed43b0a15b5e19cc22ed045b6a912143654  ./MAPA-POKRYCIA.md
 433b720250fe97d5e9dd1f0db7ce7a1bb464a4de16c6e9b8fe4fc16e2396a083  ./PORTABILITY-MANIFEST.md
-56dfbc58868511ee2e6f1d9420673f7c647c1d0126c6661918e39a1aaf4fd447  ./SKILL.md
+d09a33017add008ec2bc85b7f07f795a994a8bdb38823097ce9e10b3b8e68171  ./SKILL.md
 48bba92d124e6ce9187caecc4dfb057d23f384409bd2b50e6fa1f78308c8c5b1  ./WZORY-URZEDOWE.md
 674c95294d72b9adf311234a798c639d004bd5e0fdcaacbcd912be772e223a2e  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -16,6 +16,7 @@ e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.
 2fea252bcf9622ce4682280071fd5e88e805aed20286df7828377d0e55d6eb14  ./modules/mod-inwestycje-transgraniczne-FDI-BIT.md
 97a0e140280a3496c1c8a3ffc8012c34040aa8f68b08d07396b51d34ef417521  ./modules/mod-konwencja-genewska-uchodzcy-1951-protokol-1967.md
 386630ab497f691067c0860fa90fb6f776ab71fb5f5f4c1fde51b8f333fa47a4  ./modules/mod-konwencje-wiedenskie-dyplomatyczne-konsularne.md
+e09f683b7142377caf5d08edd93ecaa00b65a4bc2c4f172f21cc17ba4cad462e  ./modules/mod-konwencje-wielostronne.md
 097ccc300116e82f481d6494e85866108e75a7d8ab3ff7a76260494d1293453b  ./modules/mod-maly-ruch-graniczny.md
 f2240767817550124f310ba508e3e7930bee8311affe78322439ba72c6c45433  ./modules/mod-rejestr-zrodla-prawa-lifecycle.md
-caa4120c4ef322f30ecc62f8f3cfafa6a58f456e853a70da5c31837e3b27af5d  ./references/CHANGELOG.md
+8d64a8ad69ce0c431ac55180206ecde25fd569817d05564da269c4f7aaf95295  ./references/CHANGELOG.md

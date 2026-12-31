@@ -1,8 +1,8 @@
 b0ea853674c538c6b466b594f5671b613a069fb02bc7a235f4928c8b1cc2839e  ./KATALOG-TJ.md
-271e2073b83a6e84f0330d77433fc5ebf000d3d6774faa9ffd48fe2aef233935  ./MAPA-AKTOW.md
+fe6ae33af68b7c24868cdf99039ea93d85d4fb8b0dcd67c924301d8eb35a1e5c  ./MAPA-AKTOW.md
 921b37804f0718d7cbae987a4e44961ed3d50a6f4bfe5fdcca9238b40ef5c688  ./MAPA-POKRYCIA.md
 a808237feda76fe62f698fa05077021474124d22b033504d5c34a649534077fd  ./PORTABILITY-MANIFEST.md
-b61482733dc50d5f91a5f3b23b9054b7c8ac060bc3f314485604f0c7e4b37bb6  ./SKILL.md
+abefefc8d76ad40084a63d84ba5e3ed34d224d5a7f25e10686e61cd3356287a6  ./SKILL.md
 0bab0af8ee91bed2ac118379757e02c6cc286b0167c71d0dcee545aaa66ea50a  ./WZORY-URZEDOWE.md
 baecf8aed4d2ca051e8212f1e45ad5dc19ad072d16f130d24009bd3e8404214b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -34,10 +34,11 @@ fd2591ee3f4a51f93472e7c972633f0aeb6b8a18a94206381a402a5dfdc239f5  ./modules/mod-
 3afb1aefb3fcc05da008e56d4208a99562442655902a5b2195ac6bb114ead778  ./modules/mod-ustawa-dostepnosc-niepelnosprawni.md
 6d04a0321ea2506f8ee03b8798878ae82f837fd1f93e0cabf3c6bfcd2a5d6614  ./modules/mod-ustawa-karta-polaka.md
 689197786e7747c3ea5fc7d6d3576783f61ef4b5968f33a67cc2bf86795086b7  ./modules/mod-ustawa-kontrola-administracji.md
+216fee1e86eef7d6adc79a0260e398d19ea8b2a6e8e8807ce8e9705334cbcd89  ./modules/mod-ustawa-nabywanie-nieruchomosci-cudzoziemcy.md
 02b6ceea6485adb897fece240344027373380ce6d9328df75f3b214bc0cf3c78  ./modules/mod-ustawa-petycje.md
 c2c2ed537da61e8bc6e803858011b89b511bac6a47c9599bca2af923548ca930  ./modules/mod-ustawa-skargi-przewleklosc-dostep-sadu.md
 da987dde4788ea874ef9ef28405db502decc679a5ced6400fadf8aa25360ee1e  ./modules/mod-ustawa-sygnalisci.md
 9c025b9b7b5f42a92570e3d9048744b4ee698a25c8ff518b80866b9cbc08181a  ./modules/mod-ustawa-wojewoda-administracja-rzadowa.md
 55eb97b23b72bd0960139f274f9d3974961b24928a24a1f099c90c325de309c2  ./modules/mod-ustawa-zaskarzanie-decyzji-wlasnosci.md
 3a54c6f92a5b1196954f085f04f43fb1a66d4e22120968d90d79e45841bb6c87  ./modules/mod-ustawy-Eurodac-EES-systemy-UE-granica.md
-7f859335bae4c58001a7acbe3f52fc734b0f136c3c7d0a9b72d60400851bc64b  ./references/CHANGELOG.md
+84448b7d491531a4ddf7afe8b803a4aaa6aed881b1119ecc2ddbb020a1b9646d  ./references/CHANGELOG.md

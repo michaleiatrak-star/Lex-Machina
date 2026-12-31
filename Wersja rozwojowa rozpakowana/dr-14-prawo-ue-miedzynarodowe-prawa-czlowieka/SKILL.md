@@ -1,6 +1,6 @@
 ---
 name: dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka
-version: "3.42"
+version: "3.43"
 description: "Prawo UE, międzynarodowe i prawa człowieka: prawo pierwotne i wtórne UE, TSUE, EKPC/ETPC, traktaty, kolizje jurysdykcji i standardy praw człowieka."
 dependencies:
   requires:
@@ -111,7 +111,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Prawo UE, międzynarodowe, prawa człowieka — definicje TFUE/TUE/KPP/EKPC mają charakter pierwotny (prawo traktatowe) i są pokryte wprost w modułach dziedzinowych (mod-KPP-karta-praw-podstawowych-UE, mod-EKPC-ETPC-prawa-czlowieka). Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (12 łącznie — ✓ 12 OK, ☐ 0 STUB)
+## Moduły (13 łącznie — ✓ 13 OK, ☐ 0 STUB)
 
 ```
 PRAWO PIERWOTNE UE I PROCEDURY TSUE:
@@ -213,6 +213,7 @@ PRAWO DYPLOMATYCZNE I KONSULARNE:
                RZĄD 1] większość treści — ISAP zablokowany)
 
   [✓] NOWY  mod-konwencja-genewska-uchodzcy-1951-protokol-1967
+  [✓] NOWY  mod-konwencje-wielostronne
               (utworzony 2026-08-20 — naprawa F-61: Konwencja genewska
                i Protokół nowojorski miały ZERO wzmianek na poziomie
                traktatowym [dr-05 wspominał tylko ogólnie, bez numerów

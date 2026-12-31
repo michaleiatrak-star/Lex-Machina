@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.335 (2026-12-31): Mapa Dz.U. i rejestr różnic: konwencje wielostronne, ustawa o nabywaniu nieruchomości przez cudzoziemców
 - 6.334 (2026-12-30): Raport inspekcji: nowe od poprzedniego sprawdzenia osobno, wdrożone znikają, zgłoszenia zostają otwarte
 - 6.333 (2026-12-30): Przeglad ELI 2026-12-30: 2026/1785, 1790, 1791, 1797, 1799, 1801 (SIGIIF, CRBR, progi ESG, zabytki od 2028); UPol 2026/1781; daty zmian z obu zrodel ELI
 - 6.332 (2026-12-30): automatyczna aktualizacja numerów t.j. z ELI 2026-12-30: o Policji 2025/636 → 2026/1781 (sam numer t.j.; treść przepisów nie porównywana)
