@@ -1,5 +1,6 @@
 # CHANGELOG — dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka
 
+- 3.42 (2026-12-31): Mapa aktów: Konwencja wiedeńska o prawie traktatów, Dz.U. 1990 nr 74 poz. 439 (ELI 2026-12-31)
 - 3.41 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
 - 3.40 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 3.39 (2026-12-23): Zakończenie przeglądu modułów DR: emerytury pomostowe (art. 5-11, 49), milczące umorzenie, nieważność decyzji, CRA, EES, TSUE C-396/24, sąd okręgowy w sprawach RODO, dostępność, PANA

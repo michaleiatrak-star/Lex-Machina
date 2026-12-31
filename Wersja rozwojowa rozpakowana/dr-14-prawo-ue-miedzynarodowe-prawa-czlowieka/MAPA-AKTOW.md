@@ -31,6 +31,7 @@ Mapa runtime pokazuje wyłącznie bieżący stan akt → moduł. Historia weryfi
 | MRG Polska–Białoruś | dokumentacja ratyfikacyjna / urzędowa | `mod-maly-ruch-graniczny` | 🟡 status wejścia w życie i praktyki wymaga fresh gate |
 | Kontrola niektórych inwestycji (FDI screening) | Dz.U. 2026 poz. 47 t.j.; po t.j. (ELI 2026-10-12): 2026/815 (w mocy 4.07.2026) | `mod-inwestycje-transgraniczne-FDI-BIT` | 🟢 operacyjny |
 | BIT/ISDS, w tym intra-UE | traktaty, EUR-Lex, orzecznictwo TSUE | `mod-inwestycje-transgraniczne-FDI-BIT` | 🟡 status konkretnego BIT zawsze fresh gate |
+| Konwencja wiedeńska o prawie traktatów (KWPT) | Dz.U. 1990 nr 74 poz. 439 | `mod-rejestr-zrodla-prawa-lifecycle` + `shared/MIEDZYNARODOWE-GATES.md` (MG-1, MG-2) | 🟢 akt zmapowany; ELI ma tylko stronę tytułową, tekst w bazie traktatowej MSZ |
 | Konwencja wiedeńska o stosunkach dyplomatycznych | Dz.U. 1965 nr 37 poz. 232 | `mod-konwencje-wiedenskie-dyplomatyczne-konsularne` | 🟢 B+/COV |
 | Konwencja wiedeńska o stosunkach konsularnych | Dz.U. 1982 nr 13 poz. 98 | `mod-konwencje-wiedenskie-dyplomatyczne-konsularne` | 🟢 B+/COV |
 | Konwencja dotycząca statusu uchodźców | Dz.U. 1991 nr 119 poz. 515 | `mod-konwencja-genewska-uchodzcy-1951-protokol-1967` | 🟢 B+/COV |
