@@ -1,6 +1,6 @@
 ---
 name: prawny-router-v3
-version: "3.91"
+version: "3.92"
 type: orchestration
 status: production
 entrypoint: SKILL.md
@@ -120,7 +120,8 @@ required_modules:
   - shared/MOD-REM-GATE.md
   - JUR:kwalifikator-karny
 changelog: |
-  Wersja bieżąca: 3.91 (2026-12-24): Kwalifikator karny i kontroler kompletności przez klucze JUR:, więc wybrany kraj podstawia swój moduł
+  Wersja bieżąca: 3.92 (2026-12-31): Pytanie „A czy B”: najpierw sprawdzenie, czy możliwe są oba, żadne albo coś trzeciego; rada, czym jest każde, cała droga środka (KONKLUZJA-GATE i SELF-CHECK)
+  3.91 (2026-12-24): Kwalifikator karny i kontroler kompletności przez klucze JUR:, więc wybrany kraj podstawia swój moduł
   3.90 (2026-12-23): Kontrola pakietu PL-2 tylko przy jurysdykcji polskiej; klucze JUR: według jurysdykcji aktywnej
   3.88 (2026-12-23): Wyłączenie dostępu dla Fundacji Siepomaga i kont w domenie siepomaga.pl (początek sekcji ŁADOWANE ZAWSZE)
   3.87 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
@@ -133,7 +134,6 @@ changelog: |
   3.80 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
   3.79 (2026-11-13): UP-5: kanał prawa UE = eurlex_tekst / Cellar REST (Accept xhtml, pol); eur-lex.europa.eu w kanale kodu daje HTTP 202 i 0 B (pomiar 2026-11-13) — usunięto sprzeczne zdanie „curl działa dla eur-lex”.
   3.78 (2026-11-09): UP-5 — rodzina prawa nordyckiego: shared/RODZINA-PRAWA-NORDYCKIE.md (NR-1…NR-6: państwo i UE/EOG, ustawy wspólne a krajowe, nauka o źródłach, orzecznictwo bez stare decisis, brak kodeksu cywilnego, forma)
-  Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 
 <!-- TYMCZASOWE do: 2027-01-18 — PAKIET-PL2 -->
@@ -627,16 +627,16 @@ Bramki blokujące:
 - VER-GRAIN i właściwe reguły warunkowe wykonane;
 - aktywne checkpointy, PRE-W2, RPK i ST-FINAL zamknięte;
 - przy ≥2 datach w stanie faktycznym blok OŚ-GATE jest WIDOCZNY w odpowiedzi przed konkluzją;
-- KONKLUZJA-GATE: pierwsze zdanie odpowiada wprost na pytanie — przy pytaniu zamkniętym
-  („czy…”, „czy można…”, „czy przysługuje…”, „czy obejmuje…”) zaczyna się od „Tak”, „Nie”
-  albo „Tak, ale…/Nie, chyba że…” z podstawą; „to zależy” tylko z odpowiedzią dla wariantu
-  typowego i jednym zdaniem, od jakiego faktu zależy zmiana; konkluzja warunkowa (nazwana),
-  gdy rozstrzyga wykładnia lub orzecznictwo, a nie sam przepis; skutek prawny (nieważność,
-  bezskuteczność, wygaśnięcie) tylko w brzmieniu przepisu;
+- KONKLUZJA-GATE: pierwsze zdanie odpowiada wprost na pytanie — przy pytaniu zamkniętym („czy…”, „czy można…”, „czy przysługuje…”, „czy
+  obejmuje…”) zaczyna się od „Tak”, „Nie” albo „Tak, ale…/Nie, chyba że…” z podstawą; „to zależy” tylko z odpowiedzią dla wariantu
+  typowego i jednym zdaniem, od jakiego faktu zależy zmiana; konkluzja warunkowa (nazwana), gdy rozstrzyga wykładnia lub orzecznictwo, a
+  nie sam przepis; skutek prawny (nieważność, bezskuteczność, wygaśnięcie) tylko w brzmieniu przepisu;
+- WYBÓR „A CZY B”: zanim wskażesz jedno, sprawdź w przepisach, czy możliwe są oba (razem lub po kolei), żadne albo coś trzeciego, i czy
+  prawo zna użyte pojęcie (nie zna → powiedz to i podaj właściwe). Zacznij od rady, co zrobić, potem czym jest każde i kiedy działa; „A,
+  nie B” tylko, gdy przepis wyklucza B. Środek, wniosek, zaświadczenie: cała droga (podstawa, termin, krok wcześniejszy);
 - disclaimer jest ostatnim elementem odpowiedzi prawnej.
 
-Niespełnienie któregokolwiek punktu → STOP; wykonaj brakujący krok albo uruchom
-jawny TRYB ZDEGRADOWANY.
+Niespełnienie któregokolwiek punktu → STOP; wykonaj brakujący krok albo uruchom jawny TRYB ZDEGRADOWANY.
 
 ## RENDEROWANIE WIDGETÓW <!-- lex:wykonuje-aplikacja: WIDGET-HOST -->
 

@@ -30,6 +30,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | Konwencja wiedeńska dyplomatyczna | `mod-konwencje-wiedenskie-dyplomatyczne-konsularne` | 🟢/🟡 B+ |
 | Konwencja wiedeńska konsularna | `mod-konwencje-wiedenskie-dyplomatyczne-konsularne` | 🟢/🟡 B+ |
 | Konwencja genewska 1951 / Protokół 1967 | `mod-konwencja-genewska-uchodzcy-1951-protokol-1967` | 🟢/🟡 B+ |
+| Konwencje wielostronne ONZ, Rady Europy, MOP, haskie (70 aktów) | `mod-konwencje-wielostronne` | 🟡 adresy i status pełne, kwalifikatory dla najczęściej powoływanych |
 
 ## Aktywne luki
 

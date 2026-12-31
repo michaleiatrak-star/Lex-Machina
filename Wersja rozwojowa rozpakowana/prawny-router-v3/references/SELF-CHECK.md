@@ -100,6 +100,13 @@ JEŚLI BLOK 0A nie zamknięty → STOP. Żaden punkt poniżej nie jest wykonywan
   (np. art. 65 KC) lub orzecznictwo — warunkowa i nazwana? Nieważność / bezskuteczność
   / wygaśnięcie tylko, gdy tak mówi przepis? Blok KROK 3A i opis bramek PO treści,
   przed zastrzeżeniem?
+□ [WYBÓR „A CZY B”] Sprawdziłem w przepisach cztery możliwości: A, B, oba (razem lub po
+  kolei), żadne albo coś trzeciego? Powiedziałem, czym jest każde i kiedy działa? „A, nie B”
+  tylko, gdy przepis wyklucza B — inaczej podaję, co wybrać najpierw i co zostaje otwarte?
+  Prawo zna pojęcie użyte przez pytającego, w tym stanie prawnym i dla tej osoby (nie zna →
+  mówię to i podaję właściwe)? Przy środku, wniosku lub zaświadczeniu cała droga: podstawa,
+  termin i jego początek, krok wcześniejszy, organ? Przykład: „PIP czy sąd pracy?” to nie
+  wybór — skarga do inspekcji nie wyklucza pozwu, a każda z dróg daje co innego.
 □ [ŚLAD ROUTINGU] ⛔ KONTROLA NA WYJŚCIU — nie polegaj wyłącznie na własnej
   deklaracji z KROKU 3A:
   czy GOTOWA odpowiedź zawiera treść charakterystyczną dla PRIMARY-skilla
