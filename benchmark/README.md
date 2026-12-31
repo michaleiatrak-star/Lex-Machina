@@ -7,11 +7,23 @@ w katalogu nazwanym datą jego przeprowadzenia.
 
 | Data | Środowisko | Bank | Kazusów | Przebiegów | Najlepszy wynik | Katalog |
 |---|---|---|---|---|---|---|
+| 2026-12-31 | Claude: skille w czacie i aplikacja 0.2.136 | [LawBenchmark 02](https://github.com/apiotrowski-afk/lawbenchmark) Adama Piotrowskiego (LexAlpha Lab) | 10 pytań, w tym 6 z pułapką | 2 | **87,9% — aplikacja**; 84,9% — skille w czacie | [`2026-12-31-lawbenchmark-02/`](2026-12-31-lawbenchmark-02/WYNIKI.md) |
 | 2026-09-15 | **ChatGPT — GPT-5.6 Sol** | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 4 | **9,34 / 10 — Medium ze skillami** | [`2026-09-15/`](2026-09-15/) |
 | 2026-09-08 | Claude | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 7 | 9,5 / 10 — Opus 5 ze skillami v3.41 | [`2026-09-08/`](2026-09-08/) |
 
 Benchmarki OCR: [`2026-12-30`](2026-12-30-ocr-silniki/WYNIKI.md) (silniki i trudne strony),
 [`2026-10-18`](2026-10-18-ocr-zgiecia/WYNIKI.md) (zgięcia).
+
+## LawBenchmark 02 — 2026-12-31
+
+| Konfiguracja | Blok A (poprawność) | Blok B (użyteczność) | Fałszywe twierdzenie o źródle | Czas 10 pytań | Koszt |
+|---|---:|---:|---:|---:|---:|
+| Aplikacja 0.2.136 | **87,9%** | 97% | 1 z 10 | 830 s | 9,53 USD |
+| Skille w czacie | **84,9%** | 90% | 2 z 10 | ok. 210 s | 1,48 USD |
+
+Jeden przebieg na konfigurację, ocena ślepego sędziego-modelu i kontrola powołań w ELI. Skala jest inna niż
+w kazusach wieloaspektowych. Szczegóły: [`WYNIKI.md`](2026-12-31-lawbenchmark-02/WYNIKI.md),
+[`METODOLOGIA.md`](2026-12-31-lawbenchmark-02/METODOLOGIA.md).
 
 ## Benchmark 2026-09-15 — ChatGPT
 
