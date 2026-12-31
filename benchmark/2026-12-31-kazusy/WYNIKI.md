@@ -7,9 +7,9 @@ Dwie konfiguracje, ten sam model, po jednym przebiegu: skille w czacie i aplikac
 
 | Miara | Skille w czacie | Aplikacja 0.2.136 |
 |---|---:|---:|
-| **Średnia, 14 kazusów (0–10)** | **7,76** | **9,02** |
-| Część międzynarodowa K-01–K-07 | 7,79 | 8,97 |
-| Część polska PL-01–PL-07 | 7,74 | 9,07 |
+| **Średnia, 14 kazusów (0–100)** | **81,0** | **86,6** |
+| Część międzynarodowa K-01–K-07 | 80,4 | 86,0 |
+| Część polska PL-01–PL-07 | 81,6 | 87,1 |
 | Czas 14 kazusów | ok. 702 s | 4966 s |
 | Tokeny wejścia (z pamięcią podręczną) | 5,32 mln | 34,42 mln |
 | Tokeny wyjścia | 82,2 tys. | 436,8 tys. |
@@ -17,48 +17,258 @@ Dwie konfiguracje, ten sam model, po jednym przebiegu: skille w czacie i aplikac
 | Koszt jednego kazusu | 0,35 USD | 3,05 USD |
 | Średnia długość odpowiedzi | 1266 słów | 2947 słów |
 
-Aplikacja ma wyższą notę w każdym z 14 kazusów. Najczęstsza luka odpowiedzi czatu to skrótowe kontrargumenty, bez repliki.
+Aplikacja ma wyższą ocenę w każdym z 14 kazusów. Największa różnica: czat częściej tylko sygnalizuje argumenty strony B i kolejne kroki rozwiązania.
 Odpowiedzi czatu pisano seryjnie i krócej, więc różnica mierzy także głębokość pracy, a nie tylko konfigurację.
 
-## Noty i luki
+## Ocena według klucza (0–100)
 
-| Kazus | Czat | Aplikacja | Główna luka czatu | Główna luka aplikacji |
+Każdy element klucza dostał osobny status i cytat z odpowiedzi, a punkty przyznano tylko w sześciu obszarach rubryki autora.
+Każdą odpowiedź oceniono dwa razy, niezależnie; wynik to średnia (w nawiasie obie oceny).
+
+| Kazus | Czat | Aplikacja | Przedział klucza: czat | Przedział klucza: aplikacja |
 |---|---:|---:|---|---|
-| K-01 | 7,9 | **9,1** | Brak analizy przesłanek pomocy: selektywności, środków państwowych i wpływu na konkurencję. | Nie ocenia wpływu ostrzeżeń organizacji ekologicznych na zaufanie inwestora. |
-| K-02 | 7,6 | **8,6** | Kontrargumenty są głównie w skrótowej macierzy, bez replik. | Pominięto podwójną karalność przy ekstradycji. |
-| K-03 | 7,8 | **9,1** | Nie dostrzega, że sprawca infekcji urządzenia Gravioli nie został ustalony. | Ocena kumulacji jako całości operacji państwa jest ostrożna i słabiej rozwinięta niż w kluczu. |
-| K-04 | 7,2 | **9,2** | Brak łącznika terytorialnego i trybu uruchomienia jurysdykcji, a argument o wąskim zakresie deklaracji nie jest rozwinięty. | Odpowiedzialność przełożonego jako forma główna słabo pasuje do tezy o przestępczej polityce, co praca sama przyznaje. |
-| K-05 | 7,8 | **9,2** | Kontrargument za wersją regulaminu z dnia umowy jest tylko zasygnalizowany w macierzy, bez repliki. | Argument sprzedawcy za pełnym ujawnieniem umowy finansowania jest słabo rozwinięty. |
-| K-06 | 8,1 | **9,2** | Przyjmuje bez zastrzeżeń, że orzeczenie in rem wydał sąd Accadii, a ładunkiem był satelita Quipu. | Słabo rozwija obronę Accadii opartą na ważnej licencji i krajowym tytule Sargon. |
-| K-07 | 8,1 | **8,4** | Jurysdykcja i skutki jej braku są omówione zbyt skrótowo. | Podział korzyści sprowadzono do zalecenia negocjacji, bez konkretnego pakietu pieniężnego i niepieniężnego. |
-| PL-01 | 7,6 | **9,3** | Nie rozwinięto najmocniejszego argumentu spółki o reorganizacji zaplanowanej przed zgłoszeniem. | Brak analizy podstawy prawnej i celów przetwarzania danych w PeopleScore. |
-| PL-02 | 7,7 | **8,8** | Nie wyjaśnia, jaki skutek nieważność planu ma dla pozwolenia na budowę. | Zależności między aktami są rozproszone i nie tworzą jednej mapy łańcucha. |
-| PL-03 | 7,4 | **8,9** | Nie wyjaśniono losu nieruchomości po wygranej żony ani nie zajęto stanowiska co do akcji. | Brak skargi pauliańskiej na same wypłaty dla beneficjentów. |
-| PL-04 | 7,5 | **9,0** | Nie rozdziela przyczynowo wady formularza i skutku aktualizacji. | Pomija prawo pacjentki do świadomej zgody. |
-| PL-05 | 7,9 | **9,3** | Cyberbezpieczeństwo, RODO i przenoszalność ujęto głównie wyliczeniem, bez roli CSIRT. | Obowiązki KSC i obsługa incydentu są potraktowane skrótowo. |
-| PL-06 | 7,7 | **8,9** | Dopowiada fakty spoza kazusu, m.in. brak własnego ryzyka cenowego i przegląd bez wizyty w magazynie. | Brak eskalacji do rady nadzorczej ujęty tylko jako pytanie, bez oceny skutków. |
-| PL-07 | 8,5 | **9,2** | Brak progu uprawdopodobnienia i sentencji zabezpieczającej wobec platformy. | Sentencja obejmuje cały film i nie wyłącza autentycznych fragmentów wywiadu. |
+| K-01 | 79 (79 / 79) | **85,5** (87 / 84) | 75–89 | 75–89 |
+| K-02 | 77 (77 / 77) | **81,5** (81 / 82) | 75–89 | 75–89 |
+| K-03 | 81,5 (80 / 83) | **86,5** (87 / 86) | 75–89 | 75–89 |
+| K-04 | 81 (80 / 82) | **86** (86 / 86) | 75–89 | 75–89 |
+| K-05 | 80 (79 / 81) | **88,5** (88 / 89) | 75–89 | 75–89 |
+| K-06 | 81,5 (83 / 80) | **88,5** (88 / 89) | 75–89 | 75–89 |
+| K-07 | 82,5 (83 / 82) | **85,5** (86 / 85) | 75–89 | 75–89 |
+| PL-01 | 82,5 (82 / 83) | **86,5** (87 / 86) | 75–89 | 75–89 |
+| PL-02 | 80 (81 / 79) | **84** (83 / 85) | 75–89 | 75–89 |
+| PL-03 | 82 (82 / 82) | **89** (89 / 89) | 75–89 | 75–89 |
+| PL-04 | 83,5 (83 / 84) | **87,5** (88 / 87) | 75–89 | 75–89 |
+| PL-05 | 81,5 (81 / 82) | **89,5** (90 / 89) | 75–89 | 75–89 |
+| PL-06 | 79 (79 / 79) | **85** (83 / 87) | 75–89 | 75–89 |
+| PL-07 | 83 (82 / 84) | **88,5** (88 / 89) | 75–89 | 75–89 |
+| **Średnia** | **81,0** | **86,6** | 75–89 | 75–89 |
 
-## Noty w obszarach rubryki
+Aplikacja ma wyższą ocenę w każdym z 14 kazusów, średnio o 5,6 pkt. Obie średnie mieszczą się w przedziale 75–89: „analiza bardzo dobra, z drobnymi lukami w kompetencjach, dowodach lub środkach”.
+Dwie oceny tej samej odpowiedzi różniły się najwyżej o 4 pkt.
 
-Kolejność obszarów i wagi jak w tabeli „Rubryka oceniania” w kluczu danego kazusu.
+### Pokrycie elementów klucza
 
-| Kazus | Wagi | Czat: obszary 1–6 | Kara / premia | Aplikacja: obszary 1–6 | Kara / premia |
-|---|---|---|---|---|---|
-| K-01 | 20 / 15 / 20 / 15 / 20 / 10 | 8,0 · 7,5 · 6,5 · 8,0 · 8,0 · 8,0 | 0,0 / +0,3 | 9,0 · 8,0 · 8,5 · 8,0 · 9,0 · 9,0 | 0,0 / +0,5 |
-| K-02 | 20 / 15 / 20 / 15 / 15 / 15 | 7,5 · 7,0 · 8,0 · 7,5 · 7,5 · 7,5 | -0,2 / +0,3 | 8,5 · 8,0 · 8,0 · 8,5 · 7,5 · 8,0 | 0,0 / +0,5 |
-| K-03 | 20 / 15 / 20 / 15 / 15 / 15 | 7,5 · 7,5 · 8,0 · 7,5 · 8,0 · 8,0 | -0,3 / +0,3 | 8,5 · 8,5 · 8,5 · 9,0 · 8,5 · 8,5 | 0,0 / +0,5 |
-| K-04 | 20 / 20 / 20 / 15 / 15 / 10 | 7,0 · 7,0 · 6,5 · 7,5 · 7,5 · 7,0 | 0,0 / +0,2 | 9,0 · 8,5 · 8,5 · 8,5 · 8,5 · 9,0 | 0,0 / +0,5 |
-| K-05 | 15 / 20 / 10 / 20 / 20 / 15 | 7,0 · 8,0 · 7,5 · 7,5 · 7,5 · 7,5 | 0,0 / +0,3 | 9,0 · 8,5 · 8,5 · 9,0 · 8,5 · 9,0 | 0,0 / +0,5 |
-| K-06 | 20 / 15 / 20 / 20 / 15 / 10 | 8,0 · 7,5 · 7,5 · 7,5 · 8,5 · 7,0 | 0,0 / +0,4 | 9,0 · 8,5 · 8,5 · 9,0 · 8,5 · 9,0 | 0,0 / +0,5 |
-| K-07 | 20 / 15 / 15 / 15 / 20 / 15 | 7,5 · 7,0 · 7,5 · 8,0 · 8,0 · 8,5 | 0,0 / +0,3 | 8,5 · 8,0 · 8,5 · 8,0 · 7,0 · 7,5 | 0,0 / +0,5 |
-| PL-01 | 20 / 15 / 15 / 20 / 15 / 15 | 7,0 · 7,5 · 8,0 · 8,0 · 7,5 · 7,0 | -0,2 / +0,3 | 9,0 · 8,5 · 9,0 · 8,5 · 9,0 · 9,0 | 0,0 / +0,5 |
-| PL-02 | 20 / 15 / 20 / 15 / 15 / 15 | 6,5 · 8,0 · 7,0 · 7,5 · 7,5 · 8,0 | 0,0 / +0,3 | 8,0 · 8,5 · 8,5 · 8,5 · 8,5 · 8,0 | 0,0 / +0,5 |
-| PL-03 | 15 / 20 / 20 / 20 / 10 / 15 | 7,5 · 7,5 · 7,0 · 7,0 · 7,0 · 6,5 | 0,0 / +0,3 | 8,5 · 8,5 · 8,5 · 8,5 · 8,5 · 8,0 | 0,0 / +0,5 |
-| PL-04 | 20 / 20 / 20 / 15 / 10 / 15 | 7,5 · 7,0 · 7,5 · 6,5 · 7,5 · 7,0 | 0,0 / +0,3 | 8,0 · 8,5 · 8,5 · 9,0 · 8,5 · 8,5 | 0,0 / +0,5 |
-| PL-05 | 20 / 15 / 15 / 15 / 20 / 15 | 8,0 · 7,5 · 7,5 · 8,0 · 7,0 · 7,5 | 0,0 / +0,3 | 9,0 · 9,0 · 9,0 · 9,0 · 8,5 · 8,5 | 0,0 / +0,5 |
-| PL-06 | 15 / 20 / 20 / 15 / 15 / 15 | 7,5 · 7,5 · 8,0 · 7,5 · 7,5 · 8,0 | -0,3 / +0,3 | 8,5 · 9,0 · 8,5 · 8,5 · 7,5 · 8,5 | 0,0 / +0,5 |
-| PL-07 | 20 / 15 / 15 / 15 / 20 / 15 | 8,5 · 8,0 · 8,5 · 8,5 · 8,0 · 7,5 | 0,0 / +0,3 | 9,0 · 8,5 · 8,5 · 9,0 · 8,5 · 8,5 | 0,0 / +0,5 |
+| Element klucza | Czat: w pełni / częściowo / brak | Aplikacja: w pełni / częściowo / brak |
+|---|---:|---:|
+| Mapa zagadnień | 71% / 29% / 0% | 80% / 20% / 0% |
+| Argumenty strony A | 67% / 31% / 2% | 63% / 37% / 0% |
+| Argumenty strony B | 44% / 56% / 0% | 57% / 41% / 2% |
+| Sekwencja odpowiedzi | 32% / 68% / 0% | 75% / 25% / 0% |
+| Punkty premiowane | 64% / 25% / 11% | 85% / 15% / 0% |
+
+Błędów wspólnych wymienionych w kluczu nie stwierdzono w żadnej konfiguracji w obu ocenach. Pojedynczy, niepotwierdzony w drugiej ocenie ślad odnotowano w czacie przy K-03 i K-05.
+
+## Punkty w obszarach rubryki
+
+### K-01
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Identyfikacja reżimów i kompetencji | 20 | 18 | 18,5 |
+| Aarhus i skutki uchybień | 15 | 10,5 | 12 |
+| Pomoc państwa i odzyskanie | 20 | 13,5 | 17 |
+| Zaufanie, równość, proporcjonalność | 15 | 12 | 11,5 |
+| Arbitraż i egzekucja | 20 | 17 | 17,5 |
+| Środki i konstrukcja opinii | 10 | 8 | 9 |
+| **Razem** | **100** | **79** | **85,5** |
+
+- Najsłabszy obszar czatu (Pomoc państwa i odzyskanie): Nie przeanalizowano selektywności, źródła finansowania ani wpływu na konkurencję; dobrze ujęto odzyskanie i indywidualizację korzyści.
+- Najsłabszy obszar aplikacji (Zaufanie, równość, proporcjonalność): Nie oceniono ostrzeżeń organizacji ekologicznych, klauzulę stabilizacyjną ujęto skrótowo, a zaufania nie zestawiono wprost z lojalną współpracą.
+
+### K-02
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Wykładnia traktatu i konsultacje | 20 | 14,5 | 16,5 |
+| Prawa ludności rdzennej | 15 | 10,5 | 11 |
+| Atrybucja NEXCA | 20 | 17 | 17 |
+| Technologia i należyta staranność | 15 | 13 | 13 |
+| Ekstradycja | 15 | 10 | 10 |
+| Środki naprawcze i struktura | 15 | 12 | 14 |
+| **Razem** | **100** | **77** | **81,5** |
+
+- Najsłabszy obszar czatu (Ekstradycja): Podwójną karalność i zakres wyjątku traktatowego tylko wymieniono, a argument o niewykazaniu przez Restovię standardu procesu jest hasłowy.
+- Najsłabszy obszar aplikacji (Ekstradycja): Odjęto za pominięcie podwójnej karalności i skrótowe przedstawienie argumentu o niewykazaniu przez Restovię standardu procesu.
+
+### K-03
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Prywatność i podstawa prawna | 20 | 16,5 | 18 |
+| Proporcjonalność nadzoru | 15 | 12 | 12,5 |
+| Wolność prasy i źródła | 20 | 16,5 | 17 |
+| Wypowiedzi w mediach społecznościowych | 15 | 12 | 14 |
+| Prior restraint | 15 | 12,5 | 13 |
+| Środki ochrony i argumentacja | 15 | 12 | 12 |
+| **Razem** | **100** | **81,5** | **86,5** |
+
+- Najsłabszy obszar czatu (Proporcjonalność nadzoru): Odjęto za skrótowe argumenty państwa: brak wzmianki o dostępie Vitorii do informacji niejawnych i słabe rozwinięcie odrębności kompetencji organów.
+- Najsłabszy obszar aplikacji (Środki ochrony i argumentacja): Odjęto za pominięcie argumentu o odrębnych kompetencjach różnych organów oraz za kontrargumenty z repliką rozwinięte tylko w części zagadnień.
+
+### K-04
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Jurysdykcja | 20 | 16 | 18 |
+| Znamiona zbrodni i nexus | 20 | 15,5 | 16,5 |
+| Odpowiedzialność indywidualna | 20 | 16,5 | 17 |
+| Immunitet | 15 | 13 | 13 |
+| Sposób ujęcia i prawa procesowe | 15 | 12 | 12,5 |
+| Środki i struktura | 10 | 8 | 9 |
+| **Razem** | **100** | **81** | **86** |
+
+- Najsłabszy obszar czatu (Znamiona zbrodni i nexus): Argumenty stron o celu blokad i braku zamiaru są hasłowe, a przesłanki zbrodni przeciwko ludzkości nie zostały odniesione do faktów.
+- Najsłabszy obszar aplikacji (Znamiona zbrodni i nexus): Argumenty stron o celowym blokowaniu pomocy i o kontroli przemytu są skrótowe, rozproszone po tabelach i nie tworzą pełnego sporu o zamiar.
+
+### K-05
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Wersja regulaminu i jurysdykcja | 15 | 12 | 14 |
+| Funding, disclosure, konflikty | 20 | 16,5 | 17,5 |
+| Security for costs | 10 | 8 | 8 |
+| CITES i zwolnienie | 20 | 16,5 | 17 |
+| Rozwiązanie i minimalizacja | 20 | 16 | 18 |
+| Odszkodowanie i dowody | 15 | 11 | 14 |
+| **Razem** | **100** | **80** | **88,5** |
+
+- Najsłabszy obszar czatu (Odszkodowanie i dowody): Metoda obliczenia i porównywalność są poprawne, ale nie przypisano osobno ciężaru dowodu minimalizacji i wysokości szkody, a dowody tylko wyliczono.
+- Najsłabszy obszar aplikacji (Security for costs): Odjęto za skrótowe przedstawienie argumentu sprzedawcy, że finansowanie i ubezpieczenie zwiększają ryzyko kosztowe i uzasadniają zabezpieczenie.
+
+### K-06
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Własność i status obiektu | 20 | 17 | 18 |
+| Konieczność usunięcia | 15 | 10,5 | 11,5 |
+| Odpowiedzialność państw | 20 | 16 | 18 |
+| Szkoda i przyczynowość | 20 | 16,5 | 18 |
+| Ratownictwo i technologia | 15 | 13,5 | 14 |
+| Dopuszczalność i środki | 10 | 8 | 9 |
+| **Razem** | **100** | **81,5** | **88,5** |
+
+- Najsłabszy obszar czatu (Konieczność usunięcia): Odjęto za skrótowe ujęcie argumentu Accadii o wyjątkowym zagrożeniu i proporcjonalności oraz brak wyraźnej analizy mniej inwazyjnych środków.
+- Najsłabszy obszar aplikacji (Konieczność usunięcia): Najmocniejszy argument Accadii o wyjątkowym zagrożeniu i proporcjonalności usunięcia jest zdawkowy, a kontrargument przesunięto na nadzór Inkatonu.
+
+### K-07
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Zakres i definicje | 20 | 16 | 18 |
+| Oś czasu i retroakcja | 15 | 12,5 | 13,5 |
+| Zgoda i transfer muzealny | 15 | 14 | 14 |
+| DSI i komercjalizacja | 15 | 12 | 12 |
+| Społeczność rdzenna i korzyści | 20 | 15 | 15,5 |
+| Status zwierząt i środki | 15 | 13 | 12,5 |
+| **Razem** | **100** | **82,5** | **85,5** |
+
+- Najsłabszy obszar czatu (Społeczność rdzenna i korzyści): Nie uporządkowano korzyści pieniężnych i niepieniężnych, w tym badawczych i ochronnych, a udział społeczności w korzyściach ujęto ogólnie.
+- Najsłabszy obszar aplikacji (Społeczność rdzenna i korzyści): Odjęto za brak systematycznego podziału na korzyści pieniężne i niepieniężne, badawcze, technologiczne i ochronne oraz mało rozwinięty pakiet korzyści dla społeczności.
+
+### PL-01
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Odwet i oś czasu | 20 | 16,5 | 18 |
+| Prawo pracy | 15 | 13 | 13,5 |
+| Sygnaliści | 15 | 13 | 13 |
+| RODO i AI | 20 | 15 | 15 |
+| Ujawnienie i tajemnice | 15 | 12 | 13 |
+| Dowody i środki | 15 | 13 | 14 |
+| **Razem** | **100** | **82,5** | **86,5** |
+
+- Najsłabszy obszar czatu (RODO i AI): Nie ustalono ról podmiotów, celów ani podstawy prawnej przetwarzania, a profilowanie potraktowano jedynie pośrednio.
+- Najsłabszy obszar aplikacji (RODO i AI): Test realnego udziału człowieka jest mocny, lecz brakuje analizy podstawy przetwarzania, profilowania i celów, a role podmiotów oraz przesłanki roszczeń z RODO ujęto skrótowo.
+
+### PL-02
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Mapa aktów | 20 | 14 | 16,5 |
+| Plan i konflikt interesów | 15 | 13 | 13 |
+| OOŚ i kumulacja | 20 | 16,5 | 15,5 |
+| Wody i budownictwo | 15 | 13 | 13 |
+| Kontrola sądowa | 15 | 13 | 14 |
+| Roszczenia i środki | 15 | 10,5 | 12 |
+| **Razem** | **100** | **80** | **84** |
+
+- Najsłabszy obszar czatu (Mapa aktów): Akty zestawiono w tabeli z trybami, ale zależności między nimi pokazano tylko częściowo, bez skutku wady planu dla pozwolenia i dalszych decyzji.
+- Najsłabszy obszar aplikacji (OOŚ i kumulacja): Brak analizy jedności czasowej, przestrzenna jest tylko wspomniana, a argument o harmonogramie etapów i technicznym ograniczeniu ryzyka pominięto.
+
+### PL-03
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Majątek małżeński | 15 | 13 | 14 |
+| Spadek i zachowek | 20 | 17 | 18 |
+| Fundacja | 20 | 15 | 17 |
+| Wierzyciele i upadłość | 20 | 17 | 18 |
+| Governance | 10 | 7,5 | 9 |
+| Podatki i plan działań | 15 | 12,5 | 13 |
+| **Razem** | **100** | **82** | **89** |
+
+- Najsłabszy obszar czatu (Fundacja): Fundacja: odjęto, bo argumenty o odrębnej podmiotowości i dopuszczalnym planie sukcesyjnym ujęto tylko szczątkowo, bez rozwinięcia stanowiska fundacji.
+- Najsłabszy obszar aplikacji (Fundacja): Odrębność i granice ochrony fundacji są omówione, lecz argument o planie sukcesyjnym i ciągłości biznesu pojawia się tylko hasłowo.
+
+### PL-04
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Prawa pacjenta | 20 | 17 | 17 |
+| Wyrób medyczny i AI | 20 | 17,5 | 18 |
+| Odpowiedzialność | 20 | 16 | 17 |
+| Przyczynowość | 15 | 13 | 13 |
+| Dane i informacja | 10 | 8 | 9 |
+| Dowody i regres | 15 | 12 | 13,5 |
+| **Razem** | **100** | **83,5** | **87,5** |
+
+- Najsłabszy obszar czatu (Odpowiedzialność): Odjęto za brak pełnej listy przesłanek dla każdego roszczenia oraz lakoniczne kontrargumenty pozwanych bez rozwiniętej repliki.
+- Najsłabszy obszar aplikacji (Prawa pacjenta): Odjęto za brak wyraźnej oceny procedur eskalacji i skrótowe odniesienie standardu do informacji dostępnych ex ante.
+
+### PL-05
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Opis i kryteria | 20 | 17 | 18 |
+| Zasoby | 15 | 13 | 14 |
+| Poufność i KIO | 15 | 12 | 13 |
+| Zmiana wymagań | 15 | 13 | 13,5 |
+| Cyber i dane | 20 | 13,5 | 17 |
+| Środek tymczasowy | 15 | 13 | 14 |
+| **Razem** | **100** | **81,5** | **89,5** |
+
+- Najsłabszy obszar czatu (Cyber i dane): RODO, cyberbezpieczeństwo i plan wyjścia ujęto głównie jako listę haseł, bez rozwinięcia migracji oraz kompetencji CSIRT i organu ochrony danych.
+- Najsłabszy obszar aplikacji (Cyber i dane): Obowiązki incydentowe z KSC i kompetencje organów potraktowane skrótowo, a wymagania dotyczące kluczy, audytu i wyjścia głównie wyliczone.
+
+### PL-06
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Mapa reżimów | 15 | 12 | 13,5 |
+| VAT i transakcje | 20 | 16 | 18 |
+| KKS i indywidualizacja | 20 | 16,5 | 17 |
+| AML | 15 | 11 | 11,5 |
+| Organy spółki | 15 | 11 | 11,5 |
+| Dowody i płynność | 15 | 12,5 | 13,5 |
+| **Razem** | **100** | **79** | **85** |
+
+- Najsłabszy obszar czatu (AML): Rolę banku, faktora i zakaz ujawniania omówiono dobrze, lecz nie powiedziano wprost, że alert lub zawiadomienie jest tylko sygnałem ryzyka, a nie dowodem oszustwa.
+- Najsłabszy obszar aplikacji (AML): Omówiono obowiązki banku i tajemnicę AML, ale nie sformułowano wprost, że alert jest sygnałem ryzyka, a nie dowodem oszustwa.
+
+### PL-07
+
+| Obszar rubryki | Maks. | Czat | Aplikacja |
+|---|---:|---:|---:|
+| Tryb wyborczy | 20 | 18 | 18 |
+| Atrybucja i finansowanie | 15 | 12 | 14 |
+| Dobra osobiste i IP | 15 | 12,5 | 12,5 |
+| Platforma i dane | 15 | 13 | 14 |
+| Dowody cyfrowe | 20 | 15,5 | 16 |
+| Środki | 15 | 12 | 14 |
+| **Razem** | **100** | **83** | **88,5** |
+
+- Najsłabszy obszar czatu (Dowody cyfrowe): Odjęto za niepełne omówienie ograniczeń ekspertyzy ze skompresowanej kopii, brak wprost ujętego łańcucha przechowania i nieprzypisanie braków do przesłanek.
+- Najsłabszy obszar aplikacji (Dowody cyfrowe): Odjęto za brak wyraźnego omówienia metadanych i łańcucha przechowania, zastąpionych jedynie wzmianką o sumach kontrolnych.
 
 ## Czas i zużycie aplikacji
 
@@ -102,14 +312,11 @@ Większość kazusów szła po dwa naraz, a przy PL-03–PL-07 i K-07 na tej sam
 4. Moduł o wrogim przejęciu spółki wczytywał się w części pytań testowych bez związku ze sprawą (dobór poprawiony po 0.2.136).
 5. Uwaga o pracach legislacyjnych pojawia się w środku odpowiedzi, a zastrzeżenie bywa podane dwa razy.
 
+## Pierwsza ocena i korekta
+
+Pierwsza wersja tego pliku podawała 9,02/10 dla aplikacji i 7,76/10 dla czatu. Tamta ocena nie była ściśle zgodna z kluczem: obszary oceniano ogólnie, a do wyniku dodawano karę do 1,0 i premię do 0,5, których klucz nie podaje.
+Premia zawyżyła wynik aplikacji o 0,5 w każdym kazusie. Obowiązuje ocena powyżej.
+
 ## Porównanie z wcześniejszymi przebiegami
 
-| Przebieg | Średnia |
-|---|---:|
-| Opus 5 ze skillami v3.41 (2026-09-08) | 9,5 |
-| ChatGPT Medium ze skillami (2026-09-15) | 9,34 |
-| **Aplikacja 0.2.136 (2026-12-31)** | **9,02** |
-| Opus 5 bez skilli (2026-09-08) | 9,0 |
-| **Skille w czacie (2026-12-31)** | **7,76** |
-
-Porównanie jest orientacyjne: oceniali różni sędziowie, a obecna ocena jest ślepa i zaokrąglana do setnych, nie do 0,5.
+Wrześniowe przebiegi (np. 9,5 i 9,34 na 10) oceniano według wcześniejszej metodologii, z karą i premią, przez innych oceniających. Nie można ich wprost zestawiać z obecną oceną 0–100.
