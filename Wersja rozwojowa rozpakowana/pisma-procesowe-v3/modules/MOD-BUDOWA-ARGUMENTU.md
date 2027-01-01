@@ -228,6 +228,18 @@ PNP-17 WNIOSKI PIERWSZEGO PISMA I TRYBU. Zanim zamkniesz żądania i wnioski, us
           jej autora, i uprzedza zarzut, że sporządzono ją na zlecenie strony;
        d) osoba, która wykonała opisaną w piśmie czynność (naprawa, odbiór, oględziny): wniosek o jej przesłuchanie z faktem
           do wykazania albo powód, poza pismem, dlaczego strona jej nie wnosi.
+PNP-18 DOWODY, KTÓRE AKTA TYLKO WYMIENIAJĄ. Przed wykazem wniosków przejrzyj akta jeszcze raz pod jednym pytaniem:
+       o jakich dowodach wspominają, choć ich nie ma w dostarczonych plikach (faktury i potwierdzenia przelewu, umowa
+       z osobą trzecią, zdjęcia, nagranie, osoba podpisana pod dokumentem albo obecna przy zdarzeniu)?
+       a) dowód, którym strona dysponuje, a który wykazuje fakt sporny lepiej niż jej własne zestawienie lub kalkulacja:
+          powołaj go w piśmie i na liście załączników, a użytkownikowi podaj poza pismem, co ma dołączyć i gdzie akta
+          o tym mówią. Nie opisuj treści dokumentu, którego nie widziałeś. Dowód u przeciwnika albo osoby trzeciej:
+          wniosek o zobowiązanie do złożenia;
+       b) kwota sporna oparta tylko na własnym wyliczeniu strony: dokumenty źródłowe do każdej liczby, a gdy ocena wymaga
+          wiadomości specjalnych, wniosek o biegłego (co najmniej ewentualny);
+       c) załącznik, w którym strona sama napisała coś niezgodnego z pismem (inna data, godzina, kwota, wcześniejsze
+          zawyżone wezwanie): wyjaśnij to jednym zdaniem przy tym fakcie. Przeciwnik przeczyta załącznik w całości;
+       d) twierdzenie przeciwnika, że czegoś nie otrzymał albo nie dołączono: odpowiedz na nie wprost.
 ```
 
 ---
@@ -257,7 +269,7 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
 
-BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-17?
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-18?
   „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 
