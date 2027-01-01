@@ -622,7 +622,7 @@ KROK MT: Macierz Dowód × Teza (⛔ OBOWIĄZKOWE gdy ≥2 dowody i ≥2 tezy)
   → MT5: zasilenie pipeline:
        • luki KRYTYCZNE z MT4 → W1.5 jako ⬛ BRAK KRYTYCZNY
        • luki ISTOTNE z MT4   → W1.5 jako ⬛ BRAK ISTOTNY
-       • dowody [W] (wielofunkcyjne) → powołuj RAZ w sekcji "Na dowód" z listą tez
+       • dowody [W] (wielofunkcyjne) → powołuj RAZ w wykazie "WNIOSKI DOWODOWE" z listą tez
        • po W2: MT5-MANDATE-ALL-EVIDENCE (cross-check N_pismo ≥ 0.7 × N_macierzy)
 
   ⛔ POZYCJA: ten krok jest TUTAJ (W1.2c), NIE w W2.
@@ -649,7 +649,7 @@ KROK MT: Macierz Dowód × Teza (⛔ OBOWIĄZKOWE gdy ≥2 dowody i ≥2 tezy)
 
 ⛔ Generator pisma nie pyta "jakie dowody mam?"
    Pyta: "jakie FAKTY F-nn prowadzą do TEZY T-X i w jakim łańcuchu?"
-⛔ ZAKAZ: sekcja "Na dowód" bez powiązania z F-nn z rejestru.
+⛔ ZAKAZ: wykaz "WNIOSKI DOWODOWE" bez powiązania z F-nn z rejestru.
 ⛔ ZAKAZ: przesłanka związku przyczynowego oparta na samej kolejności dat (bez KROKU PRZ).
 ⛔ ZAKAZ: W1.3 bez gotowych łańcuchów ŁD-XX dla tez głównych.
 ⛔ ZAKAZ: W1.3 bez gotowej macierzy D×T (gdy ≥2 dowody i ≥2 tezy).

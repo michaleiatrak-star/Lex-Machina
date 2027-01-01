@@ -261,7 +261,7 @@ Po wygenerowaniu pisma wykonaj pełne skrzyżowanie:
    → Twierdzenie bez dowodu = poziom D (tylko twierdzenie strony)
    → Twierdzenia na poziomie D → oznacz w piśmie lub usuń
 
-☐ Każdy dowód z listy → czy jest powołany w piśmie ("Na dowód")?
+☐ Każdy dowód z listy → czy jest powołany w piśmie (przy fakcie i w wykazie "WNIOSKI DOWODOWE")?
    → Dowód niepowołany = niewidoczny dla sądu
 
 ☐ Chronologia zdarzeń w piśmie = chronologia w dokumentach?

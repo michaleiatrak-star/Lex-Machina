@@ -215,7 +215,7 @@ ZASADA WYJŚCIA:
   pyta "jakie FAKTY prowadzą do TEZY i które DOWODY je wykazują?"
 
 ⛔ ZAKAZ: Generowanie pisma bez wypełnionych kart KD-1 gdy ≥2 dokumenty.
-⛔ ZAKAZ: Sekcja "Na dowód" w piśmie bez powiązania z rejestrem F-nn.
+⛔ ZAKAZ: Wykaz "WNIOSKI DOWODOWE" w piśmie bez powiązania z rejestrem F-nn.
 ⛔ ZASADA: Każdy fakt w uzasadnieniu MUSI mieć wpis F-nn w rejestrze.
 ⛔ ZASADA: Każdy dowód w petitum MUSI mieć kartę D[nn] z wypełnionymi
   polami "fakty wykazywane" i "powiązane tezy".

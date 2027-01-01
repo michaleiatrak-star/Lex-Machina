@@ -112,7 +112,7 @@ Pismo / korespondencja:
 ### D4-VER — Weryfikacja przed wpisem do pisma (HARD GATE)
 
 ```
-⛔ Per każdy dowód przed wpisaniem do sekcji "Na dowód":
+⛔ Per każdy dowód przed wpisaniem do wykazu "WNIOSKI DOWODOWE":
 
 VER-1 LOKALIZATOR: Czy mam str./zakładkę/wiersz/godzinę z SD-READ.2?
   TAK → wpisz; NIE → wróć do skanowania (nie wymyślaj lokalizatora)
@@ -146,7 +146,7 @@ Deleguj do `analizator-dowodow-v3` gdy:
 - Potrzebna jest ocena 0–10 i hierarchia A–D dla każdego dowodu
 
 Wyniki z `analizatora-dowodow-v3` integruj wg reguł:
-- Alerty LEGAL (zakaz dowodowy, prekluzja) → pomiń dowód w sekcji "Na dowód"
+- Alerty LEGAL (zakaz dowodowy, prekluzja) → pomiń dowód w wykazie "WNIOSKI DOWODOWE"
 - Alerty FORM (brak oryginału, brak daty) → wyjaśnij lub pomiń
 - Alerty SPOJ (konflikty) → wyjaśnij w stanie faktycznym lub pomiń słabszy
 - Dowody 0–3/10 → nie powoływać (obniżają wiarygodność)
@@ -428,7 +428,7 @@ Per każda teza główna T-X — pipeline ŁD-1..ŁD-7:
 
 ⛔ EQG-1=WYKLUCZ → nie wchodzi do łańcucha bez wyjątku.
 ⛔ ★/★★ scoring → musi mieć antycypację D7 lub alternatywną tezę.
-⛔ Każde ogniwo w sekcji "Na dowód" → musi mieć wskazaną przesłankę.
+⛔ Każde ogniwo w wykazie "WNIOSKI DOWODOWE" → musi mieć wskazaną przesłankę.
 ```
 
 ---
