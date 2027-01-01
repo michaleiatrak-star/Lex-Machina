@@ -77,21 +77,11 @@ STATUS:
 
 ---
 
-## D4 — Sekcja "Na dowód" w piśmie
+## D4 — Dowód przy twierdzeniu i w wykazie
 
-Format obligatoryjny z precyzyjnym lokalizatorem (SD-LOC):
-
-```
-Na dowód powyższego powołuję:
-
-1. [Pełna nazwa dowodu / dokumentu]
-   Lokalizacja: [PRECYZYJNY LOKALIZATOR wg D4-LOC]
-   Na okoliczność: [co wykazuje — powiązanie z konkretną tezą]
-
-2. [Kolejny dowód]
-   Lokalizacja: [...]
-   Na okoliczność: [...]
-```
+W uzasadnieniu dowód stoi przy fakcie, w nawiasie, z precyzyjnym lokalizatorem (SD-LOC): „(zał. nr 3, wiadomość z 8 maja)”,
+„(zał. nr 1, § 5)”. Pełna nazwa i fakty są raz, w wykazie "WNIOSKI DOWODOWE" (D10). Osobny wiersz „Dowód:” pod akapitem
+tylko wtedy, gdy nawiasy utrudniałyby czytanie; nie powtarza dowodu podanego już w zdaniu. Reguła: PNP-16.
 
 ### D4-LOC — Format lokalizatora (zbierany podczas skanowania SD-READ.2)
 
@@ -498,27 +488,20 @@ Każdy akapit uzasadnienia musi być zbudowany według schematu:
 Teza bez dowodu = twierdzenie strony (poziom D wg D1) — najsłabszy możliwy.
 Dowód bez tezy = dowód nieaktywny procesowo (sąd może go pominąć).
 
-### FORMAT SEKCJI KOŃCOWEJ "TEZY DOWODOWE"
+### FORMAT SEKCJI KOŃCOWEJ "WNIOSKI DOWODOWE"
 
-Na końcu każdego pisma, po uzasadnieniu i przed podpisem (lub jako ostatnia
-część sekcji wnioski dowodowe), OBOWIĄZKOWO umieść sekcję:
+Pismo ma JEDEN wykaz dowodów (PNP-16 w MOD-BUDOWA-ARGUMENTU): po uzasadnieniu, przed podpisem, albo we wnioskach na
+początku, gdy taki jest układ pisma. Każdy dowód ma w nim jedną pozycję, także gdy wykazuje kilka tez:
 
 ```
-═══════════════════════════════════════════════════════════
-TEZY DOWODOWE I DOWODY
+WNIOSKI DOWODOWE
 
-Teza 1: [Treść tezy — co należy wykazać przed Sądem]
-Podstawa prawna: [art. X §Y — przesłanka prawna tezy]
-Na dowód:
-  Dowód 1. [Nazwa / opis] — [lokalizacja: str. X / akt / zał. nr Y]
-           na okoliczność: [co konkretnie wykazuje w odniesieniu do tej tezy]
-  Dowód 2. [Nazwa / opis] — [lokalizacja]
-           na okoliczność: [...]
-
-Teza 2: [...]
-[...]
-═══════════════════════════════════════════════════════════
+Lp. | Dowód (nazwa, data, zał. nr / str. akt) | Fakty, które ma wykazać | Część uzasadnienia
 ```
+
+Fakty: krótko i wszystkie, bez cytatów, rachunków i argumentów z uzasadnienia. Świadek, strona, biegły, oględziny i dokument
+u przeciwnika albo osoby trzeciej: pełny wniosek z danymi potrzebnymi do przeprowadzenia dowodu stoi tylko tutaj,
+a uzasadnienie do niego odsyła. Przepis i wywód należą do uzasadnienia, nie do wykazu.
 
 ### WERYFIKACJA TEZY PRZED WPISANIEM DO PISMA (HARD GATE)
 
@@ -547,8 +530,8 @@ T-CHECK-3: Czy teza i dowód są prawnie spójne?
 W2.2 (redakcja): Każdy akapit uzasadnienia buduj wg schematu TEZA→PRZEPIS→DOWÓD→WNIOSEK.
 W2.3 (lista placeholderów): Każda teza bez dowodu kl. A/B = ⬛ LUKA D10.
 W2.4 (MOD-ATAK-NA-DRAFT): Tezy bez dowodów = ataki D2 klasy 🔴.
-W3 (finalizacja): Sekcja "TEZY DOWODOWE" obowiązkowa w piśmie finalnym.
+W3 (finalizacja): Wykaz "WNIOSKI DOWODOWE" obowiązkowy w piśmie finalnym.
 
-⛔ ZAKAZ: Nie generuj .docx bez sekcji "TEZY DOWODOWE" w piśmie.
-⛔ ZAKAZ: Nie umieszczaj tezy bez wskazanego przepisu prawnego.
-⛔ ZAKAZ: Nie powoływaj dowodu bez wskazania na okoliczność (co wykazuje).
+⛔ ZAKAZ: Nie generuj .docx bez wykazu "WNIOSKI DOWODOWE" w piśmie.
+⛔ ZAKAZ: Nie umieszczaj w uzasadnieniu tezy bez wskazanego przepisu prawnego.
+⛔ ZAKAZ: Nie powoływaj dowodu, który w wykazie nie ma wskazanych faktów.

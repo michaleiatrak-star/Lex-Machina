@@ -67,10 +67,10 @@ Działanie: [co konkretnie uzupełnić]
 ## BLOK B — Spójność wewnętrzna pisma
 
 ```
-☐ Każde twierdzenie z stanu faktycznego ma dowód w sekcji "Na dowód"?
+☐ Każde twierdzenie z stanu faktycznego ma dowód wskazany przy nim albo w tabeli, do której odsyła?
    → Twierdzenie bez dowodu = poziom D — tylko twierdzenie strony
 
-☐ Sekcja "Na dowód" kompletna: każdy dowód z "na okoliczność: [...]"?
+☐ Wykaz wniosków dowodowych: każdy dowód raz, ze wszystkimi faktami, które ma wykazać?
    → Brak wskazania okoliczności → sąd może oddalić wniosek dowodowy
 
 ☐ Kwoty spójne w całym piśmie (nagłówek WPS = żądanie = wyliczenie)?

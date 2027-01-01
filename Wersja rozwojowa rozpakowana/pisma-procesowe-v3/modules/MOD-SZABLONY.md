@@ -295,9 +295,7 @@ Każda teza główna w uzasadnieniu MUSI być numerowana i wytłuszczona na pocz
 
 [Blok 7-elementowy wg MOD-BUDOWA-ARGUMENTU]
 
-Na dowód:
-  Dowód 1. ...  na okoliczność: ...
-  Dowód 2. ...  na okoliczność: ...
+[Dowód w nawiasie przy fakcie, który wykazuje: zał. nr, str./§ — PNP-16]
 
 **2. [Kolejna teza].** [...]
 [...]
@@ -313,33 +311,14 @@ to [alternatywna podstawa prawna lub kwalifikacja] prowadzi do tożsamego
 skutku prawnego, bowiem [argumentacja alternatywna].
 ```
 
-### SZ-ARCH-3: Sekcja TEZY DOWODOWE na końcu pisma (obowiązkowa)
+### SZ-ARCH-3: Jeden wykaz WNIOSKI DOWODOWE (obowiązkowy)
 
-Po uzasadnieniu, przed podpisem:
+Format: MOD-DOWODY D10. Jedna pozycja na dowód: dowód z numerem załącznika | fakty | część uzasadnienia. Klasa dowodu, skutek
+i koszt odpowiedzi to ustalenia robocze; nie wchodzą do pisma.
 
-```
-══════════════════════════════════════════════════════
-TEZY DOWODOWE I WSKAZANIE DOWODÓW
-
-Teza 1: [Treść — jedno zdanie]
-Podstawa: art. X § Y [ustawa] (Dz. U. z RRRR r. poz. N) — zapis: JUR:format-cytowania
-Klasyfikacja: A / B / C / D
-Dowody:
-  • [Nazwa dowodu] (str. X akt / zał. nr Y)
-    na okoliczność: [co wykazuje]
-  • [Kolejny dowód]
-    na okoliczność: [...]
-Skutek prawny: [co Sąd winien ustalić/zasądzić]
-Koszt odpowiedzi: [co musi złożyć/wykazać pozwany]
-
-Teza 2: [...]
-[...]
-══════════════════════════════════════════════════════
-```
-
-⛔ ZAKAZ: brak sekcji TEZY DOWODOWE = ⬛ LUKA krytyczna — nie generuj .docx.
-⛔ ZAKAZ: teza bez podstawy prawnej = twierdzenie poziom D.
-⛔ ZAKAZ: dowód bez "na okoliczność" = dowód nieaktywny procesowo.
+⛔ ZAKAZ: brak wykazu dowodów = ⬛ LUKA krytyczna — nie generuj .docx.
+⛔ ZAKAZ: teza bez podstawy prawnej w uzasadnieniu = twierdzenie poziom D.
+⛔ ZAKAZ: dowód bez wskazanych faktów = dowód nieaktywny procesowo.
 
 ### SZ-ARCH-4: Wywołanie modułów do W2
 

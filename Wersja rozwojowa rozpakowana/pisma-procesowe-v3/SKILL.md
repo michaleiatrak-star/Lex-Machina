@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.87"
+version: "5.88"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -630,18 +630,18 @@ KROK MT: Macierz Dowód × Teza (⛔ OBOWIĄZKOWE gdy ≥2 dowody i ≥2 tezy)
      Tworzenie macierzy w W2 = błąd architektoniczny: pismo redagowane
      bez wiedzy o lukach i wielofunkcyjności dowodów.
 
-  ⛔ WBUDOWANIE W PISMO: tabela D×T z MT4 WCHODZI do treści pisma
-     jako osobna sekcja (przed lub po uzasadnieniu, zależnie od konwencji sądu).
-     Macierz nie jest tylko krokiem wewnętrznym — jest widoczna dla sądu,
-     bo art. 227 i 232 k.p.c. wymagają wskazania jakie fakty mają być wykazane
-     jakim dowodem. Wnioski dowodowe formułowane są PER TEZA (nie jako lista en bloc).
+  ⛔ WBUDOWANIE W PISMO: tabela D×T z MT4 wchodzi do pisma jako wykaz
+     "WNIOSKI DOWODOWE" (MOD-DOWODY D10), a nie obok niego: to jedna sekcja.
+     Strona oznacza dowód i fakty, które ma on wykazać (art. 235¹ k.p.c.).
+     Jeden dowód = jedna pozycja ze wszystkimi faktami; bez listy en bloc
+     („na okoliczność faktów z pozwu”) i bez powtarzania dowodu przy każdej tezie.
 
   ⛔ FORMAT SĄDOWY — ZAKAZ SYMBOLI:
      Tabela w piśmie procesowym NIE używa symboli wewnętrznych (●●●, ★, [K], [W], RK).
      Te oznaczenia służą wyłącznie wewnętrznemu pipeline'owi (MT1–MT5).
      Tabela dla sędziego ma WYŁĄCZNIE kolumny czytelne dla prawnika:
-       Lp. | Dowód (nazwa i opis) | Lokalizacja w aktach (str./zał./godz.) |
-       Roszczenie (T1/T2/... lub pełna nazwa) | Na okoliczność (opis faktów)
+       Lp. | Dowód (nazwa, data, str./zał./godz.) | Fakty, które ma wykazać |
+       Część uzasadnienia
      Dla dokumentów z protokołu: obowiązkowe wskazanie strony protokołu i godziny.
      Dla załączników: numer załącznika.
      Klasyfikacje wewnętrzne (siła dowodu, ryzyka krzyżowe) — tylko do użytku
