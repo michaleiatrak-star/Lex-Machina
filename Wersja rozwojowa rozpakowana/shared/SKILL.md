@@ -1,6 +1,6 @@
 ---
 name: shared
-version: "3.102.8"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+version: "3.102.9"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
                   # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
                   # dla każdego narzędzia porównującego liczbowo. Wykryte
                   # testem T12 (check_wersje_changelog.py), 2026-08-20z.
@@ -49,7 +49,8 @@ limitations:
 required_modules: []
   # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
 changelog: |
-  Wersja bieżąca: 3.102.8 (2027-01-01): PNP-19: fakty do rozliczenia (zastrzeżenie, przyznanie, odmowa, zaniechanie): wykorzystać, ujawnić i odeprzeć albo świadomie pominąć; odmowa mediacji we wniosku o koszty
+  Wersja bieżąca: 3.102.9 (2027-01-01): Sądy powszechne: urzędowy interfejs Portalu Orzeczeń jako pierwszy kanał (bez kodu z obrazka)
+  3.102.8 (2027-01-01): PNP-19: fakty do rozliczenia (zastrzeżenie, przyznanie, odmowa, zaniechanie): wykorzystać, ujawnić i odeprzeć albo świadomie pominąć; odmowa mediacji we wniosku o koszty
   3.102.7 (2027-01-01): R-24: zarzut niezgłoszonego świadczenia dopiero po sprawdzeniu przesłanek, w żądaniu ewentualnym przy jego założeniu; próba: 12 fałszywych zarzutów → 0
   3.102.6 (2027-01-01): Jeden wykaz wniosków dowodowych zamiast tez powtarzanych na końcu pisma (PNP-16); wyrok częściowy tylko przy dłuższym postępowaniu dowodowym; źródło stopy i kursu; oznaczenie obu stron jednakowe. Próba przed/po na dwóch pozwach, ocena w ciemno
   3.102.5 (2026-12-30): kalkulatory: odsetki za zwłokę (podatki, ZUS), umowy handlowe sprzed 2020, limit stopy umownej, alimenty (wpłata przed terminem i ze wskazaniem raty, termin w dzień wolny), kwoty ogłaszane okresowo (ELI, NBP 2026-12-30)
@@ -62,7 +63,6 @@ changelog: |
   3.100.1 (2026-12-26): shared/tools/zgodnosc_pliku.py: kolumna tabeli „Załącznik” nie jest spisem załączników (zgodny plik był odrzucany: „w projekcie 7, w pliku 0”)
   3.100.0 (2026-12-25): drugi i trzeci przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
   3.99.99 (2026-12-25): zgodnosc_pliku.py: spis załączników pod nagłówkiem markdown (## ZAŁĄCZNIKI) liczony; zgodny plik nie jest odrzucany
-  3.99.98 (2026-12-24): Moduł dziedzinowy innego kraju: ścieżka dr-NN prowadzi do dziedziny o tym samym numerze w pakiecie wybranego kraju, brak odpowiednika oznacza „nie dotyczy”
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

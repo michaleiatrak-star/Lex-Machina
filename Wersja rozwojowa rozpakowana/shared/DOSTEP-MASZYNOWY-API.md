@@ -487,7 +487,21 @@ pola `sygnatura_sprawy` z sygnaturą pytaną kontrola potwierdzi orzeczenie,
 którego nie ma (V-SYG-0.4).
 ⚠️ Podwójna spacja w sygnaturze → 0 trafień. Normalizuj **przed** zapytaniem.
 
-### ⭐ Sądy powszechne — GET po sygnaturze (zmierzone 2026-09-13)
+### ⭐ Sądy powszechne — urzędowy interfejs Portalu Orzeczeń (zmierzone 2027-01-01): PIERWSZY KANAŁ
+
+`https://apiorzeczenia.wroclaw.sa.gov.pl/ncourt-api` (XML, bez klucza i bez kodu z obrazka) — ten sam zbiór i te same
+`docId` co portal (460 908 orzeczeń). ⛔ Nagłówek `Accept: application/xml` daje 406; wysyłaj `*/*`. Jedno zapytanie naraz.
+
+| Co | Adres |
+|---|---|
+| wykaz po sygnaturze | `/judgements?limit=100&offset=0&signature=I%20C%20448%2F24` (porównaj pole `signature`: zwraca też sygnatury podobne) |
+| nowe i zmienione | `/judgements?limit=500&offset=0&publicationDateFrom=RRRR-MM-DD` · `lastUpdateFrom=` · data orzeczenia: `dateFrom=`, `dateTo=` |
+| tekst | `/judgement/content?id={docId}` |
+| skład, hasła, podstawa prawna | `/judgement/details?id={docId}` |
+
+Nie szuka po frazie (to robi portal). W piśmie powołuj link portalu `https://orzeczenia.ms.gov.pl/content/$N/{docId}`.
+
+### Sądy powszechne zapasowo — strona portalu, GET po sygnaturze (zmierzone 2026-09-13)
 
 Portal Orzeczeń odpytuje się bez sesji, po zakodowaniu kontekstu Tapestry
 (spacja → `$0020`, `/` → `$002f`):
