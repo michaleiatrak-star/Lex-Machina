@@ -148,7 +148,7 @@ PP-5 Szkic odpowiedzi w stylu przeciwnika z PP-0 (5–8 akapitów) i najwyżej 1
 PP-6 Słabości przeciwnika z jego praktyki (art. 210 § 2 i 230 k.p.c., sprzeczności, przemilczenia) — dla strony.
 PP-7 Czego przeciwnik nie odeprze (3–5 punktów z cytatem). PP-8 Odbiór autora i jak przeciwnik go wykorzysta.
 
-### 3.4 Reguły wspólne R-1…R-23 (F-245, F-246, F-247, F-249)
+### 3.4 Reguły wspólne R-1…R-24 (F-245, F-246, F-247, F-249)
 
 Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie z zakresu prawa pracy (dwie rundy recenzji):
 
@@ -177,6 +177,7 @@ Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie
 | R-21 | Uwaga to wada ze skutkiem: przy każdej podaj cytat z pisma, wagę i to, co z niej wyniknie w sprawie (wezwanie, oddalenie, argument przeciwnika). Inny równie dobry sposób napisania tego samego nie jest uwagą. Liczby uwag nie dopełniaj: limit jest górny, zero to dopuszczalny wynik. Znaczniki etapu (WERYFIKACJA W3, pole ⬛ konieczne formalnie, brak podpisu projektu) nie są wadą. | Sędziowie z poleceniem „do 6 wad” dopełniali listę uwagami bez skutku i odejmowali punkty za prawidłowe znaczniki (pomiar 2026-12-27). |
 | R-22 | Zarzut oparty na przepisie, którego nie ma w piśmie: najpierw odczytaj przepis w źródle urzędowym na dzień przeglądu. Uchylony, nieistniejący albo nieodczytany = zarzutu nie stawiasz; możesz wpisać „DO SPRAWDZENIA” bez wagi. | Dwie recenzje wytknęły czterem pozwom brak oświadczenia wymaganego przez uchylony przepis (pomiar 2026-12-27). |
 | R-23 | Kontrola własnych uwag przed oddaniem raportu: do każdej wróć do pisma i akt; usuń tę, którą pismo rozwiązuje w innym miejscu, która powtarza wcześniejszą albo jest niezgodna z aktami. | Druga instancja oddaliła 9 z 81 zarzutów jako rozwiązane w innym miejscu pisma albo kwestię stylu (pomiar 2026-12-27). |
+| R-24 | Zarzut, że pismo nie żąda świadczenia albo nie korzysta z przepisu: najpierw sprawdź każdą przesłankę tego przepisu na faktach sprawy. Przy żądaniu ewentualnym sprawdzasz ją przy jego założeniu razem z tym, co musi być prawdą, żeby sąd to założenie przyjął; założenie może przesłankę wykluczać. Niespełniona = zarzutu nie ma. | Dwóch z trzech sędziów żądało w wariancie ewentualnym odsetek, których wierzyciel w tym wariancie nie ma; po dodaniu reguły 12 takich zarzutów → 0 (pomiar 2027-01-01). |
 
 ---
 
