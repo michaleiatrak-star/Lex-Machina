@@ -16,3 +16,9 @@
 - PL-03, PL-04, PL-07 i K-07 uruchomiono ponownie, bo pierwsze próby przerwano w trakcie (zatrzymanie pracy albo brak pamięci maszyny testowej). Liczy się pierwsza pełna odpowiedź.
 - Bazy orzeczeń i wyszukiwarka internetowa były niedostępne w obu konfiguracjach.
 - Koszt czatu liczony po stawce 5-minutowej zapisu pamięci podręcznej, bez wcześniejszego wczytania skilli.
+
+## Drugi przebieg, po poprawkach
+- Aplikację w wersji przed wydaniem 0.2.137 uruchomiono na tych samych 14 kazusach, każdy w nowej sprawie. K-06 i K-07 uruchomiono ponownie, bo za pierwszym razem program nie zdążył wystartować.
+- Dwóch nowych sędziów-modeli oceniło odpowiedzi obu wersji według klucza, bez informacji, która to wersja. Dzięki temu porównanie 0.2.136 z wersją po poprawkach używa jednej miary.
+- Nowi sędziowie są surowsi od pierwszych. Wynik bezwzględny zależy więc od sędziego, a miarodajna jest tylko różnica w obrębie jednej pary ocen.
+- Sędziowie wypisali też błędy prawne i wady formy. To ich wskazania, nie wynik osobnej kontroli w ELI.

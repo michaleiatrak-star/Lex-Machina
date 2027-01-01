@@ -150,7 +150,7 @@ WARIANT — ZBĘDNOŚĆ (fakt już udowodniony):
    na tę samą okoliczność nie służy wyjaśnieniu sprawy (art. 227 KPC)."
 
 OBRONA:
-  → Dla każdego dowodu wstaw w D4 (sekcja "Na dowód"):
+  → Dla każdego dowodu wstaw w wykazie "WNIOSKI DOWODOWE" (D10):
     "na okoliczność: [konkretna przesłanka przepisu art. X §Y]"
     → Bez powiązania dowód–przesłanka sąd może go oddalić jako nieistotny.
   → Jeśli fakt jest sporny → podnieś że jest sporny i wymaga udowodnienia.

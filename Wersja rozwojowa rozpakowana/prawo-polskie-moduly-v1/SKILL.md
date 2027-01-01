@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-moduly-v1
-version: "1.34"
+version: "1.35"
 type: library
 entrypoint: SKILL.md
 compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"
@@ -9,7 +9,8 @@ dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.34 (2026-12-30): Przeglad ELI 2026-12-30: 2026/1785, 1790, 1791, 1797, 1799, 1801 (SIGIIF, CRBR, progi ESG, zabytki od 2028); UPol 2026/1781; daty zmian z obu zrodel ELI
+  Wersja bieżąca: 1.35 (2027-01-01): Jeden wykaz wniosków dowodowych zamiast tez powtarzanych na końcu pisma (PNP-16); wyrok częściowy tylko przy dłuższym postępowaniu dowodowym; źródło stopy i kursu; oznaczenie obu stron jednakowe. Próba przed/po na dwóch pozwach, ocena w ciemno
+  1.34 (2026-12-30): Przeglad ELI 2026-12-30: 2026/1785, 1790, 1791, 1797, 1799, 1801 (SIGIIF, CRBR, progi ESG, zabytki od 2028); UPol 2026/1781; daty zmian z obu zrodel ELI
   1.33 (2026-12-30): kalkulatory: odsetki za zwłokę (podatki, ZUS), umowy handlowe sprzed 2020, limit stopy umownej, alimenty (wpłata przed terminem i ze wskazaniem raty, termin w dzień wolny), kwoty ogłaszane okresowo (ELI, NBP 2026-12-30)
   1.32 (2026-12-29): Przegląd ELI 2026-12-29: 2026/846 (KKS), 2026/1669 (UKAS, PrBank) i 2026/1746 w mocy od 2026-12-26; 2026/1775 (KW, UWL, opłata skarbowa), 2026/1780 (PrEn), t.j. PrStow 2026/1772
   1.31 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
@@ -22,7 +23,6 @@ changelog: |
   1.24 (2026-12-27): SPA-sprzeciw: reguły układania zarzutów SPA-1…SPA-6 (zarzut do każdej części żądania, zarzuty ewentualne bez przyznania, fakty sporne, przedawnienie od rodzaju umowy, wykazany termin; KC, KPC; ELI 2026-12-27)
   1.23 (2026-12-27): ZADANIA-UBOCZNE: wymagalność każdego roszczenia, dokument w posiadaniu pozwanego, zarzuty przeciwnika uprzedzane w pozwie, termin 60 dni zamiast umownego (KC, KPC, UTH; ELI 2026-12-27)
   1.18 (2026-12-27): Sprzeciw od nakazu zapłaty: koncentracja dowodów przedsiębiorcy w sporze z konsumentem (art. 458¹⁴–458¹⁵ KPC), stwierdzenie utraty mocy nakazu (art. 505 § 3); najem komercyjny w interesie wynajmującego: podstawy KC, KPC, KRO
-  1.17 (2026-12-26): MOD-FAKTY: założenie zamiast pustego pola przy poleceniu „przyjmij założenia”; ZADANIA-UBOCZNE: art. 5 UTH a status wierzyciela
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`.

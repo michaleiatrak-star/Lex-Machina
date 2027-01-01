@@ -1,5 +1,8 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.90 (2027-01-01): PNP-17 i PNP-18: dowody, o których akta tylko wspominają, oraz wnioski pierwszego pisma i trybu (wysłuchanie na rozprawie, biegły w postępowaniu uproszczonym, opinia prywatna, świadek czynności)
+- 5.89 (2027-01-01): R-24: zarzut niezgłoszonego świadczenia dopiero po sprawdzeniu przesłanek, w żądaniu ewentualnym przy jego założeniu; próba: 12 fałszywych zarzutów → 0
+- 5.88 (2027-01-01): Jeden wykaz wniosków dowodowych zamiast tez powtarzanych na końcu pisma (PNP-16); wyrok częściowy tylko przy dłuższym postępowaniu dowodowym; źródło stopy i kursu; oznaczenie obu stron jednakowe. Próba przed/po na dwóch pozwach, ocena w ciemno
 - 5.87 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
 - 5.86 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
 - 5.85 (2026-12-29): Wymogi formalne każdego pisma: macierz § 2b (środki zaskarżenia KPC/PPSA/KPK, komornik, urzędy, organy podatkowe, wypowiedzenie umowy o pracę), ELI 2026-12-29

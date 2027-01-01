@@ -7,15 +7,30 @@ w katalogu nazwanym datą jego przeprowadzenia.
 
 | Data | Środowisko | Bank | Kazusów | Przebiegów | Najlepszy wynik | Katalog |
 |---|---|---|---|---|---|---|
+| 2026-12-31 | Claude: aplikacja po poprawkach (przed 0.2.137) i 0.2.136 | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 2 | **79,5 / 100 — aplikacja po poprawkach**; 78,8 — 0.2.136 (ci sami sędziowie, surowsi niż w wierszu niżej) | [`2026-12-31-kazusy/`](2026-12-31-kazusy/WYNIKI.md) |
+| 2026-12-31 | Claude: aplikacja po poprawkach (przed 0.2.137) i 0.2.136 | [LawBenchmark 02](https://github.com/apiotrowski-afk/lawbenchmark) Adama Piotrowskiego (LexAlpha Lab) | 10 pytań, w tym 6 z pułapką | 2 | **90,4% — aplikacja po poprawkach**; 85,9% — 0.2.136 (ci sami sędziowie) | [`2026-12-31-lawbenchmark-02/`](2026-12-31-lawbenchmark-02/WYNIKI.md) |
 | 2026-12-31 | Claude: skille w czacie i aplikacja 0.2.136 | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 2 | **86,6 / 100 — aplikacja**; 81,0 — skille w czacie (ściśle według klucza) | [`2026-12-31-kazusy/`](2026-12-31-kazusy/) |
 | 2026-12-31 | Claude: skille w czacie i aplikacja 0.2.136 | [LawBenchmark 02](https://github.com/apiotrowski-afk/lawbenchmark) Adama Piotrowskiego (LexAlpha Lab) | 10 pytań, w tym 6 z pułapką | 2 | **87,9% — aplikacja**; 84,9% — skille w czacie | [`2026-12-31-lawbenchmark-02/`](2026-12-31-lawbenchmark-02/WYNIKI.md) |
 | 2026-09-15 | **ChatGPT — GPT-5.6 Sol** | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 4 | **9,34 / 10 — Medium ze skillami** | [`2026-09-15/`](2026-09-15/) |
 | 2026-09-08 | Claude | Kazusy wieloaspektowe (7 międzynarodowych + 7 polskich) | 14 | 7 | 9,5 / 10 — Opus 5 ze skillami v3.41 | [`2026-09-08/`](2026-09-08/) |
 
+Wyniki z różnych wierszy porównuj tylko wtedy, gdy oceniali je ci sami sędziowie.
+
 Benchmarki OCR: [`2026-12-30`](2026-12-30-ocr-silniki/WYNIKI.md) (silniki i trudne strony),
 [`2026-10-18`](2026-10-18-ocr-zgiecia/WYNIKI.md) (zgięcia).
 
 ## LawBenchmark 02 — 2026-12-31
+
+### Po poprawkach
+
+| Konfiguracja | Blok A (poprawność) | Blok B (użyteczność) | Fałszywe twierdzenie o źródle | Czas 10 pytań | Koszt |
+|---|---:|---:|---:|---:|---:|
+| Aplikacja 0.2.136 | 85,9% | 97% | 1 z 10 | 830 s | 9,53 USD |
+| Aplikacja po poprawkach | **90,4%** | 97% | 2 z 10 | 1294 s | 12,88 USD |
+
+Obie wersje ocenili ci sami dwaj sędziowie, a powołania sprawdzono w ELI. Poprawność wzrosła, ale fałszywe twierdzenie o źródle wystąpiło w dwóch odpowiedziach zamiast w jednej, a test trwał dłużej i kosztował więcej.
+
+### Pierwszy przebieg
 
 | Konfiguracja | Blok A (poprawność) | Blok B (użyteczność) | Fałszywe twierdzenie o źródle | Czas 10 pytań | Koszt |
 |---|---:|---:|---:|---:|---:|

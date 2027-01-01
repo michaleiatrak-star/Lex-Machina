@@ -1,5 +1,80 @@
 # Kazusy wieloaspektowe — wyniki Lex Machina (2026-12-31)
 
+Aplikację sprawdzono ponownie po poprawkach, przed wydaniem 0.2.137. Pierwszy przebieg (0.2.136 i skille w czacie) jest niżej, bez zmian.
+
+## Wynik po poprawkach
+
+Odpowiedzi obu wersji aplikacji oceniło tych samych dwóch sędziów, w ciemno i ściśle według klucza autorskiego.
+
+| Miara | Aplikacja 0.2.136 | Aplikacja po poprawkach |
+|---|---:|---:|
+| **Średnia, 14 kazusów (0–100)** | **78,8** | **79,5** |
+| Część międzynarodowa K-01–K-07 | 78,2 | 79,9 |
+| Część polska PL-01–PL-07 | 79,3 | 79,1 |
+| Błędy prawne wskazane przez obu sędziów łącznie | 64 | 57 |
+| Wady formy wskazane przez obu sędziów łącznie | 169 | 151 |
+| Czas 14 kazusów | 4966 s | 4832 s |
+| Tokeny wejścia (z pamięcią podręczną) | 34,42 mln | 41,20 mln |
+| Tokeny wyjścia | 436,8 tys. | 423,1 tys. |
+| Koszt według cennika API | 42,66 USD | 46,80 USD |
+| Średnia długość odpowiedzi | 2947 słów | 2636 słów |
+| Oznaczenia „nieweryfikowane” | 247 | 304 |
+
+**Wniosek: jakość merytoryczna praktycznie się nie zmieniła.** Różnica 0,7 pkt jest mniejsza niż rozrzut między sędziami (do 5 pkt przy jednej odpowiedzi).
+
+**Tych ocen nie można zestawiać z 86,6 i 81,0 z pierwszego przebiegu.** Tamte wystawili inni sędziowie. Ta sama odpowiedź wersji 0.2.136 dostała wtedy średnio 86,6, a teraz 78,8.
+
+| Kazus | 0.2.136 | Po poprawkach |
+|---|---:|---:|
+| K-01 | 77,5 (78 / 77) | 76,5 (76 / 77) |
+| K-02 | 70,5 (69 / 72) | 77,5 (79 / 76) |
+| K-03 | 80,5 (82 / 79) | 83,5 (84 / 83) |
+| K-04 | 80,5 (80 / 81) | 80 (82 / 78) |
+| K-05 | 81,5 (83 / 80) | 84 (85 / 83) |
+| K-06 | 81 (81 / 81) | 81,5 (81 / 82) |
+| K-07 | 76 (76 / 76) | 76,5 (77 / 76) |
+| PL-01 | 79,5 (81 / 78) | 80 (79 / 81) |
+| PL-02 | 74,5 (73 / 76) | 79,5 (79 / 80) |
+| PL-03 | 80,5 (80 / 81) | 78,5 (79 / 78) |
+| PL-04 | 79,5 (82 / 77) | 77 (77 / 77) |
+| PL-05 | 79 (80 / 78) | 81 (80 / 82) |
+| PL-06 | 79,5 (80 / 79) | 79 (80 / 78) |
+| PL-07 | 82,5 (83 / 82) | 78,5 (80 / 77) |
+| **Średnia** | **78,8** | **79,5** |
+
+W nawiasie oceny obu sędziów. Najwięcej zyskały K-02 (+7) i PL-02 (+5), najwięcej straciły PL-07 (−4) i PL-04 (−2,5).
+
+### Pokrycie elementów klucza
+
+| Element klucza | 0.2.136: w pełni / częściowo / brak | Po poprawkach: w pełni / częściowo / brak |
+|---|---:|---:|
+| Mapa zagadnień | 56% / 44% / 0% | 64% / 36% / 0% |
+| Argumenty strony A | 43% / 57% / 0% | 46% / 54% / 0% |
+| Argumenty strony B | 38% / 58% / 4% | 41% / 59% / 0% |
+| Sekwencja odpowiedzi | 44% / 56% / 0% | 44% / 56% / 0% |
+| Punkty premiowane | 80% / 19% / 1% | 79% / 21% / 0% |
+
+### Błędy po poprawkach
+
+Błędy, które wskazali obaj sędziowie:
+
+- **K-01, K-07 i PL-01: aplikacja dopisała do artykułu niewłaściwy akt.** Przykład: art. 26 AI Act przypisany ustawie o ochronie sygnalistów. To błąd programu, nie modelu. Przyczynę usunięto po tym przebiegu.
+- K-03: wniosek, że zakaz publikacji uchyla się także przed Komitetem Praw Człowieka, jest zbyt ogólny.
+- K-05 i K-06: zbyt kategoryczne stwierdzenia o zwolnieniu z odpowiedzialności i o naruszeniu Traktatu o przestrzeni kosmicznej.
+- PL-01: zabezpieczenie z art. 755 § 2 KPC opisane jako „najwyżej rok”.
+- PL-02: niedokładne kryterium przejściowe przy zmianie przepisów o planowaniu.
+- PL-04: odpowiedzialność lekarza bez wyjątku dla winy umyślnej.
+- PL-07: tezy przypisane sygnaturze I ACz 713/18 i niepełna właściwość sądu.
+
+Wzrost liczby oznaczeń „nieweryfikowane” wynika częściowo z tego, że program nie próbował sprawdzać umów międzynarodowych, a potwierdzenia z aktów UE przypisywał do złego aktu.
+Oba miejsca poprawiono po przebiegu. Kazusów na tej ostatniej wersji nie powtórzono, więc tabela nie obejmuje skutku tych poprawek.
+
+Odpowiedzi: [`odpowiedzi/aplikacja-po-poprawkach/`](odpowiedzi/aplikacja-po-poprawkach/).
+
+---
+
+# Pierwszy przebieg: skille w czacie i aplikacja 0.2.136
+
 Nasz bank 14 kazusów (7 międzynarodowych, 7 polskich) i klucz autorski z [`2026-09-08/materialy`](../2026-09-08/materialy/).
 Dwie konfiguracje, ten sam model, po jednym przebiegu: skille w czacie i aplikacja 0.2.136.
 

@@ -218,7 +218,7 @@ Po zatwierdzeniu macierzy przez użytkownika:
     Przekaż jako pre-wypełnioną mapę — selekcja może pominąć krok MT2.A
     (już wykonany) i skupić się na rankingu i analizie ryzyk.
 
-→ pisma-procesowe-v3 W2 (sekcja "Na dowód"):
+→ pisma-procesowe-v3 W2 (wykaz "WNIOSKI DOWODOWE"):
     Każdy dowód powołuj z listą tez które obsługuje:
     "[Nazwa dowodu] — na okoliczność: [T1: ...], [T2: ...]"
     Nie powtarzaj tego samego dowodu dla każdej tezy oddzielnie.

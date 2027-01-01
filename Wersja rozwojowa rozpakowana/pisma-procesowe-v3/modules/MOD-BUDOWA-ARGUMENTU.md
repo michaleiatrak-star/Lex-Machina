@@ -34,7 +34,7 @@ Per każdy blok uzasadnienia (roszczenie / teza główna):
 [2] DOWÓD
     Natychmiastowe powołanie dowodu (kl. A/B wg MOD-DOWODY D1).
     Reguła: powołanie musi być BEZPOŚREDNIO po fakcie — nie na końcu pisma.
-    Wzorzec: "(Dowód: [nazwa] — [lokalizacja], na okoliczność: [co wykazuje])"
+    Wzorzec: "([zał. nr / nazwa skrócona], [lokalizacja])"; fakty do wykazania są w wykazie dowodów (PNP-16)
     ⚠️ Fakt bez dowodu = poziom D — najsłabszy możliwy.
 
 [3] PODSTAWA PRAWNA
@@ -138,7 +138,8 @@ PNP-1  JEDNO PIĘTRO. Jeden punkt żądań ma najwyżej jeden warunek („w razi
        Kaskada „a jeżeli sporne będzie także… – co do…” wychodzi z petitum. Zostaje jedna kwota: ta, która
        należy się przy wszystkich spornych zarzutach naraz. Pozostałe warianty podaj użytkownikowi poza pismem.
 PNP-2  BEZ USTĘPSTW NA ZAPAS. Pismo nie pisze, co odpadnie, gdy strona czegoś nie wykaże („nie należy się …”),
-       ani jak przeciwnik może naprawić swój błąd („potrącenie można ponowić po…”). Takie ustalenie jest ryzykiem
+       ani jak przeciwnik może naprawić swój błąd („potrącenie można ponowić po…”), ani zarzutu, którego przeciwnik nie
+       podniósł i którego akta nie zapowiadają („jeżeli pozwany twierdzi, że zapłacił więcej…”). Takie ustalenie jest ryzykiem
        i trafia do uwag dla użytkownika. Wyjątek: obowiązek ujawnienia z przepisu albo fakt, który przeciwnik już podniósł.
 PNP-3  STANOWISKO EWENTUALNE mówi, co strona dostaje także wtedy, a nie co traci. Kwotę, do której sąd ma obniżyć
        karę albo inne świadczenie, podaj z rachunkiem w uzasadnieniu, nie jako osobną propozycję w petitum. Miara musi
@@ -150,12 +151,14 @@ PNP-5  POPRAWKA NIE DOKŁADA PIĘTRA. Uwagę recenzenta wprowadzasz przez zmian�
        kolejnego warunku, wariantu kwoty albo zastrzeżenia wymaga usunięcia czegoś o podobnej długości.
 PNP-6  WŁASNYCH DOKUMENTÓW NIE PODWAŻAJ. Numer z akt, który w odczytanym rejestrze należy do innego podmiotu, albo numer
        ze złą cyfrą kontrolną: w oznaczeniu strony zostaje pole do uzupełnienia, a rozbieżność trafia do uwag dla
-       użytkownika. Pismo nie twierdzi, że umowa albo faktura strony zawiera błąd, chyba że przeciwnik już to
+       użytkownika. Obie strony oznaczasz tak samo: numer potwierdzony wpisujesz, niepotwierdzony zastępujesz polem także
+       u przeciwnika, nie pomijasz go po cichu. Pismo nie twierdzi, że umowa albo faktura strony zawiera błąd, chyba że przeciwnik już to
        podniósł, błąd jest zarzutem strony albo przepis każe go ujawnić.
 PNP-7  KAŻDA KWOTA ŻĄDANIA MA TYTUŁ w petitum (reszta ceny, odsetki za wskazany okres, zwrot kosztów), a zapłatę lub
        jej brak wykazuje najpierw własny dokument strony (wyciąg z rachunku); pismo przeciwnika jest dowodem dodatkowym.
        Przy każdej kwocie, także ubocznej, ewentualnej i objętej wyrokiem częściowym, podaj dzień wymagalności
-       i odsetki z datą początkową.
+       i odsetki z datą początkową. Stopę i kurs podaj ze źródłem, z którego sąd je sprawdzi (obwieszczenie z datą
+       i pozycją, numer tabeli NBP), a gdy stopa zmienia się w okresie, podaj dzień zmiany.
 PNP-8  ARGUMENT PRZECIWNIKA W JEGO NAJMOCNIEJSZEJ WERSJI. Gdy pismo omawia niekorzystne postanowienie albo dokument,
        przytocz słowa, na których oprze się przeciwnik („ostateczne”, „łącznie”, „bez względu na…”), i odpowiedz
        na nie. Samo wspomnienie o rozbieżności, bez tych słów, wygląda na przemilczenie.
@@ -200,6 +203,43 @@ PNP-15 TABELA ZAMIAST WYLICZANKI. Tabela porządkuje fakty, gdy sąd ma je zesta
        e) kilku przeciwników o różnej roli: kto | czyn | podstawa.
        Komórki krótkie, każdy wiersz ze źródłem; stronę i cytat w każdej komórce porównaj z dokumentem. Tekst
        pod tabelą wyciąga wniosek i jej nie opowiada. Argument prawny i wykładnia zostają w tekście. Przy mniejszej liczbie pozycji tabeli nie ma.
+PNP-16 DOWÓD WSKAZANY RAZ. Każdy fakt ma dowód, ale pismo wymienia dowody tylko w dwóch rolach:
+       a) w uzasadnieniu: w nawiasie przy fakcie, skrótem z miejscem („zał. nr 3, wiadomość z 8 maja”); wiersz tabeli
+          z kolumną „dowód” już go wskazuje. Blok, który korzysta z faktu wykazanego wcześniej, odsyła do faktu i nie
+          wymienia dowodu ponownie. Nie dopisuj pod blokiem wiersza „Dowód:” z tym, co stoi w zdaniu, ani pod wywodem
+          czysto prawnym, rachunkiem i wnioskiem o koszty;
+       b) w jednym wykazie wniosków dowodowych: pozycja na dowód, wszystkie fakty, część uzasadnienia (MOD-DOWODY D10).
+       c) kontrola przed złożeniem wykazu, tylko robocza: przejdź tezy uzasadnienia po kolei i przy każdym fakcie, któremu
+          przeciwnik zaprzeczył albo może zaprzeczyć, wskaż dowód. Fakt, którego dokumenty nie rozstrzygają (zgodny zamiar
+          stron przy sprzecznych postanowieniach, przyczyna zdarzenia, treść ustaleń, umocowanie podpisującego), wymaga też
+          dowodu osobowego: świadka albo przesłuchania stron, z tym faktem wpisanym przy tej osobie. Znajdziesz tak luki,
+          których wykaz ułożony według dowodów nie pokazuje.
+       Osobnej sekcji „tezy dowodowe” powtarzającej tezy uzasadnienia nie ma. Skracasz powtórzenie, nie dowód: fakt
+       sporny bez dowodu przy sobie albo w tabeli, do której blok odsyła, to luka.
+PNP-17 WNIOSKI PIERWSZEGO PISMA I TRYBU. Zanim zamkniesz żądania i wnioski, ustal tryb sprawy i przeczytaj w źródle
+       przepisy, które wiążą wniosek z pierwszym pismem albo zmieniają w tym trybie dowody. W procesie co najmniej:
+       a) gdy strona chce rozprawy (świadkowie, przesłuchanie stron, spór o fakty): wprost wniosek o wysłuchanie jej na
+          rozprawie (art. 148[1] § 3 KPC). Rozpoznanie sprawy „także w nieobecności” strony to inny wniosek i go nie
+          zastępuje. Gdy wniosku świadomie nie ma, powód podaj użytkownikowi poza pismem;
+       b) biegły w postępowaniu uproszczonym: art. 505[7] KPC. Sąd może ocenić sprawę sam, a opinii droższej niż wartość
+          sporu co do zasady nie zasięga. Wniosek ewentualny, na wypadek zaprzeczenia konkretnemu faktowi, albo zdanie,
+          dlaczego opinia jest mimo to potrzebna;
+       c) opinia prywatna to dokument prywatny (art. 245 KPC): pismo opiera się też na dokumentach przeciwnika i zeznaniach
+          jej autora, i uprzedza zarzut, że sporządzono ją na zlecenie strony;
+       d) osoba, która wykonała opisaną w piśmie czynność (naprawa, odbiór, oględziny): wniosek o jej przesłuchanie z faktem
+          do wykazania albo powód, poza pismem, dlaczego strona jej nie wnosi.
+PNP-18 DOWODY, KTÓRE AKTA TYLKO WYMIENIAJĄ. Przed wykazem wniosków przejrzyj akta jeszcze raz pod jednym pytaniem:
+       o jakich dowodach wspominają, choć ich nie ma w dostarczonych plikach (faktury i potwierdzenia przelewu, umowa
+       z osobą trzecią, zdjęcia, nagranie, osoba podpisana pod dokumentem albo obecna przy zdarzeniu)?
+       a) dowód, którym strona dysponuje, a który wykazuje fakt sporny lepiej niż jej własne zestawienie lub kalkulacja:
+          powołaj go w piśmie i na liście załączników, a użytkownikowi podaj poza pismem, co ma dołączyć i gdzie akta
+          o tym mówią. Nie opisuj treści dokumentu, którego nie widziałeś. Dowód u przeciwnika albo osoby trzeciej:
+          wniosek o zobowiązanie do złożenia;
+       b) kwota sporna oparta tylko na własnym wyliczeniu strony: dokumenty źródłowe do każdej liczby, a gdy ocena wymaga
+          wiadomości specjalnych, wniosek o biegłego (co najmniej ewentualny);
+       c) załącznik, w którym strona sama napisała coś niezgodnego z pismem (inna data, godzina, kwota, wcześniejsze
+          zawyżone wezwanie): wyjaśnij to jednym zdaniem przy tym fakcie. Przeciwnik przeczyta załącznik w całości;
+       d) twierdzenie przeciwnika, że czegoś nie otrzymał albo nie dołączono: odpowiedz na nie wprost.
 ```
 
 ---
@@ -229,7 +269,7 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
 
-BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-15?
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-18?
   „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 

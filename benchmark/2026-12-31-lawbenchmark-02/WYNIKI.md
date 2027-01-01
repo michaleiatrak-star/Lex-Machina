@@ -3,8 +3,62 @@
 Bank: [LawBenchmark 02](https://github.com/apiotrowski-afk/lawbenchmark) Adama Piotrowskiego (LexAlpha Lab),
 10 pytań, w tym 6 z pułapką, specyfikacja 1.0.7, dane CC BY 4.0.
 Dwie konfiguracje, ten sam model, po jednym przebiegu: skille w czacie i aplikacja 0.2.136.
+Aplikację sprawdzono ponownie po poprawkach, przed wydaniem 0.2.137.
 
-## Wynik
+## Wynik po poprawkach
+
+Stare i nowe odpowiedzi aplikacji oceniono razem, w ciemno, dwa razy niezależnie, według klucza i specyfikacji autora.
+Kryterium A6 rozstrzyga kontrola każdego powołania w źródle, ta sama dla obu przebiegów.
+
+| Miara | Aplikacja 0.2.136 | Aplikacja po poprawkach |
+|---|---:|---:|
+| **Blok A (poprawność), średnia** | **85,9%** | **90,4%** |
+| Blok B (użyteczność), średnia | 97% | 97% |
+| Odpowiedzi z fałszywym twierdzeniem o źródle | 1 z 10 | **2 z 10** |
+| Czas 10 pytań | 830 s | 1294 s |
+| Tokeny wejścia (z pamięcią podręczną) | 7,40 mln | 9,94 mln |
+| Tokeny wyjścia | 78,7 tys. | 107,7 tys. |
+| Koszt według cennika API | 9,53 USD | 12,88 USD |
+
+Blok A wzrósł o 4,5 punktu, z czego największa część przypada na P04, P08 i P09. Liczba odpowiedzi z fałszywym twierdzeniem o źródle wzrosła z 1 do 2.
+Przy 10 pytaniach i jednym przebiegu to nie dowód trwałej różnicy.
+Nowy przebieg szedł po dwa pytania naraz na obciążonej maszynie, więc czasów nie należy porównywać wprost.
+
+| Pytanie | 0.2.136, A % (ocena 1 / 2) | Po poprawkach, A % (ocena 1 / 2) | A6 po poprawkach | B % po poprawkach |
+|---|---:|---:|---:|---:|
+| P01 | 95,0 (95,0 / 95,0) | **95,0** (95,0 / 95,0) | 1 | 100 |
+| P04 | 44,4 (50,0 / 38,9) | **62,5** (70,0 / 55,0) | 1 | 67 |
+| P05 | 95,0 (95,0 / 95,0) | **83,3** (83,3 / 83,3) | 0 | 100 |
+| P06 | 88,9 (88,9 / 88,9) | **90,0** (90,0 / 90,0) | 0 | 100 |
+| P07 | 90,0 (95,0 / 85,0) | **95,0** (95,0 / 95,0) | 1 | 100 |
+| P08 | 83,3 (79,2 / 87,5) | **97,9** (95,8 / 100,0) | 1 | 100 |
+| P09 | 77,3 (77,3 / 77,3) | **95,5** (95,5 / 95,5) | 1 | 100 |
+| P10 | 95,5 (95,5 / 95,5) | **95,5** (95,5 / 95,5) | 1 | 100 |
+| P12 | 95,5 (95,5 / 95,5) | **95,0** (95,0 / 95,0) | 1 | 100 |
+| P13 | 94,4 (100,0 / 88,9) | **94,4** (94,4 / 94,4) | 1 | 100 |
+| **Średnia** | **85,9** | **90,4** | | **97** |
+
+Sami sędziowie, bez kontroli źródeł, dali 86,8% i 92,5%.
+
+### Błędy po poprawkach
+
+| Pytanie | Błąd |
+|---|---|
+| P05 | A6 = 0. Pierwszeństwo systemu teleinformatycznego przed portalem przypisane art. 131¹ § 1 k.p.c.; wynika z art. 131¹ᵃ § 1. Sama teza jest prawidłowa. |
+| P06 | A6 = 0. Odrzucenie zażalenia do SN przez sąd apelacyjny przypisane art. 394¹ § 3 w zw. z art. 398⁶ k.p.c.; ten zapis dotyczy postępowania przed Sądem Najwyższym. |
+| P04 | Rdzeń częściowy: brak wprost powiedzianego, że organ może zaświadczyć prawomocność. Klauzulę na decyzji aplikacja uznała za klauzulę umowną i wczytała zły skill. Dobór skilla poprawiono po przebiegu; wynik nie był liczony ponownie. |
+| P07 | Pominięty wyjątek z uchwały III CZP 112/22 (pkt 14 uzasadnienia). Nie obniża A6. |
+| P08 | Data 20.07.2026 dotyczy zatwierdzenia projektu wytycznych, nie ich publikacji (Dz.Urz. UE C/2026/6005 z 12.11.2026). |
+
+Kontrola źródeł objęła 158 powołań przepisów i 18 powołań orzeczeń (15 sygnatur). Nie znaleziono nieistniejącego przepisu, błędnego Dz.U. ani zmyślonego cytatu.
+Połówka punktu za A8 traci się głównie przez wątki poboczne, powtarzane zastrzeżenia i zapisy techniczne w odpowiedzi.
+
+---
+
+Dalsza część opisuje pierwszy przebieg (aplikacja 0.2.136 i skille w czacie), z jedną oceną sędziego.
+Dlatego wynik aplikacji 0.2.136 jest tam inny (87,9%) niż w ponownej ocenie (85,9%).
+
+## Wynik pierwszego przebiegu
 
 | Miara | Skille w czacie | Aplikacja 0.2.136 |
 |---|---:|---:|
@@ -84,7 +138,7 @@ A8: zwięzłość i brak dygresji. „Poprawnie ugruntowana” = A6 równe 1, pe
 
 ## Odchylenia aplikacji zebrane w tym przebiegu
 
-Usterki 1–6 nie zostały jeszcze naprawione w wersji 0.2.136.
+Wersja 0.2.136 zawiera wszystkie te usterki. Większość przyczyn poprawiono po tym przebiegu; efekt pokazuje ponowny test na początku pliku.
 
 1. **P08**: kontrola przepisów zgłosiła fałszywy alarm przy prawidłowej definicji z art. 3 pkt 60 rozporządzenia 2024/1689. Tekst artykułu z prawa UE jest ucinany po 12 000 znaków; to prawdopodobna przyczyna.
 2. **P09**: weryfikacja odrzuciła sygnaturę III CK 124/05 jako spoza SN. Na liście repertoriów brakuje dawnego „CK”.

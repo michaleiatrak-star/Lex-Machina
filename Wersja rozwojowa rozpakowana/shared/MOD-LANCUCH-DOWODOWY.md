@@ -347,7 +347,7 @@ Tezę T-01 wykazują następujące ogniwa dowodowe:
   łącznie wykazują tezę T-01: [treść]. Każde z ogniw jest niezależnie
   weryfikowalne, a obalenie jednego nie eliminuje pozostałych.
 
-Na dowód powyższego powołuję:
+Wiersze wykazu "WNIOSKI DOWODOWE" (raz w piśmie, D10; przy fakcie tylko „(zał. nr X)”):
   1. [D-NNN opis] — zał. nr [X] — na okoliczność: [F-101]
   2. [D-NNN2 opis] — zał. nr [Y] — na okoliczność: [F-102]
   3. Zeznania świadka [imię] — na okoliczność: [F-103]
@@ -406,7 +406,7 @@ KROK ŁD-6 — ANTYCYPACJA ATAKU NA ŁAŃCUCH (D7 + ŁA):
 KROK ŁD-7 — FORMAT W PIŚMIE (§CZĘŚĆ III):
   Tezy główne: pełny schemat łańcucha (ogniwa numerowane + wniosek)
   Tezy poboczne: format skrócony
-  Sekcja "Na dowód": każde ogniwo z okolicznością
+  Wykaz "WNIOSKI DOWODOWE": każde ogniwo z okolicznością
 
 OUTPUT:
   ╔══════════════════════════════╗
@@ -429,7 +429,7 @@ OUTPUT:
 □ ŁD-5: scoring ★-★★★★★ ustalony? Tezy ★/★★ mają alternatywę?
 □ ŁD-6: antycypacja ŁA-1..ŁA-4 wstawiona do D7 per najsłabsze ogniwo?
 □ ŁD-7: pełny schemat łańcucha w piśmie dla tez głównych?
-□ Sekcja "Na dowód": każde ogniwo z przesłanką prawną (ad-X §Y)?
+□ Wykaz "WNIOSKI DOWODOWE": każde ogniwo z przesłanką prawną (ad-X §Y)?
 □ Triangulacja P+: ≥2 niezależne źródła dla ogniw kl. C/D?
 Którykolwiek = NIE → wróć do brakującego kroku.
 ```
