@@ -246,6 +246,8 @@ PNP-18 DOWODY, KTÓRE AKTA TYLKO WYMIENIAJĄ. Przed wykazem wniosków przejrzyj 
        c) załącznik, w którym strona sama napisała coś niezgodnego z pismem (inna data, godzina, kwota, wcześniejsze
           zawyżone wezwanie): wyjaśnij to jednym zdaniem przy tym fakcie. Przeciwnik przeczyta załącznik w całości;
        d) twierdzenie przeciwnika, że czegoś nie otrzymał albo nie dołączono: odpowiedz na nie wprost.
+       e) każdy fakt z dokumentów, który powiększa albo uzasadnia kwotę ocenną (pobyt w szpitalu, operacja, czas
+          ograniczeń, rokowania), stoi w uzasadnieniu tej kwoty z liczbą dni lub datami, nie tylko w opisie zdarzenia.
 PNP-19 FAKTY DO ROZLICZENIA. Czytając każdy dokument, wypisz z numerem (FR-1, FR-2…) cztery rodzaje faktów, które
        mogą zmienić wynik, moc dowodu albo koszty:
        ZASTRZEŻENIE (autor ogranicza własne oświadczenie: czego nie sprawdził, czego ono nie obejmuje), PRZYZNANIE
@@ -265,6 +267,18 @@ PNP-19 FAKTY DO ROZLICZENIA. Czytając każdy dokument, wypisz z numerem (FR-1, 
        Z projektem podaj poza pismem tabelę „Rozliczenie faktów z dokumentów”: numer | sposób (a, b, c) | miejsce w piśmie
        albo powód. Numery FR nie stoją w treści pisma. Zdanie nieczytelne albo zasłonięte przez anonimizację: nie zgaduj,
        poproś użytkownika o odczytanie go w oryginale.
+PNP-20 WSZYSTKIE FAKTY DO MACIERZY. Zanim powstanie projekt, każde zdanie akt niosące fakt (data, okres, kwota, osoba,
+       stan, oświadczenie, żądanie, dowód) ma wiersz w macierzy; drobny szczegół też. Gdy aplikacja podała macierz
+       i listy „Fakty z macierzy przypisane do żądań” oraz „Zdania dokumentów bez opisanego faktu”, użyj ich. Na czacie
+       zrób je sam, przed projektem, i pokaż poza pismem:
+       a) SPRZECZNOŚCI: porównaj tę samą okoliczność (data zdarzenia, kwota, liczba, termin, tożsamość) we wszystkich
+          dokumentach, także gdy stoi przy innym temacie (data wypadku w decyzji o odszkodowaniu). Przy każdej
+          zapisz, która wersja ma mocniejszy dowód i czyj to błąd. Pismo podaje wersję prawidłową z dowodem i nazywa
+          błąd przeciwnika; błąd własnego dokumentu strony wyjaśnia;
+       b) FAKTY DO ŻĄDAŃ: pod każdym żądaniem i zarzutem wypisz fakty za i przeciw. Fakt, który do niczego nie pasuje,
+          sprawdź drugi raz;
+       c) po napisaniu projektu sprawdź z tą listą, czy każdy fakt, bez którego żądanie albo jego wysokość traci
+          uzasadnienie, stoi przy tym żądaniu. Brakujący dopisz jednym zdaniem, bez powtarzania opisu zdarzeń.
 ```
 
 ---

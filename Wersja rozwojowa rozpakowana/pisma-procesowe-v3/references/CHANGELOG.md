@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.93 (2027-01-01): PNP-20 i PNP-18 e): wszystkie fakty z akt w macierzy, sprzeczności między dokumentami, fakty przypisane do żądań, kwota ocenna uzasadniona liczbą dni i datami
 - 5.92 (2027-01-01): PNP-3: stanowisko ewentualne obowiązkowe, gdy od spornej tezy zależy kwota
 - 5.91 (2027-01-01): PNP-19: fakty do rozliczenia (zastrzeżenie, przyznanie, odmowa, zaniechanie): wykorzystać, ujawnić i odeprzeć albo świadomie pominąć; odmowa mediacji we wniosku o koszty
 - 5.90 (2027-01-01): PNP-17 i PNP-18: dowody, o których akta tylko wspominają, oraz wnioski pierwszego pisma i trybu (wysłuchanie na rozprawie, biegły w postępowaniu uproszczonym, opinia prywatna, świadek czynności)
