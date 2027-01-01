@@ -1,6 +1,6 @@
 # mod-ustawa-kluczowe-inwestycje-infrastrukturalne
 
-**Akt:** UKII (ustawa z dnia 19 listopada 2026 r. o usprawnieniu procesu inwestycyjnego w zakresie kluczowych inwestycji infrastrukturalnych) — akt pierwotny, bez t.j.: Dz.U. 2026 poz. 1709 [OD 2026-12-31: 2026/1709] (ogłoszony 2026-12-16; art. 31: 14 dni od ogłoszenia; po ogłoszeniu bez zmian, ELI 2026-12-18).
+**Akt:** UKII (ustawa z dnia 19 listopada 2026 r. o usprawnieniu procesu inwestycyjnego w zakresie kluczowych inwestycji infrastrukturalnych) — akt pierwotny, bez t.j.: Dz.U. 2026 poz. 1709 od 2026-12-31 (ogłoszony 2026-12-16; art. 31: 14 dni od ogłoszenia; po ogłoszeniu bez zmian, ELI 2026-12-18).
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1) — tekst ogłoszony `DU/2026/1709`; zmiany innych ustaw (art. 23 PrBud, art. 24 PrEn, art. 25 PrGG) czytaj w t.j. tych ustaw po 2026-12-31.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstu ogłoszonego w ELI 2026-12-18.
 **Stan prawny na dzień:** 2026-12-18.
@@ -9,7 +9,7 @@
 **Rola w systemie:** specustawa przyspieszająca zamknięty katalog inwestycji (art. 2). Pierwszy krok: czy
 inwestycja jest w katalogu. Jeśli nie — ustawa nie ma zastosowania; wracaj do PrBud, OOŚ, ZRID, PrEn.
 
-> ⚠️ Przed 2026-12-31 ustawa nie obowiązuje: dla czynności sprzed tej daty stosuj przepisy dotychczasowe
+> ⚠️ Ustawa obowiązuje od 2026-12-31: dla czynności sprzed tej daty stosuj przepisy dotychczasowe
 > z uwzględnieniem przepisów przejściowych art. 26–30.
 
 ---

@@ -1,6 +1,6 @@
 # Modul - Odpowiedzialnosc za naruszenie dyscypliny finansow publicznych
 
-**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
+**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 od 2027-01-01 — art. 11).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.
 **Akt:** UNDFP (ustawa o odpowiedzialności za naruszenie dyscypliny finansów publicznych) — t.j. Dz.U. 2025 poz. 1484.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).

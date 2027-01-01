@@ -1,6 +1,6 @@
 ---
 name: dr-13-sluzby-bezpieczenstwo-informacje-niejawne
-version: "3.57"
+version: "3.58"
 description: "Służby, bezpieczeństwo i informacje niejawne: Policja, ABW/AW i inne służby, obrona, ochrona informacji niejawnych oraz publicznoprawne ramy bezpieczeństwa."
 dependencies:
   requires:
@@ -144,7 +144,7 @@ OBRONA I BEZPIECZEŃSTWO PAŃSTWA:
                obowiązek obrony, kwalifikacja wojskowa,
                WCR i komisje lekarskie, mobilizacja, świadczenia na rzecz obrony, rekwizycja)
   [✓] OK    mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna
-              (Dz.U. 2024 poz. 1907 ze zm.: Dz.U. 2025 poz. 1705 (⏳ od 1.01.2027); Dz.U. 2026 poz. 646;
+              (Dz.U. 2024 poz. 1907 ze zm.: Dz.U. 2025 poz. 1705 (od 1.01.2027); Dz.U. 2026 poz. 646;
                Dz.U. 2026 poz. 815 (od 4.07.2026 — art. 27: art. 5 ust. 2, 15, 38, 40, 44);
                M.P. 2025 poz. 541 — Program Ochrony Ludności 2025–2026;
                obowiązki JST i przedsiębiorców, alerty RCB)

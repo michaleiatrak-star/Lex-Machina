@@ -9,7 +9,7 @@ Mapa zawiera wyłącznie akty i źródła używane obecnie. Historia korekt oraz
 | Akt / zakres | Aktualna podstawa operacyjna | Moduł | Status |
 |---|---|---|---|
 | Prawo o ustroju sądów powszechnych | aktualny tekst ELI/ISAP; kanonicznie DR-01 | → DR-01/`mod-USP-ustroj-sadow-powszechnych` | 🔗 |
-| Rozporządzenie MS z 28.12.2018 r. w sprawie siedzib i obszarów właściwości sądów powszechnych oraz zakresu spraw (art. 20 pkt 1 PUSP) — sąd właściwy miejscowo, zakres spraw SR | t.j. Dz.U. 2026 poz. 492 t.j. (obejmuje 2025/1012, 2025/1607, 2026/392; po t.j.: 2026/1448 od 1.01.2027 — § 3 pkt 18 lit. b) ✅ [VER] RZĄD 1 2026-10-17 (ELI DU/2018/2548 + text.pdf); tabela 319 SR: `references/wlasciwosc-sadow-tj-2026-492.tsv`; aplikacja: `court_for_address` | `mod-wlasciwosc-miejscowa-sadow-powszechnych` | ✅ aktywny |
+| Rozporządzenie MS z 28.12.2018 r. w sprawie siedzib i obszarów właściwości sądów powszechnych oraz zakresu spraw (art. 20 pkt 1 PUSP) — sąd właściwy miejscowo, zakres spraw SR | t.j. Dz.U. 2026 poz. 492 t.j. (obejmuje 2025/1012, 2025/1607, 2026/392; po t.j.: 2026/1448 od 1.01.2027 — § 3 pkt 18 lit. b; 2026/1809 od 1.01.2027 — § 3 pkt 36 lit. b, d, e) ✅ [VER] RZĄD 1 2026-10-17 (ELI DU/2018/2548 + text.pdf); tabela 319 SR: `references/wlasciwosc-sadow-tj-2026-492.tsv`; aplikacja: `court_for_address` | `mod-wlasciwosc-miejscowa-sadow-powszechnych` | ✅ aktywny |
 | Prawo o prokuraturze | Dz.U. 2026 poz. 810 t.j. + późn. zm. (⚡ art. 11 § 1 — roczna informacja PG o kontroli operacyjnej: zm. Dz.U. 2026 poz. 1281 art. 8, w mocy 31.10.2026); fresh gate ELI | `mod-PrProkuratura-organy-ochrony-prawa` | 🟢 B+/COV |
 | KPC — arbitraż i mediacja | Dz.U. 2026 poz. 468 t.j. + późn. zm. | `mod-KPC-arbitraz-mediacja-ADR` | ✅ |
 | Mediacja — techniki i metodyka | bieżące standardy mediacji i wiedza fachowa; konkretne źródło wymaga fresh gate | `mod-techniki-mediacyjne-negocjacyjne` | ✅ aktywny; soft law / metodyka |
@@ -62,7 +62,7 @@ Kodeksy etyki są aktami korporacyjnymi właściwych samorządów, a nie aktami 
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-30 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-30 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2027-01-01 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2027-01-01 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -84,7 +84,7 @@ Kodeksy etyki są aktami korporacyjnymi właściwych samorządów, a nie aktami 
 | DU/2026/200 | DU/2026/794 (od 2026-07-01) | — | 1 |
 | DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | — | 12 |
 | DU/2026/490 | DU/2026/421 (od 2026-04-14), DU/2026/638 (od 2026-05-28), DU/2026/760 (od 2026-06-12), DU/2026/882 (od 2026-07-16), DU/2026/901 (od 2026-07-21), DU/2026/1600 (od 2026-12-18), DU/2026/1657 (od 2027-03-01) | — | 7 |
-| DU/2026/492 | DU/2026/1448 (od 2027-01-01) | — | 1 |
+| DU/2026/492 | DU/2026/1448 (od 2027-01-01), DU/2026/1809 (od 2027-01-01) | — | 1 |
 | DU/2026/562 | DU/2026/815 (od 2026-07-04) | — | 1 |
 | DU/2026/614 | DU/2026/1099 (od 2026-11-19) | — | 4 |
 | DU/2026/778 | DU/2026/846 (od 2026-10-01) | — | 3 |

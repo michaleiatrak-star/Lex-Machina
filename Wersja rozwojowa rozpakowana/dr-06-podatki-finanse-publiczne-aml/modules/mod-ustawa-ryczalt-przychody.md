@@ -1,7 +1,7 @@
 # Modul - Ryczalt od przychodow ewidencjonowanych
 
-**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
-**Akt:** o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizycz — t.j. Dz.U. 2025 poz. 843 (zm. po t.j.: 2026/779 od 2026-06-16 — art. 15; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 21c, 21d; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 11; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 4, 11, 12).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 od 2027-01-01 — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 od 2026-12-31 — art. 52jb ust. 5; 2026/1098 od 2027-01-01 — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 od 2027-01-01 — art. 14; 2026/1541 od 2027-01-01 — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 od 2027-01-01 — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 od 2027-01-01 — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 od 2027-01-01 — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizycz — t.j. Dz.U. 2025 poz. 843 (zm. po t.j.: 2026/779 od 2026-06-16 — art. 15; 2026/1098 od 2027-01-01 — art. 21c, 21d; 2026/1541 od 2027-01-01 — art. 11; 2026/1585 od 2027-01-01 — art. 4, 11, 12).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -23,20 +23,23 @@ web_search: "stawki ryczalt 2025 2026 PKD lista MF wykaz"
 8,5%:  Pozostale uslugi, edukacja, sprzedaz alkoholu > 1,5% w gastronomii (pkt 5)
 8,5% do 100 000 zl i 12,5% od nadwyzki: najem prywatny, zakwaterowanie, wynajem nieruchomosci,
        B+R i inne z pkt 4; malzonkowie, z ktorych jedno na podstawie oswiadczenia (art. 12 ust. 6)
-       rozlicza calosc najmu - prog 200 000 zl (art. 12 ust. 13)
+       rozlicza calosc najmu - prog 200 000 zl (art. 12 ust. 13); od podmiotu powiazanego 15% od
+       nadwyzki zamiast 12,5% (przychody od 2027-01-01)
 10%:   Kupno i sprzedaz nieruchomosci na wlasny rachunek (pkt 3)
 12%:   Oprogramowanie, doradztwo i zarzadzanie IT wg PKWiU (pkt 2b)
 14%:   Opieka zdrowotna, architektura i inzynieria, projektowanie specjalistyczne (pkt 2a)
 15%:   Uslugi z pkt 2 (m.in. posrednictwo hurtowe, reklama, doradztwo zarzadcze, ksiegowe poza
        wolnymi zawodami)
-17%:   Wolne zawody (pkt 1)
+17%:   Wolne zawody (pkt 1 lit. a); najem i dzierzawa wlasnosci intelektualnej (bez utworow) od
+       podmiotu powiazanego (lit. b, przychody od 2027-01-01)
 ```
-[OD 2027-01-01: 2026/1585] art. 12 ust. 1 pkt 1 — 17% także dla przychodów z najmu, dzierżawy
+W brzmieniu od 2027-01-01 (2026/1585): art. 12 ust. 1 pkt 1 lit. b — 17% także dla przychodów z najmu, dzierżawy
 lub umowy podobnej (wlasnosc intelektualna, z wylaczeniem utworow) zawartej z PODMIOTEM POWIAZANYM
-(nowy art. 4 ust. 1 pkt 19 — w rozumieniu art. 23m ust. 1 pkt 4 PIT); art. 12 ust. 1 pkt 4 —
+(art. 4 ust. 1 pkt 19 — w rozumieniu art. 23m ust. 1 pkt 4 PIT); art. 12 ust. 1 pkt 4 —
 8,5% do 100 000 zl, 12,5% od nadwyzki, albo 15% od nadwyzki przy przychodach od podmiotu
-powiazanego; ust. 3 pkt 4 — 15%. Stosowane do przychodow od 2027-01-01 (art. 4 ust. 1 noweli).
-[OD 2027-01-01: 2026/1541] art. 11 ust. 1–2 — odliczenia od ryczaltu bez art. 26 ust. 1 pkt 6a
+powiazanego; ust. 3 pkt 4 — 15%. Stosowane do przychodow od 2027-01-01 (art. 4 ust. 1 noweli);
+za 2026 r. - 12,5% od nadwyzki takze od podmiotu powiazanego.
+Art. 11 ust. 1–2 w brzmieniu od 2027-01-01 (2026/1541) — odliczenia od ryczaltu bez art. 26 ust. 1 pkt 6a
 i ust. 6h PIT (uchylonych); kto po raz pierwszy odliczyl za 2026 r. — zachowuje prawo za 2027 r.
 (art. 5 noweli).
 

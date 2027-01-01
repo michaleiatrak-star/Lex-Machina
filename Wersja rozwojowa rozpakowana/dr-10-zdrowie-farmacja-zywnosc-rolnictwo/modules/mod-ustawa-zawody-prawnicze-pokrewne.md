@@ -1,10 +1,10 @@
 # mod-CG-zawody-prawnicze-i-pokrewne.md — Zawody prawnicze i pokrewne — doradcy, rzecznicy patentowi, syndycy, mediatorzy
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b; 2026/1814 od 2027-01-01 — art. 2 pkt 35a, 4, 4aa–4ad, 4d, 4e, 37azh (dodany), 52, 54, 63, 96 ust. 4², 96a; 2026/1814 [OD 2027-01-14: 2026/1814] — art. 81 ust. 1a; 2026/1814 [OD 2027-04-01: 2026/1814] — art. 36z ust. 2a; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 4ab ust. 1 i 3a, 4ac ust. 8 i 9, 4ad ust. 7a i 7b, 36z ust. 2, 72 ust. 5 pkt 9, 72a ust. 1, 78 ust. 1 pkt 6a, 87 ust. 4, 95 ust. 1b, 127c ust. 1; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 36z ust. 5–7, 72a ust. 1a i 3).
 **Akt:** UZPs (ustawa o zawodzie psychologa i samorządzie zawodowym psychologów) — t.j. Dz.U. 2019 poz. 1026 (zm. po t.j.: 2026/187 od 2026-03-05 — art. 8; ustawa uchylana [OD 2028-05-19: 2026/187] — art. 160).
 **Akt:** UDPod (ustawa o doradztwie podatkowym) — t.j. Dz.U. 2026 poz. 1274 (przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 4 ust. 1 pkt 3 lit. c (uchylona)).
 **Akt:** URzP (ustawa o rzecznikach patentowych) — t.j. Dz.U. 2026 poz. 778 (zm. po t.j.: 2026/846 od 2026-10-01 — art. 14; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 5 ust. 1 pkt 5 lit. d (uchylona)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⚠️ PRZEMIANOWANIE PLIKU 2026-07-15 (naprawa F-2): ten plik nazywał się wcześniej

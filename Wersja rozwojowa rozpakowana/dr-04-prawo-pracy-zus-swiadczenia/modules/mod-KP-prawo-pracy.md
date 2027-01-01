@@ -2,7 +2,7 @@
 
 **Akt:** UMWP (ustawa o minimalnym wynagrodzeniu za pracę) — t.j. Dz.U. 2024 poz. 1773 (po t.j. bez zmian, ELI 2026-12-22).
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 od 2027-01-01 — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.; 2026-12-16: odesłanie do art. 477² § 2, 755⁵ KPC — t.j. KPC 2026/468).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -19,8 +19,8 @@
 |---|---|---|
 | **Reforma stażu pracy** (wliczanie zlecenia, JDG, służb mundurowych) | **Sektor publiczny: od 01.01.2026 | Sektor prywatny: od 01.05.2026** (art. 9–10 ustawy 2025/1423; KOREKTA 2026-12-16: było „od ~01.04.2026”, „art. 30²”) | Dz.U. 2025 poz. 1423 — art. 302, 302¹, 302² KP |
 | **Jawność wynagrodzeń** (art. 183ca KP — nowy) | **OBOWIĄZUJE** — pracodawca musi podać kandydatowi początkową wysokość wynagrodzenia lub jego przedział: w ogłoszeniu, a jeśli tego nie zrobił — przed rozmową kwalifikacyjną, najpóźniej przed nawiązaniem stosunku pracy (§ 2); nie wolno pytać o dotychczasowe wynagrodzenie (art. 22¹ § 1 pkt 6) | Dz.U. 2025 poz. 807 |
-| Minimalne wynagrodzenie 2026 | **4 806 zł brutto/mies. od 01.01.2026 | stawka godz.: 31,40 zł** | Dz.U. 2025 poz. 1242 |
-| Minimalne wynagrodzenie 2027 | **4 950 zł brutto/mies. od 01.01.2027 | stawka godz.: 32,30 zł** [OD 2027-01-01: 2026/1213] | Dz.U. 2026 poz. 1213 |
+| Minimalne wynagrodzenie 2027 | **4 950 zł brutto/mies. od 01.01.2027 | stawka godz.: 32,30 zł** | Dz.U. 2026 poz. 1213 |
+| Minimalne wynagrodzenie 2026 (do 31.12.2026) | 4 806 zł brutto/mies. | stawka godz.: 31,40 zł | Dz.U. 2025 poz. 1242 |
 | ⚡ Forma "w postaci papierowej lub elektronicznej" dla wielu wniosków/czynności KP (art. 22² § 8, 23¹ § 3, 38, 129, 142–144, 150 § 5, 151 § 2¹, 151² § 1, 151⁷ § 6, 174 § 1, 174¹ § 1, 237⁴ § 3) + termin wypłaty ekwiwalentu za urlop (art. 171 § 4–5) + procedura uzgadniania ZFŚS bez ZZ (art. 4 ust. 3, art. 8 ust. 2 UZFŚS). Progi regulaminu pracy/wynagradzania (≥50; art. 104 § 1¹, 77² § 1 KP) NIE zmienione przez 2026/25 — były już w tekście jednolitym KP z 2018 r. (ELI DU/2018/917) (KOREKTA 2026-12-16: było „Regulamin pracy/wynagradzania — próg 20→50 pracowników”) | **OBOWIĄZUJE od 27.01.2026** (ELI 2026/25; KOREKTA 2026-12-16: było „od 26/27.01.2026 (sprawdź dokładną datę)”) — bez przepisów przejściowych. Szczegóły i checklist redakcyjna → `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J21-rodo-archiwizacja-regulaminy.md` (J21.4-J21.5) | Dz.U. 2026 poz. 25 — art. 1–2 |
 | Projekt zniesienia umów cywilnoprawnych w stosunku pracy | Status: projekt — weryfikuj ELI (RZĄD 1) | — |
 
@@ -241,11 +241,11 @@ ODPRAWA (ustawa o zwolnieniach grupowych — weryfikuj **Dz.U. 2026 poz. 1195 t.
   2–8 lat stażu:    2 miesiące
   > 8 lat stażu:    3 miesiące
   Max: 15-krotność minimalnego wynagrodzenia
-  ⚠️ Minimalne wynagrodzenie 2026: 4 806 zł → max odprawa: 72 090 zł;
-     rozwiązanie stosunku pracy od 01.01.2027: 4 950 zł → 74 250 zł
+  ⚠️ Minimalne wynagrodzenie 2027: 4 950 zł → max odprawa: 74 250 zł;
+     rozwiązanie stosunku pracy w 2026 r.: 4 806 zł → 72 090 zł
 
-MINIMALNE WYNAGRODZENIE 2026: 4 806 zł brutto | stawka godzinowa: 31,40 zł
-  ⚠️ Weryfikuj co rok: web_search: "minimalne wynagrodzenie 2026 rozporządzenie RM"
+MINIMALNE WYNAGRODZENIE 2027: 4 950 zł brutto | stawka godzinowa: 32,30 zł
+  ⚠️ Weryfikuj co rok: web_search: "minimalne wynagrodzenie 2027 rozporządzenie RM"
 ```
 
 ---
@@ -348,7 +348,7 @@ web_search: "reforma stażu pracy 2025 zlecenie JDG art 302(1) KP orzecznictwo"
 - [ ] Rodzaj umowy i tryb rozwiązania ustalony?
 - [ ] Ochrona szczególna sprawdzona?
 - [ ] Staż po reformie (poz. 1423) obliczony?
-- [ ] Minimalne wynagrodzenie 2026 zweryfikowane (4 806 zł; od 01.01.2027 — 4 950 zł)?
+- [ ] Minimalne wynagrodzenie zweryfikowane (2027: 4 950 zł; 2026: 4 806 zł)?
 - [ ] Każda przesłanka ma przypisany dowód?
 - [ ] Właściwość sądu (SR/SO) ustalona?
 

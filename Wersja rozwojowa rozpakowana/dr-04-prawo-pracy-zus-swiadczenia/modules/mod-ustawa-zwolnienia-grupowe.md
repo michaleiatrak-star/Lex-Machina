@@ -99,7 +99,7 @@ z art. 23¹ KP i innym następstwie prawnym — art. 8 ust. 2 w zw. z art. 36 §
   Powyżej 8 lat: 3 miesięczne wynagrodzenia
 
 Maximum: 15-krotność minimalnego wynagrodzenia za pracę
-  ⚠️ Minimalne wynagrodzenie 2026: 4 806 zł → max odprawa: 72 090 zł; od 1.01.2027: 4 950 zł → 74 250 zł
+  Minimalne wynagrodzenie od 1.01.2027: 4 950 zł → max odprawa: 74 250 zł; w 2026 r.: 4 806 zł → 72 090 zł
      (decyduje dzień rozwiązania stosunku pracy)
   ⚠️ Weryfikuj aktualną kwotę min. wynagrodzenia przed każdą sprawą
 

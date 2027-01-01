@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Przepisy wprowadzające — edukacja, nauka, rolnictwo, zdrowie
 
-**Akt:** PWPSWN (Przepisy wprowadzające ustawę — Prawo o szkolnictwie wyższym i nauce) — Dz.U. 2018 poz. 1669 (akt pierwotny, bez t.j.; 14 zmian, ostatnia 2026/1740 [OD 2027-01-01: 2026/1740] — art. 262: lata 2019–2032 zamiast 2019–2026; ELI 2026-12-22).
+**Akt:** PWPSWN (Przepisy wprowadzające ustawę — Prawo o szkolnictwie wyższym i nauce) — Dz.U. 2018 poz. 1669 (akt pierwotny, bez t.j.; 14 zmian, ostatnia 2026/1740 od 2027-01-01 — art. 262: lata 2019–2032 zamiast 2019–2026; ELI 2026-12-22).
 **Akt:** PWPrOsw (Przepisy wprowadzające ustawę — Prawo oświatowe) — Dz.U. 2017 poz. 60 (akt pierwotny, bez t.j.; 6 zmian; ELI 2026-12-02).
 **Akt:** PWRSN (Przepisy wprowadzające ustawy reformujące system nauki) — Dz.U. 2010 poz. 620 (akt pierwotny, bez t.j.; 2 zmiany; ELI 2026-12-22).
 **Akt:** PWRUS (Przepisy wprowadzające reformę ustroju szkolnego) — Dz.U. 1999 poz. 96 (akt pierwotny, bez t.j.; 6 zmian; ELI 2026-12-02).

@@ -20,7 +20,7 @@
 | lokalne podatki i opłaty | Dz.U. 2025 poz. 707 t.j. + aktualna uchwała lokalna | `mod-lokalne-podatki-oplaty-taryfy.md` | 🟢 operacyjne |
 | dochody JST | akt pierwotny Dz.U. 2024 poz. 1572; t.j. Dz.U. 2026 poz. 1252 t.j. ✅ [VER] RZĄD 1 2026-10-09 (ELI, obwieszczenie odczytane) (⛔ obejmuje 2026/875 — w życie 1.01.2027) | `mod-ustawa-dochody-JST.md` | 🟢 operacyjne; fresh gate |
 | zarządzanie kryzysowe | Dz.U. 2026 poz. 574 t.j.; po t.j.: 2026/815, 2026/1206 art. 15 (od 11.01.2027) ✅ [VER] 2026-10-09 | `mod-ustawa-zarzadzanie-kryzysowe.md` | 🟢 operacyjne; temporal gate |
-| ochrona ludności i obrona cywilna | Dz.U. 2024 poz. 1907 (ustawa, brak t.j.) ze zm. 2026/646, 2026/815; ⏳ 2025/1705 od 1.01.2027 ✅ [VER] 2026-10-09 | `mod-ustawa-zarzadzanie-kryzysowe.md` | 🟢 operacyjne; stan po wejściu zmian z 2026 r. |
+| ochrona ludności i obrona cywilna | Dz.U. 2024 poz. 1907 (ustawa, brak t.j.) ze zm. 2026/646, 2026/815; 2025/1705 od 1.01.2027 ✅ [VER] 2026-10-09 | `mod-ustawa-zarzadzanie-kryzysowe.md` | 🟢 operacyjne; stan po wejściu zmian z 2026 r. |
 | publiczny transport zbiorowy | Dz.U. 2026 poz. 1231 t.j. | `mod-ustawa-komunalne-wod-kan-transport-czystosc.md` | 🟢 operacyjne |
 | referendum lokalne | Dz.U. 2025 poz. 472 t.j. | `mod-ustawa-referendum-lokalne.md` | 🟢 operacyjne |
 | związek metropolitalny w województwie pomorskim | Dz.U. 2026 poz. 912 (ustawa, w mocy od 31.07.2026; związek powstaje z dniem wejścia w życie rozporządzenia RM — brak w ELI na 2026-11-11) ✅ [VER] ELI 2026-11-11 | `mod-zwiazki-metropolitalne.md` | 🟢 operacyjne; fresh gate (istnienie związku) |
@@ -85,7 +85,7 @@ i nie ma go w tej mapie z założenia. Ścieżka odczytu: `prawo-polskie-v2/kraj
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-30 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-30 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2027-01-01 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2027-01-01 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -98,7 +98,7 @@ i nie ma go w tej mapie z założenia. Ścieżka odczytu: `prawo-polskie-v2/kraj
 | DU/2024/757 | DU/2026/605 (od 2026-05-21) | — | 3 |
 | DU/2024/1135 | — | — | 1 |
 | DU/2024/1194 | DU/2026/252 (od 2026-04-03) | — | 1 |
-| DU/2024/1292 | DU/2025/1168 (od 2026-02-26), DU/2026/483 (od 2026-04-16), DU/2025/1673 (od 2026-06-03), DU/2024/1907 (od 2027-01-01), DU/2026/875 (od 2027-01-01) | — | 1 |
+| DU/2024/1292 | DU/2025/1168 (od 2026-02-26), DU/2026/483 (od 2026-04-16), DU/2025/1673 (od 2026-06-03), DU/2024/1907 (od 2027-01-01), DU/2026/875 (od 2027-01-01), DU/2026/1799 (od 2028-01-01) | — | 1 |
 | DU/2024/1638 | DU/2025/702 (od 2025-06-14), DU/2025/1260 (od 2025-10-07), DU/2026/246 (od 2026-03-17) | — | 1 |
 | DU/2024/1907 | DU/2026/646 (od 2026-05-29), DU/2026/815 (od 2026-07-04), DU/2025/1705 (od 2027-01-01) | — | 3 |
 | DU/2025/7 | — | — | 7 |

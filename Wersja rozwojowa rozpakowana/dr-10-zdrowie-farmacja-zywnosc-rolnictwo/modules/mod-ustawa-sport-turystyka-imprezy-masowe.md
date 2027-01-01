@@ -14,7 +14,7 @@ compatibility:
 
 **Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 4, 25, 27, 37aa–37azb (dodane, rozdz. 3a–3d)).
 **Akt:** USport (ustawa o sporcie) — t.j. Dz.U. 2026 poz. 95 (zm. po t.j.: 2026/615 od 2026-05-22 — art. 7, 9, 11, 12, 29, 31, 32, 32a, 32b, 38, 38a).
-**Akt:** UBIM (ustawa o bezpieczeństwie imprez masowych) — t.j. Dz.U. 2023 poz. 616 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 25, 25a, 26, 29, 29a, 31, 32, 58).
+**Akt:** UBIM (ustawa o bezpieczeństwie imprez masowych) — t.j. Dz.U. 2023 poz. 616 (zm. po t.j.: 2026/875 od 2027-01-01 — art. 25, 25a, 26, 29, 29a, 31, 32, 58).
 **Akt:** UIT (ustawa o imprezach turystycznych i powiązanych usługach turystycznych) — t.j. Dz.U. 2026 poz. 925 (zm. po t.j.: 2026/1006 od 2026-08-11 — art. 47a, 47b (dodane: voucher turystyczny); art. 7, 47–52 odczytane z t.j. w ELI 2026-12-19, art. 47–52 bez zmian po t.j.).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
@@ -62,10 +62,10 @@ Kolejność analizy sporu: kwalifikacja (impreza vs powiązane usługi vs sam pr
 
 - kwalifikacja imprezy (art. 3 UBIM: progi 1000 miejsc na stadionie lub terenie; w hali lub budynku 500 — artystyczno-rozrywkowa, 300 — sportowa; wyłączenia w pkt 1, m.in. teatry, kina, szkoły — tylko gdy rodzaj imprezy odpowiada przeznaczeniu obiektu lub terenu),
 - zezwolenie wójta/burmistrza/prezydenta miasta — wniosek najpóźniej 30 dni przed imprezą (wyjątkowo 14 — art. 25 ust. 1a); odwołanie nie wstrzymuje wykonania (art. 24, 25, 29),
-- opinie policji/PSP/dysponenta zespołów ratownictwa medycznego/sanepidu — wnioski w tym samym terminie 30 dni; same opinie dołącza się najpóźniej 14 dni przed imprezą (art. 26 ust. 2), ich brak oznacza odmowę (art. 29 ust. 4 pkt 1); od 2027-01-01 sprawdź art. 25a i 29a (milczące zezwolenie) dla imprez artystyczno-rozrywkowych (2026/875),
+- opinie policji/PSP/dysponenta zespołów ratownictwa medycznego/sanepidu — wnioski w tym samym terminie 30 dni; same opinie dołącza się najpóźniej 14 dni przed imprezą (art. 26 ust. 2), ich brak oznacza odmowę (art. 29 ust. 4 pkt 1); impreza artystyczno-rozrywkowa — treść wniosku z art. 25a, a brak decyzji w terminie z art. 29 ust. 1 = milczące zezwolenie na warunkach wniosku (art. 29a; od 2027-01-01, 2026/875; postępowania w toku — przepisy dotychczasowe, art. 18 pkt 7),
 - regulamin,
 - zabezpieczenie medyczne,
-- odpowiedzialność organizatora (art. 5); przy odpłatnym wstępie obowiązkowa umowa ubezpieczenia OC (art. 53 ust. 1); impreza bez zezwolenia lub wbrew jego warunkom — przestępstwo (art. 58 ust. 1).
+- odpowiedzialność organizatora (art. 5); przy odpłatnym wstępie obowiązkowa umowa ubezpieczenia OC (art. 53 ust. 1); impreza bez zezwolenia lub wbrew jego warunkom (przy milczącym zezwoleniu — warunkom wniosku) — przestępstwo (art. 58 ust. 1).
 
 ---
 

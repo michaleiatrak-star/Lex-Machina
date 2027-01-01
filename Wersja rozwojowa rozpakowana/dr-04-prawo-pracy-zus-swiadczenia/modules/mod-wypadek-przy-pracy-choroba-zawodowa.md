@@ -1,7 +1,7 @@
 # mod-wypadek-przy-pracy-choroba-zawodowa.md
 
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** UWyp (ustawa o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych) — t.j. Dz.U. 2025 poz. 1644 (zm. 2025/1083 od 2026-01-01 — art. 3, 5, 6; 2026/26 [OD 2027-01-01: 2026/26] — art. 2, 15, 16; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 9 ust. 3 pkt 2 (doktoranci)).
+**Akt:** UWyp (ustawa o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych) — t.j. Dz.U. 2025 poz. 1644 (zm. 2025/1083 od 2026-01-01 — art. 3, 5, 6; 2026/26 od 2027-01-01 — art. 2, 15, 16; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 9 ust. 3 pkt 2 (doktoranci)).
 **Akt:** rozporządzenie RM z 1.07.2009 w sprawie ustalania okoliczności i przyczyn wypadków przy pracy — Dz.U. 2009 nr 105 poz. 870 (akt pierwotny, bez t.j. i bez zmian w ELI na 2026-12-23).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -126,8 +126,8 @@ ZUS odmawia świadczenia?
     sąd rejonowy, renta — sąd okręgowy (art. 477⁸ KPC)
   → Termin: 1 miesiąc od doręczenia decyzji ZUS (art. 477⁹ § 1 KPC)
   → ⛔ Spór o uszczerbek na zdrowiu lub niezdolność do pracy: NAJPIERW sprzeciw od orzeczenia lekarza orzecznika ZUS w
-    14 DNI od jego doręczenia (do 2026-12-31 do komisji lekarskiej, art. 14 ust. 2a ustawy o FUS; [OD 2027-01-01: 2026/26]
-    art. 85f ust. 1–2 ustawy o SUS). Bez sprzeciwu sąd ODRZUCI odwołanie oparte tylko na zarzutach do orzeczenia
+    14 DNI od jego doręczenia, do ZUS (art. 85f ust. 1–2 ustawy o SUS, od 2027-01-01, 2026/26; do 2026-12-31 do komisji
+    lekarskiej, art. 14 ust. 2a ustawy o FUS). Bez sprzeciwu sąd ODRZUCI odwołanie oparte tylko na zarzutach do orzeczenia
     (art. 477⁹ § 3¹ KPC)
 
 Choroba zawodowa:

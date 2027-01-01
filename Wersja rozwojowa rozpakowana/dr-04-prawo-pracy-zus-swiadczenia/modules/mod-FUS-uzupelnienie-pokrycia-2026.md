@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Emerytury i renty z FUS — uzupełnienie pokrycia
 
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, a jako brzmienie przyszłe t.j. drukuje [OD 2027-01-01: 2026/26] art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, 2026/26 od 2027-01-01 — art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -16,7 +16,7 @@ source_policy: "RZĄD 1 only"
 
 Ustawa z 17.12.1998 r. o emeryturach i rentach z FUS.
 Aktualny tekst jednolity: **Dz.U. 2026 poz. 1533** (stan prawny 27.10.2026); przepisy
-Dz.U. 2026 poz. 26 wchodzące 1.01.2027 t.j. drukuje jako brzmienie przyszłe. Przed wyliczeniem świadczenia odczytaj wersję temporalną.
+Dz.U. 2026 poz. 26 w mocy od 1.01.2027 t.j. drukuje z przypisem o dacie wejścia w życie. Przed wyliczeniem świadczenia odczytaj wersję temporalną.
 
 - https://eli.gov.pl/eli/DU/2026/1533/ogl
 
@@ -79,7 +79,7 @@ Przy minimalnych/maksymalnych poziomach świadczeń sprawdź:
 Przy dwóch lub większej liczbie praw nie sumuj ich automatycznie.
 Ustal regułę zbiegu, możliwość wyboru oraz wyjątki wynikające z ustaw
 szczególnych (np. świadczenia mundurowe lub dodatkowe) oraz z samej ustawy: art. 95a — renta rodzinna po małżonku i własne
-świadczenie wypłacane łącznie (jedno w całości + część drugiego: 15 % do 31.12.2026, 25 % od 1.01.2027 — art. 13 ustawy Dz.U. 2024 poz. 1243),
+świadczenie wypłacane łącznie (jedno w całości + część drugiego: 25 % od 1.01.2027, do 31.12.2026 — 15 %; art. 13 ustawy Dz.U. 2024 poz. 1243),
 z limitem trzykrotności najniższej emerytury (ust. 4); warunki (ust. 2–3): osiągnięty wiek emerytalny, wspólność małżeńska do dnia śmierci małżonka,
 prawo do renty rodzinnej nabyte nie wcześniej niż 5 lat przed wiekiem emerytalnym, brak nowego małżeństwa.
 
