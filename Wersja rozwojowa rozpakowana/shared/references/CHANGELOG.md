@@ -1,5 +1,6 @@
 # CHANGELOG — Biblioteka shared
 
+- 3.102.8 (2027-01-01): PNP-19: fakty do rozliczenia (zastrzeżenie, przyznanie, odmowa, zaniechanie): wykorzystać, ujawnić i odeprzeć albo świadomie pominąć; odmowa mediacji we wniosku o koszty
 - 3.102.7 (2027-01-01): R-24: zarzut niezgłoszonego świadczenia dopiero po sprawdzeniu przesłanek, w żądaniu ewentualnym przy jego założeniu; próba: 12 fałszywych zarzutów → 0
 - 3.102.6 (2027-01-01): Jeden wykaz wniosków dowodowych zamiast tez powtarzanych na końcu pisma (PNP-16); wyrok częściowy tylko przy dłuższym postępowaniu dowodowym; źródło stopy i kursu; oznaczenie obu stron jednakowe. Próba przed/po na dwóch pozwach, ocena w ciemno
 - 3.102.5 (2026-12-30): kalkulatory: odsetki za zwłokę (podatki, ZUS), umowy handlowe sprzed 2020, limit stopy umownej, alimenty (wpłata przed terminem i ze wskazaniem raty, termin w dzień wolny), kwoty ogłaszane okresowo (ELI, NBP 2026-12-30)

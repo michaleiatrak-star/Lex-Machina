@@ -240,6 +240,25 @@ PNP-18 DOWODY, KTÓRE AKTA TYLKO WYMIENIAJĄ. Przed wykazem wniosków przejrzyj 
        c) załącznik, w którym strona sama napisała coś niezgodnego z pismem (inna data, godzina, kwota, wcześniejsze
           zawyżone wezwanie): wyjaśnij to jednym zdaniem przy tym fakcie. Przeciwnik przeczyta załącznik w całości;
        d) twierdzenie przeciwnika, że czegoś nie otrzymał albo nie dołączono: odpowiedz na nie wprost.
+PNP-19 FAKTY DO ROZLICZENIA. Czytając każdy dokument, wypisz z numerem (FR-1, FR-2…) cztery rodzaje faktów, które
+       mogą zmienić wynik, moc dowodu albo koszty:
+       ZASTRZEŻENIE (autor ogranicza własne oświadczenie: czego nie sprawdził, czego ono nie obejmuje), PRZYZNANIE
+       (okoliczność niekorzystna dla mówiącego), ODMOWA (mediacji, ugody, odbioru, naprawy, wydania, informacji),
+       ZANIECHANIE (brak odpowiedzi, badania, zgłoszenia, sprzeciwu). Sam spór (odmowa zapłaty, nieuznanie roszczenia)
+       tu nie wchodzi. Gdy aplikacja podała listę „Fakty do rozliczenia”, użyj jej i jej numerów. Każdy fakt pismo:
+       a) WYKORZYSTUJE, gdy pomaga stronie. Skutek bywa poza głównym żądaniem: koszty, wymagalność, początek odsetek,
+          ciężar dowodu. Przykład: odmowa mediacji bez uzasadnionej przyczyny to osobny argument we wniosku o koszty
+          (art. 103 § 3 pkt 1[1] KPC; brzmienie i przepis przejściowy odczytaj w źródle), nie tylko informacja
+          o próbie polubownej (art. 187 § 1 pkt 3 KPC);
+       b) UJAWNIA I ODPIERA, gdy osłabia stronę albo dowód, na który pismo się powołuje. Kto cytuje korzystną część
+          dokumentu, przytacza też jego zastrzeżenie i od razu mówi, dlaczego teza mimo to stoi albo jakim innym
+          dowodem jest wykazana. Przemilczenie przeciwnik pokaże z tego samego załącznika;
+       c) POMIJA tylko świadomie: gdy fakt jest bez znaczenia albo ujawnienie szkodzi stronie, a pismo nie powołuje się
+          na ten dokument w tej sprawie. Powód i ryzyko podaj użytkownikowi poza pismem. Twierdzenia sprzecznego z tym
+          faktem pismo nie zawiera.
+       Z projektem podaj poza pismem tabelę „Rozliczenie faktów z dokumentów”: numer | sposób (a, b, c) | miejsce w piśmie
+       albo powód. Numery FR nie stoją w treści pisma. Zdanie nieczytelne albo zasłonięte przez anonimizację: nie zgaduj,
+       poproś użytkownika o odczytanie go w oryginale.
 ```
 
 ---
@@ -269,7 +288,7 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
 
-BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-18?
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-19? Czy żaden fakt FR nie został pominięty milczeniem?
   „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 

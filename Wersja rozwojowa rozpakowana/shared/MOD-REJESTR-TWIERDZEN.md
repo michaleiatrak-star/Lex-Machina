@@ -76,7 +76,8 @@ w odpowiedzi czatu: przed oceną pisma, maila lub zachowania osoby nazwij jej ro
 - „Przyznał / potwierdził” tylko przy cytacie przyznania. „Nie odniósł się” tylko po odczycie pisma,
   na które przeciwnik odpowiadał. Liczby (osoby, dni, kwoty) — przelicz z wypisaniem składników.
 - Fakt niekorzystny znany z akt (np. wcześniejsza choroba, kontakty zakazane umową) — ujawnij albo
-  uprzedź; nie zastępuj twierdzeniem przeciwnym.
+  uprzedź; nie zastępuj twierdzeniem przeciwnym. Dotyczy to też zastrzeżenia w dokumencie, który pismo cytuje
+  („cen nie sprawdzałam”): przytocz je razem z korzystną częścią.
 
 ## RT-4 · Sprawy równoległe (narzędzie + reguła)
 
