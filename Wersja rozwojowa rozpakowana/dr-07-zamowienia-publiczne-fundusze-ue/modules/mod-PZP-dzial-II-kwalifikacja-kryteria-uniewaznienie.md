@@ -1,6 +1,6 @@
 # mod-PZP-dzial-II-kwalifikacja-kryteria-uniewaznienie
 
-**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
+**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 od 2027-01-01 — art. 11).
 **Akt:** UKonc (ustawa o umowie koncesji na roboty budowlane lub usługi) — t.j. Dz.U. 2025 poz. 1688.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -43,7 +43,7 @@ i `mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md`.
   już opisanych w module Działu I)
   ⭐ Zdolność techniczna lub zawodowa (art. 112 ust. 3): stosuje się poziomy z rozporządzeń do ustawy
   o certyfikacji, chyba że nie pozwala na to charakter zamówienia albo poziomów nie określono (wskazać
-  w SWZ / dokumentach); roboty budowlane — Dz.U. 2026 poz. 1393 [OD 2027-01-01: 2026/1393]
+  w SWZ / dokumentach); roboty budowlane — Dz.U. 2026 poz. 1393 (od 2027-01-01)
 
 ⭐⭐⭐ ART. 112 (zasada CIĄGŁOŚCI, potwierdzona orzecznictwem TSUE) —
   wykonawca MUSI SPEŁNIAĆ warunki PRZEZ CAŁY CZAS trwania postępowania

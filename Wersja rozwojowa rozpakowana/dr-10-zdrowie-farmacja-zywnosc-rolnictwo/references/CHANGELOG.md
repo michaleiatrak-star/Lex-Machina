@@ -1,5 +1,6 @@
 # CHANGELOG — dr-10-zdrowie-farmacja-zywnosc-rolnictwo
 
+- 3.101 (2027-01-01): Stan prawny na 1.01.2027: zmiany, które weszły w życie, opisane jako obowiązujące; nowe akty 2026/1804, 1809, 1814 z przepisami przejściowymi (ELI 2027-01-01)
 - 3.100 (2026-12-25): Nowe moduly: badania kliniczne (Dz.U. 2026 poz. 2) oraz egzamin osmoklasisty, matura i egzamin zawodowy; odsetki a wartosc przedmiotu sporu (art. 20 KPC); reforma farmaceutyczna UE 2026/2648 i 2026/2649; lacznik EUR-Lex: akt swiezo ogloszony nie jest uchylony, odczyt ze wszystkich kopii Cellar
 - 3.99 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
 - 3.98 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)

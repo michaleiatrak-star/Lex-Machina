@@ -8,16 +8,16 @@ source_policy: "RZĄD 1 only"
 
 # Ordynacja podatkowa — uzupełnienie pokrycia
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 60; 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; 2026/1801 [OD 2027-01-01: 2026/1801] — art. 84a § 2 pkt 1–2; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 od 2026-12-26 — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-29 (nowelizacje po t.j. — W-2/W-4–W-6: 2026/1669 w mocy od 2026-12-26; wcześniej 2026-12-16: W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 60; 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/1542 od 2027-01-01 — art. 299; 2026/875 od 2027-01-01 — art. 67a; 2026/1098 od 2027-01-01 — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; 2026/1801 od 2027-01-01 — art. 84a § 2 pkt 1–2; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 od 2026-12-26 — art. 48, 48b; 2026/1542 od 2027-01-01 — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 od 2027-01-01 — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (nowelizacje po t.j. — W-2/W-4–W-6: 2026/1669 w mocy od 2026-12-26; wcześniej 2026-12-16: W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2027-01-01).
 **Stan prawny na dzień:** 2026-12-29 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło i alert temporalny
 
 Aktualny tekst jednolity: **Dz.U. 2026 poz. 622**, stan prawny 21.04.2026.
-Zmiany po t.j. Dz.U. 2026 poz. 825 (od 24.09.2026) i 846 (od 1.10.2026) **już obowiązują**;
-Dz.U. 2026 poz. 875 wchodzi w życie 1.01.2027. Dobierz brzmienie do daty zdarzenia.
+Zmiany po t.j. Dz.U. 2026 poz. 825 (od 24.09.2026), 846 (od 1.10.2026) oraz 875, 1098, 1542 i 1801
+(od 1.01.2027) **już obowiązują**. Dobierz brzmienie do daty zdarzenia.
 
 **Nowelizacje po t.j. — stan na 2026-09-22 (F-195)** ✅ [VER: api.sejm.gov.pl/eli,
 DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 2026-09-22]:
@@ -27,16 +27,17 @@ DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 
 | 2026/825 | art. 14i, 14j | 24.09.2026 |
 | 2026/846 art. 1 | m.in. art. 12, 14b, 17, 17a, 18c, 21, 52, 59–63, 67a, 67d, 73–81b, 86a–86i, 119m, 165 (szeroka nowelizacja) | 1.10.2026; art. 1 pkt 9 — od 26.06.2026 |
 | 2026/1154 art. 2 | art. 299 § 3 pkt 17 | 16.09.2026 (w mocy) |
-| 2026/875 [OD 2027-01-01: 2026/875] art. 6 | art. 67a | ⏳ 1.01.2027 |
-| 2026/1098 [OD 2027-01-01: 2026/1098] art. 35 | art. 3b, 297, 298, 299, 299c, 306 (osobiste konta inwestycyjne) | ⏳ 1.01.2027 |
-| 2026/1542 [OD 2027-01-01: 2026/1542] art. 9 | art. 299 § 3 pkt 22 (informacje dla ministra właściwego ds. gospodarki — wsparcie nowych inwestycji) | ⏳ 1.01.2027 |
+| 2026/875 art. 6 | art. 67a | 1.01.2027 (w mocy) |
+| 2026/1098 art. 35 | art. 3b, 297, 298, 299, 299c, 306 (osobiste konta inwestycyjne) | 1.01.2027 (w mocy) |
+| 2026/1542 art. 9 | art. 299 § 3 pkt 22 (informacje dla ministra właściwego ds. gospodarki — wsparcie nowych inwestycji) | 1.01.2027 (w mocy) |
+| 2026/1801 art. 2 | art. 84a § 2 pkt 1–2 (informacje wg wzoru z art. 71j ustawy AML, przez system teleinformatyczny AML) | 1.01.2027 (w mocy) |
 | 2026/1206 [OD 2027-01-11: 2026/1206] art. 3 | art. 119zg pkt 1 | ⏳ 11.01.2027 |
 
 ⛔ Lista jednostek to inwentarz dyspozycji nowelizującej, NIE treść. Przed
 powołaniem któregokolwiek z tych przepisów odczytaj brzmienie z aktu
 zmieniającego i sprawdź datę zdarzenia względem kolumny „Wejście w życie".
-Art. 67a jest zmieniany DWUKROTNIE (846 od 1.10.2026, 875 od 1.01.2027) —
-trzy wersje czasowe. Od 1.01.2027 dochodzi milczące załatwienie wniosku o
+Art. 67a zmieniono DWUKROTNIE (846 od 1.10.2026, 875 od 1.01.2027) —
+trzy wersje czasowe. Od 1.01.2027 obowiązuje milczące załatwienie wniosku o
 umorzenie po 60 dniach — do kwoty minimalnego wynagrodzenia w roku
 podatkowym (§ 4); nie działa m.in. po wezwaniu z art. 155 § 1 lub 169 § 1 (§ 5).
 Dotyczy tylko wniosków złożonych w roku podatkowym rozpoczynającym się od

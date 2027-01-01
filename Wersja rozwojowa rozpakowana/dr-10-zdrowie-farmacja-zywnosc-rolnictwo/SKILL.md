@@ -1,6 +1,6 @@
 ---
 name: dr-10-zdrowie-farmacja-zywnosc-rolnictwo
-version: "3.100"
+version: "3.101"
 description: "Zdrowie, farmacja, żywność i rolnictwo: działalność lecznicza, prawa pacjenta, produkty lecznicze, żywność, weterynaria i regulacje sektora rolnego."
 dependencies:
   requires:
@@ -39,7 +39,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 - tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[NIL, CBOSA]`.
 
 **Prawo farmaceutyczne i medyczne jest nowelizowane kilka razy rocznie.**
-Prawo farmaceutyczne: t.j. Dz.U. 2026 poz. 612; nowelizacje po t.j.: Dz.U. 2026 poz. 791, 1004, 1079, 1518 (reklama aptek od 3.12.2026).
+Prawo farmaceutyczne: t.j. Dz.U. 2026 poz. 612; nowelizacje po t.j.: Dz.U. 2026 poz. 791, 1004, 1079, 1518 (reklama aptek od 3.12.2026), 1814 (od 1.01.2027, część przepisów później).
 Wykaz leków refundowanych: aktualizowany co 3 miesiące — zawsze sprawdzaj mz.gov.pl.
 
 

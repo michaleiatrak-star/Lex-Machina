@@ -22,11 +22,11 @@ compatibility:
 
 # mod-AC — Chemikalia: REACH / CLP / Karta Charakterystyki (SDS)
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b; 2026/1814 od 2027-01-01 — art. 2 pkt 35a, 4, 4aa–4ad, 4d, 4e, 37azh (dodany), 52, 54, 63, 96 ust. 4², 96a; 2026/1814 [OD 2027-01-14: 2026/1814] — art. 81 ust. 1a; 2026/1814 [OD 2027-04-01: 2026/1814] — art. 36z ust. 2a; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 4ab ust. 1 i 3a, 4ac ust. 8 i 9, 4ad ust. 7a i 7b, 36z ust. 2, 72 ust. 5 pkt 9, 72a ust. 1, 78 ust. 1 pkt 6a, 87 ust. 4, 95 ust. 1b, 127c ust. 1; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 36z ust. 5–7, 72a ust. 1a i 3).
 **Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 2, 2b, 3, 4, 4c, 4d, 4e, 4g, 4j, 4k, 4m, 4n, 4p, 8, 11, 13, 13a, 13d, 13e, 20).
 **Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19; przyszłe ujęte w t.j.: 2025/1716 [OD 2031-01-01: 2025/1716] — art. 17 ust. 2 pkt 3 (uchylony), 17 ust. 4 (uchylony), 20 ust. 2a (dodany), 43).
 **Akt:** USCh (ustawa o substancjach chemicznych i ich mieszaninach) — t.j. Dz.U. 2022 poz. 1816.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## AKTY PRAWNE — WERYFIKUJ ZAWSZE NA ISAP / EUR-LEX

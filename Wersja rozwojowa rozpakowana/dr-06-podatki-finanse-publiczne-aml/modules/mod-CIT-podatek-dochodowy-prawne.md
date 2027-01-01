@@ -1,12 +1,12 @@
 # mod-CIT-podatek-dochodowy-prawne
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; 2026/1801 [OD 2027-01-01: 2026/1801] — art. 84a § 2 pkt 1–2; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
-**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 52jb ust. 5; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
-**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 od 2026-12-26 — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
-**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-29 (nowelizacje po t.j. — W-2/W-4–W-6: 2026/1669 w mocy od 2026-12-26; wcześniej 2026-12-24: W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-24).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 od 2027-01-01 — art. 67a; 2026/1098 od 2027-01-01 — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 od 2027-01-01 — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; 2026/1801 od 2027-01-01 — art. 84a § 2 pkt 1–2; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 od 2026-12-31 — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 od 2027-01-01 — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 od 2027-01-01 — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 od 2027-01-01 — art. 111 ust. 3a pkt 1).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zu (dodany); 2026/1371 od 2026-11-05 — art. 23q, 23zf; 2026/1371 od 2027-01-01 — art. 14, 22p; 2026/1585 od 2026-11-30 — art. 17 ust. 1 pkt 3a, 21 ust. 1 pkt 130–130d, 23 ust. 1 pkt 4 lit. b–c, 41 ust. 24, 24b, 52a; 2026/1347 od 2026-12-01 — art. 14 (ust. 2 pkt 14 lit. b uchylona); 2026/1556 od 2026-12-10 — art. 21 ust. 1 pkt 114a; 2026/1609 od 2026-12-18 — art. 21 ust. 1 pkt 161; 2026/1541 od 2026-12-31 — art. 52jb ust. 5; 2026/1098 od 2027-01-01 — art. 2, 45ba, 45c, 45cd, 45ce–45cf (uchylone); 2026/1354 od 2027-01-01 — art. 14; 2026/1541 od 2027-01-01 — art. 26, 26gb (uchylony), 26i, 52jb ust. 2a, 5a; 2026/1542 od 2027-01-01 — art. 21, 23b, 23z, 26e, 26ga; 2026/1585 od 2027-01-01 — art. 2, 11, 17 ust. 1 pkt 2, ust. 1j, 19, 22, 22b, 22h, 22i, 23s, 24, 30a, 30h; 2026/1586 od 2027-01-01 — art. 21 ust. 1 pkt 157, ust. 49; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 140a (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 od 2027-01-01 — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 od 2026-12-31 — art. 38eb ust. 5; 2026/1541 od 2027-01-01 — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 od 2027-01-01 — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 od 2027-01-01 — art. 38ae; 2026/1585 od 2027-01-01 — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 od 2027-01-01 — art. 6, 24a, 24f, 24q, 24r; 2026/1762 od 2027-01-01 — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 od 2026-12-26 — art. 48, 48b; 2026/1542 od 2027-01-01 — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 od 2027-01-01 — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
+**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 od 2027-01-01 — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (nowelizacje po t.j. — W-2/W-4–W-6: 2026/1669 w mocy od 2026-12-26; wcześniej 2026-12-24: W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2027-01-01).
 **Stan prawny na dzień:** 2026-12-29 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Hasła spraw:** CIT estoński, ryczałt od dochodów spółek, podatek dochodowy spółki, spółka z o.o. podatek, koszty uzyskania przychodu spółki
@@ -234,18 +234,19 @@ WYŁĄCZENIA (katalog w art. 24ca ust. 14, NIE zamknięty w tym module —
     działalności leczniczej, transakcji z ust. 2 pkt 2) — lit. f
     (przetwórstwo węgla koksowego i hutnictwo) w brzmieniu od 2026-11-30
     (2026/1585, art. 6 noweli; stosowana od roku podatkowego rozpoczętego
-    po 2025-12-31, art. 4 ust. 2 pkt 4); [OD 2027-01-01: 2026/1585] lit. e —
+    po 2025-12-31, art. 4 ust. 2 pkt 4); lit. e (w mocy od 2027-01-01,
+    2026/1585; od roku podatkowego rozpoczętego po 2026-12-31, art. 4 ust. 2) —
     sprzedaż energii elektrycznej, ciepła lub gazu przewodowego
-  □ [OD 2027-01-01: 2026/1542] art. 24ca ust. 10 pkt 2 — przychody
+  □ art. 24ca ust. 10 pkt 2 (w brzmieniu od 2027-01-01, 2026/1542) — przychody
     uwzględniane przy dochodzie zwolnionym z art. 17 ust. 1 pkt 34a
 
-[OD 2027-01-01: 2026/1762] art. 17 ust. 1 pkt 26 — zwolnienie podmiotów
+Art. 17 ust. 1 pkt 26 (w brzmieniu od 2027-01-01, 2026/1762) — zwolnienie podmiotów
   zarządzających portami (bez zysków kapitałowych): lit. a działalność z art. 10a
   ust. 1 ustawy o portach i przystaniach morskich, lit. b pozostała działalność
   w limicie pomocy publicznej z art. 10a ust. 2–4; ust. 14 (nowy) — ostateczna
   decyzja o zwrocie pomocy = utrata zwolnienia z lit. b w jej zakresie.
   Dochody roku podatkowego rozpoczynającego się po 2026-12-31 (art. 3 ust. 1 noweli).
-[OD 2027-01-01: 2026/1584] art. 38ae (nowy) — PODWYŻSZONA stawka podatku z art. 19
+Art. 38ae (w mocy od 2027-01-01, 2026/1584) — PODWYŻSZONA stawka podatku z art. 19
   ust. 1: 30% (rok podatkowy rozpoczynający się w 2027 r.), 26% (2028 r.), 23% (2029 r.;
   przesunięcia i przedłużenia — ust. 2–3) dla podatników z ust. 4 i 13: m.in. wydobycie
   gazu/ropy, produkcja i obrót paliwami ciekłymi, obrót gazem, przesył i dystrybucja
@@ -285,8 +286,9 @@ CAŁKOWICIE nieobecny temat
      spółki ZALEŻNEJ, na PODSTAWIE tytułu WŁASNOŚCI
   3) NIE JEST spółką tworzącą PODATKOWĄ grupę kapitałową (PGK) —
      WYKLUCZENIE wzajemne Z wyżej wymienionym reżimem
-  4) NIE KORZYSTA ze zwolnień z art. 17 ust. 1 pkt 34 i 34a (strefa,
-     decyzja o wsparciu; [OD 2027-01-01: 2026/1542] tylko pkt 34a)
+  4) NIE KORZYSTA ze zwolnień z art. 17 ust. 1 pkt 34a (decyzja
+     o wsparciu; w brzmieniu od 2027-01-01, 2026/1542 — do 2026-12-31 także
+     z pkt 34, strefa)
   5) PROWADZI rzeczywistą działalność gospodarczą
   6) NIE MA — nawet pośrednio — udziałowca z raju podatkowego, z listy UE
      jurysdykcji niechętnych współpracy ani z kraju bez umowy podatkowej
@@ -365,7 +367,8 @@ w roku (art. 11k ust. 2; osobno strona kosztowa i przychodowa, ust. 3):
   Inna: 2 mln zł
   Z podmiotem z raju podatkowego (ust. 2a): finansowa 2,5 mln zł, inna 500 tys. zł
   Zwolnienia: art. 11n (m.in. pkt 1 — strony krajowe bez straty podatkowej
-  i bez zwolnień z art. 6 i art. 17 ust. 1 pkt 34, 34a)
+  i bez zwolnień z art. 6 i art. 17 ust. 1 pkt 34a; do 2026-12-31 także
+  pkt 34 — 2026/1542)
 
 DOKUMENTACJA:
   Local file — do końca 10. miesiąca po roku podatkowym (art. 11k ust. 1)
@@ -492,9 +495,13 @@ Warunki do spełnienia łącznie (art. 28j CIT — weryfikuj w ELI (RZĄD 1)):
     inwestycyjnych i praw z fundacji/trustów (ust. 1 pkt 5)
   □ Zatrudnienie co najmniej 3 osób (etaty, nie udziałowcy) na umowę
     o pracę przez co najmniej 300 dni w roku podatkowym (rok inny niż 12
-    miesięcy — 82% dni) ALBO wydatki ≥ 3× przeciętne wynagrodzenie miesięcznie na
-    wynagrodzenia ≥ 3 osób fizycznych na innej umowie, jeżeli podatnik
-    jest od nich płatnikiem PIT lub składek (art. 28j ust. 1 pkt 3;
+    miesięcy — 82% dni) ALBO miesięczne wydatki ≥ 3× przeciętne miesięczne
+    wynagrodzenie w sektorze przedsiębiorstw na wynagrodzenia ≥ 3 osób
+    fizycznych niebędących udziałowcami ani wspólnikami, na umowie o pracę
+    LUB innej, jeżeli podatnik jest od nich płatnikiem PIT lub składek
+    (art. 28j ust. 1 pkt 3; lit. b w brzmieniu od 2027-01-01, 2026/1585,
+    od roku podatkowego rozpoczętego po 2026-12-31 — wcześniej tylko umowa
+    inna niż o pracę;
     mały podatnik w 1. roku — 1 osoba, ust. 3; rozpoczynający działalność —
     warunek nie dotyczy roku startu i 2 kolejnych lat, ale od 2. roku co rok
     +1 etat, ust. 2 pkt 2) (KOREKTA 2026-12-16:
@@ -507,8 +514,8 @@ Warunki do spełnienia łącznie (art. 28j CIT — weryfikuj w ELI (RZĄD 1)):
   □ Brak sprawozdań finansowych według MSR za okres ryczałtu (ust. 1 pkt 6)
   □ Złożenie zawiadomienia ZAW-RD do końca PIERWSZEGO miesiąca pierwszego
     roku podatkowego ryczałtu (ust. 1 pkt 7)
-  □ Brak wyłączeń z art. 28k (m.in. przedsiębiorstwa finansowe, upadłość,
-    likwidacja, przez co najmniej 24 miesiące podmioty z połączeń i aportów)
+  □ Brak wyłączeń z art. 28k (m.in. przedsiębiorstwa finansowe, dochody
+    z art. 17 ust. 1 pkt 34a, upadłość, likwidacja, przez co najmniej 24 miesiące podmioty z połączeń i aportów)
 
 Opodatkowanie (art. 28m ust. 1): zysk podzielony i zaliczki, ALE TAKŻE bez
   dystrybucji — ukryte zyski, wydatki niezwiązane z działalnością, zmiana
@@ -517,11 +524,12 @@ Opodatkowanie (art. 28m ust. 1): zysk podzielony i zaliczki, ALE TAKŻE bez
 Stawki: 10% (mały podatnik oraz podatnik rozpoczynający działalność) / 20% (pozostali) — art. 28o ust. 1 (t.j. Dz.U. 2026 poz. 554)
 Efektywna stawka przy wypłacie + PIT: ok. 20% / 25% — weryfikuj
 
-INTERPRETACJA OGÓLNA MF DD8.8203.1.2023 z 25.01.2024:
-  → Przejście na estoński CIT możliwe w trakcie roku (nie tylko od 1 stycznia)
+INTERPRETACJA OGÓLNA MF DD8.8203.1.2023 z 25.01.2024 — tylko wybory sprzed
+  2027-01-01 (art. 28j ust. 5 uchylony, 2026/1585 — niżej):
+  → Przejście na estoński CIT możliwe było w trakcie roku (nie tylko od 1 stycznia)
   → Wymagane: zawiadomienie do końca pierwszego miesiąca ryczałtu +
     zamknięcie ksiąg i SF w 3 miesiące od dnia bilansowego (może być po
-    zawiadomieniu); od 2027 r. ten tryb uchylony — niżej
+    zawiadomieniu)
   → Weryfikuj: web_search "DD8.8203.1.2023 estoński CIT przejście w trakcie roku"
 
 ⚠️ PUŁAPKA — ZYSK NA KAPITALE ZAPASOWYM (KIS 0111-KDIB2-1.4010.342.2021.2.MK, 18.11.2021):
@@ -532,26 +540,27 @@ INTERPRETACJA OGÓLNA MF DD8.8203.1.2023 z 25.01.2024:
 ⚠️ UKRYTY ZYSK (art. 28m ust. 3 CIT):
   → Świadczenia na rzecz wspólnika lub podmiotu powiązanego związane z prawem
     do zysku: m.in. POŻYCZKA dla wspólnika (nawet rynkowa), nadwyżka ponad cenę
-    rynkową, darowizny, reprezentacja, podwyższenie kapitału z zysku; wyjątki
+    rynkową, darowizny, reprezentacja, podwyższenie kapitału z zysku; bez względu na źródło
+    finansowania, także z zysków sprzed ryczałtu (od 2027-01-01, 2026/1585); wyjątki
     (wynagrodzenia do limitu, 50% kosztów aut mieszanych) — ust. 4
   → Weryfikuj: web_search "ukryty zysk estoński CIT definicja KIS 2024 2025"
 
 web_search: "estoński CIT 2025 2026 stawka warunki wybór MF"
 
-[OD 2027-01-01: 2026/1585] ESTOŃSKI CIT — zmiany (stosowane od roku podatkowego
+ESTOŃSKI CIT — ZMIANY W MOCY OD 2027-01-01 (2026/1585; stosowane od roku podatkowego
   rozpoczynającego się po 2026-12-31, art. 4 ust. 2 noweli):
   □ art. 28j ust. 5 (wybór ryczałtu w trakcie roku po zamknięciu ksiąg
     i sporządzeniu SF) — UCHYLONY; wybór dokonany przed 2027-01-01 —
     warunek SF spełniony także przy SF sporządzonym do 2027-01-31
     i przesłanym Szefowi KAS (art. 5 noweli; korekta/wznowienie)
-  □ art. 28j ust. 1 pkt 3 lit. b — wariant kosztowy obejmie wynagrodzenia
+  □ art. 28j ust. 1 pkt 3 lit. b — wariant kosztowy obejmuje wynagrodzenia
     z umów O PRACĘ LUB innych, z co najmniej 3 osobami: wydatki co najmniej 3 × przeciętne miesięczne wynagrodzenie
     w sektorze przedsiębiorstw, osoby niebędące udziałowcami/wspólnikami
   □ art. 28h ust. 4 (wypłata po rezygnacji/utracie — domniemanie zysku
     z okresu ryczałtu), art. 28m ust. 3 (ukryte zyski obejmują świadczenia
     pokrywane z zysków sprzed ryczałtu), ust. 3a (wydatki niezwiązane
     z działalnością), art. 28e ust. 2 — uchylony
-  □ [OD 2027-01-01: 2026/1542] art. 28k ust. 1 pkt 3 — wyłączenie:
+  □ art. 28k ust. 1 pkt 3 (w brzmieniu od 2027-01-01, 2026/1542) — wyłączenie:
     podatnicy z dochodami z art. 17 ust. 1 pkt 34a (decyzja o wsparciu);
     pkt 34 (zezwolenie strefowe) uchylony
 ```

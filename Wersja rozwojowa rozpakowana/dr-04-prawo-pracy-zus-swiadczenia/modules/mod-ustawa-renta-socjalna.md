@@ -1,6 +1,6 @@
 # Moduł — Renta socjalna i dodatek dopełniający
 
-**Akt:** URS (ustawa o rencie socjalnej) — t.j. Dz.U. 2026 poz. 377 (przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 5 w nowym brzmieniu).
+**Akt:** URS (ustawa o rencie socjalnej) — t.j. Dz.U. 2026 poz. 377 (przyszłe ujęte w t.j.: 2026/26 od 2027-01-01 — art. 5 w nowym brzmieniu).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 4–7, 9, 10, 12).
 **Stan prawny na dzień:** 2026-12-19 (zmiany późniejsze sprawdź w ELI).
 

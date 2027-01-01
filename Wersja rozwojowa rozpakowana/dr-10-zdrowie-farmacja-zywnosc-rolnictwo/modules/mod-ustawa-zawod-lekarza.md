@@ -1,9 +1,9 @@
 # Modul - Zawood lekarza i lekarza dentysty
 
-**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
-**Akt:** UZL (ustawa o zawodach lekarza i lekarza dentysty) — t.j. Dz.U. 2026 poz. 37 (zm. po t.j.: 2026/203 od 2026-03-05 — art. 7; 2026/791 od 2026-07-01 — art. 3, 15b, 15d, 15f, 15g, 15h, 41a).
+**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 od 2027-01-01 — art. 28; 2026/1804 [OD 2027-01-31: 2026/1804] — art. 8a).
+**Akt:** UZL (ustawa o zawodach lekarza i lekarza dentysty) — t.j. Dz.U. 2026 poz. 37 (zm. po t.j.: 2026/203 od 2026-03-05 — art. 7; 2026/791 od 2026-07-01 — art. 3, 15b, 15d, 15f, 15g, 15h, 41a; 2026/1814 od 2027-01-01 — art. 45 ust. 2b (uchylony), 2c).
 **Akt:** UIL (ustawa o izbach lekarskich) — t.j. Dz.U. 2021 poz. 1342 (zm. po t.j.: 2023/1234 od 2023-07-14 — art. 49).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny
@@ -52,6 +52,14 @@ Dokumentacja medyczna: ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) —
   świadczenie niezrealizowane); dokumentacja dzieci do 2. r.ż. — 22
   lata. Potwierdzone w 8+ źródłach (prawo.pl, lexlege.pl, arslege.pl,
   archiwum RPP, NIL, termedia.pl).
+```
+
+## Odplatnosc na e-recepcie
+```
+Narzedzie informatyczne: od 2027-01-01 art. 11g ustawy o systemie informacji w ochronie zdrowia (do 2026-12-31: art. 9b); dobrowolne.
+                 Lekarz nie odpowiada za jego bledne dzialanie wskutek rozbieznosci z przepisami prawa (art. 45 ust. 2c),
+                 ale lekarz bez umowy z NFZ zwraca refundacje z odsetkami za dane niezgodne ze stanem faktycznym
+                 (art. 48 ust. 7a pkt 5 ustawy refundacyjnej; nie dotyczy lekarza ubezpieczenia zdrowotnego)
 ```
 
 ## Odpowiedzialnosc dyscyplinarna

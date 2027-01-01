@@ -1,6 +1,6 @@
 # mod-ustawa-PZP-certyfikacja-wykonawcow
 
-**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
+**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 od 2027-01-01 — art. 11).
 **Akt:** UCW (ustawa o certyfikacji wykonawców zamówień publicznych) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1235 (zm.: 2026/421 od 2026-07-12 — art. 37).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -35,7 +35,7 @@ CERTYFIKACJA potwierdza (art. 3 ustawy), w zakresie wskazanym przez wykonawcę:
   □ zdolność do należytego wykonania zamówienia — art. 112 ust. 2 PZP (art. 5); do upływu 4 lat od
     ogłoszenia ustawy (11.09.2025) nie obejmuje kwalifikacji zawodowych i doświadczenia przy
     dostawach i usługach — certyfikatu w tym zakresie nie składa się (art. 40, art. 41 ust. 2);
-    przy robotach — tylko poziomy z rozporządzenia Dz.U. 2026 poz. 1393 [OD 2027-01-01: 2026/1393]
+    przy robotach — tylko poziomy z rozporządzenia Dz.U. 2026 poz. 1393 (od 2027-01-01)
 NIE DOTYCZY: zamówienia w dziedzinach obronności i bezpieczeństwa (art. 1 ust. 3); postępowania
   wszczęte przed 12.07.2026 — przepisy dotychczasowe (art. 41 ust. 1)
 DOMNIEMANIE (art. 8): wykonawca nie podlega wykluczeniu / jest zdolny; obalić można tylko

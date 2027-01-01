@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.230 (2027-01-01): Stan prawny na 1.01.2027: zmiany, które weszły w życie, opisane jako obowiązujące; nowe akty 2026/1804, 1809, 1814 z przepisami przejściowymi (ELI 2027-01-01)
 - 6.229 (2026-12-31): Konwencje wielostronne wiążące Polskę (70 aktów, adresy z ELI), ustawa o nabywaniu nieruchomości przez cudzoziemców, routing ostateczności i prawomocności decyzji
 - 6.228 (2026-12-31): Mapa aktów: Konwencja wiedeńska o prawie traktatów, Dz.U. 1990 nr 74 poz. 439 (ELI 2026-12-31)
 - 6.227 (2026-12-30): Przeglad ELI 2026-12-30: 2026/1785, 1790, 1791, 1797, 1799, 1801 (SIGIIF, CRBR, progi ESG, zabytki od 2028); UPol 2026/1781; daty zmian z obu zrodel ELI

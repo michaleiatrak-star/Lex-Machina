@@ -1,6 +1,6 @@
 # Moduł — Reklamacje na rynku finansowym i Rzecznik Finansowy
 
-**Akt:** URRF (ustawa o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej) — t.j. Dz.U. 2026 poz. 823 (zm. po t.j.: przyszłe 2026/1098 [OD 2027-01-01: 2026/1098], 2026/1206 [OD 2027-01-11: 2026/1206] — sprawdź w ELI).
+**Akt:** URRF (ustawa o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej) — t.j. Dz.U. 2026 poz. 823 (zm. po t.j.: przyszłe 2026/1098 od 2027-01-01, 2026/1206 [OD 2027-01-11: 2026/1206] — sprawdź w ELI).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 3, 5–9, 17, 35, 36, 38).
 **Stan prawny na dzień:** 2026-12-19 (zmiany późniejsze sprawdź w ELI).
 **Przepisy przejściowe spoza t.j. (pkt 2 obwieszczenia):** art. 2 ustawy 2025/1545 — reklamacje złożone i nierozpatrzone przed 2026-02-13 według przepisów dotychczasowych.

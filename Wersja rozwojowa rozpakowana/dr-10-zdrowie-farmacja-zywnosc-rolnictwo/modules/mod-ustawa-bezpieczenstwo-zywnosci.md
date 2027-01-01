@@ -1,17 +1,17 @@
 # Moduł — Bezpieczeństwo żywności i żywienia
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b; 2026/1814 od 2027-01-01 — art. 2 pkt 35a, 4, 4aa–4ad, 4d, 4e, 37azh (dodany), 52, 54, 63, 96 ust. 4², 96a; 2026/1814 [OD 2027-01-14: 2026/1814] — art. 81 ust. 1a; 2026/1814 [OD 2027-04-01: 2026/1814] — art. 36z ust. 2a; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 4ab ust. 1 i 3a, 4ac ust. 8 i 9, 4ad ust. 7a i 7b, 36z ust. 2, 72 ust. 5 pkt 9, 72a ust. 1, 78 ust. 1 pkt 6a, 87 ust. 4, 95 ust. 1b, 127c ust. 1; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 36z ust. 5–7, 72a ust. 1a i 3).
 **Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 4, 25, 27, 37aa–37azb (dodane, rozdz. 3a–3d)).
-**Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d–21f (uchylone); 2026/26 [OD 2027-01-01: 2026/26] — art. 47; 2026/1591 od 2026-12-17 — bez zmiany tekstu UZChZ: zmienia art. 2 ust. 3 zd. 2 ustawy z 17.03.2021 o zmianie UZChZ (wykaz obowiązuje do 2029-06-30); 2026/1618 od 2026-12-19 — art. 41).
+**Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d–21f (uchylone); 2026/26 od 2027-01-01 — art. 47; 2026/1591 od 2026-12-17 — bez zmiany tekstu UZChZ: zmienia art. 2 ust. 3 zd. 2 ustawy z 17.03.2021 o zmianie UZChZ (wykaz obowiązuje do 2029-06-30); 2026/1618 od 2026-12-19 — art. 41).
 **Akt:** UZP (ustawa o zdrowiu publicznym) — t.j. Dz.U. 2026 poz. 149 (zm. po t.j.: 2026/1004 od 2026-08-27 — art. 8b).
-**Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399 (przyszłe ujęte w t.j.: 2026/1123 [OD 2027-09-01: 2026/1123] — art. 103 ust. 1 pkt 10, art. 103 ust. 1 pkt 11 (dodany), art. 103 ust. 2 pkt 2).
+**Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399 (zm. po t.j.: 2026/1814 od 2027-01-01 — art. 29a ust. 1, 2, 2d, 2i (dodany), 5 (uchylony); 2026/1814 [OD 2027-07-01: 2026/1814] — art. 29a ust. 2g i 2h; przyszłe ujęte w t.j.: 2026/1123 [OD 2027-09-01: 2026/1123] — art. 103 ust. 1 pkt 10, art. 103 ust. 1 pkt 11 (dodany), art. 103 ust. 2 pkt 2).
 **Akt:** UJHAR (ustawa o jakości handlowej artykułów rolno-spożywczych) — t.j. Dz.U. 2023 poz. 1980 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 2, 3, 4, 10, 12, 12a, 13, 14, 15a, 15b, 15d, 17, 17a, 17d, 17e (dodany), 18, 20, 23a (dodany), 24, 24d, 24e (dodane), 25, 27a, 29, 30, 31, 32, 35, 39, 39f–39j (dodane, rozdz. 4b), 39k (dodany), 40, 40a, 40b).
 **Akt:** UPPZ (ustawa o produktach pochodzenia zwierzęcego) — t.j. Dz.U. 2026 poz. 981.
 **Akt:** UIW (ustawa o Inspekcji Weterynaryjnej) — t.j. Dz.U. 2024 poz. 12 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 1, 2, 3, 4, 4b (dodany), 5, 8a, 12, 13, 14, 14c (uchylony), 15c, 15d–15e (uchylone), 15i, 16, 17, 18, 21, 21b (dodany), 24a–24d (dodane), 25, 25a, 25e, 25f, 25h–25j (dodane, rozdz. 3a), 30, 31, 37b (dodany)).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
 **Akt:** UARiMR (ustawa o Agencji Restrukturyzacji i Modernizacji Rolnictwa) — t.j. Dz.U. 2026 poz. 942 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 27a, 39a).
 **Akt:** UPSWPR (ustawa o Planie Strategicznym dla Wspólnej Polityki Rolnej 2023–2027) — t.j. Dz.U. 2026 poz. 1462.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⚠️ PODZIELONY 2026-08-12 (audyt-systemu-v4/references/CHECKLIST-DEDUP.md —
@@ -26,7 +26,7 @@
 
 ## Akt prawny / źródło
 - Ustawa o bezpieczeństwie żywności i żywienia — Dz.U. 2026 poz. 1399 (t.j., obwieszczenie z 2.10.2026,
-  stan prawny na 28.09.2026; obejmuje zmiany Dz.U. 2025 poz. 1424 i 2026 poz. 1123); po t.j. brak zmian
+  stan prawny na 28.09.2026; obejmuje zmiany Dz.U. 2025 poz. 1424 i 2026 poz. 1123); po t.j.: Dz.U. 2026 poz. 1814 — tylko art. 29a (żywność specjalnego przeznaczenia z zagranicy: od 2027-01-01 wymagane potwierdzenie ministra zdrowia, a do wydania z apteki ogólnodostępnej recepta lekarza — ust. 1, 2, 2i)
   ✅ [VER: ELI DU/2026/1399, RZĄD 1, 2026-10-31] (poprzednio t.j. Dz.U. 2023 poz. 1448)
   - **Rejestr zakładów — zmiana danych (od 5.11.2025, Dz.U. 2025 poz. 1424):** zmiana danych podmiotu wpisanego
     do rejestru zakładów → wniosek o zmianę, pisemnie, na urzędowym wzorze, **w 30 dni od zmiany**; zmiana podmiotu

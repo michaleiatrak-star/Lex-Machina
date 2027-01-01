@@ -9,7 +9,7 @@ source_policy: "RZĄD 1 only"
 # Ustawa zasiłkowa — choroba i macierzyństwo F-108/30
 
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
+**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 od 2027-01-01 — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -85,17 +85,16 @@ zdarzenia — odczytaj aktualny katalog.
 | art. 17 ust. 1a | praca zarobkowa = każda czynność o charakterze zarobkowym, niezależnie od podstawy prawnej; wyłączone czynności incydentalne wymagane istotnymi okolicznościami; **polecenie pracodawcy nie jest istotną okolicznością** | 13.04.2026 |
 | art. 17 ust. 1b | aktywność niezgodna z celem = działania utrudniające lub wydłużające leczenie lub rekonwalescencję; wyłączone zwykłe czynności dnia codziennego i czynności incydentalne wymagane istotnymi okolicznościami | 13.04.2026 |
 | art. 17 ust. 1c | przy ≥2 tytułach ubezpieczenia niezdolność dotyczy każdego tytułu, dla którego odrębnie wystawia się zwolnienie | 13.04.2026 |
-| art. 17 ust. 1d | na żądanie ubezpieczonego można **nie wystawić** zwolnienia z tytułu, w ramach którego praca może być wykonywana z uwagi na jej rodzaj | ⏳ **1.01.2027** |
-| art. 17 ust. 1e | w przypadku z ust. 1d obowiązek poinformowania płatnika (art. 61 ust. 1 pkt 1) o okresie zwolnienia z innego tytułu | ⏳ **1.01.2027** |
-| art. 9 ust. 4 | jeden okres zasiłkowy niezależnie od liczby tytułów, także w przypadku z art. 17 ust. 1d | ⏳ **1.01.2027** |
+| art. 17 ust. 1d | na żądanie ubezpieczonego można **nie wystawić** zwolnienia z tytułu, w ramach którego praca może być wykonywana z uwagi na jej rodzaj | 1.01.2027 |
+| art. 17 ust. 1e | w przypadku z ust. 1d obowiązek poinformowania płatnika (art. 61 ust. 1 pkt 1) o okresie zwolnienia z innego tytułu | 1.01.2027 |
+| art. 9 ust. 4 | jeden okres zasiłkowy niezależnie od liczby tytułów, także w przypadku z art. 17 ust. 1d | 1.01.2027 |
 | art. 17 ust. 2 | zasiłek nie przysługuje, gdy zaświadczenie lekarskie sfałszowano | bez zmian |
 | art. 17 ust. 4 | ust. 1–2 stosuje się odpowiednio po ustaniu tytułu ubezpieczenia | 13.04.2026 |
 
-⛔ **Pułapka temporalna.** Ust. 1d–1e i art. 9 ust. 4 **są już w tekście
-jednolitym 2026/854**, oznaczone przypisem „wejdzie w życie z dniem 1 stycznia
-2027 r.". Odczyt t.j. bez przypisów prowadzi do zastosowania ich przed czasem.
-Do 31.12.2026 „L4 u jednego płatnika, praca u drugiego" nie ma podstawy w
-art. 17 — obowiązuje ust. 1c (niezdolność dotyczy każdego tytułu).
+⛔ **Pułapka temporalna.** Ust. 1d–1e i art. 9 ust. 4 obowiązują od 1.01.2027
+(art. 43 pkt 3 ustawy 2026/26). Do 31.12.2026 „L4 u jednego płatnika, praca u
+drugiego" nie miało podstawy w art. 17 — stosowało się samo ust. 1c
+(niezdolność dotyczy każdego tytułu).
 
 ⛔ **Przepis przejściowy (art. 39 ustawy 2026/26):** do postępowań w sprawie
 okoliczności z art. 17 ust. 1 w brzmieniu dotychczasowym, wszczętych i
@@ -110,9 +109,9 @@ nie wywodź jednego z drugiego bez odczytu KP.
 Art. 18: świadczenie przysługuje po wyczerpaniu zasiłku chorobowego, gdy
 ubezpieczony nadal jest niezdolny do pracy, a dalsze leczenie lub rehabilitacja
 rokują odzyskanie zdolności do pracy. Maksymalny okres to 12 miesięcy.
-Pełne wyłączenia i tryb orzeczniczy wymagają odczytu art. 18–22. Od 1.01.2027
-orzeczenie lekarza orzecznika wydaje się w trybie ustawy o systemie ubezpieczeń
-społecznych (nowe brzmienie art. 18 ust. 3, uchylone ust. 4–6).
+Pełne wyłączenia i tryb orzeczniczy wymagają odczytu art. 18–22. Orzeczenie
+lekarza orzecznika wydaje się w trybie ustawy o systemie ubezpieczeń społecznych
+(art. 18 ust. 3 w brzmieniu od 1.01.2027, 2026/26; ust. 4–6 uchylone).
 
 ## 6. Zasiłek macierzyński — Rozdział 6
 

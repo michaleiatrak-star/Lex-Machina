@@ -1,8 +1,8 @@
-d65d394284cd4517c71b2366ea84c364261b55aeeaad7925f7eb90d17e42c17d  ./KATALOG-TJ.md
-5f9d097df35132f63babea96ef418ae594fc988d239d90701f033145788c7b8d  ./MAPA-AKTOW.md
+c7ead7ea703874008836658a4d962188d65ca84449d69377c8b839fa54ec0a78  ./KATALOG-TJ.md
+2c6f927538ae780ffc2907cdf35125e7a0a1e6fa41e76a7cf285167a0754ebe3  ./MAPA-AKTOW.md
 87997b6a2385ed2002d50f985ffdb901e4da816ad1bd9efdbd91586ff4e0859b  ./MAPA-POKRYCIA.md
 7114bc8b687168e76fb874a553183db97691e69a7864d60a31f348a6e408dc3f  ./PORTABILITY-MANIFEST.md
-a31060d516a8dd34fdb8644b953581039447fcb8be01748d830d7b7be6108f37  ./SKILL.md
+56a43770d5f76a7a7e89d86729c02efb695951ba226d1dd28fe70a96d1388486  ./SKILL.md
 89ed3ca62a1e2340b89b8c4c5f9fcc52bf8119732cc3423b4d66c6d6b9fd8d80  ./WZORY-URZEDOWE.md
 d015e63761fe4291d6a7faa309515a05d52d9d0e65242b36d2693f056fef03b1  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -45,7 +45,7 @@ f594a0797650d7d40ac171b36b33d57baca4bd375946e0172d37f4189063f71f  ./modules/mod-
 771766a122d162c9de9f1ca77bb4e0efe004b2f0952c2cf92e4b8291ae3ef651  ./modules/mod-KK-cyberprzestepstwa-szczegolowy.md
 e514621abe16008792191e1fe44a8373fe33e2e8ec0300ee13f7131814684771  ./modules/mod-KK-kodeks-karny.md
 e05cd5296b7ba98b0ff0712481966dd53aebdaafeb12e906afa0f1c63ed002af  ./modules/mod-KK-kwalifikator-karnomaterialny.md
-243120b96cd338659b5dfc19343659e75b8cde917d2a887fb57e60bfe511ccde  ./modules/mod-KK-przemoc-domowa-szczegolowy.md
+9f74f3bc9c610dc5ef97b3e2d4d6503817a87569570cc6e6df8c30aedfc23faf  ./modules/mod-KK-przemoc-domowa-szczegolowy.md
 3ba66b9b4762cde891f6c5ba6123db830e4cf17437a866e9d033d15e3e450d52  ./modules/mod-KK-slupy-fikcyjna-reprezentacja-spolki.md
 e27578cddbe72ff90f090315c73639794d6eb1b97edb90312f44c23b2cd18686  ./modules/mod-KKS-karny-skarbowy-i-AML.md
 28c107ad9e55b37212043a1df6a7cda856c8c50cbe670c3d39870c48a5a0995f  ./modules/mod-KKW-current-state-COV.md
@@ -69,7 +69,7 @@ b49876b528001d1a60b0ad186336aead9bff41d2e11952b53601c6c0bd52bd69  ./modules/mod-
 1147e6b203def3c05120923e80d18e5b645d49b92eba09ff1d7c8476c817c9bb  ./modules/mod-KW-current-state-COV.md
 2f4bb27920279a742eae56824920cb12fd51b3f4aa0f74e2cdb326444981de60  ./modules/mod-KW-kodeks-wykroczen.md
 e635d95a0d71c53fe14db3b06b95bdf388cb693f3368f86938a6399aaf03c183  ./modules/mod-PRD-nowe-przestepstwa-drogowe-BRD.md
-367a7149e0f1dd6331d5a46992062e393c4868dc95dc2bc02810b2594e688f01  ./modules/mod-PRD-prawo-jazdy-punkty-karne.md
+00367466a4a6d0dabc1d0d57e2da34bac78e8015eede54efe15220f6cece8662  ./modules/mod-PRD-prawo-jazdy-punkty-karne.md
 05a60bb35fef174dd16a248f1326986484d160585dac8304b1bdbfb5e79a23db  ./modules/mod-czynny-zal-KK-KKS-samooskarzenie.md
 9afa6833fcc82db2fb9aee6fd9bd71f372b43b957ba5b1e3966ea713d4afbbd5  ./modules/mod-dobrowolne-poddanie-sie-karze-KPK.md
 61b60baf30a3829bbaeac45b44dd7d4cf4980b6416b3e08180656011a502177b  ./modules/mod-grzywny-mandaty-szczegolowe.md
@@ -79,8 +79,8 @@ e635d95a0d71c53fe14db3b06b95bdf388cb693f3368f86938a6399aaf03c183  ./modules/mod-
 7db820f2d49c680a0e55908089058bb0702063bcee421ad5a2fcba70238da654  ./modules/mod-podmiana-czesci-naprawa-oszustwo.md
 b1fce55682e171659346cb8a0a477dc584e86244f9b73d39f9244d00bff30fc1  ./modules/mod-poreczenie-majatkowe-kaucja-karna.md
 166e96f68482baf7d3c2b53827964b1105659c3bc0c92c26e429de7ca5a46c2e  ./modules/mod-przepisy-wprowadzajace-DR03.md
-04e4d97609ebef056aec11c7cc59527bfa50dad24447ab3c967fd41768130ef1  ./modules/mod-przerobki-modyfikacje-pojazdow.md
-255d4ddef074788e6fbd192c90f882e174e318ffc7d3484b713aedc305ad1216  ./modules/mod-przymusowe-leczenie-odwykowe.md
+befe071b6f1cc99eb2687c0a235c560e17972f25a5b5ae741272f7854d4b617d  ./modules/mod-przerobki-modyfikacje-pojazdow.md
+de87ed05f422eb039c5650255be9e3ab44a0ef995e8aadf3cc5f8f801f2a4f48  ./modules/mod-przymusowe-leczenie-odwykowe.md
 b2145a55756cf200b1fbbca041ad2a1fb8da37473c8baa8b0d5b0ca149cc5c7a  ./modules/mod-swiadek-koronny-duzy-maly.md
 d392547b800448abb084c121bb5d3db216524f8fe7f3d4320dee5bfb7fa195d6  ./modules/mod-tajemnica-zawodowa-poufnosc.md
 31537625b09b9d4ba49339d26a2e45c99aa4f73338ca19d8d7fbd5d263163ef1  ./modules/mod-ustawa-KRK-rejestr-karny.md
@@ -89,5 +89,5 @@ e95bc41600d64bc408d85ff5b8d665f3cf93c02a01dc5644ec8c5440cf9b9d4c  ./modules/mod-
 1c765bfea7178752e7290abc049646056add52909c44a63b04a459268631125a  ./modules/mod-ustawa-ochrona-pokrzywdzonego-swiadka.md
 de6e0785d5b1216ea9ff51453cb7655450bf1d3a587f7fa2e9469a3909696c8b  ./modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md
 c8990570b1cf52ed12747c5637d0379ed91badbf6dba032f5adde58595b03b66  ./modules/mod-ustawa-oplaty-w-sprawach-karnych.md
-e07353b34846c00e3313c4d9c45732a3bbdb0de43e30a4fc8508931859cf28d0  ./references/CHANGELOG.md
+314c9b96bdd41ba1fbf288c6b490c6084bf796950472f28193e3d4bc931fe35c  ./references/CHANGELOG.md
 c537bcd52ab8b224148b204932e65753214dbef21468654ff293799339ba752d  ./references/HISTORIA-ZMIAN-PLIKOW.md

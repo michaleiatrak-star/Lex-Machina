@@ -1,7 +1,7 @@
 # mod-dodatek-pielegnacyjny-swiadczenie-rehabilitacyjne-wyrownawcze
 
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, a jako brzmienie przyszłe t.j. drukuje [OD 2027-01-01: 2026/26] art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
-**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, 2026/26 od 2027-01-01 — art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 od 2027-01-01 — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-12-18; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -80,7 +80,7 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
 □ AUTOMATYCZNIE, BEZ WNIOSKU — osoby, które UKOŃCZYŁY 75 LAT — ZUS
   przyznaje "z urzędu" i przelewa WRAZ z emeryturą/rentą
 □ PRZED 75. rokiem życia — WYMAGANY WNIOSEK, przyznawany gdy LEKARZ
-  ORZECZNIK ZUS (po sprzeciwie do 2026-12-31 komisja lekarska) stwierdzi w orzeczeniu:
+  ORZECZNIK ZUS (po sprzeciwie inny lekarz orzecznik) stwierdzi w orzeczeniu:
   CAŁKOWITĄ niezdolność DO PRACY ORAZ do SAMODZIELNEJ EGZYSTENCJI
   (łącznie — obie przesłanki)
 □ DOKUMENTACJA: zaświadczenie o stanie zdrowia na druku OL-9,
@@ -104,10 +104,10 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
   z gminy, a przy niezdolności do samodzielnej egzystencji także DODATEK
   DOPEŁNIAJĄCY z ZUS (art. 6a ustawy o rencie socjalnej, t.j. 2026/377)
 □ ODWOŁANIE od niekorzystnego orzeczenia lekarza orzecznika: SPRZECIW
-  w 14 dni od doręczenia — do 2026-12-31 do komisji lekarskiej ZUS
-  (art. 14 ust. 2a FUS), od 2027-01-01 do ZUS, sprawę rozpatruje
-  ponownie inny lekarz orzecznik (art. 85f SUS; dotyczy też spraw
-  w toku — art. 38 ust. 1 ustawy 2026/26); następnie ODWOŁANIE do
+  w 14 dni od doręczenia do ZUS, sprawę rozpatruje ponownie inny
+  lekarz orzecznik (art. 85f SUS, od 2027-01-01, także w sprawach
+  w toku — art. 38 ust. 1 ustawy 2026/26; do 2026-12-31 — komisja
+  lekarska, art. 14 ust. 2a FUS); następnie ODWOŁANIE do
   SĄDU (wydział pracy i ubezpieczeń społecznych)
 ```
 
@@ -172,7 +172,7 @@ przez emeryta/rencistę zakończenia pracy w UE/EFTA/UK (art. 75 ust. 1ba USOZ)
   co najmniej 6 TYGODNI przed zakończeniem okresu zasiłkowego
   (formularz ZNp-7 z zaświadczeniem OL-9)
 □ ODWOŁANIE: analogicznie do dodatku pielęgnacyjnego — sprzeciw
-  w 14 dni (komisja lekarska tylko do 2026-12-31), następnie sąd pracy i ubezpieczeń społecznych
+  w 14 dni do ZUS (art. 85f SUS), następnie sąd pracy i ubezpieczeń społecznych
 ```
 
 ---

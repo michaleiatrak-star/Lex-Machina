@@ -2,7 +2,7 @@
 
 ## Akt prawny
 **Ustawa z 27.03.2003 r. o planowaniu i zagospodarowaniu przestrzennym**
-**Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j., w mocy: 2026/781 od 2026-07-01 — art. 2, 8g, 15, 17, 20, 37ea, 37eb, 37eba (dodany), 37ebb (dodany), 37ec, 37ed, 37eea (dodany), 37efa (dodany), 37g, 37i, 37k, 53, 54, 62, 67h (przez zmianę art. 1 ustawy 2023/1688), 67i (przez zmianę art. 1 ustawy 2023/1688); 2026/781 od 2026-10-01 — art. 8f (przez zmianę art. 1 ustawy 2023/1688), 8g ust. 1a, 8h; 2026/781 [OD 2027-01-01: 2026/781] — art. 52, 63, 64b; 2026/912 od 2026-07-31 — art. 8e ust. 2 pkt 4, 17 pkt 6 lit. a tiret trzecie, 38b ust. 2 pkt 2 lit. e (związek metropolitalny pomorski); 2026/864 od 2026-10-01 — art. 53).
+**Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j., w mocy: 2026/781 od 2026-07-01 — art. 2, 8g, 15, 17, 20, 37ea, 37eb, 37eba (dodany), 37ebb (dodany), 37ec, 37ed, 37eea (dodany), 37efa (dodany), 37g, 37i, 37k, 53, 54, 62, 67h (przez zmianę art. 1 ustawy 2023/1688), 67i (przez zmianę art. 1 ustawy 2023/1688); 2026/781 od 2026-10-01 — art. 8f (przez zmianę art. 1 ustawy 2023/1688), 8g ust. 1a, 8h; 2026/781 od 2027-01-01 — art. 52, 63, 64b; 2026/912 od 2026-07-31 — art. 8e ust. 2 pkt 4, 17 pkt 6 lit. a tiret trzecie, 38b ust. 2 pkt 2 lit. e (związek metropolitalny pomorski); 2026/864 od 2026-10-01 — art. 53).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1; poprawki: wykaz zmian po t.j. podawał zmiany sprzed t.j. 2026/538; decyzja WZ wygasa po 5 latach od uprawomocnienia — art. 64c; 2026-12-16: art. 37a–37e uchwała krajobrazowa + TK P 20/19, DU/2023/2739).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
   ✅ VER: isap.sejm.gov.pl [2026-06-05] — zawsze weryfikuj aktualny stan w ELI (RZĄD 1)
@@ -59,9 +59,9 @@ Nowe: Zintegrowany Plan Inwestycyjny (ZPI, art. 37ea–37eg; od 24.09.2023). Spe
 ## WZ (Warunki Zabudowy) po reformie
 ```
 WZ możliwe: na wniosek złożony od 1.09.2026 tylko w gminie z POG (art. 59 ust. 3 ustawy 2023/1688 w brzmieniu 2026/781); teren w obszarze uzupełnienia zabudowy z POG (art. 61 ust. 1 pkt 1a; wyjątki ust. 1a, 3); sprawy wszczęte przed utratą mocy studium — bez pkt 1a (art. 59 ust. 2 ustawy 2023/1688) (KOREKTA 2026-12-16: było „Tylko jesli POG danej gminy uchwala taka możliwość (strefa uzupelnienia zabudowy)”)
-WZ wnioskodawca: do 31.12.2026 — każdy, bez tytułu do terenu (art. 63 ust. 1, 4); [OD 2027-01-01: 2026/781] tylko mający prawo do
-            dysponowania nieruchomością na cele budowlane, z oświadczeniem pod rygorem odpowiedzialności karnej (art. 63 ust. 1a–1b);
-            sprawy wszczęte wcześniej — art. 63 dotychczasowy (art. 12 ustawy 2026/781)
+WZ wnioskodawca: tylko mający prawo do dysponowania nieruchomością na cele budowlane, z oświadczeniem pod rygorem
+            odpowiedzialności karnej (art. 63 ust. 1a–1b w brzmieniu od 2027-01-01, 2026/781); sprawy wszczęte i niezakończone
+            decyzją ostateczną przed tą datą — art. 63 dotychczasowy: każdy, bez tytułu do terenu (art. 12 ustawy 2026/781)
 WZ niedopuszczalne (wymagany MPZP): handel powyżej 2000 m2 sprzedaży; OZE poza budynkiem na użytkach kl. I–III i gruntach leśnych,
             na kl. IV ponad 150 kW lub do działalności gospodarczej, na pozostałych ponad 1000 kW (art. 14 ust. 6a)
 WZ termin:  wygasa po 5 latach od uprawomocnienia (art. 64c); obszar uzupełnienia zabudowy — art. 61 ust. 1 pkt 1a

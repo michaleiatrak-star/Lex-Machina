@@ -1,15 +1,15 @@
 # mod-CT-farmaceutyczne-sanitarne-gif-gis.md — Prawo farmaceutyczne, sanitarne, GIF/GIS
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
-**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany)).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b; 2026/1814 od 2027-01-01 — art. 2 pkt 35a, 4, 4aa–4ad, 4d, 4e, 37azh (dodany), 52, 54, 63, 96 ust. 4², 96a; 2026/1814 [OD 2027-01-14: 2026/1814] — art. 81 ust. 1a; 2026/1814 [OD 2027-04-01: 2026/1814] — art. 36z ust. 2a; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 4ab ust. 1 i 3a, 4ac ust. 8 i 9, 4ad ust. 7a i 7b, 36z ust. 2, 72 ust. 5 pkt 9, 72a ust. 1, 78 ust. 1 pkt 6a, 87 ust. 4, 95 ust. 1b, 127c ust. 1; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 36z ust. 5–7, 72a ust. 1a i 3).
+**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany); 2026/1814 od 2027-01-01 — art. 2, 3 ust. 2, 6 ust. 2a i 2b, 7 ust. 1, 6 i 7, 9–13b, 15, 16a–20, 24 ust. 1a i 6ac, 25–25b, 25d, 25e, 26, 29–31, 32a, 33, 34a, 35, 35b–37, 38 ust. 4e, 39–42, 45, 46, 48; przejściowe art. 9, 10, 15, 20, 21 i 23 ustawy 2026/1814; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 6 ust. 5, 7a, 7b, 8a, 8c i 10–19, 7 ust. 1a i 8, 45a; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 3 ust. 1, 19 ust. 2a, 24 ust. 7 pkt 2, 30b ust. 2 pkt 7 lit. b, 34).
 **Akt:** UIA (ustawa o izbach aptekarskich) — t.j. Dz.U. 2025 poz. 1693.
-**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
-**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
+**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; 2026/1804 [OD 2027-01-31: 2026/1804] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
+**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 od 2027-01-01 — art. 28; 2026/1804 [OD 2027-01-31: 2026/1804] — art. 8a).
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
 **Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 4, 25, 27, 37aa–37azb (dodane, rozdz. 3a–3d)).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
 **Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19; przyszłe ujęte w t.j.: 2025/1716 [OD 2031-01-01: 2025/1716] — art. 17 ust. 2 pkt 3 (uchylony), 17 ust. 4 (uchylony), 20 ust. 2a (dodany), 43).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł prawa polskiego klasy wzorcowej. **RZĄD 1 VER 2026-08-28:** Prawo farmaceutyczne — Dz.U. 2026 poz. 612 t.j.; Państwowa Inspekcja Sanitarna — **Dz.U. 2024 poz. 416 t.j. ze zm.** (ELI nadal wskazuje ten t.j.; po t.j. istnieje nowelizacja, dlatego przed cytatem używaj tekstu ujednoliconego).
@@ -268,6 +268,8 @@ GIF (Główny Inspektor Farmaceutyczny):
   → Organ II inst. od decyzji WIF
   → Organ I inst. dla hurtowni farmaceutycznych (zezwolenie, zmiana, cofnięcie — art. 74 ust. 1–2) i wytwórców;
     hurtownie weterynaryjnych produktów leczniczych: Główny Lekarz Weterynarii (art. 74 ust. 3)
+  → Odstąpienie od cofnięcia zezwolenia hurtowni przy znikomej wadze naruszenia (art. 81 ust. 1a): przy ust. 1 pkt 2 lit. b;
+    [OD 2027-01-14: 2026/1814] także lit. a (wywóz lub zbycie bez uprzedniego zgłoszenia), również w sprawach w toku (art. 14 ustawy 2026/1814)
   → Postępowanie w sprawie wycofania produktu z obrotu
 
 WIF (Wojewódzki Inspektor Farmaceutyczny):
@@ -398,7 +400,7 @@ DECYZJA REFUNDACYJNA:
 
 CENY LEKÓW REFUNDOWANYCH:
   → Urzędowe ceny zbytu dla refundowanych — ustalane decyzją MZ
-  → Marże hurtowe i apteczne: ustawowe, stałe
+  → Marże hurtowe i apteczne: ustawowe, stałe (hurtowa 6% ceny zbytu netto, od 2027-01-01 nie mniej niż 80 groszy, do 2026-12-31: 50 groszy — art. 7 ust. 1 URef)
   → Apteka nie może udzielać rabatów na leki refundowane (naruszenie → kara WIF)
 ```
 

@@ -1,6 +1,6 @@
 # Modul - AML - Instytucje obowiazkowe
 
-**Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89; 2026/1801 [OD 2027-01-01: 2026/1801] — art. 2 ust. 1 pkt 17, 11, 12, 19, 20, 27, 41, 64, rozdz. 6a (dodany: art. 71b pkt 1, 71c, 71d, 71h–71k), 77–78 (uchylone), 105, 106, 117, 118, 119, 120, 123, 127, 130, 147 pkt 12a, 149, 180c (dodany); 2026/1801 [OD 2027-04-01: 2026/1801] — art. 71g ust. 1 pkt 1–5, 8, 11, 72 ust. 8, 73, 74, 76 ust. 5, 79 (uchylony), 79a (dodany), 86, 88, 89 ust. 8, 90, 92, 93–94 (uchylone), 181 (uchylony); 2026/1801 [OD 2027-10-01: 2026/1801] — art. 57, 60 ust. 2–3 (uchylone), 61, 61c (dodany), 62 (uchylony), 66–67 (uchylone), 68a–68i (dodane), 70, 70a–70c (uchylone), 70d–70k (dodane), 71, 153 ust. 4, 180b (dodany); 2026/1801 [OD 2028-01-01: 2026/1801] — art. 71b pkt 2, 71e, 71f, 71g ust. 1 pkt 6, 7, 9, 10 i ust. 2, 71l, 83a (dodany), 84, 109).
+**Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 od 2027-01-01 — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89; 2026/1801 od 2027-01-01 — art. 2 ust. 1 pkt 17, 11, 12, 19, 20, 27, 41, 64, rozdz. 6a (dodany: art. 71b pkt 1, 71c, 71d, 71h–71k), 77–78 (uchylone), 105, 106, 117, 118, 119, 120, 123, 127, 130, 147 pkt 12a, 149, 180c (dodany); 2026/1801 [OD 2027-04-01: 2026/1801] — art. 71g ust. 1 pkt 1–5, 8, 11, 72 ust. 8, 73, 74, 76 ust. 5, 79 (uchylony), 79a (dodany), 86, 88, 89 ust. 8, 90, 92, 93–94 (uchylone), 181 (uchylony); 2026/1801 [OD 2027-10-01: 2026/1801] — art. 57, 60 ust. 2–3 (uchylone), 61, 61c (dodany), 62 (uchylony), 66–67 (uchylone), 68a–68i (dodane), 70, 70a–70c (uchylone), 70d–70k (dodane), 71, 153 ust. 4, 180b (dodany); 2026/1801 [OD 2028-01-01: 2026/1801] — art. 71b pkt 2, 71e, 71f, 71g ust. 1 pkt 6, 7, 9, 10 i ust. 2, 71l, 83a (dodany), 84, 109).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-30 (W-2/W-4: 2026/1801; wcześniej 2026-12-16: przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-30 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -20,7 +20,7 @@
 ```
 KTO: instytucje obowiązane z art. 2 ust. 1 pkt 1–20 i 24–27 (banki i kantory, ale też notariusze, adwokaci,
   radcowie, doradcy podatkowi, biura rachunkowe, pośrednicy, lombardy). Pkt 21–23 — bez SIGIIF.
-OBOWIĄZEK [OD 2027-01-01: 2026/1801] (art. 71b pkt 1): dostęp do SIGIIF przed nawiązaniem pierwszych stosunków
+OBOWIĄZEK (art. 71b pkt 1, w mocy od 2027-01-01): dostęp do SIGIIF przed nawiązaniem pierwszych stosunków
   gospodarczych albo pierwszą transakcją okazjonalną — liczą się pierwsze po 31.12.2026 (art. 11 ust. 1 noweli).
   Wniosek elektroniczny do GIIF (art. 71c: dane, osoba składająca, pracownik z art. 8, oświadczenie pod rygorem
   odpowiedzialności karnej); braki — wezwanie, co najmniej 3 dni, bez soboty i dni wolnych (art. 71c ust. 3, 71i).
@@ -54,7 +54,7 @@ Przedsiebiorcy lombardowi (pkt 26, od 7.01.2024 - 2023/1285)
 Podmioty obslugujace kredyty (pkt 27, od 19.02.2025 - 2025/146)
 [OD 2027-01-11: pkt 1 obejmie "oddzialy z panstw trzecich" zamiast
  oddzialow bankow zagranicznych - 2026/1206 art. 33]
-[OD 2027-01-01: 2026/1801] pkt 17: uslugowe prowadzenie ksiag rachunkowych, ale BEZ osob prawnych
+Biura rachunkowe (pkt 17, w brzmieniu od 2027-01-01 - 2026/1801): uslugowe prowadzenie ksiag, ale BEZ osob prawnych
  z grupy swiadczacych te uslugi na rzecz spolek z tej samej grupy
 (KOREKTA 2026-12-16: brak instytucji dodanych w 2023-2025; t.j. 2025/644)
 ```
@@ -79,7 +79,7 @@ Podmioty obslugujace kredyty (pkt 27, od 19.02.2025 - 2025/146)
 5. Przechowywanie dokumentow (5 lat)
 6. Wyznaczenie AML Compliance Officera
 7. Szkolenia pracownikow
-[OD 2027-01-01: 2026/1801]
+W brzmieniu od 2027-01-01 (2026/1801):
 - ocena ryzyka takze dla nowych produktow, uslug, kanalow dostaw i technologii - PRZED ich
   udostepnieniem (art. 27 ust. 1a), i dzialania ograniczajace ryzyko (ust. 1b)
 - brak mozliwosci zastosowania srodkow bezpieczenstwa: nie przeprowadza transakcji w ramach
