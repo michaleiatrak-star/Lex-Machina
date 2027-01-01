@@ -145,6 +145,12 @@ PNP-3  STANOWISKO EWENTUALNE mówi, co strona dostaje także wtedy, a nie co tra
        karę albo inne świadczenie, podaj z rachunkiem w uzasadnieniu, nie jako osobną propozycję w petitum. Miara musi
        mieć własną podstawę (przepis, dokument przeciwnika, rozmiar szkody). Postanowienie nieważne albo zwalczane
        w tym piśmie nią nie jest. Bez takiej miary wnieś o obniżenie i podaj powody, bez kwoty.
+       OBOWIĄZKOWE, gdy od jednej spornej tezy zależy kwota. Przejdź składniki żądania i rozliczenia po kolei i przy
+       każdym sprawdź, co się stanie, gdy sąd w tym punkcie przyzna rację przeciwnikowi (jego potrącenie skuteczne, inna
+       kolejność umorzenia albo zaliczenia, inna kwalifikacja). Jeżeli ta sama kwota albo jej część należy się wtedy
+       z innej podstawy lub rachunku, napisz to od razu przy tej tezie: jedno, dwa zdania z kwotą i podstawą. Własna
+       wierzytelność użyta do potrącenia jest takim przypadkiem: gdy potrącenie nie ma już przedmiotu, strona żąda jej
+       zapłaty. Jeżeli kwota wtedy odpada, pismo o tym nie mówi, a ryzyko trafia do uwag dla użytkownika (PNP-2).
 PNP-4  JEDEN ARGUMENT, JEDNO MIEJSCE. Tę samą myśl rozwijaj raz; dalej odesłanie. Rozbieżność bez znaczenia dla
        wyniku (omyłka w oznaczeniu strony, dwie nazwy tej samej roli) to jedno zdanie, nie osobna część.
 PNP-5  POPRAWKA NIE DOKŁADA PIĘTRA. Uwagę recenzenta wprowadzasz przez zmianę albo skrócenie zdania; dopisanie
