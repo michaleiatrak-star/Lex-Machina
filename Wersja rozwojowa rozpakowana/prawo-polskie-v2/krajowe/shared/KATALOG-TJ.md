@@ -192,7 +192,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O międzynarodowym przemieszczaniu odpadów | Dz.U. 2024 poz. 746 t.j. | DR-09 | nagłówek modułu |
 | O mniejszościach narodowych i etnicznych oraz o języku regionalnym | Dz.U. 2026 poz. 75 t.j.; zm. po t.j.: 2026/780 od 2026-12-16 | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O muzeach | Dz.U. 2022 poz. 385 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
-| O nabywaniu nieruchomości przez cudzoziemców | Dz.U. 2017 poz. 2278 t.j.; zm. po t.j.: 2026/1099 od 2026-11-19, 2026/1542 [OD 2027-12-31: 2026/1542] | DR-09, DR-13 | tytuł (heurystyka) |
 | O nadzorze makroostrożnościowym nad systemem finansowym i zarządzaniu kryzysowym w systemie finansowym | Dz.U. 2025 poz. 819 t.j.; zm. po t.j.: 2026/1206 od 2026-09-29, 2026/644 [OD 2030-01-10: 2026/644] | DR-13 | tytuł (heurystyka) |
 | O nadzorze nad ogólnym bezpieczeństwem produktów | Dz.U. 2025 poz. 1826 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
 | O nadzorze nad rynkiem finansowym | Dz.U. 2026 poz. 935 t.j.; zm. po t.j.: 2026/1206 od 2026-09-29, 2026/1003 od 2026-10-28, 2026/1098 [OD 2027-01-01: 2026/1098], 2026/1206 [OD 2027-01-11: 2026/1206], 2026/1801 [OD 2027-10-01: 2026/1801]; przyszłe ujęte w t.j.: 2026/644 [OD 2028-01-10: 2026/644], 2026/644 [OD 2030-01-10: 2026/644] | DR-06, DR-12, DR-15 | nagłówek modułu |
@@ -2613,6 +2612,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UMPS — o wykonywaniu mandatu posła i senatora | Dz.U. 2026 poz. 1282 t.j. | DR-01 | nagłówek modułu |
 | UMWP — o minimalnym wynagrodzeniu za pracę | Dz.U. 2024 poz. 1773 t.j. | DR-04 | nagłówek modułu |
 | UNDFP — o odpowiedzialności za naruszenie dyscypliny finansów publicznych | Dz.U. 2025 poz. 1484 t.j. | DR-06, DR-07 | nagłówek modułu |
+| UNNC — o nabywaniu nieruchomości przez cudzoziemców | Dz.U. 2017 poz. 2278 t.j.; zm. po t.j.: 2026/1099 od 2026-11-19, 2026/1542 [OD 2027-12-31: 2026/1542] | DR-05 | nagłówek modułu |
 | UNPOG — w sprawie wzorów świadectw jakości | Dz.U. 2023 poz. 1479 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
 | UNPP — o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej | Dz.U. 2026 poz. 44 t.j. | DR-12 | nagłówek modułu |
 | UNPR — o przeciwdziałaniu nieuczciwym praktykom rynkowym | Dz.U. 2023 poz. 845 t.j.; zm. po t.j.: 2026/1353 [OD 2027-09-27: 2026/1353] | DR-02 | nagłówek modułu |

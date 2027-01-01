@@ -27301,7 +27301,7 @@
    "wartosci": 20
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-SUS-ZUS-ubezpieczenia-spoleczne.md": {
-   "data": "2026-12-25",
+   "data": "2027-01-01",
    "mechaniczna": {
     "DU/2024/863": [
      "17b",
@@ -27469,7 +27469,7 @@
     ],
     "sha": "de55b83c76d3"
    },
-   "otwarte": 0,
+   "otwarte": 1,
    "porownane": 9,
    "sha": "9d8e4cef3fe7",
    "wartosci": 54
@@ -27745,7 +27745,7 @@
    "wartosci": 0
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-dodatek-pielegnacyjny-swiadczenie-rehabilitacyjne-wyrownawcze.md": {
-   "data": "2026-12-25",
+   "data": "2027-01-01",
    "mechaniczna": {
     "DU/2026/1533": [
      "139",
@@ -27823,7 +27823,7 @@
     ],
     "sha": "9ed7041c0bd2"
    },
-   "otwarte": 0,
+   "otwarte": 1,
    "porownane": 1,
    "sha": "ff6ff6bc86a9",
    "wartosci": 16
@@ -28433,7 +28433,7 @@
    "wartosci": 15
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-FUS-renta-niezdolnosc-do-pracy.md": {
-   "data": "2026-12-25",
+   "data": "2027-01-01",
    "mechaniczna": {
     "DU/2026/1533": [
      "101a",
@@ -28484,7 +28484,7 @@
     "data": "2026-12-23",
     "sha": "b549090a354e"
    },
-   "otwarte": 0,
+   "otwarte": 1,
    "porownane": 24,
    "sha": "8354c0e74355",
    "wartosci": 25
@@ -34583,6 +34583,42 @@
    "porownane": 0,
    "sha": "689197786e77",
    "wartosci": 5
+  },
+  "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-nabywanie-nieruchomosci-cudzoziemcy.md": {
+   "data": "2027-01-01",
+   "mechaniczna": {
+    "DU/2017/2278": [
+     "1",
+     "1a",
+     "3",
+     "3d",
+     "3e",
+     "8",
+     "8a"
+    ],
+    "DU/2025/1691": [
+     "1",
+     "127",
+     "127a",
+     "129",
+     "217",
+     "3",
+     "8"
+    ],
+    "DU/2026/143": [
+     "1",
+     "129",
+     "217",
+     "3",
+     "52",
+     "53",
+     "8"
+    ]
+   },
+   "otwarte": 0,
+   "porownane": 9,
+   "sha": "216fee1e86ee",
+   "wartosci": 9
   },
   "dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-petycje.md": {
    "data": "2026-12-24",
@@ -70217,6 +70253,14 @@
    "porownane": 0,
    "sha": "386630ab497f",
    "wartosci": 1
+  },
+  "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-konwencje-wielostronne.md": {
+   "data": "2027-01-01",
+   "mechaniczna": {},
+   "otwarte": 0,
+   "porownane": 0,
+   "sha": "e09f683b7142",
+   "wartosci": 0
   },
   "dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-maly-ruch-graniczny.md": {
    "data": "2026-12-25",
