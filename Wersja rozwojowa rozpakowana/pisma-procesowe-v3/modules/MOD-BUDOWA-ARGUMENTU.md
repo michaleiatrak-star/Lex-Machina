@@ -216,6 +216,18 @@ PNP-16 DOWÓD WSKAZANY RAZ. Każdy fakt ma dowód, ale pismo wymienia dowody tyl
           których wykaz ułożony według dowodów nie pokazuje.
        Osobnej sekcji „tezy dowodowe” powtarzającej tezy uzasadnienia nie ma. Skracasz powtórzenie, nie dowód: fakt
        sporny bez dowodu przy sobie albo w tabeli, do której blok odsyła, to luka.
+PNP-17 WNIOSKI PIERWSZEGO PISMA I TRYBU. Zanim zamkniesz żądania i wnioski, ustal tryb sprawy i przeczytaj w źródle
+       przepisy, które wiążą wniosek z pierwszym pismem albo zmieniają w tym trybie dowody. W procesie co najmniej:
+       a) gdy strona chce rozprawy (świadkowie, przesłuchanie stron, spór o fakty): wprost wniosek o wysłuchanie jej na
+          rozprawie (art. 148[1] § 3 KPC). Rozpoznanie sprawy „także w nieobecności” strony to inny wniosek i go nie
+          zastępuje. Gdy wniosku świadomie nie ma, powód podaj użytkownikowi poza pismem;
+       b) biegły w postępowaniu uproszczonym: art. 505[7] KPC. Sąd może ocenić sprawę sam, a opinii droższej niż wartość
+          sporu co do zasady nie zasięga. Wniosek ewentualny, na wypadek zaprzeczenia konkretnemu faktowi, albo zdanie,
+          dlaczego opinia jest mimo to potrzebna;
+       c) opinia prywatna to dokument prywatny (art. 245 KPC): pismo opiera się też na dokumentach przeciwnika i zeznaniach
+          jej autora, i uprzedza zarzut, że sporządzono ją na zlecenie strony;
+       d) osoba, która wykonała opisaną w piśmie czynność (naprawa, odbiór, oględziny): wniosek o jej przesłuchanie z faktem
+          do wykazania albo powód, poza pismem, dlaczego strona jej nie wnosi.
 ```
 
 ---
@@ -245,7 +257,7 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
 
-BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-16?
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-17?
   „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 
