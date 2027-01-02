@@ -1,6 +1,6 @@
 ---
 name: shared
-version: "3.102.10"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+version: "3.102.11"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
                   # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
                   # dla każdego narzędzia porównującego liczbowo. Wykryte
                   # testem T12 (check_wersje_changelog.py), 2026-08-20z.
@@ -49,7 +49,8 @@ limitations:
 required_modules: []
   # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
 changelog: |
-  Wersja bieżąca: 3.102.10 (2027-01-02): Uchwały SN o kosztach naprawy pojazdu z OC (DR-02); iloczyny w rachunku pisma; T21 w zestawie, sumy przeliczane przy pakowaniu
+  Wersja bieżąca: 3.102.11 (2027-01-02): Przewodnik prawny działa tylko na świadomy wybór użytkownika (po nazwie albo z menu); bez wyboru pracuje skill następny w wierszu routingu
+  3.102.10 (2027-01-02): Uchwały SN o kosztach naprawy pojazdu z OC (DR-02); iloczyny w rachunku pisma; T21 w zestawie, sumy przeliczane przy pakowaniu
   3.102.9 (2027-01-01): Sądy powszechne: urzędowy interfejs Portalu Orzeczeń jako pierwszy kanał (bez kodu z obrazka)
   3.102.8 (2027-01-01): PNP-19: fakty do rozliczenia (zastrzeżenie, przyznanie, odmowa, zaniechanie): wykorzystać, ujawnić i odeprzeć albo świadomie pominąć; odmowa mediacji we wniosku o koszty
   3.102.7 (2027-01-01): R-24: zarzut niezgłoszonego świadczenia dopiero po sprawdzeniu przesłanek, w żądaniu ewentualnym przy jego założeniu; próba: 12 fałszywych zarzutów → 0
@@ -62,7 +63,6 @@ changelog: |
   3.102.0 (2026-12-27): MOD-PEER-REVIEW R-21…R-23: uwaga recenzenta to wada ze skutkiem, zarzut z przepisu tylko po jego odczycie, kontrola własnych uwag przed oddaniem raportu
   3.100.2 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
   3.100.1 (2026-12-26): shared/tools/zgodnosc_pliku.py: kolumna tabeli „Załącznik” nie jest spisem załączników (zgodny plik był odrzucany: „w projekcie 7, w pliku 0”)
-  3.100.0 (2026-12-25): drugi i trzeci przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

@@ -44,7 +44,7 @@ Zasady: tylko to jedno pytanie · czekaj przed analizą · "a"→PRAWNIK · "b"/
 ✓ Ostrzegaj przed działaniami nieodwracalnymi
 ✓ Wynik: widget lub .docx z instrukcją złożenia
 
-SEKWENCJA:
+SEKWENCJA (kroki przewodnika tylko, gdy użytkownik go wybrał — SKILL.md, KROK 2 [7]; bez wyboru zaczyna PRIMARY skill i sam pisze prostym językiem):
 1. przewodnik-prawny-v2 (FAZA 0)
    Tryby: PROWADZENIE / Q&A / MENU — auto-wykrycie z sygnału
 2. PRIMARY skill

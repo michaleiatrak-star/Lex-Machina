@@ -1,7 +1,7 @@
 {
   "name": "przewodnik-prawny-v2",
-  "version": "2.17",
-  "description": "Przewodnik prawny i fallback routera: pomaga zidentyfikować problem, właściwą ścieżkę postępowania, potrzebne dokumenty i kolejny specjalistyczny skill.",
+  "version": "2.18",
+  "description": "Tylko na świadomy wybór użytkownika, który wywoła przewodnik prawny po nazwie lub wybierze go z menu: prowadzi krok po kroku przez problem, ścieżkę postępowania i dokumenty.",
   "author": {
     "name": "Michał Wiatrak",
     "url": "https://github.com/michaleiatrak-star"

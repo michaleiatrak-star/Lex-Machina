@@ -20,6 +20,8 @@ Router sprawdza tę macierz gdy fraza wyzwalająca pasuje do ≥2 skillów.
 
 ## MACIERZ AKTYWACJI (fraza → PRIMARY skill)
 
+> `przewodnik-prawny-v2` w każdym wierszu tego pliku wchodzi tylko na świadomy wybór użytkownika (wywołany po nazwie albo wybrany z menu; router, KROK 2 [7]). Bez wyboru pracuje następny skill wiersza.
+
 ### Frazy analityczne — najczęstsze konflikty
 
 | Fraza / sygnał | PRIMARY skill | NIE używaj jako PRIMARY |
