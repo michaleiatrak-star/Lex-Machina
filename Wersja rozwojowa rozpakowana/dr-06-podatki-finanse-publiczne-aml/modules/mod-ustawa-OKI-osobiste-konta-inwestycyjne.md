@@ -33,6 +33,7 @@ Ustawa wchodzi w życie 1.01.2027 — do tego dnia OKI nie istnieje; pytania o 2
 | Zwolnienie | do 25 000 zł średniej wartości aktywów niskiego ryzyka (m.in. rachunek w złotych, obligacje skarbowe oszczędnościowe, bony skarbowe, wskazane fundusze) i do 100 000 zł pozostałych wskazanych aktywów (fundusze z co najmniej 70% kwalifikowanych aktywów, obligacje i listy zastawne w złotych, akcje, prawa do akcji i prawa poboru spółek z kapitałem w złotych, środki na rachunku pieniężnym); łącznie z obu grup nie więcej niż 100 000 zł | art. 26 ust. 1–2 |
 | Informacje | instytucja finansowa — informacja imienna; e-Urząd Skarbowy | art. 27–28 |
 | Zeznanie i zapłata | zeznanie przez e-Urząd Skarbowy od 15 marca do 31 maja roku następnego; zapłata do 31 maja | art. 29 |
+| Organ właściwy | miejsce zamieszkania inwestującego (przy zmianie — w ostatnim dniu roku); bez zamieszkania w Polsce — Naczelnik Trzeciego US Warszawa-Śródmieście | § 2b i 12a rozp. o właściwości, t.j. Dz.U. 2026 poz. 152 zm. Dz.U. 2026 poz. 1800 (od 1.01.2027) |
 
 Wysokość stawki na rok podatkowy po 2027 r. — wyłącznie z obwieszczenia w M.P. (art. 25 ust. 2); nie licz z pamięci.
 

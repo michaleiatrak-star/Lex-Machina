@@ -557,8 +557,8 @@ ODRĘBNA USTAWA (stan ELI 2026-12-23)
 
 ```
 PODSTAWA: ustawa o Krajowym Rejestrze Oznakowanych Psów i Kotów — Dz.U. 2026 poz. 755
-⭐⭐ WEJŚCIE W ŻYCIE: po 2 latach od ogłoszenia, tj. 11.06.2028 (art. 28; wybrane przepisy po
-  14 dniach, 6 i 18 miesiącach). Do tego czasu obowiązku NIE MA
+⭐⭐ WEJŚCIE W ŻYCIE: po 2 latach od ogłoszenia, tj. 11.06.2028 (art. 28; zgłoszenia lekarzy weterynarii,
+  schronisk i organizacji do ewidencji ARiMR — art. 12, 23, 24 ust. 1 — od 2027-12-11; inne po 14 dniach i 6 miesiącach). Do tego czasu obowiązku NIE MA
 
 ZAKRES OBOWIĄZKU — ASYMETRIA PIES/KOT:
   → PSY: do dnia PIERWSZEGO szczepienia przeciw wściekliźnie albo do dnia przed przeniesieniem

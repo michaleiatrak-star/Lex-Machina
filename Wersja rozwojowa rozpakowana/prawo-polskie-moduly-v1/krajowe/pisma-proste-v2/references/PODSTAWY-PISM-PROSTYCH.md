@@ -6,7 +6,7 @@ schematu, który budujesz.*
 
 ## SPC-SPD-SPE — Klauzula wykonalności / Egzekucja / Wezwanie przedsądowe — podstawa prawna (prawo polskie)
 
-*Moduł `JUR:pisma-proste-spc-spd-spe-podstawy` — sekcja wydzielona 2026-12-16 z `pisma-proste-v2/references/SPC-SPD-SPE.md` (metoda pisma; migracja jurysdykcji, rozdzielenie). Stan ELI 2026-12-16: KPC t.j. 2026/468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 [OD 2027-01-03: 2026/1608] — nie obejmują art. 185–187, 781–799); KSCU t.j. 2025/1228 (zm. 2026/473, 1003, 346 [OD 2028-09-30: 2026/346] — nie obejmują art. 71, 77, 77a); u.k.kom. t.j. 2024/377 (brak zmian po t.j.); KC t.j. 2026/795 (brak zmian po t.j.).*
+*Moduł `JUR:pisma-proste-spc-spd-spe-podstawy` — sekcja wydzielona 2026-12-16 z `pisma-proste-v2/references/SPC-SPD-SPE.md` (metoda pisma; migracja jurysdykcji, rozdzielenie). Stan ELI 2026-12-16: KPC t.j. 2026/468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 od 2027-01-03 — nie obejmują art. 185–187, 781–799); KSCU t.j. 2025/1228 (zm. 2026/473, 1003, 346 [OD 2028-09-30: 2026/346] — nie obejmują art. 71, 77, 77a); u.k.kom. t.j. 2024/377 (brak zmian po t.j.); KC t.j. 2026/795 (brak zmian po t.j.).*
 
 ### SEKCJA SPC — Wniosek o Nadanie Klauzuli Wykonalności
 #### Podstawa prawna
@@ -107,7 +107,7 @@ schematu, który budujesz.*
 
 ## SPI — Odpowiedź na Zawezwanie do Próby Ugodowej — podstawa prawna (prawo polskie)
 
-*Moduł `JUR:pisma-proste-spi-podstawy` — sekcja wydzielona 2026-12-16 z `pisma-proste-v2/references/SPI-zawezwanie.md` (metoda pisma; migracja jurysdykcji, rozdzielenie). Stan ELI 2026-12-16: KPC t.j. 2026/468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 [OD 2027-01-03: 2026/1608] — nie obejmują art. 185–186); KC t.j. 2026/795 (brak zmian po t.j.).*
+*Moduł `JUR:pisma-proste-spi-podstawy` — sekcja wydzielona 2026-12-16 z `pisma-proste-v2/references/SPI-zawezwanie.md` (metoda pisma; migracja jurysdykcji, rozdzielenie). Stan ELI 2026-12-16: KPC t.j. 2026/468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 od 2027-01-03 — nie obejmują art. 185–186); KC t.j. 2026/795 (brak zmian po t.j.).*
 
 ### PODSTAWA PRAWNA
 

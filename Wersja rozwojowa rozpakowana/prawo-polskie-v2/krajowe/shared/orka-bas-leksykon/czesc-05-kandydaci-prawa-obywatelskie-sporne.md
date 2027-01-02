@@ -208,6 +208,7 @@ DEFINICJE USTAWOWE (art. 115 §5–6 KK):
   Kwoty NIEZMIENIONE od nowelizacji KK w 2010 r. (ustawa z 5.11.2009, Dz.U. 2009 poz. 1589, w życie 8.06.2010)
   200 000 zł w 2010 = ~152× minimalne wynagrodzenie (1 317 zł)
   200 000 zł w 2026 ≈ 41,6× minimalne wynagrodzenie (**4 806 zł**, rozp. RM Dz.U. 2025 poz. 1242 — ⛔ poprzedni zapis „~4 750 zł" był błędny)
+  200 000 zł w 2027 ≈ 40,4× minimalne wynagrodzenie (4 950 zł, rozp. RM Dz.U. 2026 poz. 1213)
   → Realna wartość progów radykalnie spadła; coraz więcej spraw
     kwalifikuje jako "mienie znacznej wartości" mimo mniejszej wagi
 

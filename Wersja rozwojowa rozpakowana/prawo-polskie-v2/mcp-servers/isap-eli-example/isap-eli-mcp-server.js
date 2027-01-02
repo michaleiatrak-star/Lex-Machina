@@ -359,6 +359,25 @@ async function pobierzZEli(query) {
   return mp?.items ?? [];
 }
 
+/**
+ * ELI zostawia „obowiązujący” aktowi wykonawczemu, którego ustawa upoważniająca została uchylona (Dz.U. 2018 poz. 287:
+ * podstawa uchylona 2018-02-01). Zwraca uchylone podstawy, gdy na `dzien` nie obowiązywała ŻADNA; inaczej null.
+ */
+export async function uchylonaPodstawa(meta, dzien, pobierz = eliGet) {
+  if (!/^(Rozporządzenie|Zarządzenie|Uchwała)/i.test(meta?.type ?? "")) return null;
+  const podstawy = [...new Set((meta.references?.["Podstawa prawna"] ?? []).map((p) => p?.id ?? p?.act?.ELI).filter(Boolean))].slice(0, 6);
+  if (!podstawy.length) return null;
+  const stan = await Promise.all(podstawy.map(async (eli) => {
+    const m = await pobierz(eli).catch(() => null);
+    const od = m?.repealDate ?? m?.expirationDate ?? null;
+    return m?.inForce === "NOT_IN_FORCE" && od && od <= dzien ? { eli, tytul: m.title ?? null, uchylona_od: od } : null;
+  }));
+  return stan.every(Boolean) ? stan : null;
+}
+const UWAGA_PODSTAWA = (p) => `⛔ Ustawa upoważniająca nie obowiązuje (${p.map((x) => `${x.eli} od ${x.uchylona_od}`).join(", ")}): akt wykonawczy ` +
+  "traci wtedy moc, chyba że przepis przejściowy utrzymał go na czas określony. Status „obowiązujący” w ELI tego nie rozstrzyga — " +
+  "sprawdź przepisy przejściowe ustawy, która uchyliła podstawę, zanim podasz ten akt jako obowiązujący.";
+
 // Powołanie publikatora w `query` ("Dz.U. 2024 poz. 100", "Dz. U. z 2024 r. poz. 100", "Dz.U. 2002 Nr 75 poz. 690",
 // "M.P. 2024 poz. 5", "DU/2024/100") → ELI. Porównanie z jurisatlas/pl-legal-mcp (2026-12-08): tam taki napis szedł
 // do wyszukiwania pełnotekstowego i dawał fałszywe „zweryfikowano”; tu odczyt deterministyczny po ELI.
@@ -394,6 +413,11 @@ registerTool(
         const st = d ? mapujStatusEli(d.status, d.title) : null;
         const tj = st === "tekst_jednolity_nieaktualny" && d.status !== "wygaśnięcie aktu" ? await aktualnyTekstJednolity(eli) : null;
         wynik = normalizujOdpowiedzELI(d ? [d] : [], eli, tj);
+        const podstawa = wynik.status === "FOUND" && st === "obowiazuje" ? await uchylonaPodstawa(d, dzisWarszawa()) : null;
+        if (podstawa) {
+          wynik.result.podstawa_prawna_uchylona = podstawa;
+          wynik.uwaga = `${UWAGA_PODSTAWA(podstawa)}${wynik.uwaga ? " " + wynik.uwaga : ""}`;
+        }
         // Akt zmieniający (sam numer Dz.U. z pisma organu): lista aktów, które zmienia, z datą wejścia zmiany w życie.
         if (d && wynik.status === "FOUND" && NOWELIZACJA.test(d.title ?? "")) {
           const zmienione = await referencje(eli).then((r) => r?.["Akty zmienione"] ?? []).catch(() => []);
@@ -1468,6 +1492,8 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
     if (czysty) uw.push(`✅ Tekst ujednolicony (wersja „U”) — ${czysty.powod}; pominięto skan text.pdf.`);
     if (wersjaTekstu === "tekst_ogloszony" && !czysty) uw.push("⚠️ Tekst OGŁOSZONY (brzmienie z dnia ogłoszenia), nie stan obecny.");
     let pewnosc = "deterministic";
+    const podstawa = st === "uchylony" ? null : await uchylonaPodstawa(meta, na_dzien ?? dzisWarszawa());
+    if (podstawa) { result.podstawa_prawna_uchylona = podstawa; uw.push(UWAGA_PODSTAWA(podstawa)); }
     let noweleCtx = null, zmianyNiepelne = true;
     if (pdf.strony_bez_tekstu?.length) {
       result.strony_bez_tekstu = pdf.strony_bez_tekstu; pewnosc = "partial";

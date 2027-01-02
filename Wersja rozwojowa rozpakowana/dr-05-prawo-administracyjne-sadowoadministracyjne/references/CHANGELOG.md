@@ -1,5 +1,6 @@
 # CHANGELOG — dr-05-prawo-administracyjne-sadowoadministracyjne
 
+- 3.80 (2027-01-02): Zmiany prawa od 1.01.2027: umorzenie należności ZUS sprzed 1999 r. (Dz.U. 2026 poz. 1476), Karta Rodziny Mundurowej, KSeF, OKI, KPC art. 477[14], daty etapów nowych ustaw; kalendarz wejść w życie i kwoty okresowe (W-11, T62)
 - 3.79 (2027-01-01): Stan prawny na 1.01.2027: zmiany, które weszły w życie, opisane jako obowiązujące; nowe akty 2026/1804, 1809, 1814 z przepisami przejściowymi (ELI 2027-01-01)
 - 3.78 (2026-12-31): Konwencje wielostronne wiążące Polskę (70 aktów, adresy z ELI), ustawa o nabywaniu nieruchomości przez cudzoziemców, routing ostateczności i prawomocności decyzji
 - 3.77 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)

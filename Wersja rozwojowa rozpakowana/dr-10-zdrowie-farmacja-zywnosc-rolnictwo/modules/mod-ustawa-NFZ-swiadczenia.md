@@ -43,6 +43,8 @@ Ambulatoryjna opieka specjalistyczna (AOS): Ze skierowaniem lekarza ubezpieczeni
                                     gruzlice, zakazeni HIV; stany nagle (art. 60)
 Leczenie szpitalne:                 Hospitalizacja, SOR, ambulatoria szpitalne
 Rehab. lecznicza, stomatol.:        W ramach kontraktu z NFZ
+Hospicjum domowe:                   Od 1.01.2027 wyklucza domowa opieke dlugoterminowa i domowa rehabilitacje
+                                    lecznicza (par. 8 ust. 3-4 rozp. t.j. Dz.U. 2022 poz. 262, zm. Dz.U. 2026 poz. 1792)
 ```
 
 ## Kolejki i listy oczekujacych

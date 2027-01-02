@@ -84,6 +84,10 @@ web_search: "nowe substancje psychoaktywne lista rozporządzenie 2025 Polska"
   zbadania pacjenta przez wystawiającego (§ 7 ust. 2a pkt 2 i zał. nr 2 rozp. MZ z 11.09.2006,
   t.j. Dz.U. 2025 poz. 1678; zmiana Dz.U. 2024 poz. 1600, w życie 7.11.2024); sama teleporada
   NIE wystarcza. WYJĄTEK: lekarz POZ (umowa z NFZ) KONTYNUUJĄCY leczenie (§ 7 ust. 2d)
+□ APTEKA — ewidencja środków odurzających i psychotropowych może być elektroniczna; od 1.01.2027
+  obowiązują wymagania dla systemu: indywidualny dostęp i uwierzytelnienie, brak usuwania zapisów, korekta
+  tylko dokumentem korygującym, kopia co najmniej raz w roku, przechowywanie 5 lat (§ 3 ust. 5, 7–8a
+  rozp. z 11.09.2006, zm. Dz.U. 2026 poz. 1516; ELI 2027-01-02)
 □ PACJENT NIE MA prawa do UPRAWY konopi na własny użytek — TYLKO
   zakup gotowego surowca w APTECE na receptę
 

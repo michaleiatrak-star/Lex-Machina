@@ -84,6 +84,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | Zakres | Status bieżący | Główny moduł |
 |---|---|---|
 | Uczestnictwo pracowników w spółce po transgranicznym przekształceniu, połączeniu lub podziale | 🟢 B (cała ustawa) | `mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna.md` |
+| Umorzenie należności ZUS sprzed 1.01.1999 (30 dni na odstąpienie) | 🟢 B (cała ustawa) | `mod-SUS-umorzenie-naleznosci-sprzed-1999.md` |
 | Asystencja osobista osób z niepełnosprawnościami | 🟢 B (struktura całej ustawy) | `mod-ustawa-asystencja-osobista.md` |
 | Osoby starsze, koordynacja opieki długoterminowej, bon senioralny | 🟢 B (cała ustawa) | `mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny.md` |
 | Kasy zapomogowo-pożyczkowe (KZP) | 🟢 B (cała ustawa) | `mod-ustawa-kasy-zapomogowo-pozyczkowe.md` |

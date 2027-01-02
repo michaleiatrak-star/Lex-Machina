@@ -1,6 +1,7 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
 
+- 3.126 (2027-01-02): Zmiany prawa od 1.01.2027: umorzenie należności ZUS sprzed 1999 r. (Dz.U. 2026 poz. 1476), Karta Rodziny Mundurowej, KSeF, OKI, KPC art. 477[14], daty etapów nowych ustaw; kalendarz wejść w życie i kwoty okresowe (W-11, T62)
 - 3.125 (2027-01-01): Stan prawny na 1.01.2027: zmiany, które weszły w życie, opisane jako obowiązujące; nowe akty 2026/1804, 1809, 1814 z przepisami przejściowymi (ELI 2027-01-01)
 - 3.124 (2026-12-30): Przeglad ELI 2026-12-30: 2026/1785, 1790, 1791, 1797, 1799, 1801 (SIGIIF, CRBR, progi ESG, zabytki od 2028); UPol 2026/1781; daty zmian z obu zrodel ELI
 - 3.123 (2026-12-30): automatyczna aktualizacja numerów t.j. z ELI 2026-12-30: o Policji 2025/636 → 2026/1781 (sam numer t.j.; treść przepisów nie porównywana)

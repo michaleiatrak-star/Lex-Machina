@@ -123,6 +123,8 @@ MUTACJE = [
      lambda R: _sub(R / "audyt-systemu-v4/scripts/kontrola_tresci.py", "relative_to(root).as_posix()", "relative_to(root).__str__()")),
     ("T59r", "kontrola_tresci.py", lambda R: ["--sprawdz", "--root", R], "otwarte znalezisko w rejestrze kontroli treści",
      lambda R: _sub(R / "audyt-systemu-v4/references/KONTROLA-TRESCI.json", '"wynik": "zgodne"', '"wynik": ""')),
+    ("T62", "test_wejscia_w_zycie.py", lambda R: [], "dzień zdarzenia liczony do terminu wejścia w życie",
+     lambda R: _sub(R / "audyt-systemu-v4/scripts/wejscia_w_zycie.py", "(m.start(), d + dt.timedelta(days=1))", "(m.start(), d)")),
     ("T60", "roznice_artykulow.py", lambda R: ["--sprawdz", "--root", R], "nowy t.j. w nagłówku bez testu różnicowego",
      lambda R: _sub(R / "audyt-systemu-v4/references/ROZNICE-TJ.json", '"DU/2026/795"', '"DU/1999/795"')),
     ("T29", "check_oplaty_mapa.py", lambda R: ["--katalog", R], "brak satelity TABELE-OPLAT",

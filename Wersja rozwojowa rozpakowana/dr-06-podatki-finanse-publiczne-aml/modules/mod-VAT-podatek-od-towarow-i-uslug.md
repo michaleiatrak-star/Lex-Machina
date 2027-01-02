@@ -161,6 +161,16 @@ użytkownika)
     z napisem „OFFLINE” + Kod II); po nadaniu numeru KSeF — Kod I
     z tym numerem (§ 9 rozporządzenia Dz.U. 2025 poz. 1815)
 
+⭐ UWIERZYTELNIANIE W KSeF OD 1.01.2027 (rozp. Dz.U. 2025 poz. 1815 zm. Dz.U. 2026 poz. 1771;
+  ELI 2027-01-02):
+  → certyfikat KSeF — ważny 2 lata od wytworzenia albo od wskazanej daty początkowej (§ 6 ust. 2)
+  → token KSeF — okres wskazany przy wytworzeniu, najwyżej 365 dni; bez wskazania 90 dni (§ 6 ust. 2d)
+  → dawny token (ciąg znaków z rozp. z 27.12.2021): wytworzony przed 1.01.2027 — ważny do 30.11.2027;
+    wytworzony 1.01–30.09.2027 — 90 dni (§ 13 ust. 1a i 3)
+  → certyfikat i token działają tylko w granicach uprawnień i mogą być ograniczone do NIP albo
+    identyfikatora zakładu (§ 6 ust. 2a–2c)
+  → nowe uprawnienie: obsługa identyfikatorów zbiorczych (§ 3 ust. 1 pkt 5, ust. 6–7)
+
 ⭐⭐⭐ KLUCZOWE ZASTRZEŻENIE ZAKRESU — CAŁY POWYŻSZY MECHANIZM
 WERYFIKACJI DOTYCZY GŁÓWNIE FAKTUR B2B (dodane 2026-08-09, na
 żądanie użytkownika — "czy faktury imienne też są weryfikowane w

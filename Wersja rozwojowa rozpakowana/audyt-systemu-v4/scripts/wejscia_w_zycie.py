@@ -12,7 +12,8 @@ Znaleziska:
   WEJSCIE_ROZP     rozporządzenie zmienia albo zastępuje rozporządzenie powołane w skillach, a samo nie jest powołane
   KWOTA_BRAK       minął zwykły termin kolejnego obwieszczenia (miesiąc, kwartał, pół roku, rok)
   KWOTA_STARA      plik powołuje starsze obwieszczenie, a nie najnowsze
-Obsługa znaleziska: odczyt aktu w ELI, zapis w module (W-2…W-6) albo `--poza-zakresem RRRR/poz "powód"`.
+Obsługa znaleziska: odczyt aktu w ELI, zapis w module (W-2…W-6) albo `--poza-zakresem RRRR/poz "powód"`
+(jeden etap: `RRRR/poz@RRRR-MM-DD`).
   --zapisz   pobiera nowe akty z ELI i zapisuje rejestr, kalendarz i kwoty
   --sprawdz  bez sieci: rejestr wobec modułów na dzień rejestru (T62)
 Kod wyjścia: 0 brak znalezisk, 1 znaleziska, 2 błąd ELI.
@@ -73,7 +74,7 @@ def daty(frag: str, ogl: dt.date, wejscie: dt.date | None = None) -> list[tuple[
             continue
         d = (od + dt.timedelta(days=n * (7 if j.startswith("tyg") else 1)) if j[0] in "dt"
              else plus_miesiace(od, n * (12 if j in ("roku", "lat") else 1) + int(m[3] or 0)))
-        out.append((m.start(), d + dt.timedelta(days=1 if m[4] else 0)))
+        out.append((m.start(), d + dt.timedelta(days=1)))  # dnia zdarzenia się nie liczy (art. 111 § 2 KC)
     for m in re.finditer(r"(?:z\s+dniem\s+(?:następującym|następnym)|następnego\s+dnia)\s+po\s+dniu\s+ogłoszenia", frag):
         out.append((m.start(), ogl + dt.timedelta(days=1)))
     for m in re.finditer(r"z\s+dniem\s+ogłoszenia", frag):
@@ -230,6 +231,9 @@ def znaleziska(akty: dict, s: Skille, dzis: str) -> list[str]:
             if powolane and not pliki:
                 out.append(f"WEJSCIE_ROZP\t{tag}\tod {a['etapy'][0][0]}\t{a['tytul'][:140]}\tpowołane zmieniane w: {', '.join(powolane[:4])}")
             continue
+        # Nowa samodzielna ustawa musi mieć omówienie w module; wzmianka w mapie albo SKILL.md nie wystarcza.
+        if pliki and "zmienia" not in a and a["ogloszono"] >= swieze and not any("/modules/" in p or p.startswith(SHARED) for p in pliki):
+            pliki = set()
         if not pliki:
             if a["ogloszono"] < swieze and not any(e[0] != "?" and e[0] >= od for e in a["etapy"]):
                 continue  # dawna ustawa czekająca tylko na komunikat: kalendarz, część C
@@ -238,7 +242,7 @@ def znaleziska(akty: dict, s: Skille, dzis: str) -> list[str]:
             out.append(f"WEJSCIE_BRAK\t{tag}\t{'; '.join(sorted({e[0] for e in a['etapy']}))}\t{a['tytul'][:160]}")
             continue
         for data, jedn in a["etapy"]:
-            if data != "?" and data >= od and not s.z_data(tag, data):
+            if data != "?" and data >= od and data not in a.get("etapy_poza", {}) and not s.z_data(tag, data):
                 out.append(f"WEJSCIE_ETAP\t{tag}\tod {data}\t{jedn[:160]}\tpliki: {', '.join(sorted(p.rsplit('/', 1)[-1] for p in pliki)[:4])}")
     return out
 
@@ -392,8 +396,15 @@ def kwoty_znaleziska(rej: dict, s: Skille, dzis: str) -> list[str]:
     return sorted(out)
 
 
+def tresc(v: dict) -> str:
+    # Stopa odsetek idzie za stopą NBP: w skillach zostaje publikator, liczbę odczytuje się przy użyciu (T28, W2).
+    if re.search(r"odset", v["tytul"], re.I):
+        return "stopa zmienna — odczytaj to obwieszczenie w ELI"
+    return v["tresc"] or "tabela albo załącznik — odczytaj w ELI"
+
+
 def kwoty_md(rej: dict, dzis: str) -> str:
-    w = [f"| {_kom(v['tytul'])[:200]} | {v['tresc'] or 'tabela albo załącznik — odczytaj w ELI'} | {publ(v['eli'])} ({v['ogloszono']}) | "
+    w = [f"| {_kom(v['tytul'])[:200]} | {tresc(v)} | {publ(v['eli'])} ({v['ogloszono']}) | "
          f"{v['rytm']}{', do ' + v['termin'] if v['termin'] else ''} |" for v in sorted(rej.get("kwoty", {}).values(), key=lambda v: v["tytul"])]
     return (
         "# WARTOŚCI OGŁASZANE OKRESOWO — PL (`JUR:wartosci-roczne`)\n\n"
@@ -450,7 +461,7 @@ def main() -> int:
     ap.add_argument("--sprawdz", action="store_true")
     ap.add_argument("--zgloszenie", type=Path, help="zapisz treść stałego zgłoszenia na GitHubie")
     ap.add_argument("--poza-zakresem", nargs=2, metavar=("AKT", "POWOD"),
-                    help="akt (RRRR/poz) poza zakresem skilli albo obwieszczenie (MP/RRRR/poz), którego już się nie ogłasza")
+                    help="akt (RRRR/poz), jeden etap aktu (RRRR/poz@RRRR-MM-DD) poza zakresem skilli albo obwieszczenie (MP/RRRR/poz), którego już się nie ogłasza")
     a = ap.parse_args()
     plik = a.root / REJESTR
     rej = json.loads(plik.read_text(encoding="utf-8")) if plik.is_file() else {"stan": None, "akty": {}}
@@ -459,12 +470,18 @@ def main() -> int:
         plik.write_text(json.dumps(rej, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
 
     if a.poza_zakresem:
-        nr = a.poza_zakresem[0]
+        nr, _, etap = a.poza_zakresem[0].partition("@")
         akt = rej["akty"].get(f"DU/{nr}") or next((v for v in rej.get("kwoty", {}).values() if nr in (v["eli"], v["eli"][3:])), None)
         if not akt:
             print(f"Nie ma w rejestrze: {a.poza_zakresem[0]}")
             return 1
-        akt["poza_zakresem"] = a.poza_zakresem[1]
+        if etap and not any(e[0] == etap for e in akt["etapy"]):
+            print(f"Akt {nr} nie ma etapu {etap}")
+            return 1
+        if etap:
+            akt.setdefault("etapy_poza", {})[etap] = a.poza_zakresem[1]
+        else:
+            akt["poza_zakresem"] = a.poza_zakresem[1]
         zapisz_rejestr()
         return 0
 

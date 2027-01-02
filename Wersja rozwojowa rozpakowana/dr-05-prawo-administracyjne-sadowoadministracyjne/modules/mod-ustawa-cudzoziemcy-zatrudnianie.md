@@ -195,7 +195,7 @@ NIEBIESKA KARTA UE (art. 127 u.c.) — zmiany od 01.06.2025:
   → Dla zawodów wymagających wysokich kwalifikacji:
      • wykształcenie wyższe (studia) LUB 5 lat dośw. na równorzędnym poziomie (zawody z wykazu z art. 138a: 3 lata w ostatnich 7 — art. 3 pkt 6a UCudz)
      • Wynagrodzenie brutto ≥ 150% przeciętnego wynagrodzenia poprzedniego roku
-       (dla wniosków z 2026 r.: 150% × 8903,56 zł = 13 355,34 zł brutto/mies.; umowa na co najmniej 6 miesięcy)
+       (dla wniosków z 2026 r.: 150% × 8903,56 zł = 13 355,34 zł brutto/mies.; dla wniosków z 2027 r. — przeciętne wynagrodzenie za 2026 r., komunikat GUS w lutym 2027; umowa na co najmniej 6 miesięcy)
   → Ważność: okres pracy + 3 miesiące, nie dłużej niż 3 lata (art. 128 UCudz)
   → Od 01.06.2025: PEŁNY dostęp do rynku pracy (zmiana pracodawcy bez zmiany zezwolenia)
      Obowiązek: zawiadomienie Wojewody w 15 dni ROBOCZYCH o utracie pracy i o zmianie pracodawcy (art. 134; rygor cofnięcia — art. 133 ust. 1 pkt 4)

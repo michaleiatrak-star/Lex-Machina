@@ -25,6 +25,9 @@ Zmiany z datą przyszłą i przepisy czasowe (przejściowe, dostosowujące, term
 DR: `JUR:rejestr-zmian-w-czasie`. Przed KROKIEM T-2 sprawdź wiersz aktu; rejestr skraca odczyt, nie zastępuje
 brzmienia z ELI.
 
+Nowe ustawy i artykuły z własną datą wejścia w życie: `JUR:kalendarz-wejsc`. Kwoty i wskaźniki ogłaszane okresowo:
+`JUR:wartosci-roczne` — bierzesz obwieszczenie dla okresu zdarzenia, nie najnowsze z przyzwyczajenia.
+
 ## Kontrola w piśmie (brzmienie PL)
 
 ```text

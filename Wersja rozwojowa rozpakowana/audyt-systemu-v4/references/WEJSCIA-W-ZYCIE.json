@@ -16,6 +16,7 @@
 ]
 ],
 "ogloszono": "2021-08-25",
+"poza_zakresem": "ustrój ABM i administrator TOPSOR, bez prawa materialnego dla strony",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 24 czerwca 2021 r. o zmianie ustawy o Agencji Badań Medycznych oraz niektórych innych ustaw",
 "zmienia": [
@@ -126,15 +127,15 @@
 "art. 33"
 ],
 [
-"2022-02-05",
+"2022-02-06",
 "art. 24"
 ],
 [
-"2022-04-05",
+"2022-04-06",
 "art. 1 pkt 4 lit. a, pkt 5 lit. c-f, h oraz lit. i, oraz pkt 6 i 7 - w zakresie art. 39c ust. 1 ustawy zmienianej w art. 1, pkt 8, pkt 9 lit. a, pkt 10 lit. d - w zakresie art. 39e ust. 4 ustawy zmienianej w art. 1, oraz pkt 11, art. 2 pkt 2, 3, 11 i 12, art. 4 pkt 8 i 40, art. 23, art. 25, art. 26,"
 ],
 [
-"2022-06-05",
+"2022-06-06",
 "art. 2 pkt 7, 8 i 10, art. 27 ust. 1 i 2 oraz art. 29"
 ],
 [
@@ -1188,6 +1189,9 @@
 "art. 37 pkt 7 w zakresie art. 16e ust. 4 pkt 1 lit. b oraz pkt 9 w zakresie art. 26 ust. 7 pkt 4 i 5"
 ]
 ],
+"etapy_poza": {
+"2032-01-01": "zakres w innych aktach niż powołany w modułach"
+},
 "ogloszono": "2023-09-11",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie emerytalnym"
@@ -3630,6 +3634,9 @@
 "art. 6 pkt 2 w zakresie art. 20e ust. 1 i 2 oraz pkt 3 i art. 12"
 ]
 ],
+"etapy_poza": {
+"2026-12-17": "ustawa o statystyce publicznej, bez modułu"
+},
 "ogloszono": "2025-12-16",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o statystyce publicznej oraz niektórych innych ustaw",
@@ -4014,7 +4021,7 @@
 "całość"
 ],
 [
-"2028-07-02",
+"2028-07-03",
 "art. 8 ust. 1 pkt 1 i 3, art. 9 ust. 1 pkt 5 oraz art. 10"
 ]
 ],
@@ -4461,6 +4468,11 @@
 "art. 7 w zakresie art. 4 ust. 7 pkt 5 –"
 ]
 ],
+"etapy_poza": {
+"2028-04-01": "ustawa o opiece nad dziećmi do lat 3, rejestry i system informacji",
+"2028-09-01": "ustawa o opiece nad dziećmi do lat 3, rejestry i system informacji",
+"2032-01-01": "ustawa o opiece nad dziećmi do lat 3, rejestry i system informacji"
+},
 "ogloszono": "2026-08-25",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o opiece nad dziećmi w wieku do lat 3 oraz niektórych innych ustaw",
@@ -6587,6 +6599,7 @@
 ]
 ],
 "ogloszono": "2026-10-08",
+"poza_zakresem": "utworzenie jednej uczelni",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 4 września 2026 r. o Uniwersytecie Mazowieckim w Płocku"
 },
@@ -6917,6 +6930,7 @@
 ]
 ],
 "ogloszono": "2026-10-16",
+"poza_zakresem": "jednorazowe wydarzenie",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 18 września 2026 r. o szczególnych rozwiązaniach związanych z organizacją XXVI Światowego Jamboree Skautowego w Rzeczypospolitej Polskiej w 2027 r."
 },
@@ -7308,6 +7322,7 @@
 ]
 ],
 "ogloszono": "2026-10-21",
+"poza_zakresem": "pojazdy KAS w kolumnach, powiązanie fałszywe",
 "typ": "Rozporządzenie",
 "tytul": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 października 2026 r. zmieniające rozporządzenie w sprawie okoliczności, w jakich są używane pojazdy uprzywilejowane w kolumnach",
 "zmienia": [
@@ -7954,6 +7969,7 @@
 ]
 ],
 "ogloszono": "2026-11-02",
+"poza_zakresem": "zgoda na ratyfikację umowy międzynarodowej; treść po ogłoszeniu umowy w Dz.U.",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 18 września 2026 r. o ratyfikacji Międzynarodowej konwencji z Hongkongu o bezpiecznym i ekologicznie racjonalnym recyklingu statków, sporządzonej w Hongkongu dnia 15 maja 2009 r."
 },
@@ -8373,6 +8389,7 @@
 ]
 ],
 "ogloszono": "2026-11-09",
+"poza_zakresem": "zgoda na ratyfikację umowy międzynarodowej; treść po ogłoszeniu umowy w Dz.U.",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 18 września 2026 r. o ratyfikacji Konwencji Rady Europy w sprawie koprodukcji utworów audiowizualnych w formie seriali, sporządzonej w Lille dnia 26 marca 2026 r."
 },
@@ -8384,6 +8401,7 @@
 ]
 ],
 "ogloszono": "2026-11-09",
+"poza_zakresem": "zgoda na ratyfikację umowy międzynarodowej; treść po ogłoszeniu umowy w Dz.U.",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 18 września 2026 r. o ratyfikacji Traktatu między Rzecząpospolitą Polską a Zjednoczonym Królestwem Wielkiej Brytanii i Irlandii Północnej o partnerstwie w dziedzinie bezpieczeństwa i obronności, podpisanego w Londynie dnia 27 maja 2026 r."
 },
@@ -10917,6 +10935,7 @@
 ]
 ],
 "ogloszono": "2026-12-04",
+"poza_zakresem": "zgoda na ratyfikację umowy międzynarodowej; treść po ogłoszeniu umowy w Dz.U.",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 22 października 2026 r. o ratyfikacji Umowy między Rzecząpospolitą Polską a Republiką Filipin o przekazywaniu osób skazanych, podpisanej w Warszawie dnia 8 czerwca 2026 r."
 },
@@ -12679,6 +12698,7 @@
 ]
 ],
 "ogloszono": "2026-12-18",
+"poza_zakresem": "finansowanie budżetowe półprzewodników i Funduszu Polskiej Nauki",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 19 listopada 2026 r. o finansowaniu działań zmierzających do zwiększenia zdolności produkcji półprzewodnikowych układów scalonych na terytorium Rzeczypospolitej Polskiej"
 },
@@ -12798,6 +12818,9 @@
 "art. 8"
 ]
 ],
+"etapy_poza": {
+"2026-12-31": "art. 8 — finansowanie amunicji, bez modułu"
+},
 "ogloszono": "2026-12-18",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 6 listopada 2026 r. o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2027"
@@ -13632,6 +13655,7 @@
 ]
 ],
 "ogloszono": "2026-12-23",
+"poza_zakresem": "wzór formularza, zbiór WZORY-URZEDOWE odświeżany osobno",
 "typ": "Rozporządzenie",
 "tytul": "Rozporządzenie Ministra Infrastruktury z dnia 18 grudnia 2026 r. w sprawie określenia wzorów zeznania podatkowego oraz oświadczenia o wyborze opodatkowania podatkiem tonażowym",
 "zmienia": [
@@ -13800,6 +13824,7 @@
 ]
 ],
 "ogloszono": "2026-12-29",
+"poza_zakresem": "zgoda na ratyfikację umowy międzynarodowej; treść po ogłoszeniu umowy w Dz.U.",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 19 listopada 2026 r. o ratyfikacji Wzmocnionej umowy o partnerstwie i współpracy między Unią Europejską i jej państwami członkowskimi, z jednej strony, a Republiką Uzbekistanu, z drugiej strony, sporządzonej w Brukseli dnia 24 października 2025 r."
 },
@@ -13811,6 +13836,7 @@
 ]
 ],
 "ogloszono": "2026-12-29",
+"poza_zakresem": "zgoda na ratyfikację umowy międzynarodowej; treść po ogłoszeniu umowy w Dz.U.",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 19 listopada 2026 r. o ratyfikacji Wzmocnionej umowy o partnerstwie i współpracy między Unią Europejską i jej państwami członkowskimi, z jednej strony, a Republiką Kirgiską, z drugiej strony, sporządzonej w Brukseli dnia 25 czerwca 2024 r."
 },
@@ -14529,6 +14555,9 @@
 "art. 17 pkt 22–31, które wchodzą w życie z dniem określonym w komunikacie, o którym mowa w art. 33 ustawy z dnia 15 maja 2024 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz niektórych innych ustaw (Dz. U. poz. 854)."
 ]
 ],
+"etapy_poza": {
+"2027-03-05": "uchylenie art. 66a i 113 specustawy ukraińskiej, niepowoływanych w modułach"
+},
 "ogloszono": "2026-02-24",
 "typ": "Ustawa",
 "tytul": "Ustawa z dnia 23 stycznia 2026 r. o wygaszeniu rozwiązań wynikających z ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz o zmianie niektórych innych ustaw",
@@ -16638,7 +16667,7 @@
 "całość"
 ],
 [
-"2027-02-07",
+"2027-02-08",
 "art. 34 pkt 3"
 ]
 ],
@@ -17426,6 +17455,7 @@
 "opłat abonamentowych używanie odbiorników radiofonicznych i telewizyjnych oraz zniżek ich uiszczanie z góry dłuższy niż jeden miesiąc": {
 "eli": "DU/2025/885",
 "ogloszono": "2025-07-04",
+"poza_zakresem": "zastąpione przez Dz.U. 2026 poz. 664 i 665",
 "rytm": "rok",
 "termin": "2026-09-08",
 "tresc": "",
@@ -17924,6 +17954,7 @@
 "wartości wskaźnika dochodów podatkowych jednego mieszkańca gminie i wskaźnika dochodów podatkowych wszystkich gmin": {
 "eli": "MP/2024/1083",
 "ogloszono": "2024-12-20",
+"poza_zakresem": "wskaźnika w tej postaci już się nie ogłasza",
 "rytm": "rok",
 "termin": "2026-01-23",
 "tresc": "",
@@ -17935,6 +17966,7 @@
 "wpłaty lotniczej": {
 "eli": "DU/2025/1769",
 "ogloszono": "2025-12-12",
+"poza_zakresem": "bez modułu; na 2027 r. nie ma rozporządzenia w ELI (2027-01-02)",
 "rytm": "rok",
 "termin": "2026-12-31",
 "tresc": "Rozporządzenie określa wysokość wpłaty z tytułu kosztów realizowania przez Prezesa Urzędu Lotnictwa Cywilnego zadań państwowej władzy nadzorującej związanych z zapewnianiem służb żeglugi powietrznej, o której mowa w art. 26d ust. 1 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze, zwanej dalej „wpłatą lotniczą”. § 2. Wysokość wpłaty lotniczej na rok 2026 wynosi 26 817 351 zł. § 3. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2026 r.",

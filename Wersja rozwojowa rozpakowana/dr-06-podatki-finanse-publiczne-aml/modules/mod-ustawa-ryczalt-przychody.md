@@ -221,7 +221,8 @@ OGÓLNIKOWO wspomnianej pozycji w checklist)
 ⭐⭐⭐ TRZY PROGI PRZYCHODOWE (2026, stawka 9% OD podstawy wymiaru —
   PODSTAWA = przeciętne miesięczne WYNAGRODZENIE w sektorze
   przedsiębiorstw za IV KWARTAŁ roku POPRZEDNIEGO, ogłaszane przez
-  GUS — W 2026 R.: 9 228,64 zł):
+  GUS — W 2026 R.: 9 228,64 zł; na 2027 R. — komunikat GUS za IV kwartał 2026 r., ogłaszany
+  w styczniu 2027: do tego dnia kwot na 2027 r. nie podawaj):
   ⭐ Przychód do progów POMNIEJSZA SIĘ o opłacone składki na ubezpieczenia
   SPOŁECZNE, jeżeli nie odliczono ich gdzie indziej (art. 81 ust. 2g)
   → PRZYCHÓD ROCZNY DO 60 000 ZŁ: podstawa = 60% przeciętnego
@@ -268,10 +269,10 @@ OGÓLNIKOWO wspomnianej pozycji w checklist)
   DZIAŁALNOŚCI, GDY ŁĄCZNIE spełnione WSZYSTKIE warunki:
   1) podstawa WYMIARU składek NA ubezpieczenia SPOŁECZNE z UMOWY o
      PRACĘ NIE PRZEKRACZA kwoty MINIMALNEGO wynagrodzenia (2026:
-     4 806 zł)
+     4 806 zł; 2027: 4 950 zł)
   2) przychód Z PROWADZONEJ działalności NIE WYŻSZY niż 50% kwoty
      MINIMALNEGO wynagrodzenia obowiązującego NA 1 stycznia DANEGO
-     roku (2026: **2 403 zł**)
+     roku (2026: **2 403 zł**; 2027: **2 475 zł**)
   3) OPŁACA z DZIAŁALNOŚCI podatek dochodowy WŁAŚNIE w FORMIE
      ryczałtu od PRZYCHODÓW ewidencjonowanych
 

@@ -474,6 +474,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | ✅ **DODANE 2026-10-04i (AUDYT-2026-10-04i):** Umowa między Rzecząpospolitą Polską a Ukrainą **o zabezpieczeniu społecznym** (Kijów 18.05.2012) | **Dz.U. 2013 poz. 1373** ✅ [VER: ELI DU/2013/1373, RZĄD 1, 2026-10-04i] — status „obowiązujący”, w mocy od **1.01.2014**; porozumienie administracyjne **Dz.U. 2013 poz. 1375** (treść odczytana 2026-10-04j: instytucje łącznikowe — ZUS Centrala, KRUS Centrala, MPiPS; instytucje właściwe — ZUS, KRUS, wojewódzkie urzędy pracy; zaświadczenie o ustawodawstwie właściwym z art. 4); oświadczenie rządowe **Dz.U. 2013 poz. 1374**; ustawa ratyfikacyjna **Dz.U. 2012 poz. 1378**. ⛔ Nie mylić z umową PL–UA o małym ruchu granicznym (Dz.U. 2009 poz. 858) | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-umowa-PL-UA-zabezpieczenie-spoleczne.md | ✅ NOWY MODUŁ 2026-10-04i (F-231 zamknięta); wiersz przeniesiony z sekcji DR-14 do DR-04 (2026-10-04k) |
 | ✅ **DODANE 2026-10-20:** Umowa między Rzecząpospolitą Polską a Japonią o zabezpieczeniu społecznym (Tokio 15.04.2026) | ustawa ratyfikacyjna **Dz.U. 2026 poz. 1326** ✅ [VER: ELI DU/2026/1326 text.pdf, RZĄD 1, 2026-10-20] — w mocy 28.10.2026; tekst Umowy z druku sejmowego nr 2810; ⛔ Umowa jeszcze nie ogłoszona i nie obowiązuje (art. 31: 1. dzień 3. miesiąca po późniejszej nocie); delegowanie do 5 lat + do 3 lat za zgodą (art. 7) | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-umowa-PL-Japonia-zabezpieczenie-spoleczne.md | ✅ NOWY MODUŁ 2026-10-20; temporal gate |
 | Ustawa o uczestnictwie pracowników w spółce powstałej w wyniku transgranicznego przekształcenia, połączenia lub podziału spółek | Dz.U. 2023 poz. 1784 (akt pierwotny, w życie 15.09.2023) ✅ [VER] ELI 2026-12-02 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna.md | ✅ OK |
+| Ustawa o umorzeniu należności dochodzonych przez ZUS powstałych przed 1.01.1999 (stare składki, odstąpienie od umorzenia) | Dz.U. 2026 poz. 1476 (akt pierwotny, w życie 2027-05-01; zawiadomienia i oświadczenia od 2026-11-24) ✅ [VER] ELI 2027-01-02 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-SUS-umorzenie-naleznosci-sprzed-1999.md | ✅ OK |
 | Ustawa o asystencji osobistej osób z niepełnosprawnościami | Dz.U. 2026 poz. 1556 (akt pierwotny, w życie 10.12.2026, etapy z art. 133) ✅ [VER] ELI 2026-12-02 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-asystencja-osobista.md | ✅ OK |
 | Ustawa o osobach starszych i koordynacji opieki długoterminowej (bon senioralny) | Dz.U. 2026 poz. 986 (akt pierwotny, w życie 7.08.2026); program: Dz.U. 2026 poz. 1277 ✅ [VER] ELI 2026-12-02 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny.md | ✅ OK |
 | Ustawa o kasach zapomogowo-pożyczkowych | Dz.U. 2021 poz. 1666 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-kasy-zapomogowo-pozyczkowe.md | ✅ OK |
@@ -1098,24 +1099,24 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 <!-- migawka:start -->
 ## Migawka stanu prawnego systemu
 
-**Zamknięcie stanu systemu:** 2027-01-01 — najstarsza migawka dziedziny. Szczegóły i otwarte pozycje: sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone od daty migawki dziedziny włącznie (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).
+**Zamknięcie stanu systemu:** 2027-01-02 — najstarsza migawka dziedziny. Szczegóły i otwarte pozycje: sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone od daty migawki dziedziny włącznie (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).
 
 | Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
 |---|---|---:|---:|---:|
-| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2027-01-01 | 23 | 18 | 0 |
-| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2027-01-01 | 84 | 90 | 0 |
-| dr-03-prawo-karne-wykroczenia-egzekucja | 2027-01-01 | 31 | 47 | 0 |
-| dr-04-prawo-pracy-zus-swiadczenia | 2027-01-01 | 49 | 49 | 0 |
-| dr-05-prawo-administracyjne-sadowoadministracyjne | 2027-01-01 | 25 | 8 | 0 |
-| dr-06-podatki-finanse-publiczne-aml | 2027-01-01 | 48 | 130 | 0 |
-| dr-07-zamowienia-publiczne-fundusze-ue | 2027-01-01 | 19 | 24 | 0 |
-| dr-08-samorzad-terytorialny-prawo-lokalne | 2027-01-01 | 37 | 43 | 0 |
-| dr-09-budownictwo-srodowisko-energia-transport | 2027-01-01 | 59 | 84 | 0 |
-| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2027-01-01 | 59 | 77 | 0 |
-| dr-11-cyfrowe-cyber-ai-dane-ip | 2027-01-01 | 25 | 31 | 0 |
-| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2027-01-01 | 26 | 63 | 0 |
-| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2027-01-01 | 27 | 48 | 0 |
-| dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2027-01-01 | 11 | 13 | 0 |
-| dr-15-compliance-iso-governance-audyt | 2027-01-01 | 13 | 24 | 0 |
-| dr-16-pisma-strategia-dowody-orzecznictwo | 2027-01-01 | 21 | 30 | 0 |
+| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2027-01-02 | 23 | 18 | 0 |
+| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2027-01-02 | 86 | 91 | 0 |
+| dr-03-prawo-karne-wykroczenia-egzekucja | 2027-01-02 | 31 | 47 | 0 |
+| dr-04-prawo-pracy-zus-swiadczenia | 2027-01-02 | 50 | 49 | 0 |
+| dr-05-prawo-administracyjne-sadowoadministracyjne | 2027-01-02 | 25 | 8 | 0 |
+| dr-06-podatki-finanse-publiczne-aml | 2027-01-02 | 48 | 130 | 0 |
+| dr-07-zamowienia-publiczne-fundusze-ue | 2027-01-02 | 19 | 24 | 0 |
+| dr-08-samorzad-terytorialny-prawo-lokalne | 2027-01-02 | 37 | 43 | 0 |
+| dr-09-budownictwo-srodowisko-energia-transport | 2027-01-02 | 60 | 87 | 0 |
+| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2027-01-02 | 59 | 77 | 0 |
+| dr-11-cyfrowe-cyber-ai-dane-ip | 2027-01-02 | 25 | 31 | 0 |
+| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2027-01-02 | 26 | 63 | 0 |
+| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2027-01-02 | 27 | 48 | 0 |
+| dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2027-01-02 | 11 | 13 | 0 |
+| dr-15-compliance-iso-governance-audyt | 2027-01-02 | 13 | 24 | 0 |
+| dr-16-pisma-strategia-dowody-orzecznictwo | 2027-01-02 | 21 | 30 | 0 |
 <!-- migawka:koniec -->

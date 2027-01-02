@@ -213,3 +213,7 @@ Nie dotyczy wierzycieli, wobec których upadły nie był dłużnikiem osobistym 
 ## WYNIK
 
 Kompletne zgłoszenie (art. 240) z wyliczeniem kwoty (246–251) i kategorią; dla spóźnionego — ryczałt i skutki z art. 252; dla syndyka — lista z rubrykami art. 245 w terminie z art. 244; dla sprzeciwu — pismo z art. 257 w 2 tygodnie z kontrolą prekluzji (258); po zakończeniu — wniosek o wyciąg z listy (264) z uwzględnieniem umorzenia (265).
+
+## Składki ZUS sprzed 1.01.1999 zgłoszone jako wierzytelność
+
+Umarzają się z mocy prawa 1.05.2027 (Dz.U. 2026 poz. 1476, art. 1); ZUS zawiadamia o nich syndyka, sędziego-komisarza albo sąd upadłościowy, a w restrukturyzacji nadzorcę, zarządcę, sędziego-komisarza albo sąd, najwcześniej 60 dni od 24.11.2026 i najpóźniej 30.04.2027 (art. 5). Zakres, odstąpienie i skutki emerytalne: `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-SUS-umorzenie-naleznosci-sprzed-1999.md`. ✅ [VER: ELI DU/2026/1476, 2027-01-02]

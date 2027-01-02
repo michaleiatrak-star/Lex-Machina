@@ -11,7 +11,7 @@ protokół kontroli prekluzji — `JUR:prekluzja-dowodowa` (nie dublowane tutaj)
 
 *Moduł `JUR:shared-negacja-podstawy` — wydzielone 2026-12-16 z `shared/MOD-NEGACJA-DOWODOW.md` (metoda zostaje w narzędziu).
 Stan ELI 2026-12-16: KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j. w mocy; 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, nie obejmuje art. 6);
-KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 2026/1608 [OD 2027-01-03: 2026/1608] — nie obejmują art. 205³,
+KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 2026/1608 od 2027-01-03 — nie obejmują art. 205³,
 205¹², 210, 229–232, 381, 458⁵; 2026/1046 dodaje art. 477⁶ᵃ); KP t.j. Dz.U. 2026 poz. 1245 (brak nowelizacji po t.j.; t.j. ujmuje
 2026/1046 — art. 18³ᵉ–18³ᵍ, 94³ w nowym brzmieniu od 2026-11-05).*
 

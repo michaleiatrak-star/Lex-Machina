@@ -100,7 +100,7 @@ Weryfikacja przy potrąceniu:
 *Moduł `JUR:analiza-sadowa-ciezar-dowodu` — wydzielone 2026-12-16 z `analiza-sadowa-v6/references/PRZEBIEG-3-predykcja.md` (P3, test in dubio)
 (metoda zostaje w narzędziu). Stan ELI 2026-12-16: KPK t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421, 638, 760, 882, 901,
 1600, 1657 [OD 2027-03-01: 2026/1657] — nie obejmują art. 5); KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.; [OD 2028-11-01: 2026/507] tylko art. 860 — nie obejmuje art. 6); KPC t.j. Dz.U.
-2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 [OD 2027-01-03: 2026/1608] — nie obejmują art. 232).*
+2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 od 2027-01-03 — nie obejmują art. 232).*
 
 - art. 5 § 2 KPK — niedające się usunąć wątpliwości rozstrzyga się na korzyść oskarżonego (in dubio pro reo; sprawy
   karne); § 1 — domniemanie niewinności do prawomocnego wyroku.

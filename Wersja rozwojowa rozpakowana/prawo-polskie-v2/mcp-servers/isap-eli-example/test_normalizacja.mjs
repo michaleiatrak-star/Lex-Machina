@@ -459,3 +459,14 @@ import { kolizjeArtykulu, idArtykuluIndeksu, kluczTytulu } from "./isap-eli-mcp-
   assert.strictEqual(zmianaArtykuluZNoweli(N, "2", "2026-07-27", "Kodeks postępowania cywilnego"), null, "własny art. 2 to nie zmiana art. 2 k.p.c.");
   assert.strictEqual(zmianaArtykuluZNoweli(N, "5", "2026-07-27", "Kodeks postępowania cywilnego").artykul_noweli, "3");
   console.log("OK: własny artykuł noweli o numerze pytanego przepisu nie jest jego zmianą"); }
+
+{ const { uchylonaPodstawa } = await import("./isap-eli-mcp-server.js");
+  const akty = { "DU/2001/298": { inForce: "NOT_IN_FORCE", repealDate: "2018-02-01", title: "Ustawa o BOR" }, "DU/1990/1": { inForce: "IN_FORCE" } };
+  const pobierz = async (eli) => { if (!akty[eli]) throw new Error("ELI"); return akty[eli]; };
+  const rozp = (...id) => ({ type: "Rozporządzenie", references: { "Podstawa prawna": id.map((x) => ({ id: x })) } });
+  assert.strictEqual((await uchylonaPodstawa(rozp("DU/2001/298"), "2020-01-01", pobierz))?.[0].uchylona_od, "2018-02-01");
+  assert.strictEqual(await uchylonaPodstawa(rozp("DU/2001/298"), "2018-01-31", pobierz), null, "przed uchyleniem podstawy");
+  assert.strictEqual(await uchylonaPodstawa(rozp("DU/2001/298", "DU/1990/1"), "2020-01-01", pobierz), null, "jedna z podstaw obowiązuje");
+  assert.strictEqual(await uchylonaPodstawa(rozp("DU/2001/298", "DU/2000/9"), "2020-01-01", pobierz), null, "stan podstawy nieznany");
+  assert.strictEqual(await uchylonaPodstawa({ ...rozp("DU/2001/298"), type: "Ustawa" }, "2020-01-01", pobierz), null);
+  console.log("OK: rozporządzenie pod uchyloną ustawą nie uchodzi za obowiązujące"); }

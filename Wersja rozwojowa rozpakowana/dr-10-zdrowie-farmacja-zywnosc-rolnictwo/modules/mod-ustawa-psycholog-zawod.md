@@ -47,7 +47,7 @@ NOWA USTAWA (UCHWALONA, częściowo w życie, większość przepisów →
     w życie po 14 dniach od ogłoszenia (czyli już w marcu 2026) —
     "pierwsze przepisy nowej ustawy weszły w życie 5.03.2026"
   → POZOSTAŁE WYJĄTKI (art. 161): art. 145 (standard kształcenia) po 12 miesiącach
-    od ogłoszenia; art. 17 ust. 3 (kto może być opiekunem) po 5 latach i 3 miesiącach
+    od ogłoszenia; art. 17 ust. 3 (kto może być opiekunem) po 5 latach i 3 miesiącach (2031-05-19)
 ```
 
 ---
