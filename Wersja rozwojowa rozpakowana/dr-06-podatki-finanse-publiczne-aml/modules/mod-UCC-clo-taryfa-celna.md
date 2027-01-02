@@ -263,3 +263,17 @@ Naczelny Sąd Administracyjny (NSA)
 ## ⚖️ DISCLAIMER
 
 Po zakończeniu analizy: `view shared/DISCLAIMER.md` — wariant wg trybu (PRAWNIK/LAIK).
+
+## CŁO OD MAŁYCH PRZESYŁEK I OPŁATA UNIJNA (handel internetowy)
+
+| Od kiedy | Reguła | Podstawa |
+|---|---|---|
+| do 30.06.2026 | zwolnienie z cła przesyłek o niewielkiej wartości (do 150 EUR) | rozp. (WE) 1186/2009, tytuł II rozdz. V |
+| **1.07.2026–1.07.2028** | zwolnienie uchylone; **3 EUR od pozycji** w przesyłce o wartości rzeczywistej do 150 EUR, gdy import jest zwolniony z VAT dzięki IOSS (art. 143 ust. 1 lit. ca dyrektywy 2006/112) albo towar jest w przesyłce pocztowej; w innych przypadkach cło według taryfy | rozp. (UE) 2026/382, art. 1 i 2 |
+| **od 1.11.2026** | dodatkowo unijna opłata manipulacyjna **2 EUR od pozycji** towaru ze sprzedaży na odległość dopuszczanego do obrotu; płaci dłużnik celny, opłata jest bezzwrotna | rozp. (UE) 2026/2108 art. 20 ust. 2, 5 i 6; stawka: rozp. deleg. (UE) 2026/2152 art. 1 |
+
+(EUR-Lex/Cellar, odczyt 2027-01-02). Opłata nie jest cłem ani VAT-em: w kalkulacji dla klienta podaj trzy osobne kwoty. „Pozycja" to nie sztuka: jeden lub więcej towarów w przesyłce o tej samej klasyfikacji taryfowej, opisie i pochodzeniu (art. 1 pkt 61 rozp. 2015/2446, dodany przez 2026/1022, stosowany od 1.07.2026). „Towary w przesyłce pocztowej" nie obejmują towarów z IOSS (art. 1 pkt 24) — te wchodzą przez pierwszy wariant. Przy zwrocie towaru przez konsumenta odzyskanie cła oceń osobno; opłata manipulacyjna nie wraca.
+
+Procedura od 1.07.2026: przesyłka do 150 EUR ze sprzedaży na odległość — zgłoszenie z ograniczonym zestawem danych, gdy brak zakazów (art. 143a rozp. 2015/2446 w brzmieniu 2026/1022); właściwy urząd celny w państwie zakończenia wysyłki, chyba że użyto IOSS (art. 221 ust. 4 rozp. 2015/2447 w brzmieniu 2026/1200). Zabezpieczenie generalne obejmuje te należności z obniżką do 30% dla upoważnionych przedsiębiorców (art. 158 ust. 2–3 w brzmieniu 2026/2403). Jedno okienko celne: rozp. (UE) 2022/2399, daty rozłożone do 2031 r.
+
+Nowy kodeks celny (2026/2108) stosuje się co do zasady od 21.09.2027 — dla długu celnego i odwołań ustal przepisy z dnia powstania długu (art. 284 i 287).

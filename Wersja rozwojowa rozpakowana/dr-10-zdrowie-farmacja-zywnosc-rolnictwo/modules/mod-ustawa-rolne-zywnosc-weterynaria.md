@@ -192,3 +192,22 @@ Przed końcową odpowiedzią sprawdź:
 | ryzyka | `shared/RISK-ASSESSMENT.md` |
 | pisma | `pisma-procesowe-v3` albo `pisma-proste-v2` |
 | analiza sądowa | `analiza-sadowa-v6` |
+
+## 9. Zmiany unijne z datą: umowy rolne i ekologia (EUR-Lex/Cellar, odczyt 2027-01-02)
+
+**Pisemna umowa przy sprzedaży przez rolnika** — art. 168 rozp. 1308/2013 w brzmieniu 2026/1739 [OD 2028-08-19]:
+- obowiązkowa przy dostawie od rolnika, zrzeszenia lub organizacji producentów do przetwórcy, dystrybutora lub sprzedawcy detalicznego (ust. 1; mleko — art. 148, cukier — osobno); zawarta przed dostawą, pisemnie, także elektronicznie (ust. 4);
+- elementy: cena stała albo wzór oparty na łatwo dostępnych wskaźnikach, ilość i jakość, harmonogram, czas trwania i rozwiązanie, a przy minimalnym okresie ponad 12 miesięcy klauzula przeglądowa dla rolnika, płatności, odbiór, siła wyższa (ust. 4 lit. c);
+- bez umowy: członek dostarcza własnej spółdzielni lub organizacji z przejrzystymi zasadami ceny, dostawa nieodpłatna (ust. 5); państwo może zwolnić m.in. dostawy do 10 000 EUR, zapłatę przy odbiorze, skup przez mikro- i małą firmę (ust. 6). Mimo zwolnienia rolnik może umowy zażądać (ust. 7).
+- Do 18.08.2028: dotychczasowy art. 168 (państwo decyduje o obowiązku) i przepisy krajowe o umowach na dostarczanie produktów rolnych.
+
+**Określenia „uczciwy", „sprawiedliwy", „krótki łańcuch dostaw"** — warunki użycia na etykiecie i w reklamie: art. 88a [OD 2028-08-19: 2026/1739]. Nazwy zastrzeżone dla mięsa — załącznik VII [OD 2029-08-19: 2026/1739].
+
+**Produkcja ekologiczna** — rozp. 2018/848 po zmianie 2026/2818 (w życie 30.12.2026):
+- certyfikat przy sprzedaży nieopakowanych produktów konsumentowi: państwo może zwolnić przy rocznej sprzedaży do **10 000 kg** i obrocie do **40 000 EUR** (średnia z 5 lat), bez własnej produkcji, przygotowania i importu (art. 35 ust. 8);
+- grupa podmiotów: członek do 50 000 EUR obrotu ekologicznego albo 30 000 EUR standardowej produkcji, albo do 10 ha (1 ha szklarnie, 30 ha trwałe użytki zielone) (art. 36 ust. 1 lit. b);
+- uznanie równoważności państw trzecich z art. 48 i odstępstwa z art. 53 — do 31.12.2036.
+
+**Rośliny z nowych technik genomowych** — rozp. (UE) 2026/1388, stosowane od 17.07.2028; **leśny materiał rozmnożeniowy** — rozp. (UE) 2026/1392, od 17.07.2031.
+
+**Wsparcie do nawozów** — art. 78b rozp. 2021/2115 (dodany przez 2026/1768, od 22.07.2026): państwo może pokryć do 50% (wyjątkowo 80%) dodatkowych kosztów nawozów od 1.03.2026; wypłata do **30.06.2027** (ust. 4 i 6). Warunki i nabór ustala plan krajowy — bez niego rolnik nie ma roszczenia (EUR-Lex/Cellar, odczyt 2027-01-02).

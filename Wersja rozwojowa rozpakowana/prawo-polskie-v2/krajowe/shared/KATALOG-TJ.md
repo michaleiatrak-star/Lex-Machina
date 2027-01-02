@@ -570,7 +570,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O znakach Sił Zbrojnych Rzeczypospolitej Polskiej | Dz.U. 2025 poz. 816 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O zrekompensowaniu okresowego niepodwyższania płac w sferze budżetowej oraz utraty niektórych wzrostów lub dodatków do emerytur i rent | Dz.U. 2000 poz. 294 t.j.; zm. po t.j.: 2008/1056 od 2008-10-08 | DR-04, DR-06 | tytuł (heurystyka) |
 | O zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne | Dz.U. 2025 poz. 843 t.j.; zm. po t.j.: 2026/779 od 2026-06-16, 2026/1098 od 2027-01-01, 2026/1541 od 2027-01-01, 2026/1585 od 2027-01-01 | DR-06 | nagłówek modułu |
-| O zużytym sprzęcie elektrycznym i elektronicznym | Dz.U. 2024 poz. 573 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176], 2026/1605 [OD 2028-01-01: 2026/1605] | DR-11 | tytuł (heurystyka) |
+| O zużytym sprzęcie elektrycznym i elektronicznym | Dz.U. 2024 poz. 573 t.j.; zm. po t.j.: 2026/1754 [OD 2027-01-05: 2026/1754], 2026/176 [OD 2027-02-18: 2026/176], 2026/1605 [OD 2028-01-01: 2026/1605] | DR-09 | nagłówek modułu |
 | O zwalczaniu dopingu w sporcie | Dz.U. 2022 poz. 1258 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O zwalczaniu nadużyć w komunikacji elektronicznej | Dz.U. 2024 poz. 1803 t.j.; zm. po t.j.: 2026/252 od 2026-04-03, 2026/1206 [OD 2027-01-11: 2026/1206] | DR-11 | tytuł (heurystyka) |
 | O związkach zawodowych rolników indywidualnych | Dz.U. 2024 poz. 908 t.j. | DR-04, DR-10 | tytuł (heurystyka) |

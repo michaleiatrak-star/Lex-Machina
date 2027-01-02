@@ -221,6 +221,8 @@ def main():
         # 2027-01-02: daty wejścia w życie nowych aktów i kwoty ogłaszane okresowo (W-11).
         ("T62", "T62 WYSOKI — daty wejścia w życie, nowe akty, rytm obwieszczeń (unittest, offline)", "test_wejscia_w_zycie.py", []),
         ("T62r", "T62r WYSOKI — nowe akty i kwoty wprowadzone do modułów na dzień rejestru", "wejscia_w_zycie.py", ["--sprawdz", "--root", str(root)]),
+        ("T63", "T63 WYSOKI — zmiany prawa UE: rozpoznanie powołań, znaleziska, kalendarz (unittest, offline)", "test_wejscia_ue.py", []),
+        ("T63r", "T63r WYSOKI — zmiany aktów UE wprowadzone do modułów na dzień rejestru", "wejscia_ue.py", ["--sprawdz", "--root", str(root)]),
         ("MOCK", "MOCK — self-test sync_dzu_eli wobec lokalnego mock-ELI", "mock_eli_server_test.py", []),
     ]:
         sekcja(label)

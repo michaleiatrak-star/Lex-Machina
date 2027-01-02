@@ -1,13 +1,13 @@
 b62475d5554774ffca8b309db3825395fdbf273017b7b14fb78da6bd7a60cbb6  ./KATALOG-TJ.md
-f428778cb04e937a1a140214d0760644694964b1cbccba6ac9d0f33087ef0a6b  ./MAPA-AKTOW.md
+17223b2e96d88cf7abe2722f1c44e77ed9f5916d5a6cf17fcde129a2eddd374a  ./MAPA-AKTOW.md
 921b37804f0718d7cbae987a4e44961ed3d50a6f4bfe5fdcca9238b40ef5c688  ./MAPA-POKRYCIA.md
 a808237feda76fe62f698fa05077021474124d22b033504d5c34a649534077fd  ./PORTABILITY-MANIFEST.md
-e25c8418b889d027bf71c40b446db5fd61be494c5679796eaf7b2493901d61b8  ./SKILL.md
+98b1fb8166b1886c10849980eda96a4f46e18087735f79b1f18eda7b13a180d5  ./SKILL.md
 0bab0af8ee91bed2ac118379757e02c6cc286b0167c71d0dcee545aaa66ea50a  ./WZORY-URZEDOWE.md
 baecf8aed4d2ca051e8212f1e45ad5dc19ad072d16f130d24009bd3e8404214b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
 ad98c25d1528113a997d7c7e4236e08065050a703b3658e382a20f52b5ca418a  ./modules/kpa-tryby-nadzwyczajne/czesc-01-tryby-nadzwyczajne.md
-b2c2afe767c8e2d04af2b5b88b7e7f8103b3a30ab461802631e268b3a3a5f5ea  ./modules/kpa-tryby-nadzwyczajne/czesc-02-bezczynnosc-europejska-wspolpraca.md
+df817ce981ba7a3ec38bf0cbfcf4367ec2cfd297b7acf0d1f77769a6c2448c8a  ./modules/kpa-tryby-nadzwyczajne/czesc-02-bezczynnosc-europejska-wspolpraca.md
 98520c68125ecc06864411af25651f1c0ea58534b09c38d2b2cc8d0535b61253  ./modules/kpa-tryby-nadzwyczajne/czesc-03-prokurator-kary-administracyjne.md
 3708328238c77a6d38d22b4a80f5f4a0809e90f5c966f622a6942ac4f726e1d1  ./modules/kpa-tryby-nadzwyczajne/czesc-04-uproszczone-wspoldzialanie.md
 ac9f8f79c18bb011ff21b8f0713fd13fe7713b427ac068b92397b77c9028c49b  ./modules/kpa-tryby-nadzwyczajne/czesc-05-wlasciwosc-organow.md
@@ -30,7 +30,7 @@ fd2591ee3f4a51f93472e7c972633f0aeb6b8a18a94206381a402a5dfdc239f5  ./modules/mod-
 5285471eb1513b12c0295395feecdded1f04de6078e170fd829f02bc28df9d56  ./modules/mod-ustawa-RPO.md
 11f4bf5c5147e64364e7ac2173c721b53b46916e6f4fe4d1be76df2035b6b77b  ./modules/mod-ustawa-SKO.md
 9c0ba8271458226d827d08ca5a46517ebfa048de9fb3e8cf436fadf462b24a49  ./modules/mod-ustawa-cudzoziemcy-zatrudnianie.md
-1f27da48562de336d9552157b7727a9745fad4ad587f5d014efd6a2128c0049a  ./modules/mod-ustawa-cudzoziemcy.md
+8393a91a90181f74644a822b38d806ac0546803fccdc2f947ea5b40cd6f9f8ad  ./modules/mod-ustawa-cudzoziemcy.md
 3afb1aefb3fcc05da008e56d4208a99562442655902a5b2195ac6bb114ead778  ./modules/mod-ustawa-dostepnosc-niepelnosprawni.md
 6d04a0321ea2506f8ee03b8798878ae82f837fd1f93e0cabf3c6bfcd2a5d6614  ./modules/mod-ustawa-karta-polaka.md
 689197786e7747c3ea5fc7d6d3576783f61ef4b5968f33a67cc2bf86795086b7  ./modules/mod-ustawa-kontrola-administracji.md
@@ -41,4 +41,4 @@ da987dde4788ea874ef9ef28405db502decc679a5ced6400fadf8aa25360ee1e  ./modules/mod-
 9c025b9b7b5f42a92570e3d9048744b4ee698a25c8ff518b80866b9cbc08181a  ./modules/mod-ustawa-wojewoda-administracja-rzadowa.md
 55eb97b23b72bd0960139f274f9d3974961b24928a24a1f099c90c325de309c2  ./modules/mod-ustawa-zaskarzanie-decyzji-wlasnosci.md
 3a54c6f92a5b1196954f085f04f43fb1a66d4e22120968d90d79e45841bb6c87  ./modules/mod-ustawy-Eurodac-EES-systemy-UE-granica.md
-7ef1d892f1292c3345caa8bbb4d654aa428f76e6541d7206a379b66fda61a364  ./references/CHANGELOG.md
+973b4488c5aad8fad80df0113dfbf849ddf5e6fd36d91edee4a4c703b4c6e17e  ./references/CHANGELOG.md

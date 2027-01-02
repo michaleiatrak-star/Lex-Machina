@@ -13,7 +13,7 @@
 > **Przed zastosowaniem w sprawie:** sprawdź w ELI (1) czy Umowa została ogłoszona w Dz.U.,
 > (2) **oświadczenie rządowe** o wymianie not i dacie wejścia w życie, (3) czy ogłoszono
 > Porozumienie administracyjne. Do tego czasu stosuj wyłącznie prawo krajowe.
-> Dotyczy umowy dwustronnej PL–JP — **nie** koordynacji unijnej (rozp. 883/2004, 987/2009);
+> Dotyczy umowy dwustronnej PL–JP — **nie** koordynacji unijnej (rozp. 883/2004, 987/2009 → `mod-UE-koordynacja-zabezpieczenia-883-2004-987-2009.md`);
 > Japonia jest państwem trzecim.
 
 ## ⛔ ŹRÓDŁO I STATUS WERYFIKACJI
@@ -246,7 +246,7 @@ ust. 6  Delegowanie / działalność z art. 7 ust. 1 lub 3 trwające wcześniej 
 | Ubezpieczenie rolników | `mod-KRUS-rolnicze-ubezpieczenia.md` |
 | Przekazywanie danych do państwa trzeciego (art. 46 RODO) | `dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-RODO-GDPR-2016-679.md` |
 | Status umowy międzynarodowej, ratyfikacja, art. 91 Konstytucji | DR-01 / DR-14 |
-| Koordynacja UE (883/2004) | ⛔ brak dedykowanego modułu w dr-04/dr-14 (stan 2026-10-20) — nie myl z tą Umową |
+| Koordynacja UE (883/2004) | `mod-UE-koordynacja-zabezpieczenia-883-2004-987-2009.md` — nie myl z tą Umową |
 
 ## 10. WERYFIKACJA ONLINE
 

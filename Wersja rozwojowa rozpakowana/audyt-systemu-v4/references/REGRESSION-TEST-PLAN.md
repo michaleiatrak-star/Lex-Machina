@@ -1448,3 +1448,10 @@ Kontrola jest offline: nie porównuje przepisów ze źródłem. Mutacje w T49: o
 | T62r | rejestr `WEJSCIA-W-ZYCIE.json` wobec modułów na dzień rejestru, bez sieci | WYSOKI | `python3 scripts/wejscia_w_zycie.py --sprawdz` |
 
 Mutacja w T49: dzień ogłoszenia liczony do terminu.
+
+| Test | Co sprawdza | Waga | Uruchomienie |
+|---|---|---|---|
+| T63 | zmiany prawa UE: rozpoznanie numerów aktów, zmiana bez wzmianki, uchylenie, zmiana techniczna tylko w kalendarzu, poza zakresem | WYSOKI (BLOKER) | `python3 scripts/test_wejscia_ue.py` |
+| T63r | rejestr `WEJSCIA-UE.json` wobec modułów na dzień rejestru, bez sieci | WYSOKI | `python3 scripts/wejscia_ue.py --sprawdz` |
+
+Mutacja w T49: akt uchylający uznany za zmianę techniczną.

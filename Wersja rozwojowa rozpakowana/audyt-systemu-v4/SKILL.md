@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.337"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.338"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -22,6 +22,7 @@ references:
   - references/KONTROLA-TRESCI.json
   - references/ROZNICE-TJ.json
   - references/WEJSCIA-W-ZYCIE.json
+  - references/WEJSCIA-UE.json
   - references/F-113-PREFLIGHT-2026-08-26.md
   - references/HISTORIA-ZMIAN-PLIKOW.md
   - references/CHANGELOG.md
@@ -104,6 +105,7 @@ scripts:
   - scripts/test_check_procedowane.py
   - scripts/test_check_nowelizacje.py
   - scripts/test_wejscia_w_zycie.py
+  - scripts/test_wejscia_ue.py
   - scripts/kontrola_tresci.py
   - scripts/roznice_artykulow.py
   - scripts/kontrola_odwrotna.py
@@ -127,6 +129,7 @@ scripts:
   - scripts/check_uchylone.py
   - scripts/check_nowelizacje.py
   - scripts/wejscia_w_zycie.py
+  - scripts/wejscia_ue.py
   - scripts/migawka_stanu.py
   - scripts/mapy_aktow_kraju.py
   - scripts/korekty_eli.py
@@ -1384,4 +1387,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.337 | Ostatnia aktualizacja: 2027-01-02 (Zmiany prawa od 1.01.2027). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.338 | Ostatnia aktualizacja: 2027-01-02 (Prawo UE). Stopkę aktualizuj razem z polem `version`.*

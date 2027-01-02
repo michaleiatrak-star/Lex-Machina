@@ -54,6 +54,15 @@ class Etapy(unittest.TestCase):
         self.assertEqual(self.daty(t), ["2026-03-11"])
 
 
+class Kwoty(unittest.TestCase):
+    def test_stopa_odsetek_bez_liczby(self):
+        self.assertNotRegex(w.tresc({"tytul": "Obwieszczenie w sprawie wysokości odsetek ustawowych za opóźnienie", "tresc": "9,25%"}), r"\d")
+
+    def test_kwota_slowami_aktu_albo_odeslanie(self):
+        self.assertEqual(w.tresc({"tytul": "Obwieszczenie w sprawie wynagrodzenia", "tresc": "8000 zł"}), "8000 zł")
+        self.assertIn("ELI", w.tresc({"tytul": "Obwieszczenie w sprawie wynagrodzenia", "tresc": ""}))
+
+
 class Znaleziska(unittest.TestCase):
     def z(self, akty, pliki):
         return [x.split("\t")[0] for x in w.znaleziska(akty, skille(pliki), "2027-01-02")]

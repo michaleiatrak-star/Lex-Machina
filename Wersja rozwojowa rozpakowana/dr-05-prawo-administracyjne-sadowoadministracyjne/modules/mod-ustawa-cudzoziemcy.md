@@ -344,6 +344,16 @@ OCHRONA PRZED WYDALENIEM:
   a przesłanki ochrony z rozporządzenia (UE) 2024/1347 (stosowanego od 12.06.2026, art. 42); wniosek wcześniejszy →
   dyrektywa 2013/32/UE i ustawa krajowa. Terminy z ustawy podane niżej porównaj z ramami art. 67 ust. 7
   rozporządzenia 2024/1348, zanim podasz je dla wniosku po tej dacie.
+  Zmiany 2024/1348 (EUR-Lex/Cellar, odczyt 2027-01-02):
+  - bezpieczny kraj trzeci (art. 59 ust. 5 lit. b; 2026/463, od 27.02.2026) — wystarczy JEDNO z trzech: związek z tym
+    krajem ALBO tranzyt ALBO umowa z tym krajem; wariantu umowy nie stosuje się do małoletnich bez opieki (ust. 6);
+  - odwołanie od takiej niedopuszczalności nie zatrzymuje automatycznie wydalenia (art. 68 ust. 3 lit. b) — wniosek
+    o pozwolenie na pozostanie złóż RAZEM ze środkiem zaskarżenia;
+  - unijny wykaz bezpiecznych krajów pochodzenia (art. 62 ust. 1a, załącznik II; 2026/464): Bangladesz, Kolumbia, Egipt,
+    Indie, Kosowo, Maroko, Tunezja; także kraje kandydujące, z wyjątkami z ust. 1b (konflikt, sankcje, uznawalność >20%).
+    Domniemanie można obalić okolicznościami osobistymi — zbierz je przed przesłuchaniem
+  Systemy informacyjne UE: interoperacyjność (rozp. (UE) 2019/817) stosowana etapami od dat wyznaczanych przez Komisję
+    (art. 72) — przy odmowie wjazdu opartej na trafieniu w systemie sprawdź, który etap już działał
 Organ: Szef Urzędu ds. Cudzoziemców (SZUSC)
 Formy ochrony:
   → Status uchodźcy (Konwencja Genewska 1951)

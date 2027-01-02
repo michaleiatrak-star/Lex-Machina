@@ -194,3 +194,10 @@ Przed odpowiedzią lub pismem zastosuj:
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Data weryfikacji:** 2026-06-05
+
+## Baterie — rozp. (UE) 2023/1542 (EUR-Lex/Cellar, odczyt 2027-01-02)
+
+- [OD 2027-02-18: 2023/1542] baterie przenośne w produktach mają być łatwe do usunięcia i wymiany przez użytkownika, z instrukcją; wyjątki dla sprzętu używanego w wodzie i części wyrobów medycznych (art. 11), a dalsze odstępstwa w rozp. delegowanym (UE) 2026/1770. Ma to znaczenie także przy reklamacji i „prawie do naprawy".
+- [OD 2027-02-18: 2023/1542] kod QR na bateriach (art. 13 ust. 6) i paszport baterii LMT, przemysłowych powyżej 2 kWh oraz do pojazdów elektrycznych (art. 77).
+- [OD 2029-07-13: 2026/2810] dokumentacja zgodności i kontakt z producentem w formie elektronicznej; konsument magazynu energii dostaje informacje bezpieczeństwa na papierze, a instrukcji papierowej może żądać bezpłatnie przez 24 miesiące od zakupu (art. 38). Produkty wprowadzone wcześniej wolno sprzedawać dalej.
+- Rozporządzenie było zmieniane (m.in. 2026/2835, art. 47 i 52) — przed powołaniem przeczytaj wersję skonsolidowaną na dzień wprowadzenia produktu do obrotu.

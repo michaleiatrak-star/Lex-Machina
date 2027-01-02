@@ -351,3 +351,11 @@ Przed końcową odpowiedzią sprawdź:
 | ryzyka | `shared/RISK-ASSESSMENT.md` |
 | pisma | `pisma-procesowe-v3` albo `pisma-proste-v2` |
 | analiza sądowa | `analiza-sadowa-v6` |
+
+## 9. ZMIANY UNIJNE Z DATĄ (CLP, ECHA, obronność) (EUR-Lex/Cellar, odczyt 2027-01-02)
+
+- [OD 2028-07-19: 2026/2655] CLP w nowym brzmieniu: aktualizacja etykiety bez zbędnej zwłoki, najpóźniej 15 miesięcy od nowych wyników klasyfikacji (art. 30); etykieta czytelna, bez sztywnej czcionki (art. 31 ust. 3); reklama dla ogółu ze zdaniem „Przed każdym użyciem przeczytaj informacje zamieszczone w etykiecie…" (art. 48); oferta na odległość pokazuje elementy etykiety (art. 48a). Część zmian z rozp. 2024/2865 została przesunięta na ten sam dzień — nie powołuj jej wcześniejszych terminów bez sprawdzenia art. 2 tego rozporządzenia.
+- [OD 2030-01-19: 2026/2655] kontakt elektroniczny dostawcy na etykiecie (art. 17).
+- Zapasy: wprowadzone do obrotu przed 31.07.2028 wolno zbywać do 19.07.2030, przed 19.01.2030 — do 19.01.2032 (art. 61 ust. 9–10).
+- ECHA: rozp. (UE) 2026/2773 o Agencji — w życie 18.01.2027, stosowane od 19.01.2028 (część od 1.01.2028); przy odwołaniu od decyzji Agencji sprawdź, który akt obowiązywał w jej dniu.
+- Gotowość obronna: rozp. (UE) 2026/2382 (od 23.11.2026) dopuszcza szczególne zasady dla obronności w REACH, CLP i produktach biobójczych.

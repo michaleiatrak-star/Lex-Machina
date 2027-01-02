@@ -145,3 +145,9 @@ wyłączeniem tajemnicy zawodowej.
 - Fundusze: https://eli.gov.pl/eli/DU/2026/1665/ogl
 - KNF (nadzór): https://knf.gov.pl
 - ESMA (regulacje UE): https://www.esma.europa.eu
+
+## ZMIANY UNIJNE Z DATĄ — ŚREDNIE SPÓŁKI I UPADŁOŚĆ UBEZPIECZYCIELI (EUR-Lex/Cellar, odczyt 2027-01-02)
+
+- [OD 2027-01-18: 2026/2835] rozp. prospektowe 2017/1129: dodana kategoria małej spółki o średniej kapitalizacji oraz zmiany art. 1 ust. 4 lit. dc, ust. 5 lit. c, art. 2 lit. dc, dd i fa, art. 15a ust. 1. Kategoria (zalecenie 2025/1099): mniej niż 1000 osób oraz obrót do 200 mln EUR albo bilans do 172 mln EUR. Przy wyłączeniu z prospektu sprawdź brzmienie na dzień oferty.
+- Dyrektywa (UE) 2026/2824 (w życie 11.01.2027, wymaga wdrożenia): w MiFID II nowa kategoria spółek o kapitalizacji od 200 mln do 1 mld EUR (art. 4 ust. 1 pkt 13a) i zmiana warunku rynku rozwoju MŚP (art. 33 ust. 3 lit. a). Do wdrożenia stosuj ustawę o obrocie.
+- Dyrektywa (UE) 2025/1 o naprawie i uporządkowanej likwidacji zakładów ubezpieczeń — stosowana od 30.01.2027; przy ofercie i emitencie-ubezpieczycielu sprawdź ustawę wdrażającą.

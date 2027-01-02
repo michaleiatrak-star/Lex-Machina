@@ -79,7 +79,7 @@
 |---|---|---|---|
 | Polityka prywatności (strona/aplikacja) | RODO art. 13/14, Prawo komunikacji elektronicznej art. 399 (cookies) | praktycznie zawsze przy zbieraniu danych online | J21.2 |
 | Klauzula informacyjna (art. 13/14 RODO) | RODO art. 13 (zbieranie od osoby) / art. 14 (od osoby trzeciej) | KAŻDE zbieranie danych osobowych | J21.2 |
-| Rejestr czynności przetwarzania (RCP) | RODO art. 30 ust. 1 | administrator ≥250 osób ZATRUDNIONYCH LUB przetwarzanie nie-okazjonalne / dane szczególnych kategorii / wysokie ryzyko (wyjątki art. 30 ust. 5 — WERYFIKUJ) | J21.3 |
+| Rejestr czynności przetwarzania (RCP) | RODO art. 30 ust. 1 | do 17.01.2027: administrator ≥250 osób ZATRUDNIONYCH LUB przetwarzanie nie-okazjonalne / dane szczególnych kategorii / ryzyko; [OD 2027-01-18: 2026/2835]: ≥1000 osób LUB czynność o wysokim ryzyku albo główna działalność wymagająca IOD (art. 30 ust. 5) | J21.3 |
 | Rejestr kategorii czynności przetwarzania (RCO) | RODO art. 30 ust. 2 | dla podmiotów przetwarzających (processor) | J21.3 |
 | Polityka bezpieczeństwa informacji / ochrony danych (PBI) | RODO art. 24, 32 (zasada accountability) | brak formalnego wymogu CO DO NAZWY, ale praktyka rynkowa + dowód rozliczalności | J21.3 |
 | Upoważnienie do przetwarzania danych osobowych | RODO art. 29, art. 32 ust. 4 | każda osoba mająca dostęp do danych z polecenia administratora | J21.3 |
@@ -169,7 +169,12 @@ okazjonalnego, lub (c) obejmuje dane szczególnych kategorii (art. 9) lub
 dane o wyrokach skazujących (art. 10).
 ⚠️ W PRAKTYCE: prawie KAŻDY pracodawca przetwarza dane pracownicze
 nie-okazjonalnie → RCP jest de facto wymagany niezależnie od wielkości.
-✅ VER: dokładne brzmienie wyjątku — eur-lex.europa.eu, RODO art. 30 ust. 5
+[OD 2027-01-18: 2026/2835] wyjątek obejmuje podmioty zatrudniające <1000 osób;
+nie działa tylko dla czynności, która może powodować WYSOKIE ryzyko (art. 35,
+zwłaszcza ust. 3) albo jest główną działalnością wymagającą IOD (art. 37 ust. 1
+lit. b lub c) — wtedy rejestr dotyczy tej czynności. Zwykłe dane kadrowe małej
+firmy nie wymagają już same przez się rejestru; oceń monitoring i dane zdrowotne.
+✅ VER: brzmienie obu wersji wyjątku — eur-lex.europa.eu, RODO art. 30 ust. 5
 
 ELEMENTY RCP (art. 30 ust. 1 — checklist):
 □ nazwa i dane kontaktowe administratora (+ współadministratorów,
@@ -685,8 +690,8 @@ sprawdź DODATKOWO:
   odpowiada RZECZYWISTYM procesom organizacji, nie jest "kopiuj-wklej"?
 □ PRÓG ZATRUDNIENIA: czy sprawdzono AKTUALNY stan zatrudnienia względem
   progów (50 / 20–49 na wniosek ZZ — regulamin pracy/wynagradzania/ZFŚS,
-  bez zmian w Dz.U. 2026/25 — KOREKTA 2026-12-16; 250 —
-  wyjątek od RCP wg art. 30 ust. 5 RODO, z zastrzeżeniami)?
+  bez zmian w Dz.U. 2026/25 — KOREKTA 2026-12-16; 250, a od 18.01.2027
+  1000 — wyjątek od RCP wg art. 30 ust. 5 RODO, z zastrzeżeniami)?
 □ SPÓJNOŚĆ MIĘDZY DOKUMENTAMI: polityka prywatności ↔ RCP (te same procesy,
   te same okresy retencji) ↔ polityka retencji ↔ regulamin pracy
   (monitoring, kary porządkowe)?
@@ -726,7 +731,7 @@ sprawdź DODATKOWO:
 ```
 web_search: "Dz.U. 2026 poz. 25 Kodeks pracy zakładowy fundusz świadczeń socjalnych tekst"
 web_search: "art 104 Kodeks pracy regulamin pracy 50 pracowników 2026 aktualne brzmienie"
-web_search: "art 30 RODO rejestr czynności przetwarzania wyjątek 250 osób wytyczne UODO"
+web_search: "art 30 ust 5 RODO rejestr czynności przetwarzania wyjątek 1000 osób 2026/2835 wytyczne UODO EROD"
 web_search: "art 37 RODO obowiązek wyznaczenia IOD kryteria duża skala wytyczne EDPB"
 web_search: "okres przechowywania dokumentacji pracowniczej 2026 aktualny termin"
 web_search: "monitoring pracownika art 22(2) KP okres przechowywania nagrań aktualny"

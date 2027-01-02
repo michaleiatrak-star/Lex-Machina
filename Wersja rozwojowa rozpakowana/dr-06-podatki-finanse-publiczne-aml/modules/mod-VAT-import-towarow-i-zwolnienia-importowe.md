@@ -239,6 +239,9 @@
   małych przesyłek (usunięcie tytułu IV dyrektywy 2009/132/WE
   **z dniem 1 lipca 2021 r.**). ⛔ NIE POWOŁUJ progu 22 EUR — opracowania
   opisujące ten próg pochodzą sprzed reformy i są mylące.
+  ⚠️ CŁO to osobna sprawa: od 1.07.2026 nie ma też zwolnienia celnego dla
+  przesyłek do 150 EUR (3 EUR od pozycji, rozp. (UE) 2026/382), a od 1.11.2026
+  dochodzi unijna opłata 2 EUR od pozycji → `mod-UCC-clo-taryfa-celna.md`.
   ⭐ W miejsce zniesionego zwolnienia weszła **IOSS** dla przesyłek
   ≤150 EUR → `mod-VAT-podatek-od-towarow-i-uslug.md` (OSS/IOSS)
   oraz art. 138a–138h. Bez IOSS: art. 138i — zgłaszający operator pocztowy

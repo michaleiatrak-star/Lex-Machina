@@ -27,7 +27,7 @@ Uchyliła ustawę z 17.12.2004 r. o rejestracji i ochronie nazw i oznaczeń prod
 ## 3. Kontrola zgodności ze specyfikacją
 
 - Na wniosek producenta: upoważniona jednostka certyfikująca albo wojewódzki inspektor (art. 31, 34); certyfikat zgodności albo świadectwo (art. 35); nadzór Głównego Inspektora (art. 32); wycofanie upoważnienia (art. 33); kontrola obrotu (art. 38); wina (art. 39).
-- Grupy producentów — wykaz ministra (art. 40–41); opłaty (art. 42); ochrona międzynarodowa na podstawie rozporządzenia 2019/1753 (art. 43); regulacja podaży (art. 44–45).
+- Grupy producentów — wykaz ministra (art. 40–41); opłaty (art. 42); ochrona międzynarodowa na podstawie rozporządzenia 2019/1753 (art. 43) — od 24.12.2026 w brzmieniu 2026/2817: objęte też produkty rzemieślnicze i przemysłowe (decyduje Urząd UE ds. Własności Intelektualnej), a po zmianie nazwy albo klasyfikacji produktu wpis międzynarodowy trzeba zaktualizować (art. 2a, 7a); regulacja podaży (art. 44–45).
 
 ## 4. Lista produktów tradycyjnych (rozdział 11)
 

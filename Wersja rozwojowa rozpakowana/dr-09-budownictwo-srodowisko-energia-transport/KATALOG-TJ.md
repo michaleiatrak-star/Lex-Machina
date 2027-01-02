@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-09 (495)
+## Obowiązujące teksty jednolite — DR-09 (496)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -98,6 +98,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej | Dz.U. 2022 poz. 311 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176] | — | tytuł (heurystyka) |
 | O zbywaniu nieruchomości z rozliczeniem "lokal za grunt" | Dz.U. 2023 poz. 1525 t.j. | — | tytuł (heurystyka) |
 | O zmianie niektórych ustaw w zakresie sposobu finansowania programów mieszkaniowych | Dz.U. 2023 poz. 1296 t.j. | — | tytuł (heurystyka) |
+| O zużytym sprzęcie elektrycznym i elektronicznym | Dz.U. 2024 poz. 573 t.j.; zm. po t.j.: 2026/1754 [OD 2027-01-05: 2026/1754], 2026/176 [OD 2027-02-18: 2026/176], 2026/1605 [OD 2028-01-01: 2026/1605] | mod-ustawa-odpadach-gospodarka-komunalna | nagłówek modułu |
 | O środkach nadzwyczajnych mających na celu ograniczenie wysokości cen energii elektrycznej oraz wsparciu niektórych odbiorców w latach 2023-2025 | Dz.U. 2024 poz. 1622 t.j.; zm. po t.j.: 2024/1831 od 2024-12-12, 2025/290 od 2025-03-18, 2025/1302 od 2025-09-30, 2026/32 od 2026-01-14, 2026/1348 od 2026-10-17 | — | tytuł (heurystyka) |
 | O świadczeniu pieniężnym i uprawnieniach przysługujących żołnierzom zastępczej służby wojskowej przymusowo zatrudnianym w kopalniach węgla, kamieniołomach, zakładach rud uranu i batalionach budowlanych | Dz.U. 2021 poz. 1774 t.j. | — | tytuł (heurystyka) |
 | O żegludze śródlądowej | Dz.U. 2025 poz. 18 t.j. | — | tytuł (heurystyka) |

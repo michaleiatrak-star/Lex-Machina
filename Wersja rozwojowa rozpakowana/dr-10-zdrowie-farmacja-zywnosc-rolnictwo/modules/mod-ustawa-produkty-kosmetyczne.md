@@ -34,6 +34,13 @@ Państwowa Inspekcja Sanitarna i Inspekcja Handlowa (art. 14); właściwość we
 - Katalog naruszeń: dobra praktyka produkcji — do 50 000 zł (art. 26), ocena bezpieczeństwa (art. 27), dokumentacja (art. 29–30), notyfikacja (art. 32), substancje zakazane i ograniczone (art. 33), testy na zwierzętach (art. 34–35), oznakowanie (art. 36), oświadczenia (art. 37), ciężkie działania niepożądane (art. 39), data minimalnej trwałości (art. 41), wpis do wykazu zakładów (art. 43) i inne. Wysokość pozostałych kar — z przepisu.
 - Organ: państwowy powiatowy inspektor sanitarny albo, dla art. 28, 36, 37, 41, 44, również wojewódzki inspektor Inspekcji Handlowej (art. 46).
 
-## 5. Powiązania
+## 5. Zmiany rozporządzenia 1223/2009 z datą (rozp. (UE) 2026/2655) (EUR-Lex/Cellar, odczyt 2027-01-02)
+
+- [OD 2027-01-18: 2026/2655] wniosek o włączenie barwnika, konserwantu lub filtra UV do załączników — tryb i termin opinii komitetu naukowego 12 miesięcy (art. 14a).
+- [OD 2027-01-18: 2026/2655] substancje rakotwórcze, mutagenne i szkodliwe dla rozrodczości (CMR): wniosek o odstępstwo w 3 miesiące od klasyfikacji w CLP, z analizą zamienników; okresy wyprzedaży zależne od przypadku (art. 15, zwłaszcza ust. 6 — liczbę miesięcy weź z przepisu).
+- [OD 2027-01-18: 2026/2655] nanomateriały: powiadomienie elektroniczne przed wprowadzeniem do obrotu, bez dotychczasowego oczekiwania 6 miesięcy (art. 16 ust. 3).
+- [OD 2028-01-19: 2026/2655] sklep internetowy pokazuje w ofercie informacje z art. 19 ust. 1 lit. a, b, d, f i g (art. 19 ust. 7).
+
+## 6. Powiązania
 
 Ogólne bezpieczeństwo produktów — `mod-ustawa-ogolne-bezpieczenstwo-produktow` (DR-02, uzupełniająco); reklama i nieuczciwe praktyki — DR-02; produkty lecznicze i wyroby medyczne — moduły DR-10 (granica kwalifikacji produktu).

@@ -562,3 +562,7 @@ REKOMENDACJA: □ Odwołanie do KIO  □ Pytanie do zamawiającego (art. 135)
   bezpośrednia zapłata (art. 465 PZP), udostępnienie zasobów podmiotów trzecich
 - sekcja 3 — Zabezpieczenie należytego wykonania (art. 449–453 PZP): wysokość,
   formy, zwrot, gwarancja jakości
+
+## ZMIANA DYREKTYWY 2014/24 DO WDROŻENIA
+
+Dyrektywa (UE) 2026/806 dodaje w art. 10 dyrektywy 2014/24 lit. k: wyceny na potrzeby przymusowej restrukturyzacji banków (art. 36 i 74 dyrektywy 2014/59) poza zamówieniami publicznymi (EUR-Lex/Cellar, odczyt 2027-01-02). Do wdrożenia w PZP (przepisy krajowe stosowane od 12.05.2028) nie powołuj jej jako samodzielnej podstawy wyłączenia.
