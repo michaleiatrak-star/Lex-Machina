@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.236 (2027-01-02): isap_tekst: indeks górny zapisany w PDF tylko ze spacją (art. 77[5] innej ustawy, m³) wraca na swoje miejsce
 - 6.235 (2027-01-02): Sądy powszechne (narzędzie sp): data wyroku z urzędowej metryki; data z identyfikatora uzasadnienia podawana osobno jako data_uzasadnienia
 - 6.234 (2027-01-02): Atak na regulamin: kontrola gotowego regulaminu w dziewięciu obszarach z rejestrem ataków i ponowną kontrolą po poprawkach; podstawy polskie i unijne w osobnym module
 - 6.233 (2027-01-02): Prawo UE: koordynacja zabezpieczenia społecznego, zmiany 2026–2030 z datami (RODO 2026/2835, cło od małych przesyłek, CLP, kosmetyki, rolnictwo, azyl), kalendarz zmian aktów UE

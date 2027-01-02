@@ -470,3 +470,9 @@ import { kolizjeArtykulu, idArtykuluIndeksu, kluczTytulu } from "./isap-eli-mcp-
   assert.strictEqual(await uchylonaPodstawa(rozp("DU/2001/298", "DU/2000/9"), "2020-01-01", pobierz), null, "stan podstawy nieznany");
   assert.strictEqual(await uchylonaPodstawa({ ...rozp("DU/2001/298"), type: "Ustawa" }, "2020-01-01", pobierz), null);
   console.log("OK: rozporządzenie pod uchyloną ustawą nie uchodzi za obowiązujące"); }
+
+{ const { zwartyIndeks } = await import("./isap-eli-mcp-server.js");
+  assert.strictEqual(zwartyIndeks("na podstawie art. 77 5 § 2\nustawy, art. 237 11a § 1, art. 67 18 , art. 237 [3] § 2"), "na podstawie art. 77[5] § 2\nustawy, art. 237[11a] § 1, art. 67[18] , art. 237[3] § 2");
+  assert.strictEqual(zwartyIndeks("do 1000 m 3 oraz 0,5 m 3 /s; 15 m 2 ,"), "do 1000 m³ oraz 0,5 m³ /s; 15 m² ,");
+  for (const s of ["art. 9 1 stycznia", "20 m 40 m\n3 Droga", "art. 5, 6 i 7", "art. 5 3 ) x"]) assert.strictEqual(zwartyIndeks(s), s);
+  console.log("OK: indeks zapisany w PDF tylko ze spacją (art. innej ustawy, m³)"); }

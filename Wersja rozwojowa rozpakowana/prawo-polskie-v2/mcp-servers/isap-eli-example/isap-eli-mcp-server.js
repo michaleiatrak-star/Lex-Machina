@@ -1010,7 +1010,12 @@ function artykulyDokumentu(dok) {
 
 /** Indeks górny tak, jak drukuje go t.j. („§ 1[1].”, „Art. 479[45].”): bez spacji, które odczyt
  * wierszy z geometrii PDF wstawia między elementami tekstu („§ 1 [ 1 ] .”; legal-cite-pl #16 pkt 2). */
-export const zwartyIndeks = (t) => String(t ?? "").replace(/\s*\[\s*(\d+[a-z]{0,4})\s*\](\s+\.(?=\s|$))?/gu, (m, n, kropka) => `[${n}]${kropka ? "." : ""}`);
+export const zwartyIndeks = (t) => String(t ?? "").replace(/\s*\[\s*(\d+[a-z]{0,4})\s*\](\s+\.(?=\s|$))?/gu, (m, n, kropka) => `[${n}]${kropka ? "." : ""}`)
+  // Część t.j. drukuje indeks samą małą czcionką, więc odczyt daje „art. 77 5 § 2 ustawy – Kodeks pracy”, „5 m 3 na dobę”
+  // (167 aktów, ok. 1030 miejsc, 2027-01-02). W akcie dwie liczby po „art.” bez przecinka to zawsze indeks; data („art. 9 1 stycznia”) nie.
+  .replace(/((?<!\p{L})art\.\s*\d{1,4}[a-z]{0,4}) (\d{1,3})(?: ?([a-z]{1,2})(?= ?\.)|([a-z]))?(?= ?[.,;]| (?!stycz|lut|mar[cz]|kwiet|maj|czerw|lip|sierp|wrze|paźd|listop|grud)[\p{L}§–-]|–|\n)/giu,
+    (m, nr, n, l1, l2) => `${nr}[${n}${l1 ?? l2 ?? ""}]`)
+  .replace(/(?<=\d\s(?:m|cm|dm|km|mm)) ([23])(?= ?[.,;:/–-]| \)| [\p{Ll}\d]|\s*$|\n)/gu, (m, n) => (n === "2" ? "²" : "³"));
 
 /** Cały artykuł w brzmieniu obowiązującym w dniu `dzis`, rozstrzygniętym z odnośników
  * („Obowiązuje do wejścia w życie zmiany…”, „Dodany … wejdzie w życie z dniem …”). null = brak. */
