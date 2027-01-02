@@ -1,6 +1,6 @@
 ---
 name: prawny-router-v3
-version: "3.92"
+version: "3.93"
 type: orchestration
 status: production
 entrypoint: SKILL.md
@@ -120,7 +120,8 @@ required_modules:
   - shared/MOD-REM-GATE.md
   - JUR:kwalifikator-karny
 changelog: |
-  Wersja bieżąca: 3.92 (2026-12-31): Pytanie „A czy B”: najpierw sprawdzenie, czy możliwe są oba, żadne albo coś trzeciego; rada, czym jest każde, cała droga środka (KONKLUZJA-GATE i SELF-CHECK)
+  Wersja bieżąca: 3.93 (2027-01-02): Przewodnik prawny działa tylko na świadomy wybór użytkownika (po nazwie albo z menu); bez wyboru pracuje skill następny w wierszu routingu
+  3.92 (2026-12-31): Pytanie „A czy B”: najpierw sprawdzenie, czy możliwe są oba, żadne albo coś trzeciego; rada, czym jest każde, cała droga środka (KONKLUZJA-GATE i SELF-CHECK)
   3.91 (2026-12-24): Kwalifikator karny i kontroler kompletności przez klucze JUR:, więc wybrany kraj podstawia swój moduł
   3.90 (2026-12-23): Kontrola pakietu PL-2 tylko przy jurysdykcji polskiej; klucze JUR: według jurysdykcji aktywnej
   3.88 (2026-12-23): Wyłączenie dostępu dla Fundacji Siepomaga i kont w domenie siepomaga.pl (początek sekcji ŁADOWANE ZAWSZE)
@@ -133,7 +134,6 @@ changelog: |
   3.81 (2026-11-24): Oznaczenia lex:wykonuje-aplikacja: bramka anonimizera (ANONIMIZER), detekcja trybu (TRYB), renderowanie widgetow (WIDGET-HOST); tresc bez zmian dla czatu
   3.80 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
   3.79 (2026-11-13): UP-5: kanał prawa UE = eurlex_tekst / Cellar REST (Accept xhtml, pol); eur-lex.europa.eu w kanale kodu daje HTTP 202 i 0 B (pomiar 2026-11-13) — usunięto sprzeczne zdanie „curl działa dla eur-lex”.
-  3.78 (2026-11-09): UP-5 — rodzina prawa nordyckiego: shared/RODZINA-PRAWA-NORDYCKIE.md (NR-1…NR-6: państwo i UE/EOG, ustawy wspólne a krajowe, nauka o źródłach, orzecznictwo bez stare decisis, brak kodeksu cywilnego, forma)
 ---
 
 <!-- TYMCZASOWE do: 2027-01-18 — PAKIET-PL2 -->
@@ -389,7 +389,7 @@ KROK 7  → DISCLAIMER → view shared/DISCLAIMER.md
 ### [7] ZAGUBIONY / FALLBACK
 `"co mam zrobić" / "od czego zacząć" / wyjaśnienie wyniku / walidacja przepisu`
 → PRIMARY: `view przewodnik-prawny-v2/SKILL.md`
-→ SECONDARY: `prawo-polskie-v2`
+→ SECONDARY: `prawo-polskie-v2` · ⛔ **Przewodnik tylko na świadomy wybór użytkownika.** `przewodnik-prawny-v2` działa wyłącznie, gdy użytkownik wywoła go po nazwie („przewodnik prawny”) albo wybierze z menu. Bez tego wyboru każde wskazanie przewodnika w tym skillu, w `ACTIVATION-MATRIX` i w innych plikach (PRIMARY, SECONDARY, FALLBACK, KROK G/H/M/Q, tryb LAIK) pomijaj: pracuje skill SECONDARY danego wiersza, a gdy go nie ma, [10]. Prosty język dla laika i terminy przed analizą obowiązują nadal, pisze je skill prowadzący. Wolno raz dodać zdanie, że przewodnik prawny można wybrać.
 
 ### [8] PRZESŁUCHANIE ŚWIADKA
 `świadek / cross-examination / biegły / pytania do świadka / rozbicie zeznania`

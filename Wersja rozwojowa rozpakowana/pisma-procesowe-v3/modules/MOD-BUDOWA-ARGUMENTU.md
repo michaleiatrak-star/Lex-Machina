@@ -286,6 +286,26 @@ PNP-20 WSZYSTKIE FAKTY DO MACIERZY. Zanim powstanie projekt, każde zdanie akt n
           sprawdź drugi raz;
        c) po napisaniu projektu sprawdź z tą listą, czy każdy fakt, bez którego żądanie albo jego wysokość traci
           uzasadnienie, stoi przy tym żądaniu. Brakujący dopisz jednym zdaniem, bez powtarzania opisu zdarzeń.
+PNP-21 TWIERDZENIE NIE MOCNIEJSZE NIŻ AKTA. Po napisaniu projektu, a przed pokazaniem go, przejdź pismo jeszcze raz:
+       a) ZAPŁATA, WYKONANIE, WYDANIE, DORĘCZENIE po stronie własnej: otwórz dokument, który pismo przy tym zdaniu
+          powołuje. Gdy mówi co innego niż zdanie albo milczy („zapłacono: 0,00” na fakturze, gdy strona notuje, że
+          zapłaciła), pismo pisze tylko to, co wynika z dokumentu, i opiera żądanie na podstawie, która tego faktu nie
+          wymaga (powstałe zobowiązanie zamiast poniesionego wydatku). Samo zgłoszenie rozbieżności w uwagach poza
+          pismem nie wystarcza: zdanie w piśmie też się zmienia. Brakujący dowód wskaż użytkownikowi;
+       b) ZDANIE PRZECZĄCE ALBO ZUPEŁNE („nie podał”, „nigdy”, „żaden”, „jedyny”, „dopiero”, „w całości”): poszukaj
+          w aktach dokumentu, który mu przeczy. Jest → zdanie ogranicz do tego, co prawdziwe; nie ma → zostaje;
+       c) OMYŁKA W DOKUMENCIE, od którego zależy legitymacja, tożsamość rzeczy albo termin: gdy pismo ją ujawnia,
+          podaje wszystkie odstępstwa z tego dokumentu, przy każdym zapis błędny i prawidłowy, oraz po czym mimo to
+          widać, o co chodzi. Ujawnienie jednej z dwóch omyłek wygląda na przemilczenie drugiej (PNP-6 dotyczy omyłek,
+          których pismo nie ma powodu podnosić);
+       d) SKŁADNIK KWOTY, KTÓRY PRZECIWNIK KWESTIONUJE: przy każdym odpowiedz na powód, który on podał, jego słowami,
+          i przytocz jego wcześniejsze zachowanie wobec tego składnika (skreślenie bez powodu, obok pozycji, przy
+          których powód podał; wcześniejsze zapewnienie sprzeczne z potrąceniem). Kwota bez odpowiedzi na powód odmowy
+          jest wykazana tylko w połowie;
+       e) NAGŁÓWEK I TEZA nie są mocniejsze niż wywód pod nimi. Gdy wniosek wynika tylko z jednego z opisanych
+          wariantów, nagłówek mówi o tym, co zachodzi w każdym;
+       f) PROCENTY, SUMY I TERMINY policz narzędziem, nie z pamięci. Kwota równa sumie innych to suma, nie kolejna
+          pozycja. Nowy dokument w toku pracy = powtórz a)–f) dla zdań, których dotyczy.
 ```
 
 ---
@@ -315,7 +335,7 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
 
-BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-19? Czy żaden fakt FR nie został pominięty milczeniem?
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-21? Czy żaden fakt FR nie został pominięty milczeniem?
   „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 

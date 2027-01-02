@@ -1,5 +1,6 @@
 # CHANGELOG — prawny-router-v3
 
+- 3.93 (2027-01-02): Przewodnik prawny działa tylko na świadomy wybór użytkownika (po nazwie albo z menu); bez wyboru pracuje skill następny w wierszu routingu
 - 3.92 (2026-12-31): Pytanie „A czy B”: najpierw sprawdzenie, czy możliwe są oba, żadne albo coś trzeciego; rada, czym jest każde, cała droga środka (KONKLUZJA-GATE i SELF-CHECK)
 - 3.91 (2026-12-24): Kwalifikator karny i kontroler kompletności przez klucze JUR:, więc wybrany kraj podstawia swój moduł
 - 3.90 (2026-12-23): Kontrola pakietu PL-2 tylko przy jurysdykcji polskiej; klucze JUR: według jurysdykcji aktywnej
