@@ -1,7 +1,7 @@
 # Moduł — VAT: miejsce świadczenia usług, zwolnienie podmiotowe, VAT marża, eksport/WDT
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 [OD 2027-01-01: 2026/1371] — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1762 [OD 2027-01-01: 2026/1762] — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 od 2026-12-31 — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 od 2027-01-01 — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 od 2027-01-01 — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 od 2027-01-01 — art. 111 ust. 3a pkt 1).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38zb (dodany); 2026/1371 od 2026-11-05 — art. 11e, 11t; 2026/1371 od 2027-01-01 — art. 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 od 2026-12-31 — art. 38eb ust. 5; 2026/1541 od 2027-01-01 — art. 18eb (uchylony), 38eb ust. 2a, 5a; 2026/1542 od 2027-01-01 — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 od 2027-01-01 — art. 38ae; 2026/1585 od 2027-01-01 — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 od 2027-01-01 — art. 6, 24a, 24f, 24q, 24r; 2026/1762 od 2027-01-01 — art. 17 ust. 1 pkt 26, ust. 14 (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-24 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -132,12 +132,12 @@ VAT)
     SPRZEDAWCA rozlicza VAT WEDŁUG stawki KRAJU KONSUMENTA, NIE
     własnego kraju — ⛔ WYJĄTEK (ust. 2): do progu **10 000 EUR
     (42 000 zł)** netto rocznie, łącznie z WSTO, w bieżącym i poprzednim
-    roku, usługodawca z siedzibą tylko w jednym państwie UE rozlicza VAT
-    u SIEBIE (ust. 3 — od usługi przekraczającej próg reguła ust. 1;
-    ust. 4–5 — wybór ust. 1 wiąże 2 lata) [OD 2027-01-01: 2026/1509 —
-    dodatkowo brak stałego miejsca prowadzenia działalności w UE;
-    ust. 4a — identyfikacja w procedurze OSS (dział XII rozdz. 6a) oznacza
-    dokonanie wyboru z ust. 4]
+    roku, usługodawca z siedzibą w państwie UE i BEZ stałego miejsca
+    prowadzenia działalności w UE (pkt 1–1a w brzmieniu od 2027-01-01,
+    2026/1509) rozlicza VAT u SIEBIE (ust. 3 — od usługi przekraczającej
+    próg reguła ust. 1; ust. 4–5 — wybór ust. 1 wiąże 2 lata; ust. 4a —
+    identyfikacja w procedurze OSS, dział XII rozdz. 6a, oznacza dokonanie
+    tego wyboru)
     — ⭐ POWIĄZANIE z mechanizmem VAT OSS
     (`vat-podatek-od-towarow-i-uslug/part-03-bialalista-wnt-oss-wis-grupaVAT.md`) — REJESTRACJA W OSS pozwala UNIKNĄĆ
     rejestracji LOKALNEJ w KAŻDYM państwie nabywcy
@@ -208,7 +208,7 @@ VAT)
     W konkretnej TRANSAKCJI (art. 106ga ust. 2 pkt 2; faktury dla
     konsumentów poza obowiązkiem — pkt 4); przy sprzedaży za 2024 r.
     do 200 mln zł faktury poza KSeF były dopuszczalne do 31.03.2026
-    (art. 145l), a do 10 000 zł miesięcznie są do 31.12.2026
+    (art. 145l), a do 10 000 zł miesięcznie były do 31.12.2026
     (art. 145m) — MF opublikowało OBJAŚNIENIA W tym
     zakresie 28.01.2026 r. — ⚠️ WERYFIKUJ aktualną TREŚĆ objaśnień
     przy SPRAWACH z udziałem podmiotów ZAGRANICZNYCH
@@ -285,8 +285,8 @@ VAT — dotąd TYLKO przelotna wzmianka wewnątrz innej sekcji)
   ODPŁATNA dostawa TOWARÓW + odpłatne ŚWIADCZENIE usług NA
   terytorium KRAJU + EKSPORT towarów + WDT (wewnątrzwspólnotowa
   dostawa TOWARÓW)
-  [OD 2027-01-01: 2026/1270] ust. 1a — także przemieszczenie własnych
-  towarów do innego państwa UE (art. 13 ust. 3); wartość sprzedaży za
+  + przemieszczenie własnych towarów do innego państwa UE (art. 13 ust. 3)
+  — ust. 1a w brzmieniu od 2027-01-01 (2026/1270); wartość sprzedaży za
   2026 r. liczy się po staremu (art. 5 noweli)
 
 ⭐⭐⭐ CO NIE WLICZA SIĘ DO LIMITU — CZĘSTY BŁĄD

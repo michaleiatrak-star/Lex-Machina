@@ -1,6 +1,6 @@
 # Ustawa o rachunkowości — część 3: wycena aktywów i pasywów, struktura sprawozdania finansowego
 
-**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69; 2026/1790 [OD 2027-01-01: 2026/1790] — art. 3 ust. 1 pkt 1c i 1e (uchylone), 49 ust. 3b–3d, 55 ust. 2a–2aa, 63p, 63r, 63s (uchylony), 63w ust. 1 (uchylony), 63x, 63zb ust. 1 (uchylony), 63zd, 66 ust. 8 — pierwszy raz do roku obrotowego rozpoczętego po 2026-12-31, art. 63zd po 2027-12-31).
+**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69; 2026/1790 od 2027-01-01 — art. 3 ust. 1 pkt 1c i 1e (uchylone), 49 ust. 3b–3d, 55 ust. 2a–2aa, 63p, 63r, 63s (uchylony), 63w ust. 1 (uchylony), 63x, 63zb ust. 1 (uchylony), 63zd, 66 ust. 8 — pierwszy raz do roku obrotowego rozpoczętego po 2026-12-31, art. 63zd po 2027-12-31).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-30 (W-2/W-4: 2026/1790; wcześniej 2026-11-14: W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ustawa-rachunkowosci.md` (podział 2026-08-20,
@@ -264,7 +264,7 @@ Kryterium błędu z ust. 3 jest jakościowe (sprawozdanie nie przedstawia rzetel
 
 ## 4h. Sprawozdanie z działalności (art. 49)
 
-Kwalifikatory z t.j. Dz.U. 2026 poz. 522, ELI 2026-12-19; nowelizacje po t.j. art. 49 nie zmieniają.
+Kwalifikatory z t.j. Dz.U. 2026 poz. 522, ELI 2026-12-19; ust. 3b–3d w brzmieniu od 2027-01-01 (2026/1790).
 
 | Przepis | Funkcja |
 |---|---|
@@ -272,7 +272,7 @@ Kwalifikatory z t.j. Dz.U. 2026 poz. 522, ELI 2026-12-19; nowelizacje po t.j. ar
 | art. 49 ust. 2 pkt 1-7 | Treść minimalna: istotne zdarzenia (także po roku obrotowym do zatwierdzenia), przewidywany rozwój, B+R, sytuacja finansowa, udziały własne, oddziały, ryzyka instrumentów finansowych |
 | art. 49 ust. 2a | Emitent na rynku regulowanym EOG: oświadczenie o stosowaniu ładu korporacyjnego |
 | art. 49 ust. 3, 3a | Kluczowe wskaźniki finansowe i niefinansowe (o ile istotne), odniesienia do kwot sprawozdania |
-| art. 49 ust. 3b | Jednostka duża oraz mała/średnia emitent: kluczowe zasoby niematerialne i model biznesowy. [OD 2027-01-01: 2026/1790] dla roku obrotowego rozpoczętego po 31.12.2026: tylko powyżej 1,9 mld zł przychodów i 1000 osób, w formach z ust. 3c; ustanie — ust. 3d |
+| art. 49 ust. 3b–3d | Kluczowe zasoby niematerialne i model biznesowy: jednostki, które w roku obrotowym i poprzednim przekroczyły 1,9 mld zł przychodów i 1000 osób, w formach z ust. 3c; ustanie — ust. 3d (w brzmieniu od 2027-01-01, 2026/1790 — od roku obrotowego rozpoczętego po 31.12.2026). Lata wcześniejsze: jednostka duża oraz mała/średnia emitent |
 | art. 49 ust. 4, 5 | Mikro i mała mogą nie sporządzać, jeżeli dane o nabyciu udziałów własnych podadzą w informacji dodatkowej (mikro: zał. nr 4, albo informacje uzupełniające do bilansu) |
 | art. 49 ust. 6 | Mikro i mała mogą pominąć wskaźniki niefinansowe |
 | art. 49 ust. 7 | Podmioty w rejestrze przedsiębiorców KRS: postać elektroniczna, podpis kwalifikowany, zaufany albo osobisty |

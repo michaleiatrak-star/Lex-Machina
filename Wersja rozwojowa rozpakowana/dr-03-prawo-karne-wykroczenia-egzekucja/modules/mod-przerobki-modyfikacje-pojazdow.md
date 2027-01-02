@@ -19,7 +19,7 @@ nowelizacjami, ostatnio: Dz.U. 2026 poz. 982; poz. 1466 od 21.11.2026
 (art. 135, 135a — zatrzymanie prawa jazdy, bez wpływu na przeróbki);
 poz. 1646 od 23.12.2026 (m.in. art. 66a ust. 2: decyzję o nadaniu cech
 identyfikacyjnych wydaje starosta albo organy z art. 73 ust. 3 i 3b —
-dla zwykłego właściciela nadal starosta). Przyszłe: poz. 875 od 1.01.2027
+dla zwykłego właściciela nadal starosta). Poz. 875 w mocy od 1.01.2027
 (art. 53), Dz.U. 2025 poz. 1734 od 18.01.2027, Dz.U. 2026 poz. 1073
 od 11.05.2027 (art. 80b, 80ba). To NOWELIZACJE, nie nowy t.j.
 ✅ VER: isap.sejm.gov.pl, przepisy.gofin.pl (skorowidz pełnej listy zmian),

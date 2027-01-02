@@ -1,11 +1,11 @@
 # mod-PrFarm-refundacja-nadzor-sankcje
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
-**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany)).
-**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
-**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 19a, 20, 23c–23e, 23g–23i (dodane), 42d, 42f, 42i, 42j, 47c, 59b, 87a, 106, 154a (dodany), 188, 188e; 2025/1537 od 2026-07-01 — art. 20 ust. 10d, 23, 23f (dodany); 2025/1739 od 2026-01-01 — art. 97, 116, 132d (dodany); 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49 (uchylony), 50, 51, 188e, 240 (uchylony); 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a; 2026/986 [OD 2027-02-08: 2026/986] — art. 189b (dodany); 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 od 2026-12-19 — art. 48, 97; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 97, 131d; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97; 2026/1713 [OD 2026-12-31: 2026/1713] — art. 3, 11, 12, 15 (ust. 2a uchyl.), 31da (uchyl.), 31ha, 31t, 42b, 42d ust. 3, 4, 4a, 4b (dod.), 17, 18, 42f, 42h (uchyl.), 42i, 44, 47j–47r (dod.: OECR), 50a, 54, 61i, 66, 67, 72, 73, 75, 77, 97, 102, 108, 118, 123, 132, 138, 149, 159, 159a, 188c; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 47c ust. 1 pkt 16–17 (dodane); 2026/1713 [OD 2027-09-17: 2026/1713] — art. 81; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 42d ust. 5 pkt 3, ust. 25 (uchyl.), 42ia (dod.: refundacja wg koordynacji); przejściowe art. 7–10 ustawy 2026/1713).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b; 2026/1814 od 2027-01-01 — art. 2 pkt 35a, 4, 4aa–4ad, 4d, 4e, 37azh (dodany), 52, 54, 63, 96 ust. 4², 96a; 2026/1814 [OD 2027-01-14: 2026/1814] — art. 81 ust. 1a; 2026/1814 [OD 2027-04-01: 2026/1814] — art. 36z ust. 2a; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 4ab ust. 1 i 3a, 4ac ust. 8 i 9, 4ad ust. 7a i 7b, 36z ust. 2, 72 ust. 5 pkt 9, 72a ust. 1, 78 ust. 1 pkt 6a, 87 ust. 4, 95 ust. 1b, 127c ust. 1; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 36z ust. 5–7, 72a ust. 1a i 3).
+**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany); 2026/1814 od 2027-01-01 — art. 2, 3 ust. 2, 6 ust. 2a i 2b, 7 ust. 1, 6 i 7, 9–13b, 15, 16a–20, 24 ust. 1a i 6ac, 25–25b, 25d, 25e, 26, 29–31, 32a, 33, 34a, 35, 35b–37, 38 ust. 4e, 39–42, 45, 46, 48; przejściowe art. 9, 10, 15, 20, 21 i 23 ustawy 2026/1814; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 6 ust. 5, 7a, 7b, 8a, 8c i 10–19, 7 ust. 1a i 8, 45a; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 3 ust. 1, 19 ust. 2a, 24 ust. 7 pkt 2, 30b ust. 2 pkt 7 lit. b, 34).
+**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 od 2027-01-01 — art. 28; 2026/1804 [OD 2027-01-31: 2026/1804] — art. 8a).
+**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 19a, 20, 23c–23e, 23g–23i (dodane), 42d, 42f, 42i, 42j, 47c, 59b, 87a, 106, 154a (dodany), 188, 188e; 2025/1537 od 2026-07-01 — art. 20 ust. 10d, 23, 23f (dodany); 2025/1739 od 2026-01-01 — art. 97, 116, 132d (dodany); 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49 (uchylony), 50, 51, 188e, 240 (uchylony); 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a; 2026/986 [OD 2027-02-08: 2026/986] — art. 189b (dodany); 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 od 2027-01-01 — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 od 2026-12-19 — art. 48, 97; 2026/1540 od 2027-01-01 — art. 97, 131d; 2026/1542 od 2027-01-01 — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97; 2026/1713 od 2026-12-31 — art. 3, 11, 12, 15 (ust. 2a uchyl.), 31da (uchyl.), 31ha, 31t, 42b, 42d ust. 3, 4, 4a, 4b (dod.), 17, 18, 42f, 42h (uchyl.), 42i, 44, 47j–47r (dod.: OECR), 50a, 54, 61i, 66, 67, 72, 73, 75, 77, 97, 102, 108, 118, 123, 132, 138, 149, 159, 159a, 188c; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 47c ust. 1 pkt 16–17 (dodane); 2026/1713 [OD 2027-09-17: 2026/1713] — art. 81; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 42d ust. 5 pkt 3, ust. 25 (uchyl.), 42ia (dod.: refundacja wg koordynacji); 2026/1814 od 2027-01-01 — art. 5, 31n, 31o, 31s, 97, 102 ust. 5 pkt 34 (uchylony), 146 ust. 4, 188, 188c; 2026/1814 [OD 2027-01-14: 2026/1814] — art. 61y; 2026/1804 [OD 2027-01-31: 2026/1804] — art. 11, 31la–31lc, 31o, 48e, 61a, 61ba, 61d, 61e, 61g, 61j, 61l, 61o, 61u–61w, 61y, 97, 99, 102, 103, 106, 107, 112, 132aa–132ac, 132b, 192a, 193; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 159 ust. 2a; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 102 ust. 5 pkt 54, 191 ust. 3a; przejściowe art. 7–10 ustawy 2026/1713).
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł uzupełniający do `mod-PrFarm-szczegolowy.md`
@@ -14,10 +14,11 @@
 > **Zasada absolutna:** Każdy artykuł weryfikować w isap.sejm.gov.pl.
 > Prawo farmaceutyczne zmieniane jest kilka razy rocznie — NIGDY nie cytuj z pamięci.
 > Aktualne t.j. ✅ [VER] RZĄD 1 2026-09-10h (`api.sejm.gov.pl/eli`):
-> Prawo farmaceutyczne **Dz.U. 2026 poz. 612** — ⛔ KROK 2C: cztery nowelizacje po
-> tekście jednolitym (Dz.U. 2026 poz. 791, 1004, 1079, 1518);
-> Ustawa refundacyjna **Dz.U. 2026 poz. 253** — ⛔ KROK 2C: jedna nowelizacja po
-> tekście jednolitym (Dz.U. 2026 poz. 791, ustawa z 15.05.2026 o rozwoju usług e-zdrowia).
+> Prawo farmaceutyczne **Dz.U. 2026 poz. 612** — ⛔ KROK 2C: pięć nowelizacji po
+> tekście jednolitym (Dz.U. 2026 poz. 791, 1004, 1079, 1518, 1814);
+> Ustawa refundacyjna **Dz.U. 2026 poz. 253** — ⛔ KROK 2C: dwie nowelizacje po
+> tekście jednolitym (Dz.U. 2026 poz. 791, ustawa z 15.05.2026 o rozwoju usług e-zdrowia;
+> Dz.U. 2026 poz. 1814, ustawa z 3.12.2026 — duża zmiana, od 2027-01-01, część później).
 >
 > ⛔ **BŁĄD SKORYGOWANY 2026-09-10h:** nagłówek podawał ustawę refundacyjną jako
 > `Dz.U. 2025 poz. 907` — to tekst jednolity o statusie **wygaśnięcie aktu**,
@@ -66,18 +67,56 @@ POZIOMY ODPŁATNOŚCI PACJENTA:
   → 50% limitu finansowania
   → 30% limitu finansowania
   → pełna odpłatność poza limitem
-  → odpłatność obniża się o 10% (lek wytwarzany w RP albo z substancji czynnej wytworzonej w RP) lub 15%
-    (oba warunki) — art. 6 ust. 2a
+  → odpłatność obniża się o 10% (lek wytwarzany w RP albo z substancji czynnej wytworzonej w RP) lub 30%
+    (oba warunki albo lek i substancja przeznaczone do wytwarzania w RP) — art. 6 ust. 2a w brzmieniu od 2027-01-01;
+    do 2026-12-31: 15% (tylko oba warunki)
+  → lek recepturowy [OD 2027-07-01: 2026/1814]: ryczałtu nie stosuje się, gdy lek gotowy jest dostępny w zaordynowanej dawce
+    lub stężeniu (art. 6 ust. 5); pacjent dopłaca różnicę ponad limit także za leki gotowe i utensylia (ust. 11);
+    w dziedzinie objętej receptariuszem refundacja tylko dla formulacji z receptariusza (ust. 12); limit surowca:
+    25 percentyl, do 2027-06-30: 15 (ust. 8a)
 
 RECEPTA NA LEK REFUNDOWANY:
   → wystawiana przez osobę uprawnioną (art. 2 pkt 14, art. 48 ust. 1 URef) — także lekarza bez umowy z NFZ,
     jeżeli ma prawo wykonywania zawodu; ograniczenia: art. 48 ust. 5 i 7a
   → oznaczenie: "Rp" + poziom refundacji + PESEL pacjenta
+  → od 2027-01-01 (2026/1814): kod rozpoznania ICD zgodny ze wskazaniem refundacyjnym, a poza refundacją — choroby
+    podstawowej (art. 96a ust. 1 pkt 1 lit. f PF); numer umowy z NFZ, jeżeli dotyczy (pkt 2 lit. e); przed wystawieniem recepty
+    refundowanej obowiązkowa weryfikacja w P1 leków już przepisanych i zrealizowanych, bez zgody pacjenta (ust. 5a);
+    odpłatność można ustalić narzędziem z art. 11g ustawy o SIOZ, dobrowolnie (ust. 8b) — za dane niezgodne ze
+    stanem faktycznym zwrot refundacji z odsetkami (art. 48 ust. 7a pkt 5 URef; nie dotyczy lekarza ubezpieczenia zdrowotnego); recepty sprzed 2027-01-01 pozostają ważne i realizuje się
+    je po dawnemu (art. 15 ustawy 2026/1814)
   → recepta wystawiona niezgodnie z przepisami → apteka odmawia realizacji po refundowanej cenie
 
 ZMIANY USTAWĄ Z 25.07.2025 (Dz.U. 2025 poz. 1192):
   → w życie 12.09.2025; dotyczy głównie oceny technologii medycznych według rozp. (UE) 2021/2282 (m.in. analiza
     kliniczna we wniosku); zmiany ujęte w t.j. 2026 poz. 253
+
+ZMIANY USTAWĄ Z 3.12.2026 (Dz.U. 2026 poz. 1814) — W BRZMIENIU OD 2027-01-01 (wybór, jednostki URef):
+  → marża hurtowa 6% ceny zbytu netto, nie mniej niż 80 groszy (do 2026-12-31: 50 groszy) — art. 7 ust. 1
+  → bez refundacji: leki OTC oraz Rx mające odpowiednik OTC, chyba że stosuje się je dłużej niż 30 dni w określonym
+    stanie klinicznym (art. 10 ust. 3 pkt 4–5); to także przesłanka uchylenia decyzji (art. 33 ust. 1 pkt 8–9)
+  → WSTĘPNA OPINIA ministra o kategorii dostępności — obowiązkowa przed wnioskiem dla leku, żywności specjalnej i wyrobu bez
+    refundowanego odpowiednika (art. 16aa): postanowienie, zażalenie; ważna rok; opłata 3000 zł, zaliczana na poczet
+    opłaty za wniosek; bez opinii lub w innej kategorii → umorzenie, po upływie roku → pozostawienie bez rozpoznania
+  → planowany wniosek dla produktu bez odpowiednika: informacja do ministra od 1 listopada do 31 grudnia roku poprzedzającego (art. 25d)
+  → koniec wyłączności rynkowej: decyzja nie trwa dłużej (art. 11 ust. 3a), a w pierwszej następnej cena zbytu netto
+    najwyżej 75% ceny z pierwszej decyzji (art. 13 ust. 2)
+  → wezwanie ministra do złożenia wniosku: wniosek w 180 dni, rozpatrzenie w 120 dni (art. 30a ust. 3, 7)
+  → przeniesienie decyzji refundacyjnej na inny podmiot — decyzją, za zgodą obu stron (art. 25e)
+  → zwrot leku dostawcy po wygaśnięciu albo skróceniu decyzji refundacyjnej (art. 34a), od obowiązywania nowego wykazu:
+    apteka — 30 dni, lek nabyty do 9 miesięcy wcześniej; hurtownia — 60 dni (do 2026-12-31: 45), nabyty do 12 miesięcy wcześniej
+  → zażalenie apteki na czynności NFZ: 14 dni, do Prezesa NFZ przez oddział wojewódzki; może je wnieść też kierownik apteki;
+    nie dotyczy czynności z art. 61d ust. 12 i 61t ust. 3 USOZ (art. 42)
+  → wnioski refundacyjne w toku 2027-01-01 — przepisy dotychczasowe, z wyjątkiem art. 11 ust. 3a, 18a ust. 1 i 19 ust. 1
+    (art. 9 ustawy 2026/1814); wykaz na 1.01.2027 ustalono po dawnemu (art. 20)
+[OD 2027-07-01: 2026/1814] marża hurtowa 6% ceny zakupu netto także dla surowców, utensyliów i leków gotowych do receptury (art. 7 ust. 1a)
+
+NIEDOTRZYMANIE CIĄGŁOŚCI LUB WIELKOŚCI DOSTAW (art. 34):
+  → do 2027-12-31: zwrot do NFZ = liczba niedostarczonych opakowań × urzędowa cena zbytu; nota obciążeniowa Prezesa NFZ,
+    14 dni od doręczenia (ust. 1, 6); osobno różnica kosztu leku z importu (ust. 1a)
+  → [OD 2028-01-01: 2026/1814] kara pieniężna = liczba niedostarczonych opakowań × cena zbytu netto (ust. 1), decyzją Prezesa NFZ (ust. 6),
+    płatna w 30 dni od ostateczności (ust. 4), tylko za produkt z wykazu z art. 37av ust. 14 PF (ust. 5, 7); wyłączenia m.in.: siła wyższa,
+    potrzeby zaspokojone przez refundowane odpowiedniki (ust. 1), importer równoległy (ust. 12)
 ```
 
 ### Decyzja refundacyjna — tryb administracyjny

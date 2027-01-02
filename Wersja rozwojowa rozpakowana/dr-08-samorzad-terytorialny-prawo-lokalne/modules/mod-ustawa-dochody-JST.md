@@ -1,7 +1,7 @@
 # Moduł — Dochody jednostek samorządu terytorialnego
 
-**Akt:** UPOL (ustawa o podatkach i opłatach lokalnych) — t.j. Dz.U. 2025 poz. 707 (zm. po t.j.: 2026/1354 [OD 2027-01-01: 2026/1354] — art. 1a, 17, 19, 20, 20a; 2026/1542 [OD 2027-12-31: 2026/1542] — art. 1b ust. 2 uchylony (zwolnienia w SSE), art. 7 ust. 3 (skreślenie odesłania do art. 10 ust. 1 ustawy z 2.10.2003 o zmianie ustawy o SSE); uchwały rady gminy z art. 7 ust. 3 zachowują moc — art. 25 ust. 2 ustawy 2026/1542).
-**Akt:** UDJST (ustawa o dochodach jednostek samorządu terytorialnego z 1.10.2024) — t.j. Dz.U. 2026 poz. 1252 (przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 22 ust. 1a (dodany), art. 22 ust. 1b (dodany)).
+**Akt:** UPOL (ustawa o podatkach i opłatach lokalnych) — t.j. Dz.U. 2025 poz. 707 (zm. po t.j.: 2026/1354 od 2027-01-01 — art. 1a, 17, 19, 20, 20a; 2026/1542 [OD 2027-12-31: 2026/1542] — art. 1b ust. 2 uchylony (zwolnienia w SSE), art. 7 ust. 3 (skreślenie odesłania do art. 10 ust. 1 ustawy z 2.10.2003 o zmianie ustawy o SSE); uchwały rady gminy z art. 7 ust. 3 zachowują moc — art. 25 ust. 2 ustawy 2026/1542).
+**Akt:** UDJST (ustawa o dochodach jednostek samorządu terytorialnego z 1.10.2024) — t.j. Dz.U. 2026 poz. 1252 (przyszłe ujęte w t.j.: 2026/875 od 2027-01-01 — art. 22 ust. 1a (dodany), art. 22 ust. 1b (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -25,7 +25,7 @@
 | art. 44 | dodatkowy udział 0,4 pkt proc. PIT przez 5 lat dla gminy powstałej z połączenia na wniosek zainteresowanych rad gmin; przy dochodzie z PIT na mieszkańca poniżej średniej gmin — zwiększony (ust. 2); odpowiednio powiaty (ust. 5) |
 | art. 78b, 79–94 | przepisy przejściowe na 2025 i 2026 — sprawdź przy sprawach z tych lat |
 
-Zmiana po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — zakres w nagłówku i rejestrze.
+2026/875 od 2027-01-01 — art. 22 ust. 1a–1b: umorzenie należności pobieranych przez urząd skarbowy, załatwiane milcząco (art. 67a § 3 OP) — brak postanowienia przewodniczącego zarządu JST w 14 dni od wystąpienia naczelnika = milcząca zgoda; nie dotyczy terminu upływającego w stanie klęski żywiołowej, wyjątkowym, epidemii lub zagrożenia epidemicznego i 60 dni po nim (ust. 1b) ani wniosków złożonych do końca roku podatkowego poprzedzającego rok rozpoczynający się najwcześniej 2027-01-01 (art. 21 ustawy 2026/875).
 ✅ [VER: ELI DU/2026/1252 text.pdf, RZĄD 1, 2026-11-14]
 
 ## Zasady absolutne

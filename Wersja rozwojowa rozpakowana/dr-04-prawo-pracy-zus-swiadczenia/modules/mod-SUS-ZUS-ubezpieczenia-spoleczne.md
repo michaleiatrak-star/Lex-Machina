@@ -1,8 +1,8 @@
 # mod-SUS-ZUS-ubezpieczenia-spoleczne
 
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, a jako brzmienie przyszłe t.j. drukuje [OD 2027-01-01: 2026/26] art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
-**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci); przyszłe ujęte w t.j.: 2026/26 od 2027-01-01 — art. 68 ust. 1 i 2, 73 ust. 3, 77 ust. 5 (uchylony), 85a ust. 1, 85c–85j (tryb orzekania i sprzeciwu; sprawy w toku: art. 38 ustawy 2026/26)).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; z ustawy 2026/26: art. 5a w mocy od 2026-01-27, art. 50c i 50d od 2026-10-01, 2026/26 od 2027-01-01 — art. 13 ust. 6, 14, 119, 126, 134; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
+**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 od 2027-01-01 — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -19,9 +19,9 @@
 |---|---|---|
 | **Reforma orzecznictwa ZUS — Etap I** | **OBOWIĄZUJE od 27.01.2026** — kontrola prawidłowości orzekania o czasowej niezdolności do pracy i o konieczności opieki (art. 56, 59, 60 ustawy zasiłkowej; art. 43 pkt 1 ustawy 2026/26). ⛔ KOREKTA 2026-09-22 (F-193): definicje pracy zarobkowej i aktywności niezgodnej z celem zwolnienia NIE należą do tego etapu — obowiązują od **13.04.2026** (art. 17 ust. 1a–1b, art. 13 pkt 2 ustawy 2026/26; wiersz niżej) | Dz.U. 2026 poz. 26 ✅ [VER: api.sejm.gov.pl/eli DU/2026/26 text.pdf, art. 43, 2026-09-22] |
 | **L4 — utrata zasiłku, definicje** | **OBOWIĄZUJE od 13.04.2026** — art. 17 ust. 1–1c i 4 ustawy zasiłkowej: utrata zasiłku za cały okres zwolnienia przy pracy zarobkowej lub aktywności niezgodnej z celem; definicje w ust. 1a–1b; kilka tytułów → niezdolność dotyczy każdego (ust. 1c). Szczegóły: `mod-ustawa-zasilkowa-choroba-macierzynstwo.md` §4a | Dz.U. 2026 poz. 26, art. 13 pkt 2 ✅ [VER: api.sejm.gov.pl/eli DU/2026/26 + DU/2026/854, 2026-09-22] |
-| **Reforma orzecznictwa ZUS — Etap II** | **OBOWIĄZUJE od 13.04.2026** — pielęgniarki/fizjoterapeuci wydają orzeczenia (art. 85a ust. 2 SUS). Badania zdalne (art. 85d ust. 6) i 30 dni na orzeczenie z ponagleniem (art. 85e ust. 3–10) — dopiero **od 1.01.2027** (art. 43 pkt 3 ustawy 2026/26) | Dz.U. 2026 poz. 26 |
-| **Reforma orzecznictwa ZUS — Etap III** | **OGŁOSZONY — wchodzi 01.01.2027** (art. 43 pkt 3 ustawy 2026/26; ⛔ KOREKTA 2026-09-22, F-193: to NIE projekt — dawna etykieta „PLANOWANY / WERYFIKUJ STATUS" była błędna) — art. 85c–85j SUS: sprzeciw 14 dni do ZUS (art. 85f ust. 1), ponowne rozpatrzenie przez INNEGO lekarza orzecznika, w sprawach szczególnie skomplikowanych — trzech lekarzy łącznie (art. 85f ust. 5, 7, 8); od orzeczenia po ponownym rozpatrzeniu sprzeciw nie przysługuje (ust. 9); orzeczenie w postaci elektronicznej (art. 85e ust. 12). Sprzeciw NIE przysługuje od orzeczeń w kontroli z art. 59 ustawy zasiłkowej | Dz.U. 2026 poz. 26 ✅ [VER: api.sejm.gov.pl/eli DU/2026/26 text.pdf, 2026-09-22] |
-| **L4 z jednego tytułu (praca u drugiego płatnika)** | **OGŁOSZONY — wchodzi 01.01.2027** — art. 17 ust. 1d–1e i art. 9 ust. 4 ustawy zasiłkowej. ⛔ Tekst jest JUŻ w t.j. 2026/854 z przypisem „wejdzie w życie z dniem 1 stycznia 2027 r." — NIE stosować do zwolnień przed tą datą | Dz.U. 2026 poz. 26, art. 13 pkt 1 i 2 lit. b, art. 43 pkt 3 ✅ [VER: api.sejm.gov.pl/eli DU/2026/854 text.pdf, przypis 7, 2026-09-22] |
+| **Reforma orzecznictwa ZUS — Etap II** | **OBOWIĄZUJE od 13.04.2026** — pielęgniarki/fizjoterapeuci wydają orzeczenia (art. 85a ust. 2 SUS). Badania zdalne (art. 85d ust. 6) i 30 dni na orzeczenie z ponagleniem (art. 85e ust. 3–10) — **od 1.01.2027** (Etap III) | Dz.U. 2026 poz. 26 |
+| **Reforma orzecznictwa ZUS — Etap III** | **OBOWIĄZUJE od 1.01.2027** (art. 43 pkt 3 ustawy 2026/26), także w sprawach w toku (art. 38 ust. 1) — art. 85c–85j SUS: sprzeciw 14 dni do ZUS (art. 85f ust. 1), ponowne rozpatrzenie przez INNEGO lekarza orzecznika, w sprawach szczególnie skomplikowanych — trzech lekarzy łącznie (art. 85f ust. 5, 7, 8); od orzeczenia po ponownym rozpatrzeniu sprzeciw nie przysługuje (ust. 9); orzeczenie w postaci elektronicznej (art. 85e ust. 12). Sprzeciw NIE przysługuje od orzeczeń w kontroli z art. 59 ustawy zasiłkowej | Dz.U. 2026 poz. 26 ✅ [VER: api.sejm.gov.pl/eli DU/2026/26 text.pdf, 2026-09-22] |
+| **L4 z jednego tytułu (praca u drugiego płatnika)** | **OBOWIĄZUJE od 1.01.2027** — art. 17 ust. 1d–1e i art. 9 ust. 4 ustawy zasiłkowej (w t.j. 2026/854 z przypisem o dacie wejścia w życie). ⛔ NIE stosować do zwolnień przed tą datą | Dz.U. 2026 poz. 26, art. 13 pkt 1 i 2 lit. b, art. 43 pkt 3 ✅ [VER: api.sejm.gov.pl/eli DU/2026/854 text.pdf, przypis 7, 2026-09-22] |
 | **"Wakacje składkowe" JDG** (KOREKTA 2026-12-16: brak wskazania reformy) | **OBOWIĄZUJE od 1.11.2024** — zwolnienie z opłacenia składek emerytalnej, rentowych i wypadkowej (oraz dobrowolnej chorobowej przy spełnieniu ust. 3) za 1 wskazany miesiąc w roku; warunki: ≤10 ubezpieczonych w miesiącu poprzedzającym wniosek, przychód ≤ równowartość 2 mln euro (w co najmniej jednym z 2 lat), brak pracy na rzecz byłego pracodawcy, podleganie ubezpieczeniom z działalności; pomoc de minimis (art. 17b ust. 2); wniosek w miesiącu poprzedzającym (art. 36d ust. 1); podstawa = najniższa (art. 18d) | Dz.U. 2024 poz. 863 — art. 17a–17b, 18d, 36d–36e SUS (t.j. 2026/1474) |
 | **Emerytury czerwcowe 2009–2019** | **PRZELICZONE Z URZĘDU** przez ZUS, zakończone marzec 2026; średnia podwyżka ~163 zł/mies., wyrównanie od 01.01.2026 | Dz.U. 2025 poz. 1169 |
 | **Wyrok TK SK 140/20 z 4.06.2024** | ZUS odmawia przeliczenia (wyrok niepublikowany w Dz.U.) → orzecznictwo SO ROZBIEŻNE (niżej, sekcja o SK 140/20) | — |
@@ -98,14 +98,13 @@ Tryb: KPC art. 477⁸–477¹⁴ — NIE tryb PPSA — NIE WSA!
 
 ```
 Orzeczenie lekarza orzecznika ZUS / pielęgniarki* / fizjoterapeuty*
-  ↓ [14 dni] SPRZECIW — OBOWIĄZKOWY! Do 31.12.2026: do KOMISJI LEKARSKIEJ ZUS, za
-    pośrednictwem jednostki ZUS wg miejsca zamieszkania (art. 14 ust. 2a–2b FUS);
-    od 1.01.2027: do ZUS (art. 85f SUS)
+  ↓ [14 dni] SPRZECIW — OBOWIĄZKOWY! Wnosi się do ZUS (art. 85f ust. 1–2 SUS, w brzmieniu
+    od 1.01.2027; do 31.12.2026 — do komisji lekarskiej ZUS, art. 14 ust. 2a–2b FUS)
     * od 13.04.2026 — weryfikuj uprawnienia w aktualnej ustawie
-Do 31.12.2026: orzeczenie komisji lekarskiej; od 1.01.2027 (także w sprawach w toku —
-art. 38 ust. 1 ustawy 2026/26): ponowne rozpatrzenie przez innego lekarza orzecznika
-  (od 1.01.2027: w sprawach szczególnie skomplikowanych główny lekarz orzecznik może skierować
-   sprawę do 3 lekarzy orzeczników orzekających łącznie — art. 85f ust. 8 SUS; ⛔ nie „od 13.04.2026")
+Ponowne rozpatrzenie przez innego lekarza orzecznika (art. 85f ust. 5 i 7 SUS), także w sprawach
+wszczętych i niezakończonych przed 1.01.2027 (art. 38 ust. 1 ustawy 2026/26)
+  (w sprawach szczególnie skomplikowanych główny lekarz orzecznik albo jego zastępca może skierować
+   sprawę do 3 lekarzy orzeczników orzekających łącznie — art. 85f ust. 8 SUS)
   ↓
 Decyzja ZUS
   ↓ [1 miesiąc] ODWOŁANIE DO SĄDU (art. 477⁹ §1 KPC)
@@ -194,18 +193,19 @@ ETAP L4 (13.04.2026) — OBOWIĄZUJE:
 
 ETAP II (13.04.2026) — OBOWIĄZUJE:
   → Pielęgniarki i fizjoterapeuci uprawnieni do wydawania orzeczeń
-    (sprzeciw od ich orzeczenia: do 31.12.2026 jak od orzeczenia lekarza orzecznika,
-    czyli do komisji lekarskiej — art. 34 ustawy 2026/26; od 1.01.2027 — art. 85f SUS)
+    (sprzeciw od ich orzeczenia: art. 85f SUS; do 31.12.2026 jak od orzeczenia lekarza
+    orzecznika, czyli do komisji lekarskiej — art. 34 ustawy 2026/26)
   → Orzecznikiem może być też lekarz w trakcie specjalizacji (po module podstawowym
     lub 3. roku) albo bez specjalizacji, ale z co najmniej 5-letnim wykonywaniem
     zawodu (art. 85a ust. 5 SUS)
   ⛔ Badania zdalne (art. 85d ust. 6) oraz 30 dni na orzeczenie i ponaglenie
-    (art. 85e ust. 3–10) — NIE ten etap, dopiero od 1.01.2027
+    (art. 85e ust. 3–10) — NIE ten etap, lecz Etap III (od 1.01.2027)
 
-ETAP III (01.01.2027) — OGŁOSZONY, data ustawowa (art. 43 pkt 3):
+ETAP III (1.01.2027) — OBOWIĄZUJE (art. 43 pkt 3 ustawy 2026/26):
   → art. 85c–85j SUS: sprzeciw → ponowne rozpatrzenie przez innego
     lekarza orzecznika; sprawy szczególnie skomplikowane — trzech
     lekarzy łącznie (art. 85f); orzeczenie elektroniczne (art. 85e ust. 12)
+  → badania zdalne (art. 85d ust. 6); 30 dni na orzeczenie i ponaglenie (art. 85e ust. 3–10)
   → sprawy wszczęte i niezakończone przed 1.01.2027 — już NOWE art.
     85c–85j (art. 38 ust. 1 ustawy 2026/26 — odwrotnie niż zwykle!)
   → art. 17 ust. 1d–1e + art. 9 ust. 4 ustawy zasiłkowej: L4 z jednego
@@ -338,10 +338,9 @@ Przesłanka 4 (art. 57 ust. 1 pkt 4): brak ustalonego prawa do emerytury z FUS
 
 | Czynność | Termin | Podstawa |
 |---|---|---|
-| Sprzeciw od orzeczenia lekarza orzecznika — **do 31.12.2026** | **14 dni** od doręczenia orzeczenia | art. 14 ust. 2a FUS |
-| Sprzeciw od orzeczenia — **od 1.01.2027** | **14 dni** od doręczenia; ZUS nie rozpatruje sprzeciwu po terminie (przywrócenie — przepis szczególny) | art. 85f SUS (dodany ustawą `2026/26`; art. 14 ust. 2a–6 FUS uchylone z tą samą datą) |
-| Ponaglenie w sprawie orzeczenia — **od 1.01.2027** | ZUS rozpatruje w **7 dni**; art. 37 KPA nie stosuje się | art. 85e ust. 7–9 SUS |
-| Sprzeciw od orzeczenia **pielęgniarki / pielęgniarza** (niezdolność do samodzielnej egzystencji) albo **fizjoterapeuty** (rehabilitacja lecznicza w ramach prewencji rentowej) — **od 13.04.2026** | **14 dni** — do 31.12.2026 stosuje się **odpowiednio przepisy o orzekaniu przez lekarzy orzeczników** (w tym sprzeciw z art. 14 ust. 2a FUS); od 1.01.2027 — art. 85f SUS | art. 85a ust. 2 SUS (od 13.04.2026), art. 34 ustawy `2026/26` (✅ RZĄD 1 2026-09-17p; korekta: wpis z 17o oznaczał ten wiersz błędnie jako „bez podstawy") |
+| Sprzeciw od orzeczenia lekarza orzecznika — do ZUS | **14 dni** od doręczenia; ZUS nie rozpatruje sprzeciwu po terminie (przywrócenie — przepis szczególny) | art. 85f ust. 1–3 SUS (od 1.01.2027, ustawa `2026/26`; do 31.12.2026 — do komisji lekarskiej, art. 14 ust. 2a FUS, uchylony) |
+| Ponaglenie w sprawie orzeczenia (od 1.01.2027) | ZUS rozpatruje w **7 dni**; art. 37 KPA nie stosuje się | art. 85e ust. 7–9 SUS |
+| Sprzeciw od orzeczenia **pielęgniarki / pielęgniarza** (niezdolność do samodzielnej egzystencji) albo **fizjoterapeuty** (rehabilitacja lecznicza w ramach prewencji rentowej) — **od 13.04.2026** | **14 dni** — art. 85f SUS; do 31.12.2026 stosowało się **odpowiednio przepisy o orzekaniu przez lekarzy orzeczników** (w tym sprzeciw z art. 14 ust. 2a FUS) | art. 85a ust. 2 SUS (od 13.04.2026), art. 34 ustawy `2026/26` (✅ RZĄD 1 2026-09-17p; korekta: wpis z 17o oznaczał ten wiersz błędnie jako „bez podstawy") |
 | Odwołanie od decyzji ZUS | **miesiąc** od doręczenia decyzji; wnoszone do organu, który ją wydał | art. 477⁹ § 1 KPC |
 | Przekazanie odwołania do sądu przez ZUS | **30 dni** od otrzymania (ZUS może uwzględnić odwołanie w całości) | art. 477⁹ § 2 KPC |
 | Apelacja od wyroku SO | **2 tygodnie** od doręczenia wyroku z uzasadnieniem; **3 tygodnie**, gdy przedłużono termin uzasadnienia | art. 369 § 1–1¹ KPC |
@@ -421,7 +420,7 @@ strategia równoległego wniosku do GIP.
 
 - **Droga:** na piśmie do organu, który wydał decyzję (albo do jego protokołu); także do protokołu w sądzie (art. 477⁹ § 1, § 5). Organ przekazuje odwołanie do sądu w 30 dni albo sam zmienia/uchyla decyzję, jeśli uzna odwołanie za słuszne w całości (§ 2); przy zwłoce — ponaglenie (§ 7).
 - **Termin:** miesiąc od doręczenia; spóźnione — odrzucenie, chyba że przekroczenie nienadmierne i niezawinione (§ 3). Bezczynność organu — odwołanie w każdym czasie po 2 miesiącach od zgłoszenia roszczenia (§ 4).
-- **Sprzeciw do komisji lekarskiej — bramka (art. 477⁹ § 3¹):** gdy decyzja opiera się na orzeczeniu lekarza orzecznika, od którego nie wniesiono sprzeciwu, a odwołanie zawiera wyłącznie zarzuty co do tego orzeczenia — odrzucenie. Sprawdź w aktach: czy był sprzeciw; jeśli nie — czy odwołanie ma inne zarzuty niż medyczne. [OD 2027-01-01: 2026/26] — nowe brzmienie (orzeczenie także osoby wykonującej samodzielny zawód medyczny; sprzeciw rozpatruje lekarz orzecznik w trybie ponownego rozpatrzenia, nie komisja lekarska).
+- **Sprzeciw od orzeczenia — bramka (art. 477⁹ § 3¹, w brzmieniu od 2027-01-01, 2026/26):** gdy decyzja opiera się na orzeczeniu lekarza orzecznika albo osoby wykonującej samodzielny zawód medyczny, od którego nie wniesiono sprzeciwu, a odwołanie zawiera wyłącznie zarzuty co do tego orzeczenia — odrzucenie. Sprawdź w aktach: czy był sprzeciw; jeśli nie — czy odwołanie ma inne zarzuty niż medyczne. Sprzeciw nierozpatrzony z powodu spóźnienia niezależnego od strony, podniesiony w odwołaniu — sąd uchyla decyzję, przekazuje sprawę ZUS i umarza postępowanie, a sprzeciw rozpatruje lekarz orzecznik (do 2026-12-31 — komisja lekarska).
 - **Nowe okoliczności zdrowotne:** powstałe po orzeczeniu — organ kieruje do lekarza orzecznika zamiast do sądu (§ 2¹); powstałe po złożeniu odwołania — sąd uchyla decyzję i umarza (art. 477¹⁴ § 4).
 - **Zakres sporu wyznacza decyzja (P7):** nie dochodzi się w sądzie prawa, o którym decyzja nie rozstrzygała (wyrok SN z 23.11.1999, II UKN 204/99; wyjątek: art. 477⁹ § 4; [VER] SN (repozytorium2.sn.pl) 2026-12-23); nowe żądanie sąd przekazuje organowi (art. 477¹⁰ § 2). Odwołanie przysługuje od decyzji, nie od pism informacyjnych ZUS (P7).
 - **Treść (art. 477¹⁰ § 1):** oznaczenie decyzji, zwięzłe zarzuty, wnioski, uzasadnienie, podpis. Orzecznictwo jest odformalizowane — wystarcza wyraźne niezadowolenie i wola zmiany (post. SN z 10.12.2009, III UK 52/09; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: III AUa 1005/12 (SAOS), 2026-12-23) (P7); pismo nazwane „sprzeciwem” złożone w terminie może być odwołaniem (P7). Mimo to w piśmie zawodowym: konkretne zarzuty (co organ pominął, jak błędnie policzył staż, które dokumenty zignorował) i wnioski dowodowe (świadkowie, biegły właściwej specjalności).

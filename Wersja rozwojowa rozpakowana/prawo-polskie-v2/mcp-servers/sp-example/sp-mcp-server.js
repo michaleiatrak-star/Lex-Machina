@@ -3,7 +3,11 @@
  * sp-mcp-server.js — orzeczenia sądów powszechnych (SR/SO/SA) z Portalu Orzeczeń
  * Sądów Powszechnych (orzeczenia.ms.gov.pl i portale poszczególnych sądów). 2026-10-06.
  *
- * Mechanika (pomiar 2026-09-13, shared/DOSTEP-MASZYNOWY-API.md, V-SYG-0.6):
+ * Źródło pierwsze (2027-01-01): urzędowy interfejs Portalu Orzeczeń (apiorzeczenia.wroclaw.sa.gov.pl) — ten sam
+ * zbiór i te same identyfikatory co portal, wykaz po sygnaturze, tekst i metryka, bez kodu z obrazka. Strony
+ * portalu czytamy, gdy interfejs nie odpowie albo nie zna sygnatury; SAOS na końcu.
+ *
+ * Mechanika portalu (pomiar 2026-09-13, shared/DOSTEP-MASZYNOWY-API.md, V-SYG-0.6):
  *  • GET po sygnaturze bez sesji, kontekst Tapestry (spacja → $0020, „/” → $002f), 17 pozycji,
  *    sygnatura na pozycji 2: /search/advanced/$N/{SYG}/$N×15/{strona};
  *    trafienia: <span class="big_number">N</span> + odnośniki /details/$N/{docId};
@@ -24,8 +28,10 @@ import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { sygnal, owinSerwer } from "../wspolne/budzet.mjs";
 import { formularze, daneFormularza } from "../wspolne/formularz.mjs";
+import { SADY } from "./sady.mjs";
 
 const AGREGAT = "https://orzeczenia.ms.gov.pl";
+const INTERFEJS = "https://apiorzeczenia.wroclaw.sa.gov.pl/ncourt-api";
 const UA = "LexMachina-sp/1.0 (+https://github.com/michaleiatrak-star/Lex-machina-aplikacja)";
 const SAOS = "https://www.saos.org.pl/api";
 const PORCJA = 20000;
@@ -143,7 +149,7 @@ async function pobierz(url, typ = "text") {
   let ostatni;
   for (let proba = 1; proba <= 2; proba += 1) {
     try {
-      const r = await fetch(url, { signal: sygnal(30000), headers: { "User-Agent": UA, Accept: typ === "json" ? "application/json" : "text/html" } });
+      const r = await fetch(url, { signal: sygnal(30000), headers: { "User-Agent": UA, Accept: { json: "application/json", xml: "*/*" }[typ] ?? "text/html" } });
       if (!r.ok) throw Object.assign(new Error(`HTTP ${r.status}`), { status: r.status });
       if (typ !== "json") return await r.text();
       // SAOS w czasie przerwy technicznej (albo przy blokadzie) oddaje stronę HTML z kodem 200.
@@ -158,6 +164,26 @@ async function pobierz(url, typ = "text") {
   }
   throw ostatni;
 }
+
+const pole = (xml, nazwa) => dekoduj((new RegExp(`<${nazwa}>([\\s\\S]*?)</${nazwa}>`).exec(xml)?.[1] ?? "").replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim() || null;
+const pola = (xml, nazwa) => [...String(xml).matchAll(new RegExp(`<${nazwa}>([\\s\\S]*?)</${nazwa}>`, "g"))].map((m) => dekoduj(m[1].replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim()).filter(Boolean);
+export const nazwaSadu = (docId) => SADY[String(docId).slice(0, 8)] ?? null;
+
+/** Wykaz z interfejsu → identyfikatory i sygnatury. Inna odpowiedź niż wykaz to błąd, nie „brak orzeczeń”. Czysta funkcja. */
+export function parsujWykaz(xml) {
+  const liczba = /<judgements\b[^>]*\btotal="(\d+)"/.exec(String(xml))?.[1];
+  if (liczba === undefined) throw new Error("interfejs Portalu Orzeczeń: odpowiedź bez wykazu");
+  return { liczba: Number(liczba), pozycje: [...String(xml).matchAll(/<judgement>([\s\S]*?)<\/judgement>/g)]
+    .map((m) => ({ docId: pole(m[1], "id"), sygnatura: pole(m[1], "signature") })).filter((x) => x.docId) };
+}
+
+/** Tekst orzeczenia z interfejsu: akapity i numery punktów w osobnych wierszach. Czysta funkcja. */
+export const tekstOrzeczenia = (xml) => dekoduj(String(xml)
+  .replace(/<\?xml[\s\S]*?\?>|<!--[\s\S]*?-->/g, "").replace(/^\s*<xPart\b[^>]*>\s*<xName\b[^>]*>[^<]*<\/xName>/, "")
+  .replace(/\s*\n\s*/g, " ")
+  .replace(/<xName\b[^>]*\bxSffx="([^"]*)"[^>]*>([\s\S]*?)<\/xName>/g, "\n$2$1 ")
+  .replace(/<\/(?:xText|xTitle|xName|xUnit|xBlock|xClmn|xRow)>|<xBRx?\b[^>]*>/g, "\n").replace(/<[^>]+>/g, ""))
+  .split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean).join("\n");
 
 /** SAOS (zastępczo): rekord po sygnaturze z urzędowym linkiem źródłowym. */
 async function saosPoSygnaturze(syg) {
@@ -200,9 +226,19 @@ server.registerTool("sp_sprawdz_sygnature", {
   let host;
   try { host = hostPortalu(sad); } catch (e) { return odp(blad(e)); }
   try {
-    const strona = await pobierz(urlSzukania(host, oczekiwana));
-    const w = parsujWyniki(strona);
-    const docs = w.docIds.filter((id) => { const r = rozbierzDocId(id); return !r.sygnatura || tasamaSygnatura(r.sygnatura, oczekiwana); });
+    // Interfejs urzędowy zna cały zbiór portalu; strona portalu rozstrzyga, gdy on nie odpowie albo nic nie znajdzie.
+    let w = null;
+    let docs = [];
+    try {
+      const wykaz = parsujWykaz(await pobierz(`${INTERFEJS}/judgements?limit=100&offset=0&signature=${encodeURIComponent(oczekiwana)}`, "xml"));
+      docs = wykaz.pozycje.filter((x) => tasamaSygnatura(x.sygnatura, oczekiwana)).map((x) => x.docId);
+      w = { liczba: docs.length, sady: Object.fromEntries(docs.map((id) => [id, nazwaSadu(id)]).filter(([, n]) => n)) };
+      if (sad) docs = docs.filter((id) => pasujeDoSadu(nazwaSadu(id), sad));
+    } catch { /* strona portalu poniżej */ }
+    if (!docs.length) {
+      w = parsujWyniki(await pobierz(urlSzukania(host, oczekiwana)));
+      docs = w.docIds.filter((id) => { const r = rozbierzDocId(id); return !r.sygnatura || tasamaSygnatura(r.sygnatura, oczekiwana); });
+    }
     if (!docs.length) {
       return odp({ status: "OUT_OF_SCOPE", ...baza, oczekiwana, portal: new URL(host).hostname, liczba_trafien: w.liczba ?? 0,
         uwaga: `Brak orzeczenia ${oczekiwana} w portalu ${new URL(host).hostname}. ${NOTA}`, retrieved_at: new Date().toISOString() });
@@ -233,7 +269,7 @@ server.registerTool("sp_sprawdz_sygnature", {
 server.registerTool("sp_pobierz", {
   title: "Pobierz orzeczenie sądu powszechnego",
   description: "Treść orzeczenia z Portalu Orzeczeń po stałym linku (…/content/$N/{id} albo …/details/$N/{id}) lub id dokumentu; " +
-    "porcjami po 20 000 znaków (offset).",
+    "porcjami po 20 000 znaków (offset); skład, hasła i podstawa prawna z metryki.",
   inputSchema: {
     url_lub_id: z.string().min(10).max(400).describe("link z portalu albo id dokumentu (np. 155000000001006_I_C_000100_2015_Uz_2015-06-18_001)"),
     sad: z.string().max(60).optional().describe("portal sądu, gdy podajesz samo id"),
@@ -252,11 +288,15 @@ server.registerTool("sp_pobierz", {
       docId = url_lub_id.trim();
     }
     if (!docId) return odp({ status: "ERROR", ...baza, detail: "Nie rozpoznano id dokumentu w adresie." });
-    const calosc = tekst(await pobierz(urlOrzeczenia(host, docId)));
+    const [xml, metryka] = await Promise.all(["content", "details"].map((co) =>
+      pobierz(`${INTERFEJS}/judgement/${co}?id=${encodeURIComponent(docId)}`, "xml").catch(() => "")));
+    let calosc = xml ? tekstOrzeczenia(xml) : "";
+    if (calosc.length < 40) calosc = tekst(await pobierz(urlOrzeczenia(host, docId)));
     if (calosc.length < 40) return odp({ status: "NOT_FOUND", ...baza, url_orzeczenia: urlOrzeczenia(host, docId), uwaga: "Portal nie zwrócił treści orzeczenia." });
     const czesc = calosc.slice(offset, offset + PORCJA);
     return odp({ status: "FOUND", ...baza, confidence: "deterministic",
-      result: { ...pozycja(host, docId), tresc: czesc, tresc_offset: offset, tresc_dlugosc: calosc.length, tresc_kompletna: offset + czesc.length >= calosc.length },
+      result: { ...pozycja(host, docId, nazwaSadu(docId) ? { [docId]: nazwaSadu(docId) } : {}),
+        ...(metryka ? { sklad: pola(metryka, "judge"), hasla: pola(metryka, "themePhrase"), podstawa_prawna: pola(metryka, "legalBasis") } : {}), tresc: czesc, tresc_offset: offset, tresc_dlugosc: calosc.length, tresc_kompletna: offset + czesc.length >= calosc.length },
       uwaga: NOTA, retrieved_at: new Date().toISOString() });
   } catch (e) { return odp(blad(e)); }
 });

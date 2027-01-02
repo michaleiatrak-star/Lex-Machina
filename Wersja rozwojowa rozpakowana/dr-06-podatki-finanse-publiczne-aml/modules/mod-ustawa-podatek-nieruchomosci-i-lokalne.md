@@ -1,9 +1,9 @@
 # mod-ustawa-podatek-nieruchomosci-i-lokalne
 
-**Akt:** UPRol (ustawa o podatku rolnym) — t.j. Dz.U. 2025 poz. 1344 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 13d ust. 2a–2b, 3a–3j).
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; 2026/1801 [OD 2027-01-01: 2026/1801] — art. 84a § 2 pkt 1–2; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** o podatkach i opłatach lokalnych — t.j. Dz.U. 2025 poz. 707 (zm. po t.j.: 2026/1354 [OD 2027-01-01: 2026/1354] — art. 1a, 17, 19, 20, 20a; 2026/1542 [OD 2027-12-31: 2026/1542] — art. 1b, 7).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Akt:** UPRol (ustawa o podatku rolnym) — t.j. Dz.U. 2025 poz. 1344 (zm. po t.j.: 2026/875 od 2027-01-01 — art. 13d ust. 2a–2b, 3a–3j).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 od 2027-01-01 — art. 67a; 2026/1098 od 2027-01-01 — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 od 2027-01-01 — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; 2026/1801 od 2027-01-01 — art. 84a § 2 pkt 1–2; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
+**Akt:** o podatkach i opłatach lokalnych — t.j. Dz.U. 2025 poz. 707 (zm. po t.j.: 2026/1354 od 2027-01-01 — art. 1a, 17, 19, 20, 20a; 2026/1542 [OD 2027-12-31: 2026/1542] — art. 1b, 7).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2027-01-01).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
@@ -276,7 +276,7 @@ orzeczenia WSA], litigato.pl, kalkulatorkatastralny.pl [styczeń 2026].
 ## 6a. ⚡ OPŁATA MIEJSCOWA I UZDROWISKOWA OD 1.01.2027 (Dz.U. 2026 poz. 1354)
 
 ✅ [VER: ELI DU/2026/1354 text.pdf — art. 1 pkt 1–5, art. 4–9, 11, RZĄD 1, 2026-10-20]
-⛔ Do 31.12.2026 obowiązuje dotychczasowy art. 17 u.p.o.l. (t.j. Dz.U. 2025 poz. 707) — przed powołaniem odczytaj go w ELI; ten moduł opisuje tylko stan od 1.01.2027.
+⛔ Pobyty do 31.12.2026 i postępowania wszczęte przed 1.01.2027 — dotychczasowy art. 17 u.p.o.l. (t.j. Dz.U. 2025 poz. 707; art. 4 i 5 ustawy 1354): przed powołaniem odczytaj go w ELI; ten moduł opisuje tylko stan od 1.01.2027.
 
 ```
 PRZEDMIOT: usługa zakwaterowania (nowy art. 1a ust. 1 pkt 8) — usługi hotelarskie
@@ -349,7 +349,10 @@ Zwolnienia (art. 12), m.in.: użytki rolne klasy V, VI i VIz, użytki ekologiczn
   lub powiększenie gospodarstwa do 100 ha (5 lat; nie przy zakupie od najbliższej rodziny — ust. 5),
   grunty z zaprzestaną produkcją (do 20% i 10 ha, 3 lata); samo rolnictwo ekologiczne NIE zwalnia
 ⚠️ Zwolnienia z art. 12 ust. 1 pkt 3–7 (m.in. nabycie gruntów, zaprzestanie produkcji) — tylko NA WNIOSEK, w drodze
-  decyzji, od miesiąca następującego po złożeniu wniosku (art. 13d ust. 1 i 3)
+  decyzji, od miesiąca następującego po złożeniu wniosku (art. 13d ust. 1 i 3). Brak decyzji lub postanowienia
+  kończącego w 60 dni od wniosku = milczące uwzględnienie w całości (ust. 2a, w mocy od 2027-01-01, 2026/875);
+  nie działa m.in. po wezwaniu z art. 155 § 1 lub 169 § 1 Op (ust. 2b). Tylko wnioski złożone w roku podatkowym
+  rozpoczynającym się od 1.01.2027 (art. 20 ust. 1 noweli)
 ```
 
 ---

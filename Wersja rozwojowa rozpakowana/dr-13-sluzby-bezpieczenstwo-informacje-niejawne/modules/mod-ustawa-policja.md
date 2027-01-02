@@ -4,7 +4,7 @@
 **Akt:** UABW (ustawa o ABW oraz AW) — t.j. Dz.U. 2026 poz. 937 (zm. po t.j.: 2026/1003 od 2026-10-28 — art. 7; 2026/1281 od 2026-10-31 — art. 27; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 136b, 136e).
 **Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 102b, 102e).
 **Akt:** USKW (ustawa o SKW oraz SWW) — t.j. Dz.U. 2026 poz. 157 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 31).
-**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2026 poz. 1781 (przyszłe ujęte w t.j.: 2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2026 poz. 1781 (przyszłe ujęte w t.j.: 2024/1562 od 2027-01-01 — art. 28 ust. 5 (uchylony), 28b (dodany); 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
 **Akt:** USOP (ustawa o Służbie Ochrony Państwa) — t.j. Dz.U. 2026 poz. 1761 (stan prawny na 8.11.2026; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — art. 194, 198).
 **Akt:** UOIN (ustawa o ochronie informacji niejawnych) — t.j. Dz.U. 2025 poz. 1209.
 **Akt:** UPSP (ustawa o Państwowej Straży Pożarnej) — t.j. Dz.U. 2026 poz. 1473 (przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — art. 105b ust. 2 pkt 5 lit. a, art. 105e ust. 8).

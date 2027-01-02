@@ -1,6 +1,6 @@
 # Moduł — VAT: nieodpłatne przekazania, zbycie przedsiębiorstwa/ZCP, miejsce dostawy i transakcje łańcuchowe, organy władzy publicznej, odwrotne obciążenie krajowe, fakturowanie, procedury szczególne
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 od 2026-12-31 — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 od 2027-01-01 — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 od 2027-01-01 — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 od 2027-01-01 — art. 111 ust. 3a pkt 1).
 **Akt:** PCC (ustawa o podatku od czynności cywilnoprawnych) — t.j. Dz.U. 2026 poz. 191 (zm. po t.j.: 2026/1354 od 2026-11-03 — art. 9).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -108,7 +108,7 @@ towarów na cele osobiste, świadczenia dla pracowników)
     odpłatne (wtedy reżim odpłatności + ewentualnie art. 32)?
 
 ✅ [VER: lexlege.pl — pełny tekst art. 7 i art. 8 ustawy o VAT,
-   Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09) t.j., stan prawny na 12.08.2026; pobrane 2026-08-12]
+   Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; po t.j. Dz.U. 2026 poz. 1270 — w mocy od 1.12.2026/1.01.2027, część jednostek później, ELI 2026-10-09) t.j., stan prawny na 12.08.2026; pobrane 2026-08-12]
 ⚠️ [ZALECANA WERYFIKACJA RZĄD 1]
 ```
 
@@ -236,8 +236,8 @@ ok. 220 linii, miejsce dostawy TOWARÓW — zero)
   pkt 4 — dostawa na pokładach STATKÓW, SAMOLOTÓW, POCIĄGÓW w trakcie
     części transportu pasażerów wykonywanej na terytorium UE → miejsce
     ROZPOCZĘCIA TRANSPORTU PASAŻERÓW
-  pkt 5 — dostawa GAZU w systemie gazowym, ENERGII ELEKTRYCZNEJ w
-    systemie elektroenergetycznym, energii CIEPLNEJ/CHŁODNICZEJ przez
+  pkt 5 — dostawa GAZU w systemie gazowym, ENERGII ELEKTRYCZNEJ (każdej —
+    w brzmieniu od 2027-01-01, 2026/1270), energii CIEPLNEJ/CHŁODNICZEJ przez
     sieci dystrybucji — do podatnika, którego głównym celem nabywania jest
     ODPRZEDAŻ i którego własne zużycie jest NIEZNACZNE → siedziba nabywcy
     albo jego stałe miejsce prowadzenia działalności, do którego towary są
@@ -397,8 +397,8 @@ istnienia DR-08)
     warunki ŁĄCZNIE:
     lit. a) DOKONUJĄCY DOSTAWY nie posiada na terytorium kraju siedziby
       ani stałego miejsca prowadzenia działalności, a przy dostawie
-      towarów INNYCH niż gaz w systemie gazowym / energia elektryczna w
-      systemie elektroenergetycznym / energia cieplna lub chłodnicza
+      towarów INNYCH niż gaz w systemie gazowym / energia elektryczna /
+      energia cieplna lub chłodnicza
       przez sieci dystrybucji ORAZ innej niż transfer bonu jednego
       przeznaczenia — dodatkowo NIE JEST zarejestrowany zgodnie z art. 96
       ust. 4
@@ -411,11 +411,12 @@ istnienia DR-08)
       zgodnie z art. 97 ust. 4
     lit. c) dostawa NIE jest WSTO ani sprzedażą na odległość towarów
       importowanych rozliczaną w procedurze z działu XII rozdz. 9
-    [OD 2027-01-01: 2026/1270] ust. 1k — pkt 4 i 5 nie stosuje się do
-      sprzedaży zwolnionej (art. 43 ust. 1, art. 113a ust. 1, przepisy z
-      art. 82 ust. 3); w art. 17 ust. 1 pkt 5, art. 22 ust. 1 pkt 5–6 i
-      art. 145e ust. 1 odpadają słowa „w systemie elektroenergetycznym” —
-      przepisy obejmą każdą dostawę energii elektrycznej
+    ust. 1k (w brzmieniu od 2027-01-01, 2026/1270) — pkt 4 i 5 nie stosuje
+      się do sprzedaży zwolnionej (art. 43 ust. 1, art. 113a ust. 1,
+      przepisy z art. 82 ust. 3); ta sama nowela skreśliła w art. 17 ust. 1
+      pkt 5, art. 22 ust. 1 pkt 5–6 i art. 145e ust. 1 słowa „w systemie
+      elektroenergetycznym” — przepisy obejmują każdą dostawę energii
+      elektrycznej
   □ ⭐ ust. 1a — jeżeli dostawca/usługodawca POSIADA stałe miejsce
     prowadzenia działalności w Polsce, to miejsce to NIE MOŻE brać
     udziału w tej konkretnej transakcji, aby odwrotne obciążenie
@@ -429,7 +430,7 @@ istnienia DR-08)
   (Dział XIII rozdział 1c, art. 145e–145k) — TO JEST ODRĘBNA INSTYTUCJA,
   NIE ART. 17:
   □ art. 145e ust. 1 — podatnikami są NABYWCY gazu w systemie gazowym /
-    energii elektrycznej w systemie elektroenergetycznym LUB USŁUGOBIORCY
+    energii elektrycznej LUB USŁUGOBIORCY
     usług przenoszenia uprawnień do emisji gazów cieplarnianych —
     GDY czynności dokonywane są BEZPOŚREDNIO LUB ZA POŚREDNICTWEM
     UPRAWNIONEGO PODMIOTU na: GIEŁDZIE TOWAROWEJ, RYNKU REGULOWANYM albo
@@ -455,9 +456,9 @@ istnienia DR-08)
       art. 145e ust. 1 pkt 1–4). Brak, spóźnienie lub nieprawdziwe dane →
       GRZYWNA za wykroczenie skarbowe (art. 145k); zmianę danych zgłasza
       się w 14 dni (art. 145i ust. 3)
-  □ ⏳ CHARAKTER CZASOWY (art. 145e ust. 1): od 1.04.2023 r. **do
-    30 czerwca 2030 r.** — termin 31.12.2026 r. z t.j. 2026/1263
-    zmieniony [OD 2026-12-31: 2026/1745] (art. 1 pkt 3), bez przerwy
+  □ CHARAKTER CZASOWY (art. 145e ust. 1): od 1.04.2023 r. **do
+    30 czerwca 2030 r.** — w brzmieniu od 2026-12-31 (2026/1745, art. 1
+    pkt 3; wcześniej do 31.12.2026), bez przerwy
     ⚠️ przepis epizodyczny, przedłużany kolejnymi nowelizacjami —
        termin sprawdź w ELI na datę czynności
 
@@ -509,7 +510,7 @@ i korekty w kontekście art. 29a, bez podstaw fakturowania jako takich
   → ⭐ SPRZEDAŻ ZWOLNIONA (art. 43 ust. 1, art. 113 ust. 1 i 9, art. 113a
     ust. 1 lub rozporządzenia z art. 82 ust. 3) — faktury z urzędu nie ma
     (ust. 2), ale na żądanie RÓWNIEŻ trzeba ją wystawić (ust. 3 pkt 2);
-    nie dotyczy rolnika ryczałtowego (art. 117 pkt 1, art. 118)
+    nie dotyczy rolnika ryczałtowego (art. 117 ust. 1 pkt 1, art. 118)
   → TERMIN WYSTAWIENIA takiej faktury (art. 106i ust. 6): jeżeli żądanie
     zgłoszono DO KOŃCA miesiąca — zasady ogólne z ust. 1 i 2; jeżeli PO
     upływie tego miesiąca — nie później niż **15. DNIA OD DNIA ZGŁOSZENIA
@@ -528,7 +529,7 @@ i korekty w kontekście art. 29a, bez podstaw fakturowania jako takich
     wynajmem samochodów osobowych z kierowcą)
   → ⭐ FAKTURA UPROSZCZONA: paragon z NIP do **450 zł** (lub 100 euro)
     jest UZNAWANY ZA FAKTURĘ na podstawie art. 106e ust. 5 pkt 3 (art.
-    106h ust. 4 uchylony); obowiązani do faktur ustrukturyzowanych mogą
+    106h ust. 4 uchylony); obowiązani do faktur ustrukturyzowanych mogli
     wystawiać takie paragony tylko od 1.02.2026 do 31.12.2026 (art. 145n
     ust. 1 pkt 2)
 
@@ -702,11 +703,11 @@ RYCZAŁTOWY (art. 115–118) — dodane 2026-08-12 (iteracja III)
     (gotówka = brak odliczenia); 3) numer i data faktury VAT RR (albo jej
     numer KSeF) w dowodzie zapłaty lub dane dowodu zapłaty na fakturze.
     Potrącenia i zaliczki — ust. 8–9b
-  □ art. 117 — rolnik ryczałtowy jest ZWOLNIONY z: wystawiania faktur,
-    ewidencji dostaw i nabyć, deklaracji (art. 99 ust. 1) i zgłoszenia
-    rejestracyjnego (art. 96); [OD 2027-01-01: 2026/1270] ust. 2–4:
-    ewidencja przy wspólnym gospodarstwie z podatnikiem, który zrezygnował
-    ze zwolnienia
+  □ art. 117 ust. 1 — rolnik ryczałtowy jest ZWOLNIONY z: wystawiania
+    faktur, ewidencji dostaw i nabyć, deklaracji (art. 99 ust. 1) i
+    zgłoszenia rejestracyjnego (art. 96); ust. 2–4 (w brzmieniu od
+    2027-01-01, 2026/1270): zwolnienia z ewidencji nie ma przy wspólnym
+    gospodarstwie z podatnikiem, który zrezygnował ze zwolnienia
   □ art. 118 — przepisy art. 115, art. 116 ust. 1–3k i 5–14 oraz art. 117
     stosuje się ODPOWIEDNIO do wykonywania przez rolnika ryczałtowego
     USŁUG ROLNICZYCH na rzecz podatników rozliczających podatek

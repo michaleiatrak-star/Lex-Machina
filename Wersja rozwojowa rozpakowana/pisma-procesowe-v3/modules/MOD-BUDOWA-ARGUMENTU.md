@@ -145,6 +145,12 @@ PNP-3  STANOWISKO EWENTUALNE mówi, co strona dostaje także wtedy, a nie co tra
        karę albo inne świadczenie, podaj z rachunkiem w uzasadnieniu, nie jako osobną propozycję w petitum. Miara musi
        mieć własną podstawę (przepis, dokument przeciwnika, rozmiar szkody). Postanowienie nieważne albo zwalczane
        w tym piśmie nią nie jest. Bez takiej miary wnieś o obniżenie i podaj powody, bez kwoty.
+       OBOWIĄZKOWE, gdy od jednej spornej tezy zależy kwota. Przejdź składniki żądania i rozliczenia po kolei i przy
+       każdym sprawdź, co się stanie, gdy sąd w tym punkcie przyzna rację przeciwnikowi (jego potrącenie skuteczne, inna
+       kolejność umorzenia albo zaliczenia, inna kwalifikacja). Jeżeli ta sama kwota albo jej część należy się wtedy
+       z innej podstawy lub rachunku, napisz to od razu przy tej tezie: jedno, dwa zdania z kwotą i podstawą. Własna
+       wierzytelność użyta do potrącenia jest takim przypadkiem: gdy potrącenie nie ma już przedmiotu, strona żąda jej
+       zapłaty. Jeżeli kwota wtedy odpada, pismo o tym nie mówi, a ryzyko trafia do uwag dla użytkownika (PNP-2).
 PNP-4  JEDEN ARGUMENT, JEDNO MIEJSCE. Tę samą myśl rozwijaj raz; dalej odesłanie. Rozbieżność bez znaczenia dla
        wyniku (omyłka w oznaczeniu strony, dwie nazwy tej samej roli) to jedno zdanie, nie osobna część.
 PNP-5  POPRAWKA NIE DOKŁADA PIĘTRA. Uwagę recenzenta wprowadzasz przez zmianę albo skrócenie zdania; dopisanie
@@ -240,6 +246,39 @@ PNP-18 DOWODY, KTÓRE AKTA TYLKO WYMIENIAJĄ. Przed wykazem wniosków przejrzyj 
        c) załącznik, w którym strona sama napisała coś niezgodnego z pismem (inna data, godzina, kwota, wcześniejsze
           zawyżone wezwanie): wyjaśnij to jednym zdaniem przy tym fakcie. Przeciwnik przeczyta załącznik w całości;
        d) twierdzenie przeciwnika, że czegoś nie otrzymał albo nie dołączono: odpowiedz na nie wprost.
+       e) każdy fakt z dokumentów, który powiększa albo uzasadnia kwotę ocenną (pobyt w szpitalu, operacja, czas
+          ograniczeń, rokowania), stoi w uzasadnieniu tej kwoty z liczbą dni lub datami, nie tylko w opisie zdarzenia.
+PNP-19 FAKTY DO ROZLICZENIA. Czytając każdy dokument, wypisz z numerem (FR-1, FR-2…) cztery rodzaje faktów, które
+       mogą zmienić wynik, moc dowodu albo koszty:
+       ZASTRZEŻENIE (autor ogranicza własne oświadczenie: czego nie sprawdził, czego ono nie obejmuje), PRZYZNANIE
+       (okoliczność niekorzystna dla mówiącego), ODMOWA (mediacji, ugody, odbioru, naprawy, wydania, informacji),
+       ZANIECHANIE (brak odpowiedzi, badania, zgłoszenia, sprzeciwu). Sam spór (odmowa zapłaty, nieuznanie roszczenia)
+       tu nie wchodzi. Gdy aplikacja podała listę „Fakty do rozliczenia”, użyj jej i jej numerów. Każdy fakt pismo:
+       a) WYKORZYSTUJE, gdy pomaga stronie. Skutek bywa poza głównym żądaniem: koszty, wymagalność, początek odsetek,
+          ciężar dowodu. Przykład: odmowa mediacji bez uzasadnionej przyczyny to osobny argument we wniosku o koszty
+          (art. 103 § 3 pkt 1[1] KPC; brzmienie i przepis przejściowy odczytaj w źródle), nie tylko informacja
+          o próbie polubownej (art. 187 § 1 pkt 3 KPC);
+       b) UJAWNIA I ODPIERA, gdy osłabia stronę albo dowód, na który pismo się powołuje. Kto cytuje korzystną część
+          dokumentu, przytacza też jego zastrzeżenie i od razu mówi, dlaczego teza mimo to stoi albo jakim innym
+          dowodem jest wykazana. Przemilczenie przeciwnik pokaże z tego samego załącznika;
+       c) POMIJA tylko świadomie: gdy fakt jest bez znaczenia albo ujawnienie szkodzi stronie, a pismo nie powołuje się
+          na ten dokument w tej sprawie. Powód i ryzyko podaj użytkownikowi poza pismem. Twierdzenia sprzecznego z tym
+          faktem pismo nie zawiera.
+       Z projektem podaj poza pismem tabelę „Rozliczenie faktów z dokumentów”: numer | sposób (a, b, c) | miejsce w piśmie
+       albo powód. Numery FR nie stoją w treści pisma. Zdanie nieczytelne albo zasłonięte przez anonimizację: nie zgaduj,
+       poproś użytkownika o odczytanie go w oryginale.
+PNP-20 WSZYSTKIE FAKTY DO MACIERZY. Zanim powstanie projekt, każde zdanie akt niosące fakt (data, okres, kwota, osoba,
+       stan, oświadczenie, żądanie, dowód) ma wiersz w macierzy; drobny szczegół też. Gdy aplikacja podała macierz
+       i listy „Fakty z macierzy przypisane do żądań” oraz „Zdania dokumentów bez opisanego faktu”, użyj ich. Na czacie
+       zrób je sam, przed projektem, i pokaż poza pismem:
+       a) SPRZECZNOŚCI: porównaj tę samą okoliczność (data zdarzenia, kwota, liczba, termin, tożsamość) we wszystkich
+          dokumentach, także gdy stoi przy innym temacie (data wypadku w decyzji o odszkodowaniu). Przy każdej
+          zapisz, która wersja ma mocniejszy dowód i czyj to błąd. Pismo podaje wersję prawidłową z dowodem i nazywa
+          błąd przeciwnika; błąd własnego dokumentu strony wyjaśnia;
+       b) FAKTY DO ŻĄDAŃ: pod każdym żądaniem i zarzutem wypisz fakty za i przeciw. Fakt, który do niczego nie pasuje,
+          sprawdź drugi raz;
+       c) po napisaniu projektu sprawdź z tą listą, czy każdy fakt, bez którego żądanie albo jego wysokość traci
+          uzasadnienie, stoi przy tym żądaniu. Brakujący dopisz jednym zdaniem, bez powtarzania opisu zdarzeń.
 ```
 
 ---
@@ -269,7 +308,7 @@ BA-CHECK-5: Czy argument kończy się wnioskiem [7] — nie opisem?
 BA-CHECK-6: Klasyfikacja A/B/C/D — czy blok jest na właściwym miejscu?
   A/B → mogą być pierwsze; C/D → nie otwierają pisma
 
-BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-18?
+BA-CHECK-7: Czy blok i petitum spełniają PNP-1…PNP-19? Czy żaden fakt FR nie został pominięty milczeniem?
   „a jeżeli … także”, „nie należy się”, „może ponowić” w piśmie własnej strony → przenieś do uwag poza pismem
 ```
 

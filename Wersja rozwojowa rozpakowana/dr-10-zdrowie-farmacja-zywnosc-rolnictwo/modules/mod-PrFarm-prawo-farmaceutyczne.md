@@ -1,15 +1,15 @@
 # Moduł [AA] — Prawo Farmaceutyczne
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
-**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany)).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b; 2026/1814 od 2027-01-01 — art. 2 pkt 35a, 4, 4aa–4ad, 4d, 4e, 37azh (dodany), 52, 54, 63, 96 ust. 4², 96a; 2026/1814 [OD 2027-01-14: 2026/1814] — art. 81 ust. 1a; 2026/1814 [OD 2027-04-01: 2026/1814] — art. 36z ust. 2a; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 4ab ust. 1 i 3a, 4ac ust. 8 i 9, 4ad ust. 7a i 7b, 36z ust. 2, 72 ust. 5 pkt 9, 72a ust. 1, 78 ust. 1 pkt 6a, 87 ust. 4, 95 ust. 1b, 127c ust. 1; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 36z ust. 5–7, 72a ust. 1a i 3).
+**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany); 2026/1814 od 2027-01-01 — art. 2, 3 ust. 2, 6 ust. 2a i 2b, 7 ust. 1, 6 i 7, 9–13b, 15, 16a–20, 24 ust. 1a i 6ac, 25–25b, 25d, 25e, 26, 29–31, 32a, 33, 34a, 35, 35b–37, 38 ust. 4e, 39–42, 45, 46, 48; przejściowe art. 9, 10, 15, 20, 21 i 23 ustawy 2026/1814; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 6 ust. 5, 7a, 7b, 8a, 8c i 10–19, 7 ust. 1a i 8, 45a; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 3 ust. 1, 19 ust. 2a, 24 ust. 7 pkt 2, 30b ust. 2 pkt 7 lit. b, 34).
 **Akt:** UIA (ustawa o izbach aptekarskich) — t.j. Dz.U. 2025 poz. 1693.
-**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
-**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
-**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 19a, 20, 23c–23e, 23g–23i (dodane), 42d, 42f, 42i, 42j, 47c, 59b, 87a, 106, 154a (dodany), 188, 188e; 2025/1537 od 2026-07-01 — art. 20 ust. 10d, 23, 23f (dodany); 2025/1739 od 2026-01-01 — art. 97, 116, 132d (dodany); 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a; 2026/986 [OD 2027-02-08: 2026/986] — art. 189b (dodany); 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 od 2026-12-19 — art. 48, 97; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 97, 131d; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97; 2026/1713 [OD 2026-12-31: 2026/1713] — art. 3, 11, 12, 15 (ust. 2a uchyl.), 31da (uchyl.), 31ha, 31t, 42b, 42d ust. 3, 4, 4a, 4b (dod.), 17, 18, 42f, 42h (uchyl.), 42i, 44, 47j–47r (dod.: OECR), 50a, 54, 61i, 66, 67, 72, 73, 75, 77, 97, 102, 108, 118, 123, 132, 138, 149, 159, 159a, 188c; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 47c ust. 1 pkt 16–17 (dodane); 2026/1713 [OD 2027-09-17: 2026/1713] — art. 81; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 42d ust. 5 pkt 3, ust. 25 (uchyl.), 42ia (dod.: refundacja wg koordynacji); przejściowe art. 7–10 ustawy 2026/1713).
+**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; 2026/1804 [OD 2027-01-31: 2026/1804] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
+**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 od 2027-01-01 — art. 28; 2026/1804 [OD 2027-01-31: 2026/1804] — art. 8a).
+**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 19a, 20, 23c–23e, 23g–23i (dodane), 42d, 42f, 42i, 42j, 47c, 59b, 87a, 106, 154a (dodany), 188, 188e; 2025/1537 od 2026-07-01 — art. 20 ust. 10d, 23, 23f (dodany); 2025/1739 od 2026-01-01 — art. 97, 116, 132d (dodany); 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a; 2026/986 [OD 2027-02-08: 2026/986] — art. 189b (dodany); 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 od 2027-01-01 — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 od 2026-12-19 — art. 48, 97; 2026/1540 od 2027-01-01 — art. 97, 131d; 2026/1542 od 2027-01-01 — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97; 2026/1713 od 2026-12-31 — art. 3, 11, 12, 15 (ust. 2a uchyl.), 31da (uchyl.), 31ha, 31t, 42b, 42d ust. 3, 4, 4a, 4b (dod.), 17, 18, 42f, 42h (uchyl.), 42i, 44, 47j–47r (dod.: OECR), 50a, 54, 61i, 66, 67, 72, 73, 75, 77, 97, 102, 108, 118, 123, 132, 138, 149, 159, 159a, 188c; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 47c ust. 1 pkt 16–17 (dodane); 2026/1713 [OD 2027-09-17: 2026/1713] — art. 81; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 42d ust. 5 pkt 3, ust. 25 (uchyl.), 42ia (dod.: refundacja wg koordynacji); 2026/1814 od 2027-01-01 — art. 5, 31n, 31o, 31s, 97, 102 ust. 5 pkt 34 (uchylony), 146 ust. 4, 188, 188c; 2026/1814 [OD 2027-01-14: 2026/1814] — art. 61y; 2026/1804 [OD 2027-01-31: 2026/1804] — art. 11, 31la–31lc, 31o, 48e, 61a, 61ba, 61d, 61e, 61g, 61j, 61l, 61o, 61u–61w, 61y, 97, 99, 102, 103, 106, 107, 112, 132aa–132ac, 132b, 192a, 193; 2026/1814 [OD 2027-07-01: 2026/1814] — art. 159 ust. 2a; 2026/1814 [OD 2028-01-01: 2026/1814] — art. 102 ust. 5 pkt 54, 191 ust. 3a; przejściowe art. 7–10 ustawy 2026/1713).
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
-**Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399 (przyszłe ujęte w t.j.: 2026/1123 [OD 2027-09-01: 2026/1123] — art. 103 ust. 1 pkt 10, art. 103 ust. 1 pkt 11 (dodany), art. 103 ust. 2 pkt 2).
+**Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399 (zm. po t.j.: 2026/1814 od 2027-01-01 — art. 29a ust. 1, 2, 2d, 2i (dodany), 5 (uchylony); 2026/1814 [OD 2027-07-01: 2026/1814] — art. 29a ust. 2g i 2h; przyszłe ujęte w t.j.: 2026/1123 [OD 2027-09-01: 2026/1123] — art. 103 ust. 1 pkt 10, art. 103 ust. 1 pkt 11 (dodany), art. 103 ust. 2 pkt 2).
 **Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19; przyszłe ujęte w t.j.: 2025/1716 [OD 2031-01-01: 2025/1716] — art. 17 ust. 2 pkt 3 (uchylony), 17 ust. 4 (uchylony), 20 ust. 2a (dodany), 43).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Reforma farmaceutyczna UE [OD 2028-12-24]:** rozporządzenie (UE) 2026/2648 zastępuje rozp. 726/2004, 141/2000 i 1901/2006 (stosowanie od 24.12.2028; wcześniej — art. 187: m.in. art. 41–45, 116–119
@@ -411,7 +411,7 @@ DECYZJA REFUNDACYJNA:
 
 CENY LEKÓW REFUNDOWANYCH:
   → Urzędowe ceny zbytu dla refundowanych — ustalane decyzją MZ
-  → Marże hurtowe i apteczne: ustawowe, stałe
+  → Marże hurtowe i apteczne: ustawowe, stałe (hurtowa 6% ceny zbytu netto, od 2027-01-01 nie mniej niż 80 groszy, do 2026-12-31: 50 groszy — art. 7 ust. 1)
   → Apteka nie może udzielać rabatów na leki refundowane (naruszenie → kara WIF do 5% obrotu
     lekami refundowanymi, art. 50 ust. 1 pkt 4 i ust. 4, art. 53 ust. 2 ustawy refundacyjnej)
 ```
@@ -485,7 +485,7 @@ REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymani
 | Analiza szans odwołania | `analiza-sadowa-v6` |
 | Orzecznictwo NSA / WSA / TSUE | `orzeczenia-sadowe-v2` |
 
-*PF: Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026) + nowelizacje po t.j.: Dz.U. 2026 poz. 791, 1004, 1079, 1518*
+*PF: Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026) + nowelizacje po t.j.: Dz.U. 2026 poz. 791, 1004, 1079, 1518, 1814*
 *URPL: urpl.gov.pl | GIF: gif.gov.pl | NIA: nia.org.pl*
 *Projekt UDER114: legislacja.rcl.gov.pl | TSUE C-200/24: curia.europa.eu*
 *Weryfikacja: 22.05.2026 — zakaz cytowania przepisów z pamięci*
@@ -494,7 +494,7 @@ REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymani
 > **Zasada absolutna:** Każdy artykuł weryfikować w isap.sejm.gov.pl.
 > Prawo farmaceutyczne zmieniane jest kilka razy rocznie — NIGDY nie cytuj z pamięci.
 > Aktualne t.j.: Prawo farmaceutyczne **Dz.U. 2026 poz. 612**;
-> Ustawa refundacyjna **Dz.U. 2026 poz. 253** ✅ [VER] RZĄD 1 2026-09-10h ⛔ KROK 2C: nowelizacja po tekście jednolitym — Dz.U. 2026 poz. 791 (poprzedni zapis `2025 poz. 907` miał status *wygaśnięcie aktu*);
+> Ustawa refundacyjna **Dz.U. 2026 poz. 253** ✅ [VER] RZĄD 1 2026-09-10h ⛔ KROK 2C: nowelizacje po tekście jednolitym — Dz.U. 2026 poz. 791 i 1814 (poprzedni zapis `2025 poz. 907` miał status *wygaśnięcie aktu*);
 > Nowelizacje: PF z 24.06.2025 (Dz.U. 2025 poz. 924), refundacja z 25.07.2025 (Dz.U. 2025 poz. 1192).
 
 ---
@@ -547,19 +547,21 @@ Wydawanie pozwolenia: procedura:
 ### Import docelowy (art. 4 PF)
 
 ```
-Dopuszczenie do obrotu bez pozwolenia dla:
-  → produktu leczniczego sprowadzanego z zagranicy
-  → niezbędnego dla ratowania życia lub zdrowia pacjenta i dopuszczonego w kraju pochodzenia (ust. 1)
-  → podstawa: recepta oraz zapotrzebowanie lekarza potwierdzone przez konsultanta
-    z danej dziedziny medycyny (ust. 2)
-  → wyłączenia (ust. 3): odmowa lub cofnięcie pozwolenia; dostępny odpowiednik (ta sama
-    substancja, dawka i postać)
-Klęska żywiołowa / inne zagrożenie: czasowe dopuszczenie przez ministra zdrowia (ust. 8)
-Samo sprowadzenie: recepta i potwierdzone zapotrzebowanie — art. 4 ust. 1–2 nie przewiduje decyzji ministra ani
-  Prezesa URPL; obsługa elektroniczna (SOID) — sprawdź komunikat MZ
-REFUNDACJA takiego leku (osobno): wniosek pacjenta do ministra zdrowia, zgoda w 30 dni, zawieszenie na czas
-  rekomendacji Prezesa AOTMiT; po zgodzie opłata ryczałtowa za opakowanie (art. 39 ust. 1–3a ustawy refundacyjnej,
-  Dz.U. 2026 poz. 253)
+Dopuszczenie do obrotu bez pozwolenia (w brzmieniu od 2027-01-01, 2026/1814) — produkt leczniczy:
+  → sprowadzany z zagranicy, niezbędny dla ratowania życia lub zdrowia pacjenta i dopuszczony w kraju pochodzenia,
+    gdy minister zdrowia potwierdził brak okoliczności z ust. 3 i 4 (ust. 1)
+  → podstawa SPROWADZENIA: zapotrzebowanie lekarza potwierdzone przez konsultanta (w szpitalu podpisuje też reprezentant
+    podmiotu — art. 4ac ust. 1), z potwierdzeniem ministra (ust. 2); podstawa WYDANIA z apteki ogólnodostępnej: recepta lekarza (ust. 2a)
+  → wyłączenia (ust. 3): odmowa lub cofnięcie pozwolenia; dostępny odpowiednik (ta sama substancja, dawka i postać),
+    chyba że są medycznie uzasadnione przeciwwskazania do stosowania leków dostępnych w obrocie w RP
+  → obsługa przez SOID (art. 4aa); konsultant ma 7 dni (art. 4ad ust. 1); zapotrzebowanie traci ważność, gdy hurtownia nie pobierze go
+    w 60 dni od rozpatrzenia (art. 4ad ust. 7); recepta ważna 180 dni, realizacja jednorazowa (art. 96a ust. 7 pkt 5, ust. 7ac)
+Klęska żywiołowa / inne zagrożenie: dopuszczenie na czas określony przez ministra zdrowia, bez KPA (ust. 8); recepta 30 dni (art. 96a ust. 7 pkt 4)
+Do 2026-12-31: podstawą sprowadzenia były recepta i zapotrzebowanie, recepta ważna 120 dni; recepty sprzed 2027-01-01 realizuje się po dawnemu (art. 15 ustawy 2026/1814)
+REFUNDACJA takiego leku (osobno, art. 39 ustawy refundacyjnej w brzmieniu od 2027-01-01): wniosek pacjenta do ministra zdrowia,
+  30 dni, nie wcześniej niż od dnia po rozstrzygnięciu w sprawie sprowadzenia (ust. 2); rekomendacja AOTMiT w 45 dni (ust. 3), termin wtedy zawieszony (ust. 3a);
+  odmowa, gdy w 3 lata przed wnioskiem wydano negatywną rekomendację albo odmowę refundacji (ust. 3e; kontynuacja leczenia — ust. 3f); zgoda ważna rok (ust. 1a),
+  wygasa po wydaniu leku za pełną odpłatnością (ust. 1b); opłata ryczałtowa za opakowanie (ust. 1); wnioski w toku 2027-01-01 — po dawnemu (art. 21 ustawy 2026/1814)
 ```
 
 ---
@@ -773,6 +775,7 @@ GDP = Dobra Praktyka Dystrybucji — Wytyczne Komisji 2013/C 343/01 (nie rozporz
   → weryfikacja autentyczności produktów (FMD — Falsified Medicines Directive)
 
 Inwentaryzacja i zwrot do wytwórcy: obowiązki przy wycofaniu z rynku (recall)
+Cofnięcie zezwolenia (art. 81): odstąpienie GIF przy znikomej wadze naruszenia (ust. 1a) — zakres od 2027-01-14 i ZSMOPL → `mod-PrFarm-szczegolowy` CZĘŚĆ V
 ```
 
 ---
@@ -795,11 +798,11 @@ POZIOMY ODPŁATNOŚCI PACJENTA:
   → ryczałtowy (3,20 zł za opakowanie do 30 DDD, większe proporcjonalnie / weryfikuj aktualną kwotę)
   → 50% limitu finansowania
   → 30% limitu finansowania
-  → pełna odpłatność poza limitem
+  → pełna odpłatność poza limitem; obniżki za lek wytwarzany w RP (10% albo 30%, art. 6 ust. 2a) i zmiany 2026/1814 → `mod-PrFarm-refundacja-nadzor-sankcje`
 
 RECEPTA NA LEK REFUNDOWANY:
   → wystawiana przez osobę uprawnioną (art. 48 ust. 1, art. 2 pkt 14); umowa z NFZ nie jest warunkiem
-  → oznaczenie: "Rp" + poziom refundacji (można go nie wpisać w przypadkach z art. 96a ust. 8 pkt 7 PF) + PESEL pacjenta
+  → oznaczenie: "Rp" + poziom refundacji (można go nie wpisać w przypadkach z art. 96a ust. 8 pkt 7 PF) + PESEL pacjenta; od 2027-01-01 także kod rozpoznania ICD (art. 96a ust. 1 pkt 1 lit. f)
   → recepta wystawiona niezgodnie z przepisami → apteka odmawia realizacji po refundowanej cenie
 
 ZMIANY USTAWĄ Z 25.07.2025 (Dz.U. 2025 poz. 1192):

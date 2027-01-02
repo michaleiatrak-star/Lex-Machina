@@ -3,7 +3,7 @@
 **Hasła spraw:** warunki zabudowy, decyzja WZ, miejscowy plan zagospodarowania przestrzennego, MPZP, plan ogólny gminy, przeznaczenie działki, odszkodowanie planistyczne, odszkodowanie od gminy za spadek wartości nieruchomości po uchwaleniu planu, renta planistyczna
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j., w mocy: 2026/781 od 2026-07-01 — art. 2, 8g, 15, 17, 20, 37ea, 37eb, 37eba (dodany), 37ebb (dodany), 37ec, 37ed, 37eea (dodany), 37efa (dodany), 37g, 37i, 37k, 53, 54, 62, 67h (przez zmianę art. 1 ustawy 2023/1688), 67i (przez zmianę art. 1 ustawy 2023/1688); 2026/781 od 2026-10-01 — art. 8f (przez zmianę art. 1 ustawy 2023/1688), 8g ust. 1a, 8h; 2026/781 [OD 2027-01-01: 2026/781] — art. 52, 63, 64b; 2026/912 od 2026-07-31 — art. 8e ust. 2 pkt 4, 17 pkt 6 lit. a tiret trzecie, 38b ust. 2 pkt 2 lit. e (związek metropolitalny pomorski); 2026/864 od 2026-10-01 — art. 53).
+**Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j., w mocy: 2026/781 od 2026-07-01 — art. 2, 8g, 15, 17, 20, 37ea, 37eb, 37eba (dodany), 37ebb (dodany), 37ec, 37ed, 37eea (dodany), 37efa (dodany), 37g, 37i, 37k, 53, 54, 62, 67h (przez zmianę art. 1 ustawy 2023/1688), 67i (przez zmianę art. 1 ustawy 2023/1688); 2026/781 od 2026-10-01 — art. 8f (przez zmianę art. 1 ustawy 2023/1688), 8g ust. 1a, 8h; 2026/781 od 2027-01-01 — art. 52, 63, 64b; 2026/912 od 2026-07-31 — art. 8e ust. 2 pkt 4, 17 pkt 6 lit. a tiret trzecie, 38b ust. 2 pkt 2 lit. e (związek metropolitalny pomorski); 2026/864 od 2026-10-01 — art. 53).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1; poprawka: decyzja WZ wygasa po 5 latach od uprawomocnienia — art. 64c, nie „bezterminowa”).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -302,7 +302,7 @@ WZ (Warunki Zabudowy):
     terenów zamkniętych)
   → Wydaje: wójt/burmistrz/prezydent (tereny zamknięte: wojewoda — art. 60 ust. 3)
   → Termin 90 dni (21 dni dla obiektu z art. 29 ust. 1 pkt 1a Prawa budowlanego, 65 dni dla biogazowni; art. 64 ust. 1 pkt 1) —
-    do 31.12.2026 nie biegnie, liczony na nowo od 1.01.2027 (art. 6 ustawy DU/2025/1668)
+    w sprawach wszczętych wcześniej biegnie na nowo od 1.01.2027 (do 31.12.2026 nie biegł — art. 6 ustawy DU/2025/1668)
   → Odwołanie: SKO (14 dni) → WSA (30 dni od decyzji SKO)
   → Ważność: wygasa po 5 latach od dnia, w którym stała się prawomocna (art. 64c); warunek obszaru uzupełnienia zabudowy — art. 61 ust. 1 pkt 1a
     Art. 64c NIE dotyczy WZ prawomocnych przed 1.01.2026 ani wydanych
@@ -310,9 +310,9 @@ WZ (Warunki Zabudowy):
     w brzmieniu DU/2025/1668). Do spraw WZ wszczętych przed utratą mocy
     studium — art. 61 ust. 1 pkt 1a nie stosuje się (art. 59 ust. 2 tej
     ustawy). (KOREKTA 2026-12-16: brak przepisów przejściowych)
-  → [OD 2027-01-01: DU/2026/781 art. 1 pkt 21] WZ wydaje się wnioskodawcy
-    z prawem do dysponowania nieruchomością na cele budowlane + oświadczenie
-    (art. 63 ust. 1a–1d; ust. 1 i 4 uchylone); sprawy wszczęte i
+  → WZ wydaje się wnioskodawcy z prawem do dysponowania nieruchomością
+    na cele budowlane + oświadczenie (art. 63 ust. 1a–1d w brzmieniu od
+    2027-01-01, DU/2026/781; ust. 1 i 4 uchylone); sprawy wszczęte i
     niezakończone przed tą datą — art. 63 dotychczasowy (art. 12 tej ustawy)
 
 ULICP (Ustalenie Lokalizacji Inwestycji Celu Publicznego):

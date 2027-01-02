@@ -1,6 +1,6 @@
 # Moduł — VAT: sankcje, dodatkowe zobowiązanie podatkowe, bony SPV/MPV, pusta faktura, wyłączenia i proporcja odliczenia
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 od 2026-12-31 — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 od 2027-01-01 — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 od 2027-01-01 — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 od 2027-01-01 — art. 111 ust. 3a pkt 1).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -107,9 +107,10 @@ systemowy mechanizm sankcyjny VAT)
     WYSTAWIONE przez PODMIOT nieistniejący, (2) STWIERDZAJĄ czynności,
     które NIE zostały dokonane (tzw. PUSTE faktury), (3) PODAJĄ
     kwoty NIEZGODNE z rzeczywistością (W części dotyczącej TYCH
-    pozycji), (4) POTWIERDZAJĄ czynności OBJĘTE przepisami o
-    POZORNOŚCI/obejściu prawa (art. 58, 83 KC); [OD 2027-01-01: 2026/1270]
-    pkt 4 — czynności dokonane w warunkach nadużycia prawa (art. 5 ust. 5)
+    pozycji), (4) POTWIERDZAJĄ czynności dokonane w warunkach NADUŻYCIA
+    PRAWA (art. 5 ust. 5; pkt 4 w brzmieniu od 2027-01-01, 2026/1270);
+    do 2026-12-31 — czynności objęte przepisami o POZORNOŚCI/obejściu
+    prawa (art. 58, 83 KC)
   □ ⭐⭐ ZMIANA OD 6.06.2023 co DO ZAKRESU zastosowania art. 112c
     (RÓWNIEŻ objęta NOWELIZACJĄ, mimo że wyrok TSUE dotyczył
     BEZPOŚREDNIO art. 112b): sankcja 100% MA zastosowanie WYŁĄCZNIE,
@@ -174,9 +175,9 @@ systemowy mechanizm sankcyjny VAT)
   transakcjach Z załącznika 15. WYJĄTEK (art. 108c ust. 3): ochrona
   NIE działa, gdy podatnik WIEDZIAŁ, że faktura pochodzi od podmiotu
   nieistniejącego, stwierdza czynności niedokonane, podaje kwoty niezgodne
-  z rzeczywistością albo potwierdza czynności z art. 58 i 83 KC
-  ([OD 2027-01-01: 2026/1270] pkt 4 — czynności w warunkach nadużycia
-  prawa, art. 5 ust. 5)
+  z rzeczywistością albo potwierdza czynności dokonane w warunkach
+  nadużycia prawa z art. 5 ust. 5 (pkt 4 w brzmieniu od 2027-01-01,
+  2026/1270; do 2026-12-31 — czynności z art. 58 i 83 KC)
 
 Checklist praktyczny:
 □ ZWERYFIKUJ, czy postępowanie/kontrola ZAKOŃCZYŁY SIĘ przed 6.06.2023
@@ -497,7 +498,7 @@ z zarzutem karnoskarbowym)
   bez NIP
 
 ✅ [VER: lexlege.pl / arslege.pl / przepisy.gofin.pl — zgodne brzmienie
-   art. 108 ust. 1–3, Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09) t.j., 2026-08-12]
+   art. 108 ust. 1–3, Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; po t.j. Dz.U. 2026 poz. 1270 — w mocy od 1.12.2026/1.01.2027, część jednostek później, ELI 2026-10-09) t.j., 2026-08-12]
 ⚠️ [ZALECANA WERYFIKACJA RZĄD 1]
 ```
 
@@ -549,10 +550,11 @@ występował w całym DR-06)
     b) **PODAJĄ KWOTY NIEZGODNE Z RZECZYWISTOŚCIĄ** — w części dotyczącej
        tych pozycji ⭐ ZWRÓĆ UWAGĘ: wyłączenie jest CZĘŚCIOWE, nie
        obejmuje całej faktury — organ często stosuje je zbyt szeroko
-    c) potwierdzają czynności, do których mają zastosowanie **art. 58 i
-       art. 83 Kodeksu cywilnego** (nieważność bezwzględna, pozorność) —
-       w części dotyczącej tych czynności; [OD 2027-01-01: 2026/1270]
-       lit. c — czynności dokonane w warunkach nadużycia prawa (art. 5 ust. 5)
+    c) potwierdzają czynności dokonane **w warunkach nadużycia prawa**
+       (art. 5 ust. 5) — w części dotyczącej tych czynności (w brzmieniu
+       od 2027-01-01, 2026/1270); do 2026-12-31 — czynności, do których mają
+       zastosowanie art. 58 i art. 83 Kodeksu cywilnego (nieważność
+       bezwzględna, pozorność)
   pkt 5 — faktury/faktury korygujące wystawione PRZEZ NABYWCĘ
     (samofakturowanie) NIE ZOSTAŁY ZAAKCEPTOWANE przez sprzedającego
   pkt 6 — (uchylony)

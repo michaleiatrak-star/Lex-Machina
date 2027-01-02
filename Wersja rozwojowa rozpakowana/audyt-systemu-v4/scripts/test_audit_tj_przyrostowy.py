@@ -49,7 +49,7 @@ class Przyrostowy(unittest.TestCase):
 
     def test_tylko_nowe_od_dnia_przegladu_i_zapis_stanu(self):
         self.assertEqual(self.run_audit("--napraw", "--zapisz-stan"), 0)
-        self.assertEqual(self.lata, [2026])  # bez pełnych roczników 1997…
+        self.assertEqual(self.lata, list(range(2026, audit.date.today().year + 1)))  # bez pełnych roczników 1997…
         tekst = (self.root / "dr-13" / "modules" / "mod-a.md").read_text(encoding="utf-8")
         self.assertIn("Dz.U. 2026 poz. 1730", tekst)
         self.assertIn("Dz.U. 2024 poz. 10", tekst)  # 2026/1500 ogłoszony przed 16.12: nie ruszany

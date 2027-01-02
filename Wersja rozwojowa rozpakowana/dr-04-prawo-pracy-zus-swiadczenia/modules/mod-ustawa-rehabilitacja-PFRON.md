@@ -1,6 +1,6 @@
 # mod-BK-niepelnosprawnosc-pfron-swiadczenie-wspierajace — NIEPEŁNOSPRAWNOŚĆ — PZON/WZON/PFRON/świadczenie wspierające
 
-**Akt:** URehab (ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych) — t.j. Dz.U. 2026 poz. 884 (zm. 2026/1556 od 2026-12-10 — art. 6b³ ust. 3a (dod.; stosuje się od 2030-01-01 — art. 123 ustawy 2026/1556), art. 6d ust. 4e, art. 34 ust. 6a (dod.); 2026/26 [OD 2027-01-01: 2026/26] — art. 5; 2026/1102 [OD 2029-01-01: 2026/1102] — art. 47a–47b (uchylone)).
+**Akt:** URehab (ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych) — t.j. Dz.U. 2026 poz. 884 (zm. 2026/1556 od 2026-12-10 — art. 6b³ ust. 3a (dod.; stosuje się od 2030-01-01 — art. 123 ustawy 2026/1556), art. 6d ust. 4e, art. 34 ust. 6a (dod.); 2026/26 od 2027-01-01 — art. 5; 2026/1102 [OD 2029-01-01: 2026/1102] — art. 47a–47b (uchylone)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -199,7 +199,7 @@ Stosuj bezwzględnie `shared/DISABILITY-FUNCTIONAL-ASSESSMENT.md`.
 ## ANEKS — ŚWIADCZENIE UZUPEŁNIAJĄCE (500+ dla niepełnosprawnych)
 
 **Akt:** Ustawa z 31.07.2019 r. o świadczeniu uzupełniającym dla osób niezdolnych
-do samodzielnej egzystencji — Dz.U. 2026 poz. 723 t.j. (zm. 2026/26 [OD 2027-01-01: 2026/26] — art. 7).
+do samodzielnej egzystencji — Dz.U. 2026 poz. 723 t.j. (zm. 2026/26 od 2027-01-01 — art. 7 ust. 1 pkt 1a).
 > ⚠️ KOREKTA 2026-09-01: wcześniej wskazywano tu Dz.U. 2026 poz. 884, który jest
 > tekstem jednolitym USTAWY REHABILITACYJNEJ (PFRON), a nie tej ustawy. ✅ VER 2026-09-01 RZĄD 1 (ELI DU/2026/723: obwieszczenie 27.05.2026, ogł. 2.06.2026, obowiązujący; rejestr t.j. aktu bazowego DU/2019/1622)
 **⚠️ Kwoty zmieniane rokrocznie — ZAWSZE weryfikuj przed cytowaniem:**
@@ -227,8 +227,8 @@ Zasada złotówka za złotówkę: przekroczenie kryterium → redukcja o kwotę 
 Organ: ten, który wypłaca świadczenie emerytalno-rentowe albo rentę socjalną (ZUS, KRUS, organ mundurowy); pozostali — ZUS (art. 3 ust. 1); przy zbiegu świadczeń — organ, który wypłaca dodatek pielęgnacyjny (art. 5)
 Wniosek: formularz ZUS SU lub KRUS SU
 Odwołanie: do SO wydziału pracy i ubezpieczeń społecznych (przez organ, który wydał decyzję) — termin 1 miesiąc;
-  wcześniej wnieś w 14 dni sprzeciw od orzeczenia lekarza orzecznika (do 2026-12-31 rozpatruje komisja lekarska,
-  od 2027-01-01 inny lekarz orzecznik — art. 85f SUS) — sąd odrzuci odwołanie oparte
+  wcześniej wnieś w 14 dni sprzeciw od orzeczenia lekarza orzecznika (rozpatruje inny lekarz orzecznik — art. 85f SUS,
+  od 2027-01-01; do 2026-12-31 komisja lekarska) — sąd odrzuci odwołanie oparte
   wyłącznie na zarzutach do niezaskarżonego orzeczenia (art. 477⁹ § 3¹ KPC)
 ```
 

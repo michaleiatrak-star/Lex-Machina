@@ -1,7 +1,7 @@
 # Akcyza — część 2: olej opałowy vs napędowy, automaty do papierosów, opłata paliwowa/emisyjna
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
-**Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 od 2026-12-31 — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 od 2027-01-01 — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 od 2027-01-01 — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 od 2027-01-01 — art. 111 ust. 3a pkt 1).
+**Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 od 2027-01-01 — art. 99b ust. 4; 2026/1540 od 2027-01-01 — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Akt:** UTyt (ustawa o ochronie zdrowia przed następstwami używania tytoniu) — t.j. Dz.U. 2026 poz. 1214.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 
@@ -242,14 +242,13 @@ tematu akcyzy paliwowej)
     formalnie na KOLEJNYCH uczestników łańcucha dostaw (analogicznie
     do konstrukcji NCW — Narodowego Celu Wskaźnikowego — i rezerw
     obowiązkowych)
-  → STAWKI NA 2026 R. (obwieszczenie Ministra Infrastruktury z
-    4.12.2025, M.P. poz. 1238, WALORYZOWANE corocznie wg wskaźnika CPI — art. 37m
-    ust. 2 ustawy o autostradach płatnych): **210,29 zł/1000 l**
-    benzyn silnikowych (+8,09 zł r/r), **453,52 zł/1000 l** olejów
-    napędowych (+17,45 zł r/r), **256,75 zł/1000 kg** gazów (+9,88
-    zł r/r)
-  → STAWKI OD 1.01.2027 (obwieszczenie z 5.11.2026, M.P. poz. 1132): **216,39 zł/1000 l** benzyn,
-    **466,68 zł/1000 l** olejów napędowych, **264,20 zł/1000 kg** gazów
+  → STAWKI NA 2027 R. (obwieszczenie Ministra Infrastruktury z
+    5.11.2026, M.P. poz. 1132, WALORYZOWANE corocznie wg wskaźnika CPI — art. 37m
+    ust. 2 ustawy o autostradach płatnych): **216,39 zł/1000 l**
+    benzyn silnikowych, **466,68 zł/1000 l** olejów napędowych,
+    **264,20 zł/1000 kg** gazów
+  → Stawki za 2026 r. (obwieszczenie z 4.12.2025, M.P. poz. 1238): 210,29 zł/1000 l benzyn,
+    453,52 zł/1000 l olejów napędowych, 256,75 zł/1000 kg gazów
   → MECHANIZM WALORYZACJI: stawki ROSNĄ CO ROKU AUTOMATYCZNIE, wg
     wskaźnika wzrostu cen towarów/usług konsumpcyjnych za PIERWSZE
     TRZY KWARTAŁY roku poprzedniego — NIE wymaga NOWEJ ustawy, TYLKO
@@ -268,15 +267,16 @@ tematu akcyzy paliwowej)
   NIE tylko sama akcyza — PRZY cytowaniu "łącznego obciążenia
   paliwa" ZAWSZE PRECYZUJ, KTÓRE elementy są uwzględnione
 
-⭐ ⚡ AKTUALNY STATUS PAKIETU "CENY PALIWA NIŻEJ" (CPN) — sprawdzony w ELI 2026-12-23:
+⭐ ⚡ AKTUALNY STATUS PAKIETU "CENY PALIWA NIŻEJ" (CPN) — sprawdzony w ELI 2027-01-01:
   → VAT: 8% na benzyny, oleje napędowe i biokomponenty stanowiące samoistne paliwa od 3.10.2026 do
-    31.12.2026 (§ 11c rozporządzenia o obniżonych stawkach, dodany Dz.U. 2026 poz. 1288); wcześniejsze
-    okresy nie są ciągłe (np. § 11b: 17–31.08.2026) — ustal stawkę na datę WYKONANIA dostawy (art. 41 ust. 14a VAT)
-  → AKCYZA: upoważnienie z art. 164c wygasło 30.06.2026, ale od 3.10.2026 do 31.12.2026 stawki są znów
-    obniżone na nowej podstawie (art. 11 ustawy Dz.U. 2026 poz. 1287; § 1 rozp. Dz.U. 2026 poz. 1289): benzyny
-    1239 zł/1000 l, oleje napędowe i biokomponenty stanowiące samoistne paliwa 880 zł/1000 l; poza okresami
-    obniżek — stawki z art. 89 ust. 1
-  → Od 1.01.2027 — sprawdź w ELI, czy ogłoszono kolejne przedłużenie
+    31.01.2027 (§ 11c rozporządzenia o obniżonych stawkach, dodany Dz.U. 2026 poz. 1288, przedłużony
+    Dz.U. 2026 poz. 1803); wcześniejsze okresy nie są ciągłe (np. § 11b: 17–31.08.2026) — ustal stawkę
+    na datę WYKONANIA dostawy (art. 41 ust. 14a VAT)
+  → AKCYZA: od 1.01.2027 stawki z art. 89 ust. 1 (1529 zł/1000 l benzyn, 1160 zł/1000 l olejów napędowych) —
+    obniżki akcyzy nie przedłużono (Dz.U. 2026 do poz. 1816). Od 3.10.2026 do 31.12.2026: benzyny
+    1239 zł/1000 l, oleje napędowe i biokomponenty stanowiące samoistne paliwa 880 zł/1000 l (art. 11
+    ustawy Dz.U. 2026 poz. 1287; § 1 rozp. Dz.U. 2026 poz. 1289); upoważnienie z art. 164c wygasło 30.06.2026
+  → Przed cytowaniem sprawdź w ELI, czy ogłoszono kolejne obniżki lub przedłużenia
 
 Potwierdzone w 6+ zgodnych źródłach, w tym e-petrol.pl [×2, portal
 branżowy z aktualnymi notowaniami], forsal.pl [marzec 2026, z

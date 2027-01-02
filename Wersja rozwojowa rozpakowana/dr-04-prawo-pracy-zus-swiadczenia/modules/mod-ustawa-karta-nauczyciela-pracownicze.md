@@ -1,6 +1,6 @@
 # Karta Nauczyciela — aspekty PRACOWNICZE (wynagrodzenie, czas pracy, urlopy)
 
-**Akt:** KN (Karta Nauczyciela) — t.j. Dz.U. 2026 poz. 515 (zm. po t.j.: 2026/1744 [OD 2027-01-01: 2026/1744] — art. 30 ust. 3 pkt 1; 2026/1527 [OD 2028-01-01: 2026/1527] — art. 70a; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 9fa ust. 5a (dodany), art. 10 ust. 8c i 8d (dodane), art. 26 ust. 1 pkt 6–8 (dodane), art. 28c (dodany), art. 39a (dodany), art. 42d ust. 1 zdanie drugie (dodane)).
+**Akt:** KN (Karta Nauczyciela) — t.j. Dz.U. 2026 poz. 515 (zm. po t.j.: 2026/1744 od 2027-01-01 — art. 30 ust. 3 pkt 1; 2026/1527 [OD 2028-01-01: 2026/1527] — art. 70a; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 9fa ust. 5a (dodany), art. 10 ust. 8c i 8d (dodane), art. 26 ust. 1 pkt 6–8 (dodane), art. 28c (dodany), art. 39a (dodany), art. 42d ust. 1 zdanie drugie (dodane)).
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory KN sprawdzone z t.j. w ELI 2026-12-22 (art. 18, 20, 23, 27, 30, 30a, 35, 42, 42a, 42c, 47, 53, 53a, 54, 63–67, 73, 87, 91b, 91c).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -41,7 +41,7 @@ Art. 30 ust. 1 — składniki wynagrodzenia nauczyciela:
      świadczenia na start (art. 53a) i dodatku wiejskiego (art. 54 ust. 5)
 
 Art. 30 ust. 3 — "średnie wynagrodzenie nauczycieli" jako % kwoty bazowej
-  z ustawy budżetowej: początkujący 120% (od 2027-01-01: 122,7696%),
+  z ustawy budżetowej: początkujący 122,7696% (do 2026-12-31: 120%),
   mianowany 144%, dyplomowany 184%. Służy JST do planowania i rozliczenia —
   NIE jest kwotą należną wprost każdemu nauczycielowi.
   Rok 2027: podwyżka początkujących najpóźniej 3 miesiące po ogłoszeniu

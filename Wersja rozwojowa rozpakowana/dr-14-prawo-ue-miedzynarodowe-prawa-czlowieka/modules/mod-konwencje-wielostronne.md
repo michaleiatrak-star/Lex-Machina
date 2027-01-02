@@ -1,6 +1,7 @@
 # Moduł — Konwencje wielostronne wiążące Polskę
 
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Adresy i status „obowiązujący” odczytane z ELI 2026-12-31. Kwalifikatory odczytane z tekstów ogłoszonych w Dzienniku Ustaw 2026-12-31.
+**Akt:** Konst (Konstytucja RP) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483 (zm.: 2006/1471 od 2006-11-07 — art. 55; 2009/946 od 2009-10-21 — art. 99).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Adresy i status „obowiązujący” odczytane z ELI 2026-12-31. Kwalifikatory odczytane z tekstów ogłoszonych w Dzienniku Ustaw 2026-12-31; Konst art. 91 sprawdzone w ELI 2027-01-01.
 **Stan prawny na dzień:** 2026-12-31 (zmiany późniejsze sprawdź w ELI).
 
 **Hasła spraw:** konwencja o prawach dziecka, uprowadzenie dziecka za granicę, apostille, konwencja stambulska, Europejska Karta Społeczna, konwencja MOP, protokół do EKPC, konwencja nowojorska, CISG, Karta Narodów Zjednoczonych

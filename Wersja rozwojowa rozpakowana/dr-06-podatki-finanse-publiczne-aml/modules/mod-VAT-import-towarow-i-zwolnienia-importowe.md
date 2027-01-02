@@ -1,16 +1,16 @@
 # Moduł — VAT: import towarów — wymiar i pobór (Dział VII, art. 33–40), procedura uproszczona art. 33a, miejsce świadczenia przy imporcie (art. 26a), zwolnienia z tytułu importu (Dział VIII rozdz. 3, art. 45–82a)
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; 2026/1801 [OD 2027-01-01: 2026/1801] — art. 84a § 2 pkt 1–2; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 [OD 2027-01-01: 2026/1270] — m.in. art. 17, 33, 33a, 37, 83, 99, 103; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
-**Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
-**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 od 2026-12-26 — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
-**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 od 2027-01-01 — art. 67a; 2026/1098 od 2027-01-01 — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 od 2027-01-01 — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; 2026/1801 od 2027-01-01 — art. 84a § 2 pkt 1–2; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2027-01-01 — m.in. art. 17, 33, 33a, 37, 83, 99, 103; 2026/1745 od 2026-12-31 — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1509 od 2027-01-01 — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 od 2027-01-01 — art. 111 ust. 3a pkt 1).
+**Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 od 2027-01-01 — art. 99b ust. 4; 2026/1540 od 2027-01-01 — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 od 2026-12-26 — art. 48, 48b; 2026/1542 od 2027-01-01 — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 od 2027-01-01 — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
+**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 od 2027-01-01 — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
 **Akt:** UTyt (ustawa o ochronie zdrowia przed następstwami używania tytoniu) — t.j. Dz.U. 2026 poz. 1214.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-29 (nowelizacje po t.j. — W-2/W-4–W-6: 2026/1669 w mocy od 2026-12-26; wcześniej 2026-12-22: W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-01 (nowelizacje po t.j. — W-2/W-4–W-6: 2026/1669 w mocy od 2026-12-26; wcześniej 2026-12-22: W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2027-01-01).
 **Stan prawny na dzień:** 2026-12-29 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**.
-> ⚠️ Ten tekst jednolity obejmuje nowele 2025/894, 2025/896, 2025/1203, 2025/1541, 2025/1811, 2026/507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 2026/846. ⏳ Zmiany po t.j. — wiersz „Akt: VAT” powyżej; każdą sprawdź w ELI przed powołaniem.
+> ⚠️ Ten tekst jednolity obejmuje nowele 2025/894, 2025/896, 2025/1203, 2025/1541, 2025/1811, 2026/507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 2026/846. Zmiany po t.j. — wiersz „Akt: VAT” powyżej; każdą sprawdź w ELI przed powołaniem.
 >
 > ⛔ **HARD GATE — `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`.** Ten moduł opisuje obszar
 > o najwyższej w całej ustawie gęstości odesłań do prawa celnego UE (UKC)
@@ -64,7 +64,9 @@
   nieruchomosci.md`, sekcja 4a).
 
 ⭐ art. 33 ust. 1: podatnik jest obowiązany OBLICZYĆ i WYKAZAĆ kwotę
-  podatku w **ZGŁOSZENIU CELNYM** (albo w rozliczeniu zamknięcia).
+  podatku w **ZGŁOSZENIU CELNYM** (albo w rozliczeniu zamknięcia), a przy
+  uproszczeniach z art. 166 i 182 UKC — w zgłoszeniu uzupełniającym
+  (pkt 3 w brzmieniu od 2027-01-01, 2026/1270).
   ⛔ To jest samoobliczenie na dokumencie CELNYM, nie w deklaracji VAT.
 
 ⭐⭐ TERMIN ZAPŁATY W MODELU STANDARDOWYM: **10 DNI** od powiadomienia
@@ -82,8 +84,7 @@
 ⭐ art. 33 ust. 2–3 — organ celny OKREŚLA podatek w drodze decyzji,
   gdy kwota w zgłoszeniu jest nieprawidłowa: stwierdzona PRZED zwolnieniem
   towaru — ust. 2, PO zwolnieniu — ust. 2a (decyzja co do różnicy).
-  [OD 2027-01-01: 2026/1270] ust. 1 pkt 3 — przy uproszczeniach z art. 166
-  i 182 UKC podatek wykazuje się w zgłoszeniu uzupełniającym.
+  Ust. 2a i 3 obejmują także zgłoszenie uzupełniające (od 2027-01-01, 2026/1270).
 ⭐ art. 33b — DEKLARACJA IMPORTOWA przy odprawie scentralizowanej;
   do naczelnika UCS i z wpłatą podatku do 16. dnia miesiąca po miesiącu
   powstania obowiązku, nie później niż przed złożeniem deklaracji podatkowej
@@ -99,15 +100,15 @@
 ⭐ art. 34 — decyzja w innych przypadkach (ust. 1, 1a); odwołanie do
   dyrektora IAS za pośrednictwem naczelnika UCS (ust. 3), zakres
   odesłania do UKC, Prawa celnego i OP — ust. 4. Art. 35–36 uchylone.
-⭐ art. 37 — zapłata w 10 DNI od doręczenia decyzji (ust. 1); odsetki:
-  zasada — PEŁNA stawka od dnia po powstaniu obowiązku podatkowego
-  (ust. 1a); 50 % — tylko gdy wniosek z art. 33 ust. 3 złożono w 6 mies.
-  od przyjęcia zgłoszenia i zapłacono w 10 dni od powiadomienia
-  (ust. 1aa pkt 1); 150 % — przy kontroli z urzędu, gdy zaniżenie
-  przekracza 25 % kwoty należnej i 5-krotność minimalnego wynagrodzenia
-  (ust. 1aa pkt 2), oraz przy decyzji z art. 34 (ust. 1ab).
-  [OD 2027-01-01: 2026/1270] stawka 50 % (ust. 1aa pkt 1) UCHYLONA;
-  odsetki z ust. 1a — tylko przy długu celnym z art. 79 UKC lub kontroli.
+⭐ art. 37 — zapłata w 10 DNI od doręczenia decyzji (ust. 1); odsetki
+  (w brzmieniu od 2027-01-01, 2026/1270): tylko w związku z długiem celnym
+  z art. 79 UKC lub w wyniku kontroli — PEŁNA stawka od dnia po powstaniu
+  obowiązku podatkowego (ust. 1a); 150 % — przy kontroli z urzędu, gdy
+  zaniżenie przekracza 25 % kwoty należnej i 5-krotność minimalnego
+  wynagrodzenia (ust. 1aa pkt 2), oraz przy decyzji z art. 34 (ust. 1ab).
+  Do 2026-12-31: odsetki przy każdej decyzji; 50 % stawki, gdy wniosek
+  z art. 33 ust. 3 złożono w 6 mies. od przyjęcia zgłoszenia i zapłacono
+  w 10 dni od powiadomienia (ust. 1aa pkt 1, uchylony).
 ⛔ art. 40 — nadpłacony podatek importowy NIE podlega zwrotowi, jeżeli
   pomniejszył podatek należny.
 ```
@@ -132,8 +133,9 @@
     tytułu), wydanych nie wcześniej niż 6 miesięcy przed importem
     (ust. 2 pkt 1), albo OŚWIADCZEŃ tej samej treści pod rygorem
     odpowiedzialności karnej (ust. 2a–2b)
-  □ zgłoszenia celne dokonywane przez PRZEDSTAWICIELA bezpośredniego
-    lub pośredniego (ust. 2 pkt 3)
+  □ zgłoszenia celne (od 2027-01-01 także zgłoszenia uzupełniające i
+    rozliczenia zamknięcia, 2026/1270) dokonywane przez PRZEDSTAWICIELA
+    bezpośredniego lub pośredniego (ust. 2 pkt 3)
   □ ⭐ z warunku przedstawiciela (i tylko z niego) zwalnia status **AEO**
     (art. 38 UKC) albo pozwolenie na uproszczenie z art. 166 oraz
     art. 182 UKC (ust. 2d)
@@ -166,7 +168,8 @@
 
 ⛔ KROK 2 — UTRATA PRAWA: po bezskutecznym upływie terminu podatnik
   TRACI prawo do rozliczania w deklaracji podatku z tego zgłoszenia
-  celnego → obowiązek ZAPŁATY kwoty podatku WRAZ Z ODSETKAMI (ust. 7).
+  celnego, rozliczenia zamknięcia albo zgłoszenia uzupełniającego
+  → obowiązek ZAPŁATY kwoty podatku WRAZ Z ODSETKAMI (ust. 7).
   ⛔ Zapłata obciąża SOLIDARNIE przedstawiciela bezpośredniego lub
   pośredniego (ust. 8), chyba że działa dla podatnika z AEO albo
   z pozwoleniem z art. 166 oraz art. 182 UKC (ust. 8a).
@@ -345,7 +348,7 @@
 ## ŹRÓDŁA WERYFIKACJI (zweryfikowane online 2026-08-12)
 
 ```
-RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09) (struktura Działu VII
+RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; po t.j. Dz.U. 2026 poz. 1270 — w mocy od 1.12.2026/1.01.2027, część jednostek później, ELI 2026-10-09) (struktura Działu VII
   i Działu VIII rozdz. 3 potwierdzona)
 RZĄD 2 — lexlege.pl / przepisy.gofin.pl (zakresy artykułów, brzmienie
   art. 45, 51, 52)
