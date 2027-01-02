@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.95 (2027-01-02): PNP-21: twierdzenie nie mocniejsze niż akta (zapłata, zdania przeczące, omyłki, składniki kwoty, nagłówki); uwaga poza pismem nie zastępuje zmiany zdania
 - 5.94 (2027-01-02): MOD-BUDOWA-ARGUMENTU PNP-18 f–g: świadek bez nazwiska lub adresu dostaje pole do uzupełnienia; osobny biegły do każdego rodzaju skutku
 - 5.93 (2027-01-01): PNP-20 i PNP-18 e): wszystkie fakty z akt w macierzy, sprzeczności między dokumentami, fakty przypisane do żądań, kwota ocenna uzasadniona liczbą dni i datami
 - 5.92 (2027-01-01): PNP-3: stanowisko ewentualne obowiązkowe, gdy od spornej tezy zależy kwota
