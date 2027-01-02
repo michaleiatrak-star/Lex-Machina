@@ -1,8 +1,8 @@
 4a750cc5bfb4c90fb5ac1d635497b37794fe36211b2082482ab295de86e02043  ./KATALOG-TJ.md
-d03cc398ab89e07d7aeeac2271ff75cf46f57a80166e3b782254927d12727b71  ./MAPA-AKTOW.md
+456af87b384b00a802a96fe98fad3893ac2915f6ba8374c7cc03a6e9b4f610c2  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-c4ffe4fbf3b41523b49fc696f144caa0906270bb418f99fd6527cb2d079d23c1  ./SKILL.md
+645eae1f6df6d304a7e58276587ee63ad0c556d534873acee3fb4fcef57ef6e2  ./SKILL.md
 093c6c955c2e40877ce46303c65788fd9fb79ac406759e8c35750ce8192e8ef6  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -123,11 +123,11 @@ a93b8c0a937db2e28db06156295f29a5aa55278c9825e28529329f7e30bffb2d  ./modules/mod-
 da88dd4a1aac533caf745f5200883144495a3a595c25850b20165cdaa526ae9f  ./modules/mod-ustawa-spoldzielnie-mieszkaniowe.md
 b801b045ac44bbc717252df4c1f0d8d71b1d83c10985788bd04c06a220b04ae5  ./modules/mod-ustawa-spoldzielnie-wlasnosc-lokali.md
 2ee972ba63230301349f1dff41e241c5da2f52e586daa9a2b818507dc7d67cae  ./modules/mod-ustawa-timeshare-zastaw-rejestrowy.md
-5e6181dc8cac7a96fb9469db553b4a74a6e995c379a0b0d96736edbf4b37b5d6  ./modules/mod-ustawa-ubezpieczenia-obowiazkowe-UFG-PBUK.md
+04d6305dcb463bb0f95a5265e57ed49cc62fb56e9295e42cbdc54bcd6154399d  ./modules/mod-ustawa-ubezpieczenia-obowiazkowe-UFG-PBUK.md
 7758ae95d4fe742bcfe875d04bbf2d8c944ad08697f980c875b86ab471dd9c40  ./modules/mod-ustawa-zastaw-rejestrowy.md
 3f7dab57a7844410d7b8b3de7f0ee2c472073af4e11e494d505409d2329f0238  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 3e126eb5a9f719a527ef6f2f2b9b44c67c91689bd1eb52b49b1e0bf45478566a  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-82d790afeceb4875b9f518e7d4929b3605a1d9497d2ad1fc07846af17344cf5f  ./references/CHANGELOG.md
+fc8316985c605e4cddb68d99ebd20fed69f3b23d29e36125c9cbae7985e9374f  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

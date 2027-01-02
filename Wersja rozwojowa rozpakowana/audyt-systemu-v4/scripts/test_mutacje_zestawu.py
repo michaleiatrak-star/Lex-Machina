@@ -93,6 +93,8 @@ MUTACJE = [
          (R / "prawny-router-v3/SKILL.md").read_text(encoding="utf-8"), count=1), encoding="utf-8")),
     ("T18", "check_coverage_coherence.py", lambda R: [R], "brak ROUTING-MAP",
      lambda R: (R / "prawo-polskie-v2/ROUTING-MAP.md").unlink()),
+    ("T21", "check_checksums.py", lambda R: [R], "plik skilla zmieniony bez przeliczenia sumy",
+     lambda R: (R / "shared" / "SKILL.md").write_text((R / "shared" / "SKILL.md").read_text(encoding="utf-8") + "\n", encoding="utf-8")),
     ("T22", "check_frontmatter_rejestracja.py", lambda R: [R], "skrypt w scripts/ bez wpisu we frontmatterze",
      lambda R: (R / "audyt-systemu-v4/scripts" / _nazwa("check", ".py")).write_text("print('x')\n", encoding="utf-8")),
     ("T50", "check_jurysdykcja.py", lambda R: [R], "klucz JUR: spoza manifestu jurysdykcji",

@@ -6,6 +6,11 @@ Plugin-channel files at the skill root (`.claude-plugin/`, `.mcp.json`) stay in 
 repository for the marketplace and are left out of the ZIP: claude.ai rejects a
 skill upload that carries a plugin manifest.
 Stages and verifies every archive before replacing any existing ZIP.
+
+Checksums (CHECKSUMS.sha256) are recomputed here, for every skill, before packing:
+generators that write after a version bump (mapy_tj.py --zapisz, check_procedowane.py,
+wejscia_w_zycie.py, --zapisz of W-9/W-10) left them stale and CI failed on T21 and on
+"SHA-256 mismatch" (2026-12-20, 12-23, 2027-01-02). One place instead of each generator.
 """
 import argparse
 import json
@@ -13,6 +18,7 @@ import tempfile
 from pathlib import Path, PurePosixPath
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
+from podbij_wersje_skilli import refresh_checksums
 from verify_development_archives import verify
 
 
@@ -36,6 +42,7 @@ def repack(repo):
             source = unpacked / root
             if source.is_symlink() or not (source / 'SKILL.md').is_file():
                 raise ValueError(f'Missing or unsafe source: {source}')
+            refresh_checksums(source)
             paths = sorted(p for p in source.rglob('*')
                            if not p.relative_to(source).parts[0].startswith('.')
                            and '__pycache__' not in p.parts)

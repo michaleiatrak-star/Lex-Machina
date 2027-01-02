@@ -41,6 +41,15 @@ class Zgodnosc(unittest.TestCase):
         self.assertEqual(z.rachunki("15 000 zł − 3 000 zł = 12 000 zł"), [])
         self.assertEqual(len(z.rachunki("15 000 - 3 000 = 11 000")), 1)
 
+    def test_rachunek_z_iloczynem(self):
+        for zapis in ("Strata wynosi 8 × 1 300,00 zł − 500,00 zł = 9 900,00 zł",
+                      "122 181,12 zł + 12 × 1 760,00 zł = 143 301,12 zł", "2 x 100 zł – 3 x 50 zł = 50 zł",
+                      "8 godz. × 30 zł + 10 zł = 250 zł", "100 zł : 2 + 50 zł = 100 zł",
+                      "1,5 × 33,33 zł + 10 zł = 60,00 zł"):
+            self.assertEqual(z.rachunki(zapis), [], zapis)
+        self.assertEqual(len(z.rachunki("8 × 1 300,00 zł − 500,00 zł = 9 800,00 zł")), 1)
+        self.assertEqual(len(z.rachunki("Rachunek: 10 000 zł – 2 000 zł = 9 000 zł")), 1)
+
     def test_data_zmieniona(self):
         self.assertEqual(kody(PROJEKT, PROJEKT.replace("01.04.2026", "02.04.2026")), ["P3", "P3"])
 
