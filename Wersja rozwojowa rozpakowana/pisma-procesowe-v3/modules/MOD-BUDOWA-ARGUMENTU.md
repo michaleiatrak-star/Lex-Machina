@@ -248,6 +248,13 @@ PNP-18 DOWODY, KTÓRE AKTA TYLKO WYMIENIAJĄ. Przed wykazem wniosków przejrzyj 
        d) twierdzenie przeciwnika, że czegoś nie otrzymał albo nie dołączono: odpowiedz na nie wprost.
        e) każdy fakt z dokumentów, który powiększa albo uzasadnia kwotę ocenną (pobyt w szpitalu, operacja, czas
           ograniczeń, rokowania), stoi w uzasadnieniu tej kwoty z liczbą dni lub datami, nie tylko w opisie zdarzenia.
+       f) osoba wnioskowana na świadka, której akta nie podają z nazwiska albo adresu: dowód trzeba oznaczyć tak, by sąd
+          mógł go przeprowadzić (art. 235[1] KPC). W miejscu brakującej danej stoi widoczne pole do uzupełnienia, a nie
+          samo imię lub rola, i ta sama pozycja trafia na listę braków dla użytkownika. Gdy danych nie da się ustalić,
+          wniosek o zwrócenie się o nie do tego, kto je ma;
+       g) biegły według rodzaju skutku, nie jeden do wszystkiego: gdy kwota ocenna opiera się także na skutkach innego
+          rodzaju (psychicznych obok fizycznych, przyszłych kosztów obok leczenia), każdy z nich ma dowód w aktach albo
+          wniosek o biegłego właściwej specjalności, co najmniej ewentualny. Inaczej pismo tego skutku nie wycenia.
 PNP-19 FAKTY DO ROZLICZENIA. Czytając każdy dokument, wypisz z numerem (FR-1, FR-2…) cztery rodzaje faktów, które
        mogą zmienić wynik, moc dowodu albo koszty:
        ZASTRZEŻENIE (autor ogranicza własne oświadczenie: czego nie sprawdził, czego ono nie obejmuje), PRZYZNANIE
