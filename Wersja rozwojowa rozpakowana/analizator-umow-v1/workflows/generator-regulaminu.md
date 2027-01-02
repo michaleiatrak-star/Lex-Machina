@@ -81,6 +81,8 @@ przed umową, uzgodnienie lub konsultację, ogłoszenie i datę wejścia w życi
 Po potwierdzeniu → finalna wersja + `HYBRID-VALIDATION` + `POST-VALIDATION`
 + (jeśli .docx) `STRIP-VER-GATE`, identycznie jak w generatorze umów.
 
+Regulamin dla konsumentów przed publikacją: zaproponuj `workflows/atak-na-regulamin.md` na gotowym tekście.
+
 ### Disclaimer
 
 > *Regulamin ma charakter roboczy i wymaga weryfikacji prawnej przed publikacją,

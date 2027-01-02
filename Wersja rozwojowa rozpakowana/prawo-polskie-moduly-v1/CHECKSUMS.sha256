@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-f827134c4fe72aa7a8023b8810ac76ad35fe62c43d0f85089be272202c2937f6  ./SKILL.md
+db8154b7b5d7a9ff4b99fe411f1e760e6d63e3cf25a4ce69def578ebb2a8cb3d  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 195d1d2ac1ef89350a7404f5a266ddadd92c6653c0d2d0d118dec4c6be268595  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -13,6 +13,7 @@ aafe8932218d9e1df4c055b1b6a7d66ddd967aceacdc984e3850a73adf226b51  ./krajowe/anal
 5587e8234e7e36eb794270d6ea3a2609a887ef3f362e525fe28d9c6e56f3b543  ./krajowe/analizator-przepisow-v2/PRAWO-PL.md
 038ff07194f2fbbec5b1a0f00f848ad7c48448fc453714887a322e2740b7043f  ./krajowe/analizator-umow-v1/PRAWO-PL-A.md
 6182db873efe1099a6df8da54d0ccdef428919f75b4594294590f5a052e7e07c  ./krajowe/analizator-umow-v1/PRAWO-PL-B.md
+263a2d6b3c743881c6ad79a284eecf92435e9984c740c18f0f404d653f0d916a  ./krajowe/analizator-umow-v1/atak-na-regulamin-podstawy.md
 16f56f1a9a2abe3231c4a43fe1bdbd86a6e34a2e066c0d16c585d85ef6d13671  ./krajowe/analizator-umow-v1/mod-J1-najem-przepisy.md
 70133ba7fc877b37820743f277747dd334e69a8afc0c2af7fb49bad2766fa6c1  ./krajowe/analizator-umow-v1/mod-J22-kc-umowy-nazwane.md
 404336c2a430c45f9c3ffba0f4b5c99fb9bd1279b97c33503598bc0b2854502e  ./krajowe/analizator-umow-v1/mod-J9-ip-prawa-autorskie-przepisy.md
@@ -62,4 +63,4 @@ afb7c3f9068dc52663aa8faf8166f8b42c2f37dac60b7e76cf9d76af097a4c29  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-cfd17b7253681bd03469921cad0a521545eb644fcf9414f0df22b3b5b1c80dab  ./references/CHANGELOG.md
+0cf649b22ce520bbe8a38f40778ab683a27c4c118c3aa0639411ef22a09db30e  ./references/CHANGELOG.md

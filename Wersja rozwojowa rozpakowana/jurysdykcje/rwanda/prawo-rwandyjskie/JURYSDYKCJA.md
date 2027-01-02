@@ -101,6 +101,7 @@ brak i nie używa w zamian polskich. Dane spółki: `krajowe/portale.md`, „Cze
 | `JUR:pisma-proste-spe-ostateczne-podstawy` | `prawo-rwandyjskie/krajowe/pisma-wezwania-ugoda.md` | wezwanie do zapłaty, ugoda, wypowiedzenie umowy |
 | `JUR:pisma-proste-spi-podstawy` | `prawo-rwandyjskie/krajowe/pisma-wezwania-ugoda.md` | wezwanie do zapłaty, ugoda, wypowiedzenie umowy |
 | `JUR:umowy-essentialia-regulaminy-i-korporacyjne` | `prawo-rwandyjskie/krajowe/umowy-konsument-regulamin.md` | umowy z konsumentem, regulaminy, klauzule niekorzystne, reklamacja i odstąpienie |
+| `JUR:umowy-atak-na-regulamin-podstawy` | `prawo-rwandyjskie/krajowe/umowy-konsument-regulamin.md` | umowy z konsumentem, regulaminy, klauzule niekorzystne, reklamacja i odstąpienie |
 | `JUR:pisma-prawo` | `prawo-rwandyjskie/krajowe/pisma.md` | wymogi pisma, braki, nazwy stron, tryby, kontrola przed wysłaniem |
 | `JUR:pre-w2-verification-gate` | `prawo-rwandyjskie/krajowe/strony-identyfikacja.md` | oznaczenie stron i organów, numery identyfikacyjne, umocowanie |
 | `JUR:tryby-procesowe` | `prawo-rwandyjskie/krajowe/pisma-wnioski.md` | wnioski w toku sprawy: odpis, termin, akta, zwolnienie z opłaty, pełnomocnik |
