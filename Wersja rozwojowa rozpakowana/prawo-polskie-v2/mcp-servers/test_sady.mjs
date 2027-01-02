@@ -242,12 +242,19 @@
 {
   const { default: assert } = await import("node:assert");
   // Interfejs urzędowy Portalu Orzeczeń (2027-01-01): wykaz, tekst, nazwa sądu; strona przerwy ≠ pusty wykaz.
-  const { parsujWykaz, tekstOrzeczenia, nazwaSadu } = await import("./sp-example/sp-mcp-server.js");
+  const { parsujWykaz, tekstOrzeczenia, nazwaSadu, datyPozycji } = await import("./sp-example/sp-mcp-server.js");
   const poz = (id, syg) => `<judgement><id>${id}</id><signature>${syg}</signature><type>SENTENCE, REASON</type></judgement>`;
   const wykaz = parsujWykaz(`<?xml version="1.0"?><judgements total="2" results="2" offset="0" limit="100">${poz("152500000000503_I_ACa_000772_2013_Uz_2013-12-04_001", "I ACa 772/13")}${poz("X", "I ACa 7721/13")}</judgements>`);
   assert.deepStrictEqual([wykaz.liczba, wykaz.pozycje[0].sygnatura], [2, "I ACa 772/13"]);
   assert.strictEqual(parsujWykaz('<judgements total="0" results="0" offset="0" limit="1"/>').pozycje.length, 0);
   assert.throws(() => parsujWykaz("<html>Przerwa techniczna</html>"));
+  // Data w identyfikatorze uzasadnienia nie jest datą wyroku.
+  const uz = "151515000000503_I_C_000772_2023_Uz_2025-03-12_001";
+  assert.deepStrictEqual(datyPozycji(uz, "2025-01-20"), { data: "2025-01-20", data_uzasadnienia: "2025-03-12" });
+  assert.deepStrictEqual(datyPozycji(uz, "2025-03-12"), { data: "2025-03-12" });
+  assert.deepStrictEqual(datyPozycji(uz, null), { data: undefined, data_uzasadnienia: "2025-03-12" });
+  assert.deepStrictEqual(datyPozycji("151515000000503_I_C_000772_2023_Wy_2025-01-20_001", null), { data: "2025-01-20" });
+  assert.strictEqual(parsujWykaz('<judgements total="1"><judgement><id>x</id><signature>I C 1/25</signature><date>2025-01-20 01:00:00.0 CET</date></judgement></judgements>').pozycje[0].data, "2025-01-20");
   assert.strictEqual(nazwaSadu("152500000000503_I_ACa_000772_2013_Uz_2013-12-04_001"), "Sąd Apelacyjny w Łodzi");
   assert.strictEqual(tekstOrzeczenia(`<?xml version='1.0'?>\n<xPart xLang="PL">\n  <xName>Wyrok+Uzasadnienie</xName>\n <xBlock><xText>Sygn. akt I C 1/26</xText>\n<xUnit><xName xSffx=")">II</xName>\n<xText>zasądza od <xAnon>A. B.</xAnon> na rzecz &quot;<xAnon>C.</xAnon>&quot;</xText></xUnit></xBlock></xPart>`),
     'Sygn. akt I C 1/26\nII) zasądza od A. B. na rzecz "C."');
