@@ -1,5 +1,10 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.236 (2027-01-02): isap_tekst: indeks górny zapisany w PDF tylko ze spacją (art. 77[5] innej ustawy, m³) wraca na swoje miejsce
+- 6.235 (2027-01-02): Sądy powszechne (narzędzie sp): data wyroku z urzędowej metryki; data z identyfikatora uzasadnienia podawana osobno jako data_uzasadnienia
+- 6.234 (2027-01-02): Atak na regulamin: kontrola gotowego regulaminu w dziewięciu obszarach z rejestrem ataków i ponowną kontrolą po poprawkach; podstawy polskie i unijne w osobnym module
+- 6.233 (2027-01-02): Prawo UE: koordynacja zabezpieczenia społecznego, zmiany 2026–2030 z datami (RODO 2026/2835, cło od małych przesyłek, CLP, kosmetyki, rolnictwo, azyl), kalendarz zmian aktów UE
+- 6.232 (2027-01-02): Zmiany prawa od 1.01.2027: umorzenie należności ZUS sprzed 1999 r. (Dz.U. 2026 poz. 1476), Karta Rodziny Mundurowej, KSeF, OKI, KPC art. 477[14], daty etapów nowych ustaw; kalendarz wejść w życie i kwoty okresowe (W-11, T62)
 - 6.231 (2027-01-01): Sądy powszechne: urzędowy interfejs Portalu Orzeczeń jako pierwszy kanał (bez kodu z obrazka)
 - 6.230 (2027-01-01): Stan prawny na 1.01.2027: zmiany, które weszły w życie, opisane jako obowiązujące; nowe akty 2026/1804, 1809, 1814 z przepisami przejściowymi (ELI 2027-01-01)
 - 6.229 (2026-12-31): Konwencje wielostronne wiążące Polskę (70 aktów, adresy z ELI), ustawa o nabywaniu nieruchomości przez cudzoziemców, routing ostateczności i prawomocności decyzji

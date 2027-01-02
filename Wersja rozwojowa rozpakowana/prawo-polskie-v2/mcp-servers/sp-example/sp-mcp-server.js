@@ -167,6 +167,7 @@ async function pobierz(url, typ = "text") {
 
 const pole = (xml, nazwa) => dekoduj((new RegExp(`<${nazwa}>([\\s\\S]*?)</${nazwa}>`).exec(xml)?.[1] ?? "").replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim() || null;
 const pola = (xml, nazwa) => [...String(xml).matchAll(new RegExp(`<${nazwa}>([\\s\\S]*?)</${nazwa}>`, "g"))].map((m) => dekoduj(m[1].replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim()).filter(Boolean);
+const dzien = (xml) => /^\d{4}-\d{2}-\d{2}/.exec(pole(xml, "date") ?? "")?.[0] ?? null;
 export const nazwaSadu = (docId) => SADY[String(docId).slice(0, 8)] ?? null;
 
 /** Wykaz z interfejsu → identyfikatory i sygnatury. Inna odpowiedź niż wykaz to błąd, nie „brak orzeczeń”. Czysta funkcja. */
@@ -174,7 +175,7 @@ export function parsujWykaz(xml) {
   const liczba = /<judgements\b[^>]*\btotal="(\d+)"/.exec(String(xml))?.[1];
   if (liczba === undefined) throw new Error("interfejs Portalu Orzeczeń: odpowiedź bez wykazu");
   return { liczba: Number(liczba), pozycje: [...String(xml).matchAll(/<judgement>([\s\S]*?)<\/judgement>/g)]
-    .map((m) => ({ docId: pole(m[1], "id"), sygnatura: pole(m[1], "signature") })).filter((x) => x.docId) };
+    .map((m) => ({ docId: pole(m[1], "id"), sygnatura: pole(m[1], "signature"), data: dzien(m[1]) })).filter((x) => x.docId) };
 }
 
 /** Tekst orzeczenia z interfejsu: akapity i numery punktów w osobnych wierszach. Czysta funkcja. */
@@ -204,10 +205,20 @@ async function saosPoSygnaturze(syg) {
 const baza = { source: "orzeczenia.ms.gov.pl", query_type: "orzeczenie" };
 const NOTA = "Źródłem jest link do samego orzeczenia w Portalu Orzeczeń (url_orzeczenia, stały). Sygnatura SR/SO nie jest " +
   "unikalna krajowo — przy AMBIGUOUS podaj portal sądu (sad, np. poznan.so). Brak trafienia ≠ brak orzeczenia " +
-  "(portal publikuje wybrane orzeczenia). Przepisy weryfikuj w ELI.";
+  "(portal publikuje wybrane orzeczenia). `data` to data orzeczenia; gdy jest tylko `data_uzasadnienia`, datę wyroku " +
+  "odczytaj z nagłówka treści. Przepisy weryfikuj w ELI.";
 const odp = (w) => ({ content: [{ type: "text", text: JSON.stringify(w, null, 2) }] });
 const blad = (e) => ({ status: "ERROR", ...baza, detail: String(e?.message ?? e), retrieved_at: new Date().toISOString() });
-const pozycja = (host, docId, sady = {}) => ({ ...rozbierzDocId(docId), ...(sady[docId] ? { sad: sady[docId] } : {}),
+/**
+ * Data w identyfikatorze uzasadnienia (…_Uz_2025-03-12_001) to data uzasadnienia, a nie wyroku (I C 772/23: wyrok
+ * z 20 stycznia 2025 r.). Datę orzeczenia podaje interfejs urzędowy; bez niej zostaje tylko data_uzasadnienia.
+ */
+export function datyPozycji(docId, orzeczenia) {
+  const { rodzaj, data } = rozbierzDocId(docId);
+  if (rodzaj !== "uzasadnienie") return data || orzeczenia ? { data: orzeczenia ?? data } : {};
+  return { data: orzeczenia ?? undefined, ...(data && data !== orzeczenia ? { data_uzasadnienia: data } : {}) };
+}
+const pozycja = (host, docId, sady = {}, daty = {}) => ({ ...rozbierzDocId(docId), ...datyPozycji(docId, daty[docId]), ...(sady[docId] ? { sad: sady[docId] } : {}),
   url_orzeczenia: urlOrzeczenia(host, docId), url_metryki: urlMetryki(host, docId), portal: new URL(host).hostname });
 
 const server = owinSerwer(globalThis.__LEX_MCP_WSPOLNY ?? new McpServer({ name: "sp-connector", version: "1.0.0" }));
@@ -229,9 +240,11 @@ server.registerTool("sp_sprawdz_sygnature", {
     // Interfejs urzędowy zna cały zbiór portalu; strona portalu rozstrzyga, gdy on nie odpowie albo nic nie znajdzie.
     let w = null;
     let docs = [];
+    let daty = {};
     try {
       const wykaz = parsujWykaz(await pobierz(`${INTERFEJS}/judgements?limit=100&offset=0&signature=${encodeURIComponent(oczekiwana)}`, "xml"));
       docs = wykaz.pozycje.filter((x) => tasamaSygnatura(x.sygnatura, oczekiwana)).map((x) => x.docId);
+      daty = Object.fromEntries(wykaz.pozycje.map((x) => [x.docId, x.data]));
       w = { liczba: docs.length, sady: Object.fromEntries(docs.map((id) => [id, nazwaSadu(id)]).filter(([, n]) => n)) };
       if (sad) docs = docs.filter((id) => pasujeDoSadu(nazwaSadu(id), sad));
     } catch { /* strona portalu poniżej */ }
@@ -246,7 +259,7 @@ server.registerTool("sp_sprawdz_sygnature", {
     // Uzasadnienie i wyrok jednej sprawy w jednym sądzie to jedna sprawa; różne sądy = AMBIGUOUS.
     const sady = new Set(docs.map((id) => rozbierzDocId(id).kodSadu ?? id));
     return odp({ status: sady.size === 1 ? "FOUND" : "AMBIGUOUS", ...baza, oczekiwana, liczba_trafien: w.liczba,
-      ...(sady.size === 1 ? { result: pozycja(host, docs[0], w.sady), dokumenty: docs.map((id) => pozycja(host, id, w.sady)) } : { kandydaci: docs.map((id) => pozycja(host, id, w.sady)) }),
+      ...(sady.size === 1 ? { result: pozycja(host, docs[0], w.sady, daty), dokumenty: docs.map((id) => pozycja(host, id, w.sady, daty)) } : { kandydaci: docs.map((id) => pozycja(host, id, w.sady, daty)) }),
       uwaga: NOTA, retrieved_at: new Date().toISOString(), confidence: "deterministic" });
   } catch (e) {
     // Portal urzędowy nie odpowiada → SAOS zastępczo (RZĄD 3), z linkiem do portalu, gdy SAOS go zna.
@@ -295,7 +308,7 @@ server.registerTool("sp_pobierz", {
     if (calosc.length < 40) return odp({ status: "NOT_FOUND", ...baza, url_orzeczenia: urlOrzeczenia(host, docId), uwaga: "Portal nie zwrócił treści orzeczenia." });
     const czesc = calosc.slice(offset, offset + PORCJA);
     return odp({ status: "FOUND", ...baza, confidence: "deterministic",
-      result: { ...pozycja(host, docId, nazwaSadu(docId) ? { [docId]: nazwaSadu(docId) } : {}),
+      result: { ...pozycja(host, docId, nazwaSadu(docId) ? { [docId]: nazwaSadu(docId) } : {}, { [docId]: dzien(metryka) }),
         ...(metryka ? { sklad: pola(metryka, "judge"), hasla: pola(metryka, "themePhrase"), podstawa_prawna: pola(metryka, "legalBasis") } : {}), tresc: czesc, tresc_offset: offset, tresc_dlugosc: calosc.length, tresc_kompletna: offset + czesc.length >= calosc.length },
       uwaga: NOTA, retrieved_at: new Date().toISOString() });
   } catch (e) { return odp(blad(e)); }
@@ -386,8 +399,9 @@ server.registerTool("sp_szukaj", {
       sprawdzone.push(zawieraFraze(t, fraza));
     }
     if (ids.length && sprawdzone.some(Boolean)) {
+      const daty = Object.fromEntries(await Promise.all(ids.map(async (id) => [id, dzien(await pobierz(`${INTERFEJS}/judgement/details?id=${encodeURIComponent(id)}`, "xml").catch(() => ""))])));
       return odp({ status: "AMBIGUOUS", ...baza, query_type: "wyszukiwanie", fraza, portal: new URL(host).hostname, metoda: w.metoda, liczba_trafien: w.liczba,
-        kandydaci: ids.map((id) => pozycja(host, id, w.sady)),
+        kandydaci: ids.map((id) => pozycja(host, id, w.sady, daty)),
         uwaga: "Kandydaci z Portalu Orzeczeń (źródło urzędowe) — przed powołaniem przeczytaj treść (sp_pobierz). " + NOTA,
         retrieved_at: new Date().toISOString() });
     }

@@ -50,6 +50,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o ochronie konkurencji i konsumentów — routing pracowniczo-konsumencki | Dz.U. 2025 poz. 1714 t.j. ze zm. | `mod-ustawa-ochrona-konkurencji-konsumentow-UOKiK` | ✅ aktywny / cross-domain |
 | Umowa RP–Ukraina o zabezpieczeniu społecznym (Kijów 18.05.2012) + porozumienie administracyjne | Dz.U. 2013 poz. 1373 (w mocy od 1.01.2014) ✅ [VER] RZĄD 1 2026-10-04i; porozumienie administracyjne Dz.U. 2013 poz. 1375; oświadczenie rządowe Dz.U. 2013 poz. 1374; ustawa ratyfikacyjna Dz.U. 2012 poz. 1378 | `mod-umowa-PL-UA-zabezpieczenie-spoleczne` | ✅ NOWY 2026-10-04i (F-231); treść Umowy odczytana ze skanu ELI, porozumienie administracyjne nieodczytane — fresh gate |
 | Umowa RP–Japonia o zabezpieczeniu społecznym (Tokio 15.04.2026) | ustawa ratyfikacyjna **Dz.U. 2026 poz. 1326** (ogł. 13.10.2026, w mocy 28.10.2026) ✅ [VER: ELI DU/2026/1326 text.pdf, RZĄD 1, 2026-10-20]; tekst Umowy — druk sejmowy nr 2810 (X kadencja) ✅ [VER: druk sejmowy nr 2810, tekst Umowy, RZĄD 1, 2026-10-20]; ⛔ Umowa nieogłoszona w Dz.U. i nieobowiązująca — wchodzi w życie 1. dnia 3. miesiąca po otrzymaniu późniejszej noty (art. 31) | `mod-umowa-PL-Japonia-zabezpieczenie-spoleczne` | ✅ NOWY 2026-10-20; temporal gate — przed zastosowaniem sprawdź w ELI ogłoszenie Umowy i oświadczenie rządowe |
+| Koordynacja zabezpieczenia społecznego w UE — rozp. (WE) 883/2004 i 987/2009, zm. (UE) 2026/2359 | EUR-Lex, wersje skonsolidowane na 1.11.2026; [OD 2028-11-02: 2026/2359] | `mod-UE-koordynacja-zabezpieczenia-883-2004-987-2009` | ✅ aktywny; decyzje Komisji Administracyjnej i TSUE — fresh gate |
 | KPA — sprawy administracyjne świadczeń | Dz.U. 2025 poz. 1691 t.j. ze zm. | DR-05 `mod-KPA-current-state-COV.md` + `mod-KPA-postepowanie-administracyjne` | 🔗 routing DR-05 |
 
 ### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
@@ -57,6 +58,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
 | Uczestnictwo pracowników w spółce po transgranicznym przekształceniu, połączeniu lub podziale | Dz.U. 2023 poz. 1784 (akt pierwotny, w życie 15.09.2023) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna` | 🟢 B; fresh gate |
+| Umorzenie należności ZUS powstałych przed 1.01.1999 | Dz.U. 2026 poz. 1476 (akt pierwotny, w życie 2027-05-01; zawiadomienia i oświadczenia od 2026-11-24) ✅ [VER] ELI 2027-01-02 | `mod-SUS-umorzenie-naleznosci-sprzed-1999` | 🟢 B; fresh gate (bieg 30 dni) |
 | Asystencja osobista osób z niepełnosprawnościami | Dz.U. 2026 poz. 1556 (akt pierwotny, w życie 10.12.2026, etapy z art. 133) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-asystencja-osobista` | 🟢 B; fresh gate (etapy wejścia w życie) |
 | Osoby starsze, koordynacja opieki długoterminowej, bon senioralny | Dz.U. 2026 poz. 986 (akt pierwotny, w życie 7.08.2026); program: Dz.U. 2026 poz. 1277 ✅ [VER] ELI 2026-12-02 | `mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny` | 🟢 B; fresh gate (kryterium dochodowe — M.P.) |
 | Kasy zapomogowo-pożyczkowe (KZP) | Dz.U. 2021 poz. 1666 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-kasy-zapomogowo-pozyczkowe` | 🟢 B |
@@ -80,7 +82,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2027-01-01 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2027-01-01 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2027-01-02 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2027-01-02 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -128,6 +130,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/1277 | — | — | 1 |
 | DU/2026/1362 | DU/2026/1742 (od 2027-01-18), DU/2026/1733 (od 2027-06-19), DU/2026/1752 (od 2027-09-22) | — | 1 |
 | DU/2026/1474 | DU/2026/1556 (od 2026-12-10), DU/2026/1752 (od 2027-09-22), DU/2026/1713 (od 2027-12-17), DU/2026/1605 (od 2028-01-01) | — | 14 |
+| DU/2026/1476 | — | — | 1 |
 | DU/2026/1484 | DU/2026/1542 (od 2027-01-01) | — | 1 |
 | DU/2026/1533 | DU/2026/1713 (od 2027-09-17) | — | 11 |
 | DU/2026/1556 | — | — | 1 |

@@ -459,3 +459,20 @@ import { kolizjeArtykulu, idArtykuluIndeksu, kluczTytulu } from "./isap-eli-mcp-
   assert.strictEqual(zmianaArtykuluZNoweli(N, "2", "2026-07-27", "Kodeks postępowania cywilnego"), null, "własny art. 2 to nie zmiana art. 2 k.p.c.");
   assert.strictEqual(zmianaArtykuluZNoweli(N, "5", "2026-07-27", "Kodeks postępowania cywilnego").artykul_noweli, "3");
   console.log("OK: własny artykuł noweli o numerze pytanego przepisu nie jest jego zmianą"); }
+
+{ const { uchylonaPodstawa } = await import("./isap-eli-mcp-server.js");
+  const akty = { "DU/2001/298": { inForce: "NOT_IN_FORCE", repealDate: "2018-02-01", title: "Ustawa o BOR" }, "DU/1990/1": { inForce: "IN_FORCE" } };
+  const pobierz = async (eli) => { if (!akty[eli]) throw new Error("ELI"); return akty[eli]; };
+  const rozp = (...id) => ({ type: "Rozporządzenie", references: { "Podstawa prawna": id.map((x) => ({ id: x })) } });
+  assert.strictEqual((await uchylonaPodstawa(rozp("DU/2001/298"), "2020-01-01", pobierz))?.[0].uchylona_od, "2018-02-01");
+  assert.strictEqual(await uchylonaPodstawa(rozp("DU/2001/298"), "2018-01-31", pobierz), null, "przed uchyleniem podstawy");
+  assert.strictEqual(await uchylonaPodstawa(rozp("DU/2001/298", "DU/1990/1"), "2020-01-01", pobierz), null, "jedna z podstaw obowiązuje");
+  assert.strictEqual(await uchylonaPodstawa(rozp("DU/2001/298", "DU/2000/9"), "2020-01-01", pobierz), null, "stan podstawy nieznany");
+  assert.strictEqual(await uchylonaPodstawa({ ...rozp("DU/2001/298"), type: "Ustawa" }, "2020-01-01", pobierz), null);
+  console.log("OK: rozporządzenie pod uchyloną ustawą nie uchodzi za obowiązujące"); }
+
+{ const { zwartyIndeks } = await import("./isap-eli-mcp-server.js");
+  assert.strictEqual(zwartyIndeks("na podstawie art. 77 5 § 2\nustawy, art. 237 11a § 1, art. 67 18 , art. 237 [3] § 2"), "na podstawie art. 77[5] § 2\nustawy, art. 237[11a] § 1, art. 67[18] , art. 237[3] § 2");
+  assert.strictEqual(zwartyIndeks("do 1000 m 3 oraz 0,5 m 3 /s; 15 m 2 ,"), "do 1000 m³ oraz 0,5 m³ /s; 15 m² ,");
+  for (const s of ["art. 9 1 stycznia", "20 m 40 m\n3 Droga", "art. 5, 6 i 7", "art. 5 3 ) x"]) assert.strictEqual(zwartyIndeks(s), s);
+  console.log("OK: indeks zapisany w PDF tylko ze spacją (art. innej ustawy, m³)"); }

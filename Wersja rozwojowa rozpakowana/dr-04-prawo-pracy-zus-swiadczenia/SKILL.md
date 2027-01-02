@@ -1,6 +1,6 @@
 ---
 name: dr-04-prawo-pracy-zus-swiadczenia
-version: "3.110"
+version: "3.112"
 description: "Prawo pracy, ZUS i świadczenia: KP, zatrudnienie, rozwiązanie stosunku pracy, ubezpieczenia społeczne, emerytury, renty, KRUS, PFRON i pomoc społeczna."
 dependencies:
   requires:
@@ -104,7 +104,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   prawo-polskie-v2/krajowe/shared/mod-niewidomy-prawa-prawne.md, prawo-polskie-v2/krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (57 łącznie — ✓ 57 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
+## Moduły (59 łącznie — ✓ 59 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
 
   [✓] OK    mod-KP-current-state-COV
   [✓] OK    mod-SUS-current-state-COV
@@ -169,6 +169,10 @@ AUDIT-JOURNAL.md`.
                art. 28; NIE jest to koordynacja unijna ani mały ruch graniczny)
   [✓] NOWY  mod-umowa-PL-Japonia-zabezpieczenie-spoleczne
               (Tokio 15.04.2026; ratyfikacja Dz.U. 2026 poz. 1326; ⛔ NIE obowiązuje do wejścia w życie z art. 31 i ogłoszenia w Dz.U.)
+  [✓] NOWY  mod-UE-koordynacja-zabezpieczenia-883-2004-987-2009
+              (koordynacja UE: które państwo ubezpiecza, delegowanie, A1,
+               praca w kilku państwach, bezrobocie, świadczenia rodzinne;
+               etapy rozp. 2026/2359: 1.11.2026 i 2.11.2028)
   [✓] NOWY  mod-ustawa-karta-nauczyciela-pracownicze
               (dodany 2026-07-27, domyka F-19 z WARN-OTWARTE.md: brak
                treści pracowniczej Karty Nauczyciela — wynagrodzenie
@@ -339,6 +343,8 @@ AUDIT-JOURNAL.md`.
   [✓] OK    mod-ustawa-swiadczenie-wspierajace-WZON
   [✓] NOWY  mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna
               (uczestnictwo pracowników w spółce transgranicznej Dz.U. 2023 poz. 1784: SZN, porozumienie, zasady standardowe, ochrona przedstawicieli)
+  [✓] NOWY  mod-SUS-umorzenie-naleznosci-sprzed-1999
+              (umorzenie z mocy prawa składek ZUS, FP i FGŚP sprzed 1.01.1999, Dz.U. 2026 poz. 1476; oświadczenie o odstąpieniu — 30 dni od zawiadomienia, termin nieprzywracalny)
   [✓] NOWY  mod-ustawa-asystencja-osobista
               (asystencja osobista Dz.U. 2026 poz. 1556: 13–65 lat, 20–240 h/mies., decyzja wojewódzkiego zespołu, realizator powiat; etapy z art. 133)
   [✓] NOWY  mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny

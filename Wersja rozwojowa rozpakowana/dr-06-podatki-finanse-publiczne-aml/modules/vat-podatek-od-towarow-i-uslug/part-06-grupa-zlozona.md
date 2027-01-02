@@ -280,3 +280,6 @@ pozostają świadomie nawigacyjne.
 
 ---
 
+## WYMIANA DANYCH VAT W UE — ETAPY
+
+Rozporządzenie (UE) 2025/517 zmienia rozp. 904/2010 (współpraca administracyjna) wraz z dyrektywą (UE) 2025/516 („VAT w epoce cyfrowej"): kolejne części stosuje się od 1.07.2028, 1.07.2029, 1.07.2030 i 1.07.2032 (EUR-Lex/Cellar, odczyt 2027-01-02). Obowiązki podatnika wynikają z ustawy o VAT po wdrożeniu dyrektywy, nie z tego rozporządzenia.

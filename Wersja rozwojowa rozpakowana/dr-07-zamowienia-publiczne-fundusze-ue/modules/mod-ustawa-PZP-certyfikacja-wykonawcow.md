@@ -32,8 +32,8 @@ Certyfikacja wykonawców zamówień publicznych jako dobrowolny instrument potwi
 CERTYFIKACJA potwierdza (art. 3 ustawy), w zakresie wskazanym przez wykonawcę:
   □ niepodleganie wykluczeniu — art. 108 ust. 1 pkt 1–5 PZP, opcjonalnie wybrane podstawy
     z art. 108 ust. 2 i art. 109 ust. 1 pkt 1–5, 7–10 PZP (art. 4)
-  □ zdolność do należytego wykonania zamówienia — art. 112 ust. 2 PZP (art. 5); do upływu 4 lat od
-    ogłoszenia ustawy (11.09.2025) nie obejmuje kwalifikacji zawodowych i doświadczenia przy
+  □ zdolność do należytego wykonania zamówienia — art. 112 ust. 2 PZP (art. 5); do 11.09.2029
+    (4 lata od ogłoszenia; poziomy zdolności z art. 5 ust. 3 pkt 2 i ust. 5 od 2029-09-12 — art. 42 pkt 1) nie obejmuje kwalifikacji zawodowych i doświadczenia przy
     dostawach i usługach — certyfikatu w tym zakresie nie składa się (art. 40, art. 41 ust. 2);
     przy robotach — tylko poziomy z rozporządzenia Dz.U. 2026 poz. 1393 (od 2027-01-01)
 NIE DOTYCZY: zamówienia w dziedzinach obronności i bezpieczeństwa (art. 1 ust. 3); postępowania

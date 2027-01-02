@@ -1,5 +1,6 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.80 (2027-01-02): Atak na regulamin: kontrola gotowego regulaminu w dziewięciu obszarach z rejestrem ataków i ponowną kontrolą po poprawkach; podstawy polskie i unijne w osobnym module
 - 1.79 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
 - 1.78 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
 - 1.77 (2026-12-27): korekta umowy IT: odesłanie do dokładnej polskiej sekcji; w pakiecie Rwandy wpis BRAK opracowania

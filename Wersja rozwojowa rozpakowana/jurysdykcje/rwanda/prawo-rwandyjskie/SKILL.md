@@ -1,13 +1,14 @@
 ---
 name: prawo-rwandyjskie
-version: "1.10"
+version: "1.11"
 type: domain-router
 description: "Fasada routingu prawa Rwandy: wybiera jedną z dziedzin RW-01–RW-16 i przekazuje sprawę do jej modułów; źródło: Official Gazette (amategeko.gov.rw)."
 dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.10 (2026-12-30): Rwanda: klucz pisma-zadania-uboczne (lista żądań w pozwie o zapłatę); korekta: odsetki należą się także bez stopy w umowie (UM art. 144, RCOMA 0148/11/CS); wyszukiwarka adwokatów czytana po nazwisku
+  Wersja bieżąca: 1.11 (2027-01-02): Atak na regulamin: kontrola gotowego regulaminu w dziewięciu obszarach z rejestrem ataków i ponowną kontrolą po poprawkach; podstawy polskie i unijne w osobnym module
+  1.10 (2026-12-30): Rwanda: klucz pisma-zadania-uboczne (lista żądań w pozwie o zapłatę); korekta: odsetki należą się także bez stopy w umowie (UM art. 144, RCOMA 0148/11/CS); wyszukiwarka adwokatów czytana po nazwisku
   1.9 (2026-12-30): Sekcja „Kwoty ogłaszane okresowo” w odpowiedniku rwandyjskim (NIE DOTYCZY)
   1.8 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
   1.7 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego

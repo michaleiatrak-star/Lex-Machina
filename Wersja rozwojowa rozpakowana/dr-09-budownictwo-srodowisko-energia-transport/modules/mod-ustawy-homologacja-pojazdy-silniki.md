@@ -33,3 +33,11 @@ source_policy: "RZĄD 1 only"
 ## 3. Powiązania
 
 Rejestracja pojazdów — `mod-PRD-rejestracja-pojazdow`; nadzór rynku i bezpieczeństwo produktów — `mod-ustawa-ogolne-bezpieczenstwo-produktow` (DR-02).
+
+## Zmiany unijne z datą
+
+Emisje — rozp. (UE) 2024/1257 („Euro 7"): od 29.11.2026 nowe typy pojazdów M1 i N1; [OD 2027-11-29: 2024/1257] wszystkie nowe pojazdy M1 i N1 (bez zgodności brak rejestracji, art. 10 ust. 5); [OD 2028-05-29: 2024/1257] nowe typy M2, M3, N2, N3, O3, O4 i od 29.05.2029 wszystkie nowe; drobni producenci od 1.07.2030 i 1.07.2031.
+
+[OD 2028-01-29: 2025/14] homologacja UE maszyn mobilnych poruszających się po drogach publicznych — rozp. (UE) 2025/14; do tego dnia równolegle przepisy krajowe.
+
+[OD 2028-09-01: 2026/1738] rozporządzenie (UE) 2026/1738 o obiegu zamkniętym pojazdów zastępuje dyrektywy 2000/53/WE (pojazdy wycofane z eksploatacji) i 2005/64/WE (przydatność do recyklingu przy homologacji) (EUR-Lex/Cellar, odczyt 2027-01-02). Przepisy uchylane mogą mieć własne daty końcowe — sprawdź artykuł końcowy.

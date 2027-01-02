@@ -1,5 +1,6 @@
 # CHANGELOG — dr-15-compliance-iso-governance-audyt
 
+- 3.50 (2027-01-02): Prawo UE: koordynacja zabezpieczenia społecznego, zmiany 2026–2030 z datami (RODO 2026/2835, cło od małych przesyłek, CLP, kosmetyki, rolnictwo, azyl), kalendarz zmian aktów UE
 - 3.49 (2027-01-01): Stan prawny na 1.01.2027: zmiany, które weszły w życie, opisane jako obowiązujące; nowe akty 2026/1804, 1809, 1814 z przepisami przejściowymi (ELI 2027-01-01)
 - 3.48 (2026-12-30): Przeglad ELI 2026-12-30: 2026/1785, 1790, 1791, 1797, 1799, 1801 (SIGIIF, CRBR, progi ESG, zabytki od 2028); UPol 2026/1781; daty zmian z obu zrodel ELI
 - 3.47 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)

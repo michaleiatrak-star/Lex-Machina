@@ -1,6 +1,7 @@
 # CHANGELOG — dr-01-ustroj-konstytucyjny-i-zrodla-prawa
 
 
+- 3.52 (2027-01-02): Zmiany prawa od 1.01.2027: umorzenie należności ZUS sprzed 1999 r. (Dz.U. 2026 poz. 1476), Karta Rodziny Mundurowej, KSeF, OKI, KPC art. 477[14], daty etapów nowych ustaw; kalendarz wejść w życie i kwoty okresowe (W-11, T62)
 - 3.51 (2027-01-01): Stan prawny na 1.01.2027: zmiany, które weszły w życie, opisane jako obowiązujące; nowe akty 2026/1804, 1809, 1814 z przepisami przejściowymi (ELI 2027-01-01)
 - 3.50 (2026-12-30): Przeglad ELI 2026-12-30: 2026/1785, 1790, 1791, 1797, 1799, 1801 (SIGIIF, CRBR, progi ESG, zabytki od 2028); UPol 2026/1781; daty zmian z obu zrodel ELI
 - 3.49 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)

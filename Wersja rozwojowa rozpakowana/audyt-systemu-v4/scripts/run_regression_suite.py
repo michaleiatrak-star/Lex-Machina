@@ -156,6 +156,9 @@ def main():
         ("T18", "T18 KRYTYCZNY — spójność map pokrycia i routingu", "check_coverage_coherence.py", [str(root)]),
         ("T19", "T19 KRYTYCZNY — F-108: 52/52 inventory, 52/52 COV, 0 FULL i metryki", "test_f108_consistency.py", repo_args),
         ("T19b", "T19b — F-108/46: stawki, rejestr 52/52, propagacja, mutacje", "test_f108_trade.py", repo_args),
+        # 2027-01-02: dotąd poza zestawem („po przeliczeniu sum”), więc lokalnie zielono, a CI padało na T21.
+        # Sumy przelicza teraz repack_development_archives.py, uruchamiany przed każdym pełnym przebiegiem.
+        ("T21", "T21 KRYTYCZNY — CHECKSUMS.sha256: komplet i zgodność", "check_checksums.py", [str(root)]),
         ("T22", "T22 KRYTYCZNY — samo-rejestracja frontmatteru", "check_frontmatter_rejestracja.py", [str(root)]),
         # F-189 (2026-09-16): T28 i T29 są offline i deterministyczne. SKRYPTY-RECZNE
         # deklarował T28 jako „wchodzi do orkiestratora", ale nie był wołany — 20 FAIL
@@ -218,6 +221,11 @@ def main():
         ("T60", "T60 WYSOKI — każdy t.j. po teście różnicowym artykułów", "roznice_artykulow.py", ["--sprawdz", "--root", str(root)]),
         # 2026-12-23: pakiety prawa innych krajów (jurysdykcje/<kraj>), offline.
         ("T61", "T61 WYSOKI — pakiety innych krajów: fasada, klucze, moduły, odwołania", "check_jurysdykcje_krajow.py", [str(root)]),
+        # 2027-01-02: daty wejścia w życie nowych aktów i kwoty ogłaszane okresowo (W-11).
+        ("T62", "T62 WYSOKI — daty wejścia w życie, nowe akty, rytm obwieszczeń (unittest, offline)", "test_wejscia_w_zycie.py", []),
+        ("T62r", "T62r WYSOKI — nowe akty i kwoty wprowadzone do modułów na dzień rejestru", "wejscia_w_zycie.py", ["--sprawdz", "--root", str(root)]),
+        ("T63", "T63 WYSOKI — zmiany prawa UE: rozpoznanie powołań, znaleziska, kalendarz (unittest, offline)", "test_wejscia_ue.py", []),
+        ("T63r", "T63r WYSOKI — zmiany aktów UE wprowadzone do modułów na dzień rejestru", "wejscia_ue.py", ["--sprawdz", "--root", str(root)]),
         ("MOCK", "MOCK — self-test sync_dzu_eli wobec lokalnego mock-ELI", "mock_eli_server_test.py", []),
     ]:
         sekcja(label)
@@ -242,13 +250,13 @@ def main():
     # 2026-10-11 (AUDYT-2026-10-11b, zewnętrzne code review — „CI uruchamia garstkę, część nie
     # potrafi się nie udać”): blokerem jest każdy test deterministyczny i offline; wcześniej
     # KRYTYCZNE T14, T17, T42 i WYSOKIE T47 były zielone bez względu na wynik. Poza blokerami
-    # zostają: T3 i T8 (heurystyki, wymagają osądu) i T15 (sieć: ELI Sejmu). T33 usunięty (6.251):
+    # zostają: T3 i T8 (heurystyki, wymagają osądu), T62r (nowy akt z Dziennika Ustaw czeka na odczyt) i T15 (sieć: ELI Sejmu). T33 usunięty (6.251):
     # był pustym sukcesem, kontrolę paczek pełni T34 (także `--archiwa` dla wydań sesji). T50 blokuje
     # od migracji E3 (treść krajowa tylko przez klucze JUR:). Każdy bloker ma mutację w T49
     # poza T19b (własne mutacje w pamięci) i T30 (wymaga historii dziennika).
     BLOCKERY = ("T1", "T2", "T6_T7", "T9", "T11", "T12", "T13", "T14", "T17", "T18", "T19", "T19b",
-                "T22", "T23", "T28", "T29", "T30", "T32", "T34", "T35", "T36", "T38", "T39", "T40",
-                "T41", "T42", "T43", "T44", "T45", "T46", "T47", "T48", "T49", "T50", "T51", "T52", "T53", "T54", "T59", "T59r", "T60", "T61", "MOCK")
+                "T21", "T22", "T23", "T28", "T29", "T30", "T32", "T34", "T35", "T36", "T38", "T39", "T40",
+                "T41", "T42", "T43", "T44", "T45", "T46", "T47", "T48", "T49", "T50", "T51", "T52", "T53", "T54", "T59", "T59r", "T60", "T61", "T62", "MOCK")
     critical_fail = False
     for key, code in results.items():
         if code == "MANUAL":

@@ -100,6 +100,24 @@ Roszczenie odszkodowawcze oceniaj łącznie z KC (szkoda, związek przyczynowy,
 zadośćuczynienie/renta) i aktualnym orzecznictwem. Ten moduł nie zastępuje
 modułu KC ani analizy wysokości szkody.
 
+## 5a. Szkoda w pojeździe z OC sprawcy — co obejmuje odszkodowanie (uchwały SN)
+
+Sentencje odczytane z bazy sn.pl 2027-01-02. Przed powołaniem w piśmie sprawdź kartę orzeczenia ponownie.
+
+| Pytanie | Uchwała SN | Rozstrzygnięcie |
+|---|---|---|
+| naprawa wykonana albo zlecona | 7 sędziów, 8.05.2024, III CZP 142/22, pkt 1 | odszkodowanie odpowiada tym kosztom, chyba że w danych okolicznościach są oczywiście nieuzasadnione; nie zależy od ulg i rabatów u podmiotów współpracujących z ubezpieczycielem |
+| naprawy jeszcze nie wykonano ani nie zlecono | jw., pkt 2 | przeciętne koszty naprawy na lokalnym rynku, z uwzględnieniem ulg i rabatów możliwych do uzyskania przez poszkodowanego, chyba że sprzeciwia się temu jego uzasadniony interes |
+| naprawa stała się niemożliwa (w szczególności pojazd zbyto lub naprawiono) | 7 sędziów, 11.09.2024, III CZP 65/23 | nie jest uzasadnione ustalanie odszkodowania jako hipotetycznych kosztów naprawy |
+| ceny | 13.06.2003, III CZP 32/03 | niezbędne i ekonomicznie uzasadnione koszty naprawy według cen na lokalnym rynku |
+| części nowe, „amortyzacja” | 7 sędziów, 12.04.2012, III CZP 80/11 | celowe i ekonomicznie uzasadnione koszty nowych części; obniżka tylko, gdy ubezpieczyciel wykaże wzrost wartości pojazdu |
+| VAT | 15.11.2001, III CZP 68/01 | poszkodowany niebędący podatnikiem VAT: odszkodowanie ustalone według cen części i usług obejmuje VAT |
+| prywatna kalkulacja lub opinia | 18.05.2004, III CZP 24/04 | koszt może wchodzić w skład odszkodowania, stosownie do okoliczności sprawy |
+
+Najpierw ustal stan pojazdu: naprawiony, zlecony do naprawy, nienaprawiony czy zbyty. Od tego zależy, która uchwała
+ma zastosowanie; uchwała z pkt 2 działa także przeciw poszkodowanemu, więc pismo wskazuje, dlaczego rabat nie był dla
+niego realnie dostępny albo dlaczego sprzeciwia mu się jego uzasadniony interes.
+
 ## 6. Rolnicy i budynki rolnicze — Rozdziały 3–4
 
 - art. 44: obowiązek zawarcia OC rolników z tytułu posiadania gospodarstwa;

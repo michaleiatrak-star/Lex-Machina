@@ -1,6 +1,6 @@
 ---
 name: analizator-umow-v1
-version: "1.79"
+version: "1.80"
 type: executive-umowy
 status: production
 description: "Analiza, redakcja, negocjacje i generowanie umów oraz dokumentów korporacyjnych, HR i RODO: ryzyka klauzul, B2B/B2C, praca, najem, IT/SaaS, IP, founders, finansowanie i PZP."
@@ -385,6 +385,7 @@ pliku) obowiązują generowanie identycznie jak analizę — bez wyjątku.
 |---|---|---|
 | *„czy mogę to podpisać"*, *„szybki rzut oka"*, *„triage"* | `workflows/triage-szybki.md` | Szybszy filtr 🟢/🟡/🔴 PRZED decyzją o głębokości F.1/F.1-LITE/F.2 (FAZA 0) — nie zastępuje ich, poprzedza |
 | *„ocena drugiej strony"*, *„co mogą zarzucić"*, *„devil's advocate"*, *„red team"* | `workflows/ocena-drugiej-strony.md` | Komplementarny do Modułu D (audyt ryzyk z perspektywy KLIENTA) — ten patrzy z perspektywy OPONENTA |
+| *„zaatakuj regulamin"*, *„czy ten regulamin się obroni"*, *„co zarzuci UOKiK"*, *„red team regulaminu"*, *„regulamin a polityka prywatności"* | `workflows/atak-na-regulamin.md` (+ `JUR:umowy-atak-na-regulamin-podstawy`) | Gotowy regulamin, OWU lub cennik; `ocena-drugiej-strony.md` zostaje dla umów negocjowanych. Przy haśle „red team" decyduje rodzaj dokumentu |
 | *„popraw § X"*, wklejony fragment do korekty, przerwanie szerszego workflow dla jednej poprawki | `workflows/popraw-fragment.md` | Ustandaryzowana wersja Trybu 4 (UZUPEŁNIENIE) z E.1 `mod-core-checklist.md` dla POJEDYNCZEGO fragmentu |
 | *„popraw tę umowę"*, *„skoryguj umowę w interesie…"*, *„nanieś poprawki i daj pełny tekst"* | `workflows/korekta-umowy.md` | TRYB 2 dla CAŁEJ umowy: pełny czysty tekst i osobny wewnętrzny wykaz zmian; CAL-GATE przed redakcją |
 

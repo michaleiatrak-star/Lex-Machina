@@ -6,6 +6,11 @@ on:
     branches:
       - codex/f138-current-state-cleanup-2026-08-28
 
+# Nowy commit w tym samym PR kończy sprawdzanie poprzedniego: stare przebiegi stały w kolejce (2027-01-02).
+concurrency:
+  group: f138-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 

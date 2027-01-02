@@ -55,3 +55,7 @@ SDS:          Karta charakterystyki (Safety Data Sheet) - w odpowiednich przypad
 isap_tekst / ELI: https://api.sejm.gov.pl/eli/acts/DU/2026/1502/text.pdf
 web_search: "Rozp. UE 528/2012 BPR biocidal products ECHA lista 2025"
 ```
+
+## Ochrona danych z wniosków (rozp. 528/2012)
+
+Art. 60 ust. 1 i art. 95 ust. 5 w brzmieniu rozp. (UE) 2026/1165 (w życie 15.06.2026): ochrona danych dla dawnych substancji czynnych przedłużona do **31.12.2030**; za korzystanie z danych w okresie 1.01–15.06.2026 przewidziano rekompensatę (EUR-Lex/Cellar, odczyt 2027-01-02). Przed powołaniem się na cudzy pakiet danych sprawdź oba terminy.

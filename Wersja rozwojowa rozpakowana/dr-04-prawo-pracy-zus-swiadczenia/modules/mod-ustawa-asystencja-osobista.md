@@ -12,7 +12,7 @@ source_policy: "RZĄD 1 only"
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2026/1556 (2026-12-02).
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
-**Wejście w życie etapami (art. 133):** całość po 14 dniach od ogłoszenia (10.12.2026); system do przyznawania prawa (art. 6 ust. 1 pkt 1, art. 8 ust. 2–5) po 12 miesiącach; system obsługi realizacji (art. 6 ust. 1 pkt 2, art. 7 ust. 2–7) po 14 miesiącach; realizator — powiat (art. 59–68) i art. 99 — od pierwszego dnia miesiąca po upływie 5 miesięcy od ogłoszenia. Przed udzieleniem informacji o możliwości złożenia wniosku sprawdź przepisy przejściowe (rozdział 16, art. 119 i nast.). Wniosek i prawo do asystencji (art. 120): co najmniej 90 pkt — od 1.12.2027 i 1.04.2028; 85 pkt — od 1.05.2028 i 1.09.2028; 80 pkt — od 1.09.2028 i 1.01.2029; osoby w wieku 13–18 lat oraz przebywające w podmiotach z art. 51 ust. 1 — od 1.05.2029 i 1.01.2030.
+**Wejście w życie etapami (art. 133):** całość po 14 dniach od ogłoszenia (10.12.2026); system do przyznawania prawa (art. 6 ust. 1 pkt 1, art. 8 ust. 2–5) od 2027-11-26; system obsługi realizacji (art. 6 ust. 1 pkt 2, art. 7 ust. 2–7) od 2028-01-26; realizator — powiat (art. 59–68) i art. 99 — od 2027-05-01. Przed udzieleniem informacji o możliwości złożenia wniosku sprawdź przepisy przejściowe (rozdział 16, art. 119 i nast.). Wniosek i prawo do asystencji (art. 120): co najmniej 90 pkt — od 1.12.2027 i 1.04.2028; 85 pkt — od 1.05.2028 i 1.09.2028; 80 pkt — od 1.09.2028 i 1.01.2029; osoby w wieku 13–18 lat oraz przebywające w podmiotach z art. 51 ust. 1 — od 1.05.2029 i 1.01.2030.
 
 ## 1. Kto (art. 3)
 

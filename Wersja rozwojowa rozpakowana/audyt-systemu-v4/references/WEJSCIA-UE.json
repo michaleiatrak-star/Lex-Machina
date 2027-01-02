@@ -1,0 +1,1775 @@
+{
+ "stan": "2027-01-02",
+ "od": "2026-01-01",
+ "akty": {
+  "32017R0745": {
+   "data": "2017-04-05",
+   "wejscie": [
+    "2027-05-26"
+   ],
+   "zmienia": [
+    "32002R0178",
+    "32009R1223"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG (Tekst mający znaczenie dla EOG. )"
+  },
+  "32019R0817": {
+   "data": "2019-05-20",
+   "wejscie": [
+    "2026-12-14"
+   ],
+   "zmienia": [
+    "32016R0399",
+    "32017R2226"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2019/817 z dnia 20 maja 2019 r. w sprawie ustanowienia ram interoperacyjności systemów informacyjnych UE w obszarze granic i polityki wizowej oraz zmieniające rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726, (UE) 2018/1861 oraz decyzje Rady 2004/512/WE i 2008/633/WSiSW"
+  },
+  "32022R2399": {
+   "data": "2022-11-23",
+   "wejscie": [
+    "2031-12-13"
+   ],
+   "zmienia": [
+    "32013R0952"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2022/2399 z dnia 23 listopada 2022 r. ustanawiające unijne środowisko jednego okienka w dziedzinie ceł oraz zmieniające rozporządzenie (UE) nr 952/2013"
+  },
+  "32023R1115": {
+   "data": "2023-05-31",
+   "wejscie": [
+    "2026-12-30",
+    "2027-06-30"
+   ],
+   "zmienia": [],
+   "uchyla": [
+    "32010R0995"
+   ],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/1115 z dnia 31 maja 2023 r. w sprawie udostępniania na rynku unijnym i wywozu z Unii niektórych towarów i produktów związanych z wylesianiem i degradacją lasów oraz uchylenia rozporządzenia (UE) nr 995/2010 (Tekst mający znaczenie dla EOG)"
+  },
+  "32023R1542": {
+   "data": "2023-07-12",
+   "wejscie": [
+    "2027-02-18"
+   ],
+   "zmienia": [
+    "32019R1020"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/1542 z dnia 12 lipca 2023 r. w sprawie baterii i zużytych baterii, zmieniające dyrektywę 2008/98/WE i rozporządzenie (UE) 2019/1020 oraz uchylające dyrektywę 2006/66/WE (Tekst mający znaczenie dla EOG)"
+  },
+  "32023R2197": {
+   "data": "2023-07-10",
+   "wejscie": [
+    "2026-11-09"
+   ],
+   "zmienia": [
+    "32017R0745"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2023/2197 z dnia 10 lipca 2023 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/745 w odniesieniu do przydzielania niepowtarzalnych kodów identyfikacyjnych wyrobów do soczewek kontaktowych"
+  },
+  "32024R0249": {
+   "data": "2023-11-30",
+   "wejscie": [
+    "2027-03-01"
+   ],
+   "zmienia": [
+    "32015R2446"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2024/249 z dnia 30 listopada 2023 r. zmieniające rozporządzenie delegowane (UE) 2015/2446 w odniesieniu do wspólnych wymogów dotyczących danych do celów wymiany i przechowywania niektórych informacji na mocy przepisów prawa celnego"
+  },
+  "32024R0250": {
+   "data": "2024-01-10",
+   "wejscie": [
+    "2027-03-01"
+   ],
+   "zmienia": [
+    "32015R2447"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2024/250 z dnia 10 stycznia 2024 r. zmieniające rozporządzenie wykonawcze (UE) 2015/2447 w odniesieniu do formatów i kodów na potrzeby wspólnych wymogów dotyczących danych do celów wymiany i przechowywania niektórych informacji na mocy przepisów prawa celnego"
+  },
+  "32024R0982": {
+   "data": "2024-03-13",
+   "wejscie": [
+    "2026-12-09"
+   ],
+   "zmienia": [
+    "32019R0817"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/982 z dnia 13 marca 2024 r. w sprawie zautomatyzowanego przeszukania danych i zautomatyzowanej wymiany danych na potrzeby współpracy policyjnej oraz zmieniające decyzje Rady 2008/615/WSiSW i 2008/616/WSiSW oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1726, (UE) 2019/817 i (UE) 2019/818 (rozporządzenie Prüm II)"
+  },
+  "32024R1071": {
+   "data": "2024-04-12",
+   "wejscie": [
+    "2027-12-01"
+   ],
+   "zmienia": [
+    "32015R2447"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2024/1071 z dnia 12 kwietnia 2024 r. zmieniające rozporządzenie wykonawcze (UE) 2015/2447 w odniesieniu do decyzji w sprawie wiążącej informacji w zakresie ustalania wartości celnej oraz wprowadzające teleinformatyczny system dla wiążących informacji o pochodzeniu i o wartości"
+  },
+  "32024R1072": {
+   "data": "2024-01-25",
+   "wejscie": [
+    "2027-12-01"
+   ],
+   "zmienia": [
+    "32015R2446"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2024/1072 z dnia 25 stycznia 2024 r. zmieniające rozporządzenie delegowane (UE) 2015/2446 w odniesieniu do decyzji w sprawie wiążącej informacji w zakresie ustalania wartości celnej oraz decyzji w sprawie wiążącej informacji o pochodzeniu"
+  },
+  "32024R1252": {
+   "data": "2024-04-11",
+   "wejscie": [
+    "2029-05-24"
+   ],
+   "zmienia": [
+    "32018R0858",
+    "32019R1020"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/1252 z dnia 11 kwietnia 2024 r. w sprawie ustanowienia ram na potrzeby zapewnienia bezpiecznych i zrównoważonych dostaw surowców krytycznych oraz zmiany rozporządzeń (UE) nr 168/2013, (UE) 2018/858, (UE) 2018/1724 i (UE) 2019/1020 (Tekst mający znaczenie dla EOG)"
+  },
+  "32024R1257": {
+   "data": "2024-04-24",
+   "wejscie": [
+    "2026-11-29",
+    "2027-11-29",
+    "2028-05-29",
+    "2028-07-01",
+    "2029-05-29",
+    "2030-04-01",
+    "2030-07-01",
+    "2031-07-01",
+    "2032-04-01"
+   ],
+   "zmienia": [
+    "32018R0858"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/1257 z dnia 24 kwietnia 2024 r. w sprawie homologacji typu pojazdów silnikowych i silników oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do takich pojazdów, w odniesieniu do emisji i trwałości akumulatora (Euro 7), zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/858 oraz uchylające rozporzą"
+  },
+  "32024R1689": {
+   "data": "2024-06-13",
+   "wejscie": [
+    "2027-08-02"
+   ],
+   "zmienia": [
+    "32013R0167",
+    "32018R0858"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/1689 z dnia 13 czerwca 2024 r. w sprawie ustanowienia zharmonizowanych przepisów dotyczących sztucznej inteligencji oraz zmiany rozporządzeń (WE) nr 300/2008, (UE) nr 167/2013, (UE) nr 168/2013, (UE) 2018/858, (UE) 2018/1139 i (UE) 2019/2144 oraz dyrektyw 2014/90/UE, (UE) 2016/797 i (UE) 2020/1828 (akt w sprawie sztucznej inteligencji) (Teks"
+  },
+  "32024R2847": {
+   "data": "2024-10-23",
+   "wejscie": [
+    "2027-12-11"
+   ],
+   "zmienia": [
+    "32019R1020"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/2847 z dnia 23 października 2024 r. w sprawie horyzontalnych wymagań w zakresie cyberbezpieczeństwa w odniesieniu do produktów z elementami cyfrowymi oraz w sprawie zmiany rozporządzeń (UE) nr 168/2013 i (UE) 2019/1020 i dyrektywy (UE) 2020/1828 (akt o cyberodporności) (Tekst mający znaczenie dla EOG)"
+  },
+  "32024R2865": {
+   "data": "2024-10-23",
+   "wejscie": [
+    "2027-01-01",
+    "2028-01-01"
+   ],
+   "zmienia": [
+    "32008R1272"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/2865 z dnia 23 października 2024 r. w sprawie zmiany rozporządzenia (WE) nr 1272/2008 w sprawie klasyfikacji, oznakowania i pakowania substancji i mieszanin (Tekst mający znaczenie dla EOG)"
+  },
+  "32024R3015": {
+   "data": "2024-11-27",
+   "wejscie": [
+    "2027-12-14"
+   ],
+   "zmienia": [
+    "32019L1937"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/3015 z dnia 27 listopada 2024 r. w sprawie zakazu produktów wytwarzanych z wykorzystaniem pracy przymusowej na rynku unijnym i zmiany dyrektywy (UE) 2019/1937 (Tekst mający znaczenie dla EOG)"
+  },
+  "32025L0001": {
+   "data": "2024-11-27",
+   "wejscie": [
+    "2027-01-30"
+   ],
+   "zmienia": [
+    "32017R1129"
+   ],
+   "uchyla": [],
+   "tytul": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2025/1 z dnia 27 listopada 2024 r. w sprawie ustanowienia ram na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do zakładów ubezpieczeń i zakładów reasekuracji oraz zmieniająca dyrektywy 2002/47/WE, 2004/25/WE, 2007/36/WE, 2014/59/UE i (UE) 2017/1132 oraz rozporządzenia (UE) nr 1094/2010, (UE) "
+  },
+  "32025R0014": {
+   "data": "2024-12-19",
+   "wejscie": [
+    "2028-01-29"
+   ],
+   "zmienia": [
+    "32019R1020"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2025/14 z dnia 19 grudnia 2024 r. w sprawie homologacji i nadzoru rynku maszyn mobilnych nieprzeznaczonych do ruchu drogowego poruszających się po drogach publicznych oraz w sprawie zmiany rozporządzenia (UE) 2019/1020 (Tekst mający znaczenie dla EOG)"
+  },
+  "32025R0040": {
+   "data": "2024-12-19",
+   "wejscie": [
+    "2029-02-12"
+   ],
+   "zmienia": [
+    "32019L0904",
+    "32019R1020"
+   ],
+   "uchyla": [
+    "31994L0062"
+   ],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2025/40 z dnia 19 grudnia 2024 r. w sprawie opakowań i odpadów opakowaniowych, zmiany rozporządzenia (UE) 2019/1020 i dyrektywy (UE) 2019/904 oraz uchylenia dyrektywy 94/62/WE (Tekst mający znaczenie dla EOG)"
+  },
+  "32025R0327": {
+   "data": "2025-02-11",
+   "wejscie": [
+    "2027-03-26",
+    "2029-03-26",
+    "2031-03-26",
+    "2035-03-26"
+   ],
+   "zmienia": [
+    "32024R2847"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2025/327 z dnia 11 lutego 2025 r. w sprawie europejskiej przestrzeni danych dotyczących zdrowia oraz zmiany dyrektywy 2011/24/UE i rozporządzenia (UE) 2024/2847 (Tekst mający znaczenie dla EOG)"
+  },
+  "32025R0428": {
+   "data": "2025-02-18",
+   "wejscie": [
+    "2031-07-01",
+    "2032-07-01"
+   ],
+   "zmienia": [
+    "32011R0282"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2025/428 z dnia 18 lutego 2025 r. w sprawie zmiany rozporządzenia wykonawczego (UE) nr 282/2011 w odniesieniu do elektronicznego świadectwa zwolnienia z podatku od wartości dodanej"
+  },
+  "32025R0517": {
+   "data": "2025-03-11",
+   "wejscie": [
+    "2028-07-01",
+    "2029-07-01",
+    "2030-07-01",
+    "2032-07-01"
+   ],
+   "zmienia": [
+    "32010R0904"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2025/517 z dnia 11 marca 2025 r. zmieniające rozporządzenie (UE) nr 904/2010 w odniesieniu do ustaleń dotyczących współpracy administracyjnej w dziedzinie VAT niezbędnych w epoce cyfrowej"
+  },
+  "32025R0518": {
+   "data": "2025-03-11",
+   "wejscie": [
+    "2028-07-01"
+   ],
+   "zmienia": [
+    "32011R0282"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2025/518 z dnia 11 marca 2025 r. zmieniające rozporządzenie wykonawcze (UE) nr 282/2011 w odniesieniu do wymogów informacyjnych dotyczących niektórych procedur VAT"
+  },
+  "32025R0666": {
+   "data": "2025-04-04",
+   "wejscie": [
+    "2027-04-27"
+   ],
+   "zmienia": [
+    "32008R1333"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2025/666 z dnia 4 kwietnia 2025 r. zmieniające załącznik II i załącznik III do rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1333/2008 w odniesieniu do stosowania soli sodowej karboksymetylocelulozy, gumy celulozowej (E 466) oraz załącznik do rozporządzenia Komisji (UE) nr 231/2012 w odniesieniu do specyfikacji dla celulozy (E 460), metylocelulozy (E 461), etyl"
+  },
+  "32025R1222": {
+   "data": "2025-04-02",
+   "wejscie": [
+    "2027-02-01"
+   ],
+   "zmienia": [
+    "32008R1272"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2025/1222 z dnia 2 kwietnia 2025 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (WE) nr 1272/2008 w odniesieniu do zharmonizowanej klasyfikacji i oznakowania niektórych substancji"
+  },
+  "32025R1289": {
+   "data": "2025-07-02",
+   "wejscie": [
+    "2028-12-01"
+   ],
+   "zmienia": [
+    "32019R2072"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2025/1289 z dnia 2 lipca 2025 r. ustanawiające tymczasowe środki w odniesieniu do bulw Solanum tuberosum L. innych niż przeznaczone do sadzenia, pochodzących z Egiptu, w celu zapobieżenia wprowadzeniu na terytorium Unii Ralstonia solanacearum (Smith) Yabuuchi et al. emend. Safni et al., zmieniające rozporządzenie wykonawcze (UE) 2019/2072 i uchylające decyzję"
+  },
+  "32025R1920": {
+   "data": "2025-06-12",
+   "wejscie": [
+    "2028-11-01"
+   ],
+   "zmienia": [
+    "32017R0745"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2025/1920 z dnia 12 czerwca 2025 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/745 w odniesieniu do przydzielania niepowtarzalnych kodów identyfikacyjnych wyrobów do oprawek okularowych, soczewek okularowych i gotowych okularów do czytania"
+  },
+  "32026L0074": {
+   "data": "2026-01-12",
+   "wejscie": [
+    "2026-05-10"
+   ],
+   "zmienia": [
+    "32024L1799"
+   ],
+   "uchyla": [],
+   "tytul": "Dyrektywa delegowana Komisji (UE) 2026/74 z dnia 12 stycznia 2026 r. zmieniająca załącznik II do dyrektywy (UE) 2024/1799 Parlamentu Europejskiego i Rady w sprawie wspólnych zasad promujących naprawę towarów w celu uwzględnienia miejscowych ogrzewaczy pomieszczeń do użytku domowego, jak przewidziano w rozporządzeniu Komisji (UE) 2024/1103 w odniesieniu do wymogów dotyczących ekoprojektu dla miejsc"
+  },
+  "32026L0470": {
+   "data": "2026-02-24",
+   "wejscie": [
+    "2026-03-18"
+   ],
+   "zmienia": [
+    "32013L0034",
+    "32022L2464",
+    "32024L1760"
+   ],
+   "uchyla": [],
+   "tytul": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2026/470 z dnia 24 lutego 2026 r. w sprawie zmiany dyrektyw 2006/43/WE, 2013/34/UE, (UE) 2022/2464 i (UE) 2024/1760 w odniesieniu do niektórych wymogów dotyczących sprawozdawczości przedsiębiorstw w zakresie zrównoważonego rozwoju i niektórych wymogów w zakresie należytej staranności przedsiębiorstw w zakresie zrównoważonego rozwoju (Tekst mający znac"
+  },
+  "32026L0804": {
+   "data": "2026-03-30",
+   "wejscie": [
+    "2026-05-10"
+   ],
+   "zmienia": [
+    "32014L0049"
+   ],
+   "uchyla": [],
+   "tytul": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2026/804 z dnia 30 marca 2026 r. w sprawie zmiany dyrektywy 2014/49/UE w odniesieniu do zakresu ochrony depozytów, wykorzystywania środków z systemów gwarancji depozytów, współpracy transgranicznej i przejrzystości (Tekst mający znaczenie dla EOG)"
+  },
+  "32026L0806": {
+   "data": "2026-03-30",
+   "wejscie": [
+    "2026-05-10",
+    "2026-05-11",
+    "2028-05-12"
+   ],
+   "zmienia": [
+    "32014L0024"
+   ],
+   "uchyla": [],
+   "tytul": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2026/806 z dnia 30 marca 2026 r. w sprawie zmiany dyrektywy 2014/59/UE w odniesieniu do środków wczesnej interwencji, warunków uruchomienia procedury restrukturyzacji i uporządkowanej likwidacji oraz finansowania działań w ramach restrukturyzacji i uporządkowanej likwidacji oraz dyrektywy 2014/24/UE w odniesieniu do usług wyceny do celów restrukturyza"
+  },
+  "32026L2649": {
+   "data": "2026-11-25",
+   "wejscie": [
+    "2026-12-23"
+   ],
+   "zmienia": [],
+   "uchyla": [
+    "32009L0035"
+   ],
+   "tytul": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2026/2649 z dnia 25 listopada 2026 r. w sprawie unijnego kodeksu odnoszącego się do produktów leczniczych stosowanych u ludzi oraz uchylająca dyrektywy 2001/83/WE i 2009/35/WE (Tekst mający znaczenie dla EOG)"
+  },
+  "32026L2653": {
+   "data": "2026-11-30",
+   "wejscie": [
+    "2026-12-21"
+   ],
+   "zmienia": [
+    "32006L0112"
+   ],
+   "uchyla": [],
+   "tytul": "Dyrektywa Rady (UE) 2026/2653 z dnia 30 listopada 2026 r. zmieniająca dyrektywę 2006/112/WE w odniesieniu do przedłużenia okresu stosowania fakultatywnego mechanizmu odwrotnego obciążenia w związku z dostawami niektórych towarów i świadczeniem niektórych usług podatnych na oszustwa oraz mechanizmu szybkiego reagowania na oszustwa związane z VAT"
+  },
+  "32026L2824": {
+   "data": "2026-12-16",
+   "wejscie": [
+    "2027-01-11"
+   ],
+   "zmienia": [
+    "32022L2557"
+   ],
+   "uchyla": [],
+   "tytul": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2026/2824 z dnia 16 grudnia 2026 r. w sprawie zmiany dyrektyw 2014/65/UE i (UE) 2022/2557 w odniesieniu do objęcia małych przedsiębiorstw o średniej kapitalizacji niektórymi środkami łagodzącymi przewidzianymi dla małych i średnich przedsiębiorstw w celu uproszczenia (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R0078": {
+   "data": "2026-01-12",
+   "wejscie": [
+    "2026-02-02",
+    "2026-05-01"
+   ],
+   "zmienia": [
+    "32009R1223"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/78 z dnia 12 stycznia 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (WE) nr 1223/2009 w odniesieniu do stosowania w produktach kosmetycznych niektórych substancji sklasyfikowanych jako rakotwórcze, mutagenne lub działające szkodliwie na rozrodczość"
+  },
+  "32026R0124": {
+   "data": "2026-01-14",
+   "wejscie": [
+    "2026-01-16"
+   ],
+   "zmienia": [
+    "32014R0833"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/124 z dnia 14 stycznia 2026 r. zmieniające rozporządzenie Rady (UE) nr 833/2014 dotyczące środków ograniczających w związku z działaniami Rosji destabilizującymi sytuację na Ukrainie"
+  },
+  "32026R0140": {
+   "data": "2026-01-22",
+   "wejscie": [
+    "2026-02-12"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/140 z dnia 22 stycznia 2026 r. zmieniające załączniki II i III do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości acekwinocylu, chloromekwatu, metalaksylu-M, piraklostrobiny, sulfoksafloru i trifloksystrobiny w określonych produktach oraz na ich powierzchni"
+  },
+  "32026R0147": {
+   "data": "2026-01-22",
+   "wejscie": [
+    "2026-02-12",
+    "2026-08-12"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/147 z dnia 22 stycznia 2026 r. zmieniające załączniki II i V do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości benfluralinu, bentiowalikarbu i penflufenu w określonych produktach lub na ich powierzchni"
+  },
+  "32026R0177": {
+   "data": "2026-01-21",
+   "wejscie": [
+    "2025-12-24",
+    "2026-03-27",
+    "2027-01-01"
+   ],
+   "zmienia": [
+    "32022R0126"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/177 z dnia 21 stycznia 2026 r. zmieniające rozporządzenie delegowane (UE) 2022/126 uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2115 o dodatkowe wymogi w odniesieniu do niektórych rodzajów interwencji określonych przez państwa członkowskie w ich planach strategicznych WPR na lata 2023–2027 na podstawie tego rozporządzenia, jak r"
+  },
+  "32026R0189": {
+   "data": "2026-01-28",
+   "wejscie": [
+    "2026-02-18"
+   ],
+   "zmienia": [
+    "32008R1333"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/189 z dnia 28 stycznia 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (WE) nr 1333/2008 oraz rozporządzenie Komisji (UE) nr 231/2012 w odniesieniu do stosowania szelaku (E 904) w żywności specjalnego przeznaczenia medycznego w postaci tabletek i tabletek powlekanych"
+  },
+  "32026R0196": {
+   "data": "2026-01-28",
+   "wejscie": [
+    "2026-02-18",
+    "2026-08-18"
+   ],
+   "zmienia": [
+    "32008R1333"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/196 z dnia 28 stycznia 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (WE) nr 1333/2008 w odniesieniu do stosowania karagenu (E 407), mączki chleba świętojańskiego (E 410), gumy guar (E 412), gumy arabskiej (gumy akacjowej) (E 414), gumy ksantanowej (E 415), pektyn (E 440) i soli sodowej oktenylobursztynianu skrobiowego (E 1450) oraz rozporządze"
+  },
+  "32026R0215": {
+   "data": "2026-01-29",
+   "wejscie": [
+    "2026-02-19",
+    "2026-08-19"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/215 z dnia 29 stycznia 2026 r. zmieniające załączniki II i V do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości dimoksystrobiny, etefonu i propamokarbu w określonych produktach oraz na ich powierzchni"
+  },
+  "32026R0252": {
+   "data": "2026-02-02",
+   "wejscie": [
+    "2026-05-07"
+   ],
+   "zmienia": [
+    "32004R0853"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/252 z dnia 2 lutego 2026 r. zmieniające załącznik III do rozporządzenia (WE) nr 853/2004 Parlamentu Europejskiego i Rady w odniesieniu do uboju z konieczności zwierząt gospodarskich kopytnych poza rzeźnią"
+  },
+  "32026R0273": {
+   "data": "2026-02-04",
+   "wejscie": [
+    "2026-04-14",
+    "2026-04-22"
+   ],
+   "zmienia": [
+    "32019R2122"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/273 z dnia 4 lutego 2026 r. w sprawie zmiany i sprostowania rozporządzenia delegowanego (UE) 2019/2122 w odniesieniu do niektórych kategorii zwierząt i towarów zwolnionych z kontroli urzędowych w punktach kontroli granicznej"
+  },
+  "32026R0292": {
+   "data": "2026-02-09",
+   "wejscie": [
+    "2026-03-02"
+   ],
+   "zmienia": [
+    "32019R2072"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/292 z dnia 9 lutego 2026 r. ustanawiające odstępstwo od rozporządzenia wykonawczego (UE) 2019/2072 dotyczące wprowadzania na terytorium Unii nieukorzenionych sadzonek przeznaczonych do sadzenia rodzajów Calibrachoa spp. i Petunia spp. oraz ich mieszańców z Kostaryki"
+  },
+  "32026R0314": {
+   "data": "2026-02-09",
+   "wejscie": [
+    "2026-05-18",
+    "2026-09-18"
+   ],
+   "zmienia": [
+    "32004R0273",
+    "32005R0111"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/314 z dnia 9 lutego 2026 r. zmieniające rozporządzenie (WE) nr 273/2004 Parlamentu Europejskiego i Rady oraz rozporządzenie Rady (WE) nr 111/2005 w odniesieniu do włączenia niektórych prekursorów syntetycznego katynonu i amfetaminy do wykazu substancji sklasyfikowanych"
+  },
+  "32026R0322": {
+   "data": "2026-02-12",
+   "wejscie": [
+    "2026-05-12"
+   ],
+   "zmienia": [
+    "32020R0687"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/322 z dnia 12 lutego 2026 r. w sprawie zmiany i sprostowania rozporządzenia delegowanego (UE) 2020/687 uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/429 w odniesieniu do przepisów dotyczących zapobiegania niektórym chorobom umieszczonym w wykazie oraz ich zwalczania"
+  },
+  "32026R0329": {
+   "data": "2026-02-13",
+   "wejscie": [
+    "2025-11-01",
+    "2026-03-08"
+   ],
+   "zmienia": [
+    "32015R2447"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/329 z dnia 13 lutego 2026 r. zmieniające rozporządzenie wykonawcze (UE) 2015/2447 w odniesieniu do dodania Republiki Mołdawii i Czarnogóry do wykazu państw w zobowiązaniach gwaranta dotyczących tranzytu"
+  },
+  "32026R0382": {
+   "data": "2026-02-11",
+   "wejscie": [
+    "2026-03-10",
+    "2026-07-01"
+   ],
+   "zmienia": [
+    "32009R1186"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/382 z dnia 11 lutego 2026 r. w sprawie zmiany rozporządzenia (WE) nr 1186/2009 w odniesieniu do zniesienia zwolnienia z należności celnych ze względu na niewielką wartość przesyłki"
+  },
+  "32026R0447": {
+   "data": "2026-02-27",
+   "wejscie": [
+    "2026-08-19"
+   ],
+   "zmienia": [
+    "32012R0528"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/447 z dnia 27 lutego 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 528/2012 w odniesieniu do ograniczenia stosowania substancji czynnej dwutlenek węgla w kategorii 6 załącznika I do tego rozporządzenia"
+  },
+  "32026R0463": {
+   "data": "2026-02-24",
+   "wejscie": [
+    "2026-02-27"
+   ],
+   "zmienia": [
+    "32024R1348"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/463 z dnia 24 lutego 2026 r. w sprawie zmiany rozporządzenia (UE) 2024/1348 w odniesieniu do stosowania koncepcji bezpiecznego kraju trzeciego"
+  },
+  "32026R0464": {
+   "data": "2026-02-24",
+   "wejscie": [
+    "2026-02-27"
+   ],
+   "zmienia": [
+    "32024R1348"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/464 z dnia 24 lutego 2026 r. w sprawie zmiany rozporządzenia (UE) 2024/1348 w odniesieniu do ustanowienia wykazu bezpiecznych krajów pochodzenia na poziomie Unii"
+  },
+  "32026R0471": {
+   "data": "2026-02-24",
+   "wejscie": [
+    "2026-03-18",
+    "2027-09-19",
+    "2030-03-19"
+   ],
+   "zmienia": [
+    "32013R1308",
+    "32021R2115",
+    "32024R1143"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/471 z dnia 24 lutego 2026 r. w sprawie zmiany rozporządzeń (UE) nr 1308/2013, (UE) nr 251/2014 i (UE) 2021/2115 w odniesieniu do niektórych zasad rynkowych i środków wsparcia sektorowego w sektorze wina i w odniesieniu do aromatyzowanych produktów sektora wina oraz zmiany rozporządzenia (UE) 2024/1143 w odniesieniu do niektórych zasad etykie"
+  },
+  "32026R0506": {
+   "data": "2026-04-23",
+   "wejscie": [
+    "2026-04-24"
+   ],
+   "zmienia": [
+    "32014R0833"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/506 z dnia 23 kwietnia 2026 r. zmieniające rozporządzenie (UE) nr 833/2014 dotyczące środków ograniczających w związku z działaniami Rosji destabilizującymi sytuację na Ukrainie"
+  },
+  "32026R0509": {
+   "data": "2026-04-23",
+   "wejscie": [
+    "2026-04-23"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/509 z dnia 23 kwietnia 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R0511": {
+   "data": "2026-04-23",
+   "wejscie": [
+    "2026-04-23"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/511 z dnia 23 kwietnia 2026 r. zmieniające rozporządzenie (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R0613": {
+   "data": "2026-03-16",
+   "wejscie": [
+    "2026-03-16"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/613 z dnia 16 marca 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R0695": {
+   "data": "2026-03-14",
+   "wejscie": [
+    "2026-03-15"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/695 z dnia 14 marca 2026 r. w sprawie wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R0699": {
+   "data": "2026-03-23",
+   "wejscie": [
+    "2026-06-23"
+   ],
+   "zmienia": [
+    "32018R0858"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/699 z dnia 23 marca 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/858 w odniesieniu do znormalizowanego dostępu do informacji z pokładowego układu diagnostycznego oraz informacji dotyczących naprawy i konserwacji pojazdów, a także wymogów i procedur w zakresie bezpiecznego dostępu do informacji z pokładowego układu diagnost"
+  },
+  "32026R0715": {
+   "data": "2026-03-11",
+   "wejscie": [
+    "2026-07-01"
+   ],
+   "zmienia": [],
+   "uchyla": [
+    "32002R0006"
+   ],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/715 z dnia 11 marca 2026 r. w sprawie wzorów przemysłowych Unii Europejskiej (tekst jednolity) (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R0742": {
+   "data": "2026-03-30",
+   "wejscie": [
+    "2026-04-20"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/742 z dnia 30 marca 2026 r. zmieniające załączniki II i III do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości cyflufenamidu, fenazachiny i nikotyny w określonych produktach oraz na ich powierzchni"
+  },
+  "32026R0751": {
+   "data": "2026-03-31",
+   "wejscie": [
+    "2026-04-04"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/751 z dnia 31 marca 2026 r. w sprawie sprostowania rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości flupiradifuronu i fosfonianu potasu w określonych produktach lub na ich powierzchni"
+  },
+  "32026R0752": {
+   "data": "2026-03-31",
+   "wejscie": [
+    "2026-04-21"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/752 z dnia 31 marca 2026 r. zmieniające załącznik IV do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości Allium fistulosum, przetworzonego; lizatu z Willaertia magna; wodorotlenku magnezu E528; suszonego granulatu z esparcety (Onobrychis viciifolia) i wyciągu z nasion Vitis vinifera L."
+  },
+  "32026R0796": {
+   "data": "2026-03-27",
+   "wejscie": [
+    "2026-08-14",
+    "2026-11-01"
+   ],
+   "zmienia": [
+    "32020R0687"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/796 z dnia 27 marca 2026 r. zmieniające rozporządzenie delegowane (UE) 2020/687 w odniesieniu do środków zwalczania chorób dotyczących zakażenia wirusem choroby niebieskiego języka (serotypy 1–24)"
+  },
+  "32026R0826": {
+   "data": "2026-04-14",
+   "wejscie": [
+    "2026-05-05",
+    "2026-10-15"
+   ],
+   "zmienia": [
+    "32019R2072"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/826 z dnia 14 kwietnia 2026 r. zmieniające rozporządzenie wykonawcze (UE) 2019/2072 w odniesieniu do wykazu agrofagów oraz przepisów dotyczących wprowadzania i przemieszczania na terytorium Unii roślin, produktów roślinnych i innych przedmiotów"
+  },
+  "32026R0840": {
+   "data": "2026-04-15",
+   "wejscie": [
+    "2026-05-06"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/840 z dnia 15 kwietnia 2026 r. zmieniające załączniki II i III do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości związków miedzi w określonych produktach oraz na ich powierzchni"
+  },
+  "32026R0859": {
+   "data": "2026-04-20",
+   "wejscie": [
+    "2026-05-11"
+   ],
+   "zmienia": [
+    "32006R1907"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/859 z dnia 20 kwietnia 2026 r. zmieniające załącznik XVII do rozporządzenia (WE) nr 1907/2006 Parlamentu Europejskiego i Rady w sprawie rejestracji, oceny, udzielania zezwoleń i stosowanych ograniczeń w zakresie chemikaliów (REACH) w odniesieniu do 2,4-dinitrotoluenu w wyrobach"
+  },
+  "32026R0876": {
+   "data": "2026-04-21",
+   "wejscie": [
+    "2026-05-12"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/876 z dnia 21 kwietnia 2026 r. zmieniające załącznik II do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości acetamiprydu, aklonifenu, deltametryny, oksatiapiproliny i fosfonianów potasu w określonych produktach lub na ich powierzchni"
+  },
+  "32026R0909": {
+   "data": "2026-04-27",
+   "wejscie": [
+    "2026-05-18"
+   ],
+   "zmienia": [
+    "32009R1223"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/909 z dnia 27 kwietnia 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (WE) nr 1223/2009 w odniesieniu do stosowania Benzyl Salicylate, Triphenyl Phosphate, Ammonium Silver Zinc Aluminium Silicate, glinu, soli cynku rozpuszczalnych w wodzie, acetylowanego olejku wetiwerowego, Citral, HC Blue No. 18, HC Red No. 18, HC Yellow No. 16, Hydroxypropyl-"
+  },
+  "32026R1022": {
+   "data": "2026-04-30",
+   "wejscie": [
+    "2026-07-01",
+    "2026-07-02",
+    "2026-11-01"
+   ],
+   "zmienia": [
+    "32015R2446"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/1022 z dnia 30 kwietnia 2026 r. zmieniające rozporządzenie delegowane (UE) 2015/2446 w odniesieniu do definicji, zgłoszeń celnych i elementów danych dotyczących tymczasowego cła w wysokości 3 EUR od sprzedaży na odległość towarów przywożonych w przesyłce o wartości rzeczywistej nieprzekraczającej 150 EUR"
+  },
+  "32026R1055": {
+   "data": "2026-05-11",
+   "wejscie": [
+    "2026-05-11"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/1055 z dnia 11 maja 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R1110": {
+   "data": "2026-05-22",
+   "wejscie": [
+    "2026-06-15"
+   ],
+   "zmienia": [
+    "32019R2072"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/1110 z dnia 22 maja 2026 r. zmieniające rozporządzenie wykonawcze (UE) 2019/2072 w odniesieniu do zwolnień ze środków mających na celu zapobieganie występowaniu regulowanych agrofagów niekwarantannowych na określonych roślinach przeznaczonych do sadzenia"
+  },
+  "32026R1120": {
+   "data": "2026-05-26",
+   "wejscie": [
+    "2026-06-16"
+   ],
+   "zmienia": [
+    "32009R1107"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/1120 z dnia 26 maja 2026 r. zmieniające załącznik III do rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1107/2009 poprzez dodanie dwunastu składników obojętnych, które nie mogą wchodzić w skład środków ochrony roślin"
+  },
+  "32026R1165": {
+   "data": "2026-05-20",
+   "wejscie": [
+    "2026-06-15"
+   ],
+   "zmienia": [
+    "32012R0528"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/1165 z dnia 20 maja 2026 r. w sprawie zmiany rozporządzenia (UE) nr 528/2012 w odniesieniu do przedłużenia niektórych okresów ochrony danych (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R1168": {
+   "data": "2026-06-01",
+   "wejscie": [
+    "2023-10-17",
+    "2026-06-22",
+    "2028-06-22"
+   ],
+   "zmienia": [
+    "32006R1907"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/1168 z dnia 1 czerwca 2026 r. zmieniające załącznik XVII do rozporządzenia (WE) nr 1907/2006 Parlamentu Europejskiego i Rady w odniesieniu do mikrocząstek polimerów syntetycznych"
+  },
+  "32026R1183": {
+   "data": "2026-06-02",
+   "wejscie": [
+    "2026-06-23",
+    "2027-12-23",
+    "2028-06-23"
+   ],
+   "zmienia": [
+    "32015R2447"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/1183 z dnia 2 czerwca 2026 r. zmieniające rozporządzenie wykonawcze (UE) 2015/2447 w zakresie przepisów proceduralnych dotyczących preferencyjnego pochodzenia towarów"
+  },
+  "32026R1188": {
+   "data": "2026-03-23",
+   "wejscie": [
+    "2026-06-22"
+   ],
+   "zmienia": [
+    "32018R0858"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/1188 z dnia 23 marca 2026 r. zmieniające załącznik II do rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/858 w odniesieniu do wymogów w zakresie efektywności środowiskowej i emisji dla pojazdów produkowanych w nieograniczonych seriach i pojazdów specjalnego przeznaczenia, systemów zautomatyzowanego parkowania typu valet parking dla pojazdów prod"
+  },
+  "32026R1200": {
+   "data": "2026-06-05",
+   "wejscie": [
+    "2026-06-09",
+    "2026-07-01"
+   ],
+   "zmienia": [
+    "32015R2447"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/1200 z dnia 5 czerwca 2026 r. zmieniające rozporządzenie wykonawcze (UE) 2015/2447 w odniesieniu do przepisów dotyczących stosowania tymczasowego cła w wysokości 3 EUR od sprzedaży na odległość towarów przywożonych w przesyłce o wartości rzeczywistej nieprzekraczającej 150 EUR"
+  },
+  "32026R1214": {
+   "data": "2026-06-09",
+   "wejscie": [
+    "2026-09-23"
+   ],
+   "zmienia": [
+    "32024R1257"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/1214 z dnia 9 czerwca 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/1257 w odniesieniu do warunków badania zgodności z dopuszczalnymi wartościami emisji cząstek stałych z hamulców"
+  },
+  "32026R1216": {
+   "data": "2026-06-09",
+   "wejscie": [
+    "2026-09-02"
+   ],
+   "zmienia": [
+    "32024R1257"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/1216 z dnia 9 czerwca 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/1257 w odniesieniu do określenia mnożników trwałości dla zanieczyszczeń gazowych pochodzących z pojazdów ciężkich kategorii M3, N2 i N3"
+  },
+  "32026R1314": {
+   "data": "2026-06-15",
+   "wejscie": [
+    "2026-07-06",
+    "2027-01-06"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/1314 z dnia 15 czerwca 2026 r. zmieniające załączniki II, III i V do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości 1,4-dimetylonaftalenu, chloromekwatu, metrybuzyny, dezamino-diketo-metrybuzyny (DADK-metrybuzyny), terbutyloazyny i triklopyru w określonych produktach lub na ich powie"
+  },
+  "32026R1336": {
+   "data": "2026-06-15",
+   "wejscie": [
+    "2026-06-15"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/1336 z dnia 15 czerwca 2026 r. zmieniające rozporządzenie (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R1339": {
+   "data": "2026-06-17",
+   "wejscie": [
+    "2026-06-21"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/1339 z dnia 17 czerwca 2026 r. w sprawie sprostowania rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości fenpyrazaminy w określonych produktach oraz na ich powierzchni"
+  },
+  "32026R1359": {
+   "data": "2026-03-20",
+   "wejscie": [
+    "2026-07-19"
+   ],
+   "zmienia": [
+    "32017R0745"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/1359 z dnia 20 marca 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/745 w odniesieniu do wykazu wyrobów do implantacji klasy IIb zwolnionych z obowiązku przeprowadzania oceny dokumentacji technicznej w przypadku każdego wyrobu"
+  },
+  "32026R1361": {
+   "data": "2026-06-15",
+   "wejscie": [
+    "2026-06-15"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/1361 z dnia 15 czerwca 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R1376": {
+   "data": "2026-06-23",
+   "wejscie": [
+    "2026-07-14"
+   ],
+   "zmienia": [
+    "32019R2072"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/1376 z dnia 23 czerwca 2026 r. ustanawiające odstępstwo od rozporządzenia wykonawczego (UE) 2019/2072 dotyczące wprowadzania na terytorium Unii nieukorzenionych sadzonek przeznaczonych do sadzenia rodzajów Calibrachoa spp., Petunia spp. oraz ich mieszańców z Ugandy"
+  },
+  "32026R1383": {
+   "data": "2026-06-22",
+   "wejscie": [
+    "2026-06-29"
+   ],
+   "zmienia": [
+    "31997R0338"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/1383 z dnia 22 czerwca 2026 r. zmieniające rozporządzenie Rady (WE) nr 338/97 w celu uwzględnienia zmian w Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem (CITES) przyjętych na 20. posiedzeniu Konferencji Stron oraz innych zmian uzgodnionych przez Grupę ds. Przeglądu Naukowego"
+  },
+  "32026R1386": {
+   "data": "2026-06-17",
+   "wejscie": [
+    "2026-07-16",
+    "2028-01-17"
+   ],
+   "zmienia": [],
+   "uchyla": [
+    "32019R0452"
+   ],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/1386 z dnia 17 czerwca 2026 r. w sprawie monitorowania inwestycji zagranicznych w Unii oraz uchylenia rozporządzenia (UE) 2019/452"
+  },
+  "32026R1388": {
+   "data": "2026-06-17",
+   "wejscie": [
+    "2026-07-16",
+    "2028-07-17"
+   ],
+   "zmienia": [
+    "32017R0625"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/1388 z dnia 17 czerwca 2026 r. w sprawie roślin uzyskiwanych za pomocą niektórych nowych technik genomowych i uzyskiwanych z tych roślin produktów oraz w sprawie zmiany rozporządzenia (UE) 2017/625 (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R1392": {
+   "data": "2026-05-20",
+   "wejscie": [
+    "2026-07-16",
+    "2031-07-17"
+   ],
+   "zmienia": [
+    "32016R2031",
+    "32017R0625"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/1392 z dnia 20 maja 2026 r. w sprawie produkcji leśnego materiału rozmnożeniowego i obrotu nim, zmieniające rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/2031 i (UE) 2017/625 oraz uchylające dyrektywę Rady 1999/105/WE (rozporządzenie w sprawie LMR) (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R1397": {
+   "data": "2026-06-25",
+   "wejscie": [
+    "2026-07-16"
+   ],
+   "zmienia": [
+    "32009R0004"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/1397 z dnia 25 czerwca 2026 r. zastępujące załącznik X do rozporządzenia Rady (WE) nr 4/2009 w sprawie jurysdykcji, prawa właściwego, uznawania i wykonywania orzeczeń oraz współpracy w zakresie zobowiązań alimentacyjnych"
+  },
+  "32026R1422": {
+   "data": "2026-06-25",
+   "wejscie": [
+    "2026-07-01"
+   ],
+   "zmienia": [
+    "32015R2447"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/1422 z dnia 25 czerwca 2026 r. zmieniające rozporządzenie wykonawcze (UE) 2015/2447 w zakresie przepisów proceduralnych dotyczących dowodu niepreferencyjnego pochodzenia"
+  },
+  "32026R1433": {
+   "data": "2026-07-03",
+   "wejscie": [
+    "2026-07-26"
+   ],
+   "zmienia": [
+    "32019R2072"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/1433 z dnia 3 lipca 2026 r. zmieniające załączniki II, VII i VIII do rozporządzenia wykonawczego (UE) 2019/2072 w odniesieniu do środków zapobiegających zawleczeniu oraz występowaniu, zadomowieniu się i rozprzestrzenianiu na terytorium Unii Meloidogyne graminicola Golden & Birchfield"
+  },
+  "32026R1451": {
+   "data": "2026-03-20",
+   "wejscie": [
+    "2026-07-19"
+   ],
+   "zmienia": [
+    "32017R0745"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/1451 z dnia 20 marca 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2017/745 w odniesieniu do wykazu wyrobów do implantacji i wyrobów klasy III zwolnionych z obowiązku przeprowadzania badań klinicznych"
+  },
+  "32026R1546": {
+   "data": "2026-07-08",
+   "wejscie": [
+    "2026-07-29",
+    "2027-01-29"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/1546 z dnia 8 lipca 2026 r. zmieniające załączniki II, III i V do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości benomylu, karbendazymu i tiofanatu metylu w określonych produktach lub na ich powierzchni"
+  },
+  "32026R1703": {
+   "data": "2026-07-08",
+   "wejscie": [
+    "2026-07-30"
+   ],
+   "zmienia": [
+    "32024R1157"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/1703 z dnia 8 lipca 2026 r. w sprawie zmiany rozporządzenia (UE) 2024/1157 w odniesieniu do zakazu wywozu zmieszanych odpadów komunalnych przeznaczonych do odzysku (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R1734": {
+   "data": "2026-07-16",
+   "wejscie": [
+    "2026-08-06"
+   ],
+   "zmienia": [
+    "32009R1099"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/1734 z dnia 16 lipca 2026 r. zmieniające załącznik I do rozporządzenia Rady (WE) nr 1099/2009 w sprawie ochrony zwierząt podczas ich uśmiercania w odniesieniu do zezwolenia na ogłuszanie przy pomocy urządzenia bolcowego niepenetrującego i na ogłuszanie przy pomocy lekkiej piany azotowej"
+  },
+  "32026R1738": {
+   "data": "2026-07-08",
+   "wejscie": [
+    "2026-08-13",
+    "2026-09-14",
+    "2028-09-01",
+    "2032-09-01"
+   ],
+   "zmienia": [
+    "32018R0858",
+    "32019R1020",
+    "32023R1542"
+   ],
+   "uchyla": [
+    "32000L0053"
+   ],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/1738 z dnia 8 lipca 2026 r. w sprawie wymogów w zakresie obiegu zamkniętego w odniesieniu do projektowania pojazdów oraz gospodarowania pojazdami wycofanymi z eksploatacji, zmieniające rozporządzenia (UE) nr 168/2013, (UE) 2018/858, (UE) 2019/1020 i (UE) 2023/1542 oraz uchylające dyrektywy 2000/53/WE i 2005/64/WE (Tekst mający znaczenie dla "
+  },
+  "32026R1739": {
+   "data": "2026-07-08",
+   "wejscie": [
+    "2026-08-18",
+    "2028-08-19",
+    "2029-08-19"
+   ],
+   "zmienia": [
+    "32013R1308",
+    "32021R2115"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/1739 z dnia 8 lipca 2026 r. w sprawie zmiany rozporządzeń (UE) nr 1308/2013, (UE) 2021/2115 i (UE) 2021/2116 w odniesieniu do wzmocnienia pozycji rolników w łańcuchu dostaw żywności"
+  },
+  "32026R1743": {
+   "data": "2026-07-10",
+   "wejscie": [
+    "2026-08-16",
+    "2027-08-17",
+    "2030-07-01"
+   ],
+   "zmienia": [
+    "32010R0904"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/1743 z dnia 10 lipca 2026 r. zmieniające rozporządzenie (UE) nr 904/2010 w sprawie współpracy administracyjnej oraz zwalczania oszustw w dziedzinie podatku od wartości dodanej w odniesieniu do dostępu Prokuratury Europejskiej i Europejskiego Urzędu ds. Zwalczania Nadużyć Finansowych do informacji dotyczących podatku od wartości dodanej na poziomie Unii"
+  },
+  "32026R1744": {
+   "data": "2026-07-08",
+   "wejscie": [
+    "2026-07-27"
+   ],
+   "zmienia": [
+    "32024R1689"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/1744 z dnia 8 lipca 2026 r. w sprawie zmiany rozporządzeń (UE) 2024/1689, (UE) 2018/1139 i (UE) 2023/1230 w odniesieniu do uproszczenia wdrażania zharmonizowanych przepisów dotyczących sztucznej inteligencji (akt zbiorczy prawa cyfrowego dotyczący AI) (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R1753": {
+   "data": "2026-07-13",
+   "wejscie": [
+    "2026-09-25"
+   ],
+   "zmienia": [
+    "32018R0858"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/1753 z dnia 13 lipca 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/858 w odniesieniu do wymogów dotyczących efektywności środowiskowej i emisji w zakresie trwałości akumulatora w pojeździe, emisji cząstek stałych z hamulców, mocy systemu pojazdu elektrycznego, zasięgu pojazdu elektrycznego w niskiej temperaturze dla pojazdó"
+  },
+  "32026R1768": {
+   "data": "2026-07-14",
+   "wejscie": [
+    "2026-07-22"
+   ],
+   "zmienia": [
+    "32021R2115"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/1768 z dnia 14 lipca 2026 r. w sprawie zmiany rozporządzenia (UE) 2021/2115 w odniesieniu do szczególnego rodzaju interwencji w celu zapewnienia nadzwyczajnego tymczasowego wsparcia w ramach Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich (EFRROW) oraz możliwości dostosowania przydziałów na płatności bezpośrednie na rok ka"
+  },
+  "32026R1770": {
+   "data": "2026-07-14",
+   "wejscie": [
+    "2026-11-11"
+   ],
+   "zmienia": [
+    "32023R1542"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/1770 z dnia 14 lipca 2026 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/1542 w odniesieniu do odstępstw dotyczących możliwości usunięcia i wymiany baterii przenośnych"
+  },
+  "32026R1779": {
+   "data": "2026-07-17",
+   "wejscie": [
+    "2026-07-17"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/1779 z dnia 17 lipca 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R1805": {
+   "data": "2026-07-16",
+   "wejscie": [
+    "2026-07-17"
+   ],
+   "zmienia": [
+    "32014R0833"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/1805 z dnia 16 lipca 2026 r. w sprawie zmiany rozporządzenia (UE) nr 833/2014 dotyczącego środków ograniczających w związku z działaniami Rosji destabilizującymi sytuację na Ukrainie"
+  },
+  "32026R1829": {
+   "data": "2026-07-24",
+   "wejscie": [
+    "2026-11-19"
+   ],
+   "zmienia": [
+    "32004R0853"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/1829 z dnia 24 lipca 2026 r. zmieniające załączniki II i III do rozporządzenia (WE) nr 853/2004 Parlamentu Europejskiego i Rady w odniesieniu do szczególnych przepisów w zakresie higieny dotyczących małży"
+  },
+  "32026R1843": {
+   "data": "2026-07-23",
+   "wejscie": [
+    "2026-07-23"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/1843 z dnia 23 lipca 2026 r. w sprawie wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R1844": {
+   "data": "2026-07-23",
+   "wejscie": [
+    "2026-07-23"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/1844 z dnia 23 lipca 2026 r. w sprawie zmiany rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R1848": {
+   "data": "2026-07-23",
+   "wejscie": [
+    "2026-07-24"
+   ],
+   "zmienia": [
+    "32014R0833"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/1848 z dnia 23 lipca 2026 r. w sprawie zmiany rozporządzenia (UE) nr 833/2014 dotyczącego środków ograniczających w związku z działaniami Rosji destabilizującymi sytuację na Ukrainie"
+  },
+  "32026R1940": {
+   "data": "2026-08-07",
+   "wejscie": [
+    "2026-08-07"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/1940 z dnia 7 sierpnia 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2095": {
+   "data": "2026-09-17",
+   "wejscie": [
+    "2026-11-27"
+   ],
+   "zmienia": [
+    "32022R0126"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/2095 z dnia Brukseli dnia 17 września 2026 r. zmieniające rozporządzenie delegowane (UE) 2022/126 uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/2115 o dodatkowe wymogi w odniesieniu do niektórych rodzajów interwencji określonych przez państwa członkowskie w ich planach strategicznych WPR na lata 2023–2027 na podstawie tego rozpor"
+  },
+  "32026R2102": {
+   "data": "2026-07-13",
+   "wejscie": [
+    "2026-09-18"
+   ],
+   "zmienia": [
+    "32023R1115"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/2102 z dnia 13 lipca 2026 r. zmieniające rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/1115 w odniesieniu do wykazu odnośnych towarów i odnośnych produktów"
+  },
+  "32026R2108": {
+   "data": "2026-09-16",
+   "wejscie": [
+    "1001-01-01",
+    "2026-09-20",
+    "2027-09-21",
+    "2028-07-01"
+   ],
+   "zmienia": [],
+   "uchyla": [
+    "32013R0952"
+   ],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2108 z dnia 16 września 2026 r. ustanawiające unijny kodeks celny i Urząd Unii Europejskiej do Spraw Celnych oraz uchylające rozporządzenie (UE) nr 952/2013 (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R2160": {
+   "data": "2026-09-22",
+   "wejscie": [
+    "2026-09-22"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/2160 z dnia 22 września 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2163": {
+   "data": "2026-09-17",
+   "wejscie": [
+    "2026-11-19",
+    "2027-01-01"
+   ],
+   "zmienia": [
+    "31987R2658"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/2163 z dnia 17 września 2026 r. zmieniające załącznik I do rozporządzenia Rady (EWG) nr 2658/87 w sprawie nomenklatury taryfowej i statystycznej oraz w sprawie Wspólnej Taryfy Celnej"
+  },
+  "32026R2184": {
+   "data": "2026-09-28",
+   "wejscie": [
+    "2026-09-28"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/2184 z dnia 28 września 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2202": {
+   "data": "2026-09-16",
+   "wejscie": [
+    "2026-10-22",
+    "2027-10-23"
+   ],
+   "zmienia": [
+    "32004R0261"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2202 z dnia 16 września 2026 r. zmieniające rozporządzenie (WE) nr 261/2004 Parlamentu Europejskiego i Rady ustanawiające wspólne zasady odszkodowania i pomocy dla pasażerów w przypadku odmowy przyjęcia na pokład albo odwołania lub dużego opóźnienia lotów oraz rozporządzenie Rady (WE) nr 2027/97 w sprawie odpowiedzialności przewoźnika lotnic"
+  },
+  "32026R2263": {
+   "data": "2026-10-08",
+   "wejscie": [
+    "2026-10-08"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/2263 z dnia Brukseli dnia 8 października 2026 r. zmieniające rozporządzenie (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2281": {
+   "data": "2026-10-12",
+   "wejscie": [
+    "2026-10-12"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/2281 z dnia 12 października 2026 r. wykonujące rozporządzenie (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2289": {
+   "data": "2026-10-15",
+   "wejscie": [
+    "2026-11-05"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/2289 z dnia 15 października 2026 r. zmieniające załącznik II do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości acekwinocylu, deltametryny, dodyny, hydrazydu kwasu maleinowego, pinoksadenu i protiokonazolu w określonych produktach lub na ich powierzchni"
+  },
+  "32026R2292": {
+   "data": "2026-10-12",
+   "wejscie": [
+    "2026-10-12"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/2292 z dnia 12 października 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2298": {
+   "data": "2026-10-16",
+   "wejscie": [
+    "2026-11-08"
+   ],
+   "zmienia": [
+    "32008R1333"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/2298 z dnia 16 października 2026 r. zmieniające załącznik II do rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1333/2008 oraz załącznik do rozporządzenia Komisji (UE) nr 231/2012 w odniesieniu do stosowania kurdlanu"
+  },
+  "32026R2299": {
+   "data": "2026-10-15",
+   "wejscie": [
+    "2026-11-05",
+    "2027-05-05"
+   ],
+   "zmienia": [
+    "32005R0396"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/2299 z dnia 15 października 2026 r. zmieniające załączniki II i III do rozporządzenia (WE) nr 396/2005 Parlamentu Europejskiego i Rady w odniesieniu do najwyższych dopuszczalnych poziomów pozostałości difenokonazolu w określonych produktach oraz na ich powierzchni"
+  },
+  "32026R2333": {
+   "data": "2026-10-15",
+   "wejscie": [
+    "2026-10-15"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/2333 z dnia 15 października 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2359": {
+   "data": "2026-10-07",
+   "wejscie": [
+    "2026-11-01"
+   ],
+   "zmienia": [
+    "32004R0883",
+    "32009R0987"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2359 z dnia 7 października 2026 r. w sprawie zmiany rozporządzenia (WE) nr 883/2004 w sprawie koordynacji systemów zabezpieczenia społecznego oraz rozporządzenia (WE) nr 987/2009 dotyczącego wykonywania rozporządzenia (WE) nr 883/2004 (Tekst mający znaczenie dla EOG i Szwajcarii)"
+  },
+  "32026R2382": {
+   "data": "2026-10-21",
+   "wejscie": [
+    "2025-01-01",
+    "2026-11-23"
+   ],
+   "zmienia": [
+    "32006R1907",
+    "32008R1272",
+    "32012R0528"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2382 z dnia 21 października 2026 r. zmieniające rozporządzenia (WE) nr 1907/2006, (WE) nr 1272/2008, (UE) nr 528/2012, (UE) 2019/1021 i (UE) 2021/697 w odniesieniu do gotowości obronnej oraz ułatwienia realizacji inwestycji w obronność i poprawy warunków dla przemysłu obronnego"
+  },
+  "32026R2403": {
+   "data": "2026-10-28",
+   "wejscie": [
+    "2026-10-29",
+    "2026-11-01"
+   ],
+   "zmienia": [
+    "32015R2447"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/2403 z dnia 28 października 2026 r. zmieniające rozporządzenie wykonawcze (UE) 2015/2447 w odniesieniu do obniżenia zabezpieczenia generalnego dla upoważnionych przedsiębiorców w związku ze sprzedażą na odległość oraz dostosowania niektórych elementów danych w odniesieniu do unijnej opłaty manipulacyjnej"
+  },
+  "32026R2501": {
+   "data": "2026-11-12",
+   "wejscie": [
+    "2026-12-03"
+   ],
+   "zmienia": [
+    "32006R1907"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/2501 z dnia 12 listopada 2026 r. zmieniające załącznik XVII do rozporządzenia (WE) nr 1907/2006 Parlamentu Europejskiego i Rady w sprawie rejestracji, oceny, udzielania zezwoleń i stosowanych ograniczeń w zakresie chemikaliów (REACH) w odniesieniu do ołowiu w niektórych elementach sprzętu wędkarskiego"
+  },
+  "32026R2530": {
+   "data": "2026-11-16",
+   "wejscie": [
+    "2026-12-07"
+   ],
+   "zmienia": [
+    "32006R1907"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/2530 z dnia 16 listopada 2026 r. zmieniające załącznik XVII do rozporządzenia (WE) nr 1907/2006 Parlamentu Europejskiego i Rady w sprawie rejestracji, oceny, udzielania zezwoleń i stosowanych ograniczeń w zakresie chemikaliów (REACH) w odniesieniu do ołowiu w amunicji śrutowej"
+  },
+  "32026R2565": {
+   "data": "2026-09-08",
+   "wejscie": [
+    "2026-12-07"
+   ],
+   "zmienia": [
+    "32019R0452"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/2565 z dnia 8 września 2026 r. zmieniające załącznik do rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/452 ustanawiającego ramy monitorowania bezpośrednich inwestycji zagranicznych w Unii"
+  },
+  "32026R2574": {
+   "data": "2026-11-16",
+   "wejscie": [
+    "2026-11-16"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/2574 z dnia 16 listopada 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2593": {
+   "data": "2026-11-25",
+   "wejscie": [
+    "2026-12-16",
+    "2027-12-16"
+   ],
+   "zmienia": [
+    "32006R1907"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/2593 z dnia 25 listopada 2026 r. zmieniające załącznik XVII do rozporządzenia (WE) nr 1907/2006 Parlamentu Europejskiego i Rady w odniesieniu do kreozotu oraz substancji pokrewnych kreozotu"
+  },
+  "32026R2597": {
+   "data": "2026-09-10",
+   "wejscie": [
+    "2026-11-26"
+   ],
+   "zmienia": [
+    "32001L0112"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie delegowane Komisji (UE) 2026/2597 z dnia 10 września 2026 r. zmieniające dyrektywę Rady 2001/112/WE w odniesieniu do substancji pomocniczych w przetwórstwie stosowanych w fermentacji drożdży"
+  },
+  "32026R2632": {
+   "data": "2026-11-25",
+   "wejscie": [
+    "2026-11-27"
+   ],
+   "zmienia": [
+    "32014R0833"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/2632 z dnia 25 listopada 2026 r. w sprawie zmiany rozporządzenia (UE) nr 833/2014 dotyczącego środków ograniczających w związku z działaniami Rosji destabilizującymi sytuację na Ukrainie"
+  },
+  "32026R2648": {
+   "data": "2026-11-25",
+   "wejscie": [
+    "2026-12-23",
+    "2027-06-24",
+    "2028-12-24",
+    "2029-06-24"
+   ],
+   "zmienia": [
+    "32014R0536"
+   ],
+   "uchyla": [
+    "32000R0141"
+   ],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2648 z dnia 25 listopada 2026 r. w sprawie ustanowienia unijnych procedur dotyczących pozwoleń dla produktów leczniczych stosowanych u ludzi i nadzoru nad nimi oraz ustanowienia zasad regulujących działalność Europejskiej Agencji Leków, zmiany rozporządzeń (WE) nr 1394/2007 i (UE) nr 536/2014 oraz uchylenia rozporządzeń (WE) nr 141/2000, (WE"
+  },
+  "32026R2655": {
+   "data": "2026-11-25",
+   "wejscie": [
+    "2027-01-18",
+    "2028-01-19",
+    "2028-07-19",
+    "2029-07-19",
+    "2030-01-19"
+   ],
+   "zmienia": [
+    "32008R1272",
+    "32009R1223",
+    "32024R2865"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2655 z dnia 25 listopada 2026 r. w sprawie zmiany rozporządzeń (WE) nr 1272/2008, (WE) nr 1223/2009, (UE) 2019/1009 i (UE) 2024/2865 w odniesieniu do uproszczenia niektórych wymogów i procedur dotyczących produktów chemicznych (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R2704": {
+   "data": "2026-11-25",
+   "wejscie": [
+    "2026-12-30",
+    "2027-10-23"
+   ],
+   "zmienia": [
+    "32004R0261",
+    "32010R1177",
+    "32011R0181",
+    "32021R0782"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2704 z dnia 25 listopada 2026 r. w sprawie zmiany rozporządzeń (WE) nr 261/2004, (WE) nr 1107/2006, (UE) nr 1177/2010, (UE) nr 181/2011 i (UE) 2021/782 w odniesieniu do egzekwowania praw pasażerów w Unii (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R2754": {
+   "data": "2026-12-16",
+   "wejscie": [
+    "2027-01-06",
+    "2027-02-01"
+   ],
+   "zmienia": [
+    "32006R1907"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/2754 z dnia 16 grudnia 2026 r. zmieniające rozporządzenie (WE) nr 1907/2006 Parlamentu Europejskiego i Rady w odniesieniu do substancji rakotwórczych, działających mutagennie na komórki rozrodcze lub działających szkodliwie na rozrodczość podlegających ograniczeniom"
+  },
+  "32026R2773": {
+   "data": "2026-12-16",
+   "wejscie": [
+    "2027-01-18",
+    "2028-01-01",
+    "2028-01-19"
+   ],
+   "zmienia": [
+    "32006R1907",
+    "32012R0528"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2773 z dnia 16 grudnia 2026 r. w sprawie Europejskiej Agencji Chemikaliów oraz zmiany rozporządzeń (WE) nr 1907/2006, (UE) nr 528/2012, (UE) nr 649/2012 i (UE) 2019/1021 (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R2784": {
+   "data": "2026-12-14",
+   "wejscie": [
+    "2026-12-16"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/2784 z dnia 14 grudnia 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2810": {
+   "data": "2026-12-16",
+   "wejscie": [
+    "2027-01-18",
+    "2029-07-13"
+   ],
+   "zmienia": [
+    "32023R1542"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2810 z dnia 16 grudnia 2026 r. w sprawie zmiany rozporządzeń (UE) 2016/424, (UE) 2016/425, (UE) 2016/426, (UE) 2023/1230, (UE) 2023/1542 i (UE) 2024/1781 w odniesieniu do cyfryzacji i wspólnych specyfikacji (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R2814": {
+   "data": "2026-12-16",
+   "wejscie": [
+    "2027-01-01"
+   ],
+   "zmienia": [
+    "32022R2472"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Komisji (UE) 2026/2814 z dnia 16 grudnia 2026 r. uznające niektóre kategorie pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej, zmieniające rozporządzenia (UE) 2022/2472, (UE) 2022/2473 i (UE) 2026/562"
+  },
+  "32026R2817": {
+   "data": "2026-12-16",
+   "wejscie": [
+    "2026-12-24"
+   ],
+   "zmienia": [
+    "32019R1753"
+   ],
+   "uchyla": []
+  },
+  "32026R2818": {
+   "data": "2026-12-16",
+   "wejscie": [
+    "2026-12-30"
+   ],
+   "zmienia": [
+    "32018R0848"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2818 z dnia 16 grudnia 2026 r. w sprawie zmiany rozporządzenia (UE) 2018/848 w odniesieniu do niektórych przepisów dotyczących produkcji, znakowania i certyfikacji oraz niektórych przepisów dotyczących handlu z państwami trzecimi (Tekst mający znaczenie dla EOG)"
+  },
+  "32026R2820": {
+   "data": "2026-12-16",
+   "wejscie": [
+    "2027-01-07",
+    "2027-08-01"
+   ],
+   "zmienia": [
+    "32019R2072"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Komisji (UE) 2026/2820 z dnia 16 grudnia 2026 r. zmieniające rozporządzenie wykonawcze (UE) 2019/2072 w odniesieniu do środków zapobiegających zawleczeniu na terytorium Unii i rozprzestrzenianiu się na nim Resseliella citrifrugis, Chrysobothris femorata, Chrysobothris mali, Citripestis sagittiferella i wirusów z rodzaju Begomovirus, w odniesieniu do nazwy Dendroctonus mic"
+  },
+  "32026R2828": {
+   "data": "2026-12-17",
+   "wejscie": [
+    "2026-12-17"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/2828 z dnia 17 grudnia 2026 r. zmieniające rozporządzenie (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2829": {
+   "data": "2026-12-17",
+   "wejscie": [
+    "2026-12-17"
+   ],
+   "zmienia": [
+    "32014R0269"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie wykonawcze Rady (UE) 2026/2829 z dnia 17 grudnia 2026 r. dotyczące wykonania rozporządzenia (UE) nr 269/2014 w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających"
+  },
+  "32026R2835": {
+   "data": "2026-12-16",
+   "wejscie": [
+    "2027-01-18"
+   ],
+   "zmienia": [
+    "32016R0679",
+    "32017R1129",
+    "32023R1542"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2026/2835 z dnia 16 grudnia 2026 r. zmieniające rozporządzenia (UE) 2016/679, (UE) 2016/1036, (UE) 2016/1037, (UE) 2017/1129, (UE) 2023/1542 i (UE) 2024/573 w odniesieniu do rozszerzenia niektórych środków łagodzących dostępnych dla małych i średnich przedsiębiorstw na małe spółki o średniej kapitalizacji oraz w odniesieniu do dalszych środków up"
+  },
+  "32026R2846": {
+   "data": "2026-12-17",
+   "wejscie": [
+    "2026-12-18"
+   ],
+   "zmienia": [
+    "32014R0833"
+   ],
+   "uchyla": [],
+   "tytul": "Rozporządzenie Rady (UE) 2026/2846 z dnia 17 grudnia 2026 r. w sprawie zmiany rozporządzenia (UE) nr 833/2014 dotyczącego środków ograniczających w związku z działaniami Rosji destabilizującymi sytuację na Ukrainie"
+  }
+ },
+ "poza_zakresem": {
+  "32024R1252": "Surowce krytyczne; w aktach powołanych dopisuje tylko pozycję do list produktów nadzorowanych (2019/1020) i homologacji (2018/858), bez zmiany treści podawanej w modułach",
+  "32024R0982": "Wymiana danych policyjnych między państwami (Prüm II); w 2019/817 zmienia tylko budowę systemów, moduł o cudzoziemcach ich nie opisuje"
+ }
+}

@@ -171,7 +171,9 @@ VAT IOSS (Import One Stop Shop) — dla SPRZEDAŻY IMPORTOWANEJ:
   □ Dotyczy towarów WYSYŁANYCH SPOZA UE, o wartości PRZESYŁKI ≤ 150 EUR,
     NIEPODLEGAJĄCYCH akcyzie
   □ VAT pobierany od KLIENTA już przy ZAKUPIE (wg stawki kraju
-    nabywcy) — przesyłka korzysta ze ZWOLNIENIA z VAT przy imporcie
+    nabywcy) — przesyłka korzysta ze ZWOLNIENIA z VAT przy imporcie;
+    ⚠️ nie z cła: od 1.07.2026 3 EUR od pozycji (2026/382), od 1.11.2026 także
+    opłata unijna 2 EUR od pozycji → mod-UCC-clo-taryfa-celna.md
   □ FAKULTATYWNY — ale po przystąpieniu, WSZYSTKIE kwalifikujące się
     transakcje MUSZĄ być w nim rozliczane (brak wyboru "na sztuki")
   □ Dostępny dla sprzedawców SPOZA UE i Z UE, w tym PLATFORM handlowych;

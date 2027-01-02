@@ -1439,3 +1439,19 @@ lex-runtime `independent-review.test.ts`. Mutacja w T49: usunięta reguła „ni
 (E) mapa aktów dziedziny w układzie polskim i zgodna z modułami (`mapy_aktow_kraju.py`; zapis map: `--kraj <kraj> --baza law.sqlite`).
 
 Kontrola jest offline: nie porównuje przepisów ze źródłem. Mutacje w T49: odwołanie do aktu spoza tabeli, klucz `JUR:` bez modułu i usunięta sekcja wywoływana przez narzędzia.
+
+## T62 — wejście w życie nowych aktów i kwoty okresowe (dodany 2027-01-02, W-11)
+
+| Test | Co sprawdza | Waga | Uruchomienie |
+|---|---|---|---|
+| T62 | daty z przepisu końcowego (od ogłoszenia, od wejścia w życie, wyjątki dla jednostek, komunikat), znaleziska: nowa ustawa bez modułu, etap bez daty, rozporządzenie zmieniające powołane, obwieszczenie spóźnione albo starsze | WYSOKI (BLOKER) | `python3 scripts/test_wejscia_w_zycie.py` |
+| T62r | rejestr `WEJSCIA-W-ZYCIE.json` wobec modułów na dzień rejestru, bez sieci | WYSOKI | `python3 scripts/wejscia_w_zycie.py --sprawdz` |
+
+Mutacja w T49: dzień ogłoszenia liczony do terminu.
+
+| Test | Co sprawdza | Waga | Uruchomienie |
+|---|---|---|---|
+| T63 | zmiany prawa UE: rozpoznanie numerów aktów, zmiana bez wzmianki, uchylenie, zmiana techniczna tylko w kalendarzu, poza zakresem | WYSOKI (BLOKER) | `python3 scripts/test_wejscia_ue.py` |
+| T63r | rejestr `WEJSCIA-UE.json` wobec modułów na dzień rejestru, bez sieci | WYSOKI | `python3 scripts/wejscia_ue.py --sprawdz` |
+
+Mutacja w T49: akt uchylający uznany za zmianę techniczną.

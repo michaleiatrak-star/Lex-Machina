@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.231"
+version: "6.236"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,12 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.231 (2027-01-01): Sądy powszechne: urzędowy interfejs Portalu Orzeczeń jako pierwszy kanał (bez kodu z obrazka)
+  Wersja bieżąca: 6.236 (2027-01-02): isap_tekst: indeks górny zapisany w PDF tylko ze spacją (art. 77[5] innej ustawy, m³) wraca na swoje miejsce
+  6.235 (2027-01-02): Sądy powszechne (narzędzie sp): data wyroku z urzędowej metryki; data z identyfikatora uzasadnienia podawana osobno jako data_uzasadnienia
+  6.234 (2027-01-02): Atak na regulamin: kontrola gotowego regulaminu w dziewięciu obszarach z rejestrem ataków i ponowną kontrolą po poprawkach; podstawy polskie i unijne w osobnym module
+  6.233 (2027-01-02): Prawo UE: koordynacja zabezpieczenia społecznego, zmiany 2026–2030 z datami (RODO 2026/2835, cło od małych przesyłek, CLP, kosmetyki, rolnictwo, azyl), kalendarz zmian aktów UE
+  6.232 (2027-01-02): Zmiany prawa od 1.01.2027: umorzenie należności ZUS sprzed 1999 r. (Dz.U. 2026 poz. 1476), Karta Rodziny Mundurowej, KSeF, OKI, KPC art. 477[14], daty etapów nowych ustaw; kalendarz wejść w życie i kwoty okresowe (W-11, T62)
+  6.231 (2027-01-01): Sądy powszechne: urzędowy interfejs Portalu Orzeczeń jako pierwszy kanał (bez kodu z obrazka)
   6.230 (2027-01-01): Stan prawny na 1.01.2027: zmiany, które weszły w życie, opisane jako obowiązujące; nowe akty 2026/1804, 1809, 1814 z przepisami przejściowymi (ELI 2027-01-01)
   6.229 (2026-12-31): Konwencje wielostronne wiążące Polskę (70 aktów, adresy z ELI), ustawa o nabywaniu nieruchomości przez cudzoziemców, routing ostateczności i prawomocności decyzji
   6.228 (2026-12-31): Mapa aktów: Konwencja wiedeńska o prawie traktatów, Dz.U. 1990 nr 74 poz. 439 (ELI 2026-12-31)
@@ -20,11 +25,6 @@ changelog: |
   6.225 (2026-12-29): Przegląd ELI 2026-12-29: 2026/846 (KKS), 2026/1669 (UKAS, PrBank) i 2026/1746 w mocy od 2026-12-26; 2026/1775 (KW, UWL, opłata skarbowa), 2026/1780 (PrEn), t.j. PrStow 2026/1772
   6.224 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
   6.223 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
-  6.222 (2026-12-29): Wymogi formalne każdego pisma: macierz § 2b (środki zaskarżenia KPC/PPSA/KPK, komornik, urzędy, organy podatkowe, wypowiedzenie umowy o pracę), ELI 2026-12-29
-  6.221 (2026-12-29): Dane pierwszego pisma: kontrola osoba po osobie, adres i numer wpisu pełnomocnika w bloku stron, PESEL tylko powoda/wnioskodawcy, PPSA art. 46 i KPK art. 119 (ELI 2026-12-29)
-  6.220 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
-  6.219 (2026-12-27): Regulamin sklepu B2C: lista kompletności § 1a (zagrożenia, zamówienie, odstąpienie, niezgodność, Konto, opinie, dostępność)
-  6.218 (2026-12-27): Konektor ISAP/ELI: „nie znaleziono” z api.sejm.gov.pl potwierdza drugi urzędowy host ELI (akt DU/1997/517 bywał uznany za nieistniejący); nagłówek strony dwóch aktów („Poz. 824 i 825”) nie wchodzi w treść przepisu
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

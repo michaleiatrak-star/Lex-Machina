@@ -1,5 +1,7 @@
 # CHANGELOG — dr-04-prawo-pracy-zus-swiadczenia
 
+- 3.112 (2027-01-02): Prawo UE: koordynacja zabezpieczenia społecznego, zmiany 2026–2030 z datami (RODO 2026/2835, cło od małych przesyłek, CLP, kosmetyki, rolnictwo, azyl), kalendarz zmian aktów UE
+- 3.111 (2027-01-02): Zmiany prawa od 1.01.2027: umorzenie należności ZUS sprzed 1999 r. (Dz.U. 2026 poz. 1476), Karta Rodziny Mundurowej, KSeF, OKI, KPC art. 477[14], daty etapów nowych ustaw; kalendarz wejść w życie i kwoty okresowe (W-11, T62)
 - 3.110 (2027-01-01): Stan prawny na 1.01.2027: zmiany, które weszły w życie, opisane jako obowiązujące; nowe akty 2026/1804, 1809, 1814 z przepisami przejściowymi (ELI 2027-01-01)
 - 3.109 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
 - 3.108 (2026-12-25): Hasła spraw w pięciu modułach: czas pracy, rachunkowość, prawo budowlane, planowanie przestrzenne, ewidencja ludności

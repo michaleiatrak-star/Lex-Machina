@@ -152,3 +152,6 @@ eur-lex.europa.eu [Rząd 1]).
 
 ---
 
+## DEKLARACJE O DELEGOWANIU PRACOWNIKÓW PRZEZ IMI
+
+[OD 2027-03-10: 2026/2697] wspólny elektroniczny formularz deklaracji o delegowaniu połączony z IMI. Państwo przystępuje dobrowolnie (art. 3 ust. 1) i zawiadamia Komisję co najmniej 6 miesięcy wcześniej; po przystąpieniu nie żąda danych spoza standardowego formularza. Do czasu przystąpienia danego państwa obowiązuje jego krajowy portal (EUR-Lex/Cellar, odczyt 2027-01-02). To nie zastępuje zaświadczenia A1 → `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-UE-koordynacja-zabezpieczenia-883-2004-987-2009.md`.

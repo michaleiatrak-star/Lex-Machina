@@ -10,7 +10,7 @@ Sprawdza deterministycznie, bez modelu (tylko treść dla adresata: tekst do nag
   P1  kwota z projektu nie występuje w pliku (albo występuje rzadziej)
   P2  kwota w pliku, której nie ma w projekcie
   P3  data różna między projektem a plikiem (brak albo nadmiar)
-  P4  rachunek w pliku się nie zgadza (zapis „A + B − C = D”)
+  P4  rachunek w pliku się nie zgadza (zapis „A + B × C − D = E”)
   P5  liczba załączników w spisie różna od projektu
   P6  numeracja spisu załączników nieciągła albo powtórzona
   P7  odwołanie w treści do załącznika, którego nie ma w spisie
@@ -31,7 +31,7 @@ import os
 import re
 import sys
 from collections import Counter
-from decimal import Decimal, InvalidOperation
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 from pathlib import Path
 
 _spec = importlib.util.spec_from_file_location(
@@ -42,11 +42,14 @@ _spec.loader.exec_module(_w)
 LICZBA = r"\d{1,3}(?:[   .]\d{3})+(?:,\d{1,2})?|\d+(?:,\d{1,2})?"
 WALUTA = r"(?:zł|złotych|złote|złoty|PLN|EUR|euro|€|USD)"
 KWOTA = re.compile(r"(?<![\d,.])(" + LICZBA + r")(?:,-)?\s?" + WALUTA + r"(?![\wąćęłńóśźż])", re.IGNORECASE)
+# Składnik rachunku: liczba albo iloczyn („8 × 1 300,00 zł”).
+CZYNNIK = r"(?:" + LICZBA + r")(?:\s?" + WALUTA + r")?"
+ILOCZYN = CZYNNIK + r"(?:\s?[×·*x]\s?" + CZYNNIK + r")*"
 WYRAZENIE = re.compile(
-    r"(?<![\d,.])(" + LICZBA + r")(?:\s?" + WALUTA + r")?"
-    r"((?:\s?[+\-−]\s?(?:" + LICZBA + r")(?:\s?" + WALUTA + r")?)+)"
-    r"\s?=\s?(" + LICZBA + r")", re.IGNORECASE)
-SKLADNIK = re.compile(r"([+\-−])\s?(" + LICZBA + r")")
+    r"(?<![\d,.])(" + ILOCZYN + r")((?:\s?[+\-−–]\s?" + ILOCZYN + r")+)\s?=\s?(" + LICZBA + r")", re.IGNORECASE)
+SKLADNIK = re.compile(r"([+\-−–])\s?(" + ILOCZYN + r")", re.IGNORECASE)
+# Rachunek zaczęty w środku większego działania („8 godz. × 30 zł + 10 zł”, „100 zł : 2 + 50 zł”): nie jest oceniany.
+W_SRODKU = re.compile(r"(?:[×·]|(?<![*\w])[*x]|(?:\d|%|zł|\))\s?[:÷/])\s*$", re.IGNORECASE)
 
 MIESIACE = {"stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "czerwca": 6, "lipca": 7,
             "sierpnia": 8, "września": 9, "października": 10, "listopada": 11, "grudnia": 12}
@@ -99,13 +102,23 @@ def daty(tekst):
     return wynik
 
 
+def _iloczyn(skladnik):
+    """„8 × 1 300,00 zł” → 10400.00 (iloczyn zaokrąglony do grosza)."""
+    wynik = Decimal(1)
+    for liczba in re.findall(LICZBA, skladnik):
+        wynik *= _kwota(liczba)
+    return wynik.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+
 def rachunki(tekst):
-    """Lista (zapis, wyliczone, podane) dla zapisów „A + B − C = D”, które się nie zgadzają."""
+    """Lista (zapis, wyliczone, podane) dla zapisów „A + B × C − D = E”, które się nie zgadzają."""
     bledy = []
     for m in WYRAZENIE.finditer(tekst):
-        suma = _kwota(m.group(1))
-        for znak, liczba in SKLADNIK.findall(m.group(2)):
-            k = _kwota(liczba)
+        if W_SRODKU.search(tekst[max(0, m.start() - 12):m.start()]):
+            continue
+        suma = _iloczyn(m.group(1))
+        for znak, skladnik in SKLADNIK.findall(m.group(2)):
+            k = _iloczyn(skladnik)
             suma = suma + k if znak == "+" else suma - k
         podane = _kwota(m.group(3))
         if suma != podane:

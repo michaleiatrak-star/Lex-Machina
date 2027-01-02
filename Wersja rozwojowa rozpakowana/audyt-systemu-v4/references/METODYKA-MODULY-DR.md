@@ -5,7 +5,7 @@
 > i przy obsłudze zmiany wykrytej przez monitoring. Źródło: wyłącznie ELI (RZĄD 1);
 > pamięć modelu nie jest źródłem żadnego kwalifikatora, daty ani numeru.
 
-## Kroki W-1…W-10 (każdy obowiązkowy, kolejność wiążąca)
+## Kroki W-1…W-11 (każdy obowiązkowy, kolejność wiążąca)
 
 | Krok | Co | Źródło w ELI | Kontrola |
 |---|---|---|---|
@@ -19,6 +19,7 @@
 | W-8 | **Migawka stanu prawnego (zasada audytowa)**: po każdej pracy nad modułami dziedziny zamknij stan na datę — `migawka_stanu.py --zamknij --skill dr-XX`; sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md` (data, t.j. i akty pierwotne z nagłówków, nowelizacje po nich znane w ELI w tym dniu, otwarte pozycje) i wiersz dziedziny w migawce systemu (`prawo-polskie-v2/ROUTING-MAP.md`). Kolejne sprawdzenie bada tylko akty ogłoszone po dacie migawki (`--od-migawki`); znalezisko obsługuj W-1…W-7, potem zamknij migawkę ponownie | `/references` t.j. i aktu bazowego | `migawka_stanu.py --sprawdz` (regresja T52: FAIL, gdy nagłówki modułów i migawka się rozjechały; WARN po 31 dniach i przy otwartych pozycjach) |
 | W-9 | **Kontrola treści**: każdy termin, kwota, procent i skutek prawny (nieważność, z mocy prawa…) przy powołaniu porównany z brzmieniem artykułu w t.j. i nowelizacjach; znalezisko czyta się w ELI: błąd → poprawka modułu, fałszywy sygnał → `--potwierdz` (decyzja traci ważność ze zmianą wiersza albo artykułu). Rejestr artykułów i decyzji: `references/KONTROLA-TRESCI.json` | `text.html` / `text.pdf` t.j. | `kontrola_tresci.py --sprawdz-eli --zapisz` (T59r: otwarte = FAIL, moduł zmieniony po kontroli = WARN) |
 | W-10 | **Test różnicowy przy zmianie t.j.**: poprzedni t.j. ↔ nowy, ustęp po ustępie; czyta się tylko wiersze modułów powołujące zmienioną jednostkę. Rejestr: `references/ROZNICE-TJ.json` | oba t.j. („Inf. o tekście jednolitym” aktu bazowego) | `roznice_artykulow.py --sprawdz-eli`, po odczycie `--zapisz` (T60: t.j. bez testu = FAIL) |
+| W-11 | **Nowy akt: każda data wejścia w życie**: przy dodaniu aktu do skilli moduł podaje datę całości i osobno datę każdej jednostki, która wchodzi kiedy indziej (data dzienna, nie „po 12 miesiącach”; dnia ogłoszenia albo wejścia nie licz — art. 111 § 2 KC). Nowa samodzielna ustawa dostaje omówienie w module; akt albo etap bez znaczenia dla skilli → `--poza-zakresem RRRR/poz[@RRRR-MM-DD] "powód"`. Kwota z obwieszczenia: publikator i okres, którego dotyczy. Rejestr: `references/WEJSCIA-W-ZYCIE.json`; widoki `JUR:kalendarz-wejsc`, `JUR:wartosci-roczne` i stałe zgłoszenie na GitHubie odświeżane codziennie. Prawo UE osobno: każdy akt UE powołany w skillach sprawdzany w Cellar, zmiana zapisana w module z datą (`[OD RRRR-MM-DD: RRRR/nr]`); rejestr `references/WEJSCIA-UE.json`, widok `JUR:kalendarz-wejsc-ue` | przepis końcowy aktu (`text.html` / `text.pdf`), listy roczne DU i MP | `wejscia_w_zycie.py --zapisz` (codziennie), `--sprawdz` (T62r, offline); UE: `wejscia_ue.py --zapisz` (codziennie), `--sprawdz` (T63r, offline) |
 
 ## Nagłówek modułu (kontrakt maszynowy)
 

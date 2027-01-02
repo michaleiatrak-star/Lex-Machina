@@ -301,6 +301,9 @@ WZ (Warunki Zabudowy):
     (art. 59 ust. 3–4 ustawy 2023/1688 w brzmieniu DU/2026/781; nie dotyczy
     terenów zamkniętych)
   → Wydaje: wójt/burmistrz/prezydent (tereny zamknięte: wojewoda — art. 60 ust. 3)
+  → Formularz wniosku od 1.01.2027: załącznik nr 1 do rozp. Dz.U. 2026 poz. 1758 (zastąpiło Dz.U. 2024
+    poz. 351; nr 2 — oświadczenie o prawie do dysponowania nieruchomością); wnioski złożone do
+    31.12.2026 — przepisy dotychczasowe (§ 2)
   → Termin 90 dni (21 dni dla obiektu z art. 29 ust. 1 pkt 1a Prawa budowlanego, 65 dni dla biogazowni; art. 64 ust. 1 pkt 1) —
     w sprawach wszczętych wcześniej biegnie na nowo od 1.01.2027 (do 31.12.2026 nie biegł — art. 6 ustawy DU/2025/1668)
   → Odwołanie: SKO (14 dni) → WSA (30 dni od decyzji SKO)

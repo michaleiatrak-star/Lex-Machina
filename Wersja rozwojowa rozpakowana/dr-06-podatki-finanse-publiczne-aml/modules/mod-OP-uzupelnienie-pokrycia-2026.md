@@ -33,6 +33,14 @@ DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 
 | 2026/1801 art. 2 | art. 84a § 2 pkt 1–2 (informacje wg wzoru z art. 71j ustawy AML, przez system teleinformatyczny AML) | 1.01.2027 (w mocy) |
 | 2026/1206 [OD 2027-01-11: 2026/1206] art. 3 | art. 119zg pkt 1 | ⏳ 11.01.2027 |
 
+Akty wykonawcze od 1.01.2027 (ELI 2027-01-02): przesyłanie deklaracji, **informacji podatkowych**
+i podań oraz rodzaj podpisu elektronicznego — rozp. t.j. Dz.U. 2025 poz. 327 zm. Dz.U. 2026 poz. 1526
+(art. 3b § 2 OP; wzory na stronie MF albo PUESC; deklaracja DUSZ już od 20.11.2026). Właściwość miejscowa — rozp. t.j.
+Dz.U. 2026 poz. 152 zm. Dz.U. 2026 poz. 1800: OKI-IN i podatek od wartości aktywów według zamieszkania,
+bez zamieszkania w Polsce — Naczelnik Trzeciego US Warszawa-Śródmieście (§ 2b, 12a); zgłoszenia i deklaracje
+VAT z art. 138w i 138y — Naczelnik Pierwszego US w Zielonej Górze, wpłata na rachunek Naczelnika US
+w Nowym Targu (§ 9b).
+
 ⛔ Lista jednostek to inwentarz dyspozycji nowelizującej, NIE treść. Przed
 powołaniem któregokolwiek z tych przepisów odczytaj brzmienie z aktu
 zmieniającego i sprawdź datę zdarzenia względem kolumny „Wejście w życie".

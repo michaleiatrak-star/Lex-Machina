@@ -1,8 +1,8 @@
 770c116b219d1aed47a60215afe9aa36a89d2ce8ca32f55d8c570082a958c88a  ./KATALOG-TJ.md
-967bdae2e77d722ab007035e66fcee148d33bd9b044211f0abdb3fde7c69f626  ./MAPA-AKTOW.md
+b989b1bf0e61eaac4504b034c14c3d3658816ec48bf86613b64e4c5d2bc9effc  ./MAPA-AKTOW.md
 95f14c1525e87df46e74336bef9c072d7bcab6f3402ce19fac9afa63a168f60f  ./MAPA-POKRYCIA.md
 c1cccf7db6d09928c5aff063b7fc990028daab838a0ccdc59172a89cf87697ae  ./PORTABILITY-MANIFEST.md
-83454f7474d0fef03edad40289d79a283ea9e92cc7315b41159a8161d3b1c722  ./SKILL.md
+28eae4f267634903c294f5508f725eda6014afe8466fd5995f783121a3db5373  ./SKILL.md
 140fda3fa68efee42319e985a34679933da878d0cc982baf1a14723cb321b8a5  ./WZORY-URZEDOWE.md
 dadfd03f05260f342babd23ca2b3d81f948c1568f131cd5e8a8637cfeb7bab5c  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -16,5 +16,5 @@ cf4354cc58d7d36208ee5c75eb710564c96413b13b3ee7f23e7ca84a9fbaa51f  ./modules/mod-
 29952827b5225ee3a0192aeaae27a034552623f5b761d605fa255ea9589944c9  ./modules/mod-ustawa-antykorupcyjna-1997-ograniczenia.md
 034a009b3a3b5fcb4768d28aff2a7d3caff5338bca3ab8d0540d880a542eed49  ./modules/mod-ustawa-dostepnosc-produktow-uslug-EAA.md
 f6bada51d7dc3cea24e5c8cf0150656c22d2b0fa5aba598bae80035069ba985b  ./modules/mod-ustawa-nauczyciele-uczelnie.md
-38adcb44ac95dab4d7902770cf0f24acf7d2863e108bfe898ef9b567c16089d2  ./modules/mod-ustawa-sygnalisci.md
-13a32bcbf1f296fc891079eb02e70695c33c50d140991427bf5f0a4b03bdadfc  ./references/CHANGELOG.md
+4e65e566927d078d242e243c2924ed2010cf8ad6d85b2d3939c0b7780b0a88d8  ./modules/mod-ustawa-sygnalisci.md
+eead5f1ed09d9f64b57992c42547399cc53ef9534a17a1da63269caccfbad86e  ./references/CHANGELOG.md

@@ -57,7 +57,16 @@ jobs:
           # i przy ręcznym uruchomieniu pełny przegląd wszystkich roczników.
           PELNY=""
           if [ "$(date -u +%u)" = "7" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then PELNY="--pelny"; fi
-          python3 scripts/aktualizuj_tj.py --raport "$RUNNER_TEMP/raport.md" $PELNY
+          # Chwilowa niedostępność ELI (2026-12-20 i 12-31) kończyła cały dzień bez przeglądu:
+          # trzy próby co 20 minut; dopiero brak źródła przez cały ten czas jest błędem zadania.
+          for PROBA in 1 2 3; do
+            KOD=0
+            python3 scripts/aktualizuj_tj.py --raport "$RUNNER_TEMP/raport.md" $PELNY || KOD=$?
+            [ "$KOD" = "0" ] && exit 0
+            if [ "$KOD" != "2" ] || [ "$PROBA" = "3" ]; then exit "$KOD"; fi
+            echo "::warning::ELI niedostępne (próba $PROBA z 3), następna za 20 minut"
+            sleep 1200
+          done
 
       - name: Mapy aktów w konwencji t.j. (MAPA-AKTOW, LEGAL-REGISTRY)
         shell: bash
@@ -68,9 +77,22 @@ jobs:
       - name: Projekty ustaw w toku i zmiany od ostatniej aktualizacji systemu
         shell: bash
         run: |
-          set -euo pipefail
-          python3 "Wersja rozwojowa rozpakowana/audyt-systemu-v4/scripts/check_procedowane.py" \
-            --root "Wersja rozwojowa rozpakowana" --zapisz | tee -a "$RUNNER_TEMP/raport.md"
+          set -uo pipefail
+          # Wykaz projektów to osobne źródło (API Sejmu): jego awaria (2026-12-27 404, 2027-01-02 503)
+          # nie może zatrzymać t.j., monitoringu ani wejść w życie. Dwie próby, potem wpis w raporcie i dalsza praca.
+          for PROBA in 1 2; do
+            if python3 "Wersja rozwojowa rozpakowana/audyt-systemu-v4/scripts/check_procedowane.py" \
+                --root "Wersja rozwojowa rozpakowana" --zapisz > "$RUNNER_TEMP/procedowane.txt" 2> "$RUNNER_TEMP/procedowane-blad.txt"; then
+              tee -a "$RUNNER_TEMP/raport.md" < "$RUNNER_TEMP/procedowane.txt"
+              exit 0
+            fi
+            tail -1 "$RUNNER_TEMP/procedowane-blad.txt"
+            if [ "$PROBA" = "1" ]; then sleep 900; fi
+          done
+          # Skrypt zapisuje pliki dopiero po pobraniu wszystkiego, więc przerwany nie zostawia połowy zmian.
+          echo "::warning::Projekty ustaw w toku: API Sejmu niedostępne, wykaz zostaje z poprzedniego dnia"
+          { echo; echo "## Projekty ustaw w toku: NIE sprawdzono"; echo
+            echo "API Sejmu nie odpowiedziało: $(tail -1 "$RUNNER_TEMP/procedowane-blad.txt"). Wykaz pochodzi z poprzedniego przebiegu."; } >> "$RUNNER_TEMP/raport.md"
 
       # Monitoring modułów DR (METODYKA-MODULY-DR W-2, W-5, W-6): nowelizacje po t.j.
       # nieodnotowane w module, zmiany z datą przyszłą i te, które właśnie weszły w życie.
@@ -117,6 +139,45 @@ jobs:
               head -60 "$RUNNER_TEMP/${P%%|*}.txt" | cut -c1-300; echo '```'; } >> "$RUNNER_TEMP/raport.md"
           done
 
+      # W-11: każda nowa ustawa i rozporządzenie czytane raz; daty całości i pojedynczych przepisów, kwoty ogłaszane
+      # co miesiąc, kwartał, pół roku i rok. Zapis: rejestr, kalendarz i tabela kwot (do PR), treść zgłoszenia.
+      - name: Wejście w życie nowych aktów i kwoty okresowe
+        continue-on-error: true
+        shell: bash
+        run: |
+          set +e
+          set -uo pipefail
+          python3 "Wersja rozwojowa rozpakowana/audyt-systemu-v4/scripts/wejscia_w_zycie.py" --zapisz \
+            --root "Wersja rozwojowa rozpakowana" --zgloszenie "$RUNNER_TEMP/wejscia-zgl.md" > "$RUNNER_TEMP/wejscia.txt" 2>&1
+          KOD=$?
+          tail -2 "$RUNNER_TEMP/wejscia.txt"
+          if [ "$KOD" -gt 1 ]; then echo "::warning::Wejście w życie: błąd ELI (kod $KOD)"; fi
+          { echo; echo "## Wejście w życie i kwoty okresowe (W-11)"; echo; echo '```'; tail -1 "$RUNNER_TEMP/wejscia.txt"
+            head -60 "$RUNNER_TEMP/wejscia.txt" | cut -c1-300; echo '```'; } >> "$RUNNER_TEMP/raport.md"
+          [ -s "$RUNNER_TEMP/wejscia-zgl.md" ] || exit 0
+          TYT="Kalendarz wejścia w życie aktów i kwot"
+          NR=$(gh issue list --state open --app github-actions --search "\"$TYT\" in:title" --json number,title \
+            -q ".[]|select(.title==\"$TYT\")|.number" 2>/dev/null | head -1)
+          if [ -n "$NR" ]; then gh issue edit "$NR" --body-file "$RUNNER_TEMP/wejscia-zgl.md"
+          else gh issue create --title "$TYT" --body-file "$RUNNER_TEMP/wejscia-zgl.md"; fi
+          exit 0
+
+      # W-11, prawo UE: zmiany i uchylenia aktów UE powołanych w skillach (Cellar). Zapis trafia do PR, nie do main.
+      - name: Zmiany aktów UE powołanych w skillach
+        continue-on-error: true
+        shell: bash
+        run: |
+          set +e
+          set -uo pipefail
+          python3 "Wersja rozwojowa rozpakowana/audyt-systemu-v4/scripts/wejscia_ue.py" --zapisz \
+            --root "Wersja rozwojowa rozpakowana" > "$RUNNER_TEMP/wejscia-ue.txt" 2>&1
+          KOD=$?
+          tail -2 "$RUNNER_TEMP/wejscia-ue.txt"
+          if [ "$KOD" -gt 1 ]; then echo "::warning::Prawo UE: błąd Cellar (kod $KOD)"; fi
+          { echo; echo "## Zmiany prawa UE (W-11)"; echo; echo '```'; tail -1 "$RUNNER_TEMP/wejscia-ue.txt"
+            head -60 "$RUNNER_TEMP/wejscia-ue.txt" | cut -c1-300; echo '```'; } >> "$RUNNER_TEMP/raport.md"
+          exit 0
+
       # Błędne powiązania aktów w ELI (JUR:korekty-eli, T53): korekty zbędne i nowe podejrzane
       # powiązania na danych pobranych przez monitoring. Kod 1 = znaleziska; nie blokuje t.j.
       - name: Korekty powiązań aktów w ELI
@@ -153,6 +214,9 @@ jobs:
             ${{ runner.temp }}/roznice.txt
             ${{ runner.temp }}/tresc.txt
             ${{ runner.temp }}/odwrotna.txt
+            ${{ runner.temp }}/wejscia.txt
+            ${{ runner.temp }}/wejscia-zgl.md
+            ${{ runner.temp }}/wejscia-ue.txt
           if-no-files-found: ignore
 
       # Stałe zgłoszenie (nowe od poprzedniego sprawdzenia / nadal otwarte) i ten sam podgląd w otwartych PR.
@@ -167,7 +231,8 @@ jobs:
             --sekcja "Zmiany od migawki stanu prawnego (W-8)=$RUNNER_TEMP/migawka.txt" \
             --sekcja "Kontrola treści (W-9)=$RUNNER_TEMP/tresc.txt" \
             --sekcja "Test różnicowy artykułów (W-10)=$RUNNER_TEMP/roznice.txt" \
-            --sekcja "Kontrola odwrotna=$RUNNER_TEMP/odwrotna.txt"
+            --sekcja "Kontrola odwrotna=$RUNNER_TEMP/odwrotna.txt" \
+            --sekcja "Wejście w życie i kwoty okresowe (W-11)=$RUNNER_TEMP/wejscia.txt"
 
       # mapy_tj.py i check_procedowane.py --zapisz zmieniają pliki skilli po przepakowaniu
       # w aktualizuj_tj.py: paczki ZIP rozjeżdżały się z drzewem (T34 FAIL, przebieg 2026-12-14).

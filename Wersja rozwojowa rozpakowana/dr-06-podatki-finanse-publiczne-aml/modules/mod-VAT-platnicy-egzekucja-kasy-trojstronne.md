@@ -412,3 +412,7 @@ RZĄD 2 — trójstronne: interpretacja KIS 0114-KDIP1-2.4012.141.2025.1.RM
   procesowego bez uprzedniej weryfikacji przez `orzeczenia-sadowe-v2` /
   EUREKA — zgodnie z prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md.
 ```
+
+## PODSTAWY UNIJNE CZASOWEGO ODWROTNEGO OBCIĄŻENIA
+
+Dyrektywa 2006/112: art. 199a ust. 1 (towary i usługi podatne na oszustwa) i art. 199b ust. 6 (mechanizm szybkiego reagowania) przedłużone do **31.12.2030** dyrektywą (UE) 2026/2653, w życie 21.12.2026 (EUR-Lex/Cellar, odczyt 2027-01-02). To upoważnienie dla państwa, nie obowiązek podatnika: czy w Polsce dana dostawa jest objęta odwrotnym obciążeniem, rozstrzyga art. 17 ustawy o VAT w brzmieniu z dnia obowiązku podatkowego.

@@ -30,6 +30,9 @@
 > **Wywołanie:** `view prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md` — przed pierwszym podaniem
 > jakiejkolwiek kwoty opłaty, taksy albo wyliczenia alimentacyjnego.
 
+> **Kwoty ogłaszane okresowo** (minimalne i przeciętne wynagrodzenie, limity, odsetki handlowe, progi): najnowsze
+> obwieszczenia i termin następnych — `JUR:wartosci-roczne`.
+
 ---
 
 ---

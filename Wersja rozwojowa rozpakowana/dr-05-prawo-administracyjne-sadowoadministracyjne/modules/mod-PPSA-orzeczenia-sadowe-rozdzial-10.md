@@ -205,7 +205,7 @@ INTERPRETACJE PODATKOWE I POKREWNE
   URZĘDU albo NA WNIOSEK strony o:
   → wymierzeniu organowi GRZYWNY w wysokości określonej w art. 154 §6
     (⭐⭐⭐ DO WYSOKOŚCI dziesięciokrotności przeciętnego miesięcznego
-    wynagrodzenia — w 2026 r. ok. **89 035,60 zł** to górna granica), LUB
+    wynagrodzenia — w 2026 r. ok. **89 035,60 zł** to górna granica; na 2027 r. — komunikat GUS o wynagrodzeniu za 2026 r., luty 2027), LUB
   → przyznaniu OD ORGANU na rzecz SKARŻĄCEGO sumy pieniężnej DO
     WYSOKOŚCI POŁOWY tej kwoty (⭐ ok. 44 517,80 zł w 2026 r.) — funkcja
     KOMPENSACYJNA (zadośćuczynienie skarżącemu), nie tylko

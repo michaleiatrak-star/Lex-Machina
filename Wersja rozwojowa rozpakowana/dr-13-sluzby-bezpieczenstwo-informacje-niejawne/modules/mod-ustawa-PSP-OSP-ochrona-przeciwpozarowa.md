@@ -44,6 +44,8 @@ Zakwaterowanie strażaków (rozdz. 8 „Zakwaterowanie strażaków Państwowej S
 - czynności kontrolno-rozpoznawcze PSP wobec obiektów (rozdz. 4 ustawy o PSP, art. 23–27)
 - odpowiedzialność za naruszenie przepisów przeciwpożarowych (art. 3 ust. 2 ustawy o ochronie przeciwpożarowej — odsyła do innych przepisów: KW, Prawo budowlane, prawo administracyjne)
 
+Punkty schronienia (UOLOC art. 84a): właściciel, zarządca albo użytkownik budynku (poza budynkiem mieszkalnym jednorodzinnym) oznakowuje je według załącznika nr 1a do rozp. o ochronie przeciwpożarowej budynków (t.j. Dz.U. 2023 poz. 822, § 4 ust. 2 pkt 7, dodany Dz.U. 2026 poz. 1276 od 30.09.2026); punkty zidentyfikowane wcześniej — do 31.12.2026 (§ 2 rozp. zmieniającego). ✅ [VER: ELI DU/2026/1276, 2027-01-02]
+
 ## 3. Intake
 Ustal obowiązkowo:
 1. czy strona jest: (a) strażakiem PSP (stosunek służbowy, mundurowy), (b) strażakiem ratownikiem OSP (członek stowarzyszenia, nie stosunek służbowy), (c) właścicielem/zarządcą/użytkownikiem obiektu (adresat obowiązków ppoż.), (d) gminą, (e) samą jednostką OSP jako stowarzyszeniem,

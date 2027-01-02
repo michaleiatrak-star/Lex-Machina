@@ -26,7 +26,9 @@ WSPÓLNE ZASADY DLA MODUŁU:
 
 1. RCP to żywy dokument rozliczalności (art. 5 ust. 2, 24) — nie jednorazowy załącznik do wdrożenia.
 2. Umowa powierzenia to LISTA OBOWIĄZKOWYCH KLAUZUL — kompletność sprawdza się mechanicznie wobec art. 28 ust. 3 lit. a–h, nie "na oko".
-3. Zwolnienie z RCP (art. 30 ust. 5, <250 pracowników) interpretuj WĄSKO: nie działa, gdy przetwarzanie niesporadyczne, ryzykowne albo obejmuje dane szczególne/karne — w praktyce rzadko ma zastosowanie.
+3. Zwolnienie z RCP (art. 30 ust. 5) — najpierw data:
+   - do 17.01.2027: <250 pracowników, interpretuj WĄSKO: nie działa, gdy przetwarzanie niesporadyczne, ryzykowne albo obejmuje dane szczególne/karne — w praktyce rzadko ma zastosowanie;
+   - [OD 2027-01-18: 2026/2835] zwolnienie dla zatrudniających **mniej niż 1000 osób**. Nie działa — i tylko w zakresie danej czynności — gdy ta czynność może powodować **wysokie ryzyko** w rozumieniu art. 35 (zwłaszcza ust. 3) albo jest główną działalnością wymagającą inspektora ochrony danych z art. 37 ust. 1 lit. b lub c. Rejestr prowadzi się wtedy dla tej czynności, nie dla całości. Inne obowiązki (art. 5 ust. 2, 13–14, 32, 33) zostają, więc rejestr nadal bywa najlepszym dowodem rozliczalności.
 4. Wynik kontroli klauzul podawaj deterministycznie: `KOMPLETNA` / `BRAKI: [lit. …]` — nigdy "wygląda dobrze".
 
 ## CZĘŚĆ 1 — RCP: POLA OBOWIĄZKOWE
@@ -77,7 +79,7 @@ WYNIK KONTROLI:
 ```text
 □ rola podmiotu ustalona: administrator / współadministrator / procesor (od tego zależy ust. 1 vs 2)
 □ RCP: wszystkie pola obowiązkowe obecne per czynność albo luki jawnie wypisane
-□ zwolnienie art. 30 ust. 5 — jeśli powołane, zbadane wąsko i uzasadnione
+□ zwolnienie art. 30 ust. 5 — jeśli powołane: właściwe brzmienie na dzień oceny (próg 250 albo od 18.01.2027 1000 osób) i uzasadnienie dla każdej czynności
 □ DPA: checklist a–h wypełniony, wynik KOMPLETNA / BRAKI podany deterministycznie
 □ podpowierzenie: łańcuch subprocesorów zidentyfikowany, zgody udokumentowane
 □ transfery: podstawa z rozdz. V wskazana i zweryfikowana online

@@ -1,13 +1,13 @@
 c457bf8ca5cd20de322d06b17fa6bbfc6a44e1e17744ba78722c0b030e269baf  ./KATALOG-TJ.md
-12a856c951521708a342ba232c95eeef1077a9b379aa29fe3b9894a995183add  ./MAPA-AKTOW.md
+12aaf67e02344516bdfbc82486ba89cea40be05346c41a1041372eb627c854e0  ./MAPA-AKTOW.md
 687e3e36469ed053dad761ac32adaaf36eec02dfa06025f7fa1c1e7077d4bf94  ./MAPA-POKRYCIA.md
 5bb12ce059b79b514a3d11ba63efd201748c8e3a064a8f97bf576eace6a83782  ./PORTABILITY-MANIFEST.md
-ba105e03794aef387bbaf4f56ede63542fbeffebf4bde969617d4b21ece96488  ./SKILL.md
+991adb276b8838d43be18599399a9d2ce3f00a0c2fdb8069ee0c70e1ceb1cafc  ./SKILL.md
 dfbd82b2f3718b3eba676744377bc605b44deb9cbe2e613da76bba1e41606489  ./WZORY-URZEDOWE.md
 5681f9c71bd5ec9f182f0618b4a75d9711a50f1d57cb6788f5a98b5b4603e99b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
 8ed036c206bd5eb2240696ab845af9357ea77d8b7c43b7f951059cee604bdec4  ./modules/mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa.md
-db3122c7275d22ce96663c9e6d4b3debb904a0942003df735b3b2dc1832d8c27  ./modules/mod-MPZP-WZ-planowanie-przestrzenne.md
+9d900d4472bd181118b7bd7ff75b42ab3c91a85f3f94027ef3a87cc3f01349b5  ./modules/mod-MPZP-WZ-planowanie-przestrzenne.md
 5ca3496b77d8a8c1c3c9aeb9cde5d1ba0f38e9fdc72156d96dd7532af580858e  ./modules/mod-UDP-strefy-platnego-parkowania.md
 2d76327c74e64acd9ba3662062420f2c3de2945e995141c406745581d9b8d8a6  ./modules/mod-akty-porzadkowe-bezpieczenstwo-lokalne.md
 d07bba0513216c4b31d1a9c92ce2da4773269b6307437abf60a6bba3826de92c  ./modules/mod-dzienniki-urzedowe-BIP-publikacja.md
@@ -20,7 +20,7 @@ a0733451f67243fa9972dc73642cb13f695c156d5356520d6ab3235e986302ea  ./modules/mod-
 b37a3a9f708c42bf11cd1ec60308287e13ea26c37149144164dcd552089a8017  ./modules/mod-skargi-na-prawo-miejscowe-WSA-NSA.md
 904f7a92386b6f3f110fd485130a51e694672ecc92fd1d2554c0450841d1fa69  ./modules/mod-ustawa-dochody-JST.md
 64155bcef549f0196ef45ae04d58ab78eee1a3b7644a343184894f02a102ddf8  ./modules/mod-ustawa-komunalne-wod-kan-transport-czystosc.md
-43abf86db258e188bccd42f50c7a9c71308e38337fa0d1a9596cc68685da8794  ./modules/mod-ustawa-pracownicy-samorzadowi.md
+bce6c85f0a3e92d95e36ac545e0872b6478ff251250c2eefbb908cd151075a29  ./modules/mod-ustawa-pracownicy-samorzadowi.md
 4524ac264d4b1f1c25d1bf8f386d9d761f24343b5d314703866192b4209372e6  ./modules/mod-ustawa-referendum-lokalne.md
 a4cc9b88fba650c273d53c9046a37ea50ab8d7706412c647c7d33c25d82e8f7d  ./modules/mod-ustawa-samorzad-powiatowy.md
 c5af71ece957ab62efc54028247d40d9085f99a1ab3ee0d1a96e8416fd514568  ./modules/mod-ustawa-samorzad-wojewodztwa.md
@@ -28,4 +28,4 @@ c5af71ece957ab62efc54028247d40d9085f99a1ab3ee0d1a96e8416fd514568  ./modules/mod-
 5f8d34e3a513b8b9e98410ff768b1bd03db8cfb8885e20239427bab8c340fa7c  ./modules/mod-ustawa-zarzadzanie-kryzysowe.md
 05b7e4bfed31fd6ac876adf085c73d5eff82c45d5200ee56aeb19275b08be4de  ./modules/mod-wojewoda-administracja-rzadowa-current-state-COV.md
 ced84cdd23952906b6bf67e3cf0ce8787ad7129d6215fe896b775e23e69d636b  ./modules/mod-zwiazki-metropolitalne.md
-9e21363e6855ced1910c6a54d707304449f7b2937c2f8edc67a32a43d9e2f736  ./references/CHANGELOG.md
+ce5655f30facb0cc450cbc53ec0f5d5f6b9530c6a0be0dcf4cc63fddbe7a7d90  ./references/CHANGELOG.md

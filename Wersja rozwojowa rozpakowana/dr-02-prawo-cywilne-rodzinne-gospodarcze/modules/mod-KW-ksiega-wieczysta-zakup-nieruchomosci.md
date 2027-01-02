@@ -1,7 +1,7 @@
 # mod-KW-ksiega-wieczysta-zakup-nieruchomosci
 
 **Akt:** UKWH (ustawa o księgach wieczystych i hipotece) — t.j. Dz.U. 2026 poz. 1066 (zm. 2025/1669 [OD 2027-04-02: 2025/1669] — art. 36⁴ ust. 8 pkt 25; 2025/1792 [OD 2027-06-17: 2025/1792] — art. 26 ust. 4; nie dotyczą art. 3, 5–9).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2027-01-02 (rozp. 2026/1662 i zmiany ustawy po t.j.; wcześniej 2026-11-14: W-1).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan operacyjny:** 2026-08-28  
@@ -22,6 +22,8 @@ Moduł obejmuje księgi wieczyste, jawność i domniemania, rękojmię wiary pub
 5. Zbadaj prawa/roszczenia/ograniczenia i hipoteki.
 6. Sprawdź ponownie księgę bezpośrednio przed czynnością rozporządzającą.
 ```
+
+Kod wydziału w numerze KW i sąd prowadzący — załącznik nr 1 do rozp. o prowadzeniu ksiąg w systemie teleinformatycznym (t.j. Dz.U. 2026 poz. 1512); od 1.01.2027 dochodzi GD2W — SR w Wejherowie, wydział zamiejscowy w Pucku (Dz.U. 2026 poz. 1662; ELI 2027-01-02).
 
 ## Zasady ksiąg wieczystych
 

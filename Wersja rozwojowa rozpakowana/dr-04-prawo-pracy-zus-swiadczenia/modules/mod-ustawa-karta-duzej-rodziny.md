@@ -35,3 +35,7 @@
 - Rodzic, którego dzieci są dorosłe — prawo do karty („mają lub mieli”, art. 4 ust. 1) i jej zachowanie (art. 6 ust. 1).
 - Rozwiedziony małżonek rodzica — traci kartę (art. 6 ust. 2).
 - Pozbawienie władzy wobec części dzieci — liczy się, czy pozostaje troje dzieci bez pozbawienia (art. 4 ust. 3).
+
+## Karta Rodziny Mundurowej (osobna ustawa, Dz.U. 2026 poz. 1733)
+
+Dz.U. 2026 poz. 1733: w życie 2027-01-02, ale wydawanie Karty (art. 7, art. 8 ust. 1–10, art. 9–15) dopiero od 2027-06-19; wzór wniosku — BIP MON i MSWiA od 2027-05-19 (art. 8 ust. 11). Uprawnieni (art. 4): żołnierze zawodowi (bez kształcenia), terytorialni i aktywnej rezerwy, funkcjonariusze Policji, SG, PSP i SOP, weterani, strażacy ratownicy OSP, wskazani emeryci i renciści mundurowi oraz małżonkowie i dzieci. Przyznanie bez decyzji, **odmowa decyzją** (KPA; art. 8 ust. 1–2); braki wniosku — 14 dni (art. 8 ust. 6 Dz.U. 2026 poz. 1733). ✅ [VER: ELI DU/2026/1733, 2027-01-02]

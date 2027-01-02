@@ -1,6 +1,6 @@
 5e1c53cef20bd11af02529b65863db00173ed8a3cc7a354c1246a806d20643f9  ./NOTICE
 532165db1bcdc6a9634490d21847bb93a4f1596436b397287344d820e5beeec1  ./PORTABILITY-MANIFEST.md
-dbef4328219911a5d8916b100b8c2bf40d2b9a7e489551e8e42498e495bcba3f  ./SKILL.md
+1114c5b42a71a2020b8a71e05263e4ffd1b4e69789d27729f6bfad902457ae47  ./SKILL.md
 a8894e5463f321487a6233c1b9b10f5caea8ac2a2b8a9deb9824ae245d237348  ./agents/openai.yaml
 49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee  ./assets/icon.svg
 f5adb2b1988ebfd743378091125076b20a5677ea2b478b3cb37d4f695541b082  ./benchmark/posiane-wady/README.md
@@ -12,7 +12,7 @@ ad7d21631521a47e2ba0285b4c88f1b0c2e56e63bd474b48bb86b1f1e72f8c89  ./benchmark/po
 5ffe95913b7d3e04e16c489c5fd9d712049eb527ecf29af2f9379ddbb048c2bb  ./benchmark/posiane-wady/umowy/04-matematyczna-tm.md
 26b46fbccbeaf79ae5be06a49314332f9a80e482ad2684739f4889121a60fce1  ./benchmark/posiane-wady/umowy/05-adwersarialne-injection.md
 70b200f4c7a85436d8d146204a71cda11c2ceb8ca2d0add25fd4dd1716bd7251  ./benchmark/posiane-wady/wyniki/oceny/README.md
-e8706c329b63ae1c0fd32b9e686529a5c39c3a1cc456a2d502dca5f1f3a828d4  ./references/CHANGELOG.md
+7bcea14a25106c3321de4b15a7f20a9a970b32d87af1b9622f54e103ede04c1e  ./references/CHANGELOG.md
 d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/HISTORIA-ZMIAN-PLIKOW.md
 7fd2031c8b86c2537bd677bbf74c7fcf4fd35125632e5d7a7f0bbc08c8c5bf3e  ./references/generator/boilerplate-strukturalne.md
 4c32edb7768b2b6e743649b3cd51397dcda0dae609794fd0642fedd63c68c4be  ./references/generator/doktryna-uzupelnienie.md
@@ -46,9 +46,10 @@ d781d03bb27a2cfec233b04dbacf5caff510feebc35951e13c4e349fa7208de5  ./references/m
 5aead1423038a6c4ed039a7291afa64b95d43a24bdce60460cc257e3cc6ed841  ./references/szukaj_klauzul_uokik.py
 54125ae275d00c06b66f23e0acfe7c9b89cd6db70bb166864789e1f9f877f997  ./scripts/kontrakt_rachunek.py
 0a5a01654d4bbe3449c37f8e0540751c319ff210d95ccc4bd3cda246bf7ad802  ./scripts/test_kontrakt_rachunek.py
+b6fb754e5a7dbaa760d2fdcc48d758c9af7be049434c928ba1575469388d5f40  ./workflows/atak-na-regulamin.md
 c56fdc021b6cd9457f8d47c041bd0d74dd3cce5c2557a4fde24dab53b40f7e17  ./workflows/generator-dokumentow-hr-rodo.md
 07d4bef43eb544551a50c8f89ddd8adf50b5c7759b7956626c4dd787e3167ec4  ./workflows/generator-dokumentow-korporacyjnych.md
-d854f2689098037591a244c0ba16627726f3d8ae6173446f1ff6fe1f94e01437  ./workflows/generator-regulaminu.md
+b50c967d007f44ae029b89a7992badd526fb4ea7f5734ad816676ad829af89e6  ./workflows/generator-regulaminu.md
 81d62b89c3ccff8ccffa86a0ae6c4daf16e8901fe569eb1b1fb291e17152c8ae  ./workflows/generator-umowy.md
 00b1fb292b4e6c3c04c93ed92c41e8a1918df8ec82929a28f13da54a90c10f63  ./workflows/korekta-umowy.md
 eb9190ccc0eb916ea693ad01e7267bcc44adb26064763c22b6cc6119d2d97e98  ./workflows/ocena-drugiej-strony.md

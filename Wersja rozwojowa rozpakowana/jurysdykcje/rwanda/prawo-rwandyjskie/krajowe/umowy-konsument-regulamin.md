@@ -1,6 +1,6 @@
 # Rwanda — umowy z konsumentem, regulaminy, klauzule niekorzystne, reklamacja i odstąpienie
 
-**Klucze:** `JUR:umowy-j8-b2c`, `JUR:umowy-shared-abusive-clauses`, `JUR:umowy-essentialia-regulaminy-i-korporacyjne`, `JUR:pisma-proste-spo-podstawy`, `JUR:pisma-proste-spr-podstawy`, `JUR:pisma-proste-spm-skd-podstawy`, `JUR:umowy-zmiany-b2c-nieruchomosci`
+**Klucze:** `JUR:umowy-j8-b2c`, `JUR:umowy-shared-abusive-clauses`, `JUR:umowy-essentialia-regulaminy-i-korporacyjne`, `JUR:umowy-atak-na-regulamin-podstawy`, `JUR:pisma-proste-spo-podstawy`, `JUR:pisma-proste-spr-podstawy`, `JUR:pisma-proste-spm-skd-podstawy`, `JUR:umowy-zmiany-b2c-nieruchomosci`
 
 > Stan: 2026-12-23, teksty z Official Gazette (amategeko.gov.rw). Przepis przed użyciem odczytaj: `view prawo-rwandyjskie/krajowe/weryfikacja-przepisow.md`.
 > Skill wykonawczy może wskazać polską nazwę sekcji. Szukaj tu odpowiednika według tematu, a gdy go nie ma, obowiązuje wiersz „brak odpowiednika”.

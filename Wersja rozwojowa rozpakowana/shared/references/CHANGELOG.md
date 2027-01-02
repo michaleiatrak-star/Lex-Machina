@@ -1,5 +1,6 @@
 # CHANGELOG — Biblioteka shared
 
+- 3.102.10 (2027-01-02): Uchwały SN o kosztach naprawy pojazdu z OC (DR-02); iloczyny w rachunku pisma; T21 w zestawie, sumy przeliczane przy pakowaniu
 - 3.102.9 (2027-01-01): Sądy powszechne: urzędowy interfejs Portalu Orzeczeń jako pierwszy kanał (bez kodu z obrazka)
 - 3.102.8 (2027-01-01): PNP-19: fakty do rozliczenia (zastrzeżenie, przyznanie, odmowa, zaniechanie): wykorzystać, ujawnić i odeprzeć albo świadomie pominąć; odmowa mediacji we wniosku o koszty
 - 3.102.7 (2027-01-01): R-24: zarzut niezgłoszonego świadczenia dopiero po sprawdzeniu przesłanek, w żądaniu ewentualnym przy jego założeniu; próba: 12 fałszywych zarzutów → 0

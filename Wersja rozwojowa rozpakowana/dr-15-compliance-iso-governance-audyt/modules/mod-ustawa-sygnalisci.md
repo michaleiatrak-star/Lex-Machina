@@ -539,6 +539,10 @@ Przed odpowiedzią lub pismem stosuj:
 - `shared/RISK-ASSESSMENT.md`
 - `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md` jeśli sporządzane pismo
 
+## Zmiana unijna z datą
+
+[OD 2027-12-14: 2024/3015] zakaz produktów wytworzonych z pracą przymusową: rozporządzenie dopisano do załącznika dyrektywy 2019/1937, więc zgłoszenia takich naruszeń mają być objęte ochroną sygnalistów (EUR-Lex/Cellar, odczyt 2027-01-02). Przed tą datą i dla procedury krajowej sprawdź katalog z art. 3 ustawy.
+
 ## Weryfikacja online
 ```
 web_search: "ustawa sygnaliści ochrona Dz.U. 2024 poz. 928 akt pierwotny isap"
